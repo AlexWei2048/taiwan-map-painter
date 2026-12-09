@@ -4,7 +4,7 @@ const data=[require('../sources/history-expansion/national-assembly-1991-central
 const records=evidence.records;
 assert.equal(records.length,26);
 const groups=new Map();
-for(const r of records){const hits=data.flatMap(f=>f.districts.filter(d=>d.county===r.county&&d.number===r.district).flatMap(d=>d.candidates.filter(c=>c.name===r.name&&c.number===r.ballotNumberInReference).map(c=>({c,d}))));assert.equal(hits.length,1);const {c,d}=hits[0];assert.equal(c.votes,r.votes);assert.equal(c.recommendedParty,r.recommendedParty);assert.equal(c.gender,r.gender);assert.equal(c.elected,true);assert.equal(c.officialWinnerNotice.referenceNumberOnly,true);assert.equal(c.electedVerification,'official-winner-notice-transcription');assert.equal(d.officialRosterStatus,'pending');groups.set(r.county+'|'+r.district,d);}
+for(const r of records){const hits=data.flatMap(f=>f.districts.filter(d=>d.county===r.county&&d.number===r.district).flatMap(d=>d.candidates.filter(c=>c.name===r.name&&c.number===r.ballotNumberInReference).map(c=>({c,d}))));assert.equal(hits.length,1);const {c,d}=hits[0];assert.equal(c.votes,r.votes);assert.equal(c.recommendedParty,r.recommendedParty);assert.equal(c.gender,c.officialWinnerNotice.genderConflict?null:r.gender);assert.equal(c.elected,true);assert.equal(c.officialWinnerNotice.referenceNumberOnly,true);assert.equal(c.electedVerification,'official-winner-notice-transcription');assert.equal(d.officialRosterStatus,'pending');groups.set(r.county+'|'+r.district,d);}
 assert.equal(groups.size,7);
 for(const d of groups.values()){assert.equal(d.officialWinnerRoster.count,d.partySeats.reduce((a,b)=>a+b,0));assert.equal(d.candidates.filter(c=>c.officialWinnerNotice).length,d.officialWinnerRoster.count);assert.equal(d.officialStatisticsStatus,'pending');}
 assert.deepEqual(data.map(f=>f.districts.flatMap(d=>d.candidates).filter(c=>c.officialWinnerNotice?.source==='sources/history-expansion/research/1991-assembly-gazette-winners-page49/evidence.json').length),[17,6,3]);
@@ -17,7 +17,7 @@ test('1991 official winner notice increases only winner-name coverage for seven 
  assert.equal(r.all.officialWinnerNoticeEvidence.winners,26);
  assert.equal(r.all.officialWinnerNoticeEvidence.districts,7);
  assert.equal(r.all.officialWinnerNoticeEvidence.completeCandidateRoster,false);
- assert.equal(r.all.metrics.find(m=>m.label==='区域当选人姓名').complete,93);
+ assert.equal(r.all.metrics.find(m=>m.label==='区域当选人姓名').complete,135);
  for(const [county,n] of [['南投县',3],['云林县',8],['嘉义县',6],['嘉义市',3],['原台南县',6]]){
   const e=r.counties.find(e=>e.county===county);
   assert.equal(e.metrics.find(m=>m.label==='区域当选人姓名').complete,n);
