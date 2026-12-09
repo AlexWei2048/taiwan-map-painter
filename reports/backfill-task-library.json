@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "revision": "65281bb2dc176feeb03d1d6124990fc6fe5b6ae0",
-  "taskCount": 6107,
+  "revision": "cb81d56577826254f574bc247d81a725b7842d08",
+  "taskCount": 6118,
   "byPriority": {
-    "P0": 487,
+    "P0": 496,
     "P1": 395,
-    "P2": 194,
+    "P2": 196,
     "P3": 4079,
     "P4": 952
   },
   "byYear": {
-    "1989": 620,
-    "1990": 248,
+    "1989": 629,
+    "1990": 250,
     "1991": 261,
     "1992": 115,
     "1994": 1941,
@@ -37,26 +37,126 @@
     "2026": 181
   },
   "byOffice": {
+    "council": 1928,
     "legislative": 1104,
+    "mayor": 691,
     "provincial-council": 307,
     "township": 920,
     "national-assembly": 512,
-    "council": 1920,
     "governor": 91,
-    "mayor": 688,
     "president": 565
   },
   "byAuditStatus": {
-    "conflict": 54,
+    "conflict": 65,
     "missing": 1315,
     "unverified": 4498,
     "partial": 240
   },
   "conflictBreakdown": {
-    "core": 35,
-    "ancillary": 19
+    "core": 44,
+    "ancillary": 21
   },
   "records": [
+    {
+      "taskId": "22febd9026d1d25407f8f948",
+      "year": 1989,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "原高雄市",
+      "district": "第6选区",
+      "recordId": "1989-kaohsiung-city-council:6:10",
+      "name": "顏順富",
+      "field": "candidate_name",
+      "auditStatus": "conflict",
+      "collectionState": "conflict",
+      "verificationState": "conflict",
+      "sources": [
+        "sources/history-expansion/research/1989-kaohsiung-city-council/candidate-returns.json"
+      ],
+      "notes": [
+        "第6区10号，原印 顏順富／二手 顏順福；原件待核，未裁定。"
+      ],
+      "conflictScope": "core",
+      "priority": "P0",
+      "research": null,
+      "acceptance": "取得原始资料并对账，解决来源冲突"
+    },
+    {
+      "taskId": "39e30884cea920d74e054fbd",
+      "year": 1989,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "原高雄市",
+      "district": "第2选区",
+      "recordId": "1989-kaohsiung-city-council:2:7",
+      "name": "賈先德",
+      "field": "votes",
+      "auditStatus": "conflict",
+      "collectionState": "conflict",
+      "verificationState": "conflict",
+      "sources": [
+        "sources/history-expansion/research/1989-kaohsiung-city-council/candidate-returns.json"
+      ],
+      "notes": [
+        "第2区7号，原印 11636／二手 11836；原件待核，未裁定。"
+      ],
+      "conflictScope": "core",
+      "priority": "P0",
+      "research": null,
+      "acceptance": "取得原始资料并对账，解决来源冲突"
+    },
+    {
+      "taskId": "ad4248d1e6f67ff5275384b1",
+      "year": 1989,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "原高雄市",
+      "district": "第1选区",
+      "recordId": "1989-kaohsiung-city-council:1:15",
+      "name": "曾錫榮",
+      "field": "candidate_name",
+      "auditStatus": "conflict",
+      "collectionState": "conflict",
+      "verificationState": "conflict",
+      "sources": [
+        "sources/history-expansion/research/1989-kaohsiung-city-council/candidate-returns.json"
+      ],
+      "notes": [
+        "第1区15号，原印 曾錫榮／二手 曹錫榮；原件待核，未裁定。"
+      ],
+      "conflictScope": "core",
+      "priority": "P0",
+      "research": null,
+      "acceptance": "取得原始资料并对账，解决来源冲突"
+    },
+    {
+      "taskId": "e4214f13078ab3f0510678d5",
+      "year": 1989,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "原高雄市",
+      "district": "第5选区",
+      "recordId": "1989-kaohsiung-city-council:5:4",
+      "name": "陳田錨",
+      "field": "votes",
+      "auditStatus": "conflict",
+      "collectionState": "conflict",
+      "verificationState": "conflict",
+      "sources": [
+        "sources/history-expansion/research/1989-kaohsiung-city-council/candidate-returns.json"
+      ],
+      "notes": [
+        "第5区4号，原印 19623／二手 19622；原件待核，未裁定。"
+      ],
+      "conflictScope": "core",
+      "priority": "P0",
+      "research": null,
+      "acceptance": "取得原始资料并对账，解决来源冲突"
+    },
     {
       "taskId": "d1f30fa9c36ed515d5bbf71c",
       "year": 1989,
@@ -114,6 +214,81 @@
         "decision": "本批仅补实际取得的分乡票、地方统计、逐人身份或原计票表核验。保留原值及未核维度，不认证整区票表、正式公告或几何。；#307 已采用71性别、24明确推荐、1现任及1姓名裁定；原票数、当选、席次与未核字段不变，不提前关闭整组任务。",
         "acceptance": "按独立来源、完整覆盖及正式公告进一步核验。"
       },
+      "acceptance": "取得原始资料并对账，解决来源冲突"
+    },
+    {
+      "taskId": "4389e2dc813bd6817df50ff0",
+      "year": 1989,
+      "office": "mayor",
+      "electorate": "",
+      "level": "county",
+      "county": "苗栗县",
+      "district": "",
+      "recordId": "1989-mayor:張榮顯",
+      "name": "张荣显",
+      "field": "votes",
+      "auditStatus": "conflict",
+      "collectionState": "conflict",
+      "verificationState": "conflict",
+      "sources": [
+        "sources/history-expansion/mayor-1989-secondary-staging.json"
+      ],
+      "notes": [
+        "张荣显：原暂存 14253／另一来源 96288票；逐人原表待核，不覆盖已存结果。"
+      ],
+      "conflictScope": "core",
+      "priority": "P0",
+      "research": null,
+      "acceptance": "取得原始资料并对账，解决来源冲突"
+    },
+    {
+      "taskId": "68f0e709707d493e6295102f",
+      "year": 1989,
+      "office": "mayor",
+      "electorate": "",
+      "level": "county",
+      "county": "新竹市",
+      "district": "",
+      "recordId": "1989-mayor:施姬美",
+      "name": "施姬美",
+      "field": "candidate_name",
+      "auditStatus": "conflict",
+      "collectionState": "conflict",
+      "verificationState": "conflict",
+      "sources": [
+        "sources/history-expansion/mayor-1989-secondary-staging.json"
+      ],
+      "notes": [
+        "施姬美：原暂存 施姬美／另一来源 庄姬美；逐人原表待核，不覆盖已存结果。"
+      ],
+      "conflictScope": "core",
+      "priority": "P0",
+      "research": null,
+      "acceptance": "取得原始资料并对账，解决来源冲突"
+    },
+    {
+      "taskId": "aa0dde83bccce5722e07e6f7",
+      "year": 1989,
+      "office": "mayor",
+      "electorate": "",
+      "level": "county",
+      "county": "原台南县",
+      "district": "",
+      "recordId": "1989-mayor:李宗潘",
+      "name": "李宗潘",
+      "field": "candidate_name",
+      "auditStatus": "conflict",
+      "collectionState": "conflict",
+      "verificationState": "conflict",
+      "sources": [
+        "sources/history-expansion/mayor-1989-secondary-staging.json"
+      ],
+      "notes": [
+        "李宗潘：原暂存 李宗潘／另一来源 李宗藩；逐人原表待核，不覆盖已存结果。"
+      ],
+      "conflictScope": "core",
+      "priority": "P0",
+      "research": null,
       "acceptance": "取得原始资料并对账，解决来源冲突"
     },
     {
@@ -210,6 +385,56 @@
       ],
       "notes": [
         "二手表逐选区内部对账通过；原始选务实录、正式当选名录及独立来源尚待核验。表列党籍不等同正式推荐。；少数民族跨县市选区只计入全省，不重复分配县市。未核实的性别、现任及分乡镇票仍待补。；原苗栗县1989年新增18乡镇的有效票及林佾廷逐乡票二手资料（36格）：有效票合计248,185相符；逐乡候选人票67,694，既有县级67,644，差50票保留。《大湖乡志》另核3名当选者，论文姓名作林俞廷，保留异文；连续任职为二手线索。不补推其他候选人票或乡镇实投。；上届任期名录及已知异动：现任线索 3 人、曾任但投票前离任线索 0 人；上届女性学术身份线索 0 人。未核当届原件，不将未匹配者标为非现任。；同期学术文献所引选委会名额分配表；非公告原件；全省21区域选区9个名额。原公告待核，少数民族名额不推定，票表与冲突状态不改。"
+      ],
+      "conflictScope": "core",
+      "priority": "P0",
+      "research": null,
+      "acceptance": "取得原始资料并对账，解决来源冲突"
+    },
+    {
+      "taskId": "80f5c5bc66c545385bb8be58",
+      "year": 1990,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "原高雄县",
+      "district": "第3选区",
+      "recordId": "1990-kaohsiung-county-council:3:8",
+      "name": "张志锭",
+      "field": "elected",
+      "auditStatus": "conflict",
+      "collectionState": "conflict",
+      "verificationState": "conflict",
+      "sources": [
+        "sources/history-expansion/council-kaohsiung-1990-official.json"
+      ],
+      "notes": [
+        "张志锭 2184票；原印当选 是／议会同届在席名录 无；正式当选公告待核，不以任内名录替代。"
+      ],
+      "conflictScope": "core",
+      "priority": "P0",
+      "research": null,
+      "acceptance": "取得原始资料并对账，解决来源冲突"
+    },
+    {
+      "taskId": "efeb2f4971b6d6be62261a7b",
+      "year": 1990,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "原高雄县",
+      "district": "第3选区",
+      "recordId": "1990-kaohsiung-county-council:3:7",
+      "name": "张汉清",
+      "field": "elected",
+      "auditStatus": "conflict",
+      "collectionState": "conflict",
+      "verificationState": "conflict",
+      "sources": [
+        "sources/history-expansion/council-kaohsiung-1990-official.json"
+      ],
+      "notes": [
+        "张汉清 6033票；原印当选 否／议会同届在席名录 有；正式当选公告待核，不以任内名录替代。"
       ],
       "conflictScope": "core",
       "priority": "P0",
@@ -21524,6 +21749,56 @@
       "priority": "P1",
       "research": null,
       "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
+      "taskId": "90eef864108a2e23edd3756d",
+      "year": 1989,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "台北市",
+      "district": "",
+      "recordId": "1989-taipei-council-registered",
+      "name": "",
+      "field": "registered_voters",
+      "auditStatus": "conflict",
+      "collectionState": "conflict",
+      "verificationState": "conflict",
+      "sources": [
+        "sources/history-expansion/research/1989-taipei-city-council-actual-turnout/evidence.json"
+      ],
+      "notes": [
+        "市选委会1,753,983／市主计1,753,905，差78；选举人数口径待核。"
+      ],
+      "conflictScope": "ancillary",
+      "priority": "P2",
+      "research": null,
+      "acceptance": "取得原始资料并对账，解决来源冲突"
+    },
+    {
+      "taskId": "a82eb8e242c36f7b5ba6efb3",
+      "year": 1989,
+      "office": "council",
+      "electorate": "",
+      "level": "county",
+      "county": "台北市",
+      "district": "",
+      "recordId": "1989-taipei-council-numerator",
+      "name": "",
+      "field": "ballots_cast",
+      "auditStatus": "conflict",
+      "collectionState": "conflict",
+      "verificationState": "conflict",
+      "sources": [
+        "sources/history-expansion/research/1989-taipei-city-council-actual-turnout/evidence.json"
+      ],
+      "notes": [
+        "市选委会实投1,215,160已收录，市主计投票率分子1,215,198，差38；仅统计口径待核，不覆盖已核实投票人数。"
+      ],
+      "conflictScope": "ancillary",
+      "priority": "P2",
+      "research": null,
+      "acceptance": "取得原始资料并对账，解决来源冲突"
     },
     {
       "taskId": "050e369c9ebd96b163558af2",

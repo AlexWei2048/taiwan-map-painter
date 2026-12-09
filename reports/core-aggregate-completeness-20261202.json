@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "65281bb2dc176feeb03d1d6124990fc6fe5b6ae0",
+  "revision": "cb81d56577826254f574bc247d81a725b7842d08",
   "scope": "所有县市",
   "before": {
     "conflict": 14,
@@ -14,9 +14,9 @@
     "partial": 1
   },
   "conflictScopeCounts": {
-    "core": 11,
-    "ancillary": 1,
-    "unclassified": 2
+    "core": 14,
+    "ancillary": 0,
+    "unclassified": 0
   },
   "rows": [
     {
@@ -25,9 +25,9 @@
       "scope": "所有县市",
       "before": "conflict",
       "status": "conflict",
-      "conflictScope": "unclassified",
+      "conflictScope": "core",
       "conflictBreakdown": {
-        "core": 0,
+        "core": 3,
         "ancillary": 0
       },
       "composedCountyRoster": false,
@@ -391,10 +391,10 @@
       "scope": "所有县市",
       "before": "conflict",
       "status": "conflict",
-      "conflictScope": "unclassified",
+      "conflictScope": "core",
       "conflictBreakdown": {
-        "core": 0,
-        "ancillary": 0
+        "core": 4,
+        "ancillary": 2
       },
       "rosterVerified": false,
       "composedCountyRoster": false,
@@ -445,9 +445,9 @@
       "scope": "所有县市",
       "before": "conflict",
       "status": "conflict",
-      "conflictScope": "ancillary",
+      "conflictScope": "core",
       "conflictBreakdown": {
-        "core": 0,
+        "core": 2,
         "ancillary": 1
       },
       "rosterVerified": false,
