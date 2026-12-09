@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "86af34923ecee15b96f78b2e1d55721021ca8ec8",
+  "revision": "dba3d8eb063809efe2290c59fe8b8c5ae089ca6d",
   "scope": "所有县市",
   "before": {
     "conflict": 13,
@@ -2500,13 +2500,13 @@
       "status": "conflict",
       "conflictScope": "core",
       "conflictBreakdown": {
-        "core": 3,
+        "core": 2,
         "ancillary": 5
       },
       "rosterVerified": false,
       "composedCountyRoster": false,
       "source": null,
-      "conflictNote": "澎湖：马公市许丽音刊物10524／现行10525；马公市许素叶刊物12253／现行12256；湖西乡许丽音刊物2510／现行2509；湖西乡许素叶刊物3579／现行3669；白沙乡许丽音刊物1566／现行1537；西屿乡许丽音刊物1605／现行1606；西屿乡许素叶刊物2057／现行2017；七美乡许素叶刊物863／现行871；马公市选民刊物35356／现行35324；湖西乡选民刊物10154／现行10152；西屿乡选民刊物6612／现行6620；望安乡选民刊物2860／现行2859；七美乡选民刊物2321／现行2318；县选民原印64218／分乡原印合计64200／现行合计64170",
+      "conflictNote": "",
       "coverageGaps": [
         {
           "group": "coverage",
@@ -2528,18 +2528,6 @@
           "label": "选区范围及乡镇候选人得票",
           "complete": 21,
           "total": 24
-        },
-        {
-          "group": "geography",
-          "label": "澎湖同期刊物分乡票数核验（含逐所复算）",
-          "complete": 4,
-          "total": 12
-        },
-        {
-          "group": "statistics",
-          "label": "澎湖同期刊物分乡选举人数核验",
-          "complete": 1,
-          "total": 6
         },
         {
           "key": "reserved_seats_plains",
@@ -2590,10 +2578,6 @@
         },
         {
           "county": "屏东县",
-          "status": "conflict"
-        },
-        {
-          "county": "澎湖县",
           "status": "conflict"
         },
         {
