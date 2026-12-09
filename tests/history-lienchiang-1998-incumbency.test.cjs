@@ -33,3 +33,19 @@ test('1998 Lienchiang contemporary returns reconcile all 24 candidate keys and 3
  }
  assert.deepEqual([count,stats,labels],[24,32,23]);
 });
+
+test('1998 Lienchiang tenure adjudication resolves only the stale NCCU incumbent mismatch',async()=>{
+ const H=require('../history-coverage.js'),e=require('../reports/coverage-evidence-v2.json');
+ const entries=e.entries.filter(x=>x.year===1998&&x.office==='township'&&x.county==='连江县'),verifiedChecks=e.verifiedChecks.filter(x=>x.year===1998&&x.office==='township'&&x.county==='连江县'&&x.kind==='candidate_records');
+ assert.equal(entries.length,1);assert.equal(verifiedChecks.length,1);
+ const options={evidence:{entries,verifiedChecks}},snapshot=await L.load(1998,fetcher),id='1998-township:连江县:regional:东引乡:1';
+ const county=s=>H.analyze(s,'township',undefined,options).counties.find(x=>x.county==='连江县');
+ const c=county(snapshot),check=c.verificationChecks.find(x=>x.kind==='candidate_records');
+ assert.equal(c.status,'core');assert.equal(c.verificationSummary.conflicts,0);assert.equal(check.passed,true);
+ assert.equal(check.originalExpected.find(x=>x[0]===id)[5],false);assert.equal(check.expected.find(x=>x[0]===id)[5],true);assert.equal(verifiedChecks[0].expected.find(x=>x[0]===id)[5],false);
+ assert.equal(c.evidenceDimensions.boundary,false);
+ const bad={...snapshot,candidacies:snapshot.candidacies.map(x=>x.candidacy_id===id?{...x,incumbent_source:undefined}:x)};
+ assert.equal(county(bad).verificationChecks.find(x=>x.kind==='candidate_records').passed,false);
+ const changed={...snapshot,candidacies:snapshot.candidacies.map(x=>x.candidacy_id===id?{...x,votes:329}:x)};
+ assert.equal(county(changed).verificationChecks.find(x=>x.kind==='candidate_records').passed,false);
+});

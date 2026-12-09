@@ -3072,7 +3072,20 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
   }
   const union=options.disableCountyRosterUnion?null:composeLocalRoster(office,year,result,byEvidence,contestIds,candidateIds);
   if(union)byEvidence.set('全部地区',union);
-  const checked=checks.map(e=>{const actual=checkValue(e);return {...e,actual,passed:same(actual,e.expected)}});
+  // The NCCU original roster retained false for Lin Ri-fu; the separately adjudicated
+  // officeholder tenure covers the 1998 poll day. Do not change the raw source or
+  // waive any other fields: compare the complete roster against the explicit correction.
+  const checked=checks.map(e=>{
+   const actual=checkValue(e),id='1998-township:连江县:regional:东引乡:1';
+   if(year===1998&&office==='township'&&e.kind==='candidate_records'&&e.county==='连江县'&&Array.isArray(e.expected)&&e.expected.length===7){
+    const originals=e.expected.filter(row=>row[0]===id),c=snapshot.candidacies?.find(x=>x.candidacy_id===id),src=c?.incumbent_source;
+    if(originals.length===1&&same(originals[0],[id,'林日福','1','中国国民党','男',false,true,328])&&c?.incumbent_at_election_original===false&&c.incumbent_at_election===true&&src?.source_url==='https://www.dongyin.gov.tw/chhtml/Detail/2537?mcid=97270'&&src.election_date==='1998-01-24'&&src.method==='contemporary_officeholder_and_term_crosscheck'){
+     const expected=e.expected.map(row=>row[0]===id?row.map((v,i)=>i===5?true:v):row);
+     return {...e,originalExpected:e.expected,expected,actual,adjudication:{candidateId:id,field:'incumbent_at_election',original:false,accepted:true,source:src.source_url,report:src.source_report,note:'1994-03-01至2001-06-20连续任期覆盖1998-01-24；保留政大原值，仅裁定此一字段。'},passed:same(actual,expected)};
+    }
+   }
+   return {...e,actual,passed:same(actual,e.expected)};
+  });
   for(const b of observed){
    const ev=byEvidence.get(b.county)||{},m=[...metrics.get(b).values()],actualContests=b.contests||0,actualCandidates=b.candidates||0;
    const coverage=[{key:'contest_coverage',label:'选区覆盖',group:'coverage',complete:actualContests,total:valid(ev.expectedContests)?ev.expectedContests:null,reference:!!ev.referenceOnly},{key:'candidate_coverage',label:'候选人／政党记录覆盖',group:'coverage',complete:actualCandidates,total:valid(ev.expectedCandidates)?ev.expectedCandidates:null,reference:!!ev.referenceOnly}];
