@@ -8616,20 +8616,27 @@
       "acceptance": "使用实际快照验证全部候选、票数、统计及适用乡镇组；不将签章公告、历史边界及未列身份字段认证为完整。"
     },
     "438eea7de1dca14896040380": {
-      "checkedAt": "2026-12-07",
+      "checkedAt": "2026-12-09",
       "state": "unresolved",
       "researchPRs": [
-        308
+        308,
+        535
       ],
       "checkedSources": [
         {
           "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/308",
           "locator": "reports/research-handoffs/20261207-hualien98-wanrong-scope.json",
           "access": "沿用蛋卷政大及中选会转录和指纹；本轮原网页未重取"
+        },
+        {
+          "url": "https://ws.ndc.gov.tw/001/administrator/10/relfile/5644/3015/0058545_1.pdf#page=79",
+          "locator": "表3-6印64页，万荣乡第6区",
+          "access": "研究转录，非当届原始划区公告"
         }
       ],
-      "decision": "万荣乡第6区73条候选分乡票表及两区统计的证据已归档；仅纠正展示范围，保持票数与统计不变；整县来源、地理及法定边界继续开放。",
-      "acceptance": "独立核实对应维度后再结案"
+      "decision": "万荣乡第6区73条候选分乡票表及两区统计的证据已归档；仅纠正展示范围，保持票数与统计不变；整县来源、地理及法定边界继续开放。；新增2001年委托报告表3-6的第6区万荣乡旁证；不重复#308的73条票表和已裁定范围。",
+      "acceptance": "当届法定原公告及历史几何继续待核。",
+      "evidenceReport": "sources/history-expansion/research/1998-lienchiang-hualien-council-scope/contemporary-returns.json"
     },
     "4549db21047646b2983e042e": {
       "checkedAt": "2026-12-07",
@@ -12568,6 +12575,79 @@
       "decision": "69人、12区，两来源均34席，唯第10区5/6号当选标记相反；保留原值及冲突，不以票差裁定。",
       "acceptance": "取得当届签章当选公告、重审或递补文书。",
       "evidenceReport": "sources/history-expansion/research/1998-yilan-council-d10-cec-workbook/evidence.json"
+    },
+    "9883def5f1f2387798c17769": {
+      "checkedAt": "2026-12-09",
+      "state": "unresolved",
+      "researchPRs": [
+        535
+      ],
+      "checkedSources": [
+        {
+          "url": "https://client.matsu.idv.tw/literature/matsunews/1998_01.pdf#page=48",
+          "locator": "1998-01-25第2版，县选委会计票中心两张结果表",
+          "access": "蛋卷原页转录及指纹；主聊天24名候选人、32项统计和23个明示推荐逐键复算，原PDF访问失败"
+        },
+        {
+          "url": "https://www.mtcc.gov.tw/ch/content/7229?mcid=108559",
+          "locator": "第二届议员选区图及就职记录",
+          "access": "沿用研究转录和图像指纹；主聊天原图访问失败"
+        }
+      ],
+      "decision": "连江四区票和4,688及各区单一乡镇范围与已有分乡票表相符，不重复入库。",
+      "acceptance": "原表及分乡核验维度分别审查；历史矢量仍待核。",
+      "evidenceReport": "sources/history-expansion/research/1998-lienchiang-hualien-council-scope/contemporary-returns.json"
+    },
+    "f6405ffa20eb87c7f89598bb": {
+      "checkedAt": "2026-12-09",
+      "state": "unresolved",
+      "researchPRs": [
+        535
+      ],
+      "checkedSources": [
+        {
+          "url": "https://www.mtcc.gov.tw/ch/content/7229?mcid=108559",
+          "locator": "第二届议员选区图及就职记录",
+          "access": "沿用研究转录和图像指纹；主聊天原图访问失败"
+        }
+      ],
+      "decision": "县议会图支持南竿、北竿、莒光、东引编号，排除2001年汇编对调；不改已有范围。",
+      "acceptance": "当届法定原公告及历史几何继续待核。",
+      "evidenceReport": "sources/history-expansion/research/1998-lienchiang-hualien-council-scope/contemporary-returns.json"
+    },
+    "aed8e840e1ac1766151e6e21": {
+      "checkedAt": "2026-12-09",
+      "state": "unresolved",
+      "researchPRs": [
+        535
+      ],
+      "checkedSources": [
+        {
+          "url": "https://client.matsu.idv.tw/literature/matsunews/1998_01.pdf#page=48",
+          "locator": "1998-01-25第2版，县选委会计票中心两张结果表",
+          "access": "蛋卷原页转录及指纹；主聊天24名候选人、32项统计和23个明示推荐逐键复算，原PDF访问失败"
+        }
+      ],
+      "decision": "17名议员候选、16项四区统计逐键相符，明示推荐16条、1空白保留原库；现任7项运行态裁定另见交接。",
+      "acceptance": "原件、未刊性别及其他个人字段独立核验仍待查。",
+      "evidenceReport": "sources/history-expansion/research/1998-lienchiang-hualien-council-scope/contemporary-returns.json"
+    },
+    "17a509c1d888ce37535b7a18": {
+      "checkedAt": "2026-12-09",
+      "state": "unresolved",
+      "researchPRs": [
+        535
+      ],
+      "checkedSources": [
+        {
+          "url": "https://client.matsu.idv.tw/literature/matsunews/1998_01.pdf#page=48",
+          "locator": "1998-01-25第2版，县选委会计票中心两张结果表",
+          "access": "蛋卷原页转录及指纹；主聊天24名候选人、32项统计和23个明示推荐逐键复算，原PDF访问失败"
+        }
+      ],
+      "decision": "7名乡长候选、16项四乡统计及7条明示推荐逐键相符；林日福现任由乡志连续任期证实。",
+      "acceptance": "原件、未刊性别和其他个人字段待独立核验。",
+      "evidenceReport": "sources/history-expansion/research/1998-lienchiang-hualien-council-scope/contemporary-returns.json"
     }
   }
 }
