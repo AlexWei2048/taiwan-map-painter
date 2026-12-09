@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "40009ae86d3b0c6515c1c0d269a88cd463bf4e72",
+  "revision": "791d54b8e7bec82d5b391ad55df2d1ff3d535427",
   "scope": "所有县市",
   "before": {
     "conflict": 13,
@@ -1830,7 +1830,7 @@
         {
           "group": "identity",
           "label": "候选人性别",
-          "complete": 83,
+          "complete": 84,
           "total": 302
         },
         {
@@ -2360,7 +2360,7 @@
         {
           "group": "identity",
           "label": "候选人性别",
-          "complete": 41,
+          "complete": 43,
           "total": 157
         },
         {
@@ -2374,6 +2374,14 @@
           "label": "官方推荐政党及性别已核",
           "complete": 6,
           "total": 157
+        },
+        {
+          "group": "geography",
+          "label": "澎湖已存分乡候选票（报载，待正式原件）",
+          "complete": 10,
+          "total": 12,
+          "auditField": "town_returns",
+          "auditState": "unverified"
         },
         {
           "key": "reserved_seats_plains",

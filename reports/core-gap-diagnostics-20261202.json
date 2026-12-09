@@ -4331,7 +4331,7 @@
         {
           "group": "identity",
           "label": "候选人性别",
-          "complete": 0,
+          "complete": 1,
           "total": 2
         },
         {
@@ -5532,15 +5532,17 @@
         },
         {
           "group": "identity",
-          "label": "候选人性别",
+          "label": "当届现任身份",
           "complete": 0,
           "total": 2
         },
         {
-          "group": "identity",
-          "label": "当届现任身份",
-          "complete": 0,
-          "total": 2
+          "group": "geography",
+          "label": "澎湖已存分乡候选票（报载，待正式原件）",
+          "complete": 10,
+          "total": 12,
+          "auditField": "town_returns",
+          "auditState": "unverified"
         },
         {
           "key": "reserved_seats_original_notice",
