@@ -17,7 +17,7 @@ test('1991 official winner notice increases only winner-name coverage for seven 
  assert.equal(r.all.officialWinnerNoticeEvidence.winners,26);
  assert.equal(r.all.officialWinnerNoticeEvidence.districts,7);
  assert.equal(r.all.officialWinnerNoticeEvidence.completeCandidateRoster,false);
- assert.equal(r.all.metrics.find(m=>m.label==='区域当选人姓名').complete,74);
+ assert.equal(r.all.metrics.find(m=>m.label==='区域当选人姓名').complete,93);
  for(const [county,n] of [['南投县',3],['云林县',8],['嘉义县',6],['嘉义市',3],['原台南县',6]]){
   const e=r.counties.find(e=>e.county===county);
   assert.equal(e.metrics.find(m=>m.label==='区域当选人姓名').complete,n);
