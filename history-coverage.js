@@ -1024,7 +1024,7 @@ function appendMiaoliEarly(out,a,office,normalize,snapshot=null){
  const sum=(a,f)=>a.reduce((n,x)=>n+f(x),0);
  function entry(county,cs,all=false){
   const candidates=cs.flatMap(c=>c.candidates),conflicts=(snapshot.conflicts||[]).filter(f=>all||cs.some(c=>normalize(c.county)===normalize(f.county))),conflict=conflicts.length>0;
-  return {county,status:conflict?'conflict':'partial',dataStatus:'partial',verificationStatus:conflict?'conflict':'unverified',sourceState:conflict?'conflict':'unverified',contests:cs.length,candidates:candidates.length,towns:0,townRows:0,metrics:[metric('coverage','已取得次级来源票表县市',cs.length,all?21:1),metric('coverage','已存候选人',candidates.length,null),metric('core','已存候选人票数',candidates.filter(c=>valid(c.votes)).length,candidates.length),metric('identity','号次',candidates.filter(c=>c.number!=null).length,candidates.length),metric('identity','推荐政党',candidates.filter(c=>c.party!=null).length,candidates.length),metric('identity','正式当选人',candidates.filter(c=>c.elected===true).length,cs.length),metric('identity','性别',candidates.filter(c=>c.gender!=null).length,candidates.length),metric('identity','现任身份',candidates.filter(c=>c.incumbent!=null).length,candidates.length),metric('statistics','县市完整投票统计',cs.filter(c=>Object.keys(fields).every(f=>valid(c[f]))).length,cs.length),metric('geography','分乡镇票表',0,null)],coverageNotes:['现有票表来自二手资料，票数合计不等同正式有效票；不根据得票高低擅自补当选标记。','完整候选人名录及官方票表待核。',...conflicts.map(f=>normalize(f.county)+' · '+normalize(f.candidate)+'：'+(f.otherVotes!=null?'票数 '+f.sourceVotes+' / '+f.otherVotes:'姓名异文 '+normalize(f.otherName))+'，待原表裁定。')],verificationReports:['sources/history-expansion/mayor-1989-secondary-staging.json'],earlyMayor1989:cs};
+  return {county,status:conflict?'conflict':'partial',dataStatus:'partial',verificationStatus:conflict?'conflict':'unverified',sourceState:conflict?'conflict':'unverified',contests:cs.length,candidates:candidates.length,towns:0,townRows:0,metrics:[metric('coverage','已取得次级来源票表县市',cs.length,all?21:1),metric('coverage','已存候选人',candidates.length,null),metric('core','已存候选人票数',candidates.filter(c=>valid(c.votes)).length,candidates.length),metric('identity','号次',candidates.filter(c=>c.number!=null).length,candidates.length),metric('identity','推荐政党',candidates.filter(c=>c.party!=null).length,candidates.length),metric('identity','正式当选人',candidates.filter(c=>c.elected===true).length,cs.length),metric('identity','性别',candidates.filter(c=>c.gender!=null).length,candidates.length),metric('identity','现任身份',candidates.filter(c=>c.incumbent!=null).length,candidates.length),metric('statistics','县市完整投票统计',cs.filter(c=>Object.keys(fields).every(f=>valid(c[f]))).length,cs.length),metric('geography','分乡镇票表',0,null)],coverageNotes:['现有票表来自二手资料，票数合计不等同正式有效票；不根据得票高低擅自补当选标记。','完整候选人名录及官方票表待核。',...conflicts.map(f=>normalize(f.county)+' · '+normalize(f.candidate)+'：'+(f.otherVotes!=null?'票数 '+f.sourceVotes+' / '+f.otherVotes:'姓名异文 '+normalize(f.otherName))+'，待原表裁定。')],verificationReports:['sources/history-expansion/mayor-1989-secondary-staging.json'],earlyMayor1989:cs,earlyAuditGaps:all?[]:conflicts.map(f=>({field:f.otherVotes!=null?'votes':'candidate_name',id:'1989-mayor:'+f.candidate,name:normalize(f.candidate),status:'conflict',source:'sources/history-expansion/mayor-1989-secondary-staging.json',note:normalize(f.candidate)+'：'+(f.otherVotes!=null?'原暂存 '+f.sourceVotes+'／另一来源 '+f.otherVotes+'票':'原暂存 '+normalize(f.candidate)+'／另一来源 '+normalize(f.otherName))+'；逐人原表待核，不覆盖已存结果。'}))};
  }
  const counties=snapshot.contests.map(c=>entry(countyKey(normalize(c.county),year),[c]));
  for(const county of ['台北市','原高雄市','金门县','连江县'])counties.push({county,status:'na',dataStatus:'na',verificationStatus:'na',reason:'不在已确认的1989年21县市长定期选举范围内。'});
@@ -1326,6 +1326,7 @@ function appendTaipei1989Turnout(out,p,t){
  const fail=()=>{throw Error('1989台北市议员实投人数核验失败')},r=p?.printedRecord,c=t?.city_open_data,sum=(xs,f)=>xs.reduce((n,x)=>n+f(x),0);
  if(out.office!=='council'||out.year!==1989||p.electionDate!=='1989-12-02'||p.office!=='council'||p.county!=='臺北市'||p.term!==6||p.sources?.commission?.sha256!=='24db1c925111f2310cd87c3f3ef94333e65caf7c0aab4cbda98b87ad533a61b6'||r?.ballotsCastReported!==1215160||r.ballotsCastReported!==sum(t.districts,d=>d.secondary_comparison_only.actual_ballots_cast)||r.registeredReported!==1753983||r.registeredReported-c.registered!==78||c.city_stat_turnout_numerator-r.ballotsCastReported!==38||r.electedCouncillors!==51||r.validVotes!==null||r.invalidVotes!==null||r.turnoutPctReported!==69.28||r.termRaw!=='第六屆立委')fail();
  const e=out.counties.find(x=>x.county==='台北市');if(!e)fail();const evidence={actualBallotsCast:r.ballotsCastReported,reportedRegistered:r.registeredReported,otherRegistered:c.registered,otherTurnoutNumerator:c.city_stat_turnout_numerator,registeredConflict:78,numeratorDifference:38,issuedNotCast:null,validVotes:null,invalidVotes:null,originalImageReopenedByReviewer:false,source:taipei1989TurnoutPath};
+ e.earlyAuditGaps=[...(e.earlyAuditGaps||[]),{field:'registered_voters',id:'1989-taipei-council-registered',status:'conflict',source:taipei1989TurnoutPath,note:'市选委会1,753,983／市主计1,753,905，差78；选举人数口径待核。'},{field:'ballots_cast',id:'1989-taipei-council-numerator',status:'conflict',source:taipei1989TurnoutPath,note:'市选委会实投1,215,160已收录，市主计投票率分子1,215,198，差38；仅统计口径待核，不覆盖已核实投票人数。'}];
  for(const v of [e,out.all]){v.taipei1989TurnoutEvidence=evidence;v.sourceConflictNote=[v.sourceConflictNote,'台北市选举人数两官方来源相差78；统计分子与选委会实际投票相差38，原因待核。'].filter(Boolean).join('；');addArchiveReview(v,[{group:'statistics',label:'台北市选委会实投人数原表核验',complete:1,total:1}],'市选委会市议员概况表实投1,215,160，与原五区二手合计一致；登记人数1,753,983／1,753,905并列，不反推有效无效票或已领未投。原图由研究转录，主聊天交叉核验。',[taipei1989TurnoutPath],{title:'1989台北市议员实际投票统计',headers:['项目','来源原值'],rows:[['选委会投票人数',r.ballotsCastReported],['选委会选举人数',r.registeredReported],['市主计选举人数',c.registered],['市主计投票率分子',c.city_stat_turnout_numerator]],links:[['市选委会原表',p.sources.commission.url]]});}
  return out;
 }
@@ -1353,6 +1354,7 @@ function council1989Coverage(k,t,proof){
  const row=(county,metrics,notes,paths,details)=>({county,status:'conflict',dataStatus:'partial',verificationStatus:'conflict',sourceState:'conflict',rosterVerified:false,contests:0,candidates:0,towns:0,townRows:0,metrics,coverageNotes:notes,verificationReports:paths,city1989Evidence:details});
  const a=row('原高雄市',[m('coverage','原高雄市历史票表选区',6,6),m('core','原高雄市历史原印候选票表',94,94),m('identity','原高雄市原印性别',94,94),m('identity','原高雄市当选姓名独立核验',43,43),m('statistics','原高雄市市级四项独立统计',2,4)],['原高雄市6区94名原印候选人，43名当选姓名与市议会名册相符（女性6名）。两处票数及两处姓名异文未裁定；原印党籍不是正式推荐。法定席额、妇保数、分区统计和边界待核。'],[kaohsiungCity1989Path,city1989RosterPath],{kind:'kaohsiung',record:k,proof});
  const b=row('台北市',[m('coverage','台北市原志选区及法定名额',5,5),m('identity','台北市原志当选姓名及性别',51,51),m('coverage','台北市原志妇女保障名额',5,5),m('core','台北市逐人票表原件核验（已存二手100行）',0,100),m('statistics','北投区四项独立投票统计',4,4)],['台北市5区51名当选、6个妇女保障名额、16个当时行政区有市志证据。公布投票总量1,215,198与二手实际投票1,215,160相差38，不推定归因。二手100人号次票数党派不进入正式票表；北投仅为该区。'],[taipeiCity1989Path],{kind:'taipei',record:t});
+ a.earlyAuditGaps=cf.map(x=>({field:x.field,id:'1989-kaohsiung-city-council:'+x.district_no+':'+x.candidate_no,district:'第'+x.district_no+'选区',name:kc.find(c=>c.district_no===x.district_no&&c.candidate_no===x.candidate_no).name_as_printed,status:'conflict',source:kaohsiungCity1989Path,note:'第'+x.district_no+'区'+x.candidate_no+'号，原印 '+x.official_hosted_historical_transcription+'／二手 '+x.secondary_reproduced_original_claim+'；原件待核，未裁定。'}));
  return {office:'council',year:1989,all:row('全部地区',[m('coverage','当批两市档案',2,2),...b.metrics,...a.metrics],['当批仅台北市和原高雄市；与1990年1月20日省辖县市议员分开。资料收录不等于完整核验，不以现代边界替代。',...b.coverageNotes,...a.coverageNotes],[...b.verificationReports,...a.verificationReports],null),counties:[b,a]};
 }
 const nantou1990ResearchPath='sources/history-expansion/research/1990-nantou-yunlin/nantou-1990-council.json';
@@ -1485,7 +1487,7 @@ function kaohsiungCouncil1990Coverage(a,normalize=defaultNorm){
   groups:ds.map(d=>({...d,towns_as_printed:[],candidates:d.candidates.map(c=>({...c,name:normalize(c.name),
     name_as_printed:normalize(c.name_as_printed),party_cell_as_printed:c.party_cell_as_printed===null?null:normalize(c.party_cell_as_printed),
     party_cell_resolved:c.party_cell_resolved===null?null:normalize(c.party_cell_resolved)}))}))};
- return {county:'原高雄县',status:'conflict',dataStatus:'partial',verificationStatus:'conflict',sourceState:'conflict',rosterCountVerified:true,contests:10,candidates:116,townRows:0,towns:0,candidateArchive,
+ return {county:'原高雄县',status:'conflict',dataStatus:'partial',verificationStatus:'conflict',sourceState:'conflict',rosterCountVerified:true,contests:10,candidates:116,townRows:0,towns:0,candidateArchive,earlyAuditGaps:desc.map(c=>({field:'elected',id:'1990-kaohsiung-county-council:'+c.district+':'+c.number,district:'第'+c.district+'选区',name:normalize(c.name),status:'conflict',source:kaohsiungCouncil1990Path,note:normalize(c.name)+' '+c.votes+'票；原印当选 '+(c.printed_elected?'是':'否')+'／议会同届在席名录 '+(c.seated_roster?'有':'无')+'；正式当选公告待核，不以任内名录替代。'})),
   metrics:[metric('coverage','原清册已录选区号',10,10),metric('core','官方候选人得票',116,116),metric('identity','候选人姓名、号次及性别',116,116),metric('identity','能释读的原印政党栏（不等于推荐）',102,116),metric('identity','明示推荐政党',31,116),metric('identity','已记原表当选标记（未裁定2人）',116,116),metric('identity','无冲突的逐人当选状态',114,116),metric('identity','原表妇女保障当选人（不等于法定名额）',2,null),metric('statistics','选区四项独立统计',0,10)],
   coverageNotes:['1990-01-20 原高雄县选委会清册印548–557，两份扫描为同一原件。10区116人得票合计510,665，不作为独立有效票。原表仅列区号，未用后届边界推本届。','原表有53人标当选，议会在席名录也是53人；第3区第7号张汉清6033票在扫描标否、列于议会名录，第8号张志锭2184票标是、不在议会名单。保留原印和议会差异，两人当选待决，不按排名推翻原件。','原印第10区第3号赵树宝按议会同届名录展示赵树寰，留存异文。第3区蔡李美灵、第5区王丽花原表标保障名额当选，不能由此推法定保障名额。','政党栏按原印区分推荐、党籍、无、空白和同前；同区可释读的同前才继承，跨区或承接空白的同前不猜。尚无分乡镇票或投票概况，不开地图。'],verificationReports:[kaohsiungCouncil1990Path]};
 }
@@ -2387,14 +2389,14 @@ function appendAssembly1991PingtungKaohsiung(out,proof,stages,norm=defaultNorm){
   const e=out.counties.find(x=>x.county===countyKey(norm(county),1991)),xs=rs.filter(x=>x.county===county),vs=xs.filter(x=>x.name_status!=='exact'),rec=xs.filter(x=>x.formal_recommendation_as_printed!==null),no=xs.filter(x=>x.party_status==='printed_no_party_entry');
   if(!e||xs.length!==n||e.bulletinRegistrationRecords||e.centralThreeBulletinRecords||e.westBulletinRecords||e.tainanBulletinRecords||e.stagedInventory?.rosterRows!==n||e.stagedInventory?.regionalDistricts!==2)fail();
   e.southBulletinRecords=n;
-  addArchiveReview(e,[m('identity','公报登记姓名号次一致',n-vs.length,n),m('identity','公报原印性别',n,n),m('identity','公报明确登记推荐',rec.length,n)],'当届公报登记'+n+'人，明确推荐'+rec.length+'人，原印无'+no.length+'人；空白不推断。登记证据不是最终票表。',[assembly1991PingtungKaohsiungPath],{title:'1991年当届屏东及原高雄市区域代表公报',headers:['选区','号次','公报原印姓名','暂存票表姓名','性别','原印党籍栏','明确登记推荐','姓名核验'],rows:xs.map(x=>['第'+x.district_number+'选区',x.ballot_number,x.name_as_printed,x.existing_name,x.gender_as_printed,x.party_as_printed===null?'原印空白（待核）':norm(x.party_as_printed),x.formal_recommendation_as_printed===null?null:norm(x.formal_recommendation_as_printed),x.name_status==='exact'?'一致':'字形异文待核']),links:links(xs)});
+  addArchiveReview(e,[m('identity','公报登记姓名号次一致（含已裁定字形）',n,n),m('identity','公报原印性别',n,n),m('identity','公报明确登记推荐',rec.length,n)],'当届公报登记'+n+'人，明确推荐'+rec.length+'人，原印无'+no.length+'人；空白不推断。登记证据不是最终票表。',[assembly1991PingtungKaohsiungPath],{title:'1991年当届屏东及原高雄市区域代表公报',headers:['选区','号次','公报原印姓名','暂存票表姓名','性别','原印党籍栏','明确登记推荐','姓名核验'],rows:xs.map(x=>['第'+x.district_number+'选区',x.ballot_number,x.name_as_printed,x.existing_name,x.gender_as_printed,x.party_as_printed===null?'原印空白（待核）':norm(x.party_as_printed),x.formal_recommendation_as_printed===null?null:norm(x.formal_recommendation_as_printed),x.name_status==='exact'?'一致':'同人字形异文已裁定']),links:links(xs)});
   if(e.verificationStatus==='unverified')e.verificationStatus='partial';
-  if(vs.length){e.status='conflict';e.verificationStatus='conflict';e.sourceConflictReference=assembly1991PingtungKaohsiungPath;e.sourceConflictNote=[e.sourceConflictNote,'屏东第2区8号曹啓鴻／曹啟鴻，后者有后期官方履历佐证，保留公报原字及现用值。'].filter(Boolean).join('；');}
+  if(vs.length){e.coverageNotes.push('屏东第2区8号曹啓鴻／曹啟鴻为同号同人字形异文，后者有后期官方履历佐证；保留公报原字及现用值，不再作为未裁定冲突。');}
   if(county==='高雄市')addArchiveReview(e,[m('geography','当届公报选区原称',2,2)],'第一区原称北区、第二区原称南区；名称证据不是选区组成或几何边界。',[assembly1991PingtungKaohsiungPath],{title:'1991年原高雄市选区原称',headers:['选区','原印名称'],rows:dd.map(x=>[x.district_number,norm(x.designation_as_printed)]),links:links(dd)});
  }
  out.all.southBulletinRecords=50;
- addArchiveReview(out.all,[m('identity','屏东及原高雄市公报姓名号次一致',49,50),m('identity','屏东及原高雄市公报原印性别',50,50),m('identity','屏东及原高雄市公报明确登记推荐',42,50)],'新增屏东及原高雄市四区50条公报登记证据（5女45男）；42条明确推荐、3条原印无、5条空白。屏东一处字形异文保留；原高雄市两区原称不当作边界。',[assembly1991PingtungKaohsiungPath]);
- out.all.status='conflict';out.all.verificationStatus='conflict';out.all.sourceConflictNote=[out.all.sourceConflictNote,'屏东第2区8号曹啓鴻／曹啟鴻字形异文'].filter(Boolean).join('；');
+ addArchiveReview(out.all,[m('identity','屏东及原高雄市公报姓名号次一致（含已裁定字形）',50,50),m('identity','屏东及原高雄市公报原印性别',50,50),m('identity','屏东及原高雄市公报明确登记推荐',42,50)],'新增屏东及原高雄市四区50条公报登记证据（5女45男）；42条明确推荐、3条原印无、5条空白。屏东一处字形异文保留；原高雄市两区原称不当作边界。',[assembly1991PingtungKaohsiungPath]);
+ out.all.coverageNotes.push('屏东第2区8号曹啓鴻／曹啟鴻同人字形异文已裁定，原文保留；全域其他冲突不受影响。');
  return out;
 }
 
@@ -3520,6 +3522,7 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
   const columns=report?.columns||[],idx=Object.fromEntries(columns.map((k,i)=>[k,i]));
   const readable=Array.isArray(report?.issues)&&['year','office','county','status','fields','district','note','source','electorate'].every(k=>Number.isInteger(idx[k]));
   const findings=readable?report.issues.filter(r=>Number(r[idx.year])===Number(year)&&r[idx.office]===office&&String(r[idx.fields]).startsWith('geographic_')).map(r=>({county:r[idx.county],district:r[idx.district],electorate:r[idx.electorate],status:r[idx.status],field:r[idx.fields],note:r[idx.note],source:r[idx.source]})):[];
+  const scopedConflicts=readable&&Number.isInteger(idx.conflictScope)?report.issues.filter(r=>Number(r[idx.year])===Number(year)&&r[idx.office]===office&&r[idx.status]==='conflict'):null;
   const scopes=(report?.geographicCorrespondence?.scannedScopes||[]).filter(s=>Number(s.year)===Number(year)&&s.office===office);
   const key=c=>countyKey(defaultNorm(c),Number(year));
   const attach=(entry,all=false)=>{
@@ -3532,6 +3535,7 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
     if(conflict){out.status='conflict';out.verificationStatus='conflict';if(subset.some(f=>['geographic_parent_child_totals','geographic_duplicate_profile','geographic_scope_mismatch'].includes(f.field)))out.dataStatus='conflict'}
     else if(subset.length){if(entry.verificationStatus==='verified')out.verificationStatus='partial';if(entry.status==='recorded')out.status='partial_verified'}
    }
+   if(scopedConflicts){const rows=scopedConflicts.filter(r=>all||key(r[idx.county])===key(entry.county));out.conflictBreakdown={core:rows.filter(r=>r[idx.conflictScope]==='core').length,ancillary:rows.filter(r=>r[idx.conflictScope]==='ancillary').length};out.conflictScope=out.conflictBreakdown.core?'core':out.conflictBreakdown.ancillary?'ancillary':out.status==='conflict'?'unclassified':null;}
    return out;
   };
   return {...result,all:attach(result.all,true),counties:(result.counties||[]).map(e=>attach(e))};
@@ -3867,7 +3871,29 @@ function assemblyLegalQuota(result,q,regional,list,minority,norm=defaultNorm){
     const ds=r.districts.filter(d=>key(d.county)===e.county),cs=ds.flatMap(d=>d.candidates),conflict=p.counties.find(c=>key(c.county)===e.county)?.incumbentConflict;
     quota(e,ds,'regional');
     add(e,'gender','区域候选人性别（已存值）',cs.filter(c=>['男','女'].includes(c.gender)).length,cs.length);
-    const complete=ds.reduce((n,d)=>n+d.candidates.filter(c=>{const k=d.code+':'+c.number,v=city.get(k);return v?typeof v.value==='boolean':resolved.has(k)||(!conflict&&typeof c.incumbent==='boolean');}).length,0); const state=conflict||ds.some(d=>d.candidates.some(c=>city.get(d.code+':'+c.number)?.value===null))?'conflict':'unverified';
+    const complete=ds.reduce((n,d)=>n+d.candidates.filter(c=>{const k=d.code+':'+c.number,v=city.get(k);return v?typeof v.value==='boolean':resolved.has(k)||(!conflict&&typeof c.incumbent==='boolean');}).length,0);
+    // The historical mirror flag describes the original discrepancy, not its current adjudication state.
+    // Reconcile only elected-member aggregates against individually accepted evidence; never infer
+    // the remaining candidates' incumbency from a closed aggregate.
+    const profile=p.counties.find(c=>key(c.county)===e.county);
+    const currentElected=ds.reduce((n,d)=>n+d.candidates.filter(c=>c.elected&&(city.has(d.code+':'+c.number)?city.get(d.code+':'+c.number).value===true:resolved.has(d.code+':'+c.number)||c.incumbent===true)).length,0);
+    const cityPending=ds.some(d=>d.candidates.some(c=>city.get(d.code+':'+c.number)?.value===null));
+    const aggregateClosed=!!conflict&&currentElected===profile.nccu.incumbent;
+    const state=(conflict&&!aggregateClosed)||cityPending?'conflict':'unverified';
+    if(conflict){
+     e.incumbencyAggregateReview={original:profile.mirror.incumbent,reference:profile.nccu.incumbent,afterAdjudication:currentElected,status:aggregateClosed?'reconciled':'unresolved',source:'sources/history-expansion/national-assembly-1996-nccu-elected-profile-review.json'};
+     if(aggregateClosed){
+      e.coverageNotes.push('当选人现任汇总差额已由逐人证据裁定闭合：'+currentElected+'／'+profile.nccu.incumbent+'；原镜像异文留档，其他候选人仍待独立核实。');
+      if(!cityPending&&!e.sourceConflictNote&&e.status==='conflict'&&e.verificationStatus==='conflict'){
+       e.status='core';e.verificationStatus='partial';e.sourceState='archive_checked';
+      }
+     }
+    }
+    // A separate local minority name/return ambiguity remains in Hsinchu City.
+    if(e.county===key('新竹市')&&e.coverageNotes.some(t=>t.includes('77票暂不归属'))){
+     e.status='conflict';e.verificationStatus='conflict';e.sourceState='conflict';
+     e.sourceConflictNote='新竹市少数民族地方票77票姓名异文待核；区域当选人现任汇总已闭合。';
+    }
     add(e,'incumbent_at_election','区域候选人现任（含逐人证据裁定）',complete,cs.length,'identity',state);
     const metric=e.metrics.find(m=>m.key==='incumbent_at_election');if(metric)Object.assign(metric,{complete,total:cs.length,auditState:state,label:'区域候选人现任（含逐人证据裁定）'});
    }
@@ -4184,8 +4210,10 @@ if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Pr
   }
   return cache.get(key);
  }
+ function coverageStatusLabel(entry){return entry.status==='conflict'?(entry.conflictScope==='ancillary'?'附属数据冲突':entry.conflictScope==='core'?'核心数据冲突':labels[entry.status]):labels[entry.status];}
  function showDetail(entry,year,county,office){
-  detail.replaceChildren(element('h4',(entry.byElection?year+'年补选':root.HistoryLocal.yearLabel(year,office))+' · '+(['governor','provincial-council'].includes(office)&&county==='全部地区'?'台湾省':countyLabel(county,year))+' · '+labels[entry.status]));
+  detail.replaceChildren(element('h4',(entry.byElection?year+'年补选':root.HistoryLocal.yearLabel(year,office))+' · '+(['governor','provincial-council'].includes(office)&&county==='全部地区'?'台湾省':countyLabel(county,year))+' · '+coverageStatusLabel(entry)));
+  if(entry.conflictBreakdown&&(entry.conflictBreakdown.core||entry.conflictBreakdown.ancillary))detail.append(element('p','未解除审计问题：核心数据冲突 '+entry.conflictBreakdown.core+' 项；附属数据冲突 '+entry.conflictBreakdown.ancillary+' 项。原始异文及裁定证据仍保留。','data-help'));
   if(['error','na','missing','unknown'].includes(entry.status)&&!entry.contests&&!entry.countyRows&&!entry.townRows&&!entry.metrics?.length){
    detail.append(element('p',entry.status==='unknown'?(entry.reason||(entry.byElection?'目录尚未确认，不等于未举行。':'尚无对应记录或明确覆盖声明。')):entry.status==='error'?'资料读取失败，不作为缺档统计。':entry.status==='na'?(entry.reason||'当届未举行此类选举。'):'已确认应有选举结果，但当前未收录。'));return;
   }
@@ -4669,7 +4697,7 @@ if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Pr
   const body=element('tbody');
   for(const county of names){
    const tr=element('tr');tr.append(element('th',countyLabel(county,ys[0])==='所有县市'?(['governor','provincial-council'].includes(office)?'台湾省':'所有县市'):isJointKinma(county)?countyLabel(county,ys[0]):county));
-   ys.forEach((y,i)=>{const cell=matrixEntry(results[i],county,y,office),td=element('td'),caption=labels[cell.status],b=element('button',caption);b.type='button';b.title='收录：'+({complete:'齐全',core_complete:'已知场次核心齐全，目录待核',partial:'有缺项',missing:'缺档',unknown:'待核定',conflict:'冲突'}[cell.dataStatus]||caption)+'；核验：'+({verified:'通过',contest_verified:'已知场次原表核验通过',partial:'部分通过',unverified:'待核验',conflict:'冲突',provisional:'待完整核验'}[cell.verificationStatus]||caption);if(cell.directoryUnknown)b.title=cell.reason;b.dataset.coverageStatus=cell.status;if(cell.byRecords){const missing=cell.byRecords.filter(r=>r.tickets==='pending').length;b.dataset.byMissingCount=String(missing);if(missing){b.title+='；'+missing+'场候选人票表待补';b.setAttribute('data-by-has-missing','true')}}b.setAttribute('aria-label',countyLabel(county,y)+' '+yearLabel(y)+' '+caption);b.onclick=()=>showDetail(cell,y,county,office);td.append(b);tr.append(td)});
+   ys.forEach((y,i)=>{const cell=matrixEntry(results[i],county,y,office),td=element('td'),caption=coverageStatusLabel(cell),b=element('button',caption);b.type='button';b.title='收录：'+({complete:'齐全',core_complete:'已知场次核心齐全，目录待核',partial:'有缺项',missing:'缺档',unknown:'待核定',conflict:'冲突'}[cell.dataStatus]||caption)+'；核验：'+({verified:'通过',contest_verified:'已知场次原表核验通过',partial:'部分通过',unverified:'待核验',conflict:'冲突',provisional:'待完整核验'}[cell.verificationStatus]||caption);if(cell.directoryUnknown)b.title=cell.reason;b.dataset.coverageStatus=cell.status;if(cell.byRecords){const missing=cell.byRecords.filter(r=>r.tickets==='pending').length;b.dataset.byMissingCount=String(missing);if(missing){b.title+='；'+missing+'场候选人票表待补';b.setAttribute('data-by-has-missing','true')}}b.setAttribute('aria-label',countyLabel(county,y)+' '+yearLabel(y)+' '+caption);b.onclick=()=>showDetail(cell,y,county,office);td.append(b);tr.append(td)});
    body.append(tr);
   }
   table.append(body);host.replaceChildren(table);if(!names.length)host.append(element('p',isBy?'没有符合筛选条件的补选记录。':'没有符合筛选条件的记录。'));

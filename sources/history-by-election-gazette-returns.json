@@ -22017,16 +22017,16 @@
     "result_source_status": "secondary-primary-pending",
     "turnout_source": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199604/pb19960422_01.jpg",
     "partial_turnout": {
-      "status": "secondary-derived-valid-primary-pending",
+      "status": "secondary-primary-pending",
       "electorate": 59837,
-      "ballots": null,
+      "ballots": 29582,
       "valid": 29315,
-      "invalid": null,
-      "reportedTurnoutPercent": null,
+      "invalid": 267,
+      "reportedTurnoutPercent": 49.44,
       "sources": [
         "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199604/pb19960422_01.jpg"
       ],
-      "notes": "同期报道的选民数；实投、有效及无效票和投票率待原表。 2026-12-09：现有全部候选票精确相加，暂存有效票计算值29315；非正式投票统计原表，不关闭投票概况任务，不反推实投或无效票。沿用已采纳同期中央社转录；本轮原扫描和转载正文未重新取得，仅检索到同日报纸目录。",
+      "notes": "同期报道的选民数；实投、有效及无效票和投票率待原表。 2026-12-09：现有全部候选票精确相加，暂存有效票计算值29315；非正式投票统计原表，不关闭投票概况任务，不反推实投或无效票。沿用已采纳同期中央社转录；本轮原扫描和转载正文未重新取得，仅检索到同日报纸目录。 2026-12-09：研究PR #565重读同一报纸原扫描，实投29582及原印49.44%，无效267由实投减既存有效票精确推导。主聊天未能重新打开原扫描，核对原研究#422同档SHA-256一致、候选票、分母与比率闭合。仅暂存次级统计，正式投开票清册仍待核。",
       "validSource": {
         "method": "sum_complete_candidate_votes",
         "source": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199604/pb19960422_01.jpg",
@@ -22036,9 +22036,19 @@
         ],
         "scope": "same election and existing count version; secondary returns, primary pending",
         "primaryVerified": false
-      }
+      },
+      "fieldProvenance": {
+        "electorate": "cna-reported-exact",
+        "ballots": "cna-reported-exact-research-transcription",
+        "valid": "sum-complete-candidate-votes",
+        "invalid": "derived-exact-ballots-minus-valid",
+        "reportedTurnoutPercent": "cna-reported-rounded-and-reproduced"
+      },
+      "evidenceReport": "sources/history-expansion/research/1996-yilan-city-mayor-by-election-turnout/evidence.json",
+      "sourceSha256": "9d4d835041d40d0835c81145c314b8aa4670a0564c64ab309d970f9ca3dfdbeb",
+      "mainIndependentVisualReview": false
     },
-    "source_notes": "市公所历任表、历史年表确认补选及当选者；同期中央社报道两人票数，党部新闻交叉核对提名。号次、正式原票表和公告待核，不推算投票人数或无效票。 2026-12-09：补存次级候选票合计29315（正式有效票原表待核），不变更候选票及当选。沿用已采纳同期中央社转录；本轮原扫描和转载正文未重新取得，仅检索到同日报纸目录。",
+    "source_notes": "市公所历任表、历史年表确认补选及当选者；同期中央社报道两人票数，党部新闻交叉核对提名。号次、正式原票表和公告待核，不推算投票人数或无效票。 2026-12-09：补存次级候选票合计29315（正式有效票原表待核），不变更候选票及当选。沿用已采纳同期中央社转录；本轮原扫描和转载正文未重新取得，仅检索到同日报纸目录。 2026-12-09：#565补存次级实投29582、原印投票率49.44%及推导无效267；正式turnout仍为null，原始公告与票表待核。",
     "research_evidence": {
       "source_report": "sources/history-expansion/research/yilan-city-mayor-1996-by-election/evidence.json",
       "research_pr": 422,

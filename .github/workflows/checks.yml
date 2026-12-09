@@ -123,6 +123,10 @@ jobs:
           node-version: '22'
       - name: Rescan historical data completeness
         run: python3 scripts/audit_data_completeness.py
+      - name: Rebuild regular election backlog and conflict scope
+        run: |
+          node scripts/build_data_backfill_priority.cjs
+          node scripts/build_backfill_task_library.cjs
       - name: Rescan independent by-election backlog
         run: node scripts/build_by_election_backfill_queue.cjs
       - name: Verify historical boundary provenance
@@ -139,6 +143,9 @@ jobs:
           name: data-completeness
           path: |
             reports/data-completeness.*
+            reports/core-aggregate-completeness-20261202.json
+            reports/data-backfill-priority.json
+            reports/backfill-task-library.*
             reports/by-election-completeness.json
             reports/by-election-backfill-queue.*
           if-no-files-found: error

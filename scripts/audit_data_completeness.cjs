@@ -65,7 +65,7 @@ for(const office of ['mayor','council','township','president','legislative',...E
   }
   if(C.isEarlyLocalCycle(office,year)){
    const r=await C.loadEarlyLocalCoverage(office,year,norm,fetcher);
-   const issues=r.counties.flatMap(c=>(c.earlyAuditGaps||[]).map(g=>({year,office,electorate:'',level:'county',county:c.county,district:g.district||'',id:g.field,name:'',status:g.status||'unverified',fields:g.field,source:g.source,note:g.note})));
+   const issues=r.counties.flatMap(c=>(c.earlyAuditGaps||[]).map(g=>({year,office,electorate:'',level:'county',county:c.county,district:g.district||'',id:g.id||g.field,name:g.name||'',status:g.status||'unverified',fields:g.field,source:g.source,note:g.note})));
    reports.push({issues,coverage:[]});baselineAll.push({year,...r.all});results.push(r);continue;
   }
   const snapshot=office==='president'?await P.load(year,fetcher):office==='legislative'?await G.load(year,fetcher):year===2026?published2026:year===2022?L.reconcile2022Council(await json('assets/history-2022.json'),await json('assets/history-council-districts-2022.json'),norm):await L.loadCycle(year,office,fetcher);
@@ -105,10 +105,11 @@ const good=s=>['core','recorded','na'].includes(s);
 for(const [office,table] of Object.entries(matrix.offices))for(let i=0;i<table.years.length;i++){
  const c=table.all[i],prev=table.baselineAll[i],year=table.years[i];
  aggregateBefore[prev.status]=(aggregateBefore[prev.status]||0)+1;aggregateAfter[c.status]=(aggregateAfter[c.status]||0)+1;
- aggregateRows.push({office,year,scope:'所有县市',before:prev.status,status:c.status,rosterVerified:c.rosterVerified,composedCountyRoster:!!c.composedCountyRoster,source:c.sourceReference||null,conflictNote:c.sourceConflictNote||'',coverageGaps:(c.metrics||[]).filter(x=>x.group==='coverage'&&(!Number.isInteger(x.total)||x.complete<x.total)),coreGaps:(c.metrics||[]).filter(x=>x.group==='core'&&x.complete<x.total),otherGaps:(c.metrics||[]).filter(x=>x.group!=='core'&&x.group!=='coverage'&&x.complete<x.total),conflicts:(c.verificationChecks||[]).filter(x=>!x.passed&&x.actual!=null).map(x=>({county:x.county,kind:x.kind,expected:Array.isArray(x.expected)?x.expected.length+' records':x.expected,actual:Array.isArray(x.actual)?x.actual.length+' records':x.actual,source:x.source})),geographicConflicts:(c.geographicCorrespondence?.findings||[]).filter(x=>x.status==='conflict'),countyBlockers:table.rows.filter(r=>!good(r.years[i].status)).map(r=>({county:r.county,status:r.years[i].status}))});
+ aggregateRows.push({office,year,scope:'所有县市',before:prev.status,status:c.status,conflictScope:c.conflictScope||null,conflictBreakdown:c.conflictBreakdown||null,rosterVerified:c.rosterVerified,composedCountyRoster:!!c.composedCountyRoster,source:c.sourceReference||null,conflictNote:c.sourceConflictNote||'',coverageGaps:(c.metrics||[]).filter(x=>x.group==='coverage'&&(!Number.isInteger(x.total)||x.complete<x.total)),coreGaps:(c.metrics||[]).filter(x=>x.group==='core'&&x.complete<x.total),otherGaps:(c.metrics||[]).filter(x=>x.group!=='core'&&x.group!=='coverage'&&x.complete<x.total),conflicts:(c.verificationChecks||[]).filter(x=>!x.passed&&x.actual!=null).map(x=>({county:x.county,kind:x.kind,expected:Array.isArray(x.expected)?x.expected.length+' records':x.expected,actual:Array.isArray(x.actual)?x.actual.length+' records':x.actual,source:x.source})),geographicConflicts:(c.geographicCorrespondence?.findings||[]).filter(x=>x.status==='conflict'),countyBlockers:table.rows.filter(r=>!good(r.years[i].status)).map(r=>({county:r.county,status:r.years[i].status}))});
 }
 for(const table of Object.values(matrix.offices))delete table.baselineAll;
-const agg={schemaVersion:1,revision:matrix.revision,scope:'所有县市',before:aggregateBefore,after:aggregateAfter,rows:aggregateRows};
+const conflictScopeCounts={core:0,ancillary:0,unclassified:0};for(const r of aggregateRows)if(r.status==='conflict')conflictScopeCounts[r.conflictScope||'unclassified']++;
+const agg={schemaVersion:1,revision:matrix.revision,scope:'所有县市',before:aggregateBefore,after:aggregateAfter,conflictScopeCounts,rows:aggregateRows};
 await fs.writeFile(path.join(root,'reports/core-aggregate-completeness-20261202.json'),JSON.stringify(agg,null,2)+'\n');
 console.log('AGGREGATE_COVERAGE '+JSON.stringify({before:aggregateBefore,after:aggregateAfter,remaining:aggregateRows.filter(r=>!good(r.status)).map(r=>({office:r.office,year:r.year,status:r.status,rosterVerified:r.rosterVerified,coreGaps:r.coreGaps.map(x=>[x.key,x.complete,x.total]),countyBlockers:r.countyBlockers.length,conflictNote:r.conflictNote}))}));
 // Full external record arrays live once in the evidence file. The generated
@@ -151,6 +152,13 @@ out.json=JSON.stringify(result,null,2)+'\n';out.md+='\n另列台湾省议员已�
 await fs.writeFile(path.join(root,'reports/provincial-council-by-election-completeness.json'),JSON.stringify(provincialSpecialized,null,2)+'\n');
 // The standalone by-election generator owns its report and task queue.
 await fs.writeFile(path.join(root,'reports/data-completeness.matrix.json'),JSON.stringify(matrix,null,2)+'\n');
+ // Keep the county-level outstanding list on the same audited revision.
+ const remaining=[];
+ for(const [office,table] of Object.entries(matrix.offices))for(const row of table.rows)for(const cell of row.years){
+  if(['core','recorded','na'].includes(cell.status))continue;
+  remaining.push({office,county:row.county,year:cell.year,status:cell.status,conflictScope:cell.conflictScope||null,coreGaps:(cell.metrics||[]).filter(x=>x.group==='core'&&x.complete<x.total).map(x=>[x.key||null,x.complete,x.total]),rosterVerified:cell.rosterVerified??null});
+ }
+ await fs.writeFile(path.join(root,'reports/core-completeness-remaining-20261202.json'),JSON.stringify({revision:matrix.revision,remaining},null,2)+'\n');
 console.log('Administrative coverage matrix: '+JSON.stringify(Object.fromEntries(Object.entries(matrix.offices).map(([k,v])=>[k,v.counts]))));
 await fs.mkdir(path.join(root,'reports'),{recursive:true});for(const [ext,data] of Object.entries(out))await fs.writeFile(path.join(root,'reports/data-completeness.'+ext),data);
 console.log(JSON.stringify({counts:result.counts,errors:result.errors},null,2));if(result.errors.length)process.exitCode=2;

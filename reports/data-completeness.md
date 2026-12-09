@@ -1,14 +1,21 @@
 # 数据完整性审计
 
-数据基准：`ec3fbd992052dd682d0fff3ab248fe55765821d7`。行数为任务记录数，非缺失候选人总数。
+数据基准：`cb81d56577826254f574bc247d81a725b7842d08`。行数为任务记录数，非缺失候选人总数。
 
 ## 状态
 
-- unverified: 801
-- conflict: 76
+- conflict: 65
+- unverified: 811
 - missing: 1063
 - partial: 239
 - not_applicable: 6
+
+## 未裁定冲突分型
+
+- 核心数据冲突（含尚未细分或混合冲突）：44
+- 附属数据冲突：21
+
+两项相加等于 conflict；不重复计数。原始异文留档，已裁定项不应继续作为活跃冲突。
 
 ## 字段
 
@@ -18,24 +25,26 @@
 - party: 176
 - source_verification: 146
 - council_town_returns: 134
-- ballots_cast: 93
+- ballots_cast: 94
 - invalid_votes: 93
 - independent_roster: 78
 - town_returns: 74
-- registered_voters: 70
+- registered_voters: 71
 - historical_boundary: 63
-- source_conflict: 58
-- elected: 53
+- elected: 55
 - turnout: 49
+- source_conflict: 47
 - reserved_seats_original_notice: 45
 - direct_identity_review: 25
 - council_town_statistics: 21
-- ballot_number: 12
+- ballot_number: 11
 - town_turnout: 8
 - district_scope: 8
 - reserved_seats: 5
+- candidate_name: 4
 - minority_town_returns: 4
 - minority_turnout: 4
+- votes: 3
 - reserved_seats_mountain: 2
 - reserved_seats_plains: 2
 - regional_town_printed_vote_verification: 2
@@ -264,17 +273,3 @@
 逐场核验与待补优先级见 [补选完整度报告](by-election-completeness.json)。
 
 另列台湾省议员已发现补选 2 场，完整历史目录总量未知。专项待办见 [台湾省议员补选完整度](provincial-council-by-election-completeness.json)。
-
-
-
-## 1998年共享妇保补录与2020/2024乡镇统计审计校正（2026-11-25）
-
-- 依据2009、2014、2018年当届选举公告，校正24组、90个少数民族议员选区的共享妇女保障名额，消除86条待核实项，修正4条此前单区记录。正数共享名额不重复算入各个选区，零席共享组明确标记0。公告原始链接随数据存储。
-- 1998年花莲县平地、台东县平地及山地3组共享妇女保障名额，依据当届适用法制及历史结果注释交叉核对，新增12个选区成员记录。该年合计24个共享组成员选区及14个有来源的单区零席记录，共38条；正数共享名额仅在组层级计算，不重复分配至各成员选区。 1998年三组的总应选席次分别为7、8、5席，按1998年旧制（1–4席0名、5–14席1名、15–24席2名）各设1个共享妇女保障名额；共享名额仅记录在组层级，不分摊至每个成员选区。
-- 2008、2012、2016年各补12个跨选区乡镇投票统计，按原始投票所与选区乡镇小计双向汇总、独立候选人得票和县市四字段总数核对。
-- 中选会原始elbase/elprof镜像另恢复2004年11条及2008年3条乡镇统计，均有原始行政代码、候选人票数与县市合计验证。共新增50条乡镇统计。
-- 2020、2024年区域民代各368个乡镇市区投票概况已存于对应turnout JSON，按中选会原始elbase/elprof、乡镇候选人有效票与县市四字段总数逐项对账；本轮重新生成完整性报告，避免把已存在的乡镇统计继续列为缺失。
-
-## 优先冲突及待核事项修正（2026-11-25）
-- 2018年台北市长12区共60条重计后候选人得票取自中选会原始CSV的GitHub镜像，并与1563个投开票所逐候选人加总、四项分区统计、VoteTW重计票表及法院核定全市总票一致。原投票日记录保留在源档，55条票数修正，地图、表格、导出和审计统一采用重计版本。
-- 2004年无党团结联盟5人不分区提名排序依据中选会第339次会议及当年报道核实，未改变当选或票数。

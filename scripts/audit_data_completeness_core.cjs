@@ -178,15 +178,35 @@ function scanVerification(result,year,office,source){
  }
  return {issues,coverage:[]};
 }
+// Classification is a separate axis from the legacy conflict status. Mixed or
+// unclassified source discrepancies remain core-review blockers until narrowed.
+function classifyConflict(x){
+ if(x.status!=='conflict')return '';
+ const fields=String(x.fields||'').split(';');
+ const supplementary=new Set(['gender','incumbent_at_election','minority_incumbent','deputy_gender','turnout_arithmetic','registered_voters','ballots_cast','invalid_votes','turnout','town_turnout','council_town_statistics_reconciliation','historical_boundary','geographic_duplicate_profile','geographic_scope_mismatch']);
+ if(fields.length&&fields.every(f=>supplementary.has(f)))return 'ancillary';
+ if(x.fields==='source_conflict'){
+  // Reviewed source-specific cases; never classify from a generic note substring alone.
+  if(x.year===1990&&x.office==='council'&&x.county==='南投县'&&x.note.startsWith('1990当选性别汇总'))return 'ancillary';
+  if(x.year===1990&&x.office==='township'&&x.county==='南投县'&&x.district==='鹿谷乡'&&x.note.startsWith('鹿谷原表10949实投'))return 'ancillary';
+  if(x.year===1991&&x.office==='national-assembly'&&x.county==='云林县'&&x.note.startsWith('云林当选公告与登记公报性别异文'))return 'ancillary';
+  if(x.year===1994&&x.office==='provincial-council'&&['原台中市','原台南县','原台南市','嘉义市','屏东县'].includes(x.county)&&/未裁定的原始非现任标记冲突 [1-9]/.test(x.note)&&!x.note.includes('未裁定：'))return 'ancillary';
+  if(x.year===1996&&x.office==='national-assembly'&&x.level==='county'&&!['原台南县','原台南市','新北市／台北县','新竹市','彰化县'].includes(x.county)&&/现任数镜像/.test(x.note))return 'ancillary';
+  if(x.year===1998&&x.office==='council'&&x.county==='新竹县'&&x.note.includes('仅宝山乡选举人数留空'))return 'ancillary';
+ }
+ return 'core';
+}
 function render(reports,revision){
  const issues=reports.flatMap(r=>r.issues),coverage=reports.flatMap(r=>r.coverage),errors=reports.flatMap(r=>r.errors||[]);
  issues.sort((a,b)=>a.year-b.year||[a.office,a.electorate,a.level,a.county,a.district,a.id,a.status,a.fields].join("|").localeCompare([b.office,b.electorate,b.level,b.county,b.district,b.id,b.status,b.fields].join("|")));
  const counts={},fieldCounts={};for(const x of issues){counts[x.status]=(counts[x.status]||0)+1;if(["missing","partial","unverified","conflict"].includes(x.status))for(const f of x.fields.split(";"))fieldCounts[f]=(fieldCounts[f]||0)+1}
- const columns=["year","office","electorate","level","county","district","id","name","status","fields","source","note"],rows=issues.map(x=>columns.map(k=>x[k]??""));
- const j={schemaVersion:1,revision,counts,fieldCounts,coverage,errors,columns,issues:rows,geographicCorrespondence:reports.find(r=>r.summary?.comparableTriples!==undefined)?.summary||null,limitations:["选举人男女分项不属于产品必需数据；仅审计候选人（含副职、不分区、侨选）的逐人性别，后台已核实选举人性别资料保留但不计缺口。","扫描现有记录，不等于外部原始名册全量核对。","地图边界仅列已知问题及范围缺项，未运行所有浏览器地图。","2026已发布的暂定计票结果照常检查；未发布的正式确认及旧制独立政党票不计为缺失。","候选记录按选区计数，重复参选组合不等于独立自然人数。","未重新查阅所有官方原件；未扫描错误独立记录。","议员乡镇候选人得票及乡镇投票统计分开扫描，均不等同选区级候选人票表缺档；金门部分票表仍另列。","1994乡镇市区长逐乡镇待补清单详见 reports/1994-township-backfill-queue.json；319区为相邻届次参照名录，仍待当届公告核定。"]};
+ const conflictBreakdown={core:0,ancillary:0};
+ for(const x of issues){x.conflictScope=classifyConflict(x);if(x.conflictScope)conflictBreakdown[x.conflictScope]++;}
+ const columns=["year","office","electorate","level","county","district","id","name","status","fields","source","note","conflictScope"],rows=issues.map(x=>columns.map(k=>x[k]??""));
+ const j={schemaVersion:1,revision,counts,conflictBreakdown,fieldCounts,coverage,errors,columns,issues:rows,geographicCorrespondence:reports.find(r=>r.summary?.comparableTriples!==undefined)?.summary||null,limitations:["选举人男女分项不属于产品必需数据；仅审计候选人（含副职、不分区、侨选）的逐人性别，后台已核实选举人性别资料保留但不计缺口。","扫描现有记录，不等于外部原始名册全量核对。","地图边界仅列已知问题及范围缺项，未运行所有浏览器地图。","2026已发布的暂定计票结果照常检查；未发布的正式确认及旧制独立政党票不计为缺失。","候选记录按选区计数，重复参选组合不等于独立自然人数。","未重新查阅所有官方原件；未扫描错误独立记录。","议员乡镇候选人得票及乡镇投票统计分开扫描，均不等同选区级候选人票表缺档；金门部分票表仍另列。","1994乡镇市区长逐乡镇待补清单详见 reports/1994-township-backfill-queue.json；319区为相邻届次参照名录，仍待当届公告核定。"]};
  const q=x=>'"'+String(x??"").replaceAll('"','""')+'"';
  const csv="\ufeff"+columns.map(q).join(",")+"\n"+rows.map(a=>a.map(q).join(",")).join("\n")+"\n";
- const md=["# 数据完整性审计","",`数据基准：\`${revision}\`。行数为任务记录数，非缺失候选人总数。`,"","## 状态","",...Object.entries(counts).map(([k,v])=>`- ${k}: ${v}`),"","## 字段","",...Object.entries(fieldCounts).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`- ${k}: ${v}`),"","## 年度覆盖","","| 年份 | 类别 | 票种 | 选区 | 候选记录 | 地理统计组 |","|---|---|---|---:|---:|---|",...coverage.map(c=>`| ${c.year} | ${c.office} | ${c.electorate||"—"} | ${c.contests??"—"} | ${c.candidateRecords??"—"} | ${JSON.stringify(c.geographyGroups||{})} |`),"","## 扫描错误",...errors.map(e=>`- ${e}`),...(errors.length?[]:["无。"]),"","## 限制",...j.limitations.map(s=>"- "+s),"","## 复现","`python scripts/audit_data_completeness.py`（需 Node.js；不修改原始数据）。",""].join("\n");
+ const md=["# 数据完整性审计","",`数据基准：\`${revision}\`。行数为任务记录数，非缺失候选人总数。`,"","## 状态","",...Object.entries(counts).map(([k,v])=>`- ${k}: ${v}`),"","## 未裁定冲突分型","","- 核心数据冲突（含尚未细分或混合冲突）："+conflictBreakdown.core,"- 附属数据冲突："+conflictBreakdown.ancillary,"","两项相加等于 conflict；不重复计数。原始异文留档，已裁定项不应继续作为活跃冲突。","","## 字段","",...Object.entries(fieldCounts).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`- ${k}: ${v}`),"","## 年度覆盖","","| 年份 | 类别 | 票种 | 选区 | 候选记录 | 地理统计组 |","|---|---|---|---:|---:|---|",...coverage.map(c=>`| ${c.year} | ${c.office} | ${c.electorate||"—"} | ${c.contests??"—"} | ${c.candidateRecords??"—"} | ${JSON.stringify(c.geographyGroups||{})} |`),"","## 扫描错误",...errors.map(e=>`- ${e}`),...(errors.length?[]:["无。"]),"","## 限制",...j.limitations.map(s=>"- "+s),"","## 复现","`python scripts/audit_data_completeness.py`（需 Node.js；不修改原始数据）。",""].join("\n");
  return {json:JSON.stringify(j)+"\n",csv,md};
 }
-module.exports={townProfileEvidence,scan,scanRoster,scanCouncilTownCoverage,scanCouncilTownProfiles,scan1994TownshipQueue,extra,scanVerification,render};
+module.exports={classifyConflict,townProfileEvidence,scan,scanRoster,scanCouncilTownCoverage,scanCouncilTownProfiles,scan1994TownshipQueue,extra,scanVerification,render};
