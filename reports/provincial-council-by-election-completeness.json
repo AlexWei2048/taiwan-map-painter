@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 1,
+  "office": "provincial-council",
+  "catalogExpected": null,
+  "known": 2,
+  "fullCandidateReturns": 1,
+  "records": [
+    {
+      "id": "1998-01-24|宜蘭縣|宜蘭縣選舉區",
+      "date": "1998-01-24",
+      "county": "宜蘭縣",
+      "district": "宜蘭縣選舉區",
+      "candidateNames": 2,
+      "knownGenders": 2,
+      "knownStatistics": [
+        "valid_votes"
+      ],
+      "candidateReturns": "verified",
+      "townReturns": "verified"
+    },
+    {
+      "id": "by:provincial-council:1996-05-12:plains-south",
+      "date": "1996-05-12",
+      "county": null,
+      "district": "平地少数民族南区",
+      "candidateNames": 2,
+      "knownGenders": 2,
+      "knownStatistics": [
+        "registered_voters",
+        "ballots_cast"
+      ],
+      "candidateReturns": "pending",
+      "townReturns": "pending"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "1998-01-24|宜蘭縣|宜蘭縣選舉區:town_turnout",
+      "contestId": "1998-01-24|宜蘭縣|宜蘭縣選舉區",
+      "year": 1998,
+      "office": "provincial-council",
+      "field": "town_turnout",
+      "status": "unverified",
+      "source": "sources/history-expansion/provincial-council-yilan-1989-1998-official.json",
+      "note": "12乡镇四项统计待核"
+    },
+    {
+      "id": "1998-01-24|宜蘭縣|宜蘭縣選舉區:district_scope",
+      "contestId": "1998-01-24|宜蘭縣|宜蘭縣選舉區",
+      "year": 1998,
+      "office": "provincial-council",
+      "field": "district_scope",
+      "status": "unverified",
+      "source": "sources/history-expansion/provincial-council-yilan-1989-1998-official.json",
+      "note": "当届法定范围及历史边界待核"
+    },
+    {
+      "id": "1998-01-24|宜蘭縣|宜蘭縣選舉區:incumbent_at_election",
+      "contestId": "1998-01-24|宜蘭縣|宜蘭縣選舉區",
+      "year": 1998,
+      "office": "provincial-council",
+      "field": "incumbent_at_election",
+      "status": "unverified",
+      "source": "sources/history-expansion/provincial-council-yilan-1989-1998-official.json",
+      "note": "投票日现任身份待核"
+    },
+    {
+      "id": "1998-01-24|宜蘭縣|宜蘭縣選舉區:turnout",
+      "contestId": "1998-01-24|宜蘭縣|宜蘭縣選舉區",
+      "year": 1998,
+      "office": "provincial-council",
+      "field": "turnout",
+      "status": "unverified",
+      "source": "sources/history-expansion/provincial-council-yilan-1989-1998-official.json",
+      "note": "未收录的投票统计字段待核"
+    },
+    {
+      "id": "1998-01-24|宜蘭縣|宜蘭縣選舉區:source_verification",
+      "contestId": "1998-01-24|宜蘭縣|宜蘭縣選舉區",
+      "year": 1998,
+      "office": "provincial-council",
+      "field": "source_verification",
+      "status": "unverified",
+      "source": "sources/history-expansion/provincial-council-yilan-1989-1998-official.json",
+      "note": "独立原件核验及来源复核"
+    },
+    {
+      "id": "by:provincial-council:1996-05-12:plains-south:candidate_results",
+      "contestId": "by:provincial-council:1996-05-12:plains-south",
+      "year": 1996,
+      "office": "provincial-council",
+      "field": "candidate_results",
+      "status": "unverified",
+      "source": "sources/history-expansion/research/1994-1996-provincial-direct-and-by-election/by-election-staging.json",
+      "note": "正式候选票及得票率"
+    },
+    {
+      "id": "by:provincial-council:1996-05-12:plains-south:ballot_number",
+      "contestId": "by:provincial-council:1996-05-12:plains-south",
+      "year": 1996,
+      "office": "provincial-council",
+      "field": "ballot_number",
+      "status": "unverified",
+      "source": "sources/history-expansion/research/1994-1996-provincial-direct-and-by-election/by-election-staging.json",
+      "note": "两人号次"
+    },
+    {
+      "id": "by:provincial-council:1996-05-12:plains-south:party",
+      "contestId": "by:provincial-council:1996-05-12:plains-south",
+      "year": 1996,
+      "office": "provincial-council",
+      "field": "party",
+      "status": "unverified",
+      "source": "sources/history-expansion/research/1994-1996-provincial-direct-and-by-election/by-election-staging.json",
+      "note": "正式推荐"
+    },
+    {
+      "id": "by:provincial-council:1996-05-12:plains-south:district_scope",
+      "contestId": "by:provincial-council:1996-05-12:plains-south",
+      "year": 1996,
+      "office": "provincial-council",
+      "field": "district_scope",
+      "status": "unverified",
+      "source": "sources/history-expansion/research/1994-1996-provincial-direct-and-by-election/by-election-staging.json",
+      "note": "南区法定范围公告"
+    },
+    {
+      "id": "by:provincial-council:1996-05-12:plains-south:reserved_seats",
+      "contestId": "by:provincial-council:1996-05-12:plains-south",
+      "year": 1996,
+      "office": "provincial-council",
+      "field": "reserved_seats",
+      "status": "unverified",
+      "source": "sources/history-expansion/research/1994-1996-provincial-direct-and-by-election/by-election-staging.json",
+      "note": "当届补选适用妇保制度"
+    },
+    {
+      "id": "by:provincial-council:1996-05-12:plains-south:official_elected_notice",
+      "contestId": "by:provincial-council:1996-05-12:plains-south",
+      "year": 1996,
+      "office": "provincial-council",
+      "field": "official_elected_notice",
+      "status": "unverified",
+      "source": "sources/history-expansion/research/1994-1996-provincial-direct-and-by-election/by-election-staging.json",
+      "note": "正式当选公告原件"
+    },
+    {
+      "id": "by:provincial-council:1996-05-12:plains-south:county_returns",
+      "contestId": "by:provincial-council:1996-05-12:plains-south",
+      "year": 1996,
+      "office": "provincial-council",
+      "field": "county_returns",
+      "status": "unverified",
+      "source": "sources/history-expansion/research/1994-1996-provincial-direct-and-by-election/by-election-staging.json",
+      "note": "县市地方票及四项统计"
+    },
+    {
+      "id": "by:provincial-council:1996-05-12:plains-south:town_returns",
+      "contestId": "by:provincial-council:1996-05-12:plains-south",
+      "year": 1996,
+      "office": "provincial-council",
+      "field": "town_returns",
+      "status": "unverified",
+      "source": "sources/history-expansion/research/1994-1996-provincial-direct-and-by-election/by-election-staging.json",
+      "note": "乡镇地方票及四项统计"
+    },
+    {
+      "id": "by:provincial-council:1996-05-12:plains-south:incumbent_at_election",
+      "contestId": "by:provincial-council:1996-05-12:plains-south",
+      "year": 1996,
+      "office": "provincial-council",
+      "field": "incumbent_at_election",
+      "status": "unverified",
+      "source": "sources/history-expansion/research/1994-1996-provincial-direct-and-by-election/by-election-staging.json",
+      "note": "投票日现任身份待核"
+    },
+    {
+      "id": "by:provincial-council:1996-05-12:plains-south:turnout",
+      "contestId": "by:provincial-council:1996-05-12:plains-south",
+      "year": 1996,
+      "office": "provincial-council",
+      "field": "turnout",
+      "status": "unverified",
+      "source": "sources/history-expansion/research/1994-1996-provincial-direct-and-by-election/by-election-staging.json",
+      "note": "未收录的投票统计字段待核"
+    },
+    {
+      "id": "by:provincial-council:1996-05-12:plains-south:source_verification",
+      "contestId": "by:provincial-council:1996-05-12:plains-south",
+      "year": 1996,
+      "office": "provincial-council",
+      "field": "source_verification",
+      "status": "unverified",
+      "source": "sources/history-expansion/research/1994-1996-provincial-direct-and-by-election/by-election-staging.json",
+      "note": "独立原件核验及来源复核"
+    }
+  ]
+}
