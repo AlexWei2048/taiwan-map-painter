@@ -1988,7 +1988,7 @@ function appendAssembly1991WinnerNotice(out,proof,stages,inventory,normalize=def
   const gs=e===out.all?selected:selected.filter(g=>g.county===e.county);if(!gs.length)continue;
   const n=gs.reduce((s,g)=>s+g.rows.length,0),m=e.metrics.find(m=>m.label==='区域当选人姓名');
   if(!m||!Number.isInteger(m.complete)||m.complete+n>m.total||(e!==out.all&&m.complete!==0))fail();
-  m.complete+=n;e.officialWinnerNoticeEvidence={districts:gs.length,winners:n,genderFields:n,recommendationFields:n,source:assembly1991WinnerNoticePath,completeCandidateRoster:false,originalImageReopenedByReviewer:false};
+  const disputed=gs.flatMap(g=>g.d.candidates.filter(c=>c.officialWinnerNotice?.genderConflict===true));m.complete+=n;e.officialWinnerNoticeEvidence={districts:gs.length,winners:n,genderFields:n-disputed.length,genderConflicts:disputed.length,recommendationFields:n,source:assembly1991WinnerNoticePath,completeCandidateRoster:false,originalImageReopenedByReviewer:false};if(disputed.length){e.status='conflict';e.verificationStatus='conflict';e.sourceState='conflict';e.sourceConflictNote=[e.sourceConflictNote,'云林当选公告与登记公报性别异文：'+disputed.map(c=>normalize(c.name)).join('、')+'；保留两版，正式性别空值。'].filter(Boolean).join('；');}
   e.coverageNotes.push('首次当选公告第49页补录'+gs.length+'个区域选区'+n+'名当选者姓名、性别及党籍（正式推荐另由登记公报核对，云林2人性别异文保留待核；号次仅来自参考表）；只计当选人姓名，不计完整候选票表、独立全区名录或历史边界。');
   e.verificationReports.push(assembly1991WinnerNoticePath);
  }
