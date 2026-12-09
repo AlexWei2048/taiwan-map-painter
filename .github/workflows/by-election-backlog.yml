@@ -13,7 +13,8 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: by-election-backlog-main
+  # Shared publisher lock; regular and by-election queues remain separate.
+  group: election-audit-publish-main
   cancel-in-progress: false
 jobs:
   refresh:
