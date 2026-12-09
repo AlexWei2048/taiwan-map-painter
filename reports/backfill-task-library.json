@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "revision": "8d9e33ff11ea7a993a5db4ada49bc371ebfef123",
-  "taskCount": 6135,
+  "revision": "1bff81ca985bf79fdbd20c19b51cf1d0d10aeca5",
+  "taskCount": 6136,
   "byPriority": {
-    "P0": 511,
+    "P0": 512,
     "P1": 401,
     "P2": 182,
     "P3": 4078,
@@ -17,7 +17,7 @@
     "1994": 1958,
     "1995": 78,
     "1996": 232,
-    "1998": 282,
+    "1998": 283,
     "2000": 76,
     "2001": 78,
     "2002": 198,
@@ -40,14 +40,14 @@
     "legislative": 1104,
     "provincial-council": 307,
     "council": 1930,
-    "township": 927,
+    "township": 928,
     "national-assembly": 523,
     "governor": 91,
     "mayor": 688,
     "president": 565
   },
   "byAuditStatus": {
-    "conflict": 76,
+    "conflict": 77,
     "missing": 1332,
     "unverified": 4487,
     "partial": 240
@@ -12734,6 +12734,30 @@
         "acceptance": "取得当届签章当选公告、重审或递补文书。",
         "evidenceReport": "sources/history-expansion/research/1998-yilan-council-d10-cec-workbook/evidence.json"
       },
+      "acceptance": "取得原始资料并对账，解决来源冲突"
+    },
+    {
+      "taskId": "66b809b72bacc4b2edc42b74",
+      "year": 1998,
+      "office": "township",
+      "electorate": "",
+      "level": "evidence",
+      "county": "连江县",
+      "district": "",
+      "recordId": "candidate_records",
+      "name": "完整名录与七项候选资料逐人核对",
+      "field": "external_evidence",
+      "auditStatus": "conflict",
+      "collectionState": "not_determined",
+      "verificationState": "conflict",
+      "sources": [
+        "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=P9AA@8>9:A888888iii(("
+      ],
+      "notes": [
+        "外部依据 [[\"1998-township:连江县:regional:东引乡:1\",\"林日福\",\"1\",\"中国国民党\",\"男\",false,true,328],[\"1998-township:连江县:regional:北竿乡:1\",\"黄启忠\",\"1\",\"中国国民党\",\"男\",false,false,452],[\"1998-township:连江县:regional:北竿乡:2\",\"王朝生\",\"2\",\"中国国民党\",\"男\",false,true,576],[\"1998-township:连江县:regional:南竿乡:1\",\"陈瑄健\",\"1\",\"新党\",\"男\",false,false,1105],[\"1998-township:连江县:regional:南竿乡:2\",\"陈秀华\",\"2\",\"中国国民党\",\"男\",false,true,1213],[\"1998-township:连江县:regional:莒光乡:1\",\"姜继兴\",\"1\",\"中国国民党\",\"男\",false,true,450],[\"1998-township:连江县:regional:莒光乡:2\",\"王大捷\",\"2\",\"中国国民党\",\"男\",false,false,380]]；站内 [[\"1998-township:连江县:regional:东引乡:1\",\"林日福\",\"1\",\"中国国民党\",\"男\",true,true,328],[\"1998-township:连江县:regional:北竿乡:1\",\"黄启忠\",\"1\",\"中国国民党\",\"男\",false,false,452],[\"1998-township:连江县:regional:北竿乡:2\",\"王朝生\",\"2\",\"中国国民党\",\"男\",false,true,576],[\"1998-township:连江县:regional:南竿乡:1\",\"陈瑄健\",\"1\",\"新党\",\"男\",false,false,1105],[\"1998-township:连江县:regional:南竿乡:2\",\"陈秀华\",\"2\",\"中国国民党\",\"男\",false,true,1213],[\"1998-township:连江县:regional:莒光乡:1\",\"姜继兴\",\"1\",\"中国国民党\",\"男\",false,true,450],[\"1998-township:连江县:regional:莒光乡:2\",\"王大捷\",\"2\",\"中国国民党\",\"男\",false,false,380]]；逐人比较姓名、号次、政党、性别、当届现任、当选及得票；不替代乡镇票表、统计及历史边界核验。"
+      ],
+      "priority": "P0",
+      "research": null,
       "acceptance": "取得原始资料并对账，解决来源冲突"
     },
     {
@@ -64564,20 +64588,27 @@
       ],
       "priority": "P3",
       "research": {
-        "checkedAt": "2026-12-07",
+        "checkedAt": "2026-12-09",
         "state": "unresolved",
         "researchPRs": [
-          308
+          308,
+          535
         ],
         "checkedSources": [
           {
             "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/308",
             "locator": "reports/research-handoffs/20261207-hualien98-wanrong-scope.json",
             "access": "沿用蛋卷政大及中选会转录和指纹；本轮原网页未重取"
+          },
+          {
+            "url": "https://ws.ndc.gov.tw/001/administrator/10/relfile/5644/3015/0058545_1.pdf#page=79",
+            "locator": "表3-6印64页，万荣乡第6区",
+            "access": "研究转录，非当届原始划区公告"
           }
         ],
-        "decision": "万荣乡第6区73条候选分乡票表及两区统计的证据已归档；仅纠正展示范围，保持票数与统计不变；整县来源、地理及法定边界继续开放。",
-        "acceptance": "独立核实对应维度后再结案"
+        "decision": "万荣乡第6区73条候选分乡票表及两区统计的证据已归档；仅纠正展示范围，保持票数与统计不变；整县来源、地理及法定边界继续开放。；新增2001年委托报告表3-6的第6区万荣乡旁证；不重复#308的73条票表和已裁定范围。",
+        "acceptance": "当届法定原公告及历史几何继续待核。",
+        "evidenceReport": "sources/history-expansion/research/1998-lienchiang-hualien-council-scope/contemporary-returns.json"
       },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
@@ -65341,7 +65372,28 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-09",
+        "state": "unresolved",
+        "researchPRs": [
+          535
+        ],
+        "checkedSources": [
+          {
+            "url": "https://client.matsu.idv.tw/literature/matsunews/1998_01.pdf#page=48",
+            "locator": "1998-01-25第2版，县选委会计票中心两张结果表",
+            "access": "蛋卷原页转录及指纹；主聊天24名候选人、32项统计和23个明示推荐逐键复算，原PDF访问失败"
+          },
+          {
+            "url": "https://www.mtcc.gov.tw/ch/content/7229?mcid=108559",
+            "locator": "第二届议员选区图及就职记录",
+            "access": "沿用研究转录和图像指纹；主聊天原图访问失败"
+          }
+        ],
+        "decision": "连江四区票和4,688及各区单一乡镇范围与已有分乡票表相符，不重复入库。",
+        "acceptance": "原表及分乡核验维度分别审查；历史矢量仍待核。",
+        "evidenceReport": "sources/history-expansion/research/1998-lienchiang-hualien-council-scope/contemporary-returns.json"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -65581,7 +65633,23 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-09",
+        "state": "unresolved",
+        "researchPRs": [
+          535
+        ],
+        "checkedSources": [
+          {
+            "url": "https://client.matsu.idv.tw/literature/matsunews/1998_01.pdf#page=48",
+            "locator": "1998-01-25第2版，县选委会计票中心两张结果表",
+            "access": "蛋卷原页转录及指纹；主聊天24名候选人、32项统计和23个明示推荐逐键复算，原PDF访问失败"
+          }
+        ],
+        "decision": "17名议员候选、16项四区统计逐键相符，明示推荐16条、1空白保留原库；现任7项运行态裁定另见交接。",
+        "acceptance": "原件、未刊性别及其他个人字段独立核验仍待查。",
+        "evidenceReport": "sources/history-expansion/research/1998-lienchiang-hualien-council-scope/contemporary-returns.json"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -66003,7 +66071,23 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-09",
+        "state": "unresolved",
+        "researchPRs": [
+          535
+        ],
+        "checkedSources": [
+          {
+            "url": "https://www.mtcc.gov.tw/ch/content/7229?mcid=108559",
+            "locator": "第二届议员选区图及就职记录",
+            "access": "沿用研究转录和图像指纹；主聊天原图访问失败"
+          }
+        ],
+        "decision": "县议会图支持南竿、北竿、莒光、东引编号，排除2001年汇编对调；不改已有范围。",
+        "acceptance": "当届法定原公告及历史几何继续待核。",
+        "evidenceReport": "sources/history-expansion/research/1998-lienchiang-hualien-council-scope/contemporary-returns.json"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -69870,7 +69954,23 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-09",
+        "state": "unresolved",
+        "researchPRs": [
+          535
+        ],
+        "checkedSources": [
+          {
+            "url": "https://client.matsu.idv.tw/literature/matsunews/1998_01.pdf#page=48",
+            "locator": "1998-01-25第2版，县选委会计票中心两张结果表",
+            "access": "蛋卷原页转录及指纹；主聊天24名候选人、32项统计和23个明示推荐逐键复算，原PDF访问失败"
+          }
+        ],
+        "decision": "7名乡长候选、16项四乡统计及7条明示推荐逐键相符；林日福现任由乡志连续任期证实。",
+        "acceptance": "原件、未刊性别和其他个人字段待独立核验。",
+        "evidenceReport": "sources/history-expansion/research/1998-lienchiang-hualien-council-scope/contemporary-returns.json"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {

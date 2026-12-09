@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "8d9e33ff11ea7a993a5db4ada49bc371ebfef123",
+  "revision": "1bff81ca985bf79fdbd20c19b51cf1d0d10aeca5",
   "scope": "所有县市",
   "before": {
     "conflict": 14,
@@ -1319,11 +1319,23 @@
       ],
       "coreGaps": [],
       "otherGaps": [],
-      "conflicts": [],
+      "conflicts": [
+        {
+          "county": "连江县",
+          "kind": "candidate_records",
+          "expected": "7 records",
+          "actual": "7 records",
+          "source": "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=P9AA@8>9:A888888iii(("
+        }
+      ],
       "geographicConflicts": [],
       "countyBlockers": [
         {
           "county": "新竹县",
+          "status": "conflict"
+        },
+        {
+          "county": "连江县",
           "status": "conflict"
         }
       ]

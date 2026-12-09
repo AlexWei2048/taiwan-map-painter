@@ -1,11 +1,11 @@
 # 数据完整性审计
 
-数据基准：`8d9e33ff11ea7a993a5db4ada49bc371ebfef123`。行数为任务记录数，非缺失候选人总数。
+数据基准：`1bff81ca985bf79fdbd20c19b51cf1d0d10aeca5`。行数为任务记录数，非缺失候选人总数。
 
 ## 状态
 
 - unverified: 800
-- conflict: 76
+- conflict: 77
 - missing: 1068
 - partial: 239
 - not_applicable: 6
@@ -47,6 +47,7 @@
 - regional_town_returns: 1
 - minority_incumbent: 1
 - reserved_seats_list_original: 1
+- external_evidence: 1
 
 ## 年度覆盖
 
