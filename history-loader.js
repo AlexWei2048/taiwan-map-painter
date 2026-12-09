@@ -74,7 +74,7 @@
  Object.assign(versions,{'history-national-assembly.js':'20261207-final-nominations1','history-candidate-archive.js':'20261207-final-nominations1','history-coverage.js':'20261207-combined-roster-geography4'});
  Object.assign(versions,{'history-coverage.js':'20261207-combined-assembly96-roster5'});
  Object.assign(versions,{'history-legislative.js':'20261207-statutory1998-quota1'});
- Object.assign(versions,{'history-local.js':'20261209-miaoli-identity1'});
+ Object.assign(versions,{'history-local.js':'20261209-yunlin-incumbency1'});
  Object.assign(versions,{'history-core.js':'20261208-result-legend1','history-2022.js':'20261208-result-legend1','history-by-election-ui.js':'20261208-result-legend1','history-early-workspace.js':'20261208-result-legend1'});
  Object.assign(versions,{'history-by-election-ui.js':'20261208-by-legend-dock1','history-by-election.css':'20261208-by-legend-dock1'});
  Object.assign(versions,{'history-assembly-1996.js':'20261208-taipei-incumbency2','history-coverage.js':'20261208-lienchiang1990-gender1'});
