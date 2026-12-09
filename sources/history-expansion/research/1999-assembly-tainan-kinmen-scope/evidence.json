@@ -1,0 +1,203 @@
+{
+  "status": "research-only-pending-main-review",
+  "baseline": "712ba0be494ca2c2f102f7af82c1170356cdab16",
+  "checked_on": "2026-12-09",
+  "election_date": "1999-03-27",
+  "office": "national-assembly",
+  "nature": "by-election",
+  "term": 3,
+  "task_locator": "sources/history-expansion/national-assembly-by-elections-staging.json :: date × county × district（专项暂存，无公开队列 taskId）",
+  "originals": [
+    {
+      "url": "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf",
+      "sha256": "5b709184258e9f05e2b380dc5c907eb2da04e9878525a110242ce03a45000f64",
+      "pages": [
+        2,
+        3,
+        10
+      ],
+      "printed_pages": [
+        32,
+        33,
+        40
+      ],
+      "method": "downloaded, pdftotext and visually reviewed",
+      "limitations": "第257次会议引用票表但未刊乡镇票或统计；4月2日为决议公告日，不是本批取得的签章公告。"
+    },
+    {
+      "url": "https://ws.kinmen.gov.tw/001/Upload/336/ebook/ebook_206499//pdf/full.pdf#page=60",
+      "sha256": "07e9bab3fb954277db9880cde2d50142b537b30a9bda308ca47e7d0436b6006d",
+      "page": 60,
+      "printed_page": 89,
+      "method": "downloaded, text extracted and visually reviewed",
+      "limitations": "《金城镇志》大事纪仅记1999-03-01候选人登记截止及两人登记；无乡镇票。"
+    }
+  ],
+  "contests": [
+    {
+      "county": "臺南市",
+      "district": "第一選舉區",
+      "seats": 2,
+      "candidates": [
+        {
+          "name": "褚顯明",
+          "votes": 19852,
+          "elected": true
+        },
+        {
+          "name": "錢林慧君",
+          "votes": 11562,
+          "elected": true
+        },
+        {
+          "name": "蔡啟新",
+          "votes": 10408,
+          "elected": false
+        },
+        {
+          "name": "蔣月琴",
+          "votes": 5786,
+          "elected": false
+        }
+      ],
+      "scope_names": [
+        "東區",
+        "南區",
+        "中區",
+        "安平區"
+      ]
+    },
+    {
+      "county": "金門縣",
+      "district": "金門縣選舉區",
+      "seats": 1,
+      "candidates": [
+        {
+          "name": "王水彰",
+          "votes": 7855,
+          "elected": true
+        },
+        {
+          "name": "李沃士",
+          "votes": 6162,
+          "elected": false
+        }
+      ],
+      "scope_names": null
+    }
+  ],
+  "tainan_scope_evidence": {
+    "sources": [
+      "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf#page=10",
+      "https://web.cec.gov.tw/api/file/3dba7e76-c7bb-4155-97f9-89e7086377e8.pdf#page=7"
+    ],
+    "method": "两次会议对当时现行第一选区的叙述相同。",
+    "rule": "四区使用1999历史行政区，东、南、中、安平；西、北、安南属第二选区，不用后来全市或中西区覆盖。第4届方案的试算席次不作本届席次，后者以第257次会议第二案审定2席为准。"
+  },
+  "kinmen_registration": {
+    "date": "1999-03-01",
+    "candidates_registered": [
+      "王水彰",
+      "李沃士"
+    ],
+    "does_not_establish": [
+      "ballot_numbers",
+      "party_recommendations",
+      "town_votes",
+      "turnout"
+    ]
+  },
+  "proposed_candidate_gender": [
+    {
+      "name": "褚顯明",
+      "value": "男",
+      "method": "cross-election; exact official name unique in 1998 archive + same city/county + compatible candidacy context",
+      "reference_file": "assets/history-local-1998.json",
+      "reference_id": "1998-council:台南市:regional:第2选举区:11",
+      "source": "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
+      "reference_office": "1998-council"
+    },
+    {
+      "name": "蔡啟新",
+      "value": "男",
+      "method": "cross-election; exact official name unique in 1998 archive + same city/county + compatible candidacy context",
+      "reference_file": "assets/history-local-1998.json",
+      "reference_id": "1998-council:台南市:regional:第4选举区:9",
+      "source": "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
+      "reference_office": "1998-council"
+    },
+    {
+      "name": "王水彰",
+      "value": "男",
+      "method": "cross-election; exact official name unique in 1998 archive + same city/county + compatible candidacy context",
+      "reference_file": "assets/history-local-1998.json",
+      "reference_id": "1998-council:金门县:regional:第1选举区:14",
+      "source": "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
+      "reference_office": "1998-council"
+    },
+    {
+      "name": "李沃士",
+      "value": "男",
+      "method": "cross-election; exact official name unique in 1998 archive + same city/county + compatible candidacy context",
+      "reference_file": "assets/history-local-1998.json",
+      "reference_id": "1998-council:金门县:regional:第1选举区:17",
+      "source": "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
+      "reference_office": "1998-council"
+    },
+    {
+      "name": "錢林慧君",
+      "value": "女",
+      "method": "cross-election official role and NCCU records",
+      "source": "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=J9AA%40I8888888888iii%28%28",
+      "identity": "https://www.cy.gov.tw/IntraGen_DetailS1.aspx?file_id=27934&n=642"
+    }
+  ],
+  "pending": {
+    "蔣月琴": "2005名册性别明确，尚无足够一手材料串联同名者的1999候选身份，本批不提回填。",
+    "scope_kinmen": "不从当年行政辖区推断实际各乡投票覆盖",
+    "both": "法定推荐原件、乡镇分票、候选者当日现任仍待核；本批不补新票、不提升核心完整度。",
+    "tainan": "四项统计仍是此前转引；《台南市第一選舉區選出之第三屆國民大會代表補選選務總報告》121–123页为待查线索。",
+    "kinmen": "选举人数、实投、无效票仍空；14,017是已知两人有效票合计。"
+  },
+  "main_verification": {
+    "date": "2026-12-09",
+    "base_asset_sha": "bc20d08e464196ff32a5a40489c24ec8902454cc",
+    "local_reference_sha": "c48d770280f510f24869cc3ca72f2f878215abdc",
+    "scope": "independently reread CEC meetings 257 printed p40, 258 printed p53; 257 pp32–33 reconcile six votes and three winners",
+    "imageReview": "CEC screenshots failed; Kinmen gazetteer unavailable; source fingerprints retained from research only",
+    "gender": [
+      {
+        "county": "臺南市",
+        "name": "褚顯明",
+        "value": "男",
+        "referenceId": "1998-council:台南市:regional:第2选举区:11"
+      },
+      {
+        "county": "臺南市",
+        "name": "錢林慧君",
+        "value": "女",
+        "referenceId": "1998-council:台南市:regional:第3选举区:2"
+      },
+      {
+        "county": "臺南市",
+        "name": "蔡啟新",
+        "value": "男",
+        "referenceId": "1998-council:台南市:regional:第4选举区:9"
+      },
+      {
+        "county": "金門縣",
+        "name": "王水彰",
+        "value": "男",
+        "referenceId": "1998-council:金门县:regional:第1选举区:14"
+      },
+      {
+        "county": "金門縣",
+        "name": "李沃士",
+        "value": "男",
+        "referenceId": "1998-council:金门县:regional:第1选举区:17"
+      }
+    ],
+    "registration": "retained as research corroboration only",
+    "publicCoverage": "unchanged; staging only"
+  }
+}
