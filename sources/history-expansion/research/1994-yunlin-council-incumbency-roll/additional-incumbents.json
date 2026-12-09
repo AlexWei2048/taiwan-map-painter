@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "baseCommit": "d377e888d4d6cb6b98d3dbdf7aafa12d24e3c84f",
+  "candidate_election_date": "1994-01-29",
+  "county": "雲林縣",
+  "evidence_type": "contemporaneous_direct_council_membership",
+  "coverage": "only affirmative officeholding; not a signed poll-day personnel roll",
+  "pages": [
+    {
+      "id": "seat",
+      "date": null,
+      "printed_page": 31,
+      "scan": "0047",
+      "url": "https://digital.th.gov.tw/app.php?act=getimg&file=019z-12-08/019z-12-08-0047.jpg",
+      "sha256": "d6e164c320dfe863b15721e6bd2b429538fba9190b9e9f7e6887b5c37d0456e6"
+    },
+    {
+      "id": "opening",
+      "date": "1993-10-18",
+      "printed_page": 33,
+      "scan": "0051",
+      "url": "https://digital.th.gov.tw/app.php?act=getimg&file=019z-12-08/019z-12-08-0051.jpg",
+      "sha256": "a65f31438cf866bf13971a4a0be1e0064300a5bb3a2533a8474e478791876ee2"
+    },
+    {
+      "id": "closing",
+      "date": "1993-11-11",
+      "printed_page": 49,
+      "scan": "0067",
+      "url": "https://digital.th.gov.tw/app.php?act=getimg&file=019z-12-08/019z-12-08-0067.jpg",
+      "sha256": "f42859652d0ce984d0d8b26d35167bf67ca7388abefc0fb21be9e0d603af2f7b"
+    }
+  ],
+  "rows": [
+    {
+      "taskId": "6df29ae6fa6075b7f06a706c",
+      "recordId": "1994-council-counties:云林县:regional:第1选举区:1",
+      "district": 1,
+      "ballot": 1,
+      "original_name": "陳秀月",
+      "votes": 5098,
+      "meeting_seat_number_not_ballot": 41,
+      "field": "incumbent_at_election",
+      "before": null,
+      "recommended": true,
+      "source_ids": [
+        "seat",
+        "opening",
+        "closing"
+      ]
+    },
+    {
+      "taskId": "3f7275b930f04669b9e39dc2",
+      "recordId": "1994-council-counties:云林县:regional:第1选举区:8",
+      "district": 1,
+      "ballot": 8,
+      "original_name": "林振財",
+      "votes": 4290,
+      "meeting_seat_number_not_ballot": 6,
+      "field": "incumbent_at_election",
+      "before": null,
+      "recommended": true,
+      "source_ids": [
+        "seat",
+        "opening",
+        "closing"
+      ]
+    },
+    {
+      "taskId": "707ee0b06d4a4f03a69dc546",
+      "recordId": "1994-council-counties:云林县:regional:第2选举区:6",
+      "district": 2,
+      "ballot": 6,
+      "original_name": "張春連",
+      "votes": 3347,
+      "meeting_seat_number_not_ballot": 20,
+      "field": "incumbent_at_election",
+      "before": null,
+      "recommended": true,
+      "source_ids": [
+        "seat",
+        "opening",
+        "closing"
+      ]
+    },
+    {
+      "taskId": "76966a5b0f87af52ba95b2e7",
+      "recordId": "1994-council-counties:云林县:regional:第4选举区:1",
+      "district": 4,
+      "ballot": 1,
+      "original_name": "黃淑媛",
+      "votes": 4332,
+      "meeting_seat_number_not_ballot": 35,
+      "field": "incumbent_at_election",
+      "before": null,
+      "recommended": true,
+      "source_ids": [
+        "seat",
+        "opening",
+        "closing"
+      ]
+    },
+    {
+      "taskId": "7ce95349ead774b1b160f3a9",
+      "recordId": "1994-council-counties:云林县:regional:第5选举区:7",
+      "district": 5,
+      "ballot": 7,
+      "original_name": "丁金水",
+      "votes": 158,
+      "meeting_seat_number_not_ballot": 25,
+      "field": "incumbent_at_election",
+      "before": null,
+      "recommended": true,
+      "source_ids": [
+        "seat",
+        "opening",
+        "closing"
+      ]
+    },
+    {
+      "taskId": "bebdf5125fd4cbfe57633981",
+      "recordId": "1994-council-counties:云林县:regional:第6选举区:4",
+      "district": 6,
+      "ballot": 4,
+      "original_name": "許振明",
+      "votes": 6448,
+      "meeting_seat_number_not_ballot": 38,
+      "field": "incumbent_at_election",
+      "before": null,
+      "recommended": true,
+      "source_ids": [
+        "seat",
+        "opening",
+        "closing"
+      ]
+    }
+  ],
+  "limits": [
+    "以第十二届任内议事录席位和两次实到记录为据，最晚实到距投票79天；非投票日逐人任免簿。",
+    "不以缺席推断非现任，不以会议座位号当候选人号次。",
+    "不改第6选区许振明、徐忠彻的开票票数或司法重验胜负。"
+  ]
+}
