@@ -99,7 +99,7 @@ function archiveTrendRows(records,county,metric){
     const key=publicParty(p);parties[key]=(parties[key]||0)+v[metric]
    }}else if(finite(x.profile?.[metric]))parties[chartMetrics[metric]]=x.profile[metric];
   }
-  result.push({year:rec.y,label:rec.label||String(rec.y),county,scopeLabel:partition(rec.scopeCounty||county,rec.y),scopeSeries:partition(rec.scopeCounty||county,rec.y),complete:Object.keys(parties).length>0,parties,source:rec})
+  result.push({year:rec.y,label:rec.label||String(rec.y),county,scopeLabel:partition(rec.scopeCounty||county,rec.y),scopeSeries:metric==='share'?'':partition(rec.scopeCounty||county,rec.y),complete:Object.keys(parties).length>0,parties,source:rec})
  }
  return result.sort((a,b)=>a.year-b.year)
 }
@@ -260,7 +260,7 @@ function archiveCharts(parent,rows,county,town,active){
   const stack=kind==='seats',pct=kind==='share'||kind==='turnout',single=kind==='turnout'||kind==='registered',max=Math.max(1,...selected.flatMap(r=>stack?[Object.values(r.parties).reduce((a,b)=>a+b,0)]:Object.values(r.parties)));
   const series=names.map(name=>({name,color:single?'#147d68':stack?engine.seatColor(name):engine.color(name),get:r=>r.parties[name]??null}));
   const title=[displayCounty(county),town,offices[rows[0].office]+(['legislative','council'].includes(rows[0].office)?'（'+ballotText(rows[0].ballot)+'）':''),chartMetrics[kind]].filter(Boolean).join(' · ');
-  status.textContent=sections.length>1?'合并前后分别绘制，共用纵轴尺度；未参选、缺档不填零。':'未参选、缺档不填零；同一类别、同一票种按当届口径统计。';
+  status.textContent=kind==='share'?'各届政党得票率在同一张图中连续展示，按当届行政区口径统计；未参选、缺档不填零。':sections.length>1?'合并前后分别绘制，共用纵轴尺度；未参选、缺档不填零。':'未参选、缺档不填零；同一类别、同一票种按当届口径统计。';
   for(const section of sections){const sr=series.filter(s=>section.rows.some(r=>finite(s.get(r))));if(!sr.length){out.append(el('p',(section.label||'当前届次')+'：没有可绘制的核实数据。','data-help'));continue}
    const name=title+(section.label?' · '+section.label:''),graph=engine.chart(section.rows,sr,name,{pct,stack,integer:!pct,axisMax:max,hiddenSeries,onPoint:(row,summary)=>{readout.replaceChildren(el('strong',summary),archiveLink(row.source,county,town));}});
    out.append(engine.card(name,'',graph,name,{prefix:'地区档案',office:offices[rows[0].office],status}))
