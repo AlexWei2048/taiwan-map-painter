@@ -125,7 +125,7 @@
       "expected": 433
     },
     "gender": {
-      "checked": 425,
+      "checked": 426,
       "expected": 433
     },
     "incumbent": {
@@ -263,7 +263,7 @@
         "expected": 59
       },
       "gender": {
-        "checked": 55,
+        "checked": 56,
         "expected": 59
       },
       "incumbent": {
@@ -2235,7 +2235,20 @@
       "priority": 4,
       "missingCount": 3,
       "source": "https://web.cec.gov.tw/api/file/7439f1e3-2a1e-4c7e-9005-10346748f63f.pdf#page=1",
-      "research": null,
+      "research": {
+        "date": "2026-12-09",
+        "state": "pending",
+        "researchPR": 545,
+        "findings": "四人票数与现库一致，四格原印推荐栏空白。证书编号/发证日期仅索引，不能替代正式推荐或当选公告；已有叶忠入二手推荐不升级证据等级。",
+        "sources": [
+          "https://web.cec.gov.tw/api/file/7439f1e3-2a1e-4c7e-9005-10346748f63f.pdf#page=1",
+          "https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/46877#page=18",
+          "https://www.cy.gov.tw/AP_HOME/Op_Upload/eDoc/%E5%85%AC%E5%A0%B1/102/1020000352868%28%E5%85%A8%29.pdf#page=116",
+          "https://www.penghu.gov.tw/uploaddowndoc?file=govpaper%2F201602251615280.pdf&filedisplay=1000707.pdf&flag=pdf#page=105"
+        ],
+        "acceptance": "取得当届明确正式推荐资料；不将空白推为无党籍。",
+        "evidenceReport": "sources/history-expansion/research/2011-wangan-by-election-certificate/evidence.json"
+      },
       "acceptance": "取得当届候选人字段直接证据并重审"
     },
     {
@@ -2297,9 +2310,21 @@
       "district": "第3选区",
       "field": "gender",
       "priority": 4,
-      "missingCount": 2,
+      "missingCount": 1,
       "source": "https://web.cec.gov.tw/api/file/e1908349-7765-495c-b6b6-de7d2c05f982.pdf#page=2",
-      "research": null,
+      "research": {
+        "date": "2026-12-09",
+        "state": "pending",
+        "researchPR": 546,
+        "findings": "新增陈定国性别男。主聊天独立读取第377次会议、2014七美乡长公报PDF第2页白沙栏、2018县表1-2；官方PDF截图服务失败，文本与蛋卷转录相符。胡清旗性别仍空。",
+        "sources": [
+          "https://web.cec.gov.tw/api/file/cf582128-072d-4545-b6fc-cf52bd3ee4d7.pdf#page=2",
+          "https://eebulletin.cec.gov.tw/103/18%E6%BE%8E%E6%B9%96%E7%B8%A3/%E9%84%89%E5%B8%82%E9%95%B7/%E6%BE%8E%E6%B9%96%E7%B8%A3%E4%B8%83%E7%BE%8E%E9%84%89%E9%95%B7.pdf#page=2",
+          "https://web.cec.gov.tw/api/file/9c76bd18-001d-4798-aa62-673f3e276495.pdf#page=3"
+        ],
+        "acceptance": "一人性别接受；剩余一人未核，不关闭任务。",
+        "evidenceReport": "sources/history-expansion/research/baisha-2007-2008-follow-up/evidence.json"
+      },
       "acceptance": "取得当届候选人字段直接证据并重审"
     },
     {

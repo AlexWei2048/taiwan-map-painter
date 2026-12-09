@@ -50,3 +50,10 @@ test('2007 Baisha derived valid votes preserve incomplete coverage',()=>{
  const wrong=structuredClone(manifest);wrong.contests.find(c=>c.id===id).partial_turnout.valid++;assert.ok(By.validate(wrong).some(x=>x.includes(id)));
  const tair=manifest.contests.find(c=>c.id==='by:council:1995-09-23:台东县:13'),archive=require('../sources/history-by-election-gazette-returns.json')[tair.id];assert.deepEqual(archive.catalog.partial_candidate_returns,tair.partial_candidate_returns);
 });
+
+// Cross-term gender evidence must not fill recommendation or close the remaining task.
+test('2008 Baisha accepts one gender with matching archive and town copy',()=>{
+ const id='by:council:2008-04-12:澎湖县:3',c=manifest.contests.find(r=>r.id===id),g=require('../sources/history-by-election-gazette-returns.json')[id];
+ assert.deepEqual(c.candidates,g.candidates);assert.deepEqual(c.town_results,g.town_results);assert.deepEqual(c.candidates.map(r=>r.votes),[1555,2006]);assert.deepEqual(c.candidates.map(r=>r.gender),[null,'男']);assert.ok(c.candidates.every(r=>r.party==='政党资料缺失'));assert.equal(c.turnout.valid,3561);assert.equal(c.turnout.invalid,55);
+ const report=By.completeness(By.activeManifest(manifest)),record=report.records.find(r=>r.id===id);assert.deepEqual(record.gender,{checked:1,expected:2});assert.ok(report.tasks.some(t=>t.id===id&&t.field==='gender'));assert.equal(record.status,'core');
+});
