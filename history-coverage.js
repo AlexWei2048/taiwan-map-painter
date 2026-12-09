@@ -2393,7 +2393,15 @@ function assembly1991ListTextCoverage(out,report){
  m.complete+=80;out.all.officialNationalWinnerEvidence=nat;
  out.all.officialListWinnerEvidence={winners:100,genderFields:100,exactNomineeNameMatches:94,unresolvedNameVariants:6,completeWinnerRoster:true,completeCandidateRoster:false,verifiedNominationRanks:0};
  out.all.coverageNotes.push('不分区80名首次公告当选者补证：国民党60、民进党20，女性8；74名与提名文字同名，其中54名性别文字相符、20名原性别文字缺失；6处姓名异文、3处公告位置与提名参考位置差异分别保留。不将当选顺序当提名排序。连同侨选20名，旧制名单当选名录100/100，完整提名名录与原图仍待核。');
- out.all.verificationReports.push(np);return out;
+ out.all.verificationReports.push(np);
+ const on=report.officialOverseasNominationEvidence,or=on?.records,op='sources/history-expansion/research/1991-assembly-overseas-nomination-order/evidence.json';
+ const onFail=()=>{throw Error('1991代表侨选提名公报补证不符')};
+ if(on?.sourcePath!==op||on.source?.url.split('#')[0]!==report.source.url||JSON.stringify(on.source?.pdfPages)!=='[3,4]'||on.originalImageReopenedByReviewer!==false||on.completeCandidateRoster!==true||on.initialElectionRosterComplete!==true||on.subsequentChangesVerified!==false||on.candidateCount!==24||on.verifiedNominationRanks!==24||on.initiallyElectedCount!==20||on.notInitiallyElectedCount!==4||or?.length!==24||new Set(or.map(r=>r.recommendedParty+'|'+r.candidateName)).size!==24||or.filter(r=>r.elected===true).length!==20)onFail();
+ for(const g of overseas){const rows=or.filter(r=>r.recommendedParty===g.partyReference);if(rows.length!==g.expected||rows.filter(r=>r.elected).length!==g.seatsReference)onFail();for(const [i,r] of rows.entries()){const t=g.rows[i],hits=rs.filter(w=>w.candidateName===r.candidateName&&w.recommendedParty===r.recommendedParty&&w.gender===r.gender);if(r.nominationRank!==i+1||r.nominationRank!==t.rankText||r.candidateName!==t.nameText||r.gender!==t.genderText||r.votes!==null||typeof r.elected!=='boolean'||![3,4].includes(r.nominationPdfPage)||hits.length!==Number(r.elected))onFail();}}
+ const nm=out.all.metrics.find(m=>m.label==='不分区／侨选提名记录');if(!nm||nm.complete!==0)onFail();nm.complete=24;
+ out.all.officialOverseasNominationEvidence=on;out.all.officialListWinnerEvidence.verifiedNominationRanks=24;out.all.officialListWinnerEvidence.matchedNomineeGenderFields=98;
+ out.all.coverageNotes.push('侨选24人登记公报第3–4页研究转录逐键对账：15+8+1人，正式提名排序24项；20人首次当选、4人未列首次公告。登记与公告分别存档，不推定后续递补，不分区136人完整提名排序仍待核。');
+ out.all.verificationReports.push(op);return out;
 }
 function assembly1996PartyCountCoverage(out,report,snapshot){
  if(out.office!=='national-assembly'||out.year!==1996||report.year!==1996||report.checks?.length!==30||report.partyColumns?.length!==9||new Set(report.partyColumns).size!==9||report.totals?.comparedCells!==540||report.source.screenshotChineseLabelsReadable!==false)throw Error('1996代表政党席次数值核查范围错误');
@@ -3637,8 +3645,8 @@ function assemblyLegalQuota(result,q,regional,list,minority,norm=defaultNorm){
    add(result.all,'minority_turnout','少数民族县市及乡镇四项投票统计',0,null,'statistics','unverified');
    add(result.all,'reserved_seats_minority','少数民族法定妇女保障名额及适用制度',0,2,'statistics','unverified');
    add(result.all,'reserved_seats_list','旧制名单妇女保障制度及法定名额',0,null,'statistics','unverified');
-   add(result.all,'nomination_rank','旧制正式提名名录及排序核验',0,160,'identity','unverified');
-   add(result.all,'nominee_gender','旧制名单逐人性别核验',result.all.officialListWinnerEvidence?.exactNomineeNameMatches??0,160,'identity','unverified');
+   add(result.all,'nomination_rank','旧制正式提名名录及排序核验',result.all.officialListWinnerEvidence?.verifiedNominationRanks??0,160,'identity','unverified');
+   add(result.all,'nominee_gender','旧制名单逐人性别核验',result.all.officialListWinnerEvidence?.matchedNomineeGenderFields??0,160,'identity','unverified');
   }else if(office==='national-assembly'&&year===2005){
    const d=await readPath('assets/history-national-assembly-2005.json'),ns=await archive('national-assembly-2005-nomination-text-staging'),people=d.lists.flatMap(g=>result.all.rosterVerified?g.nominees:g.members);
    add(result.all,'nominee_gender',result.all.rosterVerified?'正式提名者性别':'正式当选者性别（明确标记）',people.filter(c=>['男','女'].includes(c.gender||c.genderMarker)).length,people.length,'identity','unverified');
