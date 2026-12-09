@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "status": "accepted",
+  "election_date": "1994-01-29",
+  "county": "臺南市",
+  "baseline": "e6730f8cce4e0acdf003ba5897cb9ee543618acf",
+  "prior_roster": "sources/history-expansion/tainan-1990-council-term-roster-review.json",
+  "prior_research": "sources/history-expansion/research/1994-tainan-city-incumbency/evidence.json",
+  "candidates": 82,
+  "valid_votes": 319048,
+  "seats": 41,
+  "records": [
+    {
+      "district": 2,
+      "ballot_number": 14,
+      "original_name": "蘇囿戩",
+      "votes": 6646,
+      "elected": true,
+      "value": true,
+      "taskId": "2978d53809b23ddadd64953e",
+      "recordId": "1994-council-counties:台南市:regional:第2选举区:14",
+      "source": {
+        "url": "https://digital.th.gov.tw/app.php?act=getimg&file=008c-12-08/008c-12-08-0047.jpg",
+        "sha256": "e17c0da9771c72c20c25cd534fa464ad9afdc91f0988e60ec4014adfd30ef896",
+        "printed_page": 29,
+        "locator": "第12届第8次定期大会第8次会议出席名单，出席议员第3列（与蔣明東、吳名芳同列）",
+        "document_date": "1993-12-07"
+      },
+      "corroboration": {
+        "url": "https://tncc.digital.th.gov.tw/application.php?act=getimg&file=008c-12-08/008c-12-08-0502.jpg",
+        "printedPage": 476,
+        "sha256": "59e009396802695c1267e74edb61d1373d6f3dbc96920f14176902f613a494ef",
+        "locator": "第12届第8次定期大会座次图",
+        "dateSpan": [
+          "1993-11-30",
+          "1993-12-23"
+        ]
+      },
+      "corroboration_note": "1990年就任名册有同名。1993年10月与冬季两张座次图均为23号。12月7日有实际出席，距投票53天。12月23日这一次未列出席，不能据此判定离任。",
+      "method": "prior_term_documented_continuity",
+      "confidence": "official_roster_crosscheck",
+      "limitation": "按同期实际出席记录及座次原件裁定连续在任，未取得投票日逐日任免簿。"
+    },
+    {
+      "district": 1,
+      "ballot_number": 17,
+      "original_name": "姜榮慶",
+      "votes": 5063,
+      "elected": true,
+      "value": false,
+      "taskId": "b4dc341ad0af2aec086dbf04",
+      "recordId": "1994-council-counties:台南市:regional:第1选举区:17",
+      "source": {
+        "url": "https://web.cec.gov.tw/api/file/2e253aa2-613c-4e45-81b0-9dc65551210b.pdf#page=20",
+        "sha256": "3a28fc34b832d52c568dda5baa16067e10b8be64be8e2fdb599a8c44116e463b",
+        "printed_page": 6,
+        "locator": "《全国性公民投票第21案实录》，台南市选举委员会委员简历首行，PDF第20页",
+        "document_date": null,
+        "pdf_page": 20
+      },
+      "corroboration": {
+        "url": "https://tncc.digital.th.gov.tw/application.php?act=getimg&file=008c-13-01/008c-13-01-0057.jpg",
+        "printedPage": 17,
+        "sha256": "20115097810d42f3998ac964aa59ee26a74ad2b55d7cb20208ac36e8023e0d0a",
+        "locator": "第13届首次座谈会议员座位表",
+        "dateSpan": [
+          "1994-03-09",
+          "1994-03-09"
+        ]
+      },
+      "corroboration_note": "官方职历列第13至15届，第13届首次座谈会座次为22。第12届40人启始名册以及1993年冬季座次未见同名。",
+      "method": "inferred_from_biographical_first_council_term",
+      "confidence": "biographical_inference",
+      "limitation": "正式职历与跨届原始名册共同支持首届为第13届，未以单页缺席判定非现任，未取得投票日逐日任免簿。"
+    }
+  ],
+  "limitations": "只更新现任字段。82名候选人、319048票、41个正式初次当选标记一致。正式推荐、投票统计继续待当届原件。"
+}

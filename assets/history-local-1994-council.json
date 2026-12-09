@@ -34110,6 +34110,23 @@
           "ballot_number": 16,
           "votes": 8025
         },
+        "17": {
+          "value": false,
+          "source_url": "https://web.cec.gov.tw/api/file/2e253aa2-613c-4e45-81b0-9dc65551210b.pdf#page=20",
+          "source_sha256": "3a28fc34b832d52c568dda5baa16067e10b8be64be8e2fdb599a8c44116e463b",
+          "source_locator": "《全国性公民投票第21案实录》，台南市选举委员会委员简历首行，PDF第20页",
+          "corroboration_url": "https://tncc.digital.th.gov.tw/application.php?act=getimg&file=008c-13-01/008c-13-01-0057.jpg",
+          "corroboration_sha256": "20115097810d42f3998ac964aa59ee26a74ad2b55d7cb20208ac36e8023e0d0a",
+          "corroboration_note": "官方职历列第13至15届，第13届首次座谈会座次为22。第12届40人启始名册以及1993年冬季座次未见同名。",
+          "source_report": "sources/history-expansion/research/1994-tainan-city-incumbency/accepted-incumbency-followup-20261209.json",
+          "method": "inferred_from_biographical_first_council_term",
+          "confidence": "biographical_inference",
+          "election_date": "1994-01-29",
+          "original_name": "姜榮慶",
+          "ballot_number": 17,
+          "votes": 5063,
+          "limitation": "正式职历与跨届原始名册共同支持首届为第13届，未以单页缺席判定非现任，未取得投票日逐日任免簿。"
+        },
         "20": {
           "value": true,
           "source_url": "https://tncc.digital.th.gov.tw/application.php?act=getimg&file=008c-12-08/008c-12-08-0916.jpg",
@@ -34428,6 +34445,23 @@
           "ballot_number": 9,
           "votes": 8622,
           "limitation": "公開任期履歷推定，非投票日逐日任免名冊；非現任分類仍待前屆完整名冊交叉核實。"
+        },
+        "14": {
+          "value": true,
+          "source_url": "https://digital.th.gov.tw/app.php?act=getimg&file=008c-12-08/008c-12-08-0047.jpg",
+          "source_sha256": "e17c0da9771c72c20c25cd534fa464ad9afdc91f0988e60ec4014adfd30ef896",
+          "source_locator": "第12届第8次定期大会第8次会议出席名单，出席议员第3列（与蔣明東、吳名芳同列）",
+          "corroboration_url": "https://tncc.digital.th.gov.tw/application.php?act=getimg&file=008c-12-08/008c-12-08-0502.jpg",
+          "corroboration_sha256": "59e009396802695c1267e74edb61d1373d6f3dbc96920f14176902f613a494ef",
+          "corroboration_note": "1990年就任名册有同名。1993年10月与冬季两张座次图均为23号。12月7日有实际出席，距投票53天。12月23日这一次未列出席，不能据此判定离任。",
+          "source_report": "sources/history-expansion/research/1994-tainan-city-incumbency/accepted-incumbency-followup-20261209.json",
+          "method": "prior_term_documented_continuity",
+          "confidence": "official_roster_crosscheck",
+          "election_date": "1994-01-29",
+          "original_name": "蘇囿戩",
+          "ballot_number": 14,
+          "votes": 6646,
+          "limitation": "按同期实际出席记录及座次原件裁定连续在任，未取得投票日逐日任免簿。"
         }
       },
       "gender_sources": {
