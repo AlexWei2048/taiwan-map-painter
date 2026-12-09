@@ -3698,20 +3698,30 @@ function appendAssemblyKaohsiungCityReturns(out,proof,stage,norm=defaultNorm){
  return out;
 }
 const assemblyHsinchuLocalPath='sources/history-expansion/research/1991-1996-assembly-hsinchu-city/integrated-reporting.json';
-function appendAssemblyHsinchuLocalReview(out,p,regional,minority,norm=defaultNorm){
+const assemblyHsinchu1996NamePath='sources/history-expansion/research/1991-1996-assembly-hsinchu-city/1996-mountain-name-adjudication.json';
+function appendAssemblyHsinchuLocalReview(out,p,regional,minority,norm=defaultNorm,proof=null){
  const bad=()=>{throw Error('新竹市代表地方报告档案不符')},sum=xs=>xs.reduce((a,b)=>a+b,0),year=out.year,city=out.counties.find(x=>x.county===countyKey(norm('新竹市'),year));
  if(!city||p.sourcePR!==99||p.acceptedVotes?.length!==38||p.acceptedStatistics?.length!==27||p.held?.length!==2||p.originalImagesReopenedByReviewer!==false||p.source?.scans?.length!==9)bad();
  const vs=p.acceptedVotes.filter(x=>x.year===year),ss=p.acceptedStatistics.filter(x=>x.year===year),rs=regional?.districts?.find(x=>x.county==='新竹市');
  if(year===1991){if(!rs||rs.townReturns!==null||vs.length!==27||ss.length!==19)bad();for(const c of rs.candidates)if(sum(vs.filter(x=>x.ballot==='regional'&&x.number===c.number).map(x=>x.acceptedValue))!==c.votes)bad();}
  else if(year!==1996||vs.length!==11||ss.length!==8)bad();
+ let resolvedVariant=null;
+ if(year===1996){
+  const held=p.held.filter(x=>x.year===1996),g=(minority.districts||minority.ballots).find(x=>x.ballot==='mountain'),names=['林益陸','吳文明','華阿水','李繼生','馮寶成'];
+  const v=held[0],others=vs.filter(x=>x.ballot==='mountain');
+  if(proof?.schemaVersion!==1||proof.year!==1996||proof.county!=='新竹市'||proof.ballot!=='mountain'||proof.number!==1||proof.originalName!=='林益隆'||proof.adoptedName!==names[0]||proof.votes!==77||proof.printedPage!==851||proof.table!=='4-13'||proof.nationalVotes!==19973||JSON.stringify(proof.roster)!==JSON.stringify(names)||!proof.sources?.some(x=>x.url==='https://web.cec.gov.tw/api/file/c84f2ed2-5cdb-434c-ad88-847941e3e579.pdf#page=1')||held.length!==1||v.ballot!=='mountain'||v.number!==1||v.name!==proof.originalName||v.baselineName!==proof.adoptedName||v.value!==77||v.page!==851||v.table!=='4-13'||v.status!=='hold_name_variant'||g?.candidates?.length!==5||g.candidates.some((x,i)=>x.number!==i+1||x.name!==names[i])||g.candidates[0].votes!==19973||others.length!==4||new Set(others.map(x=>x.number)).size!==4||others.some(x=>x.number<2||x.number>5||x.name!==names[x.number-1]||x.baselineName!==x.name))bad();
+  resolvedVariant={...v,adoptedName:proof.adoptedName,evidenceReport:assemblyHsinchu1996NamePath};
+  vs.push({...v,name:proof.adoptedName,originalName:v.name,acceptedValue:v.value,status:'secondary-reporting-identity-resolved',decision:'按当届公报唯一号次及完整名单裁定姓名归属',evidenceReport:assemblyHsinchu1996NamePath});
+  vs.sort((a,b)=>a.ballot.localeCompare(b.ballot)||a.number-b.number);
+ }
  for(const v of vs){const g=v.ballot==='regional'?rs:(minority.districts||minority.ballots).find(x=>x.ballot===v.ballot),c=g?.candidates?.find(x=>x.number===v.number);if(!c||c.name!==v.baselineName||!Number.isSafeInteger(v.acceptedValue)||v.acceptedValue<0||v.acceptedValue>c.votes)bad();}
  for(const s of ss)if(!Number.isSafeInteger(s.value)||s.value<0)bad();
- const note=year===1991?'市志地方报告新增27格候选票及19项统计；区域三区逐人回加与既有市级票一致。郭方修北区及香山区采用市志正文6839、3269并保留表格异文；香山有效票原印20643、算术20634，未裁定正式值。':'市志新增11格少数民族市级候选票及8项选举人数；山地1号林益隆／林益陸异文的77票暂不归属，市级有效、实投及无效票不推定。';
+ const note=year===1991?'市志地方报告新增27格候选票及19项统计；区域三区逐人回加与既有市级票一致。郭方修北区及香山区采用市志正文6839、3269并保留表格异文；香山有效票原印20643、算术20634，未裁定正式值。':'市志少数民族市级候选票12格及8项选举人数；山地1号77票按当届公报及其他四名候选人号次姓名逐键对应，归入林益陸，保留市志原印林益隆；市级有效、实投及无效票不推定。';
  const caveat=' 仅地方志转录，非当届签章实录；主聊天已确认馆藏入口但未能重阅扫描，不增加席次或认证正式分乡票表。';
- const metrics=[{group:'geography',label:'新竹市地方候选票（市志转录待原表）',complete:vs.length,total:vs.length+(year===1996?1:0)},{group:'statistics',label:'新竹市地方统计（市志转录待原表）',complete:ss.length,total:ss.length+(year===1991?1:0)}];
- for(const e of [city,out.all])addArchiveReview(e,metrics,note+caveat,[assemblyHsinchuLocalPath],e===city?{title:year+'新竹市地方候选票（待原表复核）',headers:['票种','报告地区','参考号次','姓名','原印票数','采用票数','页码'],rows:vs.map(x=>[x.ballot,norm(x.town||'新竹市'),x.number,norm(x.name),x.value,x.acceptedValue,x.page]),links:[['新竹市志馆藏',p.source.url]]}:null);
+ const metrics=[{group:'geography',label:'新竹市地方候选票（市志转录待原表）',complete:vs.length,total:vs.length},{group:'statistics',label:'新竹市地方统计（市志转录待原表）',complete:ss.length,total:ss.length+(year===1991?1:0)}];
+ for(const e of [city,out.all])addArchiveReview(e,metrics,note+caveat,year===1996?[assemblyHsinchuLocalPath,assemblyHsinchu1996NamePath]:[assemblyHsinchuLocalPath],e===city?{title:year+'新竹市地方候选票（待原表复核）',headers:['票种','报告地区','参考号次','姓名','原印票数','采用票数','页码'],rows:vs.map(x=>[x.ballot,norm(x.town||'新竹市'),x.number,norm(x.name),x.value,x.acceptedValue,x.page]),links:[['新竹市志馆藏',p.source.url]]}:null);
  addArchiveReview(city,[],note+caveat,[assemblyHsinchuLocalPath],{title:year+'新竹市地方投票统计（待原表复核）',headers:['票种','报告地区','统计项','人数／票数','页码'],rows:ss.map(x=>[x.ballot,norm(x.town||'新竹市'),x.field,x.value,x.page]),links:[['新竹市志馆藏',p.source.url]]});
- city.assemblyHsinchuLocalReporting={status:p.status,votes:vs,statistics:ss,held:p.held.filter(x=>x.year===year)};return out;
+ city.assemblyHsinchuLocalReporting={status:p.status,votes:vs,statistics:ss,held:p.held.filter(x=>x.year===year&&!resolvedVariant),resolvedVariants:resolvedVariant?[resolvedVariant]:[]};return out;
 }
  async function loadExpansionCoverage(office,year,norm=defaultNorm,fetcher=root.fetch){
   year=Number(year);
@@ -3740,7 +3750,7 @@ if(office==='governor')return analyze(await provider('HistoryGovernor','./histor
    const registrations=new Map([[2,district2.records],...otherDistricts.districts.map(d=>[d.district,d.records])]);
    appendAssembly1991TaipeiTurnout(result,turnout,stage,registrations,norm);
   }
-  if(office==='national-assembly'&&[1991,1996].includes(year))appendAssemblyHsinchuLocalReview(result,await readPath(assemblyHsinchuLocalPath),year===1991?await readPath('sources/history-expansion/national-assembly-1991-five-counties-secondary-staging.json'):null,await readPath(year===1991?'sources/history-expansion/national-assembly-1991-east-islands-minority-secondary-staging.json':'sources/history-expansion/national-assembly-1996-minority-raw-reconciled.json'),norm);
+  if(office==='national-assembly'&&[1991,1996].includes(year))appendAssemblyHsinchuLocalReview(result,await readPath(assemblyHsinchuLocalPath),year===1991?await readPath('sources/history-expansion/national-assembly-1991-five-counties-secondary-staging.json'):null,await readPath(year===1991?'sources/history-expansion/national-assembly-1991-east-islands-minority-secondary-staging.json':'sources/history-expansion/national-assembly-1996-minority-raw-reconciled.json'),norm,year===1996?await readPath(assemblyHsinchu1996NamePath):null);
   return applyExpansionStandard(result,config,readPath,norm);
  }
  // Unknown statutory rules are verification tasks, never guessed zero quotas.
