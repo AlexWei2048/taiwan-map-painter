@@ -1,0 +1,39 @@
+name: Refresh conflict audit reports
+on:
+  push:
+    branches: [audit/conflict-resolution-scope-20261209]
+    paths:
+      - '.github/workflows/refresh-conflict-audit-20261209.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/audit/conflict-resolution-scope-20261209'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Regenerate regular audit and backlog
+        run: |
+          set -euo pipefail
+          python3 scripts/audit_data_completeness.py
+          node scripts/build_data_backfill_priority.cjs
+          node scripts/build_backfill_task_library.cjs
+          node -e 'const a=require("./reports/data-completeness.json"),m=require("./reports/data-completeness.matrix.json"),t=require("./reports/backfill-task-library.json"),g=require("./reports/core-aggregate-completeness-20261202.json"),r=require("./reports/core-completeness-remaining-20261202.json");if(a.errors.length||[m,t,g,r].some(x=>x.revision!==a.revision)||a.counts.conflict!==a.conflictBreakdown.core+a.conflictBreakdown.ancillary)throw Error("inconsistent audit");console.log("CONFLICT_RESULT "+JSON.stringify({revision:a.revision,counts:a.counts,conflictBreakdown:a.conflictBreakdown,aggregate:g.after,aggregateScopes:g.conflictScopeCounts,taskConflictBreakdown:t.conflictBreakdown}));'
+      - name: Verify regression tests
+        run: node --test test-ui-contract.cjs test-history-legislative-party.cjs tests/*.test.cjs
+      - name: Commit generated reports to review branch
+        run: |
+          set -euo pipefail
+          branch=audit/conflict-resolution-scope-20261209
+          test "$(git rev-parse HEAD)" = "$(git ls-remote origin "refs/heads/$branch" | cut -f1)"
+          git add reports/data-completeness.json reports/data-completeness.md reports/data-completeness.matrix.json reports/core-aggregate-completeness-20261202.json reports/core-completeness-remaining-20261202.json reports/data-backfill-priority.json reports/backfill-task-library.json
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Regenerate conflict-scoped election audit and task reports'
+          git push origin "HEAD:refs/heads/$branch"
