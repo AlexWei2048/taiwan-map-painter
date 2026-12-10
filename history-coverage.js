@@ -3447,6 +3447,28 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
  }
  async function prepareOptions(snapshot,office,services){
   const options={turnout:services.turnout||null,evidence:services.evidence||null};
+  // Published candidate roster, not an independent vote return.
+  if(services.fetcher&&Number(snapshot.year)===1994&&['council','township'].includes(office)&&options.evidence){
+   try{
+    const report='sources/history-expansion/research/1994-lienchiang-published-candidate-rosters/evidence.json',response=await services.fetcher(report,{cache:'no-cache'});
+    if(response.ok){
+     const p=await response.json(),isCouncil=office==='council',rows=isCouncil?p.county_council:p.township,expected=isCouncil?15:4;
+     const ds=(snapshot.contests||[]).filter(d=>d.election_id===(isCouncil?'1994-council-counties':'1994-township')&&d.county_name==='连江县'),ids=new Set(ds.map(d=>d.contest_id)),cs=(snapshot.candidacies||[]).filter(c=>ids.has(c.contest_id)),matched=new Set();
+     if(p.county!=='連江縣'||p.poll_date!=='1994-01-29'||p.reported_registered_roster_publication_date!=='1994-01-18'||p.source?.pdf_page!==37||p.second_check?.pdf_page!==39||!p.source.url.startsWith('https://client.matsu.idv.tw/')||!/^[a-f0-9]{64}$/.test(p.source.sha256)||ds.length!==4||cs.length!==expected||rows?.length!==expected)throw Error('连江同期公布名录范围不符');
+     for(const x of rows){
+      const d=ds.find(d=>isCouncil?Number(d.district_number)===x.district:defaultNorm(d.district_name_official)===defaultNorm(x.town));
+      const hits=cs.filter(c=>c.contest_id===d?.contest_id&&Number(c.ballot_number)===x.ballot&&c.candidate_name_official===x.name);
+      if(hits.length!==1||matched.has(hits[0].candidacy_id))throw Error('连江同期名录候选键不符');
+      matched.add(hits[0].candidacy_id);
+     }
+     const entries=options.evidence.entries||[],matches=entries.filter(e=>Number(e.year)===1994&&e.office===office&&defaultNorm(e.county)==='连江县');
+     if(matches.length>1||matches[0]?.sourceConflict||matched.size!==expected)throw Error('连江独立名录目标不唯一或冲突');
+     const old=matches[0]||{year:1994,office,county:'连江县'};
+     const entry={...old,referenceOnly:false,rosterVerified:true,expectedContests:4,expectedCandidates:expected,contestIds:[...ids].sort(),candidateIds:[...matched].sort(),source:[old.source,p.source.url,p.second_check.url].filter(Boolean).join('；'),rosterVerificationReport:report,note:[old.note,'1994-01-19《马祖日报》报道1月18日选委会公布后完整名单，1月20日同报人数复核；原图及指纹为蛋卷交接，主聊天未重开原PDF，正式资产逐姓名号次核对通过。仅独立候选成员及号次核验，不认证票数、推荐、当选公告、投票统计或边界。'].filter(Boolean).join('；')};
+     options.evidence={...options.evidence,entries:[...entries.filter(e=>e!==matches[0]),entry]};
+    }
+   }catch{/* no evidence promotion for unavailable/mismatched sources */}
+  }
   if(services.fetcher&&Number(snapshot.year)===1994&&office==='council'&&options.evidence){
    try{
     const report='sources/history-expansion/research/1994-penghu-council-contemporary-crosscheck/evidence.json',response=await services.fetcher(report,{cache:'no-cache'});
