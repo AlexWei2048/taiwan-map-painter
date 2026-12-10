@@ -1,0 +1,80 @@
+{
+  "baseline": "55a77de5dfea8d6d07041b03bd9e76936dc1d7aa",
+  "sources": {
+    "council": {
+      "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg030108/ch02/type3/gov15/num1/Eg.pdf",
+      "sha256": "589c04b58f09a9684368e00dd0f43dc85ab090f8221e18759363e3595a81d775",
+      "date": "2024-06-07",
+      "gazetteDate": "2024-06-11",
+      "documentNumber": "中選務字第1133150297號",
+      "file": "council",
+      "pdfPage": 1
+    },
+    "fux": {
+      "sha256": "bb10dacac118cad6e54cc4d4c930e73547d77f59f6a3c12aacd6cffdf04773d0",
+      "date": "2023-10-27",
+      "documentNumber": "桃選一字第11231503061號",
+      "pdfPage": 1,
+      "url": "https://web.cec.gov.tw/api/file/b5249f6a-3a74-4799-ae10-bc30030e39ea.pdf",
+      "file": "b5249f6a-3a74-4799-ae10-bc30030e39ea"
+    },
+    "bei": {
+      "sha256": "3c4531dc92145201acd8fdb9ee30df5aabc59b1577335bc7fc20ab4213bc81e0",
+      "date": "2023-08-11",
+      "documentNumber": "彰選一字第1123150157號",
+      "pdfPage": 1,
+      "url": "https://web.cec.gov.tw/api/file/b3689646-a38e-475e-9164-0d21115a9fde.pdf",
+      "file": "b3689646-a38e-475e-9164-0d21115a9fde"
+    },
+    "fuli": {
+      "file": "fuli",
+      "sha256": "7608b5ce7c14e589b79123ba93bd44334da7f1314a8e4f72c3d0fba744e9800c",
+      "date": "2023-06-20",
+      "documentNumber": "花選一字第1123150135號",
+      "pdfPage": 1,
+      "url": "https://web.cec.gov.tw/api/file/15d42528-0e68-4cb7-b155-3f821a72d6d2.pdf"
+    }
+  },
+  "rows": [
+    {
+      "contestId": "by:council:2024-06-01:新竹县:7",
+      "name": "陳星宏",
+      "gender": "男",
+      "party_recommendation": "中國國民黨",
+      "votes": 4480,
+      "sourceId": "council"
+    },
+    {
+      "contestId": "by:council:2024-06-01:台东县:16",
+      "name": "董昌華",
+      "gender": "男",
+      "party_recommendation": "無",
+      "votes": 374,
+      "sourceId": "council"
+    },
+    {
+      "contestId": "by:township:2023-10-21:桃園市:復興區",
+      "name": "蘇佐璽",
+      "gender": "男",
+      "party_recommendation": "無",
+      "votes": 2372,
+      "sourceId": "fux"
+    },
+    {
+      "contestId": "by:township:2023-08-05:彰化县:北斗鎮",
+      "name": "顏宏霖",
+      "gender": "男",
+      "party_recommendation": "無",
+      "votes": 5697,
+      "sourceId": "bei"
+    },
+    {
+      "contestId": "by:township:2023-06-18:花蓮县:富里鄉",
+      "name": "江東成",
+      "gender": "男",
+      "party_recommendation": "無",
+      "votes": 1962,
+      "sourceId": "fuli"
+    }
+  ]
+}
