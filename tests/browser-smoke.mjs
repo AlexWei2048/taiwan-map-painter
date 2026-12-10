@@ -280,7 +280,7 @@ test('Published-site update time uses the served HTML Last-Modified time to minu
  await page.waitForFunction(()=>document.querySelector('#siteUpdatedAt')?.dataset.source==='site-header');
  const stamp=page.locator('#siteUpdatedAt');
  assert.equal(requests,1);
- assert.equal(await stamp.textContent(),'更新时间：2026年11月1日 17:17（UTC+8）');
+ assert.equal(await stamp.textContent(),'更新时间：2026年11月1日 17:17（北京时间， GMT + 8）');
  assert.equal(await stamp.getAttribute('datetime'),'2026-11-01T09:17:33.000Z');
  assert.match(await stamp.getAttribute('title'),/已发布页面的文件修改时间/);
 });
