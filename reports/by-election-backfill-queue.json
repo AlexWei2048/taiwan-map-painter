@@ -337,14 +337,18 @@
       "missingCount": null,
       "source": "https://web.cec.gov.tw/api/file/5a5a2412-46b1-44f1-a937-a123ca3c1f3b.pdf#page=3",
       "research": {
-        "date": "2026-12-04",
-        "state": "pending",
-        "findings": "第283次会议第2页确认4人登记且资格通过，载陳金明及5处投票所；第3页审定張金榮1,443票唯一当选。已据一席结果标明陳金明未当选，不填其票数、性别、号次或推荐；公开四页没有结果或登记所列附件。下一步查2008-04-25投票所设置公告所列5站对应原表及候选人公告。",
+        "date": "2026-12-10",
+        "state": "partial",
+        "findings": "第281次会议记载前任張雲龍请辞自2008-02-21生效；第283次会议确认乌来乡有4人登记、張金榮得1443票当选。会议记录未附完整登记册及结果清册，其他候选人身份、号次、票数、推荐和性别均不据此推断，原票表任务仍开放。 保留此前第283次会议第2–3页的登记、投票所设置及当选证据；不得将计划日期当实际公告日。",
         "sources": [
+          "https://web.cec.gov.tw/api/file/8493219e-400b-47b3-bf47-c86914c17038.pdf#page=4",
           "https://web.cec.gov.tw/api/file/5a5a2412-46b1-44f1-a937-a123ca3c1f3b.pdf#page=2",
           "https://web.cec.gov.tw/api/file/5a5a2412-46b1-44f1-a937-a123ca3c1f3b.pdf#page=3"
         ],
-        "acceptance": "取得完整本届正式候选人名录及逐人结果原表、投票统计并通过对账。"
+        "acceptance": "取得完整本届正式候选人名录及逐人结果原表、投票统计并通过对账。",
+        "researchPRs": [
+          600
+        ]
       },
       "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段"
     },
@@ -1419,14 +1423,18 @@
       "missingCount": null,
       "source": "https://rueifang.com/xuite-153262515/",
       "research": {
-        "date": "2026-12-04",
-        "state": "pending",
-        "findings": "第283次会议第2页指出设置46处投票所，2008-04-25依法公告；仅作正式原件检索范围，不将所数当作投票统计。公开纪要未附资料，暂不更改已知票数。",
+        "date": "2026-12-10",
+        "state": "partial",
+        "findings": "第281次会议正式记载前任顏世雄请辞自2008-02-25生效，并将原4月27日投票草案展延为5月11日；第283次会议确认5月11日实际投票及顏世雄得7040票当选。此两份会议记录不含完整候选人票表、四项投票统计或结果清册，故只补时间线旁证，正式原始票表任务仍待完成。 保留此前第283次会议第2–3页的登记、投票所设置及当选证据；不得将计划日期当实际公告日。",
         "sources": [
+          "https://web.cec.gov.tw/api/file/8493219e-400b-47b3-bf47-c86914c17038.pdf#page=4",
           "https://web.cec.gov.tw/api/file/5a5a2412-46b1-44f1-a937-a123ca3c1f3b.pdf#page=2",
           "https://web.cec.gov.tw/api/file/5a5a2412-46b1-44f1-a937-a123ca3c1f3b.pdf#page=3"
         ],
-        "acceptance": "取得完整本届正式候选人名录及逐人结果原表、投票统计并通过对账。"
+        "acceptance": "取得完整本届正式候选人名录及逐人结果原表、投票统计并通过对账。",
+        "researchPRs": [
+          600
+        ]
       },
       "acceptance": "取得独立可靠原件并核实已有结果"
     },
@@ -1443,7 +1451,19 @@
       "priority": 2,
       "missingCount": null,
       "source": "https://rueifang.com/xuite-153262515/",
-      "research": null,
+      "research": {
+        "date": "2026-12-10",
+        "state": "pending",
+        "findings": "第281、283次会议记录确认出缺日期及实际投票日，但未提供瑞芳镇选举人数、投票人数、有效票、无效票；报道得票和14115不能替代投票统计，不作差额推算。",
+        "sources": [
+          "https://web.cec.gov.tw/api/file/8493219e-400b-47b3-bf47-c86914c17038.pdf#page=4",
+          "https://web.cec.gov.tw/api/file/5a5a2412-46b1-44f1-a937-a123ca3c1f3b.pdf#page=2"
+        ],
+        "researchPRs": [
+          600
+        ],
+        "acceptance": "取得本届官方投票概况表并通过候选人有效票与四项统计对账。"
+      },
       "acceptance": "选举人数、投票人数、有效票、无效票与候选人得票核对"
     },
     {
@@ -4622,6 +4642,53 @@
         "acceptance": "仅增加来源证据；既有核心票数及统计不变。",
         "researchPR": 598,
         "evidenceReport": "sources/history-expansion/research/2011-2016-nantou-by-election-notices/evidence.json"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "by:township:2011-01-15:屏东县:三地門鄉#winner-announcement",
+      "research": {
+        "date": "2026-12-10",
+        "state": "pending",
+        "findings": "研究原页转录与现库候选人及投票统计逐项对账；主聊天原PDF访问失败，原图及指纹未独立复核。",
+        "sources": [
+          "https://web.cec.gov.tw/api/file/27bff74a-a12d-48bc-8735-67b430edd096.pdf#page=454"
+        ],
+        "acceptance": "独立取得原公告并核对实际发文日期、文号及原印字段；不改变既有核心票数、推荐或统计。",
+        "researchPR": 589,
+        "evidenceReport": "sources/history-expansion/research/2011-pingtung-township-winner-notice-originals.json"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "by:township:2011-04-09:屏东县:枋山鄉#winner-announcement",
+      "research": {
+        "date": "2026-12-10",
+        "state": "pending",
+        "findings": "研究原页转录与现库候选人及投票统计逐项对账；主聊天原PDF访问失败，原图及指纹未独立复核。公告推荐栏原为空，另份正式当选名单印「無」；保留现有无党籍及两来源原值。",
+        "sources": [
+          "https://web.cec.gov.tw/api/file/27bff74a-a12d-48bc-8735-67b430edd096.pdf#page=469",
+          "https://web.cec.gov.tw/api/file/47db316e-3f7d-49d9-9340-3e2b6233297d.pdf#page=1"
+        ],
+        "acceptance": "独立取得原公告并核对实际发文日期、文号及原印字段；不改变既有核心票数、推荐或统计。",
+        "researchPR": 589,
+        "evidenceReport": "sources/history-expansion/research/2011-pingtung-township-winner-notice-originals.json"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "by:council:2016-01-16:台东县:12#winner-announcement",
+      "research": {
+        "date": "2026-12-10",
+        "state": "pending",
+        "findings": "第475次会议第八案独立复阅，审定張全馨嵐774票，并决议2016-01-22公告；实际公告原件日期、文号及性别推荐为研究转录，原图及指纹未独立复核。",
+        "sources": [
+          "https://web.cec.gov.tw/api/file/b0c5dcb3-7f07-4582-906b-de2f4a4d066c.pdf#page=1",
+          "https://web.cec.gov.tw/api/file/fb3a0867-976c-4ea3-a5e0-4311e6ba4ced.pdf#page=15"
+        ],
+        "acceptance": "独立取得原公告并核对实际发文日期、文号及原印字段；不改变既有核心票数、推荐或统计。",
+        "researchPR": 590,
+        "evidenceReport": "sources/history-expansion/research/2016-01-16-taitung-council-d12-winner-notice.json"
       },
       "state": "not_in_current_audit_needs_acceptance"
     }
