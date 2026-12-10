@@ -13178,7 +13178,12 @@
             "registeredVoters": 481106,
             "ballotsCast": 288412,
             "validVotes": 285232,
-            "invalidVotes": 3180
+            "invalidVotes": 3180,
+            "sourceBlobs": {
+              "elbase": "ee24966a60d3762177ad80a19443a02e6579c55e",
+              "elprof": "8331327aec36f75d4725a28c706edf0c2401a524",
+              "elctks": "d286d69f5f482071b5ce694abec5376bada0c425"
+            }
           }
         },
         {
@@ -13196,7 +13201,8 @@
       "decision": "维持原中选会镜像与分区闭合的481106；年鉴481086差20人未定位，保留异文。其余统计一致。不重复写入现有分区资料，不宣称独立来源全核。",
       "acceptance": "取得独立当届正式统计或更正公告、定位20人差额后再结案。",
       "evidence": "sources/history-expansion/research/20261209-tainan-city-1998-council-electorate/cec-geography.json",
-      "researchPR": 574
+      "researchPR": 574,
+      "handoff": "reports/research-handoffs/20261210-main-tainan-1998-deduplication.md"
     },
     "899a19921f2e488cc930a66e": {
       "checkedAt": "2026-12-10",
@@ -13212,7 +13218,12 @@
             "registeredVoters": 481106,
             "ballotsCast": 288412,
             "validVotes": 285232,
-            "invalidVotes": 3180
+            "invalidVotes": 3180,
+            "sourceBlobs": {
+              "elbase": "ee24966a60d3762177ad80a19443a02e6579c55e",
+              "elprof": "8331327aec36f75d4725a28c706edf0c2401a524",
+              "elctks": "d286d69f5f482071b5ce694abec5376bada0c425"
+            }
           }
         },
         {
@@ -13230,7 +13241,8 @@
       "decision": "西区、中区各四项统计在现行补充档早已存在，全部7区逐键复核一致；CEC镜像与现有资料同源，不能替代独立地理边界证据。",
       "acceptance": "取得当届独立选区范围与行政区对应原件；不得以同源镜像算作独立核实。",
       "evidence": "sources/history-expansion/research/20261209-tainan-city-1998-council-electorate/cec-geography.json",
-      "researchPR": 574
+      "researchPR": 574,
+      "handoff": "reports/research-handoffs/20261210-main-tainan-1998-deduplication.md"
     }
   }
 }
