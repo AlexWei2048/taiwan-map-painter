@@ -1,0 +1,784 @@
+{
+  "schema_version": 1,
+  "base_main_commit": "ce05b41c9fd753224091032fd65236642b3282a5",
+  "election_date": "1992-12-19",
+  "checked_at": "2026-12-11",
+  "office": "legislative",
+  "electorate": "regional",
+  "county": "澎湖縣",
+  "source": {
+    "title": "建國日報",
+    "date": "1992-12-20",
+    "printed_page": 3,
+    "locator": "頁首〈澎湖縣第二屆立法委員選舉得票統計表〉；本批轉錄1–65並重讀66所一格。原表備註若有誤以選委會公佈資料為主。",
+    "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199212/pb19921220_03.jpg",
+    "sha256": "4f5d15e3acdad033cc55908f2696494cccd5dd4e61687d0f4ac3aad878ee82f6"
+  },
+  "distinct_new_station_count": 65,
+  "staged_prior": {
+    "pr": 614,
+    "head": "e86f67a31a955c594555504c3836bfba1ce1046e",
+    "path": "sources/history-expansion/research/1992-penghu-legislative-stations-first/evidence.json",
+    "revision": {
+      "station": 66,
+      "town": "白沙鄉",
+      "candidate_number": 3,
+      "old_transcription": 22,
+      "new_transcription": 21,
+      "raw_glyph": "二一",
+      "reason": "逐字重看中屯村最下格；末位只有一畫。前批一票差為轉錄，不是來源異文。"
+    }
+  },
+  "stations": [
+    {
+      "station": 1,
+      "town": "馬公市",
+      "village_label": "新復里",
+      "votes": [
+        51,
+        235,
+        10
+      ]
+    },
+    {
+      "station": 2,
+      "town": "馬公市",
+      "village_label": "復興里",
+      "votes": [
+        132,
+        141,
+        42
+      ]
+    },
+    {
+      "station": 3,
+      "town": "馬公市",
+      "village_label": "長安里",
+      "votes": [
+        239,
+        199,
+        88
+      ]
+    },
+    {
+      "station": 4,
+      "town": "馬公市",
+      "village_label": "中央里",
+      "votes": [
+        199,
+        167,
+        66
+      ]
+    },
+    {
+      "station": 5,
+      "town": "馬公市",
+      "village_label": "啟明里",
+      "votes": [
+        341,
+        249,
+        129
+      ]
+    },
+    {
+      "station": 6,
+      "town": "馬公市",
+      "village_label": "重慶里",
+      "votes": [
+        463,
+        328,
+        122
+      ]
+    },
+    {
+      "station": 7,
+      "town": "馬公市",
+      "village_label": "中興里",
+      "votes": [
+        254,
+        275,
+        45
+      ]
+    },
+    {
+      "station": 8,
+      "town": "馬公市",
+      "village_label": "光復里",
+      "votes": [
+        324,
+        264,
+        114
+      ]
+    },
+    {
+      "station": 9,
+      "town": "馬公市",
+      "village_label": "光復里",
+      "votes": [
+        244,
+        368,
+        71
+      ]
+    },
+    {
+      "station": 10,
+      "town": "馬公市",
+      "village_label": "光明里",
+      "votes": [
+        213,
+        318,
+        65
+      ]
+    },
+    {
+      "station": 11,
+      "town": "馬公市",
+      "village_label": "光明里",
+      "votes": [
+        160,
+        346,
+        29
+      ]
+    },
+    {
+      "station": 12,
+      "town": "馬公市",
+      "village_label": "光榮里",
+      "votes": [
+        199,
+        379,
+        48
+      ]
+    },
+    {
+      "station": 13,
+      "town": "馬公市",
+      "village_label": "光榮里",
+      "votes": [
+        324,
+        475,
+        88
+      ]
+    },
+    {
+      "station": 14,
+      "town": "馬公市",
+      "village_label": "朝陽里",
+      "votes": [
+        398,
+        470,
+        130
+      ]
+    },
+    {
+      "station": 15,
+      "town": "馬公市",
+      "village_label": "朝陽里",
+      "votes": [
+        368,
+        356,
+        104
+      ]
+    },
+    {
+      "station": 16,
+      "town": "馬公市",
+      "village_label": "朝陽里",
+      "votes": [
+        326,
+        427,
+        103
+      ]
+    },
+    {
+      "station": 17,
+      "town": "馬公市",
+      "village_label": "陽明里",
+      "votes": [
+        350,
+        376,
+        67
+      ]
+    },
+    {
+      "station": 18,
+      "town": "馬公市",
+      "village_label": "陽明里",
+      "votes": [
+        345,
+        418,
+        92
+      ]
+    },
+    {
+      "station": 19,
+      "town": "馬公市",
+      "village_label": "重光里",
+      "votes": [
+        203,
+        295,
+        91
+      ]
+    },
+    {
+      "station": 20,
+      "town": "馬公市",
+      "village_label": "西衛里",
+      "votes": [
+        384,
+        370,
+        105
+      ]
+    },
+    {
+      "station": 21,
+      "town": "馬公市",
+      "village_label": "西衛里",
+      "votes": [
+        293,
+        336,
+        93
+      ]
+    },
+    {
+      "station": 22,
+      "town": "馬公市",
+      "village_label": "西文里",
+      "votes": [
+        258,
+        304,
+        70
+      ]
+    },
+    {
+      "station": 23,
+      "town": "馬公市",
+      "village_label": "西文里",
+      "votes": [
+        208,
+        333,
+        57
+      ]
+    },
+    {
+      "station": 24,
+      "town": "馬公市",
+      "village_label": "東文里",
+      "votes": [
+        439,
+        429,
+        124
+      ]
+    },
+    {
+      "station": 25,
+      "town": "馬公市",
+      "village_label": "案山里",
+      "votes": [
+        442,
+        270,
+        84
+      ]
+    },
+    {
+      "station": 26,
+      "town": "馬公市",
+      "village_label": "光華里",
+      "votes": [
+        100,
+        273,
+        7
+      ]
+    },
+    {
+      "station": 27,
+      "town": "馬公市",
+      "village_label": "前寮里",
+      "votes": [
+        195,
+        136,
+        64
+      ]
+    },
+    {
+      "station": 28,
+      "town": "馬公市",
+      "village_label": "石泉里",
+      "votes": [
+        278,
+        309,
+        93
+      ]
+    },
+    {
+      "station": 29,
+      "town": "馬公市",
+      "village_label": "菜園里",
+      "votes": [
+        159,
+        84,
+        16
+      ]
+    },
+    {
+      "station": 30,
+      "town": "馬公市",
+      "village_label": "東衛里",
+      "votes": [
+        373,
+        364,
+        79
+      ]
+    },
+    {
+      "station": 31,
+      "town": "馬公市",
+      "village_label": "安宅里",
+      "votes": [
+        152,
+        155,
+        44
+      ]
+    },
+    {
+      "station": 32,
+      "town": "馬公市",
+      "village_label": "興仁里",
+      "votes": [
+        106,
+        231,
+        57
+      ]
+    },
+    {
+      "station": 33,
+      "town": "馬公市",
+      "village_label": "烏崁里",
+      "votes": [
+        370,
+        152,
+        57
+      ]
+    },
+    {
+      "station": 34,
+      "town": "馬公市",
+      "village_label": "鐵線里",
+      "votes": [
+        125,
+        103,
+        33
+      ]
+    },
+    {
+      "station": 35,
+      "town": "馬公市",
+      "village_label": "鎖港里",
+      "votes": [
+        394,
+        245,
+        86
+      ]
+    },
+    {
+      "station": 36,
+      "town": "馬公市",
+      "village_label": "鎖港里",
+      "votes": [
+        227,
+        174,
+        75
+      ]
+    },
+    {
+      "station": 37,
+      "town": "馬公市",
+      "village_label": "山水里",
+      "votes": [
+        395,
+        316,
+        156
+      ]
+    },
+    {
+      "station": 38,
+      "town": "馬公市",
+      "village_label": "五德里",
+      "votes": [
+        82,
+        30,
+        3
+      ]
+    },
+    {
+      "station": 39,
+      "town": "馬公市",
+      "village_label": "井垵里",
+      "votes": [
+        112,
+        108,
+        29
+      ]
+    },
+    {
+      "station": 40,
+      "town": "馬公市",
+      "village_label": "嵵裡里",
+      "votes": [
+        824,
+        6,
+        1
+      ]
+    },
+    {
+      "station": 41,
+      "town": "馬公市",
+      "village_label": "風櫃里",
+      "votes": [
+        309,
+        208,
+        256
+      ]
+    },
+    {
+      "station": 42,
+      "town": "馬公市",
+      "village_label": "虎井里",
+      "votes": [
+        80,
+        185,
+        10
+      ]
+    },
+    {
+      "station": 43,
+      "town": "馬公市",
+      "village_label": "桶盤里",
+      "votes": [
+        44,
+        25,
+        7
+      ]
+    },
+    {
+      "station": 44,
+      "town": "湖西鄉",
+      "village_label": "湖西村",
+      "votes": [
+        208,
+        300,
+        72
+      ]
+    },
+    {
+      "station": 45,
+      "town": "湖西鄉",
+      "village_label": "湖東村",
+      "votes": [
+        71,
+        103,
+        14
+      ]
+    },
+    {
+      "station": 46,
+      "town": "湖西鄉",
+      "village_label": "青螺村",
+      "votes": [
+        63,
+        86,
+        3
+      ]
+    },
+    {
+      "station": 47,
+      "town": "湖西鄉",
+      "village_label": "白坑村",
+      "votes": [
+        61,
+        97,
+        9
+      ]
+    },
+    {
+      "station": 48,
+      "town": "湖西鄉",
+      "village_label": "南寮村",
+      "votes": [
+        156,
+        196,
+        51
+      ]
+    },
+    {
+      "station": 49,
+      "town": "湖西鄉",
+      "village_label": "北寮村",
+      "votes": [
+        62,
+        127,
+        15
+      ]
+    },
+    {
+      "station": 50,
+      "town": "湖西鄉",
+      "village_label": "紅羅村",
+      "votes": [
+        151,
+        163,
+        45
+      ]
+    },
+    {
+      "station": 51,
+      "town": "湖西鄉",
+      "village_label": "西溪村",
+      "votes": [
+        18,
+        275,
+        4
+      ]
+    },
+    {
+      "station": 52,
+      "town": "湖西鄉",
+      "village_label": "成功村",
+      "votes": [
+        120,
+        140,
+        26
+      ]
+    },
+    {
+      "station": 53,
+      "town": "湖西鄉",
+      "village_label": "東石村",
+      "votes": [
+        34,
+        32,
+        4
+      ]
+    },
+    {
+      "station": 54,
+      "town": "湖西鄉",
+      "village_label": "沙港村",
+      "votes": [
+        217,
+        235,
+        53
+      ]
+    },
+    {
+      "station": 55,
+      "town": "湖西鄉",
+      "village_label": "中西村",
+      "votes": [
+        51,
+        64,
+        6
+      ]
+    },
+    {
+      "station": 56,
+      "town": "湖西鄉",
+      "village_label": "鼎灣村",
+      "votes": [
+        89,
+        91,
+        9
+      ]
+    },
+    {
+      "station": 57,
+      "town": "湖西鄉",
+      "village_label": "潭邊村",
+      "votes": [
+        40,
+        109,
+        29
+      ]
+    },
+    {
+      "station": 58,
+      "town": "湖西鄉",
+      "village_label": "許家村",
+      "votes": [
+        55,
+        64,
+        13
+      ]
+    },
+    {
+      "station": 59,
+      "town": "湖西鄉",
+      "village_label": "城北村",
+      "votes": [
+        55,
+        73,
+        13
+      ]
+    },
+    {
+      "station": 60,
+      "town": "湖西鄉",
+      "village_label": "太武村",
+      "votes": [
+        21,
+        32,
+        4
+      ]
+    },
+    {
+      "station": 61,
+      "town": "湖西鄉",
+      "village_label": "隘門村",
+      "votes": [
+        139,
+        265,
+        24
+      ]
+    },
+    {
+      "station": 62,
+      "town": "湖西鄉",
+      "village_label": "林投村",
+      "votes": [
+        156,
+        387,
+        40
+      ]
+    },
+    {
+      "station": 63,
+      "town": "湖西鄉",
+      "village_label": "尖山村",
+      "votes": [
+        123,
+        119,
+        64
+      ]
+    },
+    {
+      "station": 64,
+      "town": "湖西鄉",
+      "village_label": "龍門村",
+      "votes": [
+        190,
+        722,
+        112
+      ]
+    },
+    {
+      "station": 65,
+      "town": "湖西鄉",
+      "village_label": "菓葉村",
+      "votes": [
+        109,
+        227,
+        62
+      ]
+    }
+  ],
+  "towns": [
+    {
+      "town": "馬公市",
+      "press_station_sum": [
+        11482,
+        11232,
+        3110
+      ],
+      "main": [
+        11482,
+        11232,
+        3110
+      ]
+    },
+    {
+      "town": "湖西鄉",
+      "press_station_sum": [
+        2189,
+        3907,
+        672
+      ],
+      "main": [
+        2189,
+        3906,
+        672
+      ]
+    },
+    {
+      "town": "白沙鄉",
+      "press_station_sum": [
+        2267,
+        2155,
+        264
+      ],
+      "main": [
+        2267,
+        2155,
+        264
+      ]
+    },
+    {
+      "town": "西嶼鄉",
+      "press_station_sum": [
+        1920,
+        1867,
+        417
+      ],
+      "main": [
+        1920,
+        1867,
+        417
+      ]
+    },
+    {
+      "town": "望安鄉",
+      "press_station_sum": [
+        627,
+        818,
+        138
+      ],
+      "main": [
+        627,
+        818,
+        138
+      ]
+    },
+    {
+      "town": "七美鄉",
+      "press_station_sum": [
+        623,
+        663,
+        43
+      ],
+      "main": [
+        623,
+        663,
+        43
+      ]
+    }
+  ],
+  "county_press_printed": [
+    19114,
+    20641,
+    4644
+  ],
+  "county_press_station_sum": [
+    19108,
+    20642,
+    4644
+  ],
+  "county_main": [
+    19108,
+    20641,
+    4644
+  ],
+  "limits": [
+    "林炳坤逐所加總支持現庫19,108；同期報紙全縣欄另印19,114。保留印刷值，不用它改庫。",
+    "陳癸淼湖西逐所合為3,907，政大及報紙全縣口徑仍支持3,906；無投所原表，不能任改一格。",
+    "各所選舉人、實投、無效票未列。僅研究證據，不新增地理層級，不修改正式資產。"
+  ]
+}
