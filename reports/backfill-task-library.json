@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "revision": "15a3594620edb5077dd05a36355370a4c7a015b2",
-  "taskCount": 6106,
+  "revision": "419f9d1aceb97972848a450aa398fcffd116beb2",
+  "taskCount": 6104,
   "byPriority": {
-    "P0": 487,
-    "P1": 395,
+    "P0": 486,
+    "P1": 394,
     "P2": 194,
     "P3": 4079,
     "P4": 951
@@ -14,7 +14,7 @@
     "1990": 250,
     "1991": 260,
     "1992": 115,
-    "1994": 1938,
+    "1994": 1936,
     "1995": 78,
     "1996": 221,
     "1998": 281,
@@ -37,10 +37,10 @@
     "2026": 181
   },
   "byOffice": {
-    "council": 1923,
+    "council": 1922,
     "legislative": 1104,
     "provincial-council": 307,
-    "township": 920,
+    "township": 919,
     "national-assembly": 510,
     "mayor": 688,
     "governor": 89,
@@ -49,7 +49,7 @@
   "byAuditStatus": {
     "conflict": 53,
     "missing": 1315,
-    "unverified": 4498,
+    "unverified": 4496,
     "partial": 240
   },
   "conflictBreakdown": {
@@ -9310,30 +9310,6 @@
       "priority": "P0",
       "research": null,
       "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "cdb5541ae256af5572b5a1a7",
-      "year": 1994,
-      "office": "council",
-      "electorate": "",
-      "level": "county",
-      "county": "连江县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P0",
-      "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
       "taskId": "ce889b49649ddb4cc1887b31",
@@ -21364,47 +21340,6 @@
       ],
       "priority": "P1",
       "research": null,
-      "acceptance": "独立证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "fd4bd4faf17c790723d22985",
-      "year": 1994,
-      "office": "township",
-      "electorate": "",
-      "level": "county",
-      "county": "连江县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "independent_roster",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P1",
-      "research": {
-        "checkedAt": "2026-12-09",
-        "state": "unresolved",
-        "researchPRs": [
-          554
-        ],
-        "checkedSources": [
-          {
-            "url": "https://client.matsu.idv.tw/literature/matsunews/1994_02.pdf#page=9",
-            "locator": "1994-02-05《马祖日报》印刷第2版、PDF第9页；四乡乡长当选名单",
-            "sha256": "9cdb954f6dc9d87c63a9aacd0199952cb7665fab1e2d4727016b85a1d04e0986",
-            "access": "蛋卷原件转录及指纹；主聊天此次无法重取PDF，四名候选人与当前main逐键对账通过；南竿、莒光公所乡志可读并佐证当选。"
-          }
-        ],
-        "decision": "四名已存当选人、两名连任两名新任与同期公告报道完全一致；公告日期报道为1994-02-05，非签章原件。仅附加来源，未填入新票数、号次、正式推荐或投票统计，未关闭独立名录或完整来源核验。",
-        "acceptance": "取得当届完整候选人票表、正式推荐及选委会公告；南竿、莒光实投与无效票仍待补。",
-        "evidenceReport": "sources/history-expansion/research/1994-lienchiang-township-announcement/evidence.json"
-      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
@@ -158150,6 +158085,39 @@
       "state": "not_in_current_audit_needs_acceptance"
     },
     {
+      "taskId": "fd4bd4faf17c790723d22985",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "resolved",
+        "researchPRs": [
+          554,
+          577
+        ],
+        "checkedSources": [
+          {
+            "url": "https://client.matsu.idv.tw/literature/matsunews/1994_02.pdf#page=9",
+            "locator": "1994-02-05《马祖日报》印刷第2版、PDF第9页；四乡乡长当选名单",
+            "sha256": "9cdb954f6dc9d87c63a9aacd0199952cb7665fab1e2d4727016b85a1d04e0986",
+            "access": "蛋卷原件转录及指纹；主聊天此次无法重取PDF，四名候选人与当前main逐键对账通过；南竿、莒光公所乡志可读并佐证当选。"
+          },
+          {
+            "url": "https://client.matsu.idv.tw/literature/matsunews/1994_01.pdf#page=37",
+            "locator": "1994-01-19《马祖日报》PDF37页，选委会1月18日公布后完整候选人名单",
+            "sha256": "ee3fccdb484f7a6ad19b40112c11c2c8b42ea4344f086d6886afdd642cbc60f5",
+            "access": "研究原图及指纹；正式数据姓名号次逐键核验；本轮未能重开原件"
+          },
+          {
+            "url": "https://client.matsu.idv.tw/literature/matsunews/1994_01.pdf#page=39",
+            "locator": "同报PDF39页复核两类候选总人数"
+          }
+        ],
+        "decision": "四名已存当选人、两名连任两名新任与同期公告报道完全一致；公告日期报道为1994-02-05，非签章原件。仅附加来源，未填入新票数、号次、正式推荐或投票统计，未关闭独立名录或完整来源核验。；#577 独立候选成员与号次，县议员15人／乡长4人完整匹配。仅结案名录维度。",
+        "acceptance": "正式票表、当选公告、推荐、统计及边界缺口分开追踪。",
+        "evidenceReport": "sources/history-expansion/research/1994-lienchiang-published-candidate-rosters/evidence.json"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
       "taskId": "4f90803b6589aaf6e0f76eea",
       "research": {
         "checkedAt": "2026-12-09",
@@ -158239,6 +158207,32 @@
         "decision": "采用李宗藩；中选会第272次会议可读正文明确称同届候选人李宗藩，政大《选举研究》表1第10页同名234237票。原始暂存李宗潘留档，不改得票、推荐、性别、现任或当选。",
         "evidenceReport": "sources/history-expansion/research/20261209-mayor-1989-name-variants/evidence.json",
         "acceptance": "姓名采用值已裁定；当届原始票表、候选名录及其他字段仍待核。"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "cdb5541ae256af5572b5a1a7",
+      "research": {
+        "researchPRs": [
+          577
+        ],
+        "checkedSources": [
+          {
+            "url": "https://client.matsu.idv.tw/literature/matsunews/1994_01.pdf#page=37",
+            "locator": "1994-01-19《马祖日报》PDF37页，选委会1月18日公布后完整候选人名单",
+            "sha256": "ee3fccdb484f7a6ad19b40112c11c2c8b42ea4344f086d6886afdd642cbc60f5",
+            "access": "研究原图及指纹；正式数据姓名号次逐键核验；本轮未能重开原件"
+          },
+          {
+            "url": "https://client.matsu.idv.tw/literature/matsunews/1994_01.pdf#page=39",
+            "locator": "同报PDF39页复核两类候选总人数"
+          }
+        ],
+        "decision": "#577 独立候选成员与号次，县议员15人／乡长4人完整匹配。仅结案名录维度。",
+        "checkedAt": "2026-12-10",
+        "state": "resolved",
+        "acceptance": "正式票表、当选公告、推荐、统计及边界缺口分开追踪。",
+        "evidenceReport": "sources/history-expansion/research/1994-lienchiang-published-candidate-rosters/evidence.json"
       },
       "state": "not_in_current_audit_needs_acceptance"
     }
