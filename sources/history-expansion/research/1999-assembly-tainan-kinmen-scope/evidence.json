@@ -147,9 +147,12 @@
     {
       "name": "錢林慧君",
       "value": "女",
-      "method": "cross-election official role and NCCU records",
+      "method": "cross-election; exact official name unique in 1998 archive + same city/county + compatible candidacy context; identity additionally corroborated by NCCU/Control Yuan records",
       "source": "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=J9AA%40I8888888888iii%28%28",
-      "identity": "https://www.cy.gov.tw/IntraGen_DetailS1.aspx?file_id=27934&n=642"
+      "identity": "https://www.cy.gov.tw/IntraGen_DetailS1.aspx?file_id=27934&n=642",
+      "reference_file": "assets/history-local-1998.json",
+      "reference_id": "1998-council:台南市:regional:第3选举区:2",
+      "reference_office": "1998-council"
     }
   ],
   "pending": {
@@ -158,5 +161,35 @@
     "both": "法定推荐原件、乡镇分票、候选者当日现任仍待核；本批不补新票、不提升核心完整度。",
     "tainan": "四项统计仍是此前转引；《台南市第一選舉區選出之第三屆國民大會代表補選選務總報告》121–123页为待查线索。",
     "kinmen": "选举人数、实投、无效票仍空；14,017是已知两人有效票合计。"
+  },
+  "main_verification": {
+    "gender": [
+      {
+        "county": "臺南市",
+        "name": "褚顯明",
+        "referenceId": "1998-council:台南市:regional:第2选举区:11"
+      },
+      {
+        "county": "臺南市",
+        "name": "錢林慧君",
+        "referenceId": "1998-council:台南市:regional:第3选举区:2"
+      },
+      {
+        "county": "臺南市",
+        "name": "蔡啟新",
+        "referenceId": "1998-council:台南市:regional:第4选举区:9"
+      },
+      {
+        "county": "金門縣",
+        "name": "王水彰",
+        "referenceId": "1998-council:金门县:regional:第1选举区:14"
+      },
+      {
+        "county": "金門縣",
+        "name": "李沃士",
+        "referenceId": "1998-council:金门县:regional:第1选举区:17"
+      }
+    ],
+    "note": "Five cross-election gender fields are checked against unique official 1998 local-election candidacy IDs. The 1999 original registration gender column remains unavailable; these are corroborating attributes, not substitutes for the original form. 蔣月琴 remains outside this five-person verification set and retains its separate provisional cross-election evidence."
   }
 }
