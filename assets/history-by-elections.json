@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "nature": "by-election",
   "catalogCoverage": {
     "legislative": "partial",
@@ -6249,7 +6249,19 @@
       },
       "geometry": null,
       "result_source": "https://web.cec.gov.tw/api/file/67e50f78-14fb-438e-b306-d8d49318a95e.pdf",
-      "turnout_source": "https://web.cec.gov.tw/api/file/67e50f78-14fb-438e-b306-d8d49318a95e.pdf"
+      "turnout_source": "https://web.cec.gov.tw/api/file/67e50f78-14fb-438e-b306-d8d49318a95e.pdf",
+      "winnerAnnouncement": {
+        "date": "2020-04-21",
+        "documentNumber": null,
+        "evidenceLevel": "publication-confirmed-by-minutes",
+        "source": "https://web.cec.gov.tw/api/file/5c06ac7c-e486-4d1d-b2bb-b815d2bf48c8.pdf#page=1",
+        "sourceSha256": "0906f3f692a2c82a15bc506980cf3aef6ffc059179ea92a9395016c89bf8ffa1",
+        "locator": "花莲县选委会第353次会议第1页执行情况第1案",
+        "winnerAsPrinted": null,
+        "review": "主聊天独立读取官方会议纪要文本，明确2020-04-21已实际公告；截图不可得，原公告及文号待核。",
+        "evidenceReport": "sources/history-expansion/research/shoufeng-2012-precinct-returns-2020-notice.json",
+        "researchPR": 591
+      }
     },
     {
       "id": "by:township:2020-03-28:花莲县:豐濱鄉",
@@ -13788,7 +13800,23 @@
       "result_source": "https://web.cec.gov.tw/api/file/ad5dda6c-b228-484e-9e7b-2717c491976a.pdf",
       "turnout_source": "https://web.cec.gov.tw/api/file/ad5dda6c-b228-484e-9e7b-2717c491976a.pdf",
       "source_notes": "当届选举公报「推荐之政党」明确载明无。按正式推荐字段归入无党籍，不否定报道所载个人党籍。公报：https://web.cec.gov.tw/api/file/20f018e2-efa3-4877-97ea-97768d294713.jpg",
-      "candidate_source": "https://web.cec.gov.tw/api/file/20f018e2-efa3-4877-97ea-97768d294713.jpg"
+      "candidate_source": "https://web.cec.gov.tw/api/file/20f018e2-efa3-4877-97ea-97768d294713.jpg",
+      "precinctReturnEvidence": {
+        "source": "https://web.cec.gov.tw/api/file/4a7f2c43-64a0-41a8-bcbe-64eb5627457f.pdf#page=1",
+        "sourceSha256": "d93b2ec0ee12800c8fa51b36df5e797efe960e5e79e75875832c639e63bfdd8a",
+        "precinctCount": 21,
+        "totals": {
+          "candidateVotes": 5109,
+          "electorate": 14990,
+          "ballots": 5229,
+          "valid": 5109,
+          "invalid": 120
+        },
+        "evidenceLevel": "research-transcription-reconciled-to-existing-total",
+        "evidenceReport": "sources/history-expansion/research/shoufeng-2012-precinct-returns-2020-notice.json",
+        "researchPR": 591,
+        "review": "逐所整数复算与现库乡级统计一致；本轮原图不可读，逐所明细仅留研究附件，不计核心缺口。"
+      }
     },
     {
       "id": "by:township:2012-04-28:彰化县:鹿港鎮",
