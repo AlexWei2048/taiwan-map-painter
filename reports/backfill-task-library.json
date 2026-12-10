@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "revision": "d8a256849cf66867a8ce35d8b3911acea26a1cb7",
-  "taskCount": 6108,
+  "revision": "4dbf45b3c4cc07d02de88a065574b01e5cb8bd60",
+  "taskCount": 6107,
   "byPriority": {
-    "P0": 489,
+    "P0": 488,
     "P1": 395,
     "P2": 194,
     "P3": 4079,
     "P4": 951
   },
   "byYear": {
-    "1989": 624,
+    "1989": 623,
     "1990": 250,
     "1991": 260,
     "1992": 115,
@@ -39,21 +39,21 @@
   "byOffice": {
     "council": 1923,
     "legislative": 1104,
-    "mayor": 689,
     "provincial-council": 307,
     "township": 920,
     "national-assembly": 511,
+    "mayor": 688,
     "governor": 89,
     "president": 565
   },
   "byAuditStatus": {
-    "conflict": 55,
+    "conflict": 54,
     "missing": 1315,
     "unverified": 4498,
     "partial": 240
   },
   "conflictBreakdown": {
-    "core": 37,
+    "core": 36,
     "ancillary": 18
   },
   "records": [
@@ -164,31 +164,6 @@
         "decision": "本批仅补实际取得的分乡票、地方统计、逐人身份或原计票表核验。保留原值及未核维度，不认证整区票表、正式公告或几何。；#307 已采用71性别、24明确推荐、1现任及1姓名裁定；原票数、当选、席次与未核字段不变，不提前关闭整组任务。",
         "acceptance": "按独立来源、完整覆盖及正式公告进一步核验。"
       },
-      "acceptance": "取得原始资料并对账，解决来源冲突"
-    },
-    {
-      "taskId": "aa0dde83bccce5722e07e6f7",
-      "year": 1989,
-      "office": "mayor",
-      "electorate": "",
-      "level": "county",
-      "county": "原台南县",
-      "district": "",
-      "recordId": "1989-mayor:李宗潘",
-      "name": "李宗潘",
-      "field": "candidate_name",
-      "auditStatus": "conflict",
-      "collectionState": "conflict",
-      "verificationState": "conflict",
-      "sources": [
-        "sources/history-expansion/mayor-1989-secondary-staging.json"
-      ],
-      "notes": [
-        "李宗潘：原暂存 李宗潘／另一来源 李宗藩；逐人原表待核，不覆盖已存结果。"
-      ],
-      "conflictScope": "core",
-      "priority": "P0",
-      "research": null,
       "acceptance": "取得原始资料并对账，解决来源冲突"
     },
     {
@@ -158267,6 +158242,17 @@
         "decision": "1989原高雄市第1区15号采用市选委会《高雄市选举史》印584曾锡荣（曾錫榮）；二手曹錫榮留档。未核身份证或最终清册。",
         "evidenceReport": "sources/history-expansion/research/1989-kaohsiung-city-council/candidate-returns.json",
         "acceptance": "采用值已裁定，原始异文保留，不提升其他字段核验。"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "aa0dde83bccce5722e07e6f7",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "resolved",
+        "decision": "采用李宗藩；中选会第272次会议可读正文明确称同届候选人李宗藩，政大《选举研究》表1第10页同名234237票。原始暂存李宗潘留档，不改得票、推荐、性别、现任或当选。",
+        "evidenceReport": "sources/history-expansion/research/20261209-mayor-1989-name-variants/evidence.json",
+        "acceptance": "姓名采用值已裁定；当届原始票表、候选名录及其他字段仍待核。"
       },
       "state": "not_in_current_audit_needs_acceptance"
     }

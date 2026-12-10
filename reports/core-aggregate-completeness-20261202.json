@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
-  "revision": "d8a256849cf66867a8ce35d8b3911acea26a1cb7",
+  "revision": "4dbf45b3c4cc07d02de88a065574b01e5cb8bd60",
   "scope": "所有县市",
   "before": {
-    "conflict": 13,
+    "partial": 2,
     "core": 30,
-    "partial_verified": 12,
-    "partial": 1
+    "conflict": 12,
+    "partial_verified": 12
   },
   "after": {
-    "conflict": 13,
+    "partial": 2,
     "core": 42,
-    "partial": 1
+    "conflict": 12
   },
   "conflictScopeCounts": {
-    "core": 12,
+    "core": 11,
     "ancillary": 1,
     "unclassified": 0
   },
@@ -23,11 +23,11 @@
       "office": "mayor",
       "year": 1989,
       "scope": "所有县市",
-      "before": "conflict",
-      "status": "conflict",
-      "conflictScope": "core",
+      "before": "partial",
+      "status": "partial",
+      "conflictScope": null,
       "conflictBreakdown": {
-        "core": 1,
+        "core": 0,
         "ancillary": 0
       },
       "composedCountyRoster": false,
@@ -123,7 +123,7 @@
         },
         {
           "county": "原台南县",
-          "status": "conflict"
+          "status": "partial_verified"
         },
         {
           "county": "原高雄县",
