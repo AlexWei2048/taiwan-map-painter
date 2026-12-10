@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "9aa5d76084625caab383939d8ea7e4fbb88fe09a",
+  "revision": "e89b700fb0116e32c3d3857b83e4d3e2406287a8",
   "taskCount": 6104,
   "byPriority": {
     "P0": 486,
@@ -11641,20 +11641,31 @@
       "conflictScope": "core",
       "priority": "P0",
       "research": {
-        "checkedAt": "2026-12-09",
+        "checkedAt": "2026-12-10",
         "state": "unresolved",
         "researchPRs": [
           413,
-          511
+          511,
+          582
         ],
         "checkedSources": [
           {
             "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/511",
             "locator": "sources/history-1998-jianshi-township-recount-20261204.json",
             "access": "已合并，12所48格及三版票数独立复算；原判决全文本轮未重新取得"
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/30a0f6ad-1863-466e-8fff-f3e0745b9688.pdf#page=12",
+            "locator": "中选会第278次会议记录，印刷页146，PDF第12页",
+            "access": "主聊天直接读取官方PDF文字层；明确记载江瑞乾有效票1423、曾効忠1422，并要求主管选委会依法重行审定及重行公告；未载地方最终公告日期或完整票表。"
+          },
+          {
+            "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/094%E5%B9%B4/11%E6%96%B0%E7%AB%B9%E7%B8%A3/%E6%96%B0%E7%AB%B9%E7%B8%A3%E8%AD%B0%E5%93%A1.pdf#page=2",
+            "locator": "2005年新竹县议员选举公报，第2页，第十一选举区2号江瑞乾学经历",
+            "access": "研究PR存档摘录为「尖石乡二届乡长」；网页工具本轮无法直接读取该PDF，不能据此推断具体任期年份。"
           }
         ],
-        "decision": "已验收司法重验统计：选举人数5301（继承原值）、实投3879、有效3776、无效103；原公告有效3781、无效98及当选标记保持。12所原始票格供独立对账。",
+        "decision": "第278次中选会会议记录已独立核实司法勘验票数为江瑞乾1423、曾効忠1422，并要求依法重行审定、重行公告；2005年候选人公报的「尖石乡二届乡长」只能证明曾任两届，不能单独确定1998年最终任期。尚未取得尖石乡地方正式重行公告及日期，继续保留P0来源冲突，不改原公告票数、不新增补选。",
         "acceptance": "取得正式重行公告及日期、正式修订统计；在此之前保留冲突，不升格核心完整。"
       },
       "acceptance": "取得原始资料并对账，解决来源冲突"
@@ -90875,7 +90886,32 @@
         "独立证据尚未通过；不等于原始票表缺失"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "partial",
+        "researchPRs": [
+          579
+        ],
+        "checkedSources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/5cc8ffcc-37a6-4606-a877-5594a882fa44.pdf#page=1",
+            "locator": "附錄五之十六（一）高雄市第4屆市長選舉結果清冊",
+            "access": "主聊天直接查看PDF页面图像，五名候选人票数及当选栏与正式资产逐人一致。"
+          },
+          {
+            "url": "https://web.cec.gov.tw/khec/article/37757",
+            "locator": "原高雄市市长选举文献索引",
+            "access": "官方索引列第4届市长选举为2006-12-09；未列2008-01-12该场。"
+          },
+          {
+            "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=KSHV%2C96%2C%E9%81%B8%E4%B8%8A%2C13%2C20071116%2C2",
+            "locator": "高雄高分院96年度选上字第13号",
+            "access": "研究PR保存裁判链接、版本差异及SHA；本轮网页工具无法直接读取裁判正文，未以此改写正式票数。"
+          }
+        ],
+        "decision": "原公告五人票表及票数已由中选会官方结果清册核实；司法重验的两人票数作为独立版本保存，不覆盖原公告。高雄市选委会官方档案索引只列2006-12-09第4届市长选举，不新增2008-01-12补选。覆盖审计矩阵的sourceVerified旗标尚未更新，故此任务仍留在审计中。",
+        "acceptance": "将官方原始结果清册及司法重验来源完整纳入审计矩阵；边界核验另行完成。"
+      },
       "acceptance": "独立证据与现行记录匹配并通过审计"
     },
     {
