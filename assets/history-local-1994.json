@@ -2895,6 +2895,91 @@
         "invalid_votes": 692,
         "limitation": "唯一候選人得票即有效票，無效票為投票數減有效票；推導值非原印統計。"
       }
+    },
+    {
+      "contest_id": "1994-township:台东县:regional:金峰乡",
+      "election_id": "1994-township",
+      "county_id": "台东县",
+      "county_name": "台东县",
+      "county_name_official": "臺東縣",
+      "district_id": "1994-township:台东县:regional:金峰乡",
+      "district_name": "金峰乡",
+      "district_name_official": "金峰鄉",
+      "electorate": "regional",
+      "election_date": "1994-01-29",
+      "valid_votes": 1383,
+      "seats": 1,
+      "reserved_seats": 0,
+      "scope_names": [],
+      "district_number": 0,
+      "registered_voters": 2213,
+      "ballots_cast": 1542,
+      "invalid_votes": 159,
+      "source_url": "https://www.ttjfng.gov.tw/home/images/download/statistics113/03.xls",
+      "profile_source": "https://www.ttjfng.gov.tw/home/images/download/statistics113/03.xls",
+      "profile_evidence": {
+        "method": "two_previously_reviewed_official_yearbook_xls_rows",
+        "sources": [
+          {
+            "url": "https://www.ttjfng.gov.tw/home/images/download/statistics113/03.xls",
+            "title": "113年金峰鄉統計年報",
+            "sha256": "727d5817a9d9a05ec682909903cc4db01fd2640e0385acf270542aa23c0ef655",
+            "bytes": 111616,
+            "sheet": "3-6",
+            "row_1_based": 21,
+            "locator": "表3-6，印刷54–55頁，工作表3-6，Excel第21列，83/01/29",
+            "original_cells": [
+              "第 12 屆",
+              "12th Assembly",
+              "83/01/29",
+              2213,
+              1,
+              1,
+              0,
+              1542,
+              1383,
+              159,
+              0,
+              "蘇忠春",
+              "",
+              "",
+              69.68,
+              100
+            ],
+            "read_method": "original_xls_cells"
+          },
+          {
+            "url": "https://www.ttjfng.gov.tw/home/images/download/statistics112/3行政組織.xls",
+            "title": "112年金峰鄉統計年報",
+            "sha256": "3c4d27163c15e63e561f26b3972a78170f31c5bbcb2baaee92d2dbb48f76a584",
+            "bytes": 109056,
+            "sheet": "3-6",
+            "row_1_based": 21,
+            "locator": "表3-6，印刷54–55頁，工作表3-6，Excel第21列，83/01/29",
+            "original_cells": [
+              "第 12 屆",
+              "12th Assembly",
+              "83/01/29",
+              2213,
+              1,
+              1,
+              0,
+              1542,
+              1383,
+              159,
+              0,
+              "蘇忠春",
+              "",
+              "",
+              69.68,
+              100
+            ],
+            "read_method": "original_xls_cells"
+          }
+        ],
+        "source_record": "sources/history-1994-reviewed-town-profiles-20261202.json",
+        "limitation": "沿用已核验电子表原始单元格；本轮未重新下载原文件。非1994当届原始开票表。"
+      }
     }
   ],
   "candidacies": [
@@ -12567,6 +12652,45 @@
         "as_printed": "中國國民黨",
         "interpretation": "中國國民黨",
         "method": "previously_accepted_gazette_transcription"
+      }
+    },
+    {
+      "candidacy_id": "1994-township:台东县:regional:金峰乡:1",
+      "contest_id": "1994-township:台东县:regional:金峰乡",
+      "ballot_number": "1",
+      "candidate_name": "苏忠春",
+      "candidate_name_official": "蘇忠春",
+      "gender": "男",
+      "incumbent_at_election": false,
+      "party_name": "政党资料缺失",
+      "party_name_official": null,
+      "votes": 1383,
+      "vote_share": 100,
+      "elected_official": true,
+      "elected_mark": "*",
+      "incumbent_source": {
+        "name": "郭福連",
+        "source_url": "https://zh.wikipedia.org/wiki/%E9%87%91%E5%B3%B0%E9%84%89_(%E5%8F%B0%E7%81%A3)",
+        "secondary_source": "assets/history-local-1998.json",
+        "source_locator": "既存相邻任期名录第10–11届郭福連、第12届蘇忠春；1998同乡蘇忠春列男性、现任。非1994投票日逐日任免清册。",
+        "method": "historical_successive_term_roster_inference",
+        "value": false
+      },
+      "ballot_number_source": {
+        "value": 1,
+        "method": "statutory_single_candidate_number_inference",
+        "source_url": "https://web.law.ntpc.gov.tw/Scripts/FLAWDOC02.aspx?RCODE2=B0040018&RNO=9&rtype=H",
+        "crosscheck_url": "https://6laws.net/6law/law3/%E5%85%AC%E8%81%B7%E4%BA%BA%E5%93%A1%E9%81%B8%E8%88%89%E7%BD%B7%E5%85%8D%E6%B3%95%E6%96%BD%E8%A1%8C%E7%B4%B0%E5%89%87.htm",
+        "source_locator": "选罢法施行细则第38条：1991年8月28日修正前条文与1994年9月16日修正后、2003年12月17日修正前条文均明确单一候选人为1号。1994年1月29日当日版本未直接取得；以两侧历史条文及已记录的同额竞选事实交叉推定，非当届公报直接转录。",
+        "contest_source_url": "https://www.ttjfng.gov.tw/home/images/download/statistics113/03.xls",
+        "contest_source_locator": "表3-6，印刷54–55頁，工作表3-6，Excel第21列，83/01/29"
+      },
+      "vote_evidence": {
+        "method": "single_candidate_valid_votes",
+        "source_url": "https://www.ttjfng.gov.tw/home/images/download/statistics113/03.xls",
+        "source_locator": "表3-6，印刷54–55頁，工作表3-6，Excel第21列，83/01/29",
+        "source_sha256": "727d5817a9d9a05ec682909903cc4db01fd2640e0385acf270542aa23c0ef655",
+        "corroboration": "https://www.ttjfng.gov.tw/home/images/download/statistics112/3行政組織.xls"
       }
     }
   ],
@@ -22442,6 +22566,22 @@
       "electedMark": "*",
       "level": "town",
       "town": "信义乡"
+    },
+    {
+      "type": "township",
+      "electorate": "regional",
+      "county": "台东县",
+      "name": "苏忠春",
+      "district": "",
+      "number": "1",
+      "party": "政党资料缺失",
+      "gender": "男",
+      "incumbent": false,
+      "votes": 1383,
+      "elected": true,
+      "electedMark": "*",
+      "level": "town",
+      "town": "金峰乡"
     }
   ],
   "townProfiles": [

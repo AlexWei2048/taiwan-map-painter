@@ -13107,6 +13107,62 @@
       "state": "resolved",
       "acceptance": "正式票表、当选公告、推荐、统计及边界缺口分开追踪。",
       "evidenceReport": "sources/history-expansion/research/1994-lienchiang-published-candidate-rosters/evidence.json"
+    },
+    "d7b69b0738d74d05c2787ae3": {
+      "checkedAt": "2026-12-10",
+      "state": "resolved",
+      "checkedSources": [
+        {
+          "url": "https://www.ttjfng.gov.tw/home/images/download/statistics113/03.xls",
+          "locator": "表3-6，印刷54–55頁，工作表3-6，Excel第21列，83/01/29",
+          "sha256": "727d5817a9d9a05ec682909903cc4db01fd2640e0385acf270542aa23c0ef655",
+          "observed": [
+            "第 12 屆",
+            "12th Assembly",
+            "83/01/29",
+            2213,
+            1,
+            1,
+            0,
+            1542,
+            1383,
+            159,
+            0,
+            "蘇忠春",
+            "",
+            "",
+            69.68,
+            100
+          ],
+          "access": "复核已归档的原始XLS单元格及文件指纹；本轮未重新下载"
+        },
+        {
+          "url": "https://www.ttjfng.gov.tw/home/images/download/statistics112/3行政組織.xls",
+          "locator": "表3-6，印刷54–55頁，工作表3-6，Excel第21列，83/01/29",
+          "sha256": "3c4d27163c15e63e561f26b3972a78170f31c5bbcb2baaee92d2dbb48f76a584",
+          "observed": [
+            "第 12 屆",
+            "12th Assembly",
+            "83/01/29",
+            2213,
+            1,
+            1,
+            0,
+            1542,
+            1383,
+            159,
+            0,
+            "蘇忠春",
+            "",
+            "",
+            69.68,
+            100
+          ],
+          "access": "复核已归档的原始XLS单元格及文件指纹；本轮未重新下载"
+        }
+      ],
+      "decision": "已有单候选人票表及四项投票统计经两版年报对账，按海端乡等既有规则转入正式选区、候选人和乡镇地图行；1号为历史条文推导，推荐政党仍未知，原始开票表及任免证据待查。仅关闭完整候选票表缺口，不宣称全部字段已核。",
+      "acceptance": "完整候选人数、个人票数、当选状态及投票统计闭合；剩余字段由审计另行追踪。"
     }
   }
 }

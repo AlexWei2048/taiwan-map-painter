@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-10",
+  "base": "9c0bd5f4528f87b9b34d476434dcb5b950b69795",
+  "taskId": "d7b69b0738d74d05c2787ae3",
+  "contestId": "1994-township:台东县:regional:金峰乡",
+  "sourceRecord": "sources/history-1994-reviewed-town-profiles-20261202.json",
+  "sources": [
+    {
+      "url": "https://www.ttjfng.gov.tw/home/images/download/statistics113/03.xls",
+      "title": "113年金峰鄉統計年報",
+      "sha256": "727d5817a9d9a05ec682909903cc4db01fd2640e0385acf270542aa23c0ef655",
+      "bytes": 111616,
+      "sheet": "3-6",
+      "row_1_based": 21,
+      "locator": "表3-6，印刷54–55頁，工作表3-6，Excel第21列，83/01/29",
+      "original_cells": [
+        "第 12 屆",
+        "12th Assembly",
+        "83/01/29",
+        2213,
+        1,
+        1,
+        0,
+        1542,
+        1383,
+        159,
+        0,
+        "蘇忠春",
+        "",
+        "",
+        69.68,
+        100
+      ],
+      "read_method": "original_xls_cells"
+    },
+    {
+      "url": "https://www.ttjfng.gov.tw/home/images/download/statistics112/3行政組織.xls",
+      "title": "112年金峰鄉統計年報",
+      "sha256": "3c4d27163c15e63e561f26b3972a78170f31c5bbcb2baaee92d2dbb48f76a584",
+      "bytes": 109056,
+      "sheet": "3-6",
+      "row_1_based": 21,
+      "locator": "表3-6，印刷54–55頁，工作表3-6，Excel第21列，83/01/29",
+      "original_cells": [
+        "第 12 屆",
+        "12th Assembly",
+        "83/01/29",
+        2213,
+        1,
+        1,
+        0,
+        1542,
+        1383,
+        159,
+        0,
+        "蘇忠春",
+        "",
+        "",
+        69.68,
+        100
+      ],
+      "read_method": "original_xls_cells"
+    }
+  ],
+  "checks": {
+    "candidateCount": 1,
+    "candidateVotes": 1383,
+    "validVotes": 1383,
+    "invalidVotes": 159,
+    "ballotsCast": 1542,
+    "electorate": 2213,
+    "turnoutPercent": 69.68,
+    "voteShare": 100,
+    "duplicateContest": false,
+    "duplicateCandidate": false,
+    "oldPartialEvidenceRetained": true
+  },
+  "remaining": [
+    "1994原始开票表",
+    "当届正式推荐政党",
+    "原始号次",
+    "投票日原始任免记录"
+  ],
+  "decision": "按既有同额竞选规则恢复正式候选结果；不将1998年政党移用于1994年。",
+  "limitations": [
+    "本轮未重新下载两份XLS，沿用已经核验的原始单元格及SHA-256。",
+    "不新增原始票数，只将已归档证据转化为可用的完整候选票表。"
+  ]
+}
