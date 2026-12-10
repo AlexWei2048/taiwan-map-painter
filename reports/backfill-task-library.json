@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "b21e8aa58458fe80c848e36ee2a951182d4afa94",
+  "revision": "01ef41e6b94c17f4ebc938fb1431e025eb58c14b",
   "taskCount": 6104,
   "byPriority": {
     "P0": 486,
@@ -663,7 +663,30 @@
       ],
       "conflictScope": "core",
       "priority": "P0",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "checkedSources": [
+          {
+            "url": "https://twlld.nmth.gov.tw/literal-detail/304/7/1",
+            "locator": "《今日馬祖》第55期（1992），〈二屆立委選舉圓滿成功〉，目录著录9–13页",
+            "access": "检索索引可读，原页直取失败，未获得图像或正文"
+          },
+          {
+            "url": "https://twlld.nmth.gov.tw/literal-detail/304/8/1",
+            "locator": "同刊，连江县选举委员会〈二屆立委選務繳出漂亮成績單〉，目录著录14–19页",
+            "access": "检索索引可读，原页直取失败，未获得图像或正文"
+          },
+          {
+            "url": "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=J9AA%3AI8888888888iii%28%28",
+            "locator": "现有任务所列政大资料",
+            "access": "本轮直取失败"
+          }
+        ],
+        "decision": "新增同期馆藏来源定位，尚无可核票表；维持现有候选票和统计，不关闭冲突。",
+        "acceptance": "取得完整原始图像，逐乡核对候选号次、姓名、得票、选举人数、实投、有效及无效票并定位差额；保存原件指纹。",
+        "handoff": "reports/research-handoffs/20261210-main-1992-lienchiang-archive-leads.md"
+      },
       "acceptance": "取得原始资料并对账，解决来源冲突"
     },
     {
