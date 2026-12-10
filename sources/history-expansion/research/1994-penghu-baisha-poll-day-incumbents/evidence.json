@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "base_main_commit": "ce05b41c9fd753224091032fd65236642b3282a5",
+  "checked_at": "2026-12-11",
+  "election_date": "1994-01-29",
+  "office": "township",
+  "nature": "regular",
+  "county": "澎湖縣",
+  "district": "白沙鄉",
+  "sources": {
+    "19940201_02": {
+      "title": "建國日報",
+      "date": "1994-02-01",
+      "printed_page": 2,
+      "locator": "〈白沙插花研習活動 婦女參加興致高昂〉，標題左側內文，白沙鄉鄉長鄭武雄主持1月31日活動",
+      "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199402/pb19940201_02.jpg",
+      "sha256": "8413b6cb211f0f0c3c79bd7434a5248b2de53f08f2622f86f49c8fabb1e4ceb6"
+    },
+    "19940130_03": {
+      "title": "建國日報",
+      "date": "1994-01-30",
+      "printed_page": 3,
+      "locator": "右上第12屆鄉長選舉票數統計表白沙鄉三人；只匹配名次、姓名和票，不以落選判斷現任",
+      "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199401/pb19940130_03.jpg",
+      "sha256": "8364164accaf7fb3d5a2d9e898e042870efb3e04768353a9606bd6a3ff007bcb"
+    },
+    "0055_225": {
+      "title": "重修白沙鄉志",
+      "printed_page": 193,
+      "locator": "表3.1.3.4，選委會供表：第11屆鄭武雄、第12屆魏長源；表3.1.3.5列當屆候選人",
+      "url": "https://phb.tw/Page/0055_225",
+      "scan_url": "https://penghu-info.jp-tyo-1.linodeobjects.com/Book/23/01/0055/0055_225.jpg",
+      "sha256": "15a79d82bf5a2ce96fb5d53365ee51078b0e6c2f2ed27a304108cb2c377bef1f"
+    },
+    "0055_671": {
+      "title": "重修白沙鄉志",
+      "printed_page": 645,
+      "locator": "白沙鄉立圖書館：鄭武雄1991年以鄉長身分規劃新建館舍",
+      "url": "https://phb.tw/Page/0055_671",
+      "scan_url": "https://penghu-info.jp-tyo-1.linodeobjects.com/Book/23/01/0055/0055_671.jpg",
+      "sha256": "b06bf1a86a1650232924955c81b7e7b3391b2eb788620d8fe9f73999a3ff29d7"
+    }
+  },
+  "officeholder": "鄭武雄",
+  "changes": [
+    {
+      "ballot_number": 1,
+      "candidate_name": "宋國進",
+      "existing_votes": 2124,
+      "task_id": "36a8585b2be14e36f85df383",
+      "field": "incumbent_at_election",
+      "old_value": null,
+      "new_value": false,
+      "source_ids": [
+        "19940201_02",
+        "19940130_03",
+        "0055_225",
+        "0055_671"
+      ],
+      "status": "verified_by_term_roster_and_contemporary_officeholder_report"
+    },
+    {
+      "ballot_number": 2,
+      "candidate_name": "鄭英治",
+      "existing_votes": 581,
+      "task_id": "819f623692ba165ba83d87c1",
+      "field": "incumbent_at_election",
+      "old_value": null,
+      "new_value": false,
+      "source_ids": [
+        "19940201_02",
+        "19940130_03",
+        "0055_225",
+        "0055_671"
+      ],
+      "status": "verified_by_term_roster_and_contemporary_officeholder_report"
+    }
+  ],
+  "reason": "第11屆名錄及任內事蹟均指向鄭武雄；同期報紙確認投票後兩天仍以白沙鄉鄉長身分主持活動，第12屆魏長源3月1日就職。《路與橋》第140期第15頁據既有 main 交接；不從落選、同姓或上一屆當選單獨推定。",
+  "limits": [
+    "報紙為同期在任旁證，非投票當日任免原件。",
+    "既有當選人魏長源的非現任值不重錄。",
+    "未發現當屆鄭英治性別或三人正式推薦原表，維持缺值。"
+  ]
+}
