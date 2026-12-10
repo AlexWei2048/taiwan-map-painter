@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "4dbf45b3c4cc07d02de88a065574b01e5cb8bd60",
+  "revision": "15a3594620edb5077dd05a36355370a4c7a015b2",
   "scope": "所有县市",
   "before": {
     "partial": 2,
@@ -2832,7 +2832,7 @@
       "status": "conflict",
       "conflictScope": "core",
       "conflictBreakdown": {
-        "core": 6,
+        "core": 5,
         "ancillary": 10
       },
       "rosterVerified": false,
@@ -2894,12 +2894,6 @@
           "total": 9
         },
         {
-          "group": "geography",
-          "label": "新竹市地方候选票（市志转录待原表）",
-          "complete": 11,
-          "total": 12
-        },
-        {
           "key": "minority_incumbent",
           "label": "少数民族候选人现任（无已知来源冲突）",
           "complete": 7,
@@ -2956,10 +2950,6 @@
         },
         {
           "county": "南投县",
-          "status": "conflict"
-        },
-        {
-          "county": "新竹市",
           "status": "conflict"
         }
       ]

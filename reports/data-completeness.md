@@ -1,10 +1,10 @@
 # 数据完整性审计
 
-数据基准：`4dbf45b3c4cc07d02de88a065574b01e5cb8bd60`。行数为任务记录数，非缺失候选人总数。
+数据基准：`15a3594620edb5077dd05a36355370a4c7a015b2`。行数为任务记录数，非缺失候选人总数。
 
 ## 状态
 
-- conflict: 54
+- conflict: 53
 - unverified: 811
 - missing: 1063
 - partial: 239
@@ -12,7 +12,7 @@
 
 ## 未裁定数据冲突
 
-- 数据冲突：54
+- 数据冲突：53
 
 原始异文留档，已裁定项不应继续作为活跃冲突。
 
@@ -33,7 +33,7 @@
 - elected: 55
 - turnout: 49
 - reserved_seats_original_notice: 45
-- source_conflict: 43
+- source_conflict: 42
 - direct_identity_review: 25
 - council_town_statistics: 21
 - ballot_number: 11
