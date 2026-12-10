@@ -1,0 +1,122 @@
+{
+  "taskId": "by:council:2011-10-08:屏东县:15#town",
+  "contestId": "by:council:2011-10-08:屏东县:15",
+  "baseMain": "419f9d1aceb97972848a450aa398fcffd116beb2",
+  "pollDate": "2011-10-08",
+  "source": {
+    "title": "第13任總統副總統及第8屆立法委員選舉屏東縣選舉實錄",
+    "url": "https://web.cec.gov.tw/api/file/27bff74a-a12d-48bc-8735-67b430edd096.pdf",
+    "sha256": "1d83612bf7f6a7ac4c9aabe5026f7ca32cc8f108c9fdbca0c6f8619431b2018d"
+  },
+  "precinctNotice": {
+    "pdfPage": 512,
+    "printedPage": 502,
+    "date": "2011-08-26",
+    "documentNumber": "屏選一字第10031501561號",
+    "mode": "notice confirms assignments, not results"
+  },
+  "precincts": [
+    {
+      "number": 1,
+      "town": "恆春鎮",
+      "venue": "恆春國小",
+      "assigned": "全鎮"
+    },
+    {
+      "number": 2,
+      "town": "車城鄉",
+      "venue": "車城鄉老人會館",
+      "assigned": "全鄉"
+    },
+    {
+      "number": 3,
+      "town": "滿州鄉",
+      "venue": "長樂村長壽俱樂部",
+      "assigned": "全鄉"
+    },
+    {
+      "number": 4,
+      "town": "牡丹鄉",
+      "venue": "大梅社區活動中心",
+      "assigned": "石門村9–11鄰"
+    },
+    {
+      "number": 5,
+      "town": "牡丹鄉",
+      "venue": "石門社區活動中心",
+      "assigned": "石門村1–8鄰"
+    },
+    {
+      "number": 6,
+      "town": "牡丹鄉",
+      "venue": "牡丹社區活動中心",
+      "assigned": "牡丹村"
+    },
+    {
+      "number": 7,
+      "town": "牡丹鄉",
+      "venue": "東源社區活動中心",
+      "assigned": "東源村"
+    },
+    {
+      "number": 8,
+      "town": "牡丹鄉",
+      "venue": "旭海社區活動中心",
+      "assigned": "旭海村"
+    },
+    {
+      "number": 9,
+      "town": "牡丹鄉",
+      "venue": "高士國小",
+      "assigned": "高士村"
+    },
+    {
+      "number": 10,
+      "town": "牡丹鄉",
+      "venue": "四林村活動中心",
+      "assigned": "四林村"
+    }
+  ],
+  "winnerNotice": {
+    "pdfPage": 515,
+    "printedPage": 505,
+    "date": "2011-10-14",
+    "documentNumber": "中選務字第1003150345號",
+    "name": "許天賜",
+    "gender": "男",
+    "recommendationAsPrinted": "無",
+    "votes": 1658,
+    "headingAsPrinted": "屏東縣選舉委員會",
+    "signatoryAsPrinted": "張博雅",
+    "description": "Notice facsimile in county official election record, not a separately located gazette issue."
+  },
+  "resultRoll": {
+    "pdfPage": 564,
+    "printedPage": 554,
+    "rows": [
+      {
+        "number": 1,
+        "name": "董貴妹",
+        "gender": "女",
+        "votes": 970,
+        "elected": false,
+        "recommendationAsPrinted": null
+      },
+      {
+        "number": 2,
+        "name": "許天賜",
+        "gender": "男",
+        "votes": 1658,
+        "elected": true,
+        "recommendationAsPrinted": null
+      }
+    ]
+  },
+  "existingTurnout": {
+    "electorate": 4424,
+    "ballots": 2648,
+    "valid": 2628,
+    "invalid": 20
+  },
+  "missing": "Four township returns and precinct returns remain missing; district votes and totals are already stored."
+}
