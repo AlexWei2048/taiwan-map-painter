@@ -13163,6 +13163,74 @@
       ],
       "decision": "已有单候选人票表及四项投票统计经两版年报对账，按海端乡等既有规则转入正式选区、候选人和乡镇地图行；1号为历史条文推导，推荐政党仍未知，原始开票表及任免证据待查。仅关闭完整候选票表缺口，不宣称全部字段已核。",
       "acceptance": "完整候选人数、个人票数、当选状态及投票统计闭合；剩余字段由审计另行追踪。"
+    },
+    "f220d1ca16a260ba6bed6e2c": {
+      "checkedAt": "2026-12-10",
+      "state": "unresolved",
+      "checkedSources": [
+        {
+          "url": "https://github.com/kiang/db.cec.gov.tw/tree/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/1998縣市議員/區域",
+          "locator": "elbase.csv、elprof.csv、elctks.csv，固定提交 e1ddf82858b64ab41572e7dece0119d528d0c858",
+          "access": "主聊天直接取得三份镜像CSV；103条候选人分区票、7个行政区28项统计与当前补充档逐键一致",
+          "observed": {
+            "candidateRows": 103,
+            "townProfiles": 7,
+            "registeredVoters": 481106,
+            "ballotsCast": 288412,
+            "validVotes": 285232,
+            "invalidVotes": 3180
+          }
+        },
+        {
+          "url": "https://w3fs.tainan.gov.tw/001/Upload/2/attachment/9370/108/90totalstat.pdf#page=109",
+          "locator": "表3-9，第14届，PDF第109–110页；蛋卷#574转录",
+          "access": "继承研究转录，主聊天未重取原PDF",
+          "observed": {
+            "registeredVoters": 481086,
+            "ballotsCast": 288412,
+            "validVotes": 285232,
+            "invalidVotes": 3180
+          }
+        }
+      ],
+      "decision": "维持原中选会镜像与分区闭合的481106；年鉴481086差20人未定位，保留异文。其余统计一致。不重复写入现有分区资料，不宣称独立来源全核。",
+      "acceptance": "取得独立当届正式统计或更正公告、定位20人差额后再结案。",
+      "evidence": "sources/history-expansion/research/20261209-tainan-city-1998-council-electorate/cec-geography.json",
+      "researchPR": 574
+    },
+    "899a19921f2e488cc930a66e": {
+      "checkedAt": "2026-12-10",
+      "state": "unresolved",
+      "checkedSources": [
+        {
+          "url": "https://github.com/kiang/db.cec.gov.tw/tree/e1ddf82858b64ab41572e7dece0119d528d0c858/voteData/1998縣市議員/區域",
+          "locator": "elbase.csv、elprof.csv、elctks.csv，固定提交 e1ddf82858b64ab41572e7dece0119d528d0c858",
+          "access": "主聊天直接取得三份镜像CSV；103条候选人分区票、7个行政区28项统计与当前补充档逐键一致",
+          "observed": {
+            "candidateRows": 103,
+            "townProfiles": 7,
+            "registeredVoters": 481106,
+            "ballotsCast": 288412,
+            "validVotes": 285232,
+            "invalidVotes": 3180
+          }
+        },
+        {
+          "url": "https://w3fs.tainan.gov.tw/001/Upload/2/attachment/9370/108/90totalstat.pdf#page=109",
+          "locator": "表3-9，第14届，PDF第109–110页；蛋卷#574转录",
+          "access": "继承研究转录，主聊天未重取原PDF",
+          "observed": {
+            "registeredVoters": 481086,
+            "ballotsCast": 288412,
+            "validVotes": 285232,
+            "invalidVotes": 3180
+          }
+        }
+      ],
+      "decision": "西区、中区各四项统计在现行补充档早已存在，全部7区逐键复核一致；CEC镜像与现有资料同源，不能替代独立地理边界证据。",
+      "acceptance": "取得当届独立选区范围与行政区对应原件；不得以同源镜像算作独立核实。",
+      "evidence": "sources/history-expansion/research/20261209-tainan-city-1998-council-electorate/cec-geography.json",
+      "researchPR": 574
     }
   }
 }
