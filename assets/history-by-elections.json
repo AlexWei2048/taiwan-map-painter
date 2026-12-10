@@ -14041,7 +14041,43 @@
         "review": "蛋卷原页转录和指纹，主聊天与现库逐人对账；本轮未能重取可读原图",
         "winnerAsPrinted": null,
         "evidenceReport": "sources/history-expansion/research/pt-hl-byelection-announcement-provenance/evidence.json",
-        "researchPR": 539
+        "researchPR": 539,
+        "originalNoticeEvidence": {
+          "source": "https://web.cec.gov.tw/api/file/27bff74a-a12d-48bc-8735-67b430edd096.pdf#page=515",
+          "sourceSha256": "1d83612bf7f6a7ac4c9aabe5026f7ca32cc8f108c9fdbca0c6f8619431b2018d",
+          "pdfPage": 515,
+          "printedPage": 505,
+          "evidenceLevel": "official-record-facsimile-research-transcription",
+          "date": "2011-10-14",
+          "documentNumber": "中選務字第1003150345號",
+          "winnerAsPrinted": {
+            "name": "許天賜",
+            "gender": "男",
+            "party_recommendation": "無",
+            "votes": 1658
+          },
+          "resultRollSource": "https://web.cec.gov.tw/api/file/27bff74a-a12d-48bc-8735-67b430edd096.pdf#page=564",
+          "report": "sources/history-expansion/research/2011-10-08-pingtung-council-d15-original-notices.json",
+          "researchPR": 588,
+          "review": "主聊天核对现库两候选人、四项统计、既有公告文号日期；县选委会第361次会议可读文本确认当选人与10所设置。实录原图入口和会议截图均未能读取，页码、逐所转录及指纹沿用蛋卷研究；不标记独立原图核验，不补分乡票数。"
+        }
+      },
+      "precinctScopeEvidence": {
+        "source": "https://web.cec.gov.tw/api/file/27bff74a-a12d-48bc-8735-67b430edd096.pdf",
+        "sourceSha256": "1d83612bf7f6a7ac4c9aabe5026f7ca32cc8f108c9fdbca0c6f8619431b2018d",
+        "pdfPage": 512,
+        "printedPage": 502,
+        "documentNumber": "屏選一字第10031501561號",
+        "date": "2011-08-26",
+        "report": "sources/history-expansion/research/2011-10-08-pingtung-council-d15-original-notices.json",
+        "precinctCounts": {
+          "恆春鎮": 1,
+          "車城鄉": 1,
+          "滿州鄉": 1,
+          "牡丹鄉": 7
+        },
+        "status": "official-geography-only-no-precinct-returns",
+        "review": "主聊天核对现库两候选人、四项统计、既有公告文号日期；县选委会第361次会议可读文本确认当选人与10所设置。实录原图入口和会议截图均未能读取，页码、逐所转录及指纹沿用蛋卷研究；不标记独立原图核验，不补分乡票数。"
       }
     },
     {
