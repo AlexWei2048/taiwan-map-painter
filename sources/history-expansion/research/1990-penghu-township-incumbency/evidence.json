@@ -1,0 +1,101 @@
+{
+  "task_id": "f7f02916cdfd56629d0bcfd9",
+  "base_main_commit": "ce05b41c9fd753224091032fd65236642b3282a5",
+  "election_date": "1990-01-20",
+  "office": "township",
+  "nature": "regular",
+  "county": "澎湖縣",
+  "field": "incumbent_at_election",
+  "sources": {
+    "xiyu": {
+      "page_url": "https://phb.tw/Page/0052_193",
+      "image_url": "https://penghu-info.jp-tyo-1.linodeobjects.com/Book/22/12/0052/0052_193.jpg",
+      "printed_page": 150,
+      "title": "西嶼鄉志（2005）",
+      "table": "表3-5 歷屆鄉長選舉名冊（續）",
+      "sha256": "6b6cffb7c2dd61972c83c8b1bde0e62e198a746dd68f8761694c1a64122aa6ff"
+    },
+    "wangan": {
+      "page_url": "https://phb.tw/Page/0017_215",
+      "image_url": "https://penghu-info.jp-tyo-1.linodeobjects.com/Book/22/12/0017/0017_215.jpg",
+      "printed_page": 215,
+      "title": "望安鄉志（上冊，2014）",
+      "table": "表2-2-10 望安鄉歷屆鄉長名冊",
+      "sha256": "2723157669daaba657effc4e7c15fa2ffd09a983318e7cdafaf8c68b349b5c8f"
+    },
+    "qimei": {
+      "page_url": "https://phb.tw/Page/0216_374",
+      "image_url": "https://penghu-info.jp-tyo-1.linodeobjects.com/Book/23/03/0216/0216_374.jpg",
+      "printed_page": 374,
+      "title": "續修七美鄉志（2023）",
+      "table": "歷任鄉長名冊（續）",
+      "sha256": "2cdbb1922ee38957949b40c254127a9f32babcdde1f5b6660e8d975462cc29cb"
+    }
+  },
+  "officeholders": [
+    {
+      "town": "西嶼鄉",
+      "name": "許清孟",
+      "term_start": "1986-03-01",
+      "successor_start": "1990-03-01",
+      "source": "xiyu"
+    },
+    {
+      "town": "望安鄉",
+      "name": "彭娟娟",
+      "term_start": "1986-03-01",
+      "successor_start": "1990-03-01",
+      "source": "wangan"
+    },
+    {
+      "town": "七美鄉",
+      "name": "呂昭麟",
+      "term_start": "1986-03-01",
+      "explicit_term_end": "1990-02-28",
+      "successor_start": "1990-03-01",
+      "source": "qimei"
+    }
+  ],
+  "limits": [
+    "西嶼鄉志列各屆就任日期而未逐欄印卸任日，前後届连续名册未列代理或补任；区分七美志明确的卸任日期。",
+    "望安許有竹第7、8届曾任，第11届于投票后上任，不是投票日现任。",
+    "不补其余三乡市现任、得票、推荐或投票统计。"
+  ],
+  "records": [
+    {
+      "town": "西嶼鄉",
+      "ballot_number": 1,
+      "candidate": "呂正黨",
+      "old_value": null,
+      "new_value": false
+    },
+    {
+      "town": "望安鄉",
+      "ballot_number": 1,
+      "candidate": "俞善龍",
+      "old_value": null,
+      "new_value": false
+    },
+    {
+      "town": "望安鄉",
+      "ballot_number": 2,
+      "candidate": "許有竹",
+      "old_value": null,
+      "new_value": false
+    },
+    {
+      "town": "七美鄉",
+      "ballot_number": 1,
+      "candidate": "呂昭麟",
+      "old_value": null,
+      "new_value": true
+    },
+    {
+      "town": "七美鄉",
+      "ballot_number": 2,
+      "candidate": "許福存",
+      "old_value": null,
+      "new_value": false
+    }
+  ]
+}
