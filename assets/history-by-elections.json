@@ -106,6 +106,17 @@
         "review": "只记会议排定日期，未核实实际公告及文号。",
         "researchPR": 592,
         "evidenceReport": "sources/history-expansion/research/2024-2025-township-notices-and-lanyu-precincts.json"
+      },
+      "precinctScopeEvidence": {
+        "source": "https://web.cec.gov.tw/api/file/6fc32156-8b83-4dbe-b276-7006da7ff5f2.pdf#page=2",
+        "sourceSha256": "631274a4b453ad97c77d711f8ddd19446cf0bd47184165176cbe7f97744ff9a1",
+        "precinctCount": 4,
+        "evidenceLevel": "research-transcription-pending-independent-review",
+        "evidenceReport": "sources/history-expansion/research/2020-kanding-2025-lanyu-precinct-scope.json",
+        "researchPR": 597,
+        "review": "研究设置公告转录；所号唯一连续，已有分所票表的场次所数一致。原图未独立复核；不填补缺失票数。",
+        "noticeDate": "2024-12-20",
+        "documentNumber": "東選一字第1133150238號"
       }
     },
     {
@@ -4805,7 +4816,35 @@
       "geometry": null,
       "result_source": "https://web.cec.gov.tw/api/file/ddcc9901-0310-4700-98c0-ce7c3bcdda4a.pdf",
       "turnout_source": "https://web.cec.gov.tw/api/file/ddcc9901-0310-4700-98c0-ce7c3bcdda4a.pdf",
-      "source_notes": "台中市选委会正式结果清册、当选人名单及选举概况表。"
+      "source_notes": "台中市选委会正式结果清册、当选人名单及选举概况表。",
+      "winnerAnnouncement": {
+        "date": "2020-08-28",
+        "documentNumber": "中市選一字第1093150348號",
+        "evidenceLevel": "research-transcription-pending-independent-review",
+        "source": "https://web.cec.gov.tw/api/file/2e971a6c-915d-4c41-8783-0294a0fa2a86.pdf",
+        "sourceSha256": "0498365531cf10f7413b1256dd327d2b85cf1908c7d83f917d62d2025455a573",
+        "locator": "PDF第1页",
+        "winnerAsPrinted": {
+          "name": "吳萬福",
+          "gender": "男",
+          "partyRaw": "無",
+          "partyHeadingRaw": "推薦之政黨",
+          "votes": 2240
+        },
+        "review": "研究原件转录与现库当选者对账一致；主聊天未取得公告正文或影像，独立核验保留。",
+        "researchPR": 596,
+        "evidenceReport": "sources/history-expansion/research/2020-08-22-taichung-heping-precinct-assignments.json"
+      },
+      "precinctScopeEvidence": {
+        "source": "https://web.cec.gov.tw/api/file/7810091b-9e8c-4f70-8eed-490f22ae357c.pdf",
+        "sourceSha256": "03fd476fcfe1f6cfa397ae564c3aa4ca608851622a705502c7fb8a05bfe02a39",
+        "precinctCount": 17,
+        "evidenceLevel": "research-transcription-pending-independent-review",
+        "evidenceReport": "sources/history-expansion/research/2020-08-22-taichung-heping-precinct-assignments.json",
+        "researchPR": 596,
+        "review": "研究设置公告转录；所号唯一连续，已有分所票表的场次所数一致。原图未独立复核；不填补缺失票数。",
+        "villageCount": 8
+      }
     },
     {
       "id": "by:mayor:2020-08-15:高雄市:all",
@@ -6420,6 +6459,35 @@
         "evidenceReport": "sources/history-expansion/research/2020-pingtung-township-kanding-precincts.json",
         "researchPR": 595,
         "review": "逐所候选票及四项整数对账一致；原图未独立复核，逐所明细仅归档，不计核心完整度。"
+      },
+      "winnerAnnouncement": {
+        "date": "2020-07-17",
+        "documentNumber": "屏選一字第10931502081號",
+        "evidenceLevel": "research-transcription-pending-independent-review",
+        "source": "https://web.cec.gov.tw/api/file/d36d0cc0-4eeb-4234-a5ef-cfa5ae22490b.pdf#page=1",
+        "sourceSha256": "bfd8fd84682d1e97f95faea59678541f484a9653994f33a71b1cea5a41a602ef",
+        "locator": "PDF第1页",
+        "winnerAsPrinted": {
+          "name": "曾輝地",
+          "gender": "男",
+          "partyRaw": "無",
+          "partyHeadingRaw": "推薦之政黨",
+          "votes": 2838
+        },
+        "review": "研究原件转录与现库当选者对账一致；主聊天未取得公告正文或影像，独立核验保留。",
+        "researchPR": 597,
+        "evidenceReport": "sources/history-expansion/research/2020-kanding-2025-lanyu-precinct-scope.json"
+      },
+      "precinctScopeEvidence": {
+        "source": "https://web.cec.gov.tw/api/file/c67a9841-e40c-4b06-9b7a-e82eeeb714ae.pdf#page=1",
+        "sourceSha256": "d6aba3df8ed952f861cd2d69bf4619593b025e5e258a32368ce495fa514cb54c",
+        "precinctCount": 12,
+        "evidenceLevel": "research-transcription-pending-independent-review",
+        "evidenceReport": "sources/history-expansion/research/2020-kanding-2025-lanyu-precinct-scope.json",
+        "researchPR": 597,
+        "review": "研究设置公告转录；所号唯一连续，已有分所票表的场次所数一致。原图未独立复核；不填补缺失票数。",
+        "noticeDate": "2020-05-29",
+        "documentNumber": "屏選一字第10931501661號"
       }
     },
     {
@@ -9963,7 +10031,25 @@
       "geometry": null,
       "result_source": "https://web.cec.gov.tw/api/file/0828d1ed-b5a4-4a07-9aac-d8faf033765c.pdf",
       "turnout_source": "https://web.cec.gov.tw/api/file/0828d1ed-b5a4-4a07-9aac-d8faf033765c.pdf",
-      "source_notes": " 2026-12-03官方原文复审：同期新闻曾报3105、3617及无效43；正式清册为3106、3616及无效46，原有网站数值正确。 来源：https://web.cec.gov.tw/api/file/0828d1ed-b5a4-4a07-9aac-d8faf033765c.pdf#page=1；差异报道：https://news.housefun.com.tw/news/article/279452138257.html。PDF截图未取得，采用可读文本。"
+      "source_notes": " 2026-12-03官方原文复审：同期新闻曾报3105、3617及无效43；正式清册为3106、3616及无效46，原有网站数值正确。 来源：https://web.cec.gov.tw/api/file/0828d1ed-b5a4-4a07-9aac-d8faf033765c.pdf#page=1；差异报道：https://news.housefun.com.tw/news/article/279452138257.html。PDF截图未取得，采用可读文本。",
+      "winnerAnnouncement": {
+        "date": "2016-08-10",
+        "documentNumber": "投選一字第1053150197號",
+        "evidenceLevel": "research-transcription-pending-independent-review",
+        "source": "https://web.cec.gov.tw/api/file/d3c86806-c862-4c6f-9906-45d788cbb1d2.pdf#page=1",
+        "sourceSha256": "c4176b1973d7cb1552919f15b798d734571c56095b6ace7bcc83dd7d08325093",
+        "locator": "PDF第1页",
+        "winnerAsPrinted": {
+          "name": "江子信",
+          "gender": "男",
+          "partyRaw": "無",
+          "partyHeadingRaw": "黨籍",
+          "votes": 3616
+        },
+        "review": "研究原件转录与现库当选者对账一致；主聊天未取得公告正文或影像，独立核验保留。",
+        "researchPR": 598,
+        "evidenceReport": "sources/history-expansion/research/2011-2016-nantou-by-election-notices/evidence.json"
+      }
     },
     {
       "id": "by:township:2016-07-23:彰化县:田尾鄉",
@@ -15893,7 +15979,47 @@
       },
       "geometry": null,
       "result_source": "https://web.cec.gov.tw/api/file/5222b71b-5d09-4a9b-a63c-68f2a0387988.pdf",
-      "turnout_source": "https://web.cec.gov.tw/api/file/5222b71b-5d09-4a9b-a63c-68f2a0387988.pdf"
+      "turnout_source": "https://web.cec.gov.tw/api/file/5222b71b-5d09-4a9b-a63c-68f2a0387988.pdf",
+      "winnerAnnouncement": {
+        "date": "2011-01-15",
+        "documentNumber": "投選一字第1003150006號",
+        "evidenceLevel": "official-text-checked",
+        "source": "https://web.cec.gov.tw/api/file/9807f0c8-fa97-4dae-895b-46f447bcefcc.pdf#page=1",
+        "sourceSha256": "45af5b37169766b55a67431b10b323aa8b406b074410c746b02ef459625e41d0",
+        "locator": "PDF第1页",
+        "winnerAsPrinted": {
+          "name": "洪國浩",
+          "gender": "男",
+          "partyRaw": "民主進步黨",
+          "partyHeadingRaw": "黨籍",
+          "votes": 15809
+        },
+        "review": "正式公告可读正文已独立核对；影像无法重取，原件指纹沿用研究。",
+        "researchPR": 598,
+        "evidenceReport": "sources/history-expansion/research/2011-2016-nantou-by-election-notices/evidence.json",
+        "independentTextSource": "https://web.cec.gov.tw/api/file/9807f0c8-fa97-4dae-895b-46f447bcefcc.pdf#page=1"
+      },
+      "precinctReturnEvidence": {
+        "source": "https://web.cec.gov.tw/api/file/49698363-46d4-4de7-91e9-80788a2d7112.pdf",
+        "sourceSha256": "79ad6e43ad0ab59ddc754485aa107b4dcb18006221930f746e58b2a3ff088e92",
+        "precinctCount": 61,
+        "totals": {
+          "electorate": 76214,
+          "ballots": 34810,
+          "valid": 34566,
+          "invalid": 244,
+          "candidateVotes": [
+            133,
+            2834,
+            15809,
+            15790
+          ]
+        },
+        "evidenceLevel": "official-text-total-checked-research-transcription-reconciled",
+        "evidenceReport": "sources/history-expansion/research/2011-2016-nantou-by-election-notices/evidence.json",
+        "researchPR": 598,
+        "review": "官方开票表五页可读文字及末页合计复核，61所逐行整数及四位候选合计与正式库闭合；未独立核对全部原图单元格，明细仅归档。"
+      }
     },
     {
       "id": "by:township:2010-08-21:苗栗县:造橋鄉",
