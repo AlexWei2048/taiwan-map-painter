@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "baseSha": "8e48c7df08015ddab961b52eba62a9121091b2d4",
+  "checkedAt": "2026-12-09",
+  "taskId": "f220d1ca16a260ba6bed6e2c",
+  "county": "台南市",
+  "scope": "原台南市全市（非原台南县、非合并后范围）",
+  "office": "council",
+  "date": "1998-01-24",
+  "source": {
+    "url": "https://w3fs.tainan.gov.tw/001/Upload/2/attachment/9370/108/90totalstat.pdf#page=109",
+    "sha256": "346c522b72696b3110d734e9db04eab0e6afeaf58ad31281b144ed080a054aa1",
+    "publisher": "臺南市政府主計處",
+    "asCredited": "本市選委會",
+    "table": "3-9 市議員選舉概況",
+    "pdfPages": [
+      109,
+      110
+    ],
+    "printedPages": [
+      94,
+      95
+    ],
+    "row": "第十四屆",
+    "rawDate": "87 1 24"
+  },
+  "fields": [
+    "registered_voters",
+    "ballots_cast",
+    "valid_votes",
+    "invalid_votes"
+  ],
+  "reportedCityTotals": [
+    481086,
+    288412,
+    285232,
+    3180
+  ],
+  "currentSixDistrictTotals": [
+    481106,
+    288412,
+    285232,
+    3180
+  ],
+  "currentMinusYearbook": [
+    20,
+    0,
+    0,
+    0
+  ],
+  "candidateCounts": {
+    "male": 78,
+    "female": 18,
+    "total": 96
+  },
+  "electedCounts": {
+    "male": 33,
+    "female": 8,
+    "total": 41
+  },
+  "turnoutPercentAsPrinted": "59.95",
+  "issuedNotCastAsPrinted": 3,
+  "nccuPartialCheck": {
+    "url": "https://vote.nccu.edu.tw/cec/vote21.asp?pass1=O9AA@I%3E::98:8888",
+    "district": 2,
+    "sourceValues": [
+      92801,
+      53962,
+      53488,
+      474
+    ],
+    "status": "公开索引显示第2区，四数与现库一致；直取返回无资料，未当作六区均独立核实。"
+  },
+  "scopeControl2002": {
+    "districts": 6,
+    "stats": [
+      522059,
+      263383,
+      261195,
+      2188
+    ],
+    "action": "仅检查2002分区行和总计不误套1998，不重复提交"
+  },
+  "status": "unresolved_registered_voters_only",
+  "recommendation": "区级现值先保留。勿用20人差额修某区，勿对已领未投或有效无效票做调整。"
+}
