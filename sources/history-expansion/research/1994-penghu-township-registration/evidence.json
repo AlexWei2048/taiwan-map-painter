@@ -1,0 +1,148 @@
+{
+  "schema_version": 1,
+  "base_main_commit": "ce05b41c9fd753224091032fd65236642b3282a5",
+  "checked_at": "2026-12-11",
+  "election_date": "1994-01-29",
+  "office": "township",
+  "nature": "regular",
+  "county": "澎湖縣",
+  "source": {
+    "title": "建國日報",
+    "date": "1993-12-28",
+    "printed_page": 2,
+    "locator": "上方〈縣議員42人登記・鄉市長14人登記／下屆鄉市長縣議員選舉登記昨截止〉，鄉市長部份；報載經縣選委會統一資料名單",
+    "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199312/pb19931228_02.jpg",
+    "sha256": "15c0171e56ef28794edf7196508400c5dace663e1ea867415ece886055d1f087"
+  },
+  "changes": [
+    {
+      "district": "白沙鄉",
+      "ballot_number": 2,
+      "candidate_name": "鄭英治",
+      "field": "gender",
+      "task_id": "ff98dc7659d7040afbc6417f",
+      "old_value": null,
+      "new_value": "男",
+      "reason": "白沙鄉名單原印鄭英治（男、四十九歲、國民黨、教師）；第2號據已核對當屆票表，非登記順序。"
+    }
+  ],
+  "roster": [
+    {
+      "district": "馬公市",
+      "ballot_number": 1,
+      "candidate_name": "謝明璋",
+      "gender_as_printed": "男",
+      "party_affiliation_as_printed": "民進黨",
+      "formal_party_recommendation": null
+    },
+    {
+      "district": "馬公市",
+      "ballot_number": 2,
+      "candidate_name": "楊國夫",
+      "gender_as_printed": "男",
+      "party_affiliation_as_printed": "國民黨",
+      "formal_party_recommendation": null
+    },
+    {
+      "district": "湖西鄉",
+      "ballot_number": 1,
+      "candidate_name": "吳明浩",
+      "gender_as_printed": null,
+      "party_affiliation_as_printed": "國民黨",
+      "formal_party_recommendation": null
+    },
+    {
+      "district": "湖西鄉",
+      "ballot_number": 2,
+      "candidate_name": "李春氣",
+      "gender_as_printed": "男",
+      "party_affiliation_as_printed": "民進黨",
+      "formal_party_recommendation": null
+    },
+    {
+      "district": "白沙鄉",
+      "ballot_number": 1,
+      "candidate_name": "宋國進",
+      "gender_as_printed": "男",
+      "party_affiliation_as_printed": "國民黨",
+      "formal_party_recommendation": null
+    },
+    {
+      "district": "白沙鄉",
+      "ballot_number": 2,
+      "candidate_name": "鄭英治",
+      "gender_as_printed": "男",
+      "party_affiliation_as_printed": "國民黨",
+      "formal_party_recommendation": null
+    },
+    {
+      "district": "白沙鄉",
+      "ballot_number": 3,
+      "candidate_name": "魏長源",
+      "gender_as_printed": "男",
+      "party_affiliation_as_printed": "國民黨",
+      "formal_party_recommendation": null
+    },
+    {
+      "district": "西嶼鄉",
+      "ballot_number": 1,
+      "candidate_name": "楊石龍",
+      "gender_as_printed": "男",
+      "party_affiliation_as_printed": "未登記黨籍",
+      "formal_party_recommendation": null
+    },
+    {
+      "district": "西嶼鄉",
+      "ballot_number": 2,
+      "candidate_name": "呂正黨",
+      "gender_as_printed": "男",
+      "party_affiliation_as_printed": "國民黨",
+      "formal_party_recommendation": null
+    },
+    {
+      "district": "望安鄉",
+      "ballot_number": 1,
+      "candidate_name": "許有竹",
+      "gender_as_printed": "男",
+      "party_affiliation_as_printed": "國民黨",
+      "formal_party_recommendation": null
+    },
+    {
+      "district": "望安鄉",
+      "ballot_number": 2,
+      "candidate_name": "許龍富",
+      "gender_as_printed": "男",
+      "party_affiliation_as_printed": "無黨",
+      "formal_party_recommendation": null
+    },
+    {
+      "district": "七美鄉",
+      "ballot_number": 1,
+      "candidate_name": "許福存",
+      "gender_as_printed": "男",
+      "party_affiliation_as_printed": "國民黨",
+      "formal_party_recommendation": null
+    },
+    {
+      "district": "七美鄉",
+      "ballot_number": 2,
+      "candidate_name": "呂明廣",
+      "gender_as_printed": "男",
+      "party_affiliation_as_printed": "未登記黨籍",
+      "formal_party_recommendation": null
+    },
+    {
+      "district": "七美鄉",
+      "ballot_number": 3,
+      "candidate_name": "陳萬允",
+      "gender_as_printed": "男",
+      "party_affiliation_as_printed": "未登記黨籍",
+      "formal_party_recommendation": null
+    }
+  ],
+  "limits": [
+    "吳明浩括號內未見性別字樣；不覆蓋已有性別。",
+    "黨籍、無黨與未登記黨籍不是選票的正式推薦欄。不可移填，不將未登記黨籍視為無黨。",
+    "1994-01-26《建國日報》第2版記國民黨縣黨部辦提名候選人說明會，未具名；不能把此報登記中的國民黨黨籍當作到場或正式推薦。"
+  ]
+}
