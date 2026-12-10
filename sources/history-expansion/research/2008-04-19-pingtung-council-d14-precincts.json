@@ -1,0 +1,116 @@
+{
+  "contestId": "by:council:2008-04-19:屏东县:14",
+  "taskId": "by:council:2008-04-19:屏东县:14#town",
+  "baseMain": "d212b2c692f2ca5f2266dba63956b89cdb348c9b",
+  "voteDate": "2008-04-19",
+  "electorateType": "mountain",
+  "assessment": "official-geography-only-no-precinct-returns",
+  "source": {
+    "url": "https://web.cec.gov.tw/api/file/c8dca444-fd01-4f45-9e07-64372e8be080.pdf",
+    "sha256": "2af35a9a89fc5879ab7a854c1ba89fdcfe98138531f488466c0c54dccb74a05c",
+    "document": "屏選一字第09717502131號",
+    "date": "2008-03-14",
+    "pdfPage": 231,
+    "printedPage": 225,
+    "method": "public original; layout text and rendered page compared"
+  },
+  "precincts": [
+    {
+      "number": 1,
+      "town": "獅子鄉",
+      "venue": "楓林村活動中心",
+      "assignedVillages": [
+        "楓林村"
+      ]
+    },
+    {
+      "number": 2,
+      "town": "獅子鄉",
+      "venue": "丹路村活動中心",
+      "assignedVillages": [
+        "丹路村"
+      ]
+    },
+    {
+      "number": 3,
+      "town": "獅子鄉",
+      "venue": "草埔村活動中心",
+      "assignedVillages": [
+        "草埔村"
+      ]
+    },
+    {
+      "number": 4,
+      "town": "獅子鄉",
+      "venue": "內文村活動中心",
+      "assignedVillages": [
+        "內文村"
+      ]
+    },
+    {
+      "number": 5,
+      "town": "獅子鄉",
+      "venue": "竹坑村活動中心",
+      "assignedVillages": [
+        "竹坑村"
+      ]
+    },
+    {
+      "number": 6,
+      "town": "獅子鄉",
+      "venue": "獅子村活動中心",
+      "assignedVillages": [
+        "獅子村"
+      ]
+    },
+    {
+      "number": 7,
+      "town": "獅子鄉",
+      "venue": "內獅村活動中心",
+      "assignedVillages": [
+        "內獅村"
+      ]
+    },
+    {
+      "number": 8,
+      "town": "獅子鄉",
+      "venue": "南世村活動中心",
+      "assignedVillages": [
+        "南世村"
+      ]
+    },
+    {
+      "number": 9,
+      "town": "枋山鄉",
+      "venue": "楓港老人活動中心",
+      "assignedVillages": [
+        "加祿村",
+        "枋山村",
+        "楓港村",
+        "善餘村"
+      ]
+    }
+  ],
+  "existingDistrictTotals": {
+    "electorate": 3519,
+    "ballots": 1208,
+    "valid": 1162,
+    "invalid": 46,
+    "candidateVotes": 1162
+  },
+  "winnerAnnouncement": {
+    "date": "2008-04-25",
+    "gazettePublicationDate": "2008-04-30",
+    "document": "中選一字第0973100151號",
+    "url": "https://web.cec.gov.tw/api/file/c8dca444-fd01-4f45-9e07-64372e8be080.pdf#page=235",
+    "gazetteUrl": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg014080/ch02/type3/gov15/num7/OEg.pdf#page=1"
+  },
+  "openFields": [
+    "electorate",
+    "ballots",
+    "valid",
+    "invalid",
+    "candidateVotes"
+  ],
+  "scopeNote": "Missing fields remain open for both townships. Precinct 9 covers all four assigned villages in Fangshan; numbers must not be derived from the district total alone."
+}
