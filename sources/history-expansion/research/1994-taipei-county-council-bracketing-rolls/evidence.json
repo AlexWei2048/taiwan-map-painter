@@ -237,13 +237,13 @@
     "rollNameNotExactInPriorResults": [
       "周雅淑"
     ],
-    "newNonincumbencySuggestions": 82,
-    "hold": 1
+    "newNonincumbencySuggestions": 83,
+    "hold": 0
   },
   "limitations": [
     "两份名单投票前后相同，建议按当届完整名册非匹配标为非现任；不是逐人任免原件，保留日期及口径。",
     "1990选举清册周祥淑和任期档周雅淑只作字形异文，不裁定同人，不调整1994已有值。",
-    "陳萬田与任期档陳萬富名字接近，且后者未在1994清册另列，单独暂缓；另五个近似姓名的两人在1994正式清册有不同号次/选区。",
+    "第4区22号陳萬田由1994和1996两份官方公报履历、年龄、同党推荐及同区联系交叉辨认，与第十二届在席陳萬富不同；另五组近名已由1994公报分别列出。",
     "未改变选区、选票、席次、党籍或当选结果，不以此宣布核心票表或分乡数据完备。"
   ],
   "rows": [
@@ -454,14 +454,16 @@
       "ballotNumber": 22,
       "name": "陳萬田",
       "currentValue": null,
-      "suggestedValue": null,
+      "suggestedValue": false,
       "nearNameChecks": [
         {
           "name": "陳萬富",
           "listedSeparatelyInSame1994Election": false,
-          "inTermRoll": true
+          "inTermRoll": true,
+          "distinguishedBy": "identity-differentiation-20261210"
         }
-      ]
+      ],
+      "method": "cross_election_original_biography_and_bracketing_council_rolls"
     },
     {
       "taskId": "438e98ea60202d99f1fc2e60",
@@ -1202,5 +1204,39 @@
       "currentValue": null,
       "suggestedValue": false
     }
-  ]
+  ],
+  "identityDifferentiation": {
+    "key": "identity-differentiation-20261210",
+    "conclusion": "第4区22号陳萬田与第十二届议员陳萬富为不同人。陳萬田不在投票日前后同一届两份完整出缺席总表；建议按同行证据口径标非现任。",
+    "sources": [
+      {
+        "url": "https://web.cec.gov.tw/api/file/51a9ba2b-9a23-4ff6-a656-e8ee7f961de2.pdf#page=1",
+        "pdfPage": 1,
+        "printedPage": 3,
+        "file": "94.pdf",
+        "sha256": "afd172c0f3c89dd720d4dd2eb191688ca214809d142f8eee8c37a28793caac8d",
+        "locator": "左下第4选区22号：陳萬田，40岁，民進黨推荐；国立高雄工专毕业；尤清立委板桥服务处主任，土城狮子会理事。"
+      },
+      {
+        "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/07%E8%87%BA%E5%8C%97%E7%B8%A3/01%E5%8F%B0%E5%8C%97%E7%B8%A3%E7%AC%AC1%E3%80%812%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf#page=1",
+        "pdfPage": 1,
+        "printedPage": 1,
+        "file": "96.pdf",
+        "sha256": "cec823c5e4dff2bc7c80ae150e0e0ebdc8fb44cd1cbb78c76385508b82d824f1",
+        "locator": "右半上排最左第1选区9号：陳萬田，42岁，民主進步黨推荐；国立高雄工专毕业；履历也列尤清板桥服务处主任及土城狮子会，但当时职务有变化。"
+      },
+      {
+        "url": "https://www.luzhou.ntpc.gov.tw/userfiles/3081300/files/lc14.pdf#page=35",
+        "pdfPage": 35,
+        "printedPage": 181,
+        "file": "luzhou.pdf",
+        "sha256": "049ccdf3b9470657791639fea9c6aedc97012e9691760710dc7fc62791d5db03",
+        "locator": "《蘆洲市志》政治篇第12届1990年第5区当选人列陳萬富；同卷印169页/PDF23列他1964年当选芦洲乡长。与40岁且土城经历相符的1994候选人不是同一身份。"
+      }
+    ],
+    "crossCheck": "1996中选会数据库和政大均列该届9号陳萬田生年1954；不将生年反填1994正式字段。",
+    "official1996Result": "https://db.cec.gov.tw/ElecTable/Election/ElecTickets?areaCode=00&cityCode=001&dataLevel=A&dataType=tickets&deptCode=000&legisId=N1&liCode=0000&prvCode=03&subjectId=N0&themeId=040a6f261826dc8c7f3a8c15c679e4ef&typeId=ELC",
+    "nccu1996Result": "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=K9AA%3EI8888888888iii%28%28",
+    "limitation": "两届候选公报履历由候选人自填；用于区分同名近似记录，不作为个人任免原件。未记住址等非必要资料。"
+  }
 }
