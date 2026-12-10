@@ -1953,17 +1953,21 @@
       "missingCount": null,
       "source": "https://web.cec.gov.tw/api/file/7d8dc6f7-1889-46b9-b473-d413b209cb91.pdf",
       "research": {
-        "date": "2026-12-05",
+        "date": "2026-12-10",
         "state": "pending",
-        "findings": "官方投开票所设置表印刷第2页确认第0021所为北区全区；镜像误标北屯的一组所含36里与北区公所名册完全相同。更正归属，北区补52张有效票（0、0、11、11、30），北屯191→139；29区逐人合计与原清册五人相同。分区实际投票人数、无效票及正式票表未得，不闭案。",
+        "findings": "官方投开票所设置表印刷第2页确认第0021所为北区全区；镜像误标北屯的一组所含36里与北区公所名册完全相同。更正归属，北区补52张有效票（0、0、11、11、30），北屯191→139；29区逐人合计与原清册五人相同。分区实际投票人数、无效票及正式票表未得，不闭案。；29区58个拟补字段复算均为唯一整数解，合计10851/2312/2300/12；低清画面尚不能独立复核，正式分区实投、无效保持null；新定位国家书店实录印179页及官方AI语料库数据集，暂未能下载。",
         "sources": [
           "https://web.cec.gov.tw/api/file/1bb4e72d-7cb6-461d-8122-64cf88a180c4.pdf#page=3",
           "https://www.north.taichung.gov.tw/834169/834180/834184/834192/946607/post",
           "https://web.cec.gov.tw/api/file/d00d20c1-de98-4d1f-98bc-a99e802d4224.pdf",
           "https://web.cec.gov.tw/api/file/7d8dc6f7-1889-46b9-b473-d413b209cb91.pdf",
-          "https://www.govbooks.com.tw/books/144177"
+          "https://www.govbooks.com.tw/books/144177",
+          "https://web.cec.gov.tw/tcec/article/42237",
+          "https://web.cec.gov.tw/api/file/7d8dc6f7-1889-46b9-b473-d413b209cb91.pdf#page=1",
+          "https://taic.moda.gov.tw/datasets/11943314-bcc1-44c5-b053-fd263bba6df6"
         ],
-        "acceptance": "取得逐投票所或分区官方票数及投票统计，对账后关闭。"
+        "acceptance": "取得逐投票所或分区官方票数及投票统计，对账后关闭。",
+        "evidenceReport": "sources/history-expansion/research/2024-taichung-d15-byelection-turnout/evidence.json"
       },
       "acceptance": "适用乡镇市区候选人得票和投票统计通过对账"
     },
@@ -2058,7 +2062,17 @@
       "priority": 3,
       "missingCount": null,
       "source": "https://web.cec.gov.tw/api/file/c8dca444-fd01-4f45-9e07-64372e8be080.pdf#page=237",
-      "research": null,
+      "research": {
+        "state": "pending",
+        "findings": "原设置公告研究确认狮子乡8所、枋山乡1所；当选公告原文复核。两乡票表及四项统计仍缺，继续保持任务开放。",
+        "sources": [
+          "https://web.cec.gov.tw/api/file/c8dca444-fd01-4f45-9e07-64372e8be080.pdf",
+          "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg014080/ch02/type3/gov15/num7/OEg.pdf#page=1"
+        ],
+        "acceptance": "取得正式分乡镇票表及统计。",
+        "date": "2026-12-10",
+        "evidenceReport": "sources/history-expansion/research/2008-04-19-pingtung-council-d14-precincts.json"
+      },
       "acceptance": "适用乡镇市区候选人得票和投票统计通过对账"
     },
     {
