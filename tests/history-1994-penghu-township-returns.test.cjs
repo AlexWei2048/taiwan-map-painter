@@ -54,8 +54,8 @@ test('1994 Penghu six complete contemporary candidate returns preserve unknowns'
  }
  assert.deepEqual(asset.partialTownshipReturns,archive.partial_counties);
  assert.deepEqual(archive.partial_counties.find(p=>p.county==='澎湖縣'&&p.summary_scope==='county').profile_totals,[64068,46170,44187,1983]);
- assert.equal(queue.with_candidate_returns,104);
- assert.equal(queue.missing_complete_candidate_returns,215);
+ assert.equal(queue.with_candidate_returns,105);
+ assert.equal(queue.missing_complete_candidate_returns,214);
  assert.ok(!queue.tasks.some(t=>t.county==='澎湖縣'));
 });
 

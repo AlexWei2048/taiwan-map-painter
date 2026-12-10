@@ -86,5 +86,22 @@
   "limitations": [
     "本轮未重新下载两份XLS，沿用已经核验的原始单元格及SHA-256。",
     "不新增原始票数，只将已归档证据转化为可用的完整候选票表。"
-  ]
+  ],
+  "integrationRepair": {
+    "date": "2026-12-10",
+    "previousCommit": "ecb4a6f256a582fe33754d901cfc62f9ceeb2fef",
+    "sourceArchiveBlob": "2605965e8ca7c074471f3b18b390b7d00e42f8c7",
+    "runtimeAssetBlob": "976c3aca655b7367ecc91c6f57048e3a6432464f",
+    "queueBlob": "a6670853795ad15907e36cafb6bbcc48800e85a7",
+    "reason": "Previous Pages deployment succeeded but audit and unit tests failed because source archive, replay and derived manifest hashes were not synchronized.",
+    "sourceArchiveContestCount": 3,
+    "sourceArchiveCandidateCount": 4,
+    "sourceArchiveProfileTotals": [
+      6988,
+      4258,
+      3992,
+      266
+    ],
+    "tests": "Update exact historical coverage expectations and validate promoted record in replay; workflow checks pending."
+  }
 }

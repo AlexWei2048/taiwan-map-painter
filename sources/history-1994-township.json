@@ -2891,13 +2891,13 @@
       "profile_url": "https://www.haiduau.gov.tw/home/attachments/article/2192/113%E5%B9%B4%E5%8F%B0%E6%9D%B1%E7%B8%A3%E6%B5%B7%E7%AB%AF%E9%84%89%E7%B5%B1%E8%A8%88%E8%A6%81%E8%A6%BD2024%E5%B9%B4%E7%AC%AC23%E6%9C%9FOK.pdf",
       "source_locator": "海端鄉統計要覽（民國113年）表3-5，第12屆",
       "source_sha256": "f5f89c8dbf5a2706f19b7c88db92fc019c650b13f899a4db46938308d9802e08",
-      "contest_count": 2,
-      "candidate_count": 3,
+      "contest_count": 3,
+      "candidate_count": 4,
       "profile_totals": [
-        4775,
-        2716,
-        2609,
-        107
+        6988,
+        4258,
+        3992,
+        266
       ],
       "districts": [
         {
@@ -3019,6 +3019,82 @@
             "source_locator": "1992年同期官方記錄謝朱明為蘭嶼鄉長、廖班佳為縣議員；歷任首長名錄列謝、廖相繼任職；1994-01-30《蘭嶼雙週刊》確認廖當選。",
             "secondary_source": "https://zh.wikipedia.org/wiki/%E8%98%AD%E5%B6%BC%E9%84%89",
             "confidence": "secondary_term_roster_crosscheck"
+          }
+        },
+        {
+          "town": "金峰鄉",
+          "profile": [
+            2213,
+            1542,
+            1383,
+            159
+          ],
+          "candidates": [
+            [
+              1,
+              "蘇忠春",
+              null,
+              "男",
+              1383,
+              true
+            ]
+          ],
+          "results_url": "https://www.ttjfng.gov.tw/home/images/download/statistics113/03.xls",
+          "profile_url": "https://www.ttjfng.gov.tw/home/images/download/statistics113/03.xls",
+          "source_locator": "表3-6，印刷54–55頁，工作表3-6，Excel第21列，83/01/29",
+          "source_sha256": "727d5817a9d9a05ec682909903cc4db01fd2640e0385acf270542aa23c0ef655",
+          "corroboration_sources": [
+            {
+              "url": "https://www.ttjfng.gov.tw/home/images/download/statistics112/3行政組織.xls",
+              "title": "112年金峰鄉統計年報",
+              "sha256": "3c4d27163c15e63e561f26b3972a78170f31c5bbcb2baaee92d2dbb48f76a584",
+              "bytes": 109056,
+              "sheet": "3-6",
+              "row_1_based": 21,
+              "locator": "表3-6，印刷54–55頁，工作表3-6，Excel第21列，83/01/29",
+              "original_cells": [
+                "第 12 屆",
+                "12th Assembly",
+                "83/01/29",
+                2213,
+                1,
+                1,
+                0,
+                1542,
+                1383,
+                159,
+                0,
+                "蘇忠春",
+                "",
+                "",
+                69.68,
+                100
+              ],
+              "read_method": "original_xls_cells"
+            }
+          ],
+          "incumbency_at_election": {
+            "name": "郭福連",
+            "source_url": "https://zh.wikipedia.org/wiki/%E9%87%91%E5%B3%B0%E9%84%89_(%E5%8F%B0%E7%81%A3)",
+            "source_locator": "既存相邻任期名录第10–11届郭福連、第12届蘇忠春；1998同乡蘇忠春列男性、现任。非1994投票日逐日任免清册。",
+            "method": "historical_successive_term_roster_inference",
+            "secondary_source": "assets/history-local-1998.json"
+          },
+          "ballot_number_evidence": {
+            "value": 1,
+            "method": "statutory_single_candidate_number_inference",
+            "source_url": "https://web.law.ntpc.gov.tw/Scripts/FLAWDOC02.aspx?RCODE2=B0040018&RNO=9&rtype=H",
+            "crosscheck_url": "https://6laws.net/6law/law3/%E5%85%AC%E8%81%B7%E4%BA%BA%E5%93%A1%E9%81%B8%E8%88%89%E7%BD%B7%E5%85%8D%E6%B3%95%E6%96%BD%E8%A1%8C%E7%B4%B0%E5%89%87.htm",
+            "source_locator": "选罢法施行细则第38条：1991年8月28日修正前条文与1994年9月16日修正后、2003年12月17日修正前条文均明确单一候选人为1号。1994年1月29日当日版本未直接取得；以两侧历史条文及已记录的同额竞选事实交叉推定，非当届公报直接转录。",
+            "contest_source_url": "https://www.ttjfng.gov.tw/home/images/download/statistics113/03.xls",
+            "contest_source_locator": "表3-6，印刷54–55頁，工作表3-6，Excel第21列，83/01/29"
+          },
+          "vote_evidence": {
+            "method": "single_candidate_valid_votes",
+            "source_url": "https://www.ttjfng.gov.tw/home/images/download/statistics113/03.xls",
+            "source_locator": "表3-6，印刷54–55頁，工作表3-6，Excel第21列，83/01/29",
+            "source_sha256": "727d5817a9d9a05ec682909903cc4db01fd2640e0385acf270542aa23c0ef655",
+            "corroboration": "https://www.ttjfng.gov.tw/home/images/download/statistics112/3行政組織.xls"
           }
         }
       ]

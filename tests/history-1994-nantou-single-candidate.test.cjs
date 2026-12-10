@@ -9,5 +9,5 @@ test('1994 Nantou two independently scoped one-candidate returns retain derived 
   const rows=a.candidacies.filter(x=>x.contest_id===c.contest_id);assert.equal(rows.length,1);const x=rows[0];
   assert.deepEqual([c.registered_voters,c.ballots_cast,c.valid_votes,c.invalid_votes],[registered,cast,votes,invalid]);assert.equal(cast,votes+invalid);assert.equal(x.candidate_name,name);assert.equal(x.ballot_number,'1');assert.equal(x.votes,votes);assert.equal(x.gender,gender);assert.equal(x.elected_official,true);assert.equal(x.ballot_number_source.method,'statutory_single_candidate_number_inference');assert.equal(c.turnout_derivation.method,'single_candidate_vote_sum_and_ballot_difference');
  }
- assert.equal(raw.counties.find(x=>x.county==='南投縣').contest_count,2);assert.equal(q.with_candidate_returns,104);assert.equal(q.missing_complete_candidate_returns,215);assert.equal(q.tasks.length,215);assert.deepEqual(raw.partial_counties,a.partialTownshipReturns);
+ assert.equal(raw.counties.find(x=>x.county==='南投縣').contest_count,2);assert.equal(q.with_candidate_returns,105);assert.equal(q.missing_complete_candidate_returns,214);assert.equal(q.tasks.length,214);assert.deepEqual(raw.partial_counties,a.partialTownshipReturns);
 });

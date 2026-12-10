@@ -160,16 +160,16 @@ test('1998 council legal women quotas use the pre-1999 five-seat threshold, with
  assert.equal(contests[0].reserved_seats,null,'original snapshots remain immutable');
 });
 
-test('The partial 1994 township archive reconciles all 104 contests across eleven counties',()=>{
+test('The partial 1994 township archive reconciles all 105 contests across eleven counties',()=>{
  const shard=data(1994);
  const election=shard.elections.find(e=>e.office==='township');
  assert.equal(election.coverage,'partial');
  assert.deepEqual(election.counties,['台北县','高雄县','新竹县','连江县','台东县','云林县','宜兰县','花莲县','彰化县','澎湖县','南投县']);
  const townshipContests=shard.contests.filter(c=>c.election_id===election.election_id);
- assert.equal(townshipContests.length,104);
- assert.equal(new Set(townshipContests.map(c=>c.contest_id)).size,104);
- assert.equal(townshipContests.flatMap(c=>contestants(shard,c)).length,231);
- assert.deepEqual(Object.fromEntries(election.counties.map(county=>[county,townshipContests.filter(c=>c.county_name===county).length])),{'台北县':29,'高雄县':27,'新竹县':13,'连江县':4,'台东县':2,'云林县':2,'宜兰县':12,'花莲县':1,'彰化县':6,'澎湖县':6,'南投县':2});
+ assert.equal(townshipContests.length,105);
+ assert.equal(new Set(townshipContests.map(c=>c.contest_id)).size,105);
+ assert.equal(townshipContests.flatMap(c=>contestants(shard,c)).length,232);
+ assert.deepEqual(Object.fromEntries(election.counties.map(county=>[county,townshipContests.filter(c=>c.county_name===county).length])),{'台北县':29,'高雄县':27,'新竹县':13,'连江县':4,'台东县':3,'云林县':2,'宜兰县':12,'花莲县':1,'彰化县':6,'澎湖县':6,'南投县':2});
  const changhua=townshipContests.filter(c=>c.county_name==='彰化县');
  const expectedChanghua={'伸港乡':13932,'芬园乡':12474,'田中镇':19517,'埔盐乡':18043,'埔心乡':15089,'社头乡':18481};
  assert.deepEqual(Object.fromEntries(changhua.map(c=>[c.district_name,c.valid_votes])),expectedChanghua);
@@ -226,6 +226,7 @@ test('The partial 1994 township archive reconciles all 104 contests across eleve
  assert.equal(contestants(shard,jy)[0].party_name,'政党资料缺失');
  for(const [county,town,name,profile] of [
   ['台东县','海端乡','余梦蝶',[2979,1471,1426,45]],
+  ['台东县','金峰乡','苏忠春',[2213,1542,1383,159]],
   ['云林县','褒忠乡','柯清雄',[11627,7360,6719,641]],
  ]){
   const contest=shard.contests.find(c=>c.election_id===election.election_id&&c.county_name===county&&c.district_name===town);

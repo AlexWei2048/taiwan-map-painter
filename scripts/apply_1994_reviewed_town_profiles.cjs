@@ -14,7 +14,25 @@ function apply(archive,runtime,queue,proof){
   assert(a.registered_voters>=a.ballots_cast&&a.ballots_cast===a.valid_votes+a.invalid_votes,'turnout does not reconcile');
   assert(Number.isSafeInteger(a.candidate_count)&&a.candidate_count>0);
   assert(record.sources.length>0&&record.sources.every(s=>s.url.startsWith('https://')&&/^[a-f0-9]{64}$/.test(s.sha256)),'missing original evidence');
-  assert(!next.archive.counties.some(c=>c.county===county&&c.districts.some(d=>d.town===town)),'full return already exists; review separately');
+  const full=next.archive.counties.filter(c=>c.county===county).flatMap(c=>c.districts).filter(d=>d.town===town);
+  if(full.length){
+   // A reviewed single-candidate record can subsequently be promoted. Validate the
+   // exact same evidence in both layers rather than replaying a stale partial task.
+   assert.equal(full.length,1,'duplicate full return');
+   assert.equal(a.candidate_count,1,'full return already exists; review separately');
+   assert.equal(a.elected_votes,a.valid_votes,'single-candidate votes must match valid votes');
+   const d=full[0];assert.deepEqual(d.profile,fields.map(f=>a[f]),'promoted profile mismatch');
+   assert.equal(d.candidates.length,1);assert.equal(d.candidates[0][1],a.elected_name);
+   assert.equal(d.candidates[0][4],a.elected_votes);assert.equal(d.candidates[0][5],true);
+   const cs=next.runtime.contests.filter(c=>c.election_id==='1994-township'&&c.county_name_official===county&&c.district_name_official===town);
+   assert.equal(cs.length,1,'promoted runtime contest mismatch');
+   assert.deepEqual(fields.map(f=>cs[0][f]),d.profile);
+   const rows=next.runtime.candidacies.filter(c=>c.contest_id===cs[0].contest_id);
+   assert.equal(rows.length,1);assert.equal(rows[0].candidate_name_official,a.elected_name);
+   assert.equal(rows[0].votes,a.elected_votes);assert.equal(rows[0].elected_official,true);
+   assert(!next.queue.tasks.some(t=>t.county===county&&t.town===town),'promoted return still in incomplete queue');
+   continue;
+  }
   const winners=next.archive.partial_counties.filter(c=>c.county===county).flatMap(c=>c.winners||[]).filter(w=>w.town===town);
   assert.equal(winners.length,1,'winner must match one existing partial record');
   assert.equal(winners[0].name,a.elected_name,'original winner identity mismatch');
