@@ -1,0 +1,102 @@
+{
+  "scope": "research-only",
+  "checkedDate": "2026-12-10",
+  "baseMain": "4c52a60b9fae512e4d1641d5f13100aa40f0d310",
+  "taskIds": [
+    "by:township:2008-05-11:台北县:瑞芳鎮#primary-source",
+    "by:township:2008-05-11:台北县:瑞芳鎮#turnout",
+    "by:township:2008-05-11:台北县:烏來鄉#tickets"
+  ],
+  "sources": {
+    "minutes281": {
+      "url": "https://web.cec.gov.tw/api/file/8493219e-400b-47b3-bf47-c86914c17038.pdf",
+      "sha256": "a5f363764b05a02fc85f2d13a1bee9d42880a77fcda491996c3088a119b65ea5",
+      "pages": [
+        4,
+        5
+      ],
+      "locator": "第五案，說明一、二及決議二"
+    },
+    "minutes283": {
+      "url": "https://web.cec.gov.tw/api/file/5a5a2412-46b1-44f1-a937-a123ca3c1f3b.pdf",
+      "sha256": "b5c3c056e10b5882901915afa714a5a2490fb0814eb9afc412069c0a9f3063ba",
+      "pages": [
+        2,
+        3
+      ],
+      "locator": "第一案（實際登記）、第三案（實際投票及結果）"
+    }
+  },
+  "records": [
+    {
+      "district": "瑞芳鎮",
+      "name": "顏世雄",
+      "candidateNumber": 2,
+      "vacatedDate": "2008-02-25",
+      "countyLetter": "北府民行字第09701165643號",
+      "baselineIncumbent": false,
+      "id": "by:township:2008-05-11:台北县:瑞芳鎮",
+      "electionDate": "2008-05-11",
+      "electionType": "township",
+      "nature": "by-election",
+      "historicalCounty": "臺北縣",
+      "field": "predecessor_resignation_effective_date",
+      "oldValue": null,
+      "newValue": "2008-02-25",
+      "source": "minutes281",
+      "pdfPages": [
+        4,
+        5
+      ],
+      "verification": "official meeting record citing county letter; not a candidate import"
+    },
+    {
+      "district": "烏來鄉",
+      "name": "張雲龍",
+      "candidateNumber": null,
+      "vacatedDate": "2008-02-21",
+      "countyLetter": "北府民行字第09701119613號",
+      "baselineIncumbent": null,
+      "id": "by:township:2008-05-11:台北县:烏來鄉",
+      "electionDate": "2008-05-11",
+      "electionType": "township",
+      "nature": "by-election",
+      "historicalCounty": "臺北縣",
+      "field": "predecessor_resignation_effective_date",
+      "oldValue": null,
+      "newValue": "2008-02-21",
+      "source": "minutes281",
+      "pdfPages": [
+        4,
+        5
+      ],
+      "verification": "official meeting record citing county letter; not a candidate import"
+    }
+  ],
+  "schedule": {
+    "scope": [
+      "by:township:2008-05-11:台北县:瑞芳鎮",
+      "by:township:2008-05-11:台北县:烏來鄉"
+    ],
+    "draftPoll": "2008-04-27",
+    "amendedPoll": "2008-05-11",
+    "actualPoll": "2008-05-11",
+    "draftElectionNotice": "2008-03-07",
+    "approvedNoticeDate": "2008-03-23",
+    "approvedNoticeIsActualPublication": false,
+    "draftBallotDraw": "2008-04-09",
+    "drawDateVerified": false,
+    "actualRegistration": [
+      "2008-04-01",
+      "2008-04-03"
+    ],
+    "decision": "第281次会明文将草案展延；不得把4月27日另记成选举或把草案抽签日当成实绩。第283次会确认实际投票。辞职生效与代理上任为不同事项。"
+  },
+  "changesToCoreData": [],
+  "remaining": [
+    "瑞芳正式名录、其余候选人票数、当届推荐、实投与无效票",
+    "乌来两名未识别候选人、落选票数、正式号次及完整投票统计"
+  ],
+  "deduplication": "既有#430的46+5投票所及乌来两条现任不重复；瑞芳14115只是二手候选票之和。",
+  "validatedAgainst": "4c52a60b9fae512e4d1641d5f13100aa40f0d310"
+}
