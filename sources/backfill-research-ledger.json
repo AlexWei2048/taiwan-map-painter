@@ -8235,10 +8235,11 @@
       "acceptance": "其余候选人须独立逐人核实，未取得完整名录前不结案。"
     },
     "1919a56cd415889905a772e1": {
-      "checkedAt": "2026-12-07",
+      "checkedAt": "2026-12-10",
       "state": "unresolved",
       "researchPRs": [
-        282
+        282,
+        578
       ],
       "checkedSources": [
         {
@@ -8294,10 +8295,15 @@
           "locator": "PDF第1页；區域候選人2號職業；經歷末項",
           "sha256": "b0b48437e6630b15ec76e46455951d2f5484ed779add674d9e75509c05a05437",
           "access": "蛋卷研究原件转录；本轮未重取原件"
+        },
+        {
+          "url": "https://web.cec.gov.tw/api/file/c84f2ed2-5cdb-434c-ad88-847941e3e579.pdf#page=1",
+          "locator": "当届公报全国山地候选人同号姓名；沿用#578既有正文核对，本轮原PDF入口不可读"
         }
       ],
-      "decision": "本批仅逐人现任裁定；#282 原件转录及逐人政大字段与现库唯一键对账，生产适配证据 reports/research-handoffs/20261207-assembly96-incumbency-34.json。该县其余身份／来源冲突继续待核，不能从汇总差额推断。合并与发布状态以实际CI为准。",
-      "acceptance": "其余候选人须独立逐人核实，未取得完整名录前不结案。"
+      "decision": "本批仅逐人现任裁定；#282 原件转录及逐人政大字段与现库唯一键对账，生产适配证据 reports/research-handoffs/20261207-assembly96-incumbency-34.json。该县其余身份／来源冲突继续待核，不能从汇总差额推断。合并与发布状态以实际CI为准。；#578 仅裁定新竹市山地第1号市志77票姓名归属，保留林益隆原印及既有现任证据，原始地方票表未重阅；其他未核字段不结案。",
+      "acceptance": "其余候选人须独立逐人核实，未取得完整名录前不结案。",
+      "evidenceReport": "sources/history-expansion/research/1991-1996-assembly-hsinchu-city/1996-mountain-name-adjudication.json"
     },
     "13348c0eac3fbc88d5edc981": {
       "checkedAt": "2026-12-07",
