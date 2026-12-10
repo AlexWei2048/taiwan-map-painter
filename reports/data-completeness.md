@@ -1,13 +1,13 @@
 # 数据完整性审计
 
-数据基准：`56762031648cb4c49ddd451c833e4d8cbc3ae321`。行数为任务记录数，非缺失候选人总数。
+数据基准：`74d9d53d232e9024f4639f7784a50f45eb8f0342`。行数为任务记录数，非缺失候选人总数。
 
 ## 状态
 
 - conflict: 53
 - unverified: 811
-- missing: 1063
-- partial: 239
+- missing: 1064
+- partial: 238
 - not_applicable: 6
 
 ## 未裁定数据冲突
@@ -19,9 +19,9 @@
 ## 字段
 
 - incumbent_at_election: 766
-- candidate_results: 247
+- candidate_results: 246
 - gender: 185
-- party: 176
+- party: 177
 - source_verification: 146
 - council_town_returns: 134
 - ballots_cast: 93
@@ -63,7 +63,7 @@
 | 1994 | council | regional | 156 | 1937 | {} |
 | 1994 | council | indigenous | 2 | 13 | {} |
 | 1994 | mayor | regional | 2 | 9 | {} |
-| 1994 | township | regional | 104 | 231 | {} |
+| 1994 | township | regional | 105 | 232 | {} |
 | 1994 | council | plains | 13 | 66 | {} |
 | 1994 | council | mountain | 26 | 65 | {} |
 | 1997 | mayor | regional | 23 | 80 | {} |
@@ -239,7 +239,7 @@
 | 2026 | council | mountain | 37 | 112 | {} |
 | 2026 | township | regional | 204 | 475 | {} |
 | 2026 | council | town_statistics | 221 | — | {"expectedTownProfiles":1053,"completeTownProfiles":1053,"incompleteTownProfiles":0,"partialTownProfiles":0,"knownTownFieldCounts":{"registered_voters":1053,"ballots_cast":1053,"valid_votes":1053,"invalid_votes":1053}} |
-| 1994 | township | provisional_roster | 104 | — | {"provisionalExpectedContests":319,"missingCompleteReturns":215} |
+| 1994 | township | provisional_roster | 105 | — | {"provisionalExpectedContests":319,"missingCompleteReturns":214} |
 | 1989 | legislative | secondary_staging | 34 | 302 | {} |
 | 1994 | governor | specialized_coverage | — | — | {"countyEntries":21,"scope":"see matrix; mixed list and direct records are not a common denominator"} |
 | 1989 | provincial-council | specialized_coverage | — | — | {"countyEntries":21,"scope":"see matrix; mixed list and direct records are not a common denominator"} |

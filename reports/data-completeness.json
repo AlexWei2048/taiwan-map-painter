@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "revision": "56762031648cb4c49ddd451c833e4d8cbc3ae321",
+  "revision": "74d9d53d232e9024f4639f7784a50f45eb8f0342",
   "counts": {
     "conflict": 53,
     "unverified": 811,
-    "missing": 1063,
-    "partial": 239,
+    "missing": 1064,
+    "partial": 238,
     "not_applicable": 6
   },
   "conflictBreakdown": {
@@ -20,7 +20,7 @@
     "incumbent_at_election": 766,
     "town_returns": 75,
     "turnout": 49,
-    "party": 176,
+    "party": 177,
     "source_conflict": 42,
     "town_turnout": 8,
     "source_verification": 146,
@@ -31,7 +31,7 @@
     "reserved_seats_mountain": 2,
     "reserved_seats_plains": 2,
     "ballot_number": 11,
-    "candidate_results": 247,
+    "candidate_results": 246,
     "district_scope": 8,
     "reserved_seats": 5,
     "ballots_cast": 93,
@@ -91,8 +91,8 @@
       "year": 1994,
       "office": "township",
       "electorate": "regional",
-      "contests": 104,
-      "candidateRecords": 231,
+      "contests": 105,
+      "candidateRecords": 232,
       "counties": 11,
       "source": "assets/history-local-1994.json"
     },
@@ -1910,11 +1910,11 @@
       "year": 1994,
       "office": "township",
       "electorate": "provisional_roster",
-      "contests": 104,
+      "contests": 105,
       "source": "reports/1994-township-backfill-queue.json",
       "geographyGroups": {
         "provisionalExpectedContests": 319,
-        "missingCompleteReturns": 215
+        "missingCompleteReturns": 214
       }
     },
     {
@@ -28585,6 +28585,21 @@
       "township",
       "regional",
       "candidate",
+      "台东县",
+      "金峰乡",
+      "1994-township:台东县:regional:金峰乡:1",
+      "苏忠春",
+      "missing",
+      "party",
+      "assets/history-local-1994.json",
+      "",
+      ""
+    ],
+    [
+      1994,
+      "township",
+      "regional",
+      "candidate",
       "台北县",
       "莺歌镇",
       "1994-township:台北县:regional:莺歌镇:1",
@@ -31781,21 +31796,6 @@
       "regional",
       "town",
       "臺東縣",
-      "金峰鄉",
-      "臺東縣|金峰鄉",
-      "",
-      "partial",
-      "candidate_results",
-      "reports/1994-township-backfill-queue.json",
-      "参照名录待当届公告核定；已有证据：winner_record、profile_record、complete_turnout_profile、candidate_count、winner_vote_record；待补完整票表，不能视为整个选区毫无资料。",
-      ""
-    ],
-    [
-      1994,
-      "township",
-      "regional",
-      "town",
-      "臺東縣",
       "長濱鄉",
       "臺東縣|長濱鄉",
       "",
@@ -34597,9 +34597,9 @@
     ]
   ],
   "geographicCorrespondence": {
-    "records": 23883,
+    "records": 23884,
     "series": 3859,
-    "comparableTriples": 12456,
+    "comparableTriples": 12457,
     "scannedScopes": [
       {
         "office": "mayor",
@@ -37137,7 +37137,7 @@
         "office": "township",
         "year": 1994,
         "county": "台东县",
-        "records": 2
+        "records": 3
       },
       {
         "office": "township",

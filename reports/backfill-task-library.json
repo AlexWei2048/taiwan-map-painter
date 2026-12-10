@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "56762031648cb4c49ddd451c833e4d8cbc3ae321",
+  "revision": "74d9d53d232e9024f4639f7784a50f45eb8f0342",
   "taskCount": 6104,
   "byPriority": {
     "P0": 486,
@@ -48,9 +48,9 @@
   },
   "byAuditStatus": {
     "conflict": 53,
-    "missing": 1315,
+    "missing": 1316,
     "unverified": 4496,
-    "partial": 240
+    "partial": 239
   },
   "conflictBreakdown": {
     "core": 35,
@@ -11707,6 +11707,28 @@
       "acceptance": "取得适用字段、保留来源并通过重审"
     },
     {
+      "taskId": "015093fca580c283bccb7b98",
+      "year": 1994,
+      "office": "township",
+      "electorate": "regional",
+      "level": "candidate",
+      "county": "台东县",
+      "district": "金峰乡",
+      "recordId": "1994-township:台东县:regional:金峰乡:1",
+      "name": "苏忠春",
+      "field": "party",
+      "auditStatus": "missing",
+      "collectionState": "gap",
+      "verificationState": "pending",
+      "sources": [
+        "assets/history-local-1994.json"
+      ],
+      "notes": [],
+      "priority": "P1",
+      "research": null,
+      "acceptance": "取得适用字段、保留来源并通过重审"
+    },
+    {
       "taskId": "0193b0a072a8c47e3d6394c9",
       "year": 1994,
       "office": "township",
@@ -19771,30 +19793,6 @@
       ],
       "notes": [
         "参照名录待当届公告核定；已有证据：winner_record；待补完整票表，不能视为整个选区毫无资料。"
-      ],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "取得适用字段、保留来源并通过重审"
-    },
-    {
-      "taskId": "d7b69b0738d74d05c2787ae3",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "town",
-      "county": "臺東縣",
-      "district": "金峰鄉",
-      "recordId": "臺東縣|金峰鄉",
-      "name": "",
-      "field": "candidate_results",
-      "auditStatus": "partial",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "reports/1994-township-backfill-queue.json"
-      ],
-      "notes": [
-        "参照名录待当届公告核定；已有证据：winner_record、profile_record、complete_turnout_profile、candidate_count、winner_vote_record；待补完整票表，不能视为整个选区毫无资料。"
       ],
       "priority": "P1",
       "research": null,
@@ -158233,6 +158231,66 @@
         "state": "resolved",
         "acceptance": "正式票表、当选公告、推荐、统计及边界缺口分开追踪。",
         "evidenceReport": "sources/history-expansion/research/1994-lienchiang-published-candidate-rosters/evidence.json"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "d7b69b0738d74d05c2787ae3",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "resolved",
+        "checkedSources": [
+          {
+            "url": "https://www.ttjfng.gov.tw/home/images/download/statistics113/03.xls",
+            "locator": "表3-6，印刷54–55頁，工作表3-6，Excel第21列，83/01/29",
+            "sha256": "727d5817a9d9a05ec682909903cc4db01fd2640e0385acf270542aa23c0ef655",
+            "observed": [
+              "第 12 屆",
+              "12th Assembly",
+              "83/01/29",
+              2213,
+              1,
+              1,
+              0,
+              1542,
+              1383,
+              159,
+              0,
+              "蘇忠春",
+              "",
+              "",
+              69.68,
+              100
+            ],
+            "access": "复核已归档的原始XLS单元格及文件指纹；本轮未重新下载"
+          },
+          {
+            "url": "https://www.ttjfng.gov.tw/home/images/download/statistics112/3行政組織.xls",
+            "locator": "表3-6，印刷54–55頁，工作表3-6，Excel第21列，83/01/29",
+            "sha256": "3c4d27163c15e63e561f26b3972a78170f31c5bbcb2baaee92d2dbb48f76a584",
+            "observed": [
+              "第 12 屆",
+              "12th Assembly",
+              "83/01/29",
+              2213,
+              1,
+              1,
+              0,
+              1542,
+              1383,
+              159,
+              0,
+              "蘇忠春",
+              "",
+              "",
+              69.68,
+              100
+            ],
+            "access": "复核已归档的原始XLS单元格及文件指纹；本轮未重新下载"
+          }
+        ],
+        "decision": "已有单候选人票表及四项投票统计经两版年报对账，按海端乡等既有规则转入正式选区、候选人和乡镇地图行；1号为历史条文推导，推荐政党仍未知，原始开票表及任免证据待查。仅关闭完整候选票表缺口，不宣称全部字段已核。",
+        "acceptance": "完整候选人数、个人票数、当选状态及投票统计闭合；剩余字段由审计另行追踪。"
       },
       "state": "not_in_current_audit_needs_acceptance"
     }
