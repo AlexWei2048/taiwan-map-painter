@@ -143,6 +143,7 @@ function deferTrendTooltip(){clearTimeout(trendTooltipTimer);if(!trendTooltipPin
 function positionTrendTooltip(){
  if(!trendTooltipPoint?.isConnected){hideTrendTooltip();return}
  const anchor=trendTooltipPoint.getBoundingClientRect(),box=trendTooltip.getBoundingClientRect(),margin=12;
+ if(anchor.bottom<0||anchor.top>innerHeight){hideTrendTooltip();return}
  const left=anchor.right+14+box.width<=innerWidth-margin?anchor.right+14:anchor.left-box.width-14;
  trendTooltip.style.left=Math.max(margin,Math.min(left,innerWidth-box.width-margin))+'px';
  const minTop=Math.max(margin,Math.min(Math.max(76,trendTooltipPoint.closest('svg')?.getBoundingClientRect().top||margin),innerHeight-box.height-margin));
@@ -154,9 +155,9 @@ function showTrendTooltip(point,row,series,value,{pct,unit='',pinned=false}={}){
   trendTooltip=node('div','trend-tooltip');trendTooltip.id='historyTrendTooltip';trendTooltip.setAttribute('role','dialog');trendTooltip.setAttribute('aria-label','候选人得票明细');trendTooltip.hidden=true;document.body.append(trendTooltip);
   trendTooltip.addEventListener('pointerenter',()=>clearTimeout(trendTooltipTimer));trendTooltip.addEventListener('pointerleave',deferTrendTooltip);
   trendTooltip.addEventListener('focusout',e=>{if(!trendTooltip.contains(e.relatedTarget))deferTrendTooltip()});
-  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!trendTooltip.hidden){const target=trendTooltipPoint;hideTrendTooltip();if(trendTooltip.contains(document.activeElement)){trendTooltipSkipFocus=true;target?.focus();trendTooltipSkipFocus=false}}});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!trendTooltip.hidden){const target=trendTooltipPoint,restoreFocus=trendTooltip.contains(document.activeElement);hideTrendTooltip();if(restoreFocus){trendTooltipSkipFocus=true;target?.focus();trendTooltipSkipFocus=false}}});
   document.addEventListener('pointerdown',e=>{if(!trendTooltip.hidden&&!trendTooltip.contains(e.target)&&e.target!==trendTooltipPoint)hideTrendTooltip()});
-  document.addEventListener('scroll',e=>{if(!trendTooltip.hidden&&!trendTooltip.contains(e.target))hideTrendTooltip()},true);
+  document.addEventListener('scroll',e=>{if(!trendTooltip.hidden&&!trendTooltip.contains(e.target)){if(trendTooltipPinned)positionTrendTooltip();else hideTrendTooltip()}},true);
   window.addEventListener('resize',()=>{if(!trendTooltip.hidden)positionTrendTooltip()});
  }
  if(trendTooltipPoint!==point){
@@ -174,7 +175,7 @@ function showTrendTooltip(point,row,series,value,{pct,unit='',pinned=false}={}){
    const result=node('div','trend-tooltip-result');result.append(node('strong','',fmt(candidate.share,true)),node('span','',fmt(candidate.votes)+' 票'));
    item.append(rank,identity,result);list.append(item);
   });
-  const footer=node('div','trend-tooltip-footer',entries.length?'候选人色标采用已核实的当时党籍；统计按正式参选身份。':'');
+  const footer=node('div','trend-tooltip-footer',entries.length?'按参选身份统计；“当时党籍”注释仅用于候选人色标。':'');
   trendTooltip.replaceChildren(header,total,...(entries.length?[list,footer]:[]));trendTooltip.style.setProperty('--trend-color',series.color);
  }
  trendTooltipPinned=trendTooltipPinned||pinned;trendTooltip.hidden=false;point.setAttribute('aria-describedby',trendTooltip.id);positionTrendTooltip();
@@ -297,7 +298,7 @@ function chart(rows,series,title,{pct=false,stack=false,rank=false,breakOld=fals
    p.addEventListener('pointerleave',deferTrendTooltip);p.addEventListener('focus',()=>{if(!trendTooltipSkipFocus)showTrendTooltip(p,row,s,v,tipOptions)});
    p.addEventListener('blur',e=>{if(!trendTooltip?.contains(e.relatedTarget))deferTrendTooltip()});
   }
-  const click=()=>{if(!stack)showTrendTooltip(p,row,s,v,{...tipOptions,pinned:true});return onPoint?onPoint(row,summary,detail):showYear(row.year,row.county,row.label,summary,detail)};p.addEventListener('click',click);p.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();click()}});
+  const click=()=>{const result=onPoint?onPoint(row,summary,detail):showYear(row.year,row.county,row.label,summary,detail);if(!stack)showTrendTooltip(p,row,s,v,{...tipOptions,pinned:true});return result};p.addEventListener('click',click);p.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();click()}});
   if(p.hasAttribute('data-trend-seat-label')){p.addEventListener('pointerenter',click);p.addEventListener('focus',click)}
  };
  if(stack){
