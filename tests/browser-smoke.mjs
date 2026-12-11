@@ -5025,3 +5025,28 @@ test('History township finder binds once and rejects a loading or hidden scope',
  await select.evaluate(e=>e.parentElement.hidden=false);
  assert.equal(await trigger.count(),1);
 });
+
+
+test('Canvas workbench styles are isolated and controls remain reachable at desktop and mobile sizes',async t=>{
+ for(const viewport of [{width:1440,height:900},{width:820,height:1180},{width:390,height:844}]){
+  const page=await pageFor(t,viewport,false);
+  await page.locator('#categoryFuture').click();
+  const active=()=>page.evaluate(()=>getComputedStyle(document.body).getPropertyValue('--canvas-ui-refresh').trim());
+  assert.equal(await active(),'1');
+  await page.locator('#countyLevel').click();
+  await page.waitForFunction(()=>state.level==='counties'&&document.querySelectorAll('#regions path[data-region]').length===22);
+  const map=await page.locator('#canvas').boundingBox();
+  assert.ok(map.width>0&&map.width<=viewport.width,'map fits viewport');
+  for(const id of ['zoomIn','zoomOut','fit']){
+   const control=page.locator('#'+id);
+   await control.waitFor({state:'visible'});
+   const box=await control.boundingBox();
+   assert.ok(box.width>=(viewport.width<=700?44:40),'zoom control target');
+   await control.click();
+  }
+  await page.locator('#categoryHistory').click();
+  assert.equal(await active(),'','history must not inherit canvas styles');
+  await page.locator('#categoryAnalysis').click();
+  assert.equal(await active(),'','analysis must not inherit canvas styles');
+ }
+});
