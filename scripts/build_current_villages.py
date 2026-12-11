@@ -94,7 +94,11 @@ def main():
     try: records=sf.shapeRecords()
     except UnicodeDecodeError:
         sf=reader("cp950");records=sf.shapeRecords()
-    geo=defaultdict(list); info={}; unnamed=[]
+    geo=defaultdict(list); info={}; unnamed=[]; offmap=[]
+    # Preserve the site's existing cartographic extent; only detached polygon parts
+    # wholly outside that extent are omitted from the display geometry.
+    from shapely.geometry import box
+    extent=box(min(f['box'][0] for f in towns.values())-5,min(f['box'][1] for f in towns.values())-5,max(f['box'][2] for f in towns.values())+5,max(f['box'][3] for f in towns.values())+5)
     for i,record in enumerate(records):
         a={k.upper():str(v or "").strip() for k,v in record.record.as_dict().items()}
         code=a.get("VILLCODE","");name=a.get("VILLNAME","");tid=a.get("TOWNCODE","") or code[:8]
@@ -111,7 +115,10 @@ def main():
         g=transform(lambda x,y:project(x,y,town["county"],tid),g)
         ps=polygons(make_valid(g))
         assert ps,(code,"no polygons")
-        geo[code].extend(ps)
+        for poly in ps:
+            if not extent.intersects(poly):
+                offmap.append({'code':code,'name':n,'projectedBounds':point(poly.bounds),'reason':'detached polygon outside existing display extent'})
+            else: geo[code].append(poly)
     assert len(info)>7000 and {tid for tid,n in info.values()}==set(towns),("Coverage",len(info),set(towns)-{tid for tid,n in info.values()})
     groups=defaultdict(list)
     for code,(tid,n) in info.items():groups[towns[tid]["county"]].append(code)
@@ -119,6 +126,7 @@ def main():
     rows=[]; simplification={}
     for county,codes in sorted(groups.items()):
         codes.sort()
+        assert all(geo[c] for c in codes), (county, 'named village without in-map geometry')
         gs=[union_all(geo[c]) for c in codes]
         # Only simplify as a coverage, not individual village boundaries.
         if coverage_is_valid(gs):
@@ -137,7 +145,7 @@ def main():
         save(ASSETS / f"map-villages-current-{i+1}.json",rows[i*size:(i+1)*size])
     meta={"date":DATE,"count":len(rows),"parts":5,"source":URL,"sha256":digest,
           "archiveMember":shp,"countyCount":len(groups),"townCount":len(towns),
-          "unnamedRecords":unnamed,"sourceRecords":len(records),"simplification":simplification}
+          "unnamedRecords":unnamed,"sourceRecords":len(records),"displayOmittedParts":offmap,"simplification":simplification}
     save(ASSETS/"map-villages-current.json",meta)
     print(json.dumps(meta,ensure_ascii=False,indent=2))
 

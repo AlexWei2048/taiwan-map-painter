@@ -31,3 +31,14 @@ jobs:
             git commit -m 'data: import official 2026-11-26 village boundaries'
             git push origin HEAD:chat/village-map-20261212
           fi
+      - name: Install browser testing dependency
+        run: npm install --no-save --no-package-lock playwright@1.56.1
+      - name: Install Chromium
+        run: npx playwright install chromium
+      - name: Verify village canvas in browser
+        run: |
+          python -m http.server 8765 --bind 127.0.0.1 >/tmp/village-http.log 2>&1 &
+          server_pid=$!
+          trap 'kill "$server_pid" 2>/dev/null || true' EXIT
+          for i in {1..30}; do curl -fsS http://127.0.0.1:8765/ >/dev/null && break; sleep 1; done
+          node --test --test-name-pattern 'Village canvas' tests/browser-smoke.mjs
