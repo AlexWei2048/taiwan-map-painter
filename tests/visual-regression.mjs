@@ -15,9 +15,9 @@ const output=process.env.VISUAL_OUTPUT||'reports/visual-regression';
 const desktop={width:1440,height:900},mobile={width:390,height:844};
 const scenarios=[
  {id:'canvas-counties-desktop',viewport:desktop,kind:'free',layer:'county'},
- {id:'canvas-counties-mobile',viewport:mobile,kind:'free',layer:'county'},
+ {id:'canvas-counties-mobile',viewport:mobile,kind:'free',layer:'county',captureWorkspace:true},
  {id:'canvas-islands-filled-desktop',viewport:desktop,kind:'free',layer:'county',fillIslands:true},
- {id:'canvas-islands-filled-mobile',viewport:mobile,kind:'free',layer:'county',fillIslands:true},
+ {id:'canvas-islands-filled-mobile',viewport:mobile,kind:'free',layer:'county',fillIslands:true,captureWorkspace:true},
  {id:'canvas-kinmen-filled-mobile',viewport:mobile,kind:'free',layer:'county',county:'金门县',fillIslands:true},
  {id:'canvas-islands-filled-export',viewport:desktop,kind:'free',layer:'county',fillIslands:true,export:true},
  {id:'canvas-long-note-export',viewport:desktop,kind:'free',layer:'county',longNote:true,export:true},
@@ -129,7 +129,7 @@ async function capture(base,scenario,suffix){
    await preview.close();
    layout.exportDimensions=[Number(check[1]),Number(check[2])];
   }else{
-   png=await page.locator('#canvas').screenshot({animations:'disabled',caret:'hide'});
+   png=await page.locator(scenario.captureWorkspace?'#mapWithKey':'#canvas').screenshot({animations:'disabled',caret:'hide'});
   }
   if(errors.length)throw Error('Uncaught JavaScript error: '+errors.join('; '));
   const name=scenario.id+'-'+suffix+'.png';
