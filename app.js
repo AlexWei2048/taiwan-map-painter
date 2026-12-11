@@ -2266,7 +2266,23 @@ function exportPredictionWinnerRows(){
 function exportTextWidth(value){let n=0;for(const c of Array.from(String(value||'')))n+=/[\u0000-\u00ff]/.test(c)?.55:1;return n}
 function truncateExportText(value,max){const text=String(value||'');if(exportTextWidth(text)<=max)return text;let out='',width=0;for(const c of Array.from(text)){const step=/[\u0000-\u00ff]/.test(c)?.55:1;if(width+step>max-1)break;out+=c;width+=step}return out+'…'}
 function wrapExportText(value,max=82){const lines=[];for(const paragraph of String(value||'').split(/\r?\n/)){if(!paragraph){lines.push('');continue}let line='',width=0;for(const token of paragraph.match(/[A-Za-z0-9]+(?:[’'-][A-Za-z0-9]+)*|[\s\S]/gu)||[]){for(const part of exportTextWidth(token)>max?Array.from(token):[token]){const step=exportTextWidth(part);if(line&&width+step>max){lines.push(line);line='';width=0}line+=part;width+=step}}if(line)lines.push(line)}return lines}
-function appendExportNote(root,lines,y){if(!lines.length)return 0;const height=26+lines.length*19;root.append(svgEl('rect',{x:40,y,width:1120,height,rx:10,fill:'#f3f7f3',stroke:'#e0e8e1','stroke-width':1}));const label=svgEl('text',{x:60,y:y+21,'font-size':11,'font-weight':600,fill:'#557064'});label.textContent='说明';root.append(label);lines.forEach((line,index)=>{const text=svgEl('text',{x:102,y:y+21+index*19,'font-size':11.5,fill:'#60766b'});text.textContent=line;root.append(text)});return height}
+// Notes use the actual map body width, including compact candidate-table layouts.
+function exportNoteLayout(value,width){
+ const font=13, lineHeight=20;
+ // Bound the line by its full-em character count as well as the existing
+ // mixed-script wrapper; wide Latin glyphs cannot overrun the right margin.
+ const max=Math.max(1,Math.floor((width-82)/font));
+ const lines=String(value||'').trim()?String(value).trim().split(/\r?\n/).flatMap(paragraph=>{const wrapped=wrapExportText(paragraph,max);return wrapped.flatMap(line=>{const chars=Array.from(line);return chars.length>max?Array.from({length:Math.ceil(chars.length/max)},(_,i)=>chars.slice(i*max,(i+1)*max).join('')):[line]})}):[];
+ return {width,font,lineHeight,lines,height:lines.length?26+lines.length*lineHeight:0};
+}
+function appendExportNote(root,layout,y){
+ const {width,font,lineHeight,lines,height}=layout;if(!lines.length)return 0;
+ const note=svgEl('g',{'data-export-note':'true'});root.append(note);
+ note.append(svgEl('rect',{x:40,y,width,height,rx:6,fill:'#f5f8f6',stroke:'#dce5df','stroke-width':1}));
+ const label=svgEl('text',{x:60,y:y+21,'font-size':12,'font-weight':650,fill:'#355b4a'});label.textContent='说明';note.append(label);
+ lines.forEach((line,index)=>{const text=svgEl('text',{x:102,y:y+21+index*lineHeight,'font-size':font,fill:'#425e51'});text.textContent=line;note.append(text)});
+ return height;
+}
 // Pack complete constituencies into independent, balanced vertical columns.
 // Long individual constituencies split only when otherwise very unbalanced.
 function exportCandidateColumns(entries,columnCount){
@@ -2679,14 +2695,14 @@ function exportSvg(){
  const spec=sceneSpec(),winnerRows=exportPredictionWinnerRows(),tableLayout=winnerRows.length?exportPredictionTableLayout(winnerRows):null;
  const coreWidth=tableLayout?tableLayout.width+80:1200,contentWidth=coreWidth-80,contentHeight=Math.round(contentWidth*spec.height/spec.width);
  const titleLines=wrapExportText(exportMapTitle(),(contentWidth-40)/26),titleExtra=Math.max(0,titleLines.length-1)*34;
- const notes=String(state.exportSettings.note||'').trim(),annotationLines=notes?wrapExportText(notes):[];
- const noteHeight=annotationLines.length?26+annotationLines.length*19:0,mapY=(annotationLines.length?88+noteHeight:78)+titleExtra;
+ const noteLayout=exportNoteLayout(state.exportSettings.note,contentWidth);
+ const mapY=(noteLayout.height?88+noteLayout.height:78)+titleExtra;
  const root=svgEl('svg',{xmlns:NS,width:coreWidth,height:1,viewBox:'0 0 '+coreWidth+' 1'});
  root.append(svgEl('rect',{width:coreWidth,height:1,fill:'#fff'}));
  const style=svgEl('style');style.textContent='path{stroke-linejoin:round}text{font-family:"Microsoft YaHei","PingFang SC",Arial,sans-serif}';root.append(style);
  const title=svgEl('text',{x:60,y:54,fill:'#294a3a','font-size':26,'font-weight':500});
  title.setAttribute('data-export-title','true');titleLines.forEach((line,i)=>{const span=svgEl('tspan',{x:60,dy:i?34:0});span.textContent=line;title.append(span)});root.append(title);
- if(annotationLines.length)appendExportNote(root,annotationLines,72+titleExtra);
+ if(noteLayout.height)appendExportNote(root,noteLayout,72+titleExtra);
  const map=svgEl('svg',{x:40,y:mapY,width:contentWidth,height:contentHeight,viewBox:'0 0 '+spec.width+' '+spec.height,preserveAspectRatio:'xMidYMid meet'});
  exportNumberRows=[];exportLabelExpected=[];
  try{
