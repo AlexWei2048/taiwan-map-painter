@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "e4cac1a426f7097e4ee55d33623b05d987beef75",
+  "revision": "d3516f7a7ef12c05bcc3009ab330f0028508c319",
   "sourceVerification": {
     "version": "2026-12-11",
     "method": "evidence_based",
@@ -23487,10 +23487,27 @@
         "sources/history-expansion/research/1990-penghu-period-election-tables/candidate-return-tables.json"
       ],
       "notes": [
-        "六乡市各四项独立投票统计待核。"
+        "已核县及3乡市选举人数；其他3乡市选举人数和各乡实投、有效、无效独立统计仍待核。"
       ],
       "priority": "P2",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-11",
+        "state": "partial",
+        "researchPRs": [
+          607
+        ],
+        "checkedSources": [
+          {
+            "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199001/pb19900117_02.jpg",
+            "sha256": "c95edc2f51588157949cd7cc306259ee9ed48b42dd5167019dee8294379936f6",
+            "locator": "建國日報 1990-01-17 第2版 鄉市長議員選舉 各地選舉人數統計",
+            "access": "原图本轮网页请求失败（部分乡志及同期报纸），沿用蛋卷固定提交的原始转录与图像SHA，不声称三源已核或独立重取。"
+          }
+        ],
+        "decision": "验收 4 个值；未完成该组全部字段。",
+        "acceptance": "候选键、已有票数、原印明示推荐和任期记录逐项校验；全量CI待运行。",
+        "evidenceReport": "sources/history-expansion/research/1990-penghu-reviewed-fields/evidence.json"
+      },
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
@@ -39275,10 +39292,27 @@
         "sources/history-expansion/research/1990-penghu-period-election-tables/candidate-return-tables.json"
       ],
       "notes": [
-        "正式推荐待查；不转录党籍栏为推荐。"
+        "明确推荐已核 8/29；余下仍待原清册。"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-11",
+        "state": "partial",
+        "researchPRs": [
+          618
+        ],
+        "checkedSources": [
+          {
+            "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199001/pb19900121_02.jpg",
+            "sha256": "b11a68c23c91ebedcdaf48aa4f75c29528659d715302f2868cec2a38e5f8cdbe",
+            "locator": "1990-01-21《建国日报》第2版；与《路与桥》第91期原印明确推荐一致",
+            "access": "原图本轮网页请求失败（部分乡志及同期报纸），沿用蛋卷固定提交的原始转录与图像SHA，不声称三源已核或独立重取。"
+          }
+        ],
+        "decision": "验收 8 个值；未完成该组全部字段。",
+        "acceptance": "候选键、已有票数、原印明示推荐和任期记录逐项校验；全量CI待运行。",
+        "evidenceReport": "sources/history-expansion/research/1990-penghu-reviewed-fields/evidence.json"
+      },
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
@@ -41302,10 +41336,27 @@
         "sources/history-expansion/research/1990-penghu-period-election-tables/candidate-return-tables.json"
       ],
       "notes": [
-        "正式推荐待查；不转录党籍栏为推荐。"
+        "明确推荐已核 2/13；余下仍待原清册。"
       ],
       "priority": "P3",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-11",
+        "state": "partial",
+        "researchPRs": [
+          618
+        ],
+        "checkedSources": [
+          {
+            "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199001/pb19900121_02.jpg",
+            "sha256": "b11a68c23c91ebedcdaf48aa4f75c29528659d715302f2868cec2a38e5f8cdbe",
+            "locator": "1990-01-21《建国日报》第2版；与《路与桥》第91期原印明确推荐一致",
+            "access": "原图本轮网页请求失败（部分乡志及同期报纸），沿用蛋卷固定提交的原始转录与图像SHA，不声称三源已核或独立重取。"
+          }
+        ],
+        "decision": "验收 2 个值；未完成该组全部字段。",
+        "acceptance": "候选键、已有票数、原印明示推荐和任期记录逐项校验；全量CI待运行。",
+        "evidenceReport": "sources/history-expansion/research/1990-penghu-reviewed-fields/evidence.json"
+      },
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
@@ -132206,7 +132257,7 @@
         "sources/history-expansion/research/1990-penghu-period-election-tables/candidate-return-tables.json"
       ],
       "notes": [
-        "投票日现任待查。"
+        "现任已核 0/29；剩余未核。"
       ],
       "priority": "P4",
       "research": null,
@@ -132614,10 +132665,52 @@
         "sources/history-expansion/research/1990-penghu-period-election-tables/candidate-return-tables.json"
       ],
       "notes": [
-        "投票日现任待查。"
+        "现任已核 10/13；剩余未核。"
       ],
       "priority": "P4",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-11",
+        "state": "partial",
+        "researchPRs": [
+          608,
+          609
+        ],
+        "checkedSources": [
+          {
+            "url": "https://phb.tw/Page/0052_193",
+            "sha256": "6b6cffb7c2dd61972c83c8b1bde0e62e198a746dd68f8761694c1a64122aa6ff",
+            "locator": "西嶼鄉志（2005） 第150页 表3-5 歷屆鄉長選舉名冊（續）",
+            "access": "原图本轮网页请求失败（部分乡志及同期报纸），沿用蛋卷固定提交的原始转录与图像SHA，不声称三源已核或独立重取。"
+          },
+          {
+            "url": "https://phb.tw/Page/0017_215",
+            "sha256": "2723157669daaba657effc4e7c15fa2ffd09a983318e7cdafaf8c68b349b5c8f",
+            "locator": "望安鄉志（上冊，2014） 第215页 表2-2-10 望安鄉歷屆鄉長名冊",
+            "access": "原图本轮网页请求失败（部分乡志及同期报纸），沿用蛋卷固定提交的原始转录与图像SHA，不声称三源已核或独立重取。"
+          },
+          {
+            "url": "https://phb.tw/Page/0216_374",
+            "sha256": "2cdbb1922ee38957949b40c254127a9f32babcdde1f5b6660e8d975462cc29cb",
+            "locator": "續修七美鄉志（2023） 第374页 歷任鄉長名冊（續）",
+            "access": "原图本轮网页请求失败（部分乡志及同期报纸），沿用蛋卷固定提交的原始转录与图像SHA，不声称三源已核或独立重取。"
+          },
+          {
+            "url": "https://phb.tw/Page/0023_540",
+            "sha256": "fb4b951a6aaa7a620057dc346c0fa1ac7a20dd302558a808dd51cafe03c79f69",
+            "locator": "湖西鄉志（上冊） 第510页 第10–12屆民選鄉長",
+            "access": "原图本轮网页请求失败（部分乡志及同期报纸），沿用蛋卷固定提交的原始转录与图像SHA，不声称三源已核或独立重取。"
+          },
+          {
+            "url": "https://phb.tw/Page/0055_225",
+            "sha256": "15a79d82bf5a2ce96fb5d53365ee51078b0e6c2f2ed27a304108cb2c377bef1f",
+            "locator": "重修白沙鄉志 第193页 表3.1.3.4、3.1.3.5；澎湖縣選委會供表",
+            "access": "原图本轮网页请求失败（部分乡志及同期报纸），沿用蛋卷固定提交的原始转录与图像SHA，不声称三源已核或独立重取。"
+          }
+        ],
+        "decision": "验收 10 个值；未完成该组全部字段。",
+        "acceptance": "候选键、已有票数、原印明示推荐和任期记录逐项校验；全量CI待运行。",
+        "evidenceReport": "sources/history-expansion/research/1990-penghu-reviewed-fields/evidence.json"
+      },
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
