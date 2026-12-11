@@ -16766,6 +16766,34 @@
           "reviewedAt": "2026-12-11"
         }
       }
+    },
+    "4e3078c22863a398bb739685": {
+      "checkedAt": "2026-12-11",
+      "state": "unresolved",
+      "researchPRs": [
+        637
+      ],
+      "checkedSources": [
+        {
+          "url": "https://www.hcc.gov.tw/member-detail?C=254&S=21&program=190",
+          "locator": "学经历：新竹县议会第十三至十九届议员",
+          "access": "主聊天独立打开官网正文"
+        },
+        {
+          "url": "https://www.hchcc.gov.tw/Tw/common/Downloader?id=60d323ae-0baa-40b7-b020-2a25c29f69b8",
+          "locator": "研究原件PDF77/印76，第13届名册和任期",
+          "sha256": "3d9e9d18d1eed043b659cc211281afdedd9539e59c7f1eaca1ccae6ce1e6e6a3",
+          "access": "研究转录，主聊天未重新取原始扫描及字节"
+        },
+        {
+          "url": "https://hcc.digital.th.gov.tw/query.php?act=display&view=ccca2141b4f2ec0ed5173849daeaebe0",
+          "locator": "014c-13-08-060100-0105，印453，1997-11-06，第13屆第8次定期大會第二次會議",
+          "access": "研究索引；主聊天直接打开失败"
+        }
+      ],
+      "decision": "郑美琴原false、现裁定true，保留原值与两类任期证据；余添栋虽有投票前议事索引，缺投票日连续任期证据，原false保留冲突。逐键复核75名原票表字段，县志票表转录中选会并非独立来源。政大未逐项查，TaiwanVotes候选页未见现任字段。",
+      "acceptance": "仅改郑美琴一项有效身份值，不关闭全县来源任务，不更改选票、当选或其他候选人。",
+      "evidenceReport": "sources/history-expansion/research/20261211-1998-hsinchu-council-incumbency/evidence.json"
     }
   }
 }
