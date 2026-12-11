@@ -231,6 +231,22 @@
         "url": "https://cabkc.kinmen.gov.tw/uploads/files/202304/ddcac480-e969-4887-89bb-91898049b65e.pdf#page=106",
         "sha256": "c5fb8171b136cf0e83a63a8c0f5b862eb0cc18b9ed34ea85e88add848e72de59",
         "locator": "PDF第106頁（印312頁），七十九年元月二十日"
+      },
+      "jnTenure": {
+        "url": "https://ws.kinmen.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzAyL3JlbGZpbGUvMTAwMTAvMzMwNDAzLzM5OS00MjIucGRm&n=Mzk5LTQyMi5wZGY%3d&icon=..pdf#page=10",
+        "sha256": "8692f1e770f16e7398dc6eb0870ee56aeb8b60a671bf40e446472b9ad7194718",
+        "pdfPage": 10,
+        "printedPage": 408,
+        "locator": "金寧鄉歷任鄉長一覽表，第8、9行，製表民國93.12.31",
+        "checked": "原图读取"
+      },
+      "jnNarrative": {
+        "url": "https://ws.kinmen.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzAyL3JlbGZpbGUvMTAwMTAvMzMwNDAxLzM0MC0zNzYucGRm&n=MzQwLTM3Ni5wZGY%3d&icon=..pdf#page=33",
+        "sha256": "c560a472beec79439818ca4abe8ff2694de32ea915209f3ac6e43d0a2862cc9c",
+        "pdfPage": 33,
+        "printedPage": 372,
+        "locator": "第三節公職人員選舉，鄉鎮長選舉",
+        "checked": "原图读取；与任期表为同一出版物、不是独立档案"
       }
     },
     "rows": [
@@ -276,17 +292,43 @@
           "75/2/1",
           "83/2/28"
         ]
+      },
+      {
+        "district": "金寧鄉",
+        "name": "許加發",
+        "incumbent": true,
+        "officeholderOnPollDay": "許加發",
+        "tenureHolderFrom": "1986-02-01",
+        "tenureHolderTo": "1990-01-31",
+        "winningCandidateTookOffice": "1990-02-01",
+        "source": "jnTenure",
+        "rawTenure": [
+          "75.2.1",
+          "79.1.31",
+          "79.2.1"
+        ],
+        "evidenceReport": "sources/history-expansion/research/1990-jinning-township-incumbency/evidence.json",
+        "reason": "乡志历任表精确列1986-02-01至1990-01-31任期，1990-01-20投票日在任；乡志正文连任记载同一出版物。另检索金门县志第四届当选及国家图书馆台湾记忆金宁乡志条目，支持上届身份。本轮未重新取得原扫描及SHA；政大、TaiwanVotes未逐字段查，当届中选会原件未取，不改变原票数、推荐、号次及其他未知。"
       }
     ],
     "limitations": [
       "只补投票日在任，不把当选、就职、历届任职混同。",
-      "金宁、烈屿尚无可确定跨投票日的任期条目，不按上届当选推在任。",
+      "烈屿仍缺明确跨投票日的任期条目，不推填",
       "不推定4名落选人的姓名、身份或任何得票，不变更核心完整度。"
     ],
     "acceptance": {
       "date": "2026-12-09",
       "researchPR": 557,
       "reviewMethod": "主聊天复阅金沙公所原网页；金城、金湖公所原页无法直接打开，以官方网页搜索索引及研究原件转录、指纹核对。未重新下载四件原始文件，不冒称独立字节核验。"
+    },
+    "followup20261211": {
+      "researchPR": 606,
+      "reason": "乡志历任表精确列1986-02-01至1990-01-31任期，1990-01-20投票日在任；乡志正文连任记载同一出版物。另检索金门县志第四届当选及国家图书馆台湾记忆金宁乡志条目，支持上届身份。本轮未重新取得原扫描及SHA；政大、TaiwanVotes未逐字段查，当届中选会原件未取，不改变原票数、推荐、号次及其他未知。",
+      "external": [
+        "https://tm.ncl.edu.tw/article?u=017_080_0000819200",
+        "https://cabkc.kinmen.gov.tw/uploads/files/202304/4afadd7b-a30a-4270-9ebc-63fab7403a88.pdf#page=15"
+      ],
+      "reviewedAt": "2026-12-11"
     }
   }
 }

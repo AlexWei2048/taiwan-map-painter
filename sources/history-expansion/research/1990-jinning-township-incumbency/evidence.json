@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "baselineMain": "ce05b41c9fd753224091032fd65236642b3282a5",
+  "baselinePath": "sources/history-expansion/research/1990-1992-kinmen-township-returns/evidence.json",
+  "checkedOn": "2026-12-10",
+  "office": "township",
+  "nature": "regular",
+  "county": "金門縣",
+  "date": "1990-01-20",
+  "term": 5,
+  "taskId": "5bdaca37a9b53c33f73a988c",
+  "rows": [
+    {
+      "district": "金寧鄉",
+      "name": "許加發",
+      "ballotNumber": null,
+      "field": "incumbent_at_election",
+      "oldValue": null,
+      "newValue": true,
+      "status": "verified",
+      "existingVotes": 3266,
+      "sources": [
+        "jnTenure",
+        "jnNarrative",
+        "kcChronicle"
+      ],
+      "reason": "投票日1990-01-20落在上届实载任期内；下一任期1990-02-01开始；乡志同时明确记为连任，不由上届当选单独推断。",
+      "terms": [
+        {
+          "term": 4,
+          "raw": "75.2.1～79.1.31",
+          "from": "1986-02-01",
+          "through": "1990-01-31"
+        },
+        {
+          "term": 5,
+          "raw": "79.2.1～83.2.28",
+          "from": "1990-02-01",
+          "through": "1994-02-28"
+        }
+      ]
+    }
+  ],
+  "sources": {
+    "jnTenure": {
+      "url": "https://ws.kinmen.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzAyL3JlbGZpbGUvMTAwMTAvMzMwNDAzLzM5OS00MjIucGRm&n=Mzk5LTQyMi5wZGY%3d&icon=..pdf#page=10",
+      "sha256": "8692f1e770f16e7398dc6eb0870ee56aeb8b60a671bf40e446472b9ad7194718",
+      "pdfPage": 10,
+      "printedPage": 408,
+      "locator": "金寧鄉歷任鄉長一覽表，第8、9行，製表民國93.12.31",
+      "checked": "原图读取"
+    },
+    "jnNarrative": {
+      "url": "https://ws.kinmen.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzAyL3JlbGZpbGUvMTAwMTAvMzMwNDAxLzM0MC0zNzYucGRm&n=MzQwLTM3Ni5wZGY%3d&icon=..pdf#page=33",
+      "sha256": "c560a472beec79439818ca4abe8ff2694de32ea915209f3ac6e43d0a2862cc9c",
+      "pdfPage": 33,
+      "printedPage": 372,
+      "locator": "第三節公職人員選舉，鄉鎮長選舉",
+      "checked": "原图读取；与任期表为同一出版物、不是独立档案"
+    },
+    "kcChronicle": {
+      "url": "https://cabkc.kinmen.gov.tw/uploads/files/202304/ddcac480-e969-4887-89bb-91898049b65e.pdf#page=106",
+      "sha256": "c5fb8171b136cf0e83a63a8c0f5b862eb0cc18b9ed34ea85e88add848e72de59",
+      "pdfPage": 106,
+      "printedPage": 312,
+      "locator": "七十九年元月二十日",
+      "checked": "原图复核投票日"
+    }
+  },
+  "retained": [
+    {
+      "district": "烈嶼鄉",
+      "candidate": "林媽端",
+      "incumbent_at_election": null,
+      "leadSources": [
+        "https://cabkc.kinmen.gov.tw/uploads/files/202304/4afadd7b-a30a-4270-9ebc-63fab7403a88.pdf#page=16",
+        "https://www.kmdn.gov.tw/1117/1271/1272/219113/h?cprint=pt"
+      ],
+      "reason": "县志列洪萬宗1986年2月选任，地方人物回顾列洪萬宗后为林媽端；未找到覆盖1990投票日的前任任期或交接日期，留空。"
+    }
+  ],
+  "workflow": "Present evidence only; do not import, modify public audits, or claim complete candidate roster."
+}
