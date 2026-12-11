@@ -40,6 +40,8 @@
 
 [打开网站](https://alexwei2048.github.io/taiwan-map-painter/) · 纯静态 · 无需登录 · MIT开源
 
+**访问统计与隐私：** 本站接入免费 Cloudflare Web Analytics，用于汇总网页浏览、访问来源及加载性能等指标；统计后台不公开，不额外采集用户的填色方案或设置。Cloudflare 统计脚本由第三方提供，相关数据处理说明见 [Cloudflare Web Analytics](https://developers.cloudflare.com/web-analytics/about/)。
+
 支持县市、乡镇市区、议员选区及立法机构区域民代选区。现行公开界面分为三个工作区：
 
 | 工作区 | 用途 |
