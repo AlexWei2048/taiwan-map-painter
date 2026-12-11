@@ -147,9 +147,12 @@
     {
       "name": "錢林慧君",
       "value": "女",
-      "method": "cross-election official role and NCCU records",
+      "method": "cross-election; exact official name unique in 1998 archive + same city/county + compatible candidacy context; identity additionally corroborated by NCCU/Control Yuan records",
       "source": "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=J9AA%40I8888888888iii%28%28",
-      "identity": "https://www.cy.gov.tw/IntraGen_DetailS1.aspx?file_id=27934&n=642"
+      "identity": "https://www.cy.gov.tw/IntraGen_DetailS1.aspx?file_id=27934&n=642",
+      "reference_file": "assets/history-local-1998.json",
+      "reference_id": "1998-council:台南市:regional:第3选举区:2",
+      "reference_office": "1998-council"
     }
   ],
   "pending": {
@@ -160,44 +163,33 @@
     "kinmen": "选举人数、实投、无效票仍空；14,017是已知两人有效票合计。"
   },
   "main_verification": {
-    "date": "2026-12-09",
-    "base_asset_sha": "bc20d08e464196ff32a5a40489c24ec8902454cc",
-    "local_reference_sha": "c48d770280f510f24869cc3ca72f2f878215abdc",
-    "scope": "independently reread CEC meetings 257 printed p40, 258 printed p53; 257 pp32–33 reconcile six votes and three winners",
-    "imageReview": "CEC screenshots failed; Kinmen gazetteer unavailable; source fingerprints retained from research only",
     "gender": [
       {
         "county": "臺南市",
         "name": "褚顯明",
-        "value": "男",
         "referenceId": "1998-council:台南市:regional:第2选举区:11"
       },
       {
         "county": "臺南市",
         "name": "錢林慧君",
-        "value": "女",
         "referenceId": "1998-council:台南市:regional:第3选举区:2"
       },
       {
         "county": "臺南市",
         "name": "蔡啟新",
-        "value": "男",
         "referenceId": "1998-council:台南市:regional:第4选举区:9"
       },
       {
         "county": "金門縣",
         "name": "王水彰",
-        "value": "男",
         "referenceId": "1998-council:金门县:regional:第1选举区:14"
       },
       {
         "county": "金門縣",
         "name": "李沃士",
-        "value": "男",
         "referenceId": "1998-council:金门县:regional:第1选举区:17"
       }
     ],
-    "registration": "retained as research corroboration only",
-    "publicCoverage": "unchanged; staging only"
+    "note": "Five cross-election gender fields are checked against unique official 1998 local-election candidacy IDs. The 1999 original registration gender column remains unavailable; these are corroborating attributes, not substitutes for the original form. 蔣月琴 remains outside this five-person verification set and retains its separate provisional cross-election evidence."
   }
 }
