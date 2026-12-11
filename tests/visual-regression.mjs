@@ -16,6 +16,11 @@ const desktop={width:1440,height:900},mobile={width:390,height:844};
 const scenarios=[
  {id:'canvas-counties-desktop',viewport:desktop,kind:'free',layer:'county'},
  {id:'canvas-counties-mobile',viewport:mobile,kind:'free',layer:'county'},
+ {id:'canvas-islands-filled-desktop',viewport:desktop,kind:'free',layer:'county',fillIslands:true},
+ {id:'canvas-islands-filled-mobile',viewport:mobile,kind:'free',layer:'county',fillIslands:true},
+ {id:'canvas-kinmen-filled-mobile',viewport:mobile,kind:'free',layer:'county',county:'金门县',fillIslands:true},
+ {id:'canvas-islands-filled-export',viewport:desktop,kind:'free',layer:'county',fillIslands:true,export:true},
+ {id:'canvas-long-note-export',viewport:desktop,kind:'free',layer:'county',longNote:true,export:true},
  {id:'council-taipei-desktop',viewport:desktop,kind:'free',layer:'council',county:'台北市'},
  {id:'town-kaohsiung-mobile',viewport:mobile,kind:'free',layer:'town',county:'高雄市'},
  {id:'free-overview-mobile',viewport:mobile,kind:'free',layer:'town'},
@@ -51,6 +56,7 @@ async function capture(base,scenario,suffix){
    await page.locator('#categoryFuture').click();
    await page.locator('#'+scenario.layer+'Level').click();
    if(scenario.county)await page.locator('#county').selectOption(scenario.county);
+   if(scenario.fillIslands)await page.evaluate(()=>{for(const [name,id] of [['澎湖县','blue'],['金门县','green'],['连江县','aqua']]){const f=data.counties.find(f=>(f.name||f.county)===name);if(f)state.fills.counties[f.id]=id}state.countyBorderWidth=5;render()});
   }else if(scenario.kind==='early'){
    await page.locator('#categoryHistory').click();
    await page.waitForFunction(()=>window.History2022View?.routeReady({office:'mayor',year:2022}),null,{timeout:60000});
@@ -71,9 +77,23 @@ async function capture(base,scenario,suffix){
   if(scenario.kind==='free')await page.waitForFunction(({layer,county})=>state.workspaceMode==='free'&&state.level===({county:'counties',town:'towns',council:'council'}[layer])&&state.county===(county||''),scenario);
   if(scenario.kind!=='early')await page.waitForFunction(()=>document.querySelectorAll('#regions path[data-region]').length>0
     &&document.querySelector('#mapLoadingStatus')?.hidden!==false,null,{timeout:60000});
+  if(scenario.longNote)await page.evaluate(()=>{state.exportSettings.note='地图说明：边界与海岸线使用独立图层，长文本保留全部说明。'.repeat(15);});
   await page.evaluate(()=>document.fonts.ready);
   await page.addStyleTag({content:'*,*::before,*::after{animation:none!important;transition:none!important;caret-color:transparent!important}'});
+  // Wait for lazy workspace navigation and actual map size to settle.
+  await page.waitForFunction(()=>!document.querySelector('.workspace-categories [aria-busy="true"]'),null,{timeout:60000});
   await page.locator('#canvas').scrollIntoViewIfNeeded();
+  await page.evaluate(async()=>{
+   const node=document.querySelector('#canvas');let previous='',stableSince=performance.now();
+   const start=stableSince;
+   while(performance.now()-start<8000){
+    await new Promise(requestAnimationFrame);
+    const box=node.getBoundingClientRect(),key=[box.width,box.height,node.querySelector('svg:not([hidden])')?.getAttribute('viewBox')].join('|');
+    if(key!==previous){previous=key;stableSince=performance.now()}
+    else if(performance.now()-stableSince>=350)return;
+   }
+   throw Error('Map dimensions did not stabilize before screenshot');
+  });
   const layout=await page.evaluate(early=>{
    const countyNames=[...document.querySelectorAll('#earlyHistoryMap [data-early-county-label-layer] text')];
    const townNames=[...document.querySelectorAll('#earlyHistoryMap [data-early-town-label-layer] text,#earlyHistoryMap > g[pointer-events="none"] > text')].filter(n=>/[乡镇市区]$/.test(n.textContent.trim()));
