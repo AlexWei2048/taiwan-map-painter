@@ -1,25 +1,25 @@
 {
   "schemaVersion": 1,
-  "revision": "647fc3007df8c569950ce8996aebfbcb99f41c32",
+  "revision": "e4cac1a426f7097e4ee55d33623b05d987beef75",
   "sourceVerification": {
     "version": "2026-12-11",
     "method": "evidence_based",
     "config": "config/election-data-requirements.json#sourceVerification"
   },
-  "taskCount": 6104,
+  "taskCount": 6082,
   "byPriority": {
     "P0": 486,
-    "P1": 394,
+    "P1": 390,
     "P2": 194,
     "P3": 4079,
-    "P4": 951
+    "P4": 933
   },
   "byYear": {
     "1989": 623,
     "1990": 250,
     "1991": 260,
     "1992": 115,
-    "1994": 1936,
+    "1994": 1914,
     "1995": 78,
     "1996": 221,
     "1998": 281,
@@ -42,10 +42,10 @@
     "2026": 181
   },
   "byOffice": {
-    "council": 1922,
+    "council": 1913,
     "legislative": 1104,
     "provincial-council": 307,
-    "township": 919,
+    "township": 906,
     "national-assembly": 510,
     "mayor": 688,
     "governor": 89,
@@ -53,7 +53,7 @@
   },
   "byAuditStatus": {
     "conflict": 53,
-    "missing": 1316,
+    "missing": 1294,
     "unverified": 4496,
     "partial": 239
   },
@@ -12342,28 +12342,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "11c7bb3b975ca972ded89a6f",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "澎湖县",
-      "district": "白沙乡",
-      "recordId": "1994-township:澎湖县:regional:白沙乡",
-      "name": "",
-      "field": "invalid_votes",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "133420d7eb3be329a8e61891",
       "year": 1994,
       "office": "township",
@@ -13162,28 +13140,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "21323b596a6784d98cb60954",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "澎湖县",
-      "district": "湖西乡",
-      "recordId": "1994-township:澎湖县:regional:湖西乡",
-      "name": "",
-      "field": "invalid_votes",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "21352ad09958163a97b348b6",
       "year": 1994,
       "office": "township",
@@ -13704,28 +13660,6 @@
       "notes": [
         "参照名录待当届公告核定；已有证据：winner_record；待补完整票表，不能视为整个选区毫无资料。"
       ],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "2c030abb8436cc2899667150",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "澎湖县",
-      "district": "白沙乡",
-      "recordId": "1994-township:澎湖县:regional:白沙乡",
-      "name": "",
-      "field": "ballots_cast",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
       "priority": "P1",
       "research": null,
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
@@ -18174,28 +18108,6 @@
       "recordId": "1994-township:新竹县:regional:横山乡",
       "name": "",
       "field": "registered_voters",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P1",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "a901888b9a7c1d0d853da114",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "澎湖县",
-      "district": "湖西乡",
-      "recordId": "1994-township:澎湖县:regional:湖西乡",
-      "name": "",
-      "field": "ballots_cast",
       "auditStatus": "missing",
       "collectionState": "gap",
       "verificationState": "pending",
@@ -140103,28 +140015,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "621f631c30dfa1df3a7e04fc",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "澎湖县",
-      "district": "第2选举区",
-      "recordId": "1994-council-counties:澎湖县:regional:第2选举区:2",
-      "name": "萧文硕",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "626c9352261f19c0309eb374",
       "year": 1994,
       "office": "council",
@@ -140632,28 +140522,6 @@
         "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
         "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
       },
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "68e7ec678984a6d236e9c172",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "澎湖县",
-      "district": "第4选举区",
-      "recordId": "1994-council-counties:澎湖县:regional:第4选举区:5",
-      "name": "薛博远",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
@@ -141223,28 +141091,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "706ab8746b9f56519b8b6686",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "澎湖县",
-      "district": "第2选举区",
-      "recordId": "1994-council-counties:澎湖县:regional:第2选举区:3",
-      "name": "高成助",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "70b1626ef6a4da82167ffd46",
       "year": 1994,
       "office": "council",
@@ -141555,28 +141401,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "7682a789966524c2180a0ce8",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "澎湖县",
-      "district": "第4选举区",
-      "recordId": "1994-council-counties:澎湖县:regional:第4选举区:1",
-      "name": "薛文敏",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "76bbed328a97fb22b51d4462",
       "year": 1994,
       "office": "council",
@@ -141697,28 +141521,6 @@
       "recordId": "1994-council-counties:台南市:regional:第3选举区:12",
       "name": "林永祥",
       "field": "gender",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "7941f3fde943dd73d71b0edc",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "澎湖县",
-      "district": "第5选举区",
-      "recordId": "1994-council-counties:澎湖县:regional:第5选举区:3",
-      "name": "陈香育",
-      "field": "incumbent_at_election",
       "auditStatus": "missing",
       "collectionState": "gap",
       "verificationState": "pending",
@@ -146513,28 +146315,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "bdf1e9e8d2b5c2c9cf69e588",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "澎湖县",
-      "district": "第3选举区",
-      "recordId": "1994-council-counties:澎湖县:regional:第3选举区:2",
-      "name": "庄极乐",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "be46e487c96c7199e25265e3",
       "year": 1994,
       "office": "council",
@@ -146544,28 +146324,6 @@
       "district": "第7选举区",
       "recordId": "1994-council-counties:台东县:plains:第7选举区:2",
       "name": "林三妹",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "be8200a08536f287d63864be",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "澎湖县",
-      "district": "第3选举区",
-      "recordId": "1994-council-counties:澎湖县:regional:第3选举区:1",
-      "name": "许榕楙",
       "field": "incumbent_at_election",
       "auditStatus": "missing",
       "collectionState": "gap",
@@ -146676,28 +146434,6 @@
       "district": "第1选举区",
       "recordId": "1994-council-counties:新竹市:regional:第1选举区:3",
       "name": "郑万德",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "c11c60648f98246d2c243cdb",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "澎湖县",
-      "district": "第5选举区",
-      "recordId": "1994-council-counties:澎湖县:regional:第5选举区:2",
-      "name": "叶明县",
       "field": "incumbent_at_election",
       "auditStatus": "missing",
       "collectionState": "gap",
@@ -148154,28 +147890,6 @@
       "district": "第2选举区",
       "recordId": "1994-council-counties:基隆市:regional:第2选举区:8",
       "name": "蔡逸君",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "d886f7d2c69da8a8ad14ceaa",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "澎湖县",
-      "district": "第6选举区",
-      "recordId": "1994-council-counties:澎湖县:regional:第6选举区:1",
-      "name": "许高明",
       "field": "incumbent_at_election",
       "auditStatus": "missing",
       "collectionState": "gap",
@@ -151607,116 +151321,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "1b1fa14702699c3eab1e031a",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "澎湖县",
-      "district": "望安乡",
-      "recordId": "1994-township:澎湖县:regional:望安乡:1",
-      "name": "许有竹",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "36a8585b2be14e36f85df383",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "澎湖县",
-      "district": "白沙乡",
-      "recordId": "1994-township:澎湖县:regional:白沙乡:1",
-      "name": "宋国进",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "4eb255455b8a9e857da9be74",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "澎湖县",
-      "district": "马公市",
-      "recordId": "1994-township:澎湖县:regional:马公市:1",
-      "name": "谢明璋",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "583fbd4362c1e3cf8ea68c3f",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "澎湖县",
-      "district": "七美乡",
-      "recordId": "1994-township:澎湖县:regional:七美乡:2",
-      "name": "吕明广",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "819f623692ba165ba83d87c1",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "澎湖县",
-      "district": "白沙乡",
-      "recordId": "1994-township:澎湖县:regional:白沙乡:2",
-      "name": "郑英治",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "8ec4665e2086eb6e915ba509",
       "year": 1994,
       "office": "township",
@@ -151771,94 +151375,6 @@
       "recordId": "1994-township:台北县:regional:莺歌镇:1",
       "name": "许荣举",
       "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "eb8e1962f9a6ea6291effb25",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "澎湖县",
-      "district": "湖西乡",
-      "recordId": "1994-township:澎湖县:regional:湖西乡:2",
-      "name": "李春气",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "f6fdaa3f36ef9565064e544b",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "澎湖县",
-      "district": "七美乡",
-      "recordId": "1994-township:澎湖县:regional:七美乡:3",
-      "name": "陈万允",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "f99a875720cfc2cf108e6330",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "澎湖县",
-      "district": "西屿乡",
-      "recordId": "1994-township:澎湖县:regional:西屿乡:1",
-      "name": "杨石龙",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "ff98dc7659d7040afbc6417f",
-      "year": 1994,
-      "office": "township",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "澎湖县",
-      "district": "白沙乡",
-      "recordId": "1994-township:澎湖县:regional:白沙乡:2",
-      "name": "郑英治",
-      "field": "gender",
       "auditStatus": "missing",
       "collectionState": "gap",
       "verificationState": "pending",
@@ -159605,6 +159121,1196 @@
         ],
         "decision": "已有单候选人票表及四项投票统计经两版年报对账，按海端乡等既有规则转入正式选区、候选人和乡镇地图行；1号为历史条文推导，推荐政党仍未知，原始开票表及任免证据待查。仅关闭完整候选票表缺口，不宣称全部字段已核。",
         "acceptance": "完整候选人数、个人票数、当选状态及投票统计闭合；剩余字段由审计另行追踪。"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "a901888b9a7c1d0d853da114",
+      "research": {
+        "checkedAt": "2026-12-11",
+        "state": "resolved",
+        "researchPRs": [
+          609
+        ],
+        "checkedSources": [
+          {
+            "url": "https://phb.tw/Page/0023_540",
+            "locator": "第10–12屆民選鄉長",
+            "sha256": "fb4b951a6aaa7a620057dc346c0fa1ac7a20dd302558a808dd51cafe03c79f69",
+            "access": "原图和SHA沿用蛋卷固定提交的转录，本轮未重取原图；三主要来源未直接逐字段复查，未宣称三源一致。"
+          }
+        ],
+        "decision": "鄉志明列實際投票6,870人，註87引選委會1994年選舉實錄頁123、196。；原图和SHA沿用蛋卷固定提交的转录，本轮未重取原图；三主要来源未直接逐字段复查，未宣称三源一致。",
+        "acceptance": "唯一键、旧值和算术校验；全量审计和CI待运行。",
+        "evidenceReport": "sources/history-expansion/research/1990-1994-penghu-huxi-baisha/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "state": "unchecked"
+            },
+            "taiwanvotes": {
+              "state": "unchecked"
+            },
+            "cec": {
+              "state": "unchecked"
+            }
+          },
+          "external": {
+            "evidence": {
+              "state": "record",
+              "url": "https://phb.tw/Page/0023_540",
+              "locator": "第10–12屆民選鄉長",
+              "value": 6870,
+              "interpretation": "鄉志明列實際投票6,870人，註87引選委會1994年選舉實錄頁123、196。"
+            }
+          },
+          "adjudication": {
+            "value": 6870,
+            "evidenceIds": [
+              "evidence"
+            ],
+            "reason": "鄉志明列實際投票6,870人，註87引選委會1994年選舉實錄頁123、196。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-11"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "21323b596a6784d98cb60954",
+      "research": {
+        "checkedAt": "2026-12-11",
+        "state": "resolved",
+        "researchPRs": [
+          609
+        ],
+        "checkedSources": [
+          {
+            "url": "https://phb.tw/Page/0023_540",
+            "locator": "第10–12屆民選鄉長",
+            "sha256": "fb4b951a6aaa7a620057dc346c0fa1ac7a20dd302558a808dd51cafe03c79f69",
+            "access": "原图和SHA沿用蛋卷固定提交的转录，本轮未重取原图；三主要来源未直接逐字段复查，未宣称三源一致。"
+          }
+        ],
+        "decision": "原頁沒有印無效票欄；6,870−(5,255+1,433)=182。僅作可重現推導。；原图和SHA沿用蛋卷固定提交的转录，本轮未重取原图；三主要来源未直接逐字段复查，未宣称三源一致。",
+        "acceptance": "唯一键、旧值和算术校验；全量审计和CI待运行。",
+        "evidenceReport": "sources/history-expansion/research/1990-1994-penghu-huxi-baisha/evidence.json",
+        "derivation": "6870-6688=182"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "eb8e1962f9a6ea6291effb25",
+      "research": {
+        "checkedAt": "2026-12-11",
+        "state": "resolved",
+        "researchPRs": [
+          609
+        ],
+        "checkedSources": [
+          {
+            "url": "https://phb.tw/Page/0023_540",
+            "locator": "第10–12屆民選鄉長",
+            "sha256": "fb4b951a6aaa7a620057dc346c0fa1ac7a20dd302558a808dd51cafe03c79f69",
+            "access": "原图和SHA沿用蛋卷固定提交的转录，本轮未重取原图；三主要来源未直接逐字段复查，未宣称三源一致。"
+          }
+        ],
+        "decision": "李春氣第十屆任期止於1990-02-28；吳明浩第十一屆1990-03-01至1994-02-28，覆蓋投票日。；原图和SHA沿用蛋卷固定提交的转录，本轮未重取原图；三主要来源未直接逐字段复查，未宣称三源一致。",
+        "acceptance": "唯一键、旧值和算术校验；全量审计和CI待运行。",
+        "evidenceReport": "sources/history-expansion/research/1990-1994-penghu-huxi-baisha/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "state": "unchecked"
+            },
+            "taiwanvotes": {
+              "state": "unchecked"
+            },
+            "cec": {
+              "state": "unchecked"
+            }
+          },
+          "external": {
+            "evidence": {
+              "state": "record",
+              "url": "https://phb.tw/Page/0023_540",
+              "locator": "第10–12屆民選鄉長",
+              "value": false,
+              "interpretation": "李春氣第十屆任期止於1990-02-28；吳明浩第十一屆1990-03-01至1994-02-28，覆蓋投票日。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "evidence"
+            ],
+            "reason": "李春氣第十屆任期止於1990-02-28；吳明浩第十一屆1990-03-01至1994-02-28，覆蓋投票日。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-11"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "2c030abb8436cc2899667150",
+      "research": {
+        "checkedAt": "2026-12-11",
+        "state": "resolved",
+        "researchPRs": [
+          609
+        ],
+        "checkedSources": [
+          {
+            "url": "https://phb.tw/Page/0055_225",
+            "locator": "表3.1.3.4、3.1.3.5；澎湖縣選委會供表",
+            "sha256": "15a79d82bf5a2ce96fb5d53365ee51078b0e6c2f2ed27a304108cb2c377bef1f",
+            "access": "原图和SHA沿用蛋卷固定提交的转录，本轮未重取原图；三主要来源未直接逐字段复查，未宣称三源一致。"
+          }
+        ],
+        "decision": "原表：投票數合計4,957，已領未投1，發出票數4,958。；原图和SHA沿用蛋卷固定提交的转录，本轮未重取原图；三主要来源未直接逐字段复查，未宣称三源一致。",
+        "acceptance": "唯一键、旧值和算术校验；全量审计和CI待运行。",
+        "evidenceReport": "sources/history-expansion/research/1990-1994-penghu-huxi-baisha/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "state": "unchecked"
+            },
+            "taiwanvotes": {
+              "state": "unchecked"
+            },
+            "cec": {
+              "state": "unchecked"
+            }
+          },
+          "external": {
+            "evidence": {
+              "state": "record",
+              "url": "https://phb.tw/Page/0055_225",
+              "locator": "表3.1.3.4、3.1.3.5；澎湖縣選委會供表",
+              "value": 4957,
+              "interpretation": "原表：投票數合計4,957，已領未投1，發出票數4,958。"
+            }
+          },
+          "adjudication": {
+            "value": 4957,
+            "evidenceIds": [
+              "evidence"
+            ],
+            "reason": "原表：投票數合計4,957，已領未投1，發出票數4,958。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-11"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "11c7bb3b975ca972ded89a6f",
+      "research": {
+        "checkedAt": "2026-12-11",
+        "state": "resolved",
+        "researchPRs": [
+          609
+        ],
+        "checkedSources": [
+          {
+            "url": "https://phb.tw/Page/0055_225",
+            "locator": "表3.1.3.4、3.1.3.5；澎湖縣選委會供表",
+            "sha256": "15a79d82bf5a2ce96fb5d53365ee51078b0e6c2f2ed27a304108cb2c377bef1f",
+            "access": "原图和SHA沿用蛋卷固定提交的转录，本轮未重取原图；三主要来源未直接逐字段复查，未宣称三源一致。"
+          }
+        ],
+        "decision": "原表明列45票；4,912+45=4,957。；原图和SHA沿用蛋卷固定提交的转录，本轮未重取原图；三主要来源未直接逐字段复查，未宣称三源一致。",
+        "acceptance": "唯一键、旧值和算术校验；全量审计和CI待运行。",
+        "evidenceReport": "sources/history-expansion/research/1990-1994-penghu-huxi-baisha/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "state": "unchecked"
+            },
+            "taiwanvotes": {
+              "state": "unchecked"
+            },
+            "cec": {
+              "state": "unchecked"
+            }
+          },
+          "external": {
+            "evidence": {
+              "state": "record",
+              "url": "https://phb.tw/Page/0055_225",
+              "locator": "表3.1.3.4、3.1.3.5；澎湖縣選委會供表",
+              "value": 45,
+              "interpretation": "原表明列45票；4,912+45=4,957。"
+            }
+          },
+          "adjudication": {
+            "value": 45,
+            "evidenceIds": [
+              "evidence"
+            ],
+            "reason": "原表明列45票；4,912+45=4,957。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-11"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "4eb255455b8a9e857da9be74",
+      "research": {
+        "checkedAt": "2026-12-11",
+        "state": "resolved",
+        "researchPRs": [
+          610
+        ],
+        "checkedSources": [
+          {
+            "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19940310_15.jpg&imgFolder=rb19940310_140",
+            "locator": "六位新任鄉市長宣誓就職；楊國夫、呂正黨、許福存均標連任",
+            "sha256": "16875550dda487d6c3d049ab1011f2fb940f324ccd1e9b57bfa3d00b6926c7ae",
+            "access": "原图和SHA沿用蛋卷固定提交的转录，本轮未重取原图；三主要来源未直接逐字段复查，未宣称三源一致。"
+          }
+        ],
+        "decision": "同期刊物明确楊國夫连任，主库当届两人身份与总票一致。；原图和SHA沿用蛋卷固定提交的转录，本轮未重取原图；三主要来源未直接逐字段复查，未宣称三源一致。",
+        "acceptance": "唯一键、旧值和算术校验；全量审计和CI待运行。",
+        "evidenceReport": "sources/history-expansion/research/1994-penghu-poll-day-incumbents/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "state": "unchecked"
+            },
+            "taiwanvotes": {
+              "state": "unchecked"
+            },
+            "cec": {
+              "state": "unchecked"
+            }
+          },
+          "external": {
+            "evidence": {
+              "state": "record",
+              "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19940310_15.jpg&imgFolder=rb19940310_140",
+              "locator": "六位新任鄉市長宣誓就職；楊國夫、呂正黨、許福存均標連任",
+              "value": false,
+              "interpretation": "同期刊物明确楊國夫连任，主库当届两人身份与总票一致。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "evidence"
+            ],
+            "reason": "同期刊物明确楊國夫连任，主库当届两人身份与总票一致。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-11"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "f99a875720cfc2cf108e6330",
+      "research": {
+        "checkedAt": "2026-12-11",
+        "state": "resolved",
+        "researchPRs": [
+          610
+        ],
+        "checkedSources": [
+          {
+            "url": "https://phb.tw/Page/0052_193",
+            "locator": "歷屆鄉長表",
+            "sha256": "6b6cffb7c2dd61972c83c8b1bde0e62e198a746dd68f8761694c1a64122aa6ff",
+            "access": "原图和SHA沿用蛋卷固定提交的转录，本轮未重取原图；三主要来源未直接逐字段复查，未宣称三源一致。"
+          },
+          {
+            "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19940310_15.jpg&imgFolder=rb19940310_140",
+            "locator": "六位新任鄉市長宣誓就職；楊國夫、呂正黨、許福存均標連任",
+            "sha256": "16875550dda487d6c3d049ab1011f2fb940f324ccd1e9b57bfa3d00b6926c7ae",
+            "access": "原图和SHA沿用蛋卷固定提交的转录，本轮未重取原图；三主要来源未直接逐字段复查，未宣称三源一致。"
+          }
+        ],
+        "decision": "呂正黨第11屆1990-03-01開始、第12屆1994-03-01開始；同期刊物确认连任。楊石龍第13屆才就任。；原图和SHA沿用蛋卷固定提交的转录，本轮未重取原图；三主要来源未直接逐字段复查，未宣称三源一致。",
+        "acceptance": "唯一键、旧值和算术校验；全量审计和CI待运行。",
+        "evidenceReport": "sources/history-expansion/research/1994-penghu-poll-day-incumbents/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "state": "unchecked"
+            },
+            "taiwanvotes": {
+              "state": "unchecked"
+            },
+            "cec": {
+              "state": "unchecked"
+            }
+          },
+          "external": {
+            "evidence": {
+              "state": "record",
+              "url": "https://phb.tw/Page/0052_193",
+              "locator": "歷屆鄉長表",
+              "value": false,
+              "interpretation": "呂正黨第11屆1990-03-01開始、第12屆1994-03-01開始；同期刊物确认连任。楊石龍第13屆才就任。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "evidence"
+            ],
+            "reason": "呂正黨第11屆1990-03-01開始、第12屆1994-03-01開始；同期刊物确认连任。楊石龍第13屆才就任。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-11"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "1b1fa14702699c3eab1e031a",
+      "research": {
+        "checkedAt": "2026-12-11",
+        "state": "resolved",
+        "researchPRs": [
+          610
+        ],
+        "checkedSources": [
+          {
+            "url": "https://phb.tw/Page/0017_215",
+            "locator": "表2-2-10，望安鄉歷屆鄉長名冊；縣民政處、鄉公所民政課供表",
+            "sha256": "2723157669daaba657effc4e7c15fa2ffd09a983318e7cdafaf8c68b349b5c8f",
+            "access": "原图和SHA沿用蛋卷固定提交的转录，本轮未重取原图；三主要来源未直接逐字段复查，未宣称三源一致。"
+          }
+        ],
+        "decision": "乡志供表列第11届1990-03-01至1994-03-01；覆盖投票日。許有竹本次落选不改变在任。；原图和SHA沿用蛋卷固定提交的转录，本轮未重取原图；三主要来源未直接逐字段复查，未宣称三源一致。",
+        "acceptance": "唯一键、旧值和算术校验；全量审计和CI待运行。",
+        "evidenceReport": "sources/history-expansion/research/1994-penghu-poll-day-incumbents/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "state": "unchecked"
+            },
+            "taiwanvotes": {
+              "state": "unchecked"
+            },
+            "cec": {
+              "state": "unchecked"
+            }
+          },
+          "external": {
+            "evidence": {
+              "state": "record",
+              "url": "https://phb.tw/Page/0017_215",
+              "locator": "表2-2-10，望安鄉歷屆鄉長名冊；縣民政處、鄉公所民政課供表",
+              "value": true,
+              "interpretation": "乡志供表列第11届1990-03-01至1994-03-01；覆盖投票日。許有竹本次落选不改变在任。"
+            }
+          },
+          "adjudication": {
+            "value": true,
+            "evidenceIds": [
+              "evidence"
+            ],
+            "reason": "乡志供表列第11届1990-03-01至1994-03-01；覆盖投票日。許有竹本次落选不改变在任。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-11"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "583fbd4362c1e3cf8ea68c3f",
+      "research": {
+        "checkedAt": "2026-12-11",
+        "state": "resolved",
+        "researchPRs": [
+          610
+        ],
+        "checkedSources": [
+          {
+            "url": "https://phb.tw/Page/0216_374",
+            "locator": "歷任鄉長、選舉日期及任期；七美鄉公所供表",
+            "sha256": "2cdbb1922ee38957949b40c254127a9f32babcdde1f5b6660e8d975462cc29cb",
+            "access": "原图和SHA沿用蛋卷固定提交的转录，本轮未重取原图；三主要来源未直接逐字段复查，未宣称三源一致。"
+          },
+          {
+            "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19940310_15.jpg&imgFolder=rb19940310_140",
+            "locator": "六位新任鄉市長宣誓就職；楊國夫、呂正黨、許福存均標連任",
+            "sha256": "16875550dda487d6c3d049ab1011f2fb940f324ccd1e9b57bfa3d00b6926c7ae",
+            "access": "原图和SHA沿用蛋卷固定提交的转录，本轮未重取原图；三主要来源未直接逐字段复查，未宣称三源一致。"
+          }
+        ],
+        "decision": "許福存任期1990-03-01至1994-02-28；呂明廣第14屆2002-03-01才開始。；原图和SHA沿用蛋卷固定提交的转录，本轮未重取原图；三主要来源未直接逐字段复查，未宣称三源一致。",
+        "acceptance": "唯一键、旧值和算术校验；全量审计和CI待运行。",
+        "evidenceReport": "sources/history-expansion/research/1994-penghu-poll-day-incumbents/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "state": "unchecked"
+            },
+            "taiwanvotes": {
+              "state": "unchecked"
+            },
+            "cec": {
+              "state": "unchecked"
+            }
+          },
+          "external": {
+            "evidence": {
+              "state": "record",
+              "url": "https://phb.tw/Page/0216_374",
+              "locator": "歷任鄉長、選舉日期及任期；七美鄉公所供表",
+              "value": false,
+              "interpretation": "許福存任期1990-03-01至1994-02-28；呂明廣第14屆2002-03-01才開始。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "evidence"
+            ],
+            "reason": "許福存任期1990-03-01至1994-02-28；呂明廣第14屆2002-03-01才開始。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-11"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "f6fdaa3f36ef9565064e544b",
+      "research": {
+        "checkedAt": "2026-12-11",
+        "state": "resolved",
+        "researchPRs": [
+          610
+        ],
+        "checkedSources": [
+          {
+            "url": "https://phb.tw/Page/0216_374",
+            "locator": "歷任鄉長、選舉日期及任期；七美鄉公所供表",
+            "sha256": "2cdbb1922ee38957949b40c254127a9f32babcdde1f5b6660e8d975462cc29cb",
+            "access": "原图和SHA沿用蛋卷固定提交的转录，本轮未重取原图；三主要来源未直接逐字段复查，未宣称三源一致。"
+          },
+          {
+            "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19940310_15.jpg&imgFolder=rb19940310_140",
+            "locator": "六位新任鄉市長宣誓就職；楊國夫、呂正黨、許福存均標連任",
+            "sha256": "16875550dda487d6c3d049ab1011f2fb940f324ccd1e9b57bfa3d00b6926c7ae",
+            "access": "原图和SHA沿用蛋卷固定提交的转录，本轮未重取原图；三主要来源未直接逐字段复查，未宣称三源一致。"
+          }
+        ],
+        "decision": "許福存原列任期覆盖投票日，且同期报道连任；同一乡的其他候选人非在任。；原图和SHA沿用蛋卷固定提交的转录，本轮未重取原图；三主要来源未直接逐字段复查，未宣称三源一致。",
+        "acceptance": "唯一键、旧值和算术校验；全量审计和CI待运行。",
+        "evidenceReport": "sources/history-expansion/research/1994-penghu-poll-day-incumbents/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "state": "unchecked"
+            },
+            "taiwanvotes": {
+              "state": "unchecked"
+            },
+            "cec": {
+              "state": "unchecked"
+            }
+          },
+          "external": {
+            "evidence": {
+              "state": "record",
+              "url": "https://phb.tw/Page/0216_374",
+              "locator": "歷任鄉長、選舉日期及任期；七美鄉公所供表",
+              "value": false,
+              "interpretation": "許福存原列任期覆盖投票日，且同期报道连任；同一乡的其他候选人非在任。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "evidence"
+            ],
+            "reason": "許福存原列任期覆盖投票日，且同期报道连任；同一乡的其他候选人非在任。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-11"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "36a8585b2be14e36f85df383",
+      "research": {
+        "checkedAt": "2026-12-11",
+        "state": "resolved",
+        "researchPRs": [
+          611
+        ],
+        "checkedSources": [
+          {
+            "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199402/pb19940201_02.jpg",
+            "locator": "〈白沙插花研習活動 婦女參加興致高昂〉，標題左側內文，白沙鄉鄉長鄭武雄主持1月31日活動",
+            "sha256": "8413b6cb211f0f0c3c79bd7434a5248b2de53f08f2622f86f49c8fabb1e4ceb6",
+            "access": "原图和SHA沿用蛋卷固定提交的转录，本轮未重取原图；三主要来源未直接逐字段复查，未宣称三源一致。"
+          },
+          {
+            "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199401/pb19940130_03.jpg",
+            "locator": "右上第12屆鄉長選舉票數統計表白沙鄉三人；只匹配名次、姓名和票，不以落選判斷現任",
+            "sha256": "8364164accaf7fb3d5a2d9e898e042870efb3e04768353a9606bd6a3ff007bcb",
+            "access": "原图和SHA沿用蛋卷固定提交的转录，本轮未重取原图；三主要来源未直接逐字段复查，未宣称三源一致。"
+          },
+          {
+            "url": "https://phb.tw/Page/0055_225",
+            "locator": "表3.1.3.4，選委會供表：第11屆鄭武雄、第12屆魏長源；表3.1.3.5列當屆候選人",
+            "sha256": "15a79d82bf5a2ce96fb5d53365ee51078b0e6c2f2ed27a304108cb2c377bef1f",
+            "access": "原图和SHA沿用蛋卷固定提交的转录，本轮未重取原图；三主要来源未直接逐字段复查，未宣称三源一致。"
+          },
+          {
+            "url": "https://phb.tw/Page/0055_671",
+            "locator": "白沙鄉立圖書館：鄭武雄1991年以鄉長身分規劃新建館舍",
+            "sha256": "b06bf1a86a1650232924955c81b7e7b3391b2eb788620d8fe9f73999a3ff29d7",
+            "access": "原图和SHA沿用蛋卷固定提交的转录，本轮未重取原图；三主要来源未直接逐字段复查，未宣称三源一致。"
+          }
+        ],
+        "decision": "第11屆名錄及任內事蹟均指向鄭武雄；同期報紙確認投票後兩天仍以白沙鄉鄉長身分主持活動，第12屆魏長源3月1日就職。《路與橋》第140期第15頁據既有 main 交接；不從落選、同姓或上一屆當選單獨推定。；原图和SHA沿用蛋卷固定提交的转录，本轮未重取原图；三主要来源未直接逐字段复查，未宣称三源一致。",
+        "acceptance": "唯一键、旧值和算术校验；全量审计和CI待运行。",
+        "evidenceReport": "sources/history-expansion/research/1994-penghu-baisha-poll-day-incumbents/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "state": "unchecked"
+            },
+            "taiwanvotes": {
+              "state": "unchecked"
+            },
+            "cec": {
+              "state": "unchecked"
+            }
+          },
+          "external": {
+            "evidence": {
+              "state": "record",
+              "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199402/pb19940201_02.jpg",
+              "locator": "〈白沙插花研習活動 婦女參加興致高昂〉，標題左側內文，白沙鄉鄉長鄭武雄主持1月31日活動",
+              "value": false,
+              "interpretation": "第11屆名錄及任內事蹟均指向鄭武雄；同期報紙確認投票後兩天仍以白沙鄉鄉長身分主持活動，第12屆魏長源3月1日就職。《路與橋》第140期第15頁據既有 main 交接；不從落選、同姓或上一屆當選單獨推定。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "evidence"
+            ],
+            "reason": "第11屆名錄及任內事蹟均指向鄭武雄；同期報紙確認投票後兩天仍以白沙鄉鄉長身分主持活動，第12屆魏長源3月1日就職。《路與橋》第140期第15頁據既有 main 交接；不從落選、同姓或上一屆當選單獨推定。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-11"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "819f623692ba165ba83d87c1",
+      "research": {
+        "checkedAt": "2026-12-11",
+        "state": "resolved",
+        "researchPRs": [
+          611
+        ],
+        "checkedSources": [
+          {
+            "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199402/pb19940201_02.jpg",
+            "locator": "〈白沙插花研習活動 婦女參加興致高昂〉，標題左側內文，白沙鄉鄉長鄭武雄主持1月31日活動",
+            "sha256": "8413b6cb211f0f0c3c79bd7434a5248b2de53f08f2622f86f49c8fabb1e4ceb6",
+            "access": "原图和SHA沿用蛋卷固定提交的转录，本轮未重取原图；三主要来源未直接逐字段复查，未宣称三源一致。"
+          },
+          {
+            "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199401/pb19940130_03.jpg",
+            "locator": "右上第12屆鄉長選舉票數統計表白沙鄉三人；只匹配名次、姓名和票，不以落選判斷現任",
+            "sha256": "8364164accaf7fb3d5a2d9e898e042870efb3e04768353a9606bd6a3ff007bcb",
+            "access": "原图和SHA沿用蛋卷固定提交的转录，本轮未重取原图；三主要来源未直接逐字段复查，未宣称三源一致。"
+          },
+          {
+            "url": "https://phb.tw/Page/0055_225",
+            "locator": "表3.1.3.4，選委會供表：第11屆鄭武雄、第12屆魏長源；表3.1.3.5列當屆候選人",
+            "sha256": "15a79d82bf5a2ce96fb5d53365ee51078b0e6c2f2ed27a304108cb2c377bef1f",
+            "access": "原图和SHA沿用蛋卷固定提交的转录，本轮未重取原图；三主要来源未直接逐字段复查，未宣称三源一致。"
+          },
+          {
+            "url": "https://phb.tw/Page/0055_671",
+            "locator": "白沙鄉立圖書館：鄭武雄1991年以鄉長身分規劃新建館舍",
+            "sha256": "b06bf1a86a1650232924955c81b7e7b3391b2eb788620d8fe9f73999a3ff29d7",
+            "access": "原图和SHA沿用蛋卷固定提交的转录，本轮未重取原图；三主要来源未直接逐字段复查，未宣称三源一致。"
+          }
+        ],
+        "decision": "第11屆名錄及任內事蹟均指向鄭武雄；同期報紙確認投票後兩天仍以白沙鄉鄉長身分主持活動，第12屆魏長源3月1日就職。《路與橋》第140期第15頁據既有 main 交接；不從落選、同姓或上一屆當選單獨推定。；原图和SHA沿用蛋卷固定提交的转录，本轮未重取原图；三主要来源未直接逐字段复查，未宣称三源一致。",
+        "acceptance": "唯一键、旧值和算术校验；全量审计和CI待运行。",
+        "evidenceReport": "sources/history-expansion/research/1994-penghu-baisha-poll-day-incumbents/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "state": "unchecked"
+            },
+            "taiwanvotes": {
+              "state": "unchecked"
+            },
+            "cec": {
+              "state": "unchecked"
+            }
+          },
+          "external": {
+            "evidence": {
+              "state": "record",
+              "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199402/pb19940201_02.jpg",
+              "locator": "〈白沙插花研習活動 婦女參加興致高昂〉，標題左側內文，白沙鄉鄉長鄭武雄主持1月31日活動",
+              "value": false,
+              "interpretation": "第11屆名錄及任內事蹟均指向鄭武雄；同期報紙確認投票後兩天仍以白沙鄉鄉長身分主持活動，第12屆魏長源3月1日就職。《路與橋》第140期第15頁據既有 main 交接；不從落選、同姓或上一屆當選單獨推定。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "evidence"
+            ],
+            "reason": "第11屆名錄及任內事蹟均指向鄭武雄；同期報紙確認投票後兩天仍以白沙鄉鄉長身分主持活動，第12屆魏長源3月1日就職。《路與橋》第140期第15頁據既有 main 交接；不從落選、同姓或上一屆當選單獨推定。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-11"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "ff98dc7659d7040afbc6417f",
+      "research": {
+        "checkedAt": "2026-12-11",
+        "state": "resolved",
+        "researchPRs": [
+          613
+        ],
+        "checkedSources": [
+          {
+            "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199312/pb19931228_02.jpg",
+            "locator": "上方〈縣議員42人登記・鄉市長14人登記／下屆鄉市長縣議員選舉登記昨截止〉，鄉市長部份；報載經縣選委會統一資料名單",
+            "sha256": "15c0171e56ef28794edf7196508400c5dace663e1ea867415ece886055d1f087",
+            "access": "原图和SHA沿用蛋卷固定提交的转录，本轮未重取原图；三主要来源未直接逐字段复查，未宣称三源一致。"
+          }
+        ],
+        "decision": "白沙鄉名單原印鄭英治（男、四十九歲、國民黨、教師）；第2號據已核對當屆票表，非登記順序。；原图和SHA沿用蛋卷固定提交的转录，本轮未重取原图；三主要来源未直接逐字段复查，未宣称三源一致。",
+        "acceptance": "唯一键、旧值和算术校验；全量审计和CI待运行。",
+        "evidenceReport": "sources/history-expansion/research/1994-penghu-township-registration/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "state": "unchecked"
+            },
+            "taiwanvotes": {
+              "state": "unchecked"
+            },
+            "cec": {
+              "state": "unchecked"
+            }
+          },
+          "external": {
+            "evidence": {
+              "state": "record",
+              "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199312/pb19931228_02.jpg",
+              "locator": "上方〈縣議員42人登記・鄉市長14人登記／下屆鄉市長縣議員選舉登記昨截止〉，鄉市長部份；報載經縣選委會統一資料名單",
+              "value": "男",
+              "interpretation": "白沙鄉名單原印鄭英治（男、四十九歲、國民黨、教師）；第2號據已核對當屆票表，非登記順序。"
+            }
+          },
+          "adjudication": {
+            "value": "男",
+            "evidenceIds": [
+              "evidence"
+            ],
+            "reason": "白沙鄉名單原印鄭英治（男、四十九歲、國民黨、教師）；第2號據已核對當屆票表，非登記順序。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-11"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "621f631c30dfa1df3a7e04fc",
+      "research": {
+        "checkedAt": "2026-12-11",
+        "state": "resolved",
+        "researchPRs": [
+          612
+        ],
+        "checkedSources": [
+          {
+            "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199401/pb19940108_02.jpg",
+            "locator": "右下〈縣議員選舉選情分析〉王秀梅，第二段分區（湖西、白沙、西嶼）與第三段（望安、七美）",
+            "sha256": "4c46b4eba55d943bbfa04d984d7c7767cff88c2e859c1c7c68b32756a029adbf",
+            "access": "原图和SHA沿用蛋卷固定提交的转录，本轮未重取原图；三主要来源未直接逐字段复查，未宣称三源一致。"
+          }
+        ],
+        "decision": "報導把蕭文碩、高成助明列為新人，並列三名現任劉陳昭玲、李毓璋、陳進兩。；原图和SHA沿用蛋卷固定提交的转录，本轮未重取原图；三主要来源未直接逐字段复查，未宣称三源一致。",
+        "acceptance": "唯一键、旧值和算术校验；全量审计和CI待运行。",
+        "evidenceReport": "sources/history-expansion/research/1994-penghu-council-prepoll-incumbents/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "state": "unchecked"
+            },
+            "taiwanvotes": {
+              "state": "unchecked"
+            },
+            "cec": {
+              "state": "unchecked"
+            }
+          },
+          "external": {
+            "evidence": {
+              "state": "record",
+              "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199401/pb19940108_02.jpg",
+              "locator": "右下〈縣議員選舉選情分析〉王秀梅，第二段分區（湖西、白沙、西嶼）與第三段（望安、七美）",
+              "value": false,
+              "interpretation": "報導把蕭文碩、高成助明列為新人，並列三名現任劉陳昭玲、李毓璋、陳進兩。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "evidence"
+            ],
+            "reason": "報導把蕭文碩、高成助明列為新人，並列三名現任劉陳昭玲、李毓璋、陳進兩。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-11"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "706ab8746b9f56519b8b6686",
+      "research": {
+        "checkedAt": "2026-12-11",
+        "state": "resolved",
+        "researchPRs": [
+          612
+        ],
+        "checkedSources": [
+          {
+            "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199401/pb19940108_02.jpg",
+            "locator": "右下〈縣議員選舉選情分析〉王秀梅，第二段分區（湖西、白沙、西嶼）與第三段（望安、七美）",
+            "sha256": "4c46b4eba55d943bbfa04d984d7c7767cff88c2e859c1c7c68b32756a029adbf",
+            "access": "原图和SHA沿用蛋卷固定提交的转录，本轮未重取原图；三主要来源未直接逐字段复查，未宣称三源一致。"
+          }
+        ],
+        "decision": "報導把蕭文碩、高成助明列為新人，與三名現任分開。；原图和SHA沿用蛋卷固定提交的转录，本轮未重取原图；三主要来源未直接逐字段复查，未宣称三源一致。",
+        "acceptance": "唯一键、旧值和算术校验；全量审计和CI待运行。",
+        "evidenceReport": "sources/history-expansion/research/1994-penghu-council-prepoll-incumbents/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "state": "unchecked"
+            },
+            "taiwanvotes": {
+              "state": "unchecked"
+            },
+            "cec": {
+              "state": "unchecked"
+            }
+          },
+          "external": {
+            "evidence": {
+              "state": "record",
+              "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199401/pb19940108_02.jpg",
+              "locator": "右下〈縣議員選舉選情分析〉王秀梅，第二段分區（湖西、白沙、西嶼）與第三段（望安、七美）",
+              "value": false,
+              "interpretation": "報導把蕭文碩、高成助明列為新人，與三名現任分開。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "evidence"
+            ],
+            "reason": "報導把蕭文碩、高成助明列為新人，與三名現任分開。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-11"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "be8200a08536f287d63864be",
+      "research": {
+        "checkedAt": "2026-12-11",
+        "state": "resolved",
+        "researchPRs": [
+          612
+        ],
+        "checkedSources": [
+          {
+            "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199401/pb19940108_02.jpg",
+            "locator": "右下〈縣議員選舉選情分析〉王秀梅，第二段分區（湖西、白沙、西嶼）與第三段（望安、七美）",
+            "sha256": "4c46b4eba55d943bbfa04d984d7c7767cff88c2e859c1c7c68b32756a029adbf",
+            "access": "原图和SHA沿用蛋卷固定提交的转录，本轮未重取原图；三主要来源未直接逐字段复查，未宣称三源一致。"
+          }
+        ],
+        "decision": "報導把莊極樂、陳富厚、許榕楙列為新人，與現任方榮一分開。；原图和SHA沿用蛋卷固定提交的转录，本轮未重取原图；三主要来源未直接逐字段复查，未宣称三源一致。",
+        "acceptance": "唯一键、旧值和算术校验；全量审计和CI待运行。",
+        "evidenceReport": "sources/history-expansion/research/1994-penghu-council-prepoll-incumbents/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "state": "unchecked"
+            },
+            "taiwanvotes": {
+              "state": "unchecked"
+            },
+            "cec": {
+              "state": "unchecked"
+            }
+          },
+          "external": {
+            "evidence": {
+              "state": "record",
+              "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199401/pb19940108_02.jpg",
+              "locator": "右下〈縣議員選舉選情分析〉王秀梅，第二段分區（湖西、白沙、西嶼）與第三段（望安、七美）",
+              "value": false,
+              "interpretation": "報導把莊極樂、陳富厚、許榕楙列為新人，與現任方榮一分開。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "evidence"
+            ],
+            "reason": "報導把莊極樂、陳富厚、許榕楙列為新人，與現任方榮一分開。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-11"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "bdf1e9e8d2b5c2c9cf69e588",
+      "research": {
+        "checkedAt": "2026-12-11",
+        "state": "resolved",
+        "researchPRs": [
+          612
+        ],
+        "checkedSources": [
+          {
+            "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199401/pb19940108_02.jpg",
+            "locator": "右下〈縣議員選舉選情分析〉王秀梅，第二段分區（湖西、白沙、西嶼）與第三段（望安、七美）",
+            "sha256": "4c46b4eba55d943bbfa04d984d7c7767cff88c2e859c1c7c68b32756a029adbf",
+            "access": "原图和SHA沿用蛋卷固定提交的转录，本轮未重取原图；三主要来源未直接逐字段复查，未宣称三源一致。"
+          }
+        ],
+        "decision": "報導把莊極樂、陳富厚、許榕楙列為新人。；原图和SHA沿用蛋卷固定提交的转录，本轮未重取原图；三主要来源未直接逐字段复查，未宣称三源一致。",
+        "acceptance": "唯一键、旧值和算术校验；全量审计和CI待运行。",
+        "evidenceReport": "sources/history-expansion/research/1994-penghu-council-prepoll-incumbents/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "state": "unchecked"
+            },
+            "taiwanvotes": {
+              "state": "unchecked"
+            },
+            "cec": {
+              "state": "unchecked"
+            }
+          },
+          "external": {
+            "evidence": {
+              "state": "record",
+              "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199401/pb19940108_02.jpg",
+              "locator": "右下〈縣議員選舉選情分析〉王秀梅，第二段分區（湖西、白沙、西嶼）與第三段（望安、七美）",
+              "value": false,
+              "interpretation": "報導把莊極樂、陳富厚、許榕楙列為新人。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "evidence"
+            ],
+            "reason": "報導把莊極樂、陳富厚、許榕楙列為新人。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-11"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "7682a789966524c2180a0ce8",
+      "research": {
+        "checkedAt": "2026-12-11",
+        "state": "resolved",
+        "researchPRs": [
+          612
+        ],
+        "checkedSources": [
+          {
+            "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199401/pb19940108_02.jpg",
+            "locator": "右下〈縣議員選舉選情分析〉王秀梅，第二段分區（湖西、白沙、西嶼）與第三段（望安、七美）",
+            "sha256": "4c46b4eba55d943bbfa04d984d7c7767cff88c2e859c1c7c68b32756a029adbf",
+            "access": "原图和SHA沿用蛋卷固定提交的转录，本轮未重取原图；三主要来源未直接逐字段复查，未宣称三源一致。"
+          }
+        ],
+        "decision": "報導把薛文敏、薛博遠列為新人；歐中慨、許永春為現任。；原图和SHA沿用蛋卷固定提交的转录，本轮未重取原图；三主要来源未直接逐字段复查，未宣称三源一致。",
+        "acceptance": "唯一键、旧值和算术校验；全量审计和CI待运行。",
+        "evidenceReport": "sources/history-expansion/research/1994-penghu-council-prepoll-incumbents/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "state": "unchecked"
+            },
+            "taiwanvotes": {
+              "state": "unchecked"
+            },
+            "cec": {
+              "state": "unchecked"
+            }
+          },
+          "external": {
+            "evidence": {
+              "state": "record",
+              "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199401/pb19940108_02.jpg",
+              "locator": "右下〈縣議員選舉選情分析〉王秀梅，第二段分區（湖西、白沙、西嶼）與第三段（望安、七美）",
+              "value": false,
+              "interpretation": "報導把薛文敏、薛博遠列為新人；歐中慨、許永春為現任。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "evidence"
+            ],
+            "reason": "報導把薛文敏、薛博遠列為新人；歐中慨、許永春為現任。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-11"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "68e7ec678984a6d236e9c172",
+      "research": {
+        "checkedAt": "2026-12-11",
+        "state": "resolved",
+        "researchPRs": [
+          612
+        ],
+        "checkedSources": [
+          {
+            "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199401/pb19940108_02.jpg",
+            "locator": "右下〈縣議員選舉選情分析〉王秀梅，第二段分區（湖西、白沙、西嶼）與第三段（望安、七美）",
+            "sha256": "4c46b4eba55d943bbfa04d984d7c7767cff88c2e859c1c7c68b32756a029adbf",
+            "access": "原图和SHA沿用蛋卷固定提交的转录，本轮未重取原图；三主要来源未直接逐字段复查，未宣称三源一致。"
+          }
+        ],
+        "decision": "報導把薛文敏、薛博遠列為新人。；原图和SHA沿用蛋卷固定提交的转录，本轮未重取原图；三主要来源未直接逐字段复查，未宣称三源一致。",
+        "acceptance": "唯一键、旧值和算术校验；全量审计和CI待运行。",
+        "evidenceReport": "sources/history-expansion/research/1994-penghu-council-prepoll-incumbents/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "state": "unchecked"
+            },
+            "taiwanvotes": {
+              "state": "unchecked"
+            },
+            "cec": {
+              "state": "unchecked"
+            }
+          },
+          "external": {
+            "evidence": {
+              "state": "record",
+              "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199401/pb19940108_02.jpg",
+              "locator": "右下〈縣議員選舉選情分析〉王秀梅，第二段分區（湖西、白沙、西嶼）與第三段（望安、七美）",
+              "value": false,
+              "interpretation": "報導把薛文敏、薛博遠列為新人。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "evidence"
+            ],
+            "reason": "報導把薛文敏、薛博遠列為新人。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-11"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "c11c60648f98246d2c243cdb",
+      "research": {
+        "checkedAt": "2026-12-11",
+        "state": "resolved",
+        "researchPRs": [
+          612
+        ],
+        "checkedSources": [
+          {
+            "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199401/pb19940108_02.jpg",
+            "locator": "右下〈縣議員選舉選情分析〉王秀梅，第二段分區（湖西、白沙、西嶼）與第三段（望安、七美）",
+            "sha256": "4c46b4eba55d943bbfa04d984d7c7767cff88c2e859c1c7c68b32756a029adbf",
+            "access": "原图和SHA沿用蛋卷固定提交的转录，本轮未重取原图；三主要来源未直接逐字段复查，未宣称三源一致。"
+          }
+        ],
+        "decision": "望安為一席，報導明指唯一在任議員許龍富改選鄉長，而三名候選人中包含葉明縣。；原图和SHA沿用蛋卷固定提交的转录，本轮未重取原图；三主要来源未直接逐字段复查，未宣称三源一致。",
+        "acceptance": "唯一键、旧值和算术校验；全量审计和CI待运行。",
+        "evidenceReport": "sources/history-expansion/research/1994-penghu-council-prepoll-incumbents/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "state": "unchecked"
+            },
+            "taiwanvotes": {
+              "state": "unchecked"
+            },
+            "cec": {
+              "state": "unchecked"
+            }
+          },
+          "external": {
+            "evidence": {
+              "state": "record",
+              "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199401/pb19940108_02.jpg",
+              "locator": "右下〈縣議員選舉選情分析〉王秀梅，第二段分區（湖西、白沙、西嶼）與第三段（望安、七美）",
+              "value": false,
+              "interpretation": "望安為一席，報導明指唯一在任議員許龍富改選鄉長，而三名候選人中包含葉明縣。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "evidence"
+            ],
+            "reason": "望安為一席，報導明指唯一在任議員許龍富改選鄉長，而三名候選人中包含葉明縣。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-11"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "7941f3fde943dd73d71b0edc",
+      "research": {
+        "checkedAt": "2026-12-11",
+        "state": "resolved",
+        "researchPRs": [
+          612
+        ],
+        "checkedSources": [
+          {
+            "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199401/pb19940108_02.jpg",
+            "locator": "右下〈縣議員選舉選情分析〉王秀梅，第二段分區（湖西、白沙、西嶼）與第三段（望安、七美）",
+            "sha256": "4c46b4eba55d943bbfa04d984d7c7767cff88c2e859c1c7c68b32756a029adbf",
+            "access": "原图和SHA沿用蛋卷固定提交的转录，本轮未重取原图；三主要来源未直接逐字段复查，未宣称三源一致。"
+          }
+        ],
+        "decision": "望安為一席，報導明指唯一在任議員許龍富改選鄉長，而三名候選人中包含陳香育。；原图和SHA沿用蛋卷固定提交的转录，本轮未重取原图；三主要来源未直接逐字段复查，未宣称三源一致。",
+        "acceptance": "唯一键、旧值和算术校验；全量审计和CI待运行。",
+        "evidenceReport": "sources/history-expansion/research/1994-penghu-council-prepoll-incumbents/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "state": "unchecked"
+            },
+            "taiwanvotes": {
+              "state": "unchecked"
+            },
+            "cec": {
+              "state": "unchecked"
+            }
+          },
+          "external": {
+            "evidence": {
+              "state": "record",
+              "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199401/pb19940108_02.jpg",
+              "locator": "右下〈縣議員選舉選情分析〉王秀梅，第二段分區（湖西、白沙、西嶼）與第三段（望安、七美）",
+              "value": false,
+              "interpretation": "望安為一席，報導明指唯一在任議員許龍富改選鄉長，而三名候選人中包含陳香育。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "evidence"
+            ],
+            "reason": "望安為一席，報導明指唯一在任議員許龍富改選鄉長，而三名候選人中包含陳香育。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-11"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "d886f7d2c69da8a8ad14ceaa",
+      "research": {
+        "checkedAt": "2026-12-11",
+        "state": "resolved",
+        "researchPRs": [
+          612
+        ],
+        "checkedSources": [
+          {
+            "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199401/pb19940108_02.jpg",
+            "locator": "右下〈縣議員選舉選情分析〉王秀梅，第二段分區（湖西、白沙、西嶼）與第三段（望安、七美）",
+            "sha256": "4c46b4eba55d943bbfa04d984d7c7767cff88c2e859c1c7c68b32756a029adbf",
+            "access": "原图和SHA沿用蛋卷固定提交的转录，本轮未重取原图；三主要来源未直接逐字段复查，未宣称三源一致。"
+          }
+        ],
+        "decision": "七美一席，報導列現任陳友志、上次落選的張啟明和新人許高明。；原图和SHA沿用蛋卷固定提交的转录，本轮未重取原图；三主要来源未直接逐字段复查，未宣称三源一致。",
+        "acceptance": "唯一键、旧值和算术校验；全量审计和CI待运行。",
+        "evidenceReport": "sources/history-expansion/research/1994-penghu-council-prepoll-incumbents/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "state": "unchecked"
+            },
+            "taiwanvotes": {
+              "state": "unchecked"
+            },
+            "cec": {
+              "state": "unchecked"
+            }
+          },
+          "external": {
+            "evidence": {
+              "state": "record",
+              "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199401/pb19940108_02.jpg",
+              "locator": "右下〈縣議員選舉選情分析〉王秀梅，第二段分區（湖西、白沙、西嶼）與第三段（望安、七美）",
+              "value": false,
+              "interpretation": "七美一席，報導列現任陳友志、上次落選的張啟明和新人許高明。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "evidence"
+            ],
+            "reason": "七美一席，報導列現任陳友志、上次落選的張啟明和新人許高明。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-11"
+          }
+        }
       },
       "state": "not_in_current_audit_needs_acceptance"
     }
