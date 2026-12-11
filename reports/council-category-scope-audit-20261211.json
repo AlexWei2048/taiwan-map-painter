@@ -236,6 +236,12 @@
       ],
       "彰化县": [
         "regional"
+      ],
+      "台南县": [
+        "regional"
+      ],
+      "台南市": [
+        "regional"
       ]
     },
     "1998": {
@@ -962,14 +968,12 @@
     "台中县",
     "南投县",
     "云林县",
-    "台南县",
     "高雄县",
     "屏东县",
     "台东县",
     "花莲县",
     "基隆市",
-    "台中市",
-    "台南市"
+    "台中市"
   ],
   "notes": [
     "1994 苗栗县第8区泰安乡 and 高雄县第8–10区 are currently regional in site; investigate contemporaneous legal electorate separately, no inferred category edits.",
@@ -978,8 +982,8 @@
   ],
   "counts": {
     "1994": {
-      "counties": 13,
-      "absent": 30
+      "counties": 15,
+      "absent": 36
     },
     "1998": {
       "counties": 25,
@@ -1032,11 +1036,6 @@
       "mountain",
       "indigenous"
     ],
-    "台南县": [
-      "plains",
-      "mountain",
-      "indigenous"
-    ],
     "高雄县": [
       "plains",
       "mountain",
@@ -1059,14 +1058,9 @@
       "plains",
       "mountain",
       "indigenous"
-    ],
-    "台南市": [
-      "plains",
-      "mountain",
-      "indigenous"
     ]
   },
-  "remaining1994Count": 25,
+  "remaining1994Count": 19,
   "categoryAnomaly1994": {
     "status": "unresolved",
     "site": "183 January contests, 867 seats, including 819 regional, 22 plains, 26 mountain; Kinmen 16 additional winners with partial returns",
@@ -1153,5 +1147,25 @@
       }
     },
     "verification": "核对范围依据与既有正式候选档案的整区完整性；不修改候选人、票数、席次或历史地理细节。未重跑全套 CI，不将上轮本地测试冒称为本轮结果。"
+  },
+  "followup3_20261211": {
+    "previousHead": "0c70c62e556e1bfa7f02fa2e41ccbb48babc5478",
+    "additionalVerifiedAbsent": 6,
+    "remaining1994Count": 19,
+    "evidence": {
+      "台南县": {
+        "types": [
+          "regional"
+        ],
+        "evidence": "台南市选委会《臺南市議會第3屆議員選舉區劃分作業簡報》https://web.cec.gov.tw/api/file/47e23962-0d91-4a98-8d78-5eff594abafe.pdf ，第5页明确合并后沿用原县10个、原市6个选区并新增两个少数民族选区；第10页明确原县自1986年第11届即10区、原市自1982年第10届即6区；与1994正式档案区数和地域分类一致。PDF原文可读，截图接口失败。另有 sources/history-1994-tainan-county-council-profile.json 统计97人50席556192有效票与档案相符，当届第10选区公报藏品 https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2012.025.0017 。"
+      },
+      "台南市": {
+        "types": [
+          "regional"
+        ],
+        "evidence": "台南市选委会《臺南市議會第3屆議員選舉區劃分作業簡報》https://web.cec.gov.tw/api/file/47e23962-0d91-4a98-8d78-5eff594abafe.pdf ，第5页明确合并后沿用原县10个、原市6个选区并新增两个少数民族选区；第10页明确原县自1986年第11届即10区、原市自1982年第10届即6区；与1994正式档案区数和地域分类一致。PDF原文可读，截图接口失败。"
+      }
+    },
+    "verification": "官方历史选区沿革与当届档案区数一致；只裁定范围，原始票数、当选名单等保持不变。新提交的完整测试尚待验收。"
   }
 }
