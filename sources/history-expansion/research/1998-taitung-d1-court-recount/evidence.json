@@ -1,0 +1,188 @@
+{
+  "schemaVersion": 1,
+  "researchDate": "2026-12-11",
+  "baseMain": "c83bc7ae7d9e9bdd250038ce68a98738eb1a62a2",
+  "contestId": "1998-council:台东县:regional:第1选举区",
+  "electionDate": "1998-01-24",
+  "countyOriginal": "臺東縣",
+  "districtOriginal": "第一選區",
+  "nature": "regular",
+  "scope": "1998县议员定期选举，第一选区；不是补选。此案此前未在现行任务库或研究台账定位到现有条目，按赛事及候选ID供主项目登记。",
+  "sources": {
+    "cec": {
+      "url": "https://web.cec.gov.tw/api/file/342466dd-a783-4d92-af41-34a71191191a.pdf#page=56",
+      "locator": "PDF第56页，第一选区3、20、24号，初始公布口径；文件指纹沿用 #544 同一文档",
+      "sha256FromExistingResearch": "7985ae01261e9cc43e41b83e7cb42f9175453099adb10181d564654b226c86df"
+    },
+    "trial": {
+      "url": "https://lawplayer.com/valuable-judgment/646b40b3c3e2a9cc78b3583c",
+      "sourceType": "mirror-of-court-text",
+      "case": "臺灣臺東地方法院87年度選字第1號",
+      "date": "1998-09-15",
+      "locator": "理由二、三；裁判书汇编87年民事部分116–124页",
+      "citedElectionLetter": "87年7月21日八十七東選一字第一八九一號函"
+    },
+    "appeal": {
+      "url": "https://lawplayer.com/valuable-judgment/646b3ba1c3e2a9cc78b2dd17",
+      "sourceType": "mirror-of-court-text",
+      "case": "臺灣高等法院花蓮分院87年度選上字第90號",
+      "date": "1999-03-17",
+      "locator": "主文、理由二㈠–㈤及三；88年版民刑事汇编28–40页",
+      "outcome": "驳回上诉；不得再上诉"
+    }
+  },
+  "sourceReview": {
+    "primary": {
+      "nccu": {
+        "status": "unchecked",
+        "note": "本轮未获取同届对应原表"
+      },
+      "taiwanVotes": {
+        "status": "unchecked",
+        "note": "本轮未获取同届对应原表"
+      },
+      "cec": {
+        "status": "record",
+        "value": 1893,
+        "url": "https://web.cec.gov.tw/api/file/342466dd-a783-4d92-af41-34a71191191a.pdf#page=56",
+        "note": "24号施向青初版，不等同司法验票"
+      }
+    },
+    "external": [
+      "trial",
+      "appeal"
+    ],
+    "disposition": "两审法院结论属于司法勘验口径；保留初版票数和当选，独立记录差异，不以验票结果覆盖未见重行公告的选举数据。"
+  },
+  "initialWinnerAnnouncement": {
+    "candidate": "施向青",
+    "previousKnownValue": null,
+    "date": "1998-01-31",
+    "proof": "一审理由二、二审理由二，援引同一县选委会函及票表。仅确认本案所涉当选公告日期；未获签章公告原件，不扩大至全县。"
+  },
+  "officialSnapshot": {
+    "candidateCount": 26,
+    "seats": 10,
+    "winners": 10,
+    "registered": 67219,
+    "ballots": 45635,
+    "valid": 44828,
+    "invalid": 807,
+    "candidateVoteSum": 44828
+  },
+  "stationFindings": [
+    {
+      "townOriginal": "臺東市",
+      "station": 24,
+      "ballotNumber": 24,
+      "candidate": "施向青",
+      "originalCandidateVotes": 21,
+      "recountCandidateVotes": 20,
+      "validDelta": -1,
+      "invalidDelta": 0
+    },
+    {
+      "townOriginal": "臺東市",
+      "station": 24,
+      "ballotNumber": 25,
+      "candidate": "陳瀅瑄",
+      "originalCandidateVotes": 20,
+      "recountCandidateVotes": 21,
+      "validDelta": 1,
+      "invalidDelta": 0
+    },
+    {
+      "townOriginal": "綠島鄉",
+      "station": 179,
+      "ballotNumber": 3,
+      "candidate": "李建智",
+      "originalCandidateVotes": null,
+      "recountCandidateVotes": null,
+      "validDelta": 1,
+      "invalidDelta": -1
+    },
+    {
+      "townOriginal": "臺東市",
+      "station": 50,
+      "ballotNumber": 24,
+      "candidate": "施向青",
+      "originalCandidateVotes": null,
+      "recountCandidateVotes": null,
+      "validDelta": 2,
+      "invalidDelta": -2,
+      "rawCourtNumber": 20,
+      "identityNote": "法院两审在这句话写20号但明确将两票归施向青；中选会同场登记施24号，20号为涂成财。以姓名和裁判最终合计识别，不把判决局部号次作为公告数据。"
+    },
+    {
+      "townOriginal": "臺東市",
+      "station": 1,
+      "ballotNumber": 3,
+      "candidate": "李建智",
+      "originalCandidateVotes": null,
+      "recountCandidateVotes": null,
+      "validDelta": -1,
+      "invalidDelta": 1
+    }
+  ],
+  "candidateTotals": [
+    {
+      "id": "1998-council:台东县:regional:第1选举区:3",
+      "ballotNumber": 3,
+      "name": "李建智",
+      "originalOfficialVotes": 1891,
+      "recountDelta": 0,
+      "judicialTotalExpresslyStated": 1891,
+      "derivedImpliedTotal": null,
+      "officialElected": false
+    },
+    {
+      "id": "1998-council:台东县:regional:第1选举区:24",
+      "ballotNumber": 24,
+      "name": "施向青",
+      "originalOfficialVotes": 1893,
+      "recountDelta": 1,
+      "judicialTotalExpresslyStated": 1894,
+      "derivedImpliedTotal": null,
+      "officialElected": true
+    },
+    {
+      "id": "1998-council:台东县:regional:第1选举区:25",
+      "ballotNumber": 25,
+      "name": "陳瀅瑄",
+      "originalOfficialVotes": 2612,
+      "recountDelta": 1,
+      "judicialTotalExpresslyStated": null,
+      "derivedImpliedTotal": 2613,
+      "officialElected": true
+    }
+  ],
+  "margin": {
+    "official": 2,
+    "judicial": 3
+  },
+  "unchallengedScopeComparison": [
+    {
+      "townOriginal": "臺東市",
+      "station": 7,
+      "verifiedCandidate": "李建智",
+      "confirmedCandidateVotes": 25
+    },
+    {
+      "townOriginal": "臺東市",
+      "station": 56,
+      "verifiedCandidate": "李建智",
+      "confirmedCandidateVotes": 12
+    },
+    {
+      "townOriginal": "臺東市",
+      "station": 63,
+      "verifiedCandidate": "李建智",
+      "confirmedCandidateVotes": 31
+    }
+  ],
+  "openItems": [
+    "正式首发公告影像和文号",
+    "是否曾重行发布修订票表待核；法院未全区复验，禁止把司法调整延伸为全区有效无效票",
+    "同场三源逐字段复核尚未完成"
+  ]
+}
