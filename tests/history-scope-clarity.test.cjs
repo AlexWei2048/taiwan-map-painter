@@ -38,6 +38,7 @@ test('Historical council scope uses reviewed legal directories independently of 
   assert.equal(C.councilCategoryStatus({snapshot,county,electorate:'minority'}),categories.some(e=>e!=='regional')?'held':'not-held');
  }
  const snap={year:1994,elections:[{office:'council',election_id:'c'}],contests:[]};
+ for(const county of ['台北县','桃园县']){assert.equal(C.councilCategoryStatus({snapshot:snap,county,electorate:'indigenous'}),'not-held');assert.equal(C.councilCategoryStatus({snapshot:snap,county,electorate:'mountain'}),'held');}
  assert.equal(C.councilCategoryStatus({snapshot:snap,county:'苗栗县',electorate:'mountain'}),'unverified');
  assert.equal(C.councilCategoryStatus({snapshot:snap,county:'高雄县',electorate:'mountain'}),'unverified');
  assert.equal(C.councilCategoryStatus({snapshot:snap,county:'金门县',electorate:'regional'}),'held');

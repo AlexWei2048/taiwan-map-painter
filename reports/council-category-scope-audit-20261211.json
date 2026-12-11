@@ -213,6 +213,16 @@
       ],
       "金门县": [
         "regional"
+      ],
+      "台北县": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "桃园县": [
+        "regional",
+        "plains",
+        "mountain"
       ]
     },
     "1998": {
@@ -930,12 +940,12 @@
     "连江县": "assets/history-local-1994-council.json independent_source_checks (four district official winners + 15 registered candidates)",
     "金门县": "assets/history-local-1994-council.json partial_returns (five geographic districts, 16 seats; result detail remains incomplete)",
     "台北市": "CEC 1994 direct municipality regional and combined indigenous source files",
-    "高雄市": "CEC 1994 direct municipality regional and combined indigenous source files"
+    "高雄市": "CEC 1994 direct municipality regional and combined indigenous source files",
+    "台北县": "reports/1994-taipei-council-official-results-crosscheck-20261201.json (official complete 12-district 145-candidate 65-seat register, https://web.cec.gov.tw/api/file/8317a10a-0409-43c1-bfa3-c4228101f7a5.pdf); historical bulletin index https://web.cec.gov.tw/tpcec/article/6755; current archival transcription D11 plains, D12 mountain corroborated by cited 1994 district result list. Original register screenshot retrieval failed this round; earlier original transcription retained.",
+    "桃园县": "reports/1994-taoyuan-council-scope-evidence-20261202.json (新修桃園縣志地方自治志 pp258–259,263–267; table 6-15 cites county election commission's 桃園縣選務誌 pp209–217; explicitly D11 all-county plains and D12 all-county mountain, all 12 districts). Reused earlier visual transcription, PDF inaccessible through current web tool."
   },
   "remaining1994": [
-    "台北县",
     "宜兰县",
-    "桃园县",
     "苗栗县",
     "台中县",
     "彰化县",
@@ -959,8 +969,8 @@
   ],
   "counts": {
     "1994": {
-      "counties": 7,
-      "absent": 17
+      "counties": 9,
+      "absent": 19
     },
     "1998": {
       "counties": 25,
@@ -997,14 +1007,8 @@
     "meaning": "county/category pairs, not missing candidate records; no original vote or seat modifications"
   },
   "remaining1994Categories": {
-    "台北县": [
-      "indigenous"
-    ],
     "宜兰县": [
       "plains",
-      "indigenous"
-    ],
-    "桃园县": [
       "indigenous"
     ],
     "苗栗县": [
@@ -1072,7 +1076,7 @@
       "indigenous"
     ]
   },
-  "remaining1994Count": 38,
+  "remaining1994Count": 36,
   "categoryAnomaly1994": {
     "status": "unresolved",
     "site": "183 January contests, 867 seats, including 819 regional, 22 plains, 26 mountain; Kinmen 16 additional winners with partial returns",
@@ -1110,5 +1114,21 @@
     "source": "https://web.cec.gov.tw/api/file/ed28cb00-ced1-4fe4-abf6-0e7c37fee85d.pdf",
     "priorAudit": "reports/1994-kaohsiung-county-counting-crosscheck-20261201.json",
     "decision": "Four-seat mountain shortfall and later biographies are leads, not sufficient proof of legal electorate in 1994. Obtain contemporaneous nomination/constituency notice; do not reclassify or change seats/votes."
+  },
+  "followup20261211": {
+    "previousHead": "5c123eb8e0a65159c8b5d80495e1942346538692",
+    "additionalVerifiedAbsent": 2,
+    "remaining1994Count": 36,
+    "priorLocalTest": {
+      "assertions": 592,
+      "changed": 226,
+      "meaning": "county/category pairs, not missing candidate records; no original vote or seat modifications"
+    },
+    "verification": "Previously published evidence and current archive matched; new tests pending CI. 2022 browser test assertion updated to independently use legal directory for absent ballot fill (white), never accept missing rows in a held ballot.",
+    "nationalAggregate": "CEC https://web.cec.gov.tw/central/article/18789 confirms 22 plains and 30 mountain seats in 1994; current archive has 26 mountain and four suspect districts. Kaohsiung original counting table page 2 confirms D8–10 numbers and candidate totals but not legal ballot category. Keep disputed districts unchanged.",
+    "newResearchLeads": [
+      "https://catalog.digitalarchives.tw/item/00/12/fd/be.html (archived amendment title, original inaccessible)",
+      "https://twlld.nmth.gov.tw/literal-detail/606 (1994 苗栗文獻 ninth issue, original winner table and roster indexed but pages not inspected)"
+    ]
   }
 }
