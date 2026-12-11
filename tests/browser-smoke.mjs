@@ -69,7 +69,8 @@ test('Coastlines preserve islands, fill colors and export layer order on desktop
   assert.ok(initial.coast&&initial.under);assert.notEqual(initial.before,initial.after);
   assert.equal(initial.stroke,'none');assert.equal(initial.width,1.8);assert.equal(initial.exportWidth,1.8);
   assert.equal(initial.pointer,'none');assert.equal(initial.zero,0);
-  await page.locator('#county').selectOption({label:'金门县'});
+  // The visible option text can be shortened by the scope UI; select its stable value, as in the visual regression.
+  await page.locator('#county').selectOption({value:'金门县'});
   await page.waitForFunction(()=>state.county==='金门县'&&document.querySelector('#canvasCoasts [data-canvas-coast="counties"]'));
  }
 });
