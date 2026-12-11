@@ -77,3 +77,38 @@ html:not(.comparison-embedded) body:not(.history-mode):not(.analysis-mode):not(.
   html:not(.comparison-embedded) body:not(.history-mode):not(.analysis-mode):not(.by-election-mode):has(#categoryFuture[aria-selected="true"]) #mapWithKey.map-legend-below > #mapDataRail:not([hidden]) {display:flex!important;position:static;width:100%;min-width:0;max-height:none;margin-top:12px;overflow:visible}
   html:not(.comparison-embedded) body:not(.history-mode):not(.analysis-mode):not(.by-election-mode):has(#categoryFuture[aria-selected="true"]) #mapWithKey.map-legend-below #mapRailLegend:not([hidden]) {width:100%;height:auto;display:block}
 }
+
+/* Narrow county editing views: keep controls out of the geographic drawing.
+   Do not change SVG coordinates, exports, dense seat maps or history. */
+@media (max-width:480px) {
+  html:not(.comparison-embedded) body:not(.history-mode):not(.analysis-mode):not(.by-election-mode):has(#categoryFuture[aria-selected="true"]) #canvas.county-mode:not(.atlas-mode):not(.council-seats-mode):not(.council-overview-mode):not(.history-combined-mode):has(> .map-return-navigation > button:not([hidden])) {
+    display:flex;
+    flex-direction:column;
+    padding:60px 0 28px;
+  }
+  html:not(.comparison-embedded) body:not(.history-mode):not(.analysis-mode):not(.by-election-mode):has(#categoryFuture[aria-selected="true"]) #canvas.county-mode:not(.atlas-mode):not(.council-seats-mode):not(.council-overview-mode):not(.history-combined-mode):has(> .map-return-navigation > button:not([hidden])) > .map-return-navigation {
+    position:relative;
+    top:auto;
+    left:auto;
+    max-width:none;
+    flex:0 0 auto;
+    padding:0 10px;
+    gap:6px;
+  }
+  html:not(.comparison-embedded) body:not(.history-mode):not(.analysis-mode):not(.by-election-mode):has(#categoryFuture[aria-selected="true"]) #canvas.county-mode:not(.atlas-mode):not(.council-seats-mode):not(.council-overview-mode):not(.history-combined-mode):has(> .map-return-navigation > button:not([hidden])) > .map-return-navigation button {
+    min-height:44px;
+    max-width:100%;
+    border-radius:6px;
+  }
+  html:not(.comparison-embedded) body:not(.history-mode):not(.analysis-mode):not(.by-election-mode):has(#categoryFuture[aria-selected="true"]) #canvas.county-mode:not(.atlas-mode):not(.council-seats-mode):not(.council-overview-mode):not(.history-combined-mode):has(> .map-return-navigation > button:not([hidden])) > #map {
+    flex:1 1 0;
+    height:0;
+    min-height:0;
+  }
+}
+@media (max-width:480px) and (min-height:700px) {
+  html:not(.comparison-embedded) body:not(.history-mode):not(.analysis-mode):not(.by-election-mode):has(#categoryFuture[aria-selected="true"]) #canvas.county-mode:not(.atlas-mode):not(.council-seats-mode):not(.council-overview-mode):not(.history-combined-mode):has(> .map-return-navigation > button:not([hidden])) {
+    height:clamp(450px,calc(100vw + 110px),590px);
+    min-height:0;
+  }
+}
