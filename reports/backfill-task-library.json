@@ -1,25 +1,25 @@
 {
   "schemaVersion": 1,
-  "revision": "a150a137eb8c913284fb53f8c8ba3ea231172184",
+  "revision": "2b875e18a19e531790dc5f1542e3cd542ba481a3",
   "sourceVerification": {
     "version": "2026-12-11",
     "method": "evidence_based",
     "config": "config/election-data-requirements.json#sourceVerification"
   },
-  "taskCount": 6082,
+  "taskCount": 6067,
   "byPriority": {
     "P0": 486,
     "P1": 390,
     "P2": 194,
     "P3": 4079,
-    "P4": 933
+    "P4": 918
   },
   "byYear": {
     "1989": 623,
     "1990": 250,
     "1991": 260,
     "1992": 115,
-    "1994": 1914,
+    "1994": 1899,
     "1995": 78,
     "1996": 221,
     "1998": 281,
@@ -42,7 +42,7 @@
     "2026": 181
   },
   "byOffice": {
-    "council": 1913,
+    "council": 1898,
     "legislative": 1104,
     "provincial-council": 307,
     "township": 906,
@@ -53,7 +53,7 @@
   },
   "byAuditStatus": {
     "conflict": 53,
-    "missing": 1294,
+    "missing": 1279,
     "unverified": 4496,
     "partial": 239
   },
@@ -688,9 +688,48 @@
             "access": "本轮直取失败"
           }
         ],
-        "decision": "新增同期馆藏来源定位，尚无可核票表；维持现有候选票和统计，不关闭冲突。",
+        "decision": "新增同期馆藏来源定位，尚无可核票表；维持现有候选票和统计，不关闭冲突。 2026-12-11：蛋卷#620目验1992-12-22马祖日报PDF第43页同报更正；转录所示两人138/171与原先单所对账推定完全一致，13所重新加总1159/1648与现有正式县级值闭合。本轮中选会历届当选名录可读文本确认曹尔忠1648票；原月报PDF直取失败，用户旧件未在文件库找到，未独立复验勘误原图或SHA。政大、TaiwanVotes当届分所记录未查得，不宣称三源一致。保留原始刊错和先前推定状态；只升级证据链，不结案四乡分票种登记、正式分所原表或少数民族差额。",
         "acceptance": "取得完整原始图像，逐乡核对候选号次、姓名、得票、选举人数、实投、有效及无效票并定位差额；保存原件指纹。",
-        "handoff": "reports/research-handoffs/20261210-main-1992-lienchiang-archive-leads.md"
+        "handoff": "reports/research-handoffs/20261210-main-1992-lienchiang-archive-leads.md",
+        "pressErratumReview": {
+          "status": "press_erratum_research_transcription_reconciled_original_poll_table_pending",
+          "source": {
+            "title": "馬祖日報",
+            "date": "1992-12-22",
+            "printedPage": 2,
+            "pdfPage": 43,
+            "url": "https://client.matsu.idv.tw/literature/matsunews/1992_12.pdf#page=43",
+            "sha256": "6c3c87298b2bc80e22660f9f0fde2e078cdc0d56087c22562109ee53b43398cb",
+            "locator": "第2版左側中段，冬至報導左側、靶訊更正右側之立委選舉開票情形短更正",
+            "evidenceClass": "same_publication_explicit_press_erratum_not_election_commission_return"
+          },
+          "sourceEvidenceReport": "sources/history-expansion/research/1992-lienchiang-beigan-press-erratum/evidence.json",
+          "originalPrinted": [
+            171,
+            138
+          ],
+          "corrected": [
+            138,
+            171
+          ],
+          "checkedStationCount": 13,
+          "countyTotals": [
+            1159,
+            1648
+          ],
+          "beiganTotals": [
+            249,
+            278
+          ],
+          "reviewedAt": "2026-12-11",
+          "researchPR": 620,
+          "reason": "蛋卷#620目验1992-12-22马祖日报PDF第43页同报更正；转录所示两人138/171与原先单所对账推定完全一致，13所重新加总1159/1648与现有正式县级值闭合。本轮中选会历届当选名录可读文本确认曹尔忠1648票；原月报PDF直取失败，用户旧件未在文件库找到，未独立复验勘误原图或SHA。政大、TaiwanVotes当届分所记录未查得，不宣称三源一致。保留原始刊错和先前推定状态；只升级证据链，不结案四乡分票种登记、正式分所原表或少数民族差额。",
+          "primarySourceReview": {
+            "nccu": "当届分所原表未取得",
+            "taiwanvotes": "当届分所原表未取得",
+            "cec": "当选名录可读文本确认曹爾忠1648；不作分所证据"
+          }
+        }
       },
       "acceptance": "三源差异及原值留档，按证据裁定并对账；证据不足不关闭冲突"
     },
@@ -133286,7 +133325,31 @@
       ],
       "notes": [],
       "priority": "P4",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-11",
+        "state": "unresolved",
+        "researchPRs": [
+          638
+        ],
+        "checkedSources": [
+          {
+            "url": "https://digital.th.gov.tw/app.php?act=getimg&file=021z-03-08/021z-03-08-0601.jpg",
+            "sha256": "bee3f0b50c0343e24ce0f646097c94b448a728e7c5f3b0e77f7086c0b62d1db8",
+            "locator": "印页559，1993-11第八次定期会席次表；原图研究转录，本轮未重取"
+          },
+          {
+            "url": "https://digital.th.gov.tw/app.php?act=getimg&file=021z-03-08/021z-03-08-0653.jpg",
+            "sha256": "2ad178c42f02c80f9f2234ce1441b47ab3d7e91a91f57d409d75a318469988f9",
+            "locator": "印页601，1994-02第十四次临时会席次表；原图研究转录，本轮未重取"
+          },
+          {
+            "url": "https://www.cycc.gov.tw/web/UnitStaff/UnitStaff.aspx?c0=3680&p0=1015",
+            "locator": "第三届1990-03-01至1994-02-28，官网21人名单；主聊天复阅"
+          }
+        ],
+        "decision": "馮日舒／馮百舒未证实同一人，保留现任未知、姓名不变。",
+        "evidenceReport": "sources/history-expansion/research/20261211-1994-chiayi-city-council-bracketing-rolls/evidence.json"
+      },
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
@@ -136746,28 +136809,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "350c05d58aba728ad26e361d",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "嘉义市",
-      "district": "第1选举区",
-      "recordId": "1994-council-counties:嘉义市:regional:第1选举区:1",
-      "name": "钟明村",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "3644182f08a9a944a1547d80",
       "year": 1994,
       "office": "council",
@@ -138360,28 +138401,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "4cfe3c2810e06066ceb1e2b2",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "嘉义市",
-      "district": "第1选举区",
-      "recordId": "1994-council-counties:嘉义市:regional:第1选举区:10",
-      "name": "廖丽珠",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "4d432b6423bf7f8f84271b73",
       "year": 1994,
       "office": "council",
@@ -139046,28 +139065,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "54bffbcf2857f0dab5c1f54d",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "嘉义市",
-      "district": "第2选举区",
-      "recordId": "1994-council-counties:嘉义市:regional:第2选举区:2",
-      "name": "何伯权",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "5510b492f52834468007e134",
       "year": 1994,
       "office": "council",
@@ -139143,28 +139140,6 @@
       "district": "第1选举区",
       "recordId": "1994-council-counties:屏东县:regional:第1选举区:21",
       "name": "王孔明",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "559ddd250a5fdd4244db1ee3",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "嘉义市",
-      "district": "第2选举区",
-      "recordId": "1994-council-counties:嘉义市:regional:第2选举区:7",
-      "name": "陈春贵",
       "field": "incumbent_at_election",
       "auditStatus": "missing",
       "collectionState": "gap",
@@ -141170,28 +141145,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "6fd45570884da6c5772c25d2",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "嘉义市",
-      "district": "第1选举区",
-      "recordId": "1994-council-counties:嘉义市:regional:第1选举区:6",
-      "name": "游庆云",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "70061c9ab6f5422a7596fd26",
       "year": 1994,
       "office": "council",
@@ -141201,28 +141154,6 @@
       "district": "第9选举区",
       "recordId": "1994-council-counties:台南县:regional:第9选举区:13",
       "name": "朱克陆",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "70b1626ef6a4da82167ffd46",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "嘉义市",
-      "district": "第1选举区",
-      "recordId": "1994-council-counties:嘉义市:regional:第1选举区:18",
-      "name": "俞美𪃢",
       "field": "incumbent_at_election",
       "auditStatus": "missing",
       "collectionState": "gap",
@@ -141521,28 +141452,6 @@
         "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
         "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
       },
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "76bbed328a97fb22b51d4462",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "嘉义市",
-      "district": "第1选举区",
-      "recordId": "1994-council-counties:嘉义市:regional:第1选举区:9",
-      "name": "欧金城",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
@@ -143986,28 +143895,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "9941127549054150add64800",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "嘉义市",
-      "district": "第2选举区",
-      "recordId": "1994-council-counties:嘉义市:regional:第2选举区:4",
-      "name": "陈英华",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "99a9f6d47fb253dd21395fc3",
       "year": 1994,
       "office": "council",
@@ -144406,28 +144293,6 @@
       "recordId": "1994-council-counties:彰化县:regional:第1选举区:13",
       "name": "顾舜堂",
       "field": "gender",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "9f7b11ca4d8e098e2aa3ba56",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "嘉义市",
-      "district": "第1选举区",
-      "recordId": "1994-council-counties:嘉义市:regional:第1选举区:13",
-      "name": "阎麟英",
-      "field": "incumbent_at_election",
       "auditStatus": "missing",
       "collectionState": "gap",
       "verificationState": "pending",
@@ -145023,28 +144888,6 @@
       "district": "第8选举区",
       "recordId": "1994-council-counties:花莲县:mountain:第8选举区:4",
       "name": "田敏荣",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "a7ee24d872805eab5e500439",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "嘉义市",
-      "district": "第1选举区",
-      "recordId": "1994-council-counties:嘉义市:regional:第1选举区:8",
-      "name": "邱昌伟",
       "field": "incumbent_at_election",
       "auditStatus": "missing",
       "collectionState": "gap",
@@ -146557,28 +146400,6 @@
       "district": "第1选举区",
       "recordId": "1994-council-counties:新竹市:regional:第1选举区:3",
       "name": "郑万德",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "c15623970b23723807a04ab8",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "嘉义市",
-      "district": "第2选举区",
-      "recordId": "1994-council-counties:嘉义市:regional:第2选举区:13",
-      "name": "蔡佳河",
       "field": "incumbent_at_election",
       "auditStatus": "missing",
       "collectionState": "gap",
@@ -148636,28 +148457,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "e0b148c341499ab7036bd480",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "嘉义市",
-      "district": "第1选举区",
-      "recordId": "1994-council-counties:嘉义市:regional:第1选举区:2",
-      "name": "蔡雪贞",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "e0c61367d859be6728a4badc",
       "year": 1994,
       "office": "council",
@@ -148723,28 +148522,6 @@
       "district": "第2选举区",
       "recordId": "1994-council-counties:台东县:regional:第2选举区:2",
       "name": "吴进福",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "e19c0c9c56a18b0dff7b49f8",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "嘉义市",
-      "district": "第2选举区",
-      "recordId": "1994-council-counties:嘉义市:regional:第2选举区:10",
-      "name": "童水滩",
       "field": "incumbent_at_election",
       "auditStatus": "missing",
       "collectionState": "gap",
@@ -149109,28 +148886,6 @@
       "district": "第10选举区",
       "recordId": "1994-council-counties:屏东县:mountain:第10选举区:2",
       "name": "高文贵",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "e5376f39d87047f771fbc705",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "嘉义市",
-      "district": "第2选举区",
-      "recordId": "1994-council-counties:嘉义市:regional:第2选举区:17",
-      "name": "吴荣安",
       "field": "incumbent_at_election",
       "auditStatus": "missing",
       "collectionState": "gap",
@@ -150899,28 +150654,6 @@
       "district": "第1选举区",
       "recordId": "1994-council-counties:桃园县:regional:第1选举区:22",
       "name": "萧丰涌",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "fbf74c7bf31ad20820d67499",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "嘉义市",
-      "district": "第1选举区",
-      "recordId": "1994-council-counties:嘉义市:regional:第1选举区:4",
-      "name": "黄义助",
       "field": "incumbent_at_election",
       "auditStatus": "missing",
       "collectionState": "gap",
@@ -160430,6 +160163,951 @@
               "evidence"
             ],
             "reason": "七美一席，報導列現任陳友志、上次落選的張啟明和新人許高明。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-11"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "350c05d58aba728ad26e361d",
+      "research": {
+        "checkedAt": "2026-12-11",
+        "state": "resolved",
+        "researchPRs": [
+          638
+        ],
+        "checkedSources": [
+          {
+            "url": "https://digital.th.gov.tw/app.php?act=getimg&file=021z-03-08/021z-03-08-0601.jpg",
+            "sha256": "bee3f0b50c0343e24ce0f646097c94b448a728e7c5f3b0e77f7086c0b62d1db8",
+            "locator": "印页559，1993-11第八次定期会席次表；原图研究转录，本轮未重取"
+          },
+          {
+            "url": "https://digital.th.gov.tw/app.php?act=getimg&file=021z-03-08/021z-03-08-0653.jpg",
+            "sha256": "2ad178c42f02c80f9f2234ce1441b47ab3d7e91a91f57d409d75a318469988f9",
+            "locator": "印页601，1994-02第十四次临时会席次表；原图研究转录，本轮未重取"
+          },
+          {
+            "url": "https://www.cycc.gov.tw/web/UnitStaff/UnitStaff.aspx?c0=3680&p0=1015",
+            "locator": "第三届1990-03-01至1994-02-28，官网21人名单；主聊天复阅"
+          }
+        ],
+        "decision": "1993-11与1994-02两期议事录各22席，出缺席与席次表一致，投票日夹在两期之间；候选人不在两期完整名册。主聊天复阅议会官网历届名单，21人均与研究转录相符，仅官网缺吕金山。原图链接本轮无法直接读取，使用蛋卷逐图转录及原件指纹；并非逐日任免清册。",
+        "acceptance": "候选键、原值、两区票数和既有19项身份对账；全量CI待运行。",
+        "evidenceReport": "sources/history-expansion/research/20261211-1994-chiayi-city-council-bracketing-rolls/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "state": "no_record",
+              "url": "https://vote.nccu.edu.tw/cec/cechead.asp",
+              "locator": "公开县市议员索引1998起，限此索引"
+            },
+            "taiwanvotes": {
+              "state": "unchecked"
+            },
+            "cec": {
+              "state": "unchecked"
+            }
+          },
+          "external": {
+            "rolls": {
+              "state": "record",
+              "url": "https://digital.th.gov.tw/app.php?act=getimg&file=021z-03-08/021z-03-08-0601.jpg",
+              "locator": "前后两期足额22席，研究转录",
+              "value": false,
+              "interpretation": "1993-11与1994-02两期议事录各22席，出缺席与席次表一致，投票日夹在两期之间；候选人不在两期完整名册。主聊天复阅议会官网历届名单，21人均与研究转录相符，仅官网缺吕金山。原图链接本轮无法直接读取，使用蛋卷逐图转录及原件指纹；并非逐日任免清册。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "rolls"
+            ],
+            "reason": "1993-11与1994-02两期议事录各22席，出缺席与席次表一致，投票日夹在两期之间；候选人不在两期完整名册。主聊天复阅议会官网历届名单，21人均与研究转录相符，仅官网缺吕金山。原图链接本轮无法直接读取，使用蛋卷逐图转录及原件指纹；并非逐日任免清册。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-11"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "e0b148c341499ab7036bd480",
+      "research": {
+        "checkedAt": "2026-12-11",
+        "state": "resolved",
+        "researchPRs": [
+          638
+        ],
+        "checkedSources": [
+          {
+            "url": "https://digital.th.gov.tw/app.php?act=getimg&file=021z-03-08/021z-03-08-0601.jpg",
+            "sha256": "bee3f0b50c0343e24ce0f646097c94b448a728e7c5f3b0e77f7086c0b62d1db8",
+            "locator": "印页559，1993-11第八次定期会席次表；原图研究转录，本轮未重取"
+          },
+          {
+            "url": "https://digital.th.gov.tw/app.php?act=getimg&file=021z-03-08/021z-03-08-0653.jpg",
+            "sha256": "2ad178c42f02c80f9f2234ce1441b47ab3d7e91a91f57d409d75a318469988f9",
+            "locator": "印页601，1994-02第十四次临时会席次表；原图研究转录，本轮未重取"
+          },
+          {
+            "url": "https://www.cycc.gov.tw/web/UnitStaff/UnitStaff.aspx?c0=3680&p0=1015",
+            "locator": "第三届1990-03-01至1994-02-28，官网21人名单；主聊天复阅"
+          }
+        ],
+        "decision": "1993-11与1994-02两期议事录各22席，出缺席与席次表一致，投票日夹在两期之间；候选人不在两期完整名册。主聊天复阅议会官网历届名单，21人均与研究转录相符，仅官网缺吕金山。原图链接本轮无法直接读取，使用蛋卷逐图转录及原件指纹；并非逐日任免清册。",
+        "acceptance": "候选键、原值、两区票数和既有19项身份对账；全量CI待运行。",
+        "evidenceReport": "sources/history-expansion/research/20261211-1994-chiayi-city-council-bracketing-rolls/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "state": "no_record",
+              "url": "https://vote.nccu.edu.tw/cec/cechead.asp",
+              "locator": "公开县市议员索引1998起，限此索引"
+            },
+            "taiwanvotes": {
+              "state": "unchecked"
+            },
+            "cec": {
+              "state": "unchecked"
+            }
+          },
+          "external": {
+            "rolls": {
+              "state": "record",
+              "url": "https://digital.th.gov.tw/app.php?act=getimg&file=021z-03-08/021z-03-08-0601.jpg",
+              "locator": "前后两期足额22席，研究转录",
+              "value": false,
+              "interpretation": "1993-11与1994-02两期议事录各22席，出缺席与席次表一致，投票日夹在两期之间；候选人不在两期完整名册。主聊天复阅议会官网历届名单，21人均与研究转录相符，仅官网缺吕金山。原图链接本轮无法直接读取，使用蛋卷逐图转录及原件指纹；并非逐日任免清册。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "rolls"
+            ],
+            "reason": "1993-11与1994-02两期议事录各22席，出缺席与席次表一致，投票日夹在两期之间；候选人不在两期完整名册。主聊天复阅议会官网历届名单，21人均与研究转录相符，仅官网缺吕金山。原图链接本轮无法直接读取，使用蛋卷逐图转录及原件指纹；并非逐日任免清册。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-11"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "fbf74c7bf31ad20820d67499",
+      "research": {
+        "checkedAt": "2026-12-11",
+        "state": "resolved",
+        "researchPRs": [
+          638
+        ],
+        "checkedSources": [
+          {
+            "url": "https://digital.th.gov.tw/app.php?act=getimg&file=021z-03-08/021z-03-08-0601.jpg",
+            "sha256": "bee3f0b50c0343e24ce0f646097c94b448a728e7c5f3b0e77f7086c0b62d1db8",
+            "locator": "印页559，1993-11第八次定期会席次表；原图研究转录，本轮未重取"
+          },
+          {
+            "url": "https://digital.th.gov.tw/app.php?act=getimg&file=021z-03-08/021z-03-08-0653.jpg",
+            "sha256": "2ad178c42f02c80f9f2234ce1441b47ab3d7e91a91f57d409d75a318469988f9",
+            "locator": "印页601，1994-02第十四次临时会席次表；原图研究转录，本轮未重取"
+          },
+          {
+            "url": "https://www.cycc.gov.tw/web/UnitStaff/UnitStaff.aspx?c0=3680&p0=1015",
+            "locator": "第三届1990-03-01至1994-02-28，官网21人名单；主聊天复阅"
+          }
+        ],
+        "decision": "1993-11与1994-02两期议事录各22席，出缺席与席次表一致，投票日夹在两期之间；候选人不在两期完整名册。主聊天复阅议会官网历届名单，21人均与研究转录相符，仅官网缺吕金山。原图链接本轮无法直接读取，使用蛋卷逐图转录及原件指纹；并非逐日任免清册。",
+        "acceptance": "候选键、原值、两区票数和既有19项身份对账；全量CI待运行。",
+        "evidenceReport": "sources/history-expansion/research/20261211-1994-chiayi-city-council-bracketing-rolls/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "state": "no_record",
+              "url": "https://vote.nccu.edu.tw/cec/cechead.asp",
+              "locator": "公开县市议员索引1998起，限此索引"
+            },
+            "taiwanvotes": {
+              "state": "unchecked"
+            },
+            "cec": {
+              "state": "unchecked"
+            }
+          },
+          "external": {
+            "rolls": {
+              "state": "record",
+              "url": "https://digital.th.gov.tw/app.php?act=getimg&file=021z-03-08/021z-03-08-0601.jpg",
+              "locator": "前后两期足额22席，研究转录",
+              "value": false,
+              "interpretation": "1993-11与1994-02两期议事录各22席，出缺席与席次表一致，投票日夹在两期之间；候选人不在两期完整名册。主聊天复阅议会官网历届名单，21人均与研究转录相符，仅官网缺吕金山。原图链接本轮无法直接读取，使用蛋卷逐图转录及原件指纹；并非逐日任免清册。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "rolls"
+            ],
+            "reason": "1993-11与1994-02两期议事录各22席，出缺席与席次表一致，投票日夹在两期之间；候选人不在两期完整名册。主聊天复阅议会官网历届名单，21人均与研究转录相符，仅官网缺吕金山。原图链接本轮无法直接读取，使用蛋卷逐图转录及原件指纹；并非逐日任免清册。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-11"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "6fd45570884da6c5772c25d2",
+      "research": {
+        "checkedAt": "2026-12-11",
+        "state": "resolved",
+        "researchPRs": [
+          638
+        ],
+        "checkedSources": [
+          {
+            "url": "https://digital.th.gov.tw/app.php?act=getimg&file=021z-03-08/021z-03-08-0601.jpg",
+            "sha256": "bee3f0b50c0343e24ce0f646097c94b448a728e7c5f3b0e77f7086c0b62d1db8",
+            "locator": "印页559，1993-11第八次定期会席次表；原图研究转录，本轮未重取"
+          },
+          {
+            "url": "https://digital.th.gov.tw/app.php?act=getimg&file=021z-03-08/021z-03-08-0653.jpg",
+            "sha256": "2ad178c42f02c80f9f2234ce1441b47ab3d7e91a91f57d409d75a318469988f9",
+            "locator": "印页601，1994-02第十四次临时会席次表；原图研究转录，本轮未重取"
+          },
+          {
+            "url": "https://www.cycc.gov.tw/web/UnitStaff/UnitStaff.aspx?c0=3680&p0=1015",
+            "locator": "第三届1990-03-01至1994-02-28，官网21人名单；主聊天复阅"
+          }
+        ],
+        "decision": "1993-11与1994-02两期议事录各22席，出缺席与席次表一致，投票日夹在两期之间；候选人不在两期完整名册。主聊天复阅议会官网历届名单，21人均与研究转录相符，仅官网缺吕金山。原图链接本轮无法直接读取，使用蛋卷逐图转录及原件指纹；并非逐日任免清册。",
+        "acceptance": "候选键、原值、两区票数和既有19项身份对账；全量CI待运行。",
+        "evidenceReport": "sources/history-expansion/research/20261211-1994-chiayi-city-council-bracketing-rolls/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "state": "no_record",
+              "url": "https://vote.nccu.edu.tw/cec/cechead.asp",
+              "locator": "公开县市议员索引1998起，限此索引"
+            },
+            "taiwanvotes": {
+              "state": "unchecked"
+            },
+            "cec": {
+              "state": "unchecked"
+            }
+          },
+          "external": {
+            "rolls": {
+              "state": "record",
+              "url": "https://digital.th.gov.tw/app.php?act=getimg&file=021z-03-08/021z-03-08-0601.jpg",
+              "locator": "前后两期足额22席，研究转录",
+              "value": false,
+              "interpretation": "1993-11与1994-02两期议事录各22席，出缺席与席次表一致，投票日夹在两期之间；候选人不在两期完整名册。主聊天复阅议会官网历届名单，21人均与研究转录相符，仅官网缺吕金山。原图链接本轮无法直接读取，使用蛋卷逐图转录及原件指纹；并非逐日任免清册。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "rolls"
+            ],
+            "reason": "1993-11与1994-02两期议事录各22席，出缺席与席次表一致，投票日夹在两期之间；候选人不在两期完整名册。主聊天复阅议会官网历届名单，21人均与研究转录相符，仅官网缺吕金山。原图链接本轮无法直接读取，使用蛋卷逐图转录及原件指纹；并非逐日任免清册。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-11"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "a7ee24d872805eab5e500439",
+      "research": {
+        "checkedAt": "2026-12-11",
+        "state": "resolved",
+        "researchPRs": [
+          638
+        ],
+        "checkedSources": [
+          {
+            "url": "https://digital.th.gov.tw/app.php?act=getimg&file=021z-03-08/021z-03-08-0601.jpg",
+            "sha256": "bee3f0b50c0343e24ce0f646097c94b448a728e7c5f3b0e77f7086c0b62d1db8",
+            "locator": "印页559，1993-11第八次定期会席次表；原图研究转录，本轮未重取"
+          },
+          {
+            "url": "https://digital.th.gov.tw/app.php?act=getimg&file=021z-03-08/021z-03-08-0653.jpg",
+            "sha256": "2ad178c42f02c80f9f2234ce1441b47ab3d7e91a91f57d409d75a318469988f9",
+            "locator": "印页601，1994-02第十四次临时会席次表；原图研究转录，本轮未重取"
+          },
+          {
+            "url": "https://www.cycc.gov.tw/web/UnitStaff/UnitStaff.aspx?c0=3680&p0=1015",
+            "locator": "第三届1990-03-01至1994-02-28，官网21人名单；主聊天复阅"
+          }
+        ],
+        "decision": "1993-11与1994-02两期议事录各22席，出缺席与席次表一致，投票日夹在两期之间；候选人不在两期完整名册。主聊天复阅议会官网历届名单，21人均与研究转录相符，仅官网缺吕金山。原图链接本轮无法直接读取，使用蛋卷逐图转录及原件指纹；并非逐日任免清册。",
+        "acceptance": "候选键、原值、两区票数和既有19项身份对账；全量CI待运行。",
+        "evidenceReport": "sources/history-expansion/research/20261211-1994-chiayi-city-council-bracketing-rolls/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "state": "no_record",
+              "url": "https://vote.nccu.edu.tw/cec/cechead.asp",
+              "locator": "公开县市议员索引1998起，限此索引"
+            },
+            "taiwanvotes": {
+              "state": "unchecked"
+            },
+            "cec": {
+              "state": "unchecked"
+            }
+          },
+          "external": {
+            "rolls": {
+              "state": "record",
+              "url": "https://digital.th.gov.tw/app.php?act=getimg&file=021z-03-08/021z-03-08-0601.jpg",
+              "locator": "前后两期足额22席，研究转录",
+              "value": false,
+              "interpretation": "1993-11与1994-02两期议事录各22席，出缺席与席次表一致，投票日夹在两期之间；候选人不在两期完整名册。主聊天复阅议会官网历届名单，21人均与研究转录相符，仅官网缺吕金山。原图链接本轮无法直接读取，使用蛋卷逐图转录及原件指纹；并非逐日任免清册。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "rolls"
+            ],
+            "reason": "1993-11与1994-02两期议事录各22席，出缺席与席次表一致，投票日夹在两期之间；候选人不在两期完整名册。主聊天复阅议会官网历届名单，21人均与研究转录相符，仅官网缺吕金山。原图链接本轮无法直接读取，使用蛋卷逐图转录及原件指纹；并非逐日任免清册。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-11"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "76bbed328a97fb22b51d4462",
+      "research": {
+        "checkedAt": "2026-12-11",
+        "state": "resolved",
+        "researchPRs": [
+          638
+        ],
+        "checkedSources": [
+          {
+            "url": "https://digital.th.gov.tw/app.php?act=getimg&file=021z-03-08/021z-03-08-0601.jpg",
+            "sha256": "bee3f0b50c0343e24ce0f646097c94b448a728e7c5f3b0e77f7086c0b62d1db8",
+            "locator": "印页559，1993-11第八次定期会席次表；原图研究转录，本轮未重取"
+          },
+          {
+            "url": "https://digital.th.gov.tw/app.php?act=getimg&file=021z-03-08/021z-03-08-0653.jpg",
+            "sha256": "2ad178c42f02c80f9f2234ce1441b47ab3d7e91a91f57d409d75a318469988f9",
+            "locator": "印页601，1994-02第十四次临时会席次表；原图研究转录，本轮未重取"
+          },
+          {
+            "url": "https://www.cycc.gov.tw/web/UnitStaff/UnitStaff.aspx?c0=3680&p0=1015",
+            "locator": "第三届1990-03-01至1994-02-28，官网21人名单；主聊天复阅"
+          }
+        ],
+        "decision": "1993-11与1994-02两期议事录各22席，出缺席与席次表一致，投票日夹在两期之间；候选人不在两期完整名册。主聊天复阅议会官网历届名单，21人均与研究转录相符，仅官网缺吕金山。原图链接本轮无法直接读取，使用蛋卷逐图转录及原件指纹；并非逐日任免清册。",
+        "acceptance": "候选键、原值、两区票数和既有19项身份对账；全量CI待运行。",
+        "evidenceReport": "sources/history-expansion/research/20261211-1994-chiayi-city-council-bracketing-rolls/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "state": "no_record",
+              "url": "https://vote.nccu.edu.tw/cec/cechead.asp",
+              "locator": "公开县市议员索引1998起，限此索引"
+            },
+            "taiwanvotes": {
+              "state": "unchecked"
+            },
+            "cec": {
+              "state": "unchecked"
+            }
+          },
+          "external": {
+            "rolls": {
+              "state": "record",
+              "url": "https://digital.th.gov.tw/app.php?act=getimg&file=021z-03-08/021z-03-08-0601.jpg",
+              "locator": "前后两期足额22席，研究转录",
+              "value": false,
+              "interpretation": "1993-11与1994-02两期议事录各22席，出缺席与席次表一致，投票日夹在两期之间；候选人不在两期完整名册。主聊天复阅议会官网历届名单，21人均与研究转录相符，仅官网缺吕金山。原图链接本轮无法直接读取，使用蛋卷逐图转录及原件指纹；并非逐日任免清册。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "rolls"
+            ],
+            "reason": "1993-11与1994-02两期议事录各22席，出缺席与席次表一致，投票日夹在两期之间；候选人不在两期完整名册。主聊天复阅议会官网历届名单，21人均与研究转录相符，仅官网缺吕金山。原图链接本轮无法直接读取，使用蛋卷逐图转录及原件指纹；并非逐日任免清册。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-11"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "4cfe3c2810e06066ceb1e2b2",
+      "research": {
+        "checkedAt": "2026-12-11",
+        "state": "resolved",
+        "researchPRs": [
+          638
+        ],
+        "checkedSources": [
+          {
+            "url": "https://digital.th.gov.tw/app.php?act=getimg&file=021z-03-08/021z-03-08-0601.jpg",
+            "sha256": "bee3f0b50c0343e24ce0f646097c94b448a728e7c5f3b0e77f7086c0b62d1db8",
+            "locator": "印页559，1993-11第八次定期会席次表；原图研究转录，本轮未重取"
+          },
+          {
+            "url": "https://digital.th.gov.tw/app.php?act=getimg&file=021z-03-08/021z-03-08-0653.jpg",
+            "sha256": "2ad178c42f02c80f9f2234ce1441b47ab3d7e91a91f57d409d75a318469988f9",
+            "locator": "印页601，1994-02第十四次临时会席次表；原图研究转录，本轮未重取"
+          },
+          {
+            "url": "https://www.cycc.gov.tw/web/UnitStaff/UnitStaff.aspx?c0=3680&p0=1015",
+            "locator": "第三届1990-03-01至1994-02-28，官网21人名单；主聊天复阅"
+          }
+        ],
+        "decision": "1993-11与1994-02两期议事录各22席，出缺席与席次表一致，投票日夹在两期之间；候选人不在两期完整名册。主聊天复阅议会官网历届名单，21人均与研究转录相符，仅官网缺吕金山。原图链接本轮无法直接读取，使用蛋卷逐图转录及原件指纹；并非逐日任免清册。",
+        "acceptance": "候选键、原值、两区票数和既有19项身份对账；全量CI待运行。",
+        "evidenceReport": "sources/history-expansion/research/20261211-1994-chiayi-city-council-bracketing-rolls/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "state": "no_record",
+              "url": "https://vote.nccu.edu.tw/cec/cechead.asp",
+              "locator": "公开县市议员索引1998起，限此索引"
+            },
+            "taiwanvotes": {
+              "state": "unchecked"
+            },
+            "cec": {
+              "state": "unchecked"
+            }
+          },
+          "external": {
+            "rolls": {
+              "state": "record",
+              "url": "https://digital.th.gov.tw/app.php?act=getimg&file=021z-03-08/021z-03-08-0601.jpg",
+              "locator": "前后两期足额22席，研究转录",
+              "value": false,
+              "interpretation": "1993-11与1994-02两期议事录各22席，出缺席与席次表一致，投票日夹在两期之间；候选人不在两期完整名册。主聊天复阅议会官网历届名单，21人均与研究转录相符，仅官网缺吕金山。原图链接本轮无法直接读取，使用蛋卷逐图转录及原件指纹；并非逐日任免清册。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "rolls"
+            ],
+            "reason": "1993-11与1994-02两期议事录各22席，出缺席与席次表一致，投票日夹在两期之间；候选人不在两期完整名册。主聊天复阅议会官网历届名单，21人均与研究转录相符，仅官网缺吕金山。原图链接本轮无法直接读取，使用蛋卷逐图转录及原件指纹；并非逐日任免清册。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-11"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "9f7b11ca4d8e098e2aa3ba56",
+      "research": {
+        "checkedAt": "2026-12-11",
+        "state": "resolved",
+        "researchPRs": [
+          638
+        ],
+        "checkedSources": [
+          {
+            "url": "https://digital.th.gov.tw/app.php?act=getimg&file=021z-03-08/021z-03-08-0601.jpg",
+            "sha256": "bee3f0b50c0343e24ce0f646097c94b448a728e7c5f3b0e77f7086c0b62d1db8",
+            "locator": "印页559，1993-11第八次定期会席次表；原图研究转录，本轮未重取"
+          },
+          {
+            "url": "https://digital.th.gov.tw/app.php?act=getimg&file=021z-03-08/021z-03-08-0653.jpg",
+            "sha256": "2ad178c42f02c80f9f2234ce1441b47ab3d7e91a91f57d409d75a318469988f9",
+            "locator": "印页601，1994-02第十四次临时会席次表；原图研究转录，本轮未重取"
+          },
+          {
+            "url": "https://www.cycc.gov.tw/web/UnitStaff/UnitStaff.aspx?c0=3680&p0=1015",
+            "locator": "第三届1990-03-01至1994-02-28，官网21人名单；主聊天复阅"
+          }
+        ],
+        "decision": "1993-11与1994-02两期议事录各22席，出缺席与席次表一致，投票日夹在两期之间；候选人不在两期完整名册。主聊天复阅议会官网历届名单，21人均与研究转录相符，仅官网缺吕金山。原图链接本轮无法直接读取，使用蛋卷逐图转录及原件指纹；并非逐日任免清册。",
+        "acceptance": "候选键、原值、两区票数和既有19项身份对账；全量CI待运行。",
+        "evidenceReport": "sources/history-expansion/research/20261211-1994-chiayi-city-council-bracketing-rolls/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "state": "no_record",
+              "url": "https://vote.nccu.edu.tw/cec/cechead.asp",
+              "locator": "公开县市议员索引1998起，限此索引"
+            },
+            "taiwanvotes": {
+              "state": "unchecked"
+            },
+            "cec": {
+              "state": "unchecked"
+            }
+          },
+          "external": {
+            "rolls": {
+              "state": "record",
+              "url": "https://digital.th.gov.tw/app.php?act=getimg&file=021z-03-08/021z-03-08-0601.jpg",
+              "locator": "前后两期足额22席，研究转录",
+              "value": false,
+              "interpretation": "1993-11与1994-02两期议事录各22席，出缺席与席次表一致，投票日夹在两期之间；候选人不在两期完整名册。主聊天复阅议会官网历届名单，21人均与研究转录相符，仅官网缺吕金山。原图链接本轮无法直接读取，使用蛋卷逐图转录及原件指纹；并非逐日任免清册。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "rolls"
+            ],
+            "reason": "1993-11与1994-02两期议事录各22席，出缺席与席次表一致，投票日夹在两期之间；候选人不在两期完整名册。主聊天复阅议会官网历届名单，21人均与研究转录相符，仅官网缺吕金山。原图链接本轮无法直接读取，使用蛋卷逐图转录及原件指纹；并非逐日任免清册。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-11"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "70b1626ef6a4da82167ffd46",
+      "research": {
+        "checkedAt": "2026-12-11",
+        "state": "resolved",
+        "researchPRs": [
+          638
+        ],
+        "checkedSources": [
+          {
+            "url": "https://digital.th.gov.tw/app.php?act=getimg&file=021z-03-08/021z-03-08-0601.jpg",
+            "sha256": "bee3f0b50c0343e24ce0f646097c94b448a728e7c5f3b0e77f7086c0b62d1db8",
+            "locator": "印页559，1993-11第八次定期会席次表；原图研究转录，本轮未重取"
+          },
+          {
+            "url": "https://digital.th.gov.tw/app.php?act=getimg&file=021z-03-08/021z-03-08-0653.jpg",
+            "sha256": "2ad178c42f02c80f9f2234ce1441b47ab3d7e91a91f57d409d75a318469988f9",
+            "locator": "印页601，1994-02第十四次临时会席次表；原图研究转录，本轮未重取"
+          },
+          {
+            "url": "https://www.cycc.gov.tw/web/UnitStaff/UnitStaff.aspx?c0=3680&p0=1015",
+            "locator": "第三届1990-03-01至1994-02-28，官网21人名单；主聊天复阅"
+          }
+        ],
+        "decision": "1993-11与1994-02两期议事录各22席，出缺席与席次表一致，投票日夹在两期之间；候选人不在两期完整名册。主聊天复阅议会官网历届名单，21人均与研究转录相符，仅官网缺吕金山。原图链接本轮无法直接读取，使用蛋卷逐图转录及原件指纹；并非逐日任免清册。",
+        "acceptance": "候选键、原值、两区票数和既有19项身份对账；全量CI待运行。",
+        "evidenceReport": "sources/history-expansion/research/20261211-1994-chiayi-city-council-bracketing-rolls/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "state": "no_record",
+              "url": "https://vote.nccu.edu.tw/cec/cechead.asp",
+              "locator": "公开县市议员索引1998起，限此索引"
+            },
+            "taiwanvotes": {
+              "state": "unchecked"
+            },
+            "cec": {
+              "state": "unchecked"
+            }
+          },
+          "external": {
+            "rolls": {
+              "state": "record",
+              "url": "https://digital.th.gov.tw/app.php?act=getimg&file=021z-03-08/021z-03-08-0601.jpg",
+              "locator": "前后两期足额22席，研究转录",
+              "value": false,
+              "interpretation": "1993-11与1994-02两期议事录各22席，出缺席与席次表一致，投票日夹在两期之间；候选人不在两期完整名册。主聊天复阅议会官网历届名单，21人均与研究转录相符，仅官网缺吕金山。原图链接本轮无法直接读取，使用蛋卷逐图转录及原件指纹；并非逐日任免清册。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "rolls"
+            ],
+            "reason": "1993-11与1994-02两期议事录各22席，出缺席与席次表一致，投票日夹在两期之间；候选人不在两期完整名册。主聊天复阅议会官网历届名单，21人均与研究转录相符，仅官网缺吕金山。原图链接本轮无法直接读取，使用蛋卷逐图转录及原件指纹；并非逐日任免清册。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-11"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "54bffbcf2857f0dab5c1f54d",
+      "research": {
+        "checkedAt": "2026-12-11",
+        "state": "resolved",
+        "researchPRs": [
+          638
+        ],
+        "checkedSources": [
+          {
+            "url": "https://digital.th.gov.tw/app.php?act=getimg&file=021z-03-08/021z-03-08-0601.jpg",
+            "sha256": "bee3f0b50c0343e24ce0f646097c94b448a728e7c5f3b0e77f7086c0b62d1db8",
+            "locator": "印页559，1993-11第八次定期会席次表；原图研究转录，本轮未重取"
+          },
+          {
+            "url": "https://digital.th.gov.tw/app.php?act=getimg&file=021z-03-08/021z-03-08-0653.jpg",
+            "sha256": "2ad178c42f02c80f9f2234ce1441b47ab3d7e91a91f57d409d75a318469988f9",
+            "locator": "印页601，1994-02第十四次临时会席次表；原图研究转录，本轮未重取"
+          },
+          {
+            "url": "https://www.cycc.gov.tw/web/UnitStaff/UnitStaff.aspx?c0=3680&p0=1015",
+            "locator": "第三届1990-03-01至1994-02-28，官网21人名单；主聊天复阅"
+          }
+        ],
+        "decision": "1993-11与1994-02两期议事录各22席，出缺席与席次表一致，投票日夹在两期之间；候选人不在两期完整名册。主聊天复阅议会官网历届名单，21人均与研究转录相符，仅官网缺吕金山。原图链接本轮无法直接读取，使用蛋卷逐图转录及原件指纹；并非逐日任免清册。",
+        "acceptance": "候选键、原值、两区票数和既有19项身份对账；全量CI待运行。",
+        "evidenceReport": "sources/history-expansion/research/20261211-1994-chiayi-city-council-bracketing-rolls/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "state": "no_record",
+              "url": "https://vote.nccu.edu.tw/cec/cechead.asp",
+              "locator": "公开县市议员索引1998起，限此索引"
+            },
+            "taiwanvotes": {
+              "state": "unchecked"
+            },
+            "cec": {
+              "state": "unchecked"
+            }
+          },
+          "external": {
+            "rolls": {
+              "state": "record",
+              "url": "https://digital.th.gov.tw/app.php?act=getimg&file=021z-03-08/021z-03-08-0601.jpg",
+              "locator": "前后两期足额22席，研究转录",
+              "value": false,
+              "interpretation": "1993-11与1994-02两期议事录各22席，出缺席与席次表一致，投票日夹在两期之间；候选人不在两期完整名册。主聊天复阅议会官网历届名单，21人均与研究转录相符，仅官网缺吕金山。原图链接本轮无法直接读取，使用蛋卷逐图转录及原件指纹；并非逐日任免清册。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "rolls"
+            ],
+            "reason": "1993-11与1994-02两期议事录各22席，出缺席与席次表一致，投票日夹在两期之间；候选人不在两期完整名册。主聊天复阅议会官网历届名单，21人均与研究转录相符，仅官网缺吕金山。原图链接本轮无法直接读取，使用蛋卷逐图转录及原件指纹；并非逐日任免清册。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-11"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "9941127549054150add64800",
+      "research": {
+        "checkedAt": "2026-12-11",
+        "state": "resolved",
+        "researchPRs": [
+          638
+        ],
+        "checkedSources": [
+          {
+            "url": "https://digital.th.gov.tw/app.php?act=getimg&file=021z-03-08/021z-03-08-0601.jpg",
+            "sha256": "bee3f0b50c0343e24ce0f646097c94b448a728e7c5f3b0e77f7086c0b62d1db8",
+            "locator": "印页559，1993-11第八次定期会席次表；原图研究转录，本轮未重取"
+          },
+          {
+            "url": "https://digital.th.gov.tw/app.php?act=getimg&file=021z-03-08/021z-03-08-0653.jpg",
+            "sha256": "2ad178c42f02c80f9f2234ce1441b47ab3d7e91a91f57d409d75a318469988f9",
+            "locator": "印页601，1994-02第十四次临时会席次表；原图研究转录，本轮未重取"
+          },
+          {
+            "url": "https://www.cycc.gov.tw/web/UnitStaff/UnitStaff.aspx?c0=3680&p0=1015",
+            "locator": "第三届1990-03-01至1994-02-28，官网21人名单；主聊天复阅"
+          }
+        ],
+        "decision": "1993-11与1994-02两期议事录各22席，出缺席与席次表一致，投票日夹在两期之间；候选人不在两期完整名册。主聊天复阅议会官网历届名单，21人均与研究转录相符，仅官网缺吕金山。原图链接本轮无法直接读取，使用蛋卷逐图转录及原件指纹；并非逐日任免清册。",
+        "acceptance": "候选键、原值、两区票数和既有19项身份对账；全量CI待运行。",
+        "evidenceReport": "sources/history-expansion/research/20261211-1994-chiayi-city-council-bracketing-rolls/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "state": "no_record",
+              "url": "https://vote.nccu.edu.tw/cec/cechead.asp",
+              "locator": "公开县市议员索引1998起，限此索引"
+            },
+            "taiwanvotes": {
+              "state": "unchecked"
+            },
+            "cec": {
+              "state": "unchecked"
+            }
+          },
+          "external": {
+            "rolls": {
+              "state": "record",
+              "url": "https://digital.th.gov.tw/app.php?act=getimg&file=021z-03-08/021z-03-08-0601.jpg",
+              "locator": "前后两期足额22席，研究转录",
+              "value": false,
+              "interpretation": "1993-11与1994-02两期议事录各22席，出缺席与席次表一致，投票日夹在两期之间；候选人不在两期完整名册。主聊天复阅议会官网历届名单，21人均与研究转录相符，仅官网缺吕金山。原图链接本轮无法直接读取，使用蛋卷逐图转录及原件指纹；并非逐日任免清册。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "rolls"
+            ],
+            "reason": "1993-11与1994-02两期议事录各22席，出缺席与席次表一致，投票日夹在两期之间；候选人不在两期完整名册。主聊天复阅议会官网历届名单，21人均与研究转录相符，仅官网缺吕金山。原图链接本轮无法直接读取，使用蛋卷逐图转录及原件指纹；并非逐日任免清册。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-11"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "559ddd250a5fdd4244db1ee3",
+      "research": {
+        "checkedAt": "2026-12-11",
+        "state": "resolved",
+        "researchPRs": [
+          638
+        ],
+        "checkedSources": [
+          {
+            "url": "https://digital.th.gov.tw/app.php?act=getimg&file=021z-03-08/021z-03-08-0601.jpg",
+            "sha256": "bee3f0b50c0343e24ce0f646097c94b448a728e7c5f3b0e77f7086c0b62d1db8",
+            "locator": "印页559，1993-11第八次定期会席次表；原图研究转录，本轮未重取"
+          },
+          {
+            "url": "https://digital.th.gov.tw/app.php?act=getimg&file=021z-03-08/021z-03-08-0653.jpg",
+            "sha256": "2ad178c42f02c80f9f2234ce1441b47ab3d7e91a91f57d409d75a318469988f9",
+            "locator": "印页601，1994-02第十四次临时会席次表；原图研究转录，本轮未重取"
+          },
+          {
+            "url": "https://www.cycc.gov.tw/web/UnitStaff/UnitStaff.aspx?c0=3680&p0=1015",
+            "locator": "第三届1990-03-01至1994-02-28，官网21人名单；主聊天复阅"
+          }
+        ],
+        "decision": "1993-11与1994-02两期议事录各22席，出缺席与席次表一致，投票日夹在两期之间；候选人不在两期完整名册。主聊天复阅议会官网历届名单，21人均与研究转录相符，仅官网缺吕金山。原图链接本轮无法直接读取，使用蛋卷逐图转录及原件指纹；并非逐日任免清册。",
+        "acceptance": "候选键、原值、两区票数和既有19项身份对账；全量CI待运行。",
+        "evidenceReport": "sources/history-expansion/research/20261211-1994-chiayi-city-council-bracketing-rolls/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "state": "no_record",
+              "url": "https://vote.nccu.edu.tw/cec/cechead.asp",
+              "locator": "公开县市议员索引1998起，限此索引"
+            },
+            "taiwanvotes": {
+              "state": "unchecked"
+            },
+            "cec": {
+              "state": "unchecked"
+            }
+          },
+          "external": {
+            "rolls": {
+              "state": "record",
+              "url": "https://digital.th.gov.tw/app.php?act=getimg&file=021z-03-08/021z-03-08-0601.jpg",
+              "locator": "前后两期足额22席，研究转录",
+              "value": false,
+              "interpretation": "1993-11与1994-02两期议事录各22席，出缺席与席次表一致，投票日夹在两期之间；候选人不在两期完整名册。主聊天复阅议会官网历届名单，21人均与研究转录相符，仅官网缺吕金山。原图链接本轮无法直接读取，使用蛋卷逐图转录及原件指纹；并非逐日任免清册。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "rolls"
+            ],
+            "reason": "1993-11与1994-02两期议事录各22席，出缺席与席次表一致，投票日夹在两期之间；候选人不在两期完整名册。主聊天复阅议会官网历届名单，21人均与研究转录相符，仅官网缺吕金山。原图链接本轮无法直接读取，使用蛋卷逐图转录及原件指纹；并非逐日任免清册。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-11"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "e19c0c9c56a18b0dff7b49f8",
+      "research": {
+        "checkedAt": "2026-12-11",
+        "state": "resolved",
+        "researchPRs": [
+          638
+        ],
+        "checkedSources": [
+          {
+            "url": "https://digital.th.gov.tw/app.php?act=getimg&file=021z-03-08/021z-03-08-0601.jpg",
+            "sha256": "bee3f0b50c0343e24ce0f646097c94b448a728e7c5f3b0e77f7086c0b62d1db8",
+            "locator": "印页559，1993-11第八次定期会席次表；原图研究转录，本轮未重取"
+          },
+          {
+            "url": "https://digital.th.gov.tw/app.php?act=getimg&file=021z-03-08/021z-03-08-0653.jpg",
+            "sha256": "2ad178c42f02c80f9f2234ce1441b47ab3d7e91a91f57d409d75a318469988f9",
+            "locator": "印页601，1994-02第十四次临时会席次表；原图研究转录，本轮未重取"
+          },
+          {
+            "url": "https://www.cycc.gov.tw/web/UnitStaff/UnitStaff.aspx?c0=3680&p0=1015",
+            "locator": "第三届1990-03-01至1994-02-28，官网21人名单；主聊天复阅"
+          }
+        ],
+        "decision": "1993-11与1994-02两期议事录各22席，出缺席与席次表一致，投票日夹在两期之间；候选人不在两期完整名册。主聊天复阅议会官网历届名单，21人均与研究转录相符，仅官网缺吕金山。原图链接本轮无法直接读取，使用蛋卷逐图转录及原件指纹；并非逐日任免清册。",
+        "acceptance": "候选键、原值、两区票数和既有19项身份对账；全量CI待运行。",
+        "evidenceReport": "sources/history-expansion/research/20261211-1994-chiayi-city-council-bracketing-rolls/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "state": "no_record",
+              "url": "https://vote.nccu.edu.tw/cec/cechead.asp",
+              "locator": "公开县市议员索引1998起，限此索引"
+            },
+            "taiwanvotes": {
+              "state": "unchecked"
+            },
+            "cec": {
+              "state": "unchecked"
+            }
+          },
+          "external": {
+            "rolls": {
+              "state": "record",
+              "url": "https://digital.th.gov.tw/app.php?act=getimg&file=021z-03-08/021z-03-08-0601.jpg",
+              "locator": "前后两期足额22席，研究转录",
+              "value": false,
+              "interpretation": "1993-11与1994-02两期议事录各22席，出缺席与席次表一致，投票日夹在两期之间；候选人不在两期完整名册。主聊天复阅议会官网历届名单，21人均与研究转录相符，仅官网缺吕金山。原图链接本轮无法直接读取，使用蛋卷逐图转录及原件指纹；并非逐日任免清册。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "rolls"
+            ],
+            "reason": "1993-11与1994-02两期议事录各22席，出缺席与席次表一致，投票日夹在两期之间；候选人不在两期完整名册。主聊天复阅议会官网历届名单，21人均与研究转录相符，仅官网缺吕金山。原图链接本轮无法直接读取，使用蛋卷逐图转录及原件指纹；并非逐日任免清册。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-11"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "c15623970b23723807a04ab8",
+      "research": {
+        "checkedAt": "2026-12-11",
+        "state": "resolved",
+        "researchPRs": [
+          638
+        ],
+        "checkedSources": [
+          {
+            "url": "https://digital.th.gov.tw/app.php?act=getimg&file=021z-03-08/021z-03-08-0601.jpg",
+            "sha256": "bee3f0b50c0343e24ce0f646097c94b448a728e7c5f3b0e77f7086c0b62d1db8",
+            "locator": "印页559，1993-11第八次定期会席次表；原图研究转录，本轮未重取"
+          },
+          {
+            "url": "https://digital.th.gov.tw/app.php?act=getimg&file=021z-03-08/021z-03-08-0653.jpg",
+            "sha256": "2ad178c42f02c80f9f2234ce1441b47ab3d7e91a91f57d409d75a318469988f9",
+            "locator": "印页601，1994-02第十四次临时会席次表；原图研究转录，本轮未重取"
+          },
+          {
+            "url": "https://www.cycc.gov.tw/web/UnitStaff/UnitStaff.aspx?c0=3680&p0=1015",
+            "locator": "第三届1990-03-01至1994-02-28，官网21人名单；主聊天复阅"
+          }
+        ],
+        "decision": "1993-11与1994-02两期议事录各22席，出缺席与席次表一致，投票日夹在两期之间；候选人不在两期完整名册。主聊天复阅议会官网历届名单，21人均与研究转录相符，仅官网缺吕金山。原图链接本轮无法直接读取，使用蛋卷逐图转录及原件指纹；并非逐日任免清册。",
+        "acceptance": "候选键、原值、两区票数和既有19项身份对账；全量CI待运行。",
+        "evidenceReport": "sources/history-expansion/research/20261211-1994-chiayi-city-council-bracketing-rolls/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "state": "no_record",
+              "url": "https://vote.nccu.edu.tw/cec/cechead.asp",
+              "locator": "公开县市议员索引1998起，限此索引"
+            },
+            "taiwanvotes": {
+              "state": "unchecked"
+            },
+            "cec": {
+              "state": "unchecked"
+            }
+          },
+          "external": {
+            "rolls": {
+              "state": "record",
+              "url": "https://digital.th.gov.tw/app.php?act=getimg&file=021z-03-08/021z-03-08-0601.jpg",
+              "locator": "前后两期足额22席，研究转录",
+              "value": false,
+              "interpretation": "1993-11与1994-02两期议事录各22席，出缺席与席次表一致，投票日夹在两期之间；候选人不在两期完整名册。主聊天复阅议会官网历届名单，21人均与研究转录相符，仅官网缺吕金山。原图链接本轮无法直接读取，使用蛋卷逐图转录及原件指纹；并非逐日任免清册。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "rolls"
+            ],
+            "reason": "1993-11与1994-02两期议事录各22席，出缺席与席次表一致，投票日夹在两期之间；候选人不在两期完整名册。主聊天复阅议会官网历届名单，21人均与研究转录相符，仅官网缺吕金山。原图链接本轮无法直接读取，使用蛋卷逐图转录及原件指纹；并非逐日任免清册。",
+            "reviewer": "Chat",
+            "reviewedAt": "2026-12-11"
+          }
+        }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "e5376f39d87047f771fbc705",
+      "research": {
+        "checkedAt": "2026-12-11",
+        "state": "resolved",
+        "researchPRs": [
+          638
+        ],
+        "checkedSources": [
+          {
+            "url": "https://digital.th.gov.tw/app.php?act=getimg&file=021z-03-08/021z-03-08-0601.jpg",
+            "sha256": "bee3f0b50c0343e24ce0f646097c94b448a728e7c5f3b0e77f7086c0b62d1db8",
+            "locator": "印页559，1993-11第八次定期会席次表；原图研究转录，本轮未重取"
+          },
+          {
+            "url": "https://digital.th.gov.tw/app.php?act=getimg&file=021z-03-08/021z-03-08-0653.jpg",
+            "sha256": "2ad178c42f02c80f9f2234ce1441b47ab3d7e91a91f57d409d75a318469988f9",
+            "locator": "印页601，1994-02第十四次临时会席次表；原图研究转录，本轮未重取"
+          },
+          {
+            "url": "https://www.cycc.gov.tw/web/UnitStaff/UnitStaff.aspx?c0=3680&p0=1015",
+            "locator": "第三届1990-03-01至1994-02-28，官网21人名单；主聊天复阅"
+          }
+        ],
+        "decision": "1993-11与1994-02两期议事录各22席，出缺席与席次表一致，投票日夹在两期之间；候选人不在两期完整名册。主聊天复阅议会官网历届名单，21人均与研究转录相符，仅官网缺吕金山。原图链接本轮无法直接读取，使用蛋卷逐图转录及原件指纹；并非逐日任免清册。",
+        "acceptance": "候选键、原值、两区票数和既有19项身份对账；全量CI待运行。",
+        "evidenceReport": "sources/history-expansion/research/20261211-1994-chiayi-city-council-bracketing-rolls/evidence.json",
+        "sourceReview": {
+          "primary": {
+            "nccu": {
+              "state": "no_record",
+              "url": "https://vote.nccu.edu.tw/cec/cechead.asp",
+              "locator": "公开县市议员索引1998起，限此索引"
+            },
+            "taiwanvotes": {
+              "state": "unchecked"
+            },
+            "cec": {
+              "state": "unchecked"
+            }
+          },
+          "external": {
+            "rolls": {
+              "state": "record",
+              "url": "https://digital.th.gov.tw/app.php?act=getimg&file=021z-03-08/021z-03-08-0601.jpg",
+              "locator": "前后两期足额22席，研究转录",
+              "value": false,
+              "interpretation": "1993-11与1994-02两期议事录各22席，出缺席与席次表一致，投票日夹在两期之间；候选人不在两期完整名册。主聊天复阅议会官网历届名单，21人均与研究转录相符，仅官网缺吕金山。原图链接本轮无法直接读取，使用蛋卷逐图转录及原件指纹；并非逐日任免清册。"
+            }
+          },
+          "adjudication": {
+            "value": false,
+            "evidenceIds": [
+              "rolls"
+            ],
+            "reason": "1993-11与1994-02两期议事录各22席，出缺席与席次表一致，投票日夹在两期之间；候选人不在两期完整名册。主聊天复阅议会官网历届名单，21人均与研究转录相符，仅官网缺吕金山。原图链接本轮无法直接读取，使用蛋卷逐图转录及原件指纹；并非逐日任免清册。",
             "reviewer": "Chat",
             "reviewedAt": "2026-12-11"
           }
