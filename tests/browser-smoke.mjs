@@ -5099,8 +5099,11 @@ test('Mobile canvas legend is readable below the map, with no duplicate or chang
   await page.waitForFunction(()=>{const text=document.querySelector('#mapRailLegend #legend text');return text&&Number(text.getAttribute('font-size'))>=16&&text.getScreenCTM()?.a*Number(text.getAttribute('font-size'))>=14});
   const result=await page.evaluate(()=>{
    const legend=document.getElementById('legend'),rail=document.getElementById('mapDataRail'),canvas=document.getElementById('canvas'),text=legend.querySelector('text'),box=rail.getBoundingClientRect(),map=canvas.getBoundingClientRect();
+   // Capture screen geometry before export: preparedExportSvg rebuilds the legend
+   // and strips its DOM id from the cloned export group.
+   const screen={count:document.querySelectorAll('#legend').length,font:Number(text.getAttribute('font-size'))*text.getScreenCTM().a,below:box.top>=map.bottom-1,insideViewport:box.right<=innerWidth+1};
    const exportDoc=new DOMParser().parseFromString(preparedExportSvg(),'image/svg+xml');
-   return {count:document.querySelectorAll('#legend').length,font:Number(text.getAttribute('font-size'))*text.getScreenCTM().a,below:box.top>=map.bottom-1,insideViewport:box.right<=innerWidth+1,exportLegend:!!exportDoc.querySelector('#legend'),exportDock:!!exportDoc.querySelector('#mapDataRail')};
+   return {...screen,exportLegend:!!exportDoc.querySelector('[data-export-map-legend="true"]'),exportDock:!!exportDoc.querySelector('#mapDataRail')};
   });
   assert.equal(result.count,1);assert.ok(result.font>=14&&result.below&&result.insideViewport);assert.ok(result.exportLegend&&!result.exportDock);
   await page.evaluate(()=>{state.legend.show=false;renderLegend()});
