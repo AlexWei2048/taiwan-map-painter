@@ -3,7 +3,6 @@
 'use strict';
 const Core=typeof module!=='undefined'&&module.exports?require('./history-core.js'):root.HistoryCore;
 const Turnout=typeof module!=='undefined'&&module.exports?require('./history-legislative-turnout.js'):root.HistoryLegislativeTurnout;
-const Affiliation=typeof module!=='undefined'&&module.exports?require('./history-candidate-affiliation.js'):root.HistoryCandidateAffiliation;
 const MERGED={'台北县':'新北市','桃园县':'桃园市','台中县':'台中市','台南县':'台南市','高雄县':'高雄市'};
 const modern=n=>MERGED[n]||n;
 const sum=(rows,key)=>rows.length&&rows.every(r=>Number.isFinite(r[key]))?rows.reduce((s,r)=>s+r[key],0):null;
@@ -75,8 +74,7 @@ function candidateTrendEntries(row,keys,context={}){
  if(!row?.complete||!(row.valid>0))return [];
  const selected=Array.isArray(keys)?keys:[keys];
  const entries=selected.flatMap(key=>(row.candidateDetails?.[key]||[]).map(candidate=>{
-  const affiliation=Affiliation?.resolve(candidate,{...context,year:row.year,county:row.county||context.county||''});
-  return {...candidate,share:percent(candidate.votes,row.valid),actualParty:affiliation?.actualParty||null,affiliationSource:affiliation?.sources[0]||null};
+  return {...candidate,share:percent(candidate.votes,row.valid)};
  })).filter(c=>Number.isFinite(c.votes)&&Number.isFinite(c.share));
  return entries.sort((a,b)=>b.votes-a.votes||a.name.localeCompare(b.name,'zh'));
 }

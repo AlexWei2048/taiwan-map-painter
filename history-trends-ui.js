@@ -166,16 +166,15 @@ function showTrendTooltip(point,row,series,value,{pct,unit='',pinned=false}={}){
   heading.append(date,title);close.type='button';close.setAttribute('aria-label','关闭候选人明细');close.onclick=hideTrendTooltip;header.append(heading,close);
   const total=node('div','trend-tooltip-total'),amount=node('strong','',fmt(value,pct)+unit),caption=node('span','',entries.length?entries.length+' 位候选人':'当前届次');total.append(amount,caption);
   const list=node('div','trend-tooltip-candidates');
-  entries.forEach((candidate,index)=>{
-   const item=node('div','trend-tooltip-candidate'),rank=node('span','trend-tooltip-rank',String(index+1)),identity=node('div','trend-tooltip-identity'),name=node('strong','',candidate.name),affiliation=node('div','trend-tooltip-affiliation'),official=displayParty(candidate.party),actual=candidate.actualParty?displayParty(candidate.actualParty):'';
-   item.style.setProperty('--candidate-color',seatColor(candidate.actualParty||candidate.party));item.dataset.candidateName=candidate.name;
-   affiliation.append(node('span','',official==='无党籍'?'无党籍参选':official));
-   if(actual&&actual!==official){const badge=node('a','trend-tooltip-actual','当时党籍 · '+actual);badge.href=candidate.affiliationSource;badge.target='_blank';badge.rel='noopener noreferrer';affiliation.append(badge)}
+  entries.forEach(candidate=>{
+   const item=node('div','trend-tooltip-candidate'),identity=node('div','trend-tooltip-identity'),name=node('strong','',candidate.name),affiliation=node('div','trend-tooltip-affiliation'),official=displayParty(candidate.party);
+   item.style.setProperty('--candidate-color',seatColor(candidate.party));item.dataset.candidateName=candidate.name;
+   affiliation.append(node('span','',official));
    identity.append(name,affiliation);
    const result=node('div','trend-tooltip-result');result.append(node('strong','',fmt(candidate.share,true)),node('span','',fmt(candidate.votes)+' 票'));
-   item.append(rank,identity,result);list.append(item);
+   item.append(identity,result);list.append(item);
   });
-  const footer=node('div','trend-tooltip-footer',entries.length?'按参选身份统计；“当时党籍”注释仅用于候选人色标。':'');
+  const footer=node('div','trend-tooltip-footer',entries.length?'按当届正式参选身份统计。':'');
   trendTooltip.replaceChildren(header,total,...(entries.length?[list,footer]:[]));trendTooltip.style.setProperty('--trend-color',series.color);
  }
  trendTooltipPinned=trendTooltipPinned||pinned;trendTooltip.hidden=false;point.setAttribute('aria-describedby',trendTooltip.id);positionTrendTooltip();
