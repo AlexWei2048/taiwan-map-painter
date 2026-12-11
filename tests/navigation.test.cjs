@@ -2,9 +2,9 @@ const {test}=require('node:test');
 const assert=require('node:assert/strict');
 const fs=require('node:fs');
 const app=fs.readFileSync('app.js','utf8');
-function harness(level){
+function harness(level,villageTown=''){
  const frames=new Map(),timers=new Map();let serial=0,writes=0,layouts=0;
- const state={level,labels:true};
+ const state={level,labels:true,villageTown};
  const source=app.slice(app.indexOf('let viewFrame=0'),app.indexOf('\nfunction geometryLayout'));
  const api=new Function('state','$','requestAnimationFrame','cancelAnimationFrame','setTimeout','clearTimeout','renderLabels','fittedView','activeElectorate','identityPanelsActive','panelIdentities','exportPanelFilter',
   'let view={x:0,y:0,w:1200,h:900},baseView={...view};'+source+';return {applyView,fit,flushView,scheduleNavigationLabels}')(
@@ -15,7 +15,7 @@ function harness(level){
   settle(){const queue=[...timers.values()];timers.clear();queue.forEach(fn=>fn())}};
 }
 test('Navigation batches view writes and defers village collision layout until settling',()=>{
- const h=harness('villages');for(let i=0;i<100;i++)h.api.applyView();
+ const h=harness('villages','63000010');for(let i=0;i<100;i++)h.api.applyView();
  assert.equal(h.writes,0);assert.equal(h.layouts,0);assert.equal(h.frames.size,1);assert.equal(h.timers.size,1);
  h.frame();assert.equal(h.writes,1);assert.equal(h.layouts,0);
  h.settle();assert.equal(h.layouts,1);
@@ -36,3 +36,5 @@ test('Workspace does not reintroduce a per-frame label layout wrapper',()=>{
  assert.doesNotMatch(workspace,/applyView\s*=\s*function/);
  assert.doesNotMatch(workspace,/requestAnimationFrame\(renderLabels\)/);
 });
+
+test('Village navigation without selected town does not schedule village collision layout',()=>{const h=harness('villages');for(let i=0;i<100;i++)h.api.applyView();assert.equal(h.frames.size,1);assert.equal(h.timers.size,0);h.frame();h.settle();assert.equal(h.writes,1);assert.equal(h.layouts,0)});

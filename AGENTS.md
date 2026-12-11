@@ -1,4 +1,4 @@
-# 岛屿调色盘 AI 工作指令（2026-12-11）
+# 岛屿调色盘 AI 工作指令（2026-12-12）
 
 本文件适用于 Chat 模式与蛋卷。先读 [统一选举数据规范](docs/election-data-standard.md)、[机器规则](config/election-data-requirements.json)、[任务库方法](reports/backfill-task-library-methodology.md) 及 [工作进度](WORK_PROGRESS.md)，以最新 main 为准；保留其他有效项目规范。
 
@@ -19,3 +19,6 @@ Chat 模式为主要执行环境，负责主动补齐、审核蛋卷成果、正
 ## 验收
 
 先验证来源和粒度，再对账、执行适用测试、生成审计及队列；读实际结果后再报告通过。合并/发布前检查最新 main、冲突及 CI 状态，禁止覆盖并行更新；未完成测试、未部署或受阻须明确记录。
+
+## 村里级专项
+保持原有八类选举及收录日期，不新增村里长。每轮同时检查两类原有队列及其 villageAudit/villageTasks 专项、sources/village-election-registry.json 与 sources/village-research-ledger.json。村里级任务与核心缺口并行，优先近期、易于取得原件且可批量对账；复杂历史边界不阻塞其他任务。蛋卷仅提交独立分支的结构化原件、当届名录/撤并拆分更名/代码及边界、投开票所映射、合并统计单元、原始值和逐级对账证据；主 Chat 审核后正式入库，更新任务与持久交接。不得用地址/名称/距离或现行边界推定历史对应，不得分摊票数，不以研究文件或重复核验计作入库。当前图资与历史图资分开，已知票表与边界独立保留。任务认领粒度须含性质、实际场次或待核届次、票种、县市、乡镇/村里（已知时）、维度、负责人、时间和分支；避免双方重复。Skill 重点使用数据搜集、analyze-data-quality、validate-data、GIS/历史地图及 verification-before-completion；仅记录实际调用。未具备完整证据、测试或 CI 时不宣布上线。
