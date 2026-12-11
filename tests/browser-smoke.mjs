@@ -4164,7 +4164,7 @@ test('Township executive comparison supports town grain and retains map nodes wh
  const page=await pageFor(t,{width:1440,height:950});
  await page.locator('#categoryFuture').click();await page.locator('#townLevel').click();
  await page.locator('#county').selectOption('台北市');
- await page.locator('#categoryHistory').click();await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022&&document.querySelector('#historyLoadStatus').hidden&&!document.querySelector('#categoryHistory').hasAttribute('aria-busy'));
+ await openHistory2022Fixture(page);
  await page.locator('#historyCounty').selectOption('台北市');await openHistoryMapSettings(page);await page.locator('#historyMetric').selectOption('share');
  await page.locator('#historyOpenTrends').click();await page.locator('#historyTrendsPanel').waitFor({state:'visible'});
  assert.equal(await page.locator('#historyCounty').inputValue(),'台北市');
@@ -4202,7 +4202,7 @@ test('Township executive comparison supports town grain and retains map nodes wh
  await page.locator('#mobileResultsJump').click();await page.waitForFunction(()=>Math.abs(document.querySelector('#predictionPanel').getBoundingClientRect().top-76)<16);
  assert.equal(await page.evaluate(()=>document.activeElement.id),'predictionPanelTitle');
  await page.locator('#mobileSettingsJump').click();assert.equal(await page.evaluate(()=>document.activeElement.id),'categoryFuture');
- await page.locator('#categoryHistory').click();await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022&&document.querySelector('#historyLoadStatus').hidden);
+ await openHistory2022Fixture(page);
  await page.locator('#historyOffice').selectOption('council');await page.waitForFunction(()=>window.History2022View?.routeSelection()?.office==='council'&&document.querySelector('#historyLoadStatus').hidden);
  await page.locator('#historyCounty').selectOption('台北市');await openHistoryMapSettings(page);await page.locator('#historyMetric').selectOption('seats');
  await page.locator('#historyParty').waitFor({state:'visible'});
@@ -4235,7 +4235,7 @@ test('Township executive comparison supports town grain and retains map nodes wh
   state.fills.counties['63000']='green';
   return{fills:JSON.stringify(state.fills),predictions:JSON.stringify(state.predictions),undos:undo.length}
  });
- await page.locator('#categoryHistory').click();await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022&&document.querySelector('#historyLoadStatus').hidden&&!document.querySelector('#categoryHistory').hasAttribute('aria-busy'));
+ await openHistory2022Fixture(page);
  const source=await page.evaluate(()=>History2022View.copyPaintSource());assert.equal(source.level,'counties');assert.ok(source.rows.length>=20);assert.equal(source.rows.find(x=>x.id==='63000').name,'中国国民党');
  await page.locator('#historyCopyPaint').click();assert.equal(await page.locator('#copyPaintOverwrite').isChecked(),false);await page.locator('#copyPaintApply').click();
  assert.equal(await page.locator('#workspaceFree').getAttribute('aria-pressed'),'true');assert.equal(await page.evaluate(()=>state.fills.counties['63000']),'green');assert.equal(await page.evaluate(()=>undo.length),before.undos+1);assert.equal(await page.evaluate(()=>JSON.stringify(state.predictions)),before.predictions);
@@ -4247,7 +4247,7 @@ test('Township executive comparison supports town grain and retains map nodes wh
 
  test('Historical result rows and district reference rows link to exact map regions without changing fills',async t=>{
  const page=await pageFor(t,{width:1440,height:950});
- await page.locator('#categoryHistory').click();await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022&&document.querySelector('#historyLoadStatus').hidden&&!document.querySelector('#categoryHistory').hasAttribute('aria-busy'));
+ await openHistory2022Fixture(page);
  await page.locator('#historyViewCandidates').click();const row=page.locator('#historyResults tr[data-map-link="history|台北市"]').first();await row.waitFor({state:'visible'});
  const path=page.locator('#regions path[data-map-link="history|台北市"]');const fill=await path.getAttribute('fill');await row.focus();
  await page.waitForFunction(()=>document.querySelector('#regions path[data-map-link="history|台北市"]').classList.contains('map-linked-highlight'));
@@ -4262,7 +4262,7 @@ test('Township executive comparison supports town grain and retains map nodes wh
 
  test('Legend links actual historical parties to map and result rows without changing their colors',async t=>{
  const page=await pageFor(t,{width:1440,height:950});
- await page.locator('#categoryHistory').click();await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022&&document.querySelector('#historyLoadStatus').hidden&&!document.querySelector('#categoryHistory').hasAttribute('aria-busy'));
+ await openHistory2022Fixture(page);
  await page.locator('#historyViewCandidates').click();
  const legend=page.locator('#legend [data-party-link="history-party:中国国民党"][tabindex="0"]');await legend.focus();
  await page.waitForFunction(()=>document.querySelectorAll('#regions path.map-linked-highlight').length>0);
@@ -4308,7 +4308,7 @@ test('Township executive comparison supports town grain and retains map nodes wh
  });
 
  test('Archive links retain office and county when navigating from historical results to party and candidate queries',async t=>{
- const page=await pageFor(t,{width:1440,height:950});await page.locator('#categoryHistory').click();await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022&&document.querySelector('#historyLoadStatus').hidden);await page.locator('#historyViewCandidates').click();const row=page.locator('#historyResults tr[data-map-link="history|台北市"]').first();await row.waitFor({state:'visible'});await row.locator('.archive-inline-link').last().click();assert.equal(await page.locator('#partyArchiveDialog').isVisible(),true);assert.equal(await page.locator('#partyArchiveOffice').inputValue(),'mayor');assert.equal(await page.locator('#partyArchiveCounty').inputValue(),'台北市');await page.locator('#partyArchiveDialog').getByRole('button',{name:'关闭',exact:true}).click();await row.locator('.archive-inline-link').first().click();assert.equal(await page.locator('#siteSearchDialog').isVisible(),true);assert.equal(await page.locator('#siteSearchType').inputValue(),'candidate');assert.equal(await page.locator('#siteSearchOffice').inputValue(),'mayor');assert.ok(await page.locator('#siteSearchQuery').inputValue());
+ const page=await pageFor(t,{width:1440,height:950});await openHistory2022Fixture(page);await page.locator('#historyViewCandidates').click();const row=page.locator('#historyResults tr[data-map-link="history|台北市"]').first();await row.waitFor({state:'visible'});await row.locator('.archive-inline-link').last().click();assert.equal(await page.locator('#partyArchiveDialog').isVisible(),true);assert.equal(await page.locator('#partyArchiveOffice').inputValue(),'mayor');assert.equal(await page.locator('#partyArchiveCounty').inputValue(),'台北市');await page.locator('#partyArchiveDialog').getByRole('button',{name:'关闭',exact:true}).click();await row.locator('.archive-inline-link').first().click();assert.equal(await page.locator('#siteSearchDialog').isVisible(),true);assert.equal(await page.locator('#siteSearchType').inputValue(),'candidate');assert.equal(await page.locator('#siteSearchOffice').inputValue(),'mayor');assert.ok(await page.locator('#siteSearchQuery').inputValue());
  });
 
 
