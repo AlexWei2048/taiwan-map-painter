@@ -628,5 +628,44 @@
       ],
       "keepBallotSpecificTownRegistrationNull": true
     }
+  },
+  "pressErratumReview": {
+    "status": "press_erratum_research_transcription_reconciled_original_poll_table_pending",
+    "source": {
+      "title": "馬祖日報",
+      "date": "1992-12-22",
+      "printedPage": 2,
+      "pdfPage": 43,
+      "url": "https://client.matsu.idv.tw/literature/matsunews/1992_12.pdf#page=43",
+      "sha256": "6c3c87298b2bc80e22660f9f0fde2e078cdc0d56087c22562109ee53b43398cb",
+      "locator": "第2版左側中段，冬至報導左側、靶訊更正右側之立委選舉開票情形短更正",
+      "evidenceClass": "same_publication_explicit_press_erratum_not_election_commission_return"
+    },
+    "sourceEvidenceReport": "sources/history-expansion/research/1992-lienchiang-beigan-press-erratum/evidence.json",
+    "originalPrinted": [
+      171,
+      138
+    ],
+    "corrected": [
+      138,
+      171
+    ],
+    "checkedStationCount": 13,
+    "countyTotals": [
+      1159,
+      1648
+    ],
+    "beiganTotals": [
+      249,
+      278
+    ],
+    "reviewedAt": "2026-12-11",
+    "researchPR": 620,
+    "reason": "蛋卷#620目验1992-12-22马祖日报PDF第43页同报更正；转录所示两人138/171与原先单所对账推定完全一致，13所重新加总1159/1648与现有正式县级值闭合。本轮中选会历届当选名录可读文本确认曹尔忠1648票；原月报PDF直取失败，用户旧件未在文件库找到，未独立复验勘误原图或SHA。政大、TaiwanVotes当届分所记录未查得，不宣称三源一致。保留原始刊错和先前推定状态；只升级证据链，不结案四乡分票种登记、正式分所原表或少数民族差额。",
+    "primarySourceReview": {
+      "nccu": "当届分所原表未取得",
+      "taiwanvotes": "当届分所原表未取得",
+      "cec": "当选名录可读文本确认曹爾忠1648；不作分所证据"
+    }
   }
 }
