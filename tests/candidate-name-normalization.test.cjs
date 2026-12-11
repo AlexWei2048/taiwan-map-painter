@@ -15,3 +15,11 @@ test('Only documented legacy aliases are corrected; real 干 and normal words re
  }
  assert.equal(convert('多烈-尤干'),'多烈-尤干');assert.equal(convert('乾燥'),'干燥');
 });
+
+test('Correct previously cached name strings without changing unrelated text',()=>{
+ const mayor=require('../assets/history-trend-summary-v1/mayor-0.json');
+ const township=require('../assets/history-trend-summary-v1/township-0.json');
+ const cache=JSON.stringify([mayor,township]);
+ for(const [wrong,correct] of Object.entries(N.cachedAliases)){assert.ok(cache.includes('"name":"'+wrong+'"'));assert.equal(N.correct(wrong),correct)}
+ assert.equal(N.correct('魏耀干 · 乾燥 · 多烈-尤干'),'魏耀乾 · 乾燥 · 多烈-尤干');
+});

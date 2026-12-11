@@ -96,11 +96,14 @@ const pairs=[
  ]
 ];
 const aliases={"吕老干":"吕老乾","林碧干":"林碧乾","郑干龙":"郑乾龙"};
+// Independently observed in the national mayor/township precomputed summary archives.
+const cachedAliases={"魏耀干":"魏耀乾","王干发":"王乾发","陈明干":"陈明乾","江瑞干":"江瑞乾","李干龙":"李乾龙","吕学干":"吕学乾","陈祥干":"陈祥乾","詹益干":"詹益乾","邱家干":"邱家乾","彭宗干":"彭宗乾","曹干舜":"曹乾舜"};
 const spellings=new Map(pairs.flatMap(([original,display])=>[[original,display],[display,display]]));
-for(const [name,display] of Object.entries(aliases))spellings.set(name,display);
+for(const [name,display] of Object.entries({...aliases,...cachedAliases}))spellings.set(name,display);
 // Restrict exceptions to documented names rather than globally changing characters.
 const pattern=new RegExp('('+[...spellings.keys()].sort((a,b)=>b.length-a.length).join('|')+')','g');
 function convert(value,rawConvert){return String(value??'').split(pattern).map(part=>spellings.get(part)??rawConvert(part)).join('')}
-const api={convert,pairs,aliases};
+const correct=value=>String(value??'').split(pattern).map(part=>spellings.get(part)??part).join('');
+const api={convert,correct,pairs,aliases,cachedAliases};
 if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.CandidateNameNormalization=api;
 })(typeof window==='undefined'?{}:window);
