@@ -21,7 +21,7 @@ test(engine+' desktop and mobile core workflows', {timeout:180000},async t=>{
    const before=await page.evaluate(id=>state.fills.counties[id]??null,id);
    await shape.dispatchEvent('click');await page.waitForFunction(({id,before})=>(state.fills.counties[id]??null)!==before,{id,before});
    await page.locator('#undo').click();assert.equal(await page.evaluate(id=>state.fills.counties[id]??null,id),before);
-   await page.locator('#categoryHistory').click();await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022&&document.querySelector('#historyLoadStatus')?.hidden,{},{timeout:90000});
+   await page.locator('#categoryHistory').click();await page.waitForFunction(()=>window.History2022View?.routeReady({office:'mayor',year:2026})&&!document.querySelector('#categoryHistory').hasAttribute('aria-busy'),{},{timeout:90000});
    await page.locator('#historyViewCandidates').click();await page.locator('#historyResults tbody tr').first().waitFor();
    await page.locator('#categoryAnalysis').click();await page.locator('#historyCompareOpen').click();await page.getByRole('button',{name:'同类选举变化分析'}).click();
    await page.waitForFunction(()=>!document.getElementById('compareExportSvg').disabled,{},{timeout:90000});

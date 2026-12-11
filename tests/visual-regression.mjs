@@ -59,7 +59,7 @@ async function capture(base,scenario,suffix){
    if(scenario.fillIslands)await page.evaluate(()=>{for(const [name,id] of [['澎湖县','blue'],['金门县','green'],['连江县','aqua']]){const f=data.counties.find(f=>(f.name||f.county)===name);if(f)state.fills.counties[f.id]=id}state.countyBorderWidth=5;render()});
   }else if(scenario.kind==='early'){
    await page.locator('#categoryHistory').click();
-   await page.waitForFunction(()=>window.History2022View?.routeReady({office:'mayor',year:2022}),null,{timeout:60000});
+   await page.waitForFunction(()=>window.History2022View?.active()&&window.History2022View.routeReady(window.History2022View.routeSelection())&&!document.querySelector('#categoryHistory').hasAttribute('aria-busy'),null,{timeout:90000});
    await page.locator('#historyOffice').selectOption(scenario.office);
    await page.waitForFunction(y=>[...document.querySelector('#historyYear').options].some(o=>Number(o.value)===y),scenario.year,{timeout:60000});
    await page.locator('#historyYear').selectOption(String(scenario.year));
@@ -67,6 +67,7 @@ async function capture(base,scenario,suffix){
    if(scenario.county){await page.locator('#historyCounty').selectOption(scenario.county);await page.waitForFunction(c=>window.HistoryEarlyWorkspace?.route()?.county===c&&document.querySelector('#earlyHistoryMap path[data-map-status]'),scenario.county,{timeout:60000});}
   }else if(scenario.kind==='history'){
    await page.locator('#categoryHistory').click();
+   await page.waitForFunction(()=>window.History2022View?.active()&&window.History2022View.routeReady(window.History2022View.routeSelection())&&!document.querySelector('#categoryHistory').hasAttribute('aria-busy'),null,{timeout:90000});
    await page.locator('#historyOffice').selectOption('legislative');
    await page.locator('#historyYear').selectOption(String(scenario.year));
    await page.waitForFunction(year=>typeof History2022View!=='undefined'&&

@@ -19,6 +19,12 @@ async function pageFor(t,viewport,legacyPrediction=true){
  if(legacyPrediction)await page.evaluate(async()=>{state.workspaceMode='prediction';state.fillMode='prediction';state.level='counties';syncInputs();render();await ensureCandidateDatabase();syncInputs();render()});
  return page;
 }
+// Historical data fixtures specify their year explicitly; the fresh-visitor
+// regression below exercises the actual default tab action.
+async function openHistory2022Fixture(page){
+ const ok=await page.evaluate(()=>window.SiteWorkspaceCategories.openHistory({mode:'history',office:'mayor',year:2022,county:'',level:'county',metric:'party',view:'map'}));
+ assert.equal(ok,true);
+}
 async function openHistoryMapSettings(page){
  const details=page.locator('#historyAdvancedSettings');
  if(await details.count() && !await details.evaluate(node=>node.open)){
@@ -479,7 +485,7 @@ test('2026 and 2022 district searches and CSV downloads survive mode switching',
  await page.waitForFunction(()=>document.querySelectorAll('#regions path[data-region]').length===8);
  await page.locator('#districtTableSearch').fill('北投');assert.equal(await page.locator('#districtTableGroups tbody tr').count(),1);
  assert.equal(ElectionCore.csv(await download(page,'#downloadDistrictTable')).length,2);
- await page.locator('#categoryHistory').click();await page.locator('#historyOffice').selectOption('council');await page.locator('#historyCounty').selectOption({label:'台北市'});await page.locator('#districtTableSearch').fill('');
+ await openHistory2022Fixture(page);await page.locator('#historyOffice').selectOption('council');await page.locator('#historyCounty').selectOption({label:'台北市'});await page.locator('#districtTableSearch').fill('');
  await page.waitForFunction(()=>document.querySelector('#historySummary').textContent.includes('61席'));
  const colors=await page.locator('#regions path[data-region]').evaluateAll(elements=>elements.map(e=>e.getAttribute('fill')));assert.equal(colors.length,8);assert.ok(colors.every(color=>color==='#f0f3ed'));assert.equal(await page.locator('[data-seat-status="elected"]').count(),61);
  const csv=await download(page,'#downloadDistrictTable');assert.equal(ElectionCore.csv(csv).length,9);assert.ok(!csv.includes('\\r\\n'));
@@ -487,7 +493,7 @@ test('2026 and 2022 district searches and CSV downloads survive mode switching',
  assert.equal(ElectionCore.csv(await download(page,'#downloadDistrictTable')).length,9);
 });
 test('Historical detail insets use the same party colors as their main map',async t=>{
- const page=await pageFor(t);await page.locator('#categoryHistory').click();await page.waitForFunction(()=>document.querySelector('#historySummary').textContent.includes('22席'));
+ const page=await pageFor(t);await openHistory2022Fixture(page);await page.waitForFunction(()=>document.querySelector('#historySummary').textContent.includes('22席'));
  const svg=await exportSvg(page);
  const colors=await page.evaluate(source=>{const doc=new DOMParser().parseFromString(source,'image/svg+xml');appendExportDetailInsets(doc.documentElement,currentItems(),['10017','63000','10018'],0,1120);return['基隆市','台北市','新竹市'].map((county,i)=>({main:doc.querySelector('[data-region="'+['10017','63000','10018'][i]+'"]')?.getAttribute('fill'),detail:doc.querySelector('[data-export-detail-map="'+county+'"] path')?.getAttribute('fill')}))},svg);
  assert.ok(colors.every(row=>row.main&&row.main===row.detail&&row.detail!=='#edf1e9'));
@@ -518,7 +524,7 @@ test('Township leaders remain stored after numeric entry',async t=>{
 });
 
 test('History browsing cannot undo or overwrite the saved future scenario',async t=>{
- const page=await pageFor(t);await selectMayor(page);await page.locator('#categoryHistory').click();await page.waitForFunction(()=>document.querySelector('#historySummary').textContent.includes('22席'));
+ const page=await pageFor(t);await selectMayor(page);await openHistory2022Fixture(page);await page.waitForFunction(()=>document.querySelector('#historySummary').textContent.includes('22席'));
  assert.equal(await page.locator('#undo').isDisabled(),true);assert.equal(await page.locator('#redo').isDisabled(),true);
  const before=await page.evaluate(()=>state.predictions['mayor:63000'].winners);
  assert.equal(before.length,1);
@@ -625,7 +631,7 @@ test('Boundary trees retain identical paths and historical references retain exp
   return {count:before.flat().length,unchanged:roots.every((r,i)=>[...r.querySelectorAll('path')].every((p,j)=>p===before[i][j]&&p.getAttribute('d')===geometry[i][j])&&r.querySelectorAll('path').length===before[i].length)};
  });
  assert.ok(result.count>0);assert.equal(result.unchanged,true);
- await page.locator('#categoryHistory').click();await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022&&document.querySelector('#historyLoadStatus').hidden);
+ await openHistory2022Fixture(page);await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022&&document.querySelector('#historyLoadStatus').hidden);
  await page.locator('#historyOffice').selectOption('council');await page.waitForFunction(()=>History2022View.office()==='council'&&document.querySelector('#historyLoadStatus').hidden);
  await page.locator('#historyCounty').selectOption('');
  await page.waitForFunction(()=>document.querySelectorAll('#districtTableGroups details[data-reference-county]').length>1);
@@ -707,7 +713,7 @@ test('Administrative index stays fixed in normal flow during map zoom and pan',a
 });
 test('Export sidebar stays outside the map and result table fills the right margin',async t=>{
  const page=await pageFor(t);
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.locator('#historyOffice').selectOption('mayor');
  // Historical mayor maps and local result tables use the same export geometry.
  const data=await page.evaluate(()=>{
@@ -770,7 +776,7 @@ test('Export sidebar stays outside the map and result table fills the right marg
 });
 test('Export index and legend descend to the scale-bar bottom',async t=>{
  const page=await pageFor(t);
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.locator('#historyOffice').selectOption('mayor');
  for(const scenario of ['all','county']){
   if(scenario==='county'){
@@ -1352,7 +1358,7 @@ test('Free regional legislators use a single unframed regional-only map and show
 
 
 test('2022 council uses all historical district geometries and actual elected seat symbols',async t=>{
- const page=await pageFor(t);await page.locator('#categoryHistory').click();await page.locator('#historyOffice').selectOption('council');
+ const page=await pageFor(t);await openHistory2022Fixture(page);await page.locator('#historyOffice').selectOption('council');
  await page.waitForFunction(()=>document.querySelector('#historySummary').textContent.includes('910席'));
  await page.locator('#historyViewOverview').click();await page.waitForFunction(()=>document.querySelectorAll('.history-overview-card').length===8);
  assert.deepEqual(await page.locator('#historyOverviewCards .history-overview-card > span').allTextContents(),
@@ -1406,7 +1412,7 @@ test('2022 council uses all historical district geometries and actual elected se
  await page.locator('.export-menu summary').click();await page.locator('#returnTaiwanMap').click();assert.equal(await page.locator('#regions path[data-region]').count(),66,'return restores all three council ballot maps');
 });
 test('2022 township and mayor maps navigate by county with actual numeric results',async t=>{
- const page=await pageFor(t);await page.locator('#categoryHistory').click();await page.locator('#historyOffice').selectOption('township');
+ const page=await pageFor(t);await openHistory2022Fixture(page);await page.locator('#historyOffice').selectOption('township');
  await page.waitForFunction(()=>document.querySelector('#historySummary').textContent.includes('204席'));
  assert.equal(await page.locator('#regions path[data-region]').count(),368);
  assert.equal(await page.locator('#regions [data-region="63000010"]').getAttribute('fill'),'#ffffff');
@@ -1459,7 +1465,7 @@ test('2022 township and mayor maps navigate by county with actual numeric result
 
 test('2022 vote percentage and absolute-count maps have distinct color ranges and export labels',async t=>{
  const page=await pageFor(t);
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.locator('#historyOffice').selectOption('mayor');
  await page.locator('#historyCounty').selectOption({label:'台北市'});
  await page.locator('#historyScale').selectOption('town');
@@ -1524,7 +1530,12 @@ test('A fresh visitor can open history and loads its resources only when needed'
  const loaded=()=>page.evaluate(()=>[...new Set(performance.getEntriesByType('resource').filter(entry=>/\/history-(?:2022\.js|legislative\.css)$/.test(new URL(entry.name).pathname)).map(entry=>entry.name))].length);
  assert.equal(await loaded(),0);
  await page.locator('#categoryHistory').click();
- await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022);
+ await page.waitForFunction(()=>window.History2022View?.routeReady({office:'mayor',year:2026})&&!document.querySelector('#categoryHistory').hasAttribute('aria-busy'),null,{timeout:90000});
+ const initial=await page.evaluate(()=>History2022View.routeSelection());
+ assert.equal(initial.year,2026);assert.equal(initial.office,'mayor');assert.equal(initial.county,'');assert.equal(initial.level,'county');assert.equal(initial.view,'map');
+ assert.equal(await page.locator('#historyYear').inputValue(),'2026');
+ assert.equal(await page.locator('#regions path[data-region]').count(),22);
+ assert.match(await page.locator('#scopeTitle').textContent(),/2026/);
  assert.equal(await page.locator('#categoryHistory').getAttribute('aria-selected'),'true');
  assert.equal(await page.locator('#historyControls').isVisible(),true);
  assert.equal(await loaded(),2);
@@ -1536,6 +1547,12 @@ test('A fresh visitor can open history and loads its resources only when needed'
  assert.match(await page.locator('#siteAbout .about-credits').innerText(),/网页开发\s+Alex Wei\s+测试和推广\s+星夜长街/);
  assert.match(await page.locator('#siteAbout .about-sources').innerText(),/数据来源/);
  assert.equal(await page.locator('#siteUpdatedAt').count(),1);
+ // Explicit old links must not be overridden by the default.
+ await page.goto(base+'#/history/mayor/2022/台北市');
+ await page.waitForFunction(()=>window.History2022View?.routeReady({office:'mayor',year:2022})&&History2022View.routeSelection().county==='台北市',null,{timeout:90000});
+ await page.locator('#categoryFuture').click();
+ await page.locator('#categoryHistory').click();
+ await page.waitForFunction(()=>window.History2022View?.routeReady({office:'mayor',year:2022})&&History2022View.routeSelection().county==='台北市'&&!document.querySelector('#categoryHistory').hasAttribute('aria-busy'));
 });
 test('Nationwide council prediction uses a county picker and filters multi-seat candidates',async t=>{
  const page=await pageFor(t,{width:1440,height:920});
@@ -1577,7 +1594,7 @@ test('All exported image titles and filenames preserve the office even with a cu
  for(const row of result){const type={mayor:'县市长',council:'议员',township:'乡镇市区长',legislative:'立法机构区域民代',towns:'乡镇市区'}[row.office||row.level];assert.ok(row.title.includes(type));assert.ok(row.file.includes(type));assert.ok(row.title.includes('我的判断'))}
 });
 test('Image export candidate range switches between elected and all historical candidates',async t=>{
- const page=await pageFor(t);await page.locator('#categoryHistory').click();
+ const page=await pageFor(t);await openHistory2022Fixture(page);
  await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022&&document.querySelector('#historyLoadStatus').hidden);
  await openExportPreview(page);
  const winners=await page.evaluate(()=>History2022View.exportRows());
@@ -1615,7 +1632,7 @@ test('Candidate export range is persisted and full forecast roster includes cand
 });
 test('Presidential deputy and lead names stay on one line in compact SVG table, at both candidate ranges',async t=>{
  const page=await pageFor(t);
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.locator('#historyOffice').selectOption('president');
  await page.waitForFunction(()=>History2022View.year()===2024);
  const years=['2020','2024'];
@@ -1704,7 +1721,7 @@ test('Council and township winner tables use the mayor design without losing lon
 
 test('2022 council result filters, regional search and historical export',async t=>{
  const page=await pageFor(t);
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.waitForFunction(()=>document.querySelector('#historySummary').textContent.includes('22席'));
  await page.locator('#historyOffice').selectOption('council');
  await page.locator('#historyCounty').selectOption({label:'台北市'});
@@ -1736,7 +1753,7 @@ test('2022 council result filters, regional search and historical export',async 
 
 test('2022 council constituency lists and CSV use 1, 2, 3 numeric ordering',async t=>{
  const page=await pageFor(t);
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.locator('#historyOffice').selectOption('council');
  await page.locator('#historyCounty').selectOption({label:'台北市'});
  await page.locator('#historyElectorate').selectOption('regional');
@@ -1755,9 +1772,9 @@ test('2022 council constituency lists and CSV use 1, 2, 3 numeric ordering',asyn
 });
 
 test('Historical office comes before year, and town-level mayor results mark the county-wide winner',async t=>{
-  const page=await pageFor(t);await page.locator('#categoryHistory').click();
+  const page=await pageFor(t);await openHistory2022Fixture(page);
   assert.deepEqual(await page.locator('#historyOffice option').evaluateAll(nodes=>nodes.map(node=>node.value)),['president','legislative','mayor','council','township','governor','provincial-council','national-assembly']);
-  assert.equal(await page.locator('#historyOffice').inputValue(),'mayor','ordering should not silently change the selected 2022 default');
+  assert.equal(await page.locator('#historyOffice').inputValue(),'mayor','explicit 2022 fixture remains selected');
   await page.locator('#historyOffice').selectOption('mayor');
   await page.waitForFunction(()=>History2022View.office()==='mayor'&&History2022View.year()===2022);
   const controls=await page.locator('#historyControls').evaluate(el=>[...el.querySelectorAll('select')].map(item=>item.id));
@@ -1777,7 +1794,7 @@ test('Historical office comes before year, and town-level mayor results mark the
 
 test('2022 actual result overview has responsive metrics and turnout visualizations',async t=>{
  const page=await pageFor(t,{width:390,height:844});
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.locator('#historyOffice').selectOption('mayor');
  await page.waitForFunction(()=>History2022View.office()==='mayor'&&History2022View.year()===2022);
  await page.locator('#historyCounty').selectOption({label:'台北市'});
@@ -1807,7 +1824,7 @@ test('2022 actual result overview has responsive metrics and turnout visualizati
 
 test('Mobile historical results show candidate, party, votes and election mark before expanding details',async t=>{
  const page=await pageFor(t,{width:390,height:844});
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.waitForFunction(()=>document.querySelector('#historySummary').textContent.includes('22席'));
  await page.locator('#historyCounty').selectOption({label:'台北市'});
  await page.locator('#historyViewCandidates').click();
@@ -1854,7 +1871,7 @@ test('Map supports skipping and has one tab stop with directional navigation',as
 
 test('Historical result windows share prediction drag and resize controls',async t=>{
  const page=await pageFor(t,{width:1200,height:950});
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.waitForFunction(()=>document.querySelector('#historySummary').textContent.includes('22席'));
  await page.locator('#regions [data-region="63000"]').press("Enter");
  const dialog=page.locator('#historyResultDialog');
@@ -1872,7 +1889,7 @@ test('Historical result windows share prediction drag and resize controls',async
 
 test('Presidential history loads real 2024 and 1996 shards, navigates historical county geometry and restores 2022',async t=>{
  const page=await pageFor(t);
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.locator('#historyOffice').selectOption('president');
  await page.waitForFunction(()=>window.History2022View?.office()==='president'&&
   window.History2022View?.year()===2024&&
@@ -1931,7 +1948,7 @@ test('Historical county selectors exclude every neighboring district and draw on
  const page=await pageFor(t,{width:1440,height:920});
  const officeOptions=await page.locator('#historyOffice option').allTextContents();
  assert.equal(officeOptions[0],'台湾地区领导人','presidential office goes first');
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.locator('#historyOffice').selectOption('president');
  await page.locator('#historyYear').selectOption('2008');
  await page.waitForFunction(()=>History2022View.office()==='president'&&History2022View.year()===2008&&History2022View.items()?.length===25);
@@ -1994,7 +2011,7 @@ test('Historical county selectors exclude every neighboring district and draw on
 
 test('Presidential map legends identify president and running mate in screen and exported SVG',async t=>{
  const page=await pageFor(t);
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.locator('#historyOffice').selectOption('president');
  await page.waitForFunction(()=>History2022View.office()==='president'&&History2022View.year()===2024&&document.querySelector('#legend').textContent.includes('赖清德 & 萧美琴'));
  let legend=await page.locator('#legend').textContent();
@@ -2016,7 +2033,7 @@ test('Presidential map legends identify president and running mate in screen and
 
 test('2022 mayor legend shows candidate name only in a specific county and stays in SVG exports',async t=>{
  const page=await pageFor(t);
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.locator('#historyOffice').selectOption('mayor');
  assert.doesNotMatch(await page.locator('#legend').textContent(),/蒋万安/,'nationwide county mayor party map remains party-only');
  await page.locator('#historyCounty').selectOption({label:'台北市'});
@@ -2094,7 +2111,7 @@ test('County, township and constituency boundaries maintain visual hierarchy acr
  assert.deepEqual(await inspect('#borders path'),expected.county);
  assert.equal((await inspect('#districtBorders path')).color,'#849f91');
  // Historical county-only maps reuse the county line, including pre-2010 boundaries.
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.locator('#historyOffice').selectOption('president');
  await page.locator('#historyYear').selectOption('2008');
  await page.waitForFunction(()=>History2022View.office()==='president'&&History2022View.year()===2008&&History2022View.items()?.length===25);
@@ -2137,7 +2154,7 @@ test('2502 wording policy covers live UI, SVG image export and 2026/2022 CSV dow
  assert.match(svgText,/台湾地区选举事务主管机构台湾地区领导人选举/);
  assert.match(svgText,/“时代力量”/);
  assert.doesNotMatch(svgText,/原住民|中选会|总统|全台 · 含离岛/);
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.locator('#historyOffice').selectOption('council');
  await page.waitForFunction(()=>History2022View.office()==='council'&&document.querySelector('#historySummary')?.textContent.includes('个'));
  const historical=await download(page,'#historyExportCsv');
@@ -2148,7 +2165,7 @@ test('2502 wording policy covers live UI, SVG image export and 2026/2022 CSV dow
 
 test('Historical council overview switches all regions, counties and individual districts',async t=>{
  const page=await pageFor(t);
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.locator('#historyOffice').selectOption('council');
  await page.locator('#historyCounty').selectOption({label:'高雄市'});
  await page.locator('#historyViewOverview').click();
@@ -2194,7 +2211,7 @@ test('Historical council overview switches all regions, counties and individual 
 });
 test('Council headline figures sum separate electorates but charts preserve three groups',async t=>{
  const page=await pageFor(t);
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.locator('#historyOffice').selectOption('council');
  await page.locator('#historyViewOverview').click();
  const numbers=await page.evaluate(()=>{
@@ -2220,7 +2237,7 @@ test('Council headline figures sum separate electorates but charts preserve thre
 });
 test('2024 presidential county overview fills voter turnout from reconciled county records',async t=>{
  const page=await pageFor(t);
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.locator('#historyOffice').selectOption('president');
  await page.waitForFunction(()=>History2022View.year()===2024&&HistoryWorkspace.result()?.contests?.length===22);
  await page.locator('#historyCounty').selectOption({label:'台北市'});
@@ -2242,7 +2259,7 @@ test('2024 presidential county overview fills voter turnout from reconciled coun
 
 test('Presidential, mayor and township overviews expose all/county/town levels without guessed local turnout',async t=>{
  const page=await pageFor(t);
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  for(const office of ['president','mayor','township']){
   await page.locator('#historyOffice').selectOption(office);
   await page.waitForFunction(office=>History2022View.office()===office,office);
@@ -2311,7 +2328,7 @@ test('Presidential, mayor and township overviews expose all/county/town levels w
 
 test('Ten legislative history years expose data and real historical electoral maps',async t=>{
  const page=await pageFor(t);
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.locator('#historyOffice').selectOption('legislative');
  await page.waitForFunction(()=>History2022View.office()==='legislative'&&History2022View.year()===2024&&History2022View.snapshot()?.rows?.length>0,{timeout:20000});
  assert.ok(await page.evaluate(()=>History2022View.items().length>=22),'nationwide county map renders');
@@ -2339,7 +2356,7 @@ test('Ten legislative history years expose data and real historical electoral ma
 
 test('Verified historical proper names survive map UI, candidate search and CSV exports',async t=>{
  const page=await pageFor(t);
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.locator('#historyOffice').selectOption('legislative');
  await page.waitForFunction(()=>History2022View.office()==='legislative'&&History2022View.year()===2024);
  await page.locator('#historyYear').selectOption('1992');
@@ -2365,7 +2382,7 @@ test('Verified historical proper names survive map UI, candidate search and CSV 
 
 test('Legislative redesign: one national map with county names, county drilldown and no nationwide district numbers',async t=>{
  const page=await pageFor(t);
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.locator('#historyOffice').selectOption('legislative');
  await page.waitForFunction(()=>History2022View.office()==='legislative'&&!!History2022View.snapshot()?.elections?.some(e=>e.office==='legislative'));await page.locator('#historyElectorate').selectOption('regional');
  await page.waitForFunction(()=>History2022View.office()==='legislative'&&History2022View.snapshot()?.year===2024);
@@ -2393,7 +2410,7 @@ test('Legislative redesign: one national map with county names, county drilldown
 
 test('Historical regional districts at all-area scope stay nationwide and respect single/multiple seats',async t=>{
  const page=await pageFor(t);
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.locator('#historyOffice').selectOption('legislative');
  await page.waitForFunction(()=>History2022View.office()==='legislative'&&!!History2022View.snapshot()?.elections?.some(e=>e.office==='legislative'));await page.locator('#historyElectorate').selectOption('regional');
  await page.waitForFunction(()=>History2022View.office()==='legislative'&&History2022View.year()===2024&&History2022View.snapshot()?.year===2024);
@@ -2436,7 +2453,7 @@ test('Removed forecast archive/review no longer loads UI or scripts',async t=>{
 
 test('Legislative redraw: pre-2008 winners use emblems instead of colored party regions',async t=>{
  const page=await pageFor(t);
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.locator('#historyOffice').selectOption('legislative');
  await page.waitForFunction(()=>History2022View.office()==='legislative'&&!!History2022View.snapshot()?.elections?.some(e=>e.office==='legislative'));await page.locator('#historyElectorate').selectOption('regional');
  await page.locator('#historyYear').selectOption('2004');
@@ -2476,7 +2493,7 @@ test('Legislative redraw: pre-2008 winners use emblems instead of colored party 
 
 test('2008–2024 party votes map all 368 actual townships, support party-specific shares and town drilldown',async t=>{
  const page=await pageFor(t);
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.locator('#historyOffice').selectOption('legislative');
  await page.locator('#historyElectorate').selectOption('party');
  for(const year of [2008,2012,2016,2020,2024]){
@@ -2532,7 +2549,7 @@ test('2008–2024 party votes map all 368 actual townships, support party-specif
 
 test('Legislative indigenous and party ballots have geography-appropriate levels and non-candidate result tables',async t=>{
  const page=await pageFor(t);
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.locator('#historyOffice').selectOption('legislative');
  await page.locator('#historyElectorate').selectOption('party');
  assert.deepEqual(await page.locator('#historyScale option').evaluateAll(a=>a.map(o=>o.value)),['county','town']);
@@ -2555,7 +2572,7 @@ test('Legislative indigenous and party ballots have geography-appropriate levels
 
 test('2004 Kaohsiung districts preserve their former city boundaries',async t=>{
  const page=await pageFor(t);
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.locator('#historyOffice').selectOption('legislative');
  await page.waitForFunction(()=>History2022View.office()==='legislative'&&!!History2022View.snapshot()?.elections?.some(e=>e.office==='legislative'));await page.locator('#historyElectorate').selectOption('regional');
  await page.locator('#historyYear').selectOption('2004');
@@ -2576,7 +2593,7 @@ test('2004 Kaohsiung districts preserve their former city boundaries',async t=>{
 });
 test('Historic legislative nationwide maps label counties instead of constituency numbers',async t=>{
  const page=await pageFor(t);
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.locator('#historyOffice').selectOption('legislative');
  await page.waitForFunction(()=>History2022View.office()==='legislative'&&!!History2022View.snapshot()?.elections?.some(e=>e.office==='legislative'));await page.locator('#historyElectorate').selectOption('regional');
  await page.waitForFunction(()=>History2022View.office()==='legislative'&&History2022View.year()===2024&&History2022View.snapshot()?.rows?.length>0);
@@ -2603,7 +2620,7 @@ test('Historic legislative nationwide maps label counties instead of constituenc
 
 test('Overview statistical region controls change the corresponding historical map geography',async t=>{
  const page=await pageFor(t);
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.locator('#historyOffice').selectOption('council');
  await page.locator('#historyViewOverview').click();
  const scope=page.locator('#historyOverviewScope'),county=page.locator('#historyOverviewCounty'),area=page.locator('#historyOverviewContest');
@@ -2638,7 +2655,7 @@ test('Overview statistical region controls change the corresponding historical m
 });
 test('Council and historic multi-member legislative nationwide maps use plurality of actual county seats',async t=>{
  const page=await pageFor(t);
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.locator('#historyOffice').selectOption('council');
  await page.waitForFunction(()=>History2022View.snapshot()?.year===2022&&History2022View.countySeatLeader('台北市').seats>0);
  await page.locator('#historyElectorate').selectOption('regional');
@@ -2664,7 +2681,7 @@ test('Council and historic multi-member legislative nationwide maps use pluralit
 
 test('2020/2024 legislative overviews show CEC-verified constituency and township turnout',async t=>{
  const page=await pageFor(t);
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.locator('#historyOffice').selectOption('legislative');
  await page.waitForFunction(()=>History2022View.office()==='legislative'&&!!History2022View.snapshot()?.elections?.some(e=>e.office==='legislative'));await page.locator('#historyElectorate').selectOption('regional');
  for(const year of ['2020','2024']){
@@ -2694,7 +2711,7 @@ test('2020/2024 legislative overviews show CEC-verified constituency and townshi
 
 test('History sidebar office, year, electorate, county and selected focus update the overview without undoing reverse map sync',async t=>{
  const page=await pageFor(t);
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.locator('#historyOffice').selectOption('council');
  await page.locator('#historyViewOverview').click();
  const scope=page.locator('#historyOverviewScope'),county=page.locator('#historyOverviewCounty');
@@ -2764,7 +2781,7 @@ test('Newly sourced historic political party logos are correctly linked to their
 
 test('Historic candidate results use exactly one vertical scrollbar and quote Taiwan Statebuilding Party only in visible/export text',async t=>{
  const page=await pageFor(t,{width:1290,height:880});
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.locator('#historyOffice').selectOption('legislative');
  await page.waitForFunction(()=>History2022View.office()==='legislative'&&History2022View.year()===2024);
  await page.locator('#historyElectorate').selectOption('party');
@@ -2802,7 +2819,7 @@ test('Historic candidate results use exactly one vertical scrollbar and quote Ta
 
 test('2024 presidential township overview shows CEC-verified electors, ballots and invalid votes',async t=>{
  const page=await pageFor(t);
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.locator('#historyOffice').selectOption('president');
  await page.waitForFunction(()=>History2022View.office()==='president'&&History2022View.year()===2024);
  await page.locator('#historyCounty').selectOption('台北市');
@@ -2826,7 +2843,7 @@ test('2024 presidential township overview shows CEC-verified electors, ballots a
 
 test('Historical presidential maps show county-local winning tickets and keep their actual year boundaries',async t=>{
  const page=await pageFor(t);
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.locator('#historyOffice').selectOption('legislative');
  await page.waitForFunction(()=>History2022View.office()==='legislative'&&History2022View.snapshot()?.year===2024);
  await page.locator('#historyOffice').selectOption('president');
@@ -2865,7 +2882,7 @@ test('Historical presidential maps show county-local winning tickets and keep th
 });
 test('Historic legislative national maps render complete administrative boundaries and include them in exports',async t=>{
  const page=await pageFor(t);
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.locator('#historyOffice').selectOption('legislative');
  await page.waitForFunction(()=>History2022View.office()==='legislative'&&!!History2022View.snapshot()?.elections?.some(e=>e.office==='legislative'));await page.locator('#historyElectorate').selectOption('regional');
  await page.waitForFunction(()=>History2022View.office()==='legislative');
@@ -2903,7 +2920,7 @@ test('Historic legislative national maps render complete administrative boundari
 
 test('Election-period legislative maps have no missing winners, all county names and Wuqiu town geometry',async t=>{
  const page=await pageFor(t);
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.locator('#historyOffice').selectOption('legislative');
  await page.waitForFunction(()=>History2022View.office()==='legislative'&&!!History2022View.snapshot()?.elections?.some(e=>e.office==='legislative'));await page.locator('#historyElectorate').selectOption('regional');
  await page.waitForFunction(()=>History2022View.office()==='legislative'&&History2022View.year()===2024);
@@ -2947,7 +2964,7 @@ test('Election-period legislative maps have no missing winners, all county names
 
 test('Official Kaohsiung 2008–2016 village splits fill exactly one historic constituency and town outlines toggle',async t=>{
  const page=await pageFor(t);
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.locator('#historyOffice').selectOption('legislative');
  await page.waitForFunction(()=>History2022View.office()==='legislative'&&!!History2022View.snapshot()?.elections?.some(e=>e.office==='legislative'));await page.locator('#historyElectorate').selectOption('regional');
  await page.waitForFunction(()=>History2022View.office()==='legislative'&&History2022View.year()===2024);
@@ -3155,7 +3172,7 @@ test('Published-only 2026 results can load in history, switch offices and return
 
 test('Historical national township maps colour every elected township, including Wuqiu, and drill down by county',async t=>{
  const page=await pageFor(t,{width:1440,height:960});
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022);
  await page.locator('#historyOffice').selectOption('township');
  for(const year of [1998,2002,2005,2009,2014,2018,2022]){
@@ -3191,7 +3208,7 @@ test('Historical national township maps colour every elected township, including
 
 test('Recovered historical Hsinchu council districts show official results and seat quotas',async t=>{
  const page=await pageFor(t);
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.locator('#historyOffice').selectOption('council');
  for(const year of [2002,2006,2010,2014,2018]){
   await page.locator('#historyYear').selectOption(String(year));
@@ -3215,7 +3232,7 @@ test('Recovered historical Hsinchu council districts show official results and s
 
 test('The earliest local cycle shows dated council returns and preserves actual mayoral years in CSV',async t=>{
  const page=await pageFor(t);
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.locator('#historyOffice').selectOption('mayor');
  await page.locator('#historyYear').selectOption({label:'1993/1994'});
  await page.waitForFunction(()=>History2022View.year()===1994&&HistoryWorkspace.result()?.contests.length===25);
@@ -3263,7 +3280,7 @@ test('The earliest local cycle shows dated council returns and preserves actual 
 
 test('All archived mayor and council national maps distinguish verified seat pluralities from incomplete party records',async t=>{
  const page=await pageFor(t);
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022);
  for(const office of ['mayor','council']){
   await page.locator('#historyOffice').selectOption(office);
@@ -3304,7 +3321,7 @@ test('All archived mayor and council national maps distinguish verified seat plu
 
 test('Historical trends follow sidebar election, year, scope and metric with matching metric and party-share charts',async t=>{
  const page=await pageFor(t,{width:1440,height:950});
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022);
  await page.locator('#categoryAnalysis').click();await page.locator('#historyTrendsPanel').waitFor({state:'visible'});
  await page.locator('#trendCharts svg').first().waitFor({timeout:60000});
@@ -3335,7 +3352,7 @@ test('Historical trends follow sidebar election, year, scope and metric with mat
 
 test('Mayor party seat trends omit years before the party enters the election',async t=>{
  const page=await pageFor(t,{width:1440,height:950});
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022);
  await page.locator('#historyOffice').selectOption('mayor');
  await page.locator('#historyCounty').selectOption('');
@@ -3354,7 +3371,7 @@ test('Mayor party seat trends omit years before the party enters the election',a
 });
 test('Legislative seat trends default to all years and show complete integer parliament seats',async t=>{
  const page=await pageFor(t,{width:1440,height:950});
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022);
  await page.locator('#historyOffice').selectOption('legislative');
  await page.waitForFunction(()=>History2022View.office()==='legislative');
@@ -3419,7 +3436,7 @@ test('Legislative seat trends default to all years and show complete integer par
 
 test('Historical council trends resolve former names and show pre-merger county and city separately',async t=>{
  const page=await pageFor(t,{width:1440,height:950});
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022);
  await page.locator('#historyOffice').selectOption('council');
  await page.waitForFunction(()=>History2022View.office()==='council');
@@ -3470,7 +3487,7 @@ test('Sidebar keeps workspace navigation first and site information accessible w
  assert.equal(await page.locator('.intro > h1, .intro > p, #historyFromPrediction, #editLegend, #legendDialog').count(),0);
  assert.equal(await page.locator('#siteAbout').isVisible(),true);
  assert.equal(await page.locator('.sidebar .section-label > span:first-child').count(),0);
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022);
  assert.equal(await page.locator('#historyControls .section-label').innerText(),'选举与范围');
  assert.equal(await page.locator('.settings-panel .section-label').innerText(),'外观与工具');
@@ -3501,7 +3518,7 @@ test('Shareable URL restores history and future query settings',async t=>{
 test('Archive maps do not fetch trend scripts before the trend view is selected',async t=>{
  const page=await pageFor(t);const requested=[];
  page.on('request',req=>requested.push(new URL(req.url()).pathname));
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022);
  assert.equal(await page.evaluate(()=>!!window.HistoryTrendsUI),false);
  assert.ok(!requested.some(path=>/history-trends(?:-ui)?\.js$/.test(path)));
@@ -3514,7 +3531,7 @@ test('Archive maps do not fetch trend scripts before the trend view is selected'
 
 test('Fixed election choices are hidden and restored when choices become available',async t=>{
  const page=await pageFor(t,{width:1440,height:950});
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022);
  await page.locator('#historyOffice').selectOption('legislative');
  await page.waitForFunction(()=>History2022View.office()==='legislative'&&document.querySelector('#historyElectorate').value==='all');
@@ -3537,7 +3554,7 @@ test('Fixed election choices are hidden and restored when choices become availab
 
 test('Repeated historical statistics renders retain identical data and DOM nodes',async t=>{
  const page=await pageFor(t,{width:1440,height:950});
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022&&window.HistoryWorkspace?.overview());
  await page.locator('#historyViewOverview').click();
  await page.waitForFunction(()=>window.HistoryWorkspace?.selection().view==='overview'&&document.querySelector('#historyOverviewCards .history-overview-card'));
@@ -3559,7 +3576,7 @@ test('Repeated historical statistics renders retain identical data and DOM nodes
 
 test('Returning to the same historical trend preserves its rendered graph',async t=>{
  const page=await pageFor(t,{width:1440,height:950});
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022);
  await page.locator('#categoryAnalysis').click();await page.locator('#historyTrendsPanel').waitFor({state:'visible'});
  const lineChart=page.locator('#trendCharts svg[data-trend-line-chart]').first();
@@ -3574,7 +3591,7 @@ test('Returning to the same historical trend preserves its rendered graph',async
 
 test('Changing historical map metric preserves unchanged dropdown options',async t=>{
  const page=await pageFor(t,{width:1440,height:950});
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022);
  await page.locator('#historyCounty').selectOption('台北市');
  const before=await page.evaluate(()=>{
@@ -3603,7 +3620,7 @@ test('Roster geography index and paged history preserve the original records and
   return {matching,order,search};
  });
  assert.deepEqual(check,{matching:true,order:true,search:true});
- await page.locator('#categoryHistory').click();await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022&&document.querySelector('#historyLoadStatus').hidden);
+ await openHistory2022Fixture(page);await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022&&document.querySelector('#historyLoadStatus').hidden);
  await page.locator('#historyOffice').selectOption('council');await page.waitForFunction(()=>History2022View.office()==='council'&&document.querySelector('#historyLoadStatus').hidden);
  await page.locator('#historyViewCandidates').click();
  const rows=page.locator('#historyResults tbody tr:not(.history-district-divider)');
@@ -3616,7 +3633,7 @@ test('Roster geography index and paged history preserve the original records and
 
 test('Historical search distinguishes no matches from missing archives and resets filters',async t=>{
  const page=await pageFor(t,{width:1440,height:950});
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022);
  await page.locator('#historyViewCandidates').click();
  await page.locator('#historyCounty').selectOption('台北市');
@@ -3632,7 +3649,7 @@ test('Historical search distinguishes no matches from missing archives and reset
 
 test('Mobile legislative candidate results retain essential columns and expandable details',async t=>{
  const page=await pageFor(t,{width:390,height:844});
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022);
  await page.locator('#historyOffice').selectOption('legislative');
  await page.waitForFunction(()=>window.History2022View?.office()==='legislative'&&window.History2022View?.snapshot()?.office==='legislative');
@@ -3668,7 +3685,7 @@ test('Exported administrative index wraps long names without clipping or droppin
 
 test('Restoring unchanged trend years preserves checkbox nodes and chart',async t=>{
  const page=await pageFor(t,{width:1440,height:950});
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022);
  await page.locator('#categoryAnalysis').click();await page.locator('#historyTrendsPanel').waitFor({state:'visible'});
  await page.locator('#trendCharts svg').first().waitFor({timeout:60000});
@@ -3690,7 +3707,7 @@ test('Restoring unchanged trend years preserves checkbox nodes and chart',async 
 
 test('Historical trend point opens the correct year and county on the map',async t=>{
  const page=await pageFor(t,{width:1440,height:950});
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022);
  await page.locator('#historyCounty').selectOption('台北市');
  await page.locator('#categoryAnalysis').click();await page.locator('#historyTrendsPanel').waitFor({state:'visible'});
@@ -3711,7 +3728,7 @@ test('Historical trend point opens the correct year and county on the map',async
 
 test('Historical coverage floating window drags and resizes while keeping all election years',async t=>{
  const page=await pageFor(t,{width:1440,height:950});
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.waitForFunction(()=>window.HistoryCoverage&&window.History2022View?.snapshot());
  await page.locator('#historyCoverageOpen').click();
  const dialog=page.locator('#historyCoverageDialog'),bar=dialog.locator('.floating-dialog-drag');
@@ -3750,7 +3767,7 @@ test('Historical coverage floating window drags and resizes while keeping all el
 
 test('Historical coverage matrix opens on demand and reveals known partial archives',async t=>{
  const page=await pageFor(t,{width:1440,height:950});
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022);
  await page.locator('#historyCoverageOpen').click();
  await page.locator('#historyCoverageOffice').selectOption('township');
@@ -3813,7 +3830,7 @@ test('Fresh visitors see the public canvas and old forecast links restore only m
 
 test('Historical two-year comparison synchronizes maps, county selection and party change',async t=>{
  const page=await pageFor(t,{width:1440,height:950});
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022);
  await page.locator('#categoryAnalysis').click();await page.locator('#historyCompareOpen').click();
  await page.getByRole('button',{name:'同类选举变化分析'}).click();
@@ -3866,7 +3883,7 @@ test('Mobile shortcuts, site information and touch zoom preserve saved map data'
  assert.equal(await page.locator('#scopeTitle').evaluate(el=>el===document.activeElement),true,'map navigation focuses its heading');
  await page.locator('#mobileSettingsJump').click();
  await page.waitForFunction(()=>Math.abs(document.querySelector('.workspace-categories').getBoundingClientRect().top-76)<12);
- await page.locator('#categoryHistory').click();await page.waitForFunction(()=>window.History2022View?.active()&&window.History2022View.snapshot());
+ await openHistory2022Fixture(page);await page.waitForFunction(()=>window.History2022View?.active()&&window.History2022View.snapshot());
  assert.equal(await page.locator('#managePlans').isVisible(),false);
  assert.equal(await page.locator('#mobileResultsJump').textContent(),'结果列表');
  await page.locator('#categoryFuture').click();
@@ -3880,7 +3897,7 @@ test('Management dialogs use available desktop width and stay within mobile view
  await page.locator('#saved').click();
  assert.ok((await page.locator('#planDialog').boundingBox()).width>700);
  await page.locator('#planDialog').getByRole('button',{name:'关闭',exact:true}).click();
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022);
  await page.locator('#categoryAnalysis').click();await page.locator('#historyCompareOpen').click();
  assert.ok((await page.locator('#historyCompareDialog').boundingBox()).width>800);
@@ -3892,7 +3909,7 @@ test('Management dialogs use available desktop width and stay within mobile view
 
 test('Historical comparison seat changes, mayor turnover and downloadable SVG/CSV',async t=>{
  const page=await pageFor(t,{width:1440,height:950});
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022);
  await page.locator('#categoryAnalysis').click();await page.locator('#historyCompareOpen').click();
  await page.getByRole('button',{name:'同类选举变化分析'}).click();
@@ -3943,7 +3960,7 @@ test('Full plan backup merges without replacing current forecast',async t=>{
 });
 
  test('Three core workspaces expose only their respective views',async t=>{
- const page=await pageFor(t);await page.locator('#categoryHistory').click();await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022);
+ const page=await pageFor(t);await openHistory2022Fixture(page);await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022);
  assert.equal(await page.locator('#categoryHistory').getAttribute('aria-selected'),'true');assert.equal(await page.locator('#historyCoverageOpen').isVisible(),true);assert.equal(await page.locator('#historyCompareOpen').isVisible(),false);
  await page.locator('#categoryAnalysis').click();await page.locator('#historyTrendsPanel').waitFor({state:'visible'});
  assert.equal(await page.locator('#categoryAnalysis').getAttribute('aria-selected'),'true');assert.equal(await page.locator('#historyCoverageOpen').isVisible(),false);assert.equal(await page.locator('#historyCompareOpen').isVisible(),true);
@@ -3976,7 +3993,7 @@ test('Observation topics remain isolated from the history map and removed batch 
 
 test('Party-list trend displays only the nine specified parties plus others and excludes independents',async t=>{
  const page=await pageFor(t,{width:1440,height:950});
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.locator('#historyOffice').selectOption('legislative');
  await page.waitForFunction(()=>History2022View.office()==='legislative'&&History2022View.snapshot()?.year===2024);
  await page.locator('#historyElectorate').selectOption('party');
@@ -4026,7 +4043,7 @@ test('Party-list trend displays only the nine specified parties plus others and 
 
 test('Presidential party vote trend merges independents in black with an automatic percentage axis',async t=>{
  const page=await pageFor(t,{width:1440,height:950});
- await page.locator('#categoryHistory').click();await page.locator('#historyOffice').selectOption('president');
+ await openHistory2022Fixture(page);await page.locator('#historyOffice').selectOption('president');
  await page.waitForFunction(()=>History2022View.office()==='president'&&History2022View.snapshot()?.year===2024);
  await page.locator('#categoryAnalysis').click();
  const chart=page.locator('#trendCharts svg[aria-label*="候选人票得票率趋势"]');await chart.waitFor({timeout:120000});
@@ -4046,7 +4063,7 @@ test('Presidential party vote trend merges independents in black with an automat
 
 test('All vote-count lines share checkbox legends, integer headroom, zoom, pan, reset and export state',async t=>{
  const page=await pageFor(t,{width:1440,height:950});
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022);
  await openHistoryMapSettings(page);await page.locator('#historyMetric').selectOption('votes');
  await page.locator('#categoryAnalysis').click();
@@ -4297,7 +4314,7 @@ test('Township executive comparison supports town grain and retains map nodes wh
 
 test('Switching older council archives to 2024 legislative results never builds 2022 council geometry',async t=>{
  const page=await pageFor(t,{width:1440,height:960});
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022);
  await page.locator('#historyOffice').selectOption('council');
  await page.locator('#historyYear').selectOption('2018');
@@ -4377,7 +4394,7 @@ async function verifyOfficialTownExport(page,office){
 
 test('Historical township vote layers reconcile maps and official winners for council and legislature',async t=>{
  const page=await pageFor(t,{width:1440,height:950});
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.locator('#historyOffice').selectOption('council');
  await page.waitForFunction(()=>History2022View.office()==='council'&&History2022View.snapshot()?.councilTownData?.rows?.length>0,null,{timeout:40000});
  await page.locator('#historyCounty').selectOption({label:'台北市'});
@@ -4454,7 +4471,7 @@ test('Independent election comparison archive import preserves municipality merg
 
 test('History archive masks stale results and retries the selected year after a request fails',async t=>{
  const page=await pageFor(t,{width:390,height:844});
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022&&document.querySelector('#historyLoadStatus').hidden);
  const asset='**/assets/history-local-2018.json*';
  await page.route(asset,route=>route.fulfill({status:503,body:'Unavailable'}),{times:1});
@@ -4553,7 +4570,7 @@ test('Kaohsiung 2026 council town turnout preserves verification state and sourc
 
 test('Official 2026 winner notices identify only their matched geography and preserve provisional ballot totals',async t=>{
  const page=await pageFor(t);
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.locator('#historyOffice').selectOption('township');
  await page.locator('#historyYear').selectOption('2026');
  await page.waitForFunction(()=>History2022View.year()===2026&&!!History2022View.snapshot()?.provenance?.winnerNotices);
@@ -4600,7 +4617,7 @@ test('Official 2026 winner notices identify only their matched geography and pre
 
 test('Governor 1994 uses shared map, single legal seat, overview and archive cutoff',async t=>{
  const page=await pageFor(t,{width:1440,height:920},false);
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.locator('#historyOffice').selectOption('governor');
  await page.waitForFunction(()=>window.History2022View?.routeReady({office:'governor',year:1994}),{},{timeout:30000});
  assert.equal(await page.locator('#historyYear').inputValue(),'1994');
@@ -4636,7 +4653,7 @@ test('Governor 1994 uses shared map, single legal seat, overview and archive cut
 
 test('History assembly 2005 shares county and town maps, list results and exports without local seats',async t=>{
  const page=await pageFor(t,{width:1440,height:920},false);
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.locator('#historyOffice').selectOption('national-assembly');
  await page.waitForFunction(()=>window.History2022View?.routeReady({office:'national-assembly',year:2005}),{},{timeout:30000});
  assert.equal(await page.locator('#historyYear').inputValue(),'2005');
@@ -4694,7 +4711,7 @@ async function assertHistoricalCountyLabels(page,count){
 }
 test('History provincial council 1994 regional geography, legal seats and minority tables stay separate',async t=>{
  const page=await pageFor(t,{width:1440,height:920},false);
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.locator('#historyOffice').selectOption('provincial-council');
  await page.waitForFunction(()=>window.History2022View?.routeReady({office:'provincial-council',year:1994}),{},{timeout:30000});
  assert.equal(await page.locator('#historyYear').inputValue(),'1994');
@@ -4737,7 +4754,7 @@ test('History provincial council 1994 regional geography, legal seats and minori
 });
 
 test('History assembly 1996 separates regional contests, minority and old lists from 2005',async t=>{
- const page=await pageFor(t,{width:1440,height:920},false);await page.locator('#categoryHistory').click();await page.locator('#historyOffice').selectOption('national-assembly');await page.waitForFunction(()=>History2022View.routeReady({office:'national-assembly',year:2005}));await page.locator('#historyYear').selectOption('1996');await page.waitForFunction(()=>History2022View.routeReady({office:'national-assembly',year:1996}),{},{timeout:30000});
+ const page=await pageFor(t,{width:1440,height:920},false);await openHistory2022Fixture(page);await page.locator('#historyOffice').selectOption('national-assembly');await page.waitForFunction(()=>History2022View.routeReady({office:'national-assembly',year:2005}));await page.locator('#historyYear').selectOption('1996');await page.waitForFunction(()=>History2022View.routeReady({office:'national-assembly',year:1996}),{},{timeout:30000});
  assert.equal(await page.evaluate(()=>History2022View.items().length),25);assert.equal(await page.locator('#historyScale').inputValue(),'county');assert.equal(await page.locator('#labels [data-history-seat-card]').count(),0);await assertHistoricalCountyLabels(page,25);assert.match(await page.locator('#scopeTitle').textContent(),/当选席次最多政党/);assert.equal(await page.evaluate(()=>History2022View.snapshot().candidacies.length),432);assert.match(await page.locator('#scopeTitle').textContent(),/国大代表/);assert.match(await page.locator('#historyBoundaryNote').textContent(),/中区、西区/);assert.equal(await page.locator('#historyLegislativeSummary > details').count(),2);assert.equal(await page.locator('#historyLegislativeSummary > details').nth(1).locator('tbody > tr').count(),159);
  await page.locator('#historyCounty').selectOption('台北县');await page.waitForFunction(()=>History2022View.legislativeScale()==='district'&&document.querySelector('#labels [data-history-seat-card]'));assert.equal(await page.evaluate(()=>[...document.querySelectorAll('#labels [data-history-seat-card]')].reduce((n,g)=>n+Number(g.dataset.seatCount),0)),await page.evaluate(()=>History2022View.legislativeFeatures().filter(f=>f.county==='台北县').reduce((n,f)=>n+History2022View.legislativeSeatRows(f).length,0)));await page.locator('#historyCounty').selectOption('');assert.equal(await page.locator('#historyScale').inputValue(),'county');assert.equal(await page.locator('#labels [data-history-seat-card]').count(),0);
  await page.locator('#historyViewCandidates').click();assert.match(await page.locator('#historyResults thead').textContent(),/候选人/);await page.locator('#historyViewOverview').click();await page.waitForFunction(()=>HistoryWorkspace.overview()?.validVotes===10284454);await page.locator('#historyOverviewScope').selectOption('town');await page.locator('#historyOverviewCounty').selectOption('台南市');await page.locator('#historyOverviewContest').selectOption('中区');await page.waitForFunction(()=>HistoryWorkspace.overview()?.validVotes===25127);const csv=await download(page,'#historyExportCsv');assert.match(csv,/所属法定选区当选/);assert.match(csv,/中区/);await page.locator('#historyYear').selectOption('2005');await page.waitForFunction(()=>History2022View.routeReady({office:'national-assembly',year:2005}));assert.equal(await page.evaluate(()=>History2022View.snapshot().candidacies.length),0);
@@ -4746,7 +4763,7 @@ test('History assembly 1996 separates regional contests, minority and old lists 
 
 test('Historical Taipei original tables keep local minority votes and official winners separate',async t=>{
  const page=await pageFor(t,{width:1440,height:950},false);
- await page.locator('#categoryHistory').click();await page.locator('#historyCoverageOpen').click();
+ await openHistory2022Fixture(page);await page.locator('#historyCoverageOpen').click();
  await page.locator('#historyCoverageOffice').selectOption('provincial-council');
  const first=page.locator('#historyCoverageMatrix button[aria-label^="台北县 1989 "]');await first.waitFor({timeout:90000});await first.click();
  const detail=page.locator('#historyCoverageDetail');assert.match(await detail.innerText(),/1,762,958.*1,762,968/);
@@ -4764,7 +4781,7 @@ test('Historical Taipei original tables keep local minority votes and official w
 
 test('Historical coverage separates Miaoli county returns, term roster, and absent township detail',async t=>{
  const page=await pageFor(t,{width:390,height:844},false);
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022);
  await page.locator('#historyCoverageOpen').click();
  for(const [office,year,title,values] of [
@@ -4786,7 +4803,7 @@ test('Historical coverage separates Miaoli county returns, term roster, and abse
 
 test('Historical coverage distinguishes Hsinchu City 1990 term roster from newly integrated full candidate returns',async t=>{
  const page=await pageFor(t,{width:390,height:844},false);
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022);
  await page.locator('#historyCoverageOpen').click();
  await page.locator('#historyCoverageOffice').selectOption('council');
@@ -4820,7 +4837,7 @@ test('Historical coverage distinguishes Hsinchu City 1990 term roster from newly
 
 test('Historical coverage links the early Chiayi council member missing from the current council website',async t=>{
  const page=await pageFor(t,{width:390,height:844},false);
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022);
  await page.locator('#historyCoverageOpen').click();
  await page.locator('#historyCoverageOffice').selectOption('council');
@@ -4833,7 +4850,7 @@ test('Historical coverage links the early Chiayi council member missing from the
 
 test('Early legislative map and overview switch together, retaining joint and nonregional seats',async t=>{
  const page=await pageFor(t,{width:1440,height:920},false);
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.waitForFunction(()=>window.History2022View?.routeReady({office:'mayor',year:2022}),{},{timeout:45000});
  await page.locator('#historyOffice').selectOption('legislative');
  await page.waitForFunction(()=>window.History2022View?.routeReady({office:'legislative',year:2024}),{},{timeout:45000});
@@ -4879,7 +4896,7 @@ test('Early legislative map and overview switch together, retaining joint and no
 
 test('T1994 Taiwan governor has a working township map, local data and merged Tainan town filter',async t=>{
  const page=await pageFor(t,{width:1440,height:920},false);
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.waitForFunction(()=>window.History2022View?.routeReady({office:'mayor',year:2022}),{},{timeout:45000});
  await page.locator('#historyOffice').selectOption('governor');
  await page.waitForFunction(()=>History2022View.routeReady({office:'governor',year:1994}),{},{timeout:45000});
@@ -4905,7 +4922,7 @@ test('T1994 Taiwan governor has a working township map, local data and merged Ta
 
 test('Historical 1989 county clicks stay in the selected ballot; map titles cannot reset the county',async t=>{
  const page=await pageFor(t,{width:1440,height:920},false);
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.waitForFunction(()=>window.History2022View?.routeReady({office:'mayor',year:2022}),{},{timeout:45000});
  await page.locator('#historyOffice').selectOption('legislative');
  await page.waitForFunction(()=>window.History2022View?.routeReady({office:'legislative',year:2024}),{},{timeout:45000});
@@ -4960,7 +4977,7 @@ test('Historical 1989 county clicks stay in the selected ballot; map titles cann
 
 test('Early historical province and assembly map geometry, badges and fitted SVG export',async t=>{
  const page=await pageFor(t,{width:1440,height:920},false);
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.waitForFunction(()=>window.History2022View?.routeReady({office:'mayor',year:2022}),null,{timeout:60000});
  const openEarly=async(office,year)=>{
   await page.locator('#historyOffice').selectOption(office);
@@ -5018,7 +5035,7 @@ test('Early historical province and assembly map geometry, badges and fitted SVG
 
 test('History special archive failure locks the detached desktop map rail and retries',async t=>{
  const page=await pageFor(t,{width:1760,height:1000});
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022&&document.querySelector('#historyLoadStatus').hidden);
  await page.locator('#mapDataRail').waitFor({state:'visible'});
  await page.route('**/assets/history-provincial-council-1994.json*',route=>route.fulfill({status:503,body:'Unavailable'}),{times:1});
@@ -5038,7 +5055,7 @@ test('History special archive failure locks the detached desktop map rail and re
 
 test('History township finder binds once and rejects a loading or hidden scope',async t=>{
  const page=await pageFor(t,{width:1440,height:950});
- await page.locator('#categoryHistory').click();
+ await openHistory2022Fixture(page);
  await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022&&document.querySelector('#historyLoadStatus').hidden);
  await page.locator('#historyCounty').selectOption('新北市');
  await openHistoryMapSettings(page);
@@ -5117,7 +5134,7 @@ test('Mobile canvas legend is readable below the map, with no duplicate or chang
   await page.waitForFunction(()=>document.getElementById('mapDataRail').hidden);
   await page.evaluate(()=>{state.legend.show=true;renderLegend()});
   await page.waitForFunction(()=>document.querySelector('#mapRailLegend>#legend')&&!document.getElementById('mapDataRail').hidden);
-  await page.locator('#categoryHistory').click();
+  await openHistory2022Fixture(page);
   await page.waitForFunction(()=>window.SiteWorkspaceCategories?.group()==='history'&&!document.getElementById('mapWithKey').classList.contains('map-legend-below'),null,{timeout:60000});
   assert.equal(await page.locator('#legend').count(),1);
  }

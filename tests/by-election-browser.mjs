@@ -9,7 +9,7 @@ test('The public archive can browse, map, export and restore by-elections withou
  page.on('pageerror',e=>errors.push(e.message));
  await page.goto(base);
  await page.locator('#categoryHistory').click();
- await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022);
+ await page.waitForFunction(()=>window.History2022View?.routeReady({office:'mayor',year:2026})&&!document.querySelector('#categoryHistory').hasAttribute('aria-busy'));
  assert.equal(await page.locator('#historyNature').inputValue(),'regular');
  await page.locator('#historyNature').selectOption('by-election');
  await page.locator('#byElectionTitle').filter({hasText:'县市长补选'}).waitFor();

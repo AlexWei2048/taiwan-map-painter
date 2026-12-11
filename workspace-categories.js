@@ -78,7 +78,9 @@
    const view=await window.HistoryLoader.load();
    if(request!==navigation||!isCurrent())return false;
    const prior=currentRoute();
-   let destination=route||remembered[desired]||(prior?forGroup(prior,desired):null);
+   // Fresh atlas entry uses the latest published local election; explicit links
+   // and the visitor's own atlas selection retain priority.
+   let destination=route||remembered[desired]||(desired==='history'?{mode:'history',office:'mayor',year:2026,county:'',level:'county',metric:'party',view:'map'}:prior?forGroup(prior,desired):null);
    if(desired==='analysis'&&destination&&window.HistoryElectionCatalog.archiveMap(destination.office,Number(destination.year)))destination={...destination,year:window.HistoryElectionCatalog.mapYears(destination.office,window.HISTORY_2026_RESULTS_AVAILABLE===true).at(-1),county:'',view:'trends'};
    select(desired);
    if(desired==='history'&&destination?.nature==='by-election'&&!['president','governor','national-assembly','provincial-council'].includes(destination.office)){
