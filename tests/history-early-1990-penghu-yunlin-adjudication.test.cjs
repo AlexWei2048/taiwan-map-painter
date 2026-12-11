@@ -7,7 +7,7 @@ test('1990 Penghu field adjudication preserves printed values, official-register
  const out=await H.loadEarlyLocalCoverage('council',1990,norm,fetcher),e=out.counties.find(r=>r.county==='澎湖县');
  const rows=e.penghu1990Period.districts.find(d=>d.town==='馬公市').candidates;
  const x=rows.find(r=>r.ballot_number===12);
- a.equal(x.gender,'女');a.equal(x.gender_registration_as_printed,'男');a.equal(x.gender_winner_profile_as_printed,'女');a.equal(x.votes,1860);a.equal(x.party_name,null);a.equal(x.incumbent_at_election,null);
+ a.equal(x.gender,'女');a.equal(x.gender_registration_as_printed,'男');a.equal(x.gender_winner_profile_as_printed,'女');a.equal(x.votes,1860);a.equal(x.party_name,'中國國民黨');a.equal(x.incumbent_at_election,null);
  a.equal(rows.filter(r=>r.gender==='女').length,3);
  a.equal(rows.filter(r=>r.gender==='女'&&r.period_result_elected_mark).length,2);
  a.ok(e.earlyAuditGaps.some(r=>r.field==='independent_roster'));a.ok(!e.earlyAuditGaps.some(r=>r.field==='source_conflict'&&r.note.includes('吕春茶')));
