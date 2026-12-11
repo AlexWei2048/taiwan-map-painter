@@ -5335,3 +5335,27 @@ test('Village canvas mobile layout, undo and SVG export use the selected townshi
  assert.equal(counts.rendered,counts.expected);
  assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+1),true,'No horizontal page overflow');
 });
+
+test('Village canvas label hierarchy matches geographic scope',{timeout:180000},async t=>{
+ const page=await pageFor(t,{width:1440,height:950},false);
+ await page.locator('#categoryFuture').click();await page.locator('#county').selectOption('');await page.locator('#villageLevel').click();
+ await page.waitForFunction(()=>data.currentVillageMetadata?.count===7780&&document.querySelectorAll('#regions path[data-region]').length===7780,{},{timeout:90000});
+ async function check(level,min,exportCheck=false){
+  const r=await page.evaluate(level=>{
+   const features=level==='county'?data.counties:level==='town'?data.towns.filter(f=>f.county===state.county):data.villages.filter(f=>f.townId===state.villageTown);
+   const ids=new Set(features.map(f=>String(f.id))),labels=[...document.querySelectorAll('#labels text[data-label]')];
+   return {count:labels.length,wrong:labels.filter(el=>!ids.has(el.dataset.label)).map(el=>el.textContent),numeric:labels.filter(el=>el.hasAttribute('data-number-key')).length,leaders:document.querySelectorAll('#labels [data-label-leader]').length,ids:[...ids],pointer:labels.map(el=>el.style.pointerEvents)};
+  },level);
+  assert.ok(r.count>=min,level+' labels: '+r.count);assert.deepEqual(r.wrong,[]);assert.equal(r.numeric,0);
+  if(level!=='village')assert.ok(r.pointer.every(x=>x==='none'));else assert.ok(r.leaders<=6);
+  if(exportCheck){const svg=await exportSvg(page),ids=[...svg.matchAll(/<text\b[^>]*\bdata-label="([^"]+)"/g)].map(m=>m[1]);assert.ok(ids.length>=min);assert.ok(ids.every(id=>r.ids.includes(id)));}
+ }
+ await check('county',18);
+ await page.locator('#county').selectOption('台北市');await page.waitForFunction(()=>state.county==='台北市'&&document.querySelectorAll('#regions path[data-region]').length<1000&&document.querySelectorAll('#regions path[data-region]').length>100);
+ await check('town',9,true);
+ const town=await page.locator('#villageTown option').nth(1).getAttribute('value');await page.locator('#villageTown').selectOption(town);
+ await page.waitForFunction(()=>state.villageTown&&document.querySelectorAll('#regions path[data-region]').length===data.villages.filter(f=>f.townId===state.villageTown).length);
+ await check('village',1,true);
+ await page.locator('#villageTown').selectOption('');await check('town',9);
+ await page.locator('#county').selectOption('');await page.waitForFunction(()=>document.querySelectorAll('#regions path[data-region]').length===7780,{},{timeout:90000});await check('county',18);
+});
