@@ -5122,3 +5122,23 @@ test('Mobile canvas legend is readable below the map, with no duplicate or chang
   assert.equal(await page.locator('#legend').count(),1);
  }
 });
+
+
+test('Mobile historical seat legend stays complete outside the map camera and avoids hint overlap',async t=>{
+ for(const viewport of [{width:390,height:844},{width:1440,height:900}]){
+  const page=await pageFor(t,viewport,false);
+  await page.goto(base+'#/history/council/2026');
+  await page.waitForFunction(()=>window.History2022View?.routeReady({office:'council',year:2026})&&document.querySelector('#mapRailLegend>#legend [data-compact-seat-chart]'),null,{timeout:90000});
+  const check=()=>page.evaluate(()=>{
+   const legend=document.getElementById('legend'),chart=legend.querySelector('[data-compact-seat-chart]'),card=legend.firstElementChild.getBoundingClientRect(),hint=document.querySelector('#canvas .canvas-bottom').getBoundingClientRect(),map=document.querySelector('#canvas').getBoundingClientRect(),rows=[...legend.querySelectorAll('[data-seat-legend-row]')];
+   const names=['中国国民党','民主进步党','台湾民众党'];
+   return {total:Number(chart.getAttribute('data-seat-total')),dots:chart.querySelectorAll('[data-seat-dot]').length,parties:chart.querySelectorAll('[data-seat-party]').length,rows:rows.length,labels:names.map(name=>{const row=rows.find(x=>x.getAttribute('data-history-party-filter')===name),label=row?.querySelector('[data-history-legend-candidate]');return {name,text:label?.textContent,lines:label?.querySelectorAll('tspan').length}}),below:card.top>=map.bottom-1,noOverlap:hint.bottom<=card.top||hint.right<=card.left||hint.left>=card.right,allInside:rows.every(r=>{const b=r.getBoundingClientRect();return b.bottom<=card.bottom+1&&b.right<=card.right+1&&b.left>=card.left-1}),within:card.left>=0&&card.right<=innerWidth+1,unique:document.querySelectorAll('#legend').length,view:document.querySelector('#map').getAttribute('viewBox')};
+  });
+  const first=await check();assert.equal(first.total,919);assert.equal(first.dots,919);assert.equal(first.rows,first.parties);assert.ok(first.below&&first.noOverlap&&first.allInside&&first.within);assert.equal(first.unique,1);
+  for(const label of first.labels){assert.equal(label.text,label.name);assert.equal(label.lines,1);}
+  await page.locator('#zoomIn').click();const zoomed=await check();assert.notEqual(zoomed.view,first.view);assert.ok(zoomed.below&&zoomed.noOverlap&&zoomed.allInside);assert.equal(zoomed.rows,first.rows);
+  await page.locator('#fit').click();
+  const exported=await page.evaluate(()=>{const doc=new DOMParser().parseFromString(preparedExportSvg(),'image/svg+xml'),g=doc.querySelector('[data-export-map-legend]');return {dots:g?.querySelectorAll('[data-seat-dot]').length,rows:g?.querySelectorAll('[data-seat-legend-row]').length,rail:!!doc.querySelector('#mapDataRail')};});
+  assert.deepEqual(exported,{dots:919,rows:first.rows,rail:false});
+ }
+});

@@ -1516,3 +1516,8 @@ body.history-mode .map-topbar #scopeTitle{line-height:1.45;overflow-wrap:anywher
 .history-overview-card[data-group="scope"]>strong{font-size:16px;white-space:normal;overflow-wrap:anywhere;line-height:1.4}
 .map-data-rail .map-rail-all-metrics .history-overview-card.map-rail-rate>small{display:block!important;flex-basis:100%}
 .map-data-rail .map-rail-all-metrics .history-overview-card.map-rail-rate{flex-wrap:wrap}
+
+/* Historical seat legends are document-flow cards, not part of the map camera.
+   Keep all data accessible without zooming or panning the map. */
+body.history-mode:not(.comparison-embedded):not(.analysis-mode):not(.by-election-mode) #mapWithKey.map-legend-below:not(.map-rail-open)>#mapDataRail:not([hidden]){display:flex!important;position:static;width:100%;max-width:560px;max-height:none;margin:14px auto 0;overflow:visible}
+body.history-mode:not(.comparison-embedded):not(.analysis-mode):not(.by-election-mode) #mapWithKey.map-rail-open>#mapDataRail:has([data-compact-seat-chart]){position:static;max-height:none;overflow:visible;scrollbar-gutter:auto}
