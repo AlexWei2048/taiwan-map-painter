@@ -41,6 +41,12 @@ test('Historical council scope uses reviewed legal directories independently of 
  for(const county of ['台北县','桃园县']){assert.equal(C.councilCategoryStatus({snapshot:snap,county,electorate:'indigenous'}),'not-held');assert.equal(C.councilCategoryStatus({snapshot:snap,county,electorate:'mountain'}),'held');}
  assert.equal(C.councilCategoryStatus({snapshot:snap,county:'苗栗县',electorate:'mountain'}),'unverified');
  assert.equal(C.councilCategoryStatus({snapshot:snap,county:'高雄县',electorate:'mountain'}),'unverified');
+ for(const [county,types] of Object.entries(evidence.partialVerifiedAbsent['1994']))for(const electorate of types){
+  assert.equal(C.councilCategoryStatus({snapshot:snap,county,electorate}),'not-held');
+  assert.equal(C.councilCategoryStatus({snapshot:{...snap,elections:[]},county,electorate}),'unverified');
+  assert.equal(C.councilCategoryStatus({snapshot:{...snap,contests:[{election_id:'c',county_name:county,electorate}]},county,electorate}),'held');
+ }
+ assert.equal(C.councilCategoryStatus({snapshot:snap,county:'高雄县',electorate:'minority'}),'unverified');
  assert.equal(C.councilCategoryStatus({snapshot:snap,county:'金门县',electorate:'regional'}),'held');
  assert.equal(C.councilCategoryStatus({snapshot:snap,county:'金门县',electorate:'plains'}),'not-held');
  assert.equal(C.councilCategoryStatus({snapshot:{...snap,contests:[{election_id:'c',county_name:'金门县',electorate:'plains'}]},county:'金门县',electorate:'plains'}),'held');
