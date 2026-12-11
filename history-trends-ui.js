@@ -740,7 +740,7 @@ function renderLegislativePart(conf,anchor,out,nested=false){
   if(seatRows.length)renderParliaments(out,seatRows,{...effective,metric:'party'},allSeats);
  }
  const listMode=listVoteChart(conf);
- const seatHistory=conf.county&&seatBallot?[...baselineModels.values()].flatMap(item=>item.snapshot?(isLeg?legislativeTrendCache.read(item.snapshot,conf,anchor).seats:T.councilBallotRows(item.snapshot,conf).map(T.councilSeatRow)):[]):null;
+ const seatHistory=conf.county&&seatBallot&&!listMode?[...baselineModels.values()].flatMap(item=>item.snapshot?(isLeg?legislativeTrendCache.read(item.snapshot,conf,anchor).seats:T.councilBallotRows(item.snapshot,conf).map(T.councilSeatRow)):[]):null;
  const voteSeries=partySeries(voteRows,listMode,false,false,seatHistory),voteType=ballot==='all'?(isLeg?'不分区':'全部议员'):({regional:'区域',plains:'平地少数民族',mountain:'山地少数民族',party:'不分区',indigenous:'少数民族（合设）'}[ballot]||ballot);
  const voteSubject=ballot==='all'?(isLeg?'不分区民代':'全部议员'):voteType+(isLeg?'民代':'议员');
  const voteTitle=voteSubject+' · '+(isLeg&&(ballot==='all'||ballot==='party')?'政党票／旧制席次计算票得票率趋势':'候选人票得票率趋势（按所属政党汇总）');
