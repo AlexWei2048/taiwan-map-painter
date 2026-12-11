@@ -32064,6 +32064,36 @@
       ],
       "validation_note": "復閱112、113年年報原圖，兩版同源且原值一致。票數和投票率閉合，當選姓名與既有資料一致。逐人票表未取得。",
       "evidence_report": "sources/history-expansion/research/1990-1994-yunlin-lunbei/evidence.json"
+    },
+    {
+      "county": "雲林縣",
+      "election_date": "1994-01-29",
+      "supplement_type": "official_yearbook_turnout_profile",
+      "source_url": "https://drive.google.com/file/d/1YP9UZXPcHOEifmQukLx5yVPSqrfzD-bm/view",
+      "source_locator": "表3-6 市長選舉概況，印刷44–45頁，第7行（A7:L7）83/1/29",
+      "profiles": [
+        {
+          "town": "斗六市",
+          "registered_voters": 59888,
+          "ballots_cast": 47737,
+          "valid_votes": 46483,
+          "invalid_votes": 1254,
+          "candidate_count": 3,
+          "male_candidates": 3,
+          "female_candidates": 0,
+          "winner_name": "楊鎮文",
+          "turnout_pct": 79.71
+        }
+      ],
+      "supplementary_verification": {
+        "source_url": "https://drive.google.com/file/d/1YP9UZXPcHOEifmQukLx5yVPSqrfzD-bm/view",
+        "source_locator": "表3-6 市長選舉概況，印刷44–45頁，第7行（A7:L7）83/1/29",
+        "source_report": "sources/history-expansion/research/20261211-1994-douliu-mayor-turnout/evidence.json",
+        "access": "本轮Firecrawl直接读取原工作簿表格；原件字节指纹沿用研究转录，未重算。",
+        "original_data_credit": "雲林縣選舉委員會",
+        "source_sha256": "5cf7c3d46dc1b8f77ab60d87e0dfc6aee81c5ace4ba509f372dcb22f64650abc"
+      },
+      "validation_note": "原表四项投票统计、三名候选人及当选姓名闭合；保留候选人原有胜者记录，不补造逐人票数、号次或推荐，不升级为完整票表。"
     }
   ]
 }
