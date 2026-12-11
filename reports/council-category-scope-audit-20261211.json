@@ -223,6 +223,19 @@
         "regional",
         "plains",
         "mountain"
+      ],
+      "宜兰县": [
+        "regional",
+        "mountain"
+      ],
+      "新竹市": [
+        "regional"
+      ],
+      "澎湖县": [
+        "regional"
+      ],
+      "彰化县": [
+        "regional"
       ]
     },
     "1998": {
@@ -945,10 +958,8 @@
     "桃园县": "reports/1994-taoyuan-council-scope-evidence-20261202.json (新修桃園縣志地方自治志 pp258–259,263–267; table 6-15 cites county election commission's 桃園縣選務誌 pp209–217; explicitly D11 all-county plains and D12 all-county mountain, all 12 districts). Reused earlier visual transcription, PDF inaccessible through current web tool."
   },
   "remaining1994": [
-    "宜兰县",
     "苗栗县",
     "台中县",
-    "彰化县",
     "南投县",
     "云林县",
     "台南县",
@@ -956,9 +967,7 @@
     "屏东县",
     "台东县",
     "花莲县",
-    "澎湖县",
     "基隆市",
-    "新竹市",
     "台中市",
     "台南市"
   ],
@@ -969,8 +978,8 @@
   ],
   "counts": {
     "1994": {
-      "counties": 9,
-      "absent": 19
+      "counties": 13,
+      "absent": 30
     },
     "1998": {
       "counties": 25,
@@ -1007,20 +1016,11 @@
     "meaning": "county/category pairs, not missing candidate records; no original vote or seat modifications"
   },
   "remaining1994Categories": {
-    "宜兰县": [
-      "plains",
-      "indigenous"
-    ],
     "苗栗县": [
       "mountain",
       "indigenous"
     ],
     "台中县": [
-      "indigenous"
-    ],
-    "彰化县": [
-      "plains",
-      "mountain",
       "indigenous"
     ],
     "南投县": [
@@ -1051,17 +1051,7 @@
     "花莲县": [
       "indigenous"
     ],
-    "澎湖县": [
-      "plains",
-      "mountain",
-      "indigenous"
-    ],
     "基隆市": [
-      "mountain",
-      "indigenous"
-    ],
-    "新竹市": [
-      "plains",
       "mountain",
       "indigenous"
     ],
@@ -1076,7 +1066,7 @@
       "indigenous"
     ]
   },
-  "remaining1994Count": 36,
+  "remaining1994Count": 25,
   "categoryAnomaly1994": {
     "status": "unresolved",
     "site": "183 January contests, 867 seats, including 819 regional, 22 plains, 26 mountain; Kinmen 16 additional winners with partial returns",
@@ -1130,5 +1120,38 @@
       "https://catalog.digitalarchives.tw/item/00/12/fd/be.html (archived amendment title, original inaccessible)",
       "https://twlld.nmth.gov.tw/literal-detail/606 (1994 苗栗文獻 ninth issue, original winner table and roster indexed but pages not inspected)"
     ]
+  },
+  "followup2_20261211": {
+    "previousHead": "d83b9bbb0e5daabbe60599bbbd234d0c58c49c23",
+    "additionalVerifiedAbsent": 11,
+    "remaining1994Count": 25,
+    "evidence": {
+      "宜兰县": {
+        "types": [
+          "regional",
+          "mountain"
+        ],
+        "evidence": "宜兰县选委会第13届县议员选举结果清册第3页（https://web.cec.gov.tw/api/file/8c0c7bea-1128-43b9-aec7-47e7f5c1bfd9.pdf）完整列举10区范围：第1–8区地域/非山地，第9–10区山地；本轮直接核对PDF文本，截图接口失败；既有 sources/history-1994-yilan-council-register-20261202.json 已对账69人、34席及全部10区。"
+      },
+      "新竹市": {
+        "types": [
+          "regional"
+        ],
+        "evidence": "市政府《续修新竹市志》p895表5-6转载省选委会公告，5个纯地域选区、9/4/3/6/4席；p902–903 26席当选名册。详见 reports/research-handoffs/1994-hsinchu-city-council-scope-incumbents.md 及 sources/history-1994-hsinchu-city-council-profile.json；市志 https://tcmb.culture.tw/zh-tw/detail?id=167276&indexCode=Culture_Object 。采用已存档的公告核查记录，本轮未重新取得原页。"
+      },
+      "澎湖县": {
+        "types": [
+          "regional"
+        ],
+        "evidence": "《续修澎湖县志（政事志）》https://penghu.info/OBA9521A3A59796F1BC7 明确第13届沿用6个乡市选区、42人参选；六区19席及42名候选人与1994-01-30《建国日报》同期第2、3版逐票核对一致，见 sources/history-expansion/research/1994-penghu-council-contemporary-crosscheck/evidence.json；正式法定席次总表另待核，本批仅裁定类别范围。"
+      },
+      "彰化县": {
+        "types": [
+          "regional"
+        ],
+        "evidence": "县议会沿革 https://www.chcc.gov.tw/content/index.aspx?Parser=1%2C4%2C28 明确1994-01-29第13届全县八区；现存八区均地域，县议会第13届名册 https://www.chcc.gov.tw/form/Details.aspx?Parser=2%2C4%2C34%2C%2C%2C%2C37 与54席对账，县政府统计 sources/history-1994-changhua-council-profile.json 为109人、54席、632982有效票，与现档吻合。沿革网页正文仅取得搜索索引摘录；依据完整区数、独立统计及名单交叉裁定，未声称取得原公告。"
+      }
+    },
+    "verification": "核对范围依据与既有正式候选档案的整区完整性；不修改候选人、票数、席次或历史地理细节。未重跑全套 CI，不将上轮本地测试冒称为本轮结果。"
   }
 }
