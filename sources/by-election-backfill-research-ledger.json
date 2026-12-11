@@ -1505,7 +1505,22 @@
         "https://mil.news.sina.com.cn/2004-07-18/1107210988.html?from=wap",
         "https://news.tvbs.com.tw/life/468359"
       ],
-      "evidenceReport": "sources/history-expansion/research/2004-kaohsiung-vote-conflicts/evidence.json"
+      "evidenceReport": "sources/history-expansion/research/2004-kaohsiung-vote-conflicts/evidence.json",
+      "nameAdjudication": {
+        "oldValue": "蘇峻照",
+        "value": "蘇峯照",
+        "source": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=10",
+        "sourceSha256": "0e253518e18b055264188fddfdc4ad5fd60d80ec2b1f6dc81c238b843a538afe",
+        "evidenceReport": "sources/history-expansion/research/2004-kaohsiung-d5-su-name-facsimile/evidence.json",
+        "corroboration": [
+          "https://web.cec.gov.tw/api/file/4634caf5-ebe9-4617-8f28-572a7e5798cf.pdf#page=41",
+          "https://web.cec.gov.tw/api/file/e9159426-86da-4a3b-afcf-92994f4cfccc.pdf#page=1"
+        ],
+        "reviewer": "Chat",
+        "reviewedAt": "2026-12-11",
+        "reason": "蛋卷#624目验当届中选会第333次会议第10页原印为蘇峯照，原可读层蘇峻照为疑似OCR异文；本轮独立查询2014高雄市选委会同区平昌里候选人登记册第41页及9月4日登记日报，两件可读文本均为蘇峯照，作为字形旁证（非当届独立票表）。2004及2014原图截图未取，未复验SHA；政大及TaiwanVotes当届未逐项查。不迁移2014号次、推荐、性别或票数。",
+        "researchPR": 624
+      }
     },
     "by:council:2004-07-17:高雄市:4#tickets": {
       "checkedAt": "2026-12-08",
