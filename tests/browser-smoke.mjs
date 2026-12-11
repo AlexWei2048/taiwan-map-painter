@@ -5141,6 +5141,25 @@ test('Mobile canvas legend is readable below the map, with no duplicate or chang
  }
 });
 
+
+test('Mobile nationwide historical combined map uses width-limited canvas without shrinking panels',async t=>{
+ for(const width of [320,390,480]){
+  const page=await pageFor(t,{width,height:844},false);
+  await page.goto(base+'#/history/council/2026');
+  await page.waitForFunction(()=>window.History2022View?.routeReady({office:'council',year:2026})&&document.querySelector('#mapWithKey.map-legend-below #canvas.history-combined-mode.nationwide-mode')&&document.querySelector('#mapRailLegend>#legend [data-compact-seat-chart]'),null,{timeout:90000});
+  await page.locator('#fit').click();
+  const first=await page.evaluate(()=>{
+   const c=document.getElementById('canvas'),m=document.getElementById('map'),rail=document.getElementById('mapDataRail'),bounds=c.getBoundingClientRect(),r=m.getBoundingClientRect(),vb=m.viewBox.baseVal;
+   return {height:bounds.height,scale:m.getScreenCTM().a,widthScale:r.width/vb.width,view:m.getAttribute('viewBox'),below:rail.getBoundingClientRect().top>=bounds.bottom-1,panels:document.querySelectorAll('#regions>g[data-electorate]').length,paths:document.querySelectorAll('#regions path[data-region]').length,legend:document.querySelectorAll('#mapRailLegend [data-seat-dot]').length};
+  });
+  assert.ok(first.height>=400&&first.height<=530,'portrait combined map height');
+  assert.ok(first.scale>=first.widthScale*.98,'fit must remain width-limited');assert.ok(first.below&&first.panels>=3&&first.paths>0);assert.equal(first.legend,919);
+  await page.locator('#zoomIn').click();await page.waitForFunction(v=>document.querySelector('#map').getAttribute('viewBox')!==v,first.view);
+  await page.locator('#fit').click();await page.waitForFunction(v=>document.querySelector('#map').getAttribute('viewBox')===v,first.view);
+  assert.equal(await page.locator('#mapRailLegend [data-seat-dot]').count(),919);
+ }
+});
+
 test('Mobile historical seat legend stays complete outside the map camera and avoids hint overlap',async t=>{
  for(const viewport of [{width:390,height:844},{width:1440,height:900}]){
   const page=await pageFor(t,viewport,false);
