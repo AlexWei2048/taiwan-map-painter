@@ -365,7 +365,16 @@
         "https://web.cec.gov.tw/api/file/834cfef2-df44-4501-9cae-ebef0cfe6583.html",
         "https://web.cec.gov.tw/api/file/162d149a-2238-47fd-a20d-39a734ec5a7a.html"
       ],
-      "acceptance": "候选人姓名及当选人票已获原始会议记载，其余候选人票及原票券统计保持待补。"
+      "acceptance": "候选人姓名及当选人票已获原始会议记载，其余候选人票及原票券统计保持待补。",
+      "followupReview": {
+        "date": "2026-12-11",
+        "researchPR": 622,
+        "evidenceReport": "sources/history-expansion/research/2007-xianxi-by-election-certified-notice/evidence.json",
+        "findings": "原件研究转录记录2007-04-20 彰選一字第0961250223號；现有当选人蔡麗娟4520票、女、正式推荐与原研究一致。主聊天重新访问存档失败，未复验原件及SHA；只归档研究证据，不修改生产公告字段、不关闭票表任务。",
+        "source": "https://web.archive.org/web/20071022174920id_/http://ch.cec.gov.tw/files//20070418115736_0960418.pdf",
+        "noticeDate": "2007-04-20",
+        "noticeNumber": "彰選一字第0961250223號"
+      }
     },
     "by:township:2008-01-19:彰化县:溪州鄉#tickets": {
       "date": "2026-12-09",
@@ -2093,7 +2102,12 @@
       ],
       "acceptance": "公告来源字段补录，不修改得票、统计或当选结果；不计作新增核心票表。",
       "researchPR": 594,
-      "evidenceReport": "sources/history-expansion/research/2022-2023-legislative-and-wuqiu-notices.json"
+      "evidenceReport": "sources/history-expansion/research/2022-2023-legislative-and-wuqiu-notices.json",
+      "followupReview": {
+        "date": "2026-12-11",
+        "source": "https://web.cec.gov.tw/api/file/0c143a09-4a73-46bb-bb35-af3fc4f6dc13.pdf#page=1",
+        "findings": "第251次会议第八项案号1确认实际公告日期与文号；当选公告扫描未重取，姓名及票数沿用已入库原件转录。"
+      }
     },
     "by:legislative:2023-03-04:南投县:2#winner-announcement": {
       "date": "2026-12-10",
@@ -2105,7 +2119,12 @@
       ],
       "acceptance": "公告来源字段补录，不修改得票、统计或当选结果；不计作新增核心票表。",
       "researchPR": 594,
-      "evidenceReport": "sources/history-expansion/research/2022-2023-legislative-and-wuqiu-notices.json"
+      "evidenceReport": "sources/history-expansion/research/2022-2023-legislative-and-wuqiu-notices.json",
+      "followupReview": {
+        "date": "2026-12-11",
+        "source": "https://web.cec.gov.tw/api/file/0b08cead-3755-4d5c-b3d1-734d631b056c.pdf#page=1",
+        "findings": "中选会公告可读文本与行政院公报HTML均确认同一公告的日期、文号、当选人、性别、推荐、票数；两件系同一公告，不冒称独立选举数据源。"
+      }
     },
     "by:legislative:2023-01-08:台北市:3#winner-announcement": {
       "date": "2026-12-10",
@@ -2116,7 +2135,12 @@
       ],
       "acceptance": "公告来源字段补录，不修改得票、统计或当选结果；不计作新增核心票表。",
       "researchPR": 594,
-      "evidenceReport": "sources/history-expansion/research/2022-2023-legislative-and-wuqiu-notices.json"
+      "evidenceReport": "sources/history-expansion/research/2022-2023-legislative-and-wuqiu-notices.json",
+      "followupReview": {
+        "date": "2026-12-11",
+        "source": "https://web.cec.gov.tw/api/file/c57e3bdb-6172-488c-b6c0-053d81dd11b2.pdf#page=1",
+        "findings": "直接复查中选会公告可读文本，日期文号及当选人性别推荐得票相符；截图失败，未验证PDF指纹。"
+      }
     },
     "by:legislative:2022-01-09:台中市:2#winner-announcement": {
       "date": "2026-12-10",
@@ -2127,7 +2151,12 @@
       ],
       "acceptance": "公告来源字段补录，不修改得票、统计或当选结果；不计作新增核心票表。",
       "researchPR": 594,
-      "evidenceReport": "sources/history-expansion/research/2022-2023-legislative-and-wuqiu-notices.json"
+      "evidenceReport": "sources/history-expansion/research/2022-2023-legislative-and-wuqiu-notices.json",
+      "followupReview": {
+        "date": "2026-12-11",
+        "source": "https://web.cec.gov.tw/api/file/568c4c47-1ae1-49bf-8c27-df346d1f264b.pdf#page=1",
+        "findings": "直接复查中选会公告可读文本，日期文号及当选人性别推荐得票相符；截图失败，未验证PDF指纹。"
+      }
     },
     "by:township:2020-01-18:屏东县:來義鄉#winner-announcement": {
       "date": "2026-12-10",
