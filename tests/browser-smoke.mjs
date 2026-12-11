@@ -1221,7 +1221,7 @@ test('Free-paint nationwide township map displays the same township edges as the
 });
 test('Free nationwide council is regional-only with county labels and drills into all identities; legislators retain independent districts',async t=>{
  const page=await pageFor(t);await page.locator('#categoryFuture').click();
- assert.equal(await page.locator('#freeLayerPicker button').count(),4);
+ assert.equal(await page.locator('#freeLayerPicker button').count(),5);
  await page.locator('#townLevel').click();
  assert.equal(await page.locator('#regions path[data-region]').count(),22);
  await page.locator('#regions path[aria-label^="台北市"]').dispatchEvent('click');
@@ -1344,7 +1344,7 @@ test('Free nationwide council is regional-only with county labels and drills int
 });
 test('Free regional legislators use a single unframed regional-only map and show district totals in the legend',async t=>{
  const page=await pageFor(t);await page.locator('#categoryFuture').click();
- assert.deepEqual(await page.locator('#freeLayerPicker button').allTextContents(),['县市','乡镇市区','议员','立法机构区域民代']);
+ assert.deepEqual(await page.locator('#freeLayerPicker button').allTextContents(),['县市','乡镇市区','村里','议员','立法机构区域民代']);
  await page.locator('#legislativeLevel').click();
  await page.waitForFunction(()=>document.querySelector('#legend').textContent.includes('共 73 个选区'));
  await page.locator('#county').selectOption({label:'台北市'});
@@ -5288,4 +5288,23 @@ test('Candidate hover cards distinguish verified historical affiliations and pre
  await tip.getByRole('button',{name:'关闭候选人明细'}).click();
  const download=page.waitForEvent('download');await chart.locator('..').getByRole('button',{name:'SVG',exact:true}).click();const svg=await readFile(await (await download).path(),'utf8');assert.doesNotMatch(svg,/historyTrendTooltip|trend-tooltip-candidate/);
  assert.ok(await chart.locator('[data-trend-series="无党籍"]').count());
+});
+
+test('Village canvas uses current geometry and retains independent fills',async t=>{
+ const page=await pageFor(t);await page.locator('#categoryFuture').click();
+ await page.locator('#county').selectOption('台北市');
+ await page.locator('#villageLevel').click();
+ await page.waitForFunction(()=>data.currentVillageMetadata?.date==='2026-11-26'&&document.querySelectorAll('#regions path[data-region]').length>100,{},{timeout:90000});
+ assert.equal(await page.locator('#villageLevel').getAttribute('aria-pressed'),'true');
+ const town=await page.locator('#villageTown option').nth(1).getAttribute('value');
+ await page.locator('#villageTown').selectOption(town);
+ const first=page.locator('#regions path[data-region]').first();
+ const id=await first.getAttribute('data-region');assert.match(id,/^\d{11}$/);
+ await first.dispatchEvent('click');
+ const color=await page.evaluate(id=>state.fills.villages[id],id);assert.ok(color);
+ await page.locator('#townLevel').click();await page.locator('#villageLevel').click();
+ await page.locator('#villageTown').selectOption(town);
+ assert.equal(await page.evaluate(id=>state.fills.villages[id],id),color);
+ assert.equal(await page.locator('#regions path[data-region="'+id+'"]').count(),1);
+ assert.match(await page.locator('#mapVersionNote').textContent(),/2026-11-26/);
 });

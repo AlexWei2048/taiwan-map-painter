@@ -3,10 +3,10 @@
  'use strict';
  const offices=["president","legislative","mayor","council","township","governor","provincial-council","national-assembly"];
  const futureOffices=['mayor','council','township'];
- const layers=['county','town','council','legislative'];
+ const layers=['county','town','village','council','legislative'];
  const historyKeys=['level','metric','electorate','candidateScope','candidate','party','focus','townFocus','view','scope','overviewCounty','overviewArea','area','detailCounty','identity','detailDistrict','contest','years','analysis','nature','byContest','byTown'];
  const predictionKeys=['level','display','metric','electorate','candidate','district','scope','fill'];
- const freeKeys=['electorate'];
+ const freeKeys=['electorate','villageTown'];
  const choose=(v,allowed,fallback)=>allowed.includes(v)?v:fallback;
  const part=v=>encodeURIComponent(String(v));
  const queryKeys=mode=>mode==='history'?historyKeys:mode==='prediction'?predictionKeys:freeKeys;
@@ -56,7 +56,7 @@
  // Old forecast bookmarks are geographic shortcuts, not editable forecast sessions.
  function canvasRoute(r){
   if(!r)return null;
-  if(r.mode==='free')return {mode:'free',level:choose(r.level,layers,'county'),county:r.county||'',...(r.level==='council'?{electorate:choose(r.electorate,['regional','plains','mountain'],'regional')}: {})};
+  if(r.mode==='free')return {mode:'free',level:choose(r.level,layers,'county'),county:r.county||'',...(r.level==='council'?{electorate:choose(r.electorate,['regional','plains','mountain'],'regional')}: {}),...(r.level==='village'&&/^\d{8}$/.test(r.villageTown||'')?{villageTown:r.villageTown}:{})};
   if(r.mode!=='prediction')return null;
   const level=r.office==='council'?'council':r.office==='township'||['town','overlay'].includes(r.level)?'town':'county';
   return {mode:'free',level,county:r.county||'',...(level==='council'?{electorate:choose(r.electorate||r.scope,['regional','plains','mountain'],'regional')}: {})};
@@ -66,8 +66,8 @@
  root.SiteRouting=api;
  const $=id=>document.getElementById(id);
  let started=false,restoring=false,sequence=0,timer=0,lastHash=null;
- const futureLevel={counties:'county',towns:'town',council:'council',legislative:'legislative'};
- const mapLevel={county:'counties',town:'towns',council:'council',legislative:'legislative'};
+ const futureLevel={counties:'county',towns:'town',villages:'village',council:'council',legislative:'legislative'};
+ const mapLevel={county:'counties',town:'towns',village:'villages',council:'council',legislative:'legislative'};
  const textValue=id=>$(id)?.value||'';
  function read(){
   if(root.HistoryByElection?.active())return root.HistoryByElection.route();
@@ -75,7 +75,7 @@
    const r=root.History2022View.routeSelection();
    return {...r,mode:'history',analysis:r.view==='trends'&&root.HistoryObservation?.tab()!=='trends'?root.HistoryObservation?.tab():undefined};
   }
-  if(state.workspaceMode==='free')return{mode:'free',level:futureLevel[state.level]||'county',county:state.county,electorate:state.level==='council'?state.electorate.council:undefined};
+  if(state.workspaceMode==='free')return{mode:'free',level:futureLevel[state.level]||'county',county:state.county,villageTown:state.level==='villages'?state.villageTown:undefined,electorate:state.level==='council'?state.electorate.council:undefined};
   if(state.workspaceMode!=='prediction')return null;
   const vote=state.predictionDisplay==='candidateVote';
   return{mode:'prediction',office:state.predictionOffice,county:state.county,
@@ -114,7 +114,7 @@
   if(root.History2022View?.active()||state.workspaceMode!=='free'||state.fillMode==='prediction')$('workspaceFree').click();
   state.level=mapLevel[route.level]||'counties';state.county=county;
   if(state.level==='council')state.electorate.council=route.electorate;
-  state.villageTown='';erase=false;syncInputs();render();persist();
+  state.villageTown=state.level==='villages'&&data.towns.some(f=>f.id===route.villageTown&&(!county||f.county===county))?route.villageTown:'';erase=false;syncInputs();render();persist();
  }
  async function apply(hash,initial=false){
   clearTimeout(timer);
