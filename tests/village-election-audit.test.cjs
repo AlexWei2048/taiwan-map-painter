@@ -152,6 +152,15 @@ const matrix={
     }
   }
 };
+// Use three-source agreement in the synthetic fixture; no source review is presumed.
+for(const u of fixture.units){
+ const vals={registered_voters:u.registered_voters,ballots_cast:u.ballots_cast,valid_votes:u.valid_votes,invalid_votes:u.invalid_votes,...Object.fromEntries(Object.entries(u.votes).map(([k,v])=>['votes:'+k,v]))};
+ u.sourceReviews=Object.fromEntries(Object.entries(vals).map(([k,value])=>[k,{primary:Object.fromEntries(['nccu','taiwanvotes','cec'].map(id=>[id,{state:'record',url:'fixture',locator:'row',value}]))}]));
+}
+fixture.parents=fixture.parents.filter(p=>p.level!=='contest');
+fixture.parents.find(p=>p.level==='county').level='county_contest_intersection';
+fixture.fullContestAndAllScope=true;
+fixture.fullScopeEvidence=fixture.rosterEvidence;
 test('village requirements do not change the eight election categories, upper-level core rules or source order',()=>{
  assert.equal(Object.keys(config.rules).length,8);assert.equal(config.sourceVerification.sourceOrdering,'none');
  assert.ok(!config.excludedGeography.includes('village'));
@@ -170,7 +179,7 @@ test('unknown historical denominator and regular/by-election isolation',()=>{
 test('direct village rows, arithmetic and boundary proof are separate',()=>{
  const a=validateScope(fixture,config);assert.equal(a.dimensions.village_votes,'complete');assert.equal(a.dimensions.village_boundary,'partial');assert.equal(a.dimensions.reconciliation,'complete');assert.equal(a.dimensions.precinct_mapping,'na');
  const x=structuredClone(fixture);x.units[0].votes.a=3;assert.equal(validateScope(x,config).dimensions.reconciliation,'conflict');
- const y=structuredClone(fixture);y.units[0].invalid_votes=null;assert.equal(validateScope(y,config).dimensions.village_statistics,'conflict');
+ const y=structuredClone(fixture);y.units[0].invalid_votes=null;assert.equal(validateScope(y,config).dimensions.village_statistics,'unknown');
  const z=structuredClone(fixture);z.parents[0].registered_voters=4;assert.equal(validateScope(z,config).dimensions.reconciliation,'conflict');
 });
 test('combined reporting unit never credits individual villages or duplicates votes',()=>{
@@ -182,4 +191,9 @@ test('precinct mapping must carry same-scope evidence and match exact counts',()
  const x=structuredClone(fixture);x.units[0].method='verified_precinct_aggregation';assert.equal(validateScope(x,config).dimensions.precinct_mapping,'conflict');
  x.units[0].mappingEvidence=fixture.rosterEvidence;x.units[0].precincts=[{...fixture.units[0],id:'p',mappingEvidence:fixture.rosterEvidence}];assert.equal(validateScope(x,config).dimensions.precinct_mapping,'complete');
  x.units[0].precincts[0].villageIds=['other'];assert.equal(validateScope(x,config).dimensions.precinct_mapping,'conflict');
+});
+test('unreviewed numbers are not accepted and canvas boundaries never count as historical',()=>{
+ const x=structuredClone(fixture);delete x.units[0].sourceReviews;assert.equal(validateScope(x,config).acceptedSingleVillages,0);
+ const y=structuredClone(fixture);y.villages[0].geometry={historical:true,asset:'assets/map-villages-current-1.json',version:'2026',validFrom:'2020-01-01',evidence:y.rosterEvidence,validation:{status:'passed',evidence:y.rosterEvidence}};assert.notEqual(validateScope(y,config).dimensions.village_boundary,'complete');
+ const z=structuredClone(fixture);delete z.fullScopeEvidence;assert.equal(validateScope(z,config).dimensions.reconciliation,'partial');
 });

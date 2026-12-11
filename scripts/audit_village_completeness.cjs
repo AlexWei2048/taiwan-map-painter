@@ -1,4 +1,5 @@
 'use strict';
+const {auditSourceReview}=require('./election_source_review.cjs');
 // Village-only audit: do not alter the legacy completeness matrix or queue denominators.
 function applicable(config,office,year){
  return Object.entries(config.rules[office]||{}).filter(([ballot,rule])=>rule.villageLevel==="applicable_when_territorial"&&(!rule.years||rule.years.includes(year))&&(ballot!=="party_since_2008"||year>=2008)).map(([ballot])=>ballot);
@@ -38,17 +39,17 @@ function scopeAudit(matrix,by,config,registry,ledger,nature){
   if(!manifestOk)addTask(b,"actual_polling_date_ballot_scope",b.scopeStatus);
   const details=[];
   for(const s of scopes){
-   if(s.office!==b.office||s.year!==b.year||s.county!==b.county||!s.pollingDate||s.pollingDate<config.cutoffInclusive||Number(s.pollingDate.slice(0,4))>b.year||Number(s.pollingDate.slice(0,4))<b.year-1||!b.possibleBallots.includes(s.electorate)||!s.contestId||(nature==="by-election"&&(s.contestId!==b.contestId||s.pollingDate!==b.pollingDate)))throw Error("village scope identity mismatch: "+s.id);
+   if(s.office!==b.office||s.year!==b.year||s.county!==b.county||!/^\d{4}-\d{2}-\d{2}$/.test(s.pollingDate||"")||s.pollingDate<config.cutoffInclusive||Number(s.pollingDate.slice(0,4))>b.year||Number(s.pollingDate.slice(0,4))<b.year-1||!b.possibleBallots.includes(s.electorate)||!s.contestId||(nature==="by-election"&&(s.contestId!==b.contestId||s.pollingDate!==b.pollingDate)))throw Error("village scope identity mismatch: "+s.id);
    const detail=validateScope(s,config);
    details.push({id:s.id,pollingDate:s.pollingDate,electorate:s.electorate,contestId:s.contestId,...detail});
    for(const [field,status] of Object.entries(detail.dimensions))if(!["complete","na"].includes(status)){
     const specific=detail.gaps.filter(g=>g.field===field);
-    if(specific.length)for(const g of specific)addTask(b,field,g.status,s,g.village);
+    if(specific.length)for(const g of specific)addTask(b,field,status==="conflict"?"conflict":g.status,s,g.village);
     else addTask(b,field,status,s);
    }
   }
   if(!scopes.length)for(const field of dimensions)addTask(b,field,b.scopeStatus);
-  const states=Object.fromEntries(dimensions.map(f=>[f,!manifestOk||!details.length?b.scopeStatus:details.some(d=>d.dimensions[f]==="conflict")?"conflict":details.some(d=>d.dimensions[f]==="error")?"error":details.every(d=>["complete","na"].includes(d.dimensions[f]))?(details.every(d=>d.dimensions[f]==="na")?"na":"complete"):"partial"]));
+  const states=Object.fromEntries(dimensions.map(f=>[f,details.some(d=>d.dimensions[f]==="conflict")?"conflict":details.some(d=>d.dimensions[f]==="error")?"error":!manifestOk||!details.length?b.scopeStatus:details.every(d=>["complete","na"].includes(d.dimensions[f]))?(details.every(d=>d.dimensions[f]==="na")?"na":"complete"):"partial"]));
   return {...b,scopeStatus:manifestOk?"complete":b.scopeStatus,expectedVillages:null,dimensions:states,scopes:details};
  });
  const taskIds=new Set(tasks.map(t=>t.taskId));if(taskIds.size!==tasks.length)throw Error("duplicate village task ID");
@@ -73,18 +74,22 @@ function sumCounts(list,ids,fields){return Object.assign(Object.fromEntries(fiel
 function validateScope(s,config){
  const dims=Object.fromEntries(config.villageGeography.dimensions.map(k=>[k,"unknown"])),gaps=[];
  const ids=s.optionIds||[],fields=config.villageGeography.statisticsFields;
- const roster=s.villages||[],vmap=new Map(roster.map(v=>[v.id,v])),units=s.units||[],used=new Set(),precinctIds=new Set(),accepted=[];
+ const roster=s.villages||[],vmap=new Map(roster.map(v=>[v.id,v])),units=s.units||[],used=new Set(),unitIds=new Set(),precinctIds=new Set(),accepted=[];
  if(vmap.size!==roster.length||roster.some(v=>!v.id||!v.townId)||new Set(ids).size!==ids.length)throw Error("duplicate or incomplete village/option identity: "+s.id);
  const rosterOk=s.rosterComplete===true&&located(s.rosterEvidence)&&roster.length>0;
  if(rosterOk)dims.village_roster="complete";
  let conflict=false,mappingConflict=false,precinctUsed=false;
  for(const u of units){
   const members=u.villageIds||[],method=u.method;
-  if(!u.id||!members.length||new Set(members).size!==members.length||members.some(id=>!vmap.has(id)||used.has(id))) {conflict=true;continue}
-  for(const id of members)used.add(id);
+  if(!u.id||unitIds.has(u.id)||!members.length||new Set(members).size!==members.length||members.some(id=>!vmap.has(id)||used.has(id))) {conflict=true;continue}
+  unitIds.add(u.id);for(const id of members)used.add(id);
   if(!config.villageGeography.mappingMethods.includes(method)||(method==="direct_village"&&members.length!==1)||(method==="verified_precinct_aggregation"&&members.length!==1)||(method==="combined_reporting_unit"&&members.length<2)){conflict=true;continue}
   if(!located(u.evidence)||!u.review?.reviewer||!u.review?.date||!u.review?.reason||!ids.length||!located(s.optionEvidence))continue;
+  if(fields.some(k=>u[k]==null)||ids.some(id=>u.votes?.[id]==null))continue;
   if(!validCounts(u,ids,fields)){conflict=true;continue}
+  const reviewed=[...fields.map(k=>[k,u[k]]),...ids.map(id=>["votes:"+id,u.votes[id]])].map(([k,value])=>auditSourceReview(u.sourceReviews?.[k],value));
+  if(reviewed.some(x=>x.status==="conflict")){conflict=true;continue}
+  if(reviewed.some(x=>x.status!=="verified"))continue;
   const precincts=u.precincts||[];
   if(method==="verified_precinct_aggregation"||precincts.length){
    precinctUsed=true;
@@ -101,7 +106,7 @@ function validateScope(s,config){
   if(!geoOk)gaps.push({field:"historical_geography",status:"unknown",village:v});
   // Metadata alone is not proof that the geometry asset is present or spatially correct.
   const g=v.geometry;
-  if(!(geoOk&&g?.historical===true&&located(g.evidence)&&g.asset&&g.version&&g.validFrom<=s.pollingDate&&(!g.validTo||g.validTo>s.pollingDate)&&g.validation?.status==="passed"&&located(g.validation.evidence)))gaps.push({field:"village_boundary",status:"unknown",village:v});
+  if(!(geoOk&&g?.historical===true&&g.asset&&!/^assets\/map-villages-current(?:-|\.)/.test(g.asset)&&located(g.evidence)&&g.asset&&g.version&&g.validFrom<=s.pollingDate&&(!g.validTo||g.validTo>s.pollingDate)&&g.validation?.status==="passed"&&located(g.validation.evidence)))gaps.push({field:"village_boundary",status:"unknown",village:v});
   if(!(v.comparability?.status==="verified"&&located(v.comparability.evidence)))gaps.push({field:"cross_year_comparability",status:"unknown",village:v});
  }
  for(const field of ["village_votes","village_statistics"])dims[field]=conflict||mappingConflict?"conflict":rosterOk&&acceptedSingle.size===roster.length?"complete":accepted.length?"partial":"unknown";
@@ -111,7 +116,7 @@ function validateScope(s,config){
  // A combined unit spanning towns remains stored but cannot supply individual town totals.
  const parents=s.parents||[],allCovered=rosterOk&&knownMembers.size===roster.length&&!conflict&&!mappingConflict;
  if(allCovered){
-  const towns=[...new Set(roster.map(v=>v.townId))],required=[...towns.map(id=>({level:"town",id})),{level:"county",id:s.county},{level:"contest",id:s.contestId},{level:"all",id:s.electorate}];
+  const towns=[...new Set(roster.map(v=>v.townId))],required=[...towns.map(id=>({level:"town",id})),{level:"county_contest_intersection",id:s.county}];
   let incomplete=false,mismatch=false;
   for(const p of required){
    const matches=parents.filter(x=>x.level===p.level&&x.id===p.id);
@@ -122,7 +127,8 @@ function validateScope(s,config){
    if(!control||!located(control.evidence)||control.scopeId!==s.id||!validCounts(control,ids,fields)){incomplete=true;continue}
    if(!equalCounts(control,sumCounts(rows,ids,fields),ids,fields))mismatch=true;
   }
-  dims.reconciliation=mismatch?"conflict":incomplete?"partial":"complete";
+  // County/contest intersections do not establish global totals across separate scopes.
+  dims.reconciliation=mismatch?"conflict":incomplete?"partial":s.fullContestAndAllScope===true&&located(s.fullScopeEvidence)&&parents.some(p=>p.level==="all"&&p.id===s.electorate&&p.scopeId===s.id&&located(p.evidence)&&validCounts(p,ids,fields)&&equalCounts(p,sumCounts(accepted,ids,fields),ids,fields))?"complete":"partial";
  }else if(conflict||mappingConflict)dims.reconciliation="conflict";
  return {expectedVillages:rosterOk?roster.length:null,acceptedSingleVillages:acceptedSingle.size,acceptedCombinedUnits:accepted.filter(u=>u.villageIds.length>1).length,dimensions:dims,gaps};
 }
@@ -133,6 +139,10 @@ function auditVillage(nature,input){
  const registry=read(config.villageGeography.registry),ledger=read('sources/village-research-ledger.json').tasks;
  const result=scopeAudit(nature==='regular'?input:null,nature==='by-election'?input:null,config,registry,ledger,nature);
  const {tasks,inactiveLedger,...audit}=result;
+ const map=read("assets/map-villages-current.json");
+ audit.currentCanvasReference={date:map.date,count:map.count,countyCount:map.countyCount,townCount:map.townCount,source:map.source,sha256:map.sha256,historicalDenominator:false};
+ const samples=nature==="regular"?["assets/history-2022.json","assets/history-2026.json","assets/history-president-2024.json","assets/history-legislative-2024.json"]:[];
+ audit.runtimeAssetSamples=samples.map(asset=>{const d=read(asset);if(!Array.isArray(d.rows))throw Error("unreadable runtime rows: "+asset);return {asset,year:d.year,totalRows:d.rows.length,villageRows:d.rows.filter(r=>r.level==="village").length,levels:[...new Set(d.rows.map(r=>r.level))]}});
  return {villageAudit:audit,villageTasks:{schemaVersion:1,nature,revision:audit.revision,sourceUpdated:audit.sourceUpdated,taskCount:tasks.length,records:tasks,inactiveLedger}};
 }
 module.exports={auditVillage,scopeAudit,validateScope,applicable};
