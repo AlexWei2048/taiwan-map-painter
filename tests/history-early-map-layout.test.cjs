@@ -32,3 +32,17 @@ test('early scenes and regular maps share standard dimensions, type and fitting'
  assert.ok(t.scale>0);assert.ok(20*t.scale+t.tx>=200-1e-8);assert.ok(620*t.scale+t.tx<=1200+1e-8);assert.ok(900*t.scale+t.ty<=1600+1e-8);
  const early=require('node:fs').readFileSync('history-early-workspace.js','utf8');assert.match(early,/standardGeographicTransform\(\[x,y,x2,y2\],area,spec.pad\)/);assert.match(early,/townNameLabelLayout\(named,layout,font,area,null\)/);assert.doesNotMatch(early,/data-label-fallback/);
 });
+
+
+test('early SVG clears previous regular map sizing modes and sets current scope',()=>{
+ const source=require('node:fs').readFileSync('history-early-workspace.js','utf8');
+ const start=source.indexOf('function drawMap(){'),end=source.indexOf(' voteLegend=null;',start);
+ assert.ok(start>=0&&end>start);
+ const run=new Function('graph','geo','ctx','$',source.slice(start,end)+'\n} drawMap();');
+ for(const county of ['', '台北县']){
+  const flags=new Set(['canvas','history-combined-mode','council-overview-mode','council-seats-mode',county?'nationwide-mode':'county-mode']);
+  const canvas={classList:{remove:(...names)=>names.forEach(n=>flags.delete(n)),toggle:(n,on)=>on?flags.add(n):flags.delete(n)}};
+  run({}, {}, {loaded:true,county},()=>canvas);
+  assert.deepEqual([...flags].sort(),['canvas',county?'county-mode':'nationwide-mode'].sort());
+ }
+});

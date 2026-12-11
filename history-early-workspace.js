@@ -435,6 +435,11 @@ function drawLeg1989Geography(){
 }
 function drawMap(){
  if(!graph||!geo||!ctx?.loaded)return;
+ // This SVG owns its layout; modern map sizing flags must not leak across routes.
+ const canvas=$('canvas');
+ canvas.classList.remove('history-combined-mode','council-overview-mode','council-seats-mode');
+ canvas.classList.toggle('county-mode',!!ctx.county);
+ canvas.classList.toggle('nationwide-mode',!ctx.county);
  voteLegend=null;
  if(nongeo1989()){
   const rs=filtered(),groups=contests(rs).map(c=>({label:c.district,rows:c.rows,ballot:c.ballot})),heading=ballots[ctx.ballot]+'民代 · '+overview(rs).listed+'席';

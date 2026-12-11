@@ -88,7 +88,7 @@ async function capture(base,scenario,suffix){
    const start=stableSince;
    while(performance.now()-start<8000){
     await new Promise(requestAnimationFrame);
-    const box=node.getBoundingClientRect(),key=[box.width,box.height,node.querySelector('svg:not([hidden])')?.getAttribute('viewBox')].join('|');
+    const box=node.getBoundingClientRect(),key=[box.width,box.height,node.querySelector('#earlyHistoryMap')?.getAttribute('viewBox')||node.querySelector('#map')?.getAttribute('viewBox')].join('|');
     if(key!==previous){previous=key;stableSince=performance.now()}
     else if(performance.now()-stableSince>=350)return;
    }
@@ -106,6 +106,8 @@ async function capture(base,scenario,suffix){
    mapReady:document.querySelector('#loadError')?.hidden===true,
    width:document.querySelector('#canvas')?.getBoundingClientRect().width,
    height:document.querySelector('#canvas')?.getBoundingClientRect().height,
+   canvasClasses:[...document.querySelector('#canvas').classList],
+   viewBox:document.querySelector(early?'#earlyHistoryMap':'#map')?.getAttribute('viewBox'),
    nonfinite:[...document.querySelectorAll(early?'#earlyHistoryMap text':'#labels text')].filter(t=>{
     const r=t.getBoundingClientRect();
     return ![r.x,r.y,r.width,r.height].every(Number.isFinite)
