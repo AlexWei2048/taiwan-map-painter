@@ -148,7 +148,11 @@ const districtSyncWorkspace=syncWorkspace;syncWorkspace=function(){districtSyncW
 $('predictionScale').onchange=()=>applyLocalScale($('predictionScale').value);
 function editableMapReturnTarget(project,allCounties=false){
  if(project.workspaceMode==='history')return null;
- const free=project.workspaceMode==='free',root=free?'counties':({council:'council',township:'towns'}[project.predictionOffice]||'counties');
+ if(project.workspaceMode==='free'){
+  if(!project.county&&!project.villageTown)return null;
+  return {county:!allCounties&&project.level==='villages'&&project.villageTown?project.county:'',level:project.level};
+ }
+ const free=false,root=({council:'council',township:'towns'}[project.predictionOffice]||'counties');
  const county=!allCounties&&project.level!=='counties'&&(free||project.predictionScale!=='district')?project.county:'';
  if(project.county===county&&project.level===root&&(free||project.predictionScale==='district'))return null;
  return {county,level:root};
@@ -156,8 +160,8 @@ function editableMapReturnTarget(project,allCounties=false){
 function returnEditableMap(allCounties=false){
  const target=editableMapReturnTarget(state,allCounties);if(!target)return;
  const free=state.workspaceMode==='free';
- pushHistory();state.county=target.county;state.level=target.level;state.predictionRegion='';state.localTown='';state.villageTown='';state.showTownBoundaries=false;
- if(!free){state.predictionScale='district';state.predictionDisplay='composition';state.localPredictionDisplay='composition'}
+ pushHistory();state.county=target.county;state.level=target.level;state.predictionRegion='';state.localTown='';state.villageTown='';
+ if(!free){state.showTownBoundaries=false;state.predictionScale='district';state.predictionDisplay='composition';state.localPredictionDisplay='composition'}
  $('tooltip').hidden=true;syncInputs();render();persist();
 }
 $('returnTaiwanMap').onclick=()=>returnEditableMap(true);

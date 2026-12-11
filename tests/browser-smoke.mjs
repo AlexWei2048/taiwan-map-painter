@@ -290,20 +290,29 @@ test('Nationwide mayor township map colours each town from its own saved forecas
  assert.equal(await page.evaluate(()=>state.level),'counties');
  assert.ok(await page.locator('#regions path[data-region]').evaluateAll(els=>els.some(e=>e.getAttribute('fill')!=='#edf1e9')),'County-level predictions remain independent');
 });
-test('Canvas map return controls preserve town fills and distinguish parent from all counties',async t=>{
+test('Canvas map return controls preserve the selected layer and fills',async t=>{
  const page=await pageFor(t,{width:1440,height:950},false),back=page.locator('#returnTaiwanMap'),parent=page.locator('#returnParentMap');
- assert.equal(await back.isVisible(),false);
- await page.locator('#townLevel').click();
- assert.equal(await back.isVisible(),true);
+ await page.locator('#categoryFuture').click();
+ for(const [button,level] of [['countyLevel','counties'],['townLevel','towns'],['councilLevel','council'],['legislativeLevel','legislative'],['villageLevel','villages']]){
+  await page.locator('#'+button).click();assert.equal(await page.evaluate(()=>state.level),level);
+  assert.equal(await back.isVisible(),false);assert.equal(await parent.isVisible(),false);
+  await page.locator('#county').selectOption('台北市');
+  await page.waitForFunction(()=>state.county==='台北市'&&document.querySelector('#regions path[data-region]'));
+  assert.equal(await back.isVisible(),true);assert.equal(await parent.isVisible(),true);
+  const before=await page.evaluate(()=>JSON.stringify(state.fills));
+  await parent.click();assert.equal(await page.evaluate(()=>state.level),level);assert.equal(await page.locator('#county').inputValue(),'');
+  await page.locator('#county').selectOption('台北市');
+  await back.click();assert.equal(await page.evaluate(()=>state.level),level);assert.equal(await page.locator('#county').inputValue(),'');
+  assert.equal(await page.evaluate(()=>JSON.stringify(state.fills)),before);
+ }
  await page.locator('#county').selectOption('台北市');
- const id=await page.locator('#regions path[data-region]').first().getAttribute('data-region');
- await page.locator('#regions path[data-region="'+id+'"]').dispatchEvent('click');
- const saved=await page.evaluate(id=>state.fills.towns[id],id);assert.ok(saved);
- await parent.click();assert.equal(await page.evaluate(()=>state.level),'counties');assert.equal(await page.locator('#county').inputValue(),'台北市');
- await back.click();assert.equal(await page.locator('#county').inputValue(),'');assert.equal(await back.isVisible(),false);
- await page.locator('#townLevel').click();await page.locator('#county').selectOption('台北市');
- assert.equal(await page.evaluate(id=>state.fills.towns[id],id),saved);
- await back.click();assert.equal(await page.evaluate(()=>state.level),'counties');assert.equal(await page.locator('#county').inputValue(),'');
+ await page.waitForFunction(()=>data.currentVillageMetadata?.count===7780&&document.querySelectorAll('#regions path[data-region]').length>100);
+ const town=await page.locator('#villageTown option').nth(1).getAttribute('value');await page.locator('#villageTown').selectOption(town);
+ const id=await page.locator('#regions path[data-region]').first().getAttribute('data-region');await page.locator('#regions path[data-region="'+id+'"]').dispatchEvent('click');
+ const saved=await page.evaluate(id=>state.fills.villages[id],id);assert.ok(saved);
+ await parent.click();assert.deepEqual(await page.evaluate(()=>[state.level,state.county,state.villageTown]),['villages','台北市','']);
+ await page.locator('#villageTown').selectOption(town);await back.click();assert.deepEqual(await page.evaluate(()=>[state.level,state.county,state.villageTown]),['villages','','']);
+ assert.equal(await page.evaluate(id=>state.fills.villages[id],id),saved);
 });
 
 test('Published-site update time uses the served HTML Last-Modified time to minute precision',async t=>{
@@ -1208,7 +1217,7 @@ test('Free-paint nationwide township map displays the same township edges as the
  await page.locator('#returnTaiwanMap').click();
  assert.equal(await page.locator('#county').inputValue(),'');
  assert.equal(await page.locator('#regions path[data-region]').count(),22);
- assert.equal(await page.evaluate(()=>state.level),'counties','return goes to the county-level canvas');
+ assert.equal(await page.evaluate(()=>state.level),'towns','return preserves the township canvas');
  await page.locator('#townLevel').click();
  assert.equal(await page.locator('#districtBorders path[data-shared-boundary="towns"]').getAttribute('d'),baseline.township);
  assert.equal(await page.evaluate(id=>state.fills.towns[id],id),painted);
@@ -1289,7 +1298,7 @@ test('Free nationwide council is regional-only with county labels and drills int
  assert.ok(councilFills.every(x=>x.stored&&x.color===x.expected));
  assert.notEqual(councilFills[0].color,councilFills[1].color);
  await page.locator('#returnTaiwanMap').click();
- assert.equal(await page.evaluate(()=>state.level),'counties');
+ assert.equal(await page.evaluate(()=>state.level),'council');
  await page.locator('#councilLevel').click();
  assert.equal(await page.locator('#regions path[data-region]').count(),161);
  assert.equal(await page.locator('#regions path[data-region="'+council[0]+'"]').getAttribute('fill'),councilFills[0].color);
@@ -1325,7 +1334,7 @@ test('Free nationwide council is regional-only with county labels and drills int
  assert.notEqual(legislativeFills[0].color,legislativeFills[1].color);
  await page.locator('#returnTaiwanMap').click();
  assert.equal(await page.locator('#county').inputValue(),'');
- assert.equal(await page.evaluate(()=>state.level),'counties');
+ assert.equal(await page.evaluate(()=>state.level),'legislative');
  await page.locator('#legislativeLevel').click();
  assert.equal(await page.locator('#regions path[data-region="'+legislative[0]+'"]').getAttribute('fill'),legislativeFills[0].color);
  assert.equal(await page.locator('#regions path[data-region="'+legislative[1]+'"]').getAttribute('fill'),legislativeFills[1].color);
@@ -5189,7 +5198,7 @@ test('Mobile county canvas separates return navigation and zoom from the map dra
   const fills=await page.evaluate(()=>JSON.stringify(state.fills));
   await page.locator('#zoomIn').click();await page.locator('#fit').click();
   await page.locator('#returnTaiwanMap').click();
-  await page.waitForFunction(()=>state.county===''&&state.level==='counties');
+  await page.waitForFunction(()=>state.county==='');
   assert.equal(await page.evaluate(()=>JSON.stringify(state.fills)),fills);
   assert.equal(await page.locator('#mapReturnNavigation').evaluate(e=>getComputedStyle(e).position),'absolute','nationwide layout unchanged');
  }
