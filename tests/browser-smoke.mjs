@@ -5192,3 +5192,19 @@ test('Mobile county canvas separates return navigation and zoom from the map dra
   assert.equal(await page.locator('#mapReturnNavigation').evaluate(e=>getComputedStyle(e).position),'absolute','nationwide layout unchanged');
  }
 });
+
+test('Option finder matches separate keywords and disambiguates identical option names',async t=>{
+ for(const width of [320,390,1440]){
+  const context=await browser.newContext({viewport:{width,height:844}});t.after(()=>context.close());
+  const page=await context.newPage();
+  await page.setContent('<label for="historyCounty">地图范围</label><select id="historyCounty"><option>全部地区</option><optgroup label="台北市"><option value="a">大安区</option><option>中山区</option></optgroup><optgroup label="台中市"><option value="b">大安区</option><option>西区</option></optgroup><optgroup disabled label="台北市"><option>大安区</option></optgroup>'+Array.from({length:20},(_,i)=>'<option>其他地区'+i+'</option>').join('')+'</select>');
+  await page.evaluate(()=>{window.changes=0;document.getElementById('historyCounty').addEventListener('change',()=>window.changes++)});
+  await page.addScriptTag({content:await readFile(new URL('../option-finder.js',import.meta.url),'utf8')});
+  const trigger=page.locator('[data-find-select="historyCounty"]'),q=page.locator('#optionFinderQuery'),results=page.locator('#optionFinderResults button');
+  await trigger.click();await q.fill('臺北 大安');assert.equal(await results.count(),1);assert.match(await results.first().textContent(),/台北市/);
+  await q.press('Enter');assert.equal(await page.locator('#historyCounty').inputValue(),'a');assert.equal(await page.evaluate(()=>window.changes),1);
+  await trigger.click();await q.fill('大安 臺中');assert.equal(await results.count(),1);await q.press('Enter');assert.equal(await page.locator('#historyCounty').inputValue(),'b');
+  await trigger.click();await q.fill('大安');assert.equal(await results.count(),2);await q.press('Enter');assert.equal(await page.locator('#optionFinderDialog').evaluate(e=>e.open),true);await q.press('Escape');await page.locator('#optionFinderDialog').waitFor({state:'hidden'});
+  assert.equal(await page.evaluate(()=>window.changes),2);
+ }
+});
