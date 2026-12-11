@@ -365,7 +365,16 @@
         "https://web.cec.gov.tw/api/file/834cfef2-df44-4501-9cae-ebef0cfe6583.html",
         "https://web.cec.gov.tw/api/file/162d149a-2238-47fd-a20d-39a734ec5a7a.html"
       ],
-      "acceptance": "候选人姓名及当选人票已获原始会议记载，其余候选人票及原票券统计保持待补。"
+      "acceptance": "候选人姓名及当选人票已获原始会议记载，其余候选人票及原票券统计保持待补。",
+      "followupReview": {
+        "date": "2026-12-11",
+        "researchPR": 622,
+        "evidenceReport": "sources/history-expansion/research/2007-xianxi-by-election-certified-notice/evidence.json",
+        "findings": "原件研究转录记录2007-04-20 彰選一字第0961250223號；现有当选人蔡麗娟4520票、女、正式推荐与原研究一致。主聊天重新访问存档失败，未复验原件及SHA；只归档研究证据，不修改生产公告字段、不关闭票表任务。",
+        "source": "https://web.archive.org/web/20071022174920id_/http://ch.cec.gov.tw/files//20070418115736_0960418.pdf",
+        "noticeDate": "2007-04-20",
+        "noticeNumber": "彰選一字第0961250223號"
+      }
     },
     "by:township:2008-01-19:彰化县:溪州鄉#tickets": {
       "date": "2026-12-09",
@@ -1646,14 +1655,23 @@
     "by:township:1992-10-03:南投县:鹿谷鄉#tickets": {
       "date": "2026-12-08",
       "state": "pending",
-      "findings": "2026-12-08：采纳蛋卷研究 #472。南投县政府96年统计要览表3-11、工作表3-11-1第10行（印3-28页）明载第11届鹿谷乡长补选日期、参选4人、林民政及四项统计；原始工作表和汇整表相同，非两个独立来源。本轮复阅县政府出版入口并复算转录，RAR原件未能独立重取，沿用研究原件指纹。林民政为汇编所载胜者，正式当选公告未获，正式当选标记留空。完整候选票表、号次、性别、推荐、现任与当届范围仍待查。",
+      "findings": "2026-12-08：采纳蛋卷研究 #472。南投县政府96年统计要览表3-11、工作表3-11-1第10行（印3-28页）明载第11届鹿谷乡长补选日期、参选4人、林民政及四项统计；原始工作表和汇整表相同，非两个独立来源。本轮复阅县政府出版入口并复算转录，RAR原件未能独立重取，沿用研究原件指纹。林民政为汇编所载胜者，正式当选公告未获，正式当选标记留空。完整候选票表、号次、性别、推荐、现任与当届范围仍待查。 2026-12-11：林民政性别已按#627证据裁定，其他字段及正式票表保持待核。",
       "sources": [
         "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=100565",
         "https://www.nantou.gov.tw/upload/100565_1.rar"
       ],
       "acceptance": "取得当届4名完整候选人票表、正式当选公告，核实号次、推荐、性别、现任，并用候选票合计复核9582有效票；保持票表任务开放。",
       "evidenceReport": "sources/history-expansion/research/1992-lugu-township-by-election/evidence.json",
-      "researchPR": 472
+      "researchPR": 472,
+      "genderReview": {
+        "date": "2026-12-11",
+        "researchPR": 627,
+        "evidenceReport": "sources/history-expansion/research/1992-lugu-lin-gender/evidence.json",
+        "value": "男",
+        "reason": "蛋卷#627读取2005当届官方议员公报第8号，性别男，经历为鹿谷第11、12届乡长，准确对应1992第11届补选；本轮独立检索2026玉山电子报明确林哲生为前鹿谷乡长林民政与吴瑞芳之子，联合新闻亦证实亲属关系。2005公报已定位但截图失败，2004名单网页未命中姓名，沿用研究指纹与转录，不声称独立复验。政大及TaiwanVotes当届未逐项查，1992中选会原件未取得，不移植异届推荐或号次。",
+        "source": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/094%E5%B9%B4/16%E5%8D%97%E6%8A%95%E7%B8%A3/%E5%8D%97%E6%8A%95%E7%B8%A3%E7%AC%AC4%E9%81%B8%E8%88%89%E5%8D%80%E8%AD%B0%E5%93%A1.pdf",
+        "externalSource": "https://yushan-news.com/%E5%8F%B0%E7%81%A3%E5%90%8C%E9%84%89%E6%9C%83%E9%95%B7%E6%9E%97%E5%93%B2%E7%94%9F%E9%B9%BF%E8%B0%B7%E7%AB%B6%E7%B8%BD%E6%88%90%E7%AB%8B-%E8%AA%93%E8%A8%80%E7%A7%91%E6%8A%80%E5%89%B5%E6%96%B0%E7%B9%81%E6%A6%AE%E7%AB%B9%E9%B9%BF/"
+      }
     },
     "by:council:1987-08-15:屏东县:5#tickets": {
       "date": "2026-12-08",
@@ -1744,28 +1762,46 @@
       "acceptance": "取得正式完整候选人票表及当选公告；不关闭任务。"
     },
     "by:township:2020-03-21:苗栗县:南庄鄉#primary-source": {
-      "date": "2026-12-09",
+      "date": "2026-12-11",
       "state": "pending",
-      "findings": "会议执行记录实载2020-03-27已公告；候选号次、姓名、票数及投票率与现库一致。原订2020-03-27单列，不混同实际日期。主聊天复阅会议文本，原页截图失败。",
+      "findings": "会议执行记录实载2020-03-27已公告；候选号次、姓名、票数及投票率与现库一致。原订2020-03-27单列，不混同实际日期。主聊天复阅会议文本，原页截图失败。 补证选举及登记公告：苗縣選一字第1093150021號、苗縣選一字第1093150022號。Firecrawl直接取得PDF文字层，日期换行错位经原图研究转录、三日区间核对；本轮未目验签章、未重算原件指纹。",
       "sources": [
         "https://web.cec.gov.tw/api/file/c6a339c6-e1a0-4077-aaa8-cbd27a5820b5.pdf#page=2",
-        "https://web.cec.gov.tw/api/file/3a2e5432-15bf-4a61-86c3-c44490ecb346.pdf#page=4"
+        "https://web.cec.gov.tw/api/file/3a2e5432-15bf-4a61-86c3-c44490ecb346.pdf#page=4",
+        "https://web.cec.gov.tw/api/file/874a2f24-0d4a-4819-bb39-29c61f48507c.pdf#page=1",
+        "https://web.cec.gov.tw/api/file/523bbc7e-bed9-428e-aed1-9957c53d4504.pdf#page=1"
       ],
-      "acceptance": "仍待独立签章公告、原始清册及适用投票统计；保留原任务。",
+      "acceptance": "仍待独立签章公告、原始清册及适用投票统计；保留原任务。 选前公告已核；正式当选公告、原始票表仍待查。",
       "researchPR": 537,
-      "evidenceReport": "sources/history-expansion/research/2020-miaoli-township-byelection-announcements/evidence.json"
+      "evidenceReport": "sources/history-expansion/research/2020-miaoli-township-byelection-announcements/evidence.json",
+      "researchPRs": [
+        537,
+        634
+      ],
+      "additionalEvidenceReports": [
+        "sources/history-expansion/research/20261211-miaoli-signed-election-notices/evidence.json"
+      ]
     },
     "by:township:2020-05-16:苗栗县:銅鑼鄉#primary-source": {
-      "date": "2026-12-09",
+      "date": "2026-12-11",
       "state": "pending",
-      "findings": "会议执行记录实载2020-05-23已公告；候选号次、姓名、票数及投票率与现库一致。原订2020-05-22单列，不混同实际日期。主聊天复阅会议文本，原页截图失败。",
+      "findings": "会议执行记录实载2020-05-23已公告；候选号次、姓名、票数及投票率与现库一致。原订2020-05-22单列，不混同实际日期。主聊天复阅会议文本，原页截图失败。 补证选举及登记公告：苗縣選一字第1093150078號、苗縣選一字第1093150079號。Firecrawl直接取得PDF文字层，日期换行错位经原图研究转录、三日区间核对；本轮未目验签章、未重算原件指纹。",
       "sources": [
         "https://web.cec.gov.tw/api/file/2947d467-1432-44ce-91d7-a205ac8d782e.pdf#page=2",
-        "https://web.cec.gov.tw/api/file/9633bb98-9a97-41b6-b33c-67fd4b9afc2b.pdf#page=4"
+        "https://web.cec.gov.tw/api/file/9633bb98-9a97-41b6-b33c-67fd4b9afc2b.pdf#page=4",
+        "https://web.cec.gov.tw/api/file/c690e03a-11e8-4339-afed-46ceff39f69b.pdf#page=1",
+        "https://web.cec.gov.tw/api/file/36f3a4c8-05ed-4ad6-a65d-a29ab1d2e419.pdf#page=1"
       ],
-      "acceptance": "仍待独立签章公告、原始清册及适用投票统计；保留原任务。",
+      "acceptance": "仍待独立签章公告、原始清册及适用投票统计；保留原任务。 选前公告已核；正式当选公告、原始票表仍待查。",
       "researchPR": 537,
-      "evidenceReport": "sources/history-expansion/research/2020-miaoli-township-byelection-announcements/evidence.json"
+      "evidenceReport": "sources/history-expansion/research/2020-miaoli-township-byelection-announcements/evidence.json",
+      "researchPRs": [
+        537,
+        634
+      ],
+      "additionalEvidenceReports": [
+        "sources/history-expansion/research/20261211-miaoli-signed-election-notices/evidence.json"
+      ]
     },
     "by:council:2011-10-08:屏东县:15#town": {
       "date": "2026-12-10",
@@ -2108,7 +2144,12 @@
       ],
       "acceptance": "公告来源字段补录，不修改得票、统计或当选结果；不计作新增核心票表。",
       "researchPR": 594,
-      "evidenceReport": "sources/history-expansion/research/2022-2023-legislative-and-wuqiu-notices.json"
+      "evidenceReport": "sources/history-expansion/research/2022-2023-legislative-and-wuqiu-notices.json",
+      "followupReview": {
+        "date": "2026-12-11",
+        "source": "https://web.cec.gov.tw/api/file/0c143a09-4a73-46bb-bb35-af3fc4f6dc13.pdf#page=1",
+        "findings": "第251次会议第八项案号1确认实际公告日期与文号；当选公告扫描未重取，姓名及票数沿用已入库原件转录。"
+      }
     },
     "by:legislative:2023-03-04:南投县:2#winner-announcement": {
       "date": "2026-12-10",
@@ -2120,7 +2161,12 @@
       ],
       "acceptance": "公告来源字段补录，不修改得票、统计或当选结果；不计作新增核心票表。",
       "researchPR": 594,
-      "evidenceReport": "sources/history-expansion/research/2022-2023-legislative-and-wuqiu-notices.json"
+      "evidenceReport": "sources/history-expansion/research/2022-2023-legislative-and-wuqiu-notices.json",
+      "followupReview": {
+        "date": "2026-12-11",
+        "source": "https://web.cec.gov.tw/api/file/0b08cead-3755-4d5c-b3d1-734d631b056c.pdf#page=1",
+        "findings": "中选会公告可读文本与行政院公报HTML均确认同一公告的日期、文号、当选人、性别、推荐、票数；两件系同一公告，不冒称独立选举数据源。"
+      }
     },
     "by:legislative:2023-01-08:台北市:3#winner-announcement": {
       "date": "2026-12-10",
@@ -2131,7 +2177,12 @@
       ],
       "acceptance": "公告来源字段补录，不修改得票、统计或当选结果；不计作新增核心票表。",
       "researchPR": 594,
-      "evidenceReport": "sources/history-expansion/research/2022-2023-legislative-and-wuqiu-notices.json"
+      "evidenceReport": "sources/history-expansion/research/2022-2023-legislative-and-wuqiu-notices.json",
+      "followupReview": {
+        "date": "2026-12-11",
+        "source": "https://web.cec.gov.tw/api/file/c57e3bdb-6172-488c-b6c0-053d81dd11b2.pdf#page=1",
+        "findings": "直接复查中选会公告可读文本，日期文号及当选人性别推荐得票相符；截图失败，未验证PDF指纹。"
+      }
     },
     "by:legislative:2022-01-09:台中市:2#winner-announcement": {
       "date": "2026-12-10",
@@ -2142,7 +2193,12 @@
       ],
       "acceptance": "公告来源字段补录，不修改得票、统计或当选结果；不计作新增核心票表。",
       "researchPR": 594,
-      "evidenceReport": "sources/history-expansion/research/2022-2023-legislative-and-wuqiu-notices.json"
+      "evidenceReport": "sources/history-expansion/research/2022-2023-legislative-and-wuqiu-notices.json",
+      "followupReview": {
+        "date": "2026-12-11",
+        "source": "https://web.cec.gov.tw/api/file/568c4c47-1ae1-49bf-8c27-df346d1f264b.pdf#page=1",
+        "findings": "直接复查中选会公告可读文本，日期文号及当选人性别推荐得票相符；截图失败，未验证PDF指纹。"
+      }
     },
     "by:township:2020-01-18:屏东县:來義鄉#winner-announcement": {
       "date": "2026-12-10",
