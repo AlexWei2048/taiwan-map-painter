@@ -1,0 +1,1362 @@
+{
+  "election_date": "2026-11-28",
+  "county_official": "新北市",
+  "town_official": "烏來區",
+  "town_code": "65000290",
+  "nature": "regular",
+  "main_reference": "d171abc65ddc3a3fe0cb1d971a6dc190b9a6c110",
+  "source_publication": "https://web.cec.gov.tw/tpcec/article/66417",
+  "sources": {
+    "station": {
+      "url": "https://web.cec.gov.tw/api/file/06d7e2a5-708a-461b-9c35-80338112d001.pdf",
+      "sha256": "81a8d94c3a263ecd4c726cfd01deac0a910b7d40cad6918b6ffb916b0d104313"
+    },
+    "village": {
+      "url": "https://web.cec.gov.tw/api/file/42a69eb4-8ea0-45c1-a0d3-46a7738b7747.pdf",
+      "sha256": "fef62eb9b31db940b6957a047493c1f3918f0e9509de0f511f46a969b0b294ee"
+    },
+    "scope": {
+      "url": "https://web.cec.gov.tw/api/file/b1e3eccc-cbb4-496a-a643-d219dbeefe33.pdf",
+      "sha256": "bbfb69cfeb20420e281fcac7189bc954c2288c7a9b6d556e91993e0437391518"
+    }
+  },
+  "verification_status": "official_originals_reconciled_not_three_independent_sources",
+  "geographic_scope_note": "Nominal station notice is not ballot-specific. For mountain council 2462 do not assign the merged 100 valid ballots (103 cast) to either village or infer neighborhood transfer.",
+  "contests": [
+    {
+      "office": "mayor",
+      "ballot": "regional",
+      "council_district_number": null,
+      "station_pdf_pages": [
+        89
+      ],
+      "village_comparison_pdf_pages": [
+        33
+      ],
+      "ward_total": {
+        "source_reporting_label": "烏來區",
+        "candidate_votes": {
+          "1": 1457,
+          "2": 31,
+          "3": 2133
+        },
+        "valid_votes": 3621,
+        "invalid_votes": 55,
+        "ballots_cast": 3676,
+        "issued_not_cast": 0,
+        "issued_ballots": 3676,
+        "unused_ballots": 1356,
+        "registered_voters": 5032,
+        "source_turnout_pct": "73.05"
+      },
+      "precincts": [
+        {
+          "source_reporting_label": "忠治里",
+          "candidate_votes": {
+            "1": 281,
+            "2": 5,
+            "3": 339
+          },
+          "valid_votes": 625,
+          "invalid_votes": 5,
+          "ballots_cast": 630,
+          "issued_not_cast": 0,
+          "issued_ballots": 630,
+          "unused_ballots": 247,
+          "registered_voters": 877,
+          "source_turnout_pct": "71.84",
+          "station_code": "2460",
+          "nominal_scope": {
+            "village": "忠治里",
+            "neighborhoods": "1-4",
+            "pdf_page": 126
+          },
+          "reported_constituent_villages": [
+            "忠治里"
+          ],
+          "vote_scope_kind": "within_nominal_village",
+          "ballot_specific_neighborhoods": null
+        },
+        {
+          "source_reporting_label": "忠治里",
+          "candidate_votes": {
+            "1": 183,
+            "2": 5,
+            "3": 308
+          },
+          "valid_votes": 496,
+          "invalid_votes": 8,
+          "ballots_cast": 504,
+          "issued_not_cast": 0,
+          "issued_ballots": 504,
+          "unused_ballots": 160,
+          "registered_voters": 664,
+          "source_turnout_pct": "75.90",
+          "station_code": "2461",
+          "nominal_scope": {
+            "village": "忠治里",
+            "neighborhoods": "5-7",
+            "pdf_page": 126
+          },
+          "reported_constituent_villages": [
+            "忠治里"
+          ],
+          "vote_scope_kind": "within_nominal_village",
+          "ballot_specific_neighborhoods": null
+        },
+        {
+          "source_reporting_label": "烏來里",
+          "candidate_votes": {
+            "1": 321,
+            "2": 2,
+            "3": 410
+          },
+          "valid_votes": 733,
+          "invalid_votes": 13,
+          "ballots_cast": 746,
+          "issued_not_cast": 0,
+          "issued_ballots": 746,
+          "unused_ballots": 313,
+          "registered_voters": 1059,
+          "source_turnout_pct": "70.44",
+          "station_code": "2462",
+          "nominal_scope": {
+            "village": "烏來里",
+            "neighborhoods": "1-10",
+            "pdf_page": 126
+          },
+          "reported_constituent_villages": [
+            "烏來里"
+          ],
+          "vote_scope_kind": "within_nominal_village",
+          "ballot_specific_neighborhoods": null
+        },
+        {
+          "source_reporting_label": "烏來里",
+          "candidate_votes": {
+            "1": 310,
+            "2": 4,
+            "3": 491
+          },
+          "valid_votes": 805,
+          "invalid_votes": 14,
+          "ballots_cast": 819,
+          "issued_not_cast": 0,
+          "issued_ballots": 819,
+          "unused_ballots": 309,
+          "registered_voters": 1128,
+          "source_turnout_pct": "72.61",
+          "station_code": "2463",
+          "nominal_scope": {
+            "village": "烏來里",
+            "neighborhoods": "11-15",
+            "pdf_page": 126
+          },
+          "reported_constituent_villages": [
+            "烏來里"
+          ],
+          "vote_scope_kind": "within_nominal_village",
+          "ballot_specific_neighborhoods": null
+        },
+        {
+          "source_reporting_label": "孝義里",
+          "candidate_votes": {
+            "1": 94,
+            "2": 2,
+            "3": 68
+          },
+          "valid_votes": 164,
+          "invalid_votes": 3,
+          "ballots_cast": 167,
+          "issued_not_cast": 0,
+          "issued_ballots": 167,
+          "unused_ballots": 39,
+          "registered_voters": 206,
+          "source_turnout_pct": "81.07",
+          "station_code": "2464",
+          "nominal_scope": {
+            "village": "孝義里",
+            "neighborhoods": "全里",
+            "pdf_page": 126
+          },
+          "reported_constituent_villages": [
+            "孝義里"
+          ],
+          "vote_scope_kind": "within_nominal_village",
+          "ballot_specific_neighborhoods": null
+        },
+        {
+          "source_reporting_label": "信賢里",
+          "candidate_votes": {
+            "1": 149,
+            "2": 4,
+            "3": 168
+          },
+          "valid_votes": 321,
+          "invalid_votes": 9,
+          "ballots_cast": 330,
+          "issued_not_cast": 0,
+          "issued_ballots": 330,
+          "unused_ballots": 151,
+          "registered_voters": 481,
+          "source_turnout_pct": "68.61",
+          "station_code": "2465",
+          "nominal_scope": {
+            "village": "信賢里",
+            "neighborhoods": "全里",
+            "pdf_page": 126
+          },
+          "reported_constituent_villages": [
+            "信賢里"
+          ],
+          "vote_scope_kind": "within_nominal_village",
+          "ballot_specific_neighborhoods": null
+        },
+        {
+          "source_reporting_label": "福山里",
+          "candidate_votes": {
+            "1": 119,
+            "2": 9,
+            "3": 349
+          },
+          "valid_votes": 477,
+          "invalid_votes": 3,
+          "ballots_cast": 480,
+          "issued_not_cast": 0,
+          "issued_ballots": 480,
+          "unused_ballots": 137,
+          "registered_voters": 617,
+          "source_turnout_pct": "77.80",
+          "station_code": "2466",
+          "nominal_scope": {
+            "village": "福山里",
+            "neighborhoods": "全里",
+            "pdf_page": 126
+          },
+          "reported_constituent_villages": [
+            "福山里"
+          ],
+          "vote_scope_kind": "within_nominal_village",
+          "ballot_specific_neighborhoods": null
+        }
+      ],
+      "new_village_returns": [],
+      "candidate_column_identifier": "official ballot number (within contest)",
+      "candidate_ids_by_number": {
+        "3": "mayor:65000:001",
+        "1": "mayor:65000:002",
+        "2": "mayor:65000:003"
+      }
+    },
+    {
+      "office": "council",
+      "ballot": "regional",
+      "council_district_number": 9,
+      "station_pdf_pages": [
+        273,
+        274
+      ],
+      "village_comparison_pdf_pages": [
+        108,
+        109
+      ],
+      "ward_total": {
+        "source_reporting_label": "烏來區",
+        "candidate_votes": {
+          "1": 162,
+          "2": 36,
+          "3": 130,
+          "4": 175,
+          "5": 583,
+          "6": 371,
+          "7": 332,
+          "8": 3,
+          "9": 71
+        },
+        "valid_votes": 1863,
+        "invalid_votes": 41,
+        "ballots_cast": 1904,
+        "issued_not_cast": 2,
+        "issued_ballots": 1906,
+        "unused_ballots": 885,
+        "registered_voters": 2791,
+        "source_turnout_pct": "68.22"
+      },
+      "precincts": [
+        {
+          "source_reporting_label": "忠治里",
+          "candidate_votes": {
+            "1": 51,
+            "2": 13,
+            "3": 27,
+            "4": 47,
+            "5": 154,
+            "6": 88,
+            "7": 101,
+            "8": 1,
+            "9": 15
+          },
+          "valid_votes": 497,
+          "invalid_votes": 8,
+          "ballots_cast": 505,
+          "issued_not_cast": 0,
+          "issued_ballots": 505,
+          "unused_ballots": 209,
+          "registered_voters": 714,
+          "source_turnout_pct": "70.73",
+          "station_code": "2460",
+          "nominal_scope": {
+            "village": "忠治里",
+            "neighborhoods": "1-4",
+            "pdf_page": 126
+          },
+          "reported_constituent_villages": [
+            "忠治里"
+          ],
+          "vote_scope_kind": "within_nominal_village",
+          "ballot_specific_neighborhoods": null
+        },
+        {
+          "source_reporting_label": "忠治里",
+          "candidate_votes": {
+            "1": 21,
+            "2": 2,
+            "3": 15,
+            "4": 14,
+            "5": 19,
+            "6": 15,
+            "7": 23,
+            "8": 1,
+            "9": 8
+          },
+          "valid_votes": 118,
+          "invalid_votes": 1,
+          "ballots_cast": 119,
+          "issued_not_cast": 0,
+          "issued_ballots": 119,
+          "unused_ballots": 65,
+          "registered_voters": 184,
+          "source_turnout_pct": "64.67",
+          "station_code": "2461",
+          "nominal_scope": {
+            "village": "忠治里",
+            "neighborhoods": "5-7",
+            "pdf_page": 126
+          },
+          "reported_constituent_villages": [
+            "忠治里"
+          ],
+          "vote_scope_kind": "within_nominal_village",
+          "ballot_specific_neighborhoods": null
+        },
+        {
+          "source_reporting_label": "烏來里",
+          "candidate_votes": {
+            "1": 55,
+            "2": 15,
+            "3": 41,
+            "4": 66,
+            "5": 193,
+            "6": 125,
+            "7": 95,
+            "8": 0,
+            "9": 21
+          },
+          "valid_votes": 611,
+          "invalid_votes": 17,
+          "ballots_cast": 628,
+          "issued_not_cast": 2,
+          "issued_ballots": 630,
+          "unused_ballots": 273,
+          "registered_voters": 903,
+          "source_turnout_pct": "69.55",
+          "station_code": "2462",
+          "nominal_scope": {
+            "village": "烏來里",
+            "neighborhoods": "1-10",
+            "pdf_page": 126
+          },
+          "reported_constituent_villages": [
+            "烏來里"
+          ],
+          "vote_scope_kind": "within_nominal_village",
+          "ballot_specific_neighborhoods": null
+        },
+        {
+          "source_reporting_label": "烏來里",
+          "candidate_votes": {
+            "1": 15,
+            "2": 3,
+            "3": 23,
+            "4": 17,
+            "5": 73,
+            "6": 46,
+            "7": 35,
+            "8": 0,
+            "9": 7
+          },
+          "valid_votes": 219,
+          "invalid_votes": 6,
+          "ballots_cast": 225,
+          "issued_not_cast": 0,
+          "issued_ballots": 225,
+          "unused_ballots": 155,
+          "registered_voters": 380,
+          "source_turnout_pct": "59.21",
+          "station_code": "2463",
+          "nominal_scope": {
+            "village": "烏來里",
+            "neighborhoods": "11-15",
+            "pdf_page": 126
+          },
+          "reported_constituent_villages": [
+            "烏來里"
+          ],
+          "vote_scope_kind": "within_nominal_village",
+          "ballot_specific_neighborhoods": null
+        },
+        {
+          "source_reporting_label": "孝義里",
+          "candidate_votes": {
+            "1": 8,
+            "2": 0,
+            "3": 3,
+            "4": 10,
+            "5": 46,
+            "6": 56,
+            "7": 29,
+            "8": 1,
+            "9": 10
+          },
+          "valid_votes": 163,
+          "invalid_votes": 3,
+          "ballots_cast": 166,
+          "issued_not_cast": 0,
+          "issued_ballots": 166,
+          "unused_ballots": 39,
+          "registered_voters": 205,
+          "source_turnout_pct": "80.98",
+          "station_code": "2464",
+          "nominal_scope": {
+            "village": "孝義里",
+            "neighborhoods": "全里",
+            "pdf_page": 126
+          },
+          "reported_constituent_villages": [
+            "孝義里"
+          ],
+          "vote_scope_kind": "within_nominal_village",
+          "ballot_specific_neighborhoods": null
+        },
+        {
+          "source_reporting_label": "信賢里",
+          "candidate_votes": {
+            "1": 8,
+            "2": 1,
+            "3": 10,
+            "4": 14,
+            "5": 69,
+            "6": 29,
+            "7": 35,
+            "8": 0,
+            "9": 4
+          },
+          "valid_votes": 170,
+          "invalid_votes": 4,
+          "ballots_cast": 174,
+          "issued_not_cast": 0,
+          "issued_ballots": 174,
+          "unused_ballots": 102,
+          "registered_voters": 276,
+          "source_turnout_pct": "63.04",
+          "station_code": "2465",
+          "nominal_scope": {
+            "village": "信賢里",
+            "neighborhoods": "全里",
+            "pdf_page": 126
+          },
+          "reported_constituent_villages": [
+            "信賢里"
+          ],
+          "vote_scope_kind": "within_nominal_village",
+          "ballot_specific_neighborhoods": null
+        },
+        {
+          "source_reporting_label": "福山里",
+          "candidate_votes": {
+            "1": 4,
+            "2": 2,
+            "3": 11,
+            "4": 7,
+            "5": 29,
+            "6": 12,
+            "7": 14,
+            "8": 0,
+            "9": 6
+          },
+          "valid_votes": 85,
+          "invalid_votes": 2,
+          "ballots_cast": 87,
+          "issued_not_cast": 0,
+          "issued_ballots": 87,
+          "unused_ballots": 42,
+          "registered_voters": 129,
+          "source_turnout_pct": "67.44",
+          "station_code": "2466",
+          "nominal_scope": {
+            "village": "福山里",
+            "neighborhoods": "全里",
+            "pdf_page": 126
+          },
+          "reported_constituent_villages": [
+            "福山里"
+          ],
+          "vote_scope_kind": "within_nominal_village",
+          "ballot_specific_neighborhoods": null
+        }
+      ],
+      "new_village_returns": [],
+      "candidate_column_identifier": "official ballot number (within contest)",
+      "existing_contest_id": "council:65000:09",
+      "candidate_ids_by_number": {
+        "1": "council:65000:09:001",
+        "4": "council:65000:09:002",
+        "6": "council:65000:09:003",
+        "3": "council:65000:09:004",
+        "7": "council:65000:09:005",
+        "5": "council:65000:09:006",
+        "9": "council:65000:09:007",
+        "8": "council:65000:09:008",
+        "2": "council:65000:09:009"
+      }
+    },
+    {
+      "office": "council",
+      "ballot": "plains",
+      "council_district_number": 12,
+      "station_pdf_pages": [
+        471,
+        472
+      ],
+      "village_comparison_pdf_pages": [
+        185,
+        186
+      ],
+      "ward_total": {
+        "source_reporting_label": "烏來區",
+        "candidate_votes": {
+          "1": 10,
+          "2": 4,
+          "3": 36,
+          "4": 1,
+          "5": 15,
+          "6": 12,
+          "7": 11
+        },
+        "valid_votes": 89,
+        "invalid_votes": 3,
+        "ballots_cast": 92,
+        "issued_not_cast": 0,
+        "issued_ballots": 92,
+        "unused_ballots": 49,
+        "registered_voters": 141,
+        "source_turnout_pct": "65.25"
+      },
+      "precincts": [
+        {
+          "source_reporting_label": "忠治里",
+          "candidate_votes": {
+            "1": 3,
+            "2": 0,
+            "3": 2,
+            "4": 1,
+            "5": 1,
+            "6": 4,
+            "7": 1
+          },
+          "valid_votes": 12,
+          "invalid_votes": 0,
+          "ballots_cast": 12,
+          "issued_not_cast": 0,
+          "issued_ballots": 12,
+          "unused_ballots": 11,
+          "registered_voters": 23,
+          "source_turnout_pct": "52.17",
+          "station_code": "2460",
+          "nominal_scope": {
+            "village": "忠治里",
+            "neighborhoods": "1-4",
+            "pdf_page": 126
+          },
+          "reported_constituent_villages": [
+            "忠治里"
+          ],
+          "vote_scope_kind": "within_nominal_village",
+          "ballot_specific_neighborhoods": null
+        },
+        {
+          "source_reporting_label": "忠治里",
+          "candidate_votes": {
+            "1": 3,
+            "2": 1,
+            "3": 10,
+            "4": 0,
+            "5": 5,
+            "6": 1,
+            "7": 4
+          },
+          "valid_votes": 24,
+          "invalid_votes": 0,
+          "ballots_cast": 24,
+          "issued_not_cast": 0,
+          "issued_ballots": 24,
+          "unused_ballots": 11,
+          "registered_voters": 35,
+          "source_turnout_pct": "68.57",
+          "station_code": "2461",
+          "nominal_scope": {
+            "village": "忠治里",
+            "neighborhoods": "5-7",
+            "pdf_page": 126
+          },
+          "reported_constituent_villages": [
+            "忠治里"
+          ],
+          "vote_scope_kind": "within_nominal_village",
+          "ballot_specific_neighborhoods": null
+        },
+        {
+          "source_reporting_label": "烏來里",
+          "candidate_votes": {
+            "1": 3,
+            "2": 1,
+            "3": 7,
+            "4": 0,
+            "5": 1,
+            "6": 0,
+            "7": 2
+          },
+          "valid_votes": 14,
+          "invalid_votes": 1,
+          "ballots_cast": 15,
+          "issued_not_cast": 0,
+          "issued_ballots": 15,
+          "unused_ballots": 2,
+          "registered_voters": 17,
+          "source_turnout_pct": "88.24",
+          "station_code": "2462",
+          "nominal_scope": {
+            "village": "烏來里",
+            "neighborhoods": "1-10",
+            "pdf_page": 126
+          },
+          "reported_constituent_villages": [
+            "烏來里"
+          ],
+          "vote_scope_kind": "within_nominal_village",
+          "ballot_specific_neighborhoods": null
+        },
+        {
+          "source_reporting_label": "烏來里",
+          "candidate_votes": {
+            "1": 1,
+            "2": 2,
+            "3": 9,
+            "4": 0,
+            "5": 2,
+            "6": 6,
+            "7": 1
+          },
+          "valid_votes": 21,
+          "invalid_votes": 2,
+          "ballots_cast": 23,
+          "issued_not_cast": 0,
+          "issued_ballots": 23,
+          "unused_ballots": 11,
+          "registered_voters": 34,
+          "source_turnout_pct": "67.65",
+          "station_code": "2463",
+          "nominal_scope": {
+            "village": "烏來里",
+            "neighborhoods": "11-15",
+            "pdf_page": 126
+          },
+          "reported_constituent_villages": [
+            "烏來里"
+          ],
+          "vote_scope_kind": "within_nominal_village",
+          "ballot_specific_neighborhoods": null
+        },
+        {
+          "source_reporting_label": "孝義里",
+          "candidate_votes": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0,
+            "7": 0
+          },
+          "valid_votes": 0,
+          "invalid_votes": 0,
+          "ballots_cast": 0,
+          "issued_not_cast": 0,
+          "issued_ballots": 0,
+          "unused_ballots": 0,
+          "registered_voters": 0,
+          "source_turnout_pct": "0.00",
+          "station_code": "2464",
+          "nominal_scope": {
+            "village": "孝義里",
+            "neighborhoods": "全里",
+            "pdf_page": 126
+          },
+          "reported_constituent_villages": [
+            "孝義里"
+          ],
+          "vote_scope_kind": "within_nominal_village",
+          "ballot_specific_neighborhoods": null
+        },
+        {
+          "source_reporting_label": "信賢里",
+          "candidate_votes": {
+            "1": 0,
+            "2": 0,
+            "3": 1,
+            "4": 0,
+            "5": 3,
+            "6": 1,
+            "7": 0
+          },
+          "valid_votes": 5,
+          "invalid_votes": 0,
+          "ballots_cast": 5,
+          "issued_not_cast": 0,
+          "issued_ballots": 5,
+          "unused_ballots": 7,
+          "registered_voters": 12,
+          "source_turnout_pct": "41.67",
+          "station_code": "2465",
+          "nominal_scope": {
+            "village": "信賢里",
+            "neighborhoods": "全里",
+            "pdf_page": 126
+          },
+          "reported_constituent_villages": [
+            "信賢里"
+          ],
+          "vote_scope_kind": "within_nominal_village",
+          "ballot_specific_neighborhoods": null
+        },
+        {
+          "source_reporting_label": "福山里",
+          "candidate_votes": {
+            "1": 0,
+            "2": 0,
+            "3": 7,
+            "4": 0,
+            "5": 3,
+            "6": 0,
+            "7": 3
+          },
+          "valid_votes": 13,
+          "invalid_votes": 0,
+          "ballots_cast": 13,
+          "issued_not_cast": 0,
+          "issued_ballots": 13,
+          "unused_ballots": 7,
+          "registered_voters": 20,
+          "source_turnout_pct": "65.00",
+          "station_code": "2466",
+          "nominal_scope": {
+            "village": "福山里",
+            "neighborhoods": "全里",
+            "pdf_page": 126
+          },
+          "reported_constituent_villages": [
+            "福山里"
+          ],
+          "vote_scope_kind": "within_nominal_village",
+          "ballot_specific_neighborhoods": null
+        }
+      ],
+      "new_village_returns": [],
+      "candidate_column_identifier": "official ballot number (within contest)",
+      "existing_contest_id": "council:65000:12",
+      "candidate_ids_by_number": {
+        "3": "council:65000:12:001",
+        "6": "council:65000:12:002",
+        "7": "council:65000:12:003",
+        "2": "council:65000:12:004",
+        "5": "council:65000:12:005",
+        "1": "council:65000:12:006",
+        "4": "council:65000:12:007"
+      }
+    },
+    {
+      "office": "council",
+      "ballot": "mountain",
+      "council_district_number": 13,
+      "station_pdf_pages": [
+        673,
+        674
+      ],
+      "village_comparison_pdf_pages": [
+        269,
+        270
+      ],
+      "ward_total": {
+        "source_reporting_label": "烏來區",
+        "candidate_votes": {
+          "1": 176,
+          "2": 438,
+          "3": 19,
+          "4": 637,
+          "5": 64,
+          "6": 320
+        },
+        "valid_votes": 1654,
+        "invalid_votes": 24,
+        "ballots_cast": 1678,
+        "issued_not_cast": 0,
+        "issued_ballots": 1678,
+        "unused_ballots": 421,
+        "registered_voters": 2099,
+        "source_turnout_pct": "79.94"
+      },
+      "precincts": [
+        {
+          "source_reporting_label": "忠治里",
+          "candidate_votes": {
+            "1": 11,
+            "2": 24,
+            "3": 0,
+            "4": 44,
+            "5": 16,
+            "6": 18
+          },
+          "valid_votes": 113,
+          "invalid_votes": 0,
+          "ballots_cast": 113,
+          "issued_not_cast": 0,
+          "issued_ballots": 113,
+          "unused_ballots": 27,
+          "registered_voters": 140,
+          "source_turnout_pct": "80.71",
+          "station_code": "2460",
+          "nominal_scope": {
+            "village": "忠治里",
+            "neighborhoods": "1-4",
+            "pdf_page": 126
+          },
+          "reported_constituent_villages": [
+            "忠治里"
+          ],
+          "vote_scope_kind": "within_nominal_village",
+          "ballot_specific_neighborhoods": null
+        },
+        {
+          "source_reporting_label": "忠治里",
+          "candidate_votes": {
+            "1": 31,
+            "2": 142,
+            "3": 6,
+            "4": 88,
+            "5": 34,
+            "6": 53
+          },
+          "valid_votes": 354,
+          "invalid_votes": 7,
+          "ballots_cast": 361,
+          "issued_not_cast": 0,
+          "issued_ballots": 361,
+          "unused_ballots": 84,
+          "registered_voters": 445,
+          "source_turnout_pct": "81.12",
+          "station_code": "2461",
+          "nominal_scope": {
+            "village": "忠治里",
+            "neighborhoods": "5-7",
+            "pdf_page": 126
+          },
+          "reported_constituent_villages": [
+            "忠治里"
+          ],
+          "vote_scope_kind": "within_nominal_village",
+          "ballot_specific_neighborhoods": null
+        },
+        {
+          "source_reporting_label": "烏來里、孝義里",
+          "candidate_votes": {
+            "1": 25,
+            "2": 14,
+            "3": 3,
+            "4": 25,
+            "5": 2,
+            "6": 31
+          },
+          "valid_votes": 100,
+          "invalid_votes": 3,
+          "ballots_cast": 103,
+          "issued_not_cast": 0,
+          "issued_ballots": 103,
+          "unused_ballots": 37,
+          "registered_voters": 140,
+          "source_turnout_pct": "73.57",
+          "station_code": "2462",
+          "nominal_scope": {
+            "village": "烏來里",
+            "neighborhoods": "1-10",
+            "pdf_page": 126
+          },
+          "reported_constituent_villages": [
+            "烏來里",
+            "孝義里"
+          ],
+          "vote_scope_kind": "merged_villages_keep_intact",
+          "ballot_specific_neighborhoods": null
+        },
+        {
+          "source_reporting_label": "烏來里",
+          "candidate_votes": {
+            "1": 78,
+            "2": 144,
+            "3": 6,
+            "4": 236,
+            "5": 3,
+            "6": 98
+          },
+          "valid_votes": 565,
+          "invalid_votes": 6,
+          "ballots_cast": 571,
+          "issued_not_cast": 0,
+          "issued_ballots": 571,
+          "unused_ballots": 142,
+          "registered_voters": 713,
+          "source_turnout_pct": "80.08",
+          "station_code": "2463",
+          "nominal_scope": {
+            "village": "烏來里",
+            "neighborhoods": "11-15",
+            "pdf_page": 126
+          },
+          "reported_constituent_villages": [
+            "烏來里"
+          ],
+          "vote_scope_kind": "partial_village_separate_from_merged",
+          "ballot_specific_neighborhoods": null
+        },
+        {
+          "source_reporting_label": "孝義里",
+          "candidate_votes": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0
+          },
+          "valid_votes": 0,
+          "invalid_votes": 0,
+          "ballots_cast": 0,
+          "issued_not_cast": 0,
+          "issued_ballots": 0,
+          "unused_ballots": 0,
+          "registered_voters": 0,
+          "source_turnout_pct": "0.00",
+          "station_code": "2464",
+          "nominal_scope": {
+            "village": "孝義里",
+            "neighborhoods": "全里",
+            "pdf_page": 126
+          },
+          "reported_constituent_villages": [
+            "孝義里"
+          ],
+          "vote_scope_kind": "source_zero_not_village_total",
+          "ballot_specific_neighborhoods": null
+        },
+        {
+          "source_reporting_label": "信賢里",
+          "candidate_votes": {
+            "1": 22,
+            "2": 41,
+            "3": 1,
+            "4": 64,
+            "5": 3,
+            "6": 16
+          },
+          "valid_votes": 147,
+          "invalid_votes": 4,
+          "ballots_cast": 151,
+          "issued_not_cast": 0,
+          "issued_ballots": 151,
+          "unused_ballots": 42,
+          "registered_voters": 193,
+          "source_turnout_pct": "78.24",
+          "station_code": "2465",
+          "nominal_scope": {
+            "village": "信賢里",
+            "neighborhoods": "全里",
+            "pdf_page": 126
+          },
+          "reported_constituent_villages": [
+            "信賢里"
+          ],
+          "vote_scope_kind": "within_nominal_village",
+          "ballot_specific_neighborhoods": null
+        },
+        {
+          "source_reporting_label": "福山里",
+          "candidate_votes": {
+            "1": 9,
+            "2": 73,
+            "3": 3,
+            "4": 180,
+            "5": 6,
+            "6": 104
+          },
+          "valid_votes": 375,
+          "invalid_votes": 4,
+          "ballots_cast": 379,
+          "issued_not_cast": 0,
+          "issued_ballots": 379,
+          "unused_ballots": 89,
+          "registered_voters": 468,
+          "source_turnout_pct": "80.98",
+          "station_code": "2466",
+          "nominal_scope": {
+            "village": "福山里",
+            "neighborhoods": "全里",
+            "pdf_page": 126
+          },
+          "reported_constituent_villages": [
+            "福山里"
+          ],
+          "vote_scope_kind": "within_nominal_village",
+          "ballot_specific_neighborhoods": null
+        }
+      ],
+      "new_village_returns": [],
+      "candidate_column_identifier": "official ballot number (within contest)",
+      "existing_contest_id": "council:65000:13",
+      "candidate_ids_by_number": {
+        "6": "council:65000:13:001",
+        "2": "council:65000:13:002",
+        "5": "council:65000:13:003",
+        "4": "council:65000:13:004",
+        "3": "council:65000:13:005",
+        "1": "council:65000:13:006"
+      }
+    },
+    {
+      "office": "township",
+      "ballot": "mountain",
+      "council_district_number": null,
+      "station_pdf_pages": [
+        695
+      ],
+      "village_comparison_pdf_pages": [
+        283
+      ],
+      "ward_total": {
+        "source_reporting_label": "烏來區",
+        "candidate_votes": {
+          "1": 316,
+          "2": 1986,
+          "3": 1259
+        },
+        "valid_votes": 3561,
+        "invalid_votes": 105,
+        "ballots_cast": 3666,
+        "issued_not_cast": 0,
+        "issued_ballots": 3666,
+        "unused_ballots": 1350,
+        "registered_voters": 5016,
+        "source_turnout_pct": "73.09"
+      },
+      "precincts": [
+        {
+          "source_reporting_label": "忠治里",
+          "candidate_votes": {
+            "1": 52,
+            "2": 412,
+            "3": 146
+          },
+          "valid_votes": 610,
+          "invalid_votes": 20,
+          "ballots_cast": 630,
+          "issued_not_cast": 0,
+          "issued_ballots": 630,
+          "unused_ballots": 245,
+          "registered_voters": 875,
+          "source_turnout_pct": "72.00",
+          "station_code": "2460",
+          "nominal_scope": {
+            "village": "忠治里",
+            "neighborhoods": "1-4",
+            "pdf_page": 126
+          },
+          "reported_constituent_villages": [
+            "忠治里"
+          ],
+          "vote_scope_kind": "within_nominal_village",
+          "ballot_specific_neighborhoods": null
+        },
+        {
+          "source_reporting_label": "忠治里",
+          "candidate_votes": {
+            "1": 34,
+            "2": 241,
+            "3": 212
+          },
+          "valid_votes": 487,
+          "invalid_votes": 15,
+          "ballots_cast": 502,
+          "issued_not_cast": 0,
+          "issued_ballots": 502,
+          "unused_ballots": 160,
+          "registered_voters": 662,
+          "source_turnout_pct": "75.83",
+          "station_code": "2461",
+          "nominal_scope": {
+            "village": "忠治里",
+            "neighborhoods": "5-7",
+            "pdf_page": 126
+          },
+          "reported_constituent_villages": [
+            "忠治里"
+          ],
+          "vote_scope_kind": "within_nominal_village",
+          "ballot_specific_neighborhoods": null
+        },
+        {
+          "source_reporting_label": "烏來里",
+          "candidate_votes": {
+            "1": 84,
+            "2": 387,
+            "3": 242
+          },
+          "valid_votes": 713,
+          "invalid_votes": 31,
+          "ballots_cast": 744,
+          "issued_not_cast": 0,
+          "issued_ballots": 744,
+          "unused_ballots": 314,
+          "registered_voters": 1058,
+          "source_turnout_pct": "70.32",
+          "station_code": "2462",
+          "nominal_scope": {
+            "village": "烏來里",
+            "neighborhoods": "1-10",
+            "pdf_page": 126
+          },
+          "reported_constituent_villages": [
+            "烏來里"
+          ],
+          "vote_scope_kind": "within_nominal_village",
+          "ballot_specific_neighborhoods": null
+        },
+        {
+          "source_reporting_label": "烏來里",
+          "candidate_votes": {
+            "1": 82,
+            "2": 400,
+            "3": 315
+          },
+          "valid_votes": 797,
+          "invalid_votes": 17,
+          "ballots_cast": 814,
+          "issued_not_cast": 0,
+          "issued_ballots": 814,
+          "unused_ballots": 306,
+          "registered_voters": 1120,
+          "source_turnout_pct": "72.68",
+          "station_code": "2463",
+          "nominal_scope": {
+            "village": "烏來里",
+            "neighborhoods": "11-15",
+            "pdf_page": 126
+          },
+          "reported_constituent_villages": [
+            "烏來里"
+          ],
+          "vote_scope_kind": "within_nominal_village",
+          "ballot_specific_neighborhoods": null
+        },
+        {
+          "source_reporting_label": "孝義里",
+          "candidate_votes": {
+            "1": 16,
+            "2": 63,
+            "3": 78
+          },
+          "valid_votes": 157,
+          "invalid_votes": 10,
+          "ballots_cast": 167,
+          "issued_not_cast": 0,
+          "issued_ballots": 167,
+          "unused_ballots": 39,
+          "registered_voters": 206,
+          "source_turnout_pct": "81.07",
+          "station_code": "2464",
+          "nominal_scope": {
+            "village": "孝義里",
+            "neighborhoods": "全里",
+            "pdf_page": 126
+          },
+          "reported_constituent_villages": [
+            "孝義里"
+          ],
+          "vote_scope_kind": "within_nominal_village",
+          "ballot_specific_neighborhoods": null
+        },
+        {
+          "source_reporting_label": "信賢里",
+          "candidate_votes": {
+            "1": 32,
+            "2": 190,
+            "3": 102
+          },
+          "valid_votes": 324,
+          "invalid_votes": 5,
+          "ballots_cast": 329,
+          "issued_not_cast": 0,
+          "issued_ballots": 329,
+          "unused_ballots": 151,
+          "registered_voters": 480,
+          "source_turnout_pct": "68.54",
+          "station_code": "2465",
+          "nominal_scope": {
+            "village": "信賢里",
+            "neighborhoods": "全里",
+            "pdf_page": 126
+          },
+          "reported_constituent_villages": [
+            "信賢里"
+          ],
+          "vote_scope_kind": "within_nominal_village",
+          "ballot_specific_neighborhoods": null
+        },
+        {
+          "source_reporting_label": "福山里",
+          "candidate_votes": {
+            "1": 16,
+            "2": 293,
+            "3": 164
+          },
+          "valid_votes": 473,
+          "invalid_votes": 7,
+          "ballots_cast": 480,
+          "issued_not_cast": 0,
+          "issued_ballots": 480,
+          "unused_ballots": 135,
+          "registered_voters": 615,
+          "source_turnout_pct": "78.05",
+          "station_code": "2466",
+          "nominal_scope": {
+            "village": "福山里",
+            "neighborhoods": "全里",
+            "pdf_page": 126
+          },
+          "reported_constituent_villages": [
+            "福山里"
+          ],
+          "vote_scope_kind": "within_nominal_village",
+          "ballot_specific_neighborhoods": null
+        }
+      ],
+      "new_village_returns": [
+        {
+          "source_reporting_label": "烏來里",
+          "candidate_votes": {
+            "1": 166,
+            "2": 787,
+            "3": 557
+          },
+          "valid_votes": 1510,
+          "invalid_votes": 48,
+          "ballots_cast": 1558,
+          "issued_not_cast": 0,
+          "issued_ballots": 1558,
+          "unused_ballots": 620,
+          "registered_voters": 2178,
+          "source_turnout_pct": "71.53"
+        },
+        {
+          "source_reporting_label": "忠治里",
+          "candidate_votes": {
+            "1": 86,
+            "2": 653,
+            "3": 358
+          },
+          "valid_votes": 1097,
+          "invalid_votes": 35,
+          "ballots_cast": 1132,
+          "issued_not_cast": 0,
+          "issued_ballots": 1132,
+          "unused_ballots": 405,
+          "registered_voters": 1537,
+          "source_turnout_pct": "73.65"
+        },
+        {
+          "source_reporting_label": "福山里",
+          "candidate_votes": {
+            "1": 16,
+            "2": 293,
+            "3": 164
+          },
+          "valid_votes": 473,
+          "invalid_votes": 7,
+          "ballots_cast": 480,
+          "issued_not_cast": 0,
+          "issued_ballots": 480,
+          "unused_ballots": 135,
+          "registered_voters": 615,
+          "source_turnout_pct": "78.05"
+        },
+        {
+          "source_reporting_label": "信賢里",
+          "candidate_votes": {
+            "1": 32,
+            "2": 190,
+            "3": 102
+          },
+          "valid_votes": 324,
+          "invalid_votes": 5,
+          "ballots_cast": 329,
+          "issued_not_cast": 0,
+          "issued_ballots": 329,
+          "unused_ballots": 151,
+          "registered_voters": 480,
+          "source_turnout_pct": "68.54"
+        },
+        {
+          "source_reporting_label": "孝義里",
+          "candidate_votes": {
+            "1": 16,
+            "2": 63,
+            "3": 78
+          },
+          "valid_votes": 157,
+          "invalid_votes": 10,
+          "ballots_cast": 167,
+          "issued_not_cast": 0,
+          "issued_ballots": 167,
+          "unused_ballots": 39,
+          "registered_voters": 206,
+          "source_turnout_pct": "81.07"
+        }
+      ],
+      "candidate_column_identifier": "official ballot number (within contest)",
+      "candidate_ids_by_number": {
+        "3": "township:65000:65000290:001",
+        "1": "township:65000:65000290:002",
+        "2": "township:65000:65000290:003"
+      },
+      "existing_contest_id": "township:65000:65000290",
+      "existing_electorate_label_note": "main uses regional for this office; official source is 直轄市原住民區長. Research label describes office; do not create a second contest."
+    }
+  ]
+}
