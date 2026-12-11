@@ -28,3 +28,26 @@ test('Council category absence requires a full known county directory, not missi
  assert.equal(status({completeness:'partial'}),'unverified');assert.equal(status({elections:[{office:'council',election_id:'c',coverage:'partial'}]}),'unverified');assert.equal(status({year:1994}),'unverified');assert.equal(status({contests:[]}),'unverified');
  const src=fs.readFileSync('app.js','utf8');assert.match(src,/'no-election':\{label:'无该类型选举',fill:'#ffffff'\}/);assert.match(src,/'no-category':\{label:'该类型选举范围待核'/);assert.doesNotMatch(src,/未收录该类别选区/);
 });
+
+
+test('Historical council scope uses reviewed legal directories independently of missing results',()=>{
+ const evidence=require('../reports/council-category-scope-audit-20261211.json');
+ for(const [year,counties] of Object.entries(evidence.countyCategories))for(const [county,categories] of Object.entries(counties)){
+  const snapshot={year:Number(year),elections:[{office:'council',election_id:'c'}],contests:[]};
+  for(const electorate of ['regional','plains','mountain','indigenous'])assert.equal(C.councilCategoryStatus({snapshot,county,electorate}),categories.includes(electorate)?'held':'not-held',year+' '+county+' '+electorate);
+  assert.equal(C.councilCategoryStatus({snapshot,county,electorate:'minority'}),categories.some(e=>e!=='regional')?'held':'not-held');
+ }
+ const snap={year:1994,elections:[{office:'council',election_id:'c'}],contests:[]};
+ for(const county of ['台北县','桃园县']){assert.equal(C.councilCategoryStatus({snapshot:snap,county,electorate:'indigenous'}),'not-held');assert.equal(C.councilCategoryStatus({snapshot:snap,county,electorate:'mountain'}),'held');}
+ for(const county of ['苗栗县','高雄县']){
+  assert.equal(C.councilCategoryStatus({snapshot:snap,county,electorate:'mountain'}),'held');
+  assert.equal(C.councilCategoryStatus({snapshot:snap,county,electorate:'indigenous'}),'not-held');
+  assert.equal(C.councilCategoryStatus({snapshot:{...snap,elections:[]},county,electorate:'mountain'}),'unverified');
+ }
+ assert.equal(C.councilCategoryStatus({snapshot:snap,county:'高雄县',electorate:'plains'}),'not-held');
+ assert.equal(evidence.remaining1994Count,0);
+ assert.equal(evidence.categoryAnomaly1994.status,'scope_adjudicated_held_classification_migration_pending');
+ assert.equal(C.councilCategoryStatus({snapshot:snap,county:'金门县',electorate:'regional'}),'held');
+ assert.equal(C.councilCategoryStatus({snapshot:snap,county:'金门县',electorate:'plains'}),'not-held');
+ assert.equal(C.councilCategoryStatus({snapshot:{...snap,contests:[{election_id:'c',county_name:'金门县',electorate:'plains'}]},county:'金门县',electorate:'plains'}),'held');
+});
