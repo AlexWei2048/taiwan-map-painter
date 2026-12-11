@@ -995,5 +995,120 @@
     "assertions": 592,
     "changed": 226,
     "meaning": "county/category pairs, not missing candidate records; no original vote or seat modifications"
+  },
+  "remaining1994Categories": {
+    "台北县": [
+      "indigenous"
+    ],
+    "宜兰县": [
+      "plains",
+      "indigenous"
+    ],
+    "桃园县": [
+      "indigenous"
+    ],
+    "苗栗县": [
+      "mountain",
+      "indigenous"
+    ],
+    "台中县": [
+      "indigenous"
+    ],
+    "彰化县": [
+      "plains",
+      "mountain",
+      "indigenous"
+    ],
+    "南投县": [
+      "plains",
+      "indigenous"
+    ],
+    "云林县": [
+      "plains",
+      "mountain",
+      "indigenous"
+    ],
+    "台南县": [
+      "plains",
+      "mountain",
+      "indigenous"
+    ],
+    "高雄县": [
+      "plains",
+      "mountain",
+      "indigenous"
+    ],
+    "屏东县": [
+      "indigenous"
+    ],
+    "台东县": [
+      "indigenous"
+    ],
+    "花莲县": [
+      "indigenous"
+    ],
+    "澎湖县": [
+      "plains",
+      "mountain",
+      "indigenous"
+    ],
+    "基隆市": [
+      "mountain",
+      "indigenous"
+    ],
+    "新竹市": [
+      "plains",
+      "mountain",
+      "indigenous"
+    ],
+    "台中市": [
+      "plains",
+      "mountain",
+      "indigenous"
+    ],
+    "台南市": [
+      "plains",
+      "mountain",
+      "indigenous"
+    ]
+  },
+  "remaining1994Count": 38,
+  "categoryAnomaly1994": {
+    "status": "unresolved",
+    "site": "183 January contests, 867 seats, including 819 regional, 22 plains, 26 mountain; Kinmen 16 additional winners with partial returns",
+    "officialSummary": "884 elected including 22 plains and 30 mountain; national statistical yearbook gives 883 actual winners, discrepancy unresolved",
+    "suspects": [
+      {
+        "county": "苗栗县",
+        "district": 8,
+        "area": "泰安乡",
+        "winner": "黄月娥",
+        "votes": 1268
+      },
+      {
+        "county": "高雄县",
+        "district": 8,
+        "area": "茂林乡",
+        "winner": "张正信",
+        "votes": 654
+      },
+      {
+        "county": "高雄县",
+        "district": 9,
+        "area": "桃源乡",
+        "winner": "谢瑞民",
+        "votes": 749
+      },
+      {
+        "county": "高雄县",
+        "district": 10,
+        "area": "三民乡",
+        "winner": "李玉章",
+        "votes": 544
+      }
+    ],
+    "source": "https://web.cec.gov.tw/api/file/ed28cb00-ced1-4fe4-abf6-0e7c37fee85d.pdf",
+    "priorAudit": "reports/1994-kaohsiung-county-counting-crosscheck-20261201.json",
+    "decision": "Four-seat mountain shortfall and later biographies are leads, not sufficient proof of legal electorate in 1994. Obtain contemporaneous nomination/constituency notice; do not reclassify or change seats/votes."
   }
 }
