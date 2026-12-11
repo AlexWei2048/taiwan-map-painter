@@ -63,7 +63,7 @@ try{
    await page.evaluate(()=>$('workspaceFree').click());
    metrics.ms.firstHistory=await measured(page,async()=>{
     await page.locator('#categoryHistory').click();
-    await waitHistory(page,2022);
+    await waitHistory(page,2026);
    });
    await page.locator('#historyCounty').selectOption('高雄市');
    metrics.ms.cold2018=await measured(page,async()=>{
