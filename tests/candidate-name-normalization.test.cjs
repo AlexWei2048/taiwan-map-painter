@@ -23,3 +23,11 @@ test('Correct previously cached name strings without changing unrelated text',()
  for(const [wrong,correct] of Object.entries(N.cachedAliases)){assert.ok(cache.includes('"name":"'+wrong+'"'));assert.equal(N.correct(wrong),correct)}
  assert.equal(N.correct('魏耀干 · 乾燥 · 多烈-尤干'),'魏耀乾 · 乾燥 · 多烈-尤干');
 });
+
+test('Preserve 乾 in the nested 1994 Hsinchu council archive',()=>{
+ const archive=require('../assets/history-local-1994-council.json');
+ const district=archive.districts.find(d=>d.county==='新竹縣'&&d.number===4);
+ const row=district.candidates.find(c=>c[0]===3);
+ assert.equal(row[1],'莊乾槿');assert.equal(row[2],3463);
+ assert.equal(convert(row[1]),'庄乾槿');assert.equal(convert('庄乾槿'),'庄乾槿');
+});
