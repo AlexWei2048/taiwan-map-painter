@@ -290,20 +290,29 @@ test('Nationwide mayor township map colours each town from its own saved forecas
  assert.equal(await page.evaluate(()=>state.level),'counties');
  assert.ok(await page.locator('#regions path[data-region]').evaluateAll(els=>els.some(e=>e.getAttribute('fill')!=='#edf1e9')),'County-level predictions remain independent');
 });
-test('Canvas map return controls preserve town fills and distinguish parent from all counties',async t=>{
+test('Canvas map return controls preserve the selected layer and fills',async t=>{
  const page=await pageFor(t,{width:1440,height:950},false),back=page.locator('#returnTaiwanMap'),parent=page.locator('#returnParentMap');
- assert.equal(await back.isVisible(),false);
- await page.locator('#townLevel').click();
- assert.equal(await back.isVisible(),true);
+ await page.locator('#categoryFuture').click();
+ for(const [button,level] of [['countyLevel','counties'],['townLevel','towns'],['councilLevel','council'],['legislativeLevel','legislative'],['villageLevel','villages']]){
+  await page.locator('#'+button).click();assert.equal(await page.evaluate(()=>state.level),level);
+  assert.equal(await back.isVisible(),false);assert.equal(await parent.isVisible(),false);
+  await page.locator('#county').selectOption('台北市');
+  await page.waitForFunction(()=>state.county==='台北市'&&document.querySelector('#regions path[data-region]'));
+  assert.equal(await back.isVisible(),true);assert.equal(await parent.isVisible(),true);
+  const before=await page.evaluate(()=>JSON.stringify(state.fills));
+  await parent.click();assert.equal(await page.evaluate(()=>state.level),level);assert.equal(await page.locator('#county').inputValue(),'');
+  await page.locator('#county').selectOption('台北市');
+  await back.click();assert.equal(await page.evaluate(()=>state.level),level);assert.equal(await page.locator('#county').inputValue(),'');
+  assert.equal(await page.evaluate(()=>JSON.stringify(state.fills)),before);
+ }
  await page.locator('#county').selectOption('台北市');
- const id=await page.locator('#regions path[data-region]').first().getAttribute('data-region');
- await page.locator('#regions path[data-region="'+id+'"]').dispatchEvent('click');
- const saved=await page.evaluate(id=>state.fills.towns[id],id);assert.ok(saved);
- await parent.click();assert.equal(await page.evaluate(()=>state.level),'counties');assert.equal(await page.locator('#county').inputValue(),'台北市');
- await back.click();assert.equal(await page.locator('#county').inputValue(),'');assert.equal(await back.isVisible(),false);
- await page.locator('#townLevel').click();await page.locator('#county').selectOption('台北市');
- assert.equal(await page.evaluate(id=>state.fills.towns[id],id),saved);
- await back.click();assert.equal(await page.evaluate(()=>state.level),'counties');assert.equal(await page.locator('#county').inputValue(),'');
+ await page.waitForFunction(()=>data.currentVillageMetadata?.count===7780&&document.querySelectorAll('#regions path[data-region]').length>100);
+ const town=await page.locator('#villageTown option').nth(1).getAttribute('value');await page.locator('#villageTown').selectOption(town);
+ const id=await page.locator('#regions path[data-region]').first().getAttribute('data-region');await page.locator('#regions path[data-region="'+id+'"]').dispatchEvent('click');
+ const saved=await page.evaluate(id=>state.fills.villages[id],id);assert.ok(saved);
+ await parent.click();assert.deepEqual(await page.evaluate(()=>[state.level,state.county,state.villageTown]),['villages','台北市','']);
+ await page.locator('#villageTown').selectOption(town);await back.click();assert.deepEqual(await page.evaluate(()=>[state.level,state.county,state.villageTown]),['villages','','']);
+ assert.equal(await page.evaluate(id=>state.fills.villages[id],id),saved);
 });
 
 test('Published-site update time uses the served HTML Last-Modified time to minute precision',async t=>{
@@ -1208,7 +1217,7 @@ test('Free-paint nationwide township map displays the same township edges as the
  await page.locator('#returnTaiwanMap').click();
  assert.equal(await page.locator('#county').inputValue(),'');
  assert.equal(await page.locator('#regions path[data-region]').count(),22);
- assert.equal(await page.evaluate(()=>state.level),'counties','return goes to the county-level canvas');
+ assert.equal(await page.evaluate(()=>state.level),'towns','return preserves the township canvas');
  await page.locator('#townLevel').click();
  assert.equal(await page.locator('#districtBorders path[data-shared-boundary="towns"]').getAttribute('d'),baseline.township);
  assert.equal(await page.evaluate(id=>state.fills.towns[id],id),painted);
@@ -1289,7 +1298,7 @@ test('Free nationwide council is regional-only with county labels and drills int
  assert.ok(councilFills.every(x=>x.stored&&x.color===x.expected));
  assert.notEqual(councilFills[0].color,councilFills[1].color);
  await page.locator('#returnTaiwanMap').click();
- assert.equal(await page.evaluate(()=>state.level),'counties');
+ assert.equal(await page.evaluate(()=>state.level),'council');
  await page.locator('#councilLevel').click();
  assert.equal(await page.locator('#regions path[data-region]').count(),161);
  assert.equal(await page.locator('#regions path[data-region="'+council[0]+'"]').getAttribute('fill'),councilFills[0].color);
@@ -1325,7 +1334,7 @@ test('Free nationwide council is regional-only with county labels and drills int
  assert.notEqual(legislativeFills[0].color,legislativeFills[1].color);
  await page.locator('#returnTaiwanMap').click();
  assert.equal(await page.locator('#county').inputValue(),'');
- assert.equal(await page.evaluate(()=>state.level),'counties');
+ assert.equal(await page.evaluate(()=>state.level),'legislative');
  await page.locator('#legislativeLevel').click();
  assert.equal(await page.locator('#regions path[data-region="'+legislative[0]+'"]').getAttribute('fill'),legislativeFills[0].color);
  assert.equal(await page.locator('#regions path[data-region="'+legislative[1]+'"]').getAttribute('fill'),legislativeFills[1].color);
@@ -5189,7 +5198,7 @@ test('Mobile county canvas separates return navigation and zoom from the map dra
   const fills=await page.evaluate(()=>JSON.stringify(state.fills));
   await page.locator('#zoomIn').click();await page.locator('#fit').click();
   await page.locator('#returnTaiwanMap').click();
-  await page.waitForFunction(()=>state.county===''&&state.level==='counties');
+  await page.waitForFunction(()=>state.county==='');
   assert.equal(await page.evaluate(()=>JSON.stringify(state.fills)),fills);
   assert.equal(await page.locator('#mapReturnNavigation').evaluate(e=>getComputedStyle(e).position),'absolute','nationwide layout unchanged');
  }
@@ -5346,16 +5355,21 @@ test('Village canvas label hierarchy matches geographic scope',{timeout:180000},
    const ids=new Set(features.map(f=>String(f.id))),labels=[...document.querySelectorAll('#labels text[data-label]')];
    return {count:labels.length,wrong:labels.filter(el=>!ids.has(el.dataset.label)).map(el=>el.textContent),numeric:labels.filter(el=>el.hasAttribute('data-number-key')).length,leaders:document.querySelectorAll('#labels [data-label-leader]').length,ids:[...ids],pointer:labels.map(el=>el.style.pointerEvents)};
   },level);
-  assert.ok(r.count>=min,level+' labels: '+r.count);assert.deepEqual(r.wrong,[]);assert.equal(r.numeric,0);
-  if(level!=='village')assert.ok(r.pointer.every(x=>x==='none'));else assert.ok(r.leaders<=6);
+  assert.ok(r.count>=min,level+' labels: '+r.count);assert.deepEqual(r.wrong,[]);assert.ok(r.pointer.every(x=>x==='auto'));
+  const index=await page.evaluate(()=>[...document.querySelectorAll('#labels [data-number-key]')].map(el=>({id:el.dataset.label,number:el.dataset.numberKey,match:[...document.querySelectorAll('#mapNumberKeyRows tr')].some(row=>row.dataset.region===el.dataset.label&&row.querySelector('th').textContent===el.dataset.numberKey)})));assert.ok(index.every(q=>q.match));assert.equal(index.length,r.numeric);assert.equal(new Set(index.map(q=>q.number)).size,index.length);
   if(exportCheck){const svg=await exportSvg(page),ids=[...svg.matchAll(/<text\b[^>]*\bdata-label="([^"]+)"/g)].map(m=>m[1]);assert.ok(ids.length>=min);assert.ok(ids.every(id=>r.ids.includes(id)));}
  }
  await check('county',18);
- await page.locator('#county').selectOption('台北市');await page.waitForFunction(()=>state.county==='台北市'&&document.querySelectorAll('#regions path[data-region]').length<1000&&document.querySelectorAll('#regions path[data-region]').length>100);
+ const initial=await page.evaluate(()=>JSON.stringify(state.fills.villages));const taipeiId=await page.evaluate(()=>data.villages.find(f=>f.county==='台北市').id);
+ await page.locator('#regions path[data-region="'+taipeiId+'"]').dispatchEvent('click');assert.equal(await page.evaluate(()=>state.county),'台北市');assert.equal(await page.evaluate(()=>JSON.stringify(state.fills.villages)),initial);await page.waitForFunction(()=>state.county==='台北市'&&document.querySelectorAll('#regions path[data-region]').length<1000&&document.querySelectorAll('#regions path[data-region]').length>100);
  await check('town',9,true);
- const town=await page.locator('#villageTown option').nth(1).getAttribute('value');await page.locator('#villageTown').selectOption(town);
+ const town=await page.evaluate(()=>data.towns.filter(f=>f.county==='台北市').sort((a,b)=>data.villages.filter(v=>v.townId===b.id).length-data.villages.filter(v=>v.townId===a.id).length)[0].id);
+ const target=await page.evaluate(town=>data.villages.find(f=>f.townId===town).id,town);await page.locator('#regions path[data-region="'+target+'"]').dispatchEvent('click');assert.equal(await page.evaluate(()=>state.villageTown),town);assert.equal(await page.evaluate(()=>JSON.stringify(state.fills.villages)),initial);
  await page.waitForFunction(()=>state.villageTown&&document.querySelectorAll('#regions path[data-region]').length===data.villages.filter(f=>f.townId===state.villageTown).length);
  await check('village',1,true);
+ const labelsBefore=await page.locator('#labels [data-number-key]').evaluateAll(nodes=>nodes.map(n=>[n.dataset.label,n.dataset.numberKey]));await page.locator('#zoomIn').click();await page.waitForTimeout(250);assert.deepEqual(await page.locator('#labels [data-number-key]').evaluateAll(nodes=>nodes.map(n=>[n.dataset.label,n.dataset.numberKey])),labelsBefore);await page.locator('#fit').click();
+ const numbered=page.locator('#mapNumberKeyRows tr:not([data-unplaced-label])').first();assert.ok(await numbered.count(),'Dense township has numbered index');const numberId=await numbered.getAttribute('data-region');await numbered.locator('button').click();assert.ok(await page.evaluate(id=>state.fills.villages[id],numberId),'Index selects exact village');
+ await page.locator('#undo').click();assert.equal(await page.evaluate(()=>JSON.stringify(state.fills.villages)),initial);
  await page.locator('#villageTown').selectOption('');await check('town',9);
  await page.locator('#county').selectOption('');await page.waitForFunction(()=>document.querySelectorAll('#regions path[data-region]').length===7780,{},{timeout:90000});await check('county',18);
 });
