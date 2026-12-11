@@ -5044,9 +5044,14 @@ test('Canvas workbench styles are isolated and controls remain reachable at desk
    assert.ok(box.width>=(viewport.width<=700?44:40),'zoom control target');
    await control.click();
   }
-  await page.locator('#categoryHistory').click();
-  assert.equal(await active(),'','history must not inherit canvas styles');
-  await page.locator('#categoryAnalysis').click();
-  assert.equal(await active(),'','analysis must not inherit canvas styles');
+  // The workspace does not select history until its lazy loader completes.
+  for(const [id,group] of [['categoryHistory','history'],['categoryAnalysis','analysis']]){
+   await page.locator('#'+id).click();
+   await page.waitForFunction(({id,group})=>window.SiteWorkspaceCategories?.group()===group&&document.getElementById(id).getAttribute('aria-selected')==='true'&&!document.getElementById(id).hasAttribute('aria-busy'),{id,group},{timeout:60000});
+   assert.equal(await active(),'',group+' must not inherit canvas styles');
+  }
+  await page.locator('#categoryFuture').click();
+  await page.waitForFunction(()=>window.SiteWorkspaceCategories?.group()==='future'&&document.getElementById('categoryFuture').getAttribute('aria-selected')==='true');
+  assert.equal(await active(),'1','canvas styles restore when returning to editing');
  }
 });

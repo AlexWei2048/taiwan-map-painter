@@ -73,7 +73,20 @@ async function capture(base,scenario,suffix){
     &&document.querySelector('#mapLoadingStatus')?.hidden!==false,null,{timeout:60000});
   await page.evaluate(()=>document.fonts.ready);
   await page.addStyleTag({content:'*,*::before,*::after{animation:none!important;transition:none!important;caret-color:transparent!important}'});
+  // Wait for lazy workspace navigation and actual map size to settle.
+  await page.waitForFunction(()=>!document.querySelector('.workspace-categories [aria-busy="true"]'),null,{timeout:60000});
   await page.locator('#canvas').scrollIntoViewIfNeeded();
+  await page.evaluate(async()=>{
+   const node=document.querySelector('#canvas');let previous='',stableSince=performance.now();
+   const start=stableSince;
+   while(performance.now()-start<8000){
+    await new Promise(requestAnimationFrame);
+    const box=node.getBoundingClientRect(),key=[box.width,box.height,node.querySelector('svg:not([hidden])')?.getAttribute('viewBox')].join('|');
+    if(key!==previous){previous=key;stableSince=performance.now()}
+    else if(performance.now()-stableSince>=350)return;
+   }
+   throw Error('Map dimensions did not stabilize before screenshot');
+  });
   const layout=await page.evaluate(early=>{
    const countyNames=[...document.querySelectorAll('#earlyHistoryMap [data-early-county-label-layer] text')];
    const townNames=[...document.querySelectorAll('#earlyHistoryMap [data-early-town-label-layer] text,#earlyHistoryMap > g[pointer-events="none"] > text')].filter(n=>/[乡镇市区]$/.test(n.textContent.trim()));
