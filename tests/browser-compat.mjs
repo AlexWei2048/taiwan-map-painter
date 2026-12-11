@@ -12,6 +12,8 @@ test(engine+' desktop and mobile core workflows', {timeout:180000},async t=>{
  for(const viewport of [{width:1440,height:950},{width:390,height:844}]){
   const context=await browser.newContext({viewport,acceptDownloads:true});
   try{
+   // The third-party analytics beacon is not part of the local app under test.
+   await context.route('https://static.cloudflareinsights.com/beacon.min.js*',route=>route.fulfill({contentType:'application/javascript',body:''}));
    const page=await context.newPage(),errors=[];page.on('pageerror',e=>errors.push(e.message));
    await page.goto(base);await page.locator('#regions path[data-region]').first().waitFor({timeout:60000});
    assert.equal(await page.locator('#loadError').isVisible(),false);

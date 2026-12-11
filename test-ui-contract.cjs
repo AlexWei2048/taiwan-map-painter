@@ -916,7 +916,7 @@ test('Missing election results never crash gradient map legends',()=>{
 });
 test('Lazy geometry and council township script retry without clearing saved predictions',()=>{
  assert.match(app,/detailRequests\[name\]=fetchMapJson\(url,name\)/);
- assert.match(app,/fetchMapJson\('assets\/map-villages-'\+n/);
+ assert.match(app,/fetchMapJson\('assets\/map-villages-current-'\+n/);
  assert.match(town,/for\(let attempt=0;attempt<3;attempt\+\+\)/);
  assert.match(town,/script\.src='town-areas\.js[^;]+retry=/);
  assert.match(town,/script\.onerror=\(\)=>\{script\.remove\(\)/);
