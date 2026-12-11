@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "baselineMain": "ce05b41c9fd753224091032fd65236642b3282a5",
+  "taskId": "44941d877766d4c102256035",
+  "election": {
+    "date": "1992-12-19",
+    "nature": "regular",
+    "office": "legislative",
+    "ballot": "regional",
+    "county": "連江縣",
+    "district": "連江縣選舉區",
+    "town": "北竿鄉",
+    "poll": "塘岐、后沃村"
+  },
+  "source": {
+    "title": "馬祖日報",
+    "date": "1992-12-22",
+    "printedPage": 2,
+    "pdfPage": 43,
+    "url": "https://client.matsu.idv.tw/literature/matsunews/1992_12.pdf#page=43",
+    "sha256": "6c3c87298b2bc80e22660f9f0fde2e078cdc0d56087c22562109ee53b43398cb",
+    "locator": "第2版左側中段，冬至報導左側、靶訊更正右側之立委選舉開票情形短更正",
+    "evidenceClass": "same_publication_explicit_press_erratum_not_election_commission_return"
+  },
+  "supersedes": {
+    "source": "https://client.matsu.idv.tw/literature/matsunews/1992_12.pdf#page=39",
+    "printedPage": 2,
+    "locator": "縣選委會公布各鄉村投開票情形"
+  },
+  "changes": [
+    {
+      "ballotNumber": 1,
+      "candidate": "曹原彰",
+      "field": "votes",
+      "oldPrinted": 171,
+      "newPrinted": 138,
+      "rawNumeral": "一百卅八",
+      "priorSuggested": 138
+    },
+    {
+      "ballotNumber": 2,
+      "candidate": "曹爾忠",
+      "field": "votes",
+      "oldPrinted": 138,
+      "newPrinted": 171,
+      "rawNumeral": "一百七十一",
+      "priorSuggested": 171
+    }
+  ],
+  "rawCountyTotals": [
+    1192,
+    1615
+  ],
+  "correctedCountyTotals": [
+    1159,
+    1648
+  ],
+  "correctedBeiganTotals": [
+    249,
+    278
+  ],
+  "pollValidBeforeAndAfter": 309,
+  "officialCounty": {
+    "registered": 3739,
+    "cast": 2851,
+    "valid": 2807,
+    "invalid": 44,
+    "candidateVotes": [
+      1159,
+      1648
+    ],
+    "corroboration": "https://web.cec.gov.tw/api/file/e281396e-7e1c-401d-b841-282a2c780a68.pdf"
+  },
+  "adjudication": "同報明確勘誤確認原先假設的候選人票數互換。縣總與正式值閉合，鄉級及分所有效票不變。此前建議數值無需再改；可把猜測改為報紙勘誤已證，不說成選委會原始票表。正式資料及完整度由主項目驗收。",
+  "remaining": "三名山地選舉人四鄉分布未列，仍不可拆票種登記數；不改任何選舉統計或完整度。"
+}
