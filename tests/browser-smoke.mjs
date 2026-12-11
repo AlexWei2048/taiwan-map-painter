@@ -5060,6 +5060,11 @@ test('Canvas workbench styles are isolated and controls remain reachable at desk
   await page.locator('#categoryFuture').click();
   const active=()=>page.evaluate(()=>getComputedStyle(document.body).getPropertyValue('--canvas-ui-refresh').trim());
   assert.equal(await active(),'1');
+  const layerName=page.locator('#legislativeLevel .layer-name-long');
+  assert.equal(await layerName.locator('br').count(),1,'legislative label has an explicit line break');
+  const lines=await layerName.evaluate(el=>{const text=[...el.childNodes].filter(n=>n.nodeType===Node.TEXT_NODE);return text.map(n=>{const range=document.createRange();range.selectNodeContents(n);const rect=range.getBoundingClientRect();return {text:n.textContent,y:rect.y,width:rect.width,available:el.parentElement.clientWidth}})});
+  assert.deepEqual(lines.map(l=>l.text),['立法机构','区域民代']);
+  assert.ok(lines[1].y>lines[0].y&&lines.every(l=>l.width<=l.available),'both lines fit the button without additional wrapping');
   await page.locator('#countyLevel').click();
   await page.waitForFunction(()=>state.level==='counties'&&document.querySelectorAll('#regions path[data-region]').length===22);
   const map=await page.locator('#canvas').boundingBox();

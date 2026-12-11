@@ -1331,3 +1331,8 @@ test('Direct contest vote evidence preserves true zero and does not net mismatch
  assert.equal(T.directContestVotes(contests,[records[0]]).complete,false);
  assert.equal(T.directContestVotes([...contests,contests[0]],records).complete,false);
 });
+
+
+test('Legislative layer name always wraps after 立法机构',()=>{
+ assert.match(index,/<button[^>]*id="legislativeLevel"[^>]*><span class="layer-name-long">立法机构<br\/>区域民代<\/span><\/button>/);
+});
