@@ -1,0 +1,102 @@
+{
+  "election_date": "1992-12-19",
+  "nature": "regular",
+  "office": "legislative",
+  "ballot": "regional",
+  "county": "澎湖縣",
+  "district": "澎湖縣選舉區",
+  "checked_at": "2026-12-11",
+  "source": {
+    "title": "路與橋",
+    "issue": 126,
+    "date": "1993-01-15",
+    "printed_page": 19,
+    "table": "澎湖縣第二屆立法委員選舉得票統計表",
+    "url": "https://ens.phlib.nat.gov.tw/df_ufiles/rb/rb19930115_126/rb19930115_19.jpg",
+    "sha256": "2022740107f33e703eea55882b9b41cc0e554ca7a32dc6fe144beadc7b7fb3a8",
+    "status": "同期刊载，未证明与报纸数据的原始来源独立"
+  },
+  "prior_batches": [
+    614,
+    615
+  ],
+  "candidate_order": [
+    {
+      "number": 1,
+      "name": "林炳坤"
+    },
+    {
+      "number": 2,
+      "name": "陳癸淼"
+    },
+    {
+      "number": 3,
+      "name": "顏明聖"
+    }
+  ],
+  "town_printed": {
+    "馬公市": [
+      11482,
+      11232,
+      3110
+    ],
+    "湖西鄉": [
+      2189,
+      3906,
+      672
+    ],
+    "白沙鄉": [
+      2267,
+      2155,
+      264
+    ],
+    "西嶼鄉": [
+      1920,
+      1867,
+      417
+    ],
+    "望安鄉": [
+      627,
+      818,
+      138
+    ],
+    "七美鄉": [
+      623,
+      663,
+      43
+    ]
+  },
+  "county_printed": [
+    19108,
+    20641,
+    4644
+  ],
+  "registered_printed": 64492,
+  "differences": [
+    {
+      "station": 22,
+      "town": "馬公市",
+      "label": "西文里",
+      "candidate_number": 1,
+      "field": "candidate_votes",
+      "main_station_value": null,
+      "prior_newspaper": 258,
+      "new_magazine": 285,
+      "suggested_research_value": 258,
+      "status": "保留原值异文，待正式票表",
+      "reason": "258与两来源共同马公小计11482及政大县合计19108闭合；285分别多27。建议仅适用于分所研究记录。"
+    },
+    {
+      "station": null,
+      "town": "湖西鄉",
+      "candidate_number": 2,
+      "field": "candidate_votes",
+      "main": 3906,
+      "magazine_printed": 3906,
+      "magazine_station_sum": 3907,
+      "new_value": null,
+      "status": "保留主库值与一票差，无法定位到单所"
+    }
+  ],
+  "limits": "全县选民与主库一致；该表不载实投或无效票，不能补入四项统计；不修改生产数据。"
+}
