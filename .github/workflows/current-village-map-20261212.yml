@@ -5,6 +5,8 @@ on:
     paths:
       - scripts/build_current_villages.py
       - .github/workflows/current-village-map-20261212.yml
+      - tests/browser-smoke.mjs
+      - tests/browser-compat.mjs
   workflow_dispatch:
 permissions:
   contents: write

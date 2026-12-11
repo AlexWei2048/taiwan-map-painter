@@ -12,6 +12,8 @@ const base=process.env.MAP_TEST_URL||'http://127.0.0.1:8765/';
 // Public canvas tests pass false to use the actual fresh-visitor defaults.
 async function pageFor(t,viewport,legacyPrediction=true){
  const context=await browser.newContext(viewport?{viewport}:{});t.after(()=>context.close());
+ // Keep browser regression deterministic and avoid emitting real analytics from CI.
+ await context.route('https://static.cloudflareinsights.com/beacon.min.js*',route=>route.fulfill({contentType:'application/javascript',body:''}));
  const page=await context.newPage(),errors=[];
  page.on('pageerror',error=>errors.push(error.stack||error.message));
  t.after(()=>assert.deepEqual(errors,[],'No application exceptions'));
@@ -5307,4 +5309,29 @@ test('Village canvas uses current geometry and retains independent fills',async 
  assert.equal(await page.evaluate(id=>state.fills.villages[id],id),color);
  assert.equal(await page.locator('#regions path[data-region="'+id+'"]').count(),1);
  assert.match(await page.locator('#mapVersionNote').textContent(),/2026-11-26/);
+});
+
+test('Village canvas mobile layout, undo and SVG export use the selected township',async t=>{
+ const page=await pageFor(t,{width:390,height:844},false);
+ await page.locator('#categoryFuture').click();
+ await page.locator('#county').selectOption('台北市');
+ await page.locator('#villageLevel').click();
+ await page.waitForFunction(()=>data.currentVillageMetadata?.date==='2026-11-26'&&document.querySelectorAll('#regions path[data-region]').length>100,{},{timeout:90000});
+ const town=await page.locator('#villageTown option').nth(1).getAttribute('value');
+ await page.locator('#villageTown').selectOption(town);
+ const first=page.locator('#regions path[data-region]').first(),id=await first.getAttribute('data-region');
+ const before=await page.evaluate(id=>state.fills.villages[id]??null,id);
+ await first.dispatchEvent('click');
+ assert.notEqual(await page.evaluate(id=>state.fills.villages[id]??null,id),before);
+ await page.locator('#undo').click();
+ assert.equal(await page.evaluate(id=>state.fills.villages[id]??null,id),before);
+ await first.dispatchEvent('click');
+ const expected=await first.getAttribute('fill');
+ const svg=await exportSvg(page);
+ assert.ok(svg.includes('data-region="'+id+'"'),'Export must include the painted village');
+ assert.ok(svg.includes(expected),'Export must include the paint color');
+ assert.match(svg,/data-shared-boundary="villages"/);
+ const counts=await page.evaluate(()=>({rendered:document.querySelectorAll('#regions path[data-region]').length,expected:data.villages.filter(f=>f.townId===state.villageTown).length}));
+ assert.equal(counts.rendered,counts.expected);
+ assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+1),true,'No horizontal page overflow');
 });
