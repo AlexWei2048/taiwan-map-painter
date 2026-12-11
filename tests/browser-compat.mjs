@@ -12,6 +12,9 @@ test(engine+' desktop and mobile core workflows', {timeout:180000},async t=>{
  for(const viewport of [{width:1440,height:950},{width:390,height:844}]){
   const context=await browser.newContext({viewport,acceptDownloads:true});
   try{
+   // Keep core compatibility tests independent of the optional external analytics provider.
+   // Serve a no-op script rather than suppressing any application page errors.
+   await context.route('https://static.cloudflareinsights.com/beacon.min.js*',route=>route.fulfill({status:200,contentType:'application/javascript',body:'/* analytics disabled in compatibility tests */'}));
    const page=await context.newPage(),errors=[];page.on('pageerror',e=>errors.push(e.message));
    await page.goto(base);await page.locator('#regions path[data-region]').first().waitFor({timeout:60000});
    assert.equal(await page.locator('#loadError').isVisible(),false);
