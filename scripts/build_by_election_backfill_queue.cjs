@@ -21,7 +21,7 @@ function buildQueue(report,ledger={}){
   for(const [obj,k] of [[byOffice,t.office],[byYear,r.year],[byField,field],[byPriority,t.priority]])obj[k]=(obj[k]||0)+1;
  }
  if(records.length!==report.total.pendingTasks)throw Error('by-election task total differs from audit');
- return {schemaVersion:1,nature:'by-election',sourceVerification:policyRef(),source:report.source,sourceUpdated:report.updated,taskCount:records.length,affectedContests:new Set(records.map(t=>t.contestId)).size,byOffice,byYear,byField,byPriority,catalog:report.catalog,total:report.total,offices:report.offices,records,inactiveLedger:Object.entries(ledger).filter(([id])=>!seen.has(id)).map(([taskId,research])=>({taskId,research,state:'not_in_current_audit_needs_acceptance'})),limitations:['仅统计补选；历史完整目录应有总量未知，不得作为100%完整。','任务单位为场次及字段类别，不是缺失人数或缺失字段值；缺完整票表的场次只先排票表任务，其他字段待取得票表后重审。','选举人男女分项、村里明细与票券管理字段不列任务；乡镇市区长本级不重复统计分乡镇明细。','保留原始资料和人工检索记录；任务消失不等于自动验收。','优先级仅供分类，按原件可得性、证据充分性、修复成本与实际增益动态选批，由易到难。']};
+ return {schemaVersion:1,nature:'by-election',sourceVerification:policyRef(),source:report.source,sourceUpdated:report.updated,taskCount:records.length,affectedContests:new Set(records.map(t=>t.contestId)).size,byOffice,byYear,byField,byPriority,catalog:report.catalog,total:report.total,offices:report.offices,records,inactiveLedger:Object.entries(ledger).filter(([id])=>!seen.has(id)).map(([taskId,research])=>({taskId,research,state:'not_in_current_audit_needs_acceptance'})),limitations:['仅统计补选；历史完整目录应有总量未知，不得作为100%完整。','任务单位为场次及字段类别，不是缺失人数或缺失字段值；缺完整票表的场次只先排票表任务，其他字段待取得票表后重审。','选举人男女分项与票券管理字段不列任务；村里明细在独立 villageTasks 分区；乡镇市区长本级不重复统计分乡镇明细。','保留原始资料和人工检索记录；任务消失不等于自动验收。','优先级仅供分类，按原件可得性、证据充分性、修复成本与实际增益动态选批，由易到难。']};
 }
 function csv(data){
  const columns=['taskId','nature','contestId','year','date','office','county','district','field','priority','missingCount','source','research','acceptance'];
@@ -32,7 +32,7 @@ if(require.main===module){
  const core=require('../history-by-election-core.js');
  const audit=core.completeness(core.activeManifest(read('assets/history-by-elections.json')));
  audit.sourceVerification=policyRef();
- const queue=buildQueue(audit,read('sources/by-election-backfill-research-ledger.json').tasks);
+ const queue=buildQueue(audit,read('sources/by-election-backfill-research-ledger.json').tasks);Object.assign(queue,require('./audit_village_completeness.cjs').auditVillage('by-election',audit));
  const outputs={'reports/by-election-completeness.json':JSON.stringify(audit,null,2)+'\n','reports/by-election-backfill-queue.json':JSON.stringify(queue,null,2)+'\n','reports/by-election-backfill-queue.csv':csv(queue)};
  for(const [p,c] of Object.entries(outputs))fs.writeFileSync(path.join(root,p),c);
  console.log('BY_ELECTION_TASKS '+JSON.stringify({taskCount:queue.taskCount,affectedContests:queue.affectedContests,byOffice:queue.byOffice,byField:queue.byField}));
