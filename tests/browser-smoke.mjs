@@ -46,6 +46,34 @@ async function enterRates(page){
  for(const [name,value]of [['郭玺','1'],['林志成','1'],['沈伯洋','40'],['萧文乾','1'],['蒋万安','56'],['唐新民','1']])await page.getByRole('spinbutton',{name:name+'预测得票率',exact:true}).fill(value);
  await page.locator('#savePrediction').click();
 }
+
+test('Coastlines preserve islands, fill colors and export layer order on desktop and mobile',async t=>{
+ for(const viewport of [{width:1440,height:900},{width:390,height:844}]){
+  const page=await pageFor(t,viewport,false);
+  await page.locator('#categoryFuture').click();await page.locator('#countyLevel').click();
+  await page.waitForFunction(()=>state.level==='counties'&&document.querySelectorAll('#regions path[data-region]').length===22);
+  const initial=await page.evaluate(()=>{
+   const coast=document.querySelector('#canvasCoasts [data-canvas-coast="counties"]');
+   const f=data.counties.find(f=>(f.name||f.county)==='澎湖县');
+   const region=[...document.querySelectorAll('#regions [data-region]')].find(p=>p.dataset.region===String(f.id));
+   const before=region.getAttribute('fill');
+   state.fills.counties[f.id]='blue';state.countyBorderWidth=5;render();
+   const after=[...document.querySelectorAll('#regions [data-region]')].find(p=>p.dataset.region===String(f.id));
+   const live=document.querySelector('#canvasCoasts [data-canvas-coast="counties"]');
+   const doc=new DOMParser().parseFromString(preparedExportSvg(),'image/svg+xml');
+   const exported=doc.querySelector('[data-canvas-coast="counties"]');
+   const layer=document.getElementById('canvasCoasts'),regions=document.getElementById('regions');
+   const result={coast:!!coast?.getAttribute('d'),under:!!(layer.compareDocumentPosition(regions)&Node.DOCUMENT_POSITION_FOLLOWING),before,after:after.getAttribute('fill'),stroke:after.getAttribute('stroke'),width:Number(live.getAttribute('stroke-width')),exportWidth:Number(exported?.getAttribute('stroke-width')),pointer:live.getAttribute('pointer-events')};
+   state.countyBorderWidth=0;applyBorders();result.zero=Number(live.getAttribute('stroke-width'));return result;
+  });
+  assert.ok(initial.coast&&initial.under);assert.notEqual(initial.before,initial.after);
+  assert.equal(initial.stroke,'none');assert.equal(initial.width,1.8);assert.equal(initial.exportWidth,1.8);
+  assert.equal(initial.pointer,'none');assert.equal(initial.zero,0);
+  await page.locator('#county').selectOption({label:'金门县'});
+  await page.waitForFunction(()=>state.county==='金门县'&&document.querySelector('#canvasCoasts [data-canvas-coast="counties"]'));
+ }
+});
+
 test('Candidate prediction and township dialogs drag freely and resize from all four corners',async t=>{
  const page=await pageFor(t,{width:1440,height:920});
  await page.locator('#county').selectOption({label:'台北市'});
@@ -5024,4 +5052,33 @@ test('History township finder binds once and rejects a loading or hidden scope',
  await dialog.waitFor({state:'hidden'});
  await select.evaluate(e=>e.parentElement.hidden=false);
  assert.equal(await trigger.count(),1);
+});
+
+test('Canvas workbench styles are isolated and controls remain reachable at desktop and mobile sizes',async t=>{
+ for(const viewport of [{width:1440,height:900},{width:820,height:1180},{width:390,height:844}]){
+  const page=await pageFor(t,viewport,false);
+  await page.locator('#categoryFuture').click();
+  const active=()=>page.evaluate(()=>getComputedStyle(document.body).getPropertyValue('--canvas-ui-refresh').trim());
+  assert.equal(await active(),'1');
+  await page.locator('#countyLevel').click();
+  await page.waitForFunction(()=>state.level==='counties'&&document.querySelectorAll('#regions path[data-region]').length===22);
+  const map=await page.locator('#canvas').boundingBox();
+  assert.ok(map.width>0&&map.width<=viewport.width,'map fits viewport');
+  for(const id of ['zoomIn','zoomOut','fit']){
+   const control=page.locator('#'+id);
+   await control.waitFor({state:'visible'});
+   const box=await control.boundingBox();
+   assert.ok(box.width>=(viewport.width<=700?44:40),'zoom control target');
+   await control.click();
+  }
+  // The workspace does not select history until its lazy loader completes.
+  for(const [id,group] of [['categoryHistory','history'],['categoryAnalysis','analysis']]){
+   await page.locator('#'+id).click();
+   await page.waitForFunction(({id,group})=>window.SiteWorkspaceCategories?.group()===group&&document.getElementById(id).getAttribute('aria-selected')==='true'&&!document.getElementById(id).hasAttribute('aria-busy'),{id,group},{timeout:60000});
+   assert.equal(await active(),'',group+' must not inherit canvas styles');
+  }
+  await page.locator('#categoryFuture').click();
+  await page.waitForFunction(()=>window.SiteWorkspaceCategories?.group()==='future'&&document.getElementById('categoryFuture').getAttribute('aria-selected')==='true');
+  assert.equal(await active(),'1','canvas styles restore when returning to editing');
+ }
 });
