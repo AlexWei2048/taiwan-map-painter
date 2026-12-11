@@ -5367,6 +5367,7 @@ test('Village canvas label hierarchy matches geographic scope',{timeout:180000},
  const target=await page.evaluate(town=>data.villages.find(f=>f.townId===town).id,town);await page.locator('#regions path[data-region="'+target+'"]').dispatchEvent('click');assert.equal(await page.evaluate(()=>state.villageTown),town);assert.equal(await page.evaluate(()=>JSON.stringify(state.fills.villages)),initial);
  await page.waitForFunction(()=>state.villageTown&&document.querySelectorAll('#regions path[data-region]').length===data.villages.filter(f=>f.townId===state.villageTown).length);
  await check('village',1,true);
+ const labelsBefore=await page.locator('#labels [data-number-key]').evaluateAll(nodes=>nodes.map(n=>[n.dataset.label,n.dataset.numberKey]));await page.locator('#zoomIn').click();await page.waitForTimeout(250);assert.deepEqual(await page.locator('#labels [data-number-key]').evaluateAll(nodes=>nodes.map(n=>[n.dataset.label,n.dataset.numberKey])),labelsBefore);await page.locator('#fit').click();
  const numbered=page.locator('#mapNumberKeyRows tr:not([data-unplaced-label])').first();assert.ok(await numbered.count(),'Dense township has numbered index');const numberId=await numbered.getAttribute('data-region');await numbered.locator('button').click();assert.ok(await page.evaluate(id=>state.fills.villages[id],numberId),'Index selects exact village');
  await page.locator('#undo').click();assert.equal(await page.evaluate(()=>JSON.stringify(state.fills.villages)),initial);
  await page.locator('#villageTown').selectOption('');await check('town',9);

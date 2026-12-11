@@ -14,11 +14,11 @@ function harness(level){
   frame(){const queue=[...frames.values()];frames.clear();queue.forEach(fn=>fn())},
   settle(){const queue=[...timers.values()];timers.clear();queue.forEach(fn=>fn())}};
 }
-test('Navigation batches view writes and defers village collision layout until settling',()=>{
+test('Village navigation batches view writes and keeps administrative index numbers stable',()=>{
  const h=harness('villages');for(let i=0;i<100;i++)h.api.applyView();
- assert.equal(h.writes,0);assert.equal(h.layouts,0);assert.equal(h.frames.size,1);assert.equal(h.timers.size,1);
+ assert.equal(h.writes,0);assert.equal(h.layouts,0);assert.equal(h.frames.size,1);assert.equal(h.timers.size,0);
  h.frame();assert.equal(h.writes,1);assert.equal(h.layouts,0);
- h.settle();assert.equal(h.layouts,1);
+ h.settle();assert.equal(h.layouts,0);
 });
 test('Town navigation reuses labels; district navigation coalesces layout requests',()=>{
  const h=harness('towns');for(let i=0;i<100;i++)h.api.applyView();
