@@ -4839,6 +4839,13 @@ test('Early legislative map and overview switch together, retaining joint and no
  await page.waitForFunction(()=>window.History2022View?.routeReady({office:'legislative',year:2024}),{},{timeout:45000});
  await page.locator('#historyYear').selectOption('1989');
  await page.waitForFunction(()=>window.History2022View?.routeReady({office:'legislative',year:1989})&&document.querySelector('#earlyHistoryMap [data-1989-geographic-panel="regional"]'),{},{timeout:45000});
+ const earlyCanvas=page.locator('#canvas');
+ const modernModes=['history-combined-mode','council-overview-mode','council-seats-mode'];
+ assert.equal(await earlyCanvas.evaluate((el,modes)=>modes.some(m=>el.classList.contains(m)),modernModes),false);
+ const initialHeight=(await earlyCanvas.boundingBox()).height;
+ await earlyCanvas.evaluate((el,modes)=>{el.classList.add(...modes);window.HistoryEarlyWorkspace.refreshAppearance()},modernModes);
+ assert.equal(await earlyCanvas.evaluate((el,modes)=>modes.some(m=>el.classList.contains(m)),modernModes),false);
+ assert.equal((await earlyCanvas.boundingBox()).height,initialHeight,'Early SVG height must not inherit modern canvas modes');
  assert.match(await page.locator('#mapDataRail .map-rail-scope').textContent(),/1989年.*立法机构民代/);
  assert.match(await page.locator('#legend').textContent(),/1989年立法机构民代/);
  assert.doesNotMatch(await page.locator('#legend').textContent(),/2022|县市长|台湾民众党/);
