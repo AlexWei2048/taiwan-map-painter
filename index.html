@@ -285,5 +285,7 @@ body:has(#manualBrushTools[hidden]) .canvas-edit-tools #eraser,body.history-mode
  normalize(document.body);
  new MutationObserver(records=>{for(const record of records){if(record.type==='characterData'||record.type==='attributes')normalize(record.target);else for(const node of record.addedNodes)normalize(node);}}).observe(document.body,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:['aria-label','title','placeholder']});
 })();
-</script></body></html>
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1fa97cddee354eacb3277676effd029c"}'></script><!-- End Cloudflare Web Analytics -->
+</body></html>
 
