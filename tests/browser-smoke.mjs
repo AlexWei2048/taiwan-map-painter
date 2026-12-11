@@ -5192,3 +5192,45 @@ test('Mobile county canvas separates return navigation and zoom from the map dra
   assert.equal(await page.locator('#mapReturnNavigation').evaluate(e=>getComputedStyle(e).position),'absolute','nationwide layout unchanged');
  }
 });
+
+
+test('Local party legends retain historical winners, use familiar aliases and leave measured text gaps',async t=>{
+ const page=await pageFor(t,{width:1440,height:950});
+ await openHistory2022Fixture(page);await page.locator('#historyOffice').selectOption('council');
+ await page.waitForFunction(()=>History2022View.office()==='council');
+ await page.locator('#historyElectorate').selectOption('all');
+ await page.locator('#historyCounty').selectOption('台北市');
+ await page.locator('#categoryAnalysis').click();
+ const seats=page.locator('#trendCharts svg[aria-label*="政党当选席次趋势"]');
+ const votes=page.locator('#trendCharts svg[aria-label*="候选人票得票率趋势"]');
+ await seats.waitFor({timeout:120000});await votes.waitFor({timeout:120000});
+ const names=async graph=>(await graph.locator('[data-trend-legend]').evaluateAll(ns=>ns.map(n=>n.dataset.trendLegend))).map(p=>p.replace(/[“”]/g,''));
+ const seatNames=await names(seats),voteNames=await names(votes);
+ assert.ok(seatNames.includes('社会民主党'));assert.ok(seatNames.includes('时代力量'));
+ assert.ok(!seatNames.includes('其他政党'));assert.ok(voteNames.includes('社会民主党'));assert.ok(voteNames.includes('时代力量'));assert.ok(voteNames.includes('其他政党'));
+ assert.equal(voteNames.filter(p=>/台联|台湾团结/.test(p)).length,1);
+ async function assertGaps(graph){
+  const layout=await graph.evaluate(g=>({width:g.viewBox.baseVal.width,items:[...g.querySelectorAll('[data-trend-legend]')].map(entry=>{const text=entry.querySelector('[data-trend-legend-label]'),b=text.getBBox(),start=entry.querySelector('[data-trend-checkbox-box]')||entry.querySelector('rect');return {name:text.textContent,x:Number(start.getAttribute('x')),y:Number(text.getAttribute('y')),right:b.x+b.width}})}));
+  for(let i=0;i<layout.items.length;i++){
+   const item=layout.items[i];assert.ok(item.right<=layout.width-19,JSON.stringify(item));
+   const next=layout.items[i+1];if(next&&next.y===item.y)assert.ok(next.x-item.right>=19,JSON.stringify([item,next]));
+  }
+ }
+ await assertGaps(seats);await assertGaps(votes);
+ await seats.screenshot({path:'artifacts/browser-regression/local-taipei-seats.png'});
+ await votes.screenshot({path:'artifacts/browser-regression/local-taipei-votes.png'});
+ const toggle=votes.getByRole('checkbox',{name:'显示 社会民主党 曲线',exact:true});await toggle.click();assert.equal(await toggle.getAttribute('aria-checked'),'false');await toggle.click();
+ const download=page.waitForEvent('download');await votes.locator('..').getByRole('button',{name:'SVG',exact:true}).click();
+ const exported=await readFile(await (await download).path(),'utf8');assert.match(exported,/社会民主党/);assert.match(exported,/台湾团结联盟/);
+ await page.evaluate(()=>HistoryTrendsUI.restoreRouteYears('2022'));
+ await page.waitForFunction(()=>document.querySelector('#trendStatus')?.textContent.includes('1 届适用'));
+ assert.ok((await names(votes)).includes('时代力量'),'A historical winner stays separate after its winning year is unchecked');
+ assert.ok(!(await names(seats)).includes('时代力量'),'A zero-seat series does not add a seat legend');
+ await assertGaps(votes);
+ await page.setViewportSize({width:390,height:844});await assertGaps(votes);
+ await page.locator('#trendSelectAll').click();
+ await page.waitForFunction(()=>document.querySelector('#trendStatus')?.textContent.includes('届适用')&&document.querySelectorAll('#trendCharts svg[aria-label*="政党当选席次趋势"] [data-trend-total]').length>1);
+ await page.locator('#historyCounty').selectOption('高雄市');
+ await page.waitForFunction(()=>document.querySelectorAll('#trendCharts .trend-scope-card').length>=6);
+ for(const graph of await page.locator('#trendCharts .trend-scope-card svg[aria-label*="趋势"]').all())await assertGaps(graph);
+});
