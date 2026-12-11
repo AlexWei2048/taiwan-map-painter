@@ -1,7 +1,7 @@
 name: Village label scope regression
 on:
   push:
-    branches: [chat/village-label-scope-20261212]
+    branches: [chat/village-label-scope-20261212, chat/village-drilldown-index-20261212]
   workflow_dispatch:
 permissions:
   contents: read
