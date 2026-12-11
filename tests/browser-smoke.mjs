@@ -5241,3 +5241,24 @@ test('Local party legends retain historical winners, use familiar aliases and le
  const listNames=await names(list);assert.ok(listNames.includes('台湾民众党'));assert.ok(listNames.includes('台湾基进'));
  await assertGaps(list);
 });
+
+
+test('Vote-share legends include parties above one percent without elected seats and retain historical peaks',async t=>{
+ const page=await pageFor(t,{width:1440,height:950});
+ await openHistory2022Fixture(page);await page.locator('#historyScale').selectOption('town');
+ await page.locator('#historyCounty').selectOption('台北市');await page.locator('#categoryAnalysis').click();
+ const chart=page.locator('#trendCharts svg[aria-label*="候选人票得票率趋势"]');await chart.waitFor({timeout:120000});
+ const names=()=>chart.locator('[data-trend-legend-label]').allTextContents();
+ assert.ok((await names()).includes('新党'),'1994 New Party mayor vote exceeded 1 percent without winning');
+ const newParty=chart.locator('[data-trend-series="新党"]');
+ assert.ok(Number(await newParty.locator('circle[data-trend-year="1994"]').getAttribute('data-trend-value'))>30);
+ await chart.screenshot({path:'artifacts/browser-regression/taipei-mayor-share-threshold.png'});
+ await page.evaluate(()=>HistoryTrendsUI.restoreRouteYears('1998'));
+ await page.waitForFunction(()=>document.querySelector('#trendStatus')?.textContent.startsWith('1 届'));
+ assert.ok((await names()).includes('新党'));
+ assert.ok(Number(await newParty.locator('circle').getAttribute('data-trend-value'))>1);
+ const table=page.locator('#trendCharts .history-table-wrap').filter({hasText:'候选人票得票率逐届明细'});
+ assert.match(await table.locator('thead').textContent(),/新党/);
+ const download=page.waitForEvent('download');await chart.locator('..').getByRole('button',{name:'SVG',exact:true}).click();
+ assert.match(await readFile(await (await download).path(),'utf8'),/新党/);
+});
