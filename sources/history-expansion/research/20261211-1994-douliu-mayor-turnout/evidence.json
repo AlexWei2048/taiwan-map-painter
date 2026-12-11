@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "baseCommit": "584131627ab9e46a945b8766cdb4e7282dec7c7b",
+  "scope": {"county": "雲林縣", "town": "斗六市", "office": "township", "kind": "regular", "electionDate": "1994-01-29", "officialTableTerm": "第十二屆鄉鎮縣轄市長", "cityLocalTerm": "第五屆市長"},
+  "taskKey": "1994-township:云林县:regional:斗六市",
+  "taskLocator": {"path": "reports/1994-township-backfill-queue.json", "county": "雲林縣", "town": "斗六市", "baselineKnown": ["winner_record"]},
+  "source": {
+    "publishedBy": "斗六市公所",
+    "originalDataCredit": "本縣選委會",
+    "publicIndex": "https://dl.yunlin.gov.tw/News_Content.aspx?n=7595&s=288728",
+    "publicFolder": "https://drive.google.com/drive/folders/1RaU-sEGSz7S31tq-3HYGGkwqRXQ3r9OC",
+    "url": "https://drive.google.com/file/d/1YP9UZXPcHOEifmQukLx5yVPSqrfzD-bm/view",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1YP9UZXPcHOEifmQukLx5yVPSqrfzD-bm",
+    "name": "T3-6.xls",
+    "worksheet": "3-6",
+    "locator": "表3-6 市長選舉概況，印刷44–45頁，第7行（A7:L7）83/1/29",
+    "sha256": "5cf7c3d46dc1b8f77ab60d87e0dfc6aee81c5ace4ba509f372dcb22f64650abc",
+    "retrieved": "2026-12-11"
+  },
+  "electedOriginalName": "楊鎮文",
+  "rawRow": ["第十二屆 The 12th Term", "83/1/29", 59888, 3, 3, "-", 47737, 46483, 1254, "楊  鎮  文", 79.71, 33.33],
+  "oldProfile": null,
+  "proposedProfile": {"registered_voters": 59888, "ballots_cast": 47737, "valid_votes": 46483, "invalid_votes": 1254, "candidate_count": 3, "male_candidates": 3, "female_candidates": 0},
+  "checks": {"fourVoteFields": "46483+1254=47737 ≤ 59888", "turnoutPercent": 79.71, "neighboring1998SameWorksheetMatchesMain": [64676,47913,46566,1347], "zeroGenderCountDerivation": "全體3、男3；原表女性欄為「-」，零為可復核的小計，不推定個別身份。"},
+  "sourceReview": {
+    "primary": {"nccu": {"status":"no_record","scope":"公開歷屆鄉鎮長索引最早是1998","url":"https://vote.nccu.edu.tw/cec/ceclist.asp"}, "taiwanvotes":{"status":"unchecked"}, "cec":{"status":"no_record","scope":"13119公開 ZIP 索引無1994鄉鎮市長；本表資料來源另明記地方選委會","url":"https://data.gov.tw/dataset/13119"}},
+    "external": ["斗六市公所T3-6.xls（來源註記雲林縣選委會）"],
+    "decision": "採同場次同層級公所原表四項開票統計；算術與1998旁校不冒充1994第二套票表。"
+  },
+  "unchanged": ["既有當選人楊鎮文、不重錄", "個別得票、號次、正式推薦、全候選人名單皆仍缺"]
+}
