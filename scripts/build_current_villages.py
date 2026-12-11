@@ -98,8 +98,8 @@ def main():
     for i,record in enumerate(records):
         a={k.upper():str(v or "").strip() for k,v in record.record.as_dict().items()}
         code=a.get("VILLCODE","");name=a.get("VILLNAME","");tid=a.get("TOWNCODE","") or code[:8]
-        if not code and not name:
-            unnamed.append(i+1);continue
+        if not name and (a.get("NOTE")=="未編定村里" or not code):
+            unnamed.append({"record":i+1,"code":code,"townId":tid,"note":a.get("NOTE","")});continue
         assert re.fullmatch(r"\d{11}",code) and name and tid in towns and code.startswith(tid),(i,a)
         town=towns[tid]
         assert cc.convert(a.get("COUNTYNAME","")).replace("臺","台")==town["county"],(i,a,town["county"])
