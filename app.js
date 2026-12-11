@@ -3128,9 +3128,12 @@ function appendSeatLegendChart(root,entries,{x,y,width,height,font,expected,colo
 }
 // Lay out side legends in CSS pixels instead of shrinking map-sized typography.
 function dockedLegendSize(){
- if(typeof document==='undefined'||typeof window==='undefined'||!window.IslandMapLayout?.expanded()||document.body.classList.contains('comparison-embedded')||window.IslandLegendExporting)return null;
+ if(typeof document==='undefined'||typeof window==='undefined'||document.body.classList.contains('comparison-embedded')||window.IslandLegendExporting)return null;
+ const below=window.IslandMapLayout?.mobileLegendMode?.();
+ if(!below&&!window.IslandMapLayout?.expanded())return null;
  const rail=document.querySelector('#mapDataRail'),width=rail?.clientWidth;
- return {width:width>100?width:Math.round(Math.max(420,Math.min(460,window.innerWidth*.24))),font:Math.max(16,Math.min(22,Number(state.legend.fontSize)||12))};
+ const fallback=below?Math.max(180,document.querySelector('#mapWithKey')?.clientWidth||window.innerWidth-24):Math.round(Math.max(420,Math.min(460,window.innerWidth*.24)));
+ return {width:width>100?width:fallback,font:Math.max(16,Math.min(22,Number(state.legend.fontSize)||12))};
 }
 function appendVoteLegendBar(root,segments,{x,y,width,font,color,label,attrs=()=>({}),caption='得票率'}){
  if(!segments.length)return;

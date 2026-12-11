@@ -5088,3 +5088,30 @@ test('Canvas workbench styles are isolated and controls remain reachable at desk
   assert.equal(await active(),'1','canvas styles restore when returning to editing');
  }
 });
+
+
+test('Mobile canvas legend is readable below the map, with no duplicate or changed export legend',async t=>{
+ for(const viewport of [{width:390,height:844},{width:820,height:1180}]){
+  const page=await pageFor(t,viewport,false);
+  await page.locator('#categoryFuture').click();
+  await page.locator('#countyLevel').click();
+  await page.waitForFunction(()=>state.level==='counties'&&document.querySelector('#mapWithKey.map-legend-below>#mapDataRail:not([hidden]) #mapRailLegend>#legend'));
+  await page.waitForFunction(()=>{const text=document.querySelector('#mapRailLegend #legend text');return text&&Number(text.getAttribute('font-size'))>=16&&text.getScreenCTM()?.a*Number(text.getAttribute('font-size'))>=14});
+  const result=await page.evaluate(()=>{
+   const legend=document.getElementById('legend'),rail=document.getElementById('mapDataRail'),canvas=document.getElementById('canvas'),text=legend.querySelector('text'),box=rail.getBoundingClientRect(),map=canvas.getBoundingClientRect();
+   // Capture screen geometry before export: preparedExportSvg rebuilds the legend
+   // and strips its DOM id from the cloned export group.
+   const screen={count:document.querySelectorAll('#legend').length,font:Number(text.getAttribute('font-size'))*text.getScreenCTM().a,below:box.top>=map.bottom-1,insideViewport:box.right<=innerWidth+1};
+   const exportDoc=new DOMParser().parseFromString(preparedExportSvg(),'image/svg+xml');
+   return {...screen,exportLegend:!!exportDoc.querySelector('[data-export-map-legend="true"]'),exportDock:!!exportDoc.querySelector('#mapDataRail')};
+  });
+  assert.equal(result.count,1);assert.ok(result.font>=14&&result.below&&result.insideViewport);assert.ok(result.exportLegend&&!result.exportDock);
+  await page.evaluate(()=>{state.legend.show=false;renderLegend()});
+  await page.waitForFunction(()=>document.getElementById('mapDataRail').hidden);
+  await page.evaluate(()=>{state.legend.show=true;renderLegend()});
+  await page.waitForFunction(()=>document.querySelector('#mapRailLegend>#legend')&&!document.getElementById('mapDataRail').hidden);
+  await page.locator('#categoryHistory').click();
+  await page.waitForFunction(()=>window.SiteWorkspaceCategories?.group()==='history'&&!document.getElementById('mapWithKey').classList.contains('map-legend-below'),null,{timeout:60000});
+  assert.equal(await page.locator('#legend').count(),1);
+ }
+});
