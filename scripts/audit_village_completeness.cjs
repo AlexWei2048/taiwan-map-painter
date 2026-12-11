@@ -145,4 +145,14 @@ function auditVillage(nature,input){
  audit.runtimeAssetSamples=samples.map(asset=>{const d=read(asset);if(!Array.isArray(d.rows))throw Error("unreadable runtime rows: "+asset);return {asset,year:d.year,totalRows:d.rows.length,villageRows:d.rows.filter(r=>r.level==="village").length,levels:[...new Set(d.rows.map(r=>r.level))]}});
  return {villageAudit:audit,villageTasks:{schemaVersion:1,nature,revision:audit.revision,sourceUpdated:audit.sourceUpdated,taskCount:tasks.length,records:tasks,inactiveLedger}};
 }
-module.exports={auditVillage,scopeAudit,validateScope,applicable};
+function writeVillageReports(nature,sections){
+ const {villageAudit:a,villageTasks:t}=sections;
+ if(a.nature!==nature||t.nature!==nature)throw Error('village report nature mismatch');
+ const prefix='reports/village-'+nature;
+ fs.writeFileSync(path.join(root,prefix+'-audit.json'),JSON.stringify(a,null,2)+'\n');
+ const columns=['taskId','nature','office','year','pollingDate','electorate','county','district','contestId','townId','villageId','field','auditStatus','priority','research','acceptance'];
+ const q=v=>'"'+String(typeof v==='object'&&v!==null?JSON.stringify(v):v??'').replaceAll('"','""')+'"';
+ fs.writeFileSync(path.join(root,prefix+'-tasks.csv'),'\ufeff'+columns.map(q).join(',')+'\n'+t.records.map(r=>columns.map(k=>q(r[k])).join(',')).join('\n')+'\n');
+ console.log('VILLAGE_AUDIT '+JSON.stringify({nature,revision:a.revision,scopeCount:a.scopeCount,taskCount:t.taskCount,expectedVillages:a.expectedVillages,runtimeAssetSamples:a.runtimeAssetSamples}));
+}
+module.exports={auditVillage,writeVillageReports,scopeAudit,validateScope,applicable};

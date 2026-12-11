@@ -95,3 +95,5 @@ sources/backfill-research-ledger.json 按 taskId 持久保存人工检索记录�
 
 ## 2026-12-12 村里专项队列
 定期与补选各自生成独立 villageAudit 和 villageTasks，作为原 JSON 任务库的分区，不改变既有 taskCount、records、历史ID及原 CSV 分母；村里专项字段及县市级待核范围单独计数。规则读取统一 config 的 villageLevel，不按旧制名单或职业团体虚构票种。县市届次仅作发现入口；实际场次、票种、乡镇及村里名录确认后细化，补选使用真实场次ID。专项持久台账 sources/village-research-ledger.json 按稳定任务ID保存认领、来源、裁定、原件和验收；任务消失保留待人工验收。sources/village-election-registry.json 是正式村里级证据登记接口，研究目录不自动成为正式数据；现行村里地图不作为历史边界。详细规则见统一规范第5节。原有核心优先队列与村里专项并行，不相加为缺失候选人或村里总数。
+
+村里独立报告另生成 `reports/village-regular-audit.json`、`reports/village-regular-tasks.csv`、`reports/village-by-election-audit.json`、`reports/village-by-election-tasks.csv`；与原有 JSON 中同名专项分区同一次扫描生成。正式发布沿用两套独立工作流和共享发布锁，村里登记、台账、审计或现行底图清单变更触发相应刷新。每个任务仍以原 JSON 专项分区为可持久研究关联入口。

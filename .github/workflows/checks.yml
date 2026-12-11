@@ -148,6 +148,10 @@ jobs:
             reports/backfill-task-library.*
             reports/by-election-completeness.json
             reports/by-election-backfill-queue.*
+            reports/village-regular-audit.json
+            reports/village-regular-tasks.csv
+            reports/village-by-election-audit.json
+            reports/village-by-election-tasks.csv
           if-no-files-found: error
 
   performance:

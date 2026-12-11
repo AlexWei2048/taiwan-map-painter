@@ -32,7 +32,7 @@ if(require.main===module){
  const core=require('../history-by-election-core.js');
  const audit=core.completeness(core.activeManifest(read('assets/history-by-elections.json')));
  audit.sourceVerification=policyRef();
- const queue=buildQueue(audit,read('sources/by-election-backfill-research-ledger.json').tasks);Object.assign(queue,require('./audit_village_completeness.cjs').auditVillage('by-election',audit));
+ const queue=buildQueue(audit,read('sources/by-election-backfill-research-ledger.json').tasks);const village=require('./audit_village_completeness.cjs'),sections=village.auditVillage('by-election',audit);Object.assign(queue,sections);village.writeVillageReports('by-election',sections);
  const outputs={'reports/by-election-completeness.json':JSON.stringify(audit,null,2)+'\n','reports/by-election-backfill-queue.json':JSON.stringify(queue,null,2)+'\n','reports/by-election-backfill-queue.csv':csv(queue)};
  for(const [p,c] of Object.entries(outputs))fs.writeFileSync(path.join(root,p),c);
  console.log('BY_ELECTION_TASKS '+JSON.stringify({taskCount:queue.taskCount,affectedContests:queue.affectedContests,byOffice:queue.byOffice,byField:queue.byField}));
