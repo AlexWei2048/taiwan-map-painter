@@ -22,9 +22,11 @@ test('the latest history click wins after navigating away during loading',async(
  const first=history.click();
  buttons.get('categoryFuture').click();
  const second=history.click();
- release({active(){return opened>0},activate(){opened++}});
+ let requested=null;
+ release({active(){return opened>0},async restoreRoute(route,isCurrent){assert.equal(isCurrent(),true);requested=route;opened++},routeReady(route){return requested===route}});
  await Promise.all([first,second]);
  assert.equal(opened,1);
+ assert.equal(requested.office,'mayor');assert.equal(requested.year,2026);assert.equal(requested.county,'');assert.equal(requested.level,'county');assert.equal(requested.metric,'party');assert.equal(requested.view,'map');
  assert.equal(history.attrs['aria-selected'],'true');
  assert.equal(history.attrs['aria-busy'],undefined);
 });

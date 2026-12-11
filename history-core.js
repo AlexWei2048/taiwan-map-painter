@@ -88,6 +88,19 @@
   if(office==='township'&&townshipScopeStatus({snapshot,county:feature.county||feature.name,town:feature.name||feature.town,hasVotes:recorded,normalize})==='not-held')return 'no-election';
   return '';
  }
+ // Distinguish a known absent ballot from an incomplete constituency directory.
+ function councilCategoryStatus({snapshot,county,electorate='all',normalize=String}={}){
+  if(!snapshot||!county)return 'unverified';
+  const ids=new Set((snapshot.elections||[]).filter(e=>e.office==='council').map(e=>e.election_id));
+  const elections=(snapshot.elections||[]).filter(e=>ids.has(e.election_id));
+  const contests=(snapshot.contests||[]).filter(c=>ids.has(c.election_id)&&normalize(c.county_name)===normalize(county));
+  const accepts=c=>electorate==='all'||identity(c.electorate)===electorate||electorate==='minority'&&['plains','mountain','indigenous','minority'].includes(identity(c.electorate));
+  if(contests.some(accepts))return 'held';
+  // Full archives only, with positive evidence that this county is represented.
+  // The 1994 council directory has documented scope gaps even where files exist.
+  if(snapshot.completeness!=='full'||snapshot.year===1994||!elections.length||elections.some(e=>e.coverage==='partial')||!contests.length)return 'unverified';
+  return 'not-held';
+ }
  // Equal votes do not establish a unique local leader or alter official winners.
  function voteLeaders(rows=[]){
   const valid=rows.filter(r=>historicalVote(r.votes)!==null);
@@ -696,6 +709,6 @@ function allLegislativeSeats(snapshot,listModel,normalize=String){
   }
   return keys.size;
  }
- const api={seatCoverage,contestSeatBlock,panelScopeCount,archiveParty,seatLegendGeometry,allLegislativeSeats,LEGISLATIVE_TOTALS,leadingAreaUnit,voteLegendComposition,voteLegendRemainders,parliamentPoints,parliamentOrder,partyChartRank,compareChartParties,seatLegendOrder,seatLegendSummary,resultLegendShare,resultLegendLabel,voteLeaders,historicalVote,historicalParty,historicalBoundaryStatus,historicalMapScopeStatus,townshipScopeStatus,townshipNoElection,partyIdentity,partyElectionLabel,official2026Label,official2026WinnerNoticeSummary,attach2026WinnerNotices,official2026Manifest,validateOfficial2026,decodeOfficial2026,identity,districtNumber,compareResultRows,key,sameScope,councilScope,legislativeScopeIndex,legislativeScope,csv,index,filter,contestSummary,overview,councilBadges,mergePaths};
+ const api={councilCategoryStatus,seatCoverage,contestSeatBlock,panelScopeCount,archiveParty,seatLegendGeometry,allLegislativeSeats,LEGISLATIVE_TOTALS,leadingAreaUnit,voteLegendComposition,voteLegendRemainders,parliamentPoints,parliamentOrder,partyChartRank,compareChartParties,seatLegendOrder,seatLegendSummary,resultLegendShare,resultLegendLabel,voteLeaders,historicalVote,historicalParty,historicalBoundaryStatus,historicalMapScopeStatus,townshipScopeStatus,townshipNoElection,partyIdentity,partyElectionLabel,official2026Label,official2026WinnerNoticeSummary,attach2026WinnerNotices,official2026Manifest,validateOfficial2026,decodeOfficial2026,identity,districtNumber,compareResultRows,key,sameScope,councilScope,legislativeScopeIndex,legislativeScope,csv,index,filter,contestSummary,overview,councilBadges,mergePaths};
  if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.HistoryCore=api;
 })(typeof window==='undefined'?{}:window);

@@ -29,3 +29,13 @@ test('historical legend explains both uncertain and approximate boundaries in mi
  const exact=run(14,entries,entries,false,[{}]);assert.equal(exact.noteHeight,0);
  const approximate=run(14,entries,entries,false,[{boundaryApproximate:true}]);assert.match(approximate.seatNoteLines.join(''),/近似重建/);assert.doesNotMatch(approximate.seatNoteLines.join(''),/边界待核/);
 });
+
+
+test('Seat legends preserve five-character party names at narrow widths and keep both metrics',()=>{
+ const seatSetup="const legendAreaLevel=()=> 'county',historyLegendFont=()=>font,identityPanelsActive=()=>false,detailedLegend=()=>false,isNationwide=()=>true,areaLeading=()=>false,voteMetric=()=>false,candidateScope='top',metric='party',legislativeBallot='regional',legislativeLeaderChoice=()=>false,oldRegionalCountyVote=()=>false,presidentialMode=false,mayorTownView=()=>false,yearLabel=()=> '2026',officeTitle=()=> '县市议员',legendEntries=()=>entries,legendLabel=e=>e.party,legendUnit=()=> '席',legendShare=()=> '36.80%',allLegislative=()=>false,gradientParties=()=>[],historicalStatusRows=()=>[],kind='council',legislativeMode=false,currentItems=()=>[],MAP_STATUS_STYLES={};";
+ const make=new Function('font','entries','HistoryCore',shared+seatSetup+layout+';return historyLegendLayout({rows:[]})');
+ for(const font of [16,22,28,40]){
+  const m=make(font,[{party:'中国国民党',count:344},{party:'民主进步党',count:309},{party:'台湾民众党',count:34}],HistoryCore);
+  for(const e of m.entries){assert.deepEqual(e.lines,[e.party]);assert.ok(e.seatColumns||e.detail.join('').includes(e.count+'席'));if(e.detail)assert.match(e.detail.join(''),/36\.80%/);}
+ }
+});

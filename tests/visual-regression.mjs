@@ -19,6 +19,7 @@ const scenarios=[
  {id:'canvas-islands-filled-desktop',viewport:desktop,kind:'free',layer:'county',fillIslands:true},
  {id:'canvas-islands-filled-mobile',viewport:mobile,kind:'free',layer:'county',fillIslands:true,captureWorkspace:true},
  {id:'canvas-kinmen-filled-mobile',viewport:mobile,kind:'free',layer:'county',county:'金门县',fillIslands:true},
+ {id:'canvas-kinmen-320-mobile',viewport:{width:320,height:844},kind:'free',layer:'county',county:'金门县',fillIslands:true,captureWorkspace:true},
  {id:'canvas-islands-filled-export',viewport:desktop,kind:'free',layer:'county',fillIslands:true,export:true},
  {id:'canvas-long-note-export',viewport:desktop,kind:'free',layer:'county',longNote:true,export:true},
  {id:'council-taipei-desktop',viewport:desktop,kind:'free',layer:'council',county:'台北市'},
@@ -27,6 +28,8 @@ const scenarios=[
  {id:'free-taitung-mobile',viewport:mobile,kind:'free',layer:'town',county:'台东县'},
  {id:'history-2004-taipei-desktop',viewport:desktop,kind:'history',year:2004,county:'台北市'},
  {id:'history-2024-national-mobile',viewport:mobile,kind:'history',year:2024},
+ {id:'history-2026-council-legend-mobile',viewport:mobile,kind:'history',office:'council',year:2026,captureWorkspace:true},
+ {id:'history-2026-council-legend-desktop',viewport:desktop,kind:'history',office:'council',year:2026,captureWorkspace:true},
  {id:'early-1989-mayor-desktop',viewport:desktop,kind:'early',office:'mayor',year:1989},
  {id:'early-1989-legislative-desktop',viewport:desktop,kind:'early',office:'legislative',year:1989},
  {id:'early-1990-council-desktop',viewport:desktop,kind:'early',office:'council',year:1990},
@@ -68,11 +71,11 @@ async function capture(base,scenario,suffix){
   }else if(scenario.kind==='history'){
    await page.locator('#categoryHistory').click();
    await page.waitForFunction(()=>window.History2022View?.active()&&window.History2022View.routeReady(window.History2022View.routeSelection())&&!document.querySelector('#categoryHistory').hasAttribute('aria-busy'),null,{timeout:90000});
-   await page.locator('#historyOffice').selectOption('legislative');
+   await page.locator('#historyOffice').selectOption(scenario.office||'legislative');
    await page.locator('#historyYear').selectOption(String(scenario.year));
-   await page.waitForFunction(year=>typeof History2022View!=='undefined'&&
-    History2022View.office()==='legislative'&&History2022View.snapshot()?.year===year,
-    scenario.year,{timeout:60000});
+   await page.waitForFunction(({year,office})=>typeof History2022View!=='undefined'&&
+    History2022View.office()===(office||'legislative')&&History2022View.snapshot()?.year===year,
+    scenario,{timeout:60000});
    if(scenario.county)await page.locator('#historyCounty').selectOption(scenario.county);
   }
   if(scenario.kind==='free')await page.waitForFunction(({layer,county})=>state.workspaceMode==='free'&&state.level===({county:'counties',town:'towns',council:'council'}[layer])&&state.county===(county||''),scenario);

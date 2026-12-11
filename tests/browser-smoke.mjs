@@ -5139,3 +5139,55 @@ test('Mobile canvas legend is readable below the map, with no duplicate or chang
   assert.equal(await page.locator('#legend').count(),1);
  }
 });
+
+test('Mobile historical seat legend stays complete outside the map camera and avoids hint overlap',async t=>{
+ for(const viewport of [{width:390,height:844},{width:1440,height:900}]){
+  const page=await pageFor(t,viewport,false);
+  await page.goto(base+'#/history/council/2026');
+  await page.waitForFunction(()=>window.History2022View?.routeReady({office:'council',year:2026})&&document.querySelector('#mapRailLegend>#legend [data-compact-seat-chart]'),null,{timeout:90000});
+  const check=()=>page.evaluate(()=>{
+   const legend=document.getElementById('legend'),chart=legend.querySelector('[data-compact-seat-chart]'),card=legend.firstElementChild.getBoundingClientRect(),hint=document.querySelector('#canvas .canvas-bottom').getBoundingClientRect(),map=document.querySelector('#canvas').getBoundingClientRect(),rows=[...legend.querySelectorAll('[data-seat-legend-row]')];
+   const names=['中国国民党','民主进步党','台湾民众党'];
+   return {total:Number(chart.getAttribute('data-seat-total')),dots:chart.querySelectorAll('[data-seat-dot]').length,parties:chart.querySelectorAll('[data-seat-party]').length,rows:rows.length,labels:names.map(name=>{const row=rows.find(x=>x.getAttribute('data-history-party-filter')===name),label=row?.querySelector('[data-history-legend-candidate]');return {name,text:label?.textContent,lines:label?.querySelectorAll('tspan').length}}),below:card.top>=map.bottom-1,noOverlap:hint.bottom<=card.top||hint.right<=card.left||hint.left>=card.right,allInside:rows.every(r=>{const b=r.getBoundingClientRect();return b.bottom<=card.bottom+1&&b.right<=card.right+1&&b.left>=card.left-1}),within:card.left>=0&&card.right<=innerWidth+1,unique:document.querySelectorAll('#legend').length,view:document.querySelector('#map').getAttribute('viewBox')};
+  });
+  const first=await check();assert.equal(first.total,919);assert.equal(first.dots,919);assert.equal(first.rows,first.parties);assert.ok(first.below&&first.noOverlap&&first.allInside&&first.within);assert.equal(first.unique,1);
+  const absent=page.locator('#legend [data-map-status-legend="no-election"]');assert.equal(await absent.count(),1);assert.match(await absent.textContent(),/无该类型选举/);
+  assert.equal(await page.locator('#legend [data-map-status-legend="no-category"]').count(),0);
+  assert.ok(await page.locator('#regions [data-map-status="no-election"][fill="#ffffff"]').count()>0);
+  for(const label of first.labels){assert.equal(label.text,label.name);assert.equal(label.lines,1);}
+  await page.locator('#zoomIn').click();await page.waitForFunction(previous=>document.querySelector('#map').getAttribute('viewBox')!==previous,first.view);const zoomed=await check();assert.notEqual(zoomed.view,first.view);assert.ok(zoomed.below&&zoomed.noOverlap&&zoomed.allInside);assert.equal(zoomed.rows,first.rows);
+  await page.locator('#fit').click();
+  const exported=await page.evaluate(()=>{const doc=new DOMParser().parseFromString(preparedExportSvg(),'image/svg+xml'),g=doc.querySelector('[data-export-map-legend]');return {dots:g?.querySelectorAll('[data-seat-dot]').length,rows:g?.querySelectorAll('[data-seat-legend-row]').length,rail:!!doc.querySelector('#mapDataRail')};});
+  assert.deepEqual(exported,{dots:919,rows:first.rows,rail:false});
+ }
+});
+
+test('Mobile county canvas separates return navigation and zoom from the map drawing',async t=>{
+ for(const scenario of [
+  {viewport:{width:320,height:844},layer:'county',county:'金门县',level:'counties'},
+  {viewport:{width:390,height:844},layer:'town',county:'高雄市',level:'towns'},
+  {viewport:{width:480,height:844},layer:'town',county:'台东县',level:'towns'}
+ ]){
+  const page=await pageFor(t,scenario.viewport,false);
+  await page.locator('#categoryFuture').click();
+  await page.locator('#'+scenario.layer+'Level').click();
+  await page.locator('#county').selectOption(scenario.county);
+  await page.waitForFunction(({county,level})=>state.county===county&&state.level===level&&document.querySelector('#canvas.county-mode')&&document.querySelector('#regions path[data-region]'),scenario);
+  const layout=await page.evaluate(()=>{
+   const rect=selector=>document.querySelector(selector).getBoundingClientRect(),c=rect('#canvas'),z=rect('#canvas .zoom-controls'),n=rect('#mapReturnNavigation'),m=rect('#map');
+   const buttons=[...document.querySelectorAll('#mapReturnNavigation button:not([hidden])')].map(b=>b.getBoundingClientRect());
+   return {zoomBottom:z.bottom,navTop:n.top,navBottom:n.bottom,mapTop:m.top,mapBottom:m.bottom,canvasBottom:c.bottom,height:c.height,mapHeight:m.height,targets:buttons.map(b=>b.height),inside:buttons.every(b=>b.left>=c.left&&b.right<=c.right),position:getComputedStyle(document.querySelector('#mapReturnNavigation')).position,regions:document.querySelectorAll('#regions path[data-region]').length};
+  });
+  assert.equal(layout.position,'relative');
+  assert.ok(layout.zoomBottom<=layout.navTop+1&&layout.navBottom<=layout.mapTop+1,'controls do not cover the drawing');
+  assert.ok(layout.mapBottom<=layout.canvasBottom-26&&layout.mapHeight>200&&layout.regions>0);
+  assert.ok(layout.targets.length&&layout.targets.every(h=>h>=44)&&layout.inside,'reachable touch targets');
+  assert.ok(layout.height>=450&&layout.height<=590,'compact portrait canvas');
+  const fills=await page.evaluate(()=>JSON.stringify(state.fills));
+  await page.locator('#zoomIn').click();await page.locator('#fit').click();
+  await page.locator('#returnTaiwanMap').click();
+  await page.waitForFunction(()=>state.county===''&&state.level==='counties');
+  assert.equal(await page.evaluate(()=>JSON.stringify(state.fills)),fills);
+  assert.equal(await page.locator('#mapReturnNavigation').evaluate(e=>getComputedStyle(e).position),'absolute','nationwide layout unchanged');
+ }
+});
