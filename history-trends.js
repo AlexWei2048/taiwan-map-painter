@@ -3,6 +3,7 @@
 'use strict';
 const Core=typeof module!=='undefined'&&module.exports?require('./history-core.js'):root.HistoryCore;
 const Turnout=typeof module!=='undefined'&&module.exports?require('./history-legislative-turnout.js'):root.HistoryLegislativeTurnout;
+const Affiliation=typeof module!=='undefined'&&module.exports?require('./history-candidate-affiliation.js'):root.HistoryCandidateAffiliation;
 const MERGED={'台北县':'新北市','桃园县':'桃园市','台中县':'台中市','台南县':'台南市','高雄县':'高雄市'};
 const modern=n=>MERGED[n]||n;
 const sum=(rows,key)=>rows.length&&rows.every(r=>Number.isFinite(r[key]))?rows.reduce((s,r)=>s+r[key],0):null;
@@ -68,6 +69,16 @@ function percentPanRange(range,delta,ceiling=100){
 function percentZoomTicks(range){
  const [lo,hi]=range,rough=(hi-lo)/6,order=10**Math.floor(Math.log10(rough)),step=([1,2,2.5,5,10].find(n=>n*order>=rough-1e-9)||10)*order;
  const ticks=[];for(let i=Math.ceil((lo-1e-9)/step);i*step<=hi+1e-9;i++)ticks.push(Number((i*step).toFixed(6)));return ticks;
+}
+// Presentation-only detail; totals and the original candidate affiliation are immutable.
+function candidateTrendEntries(row,keys,context={}){
+ if(!row?.complete||!(row.valid>0))return [];
+ const selected=Array.isArray(keys)?keys:[keys];
+ const entries=selected.flatMap(key=>(row.candidateDetails?.[key]||[]).map(candidate=>{
+  const affiliation=Affiliation?.resolve(candidate,{...context,year:row.year,county:row.county||context.county||''});
+  return {...candidate,share:percent(candidate.votes,row.valid),actualParty:affiliation?.actualParty||null,affiliationSource:affiliation?.sources[0]||null};
+ })).filter(c=>Number.isFinite(c.votes)&&Number.isFinite(c.share));
+ return entries.sort((a,b)=>b.votes-a.votes||a.name.localeCompare(b.name,'zh'));
 }
 function candidateTrendTooltip(row,key){
  if(!row?.complete||!Object.hasOwn(row.parties,key))return'';
@@ -828,7 +839,7 @@ function trendCsvBallotLabel(office,ballot,year,metric,county=''){
  if(office==='council'&&ballot==='all')return '全部议员';
  return ({regional:office==='council'?'区域议员':office==='legislative'?'区域民代':'候选人票',plains:'平地少数民族',mountain:'山地少数民族',indigenous:'少数民族（合设）',minority:'少数民族'})[ballot]||ballot;
 }
-const api={voteShareTrendGroups,partyTrendLabel,trendCsvBallotLabel,legislativeVoteEvidence,directContestVotes,legislativePartyVotes,legislativeBallotSeats,localVoteEvidence,localTrendCoverage,townshipElectionScopes,townshipAreaApplicable,trendCandidateRows,percentAxisMax,mergePresidentialIndependents,percentPanRange,percentZoomRange,percentZoomTicks,legislativeSeatTrendParties,partyListTrendKey,partyListTrendGroups,partyListTrendExcluded,PARTY_LIST_TREND_ORDER,createLegislativeTrendCache,summaryAlgorithmVersion:4,councilBallotStatus,councilSeatRow,aggregate,value,difference,modern,percent,partyTrendValue,candidateTrendTooltip,mapTrend,allLegislativeSeats,integerTicks,parliamentPoints,parliamentOrder,majorityBoundary,historicalCountyFamily,historicalCountyScopes,trendChartScopes,historicalScopeRows,partyParticipationValue,legislativeVoteShares,councilBallotRows,localPartyVoteShares,electionDates,trendEffectiveSelection,LEGISLATIVE_TOTALS};
+const api={candidateTrendEntries,voteShareTrendGroups,partyTrendLabel,trendCsvBallotLabel,legislativeVoteEvidence,directContestVotes,legislativePartyVotes,legislativeBallotSeats,localVoteEvidence,localTrendCoverage,townshipElectionScopes,townshipAreaApplicable,trendCandidateRows,percentAxisMax,mergePresidentialIndependents,percentPanRange,percentZoomRange,percentZoomTicks,legislativeSeatTrendParties,partyListTrendKey,partyListTrendGroups,partyListTrendExcluded,PARTY_LIST_TREND_ORDER,createLegislativeTrendCache,summaryAlgorithmVersion:4,councilBallotStatus,councilSeatRow,aggregate,value,difference,modern,percent,partyTrendValue,candidateTrendTooltip,mapTrend,allLegislativeSeats,integerTicks,parliamentPoints,parliamentOrder,majorityBoundary,historicalCountyFamily,historicalCountyScopes,trendChartScopes,historicalScopeRows,partyParticipationValue,legislativeVoteShares,councilBallotRows,localPartyVoteShares,electionDates,trendEffectiveSelection,LEGISLATIVE_TOTALS};
 if(typeof module!=='undefined'&&module.exports){module.exports=api;return}
 root.HistoryTrends=api;
 })(typeof window==='undefined'?{}:window);
