@@ -65,7 +65,7 @@ test('coverage does not classify an empty year as not held or make candidate ide
 });
 test('checked-in by-election audit is identical to the shared live calculation',()=>{
  const audit=require('../reports/by-election-completeness.json');
- assert.deepEqual(audit,core.completeness(core.activeManifest(manifest)));
+ assert.deepEqual(audit,{...core.completeness(core.activeManifest(manifest)),sourceVerification:require('../scripts/election_source_review.cjs').policyRef()});
 });
 test('traditional and simplified county names select identical official supplements',()=>{
  const report=core.completeness(manifest);
