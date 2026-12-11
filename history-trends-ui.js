@@ -294,8 +294,8 @@ function chart(rows,series,title,{pct=false,stack=false,rank=false,breakOld=fals
   if(stack)p.append(svg('title',{},tooltip));
   p.setAttribute('tabindex','0');p.setAttribute('role','button');p.setAttribute('aria-label',tooltip.replaceAll('\n','；'));
   if(!stack){
-   p.addEventListener('pointerenter',e=>{if(e.pointerType!=='touch')showTrendTooltip(p,row,s,v,tipOptions)});
-   p.addEventListener('pointerleave',deferTrendTooltip);p.addEventListener('focus',()=>{if(!trendTooltipSkipFocus)showTrendTooltip(p,row,s,v,tipOptions)});
+   p.addEventListener('pointerenter',e=>{if(e.pointerType!=='touch'&&innerWidth>600)showTrendTooltip(p,row,s,v,tipOptions)});
+   p.addEventListener('pointerleave',deferTrendTooltip);p.addEventListener('focus',()=>{if(!trendTooltipSkipFocus&&(innerWidth>600||p.matches(':focus-visible')))showTrendTooltip(p,row,s,v,tipOptions)});
    p.addEventListener('blur',e=>{if(!trendTooltip?.contains(e.relatedTarget))deferTrendTooltip()});
   }
   const click=()=>{const result=onPoint?onPoint(row,summary,detail):showYear(row.year,row.county,row.label,summary,detail);if(!stack)showTrendTooltip(p,row,s,v,{...tipOptions,pinned:true});return result};p.addEventListener('click',click);p.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();click()}});

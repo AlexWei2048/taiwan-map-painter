@@ -5282,7 +5282,7 @@ test('Candidate hover cards distinguish verified historical affiliations and pre
  await page.keyboard.press('Escape');await tip.waitFor({state:'hidden'});
  await point.focus();await tip.waitFor({state:'visible'});await page.keyboard.press('Escape');await tip.waitFor({state:'hidden'});
  await point.click();await tip.waitFor({state:'visible'});await page.mouse.wheel(0,30);await page.waitForTimeout(250);assert.ok(await tip.isVisible(),'Pinned card survives readout layout changes and small scrolls');await tip.getByRole('button',{name:'关闭候选人明细'}).click();await tip.waitFor({state:'hidden'});
- await page.setViewportSize({width:390,height:844});await point.scrollIntoViewIfNeeded();await point.click();await tip.waitFor({state:'visible'});
+ await page.setViewportSize({width:390,height:844});await point.evaluate(n=>n.scrollIntoView({block:'center',inline:'center'}));await point.click();await tip.waitFor({state:'visible'});
  const mobile=await tip.boundingBox();assert.ok(mobile.x>=11&&mobile.x+mobile.width<=379&&mobile.y>=11&&mobile.y+mobile.height<=833);
  await page.screenshot({path:'artifacts/browser-regression/candidate-card-mobile.png'});
  await tip.getByRole('button',{name:'关闭候选人明细'}).click();
