@@ -1,6 +1,12 @@
 {
   "schemaVersion": 1,
   "description": "以任务ID记录已检索来源、原件定位、处理依据及人工验收；不得以自动审计缺项消失代替验收。既有专项研究原档保留。",
+  "sourceVerification": {
+    "policyVersion": "2026-12-11",
+    "method": "evidence_based",
+    "config": "config/election-data-requirements.json#sourceVerification",
+    "history": "旧研究记录保留当时原文及裁定；其中旧来源排序不再有效，不自动重开或关闭任务。新研究保存三源观测、外部证据、差异、裁定理由及验收。"
+  },
   "tasks": {
     "ef580a35a6d3b88b77f3c4b5": {
       "checkedAt": "2026-12-04",

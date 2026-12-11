@@ -1,4 +1,5 @@
 'use strict';
+const {auditSourceReview,policyRef}=require('./election_source_review.cjs');
 function scan(s,year,kind,source,ctx={}){
  const issues=[],coverage=[],blank=v=>v==null||typeof v==="string"&&!v.trim(),num=v=>Number.isSafeInteger(v)&&v>=0,fields=["registered_voters","ballots_cast","valid_votes","invalid_votes"],sum=a=>a.reduce((x,y)=>x+y,0);
  const group=(a,f)=>{const m=new Map();for(const x of a){const k=f(x);if(!m.has(k))m.set(k,[]);m.get(k).push(x)}return m};
@@ -171,7 +172,10 @@ function extra(archive,kinmen,availability,queue){
 // checks already include county checks, so do not emit them a second time.
 function scanVerification(result,year,office,source){
  const issues=[],all=result.all||{};
- for(const v of all.verificationChecks||[])if(!v.passed)issues.push({year,office,electorate:v.electorate||'',level:'evidence',county:v.county||'',district:'',id:v.kind,name:v.label,status:v.actual==null?'unverified':'conflict',fields:'external_evidence',source:v.source||source,note:'外部依据 '+JSON.stringify(v.expected)+'；站内 '+JSON.stringify(v.actual??null)+'；'+(v.note||'')});
+ for(const v of all.verificationChecks||[]){
+  if(v.sourceReview){const r=auditSourceReview(v.sourceReview,v.actual);if(r.status!=='verified')issues.push({year,office,electorate:v.electorate||'',level:'evidence',county:v.county||'',district:'',id:v.kind,name:v.label,status:r.status,fields:'external_evidence',source:v.source||source,note:'新版来源裁定 '+JSON.stringify(r)+'；站内 '+JSON.stringify(v.actual??null)});continue;}
+  if(!v.passed)issues.push({year,office,electorate:v.electorate||'',level:'evidence',county:v.county||'',district:'',id:v.kind,name:v.label,status:v.actual==null?'unverified':'conflict',fields:'external_evidence',source:v.source||source,note:'外部依据 '+JSON.stringify(v.expected)+'；站内 '+JSON.stringify(v.actual??null)+'；'+(v.note||'')});
+ }
  for(const b of [all,...(result.counties||[])]){
   if(b.sourceConflictDeclared)issues.push({year,office,level:'evidence',county:b.county,id:'declared-source-conflict',status:'conflict',fields:'source_conflict',source:b.sourceReference||source,note:b.sourceConflictNote});
   if(b.rosterDifferences)for(const [k,a] of Object.entries(b.rosterDifferences))if(a?.length)issues.push({year,office,level:'evidence',county:b.county,id:k,status:b.rosterVerified===false&&b.verificationStatus==='conflict'?'conflict':'unverified',fields:'roster_identity_difference',source:b.sourceReference||source,note:k+'：'+a.join('、')});
@@ -203,10 +207,10 @@ function render(reports,revision){
  const conflictBreakdown={core:0,ancillary:0};
  for(const x of issues){x.conflictScope=classifyConflict(x);if(x.conflictScope)conflictBreakdown[x.conflictScope]++;}
  const columns=["year","office","electorate","level","county","district","id","name","status","fields","source","note","conflictScope"],rows=issues.map(x=>columns.map(k=>x[k]??""));
- const j={schemaVersion:1,revision,counts,conflictBreakdown,fieldCounts,coverage,errors,columns,issues:rows,geographicCorrespondence:reports.find(r=>r.summary?.comparableTriples!==undefined)?.summary||null,limitations:["选举人男女分项不属于产品必需数据；仅审计候选人（含副职、不分区、侨选）的逐人性别，后台已核实选举人性别资料保留但不计缺口。","扫描现有记录，不等于外部原始名册全量核对。","地图边界仅列已知问题及范围缺项，未运行所有浏览器地图。","2026已发布的暂定计票结果照常检查；未发布的正式确认及旧制独立政党票不计为缺失。","候选记录按选区计数，重复参选组合不等于独立自然人数。","未重新查阅所有官方原件；未扫描错误独立记录。","议员乡镇候选人得票及乡镇投票统计分开扫描，均不等同选区级候选人票表缺档；金门部分票表仍另列。","1994乡镇市区长逐乡镇待补清单详见 reports/1994-township-backfill-queue.json；319区为相邻届次参照名录，仍待当届公告核定。"]};
+ const j={schemaVersion:1,revision,sourceVerification:policyRef(),counts,conflictBreakdown,fieldCounts,coverage,errors,columns,issues:rows,geographicCorrespondence:reports.find(r=>r.summary?.comparableTriples!==undefined)?.summary||null,limitations:["选举人男女分项不属于产品必需数据；仅审计候选人（含副职、不分区、侨选）的逐人性别，后台已核实选举人性别资料保留但不计缺口。","扫描现有记录，不等于外部原始名册全量核对。","地图边界仅列已知问题及范围缺项，未运行所有浏览器地图。","2026已发布的暂定计票结果照常检查；未发布的正式确认及旧制独立政党票不计为缺失。","候选记录按选区计数，重复参选组合不等于独立自然人数。","未重新查阅所有官方原件；未扫描错误独立记录。","议员乡镇候选人得票及乡镇投票统计分开扫描，均不等同选区级候选人票表缺档；金门部分票表仍另列。","1994乡镇市区长逐乡镇待补清单详见 reports/1994-township-backfill-queue.json；319区为相邻届次参照名录，仍待当届公告核定。"]};
  const q=x=>'"'+String(x??"").replaceAll('"','""')+'"';
  const csv="\ufeff"+columns.map(q).join(",")+"\n"+rows.map(a=>a.map(q).join(",")).join("\n")+"\n";
- const md=["# 数据完整性审计","",`数据基准：\`${revision}\`。行数为任务记录数，非缺失候选人总数。`,"","## 状态","",...Object.entries(counts).map(([k,v])=>`- ${k}: ${v}`),"","## 未裁定数据冲突","","- 数据冲突："+(conflictBreakdown.core+conflictBreakdown.ancillary),"","原始异文留档，已裁定项不应继续作为活跃冲突。","","## 字段","",...Object.entries(fieldCounts).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`- ${k}: ${v}`),"","## 年度覆盖","","| 年份 | 类别 | 票种 | 选区 | 候选记录 | 地理统计组 |","|---|---|---|---:|---:|---|",...coverage.map(c=>`| ${c.year} | ${c.office} | ${c.electorate||"—"} | ${c.contests??"—"} | ${c.candidateRecords??"—"} | ${JSON.stringify(c.geographyGroups||{})} |`),"","## 扫描错误",...errors.map(e=>`- ${e}`),...(errors.length?[]:["无。"]),"","## 限制",...j.limitations.map(s=>"- "+s),"","## 复现","`python scripts/audit_data_completeness.py`（需 Node.js；不修改原始数据）。",""].join("\n");
+ const md=["# 数据完整性审计","",`数据基准：\`${revision}\`。行数为任务记录数，非缺失候选人总数。`,"","## 状态","",...Object.entries(counts).map(([k,v])=>`- ${k}: ${v}`),"","## 未裁定数据冲突","","- 数据冲突："+(conflictBreakdown.core+conflictBreakdown.ancillary),"","原始异文留档，已裁定项不应继续作为活跃冲突。三源无固定排序；一致默认采信，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足保留待核。","","## 字段","",...Object.entries(fieldCounts).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`- ${k}: ${v}`),"","## 年度覆盖","","| 年份 | 类别 | 票种 | 选区 | 候选记录 | 地理统计组 |","|---|---|---|---:|---:|---|",...coverage.map(c=>`| ${c.year} | ${c.office} | ${c.electorate||"—"} | ${c.contests??"—"} | ${c.candidateRecords??"—"} | ${JSON.stringify(c.geographyGroups||{})} |`),"","## 扫描错误",...errors.map(e=>`- ${e}`),...(errors.length?[]:["无。"]),"","## 限制",...j.limitations.map(s=>"- "+s),"","## 复现","`python scripts/audit_data_completeness.py`（需 Node.js；不修改原始数据）。",""].join("\n");
  return {json:JSON.stringify(j)+"\n",csv,md};
 }
 module.exports={classifyConflict,townProfileEvidence,scan,scanRoster,scanCouncilTownCoverage,scanCouncilTownProfiles,scan1994TownshipQueue,extra,scanVerification,render};

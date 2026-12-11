@@ -1,4 +1,5 @@
 'use strict';
+const {policyRef}=require('./election_source_review.cjs');
 const crypto=require('node:crypto');
 const fs=require('node:fs'),path=require('node:path');
 const root=path.resolve(__dirname,'..');
@@ -35,11 +36,11 @@ function buildTaskLibrary(a,m,policy,ledger={}){
   if(['legislative','governor','provincial-council','national-assembly'].includes(office))for(const cell of o.all||[]){if(cell.status==='na'||cell.status==='error')continue;for(const [dimension,field] of Object.entries({roster:'independent_roster',source:'source_verification',geography:'geography_verification',boundary:'boundary_verification'}))if(cell.evidenceDimensions?.[dimension]!==true)push({year:cell.year,office,county:'全部地区',level:'national',status:'unverified',source:'reports/coverage-evidence-v2.json',note:'全区及不分区名录独立证据待核'},field)}
  }
  const byPriority={},byYear={},byOffice={},byAuditStatus={},conflictBreakdown={core:0,ancillary:0};
- const records=[...tasks.values()].map(t=>({...t,priority:priority(t),research:ledger[t.taskId]||null,acceptance:t.auditStatus==='conflict'?'取得原始资料并对账，解决来源冲突':verificationFields.test(t.field)?'独立证据与现行记录匹配并通过审计':'取得适用字段、保留来源并通过重审'})).sort((a,b)=>a.priority.localeCompare(b.priority)||a.year-b.year||a.office.localeCompare(b.office)||a.taskId.localeCompare(b.taskId));
+ const records=[...tasks.values()].map(t=>({...t,priority:priority(t),research:ledger[t.taskId]||null,acceptance:t.auditStatus==='conflict'?'三源差异及原值留档，按证据裁定并对账；证据不足不关闭冲突':verificationFields.test(t.field)?'按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计':'按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审'})).sort((a,b)=>a.priority.localeCompare(b.priority)||a.year-b.year||a.office.localeCompare(b.office)||a.taskId.localeCompare(b.taskId));
  for(const t of records){for(const [obj,k] of [[byPriority,t.priority],[byYear,t.year],[byOffice,t.office],[byAuditStatus,t.auditStatus]])obj[k]=(obj[k]||0)+1}
  for(const t of records)if(t.auditStatus==='conflict')conflictBreakdown[t.conflictScope||'core']++;
  const inactiveLedger=Object.entries(ledger).filter(([id])=>!tasks.has(id)).map(([taskId,research])=>({taskId,research,state:'not_in_current_audit_needs_acceptance'}));
- return {schemaVersion:1,revision:a.revision,taskCount:records.length,byPriority,byYear,byOffice,byAuditStatus,conflictBreakdown,records,inactiveLedger,limitations:['任务按字段拆分，任务数量不是候选人数或缺失选区数。','县级核验证据任务可能与专项核验任务并存，层级不同不可相加为缺失人数。','任务未出现在新审计不等于已验收；历史研究记录保留，需独立确认。']};
+ return {schemaVersion:1,revision:a.revision,sourceVerification:policyRef(),taskCount:records.length,byPriority,byYear,byOffice,byAuditStatus,conflictBreakdown,records,inactiveLedger,limitations:['任务按字段拆分，任务数量不是候选人数或缺失选区数。','县级核验证据任务可能与专项核验任务并存，层级不同不可相加为缺失人数。','任务未出现在新审计不等于已验收；历史研究记录保留，需独立确认。']};
 }
 function csv(data){const columns=['taskId','priority','year','office','electorate','level','county','district','recordId','name','field','auditStatus','collectionState','verificationState','conflictScope','sources','notes','research','acceptance'];const q=x=>'"'+String(x??'').replaceAll('"','""')+'"';return '\ufeff'+columns.map(q).join(',')+'\n'+data.records.map(t=>columns.map(k=>q(typeof t[k]==='object'&&t[k]!==null?JSON.stringify(t[k]):t[k])).join(',')).join('\n')+'\n'}
 if(require.main===module){const report=buildTaskLibrary(read('reports/data-completeness.json'),read('reports/data-completeness.matrix.json'),read('sources/backfill-priority.json'),read('sources/backfill-research-ledger.json').tasks);fs.writeFileSync(path.join(root,'reports/backfill-task-library.json'),JSON.stringify(report,null,2)+'\n');fs.writeFileSync(path.join(root,'reports/backfill-task-library.csv'),csv(report));console.log('BACKFILL_TASKS '+JSON.stringify({revision:report.revision,taskCount:report.taskCount,byPriority:report.byPriority,byYear:report.byYear,byOffice:report.byOffice}));}

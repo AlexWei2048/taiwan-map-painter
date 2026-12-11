@@ -1,6 +1,12 @@
 {
   "schemaVersion": 1,
   "nature": "by-election",
+  "sourceVerification": {
+    "policyVersion": "2026-12-11",
+    "method": "evidence_based",
+    "config": "config/election-data-requirements.json#sourceVerification",
+    "history": "旧研究记录保留当时原文及裁定；其中旧来源排序不再有效，不自动重开或关闭任务。新研究保存三源观测、外部证据、差异、裁定理由及验收。"
+  },
   "tasks": {
     "by:township:2011-09-17:南投县:集集鎮#turnout": {
       "date": "2026-12-08",

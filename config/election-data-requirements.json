@@ -1,18 +1,11 @@
 {
   "schemaVersion": 1,
-  "approvedDate": "2026-12-05",
+  "approvedDate": "2026-12-11",
   "cutoffInclusive": "1987-07-15",
   "cutoffBasis": "actual_polling_date",
   "natures": [
     "regular",
     "by-election"
-  ],
-  "sourcePriority": [
-    "https://vote.nccu.edu.tw/cec/ceclist.asp",
-    "https://www.taiwanvotes.tw/",
-    "https://db.cec.gov.tw/ElecTable/",
-    "local original election archives",
-    "other independently verifiable archival sources"
   ],
   "optionalFields": [
     "registered_voters_male",
@@ -860,5 +853,43 @@
     "零值须来源明确或唯一可复核的闭合证明；未知为null",
     "补选目录未穷尽则分母未知，定期与补选任务分别统计",
     "数据来源、页码、原始值、核查日期、方法、状态和裁定须可追溯"
-  ]
+  ],
+  "sourceVerification": {
+    "policyVersion": "2026-12-11",
+    "method": "evidence_based",
+    "primarySources": {
+      "nccu": "https://vote.nccu.edu.tw/cec/ceclist.asp",
+      "taiwanvotes": "https://www.taiwanvotes.tw/",
+      "cec": "https://db.cec.gov.tw/ElecTable/"
+    },
+    "sourceOrdering": "none",
+    "externalSources": [
+      "地方选委会原始清册及选举公报",
+      "政府档案及同期统计",
+      "可追溯历史文献和独立可信数据库"
+    ],
+    "decisionRules": {
+      "threeAgree": "default_accept_same_scope",
+      "partialOrDisagree": "documented_evidence_adjudication",
+      "allAbsent": "actively_search_external",
+      "insufficient": "retain_unverified_or_unresolved_conflict"
+    },
+    "evidenceCriteria": [
+      "originality",
+      "credibility",
+      "independence",
+      "same_election_and_field_scope",
+      "historical_geography",
+      "internal_consistency",
+      "corroboration"
+    ],
+    "observationStates": [
+      "record",
+      "no_record",
+      "unavailable",
+      "unchecked"
+    ],
+    "preserveRawObservations": true,
+    "missingIsNotZero": true
+  }
 }

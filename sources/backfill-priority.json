@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-03",
+  "updated": "2026-12-11",
   "deferredYears": [],
   "requiredElectorateFields": [
     "registered_voters",
@@ -14,11 +14,6 @@
   ],
   "preserveOptionalExisting": true,
   "candidateGenderRequired": true,
-  "sourcePriority": [
-    "NCCU election database",
-    "TaiwanVotes",
-    "CEC original returns and gazettes"
-  ],
   "rules": [
     "不再暂缓1994年；在统计范围内按原件可得性、证据充分性、修复成本和实际增益动态选批，由易到难。优先可批量关闭核心缺口的任务；不机械按状态或年份排序。",
     "选举人男女分项非产品必需，不再检索、补录或计入补全任务；已经核实的数据不删除。",
@@ -26,7 +21,8 @@
     "县市与乡镇级统计总人数、投票人数、有效票、无效票必须对账，历史地图边界与结果证据分别管理。",
     "候选人性别及当届现任仍属必需字段；如证据充分、易于批量核验，可与其他必需字段同步补录，不机械置于最后。",
     "任务按字段拆分并使用稳定ID；明确来源冲突与数据缺失分离；不因审计未读取而关闭历史任务。",
-    "已领未投票数、发出票数、剩余选票数属于票券管理字段，不再主动检索、补录、纳入补全任务或计入完整度修复成果；保留已经核实的历史原始资料及字段。"
+    "已领未投票数、发出票数、剩余选票数属于票券管理字段，不再主动检索、补录、纳入补全任务或计入完整度修复成果；保留已经核实的历史原始资料及字段。",
+    "政大选举资料库、TaiwanVotes、台湾中选会为三个主要来源，无固定优先级。逐场次、票种、历史行政区划、统计口径及字段对齐后，三源均有对应记录且一致，默认正确；部分缺失或不一致，由 AI 综合原始性、可信度、独立性、口径、历史区划、内部逻辑及交叉证据逐字段裁定，必要时寻找外部资料。三源均确认无记录，主动从地方选委会、政府档案、选举公报、历史文献及可信数据库补齐。未查询、访问失败与确认无记录分别记录。证据不足保留待核实；未解决的真实来源矛盾继续标记数据冲突，绝不按来源顺序、多数票或缺值补零裁定。原始值、出处、页码或定位、日期、方法、差异、采信及不采信理由全部保留。"
   ],
   "deferredCandidateFields": [
     "gender",
@@ -49,5 +45,10 @@
     "issued_not_cast",
     "issued_ballots",
     "unused_ballots"
-  ]
+  ],
+  "sourceVerification": {
+    "policyVersion": "2026-12-11",
+    "method": "evidence_based",
+    "config": "config/election-data-requirements.json#sourceVerification"
+  }
 }
