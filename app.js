@@ -152,7 +152,8 @@ const MAP_STATUS_STYLES=Object.freeze({
  'no-seat':{label:'指定政党零席',fill:'#fff'},
  'zero-votes':{label:'已收录零票（得票率不适用）',fill:'#f5ecda'},
  'partial-seats':{label:'当选席次待核',fill:'#d5ddd7'},
- 'no-category':{label:'未收录该类别选区',fill:'#edf1e9'}
+ 'no-election':{label:'无该类型选举',fill:'#ffffff'},
+ 'no-category':{label:'该类型选举范围待核',fill:'#edf1e9'}
 });
 function mapStatusFill(status){
  const style=MAP_STATUS_STYLES[status];if(!style)return '#edf1e9';
@@ -3129,10 +3130,10 @@ function appendSeatLegendChart(root,entries,{x,y,width,height,font,expected,colo
 // Lay out side legends in CSS pixels instead of shrinking map-sized typography.
 function dockedLegendSize(){
  if(typeof document==='undefined'||typeof window==='undefined'||document.body.classList.contains('comparison-embedded')||window.IslandLegendExporting)return null;
- const below=window.IslandMapLayout?.mobileLegendMode?.();
+ const below=window.IslandMapLayout?.legendBelowMode?.()??window.IslandMapLayout?.mobileLegendMode?.();
  if(!below&&!window.IslandMapLayout?.expanded())return null;
  const rail=document.querySelector('#mapDataRail'),width=rail?.clientWidth;
- const fallback=below?Math.max(180,document.querySelector('#mapWithKey')?.clientWidth||window.innerWidth-24):Math.round(Math.max(420,Math.min(460,window.innerWidth*.24)));
+ const fallback=below?Math.max(180,Math.min(document.body.classList.contains('history-mode')?560:Infinity,document.querySelector('#mapWithKey')?.clientWidth||window.innerWidth-24)):Math.round(Math.max(420,Math.min(460,window.innerWidth*.24)));
  return {width:width>100?width:fallback,font:Math.max(16,Math.min(22,Number(state.legend.fontSize)||12))};
 }
 function appendVoteLegendBar(root,segments,{x,y,width,font,color,label,attrs=()=>({}),caption='得票率'}){

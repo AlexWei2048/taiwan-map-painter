@@ -28,6 +28,8 @@ const scenarios=[
  {id:'free-taitung-mobile',viewport:mobile,kind:'free',layer:'town',county:'台东县'},
  {id:'history-2004-taipei-desktop',viewport:desktop,kind:'history',year:2004,county:'台北市'},
  {id:'history-2024-national-mobile',viewport:mobile,kind:'history',year:2024},
+ {id:'history-2026-council-legend-mobile',viewport:mobile,kind:'history',office:'council',year:2026,captureWorkspace:true},
+ {id:'history-2026-council-legend-desktop',viewport:desktop,kind:'history',office:'council',year:2026,captureWorkspace:true},
  {id:'early-1989-mayor-desktop',viewport:desktop,kind:'early',office:'mayor',year:1989},
  {id:'early-1989-legislative-desktop',viewport:desktop,kind:'early',office:'legislative',year:1989},
  {id:'early-1990-council-desktop',viewport:desktop,kind:'early',office:'council',year:1990},
@@ -68,11 +70,11 @@ async function capture(base,scenario,suffix){
    if(scenario.county){await page.locator('#historyCounty').selectOption(scenario.county);await page.waitForFunction(c=>window.HistoryEarlyWorkspace?.route()?.county===c&&document.querySelector('#earlyHistoryMap path[data-map-status]'),scenario.county,{timeout:60000});}
   }else if(scenario.kind==='history'){
    await page.locator('#categoryHistory').click();
-   await page.locator('#historyOffice').selectOption('legislative');
+   await page.locator('#historyOffice').selectOption(scenario.office||'legislative');
    await page.locator('#historyYear').selectOption(String(scenario.year));
-   await page.waitForFunction(year=>typeof History2022View!=='undefined'&&
-    History2022View.office()==='legislative'&&History2022View.snapshot()?.year===year,
-    scenario.year,{timeout:60000});
+   await page.waitForFunction(({year,office})=>typeof History2022View!=='undefined'&&
+    History2022View.office()===(office||'legislative')&&History2022View.snapshot()?.year===year,
+    scenario,{timeout:60000});
    if(scenario.county)await page.locator('#historyCounty').selectOption(scenario.county);
   }
   if(scenario.kind==='free')await page.waitForFunction(({layer,county})=>state.workspaceMode==='free'&&state.level===({county:'counties',town:'towns',council:'council'}[layer])&&state.county===(county||''),scenario);

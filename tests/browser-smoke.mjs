@@ -1371,15 +1371,16 @@ test('2022 council uses all historical district geometries and actual elected se
  assert.equal(await page.locator('#districtReferenceSource').isVisible(),false);
  assert.doesNotMatch(await page.locator('#historyCoverage').textContent(),/资料来源：/);
  assert.equal(await page.locator('#regions path[data-region]').count(),66);
- assert.equal(await page.evaluate(()=>{
+ const legalScope=JSON.parse(await readFile(new URL('../reports/council-category-scope-audit-20261211.json',import.meta.url),'utf8')).countyCategories['2022'];
+ assert.equal(await page.evaluate(legalScope=>{
   const rows=History2022View.snapshot().rows,items=currentItems(),paths=new Map([...document.querySelectorAll('#regions path[data-region]')].map(p=>[p.dataset.region,p]));
   return items.every(f=>{
    const counts=new Map();for(const r of rows){if(r.type!=='council'||r.level!=='district'||!r.elected||simplify(r.county)!==f.county||HistoryCore.identity(r.electorate)!==f.electorate)continue;const p=simplify(r.party).startsWith('无党籍')?'无党籍':simplify(r.party);counts.set(p,(counts.get(p)||0)+1)}
-   const ranked=[...counts].sort((a,b)=>b[1]-a[1]),fill=paths.get(String(f.id))?.getAttribute('fill');if(!ranked.length)return fill==='#edf1e9';
+   const ranked=[...counts].sort((a,b)=>b[1]-a[1]),fill=paths.get(String(f.id))?.getAttribute('fill');if(!ranked.length)return Array.isArray(legalScope[f.county])&&!legalScope[f.county].includes(f.electorate)&&fill==='#ffffff';
    const colors=[...new Set(ranked.filter(x=>x[1]===ranked[0][1]).map(x=>predictionParty(x[0]).color))];
    if(colors.length===1)return fill===colors[0];const pattern=document.getElementById(fill?.match(/^url\(#(.+)\)$/)?.[1]||'');return colors.every(c=>[...pattern?.children||[]].some(p=>p.getAttribute('fill')===c));
   });
- }),true,'all three national council panels reflect official seats within each ballot');
+ },legalScope),true,'all three national council panels reflect official seats within each ballot; verified absent ballots are white');
  const geometry=await page.evaluate(()=>({count:History2022View.features().length,seats:History2022View.features().reduce((n,f)=>n+f.seats,0),missing:History2022View.features().filter(f=>!f.d).length}));
  assert.deepEqual(geometry,{count:215,seats:910,missing:0});
  let total=0;
@@ -5123,6 +5124,28 @@ test('Mobile canvas legend is readable below the map, with no duplicate or chang
  }
 });
 
+
+test('Mobile historical seat legend stays complete outside the map camera and avoids hint overlap',async t=>{
+ for(const viewport of [{width:390,height:844},{width:1440,height:900}]){
+  const page=await pageFor(t,viewport,false);
+  await page.goto(base+'#/history/council/2026');
+  await page.waitForFunction(()=>window.History2022View?.routeReady({office:'council',year:2026})&&document.querySelector('#mapRailLegend>#legend [data-compact-seat-chart]'),null,{timeout:90000});
+  const check=()=>page.evaluate(()=>{
+   const legend=document.getElementById('legend'),chart=legend.querySelector('[data-compact-seat-chart]'),card=legend.firstElementChild.getBoundingClientRect(),hint=document.querySelector('#canvas .canvas-bottom').getBoundingClientRect(),map=document.querySelector('#canvas').getBoundingClientRect(),rows=[...legend.querySelectorAll('[data-seat-legend-row]')];
+   const names=['中国国民党','民主进步党','台湾民众党'];
+   return {total:Number(chart.getAttribute('data-seat-total')),dots:chart.querySelectorAll('[data-seat-dot]').length,parties:chart.querySelectorAll('[data-seat-party]').length,rows:rows.length,labels:names.map(name=>{const row=rows.find(x=>x.getAttribute('data-history-party-filter')===name),label=row?.querySelector('[data-history-legend-candidate]');return {name,text:label?.textContent,lines:label?.querySelectorAll('tspan').length}}),below:card.top>=map.bottom-1,noOverlap:hint.bottom<=card.top||hint.right<=card.left||hint.left>=card.right,allInside:rows.every(r=>{const b=r.getBoundingClientRect();return b.bottom<=card.bottom+1&&b.right<=card.right+1&&b.left>=card.left-1}),within:card.left>=0&&card.right<=innerWidth+1,unique:document.querySelectorAll('#legend').length,view:document.querySelector('#map').getAttribute('viewBox')};
+  });
+  const first=await check();assert.equal(first.total,919);assert.equal(first.dots,919);assert.equal(first.rows,first.parties);assert.ok(first.below&&first.noOverlap&&first.allInside&&first.within);assert.equal(first.unique,1);
+  const absent=page.locator('#legend [data-map-status-legend="no-election"]');assert.equal(await absent.count(),1);assert.match(await absent.textContent(),/无该类型选举/);
+  assert.equal(await page.locator('#legend [data-map-status-legend="no-category"]').count(),0);
+  assert.ok(await page.locator('#regions [data-map-status="no-election"][fill="#ffffff"]').count()>0);
+  for(const label of first.labels){assert.equal(label.text,label.name);assert.equal(label.lines,1);}
+  await page.locator('#zoomIn').click();await page.waitForFunction(previous=>document.querySelector('#map').getAttribute('viewBox')!==previous,first.view);const zoomed=await check();assert.notEqual(zoomed.view,first.view);assert.ok(zoomed.below&&zoomed.noOverlap&&zoomed.allInside);assert.equal(zoomed.rows,first.rows);
+  await page.locator('#fit').click();
+  const exported=await page.evaluate(()=>{const doc=new DOMParser().parseFromString(preparedExportSvg(),'image/svg+xml'),g=doc.querySelector('[data-export-map-legend]');return {dots:g?.querySelectorAll('[data-seat-dot]').length,rows:g?.querySelectorAll('[data-seat-legend-row]').length,rail:!!doc.querySelector('#mapDataRail')};});
+  assert.deepEqual(exported,{dots:919,rows:first.rows,rail:false});
+ }
+});
 
 test('Mobile county canvas separates return navigation and zoom from the map drawing',async t=>{
  for(const scenario of [

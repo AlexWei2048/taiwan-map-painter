@@ -1,0 +1,1324 @@
+{
+  "date": "2026-12-11",
+  "base": "285f1e5a2f1abac139f43dcb9e5ef343f4235b92",
+  "method": "Extracted legal district rows of CEC elbase archive mirror, not county summary rows; municipality combined-minority source uses county-level legal district. Cross-checked county/electorate presence against site actual contest directories and existing three-source audit, not an independent re-check of every candidate. 1998 Chiayi county plains duplicate adjudicated separately. 1994 only specified county evidence; no blanket completeness flag.",
+  "source": "https://github.com/kiang/db.cec.gov.tw/tree/master/voteData",
+  "original": "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
+  "existingCrosscheck": "sources/history-local-audit.json",
+  "sourceFiles": {
+    "1994": [
+      {
+        "path": "voteData/1994直轄市議員/區域/elbase.csv",
+        "sha": "64e5028428b80bdceae83ca9e55a54bdda65734b"
+      },
+      {
+        "path": "voteData/1994直轄市議員/原住民/elbase.csv",
+        "sha": "55e8eb4e90f1408e8e7b6d842dd7044a792b2927"
+      }
+    ],
+    "1998": [
+      {
+        "path": "voteData/1998縣市議員/區域/elbase.csv",
+        "sha": "ee24966a60d3762177ad80a19443a02e6579c55e"
+      },
+      {
+        "path": "voteData/1998縣市議員/平原/elbase.csv",
+        "sha": "315de707857d36f53ab5d2cd55a024f8abf5131c"
+      },
+      {
+        "path": "voteData/1998縣市議員/山原/elbase.csv",
+        "sha": "46b2f71840da5ce8365677273433b81e7ef63083"
+      },
+      {
+        "path": "voteData/1998直轄市議員/區域/elbase.csv",
+        "sha": "022f666cc563511ddee4275ef8a02c9f19572432"
+      },
+      {
+        "path": "voteData/1998直轄市議員/原住民/elbase.csv",
+        "sha": "55e8eb4e90f1408e8e7b6d842dd7044a792b2927"
+      }
+    ],
+    "2002": [
+      {
+        "path": "voteData/2002縣市議員/區域/elbase.csv",
+        "sha": "73901782d7d69db5af3ab22f0c9eb18933983803"
+      },
+      {
+        "path": "voteData/2002縣市議員/平原/elbase.csv",
+        "sha": "452dfc52fa6ed3cee9d76fdf5f7ef37307e5affe"
+      },
+      {
+        "path": "voteData/2002縣市議員/山原/elbase.csv",
+        "sha": "0592ed5aa9f59c737eb79e988d5407c637bba150"
+      },
+      {
+        "path": "voteData/2002直轄市議員(區域)/elbase.csv",
+        "sha": "78f23221e1df2f98a78b213d7ee2bcc09e7c370d"
+      },
+      {
+        "path": "voteData/2002直轄市議員(原住民)/elbase.csv",
+        "sha": "76f001cbea212cd5d65f061635215b037e722ad3"
+      }
+    ],
+    "2006": [
+      {
+        "path": "voteData/2005縣市議員/區域/elbase.csv",
+        "sha": "97b7e847a9a7dc3e9fc7b1a9d40126b4bd4e4137"
+      },
+      {
+        "path": "voteData/2005縣市議員/平原/elbase.csv",
+        "sha": "fe01970c7d362803e917b84d613cc60bacb500ca"
+      },
+      {
+        "path": "voteData/2005縣市議員/山原/elbase.csv",
+        "sha": "38aef16945690462f4c88a3da9913c2e2dd0e7ad"
+      },
+      {
+        "path": "voteData/2006直轄市議員(區域)/elbase.csv",
+        "sha": "d60dfb3014bc8b8a32c889b22322ccace0f97b98"
+      },
+      {
+        "path": "voteData/2006直轄市議員(原住民)/elbase.csv",
+        "sha": "76f001cbea212cd5d65f061635215b037e722ad3"
+      }
+    ],
+    "2010": [
+      {
+        "path": "voteData/20091205-縣市長縣市議員及鄉鎮長/區域議員/elbase.csv",
+        "sha": "85161e8fa421bf2ba3628bc373bb0bccf57c5f95"
+      },
+      {
+        "path": "voteData/20091205-縣市長縣市議員及鄉鎮長/平地議員/elbase.csv",
+        "sha": "35be6936fe0e89ea4caf9c89a45eb4b9de1de813"
+      },
+      {
+        "path": "voteData/20091205-縣市長縣市議員及鄉鎮長/山地議員/elbase.csv",
+        "sha": "3010e9ff820bf10ccbc1238eb27689a2583d6203"
+      },
+      {
+        "path": "voteData/20101127-五都市長議員及里長/區域議員/elbase.csv",
+        "sha": "6735ab385ced9e5ed008317706a102835aedf53c"
+      },
+      {
+        "path": "voteData/20101127-五都市長議員及里長/平地議員/elbase.csv",
+        "sha": "a1e8bb181f3d3b34aa1c75f50027eac58ad9c1dc"
+      },
+      {
+        "path": "voteData/20101127-五都市長議員及里長/山地議員/elbase.csv",
+        "sha": "7c692e041813ec712aa644e67c1425cb135196f0"
+      }
+    ],
+    "2014": [
+      {
+        "path": "voteData/2014-103年地方公職人員選舉/直轄市區域議員/elbase.csv",
+        "sha": "961fcf4e837033133182817f52635a0975a5b832"
+      },
+      {
+        "path": "voteData/2014-103年地方公職人員選舉/直轄市平原議員/elbase.csv",
+        "sha": "2aa73b19c26b832c199075b5f325a7968ccf50d9"
+      },
+      {
+        "path": "voteData/2014-103年地方公職人員選舉/直轄市山原議員/elbase.csv",
+        "sha": "4ef29b770a2266df5da31c7b1e184a3ed87fd8e4"
+      },
+      {
+        "path": "voteData/2014-103年地方公職人員選舉/縣市區域議員/elbase.csv",
+        "sha": "b868db7cae2a655d0bccc260d8db412fc9e2f914"
+      },
+      {
+        "path": "voteData/2014-103年地方公職人員選舉/縣市平原議員/elbase.csv",
+        "sha": "3f1610b5ecac71db2071c9c41800618f2f771ec9"
+      },
+      {
+        "path": "voteData/2014-103年地方公職人員選舉/縣市山原議員/elbase.csv",
+        "sha": "cb486c28cd62ba5a8218eff3b3863d2d4b41baba"
+      }
+    ],
+    "2018": [
+      {
+        "path": "voteData/2018-107年地方公職人員選舉/直轄市區域議員/elbase.csv",
+        "sha": "ad9861f3672653bc7547eea1ed4eb31fef2efa98"
+      },
+      {
+        "path": "voteData/2018-107年地方公職人員選舉/直轄市平原議員/elbase.csv",
+        "sha": "deb22d0dae07c473dfa08f56f58ce81f1b5e3f14"
+      },
+      {
+        "path": "voteData/2018-107年地方公職人員選舉/直轄市山原議員/elbase.csv",
+        "sha": "b1d104346a83ec6ac75b3b41df432ae49742cff3"
+      },
+      {
+        "path": "voteData/2018-107年地方公職人員選舉/縣市區域議員/elbase.csv",
+        "sha": "51d2e6a444be0125a8c395284c2a573f5e07a521"
+      },
+      {
+        "path": "voteData/2018-107年地方公職人員選舉/縣市平原議員/elbase.csv",
+        "sha": "a724909f8cfd4c74915de67aa0bc3e5614030a5d"
+      },
+      {
+        "path": "voteData/2018-107年地方公職人員選舉/縣市山原議員/elbase.csv",
+        "sha": "3614e24b1f9a7a0fcd36c1807b154ae20a2bab44"
+      }
+    ],
+    "2022": [
+      {
+        "path": "voteData/2022-111年地方公職人員選舉/T1/city/elbase.csv",
+        "sha": "99cc96938e00c65ee5da40b5a0c095f2be1a9a2f"
+      },
+      {
+        "path": "voteData/2022-111年地方公職人員選舉/T1/prv/elbase.csv",
+        "sha": "ad488c85335c803a6988a05a82984fcf18f937ef"
+      },
+      {
+        "path": "voteData/2022-111年地方公職人員選舉/T2/city/elbase.csv",
+        "sha": "20853459a70a2fabcf13638ed13bd95c33e4ce38"
+      },
+      {
+        "path": "voteData/2022-111年地方公職人員選舉/T2/prv/elbase.csv",
+        "sha": "4b6acd1929bf4d845dbbb07569546514ba9b53d7"
+      },
+      {
+        "path": "voteData/2022-111年地方公職人員選舉/T3/city/elbase.csv",
+        "sha": "75578513e08332dd315f23e46fee21b9403e0615"
+      },
+      {
+        "path": "voteData/2022-111年地方公職人員選舉/T3/prv/elbase.csv",
+        "sha": "679409f02505e1b9cd7b34193d483a5a1c378dcc"
+      }
+    ]
+  },
+  "countyCategories": {
+    "1994": {
+      "台北市": [
+        "regional",
+        "indigenous"
+      ],
+      "高雄市": [
+        "regional",
+        "indigenous"
+      ],
+      "新竹县": [
+        "regional",
+        "mountain"
+      ],
+      "嘉义县": [
+        "regional",
+        "mountain"
+      ],
+      "嘉义市": [
+        "regional"
+      ],
+      "连江县": [
+        "regional"
+      ],
+      "金门县": [
+        "regional"
+      ],
+      "台北县": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "桃园县": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "宜兰县": [
+        "regional",
+        "mountain"
+      ],
+      "新竹市": [
+        "regional"
+      ],
+      "澎湖县": [
+        "regional"
+      ],
+      "彰化县": [
+        "regional"
+      ],
+      "台南县": [
+        "regional"
+      ],
+      "台南市": [
+        "regional"
+      ],
+      "南投县": [
+        "regional",
+        "mountain"
+      ],
+      "云林县": [
+        "regional"
+      ],
+      "基隆市": [
+        "regional",
+        "plains"
+      ],
+      "台中市": [
+        "regional"
+      ],
+      "台中县": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "花莲县": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "屏东县": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "台东县": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "苗栗县": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "高雄县": [
+        "regional",
+        "mountain"
+      ]
+    },
+    "1998": {
+      "台北县": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "宜兰县": [
+        "regional",
+        "mountain"
+      ],
+      "桃园县": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "新竹县": [
+        "regional",
+        "mountain"
+      ],
+      "苗栗县": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "台中县": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "彰化县": [
+        "regional"
+      ],
+      "南投县": [
+        "regional",
+        "mountain"
+      ],
+      "云林县": [
+        "regional"
+      ],
+      "嘉义县": [
+        "regional",
+        "mountain"
+      ],
+      "台南县": [
+        "regional"
+      ],
+      "高雄县": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "屏东县": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "台东县": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "花莲县": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "澎湖县": [
+        "regional"
+      ],
+      "基隆市": [
+        "regional",
+        "plains"
+      ],
+      "新竹市": [
+        "regional"
+      ],
+      "台中市": [
+        "regional"
+      ],
+      "嘉义市": [
+        "regional"
+      ],
+      "台南市": [
+        "regional"
+      ],
+      "金门县": [
+        "regional"
+      ],
+      "连江县": [
+        "regional"
+      ],
+      "台北市": [
+        "regional",
+        "indigenous"
+      ],
+      "高雄市": [
+        "regional",
+        "indigenous"
+      ]
+    },
+    "2002": {
+      "台北县": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "宜兰县": [
+        "regional",
+        "mountain"
+      ],
+      "桃园县": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "新竹县": [
+        "regional",
+        "mountain"
+      ],
+      "苗栗县": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "台中县": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "彰化县": [
+        "regional",
+        "plains"
+      ],
+      "南投县": [
+        "regional",
+        "mountain"
+      ],
+      "云林县": [
+        "regional"
+      ],
+      "嘉义县": [
+        "regional",
+        "mountain"
+      ],
+      "台南县": [
+        "regional"
+      ],
+      "高雄县": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "屏东县": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "台东县": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "花莲县": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "澎湖县": [
+        "regional"
+      ],
+      "基隆市": [
+        "regional",
+        "plains"
+      ],
+      "新竹市": [
+        "regional"
+      ],
+      "台中市": [
+        "regional",
+        "plains"
+      ],
+      "嘉义市": [
+        "regional"
+      ],
+      "台南市": [
+        "regional"
+      ],
+      "金门县": [
+        "regional"
+      ],
+      "连江县": [
+        "regional"
+      ],
+      "台北市": [
+        "regional",
+        "indigenous"
+      ],
+      "高雄市": [
+        "regional",
+        "indigenous"
+      ]
+    },
+    "2006": {
+      "台北县": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "宜兰县": [
+        "regional",
+        "mountain"
+      ],
+      "桃园县": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "新竹县": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "苗栗县": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "台中县": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "彰化县": [
+        "regional",
+        "plains"
+      ],
+      "南投县": [
+        "regional",
+        "mountain"
+      ],
+      "云林县": [
+        "regional"
+      ],
+      "嘉义县": [
+        "regional",
+        "mountain"
+      ],
+      "台南县": [
+        "regional"
+      ],
+      "高雄县": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "屏东县": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "台东县": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "花莲县": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "澎湖县": [
+        "regional"
+      ],
+      "基隆市": [
+        "regional",
+        "plains"
+      ],
+      "新竹市": [
+        "regional"
+      ],
+      "台中市": [
+        "regional",
+        "plains"
+      ],
+      "嘉义市": [
+        "regional"
+      ],
+      "台南市": [
+        "regional"
+      ],
+      "金门县": [
+        "regional"
+      ],
+      "连江县": [
+        "regional"
+      ],
+      "台北市": [
+        "regional",
+        "indigenous"
+      ],
+      "高雄市": [
+        "regional",
+        "indigenous"
+      ]
+    },
+    "2010": {
+      "宜兰县": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "桃园县": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "新竹县": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "苗栗县": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "彰化县": [
+        "regional",
+        "plains"
+      ],
+      "南投县": [
+        "regional",
+        "mountain"
+      ],
+      "云林县": [
+        "regional"
+      ],
+      "嘉义县": [
+        "regional",
+        "mountain"
+      ],
+      "屏东县": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "台东县": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "花莲县": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "澎湖县": [
+        "regional"
+      ],
+      "基隆市": [
+        "regional",
+        "plains"
+      ],
+      "新竹市": [
+        "regional"
+      ],
+      "嘉义市": [
+        "regional"
+      ],
+      "金门县": [
+        "regional"
+      ],
+      "连江县": [
+        "regional"
+      ],
+      "台北市": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "新北市": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "台中市": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "台南市": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "高雄市": [
+        "regional",
+        "plains",
+        "mountain"
+      ]
+    },
+    "2014": {
+      "台北市": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "新北市": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "桃园市": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "台中市": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "台南市": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "高雄市": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "新竹县": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "苗栗县": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "彰化县": [
+        "regional",
+        "plains"
+      ],
+      "南投县": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "云林县": [
+        "regional"
+      ],
+      "嘉义县": [
+        "regional",
+        "mountain"
+      ],
+      "屏东县": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "宜兰县": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "花莲县": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "台东县": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "澎湖县": [
+        "regional"
+      ],
+      "基隆市": [
+        "regional",
+        "plains"
+      ],
+      "新竹市": [
+        "regional",
+        "plains"
+      ],
+      "嘉义市": [
+        "regional"
+      ],
+      "金门县": [
+        "regional"
+      ],
+      "连江县": [
+        "regional"
+      ]
+    },
+    "2018": {
+      "台北市": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "新北市": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "桃园市": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "台中市": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "台南市": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "高雄市": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "新竹县": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "苗栗县": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "彰化县": [
+        "regional",
+        "plains"
+      ],
+      "南投县": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "云林县": [
+        "regional"
+      ],
+      "嘉义县": [
+        "regional",
+        "mountain"
+      ],
+      "屏东县": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "宜兰县": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "花莲县": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "台东县": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "澎湖县": [
+        "regional"
+      ],
+      "基隆市": [
+        "regional",
+        "plains"
+      ],
+      "新竹市": [
+        "regional",
+        "plains"
+      ],
+      "嘉义市": [
+        "regional"
+      ],
+      "金门县": [
+        "regional"
+      ],
+      "连江县": [
+        "regional"
+      ]
+    },
+    "2022": {
+      "台北市": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "新北市": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "桃园市": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "台中市": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "台南市": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "高雄市": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "新竹县": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "苗栗县": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "彰化县": [
+        "regional",
+        "plains"
+      ],
+      "南投县": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "云林县": [
+        "regional"
+      ],
+      "嘉义县": [
+        "regional",
+        "mountain"
+      ],
+      "屏东县": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "宜兰县": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "花莲县": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "台东县": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "澎湖县": [
+        "regional"
+      ],
+      "基隆市": [
+        "regional",
+        "plains"
+      ],
+      "新竹市": [
+        "regional",
+        "plains"
+      ],
+      "嘉义市": [
+        "regional"
+      ],
+      "金门县": [
+        "regional"
+      ],
+      "连江县": [
+        "regional"
+      ]
+    }
+  },
+  "exceptions": [
+    {
+      "year": 1998,
+      "county": "嘉义县",
+      "electorate": "plains",
+      "directory": "elbase 315de707... contains duplicate district 07; elprof 4b1ef4765209f2d4557384808f8284da555981e6 and elcand a08ae4af126215f5a1f31e58c87cb84fa175395d have no county code 01/005; district 07 already in mountain archive",
+      "decision": "not-held",
+      "official": "https://web.cec.gov.tw/api/file/6be83ee8-579d-4866-a7ef-00534a5070f2.pdf",
+      "locator": "第228次委員會議紀錄，提案三、說明三（文字可讀；截圖未取得）",
+      "corroboration": "https://whoareyou.readr.tw/election?area=%E5%98%89%E7%BE%A9%E7%B8%A3&type=%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1&year=1998"
+    }
+  ],
+  "earlyEvidence": {
+    "新竹县": "reports/1994-hsinchu-council-scope-evidence-20261202.json (8 districts, county gazette)",
+    "嘉义县": "https://web.cec.gov.tw/api/file/6be83ee8-579d-4866-a7ef-00534a5070f2.pdf (歷屆6 regional + 1 mountain)",
+    "嘉义市": "https://www.cycc.gov.tw/web/UnitStaff/UnitStaff.aspx?c0=3680&p0=1016&print=1 (4th term two district roster; original archive prior verification)",
+    "连江县": "assets/history-local-1994-council.json independent_source_checks (four district official winners + 15 registered candidates)",
+    "金门县": "assets/history-local-1994-council.json partial_returns (five geographic districts, 16 seats; result detail remains incomplete)",
+    "台北市": "CEC 1994 direct municipality regional and combined indigenous source files",
+    "高雄市": "CEC 1994 direct municipality regional and combined indigenous source files",
+    "台北县": "reports/1994-taipei-council-official-results-crosscheck-20261201.json (official complete 12-district 145-candidate 65-seat register, https://web.cec.gov.tw/api/file/8317a10a-0409-43c1-bfa3-c4228101f7a5.pdf); historical bulletin index https://web.cec.gov.tw/tpcec/article/6755; current archival transcription D11 plains, D12 mountain corroborated by cited 1994 district result list. Original register screenshot retrieval failed this round; earlier original transcription retained.",
+    "桃园县": "reports/1994-taoyuan-council-scope-evidence-20261202.json (新修桃園縣志地方自治志 pp258–259,263–267; table 6-15 cites county election commission's 桃園縣選務誌 pp209–217; explicitly D11 all-county plains and D12 all-county mountain, all 12 districts). Reused earlier visual transcription, PDF inaccessible through current web tool."
+  },
+  "remaining1994": [],
+  "notes": [
+    "1994 苗栗县第8区泰安乡 and 高雄县第8–10区 are currently regional in site; investigate contemporaneous legal electorate separately, no inferred category edits.",
+    "2026 uses validated full publication directory; unchanged.",
+    "1989/1990 early archive uses separate workspace and does not call this status classifier."
+  ],
+  "counts": {
+    "1994": {
+      "counties": 25,
+      "absent": 53,
+      "newlyConfirmedHeld": 2
+    },
+    "1998": {
+      "counties": 25,
+      "absent": 52
+    },
+    "2002": {
+      "counties": 25,
+      "absent": 50
+    },
+    "2006": {
+      "counties": 25,
+      "absent": 49
+    },
+    "2010": {
+      "counties": 22,
+      "absent": 16
+    },
+    "2014": {
+      "counties": 22,
+      "absent": 14
+    },
+    "2018": {
+      "counties": 22,
+      "absent": 14
+    },
+    "2022": {
+      "counties": 22,
+      "absent": 14
+    }
+  },
+  "localTest": {
+    "assertions": 592,
+    "changed": 226,
+    "meaning": "county/category pairs, not missing candidate records; no original vote or seat modifications"
+  },
+  "remaining1994Categories": {},
+  "remaining1994Count": 0,
+  "categoryAnomaly1994": {
+    "status": "scope_adjudicated_held_classification_migration_pending",
+    "site": "183 January contests, 867 seats, including 819 regional, 22 plains, 26 mountain; Kinmen 16 additional winners with partial returns",
+    "officialSummary": "884 elected including 22 plains and 30 mountain; national statistical yearbook gives 883 actual winners, discrepancy unresolved",
+    "suspects": [
+      {
+        "county": "苗栗县",
+        "district": 8,
+        "area": "泰安乡",
+        "winner": "黄月娥",
+        "votes": 1268
+      },
+      {
+        "county": "高雄县",
+        "district": 8,
+        "area": "茂林乡",
+        "winner": "张正信",
+        "votes": 654
+      },
+      {
+        "county": "高雄县",
+        "district": 9,
+        "area": "桃源乡",
+        "winner": "谢瑞民",
+        "votes": 749
+      },
+      {
+        "county": "高雄县",
+        "district": 10,
+        "area": "三民乡",
+        "winner": "李玉章",
+        "votes": 544
+      }
+    ],
+    "source": "https://web.cec.gov.tw/api/file/ed28cb00-ced1-4fe4-abf6-0e7c37fee85d.pdf",
+    "priorAudit": "reports/1994-kaohsiung-county-counting-crosscheck-20261201.json",
+    "decision": "Under evidence-based policy, both counties held mountain council elections in 1994 with high confidence; the four numbered districts are the leading reclassification candidates, consistent with national category totals. Do not treat the ballots as not-held. Exact contemporary legal constituency notices remain unavailable. Existing candidate results and IDs have not yet been migrated: until separately verified, show missing category data rather than falsely claiming no election or that the results have been fully repaired."
+  },
+  "followup20261211": {
+    "previousHead": "5c123eb8e0a65159c8b5d80495e1942346538692",
+    "additionalVerifiedAbsent": 2,
+    "remaining1994Count": 36,
+    "priorLocalTest": {
+      "assertions": 592,
+      "changed": 226,
+      "meaning": "county/category pairs, not missing candidate records; no original vote or seat modifications"
+    },
+    "verification": "Previously published evidence and current archive matched; new tests pending CI. 2022 browser test assertion updated to independently use legal directory for absent ballot fill (white), never accept missing rows in a held ballot.",
+    "nationalAggregate": "CEC https://web.cec.gov.tw/central/article/18789 confirms 22 plains and 30 mountain seats in 1994; current archive has 26 mountain and four suspect districts. Kaohsiung original counting table page 2 confirms D8–10 numbers and candidate totals but not legal ballot category. Keep disputed districts unchanged.",
+    "newResearchLeads": [
+      "https://catalog.digitalarchives.tw/item/00/12/fd/be.html (archived amendment title, original inaccessible)",
+      "https://twlld.nmth.gov.tw/literal-detail/606 (1994 苗栗文獻 ninth issue, original winner table and roster indexed but pages not inspected)"
+    ]
+  },
+  "followup2_20261211": {
+    "previousHead": "d83b9bbb0e5daabbe60599bbbd234d0c58c49c23",
+    "additionalVerifiedAbsent": 11,
+    "remaining1994Count": 25,
+    "evidence": {
+      "宜兰县": {
+        "types": [
+          "regional",
+          "mountain"
+        ],
+        "evidence": "宜兰县选委会第13届县议员选举结果清册第3页（https://web.cec.gov.tw/api/file/8c0c7bea-1128-43b9-aec7-47e7f5c1bfd9.pdf）完整列举10区范围：第1–8区地域/非山地，第9–10区山地；本轮直接核对PDF文本，截图接口失败；既有 sources/history-1994-yilan-council-register-20261202.json 已对账69人、34席及全部10区。"
+      },
+      "新竹市": {
+        "types": [
+          "regional"
+        ],
+        "evidence": "市政府《续修新竹市志》p895表5-6转载省选委会公告，5个纯地域选区、9/4/3/6/4席；p902–903 26席当选名册。详见 reports/research-handoffs/1994-hsinchu-city-council-scope-incumbents.md 及 sources/history-1994-hsinchu-city-council-profile.json；市志 https://tcmb.culture.tw/zh-tw/detail?id=167276&indexCode=Culture_Object 。采用已存档的公告核查记录，本轮未重新取得原页。"
+      },
+      "澎湖县": {
+        "types": [
+          "regional"
+        ],
+        "evidence": "《续修澎湖县志（政事志）》https://penghu.info/OBA9521A3A59796F1BC7 明确第13届沿用6个乡市选区、42人参选；六区19席及42名候选人与1994-01-30《建国日报》同期第2、3版逐票核对一致，见 sources/history-expansion/research/1994-penghu-council-contemporary-crosscheck/evidence.json；正式法定席次总表另待核，本批仅裁定类别范围。"
+      },
+      "彰化县": {
+        "types": [
+          "regional"
+        ],
+        "evidence": "县议会沿革 https://www.chcc.gov.tw/content/index.aspx?Parser=1%2C4%2C28 明确1994-01-29第13届全县八区；现存八区均地域，县议会第13届名册 https://www.chcc.gov.tw/form/Details.aspx?Parser=2%2C4%2C34%2C%2C%2C%2C37 与54席对账，县政府统计 sources/history-1994-changhua-council-profile.json 为109人、54席、632982有效票，与现档吻合。沿革网页正文仅取得搜索索引摘录；依据完整区数、独立统计及名单交叉裁定，未声称取得原公告。"
+      }
+    },
+    "verification": "核对范围依据与既有正式候选档案的整区完整性；不修改候选人、票数、席次或历史地理细节。未重跑全套 CI，不将上轮本地测试冒称为本轮结果。"
+  },
+  "followup3_20261211": {
+    "previousHead": "0c70c62e556e1bfa7f02fa2e41ccbb48babc5478",
+    "additionalVerifiedAbsent": 6,
+    "remaining1994Count": 19,
+    "evidence": {
+      "台南县": {
+        "types": [
+          "regional"
+        ],
+        "evidence": "台南市选委会《臺南市議會第3屆議員選舉區劃分作業簡報》https://web.cec.gov.tw/api/file/47e23962-0d91-4a98-8d78-5eff594abafe.pdf ，第5页明确合并后沿用原县10个、原市6个选区并新增两个少数民族选区；第10页明确原县自1986年第11届即10区、原市自1982年第10届即6区；与1994正式档案区数和地域分类一致。PDF原文可读，截图接口失败。另有 sources/history-1994-tainan-county-council-profile.json 统计97人50席556192有效票与档案相符，当届第10选区公报藏品 https://collections.nmth.gov.tw/CollectionContent.aspx?a=132&rno=2012.025.0017 。"
+      },
+      "台南市": {
+        "types": [
+          "regional"
+        ],
+        "evidence": "台南市选委会《臺南市議會第3屆議員選舉區劃分作業簡報》https://web.cec.gov.tw/api/file/47e23962-0d91-4a98-8d78-5eff594abafe.pdf ，第5页明确合并后沿用原县10个、原市6个选区并新增两个少数民族选区；第10页明确原县自1986年第11届即10区、原市自1982年第10届即6区；与1994正式档案区数和地域分类一致。PDF原文可读，截图接口失败。"
+      }
+    },
+    "verification": "官方历史选区沿革与当届档案区数一致；只裁定范围，原始票数、当选名单等保持不变。新提交的完整测试尚待验收。"
+  },
+  "followup4_20261211": {
+    "previousHead": "8ae8f81d7c721d3410243e6873d7baf91578bb9e",
+    "additionalVerifiedAbsent": 2,
+    "remaining1994Count": 17,
+    "evidence": {
+      "南投县": "《续修南投县志》卷四政事志印72–73、78页，原图存证及SHA256见 sources/history-expansion/research/1994-nantou-council-town-turnout/evidence.json。完整列举1–7选区及表1-57各乡镇区域、山地两种选票，引用1994县选委会选举实录pp290–353；1–5地域、6–7山地。县志合计存在重复计算，既有研究已独立复算；与1994县年报合计360037选举人、275659投票人匹配，不改动原统计。只采用类别范围证据，席次及妇保冲突维持待核。"
+    },
+    "verification": "复核既有影像转录、原始来源定位和县级统计，不将县志席次及妇保冲突视为已解决。CI尚未完成。"
+  },
+  "followup5_20261211": {
+    "previousHead": "269f91e594c84a14ff2ca519db9e9bf414788c5c",
+    "additionalVerifiedAbsent": 10,
+    "remaining1994Count": 7,
+    "evidence": {
+      "云林县": {
+        "types": [
+          "regional"
+        ],
+        "evidence": "2026-08-15云林地方检察署官方新闻 https://www.ulc.moj.gov.tw/10682/10734/10776/10778/1429816/post 明确2026首次选出2席少数民族县议员；原住民族电视台 https://news.ipcf.org.tw/213633 明确首次举行平地、山地议员选举。两篇搜索索引正文可读但直接网页打开失败。当前1994档案6地域区、77人、43当选、382150票；没有另设合设类别。以明确首次举行的历史沿革为主要证据。"
+      },
+      "基隆市": {
+        "types": [
+          "regional",
+          "plains"
+        ],
+        "evidence": "原住民族文化事业基金会2026-11-18 https://index.ipcf.org.tw/zh-TW/Radio/Radio_News_Page?newsId=26111817320959547 明确过去只有平地1席，2026首次增设山地1席；联合报2026-08-21 https://udn.com/news/amp/story/124652/9704626 同样记载。原市1994档案7地域区、1平地区，71人28当选148355票，与 sources/history-1994-keelung-council-profile.json 官方年报一致。前两条依据搜索索引可读正文，非1994原件。"
+      },
+      "台中市": {
+        "types": [
+          "regional"
+        ],
+        "evidence": "台中市政府2002年当届选举新闻 https://www.taichung.gov.tw/913457/post 明确2002-01-26将产生该市有史以来第一位少数民族市议员；同年公布 https://www.taichung.gov.tw/913625/post 明确第7选区为平地。原台中市第13届1994年议会官方名册 https://www.tccc.gov.tw/wb_history02.asp?cno=153&zno=161 已打开正文核对，既有 sources/history-1994-taichung-council-winners-20261202.json 45名与五地域区当选总数一致。2002首次新闻直接打开失败，搜索索引正文可读。"
+      },
+      "台中县": {
+        "types": [
+          "regional",
+          "plains",
+          "mountain"
+        ],
+        "evidence": "93年台中县统计要览表3-9 https://www.dbas.taichung.gov.tw/media/296522/93%E5%B9%B4%E8%87%BA%E4%B8%AD%E7%B8%A3%E7%B5%B1%E8%A8%88%E8%A6%81%E8%A6%BD.pdf#page=70 ，1994-01-29行112人、57当选、655544有效票；当前九区（7地域、1平地、1山地）逐人汇总完全一致；sources/history-1994-taichung-council-winners-20261202.json 57位议会名册一致；中央选委会1994年1月摘要列平地22、山地30席而非合设。综合闭合完整候选及当选统计裁定无额外合设区，不主张已获当届类别公告；PDF正文可读，截图失败。"
+      },
+      "花莲县": {
+        "types": [
+          "regional",
+          "plains",
+          "mountain"
+        ],
+        "evidence": "花莲县统计年报表3-9第十三届（印95页），sources/history-1994-hualien-council-profile.json：84人、33当选、148031有效票；现档10区（4地域、3平地、3山地）逐人汇总完全相符。sources/history-expansion/research/1994-hualien-council-roster-check/reconciliation.json 1994当届正式当选名册四页33人覆盖1–10区（32名一致、1姓名异文；异文保留）；中央选委会1994年1月摘要平地22、山地30席。综合闭合完整候选及当选统计裁定无额外合设区，不以此确认每区具体法律边界。"
+      }
+    },
+    "verification": "本轮实际复算现档县级候选人、当选人、票数与官方独立汇总；台中县与花莲县只关闭额外合设类别是否存在，不提升其他字段。新增来源索引正文与访问限制已保留。没有改动候选人、票数、席次。CI新提交未完成。",
+    "sourceLimits": "TaiwanVotes下载目录1994年合设原住民议员仅台北、高雄直辖市；无1994年1月县市平地/山地独立档。中选会在线县市议员目录也未覆盖当年1月；不能以此缺档作为不存在的依据。"
+  },
+  "partialVerifiedAbsent": {},
+  "followup6_20261211": {
+    "previousHead": "34d02d9323594215e7439aa1d2abcda6c74e821c",
+    "additionalVerifiedAbsent": 5,
+    "remaining1994Count": 2,
+    "evidence": {
+      "屏东县": "1994当届转录列1–7区域、8平地、9–16山地，116候选人、55当选、466616有效票；转录引县选委会《屏東縣第十二屆縣長、第十三屆縣議員、第十二屆鄉鎮市長選舉選舉實錄》pp195–201,209（未取得原书），https://zh.wikipedia.org/wiki/1994年中華民國縣市議員選舉選舉區投票結果列表 。第13届第16区补选由中选会第227次会议确认 https://web.cec.gov.tw/api/file/36b35b04-49ac-47cb-80ca-f7fb1b5330fd.pdf ；2014官方选举范围公告仍16区、平地山地分设（https://web.cec.gov.tw/api/file/5dc788db-4fc3-4fb3-b2cf-f28bf881f56d.pdf）。1994全省摘要只列平地22、山地30（https://web.cec.gov.tw/central/article/18789），结合1994全县已有两类选区的转录裁定无额外合设类别；未独立确认当届完整名册或原始法律边界。",
+      "台东县": "1994当届转录1–5区域、6–9平地、10–14山地，69候选人、30当选、107019有效票；引县选委会《台東縣第十三屆縣議員十二屆鄉鎮市長（台東市第六屆）選舉選務實錄》pp215–218,222，GPN 027272830016（未取得原书）。既有 sources/history-1994-lanyu-council-partial-town-returns-20261202.json 记录同期蘭嶼雙週刊第145期独立计票证据；司法转录及1994当选公告引文见 sources/history-expansion/research/1994-taitung-council-announcement/evidence.json 。中央1994年1月摘要明列平地和山地两类，结合既有分立选区裁定无另设合设类别；未提升名册、妇保或范围细节完整度。",
+      "苗栗县": "县议会第13届名册 https://www.mcc.gov.tw/iframimgtxt_list.php?menu=7&print=1&typeid=2619 与现档38当选相符（保留原有姓名异文）；第7区平地已收录；2005选举公报 https://bulletin.cec.gov.tw/01選舉公報/06縣市議員/094年/12苗栗縣/苗栗縣第2,5選舉區議員.pdf#page=2 记黄月娥第13届经历且为第8区山地候选人，2009公报同样佐证。中央1994年1月摘要仅列平地22、山地30。综合证据裁定无另设合设类别；第8区当届精确类别仍待核，不借后届资料强行改变原票表。",
+      "高雄县": "当届县选委会正式结果册及计票表已全十区对账，126人54当选588353有效票，见 reports/1994-kaohsiung-council-official-results-crosscheck-20261201.json 和 reports/1994-kaohsiung-county-counting-crosscheck-20261201.json；原件 https://web.cec.gov.tw/api/file/ed28cb00-ced1-4fe4-abf6-0e7c37fee85d.pdf 、https://web.cec.gov.tw/api/file/f6a78457-6dc7-4e07-a7b9-1b4f992e3ff4.pdf 。第1–7区为地域范围，第8–10区为三个山地乡；2010中央选委会新闻稿 https://web.cec.gov.tw/api/file/35a06c4b-3e35-41e8-bd4b-172f34bf8966.pdf 第1页明确改制前长期设三山地区；1994全国平地22席已由现档闭合。裁定无额外平地或合设类别；第8–10区当届是否按山地身份选举仍需当届公告，不把地域记载自动变成法定类别。"
+    },
+    "decision": "按单类别裁定，苗栗和高雄只登记已能排除的类别，不把整个县目录当作完整。屏东、台东不新增合设。保留1994两县山地类别争议，未修改任何候选人、票数、席次或选区 ID。",
+    "newMountainEvidence": [
+      {
+        "url": "https://web.cec.gov.tw/api/file/35a06c4b-3e35-41e8-bd4b-172f34bf8966.pdf",
+        "locator": "2010-04-06中选会新闻稿第1页",
+        "finding": "明确合并前原高雄县三个山地乡为基础的山地选区已行之多年；未明确起始年份"
+      },
+      {
+        "url": "https://web.cec.gov.tw/api/file/c88ae78c-82cf-493c-8cf1-f2235d1a714b.pdf",
+        "locator": "第4届（1958）原高雄县议员选区一览表",
+        "finding": "D8茂林、D9桃源、D10三民均标山地；不能单凭早期表回推1994投票资格"
+      },
+      {
+        "url": "https://bulletin.cec.gov.tw/01選舉公報/06縣市議員/098年/12苗栗縣/苗栗縣第7、8選舉區議員.pdf",
+        "locator": "2009第8区1号黄月娥",
+        "finding": "第8区山地候选人且有1994第13届议员经历；未明载1994类别"
+      }
+    ],
+    "sourceLimit": "本轮PDF文字层已读，三份截图接口失败；1994两县原始选区资格公告未取得。三主源缺档不作为否定证据。",
+    "verification": "本轮从最新正式档重新复算全省区域819、平地22、山地26当选（不含金门16），与原报告一致。四疑似选区共11位候选人、4席；没有变动候选数据。静态表及报告一致性检查通过；新完整CI待验收。"
+  },
+  "followup7_20261211": {
+    "previousHead": "14b5d37d0c600fd0690d8ef3600c734067cfd919",
+    "additionalVerifiedHeld": 2,
+    "additionalVerifiedAbsent": 0,
+    "scopeReviewedTotal": 264,
+    "confirmedAbsent": 262,
+    "remaining1994Count": 0,
+    "confidence": "high confidence, evidence-based scope adjudication, not same-day primary notice",
+    "sources": [
+      {
+        "url": "https://www.president.gov.tw/Page/294/36980",
+        "locator": "1991-08-02公布，第四十一、四十二条",
+        "finding": "选举当时已有按平地、山地山胞及行政区域划分选区的制度；不能仅凭该法推定各县实际范围"
+      },
+      {
+        "url": "https://web.cec.gov.tw/central/article/18789",
+        "locator": "第13届1994-01-29",
+        "finding": "23县市共884名当选（该总数另有883异文），其中平地22、山地30"
+      },
+      {
+        "url": "https://web.cec.gov.tw/api/file/c43d36c1-b4a3-4d17-80be-640adb722a51.pdf#page=10",
+        "locator": "2005苗栗县选委会第241次会议记录，正文印第8页至9页",
+        "finding": "第8区为山地类别；会议明确追溯历次第8区山地政见会在泰安乡办理。2005范围包含全县，不能直接回填1994具体法律辖界；原文文字层可读，截图失败"
+      },
+      {
+        "url": "https://eebulletin.cec.gov.tw/107/09%E8%8B%97%E6%A0%97%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/%E8%8B%97%E6%A0%97%E7%B8%A3%E7%AC%AC08%E9%81%B8%E5%8D%80.pdf",
+        "locator": "2018第8区第1号黄月娥",
+        "finding": "山地候选人并列第13届议员经历；文本可读，截图失败"
+      },
+      {
+        "url": "https://web.cec.gov.tw/api/file/430dd1a5-aca9-4af1-8610-eb5c444eb1c6.pdf",
+        "locator": "2022第8区第2号黄月娥",
+        "finding": "重复核对第13届任职和山地类别；同一候选人后届履历不视作独立1994原件"
+      },
+      {
+        "url": "https://sp.kcc.gov.tw/parliament/index.asp?p4n=2&pn=4",
+        "locator": "原高雄县议会沿革及第13届名册",
+        "finding": "1950起24平地乡镇与3山地乡划分十区；第13届54名包括张正信、谢瑞民、李玉章"
+      },
+      {
+        "url": "https://web.cec.gov.tw/api/file/9c189408-914c-4f12-9026-2d3b04b533af.pdf",
+        "locator": "1961第5届选区一览表",
+        "finding": "D8茂林、D9桃源、D10三民均注山地，各1席；文字层可读，截图接口失败"
+      },
+      {
+        "url": "https://web.cec.gov.tw/api/file/35a06c4b-3e35-41e8-bd4b-172f34bf8966.pdf",
+        "locator": "2010-04-06新闻稿第1页",
+        "finding": "改制前以三山地乡为基础的山地议员选区制度已实行多年；截图失败"
+      },
+      {
+        "url": "https://web.cec.gov.tw/api/file/f6a78457-6dc7-4e07-a7b9-1b4f992e3ff4.pdf",
+        "locator": "1994原高雄县计票统计表第2页",
+        "finding": "本轮原图目视D8/D9/D10当选及得票，654/749/544；选举人数1452/2864/1638。表未标类别，不是直接证明"
+      }
+    ],
+    "reconciliation": {
+      "archiveBefore": {
+        "regional": 819,
+        "plains": 22,
+        "mountain": 26,
+        "elected": 867,
+        "kinmenPartialElected": 16
+      },
+      "proposedAfterMigration": {
+        "regional": 815,
+        "plains": 22,
+        "mountain": 30,
+        "elected": 867,
+        "kinmenPartialElected": 16
+      },
+      "note": "预测分类调整后合计不变，30山地席与官方吻合；883/884差异另案，不因分类解决"
+    },
+    "limitation": "本批仅裁定存在该类选举；现有4区11人仍归regional，原始档、引用ID、覆盖证据、任务库及地图结果尚需独立迁移与测试。不得把范围核实264/264称为候选资料完整或已部署。",
+    "sourceSelection": "三主源当年1月县议员类别无完整可用目录；采用当届原计票与历届官方沿革、全局席次约束综合裁定，不设置固定来源优先级。"
+  }
+}
