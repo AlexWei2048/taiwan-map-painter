@@ -246,6 +246,26 @@
       "南投县": [
         "regional",
         "mountain"
+      ],
+      "云林县": [
+        "regional"
+      ],
+      "基隆市": [
+        "regional",
+        "plains"
+      ],
+      "台中市": [
+        "regional"
+      ],
+      "台中县": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "花莲县": [
+        "regional",
+        "plains",
+        "mountain"
       ]
     },
     "1998": {
@@ -969,14 +989,9 @@
   },
   "remaining1994": [
     "苗栗县",
-    "台中县",
-    "云林县",
     "高雄县",
     "屏东县",
-    "台东县",
-    "花莲县",
-    "基隆市",
-    "台中市"
+    "台东县"
   ],
   "notes": [
     "1994 苗栗县第8区泰安乡 and 高雄县第8–10区 are currently regional in site; investigate contemporaneous legal electorate separately, no inferred category edits.",
@@ -985,8 +1000,8 @@
   ],
   "counts": {
     "1994": {
-      "counties": 16,
-      "absent": 38
+      "counties": 21,
+      "absent": 48
     },
     "1998": {
       "counties": 25,
@@ -1027,14 +1042,6 @@
       "mountain",
       "indigenous"
     ],
-    "台中县": [
-      "indigenous"
-    ],
-    "云林县": [
-      "plains",
-      "mountain",
-      "indigenous"
-    ],
     "高雄县": [
       "plains",
       "mountain",
@@ -1045,21 +1052,9 @@
     ],
     "台东县": [
       "indigenous"
-    ],
-    "花莲县": [
-      "indigenous"
-    ],
-    "基隆市": [
-      "mountain",
-      "indigenous"
-    ],
-    "台中市": [
-      "plains",
-      "mountain",
-      "indigenous"
     ]
   },
-  "remaining1994Count": 17,
+  "remaining1994Count": 7,
   "categoryAnomaly1994": {
     "status": "unresolved",
     "site": "183 January contests, 867 seats, including 819 regional, 22 plains, 26 mountain; Kinmen 16 additional winners with partial returns",
@@ -1175,5 +1170,49 @@
       "南投县": "《续修南投县志》卷四政事志印72–73、78页，原图存证及SHA256见 sources/history-expansion/research/1994-nantou-council-town-turnout/evidence.json。完整列举1–7选区及表1-57各乡镇区域、山地两种选票，引用1994县选委会选举实录pp290–353；1–5地域、6–7山地。县志合计存在重复计算，既有研究已独立复算；与1994县年报合计360037选举人、275659投票人匹配，不改动原统计。只采用类别范围证据，席次及妇保冲突维持待核。"
     },
     "verification": "复核既有影像转录、原始来源定位和县级统计，不将县志席次及妇保冲突视为已解决。CI尚未完成。"
+  },
+  "followup5_20261211": {
+    "previousHead": "269f91e594c84a14ff2ca519db9e9bf414788c5c",
+    "additionalVerifiedAbsent": 10,
+    "remaining1994Count": 7,
+    "evidence": {
+      "云林县": {
+        "types": [
+          "regional"
+        ],
+        "evidence": "2026-08-15云林地方检察署官方新闻 https://www.ulc.moj.gov.tw/10682/10734/10776/10778/1429816/post 明确2026首次选出2席少数民族县议员；原住民族电视台 https://news.ipcf.org.tw/213633 明确首次举行平地、山地议员选举。两篇搜索索引正文可读但直接网页打开失败。当前1994档案6地域区、77人、43当选、382150票；没有另设合设类别。以明确首次举行的历史沿革为主要证据。"
+      },
+      "基隆市": {
+        "types": [
+          "regional",
+          "plains"
+        ],
+        "evidence": "原住民族文化事业基金会2026-11-18 https://index.ipcf.org.tw/zh-TW/Radio/Radio_News_Page?newsId=26111817320959547 明确过去只有平地1席，2026首次增设山地1席；联合报2026-08-21 https://udn.com/news/amp/story/124652/9704626 同样记载。原市1994档案7地域区、1平地区，71人28当选148355票，与 sources/history-1994-keelung-council-profile.json 官方年报一致。前两条依据搜索索引可读正文，非1994原件。"
+      },
+      "台中市": {
+        "types": [
+          "regional"
+        ],
+        "evidence": "台中市政府2002年当届选举新闻 https://www.taichung.gov.tw/913457/post 明确2002-01-26将产生该市有史以来第一位少数民族市议员；同年公布 https://www.taichung.gov.tw/913625/post 明确第7选区为平地。原台中市第13届1994年议会官方名册 https://www.tccc.gov.tw/wb_history02.asp?cno=153&zno=161 已打开正文核对，既有 sources/history-1994-taichung-council-winners-20261202.json 45名与五地域区当选总数一致。2002首次新闻直接打开失败，搜索索引正文可读。"
+      },
+      "台中县": {
+        "types": [
+          "regional",
+          "plains",
+          "mountain"
+        ],
+        "evidence": "93年台中县统计要览表3-9 https://www.dbas.taichung.gov.tw/media/296522/93%E5%B9%B4%E8%87%BA%E4%B8%AD%E7%B8%A3%E7%B5%B1%E8%A8%88%E8%A6%81%E8%A6%BD.pdf#page=70 ，1994-01-29行112人、57当选、655544有效票；当前九区（7地域、1平地、1山地）逐人汇总完全一致；sources/history-1994-taichung-council-winners-20261202.json 57位议会名册一致；中央选委会1994年1月摘要列平地22、山地30席而非合设。综合闭合完整候选及当选统计裁定无额外合设区，不主张已获当届类别公告；PDF正文可读，截图失败。"
+      },
+      "花莲县": {
+        "types": [
+          "regional",
+          "plains",
+          "mountain"
+        ],
+        "evidence": "花莲县统计年报表3-9第十三届（印95页），sources/history-1994-hualien-council-profile.json：84人、33当选、148031有效票；现档10区（4地域、3平地、3山地）逐人汇总完全相符。sources/history-expansion/research/1994-hualien-council-roster-check/reconciliation.json 1994当届正式当选名册四页33人覆盖1–10区（32名一致、1姓名异文；异文保留）；中央选委会1994年1月摘要平地22、山地30席。综合闭合完整候选及当选统计裁定无额外合设区，不以此确认每区具体法律边界。"
+      }
+    },
+    "verification": "本轮实际复算现档县级候选人、当选人、票数与官方独立汇总；台中县与花莲县只关闭额外合设类别是否存在，不提升其他字段。新增来源索引正文与访问限制已保留。没有改动候选人、票数、席次。CI新提交未完成。",
+    "sourceLimits": "TaiwanVotes下载目录1994年合设原住民议员仅台北、高雄直辖市；无1994年1月县市平地/山地独立档。中选会在线县市议员目录也未覆盖当年1月；不能以此缺档作为不存在的依据。"
   }
 }
