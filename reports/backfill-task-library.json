@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "c4611640a6c62aa0f472202db24717f078c80b52",
+  "revision": "b029b3d8eba916716622f56582d7eef44281f248",
   "sourceVerification": {
     "version": "2026-12-11",
     "method": "evidence_based",
@@ -132545,10 +132545,40 @@
         "sources/history-expansion/research/1990-1992-kinmen-township-returns/evidence.json"
       ],
       "notes": [
-        "已核3人投票日在任；其余6人待核"
+        "已核4人投票日在任；其余5人待核"
       ],
       "priority": "P4",
-      "research": null,
+      "research": {
+        "checkedAt": "2026-12-11",
+        "state": "unresolved",
+        "researchPRs": [
+          557,
+          606
+        ],
+        "checkedSources": [
+          {
+            "url": "https://ws.kinmen.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzAyL3JlbGZpbGUvMTAwMTAvMzMwNDAzLzM5OS00MjIucGRm&n=Mzk5LTQyMi5wZGY%3d&icon=..pdf#page=10",
+            "locator": "金寧鄉歷任鄉長一覽表，第8、9行，製表民國93.12.31",
+            "sha256": "8692f1e770f16e7398dc6eb0870ee56aeb8b60a671bf40e446472b9ad7194718",
+            "access": "研究原图转录，主聊天未重取"
+          },
+          {
+            "url": "https://ws.kinmen.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzAyL3JlbGZpbGUvMTAwMTAvMzMwNDAxLzM0MC0zNzYucGRm&n=MzQwLTM3Ni5wZGY%3d&icon=..pdf#page=33",
+            "locator": "第三節公職人員選舉，鄉鎮長選舉",
+            "sha256": "c560a472beec79439818ca4abe8ff2694de32ea915209f3ac6e43d0a2862cc9c",
+            "access": "研究原图转录，主聊天未重取"
+          },
+          {
+            "url": "https://cabkc.kinmen.gov.tw/uploads/files/202304/ddcac480-e969-4887-89bb-91898049b65e.pdf#page=106",
+            "locator": "七十九年元月二十日",
+            "sha256": "c5fb8171b136cf0e83a63a8c0f5b862eb0cc18b9ed34ea85e88add848e72de59",
+            "access": "研究原图转录，主聊天未重取"
+          }
+        ],
+        "decision": "新增许加发在任true；保留原始县志胜者记录、烈屿及落选者未知。乡志历任表精确列1986-02-01至1990-01-31任期，1990-01-20投票日在任；乡志正文连任记载同一出版物。另检索金门县志第四届当选及国家图书馆台湾记忆金宁乡志条目，支持上届身份。本轮未重新取得原扫描及SHA；政大、TaiwanVotes未逐字段查，当届中选会原件未取，不改变原票数、推荐、号次及其他未知。",
+        "acceptance": "其余5人现任、全部号次与推荐、完整票表仍待核。",
+        "evidenceReport": "sources/history-expansion/research/1990-jinning-township-incumbency/evidence.json"
+      },
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
