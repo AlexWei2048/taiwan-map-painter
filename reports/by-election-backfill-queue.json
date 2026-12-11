@@ -1,6 +1,11 @@
 {
   "schemaVersion": 1,
   "nature": "by-election",
+  "sourceVerification": {
+    "version": "2026-12-11",
+    "method": "evidence_based",
+    "config": "config/election-data-requirements.json#sourceVerification"
+  },
   "source": "assets/history-by-elections.json",
   "sourceUpdated": "2026-12-10",
   "taskCount": 103,
@@ -350,7 +355,7 @@
           600
         ]
       },
-      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段"
+      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:township:2008-01-26:云林县:斗六市#tickets",
@@ -384,7 +389,7 @@
         ],
         "acceptance": "取得2008-01-26完整正式票表和投开票概况，逐人逐项核对并保留媒体差异。"
       },
-      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段"
+      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:township:2008-01-19:彰化县:溪州鄉#tickets",
@@ -424,7 +429,7 @@
           "sources/history-expansion/research/2008-xizhou-by-election-lin-nomination/evidence.json"
         ]
       },
-      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段"
+      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:township:2007-12-01:台南县:柳營鄉#tickets",
@@ -452,7 +457,7 @@
         "acceptance": "取得当届正式候选人完整名册、当选公告及逐人票表；不得用在任报道替代。",
         "evidenceReport": "sources/history-expansion/research/2007-liuying-incumbency-lead/evidence.json"
       },
-      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段"
+      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:township:2007-11-10:高雄县:鳥松鄉#tickets",
@@ -480,7 +485,7 @@
         ],
         "acceptance": "取得全部候选人逐人票数、当选结果及投开票统计后对账。"
       },
-      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段"
+      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:township:2007-07-22:台北县:林口鄉#tickets",
@@ -515,7 +520,7 @@
           "date": "2007-07-22"
         }
       },
-      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段"
+      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:township:2007-07-08:台北县:鶯歌鎮#tickets",
@@ -558,7 +563,7 @@
           "independentRecheck": "officeholder original webpage; roster already matched in main; PDF unavailable in current review"
         }
       },
-      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段"
+      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:council:2007-04-15:彰化县:9#tickets",
@@ -586,7 +591,7 @@
         ],
         "acceptance": "候选人姓名及当选人票已获原始会议记载，其余候选人票及原票券统计保持待补。"
       },
-      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段"
+      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:township:2007-04-15:彰化县:線西鄉#tickets",
@@ -611,7 +616,7 @@
         ],
         "acceptance": "候选人姓名及当选人票已获原始会议记载，其余候选人票及原票券统计保持待补。"
       },
-      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段"
+      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:council:2004-07-17:高雄市:2#tickets",
@@ -642,7 +647,7 @@
         "decision": "本批补齐9名参选人非现任；正式票表、统计、正式推荐待核。",
         "acceptance": "完整候选人名录、逐人票数及当选结果对账"
       },
-      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段"
+      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:council:2004-07-17:高雄市:3#tickets",
@@ -673,7 +678,7 @@
         "decision": "本批补齐7名参选人非现任；正式票表、统计、正式推荐待核。",
         "acceptance": "完整候选人名录、逐人票数及当选结果对账"
       },
-      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段"
+      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:council:2004-07-17:高雄市:4#tickets",
@@ -711,7 +716,7 @@
         ],
         "evidenceReport": "sources/history-expansion/research/2004-kaohsiung-vote-conflicts/evidence.json"
       },
-      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段"
+      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:council:2004-07-17:高雄市:5#tickets",
@@ -750,7 +755,7 @@
         ],
         "evidenceReport": "sources/history-expansion/research/2004-kaohsiung-vote-conflicts/evidence.json"
       },
-      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段"
+      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:council:2004-07-17:高雄市:indigenous#tickets",
@@ -791,7 +796,7 @@
         "researchPR": 547,
         "evidenceReport": "sources/history-expansion/research/2004-kaohsiung-vote-conflicts/evidence.json"
       },
-      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段"
+      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:council:2000-04-08:台东县:10#tickets",
@@ -824,7 +829,7 @@
         "researchPR": 440,
         "evidenceReport": "sources/history-expansion/research/taitung-1999-2000-council-by-election/evidence.json"
       },
-      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段"
+      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:township:2000-03-18:彰化县:線西鄉#tickets",
@@ -852,7 +857,7 @@
         ],
         "acceptance": "取得同届结果或候选人清册，核全部姓名、正式推荐、号次、票数及投票统计。"
       },
-      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段"
+      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:council:1999-09-26:屏东县:5#tickets",
@@ -878,7 +883,7 @@
         ],
         "acceptance": "仍需正式公告与完整票表对账，未关闭。"
       },
-      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段"
+      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:council:1999-09-26:屏东县:7#tickets",
@@ -904,7 +909,7 @@
         ],
         "acceptance": "仍需正式公告与完整票表对账，未关闭。"
       },
-      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段"
+      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:council:1999-09-26:屏东县:8#tickets",
@@ -930,7 +935,7 @@
         ],
         "acceptance": "仍需正式公告与完整票表对账，未关闭。"
       },
-      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段"
+      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:council:1999-09-26:屏东县:9#tickets",
@@ -956,7 +961,7 @@
         ],
         "acceptance": "仍需正式公告与完整票表对账，未关闭。"
       },
-      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段"
+      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:council:1999-06-26:台东县:2#tickets",
@@ -987,7 +992,7 @@
         "evidenceReport": "sources/history-expansion/research/taitung-1999-2000-council-by-election/evidence.json",
         "acceptance": "取得正式完整候选人票表及当选公告；不关闭任务。"
       },
-      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段"
+      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:council:1999-04-17:台南县:8#tickets",
@@ -1017,7 +1022,7 @@
         "decision": "同期宣誓记录确认江仲祥当选，新增一条部分名录；应补一席及当届四乡镇范围核实。未取得正式票表、完整名录、号次或统计。",
         "acceptance": "取得完整候选人名录、正式结果及统计后复核"
       },
-      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段"
+      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:township:1997-01-25:嘉义县:竹崎鄉#tickets",
@@ -1062,7 +1067,7 @@
           "vacancyReasonOriginal": "游吉森死亡"
         }
       },
-      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段"
+      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:council:1997-01-19:屏东县:16#tickets",
@@ -1091,7 +1096,7 @@
         "evidenceReport": "sources/history-expansion/research/1987-1988-1997-pingtung-council-by-elections/evidence.json",
         "researchPR": 447
       },
-      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段"
+      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:township:1996-09-22:嘉义县:水上鄉#tickets",
@@ -1107,7 +1112,7 @@
       "missingCount": null,
       "source": "https://web.cec.gov.tw/cycec/article/15378",
       "research": null,
-      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段"
+      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:township:1996-09-22:嘉义县:溪口鄉#tickets",
@@ -1123,7 +1128,7 @@
       "missingCount": null,
       "source": "https://web.cec.gov.tw/cycec/article/15378",
       "research": null,
-      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段"
+      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:council:1995-09-23:台东县:13#tickets",
@@ -1151,7 +1156,7 @@
         "researchPR": 544,
         "evidenceReport": "sources/history-expansion/research/1995-taitung-d13-by-election-winner/evidence.json"
       },
-      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段"
+      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:township:1993-03-13:台北县:新店市#tickets",
@@ -1181,7 +1186,7 @@
         "decision": "投票日卢庆忠代理，两位已知候选人均非现任。完整票表与统计仍缺。",
         "acceptance": "取得完整候选人名录、正式结果及统计后复核"
       },
-      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段"
+      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:township:1993-02-20:嘉义县:六腳鄉#tickets",
@@ -1197,7 +1202,7 @@
       "missingCount": null,
       "source": "https://web.cec.gov.tw/cycec/article/15378",
       "research": null,
-      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段"
+      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:township:1992-10-03:南投县:鹿谷鄉#tickets",
@@ -1224,7 +1229,7 @@
         "evidenceReport": "sources/history-expansion/research/1992-lugu-township-by-election/evidence.json",
         "researchPR": 472
       },
-      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段"
+      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:township:1992-03-28:金门县:金城鎮#tickets",
@@ -1251,7 +1256,7 @@
         ],
         "acceptance": "取得当届正式清册及完整票表，核对两名候选人号次、推荐政党、票数和投票统计；不以单一当选人票数代替有效票。"
       },
-      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段"
+      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:legislative:1990-08-18:嘉义市:all#tickets",
@@ -1267,7 +1272,7 @@
       "missingCount": null,
       "source": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=5",
       "research": null,
-      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段"
+      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:council:1988-08-06:屏东县:13#tickets",
@@ -1295,7 +1300,7 @@
         "evidenceReport": "sources/history-expansion/research/1987-1988-1997-pingtung-council-by-elections/evidence.json",
         "researchPR": 447
       },
-      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段"
+      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:council:1987-08-15:屏东县:5#tickets",
@@ -1323,7 +1328,7 @@
         "evidenceReport": "sources/history-expansion/research/1987-1988-1997-pingtung-council-by-elections/evidence.json",
         "researchPR": 447
       },
-      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段"
+      "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:township:2020-05-16:苗栗县:銅鑼鄉#primary-source",
@@ -1350,7 +1355,7 @@
         "researchPR": 537,
         "evidenceReport": "sources/history-expansion/research/2020-miaoli-township-byelection-announcements/evidence.json"
       },
-      "acceptance": "取得独立可靠原件并核实已有结果"
+      "acceptance": "取得独立可靠原件并核实已有结果；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:township:2020-03-21:苗栗县:南庄鄉#primary-source",
@@ -1377,7 +1382,7 @@
         "researchPR": 537,
         "evidenceReport": "sources/history-expansion/research/2020-miaoli-township-byelection-announcements/evidence.json"
       },
-      "acceptance": "取得独立可靠原件并核实已有结果"
+      "acceptance": "取得独立可靠原件并核实已有结果；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:township:2011-09-17:南投县:集集鎮#primary-source",
@@ -1407,7 +1412,7 @@
         "evidenceReport": "sources/history-expansion/research/2011-jiji-yearbook/evidence.json",
         "researchPR": 478
       },
-      "acceptance": "取得独立可靠原件并核实已有结果"
+      "acceptance": "取得独立可靠原件并核实已有结果；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:township:2008-05-11:台北县:瑞芳鎮#primary-source",
@@ -1436,7 +1441,7 @@
           600
         ]
       },
-      "acceptance": "取得独立可靠原件并核实已有结果"
+      "acceptance": "取得独立可靠原件并核实已有结果；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:township:2008-05-11:台北县:瑞芳鎮#turnout",
@@ -1464,7 +1469,7 @@
         ],
         "acceptance": "取得本届官方投票概况表并通过候选人有效票与四项统计对账。"
       },
-      "acceptance": "选举人数、投票人数、有效票、无效票与候选人得票核对"
+      "acceptance": "选举人数、投票人数、有效票、无效票与候选人得票核对；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:township:2007-10-20:台中县:清水鎮#primary-source",
@@ -1480,7 +1485,7 @@
       "missingCount": null,
       "source": "https://web.cec.gov.tw/api/file/c18c374c-dfba-43ce-9d9b-fd0e3f3d16cd.pdf#page=1",
       "research": null,
-      "acceptance": "取得独立可靠原件并核实已有结果"
+      "acceptance": "取得独立可靠原件并核实已有结果；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:township:2007-04-21:桃園县:蘆竹鄉#turnout",
@@ -1504,7 +1509,7 @@
         ],
         "acceptance": "仍需正式投票概况清册核对选举人数、投票人数、有效票、无效票；不关闭任务。"
       },
-      "acceptance": "选举人数、投票人数、有效票、无效票与候选人得票核对"
+      "acceptance": "选举人数、投票人数、有效票、无效票与候选人得票核对；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:township:2007-04-21:苗栗县:頭份鎮#turnout",
@@ -1529,7 +1534,7 @@
         ],
         "acceptance": "仍需正式投票概况清册核对选举人数、投票人数、有效票、无效票；不关闭任务。"
       },
-      "acceptance": "选举人数、投票人数、有效票、无效票与候选人得票核对"
+      "acceptance": "选举人数、投票人数、有效票、无效票与候选人得票核对；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:township:2007-03-31:苗栗县:苑裡鎮#turnout",
@@ -1554,7 +1559,7 @@
         ],
         "acceptance": "仍需正式投票概况清册核对选举人数、投票人数、有效票、无效票；不关闭任务。"
       },
-      "acceptance": "选举人数、投票人数、有效票、无效票与候选人得票核对"
+      "acceptance": "选举人数、投票人数、有效票、无效票与候选人得票核对；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:township:2007-02-10:桃園县:觀音鄉#turnout",
@@ -1578,7 +1583,7 @@
         ],
         "acceptance": "仍需正式投票概况清册核对选举人数、投票人数、有效票、无效票；不关闭任务。"
       },
-      "acceptance": "选举人数、投票人数、有效票、无效票与候选人得票核对"
+      "acceptance": "选举人数、投票人数、有效票、无效票与候选人得票核对；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:council:2007-01-27:澎湖县:3#turnout",
@@ -1605,7 +1610,7 @@
         "acceptance": "未满足完整原件验收，继续开放。",
         "evidenceReport": "sources/history-expansion/research/2007-penghu-baisha-derived-valid-and-identity/evidence.json"
       },
-      "acceptance": "选举人数、投票人数、有效票、无效票与候选人得票核对"
+      "acceptance": "选举人数、投票人数、有效票、无效票与候选人得票核对；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:township:2006-11-04:花莲县:壽豐鄉#primary-source",
@@ -1634,7 +1639,7 @@
         "evidenceReport": "sources/history-expansion/research/2006-shoufeng-byelection-date/evidence.json",
         "researchPR": 542
       },
-      "acceptance": "取得独立可靠原件并核实已有结果"
+      "acceptance": "取得独立可靠原件并核实已有结果；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:council:2004-02-21:宜兰县:2#turnout",
@@ -1661,7 +1666,7 @@
         "acceptance": "取得当届独立四项统计并对账",
         "evidenceReport": "sources/history-expansion/research/kinhu-2003-toucheng-2004-timeline/evidence.json"
       },
-      "acceptance": "选举人数、投票人数、有效票、无效票与候选人得票核对"
+      "acceptance": "选举人数、投票人数、有效票、无效票与候选人得票核对；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:council:2003-12-27:台中市:7#primary-source",
@@ -1677,7 +1682,7 @@
       "missingCount": null,
       "source": "https://www.taichung.gov.tw/8868/8872/9962/920806",
       "research": null,
-      "acceptance": "取得独立可靠原件并核实已有结果"
+      "acceptance": "取得独立可靠原件并核实已有结果；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:township:2003-06-28:金门县:金湖鎮#primary-source",
@@ -1708,7 +1713,7 @@
         "acceptance": "取得正式当届公告与完整原票表，保持任务开放",
         "evidenceReport": "sources/history-expansion/research/kinhu-2003-toucheng-2004-timeline/evidence.json"
       },
-      "acceptance": "取得独立可靠原件并核实已有结果"
+      "acceptance": "取得独立可靠原件并核实已有结果；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:township:2003-06-28:金门县:金湖鎮#turnout",
@@ -1724,7 +1729,7 @@
       "missingCount": null,
       "source": "https://www.kmdn.gov.tw/1117/1271/1272/114319/?cprint=pt",
       "research": null,
-      "acceptance": "选举人数、投票人数、有效票、无效票与候选人得票核对"
+      "acceptance": "选举人数、投票人数、有效票、无效票与候选人得票核对；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:council:2000-11-19:高雄市:indigenous#primary-source",
@@ -1740,7 +1745,7 @@
       "missingCount": null,
       "source": "https://ens.phlib.nat.gov.tw/df_ufiles/rb/rb20001218_221/rb20001218_13.jpg",
       "research": null,
-      "acceptance": "取得独立可靠原件并核实已有结果"
+      "acceptance": "取得独立可靠原件并核实已有结果；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:council:2000-11-19:高雄市:indigenous#turnout",
@@ -1756,7 +1761,7 @@
       "missingCount": null,
       "source": "https://ens.phlib.nat.gov.tw/df_ufiles/rb/rb20001218_221/rb20001218_13.jpg",
       "research": null,
-      "acceptance": "选举人数、投票人数、有效票、无效票与候选人得票核对"
+      "acceptance": "选举人数、投票人数、有效票、无效票与候选人得票核对；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:legislative:1998-01-24:基隆市:all#turnout",
@@ -1781,7 +1786,7 @@
         ],
         "acceptance": "仍需满足原任务验收条件，未关闭。"
       },
-      "acceptance": "选举人数、投票人数、有效票、无效票与候选人得票核对"
+      "acceptance": "选举人数、投票人数、有效票、无效票与候选人得票核对；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:legislative:1998-01-24:新竹县:all#turnout",
@@ -1806,7 +1811,7 @@
         ],
         "acceptance": "仍需满足原任务验收条件，未关闭。"
       },
-      "acceptance": "选举人数、投票人数、有效票、无效票与候选人得票核对"
+      "acceptance": "选举人数、投票人数、有效票、无效票与候选人得票核对；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:legislative:1997-11-29:嘉义市:all#turnout",
@@ -1831,7 +1836,7 @@
         ],
         "acceptance": "复阅同期报道及省选委会当届统计原件，核实三项新增暂录数值；号次及分区票表另保留任务。"
       },
-      "acceptance": "选举人数、投票人数、有效票、无效票与候选人得票核对"
+      "acceptance": "选举人数、投票人数、有效票、无效票与候选人得票核对；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:township:1996-04-21:宜兰县:宜蘭市#primary-source",
@@ -1847,7 +1852,7 @@
       "missingCount": null,
       "source": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199604/pb19960422_01.jpg",
       "research": null,
-      "acceptance": "取得独立可靠原件并核实已有结果"
+      "acceptance": "取得独立可靠原件并核实已有结果；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:township:1996-04-21:宜兰县:宜蘭市#turnout",
@@ -1863,7 +1868,7 @@
       "missingCount": null,
       "source": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199604/pb19960422_01.jpg",
       "research": null,
-      "acceptance": "选举人数、投票人数、有效票、无效票与候选人得票核对"
+      "acceptance": "选举人数、投票人数、有效票、无效票与候选人得票核对；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:legislative:1995-03-12:花莲县:all#primary-source",
@@ -1897,7 +1902,7 @@
           "sources/history-expansion/research/1995-hualien-legislative-oath/evidence.json"
         ]
       },
-      "acceptance": "取得独立可靠原件并核实已有结果"
+      "acceptance": "取得独立可靠原件并核实已有结果；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:mayor:1993-02-27:澎湖县:all#primary-source",
@@ -1927,7 +1932,7 @@
         "researchPR": 423,
         "evidenceReport": "sources/history-expansion/research/20261208-penghu1993-electorate/evidence.json"
       },
-      "acceptance": "取得独立可靠原件并核实已有结果"
+      "acceptance": "取得独立可靠原件并核实已有结果；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:mayor:1993-02-27:澎湖县:all#turnout",
@@ -1957,7 +1962,7 @@
         "researchPR": 423,
         "evidenceReport": "sources/history-expansion/research/20261208-penghu1993-electorate/evidence.json"
       },
-      "acceptance": "选举人数、投票人数、有效票、无效票与候选人得票核对"
+      "acceptance": "选举人数、投票人数、有效票、无效票与候选人得票核对；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:council:2024-04-13:台中市:15#town",
@@ -1989,7 +1994,7 @@
         "acceptance": "取得逐投票所或分区官方票数及投票统计，对账后关闭。",
         "evidenceReport": "sources/history-expansion/research/2024-taichung-d15-byelection-turnout/evidence.json"
       },
-      "acceptance": "适用乡镇市区候选人得票和投票统计通过对账"
+      "acceptance": "适用乡镇市区候选人得票和投票统计通过对账；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:council:2019-10-26:花莲县:8#town",
@@ -2015,7 +2020,7 @@
         "researchPR": 539,
         "evidenceReport": "sources/history-expansion/research/pt-hl-byelection-announcement-provenance/evidence.json"
       },
-      "acceptance": "适用乡镇市区候选人得票和投票统计通过对账"
+      "acceptance": "适用乡镇市区候选人得票和投票统计通过对账；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:council:2016-06-25:屏东县:9#town",
@@ -2041,7 +2046,7 @@
         "researchPR": 539,
         "evidenceReport": "sources/history-expansion/research/pt-hl-byelection-announcement-provenance/evidence.json"
       },
-      "acceptance": "适用乡镇市区候选人得票和投票统计通过对账"
+      "acceptance": "适用乡镇市区候选人得票和投票统计通过对账；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:council:2011-10-08:屏东县:15#town",
@@ -2074,7 +2079,7 @@
           "sources/history-expansion/research/2011-10-08-pingtung-council-d15-original-notices.json"
         ]
       },
-      "acceptance": "适用乡镇市区候选人得票和投票统计通过对账"
+      "acceptance": "适用乡镇市区候选人得票和投票统计通过对账；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:council:2008-04-19:屏东县:14#town",
@@ -2100,7 +2105,7 @@
         "date": "2026-12-10",
         "evidenceReport": "sources/history-expansion/research/2008-04-19-pingtung-council-d14-precincts.json"
       },
-      "acceptance": "适用乡镇市区候选人得票和投票统计通过对账"
+      "acceptance": "适用乡镇市区候选人得票和投票统计通过对账；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:council:2007-01-27:澎湖县:3#town",
@@ -2127,7 +2132,7 @@
         "acceptance": "未满足完整原件验收，继续开放。",
         "evidenceReport": "sources/history-expansion/research/2007-penghu-baisha-derived-valid-and-identity/evidence.json"
       },
-      "acceptance": "适用乡镇市区候选人得票和投票统计通过对账"
+      "acceptance": "适用乡镇市区候选人得票和投票统计通过对账；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:council:2004-02-21:宜兰县:2#town",
@@ -2152,7 +2157,7 @@
         ],
         "acceptance": "取得当届乡镇候选票及完整投票统计、范围证据"
       },
-      "acceptance": "适用乡镇市区候选人得票和投票统计通过对账"
+      "acceptance": "适用乡镇市区候选人得票和投票统计通过对账；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:council:2003-12-27:台中市:7#town",
@@ -2168,7 +2173,7 @@
       "missingCount": null,
       "source": "https://www.taichung.gov.tw/8868/8872/9962/920806",
       "research": null,
-      "acceptance": "适用乡镇市区候选人得票和投票统计通过对账"
+      "acceptance": "适用乡镇市区候选人得票和投票统计通过对账；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:council:2000-11-19:高雄市:indigenous#town",
@@ -2184,7 +2189,7 @@
       "missingCount": null,
       "source": "https://ens.phlib.nat.gov.tw/df_ufiles/rb/rb20001218_221/rb20001218_13.jpg",
       "research": null,
-      "acceptance": "适用乡镇市区候选人得票和投票统计通过对账"
+      "acceptance": "适用乡镇市区候选人得票和投票统计通过对账；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:mayor:1999-11-06:云林县:all#town",
@@ -2200,7 +2205,7 @@
       "missingCount": null,
       "source": "https://web.cec.gov.tw/api/file/4873843f-f724-4826-8677-0b87932f72de.pdf#page=9",
       "research": null,
-      "acceptance": "适用乡镇市区候选人得票和投票统计通过对账"
+      "acceptance": "适用乡镇市区候选人得票和投票统计通过对账；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:legislative:1998-01-24:基隆市:all#town",
@@ -2216,7 +2221,7 @@
       "missingCount": null,
       "source": "https://web.cec.gov.tw/api/file/c9b4f475-31ab-4efb-8a09-c88b4c33e380.pdf#page=6",
       "research": null,
-      "acceptance": "适用乡镇市区候选人得票和投票统计通过对账"
+      "acceptance": "适用乡镇市区候选人得票和投票统计通过对账；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:legislative:1998-01-24:新竹县:all#town",
@@ -2232,7 +2237,7 @@
       "missingCount": null,
       "source": "https://web.cec.gov.tw/api/file/c9b4f475-31ab-4efb-8a09-c88b4c33e380.pdf#page=6",
       "research": null,
-      "acceptance": "适用乡镇市区候选人得票和投票统计通过对账"
+      "acceptance": "适用乡镇市区候选人得票和投票统计通过对账；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:legislative:1997-11-29:嘉义市:all#town",
@@ -2248,7 +2253,7 @@
       "missingCount": null,
       "source": "https://web.cec.gov.tw/api/file/920be7c0-f669-4bac-9da2-c3cc184ff91e.pdf#page=2",
       "research": null,
-      "acceptance": "适用乡镇市区候选人得票和投票统计通过对账"
+      "acceptance": "适用乡镇市区候选人得票和投票统计通过对账；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:legislative:1995-03-12:花莲县:all#town",
@@ -2264,7 +2269,7 @@
       "missingCount": null,
       "source": "https://zh.wikipedia.org/wiki/花蓮縣立法委員選舉區",
       "research": null,
-      "acceptance": "适用乡镇市区候选人得票和投票统计通过对账"
+      "acceptance": "适用乡镇市区候选人得票和投票统计通过对账；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:mayor:1993-02-27:澎湖县:all#town",
@@ -2294,7 +2299,7 @@
         "researchPR": 423,
         "evidenceReport": "sources/history-expansion/research/20261208-penghu1993-electorate/evidence.json"
       },
-      "acceptance": "适用乡镇市区候选人得票和投票统计通过对账"
+      "acceptance": "适用乡镇市区候选人得票和投票统计通过对账；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:township:2020-05-16:苗栗县:銅鑼鄉#gender",
@@ -2320,7 +2325,7 @@
         ],
         "acceptance": "仍需满足原任务验收条件，未关闭。"
       },
-      "acceptance": "取得当届候选人字段直接证据并重审"
+      "acceptance": "取得当届候选人字段直接证据并重审；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:township:2011-03-05:澎湖县:望安鄉#party",
@@ -2349,7 +2354,7 @@
         "acceptance": "取得当届明确正式推荐资料；不将空白推为无党籍。",
         "evidenceReport": "sources/history-expansion/research/2011-wangan-by-election-certificate/evidence.json"
       },
-      "acceptance": "取得当届候选人字段直接证据并重审"
+      "acceptance": "取得当届候选人字段直接证据并重审；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:township:2008-05-11:台北县:瑞芳鎮#party",
@@ -2365,7 +2370,7 @@
       "missingCount": 4,
       "source": "https://rueifang.com/xuite-153262515/",
       "research": null,
-      "acceptance": "取得当届候选人字段直接证据并重审"
+      "acceptance": "取得当届候选人字段直接证据并重审；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:township:2008-05-11:台北县:瑞芳鎮#gender",
@@ -2381,7 +2386,7 @@
       "missingCount": 1,
       "source": "https://rueifang.com/xuite-153262515/",
       "research": null,
-      "acceptance": "取得当届候选人字段直接证据并重审"
+      "acceptance": "取得当届候选人字段直接证据并重审；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:council:2008-04-12:澎湖县:3#party",
@@ -2397,7 +2402,7 @@
       "missingCount": 2,
       "source": "https://web.cec.gov.tw/api/file/e1908349-7765-495c-b6b6-de7d2c05f982.pdf#page=2",
       "research": null,
-      "acceptance": "取得当届候选人字段直接证据并重审"
+      "acceptance": "取得当届候选人字段直接证据并重审；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:council:2008-04-12:澎湖县:3#gender",
@@ -2425,7 +2430,7 @@
         "acceptance": "一人性别接受；剩余一人未核，不关闭任务。",
         "evidenceReport": "sources/history-expansion/research/baisha-2007-2008-follow-up/evidence.json"
       },
-      "acceptance": "取得当届候选人字段直接证据并重审"
+      "acceptance": "取得当届候选人字段直接证据并重审；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:township:2007-10-20:台中县:清水鎮#party",
@@ -2441,7 +2446,7 @@
       "missingCount": 1,
       "source": "https://web.cec.gov.tw/api/file/c18c374c-dfba-43ce-9d9b-fd0e3f3d16cd.pdf#page=1",
       "research": null,
-      "acceptance": "取得当届候选人字段直接证据并重审"
+      "acceptance": "取得当届候选人字段直接证据并重审；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:township:2007-04-21:桃園县:蘆竹鄉#party",
@@ -2457,7 +2462,7 @@
       "missingCount": 2,
       "source": "https://web.cec.gov.tw/tyec/article/11448",
       "research": null,
-      "acceptance": "取得当届候选人字段直接证据并重审"
+      "acceptance": "取得当届候选人字段直接证据并重审；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:township:2007-04-21:苗栗县:頭份鎮#party",
@@ -2473,7 +2478,7 @@
       "missingCount": 2,
       "source": "https://web.cec.gov.tw/api/file/8037e79d-acbe-4cc3-aaf1-02db7db80fab.pdf#page=5",
       "research": null,
-      "acceptance": "取得当届候选人字段直接证据并重审"
+      "acceptance": "取得当届候选人字段直接证据并重审；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:township:2007-03-31:屏东县:滿州鄉#party",
@@ -2489,7 +2494,7 @@
       "missingCount": 2,
       "source": "https://web.cec.gov.tw/api/file/01b928b4-8e93-47a5-9c71-0ceb1b369817.pdf#page=1",
       "research": null,
-      "acceptance": "取得当届候选人字段直接证据并重审"
+      "acceptance": "取得当届候选人字段直接证据并重审；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:township:2007-03-31:苗栗县:苑裡鎮#party",
@@ -2505,7 +2510,7 @@
       "missingCount": 3,
       "source": "https://web.cec.gov.tw/api/file/e266f9c2-e6d5-4ae6-a99f-f1ea70acf3fc.pdf#page=10",
       "research": null,
-      "acceptance": "取得当届候选人字段直接证据并重审"
+      "acceptance": "取得当届候选人字段直接证据并重审；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:township:2007-03-17:台中县:霧峰鄉#party",
@@ -2521,7 +2526,7 @@
       "missingCount": 4,
       "source": "https://web.cec.gov.tw/api/file/e0a100f2-eee2-49df-8863-64d4b6c718e9.pdf",
       "research": null,
-      "acceptance": "取得当届候选人字段直接证据并重审"
+      "acceptance": "取得当届候选人字段直接证据并重审；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:township:2007-02-10:桃園县:觀音鄉#party",
@@ -2537,7 +2542,7 @@
       "missingCount": 4,
       "source": "https://web.cec.gov.tw/tyec/article/11430",
       "research": null,
-      "acceptance": "取得当届候选人字段直接证据并重审"
+      "acceptance": "取得当届候选人字段直接证据并重审；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:township:2007-02-10:桃園县:觀音鄉#gender",
@@ -2565,7 +2570,7 @@
         ],
         "acceptance": "取得剩余候选人明确性别资料并重审。"
       },
-      "acceptance": "取得当届候选人字段直接证据并重审"
+      "acceptance": "取得当届候选人字段直接证据并重审；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:council:2007-01-27:澎湖县:3#party",
@@ -2581,7 +2586,7 @@
       "missingCount": 2,
       "source": "https://web.cec.gov.tw/api/file/2afc2918-ecba-4996-91ec-e86f54f2959d.pdf#page=12",
       "research": null,
-      "acceptance": "取得当届候选人字段直接证据并重审"
+      "acceptance": "取得当届候选人字段直接证据并重审；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:council:2007-01-27:澎湖县:3#gender",
@@ -2608,7 +2613,7 @@
         "acceptance": "未满足完整原件验收，继续开放。",
         "evidenceReport": "sources/history-expansion/research/2007-penghu-baisha-derived-valid-and-identity/evidence.json"
       },
-      "acceptance": "取得当届候选人字段直接证据并重审"
+      "acceptance": "取得当届候选人字段直接证据并重审；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:township:2006-11-04:花莲县:壽豐鄉#party",
@@ -2637,7 +2642,7 @@
         "evidenceReport": "sources/history-expansion/research/2006-shoufeng-byelection-date/evidence.json",
         "researchPR": 542
       },
-      "acceptance": "取得当届候选人字段直接证据并重审"
+      "acceptance": "取得当届候选人字段直接证据并重审；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:council:2004-02-21:宜兰县:2#party",
@@ -2662,7 +2667,7 @@
         ],
         "acceptance": "取得当届正式推荐公告；原件空白不能冒充已核推荐"
       },
-      "acceptance": "取得当届候选人字段直接证据并重审"
+      "acceptance": "取得当届候选人字段直接证据并重审；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:council:2003-12-27:台中市:7#gender",
@@ -2678,7 +2683,7 @@
       "missingCount": 1,
       "source": "https://www.taichung.gov.tw/8868/8872/9962/920806",
       "research": null,
-      "acceptance": "取得当届候选人字段直接证据并重审"
+      "acceptance": "取得当届候选人字段直接证据并重审；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:township:2003-06-28:金门县:金湖鎮#party",
@@ -2694,7 +2699,7 @@
       "missingCount": 3,
       "source": "https://www.kmdn.gov.tw/1117/1271/1272/114319/?cprint=pt",
       "research": null,
-      "acceptance": "取得当届候选人字段直接证据并重审"
+      "acceptance": "取得当届候选人字段直接证据并重审；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:council:2000-11-19:高雄市:indigenous#number",
@@ -2710,7 +2715,7 @@
       "missingCount": 2,
       "source": "https://ens.phlib.nat.gov.tw/df_ufiles/rb/rb20001218_221/rb20001218_13.jpg",
       "research": null,
-      "acceptance": "取得当届候选人字段直接证据并重审"
+      "acceptance": "取得当届候选人字段直接证据并重审；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:council:2000-11-19:高雄市:indigenous#party",
@@ -2726,7 +2731,7 @@
       "missingCount": 2,
       "source": "https://ens.phlib.nat.gov.tw/df_ufiles/rb/rb20001218_221/rb20001218_13.jpg",
       "research": null,
-      "acceptance": "取得当届候选人字段直接证据并重审"
+      "acceptance": "取得当届候选人字段直接证据并重审；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:legislative:1998-01-24:基隆市:all#number",
@@ -2742,7 +2747,7 @@
       "missingCount": 3,
       "source": "https://web.cec.gov.tw/api/file/c9b4f475-31ab-4efb-8a09-c88b4c33e380.pdf#page=6",
       "research": null,
-      "acceptance": "取得当届候选人字段直接证据并重审"
+      "acceptance": "取得当届候选人字段直接证据并重审；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:legislative:1998-01-24:基隆市:all#party",
@@ -2768,7 +2773,7 @@
         ],
         "acceptance": "字段已暂补，待取得当届正式推荐清册后才能关闭证据任务。"
       },
-      "acceptance": "取得当届候选人字段直接证据并重审"
+      "acceptance": "取得当届候选人字段直接证据并重审；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:legislative:1998-01-24:新竹县:all#number",
@@ -2784,7 +2789,7 @@
       "missingCount": 2,
       "source": "https://web.cec.gov.tw/api/file/c9b4f475-31ab-4efb-8a09-c88b4c33e380.pdf#page=6",
       "research": null,
-      "acceptance": "取得当届候选人字段直接证据并重审"
+      "acceptance": "取得当届候选人字段直接证据并重审；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:township:1996-04-21:宜兰县:宜蘭市#number",
@@ -2800,7 +2805,7 @@
       "missingCount": 2,
       "source": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199604/pb19960422_01.jpg",
       "research": null,
-      "acceptance": "取得当届候选人字段直接证据并重审"
+      "acceptance": "取得当届候选人字段直接证据并重审；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:township:1996-04-21:宜兰县:宜蘭市#party",
@@ -2816,7 +2821,7 @@
       "missingCount": 2,
       "source": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199604/pb19960422_01.jpg",
       "research": null,
-      "acceptance": "取得当届候选人字段直接证据并重审"
+      "acceptance": "取得当届候选人字段直接证据并重审；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
       "taskId": "by:legislative:1995-03-12:花莲县:all#gender",
@@ -2832,7 +2837,7 @@
       "missingCount": 1,
       "source": "https://zh.wikipedia.org/wiki/花蓮縣立法委員選舉區",
       "research": null,
-      "acceptance": "取得当届候选人字段直接证据并重审"
+      "acceptance": "取得当届候选人字段直接证据并重审；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     }
   ],
   "inactiveLedger": [
