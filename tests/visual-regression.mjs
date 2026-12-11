@@ -29,6 +29,7 @@ const scenarios=[
  {id:'history-2004-taipei-desktop',viewport:desktop,kind:'history',year:2004,county:'台北市'},
  {id:'history-2024-national-mobile',viewport:mobile,kind:'history',year:2024},
  {id:'history-2026-council-legend-mobile',viewport:mobile,kind:'history',office:'council',year:2026,captureWorkspace:true},
+ {id:'history-2026-council-legend-320-mobile',viewport:{width:320,height:844},kind:'history',office:'council',year:2026,captureWorkspace:true},
  {id:'history-2026-council-legend-desktop',viewport:desktop,kind:'history',office:'council',year:2026,captureWorkspace:true},
  {id:'early-1989-mayor-desktop',viewport:desktop,kind:'early',office:'mayor',year:1989},
  {id:'early-1989-legislative-desktop',viewport:desktop,kind:'early',office:'legislative',year:1989},
