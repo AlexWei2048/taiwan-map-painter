@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "6cff6b10031e5ed68f4d72a0a6d355fe3378996d",
+  "revision": "ab3a101110eea1a6cd1001d64838d6e43b4d9828",
   "sourceVerification": {
     "version": "2026-12-11",
     "method": "evidence_based",
@@ -14802,7 +14802,7 @@
         "reports/1994-township-backfill-queue.json"
       ],
       "notes": [
-        "参照名录待当届公告核定；已有证据：winner_record；待补完整票表，不能视为整个选区毫无资料。"
+        "参照名录待当届公告核定；已有证据：winner_record、profile_record、complete_turnout_profile、candidate_count；待补完整票表，不能视为整个选区毫无资料。"
       ],
       "priority": "P1",
       "research": null,
@@ -23710,13 +23710,14 @@
       ],
       "priority": "P2",
       "research": {
-        "checkedAt": "2026-12-08",
+        "checkedAt": "2026-12-11",
         "state": "unresolved",
         "researchPR": 238,
         "researchPRs": [
           238,
           483,
-          484
+          484,
+          642
         ],
         "checkedSources": [
           {
@@ -23751,10 +23752,16 @@
             "locator": "印刷页42–43，表3-6第11届",
             "sha256": "487e312684e34aec23d63576e6035dcf4f5a3eaad5b886abd5c4c926209e96d5",
             "access": "重新下载原件，核对指纹与跨页原图"
+          },
+          {
+            "url": "https://drive.google.com/file/d/1YP9UZXPcHOEifmQukLx5yVPSqrfzD-bm/view",
+            "locator": "表3-6 市長選舉概況，印頁44–45，第6行 A6:L6",
+            "sha256": "5cf7c3d46dc1b8f77ab60d87e0dfc6aee81c5ace4ba509f372dcb22f64650abc",
+            "access": "Firecrawl直接读取原工作簿表格；字节哈希沿用研究，未重算"
           }
         ],
-        "decision": "四湖四项统计与四乡年报当选姓名接入早期资料；林内仅任职，三乡统计仍缺。 古坑四项统计、土库年报当选人及口湖名录增量接入早期资料。",
-        "acceptance": "仅验收已取得点状证据，不关闭全县来源、名册或地理任务，不推个人票数。"
+        "decision": "四湖四项统计与四乡年报当选姓名接入早期资料；林内仅任职，三乡统计仍缺。 古坑四项统计、土库年报当选人及口湖名录增量接入早期资料。 斗六市1990四项统计及年报所载当选姓名接入；逐人票表仍缺。",
+        "acceptance": "仅验收已取得点状证据，不关闭全县来源、名册或地理任务，不推个人票数。 斗六仅验收点状证据，不关闭全县任务。"
       },
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
@@ -42464,11 +42471,12 @@
       ],
       "priority": "P3",
       "research": {
-        "checkedAt": "2026-12-06",
+        "checkedAt": "2026-12-11",
         "state": "unresolved",
         "researchPR": 238,
         "researchPRs": [
-          238
+          238,
+          642
         ],
         "checkedSources": [
           {
@@ -42491,10 +42499,16 @@
             "locator": "3-6 Excel第6行",
             "sha256": "a13a73fa11c6ef5c255ba9567a2c476b6e3056234e984a4095c0ea4bca0d1c30",
             "access": "original_workbook"
+          },
+          {
+            "url": "https://drive.google.com/file/d/1YP9UZXPcHOEifmQukLx5yVPSqrfzD-bm/view",
+            "locator": "表3-6 市長選舉概況，印頁44–45，第6行 A6:L6",
+            "sha256": "5cf7c3d46dc1b8f77ab60d87e0dfc6aee81c5ace4ba509f372dcb22f64650abc",
+            "access": "Firecrawl直接读取原工作簿表格；字节哈希沿用研究，未重算"
           }
         ],
-        "decision": "四湖四项统计与四乡年报当选姓名接入早期资料；林内仅任职，三乡统计仍缺。",
-        "acceptance": "仅验收已取得点状证据，不关闭全县来源、名册或地理任务，不推个人票数。"
+        "decision": "四湖四项统计与四乡年报当选姓名接入早期资料；林内仅任职，三乡统计仍缺。 斗六市1990四项统计及年报所载当选姓名接入；逐人票表仍缺。",
+        "acceptance": "仅验收已取得点状证据，不关闭全县来源、名册或地理任务，不推个人票数。 斗六仅验收点状证据，不关闭全县任务。"
       },
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
