@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "status": "research-only-pending-main-review",
+  "checkedOn": "2026-12-11",
+  "baselineMain": "a13289563c48c5589f574ead389407f8a287c6dd",
+  "taskId": "by:council:2007-04-15:彰化县:9#tickets",
+  "contestId": "by:council:2007-04-15:彰化县:9",
+  "contest": {
+    "date": "2007-04-15",
+    "office": "council",
+    "historicCounty": "彰化縣",
+    "district": "第9選舉區",
+    "term": 16,
+    "nature": "by-election",
+    "electorate": "plains"
+  },
+  "fieldProposal": {
+    "field": "election_notice_issued_on",
+    "candidateId": null,
+    "oldValue": null,
+    "newValue": "2007-02-15",
+    "issuingAuthority": "臺灣省選舉委員會",
+    "verification": "explicit date in official chronology; original signed proclamation not found"
+  },
+  "publicSources": [
+    {
+      "publisher": "中央選舉委員會",
+      "url": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=17",
+      "pdfPage": 17,
+      "status": "record",
+      "checked": "visual scan and text",
+      "sha256PreviouslyRecordedInPR632": "c22cc82f0875d83306c447569aae12cc9336f31f581175dcc1013d395749b81e"
+    },
+    {
+      "publisher": "中央選舉委員會",
+      "url": "https://web.cec.gov.tw/api/file/e1ab8c94-5361-44bf-b117-38ad84ba29d1.pdf#page=17",
+      "pdfPage": 17,
+      "status": "record",
+      "checked": "indexed text",
+      "sha256PreviouslyRecordedInPR632": "fcc68b05c414ec379e6b49debeefe487faa97fab38541d10f81a5d495a47671e"
+    }
+  ],
+  "rawDateRows": [
+    {
+      "rocDate": "96.02.15",
+      "role": "election_notice_issued_on",
+      "isoDate": "2007-02-15"
+    },
+    {
+      "rocDate": "96.04.15",
+      "role": "poll_date_already_recorded",
+      "isoDate": "2007-04-15"
+    }
+  ],
+  "sourceReview": {
+    "primary": {
+      "nccu": {
+        "status": "unchecked"
+      },
+      "taiwanVotes": {
+        "status": "unchecked"
+      },
+      "cec": {
+        "status": "record",
+        "value": "2007-02-15",
+        "sourceId": "official-chronology-p17"
+      }
+    },
+    "note": "兩版同機關，不算兩個獨立來源。"
+  },
+  "remaining": [
+    "省選委會原始選舉公告及文號",
+    "當選公告日期及文號",
+    "4名落選人得票、5人號次與當屆正式推薦",
+    "4項投票統計"
+  ]
+}
