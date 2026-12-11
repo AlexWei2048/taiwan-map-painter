@@ -12,3 +12,5 @@ test('Matsu original newspaper resolves the two mountain votes and preserves reg
  assert.deepEqual([p.registeredVoters,p.ballotsCast,p.validVotes,p.invalidVotes],[null,534,527,7]);
  assert.equal(s.voteReconciliation[0].unassignedVotes,0);
 });
+
+test('Matsu same-paper erratum transcription corroborates but does not replace historical raw returns',()=>{const p=e.pressErratumReview,q=a.ballots.regional.matsuArchive.pressErratumReview;assert.deepEqual(p,q);assert.deepEqual(p.originalPrinted,[171,138]);assert.deepEqual(p.corrected,[138,171]);assert.equal(p.checkedStationCount,13);assert.deepEqual(p.countyTotals,[1159,1648]);assert.deepEqual(p.beiganTotals,[249,278]);assert.equal(e.correction.status,'inferred_pending_independent_poll_table');assert(e.regionalTownProfiles.every(r=>r[2][0]===null));});

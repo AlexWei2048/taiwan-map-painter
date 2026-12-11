@@ -13281,9 +13281,48 @@
           "access": "本轮直取失败"
         }
       ],
-      "decision": "新增同期馆藏来源定位，尚无可核票表；维持现有候选票和统计，不关闭冲突。",
+      "decision": "新增同期馆藏来源定位，尚无可核票表；维持现有候选票和统计，不关闭冲突。 2026-12-11：蛋卷#620目验1992-12-22马祖日报PDF第43页同报更正；转录所示两人138/171与原先单所对账推定完全一致，13所重新加总1159/1648与现有正式县级值闭合。本轮中选会历届当选名录可读文本确认曹尔忠1648票；原月报PDF直取失败，用户旧件未在文件库找到，未独立复验勘误原图或SHA。政大、TaiwanVotes当届分所记录未查得，不宣称三源一致。保留原始刊错和先前推定状态；只升级证据链，不结案四乡分票种登记、正式分所原表或少数民族差额。",
       "acceptance": "取得完整原始图像，逐乡核对候选号次、姓名、得票、选举人数、实投、有效及无效票并定位差额；保存原件指纹。",
-      "handoff": "reports/research-handoffs/20261210-main-1992-lienchiang-archive-leads.md"
+      "handoff": "reports/research-handoffs/20261210-main-1992-lienchiang-archive-leads.md",
+      "pressErratumReview": {
+        "status": "press_erratum_research_transcription_reconciled_original_poll_table_pending",
+        "source": {
+          "title": "馬祖日報",
+          "date": "1992-12-22",
+          "printedPage": 2,
+          "pdfPage": 43,
+          "url": "https://client.matsu.idv.tw/literature/matsunews/1992_12.pdf#page=43",
+          "sha256": "6c3c87298b2bc80e22660f9f0fde2e078cdc0d56087c22562109ee53b43398cb",
+          "locator": "第2版左側中段，冬至報導左側、靶訊更正右側之立委選舉開票情形短更正",
+          "evidenceClass": "same_publication_explicit_press_erratum_not_election_commission_return"
+        },
+        "sourceEvidenceReport": "sources/history-expansion/research/1992-lienchiang-beigan-press-erratum/evidence.json",
+        "originalPrinted": [
+          171,
+          138
+        ],
+        "corrected": [
+          138,
+          171
+        ],
+        "checkedStationCount": 13,
+        "countyTotals": [
+          1159,
+          1648
+        ],
+        "beiganTotals": [
+          249,
+          278
+        ],
+        "reviewedAt": "2026-12-11",
+        "researchPR": 620,
+        "reason": "蛋卷#620目验1992-12-22马祖日报PDF第43页同报更正；转录所示两人138/171与原先单所对账推定完全一致，13所重新加总1159/1648与现有正式县级值闭合。本轮中选会历届当选名录可读文本确认曹尔忠1648票；原月报PDF直取失败，用户旧件未在文件库找到，未独立复验勘误原图或SHA。政大、TaiwanVotes当届分所记录未查得，不宣称三源一致。保留原始刊错和先前推定状态；只升级证据链，不结案四乡分票种登记、正式分所原表或少数民族差额。",
+        "primarySourceReview": {
+          "nccu": "当届分所原表未取得",
+          "taiwanvotes": "当届分所原表未取得",
+          "cec": "当选名录可读文本确认曹爾忠1648；不作分所证据"
+        }
+      }
     },
     "00548bc93cec1cdede72d467": {
       "checkedAt": "2026-12-10",
