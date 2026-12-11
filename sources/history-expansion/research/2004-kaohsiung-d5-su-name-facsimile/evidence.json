@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-11",
+  "checkedMain": "4910ca28a88a6af2ccb47873d739fa8af77e89c7",
+  "taskId": "by:council:2004-07-17:高雄市:5#tickets",
+  "contestId": "by:council:2004-07-17:高雄市:5",
+  "date": "2004-07-17",
+  "nature": "by-election",
+  "historicalCounty": "高雄市",
+  "district": "第5选区（前鎮區、小港區）",
+  "change": {
+    "field": "name",
+    "old": "蘇峻照",
+    "proposed": "蘇峯照",
+    "ballotNumber": null,
+    "votes": null,
+    "party": null
+  },
+  "sourceReview": {
+    "primary": {
+      "NCCU": {
+        "status": "unchecked"
+      },
+      "TaiwanVotes": {
+        "status": "unchecked"
+      },
+      "CEC": {
+        "status": "record",
+        "value": "蘇峯照",
+        "url": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf#page=10"
+      }
+    },
+    "external": [
+      {
+        "source": "registration-press",
+        "url": "https://www.idn.com.tw/news/news_content.aspx?artid=20040609ab001",
+        "value": "蘇○照",
+        "interpretation": "同场第5选区登记者，报道隐去或未呈现中间字，不据此定字。"
+      }
+    ],
+    "adjudication": {
+      "value": "蘇峯照",
+      "reason": "以当届资格审查正文的清晰字形辨认，不沿用其可读文本OCR。2014年同市同区另一职位公报记录支持该字形，只作旁证，不用于回填2004号次、政党及票数。"
+    }
+  },
+  "raw": [
+    {
+      "url": "https://web.cec.gov.tw/api/file/f2aee6cc-a57c-439b-b1a5-531eda823290.pdf",
+      "file": "cec333.pdf",
+      "pdfPage": 10,
+      "locator": "讨论第一案第（四）款，第5选区名单第8项（不是号次）；该栏左侧姓名纵列的第一个完整姓名",
+      "sha256": "0e253518e18b055264188fddfdc4ad5fd60d80ec2b1f6dc81c238b843a538afe"
+    },
+    {
+      "url": "https://web.cec.gov.tw/api/file/4634caf5-ebe9-4617-8f28-572a7e5798cf.pdf",
+      "file": "reg2014.pdf",
+      "pdfPage": 41,
+      "locator": "前鎮區平昌里，2014村里长候选人登记概况；只读姓名栏",
+      "sha256": "b8a6523be4e7f7f34c453a91815a043b8a844bd096223cbd66bde460b720e8c6"
+    }
+  ],
+  "districtQualificationOrder": [
+    "陳信瑜",
+    "蔡武男",
+    "王育彬",
+    "趙麗文",
+    "鄭光峰",
+    "李順進",
+    "陳文人",
+    "蘇峯照",
+    "周嵩祿",
+    "林景元",
+    "王友蘭",
+    "朱挺珊",
+    "簡吉輝",
+    "林國正",
+    "陳麗娜",
+    "蔡媽福",
+    "顏瑞興",
+    "魏耀乾"
+  ],
+  "remaining": [
+    "当届最终名册和完整开票表尚缺",
+    "当届号次、推荐、得票及区级投票统计均不由本项推定"
+  ]
+}
