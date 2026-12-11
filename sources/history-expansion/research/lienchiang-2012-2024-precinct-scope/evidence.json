@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "taskId": "research:historical-precinct-village:連江縣:2012-2024",
+  "researchOnly": true,
+  "baseMain": "4fcea7a51d992a1802c9824a3bdc18114faa1e34",
+  "checkedAt": "2026-12-12",
+  "county": "連江縣",
+  "geometryStatus": "not_assessed",
+  "sourceReview": {
+    "nccu": "unchecked",
+    "taiwanvotes": "unchecked",
+    "cec": "record_for_scope",
+    "caveat": "本批不声明逐所票数三源已核。2024 新闻逐所票对账至主库既有乡县值，不是正式逐所票表。"
+  },
+  "sources": {
+    "bulletin2012": "https://web.cec.gov.tw/api/file/366e320d-4e49-4a18-ba13-2ca0e6c10a65.pdf#page=1",
+    "joint2012": "https://web.cec.gov.tw/lcec/article/6511",
+    "day2012": "https://www.matsu-news.gov.tw/news/article/18498",
+    "announcement2024": "https://web.cec.gov.tw/api/file/724fe8bd-07e3-439f-bd70-7ba5f506b8a9.pdf#page=2",
+    "day2024": "https://www.matsu-news.gov.tw/news/article/218178",
+    "countyRepublished2024": "https://www.dongyin.gov.tw/chhtml/Detail/2618?mcid=90798",
+    "returns2024": "https://www.matsu-news.gov.tw/news/article/218191",
+    "countyReturn2024": "https://www.matsu-news.gov.tw/news/article/218215"
+  },
+  "elections": [
+    {
+      "date": "2012-01-14",
+      "nature": "regular",
+      "offices": [
+        "president",
+        "legislative"
+      ],
+      "precincts": [
+        {
+          "number": "0001",
+          "town": "南竿鄉",
+          "scopeAsPrinted": [
+            "介壽村"
+          ],
+          "scopeStatus": "official_bulletin",
+          "aggregation": "single_village"
+        },
+        {
+          "number": "0002",
+          "town": "南竿鄉",
+          "scopeAsPrinted": [
+            "復興村",
+            "福沃村"
+          ],
+          "scopeStatus": "official_bulletin",
+          "aggregation": "joint_villages_no_split"
+        },
+        {
+          "number": "0003",
+          "town": "南竿鄉",
+          "scopeAsPrinted": [
+            "清水村",
+            "仁愛村",
+            "津沙村",
+            "馬祖村",
+            "珠螺村",
+            "四維村"
+          ],
+          "scopeStatus": "official_bulletin",
+          "aggregation": "joint_villages_no_split"
+        },
+        {
+          "number": "0004",
+          "town": "北竿鄉",
+          "scopeAsPrinted": [
+            "塘岐村",
+            "后沃村",
+            "橋仔村"
+          ],
+          "scopeStatus": "official_bulletin",
+          "aggregation": "joint_villages_no_split"
+        },
+        {
+          "number": "0005",
+          "town": "北竿鄉",
+          "scopeAsPrinted": [
+            "坂里村",
+            "白沙村",
+            "芹壁村"
+          ],
+          "scopeStatus": "official_bulletin",
+          "aggregation": "joint_villages_no_split"
+        },
+        {
+          "number": "0006",
+          "town": "莒光鄉",
+          "scopeAsPrinted": [
+            "青帆村",
+            "田沃村",
+            "西坵村"
+          ],
+          "scopeStatus": "official_bulletin",
+          "aggregation": "joint_villages_no_split"
+        },
+        {
+          "number": "0007",
+          "town": "莒光鄉",
+          "scopeAsPrinted": [
+            "大坪村",
+            "福正村"
+          ],
+          "scopeStatus": "official_bulletin",
+          "aggregation": "joint_villages_no_split"
+        },
+        {
+          "number": "0008",
+          "town": "東引鄉",
+          "scopeAsPrinted": [
+            "中柳村",
+            "樂華村"
+          ],
+          "scopeStatus": "official_bulletin",
+          "aggregation": "joint_villages_no_split"
+        }
+      ],
+      "spellingVariants": {
+        "福沃村": "福澳村",
+        "后沃村": "后澳村",
+        "坂里村": "板里村",
+        "田沃村": "田澳村"
+      },
+      "precinctReturnsStatus": "not_obtained"
+    },
+    {
+      "date": "2024-01-13",
+      "nature": "regular",
+      "offices": [
+        "president",
+        "legislative"
+      ],
+      "regionalCandidateOrder": [
+        "1 李問",
+        "2 曹爾凱",
+        "3 陳雪生"
+      ],
+      "precincts": [
+        {
+          "number": "0001",
+          "town": "南竿鄉",
+          "scopeAsAnnounced": [
+            "介壽村"
+          ],
+          "scopeAsReportedOnElectionDay": [
+            "介壽村"
+          ],
+          "scopeStatus": "official_notice_and_contemporaneous_report_agree",
+          "acceptedVillageScope": [
+            "介壽村"
+          ],
+          "neighborhoods": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "regionalCandidateVotesAsReported": [
+            113,
+            146,
+            329
+          ],
+          "regionalValidFromCandidateSum": 588,
+          "regionalOfficialPrecinctElectorate": null,
+          "regionalOfficialPrecinctCast": null,
+          "regionalOfficialPrecinctInvalid": null
+        },
+        {
+          "number": "0002",
+          "town": "南竿鄉",
+          "scopeAsAnnounced": [
+            "介壽村"
+          ],
+          "scopeAsReportedOnElectionDay": [
+            "介壽村"
+          ],
+          "scopeStatus": "official_notice_and_contemporaneous_report_agree",
+          "acceptedVillageScope": [
+            "介壽村"
+          ],
+          "neighborhoods": [
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "regionalCandidateVotesAsReported": [
+            125,
+            114,
+            277
+          ],
+          "regionalValidFromCandidateSum": 516,
+          "regionalOfficialPrecinctElectorate": null,
+          "regionalOfficialPrecinctCast": null,
+          "regionalOfficialPrecinctInvalid": null
+        },
+        {
+          "number": "0003",
+          "town": "南竿鄉",
+          "scopeAsAnnounced": [
+            "復興村",
+            "福澳村"
+          ],
+          "scopeAsReportedOnElectionDay": [
+            "復興村",
+            "福澳村"
+          ],
+          "scopeStatus": "official_notice_and_contemporaneous_report_agree",
+          "acceptedVillageScope": [
+            "復興村",
+            "福澳村"
+          ],
+          "neighborhoods": null,
+          "regionalCandidateVotesAsReported": [
+            217,
+            244,
+            464
+          ],
+          "regionalValidFromCandidateSum": 925,
+          "regionalOfficialPrecinctElectorate": null,
+          "regionalOfficialPrecinctCast": null,
+          "regionalOfficialPrecinctInvalid": null
+        },
+        {
+          "number": "0004",
+          "town": "南竿鄉",
+          "scopeAsAnnounced": [
+            "清水村",
+            "珠螺村"
+          ],
+          "scopeAsReportedOnElectionDay": [
+            "清水村",
+            "珠螺村"
+          ],
+          "scopeStatus": "official_notice_and_contemporaneous_report_agree",
+          "acceptedVillageScope": [
+            "清水村",
+            "珠螺村"
+          ],
+          "neighborhoods": null,
+          "regionalCandidateVotesAsReported": [
+            170,
+            145,
+            335
+          ],
+          "regionalValidFromCandidateSum": 650,
+          "regionalOfficialPrecinctElectorate": null,
+          "regionalOfficialPrecinctCast": null,
+          "regionalOfficialPrecinctInvalid": null
+        },
+        {
+          "number": "0005",
+          "town": "南竿鄉",
+          "scopeAsAnnounced": [
+            "仁愛村",
+            "津沙村",
+            "馬祖村",
+            "四維村"
+          ],
+          "scopeAsReportedOnElectionDay": [
+            "仁愛村",
+            "津沙村",
+            "馬祖村",
+            "四維村"
+          ],
+          "scopeStatus": "official_notice_and_contemporaneous_report_agree",
+          "acceptedVillageScope": [
+            "仁愛村",
+            "津沙村",
+            "馬祖村",
+            "四維村"
+          ],
+          "neighborhoods": null,
+          "regionalCandidateVotesAsReported": [
+            251,
+            123,
+            447
+          ],
+          "regionalValidFromCandidateSum": 821,
+          "regionalOfficialPrecinctElectorate": null,
+          "regionalOfficialPrecinctCast": null,
+          "regionalOfficialPrecinctInvalid": null
+        },
+        {
+          "number": "0006",
+          "town": "北竿鄉",
+          "scopeAsAnnounced": [
+            "塘岐村",
+            "后澳村",
+            "橋仔村"
+          ],
+          "scopeAsReportedOnElectionDay": [
+            "塘岐村",
+            "后澳村"
+          ],
+          "scopeStatus": "conflict_橋仔村_final_notice_unconfirmed",
+          "acceptedVillageScope": null,
+          "neighborhoods": null,
+          "regionalCandidateVotesAsReported": [
+            124,
+            138,
+            346
+          ],
+          "regionalValidFromCandidateSum": 608,
+          "regionalOfficialPrecinctElectorate": null,
+          "regionalOfficialPrecinctCast": null,
+          "regionalOfficialPrecinctInvalid": null
+        },
+        {
+          "number": "0007",
+          "town": "北竿鄉",
+          "scopeAsAnnounced": [
+            "坂里村",
+            "白沙村",
+            "芹壁村"
+          ],
+          "scopeAsReportedOnElectionDay": [
+            "坂里村",
+            "白沙村",
+            "芹壁村",
+            "橋仔村"
+          ],
+          "scopeStatus": "conflict_橋仔村_final_notice_unconfirmed",
+          "acceptedVillageScope": null,
+          "neighborhoods": null,
+          "regionalCandidateVotesAsReported": [
+            145,
+            165,
+            288
+          ],
+          "regionalValidFromCandidateSum": 598,
+          "regionalOfficialPrecinctElectorate": null,
+          "regionalOfficialPrecinctCast": null,
+          "regionalOfficialPrecinctInvalid": null
+        },
+        {
+          "number": "0008",
+          "town": "莒光鄉",
+          "scopeAsAnnounced": [
+            "青帆村",
+            "田澳村",
+            "西坵村"
+          ],
+          "scopeAsReportedOnElectionDay": [
+            "青帆村",
+            "田澳村",
+            "西坵村"
+          ],
+          "scopeStatus": "official_notice_and_contemporaneous_report_agree",
+          "acceptedVillageScope": [
+            "青帆村",
+            "田澳村",
+            "西坵村"
+          ],
+          "neighborhoods": null,
+          "regionalCandidateVotesAsReported": [
+            47,
+            91,
+            148
+          ],
+          "regionalValidFromCandidateSum": 286,
+          "regionalOfficialPrecinctElectorate": null,
+          "regionalOfficialPrecinctCast": null,
+          "regionalOfficialPrecinctInvalid": null
+        },
+        {
+          "number": "0009",
+          "town": "莒光鄉",
+          "scopeAsAnnounced": [
+            "大坪村",
+            "福正村"
+          ],
+          "scopeAsReportedOnElectionDay": [
+            "大坪村",
+            "福正村"
+          ],
+          "scopeStatus": "official_notice_and_contemporaneous_report_agree",
+          "acceptedVillageScope": [
+            "大坪村",
+            "福正村"
+          ],
+          "neighborhoods": null,
+          "regionalCandidateVotesAsReported": [
+            45,
+            79,
+            156
+          ],
+          "regionalValidFromCandidateSum": 280,
+          "regionalOfficialPrecinctElectorate": null,
+          "regionalOfficialPrecinctCast": null,
+          "regionalOfficialPrecinctInvalid": null
+        },
+        {
+          "number": "0010",
+          "town": "東引鄉",
+          "scopeAsAnnounced": [
+            "中柳村",
+            "樂華村"
+          ],
+          "scopeAsReportedOnElectionDay": [
+            "中柳村",
+            "樂華村"
+          ],
+          "scopeStatus": "official_notice_and_contemporaneous_report_agree",
+          "acceptedVillageScope": [
+            "中柳村",
+            "樂華村"
+          ],
+          "neighborhoods": null,
+          "regionalCandidateVotesAsReported": [
+            145,
+            129,
+            328
+          ],
+          "regionalValidFromCandidateSum": 602,
+          "regionalOfficialPrecinctElectorate": null,
+          "regionalOfficialPrecinctCast": null,
+          "regionalOfficialPrecinctInvalid": null
+        }
+      ],
+      "townChecks": [
+        {
+          "town": "南竿鄉",
+          "candidateVotes": [
+            876,
+            772,
+            1852
+          ],
+          "mainVotes": [
+            876,
+            772,
+            1852
+          ],
+          "mainTurnout": {
+            "registered": 6398,
+            "cast": 3585,
+            "valid": 3500,
+            "invalid": 85
+          }
+        },
+        {
+          "town": "北竿鄉",
+          "candidateVotes": [
+            269,
+            303,
+            634
+          ],
+          "mainVotes": [
+            269,
+            303,
+            634
+          ],
+          "mainTurnout": {
+            "registered": 2645,
+            "cast": 1235,
+            "valid": 1206,
+            "invalid": 29
+          }
+        },
+        {
+          "town": "莒光鄉",
+          "candidateVotes": [
+            92,
+            170,
+            304
+          ],
+          "mainVotes": [
+            92,
+            170,
+            304
+          ],
+          "mainTurnout": {
+            "registered": 1313,
+            "cast": 586,
+            "valid": 566,
+            "invalid": 20
+          }
+        },
+        {
+          "town": "東引鄉",
+          "candidateVotes": [
+            145,
+            129,
+            328
+          ],
+          "mainVotes": [
+            145,
+            129,
+            328
+          ],
+          "mainTurnout": {
+            "registered": 1284,
+            "cast": 619,
+            "valid": 602,
+            "invalid": 17
+          }
+        }
+      ],
+      "countyCandidateVotes": [
+        1382,
+        1374,
+        3118
+      ],
+      "countyValid": 5874,
+      "precinctReturnStatus": "contemporaneous_report_reconciles_to_existing_town_and_county_totals",
+      "otherBallotReturnsStatus": "not_obtained"
+    }
+  ]
+}
