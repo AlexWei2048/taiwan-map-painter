@@ -32,14 +32,14 @@ function legislativeSeatTrendParties(rows){
  for(const r of rows||[])if(r.complete)for(const [p,n] of Object.entries(r.parties||{}))if(Number.isSafeInteger(n)&&n>0)totals.set(p,(totals.get(p)||0)+n);
  return [...totals].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0],'zh')).map(([p])=>p);
 }
-// Local vote charts use the same historical winners as their seat charts.
-// An independent is a candidate category and always remains separately visible.
-function seatHistoryTrendGroups(rows,seatHistory){
- const winners=new Set(legislativeSeatTrendParties(seatHistory));
- const totals=new Map();
+// Candidate vote-share legends use each party's peak in the same historical scope.
+// Independents remain a separate candidate category. Missing rows never qualify a party.
+function voteShareTrendGroups(rows,voteHistory=rows){
+ const peaks=new Map(),totals=new Map();
+ for(const r of voteHistory||[])if(r.complete)for(const [p,v] of Object.entries(r.parties||{}))if(Number.isFinite(v))peaks.set(p,Math.max(peaks.get(p)??0,v));
  for(const r of rows||[])if(r.complete)for(const [p,v] of Object.entries(r.parties||{}))if(Number.isFinite(v))totals.set(p,(totals.get(p)||0)+v);
  const parties=[...totals].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0],'zh')).map(([p])=>p);
- const separate=p=>winners.has(p)||p==='无党籍';
+ const separate=p=>(peaks.get(p)??0)>1||p==='无党籍';
  return {individual:parties.filter(separate),other:parties.filter(p=>!separate(p))};
 }
 // Stable chart labels retain the familiar name across verified official renamings.
@@ -828,7 +828,7 @@ function trendCsvBallotLabel(office,ballot,year,metric,county=''){
  if(office==='council'&&ballot==='all')return '全部议员';
  return ({regional:office==='council'?'区域议员':office==='legislative'?'区域民代':'候选人票',plains:'平地少数民族',mountain:'山地少数民族',indigenous:'少数民族（合设）',minority:'少数民族'})[ballot]||ballot;
 }
-const api={seatHistoryTrendGroups,partyTrendLabel,trendCsvBallotLabel,legislativeVoteEvidence,directContestVotes,legislativePartyVotes,legislativeBallotSeats,localVoteEvidence,localTrendCoverage,townshipElectionScopes,townshipAreaApplicable,trendCandidateRows,percentAxisMax,mergePresidentialIndependents,percentPanRange,percentZoomRange,percentZoomTicks,legislativeSeatTrendParties,partyListTrendKey,partyListTrendGroups,partyListTrendExcluded,PARTY_LIST_TREND_ORDER,createLegislativeTrendCache,summaryAlgorithmVersion:4,councilBallotStatus,councilSeatRow,aggregate,value,difference,modern,percent,partyTrendValue,candidateTrendTooltip,mapTrend,allLegislativeSeats,integerTicks,parliamentPoints,parliamentOrder,majorityBoundary,historicalCountyFamily,historicalCountyScopes,trendChartScopes,historicalScopeRows,partyParticipationValue,legislativeVoteShares,councilBallotRows,localPartyVoteShares,electionDates,trendEffectiveSelection,LEGISLATIVE_TOTALS};
+const api={voteShareTrendGroups,partyTrendLabel,trendCsvBallotLabel,legislativeVoteEvidence,directContestVotes,legislativePartyVotes,legislativeBallotSeats,localVoteEvidence,localTrendCoverage,townshipElectionScopes,townshipAreaApplicable,trendCandidateRows,percentAxisMax,mergePresidentialIndependents,percentPanRange,percentZoomRange,percentZoomTicks,legislativeSeatTrendParties,partyListTrendKey,partyListTrendGroups,partyListTrendExcluded,PARTY_LIST_TREND_ORDER,createLegislativeTrendCache,summaryAlgorithmVersion:4,councilBallotStatus,councilSeatRow,aggregate,value,difference,modern,percent,partyTrendValue,candidateTrendTooltip,mapTrend,allLegislativeSeats,integerTicks,parliamentPoints,parliamentOrder,majorityBoundary,historicalCountyFamily,historicalCountyScopes,trendChartScopes,historicalScopeRows,partyParticipationValue,legislativeVoteShares,councilBallotRows,localPartyVoteShares,electionDates,trendEffectiveSelection,LEGISLATIVE_TOTALS};
 if(typeof module!=='undefined'&&module.exports){module.exports=api;return}
 root.HistoryTrends=api;
 })(typeof window==='undefined'?{}:window);

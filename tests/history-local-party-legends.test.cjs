@@ -1,28 +1,36 @@
 const {test}=require('node:test'),assert=require('node:assert/strict');
 const T=require('../history-trends.js'),C=require('../history-core.js');
 const norm=require('../assets/opencc.js').Converter({from:'t',to:'cn'});
-test('Local trends preserve every historical winner beyond seven parties and group only non-winners',()=>{
- const parties=Object.fromEntries(Array.from({length:9},(_,i)=>['政党'+i,i+1]));
- const history=[{complete:true,parties},{complete:false,parties:{'待核党':1}}];
- const row={complete:true,parties:{...parties,'高票未获席党':30,'待核党':2,'无党籍':1,'原印零票党':0}};
- const groups=T.seatHistoryTrendGroups([row],history);
- assert.equal(groups.individual.length,10);
- assert.ok(groups.individual.includes('政党0'));
- assert.deepEqual(new Set(groups.other),new Set(['高票未获席党','待核党','原印零票党']));
- assert.equal([...groups.individual.map(p=>T.partyTrendValue(row,p)),T.partyTrendValue(row,'',groups.other)].reduce((a,b)=>a+b,0),78);
+test('Vote-share trends use historical peaks strictly above one percent, independently of seats',()=>{
+ const row={complete:true,parties:{'从未获席党':.2,'恰好百分之一党':1,'不足百分之一党':.9,'历史达标党':0,'无党籍':.1}};
+ const history=[{complete:true,parties:{'从未获席党':30,'恰好百分之一党':1,'不足百分之一党':.99,'历史达标党':1.01}},{complete:false,parties:{'不足百分之一党':90}}];
+ const groups=T.voteShareTrendGroups([row],history);
+ assert.deepEqual(new Set(groups.individual),new Set(['从未获席党','历史达标党','无党籍']));
+ assert.deepEqual(new Set(groups.other),new Set(['恰好百分之一党','不足百分之一党']));
+ assert.equal([...groups.individual.map(p=>T.partyTrendValue(row,p)),T.partyTrendValue(row,'',groups.other)].reduce((a,b)=>a+b,0),2.2);
  assert.equal(T.partyTrendValue({complete:false,parties:{}},'',groups.other),null);
+ const many={complete:true,parties:Object.fromEntries(Array.from({length:10},(_,i)=>['政党'+i,2]))};
+ assert.equal(T.voteShareTrendGroups([many]).individual.length,10);
 });
-test('Taipei social democrats and former winners are individual vote series even in a zero-seat year',()=>{
+test('Taipei mayor New Party remains separate after its above-one-percent elections are unchecked',()=>{
+ const conf={office:'mayor',county:'台北市',level:'town',normalize:norm};
+ const historical=T.localPartyVoteShares(require('../assets/history-local-1998.json'),conf);
+ const current=T.localPartyVoteShares(require('../assets/history-2022.json'),conf);
+ assert.equal(historical[0].complete,true);assert.ok(historical[0].parties['新党']>1);
+ const groups=T.voteShareTrendGroups(current,[...historical,...current]);
+ // In 2022 it did not field a mayoral candidate, so only parties present in plotted rows appear.
+ assert.ok(!groups.individual.includes('新党'));
+ const plotted=T.voteShareTrendGroups([...historical,...current],[...historical,...current]);
+ assert.ok(plotted.individual.includes('新党'));assert.ok(!plotted.other.includes('新党'));
+});
+test('Taipei council share totals remain 100 percent and former high-share parties stay separate',()=>{
  const conf={office:'council',county:'台北市',electorate:'all',normalize:norm};
  const old=T.councilBallotRows(require('../assets/history-local-2018.json'),conf);
  const current=T.councilBallotRows(require('../assets/history-2022.json'),conf);
- assert.ok(old.every(r=>r.seatComplete));assert.ok(current.every(r=>r.seatComplete));
- const groups=T.seatHistoryTrendGroups(current,[...old,...current].map(T.councilSeatRow));
- assert.ok(groups.individual.includes('社会民主党'));
- assert.ok(groups.individual.includes('时代力量'));
+ const groups=T.voteShareTrendGroups(current,[...old,...current]);
+ assert.ok(groups.individual.includes('社会民主党'));assert.ok(groups.individual.includes('时代力量'));
  assert.ok(groups.other.includes('台湾动物保护党'));
- assert.ok(!groups.other.includes('时代力量'));
- const seats=current[0].seats;assert.equal(seats['时代力量'],0);assert.equal(seats['社会民主党'],1);
+ assert.equal(current[0].seats['时代力量'],0);
  assert.ok(Math.abs([...groups.individual.map(p=>T.partyTrendValue(current[0],p)),T.partyTrendValue(current[0],'',groups.other)].reduce((a,b)=>a+b,0)-100)<1e-8);
 });
 test('Verified renamings share one statistical identity and familiar legend label without merging coalitions',()=>{

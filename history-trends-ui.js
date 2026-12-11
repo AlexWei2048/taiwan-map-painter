@@ -86,8 +86,8 @@ async function load(){
   // Seat cards require original candidate records; older summary files omit candidate counts.
   const needsParticipation=['council','legislative','mayor','president','township'].includes(conf.office);
   const summary=!needsParticipation&&S.summaryYears(conf.office,ys).length?await loadSummary(conf):null;if(token!==request)return;
-  // Historical winner identities must not change when comparison years are unchecked.
-  const allYears=yearsFor(conf.office),previous=y=>allYears[allYears.indexOf(y)-1],localSeats=conf.county&&['council','mayor','township'].includes(conf.office)||conf.county&&conf.office==='legislative'&&['regional','all'].includes(conf.electorate),loadYears=localSeats?applicableYears(conf):['council','legislative'].includes(conf.office)?[...new Set([...ys,...ys.map(previous).filter(Number.isFinite)])].sort((a,b)=>a-b):ys;
+  // Historical vote-share peaks must not change when comparison years are unchecked.
+  const loadYears=applicableYears(conf);
   const result=new Array(loadYears.length);let next=0,finished=0;
   // A bounded work queue avoids waiting for the slowest request in each old batch.
   async function worker(){while(token===request&&next<loadYears.length){
@@ -103,7 +103,7 @@ async function load(){
     }
    }catch(e){result[i]={year,error:e.message}}
    if(token!==request)return;
-   $('trendStatus').textContent='已载入 '+(++finished)+' / '+loadYears.length+' 届（含历史席次与上届对比资料）…';
+   $('trendStatus').textContent='已载入 '+(++finished)+' / '+loadYears.length+' 届（含历史得票率与上届对比资料）…';
   }}
   await Promise.all(Array.from({length:Math.min(4,loadYears.length)},worker));
   if(token!==request)return;baselineModels=new Map(result.map(item=>[item.year,item]));models=result.filter(item=>ys.includes(item.year)&&!knownNoTownshipElection(item,conf));loading=false;if(!models.length){$('trendStatus').textContent='所选届次及范围均未举行该类型选举。';$('trendCharts').append(node('p','data-help','没有适用的届次。'));return}render()
@@ -173,7 +173,7 @@ function appendTrendCharts(out,rows,series,title,note,options,county){
  const axisMax=layout!==out?Math.max(1,...scopes.flatMap(section=>section.rows.flatMap(row=>options.stack?[series.reduce((n,s)=>n+(s.get(row)||0),0)]:series.map(s=>s.get(row))).filter(Number.isFinite))):null;
  for(const section of scopes){
   const publication=section.rows.some(r=>r.year===2026&&r.complete)?C.official2026Label(models.find(item=>item.year===2026)?.snapshot):'';
-  const scopedTitle=title+(section.label?' · '+section.label:'')+(publication?' · 2026 '+publication:''),scopeHistory=options.seatHistory?.filter(r=>section.rows.some(row=>row.scopeSeries===r.scopeSeries)),scopedSeries=(scopeHistory?partySeries(section.rows,false,false,false,scopeHistory):series).filter(s=>section.rows.some(r=>Number.isFinite(s.get(r))&&(!options.stack||s.get(r)>0)));
+  const scopedTitle=title+(section.label?' · '+section.label:'')+(publication?' · 2026 '+publication:''),scopeHistory=options.voteHistory?.filter(r=>section.rows.some(row=>row.scopeSeries===r.scopeSeries)),scopedSeries=(scopeHistory?partySeries(section.rows,false,false,false,scopeHistory):series).filter(s=>section.rows.some(r=>Number.isFinite(s.get(r))&&(!options.stack||s.get(r)>0)));
   const compact=layout!==out&&section.label.startsWith('原'),tall=layout!==out&&section.label.startsWith('合并后');
   const grouped=layout!==out;
   const graph=scopedSeries.length&&section.rows.some(r=>r.complete)?chart(section.rows,scopedSeries,scopedTitle,{...options,compact,tall,grouped,axisMax}):null;
@@ -703,11 +703,11 @@ function addParliamentBatchExport(out,conf){
  for(const ext of ['SVG','PNG','PDF']){const b=node('button','button quiet','合并导出 '+ext);b.type='button';b.onclick=async()=>{const inputs=[...controls.querySelectorAll('button,select')];inputs.forEach(i=>i.disabled=true);status.textContent=summary;try{const graph=combinedParliamentGraph(cards,conf,format.value,Number(columns.value));await chartExport(graph,(conf.county||'所有县市')+'-历届席次分布-'+parliamentModeTitle(format.value),ext==='PDF'?'PDF':ext==='PNG',{status});}catch(e){status.textContent=e.message||'导出失败，请重试'}finally{inputs.forEach(i=>i.disabled=false)}};controls.append(b);}
  toolbar.append(title,controls,status);sections[0].before(toolbar);
 }
-function partySeries(rows,listMode=false,allLegislativeParties=false,retainDemocraticAlliance=false,seatHistory=null){
+function partySeries(rows,listMode=false,allLegislativeParties=false,retainDemocraticAlliance=false,voteHistory=null){
  const totals=new Map();for(const r of rows)for(const [p,v] of Object.entries(r.parties||{}))totals.set(p,(totals.get(p)||0)+v);
  const meta=new Map();for(const r of rows)for(const [p,m] of Object.entries(r.partyMeta||{}))meta.set(p,m);
- const sorted=[...totals].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0],'zh')).map(x=>x[0]),groups=seatHistory?T.seatHistoryTrendGroups(rows,seatHistory):listMode?T.partyListTrendGroups(rows,retainDemocraticAlliance):null,top=allLegislativeParties?T.legislativeSeatTrendParties(rows):groups?groups.individual:sorted.slice(0,7),rest=allLegislativeParties?[]:groups?groups.other:sorted.slice(7);
- const series=top.map(p=>({name:displayParty(meta.get(p)?.label||p),color:(allLegislativeParties||seatHistory?seatColor:listMode?listColor:color)(meta.get(p)?.party||p),get:r=>T.partyTrendValue(r,p),tooltip:r=>r.candidateDetails?T.candidateTrendTooltip(r,p):'',party:p}));
+ const sorted=[...totals].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0],'zh')).map(x=>x[0]),groups=voteHistory?T.voteShareTrendGroups(rows,voteHistory):listMode?T.partyListTrendGroups(rows,retainDemocraticAlliance):null,top=allLegislativeParties?T.legislativeSeatTrendParties(rows):groups?groups.individual:sorted.slice(0,7),rest=allLegislativeParties?[]:groups?groups.other:sorted.slice(7);
+ const series=top.map(p=>({name:displayParty(meta.get(p)?.label||p),color:(allLegislativeParties||voteHistory?seatColor:listMode?listColor:color)(meta.get(p)?.party||p),get:r=>T.partyTrendValue(r,p),tooltip:r=>r.candidateDetails?T.candidateTrendTooltip(r,p):'',party:p}));
  if(rest.length)series.push({name:'其他政党',color:color('其他政党'),get:r=>T.partyTrendValue(r,'',rest),tooltip:r=>r.candidateDetails?rest.map(p=>T.candidateTrendTooltip(r,p)).filter(Boolean).join('\n'):'',parties:rest});
  return series;
 }
@@ -740,13 +740,13 @@ function renderLegislativePart(conf,anchor,out,nested=false){
   if(seatRows.length)renderParliaments(out,seatRows,{...effective,metric:'party'},allSeats);
  }
  const listMode=listVoteChart(conf);
- const seatHistory=conf.county&&seatBallot&&!listMode?[...baselineModels.values()].flatMap(item=>item.snapshot?(isLeg?legislativeTrendCache.read(item.snapshot,conf,anchor).seats:T.councilBallotRows(item.snapshot,conf).map(T.councilSeatRow)):[]):null;
- const voteSeries=partySeries(voteRows,listMode,false,false,seatHistory),voteType=ballot==='all'?(isLeg?'不分区':'全部议员'):({regional:'区域',plains:'平地少数民族',mountain:'山地少数民族',party:'不分区',indigenous:'少数民族（合设）'}[ballot]||ballot);
+ const voteHistory=!listMode?[...baselineModels.values()].flatMap(item=>item.snapshot?(isLeg?legislativeTrendCache.read(item.snapshot,conf,anchor).votes:T.councilBallotRows(item.snapshot,conf)):[]):null;
+ const voteSeries=partySeries(voteRows,listMode,false,false,voteHistory),voteType=ballot==='all'?(isLeg?'不分区':'全部议员'):({regional:'区域',plains:'平地少数民族',mountain:'山地少数民族',party:'不分区',indigenous:'少数民族（合设）'}[ballot]||ballot);
  const voteSubject=ballot==='all'?(isLeg?'不分区民代':'全部议员'):voteType+(isLeg?'民代':'议员');
  const voteTitle=voteSubject+' · '+(isLeg&&(ballot==='all'||ballot==='party')?'政党票／旧制席次计算票得票率趋势':'候选人票得票率趋势（按所属政党汇总）');
- const groupingNote=seatHistory?'按已收录历届正式席次单列曾获席政党；其余政党合并为其他政党，无党籍单列。':'';
+ const groupingNote=voteHistory?'按当前区域与票种的已收录历届得票率单列曾超过1%的政党；其余政党合并为其他政党，无党籍单列。':'';
  const voteNote=groupingNote+(isLeg&&(ballot==='all'||ballot==='party')?'2008年前为各党推荐的区域与少数民族候选人票汇总，用于分配名单席次；2008年起为独立政党票。两种票源分别绘制，不跨制度连线。2008年前以扣除无党籍后的政党得票总数为分母；2008年起按实际政党票计算。':!isLeg&&ballot==='all'?'区域和少数民族选票分别统计后汇总党派候选人票，分母为这些票数之和；选民可能投不同类别选票，不代表单一选民支持率。':'每个政党的候选人得票之和除以当前票种、当前范围的有效票；各党占比合计为100%。');
- if(voteRows.length)appendTrendCharts(out,voteRows,voteSeries,voteTitle,voteNote,{pct:true,breakOld:isLeg&&(ballot==='all'||ballot==='party'),seatHistory},conf.county);
+ if(voteRows.length)appendTrendCharts(out,voteRows,voteSeries,voteTitle,voteNote,{pct:true,breakOld:isLeg&&(ballot==='all'||ballot==='party'),voteHistory},conf.county);
  const valuesTable=(rows,series,pct,title,displayedOnly=false)=>{
   const wrap=node('div','history-table-wrap'),table=node('table','history-candidate-table'),head=node('thead'),tr=node('tr');
   for(const heading of ['届次','当届地区','投票日期',...series.map(s=>s.name),displayedOnly?'显示合计':'合计'])tr.append(node('th','',heading));head.append(tr);table.append(head);
@@ -1066,10 +1066,10 @@ function render(){
  for(const v of ['届次',...(showCounty?['当届县市']:[]),'投票日期',...series.map(s=>s.name),...(showTotal?['合计']:[])])header.append(node('th','',v));thead.append(header);table.append(thead);
  const body=node('tbody');for(const r of rows){const tr=node('tr');tr.append(node('td','',r.label));if(showCounty)tr.append(node('td','',r.county||conf.county));tr.append(node('td','',r.dates?.join(' / ')||'—'));for(const s of series)tr.append(node('td','',fmt(s.get(r),pct)));if(showTotal)tr.append(node('td','',r.complete?fmt(Object.values(r.parties).reduce((n,v)=>n+v,0)):'—'));body.append(tr)}table.append(body);wrap.append(table);out.append(wrap);
  const voteRows=models.flatMap(item=>item.summary?item.summary[conf.level].voteRows:item.snapshot?T.localPartyVoteShares(item.snapshot,conf):[{year:item.year,label:label(item.year,conf.office),complete:false,reason:item.error,status:'error',parties:{},valid:null}]).map(T.mergePresidentialIndependents);
- const seatHistory=conf.county&&['mayor','township'].includes(conf.office)?[...baselineModels.values()].flatMap(item=>item.snapshot?T.historicalScopeRows(item.snapshot,{...conf,metric:'party',...(conf.office==='mayor'?{level:'county',focus:''}:{})},anchor):[]):null;
- const voteSeries=partySeries(voteRows,false,false,false,seatHistory),voteTitle='候选人票得票率趋势（按所属政党汇总）';
- const voteNote='按当前选举类别和地图范围核对候选人票数及有效票；资料不全的地区或届次不计算总体比例；同届多组无党籍候选人合并为同一类别，悬停可查看各候选人。'+(conf.office==='president'?'无党籍与连署统一为无党籍。':'')+(conf.office==='mayor'&&conf.level==='town'&&models.some(item=>item.year===2018)?'2018年台北市区级采用政大刊载的投票日资料，市级采用重计结果。':'');
- appendTrendCharts(out,voteRows,voteSeries,voteTitle,voteNote,{pct:true,seatHistory},conf.county);
+ const voteHistory=[...baselineModels.values()].flatMap(item=>item.snapshot?T.localPartyVoteShares(item.snapshot,conf).map(T.mergePresidentialIndependents):[]);
+ const voteSeries=partySeries(voteRows,false,false,false,voteHistory),voteTitle='候选人票得票率趋势（按所属政党汇总）';
+ const voteNote='按当前区域与票种的已收录历届得票率单列曾超过1%的政党；其余政党合并为其他政党，无党籍单列。按当前选举类别和地图范围核对候选人票数及有效票；资料不全的地区或届次不计算总体比例；同届多组无党籍候选人合并为同一类别，悬停可查看各候选人。'+(conf.office==='president'?'无党籍与连署统一为无党籍。':'')+(conf.office==='mayor'&&conf.level==='town'&&models.some(item=>item.year===2018)?'2018年台北市区级采用政大刊载的投票日资料，市级采用重计结果。':'');
+ appendTrendCharts(out,voteRows,voteSeries,voteTitle,voteNote,{pct:true,voteHistory},conf.county);
  const voteWrap=node('div','history-table-wrap'),voteTable=node('table','history-candidate-table'),voteHead=node('thead'),voteHeader=node('tr');
  for(const heading of ['届次','当届县市','投票日期',...voteSeries.map(s=>s.name),'合计'])voteHeader.append(node('th','',heading));voteHead.append(voteHeader);voteTable.append(voteHead);
  const voteBody=node('tbody');for(const r of voteRows){const tr=node('tr');tr.append(node('td','',r.label),node('td','',r.county||'全部地区'),node('td','',r.dates?.join(' / ')||'—'));for(const s of voteSeries)tr.append(node('td','',fmt(s.get(r),true)));tr.append(node('td','',r.complete?'100.00%':'—'));voteBody.append(tr)}voteTable.append(voteBody);voteWrap.append(node('h4','','候选人票得票率逐届明细（按所属政党汇总）'),voteTable);out.append(voteWrap);
