@@ -19,6 +19,7 @@ const scenarios=[
  {id:'canvas-islands-filled-desktop',viewport:desktop,kind:'free',layer:'county',fillIslands:true},
  {id:'canvas-islands-filled-mobile',viewport:mobile,kind:'free',layer:'county',fillIslands:true,captureWorkspace:true},
  {id:'canvas-kinmen-filled-mobile',viewport:mobile,kind:'free',layer:'county',county:'金门县',fillIslands:true},
+ {id:'canvas-kinmen-320-mobile',viewport:{width:320,height:844},kind:'free',layer:'county',county:'金门县',fillIslands:true,captureWorkspace:true},
  {id:'canvas-islands-filled-export',viewport:desktop,kind:'free',layer:'county',fillIslands:true,export:true},
  {id:'canvas-long-note-export',viewport:desktop,kind:'free',layer:'county',longNote:true,export:true},
  {id:'council-taipei-desktop',viewport:desktop,kind:'free',layer:'council',county:'台北市'},

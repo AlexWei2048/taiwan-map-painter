@@ -5146,3 +5146,33 @@ test('Mobile historical seat legend stays complete outside the map camera and av
   assert.deepEqual(exported,{dots:919,rows:first.rows,rail:false});
  }
 });
+
+test('Mobile county canvas separates return navigation and zoom from the map drawing',async t=>{
+ for(const scenario of [
+  {viewport:{width:320,height:844},layer:'county',county:'金门县',level:'counties'},
+  {viewport:{width:390,height:844},layer:'town',county:'高雄市',level:'towns'},
+  {viewport:{width:480,height:844},layer:'town',county:'台东县',level:'towns'}
+ ]){
+  const page=await pageFor(t,scenario.viewport,false);
+  await page.locator('#categoryFuture').click();
+  await page.locator('#'+scenario.layer+'Level').click();
+  await page.locator('#county').selectOption(scenario.county);
+  await page.waitForFunction(({county,level})=>state.county===county&&state.level===level&&document.querySelector('#canvas.county-mode')&&document.querySelector('#regions path[data-region]'),scenario);
+  const layout=await page.evaluate(()=>{
+   const rect=selector=>document.querySelector(selector).getBoundingClientRect(),c=rect('#canvas'),z=rect('#canvas .zoom-controls'),n=rect('#mapReturnNavigation'),m=rect('#map');
+   const buttons=[...document.querySelectorAll('#mapReturnNavigation button:not([hidden])')].map(b=>b.getBoundingClientRect());
+   return {zoomBottom:z.bottom,navTop:n.top,navBottom:n.bottom,mapTop:m.top,mapBottom:m.bottom,canvasBottom:c.bottom,height:c.height,mapHeight:m.height,targets:buttons.map(b=>b.height),inside:buttons.every(b=>b.left>=c.left&&b.right<=c.right),position:getComputedStyle(document.querySelector('#mapReturnNavigation')).position,regions:document.querySelectorAll('#regions path[data-region]').length};
+  });
+  assert.equal(layout.position,'relative');
+  assert.ok(layout.zoomBottom<=layout.navTop+1&&layout.navBottom<=layout.mapTop+1,'controls do not cover the drawing');
+  assert.ok(layout.mapBottom<=layout.canvasBottom-26&&layout.mapHeight>200&&layout.regions>0);
+  assert.ok(layout.targets.length&&layout.targets.every(h=>h>=44)&&layout.inside,'reachable touch targets');
+  assert.ok(layout.height>=450&&layout.height<=590,'compact portrait canvas');
+  const fills=await page.evaluate(()=>JSON.stringify(state.fills));
+  await page.locator('#zoomIn').click();await page.locator('#fit').click();
+  await page.locator('#returnTaiwanMap').click();
+  await page.waitForFunction(()=>state.county===''&&state.level==='counties');
+  assert.equal(await page.evaluate(()=>JSON.stringify(state.fills)),fills);
+  assert.equal(await page.locator('#mapReturnNavigation').evaluate(e=>getComputedStyle(e).position),'absolute','nationwide layout unchanged');
+ }
+});
