@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 1,
-  "approvedDate": "2026-12-11",
+  "schemaVersion": 2,
+  "approvedDate": "2026-12-12",
   "cutoffInclusive": "1987-07-15",
   "cutoffBasis": "actual_polling_date",
   "natures": [
@@ -16,7 +16,6 @@
     "unused_ballots"
   ],
   "excludedGeography": [
-    "village",
     "precinct_public_layer"
   ],
   "statuses": {
@@ -81,7 +80,8 @@
           "legal_scope"
         ],
         "womenReservedSeats": "not_applicable",
-        "seatUnit": "one_ticket"
+        "seatUnit": "one_ticket",
+        "villageLevel": "applicable_when_territorial"
       }
     },
     "mayor": {
@@ -112,7 +112,8 @@
           "legal_scope"
         ],
         "womenReservedSeats": "not_applicable",
-        "seats": 1
+        "seats": 1,
+        "villageLevel": "applicable_when_territorial"
       }
     },
     "council": {
@@ -143,7 +144,8 @@
           "seats",
           "legal_scope"
         ],
-        "womenReservedSeats": "historical_rule"
+        "womenReservedSeats": "historical_rule",
+        "villageLevel": "applicable_when_territorial"
       },
       "indigenous": {
         "candidateFields": [
@@ -172,7 +174,8 @@
           "seats",
           "legal_scope"
         ],
-        "womenReservedSeats": "historical_rule"
+        "womenReservedSeats": "historical_rule",
+        "villageLevel": "applicable_when_territorial"
       },
       "plains": {
         "candidateFields": [
@@ -201,7 +204,8 @@
           "seats",
           "legal_scope"
         ],
-        "womenReservedSeats": "historical_rule"
+        "womenReservedSeats": "historical_rule",
+        "villageLevel": "applicable_when_territorial"
       },
       "mountain": {
         "candidateFields": [
@@ -230,7 +234,8 @@
           "seats",
           "legal_scope"
         ],
-        "womenReservedSeats": "historical_rule"
+        "womenReservedSeats": "historical_rule",
+        "villageLevel": "applicable_when_territorial"
       }
     },
     "township": {
@@ -262,7 +267,8 @@
         ],
         "womenReservedSeats": "not_applicable",
         "seats": 1,
-        "townIsContest": true
+        "townIsContest": true,
+        "villageLevel": "applicable_when_territorial"
       },
       "mountain": {
         "candidateFields": [
@@ -292,7 +298,8 @@
         ],
         "womenReservedSeats": "not_applicable",
         "seats": 1,
-        "townIsContest": true
+        "townIsContest": true,
+        "villageLevel": "applicable_when_territorial"
       }
     },
     "legislative": {
@@ -323,7 +330,8 @@
           "seats",
           "legal_scope"
         ],
-        "womenReservedSeats": "historical_rule"
+        "womenReservedSeats": "historical_rule",
+        "villageLevel": "applicable_when_territorial"
       },
       "plains": {
         "candidateFields": [
@@ -351,7 +359,8 @@
           "seats",
           "legal_scope"
         ],
-        "womenReservedSeats": "historical_rule"
+        "womenReservedSeats": "historical_rule",
+        "villageLevel": "applicable_when_territorial"
       },
       "mountain": {
         "candidateFields": [
@@ -379,7 +388,8 @@
           "seats",
           "legal_scope"
         ],
-        "womenReservedSeats": "historical_rule"
+        "womenReservedSeats": "historical_rule",
+        "villageLevel": "applicable_when_territorial"
       },
       "party_before_2008": {
         "candidateFields": [
@@ -404,7 +414,8 @@
         "personalVotes": false,
         "optionalCandidateFields": [
           "incumbent_at_election"
-        ]
+        ],
+        "villageLevel": "derived_direct_votes_only"
       },
       "party_since_2008": {
         "candidateFields": [
@@ -440,7 +451,8 @@
         "personalVotes": false,
         "optionalCandidateFields": [
           "incumbent_at_election"
-        ]
+        ],
+        "villageLevel": "applicable_when_territorial"
       },
       "overseas": {
         "candidateFields": [
@@ -462,7 +474,8 @@
         "personalVotes": false,
         "optionalCandidateFields": [
           "incumbent_at_election"
-        ]
+        ],
+        "villageLevel": "not_applicable"
       },
       "occupational_1989": {
         "candidateFields": [
@@ -491,7 +504,8 @@
         ],
         "womenReservedSeats": "historical_rule",
         "nonGeographic": true,
-        "geographicBasis": "documented occupational electorate; no fabricated polygon"
+        "geographicBasis": "documented occupational electorate; no fabricated polygon",
+        "villageLevel": "not_applicable"
       }
     },
     "governor": {
@@ -524,7 +538,8 @@
         "womenReservedSeats": "not_applicable",
         "seats": 1,
         "provinceOnly": true,
-        "countyAndTownReportingOnly": true
+        "countyAndTownReportingOnly": true,
+        "villageLevel": "applicable_when_territorial"
       }
     },
     "provincial-council": {
@@ -556,7 +571,8 @@
           "legal_scope"
         ],
         "womenReservedSeats": "historical_rule",
-        "provinceOnly": true
+        "provinceOnly": true,
+        "villageLevel": "applicable_when_territorial"
       },
       "plains": {
         "candidateFields": [
@@ -587,7 +603,8 @@
         ],
         "womenReservedSeats": "historical_rule",
         "provinceOnly": true,
-        "crossCounty": true
+        "crossCounty": true,
+        "villageLevel": "applicable_when_territorial"
       },
       "mountain": {
         "candidateFields": [
@@ -617,7 +634,8 @@
         ],
         "womenReservedSeats": "historical_rule",
         "provinceOnly": true,
-        "crossCounty": true
+        "crossCounty": true,
+        "villageLevel": "applicable_when_territorial"
       }
     },
     "national-assembly": {
@@ -652,7 +670,8 @@
         "years": [
           1991,
           1996
-        ]
+        ],
+        "villageLevel": "applicable_when_territorial"
       },
       "plains": {
         "candidateFields": [
@@ -685,7 +704,8 @@
           1991,
           1996
         ],
-        "crossCounty": true
+        "crossCounty": true,
+        "villageLevel": "applicable_when_territorial"
       },
       "mountain": {
         "candidateFields": [
@@ -718,7 +738,8 @@
           1991,
           1996
         ],
-        "crossCounty": true
+        "crossCounty": true,
+        "villageLevel": "applicable_when_territorial"
       },
       "national": {
         "candidateFields": [
@@ -744,7 +765,8 @@
         "personalVotes": false,
         "optionalCandidateFields": [
           "incumbent_at_election"
-        ]
+        ],
+        "villageLevel": "not_applicable"
       },
       "overseas": {
         "candidateFields": [
@@ -770,7 +792,8 @@
         "personalVotes": false,
         "optionalCandidateFields": [
           "incumbent_at_election"
-        ]
+        ],
+        "villageLevel": "not_applicable"
       },
       "party": {
         "candidateFields": [
@@ -810,7 +833,8 @@
         "countyAndTownReportingOnly": true,
         "optionalCandidateFields": [
           "incumbent_at_election"
-        ]
+        ],
+        "villageLevel": "applicable_when_territorial"
       }
     }
   },
@@ -852,7 +876,8 @@
     "独立政党名单票、由直接选票推导的党别统计、个人票分开",
     "零值须来源明确或唯一可复核的闭合证明；未知为null",
     "补选目录未穷尽则分母未知，定期与补选任务分别统计",
-    "数据来源、页码、原始值、核查日期、方法、状态和裁定须可追溯"
+    "数据来源、页码、原始值、核查日期、方法、状态和裁定须可追溯",
+    "村里专项与核心独立；仅按当届证据认定历史区划、投开票所映射及合并统计单元，不推算、拆分或分摊票数。"
   ],
   "sourceVerification": {
     "policyVersion": "2026-12-11",
@@ -891,5 +916,55 @@
     ],
     "preserveRawObservations": true,
     "missingIsNotZero": true
+  },
+  "villageGeography": {
+    "version": 1,
+    "level": "village",
+    "separateFromCore": true,
+    "excludedElectionTypes": [
+      "village-chief"
+    ],
+    "registry": "sources/village-election-registry.json",
+    "identity": [
+      "nature",
+      "pollingDate",
+      "office",
+      "electorate",
+      "contestId",
+      "historicalCountyId",
+      "historicalTownId",
+      "historicalVillageId",
+      "originalUnitId"
+    ],
+    "statisticsFields": [
+      "registered_voters",
+      "ballots_cast",
+      "valid_votes",
+      "invalid_votes"
+    ],
+    "voteFields": [
+      "candidate_or_party_id",
+      "votes"
+    ],
+    "dimensions": [
+      "village_roster",
+      "village_votes",
+      "village_statistics",
+      "village_boundary",
+      "historical_geography",
+      "precinct_mapping",
+      "reconciliation",
+      "cross_year_comparability"
+    ],
+    "mappingMethods": [
+      "direct_village",
+      "verified_precinct_aggregation",
+      "combined_reporting_unit"
+    ],
+    "historicalGeometryOnly": true,
+    "allowVoteAllocation": false,
+    "unknownDenominator": null,
+    "scopeDiscovery": "county_cycle_or_known_by_election_contest; actual date and ballot scope require evidence",
+    "researchDoesNotCountAsIntake": true
   }
 }
