@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "reference_status": "provisional_expected_districts_pending_original_1994_notice",
   "base_archive": "sources/history-1994-township.json",
-  "base_archive_blob": "dfb4de6622ce50ed2d69ff88e650bebe383bfa9f",
+  "base_archive_blob": "0fd24f10813b383389267d7b2cf9e5fb1d2d8634",
   "expected": 319,
   "with_candidate_returns": 105,
   "missing_complete_candidate_returns": 214,
@@ -2517,10 +2517,14 @@
       "office": "township",
       "status": "missing_complete_candidate_returns",
       "known": [
-        "winner_record"
+        "winner_record",
+        "profile_record",
+        "complete_turnout_profile",
+        "candidate_count"
       ],
       "partial_archive_indices": [
-        92
+        92,
+        235
       ],
       "required": [
         "complete_candidate_roster",
@@ -2533,7 +2537,15 @@
         "district_turnout_profile"
       ],
       "note": "逐字段复核；required为验收字段，不表示每个字段均缺失。",
-      "priority": "full_candidate_returns"
+      "priority": "candidate_roster_and_votes",
+      "accepted_partial_evidence": {
+        "research_pr": 641,
+        "source": "sources/history-expansion/research/20261211-1994-douliu-mayor-turnout/evidence.json",
+        "winner": "楊鎮文",
+        "remaining": "完整候选人名录、逐人票数、号次、正式推荐及当届正式当选公告仍缺",
+        "turnout_review": "original_workbook_table_read_and_arithmetic_closed"
+      },
+      "reviewed_profile_source": "sources/history-expansion/research/20261211-1994-douliu-mayor-turnout/evidence.json"
     },
     {
       "county": "雲林縣",
@@ -5986,9 +5998,9 @@
   "evidence_coverage": {
     "winner_record": 213,
     "winner_vote_record": 20,
-    "profile_record": 65,
-    "complete_turnout_profile": 65,
-    "candidate_count": 66,
+    "profile_record": 66,
+    "complete_turnout_profile": 66,
+    "candidate_count": 67,
     "other_candidate_record": 10,
     "unverified_winner_lead": 1,
     "complete_candidate_roster": 3,
@@ -6074,7 +6086,7 @@
       "source_url": "https://ctrl.chcg.gov.tw/main/main_act3/main.aspx?act_id=413&main_id=30276"
     }
   ],
-  "runtime_asset_blob": "e2c20e487df540672278467924c3430866e69ad3",
+  "runtime_asset_blob": "2dc1eba3e631e38fd70b8ef44ae800da45e01cb9",
   "reconciliation_note": "All six candidate sums equal valid ballots and valid + invalid equals ballots cast; one winner each. No new source vote data entered by this audit. Original source scan not independently re-read. 金峰鄉 1383+159=1542≤2213; one elected candidate, 100% valid votes. No new source votes entered. 2026-12-10: source archive synchronized; reviewed-profile replay validates promoted Jinfeng return without reopening its task.",
   "evidence_reconciliation_report": "reports/1994-township-evidence-reconciliation-20261202.json",
   "changhua_gender_counts_review": {
