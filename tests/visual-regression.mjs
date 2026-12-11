@@ -16,6 +16,10 @@ const desktop={width:1440,height:900},mobile={width:390,height:844};
 const scenarios=[
  {id:'canvas-counties-desktop',viewport:desktop,kind:'free',layer:'county'},
  {id:'canvas-counties-mobile',viewport:mobile,kind:'free',layer:'county'},
+ {id:'canvas-islands-filled-desktop',viewport:desktop,kind:'free',layer:'county',fillIslands:true},
+ {id:'canvas-islands-filled-mobile',viewport:mobile,kind:'free',layer:'county',fillIslands:true},
+ {id:'canvas-kinmen-filled-mobile',viewport:mobile,kind:'free',layer:'county',county:'金门县',fillIslands:true},
+ {id:'canvas-islands-filled-export',viewport:desktop,kind:'free',layer:'county',fillIslands:true,export:true},
  {id:'council-taipei-desktop',viewport:desktop,kind:'free',layer:'council',county:'台北市'},
  {id:'town-kaohsiung-mobile',viewport:mobile,kind:'free',layer:'town',county:'高雄市'},
  {id:'free-overview-mobile',viewport:mobile,kind:'free',layer:'town'},
@@ -51,6 +55,7 @@ async function capture(base,scenario,suffix){
    await page.locator('#categoryFuture').click();
    await page.locator('#'+scenario.layer+'Level').click();
    if(scenario.county)await page.locator('#county').selectOption(scenario.county);
+   if(scenario.fillIslands)await page.evaluate(()=>{for(const [name,id] of [['澎湖县','blue'],['金门县','green'],['连江县','aqua']]){const f=data.counties.find(f=>(f.name||f.county)===name);if(f)state.fills.counties[f.id]=id}state.countyBorderWidth=5;render()});
   }else if(scenario.kind==='early'){
    await page.locator('#categoryHistory').click();
    await page.waitForFunction(()=>window.History2022View?.routeReady({office:'mayor',year:2022}),null,{timeout:60000});
