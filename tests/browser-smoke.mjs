@@ -5233,4 +5233,11 @@ test('Local party legends retain historical winners, use familiar aliases and le
  await page.locator('#historyCounty').selectOption('高雄市');
  await page.waitForFunction(()=>document.querySelectorAll('#trendCharts .trend-scope-card').length>=6);
  for(const graph of await page.locator('#trendCharts .trend-scope-card svg[aria-label*="趋势"]').all())await assertGaps(graph);
+ await page.setViewportSize({width:1440,height:950});
+ await page.locator('#historyOffice').selectOption('legislative');
+ await page.waitForFunction(()=>History2022View.office()==='legislative');
+ await page.locator('#historyElectorate').selectOption('party');await page.locator('#historyCounty').selectOption('台北市');
+ const list=page.locator('#trendCharts svg[aria-label*="旧制席次计算票得票率趋势"]');await list.waitFor({timeout:120000});
+ const listNames=await names(list);assert.ok(listNames.includes('台湾民众党'));assert.ok(listNames.includes('台湾基进'));
+ await assertGaps(list);
 });
