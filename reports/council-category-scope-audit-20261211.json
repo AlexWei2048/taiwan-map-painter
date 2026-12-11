@@ -276,6 +276,15 @@
         "regional",
         "plains",
         "mountain"
+      ],
+      "苗栗县": [
+        "regional",
+        "plains",
+        "mountain"
+      ],
+      "高雄县": [
+        "regional",
+        "mountain"
       ]
     },
     "1998": {
@@ -997,10 +1006,7 @@
     "台北县": "reports/1994-taipei-council-official-results-crosscheck-20261201.json (official complete 12-district 145-candidate 65-seat register, https://web.cec.gov.tw/api/file/8317a10a-0409-43c1-bfa3-c4228101f7a5.pdf); historical bulletin index https://web.cec.gov.tw/tpcec/article/6755; current archival transcription D11 plains, D12 mountain corroborated by cited 1994 district result list. Original register screenshot retrieval failed this round; earlier original transcription retained.",
     "桃园县": "reports/1994-taoyuan-council-scope-evidence-20261202.json (新修桃園縣志地方自治志 pp258–259,263–267; table 6-15 cites county election commission's 桃園縣選務誌 pp209–217; explicitly D11 all-county plains and D12 all-county mountain, all 12 districts). Reused earlier visual transcription, PDF inaccessible through current web tool."
   },
-  "remaining1994": [
-    "苗栗县",
-    "高雄县"
-  ],
+  "remaining1994": [],
   "notes": [
     "1994 苗栗县第8区泰安乡 and 高雄县第8–10区 are currently regional in site; investigate contemporaneous legal electorate separately, no inferred category edits.",
     "2026 uses validated full publication directory; unchanged.",
@@ -1008,9 +1014,9 @@
   ],
   "counts": {
     "1994": {
-      "counties": 23,
+      "counties": 25,
       "absent": 53,
-      "partialCounties": 2
+      "newlyConfirmedHeld": 2
     },
     "1998": {
       "counties": 25,
@@ -1046,17 +1052,10 @@
     "changed": 226,
     "meaning": "county/category pairs, not missing candidate records; no original vote or seat modifications"
   },
-  "remaining1994Categories": {
-    "苗栗县": [
-      "mountain"
-    ],
-    "高雄县": [
-      "mountain"
-    ]
-  },
-  "remaining1994Count": 2,
+  "remaining1994Categories": {},
+  "remaining1994Count": 0,
   "categoryAnomaly1994": {
-    "status": "unresolved",
+    "status": "scope_adjudicated_held_classification_migration_pending",
     "site": "183 January contests, 867 seats, including 819 regional, 22 plains, 26 mountain; Kinmen 16 additional winners with partial returns",
     "officialSummary": "884 elected including 22 plains and 30 mountain; national statistical yearbook gives 883 actual winners, discrepancy unresolved",
     "suspects": [
@@ -1091,7 +1090,7 @@
     ],
     "source": "https://web.cec.gov.tw/api/file/ed28cb00-ced1-4fe4-abf6-0e7c37fee85d.pdf",
     "priorAudit": "reports/1994-kaohsiung-county-counting-crosscheck-20261201.json",
-    "decision": "Four-seat mountain shortfall and later biographies are leads, not sufficient proof of legal electorate in 1994. Obtain contemporaneous nomination/constituency notice; do not reclassify or change seats/votes."
+    "decision": "Under evidence-based policy, both counties held mountain council elections in 1994 with high confidence; the four numbered districts are the leading reclassification candidates, consistent with national category totals. Do not treat the ballots as not-held. Exact contemporary legal constituency notices remain unavailable. Existing candidate results and IDs have not yet been migrated: until separately verified, show missing category data rather than falsely claiming no election or that the results have been fully repaired."
   },
   "followup20261211": {
     "previousHead": "5c123eb8e0a65159c8b5d80495e1942346538692",
@@ -1215,17 +1214,7 @@
     "verification": "本轮实际复算现档县级候选人、当选人、票数与官方独立汇总；台中县与花莲县只关闭额外合设类别是否存在，不提升其他字段。新增来源索引正文与访问限制已保留。没有改动候选人、票数、席次。CI新提交未完成。",
     "sourceLimits": "TaiwanVotes下载目录1994年合设原住民议员仅台北、高雄直辖市；无1994年1月县市平地/山地独立档。中选会在线县市议员目录也未覆盖当年1月；不能以此缺档作为不存在的依据。"
   },
-  "partialVerifiedAbsent": {
-    "1994": {
-      "苗栗县": [
-        "indigenous"
-      ],
-      "高雄县": [
-        "plains",
-        "indigenous"
-      ]
-    }
-  },
+  "partialVerifiedAbsent": {},
   "followup6_20261211": {
     "previousHead": "34d02d9323594215e7439aa1d2abcda6c74e821c",
     "additionalVerifiedAbsent": 5,
@@ -1256,5 +1245,80 @@
     ],
     "sourceLimit": "本轮PDF文字层已读，三份截图接口失败；1994两县原始选区资格公告未取得。三主源缺档不作为否定证据。",
     "verification": "本轮从最新正式档重新复算全省区域819、平地22、山地26当选（不含金门16），与原报告一致。四疑似选区共11位候选人、4席；没有变动候选数据。静态表及报告一致性检查通过；新完整CI待验收。"
+  },
+  "followup7_20261211": {
+    "previousHead": "14b5d37d0c600fd0690d8ef3600c734067cfd919",
+    "additionalVerifiedHeld": 2,
+    "additionalVerifiedAbsent": 0,
+    "scopeReviewedTotal": 264,
+    "confirmedAbsent": 262,
+    "remaining1994Count": 0,
+    "confidence": "high confidence, evidence-based scope adjudication, not same-day primary notice",
+    "sources": [
+      {
+        "url": "https://www.president.gov.tw/Page/294/36980",
+        "locator": "1991-08-02公布，第四十一、四十二条",
+        "finding": "选举当时已有按平地、山地山胞及行政区域划分选区的制度；不能仅凭该法推定各县实际范围"
+      },
+      {
+        "url": "https://web.cec.gov.tw/central/article/18789",
+        "locator": "第13届1994-01-29",
+        "finding": "23县市共884名当选（该总数另有883异文），其中平地22、山地30"
+      },
+      {
+        "url": "https://web.cec.gov.tw/api/file/c43d36c1-b4a3-4d17-80be-640adb722a51.pdf#page=10",
+        "locator": "2005苗栗县选委会第241次会议记录，正文印第8页至9页",
+        "finding": "第8区为山地类别；会议明确追溯历次第8区山地政见会在泰安乡办理。2005范围包含全县，不能直接回填1994具体法律辖界；原文文字层可读，截图失败"
+      },
+      {
+        "url": "https://eebulletin.cec.gov.tw/107/09%E8%8B%97%E6%A0%97%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/%E8%8B%97%E6%A0%97%E7%B8%A3%E7%AC%AC08%E9%81%B8%E5%8D%80.pdf",
+        "locator": "2018第8区第1号黄月娥",
+        "finding": "山地候选人并列第13届议员经历；文本可读，截图失败"
+      },
+      {
+        "url": "https://web.cec.gov.tw/api/file/430dd1a5-aca9-4af1-8610-eb5c444eb1c6.pdf",
+        "locator": "2022第8区第2号黄月娥",
+        "finding": "重复核对第13届任职和山地类别；同一候选人后届履历不视作独立1994原件"
+      },
+      {
+        "url": "https://sp.kcc.gov.tw/parliament/index.asp?p4n=2&pn=4",
+        "locator": "原高雄县议会沿革及第13届名册",
+        "finding": "1950起24平地乡镇与3山地乡划分十区；第13届54名包括张正信、谢瑞民、李玉章"
+      },
+      {
+        "url": "https://web.cec.gov.tw/api/file/9c189408-914c-4f12-9026-2d3b04b533af.pdf",
+        "locator": "1961第5届选区一览表",
+        "finding": "D8茂林、D9桃源、D10三民均注山地，各1席；文字层可读，截图接口失败"
+      },
+      {
+        "url": "https://web.cec.gov.tw/api/file/35a06c4b-3e35-41e8-bd4b-172f34bf8966.pdf",
+        "locator": "2010-04-06新闻稿第1页",
+        "finding": "改制前以三山地乡为基础的山地议员选区制度已实行多年；截图失败"
+      },
+      {
+        "url": "https://web.cec.gov.tw/api/file/f6a78457-6dc7-4e07-a7b9-1b4f992e3ff4.pdf",
+        "locator": "1994原高雄县计票统计表第2页",
+        "finding": "本轮原图目视D8/D9/D10当选及得票，654/749/544；选举人数1452/2864/1638。表未标类别，不是直接证明"
+      }
+    ],
+    "reconciliation": {
+      "archiveBefore": {
+        "regional": 819,
+        "plains": 22,
+        "mountain": 26,
+        "elected": 867,
+        "kinmenPartialElected": 16
+      },
+      "proposedAfterMigration": {
+        "regional": 815,
+        "plains": 22,
+        "mountain": 30,
+        "elected": 867,
+        "kinmenPartialElected": 16
+      },
+      "note": "预测分类调整后合计不变，30山地席与官方吻合；883/884差异另案，不因分类解决"
+    },
+    "limitation": "本批仅裁定存在该类选举；现有4区11人仍归regional，原始档、引用ID、覆盖证据、任务库及地图结果尚需独立迁移与测试。不得把范围核实264/264称为候选资料完整或已部署。",
+    "sourceSelection": "三主源当年1月县议员类别无完整可用目录；采用当届原计票与历届官方沿革、全局席次约束综合裁定，不设置固定来源优先级。"
   }
 }
