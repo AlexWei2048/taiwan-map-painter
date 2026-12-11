@@ -242,6 +242,10 @@
       ],
       "台南市": [
         "regional"
+      ],
+      "南投县": [
+        "regional",
+        "mountain"
       ]
     },
     "1998": {
@@ -966,7 +970,6 @@
   "remaining1994": [
     "苗栗县",
     "台中县",
-    "南投县",
     "云林县",
     "高雄县",
     "屏东县",
@@ -982,8 +985,8 @@
   ],
   "counts": {
     "1994": {
-      "counties": 15,
-      "absent": 36
+      "counties": 16,
+      "absent": 38
     },
     "1998": {
       "counties": 25,
@@ -1027,10 +1030,6 @@
     "台中县": [
       "indigenous"
     ],
-    "南投县": [
-      "plains",
-      "indigenous"
-    ],
     "云林县": [
       "plains",
       "mountain",
@@ -1060,7 +1059,7 @@
       "indigenous"
     ]
   },
-  "remaining1994Count": 19,
+  "remaining1994Count": 17,
   "categoryAnomaly1994": {
     "status": "unresolved",
     "site": "183 January contests, 867 seats, including 819 regional, 22 plains, 26 mountain; Kinmen 16 additional winners with partial returns",
@@ -1167,5 +1166,14 @@
       }
     },
     "verification": "官方历史选区沿革与当届档案区数一致；只裁定范围，原始票数、当选名单等保持不变。新提交的完整测试尚待验收。"
+  },
+  "followup4_20261211": {
+    "previousHead": "8ae8f81d7c721d3410243e6873d7baf91578bb9e",
+    "additionalVerifiedAbsent": 2,
+    "remaining1994Count": 17,
+    "evidence": {
+      "南投县": "《续修南投县志》卷四政事志印72–73、78页，原图存证及SHA256见 sources/history-expansion/research/1994-nantou-council-town-turnout/evidence.json。完整列举1–7选区及表1-57各乡镇区域、山地两种选票，引用1994县选委会选举实录pp290–353；1–5地域、6–7山地。县志合计存在重复计算，既有研究已独立复算；与1994县年报合计360037选举人、275659投票人匹配，不改动原统计。只采用类别范围证据，席次及妇保冲突维持待核。"
+    },
+    "verification": "复核既有影像转录、原始来源定位和县级统计，不将县志席次及妇保冲突视为已解决。CI尚未完成。"
   }
 }
