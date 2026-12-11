@@ -78,6 +78,7 @@ function knownNoTownshipElection(item,conf){
 }
 async function load(){
  if(!selection||panel.hidden)return;
+ hideTrendTooltip();
  const conf=settings(),ys=range(conf),key=trendDataKey(conf),token=++request;
  activeKey=key;renderedKey='';loading=true;models=[];lastRows=[];lastSeries=[];legislativeExport=null;voteShareExport=null;
  $('trendStatus').textContent='正在载入所选范围的历届正式结果…';$('trendCharts').replaceChildren();$('trendCsv').disabled=true;
@@ -117,7 +118,7 @@ function description(conf){
 function exportFile(content,name,mime){const url=URL.createObjectURL(new Blob([content],{type:mime}));const a=node('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),2000)}
 async function chartExport(graph,title,png,context={}){
  const office=context.office||offices[settings().office]||'',name=((context.prefix||'历史趋势')+'-'+office+'-'+title).replace(/[\\/:*?"<>|]/g,'_');
- const copy=graph.cloneNode(true);for(const mark of copy.querySelectorAll('[data-trend-series]')){mark.removeAttribute('opacity');for(const path of mark.querySelectorAll('path'))path.setAttribute('stroke-width','1.4')}copy.setAttribute('xmlns',ns);const full=graph.getAttribute('data-trend-export-viewbox');if(full){copy.setAttribute('viewBox',full);copy.removeAttribute('data-trend-export-viewbox')}
+ const copy=graph.cloneNode(true);for(const described of copy.querySelectorAll('[aria-describedby]'))described.removeAttribute('aria-describedby');for(const mark of copy.querySelectorAll('[data-trend-series]')){mark.removeAttribute('opacity');for(const path of mark.querySelectorAll('path'))path.setAttribute('stroke-width','1.4')}copy.setAttribute('xmlns',ns);const full=graph.getAttribute('data-trend-export-viewbox');if(full){copy.setAttribute('viewBox',full);copy.removeAttribute('data-trend-export-viewbox')}
  // One request per distinct emblem, even when many years share the same logo.
  const logos=new Map();let url;
  try{
@@ -131,6 +132,53 @@ async function chartExport(graph,title,png,context={}){
   if(!png){exportFile(source,name+'.svg','image/svg+xml;charset=utf-8');return}
   const pdf=png==='PDF',blob=await (pdf?window.HistoryExport.pdfBlob(source,width,height):window.HistoryExport.pngBlob(source,width,height));const a=node('a');a.href=URL.createObjectURL(blob);a.download=name+(pdf?'.pdf':'.png');a.click();setTimeout(()=>URL.revokeObjectURL(a.href),10000);
  }catch(e){const status=context.status||$('trendStatus');if(status)status.textContent=e.message||'图表导出失败，请重试。';else if(typeof toast==='function')toast(e.message||'图表导出失败，请重试。')}finally{if(url)URL.revokeObjectURL(url)}
+}
+// One floating card is shared by all charts and never becomes part of SVG exports.
+let trendTooltip=null,trendTooltipPoint=null,trendTooltipPinned=false,trendTooltipTimer=null,trendTooltipSkipFocus=false;
+function hideTrendTooltip(){
+ clearTimeout(trendTooltipTimer);if(trendTooltip)trendTooltip.hidden=true;
+ trendTooltipPoint?.removeAttribute('aria-describedby');trendTooltipPoint=null;trendTooltipPinned=false;
+}
+function deferTrendTooltip(){clearTimeout(trendTooltipTimer);if(!trendTooltipPinned)trendTooltipTimer=setTimeout(hideTrendTooltip,180)}
+function positionTrendTooltip(){
+ if(!trendTooltipPoint?.isConnected){hideTrendTooltip();return}
+ const anchor=trendTooltipPoint.getBoundingClientRect(),box=trendTooltip.getBoundingClientRect(),margin=12;
+ if(anchor.bottom<0||anchor.top>innerHeight){hideTrendTooltip();return}
+ const left=anchor.right+14+box.width<=innerWidth-margin?anchor.right+14:anchor.left-box.width-14;
+ trendTooltip.style.left=Math.max(margin,Math.min(left,innerWidth-box.width-margin))+'px';
+ const minTop=Math.max(margin,Math.min(Math.max(76,trendTooltipPoint.closest('svg')?.getBoundingClientRect().top||margin),innerHeight-box.height-margin));
+ trendTooltip.style.top=Math.max(minTop,Math.min(anchor.top-box.height/3,innerHeight-box.height-margin))+'px';
+}
+function showTrendTooltip(point,row,series,value,{pct,unit='',pinned=false}={}){
+ clearTimeout(trendTooltipTimer);
+ if(!trendTooltip){
+  trendTooltip=node('div','trend-tooltip');trendTooltip.id='historyTrendTooltip';trendTooltip.setAttribute('role','dialog');trendTooltip.setAttribute('aria-label','候选人得票明细');trendTooltip.hidden=true;document.body.append(trendTooltip);
+  trendTooltip.addEventListener('pointerenter',()=>clearTimeout(trendTooltipTimer));trendTooltip.addEventListener('pointerleave',deferTrendTooltip);
+  trendTooltip.addEventListener('focusout',e=>{if(!trendTooltip.contains(e.relatedTarget))deferTrendTooltip()});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!trendTooltip.hidden){const target=trendTooltipPoint,restoreFocus=trendTooltip.contains(document.activeElement);hideTrendTooltip();if(restoreFocus){trendTooltipSkipFocus=true;target?.focus();trendTooltipSkipFocus=false}}});
+  document.addEventListener('pointerdown',e=>{if(!trendTooltip.hidden&&!trendTooltip.contains(e.target)&&e.target!==trendTooltipPoint)hideTrendTooltip()});
+  document.addEventListener('scroll',e=>{if(!trendTooltip.hidden&&!trendTooltip.contains(e.target)){if(trendTooltipPinned)positionTrendTooltip();else hideTrendTooltip()}},true);
+  window.addEventListener('resize',()=>{if(!trendTooltip.hidden)positionTrendTooltip()});
+ }
+ if(trendTooltipPoint!==point){
+  trendTooltipPoint?.removeAttribute('aria-describedby');trendTooltipPoint=point;trendTooltipPinned=false;
+  const entries=series.entries?.(row)||[],header=node('div','trend-tooltip-header'),heading=node('div'),date=node('div','trend-tooltip-date',(row.dates?.join(' / ')||row.label||row.year)+(row.county?' · '+row.county:'')),title=node('strong','trend-tooltip-title',series.name+(entries.length>1?'合计':'')),close=node('button','trend-tooltip-close','×');
+  heading.append(date,title);close.type='button';close.setAttribute('aria-label','关闭候选人明细');close.onclick=hideTrendTooltip;header.append(heading,close);
+  const total=node('div','trend-tooltip-total'),amount=node('strong','',fmt(value,pct)+unit),caption=node('span','',entries.length?entries.length+' 位候选人':'当前届次');total.append(amount,caption);
+  const list=node('div','trend-tooltip-candidates');
+  entries.forEach((candidate,index)=>{
+   const item=node('div','trend-tooltip-candidate'),rank=node('span','trend-tooltip-rank',String(index+1)),identity=node('div','trend-tooltip-identity'),name=node('strong','',candidate.name),affiliation=node('div','trend-tooltip-affiliation'),official=displayParty(candidate.party),actual=candidate.actualParty?displayParty(candidate.actualParty):'';
+   item.style.setProperty('--candidate-color',seatColor(candidate.actualParty||candidate.party));item.dataset.candidateName=candidate.name;
+   affiliation.append(node('span','',official==='无党籍'?'无党籍参选':official));
+   if(actual&&actual!==official){const badge=node('a','trend-tooltip-actual','当时党籍 · '+actual);badge.href=candidate.affiliationSource;badge.target='_blank';badge.rel='noopener noreferrer';affiliation.append(badge)}
+   identity.append(name,affiliation);
+   const result=node('div','trend-tooltip-result');result.append(node('strong','',fmt(candidate.share,true)),node('span','',fmt(candidate.votes)+' 票'));
+   item.append(rank,identity,result);list.append(item);
+  });
+  const footer=node('div','trend-tooltip-footer',entries.length?'按参选身份统计；“当时党籍”注释仅用于候选人色标。':'');
+  trendTooltip.replaceChildren(header,total,...(entries.length?[list,footer]:[]));trendTooltip.style.setProperty('--trend-color',series.color);
+ }
+ trendTooltipPinned=trendTooltipPinned||pinned;trendTooltip.hidden=false;point.setAttribute('aria-describedby',trendTooltip.id);positionTrendTooltip();
 }
 // An HTML readout avoids tiny SVG hit targets and hover-only interactions.
 function trendPointInspector(graph){
@@ -241,11 +289,16 @@ function chart(rows,series,title,{pct=false,stack=false,rank=false,breakOld=fals
  });
  const addPoint=(p,row,s,v)=>{
   const summary=(row.label||row.year)+' '+(row.scopeLabel?row.scopeLabel+' ':'')+s.name+'：'+fmt(v,pct)+(stack&&integer?'席':'')+(row.dates?.length?' · '+row.dates.join(' / '):'');
-  const detail=s.tooltip?.(row)||'';
+  const detail=s.tooltip?.(row)||'',tipOptions={pct,unit:!pct?(title.includes('席次')?'席':integer?'票':''):''};
   const tooltip=detail?(row.label||row.year)+(row.scopeLabel?' · '+row.scopeLabel:'')+(row.dates?.length?' · '+row.dates.join(' / '):'')+'\n'+detail:summary;
-  p.append(svg('title',{},tooltip));
+  if(stack)p.append(svg('title',{},tooltip));
   p.setAttribute('tabindex','0');p.setAttribute('role','button');p.setAttribute('aria-label',tooltip.replaceAll('\n','；'));
-  const click=()=>onPoint?onPoint(row,summary,detail):showYear(row.year,row.county,row.label,summary,detail);p.addEventListener('click',click);p.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();click()}});
+  if(!stack){
+   p.addEventListener('pointerenter',e=>{if(e.pointerType!=='touch'&&innerWidth>600)showTrendTooltip(p,row,s,v,tipOptions)});
+   p.addEventListener('pointerleave',deferTrendTooltip);p.addEventListener('focus',()=>{if(!trendTooltipSkipFocus&&(innerWidth>600||p.matches(':focus-visible')))showTrendTooltip(p,row,s,v,tipOptions)});
+   p.addEventListener('blur',e=>{if(!trendTooltip?.contains(e.relatedTarget))deferTrendTooltip()});
+  }
+  const click=()=>{const result=onPoint?onPoint(row,summary,detail):showYear(row.year,row.county,row.label,summary,detail);if(!stack)showTrendTooltip(p,row,s,v,{...tipOptions,pinned:true});return result};p.addEventListener('click',click);p.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();click()}});
   if(p.hasAttribute('data-trend-seat-label')){p.addEventListener('pointerenter',click);p.addEventListener('focus',click)}
  };
  if(stack){
@@ -285,7 +338,7 @@ function chart(rows,series,title,{pct=false,stack=false,rank=false,breakOld=fals
 
  }
  if(zoomable){
-  function setDomain(next){if(Math.abs(next[0]-domain[0])<1e-8&&Math.abs(next[1]-domain[1])<1e-8)return false;domain=next;drawAxis();for(const update of plotUpdates)update();return true}
+  function setDomain(next){hideTrendTooltip();if(Math.abs(next[0]-domain[0])<1e-8&&Math.abs(next[1]-domain[1])<1e-8)return false;domain=next;drawAxis();for(const update of plotUpdates)update();return true}
   const zoom=(scale,anchor=.5)=>setDomain(T.percentZoomRange(domain,scale,anchor,ceiling));
   g.addEventListener('wheel',e=>{
    if(!e.deltaY||!e.ctrlKey&&!e.metaKey)return;
@@ -326,6 +379,7 @@ function chart(rows,series,title,{pct=false,stack=false,rank=false,breakOld=fals
  }
  if(breakOld){const i=rows.findIndex(r=>!r.oldPartyVote);if(i>0){const xx=(x(i-1)+x(i))/2;g.append(svg('line',{x1:xx,x2:xx,y1:top,y2:bottom,stroke:'#8a938d','stroke-dasharray':'4 4'}),svg('text',{x:xx+4,y:top-7,'font-size':10},'2008制度改革'))}}
  function setVisible(name,visible){
+  hideTrendTooltip();
   const scope=g.closest('[data-trend-series-scope]')||g.closest('#trendCharts')||g;
   const names=name?[name]:[...new Set([...scope.querySelectorAll('[data-trend-legend][role=checkbox]')].map(i=>i.getAttribute('data-trend-legend')))];for(const x of names)visible?hiddenSeries.delete(x):hiddenSeries.add(x);
   for(const mark of scope.querySelectorAll('[data-trend-series]'))if(!name||mark.getAttribute('data-trend-series')===name){if(visible)mark.removeAttribute('display');else mark.setAttribute('display','none')}
@@ -707,8 +761,8 @@ function partySeries(rows,listMode=false,allLegislativeParties=false,retainDemoc
  const totals=new Map();for(const r of rows)for(const [p,v] of Object.entries(r.parties||{}))totals.set(p,(totals.get(p)||0)+v);
  const meta=new Map();for(const r of rows)for(const [p,m] of Object.entries(r.partyMeta||{}))meta.set(p,m);
  const sorted=[...totals].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0],'zh')).map(x=>x[0]),groups=voteHistory?T.voteShareTrendGroups(rows,voteHistory):listMode?T.partyListTrendGroups(rows,retainDemocraticAlliance):null,top=allLegislativeParties?T.legislativeSeatTrendParties(rows):groups?groups.individual:sorted.slice(0,7),rest=allLegislativeParties?[]:groups?groups.other:sorted.slice(7);
- const series=top.map(p=>({name:displayParty(meta.get(p)?.label||p),color:(allLegislativeParties||voteHistory?seatColor:listMode?listColor:color)(meta.get(p)?.party||p),get:r=>T.partyTrendValue(r,p),tooltip:r=>r.candidateDetails?T.candidateTrendTooltip(r,p):'',party:p}));
- if(rest.length)series.push({name:'其他政党',color:color('其他政党'),get:r=>T.partyTrendValue(r,'',rest),tooltip:r=>r.candidateDetails?rest.map(p=>T.candidateTrendTooltip(r,p)).filter(Boolean).join('\n'):'',parties:rest});
+ const series=top.map(p=>({name:displayParty(meta.get(p)?.label||p),color:(allLegislativeParties||voteHistory?seatColor:listMode?listColor:color)(meta.get(p)?.party||p),get:r=>T.partyTrendValue(r,p),tooltip:r=>r.candidateDetails?T.candidateTrendTooltip(r,p):'',party:p,entries:r=>T.candidateTrendEntries(r,p,{office:settings().office})}));
+ if(rest.length)series.push({name:'其他政党',color:color('其他政党'),get:r=>T.partyTrendValue(r,'',rest),tooltip:r=>r.candidateDetails?rest.map(p=>T.candidateTrendTooltip(r,p)).filter(Boolean).join('\n'):'',parties:rest,entries:r=>T.candidateTrendEntries(r,rest,{office:settings().office})});
  return series;
 }
 function applicableTrendRows(rows){return rows.filter(r=>r.status!=='na')}
@@ -1020,6 +1074,7 @@ let trendMapGeneration=0;
 
 function render(){
  if(!panel||panel.hidden||loading||!models.length||!selection)return;
+ hideTrendTooltip();
  const conf=settings(),effective=T.trendEffectiveSelection(conf),anchor=History2022View.snapshot?.();
  if(['legislative','council'].includes(conf.office)){const out=$('trendCharts');out.replaceChildren();renderLegislative(conf,anchor,out);addParliamentBatchExport(out,conf);return}
  legislativeExport=null;voteShareExport=null;

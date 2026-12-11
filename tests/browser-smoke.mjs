@@ -5262,3 +5262,30 @@ test('Vote-share legends include parties above one percent without elected seats
  const download=page.waitForEvent('download');await chart.locator('..').getByRole('button',{name:'SVG',exact:true}).click();
  assert.match(await readFile(await (await download).path(),'utf8'),/新党/);
 });
+
+
+test('Candidate hover cards distinguish verified historical affiliations and preserve independent totals',async t=>{
+ const page=await pageFor(t,{width:1440,height:950});
+ await openHistory2022Fixture(page);await page.locator('#historyScale').selectOption('town');await page.locator('#historyCounty').selectOption('台北市');await page.locator('#categoryAnalysis').click();
+ const chart=page.locator('#trendCharts svg[aria-label*="候选人票得票率趋势"]');await chart.waitFor({timeout:120000});
+ const point=chart.locator('[data-trend-series="无党籍"] circle[data-trend-year="2022"]');await point.scrollIntoViewIfNeeded();await point.hover();
+ const tip=page.locator('#historyTrendTooltip');await tip.waitFor({state:'visible'});
+ assert.equal(await point.locator('title').count(),0,'No duplicate native tooltip');
+ assert.match(await tip.textContent(),/无党籍合计/);assert.equal(await tip.locator('[data-candidate-name]').count(),6);
+ const huang=tip.locator('[data-candidate-name="黄珊珊"]');assert.match(await huang.textContent(),/无党籍参选/);assert.match(await huang.textContent(),/当时党籍 · 亲民党/);assert.match(await huang.textContent(),/342,141 票/);
+ const expected=await page.evaluate(()=>predictionParty('亲民党').color.toLowerCase());
+ assert.equal(await huang.evaluate(n=>n.style.getPropertyValue('--candidate-color').toLowerCase()),expected);
+ assert.ok((await tip.locator('[data-candidate-name]').evaluateAll(ns=>ns.slice(1).map(n=>n.style.getPropertyValue('--candidate-color')))).every(c=>c==='#000000'));
+ await tip.hover();await page.waitForTimeout(250);assert.ok(await tip.isVisible());
+ const bounds=await tip.boundingBox();assert.ok(bounds.x>=12&&bounds.y>=12&&bounds.x+bounds.width<=1440-11&&bounds.y+bounds.height<=950-11);
+ await tip.screenshot({path:'artifacts/browser-regression/candidate-card-taipei-2022.png'});
+ await page.keyboard.press('Escape');await tip.waitFor({state:'hidden'});
+ await point.focus();await tip.waitFor({state:'visible'});await page.keyboard.press('Escape');await tip.waitFor({state:'hidden'});
+ await point.click();await tip.waitFor({state:'visible'});await page.mouse.wheel(0,30);await page.waitForTimeout(250);assert.ok(await tip.isVisible(),'Pinned card survives readout layout changes and small scrolls');await tip.getByRole('button',{name:'关闭候选人明细'}).click();await tip.waitFor({state:'hidden'});
+ await page.setViewportSize({width:390,height:844});await point.evaluate(n=>n.scrollIntoView({block:'center',inline:'center'}));await point.click();await tip.waitFor({state:'visible'});
+ const mobile=await tip.boundingBox();assert.ok(mobile.x>=11&&mobile.x+mobile.width<=379&&mobile.y>=11&&mobile.y+mobile.height<=833);
+ await page.screenshot({path:'artifacts/browser-regression/candidate-card-mobile.png'});
+ await tip.getByRole('button',{name:'关闭候选人明细'}).click();
+ const download=page.waitForEvent('download');await chart.locator('..').getByRole('button',{name:'SVG',exact:true}).click();const svg=await readFile(await (await download).path(),'utf8');assert.doesNotMatch(svg,/historyTrendTooltip|trend-tooltip-candidate/);
+ assert.ok(await chart.locator('[data-trend-series="无党籍"]').count());
+});
