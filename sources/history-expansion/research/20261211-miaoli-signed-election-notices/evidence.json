@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "status": "research-only-pending-main-review",
+  "main": "fbd20cd7107e2d3ba815d7d085dc77781d576786",
+  "reviewed": "2026-12-11",
+  "sourceReview": {
+    "primary": {
+      "NCCU": {
+        "status": "unchecked"
+      },
+      "TaiwanVotes": {
+        "status": "unchecked"
+      },
+      "CEC": {
+        "status": "record",
+        "scope": "县选委会签章选举／登记公告，非当选公告"
+      }
+    },
+    "adjudication": "采用发布机关签章原件核实行政字段。未将同机关会议纪要或镜像算成独立来源。"
+  },
+  "contests": [
+    {
+      "id": "by:township:2020-03-21:苗栗县:南庄鄉",
+      "taskId": "by:township:2020-03-21:苗栗县:南庄鄉#primary-source",
+      "historicCounty": "苗栗縣",
+      "town": "南庄鄉",
+      "term": 18,
+      "office": "township",
+      "nature": "by-election",
+      "candidateId": null,
+      "electionNotice": {
+        "issuer": "苗栗縣選舉委員會",
+        "issueDate": "2020-02-10",
+        "number": "苗縣選一字第1093150021號",
+        "article": "https://web.cec.gov.tw/mlec/article/30577",
+        "url": "https://web.cec.gov.tw/api/file/874a2f24-0d4a-4819-bb39-29c61f48507c.pdf#page=1",
+        "sha256": "c452f336e457553fc1aedb5b579583bec0a1b6f6dc8dcfe96165d968a22a2f15",
+        "fixture": "n.pdf",
+        "pdfPage": 1,
+        "sourceStatus": "record",
+        "visualCheck": "signature-and-seal; printed page 1"
+      },
+      "registrationNotice": {
+        "issuer": "苗栗縣選舉委員會",
+        "issueDate": "2020-02-12",
+        "number": "苗縣選一字第1093150022號",
+        "article": "https://web.cec.gov.tw/mlec/article/51749",
+        "url": "https://web.cec.gov.tw/api/file/523bbc7e-bed9-428e-aed1-9957c53d4504.pdf#page=1",
+        "sha256": "695636a32d569d30a9477a44cbb27c9c5a724b79c653e91a9f1369ee169e8ede",
+        "fixture": "nd.pdf",
+        "pdfPage": 1,
+        "sourceStatus": "record",
+        "visualCheck": "signature-and-seal; printed page 1"
+      },
+      "fields": [
+        {
+          "field": "electionNotice.issueDate",
+          "old": null,
+          "new": "2020-02-10",
+          "document": "electionNotice"
+        },
+        {
+          "field": "electionNotice.number",
+          "old": null,
+          "new": "苗縣選一字第1093150021號",
+          "document": "electionNotice"
+        },
+        {
+          "field": "legalScopeText",
+          "old": null,
+          "new": "苗栗縣南庄鄉",
+          "document": "electionNotice",
+          "note": "公告选区表为该乡，不认证地图边界；现库已有乡名标签"
+        },
+        {
+          "field": "seats",
+          "old": 1,
+          "new": 1,
+          "document": "electionNotice",
+          "note": "核证，非新增"
+        },
+        {
+          "field": "date",
+          "old": "2020-03-21",
+          "new": "2020-03-21",
+          "document": "electionNotice",
+          "note": "核证，非新增"
+        },
+        {
+          "field": "registrationNotice.issueDate",
+          "old": null,
+          "new": "2020-02-12",
+          "document": "registrationNotice"
+        },
+        {
+          "field": "registrationNotice.number",
+          "old": null,
+          "new": "苗縣選一字第1093150022號",
+          "document": "registrationNotice"
+        },
+        {
+          "field": "registrationPeriod",
+          "old": null,
+          "new": {
+            "start": "2020-02-16",
+            "end": "2020-02-18",
+            "days": 3
+          },
+          "document": "registrationNotice",
+          "note": "既有监委会议叙述为实际受理，本项原件为法定公告时段，不混同"
+        }
+      ],
+      "remain": "当选公告签章原件、四项原始票数统计仍待查；铜锣3号性别与正式推荐亦不从登记程序推断。"
+    },
+    {
+      "id": "by:township:2020-05-16:苗栗县:銅鑼鄉",
+      "taskId": "by:township:2020-05-16:苗栗县:銅鑼鄉#primary-source",
+      "historicCounty": "苗栗縣",
+      "town": "銅鑼鄉",
+      "term": 18,
+      "office": "township",
+      "nature": "by-election",
+      "candidateId": null,
+      "electionNotice": {
+        "issuer": "苗栗縣選舉委員會",
+        "issueDate": "2020-04-06",
+        "number": "苗縣選一字第1093150078號",
+        "article": "https://web.cec.gov.tw/mlec/article/51761",
+        "url": "https://web.cec.gov.tw/api/file/c690e03a-11e8-4339-afed-46ceff39f69b.pdf#page=1",
+        "sha256": "71a341ab778c8d37f6e0c2a74e735e5ac06bbbffbe74c46b4351b0b818ec9df4",
+        "fixture": "t.pdf",
+        "pdfPage": 1,
+        "sourceStatus": "record",
+        "visualCheck": "signature-and-seal; printed page 1"
+      },
+      "registrationNotice": {
+        "issuer": "苗栗縣選舉委員會",
+        "issueDate": "2020-04-08",
+        "number": "苗縣選一字第1093150079號",
+        "article": "https://web.cec.gov.tw/mlec/article/51762",
+        "url": "https://web.cec.gov.tw/api/file/36f3a4c8-05ed-4ad6-a65d-a29ab1d2e419.pdf#page=1",
+        "sha256": "dff9c854e8e155c2b19edc8cccd19370e104b6fb31409cb05979d58b1c90d832",
+        "fixture": "td.pdf",
+        "pdfPage": 1,
+        "sourceStatus": "record",
+        "visualCheck": "signature-and-seal; printed page 1"
+      },
+      "fields": [
+        {
+          "field": "electionNotice.issueDate",
+          "old": null,
+          "new": "2020-04-06",
+          "document": "electionNotice"
+        },
+        {
+          "field": "electionNotice.number",
+          "old": null,
+          "new": "苗縣選一字第1093150078號",
+          "document": "electionNotice"
+        },
+        {
+          "field": "legalScopeText",
+          "old": null,
+          "new": "苗栗縣銅鑼鄉",
+          "document": "electionNotice",
+          "note": "公告选区表为该乡，不认证地图边界；现库已有乡名标签"
+        },
+        {
+          "field": "seats",
+          "old": 1,
+          "new": 1,
+          "document": "electionNotice",
+          "note": "核证，非新增"
+        },
+        {
+          "field": "date",
+          "old": "2020-05-16",
+          "new": "2020-05-16",
+          "document": "electionNotice",
+          "note": "核证，非新增"
+        },
+        {
+          "field": "registrationNotice.issueDate",
+          "old": null,
+          "new": "2020-04-08",
+          "document": "registrationNotice"
+        },
+        {
+          "field": "registrationNotice.number",
+          "old": null,
+          "new": "苗縣選一字第1093150079號",
+          "document": "registrationNotice"
+        },
+        {
+          "field": "registrationPeriod",
+          "old": null,
+          "new": {
+            "start": "2020-04-12",
+            "end": "2020-04-14",
+            "days": 3
+          },
+          "document": "registrationNotice",
+          "note": "既有监委会议叙述为实际受理，本项原件为法定公告时段，不混同"
+        }
+      ],
+      "remain": "当选公告签章原件、四项原始票数统计仍待查；铜锣3号性别与正式推荐亦不从登记程序推断。"
+    }
+  ]
+}
