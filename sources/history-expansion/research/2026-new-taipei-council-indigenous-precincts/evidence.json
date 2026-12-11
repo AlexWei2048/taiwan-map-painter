@@ -1,0 +1,164 @@
+{
+  "election_date": "2026-11-28",
+  "county_raw": "新北市",
+  "office": "council",
+  "electorate": [
+    "plains",
+    "mountain"
+  ],
+  "nature": "regular",
+  "base_main": "d171abc65ddc3a3fe0cb1d971a6dc190b9a6c110",
+  "sources": {
+    "precincts": {
+      "url": "https://web.cec.gov.tw/api/file/06d7e2a5-708a-461b-9c35-80338112d001.pdf",
+      "sha256": "81a8d94c3a263ecd4c726cfd01deac0a910b7d40cad6918b6ffb916b0d104313",
+      "physical_pages": [
+        293,
+        694
+      ]
+    },
+    "villages": {
+      "url": "https://web.cec.gov.tw/api/file/42a69eb4-8ea0-45c1-a0d3-46a7738b7747.pdf",
+      "sha256": "fef62eb9b31db940b6957a047493c1f3918f0e9509de0f511f46a969b0b294ee",
+      "physical_pages": [
+        119,
+        282
+      ]
+    }
+  },
+  "previous_pr_675_station_codes": [
+    "2460",
+    "2461",
+    "2462",
+    "2463",
+    "2464",
+    "2465",
+    "2466"
+  ],
+  "new_rows": 5442,
+  "new_candidate_cells": 35373,
+  "new_core_statistics_cells": 21768,
+  "new_combined_precinct_rows": 71,
+  "official_reporting_units_verified": 2121,
+  "official_town_totals_verified": 58,
+  "districts": {
+    "council:65000:12": {
+      "ballot_order": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "candidates": {
+        "3": {
+          "id": "council:65000:12:001",
+          "name": "楊春妹",
+          "votes": 5097
+        },
+        "6": {
+          "id": "council:65000:12:002",
+          "name": "吳國譽 La‧Is‧Amid",
+          "votes": 1979
+        },
+        "7": {
+          "id": "council:65000:12:003",
+          "name": "蘇錦雄 Paylang‧Caya",
+          "votes": 2785
+        },
+        "2": {
+          "id": "council:65000:12:004",
+          "name": "吳建智咖啡哥",
+          "votes": 615
+        },
+        "5": {
+          "id": "council:65000:12:005",
+          "name": "宋雨蓁 Nikar‧Falong",
+          "votes": 3085
+        },
+        "1": {
+          "id": "council:65000:12:006",
+          "name": "忠仁‧達祿斯",
+          "votes": 1093
+        },
+        "4": {
+          "id": "council:65000:12:007",
+          "name": "連祐崧",
+          "votes": 321
+        }
+      },
+      "official_rows": 2728,
+      "new_rows": 2721,
+      "district_original_stats": {
+        "valid_votes": 14975,
+        "invalid_votes": 344,
+        "ballots_cast": 15319,
+        "issued_not_cast": 11,
+        "issued_ballots": 15330,
+        "unused_ballots": 16293,
+        "registered_voters": 31623
+      }
+    },
+    "council:65000:13": {
+      "ballot_order": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "candidates": {
+        "6": {
+          "id": "council:65000:13:001",
+          "name": "何應明",
+          "votes": 2319
+        },
+        "2": {
+          "id": "council:65000:13:002",
+          "name": "布落‧馬信",
+          "votes": 1657
+        },
+        "5": {
+          "id": "council:65000:13:003",
+          "name": "林啟明",
+          "votes": 182
+        },
+        "4": {
+          "id": "council:65000:13:004",
+          "name": "馬見 Lahuy‧Ipin",
+          "votes": 2727
+        },
+        "3": {
+          "id": "council:65000:13:005",
+          "name": "王珍珍",
+          "votes": 144
+        },
+        "1": {
+          "id": "council:65000:13:006",
+          "name": "羅美菁",
+          "votes": 948
+        }
+      },
+      "official_rows": 2728,
+      "new_rows": 2721,
+      "district_original_stats": {
+        "valid_votes": 7977,
+        "invalid_votes": 216,
+        "ballots_cast": 8193,
+        "issued_not_cast": 7,
+        "issued_ballots": 8200,
+        "unused_ballots": 6811,
+        "registered_voters": 15011
+      }
+    }
+  },
+  "scope_note": "Original ballot reporting scopes. Keep combinations intact; adjacent single rows are not whole-village returns where the same village is also in a merged scope. Do not allocate by venue or geography.",
+  "source_review": {
+    "cec": "record; local official Table 3 and Table 4 reconciled",
+    "nccu": "unchecked for this fine grain",
+    "taiwanvotes": "unchecked for this fine grain"
+  }
+}
