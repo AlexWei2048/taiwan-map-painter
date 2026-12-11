@@ -8,6 +8,7 @@ let zoomClipId=0;const hiddenTrendSeries=new Set();
 let panel=null,request=0,summaryCache=window.HistoryQueryCache.createCache(12),models=[],baselineModels=new Map(),activeKey='',selection=null,renderedKey='',loading=false,closed=true,lastRows=[],lastSeries=[],lastTitle='',legislativeExport=null,voteShareExport=null,selectedYears=new Set(),knownYears=[];
 const norm=v=>simplify(String(v||'')).replaceAll('臺','台').replace(/^中国台湾少数民族党$/,'中国台湾原住民党');
  const legislativeTrendCache=T.createLegislativeTrendCache({normalize:norm,buildList:(year,snapshot)=>HistoryLegislativeParty.build(year,snapshot)});
+const correctCandidateName=value=>window.CandidateNameNormalization?.correct(value)??String(value??'');
 const fmt=(v,pct=false)=>Number.isFinite(v)?pct?v.toFixed(2)+'%':v.toLocaleString('zh-CN',{maximumFractionDigits:2}):'—';
 const node=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n};
 const svg=(tag,attrs={},text)=>{const n=document.createElementNS(ns,tag);for(const [k,v] of Object.entries(attrs))n.setAttribute(k,v);if(text!==undefined)n.textContent=text;return n};
@@ -166,16 +167,15 @@ function showTrendTooltip(point,row,series,value,{pct,unit='',pinned=false}={}){
   heading.append(date,title);close.type='button';close.setAttribute('aria-label','关闭候选人明细');close.onclick=hideTrendTooltip;header.append(heading,close);
   const total=node('div','trend-tooltip-total'),amount=node('strong','',fmt(value,pct)+unit),caption=node('span','',entries.length?entries.length+' 位候选人':'当前届次');total.append(amount,caption);
   const list=node('div','trend-tooltip-candidates');
-  entries.forEach((candidate,index)=>{
-   const item=node('div','trend-tooltip-candidate'),rank=node('span','trend-tooltip-rank',String(index+1)),identity=node('div','trend-tooltip-identity'),name=node('strong','',candidate.name),affiliation=node('div','trend-tooltip-affiliation'),official=displayParty(candidate.party),actual=candidate.actualParty?displayParty(candidate.actualParty):'';
-   item.style.setProperty('--candidate-color',seatColor(candidate.actualParty||candidate.party));item.dataset.candidateName=candidate.name;
-   affiliation.append(node('span','',official==='无党籍'?'无党籍参选':official));
-   if(actual&&actual!==official){const badge=node('a','trend-tooltip-actual','当时党籍 · '+actual);badge.href=candidate.affiliationSource;badge.target='_blank';badge.rel='noopener noreferrer';affiliation.append(badge)}
+  entries.forEach(candidate=>{
+   const item=node('div','trend-tooltip-candidate'),identity=node('div','trend-tooltip-identity'),name=node('strong','',correctCandidateName(candidate.name)),affiliation=node('div','trend-tooltip-affiliation'),official=displayParty(candidate.party);
+   item.style.setProperty('--candidate-color',seatColor(candidate.party));item.dataset.candidateName=correctCandidateName(candidate.name);
+   affiliation.append(node('span','',official));
    identity.append(name,affiliation);
    const result=node('div','trend-tooltip-result');result.append(node('strong','',fmt(candidate.share,true)),node('span','',fmt(candidate.votes)+' 票'));
-   item.append(rank,identity,result);list.append(item);
+   item.append(identity,result);list.append(item);
   });
-  const footer=node('div','trend-tooltip-footer',entries.length?'按参选身份统计；“当时党籍”注释仅用于候选人色标。':'');
+  const footer=node('div','trend-tooltip-footer',entries.length?'按当届正式参选身份统计。':'');
   trendTooltip.replaceChildren(header,total,...(entries.length?[list,footer]:[]));trendTooltip.style.setProperty('--trend-color',series.color);
  }
  trendTooltipPinned=trendTooltipPinned||pinned;trendTooltip.hidden=false;point.setAttribute('aria-describedby',trendTooltip.id);positionTrendTooltip();
@@ -761,8 +761,8 @@ function partySeries(rows,listMode=false,allLegislativeParties=false,retainDemoc
  const totals=new Map();for(const r of rows)for(const [p,v] of Object.entries(r.parties||{}))totals.set(p,(totals.get(p)||0)+v);
  const meta=new Map();for(const r of rows)for(const [p,m] of Object.entries(r.partyMeta||{}))meta.set(p,m);
  const sorted=[...totals].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0],'zh')).map(x=>x[0]),groups=voteHistory?T.voteShareTrendGroups(rows,voteHistory):listMode?T.partyListTrendGroups(rows,retainDemocraticAlliance):null,top=allLegislativeParties?T.legislativeSeatTrendParties(rows):groups?groups.individual:sorted.slice(0,7),rest=allLegislativeParties?[]:groups?groups.other:sorted.slice(7);
- const series=top.map(p=>({name:displayParty(meta.get(p)?.label||p),color:(allLegislativeParties||voteHistory?seatColor:listMode?listColor:color)(meta.get(p)?.party||p),get:r=>T.partyTrendValue(r,p),tooltip:r=>r.candidateDetails?T.candidateTrendTooltip(r,p):'',party:p,entries:r=>T.candidateTrendEntries(r,p,{office:settings().office})}));
- if(rest.length)series.push({name:'其他政党',color:color('其他政党'),get:r=>T.partyTrendValue(r,'',rest),tooltip:r=>r.candidateDetails?rest.map(p=>T.candidateTrendTooltip(r,p)).filter(Boolean).join('\n'):'',parties:rest,entries:r=>T.candidateTrendEntries(r,rest,{office:settings().office})});
+ const series=top.map(p=>({name:displayParty(meta.get(p)?.label||p),color:(allLegislativeParties||voteHistory?seatColor:listMode?listColor:color)(meta.get(p)?.party||p),get:r=>T.partyTrendValue(r,p),tooltip:r=>r.candidateDetails?correctCandidateName(T.candidateTrendTooltip(r,p)):'',party:p,entries:r=>T.candidateTrendEntries(r,p,{office:settings().office})}));
+ if(rest.length)series.push({name:'其他政党',color:color('其他政党'),get:r=>T.partyTrendValue(r,'',rest),tooltip:r=>r.candidateDetails?correctCandidateName(rest.map(p=>T.candidateTrendTooltip(r,p)).filter(Boolean).join('\n')):'',parties:rest,entries:r=>T.candidateTrendEntries(r,rest,{office:settings().office})});
  return series;
 }
 function applicableTrendRows(rows){return rows.filter(r=>r.status!=='na')}

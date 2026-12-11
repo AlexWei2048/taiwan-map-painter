@@ -2,7 +2,9 @@
 const comparisonEmbedded=window.parent!==window&&new URLSearchParams(location.search).get('compareCard')==='1';
 if(comparisonEmbedded)document.documentElement.classList.add('comparison-embedded');
 const $=s=>document.getElementById(s),NS='http://www.w3.org/2000/svg',KEY='island-palette-v1';
-const simplify=OpenCC.Converter({from:'t',to:'cn'});
+const rawSimplify=OpenCC.Converter({from:'t',to:'cn'});
+// Apply only documented proper-name exceptions, leaving all other text to OpenCC.
+const simplify=value=>window.CandidateNameNormalization?.convert(value,rawSimplify)??rawSimplify(String(value??''));
 const mainlandTerms=value=>{const text=String(value??'').replaceAll('平地原住民族','平地少数民族').replaceAll('山地原住民族','山地少数民族').replaceAll('原住民族','少数民族').replaceAll('平地原住民','平地少数民族').replaceAll('山地原住民','山地少数民族').replaceAll('原住民','少数民族').replaceAll('立委','立法机构民代').replaceAll('115年','2026年');return typeof XinhuaWording!=='undefined'?XinhuaWording.normalize(text):text};
 const isIndependentParty=name=>{const s=simplify(String(name??'')).trim().replace(/^[“「](.*)[”」]$/,'$1').replace(/\s+/g,'');return /^(?:无党籍|無黨籍|无党派|無黨派)(?:(?:[（(](?:连署|連署|未经政党推荐|未經政黨推薦)[）)])|(?:及|或)(?:未经政党推荐|未經政黨推薦))?$/.test(s)||/^(?:连署|連署|未经政党推荐|未經政黨推薦|NONP)$/i.test(s)};
 // Presets are static. Normalize once per distinct input, not once per preset per render.

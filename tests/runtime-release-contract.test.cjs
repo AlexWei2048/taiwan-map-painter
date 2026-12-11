@@ -84,7 +84,11 @@ test('Regression workflow cancels superseded runs and waits for the performance 
  const workflow=read('.github/workflows/checks.yml');
  assert.match(workflow,/concurrency:\s*\n\s*group: \$\{\{ github\.workflow \}\}-\$\{\{ github\.ref \}\}\s*\n\s*cancel-in-progress: true/);
  const performance=workflow.slice(workflow.indexOf('  performance:'));
- assert.match(performance,/npx playwright install --with-deps chromium/);
+ // Both jobs run on ubuntu-24.04 and must use the same Chromium install path.
+ const browser=workflow.slice(workflow.indexOf('  browser:'),workflow.indexOf('  compatibility:'));
+ assert.match(browser,/run: npx playwright install chromium\s*\n/);
+ assert.match(performance,/run: npx playwright install chromium\s*\n/);
+ assert.doesNotMatch(performance,/playwright install --with-deps chromium/);
  assert.match(performance,/curl -fsS http:\/\/127\.0\.0\.1:8765\/ >\/dev\/null\s*\n\s*MAP_PERF_REPEAT/);
 });
 
