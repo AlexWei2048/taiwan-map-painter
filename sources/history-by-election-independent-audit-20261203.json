@@ -156,7 +156,7 @@
         "invalid": 1
       },
       "status": "separate re-election evidence; excluded from by-election catalog and completeness denominator",
-      "note": "原当选无效导致重行选举；不作为缺额补选。91+1=92，26+65=91；投票率25.92%。性别、政党及原件待核。 2026-12-08：#450 正式结果清册及开票统计表可读正文复核；截图及独立公告附件本轮未取得，沿用研究原件指纹。金门日报核派及交接报道支持两人均非现任。单独保留重行选举，不纳入补选分母或覆盖2005。",
+      "note": "原当选无效导致重行选举；不作为缺额补选。91+1=92，26+65=91；投票率25.92%。性别、政党及原件待核。 2026-12-08：#450 正式结果清册及开票统计表可读正文复核；截图及独立公告附件本轮未取得，沿用研究原件指纹。金门日报核派及交接报道支持两人均非现任。单独保留重行选举，不纳入补选分母或覆盖2005。 2026-12-11：验收#636；主聊天复阅三份官方PDF文字层，保留概况表原印19.41%与分所表25.92%并裁定后者；独立公告明示重行选举及全乡一席。原图截图失败，原始字节哈希沿用研究，未独立重算。候选票及原四项统计不变。",
       "previousResultSource": "https://www.kmdn.gov.tw/1117/1271/1272/137545/h",
       "countSource": "https://web.cec.gov.tw/api/file/c41de3cd-79b7-4329-84d4-b1f7b848a9d0.pdf#page=1",
       "evidenceReport": "sources/history-expansion/research/2006-wuqiu-township-re-election/evidence.json",
@@ -187,7 +187,30 @@
           "invalidVotes": 1,
           "turnoutPrinted": "31.32%"
         }
-      ]
+      ],
+      "turnoutAdjudication": {
+        "status": "adjudicated",
+        "value": 25.92,
+        "rawOverviewPercent": 19.41,
+        "rawCountPercent": 25.92,
+        "population": 474,
+        "registeredVoters": 355,
+        "ballotsCast": 92,
+        "overviewSource": "https://web.cec.gov.tw/api/file/248bc1e6-28d1-4c22-b5bc-2ca3526e949d.pdf#page=1",
+        "countSource": "https://web.cec.gov.tw/api/file/c41de3cd-79b7-4329-84d4-b1f7b848a9d0.pdf#page=1",
+        "reason": "投票率以选举人数355为分母，92/355=25.92%；92/474=19.41%与人口分母吻合，但不推断原表实际公式。",
+        "evidenceReport": "sources/history-expansion/research/20261211-wuqiu-rerun-turnout-discrepancy/wu-evidence.json"
+      },
+      "electionNotice": {
+        "date": "2006-11-15",
+        "documentNumber": "金選一字第0952650250號",
+        "source": "https://web.cec.gov.tw/api/file/179582d0-d6ad-4610-aea0-52888323532f.pdf#page=1",
+        "kind": "re-election",
+        "seats": 1,
+        "districtScopeOriginal": "烏坵鄉該鄉行政區域為選舉區",
+        "pollDate": "2006-12-23"
+      },
+      "followupEvidenceReport": "sources/history-expansion/research/20261211-wuqiu-rerun-turnout-discrepancy/wu-evidence.json"
     }
   ]
 }
