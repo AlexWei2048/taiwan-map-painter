@@ -1,0 +1,31 @@
+{
+  "id": "2026-taitung-regular-polling-assignments-20261212",
+  "status": "research_completed_pending_project_review",
+  "mainReviewBase": "a13371fae53302877dc90fe0152c255946a3a474",
+  "scope": {
+    "electionDate": "2026-11-28",
+    "electionType": "regular",
+    "county": "臺東縣",
+    "countyCode": "10014",
+    "offices": ["mayor", "council", "township"],
+    "fields": ["polling_station_code", "official_village_assignment", "official_neighborhood_assignment", "printed_mountain_assignment_exception"],
+    "covers": {"towns": 16, "stations": 236, "villageLabels": 139, "wholeVillageRows": 68, "explicitNeighborhoods": 1527, "mountainExceptionRows": 2},
+    "excluded": ["票数、投票统计、行政边界几何、村里长与乡镇市民代表数据"]
+  },
+  "linkedBackfillTasks": [
+    {"id": "5714da455625b072d1a239c4", "office": "mayor", "disposition": "attach_nominal_geography_evidence_only_do_not_close"},
+    {"id": "bef7a43dd43521a918dd8917", "office": "council", "disposition": "attach_nominal_geography_evidence_only_do_not_close"},
+    {"id": "f5a476cb9613944a07a6fd7f", "office": "township", "disposition": "attach_nominal_geography_evidence_only_do_not_close"}
+  ],
+  "sourceReview": {
+    "primary": {
+      "cec": {"status": "record", "authority": "臺東縣選舉委員會", "issuedAt": "2026-08-27", "noticeId": "東選一字第1153150076號", "article": "https://web.cec.gov.tw/ttec/article/63966", "notice": "https://web.cec.gov.tw/api/file/056551f8-f9ad-43ac-86aa-eb7188ac28a2.pdf", "noticeSha256": "7d58732a780e32a08855d509db69ab53527ca9342109e6bdd68f92c80a110286", "attachment": "https://web.cec.gov.tw/api/file/3b6c9596-ff9a-4d9f-8167-39b17f5b2e8d.pdf", "attachmentSha256": "bb039cbd624cb4ae108eda7adde0fb4c7a13378860c85b5aaadb345fc25bf610", "pages": "物理页 2–11"},
+      "nccu": {"status": "unchecked"},
+      "taiwanvotes": {"status": "unchecked"}
+    },
+    "adjudication": "原始设所公告的辖区与场所地址分别保留；仅采信公告口径，不据此重分票数。已查的旧通用页面 /ttec/article/1805 文件内题为2016年选举，不是本届修订版。"
+  },
+  "sourceScopeVersion": "2026-08-27 public signed notice roster, later versions and final ballot tables unverified",
+  "validation": ["236个连续且唯一的所号", "16乡镇市、139个乡镇内唯一村里", "68整村里保留原文；71分所村里的1527个显式邻号从1到各自上限无缺无重", "2个山地选民注记在一般范围之外但在同村邻号并集之内，独立记录", "4页关键版式人工复核"],
+  "open": ["复查投票日前修正公告、各票种实际逐所票表与辖区", "尚未取得确切当届边界或村里官方编码，不从名称推断", "不将单源核验标成三源一致"]
+}
