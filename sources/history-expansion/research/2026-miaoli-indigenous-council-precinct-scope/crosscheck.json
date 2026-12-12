@@ -1,0 +1,38 @@
+{
+  "stations": 508,
+  "ballot_station_rows": 1016,
+  "towns": 18,
+  "source_rows": 669,
+  "classification": {
+    "plains": {
+      "one_printed_village_label": 307,
+      "zero_electorate_no_listed_scope": 179,
+      "multiple_printed_village_labels": 21,
+      "zero_electorate_with_listed_scope": 1
+    },
+    "mountain": {
+      "one_printed_village_label": 282,
+      "zero_electorate_no_listed_scope": 206,
+      "multiple_printed_village_labels": 18,
+      "review_required": 2
+    }
+  },
+  "issues": [
+    {
+      "station": "0253",
+      "town": "後龍鎮",
+      "ballot": "mountain",
+      "scope_present": false,
+      "unresolved_cells": false
+    },
+    {
+      "station": "0258",
+      "town": "後龍鎮",
+      "ballot": "mountain",
+      "scope_present": false,
+      "unresolved_cells": false
+    }
+  ],
+  "source_sha256": "d6eb41b9c8cfa16d492c33ef76769198697c260518ee055660e58148f093fee3",
+  "stats_sha256": "6c4ab1e4976e668d4d4007865e08c8956299f4b877d3ca3f293e9edab31a12e4"
+}
