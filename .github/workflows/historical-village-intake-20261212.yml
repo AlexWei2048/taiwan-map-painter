@@ -8,6 +8,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  actions: read
 concurrency:
   group: village-historical-intake-20261212
   cancel-in-progress: false
@@ -25,8 +26,22 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Recover official ZIP files already downloaded by the first run
+        uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          name: historical-village-source-and-audit
+          run-id: 48945024163
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: recovered-village-history
       - name: Download and validate versioned official source
-        run: python scripts/build_historical_villages.py
+        run: |
+          mkdir -p artifacts/village-history-intake
+          for d in 2023-09-28 2024-09-28; do
+            f="recovered-village-history/artifacts/village-history-intake/$d.zip"
+            if test -f "$f"; then cp "$f" artifacts/village-history-intake/; fi
+          done
+          python scripts/build_historical_villages.py --reuse-archives
       - name: Verify source units and date-aware matching
         run: |
           node --test tests/village-election-core.test.cjs tests/village-evaluation.test.cjs

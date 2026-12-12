@@ -61,11 +61,22 @@ def convert(raw, entry):
         if item.file_size > 800 * 1024 * 1024:
             raise ValueError("oversize shapefile member")
         return archive.read(item)
-    prj = member(".prj").decode("ascii", errors="replace").upper()
-    if not ("GEOGCS" in prj or "GEOGCRS" in prj) or "PROJCS" in prj or "PROJCRS" in prj:
-        raise ValueError("expected geographic coordinate system")
-    if not any(k in prj for k in ("TWD97","TAIWAN","WGS_1984","WGS 84","3824")):
-        raise ValueError("unexpected geographic datum: "+prj[:200])
+    # The official 1120928 archive has no PRJ. Its supplying dataset explicitly
+    # specifies TWD97 geographic coordinates; accept this named official archive
+    # for display only after every record passes longitude/latitude bounds checks.
+    # Do not invent a PRJ or apply this exception to unrelated archives.
+    prj_present = shp[:-4].lower()+".prj" in lookup
+    if prj_present:
+        prj = member(".prj").decode("ascii", errors="replace").upper()
+        if not ("GEOGCS" in prj or "GEOGCRS" in prj) or "PROJCS" in prj or "PROJCRS" in prj:
+            raise ValueError("expected geographic coordinate system")
+        if not any(k in prj for k in ("TWD97","TAIWAN","WGS_1984","WGS 84","3824")):
+            raise ValueError("unexpected geographic datum: "+prj[:200])
+        coordinate_evidence = {"prjPresent":True,"wkt":prj}
+    elif date=="2023-09-28" and entry["portal"]=="https://data.gov.tw/dataset/130549" and entry["source"].endswith("F9B46555-ABB3-4BEF-AD32-1F7717E24207/download"):
+        coordinate_evidence = {"prjPresent":False,"declaredCRS":"TWD97 geographic (EPSG:3824)","source":entry["portal"],"verification":"official dataset metadata plus per-record coordinate bounds; no embedded PRJ"}
+    else:
+        raise ValueError("missing projection metadata for unreviewed archive")
     cpg = lookup.get(shp[:-4].lower()+".cpg")
     enc = archive.read(cpg).decode("ascii").strip() if cpg else "utf-8"
     enc = {"65001":"utf-8","950":"cp950","BIG5":"cp950"}.get(enc.upper(),enc)
@@ -139,7 +150,7 @@ def convert(raw, entry):
           "archiveMember":shp,"count":len(info),"sourceRecords":len(records),"countyFiles":files,
           "countyCounts":{c:len(x) for c,x in rows.items()},"townCount":len({x[0] for x in info.values()}),
           "unnamedRecords":unnamed,"displayOmittedParts":offmap,"simplification":modes,
-          "electionDateIdentity":"unverified"}
+          "electionDateIdentity":"unverified","coordinateEvidence":coordinate_evidence}
     save(out/"metadata.json",meta)
     return meta
 
@@ -147,6 +158,7 @@ def main():
     ap=argparse.ArgumentParser()
     ap.add_argument("--archive-dir",default="artifacts/village-history-intake")
     ap.add_argument("--date",action="append",choices=["2023-09-28","2024-09-28"])
+    ap.add_argument("--reuse-archives",action="store_true")
     args=ap.parse_args()
     output=ROOT/args.archive_dir
     output.mkdir(parents=True,exist_ok=True)
@@ -158,13 +170,18 @@ def main():
         if args.date and entry["date"] not in args.date: continue
         record={"date":entry["date"],"source":entry["source"],"checkedAt":datetime.now(timezone.utc).isoformat()}
         try:
-            raw=acquire(entry["source"],output/(entry["date"]+".zip"))
+            target=output/(entry["date"]+".zip")
+            raw=target.read_bytes() if args.reuse_archives and target.is_file() else acquire(entry["source"],target)
+            record.update(archiveAcquired=True,sha256=hashlib.sha256(raw).hexdigest(),archiveBytes=len(raw))
+            if not zipfile.is_zipfile(io.BytesIO(raw)): raise ValueError("cached source is not ZIP")
+            record["shapefileMembers"]=[n for n in zipfile.ZipFile(io.BytesIO(raw)).namelist() if n.lower().endswith(".shp")]
             meta=convert(raw,entry)
             versions[meta["version"]]=meta
             record.update(status="imported_reference",sha256=meta["sha256"],count=meta["count"],archiveMember=meta["archiveMember"])
             entry["status"]="imported_reference"
         except Exception as ex:
-            record.update(status="unavailable_or_invalid",error=str(ex)[:1000])
+            record.update(status="downloaded_quarantined" if record.get("archiveAcquired") else "download_failed",error=str(ex)[:1000])
+            if record.get("archiveAcquired"): entry["status"]="downloaded_quarantined"
         attempts.append(record)
         print(json.dumps(record,ensure_ascii=False),flush=True)
     (output/"attempts.json").write_text(json.dumps(attempts,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
