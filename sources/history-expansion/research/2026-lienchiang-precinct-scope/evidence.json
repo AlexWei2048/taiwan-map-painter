@@ -1,0 +1,187 @@
+{
+  "schemaVersion": 1,
+  "electionDate": "2026-11-28",
+  "countyCode": "09007",
+  "countyOfficial": "連江縣",
+  "offices": [
+    "mayor",
+    "council",
+    "township"
+  ],
+  "scope": "official_bulletin_precinct_assignment_only",
+  "source": {
+    "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/115%E5%B9%B4/22%E9%80%A3%E6%B1%9F%E7%B8%A3/115%E5%B9%B4%E9%80%A3%E6%B1%9F%E7%B8%A3-%E7%AC%AC%E4%BA%8C%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1.pdf#page=5",
+    "pdfPage": 5,
+    "sha256": "18a6fcb6921aab5c5354ba1f3835c425ed8df37c198c5d69fe8a5b7a14fe14ca"
+  },
+  "secondarySource": "https://www.dongyin.gov.tw/Chhtml/Detail/2618?mcid=114532",
+  "differences": [
+    {
+      "station": "0002",
+      "field": "venue",
+      "bulletin": "國立馬祖高級中學禮堂",
+      "newspaper": "國立馬祖高級中學體育館",
+      "status": "unresolved_venue_label_only"
+    },
+    {
+      "station": "0004",
+      "field": "villageSpelling",
+      "bulletin": "福沃村",
+      "newspaper": "福澳村",
+      "status": "keep_bulletin_spelling"
+    },
+    {
+      "station": "0008",
+      "field": "villageSpelling",
+      "bulletin": "后沃村",
+      "newspaper": "后澳村",
+      "status": "keep_bulletin_spelling"
+    },
+    {
+      "station": "0010",
+      "field": "villageSpelling",
+      "bulletin": "田沃村",
+      "newspaper": "田澳村",
+      "status": "keep_bulletin_spelling"
+    }
+  ],
+  "precincts": [
+    {
+      "station": "0001",
+      "town": "南竿鄉",
+      "scopeAsPrinted": "介壽村(1-6鄰)",
+      "members": [
+        "介壽村"
+      ],
+      "neighborhoodRange": [
+        1,
+        6
+      ],
+      "unitType": "part_of_village"
+    },
+    {
+      "station": "0002",
+      "town": "南竿鄉",
+      "scopeAsPrinted": "介壽村(7-16鄰)",
+      "members": [
+        "介壽村"
+      ],
+      "neighborhoodRange": [
+        7,
+        16
+      ],
+      "unitType": "part_of_village"
+    },
+    {
+      "station": "0003",
+      "town": "南竿鄉",
+      "scopeAsPrinted": "復興村",
+      "members": [
+        "復興村"
+      ],
+      "neighborhoodRange": null,
+      "unitType": "single_village"
+    },
+    {
+      "station": "0004",
+      "town": "南竿鄉",
+      "scopeAsPrinted": "福沃村",
+      "members": [
+        "福沃村"
+      ],
+      "neighborhoodRange": null,
+      "unitType": "single_village"
+    },
+    {
+      "station": "0005",
+      "town": "南竿鄉",
+      "scopeAsPrinted": "清水村",
+      "members": [
+        "清水村"
+      ],
+      "neighborhoodRange": null,
+      "unitType": "single_village"
+    },
+    {
+      "station": "0006",
+      "town": "南竿鄉",
+      "scopeAsPrinted": "珠螺村、馬祖村、四維村",
+      "members": [
+        "珠螺村",
+        "馬祖村",
+        "四維村"
+      ],
+      "neighborhoodRange": null,
+      "unitType": "joint_villages_no_split"
+    },
+    {
+      "station": "0007",
+      "town": "南竿鄉",
+      "scopeAsPrinted": "仁愛村、津沙村",
+      "members": [
+        "仁愛村",
+        "津沙村"
+      ],
+      "neighborhoodRange": null,
+      "unitType": "joint_villages_no_split"
+    },
+    {
+      "station": "0008",
+      "town": "北竿鄉",
+      "scopeAsPrinted": "塘岐村、后沃村",
+      "members": [
+        "塘岐村",
+        "后沃村"
+      ],
+      "neighborhoodRange": null,
+      "unitType": "joint_villages_no_split"
+    },
+    {
+      "station": "0009",
+      "town": "北竿鄉",
+      "scopeAsPrinted": "坂里村、白沙村、芹壁村、橋仔村",
+      "members": [
+        "坂里村",
+        "白沙村",
+        "芹壁村",
+        "橋仔村"
+      ],
+      "neighborhoodRange": null,
+      "unitType": "joint_villages_no_split"
+    },
+    {
+      "station": "0010",
+      "town": "莒光鄉",
+      "scopeAsPrinted": "青帆村、田沃村、西坵村",
+      "members": [
+        "青帆村",
+        "田沃村",
+        "西坵村"
+      ],
+      "neighborhoodRange": null,
+      "unitType": "joint_villages_no_split"
+    },
+    {
+      "station": "0011",
+      "town": "莒光鄉",
+      "scopeAsPrinted": "大坪村、福正村",
+      "members": [
+        "大坪村",
+        "福正村"
+      ],
+      "neighborhoodRange": null,
+      "unitType": "joint_villages_no_split"
+    },
+    {
+      "station": "0012",
+      "town": "東引鄉",
+      "scopeAsPrinted": "中柳村、樂華村",
+      "members": [
+        "中柳村",
+        "樂華村"
+      ],
+      "neighborhoodRange": null,
+      "unitType": "joint_villages_no_split"
+    }
+  ]
+}
