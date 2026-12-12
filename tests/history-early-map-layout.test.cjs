@@ -14,11 +14,12 @@ test('1989 provincial geographic extent is the 21 regional counties in the sourc
  assert.equal(W.earlyGeographicFeatures(all,rows,{office:'provincial-council',county:'台北市',normalize}).length,0);
  assert.equal(W.earlyGeographicFeatures(all,rows,{office:'provincial-council',county:'台北县',normalize}).length,1);
 });
-test('insets follow historical geographic scope and disappear for scoped offshore maps',()=>{
+test('insets follow historical geographic scope and retain frames for scoped offshore maps',()=>{
  const fs=[f('台北县'),f('澎湖县','澎湖县',[30,50,40,60])],frames=[{name:'澎湖',county:'澎湖县',box:[20,45,50,65]},{name:'金门',county:'金门县',box:[-10,0,0,10]},{name:'乌坵',town:'乌坵乡',box:[-15,0,-10,10]}];
  assert.deepEqual(W.earlyMapFrames(fs,frames).map(f=>f.name),['澎湖']);
  assert.deepEqual(W.earlyMapFrames([...fs,f('金门县')],frames).map(f=>f.name),['澎湖','金门','乌坵']);
- assert.deepEqual(W.earlyMapFrames(fs,frames,'澎湖县'),[]);
+ assert.deepEqual(W.earlyMapFrames(fs,frames,'澎湖县'),[{name:'澎湖县',county:'澎湖县',box:[29.5,49.5,40.5,60.5]}]);
+ assert.deepEqual(W.earlyMapFrames(fs,frames,'台北县'),[]);
  assert.deepEqual(W.earlyMapBounds(fs,W.earlyMapFrames(fs,frames)),[0,0,50,65]);
 });
 

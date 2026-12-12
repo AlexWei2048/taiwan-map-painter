@@ -9,8 +9,8 @@ const route=(office,year,county='')=>'#/history/'+office+'/'+year+(county?'/'+en
 test('Village atlas desktop: geography, results, statistics, zoom, downloads and parent-layer return',{timeout:90000},async t=>{
  const p=await page(t,route('president',2024,'台北市'));await p.locator('#villageMap path[data-unit]').first().waitFor();assert.equal(await p.locator('#villageMap path[data-unit]').count(),456);
  const locked=await p.evaluateHandle(()=>HistoryVillages.getData());
- await p.selectOption('#historyCounty','village-town:63000010');assert.ok(await p.evaluate(prior=>prior===HistoryVillages.getData(),locked));await p.locator('#villageMap path[data-unit]').first().waitFor();assert.equal(await p.locator('#villageMap path[data-unit]').count(),33);await p.locator('#villageMap path[data-unit]').first().focus();await p.keyboard.press('Enter');await p.locator('#villageDetail table').first().waitFor();assert.match(await p.locator('#villageDetail').innerText(),/正式当选/);
- const point=await p.locator('#villageMap path[data-unit]').first().evaluate(path=>{const f=HistoryVillages.getData().matches.get(path.dataset.unit),v=new DOMPoint(...f.labelAnchor).matrixTransform(path.getScreenCTM());return{x:v.x,y:v.y}});await p.mouse.click(point.x,point.y);assert.match(await p.locator('#villageDetail').innerText(),/庄敬里/);
+ await p.selectOption('#historyCounty','village-town:63000010');assert.ok(await p.evaluate(prior=>prior===HistoryVillages.getData(),locked));await p.locator('#villageMap path[data-unit]').first().waitFor();assert.equal(await p.locator('#villageMap path[data-unit]').count(),33);await p.locator('#villageMap path[data-unit]').first().focus();await p.keyboard.press('Enter');if(await p.locator('#historyResultDialog').evaluate(d=>d.open))await p.locator('#closeHistoryResult').click();await p.locator('#villageDetail table').first().waitFor();assert.match(await p.locator('#villageDetail').innerText(),/正式当选/);
+ const point=await p.locator('#villageMap path[data-unit]').first().evaluate(path=>{const f=HistoryVillages.getData().matches.get(path.dataset.unit),v=new DOMPoint(...f.labelAnchor).matrixTransform(path.getScreenCTM());return{x:v.x,y:v.y}});await p.mouse.click(point.x,point.y);await p.locator('#historyResultDialog[open]').waitFor();await p.locator('#closeHistoryResult').click();assert.match(await p.locator('#villageDetail').innerText(),/庄敬里/);
  const vb=await p.locator('#villageMap').getAttribute('viewBox');await p.getByRole('button',{name:'＋ 放大',exact:true}).click();assert.notEqual(await p.locator('#villageMap').getAttribute('viewBox'),vb);await p.getByRole('button',{name:'复位',exact:true}).click();assert.equal(await p.locator('#villageMap').getAttribute('viewBox'),vb);
  await p.selectOption('#villageMetric','turnout');assert.match(await p.locator('#villageMap').getAttribute('aria-label'),/参考地图/);
  const svg=p.waitForEvent('download');await p.getByRole('button',{name:'导出 SVG',exact:true}).click();const file=await svg;assert.match(file.suggestedFilename(),/\.svg$/);await file.saveAs('artifacts/village-browser/taipei.svg');
@@ -21,12 +21,14 @@ test('Village atlas desktop: geography, results, statistics, zoom, downloads and
 });
 test('Village offshore combined units remain unsplit, and missing years never show a fabricated map',{timeout:90000},async t=>{
  const p=await page(t,route('president',2024,'连江县'));const combined=await p.locator('#villageUnitFilter option').evaluateAll(os=>os.find(o=>o.textContent.includes('复兴村、福沃村'))?.value);assert.ok(combined);await p.selectOption('#villageUnitFilter',combined);await p.locator('#villageCoverage').waitFor();assert.equal(await p.locator('#villageMap').count(),0);assert.match(await p.locator('#villageWorkspace').innerText(),/合并统计单元/);
- await p.click('#villageView-results');assert.equal(await p.locator('#villageWorkspace tbody tr:not(.history-district-divider)').count(),3);await p.selectOption('#historyYear','2012');await p.getByText('该年份／选举类别的村里资料尚未收录或核实。',{exact:false}).waitFor();assert.equal(await p.locator('#villageMap').count(),0);
+ await p.click('#villageView-results');assert.equal(await p.locator('#villageWorkspace tbody tr:not(.history-district-divider)').count(),3);await p.selectOption('#historyYear','2012');await p.getByText('该年份／选举类别的村里资料尚未收录或核实。',{exact:false}).waitFor();assert.equal(await p.locator('#villageMap').count(),0);assert.equal(await p.locator('#villageWorkspace').getByRole('button',{name:'数据完整度',exact:true}).count(),1);assert.equal(await p.locator('.village-scope-trail #villageCoverageOpen').isVisible(),true);
 });
 test('Village observation restores source unit, disconnected historical comparisons and mobile exports',{timeout:90000},async t=>{
- const p=await page(t,route('president',2024,'台北市'),{width:390,height:844});await p.selectOption('#historyCounty','village-town:63000010');const id=await p.locator('#villageUnitFilter option').nth(1).getAttribute('value');await p.selectOption('#villageUnitFilter',id);await p.click('#villageView-trends');await p.locator('svg[aria-label*=历届政党]').waitFor();assert.equal(await p.locator('#villageWorkspace svg polyline,#villageWorkspace svg path').count(),0);assert.match(await p.locator('#villageWorkspace').innerText(),/待核，不连接/);
+ const p=await page(t,route('president',2024,'台北市'),{width:390,height:844});await p.selectOption('#historyCounty','village-town:63000010');const id=await p.locator('#villageUnitFilter option').nth(1).getAttribute('value');await p.selectOption('#villageUnitFilter',id);await p.click('#villageView-trends');await p.locator('svg[aria-label*=历届政党]').waitFor();assert.equal(await p.locator('#villageResultsSection svg polyline,#villageResultsSection svg path').count(),0);assert.match(await p.locator('#villageWorkspace').innerText(),/待核，不连接/);
  await p.click('#categoryAnalysis');await p.locator('#villageCoverage').waitFor();assert.equal(await p.locator('#villageUnitFilter').inputValue(),id);assert.ok(await p.locator('#villageWorkspace').isVisible());assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),true);await p.screenshot({path:'artifacts/village-browser/mobile-observation.png',fullPage:true});
- await p.click('#villageView-map');const png=p.waitForEvent('download');await p.getByRole('button',{name:'导出 PNG',exact:true}).click();assert.match((await png).suggestedFilename(),/\.png$/);await p.screenshot({path:'artifacts/village-browser/mobile-map.png',fullPage:true});
+ assert.equal(await p.getByRole('button',{name:'导出 PNG',exact:true}).count(),1);assert.equal(await p.getByRole('button',{name:'导出图表 PNG',exact:true}).count(),1);
+ const chartPng=p.waitForEvent('download');await p.getByRole('button',{name:'导出图表 PNG',exact:true}).click();assert.match((await chartPng).suggestedFilename(),/村里历届对比\.png$/);
+ await p.click('#villageView-map');const png=p.waitForEvent('download');await p.getByRole('button',{name:'导出 PNG',exact:true}).click();const filename=(await png).suggestedFilename();assert.match(filename,/\.png$/);assert.doesNotMatch(filename,/村里历届对比/);await p.screenshot({path:'artifacts/village-browser/mobile-map.png',fullPage:true});
  const hash=await p.evaluate(()=>location.hash);assert.match(hash,/villageUnit=/);await p.reload();await p.locator('#villageCoverage').waitFor();assert.equal(await p.locator('#villageUnitFilter').inputValue(),id);
 });
 test('Village legislative four ballots preserve zero-electorate units and same-party aggregation',{timeout:90000},async t=>{
@@ -39,7 +41,7 @@ test('Village 2022 mayor rerun keeps December polling date, explicit station sou
  assert.match(await p.locator('#villageCoverage').innerText(),/84 个单村里/);
  const unit=await p.locator('#villageUnitFilter option').nth(1).getAttribute('value');
  await p.selectOption('#historyCounty','');await p.waitForFunction(()=>HistoryVillages.getData()?.shards.length===22);await p.selectOption('#villageUnitFilter',unit);
- await p.locator('#villageMap path[data-unit]').first().focus();await p.keyboard.press('Enter');assert.match(await p.locator('#villageDetail').innerText(),/2022-12-18/);assert.match(await p.locator('#villageDetail').innerText(),/原件未列，待核/);assert.match(await p.locator('#villageDetail a').getAttribute('href'),/prof.csv$/);
+ await p.locator('#villageMap path[data-unit]').first().focus();await p.keyboard.press('Enter');if(await p.locator('#historyResultDialog').evaluate(d=>d.open))await p.locator('#closeHistoryResult').click();assert.match(await p.locator('#villageDetail').innerText(),/2022-12-18/);assert.match(await p.locator('#villageDetail').innerText(),/原件未列，待核/);assert.match(await p.locator('#villageDetail a').getAttribute('href'),/prof.csv$/);
  const download=p.waitForEvent('download');await p.getByRole('button',{name:'导出当前范围 CSV',exact:true}).click();const d=await download;await d.saveAs('artifacts/village-browser/chiayi-rerun.csv');const text=await readFile('artifacts/village-browser/chiayi-rerun.csv','utf8');assert.match(text,/选举日期/);assert.match(text,/2022-12-18/);assert.doesNotMatch(text,/2022-11-26/);
  await p.screenshot({path:'artifacts/village-browser/chiayi-rerun.png',fullPage:true});
 });
@@ -51,7 +53,7 @@ test('Village 2026 mayor intake labels partial coverage, original sources, new v
  const town=await p.locator('#historyCounty option').evaluateAll(os=>os.find(o=>o.value.startsWith('village-town:')&&o.textContent==='林口区')?.value);assert.ok(town);await p.selectOption('#historyCounty',town);await p.locator('#villageCoverage').waitFor();
  assert.equal(await p.locator('#villageUnitFilter option').count(),22);
  const unit=await p.locator('#villageUnitFilter option').evaluateAll(os=>os.find(o=>o.textContent==='新林里')?.value);assert.ok(unit);await p.selectOption('#villageUnitFilter',unit);
- await p.locator('#villageMap path[data-unit]').first().focus();await p.keyboard.press('Enter');assert.match(await p.locator('#villageDetail a').getAttribute('href'),/web.cec.gov.tw\/api\/file\/.+\.pdf/);assert.match(await p.locator('#villageDetail').innerText(),/选委会当届原始票表/);
+ await p.locator('#villageMap path[data-unit]').first().focus();await p.keyboard.press('Enter');if(await p.locator('#historyResultDialog').evaluate(d=>d.open))await p.locator('#closeHistoryResult').click();assert.match(await p.locator('#villageDetail a').getAttribute('href'),/web.cec.gov.tw\/api\/file\/.+\.pdf/);assert.match(await p.locator('#villageDetail').innerText(),/选委会当届原始票表/);
  await p.screenshot({path:'artifacts/village-browser/new-taipei-2026.png',fullPage:true});
  await p.selectOption('#historyCounty','金门县');await p.waitForFunction(()=>HistoryVillages.getData()?.units.length===37);assert.match(await p.locator('#villageCoverage').innerText(),/37 个单村里/);
  await p.selectOption('#historyCounty','台北市');await p.getByText('当前县市：台北市。',{exact:false}).waitFor();assert.equal(await p.locator('#villageMap').count(),0);assert.match(await p.locator('#villageWorkspace').innerText(),/县市长（仅新北市、金门(?:县)?）/);
@@ -71,6 +73,8 @@ test('Village atlas scope labels follow county, township and village with linked
 
 test('Village coverage links the actual date, archived units and separate by-election queue',async t=>{
  const p=await page(t,route('mayor',2026,'金门县'),{width:390,height:844});
+ assert.equal(await p.locator('#villageWorkspace').getByRole('button',{name:'数据完整度',exact:true}).count(),1);
+ assert.equal(await p.locator('#villageResultsSection #villageCoverageOpen').count(),1);
  await p.click('#villageCoverageOpen');await p.locator('.village-audit-table tbody button').first().waitFor();
  assert.equal(await p.inputValue('#villageAuditYear'),'2026');
  await p.fill('#coverageCountyFilter','金门');
@@ -112,7 +116,7 @@ test('Village selected detail clears on election changes and restores a linked u
  const p=await page(t,route('president',2024,'台北市'));
  await p.selectOption('#historyCounty','village-town:63000010');
  const first=p.locator('#villageMap path[data-unit]').first();
- await first.focus();await p.keyboard.press('Enter');
+ await first.focus();await p.keyboard.press('Enter');if(await p.locator('#historyResultDialog').evaluate(d=>d.open))await p.locator('#closeHistoryResult').click();
  await p.locator('#villageDetail table').first().waitFor();
  await p.selectOption('#historyYear','2020');
  await p.waitForFunction(()=>HistoryVillages.getData()?.d.year===2020);
@@ -134,7 +138,7 @@ test('Village detail and result list share election marks, exports identify offi
  const p=await page(t,route('president',2024,'台北市'));
  await p.selectOption('#historyCounty','village-town:63000010');
  const item=p.locator('#villageMap path[data-unit]').first();
- await item.focus();await p.keyboard.press('Enter');
+ await item.focus();await p.keyboard.press('Enter');if(await p.locator('#historyResultDialog').evaluate(d=>d.open))await p.locator('#closeHistoryResult').click();
  await p.locator('#villageDetail img[alt=当选]').waitFor();
  assert.equal(await p.locator('#villageDetail img[alt=当选]').count(),1);
  assert.doesNotMatch(await p.locator('#villageDetail').innerText(),/未当选/);
@@ -185,8 +189,8 @@ test('Village scope navigation, keyboard map movement and rerendered controls re
  await p.keyboard.press('=');assert.notEqual(await g.getAttribute('viewBox'),base);
  await p.keyboard.press('Home');assert.equal(await g.getAttribute('viewBox'),base);
  const item=g.locator('path[data-unit]').first();assert.equal(await item.getAttribute('role'),'button');
- await item.focus();await p.keyboard.press('Enter');
- const dot=p.locator('#villageDetail .village-party-dot').first();
+ await item.focus();await p.keyboard.press('Enter');if(await p.locator('#historyResultDialog').evaluate(d=>d.open))await p.locator('#closeHistoryResult').click();
+ const dot=p.locator('#villageDetail .village-result-party img,#villageDetail .village-party-dot').first();
  assert.ok((await dot.boundingBox()).width>=9);
  const unit=await item.getAttribute('data-unit');
  await p.selectOption('#villageUnitFilter',unit);
@@ -195,4 +199,39 @@ test('Village scope navigation, keyboard map movement and rerendered controls re
  await p.setViewportSize({width:390,height:844});
  assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth),390);
  await p.screenshot({path:'artifacts/village-browser/accessible-controls-mobile.png',fullPage:true});
+});
+
+test('Village historical snapshot is selected by actual polling date and used for map and export',{timeout:90000},async t=>{
+ const p=await page(t,route('president',2024,'高雄市'));
+ await p.locator('#villageBoundaryVersion').waitFor();
+ assert.match(await p.locator('#villageBoundaryVersion').innerText(),/历史参考边界 2023-09-28/);
+ assert.match(await p.locator('#villageBoundaryVersion').innerText(),/美浓区、那玛夏区/);
+ const prior=await p.evaluate(()=>{const d=HistoryVillages.getData(),u=d.units.find(u=>u.town==='盐埕区'&&u.name==='慈爱里');return {date:d.geometryByCounty.get('64000').date,unit:u.id,feature:d.matches.get(u.id)?.id,path:d.matches.get(u.id)?.d}});
+ assert.equal(prior.date,'2023-09-28');assert.equal(prior.feature,'64000010002');
+ assert.equal(await p.locator('#villageMap path[data-unit]').count(),890);
+ const path=JSON.parse(await readFile('assets/village-history/2023-09-28/64000.json','utf8')).find(f=>f.id===prior.feature).d;
+ assert.equal(prior.path,path);assert.equal(await p.locator('#villageMap path[data-unit="'+prior.unit+'"]').getAttribute('d'),path);
+ assert.match(await p.evaluate(()=>HistoryVillages.preparedSvg()),/历史参考边界 2023-09-28/);
+ const csv=p.waitForEvent('download');await p.getByRole('button',{name:'导出当前范围 CSV',exact:true}).click();
+ const file=await csv;await file.saveAs('artifacts/village-browser/kaohsiung-historical.csv');
+ assert.match(await readFile('artifacts/village-browser/kaohsiung-historical.csv','utf8'),/历史参考边界 2023-09-28/);
+ await p.screenshot({path:'artifacts/village-browser/kaohsiung-2024-historical.png',fullPage:true});
+ await p.selectOption('#historyYear','2020');await p.waitForFunction(()=>HistoryVillages.getData()?.d.year===2020);
+ assert.match(await p.locator('#villageBoundaryVersion').innerText(),/现行参考边界 2026-11-26/);
+});
+
+test('Village map stays above default candidate results and drills county then town then opens shared result dialog',{timeout:90000},async t=>{
+ const p=await page(t,route('president',2024));
+ assert.equal(await p.locator('#villageView-results').getAttribute('aria-pressed'),'true');
+ assert.ok(await p.locator('#villageMap').isVisible());assert.ok(await p.locator('.village-grouped-table').isVisible());
+ assert.ok((await p.locator('#villageResultsSection').boundingBox()).y>(await p.locator('#villageMap').boundingBox()).y);
+ const insets=await p.locator('#villageMap [data-inset-county]').evaluateAll(n=>n.map(x=>x.getAttribute('data-inset-county')));assert.ok(['澎湖县','金门县','连江县'].every(c=>insets.includes(c)));
+ const id=await p.evaluate(()=>HistoryVillages.getData().units.find(u=>u.county==='台北市'&&u.townCode==='63000010').id);
+ await p.locator('#villageMap path[data-unit="'+id+'"]').evaluate(n=>n.dispatchEvent(new MouseEvent('click',{bubbles:true})));await p.waitForFunction(()=>HistoryVillages.getData()?.units.every(u=>u.county==='台北市'));
+ assert.equal(await p.locator('#historyResultDialog').evaluate(d=>d.open),false);
+ await p.locator('#villageMap path[data-unit="'+id+'"]').evaluate(n=>n.dispatchEvent(new MouseEvent('click',{bubbles:true})));await p.waitForFunction(()=>HistoryVillages.getState().town==='63000010');
+ assert.equal(await p.locator('#historyResultDialog').evaluate(d=>d.open),false);
+ await p.locator('#villageMap path[data-unit="'+id+'"]').evaluate(n=>n.dispatchEvent(new MouseEvent('click',{bubbles:true})));await p.locator('#historyResultDialog[open]').waitFor();
+ assert.match(await p.locator('#historyDialogTitle').innerText(),/台北市/);assert.equal(await p.locator('#historyDialogRows tr').count(),3);
+ await p.locator('#closeHistoryResult').click();await p.click('#villageView-statistics');assert.ok(await p.locator('#villageMap').isVisible());await p.click('#villageView-results');assert.ok(await p.locator('.village-grouped-table').isVisible());
 });

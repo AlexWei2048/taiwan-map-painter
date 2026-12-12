@@ -1047,7 +1047,7 @@ test('Historical workspace offers 1992-2024 legislative election modes',()=>{
  assert.match(index,/1992—2004年依据政党推荐候选人票分配不分区及侨选席次/);
 });
 
-test('Unified historical workspace keeps the map and has two toggleable result detail views',()=>{
+test('Unified historical workspace keeps the map and defaults to candidate results',()=>{
  const ids=['historyYear','historyOffice','historyElectorate','historyCounty','historyScale','historyMetric',
   'historyCandidate','historyParty','historyViewCandidates','historyViewOverview',
   'historyMapPanel','historyCandidatesPanel','historyOverviewPanel','historyLoadStatus','historyCoverage'];
@@ -1059,7 +1059,7 @@ test('Unified historical workspace keeps the map and has two toggleable result d
  assert.match(index,/id="historyViewOverview" aria-pressed="false"/);
  assert.doesNotMatch(read('history-2022.js'),/回看2022选举结果|选一类选举，点击地图查看实际得票与当选结果|已载入 2022 年县市长/);
  assert.match(read('style.css'),/body\.history-mode \.intro > h1,body\.history-mode \.intro > p/);
- assert.match(read('history-workspace.js'),/setView\(view==='trends'\?'trends':state\.view===view\?'map':view\)/);assert.match(index,/id="analysisResultSection"[^>]*hidden/);
+ assert.match(read('history-workspace.js'),/setView\(view\)/);assert.match(read('history-workspace.js'),/VIEWS\.has\(input\.view\)\?input\.view:'candidates'/);assert.match(index,/id="analysisResultSection"[^>]*hidden/);
  assert.match(read('history-loader.js'),/history-workspace\.js/);
  const controls=index.slice(index.indexOf('id="historyControls"'),index.indexOf('id="mapSettings"'));
  assert.doesNotMatch(controls,/>议员<\/option>/);

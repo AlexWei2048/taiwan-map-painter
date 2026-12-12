@@ -961,7 +961,7 @@ test('Nationwide administrative labels keep mainland references outside island f
  for(const f of r.offshore){assert.equal(f.number,'');assert.equal(f.placement,'inset-bottom');assert.ok(f.inside&&f.centred,f.name)}
  const svg=await exportSvg(page);assert.equal((svg.match(/data-placement="inset-bottom"/g)||[]).length,3);
 });
-test('Offshore township maps omit inset frames and identify all townships with interior or nearby labels',async t=>{
+test('Offshore township maps retain the county inset frame and identify all townships with interior or nearby labels',async t=>{
  const page=await pageFor(t,undefined,false);
  let release;const pending=new Promise(resolve=>{release=resolve});
  await page.route(/\/assets\/election-2026\.js(\?|$)/,async route=>{await pending;await route.continue()});
@@ -975,9 +975,10 @@ test('Offshore township maps omit inset frames and identify all townships with i
  for(const county of ['金门县','连江县','澎湖县']){
   await page.locator('#county').selectOption({value:county});
   await assertAdministrativeKey(page);
-  assert.equal(await page.locator('#insetFrames [data-inset]').count(),0,county+' must not have island frames');
+  assert.equal(await page.locator('#insetFrames [data-inset]').count(),1,county+' must have one local island frame');
+  assert.equal(await page.locator('#insetFrames [data-inset]').getAttribute('data-inset'),county);
   const near=await page.locator('#labels text[data-callout-lane="island-near"]').count();assert.ok(near>0,county+' uses nearby island names');
-  const svg=await exportSvg(page);assert.equal((svg.match(/data-inset=/g)||[]).length,0);
+  const svg=await exportSvg(page);assert.equal((svg.match(/data-inset=/g)||[]).length,1);
  }
 });
 
@@ -1383,7 +1384,7 @@ test('2022 council uses all historical district geometries and actual elected se
  assert.equal(await page.locator('#historyCompare').count(),0);
  await page.locator('#historyViewCandidates').click();assert.equal(await page.locator('#historyCandidatesPanel').isVisible(),true);assert.equal(await page.locator('#historyResultParty').count(),1);
  await page.locator('#historyViewCandidates').click();
- assert.equal(await page.locator('#historyMapPanel').isVisible(),true);
+ assert.equal(await page.locator('#historyCandidatesPanel').isVisible(),true);
  assert.equal(await page.locator('#districtReferenceNote').isVisible(),false);
  assert.equal(await page.locator('#districtReferenceSource').isVisible(),false);
  assert.doesNotMatch(await page.locator('#historyCoverage').textContent(),/资料来源：/);
@@ -2553,7 +2554,9 @@ test('2008–2024 party votes map all 368 actual townships, support party-specif
  await page.locator('#regions path[data-region="legislative-area:2024:台北市|北投区"]').click({force:true});
  assert.equal(await page.locator('#historyCounty').inputValue(),'台北市');
  assert.equal(await page.locator('#historyScale').inputValue(),'town');
- assert.ok(await page.locator('#historyResultDialog').isVisible(),'clicking a township opens its own party tally');
+ assert.equal(await page.locator('#historyResultDialog').isVisible(),false,'nationwide township click drills into the county only');
+ await page.locator('#regions path[data-region="legislative-area:2024:台北市|北投区"]').click({force:true});
+ assert.ok(await page.locator('#historyResultDialog').isVisible(),'county township click opens its own party tally');
  const expected=await page.evaluate(()=>History2022View.snapshot().rows.find(r=>
   r.electorate==='party'&&r.level==='town'&&r.county==='台北市'&&r.town==='北投区'&&r.party==='民主进步党')?.votes);
  assert.ok(await page.locator('#historyDialogRows').innerText().then(t=>t.includes(expected.toLocaleString('zh-CN'))));
@@ -4978,16 +4981,22 @@ test('Historical 1989 county clicks stay in the selected ballot; map titles cann
  };
  const mountain=page.locator('#earlyHistoryMap [data-1989-geographic-panel="mountain"] [data-1989-county="宜兰县"]');
  await clickFilledPath(mountain);
- assert.deepEqual(await page.evaluate(()=>{const r=HistoryEarlyWorkspace.route();return{ballot:r.electorate,county:r.county,view:r.view}}),{ballot:'mountain',county:'宜兰县',view:'map'});
+ assert.deepEqual(await page.evaluate(()=>{const r=HistoryEarlyWorkspace.route();return{ballot:r.electorate,county:r.county,view:r.view}}),{ballot:'mountain',county:'宜兰县',view:'candidates'});
+ assert.equal(await page.locator('#earlyHistoryMap').isVisible(),true);
+ assert.equal(await page.locator('#historyCandidatesPanel').isVisible(),true);
  assert.equal(await page.locator('#returnTaiwanMap').isVisible(),true);
  const local=page.locator('#earlyHistoryMap [data-1989-county="宜兰县"]');
  assert.equal(await local.count(),1);
  await clickFilledPath(local);
  assert.deepEqual(await page.evaluate(()=>{const r=HistoryEarlyWorkspace.route();return{ballot:r.electorate,county:r.county,view:r.view}}),{ballot:'mountain',county:'宜兰县',view:'candidates'});
  await page.locator('#historyViewCandidates').click();
- await page.waitForFunction(()=>HistoryEarlyWorkspace.route()?.view==='map');
+ await page.waitForFunction(()=>HistoryEarlyWorkspace.route()?.view==='candidates');
+ assert.equal(await page.locator('#historyCandidatesPanel').isVisible(),true,'Repeated candidate tab click must keep the results visible');
+ await page.locator('#historyViewOverview').click();
+ await page.waitForFunction(()=>HistoryEarlyWorkspace.route()?.view==='overview');
+ assert.equal(await page.locator('#earlyHistoryMap').isVisible(),true,'Map stays visible while browsing statistics');
  await page.locator('#returnTaiwanMap').click();
- assert.deepEqual(await page.evaluate(()=>{const r=HistoryEarlyWorkspace.route();return{ballot:r.electorate,county:r.county,view:r.view}}),{ballot:'mountain',county:'',view:'map'});
+ assert.deepEqual(await page.evaluate(()=>{const r=HistoryEarlyWorkspace.route();return{ballot:r.electorate,county:r.county,view:r.view}}),{ballot:'mountain',county:'',view:'candidates'});
  assert.ok(await page.locator('#earlyHistoryMap [data-1989-county]').count()>=20,'National mountain map is reached only through the explicit return control');
  await page.locator('#returnParentMap').click();
  await page.waitForFunction(()=>HistoryEarlyWorkspace.route()?.electorate==='all');

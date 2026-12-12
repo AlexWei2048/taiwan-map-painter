@@ -32,11 +32,128 @@ function summary(results,basis='party'){
 }
 // A reference display match is NOT evidence of historical identity or comparability.
 function referenceName(name){return name.replaceAll('[塭]','塭').replaceAll('[磘]','磘').replaceAll('[獇]','獇')}
+// Explicit reviewed CEC/NLSC label-and-code pairs. Not a general code conversion,
+// not a historical crosswalk. Scope and both original spellings must agree.
+const referenceAliases=[
+ [
+  "100091800016",
+  "10009180016",
+  "萡子村",
+  "[萡]子村",
+  "云林县",
+  "四湖乡"
+ ],
+ [
+  "100091800021",
+  "10009180021",
+  "萡东村",
+  "[萡]东村",
+  "云林县",
+  "四湖乡"
+ ],
+ [
+  "100092000021",
+  "10009200021",
+  "琼埔村",
+  "[𣐤]埔村",
+  "云林县",
+  "水林乡"
+ ],
+ [
+  "100160100031",
+  "10016010031",
+  "嵵里里",
+  "[嵵]里里",
+  "澎湖县",
+  "马公市"
+ ],
+ [
+  "650001200027",
+  "65000120027",
+  "濓新里",
+  "濂新里",
+  "新北市",
+  "瑞芳区"
+ ],
+ [
+  "650001200028",
+  "65000120028",
+  "濓洞里",
+  "濂洞里",
+  "新北市",
+  "瑞芳区"
+ ],
+ [
+  "650002000004",
+  "65000200004",
+  "石𥕢里",
+  "石[曹]里",
+  "新北市",
+  "坪林区"
+ ],
+ [
+  "660002200004",
+  "66000220004",
+  "龟売里",
+  "龟[壳]里",
+  "台中市",
+  "大安区"
+ ],
+ [
+  "670001400004",
+  "67000140004",
+  "檨林里",
+  "[檨]林里",
+  "台南市",
+  "西港区"
+ ],
+ [
+  "670001800018",
+  "67000180018",
+  "𦰡拔里",
+  "[那]拔里",
+  "台南市",
+  "新化区"
+ ],
+ [
+  "670003000008",
+  "67000300008",
+  "石𥕢里",
+  "石[曹]里",
+  "台南市",
+  "龙崎区"
+ ]
+];
+const aliasBySource=new Map(referenceAliases.map(a=>[a[0],a]));
 function referenceMatch(u,features){
  if(u.unitType!=='village')return null;
- const found=features.filter(f=>f.county===u.county&&f.town===u.town&&referenceName(f.name)===u.name);
+ const a=aliasBySource.get(u.sourceCode);
+ const found=features.filter(f=>f.county===u.county&&f.town===u.town&&(referenceName(f.name)===u.name||
+  (a&&u.name===a[2]&&u.county===a[4]&&u.town===a[5]&&f.id===a[1]&&f.name===a[3])));
  return found.length===1?{feature:found[0],status:'reference',comparable:false}:null;
 }
+function referenceMatches(units,features){
+ const key=(c,t,n)=>[c,t,n].join('|'),index=new Map(),ids=new Map(),counts=new Map(),matched=new Map(),used=new Map();
+ for(const f of features){const k=key(f.county,f.town,referenceName(f.name));if(!index.has(k))index.set(k,[]);index.get(k).push(f);if(!ids.has(f.id))ids.set(f.id,[]);ids.get(f.id).push(f)}
+ for(const u of units){const k=key(u.county,u.town,u.name);counts.set(k,(counts.get(k)||0)+1)}
+ for(const u of units){const k=key(u.county,u.town,u.name);if(counts.get(k)!==1)continue;const a=aliasBySource.get(u.sourceCode);
+  const choices=[...new Set([...(index.get(k)||[]),...(a?ids.get(a[1])||[]:[])])],m=referenceMatch(u,choices);
+  if(m){matched.set(u.id,m.feature);used.set(m.feature.id,(used.get(m.feature.id)||0)+1)}
+ }
+ for(const [id,f] of matched)if(used.get(f.id)!==1)matched.delete(id);
+ return matched;
+}
+// Select only an ingested, checksummed snapshot, per actual polling date and county.
+function geometrySelection(registry,date,countyCode){
+ const iso=s=>typeof s==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(s)&&Number.isFinite(Date.parse(s+'T00:00:00Z'))&&new Date(s+'T00:00:00Z').toISOString().slice(0,10)===s;
+ const validFile=p=>typeof p==='string'&&/^assets\/village-history\/[0-9-]+\/[0-9]{5}\.json$/.test(p);
+ const candidates=(registry.versions||[]).filter(v=>v.available===true&&v.status==='historical_reference'&&iso(v.date)&&iso(date)&&v.date<=date&&
+  (Date.parse(date)-Date.parse(v.date))/86400000<=366&&/^[a-f0-9]{64}$/.test(v.sha256||'')&&v.source&&validFile(v.countyFiles?.[countyCode]));
+ candidates.sort((a,b)=>b.date.localeCompare(a.date)||String(a.version).localeCompare(String(b.version)));
+ if(candidates.length){const v=candidates[0];return {version:v.version,date:v.date,status:'historical_reference',files:[v.countyFiles[countyCode]],source:v.source,sha256:v.sha256}}
+ const v=registry.reference||{};return {version:v.version||'unknown',date:v.date||'',status:'current_reference',files:(v.countyParts?.[countyCode]||[]).filter(n=>Number.isInteger(n)&&n>0).map(n=>'assets/map-villages-current-'+n+'.json'),source:v.source||''};
+}
+function geometryLabel(g){return !g?'边界未取得':g.status==='read_failure'?'图资读取失败（'+g.date+'）':g.status==='historical_reference'?'历史参考边界 '+g.date:'现行参考边界 '+g.date}
 function comparable(a,b,relations=[]){if(!a||!b||a.year===b.year)return false;return relations.some(r=>r.verified===true&&['unchanged','rename','verified_common_area'].includes(r.kind)&&r.evidence?.length&&r.from===a.id&&r.fromYear===a.year&&r.to===b.id&&r.toYear===b.year)}
 function rateParties(snapshots){const out=new Set();for(const s of snapshots)for(const p of s.parties||[])if(p.share>1)out.add(p.party);return out}
 // Navigate by geography, not by the browser's previous screen.
@@ -69,5 +186,5 @@ function overviewMetrics(rs){
  const s=summary(rs),singles=rs.filter(r=>r.unit.unitType==='village'),combined=rs.filter(r=>r.unit.unitType==='combined').length;
  return {...s,singles:singles.length,combined,unresolved:rs.length-singles.length-combined,turnout:s.registered_voters>0?100*s.ballots_cast/s.registered_voters:null,validRate:s.ballots_cast>0?100*s.valid_votes/s.ballots_cast:null};
 }
-return{integer,validate,result,summary,referenceName,referenceMatch,comparable,rateParties,parentScope,tieParties,mapMetric,overviewMetrics,electionStatus,trendPoints};
+return{integer,validate,result,summary,referenceName,referenceMatch,referenceMatches,geometrySelection,geometryLabel,comparable,rateParties,parentScope,tieParties,mapMetric,overviewMetrics,electionStatus,trendPoints};
 });

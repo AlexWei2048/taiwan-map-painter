@@ -87,7 +87,7 @@
  Object.assign(versions,{'history-village-core.js':'20261212-map-nav-ties1','history-villages.js':'20261212-map-nav-ties1','history-villages.css':'20261212-map-nav-ties1','history-export-core.js':'20261212-map-nav-ties1','history-early-workspace.js':'20261212-map-nav-ties1'});
  Object.assign(versions,{'history-villages.js':'20261212-village-layout2','history-village-core.js':'20261212-village-layout2','history-villages.css':'20261212-village-layout2','history-export-core.js':'20261212-village-layout2'});
  for(const file of ['history-2022.js','history-villages.js','history-villages.css','history-early-workspace.js','history-coverage.js','history-compare.js','history-observation-ui.js','history-by-election-ui.js','history-export-core.js'])versions[file]='20261212-bands-audit1';
- Object.assign(versions,{'history-villages.js':'20261212-accessible-controls1','history-village-core.js':'20261212-detail-export1','history-villages.css':'20261212-accessible-controls1','history-export-core.js':'20261212-shared-legend1'});
+ Object.assign(versions,{'history-villages.js':'20261212-historical2','history-village-core.js':'20261212-historical1','history-villages.css':'20261212-accessible-controls1','history-export-core.js':'20261212-shared-legend1'});
  const tagged=path=>path+(path.includes('?')?'&':'?')+'v='+(versions[path]||'20261126-merged-layout-v97');
  // Preload downloads in parallel; the existing sequential loader retains execution order and retry semantics.
  function domScriptPreloader(document){return paths=>{for(const path of paths){const href=tagged(path);if(document.querySelector('link[data-history-preload="'+href+'"]')||document.querySelector('script[data-history-asset="'+path+'"]'))continue;const link=document.createElement('link');link.rel='preload';link.as='script';link.href=href;link.dataset.historyPreload=href;link.onerror=()=>link.remove();document.head.append(link)}}}
@@ -104,7 +104,7 @@
   script.onload=()=>{script.dataset.loaded='true';resolve()};script.onerror=()=>{script.remove();reject(Error('历史资料载入失败：'+src))};document.body.append(script)
  })}
  Object.assign(versions,{'history-2022.js':'20261212-village-scope-v1','history-workspace.js':'20261212-village1','history-observation-ui.js':'20261212-village1'});
- Object.assign(versions,{'history-2022.js':'20261212-grouped-results2'});
+ Object.assign(versions,{'history-2022.js':'20261212-drilldown2','history-workspace.js':'20261212-drilldown2','history-early-workspace.js':'20261212-drilldown2','history-villages.js':'20261212-drilldown2','history-villages.css':'20261212-drilldown1','history-by-election-ui.js':'20261212-drilldown2'});
  function createHistoryLoader({loadStyle,loadScript,getView,getCandidates=()=>null,preloadScripts=()=>{},getByElectionCore=()=>null,fetchByElection=(url,options)=>globalThis.fetch(url,options)}){
   let pending=null,trendPending=null,candidatePending=null,byPending=null,byCorePending=null,byDataPending=null;
   function load(){

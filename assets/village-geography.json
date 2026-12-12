@@ -1,1 +1,2300 @@
-{"schemaVersion":1,"reference":{"version":"nlsc-2026-11-26","date":"2026-11-26","status":"reference","source":"assets/map-villages-current.json","countyParts":{"09007":[5],"09020":[5],"10002":[3],"10004":[4],"10005":[5],"10007":[3],"10008":[1],"10009":[1],"10010":[2],"10013":[3],"10014":[1],"10015":[5],"10016":[5],"10017":[2,3],"10018":[4],"10020":[2],"63000":[1,2],"64000":[5],"65000":[3,4],"66000":[1],"67000":[2],"68000":[4,5]},"warning":"仅参考定位；名称/隶属相符不证明历史边界相同；不推导跨年可比性。"},"versions":[],"relations":[],"historicalSourceDiscovery":{"url":"https://data.gov.tw/dataset/130549","availableSince":2017,"downloadAttempt":{"url":"https://www.land.moi.gov.tw/chhtml/DownloadGovDoc?gdid=531&gsno=Z2371J","access":"unavailable","httpStatus":503,"checkedAt":"2026-12-12"},"status":"pending","additionalAttempts":[{"url":"https://www.land.moi.gov.tw/chhtml/DownloadGovDoc?gdid=530&gsno=TWMT3E","status":"unavailable","error":"HTTPSConnectionPool(host='www.land.moi.gov.tw', port=443): Read timed out. (read timeout=10)","checkedAt":"2026-12-12","access":"unavailable"},{"url":"https://www.land.moi.gov.tw/chhtml/DownloadGovDoc?gdid=528&gsno=T62AK6","status":"unavailable","error":"HTTPSConnectionPool(host='www.land.moi.gov.tw', port=443): Read timed out. (read timeout=10)","checkedAt":"2026-12-12","access":"unavailable"}]},"administrativeEvents":[{"id":"ntpc-2026-07-01-borough-reorganization","type":"split_and_boundary_adjustment","county":"新北市","effectiveFrom":"2026-07-01","announcementDate":"2025-12-01","reviewer":"主 Chat / Codex","reviewedAt":"2026-12-12","evidence":{"url":"https://web.law.ntpc.gov.tw/Scripts/PrintFLAWDOC03.aspx?ecase=%E6%96%B0%E5%8C%97%E5%BA%9C%E6%B0%91%E8%A1%8C&ecode=D00200&eno=1142385216&rtype=E","file":"sources/villages/raw/2026/new-taipei-boundary-announcement.html.gz","sha256":"0208aea5e64f4dcc8af0ca345ec880d18c54a5177b6182df4488eafe78509b27","locator":"新北府民行字第1142385216號；公報114年冬字第11期第13頁","access":"record"},"newVillages":{"林口區":{"新林里":["南勢里"],"力行里":["南勢里"],"頭湖里":["湖南里"],"文湖里":["湖南里"]},"淡水區":{"新崁里":["崁頂里"],"新市里":["崁頂里"]},"五股區":{"芳洲里":["成泰里","成功里"]}},"boundaryAdjustments":{"板橋區":[["懷翠里","福翠里"]],"三重區":[["五谷里","德厚里"]],"淡水區":[["沙崙里","油車里"],["新市里","新春里"]]},"verification":"official_text_and_2026_election_roster_verified","geometryStatus":"not_certified","comparability":"not_directly_comparable_without_verified_common_geometry","note":"公告核实新增7里及8里界调整，未据名称反推村里代码、边界或历史选票；不能直接接续2024曲线。"}]}
+{
+  "schemaVersion": 1,
+  "reference": {
+    "version": "nlsc-2026-11-26",
+    "date": "2026-11-26",
+    "status": "reference",
+    "source": "assets/map-villages-current.json",
+    "countyParts": {
+      "10002": [
+        3
+      ],
+      "10004": [
+        4
+      ],
+      "10005": [
+        5
+      ],
+      "10007": [
+        3
+      ],
+      "10008": [
+        1
+      ],
+      "10009": [
+        1
+      ],
+      "10010": [
+        2
+      ],
+      "10013": [
+        3
+      ],
+      "10014": [
+        1
+      ],
+      "10015": [
+        5
+      ],
+      "10016": [
+        5
+      ],
+      "10017": [
+        2,
+        3
+      ],
+      "10018": [
+        4
+      ],
+      "10020": [
+        2
+      ],
+      "63000": [
+        1,
+        2
+      ],
+      "64000": [
+        5
+      ],
+      "65000": [
+        3,
+        4
+      ],
+      "66000": [
+        1
+      ],
+      "67000": [
+        2
+      ],
+      "68000": [
+        4,
+        5
+      ],
+      "09007": [
+        5
+      ],
+      "09020": [
+        5
+      ]
+    },
+    "warning": "仅参考定位；名称/隶属相符不证明历史边界相同；不推导跨年可比性。"
+  },
+  "versions": [
+    {
+      "version": "nlsc-2023-09-28",
+      "date": "2023-09-28",
+      "status": "historical_reference",
+      "available": true,
+      "source": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/16ACD8E3-6A33-4245-95B7-16819EE74DD0/resource/F9B46555-ABB3-4BEF-AD32-1F7717E24207/download",
+      "portal": "https://data.gov.tw/dataset/130549",
+      "sha256": "4ab0c97114524a0f159f25356aaf74dfe6cb486fb4dfcc3a30d4e9934daa09ab",
+      "archiveMember": "村里界歷史圖資_112/VILLAGE_NLSC_1120928.shp",
+      "count": 7747,
+      "sourceRecords": 7953,
+      "countyFiles": {
+        "10002": "assets/village-history/2023-09-28/10002.json",
+        "10004": "assets/village-history/2023-09-28/10004.json",
+        "10005": "assets/village-history/2023-09-28/10005.json",
+        "10007": "assets/village-history/2023-09-28/10007.json",
+        "10008": "assets/village-history/2023-09-28/10008.json",
+        "10009": "assets/village-history/2023-09-28/10009.json",
+        "10010": "assets/village-history/2023-09-28/10010.json",
+        "10013": "assets/village-history/2023-09-28/10013.json",
+        "10014": "assets/village-history/2023-09-28/10014.json",
+        "10015": "assets/village-history/2023-09-28/10015.json",
+        "10016": "assets/village-history/2023-09-28/10016.json",
+        "10017": "assets/village-history/2023-09-28/10017.json",
+        "10018": "assets/village-history/2023-09-28/10018.json",
+        "10020": "assets/village-history/2023-09-28/10020.json",
+        "63000": "assets/village-history/2023-09-28/63000.json",
+        "64000": "assets/village-history/2023-09-28/64000.json",
+        "65000": "assets/village-history/2023-09-28/65000.json",
+        "66000": "assets/village-history/2023-09-28/66000.json",
+        "67000": "assets/village-history/2023-09-28/67000.json",
+        "68000": "assets/village-history/2023-09-28/68000.json",
+        "09007": "assets/village-history/2023-09-28/09007.json",
+        "09020": "assets/village-history/2023-09-28/09020.json"
+      },
+      "countyCounts": {
+        "10002": 233,
+        "10004": 192,
+        "10005": 275,
+        "10007": 591,
+        "10008": 263,
+        "10009": 392,
+        "10010": 357,
+        "10013": 442,
+        "10014": 139,
+        "10015": 177,
+        "10016": 96,
+        "10017": 157,
+        "10018": 122,
+        "10020": 84,
+        "63000": 456,
+        "64000": 890,
+        "65000": 1032,
+        "66000": 625,
+        "67000": 649,
+        "68000": 516,
+        "09007": 22,
+        "09020": 37
+      },
+      "townCount": 368,
+      "unnamedRecords": [
+        {
+          "row": 1,
+          "code": "10013030S01",
+          "townId": "10013030",
+          "note": "未編定村里"
+        },
+        {
+          "row": 392,
+          "code": "09007030S13",
+          "townId": "09007030",
+          "note": "未編定村里"
+        },
+        {
+          "row": 393,
+          "code": "09007030S14",
+          "townId": "09007030",
+          "note": "未編定村里"
+        },
+        {
+          "row": 394,
+          "code": "09007030S15",
+          "townId": "09007030",
+          "note": "未編定村里"
+        },
+        {
+          "row": 395,
+          "code": "09007020S16",
+          "townId": "09007020",
+          "note": "未編定村里"
+        },
+        {
+          "row": 396,
+          "code": "09007020S17",
+          "townId": "09007020",
+          "note": "未編定村里"
+        },
+        {
+          "row": 397,
+          "code": "09007020S18",
+          "townId": "09007020",
+          "note": "未編定村里"
+        },
+        {
+          "row": 398,
+          "code": "09007020S19",
+          "townId": "09007020",
+          "note": "未編定村里"
+        },
+        {
+          "row": 399,
+          "code": "09007020S20",
+          "townId": "09007020",
+          "note": "未編定村里"
+        },
+        {
+          "row": 400,
+          "code": "09007020S21",
+          "townId": "09007020",
+          "note": "未編定村里"
+        },
+        {
+          "row": 401,
+          "code": "09007020S22",
+          "townId": "09007020",
+          "note": "未編定村里"
+        },
+        {
+          "row": 402,
+          "code": "09007020S23",
+          "townId": "09007020",
+          "note": "未編定村里"
+        },
+        {
+          "row": 403,
+          "code": "09007020S24",
+          "townId": "09007020",
+          "note": "未編定村里"
+        },
+        {
+          "row": 404,
+          "code": "09007020S25",
+          "townId": "09007020",
+          "note": "未編定村里"
+        },
+        {
+          "row": 405,
+          "code": "09007020S26",
+          "townId": "09007020",
+          "note": "未編定村里"
+        },
+        {
+          "row": 406,
+          "code": "09007020S27",
+          "townId": "09007020",
+          "note": "未編定村里"
+        },
+        {
+          "row": 407,
+          "code": "09007020S28",
+          "townId": "09007020",
+          "note": "未編定村里"
+        },
+        {
+          "row": 408,
+          "code": "09007020S29",
+          "townId": "09007020",
+          "note": "未編定村里"
+        },
+        {
+          "row": 409,
+          "code": "09007020S30",
+          "townId": "09007020",
+          "note": "未編定村里"
+        },
+        {
+          "row": 421,
+          "code": "10017010S04",
+          "townId": "10017010",
+          "note": "未編定村里"
+        },
+        {
+          "row": 422,
+          "code": "10017040P01",
+          "townId": "10017040",
+          "note": "未編定村里"
+        },
+        {
+          "row": 432,
+          "code": "09007030S16",
+          "townId": "09007030",
+          "note": "未編定村里"
+        },
+        {
+          "row": 433,
+          "code": "09007030S17",
+          "townId": "09007030",
+          "note": "未編定村里"
+        },
+        {
+          "row": 434,
+          "code": "09007030S18",
+          "townId": "09007030",
+          "note": "未編定村里"
+        },
+        {
+          "row": 435,
+          "code": "09007030S19",
+          "townId": "09007030",
+          "note": "未編定村里"
+        },
+        {
+          "row": 436,
+          "code": "09007030S20",
+          "townId": "09007030",
+          "note": "未編定村里"
+        },
+        {
+          "row": 437,
+          "code": "09007030S21",
+          "townId": "09007030",
+          "note": "未編定村里"
+        },
+        {
+          "row": 438,
+          "code": "09007030S22",
+          "townId": "09007030",
+          "note": "未編定村里"
+        },
+        {
+          "row": 439,
+          "code": "09007030S23",
+          "townId": "09007030",
+          "note": "未編定村里"
+        },
+        {
+          "row": 440,
+          "code": "09007030S24",
+          "townId": "09007030",
+          "note": "未編定村里"
+        },
+        {
+          "row": 441,
+          "code": "09007030S25",
+          "townId": "09007030",
+          "note": "未編定村里"
+        },
+        {
+          "row": 442,
+          "code": "09007030S26",
+          "townId": "09007030",
+          "note": "未編定村里"
+        },
+        {
+          "row": 443,
+          "code": "09007030S27",
+          "townId": "09007030",
+          "note": "未編定村里"
+        },
+        {
+          "row": 444,
+          "code": "09007030S28",
+          "townId": "09007030",
+          "note": "未編定村里"
+        },
+        {
+          "row": 445,
+          "code": "09007030S29",
+          "townId": "09007030",
+          "note": "未編定村里"
+        },
+        {
+          "row": 446,
+          "code": "09007030S30",
+          "townId": "09007030",
+          "note": "未編定村里"
+        },
+        {
+          "row": 447,
+          "code": "09007030S31",
+          "townId": "09007030",
+          "note": "未編定村里"
+        },
+        {
+          "row": 448,
+          "code": "09007030S32",
+          "townId": "09007030",
+          "note": "未編定村里"
+        },
+        {
+          "row": 449,
+          "code": "09007030S33",
+          "townId": "09007030",
+          "note": "未編定村里"
+        },
+        {
+          "row": 450,
+          "code": "09007030S34",
+          "townId": "09007030",
+          "note": "未編定村里"
+        },
+        {
+          "row": 451,
+          "code": "09007030S35",
+          "townId": "09007030",
+          "note": "未編定村里"
+        },
+        {
+          "row": 452,
+          "code": "09007030S36",
+          "townId": "09007030",
+          "note": "未編定村里"
+        },
+        {
+          "row": 453,
+          "code": "09007030S37",
+          "townId": "09007030",
+          "note": "未編定村里"
+        },
+        {
+          "row": 454,
+          "code": "09007030S38",
+          "townId": "09007030",
+          "note": "未編定村里"
+        },
+        {
+          "row": 488,
+          "code": "10018030S01",
+          "townId": "10018030",
+          "note": "未編定村里"
+        },
+        {
+          "row": 493,
+          "code": "09007010S01",
+          "townId": "09007010",
+          "note": "未編定村里"
+        },
+        {
+          "row": 494,
+          "code": "09007010S02",
+          "townId": "09007010",
+          "note": "未編定村里"
+        },
+        {
+          "row": 495,
+          "code": "09007010S03",
+          "townId": "09007010",
+          "note": "未編定村里"
+        },
+        {
+          "row": 496,
+          "code": "09007010S04",
+          "townId": "09007010",
+          "note": "未編定村里"
+        },
+        {
+          "row": 497,
+          "code": "09007010S05",
+          "townId": "09007010",
+          "note": "未編定村里"
+        },
+        {
+          "row": 498,
+          "code": "09007010S06",
+          "townId": "09007010",
+          "note": "未編定村里"
+        },
+        {
+          "row": 499,
+          "code": "09007010S07",
+          "townId": "09007010",
+          "note": "未編定村里"
+        },
+        {
+          "row": 500,
+          "code": "09007010S08",
+          "townId": "09007010",
+          "note": "未編定村里"
+        },
+        {
+          "row": 501,
+          "code": "09007010S09",
+          "townId": "09007010",
+          "note": "未編定村里"
+        },
+        {
+          "row": 502,
+          "code": "09007010S10",
+          "townId": "09007010",
+          "note": "未編定村里"
+        },
+        {
+          "row": 503,
+          "code": "09007010S11",
+          "townId": "09007010",
+          "note": "未編定村里"
+        },
+        {
+          "row": 504,
+          "code": "09007010S12",
+          "townId": "09007010",
+          "note": "未編定村里"
+        },
+        {
+          "row": 505,
+          "code": "09007010S13",
+          "townId": "09007010",
+          "note": "未編定村里"
+        },
+        {
+          "row": 506,
+          "code": "09007010S14",
+          "townId": "09007010",
+          "note": "未編定村里"
+        },
+        {
+          "row": 507,
+          "code": "09007010S15",
+          "townId": "09007010",
+          "note": "未編定村里"
+        },
+        {
+          "row": 508,
+          "code": "09007010S16",
+          "townId": "09007010",
+          "note": "未編定村里"
+        },
+        {
+          "row": 509,
+          "code": "09007010S17",
+          "townId": "09007010",
+          "note": "未編定村里"
+        },
+        {
+          "row": 510,
+          "code": "09007010S18",
+          "townId": "09007010",
+          "note": "未編定村里"
+        },
+        {
+          "row": 511,
+          "code": "09007010S19",
+          "townId": "09007010",
+          "note": "未編定村里"
+        },
+        {
+          "row": 512,
+          "code": "09007010S20",
+          "townId": "09007010",
+          "note": "未編定村里"
+        },
+        {
+          "row": 513,
+          "code": "09007010S21",
+          "townId": "09007010",
+          "note": "未編定村里"
+        },
+        {
+          "row": 514,
+          "code": "09007010S22",
+          "townId": "09007010",
+          "note": "未編定村里"
+        },
+        {
+          "row": 515,
+          "code": "09007010S23",
+          "townId": "09007010",
+          "note": "未編定村里"
+        },
+        {
+          "row": 516,
+          "code": "09007010S24",
+          "townId": "09007010",
+          "note": "未編定村里"
+        },
+        {
+          "row": 517,
+          "code": "09007010S25",
+          "townId": "09007010",
+          "note": "未編定村里"
+        },
+        {
+          "row": 518,
+          "code": "09007010S26",
+          "townId": "09007010",
+          "note": "未編定村里"
+        },
+        {
+          "row": 519,
+          "code": "09007010S27",
+          "townId": "09007010",
+          "note": "未編定村里"
+        },
+        {
+          "row": 520,
+          "code": "09007010S28",
+          "townId": "09007010",
+          "note": "未編定村里"
+        },
+        {
+          "row": 521,
+          "code": "09007010S29",
+          "townId": "09007010",
+          "note": "未編定村里"
+        },
+        {
+          "row": 522,
+          "code": "09007010S30",
+          "townId": "09007010",
+          "note": "未編定村里"
+        },
+        {
+          "row": 523,
+          "code": "09007010S31",
+          "townId": "09007010",
+          "note": "未編定村里"
+        },
+        {
+          "row": 524,
+          "code": "09007010S32",
+          "townId": "09007010",
+          "note": "未編定村里"
+        },
+        {
+          "row": 525,
+          "code": "09007010S33",
+          "townId": "09007010",
+          "note": "未編定村里"
+        },
+        {
+          "row": 526,
+          "code": "09007010S34",
+          "townId": "09007010",
+          "note": "未編定村里"
+        },
+        {
+          "row": 527,
+          "code": "09007010S35",
+          "townId": "09007010",
+          "note": "未編定村里"
+        },
+        {
+          "row": 528,
+          "code": "09007010S36",
+          "townId": "09007010",
+          "note": "未編定村里"
+        },
+        {
+          "row": 529,
+          "code": "09007010S37",
+          "townId": "09007010",
+          "note": "未編定村里"
+        },
+        {
+          "row": 530,
+          "code": "09007010S38",
+          "townId": "09007010",
+          "note": "未編定村里"
+        },
+        {
+          "row": 531,
+          "code": "09007010S39",
+          "townId": "09007010",
+          "note": "未編定村里"
+        },
+        {
+          "row": 532,
+          "code": "09007020S01",
+          "townId": "09007020",
+          "note": "未編定村里"
+        },
+        {
+          "row": 533,
+          "code": "09007020S02",
+          "townId": "09007020",
+          "note": "未編定村里"
+        },
+        {
+          "row": 534,
+          "code": "09007020S03",
+          "townId": "09007020",
+          "note": "未編定村里"
+        },
+        {
+          "row": 535,
+          "code": "09007020S04",
+          "townId": "09007020",
+          "note": "未編定村里"
+        },
+        {
+          "row": 536,
+          "code": "09007020S05",
+          "townId": "09007020",
+          "note": "未編定村里"
+        },
+        {
+          "row": 537,
+          "code": "09007020S06",
+          "townId": "09007020",
+          "note": "未編定村里"
+        },
+        {
+          "row": 538,
+          "code": "09007020S07",
+          "townId": "09007020",
+          "note": "未編定村里"
+        },
+        {
+          "row": 539,
+          "code": "09007020S08",
+          "townId": "09007020",
+          "note": "未編定村里"
+        },
+        {
+          "row": 540,
+          "code": "09007020S09",
+          "townId": "09007020",
+          "note": "未編定村里"
+        },
+        {
+          "row": 541,
+          "code": "09007020S10",
+          "townId": "09007020",
+          "note": "未編定村里"
+        },
+        {
+          "row": 542,
+          "code": "09007020S11",
+          "townId": "09007020",
+          "note": "未編定村里"
+        },
+        {
+          "row": 543,
+          "code": "09007020S12",
+          "townId": "09007020",
+          "note": "未編定村里"
+        },
+        {
+          "row": 544,
+          "code": "09007020S13",
+          "townId": "09007020",
+          "note": "未編定村里"
+        },
+        {
+          "row": 545,
+          "code": "09007020S14",
+          "townId": "09007020",
+          "note": "未編定村里"
+        },
+        {
+          "row": 546,
+          "code": "09007020S15",
+          "townId": "09007020",
+          "note": "未編定村里"
+        },
+        {
+          "row": 547,
+          "code": "09007020S31",
+          "townId": "09007020",
+          "note": "未編定村里"
+        },
+        {
+          "row": 548,
+          "code": "09007020S32",
+          "townId": "09007020",
+          "note": "未編定村里"
+        },
+        {
+          "row": 549,
+          "code": "09007020S33",
+          "townId": "09007020",
+          "note": "未編定村里"
+        },
+        {
+          "row": 550,
+          "code": "09007020S34",
+          "townId": "09007020",
+          "note": "未編定村里"
+        },
+        {
+          "row": 551,
+          "code": "09007020S35",
+          "townId": "09007020",
+          "note": "未編定村里"
+        },
+        {
+          "row": 552,
+          "code": "09007020S36",
+          "townId": "09007020",
+          "note": "未編定村里"
+        },
+        {
+          "row": 553,
+          "code": "09007030S01",
+          "townId": "09007030",
+          "note": "未編定村里"
+        },
+        {
+          "row": 554,
+          "code": "09007030S02",
+          "townId": "09007030",
+          "note": "未編定村里"
+        },
+        {
+          "row": 555,
+          "code": "09007030S03",
+          "townId": "09007030",
+          "note": "未編定村里"
+        },
+        {
+          "row": 556,
+          "code": "09007030S04",
+          "townId": "09007030",
+          "note": "未編定村里"
+        },
+        {
+          "row": 557,
+          "code": "09007030S05",
+          "townId": "09007030",
+          "note": "未編定村里"
+        },
+        {
+          "row": 558,
+          "code": "09007030S06",
+          "townId": "09007030",
+          "note": "未編定村里"
+        },
+        {
+          "row": 559,
+          "code": "09007030S07",
+          "townId": "09007030",
+          "note": "未編定村里"
+        },
+        {
+          "row": 560,
+          "code": "09007030S08",
+          "townId": "09007030",
+          "note": "未編定村里"
+        },
+        {
+          "row": 561,
+          "code": "09007030S09",
+          "townId": "09007030",
+          "note": "未編定村里"
+        },
+        {
+          "row": 562,
+          "code": "09007030S10",
+          "townId": "09007030",
+          "note": "未編定村里"
+        },
+        {
+          "row": 563,
+          "code": "09007030S11",
+          "townId": "09007030",
+          "note": "未編定村里"
+        },
+        {
+          "row": 564,
+          "code": "09007030S12",
+          "townId": "09007030",
+          "note": "未編定村里"
+        },
+        {
+          "row": 565,
+          "code": "09007030S39",
+          "townId": "09007030",
+          "note": "未編定村里"
+        },
+        {
+          "row": 566,
+          "code": "09007030S40",
+          "townId": "09007030",
+          "note": "未編定村里"
+        },
+        {
+          "row": 567,
+          "code": "09007030S41",
+          "townId": "09007030",
+          "note": "未編定村里"
+        },
+        {
+          "row": 568,
+          "code": "09007040S01",
+          "townId": "09007040",
+          "note": "未編定村里"
+        },
+        {
+          "row": 569,
+          "code": "09007040S02",
+          "townId": "09007040",
+          "note": "未編定村里"
+        },
+        {
+          "row": 570,
+          "code": "09007040S03",
+          "townId": "09007040",
+          "note": "未編定村里"
+        },
+        {
+          "row": 571,
+          "code": "09007040S04",
+          "townId": "09007040",
+          "note": "未編定村里"
+        },
+        {
+          "row": 572,
+          "code": "09007040S13",
+          "townId": "09007040",
+          "note": "未編定村里"
+        },
+        {
+          "row": 573,
+          "code": "09007040S14",
+          "townId": "09007040",
+          "note": "未編定村里"
+        },
+        {
+          "row": 574,
+          "code": "09007040S15",
+          "townId": "09007040",
+          "note": "未編定村里"
+        },
+        {
+          "row": 575,
+          "code": "09007040S16",
+          "townId": "09007040",
+          "note": "未編定村里"
+        },
+        {
+          "row": 576,
+          "code": "09007040S17",
+          "townId": "09007040",
+          "note": "未編定村里"
+        },
+        {
+          "row": 577,
+          "code": "09007040S18",
+          "townId": "09007040",
+          "note": "未編定村里"
+        },
+        {
+          "row": 1025,
+          "code": "66000120S01",
+          "townId": "66000120",
+          "note": "未編定村里"
+        },
+        {
+          "row": 1026,
+          "code": "66000120S02",
+          "townId": "66000120",
+          "note": "未編定村里"
+        },
+        {
+          "row": 1027,
+          "code": "66000140S01",
+          "townId": "66000140",
+          "note": "未編定村里"
+        },
+        {
+          "row": 1028,
+          "code": "66000250S01",
+          "townId": "66000250",
+          "note": "未編定村里"
+        },
+        {
+          "row": 1189,
+          "code": "10017010P01",
+          "townId": "10017010",
+          "note": "未編定村里"
+        },
+        {
+          "row": 1190,
+          "code": "10017010P02",
+          "townId": "10017010",
+          "note": "未編定村里"
+        },
+        {
+          "row": 1191,
+          "code": "10017050P01",
+          "townId": "10017050",
+          "note": "未編定村里"
+        },
+        {
+          "row": 1192,
+          "code": "10017010S01",
+          "townId": "10017010",
+          "note": "未編定村里"
+        },
+        {
+          "row": 1193,
+          "code": "10017010S02",
+          "townId": "10017010",
+          "note": "未編定村里"
+        },
+        {
+          "row": 1194,
+          "code": "10017010S03",
+          "townId": "10017010",
+          "note": "未編定村里"
+        },
+        {
+          "row": 1252,
+          "code": "10010030S01",
+          "townId": "10010030",
+          "note": "未編定村里"
+        },
+        {
+          "row": 1772,
+          "code": "10016020S01",
+          "townId": "10016020",
+          "note": "未編定村里"
+        },
+        {
+          "row": 1773,
+          "code": "10016020S02",
+          "townId": "10016020",
+          "note": "未編定村里"
+        },
+        {
+          "row": 1774,
+          "code": "10016020S03",
+          "townId": "10016020",
+          "note": "未編定村里"
+        },
+        {
+          "row": 1775,
+          "code": "10016020S04",
+          "townId": "10016020",
+          "note": "未編定村里"
+        },
+        {
+          "row": 1776,
+          "code": "10016020S05",
+          "townId": "10016020",
+          "note": "未編定村里"
+        },
+        {
+          "row": 1777,
+          "code": "10016020S06",
+          "townId": "10016020",
+          "note": "未編定村里"
+        },
+        {
+          "row": 1778,
+          "code": "10016020S08",
+          "townId": "10016020",
+          "note": "未編定村里"
+        },
+        {
+          "row": 1779,
+          "code": "10016030S01",
+          "townId": "10016030",
+          "note": "未編定村里"
+        },
+        {
+          "row": 1780,
+          "code": "10016050S01",
+          "townId": "10016050",
+          "note": "未編定村里"
+        },
+        {
+          "row": 2414,
+          "code": "09007020S37",
+          "townId": "09007020",
+          "note": "未編定村里"
+        },
+        {
+          "row": 2415,
+          "code": "09007020S38",
+          "townId": "09007020",
+          "note": "未編定村里"
+        },
+        {
+          "row": 2416,
+          "code": "09007020S39",
+          "townId": "09007020",
+          "note": "未編定村里"
+        },
+        {
+          "row": 2550,
+          "code": "66000120S03",
+          "townId": "66000120",
+          "note": "未編定村里"
+        },
+        {
+          "row": 2615,
+          "code": "10013040I01",
+          "townId": "10013040",
+          "note": "未編定村里"
+        },
+        {
+          "row": 3246,
+          "code": "09020050I01",
+          "townId": "09020050",
+          "note": "未編定村里"
+        },
+        {
+          "row": 3247,
+          "code": "09020050I02",
+          "townId": "09020050",
+          "note": "未編定村里"
+        },
+        {
+          "row": 3248,
+          "code": "09020050I03",
+          "townId": "09020050",
+          "note": "未編定村里"
+        },
+        {
+          "row": 3249,
+          "code": "09020050I04",
+          "townId": "09020050",
+          "note": "未編定村里"
+        },
+        {
+          "row": 3250,
+          "code": "09020050I05",
+          "townId": "09020050",
+          "note": "未編定村里"
+        },
+        {
+          "row": 3251,
+          "code": "09020050I06",
+          "townId": "09020050",
+          "note": "未編定村里"
+        },
+        {
+          "row": 3252,
+          "code": "09020010I01",
+          "townId": "09020010",
+          "note": "未編定村里"
+        },
+        {
+          "row": 3253,
+          "code": "09020020I01",
+          "townId": "09020020",
+          "note": "未編定村里"
+        },
+        {
+          "row": 3949,
+          "code": "10018020S01",
+          "townId": "10018020",
+          "note": "未編定村里"
+        },
+        {
+          "row": 4033,
+          "code": "10015080P01",
+          "townId": "10015080",
+          "note": "未編定村里"
+        },
+        {
+          "row": 4034,
+          "code": "10015010P01",
+          "townId": "10015010",
+          "note": "未編定村里"
+        },
+        {
+          "row": 4082,
+          "code": "64000080S01",
+          "townId": "64000080",
+          "note": "未編定村里"
+        },
+        {
+          "row": 4083,
+          "code": "64000010S01",
+          "townId": "64000010",
+          "note": "未編定村里"
+        },
+        {
+          "row": 4084,
+          "code": "64000030S01",
+          "townId": "64000030",
+          "note": "未編定村里"
+        },
+        {
+          "row": 4085,
+          "code": "64000040S01",
+          "townId": "64000040",
+          "note": "未編定村里"
+        },
+        {
+          "row": 4540,
+          "code": "64000190S01",
+          "townId": "64000190",
+          "note": "未編定村里"
+        },
+        {
+          "row": 4601,
+          "code": "64000020S01",
+          "townId": "64000020",
+          "note": "未編定村里"
+        },
+        {
+          "row": 4852,
+          "code": "64000090S01",
+          "townId": "64000090",
+          "note": "未編定村里"
+        },
+        {
+          "row": 4853,
+          "code": "64000100S01",
+          "townId": "64000100",
+          "note": "未編定村里"
+        },
+        {
+          "row": 4854,
+          "code": "64000110S01",
+          "townId": "64000110",
+          "note": "未編定村里"
+        },
+        {
+          "row": 4932,
+          "code": "10013160S01",
+          "townId": "10013160",
+          "note": "未編定村里"
+        },
+        {
+          "row": 5084,
+          "code": "10013230S01",
+          "townId": "10013230",
+          "note": "未編定村里"
+        },
+        {
+          "row": 5107,
+          "code": "10013240S01",
+          "townId": "10013240",
+          "note": "未編定村里"
+        },
+        {
+          "row": 5516,
+          "code": "65000040R01",
+          "townId": "65000040",
+          "note": "未編定村里"
+        },
+        {
+          "row": 5517,
+          "code": "65000260P02",
+          "townId": "65000260",
+          "note": "未編定村里"
+        },
+        {
+          "row": 5534,
+          "code": "65000280P03",
+          "townId": "65000280",
+          "note": "未編定村里"
+        },
+        {
+          "row": 5539,
+          "code": "65000280P02",
+          "townId": "65000280",
+          "note": "未編定村里"
+        },
+        {
+          "row": 5540,
+          "code": "65000280P01",
+          "townId": "65000280",
+          "note": "未編定村里"
+        },
+        {
+          "row": 5783,
+          "code": "10009130S01",
+          "townId": "10009130",
+          "note": "未編定村里"
+        },
+        {
+          "row": 5784,
+          "code": "10009160S01",
+          "townId": "10009160",
+          "note": "未編定村里"
+        },
+        {
+          "row": 5921,
+          "code": "09007020S40",
+          "townId": "09007020",
+          "note": "未編定村里"
+        },
+        {
+          "row": 5922,
+          "code": "09007020S41",
+          "townId": "09007020",
+          "note": "未編定村里"
+        },
+        {
+          "row": 5923,
+          "code": "09007020S42",
+          "townId": "09007020",
+          "note": "未編定村里"
+        },
+        {
+          "row": 5924,
+          "code": "09007020S43",
+          "townId": "09007020",
+          "note": "未編定村里"
+        },
+        {
+          "row": 5925,
+          "code": "09007020S44",
+          "townId": "09007020",
+          "note": "未編定村里"
+        },
+        {
+          "row": 5967,
+          "code": "09020050I07",
+          "townId": "09020050",
+          "note": "未編定村里"
+        },
+        {
+          "row": 5968,
+          "code": "64000100I02",
+          "townId": "64000100",
+          "note": "未編定村里"
+        },
+        {
+          "row": 5969,
+          "code": "64000100I01",
+          "townId": "64000100",
+          "note": "未編定村里"
+        },
+        {
+          "row": 6082,
+          "code": "10016020S07",
+          "townId": "10016020",
+          "note": "未編定村里"
+        },
+        {
+          "row": 6885,
+          "code": "65000260P01",
+          "townId": "65000260",
+          "note": "未編定村里"
+        },
+        {
+          "row": 7076,
+          "code": "65000020R01",
+          "townId": "65000020",
+          "note": "未編定村里"
+        },
+        {
+          "row": 7092,
+          "code": "65000140R01",
+          "townId": "65000140",
+          "note": "未編定村里"
+        },
+        {
+          "row": 7127,
+          "code": "65000120P02",
+          "townId": "65000120",
+          "note": "未編定村里"
+        },
+        {
+          "row": 7129,
+          "code": "65000120P03",
+          "townId": "65000120",
+          "note": "未編定村里"
+        },
+        {
+          "row": 7133,
+          "code": "65000170P01",
+          "townId": "65000170",
+          "note": "未編定村里"
+        },
+        {
+          "row": 7143,
+          "code": "65000120P01",
+          "townId": "65000120",
+          "note": "未編定村里"
+        },
+        {
+          "row": 7157,
+          "code": "65000100R01",
+          "townId": "65000100",
+          "note": "未編定村里"
+        },
+        {
+          "row": 7184,
+          "code": "65000280P04",
+          "townId": "65000280",
+          "note": "未編定村里"
+        },
+        {
+          "row": 7209,
+          "code": "65000270P01",
+          "townId": "65000270",
+          "note": "未編定村里"
+        },
+        {
+          "row": 7235,
+          "code": "65000220P01",
+          "townId": "65000220",
+          "note": "未編定村里"
+        },
+        {
+          "row": 7243,
+          "code": "65000220P02",
+          "townId": "65000220",
+          "note": "未編定村里"
+        }
+      ],
+      "displayOmittedParts": [
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        },
+        {
+          "code": "10002040003",
+          "name": "大溪里",
+          "reason": "detached polygon outside display extent"
+        }
+      ],
+      "simplification": {
+        "10002": "coverage",
+        "10004": "coverage",
+        "10005": "coverage",
+        "10007": "coverage",
+        "10008": "coverage",
+        "10009": "coverage",
+        "10010": "coverage",
+        "10013": "coverage",
+        "10014": "coverage",
+        "10015": "coverage",
+        "10016": "coverage",
+        "10017": "coverage",
+        "10018": "coverage",
+        "10020": "coverage",
+        "63000": "coverage",
+        "64000": "coverage",
+        "65000": "coverage",
+        "66000": "coverage",
+        "67000": "coverage",
+        "68000": "coverage",
+        "09007": "coverage",
+        "09020": "coverage"
+      },
+      "electionDateIdentity": "unverified",
+      "coordinateEvidence": {
+        "prjPresent": false,
+        "declaredCRS": "TWD97 geographic (EPSG:3824)",
+        "source": "https://data.gov.tw/dataset/130549",
+        "verification": "official dataset metadata plus per-record coordinate bounds; no embedded PRJ"
+      }
+    }
+  ],
+  "relations": [],
+  "historicalSourceDiscovery": {
+    "url": "https://data.gov.tw/dataset/130549",
+    "availableSince": 2017,
+    "downloadAttempt": {
+      "url": "https://www.land.moi.gov.tw/chhtml/DownloadGovDoc?gdid=531&gsno=Z2371J",
+      "access": "unavailable",
+      "httpStatus": 503,
+      "checkedAt": "2026-12-12"
+    },
+    "status": "pending",
+    "additionalAttempts": [
+      {
+        "url": "https://www.land.moi.gov.tw/chhtml/DownloadGovDoc?gdid=530&gsno=TWMT3E",
+        "status": "unavailable",
+        "error": "HTTPSConnectionPool(host='www.land.moi.gov.tw', port=443): Read timed out. (read timeout=10)",
+        "checkedAt": "2026-12-12",
+        "access": "unavailable"
+      },
+      {
+        "url": "https://www.land.moi.gov.tw/chhtml/DownloadGovDoc?gdid=528&gsno=T62AK6",
+        "status": "unavailable",
+        "error": "HTTPSConnectionPool(host='www.land.moi.gov.tw', port=443): Read timed out. (read timeout=10)",
+        "checkedAt": "2026-12-12",
+        "access": "unavailable"
+      },
+      {
+        "url": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/16ACD8E3-6A33-4245-95B7-16819EE74DD0/resource/F9B46555-ABB3-4BEF-AD32-1F7717E24207/download",
+        "version": "2023-09-28",
+        "checkedAt": "2026-12-12",
+        "status": "unavailable",
+        "error": "DNS failure in current Chat container; web download inaccessible"
+      },
+      {
+        "url": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/16ACD8E3-6A33-4245-95B7-16819EE74DD0/resource/BA94E40E-F4DD-483B-9BD1-A87D3369F6A7/download",
+        "version": "2024-09-28",
+        "checkedAt": "2026-12-12",
+        "status": "unavailable",
+        "error": "web download inaccessible"
+      }
+    ],
+    "catalog": [
+      {
+        "version": "nlsc-2023-09-28",
+        "date": "2023-09-28",
+        "status": "imported_reference",
+        "source": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/16ACD8E3-6A33-4245-95B7-16819EE74DD0/resource/F9B46555-ABB3-4BEF-AD32-1F7717E24207/download",
+        "portal": "https://data.gov.tw/dataset/130549"
+      },
+      {
+        "version": "nlsc-2024-09-28",
+        "date": "2024-09-28",
+        "status": "downloaded_quarantined",
+        "source": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/16ACD8E3-6A33-4245-95B7-16819EE74DD0/resource/BA94E40E-F4DD-483B-9BD1-A87D3369F6A7/download",
+        "portal": "https://data.gov.tw/dataset/130549"
+      }
+    ],
+    "intervalCaveat": {
+      "date": "2023-10-13",
+      "releaseNotice": "https://www.nlsc.gov.tw/NLSC_Content.aspx?n=11987&s=297230&sms=9680",
+      "source": "https://segis.moi.gov.tw/STATCloud/QueryInterfaceView?COL=b4ztZicv1EYZH3yH9z%252bJxw%253d%253d",
+      "historicalLayer": "https://maps.nlsc.gov.tw/pro/get_map_message.jsp",
+      "countyCode": "64000",
+      "towns": [
+        "美浓区",
+        "那玛夏区"
+      ],
+      "namedAffectedVillages": [
+        "玛雅里",
+        "达卡努瓦里"
+      ],
+      "note": "2023年10月13日成果公告明确美浓区和那玛夏区部分里界釐整及新竹县部分村里英译名称修正。9月版本为真实历史参考，不能直接认证为2024年投票日准确边界。公告日不等同法定生效日。"
+    },
+    "firstAcquisition": {
+      "runId": 48945024163,
+      "artifactId": 16603513750,
+      "archive2023": {
+        "status": "downloaded_pending_projection_metadata_review",
+        "member": "村里界歷史圖資_112/VILLAGE_NLSC_1120928.shp",
+        "issue": "no .prj; official dataset declares TWD97 geographic; verify all feature coordinate bounds"
+      },
+      "archive2024": {
+        "status": "downloaded_quarantined",
+        "member": "村里界歷史圖資_113/VILLAGE_NLSC_1131128.shp",
+        "issue": "catalogue date 2024-09-28 differs from internal 2024-11-28; not an accepted version"
+      }
+    },
+    "importAttempts": [
+      {
+        "date": "2023-09-28",
+        "source": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/16ACD8E3-6A33-4245-95B7-16819EE74DD0/resource/F9B46555-ABB3-4BEF-AD32-1F7717E24207/download",
+        "checkedAt": "2026-12-12T07:08:33.949661+00:00",
+        "archiveAcquired": true,
+        "sha256": "4ab0c97114524a0f159f25356aaf74dfe6cb486fb4dfcc3a30d4e9934daa09ab",
+        "archiveBytes": 21431732,
+        "shapefileMembers": [
+          "村里界歷史圖資_112/VILLAGE_NLSC_1120928.shp"
+        ],
+        "status": "imported_reference",
+        "count": 7747,
+        "archiveMember": "村里界歷史圖資_112/VILLAGE_NLSC_1120928.shp"
+      },
+      {
+        "date": "2024-09-28",
+        "source": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/16ACD8E3-6A33-4245-95B7-16819EE74DD0/resource/BA94E40E-F4DD-483B-9BD1-A87D3369F6A7/download",
+        "checkedAt": "2026-12-12T07:08:42.537514+00:00",
+        "archiveAcquired": true,
+        "sha256": "306bde68cc06768b20450c937cae397ee80f0f122fbde36457cbb983b984462a",
+        "archiveBytes": 21506426,
+        "shapefileMembers": [
+          "村里界歷史圖資_113/VILLAGE_NLSC_1131128.shp"
+        ],
+        "status": "downloaded_quarantined",
+        "error": "expected dated SHP not unique: ['村里界歷史圖資_113/', '村里界歷史圖資_113/VILLAGE_NLSC_1131128.dbf', '村里界歷史圖資_113/VILLAGE_NLSC_1131128.shp', '村里界歷史圖資_113/VILLAGE_NLSC_1131128.shx']"
+      }
+    ],
+    "unmatchedVillageEvidence": [
+      {
+        "county": "屏东县",
+        "town": "玛家乡",
+        "name": "三和村",
+        "sourceCode": "100132800006",
+        "year": 2024,
+        "office": "president",
+        "reason": "2023-09-28正式档案与2026-11-26参考档案均未列独立对应几何；2023档案没有该代码的未命名或范围外省略记录。现有真实原始票表保留。",
+        "sources": [
+          {
+            "url": "https://www.nlsc.gov.tw/NLSC_Content.aspx?n=1742&s=214388",
+            "note": "国土测绘中心公告曾釐整玛家乡、三和村及排湾村界线；公告不能替代矢量原件。"
+          }
+        ],
+        "geometryStatus": "pending",
+        "allocation": "none"
+      }
+    ]
+  },
+  "administrativeEvents": [
+    {
+      "id": "ntpc-2026-07-01-borough-reorganization",
+      "type": "split_and_boundary_adjustment",
+      "county": "新北市",
+      "effectiveFrom": "2026-07-01",
+      "announcementDate": "2025-12-01",
+      "reviewer": "主 Chat / Codex",
+      "reviewedAt": "2026-12-12",
+      "evidence": {
+        "url": "https://web.law.ntpc.gov.tw/Scripts/PrintFLAWDOC03.aspx?ecase=%E6%96%B0%E5%8C%97%E5%BA%9C%E6%B0%91%E8%A1%8C&ecode=D00200&eno=1142385216&rtype=E",
+        "file": "sources/villages/raw/2026/new-taipei-boundary-announcement.html.gz",
+        "sha256": "0208aea5e64f4dcc8af0ca345ec880d18c54a5177b6182df4488eafe78509b27",
+        "locator": "新北府民行字第1142385216號；公報114年冬字第11期第13頁",
+        "access": "record"
+      },
+      "newVillages": {
+        "林口區": {
+          "新林里": [
+            "南勢里"
+          ],
+          "力行里": [
+            "南勢里"
+          ],
+          "頭湖里": [
+            "湖南里"
+          ],
+          "文湖里": [
+            "湖南里"
+          ]
+        },
+        "淡水區": {
+          "新崁里": [
+            "崁頂里"
+          ],
+          "新市里": [
+            "崁頂里"
+          ]
+        },
+        "五股區": {
+          "芳洲里": [
+            "成泰里",
+            "成功里"
+          ]
+        }
+      },
+      "boundaryAdjustments": {
+        "板橋區": [
+          [
+            "懷翠里",
+            "福翠里"
+          ]
+        ],
+        "三重區": [
+          [
+            "五谷里",
+            "德厚里"
+          ]
+        ],
+        "淡水區": [
+          [
+            "沙崙里",
+            "油車里"
+          ],
+          [
+            "新市里",
+            "新春里"
+          ]
+        ]
+      },
+      "verification": "official_text_and_2026_election_roster_verified",
+      "geometryStatus": "not_certified",
+      "comparability": "not_directly_comparable_without_verified_common_geometry",
+      "note": "公告核实新增7里及8里界调整，未据名称反推村里代码、边界或历史选票；不能直接接续2024曲线。"
+    },
+    {
+      "id": "kaohsiung-2026-07-01-reorganization",
+      "county": "高雄市",
+      "effectiveFrom": "2026-07-01",
+      "verification": "official_announcement_and_current_roster",
+      "geometryStatus": "not_certified",
+      "comparability": "not_directly_comparable_without_verified_common_geometry",
+      "evidence": {
+        "url": "https://niaosong.kcg.gov.tw/News_Content.aspx?n=B376A2B3ECC93463&s=0E891058AB9D996B&sms=881849176A3B3FC1",
+        "corroboration": "https://news.cts.com.tw/cna/local/202512/202512242547133.html"
+      },
+      "changes": [
+        [
+          "盐埕区",
+          [
+            "慈爱里",
+            "博爱里"
+          ],
+          [
+            "北端里"
+          ]
+        ],
+        [
+          "鼓山区",
+          [
+            "龙水里"
+          ],
+          [
+            "南美术馆里",
+            "北美术馆里"
+          ]
+        ],
+        [
+          "左营区",
+          [
+            "祥和里",
+            "屏山里"
+          ],
+          [
+            "屏山里"
+          ]
+        ],
+        [
+          "左营区",
+          [
+            "圣西里",
+            "圣南里"
+          ],
+          [
+            "崇圣里"
+          ]
+        ],
+        [
+          "左营区",
+          [
+            "廍北里",
+            "廍南里"
+          ],
+          [
+            "廍后里"
+          ]
+        ],
+        [
+          "左营区",
+          [
+            "中南里",
+            "中北里"
+          ],
+          [
+            "中北里"
+          ]
+        ],
+        [
+          "楠梓区",
+          [
+            "宏毅里",
+            "宏南里"
+          ],
+          [
+            "宏毅里"
+          ]
+        ],
+        [
+          "凤山区",
+          [
+            "县口里",
+            "成功里"
+          ],
+          [
+            "成功里"
+          ]
+        ]
+      ],
+      "note": "仅记录已核实与缺口有关的调整；非完整全市异动清单，不以现行几何回填旧村里。"
+    },
+    {
+      "id": "zhuangwei-2025-12-01-reorganization",
+      "county": "宜兰县",
+      "effectiveFrom": "2025-12-01",
+      "verification": "official_notice_and_research_handoff",
+      "geometryStatus": "not_certified",
+      "comparability": "not_directly_comparable_without_verified_common_geometry",
+      "evidence": {
+        "url": "https://www.civil.taichung.gov.tw/21804/21807/21825/3130776",
+        "researchPR": 690,
+        "notice": "壯鄉民字第1140005436號"
+      },
+      "changes": [
+        [
+          "壮围乡",
+          [
+            "忠孝村"
+          ],
+          [
+            "壮六村",
+            "顺和村"
+          ]
+        ],
+        [
+          "壮围乡",
+          [
+            "美城村"
+          ],
+          [
+            "美城村",
+            "美间村"
+          ]
+        ]
+      ],
+      "partialTransfers": [
+        [
+          "复兴村",
+          "壮六村"
+        ],
+        [
+          "过岭村",
+          "顺和村"
+        ],
+        [
+          "功劳村",
+          "顺和村"
+        ],
+        [
+          "古亭村",
+          "美城村"
+        ]
+      ]
+    },
+    {
+      "id": "guantian-2026-04-30-split",
+      "county": "台南市",
+      "effectiveFrom": "2026-04-30",
+      "verification": "official_notice_and_research_handoff",
+      "geometryStatus": "not_certified",
+      "comparability": "not_directly_comparable_without_verified_common_geometry",
+      "evidence": {
+        "url": "https://guantian.tainan.gov.tw/News_Content.aspx?n=9055&s=8812466",
+        "researchPR": 691
+      },
+      "changes": [
+        [
+          "官田区",
+          [
+            "东西庄里"
+          ],
+          [
+            "东庄里",
+            "西庄里"
+          ]
+        ]
+      ]
+    }
+  ]
+}
