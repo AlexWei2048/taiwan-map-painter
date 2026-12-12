@@ -109,6 +109,7 @@
  for(const file of ['history-villages.js','history-villages.css','history-2022.js','history-by-election-ui.js'])versions[file]='20261212-linked1';
  Object.assign(versions,{'history-villages.js':'20261212-town-village-drill1','history-2022.js':'20261212-town-village-drill1'});
  versions['history-villages.js']='20261212-ticket-legend1';
+ versions['history-observation-ui.js']='20261212-overview1';
  function createHistoryLoader({loadStyle,loadScript,getView,getCandidates=()=>null,preloadScripts=()=>{},getByElectionCore=()=>null,fetchByElection=(url,options)=>globalThis.fetch(url,options)}){
   let pending=null,trendPending=null,candidatePending=null,byPending=null,byCorePending=null,byDataPending=null;
   function load(){
