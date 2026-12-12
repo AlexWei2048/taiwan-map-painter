@@ -4,7 +4,7 @@
  const offices=["president","legislative","mayor","council","township","governor","provincial-council","national-assembly"];
  const futureOffices=['mayor','council','township'];
  const layers=['county','town','village','council','legislative'];
- const historyKeys=['level','metric','electorate','candidateScope','candidate','party','focus','townFocus','view','scope','overviewCounty','overviewArea','area','detailCounty','identity','detailDistrict','contest','years','analysis','nature','byContest','byTown'];
+ const historyKeys=['villageTown','villageUnit','villageDistrict','villageBallot','villageMetric','villageBasis','villageCandidate','villageParty','villageView','level','metric','electorate','candidateScope','candidate','party','focus','townFocus','view','scope','overviewCounty','overviewArea','area','detailCounty','identity','detailDistrict','contest','years','analysis','nature','byContest','byTown'];
  const predictionKeys=['level','display','metric','electorate','candidate','district','scope','fill'];
  const freeKeys=['electorate','villageTown'];
  const choose=(v,allowed,fallback)=>allowed.includes(v)?v:fallback;

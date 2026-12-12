@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "decisions": [
+    {
+      "id": "cec-pua-u-e006",
+      "sourceLiteral": "\\ue006",
+      "display": "塭",
+      "scope": "台南市安南区塭南里、公塭里",
+      "evidence": [
+        "raw CEC elbase source code and original PUA retained",
+        "TaiwanVotes corresponding original county/town labels and all 6 candidate votes match",
+        "NLSC reference map 67000350003=[塭]南里, 67000350024=公[塭]里"
+      ],
+      "decision": "仅规范化显示、检索；不改变原始名称、代码、票数或历史同一性",
+      "reviewer": "Work / Codex",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "cec-pua-u-f073",
+      "sourceLiteral": "\\uf073",
+      "display": "垅",
+      "scope": "2016台东县关山镇里垅里",
+      "evidence": [
+        "CEC original sourceCode retained",
+        "TaiwanVotes 2016 county file 朱立伦413、蔡英文312、宋楚瑜132一致",
+        "NLSC reference map 10014030005=里垅里"
+      ],
+      "decision": "仅规范化显示、检索；不据参考匹配认证历史边界",
+      "reviewer": "Work / Codex",
+      "date": "2026-12-12"
+    }
+  ]
+}

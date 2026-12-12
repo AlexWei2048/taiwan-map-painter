@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "policy": "三源无固定优先级；未查、失败、无记录分开；村里独立审计，不降低既有上级完整度。",
+  "tasks": [
+    {
+      "id": "village-foundation-20261212",
+      "branch": "feat/village-election-atlas-20261212",
+      "owner": "Work / Codex",
+      "claimedAt": "2026-12-12T00:50:00+08:00",
+      "scope": "村里模型、村里独立审计、2024/2020/2016领导人及2024四种民代票、图鉴和观察入口",
+      "state": "local_acceptance_passed_pending_ci",
+      "conflictAvoidance": "独立 sources/villages 与 assets/village-elections 路径；不修改定期/补选候选人票表及原研究台账。",
+      "datasets": 7,
+      "sourceUnits": 54402,
+      "candidateVoteCells": 374766,
+      "checkedSources": {
+        "cec": {
+          "status": "record",
+          "delivery": "kiang public original-format archive",
+          "directOfficialEndpoint": "unchecked",
+          "files": "sources/villages/raw/",
+          "checks": "逐村票和、四项统计、乡镇/县市汇总、既有正式候选总票"
+        },
+        "taiwanvotes": {
+          "status": "record",
+          "scope": "2016/2020/2024 president, 66 county CSVs",
+          "result": "69900票格全一致；同源分发，不等同独立原件核验",
+          "report": "reports/village-taiwanvotes-crosscheck.json"
+        },
+        "nccu": {
+          "status": "unchecked",
+          "entry": "https://vote.nccu.edu.tw/",
+          "entryAccess": "HTTP 200; entry only, no village query certified"
+        }
+      },
+      "remaining": [
+        "2026/2022/2018/2014地方村里票表",
+        "历史当届边界及区划关系",
+        "逐村三源独立核验",
+        "未匹配与合并统计原始单元",
+        "CI与Pages部署"
+      ],
+      "validation": {
+        "node": "1369 passed",
+        "villageBrowser": "5 passed; Chromium desktop/mobile",
+        "artifacts": "docs/audits/village-20261212/"
+      }
+    }
+  ]
+}
