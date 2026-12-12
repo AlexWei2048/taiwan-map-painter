@@ -90,6 +90,10 @@ test('Mobile map shortcuts and numeric key stay visible with a small viewport',a
  const p=await page(t,route('president',2024,'台北市'),{width:390,height:844});
  await p.selectOption('#villageMetric','share');
  await p.locator('.village-legend-card .metric-chips i').first().waitFor();
+ const tie=p.locator('#villageMap path[data-unit][aria-label*="并列领先"]').first();
+ assert.match(await tie.getAttribute('fill'),/^url\(#vote-tie-/);
+ assert.match(await tie.getAttribute('aria-label'),/各 [\d,]+ 票.*%/);
+ assert.match(await p.innerText('.village-legend-card'),/并列领先/);
  for(const width of [320,390,768]){
   await p.setViewportSize({width,height:844});
   assert.ok(await p.locator('.village-legend-card').isVisible());

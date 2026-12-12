@@ -38,7 +38,7 @@
 .village-map-rail .map-rail-summary>h3{margin:0 0 6px;font-size:17px}
 .village-map-rail .history-overview-cards{margin:0}
 .village-map-rail .map-rail-summary{padding:14px}
-.village-map-rail .village-legend{display:flex;flex-direction:column;align-items:stretch;gap:9px;margin:10px 0 0}
+.village-map-rail .village-legend{display:grid;grid-template-columns:minmax(0,1fr);align-items:stretch;gap:9px;margin:10px 0 0}
 .village-map-rail .village-legend>span{align-items:flex-start}
 .village-gradient-row{display:grid;grid-template-rows:auto auto;align-content:start;gap:6px;padding:6px 0;min-width:0}
 .village-gradient-row strong{font-size:12px;color:#365b49;overflow-wrap:anywhere}
@@ -88,7 +88,6 @@
  .village-workspace .village-map-frame #villageMap{min-height:340px}
  .village-workspace .village-tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}
  .village-workspace .village-tabs .button{min-height:44px}
- .village-map-rail .metric-chips{grid-template-columns:1fr}
  .village-workspace .village-control select{font-size:16px}
  .village-workspace .village-actions{gap:5px}
 }

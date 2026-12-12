@@ -98,10 +98,9 @@ function earlyExpandedFit(fit,rects,pad){
  return[minX,minY,maxX-minX,maxY-minY];
 }
 function earlyVoteRange(metric,values){return {min:0,max:metric==='votes'?Math.max(1,...values.filter(v=>finite(v)&&v>=0)):100};}
-function earlyVoteTone(color,value,range){
- if(!/^#[0-9a-f]{6}$/i.test(color)||!finite(value))return color;
- const amount=Math.max(0,Math.min(1,value/(range.max||1))),rgb=color.slice(1).match(/../g).map(k=>parseInt(k,16));
- return '#'+rgb.map(k=>Math.round(245-(245-k)*(.15+.85*amount)).toString(16).padStart(2,'0')).join('');
+function earlyVoteTone(color,value,range,metric='share'){
+ const scale=typeof module!=='undefined'&&module.exports?require('./election-core.js'):root.ElectionCore;
+ return scale.shade(color,value,range.min,range.max,metric);
 }
 // A missing winner party is not an independent party or a known plurality.
 function earlySeatLeaders(o){return o.parties.some(p=>p.party==='政党待核')?[]:o.parties.filter(p=>p.listed===o.parties[0]?.listed&&p.listed>0).map(p=>p.party);}
@@ -246,7 +245,7 @@ function voteMapModel(){
  return{values,parties:[...parties].sort((a,b)=>a.localeCompare(b,'zh-CN')),range};
 }
 function voteTone(p,value,range){
- const color=partyColorOf(p);return ElectionCore.shade(color,value,range.min,range.max,ctx.metric);
+ return earlyVoteTone(partyColorOf(p),value,range,ctx.metric);
 }
 function voteFill(defs,v,range,width){
  if(!v)return EARLY_MAP_STATES.missing.color;
