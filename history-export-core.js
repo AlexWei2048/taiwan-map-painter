@@ -16,9 +16,9 @@ function decorate(graph,opts={}){
  const width=Math.max(700,Math.ceil(w)),padding=20,plotWidth=width-padding*2,plotHeight=Math.ceil(h*plotWidth/w);
  const titles=opts.title?wrap(opts.title,Math.floor(plotWidth/10)):[];
  const head=titles.length?titles.length*23+16:12;
- const legends=opts.legend||[],items=[];let lx=padding,ly=head+plotHeight+24;
+ const legends=opts.legend||[],bandGroups=opts.bandGroups||[],items=[];let lx=padding,ly=head+plotHeight+24+bandGroups.length*56;
  for(const entry of legends){const name=String(entry.label||''),swatchSpace=26,lines=wrap(name,Math.floor((plotWidth-swatchSpace)/7));for(const [idx,line] of lines.entries()){const size=Math.min(plotWidth,Math.max(90,Array.from(line).reduce((sum,ch)=>sum+(/[^\x00-\x7f]/.test(ch)?13:7),swatchSpace)));if(lx+size>width-padding){lx=padding;ly+=23}items.push({x:lx,y:ly,color:idx===0?entry.color:null,tieColors:idx===0?entry.tieColors:null,text:line});lx+=size;if(idx<lines.length-1){lx=padding;ly+=23}}}
- const footerY=legends.length?ly+26:head+plotHeight+20;
+ const footerY=legends.length?ly+26:head+plotHeight+20+bandGroups.length*56;
  const notes=[SOURCE,...(opts.notes||[])].flatMap(v=>wrap(v,Math.floor(plotWidth/6)));
  const height=footerY+notes.length*16+18;
  const out=svg('svg',{xmlns:NS,viewBox:'0 0 '+width+' '+height,width,height,'font-family':FONT});
@@ -26,6 +26,12 @@ function decorate(graph,opts={}){
  copy.removeAttribute('id');copy.removeAttribute('data-trend-export-viewbox');copy.setAttribute('viewBox',[x,y,w,h].join(' '));copy.setAttribute('x',padding);copy.setAttribute('y',head);copy.setAttribute('width',plotWidth);copy.setAttribute('height',plotHeight);
  copy.setAttribute('font-family',FONT);for(const n of copy.querySelectorAll('[tabindex]'))n.removeAttribute('tabindex');
  out.append(copy);
+ for(const [i,band] of bandGroups.entries()){
+  const y=head+plotHeight+24+i*56,group=svg('g',{'data-export-band-party':band.label});
+  group.append(svg('text',{x:padding,y,'font-size':13,'font-weight':600,fill:'#233d39'},band.label));
+  root.ElectionCore.drawBands(svg,group,band.hex,band.range,band.metric,padding,y+7,Math.min(520,plotWidth),18,14);
+  out.append(group);
+ }
  for(const item of items){let fill=item.color,swatchWidth=11;if(item.tieColors?.length){const colors=item.tieColors.map(p=>p.color);if(colors.length===1)fill=colors[0];else{const id='history-export-legend-tie-'+items.indexOf(item),period=3*colors.length,defs=svg('defs',{}),pattern=svg('pattern',{id,patternUnits:'userSpaceOnUse',width:period,height:period,patternTransform:'rotate(45)'});colors.forEach((c,i)=>pattern.append(svg('rect',{x:i*3,y:0,width:3.05,height:period,fill:c})));defs.append(pattern);out.append(defs);fill='url(#'+id+')'}}if(fill)out.append(svg('rect',{x:item.x,y:item.y-11,width:swatchWidth,height:11,rx:2,fill,stroke:'#9eaaa2','stroke-width':.6}));out.append(svg('text',{x:item.x+(fill?swatchWidth+5:0),y:item.y,'font-size':12,fill:'#233d39'},item.text))}
  notes.forEach((line,i)=>out.append(svg('text',{x:padding,y:footerY+i*16,'font-size':12,fill:'#567365'},line)));
  root.XinhuaWording?.fixNode?.(out);return {out,width,height};

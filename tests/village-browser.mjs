@@ -90,7 +90,7 @@ test('Village coverage links the actual date, archived units and separate by-ele
 test('Mobile map shortcuts and numeric key stay visible with a small viewport',async t=>{
  const p=await page(t,route('president',2024,'台北市'),{width:390,height:844});
  await p.selectOption('#villageMetric','share');
- await p.locator('.village-legend-card .metric-chips i').first().waitFor();
+ await p.locator('.village-legend-card .village-band-scale [data-band]').first().waitFor();
  const tie=p.locator('#villageMap path[data-unit][aria-label*="并列领先"]').first();
  assert.match(await tie.getAttribute('fill'),/^url\(#vote-tie-/);
  assert.match(await tie.getAttribute('aria-label'),/各 [\d,]+ 票.*%/);
@@ -106,4 +106,67 @@ test('Mobile map shortcuts and numeric key stay visible with a small viewport',a
  assert.ok((await p.locator('#villageMap').boundingBox()).y<440);
  await p.uncheck('#showLabels');await p.locator('#villageMap text[data-label-tier]').first().waitFor({state:'hidden'});
  assert.ok(await p.locator('#villageMap [data-decoration="north-arrow"]').isVisible());
+});
+
+test('Village selected detail clears on election changes and restores a linked unit',{timeout:90000},async t=>{
+ const p=await page(t,route('president',2024,'台北市'));
+ await p.selectOption('#historyCounty','village-town:63000010');
+ const first=p.locator('#villageMap path[data-unit]').first();
+ await first.focus();await p.keyboard.press('Enter');
+ await p.locator('#villageDetail table').first().waitFor();
+ await p.selectOption('#historyYear','2020');
+ await p.waitForFunction(()=>HistoryVillages.getData()?.d.year===2020);
+ await p.selectOption('#historyCounty','village-town:63000010');
+ const next=p.locator('#villageMap path[data-unit]').first();
+ await next.focus();
+ assert.equal(await p.locator('#villageDetail').innerText(),await next.getAttribute('aria-label'));
+ assert.equal(await p.locator('#villageMap .village-selected').count(),0);
+ const unit=await next.getAttribute('data-unit');
+ await p.selectOption('#villageUnitFilter',unit);
+ assert.equal(await p.evaluate(()=>SiteRouting.parse(location.hash).villageUnit),unit);
+ await p.reload();await p.locator('#villageCoverage').waitFor();
+ assert.equal(await p.locator('#villageUnitFilter').inputValue(),unit);
+ assert.equal(await p.locator('#villageMap .village-selected').count(),1);
+ await p.locator('#villageDetail table').first().waitFor();
+});
+
+test('Village detail and result list share election marks, exports identify office and search stays in results',{timeout:90000},async t=>{
+ const p=await page(t,route('president',2024,'台北市'));
+ await p.selectOption('#historyCounty','village-town:63000010');
+ const item=p.locator('#villageMap path[data-unit]').first();
+ await item.focus();await p.keyboard.press('Enter');
+ await p.locator('#villageDetail img[alt=当选]').waitFor();
+ assert.equal(await p.locator('#villageDetail img[alt=当选]').count(),1);
+ assert.doesNotMatch(await p.locator('#villageDetail').innerText(),/未当选/);
+ await p.click('#villageView-results');
+ assert.ok(await p.locator('.village-grouped-table img[alt=当选]').count()>0);
+ await p.fill('#villageSearch','不存在的测试村里');await p.locator('#villageSearch').press('Tab');
+ await p.getByText('没有符合当前范围或搜索条件的统计单元。').waitFor();
+ await p.click('#villageView-map');
+ assert.equal(await p.locator('#villageMap path[data-unit]').count(),33);
+ const d=p.waitForEvent('download');await p.getByRole('button',{name:'导出 SVG',exact:true}).click();
+ assert.match((await d).suggestedFilename(),/台湾地区领导人/);
+});
+
+test('Village map and exported legend use identical shared discrete bands',{timeout:90000},async t=>{
+ const p=await page(t,route('president',2024,'台北市'));
+ for(const metric of ['share','votes','turnout','validRate']){
+  await p.selectOption('#villageMetric',metric);
+  await p.locator('.village-band-scale [data-band]').first().waitFor();
+  const result=await p.evaluate(()=>{
+   const get=(g,attr)=>[...g.querySelectorAll('['+attr+']')].map(row=>({name:row.getAttribute(attr),bands:[...row.querySelectorAll('rect[data-band]')].map(n=>[n.getAttribute('data-band'),n.getAttribute('fill')])}));
+   const ui=get(document,'data-village-band-party');
+   const exported=new DOMParser().parseFromString(HistoryVillages.preparedSvg(),'image/svg+xml');
+   const output=get(exported,'data-export-band-party');
+   const map=[...document.querySelectorAll('#villageMap path[data-village-band]')].filter(n=>!n.getAttribute('fill').startsWith('url(')).map(n=>[n.getAttribute('data-village-band'),n.getAttribute('fill')]);
+   const known=new Set(ui.flatMap(g=>g.bands.map(b=>JSON.stringify(b))));
+   return {ui,output,allMapBandsKnown:map.length>0&&map.every(b=>known.has(JSON.stringify(b)))};
+  });
+  assert.ok(result.ui.length);
+  assert.deepEqual(result.ui,result.output);
+  assert.ok(result.allMapBandsKnown);
+ }
+ await p.setViewportSize({width:320,height:844});
+ assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth),320);
+ await p.screenshot({path:'artifacts/village-browser/shared-band-legend-mobile.png',fullPage:true});
 });
