@@ -21,3 +21,29 @@ test('Village trend points omit absent denominators but retain actual zero share
  assert.deepEqual(C.trendPoints(h,'甲'),[{index:0,year:2016,share:10},{index:2,year:2024,share:0}]);
  assert.deepEqual(C.trendPoints(h,'乙'),[]);
 });
+
+test('Explicit reference aliases require both original labels, code and scope; collisions stay unmatched',()=>{
+ const u={id:'a',unitType:'village',sourceCode:'100091800016',county:'云林县',town:'四湖乡',name:'萡子村'},f={id:'10009180016',county:'云林县',town:'四湖乡',name:'[萡]子村'};
+ assert.equal(C.referenceMatches([u],[f]).get('a'),f);
+ assert.equal(C.referenceMatch(u,[f]).comparable,false);
+ assert.equal(C.referenceMatches([{...u,sourceCode:null}],[f]).size,0);
+ assert.equal(C.referenceMatches([{...u,sourceCode:'wrong'}],[f]).size,0);
+ assert.equal(C.referenceMatches([u,{...u,id:'b',name:'[萡]子村'}],[f]).size,0);
+ assert.equal(C.referenceMatches([u,{...u,id:'b'}],[f]).size,0);
+ assert.equal(C.referenceMatches([u],[f,{...f,id:'other',name:'萡子村'}]).size,0);
+ assert.equal(C.referenceMatches([{...u,unitType:'combined'}],[f]).size,0);
+});
+
+test('Historical village geometry uses actual election date, ingested files and county scope, never a future snapshot',()=>{
+ const v=(date,county='63000')=>({version:'nlsc-'+date,date,available:true,status:'historical_reference',source:'https://data.gov.tw/dataset/130549',sha256:'a'.repeat(64),countyFiles:{[county]:'assets/village-history/'+date+'/'+county+'.json'}});
+ const reference={version:'current',date:'2026-11-26',countyParts:{'63000':[1,2],'10002':[3]}};
+ const r={reference,versions:[v('2024-09-28'),v('2023-09-28'),{...v('2023-12-01'),available:false},{...v('2024-01-01'),sha256:''}]};
+ assert.equal(C.geometrySelection(r,'2024-01-13','63000').date,'2023-09-28');
+ assert.equal(C.geometrySelection(r,'2024-10-01','63000').date,'2024-09-28');
+ assert.equal(C.geometrySelection(r,'2024-01-13','10002').status,'current_reference');
+ assert.equal(C.geometrySelection(r,'2020-01-11','63000').status,'current_reference');
+ assert.equal(C.geometrySelection(r,'2024-02-31','63000').status,'current_reference');
+ assert.equal(C.geometrySelection(r,'2026-11-28','63000').status,'current_reference');
+ assert.equal(C.geometrySelection(r,'2024-01-13','63000').status,'historical_reference');
+ assert.match(C.geometryLabel(C.geometrySelection(r,'2024-01-13','63000')),/历史参考边界 2023-09-28/);
+});
