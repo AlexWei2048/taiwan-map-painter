@@ -891,5 +891,13 @@
     ],
     "preserveRawObservations": true,
     "missingIsNotZero": true
+  },
+  "supplementalAudits": {
+    "village": {
+      "config": "assets/village-elections/manifest.json",
+      "audit": "reports/village-completeness.json",
+      "queue": "reports/village-backfill-queue.json",
+      "affectsParentCoreCompleteness": false
+    }
   }
 }

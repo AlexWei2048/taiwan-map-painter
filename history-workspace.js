@@ -862,6 +862,7 @@
   }).catch(error=>{status.textContent='历史趋势模块载入失败：'+error.message+' ';const retry=document.createElement('button');retry.type='button';retry.className='button quiet';retry.textContent='重试';retry.onclick=()=>syncTrends();status.append(retry)}).finally(()=>{trendLoading=null});
  }
  function render(){
+  if(root.History2022View?.villageActive?.())return;
   if(root.HistoryEarlyWorkspace?.active())return;
   state=readSelection();
   chooseOverviewOnMapChange();

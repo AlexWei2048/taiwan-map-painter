@@ -15,3 +15,10 @@ test('annotation edits invalidate downloads and debounce refresh until input sto
  assert.equal(v.queued,1);assert.equal(v.delay,650);f.flush();assert.equal(f.state().refreshes,1);
  f.input();f.close();f.flush();assert.equal(f.state().refreshes,1);
 });
+
+test('Village preview invalidates after a village filter change even when the parent scope is unchanged',()=>{
+ const key=s.slice(s.indexOf(' function context(){'),s.indexOf(' function release()'));
+ let town='first';const scope={History2022View:{villageActive:()=>true,routeSelection:()=>({villageTown:town})}};
+ const h=new Function('exportContextKey','globalThis','let state={exportSettings:{}},prepared=null;const dialog={open:true};'+key+';return {make:()=>prepared={state,context:context()},valid:isCurrentPreview}')(()=> 'same-parent',scope);
+ const p=h.make();assert.equal(h.valid(p),true);town='second';assert.equal(h.valid(p),false);
+});

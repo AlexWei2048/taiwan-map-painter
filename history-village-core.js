@@ -1,0 +1,42 @@
+/* Village statistics use source units, never polling-station address guesses. */
+(function(root,factory){const api=factory();if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.HistoryVillageCore=api})(globalThis,function(){
+'use strict';
+const integer=n=>Number.isSafeInteger(n)&&n>=0;
+function validate(s){
+ const e=[];if(s?.schemaVersion!==1||!Number.isInteger(s.year)||!Array.isArray(s.units)||!Array.isArray(s.candidates))return ['村里资料版本不兼容'];
+ const ids=new Set(s.candidates.map(c=>c.id)),units=new Set();if(ids.size!==s.candidates.length)e.push('重复候选人');
+ for(const u of s.units){if(!u.id||units.has(u.id))e.push('重复或空统计单元');units.add(u.id);if(u.countyCode!==s.countyCode||!u.townCode||!u.name||!['village','combined','unresolved'].includes(u.unitType))e.push('统计单元范围无效');
+  const p=u.statistics||{},vs=u.votes||[],seen=new Set();for(const [c,v] of vs){if(!ids.has(c)||seen.has(c)||!integer(v))e.push('候选人票格无效');seen.add(c)}
+  if(!['valid_votes','invalid_votes','ballots_cast','registered_voters'].every(k=>integer(p[k]))||p.valid_votes+p.invalid_votes!==p.ballots_cast||p.ballots_cast>p.registered_voters||vs.reduce((a,r)=>a+r[1],0)!==p.valid_votes)e.push('票数与投票统计不闭合');
+ }return [...new Set(e)];
+}
+function result(u,candidates,{basis='candidate',candidate='',party=''}={}){
+ const index=candidates instanceof Map?candidates:new Map(candidates.map(c=>[c.id,c]));
+ const rows=u.votes.map(([id,votes])=>({...index.get(id),votes,share:u.statistics.valid_votes>0?votes/u.statistics.valid_votes*100:null})).sort((a,b)=>b.votes-a.votes||Number(a.number)-Number(b.number));
+ const p=new Map();for(const r of rows)p.set(r.party,(p.get(r.party)||0)+r.votes);
+ const parties=[...p].map(([name,votes])=>({name,party:name,votes,share:u.statistics.valid_votes>0?votes/u.statistics.valid_votes*100:null})).sort((a,b)=>b.votes-a.votes||a.name.localeCompare(b.name));
+ const ranked=basis==='party'?parties:rows;
+ const leaders=u.statistics.valid_votes>0?ranked.filter(r=>r.votes===ranked[0]?.votes):[];
+ const chosen=candidate?rows.find(r=>r.id===candidate):party?parties.find(r=>r.party===party):leaders[0];
+ return{unit:u,rows,parties,leaders,chosen,status:u.statistics.registered_voters===0?'ineligible':u.statistics.valid_votes===0?'zero-votes':leaders.length>1?'tie':'record',turnout:u.statistics.registered_voters>0?100*u.statistics.ballots_cast/u.statistics.registered_voters:null,validRate:u.statistics.ballots_cast>0?100*u.statistics.valid_votes/u.statistics.ballots_cast:null};
+}
+function summary(results,basis='party'){
+ const stats={registered_voters:0,ballots_cast:0,valid_votes:0,invalid_votes:0},leading=new Map(),votes=new Map();let valid=0,ties=0,zero=0,ineligible=0,villages=0,combined=0;
+ for(const r of results){for(const k of Object.keys(stats))stats[k]+=r.unit.statistics[k];r.unit.unitType==='village'?villages++:combined++;
+  for(const p of r.parties)votes.set(p.party,(votes.get(p.party)||0)+p.votes);
+  if(r.status==='ineligible'){ineligible++;continue}if(r.status==='zero-votes'){zero++;continue}valid++;
+  const ps=r.parties,top=ps.filter(p=>p.votes===ps[0]?.votes);if(top.length!==1){ties++;continue}
+  leading.set(top[0].party,(leading.get(top[0].party)||0)+1);
+ }
+ return{...stats,total:results.length,villages,combined,valid,ties,zero,ineligible,parties:[...votes].map(([party,n])=>({party,votes:n,share:stats.valid_votes?n/stats.valid_votes*100:null,leading:leading.get(party)||0,leadingShare:valid?(leading.get(party)||0)/valid*100:null})).sort((a,b)=>b.votes-a.votes)};
+}
+// A reference display match is NOT evidence of historical identity or comparability.
+function referenceMatch(u,features){
+ if(u.unitType!=='village')return null;
+ const found=features.filter(f=>f.county===u.county&&f.town===u.town&&f.name.replaceAll('[塭]','塭')===u.name);
+ return found.length===1?{feature:found[0],status:'reference',comparable:false}:null;
+}
+function comparable(a,b,relations=[]){if(!a||!b||a.year===b.year)return false;return relations.some(r=>r.verified===true&&['unchanged','rename','verified_common_area'].includes(r.kind)&&r.evidence?.length&&r.from===a.id&&r.fromYear===a.year&&r.to===b.id&&r.toYear===b.year)}
+function rateParties(snapshots){const out=new Set();for(const s of snapshots)for(const p of s.parties||[])if(p.share>1)out.add(p.party);return out}
+return{integer,validate,result,summary,referenceMatch,comparable,rateParties};
+});

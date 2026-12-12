@@ -2,9 +2,9 @@ const {test}=require('node:test');
 const assert=require('node:assert/strict');
 const fs=require('node:fs');
 const app=fs.readFileSync('app.js','utf8');
-function harness(level){
+function harness(level,villageTown=level==='villages'?'63000010':''){
  const frames=new Map(),timers=new Map();let serial=0,writes=0,layouts=0;
- const state={level,labels:true};
+ const state={level,labels:true,villageTown};
  const source=app.slice(app.indexOf('let viewFrame=0'),app.indexOf('\nfunction geometryLayout'));
  const api=new Function('state','$','requestAnimationFrame','cancelAnimationFrame','setTimeout','clearTimeout','renderLabels','fittedView','activeElectorate','identityPanelsActive','panelIdentities','exportPanelFilter',
   'let view={x:0,y:0,w:1200,h:900},baseView={...view};'+source+';return {applyView,fit,flushView,scheduleNavigationLabels}')(
@@ -36,3 +36,5 @@ test('Workspace does not reintroduce a per-frame label layout wrapper',()=>{
  assert.doesNotMatch(workspace,/applyView\s*=\s*function/);
  assert.doesNotMatch(workspace,/requestAnimationFrame\(renderLabels\)/);
 });
+
+test('Nationwide and county village overviews keep static upper-level labels during navigation',()=>{const h=harness('villages','');for(let i=0;i<100;i++)h.api.applyView();assert.equal(h.timers.size,0);h.frame();h.settle();assert.equal(h.writes,1);assert.equal(h.layouts,0)});
