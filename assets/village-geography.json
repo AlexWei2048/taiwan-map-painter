@@ -92,8 +92,6 @@
       "count": 7747,
       "sourceRecords": 7953,
       "countyFiles": {
-        "09007": "assets/village-history/2023-09-28/09007.json",
-        "09020": "assets/village-history/2023-09-28/09020.json",
         "10002": "assets/village-history/2023-09-28/10002.json",
         "10004": "assets/village-history/2023-09-28/10004.json",
         "10005": "assets/village-history/2023-09-28/10005.json",
@@ -113,11 +111,11 @@
         "65000": "assets/village-history/2023-09-28/65000.json",
         "66000": "assets/village-history/2023-09-28/66000.json",
         "67000": "assets/village-history/2023-09-28/67000.json",
-        "68000": "assets/village-history/2023-09-28/68000.json"
+        "68000": "assets/village-history/2023-09-28/68000.json",
+        "09007": "assets/village-history/2023-09-28/09007.json",
+        "09020": "assets/village-history/2023-09-28/09020.json"
       },
       "countyCounts": {
-        "09007": 22,
-        "09020": 37,
         "10002": 233,
         "10004": 192,
         "10005": 275,
@@ -137,7 +135,9 @@
         "65000": 1032,
         "66000": 625,
         "67000": 649,
-        "68000": 516
+        "68000": 516,
+        "09007": 22,
+        "09020": 37
       },
       "townCount": 368,
       "unnamedRecords": [
@@ -1881,8 +1881,6 @@
         }
       ],
       "simplification": {
-        "09007": "coverage",
-        "09020": "coverage",
         "10002": "coverage",
         "10004": "coverage",
         "10005": "coverage",
@@ -1902,7 +1900,9 @@
         "65000": "coverage",
         "66000": "coverage",
         "67000": "coverage",
-        "68000": "coverage"
+        "68000": "coverage",
+        "09007": "coverage",
+        "09020": "coverage"
       },
       "electionDateIdentity": "unverified",
       "coordinateEvidence": {
@@ -1971,9 +1971,20 @@
       }
     ],
     "intervalCaveat": {
+      "date": "2023-10-13",
+      "releaseNotice": "https://www.nlsc.gov.tw/NLSC_Content.aspx?n=11987&s=297230&sms=9680",
       "source": "https://segis.moi.gov.tw/STATCloud/QueryInterfaceView?COL=b4ztZicv1EYZH3yH9z%252bJxw%253d%253d",
-      "date": "2023-10-17",
-      "note": "112年10月参考界图说明高雄那玛夏区界线釐整；9月版本不可直接认证为1月投票日准确边界。"
+      "historicalLayer": "https://maps.nlsc.gov.tw/pro/get_map_message.jsp",
+      "countyCode": "64000",
+      "towns": [
+        "美浓区",
+        "那玛夏区"
+      ],
+      "namedAffectedVillages": [
+        "玛雅里",
+        "达卡努瓦里"
+      ],
+      "note": "2023年10月13日成果公告明确美浓区和那玛夏区部分里界釐整及新竹县部分村里英译名称修正。9月版本为真实历史参考，不能直接认证为2024年投票日准确边界。公告日不等同法定生效日。"
     },
     "firstAcquisition": {
       "runId": 48945024163,
@@ -2016,6 +2027,25 @@
         ],
         "status": "downloaded_quarantined",
         "error": "expected dated SHP not unique: ['村里界歷史圖資_113/', '村里界歷史圖資_113/VILLAGE_NLSC_1131128.dbf', '村里界歷史圖資_113/VILLAGE_NLSC_1131128.shp', '村里界歷史圖資_113/VILLAGE_NLSC_1131128.shx']"
+      }
+    ],
+    "unmatchedVillageEvidence": [
+      {
+        "county": "屏东县",
+        "town": "玛家乡",
+        "name": "三和村",
+        "sourceCode": "100132800006",
+        "year": 2024,
+        "office": "president",
+        "reason": "2023-09-28正式档案与2026-11-26参考档案均未列独立对应几何；2023档案没有该代码的未命名或范围外省略记录。现有真实原始票表保留。",
+        "sources": [
+          {
+            "url": "https://www.nlsc.gov.tw/NLSC_Content.aspx?n=1742&s=214388",
+            "note": "国土测绘中心公告曾釐整玛家乡、三和村及排湾村界线；公告不能替代矢量原件。"
+          }
+        ],
+        "geometryStatus": "pending",
+        "allocation": "none"
       }
     ]
   },

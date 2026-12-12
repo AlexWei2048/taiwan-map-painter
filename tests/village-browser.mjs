@@ -196,3 +196,22 @@ test('Village scope navigation, keyboard map movement and rerendered controls re
  assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth),390);
  await p.screenshot({path:'artifacts/village-browser/accessible-controls-mobile.png',fullPage:true});
 });
+
+test('Village historical snapshot is selected by actual polling date and used for map and export',{timeout:90000},async t=>{
+ const p=await page(t,route('president',2024,'高雄市'));
+ await p.locator('#villageBoundaryVersion').waitFor();
+ assert.match(await p.locator('#villageBoundaryVersion').innerText(),/历史参考边界 2023-09-28/);
+ assert.match(await p.locator('#villageBoundaryVersion').innerText(),/美浓区、那玛夏区/);
+ const prior=await p.evaluate(()=>{const d=HistoryVillages.getData(),u=d.units.find(u=>u.town==='盐埕区'&&u.name==='慈爱里');return {date:d.geometryByCounty.get('64000').date,unit:u.id,feature:d.matches.get(u.id)?.id,path:d.matches.get(u.id)?.d}});
+ assert.equal(prior.date,'2023-09-28');assert.equal(prior.feature,'64000010002');
+ assert.equal(await p.locator('#villageMap path[data-unit]').count(),890);
+ const path=JSON.parse(await readFile('assets/village-history/2023-09-28/64000.json','utf8')).find(f=>f.id===prior.feature).d;
+ assert.equal(prior.path,path);assert.equal(await p.locator('#villageMap path[data-unit="'+prior.unit+'"]').getAttribute('d'),path);
+ assert.match(await p.evaluate(()=>HistoryVillages.preparedSvg()),/历史参考边界 2023-09-28/);
+ const csv=p.waitForEvent('download');await p.getByRole('button',{name:'导出当前范围 CSV',exact:true}).click();
+ const file=await csv;await file.saveAs('artifacts/village-browser/kaohsiung-historical.csv');
+ assert.match(await readFile('artifacts/village-browser/kaohsiung-historical.csv','utf8'),/历史参考边界 2023-09-28/);
+ await p.screenshot({path:'artifacts/village-browser/kaohsiung-2024-historical.png',fullPage:true});
+ await p.selectOption('#historyYear','2020');await p.waitForFunction(()=>HistoryVillages.getData()?.d.year===2020);
+ assert.match(await p.locator('#villageBoundaryVersion').innerText(),/现行参考边界 2026-11-26/);
+});
