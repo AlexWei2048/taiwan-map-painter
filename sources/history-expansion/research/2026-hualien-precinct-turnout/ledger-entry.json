@@ -1,0 +1,16 @@
+{
+  "researchId":"2026-hualien-precinct-turnout",
+  "baseMain":"63d04a36f209e4bda9d9035512c27cc2382f46a2",
+  "electionDate":"2026-11-28",
+  "countyCode":"10015",
+  "status":"submitted_for_review",
+  "taskIds":["village-scope:mayor:2026:花莲县","village-scope:council:2026:花莲县","village-scope:township:2026:花莲县"],
+  "scope":"13 towns × five ballot categories; 344 polling stations. Station-level registered voters, votes cast, valid votes, and invalid votes, not village returns.",
+  "stationBallotRows":1720,
+  "newStatisticFields":6880,
+  "sourceFragments":65,
+  "archiveSha256":"9e95c6515307205a02f6c85a1fd7b3d96770ee5dd31c27d417e194f03edf55c2",
+  "menu":{"url":"https://vote.cec.gov.tw/2026-local/assets/def/tree-compiled.2026-local.min.json","sha256":"5710744f07f5b3576ce278f4b3da5df71c6f28e6cc91819bc57bbdb5edf2fa36"},
+  "sourceReview":{"CEC":"record: official HTML counting pages and township subtotals","NCCU":"unchecked for station fields","TaiwanVotes":"unchecked for station fields","related":"#693 station and town IDs only, not ballot-specific village assignment"},
+  "next":["candidate-by-station returns","ballot-specific village scopes as of election date","玉里泰昌里14鄰 at 0304 or 0305; official correction required before resolving"]
+}
