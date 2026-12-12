@@ -143,6 +143,32 @@ function referenceMatches(units,features){
  for(const [id,f] of matched)if(used.get(f.id)!==1)matched.delete(id);
  return matched;
 }
+// A named combined return is a single display feature. Never turn its
+// members into standalone returns or include them in referenceMatches.
+function combinedReferences(units,features){
+ const result=new Map(),index=new Map(),claims=new Map();
+ if(!units.some(u=>u.unitType==='combined'))return result;
+ const key=(u,n)=>[u.county,u.town,referenceName(n)].join('|');
+ for(const f of features){
+  const k=key(f,f.name);
+  index.set(k,index.has(k)?null:f);
+ }
+ for(const u of units)for(const n of u.name.split('、')){
+  const k=key(u,n);claims.set(k,(claims.get(k)||0)+1);
+ }
+ const used=new Set(referenceMatches(units,features).values());
+ for(const u of units){
+  if(u.unitType!=='combined')continue;
+  const names=u.name.split('、'),codes=u.memberSourceCodes||[];
+  if(names.length<2||codes.length&&(codes.length!==names.length||new Set(codes).size!==codes.length||codes.some(c=>!c.startsWith(u.townCode))))continue;
+  const members=names.map(n=>claims.get(key(u,n))===1&&index.get(key(u,n)));
+  if(members.some(f=>!f||used.has(f)||f.townId!==u.townCode)||new Set(members.map(f=>f.id)).size!==members.length)continue;
+  const box=[0,1,2,3].map(i=>(i<2?Math.min:Math.max)(...members.map(f=>f.box[i])));
+  result.set(u.id,{id:u.id,county:u.county,town:u.town,name:u.name,box,center:members[0].center,
+   labelAnchor:members[0].labelAnchor,memberIds:members.map(f=>f.id),d:members.map(f=>f.d).join(' ')});
+ }
+ return result;
+}
 // Select only an ingested, checksummed snapshot, per actual polling date and county.
 function geometrySelection(registry,date,countyCode){
  const iso=s=>typeof s==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(s)&&Number.isFinite(Date.parse(s+'T00:00:00Z'))&&new Date(s+'T00:00:00Z').toISOString().slice(0,10)===s;
@@ -186,5 +212,5 @@ function overviewMetrics(rs){
  const s=summary(rs),singles=rs.filter(r=>r.unit.unitType==='village'),combined=rs.filter(r=>r.unit.unitType==='combined').length;
  return {...s,singles:singles.length,combined,unresolved:rs.length-singles.length-combined,turnout:s.registered_voters>0?100*s.ballots_cast/s.registered_voters:null,validRate:s.ballots_cast>0?100*s.valid_votes/s.ballots_cast:null};
 }
-return{integer,validate,result,summary,referenceName,referenceMatch,referenceMatches,geometrySelection,geometryLabel,comparable,rateParties,parentScope,tieParties,mapMetric,overviewMetrics,electionStatus,trendPoints};
+return{integer,validate,result,summary,referenceName,referenceMatch,referenceMatches,combinedReferences,geometrySelection,geometryLabel,comparable,rateParties,parentScope,tieParties,mapMetric,overviewMetrics,electionStatus,trendPoints};
 });

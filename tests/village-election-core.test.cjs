@@ -47,3 +47,16 @@ test('Historical village geometry uses actual election date, ingested files and 
  assert.equal(C.geometrySelection(r,'2024-01-13','63000').status,'historical_reference');
  assert.match(C.geometryLabel(C.geometrySelection(r,'2024-01-13','63000')),/历史参考边界 2023-09-28/);
 });
+
+test('Matsu combined returns keep one feature per original group, never paint partial or ambiguous membership',()=>{
+ const {units}=require('../assets/village-elections/2024-president-regional/09007.json');
+ const fs=require('../assets/village-history/2023-09-28/09007.json');
+ const groups=C.combinedReferences(units,fs),one=units[1];
+ assert.equal(groups.size,8);
+ assert.equal(C.referenceMatches(units,fs).size,1);
+ assert.equal(new Set([...groups.values()].flatMap(f=>f.memberIds)).size,21);
+ assert.equal(C.combinedReferences(units,fs.filter(f=>f.name!=='福沃村')).has(one.id),false);
+ assert.equal(C.combinedReferences(units,[...fs,fs.find(f=>f.name==='复兴村')]).has(one.id),false);
+ assert.equal(C.combinedReferences([...units,{...one,id:'other',unitType:'village',name:'福沃村'}],fs).has(one.id),false);
+ assert.equal(C.combinedReferences([{...one,memberSourceCodes:['wrong']}],fs).size,0);
+});

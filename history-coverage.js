@@ -4248,7 +4248,23 @@ if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Pr
  }
  async function loadLegislative1989Coverage(norm=defaultNorm,fetcher=root.fetch){const res=await fetcher(legislative1989Path,{cache:'no-cache'});if(!res.ok)throw Error('1989民代档案读取失败');return legislative1989Coverage(await res.json(),norm)}
 
- const api={appendNantou1990TownshipYearbook,appendAssembly96AdditionalRosters,appendPenghu2024FiveBallots,appendAssembly1996RegistrationReview,legislative1989Coverage,loadLegislative1989Coverage,appendAssembly1991Bulletins,appendPenghuLaterReview,appendPenghu1990Period,appendPenghu1990Gender,appendYunlin1990FourTowns,appendEastLocal,eastGazetteChecks,appendHualien1994WinnerEvidence,appendCentralEarly,isEarlyLocalCycle,loadEarlyLocalCoverage,appendTaoyuanEarly,council1989Coverage,loadExpansionCoverage,applyExpansionStandard,provincialTaipei1989OriginalCoverage,assemblyTaipei1996OriginalCoverage,assembly1996KaohsiungOriginalCoverage,assembly1991ListTextCoverage,assembly1996PartyCountCoverage,provincialTermReview,provincialMiaoliTownReview,assembly1996ProfileCoverage,assembly2005NominationCoverage,provincialCouncil1989TaoyuanCoverage,assembly1991AggregateCoverage,assembly1991InventoryCoverage,township1990Coverage,council1990Coverage,kaohsiungCouncil1990Coverage,taipeiCouncil1990Coverage,yilanTownship1990Coverage,yilanCouncil1990Coverage,taipeiTownship1990Coverage,earlyAssemblyTaipei1991Coverage,earlyAssemblyKaohsiung1991Coverage,adjudicateYilanAssembly1996,earlyAssemblyOfficialCoverage,earlyAssemblyListOfficialCoverage,provincialCouncil1989OfficialCoverage,provincialCouncilByElectionCoverage,provincialByElectionAudit,validateYilanProvincialArchive,provincialCouncil1989Coverage,earlyLocalCoverage,assemblyByElectionCoverage,earlyAssemblyCoverage,nationalAssemblyCoverage,provincialCouncilCoverage,governorCoverage,byElectionMatrix,analyze,composeLocalRoster,appendLocal2010Dimensions,appendLocal2009Sources,appendPingtungFive,prepareOptions,cycleEvidence,labels,countyKey,countyLabel,countyRows,applicability,matrixEntry,explicitTownScope,canonicalTown,applyGeographicReport};
+ // Derive the town view from the original audit, keeping county core scores intact.
+ function townCoverage(entry,office){
+  if(office==='township'||['na','error','missing'].includes(entry.status))return entry;
+  const splitKeys=['town_split','town_statistics','legislative_town_profile'];
+  const metrics=(entry.metrics||[]).filter(m=>splitKeys.includes(m.key)||
+    !m.key&&['geography','statistics'].includes(m.group)&&/乡镇|分乡|逐乡/.test(m.label));
+  const gap=entry.geographyGaps?.length||entry.townProfileGaps||metrics.some(m=>valid(m.total)&&m.complete<m.total);
+  const hasRows=entry.townRows>0||metrics.some(m=>m.complete>0);
+  const paired=metrics.some(m=>m.key==='town_split')&&metrics.some(m=>['town_statistics','legislative_town_profile'].includes(m.key));
+  const verified=entry.byRecords?.some(r=>r.town==='verified');
+  const conflict=entry.geographicCorrespondence?.status==='conflict'||metrics.some(m=>m.auditState==='conflict')||entry.byRecords?.some(r=>r.electorateConflict);
+  const status=conflict?'conflict':gap?'partial':!hasRows?'unknown':
+    paired&&entry.status==='recorded'?'recorded':paired||verified?'partial_verified':'unknown';
+  return {...entry,status,metrics,scopeOnly:true,dataStatus:conflict?'conflict':gap?'partial':paired?'complete':'unknown',
+   verificationStatus:status==='recorded'?'verified':status==='partial_verified'?'partial':conflict?'conflict':'unverified'};
+ }
+ const api={townCoverage,appendNantou1990TownshipYearbook,appendAssembly96AdditionalRosters,appendPenghu2024FiveBallots,appendAssembly1996RegistrationReview,legislative1989Coverage,loadLegislative1989Coverage,appendAssembly1991Bulletins,appendPenghuLaterReview,appendPenghu1990Period,appendPenghu1990Gender,appendYunlin1990FourTowns,appendEastLocal,eastGazetteChecks,appendHualien1994WinnerEvidence,appendCentralEarly,isEarlyLocalCycle,loadEarlyLocalCoverage,appendTaoyuanEarly,council1989Coverage,loadExpansionCoverage,applyExpansionStandard,provincialTaipei1989OriginalCoverage,assemblyTaipei1996OriginalCoverage,assembly1996KaohsiungOriginalCoverage,assembly1991ListTextCoverage,assembly1996PartyCountCoverage,provincialTermReview,provincialMiaoliTownReview,assembly1996ProfileCoverage,assembly2005NominationCoverage,provincialCouncil1989TaoyuanCoverage,assembly1991AggregateCoverage,assembly1991InventoryCoverage,township1990Coverage,council1990Coverage,kaohsiungCouncil1990Coverage,taipeiCouncil1990Coverage,yilanTownship1990Coverage,yilanCouncil1990Coverage,taipeiTownship1990Coverage,earlyAssemblyTaipei1991Coverage,earlyAssemblyKaohsiung1991Coverage,adjudicateYilanAssembly1996,earlyAssemblyOfficialCoverage,earlyAssemblyListOfficialCoverage,provincialCouncil1989OfficialCoverage,provincialCouncilByElectionCoverage,provincialByElectionAudit,validateYilanProvincialArchive,provincialCouncil1989Coverage,earlyLocalCoverage,assemblyByElectionCoverage,earlyAssemblyCoverage,nationalAssemblyCoverage,provincialCouncilCoverage,governorCoverage,byElectionMatrix,analyze,composeLocalRoster,appendLocal2010Dimensions,appendLocal2009Sources,appendPingtungFive,prepareOptions,cycleEvidence,labels,countyKey,countyLabel,countyRows,applicability,matrixEntry,explicitTownScope,canonicalTown,applyGeographicReport};
  if(typeof module!=='undefined'&&module.exports){module.exports=api;return}
  root.HistoryCoverage=api;
  const doc=root.document,$=id=>doc.getElementById(id);
@@ -4288,6 +4304,8 @@ if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Pr
   if(isBy&&['president','governor'].includes(select.value))select.value='mayor';
   const dataHelp=$('coverageMethod');
   if(dataHelp){if(!dataHelp.dataset.regularText)dataHelp.dataset.regularText=dataHelp.textContent;dataHelp.hidden=false;dataHelp.textContent=isBy?'按县市列出所选类别的所有已收录补选年份。点击单元格查看收录完整度、核验完整度、待补齐数据和各场次来源。无已确认补选场次的单元格显示“不适用”，不计入数据缺口；历史目录整体覆盖另行核查。':dataHelp.dataset.regularText;}
+  if(layer.value==='town')dataHelp.textContent=select.value==='township'?'乡镇市区长选举以乡镇市区为选举单位，沿用各场次核心评价。':
+   '按当届县市汇总乡镇市区得票和投票统计。部分已核实表示已有明细对账，名录或其他证据仍待核。没有独立分项依据时显示待核实。'+(isBy?'补选目录尚未穷尽。':'');
   const next=isBy?'by-election':'regular';
   if(coverageMode!==next){coverageMode=next;if(layer.value==='village'){statusFilter.value='';return isBy}statusFilter.replaceChildren(...regularStatusOptions.map(([v,t])=>new Option(t,v)));}
   return isBy;
@@ -4865,19 +4883,37 @@ if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Pr
   detail.append(element('p',entry.byElection?'字段进度以已存记录为分母；历史补选场次、名录覆盖、边界及来源需独立核实。':'字段进度以已存记录为分母；名录覆盖、历史边界及来源需独立核实。不适用的旧制票种不计缺口。','data-help'));
    if(entry.byElection)appendByElectionDetails(entry);
  }
+ function coverageTable(ys,yearLabel,extra=''){
+  const table=element('table',undefined,'coverage-matrix'+extra),head=table.createTHead().insertRow();
+  for(const title of ['当届县市',...ys.map(yearLabel)]){
+   const th=element('th',title);th.scope='col';head.append(th);
+  }
+  table.createTBody();return table;
+ }
+ const auditYearLabel=(office,by,y)=>by||office==='council'&&[1989,1990].includes(y)?String(y):root.HistoryLocal.yearLabel(y,office);
+ const areaQuery=v=>defaultNorm(v).replaceAll('金门县','金门').replaceAll('连江县','马祖').replaceAll('连江','马祖');
+ function showTown(cell,year,county,office,original){
+  if(!cell.scopeOnly)return showDetail(cell,year,county,office);
+  detail.replaceChildren(element('h4',countyLabel(county,year)+' · '+auditYearLabel(office,cell.byElection,year)+' · 乡镇市区层级 · '+labels[cell.status]));
+  const list=element('ul',undefined,'coverage-v2-gaps');
+  for(const m of cell.metrics)list.append(element('li',m.label+' · '+m.complete+' / '+(valid(m.total)?m.total:'应有数量待核')));
+  for(const gap of cell.geographyGaps||[])list.append(element('li',gap.district+' · 缺少 '+gap.towns.join('、')));
+  if(list.childElementCount)detail.append(list);
+  detail.append(element('p','已存乡镇得票明细 '+(cell.townRows??'待核')+' 条。指标按原表场次、票种或统计项计数，不代表行政区数量。','data-help'));
+  if(cell.byElection)appendByElectionDetails(cell);
+  const more=element('button','查看县市层级原始评价与依据','button quiet');more.type='button';more.onclick=()=>showDetail(original,year,county,office);detail.append(more);
+ }
  function draw(office,ys,results,isBy=false){
-   const yearLabel=y=>isBy||office==='council'&&[1989,1990].includes(y)?String(y):root.HistoryLocal.yearLabel(y,office);
-  const q=defaultNorm(countyFilter.value).replaceAll('金门县','金门').replaceAll('连江县','马祖');
-  const names=['全部地区',...countyRows(results)].filter(county=>(!q||defaultNorm(isBy?county+' '+ys.map(y=>countyLabel(county,y)).join(' '):countyLabel(county,ys[0])).replaceAll('金门县','金门').replaceAll('连江县','马祖').includes(q))&&ys.some((y,i)=>matrixMatches(matrixEntry(results[i],county,y,office),statusFilter.value)));
-  const table=element('table',undefined,'coverage-matrix'),head=element('thead'),row=element('tr');row.append(element('th','当届县市'));
-  for(const y of ys)row.append(element('th',yearLabel(y)));head.append(row);table.append(head);
-  const body=element('tbody');
+  const yearLabel=y=>auditYearLabel(office,isBy,y),town=layer.value==='town',q=areaQuery(countyFilter.value);
+  const entry=(i,county)=>{const raw=matrixEntry(results[i],county,ys[i],office);return town?townCoverage(raw,office):raw};
+  const names=['全部地区',...countyRows(results)].filter(county=>(!q||areaQuery(county+' '+ys.map(y=>countyLabel(county,y)).join(' ')).includes(q))&&ys.some((y,i)=>matrixMatches(entry(i,county),statusFilter.value)));
+  const table=coverageTable(ys,yearLabel),body=table.tBodies[0];
   for(const county of names){
    const tr=element('tr');tr.append(element('th',countyLabel(county,ys[0])==='所有县市'?(['governor','provincial-council'].includes(office)?'台湾省':'所有县市'):isJointKinma(county)?countyLabel(county,ys[0]):county));
-   ys.forEach((y,i)=>{const cell=matrixEntry(results[i],county,y,office),td=element('td'),caption=coverageStatusLabel(cell),b=element('button',caption);b.type='button';b.title='收录：'+({complete:'齐全',core_complete:'已知场次核心齐全，目录待核',partial:'有缺项',missing:'缺档',unknown:'待核定',conflict:'冲突'}[cell.dataStatus]||caption)+'；核验：'+({verified:'通过',contest_verified:'已知场次原表核验通过',partial:'部分通过',unverified:'待核验',conflict:'冲突',provisional:'待完整核验'}[cell.verificationStatus]||caption);if(cell.directoryUnknown)b.title=cell.reason;b.dataset.coverageStatus=cell.status;if(cell.byRecords){const missing=cell.byRecords.filter(r=>r.tickets==='pending').length;b.dataset.byMissingCount=String(missing);if(missing){b.title+='；'+missing+'场候选人票表待补';b.setAttribute('data-by-has-missing','true')}}b.setAttribute('aria-label',countyLabel(county,y)+' '+yearLabel(y)+' '+caption);b.onclick=()=>showDetail(cell,y,county,office);td.append(b);tr.append(td)});
+   ys.forEach((y,i)=>{const cell=entry(i,county),td=element('td'),caption=coverageStatusLabel(cell),b=element('button',caption);b.type='button';b.title='收录：'+({complete:'齐全',core_complete:'已知场次核心齐全，目录待核',partial:'有缺项',missing:'缺档',unknown:'待核定',conflict:'冲突'}[cell.dataStatus]||caption)+'；核验：'+({verified:'通过',contest_verified:'已知场次原表核验通过',partial:'部分通过',unverified:'待核验',conflict:'冲突',provisional:'待完整核验'}[cell.verificationStatus]||caption);if(cell.directoryUnknown)b.title=cell.reason;b.dataset.coverageStatus=cell.status;if(cell.byRecords){const missing=cell.byRecords.filter(r=>r.tickets==='pending').length;b.dataset.byMissingCount=String(missing);if(missing){b.title+='；'+missing+'场候选人票表待补';b.setAttribute('data-by-has-missing','true')}}b.setAttribute('aria-label',countyLabel(county,y)+' '+yearLabel(y)+' '+caption);b.onclick=()=>showTown(cell,y,county,office,matrixEntry(results[i],county,y,office));td.append(b);tr.append(td)});
    body.append(tr);
   }
-  table.append(body);host.replaceChildren(table);if(!names.length)host.append(element('p',isBy?'没有符合筛选条件的补选记录。':'没有符合筛选条件的记录。'));
+  host.replaceChildren(table);if(!names.length)host.append(element('p',isBy?'没有符合筛选条件的补选记录。':'没有符合筛选条件的记录。'));
  }
  async function refresh(targetYear=null,singleYear=false){
   const token=++request,office=select.value,allYears=[...years(office)],ys=singleYear&&allYears.includes(Number(targetYear))?[Number(targetYear)]:allYears,results=new Array(ys.length);
@@ -4899,7 +4935,8 @@ if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Pr
   const village=layer.value==='village';
   for(const f of [yearFilter,dimension])f.parentElement.hidden=!village;
   statusFilter.replaceChildren(...regularStatusOptions.filter(([v])=>!village||v!=='core').map(([v,t])=>new Option(village&&v==='missing'?'完全缺失':t,v)));
-  countyFilter.value='';yearFilter.value='';dimension.value='';
+  detailRequest++;yearFilter.value='';dimension.value='';
+  countyFilter.placeholder=village?'县市或补选选区':'输入县市名称';
  }
  async function showVillageScope(r){
   const token=++detailRequest,{labels,dimensions}=villageReport;
@@ -4912,7 +4949,7 @@ if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Pr
   if(!r.file||r.state==='error'){
    detail.append(element('p',r.state==='na'?'本届该范围不适用。':r.state==='error'?'源文件读取失败，需复查。':'该范围尚无正式村里分片。核实原始票种、当届名录、统计口径及边界后方可评价。','data-help'));return;
   }
-  detail.append(element('p','原始单元 '+r.units+'，含合并单元 '+r.combined+'，缺代码 '+r.missingCodes+'，参考匹配 '+r.matched+'，明确对应投开票所 '+r.stations+'，上级对账 '+r.checks+' 项。','data-help'));
+  detail.append(element('p','原始单元 '+r.units+'，含合并单元 '+r.combined+'，缺代码 '+r.missingCodes+'，票格 '+r.cells+'，单村里参考匹配 '+r.matched+'，整组显示 '+(r.combinedReferences??'待核')+'，已核当届边界 '+r.exactBoundaries+'，明确对应投开票所 '+r.stations+'，上级对账 '+r.checks+' 项。','data-help'));
   const note=element('p','正在读取原始统计单元…','data-help');detail.append(note);
   try{
    const res=await fetch(r.file,{cache:'no-cache'});if(!res.ok)throw Error();
@@ -4927,7 +4964,7 @@ if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Pr
    const input=element('input');input.type='search';input.id='villageAuditSearch';input.placeholder='乡镇市区、村里、原表代码';input.setAttribute('aria-label',input.placeholder);
    const list=element('div',undefined,'audit-unit-list'),counter=element('p',undefined,'data-help');
    const drawUnits=()=>{
-    const q=simplify(input.value.trim()),rows=shard.units.filter(u=>[u.town,u.name,u.sourceCode,u.id].join(' ').includes(q));
+    const q=simplify(input.value.trim()),rows=shard.units.filter(u=>simplify([u.town,u.name,u.sourceCode,u.id].join(' ')).includes(q));
     list.replaceChildren();counter.textContent=rows.length+' 个统计单元。展开查看原表、票格与核验依据。';
     for(const u of rows){
      const card=element('details'),title=element('summary',u.town+' · '+u.name+' · '+(u.sourceCode||'代码待核')+(u.unitType==='combined'?' · 合并不拆分':''));
@@ -4953,7 +4990,8 @@ if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Pr
   $('coverageMethod').textContent='按当届原始统计单元独立评价。完全缺失指尚无正式村里票表，不代表未举行。参考匹配不能证明当届边界。名录未核定时不计算百分比。'+(by?'补选目录仍待穷尽。':'合并届次按实际投票日期查阅。');
   status.textContent='正在读取村里审计…';
   try{
-   if(!villageReport||reload){
+   if(reload)villageReport=null;
+   if(!villageReport){
     const res=await fetch('reports/village-evaluation.json',{cache:'no-cache'});if(!res.ok)throw Error();
     const data=await res.json();if(token!==request)return;
     if(data.schemaVersion!==2)throw Error();villageReport=data;
@@ -4965,18 +5003,42 @@ if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Pr
    if([...yearFilter.options].some(o=>o.value===year))yearFilter.value=year;
    dimension.replaceChildren(new Option('综合状态',''),...Object.entries(dimensions).map(([k,v])=>new Option(v,k)));dimension.value=dim;
    const value=r=>r.status[dim]||r.state;
-   const visible=data.filter(r=>(!yearFilter.value||String(r.year)===yearFilter.value)&&displayArea(r).includes(simplify(countyFilter.value.trim()))&&matchStatus(value(r),statusFilter.value));
-   const sum=k=>visible.reduce((a,r)=>a+(r[k]||0),0),table=element('table',undefined,'coverage-matrix village-audit-table');
-   const header=table.createTHead().insertRow();
-   for(const name of ['届次／日期与地区','评价','原始单元','票格','参考匹配','当届边界','映射所数'])header.append(element('th',name));
-   const body=table.createTBody();
-   for(const r of visible){
-    const row=body.insertRow(),b=element('button',scopeTitle(r));b.type='button';b.onclick=()=>showVillageScope(r);row.insertCell().append(b);
-    row.insertCell().textContent=labels[value(r)];
-    for(const k of ['units','cells','matched','exactBoundaries','stations'])row.insertCell().textContent=r[k]??'—';
+   const q=areaQuery(simplify(countyFilter.value.trim())),groups=new Map(),visible=[];
+   const ys=[...new Set(data.map(r=>r.year))].filter(y=>!yearFilter.value||String(y)===yearFilter.value).sort((a,b)=>a-b);
+   for(const r of data){
+    if(!ys.includes(r.year))continue;
+    const county=by?countyKey(defaultNorm(r.county),r.year===2010&&r.date<'2010-12-25'?2009:r.year):rowKey(r.county);
+    if(q&&!areaQuery(county+' '+displayArea(r)).includes(q))continue;
+    if(!matchStatus(value(r),statusFilter.value))continue;
+    if(!groups.has(county))groups.set(county,new Map());
+    const cells=groups.get(county);
+    if(!cells.has(r.year))cells.set(r.year,[]);
+    cells.get(r.year).push(r);visible.push(r);
    }
-   status.textContent=visible.length+' 项 · 已入库 '+sum('units').toLocaleString('zh-CN')+' 个原始单元 · '+sum('cells').toLocaleString('zh-CN')+' 个票格 · 合并 '+sum('combined')+' 个。'+(visible.length?'选择地区查看明细。':'当前筛选无记录。');
-   host.append(table);
+   const table=coverageTable(ys,y=>auditYearLabel(select.value,by,y),' village-audit-table');
+   const names=countyRows([]).filter(c=>groups.has(c)).concat([...groups.keys()].filter(c=>!order.has(c)));
+   const ballotOrder=['regional','party','plains','mountain','scope'];
+   for(const county of names){
+    const row=table.tBodies[0].insertRow(),th=element('th',isJointKinma(county)?countyLabel(county,ys[0]):county);
+    th.scope='row';row.append(th);
+    for(const y of ys){
+     const td=row.insertCell(),records=groups.get(county).get(y)||[];
+     if(!records.length){td.textContent='—';td.title='当前目录或筛选下无对应记录';continue}
+     for(const r of records.sort((a,b)=>by?a.date.localeCompare(b.date):ballotOrder.indexOf(a.ballot)-ballotOrder.indexOf(b.ballot))){
+      const caption=labels[value(r)],b=element('button',caption);
+      b.type='button';b.dataset.coverageStatus=value(r);b.dataset.scopeId=r.id;
+      const sub=by?[r.date.slice(5),simplify(r.district||'')].filter(Boolean).join(' · '):select.value==='legislative'&&r.ballot!=='scope'?ballotName(r.ballot):'';
+      if(sub)b.prepend(element('small',sub));
+      b.title=scopeTitle(r)+' · '+caption+(r.units!=null?' · 原始单元 '+r.units+' · 票格 '+r.cells:'');
+      b.setAttribute('aria-label',b.title);
+      b.onclick=()=>{host.querySelector('[aria-current]')?.removeAttribute('aria-current');b.setAttribute('aria-current','true');showVillageScope(r)};
+      td.append(b);
+     }
+    }
+   }
+   const sum=k=>visible.reduce((a,r)=>a+(r[k]||0),0).toLocaleString('zh-CN');
+   status.textContent=visible.length?visible.length+' 项 · 原始单元 '+sum('units')+' · 票格 '+sum('cells')+' · 合并单元 '+sum('combined')+'。点击状态查看明细。':'当前筛选无记录。';
+   if(visible.length)host.append(table);
   }catch{if(token===request)status.textContent='村里审计读取失败，请重新检查。未计为资料缺失。'}
  }
  function openDialog({nature:mode='regular',office=root.History2022View?.office()||'mayor',year=null,singleYear=false,village=false}={}){

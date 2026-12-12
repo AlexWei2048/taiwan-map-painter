@@ -43,8 +43,11 @@ test('Village sidebar filters and centered candidate results use one active tab'
  await p.selectOption('#historyScale','town');assert.equal(await p.locator('#villageRangeControls,#villageDisplayControls').count(),0);assert.equal(await p.locator('#historyAdvancedSettings').isVisible(),true);
 });
 test('Village offshore combined units remain unsplit, and missing years never show a fabricated map',{timeout:90000},async t=>{
- const p=await page(t,route('president',2024,'连江县'));const combined=await p.locator('#villageUnitFilter option').evaluateAll(os=>os.find(o=>o.textContent.includes('复兴村、福沃村'))?.value);assert.ok(combined);await p.selectOption('#villageUnitFilter',combined);await p.locator('#villageCoverage').waitFor();assert.equal(await p.locator('#villageMap').count(),0);assert.match(await p.locator('#villageWorkspace').innerText(),/合并统计单元/);
- await p.click('#villageView-results');assert.equal(await p.locator('#villageWorkspace tbody tr:not(.history-district-divider)').count(),3);await p.selectOption('#historyYear','2012');await p.getByText('该年份／选举类别的村里资料尚未收录或核实。',{exact:false}).waitFor();assert.equal(await p.locator('#villageMap').count(),0);assert.equal(await p.locator('#villageWorkspace').getByRole('button',{name:'数据完整度',exact:true}).count(),1);assert.equal(await p.locator('.village-scope-trail #villageCoverageOpen').isVisible(),true);
+ const p=await page(t,route('president',2024,'连江县'));const combined=await p.locator('#villageUnitFilter option').evaluateAll(os=>os.find(o=>o.textContent.includes('复兴村、福沃村'))?.value);assert.ok(combined);await p.selectOption('#villageUnitFilter',combined);await p.locator('#villageCoverage').waitFor();assert.equal(await p.locator('#villageMap path[data-unit]').count(),1);
+ assert.equal(await p.locator('#villageMap [data-combined-members="2"]').count(),1);
+ assert.match(await p.locator('#villageMap [data-unit]').getAttribute('aria-label'),/复兴村、福沃村.*合并统计，不拆票/);
+ assert.match(await p.locator('#villageWorkspace').innerText(),/合并统计单元/);
+ await p.click('#villageView-results');assert.equal(await p.locator('#villageResultsSection .village-grouped-table tbody tr:not(.history-district-divider)').count(),3);await p.selectOption('#historyYear','2012');await p.getByText('该年份／选举类别的村里资料尚未收录或核实。',{exact:false}).waitFor();assert.equal(await p.locator('#villageMap').count(),0);assert.equal(await p.locator('#villageWorkspace').getByRole('button',{name:'数据完整度',exact:true}).count(),1);assert.equal(await p.locator('.village-scope-trail #villageCoverageOpen').isVisible(),true);
 });
 test('Village observation restores source unit, disconnected historical comparisons and mobile exports',{timeout:90000},async t=>{
  const p=await page(t,route('president',2024,'台北市'),{width:390,height:844});await p.selectOption('#historyCounty','village-town:63000010');const id=await p.locator('#villageUnitFilter option').nth(1).getAttribute('value');await p.selectOption('#villageUnitFilter',id);await p.click('#villageView-trends');await p.locator('svg[aria-label*=历届政党]').waitFor();assert.equal(await p.locator('#villageResultsSection svg polyline,#villageResultsSection svg path').count(),0);assert.match(await p.locator('#villageWorkspace').innerText(),/待核，不连接/);
@@ -257,4 +260,53 @@ test('Village map stays above default candidate results and drills county then t
  await p.locator('#villageMap path[data-unit="'+id+'"]').evaluate(n=>n.dispatchEvent(new MouseEvent('click',{bubbles:true})));await p.locator('#historyResultDialog[open]').waitFor();
  assert.match(await p.locator('#historyDialogTitle').innerText(),/台北市/);assert.equal(await p.locator('#historyDialogRows tr').count(),3);
  await p.locator('#closeHistoryResult').click();await p.click('#villageView-statistics');assert.ok(await p.locator('#villageMap').isVisible());await p.click('#villageView-results');assert.ok(await p.locator('.village-grouped-table').isVisible());
+});
+
+test('Village offshore titles sit inside centered frames below every island, including on mobile and export',{timeout:90000},async t=>{
+ const p=await page(t,route('president',2024));
+ const map=p.locator('#villageMap');
+ for(const width of [1920,390]){
+  await p.setViewportSize({width,height:910});
+  await p.evaluate(()=>new Promise(done=>requestAnimationFrame(()=>requestAnimationFrame(done))));
+  const boxes=await map.evaluate(g=>[...g.querySelectorAll('[data-inset-county]')].map(f=>{
+   const c=f.dataset.insetCounty,b=f.getBoundingClientRect(),label=g.querySelector('[data-scope-id="'+c+'"]').getBoundingClientRect();
+   const shapes=[...g.querySelectorAll('path[data-island="'+c+'"]')],rs=shapes.map(p=>p.getBoundingClientRect());
+   const left=Math.min(...rs.map(r=>r.left)),right=Math.max(...rs.map(r=>r.right)),bottom=Math.max(...rs.map(r=>r.bottom));
+   return {c,inside:left>b.left&&right<b.right&&rs.every(r=>r.top>b.top)&&label.left>b.left&&label.right<b.right&&label.top>bottom&&label.bottom<b.bottom,
+    centered:Math.abs(left+right-b.left-b.right)<2&&Math.abs(label.left+label.right-b.left-b.right)<2,
+    n:shapes.length,groups:shapes.filter(s=>s.dataset.combinedMembers).length,fills:shapes.map(s=>s.getAttribute('fill'))};
+  }));
+  assert.equal(boxes.length,3);
+  for(const x of boxes)assert.ok(x.inside&&x.centered,JSON.stringify(x));
+  const m=boxes.find(x=>x.c==='连江县');
+  assert.equal(m.n,9);assert.equal(m.groups,8);assert.equal(new Set(m.fills).size,1);assert.equal(m.fills[0],await p.evaluate(()=>predictionParty('中国国民党').color));
+  await map.screenshot({path:'artifacts/village-browser/insets-'+width+'.png'});
+ }
+ const download=p.waitForEvent('download');await p.getByRole('button',{name:'导出 SVG',exact:true}).click();
+ const file=await download;const raw=await readFile(await file.path(),'utf8');
+ assert.equal((raw.match(/data-island="连江县"/g)||[]).length,9);
+ assert.equal((raw.match(/data-inset-county=/g)||[]).length,3);
+ assert.match(raw,/合并统计单元整组着色/);
+ await map.locator('[data-scope-id="连江县"]').click();await p.waitForFunction(()=>document.querySelector('#villageMap')?.dataset.labelTier==='town');
+ assert.equal(await map.locator('[data-label-tier=town]').count(),4);
+});
+test('Village coverage matrix keeps scoped ballot buttons and county and town audits distinct',{timeout:90000},async t=>{
+ const p=await page(t,route('president',2024,'连江县'));await p.click('#villageCoverageOpen');
+ await p.locator('.village-audit-table button').first().waitFor();
+ assert.deepEqual(await p.locator('#coverageLayer option').allTextContents(),['县市层级','乡镇市区层级','村里层级统计']);
+ await p.selectOption('#villageAuditYear','');
+ const matrix=p.locator('#historyCoverageMatrix');
+ assert.equal(await matrix.locator('thead th').count(),9);
+ await p.fill('#coverageCountyFilter','马祖');
+ assert.equal(await matrix.locator('tbody tr').count(),1);
+ await matrix.locator('[data-scope-id="2024-president-regional:09007"]').click();
+ await p.locator('#villageAuditSearch').waitFor();
+ assert.match(await p.locator('#historyCoverageDetail').innerText(),/单村里参考匹配 1，整组显示 8，已核当届边界 0/);
+ await p.selectOption('#historyCoverageOffice','legislative');await p.selectOption('#villageAuditYear','2024');
+ assert.equal(await matrix.locator('[data-scope-id^="2024-legislative-"]').count(),4);
+ assert.equal(await matrix.locator('[data-coverage-status="na"]').count(),1,'1989 joint constituency separately marked inapplicable');
+ await p.selectOption('#historyCoverageOffice','president');await p.selectOption('#coverageLayer','town');
+ await matrix.locator('button').last().click();assert.match(await p.locator('#historyCoverageDetail').innerText(),/分乡镇市区候选人得票明细/);
+ await p.selectOption('#coverageLayer','core');await matrix.locator('button').last().click();
+ assert.match(await p.locator('#historyCoverageDetail').innerText(),/数据收录完整度/);
 });

@@ -55,3 +55,17 @@ test('Public wording normalization leaves archived village candidate names uncha
   for(const c of require('../'+r.file).candidates)assert.equal(normalize(c.name),c.name,r.id);
  }
 });
+
+test('Town view preserves core grades and does not assume a complete town return from a parent total',()=>{
+ const {townCoverage}=require('../history-coverage.js');
+ const e={status:'recorded',metrics:[{key:'town_split',complete:1,total:1},{key:'town_statistics',complete:0,total:1}]};
+ assert.equal(townCoverage(e,'president').status,'partial');
+ assert.equal(e.status,'recorded');
+ assert.equal(townCoverage({...e,metrics:[]},'president').status,'unknown');
+ assert.equal(townCoverage({...e,geographicCorrespondence:{status:'conflict'}},'president').status,'conflict');
+ assert.equal(townCoverage({status:'na'},'president').status,'na');
+ assert.equal(townCoverage(e,'township'),e);
+ const matsu=index.regular.find(r=>r.id==='2024-president-regional:09007');
+ assert.deepEqual([matsu.units,matsu.matched,matsu.combinedReferences,matsu.exactBoundaries],[9,1,8,0]);
+ assert.equal(queue.tasks.filter(t=>t.dataFile===matsu.file).flatMap(t=>t.combinedReferenceUnits||[]).length,8);
+});

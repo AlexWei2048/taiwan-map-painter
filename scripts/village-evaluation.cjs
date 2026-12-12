@@ -116,7 +116,7 @@ function publish(read,save,report,tasks,recorded,summary){
  const sum=k=>recorded.reduce((n,r)=>n+(r[k]??0),0);
  const index={schemaVersion:2,dimensions,labels,policy:'evidence_based',parentCoreUnchanged:true,
   summary:{regular:counts(regular),byElection:counts(special),parentChecks:sum('checks'),mappedStations:sum('stations'),
-   referenceMatches:sum('matched'),officialCodesMissing:sum('missingCodes'),combined:sum('combined'),
+   referenceMatches:sum('matched'),combinedReferences:sum('combinedReferences'),officialCodesMissing:sum('missingCodes'),combined:sum('combined'),
    storedScopes:recorded.length,errors:report.errors.length},
   regular,byElection:special};
  const link='reports/village-evaluation.json';
@@ -127,6 +127,7 @@ function publish(read,save,report,tasks,recorded,summary){
  save('reports/village-by-election-queue.json',{schemaVersion:2,nature:'by-election',catalog:'partial',evaluation:link,taskCount:byTasks.length,tasks:byTasks},true);
  summary.push('','## 分项核验与范围发现','',
   '已收录 '+recorded.length+' 个县市票种批次。重新计算上级小计 '+sum('checks')+' 项，已存明确对应的投开票所 '+sum('stations')+' 所。原表合并单元 '+sum('combined')+' 个。原表未列村里代码 '+sum('missingCodes')+' 个。异常 '+report.errors.length+' 项。','',
+  '可按原表成员整组显示的合并单元 '+sum('combinedReferences')+' 个。单独计数，不计入单村里参考匹配、当届准确边界或数据补齐。','',
   '定期乡镇复核任务 '+tasks.length+' 项，另有 '+discovery.length+' 项届次范围发现。补选按独立场次列出 '+special.length+' 项。目录尚未穷尽，三项均不是缺失村里数。','',
   '[分项评价](village-evaluation.json) · [定期任务](village-backfill-queue.json) · [补选任务](village-by-election-queue.json) · [口径与操作](../docs/village-elections.md)');
 }

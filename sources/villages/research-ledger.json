@@ -163,6 +163,24 @@
         "独立三源逐村核验"
       ],
       "latestUserScope": "全台仅县市名；单县市仅乡镇名；单乡镇才村里名；范围菜单联动，保持美观和少量引线"
+    },
+    {
+      "id": "village-combined-reference-matrix-20261212",
+      "branch": "ui/atlas-insets-audit",
+      "owner": "Chat",
+      "claimedAt": "2026-12-12T17:55:00+08:00",
+      "scope": "村里参考图形与完整度展示，含各批次连江县合并统计单元",
+      "evidence": [
+        "assets/village-elections/manifest.json",
+        "assets/village-geography.json",
+        "reports/village-completeness.json"
+      ],
+      "state": "display_only",
+      "decision": "整组匹配 66 个原始合并统计单元，其中连江 63 个。保留合并票表、原单村里匹配数和各项核验状态。未新增选举记录，未裁定来源冲突。",
+      "remaining": [
+        "核对当届名录和准确边界",
+        "其余合并项保留原始票表和独立核验任务"
+      ]
     }
   ]
 }
