@@ -1016,8 +1016,17 @@
   }
   updateHistoryPager(0);
  }
- function updateHistoryPager(count){
-  const pages=Math.ceil(count/100),pager=el('historyPager');
+ // Keep original column classes and mobile behavior; group headings replace repeated geographic cells.
+ function compactGroupedTable(table,count){
+  table.classList.add('history-grouped-results');
+  const cols=table.querySelector('colgroup');if(cols)for(let i=0;i<count;i++)cols.firstElementChild?.remove();
+  for(const row of table.rows){
+   if(row.classList.contains('history-district-divider')){row.cells[0].colSpan-=count;continue}
+   for(let i=0;i<count;i++)row.deleteCell(0);
+  }
+ }
+ function updateHistoryPager(count,pages=Math.ceil(count/100)){
+  const pager=el('historyPager');
   if(pager)pager.hidden=pages<=1;
   el('historyPage').textContent=pages?(resultPage+1)+' / '+pages:'';
   el('historyPrev').disabled=resultPage<=0;
@@ -1040,7 +1049,7 @@
   if(!rows.length){
    showHistoryEmpty(root,all.length>0,!!(search||partyFilter));return
   }
-  resultPage=Math.min(resultPage,Math.max(0,Math.ceil(rows.length/100)-1));
+  const groupedPages=HistoryCore.groupedResultPages(rows,legislativeRowArea,100);resultPage=Math.min(resultPage,Math.max(0,groupedPages.length-1));
   const wrap=createHistoryElement('div','history-table-wrap'),table=createHistoryElement('table','history-candidate-table history-legislative-table');
   table.dataset.ballot=legislativeBallot;
   const partyBallot=legislativeBallot==='party';
@@ -1052,7 +1061,7 @@
   const thead=document.createElement('thead'),heading=document.createElement('tr');
   for(const name of headers){const th=document.createElement('th');th.textContent=name;heading.append(th)}thead.append(heading);table.append(thead);
   const body=document.createElement('tbody');let previousArea='';
-  for(const r of rows.slice(resultPage*100,(resultPage+1)*100)){
+  for(const r of groupedPages[resultPage]||[]){
    const area=legislativeRowArea(r);
    if(area!==previousArea){
     const divider=createHistoryElement('tr','history-district-divider'),th=createHistoryElement('th','',area);
@@ -1078,8 +1087,8 @@
    if(!partyBallot){const mark=document.createElement('td');if(r.electorate!=='party')appendResultMark(mark,r);tr.append(mark)}
    body.append(tr);
   }
-  table.append(body);wrap.append(table);root.append(wrap);syncCandidateHeaderHeight(table);
-  updateHistoryPager(rows.length);
+  table.append(body);compactGroupedTable(table,partyBallot?1:2);wrap.append(table);root.append(wrap);syncCandidateHeaderHeight(table);
+  updateHistoryPager(rows.length,groupedPages.length);
  }
  function appendMobileCandidateDetails(row,items){
   const details=document.createElement('details'),summary=document.createElement('summary');
@@ -1115,7 +1124,7 @@
   if(partySelect){syncHistoryOptions(partySelect,[['全部政党',''],...parties.map(p=>[p,p])]);partySelect.value=parties.includes(priorParty)?priorParty:''}
   const partyFilter=partySelect?.value||'',rows=resultTableRows(result,kind,search,partyFilter).filtered.rows;
   const root=el('historyResults');candidateHeaderObserver?.disconnect();candidateHeaderObserver=null;root.replaceChildren();
-  resultPage=Math.min(resultPage,Math.max(0,Math.ceil(rows.length/100)-1));
+  const groupedPages=HistoryCore.groupedResultPages(rows,areaKey,100);resultPage=Math.min(resultPage,Math.max(0,groupedPages.length-1));
   el('historyPage').textContent='';el('historyPrev').disabled=true;el('historyNext').disabled=true;
   const seats=[...result.partySeats.values()].reduce((a,b)=>a+b,0);
   const incomplete=archivedCouncil()&&!county?' · 金门县完整明细待补':'';
@@ -1128,7 +1137,7 @@
   const mobileHeading=document.createElement('th');mobileHeading.className='history-mobile-details';mobileHeading.textContent='详情';hr.append(mobileHeading);
   head.append(hr);table.append(head);const body=document.createElement('tbody');
   let previousArea='';
-  for(const r of rows.slice(resultPage*100,(resultPage+1)*100)){
+  for(const r of groupedPages[resultPage]||[]){
    const area=areaKey(r);
    if(area!==previousArea){
     const divider=document.createElement('tr'),heading=document.createElement('th');divider.className='history-district-divider';heading.scope='rowgroup';heading.colSpan=11;
@@ -1151,8 +1160,8 @@
    appendMobileCandidateDetails(tr,[['号次',values[2]],['性别',values[4]],['选举时现任',values[5]],['得票率',rate.textContent]]);
    body.append(tr)
   }
-  table.append(body);wrap.append(table);root.append(wrap);syncCandidateHeaderHeight(table);
-  updateHistoryPager(rows.length);
+  table.append(body);compactGroupedTable(table,2);wrap.append(table);root.append(wrap);syncCandidateHeaderHeight(table);
+  updateHistoryPager(rows.length,groupedPages.length);
  }
  function sharedWomenText(group){
   if(!group||!Array.isArray(group.districts)||!Number.isInteger(group.reserved))return '';

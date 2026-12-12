@@ -252,3 +252,11 @@
 @media(max-width:520px){.trend-map-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.trend-map-body svg{height:180px}.trend-map-card{padding:5px}.trend-map-card>strong{font-size:.82rem}}
 
 .trend-map-export-controls{margin:8px 0;display:flex;flex-wrap:wrap;align-items:flex-end;gap:8px}.trend-map-export-controls label{display:flex;flex-direction:column;gap:3px;font-size:.82rem}.trend-map-export-controls select{max-width:100%;font:inherit}.trend-map-single-actions{display:flex;gap:5px;justify-content:center;flex-wrap:wrap;margin-top:7px}.trend-map-single-actions .button{padding:4px 8px;font-size:.76rem}
+
+#historyResults .history-grouped-results.history-legislative-table .history-district-divider th{position:static!important;text-align:left}
+#historyResults .history-grouped-results.history-legislative-table:not([data-ballot="party"]) td:nth-child(2){font-weight:650}
+#historyResults .history-grouped-results.history-legislative-table:not([data-ballot="party"]) td:nth-child(4){font-weight:400}
+@media(max-width:600px){
+ #historyResults .history-grouped-results.history-legislative-table:not([data-ballot="party"]) tr:not(.history-district-divider)>:is(:nth-child(2),:nth-child(5),:nth-child(6)){display:table-cell}
+ #historyResults .history-grouped-results.history-legislative-table:not([data-ballot="party"]) tr:not(.history-district-divider)>:is(:nth-child(1),:nth-child(3),:nth-child(4)){display:none}
+}

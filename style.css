@@ -1531,3 +1531,17 @@ body.history-mode:not(.comparison-embedded):not(.analysis-mode):not(.by-election
 
 /* Match the existing administrative map controls, now with three levels. */
 #freeLayerPicker .admin-options{grid-template-columns:repeat(3,minmax(0,1fr))}
+
+/* Grouped historical result tables: geography is stated once per complete reporting unit. */
+.history-grouped-results{font-size:12px}
+.history-grouped-results .history-district-divider th,#historyResults .history-grouped-results .history-district-divider th{position:static!important;min-width:0;padding:10px 14px;text-align:left;background:#e9f2ec;color:#245b46;border-top:2px solid #b9d1c1;border-bottom:1px solid #d0e0d5;white-space:normal;font-weight:700}
+.history-grouped-results tbody:first-of-type>.history-district-divider:first-child th{border-top:0}
+.history-grouped-results tbody tr:not(.history-district-divider) td{padding:9px 10px}
+.history-grouped-results.history-mobile-list td:nth-child(2){font-weight:650}
+.history-grouped-results.history-mobile-list td:nth-child(4){font-weight:400}
+@media(max-width:600px){
+ .history-grouped-results.history-mobile-list tr:not(.history-district-divider)>:is(:nth-child(2),:nth-child(5),:nth-child(8)){display:table-cell}
+ .history-grouped-results.history-mobile-list tr:not(.history-district-divider)>:is(:nth-child(1),:nth-child(3),:nth-child(4),:nth-child(7)){display:none}
+ .history-grouped-results.history-mobile-list tr:not(.history-district-divider)>:nth-child(8){width:30px}
+ .history-grouped-results.history-mobile-list tbody tr:not(.history-district-divider) td{padding:7px 3px}
+}

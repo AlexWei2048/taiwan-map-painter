@@ -79,10 +79,38 @@ function draw(){if(!host||!context||!document.body.classList.contains('village-h
 function exportCSV(rs){const head=['年份','选举日期','选举类别','票种','县市','乡镇市区','原始统计单元','统计单元编码','单元类型','号次','候选人／名单','推荐政党','得票数','得票率','正式当选（全选区）','村里领先（同当前口径）','选举人数','投票人数','有效票','无效票','投票率','有效率','边界状态','跨年可比性','核验状态','来源'];const rows=[];
  for(const r of rs)for(const c of r.rows)rows.push([context.year,dateFor(r.unit),context.office,loaded.d.ballot,r.unit.county,r.unit.town,r.unit.name,r.unit.sourceCode,r.unit.unitType,c.number,c.name,c.party,c.votes,pct(c.share),c.officialElected===null?'不适用':c.officialElected?'是':'否',r.leaders.some(l=>state.basis==='party'?l.party===c.party:l.id===c.id)?r.leaders.length>1?'并列领先':'领先':'',...['registered_voters','ballots_cast','valid_votes','invalid_votes'].map(k=>r.unit.statistics[k]),pct(r.turnout),pct(r.validRate),loaded.matches.has(r.unit.id)?'参考边界 2026-11-26':'边界缺失','未经核实，不可直接比较',r.unit.verification,sourceFor(r.unit)]);
  download(root.HistoryCore.csv([head,...rows]),context.year+'-'+context.office+'-'+loaded.d.ballot+'-村里.csv','text/csv;charset=utf-8')}
-function drawResults(rs){const wrap=el('div');host.append(wrap);const search=el('input');search.type='search';search.id='villageSearch';search.placeholder='搜索县市、乡镇、村里或编码';search.value=state.query;search.onchange=()=>{state.query=simplify(search.value.trim());changed()};wrap.append(search);
- const rows=rs.flatMap(r=>r.rows.map(c=>[r,c])),pages=Math.max(1,Math.ceil(rows.length/60));state.page=Math.min(state.page,pages-1);
- table(wrap,['县市／乡镇','统计单元','号次','候选人／名单','推荐政党','得票数','得票率','村里候选人领先','全选区正式当选'],rows.slice(state.page*60,(state.page+1)*60).map(([r,c])=>{const leaders=r.rows.filter(x=>r.unit.statistics.valid_votes>0&&x.votes===r.rows[0]?.votes);return[r.unit.county+' · '+r.unit.town,button(r.unit.name,()=>{state.unit=r.unit.id;selected=r.unit.id;state.view='map';changed()}),c.number,c.name,c.party,num(c.votes),pct(c.share),leaders.some(x=>x.id===c.id)?leaders.length>1?'并列领先':'领先':'',c.listBallot?'名单席次见全区':c.officialElected?'当选':'未当选']}));
- const bar=el('div',undefined,'village-actions'),prev=button('上一页',()=>{state.page--;draw()}),next=button('下一页',()=>{state.page++;draw()});prev.disabled=state.page===0;next.disabled=state.page===pages-1;bar.append(prev,el('span',(state.page+1)+'/'+pages+' 页 · '+num(rows.length)+' 条'),next);wrap.append(bar)}
+function drawResults(rs){
+ const wrap=el('div',undefined,'village-result-list');host.append(wrap);
+ const search=el('input');search.type='search';search.id='villageSearch';search.placeholder='搜索县市、乡镇、村里或编码';search.setAttribute('aria-label',search.placeholder);search.value=state.query;search.onchange=()=>{state.query=simplify(search.value.trim());changed()};wrap.append(search);
+ const headers=['号次','候选人／名单','推荐政党','得票数','得票率','村里候选人领先','全选区正式当选'];
+ const total=rs.reduce((n,r)=>n+r.rows.length,0),pageList=root.HistoryCore.groupedResultPages(rs,r=>r.unit.id,60,r=>r.rows.length),pages=Math.max(1,pageList.length);state.page=Math.max(0,Math.min(state.page,pages-1));
+ const visible=pageList[state.page]||[];
+ if(!visible.length){wrap.append(note('没有符合当前范围或搜索条件的统计单元。'));return}
+ const tableWrap=el('div',undefined,'history-table-wrap village-table-wrap'),t=el('table',undefined,'history-candidate-table history-grouped-results village-grouped-table');
+ const head=t.createTHead().insertRow();for(const title of headers){const th=el('th',title);th.scope='col';head.append(th)}
+ for(const r of visible){
+  const u=r.unit,b=t.createTBody(),tr=b.insertRow();tr.className='history-district-divider';
+  const th=el('th');th.scope='rowgroup';th.colSpan=headers.length;
+  const label=el('div',undefined,'history-group-label'),path=el('span',u.county+' · '+u.town,'history-group-parent'),name=button(u.name,()=>{state.unit=u.id;selected=u.id;state.view='map';changed()});
+  name.classList.add('history-group-name');name.title='在地图中查看'+u.name;
+  label.append(path,name);if(u.unitType==='combined')label.append(el('span','合并统计','history-group-meta'));
+  if(context.office==='legislative'&&loaded.d.ballot==='regional'&&u.districtCode)label.append(el('span','第'+Number(u.districtCode)+'选区','history-group-meta'));
+  label.append(el('span',num(r.rows.length)+' 条记录','history-group-count'));th.append(label);tr.append(th);
+  const leaders=r.rows.filter(x=>u.statistics.valid_votes>0&&x.votes===r.rows[0]?.votes);
+  for(const c of r.rows){
+   const row=b.insertRow(),lead=leaders.some(x=>x.id===c.id),party=el('span',undefined,'village-result-party'),dot=el('span',undefined,'village-party-dot');dot.style.backgroundColor=color(c.party);dot.setAttribute('aria-hidden','true');party.append(dot,document.createTextNode(c.party||'政党资料缺失'));
+   const rate=el('span',pct(c.share),'village-rate-value');const bar=root.IslandMapLayout?.rateBar(c.share,color(c.party));
+   const mark=c.listBallot?'名单席次见全区':c.officialElected===true?(()=>{const img=el('img');img.src='assets/elected-mark.png';img.alt='当选';img.width=18;img.height=18;return img})():c.officialElected===null?'待核':'';
+   const values=[c.number,c.name,party,num(c.votes),rate,lead?(leaders.length>1?'并列领先':'领先'):'',mark];
+   for(const [i,value] of values.entries()){const td=row.insertCell();if(value instanceof Node)td.append(value);else td.textContent=value??'—';if(i===1)td.className='village-candidate-name';if(i===3||i===4)td.classList.add('history-number');if(i===4&&bar){td.classList.add('history-share-cell');td.append(bar)}if(i===5&&lead)td.classList.add('history-winner')}
+  }
+  if(!r.rows.length){const cell=b.insertRow().insertCell();cell.colSpan=headers.length;cell.textContent='本统计单元暂无候选人票数记录。'}
+ }
+ tableWrap.append(t);wrap.append(tableWrap);
+ const pager=el('div',undefined,'village-actions'),prev=button('上一页',()=>{state.page--;draw()}),next=button('下一页',()=>{state.page++;draw()});
+ prev.disabled=state.page===0;next.disabled=state.page===pages-1;
+ pager.append(prev,el('span',(state.page+1)+' / '+pages+' 页 · '+num(rs.length)+' 个统计单元 · '+num(total)+' 条记录'),next);wrap.append(pager);
+}
 function drawStats(rs,s){host.append(el('h3','当前范围投票统计'));table(host,['选举人数','投票人数','有效票','无效票','投票率','有效率'],[[num(s.registered_voters),num(s.ballots_cast),num(s.valid_votes),num(s.invalid_votes),pct(s.registered_voters?100*s.ballots_cast/s.registered_voters:null),pct(s.ballots_cast?100*s.valid_votes/s.ballots_cast:null)]]);
  const singles=rs.filter(r=>r.unit.unitType==='village'),vs=C.summary(singles);host.append(el('h3','政党领先村里数量与得票'),note('仅统计单村里；合并单元另列且不计村里数。有效村里 '+vs.valid+'，并列领先 '+vs.ties+'，零有效票 '+vs.zero+'，无本票种选举人 '+vs.ineligible+'；比例分母为有效村里，未匹配地图的真实村里仍计入。领先采用同党候选人票数合计，不称为席次。'));
  const checks=el('div',undefined,'village-party-checks'),chart=svg('svg',{viewBox:'0 0 760 '+(60+vs.parties.length*38),role:'img','aria-label':'政党领先村里数量'});chart.append(svg('rect',{width:760,height:60+vs.parties.length*38,fill:'#fff'}));
