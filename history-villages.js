@@ -13,14 +13,14 @@ const shardCache=new Map(),geometryCache=new Map();
 const townPrefix='village-town:';
 const button=(text,fn)=>{const b=el('button',text,'button quiet');b.type='button';b.onclick=fn;return b};
 function select(parent,title,id,options,value,fn){const label=el('label',undefined,'village-control'),s=el('select');s.id=id;label.append(el('span',title),s);for(const [v,t]of options)s.add(new Option(t,v));s.value=value;s.onchange=()=>fn(s.value);parent.append(label);return s}
-function changed(){state.page=0;draw();root.dispatchEvent(new Event('site-route-change'))}
+function changed(){state.page=0;draw();root.dispatchEvent(new Event('site-route-commit'))}
 function setRange(town='',unit='',county=''){
  // A county shard already contains all its towns. Only a new county needs another load.
  if(context?.county!==county){state.candidate='';state.party='';currentKey=''}
  state.town=town;state.unit=unit;selected=unit||null;state.district='';state.query='';state.page=0;
 }
 function rangeTarget(value){if(!value.startsWith(townPrefix))return{county:value,town:''};const town=value.slice(townPrefix.length),unit=loaded?.units.find(u=>u.townCode===town);return unit?{county:unit.county,town}:null}
-function chooseRange(county='',town='',unit=''){root.History2022View.setVillageRange({county,town,unit})}
+function chooseRange(county='',town='',unit=''){if(root.History2022View.setVillageRange({county,town,unit}))root.dispatchEvent(new Event('site-route-commit'))}
 function syncRangeChoices(){const s=$('historyCounty');if(!s)return;const counties=[...s.options].map(o=>o.value).filter(v=>v&&!v.startsWith(townPrefix));const towns=context.county?[...new Map((loaded?.units||[]).map(u=>[u.townCode,u])).values()].sort((a,b)=>a.townCode.localeCompare(b.townCode)):[];
  const values=['',...counties,...towns.map(u=>townPrefix+u.townCode)];if(values.join('\n')!==[...s.options].map(o=>o.value).join('\n')){s.replaceChildren(new Option('所有县市',''));const cg=el('optgroup');cg.label='县市';for(const name of counties)cg.append(new Option(name,name));s.append(cg);if(towns.length){const tg=el('optgroup');tg.label=context.county+' · 乡镇市区';for(const u of towns)tg.append(new Option(u.town,townPrefix+u.townCode));s.append(tg)}}s.value=state.town&&towns.some(u=>u.townCode===state.town)?townPrefix+state.town:context.county;s.options[0].textContent='所有县市';s.dataset.villageScope='true'}
 function backActions(){
@@ -72,7 +72,7 @@ function draw(){if(!host||!context||!document.body.classList.contains('village-h
  audit.id='villageCoverageOpen';trail.append(audit);host.append(trail);
  const title=el('h2',context.year+' '+({president:'台湾地区领导人',legislative:'立法机构民代',mayor:'县市长',council:'县市议员',township:'乡镇市区长'}[context.office]||context.office)+' · 村里');host.append(title);
  const tools=el('div',undefined,'village-controls');host.append(tools);
- if(context.office==='legislative')select(tools,'票种','villageBallot',[['regional','区域民代'],['party','不分区政党票'],['plains','平地少数民族民代'],['mountain','山地少数民族民代']],state.ballot||(['regional','party','plains','mountain'].includes(context.ballot)?context.ballot:'regional'),v=>{state.ballot=v;state.unit='';state.district='';selected=null;state.candidate='';state.party='';loaded=null;load();root.dispatchEvent(new Event('site-route-change'))});
+ if(context.office==='legislative')select(tools,'票种','villageBallot',[['regional','区域民代'],['party','不分区政党票'],['plains','平地少数民族民代'],['mountain','山地少数民族民代']],state.ballot||(['regional','party','plains','mountain'].includes(context.ballot)?context.ballot:'regional'),v=>{state.ballot=v;state.unit='';state.district='';selected=null;state.candidate='';state.party='';loaded=null;load();root.dispatchEvent(new Event('site-route-commit'))});
  if(pending){const status=note('正在载入村里票表与参考边界…');status.setAttribute('role','status');host.append(status);return}
  if(error){host.append(note(error+'；读取失败不代表缺档。'),button('重试',()=>load()));return}
  if(!loaded){host.append(note('该年份／选举类别的村里资料尚未收录或核实。'+(context.county?'当前县市：'+context.county+'。':'')+'县市、乡镇及选区结果仍可在上级层级查询；这里不生成地图。'),note('当前可用：'+(manifest?.datasets.map(d=>d.year+' '+officeLabel(d)+(d.coverage?.status==='partial'?'（仅'+d.counties.map(c=>c.name).join('、')+'）':'')).join('；')||'目录待载入')));return}

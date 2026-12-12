@@ -123,7 +123,7 @@ test('Village selected detail clears on election changes and restores a linked u
  assert.equal(await p.locator('#villageMap .village-selected').count(),0);
  const unit=await next.getAttribute('data-unit');
  await p.selectOption('#villageUnitFilter',unit);
- await p.locator('#villageDetail table').first().waitFor();
+ assert.equal(await p.evaluate(()=>SiteRouting.parse(location.hash).villageUnit),unit);
  await p.reload();await p.locator('#villageCoverage').waitFor();
  assert.equal(await p.locator('#villageUnitFilter').inputValue(),unit);
  assert.equal(await p.locator('#villageMap .village-selected').count(),1);
