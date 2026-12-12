@@ -72,7 +72,7 @@ function draw(){const active=document.activeElement,id=active?.id&&host?.contain
 function drawContent(){if(!host||!context||!document.body.classList.contains('village-history-mode'))return;mapLabelObserver?.disconnect();mapLabelObserver=null;host.replaceChildren();preparedBuilder=null;
  syncRangeChoices();const trail=scopeTrail();
  const audit=button('数据完整度',()=>root.HistoryCoverage.openDialog({office:context.office,year:context.year,village:true}));
- audit.id='villageCoverageOpen';trail.append(audit);host.append(trail);
+ audit.id='villageCoverageOpen';if(pending||error||!loaded)trail.append(audit);host.append(trail);
  const title=el('h2',context.year+' '+({president:'台湾地区领导人',legislative:'立法机构民代',mayor:'县市长',council:'县市议员',township:'乡镇市区长'}[context.office]||context.office)+' · 村里');host.append(title);
  const tools=el('div',undefined,'village-controls');host.append(tools);
  if(context.office==='legislative')select(tools,'票种','villageBallot',[['regional','区域民代'],['party','不分区政党票'],['plains','平地少数民族民代'],['mountain','山地少数民族民代']],state.ballot||(['regional','party','plains','mountain'].includes(context.ballot)?context.ballot:'regional'),v=>{state.ballot=v;state.unit='';state.district='';selected=null;state.candidate='';state.party='';loaded=null;load();root.dispatchEvent(new Event('site-route-commit'))});
@@ -96,7 +96,7 @@ function drawContent(){if(!host||!context||!document.body.classList.contains('vi
  const mapBuilder=preparedBuilder,section=el('section',undefined,'history-result-section village-results-section');section.id='villageResultsSection';
  const heading=el('div',undefined,'history-result-heading'),resultTitle=el('h3','结果与统计'),tabs=el('div',undefined,'history-view-switch village-tabs');tabs.setAttribute('role','group');tabs.setAttribute('aria-label','村里结果与统计');
  for(const [key,label] of [['results','候选人结果'],['statistics','选举概况'],['trends','跨届趋势']]){const b=button(label,()=>{state.view=key;changed();$('villageResultsSection')?.scrollIntoView({block:'start'})});b.id='villageView-'+key;b.classList.toggle('active',state.view===key);b.setAttribute('aria-pressed',String(state.view===key));tabs.append(b)}
- const auditTab=button('数据完整度',()=>root.HistoryCoverage.openDialog({office:context.office,year:context.year,village:true}));tabs.insertBefore(auditTab,tabs.lastChild);
+ tabs.insertBefore(audit,tabs.lastChild);
  const back=button('↑ 返回地图',()=>{$('villageMap')?.scrollIntoView({block:'center'})});back.id='villageView-map';
  const csv=button('导出当前范围 CSV',()=>exportCSV(rs));heading.append(resultTitle,tabs,back,csv);section.append(heading);host.append(section);
  const target=host;host=section;try{if(state.view==='statistics')drawStats(rs,C.summary(rs));else if(state.view==='trends')drawTrends();else drawResults(rs)}finally{host=target;preparedBuilder=mapBuilder||preparedBuilder}

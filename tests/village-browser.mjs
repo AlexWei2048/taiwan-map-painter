@@ -21,7 +21,7 @@ test('Village atlas desktop: geography, results, statistics, zoom, downloads and
 });
 test('Village offshore combined units remain unsplit, and missing years never show a fabricated map',{timeout:90000},async t=>{
  const p=await page(t,route('president',2024,'连江县'));const combined=await p.locator('#villageUnitFilter option').evaluateAll(os=>os.find(o=>o.textContent.includes('复兴村、福沃村'))?.value);assert.ok(combined);await p.selectOption('#villageUnitFilter',combined);await p.locator('#villageCoverage').waitFor();assert.equal(await p.locator('#villageMap').count(),0);assert.match(await p.locator('#villageWorkspace').innerText(),/合并统计单元/);
- await p.click('#villageView-results');assert.equal(await p.locator('#villageWorkspace tbody tr:not(.history-district-divider)').count(),3);await p.selectOption('#historyYear','2012');await p.getByText('该年份／选举类别的村里资料尚未收录或核实。',{exact:false}).waitFor();assert.equal(await p.locator('#villageMap').count(),0);
+ await p.click('#villageView-results');assert.equal(await p.locator('#villageWorkspace tbody tr:not(.history-district-divider)').count(),3);await p.selectOption('#historyYear','2012');await p.getByText('该年份／选举类别的村里资料尚未收录或核实。',{exact:false}).waitFor();assert.equal(await p.locator('#villageMap').count(),0);assert.equal(await p.locator('#villageWorkspace').getByRole('button',{name:'数据完整度',exact:true}).count(),1);assert.equal(await p.locator('.village-scope-trail #villageCoverageOpen').isVisible(),true);
 });
 test('Village observation restores source unit, disconnected historical comparisons and mobile exports',{timeout:90000},async t=>{
  const p=await page(t,route('president',2024,'台北市'),{width:390,height:844});await p.selectOption('#historyCounty','village-town:63000010');const id=await p.locator('#villageUnitFilter option').nth(1).getAttribute('value');await p.selectOption('#villageUnitFilter',id);await p.click('#villageView-trends');await p.locator('svg[aria-label*=历届政党]').waitFor();assert.equal(await p.locator('#villageResultsSection svg polyline,#villageResultsSection svg path').count(),0);assert.match(await p.locator('#villageWorkspace').innerText(),/待核，不连接/);
@@ -73,6 +73,8 @@ test('Village atlas scope labels follow county, township and village with linked
 
 test('Village coverage links the actual date, archived units and separate by-election queue',async t=>{
  const p=await page(t,route('mayor',2026,'金门县'),{width:390,height:844});
+ assert.equal(await p.locator('#villageWorkspace').getByRole('button',{name:'数据完整度',exact:true}).count(),1);
+ assert.equal(await p.locator('#villageResultsSection #villageCoverageOpen').count(),1);
  await p.click('#villageCoverageOpen');await p.locator('.village-audit-table tbody button').first().waitFor();
  assert.equal(await p.inputValue('#villageAuditYear'),'2026');
  await p.fill('#coverageCountyFilter','金门');
