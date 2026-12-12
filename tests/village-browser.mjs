@@ -235,6 +235,26 @@ test('Village scope navigation, keyboard map movement and rerendered controls re
  await p.screenshot({path:'artifacts/village-browser/accessible-controls-mobile.png',fullPage:true});
 });
 
+test('Village boundary appearance and complete township label or index coverage in Kaohsiung',{timeout:90000},async t=>{
+ const p=await page(t,route('president',2024,'高雄市'));
+ await p.waitForFunction(()=>document.querySelector('#villageMap')?.dataset.labelTier==='town');
+ assert.ok(await p.locator('#villageAppearance').isVisible());
+ const coverage=()=>p.evaluate(()=>{const d=HistoryVillages.getData(),towns=new Set(d.units.filter(u=>d.features.has(u.id)).map(u=>u.county+'|'+u.town)),shown=new Set([...document.querySelectorAll('#villageMap [data-scope-id]')].map(n=>n.dataset.scopeId));for(const n of document.querySelectorAll('[data-village-index-town]')){const u=d.units.find(u=>u.townCode===n.dataset.villageIndexTown);if(u)shown.add(u.county+'|'+u.town)}return [...towns].filter(t=>!shown.has(t))});
+ assert.deepEqual(await coverage(),[]);
+ await p.locator('#villageBoundaryColor').evaluate(n=>{n.value='#345678';n.dispatchEvent(new Event('input',{bubbles:true}))});
+ await p.locator('#villageBoundaryWidth').evaluate(n=>{n.value='1';n.dispatchEvent(new Event('input',{bubbles:true}))});
+ assert.equal(await p.locator('#villageMap path[data-unit]').first().getAttribute('stroke'),'#345678');
+ assert.equal(await p.locator('#villageMap path[data-unit]').first().getAttribute('stroke-width'),'1');
+ const xml=await p.evaluate(()=>HistoryVillages.preparedSvg());
+ assert.match(xml,/stroke="#345678"/);
+ if(await p.locator('.village-admin-index').isVisible())assert.match(xml,/行政区索引/);
+ await p.locator('#villageBoundaryWidth').evaluate(n=>{n.value='0';n.dispatchEvent(new Event('input',{bubbles:true}))});
+ assert.equal(await p.locator('#villageMap path[data-unit]').first().getAttribute('stroke'),'none');
+ await p.setViewportSize({width:390,height:844});
+ await p.waitForFunction(()=>document.querySelector('#villageMap').getBoundingClientRect().width<390);
+ assert.deepEqual(await coverage(),[]);
+ assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth),390);
+});
 test('Village historical snapshot is selected by actual polling date and used for map and export',{timeout:90000},async t=>{
  const p=await page(t,route('president',2024,'高雄市'));
  await p.locator('.village-source-info summary').click();
