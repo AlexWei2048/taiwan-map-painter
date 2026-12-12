@@ -1,0 +1,11 @@
+{
+  "id":"2026-taitung-regional-council-station-returns-20261212",
+  "status":"research_completed_pending_project_review",
+  "mainReviewBase":"a13371fae53302877dc90fe0152c255946a3a474",
+  "scope":{"electionDate":"2026-11-28","nature":"regular","office":"council","electorate":"regional","county":"臺東縣","countyCode":"10014","districts":[1,2,3,4,5,6],"field":"votes","level":"polling_station","towns":16,"stations":236,"newCandidateVoteCells":1936,"explicitZeroCells":47},
+  "relatedResearch":{"stationAssignmentPR":702,"countyMayorPR":703,"townshipMayorPR":705,"overlap":"only use existing town and station indexes for reconciliation; do not copy geography or other ballots"},
+  "taskLinks":[{"id":"a3619577574831a4e04fbb74","disposition":"attach official station evidence only; does not close independent verification"}],
+  "sources":{"cec":{"status":"record","authority":"中央選舉委員會","portal":"https://vote.cec.gov.tw/2026-local/zh-TW/indexP.html","example":"https://vote.cec.gov.tw/2026-local/zh-TW/T1/10014010100000001.html","table":"候選人得票數：縣議員區域","archive":"cec-original-pages.tar.gz","archiveSha256":"c20f0042c45d1b405c7101a4e2d6b2e1a9c053928d87ef93f6bd1428a080b410","pageSHA":"source-manifest.json"},"taiwanvotes":{"status":"unchecked"},"nccu":{"status":"unchecked"}},
+  "adjudication":"以同票种、法定选区、乡镇、所号及正式候选名录对账；不以报送页眉0/1否定有值票表，不由个人票和推填逐所原印统计，不将主库（同源）对账作为独立三源核验。",
+  "open":["逐所选民、实投、原印有效和无效票未取到","最终村里统计范围修订待核，不按地址分票","第7—16区为平地、山地票种，分开另批"]
+}
