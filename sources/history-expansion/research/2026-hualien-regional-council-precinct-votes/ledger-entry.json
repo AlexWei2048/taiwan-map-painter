@@ -1,0 +1,16 @@
+{
+  "taskId": "village-scope:council:2026:花莲县",
+  "relatedCoreTaskId": "f17d9d0aa0b8aefce41dd482",
+  "status": "research_ready_for_review",
+  "claim": "2026-11-28 花莲县区域议员第1–4选区候选人逐所得票，13乡镇市344所；不含平地、山地选区",
+  "newFields": ["votes", "vote_percent_raw"],
+  "sourceReview": {
+    "cec": {"state": "record", "evidence": "source-manifest.json", "position": "候選人得票數原表（HTML 表体）"},
+    "nccu": {"state": "unchecked", "scope": "本届同票种逐所得票"},
+    "taiwanvotes": {"state": "unchecked", "scope": "本届同票种逐所得票"},
+    "adjudicationBasis": "采用同场次、同法定选区的中选会原表直接转录；候选人逐所票数对上逐所有效票和两级小计，不把同源或算术检验视为独立来源验证。"
+  },
+  "previousResearch": {"generalPrecinctScopePR": 693, "precinctStatisticsPR": 722, "countyMayorPR": 723, "townshipPR": 724},
+  "limitations": ["村里或合并统计范围未在逐所得票表明列", "不从地址或一般辖邻分摊票数", "历史边界、三源独立核验及正式入库待办"],
+  "recommendation": "主项目可单独审核投开票所票数，保留原始所号，不关闭村里范围审计。下一批研究同届平地与山地议员第5–10区。"
+}

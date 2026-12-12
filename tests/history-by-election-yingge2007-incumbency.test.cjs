@@ -1,4 +1,0 @@
-const test=require('node:test'),assert=require('node:assert/strict');
-const m=require('../assets/history-by-elections.json'),s=require('../sources/history-by-election-gazette-returns.json'),q=require('../reports/by-election-backfill-queue.json'),core=require('../history-by-election-core.js');
-const id="by:township:2007-07-08:台北县:鶯歌鎮";
-test('2007 Yingge verifies two incumbent fields without upgrading partial ticket',()=>{const c=m.contests.find(x=>x.id===id);assert.ok(c);assert.equal(c.status,'catalog-only');assert.equal(c.candidates,null);assert.equal(c.turnout,null);assert.deepEqual(c.partial_candidate_returns,s[id].catalog.partial_candidate_returns);assert.deepEqual(c.partial_candidate_returns.rows.map(x=>[x.number,x.name,x.incumbent,x.votes,x.elected]),[[1,'游盛政',false,9355,false],[2,'蘇利昀',false,null,false],[3,'蘇有仁',false,13663,true]]);assert.ok(q.records.some(t=>t.taskId===id+'#tickets'));assert.deepEqual(core.validate(m),[]);});

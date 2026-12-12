@@ -1,7 +1,0 @@
-# 2026 新北市长村里票表：29 区、1,039 里
-
-- 研究范围 `research:village:regular:2026:新北市:mayor`，2026-11-28 定期市长。起始及提交前 main 为 `d171abc65ddc3a3fe0cb1d971a6dc190b9a6c110`；主聊天 #667 做审计标准，此批只提交村里证据。现有市、区结果没有重复入库；不提交议员或里长数据，不修改地图或线上。
-- 新增 [村里 CSV](../../sources/history-expansion/research/2026-new-taipei-mayor-villages/villages.csv) 的 1,039 行、3,117 个候选得票值和 4,156 个核心投票统计值。保留原表已领未投、发出、用余和投票率另栏。原件为[新北市选委会县表4-1、PDF第1–39页](https://web.cec.gov.tw/api/file/42a69eb4-8ea0-45c1-a0d3-46a7738b7747.pdf#page=1)，逐行标页，绝非把区级票按人口分派。按区＋里作键，不合并跨区同名里。坪林区第33页的「石𥕢里」保留原字。
-- 1,039 里逐一通过算术校验；加总后与原表 29 区小计全相符；与 main 的区／市 90 个候选得票值、120 个核心投票统计值完全一致。市级 3,434,625 选举人、2,208,656 实投、2,188,018 有效、20,638 无效；另 135 张已领未投不算实投。原表与主库一致不等于独立三源已证。
-- 不能拿旧的 1,032 里当当届分母。[市府公报新北府民行字第1142385216号](https://web.law.ntpc.gov.tw/Scripts/PrintFLAWDOC03.aspx?ecase=%E6%96%B0%E5%8C%97%E5%BA%9C%E6%B0%91%E8%A1%8C&ecode=D00200&eno=1142385216&rtype=E)自 2026-07-01 新增 7 里（林口 4、淡水 2、五股 1），7 里均在本届开票原件中。另记原公告涉及的 8 个里界调整，不自行推定选举日多边形或把以前的票拆给新里。
-- [原表指纹、列定义信息及地理公告](../../sources/history-expansion/research/2026-new-taipei-mayor-villages/evidence.json)与[复算脚本](../../sources/history-expansion/research/2026-new-taipei-mayor-villages/verify.py)。运行 `python sources/history-expansion/research/2026-new-taipei-mayor-villages/verify.py villages.pdf assets/history-2026.json sources/history-expansion/research/2026-new-taipei-mayor-villages/villages.csv sources/history-expansion/research/2026-new-taipei-mayor-villages/evidence.json --check`。后续可另验新北市议员各区的同届原表，不混入市长结果。
