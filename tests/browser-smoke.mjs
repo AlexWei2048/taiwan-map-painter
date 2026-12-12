@@ -1383,7 +1383,7 @@ test('2022 council uses all historical district geometries and actual elected se
  assert.equal(await page.locator('#historyCompare').count(),0);
  await page.locator('#historyViewCandidates').click();assert.equal(await page.locator('#historyCandidatesPanel').isVisible(),true);assert.equal(await page.locator('#historyResultParty').count(),1);
  await page.locator('#historyViewCandidates').click();
- assert.equal(await page.locator('#historyMapPanel').isVisible(),true);
+ assert.equal(await page.locator('#historyCandidatesPanel').isVisible(),true);
  assert.equal(await page.locator('#districtReferenceNote').isVisible(),false);
  assert.equal(await page.locator('#districtReferenceSource').isVisible(),false);
  assert.doesNotMatch(await page.locator('#historyCoverage').textContent(),/资料来源：/);
@@ -2553,7 +2553,9 @@ test('2008–2024 party votes map all 368 actual townships, support party-specif
  await page.locator('#regions path[data-region="legislative-area:2024:台北市|北投区"]').click({force:true});
  assert.equal(await page.locator('#historyCounty').inputValue(),'台北市');
  assert.equal(await page.locator('#historyScale').inputValue(),'town');
- assert.ok(await page.locator('#historyResultDialog').isVisible(),'clicking a township opens its own party tally');
+ assert.equal(await page.locator('#historyResultDialog').isVisible(),false,'nationwide township click drills into the county only');
+ await page.locator('#regions path[data-region="legislative-area:2024:台北市|北投区"]').click({force:true});
+ assert.ok(await page.locator('#historyResultDialog').isVisible(),'county township click opens its own party tally');
  const expected=await page.evaluate(()=>History2022View.snapshot().rows.find(r=>
   r.electorate==='party'&&r.level==='town'&&r.county==='台北市'&&r.town==='北投区'&&r.party==='民主进步党')?.votes);
  assert.ok(await page.locator('#historyDialogRows').innerText().then(t=>t.includes(expected.toLocaleString('zh-CN'))));

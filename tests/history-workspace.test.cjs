@@ -6,7 +6,7 @@ const Workspace=require('../history-workspace.js');
 
 test('history selection normalizes incompatible office, level, electorate and metric combinations',()=>{
  assert.deepEqual(Workspace.normalizeSelection({year:1996,office:'mayor',level:'district',electorate:'all',metric:'seats',view:'bad'},[2022]),{
-  year:2022,office:'mayor',electorate:'regional',county:'',level:'county',metric:'party',candidate:'',party:'',view:'map'
+  year:2022,office:'mayor',electorate:'regional',county:'',level:'county',metric:'party',candidate:'',party:'',view:'candidates'
  });
  assert.deepEqual(Workspace.normalizeSelection({year:2022,office:'council',level:'town',electorate:'mountain',metric:'seats',view:'overview'},[2022]),{
   year:2022,office:'council',electorate:'minority',county:'',level:'town',metric:'party',candidate:'',party:'',view:'overview'

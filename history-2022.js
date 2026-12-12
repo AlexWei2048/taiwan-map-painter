@@ -2277,7 +2277,7 @@
  el('historyResultDialog').addEventListener('close',()=>{if(!el('historyResultDialog').open){externalDialogActions=null;routeDetail=null;window.dispatchEvent(new Event('site-route-change'))}});
 
  function villageCandidateInfo(u,c){
- const rows=presidentialMode?db.presidential||[]:legislativeMode?db.legislative||[]:db[kind]||[];
+ const rows=presidentialMode?db.mayor:legislativeMode?db.legislative:db[kind]||[];
  const matched=rows.filter(r=>String(r.number)===String(c.number)&&normCandidate(r.name)===normCandidate(c.name)&&normalizeParty(r.party)===normalizeParty(c.party)&&
   (presidentialMode||r.county===u.county)&&(!u.districtCode||!r.district||districtNumber(r.district)===districtNumber(u.districtCode)));
  const names=[...new Set(matched.map(displayedCandidateName).filter(Boolean))],genders=[...new Set(matched.map(displayedGender).filter(x=>x&&x!=='—'))],incumbents=[...new Set(matched.map(r=>r.incumbent).filter(v=>typeof v==='boolean'))];

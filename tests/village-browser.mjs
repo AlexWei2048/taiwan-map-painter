@@ -221,7 +221,7 @@ test('Village map stays above default candidate results and drills county then t
  assert.equal(await p.locator('#villageView-results').getAttribute('aria-pressed'),'true');
  assert.ok(await p.locator('#villageMap').isVisible());assert.ok(await p.locator('.village-grouped-table').isVisible());
  assert.ok((await p.locator('#villageResultsSection').boundingBox()).y>(await p.locator('#villageMap').boundingBox()).y);
- const insets=await p.locator('#villageMap [data-inset-county]').evaluateAll(n=>n.map(x=>x.getAttribute('data-inset-county')));assert.ok(insets.includes('澎湖县')&&insets.includes('金门县'));
+ const insets=await p.locator('#villageMap [data-inset-county]').evaluateAll(n=>n.map(x=>x.getAttribute('data-inset-county')));assert.ok(['澎湖县','金门县','连江县'].every(c=>insets.includes(c)));
  const id=await p.evaluate(()=>HistoryVillages.getData().units.find(u=>u.county==='台北市'&&u.townCode==='63000010').id);
  await p.locator('#villageMap path[data-unit="'+id+'"]').evaluate(n=>n.dispatchEvent(new MouseEvent('click',{bubbles:true})));await p.waitForFunction(()=>HistoryVillages.getData()?.units.every(u=>u.county==='台北市'));
  assert.equal(await p.locator('#historyResultDialog').evaluate(d=>d.open),false);
