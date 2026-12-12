@@ -100,7 +100,7 @@
   script.onload=()=>{script.dataset.loaded='true';resolve()};script.onerror=()=>{script.remove();reject(Error('历史资料载入失败：'+src))};document.body.append(script)
  })}
  Object.assign(versions,{'history-2022.js':'20261212-village-scope-v1','history-workspace.js':'20261212-village1','history-observation-ui.js':'20261212-village1'});
- Object.assign(versions,{'history-2022.js':'20261212-grouped-results1'});
+ Object.assign(versions,{'history-2022.js':'20261212-grouped-results2'});
  function createHistoryLoader({loadStyle,loadScript,getView,getCandidates=()=>null,preloadScripts=()=>{},getByElectionCore=()=>null,fetchByElection=(url,options)=>globalThis.fetch(url,options)}){
   let pending=null,trendPending=null,candidatePending=null,byPending=null,byCorePending=null,byDataPending=null;
   function load(){

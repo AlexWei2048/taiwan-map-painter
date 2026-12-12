@@ -890,7 +890,7 @@
   candidateHeaderObserver?.disconnect();
   candidateHeaderObserver=null;
   const head=table?.tHead;if(!head)return;
-  const measure=()=>{const height=head.getBoundingClientRect().height;if(height>0)table.style.setProperty('--candidate-head-height',Math.ceil(height)+'px')};
+  const measure=()=>{if(table.classList.contains('history-grouped-results')){const columns=[...head.rows[0].cells].filter(c=>getComputedStyle(c).display!=='none').length;if(columns)for(const th of table.querySelectorAll('.history-district-divider th'))if(th.colSpan!==columns)th.colSpan=columns}const height=head.getBoundingClientRect().height;if(height>0)table.style.setProperty('--candidate-head-height',Math.ceil(height)+'px')};
   measure();
   if(typeof ResizeObserver!=='undefined'){candidateHeaderObserver=new ResizeObserver(measure);candidateHeaderObserver.observe(head)}
  }
