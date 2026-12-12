@@ -1,0 +1,586 @@
+{
+  "summary": {
+    "stationRecords": 718,
+    "positiveStations": 220,
+    "zeroElectorateRows": 498,
+    "explicitCandidateCells": 776,
+    "statsCells": 2872,
+    "villageUnits": 220,
+    "combinedUnits": 8,
+    "singleUnits": 212,
+    "movedVillagesByBallot": 10,
+    "combinedRegistration": 92,
+    "combinedValidVotes": 47
+  },
+  "districts": [
+    {
+      "contestId": "council:10018:06",
+      "townChecks": [
+        {
+          "town": "東區",
+          "statistics": {
+            "registered_voters": 565,
+            "ballots_cast": 277,
+            "valid_votes": 268,
+            "invalid_votes": 9
+          },
+          "candidateVotes": {
+            "council:10018:06:001": 188,
+            "council:10018:06:002": 80
+          },
+          "stationCount": 169,
+          "sourceStats": "ST_10018060100000000.html",
+          "sourceVotes": "T2_10018060100000000.html"
+        },
+        {
+          "town": "北區",
+          "statistics": {
+            "registered_voters": 661,
+            "ballots_cast": 315,
+            "valid_votes": 297,
+            "invalid_votes": 18
+          },
+          "candidateVotes": {
+            "council:10018:06:001": 165,
+            "council:10018:06:002": 132
+          },
+          "stationCount": 126,
+          "sourceStats": "ST_10018060200000000.html",
+          "sourceVotes": "T2_10018060200000000.html"
+        },
+        {
+          "town": "香山區",
+          "statistics": {
+            "registered_voters": 527,
+            "ballots_cast": 287,
+            "valid_votes": 275,
+            "invalid_votes": 12
+          },
+          "candidateVotes": {
+            "council:10018:06:001": 130,
+            "council:10018:06:002": 145
+          },
+          "stationCount": 64,
+          "sourceStats": "ST_10018060300000000.html",
+          "sourceVotes": "T2_10018060300000000.html"
+        }
+      ],
+      "positiveStations": 108,
+      "countyVoteFile": "T2_10018060000000000.html",
+      "countyCandidateRaw": {
+        "1": {
+          "name": "林慈愛",
+          "gender": "女",
+          "votes": 483,
+          "party": "中國國民黨"
+        },
+        "2": {
+          "name": "李雅雯",
+          "gender": "女",
+          "votes": 357,
+          "party": "中國國民黨"
+        }
+      }
+    },
+    {
+      "contestId": "council:10018:07",
+      "townChecks": [
+        {
+          "town": "東區",
+          "statistics": {
+            "registered_voters": 672,
+            "ballots_cast": 360,
+            "valid_votes": 356,
+            "invalid_votes": 4
+          },
+          "candidateVotes": {
+            "council:10018:07:001": 163,
+            "council:10018:07:005": 28,
+            "council:10018:07:002": 86,
+            "council:10018:07:003": 42,
+            "council:10018:07:004": 37
+          },
+          "stationCount": 169,
+          "sourceStats": "ST_10018070100000000.html",
+          "sourceVotes": "T3_10018070100000000.html"
+        },
+        {
+          "town": "北區",
+          "statistics": {
+            "registered_voters": 724,
+            "ballots_cast": 403,
+            "valid_votes": 398,
+            "invalid_votes": 5
+          },
+          "candidateVotes": {
+            "council:10018:07:001": 172,
+            "council:10018:07:005": 35,
+            "council:10018:07:002": 88,
+            "council:10018:07:003": 45,
+            "council:10018:07:004": 58
+          },
+          "stationCount": 126,
+          "sourceStats": "ST_10018070200000000.html",
+          "sourceVotes": "T3_10018070200000000.html"
+        },
+        {
+          "town": "香山區",
+          "statistics": {
+            "registered_voters": 442,
+            "ballots_cast": 255,
+            "valid_votes": 248,
+            "invalid_votes": 7
+          },
+          "candidateVotes": {
+            "council:10018:07:001": 88,
+            "council:10018:07:005": 17,
+            "council:10018:07:002": 57,
+            "council:10018:07:003": 26,
+            "council:10018:07:004": 60
+          },
+          "stationCount": 64,
+          "sourceStats": "ST_10018070300000000.html",
+          "sourceVotes": "T3_10018070300000000.html"
+        }
+      ],
+      "positiveStations": 112,
+      "countyVoteFile": "T3_10018070000000000.html",
+      "countyCandidateRaw": {
+        "1": {
+          "name": "林夏陞",
+          "gender": "男",
+          "votes": 423,
+          "party": "中國國民黨"
+        },
+        "2": {
+          "name": "雲翔",
+          "gender": "男",
+          "votes": 80,
+          "party": "無黨籍及未經政黨推薦"
+        },
+        "3": {
+          "name": "卡伊．馬賴",
+          "gender": "男",
+          "votes": 231,
+          "party": "民主進步黨"
+        },
+        "4": {
+          "name": "趙若芸",
+          "gender": "女",
+          "votes": 113,
+          "party": "台灣民眾黨"
+        },
+        "5": {
+          "name": "楊家玲",
+          "gender": "女",
+          "votes": 155,
+          "party": "無黨籍及未經政黨推薦"
+        }
+      }
+    }
+  ],
+  "transfers": [
+    {
+      "electorate": "plains",
+      "village": "中正里",
+      "townCecId": "010",
+      "villageCecId": "012",
+      "oldStation": "0007",
+      "countingStation": "0003",
+      "oldScope": "中正里（不含平地原住民議員）",
+      "newScope": "<span style=\"color:#E8710A\">中正里平地原住民議員異動至本所</span>"
+    },
+    {
+      "electorate": "plains",
+      "village": "中央里",
+      "townCecId": "020",
+      "villageCecId": "004",
+      "oldStation": "0171",
+      "countingStation": "0172",
+      "oldScope": "中央里（不含平地原住民議員）",
+      "newScope": "<span style=\"color:#E8710A\">中央里、興南里平地原住民議員異動至本所</span>"
+    },
+    {
+      "electorate": "plains",
+      "village": "興南里",
+      "townCecId": "020",
+      "villageCecId": "007",
+      "oldStation": "0175",
+      "countingStation": "0172",
+      "oldScope": "興南里（不含平地原住民議員）",
+      "newScope": "<span style=\"color:#E8710A\">中央里、興南里平地原住民議員異動至本所</span>"
+    },
+    {
+      "electorate": "plains",
+      "village": "大同里",
+      "townCecId": "020",
+      "villageCecId": "010",
+      "oldStation": "0201",
+      "countingStation": "0227",
+      "oldScope": "大同里（不含平地原住民議員）",
+      "newScope": "<span style=\"color:#E8710A\">大同里、中山里平地原住民議員異動至本所</span>"
+    },
+    {
+      "electorate": "plains",
+      "village": "中山里",
+      "townCecId": "020",
+      "villageCecId": "011",
+      "oldStation": "0202",
+      "countingStation": "0227",
+      "oldScope": "中山里（不含平地原住民議員）",
+      "newScope": "<span style=\"color:#E8710A\">大同里、中山里平地原住民議員異動至本所</span>"
+    },
+    {
+      "electorate": "plains",
+      "village": "客雅里",
+      "townCecId": "020",
+      "villageCecId": "030",
+      "oldStation": "0192",
+      "countingStation": "0188",
+      "oldScope": "客雅里（不含平地原住民議員）",
+      "newScope": "<span style=\"color:#E8710A\">客雅里平地原住民議員異動至本所</span>"
+    },
+    {
+      "electorate": "mountain",
+      "village": "榮光里",
+      "townCecId": "010",
+      "villageCecId": "006",
+      "oldStation": "0004",
+      "countingStation": "0003",
+      "oldScope": "榮光里（不含山地原住民議員）",
+      "newScope": "<span style=\"color:#E8710A\">榮光里山地原住民議員異動至本所</span>"
+    },
+    {
+      "electorate": "mountain",
+      "village": "竹蓮里",
+      "townCecId": "010",
+      "villageCecId": "009",
+      "oldStation": "0139",
+      "countingStation": "0138",
+      "oldScope": "竹蓮里（不含山地原住民議員）",
+      "newScope": "<span style=\"color:#E8710A\">竹蓮里山地原住民議員異動至本所</span>"
+    },
+    {
+      "electorate": "mountain",
+      "village": "西門里",
+      "townCecId": "020",
+      "villageCecId": "001",
+      "oldStation": "0170",
+      "countingStation": "0172",
+      "oldScope": "西門里（不含山地原住民議員）",
+      "newScope": "<span style=\"color:#E8710A\">西門里山地原住民議員異動至本所</span>"
+    },
+    {
+      "electorate": "mountain",
+      "village": "舊港里",
+      "townCecId": "020",
+      "villageCecId": "025",
+      "oldStation": "0295",
+      "countingStation": "0284",
+      "oldScope": "舊港里（不含山地原住民議員）",
+      "newScope": "<span style=\"color:#E8710A\">舊港里山地原住民議員異動至本所</span>"
+    }
+  ],
+  "combinedUnits": [
+    {
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "electorate": "plains",
+      "countyCode": "10018",
+      "contestId": "council:10018:06",
+      "town": "東區",
+      "townCecId": "010",
+      "unit": "combined_villages",
+      "villageMembers": [
+        {
+          "villageCecId": "012",
+          "village": "中正里"
+        },
+        {
+          "villageCecId": "017",
+          "village": "親仁里"
+        }
+      ],
+      "stationNumbers": [
+        "0003"
+      ],
+      "statistics": {
+        "registered_voters": 11,
+        "ballots_cast": 2,
+        "valid_votes": 2,
+        "invalid_votes": 0
+      },
+      "candidateVotes": {
+        "council:10018:06:001": 1,
+        "council:10018:06:002": 1
+      },
+      "referenceMapId": null
+    },
+    {
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "electorate": "plains",
+      "countyCode": "10018",
+      "contestId": "council:10018:06",
+      "town": "北區",
+      "townCecId": "020",
+      "unit": "combined_villages",
+      "villageMembers": [
+        {
+          "villageCecId": "003",
+          "village": "潛園里"
+        },
+        {
+          "villageCecId": "004",
+          "village": "中央里"
+        },
+        {
+          "villageCecId": "007",
+          "village": "興南里"
+        }
+      ],
+      "stationNumbers": [
+        "0172"
+      ],
+      "statistics": {
+        "registered_voters": 4,
+        "ballots_cast": 1,
+        "valid_votes": 1,
+        "invalid_votes": 0
+      },
+      "candidateVotes": {
+        "council:10018:06:001": 0,
+        "council:10018:06:002": 1
+      },
+      "referenceMapId": null
+    },
+    {
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "electorate": "plains",
+      "countyCode": "10018",
+      "contestId": "council:10018:06",
+      "town": "北區",
+      "townCecId": "020",
+      "unit": "combined_villages",
+      "villageMembers": [
+        {
+          "villageCecId": "010",
+          "village": "大同里"
+        },
+        {
+          "villageCecId": "011",
+          "village": "中山里"
+        },
+        {
+          "villageCecId": "015",
+          "village": "水田里"
+        }
+      ],
+      "stationNumbers": [
+        "0227"
+      ],
+      "statistics": {
+        "registered_voters": 18,
+        "ballots_cast": 9,
+        "valid_votes": 8,
+        "invalid_votes": 1
+      },
+      "candidateVotes": {
+        "council:10018:06:001": 3,
+        "council:10018:06:002": 5
+      },
+      "referenceMapId": null
+    },
+    {
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "electorate": "plains",
+      "countyCode": "10018",
+      "contestId": "council:10018:06",
+      "town": "北區",
+      "townCecId": "020",
+      "unit": "combined_villages",
+      "villageMembers": [
+        {
+          "villageCecId": "030",
+          "village": "客雅里"
+        },
+        {
+          "villageCecId": "033",
+          "village": "西雅里"
+        }
+      ],
+      "stationNumbers": [
+        "0188"
+      ],
+      "statistics": {
+        "registered_voters": 11,
+        "ballots_cast": 7,
+        "valid_votes": 7,
+        "invalid_votes": 0
+      },
+      "candidateVotes": {
+        "council:10018:06:001": 6,
+        "council:10018:06:002": 1
+      },
+      "referenceMapId": null
+    },
+    {
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "electorate": "mountain",
+      "countyCode": "10018",
+      "contestId": "council:10018:07",
+      "town": "東區",
+      "townCecId": "010",
+      "unit": "combined_villages",
+      "villageMembers": [
+        {
+          "villageCecId": "006",
+          "village": "榮光里"
+        },
+        {
+          "villageCecId": "017",
+          "village": "親仁里"
+        }
+      ],
+      "stationNumbers": [
+        "0003"
+      ],
+      "statistics": {
+        "registered_voters": 3,
+        "ballots_cast": 1,
+        "valid_votes": 1,
+        "invalid_votes": 0
+      },
+      "candidateVotes": {
+        "council:10018:07:001": 0,
+        "council:10018:07:005": 1,
+        "council:10018:07:002": 0,
+        "council:10018:07:003": 0,
+        "council:10018:07:004": 0
+      },
+      "referenceMapId": null
+    },
+    {
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "electorate": "mountain",
+      "countyCode": "10018",
+      "contestId": "council:10018:07",
+      "town": "東區",
+      "townCecId": "010",
+      "unit": "combined_villages",
+      "villageMembers": [
+        {
+          "villageCecId": "009",
+          "village": "竹蓮里"
+        },
+        {
+          "villageCecId": "010",
+          "village": "寺前里"
+        }
+      ],
+      "stationNumbers": [
+        "0138"
+      ],
+      "statistics": {
+        "registered_voters": 8,
+        "ballots_cast": 7,
+        "valid_votes": 7,
+        "invalid_votes": 0
+      },
+      "candidateVotes": {
+        "council:10018:07:001": 1,
+        "council:10018:07:005": 1,
+        "council:10018:07:002": 3,
+        "council:10018:07:003": 1,
+        "council:10018:07:004": 1
+      },
+      "referenceMapId": null
+    },
+    {
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "electorate": "mountain",
+      "countyCode": "10018",
+      "contestId": "council:10018:07",
+      "town": "北區",
+      "townCecId": "020",
+      "unit": "combined_villages",
+      "villageMembers": [
+        {
+          "villageCecId": "001",
+          "village": "西門里"
+        },
+        {
+          "villageCecId": "003",
+          "village": "潛園里"
+        }
+      ],
+      "stationNumbers": [
+        "0172"
+      ],
+      "statistics": {
+        "registered_voters": 5,
+        "ballots_cast": 2,
+        "valid_votes": 2,
+        "invalid_votes": 0
+      },
+      "candidateVotes": {
+        "council:10018:07:001": 1,
+        "council:10018:07:005": 0,
+        "council:10018:07:002": 1,
+        "council:10018:07:003": 0,
+        "council:10018:07:004": 0
+      },
+      "referenceMapId": null
+    },
+    {
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "electorate": "mountain",
+      "countyCode": "10018",
+      "contestId": "council:10018:07",
+      "town": "北區",
+      "townCecId": "020",
+      "unit": "combined_villages",
+      "villageMembers": [
+        {
+          "villageCecId": "025",
+          "village": "舊港里"
+        },
+        {
+          "villageCecId": "026",
+          "village": "康樂里"
+        }
+      ],
+      "stationNumbers": [
+        "0284"
+      ],
+      "statistics": {
+        "registered_voters": 32,
+        "ballots_cast": 19,
+        "valid_votes": 19,
+        "invalid_votes": 0
+      },
+      "candidateVotes": {
+        "council:10018:07:001": 10,
+        "council:10018:07:005": 1,
+        "council:10018:07:002": 3,
+        "council:10018:07:003": 1,
+        "council:10018:07:004": 4
+      },
+      "referenceMapId": null
+    }
+  ],
+  "scopeRule": "one active station per ballot/village; 10 moved village auxiliary neighbor lists are blank, paired explicit exclusion and transfer in voter-type station scope supplies authority",
+  "sourceReview": {
+    "cec": "record",
+    "nccu": "unchecked",
+    "taiwanvotes": "unchecked"
+  },
+  "zeroHandling": "original four statistics zero; candidate raw detail not retrieved where original electorate is zero; not fabricated or counted as transcription",
+  "boundaries": "reference only for single units; no split or certified polygon"
+}
