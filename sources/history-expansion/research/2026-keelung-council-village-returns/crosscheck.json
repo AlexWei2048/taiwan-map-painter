@@ -1,0 +1,643 @@
+{
+  "metrics": {
+    "stations": 288,
+    "stationBallots": 864,
+    "candidateCells": 3993,
+    "zeroCandidateCells": 940,
+    "statisticsCells": 3456,
+    "zeroElectorateRows": 104
+  },
+  "checks": [
+    {
+      "contestId": "council:10017:01",
+      "level": "town",
+      "town": "中正區",
+      "statsSource": "ST_10017010100000000.html",
+      "voteSource": "T1_10017010100000000.html",
+      "registrationThroughInvalid": [
+        42279,
+        25939,
+        25446,
+        493
+      ],
+      "candidateTotals": {
+        "1": 5852,
+        "2": 2614,
+        "3": 4199,
+        "4": 3772,
+        "5": 1053,
+        "6": 539,
+        "7": 6024,
+        "8": 1393
+      },
+      "projectTownCandidateVotesMatched": 8
+    },
+    {
+      "contestId": "council:10017:01",
+      "level": "district",
+      "registrationThroughInvalid": [
+        42279,
+        25939,
+        25446,
+        493
+      ],
+      "voteSource": "T1_10017010000000000.html",
+      "candidateTotals": {
+        "1": 5852,
+        "2": 2614,
+        "3": 4199,
+        "4": 3772,
+        "5": 1053,
+        "6": 539,
+        "7": 6024,
+        "8": 1393
+      },
+      "projectDistrictCandidateVotesMatched": 8,
+      "projectDistrictStatisticsMatched": 4
+    },
+    {
+      "contestId": "council:10017:02",
+      "level": "town",
+      "town": "信義區",
+      "statsSource": "ST_10017020700000000.html",
+      "voteSource": "T1_10017020700000000.html",
+      "registrationThroughInvalid": [
+        44785,
+        29156,
+        28650,
+        506
+      ],
+      "candidateTotals": {
+        "1": 7461,
+        "2": 702,
+        "3": 4805,
+        "4": 4006,
+        "5": 4035,
+        "6": 190,
+        "7": 3787,
+        "8": 2948,
+        "9": 716
+      },
+      "projectTownCandidateVotesMatched": 9
+    },
+    {
+      "contestId": "council:10017:02",
+      "level": "district",
+      "registrationThroughInvalid": [
+        44785,
+        29156,
+        28650,
+        506
+      ],
+      "voteSource": "T1_10017020000000000.html",
+      "candidateTotals": {
+        "1": 7461,
+        "2": 702,
+        "3": 4805,
+        "4": 4006,
+        "5": 4035,
+        "6": 190,
+        "7": 3787,
+        "8": 2948,
+        "9": 716
+      },
+      "projectDistrictCandidateVotesMatched": 9,
+      "projectDistrictStatisticsMatched": 4
+    },
+    {
+      "contestId": "council:10017:03",
+      "level": "town",
+      "town": "仁愛區",
+      "statsSource": "ST_10017030400000000.html",
+      "voteSource": "T1_10017030400000000.html",
+      "registrationThroughInvalid": [
+        32518,
+        21006,
+        20530,
+        476
+      ],
+      "candidateTotals": {
+        "1": 4746,
+        "2": 2934,
+        "3": 5770,
+        "4": 7080
+      },
+      "projectTownCandidateVotesMatched": 4
+    },
+    {
+      "contestId": "council:10017:03",
+      "level": "district",
+      "registrationThroughInvalid": [
+        32518,
+        21006,
+        20530,
+        476
+      ],
+      "voteSource": "T1_10017030000000000.html",
+      "candidateTotals": {
+        "1": 4746,
+        "2": 2934,
+        "3": 5770,
+        "4": 7080
+      },
+      "projectDistrictCandidateVotesMatched": 4,
+      "projectDistrictStatisticsMatched": 4
+    },
+    {
+      "contestId": "council:10017:04",
+      "level": "town",
+      "town": "中山區",
+      "statsSource": "ST_10017040500000000.html",
+      "voteSource": "T1_10017040500000000.html",
+      "registrationThroughInvalid": [
+        39790,
+        25391,
+        24951,
+        440
+      ],
+      "candidateTotals": {
+        "1": 1841,
+        "2": 4107,
+        "3": 2742,
+        "4": 3704,
+        "5": 2992,
+        "6": 1634,
+        "7": 128,
+        "8": 6663,
+        "9": 1140
+      },
+      "projectTownCandidateVotesMatched": 9
+    },
+    {
+      "contestId": "council:10017:04",
+      "level": "district",
+      "registrationThroughInvalid": [
+        39790,
+        25391,
+        24951,
+        440
+      ],
+      "voteSource": "T1_10017040000000000.html",
+      "candidateTotals": {
+        "1": 1841,
+        "2": 4107,
+        "3": 2742,
+        "4": 3704,
+        "5": 2992,
+        "6": 1634,
+        "7": 128,
+        "8": 6663,
+        "9": 1140
+      },
+      "projectDistrictCandidateVotesMatched": 9,
+      "projectDistrictStatisticsMatched": 4
+    },
+    {
+      "contestId": "council:10017:05",
+      "level": "town",
+      "town": "安樂區",
+      "statsSource": "ST_10017050600000000.html",
+      "voteSource": "T1_10017050600000000.html",
+      "registrationThroughInvalid": [
+        67386,
+        43092,
+        42283,
+        809
+      ],
+      "candidateTotals": {
+        "1": 1799,
+        "2": 405,
+        "3": 254,
+        "4": 4165,
+        "5": 2095,
+        "6": 7151,
+        "7": 3273,
+        "8": 4257,
+        "9": 5414,
+        "10": 2010,
+        "11": 4302,
+        "12": 7158
+      },
+      "projectTownCandidateVotesMatched": 12
+    },
+    {
+      "contestId": "council:10017:05",
+      "level": "district",
+      "registrationThroughInvalid": [
+        67386,
+        43092,
+        42283,
+        809
+      ],
+      "voteSource": "T1_10017050000000000.html",
+      "candidateTotals": {
+        "1": 1799,
+        "2": 405,
+        "3": 254,
+        "4": 4165,
+        "5": 2095,
+        "6": 7151,
+        "7": 3273,
+        "8": 4257,
+        "9": 5414,
+        "10": 2010,
+        "11": 4302,
+        "12": 7158
+      },
+      "projectDistrictCandidateVotesMatched": 12,
+      "projectDistrictStatisticsMatched": 4
+    },
+    {
+      "contestId": "council:10017:06",
+      "level": "town",
+      "town": "暖暖區",
+      "statsSource": "ST_10017060300000000.html",
+      "voteSource": "T1_10017060300000000.html",
+      "registrationThroughInvalid": [
+        32407,
+        20455,
+        20141,
+        314
+      ],
+      "candidateTotals": {
+        "1": 6328,
+        "2": 232,
+        "3": 2775,
+        "4": 4900,
+        "5": 5906
+      },
+      "projectTownCandidateVotesMatched": 5
+    },
+    {
+      "contestId": "council:10017:06",
+      "level": "district",
+      "registrationThroughInvalid": [
+        32407,
+        20455,
+        20141,
+        314
+      ],
+      "voteSource": "T1_10017060000000000.html",
+      "candidateTotals": {
+        "1": 6328,
+        "2": 232,
+        "3": 2775,
+        "4": 4900,
+        "5": 5906
+      },
+      "projectDistrictCandidateVotesMatched": 5,
+      "projectDistrictStatisticsMatched": 4
+    },
+    {
+      "contestId": "council:10017:07",
+      "level": "town",
+      "town": "七堵區",
+      "statsSource": "ST_10017070200000000.html",
+      "voteSource": "T1_10017070200000000.html",
+      "registrationThroughInvalid": [
+        43380,
+        27434,
+        26983,
+        451
+      ],
+      "candidateTotals": {
+        "1": 4598,
+        "2": 9842,
+        "3": 4920,
+        "4": 1913,
+        "5": 5379,
+        "6": 331
+      },
+      "projectTownCandidateVotesMatched": 6
+    },
+    {
+      "contestId": "council:10017:07",
+      "level": "district",
+      "registrationThroughInvalid": [
+        43380,
+        27434,
+        26983,
+        451
+      ],
+      "voteSource": "T1_10017070000000000.html",
+      "candidateTotals": {
+        "1": 4598,
+        "2": 9842,
+        "3": 4920,
+        "4": 1913,
+        "5": 5379,
+        "6": 331
+      },
+      "projectDistrictCandidateVotesMatched": 6,
+      "projectDistrictStatisticsMatched": 4
+    },
+    {
+      "contestId": "council:10017:08",
+      "level": "town",
+      "town": "中正區",
+      "statsSource": "ST_10017080100000000.html",
+      "voteSource": "T2_10017080100000000.html",
+      "registrationThroughInvalid": [
+        2795,
+        1624,
+        1610,
+        14
+      ],
+      "candidateTotals": {
+        "1": 912,
+        "2": 698
+      },
+      "projectTownCandidateVotesMatched": 2
+    },
+    {
+      "contestId": "council:10017:08",
+      "level": "town",
+      "town": "七堵區",
+      "statsSource": "ST_10017080200000000.html",
+      "voteSource": "T2_10017080200000000.html",
+      "registrationThroughInvalid": [
+        1285,
+        742,
+        734,
+        8
+      ],
+      "candidateTotals": {
+        "1": 385,
+        "2": 349
+      },
+      "projectTownCandidateVotesMatched": 2
+    },
+    {
+      "contestId": "council:10017:08",
+      "level": "town",
+      "town": "暖暖區",
+      "statsSource": "ST_10017080300000000.html",
+      "voteSource": "T2_10017080300000000.html",
+      "registrationThroughInvalid": [
+        486,
+        282,
+        276,
+        6
+      ],
+      "candidateTotals": {
+        "1": 184,
+        "2": 92
+      },
+      "projectTownCandidateVotesMatched": 2
+    },
+    {
+      "contestId": "council:10017:08",
+      "level": "town",
+      "town": "仁愛區",
+      "statsSource": "ST_10017080400000000.html",
+      "voteSource": "T2_10017080400000000.html",
+      "registrationThroughInvalid": [
+        145,
+        71,
+        67,
+        4
+      ],
+      "candidateTotals": {
+        "1": 45,
+        "2": 22
+      },
+      "projectTownCandidateVotesMatched": 2
+    },
+    {
+      "contestId": "council:10017:08",
+      "level": "town",
+      "town": "中山區",
+      "statsSource": "ST_10017080500000000.html",
+      "voteSource": "T2_10017080500000000.html",
+      "registrationThroughInvalid": [
+        310,
+        161,
+        157,
+        4
+      ],
+      "candidateTotals": {
+        "1": 82,
+        "2": 75
+      },
+      "projectTownCandidateVotesMatched": 2
+    },
+    {
+      "contestId": "council:10017:08",
+      "level": "town",
+      "town": "安樂區",
+      "statsSource": "ST_10017080600000000.html",
+      "voteSource": "T2_10017080600000000.html",
+      "registrationThroughInvalid": [
+        744,
+        409,
+        399,
+        10
+      ],
+      "candidateTotals": {
+        "1": 204,
+        "2": 195
+      },
+      "projectTownCandidateVotesMatched": 2
+    },
+    {
+      "contestId": "council:10017:08",
+      "level": "town",
+      "town": "信義區",
+      "statsSource": "ST_10017080700000000.html",
+      "voteSource": "T2_10017080700000000.html",
+      "registrationThroughInvalid": [
+        631,
+        340,
+        332,
+        8
+      ],
+      "candidateTotals": {
+        "1": 187,
+        "2": 145
+      },
+      "projectTownCandidateVotesMatched": 2
+    },
+    {
+      "contestId": "council:10017:08",
+      "level": "district",
+      "registrationThroughInvalid": [
+        6396,
+        3629,
+        3575,
+        54
+      ],
+      "voteSource": "T2_10017080000000000.html",
+      "candidateTotals": {
+        "1": 1999,
+        "2": 1576
+      },
+      "projectDistrictCandidateVotesMatched": 2,
+      "projectDistrictStatisticsMatched": 4
+    },
+    {
+      "contestId": "council:10017:09",
+      "level": "town",
+      "town": "中正區",
+      "statsSource": "ST_10017090100000000.html",
+      "voteSource": "T3_10017090100000000.html",
+      "registrationThroughInvalid": [
+        280,
+        160,
+        154,
+        6
+      ],
+      "candidateTotals": {
+        "1": 56,
+        "2": 70,
+        "3": 23,
+        "4": 5
+      },
+      "projectTownCandidateVotesMatched": 4
+    },
+    {
+      "contestId": "council:10017:09",
+      "level": "town",
+      "town": "七堵區",
+      "statsSource": "ST_10017090200000000.html",
+      "voteSource": "T3_10017090200000000.html",
+      "registrationThroughInvalid": [
+        210,
+        103,
+        102,
+        1
+      ],
+      "candidateTotals": {
+        "1": 33,
+        "2": 48,
+        "3": 11,
+        "4": 10
+      },
+      "projectTownCandidateVotesMatched": 4
+    },
+    {
+      "contestId": "council:10017:09",
+      "level": "town",
+      "town": "暖暖區",
+      "statsSource": "ST_10017090300000000.html",
+      "voteSource": "T3_10017090300000000.html",
+      "registrationThroughInvalid": [
+        124,
+        62,
+        61,
+        1
+      ],
+      "candidateTotals": {
+        "1": 28,
+        "2": 21,
+        "3": 7,
+        "4": 5
+      },
+      "projectTownCandidateVotesMatched": 4
+    },
+    {
+      "contestId": "council:10017:09",
+      "level": "town",
+      "town": "仁愛區",
+      "statsSource": "ST_10017090400000000.html",
+      "voteSource": "T3_10017090400000000.html",
+      "registrationThroughInvalid": [
+        102,
+        55,
+        54,
+        1
+      ],
+      "candidateTotals": {
+        "1": 15,
+        "2": 35,
+        "3": 3,
+        "4": 1
+      },
+      "projectTownCandidateVotesMatched": 4
+    },
+    {
+      "contestId": "council:10017:09",
+      "level": "town",
+      "town": "中山區",
+      "statsSource": "ST_10017090500000000.html",
+      "voteSource": "T3_10017090500000000.html",
+      "registrationThroughInvalid": [
+        168,
+        107,
+        107,
+        0
+      ],
+      "candidateTotals": {
+        "1": 20,
+        "2": 81,
+        "3": 1,
+        "4": 5
+      },
+      "projectTownCandidateVotesMatched": 4
+    },
+    {
+      "contestId": "council:10017:09",
+      "level": "town",
+      "town": "安樂區",
+      "statsSource": "ST_10017090600000000.html",
+      "voteSource": "T3_10017090600000000.html",
+      "registrationThroughInvalid": [
+        226,
+        124,
+        121,
+        3
+      ],
+      "candidateTotals": {
+        "1": 38,
+        "2": 63,
+        "3": 17,
+        "4": 3
+      },
+      "projectTownCandidateVotesMatched": 4
+    },
+    {
+      "contestId": "council:10017:09",
+      "level": "town",
+      "town": "信義區",
+      "statsSource": "ST_10017090700000000.html",
+      "voteSource": "T3_10017090700000000.html",
+      "registrationThroughInvalid": [
+        196,
+        125,
+        125,
+        0
+      ],
+      "candidateTotals": {
+        "1": 42,
+        "2": 57,
+        "3": 9,
+        "4": 17
+      },
+      "projectTownCandidateVotesMatched": 4
+    },
+    {
+      "contestId": "council:10017:09",
+      "level": "district",
+      "registrationThroughInvalid": [
+        1306,
+        736,
+        724,
+        12
+      ],
+      "voteSource": "T3_10017090000000000.html",
+      "candidateTotals": {
+        "1": 232,
+        "2": 375,
+        "3": 71,
+        "4": 46
+      },
+      "projectDistrictCandidateVotesMatched": 4,
+      "projectDistrictStatisticsMatched": 4
+    }
+  ],
+  "sources": {
+    "cec": "record",
+    "nccu": "unchecked",
+    "taiwanvotes": "unchecked"
+  },
+  "independentVerification": "Project equality and CEC internal concordance are not independent three-source verification."
+}
