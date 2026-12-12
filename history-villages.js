@@ -253,7 +253,7 @@ function islandLayout(extent,tier){
 }
 // A geographic key identifies the same polygons, labels and index entries.
 function villageIndexInteraction(g,index,paths){
- const groups=new Map();for(const p of paths.children){const key=p.dataset.scopeId;if(!groups.has(key))groups.set(key,[]);groups.get(key).push(p)}
+ const groups=new Map();for(const p of paths.children){const key=p.dataset.villageRegionKey;if(!groups.has(key))groups.set(key,[]);groups.get(key).push(p)}
  let hovered='',focused='',current='';
  const nodes=key=>key?[...(groups.get(key)||[]),...g.querySelectorAll('[data-label-tier][data-scope-id="'+CSS.escape(key)+'"]'),...index.querySelectorAll('[data-village-index-key="'+CSS.escape(key)+'"]')]:[];
  function sync(force=false){const next=hovered||focused;if(!force&&next===current)return;for(const n of nodes(current))n.classList.remove('village-region-highlighted');current=next;for(const n of nodes(current))n.classList.add('village-region-highlighted')}
@@ -264,7 +264,7 @@ function villageIndexInteraction(g,index,paths){
   node.addEventListener('focusout',()=>{if(focused===key)focused='';sync()});
  }
  for(const [key,ps] of groups)for(const p of ps)bind(p,key);
- return {bind,activate:key=>groups.get(key)?.[0]?.onclick(),refresh:()=>{if(focused&&!document.activeElement?.closest?.('[data-scope-id],[data-village-index-key]'))focused='';sync(true)}};
+ return {bind,activate:key=>groups.get(key)?.[0]?.onclick(),refresh:()=>{if(focused&&!document.activeElement?.closest?.('[data-scope-id],[data-village-index-key],[data-village-region-key]'))focused='';sync(true)}};
 }
 function updateMapLabels(layer,g,items,b,islands,index,interaction){layer.replaceChildren();const tier=labelTier(),rect=g.getBoundingClientRect(),px=Math.min((rect.width||800)/b[2],(rect.height||580)/b[3]),mobile=(rect.width||800)<600,size=tier==='county'?(mobile?12:14):tier==='town'?(mobile?12:13):11,font=size/px,occupied=[],leaders=[];
  const overlaps=(a,c)=>a[0]<c[2]&&a[2]>c[0]&&a[1]<c[3]&&a[3]>c[1],width=b[2]*px,height=b[3]*px;
@@ -412,7 +412,7 @@ function drawMap(rs,controls){
    rememberStatus(JSON.stringify([tiedNames,bin.start]),{label:'并列领先（'+tiedNames.join('、')+'） · '+bin.label,tieColors});
   }
   const description=r.unit.county+' · '+r.unit.town+r.unit.name+(f.memberIds?'（合并统计，不拆票）':'')+' · '+(status?.label||detailText(r))+(bin?' · '+bin.label:'');
-  const fill=status?status.color:tied.length?localTiePatternFill(defs,tieColors,tieBand):state.metric==='party'?color(model.party):bin.color,p=svg('path',{d:f.d,fill,stroke:appearance.width===0?'none':appearance.color,'stroke-width':appearance.width,'data-village-outline':'','vector-effect':'non-scaling-stroke','fill-rule':'evenodd',tabindex:tier==='village'?0:-1,'data-unit':r.unit.id,'data-scope-id':tier==='county'?r.unit.county:tier==='town'?r.unit.county+'|'+r.unit.town:r.unit.id,role:'button','aria-label':description});if(f.memberIds)p.dataset.combinedMembers=f.memberIds.length;
+  const fill=status?status.color:tied.length?localTiePatternFill(defs,tieColors,tieBand):state.metric==='party'?color(model.party):bin.color,p=svg('path',{d:f.d,fill,stroke:appearance.width===0?'none':appearance.color,'stroke-width':appearance.width,'data-village-outline':'','vector-effect':'non-scaling-stroke','fill-rule':'evenodd',tabindex:tier==='village'?0:-1,'data-unit':r.unit.id,'data-village-region-key':tier==='county'?r.unit.county:tier==='town'?r.unit.county+'|'+r.unit.town:r.unit.id,role:'button','aria-label':description});if(f.memberIds)p.dataset.combinedMembers=f.memberIds.length;
   const inset=islands.get(f.county);
   if(inset){p.dataset.island=f.county;
    if(inset.shift)p.setAttribute('transform',inset.shift)}
