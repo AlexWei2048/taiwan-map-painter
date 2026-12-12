@@ -1125,7 +1125,7 @@
       "owner": "主 Chat",
       "claimedAt": "2026-12-13",
       "scope": "2026 苗栗平地与山地议员、2014 花莲县长正式分片",
-      "state": "generated_audited_pending_pr",
+      "state": "production_data_merged_main",
       "evidencePRs": [
         729,
         731,
@@ -1156,13 +1156,20 @@
         "sourceReconciliation": "11455 independent comparisons; 440 intake parent checks",
         "audit": "14 datasets, 72371 units, 463617 vote cells, 0 errors",
         "node": "16 village core tests passed",
-        "run": 48996692672
+        "run": 48996692672,
+        "ciRuns": [
+          48998167652,
+          48998167674
+        ]
       },
       "remaining": [
         "苗栗后龙0253/0258山地范围、交叠部分村里",
         "正式村里编码、当届准确边界与独立第三源",
         "2026其余县市、2022议员与乡镇、2014花莲议员"
-      ]
+      ],
+      "mergedPR": 753,
+      "mergedCommit": "a6e5e5b8220aa7866a7513b33d317289f84e81a7",
+      "mergedAt": "2026-12-13"
     },
     {
       "id": "village-2022-township-intake-20261213",
@@ -1170,7 +1177,7 @@
       "owner": "主 Chat",
       "claimedAt": "2026-12-13",
       "scope": "2022乡镇市区长全部204场（D1 198、D2 6）原始村里小计及逐所对应",
-      "state": "generated_audited_pending_pr",
+      "state": "generated_audited_ready_for_merge",
       "sourceUnits": 3241,
       "individualVillages": 3220,
       "combinedUnits": 8,
@@ -1196,12 +1203,19 @@
         "stationChecks": 27043,
         "audit": "15 datasets, 75612 units, 472049 vote cells, zero errors",
         "node": "16 village core tests passed",
-        "run": 48998073679
+        "run": 48998073679,
+        "ciRuns": [
+          48998285413,
+          48998285414
+        ]
       },
       "remaining": [
         "独立来源、当届边界与历史区划、13范围待核",
         "2022议员其余数据"
-      ]
+      ],
+      "pr": 754,
+      "base": "main",
+      "retargetedAfterDependencyMerge": true
     }
   ]
 }
