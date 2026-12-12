@@ -255,6 +255,24 @@ test('Village boundary appearance and complete township label or index coverage 
  assert.deepEqual(await coverage(),[]);
  assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth),390);
 });
+test('Village administrative index is docked in the information rail and starts from one in each map',{timeout:90000},async t=>{
+ const p=await page(t,route('president',2024,'高雄市'));
+ const check=async()=>{const result=await p.evaluate(()=>{const index=document.querySelector('.village-admin-index'),numbers=[...document.querySelectorAll('#villageMap [data-village-number]')].map(n=>Number(n.dataset.villageNumber)).sort((a,b)=>a-b),rows=[...index.querySelectorAll('.village-index-entry strong')].map(n=>n.textContent).filter(n=>n!=='—').map(Number);return {docked:!!index.closest('.village-map-rail'),numbers,rows}});assert.equal(result.docked,true);assert.deepEqual(result.numbers,result.numbers.map((_,i)=>i+1));assert.deepEqual(result.rows,result.numbers);return result.numbers.length};
+ await p.waitForFunction(()=>document.querySelector('#villageMap')?.dataset.labelTier==='town');
+ await check();
+ const code=await p.evaluate(()=>HistoryVillages.getData().units.find(u=>u.town==='三民区').townCode);
+ await p.selectOption('#villageTownFilter',code);
+ await p.waitForFunction(()=>document.querySelector('#villageMap')?.dataset.labelTier==='village');
+ assert.equal(await p.locator('#villageMap path[data-unit]').count(),86);
+ assert.ok(await check()>0);
+ assert.equal(await p.locator('.village-admin-index').isVisible(),true);
+ const bounds=await p.evaluate(()=>{const a=document.querySelector('.village-admin-index').getBoundingClientRect(),m=document.querySelector('#villageMap').getBoundingClientRect();return {index:a.left,map:m.right}});
+ assert.ok(bounds.index>=bounds.map-2);
+ await p.setViewportSize({width:390,height:844});
+ await p.waitForFunction(()=>document.querySelector('#villageMap').getBoundingClientRect().width<390);
+ await check();
+ assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth),390);
+});
 test('Cijin township view identifies every mapped village by name or index',{timeout:90000},async t=>{
  const p=await page(t,route('president',2024,'高雄市'));
  const code=await p.evaluate(()=>HistoryVillages.getData().units.find(u=>u.town==='旗津区').townCode);
