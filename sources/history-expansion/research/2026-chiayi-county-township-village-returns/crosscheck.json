@@ -1,0 +1,811 @@
+{
+  "metrics": {
+    "contests": 18,
+    "candidates": 34,
+    "stations": 540,
+    "villages": 358,
+    "stationCandidateCells": 1066,
+    "villageCandidateCells": 695,
+    "stationStatisticsCells": 2160,
+    "villageStatisticsCells": 1432,
+    "parentFieldsCompared": 140,
+    "totalStatistics": {
+      "registered_voters": 412641,
+      "ballots_cast": 274815,
+      "valid_votes": 260070,
+      "invalid_votes": 14745
+    },
+    "referenceMapMatches": 358,
+    "differingElectorates": 204
+  },
+  "contests": [
+    {
+      "town": "太保市",
+      "contestId": "township:10010:10010010",
+      "statistics": {
+        "registered_voters": 33014,
+        "ballots_cast": 21784,
+        "valid_votes": 21236,
+        "invalid_votes": 548
+      },
+      "candidates": {
+        "1": {
+          "markRaw": "",
+          "rawName": "呂慧瑜",
+          "gender": "女",
+          "votes": 8542,
+          "recommendation": "民主進步黨"
+        },
+        "2": {
+          "markRaw": "◎",
+          "rawName": "鄭淑分",
+          "gender": "女",
+          "votes": 12694,
+          "recommendation": "無黨籍及未經政黨推薦"
+        }
+      },
+      "stationCount": 44,
+      "villageCount": 18,
+      "parentFieldsCompared": 8,
+      "statsPage": "SD_10010000100000000.html",
+      "votesPage": "TD_10010000100000000.html"
+    },
+    {
+      "town": "朴子市",
+      "contestId": "township:10010:10010020",
+      "statistics": {
+        "registered_voters": 33615,
+        "ballots_cast": 23440,
+        "valid_votes": 22747,
+        "invalid_votes": 693
+      },
+      "candidates": {
+        "1": {
+          "markRaw": "◎",
+          "rawName": "王如經",
+          "gender": "男",
+          "votes": 12708,
+          "recommendation": "民主進步黨"
+        },
+        "2": {
+          "markRaw": "",
+          "rawName": "黃嫈珺",
+          "gender": "女",
+          "votes": 10039,
+          "recommendation": "無黨籍及未經政黨推薦"
+        }
+      },
+      "stationCount": 37,
+      "villageCount": 27,
+      "parentFieldsCompared": 8,
+      "statsPage": "SD_10010000200000000.html",
+      "votesPage": "TD_10010000200000000.html"
+    },
+    {
+      "town": "布袋鎮",
+      "contestId": "township:10010:10010030",
+      "statistics": {
+        "registered_voters": 21036,
+        "ballots_cast": 13848,
+        "valid_votes": 13209,
+        "invalid_votes": 639
+      },
+      "candidates": {
+        "1": {
+          "markRaw": "",
+          "rawName": "陳全明",
+          "gender": "男",
+          "votes": 5278,
+          "recommendation": "無黨籍及未經政黨推薦"
+        },
+        "2": {
+          "markRaw": "◎",
+          "rawName": "蔡瑋傑",
+          "gender": "男",
+          "votes": 7931,
+          "recommendation": "民主進步黨"
+        }
+      },
+      "stationCount": 29,
+      "villageCount": 23,
+      "parentFieldsCompared": 8,
+      "statsPage": "SD_10010000300000000.html",
+      "votesPage": "TD_10010000300000000.html"
+    },
+    {
+      "town": "大林鎮",
+      "contestId": "township:10010:10010040",
+      "statistics": {
+        "registered_voters": 25628,
+        "ballots_cast": 17241,
+        "valid_votes": 15257,
+        "invalid_votes": 1984
+      },
+      "candidates": {
+        "1": {
+          "markRaw": "◎",
+          "rawName": "許有疆",
+          "gender": "男",
+          "votes": 15257,
+          "recommendation": "民主進步黨"
+        }
+      },
+      "stationCount": 28,
+      "villageCount": 21,
+      "parentFieldsCompared": 6,
+      "statsPage": "SD_10010000400000000.html",
+      "votesPage": "TD_10010000400000000.html"
+    },
+    {
+      "town": "民雄鄉",
+      "contestId": "township:10010:10010050",
+      "statistics": {
+        "registered_voters": 59933,
+        "ballots_cast": 38888,
+        "valid_votes": 37480,
+        "invalid_votes": 1408
+      },
+      "candidates": {
+        "1": {
+          "markRaw": "◎",
+          "rawName": "林于玲",
+          "gender": "女",
+          "votes": 19316,
+          "recommendation": "中國國民黨"
+        },
+        "2": {
+          "markRaw": "",
+          "rawName": "陳琮貽",
+          "gender": "男",
+          "votes": 18164,
+          "recommendation": "民主進步黨"
+        }
+      },
+      "stationCount": 53,
+      "villageCount": 29,
+      "parentFieldsCompared": 8,
+      "statsPage": "SD_10010000500000000.html",
+      "votesPage": "TD_10010000500000000.html"
+    },
+    {
+      "town": "溪口鄉",
+      "contestId": "township:10010:10010060",
+      "statistics": {
+        "registered_voters": 11290,
+        "ballots_cast": 8315,
+        "valid_votes": 8135,
+        "invalid_votes": 180
+      },
+      "candidates": {
+        "1": {
+          "markRaw": "◎",
+          "rawName": "蘇俊榮",
+          "gender": "男",
+          "votes": 3939,
+          "recommendation": "無黨籍及未經政黨推薦"
+        },
+        "2": {
+          "markRaw": "",
+          "rawName": "王梅蜂",
+          "gender": "女",
+          "votes": 491,
+          "recommendation": "嘉意公益黨"
+        },
+        "3": {
+          "markRaw": "",
+          "rawName": "劉雅文",
+          "gender": "女",
+          "votes": 3599,
+          "recommendation": "民主進步黨"
+        },
+        "4": {
+          "markRaw": "",
+          "rawName": "陳志明",
+          "gender": "男",
+          "votes": 106,
+          "recommendation": "無黨籍及未經政黨推薦"
+        }
+      },
+      "stationCount": 17,
+      "villageCount": 14,
+      "parentFieldsCompared": 12,
+      "statsPage": "SD_10010000600000000.html",
+      "votesPage": "TD_10010000600000000.html"
+    },
+    {
+      "town": "新港鄉",
+      "contestId": "township:10010:10010070",
+      "statistics": {
+        "registered_voters": 25212,
+        "ballots_cast": 17821,
+        "valid_votes": 16672,
+        "invalid_votes": 1149
+      },
+      "candidates": {
+        "1": {
+          "markRaw": "◎",
+          "rawName": "葉孟龍",
+          "gender": "男",
+          "votes": 13959,
+          "recommendation": "民主進步黨"
+        },
+        "2": {
+          "markRaw": "",
+          "rawName": "陳木焜",
+          "gender": "男",
+          "votes": 2713,
+          "recommendation": "無黨籍及未經政黨推薦"
+        }
+      },
+      "stationCount": 34,
+      "villageCount": 23,
+      "parentFieldsCompared": 8,
+      "statsPage": "SD_10010000700000000.html",
+      "votesPage": "TD_10010000700000000.html"
+    },
+    {
+      "town": "六腳鄉",
+      "contestId": "township:10010:10010080",
+      "statistics": {
+        "registered_voters": 18079,
+        "ballots_cast": 12590,
+        "valid_votes": 10619,
+        "invalid_votes": 1971
+      },
+      "candidates": {
+        "1": {
+          "markRaw": "◎",
+          "rawName": "黃鉦凱",
+          "gender": "男",
+          "votes": 10619,
+          "recommendation": "民主進步黨"
+        }
+      },
+      "stationCount": 30,
+      "villageCount": 25,
+      "parentFieldsCompared": 6,
+      "statsPage": "SD_10010000800000000.html",
+      "votesPage": "TD_10010000800000000.html"
+    },
+    {
+      "town": "東石鄉",
+      "contestId": "township:10010:10010090",
+      "statistics": {
+        "registered_voters": 19513,
+        "ballots_cast": 13185,
+        "valid_votes": 11726,
+        "invalid_votes": 1459
+      },
+      "candidates": {
+        "1": {
+          "markRaw": "◎",
+          "rawName": "林俊雄",
+          "gender": "男",
+          "votes": 11726,
+          "recommendation": "無黨籍及未經政黨推薦"
+        }
+      },
+      "stationCount": 28,
+      "villageCount": 23,
+      "parentFieldsCompared": 6,
+      "statsPage": "SD_10010000900000000.html",
+      "votesPage": "TD_10010000900000000.html"
+    },
+    {
+      "town": "義竹鄉",
+      "contestId": "township:10010:10010100",
+      "statistics": {
+        "registered_voters": 14325,
+        "ballots_cast": 10590,
+        "valid_votes": 10324,
+        "invalid_votes": 266
+      },
+      "candidates": {
+        "1": {
+          "markRaw": "◎",
+          "rawName": "黃政傑",
+          "gender": "男",
+          "votes": 5618,
+          "recommendation": "無黨籍及未經政黨推薦"
+        },
+        "2": {
+          "markRaw": "",
+          "rawName": "翁雲",
+          "gender": "女",
+          "votes": 4706,
+          "recommendation": "民主進步黨"
+        }
+      },
+      "stationCount": 28,
+      "villageCount": 22,
+      "parentFieldsCompared": 8,
+      "statsPage": "SD_10010001000000000.html",
+      "votesPage": "TD_10010001000000000.html"
+    },
+    {
+      "town": "鹿草鄉",
+      "contestId": "township:10010:10010110",
+      "statistics": {
+        "registered_voters": 12100,
+        "ballots_cast": 8217,
+        "valid_votes": 7946,
+        "invalid_votes": 271
+      },
+      "candidates": {
+        "1": {
+          "markRaw": "",
+          "rawName": "黃軒凱",
+          "gender": "男",
+          "votes": 3368,
+          "recommendation": "無黨籍及未經政黨推薦"
+        },
+        "2": {
+          "markRaw": "◎",
+          "rawName": "吳玉琴",
+          "gender": "女",
+          "votes": 4578,
+          "recommendation": "民主進步黨"
+        }
+      },
+      "stationCount": 20,
+      "villageCount": 15,
+      "parentFieldsCompared": 8,
+      "statsPage": "SD_10010001100000000.html",
+      "votesPage": "TD_10010001100000000.html"
+    },
+    {
+      "town": "水上鄉",
+      "contestId": "township:10010:10010120",
+      "statistics": {
+        "registered_voters": 41523,
+        "ballots_cast": 26071,
+        "valid_votes": 25263,
+        "invalid_votes": 808
+      },
+      "candidates": {
+        "1": {
+          "markRaw": "",
+          "rawName": "陳德榮",
+          "gender": "男",
+          "votes": 8546,
+          "recommendation": "中國國民黨"
+        },
+        "2": {
+          "markRaw": "◎",
+          "rawName": "林緗亭",
+          "gender": "女",
+          "votes": 16717,
+          "recommendation": "民主進步黨"
+        }
+      },
+      "stationCount": 48,
+      "villageCount": 26,
+      "parentFieldsCompared": 8,
+      "statsPage": "SD_10010001200000000.html",
+      "votesPage": "TD_10010001200000000.html"
+    },
+    {
+      "town": "中埔鄉",
+      "contestId": "township:10010:10010130",
+      "statistics": {
+        "registered_voters": 36463,
+        "ballots_cast": 21791,
+        "valid_votes": 20747,
+        "invalid_votes": 1044
+      },
+      "candidates": {
+        "1": {
+          "markRaw": "",
+          "rawName": "王俊智",
+          "gender": "男",
+          "votes": 8698,
+          "recommendation": "無黨籍及未經政黨推薦"
+        },
+        "2": {
+          "markRaw": "◎",
+          "rawName": "李碧雲",
+          "gender": "女",
+          "votes": 12049,
+          "recommendation": "民主進步黨"
+        }
+      },
+      "stationCount": 44,
+      "villageCount": 22,
+      "parentFieldsCompared": 8,
+      "statsPage": "SD_10010001300000000.html",
+      "votesPage": "TD_10010001300000000.html"
+    },
+    {
+      "town": "竹崎鄉",
+      "contestId": "township:10010:10010140",
+      "statistics": {
+        "registered_voters": 28277,
+        "ballots_cast": 18778,
+        "valid_votes": 18262,
+        "invalid_votes": 516
+      },
+      "candidates": {
+        "1": {
+          "markRaw": "",
+          "rawName": "葉志紘",
+          "gender": "男",
+          "votes": 1802,
+          "recommendation": "無黨籍及未經政黨推薦"
+        },
+        "2": {
+          "markRaw": "◎",
+          "rawName": "陳宏吉",
+          "gender": "男",
+          "votes": 8717,
+          "recommendation": "民主進步黨"
+        },
+        "3": {
+          "markRaw": "",
+          "rawName": "何子凡",
+          "gender": "男",
+          "votes": 5436,
+          "recommendation": "無黨籍及未經政黨推薦"
+        },
+        "4": {
+          "markRaw": "",
+          "rawName": "邱豐銘",
+          "gender": "男",
+          "votes": 2307,
+          "recommendation": "無黨籍及未經政黨推薦"
+        }
+      },
+      "stationCount": 38,
+      "villageCount": 24,
+      "parentFieldsCompared": 12,
+      "statsPage": "SD_10010001400000000.html",
+      "votesPage": "TD_10010001400000000.html"
+    },
+    {
+      "town": "梅山鄉",
+      "contestId": "township:10010:10010150",
+      "statistics": {
+        "registered_voters": 15134,
+        "ballots_cast": 10446,
+        "valid_votes": 10160,
+        "invalid_votes": 286
+      },
+      "candidates": {
+        "1": {
+          "markRaw": "◎",
+          "rawName": "陳信文",
+          "gender": "男",
+          "votes": 5487,
+          "recommendation": "無黨籍及未經政黨推薦"
+        },
+        "2": {
+          "markRaw": "",
+          "rawName": "吳福仁",
+          "gender": "男",
+          "votes": 4673,
+          "recommendation": "民主進步黨"
+        }
+      },
+      "stationCount": 24,
+      "villageCount": 18,
+      "parentFieldsCompared": 8,
+      "statsPage": "SD_10010001500000000.html",
+      "votesPage": "TD_10010001500000000.html"
+    },
+    {
+      "town": "番路鄉",
+      "contestId": "township:10010:10010160",
+      "statistics": {
+        "registered_voters": 9475,
+        "ballots_cast": 6601,
+        "valid_votes": 5843,
+        "invalid_votes": 758
+      },
+      "candidates": {
+        "1": {
+          "markRaw": "◎",
+          "rawName": "蕭博勝",
+          "gender": "男",
+          "votes": 5843,
+          "recommendation": "無黨籍及未經政黨推薦"
+        }
+      },
+      "stationCount": 16,
+      "villageCount": 11,
+      "parentFieldsCompared": 6,
+      "statsPage": "SD_10010001600000000.html",
+      "votesPage": "TD_10010001600000000.html"
+    },
+    {
+      "town": "大埔鄉",
+      "contestId": "township:10010:10010170",
+      "statistics": {
+        "registered_voters": 3668,
+        "ballots_cast": 2498,
+        "valid_votes": 1883,
+        "invalid_votes": 615
+      },
+      "candidates": {
+        "1": {
+          "markRaw": "◎",
+          "rawName": "吳倚豪",
+          "gender": "男",
+          "votes": 1883,
+          "recommendation": "無黨籍及未經政黨推薦"
+        }
+      },
+      "stationCount": 10,
+      "villageCount": 5,
+      "parentFieldsCompared": 6,
+      "statsPage": "SD_10010001700000000.html",
+      "votesPage": "TD_10010001700000000.html"
+    },
+    {
+      "town": "阿里山鄉",
+      "contestId": "township:10010:10010180",
+      "statistics": {
+        "registered_voters": 4356,
+        "ballots_cast": 2711,
+        "valid_votes": 2561,
+        "invalid_votes": 150
+      },
+      "candidates": {
+        "1": {
+          "markRaw": "◎",
+          "rawName": "高瑞芳",
+          "gender": "男",
+          "votes": 2561,
+          "recommendation": "無黨籍及未經政黨推薦"
+        }
+      },
+      "stationCount": 12,
+      "villageCount": 12,
+      "parentFieldsCompared": 6,
+      "statsPage": "SD_10010001800000000.html",
+      "votesPage": "TD_10010001800000000.html"
+    }
+  ],
+  "taiwanvotesVillageCandidateCellsMatched": 695,
+  "legalSeats": {
+    "太保市": {
+      "seats": 1,
+      "populationContext": 39705,
+      "sourcePage": 1
+    },
+    "鹿草鄉": {
+      "seats": 1,
+      "populationContext": 13350,
+      "sourcePage": 1
+    },
+    "水上鄉": {
+      "seats": 1,
+      "populationContext": 46599,
+      "sourcePage": 1
+    },
+    "民雄鄉": {
+      "seats": 1,
+      "populationContext": 69546,
+      "sourcePage": 1
+    },
+    "新港鄉": {
+      "seats": 1,
+      "populationContext": 28851,
+      "sourcePage": 1
+    },
+    "大林鎮": {
+      "seats": 1,
+      "populationContext": 29531,
+      "sourcePage": 1
+    },
+    "溪口鄉": {
+      "seats": 1,
+      "populationContext": 12534,
+      "sourcePage": 1
+    },
+    "梅山鄉": {
+      "seats": 1,
+      "populationContext": 17124,
+      "sourcePage": 1
+    },
+    "朴子市": {
+      "seats": 1,
+      "populationContext": 39916,
+      "sourcePage": 1
+    },
+    "六腳鄉": {
+      "seats": 1,
+      "populationContext": 19893,
+      "sourcePage": 1
+    },
+    "東石鄉": {
+      "seats": 1,
+      "populationContext": 21570,
+      "sourcePage": 1
+    },
+    "布袋鎮": {
+      "seats": 1,
+      "populationContext": 23321,
+      "sourcePage": 1
+    },
+    "義竹鄉": {
+      "seats": 1,
+      "populationContext": 15783,
+      "sourcePage": 1
+    },
+    "中埔鄉": {
+      "seats": 1,
+      "populationContext": 41313,
+      "sourcePage": 1
+    },
+    "竹崎鄉": {
+      "seats": 1,
+      "populationContext": 32004,
+      "sourcePage": 1
+    },
+    "番路鄉": {
+      "seats": 1,
+      "populationContext": 10522,
+      "sourcePage": 1
+    },
+    "大埔鄉": {
+      "seats": 1,
+      "populationContext": 4144,
+      "sourcePage": 1
+    },
+    "阿里山鄉": {
+      "seats": 1,
+      "populationContext": 5151,
+      "sourcePage": 1
+    }
+  },
+  "officialWinnerRows": {
+    "太保市": {
+      "ballotNumber": "2",
+      "winnerName": "鄭淑分",
+      "gender": "女",
+      "formalRecommendationRaw": "無",
+      "votes": 12694,
+      "noticePage": 1
+    },
+    "朴子市": {
+      "ballotNumber": "1",
+      "winnerName": "王如經",
+      "gender": "男",
+      "formalRecommendationRaw": "民主進步黨",
+      "votes": 12708,
+      "noticePage": 1
+    },
+    "布袋鎮": {
+      "ballotNumber": "2",
+      "winnerName": "蔡瑋傑",
+      "gender": "男",
+      "formalRecommendationRaw": "民主進步黨",
+      "votes": 7931,
+      "noticePage": 1
+    },
+    "大林鎮": {
+      "ballotNumber": "1",
+      "winnerName": "許有疆",
+      "gender": "男",
+      "formalRecommendationRaw": "民主進步黨",
+      "votes": 15257,
+      "noticePage": 1
+    },
+    "民雄鄉": {
+      "ballotNumber": "1",
+      "winnerName": "林于玲",
+      "gender": "女",
+      "formalRecommendationRaw": "中國國民黨",
+      "votes": 19316,
+      "noticePage": 1
+    },
+    "溪口鄉": {
+      "ballotNumber": "1",
+      "winnerName": "蘇俊榮",
+      "gender": "男",
+      "formalRecommendationRaw": "無",
+      "votes": 3939,
+      "noticePage": 1
+    },
+    "新港鄉": {
+      "ballotNumber": "1",
+      "winnerName": "葉孟龍",
+      "gender": "男",
+      "formalRecommendationRaw": "民主進步黨",
+      "votes": 13959,
+      "noticePage": 1
+    },
+    "六腳鄉": {
+      "ballotNumber": "1",
+      "winnerName": "黃鉦凱",
+      "gender": "男",
+      "formalRecommendationRaw": "民主進步黨",
+      "votes": 10619,
+      "noticePage": 1
+    },
+    "東石鄉": {
+      "ballotNumber": "1",
+      "winnerName": "林俊雄",
+      "gender": "男",
+      "formalRecommendationRaw": "無",
+      "votes": 11726,
+      "noticePage": 1
+    },
+    "義竹鄉": {
+      "ballotNumber": "1",
+      "winnerName": "黃政傑",
+      "gender": "男",
+      "formalRecommendationRaw": "無",
+      "votes": 5618,
+      "noticePage": 1
+    },
+    "鹿草鄉": {
+      "ballotNumber": "2",
+      "winnerName": "吳玉琴",
+      "gender": "女",
+      "formalRecommendationRaw": "民主進步黨",
+      "votes": 4578,
+      "noticePage": 1
+    },
+    "水上鄉": {
+      "ballotNumber": "2",
+      "winnerName": "林緗亭",
+      "gender": "女",
+      "formalRecommendationRaw": "民主進步黨",
+      "votes": 16717,
+      "noticePage": 1
+    },
+    "中埔鄉": {
+      "ballotNumber": "2",
+      "winnerName": "李碧雲",
+      "gender": "女",
+      "formalRecommendationRaw": "民主進步黨",
+      "votes": 12049,
+      "noticePage": 1
+    },
+    "竹崎鄉": {
+      "ballotNumber": "2",
+      "winnerName": "陳宏吉",
+      "gender": "男",
+      "formalRecommendationRaw": "民主進步黨",
+      "votes": 8717,
+      "noticePage": 1
+    },
+    "梅山鄉": {
+      "ballotNumber": "1",
+      "winnerName": "陳信文",
+      "gender": "男",
+      "formalRecommendationRaw": "無",
+      "votes": 5487,
+      "noticePage": 1
+    },
+    "番路鄉": {
+      "ballotNumber": "1",
+      "winnerName": "蕭博勝",
+      "gender": "男",
+      "formalRecommendationRaw": "無",
+      "votes": 5843,
+      "noticePage": 1
+    },
+    "大埔鄉": {
+      "ballotNumber": "1",
+      "winnerName": "吳倚豪",
+      "gender": "男",
+      "formalRecommendationRaw": "無",
+      "votes": 1883,
+      "noticePage": 1
+    },
+    "阿里山鄉": {
+      "ballotNumber": "1",
+      "winnerName": "高瑞芳",
+      "gender": "男",
+      "formalRecommendationRaw": "無",
+      "votes": 2561,
+      "noticePage": 1
+    }
+  },
+  "independentSources": {
+    "nccu": "no matching election in catalog",
+    "taiwanvotes": "record, derived from CEC, not independent original"
+  },
+  "boundary": "reference only"
+}
