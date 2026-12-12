@@ -1,0 +1,394 @@
+{
+  "stations": 508,
+  "townships": 18,
+  "districts": 6,
+  "district_candidate_comparisons": 52,
+  "town_candidate_comparisons": 152,
+  "vote_cells": 5250,
+  "explicit_zero_vote_cells": 32,
+  "valid_votes": 276393,
+  "source_files": 550,
+  "turnout_artifact_sha256": "6c4ab1e4976e668d4d4007865e08c8956299f4b877d3ca3f293e9edab31a12e4",
+  "district_votes": {
+    "council:10005:01": {
+      "1": 3395,
+      "2": 4631,
+      "3": 6921,
+      "4": 4628,
+      "5": 5725,
+      "6": 1389,
+      "7": 7010,
+      "8": 3242,
+      "9": 2850,
+      "10": 4404,
+      "11": 4470,
+      "12": 7250,
+      "13": 2224,
+      "14": 3941,
+      "15": 3493
+    },
+    "council:10005:02": {
+      "1": 9844,
+      "2": 6789,
+      "3": 4545
+    },
+    "council:10005:03": {
+      "1": 8603,
+      "2": 2518,
+      "3": 7627,
+      "4": 5818,
+      "5": 4389,
+      "6": 7026,
+      "7": 5957
+    },
+    "council:10005:04": {
+      "1": 4770,
+      "2": 5477,
+      "3": 4966,
+      "4": 6966,
+      "5": 9610,
+      "6": 8545,
+      "7": 2600,
+      "8": 1731,
+      "9": 4905,
+      "10": 7475,
+      "11": 5344,
+      "12": 6473
+    },
+    "council:10005:05": {
+      "1": 6761,
+      "2": 2884,
+      "3": 4598,
+      "4": 5425,
+      "5": 1022,
+      "6": 7992,
+      "7": 5084,
+      "8": 4127,
+      "9": 4457,
+      "10": 2276,
+      "11": 6406,
+      "12": 8468
+    },
+    "council:10005:06": {
+      "1": 6653,
+      "2": 8336,
+      "3": 4353
+    }
+  },
+  "town_subtotals": [
+    {
+      "district_id": "council:10005:01",
+      "town": "苗栗市",
+      "town_code": "10005010",
+      "stations": 74,
+      "candidate_votes": {
+        "1": 1903,
+        "2": 2928,
+        "3": 4642,
+        "4": 1300,
+        "5": 4187,
+        "6": 906,
+        "7": 5949,
+        "8": 2542,
+        "9": 1027,
+        "10": 3018,
+        "11": 1551,
+        "12": 5681,
+        "13": 1713,
+        "14": 3036,
+        "15": 2850
+      },
+      "source_url": "https://vote.cec.gov.tw/2026-local/zh-TW/T1/10005010100000000.html"
+    },
+    {
+      "district_id": "council:10005:01",
+      "town": "公館鄉",
+      "town_code": "10005090",
+      "stations": 32,
+      "candidate_votes": {
+        "1": 1029,
+        "2": 767,
+        "3": 1317,
+        "4": 3162,
+        "5": 1039,
+        "6": 390,
+        "7": 558,
+        "8": 439,
+        "9": 1642,
+        "10": 843,
+        "11": 2625,
+        "12": 1178,
+        "13": 296,
+        "14": 461,
+        "15": 401
+      },
+      "source_url": "https://vote.cec.gov.tw/2026-local/zh-TW/T1/10005010900000000.html"
+    },
+    {
+      "district_id": "council:10005:01",
+      "town": "頭屋鄉",
+      "town_code": "10005120",
+      "stations": 13,
+      "candidate_votes": {
+        "1": 463,
+        "2": 936,
+        "3": 962,
+        "4": 166,
+        "5": 499,
+        "6": 93,
+        "7": 503,
+        "8": 261,
+        "9": 181,
+        "10": 543,
+        "11": 294,
+        "12": 391,
+        "13": 215,
+        "14": 444,
+        "15": 242
+      },
+      "source_url": "https://vote.cec.gov.tw/2026-local/zh-TW/T1/10005011200000000.html"
+    },
+    {
+      "district_id": "council:10005:02",
+      "town": "銅鑼鄉",
+      "town_code": "10005100",
+      "stations": 16,
+      "candidate_votes": {
+        "1": 3857,
+        "2": 2288,
+        "3": 3007
+      },
+      "source_url": "https://vote.cec.gov.tw/2026-local/zh-TW/T1/10005021000000000.html"
+    },
+    {
+      "district_id": "council:10005:02",
+      "town": "三義鄉",
+      "town_code": "10005130",
+      "stations": 16,
+      "candidate_votes": {
+        "1": 3638,
+        "2": 3383,
+        "3": 1169
+      },
+      "source_url": "https://vote.cec.gov.tw/2026-local/zh-TW/T1/10005021300000000.html"
+    },
+    {
+      "district_id": "council:10005:02",
+      "town": "西湖鄉",
+      "town_code": "10005140",
+      "stations": 9,
+      "candidate_votes": {
+        "1": 2349,
+        "2": 1118,
+        "3": 369
+      },
+      "source_url": "https://vote.cec.gov.tw/2026-local/zh-TW/T1/10005021400000000.html"
+    },
+    {
+      "district_id": "council:10005:03",
+      "town": "苑裡鎮",
+      "town_code": "10005020",
+      "stations": 40,
+      "candidate_votes": {
+        "1": 3657,
+        "2": 2263,
+        "3": 2578,
+        "4": 5423,
+        "5": 3118,
+        "6": 5776,
+        "7": 1162
+      },
+      "source_url": "https://vote.cec.gov.tw/2026-local/zh-TW/T1/10005030200000000.html"
+    },
+    {
+      "district_id": "council:10005:03",
+      "town": "通霄鎮",
+      "town_code": "10005030",
+      "stations": 35,
+      "candidate_votes": {
+        "1": 4946,
+        "2": 255,
+        "3": 5049,
+        "4": 395,
+        "5": 1271,
+        "6": 1250,
+        "7": 4795
+      },
+      "source_url": "https://vote.cec.gov.tw/2026-local/zh-TW/T1/10005030300000000.html"
+    },
+    {
+      "district_id": "council:10005:04",
+      "town": "竹南鎮",
+      "town_code": "10005040",
+      "stations": 74,
+      "candidate_votes": {
+        "1": 4468,
+        "2": 1190,
+        "3": 870,
+        "4": 5313,
+        "5": 1958,
+        "6": 6510,
+        "7": 1708,
+        "8": 1504,
+        "9": 1772,
+        "10": 7118,
+        "11": 5169,
+        "12": 5326
+      },
+      "source_url": "https://vote.cec.gov.tw/2026-local/zh-TW/T1/10005040400000000.html"
+    },
+    {
+      "district_id": "council:10005:04",
+      "town": "後龍鎮",
+      "town_code": "10005060",
+      "stations": 36,
+      "candidate_votes": {
+        "1": 184,
+        "2": 3992,
+        "3": 3712,
+        "4": 1174,
+        "5": 6957,
+        "6": 1389,
+        "7": 258,
+        "8": 130,
+        "9": 289,
+        "10": 154,
+        "11": 50,
+        "12": 778
+      },
+      "source_url": "https://vote.cec.gov.tw/2026-local/zh-TW/T1/10005040600000000.html"
+    },
+    {
+      "district_id": "council:10005:04",
+      "town": "造橋鄉",
+      "town_code": "10005150",
+      "stations": 13,
+      "candidate_votes": {
+        "1": 118,
+        "2": 295,
+        "3": 384,
+        "4": 479,
+        "5": 695,
+        "6": 646,
+        "7": 634,
+        "8": 97,
+        "9": 2844,
+        "10": 203,
+        "11": 125,
+        "12": 369
+      },
+      "source_url": "https://vote.cec.gov.tw/2026-local/zh-TW/T1/10005041500000000.html"
+    },
+    {
+      "district_id": "council:10005:05",
+      "town": "頭份市",
+      "town_code": "10005050",
+      "stations": 81,
+      "candidate_votes": {
+        "1": 4855,
+        "2": 2395,
+        "3": 4050,
+        "4": 4441,
+        "5": 945,
+        "6": 7152,
+        "7": 4558,
+        "8": 3891,
+        "9": 4268,
+        "10": 2006,
+        "11": 5730,
+        "12": 7485
+      },
+      "source_url": "https://vote.cec.gov.tw/2026-local/zh-TW/T1/10005050500000000.html"
+    },
+    {
+      "district_id": "council:10005:05",
+      "town": "南庄鄉",
+      "town_code": "10005110",
+      "stations": 9,
+      "candidate_votes": {
+        "1": 1208,
+        "2": 138,
+        "3": 301,
+        "4": 604,
+        "5": 31,
+        "6": 445,
+        "7": 221,
+        "8": 124,
+        "9": 74,
+        "10": 110,
+        "11": 426,
+        "12": 329
+      },
+      "source_url": "https://vote.cec.gov.tw/2026-local/zh-TW/T1/10005051100000000.html"
+    },
+    {
+      "district_id": "council:10005:05",
+      "town": "三灣鄉",
+      "town_code": "10005160",
+      "stations": 9,
+      "candidate_votes": {
+        "1": 698,
+        "2": 351,
+        "3": 247,
+        "4": 380,
+        "5": 46,
+        "6": 395,
+        "7": 305,
+        "8": 112,
+        "9": 115,
+        "10": 160,
+        "11": 250,
+        "12": 654
+      },
+      "source_url": "https://vote.cec.gov.tw/2026-local/zh-TW/T1/10005051600000000.html"
+    },
+    {
+      "district_id": "council:10005:06",
+      "town": "卓蘭鎮",
+      "town_code": "10005070",
+      "stations": 18,
+      "candidate_votes": {
+        "1": 3812,
+        "2": 2179,
+        "3": 2658
+      },
+      "source_url": "https://vote.cec.gov.tw/2026-local/zh-TW/T1/10005060700000000.html"
+    },
+    {
+      "district_id": "council:10005:06",
+      "town": "大湖鄉",
+      "town_code": "10005080",
+      "stations": 16,
+      "candidate_votes": {
+        "1": 1481,
+        "2": 4659,
+        "3": 1130
+      },
+      "source_url": "https://vote.cec.gov.tw/2026-local/zh-TW/T1/10005060800000000.html"
+    },
+    {
+      "district_id": "council:10005:06",
+      "town": "獅潭鄉",
+      "town_code": "10005170",
+      "stations": 7,
+      "candidate_votes": {
+        "1": 1038,
+        "2": 1039,
+        "3": 456
+      },
+      "source_url": "https://vote.cec.gov.tw/2026-local/zh-TW/T1/10005061700000000.html"
+    },
+    {
+      "district_id": "council:10005:06",
+      "town": "泰安鄉",
+      "town_code": "10005180",
+      "stations": 10,
+      "candidate_votes": {
+        "1": 322,
+        "2": 459,
+        "3": 109
+      },
+      "source_url": "https://vote.cec.gov.tw/2026-local/zh-TW/T1/10005061800000000.html"
+    }
+  ]
+}
