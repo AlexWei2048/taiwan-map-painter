@@ -5010,6 +5010,11 @@ if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Pr
   const badges=element('div',undefined,'audit-badges');
   for(const [k,name] of Object.entries(dimensions))badges.append(element('span',name+' · '+labels[r.status[k]||r.state]));
   detail.append(badges);
+  if(r.noticeFile&&/^assets\/village-precincts\/\d{4}-(kinmen|lienchiang|penghu)-notice\.json$/.test(r.noticeFile)){
+   const link=element('a','设所公告与辖区明细 · '+r.noticeStations+' 所（JSON）');
+   link.href=r.noticeFile;link.download=r.noticeFile.split('/').pop();detail.append(link);
+   detail.append(element('p','公告列出设所范围。各票种开票范围须分别核对。','data-help'));
+  }
   if(!r.file||r.state==='error'){
    detail.append(element('p',r.state==='na'?'本届该范围不适用。':r.state==='unknown'?'当届适用范围待核实，暂不认定为缺档。':r.state==='error'?'源文件读取失败，需复查。':'该范围尚无正式村里分片。核实原始票种、当届名录、统计口径及边界后方可评价。','data-help'));return;
   }
