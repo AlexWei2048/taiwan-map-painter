@@ -273,6 +273,29 @@ test('Village administrative index is docked in the information rail and starts 
  await check();
  assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth),390);
 });
+test('Township result dialog opens village vote distribution for the same election and exact town',{timeout:90000},async t=>{
+ const p=await page(t,route('president',2024,'高雄市'));
+ await p.selectOption('#historyScale','town');
+ await p.waitForFunction(()=>!History2022View.villageActive()&&state.level==='towns'&&document.querySelector('#regions path[data-region]'));
+ const id=await p.evaluate(()=>String(currentItems().find(f=>f.county==='高雄市'&&f.name==='旗津区').id));
+ await p.locator('#regions path[data-region="'+id+'"]').focus();
+ await p.keyboard.press('Enter');
+ await p.locator('#historyResultDialog[open]').waitFor();
+ assert.match(await p.locator('#historyDialogTitle').textContent(),/旗津区/);
+ assert.equal(await p.locator('#historyDialogDrilldown').textContent(),'查看村里得票分布');
+ await p.locator('#historyDialogDrilldown').click();
+ await p.waitForFunction(()=>History2022View.villageActive()&&HistoryVillages.getData()?.d.year===2024&&HistoryVillages.getState().town&&document.querySelector('#villageMap path[data-unit]'));
+ assert.equal(await p.locator('#historyScale').inputValue(),'village');
+ assert.equal(await p.locator('#historyCounty').inputValue(),'高雄市');
+ assert.equal(await p.locator('#historyYear').inputValue(),'2024');
+ assert.equal(await p.locator('#historyOffice').inputValue(),'president');
+ assert.equal(await p.locator('#villageMap path[data-unit]').count(),13);
+ assert.match(await p.locator('#villageTownFilter option:checked').textContent(),/旗津区/);
+ assert.equal(await p.locator('#historyResultDialog').evaluate(d=>d.open),false);
+ const resolved=await p.evaluate(()=>HistoryVillages.resolveTownScope({office:'legislative',year:2024,ballot:'regional',county:'南投县',town:'埔里镇',district:'第1选区'}));
+ assert.equal(resolved.villageTown,'10008020');assert.equal(resolved.villageDistrict,'01');assert.equal(resolved.villageBallot,'regional');
+ assert.equal(await p.evaluate(()=>HistoryVillages.resolveTownScope({office:'council',year:2022,ballot:'regional',county:'高雄市',town:'旗津区'})),null);
+});
 test('Cijin township view identifies every mapped village by name or index',{timeout:90000},async t=>{
  const p=await page(t,route('president',2024,'高雄市'));
  const code=await p.evaluate(()=>HistoryVillages.getData().units.find(u=>u.town==='旗津区').townCode);
