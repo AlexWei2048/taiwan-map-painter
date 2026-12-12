@@ -5408,3 +5408,39 @@ test('Canvas links direct village and town picks to parent scope, route and back
  await p.click('#returnParentMap');await check(target.county,'','');
  await p.click('#returnParentMap');await check('','','');
 });
+
+
+test('Mobile nationwide historical combined map uses width-limited canvas without shrinking panels',{timeout:180000},async t=>{
+ for(const width of [320,390,480]){
+  const page=await pageFor(t,{width,height:844},false);
+  await page.goto(base+'#/history/council/2026');
+  await page.waitForFunction(()=>window.History2022View?.routeReady({office:'council',year:2026})&&document.querySelector('#mapWithKey.map-legend-below #canvas.history-combined-mode.nationwide-mode')&&document.querySelector('#mapRailLegend>#legend [data-compact-seat-chart]'),null,{timeout:90000});
+  await page.locator('#fit').click();
+  const first=await page.evaluate(()=>{
+   const c=document.getElementById('canvas'),m=document.getElementById('map'),rail=document.getElementById('mapDataRail'),bounds=c.getBoundingClientRect(),r=m.getBoundingClientRect(),vb=m.viewBox.baseVal;
+   return {height:bounds.height,scale:m.getScreenCTM().a,widthScale:r.width/vb.width,view:m.getAttribute('viewBox'),below:rail.getBoundingClientRect().top>=bounds.bottom-1,panels:document.querySelectorAll('#regions>g[data-electorate]').length,paths:document.querySelectorAll('#regions path[data-region]').length,legend:document.querySelectorAll('#mapRailLegend [data-seat-dot]').length};
+  });
+  assert.ok(first.height>=400&&first.height<=530,'portrait combined map height');
+  assert.ok(first.scale>=first.widthScale*.98,'fit must remain width-limited');assert.ok(first.below&&first.panels>=3&&first.paths>0);assert.equal(first.legend,919);
+  await page.locator('#zoomIn').click();await page.waitForFunction(v=>document.querySelector('#map').getAttribute('viewBox')!==v,first.view);
+  await page.locator('#fit').click();await page.waitForFunction(v=>document.querySelector('#map').getAttribute('viewBox')===v,first.view);
+  assert.equal(await page.locator('#mapRailLegend [data-seat-dot]').count(),919);
+ }
+});
+
+
+test('Option finder matches separate keywords and disambiguates identical option names',async t=>{
+ for(const width of [320,390,1440]){
+  const context=await browser.newContext({viewport:{width,height:844}});t.after(()=>context.close());
+  const page=await context.newPage();
+  await page.setContent('<label for="partyArchiveCounty">地图范围</label><select id="partyArchiveCounty"><option>全部地区</option><optgroup label="台北市"><option value="a">大安区</option><option>中山区</option></optgroup><optgroup label="台中市"><option value="b">大安区</option><option>西区</option></optgroup><optgroup disabled label="台北市"><option>大安区</option></optgroup>'+Array.from({length:20},(_,i)=>'<option>其他地区'+i+'</option>').join('')+'</select>');
+  await page.evaluate(()=>{window.changes=0;document.getElementById('partyArchiveCounty').addEventListener('change',()=>window.changes++)});
+  await page.addScriptTag({content:await readFile(new URL('../option-finder.js',import.meta.url),'utf8')});
+  const trigger=page.locator('[data-find-select="partyArchiveCounty"]'),q=page.locator('#optionFinderQuery'),results=page.locator('#optionFinderResults button');
+  await trigger.click();await q.fill('臺北 大安');assert.equal(await results.count(),1);assert.match(await results.first().textContent(),/台北市/);
+  await q.press('Enter');assert.equal(await page.locator('#partyArchiveCounty').inputValue(),'a');assert.equal(await page.evaluate(()=>window.changes),1);
+  await trigger.click();await q.fill('大安 臺中');assert.equal(await results.count(),1);await q.press('Enter');assert.equal(await page.locator('#partyArchiveCounty').inputValue(),'b');
+  await trigger.click();await q.fill('大安');assert.equal(await results.count(),2);await q.press('Enter');assert.equal(await page.locator('#optionFinderDialog').evaluate(e=>e.open),true);await q.press('Escape');await page.locator('#optionFinderDialog').waitFor({state:'hidden'});
+  assert.equal(await page.evaluate(()=>window.changes),2);
+ }
+});
