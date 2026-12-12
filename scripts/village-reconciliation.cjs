@@ -49,7 +49,7 @@ function compare(units,candidates,profile,votes){
 }
 function reconcile(s){
  const localContest=s.year===2026&&['council','township'].includes(s.office);
- const localMayor=s.office==='mayor'&&(s.year===2026||s.countyCode==='10020'&&s.year===2022);
+ const localMayor=s.office==='mayor'&&(s.year===2026||s.countyCode==='10020'&&s.year===2022||s.countyCode==='10015'&&s.year===2014);
  const candidates=new Map(s.candidates.map(c=>[c.id,String(c.number)]));
  const groups=new Map(),issues=[],seen=new Set();let checks=0;
  const record=(scope,rows,profile,votes)=>{
@@ -105,12 +105,12 @@ function reconcile(s){
    }
   }
  }else if(localMayor){
-  const parent=read('assets/history-'+s.year+'.json',p=>JSON.parse(fs.readFileSync(p)));
+  const parent=read(s.year===2014?'assets/history-local-2014.json':'assets/history-'+s.year+'.json',p=>JSON.parse(fs.readFileSync(p)));
   const rows=parent.rows.filter(r=>r.type==='mayor'&&r.county===s.county);
   const voteTable=town=>Object.fromEntries(rows.filter(r=>r.town===town&&r.level===(town?'town':'county')).map(r=>[r.number,r.votes]));
   for(const [town,units] of groups){
    const stats=parent.townProfiles.find(r=>r.office==='mayor'&&r.county===s.county&&r.town===town);
-   record(town,units,stats,s.year===2026?voteTable(town):null);
+   record(town,units,stats,(s.year===2026||s.year===2014)?voteTable(town):null);
   }
   const contest=parent.contests.find(r=>r.election_id===s.year+'-mayor'&&r.county_name===s.county);
   const official=s.year===2022?Object.fromEntries(parent.candidacies.filter(r=>r.contest_id===contest.contest_id).map(r=>[r.ballot_number,r.votes])):voteTable('');
