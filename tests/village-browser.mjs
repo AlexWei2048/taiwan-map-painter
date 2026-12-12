@@ -317,6 +317,31 @@ test('Township result dialog opens village vote distribution for the same electi
  assert.equal(resolved.villageTown,'10008020');assert.equal(resolved.villageDistrict,'01');assert.equal(resolved.villageBallot,'regional');
  assert.equal(await p.evaluate(()=>HistoryVillages.resolveTownScope({office:'council',year:2022,ballot:'regional',county:'高雄市',town:'旗津区'})),null);
 });
+test('Village index and map highlight the same geographic scope and open the same result',{timeout:90000},async t=>{
+ const p=await page(t,route('president',2024,'高雄市'));
+ const code=await p.evaluate(()=>HistoryVillages.getData().units.find(u=>u.town==='三民区').townCode);
+ await p.selectOption('#villageTownFilter',code);
+ await p.waitForFunction(()=>document.querySelector('#villageMap')?.dataset.labelTier==='village'&&document.querySelector('.village-index-entry'));
+ const row=p.locator('.village-index-entry').first(),key=await row.getAttribute('data-village-index-key'),name=await row.locator('span').textContent(),path=p.locator('#villageMap path[data-unit="'+key+'"]');
+ const fill=await path.getAttribute('fill'),count=await p.locator('#villageMap path[data-unit]').count();
+ await row.hover();assert.ok(await path.evaluate(n=>n.classList.contains('village-region-highlighted')));
+ await p.locator('#villageMap').hover({position:{x:4,y:4}});
+ await path.dispatchEvent('pointerenter');assert.ok(await row.evaluate(n=>n.classList.contains('village-region-highlighted')));
+ await path.dispatchEvent('pointerleave');assert.equal(await row.evaluate(n=>n.classList.contains('village-region-highlighted')),false);
+ await row.focus();assert.ok(await path.evaluate(n=>n.classList.contains('village-region-highlighted')));
+ assert.equal(await path.getAttribute('fill'),fill);
+ assert.doesNotMatch(await p.evaluate(()=>HistoryVillages.preparedSvg()),/village-region-highlighted/);
+ await p.keyboard.press('Enter');await p.locator('#historyResultDialog[open]').waitFor();
+ assert.ok((await p.locator('#historyDialogTitle').textContent()).includes(name));
+ assert.equal(await p.locator('#villageMap path[data-unit]').count(),count);
+ assert.equal(await p.locator('#villageTownFilter').inputValue(),code);
+ await p.locator('#closeHistoryResult').click();
+ await p.selectOption('#villageTownFilter','');
+ await p.waitForFunction(()=>document.querySelector('#villageMap')?.dataset.labelTier==='town'&&document.querySelector('.village-index-entry'));
+ const townRow=p.locator('.village-index-entry').first(),townKey=await townRow.getAttribute('data-village-index-key'),townCode=await townRow.getAttribute('data-village-index-town'),townPaths=p.locator('#villageMap path[data-village-region-key="'+townKey+'"]');
+ await townRow.hover();assert.ok(await townPaths.count()>0);assert.ok(await townPaths.evaluateAll(ns=>ns.every(n=>n.classList.contains('village-region-highlighted'))));
+ await townRow.click();await p.waitForFunction(code=>document.querySelector('#villageTownFilter')?.value===code,townCode);
+});
 test('Cijin township view identifies every mapped village by name or index',{timeout:90000},async t=>{
  const p=await page(t,route('president',2024,'高雄市'));
  const code=await p.evaluate(()=>HistoryVillages.getData().units.find(u=>u.town==='旗津区').townCode);
