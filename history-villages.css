@@ -98,3 +98,8 @@
  .village-map-rail .metric-chips{grid-template-columns:repeat(auto-fit,minmax(min(100%,136px),1fr))}
 }
 .village-legend .village-gradient-row>.metric-chips{margin:0;padding:0}
+
+/* Same discrete SVG scale as the county/town legend, compact on small screens. */
+.village-workspace .village-legend .village-band-scale{display:block;width:100%;height:auto;max-height:none;min-height:0;border:0;border-radius:0;background:transparent;overflow:visible}
+.village-legend .village-gradient-row{gap:4px;border-bottom:1px solid #e1e9e3;padding:5px 0 8px}
+.village-legend>.village-note{margin:2px 0;font-size:12px;line-height:1.55}

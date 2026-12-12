@@ -90,7 +90,7 @@ test('Village coverage links the actual date, archived units and separate by-ele
 test('Mobile map shortcuts and numeric key stay visible with a small viewport',async t=>{
  const p=await page(t,route('president',2024,'台北市'),{width:390,height:844});
  await p.selectOption('#villageMetric','share');
- await p.locator('.village-legend-card .metric-chips i').first().waitFor();
+ await p.locator('.village-legend-card .village-band-scale [data-band]').first().waitFor();
  const tie=p.locator('#villageMap path[data-unit][aria-label*="并列领先"]').first();
  assert.match(await tie.getAttribute('fill'),/^url\(#vote-tie-/);
  assert.match(await tie.getAttribute('aria-label'),/各 [\d,]+ 票.*%/);
@@ -146,4 +146,27 @@ test('Village detail and result list share election marks, exports identify offi
  assert.equal(await p.locator('#villageMap path[data-unit]').count(),33);
  const d=p.waitForEvent('download');await p.getByRole('button',{name:'导出 SVG',exact:true}).click();
  assert.match((await d).suggestedFilename(),/台湾地区领导人/);
+});
+
+test('Village map and exported legend use identical shared discrete bands',{timeout:90000},async t=>{
+ const p=await page(t,route('president',2024,'台北市'));
+ for(const metric of ['share','votes','turnout','validRate']){
+  await p.selectOption('#villageMetric',metric);
+  await p.locator('.village-band-scale [data-band]').first().waitFor();
+  const result=await p.evaluate(()=>{
+   const get=(g,attr)=>[...g.querySelectorAll('['+attr+']')].map(row=>({name:row.getAttribute(attr),bands:[...row.querySelectorAll('rect[data-band]')].map(n=>[n.getAttribute('data-band'),n.getAttribute('fill')])}));
+   const ui=get(document,'data-village-band-party');
+   const exported=new DOMParser().parseFromString(HistoryVillages.preparedSvg(),'image/svg+xml');
+   const output=get(exported,'data-export-band-party');
+   const map=[...document.querySelectorAll('#villageMap path[data-village-band]')].filter(n=>!n.getAttribute('fill').startsWith('url(')).map(n=>[n.getAttribute('data-village-band'),n.getAttribute('fill')]);
+   const known=new Set(ui.flatMap(g=>g.bands.map(b=>JSON.stringify(b))));
+   return {ui,output,allMapBandsKnown:map.length>0&&map.every(b=>known.has(JSON.stringify(b)))};
+  });
+  assert.ok(result.ui.length);
+  assert.deepEqual(result.ui,result.output);
+  assert.ok(result.allMapBandsKnown);
+ }
+ await p.setViewportSize({width:320,height:844});
+ assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth),320);
+ await p.screenshot({path:'artifacts/village-browser/shared-band-legend-mobile.png',fullPage:true});
 });
