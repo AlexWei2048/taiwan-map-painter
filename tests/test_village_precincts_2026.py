@@ -34,5 +34,19 @@ class PrecinctBatches(unittest.TestCase):
                     self.assertEqual(data['verification']['taiwanvotes']['matchingCells'],sum(len(u['votes']) for u in units))
 
 
+    def test_new_taipei_kinmen(self):
+        import build_village_2026_ntp_km as new
+        new.evidence_check()
+        for code,office,ballot in new.PLANS:
+            with self.subTest(code=code,office=office,ballot=ballot):
+                s = new.build(code,office,ballot)
+                self.assertEqual(s,read(OUT/f'2026-{office}-{ballot}/{code}.json'))
+                for u in s['units']:
+                    self.assertEqual(u['stationIds'],[e['id'] for e in u['stationEvidence']])
+                    self.assertTrue(all(e['pages'] and min(e['pages'])>0 for e in u['stationEvidence']))
+                self.assertEqual(sum(u['unitType']=='unresolved' for u in s['units']),
+                                 {'plains':48,'mountain':86}.get(ballot,0))
+
+
 if __name__=='__main__':
     unittest.main()

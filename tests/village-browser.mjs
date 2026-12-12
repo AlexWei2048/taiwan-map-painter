@@ -473,7 +473,7 @@ test('Linked village filters support nationwide shortcuts and clearing each leve
 
 test('Village 2026 general returns use distinct contests and never substitute regional votes for missing council ballots', {timeout:90000}, async t=>{
  const p=await page(t,route('council',2026,'苗栗县'));
- assert.match(await p.locator('#villagePartialCoverage').innerText(),/8\/22/);
+ assert.match(await p.locator('#villagePartialCoverage').innerText(),/10\/22/);
  assert.equal(await p.locator('#villageMap path[data-unit]').count(),277);
  assert.equal(await p.locator('#villageDistrictFilter option').count(),7);
  await p.selectOption('#villageDistrictFilter','01');
@@ -487,7 +487,23 @@ test('Village 2026 general returns use distinct contests and never substitute re
  await p.locator('#villageMap').waitFor();
  assert.equal(await p.locator('#villageMap path[data-unit]').count(),277);
  const q=await page(t,route('township',2026,'连江县'),{width:390,height:844});
- assert.match(await q.locator('#villagePartialCoverage').innerText(),/8\/17/);
+ assert.match(await q.locator('#villagePartialCoverage').innerText(),/10\/17/);
  assert.match(await q.locator('#villageCoverage').textContent(),/4 个单村里 · 7 个合并统计单元/);
  assert.equal(await q.locator('#villageMap path[data-unit]').count(),11);
+});
+
+test('Village 2026 New Taipei separates regional, plains and mountain reporting scopes',{timeout:90000},async t=>{
+ const p=await page(t,route('council',2026,'新北市'));
+ for(const [value,label,singles,merged,partial,matched] of [
+  ['plains','平地少数民族',975,27,48,973],['mountain','山地少数民族',940,45,86,939],['regional','区域',1039,0,0,1036]
+ ]){
+  await p.selectOption('#villageBallot',value);
+  await p.waitForFunction(b=>window.HistoryVillages.getData()?.d.ballot===b,value);
+  assert.match(await p.locator('#villagePartialCoverage').innerText(),new RegExp(label));
+  assert.deepEqual(await p.evaluate(()=>{
+   const {units,matches,features}=HistoryVillages.getData();
+   return [...['village','combined','unresolved'].map(k=>units.filter(u=>u.unitType===k).length),
+    matches.size,units.some(u=>u.unitType==='unresolved'&&features.has(u.id))];
+  }),[singles,merged,partial,matched,false]);
+ }
 });

@@ -296,6 +296,331 @@
         "花莲泰昌里14邻双列",
         "云林琼埔村及屏东玛家乡三和村参考定位"
       ]
+    },
+    {
+      "id": "village-2026-township-regional-09020-1212",
+      "branch": "data/2026-ntp-kinmen",
+      "owner": "Work / Codex",
+      "claimedAt": "2026-12-12T23:16:00+08:00",
+      "scope": "金门县 2026-township-regional",
+      "taskIds": [
+        "village:2026-township-regional:09020:source:2026-mayor:09020:金城鎮",
+        "village:2026-township-regional:09020:source:2026-mayor:09020:金寧鄉",
+        "village:2026-township-regional:09020:source:2026-mayor:09020:金湖鎮",
+        "village:2026-township-regional:09020:source:2026-mayor:09020:金沙鎮",
+        "village:2026-township-regional:09020:source:2026-mayor:09020:烈嶼鄉",
+        "village:2026-township-regional:09020:source:2026-mayor:09020:烏坵鄉"
+      ],
+      "state": "accepted_returns_partial_geography",
+      "researchIndex": "sources/villages/2026-ntp-km-evidence.json",
+      "evidence": [
+        "reports/village-2026-ntp-km.json",
+        "assets/village-elections/2026-township-regional/09020.json"
+      ],
+      "totals": {
+        "units": 37,
+        "villages": 37,
+        "combined": 0,
+        "unresolved": 0,
+        "voteCells": 96,
+        "stations": 101,
+        "checks": 40
+      },
+      "decision": "按当届分票种逐所、原表范围及上级对账。新北平地和山地议员单列行与合并范围重合时单列部分不作为整里。市长只新增逐所对应。苗栗 #746 复核不重复计入。",
+      "remaining": [
+        "独立复核、当届代码、边界及跨年可比性"
+      ]
+    },
+    {
+      "id": "village-2026-council-regional-09020-1212",
+      "branch": "data/2026-ntp-kinmen",
+      "owner": "Work / Codex",
+      "claimedAt": "2026-12-12T23:16:00+08:00",
+      "scope": "金门县 2026-council-regional",
+      "taskIds": [
+        "village:2026-council-regional:09020:source:2026-mayor:09020:金城鎮",
+        "village:2026-council-regional:09020:source:2026-mayor:09020:金寧鄉",
+        "village:2026-council-regional:09020:source:2026-mayor:09020:烈嶼鄉",
+        "village:2026-council-regional:09020:source:2026-mayor:09020:烏坵鄉",
+        "village:2026-council-regional:09020:source:2026-mayor:09020:金湖鎮",
+        "village:2026-council-regional:09020:source:2026-mayor:09020:金沙鎮"
+      ],
+      "state": "accepted_returns_partial_geography",
+      "researchIndex": "sources/villages/2026-ntp-km-evidence.json",
+      "evidence": [
+        "reports/village-2026-ntp-km.json",
+        "assets/village-elections/2026-council-regional/09020.json"
+      ],
+      "totals": {
+        "units": 37,
+        "villages": 37,
+        "combined": 0,
+        "unresolved": 0,
+        "voteCells": 500,
+        "stations": 101,
+        "checks": 129
+      },
+      "decision": "按当届分票种逐所、原表范围及上级对账。新北平地和山地议员单列行与合并范围重合时单列部分不作为整里。市长只新增逐所对应。苗栗 #746 复核不重复计入。",
+      "remaining": [
+        "独立复核、当届代码、边界及跨年可比性"
+      ]
+    },
+    {
+      "id": "village-2026-township-regional-65000-1212",
+      "branch": "data/2026-ntp-kinmen",
+      "owner": "Work / Codex",
+      "claimedAt": "2026-12-12T23:16:00+08:00",
+      "scope": "新北市 2026-township-regional",
+      "taskIds": [
+        "village:2026-township-regional:65000:source:2026-mayor:65000:烏來區"
+      ],
+      "state": "accepted_returns_partial_geography",
+      "researchIndex": "sources/villages/2026-ntp-km-evidence.json",
+      "evidence": [
+        "reports/village-2026-ntp-km.json",
+        "assets/village-elections/2026-township-regional/65000.json"
+      ],
+      "totals": {
+        "units": 5,
+        "villages": 5,
+        "combined": 0,
+        "unresolved": 0,
+        "voteCells": 15,
+        "stations": 7,
+        "checks": 7
+      },
+      "decision": "按当届分票种逐所、原表范围及上级对账。新北平地和山地议员单列行与合并范围重合时单列部分不作为整里。市长只新增逐所对应。苗栗 #746 复核不重复计入。",
+      "remaining": [
+        "独立复核、当届代码、边界及跨年可比性"
+      ]
+    },
+    {
+      "id": "village-2026-council-regional-65000-1212",
+      "branch": "data/2026-ntp-kinmen",
+      "owner": "Work / Codex",
+      "claimedAt": "2026-12-12T23:16:00+08:00",
+      "scope": "新北市 2026-council-regional",
+      "taskIds": [
+        "village:2026-council-regional:65000:source:2026-mayor:65000:石門區",
+        "village:2026-council-regional:65000:source:2026-mayor:65000:三芝區",
+        "village:2026-council-regional:65000:source:2026-mayor:65000:淡水區",
+        "village:2026-council-regional:65000:source:2026-mayor:65000:八里區",
+        "village:2026-council-regional:65000:source:2026-mayor:65000:林口區",
+        "village:2026-council-regional:65000:source:2026-mayor:65000:五股區",
+        "village:2026-council-regional:65000:source:2026-mayor:65000:泰山區",
+        "village:2026-council-regional:65000:source:2026-mayor:65000:新莊區",
+        "village:2026-council-regional:65000:source:2026-mayor:65000:蘆洲區",
+        "village:2026-council-regional:65000:source:2026-mayor:65000:三重區",
+        "village:2026-council-regional:65000:source:2026-mayor:65000:板橋區",
+        "village:2026-council-regional:65000:source:2026-mayor:65000:中和區",
+        "village:2026-council-regional:65000:source:2026-mayor:65000:永和區",
+        "village:2026-council-regional:65000:source:2026-mayor:65000:樹林區",
+        "village:2026-council-regional:65000:source:2026-mayor:65000:鶯歌區",
+        "village:2026-council-regional:65000:source:2026-mayor:65000:土城區",
+        "village:2026-council-regional:65000:source:2026-mayor:65000:三峽區",
+        "village:2026-council-regional:65000:source:2026-mayor:65000:新店區",
+        "village:2026-council-regional:65000:source:2026-mayor:65000:深坑區",
+        "village:2026-council-regional:65000:source:2026-mayor:65000:石碇區",
+        "village:2026-council-regional:65000:source:2026-mayor:65000:坪林區",
+        "village:2026-council-regional:65000:source:2026-mayor:65000:烏來區",
+        "village:2026-council-regional:65000:source:2026-mayor:65000:平溪區",
+        "village:2026-council-regional:65000:source:2026-mayor:65000:瑞芳區",
+        "village:2026-council-regional:65000:source:2026-mayor:65000:雙溪區",
+        "village:2026-council-regional:65000:source:2026-mayor:65000:貢寮區",
+        "village:2026-council-regional:65000:source:2026-mayor:65000:金山區",
+        "village:2026-council-regional:65000:source:2026-mayor:65000:萬里區",
+        "village:2026-council-regional:65000:source:2026-mayor:65000:汐止區"
+      ],
+      "state": "accepted_returns_partial_geography",
+      "researchIndex": "sources/villages/2026-ntp-km-evidence.json",
+      "evidence": [
+        "reports/village-2026-ntp-km.json",
+        "assets/village-elections/2026-council-regional/65000.json"
+      ],
+      "totals": {
+        "units": 1039,
+        "villages": 1039,
+        "combined": 0,
+        "unresolved": 0,
+        "voteCells": 10426,
+        "stations": 2728,
+        "checks": 495
+      },
+      "decision": "按当届分票种逐所、原表范围及上级对账。新北平地和山地议员单列行与合并范围重合时单列部分不作为整里。市长只新增逐所对应。苗栗 #746 复核不重复计入。",
+      "remaining": [
+        "独立复核、当届代码、边界及跨年可比性"
+      ]
+    },
+    {
+      "id": "village-2026-council-plains-65000-1212",
+      "branch": "data/2026-ntp-kinmen",
+      "owner": "Work / Codex",
+      "claimedAt": "2026-12-12T23:16:00+08:00",
+      "scope": "新北市 2026-council-plains",
+      "taskIds": [
+        "village:2026-council-plains:65000:source:2026-mayor:65000:石門區",
+        "village:2026-council-plains:65000:source:2026-mayor:65000:三芝區",
+        "village:2026-council-plains:65000:source:2026-mayor:65000:淡水區",
+        "village:2026-council-plains:65000:source:2026-mayor:65000:八里區",
+        "village:2026-council-plains:65000:source:2026-mayor:65000:林口區",
+        "village:2026-council-plains:65000:source:2026-mayor:65000:五股區",
+        "village:2026-council-plains:65000:source:2026-mayor:65000:泰山區",
+        "village:2026-council-plains:65000:source:2026-mayor:65000:新莊區",
+        "village:2026-council-plains:65000:source:2026-mayor:65000:蘆洲區",
+        "village:2026-council-plains:65000:source:2026-mayor:65000:三重區",
+        "village:2026-council-plains:65000:source:2026-mayor:65000:板橋區",
+        "village:2026-council-plains:65000:source:2026-mayor:65000:中和區",
+        "village:2026-council-plains:65000:source:2026-mayor:65000:永和區",
+        "village:2026-council-plains:65000:source:2026-mayor:65000:樹林區",
+        "village:2026-council-plains:65000:source:2026-mayor:65000:鶯歌區",
+        "village:2026-council-plains:65000:source:2026-mayor:65000:土城區",
+        "village:2026-council-plains:65000:source:2026-mayor:65000:三峽區",
+        "village:2026-council-plains:65000:source:2026-mayor:65000:新店區",
+        "village:2026-council-plains:65000:source:2026-mayor:65000:深坑區",
+        "village:2026-council-plains:65000:source:2026-mayor:65000:石碇區",
+        "village:2026-council-plains:65000:source:2026-mayor:65000:坪林區",
+        "village:2026-council-plains:65000:source:2026-mayor:65000:烏來區",
+        "village:2026-council-plains:65000:source:2026-mayor:65000:平溪區",
+        "village:2026-council-plains:65000:source:2026-mayor:65000:瑞芳區",
+        "village:2026-council-plains:65000:source:2026-mayor:65000:雙溪區",
+        "village:2026-council-plains:65000:source:2026-mayor:65000:貢寮區",
+        "village:2026-council-plains:65000:source:2026-mayor:65000:金山區",
+        "village:2026-council-plains:65000:source:2026-mayor:65000:萬里區",
+        "village:2026-council-plains:65000:source:2026-mayor:65000:汐止區"
+      ],
+      "state": "accepted_returns_partial_geography",
+      "researchIndex": "sources/villages/2026-ntp-km-evidence.json",
+      "evidence": [
+        "reports/village-2026-ntp-km.json",
+        "assets/village-elections/2026-council-plains/65000.json"
+      ],
+      "totals": {
+        "units": 1050,
+        "villages": 975,
+        "combined": 27,
+        "unresolved": 48,
+        "voteCells": 7350,
+        "stations": 2728,
+        "checks": 330
+      },
+      "decision": "按当届分票种逐所、原表范围及上级对账。新北平地和山地议员单列行与合并范围重合时单列部分不作为整里。市长只新增逐所对应。苗栗 #746 复核不重复计入。",
+      "remaining": [
+        "独立复核、当届代码、边界及跨年可比性"
+      ]
+    },
+    {
+      "id": "village-2026-council-mountain-65000-1212",
+      "branch": "data/2026-ntp-kinmen",
+      "owner": "Work / Codex",
+      "claimedAt": "2026-12-12T23:16:00+08:00",
+      "scope": "新北市 2026-council-mountain",
+      "taskIds": [
+        "village:2026-council-mountain:65000:source:2026-mayor:65000:石門區",
+        "village:2026-council-mountain:65000:source:2026-mayor:65000:三芝區",
+        "village:2026-council-mountain:65000:source:2026-mayor:65000:淡水區",
+        "village:2026-council-mountain:65000:source:2026-mayor:65000:八里區",
+        "village:2026-council-mountain:65000:source:2026-mayor:65000:林口區",
+        "village:2026-council-mountain:65000:source:2026-mayor:65000:五股區",
+        "village:2026-council-mountain:65000:source:2026-mayor:65000:泰山區",
+        "village:2026-council-mountain:65000:source:2026-mayor:65000:新莊區",
+        "village:2026-council-mountain:65000:source:2026-mayor:65000:蘆洲區",
+        "village:2026-council-mountain:65000:source:2026-mayor:65000:三重區",
+        "village:2026-council-mountain:65000:source:2026-mayor:65000:板橋區",
+        "village:2026-council-mountain:65000:source:2026-mayor:65000:中和區",
+        "village:2026-council-mountain:65000:source:2026-mayor:65000:永和區",
+        "village:2026-council-mountain:65000:source:2026-mayor:65000:樹林區",
+        "village:2026-council-mountain:65000:source:2026-mayor:65000:鶯歌區",
+        "village:2026-council-mountain:65000:source:2026-mayor:65000:土城區",
+        "village:2026-council-mountain:65000:source:2026-mayor:65000:三峽區",
+        "village:2026-council-mountain:65000:source:2026-mayor:65000:新店區",
+        "village:2026-council-mountain:65000:source:2026-mayor:65000:深坑區",
+        "village:2026-council-mountain:65000:source:2026-mayor:65000:石碇區",
+        "village:2026-council-mountain:65000:source:2026-mayor:65000:坪林區",
+        "village:2026-council-mountain:65000:source:2026-mayor:65000:烏來區",
+        "village:2026-council-mountain:65000:source:2026-mayor:65000:平溪區",
+        "village:2026-council-mountain:65000:source:2026-mayor:65000:瑞芳區",
+        "village:2026-council-mountain:65000:source:2026-mayor:65000:雙溪區",
+        "village:2026-council-mountain:65000:source:2026-mayor:65000:貢寮區",
+        "village:2026-council-mountain:65000:source:2026-mayor:65000:金山區",
+        "village:2026-council-mountain:65000:source:2026-mayor:65000:萬里區",
+        "village:2026-council-mountain:65000:source:2026-mayor:65000:汐止區"
+      ],
+      "state": "accepted_returns_partial_geography",
+      "researchIndex": "sources/villages/2026-ntp-km-evidence.json",
+      "evidence": [
+        "reports/village-2026-ntp-km.json",
+        "assets/village-elections/2026-council-mountain/65000.json"
+      ],
+      "totals": {
+        "units": 1071,
+        "villages": 940,
+        "combined": 45,
+        "unresolved": 86,
+        "voteCells": 6426,
+        "stations": 2728,
+        "checks": 300
+      },
+      "decision": "按当届分票种逐所、原表范围及上级对账。新北平地和山地议员单列行与合并范围重合时单列部分不作为整里。市长只新增逐所对应。苗栗 #746 复核不重复计入。",
+      "remaining": [
+        "独立复核、当届代码、边界及跨年可比性"
+      ]
+    },
+    {
+      "id": "village-2026-mayor-regional-65000-1212",
+      "branch": "data/2026-ntp-kinmen",
+      "owner": "Work / Codex",
+      "claimedAt": "2026-12-12T23:16:00+08:00",
+      "scope": "新北市 2026-mayor-regional",
+      "taskIds": [
+        "village:2026-mayor-regional:65000:source:2026-mayor:65000:石門區",
+        "village:2026-mayor-regional:65000:source:2026-mayor:65000:三芝區",
+        "village:2026-mayor-regional:65000:source:2026-mayor:65000:淡水區",
+        "village:2026-mayor-regional:65000:source:2026-mayor:65000:八里區",
+        "village:2026-mayor-regional:65000:source:2026-mayor:65000:林口區",
+        "village:2026-mayor-regional:65000:source:2026-mayor:65000:五股區",
+        "village:2026-mayor-regional:65000:source:2026-mayor:65000:泰山區",
+        "village:2026-mayor-regional:65000:source:2026-mayor:65000:新莊區",
+        "village:2026-mayor-regional:65000:source:2026-mayor:65000:蘆洲區",
+        "village:2026-mayor-regional:65000:source:2026-mayor:65000:三重區",
+        "village:2026-mayor-regional:65000:source:2026-mayor:65000:板橋區",
+        "village:2026-mayor-regional:65000:source:2026-mayor:65000:中和區",
+        "village:2026-mayor-regional:65000:source:2026-mayor:65000:永和區",
+        "village:2026-mayor-regional:65000:source:2026-mayor:65000:樹林區",
+        "village:2026-mayor-regional:65000:source:2026-mayor:65000:鶯歌區",
+        "village:2026-mayor-regional:65000:source:2026-mayor:65000:土城區",
+        "village:2026-mayor-regional:65000:source:2026-mayor:65000:三峽區",
+        "village:2026-mayor-regional:65000:source:2026-mayor:65000:新店區",
+        "village:2026-mayor-regional:65000:source:2026-mayor:65000:深坑區",
+        "village:2026-mayor-regional:65000:source:2026-mayor:65000:石碇區",
+        "village:2026-mayor-regional:65000:source:2026-mayor:65000:坪林區",
+        "village:2026-mayor-regional:65000:source:2026-mayor:65000:烏來區",
+        "village:2026-mayor-regional:65000:source:2026-mayor:65000:平溪區",
+        "village:2026-mayor-regional:65000:source:2026-mayor:65000:瑞芳區",
+        "village:2026-mayor-regional:65000:source:2026-mayor:65000:雙溪區",
+        "village:2026-mayor-regional:65000:source:2026-mayor:65000:貢寮區",
+        "village:2026-mayor-regional:65000:source:2026-mayor:65000:金山區",
+        "village:2026-mayor-regional:65000:source:2026-mayor:65000:萬里區",
+        "village:2026-mayor-regional:65000:source:2026-mayor:65000:汐止區"
+      ],
+      "state": "accepted_returns_partial_geography",
+      "researchIndex": "sources/villages/2026-ntp-km-evidence.json",
+      "evidence": [
+        "reports/village-2026-ntp-km.json",
+        "assets/village-elections/2026-mayor-regional/65000.json"
+      ],
+      "totals": {
+        "units": 0,
+        "villages": 0,
+        "combined": 0,
+        "unresolved": 0,
+        "voteCells": 0,
+        "stations": 2728,
+        "checks": 0
+      },
+      "decision": "按当届分票种逐所、原表范围及上级对账。新北平地和山地议员单列行与合并范围重合时单列部分不作为整里。市长只新增逐所对应。苗栗 #746 复核不重复计入。",
+      "remaining": [
+        "独立复核、当届代码、边界及跨年可比性"
+      ]
     }
   ]
 }

@@ -4939,7 +4939,7 @@ if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Pr
    const sum=k=>scopes.reduce((a,r)=>a+(r[k]||0),0).toLocaleString('zh-CN');
    const state=scopeStatus(scopes,dimension.value);
    panel.append(element('p',(dimension.value?dimension.selectedOptions[0].textContent:'村里资料')+' · '+villageReport.labels[state]+
-    (scopes.some(r=>r.file)?' · 原始单元 '+sum('units')+' · 票格 '+sum('cells')+' · 合并单元 '+sum('combined'):''),'audit-overview'));
+    (scopes.some(r=>r.file)?' · 原始单元 '+sum('units')+' · 票格 '+sum('cells')+' · 合并单元 '+sum('combined')+(sum('unresolved')?' · 范围待核 '+sum('unresolved'):''):''),'audit-overview'));
    const choices=element('div',undefined,'audit-choices'),body=element('div');
    panel.append(choices,body);
    const order=['regional','party','plains','mountain','scope'];
@@ -5013,7 +5013,7 @@ if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Pr
   if(!r.file||r.state==='error'){
    detail.append(element('p',r.state==='na'?'本届该范围不适用。':r.state==='unknown'?'当届适用范围待核实，暂不认定为缺档。':r.state==='error'?'源文件读取失败，需复查。':'该范围尚无正式村里分片。核实原始票种、当届名录、统计口径及边界后方可评价。','data-help'));return;
   }
-  detail.append(element('p',(showCounts?'原始单元 '+r.units+'，合并单元 '+r.combined+'，票格 '+r.cells+'，':'')+'缺代码 '+r.missingCodes+'，单村里参考匹配 '+r.matched+'，整组显示 '+(r.combinedReferences??'待核')+'，已核当届边界 '+r.exactBoundaries+'，明确对应投开票所 '+r.stations+'，上级对账 '+r.checks+' 项。','data-help'));
+  detail.append(element('p',(showCounts?'原始单元 '+r.units+'，合并单元 '+r.combined+(r.unresolved?'，范围待核 '+r.unresolved:'')+'，票格 '+r.cells+'，':'')+'缺代码 '+r.missingCodes+'，单村里参考匹配 '+r.matched+'，整组显示 '+(r.combinedReferences??'待核')+'，已核当届边界 '+r.exactBoundaries+'，明确对应投开票所 '+r.stations+'，上级对账 '+r.checks+' 项。','data-help'));
   const note=element('p','正在读取原始统计单元…','data-help');detail.append(note);
   try{
    const res=await fetch(r.file,{cache:'no-cache'});if(!res.ok)throw Error();
@@ -5031,7 +5031,7 @@ if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Pr
     const q=simplify(input.value.trim()),rows=shard.units.filter(u=>simplify([u.town,u.name,u.sourceCode,u.id].join(' ')).includes(q));
     list.replaceChildren();counter.textContent=rows.length+' 个统计单元。展开查看原表、票格与核验依据。';
     for(const u of rows){
-     const card=element('details'),title=element('summary',u.town+' · '+u.name+' · '+(u.sourceCode||'代码待核')+(u.unitType==='combined'?' · 合并不拆分':''));
+     const card=element('details'),title=element('summary',u.town+' · '+u.name+' · '+(u.sourceCode||'代码待核')+(u.unitType==='combined'?' · 合并不拆分':u.unitType==='unresolved'?' · 另有合并票，非整里':''));
      card.append(title);card.ontoggle=()=>{
       if(!card.open||card.childElementCount>1)return;
       const p=u.statistics;

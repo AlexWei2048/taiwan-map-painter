@@ -21,14 +21,14 @@ function result(u,candidates,{basis='candidate',candidate='',party=''}={}){
  return{unit:u,rows,parties,leaders,chosen,status:u.statistics.registered_voters===0?'ineligible':u.statistics.valid_votes===0?'zero-votes':leaders.length>1?'tie':'record',turnout:u.statistics.registered_voters>0?100*u.statistics.ballots_cast/u.statistics.registered_voters:null,validRate:u.statistics.ballots_cast>0?100*u.statistics.valid_votes/u.statistics.ballots_cast:null};
 }
 function summary(results,basis='party'){
- const stats={registered_voters:0,ballots_cast:0,valid_votes:0,invalid_votes:0},leading=new Map(),votes=new Map();let valid=0,ties=0,zero=0,ineligible=0,villages=0,combined=0;
- for(const r of results){for(const k of Object.keys(stats))stats[k]+=r.unit.statistics[k];r.unit.unitType==='village'?villages++:combined++;
+ const stats={registered_voters:0,ballots_cast:0,valid_votes:0,invalid_votes:0},leading=new Map(),votes=new Map();let valid=0,ties=0,zero=0,ineligible=0,villages=0,combined=0,unresolved=0;
+ for(const r of results){for(const k of Object.keys(stats))stats[k]+=r.unit.statistics[k];r.unit.unitType==='village'?villages++:r.unit.unitType==='combined'?combined++:unresolved++;
   for(const p of r.parties)votes.set(p.party,(votes.get(p.party)||0)+p.votes);
   if(r.status==='ineligible'){ineligible++;continue}if(r.status==='zero-votes'){zero++;continue}valid++;
   const ps=r.parties,top=ps.filter(p=>p.votes===ps[0]?.votes);if(top.length!==1){ties++;continue}
   leading.set(top[0].party,(leading.get(top[0].party)||0)+1);
  }
- return{...stats,total:results.length,villages,combined,valid,ties,zero,ineligible,parties:[...votes].map(([party,n])=>({party,votes:n,share:stats.valid_votes?n/stats.valid_votes*100:null,leading:leading.get(party)||0,leadingShare:valid?(leading.get(party)||0)/valid*100:null})).sort((a,b)=>b.votes-a.votes)};
+ return{...stats,total:results.length,villages,combined,unresolved,valid,ties,zero,ineligible,parties:[...votes].map(([party,n])=>({party,votes:n,share:stats.valid_votes?n/stats.valid_votes*100:null,leading:leading.get(party)||0,leadingShare:valid?(leading.get(party)||0)/valid*100:null})).sort((a,b)=>b.votes-a.votes)};
 }
 // A reference display match is NOT evidence of historical identity or comparability.
 function referenceName(name){return name.replaceAll('[塭]','塭').replaceAll('[磘]','磘').replaceAll('[獇]','獇')}

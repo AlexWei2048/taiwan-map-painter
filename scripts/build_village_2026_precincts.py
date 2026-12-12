@@ -137,7 +137,7 @@ def crosscheck(code,office,official,units,roster):
                 differences.append([name,c['name']])
     assert not tv,(code,len(tv))
     return dict(status='record',file=str(path.relative_to(ROOT)),sha256=hashlib.sha256(raw).hexdigest(),
-                url='https://www.taiwanvotes.tw/data/csv/'+quote(f'{OFFICES[office]}_2026_{official}.csv'),
+                url='https://www.taiwanvotes.tw/data/csv/'+quote(('原住民區長' if code=='65000' and office=='township' else OFFICES[office])+f'_2026_{official}.csv'),
                 matchingCells=sum(len(u['votes']) for u in units),displayVariants=differences)
 
 
@@ -271,6 +271,11 @@ def refresh():
     save(path,manifest)
     save(ROOT/'reports/village-2026-precincts.json',dict(date=DATE,nature='regular',batches=batch,
         totals={k:sum(b[k] for b in batch) for k in ['contests','stations','single','combined','statistics','voteCells','checks']}))
+
+
+    if (ROOT/'sources/villages/2026-ntp-km-evidence.json').exists():
+        from build_village_2026_ntp_km import refresh as followup
+        followup()
 
 
 if __name__=='__main__':
