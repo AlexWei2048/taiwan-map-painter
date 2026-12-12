@@ -52,7 +52,7 @@
   const referenceHelp=$c('historyReferenceYearHelp');if(referenceHelp)referenceHelp.hidden=group!=='analysis'||window.HistoryObservation?.tab()!=='trends';
   const reset=$c('historyResetFilters');if(reset){const text=group==='analysis'&&window.HistoryObservation?.tab()!=='trends'?'重置地区':'重置地区与指标';reset.textContent=text;reset.title='保留选举类别与年份，'+text}
   const metricLabel=document.querySelector('label[for="historyMetric"]');if(metricLabel)metricLabel.textContent=group==='analysis'?'统计指标':'地图显示内容';
-  const countyLabel=document.querySelector('label[for="historyCounty"]');if(countyLabel)countyLabel.textContent=group==='analysis'?'统计范围':'地图范围';
+  const countyLabel=document.querySelector('label[for="historyCounty"]');if(countyLabel)countyLabel.textContent=group==='analysis'?'统计范围':'县市';
   const scaleLabel=document.querySelector('label[for="historyScale"]');if(scaleLabel)scaleLabel.textContent=group==='analysis'?'统计层级':'地图层级';
  }
  function selectFuture(){navigation++;transitioning=0;select('future')}
@@ -111,6 +111,10 @@
  window.SiteWorkspaceCategories={openHistory,group:()=>group};
  $c('historyResetFilters')?.addEventListener('click',async()=>{
   const route=currentRoute();if(!route||transitioning)return;
+  if(window.History2022View?.villageActive()){
+   window.HistoryVillages.restore({villageBallot:route.villageBallot});
+   window.History2022View.setVillageRange();return;
+  }
   const target={mode:'history',office:route.office,year:route.year,yearLabel:route.yearLabel,county:'',metric:'party',view:route.view,analysis:route.analysis,years:route.years};
   if(route.office==='legislative')target.electorate='all';
   else if(route.office==='council')target.electorate='all';

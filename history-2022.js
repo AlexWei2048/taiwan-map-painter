@@ -6,7 +6,7 @@
  let routeDetail=null,villageLayerRequested=false;
  function villageContext(){return {office:presidentialMode?presidentialOffice:legislativeMode?legislativeOffice:kind,year:presidentialMode?presidentialYear:legislativeMode?legislativeYear:localYear,county,ballot:legislativeMode?legislativeBallot:'regional'}}
  function syncVillageLevel(){const select=el('historyScale');if(![...select.options].some(o=>o.value==='village'))select.add(new Option('村里','village'));select.disabled=false;if(villageLayerRequested)select.value='village'}
- function renderVillageLayer(){syncHistoryControls();syncVillageLevel();el('scopeTitle').textContent=yearLabel()+' '+officeTitle()+' · '+(county||'全部地区')+' · 村里';el('historyFocusBox').hidden=true;window.HistoryVillages.render({...villageContext(),referenceCounties:data.counties,referenceTowns:data.towns})}
+ function renderVillageLayer(){syncHistoryControls();syncVillageLevel();el('scopeTitle').textContent=yearLabel()+' '+officeTitle()+' · '+(county||'全部地区')+' · 村里';el('historyFocusBox').hidden=true;el('historyLegislativeMapHint').hidden=true;window.HistoryVillages.render({...villageContext(),referenceCounties:data.counties,referenceTowns:data.towns})}
  function setVillageRange({county:nextCounty='',town='',unit=''}={}){if(!active||!villageLayerRequested)return false;county=nextCounty;legislativeFocus='';townFocus='';window.HistoryVillages.setRange(town,unit,nextCounty);el('historyCounty').value=county;resultPage=0;switchMode();render();window.dispatchEvent(new Event('site-route-change'));return true}
  let presidentialMode=false,presidentialOffice='president',presidentialYear=2024,presidentialGeometry=null;
  const governorMode=()=>presidentialMode&&presidentialOffice==='governor';
@@ -266,7 +266,7 @@
  }
  check2026Availability();
 
- function updateHistoricCounties(counties,wholeLabel='全部地区（含金门、马祖）'){
+ function updateHistoricCounties(counties,wholeLabel='所有县市'){
   const list=el('historyCounty'),previous=county;
   const ordered=[...new Set(counties)].sort((a,b)=>
    HistoryCore.compareResultRows({county_name:a},{county_name:b},'mayor'));
@@ -1614,13 +1614,26 @@
  }
  function syncTownFocusControl(){
   let box=el('historyTownFocusBox');
-  if(!box){box=document.createElement('div');box.id='historyTownFocusBox';const label=document.createElement('label');label.className='label';label.htmlFor='historyTownFocus';label.textContent='乡镇市区范围';const select=document.createElement('select');select.id='historyTownFocus';box.append(label,select);el('historyFocusBox').after(box);select.onchange=()=>{townFocus=select.value;resultPage=0;switchMode();render()};}
-  box.hidden=!county||!hasTownFocusControl();
+  if(!box){box=document.createElement('div');box.id='historyTownFocusBox';const label=document.createElement('label');label.className='label';label.htmlFor='historyTownFocus';label.textContent='乡镇市区';const select=document.createElement('select');select.id='historyTownFocus';box.append(label,select);el('historyFocusBox').after(box);select.onchange=()=>{
+   if(!county&&select.value){[county,townFocus]=JSON.parse(select.value);el('historyCounty').value=county}
+   else townFocus=select.value;
+   resultPage=0;switchMode();render()
+  };}
+  box.hidden=villageLayerRequested||!hasTownFocusControl();
   if(box.hidden){townFocus='';el('historyTownFocus').value='';return}
   const source=councilTownView()?councilTownRows():legislativeMode?db.legislative:db[kind];
-  const names=[...new Set(source.filter(r=>r.county===county&&r.level==='town'&&(councilTownView()?councilAccept(r.electorate):!legislativeMode||r.electorate==='regional')&&matchesDistrictFocus(r)).map(r=>governorMode()&&r.county==='台南市'&&['中区','西区'].includes(r.town)?'中区、西区（合并）':r.town))].sort((a,b)=>a.localeCompare(b,'zh',{numeric:true}));
-  if(!names.includes(townFocus))townFocus='';
-  syncHistoryOptions(el('historyTownFocus'),[['全部乡镇市区',''],...names.map(n=>[n,n])]);el('historyTownFocus').value=townFocus;
+  const choices=new Map(),order=new Map([...el('historyCounty').options].map((o,i)=>[o.value,i]));
+  for(const r of source||[]){
+   if(r.level!=='town'||!r.town||!order.has(r.county)||county&&r.county!==county||!matchesDistrictFocus(r))continue;
+   if(councilTownView()?!councilAccept(r.electorate):legislativeMode&&r.electorate!=='regional')continue;
+   const name=governorMode()&&r.county==='台南市'&&['中区','西区'].includes(r.town)?'中区、西区（合并）':r.town;
+   const value=county?name:JSON.stringify([r.county,name]);
+   choices.set(value,[county?name:r.county+' · '+name,value,order.get(r.county)]);
+  }
+  const options=[...choices.values()].sort((a,b)=>a[2]-b[2]||a[0].localeCompare(b[0],'zh',{numeric:true}));
+  if(!choices.has(townFocus))townFocus='';
+  box.hidden=!choices.size;
+  syncHistoryOptions(el('historyTownFocus'),[['所有乡镇市区',''],...options]);el('historyTownFocus').value=townFocus;
  }
  function syncHistoryControls(){
   syncAssemblyExportLabels();
@@ -1682,7 +1695,7 @@
      if(legislativeFocus&&!districtFocus()){townFocus=legislativeFocus;legislativeFocus='';}
      if(legislativeFocus&&!districtOptions.some(x=>x[1]===legislativeFocus)){legislativeFocus='';townFocus='';}
      focusLabel.textContent='选区范围';syncHistoryOptions(focusSelect,[['全部选区（分开统计）',''],...districtOptions.map(([label,value])=>[label.replace(' · 分乡镇得票',''),value])]);
-    }else{if(!options.includes(legislativeFocus))legislativeFocus='';focusLabel.textContent=scale==='district'?'选举区':'乡镇市区';syncHistoryOptions(focusSelect,[[scale==='district'?'全部选举区':'全部乡镇市区',''],...options.map(name=>[name,name])]);}
+    }else{if(!options.includes(legislativeFocus))legislativeFocus='';focusLabel.textContent=scale==='district'?'选举区':'乡镇市区';syncHistoryOptions(focusSelect,[[scale==='district'?'全部选举区':'所有乡镇市区',''],...options.map(name=>[name,name])]);}
     focusSelect.value=legislativeFocus;
    }
    if(el('historyLegislativeMapHint')){el('historyLegislativeMapHint').hidden=false;el('historyLegislativeMapHint').textContent=
@@ -2334,7 +2347,7 @@
   if(!['president','governor','legislative','national-assembly','provincial-council'].includes(el('historyOffice').value))activateLocalYear(Number(el('historyYear').value));
  };
  if(el('historyElectorate'))el('historyElectorate').onchange=()=>{electorate=el('historyElectorate').value;legislativeFocus='';townFocus='';if(legislativeMode){legislativeBallot=electorate;scale=ballotLevels(legislativeYear,legislativeBallot).some(([id])=>id===scale)?scale:'county';legislativeFocus='';townFocus='';if(allLegislative()&&!legislativeTownView())metric='party'}resultPage=0;switchMode();render()};
- el('historyCounty').onchange=()=>{if(villageLayerRequested){const target=window.HistoryVillages.rangeTarget(el('historyCounty').value);if(target){setVillageRange(target);return}}county=el('historyCounty').value;legislativeFocus='';townFocus='';if(!legislativeMode&&kind==='township'&&county)scale='town';if(!legislativeMode&&kind==='council'&&scale!=='town')scale=county?'district':'county';if(legislativeMode&&!legislativeTownView()&&county)scale=provinceMode()||assembly1996Mode()?'district':'county';resultPage=0;switchMode();render()};
+ el('historyCounty').onchange=()=>{if(villageLayerRequested){setVillageRange({county:el('historyCounty').value});return}county=el('historyCounty').value;legislativeFocus='';townFocus='';if(!legislativeMode&&kind==='township'&&county)scale='town';if(!legislativeMode&&kind==='council'&&scale!=='town')scale=county?'district':'county';if(legislativeMode&&!legislativeTownView()&&county)scale=provinceMode()||assembly1996Mode()?'district':'county';resultPage=0;switchMode();render()};
  el('historyMetric').onchange=()=>{metric=el('historyMetric').value;render()};
  if(el('historyTownBoundaries'))el('historyTownBoundaries').onchange=()=>{if(!active)return;state.showTownBoundaries=el('historyTownBoundaries').checked;applyBorders()};
  el('historyParty').onchange=()=>{selectedParty=el('historyParty').value;render()};

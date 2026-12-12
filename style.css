@@ -1559,3 +1559,22 @@ body.history-mode:not(.comparison-embedded):not(.analysis-mode):not(.by-election
  .history-coverage-dialog .coverage-controls :is(select,input){font-size:16px}
  .history-coverage-dialog .coverage-scroll{max-width:100%;overscroll-behavior-inline:contain}
 }
+
+.scope-heading{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:650;color:var(--ink,#23433c);margin:5px 0 10px;grid-column:1/-1}
+.scope-heading::after{content:"";height:1px;flex:1;background:var(--line,#dce5df)}
+.scope-heading:has(+ label[hidden]),.scope-heading:has(+ label + select[hidden]),.scope-heading:has(+ label + select[data-election-fixed-choice]){display:none}
+#villageTownControls select{font-size:13px;margin:0 0 12px;width:100%;min-width:0}
+#villageTownControls{margin-top:0;min-width:0}
+#villageTownControls .label,#villageRangeControls .label{margin-top:0}
+
+.analysis-mode #historyScopeHeading{display:none}
+#mapSettings .scope-heading{margin-top:14px}
+#historyControls .label[for=historyCounty],#historyControls #villageRangeControls .label,#historyControls #historyTownFocusBox .label{margin:0 0 5px}
+body.history-mode #historyControls :is(#historyCounty,#villageRangeControls select,#historyTownFocus){margin-bottom:8px}
+#historyControls #villageRangeControls:not(:empty){margin-bottom:4px}
+#mapSettings #villageTownControls select,#mapSettings #county{margin-bottom:9px}
+#freeMapTools>.free-layer-title{padding-bottom:0;cursor:default}
+#freeMapTools .map-layer-picker{margin-top:8px;padding:10px}
+#freeLayerPicker .layer-options.admin-options{grid-template-columns:1fr 1.5fr 1fr;gap:5px}
+#freeLayerPicker .admin-options button{padding:8px 2px;min-height:44px}
+#freeLayerPicker .admin-options button span{font-size:13px}

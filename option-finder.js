@@ -1,6 +1,6 @@
 'use strict';
 (()=>{
- const ids=['county','historyCounty','predictionRegion','predictionCountyPicker','historyFocus','historyTownFocus','historyCandidate','historyParty','localTownSelect','localCandidate','partyArchiveCounty','compareCounty'];
+ const ids=['partyArchiveCounty','compareCounty'];
  const dialog=document.createElement('dialog');dialog.id='optionFinderDialog';dialog.className='option-finder-dialog';dialog.setAttribute('aria-labelledby','optionFinderTitle');
  dialog.innerHTML='<div class="finder-heading"><h2 id="optionFinderTitle">查找选项</h2><button type="button" id="optionFinderClose" class="button quiet">关闭</button></div><label for="optionFinderQuery">输入关键词</label><input type="search" id="optionFinderQuery" placeholder="输入地区、选区或姓名" autocomplete="off"><p id="optionFinderStatus" role="status"></p><div id="optionFinderResults" class="option-finder-results"></div>';
  document.body.append(dialog);
@@ -50,8 +50,4 @@
   bindings.set(id,{select:s,button:b,observer});update();
  }
  for(const id of ids)bind(id);
- // The historic township selector is created after the history bundle loads.
- // Restrict discovery to that existing control panel, not the entire document.
- const historyControls=$f('historyControls');
- if(historyControls)new MutationObserver(()=>bind('historyTownFocus')).observe(historyControls,{childList:true,subtree:true});
 })();

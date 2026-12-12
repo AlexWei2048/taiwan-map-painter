@@ -4206,19 +4206,11 @@ test('Township executive comparison supports town grain and retains map nodes wh
  await page.locator('#categoryFuture').click();assert.equal(await page.locator('#workspaceFree').getAttribute('aria-pressed'),'true');assert.equal(await page.locator('#county').inputValue(),'台北市');
 });
 
- test('Searchable native select and export preview settings reuse existing selection and export logic',async t=>{
+ test('Native county select and export preview settings reuse existing selection and export logic',async t=>{
  const page=await pageFor(t,{width:1440,height:950});
  await page.locator('#categoryFuture').click();
- await page.locator('[data-find-select="county"]').click();
- const finder=page.locator('#optionFinderQuery');await finder.fill('');
- await finder.press('ArrowDown');assert.equal(await page.locator('#optionFinderResults button').first().evaluate(e=>e===document.activeElement),true);
- await page.keyboard.press('End');assert.equal(await page.locator('#optionFinderResults button').last().evaluate(e=>e===document.activeElement),true);
- await page.keyboard.press('Home');await page.keyboard.press('ArrowUp');assert.equal(await finder.evaluate(e=>e===document.activeElement),true);
- await finder.fill('台北市');
- const composing=await finder.evaluate(e=>{const event=new KeyboardEvent('keydown',{key:'Enter',isComposing:true,bubbles:true,cancelable:true});return e.dispatchEvent(event)});assert.equal(composing,true);assert.equal(await page.locator('#optionFinderDialog').evaluate(e=>e.open),true);
- await finder.press('Enter');assert.equal(await page.locator('#county').inputValue(),'台北市');assert.equal(await page.locator('#optionFinderDialog').evaluate(e=>e.open),false);
- await page.waitForFunction(()=>document.activeElement?.dataset.findSelect==='county'||document.activeElement?.id==='county');
- await page.locator('[data-find-select="county"]').click();await page.locator('#optionFinderQuery').press('Escape');await page.locator('#optionFinderDialog').waitFor({state:'hidden'});
+ assert.equal(await page.locator('.sidebar [data-find-select]').count(),0);
+ await page.selectOption('#county','台北市');assert.equal(await page.locator('#county').inputValue(),'台北市');
  await page.locator('.export-menu summary').click();await page.locator('#previewExport').click();await page.waitForFunction(()=>!document.querySelector('#previewExportSvg').disabled);
  assert.equal(await page.locator('#previewWinnerTable').isVisible(),false);assert.equal(await page.locator('#previewCandidateScope').isVisible(),false);await page.locator('#previewNote').fill('测试注释');assert.equal(await page.locator('#previewExportSvg').isDisabled(),true);
  await page.waitForFunction(()=>!document.querySelector('#previewExportSvg').disabled);
@@ -5090,30 +5082,21 @@ test('History special archive failure locks the detached desktop map rail and re
 });
 
 
-test('History township finder binds once and rejects a loading or hidden scope',async t=>{
+test('History township selection uses one native control without sidebar option finders',async t=>{
  const page=await pageFor(t,{width:1440,height:950});
  await openHistory2022Fixture(page);
  await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022&&document.querySelector('#historyLoadStatus').hidden);
  await page.locator('#historyCounty').selectOption('新北市');
  await openHistoryMapSettings(page);
  await page.locator('#historyScale').selectOption('town');
- const select=page.locator('#historyTownFocus'),trigger=page.locator('[data-find-select="historyTownFocus"]'),dialog=page.locator('#optionFinderDialog');
- await trigger.waitFor({state:'visible'});
- assert.equal(await trigger.count(),1);
- await trigger.click();
- await page.locator('#optionFinderQuery').fill('三重区');
- await page.locator('#optionFinderResults button').filter({hasText:'三重区'}).click();
+ const select=page.locator('#historyTownFocus');
+ await select.waitFor({state:'visible'});
+ assert.equal(await page.locator('.sidebar [data-find-select]').count(),0);
+ await select.selectOption('三重区');
  assert.equal(await select.inputValue(),'三重区');
- await trigger.click();
- await select.evaluate(e=>e.setAttribute('inert',''));
- await dialog.waitFor({state:'hidden'});
- assert.equal(await select.inputValue(),'三重区');
- await select.evaluate(e=>e.removeAttribute('inert'));
- await trigger.click();
- await select.evaluate(e=>e.parentElement.hidden=true);
- await dialog.waitFor({state:'hidden'});
- await select.evaluate(e=>e.parentElement.hidden=false);
- assert.equal(await trigger.count(),1);
+ await page.selectOption('#historyCounty','台北市');
+ assert.equal(await select.inputValue(),'');
+ assert.equal(await select.locator('option[value="三重区"]').count(),0);
 });
 
 test('Canvas workbench styles are isolated and controls remain reachable at desktop and mobile sizes',async t=>{
@@ -5397,4 +5380,27 @@ test('Village canvas label hierarchy matches geographic scope',{timeout:180000},
  await page.locator('#undo').click();assert.equal(await page.evaluate(()=>JSON.stringify(state.fills.villages)),initial);
  await page.locator('#villageTown').selectOption('');await check('town',9);
  await page.locator('#county').selectOption('');await page.waitForFunction(()=>document.querySelectorAll('#regions path[data-region]').length===7780,{},{timeout:90000});await check('county',18);
+});
+
+test('Canvas links direct village and town picks to parent scope, route and back navigation',{timeout:90000},async t=>{
+ const p=await pageFor(t,{width:1440,height:940},false);
+ await p.click('#categoryFuture');await p.click('#villageLevel');
+ await p.waitForFunction(()=>document.querySelector('#canvasVillage').options.length>7000);
+ const target=await p.evaluate(()=>data.villages.find(f=>f.county==='台北市'&&f.town==='信义区'));
+ await p.selectOption('#canvasVillage',target.id);
+ const check=async(county,town,village)=>assert.deepEqual(await p.evaluate(()=>['county','villageTown','canvasVillage'].map(id=>document.getElementById(id).value)),[county,town,village]);
+ await check(target.county,target.townId,target.id);
+ await p.waitForFunction(id=>location.hash.includes('villageUnit='+id),target.id);
+ await p.reload();await p.waitForFunction(()=>document.querySelector('#canvasVillage').options.length>1);
+ await check(target.county,target.townId,target.id);
+ assert.equal(await p.locator('#regions [data-region]').count(),1);
+ assert.ok((await p.locator('#scopeTitle').textContent()).includes(target.name));
+ await p.click('#returnParentMap');await check(target.county,target.townId,'');
+ await p.click('#returnTaiwanMap');await check('','','');
+ await p.click('#townLevel');assert.equal(await p.locator('#canvasVillage').isVisible(),false);
+ await p.selectOption('#villageTown',target.townId);
+ await check(target.county,target.townId,'');
+ assert.equal(await p.locator('#regions [data-region]').count(),1);
+ await p.click('#returnParentMap');await check(target.county,'','');
+ await p.click('#returnParentMap');await check('','','');
 });

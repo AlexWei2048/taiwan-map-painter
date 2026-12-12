@@ -150,7 +150,7 @@ function editableMapReturnTarget(project,allCounties=false){
  if(project.workspaceMode==='history')return null;
  if(project.workspaceMode==='free'){
   if(!project.county&&!project.villageTown)return null;
-  return {county:!allCounties&&project.level==='villages'&&project.villageTown?project.county:'',level:project.level};
+  return {county:!allCounties&&['villages','towns'].includes(project.level)&&project.villageTown?project.county:'',level:project.level};
  }
  const free=false,root=({council:'council',township:'towns'}[project.predictionOffice]||'counties');
  const county=!allCounties&&project.level!=='counties'&&(free||project.predictionScale!=='district')?project.county:'';
@@ -160,7 +160,7 @@ function editableMapReturnTarget(project,allCounties=false){
 function returnEditableMap(allCounties=false){
  const target=editableMapReturnTarget(state,allCounties);if(!target)return;
  const free=state.workspaceMode==='free';
- pushHistory();state.county=target.county;state.level=target.level;state.predictionRegion='';state.localTown='';state.villageTown='';
+ pushHistory();state.county=target.county;state.level=target.level;state.predictionRegion='';state.localTown='';state.villageTown=free&&!allCounties&&state.level==='villages'&&state.villageUnit?state.villageTown:'';state.villageUnit='';
  if(!free){state.showTownBoundaries=false;state.predictionScale='district';state.predictionDisplay='composition';state.localPredictionDisplay='composition'}
  $('tooltip').hidden=true;syncInputs();render();persist();
 }
