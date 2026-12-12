@@ -1,0 +1,8 @@
+{
+ "taskIds":["village-scope:mayor:2026:苗栗县","village-scope:council:2026:苗栗县","village-scope:township:2026:苗栗县"],
+ "scope":"2026-11-28 苗栗 18 乡镇市、277 村里，NLSC 2026-11-26 行政编码及头份拆分证据",
+ "status":"research_ready_for_review",
+ "sources":{"geometry":"https://maps.nlsc.gov.tw/download/村(里)界(TWD97經緯度).zip","versionCatalog":"https://maps.nlsc.gov.tw/pro/download.jsp","release":"https://www.nlsc.gov.tw/NLSC_Content.aspx?n=1454&s=343647&sms=9680","februaryChangeList":"https://www.nlsc.gov.tw/NLSC_Content.aspx?n=1742&s=336984&sms=9680","xingAn":"https://toufen.house.miaoli.gov.tw/News_Content.aspx?n=1293&s=900350","shangZhuang":"https://toufen.house.miaoli.gov.tw/News_Content.aspx?n=1293&s=900349"},
+ "changes":[{"effectiveDate":"2026-03-01","townCode":"10005050","parent":"興隆里","parentCode":"10005050005","child":"興安里","childCode":"10005050034"},{"effectiveDate":"2026-03-01","townCode":"10005050","parent":"東庄里","parentCode":"10005050014","child":"上庄里","childCode":"10005050035"}],
+ "limits":["NLSC 行政地理代码不是中选会原始票表代码，不改 sourceCode","不把来源快照擅自升格为逐票种选区或村里准确边界","拆分前票数不得迁移，不默认跨年同一","月度清单 2026-01-19 为测绘修正记录日期，不能替代法定实施日"]
+}
