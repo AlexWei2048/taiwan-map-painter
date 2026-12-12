@@ -249,7 +249,7 @@ function updateMapLabels(layer,g,items,b,islands,index){layer.replaceChildren();
  }
  const omitted=[];
  const sorted=items.filter(item=>tier!=='county'||!islands.has(item.key)).sort((a,c)=>(a.box[2]-a.box[0])*(a.box[3]-a.box[1])-(c.box[2]-c.box[0])*(c.box[3]-c.box[1]));
- for(const item of [...captions,...sorted]){const ax=(item.x-b[0])*px,ay=(item.y-b[1])*px;if(ax<0||ax>width||ay<0||ay>height){if(tier==='town')omitted.push(item);continue}if(tier==='village'&&((item.box[2]-item.box[0])*px<28||(item.box[3]-item.box[1])*px<13))continue;
+ for(const item of [...captions,...sorted]){const ax=(item.x-b[0])*px,ay=(item.y-b[1])*px;if(ax<0||ax>width||ay<0||ay>height){if(tier!=='county')omitted.push(item);continue}if(tier==='village'&&((item.box[2]-item.box[0])*px<28||(item.box[3]-item.box[1])*px<13)){omitted.push(item);continue}
   const font=item.caption?Math.min(size/px,30):size/px;
   const w=Array.from(item.text).length*size+5,h=size+7;
   const inset=tier==='town'&&islands.get(item.county);
@@ -261,23 +261,23 @@ function updateMapLabels(layer,g,items,b,islands,index){layer.replaceChildren();
    [r-ax+w/2+3,0],[l-ax-w/2-3,0]
   ].filter(([dx,dy])=>Math.hypot(dx,dy)<70):[];
   const offsets=tier==='village'?[[0,0]]:[...islandOffsets,[0,0],[0,-8],[0,8],[-10,0],[10,0],[-12,-10],[12,10],[12,-10],[-12,10],[0,-24],[0,24],[-28,0],[28,0],[-28,-24],[28,-24],[-28,24],[28,24],[0,-44],[0,44],[-60,0],[60,0],[-60,-24],[60,-24],[-60,24],[60,24],[-80,0],[80,0],[0,-62],[0,62],[-45,45],[45,-45],[-45,-45],[45,45]],placed=item.caption?{x:ax,y:ay,dx:0,dy:0,box:[ax-w/2,ay-h/2,ax+w/2,ay+h/2]}:offsets.map(([dx,dy])=>({dx,dy,x:ax+dx,y:ay+dy,box:[ax+dx-w/2,ay+dy-h/2,ax+dx+w/2,ay+dy+h/2]})).find(p=>(!frame||p.box[0]>=frame[0]&&p.box[1]>=frame[1]&&p.box[2]<=frame[2]&&p.box[3]<=frame[3])&&p.box[0]>=2&&p.box[1]>=2&&p.box[2]<=width-2&&p.box[3]<=height-2&&!occupied.some(a=>overlaps(a,p.box))&&!(tier==='county'&&items.some(other=>other!==item&&overlaps(p.box,[(other.x-b[0])*px-2,(other.y-b[1])*px-2,(other.x-b[0])*px+2,(other.y-b[1])*px+2])))&&(Math.hypot(p.dx,p.dy)<16||leaders.length<6)&&!leaders.some(l=>overlaps(l,p.box))&&(!p.dx&&!p.dy||!occupied.some(a=>overlaps(a,[Math.min(ax,p.x),Math.min(ay,p.y),Math.max(ax,p.x),Math.max(ay,p.y)]))));
-  if(!placed){if(tier==='town')omitted.push(item);continue}const x=b[0]+placed.x/px,y=b[1]+placed.y/px;
+  if(!placed){if(tier!=='county')omitted.push(item);continue}const x=b[0]+placed.x/px,y=b[1]+placed.y/px;
   if(Math.hypot(placed.dx,placed.dy)>=16){const leaderBox=[Math.min(ax,placed.x),Math.min(ay,placed.y),Math.max(ax,placed.x),Math.max(ay,placed.y)];leaders.push(leaderBox);layer.prepend(svg('path',{d:'M'+item.x+','+item.y+'L'+x+','+y,fill:'none',stroke:'#557966','stroke-width':.8,'stroke-opacity':.65,'vector-effect':'non-scaling-stroke','data-village-label-leader':item.key}))}
   const label=svg('text',{x,y,'font-size':font,'font-weight':tier==='village'?500:650,'text-anchor':'middle','dominant-baseline':'middle',fill:'#234738',stroke:'#fff','stroke-width':font*.27,'paint-order':'stroke','stroke-linejoin':'round','data-label-tier':tier,'data-scope-id':item.key,class:'village-map-label'},item.text);label.style.textAnchor='middle';
   if(tier!=='village'){label.setAttribute('tabindex','0');label.setAttribute('role','button');label.setAttribute('aria-label','查看'+item.text+'的村里地图');label.style.pointerEvents='auto';label.onclick=()=>chooseRange(item.county,tier==='town'?item.town:'');label.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();label.onclick()}}}occupied.push(placed.box);layer.append(label);
  }
  // Prefer names; compact numbered labels are a second pass and never obscure names.
- if(tier==='town'&&omitted.length){
-  const rows=[];const all=items.slice().sort((a,b)=>a.town.localeCompare(b.town)||a.text.localeCompare(b.text,'zh-CN'));
+ if(tier!=='county'&&omitted.length){
+  const rows=[];const all=items.slice().sort((a,b)=>a.town.localeCompare(b.town)||a.text.localeCompare(b.text,'zh-CN')||a.key.localeCompare(b.key));
   for(const item of omitted.sort((a,b)=>all.indexOf(a)-all.indexOf(b))){
    const n=all.indexOf(item)+1,ax=(item.x-b[0])*px,ay=(item.y-b[1])*px,w=String(n).length*7+9,h=16;
    const offsets=[[0,0],[0,-9],[0,9],[-9,0],[9,0],[-10,-10],[10,-10],[-10,10],[10,10],[0,-14],[0,14],[-14,0],[14,0]];
    const p=ax>=0&&ax<=width&&ay>=0&&ay<=height&&offsets.map(([dx,dy])=>({x:ax+dx,y:ay+dy,box:[ax+dx-w/2,ay+dy-h/2,ax+dx+w/2,ay+dy+h/2]})).find(p=>p.box[0]>=2&&p.box[1]>=2&&p.box[2]<=width-2&&p.box[3]<=height-2&&!occupied.some(a=>overlaps(a,p.box))&&!leaders.some(a=>overlaps(a,p.box)));
-   if(p){const x=b[0]+p.x/px,y=b[1]+p.y/px,mark=svg('g',{'data-village-number':n,'data-label-tier':'town','data-scope-id':item.key,role:'button',tabindex:0,'aria-label':'查看'+item.text+'的村里地图'});mark.style.pointerEvents='auto';mark.style.cursor='pointer';mark.append(svg('rect',{x:x-w/2/px,y:y-h/2/px,width:w/px,height:h/px,rx:3/px,fill:'#fff',stroke:'#476d59','stroke-width':.7,'vector-effect':'non-scaling-stroke'}),svg('text',{x,y,'font-size':11/px,'font-weight':700,'text-anchor':'middle','dominant-baseline':'middle',fill:'#244c38'},n));mark.onclick=()=>chooseRange(item.county,item.town);mark.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();mark.onclick()}};occupied.push(p.box);layer.append(mark)}
-   rows.push({n,name:item.text,mapped:!!p,town:item.town,county:item.county});
+   if(p){const x=b[0]+p.x/px,y=b[1]+p.y/px,mark=svg('g',{'data-village-number':n,'data-label-tier':tier,'data-scope-id':item.key,role:'button',tabindex:0,'aria-label':'查看'+item.text+'的村里地图'});mark.style.pointerEvents='auto';mark.style.cursor='pointer';mark.append(svg('rect',{x:x-w/2/px,y:y-h/2/px,width:w/px,height:h/px,rx:3/px,fill:'#fff',stroke:'#476d59','stroke-width':.7,'vector-effect':'non-scaling-stroke'}),svg('text',{x,y,'font-size':11/px,'font-weight':700,'text-anchor':'middle','dominant-baseline':'middle',fill:'#244c38'},n));mark.onclick=()=>chooseRange(item.county,item.town,tier==='village'?item.unit:'');mark.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();mark.onclick()}};occupied.push(p.box);layer.append(mark)}
+   rows.push({n,name:item.text,mapped:!!p,town:item.town,county:item.county,unit:item.unit,key:item.key});
   }
   const heading=el('h3','行政区索引'),grid=el('div',undefined,'village-index-grid');index.append(heading,grid);
-  for(const row of rows){const btn=button('',()=>chooseRange(row.county,row.town));btn.className='village-index-entry';btn.append(el('strong',row.mapped?row.n:'—'),el('span',row.name));btn.title=row.mapped?'查看'+row.name:'当前缩放下未标注，点击查看'+row.name;btn.dataset.villageIndexTown=row.town;grid.append(btn)}
+  for(const row of rows){const btn=button('',()=>chooseRange(row.county,row.town,tier==='village'?row.unit:''));btn.className='village-index-entry';btn.append(el('strong',row.mapped?row.n:'—'),el('span',row.name));btn.title=row.mapped?'查看'+row.name:'当前缩放下未标注，点击查看'+row.name;btn.dataset.villageIndexTown=row.town;btn.dataset.villageIndexKey=row.key;grid.append(btn)}
   g.dataset.villageIndex=JSON.stringify(rows.map(row=>(row.mapped?row.n+' ':'未标注：')+row.name));index.hidden=false;
  }
  g.dataset.labelTier=tier}
