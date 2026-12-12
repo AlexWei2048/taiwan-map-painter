@@ -1446,7 +1446,7 @@ test('2022 township and mayor maps navigate by county with actual numeric result
   const frame=Number(document.querySelector('#legend > rect').getAttribute('width'));
   return [...document.querySelectorAll('#legend [data-history-gradient-party]')].map(group=>{
    const party=group.getAttribute('data-history-gradient-party'),bar=group.querySelector('[data-history-gradient-bar]');
-   const stops=[...group.querySelectorAll('stop')].map(node=>node.getAttribute('stop-color'));
+   const stops=[...group.querySelectorAll('[data-band]')].map(node=>node.getAttribute('fill'));
    const palette=predictionParty(party).color;
    return{party,width:Number(bar?.getAttribute('width')),frame,stops,
     low:ElectionCore.shade(palette,0,0,100),high:ElectionCore.shade(palette,100,0,100),
@@ -1456,13 +1456,13 @@ test('2022 township and mayor maps navigate by county with actual numeric result
  });
  for(const row of gradientAudit){
   assert.ok(row.width/row.frame>.85,'2022 legend uses a nearly full-width color bar: '+row.party);
-  assert.equal(row.stops.length,11,'11 nonlinear color stops: '+row.party);
+  assert.equal(row.stops.length,7,'Seven discrete bands: '+row.party);
   assert.equal(row.stops[0],row.low,'Low-end color equals 2026 gradient: '+row.party);
   assert.equal(row.stops.at(-1),row.high,'High-end color equals 2026 gradient: '+row.party);
-  assert.equal(new Set(row.stops).size,11,'Gradient has distinguishable shade steps: '+row.party);
-  assert.equal(row.rates.length,5,'Five share labels for percentage mode: '+row.party);
+  assert.equal(new Set(row.stops).size,7,'Gradient has distinguishable shade steps: '+row.party);
+  assert.equal(row.rates.length,7,'Seven share labels for percentage mode: '+row.party);
   assert.equal(row.votes.length,0,'Do not mix vote-count labels into percentage mode: '+row.party);
-  assert.deepEqual(row.rates,['0%','25%','50%','75%','100%'],'All share maps use the same absolute scale');
+  assert.deepEqual(row.rates,['0%','＜20','≥20','≥30','≥40','≥50','≥60'],'All share maps use the same absolute scale');
  }
 
  const compactLegend=await page.locator('#legend').textContent();
@@ -1493,17 +1493,17 @@ test('2022 vote percentage and absolute-count maps have distinct color ranges an
    legend:document.querySelector('#legend').textContent,
    exportName:exportFilename(),
    range:document.querySelector('[data-history-rate-tick="1"]')?.textContent,
-   stops:[...group.querySelectorAll('stop')].map(node=>node.getAttribute('stop-color'))};
+   stops:[...group.querySelectorAll('[data-band]')].map(node=>node.getAttribute('fill'))};
  });
- assert.equal(share.rates.length,5);
+ assert.equal(share.rates.length,7);
  assert.equal(share.votes.length,0);
- assert.deepEqual(share.rates,['0%','25%','50%','75%','100%']);
- assert.match(share.summary,/得票率渐变/);
+ assert.deepEqual(share.rates,['0%','＜20','≥20','≥30','≥40','≥50','≥60']);
+ assert.match(share.summary,/得票率分级/);
  assert.doesNotMatch(share.legend,/按得票率着色|按得票数着色/);
  assert.doesNotMatch(share.legend,/参考|中位数换算/);
  assert.match(share.exportName,/得票率/);
  assert.notEqual(share.fill,'#edf1e9');
- assert.equal(share.stops.length,11);
+ assert.equal(share.stops.length,7);
  const shareExport=await exportSvg(page);
  assert.match(shareExport,/得票率/);
  assert.doesNotMatch(shareExport,/data-export-history-metadata|资料来源：|行政区边界版本：|历史数据架构版本：|按得票率着色/);
@@ -1514,18 +1514,18 @@ test('2022 vote percentage and absolute-count maps have distinct color ranges an
   const voteTicks=[...group.querySelectorAll('[data-history-vote-tick]')].map(x=>x.textContent);
   return{rates,voteTicks,fill:document.querySelector('#regions [data-region="63000010"]')?.getAttribute('fill'),
    summary:document.querySelector('#historySummary').textContent,legend:document.querySelector('#legend').textContent,
-   exportName:exportFilename(),stops:[...group.querySelectorAll('stop')].map(node=>node.getAttribute('stop-color'))};
+   exportName:exportFilename(),stops:[...group.querySelectorAll('[data-band]')].map(node=>node.getAttribute('fill'))};
  });
  assert.equal(votes.rates.length,0,'Vote-count map must not show a percentage axis');
- assert.equal(votes.voteTicks.length,3,'Vote-count legend uses absolute vote ticks');
- assert.ok(votes.voteTicks.every(t=>/票$/.test(t)));
- assert.ok(votes.voteTicks.some(t=>Number(t.replaceAll(',','').replace('票',''))>1000));
- assert.match(votes.summary,/得票数渐变/);
+ assert.equal(votes.voteTicks.length,6,'Vote-count legend uses absolute vote ticks');
+ assert.equal(votes.voteTicks[0],'0票');
+ assert.ok(votes.voteTicks.some(t=>Number(t.replace(/[^0-9]/g,''))>1000));
+ assert.match(votes.summary,/得票数分级/);
  assert.doesNotMatch(votes.legend,/按得票率着色|按得票数着色/);
  assert.doesNotMatch(votes.legend,/参考|中位数换算/);
  assert.match(votes.legend,/蒋万安｜中国国民党（42\.29%）/,'A candidate summary keeps its verified overall share without adding a percent axis');
  assert.match(votes.exportName,/得票数/);
- assert.equal(votes.stops.length,11);
+ assert.equal(votes.stops.length,6);
  assert.notEqual(votes.fill,'#edf1e9');
  assert.notEqual(share.fill,votes.fill,'Different vote bases must shade the same region differently');
  assert.notEqual(share.range,votes.voteTicks.at(-1));
@@ -2567,7 +2567,9 @@ test('Legislative indigenous and party ballots have geography-appropriate levels
  assert.deepEqual(await page.locator('#historyScale option').evaluateAll(a=>a.map(o=>o.value)),['county','town','village']);
  assert.equal(await page.locator('#labels [data-placement="district-number"]').count(),0);
  await page.locator('#historyViewCandidates').click();
- assert.equal(await page.locator('#historyResults table[data-ballot="party"] thead th').count(),4);
+ const results=page.locator('#historyResults table[data-ballot="party"]');
+ assert.deepEqual(await results.locator('thead th').allTextContents(),['政党','得票数','得票率']);
+ assert.ok((await results.locator('.history-district-divider th').first().innerText()).trim());
  await page.locator('#historyCounty').selectOption('金门县');
  await page.locator('#historyScale').selectOption('town');
  assert.ok(await page.locator('#regions path[data-region]').count()>0);
@@ -3636,8 +3638,16 @@ test('Roster geography index and paged history preserve the original records and
  await page.locator('#historyOffice').selectOption('council');await page.waitForFunction(()=>History2022View.office()==='council'&&document.querySelector('#historyLoadStatus').hidden);
  await page.locator('#historyViewCandidates').click();
  const rows=page.locator('#historyResults tbody tr:not(.history-district-divider)');
- await rows.first().waitFor();const first=await rows.allTextContents();assert.equal(first.length,100);
+ await rows.first().waitFor();const first=await rows.allTextContents();
+ const groups=page.locator('#historyResults tbody .history-district-divider');
+ const lastGroup=await groups.last().innerText();
+ assert.ok(first.length>0&&first.length<=100);
  await page.locator('#historyNext').click();assert.notDeepEqual(await rows.allTextContents(),first);
+ assert.notEqual(await groups.first().innerText(),lastGroup,'the next constituency starts a new page');
+ const nextGroupSize=await groups.first().evaluate(row=>{
+  let n=0;while((row=row.nextElementSibling)&&!row.classList.contains('history-district-divider'))n++;return n;
+ });
+ assert.ok(first.length+nextGroupSize>100,'the next intact group could not fit on the previous page');
  await page.locator('#historyPrev').click();assert.deepEqual(await rows.allTextContents(),first);
  await page.locator('#historySearch').fill('ZZZ-不存在-987654');assert.match(await page.locator('#historyResults').textContent(),/没有符合当前搜索/);
  await page.locator('#historyResults').getByRole('button',{name:'清除筛选'}).click();assert.deepEqual(await rows.allTextContents(),first);
@@ -3670,9 +3680,15 @@ test('Mobile legislative candidate results retain essential columns and expandab
  const table=page.locator('#historyResults .history-legislative-table');
  await table.waitFor();
  const row=table.locator('tbody tr:not(.history-district-divider)').first();
- assert.equal(await row.locator('td').nth(0).isVisible(),false);
- for(const i of [3,6,7,8,9])assert.equal(await row.locator('td').nth(i).isVisible(),true);
- for(const i of [0,1,2,4,5])assert.equal(await row.locator('td').nth(i).isVisible(),false);
+ // County and district are row-group headings. Match data to the rendered columns.
+ assert.ok((await table.locator('.history-district-divider th').first().innerText()).trim());
+ const headers=await table.locator('thead th').allTextContents();
+ assert.deepEqual(headers,['号次','候选人','性别','选举时现任','政党','得票数','得票率','当选']);
+ assert.equal(await row.locator('td').count(),headers.length);
+ for(const [i,name] of headers.entries()){
+  const visible=['候选人','政党','得票数','得票率','当选'].includes(name);
+  assert.equal(await row.locator('td').nth(i).isVisible(),visible,name);
+ }
  const detail=row.locator('.legislative-mobile-details');await detail.locator('summary').click();
  assert.match(await detail.locator('dl').innerText(),/号次/);
  await page.setViewportSize({width:1440,height:950});
@@ -4892,11 +4908,11 @@ test('Early legislative map and overview switch together, retaining joint and no
  assert.match(await page.locator('#legend').textContent(),/区域/);
  await openHistoryMapSettings(page);
  await page.locator('#historyMetric').selectOption('share');
- await page.waitForFunction(()=>window.HistoryEarlyWorkspace?.route()?.metric==='share'&&document.querySelector('#legend linearGradient[id^="early-vote-gradient-"]'));
+ await page.waitForFunction(()=>window.HistoryEarlyWorkspace?.route()?.metric==='share'&&document.querySelector('#legend [data-scale]'));
  assert.match(await page.locator('#legend').textContent(),/得票率/);
  assert.match(await page.locator('#legend').textContent(),/100%/);
  await page.locator('#historyMetric').selectOption('votes');
- await page.waitForFunction(()=>window.HistoryEarlyWorkspace?.route()?.metric==='votes'&&document.querySelector('#legend linearGradient[id^="early-vote-gradient-"]'));
+ await page.waitForFunction(()=>window.HistoryEarlyWorkspace?.route()?.metric==='votes'&&document.querySelector('#legend [data-scale]'));
  assert.match(await page.locator('#legend').textContent(),/得票数/);
  assert.doesNotMatch(await page.locator('#legend').textContent(),/100%/);
  await page.locator('#historyYear').selectOption('1992');

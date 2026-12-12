@@ -5,7 +5,10 @@ test('closed tallies have independent share and vote scales and a monotonic colo
  const a=W.earlyVoteLead(rows);assert.equal(a.votes,60);assert.equal(a.share,60);assert.deepEqual(a.leaders,['甲党']);
  assert.deepEqual(W.earlyVoteRange('share',[60]),{min:0,max:100});assert.deepEqual(W.earlyVoteRange('votes',[60,120]),{min:0,max:120});
  assert.notEqual(W.earlyVoteTone('#000099',60,{min:0,max:100}),W.earlyVoteTone('#000099',60,{min:0,max:120}));
- assert.equal(W.earlyVoteTone('#000099',100,{min:0,max:100}),'#000099');
+ const scale=require('../election-core.js');
+ for(const metric of ['share','votes'])for(const value of [0,1,20,60,100,null]){
+  assert.equal(W.earlyVoteTone('#000099',value,{min:0,max:100},metric),scale.band('#000099',value,0,100,metric).color);
+ }
 });
 test('missing, incomplete, mismatched or mixed ballot data never receives a quantitative color',()=>{
  assert.equal(W.earlyVoteLead(rows.slice(0,1)),null);

@@ -8,7 +8,7 @@ function predictionMarginMode(){return ['topVote','partyTop'].includes(state.pre
 function predictionMarginLabel(result){
  if(result?.marginShare===null||result?.marginShare===undefined)return '领先差距待补（尚缺次高票数据）';
  const gap=Number(result.marginShare.toFixed(2))+' 个百分点';
- return '领先差距 '+(result.marginVotes!==null&&result.marginVotes!==undefined?result.marginVotes.toLocaleString('zh-CN')+' 票 / ':'')+gap+(result.partial?'（仅按已填写候选人计算）':'');
+ return '领先差距 '+(result.marginVotes!==null&&result.marginVotes!==undefined?result.marginVotes.toLocaleString('zh-CN')+' 票 / ':'')+gap+' · '+ElectionCore.marginIntervals[ElectionCore.marginBandIndex(result.marginShare)]+(result.partial?'（仅按已填写候选人计算）':'');
 }
 function predictionIsVotes(){return ['votes','partyVotes','winnerVotes'].includes(state.predictionDisplay)||state.predictionDisplay==='candidateVote'&&state.predictionVoteMetric==='votes'}
 function predictionDisplayResult(d){
@@ -33,7 +33,7 @@ function predictionDomain(){
 }
 // The county list includes all three identities; only the geographic layer is filtered by identity.
 predictionDistricts=function(){return orderedDistricts().filter(d=>d.type===state.predictionOffice&&(!state.county||d.county===state.county))};
-predictionFill=function(f){const d=predictionDistrictFor(f);if(!d)return'#edf1e9';if(predictionUsesVoteDisplay()){const tied=predictionDistrictVoteTie(d);if(tied)return seatTiePatternFill(predictionTieColors(tied.leaders));const lead=predictionDisplayResult(d);if(!lead)return'#edf1e9';const p=predictionParty(lead.party),domain=predictionDomain();return predictionMarginMode()?ElectionCore.marginShade(p.color,lead.marginShare??0):predictionUsesGradient()?ElectionCore.shade(p.color,lead.value,domain.min,domain.max):p.color}const result=predictionSummary(d);if(result.status!=='complete')return'#edf1e9';if(state.predictionDisplay==='seats')return seatTiePatternFill(result.leadingParties.map(p=>({id:predictionParty(p.name).id,color:predictionParty(p.name).color})));return result.parties.length===1?predictionParty(result.parties[0].name).color:`url(#${predictionPatternId(d)})`};
+predictionFill=function(f){const d=predictionDistrictFor(f);if(!d)return'#edf1e9';if(predictionUsesVoteDisplay()){const tied=predictionDistrictVoteTie(d);if(tied)return seatTiePatternFill(predictionTieColors(tied.leaders));const lead=predictionDisplayResult(d);if(!lead)return'#edf1e9';const p=predictionParty(lead.party),domain=predictionDomain();return predictionMarginMode()?ElectionCore.marginShade(p.color,lead.marginShare??0):predictionUsesGradient()?ElectionCore.shade(p.color,lead.value,domain.min,domain.max,predictionIsVotes()?'votes':'share'):p.color}const result=predictionSummary(d);if(result.status!=='complete')return'#edf1e9';if(state.predictionDisplay==='seats')return seatTiePatternFill(result.leadingParties.map(p=>({id:predictionParty(p.name).id,color:predictionParty(p.name).color})));return result.parties.length===1?predictionParty(result.parties[0].name).color:`url(#${predictionPatternId(d)})`};
 predictionPartyCounts=function(){const result={},seen=new Set();for(const f of currentItems()){const d=predictionDistrictFor(f);if(!d||seen.has(d.id))continue;seen.add(d.id);if(predictionUsesVoteDisplay()){const lead=predictionDisplayResult(d);if(lead){const p=predictionParty(lead.party);result[p.id]=(result[p.id]||0)+1}continue}const s=predictionSummary(d);if(s.status==='complete')for(const row of s.parties){const p=predictionParty(row.name);result[p.id]=(result[p.id]||0)+row.seats}}return result};
 function displayOptions(){return state.predictionOffice==='council'?[['composition','预测胜负']]:[['composition','预测胜负'],['topVote','预测得票']]}
 function normalizeVoteDisplay(mode,local=false){
@@ -46,7 +46,10 @@ function normalizeVoteDisplay(mode,local=false){
 function predictionMetricLabel(record){
  if(!record)return'';
  const rate=record.share==null?'':Number(Number(record.share).toFixed(2))+'%';
- return record.votes!==null&&record.votes!==undefined?record.votes.toLocaleString('zh-CN')+' 票'+(rate?' · '+rate:''):rate;
+ const text=record.votes!==null&&record.votes!==undefined?record.votes.toLocaleString('zh-CN')+' 票'+(rate?' · '+rate:''):rate;
+ if(!predictionUsesGradient()||predictionMarginMode()||!Number.isFinite(record.value))return text;
+ const domain=predictionDomain();
+ return text+' · '+ElectionCore.band('#147d68',record.value,domain.min,domain.max,predictionIsVotes()?'votes':'share').label;
 }
 predictionLegendCaption=function(){
  const names=Object.fromEntries(displayOptions()),selected=state.predictionDisplay==='candidateVote'?candidateById.get(state.localDisplayCandidate):null;

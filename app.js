@@ -149,7 +149,7 @@ const MAP_STATUS_STYLES=Object.freeze({
  missing:{label:'暂无已核实资料',fill:'url(#map-missing-hatch)'},
  unresolved:{label:'历史边界未能匹配',fill:'url(#map-boundary-hatch)'},
  unselected:{label:'暂无指定对象得票',fill:'#edf1e9'},
- 'no-seat':{label:'指定政党零席',fill:'#fff'},
+ 'no-seat':{label:'指定政党零席',fill:'#f5f2e8'},
  'zero-votes':{label:'已收录零票（得票率不适用）',fill:'#f5ecda'},
  'partial-seats':{label:'当选席次待核',fill:'#d5ddd7'},
  'no-election':{label:'无该类型选举',fill:'#ffffff'},
@@ -177,7 +177,7 @@ function noTownshipElection(f){
  return !ids.has(f.county+'/'+f.id);
 }
 
-let fillColor=f=>{if(noTownshipElection(f))return NO_TOWNSHIP_ELECTION_COLOR;if(freeCountyOverview())return freeCountyColor(f.county);if(councilCountyOverview()&&state.fillMode==='prediction')return councilCountyFill(f.county);if(townshipCountyOverview()&&state.fillMode==='prediction')return townshipCountyFill(f.county||f.name);if(state.fillMode==='prediction'&&typeof predictionFill==='function')return predictionFill(f);if(state.fillMode!=='gradient')return paletteById(featureFillId(f))?.color||UNPAINTED_MAP_COLOR;const r=regionResult(f);if(r.status==='tie')return seatTiePatternFill(freeVoteTieColors(r.leaders));if(r.status!=='winner')return'#edf1e9';const p=paletteById(r.leader.partyId),d=gradientDomain();return p?ElectionCore.shade(p.color,r.value,d.min,d.max):'#edf1e9'};
+let fillColor=f=>{if(noTownshipElection(f))return NO_TOWNSHIP_ELECTION_COLOR;if(freeCountyOverview())return freeCountyColor(f.county);if(councilCountyOverview()&&state.fillMode==='prediction')return councilCountyFill(f.county);if(townshipCountyOverview()&&state.fillMode==='prediction')return townshipCountyFill(f.county||f.name);if(state.fillMode==='prediction'&&typeof predictionFill==='function')return predictionFill(f);if(state.fillMode!=='gradient')return paletteById(featureFillId(f))?.color||UNPAINTED_MAP_COLOR;const r=regionResult(f);if(r.status==='tie')return seatTiePatternFill(freeVoteTieColors(r.leaders));if(r.status!=='winner')return'#edf1e9';const p=paletteById(r.leader.partyId),d=gradientDomain();return p?ElectionCore.shade(p.color,r.value,d.min,d.max,state.gradient.metric):'#edf1e9'};
 function counts(){if(freeCountyOverview())return freeOverviewCounts('');if(state.fillMode==='prediction'&&typeof predictionPartyCounts==='function')return predictionPartyCounts();const c={};currentItems().filter(f=>!noTownshipElection(f)).forEach(f=>{const r=state.fillMode==='gradient'?regionResult(f):null,id=r?.status==='winner'?r.leader.partyId:state.fillMode==='solid'?featureFillId(f):null;if(id)c[id]=(c[id]||0)+1});return c}
 function syncCountyChoices(){
  const el=$('county');if(!el||!data?.counties)return;
@@ -3092,7 +3092,7 @@ function regionDetail(f){
  if(state.fillMode==='prediction'&&typeof predictionRegionDetail==='function')return predictionRegionDetail(f);
  if(state.fillMode!=='gradient')return paletteById(featureFillId(f))?.name||'未填色';
  const r=regionResult(f);if(r.status!=='winner')return r.message;
- const p=paletteById(r.leader.partyId);return(state.gradient.groupBy==='party'?p?.name:r.leader.name+' · '+p?.name)+' · '+metricText(r.value);
+ const p=paletteById(r.leader.partyId);return(state.gradient.groupBy==='party'?p?.name:r.leader.name+' · '+p?.name)+' · '+metricText(r.value)+' · '+ElectionCore.band(p?.color,r.value,gradientDomain().min,gradientDomain().max,state.gradient.metric).label;
 }
 function shownLabel(f){if(typeof f.mapLabelText==='string')return f.mapLabelText;if(f.name===f.county)return f.name;if(f.parentDistrictId||f.legislativeTown)return f.name;const identity=identityPanelsActive()?featureElectorate(f):activeElectorate();if(['council','legislative'].includes(state.level)&&identity!=='regional')return state.county?f.name:f.county==='\u5168\u56fd'?f.name:f.county+f.name.replace(/^第/, '第');if(state.level==='legislative'&&data.legislative.filter(x=>x.county===f.county).length===1)return f.county;return !state.county&&['council','legislative'].includes(state.level)?f.county+f.number:f.name}
 function legendReserveEntries(){return legendEntries()}
@@ -3227,22 +3227,8 @@ function drawLegend(group,spec,interactive=false){
     text.textContent=labels[i];g.append(text);
    }
   }else{
-   const id='gradient-'+row.p.id.replace(/[^a-z0-9_-]/gi,'_'),defs=svgEl('defs'),grad=svgEl('linearGradient',{id,x1:'0%',x2:'100%',y1:'0%',y2:'0%'});
-   // Sample the exact nonlinear map color scale instead of linearly blending its endpoints.
-   for(let step=0;step<=10;step++){
-    const fraction=step/10,value=domain.min+(domain.max-domain.min)*fraction;
-    grad.append(svgEl('stop',{offset:(fraction*100)+'%','stop-color':ElectionCore.shade(row.p.color,value,domain.min,domain.max)}));
-   }
-   defs.append(grad);
-   g.append(defs,svgEl('rect',{x:x+18,y:gy,width:barWidth,height:barHeight,rx:4,fill:`url(#${id})`,'data-gradient-bar':row.p.id}));
-   const voteMetric=state.fillMode==='prediction'?predictionIsVotes():state.gradient.metric==='votes';
-   const stops=voteMetric?[0,.5,1]:[0,.25,.5,.75,1];
-   for(const fraction of stops){
-    const value=domain.min+(domain.max-domain.min)*fraction,tx=x+18+barWidth*fraction;
-    if(fraction>0&&fraction<1)g.append(svgEl('line',{x1:tx,x2:tx,y1:gy+1,y2:gy+barHeight-1,stroke:'#526355','stroke-width':1,opacity:.33}));
-    const label=svgEl('text',{x:tx,y:gy+m.font*2.55,'font-size':m.font*.72,fill:'#597467','text-anchor':fraction===0?'start':fraction===1?'end':'middle'});
-    label.textContent=metricText(value);g.append(label);
-   }
+   const kind=state.fillMode==='prediction'?(predictionIsVotes()?'votes':'share'):state.gradient.metric;
+   ElectionCore.drawBands(svgEl,g,row.p.color,domain,kind,x+18,gy,barWidth,barHeight,m.font,{'data-gradient-bar':row.p.id});
   }}
   if(interactive&&state.fillMode==='solid'){g.setAttribute('role','button');g.setAttribute('tabindex','0');g.setAttribute('aria-label','选择'+row.p.name+'画笔');g.style.cursor='pointer';g.onclick=()=>setBrush(row.p.id);g.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();setBrush(row.p.id)}}}group.append(g);rowY+=row.height;
  }
@@ -3271,7 +3257,7 @@ function syncElectionControls(){
  if(select.options.length!==options.length||options.some(([id,label],i)=>select.options[i].value!==id||select.options[i].textContent!==label)){
   select.replaceChildren(...options.map(([id,label])=>new Option(label,id)));if(options.some(([id])=>id===previous))select.value=previous;
  }
- const usable=items.filter(f=>regionResult(f).status==='winner').length;$('dataCoverage').textContent=`当前视图 ${usable} / ${items.length} 个区域有可用渐变数据`;
+ const usable=items.filter(f=>regionResult(f).status==='winner').length;$('dataCoverage').textContent=`当前视图 ${usable} / ${items.length} 个区域有可用分级数据`;
 }
 let editRegionId='',editRegionLevel='',voteDraft=[];
 function draftRecord(){
