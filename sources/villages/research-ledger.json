@@ -1118,6 +1118,51 @@
         "2012 连江原始票表",
         "当届村界及跨年对应"
       ]
+    },
+    {
+      "id": "village-miaoli-hualien-intake-20261213",
+      "branch": "data/village-miaoli-hualien-intake-20261213",
+      "owner": "主 Chat",
+      "claimedAt": "2026-12-13",
+      "scope": "2026 苗栗平地与山地议员、2014 花莲县长正式分片",
+      "state": "generated_audited_pending_pr",
+      "evidencePRs": [
+        729,
+        731,
+        738,
+        740,
+        752
+      ],
+      "sourceUnits": 600,
+      "individualVillages": 529,
+      "combinedUnits": 39,
+      "unresolvedUnits": 32,
+      "candidateVoteCells": 1908,
+      "explicitStationMappings": 929,
+      "exactBoundaryIncrement": 0,
+      "sourceReview": {
+        "cec": {
+          "status": "record",
+          "report": "reports/village-miaoli-hualien-intake.json"
+        },
+        "nccu": {
+          "status": "unchecked"
+        },
+        "taiwanvotes": {
+          "status": "unchecked"
+        }
+      },
+      "validation": {
+        "sourceReconciliation": "11455 independent comparisons; 440 intake parent checks",
+        "audit": "14 datasets, 72371 units, 463617 vote cells, 0 errors",
+        "node": "16 village core tests passed",
+        "run": 48996692672
+      },
+      "remaining": [
+        "苗栗后龙0253/0258山地范围、交叠部分村里",
+        "正式村里编码、当届准确边界与独立第三源",
+        "2026其余县市、2022议员与乡镇、2014花莲议员"
+      ]
     }
   ]
 }
