@@ -478,10 +478,20 @@ test('Village 2026 general returns use distinct contests and never substitute re
  assert.equal(await p.locator('#villageDistrictFilter option').count(),7);
  await p.selectOption('#villageDistrictFilter','01');
  assert.ok(await p.locator('#villageMap path[data-unit]').count()<277);
- for(const value of ['plains','mountain']){
+ for(const [value,singles,merged,partial] of [['plains',184,21,7],['mountain',168,18,25]]){
   await p.selectOption('#villageBallot',value);
-  await p.getByText('该年份／选举类别的村里资料尚未收录或核实。',{exact:false}).waitFor();
-  assert.equal(await p.locator('#villageMap').count(),0);
+  await p.waitForFunction(b=>window.HistoryVillages.getData()?.d.ballot===b,value);
+  assert.deepEqual(await p.evaluate(()=>{
+   const {units,features}=HistoryVillages.getData();
+   return [...['village','combined','unresolved'].map(k=>units.filter(u=>u.unitType===k).length),
+    units.some(u=>u.unitType==='unresolved'&&features.has(u.id))];
+  }),[singles,merged,partial,false]);
+ }
+ const missing=await page(t,route('council',2026,'云林县'));
+ for(const value of ['plains','mountain']){
+  await missing.selectOption('#villageBallot',value);
+  await missing.getByText('该年份／选举类别的村里资料尚未收录或核实。',{exact:false}).waitFor();
+  assert.equal(await missing.locator('#villageMap').count(),0);
  }
  await p.selectOption('#villageBallot','regional');
  await p.locator('#villageMap').waitFor();
