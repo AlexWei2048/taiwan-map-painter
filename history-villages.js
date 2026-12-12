@@ -39,13 +39,10 @@ async function geometry(parts){const out=[];for(const n of parts){if(!geometryCa
 async function load(){const run=++request;pending=true;error='';draw();try{
  await getManifest();if(run!==request)return;const d=dataset();if(!d){loaded=null;pending=false;draw();return}
  const entries=d.counties.filter(c=>!context.county||c.name===context.county);if(!entries.length){loaded=null;pending=false;draw();return}const shards=await Promise.all(entries.map(shard));
- const registry=await json('assets/village-geography.json?v=20261212-v1');
+ const registry=await json('assets/village-geography.json?v=20261212-reference2');
  const parts=[...new Set(entries.flatMap(c=>registry.reference.countyParts[c.code]||[]))],features=await geometry(parts);
  if(run!==request)return;
- const candidates=new Map(shards.flatMap(s=>s.candidates.map(c=>[c.id,c]))),units=shards.flatMap(s=>s.units),byName=new Map();
- for(const f of features){const k=[f.county,f.town,C.referenceName(f.name)].join('|');if(!byName.has(k))byName.set(k,[]);byName.get(k).push(f)}
- const counts=new Map();for(const u of units){const k=[u.county,u.town,u.name].join('|');counts.set(k,(counts.get(k)||0)+1)}
- const matches=new Map();for(const u of units){if(counts.get([u.county,u.town,u.name].join('|'))!==1)continue;const m=C.referenceMatch(u,byName.get([u.county,u.town,u.name].join('|'))||[]);if(m)matches.set(u.id,m.feature)}
+ const candidates=new Map(shards.flatMap(s=>s.candidates.map(c=>[c.id,c]))),units=shards.flatMap(s=>s.units),matches=C.referenceMatches(units,features);
  loaded={d,shards,candidates,units,matches,registry};pending=false;
  if(state.candidate&&!candidates.has(state.candidate))state.candidate='';
  if(state.party&&![...candidates.values()].some(c=>c.party===state.party))state.party='';

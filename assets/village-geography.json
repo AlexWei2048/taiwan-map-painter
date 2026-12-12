@@ -1,1 +1,373 @@
-{"schemaVersion":1,"reference":{"version":"nlsc-2026-11-26","date":"2026-11-26","status":"reference","source":"assets/map-villages-current.json","countyParts":{"09007":[5],"09020":[5],"10002":[3],"10004":[4],"10005":[5],"10007":[3],"10008":[1],"10009":[1],"10010":[2],"10013":[3],"10014":[1],"10015":[5],"10016":[5],"10017":[2,3],"10018":[4],"10020":[2],"63000":[1,2],"64000":[5],"65000":[3,4],"66000":[1],"67000":[2],"68000":[4,5]},"warning":"仅参考定位；名称/隶属相符不证明历史边界相同；不推导跨年可比性。"},"versions":[],"relations":[],"historicalSourceDiscovery":{"url":"https://data.gov.tw/dataset/130549","availableSince":2017,"downloadAttempt":{"url":"https://www.land.moi.gov.tw/chhtml/DownloadGovDoc?gdid=531&gsno=Z2371J","access":"unavailable","httpStatus":503,"checkedAt":"2026-12-12"},"status":"pending","additionalAttempts":[{"url":"https://www.land.moi.gov.tw/chhtml/DownloadGovDoc?gdid=530&gsno=TWMT3E","status":"unavailable","error":"HTTPSConnectionPool(host='www.land.moi.gov.tw', port=443): Read timed out. (read timeout=10)","checkedAt":"2026-12-12","access":"unavailable"},{"url":"https://www.land.moi.gov.tw/chhtml/DownloadGovDoc?gdid=528&gsno=T62AK6","status":"unavailable","error":"HTTPSConnectionPool(host='www.land.moi.gov.tw', port=443): Read timed out. (read timeout=10)","checkedAt":"2026-12-12","access":"unavailable"}]},"administrativeEvents":[{"id":"ntpc-2026-07-01-borough-reorganization","type":"split_and_boundary_adjustment","county":"新北市","effectiveFrom":"2026-07-01","announcementDate":"2025-12-01","reviewer":"主 Chat / Codex","reviewedAt":"2026-12-12","evidence":{"url":"https://web.law.ntpc.gov.tw/Scripts/PrintFLAWDOC03.aspx?ecase=%E6%96%B0%E5%8C%97%E5%BA%9C%E6%B0%91%E8%A1%8C&ecode=D00200&eno=1142385216&rtype=E","file":"sources/villages/raw/2026/new-taipei-boundary-announcement.html.gz","sha256":"0208aea5e64f4dcc8af0ca345ec880d18c54a5177b6182df4488eafe78509b27","locator":"新北府民行字第1142385216號；公報114年冬字第11期第13頁","access":"record"},"newVillages":{"林口區":{"新林里":["南勢里"],"力行里":["南勢里"],"頭湖里":["湖南里"],"文湖里":["湖南里"]},"淡水區":{"新崁里":["崁頂里"],"新市里":["崁頂里"]},"五股區":{"芳洲里":["成泰里","成功里"]}},"boundaryAdjustments":{"板橋區":[["懷翠里","福翠里"]],"三重區":[["五谷里","德厚里"]],"淡水區":[["沙崙里","油車里"],["新市里","新春里"]]},"verification":"official_text_and_2026_election_roster_verified","geometryStatus":"not_certified","comparability":"not_directly_comparable_without_verified_common_geometry","note":"公告核实新增7里及8里界调整，未据名称反推村里代码、边界或历史选票；不能直接接续2024曲线。"}]}
+{
+  "schemaVersion": 1,
+  "reference": {
+    "version": "nlsc-2026-11-26",
+    "date": "2026-11-26",
+    "status": "reference",
+    "source": "assets/map-villages-current.json",
+    "countyParts": {
+      "10002": [
+        3
+      ],
+      "10004": [
+        4
+      ],
+      "10005": [
+        5
+      ],
+      "10007": [
+        3
+      ],
+      "10008": [
+        1
+      ],
+      "10009": [
+        1
+      ],
+      "10010": [
+        2
+      ],
+      "10013": [
+        3
+      ],
+      "10014": [
+        1
+      ],
+      "10015": [
+        5
+      ],
+      "10016": [
+        5
+      ],
+      "10017": [
+        2,
+        3
+      ],
+      "10018": [
+        4
+      ],
+      "10020": [
+        2
+      ],
+      "63000": [
+        1,
+        2
+      ],
+      "64000": [
+        5
+      ],
+      "65000": [
+        3,
+        4
+      ],
+      "66000": [
+        1
+      ],
+      "67000": [
+        2
+      ],
+      "68000": [
+        4,
+        5
+      ],
+      "09007": [
+        5
+      ],
+      "09020": [
+        5
+      ]
+    },
+    "warning": "仅参考定位；名称/隶属相符不证明历史边界相同；不推导跨年可比性。"
+  },
+  "versions": [],
+  "relations": [],
+  "historicalSourceDiscovery": {
+    "url": "https://data.gov.tw/dataset/130549",
+    "availableSince": 2017,
+    "downloadAttempt": {
+      "url": "https://www.land.moi.gov.tw/chhtml/DownloadGovDoc?gdid=531&gsno=Z2371J",
+      "access": "unavailable",
+      "httpStatus": 503,
+      "checkedAt": "2026-12-12"
+    },
+    "status": "pending",
+    "additionalAttempts": [
+      {
+        "url": "https://www.land.moi.gov.tw/chhtml/DownloadGovDoc?gdid=530&gsno=TWMT3E",
+        "status": "unavailable",
+        "error": "HTTPSConnectionPool(host='www.land.moi.gov.tw', port=443): Read timed out. (read timeout=10)",
+        "checkedAt": "2026-12-12",
+        "access": "unavailable"
+      },
+      {
+        "url": "https://www.land.moi.gov.tw/chhtml/DownloadGovDoc?gdid=528&gsno=T62AK6",
+        "status": "unavailable",
+        "error": "HTTPSConnectionPool(host='www.land.moi.gov.tw', port=443): Read timed out. (read timeout=10)",
+        "checkedAt": "2026-12-12",
+        "access": "unavailable"
+      },
+      {
+        "url": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/16ACD8E3-6A33-4245-95B7-16819EE74DD0/resource/F9B46555-ABB3-4BEF-AD32-1F7717E24207/download",
+        "version": "2023-09-28",
+        "checkedAt": "2026-12-12",
+        "status": "unavailable",
+        "error": "DNS failure in current Chat container; web download inaccessible"
+      },
+      {
+        "url": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/16ACD8E3-6A33-4245-95B7-16819EE74DD0/resource/BA94E40E-F4DD-483B-9BD1-A87D3369F6A7/download",
+        "version": "2024-09-28",
+        "checkedAt": "2026-12-12",
+        "status": "unavailable",
+        "error": "web download inaccessible"
+      }
+    ]
+  },
+  "administrativeEvents": [
+    {
+      "id": "ntpc-2026-07-01-borough-reorganization",
+      "type": "split_and_boundary_adjustment",
+      "county": "新北市",
+      "effectiveFrom": "2026-07-01",
+      "announcementDate": "2025-12-01",
+      "reviewer": "主 Chat / Codex",
+      "reviewedAt": "2026-12-12",
+      "evidence": {
+        "url": "https://web.law.ntpc.gov.tw/Scripts/PrintFLAWDOC03.aspx?ecase=%E6%96%B0%E5%8C%97%E5%BA%9C%E6%B0%91%E8%A1%8C&ecode=D00200&eno=1142385216&rtype=E",
+        "file": "sources/villages/raw/2026/new-taipei-boundary-announcement.html.gz",
+        "sha256": "0208aea5e64f4dcc8af0ca345ec880d18c54a5177b6182df4488eafe78509b27",
+        "locator": "新北府民行字第1142385216號；公報114年冬字第11期第13頁",
+        "access": "record"
+      },
+      "newVillages": {
+        "林口區": {
+          "新林里": [
+            "南勢里"
+          ],
+          "力行里": [
+            "南勢里"
+          ],
+          "頭湖里": [
+            "湖南里"
+          ],
+          "文湖里": [
+            "湖南里"
+          ]
+        },
+        "淡水區": {
+          "新崁里": [
+            "崁頂里"
+          ],
+          "新市里": [
+            "崁頂里"
+          ]
+        },
+        "五股區": {
+          "芳洲里": [
+            "成泰里",
+            "成功里"
+          ]
+        }
+      },
+      "boundaryAdjustments": {
+        "板橋區": [
+          [
+            "懷翠里",
+            "福翠里"
+          ]
+        ],
+        "三重區": [
+          [
+            "五谷里",
+            "德厚里"
+          ]
+        ],
+        "淡水區": [
+          [
+            "沙崙里",
+            "油車里"
+          ],
+          [
+            "新市里",
+            "新春里"
+          ]
+        ]
+      },
+      "verification": "official_text_and_2026_election_roster_verified",
+      "geometryStatus": "not_certified",
+      "comparability": "not_directly_comparable_without_verified_common_geometry",
+      "note": "公告核实新增7里及8里界调整，未据名称反推村里代码、边界或历史选票；不能直接接续2024曲线。"
+    },
+    {
+      "id": "kaohsiung-2026-07-01-reorganization",
+      "county": "高雄市",
+      "effectiveFrom": "2026-07-01",
+      "verification": "official_announcement_and_current_roster",
+      "geometryStatus": "not_certified",
+      "comparability": "not_directly_comparable_without_verified_common_geometry",
+      "evidence": {
+        "url": "https://niaosong.kcg.gov.tw/News_Content.aspx?n=B376A2B3ECC93463&s=0E891058AB9D996B&sms=881849176A3B3FC1",
+        "corroboration": "https://news.cts.com.tw/cna/local/202512/202512242547133.html"
+      },
+      "changes": [
+        [
+          "盐埕区",
+          [
+            "慈爱里",
+            "博爱里"
+          ],
+          [
+            "北端里"
+          ]
+        ],
+        [
+          "鼓山区",
+          [
+            "龙水里"
+          ],
+          [
+            "南美术馆里",
+            "北美术馆里"
+          ]
+        ],
+        [
+          "左营区",
+          [
+            "祥和里",
+            "屏山里"
+          ],
+          [
+            "屏山里"
+          ]
+        ],
+        [
+          "左营区",
+          [
+            "圣西里",
+            "圣南里"
+          ],
+          [
+            "崇圣里"
+          ]
+        ],
+        [
+          "左营区",
+          [
+            "廍北里",
+            "廍南里"
+          ],
+          [
+            "廍后里"
+          ]
+        ],
+        [
+          "左营区",
+          [
+            "中南里",
+            "中北里"
+          ],
+          [
+            "中北里"
+          ]
+        ],
+        [
+          "楠梓区",
+          [
+            "宏毅里",
+            "宏南里"
+          ],
+          [
+            "宏毅里"
+          ]
+        ],
+        [
+          "凤山区",
+          [
+            "县口里",
+            "成功里"
+          ],
+          [
+            "成功里"
+          ]
+        ]
+      ],
+      "note": "仅记录已核实与缺口有关的调整；非完整全市异动清单，不以现行几何回填旧村里。"
+    },
+    {
+      "id": "zhuangwei-2025-12-01-reorganization",
+      "county": "宜兰县",
+      "effectiveFrom": "2025-12-01",
+      "verification": "official_notice_and_research_handoff",
+      "geometryStatus": "not_certified",
+      "comparability": "not_directly_comparable_without_verified_common_geometry",
+      "evidence": {
+        "url": "https://www.civil.taichung.gov.tw/21804/21807/21825/3130776",
+        "researchPR": 690,
+        "notice": "壯鄉民字第1140005436號"
+      },
+      "changes": [
+        [
+          "壮围乡",
+          [
+            "忠孝村"
+          ],
+          [
+            "壮六村",
+            "顺和村"
+          ]
+        ],
+        [
+          "壮围乡",
+          [
+            "美城村"
+          ],
+          [
+            "美城村",
+            "美间村"
+          ]
+        ]
+      ],
+      "partialTransfers": [
+        [
+          "复兴村",
+          "壮六村"
+        ],
+        [
+          "过岭村",
+          "顺和村"
+        ],
+        [
+          "功劳村",
+          "顺和村"
+        ],
+        [
+          "古亭村",
+          "美城村"
+        ]
+      ]
+    },
+    {
+      "id": "guantian-2026-04-30-split",
+      "county": "台南市",
+      "effectiveFrom": "2026-04-30",
+      "verification": "official_notice_and_research_handoff",
+      "geometryStatus": "not_certified",
+      "comparability": "not_directly_comparable_without_verified_common_geometry",
+      "evidence": {
+        "url": "https://guantian.tainan.gov.tw/News_Content.aspx?n=9055&s=8812466",
+        "researchPR": 691
+      },
+      "changes": [
+        [
+          "官田区",
+          [
+            "东西庄里"
+          ],
+          [
+            "东庄里",
+            "西庄里"
+          ]
+        ]
+      ]
+    }
+  ]
+}

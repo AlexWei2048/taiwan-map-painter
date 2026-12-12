@@ -21,3 +21,15 @@ test('Village trend points omit absent denominators but retain actual zero share
  assert.deepEqual(C.trendPoints(h,'甲'),[{index:0,year:2016,share:10},{index:2,year:2024,share:0}]);
  assert.deepEqual(C.trendPoints(h,'乙'),[]);
 });
+
+test('Explicit reference aliases require both original labels, code and scope; collisions stay unmatched',()=>{
+ const u={id:'a',unitType:'village',sourceCode:'100091800016',county:'云林县',town:'四湖乡',name:'萡子村'},f={id:'10009180016',county:'云林县',town:'四湖乡',name:'[萡]子村'};
+ assert.equal(C.referenceMatches([u],[f]).get('a'),f);
+ assert.equal(C.referenceMatch(u,[f]).comparable,false);
+ assert.equal(C.referenceMatches([{...u,sourceCode:null}],[f]).size,0);
+ assert.equal(C.referenceMatches([{...u,sourceCode:'wrong'}],[f]).size,0);
+ assert.equal(C.referenceMatches([u,{...u,id:'b',name:'[萡]子村'}],[f]).size,0);
+ assert.equal(C.referenceMatches([u,{...u,id:'b'}],[f]).size,0);
+ assert.equal(C.referenceMatches([u],[f,{...f,id:'other',name:'萡子村'}]).size,0);
+ assert.equal(C.referenceMatches([{...u,unitType:'combined'}],[f]).size,0);
+});
