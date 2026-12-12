@@ -60,8 +60,10 @@ function reconcile(s){
   const key=localContest?u.contestId:localMayor?u.town:u.id.split(':').slice(0,4).join(':');
   if(!groups.has(key))groups.set(key,[]);
   groups.get(key).push(u);
-  if(u.sourceGrain==='explicit_station_village_mapping'){
-   if(!u.stationIds?.length||!u.stationIds.every((id,i)=>u.sourceRows?.[i]>0||u.stationEvidence?.some(e=>e.id===id&&e.mappingSheetRow>0)))
+  if(u.sourceGrain==='explicit_station_village_mapping'||u.stationMappingPRs){
+   if(!u.stationIds?.length||!u.stationIds.every((id,i)=>u.sourceRows?.[i]>0||u.stationEvidence?.some(e=>e.id===id&&(e.mappingSheetRow>0||
+    (s.year===2026&&s.countyCode==='65000'&&[675,676,677,678].includes(e.sourcePR)&&
+     Array.isArray(e.pages)&&e.pages.length&&e.pages.every(p=>Number.isInteger(p)&&p>0))))))
     issues.push({scope:u.id,field:'station_mapping_evidence',state:'unknown'});
    for(const id of u.stationIds||[]){
     if(seen.has(id))issues.push({scope:u.id,field:'duplicate_station',id,state:'conflict'});
@@ -82,7 +84,15 @@ function reconcile(s){
     issues.push({scope:u.id,field:'candidate_roster',state:'conflict'});
    record(c.contest_id,units,c,Object.fromEntries(roster.map(r=>[r.ballot_number,r.votes])));
    if(s.office!=='council')continue;
-   const split=parent.rows.filter(r=>r.level==='town'&&official.has(r.candidateId));
+   const towns=new Map(units.map(u=>[u.townOfficial,u.town]));
+   const split=parent.rows.filter(r=>r.level==='town'&&official.has(r.candidateId)).map(r=>({...r,town:towns.get(r.town)||r.town}));
+   if(s.countyCode==='65000'){
+    const profiles=read('sources/history-council-town-profiles-2026-new-taipei.json',p=>JSON.parse(fs.readFileSync(p)));
+    const rows=profiles.contests.find(r=>r.contest_id===c.contest_id)?.town_profiles||[];
+    for(const town of new Set([...towns.keys(),...rows.map(r=>r.town)])){
+     record(c.contest_id+':'+town,units.filter(u=>u.townOfficial===town),rows.find(r=>r.town===town));
+    }
+   }
    for(const town of new Set([...units.map(u=>u.town),...split.map(r=>r.town)])){
     const local=units.filter(u=>u.town===town);
     const rows=split.filter(r=>r.town===town);

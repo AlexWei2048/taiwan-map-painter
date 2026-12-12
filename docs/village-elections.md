@@ -149,3 +149,11 @@ python scripts/build_village_2026_precincts.py
 python tests/test_village_precincts_2026.py
 node scripts/audit_village_elections.cjs
 ```
+
+## 2026-11-28 新北和金门分票种核对
+
+[证据索引](../sources/villages/2026-ntp-km-evidence.json)与[验收明细](../reports/village-2026-ntp-km.json)记录资料版本和上级核对数。运行 `python scripts/build_village_2026_ntp_km.py` 可单独重建。旧入口会接续重建本批次。
+
+新北市表 3 逐所原始票与表 4 逐里或合并单元逐项对账，含乌来七所。平地及山地议员票按原印范围保留，个别里同时出现在单列行及合并行，单列部分使用 `unresolved` 和 `single_line_also_in_merged_scope`，保留票数并参加选区对账，不作为整里着色。金门县按当届选票、乡镇、选区及所号核对。每个所号的原始页与映射依据见 `stationEvidence`。同一所号跨票种单独计数。
+
+TaiwanVotes 四份 CSV 的共同覆盖字段逐格相符。新北第 12、13 选区不在该区域票 CSV 内，按官方原件及上级票表核验，保留独立来源复核任务。政大当次目录止于 2024。未用本批次推断任何跨年几何同一关系。

@@ -35,21 +35,21 @@ function reviewedStatus(s,review,status){
 }
 function evaluate(s,total,tasks,errors,review){
  const parent=reconcile(s);
- const applicable=s.units.filter(u=>u.sourceGrain==='explicit_station_village_mapping');
+ const applicable=s.units.filter(u=>u.sourceGrain==='explicit_station_village_mapping'||u.stationMappingPRs);
  const stations=applicable.flatMap(u=>u.stationIds||[]);
  const issues=total.issues.filter(i=>i.county===s.county);
  const conflict=parent.issues.some(i=>i.state==='conflict')||s.units.some(u=>u.verification==='conflict')||
   Object.values(s.verification||{}).some(o=>o?.status==='conflict');
  const validation=errors.some(e=>e.file===s.file);
  const pending=parent.issues.length>0;
- const n=s.units.length,combined=s.units.filter(u=>u.unitType!=='village').length;
+ const n=s.units.length,combined=s.units.filter(u=>u.unitType==='combined').length,unresolved=s.units.filter(u=>u.unitType==='unresolved').length;
  const missingCodes=s.units.filter(u=>!u.sourceCode).length;
- let state=validation||conflict?'conflict':!n?'missing':combined||missingCodes?'partial':'partial_verified';
+ let state=validation||conflict?'conflict':!n?'missing':combined||unresolved||missingCodes?'partial':'partial_verified';
  const status=all('unknown');
  const source=Object.fromEntries(['nccu','taiwanvotes','cec'].map(k=>[k,s.verification?.[k]?.status||'unchecked']));
  const hasEvidence=s.provenance?.some(f=>f.url&&(f.sha256||f.file));
- status.votes=status.statistics=validation?'conflict':!n?'missing':combined?'partial':'partial_verified';
- status.roster=missingCodes||combined?'partial':'unknown';
+ status.votes=status.statistics=validation?'conflict':!n?'missing':combined||unresolved?'partial':'partial_verified';
+ status.roster=missingCodes||combined||unresolved?'partial':'unknown';
  status.parents=conflict?'conflict':pending||!parent.checks?'unknown':'partial_verified';
  status.mapping=stations.length?parent.issues.some(i=>i.field==='duplicate_station')?'conflict':
   parent.issues.some(i=>i.field==='station_mapping_evidence')?'unknown':'partial_verified':'unknown';
@@ -69,7 +69,7 @@ function evaluate(s,total,tasks,errors,review){
   if(conflict||validation)t.fields.push('conflict_review');
  }
  return {date:s.electionDate,county:s.county,countyCode:s.countyCode,file:s.file,state,status,source,
-  units:n,combined,cells:s.units.reduce((a,u)=>a+u.votes.length,0),missingCodes,
+  units:n,combined,unresolved,cells:s.units.reduce((a,u)=>a+u.votes.length,0),missingCodes,
   matched:n-issues.filter(i=>!i.fields.includes('official_village_code')).length,
   stations:stations.length,checks:parent.checks,parentIssues:parent.issues,
   expectedVillages,exactBoundaries:status.boundary==='recorded'?n:0,comparable:status.comparison==='recorded'?n:0};
@@ -130,7 +130,7 @@ function publish(read,save,report,tasks,recorded,summary){
  }
  const index={schemaVersion:2,dimensions,labels,policy:'evidence_based',parentCoreUnchanged:true,
   summary:{regular:counts(regular),byElection:counts(special),parentChecks:sum('checks'),mappedStations:sum('stations'),
-   referenceMatches:sum('matched'),combinedReferences:sum('combinedReferences'),officialCodesMissing:sum('missingCodes'),combined:sum('combined'),
+   referenceMatches:sum('matched'),combinedReferences:sum('combinedReferences'),officialCodesMissing:sum('missingCodes'),combined:sum('combined'),unresolved:sum('unresolved'),
    storedScopes:recorded.length,errors:report.errors.length},
   regular,byElection:special};
  const link='reports/village-evaluation.json';
@@ -140,7 +140,7 @@ function publish(read,save,report,tasks,recorded,summary){
  save('reports/village-backfill-queue.json',{schemaVersion:2,scope:report.scope,nature:'regular',evaluation:link,taskCount:tasks.length,discoveryCount:discovery.length,tasks,discovery},true);
  save('reports/village-by-election-queue.json',{schemaVersion:2,nature:'by-election',catalog:'partial',evaluation:link,taskCount:byTasks.length,tasks:byTasks},true);
  summary.push('','## 分项核验与范围发现','',
-  '已收录 '+recorded.length+' 个县市票种批次。重新计算上级小计 '+sum('checks')+' 项，已存投开票所与统计单元对应 '+sum('stations')+' 条（按票种计）。原表合并单元 '+sum('combined')+' 个。原表未列村里代码 '+sum('missingCodes')+' 个。异常 '+report.errors.length+' 项。','',
+  '已收录 '+recorded.length+' 个县市票种批次。重新计算上级小计 '+sum('checks')+' 项，已存投开票所与统计单元对应 '+sum('stations')+' 条（按票种计）。原表合并单元 '+sum('combined')+' 个，范围待确认单元 '+sum('unresolved')+' 个。原表未列村里代码 '+sum('missingCodes')+' 个。异常 '+report.errors.length+' 项。','',
   '可按原表成员整组显示的合并单元 '+sum('combinedReferences')+' 个。单独计数，不计入单村里参考匹配、当届准确边界或数据补齐。','',
   '定期乡镇及分票种复核任务 '+tasks.length+' 项，另有 '+discovery.length+' 项届次范围发现。补选按独立场次列出 '+special.length+' 项。目录尚未穷尽，三项均不是缺失村里数。','',
   '[分项评价](village-evaluation.json) · [定期任务](village-backfill-queue.json) · [补选任务](village-by-election-queue.json) · [口径与操作](../docs/village-elections.md)');
