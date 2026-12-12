@@ -7,7 +7,7 @@
  function villageContext(){return {office:presidentialMode?presidentialOffice:legislativeMode?legislativeOffice:kind,year:presidentialMode?presidentialYear:legislativeMode?legislativeYear:localYear,county,ballot:legislativeMode?legislativeBallot:'regional'}}
  function syncVillageLevel(){const select=el('historyScale');if(![...select.options].some(o=>o.value==='village'))select.add(new Option('村里','village'));select.disabled=false;if(villageLayerRequested)select.value='village'}
  function renderVillageLayer(){syncHistoryControls();syncVillageLevel();el('scopeTitle').textContent=yearLabel()+' '+officeTitle()+' · '+(county||'全部地区')+' · 村里';el('historyFocusBox').hidden=true;window.HistoryVillages.render({...villageContext(),referenceCounties:data.counties,referenceTowns:data.towns})}
- function setVillageRange({county:nextCounty='',town='',unit=''}={}){if(!active||!villageLayerRequested)return false;county=nextCounty;legislativeFocus='';townFocus='';window.HistoryVillages.setRange(town,unit);el('historyCounty').value=county;resultPage=0;switchMode();render();window.dispatchEvent(new Event('site-route-change'));return true}
+ function setVillageRange({county:nextCounty='',town='',unit=''}={}){if(!active||!villageLayerRequested)return false;county=nextCounty;legislativeFocus='';townFocus='';window.HistoryVillages.setRange(town,unit,nextCounty);el('historyCounty').value=county;resultPage=0;switchMode();render();window.dispatchEvent(new Event('site-route-change'));return true}
  let presidentialMode=false,presidentialOffice='president',presidentialYear=2024,presidentialGeometry=null;
  const governorMode=()=>presidentialMode&&presidentialOffice==='governor';
  const presidentialTicketMode=()=>presidentialMode&&!governorMode();

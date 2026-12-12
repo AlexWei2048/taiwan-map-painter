@@ -14,7 +14,11 @@ const townPrefix='village-town:';
 const button=(text,fn)=>{const b=el('button',text,'button quiet');b.type='button';b.onclick=fn;return b};
 function select(parent,title,id,options,value,fn){const label=el('label',undefined,'village-control'),s=el('select');s.id=id;label.append(el('span',title),s);for(const [v,t]of options)s.add(new Option(t,v));s.value=value;s.onchange=()=>fn(s.value);parent.append(label);return s}
 function changed(){state.page=0;draw();root.dispatchEvent(new Event('site-route-change'))}
-function setRange(town='',unit=''){if(context?.county!==$('historyCounty')?.value){state.candidate='';state.party=''}state.town=town;state.unit=unit;selected=unit||null;state.district='';state.query='';state.page=0;currentKey=''}
+function setRange(town='',unit='',county=''){
+ // A county shard already contains all its towns. Only a new county needs another load.
+ if(context?.county!==county){state.candidate='';state.party='';currentKey=''}
+ state.town=town;state.unit=unit;selected=unit||null;state.district='';state.query='';state.page=0;
+}
 function rangeTarget(value){if(!value.startsWith(townPrefix))return{county:value,town:''};const town=value.slice(townPrefix.length),unit=loaded?.units.find(u=>u.townCode===town);return unit?{county:unit.county,town}:null}
 function chooseRange(county='',town='',unit=''){root.History2022View.setVillageRange({county,town,unit})}
 function syncRangeChoices(){const s=$('historyCounty');if(!s)return;const counties=[...s.options].map(o=>o.value).filter(v=>v&&!v.startsWith(townPrefix));const towns=context.county?[...new Map((loaded?.units||[]).map(u=>[u.townCode,u])).values()].sort((a,b)=>a.townCode.localeCompare(b.townCode)):[];
