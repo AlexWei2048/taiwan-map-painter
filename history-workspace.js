@@ -43,7 +43,7 @@
   const electorate=office==='national-assembly'?(year===1996?'regional':'party'):office==='legislative'?requestedElectorate:office==='council'?(ELECTORATES.has(mainBallot(input.electorate))?mainBallot(input.electorate):'all'):'regional';
   const requestedMetric=input.metric==='vote'?'share':input.metric;
   const metric=(METRICS[office].has(requestedMetric)||office==='national-assembly'&&year===1996&&['candidate','seats'].includes(requestedMetric))&&!(level==='town'&&requestedMetric==='seats')?requestedMetric:'party';
-  const view=VIEWS.has(input.view)?input.view:'map';
+  const view=VIEWS.has(input.view)?input.view:'candidates';
   return{year,office,electorate,county:String(input.county||''),level,metric,candidate:String(input.candidate||''),party:String(input.party||''),view};
  }
  function turnoutCards(overview={},selection={}){
@@ -902,7 +902,7 @@
  }
  function restoreRouteView(route){
   if(root.HistoryEarlyWorkspace?.active())return root.HistoryEarlyWorkspace.setView(route.view);
-  const v=VIEWS.has(route.view)?route.view:'map';
+  const v=VIEWS.has(route.view)?route.view:'candidates';
   state=normalizeSelection({...readSelection(),view:v});
   if(v==='overview'&&['all','county','district','town'].includes(route.scope)){
    overviewInitialized=true;overviewContext=overviewContextKey();overviewSidebarKey=sidebarScopeKey();
