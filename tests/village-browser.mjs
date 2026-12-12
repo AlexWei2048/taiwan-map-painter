@@ -129,3 +129,21 @@ test('Village selected detail clears on election changes and restores a linked u
  assert.equal(await p.locator('#villageMap .village-selected').count(),1);
  await p.locator('#villageDetail table').first().waitFor();
 });
+
+test('Village detail and result list share election marks, exports identify office and search stays in results',{timeout:90000},async t=>{
+ const p=await page(t,route('president',2024,'台北市'));
+ await p.selectOption('#historyCounty','village-town:63000010');
+ const item=p.locator('#villageMap path[data-unit]').first();
+ await item.focus();await p.keyboard.press('Enter');
+ await p.locator('#villageDetail img[alt=当选]').waitFor();
+ assert.equal(await p.locator('#villageDetail img[alt=当选]').count(),1);
+ assert.doesNotMatch(await p.locator('#villageDetail').innerText(),/未当选/);
+ await p.click('#villageView-results');
+ assert.ok(await p.locator('.village-grouped-table img[alt=当选]').count()>0);
+ await p.fill('#villageSearch','不存在的测试村里');await p.locator('#villageSearch').press('Tab');
+ await p.getByText('没有符合当前范围或搜索条件的统计单元。').waitFor();
+ await p.click('#villageView-map');
+ assert.equal(await p.locator('#villageMap path[data-unit]').count(),33);
+ const d=p.waitForEvent('download');await p.getByRole('button',{name:'导出 SVG',exact:true}).click();
+ assert.match((await d).suggestedFilename(),/台湾地区领导人/);
+});

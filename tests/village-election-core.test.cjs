@@ -8,3 +8,16 @@ test('Reference matches do not certify historical identity; ambiguous names are 
 test('Village trends keep only parties strictly above one percent in some selected source result',()=>assert.deepEqual([...C.rateParties([{parties:[{party:'exact',share:1},{party:'above',share:1.01}]}])],['above']));
 test('Reference name decoding handles only explicit bracketed glyphs, preserving unresolved components and historical uncertainty',()=>{assert.equal(C.referenceName('瓦[磘]里'),'瓦磘里');assert.equal(C.referenceName('[獇]寮里'),'獇寮里');assert.equal(C.referenceName('石[曹]里'),'石[曹]里');const f={county:'台北市',town:'中正区',name:'瓦[磘]里'};assert.equal(C.referenceMatch({...unit,name:'瓦磘里'},[f])?.status,'reference');assert.equal(C.referenceMatch({...unit,name:'瓦磘里'},[f])?.comparable,false)});
 test('Every published village shard validates and manifest counts match actual source units',()=>{const root=path.resolve(__dirname,'..'),m=JSON.parse(fs.readFileSync(path.join(root,'assets/village-elections/manifest.json')));assert.ok(m.datasets.length>=7);for(const d of m.datasets){assert.ok(d.unitCount>0);let units=0,cells=0;for(const entry of d.counties){const s=JSON.parse(fs.readFileSync(path.join(root,entry.file)));assert.deepEqual(C.validate(s),[],entry.file);assert.equal(s.year,d.year);assert.equal(s.ballot,d.ballot);assert.equal(s.office,d.office);assert.equal(s.units.length,entry.units);units+=s.units.length;cells+=s.units.reduce((n,u)=>n+u.votes.length,0)}assert.equal(units,d.unitCount);assert.equal(cells,d.candidateVoteCells)}});
+
+test('Village formal election status never turns unknown into defeat or non-applicability',()=>{
+ assert.equal(C.electionStatus({officialElected:true}),'elected');
+ assert.equal(C.electionStatus({officialElected:false}),'not-elected');
+ assert.equal(C.electionStatus({officialElected:null}),'unverified');
+ assert.equal(C.electionStatus({}),'unverified');
+ assert.equal(C.electionStatus({listBallot:true,officialElected:null}),'not-applicable');
+});
+test('Village trend points omit absent denominators but retain actual zero share',()=>{
+ const h=[{year:2016,parties:[{party:'甲',share:10}]},{year:2020,parties:[{party:'甲',share:null}]},{year:2024,parties:[{party:'甲',share:0}]}];
+ assert.deepEqual(C.trendPoints(h,'甲'),[{index:0,year:2016,share:10},{index:2,year:2024,share:0}]);
+ assert.deepEqual(C.trendPoints(h,'乙'),[]);
+});

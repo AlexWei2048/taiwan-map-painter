@@ -61,9 +61,13 @@ function mapMetric(r,metric){
  if(Number.isFinite(value))return{value,party:c?.party};
  return{status:r.status==='zero-votes'?'zero-votes':'not-applicable'};
 }
+// Formal election status belongs to the original constituency, not the village.
+// A list ballot has no candidate-level election status; absent status is not defeat.
+function electionStatus(c){return c?.listBallot===true?'not-applicable':c?.officialElected===true?'elected':c?.officialElected===false?'not-elected':'unverified'}
+function trendPoints(history,party){return history.flatMap((r,i)=>{const p=r.parties.find(x=>x.party===party);return Number.isFinite(p?.share)?[{index:i,year:r.year,share:p.share}]:[]})}
 function overviewMetrics(rs){
  const s=summary(rs),singles=rs.filter(r=>r.unit.unitType==='village'),combined=rs.filter(r=>r.unit.unitType==='combined').length;
  return {...s,singles:singles.length,combined,unresolved:rs.length-singles.length-combined,turnout:s.registered_voters>0?100*s.ballots_cast/s.registered_voters:null,validRate:s.ballots_cast>0?100*s.valid_votes/s.ballots_cast:null};
 }
-return{integer,validate,result,summary,referenceName,referenceMatch,comparable,rateParties,parentScope,tieParties,mapMetric,overviewMetrics};
+return{integer,validate,result,summary,referenceName,referenceMatch,comparable,rateParties,parentScope,tieParties,mapMetric,overviewMetrics,electionStatus,trendPoints};
 });
