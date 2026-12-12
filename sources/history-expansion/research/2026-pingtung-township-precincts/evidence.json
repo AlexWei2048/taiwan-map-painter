@@ -1,0 +1,1138 @@
+{
+  "election_date": "2026-11-28",
+  "county_raw": "屏東縣",
+  "office": "township",
+  "nature": "regular",
+  "base_main": "d171abc65ddc3a3fe0cb1d971a6dc190b9a6c110",
+  "publication": "https://web.cec.gov.tw/ptec/article/66430",
+  "physical_return_pdf_pages": [
+    154,
+    197
+  ],
+  "sources": {
+    "returns": {
+      "url": "https://web.cec.gov.tw/api/file/ac887837-c99c-4d84-be9d-7abcb362bc3b.pdf",
+      "sha256": "f63cd0c990950890141fd4f6ee542fed028212b9e841bc6975934ea91cb1becc"
+    },
+    "electorate": {
+      "url": "https://web.cec.gov.tw/api/file/66714ac2-5e9c-4209-82bb-9baef274dc00.pdf",
+      "sha256": "70e951ff6d7dd1fd8cadd97ae8f8912efae0c85ac847d107b3224dd609ae8f0b"
+    }
+  },
+  "precinct_rows": 740,
+  "derived_village_rows": 443,
+  "township_contests": 33,
+  "precinct_candidate_cells": 1990,
+  "precinct_core_stat_cells": 2960,
+  "matched_main_candidate_totals": 83,
+  "matched_main_core_stats": 132,
+  "township_ballots_sum": {
+    "valid_votes": 438347,
+    "invalid_votes": 13095,
+    "ballots_cast": 451442,
+    "issued_not_cast": 43,
+    "issued_ballots": 451485,
+    "unused_ballots": 217374,
+    "registered_voters": 668859
+  },
+  "scope_note": "Local chiefs are separate contests; county geography is grouping only. Village rows are derived by original precinct labels, not an independent source or another election ballot.",
+  "source_review": {
+    "cec": "record; original county returns and pre-election township electorate; arithmetic reconciled",
+    "nccu": "unchecked at precinct level",
+    "taiwanvotes": "unchecked at precinct level"
+  },
+  "townships": {
+    "屏東市": {
+      "existing_contest_id": "township:10013:10013010",
+      "ballot_order": [
+        1,
+        2
+      ],
+      "candidates_by_ballot_number": {
+        "1": {
+          "existing_id": "township:10013:10013010:001",
+          "name": "周佳琪",
+          "votes": 50243
+        },
+        "2": {
+          "existing_id": "township:10013:10013010:002",
+          "name": "梁育慈",
+          "votes": 48030
+        }
+      },
+      "return_town_total_pdf_page": 154,
+      "official_electorate_pdf_page": 1,
+      "town_total": {
+        "valid_votes": 98273,
+        "invalid_votes": 1664,
+        "ballots_cast": 99937,
+        "issued_not_cast": 9,
+        "issued_ballots": 99946,
+        "unused_ballots": 60423,
+        "registered_voters": 160369
+      }
+    },
+    "潮州鎮": {
+      "existing_contest_id": "township:10013:10013020",
+      "ballot_order": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "candidates_by_ballot_number": {
+        "2": {
+          "existing_id": "township:10013:10013020:001",
+          "name": "王建元",
+          "votes": 13599
+        },
+        "4": {
+          "existing_id": "township:10013:10013020:002",
+          "name": "洪明江",
+          "votes": 6339
+        },
+        "3": {
+          "existing_id": "township:10013:10013020:003",
+          "name": "潘素霞",
+          "votes": 6233
+        },
+        "1": {
+          "existing_id": "township:10013:10013020:004",
+          "name": "張王惠雪",
+          "votes": 2245
+        }
+      },
+      "return_town_total_pdf_page": 160,
+      "official_electorate_pdf_page": 1,
+      "town_total": {
+        "valid_votes": 28416,
+        "invalid_votes": 453,
+        "ballots_cast": 28869,
+        "issued_not_cast": 1,
+        "issued_ballots": 28870,
+        "unused_ballots": 16815,
+        "registered_voters": 45685
+      }
+    },
+    "東港鎮": {
+      "existing_contest_id": "township:10013:10013030",
+      "ballot_order": [
+        1,
+        2,
+        3
+      ],
+      "candidates_by_ballot_number": {
+        "2": {
+          "existing_id": "township:10013:10013030:001",
+          "name": "洪志明",
+          "votes": 8363
+        },
+        "1": {
+          "existing_id": "township:10013:10013030:002",
+          "name": "黃禎祥",
+          "votes": 13394
+        },
+        "3": {
+          "existing_id": "township:10013:10013030:003",
+          "name": "陳春朝",
+          "votes": 3365
+        }
+      },
+      "return_town_total_pdf_page": 162,
+      "official_electorate_pdf_page": 1,
+      "town_total": {
+        "valid_votes": 25122,
+        "invalid_votes": 870,
+        "ballots_cast": 25992,
+        "issued_not_cast": 0,
+        "issued_ballots": 25992,
+        "unused_ballots": 12007,
+        "registered_voters": 37999
+      }
+    },
+    "恆春鎮": {
+      "existing_contest_id": "township:10013:10013040",
+      "ballot_order": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "candidates_by_ballot_number": {
+        "3": {
+          "existing_id": "township:10013:10013040:001",
+          "name": "盧玟欣",
+          "votes": 5381
+        },
+        "5": {
+          "existing_id": "township:10013:10013040:002",
+          "name": "陳文弘",
+          "votes": 6136
+        },
+        "2": {
+          "existing_id": "township:10013:10013040:003",
+          "name": "尤光彬",
+          "votes": 1055
+        },
+        "4": {
+          "existing_id": "township:10013:10013040:004",
+          "name": "盧玉棟",
+          "votes": 1867
+        },
+        "1": {
+          "existing_id": "township:10013:10013040:005",
+          "name": "尤光暉",
+          "votes": 117
+        }
+      },
+      "return_town_total_pdf_page": 164,
+      "official_electorate_pdf_page": 1,
+      "town_total": {
+        "valid_votes": 14556,
+        "invalid_votes": 240,
+        "ballots_cast": 14796,
+        "issued_not_cast": 5,
+        "issued_ballots": 14801,
+        "unused_ballots": 9213,
+        "registered_voters": 24014
+      }
+    },
+    "萬丹鄉": {
+      "existing_contest_id": "township:10013:10013050",
+      "ballot_order": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "candidates_by_ballot_number": {
+        "2": {
+          "existing_id": "township:10013:10013050:001",
+          "name": "李建霖",
+          "votes": 8332
+        },
+        "1": {
+          "existing_id": "township:10013:10013050:002",
+          "name": "簡天屏",
+          "votes": 10349
+        },
+        "3": {
+          "existing_id": "township:10013:10013050:003",
+          "name": "李曜丞",
+          "votes": 4107
+        },
+        "4": {
+          "existing_id": "township:10013:10013050:004",
+          "name": "李和耿",
+          "votes": 5478
+        }
+      },
+      "return_town_total_pdf_page": 166,
+      "official_electorate_pdf_page": 1,
+      "town_total": {
+        "valid_votes": 28266,
+        "invalid_votes": 791,
+        "ballots_cast": 29057,
+        "issued_not_cast": 0,
+        "issued_ballots": 29057,
+        "unused_ballots": 12515,
+        "registered_voters": 41572
+      }
+    },
+    "長治鄉": {
+      "existing_contest_id": "township:10013:10013060",
+      "ballot_order": [
+        1,
+        2
+      ],
+      "candidates_by_ballot_number": {
+        "1": {
+          "existing_id": "township:10013:10013060:001",
+          "name": "邱佳娟",
+          "votes": 9103
+        },
+        "2": {
+          "existing_id": "township:10013:10013060:002",
+          "name": "吳亮慶",
+          "votes": 7401
+        }
+      },
+      "return_town_total_pdf_page": 168,
+      "official_electorate_pdf_page": 1,
+      "town_total": {
+        "valid_votes": 16504,
+        "invalid_votes": 547,
+        "ballots_cast": 17051,
+        "issued_not_cast": 2,
+        "issued_ballots": 17053,
+        "unused_ballots": 8469,
+        "registered_voters": 25522
+      }
+    },
+    "麟洛鄉": {
+      "existing_contest_id": "township:10013:10013070",
+      "ballot_order": [
+        1,
+        2,
+        3
+      ],
+      "candidates_by_ballot_number": {
+        "3": {
+          "existing_id": "township:10013:10013070:001",
+          "name": "盧重彰",
+          "votes": 1729
+        },
+        "1": {
+          "existing_id": "township:10013:10013070:002",
+          "name": "李慧萍",
+          "votes": 2747
+        },
+        "2": {
+          "existing_id": "township:10013:10013070:003",
+          "name": "廖龍依",
+          "votes": 2379
+        }
+      },
+      "return_town_total_pdf_page": 169,
+      "official_electorate_pdf_page": 1,
+      "town_total": {
+        "valid_votes": 6855,
+        "invalid_votes": 108,
+        "ballots_cast": 6963,
+        "issued_not_cast": 0,
+        "issued_ballots": 6963,
+        "unused_ballots": 2540,
+        "registered_voters": 9503
+      }
+    },
+    "九如鄉": {
+      "existing_contest_id": "township:10013:10013080",
+      "ballot_order": [
+        1
+      ],
+      "candidates_by_ballot_number": {
+        "1": {
+          "existing_id": "township:10013:10013080:001",
+          "name": "藍聰信",
+          "votes": 11820
+        }
+      },
+      "return_town_total_pdf_page": 170,
+      "official_electorate_pdf_page": 1,
+      "town_total": {
+        "valid_votes": 11820,
+        "invalid_votes": 1098,
+        "ballots_cast": 12918,
+        "issued_not_cast": 2,
+        "issued_ballots": 12920,
+        "unused_ballots": 5628,
+        "registered_voters": 18548
+      }
+    },
+    "里港鄉": {
+      "existing_contest_id": "township:10013:10013090",
+      "ballot_order": [
+        1,
+        2
+      ],
+      "candidates_by_ballot_number": {
+        "1": {
+          "existing_id": "township:10013:10013090:001",
+          "name": "陳明達",
+          "votes": 8525
+        },
+        "2": {
+          "existing_id": "township:10013:10013090:002",
+          "name": "藍婉茜",
+          "votes": 5723
+        }
+      },
+      "return_town_total_pdf_page": 171,
+      "official_electorate_pdf_page": 1,
+      "town_total": {
+        "valid_votes": 14248,
+        "invalid_votes": 386,
+        "ballots_cast": 14634,
+        "issued_not_cast": 0,
+        "issued_ballots": 14634,
+        "unused_ballots": 6297,
+        "registered_voters": 20931
+      }
+    },
+    "鹽埔鄉": {
+      "existing_contest_id": "township:10013:10013100",
+      "ballot_order": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "candidates_by_ballot_number": {
+        "4": {
+          "existing_id": "township:10013:10013100:001",
+          "name": "黃智麟",
+          "votes": 2489
+        },
+        "3": {
+          "existing_id": "township:10013:10013100:002",
+          "name": "柯信行",
+          "votes": 3222
+        },
+        "1": {
+          "existing_id": "township:10013:10013100:003",
+          "name": "蔣滿祝",
+          "votes": 5535
+        },
+        "2": {
+          "existing_id": "township:10013:10013100:004",
+          "name": "林政男",
+          "votes": 3375
+        }
+      },
+      "return_town_total_pdf_page": 172,
+      "official_electorate_pdf_page": 1,
+      "town_total": {
+        "valid_votes": 14621,
+        "invalid_votes": 448,
+        "ballots_cast": 15069,
+        "issued_not_cast": 1,
+        "issued_ballots": 15070,
+        "unused_ballots": 5089,
+        "registered_voters": 20159
+      }
+    },
+    "高樹鄉": {
+      "existing_contest_id": "township:10013:10013110",
+      "ballot_order": [
+        1,
+        2
+      ],
+      "candidates_by_ballot_number": {
+        "1": {
+          "existing_id": "township:10013:10013110:001",
+          "name": "梁正翰",
+          "votes": 7564
+        },
+        "2": {
+          "existing_id": "township:10013:10013110:002",
+          "name": "王樹圍",
+          "votes": 5289
+        }
+      },
+      "return_town_total_pdf_page": 173,
+      "official_electorate_pdf_page": 1,
+      "town_total": {
+        "valid_votes": 12853,
+        "invalid_votes": 538,
+        "ballots_cast": 13391,
+        "issued_not_cast": 1,
+        "issued_ballots": 13392,
+        "unused_ballots": 6049,
+        "registered_voters": 19441
+      }
+    },
+    "萬巒鄉": {
+      "existing_contest_id": "township:10013:10013120",
+      "ballot_order": [
+        1,
+        2
+      ],
+      "candidates_by_ballot_number": {
+        "2": {
+          "existing_id": "township:10013:10013120:001",
+          "name": "曾淼祥",
+          "votes": 6410
+        },
+        "1": {
+          "existing_id": "township:10013:10013120:002",
+          "name": "何秋葺",
+          "votes": 4010
+        }
+      },
+      "return_town_total_pdf_page": 174,
+      "official_electorate_pdf_page": 1,
+      "town_total": {
+        "valid_votes": 10420,
+        "invalid_votes": 493,
+        "ballots_cast": 10913,
+        "issued_not_cast": 1,
+        "issued_ballots": 10914,
+        "unused_ballots": 5219,
+        "registered_voters": 16133
+      }
+    },
+    "內埔鄉": {
+      "existing_contest_id": "township:10013:10013130",
+      "ballot_order": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "candidates_by_ballot_number": {
+        "4": {
+          "existing_id": "township:10013:10013130:001",
+          "name": "曾健野",
+          "votes": 7668
+        },
+        "3": {
+          "existing_id": "township:10013:10013130:002",
+          "name": "李明宗",
+          "votes": 12395
+        },
+        "2": {
+          "existing_id": "township:10013:10013130:003",
+          "name": "鍾育杰",
+          "votes": 5193
+        },
+        "1": {
+          "existing_id": "township:10013:10013130:004",
+          "name": "林吉善",
+          "votes": 2288
+        }
+      },
+      "return_town_total_pdf_page": 175,
+      "official_electorate_pdf_page": 1,
+      "town_total": {
+        "valid_votes": 27544,
+        "invalid_votes": 768,
+        "ballots_cast": 28312,
+        "issued_not_cast": 4,
+        "issued_ballots": 28316,
+        "unused_ballots": 17485,
+        "registered_voters": 45801
+      }
+    },
+    "竹田鄉": {
+      "existing_contest_id": "township:10013:10013140",
+      "ballot_order": [
+        1,
+        2
+      ],
+      "candidates_by_ballot_number": {
+        "2": {
+          "existing_id": "township:10013:10013140:001",
+          "name": "鍾定豪",
+          "votes": 4381
+        },
+        "1": {
+          "existing_id": "township:10013:10013140:002",
+          "name": "張志誠",
+          "votes": 4844
+        }
+      },
+      "return_town_total_pdf_page": 177,
+      "official_electorate_pdf_page": 1,
+      "town_total": {
+        "valid_votes": 9225,
+        "invalid_votes": 326,
+        "ballots_cast": 9551,
+        "issued_not_cast": 1,
+        "issued_ballots": 9552,
+        "unused_ballots": 4222,
+        "registered_voters": 13774
+      }
+    },
+    "新埤鄉": {
+      "existing_contest_id": "township:10013:10013150",
+      "ballot_order": [
+        1,
+        2
+      ],
+      "candidates_by_ballot_number": {
+        "1": {
+          "existing_id": "township:10013:10013150:001",
+          "name": "王永豐",
+          "votes": 2621
+        },
+        "2": {
+          "existing_id": "township:10013:10013150:002",
+          "name": "曾明輝",
+          "votes": 2895
+        }
+      },
+      "return_town_total_pdf_page": 178,
+      "official_electorate_pdf_page": 1,
+      "town_total": {
+        "valid_votes": 5516,
+        "invalid_votes": 161,
+        "ballots_cast": 5677,
+        "issued_not_cast": 0,
+        "issued_ballots": 5677,
+        "unused_ballots": 2375,
+        "registered_voters": 8052
+      }
+    },
+    "枋寮鄉": {
+      "existing_contest_id": "township:10013:10013160",
+      "ballot_order": [
+        1,
+        2,
+        3
+      ],
+      "candidates_by_ballot_number": {
+        "1": {
+          "existing_id": "township:10013:10013160:001",
+          "name": "蘇清波",
+          "votes": 5089
+        },
+        "3": {
+          "existing_id": "township:10013:10013160:002",
+          "name": "洪茂豐",
+          "votes": 7639
+        },
+        "2": {
+          "existing_id": "township:10013:10013160:003",
+          "name": "王立順",
+          "votes": 220
+        }
+      },
+      "return_town_total_pdf_page": 179,
+      "official_electorate_pdf_page": 1,
+      "town_total": {
+        "valid_votes": 12948,
+        "invalid_votes": 474,
+        "ballots_cast": 13422,
+        "issued_not_cast": 1,
+        "issued_ballots": 13423,
+        "unused_ballots": 5971,
+        "registered_voters": 19394
+      }
+    },
+    "新園鄉": {
+      "existing_contest_id": "township:10013:10013170",
+      "ballot_order": [
+        1,
+        2
+      ],
+      "candidates_by_ballot_number": {
+        "1": {
+          "existing_id": "township:10013:10013170:001",
+          "name": "阮志光",
+          "votes": 8360
+        },
+        "2": {
+          "existing_id": "township:10013:10013170:002",
+          "name": "黃金樹",
+          "votes": 10782
+        }
+      },
+      "return_town_total_pdf_page": 180,
+      "official_electorate_pdf_page": 1,
+      "town_total": {
+        "valid_votes": 19142,
+        "invalid_votes": 609,
+        "ballots_cast": 19751,
+        "issued_not_cast": 1,
+        "issued_ballots": 19752,
+        "unused_ballots": 8309,
+        "registered_voters": 28061
+      }
+    },
+    "崁頂鄉": {
+      "existing_contest_id": "township:10013:10013180",
+      "ballot_order": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "candidates_by_ballot_number": {
+        "4": {
+          "existing_id": "township:10013:10013180:001",
+          "name": "郭建清",
+          "votes": 1161
+        },
+        "2": {
+          "existing_id": "township:10013:10013180:002",
+          "name": "廖國富",
+          "votes": 2961
+        },
+        "3": {
+          "existing_id": "township:10013:10013180:003",
+          "name": "蔡和清",
+          "votes": 1220
+        },
+        "1": {
+          "existing_id": "township:10013:10013180:004",
+          "name": "劉惠美",
+          "votes": 2515
+        }
+      },
+      "return_town_total_pdf_page": 182,
+      "official_electorate_pdf_page": 1,
+      "town_total": {
+        "valid_votes": 7857,
+        "invalid_votes": 189,
+        "ballots_cast": 8046,
+        "issued_not_cast": 0,
+        "issued_ballots": 8046,
+        "unused_ballots": 3113,
+        "registered_voters": 11159
+      }
+    },
+    "林邊鄉": {
+      "existing_contest_id": "township:10013:10013190",
+      "ballot_order": [
+        1,
+        2
+      ],
+      "candidates_by_ballot_number": {
+        "1": {
+          "existing_id": "township:10013:10013190:001",
+          "name": "鄭慶堂",
+          "votes": 4701
+        },
+        "2": {
+          "existing_id": "township:10013:10013190:002",
+          "name": "郭美妏",
+          "votes": 5170
+        }
+      },
+      "return_town_total_pdf_page": 183,
+      "official_electorate_pdf_page": 1,
+      "town_total": {
+        "valid_votes": 9871,
+        "invalid_votes": 301,
+        "ballots_cast": 10172,
+        "issued_not_cast": 5,
+        "issued_ballots": 10177,
+        "unused_ballots": 3655,
+        "registered_voters": 13832
+      }
+    },
+    "南州鄉": {
+      "existing_contest_id": "township:10013:10013200",
+      "ballot_order": [
+        1,
+        2
+      ],
+      "candidates_by_ballot_number": {
+        "2": {
+          "existing_id": "township:10013:10013200:001",
+          "name": "葉俊緯",
+          "votes": 1613
+        },
+        "1": {
+          "existing_id": "township:10013:10013200:002",
+          "name": "劉美吟",
+          "votes": 4566
+        }
+      },
+      "return_town_total_pdf_page": 184,
+      "official_electorate_pdf_page": 1,
+      "town_total": {
+        "valid_votes": 6179,
+        "invalid_votes": 144,
+        "ballots_cast": 6323,
+        "issued_not_cast": 0,
+        "issued_ballots": 6323,
+        "unused_ballots": 2333,
+        "registered_voters": 8656
+      }
+    },
+    "佳冬鄉": {
+      "existing_contest_id": "township:10013:10013210",
+      "ballot_order": [
+        1
+      ],
+      "candidates_by_ballot_number": {
+        "1": {
+          "existing_id": "township:10013:10013210:001",
+          "name": "賴文一",
+          "votes": 9093
+        }
+      },
+      "return_town_total_pdf_page": 185,
+      "official_electorate_pdf_page": 1,
+      "town_total": {
+        "valid_votes": 9093,
+        "invalid_votes": 1217,
+        "ballots_cast": 10310,
+        "issued_not_cast": 1,
+        "issued_ballots": 10311,
+        "unused_ballots": 4907,
+        "registered_voters": 15218
+      }
+    },
+    "琉球鄉": {
+      "existing_contest_id": "township:10013:10013220",
+      "ballot_order": [
+        1,
+        2,
+        3
+      ],
+      "candidates_by_ballot_number": {
+        "1": {
+          "existing_id": "township:10013:10013220:001",
+          "name": "鄭源德",
+          "votes": 443
+        },
+        "3": {
+          "existing_id": "township:10013:10013220:002",
+          "name": "蔡榮民",
+          "votes": 3209
+        },
+        "2": {
+          "existing_id": "township:10013:10013220:003",
+          "name": "李伊展",
+          "votes": 3806
+        }
+      },
+      "return_town_total_pdf_page": 186,
+      "official_electorate_pdf_page": 1,
+      "town_total": {
+        "valid_votes": 7458,
+        "invalid_votes": 119,
+        "ballots_cast": 7577,
+        "issued_not_cast": 0,
+        "issued_ballots": 7577,
+        "unused_ballots": 3087,
+        "registered_voters": 10664
+      }
+    },
+    "車城鄉": {
+      "existing_contest_id": "township:10013:10013230",
+      "ballot_order": [
+        1,
+        2
+      ],
+      "candidates_by_ballot_number": {
+        "1": {
+          "existing_id": "township:10013:10013230:001",
+          "name": "陳政雄",
+          "votes": 2385
+        },
+        "2": {
+          "existing_id": "township:10013:10013230:002",
+          "name": "張春桂",
+          "votes": 2205
+        }
+      },
+      "return_town_total_pdf_page": 187,
+      "official_electorate_pdf_page": 1,
+      "town_total": {
+        "valid_votes": 4590,
+        "invalid_votes": 120,
+        "ballots_cast": 4710,
+        "issued_not_cast": 6,
+        "issued_ballots": 4716,
+        "unused_ballots": 2090,
+        "registered_voters": 6806
+      }
+    },
+    "滿州鄉": {
+      "existing_contest_id": "township:10013:10013240",
+      "ballot_order": [
+        1,
+        2
+      ],
+      "candidates_by_ballot_number": {
+        "2": {
+          "existing_id": "township:10013:10013240:001",
+          "name": "古榮福",
+          "votes": 2564
+        },
+        "1": {
+          "existing_id": "township:10013:10013240:002",
+          "name": "余增春",
+          "votes": 1761
+        }
+      },
+      "return_town_total_pdf_page": 188,
+      "official_electorate_pdf_page": 1,
+      "town_total": {
+        "valid_votes": 4325,
+        "invalid_votes": 71,
+        "ballots_cast": 4396,
+        "issued_not_cast": 1,
+        "issued_ballots": 4397,
+        "unused_ballots": 1827,
+        "registered_voters": 6224
+      }
+    },
+    "枋山鄉": {
+      "existing_contest_id": "township:10013:10013250",
+      "ballot_order": [
+        1,
+        2
+      ],
+      "candidates_by_ballot_number": {
+        "1": {
+          "existing_id": "township:10013:10013250:001",
+          "name": "羅金良",
+          "votes": 1784
+        },
+        "2": {
+          "existing_id": "township:10013:10013250:002",
+          "name": "洪啓能",
+          "votes": 1507
+        }
+      },
+      "return_town_total_pdf_page": 189,
+      "official_electorate_pdf_page": 1,
+      "town_total": {
+        "valid_votes": 3291,
+        "invalid_votes": 144,
+        "ballots_cast": 3435,
+        "issued_not_cast": 0,
+        "issued_ballots": 3435,
+        "unused_ballots": 1000,
+        "registered_voters": 4435
+      }
+    },
+    "三地門鄉": {
+      "existing_contest_id": "township:10013:10013260",
+      "ballot_order": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "candidates_by_ballot_number": {
+        "1": {
+          "existing_id": "township:10013:10013260:001",
+          "name": "謝志鴻\npasulang ruljuan",
+          "votes": 2192
+        },
+        "3": {
+          "existing_id": "township:10013:10013260:002",
+          "name": "謝李雲山",
+          "votes": 82
+        },
+        "4": {
+          "existing_id": "township:10013:10013260:003",
+          "name": "陳忠雄",
+          "votes": 445
+        },
+        "2": {
+          "existing_id": "township:10013:10013260:004",
+          "name": "車牧勒薩以．拉勒格安\nCemelesai Ljaljegan",
+          "votes": 2527
+        }
+      },
+      "return_town_total_pdf_page": 190,
+      "official_electorate_pdf_page": 1,
+      "town_total": {
+        "valid_votes": 5246,
+        "invalid_votes": 65,
+        "ballots_cast": 5311,
+        "issued_not_cast": 1,
+        "issued_ballots": 5312,
+        "unused_ballots": 1051,
+        "registered_voters": 6363
+      }
+    },
+    "霧臺鄉": {
+      "existing_contest_id": "township:10013:10013270",
+      "ballot_order": [
+        1
+      ],
+      "candidates_by_ballot_number": {
+        "1": {
+          "existing_id": "township:10013:10013270:001",
+          "name": "巴正義",
+          "votes": 2215
+        }
+      },
+      "return_town_total_pdf_page": 191,
+      "official_electorate_pdf_page": 1,
+      "town_total": {
+        "valid_votes": 2215,
+        "invalid_votes": 142,
+        "ballots_cast": 2357,
+        "issued_not_cast": 0,
+        "issued_ballots": 2357,
+        "unused_ballots": 389,
+        "registered_voters": 2746
+      }
+    },
+    "瑪家鄉": {
+      "existing_contest_id": "township:10013:10013280",
+      "ballot_order": [
+        1
+      ],
+      "candidates_by_ballot_number": {
+        "1": {
+          "existing_id": "township:10013:10013280:001",
+          "name": "羅清仁",
+          "votes": 4146
+        }
+      },
+      "return_town_total_pdf_page": 192,
+      "official_electorate_pdf_page": 1,
+      "town_total": {
+        "valid_votes": 4146,
+        "invalid_votes": 392,
+        "ballots_cast": 4538,
+        "issued_not_cast": 0,
+        "issued_ballots": 4538,
+        "unused_ballots": 1012,
+        "registered_voters": 5550
+      }
+    },
+    "泰武鄉": {
+      "existing_contest_id": "township:10013:10013290",
+      "ballot_order": [
+        1,
+        2
+      ],
+      "candidates_by_ballot_number": {
+        "1": {
+          "existing_id": "township:10013:10013290:001",
+          "name": "曾大衛",
+          "votes": 1903
+        },
+        "2": {
+          "existing_id": "township:10013:10013290:002",
+          "name": "潘明福\nTivoran．Kazangilijan",
+          "votes": 1648
+        }
+      },
+      "return_town_total_pdf_page": 193,
+      "official_electorate_pdf_page": 1,
+      "town_total": {
+        "valid_votes": 3551,
+        "invalid_votes": 47,
+        "ballots_cast": 3598,
+        "issued_not_cast": 0,
+        "issued_ballots": 3598,
+        "unused_ballots": 590,
+        "registered_voters": 4188
+      }
+    },
+    "來義鄉": {
+      "existing_contest_id": "township:10013:10013300",
+      "ballot_order": [
+        1,
+        2,
+        3
+      ],
+      "candidates_by_ballot_number": {
+        "1": {
+          "existing_id": "township:10013:10013300:001",
+          "name": "曾譯影",
+          "votes": 1374
+        },
+        "3": {
+          "existing_id": "township:10013:10013300:002",
+          "name": "許蘭花",
+          "votes": 2012
+        },
+        "2": {
+          "existing_id": "township:10013:10013300:003",
+          "name": "陳文山",
+          "votes": 1560
+        }
+      },
+      "return_town_total_pdf_page": 194,
+      "official_electorate_pdf_page": 1,
+      "town_total": {
+        "valid_votes": 4946,
+        "invalid_votes": 38,
+        "ballots_cast": 4984,
+        "issued_not_cast": 0,
+        "issued_ballots": 4984,
+        "unused_ballots": 1026,
+        "registered_voters": 6010
+      }
+    },
+    "春日鄉": {
+      "existing_contest_id": "township:10013:10013310",
+      "ballot_order": [
+        1,
+        2
+      ],
+      "candidates_by_ballot_number": {
+        "1": {
+          "existing_id": "township:10013:10013310:001",
+          "name": "沈昉禎",
+          "votes": 1741
+        },
+        "2": {
+          "existing_id": "township:10013:10013310:002",
+          "name": "柯政平",
+          "votes": 1228
+        }
+      },
+      "return_town_total_pdf_page": 195,
+      "official_electorate_pdf_page": 1,
+      "town_total": {
+        "valid_votes": 2969,
+        "invalid_votes": 49,
+        "ballots_cast": 3018,
+        "issued_not_cast": 0,
+        "issued_ballots": 3018,
+        "unused_ballots": 857,
+        "registered_voters": 3875
+      }
+    },
+    "獅子鄉": {
+      "existing_contest_id": "township:10013:10013320",
+      "ballot_order": [
+        1,
+        2
+      ],
+      "candidates_by_ballot_number": {
+        "2": {
+          "existing_id": "township:10013:10013320:001",
+          "name": "朱宏恩",
+          "votes": 1471
+        },
+        "1": {
+          "existing_id": "township:10013:10013320:002",
+          "name": "韋忠貞",
+          "votes": 1759
+        }
+      },
+      "return_town_total_pdf_page": 196,
+      "official_electorate_pdf_page": 1,
+      "town_total": {
+        "valid_votes": 3230,
+        "invalid_votes": 32,
+        "ballots_cast": 3262,
+        "issued_not_cast": 0,
+        "issued_ballots": 3262,
+        "unused_ballots": 904,
+        "registered_voters": 4166
+      }
+    },
+    "牡丹鄉": {
+      "existing_contest_id": "township:10013:10013330",
+      "ballot_order": [
+        1,
+        2,
+        3
+      ],
+      "candidates_by_ballot_number": {
+        "3": {
+          "existing_id": "township:10013:10013330:001",
+          "name": "詹德行",
+          "votes": 692
+        },
+        "2": {
+          "existing_id": "township:10013:10013330:002",
+          "name": "林采穎",
+          "votes": 1356
+        },
+        "1": {
+          "existing_id": "township:10013:10013330:003",
+          "name": "邵世光",
+          "votes": 1003
+        }
+      },
+      "return_town_total_pdf_page": 197,
+      "official_electorate_pdf_page": 1,
+      "town_total": {
+        "valid_votes": 3051,
+        "invalid_votes": 51,
+        "ballots_cast": 3102,
+        "issued_not_cast": 0,
+        "issued_ballots": 3102,
+        "unused_ballots": 907,
+        "registered_voters": 4009
+      }
+    }
+  }
+}

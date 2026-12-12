@@ -1,0 +1,85 @@
+{
+  "contest_id": "mayor:10013",
+  "election_date": "2026-11-28",
+  "county_raw": "屏東縣",
+  "nature": "regular",
+  "base_main": "d171abc65ddc3a3fe0cb1d971a6dc190b9a6c110",
+  "publication": "https://web.cec.gov.tw/ptec/article/66430",
+  "candidate_ids_by_number": {
+    "1": "mayor:10013:001",
+    "2": "mayor:10013:002"
+  },
+  "sources": {
+    "returns": {
+      "url": "https://web.cec.gov.tw/api/file/ac887837-c99c-4d84-be9d-7abcb362bc3b.pdf",
+      "sha256": "f63cd0c990950890141fd4f6ee542fed028212b9e841bc6975934ea91cb1becc"
+    },
+    "electorate": {
+      "url": "https://web.cec.gov.tw/api/file/66714ac2-5e9c-4209-82bb-9baef274dc00.pdf",
+      "sha256": "70e951ff6d7dd1fd8cadd97ae8f8912efae0c85ac847d107b3224dd609ae8f0b"
+    }
+  },
+  "return_pdf_pages": [
+    1,
+    28
+  ],
+  "town_electorate_pdf_page": {
+    "屏東市": 1,
+    "潮州鎮": 1,
+    "東港鎮": 1,
+    "恆春鎮": 1,
+    "萬丹鄉": 1,
+    "長治鄉": 1,
+    "麟洛鄉": 1,
+    "九如鄉": 1,
+    "里港鄉": 1,
+    "鹽埔鄉": 1,
+    "高樹鄉": 1,
+    "萬巒鄉": 1,
+    "內埔鄉": 1,
+    "竹田鄉": 1,
+    "新埤鄉": 1,
+    "枋寮鄉": 1,
+    "新園鄉": 1,
+    "崁頂鄉": 1,
+    "林邊鄉": 1,
+    "南州鄉": 1,
+    "佳冬鄉": 1,
+    "琉球鄉": 1,
+    "車城鄉": 1,
+    "滿州鄉": 1,
+    "枋山鄉": 1,
+    "三地門鄉": 1,
+    "霧臺鄉": 1,
+    "瑪家鄉": 1,
+    "泰武鄉": 1,
+    "來義鄉": 1,
+    "春日鄉": 1,
+    "獅子鄉": 1,
+    "牡丹鄉": 1
+  },
+  "county_totals": {
+    "votes_1": 169953,
+    "votes_2": 271019,
+    "valid_votes": 440972,
+    "invalid_votes": 10918,
+    "ballots_cast": 451890,
+    "issued_not_cast": 43,
+    "issued_ballots": 451933,
+    "unused_ballots": 218094,
+    "registered_voters": 670027
+  },
+  "precinct_rows": 740,
+  "derived_village_rows": 443,
+  "towns": 33,
+  "precinct_candidate_cells": 1480,
+  "precinct_core_stat_cells": 2960,
+  "matched_main_candidate_totals": 68,
+  "matched_main_turnout_statistics": 136,
+  "scope_note": "County-magistrate original station labels; village totals are computed sums, not a separate original village table. Not an Indigenous-ballot station map.",
+  "source_review": {
+    "cec": "record; local original and official post-poll/pre-poll consistency; station arithmetic checked",
+    "nccu": "unchecked at station level",
+    "taiwanvotes": "unchecked at station level"
+  }
+}

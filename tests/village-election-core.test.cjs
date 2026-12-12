@@ -60,3 +60,49 @@ test('Matsu combined returns keep one feature per original group, never paint pa
  assert.equal(C.combinedReferences([...units,{...one,id:'other',unitType:'village',name:'福沃村'}],fs).has(one.id),false);
  assert.equal(C.combinedReferences([{...one,memberSourceCodes:['wrong']}],fs).size,0);
 });
+
+test('2026 bracketed labels require an exact dated station assignment and preserve null source codes',()=>{
+ const s=require('../assets/village-elections/2026-mayor-regional/10009.json');
+ const u=s.units.find(u=>u.name==='萡子村');
+ const f={id:'10009180016',county:'云林县',town:'四湖乡',name:'[萡]子村'};
+ assert.equal(u.sourceCode,null);
+ assert.equal(C.referenceMatches([u],[f]).get(u.id),f);
+ for(const bad of [{id:'2022-11-26:mayor'},{stationIds:['0203']},{townCode:'10009190'},{sourceCode:'wrong'}])
+  assert.equal(C.referenceMatches([{...u,...bad}],[f]).size,0);
+});
+
+test('Village survey events distinguish namesakes, correction dates and split dates',()=>{
+ const registry=require('../assets/village-geography.json');
+ const {records,allowVoteAllocation,geometryCertified}=require('../assets/village-history/changes-202511-202604.json');
+ assert.equal(records.length,820);
+ assert.equal(new Set(records.map(r=>r.release+'/'+r.nlscCode)).size,820);
+ assert.equal(allowVoteAllocation||geometryCertified,false);
+ const change=records.find(r=>r.nlscCode==='10002070001');
+ assert.deepEqual([change.surveyDate,change.legalEventDate],['2026-01-19','2026-03-01']);
+ for(const key of ['2024-president-regional','2026-mayor-regional']){
+  const units=require('../assets/village-elections/'+key+'/10002.json').units;
+  const names=units.filter(u=>u.name==='员山村');
+  assert.equal(names.length,2);
+  for(const u of names)assert.deepEqual(C.divisionChanges(registry,u).map(e=>e.effectiveFrom),u.town==='员山乡'?['2026-03-01']:[]);
+ }
+});
+test('Village 2026 reviewed display aliases require the exact ballot row and actual station',()=>{
+ const proof=require('../sources/villages/2026-reference-review.json'),registry=require('../assets/village-geography.json');
+ let checked=0;
+ for(const pair of proof.pairs){
+  const code=pair.feature.slice(0,5);
+  const feature=registry.reference.countyParts[code].flatMap(n=>require('../assets/map-villages-current-'+n+'.json')).find(f=>f.id===pair.feature);
+  for(const d of require('../assets/village-elections/manifest.json').datasets.filter(d=>d.year===2026)){
+   const sh=d.counties.find(c=>c.code===code);
+   if(!sh)continue;
+   for(const u of require('../'+sh.file).units.filter(u=>pair.unitIds.includes(u.id))){
+    assert.equal(u.sourceCode,null);
+    assert.equal(C.referenceMatch(u,[feature])?.feature,feature);
+    for(const change of [{stationIds:['9999']},{id:'another'},{unitType:'unresolved'},{nameOfficial:'other'}])
+     assert.equal(C.referenceMatch({...u,...change},[feature]),null);
+    checked++;
+   }
+  }
+ }
+ assert.equal(checked,12);
+});

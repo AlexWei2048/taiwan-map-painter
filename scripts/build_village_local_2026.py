@@ -179,6 +179,10 @@ def main(cache=None):
     save(ROOT / 'reports/village-2026-mayor-intake.json', {'schemaVersion': 1, 'date': '2026-12-12',
          'nature': 'regular', 'scope': 'mayor:65000; mayor:09020', 'counties': reports,
          'remaining': ['其他20县市', '原件未列的1076村里编码与35乡镇正式编码', '当届准确边界', '独立第三源及跨年同一性']})
+    # Rebuild subsequent accepted station batches when refreshing the original two counties.
+    if (ROOT / 'sources/villages/2026-regular-evidence.json').exists():
+        from build_village_2026_precincts import refresh
+        refresh()
     print(json.dumps({k: v for k, v in dataset.items() if k not in ['counties', 'sourceFiles']}, ensure_ascii=False))
 
 

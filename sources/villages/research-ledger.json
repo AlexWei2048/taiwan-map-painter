@@ -181,6 +181,943 @@
         "核对当届名录和准确边界",
         "其余合并项保留原始票表和独立核验任务"
       ]
+    },
+    {
+      "id": "village-20261128-mayor-general-eight",
+      "branch": "data/2026-village-bulk-1212",
+      "owner": "Work / Codex",
+      "claimedAt": "2026-12-12T22:59:00+08:00",
+      "scope": "2026-11-28 regular mayor regional",
+      "taskIds": [
+        "village-scope:mayor:2026:苗栗县",
+        "village-scope:mayor:2026:云林县",
+        "village-scope:mayor:2026:屏东县",
+        "village-scope:mayor:2026:澎湖县",
+        "village-scope:mayor:2026:宜兰县",
+        "village-scope:mayor:2026:花莲县",
+        "village-scope:mayor:2026:台东县",
+        "village-scope:mayor:2026:连江县"
+      ],
+      "state": "accepted_returns_partial_geography",
+      "researchIndex": "sources/villages/2026-regular-evidence.json",
+      "evidence": [
+        "reports/village-2026-precincts.json",
+        "assets/village-elections/2026-mayor-regional"
+      ],
+      "totals": {
+        "contests": 8,
+        "stations": 3035,
+        "single": 1766,
+        "combined": 7,
+        "statistics": 7092,
+        "voteCells": 6059,
+        "checks": 951
+      },
+      "decision": "当届原件或归档逐所重算，台湾选举资料网站 TaiwanVotes 按当届乡镇、村里成员集合、选区、号次逐票格一致。政大当次目录最高2024，未判定无档。姓名异文原值见报告。连江合并单元禁止拆票。",
+      "remaining": [
+        "当届代码与边界、跨年同一性、政大独立核查",
+        "花莲泰昌里14邻双列",
+        "云林琼埔村及屏东玛家乡三和村参考定位"
+      ]
+    },
+    {
+      "id": "village-20261128-council-general-eight",
+      "branch": "data/2026-village-bulk-1212",
+      "owner": "Work / Codex",
+      "claimedAt": "2026-12-12T22:59:00+08:00",
+      "scope": "2026-11-28 regular council regional",
+      "taskIds": [
+        "village-scope:council:2026:苗栗县",
+        "village-scope:council:2026:云林县",
+        "village-scope:council:2026:屏东县",
+        "village-scope:council:2026:澎湖县",
+        "village-scope:council:2026:宜兰县",
+        "village-scope:council:2026:花莲县",
+        "village-scope:council:2026:台东县",
+        "village-scope:council:2026:连江县"
+      ],
+      "state": "accepted_returns_partial_geography",
+      "researchIndex": "sources/villages/2026-regular-evidence.json",
+      "evidence": [
+        "reports/village-2026-precincts.json",
+        "assets/village-elections/2026-council-regional"
+      ],
+      "totals": {
+        "contests": 49,
+        "stations": 3035,
+        "single": 1766,
+        "combined": 7,
+        "statistics": 7092,
+        "voteCells": 17080,
+        "checks": 1536
+      },
+      "decision": "当届原件或归档逐所重算，台湾选举资料网站 TaiwanVotes 按当届乡镇、村里成员集合、选区、号次逐票格一致。政大当次目录最高2024，未判定无档。姓名异文原值见报告。连江合并单元禁止拆票。",
+      "remaining": [
+        "当届代码与边界、跨年同一性、政大独立核查",
+        "花莲泰昌里14邻双列",
+        "云林琼埔村及屏东玛家乡三和村参考定位",
+        "平地及山地议员另核辖区，禁用一般所别代填"
+      ]
+    },
+    {
+      "id": "village-20261128-township-general-eight",
+      "branch": "data/2026-village-bulk-1212",
+      "owner": "Work / Codex",
+      "claimedAt": "2026-12-12T22:59:00+08:00",
+      "scope": "2026-11-28 regular township regional",
+      "taskIds": [
+        "village-scope:township:2026:苗栗县",
+        "village-scope:township:2026:云林县",
+        "village-scope:township:2026:屏东县",
+        "village-scope:township:2026:澎湖县",
+        "village-scope:township:2026:宜兰县",
+        "village-scope:township:2026:花莲县",
+        "village-scope:township:2026:台东县",
+        "village-scope:township:2026:连江县"
+      ],
+      "state": "accepted_returns_partial_geography",
+      "researchIndex": "sources/villages/2026-regular-evidence.json",
+      "evidence": [
+        "reports/village-2026-precincts.json",
+        "assets/village-elections/2026-township-regional"
+      ],
+      "totals": {
+        "contests": 122,
+        "stations": 3035,
+        "single": 1766,
+        "combined": 7,
+        "statistics": 7092,
+        "voteCells": 4399,
+        "checks": 779
+      },
+      "decision": "当届原件或归档逐所重算，台湾选举资料网站 TaiwanVotes 按当届乡镇、村里成员集合、选区、号次逐票格一致。政大当次目录最高2024，未判定无档。姓名异文原值见报告。连江合并单元禁止拆票。",
+      "remaining": [
+        "当届代码与边界、跨年同一性、政大独立核查",
+        "花莲泰昌里14邻双列",
+        "云林琼埔村及屏东玛家乡三和村参考定位"
+      ]
+    },
+    {
+      "id": "village-2026-township-regional-09020-1212",
+      "branch": "data/2026-ntp-kinmen",
+      "owner": "Work / Codex",
+      "claimedAt": "2026-12-12T23:16:00+08:00",
+      "scope": "金门县 2026-township-regional",
+      "taskIds": [
+        "village:2026-township-regional:09020:source:2026-mayor:09020:金城鎮",
+        "village:2026-township-regional:09020:source:2026-mayor:09020:金寧鄉",
+        "village:2026-township-regional:09020:source:2026-mayor:09020:金湖鎮",
+        "village:2026-township-regional:09020:source:2026-mayor:09020:金沙鎮",
+        "village:2026-township-regional:09020:source:2026-mayor:09020:烈嶼鄉",
+        "village:2026-township-regional:09020:source:2026-mayor:09020:烏坵鄉"
+      ],
+      "state": "accepted_returns_partial_geography",
+      "researchIndex": "sources/villages/2026-ntp-km-evidence.json",
+      "evidence": [
+        "reports/village-2026-ntp-km.json",
+        "assets/village-elections/2026-township-regional/09020.json"
+      ],
+      "totals": {
+        "units": 37,
+        "villages": 37,
+        "combined": 0,
+        "unresolved": 0,
+        "voteCells": 96,
+        "stations": 101,
+        "checks": 40
+      },
+      "decision": "按当届分票种逐所、原表范围及上级对账。新北平地和山地议员单列行与合并范围重合时单列部分不作为整里。市长只新增逐所对应。苗栗 #746 复核不重复计入。",
+      "remaining": [
+        "独立复核、当届代码、边界及跨年可比性"
+      ]
+    },
+    {
+      "id": "village-2026-council-regional-09020-1212",
+      "branch": "data/2026-ntp-kinmen",
+      "owner": "Work / Codex",
+      "claimedAt": "2026-12-12T23:16:00+08:00",
+      "scope": "金门县 2026-council-regional",
+      "taskIds": [
+        "village:2026-council-regional:09020:source:2026-mayor:09020:金城鎮",
+        "village:2026-council-regional:09020:source:2026-mayor:09020:金寧鄉",
+        "village:2026-council-regional:09020:source:2026-mayor:09020:烈嶼鄉",
+        "village:2026-council-regional:09020:source:2026-mayor:09020:烏坵鄉",
+        "village:2026-council-regional:09020:source:2026-mayor:09020:金湖鎮",
+        "village:2026-council-regional:09020:source:2026-mayor:09020:金沙鎮"
+      ],
+      "state": "accepted_returns_partial_geography",
+      "researchIndex": "sources/villages/2026-ntp-km-evidence.json",
+      "evidence": [
+        "reports/village-2026-ntp-km.json",
+        "assets/village-elections/2026-council-regional/09020.json"
+      ],
+      "totals": {
+        "units": 37,
+        "villages": 37,
+        "combined": 0,
+        "unresolved": 0,
+        "voteCells": 500,
+        "stations": 101,
+        "checks": 129
+      },
+      "decision": "按当届分票种逐所、原表范围及上级对账。新北平地和山地议员单列行与合并范围重合时单列部分不作为整里。市长只新增逐所对应。苗栗 #746 复核不重复计入。",
+      "remaining": [
+        "独立复核、当届代码、边界及跨年可比性"
+      ]
+    },
+    {
+      "id": "village-2026-township-regional-65000-1212",
+      "branch": "data/2026-ntp-kinmen",
+      "owner": "Work / Codex",
+      "claimedAt": "2026-12-12T23:16:00+08:00",
+      "scope": "新北市 2026-township-regional",
+      "taskIds": [
+        "village:2026-township-regional:65000:source:2026-mayor:65000:烏來區"
+      ],
+      "state": "accepted_returns_partial_geography",
+      "researchIndex": "sources/villages/2026-ntp-km-evidence.json",
+      "evidence": [
+        "reports/village-2026-ntp-km.json",
+        "assets/village-elections/2026-township-regional/65000.json"
+      ],
+      "totals": {
+        "units": 5,
+        "villages": 5,
+        "combined": 0,
+        "unresolved": 0,
+        "voteCells": 15,
+        "stations": 7,
+        "checks": 7
+      },
+      "decision": "按当届分票种逐所、原表范围及上级对账。新北平地和山地议员单列行与合并范围重合时单列部分不作为整里。市长只新增逐所对应。苗栗 #746 复核不重复计入。",
+      "remaining": [
+        "独立复核、当届代码、边界及跨年可比性"
+      ]
+    },
+    {
+      "id": "village-2026-council-regional-65000-1212",
+      "branch": "data/2026-ntp-kinmen",
+      "owner": "Work / Codex",
+      "claimedAt": "2026-12-12T23:16:00+08:00",
+      "scope": "新北市 2026-council-regional",
+      "taskIds": [
+        "village:2026-council-regional:65000:source:2026-mayor:65000:石門區",
+        "village:2026-council-regional:65000:source:2026-mayor:65000:三芝區",
+        "village:2026-council-regional:65000:source:2026-mayor:65000:淡水區",
+        "village:2026-council-regional:65000:source:2026-mayor:65000:八里區",
+        "village:2026-council-regional:65000:source:2026-mayor:65000:林口區",
+        "village:2026-council-regional:65000:source:2026-mayor:65000:五股區",
+        "village:2026-council-regional:65000:source:2026-mayor:65000:泰山區",
+        "village:2026-council-regional:65000:source:2026-mayor:65000:新莊區",
+        "village:2026-council-regional:65000:source:2026-mayor:65000:蘆洲區",
+        "village:2026-council-regional:65000:source:2026-mayor:65000:三重區",
+        "village:2026-council-regional:65000:source:2026-mayor:65000:板橋區",
+        "village:2026-council-regional:65000:source:2026-mayor:65000:中和區",
+        "village:2026-council-regional:65000:source:2026-mayor:65000:永和區",
+        "village:2026-council-regional:65000:source:2026-mayor:65000:樹林區",
+        "village:2026-council-regional:65000:source:2026-mayor:65000:鶯歌區",
+        "village:2026-council-regional:65000:source:2026-mayor:65000:土城區",
+        "village:2026-council-regional:65000:source:2026-mayor:65000:三峽區",
+        "village:2026-council-regional:65000:source:2026-mayor:65000:新店區",
+        "village:2026-council-regional:65000:source:2026-mayor:65000:深坑區",
+        "village:2026-council-regional:65000:source:2026-mayor:65000:石碇區",
+        "village:2026-council-regional:65000:source:2026-mayor:65000:坪林區",
+        "village:2026-council-regional:65000:source:2026-mayor:65000:烏來區",
+        "village:2026-council-regional:65000:source:2026-mayor:65000:平溪區",
+        "village:2026-council-regional:65000:source:2026-mayor:65000:瑞芳區",
+        "village:2026-council-regional:65000:source:2026-mayor:65000:雙溪區",
+        "village:2026-council-regional:65000:source:2026-mayor:65000:貢寮區",
+        "village:2026-council-regional:65000:source:2026-mayor:65000:金山區",
+        "village:2026-council-regional:65000:source:2026-mayor:65000:萬里區",
+        "village:2026-council-regional:65000:source:2026-mayor:65000:汐止區"
+      ],
+      "state": "accepted_returns_partial_geography",
+      "researchIndex": "sources/villages/2026-ntp-km-evidence.json",
+      "evidence": [
+        "reports/village-2026-ntp-km.json",
+        "assets/village-elections/2026-council-regional/65000.json"
+      ],
+      "totals": {
+        "units": 1039,
+        "villages": 1039,
+        "combined": 0,
+        "unresolved": 0,
+        "voteCells": 10426,
+        "stations": 2728,
+        "checks": 495
+      },
+      "decision": "按当届分票种逐所、原表范围及上级对账。新北平地和山地议员单列行与合并范围重合时单列部分不作为整里。市长只新增逐所对应。苗栗 #746 复核不重复计入。",
+      "remaining": [
+        "独立复核、当届代码、边界及跨年可比性"
+      ]
+    },
+    {
+      "id": "village-2026-council-plains-65000-1212",
+      "branch": "data/2026-ntp-kinmen",
+      "owner": "Work / Codex",
+      "claimedAt": "2026-12-12T23:16:00+08:00",
+      "scope": "新北市 2026-council-plains",
+      "taskIds": [
+        "village:2026-council-plains:65000:source:2026-mayor:65000:石門區",
+        "village:2026-council-plains:65000:source:2026-mayor:65000:三芝區",
+        "village:2026-council-plains:65000:source:2026-mayor:65000:淡水區",
+        "village:2026-council-plains:65000:source:2026-mayor:65000:八里區",
+        "village:2026-council-plains:65000:source:2026-mayor:65000:林口區",
+        "village:2026-council-plains:65000:source:2026-mayor:65000:五股區",
+        "village:2026-council-plains:65000:source:2026-mayor:65000:泰山區",
+        "village:2026-council-plains:65000:source:2026-mayor:65000:新莊區",
+        "village:2026-council-plains:65000:source:2026-mayor:65000:蘆洲區",
+        "village:2026-council-plains:65000:source:2026-mayor:65000:三重區",
+        "village:2026-council-plains:65000:source:2026-mayor:65000:板橋區",
+        "village:2026-council-plains:65000:source:2026-mayor:65000:中和區",
+        "village:2026-council-plains:65000:source:2026-mayor:65000:永和區",
+        "village:2026-council-plains:65000:source:2026-mayor:65000:樹林區",
+        "village:2026-council-plains:65000:source:2026-mayor:65000:鶯歌區",
+        "village:2026-council-plains:65000:source:2026-mayor:65000:土城區",
+        "village:2026-council-plains:65000:source:2026-mayor:65000:三峽區",
+        "village:2026-council-plains:65000:source:2026-mayor:65000:新店區",
+        "village:2026-council-plains:65000:source:2026-mayor:65000:深坑區",
+        "village:2026-council-plains:65000:source:2026-mayor:65000:石碇區",
+        "village:2026-council-plains:65000:source:2026-mayor:65000:坪林區",
+        "village:2026-council-plains:65000:source:2026-mayor:65000:烏來區",
+        "village:2026-council-plains:65000:source:2026-mayor:65000:平溪區",
+        "village:2026-council-plains:65000:source:2026-mayor:65000:瑞芳區",
+        "village:2026-council-plains:65000:source:2026-mayor:65000:雙溪區",
+        "village:2026-council-plains:65000:source:2026-mayor:65000:貢寮區",
+        "village:2026-council-plains:65000:source:2026-mayor:65000:金山區",
+        "village:2026-council-plains:65000:source:2026-mayor:65000:萬里區",
+        "village:2026-council-plains:65000:source:2026-mayor:65000:汐止區"
+      ],
+      "state": "accepted_returns_partial_geography",
+      "researchIndex": "sources/villages/2026-ntp-km-evidence.json",
+      "evidence": [
+        "reports/village-2026-ntp-km.json",
+        "assets/village-elections/2026-council-plains/65000.json"
+      ],
+      "totals": {
+        "units": 1050,
+        "villages": 975,
+        "combined": 27,
+        "unresolved": 48,
+        "voteCells": 7350,
+        "stations": 2728,
+        "checks": 330
+      },
+      "decision": "按当届分票种逐所、原表范围及上级对账。新北平地和山地议员单列行与合并范围重合时单列部分不作为整里。市长只新增逐所对应。苗栗 #746 复核不重复计入。",
+      "remaining": [
+        "独立复核、当届代码、边界及跨年可比性"
+      ]
+    },
+    {
+      "id": "village-2026-council-mountain-65000-1212",
+      "branch": "data/2026-ntp-kinmen",
+      "owner": "Work / Codex",
+      "claimedAt": "2026-12-12T23:16:00+08:00",
+      "scope": "新北市 2026-council-mountain",
+      "taskIds": [
+        "village:2026-council-mountain:65000:source:2026-mayor:65000:石門區",
+        "village:2026-council-mountain:65000:source:2026-mayor:65000:三芝區",
+        "village:2026-council-mountain:65000:source:2026-mayor:65000:淡水區",
+        "village:2026-council-mountain:65000:source:2026-mayor:65000:八里區",
+        "village:2026-council-mountain:65000:source:2026-mayor:65000:林口區",
+        "village:2026-council-mountain:65000:source:2026-mayor:65000:五股區",
+        "village:2026-council-mountain:65000:source:2026-mayor:65000:泰山區",
+        "village:2026-council-mountain:65000:source:2026-mayor:65000:新莊區",
+        "village:2026-council-mountain:65000:source:2026-mayor:65000:蘆洲區",
+        "village:2026-council-mountain:65000:source:2026-mayor:65000:三重區",
+        "village:2026-council-mountain:65000:source:2026-mayor:65000:板橋區",
+        "village:2026-council-mountain:65000:source:2026-mayor:65000:中和區",
+        "village:2026-council-mountain:65000:source:2026-mayor:65000:永和區",
+        "village:2026-council-mountain:65000:source:2026-mayor:65000:樹林區",
+        "village:2026-council-mountain:65000:source:2026-mayor:65000:鶯歌區",
+        "village:2026-council-mountain:65000:source:2026-mayor:65000:土城區",
+        "village:2026-council-mountain:65000:source:2026-mayor:65000:三峽區",
+        "village:2026-council-mountain:65000:source:2026-mayor:65000:新店區",
+        "village:2026-council-mountain:65000:source:2026-mayor:65000:深坑區",
+        "village:2026-council-mountain:65000:source:2026-mayor:65000:石碇區",
+        "village:2026-council-mountain:65000:source:2026-mayor:65000:坪林區",
+        "village:2026-council-mountain:65000:source:2026-mayor:65000:烏來區",
+        "village:2026-council-mountain:65000:source:2026-mayor:65000:平溪區",
+        "village:2026-council-mountain:65000:source:2026-mayor:65000:瑞芳區",
+        "village:2026-council-mountain:65000:source:2026-mayor:65000:雙溪區",
+        "village:2026-council-mountain:65000:source:2026-mayor:65000:貢寮區",
+        "village:2026-council-mountain:65000:source:2026-mayor:65000:金山區",
+        "village:2026-council-mountain:65000:source:2026-mayor:65000:萬里區",
+        "village:2026-council-mountain:65000:source:2026-mayor:65000:汐止區"
+      ],
+      "state": "accepted_returns_partial_geography",
+      "researchIndex": "sources/villages/2026-ntp-km-evidence.json",
+      "evidence": [
+        "reports/village-2026-ntp-km.json",
+        "assets/village-elections/2026-council-mountain/65000.json"
+      ],
+      "totals": {
+        "units": 1071,
+        "villages": 940,
+        "combined": 45,
+        "unresolved": 86,
+        "voteCells": 6426,
+        "stations": 2728,
+        "checks": 300
+      },
+      "decision": "按当届分票种逐所、原表范围及上级对账。新北平地和山地议员单列行与合并范围重合时单列部分不作为整里。市长只新增逐所对应。苗栗 #746 复核不重复计入。",
+      "remaining": [
+        "独立复核、当届代码、边界及跨年可比性"
+      ]
+    },
+    {
+      "id": "village-2026-mayor-regional-65000-1212",
+      "branch": "data/2026-ntp-kinmen",
+      "owner": "Work / Codex",
+      "claimedAt": "2026-12-12T23:16:00+08:00",
+      "scope": "新北市 2026-mayor-regional",
+      "taskIds": [
+        "village:2026-mayor-regional:65000:source:2026-mayor:65000:石門區",
+        "village:2026-mayor-regional:65000:source:2026-mayor:65000:三芝區",
+        "village:2026-mayor-regional:65000:source:2026-mayor:65000:淡水區",
+        "village:2026-mayor-regional:65000:source:2026-mayor:65000:八里區",
+        "village:2026-mayor-regional:65000:source:2026-mayor:65000:林口區",
+        "village:2026-mayor-regional:65000:source:2026-mayor:65000:五股區",
+        "village:2026-mayor-regional:65000:source:2026-mayor:65000:泰山區",
+        "village:2026-mayor-regional:65000:source:2026-mayor:65000:新莊區",
+        "village:2026-mayor-regional:65000:source:2026-mayor:65000:蘆洲區",
+        "village:2026-mayor-regional:65000:source:2026-mayor:65000:三重區",
+        "village:2026-mayor-regional:65000:source:2026-mayor:65000:板橋區",
+        "village:2026-mayor-regional:65000:source:2026-mayor:65000:中和區",
+        "village:2026-mayor-regional:65000:source:2026-mayor:65000:永和區",
+        "village:2026-mayor-regional:65000:source:2026-mayor:65000:樹林區",
+        "village:2026-mayor-regional:65000:source:2026-mayor:65000:鶯歌區",
+        "village:2026-mayor-regional:65000:source:2026-mayor:65000:土城區",
+        "village:2026-mayor-regional:65000:source:2026-mayor:65000:三峽區",
+        "village:2026-mayor-regional:65000:source:2026-mayor:65000:新店區",
+        "village:2026-mayor-regional:65000:source:2026-mayor:65000:深坑區",
+        "village:2026-mayor-regional:65000:source:2026-mayor:65000:石碇區",
+        "village:2026-mayor-regional:65000:source:2026-mayor:65000:坪林區",
+        "village:2026-mayor-regional:65000:source:2026-mayor:65000:烏來區",
+        "village:2026-mayor-regional:65000:source:2026-mayor:65000:平溪區",
+        "village:2026-mayor-regional:65000:source:2026-mayor:65000:瑞芳區",
+        "village:2026-mayor-regional:65000:source:2026-mayor:65000:雙溪區",
+        "village:2026-mayor-regional:65000:source:2026-mayor:65000:貢寮區",
+        "village:2026-mayor-regional:65000:source:2026-mayor:65000:金山區",
+        "village:2026-mayor-regional:65000:source:2026-mayor:65000:萬里區",
+        "village:2026-mayor-regional:65000:source:2026-mayor:65000:汐止區"
+      ],
+      "state": "accepted_returns_partial_geography",
+      "researchIndex": "sources/villages/2026-ntp-km-evidence.json",
+      "evidence": [
+        "reports/village-2026-ntp-km.json",
+        "assets/village-elections/2026-mayor-regional/65000.json"
+      ],
+      "totals": {
+        "units": 0,
+        "villages": 0,
+        "combined": 0,
+        "unresolved": 0,
+        "voteCells": 0,
+        "stations": 2728,
+        "checks": 0
+      },
+      "decision": "按当届分票种逐所、原表范围及上级对账。新北平地和山地议员单列行与合并范围重合时单列部分不作为整里。市长只新增逐所对应。苗栗 #746 复核不重复计入。",
+      "remaining": [
+        "独立复核、当届代码、边界及跨年可比性"
+      ]
+    },
+    {
+      "id": "survey-revisions-202511-202604",
+      "branch": "data/2026-boundary-events",
+      "owner": "Work / Codex",
+      "claimedAt": "2026-12-12T23:24:00+08:00",
+      "scope": "测绘修正和法定拆分日期、同名风险及当届参考定位",
+      "taskIds": [
+        "village:2026-council-regional:10002:10002070",
+        "village:2026-council-regional:10002:10002060",
+        "village:2026-mayor-regional:10002:10002060",
+        "village:2026-mayor-regional:10002:10002070",
+        "village:2026-township-regional:10002:10002060",
+        "village:2026-township-regional:10002:10002070",
+        "village:2024-legislative-mountain:10002:10002060",
+        "village:2024-legislative-mountain:10002:10002070",
+        "village:2024-legislative-mountain:67000:67000100",
+        "village:2024-legislative-party:10002:10002060",
+        "village:2024-legislative-party:10002:10002070",
+        "village:2024-legislative-party:67000:67000100",
+        "village:2024-legislative-plains:10002:10002060",
+        "village:2024-legislative-plains:10002:10002070",
+        "village:2024-legislative-plains:67000:67000100",
+        "village:2024-legislative-regional:10002:10002060",
+        "village:2024-legislative-regional:10002:10002070",
+        "village:2024-legislative-regional:67000:67000100",
+        "village:2024-president-regional:10002:10002060",
+        "village:2024-president-regional:10002:10002070",
+        "village:2024-president-regional:67000:67000100",
+        "village:2022-mayor-regional:10002:10002060",
+        "village:2022-mayor-regional:10002:10002070",
+        "village:2022-mayor-regional:67000:67000100",
+        "village:2020-president-regional:10002:10002060",
+        "village:2020-president-regional:10002:10002070",
+        "village:2020-president-regional:67000:67000100",
+        "village:2016-president-regional:10002:10002060",
+        "village:2016-president-regional:10002:10002070",
+        "village:2016-president-regional:67000:67000100"
+      ],
+      "state": "accepted_revisions_geometry_pending",
+      "researchIndex": "sources/villages/2026-boundary-evidence.json",
+      "evidence": [
+        "assets/village-history/changes-202511-202604.json",
+        "assets/village-geography.json",
+        "sources/villages/2026-reference-review.json"
+      ],
+      "totals": {
+        "revisions": 820,
+        "newLegalEvents": 1,
+        "referenceMatchesAdded": 12,
+        "affectedBallotUnits": 98,
+        "exactBoundaries": 0
+      },
+      "decision": "完整原件指纹通过，复算 735+85 行。壮围和官田不重复计数。原表单元保留，未按边界或人口分票。",
+      "remaining": [
+        "玛家乡三和村独立几何、跨年同一性、当届边界"
+      ]
+    },
+    {
+      "id": "precinct-2024-legislative-mountain-1212",
+      "branch": "data/2024-party-precincts",
+      "owner": "Work / Codex",
+      "claimedAt": "2026-12-12T23:36:00+08:00",
+      "scope": "2024-legislative-mountain",
+      "taskIds": [
+        "2024-legislative-mountain:09007",
+        "2024-legislative-mountain:09020",
+        "2024-legislative-mountain:10002",
+        "2024-legislative-mountain:10004",
+        "2024-legislative-mountain:10005",
+        "2024-legislative-mountain:10007",
+        "2024-legislative-mountain:10008",
+        "2024-legislative-mountain:10009",
+        "2024-legislative-mountain:10010",
+        "2024-legislative-mountain:10013",
+        "2024-legislative-mountain:10014",
+        "2024-legislative-mountain:10015",
+        "2024-legislative-mountain:10016",
+        "2024-legislative-mountain:10017",
+        "2024-legislative-mountain:10018",
+        "2024-legislative-mountain:10020",
+        "2024-legislative-mountain:63000",
+        "2024-legislative-mountain:64000",
+        "2024-legislative-mountain:65000",
+        "2024-legislative-mountain:66000",
+        "2024-legislative-mountain:67000",
+        "2024-legislative-mountain:68000"
+      ],
+      "state": "accepted_station_returns_partial_geography",
+      "evidence": [
+        "reports/village-precinct-intake.json",
+        "assets/village-precincts/2024-legislative-mountain.json",
+        "sources/villages/2024-penghu-evidence.json"
+      ],
+      "totals": {
+        "units": 7814,
+        "stations": 17795,
+        "voteCells": 177950,
+        "statistics": 71180,
+        "checks": 109396
+      },
+      "decision": "同届原表代码及所号逐项核算，原始统计单元不拆分。2024 政党票三源共同范围一致，澎湖五种票按实录另核。既有村里票不重计。",
+      "remaining": [
+        "辖邻与分票种范围复核、历史边界及跨年比较"
+      ]
+    },
+    {
+      "id": "precinct-2024-legislative-party-1212",
+      "branch": "data/2024-party-precincts",
+      "owner": "Work / Codex",
+      "claimedAt": "2026-12-12T23:36:00+08:00",
+      "scope": "2024-legislative-party",
+      "taskIds": [
+        "2024-legislative-party:09007",
+        "2024-legislative-party:09020",
+        "2024-legislative-party:10002",
+        "2024-legislative-party:10004",
+        "2024-legislative-party:10005",
+        "2024-legislative-party:10007",
+        "2024-legislative-party:10008",
+        "2024-legislative-party:10009",
+        "2024-legislative-party:10010",
+        "2024-legislative-party:10013",
+        "2024-legislative-party:10014",
+        "2024-legislative-party:10015",
+        "2024-legislative-party:10016",
+        "2024-legislative-party:10017",
+        "2024-legislative-party:10018",
+        "2024-legislative-party:10020",
+        "2024-legislative-party:63000",
+        "2024-legislative-party:64000",
+        "2024-legislative-party:65000",
+        "2024-legislative-party:66000",
+        "2024-legislative-party:67000",
+        "2024-legislative-party:68000"
+      ],
+      "state": "accepted_station_returns_partial_geography",
+      "evidence": [
+        "reports/village-precinct-intake.json",
+        "assets/village-precincts/2024-legislative-party.json",
+        "sources/villages/2024-penghu-evidence.json"
+      ],
+      "totals": {
+        "units": 7738,
+        "stations": 17795,
+        "voteCells": 284720,
+        "statistics": 71180,
+        "checks": 154760
+      },
+      "decision": "同届原表代码及所号逐项核算，原始统计单元不拆分。2024 政党票三源共同范围一致，澎湖五种票按实录另核。既有村里票不重计。",
+      "remaining": [
+        "辖邻与分票种范围复核、历史边界及跨年比较"
+      ]
+    },
+    {
+      "id": "precinct-2024-legislative-plains-1212",
+      "branch": "data/2024-party-precincts",
+      "owner": "Work / Codex",
+      "claimedAt": "2026-12-12T23:36:00+08:00",
+      "scope": "2024-legislative-plains",
+      "taskIds": [
+        "2024-legislative-plains:09007",
+        "2024-legislative-plains:09020",
+        "2024-legislative-plains:10002",
+        "2024-legislative-plains:10004",
+        "2024-legislative-plains:10005",
+        "2024-legislative-plains:10007",
+        "2024-legislative-plains:10008",
+        "2024-legislative-plains:10009",
+        "2024-legislative-plains:10010",
+        "2024-legislative-plains:10013",
+        "2024-legislative-plains:10014",
+        "2024-legislative-plains:10015",
+        "2024-legislative-plains:10016",
+        "2024-legislative-plains:10017",
+        "2024-legislative-plains:10018",
+        "2024-legislative-plains:10020",
+        "2024-legislative-plains:63000",
+        "2024-legislative-plains:64000",
+        "2024-legislative-plains:65000",
+        "2024-legislative-plains:66000",
+        "2024-legislative-plains:67000",
+        "2024-legislative-plains:68000"
+      ],
+      "state": "accepted_station_returns_partial_geography",
+      "evidence": [
+        "reports/village-precinct-intake.json",
+        "assets/village-precincts/2024-legislative-plains.json",
+        "sources/villages/2024-penghu-evidence.json"
+      ],
+      "totals": {
+        "units": 7812,
+        "stations": 17795,
+        "voteCells": 160155,
+        "statistics": 71180,
+        "checks": 101556
+      },
+      "decision": "同届原表代码及所号逐项核算，原始统计单元不拆分。2024 政党票三源共同范围一致，澎湖五种票按实录另核。既有村里票不重计。",
+      "remaining": [
+        "辖邻与分票种范围复核、历史边界及跨年比较"
+      ]
+    },
+    {
+      "id": "precinct-2024-legislative-regional-1212",
+      "branch": "data/2024-party-precincts",
+      "owner": "Work / Codex",
+      "claimedAt": "2026-12-12T23:36:00+08:00",
+      "scope": "2024-legislative-regional",
+      "taskIds": [
+        "2024-legislative-regional:09007",
+        "2024-legislative-regional:09020",
+        "2024-legislative-regional:10002",
+        "2024-legislative-regional:10004",
+        "2024-legislative-regional:10005",
+        "2024-legislative-regional:10007",
+        "2024-legislative-regional:10008",
+        "2024-legislative-regional:10009",
+        "2024-legislative-regional:10010",
+        "2024-legislative-regional:10013",
+        "2024-legislative-regional:10014",
+        "2024-legislative-regional:10015",
+        "2024-legislative-regional:10016",
+        "2024-legislative-regional:10017",
+        "2024-legislative-regional:10018",
+        "2024-legislative-regional:10020",
+        "2024-legislative-regional:63000",
+        "2024-legislative-regional:64000",
+        "2024-legislative-regional:65000",
+        "2024-legislative-regional:66000",
+        "2024-legislative-regional:67000",
+        "2024-legislative-regional:68000"
+      ],
+      "state": "accepted_station_returns_partial_geography",
+      "evidence": [
+        "reports/village-precinct-intake.json",
+        "assets/village-precincts/2024-legislative-regional.json",
+        "sources/villages/2024-penghu-evidence.json"
+      ],
+      "totals": {
+        "units": 7738,
+        "stations": 17795,
+        "voteCells": 77032,
+        "statistics": 71180,
+        "checks": 63562
+      },
+      "decision": "同届原表代码及所号逐项核算，原始统计单元不拆分。2024 政党票三源共同范围一致，澎湖五种票按实录另核。既有村里票不重计。",
+      "remaining": [
+        "辖邻与分票种范围复核、历史边界及跨年比较"
+      ]
+    },
+    {
+      "id": "precinct-2024-president-regional-1212",
+      "branch": "data/2024-party-precincts",
+      "owner": "Work / Codex",
+      "claimedAt": "2026-12-12T23:36:00+08:00",
+      "scope": "2024-president-regional",
+      "taskIds": [
+        "2024-president-regional:09007",
+        "2024-president-regional:09020",
+        "2024-president-regional:10002",
+        "2024-president-regional:10004",
+        "2024-president-regional:10005",
+        "2024-president-regional:10007",
+        "2024-president-regional:10008",
+        "2024-president-regional:10009",
+        "2024-president-regional:10010",
+        "2024-president-regional:10013",
+        "2024-president-regional:10014",
+        "2024-president-regional:10015",
+        "2024-president-regional:10016",
+        "2024-president-regional:10017",
+        "2024-president-regional:10018",
+        "2024-president-regional:10020",
+        "2024-president-regional:63000",
+        "2024-president-regional:64000",
+        "2024-president-regional:65000",
+        "2024-president-regional:66000",
+        "2024-president-regional:67000",
+        "2024-president-regional:68000"
+      ],
+      "state": "accepted_station_returns_partial_geography",
+      "evidence": [
+        "reports/village-precinct-intake.json",
+        "assets/village-precincts/2024-president-regional.json",
+        "sources/villages/2024-penghu-evidence.json"
+      ],
+      "totals": {
+        "units": 7738,
+        "stations": 17795,
+        "voteCells": 53385,
+        "statistics": 71180,
+        "checks": 54166
+      },
+      "decision": "同届原表代码及所号逐项核算，原始统计单元不拆分。2024 政党票三源共同范围一致，澎湖五种票按实录另核。既有村里票不重计。",
+      "remaining": [
+        "辖邻与分票种范围复核、历史边界及跨年比较"
+      ]
+    },
+    {
+      "id": "precinct-2020-president-regional-1212",
+      "branch": "data/2024-party-precincts",
+      "owner": "Work / Codex",
+      "claimedAt": "2026-12-12T23:36:00+08:00",
+      "scope": "2020-president-regional",
+      "taskIds": [
+        "2020-president-regional:09007",
+        "2020-president-regional:09020",
+        "2020-president-regional:10002",
+        "2020-president-regional:10004",
+        "2020-president-regional:10005",
+        "2020-president-regional:10007",
+        "2020-president-regional:10008",
+        "2020-president-regional:10009",
+        "2020-president-regional:10010",
+        "2020-president-regional:10013",
+        "2020-president-regional:10014",
+        "2020-president-regional:10015",
+        "2020-president-regional:10016",
+        "2020-president-regional:10017",
+        "2020-president-regional:10018",
+        "2020-president-regional:10020",
+        "2020-president-regional:63000",
+        "2020-president-regional:64000",
+        "2020-president-regional:65000",
+        "2020-president-regional:66000",
+        "2020-president-regional:67000",
+        "2020-president-regional:68000"
+      ],
+      "state": "accepted_station_returns_partial_geography",
+      "evidence": [
+        "reports/village-precinct-intake.json",
+        "assets/village-precincts/2020-president-regional.json"
+      ],
+      "totals": {
+        "units": 7737,
+        "stations": 17226,
+        "voteCells": 51678,
+        "statistics": 68904,
+        "checks": 54159
+      },
+      "decision": "同届原表代码及所号逐项核算，原始统计单元不拆分。2024 政党票三源共同范围一致，澎湖五种票按实录另核。既有村里票不重计。",
+      "remaining": [
+        "辖邻与分票种范围复核、历史边界及跨年比较"
+      ]
+    },
+    {
+      "id": "precinct-2016-president-regional-1212",
+      "branch": "data/2024-party-precincts",
+      "owner": "Work / Codex",
+      "claimedAt": "2026-12-12T23:36:00+08:00",
+      "scope": "2016-president-regional",
+      "taskIds": [
+        "2016-president-regional:09007",
+        "2016-president-regional:09020",
+        "2016-president-regional:10002",
+        "2016-president-regional:10004",
+        "2016-president-regional:10005",
+        "2016-president-regional:10007",
+        "2016-president-regional:10008",
+        "2016-president-regional:10009",
+        "2016-president-regional:10010",
+        "2016-president-regional:10013",
+        "2016-president-regional:10014",
+        "2016-president-regional:10015",
+        "2016-president-regional:10016",
+        "2016-president-regional:10017",
+        "2016-president-regional:10018",
+        "2016-president-regional:10020",
+        "2016-president-regional:63000",
+        "2016-president-regional:64000",
+        "2016-president-regional:65000",
+        "2016-president-regional:66000",
+        "2016-president-regional:67000",
+        "2016-president-regional:68000"
+      ],
+      "state": "accepted_station_returns_partial_geography",
+      "evidence": [
+        "reports/village-precinct-intake.json",
+        "assets/village-precincts/2016-president-regional.json"
+      ],
+      "totals": {
+        "units": 7825,
+        "stations": 15582,
+        "voteCells": 46746,
+        "statistics": 62328,
+        "checks": 54775
+      },
+      "decision": "同届原表代码及所号逐项核算，原始统计单元不拆分。2024 政党票三源共同范围一致，澎湖五种票按实录另核。既有村里票不重计。",
+      "remaining": [
+        "辖邻与分票种范围复核、历史边界及跨年比较"
+      ]
+    },
+    {
+      "id": "precinct-2022-mayor-regional-city-1212",
+      "branch": "data/2024-party-precincts",
+      "owner": "Work / Codex",
+      "claimedAt": "2026-12-12T23:36:00+08:00",
+      "scope": "2022-mayor-regional",
+      "taskIds": [
+        "2022-mayor-regional:09007",
+        "2022-mayor-regional:09020",
+        "2022-mayor-regional:10002",
+        "2022-mayor-regional:10004",
+        "2022-mayor-regional:10005",
+        "2022-mayor-regional:10007",
+        "2022-mayor-regional:10008",
+        "2022-mayor-regional:10009",
+        "2022-mayor-regional:10010",
+        "2022-mayor-regional:10013",
+        "2022-mayor-regional:10014",
+        "2022-mayor-regional:10015",
+        "2022-mayor-regional:10016",
+        "2022-mayor-regional:10017",
+        "2022-mayor-regional:10018"
+      ],
+      "state": "accepted_station_returns_partial_geography",
+      "evidence": [
+        "reports/village-precinct-intake.json",
+        "assets/village-precincts/2022-mayor-regional-city.json"
+      ],
+      "totals": {
+        "units": 3483,
+        "stations": 6232,
+        "voteCells": 23233,
+        "statistics": 24928,
+        "checks": 26448
+      },
+      "decision": "同届原表代码及所号逐项核算，原始统计单元不拆分。2024 政党票三源共同范围一致，澎湖五种票按实录另核。既有村里票不重计。",
+      "remaining": [
+        "辖邻与分票种范围复核、历史边界及跨年比较"
+      ]
+    },
+    {
+      "id": "precinct-2022-mayor-regional-prv-1212",
+      "branch": "data/2024-party-precincts",
+      "owner": "Work / Codex",
+      "claimedAt": "2026-12-12T23:36:00+08:00",
+      "scope": "2022-mayor-regional",
+      "taskIds": [
+        "2022-mayor-regional:63000",
+        "2022-mayor-regional:64000",
+        "2022-mayor-regional:65000",
+        "2022-mayor-regional:66000",
+        "2022-mayor-regional:67000",
+        "2022-mayor-regional:68000"
+      ],
+      "state": "accepted_station_returns_partial_geography",
+      "evidence": [
+        "reports/village-precinct-intake.json",
+        "assets/village-precincts/2022-mayor-regional-prv.json"
+      ],
+      "totals": {
+        "units": 4168,
+        "stations": 11224,
+        "voteCells": 53270,
+        "statistics": 44896,
+        "checks": 34952
+      },
+      "decision": "同届原表代码及所号逐项核算，原始统计单元不拆分。2024 政党票三源共同范围一致，澎湖五种票按实录另核。既有村里票不重计。",
+      "remaining": [
+        "辖邻与分票种范围复核、历史边界及跨年比较"
+      ]
+    },
+    {
+      "id": "offshore-notices-2012-2024",
+      "scope": "连江、金门 2012 或 2024 的当届投开票所普通配置，按适用年份核对",
+      "branch": "data/2024-offshore-notices",
+      "claimedAt": "2026-12-12T23:47:00+08:00",
+      "owner": "Work / Codex",
+      "taskIds": [
+        "2024-president-regional:09020",
+        "village-scope:president:2012:连江县",
+        "2024-president-regional:09007",
+        "2024-legislative-mountain:09020",
+        "2024-legislative-party:09020",
+        "2024-legislative-plains:09020",
+        "2024-legislative-regional:09020",
+        "village-scope:legislative:2012:连江县",
+        "2024-legislative-mountain:09007",
+        "2024-legislative-party:09007",
+        "2024-legislative-plains:09007",
+        "2024-legislative-regional:09007"
+      ],
+      "state": "accepted_official_notices",
+      "evidence": [
+        "sources/villages/2012-2024-offshore-evidence.json",
+        "reports/village-offshore-notices.json"
+      ],
+      "totals": {
+        "noticeStations": 113,
+        "additionalVotes": 0
+      },
+      "decision": "公告原件第 2 页与五种票均列桥仔村在第 7 所。金门普通辖邻不适用于集中开票的少数民族票。",
+      "remaining": [
+        "2012 连江原始票表",
+        "当届村界及跨年对应"
+      ]
     }
   ]
 }

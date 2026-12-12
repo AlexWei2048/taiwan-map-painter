@@ -1,0 +1,53 @@
+{
+  "id": "2026-taitung-mayor-station-returns-20261212",
+  "status": "research_completed_pending_project_review",
+  "mainReviewBase": "a13371fae53302877dc90fe0152c255946a3a474",
+  "scope": {
+    "electionDate": "2026-11-28",
+    "nature": "regular",
+    "office": "mayor",
+    "county": "臺東縣",
+    "countyCode": "10014",
+    "level": "polling_station",
+    "field": "candidate_votes",
+    "rows": 944
+  },
+  "relatedResearch": {
+    "pollingAssignmentPR": 702,
+    "pollingAssignmentCommit": "99898aed8a7a005961947b2838d0ed26bea70177",
+    "join": "town and station number only; no final village scope presumption"
+  },
+  "taskLinks": [
+    {
+      "id": "8673ec266bf3f9d12a4a9626",
+      "disposition": "attach CEC station evidence only; do not close independent verification"
+    }
+  ],
+  "sources": {
+    "cec": {
+      "status": "record",
+      "authority": "中央選舉委員會",
+      "portal": "https://vote.cec.gov.tw/2026-local/zh-TW/indexP.html",
+      "navigation": "縣市長 > 候選人得票數 > 臺東縣 > 各鄉鎮市 > 投開票所",
+      "tree": "https://vote.cec.gov.tw/2026-local/assets/def/tree-compiled.2026-local.min.json",
+      "treeSha256": "5710744f07f5b3576ce278f4b3da5df71c6f28e6cc91819bc57bbdb5edf2fa36",
+      "exampleFirstStation": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10014000100000001.html",
+      "rawPageIndex": "source-manifest.json",
+      "tables": "候選人得票數",
+      "archive": "cec-original-pages.tar.gz",
+      "archiveSha256": "d86b721bf634e711c84e4420736dc9c6944a528a88385482a6c6071bd91618eb"
+    },
+    "nccu": {
+      "status": "unchecked"
+    },
+    "taiwanvotes": {
+      "status": "unchecked"
+    }
+  },
+  "adjudication": "官方网页页眉报送计数与实列票格分离，完整性依16组所号索引及已录逐乡县候选票和有效票逐项闭合；不以0/1页眉认定缺报，不把候选票和标为逐所原印有效票。与现有库大体同源，不是独立三源验证。",
+  "open": [
+    "逐所选举人数、实投、有效票原印值和无效票未见于这个候选得票表",
+    "投票日前修订、原印分票种村里／组合统计与当届边界待核",
+    "县议员和乡镇市长另批，不在本PR"
+  ]
+}

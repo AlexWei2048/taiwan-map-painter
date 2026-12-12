@@ -1,0 +1,93 @@
+{
+  "election_date": "2026-11-28",
+  "contest_id": "mayor:65000",
+  "city": "新北市",
+  "nature": "regular",
+  "base_main": "d171abc65ddc3a3fe0cb1d971a6dc190b9a6c110",
+  "new_rows": 2721,
+  "new_candidate_cells": 8163,
+  "new_core_turnout_cells": 10884,
+  "official_rows_verified": 2728,
+  "original_villages_verified": 1039,
+  "districts_verified": 29,
+  "matched_main_candidate_totals": 90,
+  "matched_main_core_turnout_totals": 120,
+  "city_original_totals": {
+    "votes_1": 1055630,
+    "votes_2": 11833,
+    "votes_3": 1120555,
+    "valid_votes": 2188018,
+    "invalid_votes": 20638,
+    "ballots_cast": 2208656,
+    "issued_not_cast": 135,
+    "issued_ballots": 2208791,
+    "unused_ballots": 1225834,
+    "registered_voters": 3434625
+  },
+  "previous_pr_675_station_codes": [
+    "2460",
+    "2461",
+    "2462",
+    "2463",
+    "2464",
+    "2465",
+    "2466"
+  ],
+  "candidate_id_by_number": {
+    "3": "mayor:65000:001",
+    "1": "mayor:65000:002",
+    "2": "mayor:65000:003"
+  },
+  "new_district_precinct_counts": {
+    "石門區": 10,
+    "三芝區": 21,
+    "淡水區": 124,
+    "八里區": 28,
+    "林口區": 87,
+    "五股區": 58,
+    "泰山區": 51,
+    "新莊區": 285,
+    "蘆洲區": 119,
+    "三重區": 247,
+    "板橋區": 360,
+    "中和區": 256,
+    "永和區": 142,
+    "樹林區": 117,
+    "鶯歌區": 60,
+    "土城區": 157,
+    "三峽區": 76,
+    "新店區": 221,
+    "深坑區": 17,
+    "石碇區": 13,
+    "坪林區": 10,
+    "平溪區": 12,
+    "瑞芳區": 47,
+    "雙溪區": 15,
+    "貢寮區": 18,
+    "金山區": 22,
+    "萬里區": 19,
+    "汐止區": 129
+  },
+  "source_review": {
+    "cec": "record; official originals reconciled at station, village, district and city levels",
+    "nccu": "unchecked at station level",
+    "taiwanvotes": "unchecked at station level",
+    "independent_station_tallies": "not established"
+  },
+  "scope_note": "The return table supplies the ballot-specific village. Nominal source pages provide supporting provenance, not as-polled neighborhood boundaries or location coordinates.",
+  "sources": {
+    "station": {
+      "url": "https://web.cec.gov.tw/api/file/06d7e2a5-708a-461b-9c35-80338112d001.pdf",
+      "sha256": "81a8d94c3a263ecd4c726cfd01deac0a910b7d40cad6918b6ffb916b0d104313"
+    },
+    "village": {
+      "url": "https://web.cec.gov.tw/api/file/42a69eb4-8ea0-45c1-a0d3-46a7738b7747.pdf",
+      "sha256": "fef62eb9b31db940b6957a047493c1f3918f0e9509de0f511f46a969b0b294ee"
+    },
+    "nominal_scope": {
+      "url": "https://web.cec.gov.tw/api/file/b1e3eccc-cbb4-496a-a643-d219dbeefe33.pdf",
+      "sha256": "bbfb69cfeb20420e281fcac7189bc954c2288c7a9b6d556e91993e0437391518"
+    }
+  },
+  "source_landing": "https://web.cec.gov.tw/tpcec/article/66417"
+}

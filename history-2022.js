@@ -4,7 +4,7 @@
  const el=id=>document.getElementById(id), db={mayor:[],council:[],township:[],legislative:[]},titles={mayor:'县市长',council:'县市议员',township:'乡镇市区长',legislative:'立法机构民代'};
  let selectedParty='', active=false,kind='mayor',electorate='all',county='',metric='party',scale='district',candidateScope='top',selectedCandidate='',historicalFeatures=[],hsinchuGeometry=null,loaded=false,loading=null,lastResult=[],savedMapScope=null,unmatchedDistricts=new Set(),districtMetadata=[],currentResult=null,snapshotData=null,lastOpenedFeature=null;
  let routeDetail=null,villageLayerRequested=false,villageDrilldownScope=null;
- function villageContext(){return {office:presidentialMode?presidentialOffice:legislativeMode?legislativeOffice:kind,year:presidentialMode?presidentialYear:legislativeMode?legislativeYear:localYear,county,ballot:legislativeMode?legislativeBallot:'regional'}}
+ function villageContext(){return {office:presidentialMode?presidentialOffice:legislativeMode?legislativeOffice:kind,year:presidentialMode?presidentialYear:legislativeMode?legislativeYear:localYear,county,ballot:legislativeMode?legislativeBallot:!presidentialMode&&kind==='council'&&['plains','mountain'].includes(electorate)?electorate:'regional'}}
  function syncVillageLevel(){const select=el('historyScale');if(![...select.options].some(o=>o.value==='village'))select.add(new Option('村里','village'));select.disabled=false;if(villageLayerRequested)select.value='village'}
  function renderVillageLayer(){syncHistoryControls();syncVillageLevel();el('scopeTitle').textContent=yearLabel()+' '+officeTitle()+' · '+(county||'全部地区')+' · 村里';el('historyFocusBox').hidden=true;el('historyLegislativeMapHint').hidden=true;window.HistoryVillages.render({...villageContext(),referenceCounties:data.counties,referenceTowns:data.towns})}
  function setVillageRange({county:nextCounty='',town='',unit=''}={}){if(!active||!villageLayerRequested)return false;county=nextCounty;legislativeFocus='';townFocus='';window.HistoryVillages.setRange(town,unit,nextCounty);el('historyCounty').value=county;resultPage=0;switchMode();render();window.dispatchEvent(new Event('site-route-change'));return true}
@@ -2001,7 +2001,7 @@
   hint.hidden=wrap.scrollWidth<=wrap.clientWidth;
   const drill=el('historyDialogDrilldown'),isTown=state.level==='towns'&&f.name!==f.county;
   if(isTown){
-   const context=villageContext(),ballot=legislativeMode?(allLegislative()?f.electorate:legislativeBallot):'regional';
+   const context=villageContext(),ballot=legislativeMode?(allLegislative()?f.electorate:legislativeBallot):kind==='council'&&!presidentialMode?(allCouncil()?f.electorate:electorate):'regional';
    const districts=[...new Set(rows.map(r=>r.district).filter(Boolean))];
    villageDrilldownScope={...context,county:f.county,town:f.name,ballot,district:legislativeMode&&ballot==='regional'?(districts.length===1?districts[0]:f.voteDistrict||''):'',metric:['share','votes'].includes(metric)?metric:'party'};
   }

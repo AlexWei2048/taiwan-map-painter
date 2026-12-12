@@ -1,0 +1,29 @@
+{
+  "boundaryStatus": "legal_relation_without_verified_vector_geometry",
+  "doNotAllocateVotes": true,
+  "events": [
+    {
+      "townCode": "10002070",
+      "effectiveOn": "2026-03-01",
+      "from": {"name": "員山村", "nlscCode": "10002070001"},
+      "to": [{"name":"員山村","nlscCode":"10002070001"},{"name":"金古村","nlscCode":"10002070017"},{"name":"金泰村","nlscCode":"10002070018"}],
+      "oldNameRetainedNotSameBoundary":true,
+      "change":"split",
+      "source":"https://web.cec.gov.tw/api/file/baf947d9-3ba5-405d-8a70-f4d95c6595bb.pdf#page=2",
+      "sourceDocumentId":"宜選一字第11431501631號",
+      "originalLocalNoticeId":"員鄉民字第1140022524B號",
+      "originalLocalNoticeUrl":"https://www.civil.taichung.gov.tw/media/1343757/%E5%AE%9C%E8%98%AD%E7%B8%A3%E5%93%A1%E5%B1%B1%E9%84%89%E5%93%A1%E5%B1%B1%E6%9D%91%E8%A1%8C%E6%94%BF%E5%8D%80%E5%9F%9F%E6%9A%A8%E5%85%B6%E9%84%B0%E5%88%A5%E8%AA%BF%E6%95%B4%E5%85%AC%E5%91%8A.pdf#page=1",
+      "geometryVerified":false
+    },
+    {
+      "townCode":"67000100",
+      "effectiveOn":"2026-04-30",
+      "from":{"name":"東西庄里","nlscCode":"67000100016"},
+      "to":[{"name":"東庄里","nlscCode":"67000100017"},{"name":"西庄里","nlscCode":"67000100018"}],
+      "oldUnitCeases":true,
+      "change":"split",
+      "source":"https://guantian.tainan.gov.tw/News_Content.aspx?n=26715&s=8811292",
+      "geometryVerified":false
+    }
+  ]
+}

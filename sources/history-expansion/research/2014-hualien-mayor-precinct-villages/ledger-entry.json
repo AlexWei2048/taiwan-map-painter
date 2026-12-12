@@ -1,0 +1,18 @@
+{
+  "taskId": "village-scope:mayor:2014:花莲县",
+  "electionDate": "2014-11-29",
+  "office": "mayor",
+  "ballot": "regional",
+  "countyCode": "10015",
+  "status": "research_ready_for_review",
+  "claim": "花莲县长13乡镇市、300所原始结果、177个有明确原印村里名的汇总；仅本届县长票",
+  "sourceReview": {
+    "cec": {"state":"record","evidence":"cec-precinct-votes.pdf","sha256":"4e93cc6572d9b6a03ab9d6d51b2325049b1e0016fad0f3223eb267f7a663c7e5"},
+    "nccu": {"state":"unchecked","scope":"同届同票种逐所与逐村"},
+    "taiwanvotes": {"state":"unchecked","scope":"同届同票种逐所与逐村"},
+    "reason": "采用明列行政区、村里、投开票所及开票结果的原始表；分栏数字完整闭合，不以地址或现行地理推定归属。"
+  },
+  "coverage": {"stations":300,"villages_by_printed_town_village_pairs":177,"townships":13,"candidates":6},
+  "missing": ["官方村里代码", "当届边界", "独立选举日村里名录", "三源逐村独立核验"],
+  "next": "同届议员原始票表71页（69eef8ce-540a-491b-b4bf-ecf3731765e3），逐选区核实原表及投开票所对应；不要套用县长村里归属。"
+}

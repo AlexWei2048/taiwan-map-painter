@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-12",
+  "voteDate": "2026-11-28",
+  "geometry": "nlsc-2026-11-26",
+  "codeList": "https://build.fhir.org/ig/fhir-nidrs/nidrs/CodeSystem-cdc-village-code.html",
+  "locator": "cdc-village-code-{feature}",
+  "sha256": "358a0e4ba290e6e4b741e525afcf61da52115af09d1a49f4db145967587c7207",
+  "archive": "sources/villages/raw/2026/boundary-review/village-code.html.gz",
+  "secondary": "https://www2.ios.sinica.edu.tw/sc/cht/datafile/tscs19.pdf",
+  "secondaryPages": {
+    "65000200004": 375,
+    "10009200021": 396
+  },
+  "secondarySha256": "0b848e1ed29dea4b1caa26dd86b32cc5546580071e6c39cd65fdd19d190a8b24",
+  "decision": "行政代码表的县市、乡镇、原名与当届单村里原文相符。以该表代码核对参考图形 ID，另校验原始所号及统计单元。仅用于参考定位，禁止写入选举代码、合并单元、历史边界或跨年同一性。",
+  "pairs": [
+    {
+      "feature": "65000120027",
+      "geometryName": "濂新里",
+      "county": "新北市",
+      "town": "瑞芳區",
+      "name": "濓新里",
+      "station": "2519",
+      "unitIds": [
+        "2026-11-28:council:65000:12:瑞芳區:濓新里",
+        "2026-11-28:council:65000:10:瑞芳區:濓新里",
+        "2026-11-28:mayor:65000:瑞芳區:濓新里"
+      ]
+    },
+    {
+      "feature": "65000120028",
+      "geometryName": "濂洞里",
+      "county": "新北市",
+      "town": "瑞芳區",
+      "name": "濓洞里",
+      "station": "2518",
+      "unitIds": [
+        "2026-11-28:council:65000:10:瑞芳區:濓洞里",
+        "2026-11-28:mayor:65000:瑞芳區:濓洞里"
+      ]
+    },
+    {
+      "feature": "65000200004",
+      "geometryName": "石[曹]里",
+      "county": "新北市",
+      "town": "坪林區",
+      "name": "石𥕢里",
+      "station": "2453",
+      "unitIds": [
+        "2026-11-28:council:65000:13:坪林區:石𥕢里",
+        "2026-11-28:council:65000:12:坪林區:石𥕢里",
+        "2026-11-28:council:65000:09:坪林區:石𥕢里",
+        "2026-11-28:mayor:65000:坪林區:石𥕢里"
+      ]
+    },
+    {
+      "feature": "10009200021",
+      "geometryName": "[𣐤]埔村",
+      "county": "雲林縣",
+      "town": "水林鄉",
+      "name": "瓊埔村",
+      "station": "0282",
+      "unitIds": [
+        "2026-11-28:council:10009:06:水林鄉:瓊埔村",
+        "2026-11-28:mayor:10009:水林鄉:瓊埔村",
+        "2026-11-28:township:10009:10009200:水林鄉:瓊埔村"
+      ]
+    }
+  ]
+}
