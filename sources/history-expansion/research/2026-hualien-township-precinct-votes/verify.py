@@ -1,0 +1,141 @@
+"""Reproduce Hualien township chief station votes.
+Usage: verify.py history-2026.json pr722-station-voting-statistics.csv.gz [--write]
+"""
+import csv,gzip,hashlib,html,io,json,re,sys,tarfile
+from collections import defaultdict,Counter
+from decimal import Decimal
+from pathlib import Path
+HERE=Path(__file__).resolve().parent
+URL="https://vote.cec.gov.tw/2026-local/zh-TW/"
+TOWNS=['花蓮市', '鳳林鎮', '玉里鎮', '新城鄉', '吉安鄉', '壽豐鄉', '光復鄉', '豐濱鄉', '瑞穗鄉', '富里鄉', '秀林鄉', '萬榮鄉', '卓溪鄉']
+LOCAL=['花莲市', '凤林镇', '玉里镇', '新城乡', '吉安乡', '寿丰乡', '光复乡', '丰滨乡', '瑞穗乡', '富里乡', '秀林乡', '万荣乡', '卓溪乡']
+HEADER=["註記","號次","姓名","性別","得票數","得票率%","推薦之政黨"]
+
+def clean(x): return ' '.join(html.unescape(re.sub('<[^>]*>','',x)).split())
+def cells(s,tag): return [clean(x) for x in re.findall(fr'<{tag}\b[^>]*>(.*?)</{tag}>',s,re.S)]
+def data(b,town):
+    s=b.decode()
+    title=clean(re.search(r'<b>(.*?)</b>',s).group(1))
+    assert title==f'花蓮縣 鄉鎮市長選舉 {town} 候選人得票數',title
+    assert cells(s,'th')==HEADER, cells(s,'th')
+    body=re.search(r'<tbody>(.*?)</tbody>',s,re.S).group(1)
+    rows={}
+    for item in re.findall(r'<tr\b[^>]*>(.*?)</tr>',body,re.S):
+        mark,k,name,sex,num,rate,party=cells(item,'td')
+        assert k.isdigit() and k not in rows and re.fullmatch(r'\d+(?:,\d{3})*',num)
+        rows[k]=(name,sex,party,int(num.replace(',','')),rate,mark)
+    return rows
+
+raw={}
+for part in sorted(HERE.glob('cec-source-*.tar.gz')):
+    with tarfile.open(part) as f:
+        for q in f.getmembers():
+            if not q.isfile(): continue
+            k=q.name.removeprefix('./')
+            assert k not in raw
+            raw[k]=f.extractfile(q).read()
+
+parent_bytes=Path(sys.argv[2]).read_bytes()
+p={}
+for row in csv.DictReader(io.StringIO(gzip.decompress(parent_bytes).decode())):
+    if row['office']=='township':
+        k=row['town_code'],row['station']
+        assert k not in p
+        p[k]=int(row['valid_votes'])
+assert len(p)==344 and {s for _,s in p}=={f'{i:04}' for i in range(1,345)}
+main=json.loads(Path(sys.argv[1]).read_bytes())
+formal=[r for r in main['rows'] if r['type']=='township' and r['county']=='花莲县']
+# Explicit transcription-to-display pairs, aligned by contest, candidate number, and original subtotal.
+name_display=dict(x.split('|') for x in '''
+賴威任|赖威任
+魏嘉彥|魏嘉彦
+蕭文龍|萧文龙
+邱顯達|邱显达
+龔文俊|龚文俊
+陳柏錩|陈柏锠
+郭彩寶|郭彩宝
+黃金發|黄金发
+黃馨|黄馨
+邱展謙|邱展谦
+劉耀宗|刘耀宗
+鍾玉清|钟玉清
+吳明修Kaniu．Namoh|吴明修 Kaniu．Namoh
+鄭桂鐘|郑桂钟
+廖翊鈞|廖翊钧
+鄭萬正Ipay-Kaeti|郑万正 Ipay-Kaeti
+陳天高|陈天高
+許德志|许德志
+吳萬德|吴万德
+陳進光|陈进光
+江東成|江东成
+程美蓮|程美莲
+蘇勵明|苏励明
+陳永光|陈永光
+'''.strip().splitlines())
+aliases=[]
+staged=[]; subtotals=[]; seen=set(); use=set(); county=0; candidate_count=0
+party_names={'中國國民黨':'中国国民党','民主進步黨':'民主进步党','台灣民眾黨':'台湾民众党','無黨籍及未經政黨推薦':'无党籍'}
+for j,(zh,local) in enumerate(zip(TOWNS,LOCAL),1):
+    town=f'{j*10:03}'
+    tc='10015'+town
+    prefix=f'TD/1001500{town}000'
+    ip=prefix+'0000_PS.json'
+    vp=prefix+'0000.html'
+    roster=[f'{int(k):04}' for k in json.loads(raw[ip])]
+    use.update([ip,vp])
+    assert set(roster)=={s for c,s in p if c==tc} and len(roster)==len(set(roster))
+    dom=data(raw[vp],zh)
+    contest='township:10015:'+tc
+    refs={r['number']:r for r in formal if r['level']=='town' and r['town']==local}
+    assert refs and all(r['candidateId'].startswith(contest+':') for r in refs.values())
+    mr={k:r['votes'] for k,r in refs.items()}
+    assert {k:x[3] for k,x in dom.items()}==mr,(zh,dom,refs)
+    upper=next(r for r in main['contests'] if r['contest_id']==contest)
+    assert sum(mr.values())==upper['valid_votes']
+    candidate_count+=len(mr)
+    for k, x in dom.items():
+        ref=refs[k]
+        assert x[1]==ref['gender']
+        assert party_names.get(x[2],x[2])==ref['party'],(zh,k,x,ref)
+        assert name_display.get(x[0],x[0])==ref['name'],(zh,k,x,ref)
+        if x[0]!=ref['name']:
+            aliases.append({'contest_id':contest,'candidate_number':k,'raw_name':x[0],'main_name':ref['name'],'url':URL+vp})
+    town_votes=Counter()
+    for no in roster:
+        f=prefix+no+'.html'; use.add(f)
+        assert no not in seen
+        seen.add(no)
+        unit=data(raw[f],zh)
+        assert {k:x[:3] for k,x in unit.items()}=={k:x[:3] for k,x in dom.items()}
+        valid=sum(x[3] for x in unit.values())
+        assert valid==p[tc,no],(tc,no,valid,p[tc,no])
+        for k,(nm,sex,party,n,rate,_) in unit.items():
+            assert abs(Decimal(rate)-(Decimal(100)*n/valid if valid else 0)) < Decimal('0.006'),(no,k,rate)
+            town_votes[k]+=n
+            staged.append(dict(election_date='2026-11-28',office='township',ballot='regional',county_code='10015',
+                               county_name='花蓮縣',town_code=tc,town_name=zh,district_id=contest,station=no,
+                               candidate_number=k,candidate_id=refs[k]['candidateId'],candidate_name_raw=nm,
+                               sex_raw=sex,recommendation_raw=party,votes=n,vote_percent_raw=rate,source_url=URL+f))
+    assert dict(town_votes)==mr,(zh,town_votes,mr)
+    county+=sum(town_votes.values())
+    subtotals.append(dict(town_code=tc,town=zh,contest_id=contest,stations=len(roster),votes=dict(town_votes),valid_votes=sum(town_votes.values()),url=URL+vp))
+assert county==sum(p.values())==163531
+assert candidate_count==35
+assert len(seen)==344 and len(use)==370 and set(raw)==use
+assert len(staged)==sum(len(q['votes'])*q['stations'] for q in subtotals)
+proof=dict(station_count=len(seen),vote_rows=len(staged),actual_zero_vote_cells=sum(x['votes']==0 for x in staged),
+           township_candidate_comparisons=candidate_count,county_valid_votes_sum_of_13_distinct_contests=county,
+           source_file_count=len(raw),turnout_commit='b35373cfc4186709828292b59ad291899849bfe8',
+           turnout_artifact_sha256=hashlib.sha256(parent_bytes).hexdigest(),town_subtotals=subtotals,
+           candidate_display_pairs=aliases)
+manifest={f:{'url':URL+f,'sha256':hashlib.sha256(b).hexdigest()} for f,b in sorted(raw.items())}
+buf=io.StringIO(newline='')
+wr=csv.DictWriter(buf,list(staged[0]),lineterminator='\n');wr.writeheader();wr.writerows(staged)
+dest=HERE/'station-candidate-votes.csv.gz'
+if '--write' in sys.argv: dest.write_bytes(gzip.compress(buf.getvalue().encode(),mtime=0))
+else: assert gzip.decompress(dest.read_bytes())==buf.getvalue().encode()
+for name,value in [('source-manifest.json',manifest),('crosscheck.json',proof)]:
+    out=(json.dumps(value,ensure_ascii=False,indent=2)+'\n').encode()
+    if '--write' in sys.argv:(HERE/name).write_bytes(out)
+    else:assert (HERE/name).read_bytes()==out
+print('PASS', {k:v for k,v in proof.items() if k not in ('town_subtotals','candidate_display_pairs')})
