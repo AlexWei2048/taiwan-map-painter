@@ -1,0 +1,7 @@
+# 2026 金门县长：101 所官方计票及 37 村里统计
+
+- 范围：2026-11-28、定期县长、金门县（`mayor:09020`）6 乡镇、101 所、37 村里；研究范围 `research:village:regular:2026:金門縣:mayor`。对应现有地理核验任务 `c11edbe1da2058a049d2b48e`，只交证据，不关闭生产任务。开始及提交前均核对 main `d171abc65ddc3a3fe0cb1d971a6dc190b9a6c110`、标准、正式数据、审计、任务库、台账及待审 PR。#667 是主聊天规范和审计，#668 是另届金门；已有 2026 金门县议员研究只作去重，本次不重复录入议员。
+- 原件：[县表3-1第1–8页](https://web.cec.gov.tw/api/file/dc1af90a-5caa-4352-a92e-02e00a48c932.pdf#page=1)、[11月18日更新选举人数表](https://web.cec.gov.tw/kmec/article/66150)、[当届设置公告与邻别附件](https://web.cec.gov.tw/kmec/article/63778)。三个原始档的 SHA-256、各所物理页码和邻别工作表行号在证据中。
+- 新增 707 项逐所候选得票、404 项逐所四项投票统计及 101 条正式村里与邻别对应；另附按同乡镇同村里加总的 37 组候选人得票和适用统计。原表的已领未投、发出、用余及投票率亦原值保存，但不计入上述四项数。第0036所 1 张已领未投不计入实投。第0004所按公告归东门里26–31邻，不按场所地址归南门里。
+- 逐所候选合计、有效加无效、实投加已领未投、发出加用余全逐项闭合；101 个选民数与11月18日原表一致，村里名与设置公告一致；分乡及县级的 49 项得票、28 项投票统计均与 main 一致。全县 121,150 选举人、46,761 实投、45,277 有效、1,484 无效。未重复提交现有县乡正式数据。县级同源镜像不作独立计票；政大／TaiwanVotes 的逐所级记录未独立核实。
+- [结构化证据](../../sources/history-expansion/research/2026-kinmen-magistrate-villages/evidence.json)、[复算脚本](../../sources/history-expansion/research/2026-kinmen-magistrate-villages/verify.py)。下载三份原件为 returns.pdf、electorate.pdf、mapping.ods，运行 `python sources/history-expansion/research/2026-kinmen-magistrate-villages/verify.py returns.pdf electorate.pdf mapping.ods assets/history-2026.json sources/history-expansion/research/2026-kinmen-magistrate-villages/evidence.json`。仍待主聊天验收入库；未验证历史或当届多边形，不修改现有地图。下一批可在查重后用相同原件另验 2026 金门乡镇长或将既有县议员核验扩展至村里，只提取新增字段。

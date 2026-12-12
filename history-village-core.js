@@ -31,12 +31,13 @@ function summary(results,basis='party'){
  return{...stats,total:results.length,villages,combined,valid,ties,zero,ineligible,parties:[...votes].map(([party,n])=>({party,votes:n,share:stats.valid_votes?n/stats.valid_votes*100:null,leading:leading.get(party)||0,leadingShare:valid?(leading.get(party)||0)/valid*100:null})).sort((a,b)=>b.votes-a.votes)};
 }
 // A reference display match is NOT evidence of historical identity or comparability.
+function referenceName(name){return name.replaceAll('[塭]','塭').replaceAll('[磘]','磘').replaceAll('[獇]','獇')}
 function referenceMatch(u,features){
  if(u.unitType!=='village')return null;
- const found=features.filter(f=>f.county===u.county&&f.town===u.town&&f.name.replaceAll('[塭]','塭')===u.name);
+ const found=features.filter(f=>f.county===u.county&&f.town===u.town&&referenceName(f.name)===u.name);
  return found.length===1?{feature:found[0],status:'reference',comparable:false}:null;
 }
 function comparable(a,b,relations=[]){if(!a||!b||a.year===b.year)return false;return relations.some(r=>r.verified===true&&['unchanged','rename','verified_common_area'].includes(r.kind)&&r.evidence?.length&&r.from===a.id&&r.fromYear===a.year&&r.to===b.id&&r.toYear===b.year)}
 function rateParties(snapshots){const out=new Set();for(const s of snapshots)for(const p of s.parties||[])if(p.share>1)out.add(p.party);return out}
-return{integer,validate,result,summary,referenceMatch,comparable,rateParties};
+return{integer,validate,result,summary,referenceName,referenceMatch,comparable,rateParties};
 });
