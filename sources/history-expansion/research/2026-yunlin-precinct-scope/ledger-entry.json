@@ -1,0 +1,13 @@
+{
+  "taskId":"research:2026-local:10009:precinct-scope-notice",
+  "status":"verified_general_village_reference_partial_amended_neighborhoods",
+  "baseCommit":"75f54791a6720129ed79547e00a0fde2dfe998be",
+  "electionDate":"2026-11-28",
+  "officialSources":[
+    {"kind":"baseline_announcement","url":"https://web.cec.gov.tw/ylec/article/64366","issued":"2026-08-31","identifier":"雲選一字第1153150094號","pdf":"https://web.cec.gov.tw/api/file/f70ecbe9-51ac-4f3e-9c23-1e4d245fb78b.pdf","sha256":"42da441a83cd99b972b0e91578d4f0f157f608316b148b79e7bdda56a4de4129"},
+    {"kind":"general_elector_village_ods","url":"https://web.cec.gov.tw/ylec/article/64722","ods":"https://web.cec.gov.tw/api/file/1dfbb1b5-a719-4022-83e0-522fedbb319d.ods","sha256":"163f40c24e0854eab678323af3f4f720006d23b6e0d15583be73fe8b446101c3"},
+    {"kind":"amended_venue_and_scope_notice","url":"https://web.cec.gov.tw/ylec/menu/11681","issued":"2026-11-13","identifier":"雲選一字第1153150244號","pdf":"https://web.cec.gov.tw/api/file/52279f16-d99d-4f8e-b383-4c0b6aca5797.pdf","sha256":"5a5f9f3a7aaa3724dd00c5477f7d5839ef9067f57dbcec13ad4dc8a62252a792","physicalPages":[1,28],"transcribedPages":[1,4]}
+  ],
+  "counts":{"precincts":638,"townships":20,"generalVillageLabels":392,"matchingRowsAcrossThreeReturnTables":1914,"amendedNoticeRowsTranscribed":63,"explicitNeighborsWithinThoseRows":517,"wholeVillageRows":1,"incompleteNeighborRows":1},
+  "pending":{"0061":"Printed 21-27,32- without visible upper endpoint. Do not complete it by inference.","0064–0638":"Amended notice available, details not transcribed or adopted here.","limits":"ODS venue/address as baseline only; amended Indigenous category annotations are not exact ballot-scope geometry, never split original cross-village counts."}
+}

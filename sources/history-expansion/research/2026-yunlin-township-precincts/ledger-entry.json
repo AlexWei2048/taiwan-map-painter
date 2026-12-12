@@ -1,0 +1,25 @@
+{
+  "taskId":"research:2026-township:10009:precinct-village-results",
+  "status":"verified_research_ready_for_review",
+  "baseCommit":"a95d67bb9293d266c9d8d56d26318705c0fca5fe",
+  "electionDate":"2026-11-28",
+  "electionType":"regular",
+  "office":"township",
+  "countyOfficial":"雲林縣",
+  "source":{
+    "title":"115年雲林縣各投開票所得票數一覽表",
+    "issuer":"雲林縣選舉委員會",
+    "article":"https://web.cec.gov.tw/ylec/article/66450",
+    "url":"https://web.cec.gov.tw/api/file/38395c23-7329-43d1-a4ea-2d9740370e8d.pdf#page=129",
+    "publishedOn":"2026-11-30",
+    "retrievedOn":"2026-12-12",
+    "sha256":"2c8424c927872bcdcd7148b99321f9e6c46781652575c2a03ae254ed74c56a2f",
+    "table":"縣表3-3",
+    "physicalPages":[129,161],
+    "printedPages":[1,33]
+  },
+  "previousValue":"20 contests already have aggregate candidate and core values in main; precinct/village returns are new.",
+  "newEvidence":{"contests":20,"precinctRows":638,"candidateCells":1568,"coreCells":2552,"derivedVillageUnits":392},
+  "crossCheck":{"mainCandidateTotalsMatched":49,"mainCoreTotalsMatched":80,"mainDisagreements":0,"samePrecinctTownAndVillageLabelsAsResearchPR698":638,"distinctRegistrationCountsVersusDifferentBallotInResearchPR698":335,"sourceIndependence":"not independent of existing CEC overview","nccu":"not_checked","taiwanVotes":"not_checked"},
+  "pending":["Official village codes and election-date geometry not verified","County council table 3-2 is a separate scope"]
+}

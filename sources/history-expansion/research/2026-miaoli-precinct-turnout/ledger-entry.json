@@ -1,0 +1,12 @@
+{
+  "scope":"2026-11-28苗栗县508个实体投开票所、18乡镇市、县长/乡镇市长/区域议员/平地议员/山地议员的开票统计",
+  "taskIds":["village-scope:mayor:2026:苗栗县","village-scope:township:2026:苗栗县","village-scope:council:2026:苗栗县"],
+  "status":"research_ready_for_review",
+  "addedFields":["ballots_cast","valid_votes","invalid_votes"],
+  "referenceOnlyFields":["registered_voters"],
+  "newFieldCount":7620,
+  "sourceReview":{"cec":{"state":"record","evidence":"source-manifest.json","position":"选举概况表体，投票所及乡镇小计"},"nccu":{"state":"unchecked","scope":"当届逐所"},"taiwanvotes":{"state":"unchecked","scope":"当届逐所"}},
+  "previousPR":692,
+  "remaining":["逐所候选人得票","票种村里范围","当届边界","独立三源核验"],
+  "next":"依最新年份优先继续2026苗栗县长逐所得票，使用同所同票种有效票作为对账，不重复选举人数。"
+}

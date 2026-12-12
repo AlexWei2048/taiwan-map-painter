@@ -1,0 +1,15 @@
+{
+  "id": "2026-taitung-township-station-returns-20261212",
+  "status": "research_completed_pending_project_review",
+  "mainReviewBase": "a13371fae53302877dc90fe0152c255946a3a474",
+  "scope": {"electionDate": "2026-11-28", "nature": "regular", "office": "township", "county": "臺東縣", "countyCode": "10014", "level": "polling_station", "field": "votes", "contests": 16,"stations":236,"candidateCells":483,"candidateTotalsMatched":36,"townValidTotalsMatched":16},
+  "relatedResearch": {"stationAssignmentPR": 702, "stationAssignmentSHA": "99898aed8a7a005961947b2838d0ed26bea70177", "mayorReturnPR": 703, "overlap": "仅引用所号清单，不重提交县长数据或辖邻"},
+  "taskLinks": [{"id":"4a038094ea0f36473e889e85","disposition":"补同源逐所证据，不关闭独立来源核验"}],
+  "sources": {
+    "cec": {"status":"record","authority":"中央選舉委員會","portal":"https://vote.cec.gov.tw/2026-local/zh-TW/indexP.html","table":"候選人得票數：鄉鎮市長","example":"https://vote.cec.gov.tw/2026-local/zh-TW/TD/10014000100000001.html","pageHashes":"source-manifest.json","archive":"cec-original-pages.tar.gz","archiveSha256":"616f8ab132a5864a51af691f522ae328052a6763fc8fda360a7779f76d286661"},
+    "nccu":{"status":"unchecked"},
+    "taiwanvotes":{"status":"unchecked"}
+  },
+  "adjudication":"只按当届乡镇、站号、正式候选ID及号次采纳；三条带罗马字姓名仅为换行和空格差异，保留网页原字；不把报送页眉0/1解释为零实投；逐所候选票加总与16乡镇既有票表闭合，未作独立三源核验。",
+  "open":["逐所选举人数、实投、原印有效及无效票","最终村里与组合范围和当届边界","县议员三区类另批"]
+}

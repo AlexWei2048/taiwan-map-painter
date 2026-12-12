@@ -1,0 +1,579 @@
+{
+  "740": {
+    "head": "1118fd98d81248e8db9170a37945a1a2c2a058de",
+    "handoff": "reports/research-handoffs/2026-miaoli-general-precinct-village-scope.md",
+    "directory": "sources/history-expansion/research/2026-miaoli-general-precinct-village-scope",
+    "sha256": {
+      "amended.docx": "d6eb41b9c8cfa16d492c33ef76769198697c260518ee055660e58148f093fee3",
+      "crosscheck.json": "76afe3616be3e499cada72caf56620ed008ac3738f0e77c06d902dbe00909fe2",
+      "early.ods": "a61854e9e8f7ab19bdc0d4ea142a570a77f2212c0a1e1ed023c6507e6078c2f4",
+      "final.pdf": "9832ca90554fd860d9f1a428cd5276e96dfb0ff3f4c6013807dd1548bc73d073",
+      "general-precinct-scope.json": "1d11e8aea7d2f58ebaf15d64a891ea2b135cf5ce539276e64f4bc0a05511b167",
+      "ledger-entry.json": "86cd72dbfdc4ee4bea8bb7e5dadda4e4af2d3e5bdd5b680458388696e2c7813e",
+      "mayor-village-rollup.json": "7f465c3cbee7874073b922ca64277f102c27c24dfe83d108c7607bc9c82eeafa",
+      "verify.py": "63225491f8894e359b1b6bab6a892dad54901b58442c374d3fb8b448af05bea6"
+    }
+  },
+  "731": {
+    "head": "ce3efd25bdd4dc8048b3e0e1882500f00dffc3fc",
+    "handoff": "reports/research-handoffs/2026-12-12-2026-miaoli-precinct-turnout.md",
+    "directory": "sources/history-expansion/research/2026-miaoli-precinct-turnout",
+    "sha256": {
+      "crosscheck.json": "eca5a08986854d5d7343bdfedc29232d389a5ed6a05a0d8a58dffbdc0432b790",
+      "inputs.tsv": "f59458871e45782cda94fe91dea19690e5718b16221823158e1438bb33dfa261",
+      "ledger-entry.json": "fe4aadca8f8024b5155679931fb1b027426280bcc426869a4611bbbc80112246",
+      "official-cec-fragments.tar.gz": "77d36c5af6aedecb508add957b5cc94c5e3f65d52f109e6715cc906dcfb8932d",
+      "source-manifest.json": "7a22f9b3c5b8072f2a89107257f3a3cf674ad78fee51038a32ec8d304241cef8",
+      "station-voting-statistics.csv.gz": "6c4ab1e4976e668d4d4007865e08c8956299f4b877d3ca3f293e9edab31a12e4",
+      "verify.py": "f9bdeff192a610984a3b08f2ddf85058a945a8c3ef0d280f9a166a03404750da"
+    }
+  },
+  "732": {
+    "head": "8565ede8ec985b4f1244609885e28c595c34205a",
+    "handoff": "reports/research-handoffs/2026-12-12-2026-miaoli-mayor-precinct-votes.md",
+    "directory": "sources/history-expansion/research/2026-miaoli-mayor-precinct-votes",
+    "sha256": {
+      "cec-source-01.tar.gz": "76dd46fe51c526f9e44746b8197f9428951c83f6ad8287dc9febda94ac216d75",
+      "cec-source-02.tar.gz": "a13b6503378673379a0c845b8d3dc3b6f60cbf23113ee4584e716901bac29b39",
+      "cec-source-03.tar.gz": "dbbbb96637d25156e7485f1eb61538feb70de8834334ec1a34c0d9564e8ac31a",
+      "cec-source-04.tar.gz": "30de6efbb352c306913275bb5703118bc303f9e6d1d63dab06f7828d8dacd7be",
+      "cec-source-05.tar.gz": "4fd69f1a8826bcabeb3b52a6132d6c3e31533e93cbd746a7dcad38c767e45bde",
+      "crosscheck.json": "98a285adf878cc3c95ced333047e0c4e705ecbbf48cf5a2332b0899915126e7c",
+      "ledger-entry.json": "7ac517fc6b32d2a8c1f976a493302f711a2282ee8bf71b3ad9fdf3aa02d2c50f",
+      "source-manifest.json": "8b8d63973ce41a71bb74d5feb2bc39c16a015e8196f76dc2eddc6ec617fa81c1",
+      "station-candidate-votes.csv.gz": "42369449e82baea17bc33579755ed45125cf96d502ff80d5daaf3fe2f8904633",
+      "verify.py": "54c53cfe4e91dc0d2b5d57127349d8884fcf46328d5fc1a61b2ff99a59e9b878"
+    }
+  },
+  "734": {
+    "head": "b420dba1c4a4964cde42725985ed8618848a7fa3",
+    "handoff": "reports/research-handoffs/2026-12-12-2026-miaoli-township-precinct-votes.md",
+    "directory": "sources/history-expansion/research/2026-miaoli-township-precinct-votes",
+    "sha256": {
+      "cec-source-01.tar.gz": "75476f73e0be07890c694477196e30d0d06cb3270f5b9400fea4eadea48ec425",
+      "cec-source-02.tar.gz": "a3a3cfba63cc2b7ec995b43e0952c028dd1d87e5817247f4c721343ab07a7367",
+      "cec-source-03.tar.gz": "4b07987af2bfe6332b660de6eb125c5caa9cbe57798e737bdd99eb2b4c101f15",
+      "cec-source-04.tar.gz": "77c84d3d48b2bcd734e0141e4eaf162d8ae61241f7d71e80941482e3fd6306cb",
+      "cec-source-05.tar.gz": "d8f89b3cb2379aa8f47fdb0903d457e78ca6a3638ab09397418b5b7d7c22d037",
+      "crosscheck.json": "6449e1bbfd158c49320d56e0e3363b306df4d0869de6340bdfd4fe6525aa3623",
+      "ledger-entry.json": "b49055572fbc3d202e1b2fae9cc6feff452696c2c00670d648aaa91e4326d05e",
+      "source-manifest.json": "e8fa2903f1ec3c0454163abd89dcf6ab7ded34fd6c203a3f6d371d9ca3666214",
+      "station-candidate-votes.csv.gz": "3c5a675213507264131c46de80db8e1936b6bdf06c2908a23b1240a8c2b8e7fe",
+      "verify.py": "9f3ce31617a477ff6cb6fd37bb74b8a90f8389cc27a62d6b9c246c5d5e5b1ee5"
+    }
+  },
+  "735": {
+    "head": "51b19cb2725eb0c2d939163c3d917a4c51e1de37",
+    "handoff": "reports/research-handoffs/2026-12-12-2026-miaoli-regional-council-precinct-votes.md",
+    "directory": "sources/history-expansion/research/2026-miaoli-regional-council-precinct-votes",
+    "sha256": {
+      "candidate-display-pairs.json": "4cc5180d3345531ef3cc6dcee4c415969447555816c918a1237f1e3795c137bc",
+      "cec-source-01.tar.gz": "ab30a0f7229e57a611e919e94bef96e570e290b139fca14adf383513bf36efd1",
+      "cec-source-02.tar.gz": "2c8ced28235c3bc340d7c7e450a6ece8b0e1958bf4b8c60e9b03a5fc7c9bc4f0",
+      "cec-source-03.tar.gz": "23935a6fbcc8326f2bb4baeab2a0c4ef299109d7949cf2bf72683b15e956bb84",
+      "cec-source-04.tar.gz": "04a9cadaf3ceaa568d97857b03715a6f6aa7e0592a00e5b5ab0ad484df449993",
+      "cec-source-05.tar.gz": "41f7a7d5f15ad605389acd7e162d6adcd238e788124d6bf3b14827276f173fa6",
+      "crosscheck.json": "22992bdb75f5b13a982dab6fde352fd6473f9b13b580cf5909186a7b68cfb2b1",
+      "inputs.tsv": "472906d6ff2e88f901fc06ed39b2f5e2de772a0fd117359c3dec5e3efb1ab421",
+      "ledger-entry.json": "dcdf61d1ae9b9c687013602a070b02e1c8188b9ffccebd67411168babc28d3b5",
+      "source-manifest.json": "db456610986830f5da82ed5ae2301d5a3ee00be4422597c34b84dfa9c6e64e55",
+      "station-candidate-votes.csv.gz": "c83a8d62931174245edd5736d73f8fa83863f6ecdeba374cf25452ff39d8b013",
+      "verify.py": "8e7c11f0fbf7ffba5f7495be30666c64cc8a8eb2f7615ea82177e7578cd0f4ec"
+    }
+  },
+  "738": {
+    "head": "f19bc6131b42312519685c7cd5a57b59a89ee68e",
+    "handoff": "reports/research-handoffs/2026-miaoli-indigenous-council-precinct-votes.md",
+    "directory": "sources/history-expansion/research/2026-miaoli-indigenous-council-precinct-votes",
+    "sha256": {
+      "candidate-display-pairs.json": "01c0fe67b526b8ed5822f8cb98a5964627888ff81a946fc3dc9d5dd300b60d58",
+      "cec-source-01.tar.gz": "b702aefea44c60d02755ff9e559a44c3cb3707d52e579e41af0ef2e513de6c3b",
+      "cec-source-02.tar.gz": "ccee53b1758a5fb4466416ca8cfcd477fcbb1097eb589f5ea7e65ebeb0ebf25f",
+      "cec-source-03.tar.gz": "940579a20c9f90f735fcbacbd70713a0595b45be30c6360bcf2fda335d3b5648",
+      "cec-source-04.tar.gz": "59e70e400e3d80f9dfffad5463ad5bf163b8830bd73ba373fcf5c48577c14079",
+      "cec-source-05.tar.gz": "3e50df400e69bef11bef0f87644329727d0f42bee7537edb6e207e3f6819c19c",
+      "cec-source-06.tar.gz": "dc6b96534fba58d78c7c8b07cf0586c6b3de19e65d38ed8e5a7a950cd5c83611",
+      "cec-source-07.tar.gz": "aa1da40a7e1130e8ed06b7776a8ab8c08062b8a6803197f0bbc4fa3b7330811b",
+      "cec-source-08.tar.gz": "8d009d3c6e8162bdc8f125260ae7e72966b10ce4faffa532cb80ebd510f939af",
+      "cec-source-09.tar.gz": "5cf4b97b720fa99c5887639940a8e87df1d0b5077018c96c12bb1b747340a2e6",
+      "cec-source-10.tar.gz": "16ae72b3e4acf44e52b750bd770d0e867bd6a4ce22776ebf10eef56139f8e18b",
+      "crosscheck.json": "2e74a8b0871de2810b289c430c914fb81da3273a397c364b8085ad4d9bce08fe",
+      "inputs.tsv": "147a5053e409d7dd6ef6f224605ad35b5b3b3c0096fa87bbdb0e4942d97ba3a6",
+      "ledger-entry.json": "3183eff5c7eb78a8bb809b8bd500639d362263bb4d989ecd465031a17bda4391",
+      "source-manifest.json": "0daf174f1e808517e8e9dc53f3763bf712652b68353b0408b0dfb09b49881123",
+      "station-candidate-votes.csv.gz": "3e6afc40f472b8020eab151e41e1e295aaa23a22e11a10a0387c6feb9d3a5b2f",
+      "verify.py": "7b822c428a6e16fd606ceddc03cbcb48dd321f2cad8f5cc8e893635f62f6b37b"
+    }
+  },
+  "698": {
+    "head": "125c267c15e4b27c3d2636f906eeb1d94f9dfffd",
+    "handoff": "reports/research-handoffs/20261212-2026-yunlin-mayor-precincts.md",
+    "directory": "sources/history-expansion/research/2026-yunlin-mayor-precincts",
+    "sha256": {
+      "ledger-entry.json": "c56e0caea5cc9fce13b5ef9ad3837f11b572f1d20b32e129d9cff691ed18b55f",
+      "precincts.csv": "f1d74cf00d2378c4cd53c5df81ef4c165bbc1fd76e8e13277787358b03c77307",
+      "verify.py": "0c1fc70f60a8ca22a84b107a904e2441bdbf8ea6bd4bbeb142fe70de517a6b0c",
+      "village-derived.csv": "a0f53e9aba12263853aebf09e953ab566b35cbf3a5e92f6aee62154684932063"
+    }
+  },
+  "701": {
+    "head": "3325b3673e2f717a7eb6194454f5e8cd8cf538e9",
+    "handoff": "reports/research-handoffs/20261212-2026-yunlin-precinct-scope.md",
+    "directory": "sources/history-expansion/research/2026-yunlin-precinct-scope",
+    "sha256": {
+      "amended-0001-0063.tsv": "092f14a9fdf5edc927b4dd7088d22fd2c5bd6991854796381f03ed1db5fdd200",
+      "general-village-reference.csv": "5c80d9e22e7cfe6633d691a098c21d929a8a4d2af71eb52240b3395737dda776",
+      "ledger-entry.json": "847e378bbf8ae854d86b7484fdd8ec5ff52119d31083fc62c540b0b816c1b7bc",
+      "verify.py": "6cd12a55fa4336cc415372ad0774c0fb762ce948894b675b822b02181e795feb"
+    }
+  },
+  "679": {
+    "head": "3ab27fbc2becf43694757b2452b6c1ed5b957584",
+    "handoff": "reports/research-handoffs/20261212-2026-pingtung-magistrate-precincts.md",
+    "directory": "sources/history-expansion/research/2026-pingtung-magistrate-precincts",
+    "sha256": {
+      "evidence.json": "7ae4f21c8d747563766b591ca08262429adc487f572f1d3d6ce3fdf0b3f867f2",
+      "precincts-01.csv": "f8a64772954ff98302f6649d2fdd2da3186f9e155d7eaaa90cf87b3acc70a891",
+      "precincts-02.csv": "85a4360440036850bcba452fdd37974307aedd38c9dc5928d56e882d2dc7c612",
+      "precincts-03.csv": "651a4fc6718cf0449441279177ddf2ae413f7ba18553b3df050f3ff94e65e619",
+      "precincts-04.csv": "af3180fc5c26d8a992e96f83c409e6d55ca3ffa9cddb3c2a6baeeac258344dc3",
+      "verify.py": "a45676d91b1234b98d1747cc4e5f2cc53669191eb833bf37da8464880a22a398",
+      "villages-derived.csv": "f1c44c02d137cf5e199b24cad64df143e1627bdfe05225631bbca8f1f4a6913f"
+    }
+  },
+  "685": {
+    "head": "345a123b41a592e6b1dfbdb312d9b691d8c87784",
+    "handoff": "reports/research-handoffs/2026-pingtung-general-station-neighborhoods.md",
+    "directory": "sources/history-expansion/research/2026-pingtung-general-station-neighborhoods",
+    "sha256": {
+      "general-neighborhoods.csv": "2b6a3e8f3b76f6820fa947104a0c4ee7d9b7d5e7f0ac853b23c3e28eff82a1fe",
+      "ledger-entry.json": "fdbb93f8f458408d27324bbcf7bc3d8179587f3d1a9db4d65ab3aa50543ffec4",
+      "scope-differences.csv": "fabff669cf72b7bc146ba810ad8de76b7330667bec8c871d393e5fdb48da0538",
+      "verify.py": "b9c79ff823c4949619c4bd7a6e07217d17416bf045c199f4cc069bf103de3c35"
+    }
+  },
+  "687": {
+    "head": "e37aa8ec306c1e3ff4393ec7e3b84816279adda7",
+    "handoff": "reports/research-handoffs/2026-penghu-station-neighborhoods.md",
+    "directory": "sources/history-expansion/research/2026-penghu-station-neighborhoods",
+    "sha256": {
+      "cross-year-scope-deltas.csv": "c3624518cbb91e2c018f70a19acb874a1d8f1942cb0182dd33e3fca4d7bb5620",
+      "ledger-entry.json": "f4d36938adafd88b7153fd54bbc0621099968149222a136b72e781ab53feb563",
+      "station-neighborhoods.csv": "3b254eaefc5bd06932634b341b55bd345c6f142c65fa1083677850582911f547",
+      "verify.py": "9be4fd2cf2ebaee5629054e26df6dd7fa7cf3be1268410712290e9a2c6feb00e"
+    }
+  },
+  "688": {
+    "head": "380fdbedc63cccf67a5d4f5dd0e96157fffe6adf",
+    "handoff": "reports/research-handoffs/2026-penghu-executive-precincts.md",
+    "directory": "sources/history-expansion/research/2026-penghu-executive-precincts",
+    "sha256": {
+      "candidate-column-map.csv": "92232259d41c5bc6d52332c5446821c386675299127d3645621b3034b4e41e85",
+      "ledger-entry.json": "3e70780867b0b64abd2776e33314bfb6ab262b686a3bf53c9991013859f260e9",
+      "mayor-precincts.csv": "7275f32db011cc06d0ec12bdb97a43ed1bda70028bee218557fe8d5d65852d1c",
+      "mayor-villages-derived.csv": "e32b2ced2671998d0025d33e4d0b5eeb2e8dfb0776223d2507223a6a2a6914a3",
+      "table2-crosscheck.csv": "4a4bf8e4190c6f163f6455dbe522d839f2d88d48421de215c6b4b63f0e7f9e18",
+      "township-precincts.csv": "b34cc5947961abb442fc884569ae993696f3f542d016cb460920aeddbcb41812",
+      "township-villages-derived.csv": "5d459b5149c0e8e64a2cb007e00c5afad3ccef908d8215c1cd16e6d6b45ca637",
+      "verify.py": "d2107feb7dbed0720d3b4daf4c65d6689c920eeabf03b55c457c88b4829833e6"
+    }
+  },
+  "702": {
+    "head": "99898aed8a7a005961947b2838d0ed26bea70177",
+    "handoff": "reports/research-handoffs/20261212-2026-taitung-polling-assignments.md",
+    "directory": "sources/history-expansion/research/2026-taitung-polling-assignments",
+    "sha256": {
+      "ledger-entry.json": "8169ba108a4cd2916d15e2d8701cbea36a1962030d9203c145604114fdf71f33",
+      "polling-assignments.csv": "6a133bd0535b6e40195e7cf358c580201d624cfac44842f3c39e66d3478e44af",
+      "verify.py": "58186521244ae9c88321e179cabdb96c819c5bce4e996eb5efc64ae48ffe0775"
+    }
+  },
+  "703": {
+    "head": "e73d40aa57c0a7544d70f56d91d91b5e53a887ee",
+    "handoff": "reports/research-handoffs/20261212-2026-taitung-mayor-station-returns.md",
+    "directory": "sources/history-expansion/research/2026-taitung-mayor-station-returns",
+    "sha256": {
+      "cec-original-pages.tar.gz": "d86b721bf634e711c84e4420736dc9c6944a528a88385482a6c6071bd91618eb",
+      "ledger-entry.json": "29c2d1547cdbce211969b8c64b25c7f3b6b54e6c0890ceae4327eb72c11d378a",
+      "source-manifest.json": "279cf02d9ce09f902c7c4691e69f13473ef6c50c6848d5cb4b50013224faabf6",
+      "station-candidate-returns.csv": "a88a2d2d961e02c95b997fc1730e251c60eb2e1e55fbdecc0c34d09008555948",
+      "verify.py": "2abca49b7da4a39a8a46bf0054c8aa893d1b26a17c1a66acbd6e6032b355d57f"
+    }
+  },
+  "708": {
+    "head": "8864a8c589cd6b8b320a72dda2de9c39f7270408",
+    "handoff": "reports/research-handoffs/20261212-2026-taitung-station-turnout-statistics.md",
+    "directory": "sources/history-expansion/research/2026-taitung-station-turnout-statistics",
+    "sha256": {
+      "cec-original-pages.tar.gz": "9120e99102098d2661145ae0a9ac8f97464cca430e4264a8922e0723c49d6086",
+      "ledger-entry.json": "bf39cb9ee310b302536e6bb35de803511e4180e49a2d32384c0db97c40b6dff3",
+      "source-manifest.json": "689fac2cdbfbfb35553952cfb49eea07af087c59b3c7cd2dee067e70e4879359",
+      "station-voting-statistics.csv": "f745f2f9fe30650677434899faf91e21c72cb2b51a0516925ed0f7527cfcc08d",
+      "town-ballot-subtotals.json": "8a4ab1658e736b2b340e33e2455b441e964f494b180bacee59f7931fa9d772ae",
+      "verify.py": "faffec7af7aa1486e52a521d79f3cbf868440dce81c1fb96b5de9d51b76bfc5e"
+    }
+  },
+  "693": {
+    "head": "ea9741dce3e06608ae25649617796b15e7ec5e38",
+    "handoff": "reports/research-handoffs/20261212-hualien-precinct-assignments.md",
+    "directory": "sources/history-expansion/research/2026-hualien-precinct-assignments",
+    "sha256": {
+      "assignments.json": "afedf0edee69c2d06bce946a339292163e413687b9c5ebe0928eba683db4d288",
+      "ledger-entry.json": "06b37cc38b17f2fbd75d418e53e392c8c421bfa442706c43c2c2f5888f9b966b",
+      "verify.py": "5574e3cfa048e288459094aa05bcb0da5eb6e6546de9982f9fbbb399c3c21ff8"
+    }
+  },
+  "722": {
+    "head": "b35373cfc4186709828292b59ad291899849bfe8",
+    "handoff": "reports/research-handoffs/20261212-hualien-2026-precinct-turnout.md",
+    "directory": "sources/history-expansion/research/2026-hualien-precinct-turnout",
+    "sha256": {
+      "crosscheck.json": "eae2039443ad9bff750cef2126d13553f7f64a6cf13d38c12e37ead8f7dd025e",
+      "inputs.tsv": "60642bd6dea95eafdb705545b92ec7a6431f5c61b85beb3c3e8750e23bd11680",
+      "ledger-entry.json": "6489e650da371b0c6d024aacd8ea3446d90ca5c534ed3db258fa89a8905b8f52",
+      "official-cec-fragments.tar.gz": "9e95c6515307205a02f6c85a1fd7b3d96770ee5dd31c27d417e194f03edf55c2",
+      "source-manifest.json": "6624e9d505f5a62785c21a65bc17b2ec4a7c5598d4e56e9305ebfafee47f1ac9",
+      "station-voting-statistics.csv.gz": "4aa0a44dacbff40e0d3516c7b1b2b22f540da1e397625aedae3250df81d53c22",
+      "verify.py": "c1933e843b0365880dd53b88a2ecc11cfdfc26c79b5b6f6ec283c1b010c297b1"
+    }
+  },
+  "723": {
+    "head": "ac9b774e904c8214f5e05c491930e1fcb624efe8",
+    "handoff": "reports/research-handoffs/20261212-hualien-2026-mayor-precinct-votes.md",
+    "directory": "sources/history-expansion/research/2026-hualien-mayor-precinct-votes",
+    "sha256": {
+      "cec-source-1.tar.gz": "cd50152fd7d52a5b3ce04a5a1a7d988f42bf5c89a400bb12ea7fdbccedff070c",
+      "cec-source-2.tar.gz": "4fca1a47f4f10eafabf33b334fb7bc0910f65a3cfb7aa61781beb1e185c3ad9e",
+      "cec-source-3.tar.gz": "fb61be0e8b67df3f3ad8ded1e7623f3f44b8f2ded31087b39c1570dd909aaed1",
+      "cec-source-4.tar.gz": "3ea4059b74242e902c083f3ee4c4a27f0a9ef8a51d5b14e3159eb0793cfc6f3e",
+      "crosscheck.json": "aa4335ee12472f43941d1bd695a31dc0b6bbbe8dd61ec660cf344ef2e63da605",
+      "ledger-entry.json": "0b9a14de556617d49fd5257cfeb6c2ae18c5fdf8d3d3a9210164093f6e37ea05",
+      "source-manifest.json": "be2e899ddf810959ef3e1ba81e9d6960ed27c09d06c187ca8c069ce4f5f1de7d",
+      "station-candidate-votes.csv.gz": "6832d8b5556831a129e215b549e1756345747e2f19559dc033609b55cbbaa67d",
+      "verify.py": "5b0ad71ad38b87e39e51c33c63452608450718addd34bc59cda74344b9075e77"
+    }
+  },
+  "696": {
+    "head": "41b2737ea9c4908849151604f18ad5b90638a8f2",
+    "handoff": "reports/research-handoffs/20261212-yilan-precinct-geography.md",
+    "directory": "sources/history-expansion/research/2026-yilan-precinct-geography",
+    "sha256": {
+      "evidence.json": "b1181936d46f92d58e4d0ec0db8297436a92c8db1eef9734b5a504a8469f7731",
+      "ledger-entry.json": "389181f56b8fb2f1edae4b57b185bcbe802d69dbc83159277c7239d2211c998d",
+      "verify.py": "6eceae69e02e96b88bb3a7aebd69f4b852cfcd318f99d2d079bf89dc751e477f"
+    }
+  },
+  "713": {
+    "head": "2cbdc35ec57b1a3784cdfc62454568089c75dc30",
+    "handoff": "reports/research-handoffs/20261212-yilan-2026-precinct-turnout.md",
+    "directory": "sources/history-expansion/research/2026-yilan-precinct-turnout",
+    "sha256": {
+      "crosscheck.json": "afff13c167e7d0c2e507ac380c3e0dabbc94990239d0aa99165276094bd2b041",
+      "inputs.tsv": "f6e5a485f2cf0fa4855b69b3ee48ff4dc6ecc6a9d87719a137918df4a44510a9",
+      "ledger-entry.json": "2cda9ce76e9e3096a9b5e713180c876e4f028d0a900d52fe3a49a53271a4ce0a",
+      "official-cec-fragments.tar.gz": "ea6536cc0b7c9d45211a8535647116cb0f3b6ec182f5ce99c83f156eb07c919f",
+      "source-manifest.json": "b924e2c433a2db53baae8544d4833d3a6405cd20383c540435b4b630ed1cc95b",
+      "station-voting-statistics.csv.gz": "03d3d3ca4e1a1d27ba130e6aee656e3b244bdf6a8100dc019af1f91030caf47b",
+      "verify.py": "a6c99e6a7f100d3784540428b827fba8e93765f03833c88fa25a0d9a9fb1fc6e"
+    }
+  },
+  "715": {
+    "head": "0743908e17304be301ade968d3ecde4128cb9804",
+    "handoff": "reports/research-handoffs/20261212-yilan-2026-mayor-precinct-votes.md",
+    "directory": "sources/history-expansion/research/2026-yilan-mayor-precinct-votes",
+    "sha256": {
+      "cec-source-1.tar.gz": "59db91f3a288d91ee5acda12211a1be9a0f8eb36432d09574433b06cc42dc707",
+      "cec-source-2.tar.gz": "84d871e219a9eec9bcdf1e2864821afc871a37c0ec1178c3f71ff4ffb135fccb",
+      "cec-source-3.tar.gz": "2291d4a0457ca01ceb04dceb7968c399503dbcf819fc19ec1536689315b2c7c0",
+      "cec-source-4.tar.gz": "9f3dfe761b932054637572ec9e9a2b05cec4c98553b1ddd76e15ac6c95c997db",
+      "crosscheck.json": "a7c36829abe0e9d1a4007cde168fd7c08341a575fe2eed8527d4d03969c8ee08",
+      "ledger-entry.json": "4eeb93cfd8b6db2a7845cb77382ff14b28e4baa0f7c6ceab2bd730255b7665d5",
+      "source-manifest.json": "5b7603ea669b6ffbbb1b2a4bc1fcbfa04abff24a338eac79d334a6f28a429cdf",
+      "station-candidate-votes.csv.gz": "ae7fb60bb34f25ee2288c5b45ce780db99a252119073d721b6303e98b9e335cd",
+      "verify.py": "aa4faf30ffc2130469409756dd5dc82f45ff81a137c38dd345dbee53a5cbcd55"
+    }
+  },
+  "712": {
+    "head": "f92194658432de0d51e05ca3c1e9259ce06d24b1",
+    "handoff": "reports/research-handoffs/20261212-lienchiang-2026-three-ballot-precinct-returns.md",
+    "directory": "sources/history-expansion/research/2026-lienchiang-three-ballot-precinct-returns",
+    "sha256": {
+      "crosscheck.json": "1174dcf853c947cb60be3bd8a1b42211c814c6cf04f49d1bea21990a090a2ebd",
+      "ledger-entry.json": "62eb0202acf222f7564648a9b403dbb563acd994a5123e9109bb74509ef99868",
+      "official-cec-fragments.tar.gz": "73f2378dacefe3f4b78d77ec0fd11fdb3e4d92ab858453852330f411f9c79b90",
+      "registered-voter-gender.json": "90158409a018318d71726d175a0f622a5a1ff4af4709a38e88741a92e7d97137",
+      "source-manifest.json": "24205a110fb7277272fd3ec7fa79a98a6c8da82048acccfffa8f6bf8b0e3ce9c",
+      "station-votes.csv": "f8be0618c108dde1c1153424edf855e4d2f2ccf7c92d8811c269a600a85038ee",
+      "station-voting-statistics.csv": "4afb9aeb39ab950d4e8d6299151dfe511a8e70ed4fbded1f50a2e13567cd3524",
+      "verify.py": "40250bc1dad6ba80c04cf9641a66422fa6428764413c9153e355b256802b1866"
+    }
+  },
+  "694": {
+    "head": "efbcde7aed6d669c59f9ae592785996c559f554a",
+    "handoff": "reports/research-handoffs/20261212-lienchiang-2026-precinct-scope.md",
+    "directory": "sources/history-expansion/research/2026-lienchiang-precinct-scope",
+    "sha256": {
+      "evidence.json": "6f6c3349469f856a35df4dab35456b33ad51b42d436d89897cc7ae56c21e1be1",
+      "ledger-entry.json": "425722027657e53509ebbf088338fe1cd849f4a3d3df30cdd6de02b2979f84c8",
+      "verify.py": "31de5d9ff74ccf2ba32a78601351f3cfd0f6623b93fc4fc82375a7b5bf014c54"
+    }
+  },
+  "695": {
+    "head": "dfffa4c9bf330ba655e6e4c59bd7ed7854e22800",
+    "handoff": "reports/research-handoffs/20261212-yilan-precinct-electorates.md",
+    "directory": "sources/history-expansion/research/2026-yilan-precinct-electorates",
+    "sha256": {
+      "evidence.json": "faa37c1db65af102299e5a20513d67fe734b436d8448fb87cefd03d9cf4569ac",
+      "ledger-entry.json": "8c3bcd6cc016ece5b7ed866f8476f168857f6d00364eea72c9064c7c037fc5d7",
+      "verify.py": "fd0497eabd7eb12163a6bfd6736f56c5da2d43d58f5b44c80d763b147d9caf34"
+    }
+  },
+  "705": {
+    "head": "29baec40547cd8ff1a083c60acc12f365e0d263c",
+    "handoff": "reports/research-handoffs/20261212-2026-taitung-township-station-returns.md",
+    "directory": "sources/history-expansion/research/2026-taitung-township-station-returns",
+    "sha256": {
+      "cec-original-pages.tar.gz": "616f8ab132a5864a51af691f522ae328052a6763fc8fda360a7779f76d286661",
+      "ledger-entry.json": "9c1f7ab7c1c7b615f23a76dc0911d55a069997adebc2cd2b8414af175a4586fd",
+      "source-manifest.json": "d4363e83328b8f1906b38a9ef3b4776e07e65901ba34a868c09cf1a417b8a54d",
+      "station-candidate-returns.csv": "ab5d621861b00c14631421ac26c6a31928e3b4e807a725bf2238ee0951e76d74",
+      "verify.py": "0309a23362cb00a3e79be52a83b86dfcec1f8cff909e3d8e2463af4c8dab7329"
+    }
+  },
+  "717": {
+    "head": "5fbad6d6b166f9dfc28ef33d3230f815522ef5d0",
+    "handoff": "reports/research-handoffs/20261212-yilan-2026-township-precinct-votes.md",
+    "directory": "sources/history-expansion/research/2026-yilan-township-precinct-votes",
+    "sha256": {
+      "cec-source-1.tar.gz": "0d9f72924305b21c0d8f9bc605fcb7b98e72e73a932abf2f199f23172ecb2cf8",
+      "cec-source-2.tar.gz": "9695fb62fbafa678f0f03850074b91de7dbc37f9ee25b237109e164726cae71f",
+      "cec-source-3.tar.gz": "fccc8a49a1366fd821649787ac4c335eae1f2753946dd44f93845f03398e4975",
+      "cec-source-4.tar.gz": "ac514db58f701f222e62562ac0d523d833a57ea1c7cb28685e7f1e3d5e756dbd",
+      "crosscheck.json": "b97d1b579769c3de719cea4deb2b111b94bed3bf85c39023b819aea13030d464",
+      "ledger-entry.json": "433c65056e9c982780155b67f9fb9ce4ad4cf5616b090ea3fea0ee93cd8918cc",
+      "source-manifest.json": "7a876ea5242603113123f22aed85cda42b10bc3a4afbaaa13a4975ba0c298d51",
+      "station-candidate-votes.csv.gz": "b46b70739226c785fcd39f11d8b4cf5029034d9c4067e9bdb576f88d9559e6e7",
+      "verify.py": "4f9b1fe53657b2fdcb2133505a08fe396437a051b4af1eed4f311311ff53e334"
+    }
+  },
+  "724": {
+    "head": "c971cf151201824d19e786b68cec0b2c218b1364",
+    "handoff": "reports/research-handoffs/2026-12-12-2026-hualien-township-precinct-votes.md",
+    "directory": "sources/history-expansion/research/2026-hualien-township-precinct-votes",
+    "sha256": {
+      "cec-source-01.tar.gz": "6904c8c885e6c17f75110a76938fc308e1e74483e11487cf82ecce1026eba0eb",
+      "cec-source-02.tar.gz": "9abb6253e29a6173322e228336f19eaeb8d4b6b67a6f27b680929a1df63b5c21",
+      "cec-source-03.tar.gz": "ab16cb559561eed4a0a47c38b03d5e9ab1d3d0b04e53fbd0e64d49d684a8bd93",
+      "cec-source-04.tar.gz": "a09bf83a1fc062018f2d4663c069f60a8341dbf837779323d7a78ccf80c73332",
+      "crosscheck.json": "3ee4315a749f618563a515698ee2fe0c37d9f7b3f9abc4ae4f39765cb534752a",
+      "ledger-entry.json": "77a3b3080aed1bd9666943f5d929e2f063cc451a96b476b67c4b11adbed1bb19",
+      "source-manifest.json": "a41a275aef40d6964b7dae9cf83dfb3dfb57b01830442be7d3fa14f9aef9c245",
+      "station-candidate-votes.csv.gz": "59ae768d8e8b9587ac68204b3bc1645bef84fce01cfcd79e3814bd7eb1ca7ba8",
+      "verify.py": "aff5c8d429923f9866a90b9c7b54477f3526b0dd4d79b5722e278fdb6d27888f"
+    }
+  },
+  "680": {
+    "head": "b377126a37f3cafaa09cb7bb63fbeaefdb05cbc5",
+    "handoff": "reports/research-handoffs/20261212-2026-pingtung-township-precincts.md",
+    "directory": "sources/history-expansion/research/2026-pingtung-township-precincts",
+    "sha256": {
+      "evidence.json": "01e13d9580c0953e1f6061456526212f5786805265a3f66091020d163829c4fb",
+      "precincts-01.csv": "9eafb079fb099cb25d27e01967c8c4625c0ca5b2b74a64578f36938271a1965a",
+      "precincts-02.csv": "fa3bdc70111c01d37c9e729cf18fe2ee28abb50455831e23dea76b1c965b8b81",
+      "precincts-03.csv": "da097c6a036f981ea89fb6cf6a0dfef77f635a79778b3c71e9de2ee79b8f3592",
+      "precincts-04.csv": "4803415fda27a634f9201f9cf4cd6ff1a012bdbfff4a4669272a0c7b485d14dd",
+      "verify.py": "b0a4b61207a2390b1cb63700def1c20c390394ef3f143000a7fb1c38c17831d5",
+      "villages-derived.csv": "c7dd1ed1a17e2f5e48944c126479cab8f12c292bd5247f21b5fafbfda29bccc5"
+    }
+  },
+  "699": {
+    "head": "90be1f3bc581ec9d5b2aa04114b56c8ba112b8ef",
+    "handoff": "reports/research-handoffs/20261212-2026-yunlin-township-precincts.md",
+    "directory": "sources/history-expansion/research/2026-yunlin-township-precincts",
+    "sha256": {
+      "candidate-key.json": "5dac0c3dc655be52120aa3a6e0cd4457c99cce1a38856646f3a121368f25935f",
+      "ledger-entry.json": "28a842c48ab51f31034d30806a3addfa40c317c95944a033ba1c3822c255993a",
+      "precincts.csv": "fc28e407bf02e66dce96e39c0045da1557b2c373183ece8901b9caaf830edfd3",
+      "verify.py": "5aebd73c19700ba86d0aadd0b7894119dd1d7b636b97effe3d22ac8317fe8ac1",
+      "village-derived.csv": "c01ac0dc9bdc5c6d2c198d4e66665a3cae0a2d412f26edf76a0518942a271de9"
+    }
+  },
+  "689": {
+    "head": "8dc72f520be371a94bb6b6fc02598ab74b599cac",
+    "handoff": "reports/research-handoffs/2026-penghu-council-village-aggregation.md",
+    "directory": "sources/history-expansion/research/2026-penghu-council-village-aggregation",
+    "sha256": {
+      "candidate-column-map.csv": "9cc4bf73cb7fd3a6f73a208ea585d2b383832c3edc70cf47098c0330dfe0d0f5",
+      "council-villages-derived.csv": "1eb214fc5983d65feeb69628e99b99e7e6655264dd4664dfbade1c1be73e63d4",
+      "ledger-entry.json": "1e91e2b16f2d9ee9c87e29284edcce91e97e58d7ae1fdcaf4dcc7b3b3a88cfe5",
+      "verify.py": "c1176175b9e9ef6b976dbc3ae5318a302ff63df69a4c06a63a7dea929c2bc8af"
+    }
+  },
+  "721": {
+    "head": "cae8b1142fa007e6bf937055ee4478fd01b3fb69",
+    "handoff": "reports/research-handoffs/20261212-yilan-2026-precinct-indigenous-amendment.md",
+    "directory": "sources/history-expansion/research/2026-yilan-precinct-indigenous-amendment",
+    "sha256": {
+      "changes.tsv": "7a9f25d452b6a1c1ecc88dd9950ba17b351f0a3e1b8e203ae7a80eb3dfd3b36c",
+      "evidence.json": "d58db284c9e83530acb036197d035a6457b690fc2de0f7aaa86c40183aa59999",
+      "ledger-entry.json": "11c6dab62a839bf23b11c61d85416972792f88743a46a2a75bc4ea30b0a6f135",
+      "verify.py": "05474ecf40728a84d5f3138fd2e79f1068a8afc382ecbe7b0b9dae35c6cf7cb2"
+    }
+  },
+  "692": {
+    "head": "1afbd148730934945b9bc406fd1c7abbe570a84a",
+    "handoff": "reports/research-handoffs/2026-miaoli-station-electorates.md",
+    "directory": "sources/history-expansion/research/2026-miaoli-station-electorates",
+    "sha256": {
+      "executive-village-registration-derived.csv": "184a0ffa834eed13f95c285a5a1c4b09c0228a2a27006605b39ef7c6ef70b6d3",
+      "ledger-entry.json": "a596a58b36158880c920f29d6db75d58ad1bfa5736b6053f973e2b1ea47d4744",
+      "station-electorates.csv": "68dfbdd2cd5d8a6b5c08edf4969e4ccc69fbef20efbbe5a571eca21913a92173",
+      "verify.py": "fa3e64aaf718ed69881246c739e6b9b3e90bd96ee8804b71559adf4fbecb037e"
+    }
+  },
+  "706": {
+    "head": "fa1e18b8b305a95674ecace704953040474eb6e0",
+    "handoff": "reports/research-handoffs/20261212-2026-taitung-regional-council-station-returns.md",
+    "directory": "sources/history-expansion/research/2026-taitung-regional-council-station-returns",
+    "sha256": {
+      "cec-original-pages.tar.gz": "c20f0042c45d1b405c7101a4e2d6b2e1a9c053928d87ef93f6bd1428a080b410",
+      "ledger-entry.json": "c819414218669065d815a2751ade5ae35665c728de002018e0e1bb8e4d1abca9",
+      "source-manifest.json": "36c75c9802d09c97e515fa160599d88eebab1968d03925bbd005f4cc393ed206",
+      "station-candidate-returns.csv": "7f97393862fe2d656d4445d8a1f5548c9c862026c6cd6087c02571d0d63a380a",
+      "verify.py": "bef7a34b725df044c511b11ac3067f8f0cba3717ebb9c5f67873ba3a0cf376f8"
+    }
+  },
+  "707": {
+    "head": "b3b2f0f71c3838830911ef4caf67917a8220312a",
+    "handoff": "reports/research-handoffs/20261212-2026-taitung-indigenous-council-station-returns.md",
+    "directory": "sources/history-expansion/research/2026-taitung-indigenous-council-station-returns",
+    "sha256": {
+      "cec-original-pages.tar.gz": "cecae19738d5d51c69c6c021648c889aad263c22b726ad90e2bdbf62ea273cd0",
+      "ledger-entry.json": "1effd058a09de7b3dcaf053eae64755e47b4588b56c681a72907cfa69181119a",
+      "source-manifest.json": "5ae6962db941a458fd3eed23609a9dfb02a99ba7b2a5f388fa1bc283dc9494f7",
+      "station-candidate-returns.csv": "c81fcfa370c37cb19ed9072d8d35d4202f35b6d4390de806a6734e1dc4933619",
+      "verify.py": "8e610a7214074ad5ac5036d588eef3c98216a8965b60541444218bf2622683d1"
+    }
+  },
+  "719": {
+    "head": "5a3c0f460c4f134dc51af784a9ce1377b35d552b",
+    "handoff": "reports/research-handoffs/20261212-yilan-2026-council-regional-precinct-votes.md",
+    "directory": "sources/history-expansion/research/2026-yilan-council-regional-precinct-votes",
+    "sha256": {
+      "cec-source-1.tar.gz": "cea194c2e54d68771e89f114c82a65786d0ca08a81e61e26f49132768dac997c",
+      "cec-source-2.tar.gz": "c7de661e90e94cf69d37ddc51259b31b974087120157c64d2dd7ce6ea5f0e481",
+      "cec-source-3.tar.gz": "b2e818f4e3e3683e6fc0e882823ccf91532e7a19fe2d9fe47afdbd35d4aaf1bc",
+      "cec-source-4.tar.gz": "689f207beb50f244772bad19e88f1bf336396ac2bc4e8a04e620c0108c576c99",
+      "crosscheck.json": "56ea58ef7011eda121bcc59c85ec402a9ebe43eb324b9ea18b8f0885f4cd66e7",
+      "ledger-entry.json": "3d00489d048c5d2ea933c528e4e212c4de86a96c1981c168e1d1619d05803a44",
+      "source-manifest.json": "0995e4976987e6b76fefd933af966a502ca97d6b862a0c153a44d48919f4d2a3",
+      "station-candidate-votes.csv.gz": "ba5d5b8d95b9a3afcdd2fc1adc718007d01d001b84c7bbaf2a5a291c03d14c43",
+      "verify.py": "1b267d74596b7efced5a995caea4dc8923a40abb27fbc64681b9a9f8606eb950",
+      "winners.tsv": "915fb7d96377beb148c0c847f5517cbcfbc9dd248e170554d2888fb45fecbfcd"
+    }
+  },
+  "726": {
+    "head": "30acb7b0df33603ea386d6bce195711d563c2742",
+    "handoff": "reports/research-handoffs/2026-12-12-2026-hualien-regional-council-precinct-votes.md",
+    "directory": "sources/history-expansion/research/2026-hualien-regional-council-precinct-votes",
+    "sha256": {
+      "candidate-display-pairs.json": "19a5bbe408026b36602724f3384eaa3577b226832ab39cd65862e0a963d00fe3",
+      "cec-source-01.tar.gz": "903ec2aff88eeeaf8d1fd52b2adfc076e29bb91c91ab73b76472956be880f276",
+      "cec-source-02.tar.gz": "d6c47ec8f0546ffec3db23bf0a2d4e5d8178751bd6ddd68cdf13cffec12cec93",
+      "cec-source-03.tar.gz": "a2c40d28849a787d23f5a2b9b116f7c4cb8ade6fc53ebd3cc28ee33a6185d177",
+      "cec-source-04.tar.gz": "911c0f21e317ddd2fd4879df02bc01ea1d76d6a80687b5d19eee431bfa6fd812",
+      "crosscheck.json": "2c740a25ad4f50d0bc3f72094e0dd687446e7b9182d3a072c92f39ad718ba9b6",
+      "inputs.tsv": "2bc4409d0d12ed0c06031ee309f09a67443839d709ef5a79c59cc87c61880494",
+      "ledger-entry.json": "63b7f47fd832d937892c6b765033ee839b7f95de9f933d941b6ad418383a56f3",
+      "source-manifest.json": "6cb161d928925b52e0a38e7bd0e50a523964c3b7f7a7fb04a8775baa019b14be",
+      "station-candidate-votes.csv.gz": "92cc7c905b38bf9916046369f775ff464e193e6fa4a01f10f3c0179dfdeac16d",
+      "verify.py": "f37d8e5ea9d0bb61be5eb66620bf07b1b1d2e3d39192f0741c3b0f21d108f909"
+    }
+  },
+  "700": {
+    "head": "44ccd08e55cbdeb7d2d822fbae3058804d0fc12c",
+    "handoff": "reports/research-handoffs/20261212-2026-yunlin-council-precincts.md",
+    "directory": "sources/history-expansion/research/2026-yunlin-council-precincts",
+    "sha256": {
+      "candidate-key.json": "65edeef6733898224d5fc677537d00f9cc563f1e4fac428810cc1ccca8d49b91",
+      "d1-precincts.csv": "59766b040daba714d2cd2eb25bb4513fb6eff0a00d1304e99315069fa0803018",
+      "d1-village-derived.csv": "4058b63422de7842bb1cce096ad63778638a48488762ffc223e2c06c0d1233db",
+      "d2-precincts.csv": "45daee33fd2e643f05fa747c268c0ee85d7660b70dcc8bcbbf3b08beed291ffb",
+      "d2-village-derived.csv": "4d4c9ce470f69c7009be6657d1aefe1b2ff409e6b41dbf6ae17f8ac148f4b5d2",
+      "d3-precincts.csv": "dee3ee546ecbe94b8868de334a138f306aca566dd40784257441711fc488205a",
+      "d3-village-derived.csv": "af2ffc19a5b1fb034d2fd6e93f1ba862a80bb56f2b04494ba404867d5f596f9b",
+      "d4-precincts.csv": "2d12ff4d79b3023bbedb18c283c7bdbc85b8afb3035513aff8434d0e94a8d515",
+      "d4-village-derived.csv": "83974781975a23d5b1889e0ca3d3964fc695b0d3f95c4709874e1cb3193fc05f",
+      "d5-precincts.csv": "f8c78d8fa4e999aec70a072ef1e90e3d027a6e98107790a6314c4393b1bc3d94",
+      "d5-village-derived.csv": "f9cb76d53719caad979dcb916fda93bea1c414d9cef51a34833a0b2eae61793a",
+      "d6-precincts.csv": "b512ba8739b565147f656c83696097298f1b78268c4d1489e988e7c2fe42e978",
+      "d6-village-derived.csv": "65cabbb71edf27657a806a54b73db7afec53b8530f39eb0d5274d98de532027c",
+      "d7-precincts.csv": "0224298451f90631f85ddf5852affcba7435c27bf9e7299ef304f27cf7c8a88a",
+      "d7-village-derived.csv": "18b601fa02d7caa104ae02cf80aaef2c3153aacb93f14f1faadeccb0fc216eab",
+      "d8-precincts.csv": "e81241e0802b2519559639035a7f60a3e5ec8b96eda3d299470ef34065d09a14",
+      "d8-village-derived.csv": "c52fb55ebbacab7bcd9c0b5b1550cfcc286a064f5f9cb73612fef6f420cf8214",
+      "ledger-entry.json": "14837be1fef03fff5bd04cbcdb4202ea4d505d309613d31a465090a5515cf813",
+      "scope-flags.json": "21884979741004af7eb1736342c44e346ee0450ac14d05c1a5293284e7be3a5e",
+      "town-subtotals.json": "e588675b37a3763d349bdd9f7784cb163a3dca9007eb5f416f60dd7bd44cebe9",
+      "verify.py": "5e3745853dc9c6f324be06ea37d05ad770ad64f1f79257e4fd72ac516c6442ed"
+    }
+  },
+  "681": {
+    "head": "bcb19fe664cbdad8468af4c14a695e6aae1710f0",
+    "handoff": "reports/research-handoffs/2026-pingtung-council-precincts.md",
+    "directory": "sources/history-expansion/research/2026-pingtung-council-precincts",
+    "sha256": {
+      "candidate-column-map.csv": "8d8d8b097ccb8042e324e3f6f9ad948d027856641d250205e958f18ebf930c77",
+      "ledger-entry.json": "56533e53e6e9240316134795f671525b89781b16b840eb8c94fb03f5a536c31b",
+      "mountain.csv": "7dc6dd6bfec0f90efd0f8cce68c1fa678e06908f694a8383852453196c2bb56c",
+      "plains.csv": "5dd0a910043e10085ce0ecbded0b46a433341a0f16a95e8ee078576cad6e03ab",
+      "regional-village-derived.csv": "99347ee53f5dc0a1ae9524d7eb3f00734e62f8d66eb53f3a7ec405d913c2338d",
+      "regional.csv": "4e23ccd460bff2cf5e2daaf67ba1236be781cb5a0cbef481f933c565dcf8cdbb",
+      "town-crosscheck.csv": "8bdbeb6635c03890300f03e58c0519f90c5d7db7fde5d158711c9c7e23864cd6",
+      "verify.py": "0148c7ceb8e66ab42266cf0d62990ed5167e6978a464f81ba80cb65adb1f9e2c"
+    }
+  },
+  "720": {
+    "head": "60230ad5cfb3308a22ec6d0b080eef5615ad9438",
+    "handoff": "reports/research-handoffs/20261212-yilan-2026-council-indigenous-precinct-votes.md",
+    "directory": "sources/history-expansion/research/2026-yilan-council-indigenous-precinct-votes",
+    "sha256": {
+      "cec-source-1.tar.gz": "29123c4ee709d500d46e6bb4499f28203a5028e39469dbb63b75109e5ce5b6f0",
+      "cec-source-2.tar.gz": "5dec614223cb01c119ae82729fd226097849f135adb85bf6808b31211267e443",
+      "cec-source-3.tar.gz": "4a67ab77dfe47fb804e922e200f6ea2d2e80af62afdad04b2f9cbf7a80ccc171",
+      "cec-source-4.tar.gz": "1c8d9ad23e1aed30a0ea7c34fb91da575673c25df824b17bd2f5e3363891756e",
+      "cec-source-5.tar.gz": "96f8149cf67c8cac7c43847476f8419ef53c5eaa078bdab50b86c066ccf772a1",
+      "cec-source-6.tar.gz": "f2c3b2ff46ef1f1a2882257887303303d6a0959751e1dd1640542b18df9eb865",
+      "cec-source-7.tar.gz": "243d822a9b5c2ba770ace96a6995b3f27353859bc7a9e4f1f3cffd2f05b3aad9",
+      "cec-source-8.tar.gz": "92add7f419f1f7b3d58508f300b59aef95b344c0dbb6b813a9b2e10fa8fbacf2",
+      "crosscheck.json": "f7117e90245d1ee33d7b8b0873407b12266b117048272ebf28fb8692ada992ba",
+      "ledger-entry.json": "41e944653a688a49ff1b43d4a3abfca2373cc1a04647c2d7128225f70b9bea7d",
+      "source-manifest.json": "2d08a75957664fd2e8221ae4f9c525e9491439117f79aff1fecea7e1d60f0f82",
+      "station-candidate-votes.csv.gz": "19380c97face61e9fb95e3fe8c20c3efaae59a5deb8a7ccd05ad85fd79c83a2c",
+      "verify.py": "bcf6388440f685d0e5126f71c1466d484d4ba0bbcb3a5f54ccc873a71889805c",
+      "winners.tsv": "b3797c31b67dbe061b7ac945b9a176b255833d7036b2b42731f03d19737d2b7c"
+    }
+  },
+  "727": {
+    "head": "b4755dd4300755c0e584c7b324ed33b5b4b3687e",
+    "handoff": "reports/research-handoffs/2026-12-12-2026-hualien-indigenous-council-precinct-votes.md",
+    "directory": "sources/history-expansion/research/2026-hualien-indigenous-council-precinct-votes",
+    "sha256": {
+      "candidate-display-pairs.json": "c5abb2eb0d978a0cdebb70e3cf196be1166866f7e53bdbb260901b9ec7390988",
+      "cec-source-01.tar.gz": "f54dd1fa653898e6b0096bd22811ff4e0e2419f4b8d806dfd0e39e2e7a127b5e",
+      "cec-source-02.tar.gz": "e211d756a156d38bd4e5760973ba921670b9922f2d0ccdd4f58e778ab0717a82",
+      "cec-source-03.tar.gz": "b207ca9dbc18ec84170f30a57093939b148678150490a69997eae43ecd26dc17",
+      "cec-source-04.tar.gz": "9b94bbd791b56d6831b20523b618366f4fbbeffdefb2d8b20e527b76a73016db",
+      "cec-source-05.tar.gz": "c113c1b814c63c4b63a0121ab5e4e187d7f12188aab6f13d46818a63f137e3b5",
+      "cec-source-06.tar.gz": "9b890c645991541eb222b4c3177cee8e1d63418af06f694bd4f8a730c5735b8d",
+      "cec-source-07.tar.gz": "a79e709d4ea1c4bb70c1be1b8b074d9822df66f5e55c2032936ddc2a61a498b7",
+      "cec-source-08.tar.gz": "0ef00287fbf1af3c11711e689d72b55870e0b23bc9705995d26228f32adb41a8",
+      "crosscheck.json": "dae8b194abb6df14e85e582823fc21584217444442c302a0bfc0c29a8af53551",
+      "inputs.tsv": "77e25cfa552198cd51fe418d66d827d55a4d200d04aaa421ddabf06090231e62",
+      "ledger-entry.json": "de7175c6360bf9da07393ff943109e457ab03cc4a20814de7c8c52f8a5f4c5ff",
+      "source-manifest.json": "e5c3845fe13c7d62f6b6e519c93737664b3aca93e5e92fcb4c66f46b516117ed",
+      "station-candidate-votes.csv.gz": "6a32abf0a2c361bc1cb4302ac21455a6eb3352f5ab0db8246abc915d1eee4db5",
+      "verify.py": "066e3eac0684c45a5adad3267b1325cc4f6fbdc2c89d415fa1f09ee072d0b595"
+    }
+  }
+}

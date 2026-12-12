@@ -1,0 +1,16 @@
+{
+  "taskId": "village-scope:council:2026:花莲县",
+  "relatedCoreTaskId": "f17d9d0aa0b8aefce41dd482",
+  "status": "research_ready_for_review",
+  "claim": "2026-11-28花莲县平地议员第5–7区、山地议员第8–10区候选人逐所得票；每种票344所",
+  "newFields": ["votes", "vote_percent_raw"],
+  "sourceReview": {
+    "cec": {"state": "record", "evidence": "source-manifest.json", "position": "候選人得票數原表（HTML表体）"},
+    "nccu": {"state": "unchecked", "scope": "匹配票种的逐所得票"},
+    "taiwanvotes": {"state": "unchecked", "scope": "匹配票种的逐所得票"},
+    "reason": "采同场次原始发布票表；所票列合计和两级小计闭合，仅证明数据覆盖与内部一致，不等同于三源独立核验。"
+  },
+  "priorResearch": [693, 722, 723, 724, 726],
+  "limits": ["未确认最终村里及跨村里范围", "不按一般选民辖邻或投票所所在村里分票", "既有乡镇与选区票数仅用于核验"],
+  "next": "查票种专属辖区正式附件；若无法取得，转向未被认领且有正式票表的历史届次，优先核查花莲2014选举实录是否包含明确的两票种村里范围。"
+}

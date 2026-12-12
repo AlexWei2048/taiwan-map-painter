@@ -1,0 +1,18 @@
+{
+  "taskId": "village-scope:council:2026:苗栗县",
+  "relatedCoreTaskId": "53120929cfb0e527c3f5bdc6",
+  "scope": "2026-11-28 苗栗县第21届县议员：平地第07区及山地第08区，18乡镇市、508所",
+  "status": "research_ready_for_review",
+  "dateReviewed": "2026-12-12",
+  "artifactFields": ["votes", "vote_percent_raw"],
+  "valueBefore": "not present at station granularity in main; existing town and district totals unchanged",
+  "sourceReview": {
+    "cec": {"state":"record","evidence":"source-manifest.json","position":"候選人得票數原表表体、逐所索引"},
+    "nccu": {"state":"unchecked","scope":"same precinct × ballot detail"},
+    "taiwanvotes": {"state":"unchecked","scope":"same precinct × ballot detail"}
+  },
+  "adjudication": "Same-day and same-contest CEC results table, exact district/ballot number/name/gender/party alignment, consistent with published precinct effective-vote statistic and district/town rollup. Vote counts are directly transcribed, not estimated or apportioned. Main cross-check is not independent.",
+  "priorPRs": [692,731,732,734,735],
+  "scopeLimits": ["no village assignment", "no historical boundary change", "no independent three-source closure"],
+  "next": "Seek Nov 13 signed precinct assignment amendment and any later corrections, keeping general and Indigenous scope separate. No shared audit task is closed."
+}

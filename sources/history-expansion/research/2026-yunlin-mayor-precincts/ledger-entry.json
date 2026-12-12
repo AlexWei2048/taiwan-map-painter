@@ -1,0 +1,26 @@
+{
+  "taskId": "research:2026-mayor:10009:precinct-village-results",
+  "status": "verified_research_ready_for_review",
+  "baseCommit": "a95d67bb9293d266c9d8d56d26318705c0fca5fe",
+  "electionDate": "2026-11-28",
+  "electionType": "regular",
+  "office": "mayor",
+  "contestId": "mayor:10009",
+  "countyOfficial": "雲林縣",
+  "source": {
+    "title": "115年雲林縣各投開票所得票數一覽表",
+    "issuer": "雲林縣選舉委員會",
+    "article": "https://web.cec.gov.tw/ylec/article/66450",
+    "publishedOn": "2026-11-30",
+    "retrievedOn": "2026-12-12",
+    "pdf": "https://web.cec.gov.tw/api/file/38395c23-7329-43d1-a4ea-2d9740370e8d.pdf",
+    "sha256": "2c8424c927872bcdcd7148b99321f9e6c46781652575c2a03ae254ed74c56a2f",
+    "table": "縣表3-1",
+    "pdfPages": [1, 24]
+  },
+  "candidateColumns": {"1":"吳炳輝","2":"張嘉郡","3":"劉建國","4":"林佳瑜"},
+  "previousValue": "No 2026 Yunlin county-chief precinct or village return dataset in main. County and township totals already exist.",
+  "newEvidence": {"precinctRows":638,"precinctCandidateCells":2552,"precinctCoreCells":2552,"derivedVillageUnits":392,"towns":20},
+  "crossCheck": {"countyAndTownCandidateValuesMatched":84,"countyAndTownCoreValuesMatched":84,"independence":"Official polling-station PDF vs official CEC counting overview already in main; not three-source confirmation.","nccuAtPrecinctLevel":"not_checked","taiwanVotesAtPrecinctLevel":"not_checked"},
+  "pending": ["Formal village codes, neighbor scope, and historical geometry; do not infer from current reference maps","Same PDF pp.25–128 council and pp.129–161 township chiefs are separate research scopes"]
+}
