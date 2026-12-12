@@ -172,3 +172,11 @@
 .village-index-entry{min-width:0;min-height:32px;line-height:1.4}
 .village-index-entry span{overflow-wrap:anywhere}
 @media(max-width:1100px){.village-map-rail .village-admin-index{grid-column:1/-1}.village-map-rail .village-index-grid{grid-template-columns:repeat(auto-fit,minmax(115px,1fr));max-height:260px}}
+
+/* Bidirectional geographic highlight, independent of vote fill or border settings. */
+.village-workspace #villageMap path[data-unit].village-region-highlighted{stroke:#075842!important;stroke-width:2.5px!important;stroke-opacity:1;outline:none}
+.village-workspace #villageMap text.village-region-highlighted{fill:#064a37;font-weight:750;stroke:#fff}
+.village-workspace #villageMap [data-village-number].village-region-highlighted rect{fill:#dcefe2;stroke:#267657;stroke-width:2px}
+.village-workspace #villageMap [data-village-number].village-region-highlighted text{fill:#14543c}
+.village-index-entry.village-region-highlighted{background:#dcefe2;box-shadow:inset 3px 0 #267657;color:#164d35}
+.village-index-entry.village-region-highlighted strong{background:#bcdcc8;color:#124d33}
