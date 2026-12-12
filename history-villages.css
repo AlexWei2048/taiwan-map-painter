@@ -148,3 +148,18 @@
 .village-history-mode #historyTownFocusBox{display:none!important}
 
 #villageBallotControls:empty{display:none}
+
+/* Village boundary controls follow the shared appearance panel styling. */
+#villageAppearance{border:1px solid #dce6df;border-radius:10px;padding:8px 10px;margin:10px 0;background:#f8faf7}
+#villageAppearance>summary{font-weight:600;color:#315e4c;padding:6px 0;cursor:pointer}
+#villageAppearance .boundary-tier-label{margin:8px 0 4px}
+#villageAppearance .village-note{font-size:11px;margin:4px 0}
+.village-admin-index{padding:10px 12px 12px;margin-top:8px;border:1px solid #dce6df;border-radius:9px;background:#fff}
+.village-admin-index[hidden]{display:none!important}
+.village-admin-index h3{font-size:14px;margin:0 0 8px;color:#294a3a}
+.village-index-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(115px,1fr));gap:4px 8px}
+.village-index-entry{display:flex;align-items:center;gap:7px;text-align:left;border:0;border-radius:5px;background:#f3f7f3;color:#365344;padding:5px 7px;font:inherit;font-size:12px;cursor:pointer}
+.village-index-entry strong{min-width:23px;text-align:center;background:#e1ece3;border-radius:3px;color:#24533e;padding:2px 3px}
+.village-index-entry:hover,.village-index-entry:focus-visible{background:#dbece0;outline:2px solid #50846a}
+@media(min-width:1101px){.village-workspace .village-map-frame #villageMap[data-label-tier=town]{max-height:740px;aspect-ratio:1.23}}
+@media(max-width:640px){.village-index-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.village-index-entry{min-height:36px}}

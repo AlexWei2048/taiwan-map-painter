@@ -180,6 +180,9 @@ test('Village detail and result list share election marks, exports identify offi
 
 test('Village map and exported legend use identical shared discrete bands',{timeout:90000},async t=>{
  const p=await page(t,route('president',2024,'台北市'));
+ const solid=await p.locator('.village-legend-card').innerText();
+ assert.match(solid,/赖清德|侯友宜|柯文哲/);
+ assert.match(solid,/村里领先/);
  for(const metric of ['share','votes','turnout','validRate']){
   await p.selectOption('#villageMetric',metric);
   await p.locator('.village-band-scale [data-band]').first().waitFor();
@@ -193,6 +196,11 @@ test('Village map and exported legend use identical shared discrete bands',{time
    return {ui,output,allMapBandsKnown:map.length>0&&map.every(b=>known.has(JSON.stringify(b)))};
   });
   assert.ok(result.ui.length);
+  if(metric==='share'||metric==='votes'){
+   const names=await p.locator('.village-gradient-row strong').allTextContents();
+   assert.ok(names.some(name=>/赖清德|侯友宜|柯文哲/.test(name)), 'candidate name is present in gradient legend');
+   assert.ok(names.every(name=>/村里领先/.test(name)), 'candidate legend includes unique village-leading counts');
+  }
   assert.deepEqual(result.ui,result.output);
   assert.ok(result.allMapBandsKnown);
  }
@@ -227,6 +235,42 @@ test('Village scope navigation, keyboard map movement and rerendered controls re
  await p.screenshot({path:'artifacts/village-browser/accessible-controls-mobile.png',fullPage:true});
 });
 
+test('Village boundary appearance and complete township label or index coverage in Kaohsiung',{timeout:90000},async t=>{
+ const p=await page(t,route('president',2024,'高雄市'));
+ await p.waitForFunction(()=>document.querySelector('#villageMap')?.dataset.labelTier==='town');
+ assert.ok(await p.locator('#villageAppearance').isVisible());
+ const coverage=()=>p.evaluate(()=>{const d=HistoryVillages.getData(),towns=new Set(d.units.filter(u=>d.features.has(u.id)).map(u=>u.county+'|'+u.town)),shown=new Set([...document.querySelectorAll('#villageMap [data-scope-id]')].map(n=>n.dataset.scopeId));for(const n of document.querySelectorAll('[data-village-index-town]')){const u=d.units.find(u=>u.townCode===n.dataset.villageIndexTown);if(u)shown.add(u.county+'|'+u.town)}return [...towns].filter(t=>!shown.has(t))});
+ assert.deepEqual(await coverage(),[]);
+ await p.locator('#villageBoundaryColor').evaluate(n=>{n.value='#345678';n.dispatchEvent(new Event('input',{bubbles:true}))});
+ await p.locator('#villageBoundaryWidth').evaluate(n=>{n.value='1';n.dispatchEvent(new Event('input',{bubbles:true}))});
+ assert.equal(await p.locator('#villageMap path[data-unit]').first().getAttribute('stroke'),'#345678');
+ assert.equal(await p.locator('#villageMap path[data-unit]').first().getAttribute('stroke-width'),'1');
+ const xml=await p.evaluate(()=>HistoryVillages.preparedSvg());
+ assert.match(xml,/stroke="#345678"/);
+ if(await p.locator('.village-admin-index').isVisible())assert.match(xml,/行政区索引/);
+ await p.locator('#villageBoundaryWidth').evaluate(n=>{n.value='0';n.dispatchEvent(new Event('input',{bubbles:true}))});
+ assert.equal(await p.locator('#villageMap path[data-unit]').first().getAttribute('stroke'),'none');
+ await p.setViewportSize({width:390,height:844});
+ await p.waitForFunction(()=>document.querySelector('#villageMap').getBoundingClientRect().width<390);
+ assert.deepEqual(await coverage(),[]);
+ assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth),390);
+});
+test('Cijin township view identifies every mapped village by name or index',{timeout:90000},async t=>{
+ const p=await page(t,route('president',2024,'高雄市'));
+ const code=await p.evaluate(()=>HistoryVillages.getData().units.find(u=>u.town==='旗津区').townCode);
+ await p.selectOption('#villageTownFilter',code);
+ await p.waitForFunction(()=>document.querySelector('#villageMap')?.dataset.labelTier==='village');
+ assert.equal(await p.locator('#villageMap path[data-unit]').count(),13);
+ const check=()=>p.evaluate(()=>{const expected=[...document.querySelectorAll('#villageMap path[data-unit]')].map(n=>n.dataset.unit),shown=new Set([...document.querySelectorAll('#villageMap [data-scope-id]')].map(n=>n.dataset.scopeId));for(const n of document.querySelectorAll('[data-village-index-key]'))shown.add(n.dataset.villageIndexKey);return expected.filter(id=>!shown.has(id))});
+ assert.deepEqual(await check(),[]);
+ assert.ok(await p.locator('#villageAppearance').isVisible());
+ const legend=await p.locator('.village-legend-card').innerText();
+ assert.match(legend,/赖清德|侯友宜/);assert.match(legend,/村里领先/);
+ if(await p.locator('.village-admin-index').isVisible())assert.match(await p.evaluate(()=>HistoryVillages.preparedSvg()),/行政区索引/);
+ await p.setViewportSize({width:390,height:844});
+ await p.waitForFunction(()=>document.querySelector('#villageMap').getBoundingClientRect().width<390);
+ assert.deepEqual(await check(),[]);
+});
 test('Village historical snapshot is selected by actual polling date and used for map and export',{timeout:90000},async t=>{
  const p=await page(t,route('president',2024,'高雄市'));
  await p.locator('.village-source-info summary').click();
