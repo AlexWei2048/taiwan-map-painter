@@ -3071,7 +3071,8 @@ test('Published-only 2026 results can load in history, switch offices and return
  await page.goto(base);
  await page.locator('#regions path[data-region]').first().waitFor();
  await page.locator('#categoryHistory').click();
- await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022);
+ // Snapshot creation precedes the asynchronous atlas route transition.
+ await page.waitForFunction(()=>window.History2022View?.routeReady({office:'mayor',year:2022})&&!document.querySelector('#categoryHistory').hasAttribute('aria-busy'));
  assert.equal(await page.locator('#historyRefresh2026,#historyRetry').count(),0);
  await page.evaluate(()=>History2022View.check2026Availability());
  assert.equal(await page.evaluate(()=>History2022View.publicationCheckStatus()),'awaiting');
