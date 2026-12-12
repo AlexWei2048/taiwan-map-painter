@@ -4177,7 +4177,10 @@ test('Township executive comparison supports town grain and retains map nodes wh
  await page.route('**/assets/history-2026-availability.json*',route=>route.fulfill({contentType:'application/json',body:JSON.stringify({schemaVersion:1,year:2026,status:'awaiting_results'})}));
  assert.equal(await page.locator('#siteAbout').evaluate(el=>el.tagName),'SECTION');
  assert.equal(await page.locator('.workspace-tab-hint').count(),3);
+ assert.deepEqual(await page.locator('.workspace-categories [role="tab"]').evaluateAll(nodes=>nodes.map(n=>n.id)),['categoryHistory','categoryAnalysis','categoryFuture']);
  await page.locator('#categoryFuture').focus();await page.keyboard.press('ArrowRight');assert.equal(await page.evaluate(()=>document.activeElement.id),'categoryHistory');
+ await page.keyboard.press('ArrowRight');assert.equal(await page.evaluate(()=>document.activeElement.id),'categoryAnalysis');
+ await page.keyboard.press('End');assert.equal(await page.evaluate(()=>document.activeElement.id),'categoryFuture');
  await page.locator('#siteSearchOpen').click();await page.locator('#siteSearchQuery').fill('2022年台北市长');await page.locator('#siteSearchForm button[type=submit]').click();
  await page.locator('#searchRecentList button').first().waitFor();assert.equal(await page.locator('#searchRecentList button').first().textContent(),'2022年台北市长');
  await page.locator('#searchRecentClear').click();assert.equal(await page.locator('#searchRecent').isVisible(),false);
