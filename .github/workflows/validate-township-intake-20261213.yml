@@ -19,7 +19,8 @@ jobs:
       - run: node --test tests/village-election-core.test.cjs
       - name: Save validated generated data to isolated branch
         run: |
-          git add assets/village-elections/manifest.json assets/village-elections/2022-township-regional/ sources/villages/raw/2022/township/ reports/village-*.json reports/village-completeness.md
+          git add assets/village-elections/manifest.json assets/village-elections/2022-township-regional/ reports/village-*.json reports/village-completeness.md
+          git add -f sources/villages/raw/2022/township/D1/*.csv.gz sources/villages/raw/2022/township/D2/*.csv.gz
           git diff --cached --quiet && exit 0
           git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Generate and audit 2022 township village returns'
           git push origin HEAD:refs/heads/data/village-2022-township-intake-20261213
