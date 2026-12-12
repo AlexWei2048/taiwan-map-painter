@@ -14,7 +14,7 @@
 .village-grouped-table .village-candidate-name{font-weight:650;color:#263f36}
 .village-grouped-table .village-result-party{display:inline-flex;align-items:center;gap:7px}
 .village-grouped-table .village-party-dot{width:9px;height:9px;border-radius:50%;flex:none}
-.village-grouped-table .history-number{text-align:right}
+
 .village-grouped-table td img{vertical-align:middle;object-fit:contain}
 .village-grouped-table tbody:nth-of-type(even) tr:not(.history-district-divider){background:#fafcfb}
 @media(max-width:640px){.village-grouped-table .history-group-name{font-size:13px!important}.village-grouped-table .history-group-count{margin-left:0}}
@@ -116,3 +116,14 @@
 /* Results remain below the map, using the established historical workspace heading and table. */
 .village-results-section{margin:18px -4px 0;padding:16px;border:1px solid #e0e8e1;border-radius:12px;background:white;min-width:0}.village-results-section .history-result-heading{display:flex;flex-wrap:wrap;align-items:center;gap:10px;justify-content:space-between}.village-results-section .history-result-heading h3{margin:0;font-size:18px}.village-results-section .village-tabs{margin:0}.village-results-section .village-tabs .button.active{background:white;color:#1c6049;border-color:#b7d5c5}.village-results-section .village-result-list input{max-width:360px}.village-results-section .history-grouped-results{width:100%}.village-result-party img{object-fit:contain;flex:none}.village-workspace #villageCoverage{padding:7px 10px;margin:6px 0}.village-workspace .village-controls{margin-bottom:8px}.village-workspace .village-note{margin:6px 0}.village-workspace .village-detail{max-height:210px;overflow:auto}
 @media(max-width:700px){.village-results-section{padding:10px;margin:12px 0 0}.village-results-section .village-tabs{flex:1 0 100%;grid-template-columns:repeat(2,minmax(0,1fr))}.village-results-section .history-result-heading>.button{flex:1}}
+
+/* Village filters follow the shared history sidebar; only active result views use the selected tab surface. */
+#villageRangeControls,#villageDisplayControls{min-width:0}
+#villageRangeControls:empty{display:none}
+#villageRangeControls select,#villageDisplayControls select{width:100%;max-width:100%;min-width:0}
+.village-history-mode:has(#villageBallot) #historyElectorateBox{display:none!important}
+.village-results-section .village-tabs #villageCoverageOpen{background:transparent;border-color:transparent;box-shadow:none;color:#476453;min-height:40px}
+.village-results-section .village-tabs #villageCoverageOpen:hover{background:#e6efe8}
+.village-workspace .history-candidate-table :is(thead th,tbody td){text-align:center;vertical-align:middle}
+.village-workspace .history-candidate-table .history-share-cell .map-stat-track{margin:3px auto 0}
+@media(max-width:700px){#villageRangeControls,#villageDisplayControls{grid-column:1/-1}.village-results-section .village-tabs #villageCoverageOpen{min-height:44px}}

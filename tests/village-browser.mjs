@@ -19,6 +19,29 @@ test('Village atlas desktop: geography, results, statistics, zoom, downloads and
  await p.locator('.export-menu summary').click();await p.click('#previewExport');await p.waitForFunction(()=>!document.querySelector('#previewExportSvg').disabled);assert.equal(await p.locator('#previewWinnerTable').isVisible(),false);const native=p.waitForEvent('download');await p.click('#previewExportSvg');const nativeFile=await native;await nativeFile.saveAs('artifacts/village-browser/header-village.svg');await p.click('#closeExportPreview');
  await p.selectOption('#historyScale','town');await p.locator('#regions path[data-region]').first().waitFor();assert.equal(await p.locator('#villageWorkspace').isVisible(),false);assert.ok(await p.locator('#historyScale option[value=village]').count());await p.selectOption('#historyScale','village');await p.locator('#villageCoverage').waitFor();
 });
+test('Village sidebar filters and centered candidate results use one active tab',{timeout:90000},async t=>{
+ const p=await page(t,route('president',2024,'台北市'));
+ const check=async()=>{
+  assert.equal(await p.locator('#historyControls #villageUnitFilter').isVisible(),true);
+  assert.equal(await p.locator('#historyControls #villageMetric').isVisible(),true);
+  assert.equal(await p.locator('#villageWorkspace .village-controls').count(),0);
+  const audit=p.locator('#villageCoverageOpen');
+  assert.equal(await audit.getAttribute('aria-haspopup'),'dialog');
+  assert.equal(await audit.evaluate(e=>getComputedStyle(e).backgroundColor),'rgba(0, 0, 0, 0)');
+  assert.equal(await p.locator('#villageResultsSection .village-tabs .active').count(),1);
+  assert.equal(await p.locator('#villageView-results').getAttribute('aria-pressed'),'true');
+  const cells=await p.locator('.village-grouped-table thead th,.village-grouped-table tbody td').evaluateAll(es=>es.map(e=>[getComputedStyle(e).textAlign,getComputedStyle(e).verticalAlign]));
+  assert.ok(cells.length>8);assert.ok(cells.every(([x,y])=>x==='center'&&y==='middle'));
+  const bar=await p.locator('.village-grouped-table .map-stat-track').first().evaluate(e=>{const a=e.getBoundingClientRect(),b=e.parentElement.getBoundingClientRect();return Math.abs((a.left+a.right-b.left-b.right)/2)});
+  assert.ok(bar<2,'vote share bar is centered');
+ };
+ await check();
+ await p.selectOption('#historyCounty','village-town:63000010');
+ await p.selectOption('#villageMetric','share');assert.equal(await p.locator('#historyControls #villageParty').isVisible(),true);
+ await p.selectOption('#villageBasis','candidate');assert.equal(await p.locator('#historyControls #villageCandidate').isVisible(),true);
+ await p.setViewportSize({width:390,height:844});await check();assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),true);
+ await p.selectOption('#historyScale','town');assert.equal(await p.locator('#villageRangeControls,#villageDisplayControls').count(),0);assert.equal(await p.locator('#historyAdvancedSettings').isVisible(),true);
+});
 test('Village offshore combined units remain unsplit, and missing years never show a fabricated map',{timeout:90000},async t=>{
  const p=await page(t,route('president',2024,'连江县'));const combined=await p.locator('#villageUnitFilter option').evaluateAll(os=>os.find(o=>o.textContent.includes('复兴村、福沃村'))?.value);assert.ok(combined);await p.selectOption('#villageUnitFilter',combined);await p.locator('#villageCoverage').waitFor();assert.equal(await p.locator('#villageMap').count(),0);assert.match(await p.locator('#villageWorkspace').innerText(),/合并统计单元/);
  await p.click('#villageView-results');assert.equal(await p.locator('#villageWorkspace tbody tr:not(.history-district-divider)').count(),3);await p.selectOption('#historyYear','2012');await p.getByText('该年份／选举类别的村里资料尚未收录或核实。',{exact:false}).waitFor();assert.equal(await p.locator('#villageMap').count(),0);assert.equal(await p.locator('#villageWorkspace').getByRole('button',{name:'数据完整度',exact:true}).count(),1);assert.equal(await p.locator('.village-scope-trail #villageCoverageOpen').isVisible(),true);
