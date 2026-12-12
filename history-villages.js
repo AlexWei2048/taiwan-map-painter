@@ -142,7 +142,7 @@ function drawContent(){if(!host||!context||!document.body.classList.contains('vi
 
  const rs=results();if(selected&&!rs.some(r=>r.unit.id===selected&&loaded.features.has(r.unit.id)))selected=null;
  const individual=rs.filter(r=>r.unit.unitType==='village'),combined=rs.filter(r=>r.unit.unitType==='combined').length,unresolved=rs.filter(r=>r.unit.unitType==='unresolved').length,matched=rs.filter(r=>matches.has(r.unit.id)).length;
- const coverage=note(num(individual.length)+' 个村里 · '+num(combined)+' 个合并统计单元'+(unresolved?' · '+num(unresolved)+' 个待确认统计单元':'')+' · 参考地图匹配 '+num(matched)+'/'+num(rs.length)+(combined?'，另有 '+num(rs.filter(r=>loaded.combined.has(r.unit.id)).length)+' 组合并单元整组显示':'')+'；当届准确边界与跨年同一性待核。');coverage.id='villageCoverage';
+ const coverage=note(num(individual.length)+' 个单村里 · '+num(combined)+' 个合并统计单元'+(unresolved?' · '+num(unresolved)+' 个待确认统计单元':'')+' · 参考地图匹配 '+num(matched)+'/'+num(rs.length)+(combined?'，另有 '+num(rs.filter(r=>loaded.combined.has(r.unit.id)).length)+' 组合并单元整组显示':'')+'；当届准确边界与跨年同一性待核。');coverage.id='villageCoverage';
  drawMap(rs,display);
  const mapBuilder=preparedBuilder,section=el('section',undefined,'history-result-section village-results-section');section.id='villageResultsSection';
  const heading=el('div',undefined,'history-result-heading'),resultTitle=el('h3','结果与统计'),tabs=el('div',undefined,'history-view-switch village-tabs');tabs.setAttribute('role','group');tabs.setAttribute('aria-label','村里结果与统计');
