@@ -39,5 +39,17 @@ function referenceMatch(u,features){
 }
 function comparable(a,b,relations=[]){if(!a||!b||a.year===b.year)return false;return relations.some(r=>r.verified===true&&['unchanged','rename','verified_common_area'].includes(r.kind)&&r.evidence?.length&&r.from===a.id&&r.fromYear===a.year&&r.to===b.id&&r.toYear===b.year)}
 function rateParties(snapshots){const out=new Set();for(const s of snapshots)for(const p of s.parties||[])if(p.share>1)out.add(p.party);return out}
-return{integer,validate,result,summary,referenceName,referenceMatch,comparable,rateParties};
+// Navigate by geography, not by the browser's previous screen.
+function parentScope({county='',town='',unit=''}={}){
+ if(!county)return null;
+ if(unit&&town)return{county,town,unit:''};
+ if(town)return{county,town:'',unit:''};
+ return{county:'',town:'',unit:''};
+}
+// Keep ties distinct from zero-vote and ineligible units, preserving the active ranking basis.
+function tieParties(r){
+ if(r?.status!=='tie'||r.leaders?.length<2)return[];
+ return [...new Set(r.leaders.map(x=>x.party||'政党资料缺失'))].sort((a,b)=>a.localeCompare(b,'zh'));
+}
+return{integer,validate,result,summary,referenceName,referenceMatch,comparable,rateParties,parentScope,tieParties};
 });

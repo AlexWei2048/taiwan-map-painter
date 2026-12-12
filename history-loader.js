@@ -84,6 +84,7 @@
  Object.assign(versions,{'history-2022.js':'20261211-election-scope1','history-core.js':'20261211-election-scope1'});
  Object.assign(versions,{'history-core.js':'20261211-council-scope-evidence1'});
  Object.assign(versions,{'history-core.js':'20261212-grouped-results1','history-villages.js':'20261212-grouped-results1','history-villages.css':'20261212-grouped-results1','history-legislative.css':'20261212-grouped-results1','history-early-workspace.js':'20261212-grouped-results1','history-by-election-ui.js':'20261212-grouped-results1'});
+ Object.assign(versions,{'history-village-core.js':'20261212-map-nav-ties1','history-villages.js':'20261212-map-nav-ties1','history-villages.css':'20261212-map-nav-ties1','history-export-core.js':'20261212-map-nav-ties1','history-early-workspace.js':'20261212-map-nav-ties1'});
  const tagged=path=>path+(path.includes('?')?'&':'?')+'v='+(versions[path]||'20261126-merged-layout-v97');
  // Preload downloads in parallel; the existing sequential loader retains execution order and retry semantics.
  function domScriptPreloader(document){return paths=>{for(const path of paths){const href=tagged(path);if(document.querySelector('link[data-history-preload="'+href+'"]')||document.querySelector('script[data-history-asset="'+path+'"]'))continue;const link=document.createElement('link');link.rel='preload';link.as='script';link.href=href;link.dataset.historyPreload=href;link.onerror=()=>link.remove();document.head.append(link)}}}

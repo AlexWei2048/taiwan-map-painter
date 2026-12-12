@@ -18,3 +18,11 @@
 .village-grouped-table td img{vertical-align:middle;object-fit:contain}
 .village-grouped-table tbody:nth-of-type(even) tr:not(.history-district-divider){background:#fafcfb}
 @media(max-width:640px){.village-grouped-table .history-group-name{font-size:13px!important}.village-grouped-table .history-group-count{margin-left:0}}
+
+/* Explicit back buttons stay beside the breadcrumb, above the map, on every local scope. */
+.village-back-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 16px}
+.village-back-actions .button{font-size:13px;padding:7px 12px;border-radius:8px;color:#245b46;border-color:#cbded1;background:#f7faf7}
+.village-back-actions .button:hover,.village-back-actions .button:focus-visible{background:#e3efe6;border-color:#8bb59b}
+.village-legend{row-gap:10px;column-gap:16px;align-items:center}
+.village-legend span{line-height:1.45}
+.village-legend i{box-sizing:border-box;border:1px solid #aebeb3;flex:none;width:14px;height:14px}
