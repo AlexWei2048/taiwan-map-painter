@@ -495,7 +495,7 @@ test('Village 2026 general returns use distinct contests and never substitute re
 test('Village 2026 New Taipei separates regional, plains and mountain reporting scopes',{timeout:90000},async t=>{
  const p=await page(t,route('council',2026,'新北市'));
  for(const [value,label,singles,merged,partial,matched] of [
-  ['plains','平地少数民族',975,27,48,973],['mountain','山地少数民族',940,45,86,939],['regional','区域',1039,0,0,1036]
+  ['plains','平地少数民族',975,27,48,975],['mountain','山地少数民族',940,45,86,940],['regional','区域',1039,0,0,1039]
  ]){
   await p.selectOption('#villageBallot',value);
   await p.waitForFunction(b=>window.HistoryVillages.getData()?.d.ballot===b,value);
@@ -505,5 +505,17 @@ test('Village 2026 New Taipei separates regional, plains and mountain reporting 
    return [...['village','combined','unresolved'].map(k=>units.filter(u=>u.unitType===k).length),
     matches.size,units.some(u=>u.unitType==='unresolved'&&features.has(u.id))];
   }),[singles,merged,partial,matched,false]);
+ }
+});
+
+test('Village 2026 administrative warning follows the split township only', {timeout:90000},async t=>{
+ const p=await page(t,route('mayor',2026,'宜兰县'));
+ for(const town of ['员山乡','三星乡']){
+  const id=await p.evaluate(town=>HistoryVillages.getData().units.find(u=>u.name==='员山村'&&u.town===town).id,town);
+  await p.selectOption('#villageFilter',id);
+  await p.locator('#villageDetail table').first().waitFor();
+  assert.equal((await p.locator('#villageDetail').innerText()).includes('2026-03-01 区划调整'),town==='员山乡');
+  await p.selectOption('#villageFilter','');
+  await p.selectOption('#villageTownFilter','');
  }
 });

@@ -621,6 +621,63 @@
       "remaining": [
         "独立复核、当届代码、边界及跨年可比性"
       ]
+    },
+    {
+      "id": "survey-revisions-202511-202604",
+      "branch": "data/2026-boundary-events",
+      "owner": "Work / Codex",
+      "claimedAt": "2026-12-12T23:24:00+08:00",
+      "scope": "测绘修正和法定拆分日期、同名风险及当届参考定位",
+      "taskIds": [
+        "village:2026-council-regional:10002:10002070",
+        "village:2026-council-regional:10002:10002060",
+        "village:2026-mayor-regional:10002:10002060",
+        "village:2026-mayor-regional:10002:10002070",
+        "village:2026-township-regional:10002:10002060",
+        "village:2026-township-regional:10002:10002070",
+        "village:2024-legislative-mountain:10002:10002060",
+        "village:2024-legislative-mountain:10002:10002070",
+        "village:2024-legislative-mountain:67000:67000100",
+        "village:2024-legislative-party:10002:10002060",
+        "village:2024-legislative-party:10002:10002070",
+        "village:2024-legislative-party:67000:67000100",
+        "village:2024-legislative-plains:10002:10002060",
+        "village:2024-legislative-plains:10002:10002070",
+        "village:2024-legislative-plains:67000:67000100",
+        "village:2024-legislative-regional:10002:10002060",
+        "village:2024-legislative-regional:10002:10002070",
+        "village:2024-legislative-regional:67000:67000100",
+        "village:2024-president-regional:10002:10002060",
+        "village:2024-president-regional:10002:10002070",
+        "village:2024-president-regional:67000:67000100",
+        "village:2022-mayor-regional:10002:10002060",
+        "village:2022-mayor-regional:10002:10002070",
+        "village:2022-mayor-regional:67000:67000100",
+        "village:2020-president-regional:10002:10002060",
+        "village:2020-president-regional:10002:10002070",
+        "village:2020-president-regional:67000:67000100",
+        "village:2016-president-regional:10002:10002060",
+        "village:2016-president-regional:10002:10002070",
+        "village:2016-president-regional:67000:67000100"
+      ],
+      "state": "accepted_revisions_geometry_pending",
+      "researchIndex": "sources/villages/2026-boundary-evidence.json",
+      "evidence": [
+        "assets/village-history/changes-202511-202604.json",
+        "assets/village-geography.json",
+        "sources/villages/2026-reference-review.json"
+      ],
+      "totals": {
+        "revisions": 820,
+        "newLegalEvents": 1,
+        "referenceMatchesAdded": 12,
+        "affectedBallotUnits": 98,
+        "exactBoundaries": 0
+      },
+      "decision": "完整原件指纹通过，复算 735+85 行。壮围和官田不重复计数。原表单元保留，未按边界或人口分票。",
+      "remaining": [
+        "玛家乡三和村独立几何、跨年同一性、当届边界"
+      ]
     }
   ]
 }

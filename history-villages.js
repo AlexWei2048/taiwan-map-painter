@@ -41,7 +41,7 @@ function backActions(){
  back.id='villageReturnParent';all.id='villageReturnAll';bar.append(back);if(parent.county)bar.append(all);return bar;
 }
 async function json(url){const ctrl=new AbortController(),t=setTimeout(()=>ctrl.abort(),30000);try{const r=await fetch(url,{signal:ctrl.signal});if(!r.ok)throw Error('资料读取失败 HTTP '+r.status);return await r.json()}finally{clearTimeout(t)}}
-async function getManifest(){if(manifest)return manifest;if(!manifestPromise)manifestPromise=json('assets/village-elections/manifest.json?v=20261212-ntpkm26').then(m=>{if(m.schemaVersion!==1||!Array.isArray(m.datasets))throw Error('村里目录版本错误');return manifest=m}).catch(e=>{manifestPromise=null;throw e});return manifestPromise}
+async function getManifest(){if(manifest)return manifest;if(!manifestPromise)manifestPromise=json('assets/village-elections/manifest.json?v=20261212-divisions3').then(m=>{if(m.schemaVersion!==1||!Array.isArray(m.datasets))throw Error('村里目录版本错误');return manifest=m}).catch(e=>{manifestPromise=null;throw e});return manifestPromise}
 function dataset(){const ballot=['legislative','council'].includes(context.office)?(state.ballot||(['regional','party','plains','mountain'].includes(context.ballot)?context.ballot:'regional')):'regional';return manifest?.datasets.find(d=>d.year===context.year&&d.office===context.office&&d.ballot===ballot)}
 // Resolve against the actual election shard, not current administrative codes.
 async function resolveTownScope({office,year,ballot='regional',county,town,district=''}){
@@ -66,7 +66,7 @@ async function geometry(files){const out=[];for(const path of files){if(!geometr
 async function load(){const run=++request;pending=true;error='';draw();try{
  await getManifest();if(run!==request)return;const d=dataset();if(!d){loaded=null;pending=false;draw();return}
  const entries=d.counties.filter(c=>!context.county||c.name===context.county);if(!entries.length){loaded=null;pending=false;draw();return}const shards=await Promise.all(entries.map(shard));
- const registry=await json('assets/village-geography.json?v=20261212-historical2');
+ const registry=await json('assets/village-geography.json?v=20261212-divisions3');
  const candidates=new Map(shards.flatMap(s=>s.candidates.map(c=>[c.id,c]))),units=shards.flatMap(s=>s.units),matches=new Map(),geometryByCounty=new Map(),countyGeometry=new Map();
  // Dates come from the original county shard, not the election-year dropdown.
  // Group identical file lists to avoid repeatedly fetching national reference shards.
@@ -87,7 +87,13 @@ async function load(){const run=++request;pending=true;error='';draw();try{
  }catch(e){if(run!==request)return;loaded=null;pending=false;error=e.message;draw()}}
 function filtered(){return loaded?.units.filter(u=>(!state.town||u.townCode===state.town)&&(!state.unit||u.id===state.unit)&&(!state.district||u.districtCode===state.district))||[]}
 function dateFor(u){return loaded?.shards.find(s=>s.countyCode===u.countyCode)?.electionDate||'待核'}
-function boundaryFor(u){const g=loaded?.geometryByCounty.get(u.countyCode);return g?.status==='read_failure'?C.geometryLabel(g):loaded?.combined.has(u.id)?'合并统计单元，整组显示、不拆票（'+C.geometryLabel(g)+'）':loaded?.matches.has(u.id)?C.geometryLabel(g):'边界缺失或未匹配（'+C.geometryLabel(g)+'）'}
+function boundaryFor(u){
+ const changes=C.divisionChanges(loaded.registry,u);
+ const notes=changes.map(e=>e.effectiveFrom+' 区划调整，跨年范围不可直接比较');
+ if(u.scopeReason==='single_line_also_in_merged_scope')notes.push('另有合并票，本行不代表整里');
+ return [boundaryDescription(u),...notes].join(' · ');
+}
+function boundaryDescription(u){const g=loaded?.geometryByCounty.get(u.countyCode);return g?.status==='read_failure'?C.geometryLabel(g):loaded?.combined.has(u.id)?'合并统计单元，整组显示、不拆票（'+C.geometryLabel(g)+'）':loaded?.matches.has(u.id)?C.geometryLabel(g):'边界缺失或未匹配（'+C.geometryLabel(g)+'）'}
 function boundaryNote(){const labels=[...new Set([...loaded.geometryByCounty.values()].map(C.geometryLabel))],c=loaded.registry.historicalSourceDiscovery?.intervalCaveat,p=loaded.geometryByCounty.get(c?.countyCode),affected=p?.status==='historical_reference'&&p.date<c.date&&loaded.shards.some(s=>s.countyCode===c.countyCode&&s.electionDate>=c.date);return labels.join('；')+'。仅供参考定位，非已核实当届准确边界；不证明跨年同一性。'+(affected?'该历史图资之后有美浓区、那玛夏区部分里界釐整公告，相关范围仍待逐项核实。':'')}
 function sourceInfo(u){const shard=loaded?.shards.find(s=>s.countyCode===u.countyCode);if(!shard)return null;const files=shard.provenance||[];if(u.sourceId)return files.find(p=>p.id===u.sourceId)||null;if(u.sourceGrain==='explicit_station_village_mapping')return files.find(p=>p.file.includes('/chiayi/prof.csv'))||null;return files.find(p=>p.file.includes('elctks')&&(!u.sourceGroup||p.file.includes('/'+u.sourceGroup+'/')))||null}
 function sourceFor(u){return sourceInfo(u)?.url||''}

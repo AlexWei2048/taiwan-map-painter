@@ -16,7 +16,7 @@
       "combinedUnits": 45,
       "unresolvedUnits": 86,
       "candidateVoteCells": 6426,
-      "referenceMatched": 939,
+      "referenceMatched": 940,
       "exactBoundaryCount": 0,
       "independentVerified": 0,
       "crossYearComparable": 0,
@@ -357,7 +357,7 @@
               "individualVillages": 7,
               "combinedUnits": 0,
               "unresolvedUnits": 0,
-              "referenceMatched": 6,
+              "referenceMatched": 7,
               "officialVillageCodeMissing": 7,
               "explicitStationMappings": 10,
               "candidateVoteCells": 42,
@@ -12835,18 +12835,6 @@
         {
           "county": "新北市",
           "town": "坪林区",
-          "unitId": "2026-11-28:council:65000:13:坪林區:石𥕢里",
-          "name": "石𥕢里",
-          "sourceCode": null,
-          "unitType": "village",
-          "fields": [
-            "reference_geometry_match"
-          ],
-          "reason": "reference matching absent or ambiguous"
-        },
-        {
-          "county": "新北市",
-          "town": "坪林区",
           "unitId": "2026-11-28:council:65000:13:坪林區:上德里",
           "name": "上德里",
           "sourceCode": null,
@@ -15066,7 +15054,7 @@
           "reason": "original combined statistics preserved without allocation"
         }
       ],
-      "referenceMatchRate": 0.876750700280112,
+      "referenceMatchRate": 0.8776844070961718,
       "boundaryCompleteness": null,
       "dataCompleteness": null,
       "independentStatus": "source_and_parent_reconciled; independent review pending"
@@ -15082,7 +15070,7 @@
       "combinedUnits": 27,
       "unresolvedUnits": 48,
       "candidateVoteCells": 7350,
-      "referenceMatched": 973,
+      "referenceMatched": 975,
       "exactBoundaryCount": 0,
       "independentVerified": 0,
       "crossYearComparable": 0,
@@ -15423,7 +15411,7 @@
               "individualVillages": 2,
               "combinedUnits": 1,
               "unresolvedUnits": 4,
-              "referenceMatched": 1,
+              "referenceMatched": 2,
               "officialVillageCodeMissing": 7,
               "explicitStationMappings": 10,
               "candidateVoteCells": 49,
@@ -15471,7 +15459,7 @@
               "individualVillages": 28,
               "combinedUnits": 3,
               "unresolvedUnits": 3,
-              "referenceMatched": 27,
+              "referenceMatched": 28,
               "officialVillageCodeMissing": 34,
               "explicitStationMappings": 47,
               "candidateVoteCells": 238,
@@ -26778,18 +26766,6 @@
         {
           "county": "新北市",
           "town": "坪林区",
-          "unitId": "2026-11-28:council:65000:12:坪林區:石𥕢里",
-          "name": "石𥕢里",
-          "sourceCode": null,
-          "unitType": "village",
-          "fields": [
-            "reference_geometry_match"
-          ],
-          "reason": "reference matching absent or ambiguous"
-        },
-        {
-          "county": "新北市",
-          "town": "坪林区",
           "unitId": "2026-11-28:council:65000:12:坪林區:上德里",
           "name": "上德里",
           "sourceCode": null,
@@ -27455,18 +27431,6 @@
             "official_village_code"
           ],
           "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
-        },
-        {
-          "county": "新北市",
-          "town": "瑞芳区",
-          "unitId": "2026-11-28:council:65000:12:瑞芳區:濓新里",
-          "name": "濓新里",
-          "sourceCode": null,
-          "unitType": "village",
-          "fields": [
-            "reference_geometry_match"
-          ],
-          "reason": "reference matching absent or ambiguous"
         },
         {
           "county": "新北市",
@@ -29164,7 +29128,7 @@
           "reason": "original combined statistics preserved without allocation"
         }
       ],
-      "referenceMatchRate": 0.9266666666666666,
+      "referenceMatchRate": 0.9285714285714286,
       "boundaryCompleteness": null,
       "dataCompleteness": null,
       "independentStatus": "source_and_parent_reconciled; independent review pending"
@@ -29180,7 +29144,7 @@
       "combinedUnits": 7,
       "unresolvedUnits": 0,
       "candidateVoteCells": 28006,
-      "referenceMatched": 2837,
+      "referenceMatched": 2841,
       "exactBoundaryCount": 0,
       "independentVerified": 0,
       "crossYearComparable": 0,
@@ -29521,7 +29485,7 @@
               "individualVillages": 7,
               "combinedUnits": 0,
               "unresolvedUnits": 0,
-              "referenceMatched": 6,
+              "referenceMatched": 7,
               "officialVillageCodeMissing": 7,
               "explicitStationMappings": 10,
               "candidateVoteCells": 63,
@@ -29569,7 +29533,7 @@
               "individualVillages": 34,
               "combinedUnits": 0,
               "unresolvedUnits": 0,
-              "referenceMatched": 32,
+              "referenceMatched": 34,
               "officialVillageCodeMissing": 34,
               "explicitStationMappings": 47,
               "candidateVoteCells": 34,
@@ -30259,7 +30223,7 @@
               "individualVillages": 24,
               "combinedUnits": 0,
               "unresolvedUnits": 0,
-              "referenceMatched": 23,
+              "referenceMatched": 24,
               "officialVillageCodeMissing": 24,
               "explicitStationMappings": 26,
               "candidateVoteCells": 168,
@@ -30997,7 +30961,24 @@
               "expectedVillageCount": null,
               "exactBoundaryCount": 0,
               "independentVerification": "pending",
-              "crossYearComparability": "unverified"
+              "crossYearComparability": "unverified",
+              "administrativeChanges": [
+                [
+                  "2026-11-28:council:10002:04:員山鄉:金古村",
+                  "yuanshan-2026-03-01-split",
+                  "2026-03-01"
+                ],
+                [
+                  "2026-11-28:council:10002:04:員山鄉:金泰村",
+                  "yuanshan-2026-03-01-split",
+                  "2026-03-01"
+                ],
+                [
+                  "2026-11-28:council:10002:04:員山鄉:員山村",
+                  "yuanshan-2026-03-01-split",
+                  "2026-03-01"
+                ]
+              ]
             },
             {
               "townCode": "10002060",
@@ -31013,7 +30994,49 @@
               "expectedVillageCount": null,
               "exactBoundaryCount": 0,
               "independentVerification": "pending",
-              "crossYearComparability": "unverified"
+              "crossYearComparability": "unverified",
+              "administrativeChanges": [
+                [
+                  "2026-11-28:council:10002:05:壯圍鄉:復興村",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "2026-11-28:council:10002:05:壯圍鄉:過嶺村",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "2026-11-28:council:10002:05:壯圍鄉:壯六村",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "2026-11-28:council:10002:05:壯圍鄉:順和村",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "2026-11-28:council:10002:05:壯圍鄉:古亭村",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "2026-11-28:council:10002:05:壯圍鄉:功勞村",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "2026-11-28:council:10002:05:壯圍鄉:美城村",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "2026-11-28:council:10002:05:壯圍鄉:美間村",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ]
+              ]
             },
             {
               "townCode": "10002020",
@@ -42453,18 +42476,6 @@
         {
           "county": "新北市",
           "town": "坪林区",
-          "unitId": "2026-11-28:council:65000:09:坪林區:石𥕢里",
-          "name": "石𥕢里",
-          "sourceCode": null,
-          "unitType": "village",
-          "fields": [
-            "reference_geometry_match"
-          ],
-          "reason": "reference matching absent or ambiguous"
-        },
-        {
-          "county": "新北市",
-          "town": "坪林区",
           "unitId": "2026-11-28:council:65000:09:坪林區:上德里",
           "name": "上德里",
           "sourceCode": null,
@@ -43029,18 +43040,6 @@
         {
           "county": "新北市",
           "town": "瑞芳区",
-          "unitId": "2026-11-28:council:65000:10:瑞芳區:濓新里",
-          "name": "濓新里",
-          "sourceCode": null,
-          "unitType": "village",
-          "fields": [
-            "reference_geometry_match"
-          ],
-          "reason": "reference matching absent or ambiguous"
-        },
-        {
-          "county": "新北市",
-          "town": "瑞芳区",
           "unitId": "2026-11-28:council:65000:10:瑞芳區:濓洞里",
           "name": "濓洞里",
           "sourceCode": null,
@@ -43049,18 +43048,6 @@
             "official_village_code"
           ],
           "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
-        },
-        {
-          "county": "新北市",
-          "town": "瑞芳区",
-          "unitId": "2026-11-28:council:65000:10:瑞芳區:濓洞里",
-          "name": "濓洞里",
-          "sourceCode": null,
-          "unitType": "village",
-          "fields": [
-            "reference_geometry_match"
-          ],
-          "reason": "reference matching absent or ambiguous"
         },
         {
           "county": "新北市",
@@ -51953,18 +51940,6 @@
             "official_village_code"
           ],
           "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
-        },
-        {
-          "county": "云林县",
-          "town": "水林乡",
-          "unitId": "2026-11-28:council:10009:06:水林鄉:瓊埔村",
-          "name": "琼埔村",
-          "sourceCode": null,
-          "unitType": "village",
-          "fields": [
-            "reference_geometry_match"
-          ],
-          "reason": "reference matching absent or ambiguous"
         },
         {
           "county": "云林县",
@@ -66146,7 +66121,7 @@
           "reason": "original combined statistics preserved without allocation"
         }
       ],
-      "referenceMatchRate": 0.9957879957879958,
+      "referenceMatchRate": 0.9971919971919971,
       "boundaryCompleteness": null,
       "dataCompleteness": null,
       "independentStatus": "source_and_parent_reconciled; independent review pending"
@@ -66162,7 +66137,7 @@
       "combinedUnits": 7,
       "unresolvedUnits": 0,
       "candidateVoteCells": 9435,
-      "referenceMatched": 2837,
+      "referenceMatched": 2841,
       "exactBoundaryCount": 0,
       "independentVerified": 0,
       "crossYearComparable": 0,
@@ -66503,7 +66478,7 @@
               "individualVillages": 7,
               "combinedUnits": 0,
               "unresolvedUnits": 0,
-              "referenceMatched": 6,
+              "referenceMatched": 7,
               "officialVillageCodeMissing": 7,
               "explicitStationMappings": 10,
               "candidateVoteCells": 21,
@@ -66551,7 +66526,7 @@
               "individualVillages": 34,
               "combinedUnits": 0,
               "unresolvedUnits": 0,
-              "referenceMatched": 32,
+              "referenceMatched": 34,
               "officialVillageCodeMissing": 34,
               "explicitStationMappings": 47,
               "candidateVoteCells": 102,
@@ -67097,7 +67072,7 @@
               "individualVillages": 24,
               "combinedUnits": 0,
               "unresolvedUnits": 0,
-              "referenceMatched": 23,
+              "referenceMatched": 24,
               "officialVillageCodeMissing": 24,
               "explicitStationMappings": 26,
               "candidateVoteCells": 96,
@@ -68011,7 +67986,49 @@
               "expectedVillageCount": null,
               "exactBoundaryCount": 0,
               "independentVerification": "pending",
-              "crossYearComparability": "unverified"
+              "crossYearComparability": "unverified",
+              "administrativeChanges": [
+                [
+                  "2026-11-28:mayor:10002:壯圍鄉:復興村",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "2026-11-28:mayor:10002:壯圍鄉:過嶺村",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "2026-11-28:mayor:10002:壯圍鄉:壯六村",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "2026-11-28:mayor:10002:壯圍鄉:順和村",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "2026-11-28:mayor:10002:壯圍鄉:古亭村",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "2026-11-28:mayor:10002:壯圍鄉:功勞村",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "2026-11-28:mayor:10002:壯圍鄉:美城村",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "2026-11-28:mayor:10002:壯圍鄉:美間村",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ]
+              ]
             },
             {
               "townCode": "10002070",
@@ -68027,7 +68044,24 @@
               "expectedVillageCount": null,
               "exactBoundaryCount": 0,
               "independentVerification": "pending",
-              "crossYearComparability": "unverified"
+              "crossYearComparability": "unverified",
+              "administrativeChanges": [
+                [
+                  "2026-11-28:mayor:10002:員山鄉:金古村",
+                  "yuanshan-2026-03-01-split",
+                  "2026-03-01"
+                ],
+                [
+                  "2026-11-28:mayor:10002:員山鄉:金泰村",
+                  "yuanshan-2026-03-01-split",
+                  "2026-03-01"
+                ],
+                [
+                  "2026-11-28:mayor:10002:員山鄉:員山村",
+                  "yuanshan-2026-03-01-split",
+                  "2026-03-01"
+                ]
+              ]
             },
             {
               "townCode": "10002080",
@@ -79435,18 +79469,6 @@
         {
           "county": "新北市",
           "town": "坪林区",
-          "unitId": "2026-11-28:mayor:65000:坪林區:石𥕢里",
-          "name": "石𥕢里",
-          "sourceCode": null,
-          "unitType": "village",
-          "fields": [
-            "reference_geometry_match"
-          ],
-          "reason": "reference matching absent or ambiguous"
-        },
-        {
-          "county": "新北市",
-          "town": "坪林区",
           "unitId": "2026-11-28:mayor:65000:坪林區:上德里",
           "name": "上德里",
           "sourceCode": null,
@@ -80011,18 +80033,6 @@
         {
           "county": "新北市",
           "town": "瑞芳区",
-          "unitId": "2026-11-28:mayor:65000:瑞芳區:濓新里",
-          "name": "濓新里",
-          "sourceCode": null,
-          "unitType": "village",
-          "fields": [
-            "reference_geometry_match"
-          ],
-          "reason": "reference matching absent or ambiguous"
-        },
-        {
-          "county": "新北市",
-          "town": "瑞芳区",
           "unitId": "2026-11-28:mayor:65000:瑞芳區:濓洞里",
           "name": "濓洞里",
           "sourceCode": null,
@@ -80031,18 +80041,6 @@
             "official_village_code"
           ],
           "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
-        },
-        {
-          "county": "新北市",
-          "town": "瑞芳区",
-          "unitId": "2026-11-28:mayor:65000:瑞芳區:濓洞里",
-          "name": "濓洞里",
-          "sourceCode": null,
-          "unitType": "village",
-          "fields": [
-            "reference_geometry_match"
-          ],
-          "reason": "reference matching absent or ambiguous"
         },
         {
           "county": "新北市",
@@ -86751,18 +86749,6 @@
             "official_village_code"
           ],
           "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
-        },
-        {
-          "county": "云林县",
-          "town": "水林乡",
-          "unitId": "2026-11-28:mayor:10009:水林鄉:瓊埔村",
-          "name": "琼埔村",
-          "sourceCode": null,
-          "unitType": "village",
-          "fields": [
-            "reference_geometry_match"
-          ],
-          "reason": "reference matching absent or ambiguous"
         },
         {
           "county": "云林县",
@@ -103128,7 +103114,7 @@
           "reason": "original combined statistics preserved without allocation"
         }
       ],
-      "referenceMatchRate": 0.9957879957879958,
+      "referenceMatchRate": 0.9971919971919971,
       "boundaryCompleteness": null,
       "dataCompleteness": null,
       "independentStatus": "source_and_parent_reconciled; independent review pending"
@@ -103144,7 +103130,7 @@
       "combinedUnits": 7,
       "unresolvedUnits": 0,
       "candidateVoteCells": 4510,
-      "referenceMatched": 1806,
+      "referenceMatched": 1807,
       "exactBoundaryCount": 0,
       "independentVerified": 0,
       "crossYearComparable": 0,
@@ -103631,7 +103617,7 @@
               "individualVillages": 24,
               "combinedUnits": 0,
               "unresolvedUnits": 0,
-              "referenceMatched": 23,
+              "referenceMatched": 24,
               "officialVillageCodeMissing": 24,
               "explicitStationMappings": 26,
               "candidateVoteCells": 72,
@@ -104545,7 +104531,49 @@
               "expectedVillageCount": null,
               "exactBoundaryCount": 0,
               "independentVerification": "pending",
-              "crossYearComparability": "unverified"
+              "crossYearComparability": "unverified",
+              "administrativeChanges": [
+                [
+                  "2026-11-28:township:10002:10002060:壯圍鄉:復興村",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "2026-11-28:township:10002:10002060:壯圍鄉:過嶺村",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "2026-11-28:township:10002:10002060:壯圍鄉:壯六村",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "2026-11-28:township:10002:10002060:壯圍鄉:順和村",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "2026-11-28:township:10002:10002060:壯圍鄉:古亭村",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "2026-11-28:township:10002:10002060:壯圍鄉:功勞村",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "2026-11-28:township:10002:10002060:壯圍鄉:美城村",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "2026-11-28:township:10002:10002060:壯圍鄉:美間村",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ]
+              ]
             },
             {
               "townCode": "10002070",
@@ -104561,7 +104589,24 @@
               "expectedVillageCount": null,
               "exactBoundaryCount": 0,
               "independentVerification": "pending",
-              "crossYearComparability": "unverified"
+              "crossYearComparability": "unverified",
+              "administrativeChanges": [
+                [
+                  "2026-11-28:township:10002:10002070:員山鄉:金古村",
+                  "yuanshan-2026-03-01-split",
+                  "2026-03-01"
+                ],
+                [
+                  "2026-11-28:township:10002:10002070:員山鄉:金泰村",
+                  "yuanshan-2026-03-01-split",
+                  "2026-03-01"
+                ],
+                [
+                  "2026-11-28:township:10002:10002070:員山鄉:員山村",
+                  "yuanshan-2026-03-01-split",
+                  "2026-03-01"
+                ]
+              ]
             },
             {
               "townCode": "10002080",
@@ -110841,18 +110886,6 @@
             "official_village_code"
           ],
           "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
-        },
-        {
-          "county": "云林县",
-          "town": "水林乡",
-          "unitId": "2026-11-28:township:10009:10009200:水林鄉:瓊埔村",
-          "name": "琼埔村",
-          "sourceCode": null,
-          "unitType": "village",
-          "fields": [
-            "reference_geometry_match"
-          ],
-          "reason": "reference matching absent or ambiguous"
         },
         {
           "county": "云林县",
@@ -127218,7 +127251,7 @@
           "reason": "original combined statistics preserved without allocation"
         }
       ],
-      "referenceMatchRate": 0.9950413223140496,
+      "referenceMatchRate": 0.9955922865013774,
       "boundaryCompleteness": null,
       "dataCompleteness": null,
       "independentStatus": "source_and_parent_reconciled; independent review pending"
@@ -127536,7 +127569,39 @@
               "expectedVillageCount": null,
               "exactBoundaryCount": 0,
               "independentVerification": "pending",
-              "crossYearComparability": "unverified"
+              "crossYearComparability": "unverified",
+              "administrativeChanges": [
+                [
+                  "10:002:01:060:0005",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "10:002:01:060:0006",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "10:002:01:060:0008",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "10:002:01:060:0009",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "10:002:01:060:0010",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "10:002:01:060:0011",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ]
+              ]
             },
             {
               "townCode": "10002070",
@@ -127552,7 +127617,14 @@
               "expectedVillageCount": null,
               "exactBoundaryCount": 0,
               "independentVerification": "pending",
-              "crossYearComparability": "unverified"
+              "crossYearComparability": "unverified",
+              "administrativeChanges": [
+                [
+                  "10:002:01:070:0001",
+                  "yuanshan-2026-03-01-split",
+                  "2026-03-01"
+                ]
+              ]
             },
             {
               "townCode": "10002080",
@@ -132690,7 +132762,14 @@
               "expectedVillageCount": null,
               "exactBoundaryCount": 0,
               "independentVerification": "pending",
-              "crossYearComparability": "unverified"
+              "crossYearComparability": "unverified",
+              "administrativeChanges": [
+                [
+                  "67:000:01:100:0016",
+                  "guantian-2026-04-30-split",
+                  "2026-04-30"
+                ]
+              ]
             },
             {
               "townCode": "67000110",
@@ -135301,7 +135380,39 @@
               "expectedVillageCount": null,
               "exactBoundaryCount": 0,
               "independentVerification": "pending",
-              "crossYearComparability": "unverified"
+              "crossYearComparability": "unverified",
+              "administrativeChanges": [
+                [
+                  "10:002:01:060:0005",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "10:002:01:060:0006",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "10:002:01:060:0008",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "10:002:01:060:0009",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "10:002:01:060:0010",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "10:002:01:060:0011",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ]
+              ]
             },
             {
               "townCode": "10002070",
@@ -135317,7 +135428,14 @@
               "expectedVillageCount": null,
               "exactBoundaryCount": 0,
               "independentVerification": "pending",
-              "crossYearComparability": "unverified"
+              "crossYearComparability": "unverified",
+              "administrativeChanges": [
+                [
+                  "10:002:01:070:0001",
+                  "yuanshan-2026-03-01-split",
+                  "2026-03-01"
+                ]
+              ]
             },
             {
               "townCode": "10002080",
@@ -140455,7 +140573,14 @@
               "expectedVillageCount": null,
               "exactBoundaryCount": 0,
               "independentVerification": "pending",
-              "crossYearComparability": "unverified"
+              "crossYearComparability": "unverified",
+              "administrativeChanges": [
+                [
+                  "67:000:01:100:0016",
+                  "guantian-2026-04-30-split",
+                  "2026-04-30"
+                ]
+              ]
             },
             {
               "townCode": "67000110",
@@ -141584,7 +141709,39 @@
               "expectedVillageCount": null,
               "exactBoundaryCount": 0,
               "independentVerification": "pending",
-              "crossYearComparability": "unverified"
+              "crossYearComparability": "unverified",
+              "administrativeChanges": [
+                [
+                  "10:002:01:060:0005",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "10:002:01:060:0006",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "10:002:01:060:0008",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "10:002:01:060:0009",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "10:002:01:060:0010",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "10:002:01:060:0011",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ]
+              ]
             },
             {
               "townCode": "10002070",
@@ -141600,7 +141757,14 @@
               "expectedVillageCount": null,
               "exactBoundaryCount": 0,
               "independentVerification": "pending",
-              "crossYearComparability": "unverified"
+              "crossYearComparability": "unverified",
+              "administrativeChanges": [
+                [
+                  "10:002:01:070:0001",
+                  "yuanshan-2026-03-01-split",
+                  "2026-03-01"
+                ]
+              ]
             },
             {
               "townCode": "10002080",
@@ -146738,7 +146902,14 @@
               "expectedVillageCount": null,
               "exactBoundaryCount": 0,
               "independentVerification": "pending",
-              "crossYearComparability": "unverified"
+              "crossYearComparability": "unverified",
+              "administrativeChanges": [
+                [
+                  "67:000:01:100:0016",
+                  "guantian-2026-04-30-split",
+                  "2026-04-30"
+                ]
+              ]
             },
             {
               "townCode": "67000110",
@@ -149310,7 +149481,39 @@
               "expectedVillageCount": null,
               "exactBoundaryCount": 0,
               "independentVerification": "pending",
-              "crossYearComparability": "unverified"
+              "crossYearComparability": "unverified",
+              "administrativeChanges": [
+                [
+                  "10:002:01:060:0005",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "10:002:01:060:0006",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "10:002:01:060:0008",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "10:002:01:060:0009",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "10:002:01:060:0010",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "10:002:01:060:0011",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ]
+              ]
             },
             {
               "townCode": "10002070",
@@ -149326,7 +149529,14 @@
               "expectedVillageCount": null,
               "exactBoundaryCount": 0,
               "independentVerification": "pending",
-              "crossYearComparability": "unverified"
+              "crossYearComparability": "unverified",
+              "administrativeChanges": [
+                [
+                  "10:002:01:070:0001",
+                  "yuanshan-2026-03-01-split",
+                  "2026-03-01"
+                ]
+              ]
             },
             {
               "townCode": "10002080",
@@ -154512,7 +154722,14 @@
               "expectedVillageCount": null,
               "exactBoundaryCount": 0,
               "independentVerification": "pending",
-              "crossYearComparability": "unverified"
+              "crossYearComparability": "unverified",
+              "administrativeChanges": [
+                [
+                  "67:000:02:100:0016",
+                  "guantian-2026-04-30-split",
+                  "2026-04-30"
+                ]
+              ]
             },
             {
               "townCode": "67000110",
@@ -155593,7 +155810,39 @@
               "expectedVillageCount": null,
               "exactBoundaryCount": 0,
               "independentVerification": "pending",
-              "crossYearComparability": "unverified"
+              "crossYearComparability": "unverified",
+              "administrativeChanges": [
+                [
+                  "10:002:01:060:0005",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "10:002:01:060:0006",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "10:002:01:060:0008",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "10:002:01:060:0009",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "10:002:01:060:0010",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "10:002:01:060:0011",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ]
+              ]
             },
             {
               "townCode": "10002070",
@@ -155609,7 +155858,14 @@
               "expectedVillageCount": null,
               "exactBoundaryCount": 0,
               "independentVerification": "pending",
-              "crossYearComparability": "unverified"
+              "crossYearComparability": "unverified",
+              "administrativeChanges": [
+                [
+                  "10:002:01:070:0001",
+                  "yuanshan-2026-03-01-split",
+                  "2026-03-01"
+                ]
+              ]
             },
             {
               "townCode": "10002080",
@@ -160747,7 +161003,14 @@
               "expectedVillageCount": null,
               "exactBoundaryCount": 0,
               "independentVerification": "pending",
-              "crossYearComparability": "unverified"
+              "crossYearComparability": "unverified",
+              "administrativeChanges": [
+                [
+                  "67:000:01:100:0016",
+                  "guantian-2026-04-30-split",
+                  "2026-04-30"
+                ]
+              ]
             },
             {
               "townCode": "67000110",
@@ -161876,7 +162139,39 @@
               "expectedVillageCount": null,
               "exactBoundaryCount": 0,
               "independentVerification": "pending",
-              "crossYearComparability": "unverified"
+              "crossYearComparability": "unverified",
+              "administrativeChanges": [
+                [
+                  "10:002:00:060:0005",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "10:002:00:060:0006",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "10:002:00:060:0008",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "10:002:00:060:0009",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "10:002:00:060:0010",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "10:002:00:060:0011",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ]
+              ]
             },
             {
               "townCode": "10002070",
@@ -161892,7 +162187,14 @@
               "expectedVillageCount": null,
               "exactBoundaryCount": 0,
               "independentVerification": "pending",
-              "crossYearComparability": "unverified"
+              "crossYearComparability": "unverified",
+              "administrativeChanges": [
+                [
+                  "10:002:00:070:0001",
+                  "yuanshan-2026-03-01-split",
+                  "2026-03-01"
+                ]
+              ]
             },
             {
               "townCode": "10002080",
@@ -167030,7 +167332,14 @@
               "expectedVillageCount": null,
               "exactBoundaryCount": 0,
               "independentVerification": "pending",
-              "crossYearComparability": "unverified"
+              "crossYearComparability": "unverified",
+              "administrativeChanges": [
+                [
+                  "67:000:00:100:0016",
+                  "guantian-2026-04-30-split",
+                  "2026-04-30"
+                ]
+              ]
             },
             {
               "townCode": "67000110",
@@ -169308,7 +169617,39 @@
               "expectedVillageCount": null,
               "exactBoundaryCount": 0,
               "independentVerification": "pending",
-              "crossYearComparability": "unverified"
+              "crossYearComparability": "unverified",
+              "administrativeChanges": [
+                [
+                  "10:002:01:060:0005",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "10:002:01:060:0006",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "10:002:01:060:0008",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "10:002:01:060:0009",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "10:002:01:060:0010",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "10:002:01:060:0011",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ]
+              ]
             },
             {
               "townCode": "10002070",
@@ -169324,7 +169665,14 @@
               "expectedVillageCount": null,
               "exactBoundaryCount": 0,
               "independentVerification": "pending",
-              "crossYearComparability": "unverified"
+              "crossYearComparability": "unverified",
+              "administrativeChanges": [
+                [
+                  "10:002:01:070:0001",
+                  "yuanshan-2026-03-01-split",
+                  "2026-03-01"
+                ]
+              ]
             },
             {
               "townCode": "10002080",
@@ -174468,7 +174816,14 @@
               "expectedVillageCount": null,
               "exactBoundaryCount": 0,
               "independentVerification": "pending",
-              "crossYearComparability": "unverified"
+              "crossYearComparability": "unverified",
+              "administrativeChanges": [
+                [
+                  "67:000:01:100:0016",
+                  "guantian-2026-04-30-split",
+                  "2026-04-30"
+                ]
+              ]
             },
             {
               "townCode": "67000110",
@@ -176332,7 +176687,39 @@
               "expectedVillageCount": null,
               "exactBoundaryCount": 0,
               "independentVerification": "pending",
-              "crossYearComparability": "unverified"
+              "crossYearComparability": "unverified",
+              "administrativeChanges": [
+                [
+                  "10:002:01:060:0005",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "10:002:01:060:0006",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "10:002:01:060:0008",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "10:002:01:060:0009",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "10:002:01:060:0010",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "10:002:01:060:0011",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ]
+              ]
             },
             {
               "townCode": "10002070",
@@ -176348,7 +176735,14 @@
               "expectedVillageCount": null,
               "exactBoundaryCount": 0,
               "independentVerification": "pending",
-              "crossYearComparability": "unverified"
+              "crossYearComparability": "unverified",
+              "administrativeChanges": [
+                [
+                  "10:002:01:070:0001",
+                  "yuanshan-2026-03-01-split",
+                  "2026-03-01"
+                ]
+              ]
             },
             {
               "townCode": "10002080",
@@ -181489,7 +181883,19 @@
               "expectedVillageCount": null,
               "exactBoundaryCount": 0,
               "independentVerification": "pending",
-              "crossYearComparability": "unverified"
+              "crossYearComparability": "unverified",
+              "administrativeChanges": [
+                [
+                  "67:000:01:100:0009",
+                  "guantian-2026-04-30-split",
+                  "2026-04-30"
+                ],
+                [
+                  "67:000:01:100:0010",
+                  "guantian-2026-04-30-split",
+                  "2026-04-30"
+                ]
+              ]
             },
             {
               "townCode": "67000110",
@@ -185144,7 +185550,7 @@
     },
     "parentChecks": 37641,
     "mappedStations": 20520,
-    "referenceMatches": 70902,
+    "referenceMatches": 70914,
     "combinedReferences": 87,
     "officialCodesMissing": 9718,
     "combined": 434,
