@@ -1,0 +1,18 @@
+{
+  "researchId":"2026-yilan-precinct-turnout",
+  "baseMain":"f20e7a9fd2d04b1a1c3d7c013cb5a3001f5cbd78",
+  "electionDate":"2026-11-28",
+  "countyCode":"10002",
+  "status":"submitted_for_review",
+  "taskIds":["village-scope:mayor:2026:宜兰县","village-scope:council:2026:宜兰县","village-scope:township:2026:宜兰县"],
+  "scope":"12 towns, 436 polling stations, county mayor, township chiefs, regional/plains/mountain council (13 council districts), four turnout statistics fields",
+  "newCountedFields":6540,
+  "previouslyResearchedRegisteredFieldsCompared":2180,
+  "registeredFieldsChangedBetweenSources":2,
+  "stationBallotRows":2180,
+  "rawArchiveSha256":"ea6536cc0b7c9d45211a8535647116cb0f3b6ec182f5ce99c83f156eb07c919f",
+  "menu":{"url":"https://vote.cec.gov.tw/2026-local/assets/def/tree-compiled.2026-local.min.json","sha256":"5710744f07f5b3576ce278f4b3da5df71c6f28e6cc91819bc57bbdb5edf2fa36"},
+  "sourceReview":{"CEC":"record: preserved final counting pages","NCCU":"unchecked for these station fields","TaiwanVotes":"unchecked for these station fields","external":"County commission pre-election roll, PR #695; different reporting stage, not independent corroboration of actual vote counts."},
+  "relatedPRs":[695,696],
+  "next":["Candidate-by-station votes; compare candidate sums with this PR","Find election-day ballot-specific village scope or official village-level return","Keep pre-election and final station electorate numbers as separate observations"]
+}
