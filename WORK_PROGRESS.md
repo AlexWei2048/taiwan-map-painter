@@ -1,5 +1,13 @@
 # Taiwan map workbench progress
 
+## 2026-12-12 村里县市长第二批（待CI与发布验收）
+
+承接上轮未发布的7组成果，首批PR #684正核查CI，保留main d171abc6下钻和索引。独立分支feat/village-local-data-20261212新增2022县市长22县市7,735原始单元、31,216票格；全部94人和四项县市统计、乡镇总额闭合，TaiwanVotes逐票格一致。
+
+嘉义市为12月18日重行选举，原表193所明确标注村里，共84单村里；只按原字段汇总，不按地址分票。村里编码缺84项留null，28处字型规范化保留原名及整组票向量裁定。实际投票日期、来源和CSV已区分。村里独立审计扩至8组、62,137原始单元、405,982票格；参考图资不计当届准确边界。原有核心和补选队列不更改。
+
+本地1371项Node、5项原始映射Python及6组村里浏览器通过。来源、认领与缺口见sources/villages/research-ledger.json，原始对账见reports/village-2022-mayor-intake.json；CI、合并及Pages须以本批PR实际状态验收，未完成前不宣称上线。
+
 ## 2026-12-12 村里选举图鉴与观察首批（独立分支）
 
 基于main 5497b85d，开发期间重新检查main 4fcea7a5的画布村里三级标签优化，保留并合并。独立目录sources/villages、assets/village-elections；未改变原始定期/补选票表与上级核心完整度。

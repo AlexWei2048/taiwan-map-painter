@@ -1,6 +1,6 @@
 import {test,before,after} from 'node:test';
 import assert from 'node:assert/strict';
-import {mkdir} from 'node:fs/promises';
+import {mkdir,readFile} from 'node:fs/promises';
 import {chromium} from 'playwright';
 let browser;const base=process.env.MAP_TEST_URL||'http://127.0.0.1:8765/';
 before(async()=>{browser=await chromium.launch({headless:true,...(process.env.CHROMIUM_EXECUTABLE_PATH?{executablePath:process.env.CHROMIUM_EXECUTABLE_PATH}:{})});await mkdir('artifacts/village-browser',{recursive:true})});after(async()=>browser?.close());
@@ -32,3 +32,13 @@ test('Village legislative four ballots preserve zero-electorate units and same-p
  const p=await page(t,route('legislative',2024,'台北市'));await p.locator('#villageMap').waitFor();await p.selectOption('#villageBallot','party');await p.waitForFunction(()=>HistoryVillages.getData()?.d.ballot==='party');assert.equal(await p.locator('#villageMap path[data-unit]').count(),456);await p.selectOption('#villageBallot','plains');await p.waitForFunction(()=>HistoryVillages.getData()?.d.ballot==='plains');await p.selectOption('#villageBallot','mountain');await p.waitForFunction(()=>HistoryVillages.getData()?.d.ballot==='mountain');await p.click('#villageView-results');assert.match(await p.locator('#villageWorkspace').innerText(),/全选区正式当选/);await p.screenshot({path:'artifacts/village-browser/legislative.png',fullPage:true});
 });
 test('Village nationwide loading and selection changes do not leak stale county data',{timeout:90000},async t=>{const p=await page(t,route('president',2024));const n=await p.locator('#villageMap path[data-unit]').count();assert.ok(n>7000);await p.selectOption('#historyCounty','金门县');await p.waitForFunction(()=>HistoryVillages.getData()?.units.every(u=>u.county==='金门县'));assert.match(await p.locator('#villageCoverage').innerText(),/参考地图匹配/);await p.selectOption('#historyCounty','澎湖县');await p.waitForFunction(()=>HistoryVillages.getData()?.units.every(u=>u.county==='澎湖县'));assert.ok(await p.locator('#villageMap path[data-unit]').count()>80)});
+
+test('Village 2022 mayor rerun keeps December polling date, explicit station source and absent codes', {timeout:90000}, async t=>{
+ const p=await page(t,route('mayor',2022,'嘉义市'));
+ assert.match(await p.locator('#villageCoverage').innerText(),/84 个单村里/);
+ const unit=await p.locator('#villageUnitFilter option').nth(1).getAttribute('value');
+ await p.selectOption('#historyCounty','');await p.waitForFunction(()=>HistoryVillages.getData()?.shards.length===22);await p.selectOption('#villageUnitFilter',unit);
+ await p.locator('#villageMap path[data-unit]').first().focus();await p.keyboard.press('Enter');assert.match(await p.locator('#villageDetail').innerText(),/2022-12-18/);assert.match(await p.locator('#villageDetail').innerText(),/原件未列，待核/);assert.match(await p.locator('#villageDetail a').getAttribute('href'),/prof.csv$/);
+ const download=p.waitForEvent('download');await p.getByRole('button',{name:'导出当前范围 CSV',exact:true}).click();const d=await download;await d.saveAs('artifacts/village-browser/chiayi-rerun.csv');const text=await readFile('artifacts/village-browser/chiayi-rerun.csv','utf8');assert.match(text,/选举日期/);assert.match(text,/2022-12-18/);assert.doesNotMatch(text,/2022-11-26/);
+ await p.screenshot({path:'artifacts/village-browser/chiayi-rerun.png',fullPage:true});
+});
