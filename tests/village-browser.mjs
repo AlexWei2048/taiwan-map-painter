@@ -178,6 +178,27 @@ test('Village detail and result list share election marks, exports identify offi
  assert.match((await d).suggestedFilename(),/台湾地区领导人/);
 });
 
+test('Village presidential legends use complete tickets and precise tied village counts',{timeout:90000},async t=>{
+ const p=await page(t,route('president',2024,'台北市'));
+ for(const metric of ['party','share','votes']){
+  await p.selectOption('#villageMetric',metric);
+  const legend=await p.locator('.village-legend-card').innerText();
+  assert.match(legend,/赖清德 & 萧美琴/);assert.match(legend,/侯友宜 & 赵少康/);
+  assert.match(legend,/239 个村里领先/);assert.match(legend,/215 个村里领先/);
+  assert.match(legend,/2 个村里并列领先/);assert.doesNotMatch(legend,/\d+\s+单元并列领先/);
+  const exported=await p.evaluate(()=>new DOMParser().parseFromString(HistoryVillages.preparedSvg(),'image/svg+xml').documentElement.textContent);
+  assert.match(exported,/赖清德 & 萧美琴/);assert.match(exported,/2 个村里并列领先/);
+ }
+ await p.selectOption('#villageBasis','candidate');
+ assert.match(await p.locator('#villageCandidate').innerText(),/柯文哲 & 吴欣盈/);
+ await p.selectOption('#villageCandidate',await p.locator('#villageCandidate option').evaluateAll(os=>os.find(o=>o.textContent.includes('赖清德')).value));
+ const selected=await p.locator('.village-legend-card').innerText();
+ assert.match(selected,/456 个村里有数据/);assert.match(selected,/2 个村里并列领先/);
+ await p.selectOption('#historyCounty','连江县');
+ await p.waitForFunction(()=>HistoryVillages.getData()?.units.every(u=>u.county==='连江县'));
+ await p.selectOption('#villageMetric','party');
+ assert.match(await p.locator('.village-legend-card').innerText(),/合并统计单元领先/);
+});
 test('Village map and exported legend use identical shared discrete bands',{timeout:90000},async t=>{
  const p=await page(t,route('president',2024,'台北市'));
  const solid=await p.locator('.village-legend-card').innerText();

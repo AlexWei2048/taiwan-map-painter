@@ -4177,7 +4177,10 @@ test('Township executive comparison supports town grain and retains map nodes wh
  await page.route('**/assets/history-2026-availability.json*',route=>route.fulfill({contentType:'application/json',body:JSON.stringify({schemaVersion:1,year:2026,status:'awaiting_results'})}));
  assert.equal(await page.locator('#siteAbout').evaluate(el=>el.tagName),'SECTION');
  assert.equal(await page.locator('.workspace-tab-hint').count(),3);
+ assert.deepEqual(await page.locator('.workspace-categories [role="tab"]').evaluateAll(nodes=>nodes.map(n=>n.id)),['categoryHistory','categoryAnalysis','categoryFuture']);
  await page.locator('#categoryFuture').focus();await page.keyboard.press('ArrowRight');assert.equal(await page.evaluate(()=>document.activeElement.id),'categoryHistory');
+ await page.keyboard.press('ArrowRight');assert.equal(await page.evaluate(()=>document.activeElement.id),'categoryAnalysis');
+ await page.keyboard.press('End');assert.equal(await page.evaluate(()=>document.activeElement.id),'categoryFuture');
  await page.locator('#siteSearchOpen').click();await page.locator('#siteSearchQuery').fill('2022年台北市长');await page.locator('#siteSearchForm button[type=submit]').click();
  await page.locator('#searchRecentList button').first().waitFor();assert.equal(await page.locator('#searchRecentList button').first().textContent(),'2022年台北市长');
  await page.locator('#searchRecentClear').click();assert.equal(await page.locator('#searchRecent').isVisible(),false);
@@ -5284,7 +5287,7 @@ test('Vote-share legends include parties above one percent without elected seats
 });
 
 
-test('Candidate hover cards distinguish verified historical affiliations and preserve independent totals',async t=>{
+test('Candidate hover cards use formal ballot affiliation and preserve independent totals',async t=>{
  const page=await pageFor(t,{width:1440,height:950});
  await openHistory2022Fixture(page);await page.locator('#historyScale').selectOption('town');await page.locator('#historyCounty').selectOption('台北市');await page.locator('#categoryAnalysis').click();
  const chart=page.locator('#trendCharts svg[aria-label*="候选人票得票率趋势"]');await chart.waitFor({timeout:120000});
@@ -5292,8 +5295,8 @@ test('Candidate hover cards distinguish verified historical affiliations and pre
  const tip=page.locator('#historyTrendTooltip');await tip.waitFor({state:'visible'});
  assert.equal(await point.locator('title').count(),0,'No duplicate native tooltip');
  assert.match(await tip.textContent(),/无党籍合计/);assert.equal(await tip.locator('[data-candidate-name]').count(),6);
- const huang=tip.locator('[data-candidate-name="黄珊珊"]');assert.match(await huang.textContent(),/无党籍参选/);assert.match(await huang.textContent(),/当时党籍 · 亲民党/);assert.match(await huang.textContent(),/342,141 票/);
- const expected=await page.evaluate(()=>predictionParty('亲民党').color.toLowerCase());
+ const huang=tip.locator('[data-candidate-name="黄珊珊"]');assert.match(await huang.textContent(),/无党籍/);assert.doesNotMatch(await huang.textContent(),/当时党籍/);assert.equal(await tip.locator('.trend-tooltip-rank').count(),0);assert.match(await huang.textContent(),/342,141 票/);
+ const expected=await page.evaluate(()=>predictionParty('无党籍').color.toLowerCase());
  assert.equal(await huang.evaluate(n=>n.style.getPropertyValue('--candidate-color').toLowerCase()),expected);
  assert.ok((await tip.locator('[data-candidate-name]').evaluateAll(ns=>ns.slice(1).map(n=>n.style.getPropertyValue('--candidate-color')))).every(c=>c==='#000000'));
  await tip.hover();await page.waitForTimeout(250);assert.ok(await tip.isVisible());
@@ -5404,4 +5407,40 @@ test('Canvas links direct village and town picks to parent scope, route and back
  assert.equal(await p.locator('#regions [data-region]').count(),1);
  await p.click('#returnParentMap');await check(target.county,'','');
  await p.click('#returnParentMap');await check('','','');
+});
+
+
+test('Mobile nationwide historical combined map uses width-limited canvas without shrinking panels',{timeout:180000},async t=>{
+ for(const width of [320,390,480]){
+  const page=await pageFor(t,{width,height:844},false);
+  await page.goto(base+'#/history/council/2026');
+  await page.waitForFunction(()=>window.History2022View?.routeReady({office:'council',year:2026})&&document.querySelector('#mapWithKey.map-legend-below #canvas.history-combined-mode.nationwide-mode')&&document.querySelector('#mapRailLegend>#legend [data-compact-seat-chart]'),null,{timeout:90000});
+  await page.locator('#fit').click();
+  const first=await page.evaluate(()=>{
+   const c=document.getElementById('canvas'),m=document.getElementById('map'),rail=document.getElementById('mapDataRail'),bounds=c.getBoundingClientRect(),r=m.getBoundingClientRect(),vb=m.viewBox.baseVal;
+   return {height:bounds.height,scale:m.getScreenCTM().a,widthScale:r.width/vb.width,view:m.getAttribute('viewBox'),below:rail.getBoundingClientRect().top>=bounds.bottom-1,panels:document.querySelectorAll('#regions>g[data-electorate]').length,paths:document.querySelectorAll('#regions path[data-region]').length,legend:document.querySelectorAll('#mapRailLegend [data-seat-dot]').length};
+  });
+  assert.ok(first.height>=400&&first.height<=530,'portrait combined map height');
+  assert.ok(first.scale>=first.widthScale*.98,'fit must remain width-limited');assert.ok(first.below&&first.panels>=3&&first.paths>0);assert.equal(first.legend,919);
+  await page.locator('#zoomIn').click();await page.waitForFunction(v=>document.querySelector('#map').getAttribute('viewBox')!==v,first.view);
+  await page.locator('#fit').click();await page.waitForFunction(v=>document.querySelector('#map').getAttribute('viewBox')===v,first.view);
+  assert.equal(await page.locator('#mapRailLegend [data-seat-dot]').count(),919);
+ }
+});
+
+
+test('Option finder matches separate keywords and disambiguates identical option names',async t=>{
+ for(const width of [320,390,1440]){
+  const context=await browser.newContext({viewport:{width,height:844}});t.after(()=>context.close());
+  const page=await context.newPage();
+  await page.setContent('<label for="partyArchiveCounty">地图范围</label><select id="partyArchiveCounty"><option>全部地区</option><optgroup label="台北市"><option value="a">大安区</option><option>中山区</option></optgroup><optgroup label="台中市"><option value="b">大安区</option><option>西区</option></optgroup><optgroup disabled label="台北市"><option>大安区</option></optgroup>'+Array.from({length:20},(_,i)=>'<option>其他地区'+i+'</option>').join('')+'</select>');
+  await page.evaluate(()=>{window.changes=0;document.getElementById('partyArchiveCounty').addEventListener('change',()=>window.changes++)});
+  await page.addScriptTag({content:await readFile(new URL('../option-finder.js',import.meta.url),'utf8')});
+  const trigger=page.locator('[data-find-select="partyArchiveCounty"]'),q=page.locator('#optionFinderQuery'),results=page.locator('#optionFinderResults button');
+  await trigger.click();await q.fill('臺北 大安');assert.equal(await results.count(),1);assert.match(await results.first().textContent(),/台北市/);
+  await q.press('Enter');assert.equal(await page.locator('#partyArchiveCounty').inputValue(),'a');assert.equal(await page.evaluate(()=>window.changes),1);
+  await trigger.click();await q.fill('大安 臺中');assert.equal(await results.count(),1);await q.press('Enter');assert.equal(await page.locator('#partyArchiveCounty').inputValue(),'b');
+  await trigger.click();await q.fill('大安');assert.equal(await results.count(),2);await q.press('Enter');assert.equal(await page.locator('#optionFinderDialog').evaluate(e=>e.open),true);await q.press('Escape');await page.locator('#optionFinderDialog').waitFor({state:'hidden'});
+  assert.equal(await page.evaluate(()=>window.changes),2);
+ }
 });

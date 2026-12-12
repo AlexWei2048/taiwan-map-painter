@@ -22,8 +22,8 @@
   if(changed)target.dispatchEvent(new Event('change',{bubbles:true}));
   return true;
  }
- function render(){if(!select)return;const q=norm(query.value),options=available(select).filter(o=>norm(o.textContent+' '+(o.closest('optgroup')?.label||'')).includes(q));results.replaceChildren();status.textContent=options.length?'找到 '+options.length+' 项'+(options.length>120?'，显示前120项，请继续缩小范围。':''):'没有匹配项，请调整关键词。';
- for(const o of options.slice(0,120)){const b=document.createElement('button');b.type='button';b.className='option-finder-item';b.textContent=o.textContent;b.setAttribute('aria-pressed',String(o.selected));b.onclick=()=>{if(!chooseOption(select,o)&&dialog.open&&!eligible(select))dialog.close()};results.append(b)}}
+ function render(){if(!select)return;const terms=query.value.trim().split(/\s+/).map(norm).filter(Boolean),options=available(select).filter(o=>{const text=norm(o.textContent+' '+(o.closest('optgroup')?.label||''));return terms.every(term=>text.includes(term))});results.replaceChildren();status.textContent=options.length?'找到 '+options.length+' 项'+(options.length>120?'，显示前120项，请继续缩小范围。':''):'没有匹配项，请调整关键词。';
+ for(const o of options.slice(0,120)){const b=document.createElement('button');b.type='button';b.className='option-finder-item';const group=o.closest('optgroup')?.label||'';b.textContent=group&&!norm(o.textContent).includes(norm(group))?group+' · '+o.textContent:o.textContent;b.setAttribute('aria-pressed',String(o.selected));b.onclick=()=>{if(!chooseOption(select,o)&&dialog.open&&!eligible(select))dialog.close()};results.append(b)}}
  function open(s,b){if(dialog.open||!eligible(s)||!available(s).length)return;select=s;trigger=b;$f('optionFinderTitle').textContent='查找'+(labelFor(s));query.value='';dialog.showModal();watchContext(s);render();query.focus()}
  query.addEventListener('input',render);
  const composing=e=>e.isComposing||e.keyCode===229;
