@@ -48,7 +48,7 @@ function compare(units,candidates,profile,votes){
  return {checks,issues};
 }
 function reconcile(s){
- const localContest=s.year===2026&&['council','township'].includes(s.office);
+ const localContest=s.year===2026&&['council','township'].includes(s.office)||s.year===2022&&s.office==='township';
  const localMayor=s.office==='mayor'&&(s.year===2026||s.countyCode==='10020'&&s.year===2022||s.countyCode==='10015'&&s.year===2014);
  const candidates=new Map(s.candidates.map(c=>[c.id,String(c.number)]));
  const groups=new Map(),issues=[],seen=new Set();let checks=0;
@@ -72,8 +72,8 @@ function reconcile(s){
   }
  }
  if(localContest){
-  const parent=read('assets/history-2026.json',p=>JSON.parse(fs.readFileSync(p)));
-  const contests=parent.contests.filter(r=>r.election_id==='2026-'+s.office&&r.county_name===s.county&&r.electorate===s.ballot);
+  const parent=read('assets/history-'+s.year+'.json',p=>JSON.parse(fs.readFileSync(p)));
+  const contests=parent.contests.filter(r=>r.election_id===s.year+'-'+s.office&&r.county_name===s.county&&(s.year===2022&&s.office==='township'||r.electorate===s.ballot));
   const expected=new Set(contests.map(c=>c.contest_id));
   for(const key of groups.keys())if(!expected.has(key))issues.push({scope:key,field:'contest',state:'conflict'});
   for(const c of contests){
