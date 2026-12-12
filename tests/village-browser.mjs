@@ -193,6 +193,11 @@ test('Village map and exported legend use identical shared discrete bands',{time
    return {ui,output,allMapBandsKnown:map.length>0&&map.every(b=>known.has(JSON.stringify(b)))};
   });
   assert.ok(result.ui.length);
+  if(metric==='share'||metric==='votes'){
+   const names=await p.locator('.village-gradient-row strong').allTextContents();
+   assert.ok(names.some(name=>/赖清德|侯友宜|柯文哲/.test(name)), 'candidate name is present in gradient legend');
+   assert.ok(names.every(name=>/村里领先/.test(name)), 'candidate legend includes unique village-leading counts');
+  }
   assert.deepEqual(result.ui,result.output);
   assert.ok(result.allMapBandsKnown);
  }
