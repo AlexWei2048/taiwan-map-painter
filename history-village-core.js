@@ -51,5 +51,19 @@ function tieParties(r){
  if(r?.status!=='tie'||r.leaders?.length<2)return[];
  return [...new Set(r.leaders.map(x=>x.party||'政党资料缺失'))].sort((a,b)=>a.localeCompare(b,'zh'));
 }
-return{integer,validate,result,summary,referenceName,referenceMatch,comparable,rateParties,parentScope,tieParties};
+// One map/legend contract. Participation metrics depend on their own denominator, not on valid votes.
+function mapMetric(r,metric){
+ const c=r.chosen,participation=metric==='turnout'||metric==='validRate',value=metric==='turnout'?r.turnout:metric==='validRate'?r.validRate:metric==='votes'?c?.votes:c?.share;
+ if(r.status==='ineligible')return{status:'ineligible'};
+ if(metric==='party')return r.status==='zero-votes'?{status:'zero-votes'}:{party:c?.party,ties:tieParties(r)};
+ if(participation)return Number.isFinite(value)?{value,party:null}:{status:'undefined-rate'};
+ if(r.status==='zero-votes'&&metric==='share')return{status:'zero-votes'};
+ if(Number.isFinite(value))return{value,party:c?.party};
+ return{status:r.status==='zero-votes'?'zero-votes':'not-applicable'};
+}
+function overviewMetrics(rs){
+ const s=summary(rs),singles=rs.filter(r=>r.unit.unitType==='village'),combined=rs.filter(r=>r.unit.unitType==='combined').length;
+ return {...s,singles:singles.length,combined,unresolved:rs.length-singles.length-combined,turnout:s.registered_voters>0?100*s.ballots_cast/s.registered_voters:null,validRate:s.ballots_cast>0?100*s.valid_votes/s.ballots_cast:null};
+}
+return{integer,validate,result,summary,referenceName,referenceMatch,comparable,rateParties,parentScope,tieParties,mapMetric,overviewMetrics};
 });

@@ -26,3 +26,24 @@
 .village-legend{row-gap:10px;column-gap:16px;align-items:center}
 .village-legend span{line-height:1.45}
 .village-legend i{box-sizing:border-box;border:1px solid #aebeb3;flex:none;width:14px;height:14px}
+
+/* Village workspace follows the historical map/overview/legend composition. */
+.village-map-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(255px,29%);gap:14px;align-items:start;margin-top:12px}
+.village-map-main{min-width:0}
+.village-map-frame{position:relative;min-width:0;border:1px solid #e0e8e1;border-radius:12px;background:#f8faf6;overflow:hidden;padding:12px}
+.village-map-toolbar{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;align-items:center;position:relative;z-index:2}
+.village-map-toolbar>.village-back-actions,.village-map-toolbar>.village-actions{margin:0}
+.village-map-toolbar>.village-actions{margin-left:auto}
+.village-workspace .village-map-frame #villageMap{border:0;border-radius:0;background:transparent;max-height:660px;min-height:300px;aspect-ratio:4/3}
+.village-map-rail .map-rail-summary>h3{margin:0 0 6px;font-size:17px}
+.village-map-rail .history-overview-cards{margin:0}
+.village-map-rail .map-rail-summary{padding:14px}
+.village-map-rail .village-legend{display:flex;flex-direction:column;align-items:stretch;gap:9px;margin:10px 0 0}
+.village-map-rail .village-legend>span{align-items:flex-start}
+.village-gradient-row{display:grid;gap:6px;padding:6px 0;min-width:0}
+.village-gradient-row strong{font-size:12px;color:#365b49;overflow-wrap:anywhere}
+.village-gradient-bar{height:13px;border:1px solid #bdccc3;border-radius:4px}
+.village-gradient-ticks{display:flex;justify-content:space-between;gap:4px;font-size:11px;color:#526c60;font-variant-numeric:tabular-nums}
+.village-map-main .village-detail{margin:10px 0}
+@media(max-width:1100px){.village-map-layout{grid-template-columns:minmax(0,1fr)}.village-map-rail{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}
+@media(max-width:640px){.village-map-rail{grid-template-columns:minmax(0,1fr)}.village-map-frame{padding:8px}.village-map-toolbar .button{font-size:11px;padding:6px 8px}.village-workspace .village-map-frame #villageMap{min-height:260px}}
