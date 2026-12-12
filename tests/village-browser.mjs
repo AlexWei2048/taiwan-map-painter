@@ -107,3 +107,25 @@ test('Mobile map shortcuts and numeric key stay visible with a small viewport',a
  await p.uncheck('#showLabels');await p.locator('#villageMap text[data-label-tier]').first().waitFor({state:'hidden'});
  assert.ok(await p.locator('#villageMap [data-decoration="north-arrow"]').isVisible());
 });
+
+test('Village selected detail clears on election changes and restores a linked unit',{timeout:90000},async t=>{
+ const p=await page(t,route('president',2024,'台北市'));
+ await p.selectOption('#historyCounty','village-town:63000010');
+ const first=p.locator('#villageMap path[data-unit]').first();
+ await first.focus();await p.keyboard.press('Enter');
+ await p.locator('#villageDetail table').first().waitFor();
+ await p.selectOption('#historyYear','2020');
+ await p.waitForFunction(()=>HistoryVillages.getData()?.d.year===2020);
+ await p.selectOption('#historyCounty','village-town:63000010');
+ const next=p.locator('#villageMap path[data-unit]').first();
+ await next.focus();
+ assert.equal(await p.locator('#villageDetail').innerText(),await next.getAttribute('aria-label'));
+ assert.equal(await p.locator('#villageMap .village-selected').count(),0);
+ const unit=await next.getAttribute('data-unit');
+ await p.selectOption('#villageUnitFilter',unit);
+ await p.locator('#villageDetail table').first().waitFor();
+ await p.reload();await p.locator('#villageCoverage').waitFor();
+ assert.equal(await p.locator('#villageUnitFilter').inputValue(),unit);
+ assert.equal(await p.locator('#villageMap .village-selected').count(),1);
+ await p.locator('#villageDetail table').first().waitFor();
+});
