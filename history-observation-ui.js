@@ -188,7 +188,7 @@ async function villageOverview(s,c,st,filters,redraw){
  const alive=()=>run===token&&tab==='overview'&&body.isConnected;
  try{
   const manifest=await overviewJson('assets/village-elections/manifest.json?v=20261212-village-scope-v1');if(!alive())return;
-  const datasets=manifest.datasets.filter(d=>d.office===c.office&&d.year===Number(c.year));
+  const datasets=C.selectVillageDatasets(manifest,c.office,c.year,'regular');
   if(!datasets.length){body.replaceChildren(el('p','当届村里资料尚未收录，不以现行村里或投开票所估算。'));return}
   const b=st.villageBallot||c.electorate||'regional',d=datasets.find(x=>x.ballot===b)||datasets[0];st.villageBallot=d.ballot;
   if(datasets.length>1)control(filters,'票种',datasets.map(x=>[x.ballot,({regional:'区域',party:'不分区政党票',plains:'平地少数民族',mountain:'山地少数民族'}[x.ballot]||x.ballot)]),d.ballot,x=>{st.villageBallot=x;st.villageCounty='';st.villageTown='';st.villageUnit='';redraw()});
