@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "scope": "supplemental_village_only",
   "nature": "regular",
-  "byElectionCoverage": "not_yet_catalogued",
+  "byElectionCoverage": "partial_catalog",
   "policy": "不改变原县市/乡镇/选区核心完整度；参考匹配不计当届边界完整；应有数量未知时不计100%。",
   "datasets": [
     {
@@ -69437,5 +69437,25 @@
       "independentStatus": "source_and_parent_reconciled; independent review pending"
     }
   ],
-  "errors": []
+  "errors": [],
+  "evaluation": "reports/village-evaluation.json",
+  "summary": {
+    "regular": {
+      "na": 355,
+      "missing": 1103,
+      "partial_verified": 132,
+      "partial": 46,
+      "unknown": 9
+    },
+    "byElection": {
+      "missing": 175
+    },
+    "parentChecks": 33074,
+    "mappedStations": 294,
+    "referenceMatches": 62447,
+    "officialCodesMissing": 1160,
+    "combined": 341,
+    "storedScopes": 178,
+    "errors": 0
+  }
 }

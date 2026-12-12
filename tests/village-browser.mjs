@@ -67,3 +67,21 @@ test('Village atlas scope labels follow county, township and village with linked
  await p.setViewportSize({width:390,height:844});await p.getByRole('button',{name:'复位',exact:true}).click();await check('village');assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),true);await p.screenshot({path:'artifacts/village-browser/scope-town-mobile.png',fullPage:true});
  await p.locator('.village-scope-trail').getByRole('button',{name:'台北市',exact:true}).click();await check('town');assert.equal(await p.locator('#historyCounty').inputValue(),'台北市');await p.locator('.village-scope-trail').getByRole('button',{name:'所有县市',exact:true}).click();await check('county');assert.equal(await p.locator('#historyCounty option[value^="village-town:"]').count(),0);
 });
+
+test('Village coverage links the actual date, archived units and separate by-election queue',async t=>{
+ const p=await page(t,route('mayor',2026,'金门县'),{width:390,height:844});
+ await p.click('#villageCoverageOpen');await p.locator('.village-audit-table tbody button').first().waitFor();
+ assert.equal(await p.inputValue('#villageAuditYear'),'2026');
+ await p.fill('#coverageCountyFilter','金门');
+ await p.selectOption('#villageAuditDimension','mapping');
+ await p.selectOption('#coverageStatusFilter','partial_verified');
+ await p.locator('.village-audit-table tbody button').click();
+ await p.fill('#villageAuditSearch','东门里');await p.locator('.audit-unit-list summary').click();
+ assert.match(await p.innerText('.audit-unit-list'),/0001、0002、0003、0004/);
+ await p.selectOption('#historyCoverageNature','by-election');
+ await p.fill('#coverageCountyFilter','');
+ await p.selectOption('#historyCoverageOffice','provincial-council');
+ await p.selectOption('#coverageStatusFilter','');
+ assert.ok(await p.locator('.village-audit-table tbody button').count()>=2);
+ await p.selectOption('#coverageLayer','core');assert.equal(await p.locator('#villageAuditYear').isVisible(),false);
+});

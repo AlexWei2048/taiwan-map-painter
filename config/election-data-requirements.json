@@ -897,6 +897,10 @@
       "config": "assets/village-elections/manifest.json",
       "audit": "reports/village-completeness.json",
       "queue": "reports/village-backfill-queue.json",
+      "evaluation": "reports/village-evaluation.json",
+      "byElectionQueue": "reports/village-by-election-queue.json",
+      "reviewRegistry": "sources/villages/accepted-scope-reviews.json",
+      "denominator": "reviewed_election_date_ballot_roster_only",
       "affectsParentCoreCompleteness": false
     }
   }

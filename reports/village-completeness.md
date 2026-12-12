@@ -15,3 +15,11 @@
 | 2016-president-regional | 7825 | 7799 | 26 | 23475 | 7575 | 0 |
 
 缺口逐县市→乡镇→村里见 `village-completeness.json`；村里级原始行保留 `boundaryStatus`、`verification`、`comparability`。乡镇认领任务见 `village-backfill-queue.json`。三源记录与差异裁定见 `sources/villages/`。
+
+## 分项核验与范围发现
+
+已收录 178 个县市票种批次。重新计算上级小计 33074 项，已存明确对应的投开票所 294 所。原表合并单元 341 个。原表未列村里代码 1160 个。异常 0 项。
+
+定期乡镇复核任务 2979 项，另有 1112 项届次范围发现。补选按独立场次列出 175 项。目录尚未穷尽，三项均不是缺失村里数。
+
+[分项评价](village-evaluation.json) · [定期任务](village-backfill-queue.json) · [补选任务](village-by-election-queue.json) · [口径与操作](../docs/village-elections.md)

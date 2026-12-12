@@ -61,7 +61,9 @@ function render(c){ensure();const next=JSON.stringify([c.office,c.year,c.county,
 function deactivate(){request++;mapLabelObserver?.disconnect();mapLabelObserver=null;document.body.classList.remove('village-history-mode');if(host)host.hidden=true;const s=$('historyCounty');if(s?.dataset.villageScope){const county=context?.county||'',names=[...s.options].map(o=>o.value).filter(v=>v&&!v.startsWith(townPrefix));s.replaceChildren(new Option('全部地区（含金门、马祖）',''),...names.map(n=>new Option(n,n)));s.value=county;delete s.dataset.villageScope}currentKey='';loaded=null}
 function note(text){return el('p',text,'data-help village-note')}
 function draw(){if(!host||!context||!document.body.classList.contains('village-history-mode'))return;mapLabelObserver?.disconnect();mapLabelObserver=null;host.replaceChildren();preparedBuilder=null;
- syncRangeChoices();host.append(scopeTrail());
+ syncRangeChoices();const trail=scopeTrail();
+ const audit=button('数据完整度',()=>root.HistoryCoverage.openDialog({office:context.office,year:context.year,village:true}));
+ audit.id='villageCoverageOpen';trail.append(audit);host.append(trail);
  const title=el('h2',context.year+' '+({president:'台湾地区领导人',legislative:'立法机构民代',mayor:'县市长',council:'县市议员',township:'乡镇市区长'}[context.office]||context.office)+' · 村里');host.append(title);
  const tools=el('div',undefined,'village-controls');host.append(tools);
  if(context.office==='legislative')select(tools,'票种','villageBallot',[['regional','区域民代'],['party','不分区政党票'],['plains','平地少数民族民代'],['mountain','山地少数民族民代']],state.ballot||(['regional','party','plains','mountain'].includes(context.ballot)?context.ballot:'regional'),v=>{state.ballot=v;state.unit='';state.district='';selected=null;state.candidate='';state.party='';loaded=null;load();root.dispatchEvent(new Event('site-route-change'))});

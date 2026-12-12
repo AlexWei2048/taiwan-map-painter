@@ -1,0 +1,91 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),zlib=require('node:zlib');
+const fields=['valid_votes','invalid_votes','ballots_cast','registered_voters'];
+const cache=new Map();
+function read(key,fn){
+ if(!cache.has(key))cache.set(key,fn(path.resolve(__dirname,'..',key)));
+ return cache.get(key);
+}
+// The first ten columns of these two archived files are numeric codes or counts.
+// Preserve leading zeros, and retain district splits within a township.
+function archive(file){
+ return read(file,p=>{
+  const rows=new Map();
+  const csv=zlib.gunzipSync(fs.readFileSync(p)).toString('utf8').replace(/^\uFEFF/,'');
+  for(const line of csv.trim().split(/\r?\n/)){
+   const r=line.replaceAll('"','').split(',');
+   if(!['0','0000'].includes(r[5])||r[4]!=='0000')continue;
+   const key=r.slice(0,4).join(':');
+   if(!rows.has(key))rows.set(key,{});
+   const target=rows.get(key);
+   const add=(k,v)=>{
+    if(Object.hasOwn(target,k)||!/^\d+$/.test(v))throw Error('重复或无效小计 '+file+' '+key+' '+k);
+    target[k]=Number(v);
+   };
+   if(file.endsWith('elprof.csv.gz'))fields.forEach((k,i)=>add(k,r[6+i]));
+   else add(r[6],r[7]);
+  }
+  return rows;
+ });
+}
+function compare(units,candidates,profile,votes){
+ const stats={},actual={},issues=[];
+ for(const u of units){
+  for(const k of fields)stats[k]=(stats[k]??0)+u.statistics?.[k];
+  for(const [id,n] of u.votes||[]){
+   const no=candidates.get(id);
+   actual[no]=(actual[no]??0)+n;
+  }
+ }
+ let checks=0;
+ const check=(field,n,expected)=>{
+  if(!Number.isSafeInteger(expected))issues.push({field,state:'unknown'});
+  else if(n!==expected)issues.push({field,state:'conflict',actual:n??null,expected});
+  else checks++;
+ };
+ for(const k of fields)check(k,stats[k],profile?.[k]);
+ if(votes)for(const n of new Set([...Object.keys(actual),...Object.keys(votes)]))check('votes:'+n,actual[n],votes[n]);
+ return {checks,issues};
+}
+function reconcile(s){
+ const candidates=new Map(s.candidates.map(c=>[c.id,String(c.number)]));
+ const groups=new Map(),issues=[],seen=new Set();let checks=0;
+ const record=(scope,rows,profile,votes)=>{
+  const result=compare(rows,candidates,profile,votes);checks+=result.checks;
+  issues.push(...result.issues.map(i=>({scope,...i})));
+ };
+ for(const u of s.units){
+  const key=s.year===2026||s.countyCode==='10020'&&s.year===2022?u.town:u.id.split(':').slice(0,4).join(':');
+  if(!groups.has(key))groups.set(key,[]);
+  groups.get(key).push(u);
+  if(u.sourceGrain==='explicit_station_village_mapping'){
+   if(!u.stationIds?.length||!u.stationIds.every((id,i)=>u.sourceRows?.[i]>0||u.stationEvidence?.some(e=>e.id===id&&e.mappingSheetRow>0)))
+    issues.push({scope:u.id,field:'station_mapping_evidence',state:'unknown'});
+   for(const id of u.stationIds||[]){
+    if(seen.has(id))issues.push({scope:u.id,field:'duplicate_station',id,state:'conflict'});
+    seen.add(id);
+   }
+  }
+ }
+ if(s.year===2026||s.countyCode==='10020'&&s.year===2022){
+  const parent=read('assets/history-'+s.year+'.json',p=>JSON.parse(fs.readFileSync(p)));
+  const rows=parent.rows.filter(r=>r.type==='mayor'&&r.county===s.county);
+  const voteTable=town=>Object.fromEntries(rows.filter(r=>r.town===town&&r.level===(town?'town':'county')).map(r=>[r.number,r.votes]));
+  for(const [town,units] of groups){
+   const stats=parent.townProfiles.find(r=>r.office==='mayor'&&r.county===s.county&&r.town===town);
+   record(town,units,stats,s.year===2026?voteTable(town):null);
+  }
+  const contest=parent.contests.find(r=>r.election_id===s.year+'-mayor'&&r.county_name===s.county);
+  const official=s.year===2022?Object.fromEntries(parent.candidacies.filter(r=>r.contest_id===contest.contest_id).map(r=>[r.ballot_number,r.votes])):voteTable('');
+  record(s.county,s.units,contest,official);
+ }else{
+  const group=s.units[0]?.sourceGroup;
+  const get=type=>archive(s.provenance.find(f=>f.file.endsWith('/'+type+'.csv.gz')&&(!group||f.file.includes('/'+group+'/'))).file);
+  const profiles=get('elprof'),votes=get('elctks');
+  for(const [key,units] of groups)record(key,units,profiles.get(key),votes.get(key));
+  const key=s.countyCode.slice(0,2)+':'+s.countyCode.slice(2)+':00:000';
+  record(s.county,s.units,profiles.get(key),s.office==='legislative'&&s.ballot==='regional'?null:votes.get(key));
+ }
+ return {checks,issues};
+}
+module.exports={compare,reconcile};
