@@ -1,0 +1,823 @@
+{
+  "election_date": "2026-11-28",
+  "county_raw": "新北市",
+  "office": "council",
+  "electorate": "regional",
+  "nature": "regular",
+  "base_main": "d171abc65ddc3a3fe0cb1d971a6dc190b9a6c110",
+  "sources": {
+    "precincts": {
+      "url": "https://web.cec.gov.tw/api/file/06d7e2a5-708a-461b-9c35-80338112d001.pdf",
+      "sha256": "81a8d94c3a263ecd4c726cfd01deac0a910b7d40cad6918b6ffb916b0d104313",
+      "physical_pages": [
+        100,
+        292
+      ]
+    },
+    "villages": {
+      "url": "https://web.cec.gov.tw/api/file/42a69eb4-8ea0-45c1-a0d3-46a7738b7747.pdf",
+      "sha256": "fef62eb9b31db940b6957a047493c1f3918f0e9509de0f511f46a969b0b294ee",
+      "physical_pages": [
+        40,
+        118
+      ]
+    }
+  },
+  "previous_pr_675_station_codes": [
+    "2460",
+    "2461",
+    "2462",
+    "2463",
+    "2464",
+    "2465",
+    "2466"
+  ],
+  "new_rows": 2721,
+  "new_candidate_cells": 28154,
+  "new_core_statistics_cells": 10884,
+  "official_villages_verified": 1039,
+  "official_town_totals_verified": 29,
+  "districts": {
+    "council:65000:01": {
+      "ballot_order": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "candidates": {
+        "4": {
+          "id": "council:65000:01:001",
+          "name": "陳偉杰",
+          "votes": 35262
+        },
+        "5": {
+          "id": "council:65000:01:002",
+          "name": "陳家琪",
+          "votes": 21432
+        },
+        "1": {
+          "id": "council:65000:01:003",
+          "name": "呂鈞鴻",
+          "votes": 25871
+        },
+        "3": {
+          "id": "council:65000:01:004",
+          "name": "鄭宇恩",
+          "votes": 44734
+        },
+        "2": {
+          "id": "council:65000:01:005",
+          "name": "游明諺",
+          "votes": 21189
+        }
+      },
+      "official_rows": 183,
+      "new_rows": 183,
+      "district_original_stats": {
+        "valid_votes": 148488,
+        "invalid_votes": 2299,
+        "ballots_cast": 150787,
+        "issued_not_cast": 14,
+        "issued_ballots": 150801,
+        "unused_ballots": 92595,
+        "registered_voters": 243396
+      }
+    },
+    "council:65000:02": {
+      "ballot_order": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "candidates": {
+        "6": {
+          "id": "council:65000:02:001",
+          "name": "蔡淑君",
+          "votes": 31660
+        },
+        "1": {
+          "id": "council:65000:02:002",
+          "name": "陳明義",
+          "votes": 25279
+        },
+        "3": {
+          "id": "council:65000:02:003",
+          "name": "鄭丞宏",
+          "votes": 11868
+        },
+        "5": {
+          "id": "council:65000:02:004",
+          "name": "蔡佩呈",
+          "votes": 20175
+        },
+        "4": {
+          "id": "council:65000:02:005",
+          "name": "李宇翔",
+          "votes": 37345
+        },
+        "2": {
+          "id": "council:65000:02:006",
+          "name": "戴翎育",
+          "votes": 27186
+        },
+        "7": {
+          "id": "council:65000:02:007",
+          "name": "張昭隆",
+          "votes": 947
+        }
+      },
+      "official_rows": 196,
+      "new_rows": 196,
+      "district_original_stats": {
+        "valid_votes": 154460,
+        "invalid_votes": 2165,
+        "ballots_cast": 156625,
+        "issued_not_cast": 16,
+        "issued_ballots": 156641,
+        "unused_ballots": 92952,
+        "registered_voters": 249593
+      }
+    },
+    "council:65000:03": {
+      "ballot_order": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "candidates": {
+        "5": {
+          "id": "council:65000:03:001",
+          "name": "蔣根煌",
+          "votes": 28217
+        },
+        "7": {
+          "id": "council:65000:03:002",
+          "name": "蔡健棠",
+          "votes": 18618
+        },
+        "10": {
+          "id": "council:65000:03:003",
+          "name": "王珮宇",
+          "votes": 13139
+        },
+        "12": {
+          "id": "council:65000:03:004",
+          "name": "翁震州",
+          "votes": 23674
+        },
+        "2": {
+          "id": "council:65000:03:005",
+          "name": "林秉宥",
+          "votes": 18269
+        },
+        "6": {
+          "id": "council:65000:03:006",
+          "name": "吳奕萱",
+          "votes": 31807
+        },
+        "9": {
+          "id": "council:65000:03:007",
+          "name": "陳岱吟",
+          "votes": 18490
+        },
+        "8": {
+          "id": "council:65000:03:008",
+          "name": "陳世軒",
+          "votes": 59540
+        },
+        "3": {
+          "id": "council:65000:03:009",
+          "name": "蕭夙玲",
+          "votes": 2840
+        },
+        "1": {
+          "id": "council:65000:03:010",
+          "name": "甘崇緯",
+          "votes": 3265
+        },
+        "4": {
+          "id": "council:65000:03:011",
+          "name": "簡麗花",
+          "votes": 337
+        },
+        "11": {
+          "id": "council:65000:03:012",
+          "name": "陳茂嘉",
+          "votes": 1207
+        }
+      },
+      "official_rows": 285,
+      "new_rows": 285,
+      "district_original_stats": {
+        "valid_votes": 219403,
+        "invalid_votes": 3347,
+        "ballots_cast": 222750,
+        "issued_not_cast": 42,
+        "issued_ballots": 222792,
+        "unused_ballots": 120717,
+        "registered_voters": 343509
+      }
+    },
+    "council:65000:04": {
+      "ballot_order": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "candidates": {
+        "1": {
+          "id": "council:65000:04:001",
+          "name": "黃桂蘭",
+          "votes": 31069
+        },
+        "14": {
+          "id": "council:65000:04:002",
+          "name": "王威元",
+          "votes": 28160
+        },
+        "3": {
+          "id": "council:65000:04:003",
+          "name": "蔡政呈",
+          "votes": 21499
+        },
+        "2": {
+          "id": "council:65000:04:004",
+          "name": "彭佳芸",
+          "votes": 28575
+        },
+        "4": {
+          "id": "council:65000:04:005",
+          "name": "李余典",
+          "votes": 22733
+        },
+        "7": {
+          "id": "council:65000:04:006",
+          "name": "李倩萍",
+          "votes": 24127
+        },
+        "15": {
+          "id": "council:65000:04:007",
+          "name": "顏蔚慈",
+          "votes": 34856
+        },
+        "13": {
+          "id": "council:65000:04:008",
+          "name": "邱婷蔚",
+          "votes": 19436
+        },
+        "6": {
+          "id": "council:65000:04:009",
+          "name": "陳俊維",
+          "votes": 22307
+        },
+        "5": {
+          "id": "council:65000:04:010",
+          "name": "陳彥廷",
+          "votes": 19951
+        },
+        "12": {
+          "id": "council:65000:04:011",
+          "name": "許宏平",
+          "votes": 323
+        },
+        "8": {
+          "id": "council:65000:04:012",
+          "name": "劉成謙",
+          "votes": 1241
+        },
+        "16": {
+          "id": "council:65000:04:013",
+          "name": "陳宛毓",
+          "votes": 9012
+        },
+        "10": {
+          "id": "council:65000:04:014",
+          "name": "李翁月娥",
+          "votes": 24694
+        },
+        "9": {
+          "id": "council:65000:04:015",
+          "name": "董俊良",
+          "votes": 397
+        },
+        "11": {
+          "id": "council:65000:04:016",
+          "name": "陳東雲",
+          "votes": 135
+        },
+        "17": {
+          "id": "council:65000:04:017",
+          "name": "蕭告",
+          "votes": 20282
+        }
+      },
+      "official_rows": 366,
+      "new_rows": 366,
+      "district_original_stats": {
+        "valid_votes": 308797,
+        "invalid_votes": 5822,
+        "ballots_cast": 314619,
+        "issued_not_cast": 30,
+        "issued_ballots": 314649,
+        "unused_ballots": 174465,
+        "registered_voters": 489114
+      }
+    },
+    "council:65000:05": {
+      "ballot_order": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "candidates": {
+        "7": {
+          "id": "council:65000:05:001",
+          "name": "劉美芳",
+          "votes": 15952
+        },
+        "8": {
+          "id": "council:65000:05:002",
+          "name": "林國春",
+          "votes": 37286
+        },
+        "5": {
+          "id": "council:65000:05:003",
+          "name": "曾煥嘉",
+          "votes": 24832
+        },
+        "11": {
+          "id": "council:65000:05:004",
+          "name": "鄧凱勛",
+          "votes": 24987
+        },
+        "1": {
+          "id": "council:65000:05:005",
+          "name": "周韋翰",
+          "votes": 25008
+        },
+        "4": {
+          "id": "council:65000:05:006",
+          "name": "戴瑋姗",
+          "votes": 42731
+        },
+        "3": {
+          "id": "council:65000:05:007",
+          "name": "黃淑君",
+          "votes": 25031
+        },
+        "2": {
+          "id": "council:65000:05:008",
+          "name": "山田摩衣",
+          "votes": 31880
+        },
+        "12": {
+          "id": "council:65000:05:009",
+          "name": "李昆穎",
+          "votes": 16589
+        },
+        "9": {
+          "id": "council:65000:05:010",
+          "name": "陳俊諺",
+          "votes": 24139
+        },
+        "6": {
+          "id": "council:65000:05:011",
+          "name": "林子宇",
+          "votes": 27017
+        },
+        "10": {
+          "id": "council:65000:05:012",
+          "name": "黃淑珍",
+          "votes": 1211
+        }
+      },
+      "official_rows": 360,
+      "new_rows": 360,
+      "district_original_stats": {
+        "valid_votes": 296663,
+        "invalid_votes": 5233,
+        "ballots_cast": 301896,
+        "issued_not_cast": 31,
+        "issued_ballots": 301927,
+        "unused_ballots": 153712,
+        "registered_voters": 455639
+      }
+    },
+    "council:65000:06": {
+      "ballot_order": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "candidates": {
+        "5": {
+          "id": "council:65000:06:001",
+          "name": "金瑞龍",
+          "votes": 40469
+        },
+        "1": {
+          "id": "council:65000:06:002",
+          "name": "邱烽堯",
+          "votes": 24486
+        },
+        "7": {
+          "id": "council:65000:06:003",
+          "name": "游輝宂",
+          "votes": 17840
+        },
+        "3": {
+          "id": "council:65000:06:004",
+          "name": "陳錦錠",
+          "votes": 25776
+        },
+        "9": {
+          "id": "council:65000:06:005",
+          "name": "張維倩",
+          "votes": 29319
+        },
+        "8": {
+          "id": "council:65000:06:006",
+          "name": "張嘉玲",
+          "votes": 28271
+        },
+        "4": {
+          "id": "council:65000:06:007",
+          "name": "張志豪",
+          "votes": 29653
+        },
+        "6": {
+          "id": "council:65000:06:008",
+          "name": "陳怡君",
+          "votes": 28082
+        },
+        "2": {
+          "id": "council:65000:06:009",
+          "name": "林達",
+          "votes": 2626
+        }
+      },
+      "official_rows": 256,
+      "new_rows": 256,
+      "district_original_stats": {
+        "valid_votes": 226522,
+        "invalid_votes": 4163,
+        "ballots_cast": 230685,
+        "issued_not_cast": 16,
+        "issued_ballots": 230701,
+        "unused_ballots": 115983,
+        "registered_voters": 346684
+      }
+    },
+    "council:65000:07": {
+      "ballot_order": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "candidates": {
+        "5": {
+          "id": "council:65000:07:001",
+          "name": "陳鴻源",
+          "votes": 23844
+        },
+        "2": {
+          "id": "council:65000:07:002",
+          "name": "陳以樂",
+          "votes": 35649
+        },
+        "1": {
+          "id": "council:65000:07:003",
+          "name": "許昭興",
+          "votes": 22598
+        },
+        "4": {
+          "id": "council:65000:07:004",
+          "name": "羅文崇",
+          "votes": 25912
+        },
+        "3": {
+          "id": "council:65000:07:005",
+          "name": "蘇昭龍",
+          "votes": 7013
+        }
+      },
+      "official_rows": 142,
+      "new_rows": 142,
+      "district_original_stats": {
+        "valid_votes": 115016,
+        "invalid_votes": 2018,
+        "ballots_cast": 117034,
+        "issued_not_cast": 11,
+        "issued_ballots": 117045,
+        "unused_ballots": 59457,
+        "registered_voters": 176502
+      }
+    },
+    "council:65000:08": {
+      "ballot_order": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "candidates": {
+        "2": {
+          "id": "council:65000:08:001",
+          "name": "呂家愷",
+          "votes": 23753
+        },
+        "5": {
+          "id": "council:65000:08:002",
+          "name": "黃永昌",
+          "votes": 24129
+        },
+        "4": {
+          "id": "council:65000:08:003",
+          "name": "林金結",
+          "votes": 41110
+        },
+        "8": {
+          "id": "council:65000:08:004",
+          "name": "洪佳君",
+          "votes": 31444
+        },
+        "7": {
+          "id": "council:65000:08:005",
+          "name": "廖宜琨",
+          "votes": 33489
+        },
+        "9": {
+          "id": "council:65000:08:006",
+          "name": "卓冠廷",
+          "votes": 28315
+        },
+        "1": {
+          "id": "council:65000:08:007",
+          "name": "彭一書",
+          "votes": 29924
+        },
+        "6": {
+          "id": "council:65000:08:008",
+          "name": "高乃芸",
+          "votes": 35767
+        },
+        "3": {
+          "id": "council:65000:08:009",
+          "name": "吳昇翰",
+          "votes": 28197
+        },
+        "12": {
+          "id": "council:65000:08:010",
+          "name": "吳亞倫",
+          "votes": 18147
+        },
+        "11": {
+          "id": "council:65000:08:011",
+          "name": "陳膺涵",
+          "votes": 178
+        },
+        "10": {
+          "id": "council:65000:08:012",
+          "name": "蘇泓欽",
+          "votes": 24908
+        }
+      },
+      "official_rows": 410,
+      "new_rows": 410,
+      "district_original_stats": {
+        "valid_votes": 319361,
+        "invalid_votes": 5462,
+        "ballots_cast": 324823,
+        "issued_not_cast": 45,
+        "issued_ballots": 324868,
+        "unused_ballots": 185689,
+        "registered_voters": 510557
+      }
+    },
+    "council:65000:09": {
+      "ballot_order": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "candidates": {
+        "1": {
+          "id": "council:65000:09:001",
+          "name": "黃心華",
+          "votes": 28835
+        },
+        "4": {
+          "id": "council:65000:09:002",
+          "name": "劉哲彰",
+          "votes": 28878
+        },
+        "6": {
+          "id": "council:65000:09:003",
+          "name": "陳儀君",
+          "votes": 24512
+        },
+        "3": {
+          "id": "council:65000:09:004",
+          "name": "游皓麟",
+          "votes": 17505
+        },
+        "7": {
+          "id": "council:65000:09:005",
+          "name": "陳乃瑜",
+          "votes": 33727
+        },
+        "5": {
+          "id": "council:65000:09:006",
+          "name": "陳韋任",
+          "votes": 36846
+        },
+        "9": {
+          "id": "council:65000:09:007",
+          "name": "邸聖德",
+          "votes": 10805
+        },
+        "8": {
+          "id": "council:65000:09:008",
+          "name": "張佑輔",
+          "votes": 476
+        },
+        "2": {
+          "id": "council:65000:09:009",
+          "name": "張柏詠",
+          "votes": 9875
+        }
+      },
+      "official_rows": 268,
+      "new_rows": 261,
+      "district_original_stats": {
+        "valid_votes": 191459,
+        "invalid_votes": 3063,
+        "ballots_cast": 194522,
+        "issued_not_cast": 16,
+        "issued_ballots": 194538,
+        "unused_ballots": 105343,
+        "registered_voters": 299881
+      }
+    },
+    "council:65000:10": {
+      "ballot_order": [
+        1
+      ],
+      "candidates": {
+        "1": {
+          "id": "council:65000:10:002",
+          "name": "林裔綺",
+          "votes": 26162
+        }
+      },
+      "official_rows": 92,
+      "new_rows": 92,
+      "district_original_stats": {
+        "valid_votes": 26162,
+        "invalid_votes": 4728,
+        "ballots_cast": 30890,
+        "issued_not_cast": 4,
+        "issued_ballots": 30894,
+        "unused_ballots": 19341,
+        "registered_voters": 50235
+      }
+    },
+    "council:65000:11": {
+      "ballot_order": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "candidates": {
+        "5": {
+          "id": "council:65000:11:001",
+          "name": "白珮茹",
+          "votes": 26704
+        },
+        "2": {
+          "id": "council:65000:11:002",
+          "name": "何元楷",
+          "votes": 28590
+        },
+        "3": {
+          "id": "council:65000:11:003",
+          "name": "張錦豪",
+          "votes": 23804
+        },
+        "6": {
+          "id": "council:65000:11:004",
+          "name": "蔡美華",
+          "votes": 28694
+        },
+        "7": {
+          "id": "council:65000:11:005",
+          "name": "陳語倢",
+          "votes": 10666
+        },
+        "8": {
+          "id": "council:65000:11:006",
+          "name": "陳竹音",
+          "votes": 717
+        },
+        "9": {
+          "id": "council:65000:11:007",
+          "name": "劉財鑫",
+          "votes": 1153
+        },
+        "4": {
+          "id": "council:65000:11:008",
+          "name": "黃瑞傳",
+          "votes": 410
+        },
+        "1": {
+          "id": "council:65000:11:009",
+          "name": "郭書成",
+          "votes": 13317
+        }
+      },
+      "official_rows": 170,
+      "new_rows": 170,
+      "district_original_stats": {
+        "valid_votes": 134055,
+        "invalid_votes": 2269,
+        "ballots_cast": 136324,
+        "issued_not_cast": 32,
+        "issued_ballots": 136356,
+        "unused_ballots": 79730,
+        "registered_voters": 216086
+      }
+    }
+  },
+  "scope_note": "Original regional ballot village labels, not venue addresses or final neighborhood geometry.",
+  "source_review": {
+    "cec": "record; local official Table 3 and Table 4 reconciled",
+    "nccu": "unchecked for this fine grain",
+    "taiwanvotes": "unchecked for this fine grain"
+  }
+}
