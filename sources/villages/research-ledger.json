@@ -8,7 +8,7 @@
       "owner": "Work / Codex",
       "claimedAt": "2026-12-12T00:50:00+08:00",
       "scope": "村里模型、村里独立审计、2024/2020/2016领导人及2024四种民代票、图鉴和观察入口",
-      "state": "local_acceptance_passed_pending_ci",
+      "state": "merged_deployed_live_verified",
       "conflictAvoidance": "独立 sources/villages 与 assets/village-elections 路径；不修改定期/补选候选人票表及原研究台账。",
       "datasets": 7,
       "sourceUnits": 54402,
@@ -34,16 +34,24 @@
         }
       },
       "remaining": [
-        "2026/2022/2018/2014地方村里票表",
         "历史当届边界及区划关系",
         "逐村三源独立核验",
         "未匹配与合并统计原始单元",
-        "CI与Pages部署"
+        "更多地方选举与补选目录"
       ],
       "validation": {
         "node": "1369 passed",
         "villageBrowser": "5 passed; Chromium desktop/mobile",
         "artifacts": "docs/audits/village-20261212/"
+      },
+      "publication": {
+        "pr": 684,
+        "head": "6adfd3cb130b8771d57d7df00e976095c1ea5264",
+        "merge": "db2dc78dd2a1dbfc3faea6e3165a8152e16aa87f",
+        "pagesRun": 48906317855,
+        "pages": "success",
+        "liveBrowser": "5 passed",
+        "ci": "all success including release-ready and visual"
       }
     },
     {
@@ -52,7 +60,7 @@
       "owner": "主 Chat / Codex",
       "claimedAt": "2026-12-12",
       "scope": "2022县市长22县市村里原始票表，含12月18日嘉义市重行选举与193所原始村里字段映射；不新增村里长选举",
-      "state": "local_acceptance_passed_pending_ci",
+      "state": "merged_deployed_live_verified",
       "sourceUnits": 7735,
       "candidateVoteCells": 31216,
       "explicitStationMappings": 193,
@@ -84,8 +92,16 @@
         "artifacts": "docs/audits/village-local-2022/"
       },
       "publication": {
-        "firstBatchPR": "https://github.com/AlexWei2048/taiwan-map-painter/pull/684",
-        "status": "pending_CI_and_merge"
+        "pr": 686,
+        "head": "478f867cc3d22d62dc3f367bfcd5ab4b8e71ccf7",
+        "merge": "9673e2e7bc0add732b3380724397446c496a07c5",
+        "ciRegressionRun": 48906407522,
+        "ciVisualRun": 48906407517,
+        "ci": "all success",
+        "liveManifest": "8 datasets including 2022-mayor-regional",
+        "liveBrowser": "2022 Chiayi December date/source/CSV scenario passed",
+        "pagesRun": 48923389051,
+        "pages": "success"
       },
       "remaining": [
         "当届准确边界及跨年关系",
@@ -93,6 +109,60 @@
         "独立第三源逐村核验",
         "2022议员/乡镇市区长及2026地方村里资料"
       ]
+    },
+    {
+      "id": "village-2026-mayor-intake-20261212",
+      "branch": "feat/village-2026-mayor-intake-20261212",
+      "owner": "主 Chat / Codex",
+      "claimedAt": "2026-12-12",
+      "scope": "审核蛋卷 PR 670 金门县长及 673 新北市长；保留原始村里、正式所别映射、原件无编码不推填；仅此两县市，不重复研究其他票种；按用户最新要求优先完成图鉴村里三级标注、范围联动与避让",
+      "state": "local_acceptance_passed_pending_ci",
+      "evidencePRs": [
+        670,
+        673
+      ],
+      "originalHashesVerified": true,
+      "reconciliation": "原件复算已通过：新北1039里29区90候选及120投票统计；金门101所37村里49候选及28投票统计",
+      "geography": "2026-07-01 新北新增7里及8个里界调整公告纳入证据；不假定参考图为准确选举日边界",
+      "sourceUnits": 1076,
+      "candidateVoteCells": 3376,
+      "parentChecks": 287,
+      "explicitStationMappings": 101,
+      "officialVillageCodesMissing": 1076,
+      "internalTownKeys": 35,
+      "validation": {
+        "node": "1373 passed",
+        "pythonSource": "5 passed",
+        "official2026Contract": "7 passed",
+        "villageBrowser": "8 passed; final scope scenario rechecked: desktop22 county labels, no overlaps, max6 leaders, linked ranges, drilldown/return, mobile and SVG export",
+        "artifacts": "docs/audits/village-local-2026/"
+      },
+      "sourceReview": {
+        "cec": {
+          "status": "record",
+          "delivery": "official_original",
+          "evidence": "reports/village-2026-mayor-intake.json"
+        },
+        "nccu": {
+          "status": "unchecked"
+        },
+        "taiwanvotes": {
+          "status": "unchecked"
+        },
+        "adjudication": {
+          "reviewer": "主 Chat / Codex",
+          "date": "2026-12-12",
+          "reason": "主管机关当届原件逐行与全部上级闭合；金门所别对应由同届公告和选举人数表互验；不以同源主库算独立三源一致。"
+        }
+      },
+      "remaining": [
+        "其他20县市及其他类别",
+        "1076村里与35乡镇正式编码",
+        "3个参考地图异字匹配",
+        "当届准确边界和共同地理范围",
+        "独立三源逐村核验"
+      ],
+      "latestUserScope": "全台仅县市名；单县市仅乡镇名；单乡镇才村里名；范围菜单联动，保持美观和少量引线"
     }
   ]
 }

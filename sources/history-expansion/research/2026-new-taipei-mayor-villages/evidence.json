@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 1,
+  "scope_id": "research:village:regular:2026:新北市:mayor",
+  "review_state": "pending_main_review",
+  "base_main": "d171abc65ddc3a3fe0cb1d971a6dc190b9a6c110",
+  "year": 2026,
+  "date": "2026-11-28",
+  "nature": "regular",
+  "office": "mayor",
+  "electorate": "regional",
+  "county": "新北市",
+  "contest_id": "mayor:65000",
+  "prior_village_data": null,
+  "raw_csv": "villages.csv",
+  "sources": [
+    {
+      "id": "ntpcec-original-table-4-1",
+      "publisher": "新北市選舉委員會",
+      "landing": "https://web.cec.gov.tw/tpcec/article/66417",
+      "url": "https://web.cec.gov.tw/api/file/42a69eb4-8ea0-45c1-a0d3-46a7738b7747.pdf",
+      "sha256": "fef62eb9b31db940b6957a047493c1f3918f0e9509de0f511f46a969b0b294ee",
+      "pdf_pages": [
+        1,
+        39
+      ],
+      "table": "縣表4-1"
+    },
+    {
+      "id": "ntpc-2026-borough-reorganization",
+      "url": "https://web.law.ntpc.gov.tw/Scripts/PrintFLAWDOC03.aspx?ecase=%E6%96%B0%E5%8C%97%E5%BA%9C%E6%B0%91%E8%A1%8C&ecode=D00200&eno=1142385216&rtype=E",
+      "locator": "新北府民行字第1142385216號；市府公報114年冬字第11期第13頁",
+      "effective": "2026-07-01"
+    },
+    {
+      "id": "ntpc-current-village-map-index",
+      "url": "https://data.ntpc.gov.tw/datasets/8bbd1aca-752c-4df0-b515-1cfd88b36274",
+      "note": "发布页列1039笔，为里数旁证，不作投票日多边形核定"
+    }
+  ],
+  "source_review": {
+    "nccu": {
+      "state": "unchecked",
+      "note": "公开检索未取得当届村里票表，不等于确认无记录"
+    },
+    "taiwanvotes": {
+      "state": "unchecked",
+      "url": "https://taiwanvotes.tw/upcoming/?county=%E6%96%B0%E5%8C%97%E5%B8%82",
+      "note": "可见市级结果，未核对同口径村里票"
+    },
+    "cec": {
+      "state": "record",
+      "evidence_ids": [
+        "ntpcec-original-table-4-1"
+      ]
+    },
+    "adjudication": {
+      "date": "2026-12-11",
+      "reviewer": "蛋卷",
+      "basis": "使用主管选委会原印村里票表；区级小计逐项闭合，全体区/市与主库一致。内部加总不是三方独立核验。"
+    }
+  },
+  "geography_evidence": {
+    "district_village_identity": "原印市、区、里复合键，不用跨区同名或旧边界合并",
+    "new_villages": {
+      "林口區": {
+        "新林里": [
+          "南勢里"
+        ],
+        "力行里": [
+          "南勢里"
+        ],
+        "頭湖里": [
+          "湖南里"
+        ],
+        "文湖里": [
+          "湖南里"
+        ]
+      },
+      "淡水區": {
+        "新崁里": [
+          "崁頂里"
+        ],
+        "新市里": [
+          "崁頂里"
+        ]
+      },
+      "五股區": {
+        "芳洲里": [
+          "成泰里",
+          "成功里"
+        ]
+      }
+    },
+    "boundary_adjustments_named": {
+      "板橋區": [
+        [
+          "懷翠里",
+          "福翠里"
+        ]
+      ],
+      "三重區": [
+        [
+          "五谷里",
+          "德厚里"
+        ]
+      ],
+      "淡水區": [
+        [
+          "沙崙里",
+          "油車里"
+        ],
+        [
+          "新市里",
+          "新春里"
+        ]
+      ]
+    },
+    "literal_name_note": "坪林區石𥕢里按表4-1第33页原字，不按检索别字替换或漏读。",
+    "not_in_scope": "未交多边形、逐所映射、历年票回分。"
+  },
+  "summary": {
+    "rows": 1039,
+    "districts": 29,
+    "candidate_cells": 3117,
+    "turnout_cells": 4156,
+    "matched_main_candidate_totals": 90,
+    "matched_main_turnout_totals": 120,
+    "candidates": {
+      "3": {
+        "name": "李四川",
+        "candidate_id": "mayor:65000:001",
+        "city_votes": 1120555
+      },
+      "1": {
+        "name": "苏巧慧",
+        "candidate_id": "mayor:65000:002",
+        "city_votes": 1055630
+      },
+      "2": {
+        "name": "苏辉湟",
+        "candidate_id": "mayor:65000:003",
+        "city_votes": 11833
+      }
+    },
+    "city": {
+      "votes_1": 1055630,
+      "votes_2": 11833,
+      "votes_3": 1120555,
+      "valid_votes": 2188018,
+      "invalid_votes": 20638,
+      "ballots_cast": 2208656,
+      "issued_not_cast": 135,
+      "issued_ballots": 2208791,
+      "unused_ballots": 1225834,
+      "registered_voters": 3434625
+    },
+    "district_village_counts": {
+      "石門區": 9,
+      "三芝區": 13,
+      "淡水區": 44,
+      "八里區": 10,
+      "林口區": 21,
+      "五股區": 21,
+      "泰山區": 17,
+      "新莊區": 84,
+      "蘆洲區": 38,
+      "三重區": 119,
+      "板橋區": 126,
+      "中和區": 93,
+      "永和區": 62,
+      "樹林區": 42,
+      "鶯歌區": 20,
+      "土城區": 47,
+      "三峽區": 28,
+      "新店區": 69,
+      "深坑區": 8,
+      "石碇區": 12,
+      "坪林區": 7,
+      "烏來區": 5,
+      "平溪區": 12,
+      "瑞芳區": 34,
+      "雙溪區": 12,
+      "貢寮區": 11,
+      "金山區": 15,
+      "萬里區": 10,
+      "汐止區": 50
+    }
+  }
+}
