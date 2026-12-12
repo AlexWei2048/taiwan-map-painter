@@ -1,0 +1,10 @@
+{
+ "taskId":"village-scope:mayor:2026:苗栗县",
+ "scope":"2026-11-28苗栗县长选举18乡镇、508所及两名候选人逐所得票",
+ "status":"research_ready_for_review",
+ "sourceReview":{"cec":{"state":"record","evidence":"source-manifest.json","position":"候選人得票數逐所及乡镇县级表"},"nccu":{"state":"unchecked","scope":"逐所同届票种"},"taiwanvotes":{"state":"unchecked","scope":"逐所同届票种"}},
+ "newFields":["votes","vote_percent_raw"],
+ "priorPRs":[692,731],
+ "notClaimed":["village_returns","village_eligibility_scope","historical_boundaries","three_source_verification"],
+ "next":"2026苗栗18场乡镇市长逐所得票；另核11月13日设所修正原件以确认当届村里对应，不从地址推断。"
+}
