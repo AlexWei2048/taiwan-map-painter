@@ -170,3 +170,29 @@ test('Village map and exported legend use identical shared discrete bands',{time
  assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth),320);
  await p.screenshot({path:'artifacts/village-browser/shared-band-legend-mobile.png',fullPage:true});
 });
+
+test('Village scope navigation, keyboard map movement and rerendered controls remain accessible',{timeout:90000},async t=>{
+ const p=await page(t,route('president',2024,'台北市'));
+ assert.equal(await p.locator('#villageReturnAll').count(),0);
+ assert.equal(await p.locator('.village-scope-trail [aria-current]').innerText(),'台北市');
+ await p.selectOption('#historyCounty','village-town:63000010');
+ assert.equal(await p.locator('#villageReturnAll').count(),1);
+ const metric=p.locator('#villageMetric');await metric.focus();await metric.selectOption('share');
+ assert.equal(await p.evaluate(()=>document.activeElement.id),'villageMetric');
+ const g=p.locator('#villageMap'),base=await g.getAttribute('viewBox');
+ await g.focus();await p.keyboard.press('ArrowRight');assert.notEqual(await g.getAttribute('viewBox'),base);
+ await p.keyboard.press('Home');assert.equal(await g.getAttribute('viewBox'),base);
+ await p.keyboard.press('=');assert.notEqual(await g.getAttribute('viewBox'),base);
+ await p.keyboard.press('Home');assert.equal(await g.getAttribute('viewBox'),base);
+ const item=g.locator('path[data-unit]').first();assert.equal(await item.getAttribute('role'),'button');
+ await item.focus();await p.keyboard.press('Enter');
+ const dot=p.locator('#villageDetail .village-party-dot').first();
+ assert.ok((await dot.boundingBox()).width>=9);
+ const unit=await item.getAttribute('data-unit');
+ await p.selectOption('#villageUnitFilter',unit);
+ assert.equal(await p.locator('.village-scope-trail [aria-current]').count(),1);
+ assert.ok(await p.locator('.village-scope-trail [aria-current]').innerText());
+ await p.setViewportSize({width:390,height:844});
+ assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth),390);
+ await p.screenshot({path:'artifacts/village-browser/accessible-controls-mobile.png',fullPage:true});
+});
