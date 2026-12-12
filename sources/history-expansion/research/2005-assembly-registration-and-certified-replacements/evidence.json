@@ -1,0 +1,127 @@
+{
+  "status": "research_only",
+  "election_date": "2005-05-14",
+  "checked_on": "2026-12-05",
+  "sources": {
+    "bulletin": {
+      "url": "https://web.cec.gov.tw/api/file/72500233-eb30-47c6-a013-72cf3802b520.pdf",
+      "sha256": "22290956a88f166dbe15149cd7422d9eda279a4eddc2aa6fd2c31ce11bc11776",
+      "pdf_pages": [
+        2,
+        6,
+        7
+      ]
+    },
+    "county_april": {
+      "url": "https://web.cec.gov.tw/api/file/edbab336-1b4f-4093-8ea2-dcc2d72ad313.pdf",
+      "sha256": "4b9bf683d74d6bdfc763a6ffc61e0228d5f14ee10c0e094db81f9ee27ba6350b"
+    },
+    "central_345": {
+      "url": "https://web.cec.gov.tw/api/file/51c81eac-92f5-4ab6-8bd5-e76102724eb3.pdf#page=11",
+      "sha256": "3b9340c0293f9df6d65ba621b27bcffb1201dbacef4e9b29cfa04f998427c346",
+      "meeting_date": "2005-04-13"
+    },
+    "central_346": {
+      "url": "https://web.cec.gov.tw/api/file/9fa90602-f646-406f-b114-03ffb9a32784.pdf",
+      "sha256": "2145da763ed7fd8dcc2e764df06ee3642d1681ba930db6cc3350ad5221881c9e",
+      "meeting_date": "2005-05-20",
+      "pages": [
+        3,
+        8,
+        9
+      ]
+    }
+  },
+  "count_conflicts": [
+    {
+      "list_number": 4,
+      "county_count": 31,
+      "final_count": 30,
+      "removed_from_county_list": {
+        "name": "王志豐",
+        "county_rank": 13,
+        "final_rank": null
+      },
+      "basis": "CEC 346 meeting p3: removed before candidate announcement. Final bulletin p2 moves 劉啟志 up to 13 and ends at 30 張博雅."
+    },
+    {
+      "list_number": 11,
+      "county_count": 149,
+      "final_count": 150,
+      "omitted_by_county_document": {
+        "name": "陳福誠",
+        "final_rank": 71,
+        "county_rank": null,
+        "gender_as_printed": "男"
+      },
+      "basis": "CEC 345 final decision p11 confirms eligibility, notwithstanding adverse proposal in the same minutes. Final bulletin p6 prints rank71; p7 ends at rank150 許信良. This is not a full visual transcription of the list."
+    }
+  ],
+  "gazette_list_11_observed_rows": [
+    {
+      "rank": 69,
+      "name": "郭冠廷",
+      "pdf_page": 6
+    },
+    {
+      "rank": 70,
+      "name": "黃惠君",
+      "pdf_page": 6
+    },
+    {
+      "rank": 71,
+      "name": "陳福誠",
+      "pdf_page": 6
+    },
+    {
+      "rank": 72,
+      "name": "吳亮生",
+      "pdf_page": 6
+    },
+    {
+      "rank": 149,
+      "name": "郭中一",
+      "pdf_page": 7
+    },
+    {
+      "rank": 150,
+      "name": "許信良",
+      "pdf_page": 7
+    }
+  ],
+  "election_certification_replacements": [
+    {
+      "list_number": 3,
+      "out_name": "樂夢溪",
+      "out_nomination_rank": 3,
+      "in_name": "潘碧月",
+      "in_nomination_rank": 4,
+      "notice_date_to_cec": "2005-05-19",
+      "certification_date": "2005-05-20"
+    },
+    {
+      "list_number": 4,
+      "out_name": "朱星羽",
+      "out_nomination_rank": 2,
+      "in_name": "顏寬恆",
+      "in_nomination_rank": 3,
+      "notice_date_to_cec": "2005-05-17",
+      "certification_date": "2005-05-20"
+    }
+  ],
+  "name_variants": [
+    {
+      "list_number": 12,
+      "rank": 10,
+      "county_name": "高士峰",
+      "bulletin_name": "高士峯"
+    },
+    {
+      "list_number": 12,
+      "rank": 15,
+      "county_name": "王魏綢妹",
+      "bulletin_name": "王魏綱妹"
+    }
+  ],
+  "handling": "Full visual extraction of lists 3,4,12 only. Preserve registration ranks separately from winner announcement order and replacements; no separate election, no local seats, no person votes. Avoid copying identifiers or personal biographical fields from the bulletin or hearing."
+}
