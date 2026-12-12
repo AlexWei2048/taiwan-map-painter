@@ -1,0 +1,23 @@
+{
+  "legalNotice": {
+    "id": "壯鄉民字第1140005436號",
+    "issuedOn": "2025-05-01",
+    "effectiveOn": "2025-12-01",
+    "issuer": "宜蘭縣壯圍鄉公所",
+    "url": "https://ca.hl.gov.tw/Upload/202510280957060707701.pdf#page=1",
+    "sha256": "a3b66f9e9f483698ae17ee2467eefd72ad1a69618b742c02b185fb4c730a1ce9"
+  },
+  "townCode": "10002060",
+  "splits": [
+    {"from":{"name":"忠孝村","nlscCode":"10002060008"},"to":[{"name":"壯六村","nlscCode":"10002060015"},{"name":"順和村","nlscCode":"10002060016"}],"oldUnitCeases":true},
+    {"from":{"name":"美城村","nlscCode":"10002060011"},"to":[{"name":"美城村","nlscCode":"10002060011"},{"name":"美間村","nlscCode":"10002060017"}],"oldUnitCeases":false,"retainedCodeDoesNotMeanSameBoundary":true}
+  ],
+  "partialTransfers": [
+    {"from":"復興村","to":"壯六村","legalNoticeItem":"二（一）"},
+    {"from":"過嶺村","to":"順和村","legalNoticeItem":"二（二）"},
+    {"from":"功勞村","to":"順和村","legalNoticeItem":"二（三）"},
+    {"from":"古亭村","to":"美城村","legalNoticeItem":"二（四）"}
+  ],
+  "geometryStatus": "official_diagrams_only_not_vector_verified",
+  "comparability": "no automatic linking or vote allocation"
+}
