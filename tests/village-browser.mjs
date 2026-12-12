@@ -101,12 +101,12 @@ test('Village coverage links the actual date, archived units and separate by-ele
  const p=await page(t,route('mayor',2026,'金门县'),{width:390,height:844});
  assert.equal(await p.locator('#villageWorkspace').getByRole('button',{name:'数据完整度',exact:true}).count(),1);
  assert.equal(await p.locator('#villageResultsSection #villageCoverageOpen').count(),1);
- await p.click('#villageCoverageOpen');await p.locator('.village-audit-table tbody button').first().waitFor();
+ await p.click('#villageCoverageOpen');await p.locator('#historyCoverageMatrix tbody button').first().waitFor();
  assert.equal(await p.inputValue('#villageAuditYear'),'2026');
  await p.fill('#coverageCountyFilter','金门');
  await p.selectOption('#villageAuditDimension','mapping');
  await p.selectOption('#coverageStatusFilter','partial_verified');
- await p.locator('.village-audit-table tbody button').click();
+ await p.locator('#historyCoverageMatrix tbody button').click();
  await p.fill('#villageAuditSearch','东门里');await p.locator('.audit-unit-list summary').click();
  await p.locator('.audit-unit-list details[open] p').first().waitFor();
  assert.match(await p.innerText('.audit-unit-list'),/0001、0002、0003、0004/);
@@ -114,8 +114,8 @@ test('Village coverage links the actual date, archived units and separate by-ele
  await p.fill('#coverageCountyFilter','');
  await p.selectOption('#historyCoverageOffice','provincial-council');
  await p.selectOption('#coverageStatusFilter','');
- assert.ok(await p.locator('.village-audit-table tbody button').count()>=2);
- await p.selectOption('#coverageLayer','core');assert.equal(await p.locator('#villageAuditYear').isVisible(),false);
+ await p.waitForFunction(()=>document.querySelectorAll('#historyCoverageMatrix tbody button').length>=2);
+ assert.equal(await p.locator('#coverageLayer').count(),0);assert.equal(await p.locator('#villageAuditYear').isVisible(),true);
 });
 test('Mobile map shortcuts and numeric key stay visible with a small viewport',async t=>{
  const p=await page(t,route('president',2024,'台北市'),{width:390,height:844});
@@ -290,23 +290,28 @@ test('Village offshore titles sit inside centered frames below every island, inc
  await map.locator('[data-scope-id="连江县"]').click();await p.waitForFunction(()=>document.querySelector('#villageMap')?.dataset.labelTier==='town');
  assert.equal(await map.locator('[data-label-tier=town]').count(),4);
 });
-test('Village coverage matrix keeps scoped ballot buttons and county and town audits distinct',{timeout:90000},async t=>{
+test('Village coverage uses one shared matrix with core findings, town checks and separate ballot evidence',{timeout:90000},async t=>{
  const p=await page(t,route('president',2024,'连江县'));await p.click('#villageCoverageOpen');
- await p.locator('.village-audit-table button').first().waitFor();
- assert.deepEqual(await p.locator('#coverageLayer option').allTextContents(),['县市层级','乡镇市区层级','村里层级统计']);
+ const matrix=p.locator('#historyCoverageMatrix'),detail=p.locator('#historyCoverageDetail');
+ await matrix.locator('button').first().waitFor();
+ assert.equal(await p.locator('#coverageLayer').count(),0);
+ assert.equal(await p.locator('#historyCoverageDialog table.coverage-matrix').count(),1);
  await p.selectOption('#villageAuditYear','');
- const matrix=p.locator('#historyCoverageMatrix');
  assert.equal(await matrix.locator('thead th').count(),9);
  await p.fill('#coverageCountyFilter','马祖');
  assert.equal(await matrix.locator('tbody tr').count(),1);
- await matrix.locator('[data-scope-id="2024-president-regional:09007"]').click();
+ await matrix.locator('button').last().click();
  await p.locator('#villageAuditSearch').waitFor();
- assert.match(await p.locator('#historyCoverageDetail').innerText(),/单村里参考匹配 1，整组显示 8，已核当届边界 0/);
- await p.selectOption('#historyCoverageOffice','legislative');await p.selectOption('#villageAuditYear','2024');
- assert.equal(await matrix.locator('[data-scope-id^="2024-legislative-"]').count(),4);
- assert.equal(await matrix.locator('[data-coverage-status="na"]').count(),1,'1989 joint constituency separately marked inapplicable');
- await p.selectOption('#historyCoverageOffice','president');await p.selectOption('#coverageLayer','town');
- await matrix.locator('button').last().click();assert.match(await p.locator('#historyCoverageDetail').innerText(),/分乡镇市区候选人得票明细/);
- await p.selectOption('#coverageLayer','core');await matrix.locator('button').last().click();
- assert.match(await p.locator('#historyCoverageDetail').innerText(),/数据收录完整度/);
+ const text=await detail.innerText();
+ assert.match(text,/单村里参考匹配 1，整组显示 8，已核当届边界 0/);
+ assert.match(text,/分乡镇市区候选人得票明细/);
+ assert.match(text,/数据收录完整度/);
+ await p.selectOption('#historyCoverageOffice','legislative');
+ await matrix.locator('button').first().waitFor({timeout:60000});await p.selectOption('#villageAuditYear','2024');
+ await matrix.locator('button').first().click();
+ const choices=detail.locator('.audit-choices select');
+ assert.equal(await choices.locator('option[value^="2024-legislative-"]').count(),4);
+ await choices.selectOption('2024-legislative-party:09007');
+ await p.locator('#villageAuditSearch').waitFor();
+ assert.match(await detail.locator('.audit-integrated h5').innerText(),/不分区政党票/);
 });
