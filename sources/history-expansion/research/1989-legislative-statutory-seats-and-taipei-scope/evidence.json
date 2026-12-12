@@ -1,0 +1,90 @@
+{
+  "status": "research_only",
+  "date": "1989-12-02",
+  "checked_on": "2026-12-05",
+  "sources": {
+    "gazette": {
+      "url": "https://www.president.gov.tw/Page/294/37039",
+      "issue": 5054,
+      "gazette_date": "1989-02-24",
+      "order_date": "1989-02-23",
+      "locators": ["第3條", "第7條", "第10條", "第14條", "附表四", "附表五"]
+    },
+    "quota_notice_transcription": {
+      "url": "https://cpsr.brubecker.com/?volume=17",
+      "author": "張世賢",
+      "article": "競選經費公費補助之研究",
+      "volume": 17,
+      "printed_page": 116,
+      "pdf_page": 30,
+      "table": 6,
+      "original_notice_date": "1989-09-20",
+      "original_notice_ref": "78中選一字第25990號",
+      "evidence_type": "contemporaneous scholarly transcription; original CEC notice not obtained"
+    },
+    "taipei": {
+      "url": "https://www-ws.gov.taipei/001/Upload/public/Attachment/17414323280.pdf#page=12",
+      "title": "大安區志卷三：政事篇",
+      "pdf_page": 12,
+      "printed_page": 116,
+      "sha256": "3b04e3cb380fb15a02e1c4d78098bb2d43ff8bdbc6f35426aa99d8f5206740d5",
+      "evidence_type": "municipal gazetteer, election notice and outcome summary"
+    },
+    "kinmen": {
+      "url": "https://cabkc.kinmen.gov.tw/uploads/files/202304/ddcac480-e969-4887-89bb-91898049b65e.pdf#page=106",
+      "title": "金門縣志卷二：大事志",
+      "pdf_page": 106,
+      "printed_page": 312,
+      "sha256": "c5fb8171b136cf0e83a63a8c0f5b862eb0cc18b9ed34ea85e88add848e72de59",
+      "evidence_type": "county gazetteer, December 2 entry read on page image"
+    },
+    "kinmen_previous_term": {
+      "url": "https://cabkc.kinmen.gov.tw/uploads/files/202304/4afadd7b-a30a-4270-9ebc-63fab7403a88.pdf#page=94",
+      "title": "金門縣志上卷：政事志",
+      "pdf_page": 94,
+      "printed_page": 134,
+      "sha256": "aa603202c1fd1ad5db200621479600e4a4890bd8f9f99e5390ff2e40bc10616c"
+    }
+  },
+  "statutory_seats": {
+    "regional_province_and_city_groups": {"臺灣省": 58, "臺北市": 12, "高雄市": 8, "福建省": 1},
+    "direct_minority": {"平地山胞選舉區": 2, "山地山胞選舉區": 2},
+    "occupational_not_geographic": {"農民團體": 5, "漁民團體": 2, "勞工團體": 5, "工業團體": 2, "商業團體": 2, "教育團體": 2},
+    "overseas_separate_selection": 29,
+    "direct_ballot_seats": 101,
+    "this_cycle_total": 130,
+    "future_full_increment_not_this_cycle": 150
+  },
+  "women_reserved_quota": {
+    "law_province_city_group_totals": {"臺灣省": 5, "臺北市": 1, "高雄市": 1, "福建省": 0},
+    "contemporary_transcription_application": {
+      "臺灣省": 5, "臺北市（北）": 1, "臺北市（南）": 1, "高雄市（北）": 1, "高雄市（南）": 1
+    },
+    "transcription_total": 9,
+    "field_handling": "Separate statutory group arithmetic from reported implementation. Do not import journal values as district-level certified or distribute Taiwan province five among its 21 districts. No count from names or apparent winners. Obtain original CEC notice and verify column/office attribution; determine application, not just law."
+  },
+  "taipei_historical_scope_and_winners": [
+    {
+      "district": "臺北市第一選舉區",
+      "seats": 6,
+      "historic_admin_districts": ["士林區", "北投區", "大同區", "松山區", "內湖區", "南港區"],
+      "winners_as_listed": ["趙少康", "陳水扁", "謝長廷", "周荃", "趙振鵬", "丁守中"]
+    },
+    {
+      "district": "臺北市第二選舉區",
+      "seats": 6,
+      "historic_admin_districts": ["中山區", "建成區", "延平區", "大安區", "城中區", "龍山區", "古亭區", "雙園區", "景美區", "木柵區"],
+      "winners_as_listed": ["郁慕明", "洪冬桂", "林鈺祥", "張志民", "葉菊蘭", "林正杰"]
+    }
+  ],
+  "fujian_regional_single_shared_constituency": {
+    "district": "福建省選舉區",
+    "legal_scope_historical_counties": ["金門縣", "連江縣"],
+    "seats": 1,
+    "women_reserved_seats_under_article_10": 0,
+    "winner": "黃武仁",
+    "whole_constituency_votes": 10736,
+    "incumbent_at_election": true,
+    "evidence_note": "County gazetteer explicitly says the winner was reelected in this same constituency; the administrative gazetteer's 1986 election entry corroborates his prior election. The 10,736 figure is not Kinmen-only. No inference of other candidates' incumbency, nomination, county results or gender."
+  }
+}
