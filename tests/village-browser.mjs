@@ -255,6 +255,22 @@ test('Village boundary appearance and complete township label or index coverage 
  assert.deepEqual(await coverage(),[]);
  assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth),390);
 });
+test('Cijin township view identifies every mapped village by name or index',{timeout:90000},async t=>{
+ const p=await page(t,route('president',2024,'高雄市'));
+ const code=await p.evaluate(()=>HistoryVillages.getData().units.find(u=>u.town==='旗津区').townCode);
+ await p.selectOption('#villageTownFilter',code);
+ await p.waitForFunction(()=>document.querySelector('#villageMap')?.dataset.labelTier==='village');
+ assert.equal(await p.locator('#villageMap path[data-unit]').count(),13);
+ const check=()=>p.evaluate(()=>{const expected=[...document.querySelectorAll('#villageMap path[data-unit]')].map(n=>n.dataset.unit),shown=new Set([...document.querySelectorAll('#villageMap [data-scope-id]')].map(n=>n.dataset.scopeId));for(const n of document.querySelectorAll('[data-village-index-key]'))shown.add(n.dataset.villageIndexKey);return expected.filter(id=>!shown.has(id))});
+ assert.deepEqual(await check(),[]);
+ assert.ok(await p.locator('#villageAppearance').isVisible());
+ const legend=await p.locator('.village-legend-card').innerText();
+ assert.match(legend,/赖清德|侯友宜/);assert.match(legend,/村里领先/);
+ if(await p.locator('.village-admin-index').isVisible())assert.match(await p.evaluate(()=>HistoryVillages.preparedSvg()),/行政区索引/);
+ await p.setViewportSize({width:390,height:844});
+ await p.waitForFunction(()=>document.querySelector('#villageMap').getBoundingClientRect().width<390);
+ assert.deepEqual(await check(),[]);
+});
 test('Village historical snapshot is selected by actual polling date and used for map and export',{timeout:90000},async t=>{
  const p=await page(t,route('president',2024,'高雄市'));
  await p.locator('.village-source-info summary').click();
