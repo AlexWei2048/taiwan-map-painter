@@ -1,0 +1,22 @@
+{
+  "taskId": "village-scope:township:2026:花莲县",
+  "relatedCoreTaskId": "6b7d30c47656893b5be6ee11",
+  "claim": "2026-11-28 花莲县13场乡镇市长候选人逐所得票；不含县长、议员、村里长或其他票种",
+  "electionDate": "2026-11-28",
+  "countyCode": "10015",
+  "office": "township",
+  "ballot": "regional",
+  "status": "research_ready_for_review",
+  "sourceReview": {
+    "cec": {"state": "record", "evidence": "source-manifest.json", "position": "逐所候選人得票數原表（HTML 表体）"},
+    "nccu": {"state": "unchecked", "scope": "当届逐所候选人得票"},
+    "taiwanvotes": {"state": "unchecked", "scope": "当届逐所候选人得票"},
+    "reason": "原始计票逐所页面明列号次及票数；与按乡镇汇总的既有票数和中选会逐所统计闭合，未确认独立三源一致。"
+  },
+  "newFields": ["votes", "vote_percent_raw"],
+  "existingTotalsUsedForComparisonOnly": true,
+  "statisticsResearchPR": 722,
+  "generalAssignmentResearchPR": 693,
+  "notClaimed": ["village_results", "ballot_specific_mapping", "historical_boundaries", "independent_three_source_verification"],
+  "next": "核查现有PR后处理2026花莲区域议员四选区，再看平地及山地议员的逐所票表；寻找确切当届票种映射证据。"
+}
