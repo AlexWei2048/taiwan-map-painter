@@ -180,6 +180,9 @@ test('Village detail and result list share election marks, exports identify offi
 
 test('Village map and exported legend use identical shared discrete bands',{timeout:90000},async t=>{
  const p=await page(t,route('president',2024,'台北市'));
+ const solid=await p.locator('.village-legend-card').innerText();
+ assert.match(solid,/赖清德|侯友宜|柯文哲/);
+ assert.match(solid,/村里领先/);
  for(const metric of ['share','votes','turnout','validRate']){
   await p.selectOption('#villageMetric',metric);
   await p.locator('.village-band-scale [data-band]').first().waitFor();
