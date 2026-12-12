@@ -1,0 +1,20 @@
+{
+  "researchId": "2026-lienchiang-three-ballot-precinct-returns",
+  "baseMain": "f20e7a9fd2d04b1a1c3d7c013cb5a3001f5cbd78",
+  "electionDate": "2026-11-28",
+  "countyCode": "09007",
+  "state": "submitted_for_review",
+  "taskIds": ["village-scope:mayor:2026:连江县", "village-scope:council:2026:连江县", "village-scope:township:2026:连江县"],
+  "taskDisposition": "Returns and statistics evidence only; do not close roster, boundary, or mapping work.",
+  "scope": "連江縣 four townships, county mayor, four regional council districts, four township chief contests; twelve stations per ballot family",
+  "newStationRecords": 36,
+  "newStationCandidateVoteCells": 98,
+  "newStationCoreStatisticFields": 144,
+  "supplementalTownOrDistrictGenderSplitFields": 24,
+  "sourceFiles": 72,
+  "originalArchiveSha256": "73f2378dacefe3f4b78d77ec0fd11fdb3e4d92ab858453852330f411f9c79b90",
+  "officialSources": ["https://vote.cec.gov.tw/2026-local/zh-TW/indexP.html", "https://web.cec.gov.tw/lcec/article/66262"],
+  "sourceIndependence": "Separate official counting and signed pre-election documents, not three independent databases. NCCU and TaiwanVotes not queried for these exact precinct fields this round.",
+  "deduplication": "#694 provides precinct jurisdiction only. Existing main county and town subtotals are cross-check evidence, not new rows.",
+  "remainingGaps": ["Explicit ballot-specific village labels in final returns", "Dated village boundaries", "Independent external exact-scope vote source"]
+}
