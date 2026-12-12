@@ -125,4 +125,7 @@ def main():
   report=build(args.year,kind,args.refresh);manifest['datasets']=[r for r in manifest['datasets'] if r['id']!=report['id']]+[report];save(manifest_path,manifest)
  manifest['nature']='regular';manifest['byElectionCoverage']='not_yet_catalogued'
  manifest['datasets'].sort(key=lambda r:(-r['year'],r['office'],r['ballot']));save(manifest_path,manifest)
+ if (ROOT/'reports/village-precinct-intake.json').exists():
+  from build_precinct_returns import main as rebuild_precincts
+  rebuild_precincts()
 if __name__=='__main__':main()

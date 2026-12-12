@@ -1,6 +1,8 @@
 #!/usr/bin/env node
 const fs=require('node:fs'),path=require('node:path'),C=require('../history-village-core.js');
 const root=path.resolve(__dirname,'..'),read=p=>JSON.parse(fs.readFileSync(path.join(root,p),'utf8')),save=(p,x,compact=false)=>fs.writeFileSync(path.join(root,p),JSON.stringify(x,null,compact?0:2)+'\n');
+const {attachPrecincts}=require('./village-precinct-audit.cjs');
+const intake=read('reports/village-precinct-intake.json');
 const V=require('./village-evaluation.cjs'),recorded=[];
 const reviews=read('sources/villages/accepted-scope-reviews.json').scopes;
 const m=read('assets/village-elections/manifest.json'),registry=read('assets/village-geography.json'),geometryCache=new Map();
@@ -8,11 +10,21 @@ function readGeometry(plan){return plan.files.flatMap(file=>{if(!geometryCache.h
 // Share the exact same reference matching contract as the browser.
 const report={schemaVersion:1,scope:'supplemental_village_only',nature:'regular',byElectionCoverage:'not_yet_catalogued',policy:'不改变原县市/乡镇/选区核心完整度；参考匹配不计当届边界完整；应有数量未知时不计100%。',datasets:[],errors:[]},tasks=[];
 for(const d of m.datasets){const total={dataset:d.id,year:d.year,office:d.office,ballot:d.ballot,expectedVillageCount:null,sourceUnits:0,individualVillages:0,combinedUnits:0,unresolvedUnits:0,candidateVoteCells:0,referenceMatched:0,exactBoundaryCount:0,independentVerified:0,crossYearComparable:0,officialVillageCodeMissing:0,explicitStationMappings:0,counties:[],issues:[]};
- for(const entry of d.counties){const start=tasks.length;
+ const layers=new Map();
+ for(const entry of d.counties){
+  const p=entry.precinctFile||d.precinctFile;
+  if(p&&!layers.has(p)){
+   const layer=read(p),n=d.counties.filter(c=>(c.precinctFile||d.precinctFile)===p).reduce((sum,c)=>sum+c.units,0);
+   if(Object.keys(layer.byUnit).length!==n)throw Error('投开票所统计单元数不符 '+d.id);
+   layers.set(p,layer);
+  }
+ }
+ for(const entry of d.counties){const start=tasks.length,precinctFile=entry.precinctFile||d.precinctFile,layer=layers.get(precinctFile);
   const base={id:d.id+':'+entry.code,year:d.year,office:d.office,ballot:d.ballot};
   let s;
   try{
    s=read(entry.file);
+   if(layer)attachPrecincts(d,s,layer,intake.datasets.find(r=>r.file===precinctFile).counties[entry.code]);
    if(s.countyCode!==entry.code||s.county!==entry.name||s.office!==d.office||s.year!==d.year||s.ballot!==d.ballot||s.units.length!==entry.units)throw Error('目录或数量不符');
   }catch(e){
    report.errors.push({file:entry.file,state:'error',error:e.message});
@@ -23,14 +35,14 @@ for(const d of m.datasets){const total={dataset:d.id,year:d.year,office:d.office
   const errors=C.validate(s);if(errors.length)report.errors.push({file:entry.file,errors});const county={county:s.county,countyCode:entry.code,geometryVersion:plan.version,geometryDate:plan.date,geometryStatus:plan.status,towns:[]},groups=new Map(),counts=new Map();for(const u of s.units){const k=[u.county,u.town,u.name].join('|');counts.set(k,(counts.get(k)||0)+1)}
   for(const u of s.units){if(!groups.has(u.townCode))groups.set(u.townCode,[]);groups.get(u.townCode).push(u)}
   for(const [townCode,units] of groups){const town={townCode,town:units[0].town,sourceUnits:units.length,individualVillages:units.filter(u=>u.unitType==='village').length,combinedUnits:units.filter(u=>u.unitType==='combined').length,unresolvedUnits:units.filter(u=>u.unitType==='unresolved').length,referenceMatched:0,officialVillageCodeMissing:units.filter(u=>!u.sourceCode).length,explicitStationMappings:units.reduce((n,u)=>n+(u.stationIds?.length||0),0),candidateVoteCells:units.reduce((n,u)=>n+u.votes.length,0),expectedVillageCount:null,exactBoundaryCount:0,independentVerification:'pending',crossYearComparability:'unverified'};
-   for(const u of units){if(!u.sourceCode)total.issues.push({county:s.county,town:u.town,unitId:u.id,name:u.name,sourceCode:null,unitType:u.unitType,fields:['official_village_code'],reason:'original table has explicit village names but no official village code; not inferred from names or reference geometry'});const k=[u.county,u.town,u.name].join('|'),match=matches.has(u.id);if(match)town.referenceMatched++;else total.issues.push({county:s.county,town:u.town,unitId:u.id,name:u.name,sourceCode:u.sourceCode,unitType:u.unitType,fields:u.unitType==='village'?['reference_geometry_match']:u.unitType==='unresolved'?['shared_village_partial_return','historical_geometry']:['unsplit_combined_source_unit','historical_geometry'],reason:plan.status==='read_failure'?'selected geometry could not be read':counts.get(k)>1?'same village appears in multiple source electoral districts; no whole-village assignment':u.unitType==='combined'?'original combined statistics preserved without allocation':u.unitType==='unresolved'?'single line also present in merged scope, no whole-village assignment':'reference matching absent or ambiguous'});}
+   for(const u of units){if(!u.sourceCode)total.issues.push({county:s.county,town:u.town,unitId:u.id,name:u.name,sourceCode:null,unitType:u.unitType,fields:['official_village_code'],reason:'original table has explicit village names but no official village code; not inferred from names or reference geometry'});const k=[u.county,u.town,u.name].join('|'),match=matches.has(u.id);if(match)town.referenceMatched++;else total.issues.push({county:s.county,town:u.town,unitId:u.id,name:u.name,sourceCode:u.sourceCode,unitType:u.unitType,fields:u.unitType==='village'?['reference_geometry_match']:u.scopeReason==='published_station_scope_differs'?['ballot_specific_scope_difference','historical_geometry']:u.unitType==='unresolved'?['shared_village_partial_return','historical_geometry']:['unsplit_combined_source_unit','historical_geometry'],reason:plan.status==='read_failure'?'selected geometry could not be read':counts.get(k)>1?'same village appears in multiple source electoral districts; no whole-village assignment':u.unitType==='combined'?'original combined statistics preserved without allocation':u.scopeReason==='published_station_scope_differs'?'station 0105 nominal and ballot scopes differ':u.unitType==='unresolved'?'single line also present in merged scope, no whole-village assignment':'reference matching absent or ambiguous'});}
    const changes=units.flatMap(u=>C.divisionChanges(registry,u).map(e=>[u.id,e.id,e.effectiveFrom]));
    if(changes.length)town.administrativeChanges=changes;
    const grouped=units.filter(u=>combined.has(u.id)).map(u=>u.id);
    if(grouped.length)town.combinedReferenceUnits=grouped;
    county.towns.push(town);for(const f of ['sourceUnits','individualVillages','combinedUnits','unresolvedUnits','referenceMatched','candidateVoteCells','officialVillageCodeMissing','explicitStationMappings'])total[f]+=town[f];tasks.push({...(changes.length?{administrativeChanges:changes}:{}),id:['village',d.id,entry.code,townCode].join(':'),year:d.year,office:d.office,ballot:d.ballot,county:s.county,town:town.town,townCode,fields:['independent_source_review','election_date_boundary','cross_year_comparability',...(town.officialVillageCodeMissing?['official_village_code']:[])],expectedVillageCount:null,state:'pending',...(grouped.length?{combinedReferenceUnits:grouped}:{}),dataFile:entry.file});
   }
-  try{recorded.push({...base,combinedReferences:combined.size,...V.evaluate({...s,file:entry.file},total,tasks.slice(start),report.errors,reviews[base.id])})}
+  try{recorded.push({...base,...(layer?{precinctFile}:{}),combinedReferences:combined.size,...V.evaluate({...s,file:entry.file},total,tasks.slice(start),report.errors,reviews[base.id])})}
   catch(e){
    report.errors.push({file:entry.file,state:'error',error:e.message});
    recorded.push({...base,county:entry.name,state:'error',status:{},file:entry.file});

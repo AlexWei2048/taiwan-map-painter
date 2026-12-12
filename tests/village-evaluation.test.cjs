@@ -69,3 +69,32 @@ test('Town view preserves core grades and does not assume a complete town return
  assert.deepEqual([matsu.units,matsu.matched,matsu.combinedReferences,matsu.exactBoundaries],[9,1,8,0]);
  assert.equal(queue.tasks.filter(t=>t.dataFile===matsu.file).flatMap(t=>t.combinedReferenceUnits||[]).length,8);
 });
+
+test('Precinct profiles, per-number tallies and row references reconcile independently of coverage labels',()=>{
+ const {attachPrecincts}=require('../scripts/village-precinct-audit.cjs');
+ const d=manifest.datasets.find(x=>x.id==='2024-legislative-party');
+ const layer=require('../'+d.precinctFile),s=require('../assets/village-elections/2024-legislative-party/10016.json');
+ const report=require('../reports/village-precinct-intake.json'),info=report.datasets.find(x=>x.id===d.id).counties['10016'];
+ assert.equal(report.totals.stations,139239);
+ assert.equal(info.stations,120);
+ const sub={...layer,byUnit:Object.fromEntries(s.units.map(u=>[u.id,structuredClone(layer.byUnit[u.id])]))};
+ const verify=()=>attachPrecincts(d,structuredClone(s),sub,info);
+ verify();
+ const row=sub.byUnit[s.units[0].id][0];
+ row[7][0]++;assert.throws(verify);row[7][0]--;
+ row[1]=0;assert.throws(verify);
+ const chiayi=index.regular.find(x=>x.year===2022&&x.county==='嘉义市');
+ assert.equal(chiayi.date,'2022-12-18');assert.equal(chiayi.stations,193);assert.ok(!chiayi.precinctFile);
+});
+test('Penghu keeps 0105 notice, printed reporting scope and shared returns apart',()=>{
+ const n=require('../assets/village-precincts/2024-penghu-notice.json');
+ assert.equal(n.rows.length,120);
+ assert.equal(n.rows.find(r=>r.station==='0105').village,'東安村');
+ for(const b of ['plains','mountain']){
+  const s=require('../assets/village-elections/2024-legislative-'+b+'/10016.json');
+  const u=s.units.find(u=>u.scopeReason==='published_station_scope_differs');
+  assert.equal(u.nameOfficial,'水垵村');assert.equal(u.unitType,'unresolved');
+  assert.equal(s.units.filter(u=>u.unitType==='combined').length,8);
+  assert.equal(s.units.filter(u=>u.scopeReason==='single_line_also_in_merged_scope').length,69);
+ }
+});

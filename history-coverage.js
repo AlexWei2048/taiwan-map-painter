@@ -5014,6 +5014,10 @@ if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Pr
    detail.append(element('p',r.state==='na'?'本届该范围不适用。':r.state==='unknown'?'当届适用范围待核实，暂不认定为缺档。':r.state==='error'?'源文件读取失败，需复查。':'该范围尚无正式村里分片。核实原始票种、当届名录、统计口径及边界后方可评价。','data-help'));return;
   }
   detail.append(element('p',(showCounts?'原始单元 '+r.units+'，合并单元 '+r.combined+(r.unresolved?'，范围待核 '+r.unresolved:'')+'，票格 '+r.cells+'，':'')+'缺代码 '+r.missingCodes+'，单村里参考匹配 '+r.matched+'，整组显示 '+(r.combinedReferences??'待核')+'，已核当届边界 '+r.exactBoundaries+'，明确对应投开票所 '+r.stations+'，上级对账 '+r.checks+' 项。','data-help'));
+  if(r.precinctFile&&/^assets\/village-precincts\/\d{4}-[a-z]+-[a-z]+(?:-city|-prv)?\.json$/.test(r.precinctFile)){
+   const link=element('a','下载本批投开票所明细（JSON）');
+   link.href=r.precinctFile;link.download=r.precinctFile.split('/').pop();detail.append(link);
+  }
   const note=element('p','正在读取原始统计单元…','data-help');detail.append(note);
   try{
    const res=await fetch(r.file,{cache:'no-cache'});if(!res.ok)throw Error();
@@ -5031,7 +5035,7 @@ if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Pr
     const q=simplify(input.value.trim()),rows=shard.units.filter(u=>simplify([u.town,u.name,u.sourceCode,u.id].join(' ')).includes(q));
     list.replaceChildren();counter.textContent=rows.length+' 个统计单元。展开查看原表、票格与核验依据。';
     for(const u of rows){
-     const card=element('details'),title=element('summary',u.town+' · '+u.name+' · '+(u.sourceCode||'代码待核')+(u.unitType==='combined'?' · 合并不拆分':u.unitType==='unresolved'?' · 另有合并票，非整里':''));
+     const card=element('details'),title=element('summary',u.town+' · '+u.name+' · '+(u.sourceCode||'代码待核')+(u.unitType==='combined'?' · 合并不拆分':u.scopeReason==='published_station_scope_differs'?' · 设所与票表范围不同':u.unitType==='unresolved'?' · 另有合并票，非完整村里':''));
      card.append(title);card.ontoggle=()=>{
       if(!card.open||card.childElementCount>1)return;
       const p=u.statistics;

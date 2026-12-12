@@ -519,3 +519,15 @@ test('Village 2026 administrative warning follows the split township only', {tim
   await p.selectOption('#villageTownFilter','');
  }
 });
+
+test('Village Penghu 2024 avoids whole-village fills for partial or inconsistent returns',{timeout:90000},async t=>{
+ const p=await page(t,route('legislative',2024,'澎湖县'));
+ for(const b of ['plains','mountain']){
+  await p.selectOption('#villageBallot',b);
+  await p.waitForFunction(v=>HistoryVillages.getData()?.d.ballot===v,b);
+  assert.deepEqual(await p.evaluate(()=>{
+   const d=HistoryVillages.getData(),partial=d.units.filter(u=>u.unitType==='unresolved');
+   return [partial.length,partial.some(u=>d.features.has(u.id)),d.units.filter(u=>u.unitType==='combined').length];
+  }),[70,false,8]);
+ }
+});
