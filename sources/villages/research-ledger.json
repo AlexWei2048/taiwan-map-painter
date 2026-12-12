@@ -181,6 +181,121 @@
         "核对当届名录和准确边界",
         "其余合并项保留原始票表和独立核验任务"
       ]
+    },
+    {
+      "id": "village-20261128-mayor-general-eight",
+      "branch": "data/2026-village-bulk-1212",
+      "owner": "Work / Codex",
+      "claimedAt": "2026-12-12T22:59:00+08:00",
+      "scope": "2026-11-28 regular mayor regional",
+      "taskIds": [
+        "village-scope:mayor:2026:苗栗县",
+        "village-scope:mayor:2026:云林县",
+        "village-scope:mayor:2026:屏东县",
+        "village-scope:mayor:2026:澎湖县",
+        "village-scope:mayor:2026:宜兰县",
+        "village-scope:mayor:2026:花莲县",
+        "village-scope:mayor:2026:台东县",
+        "village-scope:mayor:2026:连江县"
+      ],
+      "state": "accepted_returns_partial_geography",
+      "researchIndex": "sources/villages/2026-regular-evidence.json",
+      "evidence": [
+        "reports/village-2026-precincts.json",
+        "assets/village-elections/2026-mayor-regional"
+      ],
+      "totals": {
+        "contests": 8,
+        "stations": 3035,
+        "single": 1766,
+        "combined": 7,
+        "statistics": 7092,
+        "voteCells": 6059,
+        "checks": 951
+      },
+      "decision": "当届原件或归档逐所重算，台湾选举资料网站 TaiwanVotes 按当届乡镇、村里成员集合、选区、号次逐票格一致。政大当次目录最高2024，未判定无档。姓名异文原值见报告。连江合并单元禁止拆票。",
+      "remaining": [
+        "当届代码与边界、跨年同一性、政大独立核查",
+        "花莲泰昌里14邻双列",
+        "云林琼埔村及屏东玛家乡三和村参考定位"
+      ]
+    },
+    {
+      "id": "village-20261128-council-general-eight",
+      "branch": "data/2026-village-bulk-1212",
+      "owner": "Work / Codex",
+      "claimedAt": "2026-12-12T22:59:00+08:00",
+      "scope": "2026-11-28 regular council regional",
+      "taskIds": [
+        "village-scope:council:2026:苗栗县",
+        "village-scope:council:2026:云林县",
+        "village-scope:council:2026:屏东县",
+        "village-scope:council:2026:澎湖县",
+        "village-scope:council:2026:宜兰县",
+        "village-scope:council:2026:花莲县",
+        "village-scope:council:2026:台东县",
+        "village-scope:council:2026:连江县"
+      ],
+      "state": "accepted_returns_partial_geography",
+      "researchIndex": "sources/villages/2026-regular-evidence.json",
+      "evidence": [
+        "reports/village-2026-precincts.json",
+        "assets/village-elections/2026-council-regional"
+      ],
+      "totals": {
+        "contests": 49,
+        "stations": 3035,
+        "single": 1766,
+        "combined": 7,
+        "statistics": 7092,
+        "voteCells": 17080,
+        "checks": 1536
+      },
+      "decision": "当届原件或归档逐所重算，台湾选举资料网站 TaiwanVotes 按当届乡镇、村里成员集合、选区、号次逐票格一致。政大当次目录最高2024，未判定无档。姓名异文原值见报告。连江合并单元禁止拆票。",
+      "remaining": [
+        "当届代码与边界、跨年同一性、政大独立核查",
+        "花莲泰昌里14邻双列",
+        "云林琼埔村及屏东玛家乡三和村参考定位",
+        "平地及山地议员另核辖区，禁用一般所别代填"
+      ]
+    },
+    {
+      "id": "village-20261128-township-general-eight",
+      "branch": "data/2026-village-bulk-1212",
+      "owner": "Work / Codex",
+      "claimedAt": "2026-12-12T22:59:00+08:00",
+      "scope": "2026-11-28 regular township regional",
+      "taskIds": [
+        "village-scope:township:2026:苗栗县",
+        "village-scope:township:2026:云林县",
+        "village-scope:township:2026:屏东县",
+        "village-scope:township:2026:澎湖县",
+        "village-scope:township:2026:宜兰县",
+        "village-scope:township:2026:花莲县",
+        "village-scope:township:2026:台东县",
+        "village-scope:township:2026:连江县"
+      ],
+      "state": "accepted_returns_partial_geography",
+      "researchIndex": "sources/villages/2026-regular-evidence.json",
+      "evidence": [
+        "reports/village-2026-precincts.json",
+        "assets/village-elections/2026-township-regional"
+      ],
+      "totals": {
+        "contests": 122,
+        "stations": 3035,
+        "single": 1766,
+        "combined": 7,
+        "statistics": 7092,
+        "voteCells": 4399,
+        "checks": 779
+      },
+      "decision": "当届原件或归档逐所重算，台湾选举资料网站 TaiwanVotes 按当届乡镇、村里成员集合、选区、号次逐票格一致。政大当次目录最高2024，未判定无档。姓名异文原值见报告。连江合并单元禁止拆票。",
+      "remaining": [
+        "当届代码与边界、跨年同一性、政大独立核查",
+        "花莲泰昌里14邻双列",
+        "云林琼埔村及屏东玛家乡三和村参考定位"
+      ]
     }
   ]
 }

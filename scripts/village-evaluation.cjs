@@ -114,6 +114,20 @@ function publish(read,save,report,tasks,recorded,summary){
  const {regular,special,discovery}=catalog(read('reports/data-completeness.matrix.json'),by,recorded);
  const byTasks=special.map(({status,...s})=>({...s,fields:['actual_scope','election_date_roster','original_returns','statistics','boundary','mapping']}));
  const sum=k=>recorded.reduce((n,r)=>n+(r[k]??0),0);
+ // A regional council shard cannot cover either reserved electorate.
+ const council=read('assets/history-2026.json').contests.filter(c=>c.election_id==='2026-council');
+ const regional=recorded.filter(r=>r.office==='council'&&r.year===2026&&r.ballot==='regional');
+ for(const r of regional){
+  const ballots=new Set(council.filter(c=>c.county_name===r.county).map(c=>c.electorate));
+  for(const ballot of ballots){
+   if(recorded.some(x=>x.office===r.office&&x.year===r.year&&x.county===r.county&&x.ballot===ballot))continue;
+   const id='2026-council-'+ballot+':'+r.countyCode;
+   regular.push({id,year:r.year,date:r.date,office:r.office,county:r.county,countyCode:r.countyCode,
+    ballot,state:'missing',expectedVillages:null,status:{...all('unknown'),votes:'missing',statistics:'missing'}});
+   tasks.push({id:'village:'+id,year:r.year,office:r.office,ballot,county:r.county,state:'pending',
+    fields:['ballot_specific_station_mapping','combined_units','village_returns','village_statistics','historical_divisions','boundary']});
+  }
+ }
  const index={schemaVersion:2,dimensions,labels,policy:'evidence_based',parentCoreUnchanged:true,
   summary:{regular:counts(regular),byElection:counts(special),parentChecks:sum('checks'),mappedStations:sum('stations'),
    referenceMatches:sum('matched'),combinedReferences:sum('combinedReferences'),officialCodesMissing:sum('missingCodes'),combined:sum('combined'),
@@ -126,9 +140,9 @@ function publish(read,save,report,tasks,recorded,summary){
  save('reports/village-backfill-queue.json',{schemaVersion:2,scope:report.scope,nature:'regular',evaluation:link,taskCount:tasks.length,discoveryCount:discovery.length,tasks,discovery},true);
  save('reports/village-by-election-queue.json',{schemaVersion:2,nature:'by-election',catalog:'partial',evaluation:link,taskCount:byTasks.length,tasks:byTasks},true);
  summary.push('','## 分项核验与范围发现','',
-  '已收录 '+recorded.length+' 个县市票种批次。重新计算上级小计 '+sum('checks')+' 项，已存明确对应的投开票所 '+sum('stations')+' 所。原表合并单元 '+sum('combined')+' 个。原表未列村里代码 '+sum('missingCodes')+' 个。异常 '+report.errors.length+' 项。','',
+  '已收录 '+recorded.length+' 个县市票种批次。重新计算上级小计 '+sum('checks')+' 项，已存投开票所与统计单元对应 '+sum('stations')+' 条（按票种计）。原表合并单元 '+sum('combined')+' 个。原表未列村里代码 '+sum('missingCodes')+' 个。异常 '+report.errors.length+' 项。','',
   '可按原表成员整组显示的合并单元 '+sum('combinedReferences')+' 个。单独计数，不计入单村里参考匹配、当届准确边界或数据补齐。','',
-  '定期乡镇复核任务 '+tasks.length+' 项，另有 '+discovery.length+' 项届次范围发现。补选按独立场次列出 '+special.length+' 项。目录尚未穷尽，三项均不是缺失村里数。','',
+  '定期乡镇及分票种复核任务 '+tasks.length+' 项，另有 '+discovery.length+' 项届次范围发现。补选按独立场次列出 '+special.length+' 项。目录尚未穷尽，三项均不是缺失村里数。','',
   '[分项评价](village-evaluation.json) · [定期任务](village-backfill-queue.json) · [补选任务](village-by-election-queue.json) · [口径与操作](../docs/village-elections.md)');
 }
 module.exports={evaluate,catalog,publish};

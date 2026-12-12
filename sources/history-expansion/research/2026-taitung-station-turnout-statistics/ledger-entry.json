@@ -1,0 +1,10 @@
+{
+ "id":"2026-taitung-station-turnout-statistics-20261212",
+ "status":"research_completed_pending_project_review",
+ "mainReviewBase":"f20e7a9fd2d04b1a1c3d7c013cb5a3001f5cbd78",
+ "scope":{"electionDate":"2026-11-28","nature":"regular","county":"臺東縣","countyCode":"10014","offices":["mayor","township","council"],"electorates":["regional","plains","mountain"],"fields":["registered_voters","ballots_cast","valid_votes","invalid_votes"],"distinctStations":236,"stationBallotRows":1180,"stationFieldCells":4720,"townBallotSubtotals":80},
+ "relatedResearch":{"rosterPR":702,"mayorReturnsPR":703,"townshipReturnsPR":705,"regionalCouncilReturnsPR":706,"indigenousCouncilReturnsPR":707,"note":"只引用既有候选票用于逐所有效票对账，不重提交票数。"},
+ "sources":{"cec":{"status":"record","authority":"中央選舉委員會","portal":"https://vote.cec.gov.tw/2026-local/zh-TW/indexP.html","sample":"https://vote.cec.gov.tw/2026-local/zh-TW/ST/10014070100000000.html","table":"選舉概況（鄉鎮頁：所別列與總計）","archive":"cec-original-pages.tar.gz","archiveSha256":"9120e99102098d2661145ae0a9ac8f97464cca430e4264a8922e0723c49d6086","pageHashes":"source-manifest.json"},"nccu":{"status":"unchecked"},"taiwanvotes":{"status":"unchecked"}},
+ "fieldAdjudication":"按当日、职务、票种、法定选区、乡镇与所号对齐中选会原表；10处选举人数0均为原印数值且实投和票数均为0。80份小计保留供验收；既有县／乡／选区总数用于对账而非重复新增。属于同源统计表与票表互核，不声称三源独立核验。",
+ "open":["投票日当届逐村和跨村里统计范围或最新辖邻修订","独立来源、边界、地图编码仍待核"]
+}

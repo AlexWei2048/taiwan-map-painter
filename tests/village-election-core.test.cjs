@@ -60,3 +60,13 @@ test('Matsu combined returns keep one feature per original group, never paint pa
  assert.equal(C.combinedReferences([...units,{...one,id:'other',unitType:'village',name:'福沃村'}],fs).has(one.id),false);
  assert.equal(C.combinedReferences([{...one,memberSourceCodes:['wrong']}],fs).size,0);
 });
+
+test('2026 bracketed labels require an exact dated station assignment and preserve null source codes',()=>{
+ const s=require('../assets/village-elections/2026-mayor-regional/10009.json');
+ const u=s.units.find(u=>u.name==='萡子村');
+ const f={id:'10009180016',county:'云林县',town:'四湖乡',name:'[萡]子村'};
+ assert.equal(u.sourceCode,null);
+ assert.equal(C.referenceMatches([u],[f]).get(u.id),f);
+ for(const bad of [{id:'2022-11-26:mayor'},{stationIds:['0203']},{townCode:'10009190'},{sourceCode:'wrong'}])
+  assert.equal(C.referenceMatches([{...u,...bad}],[f]).size,0);
+});
