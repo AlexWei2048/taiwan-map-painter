@@ -5287,7 +5287,7 @@ test('Vote-share legends include parties above one percent without elected seats
 });
 
 
-test('Candidate hover cards distinguish verified historical affiliations and preserve independent totals',async t=>{
+test('Candidate hover cards use formal ballot affiliation and preserve independent totals',async t=>{
  const page=await pageFor(t,{width:1440,height:950});
  await openHistory2022Fixture(page);await page.locator('#historyScale').selectOption('town');await page.locator('#historyCounty').selectOption('台北市');await page.locator('#categoryAnalysis').click();
  const chart=page.locator('#trendCharts svg[aria-label*="候选人票得票率趋势"]');await chart.waitFor({timeout:120000});
@@ -5295,8 +5295,8 @@ test('Candidate hover cards distinguish verified historical affiliations and pre
  const tip=page.locator('#historyTrendTooltip');await tip.waitFor({state:'visible'});
  assert.equal(await point.locator('title').count(),0,'No duplicate native tooltip');
  assert.match(await tip.textContent(),/无党籍合计/);assert.equal(await tip.locator('[data-candidate-name]').count(),6);
- const huang=tip.locator('[data-candidate-name="黄珊珊"]');assert.match(await huang.textContent(),/无党籍参选/);assert.match(await huang.textContent(),/当时党籍 · 亲民党/);assert.match(await huang.textContent(),/342,141 票/);
- const expected=await page.evaluate(()=>predictionParty('亲民党').color.toLowerCase());
+ const huang=tip.locator('[data-candidate-name="黄珊珊"]');assert.match(await huang.textContent(),/无党籍/);assert.doesNotMatch(await huang.textContent(),/当时党籍/);assert.equal(await tip.locator('.trend-tooltip-rank').count(),0);assert.match(await huang.textContent(),/342,141 票/);
+ const expected=await page.evaluate(()=>predictionParty('无党籍').color.toLowerCase());
  assert.equal(await huang.evaluate(n=>n.style.getPropertyValue('--candidate-color').toLowerCase()),expected);
  assert.ok((await tip.locator('[data-candidate-name]').evaluateAll(ns=>ns.slice(1).map(n=>n.style.getPropertyValue('--candidate-color')))).every(c=>c==='#000000'));
  await tip.hover();await page.waitForTimeout(250);assert.ok(await tip.isVisible());
