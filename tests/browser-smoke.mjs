@@ -2398,7 +2398,7 @@ test('Legislative redesign: one national map with county names, county drilldown
  await page.locator('#historyOffice').selectOption('legislative');
  await page.waitForFunction(()=>History2022View.office()==='legislative'&&!!History2022View.snapshot()?.elections?.some(e=>e.office==='legislative'));await page.locator('#historyElectorate').selectOption('regional');
  await page.waitForFunction(()=>History2022View.office()==='legislative'&&History2022View.snapshot()?.year===2024);
- assert.deepEqual(await page.locator('#historyScale option').evaluateAll(a=>a.map(o=>o.value)),['county','district','town']);
+ assert.deepEqual(await page.locator('#historyScale option').evaluateAll(a=>a.map(o=>o.value)),['county','district','town','village']);
  const official=['台北市','新北市','桃园市','台中市','台南市','高雄市','新竹县','苗栗县','彰化县','南投县','云林县','嘉义县','屏东县','宜兰县','花莲县','台东县','澎湖县','基隆市','新竹市','嘉义市','金门县','连江县'];
  assert.deepEqual(await page.locator('#historyCounty option').evaluateAll(a=>a.slice(1).map(o=>o.value)),official);
  assert.equal(await page.locator('#historyCounty option').first().getAttribute('value'),'');
@@ -2564,7 +2564,7 @@ test('Legislative indigenous and party ballots have geography-appropriate levels
  await openHistory2022Fixture(page);
  await page.locator('#historyOffice').selectOption('legislative');
  await page.locator('#historyElectorate').selectOption('party');
- assert.deepEqual(await page.locator('#historyScale option').evaluateAll(a=>a.map(o=>o.value)),['county','town']);
+ assert.deepEqual(await page.locator('#historyScale option').evaluateAll(a=>a.map(o=>o.value)),['county','town','village']);
  assert.equal(await page.locator('#labels [data-placement="district-number"]').count(),0);
  await page.locator('#historyViewCandidates').click();
  assert.equal(await page.locator('#historyResults table[data-ballot="party"] thead th').count(),4);
@@ -2575,7 +2575,7 @@ test('Legislative indigenous and party ballots have geography-appropriate levels
  assert.equal(await page.locator('#historyScale').inputValue(),'town','the combined minority ballot supports township results');
  await page.locator('#historyYear').selectOption('1992');
  await page.waitForFunction(()=>History2022View.snapshot()?.year===1992);
- assert.deepEqual(await page.locator('#historyScale option').evaluateAll(a=>a.map(o=>o.value)),['county','town']);
+ assert.deepEqual(await page.locator('#historyScale option').evaluateAll(a=>a.map(o=>o.value)),['county','town','village']);
  await page.locator('#historyCounty').selectOption('台东县');
  await page.locator('#historyScale').selectOption('town');
  assert.match(await page.locator('#historyLegislativeMapHint').innerText(),/乡镇市区查看得票分布/);
@@ -2609,7 +2609,7 @@ test('Historic legislative nationwide maps label counties instead of constituenc
  await page.locator('#historyOffice').selectOption('legislative');
  await page.waitForFunction(()=>History2022View.office()==='legislative'&&!!History2022View.snapshot()?.elections?.some(e=>e.office==='legislative'));await page.locator('#historyElectorate').selectOption('regional');
  await page.waitForFunction(()=>History2022View.office()==='legislative'&&History2022View.year()===2024&&History2022View.snapshot()?.rows?.length>0);
- assert.deepEqual(await page.locator('#historyScale option').allTextContents(),['县市','选举区','乡镇市区']);
+ assert.deepEqual(await page.locator('#historyScale option').allTextContents(),['县市','选举区','乡镇市区','村里']);
  await page.waitForFunction(()=>[...document.querySelectorAll('#labels [data-label]')].some(node=>node.textContent.includes('台北')),{timeout:10000});
  const labels=await page.locator('#labels [data-label]').allTextContents();
  assert.ok(labels.some(name=>name.includes('台北')),'nationwide regional map has county labels');
@@ -2625,9 +2625,9 @@ test('Historic legislative nationwide maps label counties instead of constituenc
  assert.ok(await page.locator('#labels [data-label]').count()>0);
  assert.ok(await page.locator('#labels [data-history-seat-district]').count()>0,'old multi-seat county map draws party emblems');
  await page.locator('#historyElectorate').selectOption('party');
- assert.deepEqual(await page.locator('#historyScale option').allTextContents(),['县市','乡镇市区']);
+ assert.deepEqual(await page.locator('#historyScale option').allTextContents(),['县市','乡镇市区','村里']);
  await page.locator('#historyElectorate').selectOption('minority');
- assert.deepEqual(await page.locator('#historyScale option').allTextContents(),['县市','乡镇市区']);
+ assert.deepEqual(await page.locator('#historyScale option').allTextContents(),['县市','乡镇市区','村里']);
 });
 
 test('Overview statistical region controls change the corresponding historical map geography',async t=>{
