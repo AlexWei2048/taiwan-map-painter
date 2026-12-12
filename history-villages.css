@@ -40,7 +40,7 @@
 .village-map-rail .map-rail-summary{padding:14px}
 .village-map-rail .village-legend{display:flex;flex-direction:column;align-items:stretch;gap:9px;margin:10px 0 0}
 .village-map-rail .village-legend>span{align-items:flex-start}
-.village-gradient-row{display:grid;gap:6px;padding:6px 0;min-width:0}
+.village-gradient-row{display:grid;grid-template-rows:auto auto;align-content:start;gap:6px;padding:6px 0;min-width:0}
 .village-gradient-row strong{font-size:12px;color:#365b49;overflow-wrap:anywhere}
 .village-gradient-bar{height:13px;border:1px solid #bdccc3;border-radius:4px}
 .village-gradient-ticks{display:flex;justify-content:space-between;gap:4px;font-size:11px;color:#526c60;font-variant-numeric:tabular-nums}
@@ -63,3 +63,39 @@
 .audit-unit-list summary{cursor:pointer;color:#1a624e;font-weight:600}
 .audit-unit-list a{display:inline-block;margin:0 12px 8px 0}
 #villageAuditSearch{width:min(100%,370px);min-height:42px;padding:8px}
+#villageCoverageOpen{margin-left:auto;color:#135e4a;border:1px solid #bfdbca;background:white}
+.village-history-mode .sidebar .regions-panel,.village-history-mode .settings-panel details{display:none!important}
+.village-history-mode .village-workspace h2{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden}
+.village-map-label:focus-visible{outline:2px solid #17644c;outline-offset:2px}
+#villageMap [data-unit]:focus-visible{stroke:#142f29;stroke-width:2.4px}
+.village-detail,.village-result-party,.village-candidate-name{overflow-wrap:anywhere}
+.village-map-rail .metric-chips{grid-template-columns:repeat(auto-fit,minmax(min(100%,132px),1fr))}
+.village-workspace .village-note{line-height:1.65;color:#486358;font-size:13px}
+.village-workspace .village-detail{line-height:1.55;min-height:48px}
+.village-workspace .village-tabs .button,.village-map-toolbar .button{min-height:40px}
+@media(max-width:700px){
+ body.history-mode .workspace>.sidebar{display:contents}
+ body.history-mode .sidebar>.intro{margin:12px 12px 0}
+ body.history-mode .sidebar>.panel,body.history-mode .sidebar>#siteAbout{margin:0 12px;padding:10px 2px}
+ body.history-mode .sidebar>:is(.settings-panel,.regions-panel,#siteAbout){order:3}
+ body.history-mode .workspace>.map-column{order:2;padding-inline:12px}
+ body.history-mode .sidebar #historyControls{padding-block:5px 10px}
+ body.history-mode #historyControls .label{margin:6px 0 4px}
+ body.history-mode #historyControls select{font-size:16px}
+ .village-map-toolbar .button{font-size:12px;min-height:44px}
+ .village-map-toolbar>.village-actions{display:flex;flex:1 0 100%;margin:0}
+ .village-map-toolbar>.village-actions button{flex:1}
+ .village-workspace .village-map-frame #villageMap{min-height:340px}
+ .village-workspace .village-tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}
+ .village-workspace .village-tabs .button{min-height:44px}
+ .village-map-rail .metric-chips{grid-template-columns:1fr}
+ .village-workspace .village-control select{font-size:16px}
+ .village-workspace .village-actions{gap:5px}
+}
+/* Unlike the desktop summary rail, this is the only legend on a village map. */
+@media(max-width:1100px){
+ .village-map-layout>.village-map-rail{display:grid!important}
+ .village-map-rail>.village-legend-card{order:-1}
+ .village-map-rail .metric-chips{grid-template-columns:repeat(auto-fit,minmax(min(100%,136px),1fr))}
+}
+.village-legend .village-gradient-row>.metric-chips{margin:0;padding:0}

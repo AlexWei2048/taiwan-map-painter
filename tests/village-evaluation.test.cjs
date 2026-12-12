@@ -32,3 +32,26 @@ test('Missing parent fields remain unknown and zero is tested against actual sub
  assert.equal(r.checks,2);assert.equal(r.issues.filter(i=>i.state==='unknown').length,2);
  assert.equal(r.issues.filter(i=>i.state==='conflict').length,2);
 });
+test('A roster alone cannot certify references, missing codes or unreviewed parent sources',()=>{
+ const s=structuredClone(require('../assets/village-elections/2026-mayor-regional/09020.json'));
+ const ids=s.units.map(u=>u.id);
+ const review={unitIds:ids,date:s.electionDate,accepted:true,rosterEvidence:['dated roster'],dimensions:{}};
+ for(const key of Object.keys(index.dimensions))review.dimensions[key]={state:'na',evidence:['test'],reason:'not reported'};
+ const result=()=>evaluate(s,{issues:[]},[],[],review);
+ assert.equal(result().expectedVillages,ids.length);
+ assert.notEqual(result().state,'recorded');
+ assert.notEqual(result().status.mapping,'na');
+ for(const p of Object.values(review.dimensions)){p.state='recorded';p.verifiedIds=ids}
+ assert.notEqual(result().status.boundary,'recorded');
+ assert.notEqual(result().status.roster,'recorded');
+ s.office='council';
+ assert.notEqual(result().status.parents,'recorded');
+ review.date='2022-11-26';
+ assert.equal(result().expectedVillages,null);
+});
+test('Public wording normalization leaves archived village candidate names unchanged',()=>{
+ const {normalize}=require('../news-wording.js');
+ for(const r of index.regular.filter(r=>r.file&&r.ballot!=='party')){
+  for(const c of require('../'+r.file).candidates)assert.equal(normalize(c.name),c.name,r.id);
+ }
+});

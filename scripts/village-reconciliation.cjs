@@ -48,6 +48,7 @@ function compare(units,candidates,profile,votes){
  return {checks,issues};
 }
 function reconcile(s){
+ const localMayor=s.office==='mayor'&&(s.year===2026||s.countyCode==='10020'&&s.year===2022);
  const candidates=new Map(s.candidates.map(c=>[c.id,String(c.number)]));
  const groups=new Map(),issues=[],seen=new Set();let checks=0;
  const record=(scope,rows,profile,votes)=>{
@@ -55,7 +56,7 @@ function reconcile(s){
   issues.push(...result.issues.map(i=>({scope,...i})));
  };
  for(const u of s.units){
-  const key=s.year===2026||s.countyCode==='10020'&&s.year===2022?u.town:u.id.split(':').slice(0,4).join(':');
+  const key=localMayor?u.town:u.id.split(':').slice(0,4).join(':');
   if(!groups.has(key))groups.set(key,[]);
   groups.get(key).push(u);
   if(u.sourceGrain==='explicit_station_village_mapping'){
@@ -67,7 +68,7 @@ function reconcile(s){
    }
   }
  }
- if(s.year===2026||s.countyCode==='10020'&&s.year===2022){
+ if(localMayor){
   const parent=read('assets/history-'+s.year+'.json',p=>JSON.parse(fs.readFileSync(p)));
   const rows=parent.rows.filter(r=>r.type==='mayor'&&r.county===s.county);
   const voteTable=town=>Object.fromEntries(rows.filter(r=>r.town===town&&r.level===(town?'town':'county')).map(r=>[r.number,r.votes]));
@@ -80,7 +81,9 @@ function reconcile(s){
   record(s.county,s.units,contest,official);
  }else{
   const group=s.units[0]?.sourceGroup;
-  const get=type=>archive(s.provenance.find(f=>f.file.endsWith('/'+type+'.csv.gz')&&(!group||f.file.includes('/'+group+'/'))).file);
+  const file=type=>s.provenance?.find(f=>f.file?.endsWith('/'+type+'.csv.gz')&&(!group||f.file.includes('/'+group+'/')))?.file;
+  if(!file('elprof')||!file('elctks'))return {checks,issues:[...issues,{scope:s.county,field:'parent_archive',state:'unknown'}]};
+  const get=type=>archive(file(type));
   const profiles=get('elprof'),votes=get('elctks');
   for(const [key,units] of groups)record(key,units,profiles.get(key),votes.get(key));
   const key=s.countyCode.slice(0,2)+':'+s.countyCode.slice(2)+':00:000';

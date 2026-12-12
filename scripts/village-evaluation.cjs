@@ -11,20 +11,25 @@ const counts=rows=>rows.reduce((a,r)=>{a[r.state]=(a[r.state]||0)+1;return a},{}
 // Reviewed records must identify the exact ballot and unit IDs, including changes of code.
 function reviewedStatus(s,review,status){
  if(!review||review.date!==s.electionDate||!review.rosterEvidence?.length||review.accepted!==true||
-  !review.unitIds?.length||new Set(review.unitIds).size!==review.unitIds.length)return null;
+  !Array.isArray(review.unitIds)||!review.unitIds.length||new Set(review.unitIds).size!==review.unitIds.length)return null;
  const units=new Map(s.units.filter(u=>u.unitType==='village').map(u=>[u.id,u]));
  for(const [key,proof] of Object.entries(review.dimensions||{})){
   if(!Object.hasOwn(status,key)||status[key]==='conflict'||!proof.evidence?.length)continue;
-  if(proof.state==='na'&&proof.reason){status[key]='na';continue}
+  if(proof.state==='na'){
+   if(proof.reason&&key==='mapping'&&s.units.every(u=>u.sourceGrain!=='explicit_station_village_mapping'&&!u.stationIds?.length))status[key]='na';
+   continue;
+  }
   if(proof.state==='conflict'){status[key]='conflict';continue}
-  const checked=new Set(proof.verifiedIds||[]);
+  if(!Array.isArray(proof.verifiedIds)||!['partial_verified','recorded'].includes(proof.state))continue;
+  const checked=new Set(proof.verifiedIds);
   const n=review.unitIds.filter(id=>checked.has(id)&&units.has(id)).length;
-  if(n===review.unitIds.length&&s.units.length===n&&
+  if(proof.state==='recorded'&&n===review.unitIds.length&&s.units.length===n&&
+    !(['parents','sources','mapping'].includes(key)&&status[key]!=='partial_verified')&&
     !(key==='roster'&&s.units.some(u=>!u.sourceCode))&&
     !(key==='boundary'&&s.units.some(u=>!['original','reconstructed'].includes(u.boundaryStatus)))&&
     !(key==='comparison'&&s.units.some(u=>u.comparability!=='verified'))&&
     !(key==='mapping'&&s.units.some(u=>!u.stationIds?.length)))status[key]='recorded';
-  else if(n)status[key]='partial_verified';
+  else if(n&&status[key]!=='unknown')status[key]='partial_verified';
  }
  return review.unitIds.length;
 }

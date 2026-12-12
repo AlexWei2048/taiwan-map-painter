@@ -2567,7 +2567,9 @@ test('Legislative indigenous and party ballots have geography-appropriate levels
  assert.deepEqual(await page.locator('#historyScale option').evaluateAll(a=>a.map(o=>o.value)),['county','town','village']);
  assert.equal(await page.locator('#labels [data-placement="district-number"]').count(),0);
  await page.locator('#historyViewCandidates').click();
- assert.equal(await page.locator('#historyResults table[data-ballot="party"] thead th').count(),4);
+ const results=page.locator('#historyResults table[data-ballot="party"]');
+ assert.deepEqual(await results.locator('thead th').allTextContents(),['政党','得票数','得票率']);
+ assert.ok((await results.locator('.history-district-divider th').first().innerText()).trim());
  await page.locator('#historyCounty').selectOption('金门县');
  await page.locator('#historyScale').selectOption('town');
  assert.ok(await page.locator('#regions path[data-region]').count()>0);
@@ -3636,8 +3638,16 @@ test('Roster geography index and paged history preserve the original records and
  await page.locator('#historyOffice').selectOption('council');await page.waitForFunction(()=>History2022View.office()==='council'&&document.querySelector('#historyLoadStatus').hidden);
  await page.locator('#historyViewCandidates').click();
  const rows=page.locator('#historyResults tbody tr:not(.history-district-divider)');
- await rows.first().waitFor();const first=await rows.allTextContents();assert.equal(first.length,100);
+ await rows.first().waitFor();const first=await rows.allTextContents();
+ const groups=page.locator('#historyResults tbody .history-district-divider');
+ const lastGroup=await groups.last().innerText();
+ assert.ok(first.length>0&&first.length<=100);
  await page.locator('#historyNext').click();assert.notDeepEqual(await rows.allTextContents(),first);
+ assert.notEqual(await groups.first().innerText(),lastGroup,'the next constituency starts a new page');
+ const nextGroupSize=await groups.first().evaluate(row=>{
+  let n=0;while((row=row.nextElementSibling)&&!row.classList.contains('history-district-divider'))n++;return n;
+ });
+ assert.ok(first.length+nextGroupSize>100,'the next intact group could not fit on the previous page');
  await page.locator('#historyPrev').click();assert.deepEqual(await rows.allTextContents(),first);
  await page.locator('#historySearch').fill('ZZZ-不存在-987654');assert.match(await page.locator('#historyResults').textContent(),/没有符合当前搜索/);
  await page.locator('#historyResults').getByRole('button',{name:'清除筛选'}).click();assert.deepEqual(await rows.allTextContents(),first);
@@ -3670,9 +3680,15 @@ test('Mobile legislative candidate results retain essential columns and expandab
  const table=page.locator('#historyResults .history-legislative-table');
  await table.waitFor();
  const row=table.locator('tbody tr:not(.history-district-divider)').first();
- assert.equal(await row.locator('td').nth(0).isVisible(),false);
- for(const i of [3,6,7,8,9])assert.equal(await row.locator('td').nth(i).isVisible(),true);
- for(const i of [0,1,2,4,5])assert.equal(await row.locator('td').nth(i).isVisible(),false);
+ // County and district are row-group headings. Match data to the rendered columns.
+ assert.ok((await table.locator('.history-district-divider th').first().innerText()).trim());
+ const headers=await table.locator('thead th').allTextContents();
+ assert.deepEqual(headers,['号次','候选人','性别','选举时现任','政党','得票数','得票率','当选']);
+ assert.equal(await row.locator('td').count(),headers.length);
+ for(const [i,name] of headers.entries()){
+  const visible=['候选人','政党','得票数','得票率','当选'].includes(name);
+  assert.equal(await row.locator('td').nth(i).isVisible(),visible,name);
+ }
  const detail=row.locator('.legislative-mobile-details');await detail.locator('summary').click();
  assert.match(await detail.locator('dl').innerText(),/号次/);
  await page.setViewportSize({width:1440,height:950});

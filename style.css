@@ -1545,3 +1545,17 @@ body.history-mode:not(.comparison-embedded):not(.analysis-mode):not(.by-election
  .history-grouped-results.history-mobile-list tr:not(.history-district-divider)>:nth-child(8){width:30px}
  .history-grouped-results.history-mobile-list tbody tr:not(.history-district-divider) td{padding:7px 3px}
 }
+/* Shared readable controls, including keyboard navigation and print-like numerals. */
+:where(button,select,input,summary,a,[tabindex]):focus-visible{outline:3px solid #157359;outline-offset:3px}
+:where(.history-candidate-table,.coverage-matrix,.history-overview-card,.map-data-rail,.observation-card){font-variant-numeric:tabular-nums}
+:where(.history-candidate-table,.coverage-matrix) tbody tr:not(.history-district-divider):is(:hover,:focus-within){background-color:#eef6f0}
+:where(.coverage-controls,.observation-toolbar,.compare-controls,.history-result-heading)>*{min-width:0;max-width:100%}
+:where(.coverage-controls,.observation-toolbar,.compare-controls) :is(select,input){max-width:100%;text-overflow:ellipsis}
+:where(.history-coverage-dialog,.history-result-section,.sidebar) .data-help{color:#526b61;line-height:1.6}
+@media(max-width:700px){
+ .history-coverage-dialog .coverage-controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .history-coverage-dialog .coverage-controls label{display:grid;gap:4px}
+ .history-coverage-dialog .coverage-controls :is(select,input,button){min-width:0;width:100%;min-height:44px}
+ .history-coverage-dialog .coverage-controls :is(select,input){font-size:16px}
+ .history-coverage-dialog .coverage-scroll{max-width:100%;overscroll-behavior-inline:contain}
+}

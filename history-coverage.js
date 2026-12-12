@@ -4900,7 +4900,6 @@ if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Pr
   for(const f of [yearFilter,dimension])f.parentElement.hidden=!village;
   statusFilter.replaceChildren(...regularStatusOptions.filter(([v])=>!village||v!=='core').map(([v,t])=>new Option(village&&v==='missing'?'完全缺失':t,v)));
   countyFilter.value='';yearFilter.value='';dimension.value='';
-  if(!village)emblemDetails.hidden=nature.value==='by-election';
  }
  async function showVillageScope(r){
   const token=++detailRequest,{labels,dimensions}=villageReport;

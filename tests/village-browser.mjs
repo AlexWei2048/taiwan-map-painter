@@ -77,6 +77,7 @@ test('Village coverage links the actual date, archived units and separate by-ele
  await p.selectOption('#coverageStatusFilter','partial_verified');
  await p.locator('.village-audit-table tbody button').click();
  await p.fill('#villageAuditSearch','东门里');await p.locator('.audit-unit-list summary').click();
+ await p.locator('.audit-unit-list details[open] p').first().waitFor();
  assert.match(await p.innerText('.audit-unit-list'),/0001、0002、0003、0004/);
  await p.selectOption('#historyCoverageNature','by-election');
  await p.fill('#coverageCountyFilter','');
@@ -84,4 +85,20 @@ test('Village coverage links the actual date, archived units and separate by-ele
  await p.selectOption('#coverageStatusFilter','');
  assert.ok(await p.locator('.village-audit-table tbody button').count()>=2);
  await p.selectOption('#coverageLayer','core');assert.equal(await p.locator('#villageAuditYear').isVisible(),false);
+});
+test('Mobile map shortcuts and numeric key stay visible with a small viewport',async t=>{
+ const p=await page(t,route('president',2024,'台北市'),{width:390,height:844});
+ await p.selectOption('#villageMetric','share');
+ await p.locator('.village-legend-card .metric-chips i').first().waitFor();
+ for(const width of [320,390,768]){
+  await p.setViewportSize({width,height:844});
+  assert.ok(await p.locator('.village-legend-card').isVisible());
+  assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth),width);
+ }
+ await p.setViewportSize({width:390,height:844});
+ await p.click('#mobileResultsJump');await p.locator('#villageWorkspace tbody').first().waitFor();
+ await p.click('#mobileMapJump');await p.locator('#villageMap [data-decoration="scale-bar"]').waitFor();
+ assert.ok((await p.locator('#villageMap').boundingBox()).y<440);
+ await p.uncheck('#showLabels');await p.locator('#villageMap text[data-label-tier]').first().waitFor({state:'hidden'});
+ assert.ok(await p.locator('#villageMap [data-decoration="north-arrow"]').isVisible());
 });
