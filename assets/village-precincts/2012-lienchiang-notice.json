@@ -1,0 +1,104 @@
+{
+  "date": "2012-01-14",
+  "countyCode": "09007",
+  "nature": "regular",
+  "sources": [
+    {
+      "url": "https://web.cec.gov.tw/api/file/366e320d-4e49-4a18-ba13-2ca0e6c10a65.pdf#page=1",
+      "file": "sources/villages/raw/notices/bulletin2012.pdf.gz",
+      "sha256": "23dd25a219fef9e3eae075462b95bab16351dc1917da6faf3fefaefd11f69fb1"
+    }
+  ],
+  "locator": "公报正面第二项",
+  "scope": "nominal_only",
+  "rows": [
+    {
+      "number": "0001",
+      "town": "南竿鄉",
+      "scopeAsPrinted": [
+        "介壽村"
+      ],
+      "scopeStatus": "official_bulletin",
+      "aggregation": "single_village"
+    },
+    {
+      "number": "0002",
+      "town": "南竿鄉",
+      "scopeAsPrinted": [
+        "復興村",
+        "福沃村"
+      ],
+      "scopeStatus": "official_bulletin",
+      "aggregation": "joint_villages_no_split"
+    },
+    {
+      "number": "0003",
+      "town": "南竿鄉",
+      "scopeAsPrinted": [
+        "清水村",
+        "仁愛村",
+        "津沙村",
+        "馬祖村",
+        "珠螺村",
+        "四維村"
+      ],
+      "scopeStatus": "official_bulletin",
+      "aggregation": "joint_villages_no_split"
+    },
+    {
+      "number": "0004",
+      "town": "北竿鄉",
+      "scopeAsPrinted": [
+        "塘岐村",
+        "后沃村",
+        "橋仔村"
+      ],
+      "scopeStatus": "official_bulletin",
+      "aggregation": "joint_villages_no_split"
+    },
+    {
+      "number": "0005",
+      "town": "北竿鄉",
+      "scopeAsPrinted": [
+        "坂里村",
+        "白沙村",
+        "芹壁村"
+      ],
+      "scopeStatus": "official_bulletin",
+      "aggregation": "joint_villages_no_split"
+    },
+    {
+      "number": "0006",
+      "town": "莒光鄉",
+      "scopeAsPrinted": [
+        "青帆村",
+        "田沃村",
+        "西坵村"
+      ],
+      "scopeStatus": "official_bulletin",
+      "aggregation": "joint_villages_no_split"
+    },
+    {
+      "number": "0007",
+      "town": "莒光鄉",
+      "scopeAsPrinted": [
+        "大坪村",
+        "福正村"
+      ],
+      "scopeStatus": "official_bulletin",
+      "aggregation": "joint_villages_no_split"
+    },
+    {
+      "number": "0008",
+      "town": "東引鄉",
+      "scopeAsPrinted": [
+        "中柳村",
+        "樂華村"
+      ],
+      "scopeStatus": "official_bulletin",
+      "aggregation": "joint_villages_no_split"
+    }
+  ],
+  "returnCoverage": "not_assessed",
+  "allowAllocation": false
+}

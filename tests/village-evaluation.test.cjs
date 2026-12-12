@@ -98,3 +98,21 @@ test('Penghu keeps 0105 notice, printed reporting scope and shared returns apart
   assert.equal(s.units.filter(u=>u.scopeReason==='single_line_also_in_merged_scope').length,69);
  }
 });
+
+test('Nominal precinct announcements are scoped by date and do not create any votes',()=>{
+ const early=index.regular.filter(r=>r.year===2012&&r.county==='连江县'&&r.noticeFile);
+ assert.equal(early.length,2);
+ for(const r of early){
+  assert.equal(r.noticeStations,8);assert.equal(r.status.votes,'missing');
+  assert.equal(r.status.mapping,'partial_verified');assert.ok(!r.file);
+ }
+ const old=require('../assets/village-precincts/2012-lienchiang-notice.json');
+ const now=require('../assets/village-precincts/2024-lienchiang-notice.json');
+ assert.equal(old.rows.find(r=>r.scopeAsPrinted.includes('橋仔村')).number,'0004');
+ assert.equal(now.rows.find(r=>r.villages.includes('橋仔村')).station,'0007');
+ assert.equal(now.rows[5].villages.includes('橋仔村'),false);
+ const km=require('../assets/village-precincts/2024-kinmen-notice.json');
+ assert.equal(km.rows[3].ordinaryVillage,'東門里');
+ assert.equal(km.rows.filter(r=>r.indigenousTownwide).length,6);
+ assert.equal(index.summary.noticeStations,233);
+});

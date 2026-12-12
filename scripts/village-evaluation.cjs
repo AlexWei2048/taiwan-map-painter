@@ -112,6 +112,28 @@ function publish(read,save,report,tasks,recorded,summary){
   for(const c of archive.records)by.contests.push({...c,office:archive.office,id:[archive.office,c.date,c.county,c.district].join(':'),county:c.county||'跨县市',electorate:c.district==='平地少数民族南区'?'plains':'scope'});
  }
  const {regular,special,discovery}=catalog(read('reports/data-completeness.matrix.json'),by,recorded);
+ const notices=[
+  [2012,'连江县','lienchiang',8],[2024,'连江县','lienchiang',10],
+  [2024,'金门县','kinmen',95],[2024,'澎湖县','penghu',120]
+ ];
+ for(const [year,county,name,size] of notices){
+  const file='assets/village-precincts/'+year+'-'+name+'-notice.json',notice=read(file);
+  if(notice.rows.length!==size||!notice.date.startsWith(year+'-'))throw Error('设所资料年份或数量不符 '+file);
+  for(const r of regular.filter(r=>r.year===year&&r.county===county&&['president','legislative'].includes(r.office))){
+   if(r.date&&r.date!==notice.date)throw Error('投票日不符 '+r.id);
+   r.noticeFile=file;r.noticeStations=size;
+   if(!r.file&&r.state==='missing'){
+    r.date=notice.date;r.state='partial';r.status.mapping='partial_verified';
+    const pending=discovery.find(t=>t.id===r.id);
+    if(pending){
+     pending.noticeFile=file;pending.state=r.state;pending.date=notice.date;
+     pending.fields=pending.fields.filter(f=>f!=='polling_date'&&f!=='mapping');
+     pending.fields.push('ballot_specific_station_mapping');
+    }
+   }
+  }
+  for(const task of tasks)if(task.county===county&&task.year===year&&['president','legislative'].includes(task.office))task.noticeFile=file;
+ }
  const byTasks=special.map(({status,...s})=>({...s,fields:['actual_scope','election_date_roster','original_returns','statistics','boundary','mapping']}));
  const sum=k=>recorded.reduce((n,r)=>n+(r[k]??0),0);
  // A regional council shard cannot cover either reserved electorate.
@@ -131,7 +153,7 @@ function publish(read,save,report,tasks,recorded,summary){
  const index={schemaVersion:2,dimensions,labels,policy:'evidence_based',parentCoreUnchanged:true,
   summary:{regular:counts(regular),byElection:counts(special),parentChecks:sum('checks'),mappedStations:sum('stations'),
    referenceMatches:sum('matched'),combinedReferences:sum('combinedReferences'),officialCodesMissing:sum('missingCodes'),combined:sum('combined'),unresolved:sum('unresolved'),
-   storedScopes:recorded.length,errors:report.errors.length},
+   noticeStations:notices.reduce((a,r)=>a+r[3],0),storedScopes:recorded.length,errors:report.errors.length},
   regular,byElection:special};
  const link='reports/village-evaluation.json';
  report.evaluation=link;report.summary=index.summary;

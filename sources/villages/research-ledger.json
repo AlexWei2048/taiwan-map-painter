@@ -1083,6 +1083,41 @@
       "remaining": [
         "辖邻与分票种范围复核、历史边界及跨年比较"
       ]
+    },
+    {
+      "id": "offshore-notices-2012-2024",
+      "scope": "连江、金门 2012 或 2024 的当届投开票所普通配置，按适用年份核对",
+      "branch": "data/2024-offshore-notices",
+      "claimedAt": "2026-12-12T23:47:00+08:00",
+      "owner": "Work / Codex",
+      "taskIds": [
+        "2024-president-regional:09020",
+        "village-scope:president:2012:连江县",
+        "2024-president-regional:09007",
+        "2024-legislative-mountain:09020",
+        "2024-legislative-party:09020",
+        "2024-legislative-plains:09020",
+        "2024-legislative-regional:09020",
+        "village-scope:legislative:2012:连江县",
+        "2024-legislative-mountain:09007",
+        "2024-legislative-party:09007",
+        "2024-legislative-plains:09007",
+        "2024-legislative-regional:09007"
+      ],
+      "state": "accepted_official_notices",
+      "evidence": [
+        "sources/villages/2012-2024-offshore-evidence.json",
+        "reports/village-offshore-notices.json"
+      ],
+      "totals": {
+        "noticeStations": 113,
+        "additionalVotes": 0
+      },
+      "decision": "公告原件第 2 页与五种票均列桥仔村在第 7 所。金门普通辖邻不适用于集中开票的少数民族票。",
+      "remaining": [
+        "2012 连江原始票表",
+        "当届村界及跨年对应"
+      ]
     }
   ]
 }
