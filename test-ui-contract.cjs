@@ -398,31 +398,26 @@ test('County mayor legend contains only candidates actually represented by the m
  assert.match(app,/const emblem=logoFor\(row\.p\)/);
 });
 
-test('Vote-share gradient has stronger and monotonic color differences',()=>{
+test('Discrete map bands are monotone, distinguish zero and share exact endpoints with the legend',()=>{
  const core=require('./election-core.js');
- const colors=['#3664A8','#178565','#E2BF38','#B1445D','#777777'];
- const rgb=color=>[1,3,5].map(i=>parseInt(color.slice(i,i+2),16));
- const distance=(c1,c2)=>rgb(c1).reduce((sum,v,i)=>sum+Math.abs(v-rgb(c2)[i]),0);
- for(const color of colors){
-  const previous=v=>{const t=.13+.87*v/100;return '#'+rgb(color).map(c=>Math.round(255+(c-255)*t).toString(16).padStart(2,'0')).join('')};
-  const values=[0,10,20,30,35,40,45,50,55,60,70,80,90,100].map(v=>core.shade(color,v,0,100));
+ for(const color of ['#3664A8','#178565','#E2BF38','#B1445D','#777777','#000000']){
+  const values=[0,1,20,30,40,50,60].map(v=>core.shade(color,v,0,100));
+  const rgb=c=>[1,3,5].map(i=>parseInt(c.slice(i,i+2),16));
   const luminance=c=>{const [r,g,b]=rgb(c);return .2126*r+.7152*g+.0722*b};
-  for(let i=1;i<values.length;i++)assert.ok(luminance(values[i])<luminance(values[i-1]),'Value must darken monotonically: '+color);
-  const contrast=distance(core.shade(color,35,0,100),core.shade(color,55,0,100));
-  assert.ok(contrast>=distance(previous(35),previous(55))*1.4,'Typical vote shares must have stronger contrast: '+color);
-  assert.equal(core.shade(color,-1,0,100),values[0]);
-  assert.equal(core.shade(color,110,0,100),values[values.length-1]);
+  assert.deepEqual(values,core.bands(color).map(b=>b.color));
+  for(let i=1;i<values.length;i++)assert.ok(luminance(values[i-1])-luminance(values[i])>17);
+  assert.equal(core.shade(color,39.999,0,100),values[3]);
+  assert.equal(core.shade(color,100,0,100),values.at(-1));
+  assert.notEqual(core.shade(color,null,0,100),values[0]);
  }
  assert.throws(()=>core.shade('#3664A8',45,100,100),/上限/);
 });
-test('Gradient legend matches map shading with intermediate rate markers',()=>{
- assert.match(app,/for\(let step=0;step<=10;step\+\+\)/);
- assert.match(app,/ElectionCore\.shade\(row\.p\.color,value,domain\.min,domain\.max\)/);
- assert.match(app,/const stops=voteMetric\?\[0,\.5,1\]:\[0,\.25,\.5,\.75,1\]/);
+test('Canvas and prediction use metric-specific bands',()=>{
+ assert.match(app,/ElectionCore\.drawBands/);
  assert.match(app,/barHeight=m\.font\*1\.4/);
  assert.match(app,/state\.fillMode==='prediction'&&predictionUsesGradient\(\)/);
- assert.match(workspace,/ElectionCore\.shade\(p\.color,lead\.value,domain\.min,domain\.max\)/);
- assert.match(town,/ElectionCore\.shade\(p\.color,r\.value,predictionDomain\(\)\.min,predictionDomain\(\)\.max\)/);
+ assert.match(workspace,/ElectionCore\.shade\(p\.color,lead\.value,domain\.min,domain\.max,predictionIsVotes\(\)/);
+ assert.match(town,/ElectionCore\.shade\(p\.color,r\.value,predictionDomain\(\)\.min,predictionDomain\(\)\.max,predictionIsVotes\(\)/);
 });
 test('Highest-vote gradient uses leading margin not the winner own percentage',()=>{
  const core=require('./prediction-core.js'),townCore=require('./town-prediction-core.js');
@@ -532,7 +527,7 @@ test('Fixed reference-style margin classes use narrow competitive ranges',()=>{
  const ranges=[0,.9,1,1.001,5,5.001,10,10.001,15,15.001,20,20.001,25,25.001,29.99,30,30.001,60,100];
  const expected=[0,0,0,1,1,2,2,3,3,4,4,5,5,6,6,7,7,7,7];
  assert.deepEqual(ranges.map(v=>c.marginBandIndex(v)),expected);
- assert.deepEqual(c.marginBandLabels,['≤1','5','10','15','20','25','<30','≥30']);
+ assert.deepEqual(c.marginBandLabels,['≤1','≤5','≤10','≤15','≤20','≤25','<30','≥30']);
  const colors=['#3664A8','#178565','#E2BF38','#B1445D','#777777'];
  for(const color of colors){
   const bandColors=[0,3,8,13,18,23,27,30].map(v=>c.marginShade(color,v));
@@ -561,8 +556,8 @@ test('Margin map and legend share fixed 30-point bins while candidate rates reta
  assert.match(town,/按1、5、10、15、20、25、30以上分档/);
  assert.match(read('prediction-ui.js'),/predictionMarginLabel\(r\)/);
  assert.match(town,/predictionMarginLabel\(r\)/);
- assert.match(workspace,/ElectionCore\.shade\(p\.color,lead\.value,domain\.min,domain\.max\)/);
- assert.match(town,/ElectionCore\.shade\(p\.color,r\.value,predictionDomain\(\)\.min,predictionDomain\(\)\.max\)/);
+ assert.match(workspace,/ElectionCore\.shade\(p\.color,lead\.value,domain\.min,domain\.max,predictionIsVotes\(\)/);
+ assert.match(town,/ElectionCore\.shade\(p\.color,r\.value,predictionDomain\(\)\.min,predictionDomain\(\)\.max,predictionIsVotes\(\)/);
 });
 
 
@@ -1146,13 +1141,12 @@ test('Historical map legend has no subtitle and export images omit provenance pa
 
 test('2022 history has separate vote-share and vote-count gradients with full width',()=>{
  const history=read('history-2022.js'),workspace=read('history-workspace.js');
- assert.match(history,/ElectionCore\.shade\(color,value,range\.min,range\.max\)/);
+ assert.match(history,/ElectionCore\.shade\(color,value,range\.min,range\.max,metric\)/);
  assert.match(history,/const bx=x\+18,bw=width-36/);
- assert.match(history,/for\(let step=0;step<=10;step\+\+\)/);
+ assert.match(history,/ElectionCore\.drawBands/);
  assert.match(history,/'data-history-gradient-bar':party/);
- assert.match(history,/const stops=metric==='votes'\|\|metric==='seats'\?\[0,\.5,1\]:\[0,\.25,\.5,\.75,1\]/);
- assert.match(history,/'data-history-vote-tick'/);
- assert.match(history,/'data-history-rate-tick'/);
+ assert.match(read('election-core.js'),/'data-history-vote-tick'/);
+ assert.match(read('election-core.js'),/'data-history-rate-tick'/);
  assert.match(history,/metric==='votes'\?\(r\.top\?\.votes\?\?r\.voteLeaders\?\.\[0\]\?\.votes\?\?0\):r\.share/);
  assert.match(history,/metric==='votes'\?region\.top\?\.votes\|\|0:region\.share/);
  assert.doesNotMatch(history,/referenceVotes|referenceExact|中位数换算|historyVoteUnit/);

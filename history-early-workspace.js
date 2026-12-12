@@ -246,7 +246,7 @@ function voteMapModel(){
  return{values,parties:[...parties].sort((a,b)=>a.localeCompare(b,'zh-CN')),range};
 }
 function voteTone(p,value,range){
- const color=partyColorOf(p);return typeof tone==='function'?tone(color,value,range):earlyVoteTone(color,value,range);
+ const color=partyColorOf(p);return ElectionCore.shade(color,value,range.min,range.max,ctx.metric);
 }
 function voteFill(defs,v,range,width){
  if(!v)return EARLY_MAP_STATES.missing.color;
@@ -256,16 +256,19 @@ function voteFill(defs,v,range,width){
 function voteTick(v){return ctx.metric==='share'?Math.round(v)+'%':Math.round(v).toLocaleString('zh-CN')+'票'}
 function setVoteLegend(model){
  voteLegend=model;
- const ticks=[0,model.range.max/2,model.range.max];
- legend=model.parties.flatMap(p=>ticks.map(v=>({label:p+' · '+voteTick(v),color:voteTone(p,v,model.range)})));
+ legend=model.parties.flatMap(p=>ElectionCore.bands(partyColorOf(p),0,model.range.max,ctx.metric).map(b=>({label:p+' · '+b.label,color:b.color})));
  legend.push(...visibleStatuses());
- const box=$('earlyHistoryLegend');box.replaceChildren(...model.parties.map(p=>{const a=el('span'),sw=el('i');sw.style.background='linear-gradient(90deg,'+voteTone(p,0,model.range)+','+voteTone(p,model.range.max,model.range)+')';a.append(sw,doc.createTextNode(p+' · '+voteTick(0)+'—'+voteTick(model.range.max)));return a}),el('small',voteTitle()+'的'+metricTitle()+'；仅显示票数闭合的已收录地区，未填色的地区状态见图例，不等于零票。共同选区不分摊票数。'));
+ const box=$('earlyHistoryLegend');box.replaceChildren(...legend.map(r=>{const a=el('span'),sw=el('i');sw.style.background=r.color;a.append(sw,doc.createTextNode(r.label));return a}),el('small','仅显示票数闭合的已收录地区。共同选区不分摊票数。'));
 }
 function drawVoteLegend(node,model){
  const statusRows=visibleStatuses(),w=340,h=64+model.parties.length*51+statusRows.length*20;
  node.dataset.historyBox=[0,0,w,h].join(',');
  node.append(svg('rect',{x:0,y:0,width:w,height:h,rx:12,fill:'#fff',stroke:'#dce5df'}),svg('text',{x:16,y:24,'font-size':15,'font-weight':700,fill:'#294a3a'},voteTitle()+' · '+metricTitle()));
- model.parties.forEach((p,i)=>{const y=42+i*51,id='early-vote-gradient-'+i,defs=svg('defs'),g=svg('linearGradient',{id,x1:'0%',x2:'100%',y1:'0%',y2:'0%'});for(const f of [0,.25,.5,.75,1])g.append(svg('stop',{offset:f*100+'%','stop-color':voteTone(p,model.range.max*f,model.range)}));defs.append(g);node.append(defs,svg('text',{x:16,y:y+10,'font-size':12,fill:'#426052'},p),svg('rect',{x:16,y:y+15,width:308,height:10,rx:2,fill:'url(#'+id+')'}));[0,.5,1].forEach(f=>node.append(svg('text',{x:16+308*f,y:y+39,'font-size':10,'text-anchor':f===0?'start':f===1?'end':'middle',fill:'#526c60'},voteTick(model.range.max*f))))});
+ model.parties.forEach((p,i)=>{
+  const y=42+i*51;
+  node.append(svg('text',{x:16,y:y+10,'font-size':12,fill:'#426052'},p+(ctx.metric==='share'?' · 0%–100%':'')));
+  ElectionCore.drawBands(svg,node,partyColorOf(p),model.range,ctx.metric,16,y+15,308,11,13);
+ });
  statusRows.forEach((r,i)=>{const y=44+model.parties.length*51+i*20;node.append(svg('rect',{x:16,y,width:12,height:12,fill:r.color}),svg('text',{x:34,y:y+10,'font-size':11,fill:'#526c60'},r.label))});
 }
 function drawLegend(){
@@ -472,7 +475,7 @@ function drawMap(){
  for(const f of fs){const county=n(f.county||f.name),name=n(f.name),fr=mapRows.filter(r=>matchingCounty(r,county)&&(!town||townKey(r.county,r.district,n)===townKey(county,name,n))),d=groupData(fr);
   const presentation=seatPresentation(fr,ctx);if(is1989())presentation.badges=false;let fill='#d9dfdc',ps=d.leaders.filter(p=>p!=='政党待核'),detail=fr.length?d.o.listed+'席（已核 '+d.o.confirmed+'） · '+d.o.parties.map(p=>p.party+' '+p.listed+'席').join('、'):'暂无可匹配的结果';
   const v=voteModel?.values.get(f);
-  if(ctx.metric!=='party'){ps=v?.leaders||[];detail=v?v.names.join('、')+' · '+fmt(v.votes)+'票 · '+pct(v.share):'当前地区缺少完整可比较票表';}
+  if(ctx.metric!=='party'){ps=v?.leaders||[];detail=v?v.names.join('、')+' · '+fmt(v.votes)+'票 · '+pct(v.share)+' · '+ElectionCore.band('#147d68',ctx.metric==='votes'?v.votes:v.share,0,voteModel.range.max,ctx.metric).label:'当前地区缺少完整可比较票表';}
   for(const p of ps)used.add(p);
   if(is1989()&&ctx.county&&ctx.metric==='party'&&fr.length)fill='#f0f3ed';else if(presentation.badges&&presentation.seats)fill='#f0f3ed';
   else if(voteModel)fill=voteFill(defs,v,voteModel.range,Math.max(2,font*.28));

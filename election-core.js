@@ -40,26 +40,67 @@
   if(value===null||!Number.isFinite(value))return{status:'missing',message:metric==='votes'?'仅有得票率，缺少得票数':'无法计算得票率'};
   return{status:'winner',leader,value,derivedTotal:valid.derivedTotal,totalVotes:valid.denominator};
  }
- function shade(hex,value,min,max,lightness=.10){
-  if(!/^#[\da-f]{6}$/i.test(hex))hex='#147d68';
-  if(![value,min,max].every(Number.isFinite)||max<=min)throw Error('渐变上限必须大于下限');
-  const ratio=Math.max(0,Math.min(1,(value-min)/(max-min)));
-  // A stronger mid-range slope makes typical 30-70% vote shares visibly different.
-  // Keep each party's hue: near-white at the low end, rich party color at the high end.
-  const eased=ratio*ratio*ratio*(ratio*(ratio*6-15)+10);
-  const amount=lightness+(1-lightness)*eased;
-  const channels=[1,3,5].map(i=>parseInt(hex.slice(i,i+2),16));
-  const brightness=(channels[0]*.2126+channels[1]*.7152+channels[2]*.0722)/255;
-  const darkLimit=.14+.18*Math.max(0,Math.min(1,(brightness-.55)/.45));
-  return '#'+channels.map(channel=>{
-   const rich=channel*(1-darkLimit*eased);
-   return Math.round(255+(rich-255)*amount).toString(16).padStart(2,'0');
-  }).join('');
+ // Every numeric fill, swatch and tooltip resolves the same lower-inclusive bin.
+ // Absolute counts use rounded thresholds for the current range. Zero stands alone.
+ const scales=new Map();
+ function bands(hex,min=0,max=100,metric='share'){
+  if(![min,max].every(Number.isFinite)||max<=min)throw Error('分级上限必须大于下限');
+  const key=[hex,min,max,metric].join('/');
+  if(scales.has(key))return scales.get(key);
+  const unit=({votes:'票',registered:'人',seats:'席',delta:'个百分点'})[metric]||'%';
+  const count=['票','人','席'].includes(unit);
+  const steps=metric==='delta'?[1,5,10,20,30]:metric==='validRate'?[95,97,98,99,99.5]:
+   metric==='turnout'?[40,50,60,70,80]:[20,30,40,50,60];
+  const round=n=>Number(n.toPrecision(3));
+  const thresholds=count?[.2,.4,.6,.8].map(f=>Math.ceil(round(min+(max-min)*f))).filter(n=>n>1&&n<=max):
+   steps.map(v=>metric==='delta'?v:round(min+(max-min)*v/100));
+  const cuts=[...new Set(thresholds.filter(n=>n>0))];
+  const bounds=[0,...cuts],fmt=v=>v.toLocaleString('zh-CN',{maximumFractionDigits:10});
+  const result=[{start:0,label:'0'+unit,short:'0',color:'#f5f2e8'},...bounds.map((lo,i)=>{
+   const hi=cuts[i],start=count?lo||1:lo;
+   const label=count?(hi===start+1?fmt(start):hi?fmt(start)+'–'+fmt(hi-1):'≥'+fmt(start)):
+     !lo?'0 < 值 < '+fmt(hi):hi?fmt(lo)+' ≤ 值 < '+fmt(hi):'≥'+fmt(lo);
+   const short=!i?(hi?'＜'+fmt(hi):'＞0'):'≥'+fmt(lo);
+   return {start,color:stepColor(hex,i,Math.max(1,cuts.length)),label:label+unit,short};
+  })];
+  if(scales.size>256)scales.clear();
+  scales.set(key,result);return result;
+ }
+ function stepColor(hex,i,last){
+  if(!/^#[0-9a-f]{6}$/i.test(hex))hex='#147d68';
+  const channels=[1,3,5].map(k=>parseInt(hex.slice(k,k+2),16));
+  const light=channels[0]*.2126+channels[1]*.7152+channels[2]*.0722;
+  const target=222-(222-Math.min(88,light*.86))*i/last;
+  return '#'+channels.map(c=>Math.round(target<light?c*target/light:255-(255-c)*(255-target)/Math.max(1,255-light)).toString(16).padStart(2,'0')).join('');
+ }
+ function band(hex,value,min,max,metric){
+  if(!Number.isFinite(value))return {label:'无数据',color:'#d9dfdc'};
+  const rows=bands(hex,min,max,metric);
+  if(value<=0)return rows[0];
+  for(let i=rows.length-1;i>1;i--)if(value>=rows[i].start)return rows[i];
+  return rows[1];
+ }
+ function shade(hex,value,min,max,metric){return band(hex,value,min,max,metric).color}
+ const unitIsRate=m=>['share','turnout','validRate'].includes(m);
+ function drawBands(svg,parent,hex,range,metric,x,y,width,height,font,attrs={}){
+  const rows=bands(hex,range.min,range.max,metric),w=width/rows.length;
+  const group=svg('g',{...attrs,width,'data-scale':metric,'aria-label':rows.map(b=>b.label).join('，')});
+  const tick=metric==='votes'?'data-history-vote-tick':metric==='seats'?'data-history-seat-tick':'data-history-rate-tick';
+  rows.forEach((b,i)=>{
+   const chip=svg('rect',{x:x+i*w,y,width:w,height,fill:b.color,stroke:'#fff','stroke-width':1,'data-band':b.label});
+   const tip=svg('title',{});tip.textContent=b.label+(unitIsRate(metric)&&i===rows.length-1?'（上限 100%）':'');chip.append(tip);
+   const t=svg('text',{x:x+(i+.5)*w,y:y+height+font*.94,'font-size':font*.76,'text-anchor':'middle',fill:'#354e43',[tick]:i});
+   t.textContent=b.short+(i===0?b.label.slice(1):'');
+   if(t.textContent.length*font*.46>w-2){t.setAttribute('textLength',w-2);t.setAttribute('lengthAdjust','spacingAndGlyphs')}
+   group.append(chip,t);
+  });
+  parent.append(group);
  }
  // Leading-margin colors use fixed bands, independent of the map's current vote spread.
  // Bands follow the 1/5/10/15/20/25/30+ percentage-point thresholds used
  // in reference election maps. The final band includes 30 and above.
- const marginBandLabels=Object.freeze(['≤1','5','10','15','20','25','<30','≥30']);
+ const marginBandLabels=Object.freeze(['≤1','≤5','≤10','≤15','≤20','≤25','<30','≥30']);
+ const marginIntervals=['≤1','>1 至 5','>5 至 10','>10 至 15','>15 至 20','>20 至 25','>25 且 <30','≥30'];
  const marginBandLimits=Object.freeze([1,5,10,15,20,25,30]);
  function marginBandIndex(value){
   if(!Number.isFinite(value)||value<=1)return 0;
@@ -69,9 +110,7 @@
  }
  function marginShade(hex,value){
   const i=marginBandIndex(value);
-  // Use evenly distinguishable shades with stronger steps at narrow margins.
-  const t=Math.pow(i/7,.78);
-  return shade(hex,t*30,0,30);
+  return stepColor(hex,i,7);
  }
  function csv(text){
   const rows=[];let row=[],value='',quoted=false;
@@ -79,6 +118,6 @@
   for(let i=0;i<text.length;i++){const c=text[i];if(c==='"'){if(quoted&&text[i+1]==='"'){value+='"';i++}else if(!quoted&&value!=='')throw Error('CSV 引号位置不正确');else quoted=!quoted;}else if(c===','&&!quoted){row.push(value);value='';}else if((c==='\r'||c==='\n')&&!quoted){if(c==='\r'&&text[i+1]==='\n')i++;row.push(value);if(row.some(x=>x.trim()))rows.push(row);row=[];value='';}else value+=c;}
   if(quoted)throw Error('CSV 引号未闭合');row.push(value);if(row.some(x=>x.trim()))rows.push(row);return rows;
  }
- const api={number,validate,summarize,shade,marginShade,marginBandIndex,marginBandLabels,csv};
+ const api={number,validate,summarize,shade,bands,band,drawBands,marginShade,marginBandIndex,marginBandLabels,marginIntervals,csv};
  if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.ElectionCore=api;
 })(typeof globalThis!=='undefined'?globalThis:this);

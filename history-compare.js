@@ -298,6 +298,20 @@ function setBox(){
 function color(p){if(!p)return '#edf1e9';if(typeof isIndependentParty==='function'&&isIndependentParty(p))return '#000000';return (typeof partyMatch==='function'?partyMatch(p)?.color:null)||'#87988e'}
 const rate=v=>Number.isFinite(v)?v.toFixed(2)+'%':'—',signed=(v,d=2)=>Number.isFinite(v)?(v>0?'+':'')+v.toFixed(d):'—';
 function seatBaseMax(){return Math.max(1,...(models?[...models[0].summary.counties.values()].map(r=>r.seats??0):[]))}
+function changeMetric(){return ['share','turnout'].includes(mode.value)?'delta':mode.value}
+function comparisonChips(){
+ const metric=mode.value,isProfile=['registered','turnout'].includes(metric);
+ if(metric==='turnover'||(!party.value&&!isProfile))return [];
+ const ceiling=metric==='votes'?voteBaseMax():metric==='seats'?seatBaseMax():isProfile?profileBaseMax(metric):100;
+ const chips=ElectionCore.bands(isProfile?'#287963':color(party.value),0,ceiling,metric).map(b=>[b.color,(metric==='results'?'两图':'左图')+' '+b.label]);
+ if(metric!=='results'){
+  const max=metric==='votes'?voteChangeMax():metric==='seats'?seatChangeMax():isProfile?profileDeltaMax(metric):30;
+  chips.push(['#f1f0ec','右图 无变化']);
+  for(const [hex,name] of [['#2166ac','增加'],['#b35806','减少']])
+   for(const b of ElectionCore.bands(hex,0,max,changeMetric()).slice(1))chips.push([b.color,name+' '+b.label]);
+ }
+ return chips.concat([['#d9dfdc','缺档或不可比']]);
+}
 function drawMap(model,id,index){
  const graph=$(id);graph.replaceChildren();const defs=svg('defs');graph.append(defs);
  const previousShapes=index===1?new Map(models[0].shapes.map(f=>[shapeKey(f),f])):null;
@@ -309,12 +323,12 @@ function drawMap(model,id,index){
   else if(!selected&&leaders.length===1)fill=color(leaders[0]);
   else if(!selected&&leaders.length>1){const pid='compare-tie-'+index+'-'+defs.childElementCount,g=svg('linearGradient',{id:pid,x1:'0%',y1:'0%',x2:'100%',y2:'100%'});leaders.forEach((p,i)=>{g.append(svg('stop',{offset:(i/leaders.length*100)+'%','stop-color':color(p)}),svg('stop',{offset:((i+1)/leaders.length*100)+'%','stop-color':color(p)}))});defs.append(g);fill='url(#'+pid+')'}
   const profileMode=['turnout','registered'].includes(mode.value),baseProfile=profileMode&&index===0&&entry?.complete?entry.profile?.[mode.value]:null;
-  if(profileMode&&index===0)fill=Number.isFinite(baseProfile)?ElectionCore.shade('#287963',baseProfile,0,profileMax):'#d9dfdc';
+  if(profileMode&&index===0)fill=Number.isFinite(baseProfile)?ElectionCore.shade('#287963',baseProfile,0,profileMax,mode.value):'#d9dfdc';
   const baseVotes=index===0&&mode.value==='votes'&&selected,baseVote=baseVotes&&entry?.complete?entry.parties[selected]?.votes:null;
-  if(baseVotes)fill=Number.isFinite(baseVote)?ElectionCore.shade(color(selected),baseVote,0,voteMax):'#d9dfdc';
+  if(baseVotes)fill=Number.isFinite(baseVote)?ElectionCore.shade(color(selected),baseVote,0,voteMax,'votes'):'#d9dfdc';
   const baseSeats=index===0&&mode.value==='seats'&&selected;
   const seats=baseSeats&&entry?.complete&&entry.seats!==null?(entry.parties[selected]?.seats||0):null;
-  if(baseSeats)fill=Number.isFinite(seats)?ElectionCore.shade(color(selected),seats,0,seatMax):'#d9dfdc';
+  if(baseSeats)fill=Number.isFinite(seats)?ElectionCore.shade(color(selected),seats,0,seatMax,'seats'):'#d9dfdc';
   const changeMode=index===1&&mode.value!=='results'&&(mode.value==='turnover'||profileMode||selected);
   let change=null,changeLabel='';
   if(changeMode){
@@ -324,7 +338,7 @@ function drawMap(model,id,index){
     changeLabel=change?change.from+' → '+change.to+(change.changed?'（易手）':'（党籍未变）'):'不可比较';
    }else{
     const max=changeMax;
-    fill=Number.isFinite(change)?Math.abs(change)<.005?'#f1f0ec':ElectionCore.shade(change>0?'#26744e':'#a94b35',Math.min(max,Math.abs(change)),0,max):'#d9dfdc';
+    fill=Number.isFinite(change)?change===0?'#f1f0ec':ElectionCore.shade(change>0?'#2166ac':'#b35806',Math.abs(change),0,max,changeMetric()):'#d9dfdc';
     changeLabel=Number.isFinite(change)?signed(change,['seats','votes','registered'].includes(mode.value)?0:2)+(mode.value==='seats'?' 席':mode.value==='votes'?' 票':mode.value==='registered'?' 人':' 个百分点'):'不可比较';
    }
   }
@@ -334,6 +348,14 @@ function drawMap(model,id,index){
   if(boundaryPending)fill='#b9aaa1';else if(scope==='no-election')fill='#fff';
   const scopeLabel=boundaryPending?'历史边界待核':scope==='no-election'?'当批未举行选举':'';
   const path=svg('path',{d:f.d,fill,'data-scope-status':boundaryPending?'unresolved':scope,stroke:name===chosen?'#182d26':'#546f62','stroke-width':name===chosen?2.5:.8,'vector-effect':'non-scaling-stroke','fill-rule':f.fillRule||'evenodd',tabindex:'0',role:'button','aria-label':areaLabel(name)+' '+(scopeLabel|| (changeMode?changeLabel:profileMode?(Number.isFinite(baseProfile)?(mode.value==='turnout'?rate(baseProfile):baseProfile.toLocaleString('zh-CN')+' 人'):'统计待核'):baseVotes?(Number.isFinite(baseVote)?baseVote+' 票':'缺档或未参选'):baseSeats?(Number.isFinite(seats)?seats+' 席':'席次待核'):entry?.complete?(selected?(Number.isFinite(share)?rate(share):metricState(entry,selected)):leaders.join('、')||'席次待核'):metricState(entry,selected)))});
+  if(!scopeLabel){
+   const v=changeMode?change:baseVotes?baseVote:baseSeats?seats:profileMode?baseProfile:share;
+   if(Number.isFinite(v)&&mode.value!=='turnover'){
+    const kind=changeMode?changeMetric():mode.value;
+    const limit=changeMode?changeMax:baseVotes?voteMax:baseSeats?seatMax:profileMode?profileMax:100;
+    path.setAttribute('aria-label',path.getAttribute('aria-label')+' · '+(changeMode&&v===0?'无变化':ElectionCore.band('#147d68',Math.abs(v),0,limit,kind).label));
+   }
+  }
   path.dataset.compareArea=name;const title=svg('title');title.textContent=path.getAttribute('aria-label');path.append(title);path.onclick=()=>{chosen=name;county.value=name;render()};path.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();chosen=name;county.value=name;render()}};graph.append(path);
  }
 }
@@ -396,7 +418,13 @@ function render(){
  const body=node('tbody'),parties=[...new Set([...Object.keys(x?.parties||{}),...Object.keys(y?.parties||{})])].sort((p,q)=>(y?.parties[q]?.votes||0)-(y?.parties[p]?.votes||0)||p.localeCompare(q,'zh-CN'));
  for(const p of parties){const tr=node('tr'),l=x?.parties[p],r=y?.parties[p],d=available?delta(x,y,p):{};for(const v of [p,rate(l?.share),rate(r?.share),signed(d.share),x?.complete&&x.seats!==null?(l?.seats||0):'—',y?.complete&&y.seats!==null?(r?.seats||0):'—',signed(d.seats,0),Number.isFinite(l?.votes)?l.votes.toLocaleString('zh-CN'):'—',Number.isFinite(r?.votes)?r.votes.toLocaleString('zh-CN'):'—',signed(d.votes,0)])tr.append(node('td',v));body.append(tr)}
  table.append(body);host.append(table);renderRanking();
- $('compareLegend').textContent=mode.value==='turnover'?'左图为左届当选政党；右图橙色为党籍易手、浅绿色为党籍未变、灰色不可比。无党籍归为同一类别，不代表同一候选人。':mode.value==='seats'?'左图为所选政党左届席次（0—'+seatBaseMax()+' 席）；右图为右届减左届席次（绿增、红减，最大绝对变化 '+seatChangeMax()+' 席；灰色不可比）。':['turnout','registered'].includes(mode.value)?'左图为原届已核实统计；右图为右届减左届（绿增、红减；灰色不可比或缺档）。不同身份选票分开计算。':mode.value==='votes'?'左图为原届得票数（0—'+voteBaseMax().toLocaleString('zh-CN')+'票）；右图为右届减左届票数（绿增、红减；灰色不可比）。':mode.value==='share'?'左图为原届得票率；右图为右届减左届的百分点变化（绿增、红减，绝对值≥30百分点同为最深色，灰色不可比）。':party.value?'同一政党得票率：0%—100%；未参选或缺档为灰色。':!seatAllowed(as)?'颜色表示最高票政党；并列使用多色。':'颜色表示当选席次最多政党；并列使用多色。';
+ $('compareLegend').textContent=mode.value==='turnover'?'左图为左届当选政党；右图橙色为党籍易手、浅绿色为党籍未变、灰色不可比。无党籍归为同一类别，不代表同一候选人。':mode.value==='seats'?'左图为所选政党左届席次（0—'+seatBaseMax()+' 席）；右图为右届减左届席次（蓝增、橙减，最大绝对变化 '+seatChangeMax()+' 席；灰色不可比）。':['turnout','registered'].includes(mode.value)?'左图为原届已核实统计；右图为右届减左届（蓝增、橙减；灰色不可比或缺档）。不同身份选票分开计算。':mode.value==='votes'?'左图为原届得票数（0—'+voteBaseMax().toLocaleString('zh-CN')+'票）；右图为右届减左届票数（蓝增、橙减；灰色不可比）。':mode.value==='share'?'左图为原届得票率；右图为右届减左届的百分点变化（蓝增、橙减，绝对值≥30百分点同为最深色，灰色不可比）。':party.value?'同一政党得票率：0%—100%；未参选或缺档为灰色。':!seatAllowed(as)?'颜色表示最高票政党；并列使用多色。':'颜色表示当选席次最多政党；并列使用多色。';
+ const swatches=node('div');swatches.className='metric-chips';swatches.id='compareChips';
+ $('compareChips')?.remove();
+ for(const [hex,label] of comparisonChips()){
+  const item=node('span'),dot=node('i');dot.style.background=hex;item.append(dot,label);swatches.append(item);
+ }
+ $('compareLegend').after(swatches);
  const scopeStatuses=new Set([...$('compareMapA').querySelectorAll('[data-scope-status]'),...$('compareMapB').querySelectorAll('[data-scope-status]')].map(p=>p.dataset.scopeStatus));
  if(scopeStatuses.has('no-election'))$('compareLegend').textContent+=' 白色：当批未举行选举。';
  if(scopeStatuses.has('unresolved'))$('compareLegend').textContent+=' 灰褐色：历史边界待核，仅可查统计表。';
@@ -405,7 +433,7 @@ function render(){
 }
 async function refresh(){
  syncLevel();const my=++token,o=office.value,b=ballot.value,y1=Number(left.value),y2=Number(right.value),grain=level.value;models=null;drawnModels=null;
- $('compareMapA').replaceChildren();$('compareMapB').replaceChildren();$('compareTable').replaceChildren();if(ranking){ranking.hidden=true;rankingLimit=30;}$('compareLegend').textContent='';for(const id of ['compareExportSvg','compareExportCsv','compareExportPng','compareExportPdf'])$(id).disabled=true;
+ $('compareMapA').replaceChildren();$('compareMapB').replaceChildren();$('compareTable').replaceChildren();if(ranking){ranking.hidden=true;rankingLimit=30;}$('compareLegend').textContent='';$('compareChips')?.remove();for(const id of ['compareExportSvg','compareExportCsv','compareExportPng','compareExportPdf'])$(id).disabled=true;
  if(y1===y2){status.textContent='请选择不同届次';return}
  status.textContent='正在载入两届正式历史资料…';
  try{
@@ -467,6 +495,7 @@ function exportGraph(){
  else entries=[...new Set(models.flatMap(m=>[...m.summary.counties.values()].flatMap(r=>r.leader||[])))].map(p=>[color(p),p]).concat([['#edf1e9','无适用或可核实结果']]);
  // Include both the left-map party colors and the right-map change legend in turnover mode.
  if(mode.value==='turnover')entries=[...new Set([...a.counties.values()].flatMap(r=>r.leader||[]))].map(p=>[color(p),p]).concat(entries);
+ const chips=comparisonChips();if(chips.length)entries=chips;
  let lx=pad,ly=826;
  for(const [c,name] of entries){
   const width=40+[...name].length*17;

@@ -383,7 +383,7 @@ result.append(el('p',c.status==='catalog-only'?'已确认场次，候选人票�
   layer.append(leaders,texts);return (allowIndex?index:[]).sort((a,b)=>(Number(a.number)||Infinity)-(Number(b.number)||Infinity));
  }
  // Same row geometry, emblem, type and header as the regular history legend.
- let byGradientSequence=0;
+
  function buildByLegend(entries,title,metric,maxValue,maxWidth,seatInfo=null,voteRows=[],docked=false){
   const font=Math.max(docked?15:11,Math.min(22,Number(state.legend.fontSize)||12)),g=legendRowGeometry(font);
   const width=docked?maxWidth:Math.min(maxWidth,Math.max(300,g.labelX+font*9+18)),titles=legendTextLines(title,width-36,font+1),voteSegments=metric==='party'?HistoryCore.voteLegendComposition(voteRows,entries.filter(e=>e.party)):[],composition=voteSegments.length>0,chartHeight=seatInfo?Math.max(font*8.5,width*.45+font*2.5):0,header=Math.max(48,24+titles.length*(font+1)*1.3)+(seatInfo?chartHeight+8:composition?font*2.25+12:0);
@@ -406,10 +406,7 @@ result.append(el('p',c.status==='catalog-only'?'已确认场次，候选人票�
    if(e.detail.length)appendLegendLines(row,svg('text',{x:e.x,y:y+font+1+e.lines.length*font*1.4,'font-size':font*.88,fill:'#526c60'}),e.detail,e.x,font*1.25);
    if(e.seatColumns){row.append(svg('text',{x:width-14-font*4.1,y:y+font+1,'text-anchor':'end','font-size':font*.94,fill:'#426052'},e.count+'席'),svg('text',{x:width-14,y:y+font+1,'text-anchor':'end','font-size':font*.94,fill:'#426052'},e.share==='得票率暂无资料'?'—':e.share));}
    if(e.party&&metric!=='party'){
-    const gy=y+e.h-font*2.8,bw=width-36,id='by-election-gradient-'+(++byGradientSequence)+'-'+i,defs=svg('defs'),gradient=svg('linearGradient',{id,x1:'0%',x2:'100%',y1:'0%',y2:'0%'});
-    gradient.append(svg('stop',{offset:'0%','stop-color':e.color,'stop-opacity':.12}),svg('stop',{offset:'100%','stop-color':e.color}));
-    defs.append(gradient);row.append(defs,svg('rect',{x:18,y:gy,width:bw,height:font*1.1,rx:3,fill:'url(#'+id+')',stroke:'#b0bcb1','stroke-width':.55}));
-    for(const fraction of [0,.5,1])row.append(svg('text',{x:18+bw*fraction,y:gy+font*2.1,'text-anchor':fraction===0?'start':fraction===1?'end':'middle','font-size':font*.76,fill:'#526c60'},metric==='share'?Math.round(100*fraction)+'%':fmt(Math.round(maxValue*fraction))+'票'));
+    ElectionCore.drawBands(svg,row,e.color,{min:0,max:maxValue},metric,18,y+e.h-font*2.8,width-36,font*1.1,font);
    }
    root.append(row);y+=e.h;
   }return root;
@@ -523,7 +520,9 @@ result.append(el('p',c.status==='catalog-only'?'已确认场次，候选人票�
    const metric=ctx.metric||'party',metricValue=r=>metric==='share'?r.share:r.votes;
    const chosenRow=rows=>{if(ctx.party){const group=rows?.filter(r=>partyName(r.party)===ctx.party);if(!group?.length)return null;return {...group[0],votes:group.reduce((v,r)=>v+r.votes,0),share:group.every(r=>Number.isFinite(r.share))?group.reduce((v,r)=>v+r.share,0):null}}return ctx.candidate?rows?.find(r=>n(r.name)===ctx.candidate):rows?.[0]};
    const maxValue=metric==='share'?100:Math.max(1,...(showTown.length?showTown.map(z=>chosenRow(candidateRows(selected,z.tr))):latest.map(c=>chosenRow(candidateRows(c)))).map(r=>r?.votes||0));
-   const shade=r=>{if(!r||!Number.isFinite(metricValue(r)))return pending;const p=party(r.party),hex=p.color.replace('#','');if(!/^[0-9a-f]{6}$/i.test(hex))return p.color;const ratio=.12+.88*Math.min(1,Math.max(0,metricValue(r)/maxValue));return '#'+[0,2,4].map(i=>Math.round(255+(parseInt(hex.slice(i,i+2),16)-255)*ratio).toString(16).padStart(2,'0')).join('')};
+   const bin=r=>ElectionCore.band(party(r.party).color,metricValue(r),0,maxValue,metric);
+   const shade=r=>r&&Number.isFinite(metricValue(r))?bin(r).color:pending;
+   const interval=r=>metric==='party'?'':' · '+bin(r).label;
    const legendCounts=new Map(),singleContest=latest.length===1&&latest[0].seats===1;
    const voteRows=(showTown.length?(focus?[focus.tr]:townRows(selected)).flatMap(tr=>candidateRows(selected,tr)||[]):latest.flatMap(c=>candidateRows(c)||[])).map(r=>({...r,party:partyName(r.party),name:n(r.name)}));
    const candidateLegend=singleContest&&!ctx.party;
@@ -552,7 +551,7 @@ result.append(el('p',c.status==='catalog-only'?'已确认场次，候选人票�
     if(!showTown.length){if(metric==='party'){for(const winner of winners)addLegend(party(winner.party),winner);}else if(row&&Number.isFinite(metricValue(row)))addLegend(party(row.party),row);}
     // A town map represents local leading candidates, not a blanket county
     // winner fill behind missing or unmatched township data.
-    const path=drawShape(locations,f,showTown.length?neutral:fill,contestText(c)+(w?' · '+w.name:c.status==='catalog-only'?' · 票表待补':'')+(row?' · '+(ctx.party||n(row.name))+' '+fmt(row.votes)+'票 '+rate(row.share):''),c.id,action,local==='mayor'?'county':local==='township'?'town':'district');
+    const path=drawShape(locations,f,showTown.length?neutral:fill,contestText(c)+(w?' · '+w.name:c.status==='catalog-only'?' · 票表待补':'')+(row?' · '+(ctx.party||n(row.name))+' '+fmt(row.votes)+'票 '+rate(row.share)+interval(row):''),c.id,action,local==='mayor'?'county':local==='township'?'town':'district');
     path.dataset.byParties=JSON.stringify(metric==='party'?winners.map(r=>partyName(r.party)):row?[partyName(row.party)]:[]);
     // Preserve the actual geometry. A ring makes a small contest visible without enlarging its boundary.
     if(!selected&&!showTown.length&&!f.coverageOnly&&Math.min(f.box[2]-f.box[0],f.box[3]-f.box[1])*t.scale<19){
@@ -578,10 +577,10 @@ result.append(el('p',c.status==='catalog-only'?'已确认场次，候选人票�
    }else shown=1;
    const voteTies=[];
    for(const {tr,feature,top,leaders} of showTown){
-    const tied=!ctx.party&&!ctx.candidate&&leaders.length>1,tieColors=tied?leaders.map(r=>{const p=party(r.party);return {id:p.name,color:p.color}}):[];
+    const tied=!ctx.party&&!ctx.candidate&&leaders.length>1,tieColors=tied?leaders.map(r=>{const p=party(r.party);return {id:p.name,color:metric==='party'?p.color:shade(r)}}):[];
     if(tied)voteTies.push(tieColors);
     const action=()=>openMapResult(selected,tr),aria=n(tr.name)+(partialTown(tr)?' · 仅部分资料，暂不按得票填色':tied?' · 最高票并列：'+leaders.map(r=>n(r.name)+'（'+partyName(r.party)+'）').join('、')+' · 各 '+fmt(leaders[0].votes)+'票':top?' · '+top.name+'得票领先':' · 无唯一领先者');
-    const r=partialTown(tr)?null:chosenRow(candidateRows(selected,tr));const path=drawShape(locations,feature,partialTown(tr)?hatch:tied?localTiePatternFill(defs,tieColors):metric==='party'?top?.color||pending:r?shade(r):neutral,aria+(r?' · '+n(r.name)+' '+fmt(r.votes)+'票 '+rate(r.share):''),tr.name,action,'town');
+    const r=partialTown(tr)?null:chosenRow(candidateRows(selected,tr));const path=drawShape(locations,feature,partialTown(tr)?hatch:tied?localTiePatternFill(defs,tieColors):metric==='party'?top?.color||pending:r?shade(r):neutral,aria+(r?' · '+n(r.name)+' '+fmt(r.votes)+'票 '+rate(r.share)+interval(r):''),tr.name,action,'town');
     path.dataset.byParties=JSON.stringify(tied?leaders.map(r=>partyName(r.party)):metric==='party'?(top?[top.name]:[]):r?[partyName(r.party)]:[]);
     named.push({f:feature,label:n(tr.name),action,path});
     if(tied){for(const leader of leaders)addLegend(party(leader.party),leader,0)}else addLegend(metric==='party'?top:r&&Number.isFinite(metricValue(r))?party(r.party):null,metric==='party'?(candidateRows(selected,tr)||[])[0]:r);
