@@ -1,0 +1,21 @@
+{
+  "taskId": "research:2026-council:10009:precinct-village-results",
+  "status": "verified_research_ready_for_review",
+  "baseCommit": "75f54791a6720129ed79547e00a0fde2dfe998be",
+  "electionDate": "2026-11-28",
+  "electionType": "regular",
+  "office": "council",
+  "countyOfficial": "雲林縣",
+  "source": {
+    "issuer": "雲林縣選舉委員會",
+    "article": "https://web.cec.gov.tw/ylec/article/66450",
+    "pdf": "https://web.cec.gov.tw/api/file/38395c23-7329-43d1-a4ea-2d9740370e8d.pdf#page=25",
+    "sha256": "2c8424c927872bcdcd7148b99321f9e6c46781652575c2a03ae254ed74c56a2f",
+    "retrievedOn": "2026-12-12",
+    "table": "縣表3-2",
+    "physicalPages": [25,128]
+  },
+  "newEvidence": {"districts":8,"physicalPrecincts":638,"precinctBallotRows":1914,"candidateCells":11616,"coreCells":7656,"derivedVillageScopeUnits":1227,"regionalVillageUnits":392,"combinedScopeRows":97,"townSubtotals":60},
+  "alreadyInMain": {"districtCandidateValuesMatched":72,"districtCoreValuesMatched":32,"townCandidateValuesMatched":356},
+  "pending": ["Review missing Latin alias for district 7 ballot 2 against formal roster; do not change candidate name based on wrapped PDF extraction", "Historical village codes and polygon boundaries not verified", "Other two historical source families not checked at these levels"]
+}
