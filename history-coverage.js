@@ -5003,7 +5003,7 @@ if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Pr
  // Use the elected scope's archived source units only after someone opens the detail.
  const ballotName=b=>({regional:'区域',party:'不分区政党票',plains:'平地少数民族',mountain:'山地少数民族',scope:'按届核查'})[b]||b;
  const displayArea=r=>simplify([r.county,r.district].filter(Boolean).join(' · '));
- const scopeTitle=r=>[r.date||r.year+' 届',displayArea(r),r.ballot==='regional'&&r.office!=='legislative'?'':ballotName(r.ballot)].filter(Boolean).join(' · ');
+ const scopeTitle=r=>[r.date||r.year+' 届',displayArea(r),r.ballot==='regional'&&!['legislative','council'].includes(r.office)?'':ballotName(r.ballot)].filter(Boolean).join(' · ');
  async function showVillageScope(r,detail,showCounts=true){
   const token=++detailRequest,{labels,dimensions}=villageReport;
   detail.replaceChildren(element('h5',scopeTitle(r)));
@@ -5022,7 +5022,7 @@ if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Pr
    note.textContent=shard.verification.decision||'证据待复核';
    const sources=element('div',undefined,'audit-badges');
    for(const [k,label] of [['nccu','政大'],['taiwanvotes','TaiwanVotes'],['cec','选务资料']]){
-    const value=({unchecked:'未查询',error:'读取失败',failed:'读取失败',record:'有记录',no_record:'确认无记录',conflict:'数据冲突'})[r.source[k]]||'待核实';
+    const value=({not_listed:'本次目录未列',unchecked:'未查询',error:'读取失败',failed:'读取失败',record:'有记录',no_record:'确认无记录',conflict:'数据冲突'})[r.source[k]]||'待核实';
     sources.append(element('span',label+' · '+value));
    }
    const input=element('input');input.type='search';input.id='villageAuditSearch';input.placeholder='乡镇市区、村里、原表代码';input.setAttribute('aria-label',input.placeholder);

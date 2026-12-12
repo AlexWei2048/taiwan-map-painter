@@ -125,9 +125,22 @@ const referenceAliases=[
  ]
 ];
 const aliasBySource=new Map(referenceAliases.map(a=>[a[0],a]));
+// Three 2026 single-station labels with an identical bracketed glyph in the
+// NLSC display file. No inferred CEC village code and no cross-year link.
+const stationReference=new Map([
+ ['10009180:0202:萡子村','10009180016'],
+ ['10009180:0203:萡东村','10009180021'],
+ ['10016010:0051:嵵里里','10016010031']
+]);
+function referenceAlias(u){
+ if(u.sourceCode!=null)return aliasBySource.get(u.sourceCode);
+ if(!u.id?.startsWith('2026-11-28:')||u.sourceGrain!=='explicit_station_village_mapping'||u.stationIds?.length!==1)return;
+ const id=stationReference.get([u.townCode,u.stationIds[0],u.name].join(':'));
+ if(id&&id.startsWith(u.countyCode))return referenceAliases.find(a=>a[1]===id);
+}
 function referenceMatch(u,features){
  if(u.unitType!=='village')return null;
- const a=aliasBySource.get(u.sourceCode);
+ const a=referenceAlias(u);
  const found=features.filter(f=>f.county===u.county&&f.town===u.town&&(referenceName(f.name)===u.name||
   (a&&u.name===a[2]&&u.county===a[4]&&u.town===a[5]&&f.id===a[1]&&f.name===a[3])));
  return found.length===1?{feature:found[0],status:'reference',comparable:false}:null;
@@ -136,7 +149,7 @@ function referenceMatches(units,features){
  const key=(c,t,n)=>[c,t,n].join('|'),index=new Map(),ids=new Map(),counts=new Map(),matched=new Map(),used=new Map();
  for(const f of features){const k=key(f.county,f.town,referenceName(f.name));if(!index.has(k))index.set(k,[]);index.get(k).push(f);if(!ids.has(f.id))ids.set(f.id,[]);ids.get(f.id).push(f)}
  for(const u of units){const k=key(u.county,u.town,u.name);counts.set(k,(counts.get(k)||0)+1)}
- for(const u of units){const k=key(u.county,u.town,u.name);if(counts.get(k)!==1)continue;const a=aliasBySource.get(u.sourceCode);
+ for(const u of units){const k=key(u.county,u.town,u.name);if(counts.get(k)!==1)continue;const a=referenceAlias(u);
   const choices=[...new Set([...(index.get(k)||[]),...(a?ids.get(a[1])||[]:[])])],m=referenceMatch(u,choices);
   if(m){matched.set(u.id,m.feature);used.set(m.feature.id,(used.get(m.feature.id)||0)+1)}
  }

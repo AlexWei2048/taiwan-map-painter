@@ -75,14 +75,14 @@ test('Village 2022 mayor rerun keeps December polling date, explicit station sou
 test('Village 2026 mayor intake labels partial coverage, original sources, new villages and missing counties', {timeout:90000}, async t=>{
  const p=await page(t,route('mayor',2026,'新北市'));
  assert.match(await p.locator('#villageCoverage').textContent(),/1,039 个单村里/);
- assert.match(await p.locator('#villagePartialCoverage').innerText(),/2\/22/);assert.deepEqual(await p.evaluate(()=>HistoryVillages.getData().d.counties.map(c=>c.name)),['新北市','金门县']);
+ assert.match(await p.locator('#villagePartialCoverage').innerText(),/10\/22/);assert.deepEqual(await p.evaluate(()=>HistoryVillages.getData().d.counties.map(c=>c.name)),['新北市','苗栗县','云林县','屏东县','澎湖县','宜兰县','花莲县','台东县','金门县','连江县']);
  const town=await p.locator('#villageTownFilter option').evaluateAll(os=>os.find(o=>o.textContent==='林口区')?.value);assert.ok(town);await p.selectOption('#villageTownFilter',town);await p.locator('#villageResultsSection').waitFor();
  assert.equal(await p.locator('#villageFilter option').count(),22);
  const unit=await p.locator('#villageFilter option').evaluateAll(os=>os.find(o=>o.textContent==='新林里')?.value);assert.ok(unit);await p.selectOption('#villageFilter',unit);
  await p.locator('#villageMap path[data-unit]').first().focus();await p.keyboard.press('Enter');if(await p.locator('#historyResultDialog').evaluate(d=>d.open))await p.locator('#closeHistoryResult').click();assert.match(await p.locator('#villageDetail a').getAttribute('href'),/web.cec.gov.tw\/api\/file\/.+\.pdf/);assert.match(await p.locator('#villageDetail').innerText(),/选委会当届原始票表/);
  await p.screenshot({path:'artifacts/village-browser/new-taipei-2026.png',fullPage:true});
  await p.selectOption('#historyCounty','金门县');await p.waitForFunction(()=>HistoryVillages.getData()?.units.length===37);assert.match(await p.locator('#villageCoverage').textContent(),/37 个单村里/);
- await p.selectOption('#historyCounty','台北市');await p.getByText('当前县市：台北市。',{exact:false}).waitFor();assert.equal(await p.locator('#villageMap').count(),0);assert.match(await p.locator('#villageWorkspace').innerText(),/县市长（仅新北市、金门(?:县)?）/);
+ await p.selectOption('#historyCounty','台北市');await p.getByText('当前县市：台北市。',{exact:false}).waitFor();assert.equal(await p.locator('#villageMap').count(),0);assert.match(await p.locator('#villageWorkspace').innerText(),/县市长（仅新北市、苗栗县、云林县、屏东县、澎湖县、宜兰县、花莲县、台东县、金门(?:县)?、(?:连江县|马祖)）/);
 });
 
 test('Village atlas scope labels follow county, township and village with linked range choices and sparse leaders', {timeout:90000}, async t=>{
@@ -469,4 +469,25 @@ test('Linked village filters support nationwide shortcuts and clearing each leve
  await p.click('#historyResetFilters');
  await p.waitForFunction(()=>window.HistoryVillages.getData()?.shards.length===22);
  assert.deepEqual(await values(),['','','']);
+});
+
+test('Village 2026 general returns use distinct contests and never substitute regional votes for missing council ballots', {timeout:90000}, async t=>{
+ const p=await page(t,route('council',2026,'苗栗县'));
+ assert.match(await p.locator('#villagePartialCoverage').innerText(),/8\/22/);
+ assert.equal(await p.locator('#villageMap path[data-unit]').count(),277);
+ assert.equal(await p.locator('#villageDistrictFilter option').count(),7);
+ await p.selectOption('#villageDistrictFilter','01');
+ assert.ok(await p.locator('#villageMap path[data-unit]').count()<277);
+ for(const value of ['plains','mountain']){
+  await p.selectOption('#villageBallot',value);
+  await p.getByText('该年份／选举类别的村里资料尚未收录或核实。',{exact:false}).waitFor();
+  assert.equal(await p.locator('#villageMap').count(),0);
+ }
+ await p.selectOption('#villageBallot','regional');
+ await p.locator('#villageMap').waitFor();
+ assert.equal(await p.locator('#villageMap path[data-unit]').count(),277);
+ const q=await page(t,route('township',2026,'连江县'),{width:390,height:844});
+ assert.match(await q.locator('#villagePartialCoverage').innerText(),/8\/17/);
+ assert.match(await q.locator('#villageCoverage').textContent(),/4 个单村里 · 7 个合并统计单元/);
+ assert.equal(await q.locator('#villageMap path[data-unit]').count(),11);
 });
