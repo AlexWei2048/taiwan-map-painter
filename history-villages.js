@@ -321,7 +321,7 @@ function drawMap(rs,controls){
  for(const [i,r] of mapRows.entries()){const f=loaded.features.get(r.unit.id),c=r.chosen,model=models[i],tied=model.ties||(!participation&&!state.party&&!state.candidate&&!model.status?C.tieParties(r):[]),tieColors=tied.map(id=>({id,color:state.metric==='party'?color(id):root.ElectionCore.shade(color(id),model.value,0,max,state.metric)})),status=VILLAGE_STATUS[model.status];
   if(status)rememberStatus(model.status,status);
   const groups=state.metric==='party'?legend:gradientParties,actualTie=!!tied.length&&!status,tiedNames=actualTie?r.leaders.map(x=>villageLegendName(r,x)):[];
-  if(!participation&&!status){if(actualTie){for(const leader of r.leaders)villageLegendGroup(groups,r,leader,false,true)}else if(c){const leading=r.leaders.length===1&&(state.basis==='party'?r.leaders[0].party===c.party:r.leaders[0].id===c.id);villageLegendGroup(groups,r,c,leading)}}
+  if(!participation&&!status){if(actualTie){for(const leader of r.leaders)villageLegendGroup(groups,r,leader,false,true)}else if(c){const amongLeaders=r.leaders.some(leader=>state.basis==='party'?leader.party===c.party:leader.id===c.id),leading=r.leaders.length===1&&amongLeaders;villageLegendGroup(groups,r,c,leading,selectedObject&&r.leaders.length>1&&amongLeaders)}}
   if(actualTie&&state.metric==='party')rememberStatus(JSON.stringify(tiedNames),{label:'并列领先（'+tiedNames.join('、')+'）',tieColors});
   const hue=status?status.color:participation?'#357960':color(model.party);
   if(!status&&participation&&Number.isFinite(model.value)){const name=state.metric==='turnout'?'投票率':'有效率';gradientParties.set(name,{name,color:hue});}
