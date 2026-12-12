@@ -112,6 +112,9 @@ def build(cache=None):
   p=OUT/'2022-mayor-regional'/(code+'.json');save(p,obj);counties.append({'code':code,'name':obj['county'],'file':str(p.relative_to(ROOT)),'units':len(us),'villages':sum(u['unitType']=='village' for u in us),'combined':sum(u['unitType']=='combined' for u in us),'towns':len({u['townCode'] for u in us}),'electionDate':election_date})
  report={'id':'2022-mayor-regional','year':2022,'nature':'regular','office':'mayor','ballot':'regional','counties':counties,'unitCount':len(units),'candidateVoteCells':sum(len(u['votes']) for u in units),'parentChecks':checks,'boundaryVersion':None,'independentVerification':'pending','verification':'source_and_parent_reconciled','expectedVillageCount':None,'comparability':'unverified','sourceFiles':provenance,'stationMappings':193,'sourceCodeMissing':84}
  m=json.loads((OUT/'manifest.json').read_text());m['datasets']=[d for d in m['datasets'] if d['id']!=report['id']]+[report];m['datasets'].sort(key=lambda d:(-d['year'],d['office'],d['ballot']));save(OUT/'manifest.json',m)
+ if (ROOT/'reports/village-precinct-intake.json').exists():
+  from build_precinct_returns import main as rebuild_precincts
+  rebuild_precincts()
  save(ROOT/'reports/village-2022-mayor-intake.json',{'dataset':report['id'],'countyCount':22,'units':report['unitCount'],'voteCells':report['candidateVoteCells'],'parentChecks':checks,'chiayiRerun':{'electionDate':'2022-12-18','stations':193,'sourceUnits':84,'sourceVillageCodes':'not_in_source_pending','mappingMethod':'explicit_original_village_column','allStationIds':sorted(stations,key=int)},'sourceFiles':provenance,'candidateGlyphRepairs':glyph_repairs})
  print(json.dumps({k:v for k,v in report.items() if k not in ['counties','sourceFiles']},ensure_ascii=False))
 if __name__=='__main__':
