@@ -4,7 +4,7 @@
  const future=$c('categoryFuture'),history=$c('categoryHistory'),analysis=$c('categoryAnalysis'),futureModes=$c('futureModes');
  if(!future||!history||!futureModes)return;
  const tabs={future,history,analysis};
- const tabList=[...document.querySelectorAll('.workspace-categories [role="tab"]')].filter(tab=>Object.values(tabs).includes(tab));
+ const tabList=[history,analysis,future].filter(Boolean);
  // Arrow keys move focus; Enter/Space activate the focused workspace.
  tabList.forEach((tab,i)=>tab.addEventListener('keydown',event=>{let next;if(event.key==='ArrowRight')next=(i+1)%tabList.length;else if(event.key==='ArrowLeft')next=(i+tabList.length-1)%tabList.length;else if(event.key==='Home')next=0;else if(event.key==='End')next=tabList.length-1;else return;event.preventDefault();tabList[next].focus()}));
  let group='future',navigation=0,transitioning=0;
