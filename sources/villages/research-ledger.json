@@ -45,6 +45,54 @@
         "villageBrowser": "5 passed; Chromium desktop/mobile",
         "artifacts": "docs/audits/village-20261212/"
       }
+    },
+    {
+      "id": "village-local-2022-mayor-20261212",
+      "branch": "feat/village-local-data-20261212",
+      "owner": "主 Chat / Codex",
+      "claimedAt": "2026-12-12",
+      "scope": "2022县市长22县市村里原始票表，含12月18日嘉义市重行选举与193所原始村里字段映射；不新增村里长选举",
+      "state": "local_acceptance_passed_pending_ci",
+      "sourceUnits": 7735,
+      "candidateVoteCells": 31216,
+      "explicitStationMappings": 193,
+      "officialVillageCodesMissing": 84,
+      "sourceReview": {
+        "cec": {
+          "status": "record",
+          "delivery": "kiang original-format archive",
+          "sourceFiles": "reports/village-2022-mayor-intake.json"
+        },
+        "taiwanvotes": {
+          "status": "record",
+          "matchingCells": 31216,
+          "differenceCount": 0,
+          "independence": "共同源自中选会；分发一致不等于独立原件核验",
+          "report": "reports/village-mayor-taiwanvotes-crosscheck.json"
+        },
+        "nccu": {
+          "status": "unchecked",
+          "note": "未查询逐村记录，不记为无记录"
+        }
+      },
+      "adjudication": "明确村里小计与原表村里字段采用；94名候选人、四项统计和全部上级闭合。28处私用字型按唯一县市/乡镇、存留文字与完整候选票向量核对后仅修显示名，原字保留；嘉义村里编码未列不推填。",
+      "evidence": "sources/villages/name-adjudications-2022.json",
+      "validation": {
+        "node": "1371 passed",
+        "originalSourcePython": "5 passed",
+        "villageBrowser": "6 passed",
+        "artifacts": "docs/audits/village-local-2022/"
+      },
+      "publication": {
+        "firstBatchPR": "https://github.com/AlexWei2048/taiwan-map-painter/pull/684",
+        "status": "pending_CI_and_merge"
+      },
+      "remaining": [
+        "当届准确边界及跨年关系",
+        "嘉义市84村里正式编码",
+        "独立第三源逐村核验",
+        "2022议员/乡镇市区长及2026地方村里资料"
+      ]
     }
   ]
 }

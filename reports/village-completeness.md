@@ -9,6 +9,7 @@
 | 2024-legislative-plains | 7812 | 7690 | 122 | 70308 | 7658 | 0 |
 | 2024-legislative-regional | 7738 | 7727 | 11 | 32610 | 7692 | 0 |
 | 2024-president-regional | 7738 | 7727 | 11 | 23214 | 7692 | 0 |
+| 2022-mayor-regional | 7735 | 7727 | 8 | 31216 | 7692 | 0 |
 | 2020-president-regional | 7737 | 7710 | 27 | 23211 | 7646 | 0 |
 | 2016-president-regional | 7825 | 7799 | 26 | 23475 | 7566 | 0 |
 
