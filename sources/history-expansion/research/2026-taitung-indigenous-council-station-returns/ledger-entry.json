@@ -1,0 +1,11 @@
+{
+  "id":"2026-taitung-indigenous-council-station-returns-20261212",
+  "status":"research_completed_pending_project_review",
+  "mainReviewBase":"f20e7a9fd2d04b1a1c3d7c013cb5a3001f5cbd78",
+  "scope":{"electionDate":"2026-11-28","nature":"regular","office":"council","county":"臺東縣","countyCode":"10014","districts":[7,8,9,10,11,12,13,14,15,16],"ballotTypes":["plains","mountain"],"field":"votes","level":"polling_station","towns":16,"distinctStations":236,"stationBallotRows":472,"candidateVoteCells":1478,"explicitZeroCells":129},
+  "relatedResearch":{"stationAssignmentPR":702,"countyMayorPR":703,"townshipMayorPR":705,"regionalCouncilPR":706,"overlap":"town and station indexes used only for reconciliation; no other ballots recopied"},
+  "taskLinks":[{"id":"a3619577574831a4e04fbb74","disposition":"add source observations, not independent verification closure"}],
+  "sources":{"cec":{"status":"record","authority":"中央選舉委員會","portal":"https://vote.cec.gov.tw/2026-local/zh-TW/indexP.html","plainsExample":"https://vote.cec.gov.tw/2026-local/zh-TW/T2/10014070100000001.html","mountainExample":"https://vote.cec.gov.tw/2026-local/zh-TW/T3/10014120400000121.html","table":"候選人得票數：縣議員平地／山地原住民","archive":"cec-original-pages.tar.gz","archiveSha256":"cecae19738d5d51c69c6c021648c889aad263c22b726ad90e2bdbf62ea273cd0","pageSHA":"source-manifest.json"},"taiwanvotes":{"status":"unchecked"},"nccu":{"status":"unchecked"}},
+  "adjudication":"每票种单独依选区、乡镇、所号、合法候选号次对账；姓名三组标点或分词异文原样保留，仅据对应身份归并，不建议覆写名录。报送页眉与票格分开。无投票日村里证据不重分票，不填推导的逐所统计。",
+  "open":["书面逐所四项统计与正式村里组合仍未取到","当届边界与独立来源未核"]
+}
