@@ -2229,7 +2229,10 @@
       "evidence": {
         "url": "https://www.civil.taichung.gov.tw/21804/21807/21825/3130776",
         "researchPR": 690,
-        "notice": "壯鄉民字第1140005436號"
+        "notice": "壯鄉民字第1140005436號",
+        "original": "sources/villages/raw/2026/boundary-review/zhuangwei.pdf.gz",
+        "sha256": "a3b66f9e9f483698ae17ee2467eefd72ad1a69618b742c02b185fb4c730a1ce9",
+        "page": 1
       },
       "changes": [
         [
@@ -2270,7 +2273,8 @@
           "古亭村",
           "美城村"
         ]
-      ]
+      ],
+      "townCode": "10002060"
     },
     {
       "id": "guantian-2026-04-30-split",
@@ -2281,7 +2285,10 @@
       "comparability": "not_directly_comparable_without_verified_common_geometry",
       "evidence": {
         "url": "https://guantian.tainan.gov.tw/News_Content.aspx?n=9055&s=8812466",
-        "researchPR": 691
+        "researchPR": 691,
+        "original": "sources/villages/raw/2026/boundary-review/gt.pdf.gz",
+        "sha256": "243b8961b581ba6ec60a317185170a6a02a2ec77131bb3d95aefafad6551987c",
+        "page": 1
       },
       "changes": [
         [
@@ -2294,7 +2301,44 @@
             "西庄里"
           ]
         ]
-      ]
+      ],
+      "townCode": "67000100"
+    },
+    {
+      "id": "yuanshan-2026-03-01-split",
+      "county": "宜兰县",
+      "townCode": "10002070",
+      "effectiveFrom": "2026-03-01",
+      "verification": "official_notice_and_2026_returns",
+      "geometryStatus": "not_certified",
+      "comparability": "not_directly_comparable_without_verified_common_geometry",
+      "changes": [
+        [
+          "员山乡",
+          [
+            "员山村"
+          ],
+          [
+            "员山村",
+            "金古村",
+            "金泰村"
+          ]
+        ]
+      ],
+      "evidence": {
+        "researchPR": 691,
+        "url": "https://web.cec.gov.tw/api/file/baf947d9-3ba5-405d-8a70-f4d95c6595bb.pdf#page=2",
+        "notice": "宜選一字第11431501631號",
+        "page": 2,
+        "original": "sources/villages/raw/2026/boundary-review/ys-cec.pdf.gz",
+        "sha256": "5a8f3eb7c4ab203fbbdb7c09a03b30a99e272dd18665604e8f45842ea0e96b49"
+      }
     }
-  ]
+  ],
+  "revisionRegister": {
+    "file": "assets/village-history/changes-202511-202604.json",
+    "count": 820,
+    "status": "survey_revisions_only",
+    "originalIndex": "sources/villages/2026-boundary-evidence.json"
+  }
 }

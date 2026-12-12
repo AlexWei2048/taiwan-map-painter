@@ -132,8 +132,65 @@ const stationReference=new Map([
  ['10009180:0203:萡东村','10009180021'],
  ['10016010:0051:嵵里里','10016010031']
 ]);
+// Reviewed 2026 original ballot unit and station, for reference display only.
+const reviewedDisplay=new Map(Object.entries({
+ "2026-11-28:council:65000:12:瑞芳區:濓新里": [
+  "65000120027",
+  "2519"
+ ],
+ "2026-11-28:council:65000:10:瑞芳區:濓新里": [
+  "65000120027",
+  "2519"
+ ],
+ "2026-11-28:mayor:65000:瑞芳區:濓新里": [
+  "65000120027",
+  "2519"
+ ],
+ "2026-11-28:council:65000:10:瑞芳區:濓洞里": [
+  "65000120028",
+  "2518"
+ ],
+ "2026-11-28:mayor:65000:瑞芳區:濓洞里": [
+  "65000120028",
+  "2518"
+ ],
+ "2026-11-28:council:65000:13:坪林區:石𥕢里": [
+  "65000200004",
+  "2453"
+ ],
+ "2026-11-28:council:65000:12:坪林區:石𥕢里": [
+  "65000200004",
+  "2453"
+ ],
+ "2026-11-28:council:65000:09:坪林區:石𥕢里": [
+  "65000200004",
+  "2453"
+ ],
+ "2026-11-28:mayor:65000:坪林區:石𥕢里": [
+  "65000200004",
+  "2453"
+ ],
+ "2026-11-28:council:10009:06:水林鄉:瓊埔村": [
+  "10009200021",
+  "0282"
+ ],
+ "2026-11-28:mayor:10009:水林鄉:瓊埔村": [
+  "10009200021",
+  "0282"
+ ],
+ "2026-11-28:township:10009:10009200:水林鄉:瓊埔村": [
+  "10009200021",
+  "0282"
+ ]
+}));
 function referenceAlias(u){
  if(u.sourceCode!=null)return aliasBySource.get(u.sourceCode);
+ const reviewed=reviewedDisplay.get(u.id);
+ if(reviewed&&u.stationIds?.length===1&&u.stationIds[0]===reviewed[1]&&u.countyCode===reviewed[0].slice(0,5)
+    &&u.id.endsWith(':'+u.townOfficial+':'+u.nameOfficial)&&u.stationIds[0]===u.stationEvidence?.[0]?.id)
+  return referenceAliases.find(a=>a[1]===reviewed[0]);
+ if(reviewed&&u.countyCode==='10009'&&u.townCode==='10009200'&&u.stationIds?.length===1&&u.stationIds[0]===reviewed[1]&&u.nameOfficial==='瓊埔村'&&u.townOfficial==='水林鄉'&&u.sourceRows?.[0]===282)
+  return referenceAliases.find(a=>a[1]===reviewed[0]);
  if(!u.id?.startsWith('2026-11-28:')||u.sourceGrain!=='explicit_station_village_mapping'||u.stationIds?.length!==1)return;
  const id=stationReference.get([u.townCode,u.stationIds[0],u.name].join(':'));
  if(id&&id.startsWith(u.countyCode))return referenceAliases.find(a=>a[1]===id);
@@ -193,6 +250,11 @@ function geometrySelection(registry,date,countyCode){
  const v=registry.reference||{};return {version:v.version||'unknown',date:v.date||'',status:'current_reference',files:(v.countyParts?.[countyCode]||[]).filter(n=>Number.isInteger(n)&&n>0).map(n=>'assets/map-villages-current-'+n+'.json'),source:v.source||''};
 }
 function geometryLabel(g){return !g?'边界未取得':g.status==='read_failure'?'图资读取失败（'+g.date+'）':g.status==='historical_reference'?'历史参考边界 '+g.date:'现行参考边界 '+g.date}
+function divisionChanges(registry,u){
+ if(u.unitType!=='village')return [];
+ return (registry.administrativeEvents||[]).filter(e=>e.townCode===u.townCode&&e.county===u.county&&
+  e.changes?.some(([town,from,to])=>town===u.town&&([...from,...to].includes(u.name)||e.partialTransfers?.some(pair=>pair.includes(u.name)))));
+}
 function comparable(a,b,relations=[]){if(!a||!b||a.year===b.year)return false;return relations.some(r=>r.verified===true&&['unchanged','rename','verified_common_area'].includes(r.kind)&&r.evidence?.length&&r.from===a.id&&r.fromYear===a.year&&r.to===b.id&&r.toYear===b.year)}
 function rateParties(snapshots){const out=new Set();for(const s of snapshots)for(const p of s.parties||[])if(p.share>1)out.add(p.party);return out}
 // Navigate by geography, not by the browser's previous screen.
@@ -225,5 +287,5 @@ function overviewMetrics(rs){
  const s=summary(rs),singles=rs.filter(r=>r.unit.unitType==='village'),combined=rs.filter(r=>r.unit.unitType==='combined').length;
  return {...s,singles:singles.length,combined,unresolved:rs.length-singles.length-combined,turnout:s.registered_voters>0?100*s.ballots_cast/s.registered_voters:null,validRate:s.ballots_cast>0?100*s.valid_votes/s.ballots_cast:null};
 }
-return{integer,validate,result,summary,referenceName,referenceMatch,referenceMatches,combinedReferences,geometrySelection,geometryLabel,comparable,rateParties,parentScope,tieParties,mapMetric,overviewMetrics,electionStatus,trendPoints};
+return{integer,validate,result,summary,referenceName,referenceMatch,referenceMatches,combinedReferences,geometrySelection,geometryLabel,divisionChanges,comparable,rateParties,parentScope,tieParties,mapMetric,overviewMetrics,electionStatus,trendPoints};
 });
