@@ -1614,6 +1614,7 @@
  }
  // Reuse option DOM nodes when their values and labels are unchanged.
  function syncHistoryOptions(select,options){
+  if(select.id==='historyScale'&&!options.some(([,value])=>value==='village'))options=[...options,['村里','village']];
   if(select.options.length===options.length&&options.every(([label,value],i)=>select.options[i].textContent===String(label)&&select.options[i].value===String(value)))return;
   select.replaceChildren(...options.map(([label,value])=>new Option(label,value)));
  }
