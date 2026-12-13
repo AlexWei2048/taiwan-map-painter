@@ -1,0 +1,59 @@
+{
+  "parent": {
+    "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/08207e7dad862cd39f1d7fdfa4b82b3429a114d5/assets/history-2026.json",
+    "sha256": "266ed0bbbfe63f0d81b33d59ad91ffefae49329f8aec29e4228be538c00a73f6",
+    "commit": "08207e7dad862cd39f1d7fdfa4b82b3429a114d5"
+  },
+  "referenceMap": {
+    "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/08207e7dad862cd39f1d7fdfa4b82b3429a114d5/assets/map-villages-current-4.json",
+    "sha256": "d7795d93b77dd8e69c72e87a1a01ce6e9446c5699a2304d3825b98e074e956eb",
+    "role": "reference only"
+  },
+  "scope": {
+    "url": "https://info.cec.gov.tw/vote2026/static/json/tbox/10004/0110004.json",
+    "sha256": "4c2b8f49195a51d03ecb09ad8c377e27efbddec5980f25699f753ec963762bd9",
+    "voterCode": "01"
+  },
+  "taiwanvotes": {
+    "url": "https://taiwanvotes.tw/data/csv/%E9%84%89%E9%8E%AE%E5%B8%82%E9%95%B7_2026_%E6%96%B0%E7%AB%B9%E7%B8%A3.csv?v=20261204022701",
+    "sha256": "14e479cd98d90ad8a6dd7709196ccec019363b77ab4f77688c2e5c1027b13308",
+    "role": "published village candidate grid, same-origin CEC"
+  },
+  "winners": {
+    "url": "https://web.cec.gov.tw/api/file/4fc002bf-d1d5-466d-95b1-d30a2fb953df.pdf",
+    "sha256": "dde5f642ee1422cb86aea369e0e568566d1a6560bb36c9cf11697abb2477d658",
+    "physicalPages": [
+      1,
+      2
+    ],
+    "document": "竹縣選一字第11531502101號"
+  },
+  "legalAttachment": {
+    "url": "https://web.cec.gov.tw/api/file/95e4447d-91f2-4ce3-bfeb-b3e14ece1702.pdf",
+    "sha256": "a14d1d68acc8cecb8c46ea800119417cc0d39affafb196fae19366025a3f5fb6",
+    "physicalPages": [
+      1,
+      2
+    ],
+    "method": "verified manually against scan",
+    "document": "竹縣選一字第1153150060號",
+    "issueDate": "2026-08-20",
+    "tablePage": 2
+  },
+  "previousReference": {
+    "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/5abc091296a707be4352c5108ef381bd8730d980/sources/history-expansion/research/2026-hsinchu-county-magistrate-village-returns/reference-match.json.gz",
+    "sha256": "8c17a5f3da7c65a8274f1bfe49231356a1d69e34fe5c7bd336c7057c323f0125",
+    "pr": 773
+  },
+  "previousNotice": {
+    "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/5abc091296a707be4352c5108ef381bd8730d980/sources/history-expansion/research/2026-hsinchu-county-magistrate-village-returns/notice-page-index.json.gz",
+    "sha256": "70381fc0bfb7bd83514f85d2106c18216ccf223ef52fa231faa3de631c2db4d9",
+    "pr": 773
+  },
+  "previousMayor": {
+    "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/5abc091296a707be4352c5108ef381bd8730d980/sources/history-expansion/research/2026-hsinchu-county-magistrate-village-returns/station-returns.json.gz",
+    "sha256": "10f0abb8b18af12168f6570828b5b698c83f492084d49bb0e72c8850021db52a",
+    "pr": 773,
+    "role": "comparison of distinct ballot denominators only"
+  }
+}

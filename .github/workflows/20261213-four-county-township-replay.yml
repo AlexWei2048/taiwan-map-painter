@@ -1,0 +1,37 @@
+name: Four county township original replay
+on:
+  push:
+    branches: [chat/20261213-four-county-township-replay]
+    paths:
+      - scripts/accept_four_county_township_2026.py
+      - .github/workflows/20261213-four-county-township-replay.yml
+permissions:
+  contents: write
+concurrency:
+  group: four-county-township-replay
+  cancel-in-progress: false
+jobs:
+  replay:
+    if: github.ref == 'refs/heads/chat/20261213-four-county-township-replay'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install lxml
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python scripts/accept_four_county_township_2026.py
+      - run: node scripts/audit_village_elections.cjs
+      - run: node --test tests/village-election-core.test.cjs tests/village-evaluation.test.cjs
+      - name: Stage only audited candidate results
+        run: |
+          git add assets/village-elections/2026-township-regional assets/village-elections/manifest.json reports/village-completeness.json reports/village-completeness.md reports/village-evaluation.json reports/village-backfill-queue.json reports/village-by-election-queue.json reports/research-handoffs/20261213-four-county-township-replay.json
+          git add -f sources/villages/research-ledger.json
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Stage independently replayed and audited township village results'
+          git push origin HEAD:chat/20261213-four-county-township-replay
