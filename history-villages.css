@@ -183,3 +183,6 @@
 
 /* Match the county/town candidate legend: full name on the first line, figures below. */
 .village-legend-candidate{display:grid;gap:3px;min-width:0;overflow-wrap:anywhere}.village-legend-candidate strong{font-size:13px;font-weight:650}.village-legend-candidate small{font-size:12px;color:#52675a;font-variant-numeric:tabular-nums}.village-map-rail .village-legend>span>i{margin-top:3px}
+
+/* Match the standard historical vote composition and party marker row. */
+.village-vote-composition{display:grid;gap:5px;margin:0 0 3px}.village-vote-label{font-size:12px;color:#526c60}.village-vote-track{display:flex;overflow:hidden;height:12px;width:100%;border:1px solid #dce6df}.village-vote-track>span{display:block;flex-grow:0;flex-shrink:0;min-width:0}.village-legend-logo{flex:none;object-fit:contain;border-radius:50%}.village-map-rail .village-legend>span{gap:7px;align-items:center}.village-map-rail .village-legend-candidate{flex:1}.village-map-rail .village-legend-candidate strong{font-weight:500}.village-map-rail .village-legend>span>i{margin-top:0}.village-workspace .village-map-frame{background:transparent;border-color:transparent;padding:0}.village-map-layout{margin-top:0}.village-map-rail .map-rail-summary>h3{font-size:16px}.village-map-rail .map-rail-detail{margin-top:10px}
