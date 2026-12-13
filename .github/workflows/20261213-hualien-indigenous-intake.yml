@@ -1,0 +1,32 @@
+name: Replay Hualien indigenous council original records
+on:
+  push:
+    branches: [chat/village-hualien-indigenous-808-20261213]
+    paths: [.github/workflows/20261213-hualien-indigenous-intake.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  intake:
+    if: github.ref == 'refs/heads/chat/village-hualien-indigenous-808-20261213'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python scripts/verify_2026_hualien_indigenous_intake.py
+      - run: |
+          node --test tests/village-hualien-indigenous-intake.test.cjs tests/village-election-core.test.cjs tests/village-evaluation.test.cjs
+          node scripts/audit_village_elections.cjs
+          python tests/test_village_local_2026.py
+      - run: |
+          git add reports/village-completeness.json reports/village-completeness.md reports/village-backfill-queue.json reports/village-evaluation.json reports/village-by-election-queue.json
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          if ! git diff --cached --quiet; then git commit -m 'data: regenerate Hualien indigenous audit after original replay'; git push origin HEAD:chat/village-hualien-indigenous-808-20261213; fi

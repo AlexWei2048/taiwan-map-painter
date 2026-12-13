@@ -1216,6 +1216,35 @@
       "pr": 754,
       "base": "main",
       "retargetedAfterDependencyMerge": true
+    },
+    {
+      "id": "village-2026-hualien-indigenous-808-20261213",
+      "branch": "chat/village-hualien-indigenous-808-20261213",
+      "owner": "主 Chat",
+      "claimedAt": "2026-12-13",
+      "scope": "2026花莲县平地及山地议员第5–10选区",
+      "state": "formal_shards_pending_original_replay_and_ci",
+      "evidencePRs": [
+        693,
+        722,
+        727,
+        808
+      ],
+      "sourceUnits": 354,
+      "individualVillages": 352,
+      "combinedUnits": 2,
+      "candidateVoteCells": 1196,
+      "explicitStationMappings": 682,
+      "exactBoundaryIncrement": 0,
+      "validation": {
+        "report": "reports/research-handoffs/20261213-hualien-indigenous-intake.json",
+        "parentChecks": 126
+      },
+      "remaining": [
+        "原件复放、审计、CI",
+        "独立第三源",
+        "原始村里代码、当届准确边界"
+      ]
     }
   ]
 }
