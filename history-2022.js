@@ -462,9 +462,9 @@
  const splitTownKey=r=>r.town+(r.electorate==='regional'||councilTownView()?'|'+r.district:'');
  const areaKey=r=>provinceMode()?r.county+(r.level==='town'?'|'+r.town:''):councilTownView()?r.county+'|'+r.electorate+'|'+splitTownKey(r):allLegislative()?(r.electorate+'|'+(r.level==='district'?r.county+'|'+districtNumber(r.district):r.level==='town'?r.county+'|'+splitTownKey(r):r.county)):legislativeMode?(r.level==='district'?r.county+'|'+r.electorate+'|'+districtNumber(r.district):r.level==='town'?r.county+'|'+splitTownKey(r):r.county):kind==='mayor'?(mayorTownView()?r.county+'|'+r.town:r.county):kind==='township'?r.county+'|'+r.town:r.county+'|'+r.electorate+'|'+districtNumber(r.district);
  function districtNumber(s){return /^(?:原住民|少数民族)选(?:举)?区$/.test(String(s))?'0':HistoryCore.districtNumber(s)}
- // Shares use the same absolute 0–100% domain as cross-election comparisons.
+ // Single-election share maps adapt to visible data; cross-election comparisons retain a fixed domain.
  function historicalVoteRange(metric,values){
-  return {min:0,max:metric==='votes'?Math.max(1,...values.filter(v=>Number.isFinite(v)&&v>=0)):100};
+  return {min:0,max:metric==='votes'?Math.max(1,...values.filter(v=>Number.isFinite(v)&&v>=0)):metric==='share'?ElectionCore.shareCeiling(values):100};
  }
  // A real zero count is a number; a zero denominator is not a percentage.
  function historyShareText(value){return Number.isFinite(value)?value.toFixed(2)+'%':'—';}

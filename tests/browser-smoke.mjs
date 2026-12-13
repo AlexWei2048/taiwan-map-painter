@@ -1457,13 +1457,13 @@ test('2022 township and mayor maps navigate by county with actual numeric result
  });
  for(const row of gradientAudit){
   assert.ok(row.width/row.frame>.85,'2022 legend uses a nearly full-width color bar: '+row.party);
-  assert.equal(row.stops.length,7,'Seven discrete bands: '+row.party);
+  assert.equal(row.stops.length,11,'Taipei single-election share bands use 5 percentage-point cuts through 45%: '+row.party);
   assert.equal(row.stops[0],row.low,'Low-end color equals 2026 gradient: '+row.party);
   assert.equal(row.stops.at(-1),row.high,'High-end color equals 2026 gradient: '+row.party);
-  assert.equal(new Set(row.stops).size,7,'Gradient has distinguishable shade steps: '+row.party);
-  assert.equal(row.rates.length,7,'Seven share labels for percentage mode: '+row.party);
+  assert.equal(new Set(row.stops).size,11,'Gradient has distinguishable shade steps: '+row.party);
+  assert.equal(row.rates.length,row.stops.length,'Each color has its own percentage label: '+row.party);
   assert.equal(row.votes.length,0,'Do not mix vote-count labels into percentage mode: '+row.party);
-  assert.deepEqual(row.rates,['0%','＜20','≥20','≥30','≥40','≥50','≥60'],'All share maps use the same absolute scale');
+  assert.deepEqual(row.rates,['0%','＜5','≥5','≥10','≥15','≥20','≥25','≥30','≥35','≥40','≥45'],'Visible Taipei mayor data determines a shared 5-point scale for all parties');
  }
 
  const compactLegend=await page.locator('#legend').textContent();
@@ -1496,17 +1496,18 @@ test('2022 vote percentage and absolute-count maps have distinct color ranges an
    range:document.querySelector('[data-history-rate-tick="1"]')?.textContent,
    stops:[...group.querySelectorAll('[data-band]')].map(node=>node.getAttribute('fill'))};
  });
- assert.equal(share.rates.length,7);
+ assert.equal(share.rates.length,11);
  assert.equal(share.votes.length,0);
- assert.deepEqual(share.rates,['0%','＜20','≥20','≥30','≥40','≥50','≥60']);
+ assert.deepEqual(share.rates,['0%','＜5','≥5','≥10','≥15','≥20','≥25','≥30','≥35','≥40','≥45']);
  assert.match(share.summary,/得票率分级/);
  assert.doesNotMatch(share.legend,/按得票率着色|按得票数着色/);
  assert.doesNotMatch(share.legend,/参考|中位数换算/);
  assert.match(share.exportName,/得票率/);
  assert.notEqual(share.fill,'#edf1e9');
- assert.equal(share.stops.length,7);
+ assert.equal(share.stops.length,share.rates.length);
  const shareExport=await exportSvg(page);
  assert.match(shareExport,/得票率/);
+ assert.match(shareExport,/data-band="≥45%"/,'Export retains the actual dynamic upper band');
  assert.doesNotMatch(shareExport,/data-export-history-metadata|资料来源：|行政区边界版本：|历史数据架构版本：|按得票率着色/);
  await openHistoryMapSettings(page);await page.locator('#historyMetric').selectOption('votes');
  const votes=await page.evaluate(()=>{
