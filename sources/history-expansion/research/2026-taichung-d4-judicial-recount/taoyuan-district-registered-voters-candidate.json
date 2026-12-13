@@ -1,0 +1,226 @@
+{
+  "changedNumericStatistics": 0,
+  "changedVoteCells": 0,
+  "countyCode": "64000",
+  "courtReplay": {
+    "freshHtmlSha256": "73eadb7c89670c1faca632f10c4ecc9ae178c64dc5513ea97d9e892bf03dc1c2",
+    "limitation": "区级法院重计，不生成逐所司法重计票表",
+    "previousHtmlSha256": "59a3ded4cb647be7d71674698a338f397b32f43b0afab1a2211ef22a1c719bf9",
+    "structuredResultUnchanged": true,
+    "url": "https://www.judicial.gov.tw/tw/cp-1888-1662820-66d0a-1.html"
+  },
+  "electionDate": "2026-11-28",
+  "historySha256": "22122c3afa097293f7f1a5801449cdd00035d627d48695d1b0183f7d1063e7db",
+  "remaining": [
+    "主 Chat 以 contest_id 重定位、测试数据加载器并决定是否接纳来源替换。",
+    "不改变三名当选者、所别、边界、统计值或村里任务状态。"
+  ],
+  "researchPR": 887,
+  "sourceCandidate": {
+    "expected": {
+      "countyTotal": 7345,
+      "kind": "unique_residual",
+      "otherDistrictElectorates": {
+        "township:64000:64000360": 1582,
+        "township:64000:64000380": 2386
+      },
+      "pendingDirectTable": true,
+      "sourceDate": "2026-11-24",
+      "url": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf"
+    },
+    "findBy": {
+      "contest_id": "township:64000:64000370"
+    },
+    "pointerAtVerifiedMain": "/contests/247/registered_voters_source",
+    "proposed": {
+      "archiveSha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d",
+      "cell": "N6",
+      "kind": "direct_cec_workbook",
+      "pendingDirectTable": false,
+      "registeredVotersOriginal": "3,377",
+      "sheet": "桃源區",
+      "supersededEvidence": {
+        "countyTotal": 7345,
+        "kind": "unique_residual",
+        "otherDistrictElectorates": {
+          "township:64000:64000360": 1582,
+          "township:64000:64000380": 2386
+        },
+        "pendingDirectTable": true,
+        "sourceDate": "2026-11-24",
+        "url": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf"
+      },
+      "url": "https://vote.cec.gov.tw/home/assets/all.zip",
+      "workbook": "全國投開票所一覽表/計票/64000高雄市/縣表3-3-64000(高雄市)-115年高雄市原住民區長選舉候選人各投開票所得票數一覽表.xls",
+      "workbookSha256": "520c83c2b1ba90aab8fa17f4ba009298725d215f7e259d00cf75682946d3e11c"
+    },
+    "rationale": "同一票种、当届官方工作簿直接印有3,377名选民；与旧差额及项目既有男女分项一致。仅替换原值来源说明，不改变数字。",
+    "requiresStatValue": {
+      "registered_voters": 3377
+    },
+    "target": "assets/history-2026.json"
+  },
+  "sourceReview": {
+    "primary": {
+      "cec": {
+        "locator": "桃源區!N6",
+        "status": "record",
+        "value": 3377
+      },
+      "nccu": {
+        "status": "unchecked"
+      },
+      "taiwanvotes": {
+        "status": "unchecked"
+      }
+    },
+    "scope": "此核验只针对桃源区长选举人总数；网页司法复验不充当选民分母依据"
+  },
+  "status": "candidate_only",
+  "taskIdsContextOnly": [
+    "village:2026-township-regional:64000:source:2026-mayor:64000:桃源區",
+    "village:2026-township-regional:64000:source:2026-mayor:64000:茂林區",
+    "village:2026-township-regional:64000:source:2026-mayor:64000:那瑪夏區"
+  ],
+  "threeDistrictEvidence": [
+    {
+      "candidateVotesByBallotNumber": {
+        "1": 1272
+      },
+      "contestId": "township:64000:64000360",
+      "districtOriginal": "茂林區",
+      "excelTownTotalRow": 6,
+      "formalWinner": {
+        "candidateId": "township:64000:64000360:001",
+        "nameOriginal": "駱韋志",
+        "pdfPage": 3,
+        "registeredPartyRecommendationOriginal": "無",
+        "votes": 1272
+      },
+      "intendedUse": "source_verification_not_new_votes",
+      "openingStatistics": {
+        "ballots_cast": 1411,
+        "ballots_issued": 1412,
+        "ballots_received_not_cast": 1,
+        "invalid_votes": 139,
+        "registered_voters": 1582,
+        "unused_ballots": 170,
+        "valid_votes": 1272
+      },
+      "originalVillageLabels": 3,
+      "precinctNumbers": [
+        134,
+        135,
+        136
+      ],
+      "precinctRows": 3,
+      "sheet": "茂林區"
+    },
+    {
+      "candidateVotesByBallotNumber": {
+        "1": 596,
+        "2": 735,
+        "3": 623,
+        "4": 737
+      },
+      "contestId": "township:64000:64000370",
+      "courtRecount": {
+        "candidateVotesByBallotNumber": {
+          "1": 596,
+          "2": 735,
+          "3": 623,
+          "4": 737
+        },
+        "case": "115年度選聲字第1號",
+        "changedFields": 0,
+        "court": "臺灣橋頭地方法院",
+        "invalid_votes": 35,
+        "recountDate": "2026-12-07",
+        "scope": "district_1_through_8_precincts_no_precinct_recount_publication",
+        "unused_ballots": 651
+      },
+      "districtOriginal": "桃源區",
+      "excelTownTotalRow": 6,
+      "formalWinner": {
+        "candidateId": "township:64000:64000370:002",
+        "nameOriginal": "陳德福",
+        "pdfPage": 3,
+        "registeredPartyRecommendationOriginal": "無",
+        "votes": 737
+      },
+      "intendedUse": "source_verification_not_new_votes",
+      "openingStatistics": {
+        "ballots_cast": 2726,
+        "ballots_issued": 2726,
+        "ballots_received_not_cast": 0,
+        "invalid_votes": 35,
+        "registered_voters": 3377,
+        "unused_ballots": 651,
+        "valid_votes": 2691
+      },
+      "originalVillageLabels": 8,
+      "precinctNumbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "precinctRows": 8,
+      "proposedRegisteredVoterSource": {
+        "excelCell": "N6",
+        "newKind": "direct_cec_workbook",
+        "oldKind": "unique_residual",
+        "oldValue": 3377,
+        "verifiedValue": 3377
+      },
+      "sheet": "桃源區"
+    },
+    {
+      "candidateVotesByBallotNumber": {
+        "1": 1778
+      },
+      "contestId": "township:64000:64000380",
+      "districtOriginal": "那瑪夏區",
+      "excelTownTotalRow": 6,
+      "formalWinner": {
+        "candidateId": "township:64000:64000380:001",
+        "nameOriginal": "孔賢傑",
+        "pdfPage": 3,
+        "registeredPartyRecommendationOriginal": "無",
+        "votes": 1778
+      },
+      "intendedUse": "source_verification_not_new_votes",
+      "openingStatistics": {
+        "ballots_cast": 1945,
+        "ballots_issued": 1945,
+        "ballots_received_not_cast": 0,
+        "invalid_votes": 167,
+        "registered_voters": 2386,
+        "unused_ballots": 441,
+        "valid_votes": 1778
+      },
+      "originalVillageLabels": 4,
+      "precinctNumbers": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "precinctRows": 4,
+      "sheet": "那瑪夏區"
+    }
+  ],
+  "verifiedMain": "85cd1448b198c6e72cd2ccea4ca6fb607c28b547",
+  "winnerNotice": {
+    "coverPage": 1,
+    "noticeNumber": "高市選一字第1153150340號",
+    "publicationDate": "2026-12-04",
+    "sha256": "101ed1f616d042219739dc82d76709d3f0b3b80f4608847e46490b092585e995",
+    "url": "https://web.cec.gov.tw/api/file/9bfabcc5-1446-4426-8e46-9e058454504c.pdf",
+    "winnersPage": 3
+  }
+}
