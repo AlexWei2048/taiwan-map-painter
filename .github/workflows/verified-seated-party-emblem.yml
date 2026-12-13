@@ -1,10 +1,5 @@
 name: Import documented emblem for elected historical party
 on:
-  push:
-    branches: [main]
-    paths:
-      - scripts/import_verified_seated_party_emblem.py
-      - .github/workflows/verified-seated-party-emblem.yml
   workflow_dispatch:
 permissions:
   contents: write
@@ -13,6 +8,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   import:
+    if: github.ref_type == 'branch' && startsWith(github.ref_name, 'release/')
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -47,6 +43,5 @@ jobs:
           git add assets/party-logos-sourced.js assets/LICENSE-party-logos-sourced.txt reports/official-party-logos-import.json reports/coverage-audit.json reports/coverage-audit.md index.html
           if ! git diff --cached --quiet; then
             git commit -m "Embed official emblem of 2018 elected Chinese National Zhi Gong Party"
-            git pull --rebase origin main
-            git push origin HEAD:main
+            bash scripts/push_release_branch.sh
           fi

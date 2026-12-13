@@ -1,15 +1,11 @@
 name: Verify historically documented Taiwan Workers Party flag
 on:
-  push:
-    branches: [main]
-    paths:
-      - scripts/import_verified_taiwan_workers_flag.py
-      - .github/workflows/taiwan-workers-party-flag.yml
   workflow_dispatch:
 permissions:
   contents: write
 jobs:
   verify:
+    if: github.ref_type == 'branch' && startsWith(github.ref_name, 'release/')
     runs-on: ubuntu-24.04
     timeout-minutes: 12
     steps:
@@ -44,5 +40,5 @@ jobs:
           git add assets/party-logos-sourced.js assets/LICENSE-party-logos-sourced.txt reports/official-party-logos-import.json reports/coverage-audit.json reports/coverage-audit.md index.html
           if ! git diff --cached --quiet; then
             git commit -m "Embed CC BY-SA Taiwan Workers Party historical flag and coverage proof"
-            git push origin HEAD:main
+            bash scripts/push_release_branch.sh
           fi
