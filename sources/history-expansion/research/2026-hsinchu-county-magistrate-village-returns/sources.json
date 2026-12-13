@@ -1,0 +1,46 @@
+{
+  "parent": {
+    "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/08207e7dad862cd39f1d7fdfa4b82b3429a114d5/assets/history-2026.json",
+    "sha256": "266ed0bbbfe63f0d81b33d59ad91ffefae49329f8aec29e4228be538c00a73f6",
+    "commit": "08207e7dad862cd39f1d7fdfa4b82b3429a114d5"
+  },
+  "reference": {
+    "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/08207e7dad862cd39f1d7fdfa4b82b3429a114d5/assets/map-villages-current-4.json",
+    "sha256": "d7795d93b77dd8e69c72e87a1a01ce6e9446c5699a2304d3825b98e074e956eb",
+    "version": "nlsc-2026-11-26",
+    "role": "reference IDs only"
+  },
+  "taiwanvotes": {
+    "url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E9%95%B7_2026_%E6%96%B0%E7%AB%B9%E7%B8%A3.csv?v=20261204022701",
+    "sha256": "8ac856aece6b5b8ef1a6dd838deb94d32ffe7ef592885738936598bc9901a8b5",
+    "candidateVotesByNumber": {
+      "1": 174384,
+      "2": 122785,
+      "3": 6888
+    },
+    "role": "published village candidate grid; CEC-derived, not independent"
+  },
+  "officialWinner": {
+    "url": "https://web.cec.gov.tw/api/file/75e342d7-567e-48b9-bf11-bf9bf690df09.pdf",
+    "sha256": "0200a50191f8d473a620b4d0122251b0bd6d7ca826f61df3ef5bb4a2c7e87794",
+    "page": 2,
+    "name": "鄭朝方",
+    "votes": 174384
+  },
+  "officialBulletin": {
+    "url": "https://eebulletin.cec.gov.tw/115/07%E6%96%B0%E7%AB%B9%E7%B8%A3/01%E7%B8%A3%E9%95%B7/%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf",
+    "sha256": "49e2f7aff26946f6002139cf578097141776d627c9d73ebf0827fd079242baf6",
+    "page": 2,
+    "role": "printed precinct village and detailed neighborhood scopes; dates/candidates p1"
+  },
+  "officialIndigenousScopeSeparate": {
+    "url": "https://web.cec.gov.tw/api/file/c5a7f6ba-2d08-4b58-9ea4-7fe941286b3f.pdf",
+    "sha256": "82fb7f280c961b829e25e199c0c65ce95db3faced2928a3113b4f4ebe63fcfdf",
+    "role": "indigenous polling arrangement, not used to allocate county executive or indigenous ballots",
+    "amendmentLead": "2026-11-19 county notice indexed; not used for this county-executive ballot"
+  },
+  "nccu": {
+    "state": "unchecked",
+    "reason": "No matching 2026 precinct or village records inspected for this batch; do not claim no record or independent verification."
+  }
+}

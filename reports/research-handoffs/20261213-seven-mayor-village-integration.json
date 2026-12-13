@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-13",
+  "base": "6ed5ae4e350cc8154a275ffd0fd78c9d148b1b0a",
+  "integratedPRs": [
+    789,
+    794
+  ],
+  "researchPRs": [
+    787,
+    759,
+    763,
+    779,
+    773,
+    769,
+    765
+  ],
+  "individualAudits": [
+    {
+      "pr": 789,
+      "run": 49070675413,
+      "head": "38749b6af9eedf5ecb524f226b3b6e888424c18b"
+    },
+    {
+      "pr": 794,
+      "run": 49071040230,
+      "head": "3e51e07e08dbb3c08be93d1d020c8d91039cb48b"
+    }
+  ],
+  "added": {
+    "villageUnits": 2140,
+    "candidateVoteCells": 6029,
+    "villageStatistics": 8560,
+    "explicitStationMappings": 4674,
+    "parentChecks": 651,
+    "exactBoundaries": 0
+  },
+  "combinedManifest": {
+    "coverage": {
+      "status": "partial",
+      "expectedCounties": 22,
+      "includedCounties": 17
+    },
+    "units": 4989,
+    "candidateVoteCells": 15464
+  },
+  "remaining": "Combined audit and latest full CI pending. Reference geometry is not election-day boundary; no independent three-source completion."
+}

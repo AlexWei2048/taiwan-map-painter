@@ -21,6 +21,11 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install lxml
+      - run: python scripts/verify_four_county_mayor_village_intake.py
       - run: node --test tests/village-research-2026-mayor-intake.test.cjs tests/village-election-core.test.cjs
       - run: node scripts/audit_village_elections.cjs
       - run: node --test tests/village-evaluation.test.cjs
@@ -30,10 +35,10 @@ jobs:
           const a=require('./reports/village-completeness.json');
           if(a.errors.length)throw Error(JSON.stringify(a.errors));
           const d=a.datasets.find(d=>d.dataset==='2026-mayor-regional');
-          if(!d||d.sourceUnits<3584||d.candidateVoteCells<11279)throw Error('Village intake absent from audit');
+          if(!d||d.sourceUnits<4989||d.candidateVoteCells<15464)throw Error('Village intake absent from audit');
           console.log(JSON.stringify({sourceUnits:d.sourceUnits,candidateVoteCells:d.candidateVoteCells,summary:a.summary}));
           NODE
-          git add reports/village-completeness.json reports/village-completeness.md reports/village-evaluation.json reports/village-backfill-queue.json reports/village-by-election-queue.json
+          git add reports/research-handoffs/20261213-four-county-original-replay.json reports/village-completeness.json reports/village-completeness.md reports/village-evaluation.json reports/village-backfill-queue.json reports/village-by-election-queue.json
           if ! git diff --cached --quiet; then
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'

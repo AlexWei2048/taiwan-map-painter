@@ -1,0 +1,22 @@
+{
+  "taskId": "village-scope:mayor:2026:嘉义县",
+  "branch": "research/2026-chiayi-county-magistrate-village-returns",
+  "electionDate": "2026-11-28",
+  "office": "mayor",
+  "ballot": "regional",
+  "countyCode": "10010",
+  "countyScope": "嘉义县",
+  "contestId": "mayor:10010",
+  "status": "submitted_for_review",
+  "scope": {"townships":18,"stations":540,"villages":358},
+  "newPrecinctCandidateCells": 1080,
+  "newPrecinctStatisticCells": 2160,
+  "newVillageCandidateCellsDerived": 716,
+  "newVillageStatisticCellsDerived": 1432,
+  "parentChecks":114,
+  "sourceComparison": {"cec":"record","taiwanvotes":"corroborating same-origin village candidate counts; 716","nccu":"no matching 2026 entry in catalog"},
+  "referenceMapMatchCount":358,
+  "confirmedElectionDayBoundaryCount":0,
+  "pending": ["主聊天验收及入库", "独立重核来源及历史法定几何未确认"],
+  "next": "按最新 main 与在审 PR 去重后，优先同届嘉义县乡镇市长与县议员"
+}
