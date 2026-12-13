@@ -77,7 +77,35 @@
         5
       ]
     },
-    "warning": "仅参考定位；名称/隶属相符不证明历史边界相同；不推导跨年可比性。"
+    "warning": "仅参考定位；名称/隶属相符不证明历史边界相同；不推导跨年可比性。",
+    "officialDirectoryEvidence": {
+      "status": "reference_directory_crosscheck_only",
+      "electionDate": "2026-11-28",
+      "snapshotDate": "2026-11-26",
+      "releaseDate": "2026-12-01",
+      "researchPR": 810,
+      "researchHead": "2eeeed61ca7918a5dd53da06f95acccffb6b2910",
+      "reviewedAgainstMain": "6ed5ae4e350cc8154a275ffd0fd78c9d148b1b0a",
+      "reviewedAt": "2026-12-13",
+      "countyCount": 22,
+      "cecDirectoryCodes": 7789,
+      "exactCodeReferenceJoins": 7777,
+      "namedReferenceCodes": 7780,
+      "excludedUnnamedPolygons": 206,
+      "disabledDirectoryCodes": 11,
+      "directoryOmissions": 3,
+      "separateOverlappingSupplement": 1,
+      "datedBoundaryCorrections": [
+        "65000010055",
+        "65000010107"
+      ],
+      "evidenceDirectory": "sources/history-expansion/research/2026-nlsc-national-village-code-and-boundary-audit/",
+      "acceptanceReport": "reports/research-handoffs/20261213-national-village-directory-810-acceptance.json",
+      "originalElectionSourceCodeStatus": "unchanged",
+      "electionDateBoundaryStatus": "unverified",
+      "crossYearComparability": "unverified",
+      "notes": "当届中选会查询名录与测绘参考图的代码交叉证据；不将参考图ID推填为原票表sourceCode，不作准确历史边界或跨年同一性裁定；三和村附图重叠不得分票。苗栗277个已核测绘代码不重复计增量。"
+    }
   },
   "versions": [
     {
