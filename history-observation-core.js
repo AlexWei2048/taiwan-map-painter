@@ -96,6 +96,51 @@ function overviewCombineMetrics(parts){
  candidateCount:sum('candidateCount'),electedCount:sum('electedCount')};
 }
 
-const api={overviewCounties,overviewCountyKey,overviewHistoricalCounties,overviewStrictSum,overviewRate,overviewCombineMetrics,valid,party,offices,select,selectVillageDatasets,model,listModel,combine,margin,margins,marginMapStatus,marginDistrictKeys,matching,candidateRecords,listCandidateRecords,timelineRecords,evolutionLeader,evolutionMapStatus,marginBand,dots};
+
+// Minimal standards-based XLSX writer, offline and without third-party CDN.
+// Inline strings are never formulas; nulls remain empty, and rates are numeric.
+const overviewSheetNames=Object.freeze(['选举概况','地区明细','候选人结果','政党统计']);
+function overviewWorkbook(sheets){
+ const encoder=new TextEncoder(),xml='<?xml version="1.0" encoding="UTF-8" standalone="yes"?>';
+ const main='http://schemas.openxmlformats.org/spreadsheetml/2006/main',rel='http://schemas.openxmlformats.org/officeDocument/2006/relationships',pkg='http://schemas.openxmlformats.org/package/2006/relationships';
+ const escape=v=>String(v).replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f\ufffe\uffff]/g,'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+ const col=i=>{let s='';for(i++;i>0;i=Math.floor((i-1)/26))s=String.fromCharCode(65+(i-1)%26)+s;return s};
+ const fileList=[],add=(path,body)=>fileList.push([encoder.encode(path),encoder.encode(xml+body)]);
+ const data=overviewSheetNames.map(name=>{const d=sheets[name];return {name,head:d?.head?.length?d.head:['资料状态'],rows:d?.rows||[]}});
+ const worksheet=({head,rows})=>{
+  if(rows.length>=1048576||head.length>16384)throw Error('数据超出 Excel 工作表容量，请缩小统计范围。');
+  const rate=i=>/率[（(]%[）)]/.test(head[i]),range='A1:'+col(head.length-1)+(rows.length+1);
+  const line=(row,ri)=>'<row r="'+ri+'">'+head.map((_,i)=>{
+   let v=row[i];if(v===null||v===undefined||v==='')return '';
+   const addr=col(i)+ri,percent=ri>1&&rate(i);
+   if(percent&&typeof v==='string'&&/^-?\d+(?:\.\d+)?$/.test(v))v=Number(v);
+   if(ri>1&&typeof v==='number'&&Number.isFinite(v))return '<c r="'+addr+'"'+(percent?' s="2"':'')+'><v>'+(percent?v/100:v)+'</v></c>';
+   return '<c r="'+addr+'" t="inlineStr"'+(ri===1?' s="1"':'')+'><is><t xml:space="preserve">'+escape(v)+'</t></is></c>';
+  }).join('')+'</row>';
+  const cols=head.map((h,i)=>'<col min="'+(i+1)+'" max="'+(i+1)+'" width="'+(/说明|状态|历史辖区|统计范围|实际选举日期/.test(h)?38:Math.max(14,Math.min(28,String(h).length*2+4)))+'" customWidth="1"/>').join('');
+  return '<worksheet xmlns="'+main+'"><dimension ref="'+range+'"/><sheetViews><sheetView workbookViewId="0"><pane ySplit="1" topLeftCell="A2" activePane="bottomLeft" state="frozen"/></sheetView></sheetViews><cols>'+cols+'</cols><sheetData>'+line(head,1)+rows.map((r,i)=>line(r,i+2)).join('')+'</sheetData><autoFilter ref="'+range+'"/></worksheet>';
+ };
+ add('[Content_Types].xml','<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/><Override PartName="/xl/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml"/>'+data.map((_,i)=>'<Override PartName="/xl/worksheets/sheet'+(i+1)+'.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/>').join('')+'</Types>');
+ add('_rels/.rels','<Relationships xmlns="'+pkg+'"><Relationship Id="rId1" Type="'+rel+'/officeDocument" Target="xl/workbook.xml"/></Relationships>');
+ add('xl/workbook.xml','<workbook xmlns="'+main+'" xmlns:r="'+rel+'"><bookViews><workbookView/></bookViews><sheets>'+data.map((d,i)=>'<sheet name="'+escape(d.name)+'" sheetId="'+(i+1)+'" r:id="rId'+(i+1)+'"/>').join('')+'</sheets></workbook>');
+ add('xl/_rels/workbook.xml.rels','<Relationships xmlns="'+pkg+'">'+data.map((_,i)=>'<Relationship Id="rId'+(i+1)+'" Type="'+rel+'/worksheet" Target="worksheets/sheet'+(i+1)+'.xml"/>').join('')+'<Relationship Id="rId5" Type="'+rel+'/styles" Target="styles.xml"/></Relationships>');
+ add('xl/styles.xml','<styleSheet xmlns="'+main+'"><fonts count="2"><font><sz val="11"/><name val="Microsoft YaHei"/></font><font><b/><sz val="11"/><color rgb="FFFFFFFF"/><name val="Microsoft YaHei"/></font></fonts><fills count="3"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill><fill><patternFill patternType="solid"><fgColor rgb="FF315F58"/><bgColor indexed="64"/></patternFill></fill></fills><borders count="1"><border><left/><right/><top/><bottom/><diagonal/></border></borders><cellStyleXfs count="1"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/></cellStyleXfs><cellXfs count="3"><xf numFmtId="0" fontId="0" fillId="0" borderId="0" xfId="0"/><xf numFmtId="0" fontId="1" fillId="2" borderId="0" xfId="0" applyFont="1" applyFill="1"/><xf numFmtId="10" fontId="0" fillId="0" borderId="0" xfId="0" applyNumberFormat="1"/></cellXfs><cellStyles count="1"><cellStyle name="Normal" xfId="0" builtinId="0"/></cellStyles></styleSheet>');
+ data.forEach((d,i)=>add('xl/worksheets/sheet'+(i+1)+'.xml',worksheet(d)));
+ const crcTable=Uint32Array.from({length:256},(_,i)=>{for(let j=0;j<8;j++)i=(i>>>1)^((i&1)?0xedb88320:0);return i>>>0});
+ const crc=bytes=>{let n=0xffffffff;for(const b of bytes)n=(n>>>8)^crcTable[(n^b)&255];return (n^0xffffffff)>>>0};
+ const chunks=[],central=[];let offset=0,size=0;
+ const header=(len,fields)=>{const b=new Uint8Array(len),v=new DataView(b.buffer);for(const [at,value,wide] of fields)wide?v.setUint32(at,value,true):v.setUint16(at,value,true);return b};
+ for(const [name,body] of fileList){
+  const checksum=crc(body),n=body.length;
+  const local=header(30,[[0,0x04034b50,true],[4,20],[6,0x800],[12,33],[14,checksum,true],[18,n,true],[22,n,true],[26,name.length]]);
+  const record=header(46,[[0,0x02014b50,true],[4,20],[6,20],[8,0x800],[14,33],[16,checksum,true],[20,n,true],[24,n,true],[28,name.length],[42,offset,true]]);
+  chunks.push(local,name,body);central.push(record,name);offset+=local.length+name.length+n;size+=record.length+name.length;
+ }
+ if(offset+size+22>0xffffffff)throw Error('文件过大，请缩小统计范围。');
+ const end=header(22,[[0,0x06054b50,true],[8,fileList.length],[10,fileList.length],[12,size,true],[16,offset,true]]);
+ const out=new Uint8Array(offset+size+22);let at=0;for(const part of [...chunks,...central,end]){out.set(part,at);at+=part.length}return out;
+}
+
+const api={overviewWorkbook,overviewSheetNames,overviewCounties,overviewCountyKey,overviewHistoricalCounties,overviewStrictSum,overviewRate,overviewCombineMetrics,valid,party,offices,select,selectVillageDatasets,model,listModel,combine,margin,margins,marginMapStatus,marginDistrictKeys,matching,candidateRecords,listCandidateRecords,timelineRecords,evolutionLeader,evolutionMapStatus,marginBand,dots};
 if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.HistoryObservationCore=api;
 })(typeof window==='undefined'?globalThis:window);
