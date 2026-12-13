@@ -113,7 +113,8 @@ jobs:
           python tests/test_village_local_2026.py
       - name: Commit only verified changes to isolated branch
         run: |
-          git add assets/history-2026.json assets/village-elections sources/history-expansion/research reports/village-completeness.json reports/village-completeness.md reports/village-evaluation.json reports/village-backfill-queue.json reports/village-by-election-queue.json
+          git add assets/history-2026.json assets/village-elections reports/village-completeness.json reports/village-completeness.md reports/village-evaluation.json reports/village-backfill-queue.json reports/village-by-election-queue.json
+          git add -f sources/history-expansion/research/2026-kaohsiung-indigenous-district-executive-village-returns/operations.pdf
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -m 'data: replay Kaohsiung three district executive original records and refresh audit'
