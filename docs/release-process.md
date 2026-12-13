@@ -28,3 +28,6 @@ GitHub Pages 继续从 main 部署。main push 不再重复所有预发布浏览
 - 已准备：release PR 门槛、研究轻量路径检查、线上精确文件验收、核心/补选等审计发布者分支隔离、统一生成器。
 - 尚未验证：迁移 PR 最新完整 CI、现有各专项自动化的直接写入全面清点、真实 Pages 与线上核验、自动合并试运行。保持 Main Release Protection Disabled；仅在上述条件验证后通知用户 Active。
 - 既有研究和候选 PR 保留，先完成已充分复放、无冲突批次，再逐批合并；绝不能通过关闭 PR 或任务消失来计补齐。
+
+## 协作协议 v2
+研究包结构、认领和积压控制见 [协作协议 v2](collaboration-v2.md)。其校验仅为预检，不替代原件复验、正式导入、release-ready 或 compare-visuals。已有研究 PR 不因新格式被废弃或自动关闭；保持唯一正式发布分支。
