@@ -61,7 +61,9 @@
   const level=r.office==='council'?'council':r.office==='township'||['town','overlay'].includes(r.level)?'town':'county';
   return {mode:'free',level,county:r.county||'',...(level==='council'?{electorate:choose(r.electorate||r.scope,['regional','plains','mountain'],'regional')}: {})};
  }
- const api={parse,format,canvasRoute};
+ const defaultHistoryHash='#/history/mayor/2026?level=county&metric=party&view=candidates';
+ function initialHash(hash){return hash||defaultHistoryHash}
+ const api={parse,format,canvasRoute,initialHash};
  if(typeof module!=='undefined'&&module.exports){module.exports=api;return}
  root.SiteRouting=api;
  const $=id=>document.getElementById(id);
@@ -160,9 +162,9 @@
  });
  function start(){
   if(started)return;started=true;
-  if(root.location.hash){lastHash=root.location.hash;apply(lastHash,true)}
-  else if(data)write(true);
-  else mapPromise.then(()=>{if(!restoring&&!root.location.hash)write(true)}).catch(()=>{});
+  lastHash=initialHash(root.location.hash);
+  if(!root.location.hash)root.history.replaceState(null,'',root.location.pathname+root.location.search+lastHash);
+  apply(lastHash,true);
  }
  if(document.readyState==='loading'||(document.currentScript?.defer&&document.readyState!=='complete'))document.addEventListener('DOMContentLoaded',start,{once:true});else start();
 })(typeof window==='undefined'?globalThis:window);
