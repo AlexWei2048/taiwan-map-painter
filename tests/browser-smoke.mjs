@@ -9,7 +9,7 @@ before(async()=>{browser=await chromium.launch({headless:true,...(process.env.CH
 after(async()=>{await browser?.close()});
 const base=process.env.MAP_TEST_URL||'http://127.0.0.1:8765/';
 // Most older prediction regression cases deliberately exercise saved legacy projects.
-// Public canvas tests pass false to use the actual fresh-visitor defaults.
+// Canvas tests use an explicit canvas link; the bare homepage has its own atlas regression.
 async function pageFor(t,viewport,legacyPrediction=true){
  const context=await browser.newContext(viewport?{viewport}:{});t.after(()=>context.close());
  // Keep browser regression deterministic and avoid emitting real analytics from CI.
@@ -17,7 +17,7 @@ async function pageFor(t,viewport,legacyPrediction=true){
  const page=await context.newPage(),errors=[];
  page.on('pageerror',error=>errors.push(error.stack||error.message));
  t.after(()=>assert.deepEqual(errors,[],'No application exceptions'));
- await page.goto(base);await page.locator('#regions path[data-region]').first().waitFor();assert.equal(await page.locator('#loadError').isVisible(),false);
+ await page.goto(base+'#/free/county');await page.locator('#regions path[data-region]').first().waitFor();assert.equal(await page.locator('#loadError').isVisible(),false);
  if(legacyPrediction)await page.evaluate(async()=>{state.workspaceMode='prediction';state.fillMode='prediction';state.level='counties';syncInputs();render();await ensureCandidateDatabase();syncInputs();render()});
  return page;
 }
@@ -3068,7 +3068,7 @@ test('Published-only 2026 results can load in history, switch offices and return
  const page=await context.newPage(),errors=[];
  page.on('pageerror',err=>errors.push(err.message));
  await page.route('**/assets/history-2026-availability.json*',route=>route.fulfill({contentType:'application/json',body:JSON.stringify({schemaVersion:1,year:2026,status:'awaiting_results'})}));
- await page.goto(base);
+ await page.goto(base+'#/free/county');
  await page.locator('#regions path[data-region]').first().waitFor();
  await page.locator('#categoryHistory').click();
  // Snapshot creation precedes the asynchronous atlas route transition.
@@ -3848,7 +3848,7 @@ test('Named local plans copy canvas edits independently and survive reload',asyn
  assert.equal(await page.evaluate(()=>JSON.parse(localStorage.getItem('island-palette-plans-v1')).plans.length),3);
 });
 
-test('Fresh visitors see the public canvas and old forecast links restore only map geography',async t=>{
+test('Canvas links open the public canvas and old forecast links restore only map geography',async t=>{
  const page=await pageFor(t,{width:1440,height:950},false);
  assert.equal(await page.evaluate(()=>state.workspaceMode),'free');
  assert.equal(await page.locator('#freeLayerPicker').isVisible(),true);
@@ -3966,7 +3966,7 @@ test('Unreadable legacy plan is preserved and available as a raw backup',async t
  const context=await browser.newContext();t.after(()=>context.close());
  await context.addInitScript(()=>localStorage.setItem('island-palette-v1','{damaged-original'));
  const page=await context.newPage();
- await page.goto(base);await page.locator('#regions path[data-region]').first().waitFor();
+ await page.goto(base+'#/free/county');await page.locator('#regions path[data-region]').first().waitFor();
  const result=await page.evaluate(()=>{
   let error='';try{writeProject()}catch(e){error=e.message}
   return {error,raw:localStorage.getItem(KEY),bundle:localStorage.getItem(MapPlanStore.KEY)}
@@ -5456,5 +5456,25 @@ test('Workspace module logos load above the labels on desktop and mobile',async 
    const logo=await tab.locator('.workspace-tab-logo').boundingBox(),hint=await tab.locator('.workspace-tab-hint').boundingBox();
    assert.ok(logo&&hint&&logo.y+logo.height<hint.y,'Logo must appear above the label and hint');
   }
+ }
+});
+
+
+test('Homepage opens the 2026 county mayor candidate results on desktop and mobile',async t=>{
+ for(const viewport of [{width:1440,height:950},{width:390,height:844}]){
+  const context=await browser.newContext({viewport});t.after(()=>context.close());
+  await context.route('https://static.cloudflareinsights.com/beacon.min.js*',route=>route.fulfill({contentType:'application/javascript',body:''}));
+  const page=await context.newPage(),errors=[];page.on('pageerror',e=>errors.push(e.message));
+  await page.goto(base);
+  await page.waitForFunction(()=>window.History2022View?.routeReady({office:'mayor',year:2026})&&!document.querySelector('#categoryHistory').hasAttribute('aria-busy')&&document.querySelector('#historyViewCandidates').getAttribute('aria-pressed')==='true',null,{timeout:90000});
+  const route=await page.evaluate(()=>SiteRouting.parse(location.hash));
+  assert.deepEqual([route.mode,route.office,route.year,route.county,route.level,route.metric,route.view],['history','mayor',2026,'','county','party','candidates']);
+  assert.equal(await page.locator('#categoryHistory').getAttribute('aria-selected'),'true');
+  assert.equal(await page.locator('#regions path[data-region]').count(),22);
+  assert.equal(await page.locator('#historyCandidatesPanel').isVisible(),true);
+  await page.locator('#categoryFuture').click();await page.locator('#freeLayerPicker').waitFor();
+  await page.goto(base+'#/history/mayor/2022/'+encodeURIComponent('台北市'));
+  await page.waitForFunction(()=>window.History2022View?.routeReady({office:'mayor',year:2022})&&History2022View.routeSelection().county==='台北市',null,{timeout:90000});
+  assert.deepEqual(errors,[]);
  }
 });
