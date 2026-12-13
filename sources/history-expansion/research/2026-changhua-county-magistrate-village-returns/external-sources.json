@@ -1,0 +1,57 @@
+{
+  "taskId": "village-scope:mayor:2026:彰化县",
+  "electionDate": "2026-11-28",
+  "countyCode": "10007",
+  "office": "mayor",
+  "retrievedOn": "2026-12-13",
+  "kind": "research-only",
+  "baseMain": "08207e7dad862cd39f1d7fdfa4b82b3429a114d5",
+  "parentInputs": {
+    "history-2026.json": {
+      "path": "assets/history-2026.json",
+      "sha256": "266ed0bbbfe63f0d81b33d59ad91ffefae49329f8aec29e4228be538c00a73f6"
+    },
+    "map-villages-current-3.json": {
+      "path": "assets/map-villages-current-3.json",
+      "sha256": "13ec19211114be95debad6134a309720ced61af9a7d651ad37a956156fc8ad8e"
+    }
+  },
+  "downloadForReplay": {
+    "raw/notice.pdf": {
+      "url": "https://web.cec.gov.tw/api/file/bf50f838-0df6-4915-917f-6745458e9fcb.pdf",
+      "sha256": "4b9454fe0eedeae3fa14c6a2534b86031ea3f75ba699230542ef43efe0decaf5",
+      "locator": "95頁，依投開票所編號逐所定位；公布頁 https://web.cec.gov.tw/chec/article/64692"
+    },
+    "raw/winner.pdf": {
+      "url": "https://web.cec.gov.tw/api/file/75e342d7-567e-48b9-bf11-bf9bf690df09.pdf",
+      "sha256": "0200a50191f8d473a620b4d0122251b0bd6d7ca826f61df3ef5bb4a2c7e87794",
+      "locator": "第2頁，彰化縣當選人陳素月，300929票"
+    }
+  },
+  "supporting": {
+    "officialCountyMagistrateBulletin": {
+      "url": "https://eebulletin.cec.gov.tw/115/09%E5%BD%B0%E5%8C%96%E7%B8%A3/01%E7%B8%A3%E9%95%B7/%E5%BD%B0%E5%8C%96%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf#page=1",
+      "sha256": "2a50d463501b943ba027de26a14532c6f00d0dc191a1a717bf68d64ae3a6f36a",
+      "locator": "第1頁刊載縣長候選人及投票注意事項，投開票地點另見一覽表，非逐所得票來源"
+    },
+    "officialElectionNotice": {
+      "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032154/ch02/type3/gov15/num2/Eg.htm",
+      "locator": "公告2026-11-28投票日期及適用職位"
+    }
+  },
+  "sourceReview": {
+    "cec": {
+      "status": "record",
+      "role": "官方逐所候選人票、四項統計、公告與名錄"
+    },
+    "taiwanvotes": {
+      "status": "record",
+      "role": "同場村里原列票表/上級數加總，不視為獨立原始開票"
+    },
+    "nccu": {
+      "status": "no_record",
+      "role": "2026-12-13查公開歷屆公職選舉目錄，縣市長資料截至2022年第19屆；僅限該目錄，不聲稱政大無其他館藏。",
+      "url": "https://vote.nccu.edu.tw/cec/ceclist.asp"
+    }
+  }
+}
