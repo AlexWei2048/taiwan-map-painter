@@ -1,0 +1,310 @@
+{
+  "pollingDate": "2026-11-28",
+  "villageScopeComparisons": {
+    "numeric_range_agreement": 254,
+    "whole_village_label": 90
+  },
+  "unresolvedOverlap": {
+    "town": "玉里鎮",
+    "village": "泰昌里",
+    "neighbor": 14,
+    "stations": [
+      "0304",
+      "0305"
+    ],
+    "legalPlacement": null,
+    "sourceCountsNotAllocated": true
+  },
+  "scopedTboxEvidence": {
+    "01": {
+      "0304": [
+        {
+          "dept": "030",
+          "villageCode": "004",
+          "village": "泰昌里",
+          "scope": "泰昌里",
+          "neighbors": "1-10,14"
+        }
+      ],
+      "0305": [
+        {
+          "dept": "030",
+          "villageCode": "004",
+          "village": "泰昌里",
+          "scope": "泰昌里",
+          "neighbors": "11-20"
+        }
+      ]
+    },
+    "02": {
+      "0304": [
+        {
+          "dept": "030",
+          "villageCode": "004",
+          "village": "泰昌里",
+          "scope": "泰昌里",
+          "neighbors": "1-10,14"
+        }
+      ],
+      "0305": [
+        {
+          "dept": "030",
+          "villageCode": "004",
+          "village": "泰昌里",
+          "scope": "泰昌里",
+          "neighbors": "11-20"
+        }
+      ]
+    },
+    "03": {
+      "0304": [
+        {
+          "dept": "030",
+          "villageCode": "004",
+          "village": "泰昌里",
+          "scope": "泰昌里",
+          "neighbors": "1-10,14"
+        }
+      ],
+      "0305": [
+        {
+          "dept": "030",
+          "villageCode": "004",
+          "village": "泰昌里",
+          "scope": "泰昌里",
+          "neighbors": "11-20"
+        }
+      ]
+    }
+  },
+  "ballots": [
+    {
+      "dataset": "2026-mayor-regional",
+      "worksheet": "花蓮縣",
+      "zipMember": "全國投開票所一覽表/計票/10015花蓮縣/縣表3-1-10015(花蓮縣)-115年花蓮縣縣市長選舉候選人在各投開票所得票數一覽表.xls",
+      "memberSha256": "19b13f8ec2518b2dd67226d9186381d0fd5b2d674686bbfde0ca36e317af37be",
+      "stations": [
+        {
+          "station": "0304",
+          "physicalRow": 320,
+          "votesByBallotNo": {
+            "1": 51,
+            "2": 93,
+            "3": 98,
+            "4": 1
+          },
+          "statistics": {
+            "valid_votes": 243,
+            "invalid_votes": 3,
+            "ballots_cast": 246,
+            "registered_voters": 436
+          }
+        },
+        {
+          "station": "0305",
+          "physicalRow": 321,
+          "votesByBallotNo": {
+            "1": 39,
+            "2": 88,
+            "3": 138,
+            "4": 1
+          },
+          "statistics": {
+            "valid_votes": 266,
+            "invalid_votes": 7,
+            "ballots_cast": 273,
+            "registered_voters": 615
+          }
+        }
+      ],
+      "unitId": "2026-11-28:mayor:10015:玉里鎮:泰昌里",
+      "publishedVillageAggregate": {
+        "valid_votes": 509,
+        "invalid_votes": 10,
+        "ballots_cast": 519,
+        "registered_voters": 1051
+      }
+    },
+    {
+      "dataset": "2026-council-regional",
+      "worksheet": "第4選舉區",
+      "zipMember": "全國投開票所一覽表/計票/10015花蓮縣/縣表3-2-10015(花蓮縣)-115年花蓮縣縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+      "memberSha256": "edf7bf19865d9837d3c3cbf87db70a6ab604f190fa3c69d459c29922a3fbed2c",
+      "stations": [
+        {
+          "station": "0304",
+          "physicalRow": 32,
+          "votesByBallotNo": {
+            "1": 18,
+            "2": 64,
+            "3": 11,
+            "4": 52,
+            "5": 78
+          },
+          "statistics": {
+            "valid_votes": 223,
+            "invalid_votes": 8,
+            "ballots_cast": 231,
+            "registered_voters": 396
+          }
+        },
+        {
+          "station": "0305",
+          "physicalRow": 33,
+          "votesByBallotNo": {
+            "1": 13,
+            "2": 49,
+            "3": 9,
+            "4": 42,
+            "5": 71
+          },
+          "statistics": {
+            "valid_votes": 184,
+            "invalid_votes": 10,
+            "ballots_cast": 194,
+            "registered_voters": 496
+          }
+        }
+      ],
+      "unitId": "2026-11-28:council:10015:04:玉里鎮:泰昌里",
+      "publishedVillageAggregate": {
+        "valid_votes": 407,
+        "invalid_votes": 18,
+        "ballots_cast": 425,
+        "registered_voters": 892
+      }
+    },
+    {
+      "dataset": "2026-council-plains",
+      "worksheet": "第7選舉區",
+      "zipMember": "全國投開票所一覽表/計票/10015花蓮縣/縣表3-2-10015(花蓮縣)-115年花蓮縣縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+      "memberSha256": "edf7bf19865d9837d3c3cbf87db70a6ab604f190fa3c69d459c29922a3fbed2c",
+      "stations": [
+        {
+          "station": "0304",
+          "physicalRow": 32,
+          "votesByBallotNo": {
+            "1": 2,
+            "2": 4,
+            "3": 4
+          },
+          "statistics": {
+            "valid_votes": 10,
+            "invalid_votes": 1,
+            "ballots_cast": 11,
+            "registered_voters": 26
+          }
+        },
+        {
+          "station": "0305",
+          "physicalRow": 33,
+          "votesByBallotNo": {
+            "1": 9,
+            "2": 21,
+            "3": 22
+          },
+          "statistics": {
+            "valid_votes": 52,
+            "invalid_votes": 3,
+            "ballots_cast": 55,
+            "registered_voters": 87
+          }
+        }
+      ],
+      "unitId": "2026-11-28:council:10015:07:玉里鎮:泰昌里",
+      "publishedVillageAggregate": {
+        "valid_votes": 62,
+        "invalid_votes": 4,
+        "ballots_cast": 66,
+        "registered_voters": 113
+      }
+    },
+    {
+      "dataset": "2026-council-mountain",
+      "worksheet": "第10選舉區",
+      "zipMember": "全國投開票所一覽表/計票/10015花蓮縣/縣表3-2-10015(花蓮縣)-115年花蓮縣縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+      "memberSha256": "edf7bf19865d9837d3c3cbf87db70a6ab604f190fa3c69d459c29922a3fbed2c",
+      "stations": [
+        {
+          "station": "0304",
+          "physicalRow": 18,
+          "votesByBallotNo": {
+            "1": 3,
+            "2": 1
+          },
+          "statistics": {
+            "valid_votes": 4,
+            "invalid_votes": 0,
+            "ballots_cast": 4,
+            "registered_voters": 14
+          }
+        },
+        {
+          "station": "0305",
+          "physicalRow": 19,
+          "votesByBallotNo": {
+            "1": 7,
+            "2": 16
+          },
+          "statistics": {
+            "valid_votes": 23,
+            "invalid_votes": 1,
+            "ballots_cast": 24,
+            "registered_voters": 32
+          }
+        }
+      ],
+      "unitId": "2026-11-28:council:10015:10:玉里鎮:泰昌里",
+      "publishedVillageAggregate": {
+        "valid_votes": 27,
+        "invalid_votes": 1,
+        "ballots_cast": 28,
+        "registered_voters": 46
+      }
+    },
+    {
+      "dataset": "2026-township-regional",
+      "worksheet": "玉里鎮",
+      "zipMember": "全國投開票所一覽表/計票/10015花蓮縣/縣表3-3-10015(花蓮縣)-115年花蓮縣鄉(鎮、市)長選舉候選人各投開票所得票數一覽表.xls",
+      "memberSha256": "4e7aeb218a06503b1285a1694214d097d0ee5914d4efa9a66e0b4b18e4c6c207",
+      "stations": [
+        {
+          "station": "0304",
+          "physicalRow": 18,
+          "votesByBallotNo": {
+            "1": 135,
+            "2": 98
+          },
+          "statistics": {
+            "valid_votes": 233,
+            "invalid_votes": 13,
+            "ballots_cast": 246,
+            "registered_voters": 436
+          }
+        },
+        {
+          "station": "0305",
+          "physicalRow": 19,
+          "votesByBallotNo": {
+            "1": 132,
+            "2": 132
+          },
+          "statistics": {
+            "valid_votes": 264,
+            "invalid_votes": 9,
+            "ballots_cast": 273,
+            "registered_voters": 615
+          }
+        }
+      ],
+      "unitId": "2026-11-28:township:10015:10015030:玉里鎮:泰昌里",
+      "publishedVillageAggregate": {
+        "valid_votes": 497,
+        "invalid_votes": 22,
+        "ballots_cast": 519,
+        "registered_voters": 1051
+      }
+    }
+  ],
+  "newVotes": 0
+}
