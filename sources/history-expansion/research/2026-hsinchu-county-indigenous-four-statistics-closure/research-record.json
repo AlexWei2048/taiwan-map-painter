@@ -1,0 +1,36 @@
+{
+  "taskIds": [
+    "village:2026:council:10004:12",
+    "village:2026:council:10004:13",
+    "village:2026:council:10004:14"
+  ],
+  "fields": [
+    "registered_voters",
+    "ballots_cast",
+    "valid_votes",
+    "invalid_votes",
+    "documented_station_to_original_unit"
+  ],
+  "electionDate": "2026-11-28",
+  "countyCode": "10004",
+  "electorates": [
+    "plains",
+    "mountain"
+  ],
+  "office": "council",
+  "scope": "峨眉鄉、尖石鄉、五峰鄉、寶山鄉四个票种×乡的闭合分片",
+  "branch": "research/2026-hsinchu-county-indigenous-four-statistics-closure",
+  "researchOwner": "蛋卷",
+  "claimedAt": "2026-12-13T05:44:10Z",
+  "status": "ready_for_project_review",
+  "dependsOnResearchPR": [
+    776,
+    777
+  ],
+  "baselineMain": "6ed5ae4e350cc8154a275ffd0fd78c9d148b1b0a",
+  "limitations": [
+    "November 19 correction attachment not retrievable on observed index",
+    "no precise boundary geometry verified",
+    "no changes to unresolved municipality groups"
+  ]
+}
