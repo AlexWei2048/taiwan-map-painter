@@ -19,3 +19,12 @@
 ## 发布与度量
 主 Chat 独立复验并使用现有正式导入器，审计/任务/台账只在唯一 release 分支合并刷新。正式 PR 仍需 release-ready、compare-visuals、最新 main 基线，Pages 与真实线上文件及浏览器核验；Main Release Protection 未验证保持 Disabled，不开启 auto-merge，不降低门槛。CI 执行记录按 head/检查类型/attempt 去重；缓存和取消旧运行，不跳过必要检查。
 每次发布记录新增必需字段、候选票格、统计格、映射、准确边界各自去重计数；修正值、重复核验、证据归档独立列。采纳率=已验收任务键/已进入验收任务键，注明期间与分母；验收耗时从 ready 至 accepted；积压按状态及年龄；重复 CI 按同一 head 同一检查重复执行计。未线上验证的增量不计线上成果。不可合并四队列分母。
+
+## 第二阶段工具与真实积压基线
+- `stage <包目录> --repo <仓库> --approval <主Chat审核回执JSON> --out <仓库外的新目录>` 生成隔离的候选文件（不写生产库）。回执包含 manifestSha256、reviewHead、reviewer=main-chat、reason、approvedTargets[{file,pointer}]。必须另行核实回执来源、固定研究head及正式数据最新基线；本工具不提供身份认证，不替代项目专用加载器、正式审计和发布。
+- `replay <包目录> --independent <独立取得原件的目录>` 比较原件字节SHA-256，缺件/异文保留。仅校验字节，不能证明独立取证、来源可信或表格抽取准确；主Chat审阅后在无凭证隔离环境复放抽取。
+- `branch-check --repo <仓库> --base <最新main SHA> --head <候选SHA>` 用 git merge-tree 预检文本冲突和并行改动路径；无冲突仍须逐键审阅语义。
+- `evidence-presence <研究文件路径数组JSON> --repo <仓库> --base <发布SHA> --head <研究SHA>` 对照精确Git blob，不因证据已出现而自动关闭任务。
+- `ledger <状态事件数组JSON>` 验证状态转换、角色、验收与发布回执存在性。仅校验结构，实际回执和线上值须由主Chat验证。现阶段以既有四队列/台账为正式来源，事件日志待逐批迁移。
+- `backlog reports/collaboration-backlog-20261214.json` 读取真实开放PR快照；标题分类不等于审核，未知任务键不计重复或无重复。2026-12-14新加坡时间，本快照444个开放PR，423个标题标识研究，模式stop_new。须每轮重新获取完整分页，不用历史快照作现行数量。
+- 当前允许路径以 scripts/check_research_handoff.py 为准；村里研究亦使用 sources/history-expansion/research/ 独立包及 reports/research-handoffs/，不擅自修改共享生产路径。
