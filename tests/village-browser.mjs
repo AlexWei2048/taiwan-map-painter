@@ -525,7 +525,16 @@ test('Village 2026 general returns use distinct contests and never substitute re
  await p.locator('#villageMap').waitFor();
  assert.equal(await p.locator('#villageMap path[data-unit]').count(),277);
  const q=await page(t,route('township',2026,'连江县'),{width:390,height:844});
- assert.match(await q.locator('#villagePartialCoverage').innerText(),/10\/17/);
+ const township=manifest.datasets.find(d=>d.id==='2026-township-regional');
+ const townCounties=township.counties.map(c=>c.name);
+ assert.equal(new Set(townCounties).size,townCounties.length);
+ assert.equal(township.coverage.expectedCounties,17);
+ assert.equal(township.coverage.includedCounties,townCounties.length);
+ assert.deepEqual(await q.evaluate(()=>HistoryVillages.getData().d.counties.map(c=>c.name)),townCounties);
+ if(townCounties.length<17){
+  assert.match(await q.locator('#villagePartialCoverage').innerText(),new RegExp(townCounties.length+'/17'));
+  assert.match(await q.locator('#villagePartialCoverage').innerText(),/其余县市待核/);
+ }else assert.equal(await q.locator('#villagePartialCoverage').count(),0);
  assert.match(await q.locator('#villageCoverage').textContent(),/4 个单村里 · 7 个合并统计单元/);
  assert.equal(await q.locator('#villageMap path[data-unit]').count(),11);
 });
