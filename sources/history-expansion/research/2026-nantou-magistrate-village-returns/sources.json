@@ -1,0 +1,22 @@
+{
+  "scopeNotice": {
+    "index":"https://web.cec.gov.tw/ntec/article/65092",
+    "url":"https://web.cec.gov.tw/api/file/4306a6df-bc62-440e-be04-71c39f51aad6.pdf",
+    "sha256":"49201ddeabda48be810ceab628fa94587f6f9e8eaff427cf9fd48c41ff5653e4",
+    "physicalPage":15,
+    "spotcheck":{"station":"0436","village":"廣興村","generalElectorNeighbors":["1-11","19-20"]}
+  },
+  "taiwanvotes":{
+    "url":"https://www.taiwanvotes.tw/%E5%8D%97%E6%8A%95%E7%B8%A3/",
+    "locator":"2026 年縣市長／南投縣",
+    "county":{"candidateVotesByNumber":{"1":169905,"2":101958},"registered_voters":400204,"ballots_cast":276683},
+    "independence":"attributes data to the CEC; concordance only, not independent precinct confirmation",
+    "precinctStatus":"unchecked"
+  },
+  "nccu":{
+    "url":"https://vote.nccu.edu.tw/cec/ceclist.asp",
+    "locator":"歷屆公職選舉清單",
+    "status":"unchecked",
+    "note":"No 2026 text visible in index search; not treated as proof of a precinct data absence."
+  }
+}
