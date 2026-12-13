@@ -1182,11 +1182,23 @@
           "towns": 4,
           "sourceDeclaredVillageCount": null,
           "expectedVillageCount": null
+        },
+        {
+          "code": "64000",
+          "name": "高雄市",
+          "file": "assets/village-elections/2026-township-regional/64000.json",
+          "units": 15,
+          "villages": 15,
+          "combined": 0,
+          "unresolved": 0,
+          "towns": 3,
+          "sourceDeclaredVillageCount": 15,
+          "expectedVillageCount": null
         }
       ],
-      "unitCount": 1815,
-      "candidateVoteCells": 4510,
-      "parentChecks": 826,
+      "unitCount": 1830,
+      "candidateVoteCells": 4549,
+      "parentChecks": 844,
       "boundaryVersion": null,
       "verification": "source_and_parent_reconciled",
       "independentVerification": "pending",
@@ -1195,7 +1207,7 @@
       "coverage": {
         "status": "partial",
         "expectedCounties": 17,
-        "includedCounties": 10
+        "includedCounties": 11
       },
       "sourceFiles": [
         {
@@ -1271,6 +1283,13 @@
           "delivery": "official_original",
           "access": "record",
           "url": "https://vote.cec.gov.tw/2026-local/zh-TW/indexP.html"
+        },
+        {
+          "id": "805",
+          "file": "sources/history-expansion/research/2026-kaohsiung-indigenous-district-executive-village-returns/village-returns.json",
+          "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/805",
+          "delivery": "official_original_transcription",
+          "access": "record"
         }
       ]
     },

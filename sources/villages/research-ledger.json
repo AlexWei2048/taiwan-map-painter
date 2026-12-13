@@ -1794,6 +1794,53 @@
         "status": "success",
         "scope": "original returns and general-elector mapping replay; latest combined audit pending"
       }
+    },
+    {
+      "id": "village-scope:township:2026:高雄市",
+      "owner": "主 Chat",
+      "branch": "chat/village-kaohsiung-district-executives-20261213",
+      "claimedAt": "2026-12-13T13:45:00+08:00",
+      "scope": "2026-11-28高雄茂林、桃源、那玛夏区长",
+      "state": "accepted_pending_combined_ci_and_merge",
+      "researchPR": 805,
+      "sourceCommit": "c642bf84fd18cea69ce7e3a807ac84bf04b8b8a0",
+      "scopeSourceCommit": "51ffee99ec64ae2abc3a190599244f2d5b7c4c81",
+      "sourceUnits": 15,
+      "candidateVoteCells": 39,
+      "statisticsFields": 60,
+      "explicitStationMappings": 15,
+      "parentChecks": 18,
+      "checkedSources": {
+        "cec": {
+          "status": "record",
+          "researchPRs": [
+            801,
+            805
+          ]
+        },
+        "taiwanvotes": {
+          "status": "record",
+          "matchingCells": 39,
+          "independence": "not independently verified"
+        },
+        "nccu": {
+          "status": "unchecked"
+        },
+        "decision": "分票种逐所与村里四项、候选票及3场上级结果闭合；参考地图不确认当届精确边界；签章当选附件未独立核对。"
+      },
+      "remaining": [
+        "签章当选附件",
+        "独立三源",
+        "官方行政区划代码",
+        "准确当届边界",
+        "跨年可比性"
+      ],
+      "rawReplay": {
+        "run": 49074696226,
+        "job": 150955885379,
+        "generatedCommit": "13b81971e9f9295adacb1350015c967540eacaa8",
+        "status": "success"
+      }
     }
   ]
 }
