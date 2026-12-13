@@ -38,7 +38,7 @@ prior['provenance']['officialCandidateGenderCorrection20261213']={'path':source,
 assert prior==actual, 'unexpected snapshot changes beyond the two reviewed corrections'
 new_manifest=dict(old_manifest,sha256=hashlib.sha256(asset.read_bytes()).hexdigest())
 assert json.loads(manifest.read_text()) in (old_manifest,new_manifest), 'unexpected availability metadata change'
-manifest.write_text(json.dumps(new_manifest,ensure_ascii=False,indent=2)+'\\n')
+manifest.write_text(json.dumps(new_manifest,ensure_ascii=False,indent=2)+'\n')
 print('Verified only two name fields and three gender fields changed; synchronized snapshot SHA-256:',new_manifest['sha256'])
 PY
   git add assets/history-2026.json assets/history-2026-availability.json
