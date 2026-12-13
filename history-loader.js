@@ -117,6 +117,7 @@
  for(const file of ['history-core.js','history-2022.js','history-early-workspace.js','history-by-election-ui.js'])versions[file]='20261213-dropdown-reconcile1';
  for(const file of ['history-2022.js','history-villages.js','history-villages.css'])versions[file]='20261213-council-dual-map4';
  for(const file of ['history-2022.js','history-villages.js','history-early-workspace.js','history-by-election-ui.js'])versions[file]='20261213-adaptive-share1';
+ for(const file of ['history-villages.js','history-village-core.js'])versions[file]='20261213-auto-legislative-legend1';
  function createHistoryLoader({loadStyle,loadScript,getView,getCandidates=()=>null,preloadScripts=()=>{},getByElectionCore=()=>null,fetchByElection=(url,options)=>globalThis.fetch(url,options)}){
   let pending=null,trendPending=null,candidatePending=null,byPending=null,byCorePending=null,byDataPending=null;
   function load(){
