@@ -1,0 +1,38 @@
+name: Last township candidate audit
+on:
+  push:
+    branches: [chat/20261213-four-scope-village-final]
+    paths:
+      - scripts/accept_last_township_2026.py
+      - .github/workflows/20261213-last-township-candidate.yml
+permissions:
+  contents: write
+concurrency:
+  group: last-township-candidate
+  cancel-in-progress: false
+jobs:
+  verify:
+    if: github.ref == 'refs/heads/chat/20261213-four-scope-village-final'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install lxml
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python3 scripts/accept_last_township_2026.py
+      - run: node scripts/audit_village_elections.cjs
+      - run: node --test tests/village-election-core.test.cjs tests/village-evaluation.test.cjs
+      - name: Commit generated data and audit to candidate only
+        run: |
+          git add -f sources/villages/research-ledger.json
+          git add assets/village-elections/2026-township-regional/10007.json assets/village-elections/manifest.json reports/research-handoffs/20261213-last-township-replay.json reports/village-completeness.json reports/village-completeness.md reports/village-evaluation.json reports/village-backfill-queue.json reports/village-by-election-queue.json
+          git diff --cached --check
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Generate final township candidate and unified village audit'
+          git push origin HEAD:chat/20261213-four-scope-village-final

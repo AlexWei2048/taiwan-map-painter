@@ -129,6 +129,6 @@ def main():
             traceback.print_exc();blocked.append(dict(pr=spec[0],reason=str(e)))
     require(result,'no accepted county')
     d['coverage']['includedCounties']=len(d['counties'])
-    if len(d['counties'])==d['coverage']['expectedCounties']:d['coverage']['status']='recorded_county_scope'
+    if len(d['counties'])==d['coverage']['expectedCounties']:d['coverage']['status']='complete'
     save(mp,m);save(lp,ledger);save(ROOT/'reports/research-handoffs/20261213-last-two-regional-replay.json',dict(results=result,blocked=blocked));print(__import__('json').dumps(dict(results=result,blocked=blocked),ensure_ascii=False))
 if __name__=='__main__':main()
