@@ -43,5 +43,15 @@
     "units": 4989,
     "candidateVoteCells": 15464
   },
-  "remaining": "Combined audit and latest full CI pending. Reference geometry is not election-day boundary; no independent three-source completion."
+  "remaining": "Combined generated audit checked at e97cfa9d; latest full website and map visual CI must succeed before merge. Reference geometry is not election-day boundary; no independent three-source completion.",
+  "combinedAudit": {
+    "run": 49071274481,
+    "generatedHead": "e97cfa9d293c576c21b4212cbd62030dd0de4147",
+    "actualCountyCount": 17,
+    "actualSourceUnits": 4989,
+    "actualCandidateVoteCells": 15464,
+    "auditErrors": 0,
+    "publication": "pending",
+    "previousFullCI": "action_required; GitHub returned 403 on retry"
+  }
 }

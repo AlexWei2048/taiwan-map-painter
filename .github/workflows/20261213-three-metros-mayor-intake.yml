@@ -39,7 +39,15 @@ jobs:
           if(a.errors.length||d.sourceUnits!==6720||d.candidateVoteCells!==22675||d.counties.length!==20)throw Error(JSON.stringify({errors:a.errors,units:d.sourceUnits,votes:d.candidateVoteCells,counties:d.counties.length}));
           console.log(JSON.stringify(a.summary));
           NODE
-          git add assets/village-elections sources/villages/research-ledger.json reports/village-completeness.json reports/village-completeness.md reports/village-evaluation.json reports/village-backfill-queue.json reports/village-by-election-queue.json reports/research-handoffs
+          # Stage exact generated files, including intentionally ignored source/asset paths.
+          # The pinned research checkout already stages its archived originals.
+          git add -f -- assets/village-elections/2026-mayor-regional/{63000,66000,67000}.json assets/village-elections/manifest.json sources/villages/research-ledger.json reports/village-completeness.json reports/village-completeness.md reports/village-evaluation.json reports/village-backfill-queue.json reports/village-by-election-queue.json reports/research-handoffs/20261213-three-metros-mayor-intake.json
+          for city in taipei taichung tainan; do
+            supplement="sources/history-expansion/research/2026-${city}-mayor-village-returns/intake-verified-originals.tar.gz"
+            if [ -f "$supplement" ]; then git add -f -- "$supplement"; fi
+          done
+          git diff --cached --check
+          git diff --cached --stat
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -m 'data: replay and validate Taipei Taichung Tainan mayor village shards'
