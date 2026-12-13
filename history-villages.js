@@ -99,15 +99,19 @@ function boundaryNote(){const labels=[...new Set([...loaded.geometryByCounty.val
 function sourceInfo(u){const shard=loaded?.shards.find(s=>s.countyCode===u.countyCode);if(!shard)return null;const files=shard.provenance||[];if(u.sourceId)return files.find(p=>p.id===u.sourceId)||null;if(u.sourceGrain==='explicit_station_village_mapping')return files.find(p=>p.file.includes('/chiayi/prof.csv'))||null;return files.find(p=>p.file.includes('elctks')&&(!u.sourceGroup||p.file.includes('/'+u.sourceGroup+'/')))||null}
 function sourceFor(u){return sourceInfo(u)?.url||''}
 function officeLabel(d){return d.office==='legislative'?({regional:'区域民代',party:'不分区政党票',plains:'平地少数民族民代',mountain:'山地少数民族民代'}[d.ballot]||'立法机构民代'):({president:'台湾地区领导人',mayor:'县市长',council:'县市议员（'+({plains:'平地少数民族',mountain:'山地少数民族'}[d.ballot]||'区域')+'）',township:'乡镇市区长'}[d.office]||d.office)}
-function regionalLegislativeCandidateScope(units=filtered()){return loaded?.d.office==='legislative'&&loaded.d.ballot==='regional'&&C.legislativeVillageCandidateScope(units)}
+// Cache the effective contest scope once per render, not once per map feature.
+let singleRegionalContest=false;
+function regionalLegislativeCandidateScope(){return singleRegionalContest}
 // Follow the council village map: the two genuinely different leading maps
 // are display metrics, not a separate ranking-basis selector.
-function villageDualLeadingMetrics(units=filtered()){return loaded.d.office==='council'||loaded.d.office==='legislative'&&loaded.d.ballot!=='party'&&!regionalLegislativeCandidateScope(units)}
+function villageDualLeadingMetrics(){return loaded.d.office==='council'||loaded.d.office==='legislative'&&loaded.d.ballot!=='party'&&!regionalLegislativeCandidateScope()}
 function results(){
- const units=filtered(),office=loaded.d.office,dual=villageDualLeadingMetrics(units);
+ const units=filtered(),office=loaded.d.office;
+ singleRegionalContest=office==='legislative'&&loaded.d.ballot==='regional'&&C.legislativeVillageCandidateScope(units);
+ const dual=villageDualLeadingMetrics();
  if(!dual&&state.metric==='candidate')state.metric='party';
  // The displayed scope determines the ranking; legacy route basis is ignored.
- state.basis=office==='mayor'||office==='president'||regionalLegislativeCandidateScope(units)||dual&&state.metric==='candidate'?'candidate':'party';
+ state.basis=office==='mayor'||office==='president'||regionalLegislativeCandidateScope()||dual&&state.metric==='candidate'?'candidate':'party';
  if(state.basis==='candidate'){state.party='';if(dual||state.candidate&&!units.some(u=>u.votes.some(([id])=>id===state.candidate)))state.candidate=''}
  else {state.candidate='';if(state.party&&!units.some(u=>u.votes.some(([id])=>loaded.candidates.get(id)?.party===state.party)))state.party=''}
  return units.map(u=>C.result(u,loaded.candidates,{...state,...(!['share','votes'].includes(state.metric)?{candidate:'',party:''}:{})}))
