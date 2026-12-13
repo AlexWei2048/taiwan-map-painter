@@ -354,6 +354,16 @@
   return {...shard,candidacies:shard.candidacies.map(c=>corrections.has(c.candidacy_id)?{...c,...corrections.get(c.candidacy_id)}:c),rows:shard.rows.map(r=>rowCorrections.has(r)?{...r,incumbent:true}:r),contests:shard.contests.map(c=>c===quota?{...c,reserved_seats_corroboration:{source_url:lien1998Pre,source_report:lien1998Evidence,method:'contemporary_explicit_quota_report',original_notice_verified:false}}:c)};
  }
 
+ // 1998 Hsinchu: keep the unmodified CEC snapshot and adjudicate only the documented incumbent.
+ function enrich1998HsinchuIncumbency(shard){
+  if(shard.year!==1998)return shard;
+  const id='1998-council:新竹县:regional:第1选举区:7',sourceReport='sources/history-expansion/research/20261211-1998-hsinchu-council-incumbency/evidence.json',source='https://www.hcc.gov.tw/member-detail?C=254&S=21&program=190';
+  const cs=shard.candidacies.filter(x=>x.candidacy_id===id),rs=shard.rows.filter(x=>x.type==='council'&&x.electorate==='regional'&&x.county==='新竹县'&&x.district==='第1选举区'&&Number(x.number)===7&&x.name==='郑美琴'&&x.level==='district');
+  if(cs.length!==1||rs.length!==1||cs[0].candidate_name_official!=='鄭美琴'||cs[0].votes!==2797||cs[0].incumbent_at_election!==false||rs[0].votes!==2797||rs[0].incumbent!==false)throw Error('1998新竹郑美琴现任证据与原始快照不符');
+  const proof={source_url:source,source_report:sourceReport,corroboration_url:'https://www.hchcc.gov.tw/Tw/common/Downloader?id=60d323ae-0baa-40b7-b020-2a25c29f69b8',method:'council_continuous_term_roster_and_official_biography',election_date:'1998-01-24',note:'议会官网本人履历明确第十三至十九届连续任职；县志第13届名册任期1994-03-01至1998-03-01跨投票日，原中选会false留存。余添栋投票日仍待核。'};
+  return {...shard,candidacies:shard.candidacies.map(x=>x===cs[0]?{...x,incumbent_at_election:true,incumbent_at_election_original:false,incumbent_source:proof}:x),rows:shard.rows.map(x=>x===rs[0]?{...x,incumbent:true}:x)};
+ }
+
  async function load(year,fetcher=root.fetch){
   if(!Object.values(YEARS).some(list=>list.includes(year))||year===2022)throw Error('不支持的地方选举年份');
   return pending.get(year,async()=>{
@@ -365,7 +375,7 @@
    const shard=await response.json();
    if(shard.schemaVersion!==2||shard.year!==year||!shard.rows?.length||!shard.candidacies?.length||
       !shard.contests?.length||!shard.elections?.length)throw Error('历史选举数据不完整');
-   const loaded=enrich1998LienchiangIncumbency(reconcile2002KaohsiungParty(reconcile2006KaohsiungIndigenous(reconcile1994KaohsiungIndigenous(enrich2002Incumbency(fillRegionalCouncilQuotas(applyCouncilSupplement(shard,supplement)))))));
+   const loaded=enrich1998HsinchuIncumbency(enrich1998LienchiangIncumbency(reconcile2002KaohsiungParty(reconcile2006KaohsiungIndigenous(reconcile1994KaohsiungIndigenous(enrich2002Incumbency(fillRegionalCouncilQuotas(applyCouncilSupplement(shard,supplement))))))));
    // #308: correct report grouping only; the historical legal geometry is still unverified.
    if(year!==1998)return loaded;
    const six=loaded.contests.find(d=>d.contest_id==='1998-council:花莲县:plains:第6选举区'),seven=loaded.contests.find(d=>d.contest_id==='1998-council:花莲县:plains:第7选举区');
