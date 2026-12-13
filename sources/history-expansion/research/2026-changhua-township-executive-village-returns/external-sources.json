@@ -1,0 +1,41 @@
+{
+  "taskId": "village-scope:township:2026:彰化县",
+  "electionDate": "2026-11-28",
+  "retrievedOn": "2026-12-13",
+  "main": "08207e7dad862cd39f1d7fdfa4b82b3429a114d5",
+  "downloadForReplay": {
+    "raw/notice.pdf": {
+      "url": "https://web.cec.gov.tw/api/file/bf50f838-0df6-4915-917f-6745458e9fcb.pdf",
+      "sha256": "4b9454fe0eedeae3fa14c6a2534b86031ea3f75ba699230542ef43efe0decaf5"
+    },
+    "raw/winner.pdf": {
+      "url": "https://web.cec.gov.tw/api/file/604b53fc-f7a5-41ee-aef5-2a26459f3b02.pdf",
+      "sha256": "27c799ad83dec1a33841042bc7e1a894bc35086bae9e5496469d9c6d24ddb598"
+    }
+  },
+  "parentInputs": {
+    "history-2026.json": {
+      "sha256": "266ed0bbbfe63f0d81b33d59ad91ffefae49329f8aec29e4228be538c00a73f6",
+      "path": "assets/history-2026.json"
+    },
+    "map-villages-current-3.json": {
+      "sha256": "13ec19211114be95debad6134a309720ced61af9a7d651ad37a956156fc8ad8e",
+      "path": "assets/map-villages-current-3.json"
+    }
+  },
+  "previousResearch": {
+    "pr": "https://github.com/AlexWei2048/taiwan-map-painter/pull/779",
+    "commit": "76a1420fe1b67d60fd45aae46709be588a07b931",
+    "sha256": "bd5a38df53ebbc135eb067e3a6eb8a699039e2a2dbcab99942aa4acf038b6a37",
+    "role": "Reuse general-elector mapping and compare registered voters across ballot types, not a source of township votes"
+  },
+  "crossSources": {
+    "cec": "official precinct, township and county reports and signed winner notice",
+    "taiwanVotes": "same originating CEC result, not an independent underlying count",
+    "nccu": {
+      "url": "https://vote.nccu.edu.tw/cec/ceclist.asp",
+      "status": "no_record",
+      "scope": "2026-12-13 public list of township executives ends at 2022, not a statement about all NCCU holdings"
+    }
+  }
+}
