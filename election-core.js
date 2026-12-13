@@ -66,7 +66,7 @@
   const result=[{start:0,label:'0'+unit,short:'0',color:'#f5f2e8'},...bounds.map((lo,i)=>{
    const hi=cuts[i],start=count?lo||1:lo;
    const label=count?(hi===start+1?fmt(start):hi?fmt(start)+'–'+fmt(hi-1):'≥'+fmt(start)):
-     !lo?'0 < 值 < '+fmt(hi):hi?fmt(lo)+' ≤ 值 < '+fmt(hi):'≥'+fmt(lo);
+     !lo?(hi?'0 < 值 < '+fmt(hi):'>0'):hi?fmt(lo)+' ≤ 值 < '+fmt(hi):'≥'+fmt(lo);
    const short=!i?(hi?'＜'+fmt(hi):'＞0'):'≥'+fmt(lo);
    return {start,color:stepColor(hex,i,Math.max(1,cuts.length)),label:label+unit,short};
   })];
