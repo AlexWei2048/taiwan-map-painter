@@ -1,0 +1,65 @@
+name: Replay four 2026 metro regional council village returns
+on:
+  push:
+    branches: [chat/village-regional-council-four-metros-20261213]
+    paths: [.github/workflows/20261213-four-metros-regional-council-intake.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: four-metros-regional-council-intake
+  cancel-in-progress: false
+jobs:
+  intake:
+    if: github.ref == 'refs/heads/chat/village-regional-council-four-metros-20261213'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          python -m pip install lxml pdfplumber
+          sudo apt-get install -y poppler-utils
+      - name: Replay original archives and general-elector mapping evidence
+        run: python scripts/verify_2026_four_metros_regional_council.py
+      - name: Validate actual data and regenerate independent audit
+        run: |
+          node - <<'NODE'
+          const a=require('node:assert/strict'), C=require('./history-village-core.js'), {reconcile}=require('./scripts/village-reconciliation.cjs');
+          const report=require('./reports/research-handoffs/20261213-four-metros-regional-council-intake.json');
+          const features=[1,2,3,4,5].flatMap(i=>require('./assets/map-villages-current-'+i+'.json'));
+          for (const b of report.batches){
+            const shard=require('./assets/village-elections/2026-council-regional/'+b.co+'.json');
+            a.deepEqual(C.validate(shard),[]);
+            a.deepEqual(reconcile(shard),{checks:b.checks,issues:[]});
+            a.equal(C.referenceMatches(shard.units,features.filter(f=>f.county===b.county)).size,b.units);
+            const invalid=structuredClone(shard);
+            invalid.units[0].stationEvidence=[];
+            a.ok(reconcile(invalid).issues.some(x=>x.field==='station_mapping_evidence'));
+          }
+          NODE
+          node scripts/audit_village_elections.cjs
+          node --test tests/village-election-core.test.cjs tests/village-evaluation.test.cjs
+          python tests/test_village_local_2026.py
+      - name: Check audit and commit only to intake branch
+        run: |
+          node - <<'NODE'
+          const a=require('node:assert/strict'),r=require('./reports/village-completeness.json'),m=require('./assets/village-elections/manifest.json');
+          a.deepEqual(r.errors,[]);
+          const d=r.datasets.find(d=>d.dataset==='2026-council-regional'),s=m.datasets.find(d=>d.id==='2026-council-regional');
+          a.equal(d.sourceUnits,5352);a.equal(d.candidateVoteCells,52403);a.equal(d.counties.length,14);
+          a.equal(s.unitCount,d.sourceUnits);a.equal(s.candidateVoteCells,d.candidateVoteCells);
+          a.equal(d.exactBoundaryCount,0);
+          NODE
+          git add assets/village-elections/2026-council-regional sources/history-expansion/research reports/research-handoffs reports/village-completeness.json reports/village-completeness.md reports/village-evaluation.json reports/village-backfill-queue.json reports/village-by-election-queue.json
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'data: replay four metro regional council and scope archives; regenerate audits'
+          git push origin HEAD:chat/village-regional-council-four-metros-20261213
