@@ -42,6 +42,13 @@
  }
  // Every numeric fill, swatch and tooltip resolves the same lower-inclusive bin.
  // Absolute counts use rounded thresholds for the current range. Zero stands alone.
+ // Share-only automatic domain. Counts and participation retain their own scales.
+ function shareCeiling(values){
+  const highest=values.reduce((m,v)=>Number.isFinite(v)&&v>=0?Math.max(m,Math.min(100,v)):m,0);
+  if(!highest)return 5;
+  const step=highest<=5?1:highest<=50?5:10;
+  return Math.min(100,Math.max(step,Math.ceil(highest/step)*step));
+ }
  const scales=new Map();
  function bands(hex,min=0,max=100,metric='share'){
   if(![min,max].every(Number.isFinite)||max<=min)throw Error('分级上限必须大于下限');
@@ -52,7 +59,7 @@
   const steps=metric==='delta'?[1,5,10,20,30]:metric==='validRate'?[95,97,98,99,99.5]:
    metric==='turnout'?[40,50,60,70,80]:[20,30,40,50,60];
   const round=n=>Number(n.toPrecision(3));
-  const thresholds=count?[.2,.4,.6,.8].map(f=>Math.ceil(round(min+(max-min)*f))).filter(n=>n>1&&n<=max):
+  const thresholds=metric==='share'&&min===0?Array.from({length:Math.max(0,Math.ceil(max/(max<=5?1:max<=50?5:10))-1)},(_,i)=>(i+1)*(max<=5?1:max<=50?5:10)):count?[.2,.4,.6,.8].map(f=>Math.ceil(round(min+(max-min)*f))).filter(n=>n>1&&n<=max):
    steps.map(v=>metric==='delta'?v:round(min+(max-min)*v/100));
   const cuts=[...new Set(thresholds.filter(n=>n>0))];
   const bounds=[0,...cuts],fmt=v=>v.toLocaleString('zh-CN',{maximumFractionDigits:10});
@@ -118,6 +125,6 @@
   for(let i=0;i<text.length;i++){const c=text[i];if(c==='"'){if(quoted&&text[i+1]==='"'){value+='"';i++}else if(!quoted&&value!=='')throw Error('CSV 引号位置不正确');else quoted=!quoted;}else if(c===','&&!quoted){row.push(value);value='';}else if((c==='\r'||c==='\n')&&!quoted){if(c==='\r'&&text[i+1]==='\n')i++;row.push(value);if(row.some(x=>x.trim()))rows.push(row);row=[];value='';}else value+=c;}
   if(quoted)throw Error('CSV 引号未闭合');row.push(value);if(row.some(x=>x.trim()))rows.push(row);return rows;
  }
- const api={number,validate,summarize,shade,bands,band,drawBands,marginShade,marginBandIndex,marginBandLabels,marginIntervals,csv};
+ const api={number,validate,summarize,shareCeiling,shade,bands,band,drawBands,marginShade,marginBandIndex,marginBandLabels,marginIntervals,csv};
  if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.ElectionCore=api;
 })(typeof globalThis!=='undefined'?globalThis:this);
