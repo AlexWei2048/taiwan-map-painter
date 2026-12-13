@@ -78,10 +78,10 @@ function dots(seats){if(!valid(seats)||seats<1)return [];const rings=Math.min(10
 // Cross-cycle comparison uses the selected modern county footprint only when
 // the historical county correspondence is known. No village/ward inference.
 const overviewCounties=Object.freeze(['台北市','新北市','桃园市','台中市','台南市','高雄市','基隆市','新竹市','新竹县','苗栗县','彰化县','南投县','云林县','嘉义市','嘉义县','屏东县','宜兰县','花莲县','台东县','澎湖县','金门县','连江县']);
-function overviewHistoricalCounties(county,year){
+function overviewHistoricalCounties(county,year,eventDate=''){
  const old={'新北市':['台北县'],'桃园市':['桃园县'],'台中市':['台中市','台中县'],'台南市':['台南市','台南县'],'高雄市':['高雄市','高雄县']};
- if(county==='桃园市'&&Number(year)<2014)return old[county];
- return Number(year)<2010&&old[county]?[...old[county]]:[county];
+ if(county==='桃园市'&&(Number(year)<2014||eventDate&&eventDate<'2014-12-25'))return old[county];
+ return (Number(year)<2010||eventDate&&eventDate<'2010-12-25')&&old[county]?[...old[county]]:[county];
 }
 function overviewStrictSum(values){return values.length&&values.every(valid)?values.reduce((a,b)=>a+b,0):null}
 function overviewRate(a,b){return valid(a)&&valid(b)&&b>0&&a<=b?a/b*100:null}
