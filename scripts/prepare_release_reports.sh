@@ -11,7 +11,37 @@ cp reports/data-completeness.md "$before"
 if python3 -c 'import json,sys; sys.exit(0 if json.load(open("reports/release-preparation-request.json")).get("applyTainanGenderCorrection") is True else 1)'; then
   python3 scripts/apply_2026_tainan_gender_adjudication.py
   node --test tests/history-2026-tainan-gender-adjudication.test.cjs
-  git add assets/history-2026.json
+  python3 - <<'PY'
+import hashlib,json,pathlib,subprocess
+req=json.loads(pathlib.Path('reports/release-preparation-request.json').read_text())
+base=req['base']
+subprocess.run(['git','merge-base','--is-ancestor',base,'HEAD'],check=True)
+asset=pathlib.Path('assets/history-2026.json')
+manifest=pathlib.Path('assets/history-2026-availability.json')
+prior_bytes=subprocess.check_output(['git','show',base+':'+str(asset)])
+prior=json.loads(prior_bytes)
+old_manifest=json.loads(subprocess.check_output(['git','show',base+':'+str(manifest)]))
+assert hashlib.sha256(prior_bytes).hexdigest()==old_manifest['sha256'], 'base snapshot checksum mismatch'
+actual=json.loads(asset.read_bytes())
+name_id='township:64000:64000360:001'
+c=[x for x in prior['candidacies'] if x['candidate_id']==name_id]
+r=[x for x in prior['rows'] if x.get('candidateId')==name_id]
+assert len(c)==len(r)==1 and c[0]['candidate_name']==r[0]['name']=='骆章志' and c[0]['candidate_name_official']=='駱韋志'
+c[0]['candidate_name']=r[0]['name']='骆韦志'
+source='sources/election-2026/results-staging/official-candidate-gender-correction-20261213.json'
+e=json.loads(pathlib.Path(source).read_text())
+c=[x for x in prior['candidacies'] if x['candidacy_id']==e['candidateId']]
+r=[x for x in prior['rows'] if x.get('candidateId')==e['candidateId']]
+assert len(c)==1 and len(r)==2 and all(x['gender']==e['oldValue'] and x['votes']==e['votes'] for x in c+r)
+for x in c+r:x['gender']=e['adoptedValue']
+prior['provenance']['officialCandidateGenderCorrection20261213']={'path':source,'count':1,'researchPR':799}
+assert prior==actual, 'unexpected snapshot changes beyond the two reviewed corrections'
+new_manifest=dict(old_manifest,sha256=hashlib.sha256(asset.read_bytes()).hexdigest())
+assert json.loads(manifest.read_text()) in (old_manifest,new_manifest), 'unexpected availability metadata change'
+manifest.write_text(json.dumps(new_manifest,ensure_ascii=False,indent=2)+'\\n')
+print('Verified only two name fields and three gender fields changed; synchronized snapshot SHA-256:',new_manifest['sha256'])
+PY
+  git add assets/history-2026.json assets/history-2026-availability.json
 fi
 node scripts/audit_data_completeness.cjs
 python3 - "$before" <<'PY'
