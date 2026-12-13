@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "baseline": "85cd1448b198c6e72cd2ccea4ca6fb607c28b547",
+  "verifiedRelease": {
+    "pr": 896,
+    "releaseReadyRun": 49137340933,
+    "visualRun": 49137340926,
+    "verifyLiveRun": 49138363630,
+    "performanceRun": 49138363659,
+    "sourceLimit": "原图及原始字节尚有独立复验缺口"
+  },
+  "records": [
+    {
+      "pr": 893,
+      "head": "3bf620ba8adf7ed55bf7bbe6e0e0aeae3a6dc468",
+      "state": "absorbed_candidate_release_verified",
+      "release": 896,
+      "proof": "reports/research-handoffs/20261213-yunlin-ordinary-neighborhood-acceptance.md",
+      "remaining": [
+        "原件图片与字节复验",
+        "研究#885全县其他范围"
+      ],
+      "gain": {
+        "newVoteCells": 0,
+        "newUnits": 0,
+        "existingMappingEvidence": 6
+      }
+    },
+    {
+      "pr": 894,
+      "head": "fdb1fdb53cbe20aecf146ea61bca71a101da96f0",
+      "state": "absorbed_candidate_release_verified",
+      "release": 896,
+      "proof": "reports/research-handoffs/20261213-hualien-jian-split-acceptance.json",
+      "remaining": [
+        "原件图片与字节复验",
+        "当届准确边界及跨年同一性"
+      ],
+      "gain": {
+        "newVoteCells": 0,
+        "newExactBoundaries": 0,
+        "geographyEvents": 1
+      }
+    },
+    {
+      "pr": 636,
+      "head": "e55380004fa9d17eb658068a1d748ff42d9498f2",
+      "state": "partially_absorbed",
+      "release": 892,
+      "proof": "reports/research-handoffs/20261211-chat-wuqiu-rerun-adjudication.md",
+      "remaining": [
+        "截图及原始字节复验",
+        "政大/TaiwanVotes逐字段核验",
+        "逐文件归档检查"
+      ]
+    },
+    {
+      "pr": 637,
+      "head": "f43df40beaf0b2603ac7e781c4a3acd14f1998e9",
+      "state": "partially_absorbed",
+      "release": 892,
+      "proof": "reports/research-handoffs/20261211-chat-hsinchu1998-incumbency.md",
+      "remaining": [
+        "余添栋现任异文",
+        "县志原件扫描",
+        "县级来源核验",
+        "完整研究档归档"
+      ]
+    },
+    {
+      "pr": 641,
+      "head": "3b1ef5996474e1ff30f2baf897538122db015358",
+      "state": "partially_absorbed",
+      "candidate": 648,
+      "proof": "reports/research-handoffs/20261211-chat-douliu-1990-1994-acceptance.md",
+      "remaining": [
+        "研究原交接与verify.py未确认在main",
+        "完整候选票表",
+        "原件字节复验"
+      ],
+      "exactEvidenceBlob": true
+    },
+    {
+      "pr": 642,
+      "head": "ffa9b254f112ff39d663c45d3fc024ea31738484",
+      "state": "partially_absorbed",
+      "candidate": 648,
+      "proof": "reports/research-handoffs/20261211-chat-douliu-1990-1994-acceptance.md",
+      "remaining": [
+        "研究原交接与verify.py未确认在main",
+        "完整候选票表",
+        "原件字节复验"
+      ],
+      "exactEvidenceBlob": true
+    },
+    {
+      "pr": 885,
+      "state": "partially_absorbed",
+      "release": 896,
+      "remaining": [
+        "全县其他范围专项复放",
+        "原件图片及字节复验"
+      ]
+    },
+    {
+      "pr": 882,
+      "state": "partially_absorbed",
+      "release": 896,
+      "remaining": [
+        "原件、准确几何及跨年同一性复验"
+      ]
+    }
+  ],
+  "note": "不自动关闭研究PR，候选PR结案不等于研究任务完成。"
+}
