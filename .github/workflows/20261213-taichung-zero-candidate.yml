@@ -1,0 +1,35 @@
+name: Taichung zero reporting unit candidate audit
+on:
+  push:
+    branches: [chat/20261213-taipei-taichung-indigenous]
+    paths:
+      - scripts/accept_taichung_zero_report_2026.py
+      - .github/workflows/20261213-taichung-zero-candidate.yml
+permissions:
+  contents: write
+jobs:
+  verify:
+    if: github.ref == 'refs/heads/chat/20261213-taipei-taichung-indigenous'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install xlrd
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python3 scripts/accept_taichung_zero_report_2026.py
+      - run: node scripts/audit_village_elections.cjs
+      - run: node --test tests/village-election-core.test.cjs tests/village-evaluation.test.cjs
+      - name: Save candidate only
+        run: |
+          git add -f sources/villages/research-ledger.json
+          git add assets/village-elections/2026-council-{plains,mountain}/66000.json assets/village-elections/manifest.json reports/research-handoffs/20261213-taichung-zero-report-intake.json reports/village-completeness.json reports/village-completeness.md reports/village-evaluation.json reports/village-backfill-queue.json reports/village-by-election-queue.json
+          git diff --cached --check
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Accept original explicit zero electorate report units'
+          git push origin HEAD:chat/20261213-taipei-taichung-indigenous
