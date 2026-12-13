@@ -15,11 +15,23 @@ permissions:
 jobs:
   inventory:
     runs-on: ubuntu-24.04
-    timeout-minutes: 5
+    timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
       - run: python3 scripts/audit_release_workflows.py --strict
       - run: python3 tests/test_release_pipeline.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify village and election selection contracts before full CI
+        run: |
+          node --check history-villages.js
+          node --check history-early-workspace.js
+          node --check history-by-election-ui.js
+          node --check history-workspace.js
+          node --check history-2022.js
+          node --check tests/village-browser.mjs
+          node --test tests/history-election-catalog.test.cjs tests/village-election-core.test.cjs
       - run: bash -n scripts/prepare_release_reports.sh && bash -n scripts/push_release_branch.sh
       - uses: actions/setup-python@v5
         with:

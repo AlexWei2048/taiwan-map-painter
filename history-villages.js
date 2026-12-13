@@ -360,14 +360,16 @@ function villageResultName(r,c){
  const members=r.rows.filter(x=>x.party===c.party);
  return members.length===1?villageCandidateName(members[0]):c.name;
 }
+function mayorNationalPartyLegend(){return loaded?.d.office==='mayor'&&!context.county&&!state.candidate}
 function villageLegendName(r,c){
  if(!c)return '';
+ if(mayorNationalPartyLegend())return c.party;
  if(loaded.d.ballot==='party'||c.listBallot)return c.party;
  if(state.basis==='candidate')return villageCandidateName(c)+'｜'+c.party;
  const members=r.rows.filter(x=>x.party===c.party);
  return members.length===1?villageCandidateName(members[0])+'｜'+c.party:c.party+'｜同党候选人合计';
 }
-function villageLegendKey(r,c){return state.basis==='candidate'&&!c.listBallot?c.id:villageLegendName(r,c)}
+function villageLegendKey(r,c){return state.basis==='candidate'&&!c.listBallot&&!mayorNationalPartyLegend()?c.id:villageLegendName(r,c)}
 function villageLegendGroup(groups,r,c,leading=false,tie=false,includeOnly=false){
  const name=villageLegendName(r,c),key=villageLegendKey(r,c);if(!name||!key)return;
  if(!groups.has(key))groups.set(key,{key,name,color:color(c.party),leading:0,combined:0,other:0,available:{village:0,combined:0,unresolved:0},ties:{village:0,combined:0,unresolved:0}});
@@ -439,7 +441,7 @@ function drawMap(rs,controls){
  const legendCard=el('section',undefined,'map-rail-summary village-legend-card'),leg=el('div',undefined,'village-legend');leg.setAttribute('aria-label','地图图例');legendCard.append(el('h3','图例'),leg);rail.append(legendCard,index);
  const sorted=groups=>[...groups.values()].sort((a,b)=>(b.leading||0)-(a.leading||0)||a.name.localeCompare(b.name,'zh-CN'));
  const totals=C.legendVoteTotals(rs,state.basis,villageLegendKey);
- if(loaded.d.office==='mayor'&&state.metric==='party')for(const r of rs)for(const c of r.rows)villageLegendGroup(legend,r,c,false,false,true);
+ if(loaded.d.office==='mayor'&&context.county&&state.metric==='party')for(const r of rs)for(const c of r.rows)villageLegendGroup(legend,r,c,false,false,true);
  const entries=sorted(legend).map(g=>({label:villageLegendCaption(g,selectedObject,totals),name:g.name,detail:villageLegendCaption(g,selectedObject,totals).slice(g.name.length+3),color:g.color})).concat([...statuses.values()]);
  const bandGroups=[];
  for(const group of sorted(gradientParties)){
