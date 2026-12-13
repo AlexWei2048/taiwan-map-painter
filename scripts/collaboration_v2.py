@@ -5,6 +5,7 @@ import hashlib
 import json
 import re
 import tempfile
+import subprocess
 from collections import Counter, defaultdict
 from pathlib import Path
 
@@ -191,7 +192,7 @@ def stage(m, package, repo, approval, out):
     for name,doc in files.items():
         p = safe_path(out,name)
         p.parent.mkdir(parents=True,exist_ok=True)
-        p.write_text(json.dumps(doc,ensure_ascii=False,indent=2)+"\\n",encoding="utf-8")
+        p.write_text(json.dumps(doc,ensure_ascii=False,indent=2)+chr(10),encoding="utf-8")
     return {"stagedTargets":len(selected),"files":sorted(files),"output":str(out),
             "formalImport":False,"packageSha256":digest}
 
@@ -224,6 +225,63 @@ def ledger(events):
             require(e.get("remaining")==[] and e.get("actualDataRef"),"remaining work or missing data proof")
         states[k] = new
     return {"states":states,"counts":dict(Counter(states.values()))}
+
+def replay_raw(m, package, independent):
+    package = Path(package).resolve()
+    independent = Path(independent).resolve()
+    require(independent != package and not independent.is_relative_to(package),
+            "independent input must not be the research package")
+    rows = []
+    for item in m["files"]:
+        if item["role"] != "raw":
+            continue
+        p = safe_path(independent,item["path"])
+        original = safe_path(package,item["path"])
+        require(p != original,"same original path")
+        if not p.is_file():
+            status = "not_retrieved"
+        elif hashlib.sha256(p.read_bytes()).hexdigest() == item["sha256"]:
+            status = "bytes_match"
+        else:
+            status = "bytes_conflict"
+        rows.append({"path":item["path"],"status":status})
+    return {"rows":rows,"counts":dict(Counter(x["status"] for x in rows)),
+            "independentSourceAuthenticityConfirmed":False,"readyForHumanReplay":all(x["status"]=="bytes_match" for x in rows)}
+
+def git(repo,*args):
+    return subprocess.check_output(["git","-C",str(repo),*args],text=True).strip()
+
+def branch_check(repo, base, head):
+    require(re.fullmatch(r"[0-9a-f]{40}",base) and re.fullmatch(r"[0-9a-f]{40}",head),
+            "use fixed commit SHAs")
+    mergebase = git(repo,"merge-base",base,head)
+    def paths(to):
+        return set(git(repo,"diff","--name-only",mergebase,to).splitlines())
+    overlap = sorted(paths(base)&paths(head))
+    probe = subprocess.run(["git","-C",str(repo),"merge-tree","--write-tree",base,head],
+                           capture_output=True,text=True)
+    require(probe.returncode in {0,1},"merge-tree unavailable or failed: "+probe.stderr)
+    return {"base":base,"head":head,"mergeBase":mergebase,"overlap":overlap,
+            "potentialConflict":probe.returncode==1,"mergeTreeOutput":probe.stdout,
+            "requiresSemanticReview":True}
+
+def evidence_presence(repo, base, head, paths):
+    require(re.fullmatch(r"[0-9a-f]{40}",base) and re.fullmatch(r"[0-9a-f]{40}",head),"use fixed commit SHAs")
+    rows = []
+    for path in paths:
+        safe_path(repo,path)
+        require(path.startswith(("sources/history-expansion/research/","reports/research-handoffs/")),
+                "only research paths")
+        def blob(commit):
+            try:
+                return git(repo,"rev-parse","--verify",commit+":"+path)
+            except subprocess.CalledProcessError:
+                return None
+        a,b = blob(head),blob(base)
+        rows.append({"path":path,"headBlob":a,"baseBlob":b,
+                     "status":"identical" if a and a==b else "missing_or_changed"})
+    return {"rows":rows,"allExact":bool(rows) and all(x["status"]=="identical" for x in rows),
+            "formalAcceptance":False,"mayClose":False}
 
 def selftest():
     with tempfile.TemporaryDirectory() as d:
@@ -267,6 +325,11 @@ def selftest():
             output=Path(dest)/"staged"
             stage(manifest,root,root,approval,output)
             assert load(output/"assets/x.json")["a"]==8 and load(root/"assets/x.json")["a"] is None
+            raw=Path(dest)/"raw.txt"
+            raw.write_text("raw")
+            assert replay_raw(manifest,root,dest)["readyForHumanReplay"]
+            raw.write_text("wrong")
+            assert not replay_raw(manifest,root,dest)["readyForHumanReplay"]
         events=[dict(queue="regular",taskId="t",state="claimed",actor="eggroll",at="test",reason="test",head="1"*40)]
         assert ledger(events)["states"]=={"regular:t":"claimed"}
         try:
@@ -287,11 +350,14 @@ def selftest():
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)
-    p.add_argument("command",choices=["validate","plan","stage","backlog","ledger","selftest"])
+    p.add_argument("command",choices=["validate","plan","stage","replay","branch-check","evidence-presence","backlog","ledger","selftest"])
     p.add_argument("path",nargs="?")
     p.add_argument("--repo",default=".")
     p.add_argument("--approval")
     p.add_argument("--out")
+    p.add_argument("--independent")
+    p.add_argument("--base")
+    p.add_argument("--head")
     a=p.parse_args()
     if a.command=="selftest":
         result=selftest()
@@ -299,9 +365,16 @@ def main():
         result=backlog(load(a.path))
     elif a.command=="ledger":
         result=ledger(load(a.path))
+    elif a.command=="branch-check":
+        result=branch_check(a.repo,a.base,a.head)
+    elif a.command=="evidence-presence":
+        result=evidence_presence(a.repo,a.base,a.head,load(a.path))
     else:
         m=validate(a.path)
-        if a.command=="stage":
+        if a.command=="replay":
+            require(a.independent,"replay needs independently obtained raw files")
+            result=replay_raw(m,a.path,a.independent)
+        elif a.command=="stage":
             require(a.approval and a.out,"stage needs --approval and --out")
             result=stage(m,a.path,a.repo,a.approval,a.out)
         else:
