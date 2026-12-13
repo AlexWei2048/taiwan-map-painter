@@ -960,7 +960,7 @@ test('2022 history opens directly from its tab without a redundant sub-button',(
  for(const page of ['index.html','map-v60.html'])assert.doesNotMatch(read(page),/id="workspaceHistory"|id="historyModes"|2022 九合一<\/button>/);
  assert.match(categories,/await window\.HistoryLoader\.load\(\)/);
  assert.match(categories,/if\(request!==navigation\|\|!isCurrent\(\)\)return false/);
- assert.match(categories,/view\.activate\(\);/);assert.match(categories,/restoreRouteView/);assert.match(index,/id="categoryAnalysis"[^>]*>岛屿观测/);
+ assert.match(categories,/view\.activate\(\);/);assert.match(categories,/restoreRouteView/);assert.match(index,/id="categoryAnalysis"[^>]*>岛屿色谱/);
  assert.doesNotMatch(categories,/workspaceHistory|historyModes/);
  assert.doesNotMatch(history,/workspaceHistory/);
  assert.doesNotMatch(history,/HistoryAccess/);
@@ -1329,4 +1329,19 @@ test('Direct contest vote evidence preserves true zero and does not net mismatch
 
 test('Legislative layer name always wraps after 立法机构',()=>{
  assert.match(index,/<button[^>]*id="legislativeLevel"[^>]*><span class="layer-name-long">立法机构<br\/>区域民代<\/span><\/button>/);
+});
+
+test('Workspace branding uses approved image assets in the three existing tabs',()=>{
+ const tabs=[['categoryHistory','岛屿图鉴','atlas'],['categoryAnalysis','岛屿色谱','spectrum'],['categoryFuture','岛屿画布','canvas']];
+ let last=-1;
+ for(const [id,label,name] of tabs){
+  const start=index.indexOf('id="'+id+'"'),end=index.indexOf('</button>',start),markup=index.slice(start,end);
+  assert.ok(start>last&&end>start);last=start;
+  assert.ok(markup.includes('>'+label+'<'));
+  assert.ok(markup.includes('src="assets/workspace-'+name+'.webp" alt="" aria-hidden="true"'));
+  const file=fs.readFileSync('assets/workspace-'+name+'.webp');
+  assert.equal(file.toString('ascii',0,4),'RIFF');assert.equal(file.toString('ascii',8,12),'WEBP');
+ }
+ assert.doesNotMatch(index,/岛屿观测/);
+ assert.match(read('style.css'),/\.workspace-categories \.workspace-tab-logo\{order:-1;/);
 });

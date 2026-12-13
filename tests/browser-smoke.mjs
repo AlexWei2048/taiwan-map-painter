@@ -5444,3 +5444,17 @@ test('Option finder matches separate keywords and disambiguates identical option
   assert.equal(await page.evaluate(()=>window.changes),2);
  }
 });
+
+test('Workspace module logos load above the labels on desktop and mobile',async t=>{
+ for(const viewport of [{width:1440,height:950},{width:390,height:844}]){
+  const page=await pageFor(t,viewport,false);
+  const tabs=page.locator('.workspace-categories button');
+  assert.equal(await tabs.count(),3);
+  assert.deepEqual(await tabs.evaluateAll(nodes=>nodes.map(node=>node.childNodes[0].textContent.trim())),['岛屿图鉴','岛屿色谱','岛屿画布']);
+  await page.waitForFunction(()=>Array.from(document.querySelectorAll('.workspace-tab-logo')).length===3&&Array.from(document.querySelectorAll('.workspace-tab-logo')).every(img=>img.complete&&img.naturalWidth===80));
+  for(const tab of await tabs.all()){
+   const logo=await tab.locator('.workspace-tab-logo').boundingBox(),hint=await tab.locator('.workspace-tab-hint').boundingBox();
+   assert.ok(logo&&hint&&logo.y+logo.height<hint.y,'Logo must appear above the label and hint');
+  }
+ }
+});
