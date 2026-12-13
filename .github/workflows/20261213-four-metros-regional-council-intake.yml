@@ -58,7 +58,13 @@ jobs:
           a.equal(s.unitCount,d.sourceUnits);a.equal(s.candidateVoteCells,d.candidateVoteCells);
           a.equal(d.exactBoundaryCount,0);
           NODE
-          git add assets/village-elections/2026-council-regional sources/history-expansion/research reports/research-handoffs reports/village-completeness.json reports/village-completeness.md reports/village-evaluation.json reports/village-backfill-queue.json reports/village-by-election-queue.json
+          git add assets/village-elections/2026-council-regional reports/research-handoffs reports/village-completeness.json reports/village-completeness.md reports/village-evaluation.json reports/village-backfill-queue.json reports/village-by-election-queue.json
+          for city in kaohsiung taipei taichung taoyuan; do
+            for name in council-scope-supplemental-originals.tar.gz council-intake-supplemental-originals.tar.gz; do
+              supplement="sources/history-expansion/research/2026-${city}-regional-council-village-returns/$name"
+              if [ -f "$supplement" ]; then git add -f "$supplement"; fi
+            done
+          done
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -m 'data: replay four metro regional council and scope archives; regenerate audits'
