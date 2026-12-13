@@ -1,0 +1,52 @@
+{
+  "candidateArchivesSha256": {
+    "changhua-mountain-intake.tar.gz": "ee0c5efefd8a47d996964c2403b61e1be7745e4ca319f89f5b14d079d864eb29",
+    "changhua-plains-intake.tar.gz": "820f422e07de0946d2354c640a2abb4f177127db172638eb65d506f8decddb17",
+    "changhua-regional-intake.tar.gz": "366327c5afcb93731cbcf5b05f8b4d06fa56c4d351ec330de481cca580be57c9"
+  },
+  "continuationLinesPreserved": 180,
+  "counts": {
+    "mountain_stations": 1087,
+    "mountain_votes": 8696,
+    "plains_stations": 1087,
+    "plains_votes": 2174,
+    "regional_stations": 1087,
+    "regional_votes": 11358
+  },
+  "formalCandidateIdsReconciled": 86,
+  "main": "85cd1448b198c6e72cd2ccea4ca6fb607c28b547",
+  "mappedExistingRegionalVillageKeys": 591,
+  "policy": "Review-only. Special station scopes are unmodified evidence only; no unit ID allocation; no new statistics or precise boundary claim.",
+  "priorStationRowsChecked": 3261,
+  "reconciledTownSubtotals": 78,
+  "sourceDependenciesSha256": {
+    "10007-01-precinct.json.gz": "2e0e615c962daf1328d048ff91d0abee7c11114641a7aadd40038af1c7d113a9",
+    "10007-02-precinct.json.gz": "fa64ca3db43f2ae1135155a097ca6f5aa70265af2a7e5bd9ec42d82a181cae3a",
+    "10007-03-precinct.json.gz": "fc0d148011835597722d2099307766e6d7ff38f90b11d85794f9ed33669f5c03",
+    "10007-04-precinct.json.gz": "d72f60e2d4feb6e6d5efe6795a1d71304dfc04e68281d37fb6bd6bce4151d429",
+    "10007-05-precinct.json.gz": "7447122a11c9f1106d967d7c7c40281854583313d85ae31342732d0482dfef82",
+    "10007-06-precinct.json.gz": "8754001fa072bf7ff2e51074dde1fbdb7527680ce585df840c1305a7687da0ca",
+    "10007-07-precinct.json.gz": "4dffc3069af2d21debcb097dc5e2969ad36f579c177b5ab9901a8879e75cf5de",
+    "10007-08-precinct.json.gz": "78744f0c621ae62b010fdf03f840ef38544493bcec095d3e8230f9f062770c10",
+    "10007-09-precinct.json.gz": "c0c5649fe17c631ac04dc7db42e7882808593e21f7be8d2da5e528b5a13e452c",
+    "10007-10-precinct.json.gz": "da992d0fffcc5677852812930441b2310f39561b11f192aed8e00071a03cceff",
+    "10007-reconciliation.json": "986267b293ddc8bd5b9831071fbc2f2f08716f05696aca51d04961208ff6f51f",
+    "10007.json": "61dcbf2b5fcc5986c79c240bbb1172b58f1f253ba382f2b8792ae18c7ff3aad9",
+    "current-audit.json": "3ed9d6c052aed4faf735abdfbe159443994fb6eeb5a23ba89b1f1b57cb98099e",
+    "history-2026.json": "22122c3afa097293f7f1a5801449cdd00035d627d48695d1b0183f7d1063e7db",
+    "old-general.gz": "59a16281ef7d1106eaba4a1e07e30d0aedfe15a75e4d9ae928e5b6bc4a395a40",
+    "old-special.gz": "d86336684471c4070880ca136eb688291093d8e8c8aa5d100f1ad4410cd516cd",
+    "reader.py": "4c81f637d648ab5ce6e149c499c05cfb23b52dda54a343b2feab0accf6e249c4"
+  },
+  "sourcePRs": {
+    "regionalStationStats": 781,
+    "specialStationStats": 783,
+    "workbookResearch": 821
+  },
+  "sourceWorkbook": {
+    "member": "全國投開票所一覽表/計票/10007彰化縣/縣表3-2-10007(彰化縣)-115年彰化縣縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+    "memberSha256": "3bf86d6fa07824ed2267536e88fe9e31650b2f91733a5ca3bff3dd2856c5cf10",
+    "workbook": "https://vote.cec.gov.tw/home/assets/all.zip",
+    "zipSha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d"
+  }
+}
