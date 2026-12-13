@@ -1,27 +1,16 @@
 name: Map visual regression (desktop, mobile and export)
 on:
-  push:
-    branches: [main, qa/history-early-map-regression]
-    paths:
-      - index.html
-      - app.js
-      - history-2022.js
-      - history-legislative.js
-      - history-workspace.js
-      - history-early-workspace.js
-      - history-export-core.js
-      - candidate-directory.js
-      - '*.css'
-      - assets/history-legislative-*.json
-      - assets/map-*.json
-      - tests/visual-regression.mjs
-      - .github/workflows/visual-regression.yml
   pull_request:
-  workflow_dispatch:
+    branches: [main]
+    types: [opened, synchronize, reopened, ready_for_review]
 permissions:
   contents: read
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
 jobs:
   compare-visuals:
+    if: github.event.pull_request.draft == false && startsWith(github.head_ref, 'release/') && github.event.pull_request.head.repo.full_name == github.repository
     runs-on: ubuntu-24.04
     timeout-minutes: 18
     steps:
@@ -45,7 +34,8 @@ jobs:
       - name: Compare against previous git revision
         run: |
           BASE_DIR="$(mktemp -d /tmp/island-palette-baseline-XXXXXX)"
-          git worktree add --detach "$BASE_DIR" HEAD^
+          BASE_SHA="$(git rev-parse HEAD^1)"
+          git worktree add --detach "$BASE_DIR" "$BASE_SHA"
           python3 -m http.server 8765 --bind 127.0.0.1 --directory "$GITHUB_WORKSPACE" >/tmp/visual-current.log 2>&1 &
           CURRENT_PID=$!
           python3 -m http.server 8766 --bind 127.0.0.1 --directory "$BASE_DIR" >/tmp/visual-baseline.log 2>&1 &

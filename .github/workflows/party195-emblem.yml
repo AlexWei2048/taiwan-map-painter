@@ -1,15 +1,11 @@
 name: Verify archived party 195 official emblem
 on:
-  push:
-    branches: [main]
-    paths:
-      - scripts/import_verified_party195_emblem.py
-      - .github/workflows/party195-emblem.yml
   workflow_dispatch:
 permissions:
   contents: write
 jobs:
   import:
+    if: github.ref_type == 'branch' && startsWith(github.ref_name, 'release/')
     runs-on: ubuntu-24.04
     timeout-minutes: 12
     steps:
@@ -48,5 +44,5 @@ jobs:
           git add assets/party-logos-sourced.js assets/LICENSE-party-logos-sourced.txt reports/official-party-logos-import.json reports/coverage-audit.json reports/coverage-audit.md index.html
           if ! git diff --cached --quiet; then
             git commit -m "Embed source-verified historic 制度救世岛 registered party emblem"
-            git push origin HEAD:main
+            bash scripts/push_release_branch.sh
           fi

@@ -1,15 +1,5 @@
 name: Historical township vote layers
 on:
-  push:
-    branches: [feature/historical-town-votes-20261202, main]
-    paths:
-      - 'history-2022.js'
-      - 'history-local.js'
-      - 'history-legislative*.js'
-      - 'history-workspace.js'
-      - 'history-compare.js'
-      - 'tests/browser-smoke.mjs'
-      - '.github/workflows/history-town-vote-layer.yml'
   workflow_dispatch:
 jobs:
   township-browser:

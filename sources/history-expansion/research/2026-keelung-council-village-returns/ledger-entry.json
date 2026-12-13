@@ -1,0 +1,25 @@
+{
+  "id": "research:2026-keelung-council-precinct-returns",
+  "taskId": "village-scope:council:2026:基隆市",
+  "electionDate": "2026-11-28",
+  "office": "council",
+  "county": "基隆市",
+  "countyCode": "10017",
+  "scope": "2026-11-28 基隆市议员第1–9选区逐所票数与四项统计；第1–7区按当届一般选举人明确范围汇总至157里",
+  "state": "ready_for_project_review",
+  "proposedOutputs": [
+    "station-returns.json.gz",
+    "source-manifest.json.gz",
+    "crosscheck.json",
+    "station-village-crosswalk.json",
+    "village-returns.json.gz",
+    "scope-check.json"
+  ],
+  "remaining": [
+    "平地、山地议员专属村里范围；一般范围内11个重列邻先保持原文",
+    "当届村里地图匹配和准确边界",
+    "政大及TaiwanVotes独立核验"
+  ],
+  "notDuplicateOf": "PR #756 covers city mayor, not city council",
+  "verificationSnapshot": "a6e5e5b8220aa7866a7513b33d317289f84e81a7"
+}

@@ -1,8 +1,5 @@
 name: Final 1998 council town scope and 2022 town archive verification
 on:
-  push:
-    branches: [main]
-    paths: [.github/workflows/history-council-town-2022.yml]
   workflow_dispatch:
 permissions:
   contents: write
@@ -11,10 +8,13 @@ concurrency:
   cancel-in-progress: false
 jobs:
   verify:
+    if: github.ref_type == 'branch' && startsWith(github.ref_name, 'release/')
     runs-on: ubuntu-latest
     timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -30,4 +30,4 @@ jobs:
           git add -f reports/history-council-town-taoyuan-1998-20261130.json reports/history-council-town-2022-audit-20261130.json
           if git diff --cached --quiet; then exit 0; fi
           git commit -m 'Verify final 1998 single-town scope and normalize 2022 historical council town rows'
-          git push origin HEAD:main
+          bash scripts/push_release_branch.sh

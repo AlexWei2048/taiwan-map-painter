@@ -47,6 +47,16 @@ function compare(units,candidates,profile,votes){
  if(votes)for(const n of new Set([...Object.keys(actual),...Object.keys(votes)]))check('votes:'+n,actual[n],votes[n]);
  return {checks,issues};
 }
+function keelungScopeEvidence(s,u,e,id){
+ if(s.year!==2026||s.countyCode!=='10017'||s.ballot!=='regional'||!['mayor','council'].includes(s.office)||e.sourcePR!==757||e.voterCode!=='01'||e.scopeSource!=='0110017.json')return false;
+ const m=/^depts\[(\d+)\]\.lis\[(\d+)\]\.tboxs\[(\d+)\]$/.exec(e.scopeJsonPath||'');
+ if(!m)return false;
+ const p='sources/history-expansion/research/2026-keelung-council-village-returns/voter-scope/0110017.json';
+ if(!fs.existsSync(path.resolve(__dirname,'..',p)))return false;
+ const scope=read(p,p=>JSON.parse(fs.readFileSync(p)));
+ const d=scope.depts[Number(m[1])],v=d?.lis[Number(m[2])],z=v?.tboxs[Number(m[3])];
+ return d?.deptCode===u.cecTownId&&v?.liCode===u.cecVillageId&&v?.liName===u.nameOfficial&&z?.tboxNo===id&&z.ScopeLiName===v.liName&&z.neighbor===e.neighborhoodsOfficial;
+}
 function reconcile(s){
  const localContest=s.year===2026&&['council','township'].includes(s.office)||s.year===2022&&s.office==='township';
  const localMayor=s.office==='mayor'&&(s.year===2026||s.countyCode==='10020'&&s.year===2022||s.countyCode==='10015'&&s.year===2014);
@@ -61,7 +71,7 @@ function reconcile(s){
   if(!groups.has(key))groups.set(key,[]);
   groups.get(key).push(u);
   if(u.sourceGrain==='explicit_station_village_mapping'||u.stationMappingPRs){
-   if(!u.stationIds?.length||!u.stationIds.every((id,i)=>u.sourceRows?.[i]>0||u.stationEvidence?.some(e=>e.id===id&&(e.mappingSheetRow>0||
+   if(!u.stationIds?.length||!u.stationIds.every((id,i)=>u.sourceRows?.[i]>0||u.stationEvidence?.some(e=>e.id===id&&(e.mappingSheetRow>0||keelungScopeEvidence(s,u,e,id)||
     (s.year===2026&&s.countyCode==='65000'&&[675,676,677,678].includes(e.sourcePR)&&
      Array.isArray(e.pages)&&e.pages.length&&e.pages.every(p=>Number.isInteger(p)&&p>0))))))
     issues.push({scope:u.id,field:'station_mapping_evidence',state:'unknown'});

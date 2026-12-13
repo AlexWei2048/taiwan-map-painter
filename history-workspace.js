@@ -689,7 +689,7 @@
  }
  function refreshYearOptions(){
   const select=el('historyYear');if(!select)return;
-  const office=el('historyOffice')?.value||state.office,years=Catalog.workspaceYears(office,root.HISTORY_2026_RESULTS_AVAILABLE===true,root.SiteWorkspaceCategories?.group()==='analysis');
+  const office=el('historyOffice')?.value||state.office,years=Catalog.selectionYears(office,root.HISTORY_2026_RESULTS_AVAILABLE===true,root.SiteWorkspaceCategories?.group()==='analysis');
   const current=root.HistoryLocal.cycleYear(Number(select.value),office),preferred=years.includes(current)?current:(office==='provincial-council'?1994:office==='national-assembly'?2005:office==='governor'?1994:office==='president'||office==='legislative'?2024:2022);
   const standard=Array.from(select.options);
   if(standard.length!==years.length||years.some((y,i)=>Number(standard[i]?.value)!==y)){

@@ -1,0 +1,126 @@
+{
+  "sources": {
+    "voter.json": {
+      "url": "https://info.cec.gov.tw/vote2026/static/json/tbox/voter.json",
+      "sha256": "576bfbd43a4b60209cdf45703ed0d2507a76cc368a178b1417c756966e0e44d7"
+    },
+    "0110017.json": {
+      "url": "https://info.cec.gov.tw/vote2026/static/json/tbox/10017/0110017.json",
+      "sha256": "2d897d32cfea43cf6d6510f5004bd0a8d9ebaa87eb63daf2ce999dca4ccc2560"
+    },
+    "0110017_deptLiNeighbor.json": {
+      "url": "https://info.cec.gov.tw/vote2026/static/json/tbox/10017/0110017_deptLiNeighbor.json",
+      "sha256": "604a7656d07b0ef8635719026abeb954ad77e109897e677d0437e08e2d92e5fb"
+    },
+    "10017_deptLi.json": {
+      "url": "https://info.cec.gov.tw/vote2026/static/json/dist/10017_deptLi.json",
+      "sha256": "a5887f9d2ac361ae183abe898303cddd0677a450d2c4c094349b10d0f87f8855"
+    }
+  },
+  "stationCount": 288,
+  "villageCount": 157,
+  "neighborOverlaps": [
+    {
+      "town": "中正區",
+      "village": "砂子里",
+      "neighbor": 17,
+      "stations": [
+        "0002",
+        "0005"
+      ]
+    },
+    {
+      "town": "中正區",
+      "village": "砂子里",
+      "neighbor": 20,
+      "stations": [
+        "0002",
+        "0005"
+      ]
+    },
+    {
+      "town": "中正區",
+      "village": "砂子里",
+      "neighbor": 19,
+      "stations": [
+        "0003",
+        "0005"
+      ]
+    },
+    {
+      "town": "中正區",
+      "village": "砂子里",
+      "neighbor": 21,
+      "stations": [
+        "0003",
+        "0005"
+      ]
+    },
+    {
+      "town": "中正區",
+      "village": "砂子里",
+      "neighbor": 18,
+      "stations": [
+        "0004",
+        "0005"
+      ]
+    },
+    {
+      "town": "中正區",
+      "village": "砂子里",
+      "neighbor": 22,
+      "stations": [
+        "0004",
+        "0005"
+      ]
+    },
+    {
+      "town": "中正區",
+      "village": "砂子里",
+      "neighbor": 23,
+      "stations": [
+        "0004",
+        "0005"
+      ]
+    },
+    {
+      "town": "中正區",
+      "village": "砂子里",
+      "neighbor": 24,
+      "stations": [
+        "0004",
+        "0005"
+      ]
+    },
+    {
+      "town": "中正區",
+      "village": "砂子里",
+      "neighbor": 25,
+      "stations": [
+        "0004",
+        "0005"
+      ]
+    },
+    {
+      "town": "中正區",
+      "village": "砂子里",
+      "neighbor": 26,
+      "stations": [
+        "0004",
+        "0005"
+      ]
+    },
+    {
+      "town": "中正區",
+      "village": "砂子里",
+      "neighbor": 32,
+      "stations": [
+        "0005",
+        "0006"
+      ]
+    }
+  ],
+  "villageCandidateCells": 1205,
+  "villageStatisticsCells": 628,
+  "caveat": "Overlapping neighbor ranges inside a single village do not change whole-station village sums; do not use them to assign individual residents or distribute votes below village. No Indigenous ballots join this output; no polygon asserted."
+}

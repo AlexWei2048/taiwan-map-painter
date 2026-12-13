@@ -1,8 +1,8 @@
 name: Website regression checks
 on:
-  push:
   pull_request:
-  workflow_dispatch:
+    branches: [main]
+    types: [opened, synchronize, reopened, ready_for_review]
 permissions:
   contents: read
 concurrency:
@@ -10,6 +10,7 @@ concurrency:
   cancel-in-progress: true
 jobs:
   test:
+    if: github.event.pull_request.draft == false && startsWith(github.head_ref, 'release/') && github.event.pull_request.head.repo.full_name == github.repository
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
@@ -20,9 +21,13 @@ jobs:
       - name: Calculation and regression tests
         run: node --test test-ui-contract.cjs test-history-legislative-party.cjs tests/*.test.cjs
       - name: 2026 official intake Python and browser-data contract
-        run: python3 tests/test_official_2026_contract.py
+        run: |
+          python3 tests/test_official_2026_contract.py
+          python3 tests/test_release_pipeline.py
+          python3 scripts/audit_release_workflows.py --strict
 
   browser:
+    if: github.event.pull_request.draft == false && startsWith(github.head_ref, 'release/') && github.event.pull_request.head.repo.full_name == github.repository
     needs: test
     runs-on: ubuntu-24.04
     timeout-minutes: 15
@@ -68,6 +73,7 @@ jobs:
           if-no-files-found: warn
 
   compatibility:
+    if: github.event.pull_request.draft == false && startsWith(github.head_ref, 'release/') && github.event.pull_request.head.repo.full_name == github.repository
     needs: test
     runs-on: ubuntu-24.04
     timeout-minutes: 18
@@ -118,6 +124,7 @@ jobs:
           if-no-files-found: warn
 
   data-audit:
+    if: github.event.pull_request.draft == false && startsWith(github.head_ref, 'release/') && github.event.pull_request.head.repo.full_name == github.repository
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
@@ -159,6 +166,7 @@ jobs:
           if-no-files-found: error
 
   performance:
+    if: github.event.pull_request.draft == false && startsWith(github.head_ref, 'release/') && github.event.pull_request.head.repo.full_name == github.repository
     needs: test
     runs-on: ubuntu-24.04
     timeout-minutes: 15
@@ -190,6 +198,10 @@ jobs:
     steps:
       - name: Require successful checks
         env:
+          EVENT: ${{ github.event_name }}
+          HEAD_REF: ${{ github.head_ref }}
+          HEAD_REPO: ${{ github.event.pull_request.head.repo.full_name }}
+          BASE_REPO: ${{ github.repository }}
           UNIT: ${{ needs.test.result }}
           AUDIT: ${{ needs.data-audit.result }}
           BROWSER: ${{ needs.browser.result }}
@@ -206,6 +218,10 @@ jobs:
             printf '| Firefox and WebKit compatibility | %s |\n' "$COMPATIBILITY"
             printf '| Performance audit | %s |\n' "$PERFORMANCE"
           } >> "$GITHUB_STEP_SUMMARY"
+          if [[ "$EVENT" == pull_request && ( "$HEAD_REF" != release/* || "$HEAD_REPO" != "$BASE_REPO" ) ]]; then
+            echo 'Only reviewed release/* branches may enter main. Research and chat branches are staging only.' >&2
+            exit 1
+          fi
           test "$UNIT" = success
           test "$AUDIT" = success
           test "$BROWSER" = success

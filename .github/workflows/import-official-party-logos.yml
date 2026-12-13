@@ -1,10 +1,5 @@
 name: Import verified official Taiwan historical party emblems
 on:
-  push:
-    branches: [main]
-    paths:
-      - scripts/import_official_party_logos.py
-      - .github/workflows/import-official-party-logos.yml
   workflow_dispatch:
 permissions: {contents: write}
 concurrency:
@@ -12,11 +7,15 @@ concurrency:
   cancel-in-progress: false
 jobs:
   import:
+    if: github.ref_type == 'branch' && startsWith(github.ref_name, 'release/')
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
-        with: {persist-credentials: true, ref: main}
+        with:
+          persist-credentials: true
+          ref: ${{ github.ref }}
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with: {python-version: '3.12'}
       - run: python -m pip install pillow requests beautifulsoup4 opencc-python-reimplemented cairosvg pymupdf
@@ -56,6 +55,5 @@ jobs:
           git add assets/party-logos-sourced.js assets/LICENSE-party-logos-sourced.txt reports/official-party-logos-import.json reports/coverage-audit.json reports/coverage-audit.md index.html map-v60.html
           if ! git diff --cached --quiet; then
             git commit -m "Publish verified ministry-registered historical party emblems with source attribution"
-            git pull --rebase origin main
-            git push origin HEAD:main
+            bash scripts/push_release_branch.sh
           fi

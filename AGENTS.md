@@ -25,3 +25,8 @@ Chat 模式为主要执行环境，负责主动补齐、审核蛋卷成果、正
 村里为地理统计层级，不新增村里长选举。历史行政区划、选区及投开票所对应关系均以当届证据为准。优先明确村里原始小计；严格保留单村里、多村里合并统计、投开票所，禁止按地址、相似名称、距离或未经验证的比例分票。历史边界未核时保留真实票表并明确待核，现行参考图不算当届准确边界，不认定跨年同一性。
 
 原有核心、村里票表、村里边界、投开票所映射、历史区划、冲突及跨年可比性分别审计；定期与补选分别追踪。村里缺失不降低已完整的上级核心，上级完整不代表村里完整。真实新入库数据才计补齐，重复核验和增加研究档案不计新增。村里专项入口为docs/village-elections.md、reports/village-completeness.json、reports/village-backfill-queue.json、sources/villages/research-ledger.json。尚未穷尽的村里补选目录不得使用定期目录替代。
+
+## 统一发布机制（2026-12-13）
+
+正式发布仅允许主 Chat 认领一个 `release/*` 分支，由最新 main 创建；详见 [发布流程](docs/release-process.md)。蛋卷只在 `research/*` 做来源研究并提交证据 PR，不直接发布；主 Chat 在 `chat/*` 做局部核验、修复及专项测试，合格候选整合到当前 `release/*`，逐文件/分片合并共享清单、台账、地图关联和生成报告，禁止旧审计覆盖新成果。正式发布 PR 才运行全量 `release-ready`（计算、审计、Chromium、Firefox/WebKit、性能）及 `compare-visuals`，两个检查都须成功且基线最新；研究轻量检查不是正式验收。所有直接 main 写入的旧自动化逐步改为发布分支人工触发，未迁移不得执行，不得直接推 main。规则集 Disabled 期间不得自动合并，逐项核对 CI 后由 Chat 合并；Active 后仅对审查通过的同仓 release PR 启用原生 auto-merge。Pages 部署和实际线上字节校验、地图浏览器核验是独立状态；仅在全部完成后宣布上线。不得把 GitHub Actions 队列状态当成成功。
+

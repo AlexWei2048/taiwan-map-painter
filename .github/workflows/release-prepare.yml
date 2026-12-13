@@ -1,0 +1,49 @@
+name: Prepare unified release reports
+on:
+  push:
+    branches: ['release/**']
+    paths: ['reports/release-preparation-request.json']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: election-audit-publish-release-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  prepare:
+    if: github.ref_type == 'branch' && startsWith(github.ref_name, 'release/')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Rebuild independent reports and derived caches
+        run: bash scripts/prepare_release_reports.sh
+      - name: Save prepared audit artifacts
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: release-preparation
+          path: |
+            reports/data-completeness.*
+            reports/core-*-20261202.json
+            reports/backfill-task-library.*
+            reports/by-election-completeness.json
+            reports/by-election-backfill-queue.*
+            reports/village-completeness.*
+            reports/village-evaluation.json
+            reports/village-backfill-queue.json
+            reports/village-by-election-queue.json
+      - name: Commit to release branch only
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git diff --cached --check
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Regenerate release audits and derived caches from reviewed data'
+          bash scripts/push_release_branch.sh

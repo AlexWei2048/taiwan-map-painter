@@ -1,0 +1,171 @@
+{
+  "taskId": "village-scope:mayor:2026:基隆市",
+  "rollupFrom": "288 whole stations; no division within a station",
+  "villages": 157,
+  "candidateCells": 471,
+  "statisticsCells": 628,
+  "county": {
+    "statistics": {
+      "registered_voters": 310951,
+      "ballots_cast": 197069,
+      "valid_votes": 194905,
+      "invalid_votes": 2164
+    },
+    "candidateVotes": {
+      "mayor:10017:001": 99915,
+      "mayor:10017:002": 92790,
+      "mayor:10017:003": 2200
+    },
+    "exactProjectFields": 7
+  },
+  "townChecks": [
+    {
+      "town": "中正區",
+      "villageCount": 26,
+      "statistics": {
+        "registered_voters": 45492,
+        "ballots_cast": 27743,
+        "valid_votes": 27439,
+        "invalid_votes": 304
+      },
+      "candidateVotes": {
+        "mayor:10017:001": 14265,
+        "mayor:10017:002": 12811,
+        "mayor:10017:003": 363
+      },
+      "exactProjectFields": 7
+    },
+    {
+      "town": "七堵區",
+      "villageCount": 20,
+      "statistics": {
+        "registered_voters": 44921,
+        "ballots_cast": 28195,
+        "valid_votes": 27896,
+        "invalid_votes": 299
+      },
+      "candidateVotes": {
+        "mayor:10017:001": 13923,
+        "mayor:10017:002": 13666,
+        "mayor:10017:003": 307
+      },
+      "exactProjectFields": 7
+    },
+    {
+      "town": "暖暖區",
+      "villageCount": 13,
+      "statistics": {
+        "registered_voters": 33075,
+        "ballots_cast": 20823,
+        "valid_votes": 20592,
+        "invalid_votes": 231
+      },
+      "candidateVotes": {
+        "mayor:10017:001": 10604,
+        "mayor:10017:002": 9740,
+        "mayor:10017:003": 248
+      },
+      "exactProjectFields": 7
+    },
+    {
+      "town": "仁愛區",
+      "villageCount": 29,
+      "statistics": {
+        "registered_voters": 32887,
+        "ballots_cast": 21222,
+        "valid_votes": 20994,
+        "invalid_votes": 228
+      },
+      "candidateVotes": {
+        "mayor:10017:001": 10053,
+        "mayor:10017:002": 10726,
+        "mayor:10017:003": 215
+      },
+      "exactProjectFields": 7
+    },
+    {
+      "town": "中山區",
+      "villageCount": 24,
+      "statistics": {
+        "registered_voters": 40362,
+        "ballots_cast": 25714,
+        "valid_votes": 25405,
+        "invalid_votes": 309
+      },
+      "candidateVotes": {
+        "mayor:10017:001": 12983,
+        "mayor:10017:002": 12122,
+        "mayor:10017:003": 300
+      },
+      "exactProjectFields": 7
+    },
+    {
+      "town": "安樂區",
+      "villageCount": 25,
+      "statistics": {
+        "registered_voters": 68473,
+        "ballots_cast": 43676,
+        "valid_votes": 43226,
+        "invalid_votes": 450
+      },
+      "candidateVotes": {
+        "mayor:10017:001": 22347,
+        "mayor:10017:002": 20443,
+        "mayor:10017:003": 436
+      },
+      "exactProjectFields": 7
+    },
+    {
+      "town": "信義區",
+      "villageCount": 20,
+      "statistics": {
+        "registered_voters": 45741,
+        "ballots_cast": 29696,
+        "valid_votes": 29353,
+        "invalid_votes": 343
+      },
+      "candidateVotes": {
+        "mayor:10017:001": 15740,
+        "mayor:10017:002": 13282,
+        "mayor:10017:003": 331
+      },
+      "exactProjectFields": 7
+    }
+  ],
+  "derivedProjectFieldsMatched": 56,
+  "underlyingElectionSource": "CEC only; arithmetic and main comparison do not constitute independent-source verification",
+  "inputs": {
+    "station-returns.json.gz": {
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/9ce3c29de2dd5a10f2dcea126f334a0a4bd84f83/sources/history-expansion/research/2026-keelung-mayor-precinct-returns/station-returns.json.gz",
+      "sha256": "18791e8389c101f46a6d57a4675b440c5a4eb70a170a7c4720c261f523691978"
+    },
+    "station-village-crosswalk.json": {
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/9e4e4ea5099ce93cc526827ba014d6db27ae1098/sources/history-expansion/research/2026-keelung-council-village-returns/station-village-crosswalk.json",
+      "sha256": "a731d3db6ed5532c01d596c230f32ec24b01b6f8e074726269df5ff239a6c0cf"
+    },
+    "scope-check.json": {
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/9e4e4ea5099ce93cc526827ba014d6db27ae1098/sources/history-expansion/research/2026-keelung-council-village-returns/scope-check.json",
+      "sha256": "0840d73c36fac13bc9e86772a7405d23f599b13997cf679f60b68dfb3989379f"
+    }
+  },
+  "officialScopeSources": {
+    "voter.json": {
+      "url": "https://info.cec.gov.tw/vote2026/static/json/tbox/voter.json",
+      "sha256": "576bfbd43a4b60209cdf45703ed0d2507a76cc368a178b1417c756966e0e44d7"
+    },
+    "0110017.json": {
+      "url": "https://info.cec.gov.tw/vote2026/static/json/tbox/10017/0110017.json",
+      "sha256": "2d897d32cfea43cf6d6510f5004bd0a8d9ebaa87eb63daf2ce999dca4ccc2560"
+    },
+    "0110017_deptLiNeighbor.json": {
+      "url": "https://info.cec.gov.tw/vote2026/static/json/tbox/10017/0110017_deptLiNeighbor.json",
+      "sha256": "604a7656d07b0ef8635719026abeb954ad77e109897e677d0437e08e2d92e5fb"
+    },
+    "10017_deptLi.json": {
+      "url": "https://info.cec.gov.tw/vote2026/static/json/dist/10017_deptLi.json",
+      "sha256": "a5887f9d2ac361ae183abe898303cddd0677a450d2c4c094349b10d0f87f8855"
+    }
+  },
+  "sameVillageNeighborOverlapsRetainedInScopeEvidence": 11,
+  "boundaryStatus": "No conclusion about accurate election-date boundaries"
+}

@@ -1952,7 +1952,7 @@ test('Presidential history loads real 2024 and 1996 shards, navigates historical
  await page.waitForFunction(()=>History2022View.office()==='mayor'&&History2022View.year()===2022&&
   History2022View.items().length===22);
  assert.match(await page.locator('#historySummary').textContent(),/22个县市/);
- assert.deepEqual(await page.locator('#historyYear option').allTextContents(),['1989','1993/1994','1997/1998','2001/2002','2005/2006','2009/2010','2014','2018','2022',...(await page.evaluate(()=>window.HISTORY_2026_RESULTS_AVAILABLE===true)?['2026']:[])]);
+ assert.deepEqual(await page.locator('#historyYear option').allTextContents(),[...(await page.evaluate(()=>window.HISTORY_2026_RESULTS_AVAILABLE===true)?['2026']:[]),'2022','2018','2014','2009/2010','2005/2006','2001/2002','1997/1998','1993/1994','1989']);
  assert.equal(await page.locator('#historyYear').inputValue(),'2022');
 });
 

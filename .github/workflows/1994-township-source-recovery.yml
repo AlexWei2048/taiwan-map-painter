@@ -1,18 +1,18 @@
 name: Recover archival 1994 township source pages
 on:
-  push:
-    branches: [main]
-    paths: ['.github/workflows/1994-township-source-recovery.yml']
+  workflow_dispatch:
 permissions:
   contents: write
 jobs:
   recover:
+    if: github.ref_type == 'branch' && startsWith(github.ref_name, 'release/')
     runs-on: ubuntu-latest
     timeout-minutes: 6
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: main
+          fetch-depth: 0
+          ref: ${{ github.ref }}
       - name: Install PDF renderer
         run: python -m pip install --disable-pip-version-check pymupdf
       - name: Retrieve official PDF source images and text without OCR
@@ -62,4 +62,4 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add -f reports/1994-township-source-recovery/
-          if ! git diff --cached --quiet; then git commit -m 'Recover official 1994 township archive evidence for page review'; git pull --rebase origin main; git push origin main; fi
+          if ! git diff --cached --quiet; then git commit -m 'Recover official 1994 township archive evidence for page review'; bash scripts/push_release_branch.sh; fi

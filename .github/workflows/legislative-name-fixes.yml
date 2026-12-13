@@ -1,11 +1,5 @@
 name: Apply verified legislative name corrections
 on:
-  push:
-    branches: [main]
-    paths:
-      - .github/workflows/legislative-name-fixes.yml
-      - scripts/apply_legislative_name_corrections.py
-      - sources/history-legislative-name-corrections.json
   workflow_dispatch:
 permissions:
   contents: write
@@ -14,11 +8,13 @@ concurrency:
   cancel-in-progress: false
 jobs:
   fix-names:
+    if: github.ref_type == 'branch' && startsWith(github.ref_name, 'release/')
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
         with:
+          fetch-depth: 0
           persist-credentials: true
       - name: Correct all granularities and candidacy identifiers
         run: python scripts/apply_legislative_name_corrections.py
@@ -33,5 +29,5 @@ jobs:
           git add assets/history-legislative-*.json sources/history-legislative-manifest.json docs/audits/legislative-names.md
           if ! git diff --cached --quiet; then
             git commit -m "Correct verified historic candidate names and SHA-256 hashes"
-            git push origin HEAD:main
+            bash scripts/push_release_branch.sh
           fi

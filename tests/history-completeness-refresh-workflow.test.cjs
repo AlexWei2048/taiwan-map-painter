@@ -40,12 +40,15 @@ test('manual evidence refresh runs before any dependent offline import', () => {
 });
 
 
-test('regular and by-election audit publishers serialize without dropping stale-revision guards', () => {
+test('regular and by-election audit publishers serialize per release branch and refuse stale release bases', () => {
   const by = readFileSync(path.join(__dirname, '../.github/workflows/by-election-backlog.yml'), 'utf8');
   for (const yaml of [workflow, by]) {
-    assert.match(yaml, /^  group: election-audit-publish-main$/m);
+    assert.ok(yaml.includes('group: election-audit-publish-release-${{ github.ref }}'));
     assert.match(yaml, /^  cancel-in-progress: false$/m);
-    assert.ok(yaml.includes('test "$(git rev-parse HEAD)" = "$(git rev-parse origin/main)"'));
-    assert.ok(yaml.includes('ref: main'));
+    assert.ok(yaml.includes('git merge-base --is-ancestor origin/main HEAD'));
+    assert.ok(yaml.includes("startsWith(github.ref_name, 'release/')"));
+    assert.ok(yaml.includes('git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"'));
+    assert.doesNotMatch(yaml, /git push origin HEAD:main/);
+    assert.ok(yaml.includes('ref: ${{ github.ref }}'));
   }
 });

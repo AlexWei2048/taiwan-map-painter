@@ -1,8 +1,5 @@
 name: Publish independently verified regression fixes
 on:
-  push:
-    paths:
-      - .github/workflows/20261202-publish-regression.yml
   workflow_dispatch:
 permissions:
   contents: write
@@ -11,11 +8,13 @@ concurrency:
   cancel-in-progress: false
 jobs:
   verify-and-publish:
+    if: github.ref_type == 'branch' && startsWith(github.ref_name, 'release/')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: main
+          fetch-depth: 0
+          ref: ${{ github.ref }}
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
@@ -32,4 +31,4 @@ jobs:
           git commit -m "Repair all twelve stale or missing regression contracts"
           git fetch origin main
           test "$(git rev-parse HEAD^)" = "$(git rev-parse origin/main)"
-          git push origin HEAD:main
+          bash scripts/push_release_branch.sh

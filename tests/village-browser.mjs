@@ -411,7 +411,7 @@ test('Village map stays above default candidate results and drills county then t
  await p.locator('#closeHistoryResult').click();await p.click('#villageView-statistics');assert.ok(await p.locator('#villageMap').isVisible());await p.click('#villageView-results');assert.ok(await p.locator('.village-grouped-table').isVisible());
 });
 
-test('Village offshore titles sit inside centered frames below every island, including on mobile and export',{timeout:90000},async t=>{
+test('Village offshore geometry retains canvas coordinates and titles stay centered inside frames on mobile and export',{timeout:90000},async t=>{
  const p=await page(t,route('president',2024));
  const map=p.locator('#villageMap');
  for(const width of [1920,390]){
@@ -421,12 +421,14 @@ test('Village offshore titles sit inside centered frames below every island, inc
    const c=f.dataset.insetCounty,b=f.getBoundingClientRect(),label=g.querySelector('[data-scope-id="'+c+'"]').getBoundingClientRect();
    const shapes=[...g.querySelectorAll('path[data-island="'+c+'"]')],rs=shapes.map(p=>p.getBoundingClientRect());
    const left=Math.min(...rs.map(r=>r.left)),right=Math.max(...rs.map(r=>r.right)),bottom=Math.max(...rs.map(r=>r.bottom));
-   return {c,inside:left>b.left&&right<b.right&&rs.every(r=>r.top>b.top)&&label.left>b.left&&label.right<b.right&&label.top>bottom&&label.bottom<b.bottom,
-    centered:Math.abs(left+right-b.left-b.right)<2&&Math.abs(label.left+label.right-b.left-b.right)<2,
+   return {c,viewport:window.innerWidth,geometryInside:left>b.left&&right<b.right&&rs.every(r=>r.top>b.top),titleInside:label.left>b.left&&label.right<b.right&&label.top>bottom&&label.bottom<b.bottom,inside:left>b.left&&right<b.right&&rs.every(r=>r.top>b.top)&&label.left>b.left&&label.right<b.right&&label.top>bottom&&label.bottom<b.bottom,frame:[b.left,b.top,b.right,b.bottom],titleBounds:[label.left,label.top,label.right,label.bottom],shapeBounds:[left,Math.min(...rs.map(r=>r.top)),right,bottom],
+    labelCentered:Math.abs(label.left+label.right-b.left-b.right)<2,
+    sourceCoordinates:shapes.every(p=>p.getAttribute('d')===HistoryVillages.getData().features.get(p.dataset.unit)?.d&&!p.hasAttribute('transform')),
+    canvasFrame:(()=>{const canonical=typeof insetDefinitions==='function'?insetDefinitions().find(q=>q.county===c):null;if(!canonical)return false;const q=f.getBBox(),[l,t,r,bt]=canonical.box;return q.x<=l+0.01&&q.y<=t+0.01&&q.x+q.width>=r-0.01&&q.y+q.height>=bt+23-0.01})(),
     n:shapes.length,groups:shapes.filter(s=>s.dataset.combinedMembers).length,fills:shapes.map(s=>s.getAttribute('fill'))};
   }));
   assert.equal(boxes.length,3);
-  for(const x of boxes)assert.ok(x.inside&&x.centered,JSON.stringify(x));
+  for(const x of boxes)assert.ok(x.inside&&x.labelCentered&&x.sourceCoordinates&&x.canvasFrame,JSON.stringify(x));
   const m=boxes.find(x=>x.c==='连江县');
   assert.equal(m.n,9);assert.equal(m.groups,8);assert.equal(new Set(m.fills).size,1);assert.equal(m.fills[0],await p.evaluate(()=>predictionParty('中国国民党').color));
   await map.screenshot({path:'artifacts/village-browser/insets-'+width+'.png'});
@@ -435,6 +437,7 @@ test('Village offshore titles sit inside centered frames below every island, inc
  const file=await download;const raw=await readFile(await file.path(),'utf8');
  assert.equal((raw.match(/data-island="连江县"/g)||[]).length,9);
  assert.equal((raw.match(/data-inset-county=/g)||[]).length,3);
+ assert.ok(await p.evaluate(raw=>{const doc=new DOMParser().parseFromString(raw,'image/svg+xml');const paths=[...doc.querySelectorAll('path[data-island]')];return paths.length>0&&paths.every(x=>!x.hasAttribute('transform')&&x.getAttribute('d')===HistoryVillages.getData().features.get(x.dataset.unit)?.d)},raw),'Export must preserve the same unshifted village geometry');
  assert.match(raw,/合并统计单元整组着色/);
  await map.locator('[data-scope-id="连江县"]').click();await p.waitForFunction(()=>document.querySelector('#villageMap')?.dataset.labelTier==='town');
  assert.equal(await map.locator('[data-label-tier=town]').count(),4);
@@ -491,7 +494,14 @@ test('Linked village filters support nationwide shortcuts and clearing each leve
 
 test('Village 2026 general returns use distinct contests and never substitute regional votes for missing council ballots', {timeout:90000}, async t=>{
  const p=await page(t,route('council',2026,'苗栗县'));
- assert.match(await p.locator('#villagePartialCoverage').innerText(),/10\/22/);
+ const manifest=JSON.parse(await readFile(new URL('../assets/village-elections/manifest.json',import.meta.url),'utf8'));
+ const regional=manifest.datasets.find(d=>d.id==='2026-council-regional');
+ const names=regional.counties.map(c=>c.name);
+ assert.equal(new Set(names).size,names.length);assert.equal(regional.coverage.expectedCounties,22);assert.equal(regional.coverage.includedCounties,names.length);
+ for(const known of ['新北市','苗栗县','云林县','屏东县','澎湖县','宜兰县','花莲县','台东县','金门县','连江县'])assert.ok(names.includes(known),known+' must remain covered');
+ assert.deepEqual(await p.evaluate(()=>HistoryVillages.getData().d.counties.map(c=>c.name)),names);
+ if(names.length<22){assert.match(await p.locator('#villagePartialCoverage').innerText(),new RegExp(names.length+'/22'));assert.match(await p.locator('#villagePartialCoverage').innerText(),/其余县市待核/)}
+ else assert.equal(await p.locator('#villagePartialCoverage').count(),0);
  assert.equal(await p.locator('#villageMap path[data-unit]').count(),277);
  assert.equal(await p.locator('#villageDistrictFilter option').count(),7);
  await p.selectOption('#villageDistrictFilter','01');
@@ -559,3 +569,5 @@ test('Village Penghu 2024 avoids whole-village fills for partial or inconsistent
   }),[70,false,8]);
  }
 });
+
+ test('Mayor village legend lists actual candidates and aggregate shares, with canvas coordinates preserved',{timeout:90000},async t=>{const p=await page(t,route('mayor',2022,'台北市'));await p.locator('#villageMap path[data-unit]').first().waitFor();const result=await p.evaluate(()=>{const d=HistoryVillages.getData(),total=d.units.reduce((n,u)=>n+u.statistics.valid_votes,0),expected=[...d.candidates.values()].map(c=>({name:c.name,pct:(100*d.units.reduce((n,u)=>n+(u.votes.find(v=>v[0]===c.id)?.[1]||0),0)/total).toFixed(2)+'%'})),legend=document.querySelector('.village-legend-card').innerText;return {expected,legend}});for(const c of result.expected){assert.ok(result.legend.includes(c.name));assert.ok(result.legend.includes(c.pct));}assert.match(result.legend,/村里领先/);await p.selectOption('#historyCounty','');await p.waitForFunction(()=>HistoryVillages.getData()?.shards.length>20);assert.equal(await p.locator('#villageMap path[data-unit][data-island][transform]').count(),0);});

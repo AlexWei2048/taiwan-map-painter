@@ -20,3 +20,5 @@ test('early regular workspace choices group the 1989/1990 council cycle without 
 });
 
 test('legacy 1989 council links resolve to the merged display cycle only',()=>{const L=require('../history-local.js');assert.equal(L.cycleYear(1989,'council'),1990);assert.equal(L.cycleYear(1989,'mayor'),1989);assert.equal(L.yearLabel(1990,'council'),'1989/1990');assert.equal(L.yearLabel(1990,'council','-'),'1989-1990');assert.equal(L.yearLabel(1990,'township'),'1990');});
+
+ test('selection years descend while archival and trend years remain chronological',()=>{for(const office of Object.keys(C.offices))for(const published of [false,true])for(const analysis of [false,true]){const source=C.workspaceYears(office,published,analysis);assert.deepEqual(C.selectionYears(office,published,analysis),[...source].sort((a,b)=>b-a));assert.deepEqual(source,[...source].sort((a,b)=>a-b));}assert.equal(C.selectionYears('mayor',true)[0],2026);});

@@ -1,0 +1,59 @@
+name: Release migration preflight
+on:
+  push:
+    branches: ['release/**']
+    paths:
+      - '.github/workflows/release-preflight.yml'
+      - 'scripts/audit_release_workflows.py'
+      - 'reports/release-preparation-request.json'
+  workflow_dispatch:
+concurrency:
+  group: release-preflight-${{ github.ref }}
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  inventory:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/audit_release_workflows.py --strict
+      - run: python3 tests/test_release_pipeline.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify village and election selection contracts before full CI
+        run: |
+          node --check history-villages.js
+          node --check history-early-workspace.js
+          node --check history-by-election-ui.js
+          node --check history-workspace.js
+          node --check history-2022.js
+          node --check tests/village-browser.mjs
+          node --test tests/history-election-catalog.test.cjs tests/village-election-core.test.cjs
+      - run: bash -n scripts/prepare_release_reports.sh && bash -n scripts/push_release_branch.sh
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check migrated workflow YAML syntax
+        run: |
+          python3 -m pip install --quiet pyyaml
+          python3 - <<'PY'
+          import pathlib,yaml
+          class Strict(yaml.BaseLoader):
+              pass
+          def mapping(loader,node,deep=False):
+              pairs=loader.construct_pairs(node,deep=deep)
+              result={}
+              for key,value in pairs:
+                  if key in result: raise ValueError(f"Duplicate key {key!r}")
+                  result[key]=value
+              return result
+          Strict.add_constructor(yaml.resolver.BaseResolver.DEFAULT_MAPPING_TAG,mapping)
+          paths=list(pathlib.Path('.github/workflows').glob('*.y*ml'))
+          for p in paths:
+              try: yaml.load(p.read_text('utf-8'),Loader=Strict)
+              except Exception as e: raise SystemExit(f"{p}: {e}")
+          print(f"{len(paths)} workflows parsed")
+          PY

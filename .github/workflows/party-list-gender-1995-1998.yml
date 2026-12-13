@@ -1,17 +1,17 @@
 name: Verify 2004 2012 2016 candidate gender reconciliation
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: ['.github/workflows/party-list-gender-1995-1998.yml']
 permissions:
   contents: write
 jobs:
   audit:
+    if: github.ref_type == 'branch' && startsWith(github.ref_name, 'release/')
     runs-on: ubuntu-latest
     timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
@@ -50,4 +50,4 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add history-loader.js index.html
           git add -f reports/data-completeness.json reports/data-completeness.csv reports/data-completeness.md reports/data-completeness.matrix.json
-          git commit -m 'Audit 1995 and 1998 nominee gender backfill' && git push origin HEAD:main
+          git commit -m 'Audit 1995 and 1998 nominee gender backfill' && bash scripts/push_release_branch.sh

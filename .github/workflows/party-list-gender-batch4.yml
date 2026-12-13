@@ -1,9 +1,6 @@
 name: Backfill verified party-list candidate genders
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: ['.github/workflows/party-list-gender-batch4.yml']
 permissions:
   contents: write
 concurrency:
@@ -11,10 +8,13 @@ concurrency:
   cancel-in-progress: false
 jobs:
   verify:
+    if: github.ref_type == 'branch' && startsWith(github.ref_name, 'release/')
     runs-on: ubuntu-latest
     timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
@@ -54,4 +54,4 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add history-legislative-party.js history-loader.js index.html scripts/audit_data_completeness_core.cjs
           git add -f reports/party-list-gender-source-batch4-20261130.json reports/party-list-gender-backfill-batch4-20261130.json reports/data-completeness.json reports/data-completeness.csv reports/data-completeness.md reports/data-completeness.matrix.json
-          git commit -m 'Apply fourth verified party-list and overseas candidate gender batch' && git push origin HEAD:main
+          git commit -m 'Apply fourth verified party-list and overseas candidate gender batch' && bash scripts/push_release_branch.sh

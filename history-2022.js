@@ -107,7 +107,7 @@
  }
 
  function updateYearOptions(office=el('historyOffice').value){
-  const years=window.HistoryElectionCatalog.workspaceYears(office,history2026Manifest?.status==='published',window.SiteWorkspaceCategories?.group()==='analysis'),select=el('historyYear');
+  const years=window.HistoryElectionCatalog.selectionYears(office,history2026Manifest?.status==='published',window.SiteWorkspaceCategories?.group()==='analysis'),select=el('historyYear');
   const requested=HistoryLocal.cycleYear(Number(select.value),office);
   const chosen=years.includes(requested)?requested:(office==='provincial-council'?1994:office==='national-assembly'?2005:office==='governor'?1994:office==='president'||office==='legislative'?2024:years.includes(localYear)?localYear:2022);
   const standard=Array.from(select.options);

@@ -1,8 +1,5 @@
 name: Verify archived Kaohsiung mixed-page party blanks
 on:
-  push:
-    paths:
-      - .github/workflows/20261202-kaohsiung-party-evidence.yml
   workflow_dispatch:
 permissions:
   contents: write
@@ -11,11 +8,13 @@ concurrency:
   cancel-in-progress: false
 jobs:
   verify:
+    if: github.ref_type == 'branch' && startsWith(github.ref_name, 'release/')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: main
+          fetch-depth: 0
+          ref: ${{ github.ref }}
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
@@ -59,6 +58,6 @@ jobs:
           git add -f reports/1994-township-reviewed-register-verification-20261202.json reports/coverage-evidence-v2.json reports/data-completeness.* reports/core-completeness-remaining-20261202.json reports/core-aggregate-completeness-20261202.json reports/core-gap-diagnostics-20261202.json reports/data-backfill-priority.json reports/backfill-task-library.json reports/backfill-task-library.csv
           git diff --cached --check
           git fetch origin main
-          test "$(git rev-parse HEAD)" = "$(git rev-parse origin/main)"
+          git merge-base --is-ancestor origin/main HEAD
           git commit -m 'Verify twenty already recorded Kaohsiung independent nominations from original mixed pages'
-          git push origin HEAD:main
+          bash scripts/push_release_branch.sh

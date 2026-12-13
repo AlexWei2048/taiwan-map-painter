@@ -106,3 +106,7 @@ test('Village 2026 reviewed display aliases require the exact ballot row and act
  }
  assert.equal(checked,12);
 });
+
+ test('legend totals include votes from nonpainted units and do not merge independent candidates',()=>{const candidates=[{id:'a',name:'甲',party:'无党籍',number:1},{id:'b',name:'乙',party:'无党籍',number:2}];const unit=(id,a,b)=>({id,statistics:{valid_votes:a+b,invalid_votes:0,ballots_cast:a+b,registered_voters:a+b},votes:[['a',a],['b',b]]});const rs=[C.result(unit('one',60,40),candidates),C.result(unit('two',10,90),candidates)];const t=C.legendVoteTotals(rs,'candidate',(_,c)=>c.id);assert.equal(t.total,200);assert.equal(t.share('a'),35);assert.equal(t.share('b'),65);assert.deepEqual(C.canvasInsetBox([20,160,140,220],[42,172,130,239]),[20,160,140,244]);});
+
+test('offshore caption fitting respects both dimensions without enlarging text',()=>{assert.equal(C.fitCaptionFont(30,60,30,120,17),17);assert.equal(C.fitCaptionFont(24,72,16,36,20),12);assert.equal(C.fitCaptionFont(12,24,12,90,17),12);});
