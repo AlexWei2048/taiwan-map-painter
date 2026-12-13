@@ -99,11 +99,11 @@ function boundaryNote(){const labels=[...new Set([...loaded.geometryByCounty.val
 function sourceInfo(u){const shard=loaded?.shards.find(s=>s.countyCode===u.countyCode);if(!shard)return null;const files=shard.provenance||[];if(u.sourceId)return files.find(p=>p.id===u.sourceId)||null;if(u.sourceGrain==='explicit_station_village_mapping')return files.find(p=>p.file.includes('/chiayi/prof.csv'))||null;return files.find(p=>p.file.includes('elctks')&&(!u.sourceGroup||p.file.includes('/'+u.sourceGroup+'/')))||null}
 function sourceFor(u){return sourceInfo(u)?.url||''}
 function officeLabel(d){return d.office==='legislative'?({regional:'区域民代',party:'不分区政党票',plains:'平地少数民族民代',mountain:'山地少数民族民代'}[d.ballot]||'立法机构民代'):({president:'台湾地区领导人',mayor:'县市长',council:'县市议员（'+({plains:'平地少数民族',mountain:'山地少数民族'}[d.ballot]||'区域')+'）',township:'乡镇市区长'}[d.office]||d.office)}
-function results(){if(loaded?.d.office==='mayor'){state.basis='candidate';state.party=''}else if(loaded?.d.office==='council'){state.basis='party';state.candidate=''}return filtered().map(u=>C.result(u,loaded.candidates,{...state,...(!['share','votes'].includes(state.metric)?{candidate:'',party:''}:{})}))}
+function results(){if(loaded?.d.office!=='council'&&state.metric==='candidate')state.metric='party';if(loaded?.d.office==='mayor'){state.basis='candidate';state.party=''}else if(loaded?.d.office==='council'){state.basis=state.metric==='candidate'?'candidate':'party';state.candidate='';if(state.metric==='candidate')state.party=''}return filtered().map(u=>C.result(u,loaded.candidates,{...state,...(!['share','votes'].includes(state.metric)?{candidate:'',party:''}:{})}))}
 function download(content,name,type){const a=el('a'),url=URL.createObjectURL(new Blob([content],{type}));a.href=url;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),10000)}
 function table(parent,headers,rows){const wrap=el('div',undefined,'history-table-wrap village-table-wrap'),t=el('table',undefined,'history-candidate-table'),head=t.createTHead().insertRow();for(const title of headers){const th=el('th',title);th.scope='col';head.append(th)}const b=t.createTBody();for(const r of rows){const tr=b.insertRow();for(const v of r){const td=tr.insertCell();if(v instanceof Node)td.append(v);else td.textContent=v??'—'}}wrap.append(t);parent.append(wrap);return t}
 function route(){return{villageTown:state.town,villageUnit:state.unit,villageDistrict:state.district,villageBallot:state.ballot,villageMetric:state.metric,villageBasis:state.basis,villageCandidate:state.candidate,villageParty:state.party,villageView:state.view}}
-function restore(r){state={...state,town:r.villageTown||'',unit:r.villageUnit||'',district:r.villageDistrict||'',ballot:['regional','party','plains','mountain'].includes(r.villageBallot)?r.villageBallot:'',metric:['party','share','votes','turnout','validRate'].includes(r.villageMetric)?r.villageMetric:'party',basis:r.villageBasis==='candidate'?'candidate':'party',candidate:r.villageCandidate||'',party:r.villageParty||'',view:['results','statistics','trends'].includes(r.villageView)?r.villageView:'results',page:0,query:''};selected=state.unit||null;currentKey=''}
+function restore(r){state={...state,town:r.villageTown||'',unit:r.villageUnit||'',district:r.villageDistrict||'',ballot:['regional','party','plains','mountain'].includes(r.villageBallot)?r.villageBallot:'',metric:['party','candidate','share','votes','turnout','validRate'].includes(r.villageMetric)?r.villageMetric:'party',basis:r.villageBasis==='candidate'?'candidate':'party',candidate:r.villageCandidate||'',party:r.villageParty||'',view:['results','statistics','trends'].includes(r.villageView)?r.villageView:'results',page:0,query:''};selected=state.unit||null;currentKey=''}
 function ensure(){if(host)return;host=el('section',undefined,'village-workspace');host.id='villageWorkspace';host.setAttribute('aria-label','村里选举地图与统计');$('mapWithKey').before(host)}
 function render(c){ensure();const next=JSON.stringify([c.office,c.year,c.county,c.ballot]);context=c;if(!c.county)state.district='';document.body.classList.add('village-history-mode');host.hidden=false;
  if(next!==currentKey){if(currentKey){state.view='results';state.town='';state.unit='';state.district='';state.candidate='';state.party='';state.query='';state.page=0;state.ballot='';selected=null}currentKey=next;loaded=null;load()}else draw()}
@@ -399,7 +399,7 @@ function villageLegendGroup(groups,r,c,leading=false,tie=false,includeOnly=false
 }
 function villageLegendCaption(g,selectedObject,totals){
  const counts=(values,suffix)=>[['village','村里'],['combined','合并统计单元'],['unresolved','待确认统计单元']].filter(([key])=>values[key]>0).map(([key,label])=>num(values[key])+' 个'+label+suffix);
- return [g.name,...(selectedObject?counts(g.available,'有数据'):[]),num(g.leading)+' 个村里领先',...(g.combined?[num(g.combined)+' 个合并统计单元领先']:[]),...(g.other?[num(g.other)+' 个待确认统计单元领先']:[]),...counts(g.ties,'并列领先'),...(Number.isFinite(totals?.share(g.key))?[pct(totals.share(g.key))]:[])].join(' · ');
+ return [g.name,...(selectedObject?counts(g.available,'有数据'):[]),num(g.leading)+(state.metric==='candidate'?' 个村里最高票候选人属该党':' 个村里领先'),...(g.combined?[num(g.combined)+' 个合并统计单元领先']:[]),...(g.other?[num(g.other)+' 个待确认统计单元领先']:[]),...counts(g.ties,'并列领先'),...(Number.isFinite(totals?.share(g.key))?[pct(totals.share(g.key))]:[])].join(' · ');
 }
 function villageAppearance(controls){
  $('villageAppearance')?.remove();
@@ -418,7 +418,7 @@ function villageAppearance(controls){
 }
 function drawMap(rs,controls){
  villageAppearance(controls);
- select(controls,'地图显示内容','villageMetric',[['party',loaded.d.office==='council'?'村里得票领先政党':'村里领先'],['share','得票率'],['votes','得票数'],['turnout','投票率'],['validRate','有效率']],state.metric,v=>{state.metric=v;changed()});
+ select(controls,'地图显示内容','villageMetric',[['party',loaded.d.office==='council'?'得票领先政党':'村里领先'],...(loaded.d.office==='council'?[['candidate','最高票候选人所属政党']]:[]),['share','得票率'],['votes','得票数'],['turnout','投票率'],['validRate','有效率']],state.metric,v=>{state.metric=v;if(['party','candidate'].includes(v)){state.candidate='';state.party=''}changed()});
  if(!['mayor','council'].includes(loaded.d.office)&&['party','share','votes'].includes(state.metric))select(controls,'领先口径','villageBasis',[['party','同党候选人合计'],['candidate','候选人分别比较']],state.basis,v=>{state.basis=v;state.candidate='';state.party='';changed()});
  if(['share','votes'].includes(state.metric)){const ids=new Set(rs.flatMap(r=>r.rows.map(x=>x.id))),pool=[...loaded.candidates.values()].filter(c=>ids.has(c.id)||c.id===state.candidate||state.party&&c.party===state.party);if(state.basis==='candidate')select(controls,'候选人／名单','villageCandidate',[['','当地最高票'],...pool.map(c=>[c.id,villageCandidateName(c)+' · '+c.party])],state.candidate,v=>{state.candidate=v;changed()});else select(controls,'政党','villageParty',[['','当地最高票政党'],...[...new Set(pool.map(c=>c.party))].map(p=>[p,p])],state.party,v=>{state.party=v;changed()})}
  const tier=labelTier();const keys=el('p','键盘聚焦地图后，方向键移动，加号或减号缩放，Home 复位。','village-sr-only');keys.id='villageMapKeyboardHelp';host.append(keys);
@@ -426,21 +426,21 @@ function drawMap(rs,controls){
  const fs=mapRows.map(r=>loaded.features.get(r.unit.id)),mappedIds=new Set(fs.flatMap(x=>x.memberIds||[x.id])),outline=(!state.town&&!state.unit?[...loaded.countyGeometry.values()].flat().filter(f=>!mappedIds.has(f.id)):[]),extent=[...fs,...outline],islands=islandLayout(extent,tier),
   box=boundsOf([...extent.filter(f=>!islands.has(f.county)),...islands.values()]),pad=Math.max(box[2]-box[0],box[3]-box[1])*(tier==='county'?.075:islands.size?.15:.04),base=[box[0]-pad,box[1]-pad,box[2]-box[0]+pad*2,box[3]-box[1]+pad*2];
  const g=svg('svg',{id:'villageMap',viewBox:base.join(' '),role:'group','aria-label':'村里选举结果参考地图','aria-describedby':'villageMapKeyboardHelp','font-family':'Microsoft YaHei,sans-serif'}),defs=svg('defs'),paths=svg('g'),labels=svg('g',{'pointer-events':'none'}),detail=el('div',tier==='county'?'点击县市进入乡镇市区范围。':tier==='town'?'点击乡镇市区进入村里范围。':'点击村里查看候选人及投票统计。','village-detail');detail.id='villageDetail';detail.setAttribute('role','status');
- const models=mapRows.map(r=>C.mapMetric(r,state.metric)),vals=models.map(m=>m.value).filter(Number.isFinite),max=state.metric==='votes'?Math.max(1,...vals):100,legend=new Map(),statuses=new Map(),tieBand=Math.max(base[2],base[3])/125,gradientParties=new Map(),participation=['turnout','validRate'].includes(state.metric),selectedObject=!!(state.candidate||state.party)&&state.metric!=='party';
+ const leadingMap=['party','candidate'].includes(state.metric),models=mapRows.map(r=>C.mapMetric(r,leadingMap?'party':state.metric)),vals=models.map(m=>m.value).filter(Number.isFinite),max=state.metric==='votes'?Math.max(1,...vals):100,legend=new Map(),statuses=new Map(),tieBand=Math.max(base[2],base[3])/125,gradientParties=new Map(),participation=['turnout','validRate'].includes(state.metric),selectedObject=!!(state.candidate||state.party)&&!leadingMap;
  const rememberStatus=(key,entry)=>statuses.set(key,entry);
- for(const [i,r] of mapRows.entries()){const f=loaded.features.get(r.unit.id),c=r.chosen,model=models[i],tied=model.ties||(!participation&&!state.party&&!state.candidate&&!model.status?C.tieParties(r):[]),tieColors=tied.map(id=>({id,color:state.metric==='party'?color(id):root.ElectionCore.shade(color(id),model.value,0,max,state.metric)})),status=VILLAGE_STATUS[model.status];
+ for(const [i,r] of mapRows.entries()){const f=loaded.features.get(r.unit.id),c=r.chosen,model=models[i],tied=model.ties||(!participation&&!state.party&&!state.candidate&&!model.status?C.tieParties(r):[]),tieColors=tied.map(id=>({id,color:leadingMap?color(id):root.ElectionCore.shade(color(id),model.value,0,max,state.metric)})),status=VILLAGE_STATUS[model.status];
   if(status)rememberStatus(model.status,status);
-  const groups=state.metric==='party'?legend:gradientParties,actualTie=!!tied.length&&!status,tiedNames=actualTie?[...new Set(villageLegendLeaders(r).map(x=>villageLegendName(r,x)))]:[];
+  const groups=leadingMap?legend:gradientParties,actualTie=!!tied.length&&!status,tiedNames=actualTie?[...new Set(villageLegendLeaders(r).map(x=>villageLegendName(r,x)))]:[];
   if(!participation&&!status){if(actualTie){for(const leader of villageLegendLeaders(r))villageLegendGroup(groups,r,leader,false,true)}else if(c){const amongLeaders=r.leaders.some(leader=>state.basis==='party'?leader.party===c.party:leader.id===c.id),leading=r.leaders.length===1&&amongLeaders;villageLegendGroup(groups,r,c,leading,selectedObject&&r.leaders.length>1&&amongLeaders)}}
-  if(actualTie&&state.metric==='party')rememberStatus(JSON.stringify(tiedNames),{label:'并列领先（'+tiedNames.join('、')+'）',tieColors});
+  if(actualTie&&leadingMap)rememberStatus(JSON.stringify(tiedNames),{label:'并列领先（'+tiedNames.join('、')+'）',tieColors});
   const hue=status?status.color:participation?'#357960':color(model.party);
   if(!status&&participation&&Number.isFinite(model.value)){const name=state.metric==='turnout'?'投票率':'有效率';gradientParties.set(name,{name,color:hue});}
-  const bin=state.metric!=='party'&&!status?root.ElectionCore.band(hue,model.value,0,max,state.metric):null;
+  const bin=!leadingMap&&!status?root.ElectionCore.band(hue,model.value,0,max,state.metric):null;
   if(tied.length&&bin){
    rememberStatus(JSON.stringify([tiedNames,bin.start]),{label:'并列领先（'+tiedNames.join('、')+'） · '+bin.label,tieColors});
   }
   const description=r.unit.county+' · '+r.unit.town+r.unit.name+(f.memberIds?'（合并统计，不拆票）':'')+' · '+(status?.label||detailText(r))+(bin?' · '+bin.label:'');
-  const fill=status?status.color:tied.length?localTiePatternFill(defs,tieColors,tieBand):state.metric==='party'?color(model.party):bin.color,p=svg('path',{d:f.d,fill,stroke:appearance.width===0?'none':appearance.color,'stroke-width':appearance.width,'data-village-outline':'','vector-effect':'non-scaling-stroke','fill-rule':'evenodd',tabindex:tier==='village'?0:-1,'data-unit':r.unit.id,'data-village-region-key':tier==='county'?r.unit.county:tier==='town'?r.unit.county+'|'+r.unit.town:r.unit.id,role:'button','aria-label':description});if(f.memberIds)p.dataset.combinedMembers=f.memberIds.length;
+  const fill=status?status.color:tied.length?localTiePatternFill(defs,tieColors,tieBand):leadingMap?color(model.party):bin.color,p=svg('path',{d:f.d,fill,stroke:appearance.width===0?'none':appearance.color,'stroke-width':appearance.width,'data-village-outline':'','vector-effect':'non-scaling-stroke','fill-rule':'evenodd',tabindex:tier==='village'?0:-1,'data-unit':r.unit.id,'data-village-region-key':tier==='county'?r.unit.county:tier==='town'?r.unit.county+'|'+r.unit.town:r.unit.id,role:'button','aria-label':description});if(f.memberIds)p.dataset.combinedMembers=f.memberIds.length;
   const inset=islands.get(f.county);
   if(inset){p.dataset.island=f.county;
    if(inset.shift)p.setAttribute('transform',inset.shift)}
@@ -460,7 +460,7 @@ function drawMap(rs,controls){
  if(loaded.d.office==='mayor'&&context.county&&state.metric==='party')for(const r of rs)for(const c of r.rows)villageLegendGroup(legend,r,c,false,false,true);
  const entries=sorted(legend).map(g=>({label:villageLegendCaption(g,selectedObject,totals),name:g.name,party:g.party,key:g.key,detail:villageLegendCaption(g,selectedObject,totals).slice(g.name.length+3),color:g.color})).concat([...statuses.values()]);
  const bandGroups=[];
- if(state.metric==='party'&&totals.total>0&&legend.size){
+ if(leadingMap&&totals.total>0&&legend.size){
   const bar=el('div',undefined,'village-vote-composition'),track=el('div',undefined,'village-vote-track');bar.append(el('div','得票率','village-vote-label'),track);
   if(villagePartyOnlyLegend()||mayorNationalPartyLegend()||loaded.d.ballot==='party'){
    const segments=root.HistoryCore.voteLegendComposition(rs.flatMap(r=>r.rows),sorted(legend).map(g=>({party:g.party,name:''})));
@@ -482,12 +482,12 @@ function drawMap(rs,controls){
   else dot.style.background=entry.color;
   item.prepend(dot);leg.append(item)
  }
- if(!participation&&(legend.size||gradientParties.size))leg.append(note('领先数量仅统计地图已匹配地区；得票率按当前范围已收录有效票计算。'+(loaded.d.office==='council'?'政党得票为同党所有候选人得票合计。':villagePartyOnlyLegend()?'同党得票合计，领先数量沿用当前领先口径。':'')+'合并与待确认单元、并列领先分别计数，不代表正式当选。'));
+ if(!participation&&(legend.size||gradientParties.size))leg.append(note('领先数量仅统计地图已匹配地区；得票率按当前范围已收录有效票计算。'+(loaded.d.office==='council'?(state.metric==='candidate'?'填色按个人最高票所属政党；构成条及政党得票率仍为同党总票。':'政党得票为同党所有候选人得票合计。'):villagePartyOnlyLegend()?'同党得票合计，领先数量沿用当前领先口径。':'')+'合并与待确认单元、并列领先分别计数，不代表正式当选。'));
  if(!entries.length&&!bandGroups.length)leg.append(note('当前范围无可绘制的指标。'));
- exports(g,'村里'+({party:'领先',share:'得票率',votes:'得票数',turnout:'投票率',validRate:'有效率'}[state.metric]),entries,main,bandGroups);
+ exports(g,'村里'+({party:'政党领先',candidate:'最高票候选人所属政党',share:'得票率',votes:'得票数',turnout:'投票率',validRate:'有效率'}[state.metric]),entries,main,bandGroups);
 }
 function value(r){return state.metric==='turnout'?r.turnout:state.metric==='validRate'?r.validRate:state.metric==='votes'?r.chosen?.votes:r.chosen?.share}
-function detailText(r){if(r.status==='ineligible')return '原表选举人数为0，无该票种选举人';if(state.metric==='turnout'||state.metric==='validRate')return '投票率 '+pct(r.turnout)+' · 有效率 '+pct(r.validRate);if(r.status==='zero-votes')return '零有效票，无领先者';if(r.status==='tie'&&(state.metric==='party'||!state.candidate&&!state.party))return '并列领先：'+r.leaders.map(x=>villageResultName(r,x)).join('、')+' · 各 '+num(r.leaders[0].votes)+' 票 · '+pct(r.leaders[0].share);return r.chosen?villageResultName(r,r.chosen)+' · '+num(r.chosen.votes)+' 票 · '+pct(r.chosen.share)+'；投票率 '+pct(r.turnout)+'；有效率 '+pct(r.validRate):'该候选人在本统计单元不适用，不补零'}
+function detailText(r){if(r.status==='ineligible')return '原表选举人数为0，无该票种选举人';if(state.metric==='turnout'||state.metric==='validRate')return '投票率 '+pct(r.turnout)+' · 有效率 '+pct(r.validRate);if(r.status==='zero-votes')return '零有效票，无领先者';if(r.status==='tie'&&(['party','candidate'].includes(state.metric)||!state.candidate&&!state.party))return '并列领先：'+r.leaders.map(x=>villageResultName(r,x)).join('、')+' · 各 '+num(r.leaders[0].votes)+' 票 · '+pct(r.leaders[0].share);return r.chosen?villageResultName(r,r.chosen)+(state.metric==='candidate'?'（'+r.chosen.party+'）':'')+' · '+num(r.chosen.votes)+' 票 · '+pct(r.chosen.share)+'；投票率 '+pct(r.turnout)+'；有效率 '+pct(r.validRate):'该候选人在本统计单元不适用，不补零'}
 function candidateInfo(r,c){const info=root.History2022View.villageCandidateInfo?.(r.unit,c)||{name:c.name,gender:c.gender||'',incumbent:c.incumbent??null};return loaded?.d.office==='president'?{...info,name:villageCandidateName(c)}:info}
 function openVillageResult(r){
  const u=r.unit,source=sourceFor(u)?el('a','原始票表'):null;if(source){source.href=sourceFor(u);source.target='_blank';source.rel='noopener'}
