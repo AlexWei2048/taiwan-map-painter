@@ -1,0 +1,30 @@
+{
+  "taskId": "village-geography:2026-11-28:cec-nlsc-national-code-reconciliation",
+  "electionDate": "2026-11-28",
+  "scope": "22县市当届中选会名录与2026-11-26国测村里参考矢量",
+  "officialSnapshotDate": "2026-11-26",
+  "publishedDate": "2026-12-01",
+  "fields": [
+    "officialVillageCodes",
+    "datedBoundaryEvidence",
+    "sourceGeometryValidity",
+    "sourceGeometryWkbHashes",
+    "directoryDiscrepancies",
+    "overlappingSanheSupplement"
+  ],
+  "researchOwner": "蛋卷",
+  "claimedAt": "2026-12-13T05:40:00Z",
+  "baselineMain": "6ed5ae4e350cc8154a275ffd0fd78c9d148b1b0a",
+  "branch": "research/2026-nlsc-national-village-code-and-boundary-audit",
+  "state": "ready_for_project_review",
+  "dependencies": [
+    755,
+    769
+  ],
+  "limitations": [
+    "do not infer all polling-day boundaries or historical continuity",
+    "do not overlay overlapping area as disjoint official election area",
+    "does not confirm national shared-boundary topology",
+    "unnamed geometry not an electoral precinct or village"
+  ]
+}
