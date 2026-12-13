@@ -1,0 +1,29 @@
+name: Unified 890 candidate audit
+on:
+  push:
+    branches: [chat/20261213-unified-890-taichung]
+    paths:
+      - .github/workflows/20261213-unified-890-candidate.yml
+permissions:
+  contents: write
+jobs:
+  verify:
+    if: github.ref == 'refs/heads/chat/20261213-unified-890-taichung'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node scripts/audit_village_elections.cjs
+      - run: node --test tests/village-election-core.test.cjs tests/village-evaluation.test.cjs
+      - run: node --check tests/village-browser.mjs
+      - name: Commit freshly generated shared audit
+        run: |
+          git add reports/village-completeness.json reports/village-completeness.md reports/village-evaluation.json reports/village-backfill-queue.json reports/village-by-election-queue.json
+          git diff --cached --check
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Regenerate unified village audit without overwriting release data'
+          git push origin HEAD:chat/20261213-unified-890-taichung
