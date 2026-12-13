@@ -21,8 +21,9 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: node --test tests/village-research-2026-mayor-intake.test.cjs tests/village-election-core.test.cjs tests/village-evaluation.test.cjs
+      - run: node --test tests/village-research-2026-mayor-intake.test.cjs tests/village-election-core.test.cjs
       - run: node scripts/audit_village_elections.cjs
+      - run: node --test tests/village-evaluation.test.cjs
       - name: Check actual audit and write generated reports to isolated branch only
         run: |
           node - <<'NODE'
