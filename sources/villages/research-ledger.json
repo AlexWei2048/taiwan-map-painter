@@ -1216,6 +1216,180 @@
       "pr": 754,
       "base": "main",
       "retargetedAfterDependencyMerge": true
+    },
+    {
+      "id": "village-scope:mayor:2026:桃园市",
+      "branch": "chat/village-taoyuan-787-20261213",
+      "owner": "主 Chat",
+      "claimedAt": "2026-12-13",
+      "state": "staged_reconciled_combined_audit_pending",
+      "researchPR": 787,
+      "sourceUnits": 529,
+      "candidateVoteCells": 1058,
+      "statistics": 2116,
+      "explicitStationMappings": 1479,
+      "parentChecks": 84,
+      "remaining": [
+        "原件重放及独立来源核验",
+        "邻别异文67处",
+        "当届准确边界",
+        "官方行政区划代码及跨年可比性"
+      ],
+      "evidence": "sources/history-expansion/research/2026-taoyuan-mayor-village-returns/",
+      "integrationPR": 789,
+      "validation": {
+        "structured": "station and parent reconciliation passed",
+        "individualAudit": "passed",
+        "run": 49070675413
+      }
+    },
+    {
+      "id": "village-scope:mayor:2026:嘉义市",
+      "branch": "chat/village-taoyuan-787-20261213",
+      "owner": "主 Chat",
+      "claimedAt": "2026-12-13",
+      "state": "staged_reconciled_combined_audit_pending",
+      "researchPR": 763,
+      "sourceUnits": 84,
+      "candidateVoteCells": 420,
+      "statistics": 336,
+      "explicitStationMappings": 221,
+      "parentChecks": 27,
+      "remaining": [
+        "原始计票网页重放、独立来源",
+        "当届准确边界、官方行政区划代码及跨年可比性"
+      ],
+      "evidence": "sources/history-expansion/research/2026-chiayi-city-mayor-village-returns/",
+      "integrationPR": 789,
+      "validation": {
+        "structured": "station and parent reconciliation passed",
+        "individualAudit": "passed",
+        "run": 49070675413
+      }
+    },
+    {
+      "id": "village-scope:mayor:2026:新竹市",
+      "branch": "chat/village-taoyuan-787-20261213",
+      "owner": "主 Chat",
+      "claimedAt": "2026-12-13",
+      "state": "staged_reconciled_combined_audit_pending",
+      "researchPR": 759,
+      "sourceUnits": 122,
+      "candidateVoteCells": 366,
+      "statistics": 488,
+      "explicitStationMappings": 359,
+      "parentChecks": 28,
+      "remaining": [
+        "原始计票网页重放、独立来源",
+        "当届准确边界、官方行政区划代码及跨年可比性"
+      ],
+      "evidence": "sources/history-expansion/research/2026-hsinchu-city-mayor-village-returns/",
+      "integrationPR": 789,
+      "validation": {
+        "structured": "station and parent reconciliation passed",
+        "individualAudit": "passed",
+        "run": 49070675413
+      }
+    },
+    {
+      "id": "village-scope:mayor:2026:彰化县",
+      "branch": "chat/village-mayor-four-counties-20261213",
+      "owner": "主 Chat",
+      "claimedAt": "2026-12-13",
+      "state": "staged_reconciled_combined_audit_pending",
+      "researchPR": 779,
+      "sourceUnits": 591,
+      "candidateVoteCells": 2364,
+      "statistics": 2364,
+      "explicitStationMappings": 1087,
+      "parentChecks": 216,
+      "remaining": [
+        "独立来源",
+        "当届准确边界、官方行政区划代码及跨年可比性"
+      ],
+      "evidence": "sources/history-expansion/research/2026-changhua-county-magistrate-village-returns/",
+      "integrationPR": 789,
+      "validation": {
+        "structured": "station and parent reconciliation passed",
+        "individualAudit": "passed",
+        "originalReplay": "archived official HTML and explicit general-elector scope passed",
+        "run": 49071040230
+      }
+    },
+    {
+      "id": "village-scope:mayor:2026:新竹县",
+      "branch": "chat/village-mayor-four-counties-20261213",
+      "owner": "主 Chat",
+      "claimedAt": "2026-12-13",
+      "state": "staged_reconciled_combined_audit_pending",
+      "researchPR": 773,
+      "sourceUnits": 193,
+      "candidateVoteCells": 579,
+      "statistics": 772,
+      "explicitStationMappings": 492,
+      "parentChecks": 98,
+      "remaining": [
+        "独立来源",
+        "当届准确边界、官方行政区划代码及跨年可比性"
+      ],
+      "evidence": "sources/history-expansion/research/2026-hsinchu-county-magistrate-village-returns/",
+      "integrationPR": 789,
+      "validation": {
+        "structured": "station and parent reconciliation passed",
+        "individualAudit": "passed",
+        "originalReplay": "archived official HTML and explicit general-elector scope passed",
+        "run": 49071040230
+      }
+    },
+    {
+      "id": "village-scope:mayor:2026:嘉义县",
+      "branch": "chat/village-mayor-four-counties-20261213",
+      "owner": "主 Chat",
+      "claimedAt": "2026-12-13",
+      "state": "staged_reconciled_combined_audit_pending",
+      "researchPR": 769,
+      "sourceUnits": 358,
+      "candidateVoteCells": 716,
+      "statistics": 1432,
+      "explicitStationMappings": 540,
+      "parentChecks": 114,
+      "remaining": [
+        "独立来源",
+        "当届准确边界、官方行政区划代码及跨年可比性"
+      ],
+      "evidence": "sources/history-expansion/research/2026-chiayi-county-magistrate-village-returns/",
+      "integrationPR": 789,
+      "validation": {
+        "structured": "station and parent reconciliation passed",
+        "individualAudit": "passed",
+        "originalReplay": "archived official HTML and explicit general-elector scope passed",
+        "run": 49071040230
+      }
+    },
+    {
+      "id": "village-scope:mayor:2026:南投县",
+      "branch": "chat/village-mayor-four-counties-20261213",
+      "owner": "主 Chat",
+      "claimedAt": "2026-12-13",
+      "state": "staged_reconciled_combined_audit_pending",
+      "researchPR": 765,
+      "sourceUnits": 263,
+      "candidateVoteCells": 526,
+      "statistics": 1052,
+      "explicitStationMappings": 496,
+      "parentChecks": 84,
+      "remaining": [
+        "独立来源",
+        "当届准确边界、官方行政区划代码及跨年可比性"
+      ],
+      "evidence": "sources/history-expansion/research/2026-nantou-magistrate-village-returns/",
+      "integrationPR": 789,
+      "validation": {
+        "structured": "station and parent reconciliation passed",
+        "individualAudit": "passed",
+        "originalReplay": "archived official HTML and explicit general-elector scope passed",
+        "run": 49071040230
+      }
     }
   ]
 }
