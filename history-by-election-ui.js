@@ -519,7 +519,7 @@ result.append(el('p',c.status==='catalog-only'?'已确认场次，候选人票�
    const legend=new Map(),showTown=focus?[focus]:townShapes;
    const metric=ctx.metric||'party',metricValue=r=>metric==='share'?r.share:r.votes;
    const chosenRow=rows=>{if(ctx.party){const group=rows?.filter(r=>partyName(r.party)===ctx.party);if(!group?.length)return null;return {...group[0],votes:group.reduce((v,r)=>v+r.votes,0),share:group.every(r=>Number.isFinite(r.share))?group.reduce((v,r)=>v+r.share,0):null}}return ctx.candidate?rows?.find(r=>n(r.name)===ctx.candidate):rows?.[0]};
-   const maxValue=metric==='share'?100:Math.max(1,...(showTown.length?showTown.map(z=>chosenRow(candidateRows(selected,z.tr))):latest.map(c=>chosenRow(candidateRows(c)))).map(r=>r?.votes||0));
+   const scaleRows=showTown.length?showTown.map(z=>chosenRow(candidateRows(selected,z.tr))):latest.map(c=>chosenRow(candidateRows(c)));const maxValue=metric==='share'?ElectionCore.shareCeiling(scaleRows.map(r=>r?.share)):Math.max(1,...scaleRows.map(r=>r?.votes||0));
    const bin=r=>ElectionCore.band(party(r.party).color,metricValue(r),0,maxValue,metric);
    const shade=r=>r&&Number.isFinite(metricValue(r))?bin(r).color:pending;
    const interval=r=>metric==='party'?'':' · '+bin(r).label;
