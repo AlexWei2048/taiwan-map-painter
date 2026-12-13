@@ -1,0 +1,57 @@
+{
+  "taskIds": [
+    "village:2026:council:67000:01",
+    "village:2026:council:67000:02",
+    "village:2026:council:67000:03",
+    "village:2026:council:67000:04",
+    "village:2026:council:67000:05",
+    "village:2026:council:67000:06",
+    "village:2026:council:67000:07",
+    "village:2026:council:67000:08",
+    "village:2026:council:67000:09",
+    "village:2026:council:67000:10",
+    "village:2026:council:67000:11"
+  ],
+  "electionDate": "2026-11-28",
+  "countyCode": "67000",
+  "office": "council",
+  "districts": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "researchOwner": "蛋卷",
+  "claimedAt": "2026-12-13T05:22:33Z",
+  "baselineMain": "6ed5ae4e350cc8154a275ffd0fd78c9d148b1b0a",
+  "branch": "research/2026-tainan-regional-council-village-returns",
+  "scopeReusePR": 797,
+  "fields": [
+    "village candidateVotes",
+    "village statistics",
+    "precinct statistics",
+    "stationToVillage",
+    "field discrepancy evidence"
+  ],
+  "status": "ready_for_project_review",
+  "limitations": [
+    "no precinct candidate votes",
+    "current map IDs reference only"
+  ],
+  "verifiedCorrection": {
+    "contest": "council:67000:07",
+    "candidateId": "council:67000:07:008",
+    "ballotNumber": "6",
+    "field": "gender",
+    "old": "男",
+    "new": "女",
+    "bulletinPage": 1
+  }
+}

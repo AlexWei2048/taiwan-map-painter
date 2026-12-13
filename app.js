@@ -3094,7 +3094,7 @@ function sanitizeElectionState(out,s){
 }
 const electionResultCache=new Map();
 function regionResult(f){const record=state.elections[state.level][f.id],key=[state.level,f.id,state.gradient.groupBy,state.gradient.metric].join('/'),old=electionResultCache.get(key);if(old&&old.record===record)return old.result;const result=ElectionCore.summarize(record,state.gradient.groupBy,state.gradient.metric);electionResultCache.set(key,{record,result});return result}
-function gradientDomain(){const min=Number(state.gradient.min)||0,auto=state.gradient.metric==='share'?100:Math.max(1,...currentItems().map(f=>{const r=regionResult(f);return r.status==='winner'?r.value:0}));return{min,max:state.gradient.max===null?Math.max(min+1,auto):state.gradient.max}}
+function gradientDomain(){const min=Number(state.gradient.min)||0,values=currentItems().map(f=>{const r=regionResult(f);return r.status==='winner'?r.value:0}),auto=state.gradient.metric==='share'?ElectionCore.shareCeiling(values):Math.max(1,...values);return{min,max:state.gradient.max===null?Math.max(min+1,auto):state.gradient.max}}
 function metricText(n){if(state.fillMode==='prediction')return predictionMarginMode()?String(Number(n.toFixed(2))):predictionIsVotes()?Math.round(n).toLocaleString('zh-CN')+' 票':Number(n.toFixed(2))+'%';return state.gradient.metric==='share'?Number(n.toFixed(2))+'%':Math.round(n).toLocaleString('zh-CN')+' 票'}
 function regionDetail(f){
  if(villageDrilldownActive()){const town=state.county?data.towns.find(t=>t.id===(f.townId||f.id)):null;return '点击进入'+(town?.name||f.county||f.name)+'地图'}

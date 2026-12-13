@@ -3276,10 +3276,22 @@
           ],
           "sourceFile": "notice.pdf",
           "scopeNoticeRow": 19,
-          "neighborhoodsOfficial": "1-2,4-5",
+          "neighborhoodsOfficial": "3,6,17-18,25-26",
           "onlineNeighbors": "3,6,17-18,25-26",
           "statisticsPage": "SC_66000000300000000.html",
-          "statisticsRow": "1564"
+          "statisticsRow": "1564",
+          "neighborhoodsOfficialOriginal": "1-2,4-5",
+          "scopeCorrection": {
+            "sourcePR": 867,
+            "sourceCommit": "0f9e6ac8ca141f29ba76b1713effa4dd1b679af3",
+            "sourceId": "867:november_text",
+            "noticeDate": "2026-11-06",
+            "documentNumber": "中市選一字第1153150269號",
+            "page": 2,
+            "sourceURL": "https://web.cec.gov.tw/api/file/b4189bd9-dd5d-43e3-aa20-9e874d414ac5.pdf",
+            "sourceReport": "sources/history-expansion/research/2026-taichung-gongxue-precinct-neighborhood-correction/corrections.json",
+            "status": "official_text_rechecked_original_image_pending"
+          }
         },
         {
           "id": "1565",
@@ -3289,10 +3301,22 @@
           ],
           "sourceFile": "notice.pdf",
           "scopeNoticeRow": 20,
-          "neighborhoodsOfficial": "3,6,17-18,25-26",
+          "neighborhoodsOfficial": "1-2,4-5",
           "onlineNeighbors": "1-2,4-5",
           "statisticsPage": "SC_66000000300000000.html",
-          "statisticsRow": "1565"
+          "statisticsRow": "1565",
+          "neighborhoodsOfficialOriginal": "3,6,17-18,25-26",
+          "scopeCorrection": {
+            "sourcePR": 867,
+            "sourceCommit": "0f9e6ac8ca141f29ba76b1713effa4dd1b679af3",
+            "sourceId": "867:november_text",
+            "noticeDate": "2026-11-06",
+            "documentNumber": "中市選一字第1153150269號",
+            "page": 2,
+            "sourceURL": "https://web.cec.gov.tw/api/file/b4189bd9-dd5d-43e3-aa20-9e874d414ac5.pdf",
+            "sourceReport": "sources/history-expansion/research/2026-taichung-gongxue-precinct-neighborhood-correction/corrections.json",
+            "status": "official_text_rechecked_original_image_pending"
+          }
         }
       ],
       "sourceGrain": "explicit_station_village_mapping",
@@ -63474,6 +63498,15 @@
       "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/792",
       "locator": "scope-amendments.json.gz",
       "delivery": "official_original_transcription",
+      "access": "record"
+    },
+    {
+      "id": "867:november_text",
+      "url": "https://web.cec.gov.tw/api/file/b4189bd9-dd5d-43e3-aa20-9e874d414ac5.pdf",
+      "sha256": "470adb94196d22b7ca64769b373b6b208b0360554493ec4404fead33125460bd",
+      "file": "sources/history-expansion/research/2026-taichung-gongxue-precinct-neighborhood-correction/sources.json",
+      "locator": "中市選一字第1153150269號，实体第2页，1564、1565；主Chat复阅文字层，原件SHA沿用研究",
+      "delivery": "official_original",
       "access": "record"
     }
   ],

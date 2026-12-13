@@ -97,7 +97,7 @@ function earlyExpandedFit(fit,rects,pad){
  const [x,y,w,h]=fit,minX=Math.min(x,...rects.map(b=>b[0]-pad)),minY=Math.min(y,...rects.map(b=>b[1]-pad)),maxX=Math.max(x+w,...rects.map(b=>b[2]+pad)),maxY=Math.max(y+h,...rects.map(b=>b[3]+pad));
  return[minX,minY,maxX-minX,maxY-minY];
 }
-function earlyVoteRange(metric,values){return {min:0,max:metric==='votes'?Math.max(1,...values.filter(v=>finite(v)&&v>=0)):100};}
+function earlyVoteRange(metric,values){return {min:0,max:metric==='votes'?Math.max(1,...values.filter(v=>finite(v)&&v>=0)):metric==='share'?(typeof module!=='undefined'&&module.exports?require('./election-core.js'):root.ElectionCore).shareCeiling(values):100};}
 function earlyVoteTone(color,value,range,metric='share'){
  const scale=typeof module!=='undefined'&&module.exports?require('./election-core.js'):root.ElectionCore;
  return scale.shade(color,value,range.min,range.max,metric);
@@ -241,7 +241,7 @@ function voteMapModel(){
   values.set(f,v);for(const p of v.leaders)parties.add(p);
  }
  if(!values.size)return null;
- const range=earlyVoteRange(ctx.metric,[...values.values()].map(v=>v.votes));
+ const range=earlyVoteRange(ctx.metric,[...values.values()].map(v=>ctx.metric==='share'?v.share:v.votes));
  return{values,parties:[...parties].sort((a,b)=>a.localeCompare(b,'zh-CN')),range};
 }
 function voteTone(p,value,range){

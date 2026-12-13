@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "status": "research-only-pending-main-review",
+  "baselineMain": "fbd20cd7107e2d3ba815d7d085dc77781d576786",
+  "taskRef": "sources/history-by-election-independent-audit-20261203.json / 2006-12-23金门县第7届乌坵乡长重行选举",
+  "contest": {"date":"2006-12-23","county":"金門縣","district":"烏坵鄉","term":7,"office":"township","nature":"re-election","seats":1,"excludeFromByElectionDenominator":true},
+  "sources": [
+    {"id":"overview","url":"https://web.cec.gov.tw/api/file/248bc1e6-28d1-4c22-b5bc-2ca3526e949d.pdf#page=1","pdfPage":1,"fixture":"totals.pdf","sha256":"1da5636076f6ee94cbe889f8fc88070794389ff0db98ca439648ae97fbcd5d13"},
+    {"id":"detailed-count","url":"https://web.cec.gov.tw/api/file/c41de3cd-79b7-4329-84d4-b1f7b848a9d0.pdf#page=1","pdfPage":1,"fixture":"stations.pdf","sha256":"557a2a3cbd0b4afdd405507f34df9ceaf301a55390dc8eb0c6e685ce941613c9"},
+    {"id":"election-notice","url":"https://web.cec.gov.tw/api/file/179582d0-d6ad-4610-aea0-52888323532f.pdf#page=1","pdfPage":1,"fixture":"announcement.pdf","sha256":"baedcac08d1cebc646983d10e35785e711de0ad8bce2d675e3de5f1fd9cafc40"}
+  ],
+  "sourceReview": {
+    "primary":{"NCCU":{"status":"unchecked"},"TaiwanVotes":{"status":"unchecked"},"CEC":{"status":"record","sourceIds":["overview","detailed-count","election-notice"],"note":"同一发布机关，非独立三源"}},
+    "adjudication":{"reviewedOn":"2026-12-11","reviewer":"蛋卷","scope":"township aggregate turnout percent","selected":25.92,"evidenceIds":["detailed-count","overview"],"reason":"按同一场实投92除以选举人数355，舍入得25.92%；概况表同页人口474，以92除474恰得19.41%，与表头的选举人数口径不符。无法证实原表公式，仅保留算术解释。"}
+  },
+  "observations":{
+    "overview":{"population":474,"registered":355,"cast":92,"valid":91,"invalid":1,"printedElectorateBasedTurnout":19.41},
+    "detailedCount":{"registered":355,"cast":92,"valid":91,"invalid":1,"printedTurnout":25.92},
+    "announcement":{"documentNumber":"金選一字第0952650250號","issuedDate":"2006-11-15","legalScope":"烏坵鄉該鄉行政區域為選舉區","decisionCited":"福建高等法院金門分院95年度選上字第1號（2006-10-17）","noticeBodyNature":"重行選舉","websiteBreadcrumbNature":"補選"}
+  },
+  "fieldProposals":[
+    {"field":"turnout_percent","oldValue":25.92,"newValue":25.92,"conflictingRawValue":19.41},
+    {"field":"election_notice","oldValue":null,"newValue":"金選一字第0952650250號（2006-11-15）"},
+    {"field":"legal_scope_text","oldValue":null,"newValue":"烏坵鄉全鄉；重行選舉公告明文"}
+  ],
+  "limits":"只补两份原件与一项异文裁定，不转录既有候选票，不新增补选，不覆盖2005定期选举。"
+}
