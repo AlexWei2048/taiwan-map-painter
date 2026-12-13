@@ -1,0 +1,103 @@
+{
+  "metrics": {
+    "stationRecords": 221,
+    "villageRecords": 84,
+    "stationCandidateCells": 1105,
+    "villageCandidateCells": 420,
+    "stationStatisticsCells": 884,
+    "villageStatisticsCells": 336,
+    "projectMainFieldsMatched": 27
+  },
+  "checks": [
+    {
+      "town": "東區",
+      "villageCount": 39,
+      "stations": 100,
+      "statistics": {
+        "registered_voters": 97444,
+        "ballots_cast": 59671,
+        "valid_votes": 58526,
+        "invalid_votes": 1145
+      },
+      "candidateVotes": {
+        "mayor:10020:005": 176,
+        "mayor:10020:004": 1110,
+        "mayor:10020:002": 25793,
+        "mayor:10020:001": 30015,
+        "mayor:10020:003": 1432
+      },
+      "statisticsSource": "SC_10020000100000000.html",
+      "votesSource": "TC_10020000100000000.html",
+      "mainFieldsMatched": 9
+    },
+    {
+      "town": "西區",
+      "villageCount": 45,
+      "stations": 121,
+      "statistics": {
+        "registered_voters": 120096,
+        "ballots_cast": 73911,
+        "valid_votes": 72508,
+        "invalid_votes": 1403
+      },
+      "candidateVotes": {
+        "mayor:10020:005": 264,
+        "mayor:10020:004": 1130,
+        "mayor:10020:002": 29571,
+        "mayor:10020:001": 39800,
+        "mayor:10020:003": 1743
+      },
+      "statisticsSource": "SC_10020000200000000.html",
+      "votesSource": "TC_10020000200000000.html",
+      "mainFieldsMatched": 9
+    }
+  ],
+  "countyStatistics": {
+    "registered_voters": 217540,
+    "ballots_cast": 133582,
+    "valid_votes": 131034,
+    "invalid_votes": 2548
+  },
+  "countyCandidateVotes": {
+    "mayor:10020:005": 440,
+    "mayor:10020:004": 2240,
+    "mayor:10020:002": 55364,
+    "mayor:10020:001": 69815,
+    "mayor:10020:003": 3175
+  },
+  "candidateSource": "TC_10020000000000000.html",
+  "candidateRaw": {
+    "1": {
+      "rawName": "王義成",
+      "gender": "男",
+      "votes": 440,
+      "recommendation": "無黨籍及未經政黨推薦"
+    },
+    "2": {
+      "rawName": "陳愷璜",
+      "gender": "男",
+      "votes": 2240,
+      "recommendation": "無黨籍及未經政黨推薦"
+    },
+    "3": {
+      "rawName": "張啓楷",
+      "gender": "男",
+      "votes": 55364,
+      "recommendation": "台灣民眾黨"
+    },
+    "4": {
+      "rawName": "王美惠",
+      "gender": "女",
+      "votes": 69815,
+      "recommendation": "民主進步黨"
+    },
+    "5": {
+      "rawName": "黃宏成台灣阿成世界偉人財神總統",
+      "gender": "男",
+      "votes": 3175,
+      "recommendation": "無黨籍及未經政黨推薦"
+    }
+  },
+  "neighborOverlaps": [],
+  "verification": "CEC then arithmetic and project totals only, not an independent three-source reconciliation; geometry untested"
+}

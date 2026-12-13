@@ -1,0 +1,535 @@
+{
+  "taskId": "village-scope:mayor:2026:彰化县",
+  "countyStatistics": {
+    "registered_voters": 1013875,
+    "ballots_cast": 668039,
+    "valid_votes": 650833,
+    "invalid_votes": 17206
+  },
+  "candidateIdsByBallotNumber": {
+    "2": "mayor:10007:001",
+    "1": "mayor:10007:002",
+    "4": "mayor:10007:003",
+    "3": "mayor:10007:004"
+  },
+  "candidateRaw": {
+    "1": [
+      "陳素月",
+      "女",
+      "民主進步黨"
+    ],
+    "2": [
+      "魏平政",
+      "男",
+      "中國國民黨"
+    ],
+    "3": [
+      "邱建富",
+      "男",
+      "無黨籍及未經政黨推薦"
+    ],
+    "4": [
+      "陳重嘉",
+      "男",
+      "無黨籍及未經政黨推薦"
+    ]
+  },
+  "countyCandidateVotes": {
+    "mayor:10007:002": 300929,
+    "mayor:10007:001": 265486,
+    "mayor:10007:004": 75633,
+    "mayor:10007:003": 8785
+  },
+  "precinctCount": 1087,
+  "precinctCandidateCells": 4348,
+  "precinctStatisticsCells": 4348,
+  "villageCount": 591,
+  "villageCandidateCells": 2364,
+  "villageStatisticsCells": 2364,
+  "villageDifferences": [],
+  "unresolved": [],
+  "expectedRosterOnly": [],
+  "townChecks": [
+    {
+      "town": "彰化市",
+      "stations": 189,
+      "statistics": {
+        "registered_voters": 181084,
+        "ballots_cast": 114657,
+        "valid_votes": 112865,
+        "invalid_votes": 1792
+      },
+      "candidateVotes": {
+        "mayor:10007:002": 45456,
+        "mayor:10007:001": 41909,
+        "mayor:10007:004": 24360,
+        "mayor:10007:003": 1140
+      },
+      "statisticsSource": "raw/SC_10007000100000000.html",
+      "voteSource": "raw/TC_10007000100000000.html"
+    },
+    {
+      "town": "鹿港鎮",
+      "stations": 69,
+      "statistics": {
+        "registered_voters": 67218,
+        "ballots_cast": 44032,
+        "valid_votes": 42715,
+        "invalid_votes": 1317
+      },
+      "candidateVotes": {
+        "mayor:10007:002": 20686,
+        "mayor:10007:001": 16580,
+        "mayor:10007:004": 4782,
+        "mayor:10007:003": 667
+      },
+      "statisticsSource": "raw/SC_10007000200000000.html",
+      "voteSource": "raw/TC_10007000200000000.html"
+    },
+    {
+      "town": "和美鎮",
+      "stations": 72,
+      "statistics": {
+        "registered_voters": 72422,
+        "ballots_cast": 44883,
+        "valid_votes": 43795,
+        "invalid_votes": 1088
+      },
+      "candidateVotes": {
+        "mayor:10007:002": 18521,
+        "mayor:10007:001": 18030,
+        "mayor:10007:004": 6574,
+        "mayor:10007:003": 670
+      },
+      "statisticsSource": "raw/SC_10007000300000000.html",
+      "voteSource": "raw/TC_10007000300000000.html"
+    },
+    {
+      "town": "線西鄉",
+      "stations": 12,
+      "statistics": {
+        "registered_voters": 13543,
+        "ballots_cast": 9373,
+        "valid_votes": 9049,
+        "invalid_votes": 324
+      },
+      "candidateVotes": {
+        "mayor:10007:002": 3227,
+        "mayor:10007:001": 4393,
+        "mayor:10007:004": 1283,
+        "mayor:10007:003": 146
+      },
+      "statisticsSource": "raw/SC_10007000400000000.html",
+      "voteSource": "raw/TC_10007000400000000.html"
+    },
+    {
+      "town": "伸港鄉",
+      "stations": 30,
+      "statistics": {
+        "registered_voters": 31230,
+        "ballots_cast": 20095,
+        "valid_votes": 19462,
+        "invalid_votes": 633
+      },
+      "candidateVotes": {
+        "mayor:10007:002": 7807,
+        "mayor:10007:001": 9009,
+        "mayor:10007:004": 2303,
+        "mayor:10007:003": 343
+      },
+      "statisticsSource": "raw/SC_10007000500000000.html",
+      "voteSource": "raw/TC_10007000500000000.html"
+    },
+    {
+      "town": "福興鄉",
+      "stations": 34,
+      "statistics": {
+        "registered_voters": 37458,
+        "ballots_cast": 24885,
+        "valid_votes": 24105,
+        "invalid_votes": 780
+      },
+      "candidateVotes": {
+        "mayor:10007:002": 11803,
+        "mayor:10007:001": 9337,
+        "mayor:10007:004": 2625,
+        "mayor:10007:003": 340
+      },
+      "statisticsSource": "raw/SC_10007000600000000.html",
+      "voteSource": "raw/TC_10007000600000000.html"
+    },
+    {
+      "town": "秀水鄉",
+      "stations": 38,
+      "statistics": {
+        "registered_voters": 31058,
+        "ballots_cast": 21006,
+        "valid_votes": 20506,
+        "invalid_votes": 500
+      },
+      "candidateVotes": {
+        "mayor:10007:002": 9294,
+        "mayor:10007:001": 7998,
+        "mayor:10007:004": 2946,
+        "mayor:10007:003": 268
+      },
+      "statisticsSource": "raw/SC_10007000700000000.html",
+      "voteSource": "raw/TC_10007000700000000.html"
+    },
+    {
+      "town": "花壇鄉",
+      "stations": 37,
+      "statistics": {
+        "registered_voters": 37082,
+        "ballots_cast": 24816,
+        "valid_votes": 24304,
+        "invalid_votes": 512
+      },
+      "candidateVotes": {
+        "mayor:10007:002": 10592,
+        "mayor:10007:001": 9771,
+        "mayor:10007:004": 3647,
+        "mayor:10007:003": 294
+      },
+      "statisticsSource": "raw/SC_10007000800000000.html",
+      "voteSource": "raw/TC_10007000800000000.html"
+    },
+    {
+      "town": "芬園鄉",
+      "stations": 22,
+      "statistics": {
+        "registered_voters": 18620,
+        "ballots_cast": 13160,
+        "valid_votes": 12723,
+        "invalid_votes": 437
+      },
+      "candidateVotes": {
+        "mayor:10007:002": 6090,
+        "mayor:10007:001": 4946,
+        "mayor:10007:004": 1534,
+        "mayor:10007:003": 153
+      },
+      "statisticsSource": "raw/SC_10007000900000000.html",
+      "voteSource": "raw/TC_10007000900000000.html"
+    },
+    {
+      "town": "員林市",
+      "stations": 101,
+      "statistics": {
+        "registered_voters": 99550,
+        "ballots_cast": 65031,
+        "valid_votes": 63762,
+        "invalid_votes": 1269
+      },
+      "candidateVotes": {
+        "mayor:10007:002": 32348,
+        "mayor:10007:001": 26550,
+        "mayor:10007:004": 4178,
+        "mayor:10007:003": 686
+      },
+      "statisticsSource": "raw/SC_10007001000000000.html",
+      "voteSource": "raw/TC_10007001000000000.html"
+    },
+    {
+      "town": "溪湖鎮",
+      "stations": 43,
+      "statistics": {
+        "registered_voters": 42732,
+        "ballots_cast": 28774,
+        "valid_votes": 27987,
+        "invalid_votes": 787
+      },
+      "candidateVotes": {
+        "mayor:10007:002": 12758,
+        "mayor:10007:001": 11930,
+        "mayor:10007:004": 2654,
+        "mayor:10007:003": 645
+      },
+      "statisticsSource": "raw/SC_10007001100000000.html",
+      "voteSource": "raw/TC_10007001100000000.html"
+    },
+    {
+      "town": "田中鎮",
+      "stations": 36,
+      "statistics": {
+        "registered_voters": 32804,
+        "ballots_cast": 21764,
+        "valid_votes": 21257,
+        "invalid_votes": 507
+      },
+      "candidateVotes": {
+        "mayor:10007:002": 10954,
+        "mayor:10007:001": 9015,
+        "mayor:10007:004": 1073,
+        "mayor:10007:003": 215
+      },
+      "statisticsSource": "raw/SC_10007001200000000.html",
+      "voteSource": "raw/TC_10007001200000000.html"
+    },
+    {
+      "town": "大村鄉",
+      "stations": 33,
+      "statistics": {
+        "registered_voters": 32851,
+        "ballots_cast": 22197,
+        "valid_votes": 21727,
+        "invalid_votes": 470
+      },
+      "candidateVotes": {
+        "mayor:10007:002": 11237,
+        "mayor:10007:001": 8371,
+        "mayor:10007:004": 1857,
+        "mayor:10007:003": 262
+      },
+      "statisticsSource": "raw/SC_10007001300000000.html",
+      "voteSource": "raw/TC_10007001300000000.html"
+    },
+    {
+      "town": "埔鹽鄉",
+      "stations": 31,
+      "statistics": {
+        "registered_voters": 26035,
+        "ballots_cast": 18174,
+        "valid_votes": 17526,
+        "invalid_votes": 648
+      },
+      "candidateVotes": {
+        "mayor:10007:002": 6921,
+        "mayor:10007:001": 8389,
+        "mayor:10007:004": 1721,
+        "mayor:10007:003": 495
+      },
+      "statisticsSource": "raw/SC_10007001400000000.html",
+      "voteSource": "raw/TC_10007001400000000.html"
+    },
+    {
+      "town": "埔心鄉",
+      "stations": 31,
+      "statistics": {
+        "registered_voters": 28513,
+        "ballots_cast": 19500,
+        "valid_votes": 18958,
+        "invalid_votes": 542
+      },
+      "candidateVotes": {
+        "mayor:10007:002": 9559,
+        "mayor:10007:001": 7527,
+        "mayor:10007:004": 1536,
+        "mayor:10007:003": 336
+      },
+      "statisticsSource": "raw/SC_10007001500000000.html",
+      "voteSource": "raw/TC_10007001500000000.html"
+    },
+    {
+      "town": "永靖鄉",
+      "stations": 34,
+      "statistics": {
+        "registered_voters": 29070,
+        "ballots_cast": 20615,
+        "valid_votes": 20167,
+        "invalid_votes": 448
+      },
+      "candidateVotes": {
+        "mayor:10007:002": 11183,
+        "mayor:10007:001": 7486,
+        "mayor:10007:004": 1300,
+        "mayor:10007:003": 198
+      },
+      "statisticsSource": "raw/SC_10007001600000000.html",
+      "voteSource": "raw/TC_10007001600000000.html"
+    },
+    {
+      "town": "社頭鄉",
+      "stations": 38,
+      "statistics": {
+        "registered_voters": 34370,
+        "ballots_cast": 23055,
+        "valid_votes": 22558,
+        "invalid_votes": 497
+      },
+      "candidateVotes": {
+        "mayor:10007:002": 10730,
+        "mayor:10007:001": 10537,
+        "mayor:10007:004": 1080,
+        "mayor:10007:003": 211
+      },
+      "statisticsSource": "raw/SC_10007001700000000.html",
+      "voteSource": "raw/TC_10007001700000000.html"
+    },
+    {
+      "town": "二水鄉",
+      "stations": 17,
+      "statistics": {
+        "registered_voters": 11742,
+        "ballots_cast": 8595,
+        "valid_votes": 8376,
+        "invalid_votes": 219
+      },
+      "candidateVotes": {
+        "mayor:10007:002": 4483,
+        "mayor:10007:001": 3422,
+        "mayor:10007:004": 374,
+        "mayor:10007:003": 97
+      },
+      "statisticsSource": "raw/SC_10007001800000000.html",
+      "voteSource": "raw/TC_10007001800000000.html"
+    },
+    {
+      "town": "北斗鎮",
+      "stations": 30,
+      "statistics": {
+        "registered_voters": 27244,
+        "ballots_cast": 17752,
+        "valid_votes": 17337,
+        "invalid_votes": 415
+      },
+      "candidateVotes": {
+        "mayor:10007:002": 8159,
+        "mayor:10007:001": 7558,
+        "mayor:10007:004": 1424,
+        "mayor:10007:003": 196
+      },
+      "statisticsSource": "raw/SC_10007001900000000.html",
+      "voteSource": "raw/TC_10007001900000000.html"
+    },
+    {
+      "town": "二林鎮",
+      "stations": 42,
+      "statistics": {
+        "registered_voters": 40014,
+        "ballots_cast": 25301,
+        "valid_votes": 24345,
+        "invalid_votes": 956
+      },
+      "candidateVotes": {
+        "mayor:10007:002": 11087,
+        "mayor:10007:001": 10588,
+        "mayor:10007:004": 2284,
+        "mayor:10007:003": 386
+      },
+      "statisticsSource": "raw/SC_10007002000000000.html",
+      "voteSource": "raw/TC_10007002000000000.html"
+    },
+    {
+      "town": "田尾鄉",
+      "stations": 25,
+      "statistics": {
+        "registered_voters": 21628,
+        "ballots_cast": 14645,
+        "valid_votes": 14272,
+        "invalid_votes": 373
+      },
+      "candidateVotes": {
+        "mayor:10007:002": 7581,
+        "mayor:10007:001": 5550,
+        "mayor:10007:004": 992,
+        "mayor:10007:003": 149
+      },
+      "statisticsSource": "raw/SC_10007002100000000.html",
+      "voteSource": "raw/TC_10007002100000000.html"
+    },
+    {
+      "town": "埤頭鄉",
+      "stations": 27,
+      "statistics": {
+        "registered_voters": 23897,
+        "ballots_cast": 15971,
+        "valid_votes": 15426,
+        "invalid_votes": 545
+      },
+      "candidateVotes": {
+        "mayor:10007:002": 7106,
+        "mayor:10007:001": 6913,
+        "mayor:10007:004": 1189,
+        "mayor:10007:003": 218
+      },
+      "statisticsSource": "raw/SC_10007002200000000.html",
+      "voteSource": "raw/TC_10007002200000000.html"
+    },
+    {
+      "town": "芳苑鄉",
+      "stations": 34,
+      "statistics": {
+        "registered_voters": 26062,
+        "ballots_cast": 17292,
+        "valid_votes": 16486,
+        "invalid_votes": 806
+      },
+      "candidateVotes": {
+        "mayor:10007:002": 7712,
+        "mayor:10007:001": 6947,
+        "mayor:10007:004": 1574,
+        "mayor:10007:003": 253
+      },
+      "statisticsSource": "raw/SC_10007002300000000.html",
+      "voteSource": "raw/TC_10007002300000000.html"
+    },
+    {
+      "town": "大城鄉",
+      "stations": 17,
+      "statistics": {
+        "registered_voters": 12626,
+        "ballots_cast": 8733,
+        "valid_votes": 8270,
+        "invalid_votes": 463
+      },
+      "candidateVotes": {
+        "mayor:10007:002": 3747,
+        "mayor:10007:001": 3848,
+        "mayor:10007:004": 539,
+        "mayor:10007:003": 136
+      },
+      "statisticsSource": "raw/SC_10007002400000000.html",
+      "voteSource": "raw/TC_10007002400000000.html"
+    },
+    {
+      "town": "竹塘鄉",
+      "stations": 16,
+      "statistics": {
+        "registered_voters": 11519,
+        "ballots_cast": 8211,
+        "valid_votes": 7907,
+        "invalid_votes": 304
+      },
+      "candidateVotes": {
+        "mayor:10007:002": 4002,
+        "mayor:10007:001": 3174,
+        "mayor:10007:004": 636,
+        "mayor:10007:003": 95
+      },
+      "statisticsSource": "raw/SC_10007002500000000.html",
+      "voteSource": "raw/TC_10007002500000000.html"
+    },
+    {
+      "town": "溪州鄉",
+      "stations": 29,
+      "statistics": {
+        "registered_voters": 23503,
+        "ballots_cast": 15522,
+        "valid_votes": 14948,
+        "invalid_votes": 574
+      },
+      "candidateVotes": {
+        "mayor:10007:002": 7886,
+        "mayor:10007:001": 5708,
+        "mayor:10007:004": 1168,
+        "mayor:10007:003": 186
+      },
+      "statisticsSource": "raw/SC_10007002600000000.html",
+      "voteSource": "raw/TC_10007002600000000.html"
+    }
+  ],
+  "mainFieldsMatched": 216,
+  "taiwanVotesMatchedCandidateCells": 2364,
+  "countyStatisticsSource": "raw/SC_10007000000000000.html",
+  "countyCandidateSource": "raw/TC_10007000000000000.html",
+  "parentHistorySha256": "266ed0bbbfe63f0d81b33d59ad91ffefae49329f8aec29e4228be538c00a73f6",
+  "referenceMapMatches": 591,
+  "referenceMapSha256": "13ec19211114be95debad6134a309720ced61af9a7d651ad37a956156fc8ad8e",
+  "officialWinner": {
+    "name": "陳素月",
+    "votes": 300929,
+    "pdfPage": 2
+  },
+  "boundaryStatus": "reference map IDs only; no election-date geometry asserted"
+}

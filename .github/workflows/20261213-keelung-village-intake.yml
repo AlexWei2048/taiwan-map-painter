@@ -1,4 +1,4 @@
-name: Replay Keelung original precinct records and regenerate village audit
+name: Replay Keelung original precinct records and regenerate village audit (latest main)
 on:
   push:
     branches: [chat/village-keelung-mayor-council-20261213]
@@ -77,5 +77,5 @@ jobs:
           git add reports/village-completeness.json reports/village-completeness.md reports/village-evaluation.json reports/village-backfill-queue.json reports/village-by-election-queue.json
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m 'data: archive Keelung original evidence and regenerate village audit'
+          git diff --cached --quiet || git commit -m 'data: archive Keelung original evidence and regenerate village audit'
           git push origin HEAD:chat/village-keelung-mayor-council-20261213

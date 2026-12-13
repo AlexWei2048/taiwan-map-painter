@@ -1,0 +1,351 @@
+{
+  "metrics": {
+    "stationRecords": 492,
+    "villageRecords": 193,
+    "stationCandidateCells": 1476,
+    "villageCandidateCells": 579,
+    "stationStatisticsCells": 1968,
+    "villageStatisticsCells": 772,
+    "projectMainFieldsMatched": 98
+  },
+  "checks": [
+    {
+      "town": "竹北市",
+      "villageCount": 31,
+      "stations": 145,
+      "statistics": {
+        "registered_voters": 164038,
+        "ballots_cast": 107293,
+        "valid_votes": 105142,
+        "invalid_votes": 2151
+      },
+      "candidateVotes": {
+        "mayor:10004:002": 69987,
+        "mayor:10004:001": 32677,
+        "mayor:10004:003": 2478
+      },
+      "statisticsSource": "SC_10004000100000000.html",
+      "votesSource": "TC_10004000100000000.html",
+      "mainFieldsMatched": 7
+    },
+    {
+      "town": "竹東鎮",
+      "villageCount": 25,
+      "stations": 82,
+      "statistics": {
+        "registered_voters": 80423,
+        "ballots_cast": 48882,
+        "valid_votes": 47931,
+        "invalid_votes": 951
+      },
+      "candidateVotes": {
+        "mayor:10004:002": 26081,
+        "mayor:10004:001": 20831,
+        "mayor:10004:003": 1019
+      },
+      "statisticsSource": "SC_10004000200000000.html",
+      "votesSource": "TC_10004000200000000.html",
+      "mainFieldsMatched": 7
+    },
+    {
+      "town": "新埔鎮",
+      "villageCount": 19,
+      "stations": 34,
+      "statistics": {
+        "registered_voters": 29372,
+        "ballots_cast": 19762,
+        "valid_votes": 19399,
+        "invalid_votes": 363
+      },
+      "candidateVotes": {
+        "mayor:10004:002": 10792,
+        "mayor:10004:001": 8023,
+        "mayor:10004:003": 584
+      },
+      "statisticsSource": "SC_10004000300000000.html",
+      "votesSource": "TC_10004000300000000.html",
+      "mainFieldsMatched": 7
+    },
+    {
+      "town": "關西鎮",
+      "villageCount": 21,
+      "stations": 27,
+      "statistics": {
+        "registered_voters": 23470,
+        "ballots_cast": 16292,
+        "valid_votes": 15941,
+        "invalid_votes": 351
+      },
+      "candidateVotes": {
+        "mayor:10004:002": 8061,
+        "mayor:10004:001": 7600,
+        "mayor:10004:003": 280
+      },
+      "statisticsSource": "SC_10004000400000000.html",
+      "votesSource": "TC_10004000400000000.html",
+      "mainFieldsMatched": 7
+    },
+    {
+      "town": "湖口鄉",
+      "villageCount": 20,
+      "stations": 63,
+      "statistics": {
+        "registered_voters": 69631,
+        "ballots_cast": 42970,
+        "valid_votes": 42090,
+        "invalid_votes": 880
+      },
+      "candidateVotes": {
+        "mayor:10004:002": 21660,
+        "mayor:10004:001": 19501,
+        "mayor:10004:003": 929
+      },
+      "statisticsSource": "SC_10004000500000000.html",
+      "votesSource": "TC_10004000500000000.html",
+      "mainFieldsMatched": 7
+    },
+    {
+      "town": "新豐鄉",
+      "villageCount": 18,
+      "stations": 48,
+      "statistics": {
+        "registered_voters": 48817,
+        "ballots_cast": 30866,
+        "valid_votes": 30217,
+        "invalid_votes": 649
+      },
+      "candidateVotes": {
+        "mayor:10004:002": 16493,
+        "mayor:10004:001": 13020,
+        "mayor:10004:003": 704
+      },
+      "statisticsSource": "SC_10004000600000000.html",
+      "votesSource": "TC_10004000600000000.html",
+      "mainFieldsMatched": 7
+    },
+    {
+      "town": "芎林鄉",
+      "villageCount": 12,
+      "stations": 20,
+      "statistics": {
+        "registered_voters": 17863,
+        "ballots_cast": 11807,
+        "valid_votes": 11565,
+        "invalid_votes": 242
+      },
+      "candidateVotes": {
+        "mayor:10004:002": 6145,
+        "mayor:10004:001": 5140,
+        "mayor:10004:003": 280
+      },
+      "statisticsSource": "SC_10004000700000000.html",
+      "votesSource": "TC_10004000700000000.html",
+      "mainFieldsMatched": 7
+    },
+    {
+      "town": "橫山鄉",
+      "villageCount": 11,
+      "stations": 17,
+      "statistics": {
+        "registered_voters": 10544,
+        "ballots_cast": 7613,
+        "valid_votes": 7398,
+        "invalid_votes": 215
+      },
+      "candidateVotes": {
+        "mayor:10004:002": 3534,
+        "mayor:10004:001": 3660,
+        "mayor:10004:003": 204
+      },
+      "statisticsSource": "SC_10004000800000000.html",
+      "votesSource": "TC_10004000800000000.html",
+      "mainFieldsMatched": 7
+    },
+    {
+      "town": "北埔鄉",
+      "villageCount": 9,
+      "stations": 11,
+      "statistics": {
+        "registered_voters": 7301,
+        "ballots_cast": 5198,
+        "valid_votes": 5084,
+        "invalid_votes": 114
+      },
+      "candidateVotes": {
+        "mayor:10004:002": 2567,
+        "mayor:10004:001": 2427,
+        "mayor:10004:003": 90
+      },
+      "statisticsSource": "SC_10004000900000000.html",
+      "votesSource": "TC_10004000900000000.html",
+      "mainFieldsMatched": 7
+    },
+    {
+      "town": "寶山鄉",
+      "villageCount": 10,
+      "stations": 15,
+      "statistics": {
+        "registered_voters": 12948,
+        "ballots_cast": 8173,
+        "valid_votes": 7960,
+        "invalid_votes": 213
+      },
+      "candidateVotes": {
+        "mayor:10004:002": 3955,
+        "mayor:10004:001": 3832,
+        "mayor:10004:003": 173
+      },
+      "statisticsSource": "SC_10004001000000000.html",
+      "votesSource": "TC_10004001000000000.html",
+      "mainFieldsMatched": 7
+    },
+    {
+      "town": "峨眉鄉",
+      "villageCount": 6,
+      "stations": 9,
+      "statistics": {
+        "registered_voters": 4488,
+        "ballots_cast": 3324,
+        "valid_votes": 3257,
+        "invalid_votes": 67
+      },
+      "candidateVotes": {
+        "mayor:10004:002": 1823,
+        "mayor:10004:001": 1392,
+        "mayor:10004:003": 42
+      },
+      "statisticsSource": "SC_10004001100000000.html",
+      "votesSource": "TC_10004001100000000.html",
+      "mainFieldsMatched": 7
+    },
+    {
+      "town": "尖石鄉",
+      "villageCount": 7,
+      "stations": 15,
+      "statistics": {
+        "registered_voters": 7309,
+        "ballots_cast": 5432,
+        "valid_votes": 5308,
+        "invalid_votes": 124
+      },
+      "candidateVotes": {
+        "mayor:10004:002": 2178,
+        "mayor:10004:001": 3061,
+        "mayor:10004:003": 69
+      },
+      "statisticsSource": "SC_10004001200000000.html",
+      "votesSource": "TC_10004001200000000.html",
+      "mainFieldsMatched": 7
+    },
+    {
+      "town": "五峰鄉",
+      "villageCount": 4,
+      "stations": 6,
+      "statistics": {
+        "registered_voters": 3704,
+        "ballots_cast": 2823,
+        "valid_votes": 2765,
+        "invalid_votes": 58
+      },
+      "candidateVotes": {
+        "mayor:10004:002": 1108,
+        "mayor:10004:001": 1621,
+        "mayor:10004:003": 36
+      },
+      "statisticsSource": "SC_10004001300000000.html",
+      "votesSource": "TC_10004001300000000.html",
+      "mainFieldsMatched": 7
+    }
+  ],
+  "countyStatistics": {
+    "registered_voters": 479908,
+    "ballots_cast": 310435,
+    "valid_votes": 304057,
+    "invalid_votes": 6378
+  },
+  "countyCandidateVotes": {
+    "mayor:10004:002": 174384,
+    "mayor:10004:001": 122785,
+    "mayor:10004:003": 6888
+  },
+  "candidateSource": "TC_10004000000000000.html",
+  "candidateRaw": {
+    "1": {
+      "rawName": "鄭朝方",
+      "gender": "男",
+      "votes": 174384,
+      "recommendation": "民主進步黨"
+    },
+    "2": {
+      "rawName": "徐欣瑩",
+      "gender": "女",
+      "votes": 122785,
+      "recommendation": "中國國民黨"
+    },
+    "3": {
+      "rawName": "朱定瑀",
+      "gender": "男",
+      "votes": 6888,
+      "recommendation": "無黨籍及未經政黨推薦"
+    }
+  },
+  "neighborNumberRepeats": [
+    {
+      "townCecId": "020",
+      "villageCecId": "019",
+      "village": "二重里",
+      "neighbor": 5,
+      "stations": [
+        "0210",
+        "0211"
+      ]
+    },
+    {
+      "townCecId": "020",
+      "villageCecId": "019",
+      "village": "二重里",
+      "neighbor": 12,
+      "stations": [
+        "0212",
+        "0213",
+        "0214"
+      ]
+    },
+    {
+      "townCecId": "020",
+      "villageCecId": "019",
+      "village": "二重里",
+      "neighbor": 15,
+      "stations": [
+        "0216",
+        "0218",
+        "0219"
+      ]
+    },
+    {
+      "townCecId": "020",
+      "villageCecId": "019",
+      "village": "二重里",
+      "neighbor": 16,
+      "stations": [
+        "0217",
+        "0219"
+      ]
+    }
+  ],
+  "bulletinMoreSpecificScopeStations": [
+    "0210",
+    "0211",
+    "0212",
+    "0213",
+    "0214",
+    "0216",
+    "0217",
+    "0218",
+    "0219"
+  ],
+  "standaloneDirectoryOmissions": [],
+  "referenceMapMatches": 193,
+  "taiwanvotesCandidateCellsMatched": 579,
+  "verification": "CEC arithmetic and project totals plus CEC-derived TaiwanVotes village candidate counts. No independent three-source reconciliation; reference map IDs only, not election-date boundary"
+}

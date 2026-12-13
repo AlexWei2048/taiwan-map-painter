@@ -1,0 +1,115 @@
+{
+  "metrics": {
+    "stationRecords": 359,
+    "villageRecords": 122,
+    "stationCandidateCells": 1077,
+    "villageCandidateCells": 366,
+    "stationStatisticsCells": 1436,
+    "villageStatisticsCells": 488,
+    "projectMainFieldsMatched": 28
+  },
+  "checks": [
+    {
+      "town": "東區",
+      "villageCount": 53,
+      "stations": 169,
+      "statistics": {
+        "registered_voters": 169168,
+        "ballots_cast": 105791,
+        "valid_votes": 104698,
+        "invalid_votes": 1093
+      },
+      "candidateVotes": {
+        "mayor:10018:002": 61419,
+        "mayor:10018:003": 3114,
+        "mayor:10018:001": 40165
+      },
+      "statisticsSource": "SC_10018000100000000.html",
+      "votesSource": "TC_10018000100000000.html",
+      "mainFieldsMatched": 7
+    },
+    {
+      "town": "北區",
+      "villageCount": 45,
+      "stations": 126,
+      "statistics": {
+        "registered_voters": 127200,
+        "ballots_cast": 79803,
+        "valid_votes": 78925,
+        "invalid_votes": 878
+      },
+      "candidateVotes": {
+        "mayor:10018:002": 44517,
+        "mayor:10018:003": 2211,
+        "mayor:10018:001": 32197
+      },
+      "statisticsSource": "SC_10018000200000000.html",
+      "votesSource": "TC_10018000200000000.html",
+      "mainFieldsMatched": 7
+    },
+    {
+      "town": "香山區",
+      "villageCount": 24,
+      "stations": 64,
+      "statistics": {
+        "registered_voters": 67270,
+        "ballots_cast": 41698,
+        "valid_votes": 41219,
+        "invalid_votes": 479
+      },
+      "candidateVotes": {
+        "mayor:10018:002": 23223,
+        "mayor:10018:003": 1097,
+        "mayor:10018:001": 16899
+      },
+      "statisticsSource": "SC_10018000300000000.html",
+      "votesSource": "TC_10018000300000000.html",
+      "mainFieldsMatched": 7
+    }
+  ],
+  "countyStatistics": {
+    "registered_voters": 363638,
+    "ballots_cast": 227292,
+    "valid_votes": 224842,
+    "invalid_votes": 2450
+  },
+  "countyCandidateVotes": {
+    "mayor:10018:002": 129159,
+    "mayor:10018:003": 6422,
+    "mayor:10018:001": 89261
+  },
+  "candidateSource": "TC_10018000000000000.html",
+  "candidateRaw": {
+    "1": {
+      "rawName": "高虹安",
+      "gender": "女",
+      "votes": 129159,
+      "recommendation": "無黨籍及未經政黨推薦"
+    },
+    "2": {
+      "rawName": "何志勇",
+      "gender": "男",
+      "votes": 6422,
+      "recommendation": "無黨籍及未經政黨推薦"
+    },
+    "3": {
+      "rawName": "莊競程",
+      "gender": "男",
+      "votes": 89261,
+      "recommendation": "民主進步黨"
+    }
+  },
+  "neighborOverlaps": [
+    {
+      "townCecId": "010",
+      "villageCecId": "042",
+      "village": "龍山里",
+      "neighbor": 5,
+      "stations": [
+        "0081",
+        "0082"
+      ]
+    }
+  ],
+  "verification": "CEC then arithmetic and project totals only, not an independent three-source reconciliation; geometry untested"
+}

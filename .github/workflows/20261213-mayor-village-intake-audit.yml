@@ -1,0 +1,57 @@
+name: Verify and regenerate 2026 mayor village intake audit
+on:
+  push:
+    branches: [chat/village-taoyuan-787-20261213]
+    paths:
+      - tests/village-research-2026-mayor-intake.test.cjs
+      - .github/workflows/20261213-mayor-village-intake-audit.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: village-mayor-intake-20261213
+  cancel-in-progress: false
+jobs:
+  audit:
+    if: github.ref == 'refs/heads/chat/village-taoyuan-787-20261213'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install lxml
+      - run: python scripts/verify_four_county_mayor_village_intake.py
+      - run: node --test tests/village-research-2026-mayor-intake.test.cjs tests/village-election-core.test.cjs
+      - run: node scripts/audit_village_elections.cjs
+      - run: node --test tests/village-evaluation.test.cjs
+      - name: Check actual audit and write generated reports to isolated branch only
+        run: |
+          node - <<'NODE'
+          const a=require('./reports/village-completeness.json');
+          if(a.errors.length)throw Error(JSON.stringify(a.errors));
+          const d=a.datasets.find(d=>d.dataset==='2026-mayor-regional');
+          if(!d||d.sourceUnits<4989||d.candidateVoteCells<15464)throw Error('Village intake absent from audit');
+          console.log(JSON.stringify({sourceUnits:d.sourceUnits,candidateVoteCells:d.candidateVoteCells,summary:a.summary}));
+          NODE
+          git add reports/research-handoffs/20261213-four-county-original-replay.json reports/village-completeness.json reports/village-completeness.md reports/village-evaluation.json reports/village-backfill-queue.json reports/village-by-election-queue.json
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'audit: regenerate village coverage after 2026 mayor intake'
+            git push origin HEAD:chat/village-taoyuan-787-20261213
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: mayor-village-intake-audit
+          path: |
+            reports/village-completeness.*
+            reports/village-evaluation.json
+            reports/village-backfill-queue.json
+            reports/village-by-election-queue.json
+          retention-days: 30

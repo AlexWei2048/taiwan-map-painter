@@ -512,6 +512,90 @@
           "expectedVillageCount": null
         },
         {
+          "code": "68000",
+          "name": "桃园市",
+          "file": "assets/village-elections/2026-mayor-regional/68000.json",
+          "units": 529,
+          "villages": 529,
+          "combined": 0,
+          "unresolved": 0,
+          "towns": 13,
+          "sourceDeclaredVillageCount": 529,
+          "expectedVillageCount": null
+        },
+        {
+          "code": "10020",
+          "name": "嘉义市",
+          "file": "assets/village-elections/2026-mayor-regional/10020.json",
+          "units": 84,
+          "villages": 84,
+          "combined": 0,
+          "unresolved": 0,
+          "towns": 2,
+          "sourceDeclaredVillageCount": null,
+          "expectedVillageCount": null
+        },
+        {
+          "code": "10018",
+          "name": "新竹市",
+          "file": "assets/village-elections/2026-mayor-regional/10018.json",
+          "units": 122,
+          "villages": 122,
+          "combined": 0,
+          "unresolved": 0,
+          "towns": 3,
+          "sourceDeclaredVillageCount": null,
+          "expectedVillageCount": null
+        },
+        {
+          "code": "10007",
+          "name": "彰化县",
+          "file": "assets/village-elections/2026-mayor-regional/10007.json",
+          "units": 591,
+          "villages": 591,
+          "combined": 0,
+          "unresolved": 0,
+          "towns": 26,
+          "sourceDeclaredVillageCount": null,
+          "expectedVillageCount": null
+        },
+        {
+          "code": "10004",
+          "name": "新竹县",
+          "file": "assets/village-elections/2026-mayor-regional/10004.json",
+          "units": 193,
+          "villages": 193,
+          "combined": 0,
+          "unresolved": 0,
+          "towns": 13,
+          "sourceDeclaredVillageCount": null,
+          "expectedVillageCount": null
+        },
+        {
+          "code": "10010",
+          "name": "嘉义县",
+          "file": "assets/village-elections/2026-mayor-regional/10010.json",
+          "units": 358,
+          "villages": 358,
+          "combined": 0,
+          "unresolved": 0,
+          "towns": 18,
+          "sourceDeclaredVillageCount": null,
+          "expectedVillageCount": null
+        },
+        {
+          "code": "10008",
+          "name": "南投县",
+          "file": "assets/village-elections/2026-mayor-regional/10008.json",
+          "units": 263,
+          "villages": 263,
+          "combined": 0,
+          "unresolved": 0,
+          "towns": 13,
+          "sourceDeclaredVillageCount": null,
+          "expectedVillageCount": null
+        },
+        {
           "code": "10017",
           "name": "基隆市",
           "file": "assets/village-elections/2026-mayor-regional/10017.json",
@@ -524,9 +608,9 @@
           "expectedVillageCount": null
         }
       ],
-      "unitCount": 3006,
-      "candidateVoteCells": 9906,
-      "parentChecks": 1294,
+      "unitCount": 5146,
+      "candidateVoteCells": 15935,
+      "parentChecks": 1945,
       "boundaryVersion": null,
       "verification": "source_and_parent_reconciled",
       "independentVerification": "pending",
@@ -535,7 +619,7 @@
       "coverage": {
         "status": "partial",
         "expectedCounties": 22,
-        "includedCounties": 11
+        "includedCounties": 18
       },
       "sourceFiles": [
         {
@@ -638,6 +722,190 @@
           "delivery": "official_original",
           "access": "record",
           "url": "https://vote.cec.gov.tw/2026-local/zh-TW/indexP.html"
+        },
+        {
+          "id": "787:raw/scope.json",
+          "url": "https://info.cec.gov.tw/vote2026/static/json/tbox/68000/0168000.json",
+          "sha256": "a3725ae70422813f3443323fd7b37408fb96286414d8943f0561363a094d04a4",
+          "file": "sources/history-expansion/research/2026-taoyuan-mayor-village-returns/official-scope-and-original-village-csv.tar.gz",
+          "archiveMember": "raw/scope.json",
+          "locator": "raw/scope.json",
+          "access": "record",
+          "delivery": "official_original"
+        },
+        {
+          "id": "787:raw/deptLi.json",
+          "url": "https://info.cec.gov.tw/vote2026/static/json/dist/68000_deptLi.json",
+          "sha256": "4ce53b32b23abd2656ccb912249d2b6c0eb9ba8fb7a725987ae533d83ceb39d3",
+          "file": "sources/history-expansion/research/2026-taoyuan-mayor-village-returns/official-scope-and-original-village-csv.tar.gz",
+          "archiveMember": "raw/deptLi.json",
+          "locator": "raw/deptLi.json",
+          "access": "record",
+          "delivery": "official_original"
+        },
+        {
+          "id": "787:raw/tv.csv",
+          "url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E9%95%B7_2026_%E6%A1%83%E5%9C%92%E5%B8%82.csv",
+          "sha256": "e2905373bead5fe24933eb8c3fb320b80d1638de33ca0e1d470d7e9dd3f4239a",
+          "file": "sources/history-expansion/research/2026-taoyuan-mayor-village-returns/official-scope-and-original-village-csv.tar.gz",
+          "archiveMember": "raw/tv.csv",
+          "locator": "raw/tv.csv",
+          "access": "record",
+          "delivery": "public_cec_data_distribution"
+        },
+        {
+          "id": "787:notice.pdf",
+          "url": "https://web.cec.gov.tw/api/file/e8853648-65b8-44e7-b397-085fb3f23c5c.pdf",
+          "sha256": "3b7fa307bd810690c61a0a70264835c7b13485889d1a3971c68c7f63b8ee2736",
+          "file": "sources/history-expansion/research/2026-taoyuan-mayor-village-returns/official-scope-and-original-village-csv.tar.gz",
+          "archiveMember": "notice.pdf",
+          "locator": "notice.pdf",
+          "access": "record",
+          "delivery": "official_original"
+        },
+        {
+          "id": "787:amend1.pdf",
+          "url": "https://web.cec.gov.tw/api/file/234a7bea-2308-43f5-a974-ae57481a0c5b.pdf",
+          "sha256": "6b8ddd5b9bf88afe7cbce2d1069404d2d6f5cc9f0c6521f1007bb7332f8cb9bd",
+          "file": "sources/history-expansion/research/2026-taoyuan-mayor-village-returns/official-scope-and-original-village-csv.tar.gz",
+          "archiveMember": "amend1.pdf",
+          "locator": "amend1.pdf",
+          "access": "record",
+          "delivery": "official_original"
+        },
+        {
+          "id": "787:amend2.pdf",
+          "url": "https://web.cec.gov.tw/api/file/9c4168ec-ee2f-48b6-b52a-409004cb4b30.pdf",
+          "sha256": "b1da9d109c154dfd03c711b1c110619dab499e023739896c6a61989c99668fd5",
+          "file": "sources/history-expansion/research/2026-taoyuan-mayor-village-returns/official-scope-and-original-village-csv.tar.gz",
+          "archiveMember": "amend2.pdf",
+          "locator": "amend2.pdf",
+          "access": "record",
+          "delivery": "official_original"
+        },
+        {
+          "id": "787:amend3.pdf",
+          "url": "https://web.cec.gov.tw/api/file/e7b89958-400a-476a-895d-d0617467928c.pdf",
+          "sha256": "fe807645de0f543c1421507d0755f3ea4fe55ec7314ef9211ef26b5d8f0f69be",
+          "file": "sources/history-expansion/research/2026-taoyuan-mayor-village-returns/official-scope-and-original-village-csv.tar.gz",
+          "archiveMember": "amend3.pdf",
+          "locator": "amend3.pdf",
+          "access": "record",
+          "delivery": "official_original"
+        },
+        {
+          "id": "787:winners.pdf",
+          "url": "https://web.cec.gov.tw/api/file/75e342d7-567e-48b9-bf11-bf9bf690df09.pdf",
+          "sha256": "0200a50191f8d473a620b4d0122251b0bd6d7ca826f61df3ef5bb4a2c7e87794",
+          "file": "sources/history-expansion/research/2026-taoyuan-mayor-village-returns/official-scope-and-original-village-csv.tar.gz",
+          "archiveMember": "winners.pdf",
+          "locator": "winners.pdf",
+          "access": "record",
+          "delivery": "official_original"
+        },
+        {
+          "id": "787:station-statistics",
+          "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/68000000000000000.html",
+          "file": "sources/history-expansion/research/2026-taoyuan-mayor-village-returns/station-statistics.json.gz",
+          "locator": "逐所统计转录，原网页索引 official-page-index.json.gz",
+          "delivery": "official_original_transcription",
+          "access": "record"
+        },
+        {
+          "id": "763",
+          "url": "https://vote.cec.gov.tw/2026-local/zh-TW/indexP.html",
+          "file": "sources/history-expansion/research/2026-chiayi-city-mayor-village-returns/station-returns.json.gz",
+          "locator": "逐所候选票和统计转录；各记录保留原网页、行及当届辖里证据定位；原档见同目录",
+          "delivery": "official_original_transcription",
+          "access": "record"
+        },
+        {
+          "id": "763:scope",
+          "url": "https://info.cec.gov.tw/vote2026/static/json/tbox/10020/0110020.json",
+          "file": "sources/history-expansion/research/2026-chiayi-city-mayor-village-returns/0110020.json",
+          "locator": "当届一般选民明确辖里JSON；主Chat逐所独立复核",
+          "delivery": "official_original",
+          "access": "record"
+        },
+        {
+          "id": "759",
+          "url": "https://vote.cec.gov.tw/2026-local/zh-TW/indexP.html",
+          "file": "sources/history-expansion/research/2026-hsinchu-city-mayor-village-returns/station-returns.json.gz",
+          "locator": "逐所候选票和统计转录；各记录保留原网页、行及当届辖里证据定位；原档见同目录",
+          "delivery": "official_original_transcription",
+          "access": "record"
+        },
+        {
+          "id": "759:scope",
+          "url": "https://info.cec.gov.tw/vote2026/static/json/tbox/10018/0110018.json",
+          "file": "sources/history-expansion/research/2026-hsinchu-city-mayor-village-returns/0110018.json",
+          "locator": "当届一般选民明确辖里JSON；主Chat逐所独立复核",
+          "delivery": "official_original",
+          "access": "record"
+        },
+        {
+          "id": "779",
+          "url": "https://vote.cec.gov.tw/2026-local/zh-TW/indexP.html",
+          "file": "sources/history-expansion/research/2026-changhua-county-magistrate-village-returns/station-returns.json.gz",
+          "locator": "逐所候选票及统计转录，原表定位见逐所记录，原件指纹见来源清单",
+          "delivery": "official_original_transcription",
+          "access": "record"
+        },
+        {
+          "id": "779:scope",
+          "url": "https://web.cec.gov.tw/api/file/91dd5ae1-e7c1-4d12-9745-8e8682b110fe.ods",
+          "file": "sources/history-expansion/research/2026-changhua-county-magistrate-village-returns/village-returns.json.gz",
+          "locator": "当届一般选民明确辖里；原始档案及定位见研究包",
+          "delivery": "official_original_transcription",
+          "access": "record"
+        },
+        {
+          "id": "773",
+          "url": "https://vote.cec.gov.tw/2026-local/zh-TW/indexP.html",
+          "file": "sources/history-expansion/research/2026-hsinchu-county-magistrate-village-returns/station-returns.json.gz",
+          "locator": "逐所候选票及统计转录，原表定位见逐所记录，原件指纹见来源清单",
+          "delivery": "official_original_transcription",
+          "access": "record"
+        },
+        {
+          "id": "773:scope",
+          "url": "https://info.cec.gov.tw/vote2026/static/json/tbox/10004/0110004.json",
+          "file": "sources/history-expansion/research/2026-hsinchu-county-magistrate-village-returns/village-returns.json.gz",
+          "locator": "当届一般选民明确辖里；原始档案及定位见研究包",
+          "delivery": "official_original_transcription",
+          "access": "record"
+        },
+        {
+          "id": "769",
+          "url": "https://vote.cec.gov.tw/2026-local/zh-TW/indexP.html",
+          "file": "sources/history-expansion/research/2026-chiayi-county-magistrate-village-returns/station-returns.json.gz",
+          "locator": "逐所候选票及统计转录，原表定位见逐所记录，原件指纹见来源清单",
+          "delivery": "official_original_transcription",
+          "access": "record"
+        },
+        {
+          "id": "769:scope",
+          "url": "https://info.cec.gov.tw/vote2026/static/json/tbox/10010/0110010.json",
+          "file": "sources/history-expansion/research/2026-chiayi-county-magistrate-village-returns/village-returns.json.gz",
+          "locator": "当届一般选民明确辖里；原始档案及定位见研究包",
+          "delivery": "official_original_transcription",
+          "access": "record"
+        },
+        {
+          "id": "765",
+          "url": "https://vote.cec.gov.tw/2026-local/zh-TW/indexP.html",
+          "file": "sources/history-expansion/research/2026-nantou-magistrate-village-returns/station-returns.json.gz",
+          "locator": "逐所候选票及统计转录，原表定位见逐所记录，原件指纹见来源清单",
+          "delivery": "official_original_transcription",
+          "access": "record"
+        },
+        {
+          "id": "765:scope",
+          "url": "https://info.cec.gov.tw/vote2026/static/json/tbox/10008/0110008.json",
+          "file": "sources/history-expansion/research/2026-nantou-magistrate-village-returns/village-returns.json.gz",
+          "locator": "当届一般选民明确辖里；原始档案及定位见研究包",
+          "delivery": "official_original_transcription",
+          "access": "record"
         },
         {
           "id": "keelung-two-ballots-20261213-mayor",

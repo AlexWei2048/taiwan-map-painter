@@ -1,0 +1,58 @@
+{
+  "taiwanvotes": {
+    "url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E9%95%B7_2026_%E5%98%89%E7%BE%A9%E7%B8%A3.csv?v=20261204022701",
+    "sha256": "f26470f3cb6323776679b442ad479fbccc087a15d7bcc314faf33bf20461640e",
+    "candidateVotesByNumber": {
+      "1": 117743,
+      "2": 149040
+    },
+    "role": "CEC-derived village candidate counts, not independent original counting or a statistics source",
+    "license": "CC BY 4.0 for TaiwanVotes formatting; CEC data under Open Government Data License v1.0",
+    "credit": "視覺化速查選舉資料庫（taiwanvotes.tw），整理自中央選舉委員會「選舉資料庫（含選舉區資料）」",
+    "downloadIndex": "https://taiwanvotes.tw/download/"
+  },
+  "nccu": {
+    "url": "https://vote.nccu.edu.tw/cec/ceclist.asp",
+    "sha256": "b714948748cbb8d7891b8aa0e784d2225cf3d696e9c1d594733775e37db35ccd",
+    "state": "no_record",
+    "scope": "public published catalog, county/city executive tables through 2022; no 2026 item observed"
+  },
+  "scopeNotice": {
+    "url": "https://web.cec.gov.tw/api/file/ff9ee718-06fc-453c-b627-55b47fd60918.pdf",
+    "sha256": "2e650162c5aba9f656628506649b4fd9bd321606a092c5a7af1d355b8abbe3bb",
+    "landing": "https://web.cec.gov.tw/cycec/article/63845",
+    "title": "115年地方公職人員選舉—嘉義縣各鄉（鎮、市）投開票所設置地點一覽表",
+    "document": "嘉縣選一字第11531501221號",
+    "pageCount": 27
+  },
+  "scopeNoticeSigned": {
+    "url": "https://web.cec.gov.tw/api/file/88fbe256-4ae9-4539-bcb2-396ebdbeb47b.pdf",
+    "sha256": "4029466ef9950becad77cd4398e4b1c064d958ba78d60f29b8405ceac0092d22",
+    "page": 1
+  },
+  "officialWinner": {
+    "url": "https://web.cec.gov.tw/api/file/75e342d7-567e-48b9-bf11-bf9bf690df09.pdf",
+    "sha256": "0200a50191f8d473a620b4d0122251b0bd6d7ca826f61df3ef5bb4a2c7e87794",
+    "document": "中選務字第1153150417號",
+    "date": "2026-12-04",
+    "page": 2,
+    "name": "蔡易餘",
+    "votes": 149040,
+    "party": "民主進步黨",
+    "gender": "男"
+  },
+  "reference": {
+    "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/08207e7dad862cd39f1d7fdfa4b82b3429a114d5/assets/map-villages-current-2.json",
+    "sha256": "a4dcfb4f902d28c75d84026a07b53e77735e7f284f31e68ce7aa995a57c6cda4",
+    "date": "2026-11-26",
+    "role": "reference only: no boundary or inter-year identity certification"
+  },
+  "parent": {
+    "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/08207e7dad862cd39f1d7fdfa4b82b3429a114d5/assets/history-2026.json",
+    "sha256": "266ed0bbbfe63f0d81b33d59ad91ffefae49329f8aec29e4228be538c00a73f6",
+    "role": "parent reconciliation, not independent original"
+  },
+  "taskId": "village-scope:mayor:2026:嘉义县",
+  "electionDate": "2026-11-28",
+  "captureDateTaipei": "2026-12-13"
+}
