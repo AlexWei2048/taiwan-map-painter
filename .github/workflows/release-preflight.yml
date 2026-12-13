@@ -7,6 +7,9 @@ on:
       - 'scripts/audit_release_workflows.py'
       - 'reports/release-preparation-request.json'
   workflow_dispatch:
+concurrency:
+  group: release-preflight-${{ github.ref }}
+  cancel-in-progress: true
 permissions:
   contents: read
 jobs:
@@ -15,9 +18,12 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
-      - run: python3 scripts/audit_release_workflows.py
+      - run: python3 scripts/audit_release_workflows.py --strict
       - run: python3 tests/test_release_pipeline.py
-      - run: bash -n scripts/prepare_release_reports.sh scripts/push_release_branch.sh
+      - run: bash -n scripts/prepare_release_reports.sh && bash -n scripts/push_release_branch.sh
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
       - name: Check migrated workflow YAML syntax
         run: |
           python3 -m pip install --quiet pyyaml

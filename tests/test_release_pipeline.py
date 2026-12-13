@@ -26,7 +26,8 @@ class ReleaseTests(unittest.TestCase):
         self.assertFalse(m.public('sources/history-expansion/research/raw.tar.gz'))
         with patch.object(m.urllib.request,'urlopen',return_value=io.BytesIO(b'good')):
             self.assertIsNone(m.verify(('index.html',hashlib.sha256(b'good').hexdigest()),'test',1))
-            self.assertIsNotNone(m.verify(('index.html',hashlib.sha256(b'bad').hexdigest()),'test',1))
+        with patch.object(m.urllib.request,'urlopen',return_value=io.BytesIO(b'good')):
+            self.assertEqual(m.verify(('index.html',hashlib.sha256(b'bad').hexdigest()),'test',1),('index.html','sha256 mismatch'))
         with patch.object(m.urllib.request,'urlopen',side_effect=OSError('unavailable')):
             self.assertIsNotNone(m.verify(('index.html','invalid'),'test',1))
     def test_required_gate_names_and_full_suite(self):
