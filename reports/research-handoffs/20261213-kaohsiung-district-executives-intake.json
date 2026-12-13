@@ -1,0 +1,37 @@
+{
+  "base": "6ed5ae4e350cc8154a275ffd0fd78c9d148b1b0a",
+  "sourceCommits": {
+    "districtExecutive": "c642bf84fd18cea69ce7e3a807ac84bf04b8b8a0",
+    "scope": "51ffee99ec64ae2abc3a190599244f2d5b7c4c81"
+  },
+  "state": "formal_shard_prepared_pending_raw_replay_and_ci",
+  "checks": {
+    "units": 15,
+    "stationMappings": 15,
+    "candidateVoteCells": 39,
+    "statisticsFields": 60,
+    "parentChecks": 18,
+    "referenceMatches": 15,
+    "exactBoundaries": 0
+  },
+  "nameCorrection": {
+    "candidateId": "township:64000:64000360:001",
+    "original": "骆章志",
+    "corrected": "骆韦志",
+    "official": "駱韋志",
+    "evidence": [
+      "2026 candidate registration summary project file, 115/09/07, 高雄市茂林區",
+      "existing candidate_name_official",
+      "research PR #805 official precinct candidate pages"
+    ],
+    "state": "formal parent patch pending isolated CI replay"
+  },
+  "remaining": [
+    "归档原件复放",
+    "签章当选附件",
+    "独立三源",
+    "官方行政区划代码",
+    "准确当届边界",
+    "跨年可比性"
+  ]
+}

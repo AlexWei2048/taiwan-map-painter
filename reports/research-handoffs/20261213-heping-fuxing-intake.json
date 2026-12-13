@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-13",
+  "base": "6ed5ae4e350cc8154a275ffd0fd78c9d148b1b0a",
+  "batches": [
+    {
+      "pr": 795,
+      "head": "59f25962f85fcd9e742851956ed2928cbdccd75c",
+      "county": "台中市",
+      "town": "和平区",
+      "contestId": "township:66000:66000290",
+      "units": 8,
+      "voteCells": 40,
+      "stats": 32,
+      "stations": 17,
+      "stationVoteCells": 85,
+      "stationStats": 68,
+      "parentChecks": 9,
+      "statistics": {
+        "registered_voters": 8955,
+        "ballots_cast": 6463,
+        "valid_votes": 6279,
+        "invalid_votes": 184
+      },
+      "referenceMatches": 8,
+      "exactBoundaryIncrement": 0
+    },
+    {
+      "pr": 791,
+      "head": "19303ed2780c264b71b325ae5839944b920ba097",
+      "county": "桃园市",
+      "town": "复兴区",
+      "contestId": "township:68000:68000130",
+      "units": 10,
+      "voteCells": 10,
+      "stats": 40,
+      "stations": 11,
+      "stationVoteCells": 11,
+      "stationStats": 44,
+      "parentChecks": 5,
+      "statistics": {
+        "registered_voters": 10505,
+        "ballots_cast": 7144,
+        "valid_votes": 6571,
+        "invalid_votes": 573
+      },
+      "referenceMatches": 10,
+      "exactBoundaryIncrement": 0
+    }
+  ],
+  "policy": "Independent structured station-to-village and current parent totals check; reference IDs not election-day exact boundaries. Raw archive replay and generated audit pending; no deployment.",
+  "state": "formal_shards_pending_original_replay_and_ci"
+}

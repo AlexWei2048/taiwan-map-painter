@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "state": "staged_candidate_only_audits_not_regenerated",
+  "baseReleasePR": 866,
+  "baseReleaseHead": "3e189f9201bb88cb8fe34033e4e49f0e3c235b71",
+  "sourcePR": 800,
+  "sourceHead": "58d279d065857698220a717c024b7ff316fc77e0",
+  "sourceReplayCommit": "848166caff23148e88574d662e143b9682751b49",
+  "sourceFullCI": 49089759934,
+  "added": {
+    "units": 1731,
+    "candidateVoteCells": 7211,
+    "stationMappings": 5333,
+    "statisticsFields": 6924,
+    "parentChecks": 644,
+    "exactBoundaries": 0
+  },
+  "combinedMayor": {
+    "counties": 21,
+    "expectedCounties": 22,
+    "units": 6877,
+    "candidateVoteCells": 23146,
+    "parentChecks": 2589
+  },
+  "note": "当前发布仍运行，不改其 head。仅预整合下一批三城市既有候选、原件归档、清单及台账；不复制旧审计或旧自动写入工作流。正式发布须待#866合并后以最新main重新检查三方冲突、处理#867工学里辖邻修订证据、重跑统一审计和完整门槛。独立三源、当届准确边界均未完成。",
+  "staleReports": [
+    "reports/village-completeness.json",
+    "reports/village-completeness.md",
+    "reports/village-evaluation.json",
+    "reports/village-backfill-queue.json",
+    "reports/village-by-election-queue.json"
+  ]
+}

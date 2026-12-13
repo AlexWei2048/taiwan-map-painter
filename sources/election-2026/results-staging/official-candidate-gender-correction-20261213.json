@@ -1,0 +1,31 @@
+{
+  "status": "official_candidate_gender_adjudication",
+  "researchPR": 799,
+  "sourceCommit": "21cfcc484fd6b060365515627b8158376d9c42b7",
+  "candidateId": "council:67000:07:008",
+  "contestId": "council:67000:07",
+  "name": "林乃立",
+  "ballotNumber": "6",
+  "votes": 5192,
+  "oldValue": "男",
+  "adoptedValue": "女",
+  "sources": [
+    {
+      "url": "https://eebulletin.cec.gov.tw/115/04%E8%87%BA%E5%8D%97%E5%B8%82/02%E5%B8%82%E8%AD%B0%E5%93%A1/%E8%87%BA%E5%8D%97%E5%B8%82%E7%AC%AC07%E9%81%B8%E8%89%89%E5%8D%80.pdf",
+      "page": 1,
+      "sha256": "3641b417ad02dbf2c0274e6c73a3fd1a31171d490ef2ee1d2246469dcec0617c",
+      "field": "6號 基本資料 性別",
+      "value": "女",
+      "independentCheck": "项目上传《2026选举公报（六城议员篇）》第97页原文核对"
+    },
+    {
+      "url": "https://vote.cec.gov.tw/2026-local/zh-TW/T1/67000070000000000.html",
+      "field": "候选人性别",
+      "value": "女",
+      "status": "research_archived_original; current web endpoint inaccessible"
+    }
+  ],
+  "nccu": "unchecked",
+  "taiwanvotes": "not independently verified for gender",
+  "decision": "当届公报明确原印女，计票表研究记录一致；按候选ID修复所有重复层级行。保留原票数、号次、党籍、当选、现任及其他字段；不计作新增村里数据。"
+}

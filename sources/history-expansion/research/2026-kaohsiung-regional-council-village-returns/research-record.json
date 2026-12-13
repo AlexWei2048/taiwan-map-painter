@@ -1,0 +1,39 @@
+{
+  "taskIds": [
+    "village:2026:council:64000:01",
+    "village:2026:council:64000:02",
+    "village:2026:council:64000:03",
+    "village:2026:council:64000:04",
+    "village:2026:council:64000:05",
+    "village:2026:council:64000:06",
+    "village:2026:council:64000:07",
+    "village:2026:council:64000:08",
+    "village:2026:council:64000:09",
+    "village:2026:council:64000:10",
+    "village:2026:council:64000:11"
+  ],
+  "electionDate": "2026-11-28",
+  "office": "council",
+  "electorate": "regional",
+  "countyCode": "64000",
+  "scope": "高雄市38行政區第1–11選區",
+  "fields": [
+    "candidateVotes",
+    "registered_voters",
+    "ballots_cast",
+    "valid_votes",
+    "invalid_votes",
+    "stationToVillage"
+  ],
+  "researchOwner": "蛋卷",
+  "claimedAt": "2026-12-13T05:30:00Z",
+  "baselineMain": "6ed5ae4e350cc8154a275ffd0fd78c9d148b1b0a",
+  "branch": "research/2026-kaohsiung-regional-council-village-returns",
+  "scopeReusePR": 801,
+  "status": "ready_for_project_review",
+  "limitations": [
+    "reference map, no historical polygons independently confirmed",
+    "no precinct candidate votes",
+    "NCCU village tabulation unavailable to this verification"
+  ]
+}

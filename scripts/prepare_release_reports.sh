@@ -7,6 +7,12 @@ git merge-base --is-ancestor origin/main HEAD
 before="$(mktemp)"
 trap 'rm -f "$before"' EXIT
 cp reports/data-completeness.md "$before"
+# Explicit, idempotent reviewed candidate correction; only selected release requests opt in.
+if python3 -c 'import json,sys; sys.exit(0 if json.load(open("reports/release-preparation-request.json")).get("applyTainanGenderCorrection") is True else 1)'; then
+  python3 scripts/apply_2026_tainan_gender_adjudication.py
+  node --test tests/history-2026-tainan-gender-adjudication.test.cjs
+  git add assets/history-2026.json
+fi
 node scripts/audit_data_completeness.cjs
 python3 - "$before" <<'PY'
 import json,pathlib,sys
