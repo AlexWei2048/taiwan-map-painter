@@ -1,0 +1,28 @@
+name: Apply reviewed 2026 Tainan gender correction
+on:
+  push:
+    branches: [chat/2026-tainan-candidate-gender-799]
+    paths: [.github/workflows/20261213-tainan-gender-correction.yml, scripts/apply_2026_tainan_gender_adjudication.py]
+permissions:
+  contents: write
+jobs:
+  correction:
+    if: github.ref == 'refs/heads/chat/2026-tainan-candidate-gender-799'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python scripts/apply_2026_tainan_gender_adjudication.py
+          python scripts/apply_2026_tainan_gender_adjudication.py
+          git diff --stat
+          git diff --check
+          git add assets/history-2026.json
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'data: correct gender in three linked 2026 Tainan candidate records'
+            git push origin HEAD:chat/2026-tainan-candidate-gender-799
+          fi
