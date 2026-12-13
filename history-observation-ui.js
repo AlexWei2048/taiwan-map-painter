@@ -436,14 +436,14 @@ async function crossOverview(s,c,side){
  const catalog=root.HistoryElectionCatalog,availableYears=[...years(c.office)].sort((a,b)=>b-a),special=['governor','provincial-council','national-assembly'].includes(c.office);
  if(special&&(!s||Number(s.year)!==Number(c.year)||!s.elections?.some(e=>e.office===c.office))){body.append(el('p','正在载入当届资料…'));return}
  let counties=special&&s?root.HistoryWorkspace.overviewRegionChoices(root.HistoryCore.index(s),{...c,scope:'county'}).counties||[]:C.overviewCounties;
- counties=[...new Set(counties.map(n))];
+ counties=[...new Set(counties.map(x=>C.overviewCountyKey(n(x))))];
  const key=c.office+'|'+overviewNature;
- if(crossState.key!==key){crossState={key,years:[Number(c.year)],counties:c.county?[n(c.county)]:[...counties]};if(c.county&&!counties.includes(n(c.county))){const mapped=counties.find(x=>C.overviewHistoricalCounties(x,Number(c.year)).includes(n(c.county)));crossState.counties=mapped?[mapped]:[...counties]}}
+ if(crossState.key!==key){crossState={key,years:[Number(c.year)],counties:c.county?[C.overviewCountyKey(n(c.county))]:[...counties]};if(c.county&&!counties.includes(C.overviewCountyKey(n(c.county)))){const mapped=counties.find(x=>C.overviewHistoricalCounties(x,Number(c.year)).includes(C.overviewCountyKey(n(c.county))));crossState.counties=mapped?[mapped]:[...counties]}}
  if(overviewNature==='by-election'){
   try{const data=await root.HistoryLoader.loadByElectionData();if(!alive())return;const B=root.HistoryByElectionCore,ys=B.years(data,c.office).map(Number).sort((a,b)=>b-a);if(!crossState.years.some(y=>ys.includes(y))&&crossState.years.length===1&&crossState.years[0]===Number(c.year)&&!crossState.byInitialized){crossState.years=ys.slice(0,1)}crossState.byInitialized=true;crossChecks(side,'选举年份',ys.map(y=>[y,String(y)]),crossState.years,v=>{crossState.years=v;render(true)});crossChecks(side,'县市',counties.map(x=>[x,x]),crossState.counties,v=>{crossState.counties=v;render(true)});const rows=[],details=[],cands=[],partyRows=[];
    if(!crossState.years.length||!crossState.counties.length){body.append(el('p','请在左侧勾选至少一个年份和县市。'));return}
    for(const y of ys.filter(y=>crossState.years.includes(y))){
-    const batch=B.contestsFor(data,c.office,String(y)).filter(x=>!['council','legislative'].includes(c.office)||!c.electorate||c.electorate==='all'||c.electorate===x.electorate||c.electorate==='minority'&&['plains','mountain','indigenous'].includes(x.electorate)).filter(x=>crossState.counties.some(k=>C.overviewHistoricalCounties(k,y,x.date).includes(n(x.county))));
+    const batch=B.contestsFor(data,c.office,String(y)).filter(x=>!['council','legislative'].includes(c.office)||!c.electorate||c.electorate==='all'||c.electorate===x.electorate||c.electorate==='minority'&&['plains','mountain','indigenous'].includes(x.electorate)).filter(x=>crossState.counties.some(k=>C.overviewHistoricalCounties(k,y,x.date).includes(C.overviewCountyKey(n(x.county)))));
     const groups=new Map();for(const x of batch){const ballot=x.electorate||'未标注票种';if(!groups.has(ballot))groups.set(ballot,[]);groups.get(ballot).push(x)}
     if(!batch.length)rows.push([String(y),catalog.offices[c.office],'补选','',crossState.counties.join('、'),'','','暂无已收录场次（不代表未举行）',...crossFields.map(()=>null)]);
     for(const [ballot,contests] of groups){
@@ -467,7 +467,7 @@ async function crossOverview(s,c,side){
    let snap=s?.year===y&&s.elections?.some(e=>e.office===c.office)?s:null;
    if(!snap){if(c.office==='national-assembly')snap=y===1996?root.HistoryAssembly1996.workspaceSnapshot(await root.HistoryAssembly1996.load(),n):root.HistoryNationalAssembly.workspaceSnapshot(await root.HistoryNationalAssembly.load(y));else if(c.office==='governor')snap=await root.HistoryGovernor.load(y);else if(c.office==='provincial-council')snap=root.HistoryProvincialCouncil.workspaceSnapshot(await root.HistoryProvincialCouncil.load(y),n);else snap=await snapshot(c.office,y);}
    if(c.office==='legislative')await root.HistoryLegislativeTurnout?.load(y).catch(()=>null);if(!alive())return;
-   const idx=root.HistoryCore.index(snap),actual=root.HistoryWorkspace.overviewRegionChoices(idx,{...c,year:y,scope:'county'}).counties||[],actualNames=new Map(actual.map(x=>[n(x),x]));
+   const idx=root.HistoryCore.index(snap),actual=root.HistoryWorkspace.overviewRegionChoices(idx,{...c,year:y,scope:'county'}).counties||[],actualNames=new Map(actual.map(x=>[C.overviewCountyKey(n(x)),x]));
    for(const ballot of crossBallots(snap,c,idx)){
     const parts=expected.map(name=>({name,part:crossPart(snap,c,idx,actualNames.get(name)||name,ballot)}));
     const native=all?crossPart(snap,c,idx,'',ballot):null;
