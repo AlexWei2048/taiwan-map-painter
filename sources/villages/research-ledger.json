@@ -1917,6 +1917,84 @@
         "wholeWorkflow": "failure",
         "failure": "coverage consistency test ran before audit regeneration; stale report had 228 batches while manifest had 230; other specialist tests passed"
       }
+    },
+    {
+      "id": "village-scope:council:2026:嘉义市:regional",
+      "branch": "chat/village-regional-chiayi-hsinchu-20261213",
+      "owner": "主 Chat",
+      "claimedAt": "2026-12-13",
+      "scope": "2026-11-28区域议员村里票",
+      "state": "candidate_prepared_pending_combined_audit_and_release_ci",
+      "researchPR": 764,
+      "scopePR": 763,
+      "sourceCommit": "6f63b08af8210f252fa96ceef086276ea0083020",
+      "scopeSourceCommit": "aa3f424764bd212121e396469a25fccc49179d86",
+      "sourceUnits": 84,
+      "individualVillages": 84,
+      "candidateVoteCells": 1569,
+      "statisticsFields": 336,
+      "explicitStationMappings": 221,
+      "stationCandidateCells": 4141,
+      "stationStatisticsFields": 884,
+      "parentChecks": 82,
+      "rawHtmlPagesSha256Matched": 227,
+      "structuredReconciliationChecks": 3566,
+      "directPriorParentChecks": 123,
+      "referenceMatches": 84,
+      "exactBoundaryIncrement": 0,
+      "sourceBlobs": {
+        "villages": "317eba0886f6bbf3730195572e71a7e2d158ce3a",
+        "stations": "7454de1135e5114242351570397b32d36ef5a397"
+      },
+      "validation": {
+        "report": "reports/research-handoffs/20261213-chiayi-hsinchu-regional-intake.json"
+      },
+      "remaining": [
+        "统一审计及全站CI",
+        "独立三源核验",
+        "当届准确边界",
+        "跨年可比性",
+        "原始行政区划代码"
+      ]
+    },
+    {
+      "id": "village-scope:council:2026:新竹市:regional",
+      "branch": "chat/village-regional-chiayi-hsinchu-20261213",
+      "owner": "主 Chat",
+      "claimedAt": "2026-12-13",
+      "scope": "2026-11-28区域议员村里票",
+      "state": "candidate_prepared_pending_combined_audit_and_release_ci",
+      "researchPR": 760,
+      "scopePR": 759,
+      "sourceCommit": "a65f03bed631537d6dcbffce50ef5e8c81ca8c0d",
+      "scopeSourceCommit": "5fc0610a0639e42f17f64c707d1ce3da6850f061",
+      "sourceUnits": 122,
+      "individualVillages": 122,
+      "candidateVoteCells": 1413,
+      "statisticsFields": 488,
+      "explicitStationMappings": 359,
+      "stationCandidateCells": 4466,
+      "stationStatisticsFields": 1436,
+      "parentChecks": 118,
+      "rawHtmlPagesSha256Matched": 374,
+      "structuredReconciliationChecks": 4510,
+      "directPriorParentChecks": 177,
+      "referenceMatches": 122,
+      "exactBoundaryIncrement": 0,
+      "sourceBlobs": {
+        "villages": "79443999e75cffd9cb67bcf2ce97848781c1b056",
+        "stations": "f9dbc8d45efa3da1ca040e71626c831058550a87"
+      },
+      "validation": {
+        "report": "reports/research-handoffs/20261213-chiayi-hsinchu-regional-intake.json"
+      },
+      "remaining": [
+        "统一审计及全站CI",
+        "独立三源核验",
+        "当届准确边界",
+        "跨年可比性",
+        "原始行政区划代码"
+      ]
     }
   ]
 }
