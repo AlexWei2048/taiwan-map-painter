@@ -32,6 +32,9 @@ test('cross-cycle county scope uses historical county names without mixing adjac
  assert.deepEqual(Core.overviewHistoricalCounties('嘉义市',2006),['嘉义市']);
  assert.deepEqual(Core.overviewHistoricalCounties('新竹市',2006),['新竹市']);
  assert.equal(new Set(Core.overviewCounties).size,22);
+ assert.equal(Core.overviewCountyKey('金門縣'),'金门');
+ assert.equal(Core.overviewCountyKey('連江縣'),'马祖');
+ assert.deepEqual(Core.overviewHistoricalCounties('台中市',2010,'2010-05-01'),['台中市','台中县']);
 });
 test('cross-cycle aggregation uses weighted ratios and never converts missing fields to zero',()=>{
  const a={registeredVoters:100,ballotsCast:80,validVotes:76,invalidVotes:4,turnout:80,validRate:95,candidateCount:2,electedCount:1};
