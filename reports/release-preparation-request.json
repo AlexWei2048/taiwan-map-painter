@@ -1,21 +1,27 @@
 {
   "schemaVersion": 1,
-  "release": "release/20261213-core-scope-corrections",
-  "base": "55db23dfcc157d0aadc96cffaa12857c1083e074",
-  "stagedCandidate": "7fc46b12aa817b71d830f60b28fb94c985444027",
+  "release": "release/20261213-yunlin-jian-geography",
+  "base": "3daacf625656d39e0281b376e146282f3d6da8e6",
+  "stagedCandidate": "0e838b1921aca2aab1f265333153534848557ce3",
   "acceptedCandidates": [
     {
-      "pr": 891,
-      "head": "7fc46b12aa817b71d830f60b28fb94c985444027",
+      "pr": 893,
+      "head": "3bf620ba8adf7ed55bf7bbe6e0e0aeae3a6dc468",
       "state": "field_level_reviewed_pending_specialized_tests_and_unified_audit",
       "researchPRs": [
-        637,
-        636,
-        867
+        885
+      ]
+    },
+    {
+      "pr": 894,
+      "head": "fdb1fdb53cbe20aecf146ea61bca71a101da96f0",
+      "state": "official_text_and_statistical_rows_reviewed_pending_specialized_tests_and_unified_audit",
+      "researchPRs": [
+        882
       ]
     }
   ],
   "applyTainanGenderCorrection": false,
-  "purpose": "整合1998新竹县议员现任字段、2006乌丘重行选举公告异文、2026台中工学里两所四条分票种辖邻更正；保留所有原票数、统计和边界状态；重新生成独立审计与派生缓存。",
+  "purpose": "统一整合云林两所三票种六条辖邻证据和花莲吉安乡2025年北昌分村行政事件；逐项追加两条台账、不改既有票数或地图精确边界，原件字节与原图未独立复验；专项Node及全量正式门槛必须通过。",
   "preparationRevision": 1
 }
