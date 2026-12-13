@@ -21,4 +21,8 @@ jobs:
         env:
           HEAD: ${{ github.sha }}
         run: |
-          python3 scripts/check_research_handoff.py "$(git rev-parse HEAD^1)" "$HEAD"
+          BASE="$(git rev-parse HEAD^1)"
+          TRUSTED="$(mktemp -d)"
+          git show "$BASE:scripts/check_research_handoff.py" > "$TRUSTED/check_research_handoff.py"
+          git show "$BASE:scripts/collaboration_v2.py" > "$TRUSTED/collaboration_v2.py"
+          python3 -E -s "$TRUSTED/check_research_handoff.py" "$BASE" "$HEAD"
