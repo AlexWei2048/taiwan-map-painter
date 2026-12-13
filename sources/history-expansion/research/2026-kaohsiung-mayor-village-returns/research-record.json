@@ -1,0 +1,26 @@
+{
+  "taskId": "village:2026:mayor:64000",
+  "electionDate": "2026-11-28",
+  "office": "mayor",
+  "electorate": "regional",
+  "countyCode": "64000",
+  "scope": "高雄市38區893里2089所",
+  "fields": [
+    "candidateVotes",
+    "registered_voters",
+    "ballots_cast",
+    "valid_votes",
+    "invalid_votes",
+    "stationToVillage"
+  ],
+  "researchOwner": "蛋卷",
+  "claimedAt": "2026-12-13T05:30:00Z",
+  "baselineMain": "6ed5ae4e350cc8154a275ffd0fd78c9d148b1b0a",
+  "branch": "research/2026-kaohsiung-mayor-village-returns",
+  "status": "ready_for_project_review",
+  "limitations": [
+    "no actual election-day GIS polygons confirmed",
+    "NCCU 2026 village table not verified",
+    "no precinct candidate votes"
+  ]
+}
