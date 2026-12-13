@@ -9,7 +9,7 @@ def allowed(path):
 
 def main():
     base, head = sys.argv[1:]
-    raw = subprocess.check_output(["git", "diff", "--name-only", "--no-renames", "-z", base+"..."+head])
+    raw = subprocess.check_output(["git", "diff", "--name-only", "--no-renames", "-z", base+".."+head])
     paths = [p.decode("utf-8") for p in raw.split(b"\0") if p]
     bad = [p for p in paths if not allowed(p)]
     if not paths or bad:

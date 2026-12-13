@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 case "${GITHUB_REF_NAME:-}" in release/*) ;; *) echo "Release branch required" >&2; exit 1;; esac
+test "$(git ls-remote origin "refs/heads/$GITHUB_REF_NAME" | cut -f1)" = "$(git rev-parse HEAD)" || { echo "Superseded release preparation; do not scan stale data" >&2; exit 1; }
 git fetch origin main
 git merge-base --is-ancestor origin/main HEAD
 before="$(mktemp)"
