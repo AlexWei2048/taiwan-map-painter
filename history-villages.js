@@ -373,15 +373,19 @@ function villageResultName(r,c){
  return members.length===1?villageCandidateName(members[0]):c.name;
 }
 function mayorNationalPartyLegend(){return loaded?.d.office==='mayor'&&!context.county&&!state.candidate}
+// Council and township executive legends follow the party-only township legend,
+// regardless of ranking basis. Candidate details and map winners remain unchanged.
+function villagePartyOnlyLegend(){return ['council','township'].includes(loaded?.d.office)}
 function villageLegendName(r,c){
  if(!c)return '';
- if(mayorNationalPartyLegend())return c.party;
+ if(villagePartyOnlyLegend()||mayorNationalPartyLegend())return c.party;
  if(loaded.d.ballot==='party'||c.listBallot)return c.party;
  if(state.basis==='candidate')return villageCandidateName(c)+'｜'+c.party;
  const members=r.rows.filter(x=>x.party===c.party);
  return members.length===1?villageCandidateName(members[0])+'｜'+c.party:c.party+'｜同党候选人合计';
 }
-function villageLegendKey(r,c){return state.basis==='candidate'&&!c.listBallot&&!mayorNationalPartyLegend()?c.id:villageLegendName(r,c)}
+function villageLegendKey(r,c){return state.basis==='candidate'&&!c.listBallot&&!mayorNationalPartyLegend()&&!villagePartyOnlyLegend()?c.id:villageLegendName(r,c)}
+function villageLegendLeaders(r){return [...new Map(r.leaders.map(c=>[villageLegendKey(r,c),c])).values()]}
 function villageLegendGroup(groups,r,c,leading=false,tie=false,includeOnly=false){
  const name=villageLegendName(r,c),key=villageLegendKey(r,c);if(!name||!key)return;
  if(!groups.has(key))groups.set(key,{key,name,color:color(c.party),leading:0,combined:0,other:0,available:{village:0,combined:0,unresolved:0},ties:{village:0,combined:0,unresolved:0}});
@@ -426,8 +430,8 @@ function drawMap(rs,controls){
  const rememberStatus=(key,entry)=>statuses.set(key,entry);
  for(const [i,r] of mapRows.entries()){const f=loaded.features.get(r.unit.id),c=r.chosen,model=models[i],tied=model.ties||(!participation&&!state.party&&!state.candidate&&!model.status?C.tieParties(r):[]),tieColors=tied.map(id=>({id,color:state.metric==='party'?color(id):root.ElectionCore.shade(color(id),model.value,0,max,state.metric)})),status=VILLAGE_STATUS[model.status];
   if(status)rememberStatus(model.status,status);
-  const groups=state.metric==='party'?legend:gradientParties,actualTie=!!tied.length&&!status,tiedNames=actualTie?r.leaders.map(x=>villageLegendName(r,x)):[];
-  if(!participation&&!status){if(actualTie){for(const leader of r.leaders)villageLegendGroup(groups,r,leader,false,true)}else if(c){const amongLeaders=r.leaders.some(leader=>state.basis==='party'?leader.party===c.party:leader.id===c.id),leading=r.leaders.length===1&&amongLeaders;villageLegendGroup(groups,r,c,leading,selectedObject&&r.leaders.length>1&&amongLeaders)}}
+  const groups=state.metric==='party'?legend:gradientParties,actualTie=!!tied.length&&!status,tiedNames=actualTie?[...new Set(villageLegendLeaders(r).map(x=>villageLegendName(r,x)))]:[];
+  if(!participation&&!status){if(actualTie){for(const leader of villageLegendLeaders(r))villageLegendGroup(groups,r,leader,false,true)}else if(c){const amongLeaders=r.leaders.some(leader=>state.basis==='party'?leader.party===c.party:leader.id===c.id),leading=r.leaders.length===1&&amongLeaders;villageLegendGroup(groups,r,c,leading,selectedObject&&r.leaders.length>1&&amongLeaders)}}
   if(actualTie&&state.metric==='party')rememberStatus(JSON.stringify(tiedNames),{label:'并列领先（'+tiedNames.join('、')+'）',tieColors});
   const hue=status?status.color:participation?'#357960':color(model.party);
   if(!status&&participation&&Number.isFinite(model.value)){const name=state.metric==='turnout'?'投票率':'有效率';gradientParties.set(name,{name,color:hue});}
@@ -452,7 +456,7 @@ function drawMap(rs,controls){
  toolbar.append(mapControls(g,base,updateLabels));frame.append(g);main.append(detail);requestAnimationFrame(()=>{if(g.isConnected)updateLabels(base)});if(root.ResizeObserver){mapLabelObserver=new ResizeObserver(()=>{if(g.isConnected)updateLabels(g.getAttribute('viewBox').split(/\s+/).map(Number))});mapLabelObserver.observe(g)}
  const legendCard=el('section',undefined,'map-rail-summary village-legend-card'),leg=el('div',undefined,'village-legend');leg.setAttribute('aria-label','地图图例');legendCard.append(el('h3','图例'),leg);rail.append(legendCard,index);
  const sorted=groups=>[...groups.values()].sort((a,b)=>(b.leading||0)-(a.leading||0)||a.name.localeCompare(b.name,'zh-CN'));
- const totals=C.legendVoteTotals(rs,state.basis,villageLegendKey);
+ const totals=C.legendVoteTotals(rs,villagePartyOnlyLegend()?'party':state.basis,villageLegendKey);
  if(loaded.d.office==='mayor'&&context.county&&state.metric==='party')for(const r of rs)for(const c of r.rows)villageLegendGroup(legend,r,c,false,false,true);
  const entries=sorted(legend).map(g=>({label:villageLegendCaption(g,selectedObject,totals),name:g.name,detail:villageLegendCaption(g,selectedObject,totals).slice(g.name.length+3),color:g.color})).concat([...statuses.values()]);
  const bandGroups=[];
@@ -470,7 +474,7 @@ function drawMap(rs,controls){
   else dot.style.background=entry.color;
   item.prepend(dot);leg.append(item)
  }
- if(!participation&&(legend.size||gradientParties.size))leg.append(note('领先数量仅统计地图已匹配地区；得票率按当前范围已收录有效票计算。合并与待确认单元、并列领先分别计数，不代表正式当选。'));
+ if(!participation&&(legend.size||gradientParties.size))leg.append(note('领先数量仅统计地图已匹配地区；得票率按当前范围已收录有效票计算。'+(villagePartyOnlyLegend()?'同党得票合计，领先数量沿用当前领先口径。':'')+'合并与待确认单元、并列领先分别计数，不代表正式当选。'));
  if(!entries.length&&!bandGroups.length)leg.append(note('当前范围无可绘制的指标。'));
  exports(g,'村里'+({party:'领先',share:'得票率',votes:'得票数',turnout:'投票率',validRate:'有效率'}[state.metric]),entries,main,bandGroups);
 }
