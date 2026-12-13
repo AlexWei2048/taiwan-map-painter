@@ -1,10 +1,5 @@
 name: Verify CEC legislative geographic turnout profiles
 on:
-  push:
-    branches: [main]
-    paths:
-      - scripts/build_history_legislative_turnout.py
-      - .github/workflows/legislative-turnout-profiles.yml
   workflow_dispatch:
 permissions:
   contents: write
@@ -13,11 +8,13 @@ concurrency:
   cancel-in-progress: false
 jobs:
   verify:
+    if: github.ref_type == 'branch' && startsWith(github.ref_name, 'release/')
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
         with:
+          fetch-depth: 0
           persist-credentials: true
       - uses: actions/setup-python@v5
         with:
@@ -45,5 +42,5 @@ jobs:
           git add assets/history-legislative-turnout-????.json
           if ! git diff --cached --quiet; then
             git commit -m "Publish CEC-reconciled 1995-2016 legislative local turnout"
-            git push origin HEAD:main
+            bash scripts/push_release_branch.sh
           fi

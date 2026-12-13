@@ -1,10 +1,5 @@
 name: NCCU historical candidate backfill
 on:
-  push:
-    branches: [main]
-    paths:
-      - '.github/workflows/nccu-backfill.yml'
-      - 'scripts/backfill_nccu_candidate_profiles.py'
   workflow_dispatch:
 permissions:
   contents: write
@@ -13,11 +8,13 @@ concurrency:
   cancel-in-progress: false
 jobs:
   backfill:
+    if: github.ref_type == 'branch' && startsWith(github.ref_name, 'release/')
     runs-on: ubuntu-latest
     timeout-minutes: 35
     steps:
       - uses: actions/checkout@v4
         with:
+          fetch-depth: 0
           persist-credentials: true
       - uses: actions/setup-python@v5
         with:
@@ -50,7 +47,7 @@ jobs:
           git diff --cached --stat
           if ! git diff --cached --quiet; then
             git commit -m "Backfill and reconcile NCCU historical candidate profiles"
-            git push origin HEAD:main
+            bash scripts/push_release_branch.sh
           fi
       - uses: actions/upload-artifact@v4
         if: always()

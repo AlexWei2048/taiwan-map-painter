@@ -1,10 +1,5 @@
 name: Reconcile CEC 2020/2024 legislative turnout by geography
 on:
-  push:
-    branches: [main]
-    paths:
-      - scripts/build_history_legislative_turnout_2020_2024.py
-      - .github/workflows/legislative-turnout-modern.yml
   workflow_dispatch:
 permissions:
   contents: write
@@ -13,11 +8,13 @@ concurrency:
   cancel-in-progress: false
 jobs:
   build:
+    if: github.ref_type == 'branch' && startsWith(github.ref_name, 'release/')
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
         with:
+          fetch-depth: 0
           persist-credentials: true
       - uses: actions/setup-python@v5
         with:
@@ -50,5 +47,5 @@ jobs:
           git add assets/history-legislative-turnout-2020.json assets/history-legislative-turnout-2024.json
           if ! git diff --cached --quiet; then
             git commit -m "Publish verified CEC 2020 and 2024 legislative geographic turnout"
-            git push origin HEAD:main
+            bash scripts/push_release_branch.sh
           fi

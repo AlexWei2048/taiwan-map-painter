@@ -1,20 +1,17 @@
 name: NCCU 1992 legislative turnout backfill
 on:
-  push:
-    branches: [main]
-    paths:
-      - '.github/workflows/nccu-1992-backfill.yml'
-      - 'scripts/backfill_nccu_1992_legislative_turnout.py'
-      - 'tests/history-legislative-district-profiles.test.cjs'
   workflow_dispatch:
 permissions:
   contents: write
 jobs:
   backfill:
+    if: github.ref_type == 'branch' && startsWith(github.ref_name, 'release/')
     runs-on: ubuntu-latest
     timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
@@ -32,7 +29,7 @@ jobs:
           git diff --cached --stat
           if ! git diff --cached --quiet; then
             git commit -m 'Complete verified 1992 regional legislative turnout profiles from NCCU'
-            git push origin HEAD:main
+            bash scripts/push_release_branch.sh
           fi
       - uses: actions/upload-artifact@v4
         if: always()
