@@ -1,0 +1,31 @@
+{
+  "taskId": "village:2026:township:66000:66000290",
+  "electionDate": "2026-11-28",
+  "office": "township",
+  "subtype": "indigenous_district_executive",
+  "countyCode": "66000",
+  "contestId": "township:66000:66000290",
+  "scope": "臺中市和平區 17所8里",
+  "researchOwner": "蛋卷",
+  "claimedAt": "2026-12-13T05:18:23Z",
+  "baselineMain": "6ed5ae4e350cc8154a275ffd0fd78c9d148b1b0a",
+  "branch": "research/2026-taichung-heping-district-executive-village-returns",
+  "status": "ready_for_project_review",
+  "fields": [
+    "candidateVotes",
+    "registered_voters",
+    "ballots_cast",
+    "valid_votes",
+    "invalid_votes",
+    "stationToVillage"
+  ],
+  "dependsOnResearchPR": [
+    792
+  ],
+  "limitations": [
+    "reference map ID only; exact boundaries unverified",
+    "winner tag is from official tabulation; signed copy not checked",
+    "NCCU no corresponding public 2026 village rows verified",
+    "use no council-ballot mapping"
+  ]
+}
