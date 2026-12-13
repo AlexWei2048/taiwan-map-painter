@@ -566,3 +566,5 @@ test('Village Penghu 2024 avoids whole-village fills for partial or inconsistent
   }),[70,false,8]);
  }
 });
+
+ test('Mayor village legend lists actual candidates and aggregate shares, with canvas coordinates preserved',{timeout:90000},async t=>{const p=await page(t,route('mayor',2022,'台北市'));await p.locator('#villageMap path[data-unit]').first().waitFor();const result=await p.evaluate(()=>{const d=HistoryVillages.getData(),total=d.units.reduce((n,u)=>n+u.statistics.valid_votes,0),expected=[...d.candidates.values()].map(c=>({name:c.name,pct:(100*d.units.reduce((n,u)=>n+(u.votes.find(v=>v[0]===c.id)?.[1]||0),0)/total).toFixed(2)+'%'})),legend=document.querySelector('.village-legend-card').innerText;return {expected,legend}});for(const c of result.expected){assert.ok(result.legend.includes(c.name));assert.ok(result.legend.includes(c.pct));}assert.match(result.legend,/村里领先/);await p.selectOption('#historyCounty','');await p.waitForFunction(()=>HistoryVillages.getData()?.shards.length>20);assert.equal(await p.locator('#villageMap path[data-unit][data-island][transform]').count(),0);});

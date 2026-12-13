@@ -180,3 +180,6 @@
 .village-workspace #villageMap [data-village-number].village-region-highlighted text{fill:#14543c}
 .village-index-entry.village-region-highlighted{background:#dcefe2;box-shadow:inset 3px 0 #267657;color:#164d35}
 .village-index-entry.village-region-highlighted strong{background:#bcdcc8;color:#124d33}
+
+/* Match the county/town candidate legend: full name on the first line, figures below. */
+.village-legend-candidate{display:grid;gap:3px;min-width:0;overflow-wrap:anywhere}.village-legend-candidate strong{font-size:13px;font-weight:650}.village-legend-candidate small{font-size:12px;color:#52675a;font-variant-numeric:tabular-nums}.village-map-rail .village-legend>span>i{margin-top:3px}
