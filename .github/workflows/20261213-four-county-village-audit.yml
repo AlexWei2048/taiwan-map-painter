@@ -1,0 +1,56 @@
+name: Verify four county mayor village original archives and audit
+on:
+  push:
+    branches: [chat/village-mayor-four-counties-20261213]
+    paths:
+      - scripts/verify_four_county_mayor_village_intake.py
+      - .github/workflows/20261213-four-county-village-audit.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: four-county-village-audit-20261213
+  cancel-in-progress: false
+jobs:
+  verify:
+    if: github.ref == 'refs/heads/chat/village-mayor-four-counties-20261213'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install lxml
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python scripts/verify_four_county_mayor_village_intake.py
+      - run: node scripts/audit_village_elections.cjs
+      - run: node --test tests/village-election-core.test.cjs tests/village-evaluation.test.cjs
+      - name: Assert actual audit and commit generated reports to isolated branch
+        run: |
+          node - <<'NODE'
+          const a=require('./reports/village-completeness.json'),r=require('./reports/research-handoffs/20261213-four-county-original-replay.json');
+          if(a.errors.length)throw Error(JSON.stringify(a.errors));
+          const d=a.datasets.find(d=>d.dataset==='2026-mayor-regional');
+          if(!d||d.sourceUnits<4254||d.candidateVoteCells<13620||r.results.length!==4)throw Error('Missing data or original review');
+          console.log(JSON.stringify({sourceUnits:d.sourceUnits,candidateVoteCells:d.candidateVoteCells,summary:a.summary,originalReplay:r.results}));
+          NODE
+          git add reports/village-completeness.json reports/village-completeness.md reports/village-evaluation.json reports/village-backfill-queue.json reports/village-by-election-queue.json reports/research-handoffs/20261213-four-county-original-replay.json
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'audit: record verified original county returns and refresh village coverage'
+            git push origin HEAD:chat/village-mayor-four-counties-20261213
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: four-county-village-audit
+          path: |
+            reports/village-completeness.*
+            reports/village-evaluation.json
+            reports/village-backfill-queue.json
+            reports/research-handoffs/20261213-four-county-original-replay.json
+          retention-days: 30
