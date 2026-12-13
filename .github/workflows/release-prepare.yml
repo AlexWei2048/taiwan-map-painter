@@ -1,5 +1,8 @@
 name: Prepare unified release reports
 on:
+  push:
+    branches: ['release/**']
+    paths: ['reports/release-preparation-request.json']
   workflow_dispatch:
 permissions:
   contents: write

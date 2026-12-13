@@ -1,9 +1,5 @@
 name: Rebuild legislative history source shards
 on:
-  push:
-    branches: [main]
-    paths:
-      - .github/workflows/legislative-rebuild.yml
   workflow_dispatch:
 permissions:
   contents: write
@@ -12,6 +8,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   rebuild:
+    if: github.ref_type == 'branch' && startsWith(github.ref_name, 'release/')
     runs-on: ubuntu-latest
     timeout-minutes: 120
     steps:
@@ -36,5 +33,5 @@ jobs:
           git add assets/history-legislative-*.json sources/history-legislative-manifest.json
           if ! git diff --cached --quiet; then
             git commit -m "Rebuild source-verified 1995-2024 legislative election shards"
-            git push origin HEAD:main
+            bash scripts/push_release_branch.sh
           fi

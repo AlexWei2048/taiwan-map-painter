@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "release": "release/20261213-pipeline",
+  "base": "52dde793bbade74d9c3a1ec729ba2b18a8967662",
+  "acceptedCandidates": [
+    {
+      "pr": 840,
+      "head": "b7f63234fb76aacab48a0ad66e207d479d2370b2",
+      "state": "source_and_ci_previously_verified_combined_pending"
+    },
+    {
+      "pr": 809,
+      "head": "294447ce1d1c28a9b2c8941c6c288da81ccfd6f5",
+      "state": "original_replay_verified_combined_pending"
+    }
+  ],
+  "purpose": "rebuild reports after integrating both candidates; do not merge until complete CI"
+}

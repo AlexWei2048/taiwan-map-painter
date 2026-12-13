@@ -1,0 +1,41 @@
+name: Release migration preflight
+on:
+  push:
+    branches: ['release/**']
+    paths:
+      - '.github/workflows/release-preflight.yml'
+      - 'scripts/audit_release_workflows.py'
+      - 'reports/release-preparation-request.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  inventory:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/audit_release_workflows.py
+      - run: python3 tests/test_release_pipeline.py
+      - run: bash -n scripts/prepare_release_reports.sh scripts/push_release_branch.sh
+      - name: Check migrated workflow YAML syntax
+        run: |
+          python3 -m pip install --quiet pyyaml
+          python3 - <<'PY'
+          import pathlib,yaml
+          class Strict(yaml.BaseLoader):
+              pass
+          def mapping(loader,node,deep=False):
+              pairs=loader.construct_pairs(node,deep=deep)
+              result={}
+              for key,value in pairs:
+                  if key in result: raise ValueError(f"Duplicate key {key!r}")
+                  result[key]=value
+              return result
+          Strict.add_constructor(yaml.resolver.BaseResolver.DEFAULT_MAPPING_TAG,mapping)
+          paths=list(pathlib.Path('.github/workflows').glob('*.y*ml'))
+          for p in paths:
+              try: yaml.load(p.read_text('utf-8'),Loader=Strict)
+              except Exception as e: raise SystemExit(f"{p}: {e}")
+          print(f"{len(paths)} workflows parsed")
+          PY

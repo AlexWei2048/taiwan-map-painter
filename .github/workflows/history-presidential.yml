@@ -1,22 +1,17 @@
 name: Build presidential election year shards
 on:
-  push:
-    branches:
-      - main
-      - feature/history-presidential-1996-2024-20261111
-    paths:
-      - scripts/build_history_presidential.py
-      - tests/test_history_presidential_builder.py
-      - .github/workflows/history-presidential.yml
   workflow_dispatch:
 permissions:
   contents: write
 jobs:
   build-presidential-history:
+    if: github.ref_type == 'branch' && startsWith(github.ref_name, 'release/')
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -35,5 +30,5 @@ jobs:
           git add -f assets/history-president-*.json sources/history-presidential-manifest.json
           if ! git diff --cached --quiet; then
             git commit -m "data(history): publish verified 1996-2024 presidential shards"
-            git push origin "HEAD:$GITHUB_REF_NAME"
+            bash scripts/push_release_branch.sh
           fi
