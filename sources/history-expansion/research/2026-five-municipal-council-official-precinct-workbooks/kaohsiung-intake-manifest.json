@@ -1,0 +1,57 @@
+{
+  "candidateArchivesSha256": {
+    "kaohsiung-mountain-intake.tar.gz": "b60b3f39826a4bcf88aeddb037439f0626f7855aa88c4a53fe27b57e32d357de",
+    "kaohsiung-plains-intake.tar.gz": "f3162e89a014e7c7c1b5fcba5a91f590be4f3aef16ed777e135c213fc4fb1665",
+    "kaohsiung-regional-intake.tar.gz": "a5ae0ea5f6d214992a9e0315f1282187b2dd195bbf22a6f65e1786c0942acee7"
+  },
+  "continuationLinesPreserved": 158,
+  "counts": {
+    "mountain_stations": 2089,
+    "mountain_votes": 4592,
+    "plains_stations": 2089,
+    "plains_votes": 6267,
+    "regional_stations": 2089,
+    "regional_votes": 18794
+  },
+  "formalCandidateIdsReconciled": 101,
+  "main": "85cd1448b198c6e72cd2ccea4ca6fb607c28b547",
+  "mappedExistingRegionalVillageKeys": 893,
+  "policy": "Review-only. Special station scopes are unmodified evidence only; no unit ID allocation; no new statistics or precise boundary claim.",
+  "priorStationRowsChecked": 6267,
+  "reconciledTownSubtotals": 114,
+  "sourceDependenciesSha256": {
+    "64000-01-precinct.json.gz": "5aa806388fba4c4f4e8d1c1c1f40c854d503a73523cba88a855e926cf3c7e2dd",
+    "64000-02-precinct.json.gz": "38db8196ce3a3bf1a850cc59eb0d019287c6e5eda79ada6333b55de1ee6c38f6",
+    "64000-03-precinct.json.gz": "7f2bd61a2ecd7faf583950e961ca5c7f0cdad03b8ec5ef09c897e64457cf751d",
+    "64000-04-precinct.json.gz": "eabb7ea1c24f84680587baf49793207d2b0f467b8681616952657badf81c524f",
+    "64000-05-precinct.json.gz": "e4474dd4e5753169c531977bb3927d697c3771a848358fc7b3e90331942e57cb",
+    "64000-06-precinct.json.gz": "c054551d6e48629b9c6b14819151fb526136565ced7b72eb5ff19551604a9ca7",
+    "64000-07-precinct.json.gz": "7b89ef124dd8052f2da4a0605369d6105e7adf69a7fdc0a06981f37d66b2dff2",
+    "64000-08-precinct.json.gz": "947c50b61029890e7c34de91e295457ac50c6acf2a8759783612fa860799e7ad",
+    "64000-09-precinct.json.gz": "e85a739cdf746f231baf411b063b0e12d9b37ef8702f3013f3a32f8f1783f47b",
+    "64000-10-precinct.json.gz": "32ece14e5960da82d7a5c205c812b9ac01b10b2a1c1f34f38edcd7f40a4fb7b8",
+    "64000-11-precinct.json.gz": "acc9580936883bbfd56fdd986fa9b2dc84d54b4ccea46ca170a7ea3f2c7d1144",
+    "64000-12-precinct.json.gz": "d0fa3f9c3b99cb14c7b2bff5c969242b145c3478850038f1501a782c489009bb",
+    "64000-13-precinct.json.gz": "1bc9157de267e72ac774931477d83a1bb2f8ebf99befd28d7c9bc90b412681ce",
+    "64000-14-precinct.json.gz": "1840f3edbc3ee45250ba34d4d35b2c49e60930e4292cf8cf412736f7f8d5f942",
+    "64000-15-precinct.json.gz": "14a50cb8c5d803642ecd3d2ed76c3219170499ce833de0c58f9843ba7fbfd4e7",
+    "64000-reconciliation.json": "bba9d38f7d01c698d0ba3ce741aa64bdfee366cb3b3c75d83ebc51dd86a45b72",
+    "64000.json": "8cd835257536892df4d4c31c219ffc80b85b6b588f4ac17314b7a7f59592a6ab",
+    "current-audit.json": "3ed9d6c052aed4faf735abdfbe159443994fb6eeb5a23ba89b1f1b57cb98099e",
+    "history-2026.json": "22122c3afa097293f7f1a5801449cdd00035d627d48695d1b0183f7d1063e7db",
+    "old-general.gz": "7adb6d1656c2031c2d11a3bedec1a45f9d9366ce695de4484f8001eed478d704",
+    "old-special.gz": "ed5956619b0ced8dd518722770a5ca5d742561b30ba5d4f15afa1b56de0f0fe3",
+    "reader.py": "4c81f637d648ab5ce6e149c499c05cfb23b52dda54a343b2feab0accf6e249c4"
+  },
+  "sourcePRs": {
+    "regionalStationStats": 804,
+    "specialStationStats": 803,
+    "workbookResearch": 819
+  },
+  "sourceWorkbook": {
+    "member": "全國投開票所一覽表/計票/64000高雄市/縣表3-2-64000(高雄市)-115年高雄市縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+    "memberSha256": "8470e1739da64e77b00e308355d1f55ac88cfa09e67e8e2da9275e17bc70c350",
+    "workbook": "https://vote.cec.gov.tw/home/assets/all.zip",
+    "zipSha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d"
+  }
+}
