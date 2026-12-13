@@ -75,14 +75,32 @@ test('Village 2022 mayor rerun keeps December polling date, explicit station sou
 test('Village 2026 mayor intake labels partial coverage, original sources, new villages and missing counties', {timeout:90000}, async t=>{
  const p=await page(t,route('mayor',2026,'新北市'));
  assert.match(await p.locator('#villageCoverage').textContent(),/1,039 个单村里/);
- assert.match(await p.locator('#villagePartialCoverage').innerText(),/10\/22/);assert.deepEqual(await p.evaluate(()=>HistoryVillages.getData().d.counties.map(c=>c.name)),['新北市','苗栗县','云林县','屏东县','澎湖县','宜兰县','花莲县','台东县','金门县','连江县']);
+ const manifest=JSON.parse(await readFile(new URL('../assets/village-elections/manifest.json',import.meta.url),'utf8'));
+ const dataset=manifest.datasets.find(d=>d.id==='2026-mayor-regional');
+ const names=dataset.counties.map(c=>c.name);
+ const expected=dataset.coverage.expectedCounties;
+ assert.equal(expected,22);assert.equal(new Set(names).size,names.length);
+ for(const known of ['新北市','苗栗县','云林县','屏东县','澎湖县','宜兰县','花莲县','台东县','金门县','连江县'])assert.ok(names.includes(known),known+' must remain covered');
+ assert.equal(dataset.coverage.includedCounties,names.length);
+ assert.deepEqual(await p.evaluate(()=>HistoryVillages.getData().d.counties.map(c=>c.name)),names);
+ if(names.length<expected){assert.match(await p.locator('#villagePartialCoverage').innerText(),new RegExp(names.length+'/'+expected));assert.match(await p.locator('#villagePartialCoverage').innerText(),/其余县市待核/)}
+ else assert.equal(await p.locator('#villagePartialCoverage').count(),0);
  const town=await p.locator('#villageTownFilter option').evaluateAll(os=>os.find(o=>o.textContent==='林口区')?.value);assert.ok(town);await p.selectOption('#villageTownFilter',town);await p.locator('#villageResultsSection').waitFor();
  assert.equal(await p.locator('#villageFilter option').count(),22);
  const unit=await p.locator('#villageFilter option').evaluateAll(os=>os.find(o=>o.textContent==='新林里')?.value);assert.ok(unit);await p.selectOption('#villageFilter',unit);
  await p.locator('#villageMap path[data-unit]').first().focus();await p.keyboard.press('Enter');if(await p.locator('#historyResultDialog').evaluate(d=>d.open))await p.locator('#closeHistoryResult').click();assert.match(await p.locator('#villageDetail a').getAttribute('href'),/web.cec.gov.tw\/api\/file\/.+\.pdf/);assert.match(await p.locator('#villageDetail').innerText(),/选委会当届原始票表/);
  await p.screenshot({path:'artifacts/village-browser/new-taipei-2026.png',fullPage:true});
  await p.selectOption('#historyCounty','金门县');await p.waitForFunction(()=>HistoryVillages.getData()?.units.length===37);assert.match(await p.locator('#villageCoverage').textContent(),/37 个单村里/);
- await p.selectOption('#historyCounty','台北市');await p.getByText('当前县市：台北市。',{exact:false}).waitFor();assert.equal(await p.locator('#villageMap').count(),0);assert.match(await p.locator('#villageWorkspace').innerText(),/县市长（仅新北市、苗栗县、云林县、屏东县、澎湖县、宜兰县、花莲县、台东县、金门(?:县)?、(?:连江县|马祖)）/);
+ const missing=['台北市','台中市','台南市','高雄市','基隆市','桃园市','嘉义市','新竹市','彰化县','新竹县','嘉义县','南投县'].filter(n=>!names.includes(n));
+ assert.equal(missing.length,expected-names.length);
+ if(missing.length){
+  await p.selectOption('#historyCounty',missing[0]);await p.getByText('当前县市：'+missing[0]+'。',{exact:false}).waitFor();assert.equal(await p.locator('#villageMap').count(),0);
+  const unavailable=await p.locator('#villageWorkspace').innerText();
+  assert.match(unavailable,/2026 县市长（仅/);
+  for(const n of names)assert.ok(unavailable.includes(n)||n==='金门县'&&unavailable.includes('金门')||n==='连江县'&&unavailable.includes('马祖'),n+' must be listed as covered');
+ }else{
+  await p.selectOption('#historyCounty','台北市');await p.waitForFunction(()=>HistoryVillages.getData()?.units.every(u=>u.county==='台北市')&&HistoryVillages.getData()?.units.length>0);await p.locator('#villageMap path[data-unit]').first().waitFor();
+ }
 });
 
 test('Village atlas scope labels follow county, township and village with linked range choices and sparse leaders', {timeout:90000}, async t=>{
@@ -473,7 +491,14 @@ test('Linked village filters support nationwide shortcuts and clearing each leve
 
 test('Village 2026 general returns use distinct contests and never substitute regional votes for missing council ballots', {timeout:90000}, async t=>{
  const p=await page(t,route('council',2026,'苗栗县'));
- assert.match(await p.locator('#villagePartialCoverage').innerText(),/10\/22/);
+ const manifest=JSON.parse(await readFile(new URL('../assets/village-elections/manifest.json',import.meta.url),'utf8'));
+ const regional=manifest.datasets.find(d=>d.id==='2026-council-regional');
+ const names=regional.counties.map(c=>c.name);
+ assert.equal(new Set(names).size,names.length);assert.equal(regional.coverage.expectedCounties,22);assert.equal(regional.coverage.includedCounties,names.length);
+ for(const known of ['新北市','苗栗县','云林县','屏东县','澎湖县','宜兰县','花莲县','台东县','金门县','连江县'])assert.ok(names.includes(known),known+' must remain covered');
+ assert.deepEqual(await p.evaluate(()=>HistoryVillages.getData().d.counties.map(c=>c.name)),names);
+ if(names.length<22){assert.match(await p.locator('#villagePartialCoverage').innerText(),new RegExp(names.length+'/22'));assert.match(await p.locator('#villagePartialCoverage').innerText(),/其余县市待核/)}
+ else assert.equal(await p.locator('#villagePartialCoverage').count(),0);
  assert.equal(await p.locator('#villageMap path[data-unit]').count(),277);
  assert.equal(await p.locator('#villageDistrictFilter option').count(),7);
  await p.selectOption('#villageDistrictFilter','01');
@@ -497,7 +522,13 @@ test('Village 2026 general returns use distinct contests and never substitute re
  await p.locator('#villageMap').waitFor();
  assert.equal(await p.locator('#villageMap path[data-unit]').count(),277);
  const q=await page(t,route('township',2026,'连江县'),{width:390,height:844});
- assert.match(await q.locator('#villagePartialCoverage').innerText(),/10\/17/);
+ const township=manifest.datasets.find(d=>d.id==='2026-township-regional');
+ const townNames=township.counties.map(c=>c.name);
+ assert.equal(new Set(townNames).size,townNames.length);assert.equal(township.coverage.expectedCounties,17);assert.equal(township.coverage.includedCounties,townNames.length);
+ for(const known of ['新北市','苗栗县','云林县','屏东县','澎湖县','宜兰县','花莲县','台东县','金门县','连江县'])assert.ok(townNames.includes(known),known+' must remain covered');
+ assert.deepEqual(await q.evaluate(()=>HistoryVillages.getData().d.counties.map(c=>c.name)),townNames);
+ if(townNames.length<17){assert.match(await q.locator('#villagePartialCoverage').innerText(),new RegExp(townNames.length+'/17'));assert.match(await q.locator('#villagePartialCoverage').innerText(),/其余县市待核/)}
+ else assert.equal(await q.locator('#villagePartialCoverage').count(),0);
  assert.match(await q.locator('#villageCoverage').textContent(),/4 个单村里 · 7 个合并统计单元/);
  assert.equal(await q.locator('#villageMap path[data-unit]').count(),11);
 });
