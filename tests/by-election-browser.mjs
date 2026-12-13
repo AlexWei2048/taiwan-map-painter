@@ -7,7 +7,7 @@ test('The public archive can browse, map, export and restore by-elections withou
  const browser=await chromium.launch({headless:true});t.after(()=>browser.close());
  const page=await browser.newPage({viewport:{width:1440,height:950}}),errors=[];
  page.on('pageerror',e=>errors.push(e.message));
- await page.goto(base);
+ await page.goto(base+'#/free/county');
  await page.locator('#categoryHistory').click();
  await page.waitForFunction(()=>window.History2022View?.routeReady({office:'mayor',year:2026})&&!document.querySelector('#categoryHistory').hasAttribute('aria-busy'));
  assert.equal(await page.locator('#historyNature').inputValue(),'regular');
