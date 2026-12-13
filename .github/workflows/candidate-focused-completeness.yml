@@ -1,9 +1,6 @@
 name: Candidate-focused data completeness audit
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: ['.github/workflows/candidate-focused-completeness.yml']
 permissions:
   contents: write
 concurrency:
@@ -11,10 +8,13 @@ concurrency:
   cancel-in-progress: false
 jobs:
   audit:
+    if: github.ref_type == 'branch' && startsWith(github.ref_name, 'release/')
     runs-on: ubuntu-latest
     timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
@@ -57,5 +57,7 @@ jobs:
           git add -f reports/data-completeness.json reports/data-completeness.csv reports/data-completeness.md reports/data-completeness.matrix.json
           if ! git diff --cached --quiet; then
             git commit -m 'Refresh candidate-focused full election data completeness audit'
-            git push origin HEAD:main
+            git fetch origin main
+            git merge-base --is-ancestor origin/main HEAD
+            git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"
           fi
