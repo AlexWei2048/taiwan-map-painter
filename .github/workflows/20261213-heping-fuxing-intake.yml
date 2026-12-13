@@ -1,0 +1,41 @@
+name: Replay Heping and Fuxing district executive original records
+on:
+  push:
+    branches: [chat/village-heping-fuxing-20261213]
+    paths: [.github/workflows/20261213-heping-fuxing-intake.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: heping-fuxing-intake
+  cancel-in-progress: false
+jobs:
+  replay:
+    if: github.ref == 'refs/heads/chat/village-heping-fuxing-20261213'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          python -m pip install lxml
+          sudo apt-get install -y poppler-utils
+      - name: Replay archived originals and compare all four research outputs
+        run: python scripts/verify_2026_heping_fuxing_intake.py
+      - name: Validate production shards and regenerate actual audit
+        run: |
+          node --test tests/village-heping-fuxing-intake.test.cjs tests/village-election-core.test.cjs tests/village-evaluation.test.cjs
+          node scripts/audit_village_elections.cjs
+          python tests/test_village_local_2026.py
+      - name: Commit generated reports to isolated branch
+        run: |
+          git add reports/village-completeness.json reports/village-completeness.md reports/village-backfill-queue.json reports/village-evaluation.json reports/village-by-election-queue.json
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          if ! git diff --cached --quiet; then git commit -m 'data: refresh audit after Heping and Fuxing original replay'; git push origin HEAD:chat/village-heping-fuxing-20261213; fi

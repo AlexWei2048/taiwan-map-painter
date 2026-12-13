@@ -1216,6 +1216,36 @@
       "pr": 754,
       "base": "main",
       "retargetedAfterDependencyMerge": true
+    },
+    {
+      "id": "village-2026-heping-fuxing-intake-20261213",
+      "branch": "chat/village-heping-fuxing-20261213",
+      "owner": "主 Chat",
+      "claimedAt": "2026-12-13",
+      "scope": "2026台中和平区长、桃园复兴区长",
+      "taskIds": [
+        "village:2026:township:66000:66000290",
+        "village-scope:township:2026:桃园市／桃园县"
+      ],
+      "state": "formal_shards_pending_original_replay_and_ci",
+      "evidencePRs": [
+        795,
+        791
+      ],
+      "sourceUnits": 18,
+      "candidateVoteCells": 50,
+      "explicitStationMappings": 28,
+      "exactBoundaryIncrement": 0,
+      "validation": {
+        "parentChecks": 14,
+        "report": "reports/research-handoffs/20261213-heping-fuxing-intake.json"
+      },
+      "remaining": [
+        "原档复放",
+        "生成审计及全站CI",
+        "独立第三源",
+        "当届准确边界及签章当选附件"
+      ]
     }
   ]
 }
