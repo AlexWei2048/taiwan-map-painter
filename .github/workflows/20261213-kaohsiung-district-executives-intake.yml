@@ -1,0 +1,120 @@
+name: Replay Kaohsiung district executive original records and audit
+on:
+  push:
+    branches: [chat/village-kaohsiung-district-executives-20261213]
+    paths: [.github/workflows/20261213-kaohsiung-district-executives-intake.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: kaohsiung-district-executive-intake
+  cancel-in-progress: false
+jobs:
+  intake:
+    if: github.ref == 'refs/heads/chat/village-kaohsiung-district-executives-20261213'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          python -m pip install lxml
+          sudo apt-get install -y poppler-utils
+      - name: Archive pinned research and replay originals
+        run: |
+          p=sources/history-expansion/research
+          git fetch --no-tags origin c642bf84fd18cea69ce7e3a807ac84bf04b8b8a0 51ffee99ec64ae2abc3a190599244f2d5b7c4c81
+          git checkout c642bf84fd18cea69ce7e3a807ac84bf04b8b8a0 -- "$p/2026-kaohsiung-indigenous-district-executive-village-returns" reports/research-handoffs/2026-kaohsiung-indigenous-district-executive-village-returns.md
+          git checkout 51ffee99ec64ae2abc3a190599244f2d5b7c4c81 -- "$p/2026-kaohsiung-mayor-village-returns/station-statistics.json.gz"
+          python - <<'PY'
+          import pathlib,tempfile,tarfile,json,subprocess,shutil,hashlib
+          from urllib.request import urlopen,Request
+          root=pathlib.Path.cwd()
+          p=root/'sources/history-expansion/research'
+          src=p/'2026-kaohsiung-indigenous-district-executive-village-returns'
+          with tempfile.TemporaryDirectory() as d:
+              work=pathlib.Path(d)
+              with tarfile.open(src/'precinct-pages-and-village-csv.tar.gz') as t:
+                  t.extractall(work,filter='data')
+              for n in ('verify.py','sources.json'):
+                  shutil.copyfile(src/n,work/n)
+              (work/'raw').mkdir(exist_ok=True)
+              (work/'history-2026.json').write_bytes(subprocess.check_output(['git','show','6ed5ae4e350cc8154a275ffd0fd78c9d148b1b0a:assets/history-2026.json']))
+              shutil.copyfile(p/'2026-kaohsiung-mayor-village-returns/station-statistics.json.gz',work/'raw/scope.json.gz')
+              source=json.loads((work/'sources.json').read_text())
+              op=work/'operations.pdf'
+              if not op.exists():
+                  url=source['operations.pdf']['url']
+                  assert url=='https://web.cec.gov.tw/api/file/591d12b3-cf91-4c6e-8fed-2273bc6f24ad.pdf'
+                  with urlopen(Request(url,headers={'User-Agent':'IslandPalette original replay/1.0'}),timeout=90) as response:
+                      op.write_bytes(response.read())
+              assert hashlib.sha256(op.read_bytes()).hexdigest()==source['operations.pdf']['sha256']
+              shutil.copyfile(op,src/'operations.pdf')
+              subprocess.run(['python','verify.py'],cwd=work,check=True)
+              for n in ('metrics.json','station-returns.json','village-returns.json','official-page-index.json'):
+                  assert json.loads((work/'out'/n).read_text())==json.loads((src/n).read_text()),n
+          PY
+      - name: Apply exact candidate display correction and compare formal shard
+        run: |
+          python - <<'PY'
+          import json,pathlib
+          root=pathlib.Path.cwd()
+          file=root/'assets/history-2026.json'
+          raw=file.read_text()
+          data=json.loads(raw)
+          key='township:64000:64000360:001'
+          c,=[x for x in data['candidacies'] if x['candidacy_id']==key]
+          rows=[x for x in data['rows'] if x.get('candidateId')==key]
+          assert c['candidate_name_official']=='駱韋志'
+          assert c['candidate_name']=='骆章志' and len(rows)==1 and rows[0]['name']=='骆章志'
+          assert raw.count('骆章志')==2
+          corrected=raw.replace('骆章志','骆韦志')
+          c['candidate_name']='骆韦志'
+          rows[0]['name']='骆韦志'
+          assert json.loads(corrected)==data
+          file.write_text(corrected)
+          shardfile=root/'assets/village-elections/2026-township-regional/64000.json'
+          shard=json.loads(shardfile.read_text())
+          src=root/'sources/history-expansion/research/2026-kaohsiung-indigenous-district-executive-village-returns'
+          original=json.loads((src/'village-returns.json').read_text())
+          stations={s['station']:s for s in json.loads((src/'station-returns.json').read_text())}
+          index={(x['contestId'],x['townCecId'],x['villageCecId']):x for x in original}
+          assert len(index)==len(shard['units'])==15
+          for u in shard['units']:
+              v=index[(u['contestId'],u['cecTownId'],u['cecVillageId'])]
+              assert u['statistics']==v['statistics'] and dict(u['votes'])==v['candidateVotes']
+              assert u['stationIds']==v['stationNumbers'] and u['referenceMapId']==v['referenceMapId']
+              assert all(e['mappingSheetRow']==stations[e['id']]['scopeEvidence']['expandedOdsRow'] for e in u['stationEvidence'])
+              assert u['sourceCode'] is None and u['boundaryStatus']=='missing'
+          for row in shard['candidates']:
+              c,=[x for x in data['candidacies'] if x['candidacy_id']==row['id']]
+              assert row['name']==c['candidate_name'] and row['gender']==c['gender']
+          for item in shard['provenance']:
+              if item['id']=='805:operations':
+                  item['file']=str((src/'operations.pdf').relative_to(root))
+                  item.pop('archiveMember',None)
+          shardfile.write_text(json.dumps(shard,ensure_ascii=False,indent=2)+'\n')
+          PY
+          node - <<'NODE'
+          const a=require('assert/strict'),C=require('./history-village-core.js'),{reconcile}=require('./scripts/village-reconciliation.cjs');
+          const s=require('./assets/village-elections/2026-township-regional/64000.json');
+          a.deepEqual(C.validate(s),[]);a.deepEqual(reconcile(s),{checks:18,issues:[]});
+          a.equal(C.referenceMatches(s.units,require('./assets/map-villages-current-5.json')).size,15);
+          NODE
+          node scripts/audit_village_elections.cjs
+          node --test tests/village-election-core.test.cjs tests/village-evaluation.test.cjs
+          python tests/test_village_local_2026.py
+      - name: Commit only verified changes to isolated branch
+        run: |
+          git add assets/history-2026.json assets/village-elections sources/history-expansion/research reports/village-completeness.json reports/village-completeness.md reports/village-evaluation.json reports/village-backfill-queue.json reports/village-by-election-queue.json
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'data: replay Kaohsiung three district executive original records and refresh audit'
+          git push origin HEAD:chat/village-kaohsiung-district-executives-20261213
