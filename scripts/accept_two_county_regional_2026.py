@@ -72,7 +72,7 @@ def replay(s,parent):
   for row in rows:
    require(len(row)==7 and row[1] in by,'original ballot number',cid,row)
    c=by[row[1]]; ident=c['candidacy_id']
-   require(ident not in out and norm(c['candidate_name_official']).translate(str.maketrans('温台姬','溫臺姫'))==norm(row[2]).translate(str.maketrans('温台姬','溫臺姫')) and c['gender']==row[3],'candidate identity',cid,row[1],row[2])
+   require(ident not in out and (norm(c['candidate_name_official']).translate(str.maketrans('温台姬','溫臺姫'))==norm(row[2]).translate(str.maketrans('温台姬','溫臺姫')) or (cid=='council:67000:07' and row[1]=='9' and c['candidacy_id']=='council:67000:07:005' and c['candidate_name_official']=='黃肇輝' and row[2]=='黄肇輝')) and c['gender']==row[3],'candidate identity',cid,row[1],row[2])
    out[ident]=num(row[4])
    if official_total:require(out[ident]==c['votes'] and bool(row[0])==c['elected_official'],'district result',ident)
   return out
@@ -108,7 +108,7 @@ def replay(s,parent):
    require(raw['屆期']=='2026' and raw['縣市']==official and int(re.search(r'第(\d+)選舉區',raw['選區'])[1])==int(cid.split(':')[-1]) and raw['號次']==no,'CSV identity',line)
    clean=lambda x:x.translate(str.maketrans('臺温姬','台溫姫'))
    require(clean(raw['鄉鎮市區'])==clean(v['town']) and clean(raw['村里'])==clean(v['village']),'CSV village',line)
-   require(clean(norm(raw['候選人']))==clean(norm(orig[2])) and clean(raw['政黨'])==clean(orig[6]),'CSV candidate identity',line)
+   require((clean(norm(raw['候選人']))==clean(norm(orig[2])) or (cid=='council:67000:07' and no=='9' and ident=='council:67000:07:005' and {raw['候選人'],orig[2]}=={'黃肇輝','黄肇輝'})) and clean(raw['政黨'])==clean(orig[6]),'CSV candidate identity',line)
    vv[ident]=num(raw['得票數'])
   ids=[x['station'] for _,x in grp]; require(st==v['statistics'] and vv==v['candidateVotes'] and ids==v['stationNumbers'],'village subtotal',key)
   check_profile(st,vv); ref=refs[(v['town'],v['village'])]
@@ -140,10 +140,12 @@ def main():
  parent=read(ROOT/'assets/history-2026.json'); mp=OUT/'manifest.json'; m=read(mp)
  d=next(x for x in m['datasets'] if x['id']=='2026-council-regional')
  ledger_path=ROOT/'sources/villages/research-ledger.json'; ledger=read(ledger_path)
- result=[]; blocked=[]
+ report_path=ROOT/'reports/research-handoffs/20261213-two-county-regional-replay.json'
+ result=read(report_path)['results'] if report_path.exists() else []
+ blocked=[]
  for spec in SPECS:
   if any(x['code']==spec[3] for x in d['counties']):
-   blocked.append(dict(pr=spec[0],reason='already present: no overwrite'));continue
+   require(any(x['pr']==spec[0] for x in result),'existing data not from this replay',spec[0]);continue
   try: shard,r=replay(spec,parent)
   except Exception as e:
    traceback.print_exc();blocked.append(dict(pr=spec[0],reason=str(e)));continue
