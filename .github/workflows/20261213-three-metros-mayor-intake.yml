@@ -1,0 +1,55 @@
+name: Replay and integrate 2026 three metro mayor village returns
+on:
+  push:
+    branches: [chat/village-three-metros-20261213]
+    paths: [.github/workflows/20261213-three-metros-mayor-intake.yml, scripts/build_2026_three_metros_mayor_intake.py]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: village-three-metros-intake-20261213
+  cancel-in-progress: false
+jobs:
+  intake:
+    if: github.ref == 'refs/heads/chat/village-three-metros-20261213'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          python -m pip install lxml pdfplumber
+          sudo apt-get install -y poppler-utils
+      - run: python scripts/build_2026_three_metros_mayor_intake.py
+      - run: |
+          node scripts/audit_village_elections.cjs
+          node --test tests/village-election-core.test.cjs tests/village-evaluation.test.cjs tests/village-research-2026-mayor-intake.test.cjs
+      - name: Verify fresh audit and commit isolated branch
+        run: |
+          node - <<'NODE'
+          const a=require('./reports/village-completeness.json');
+          const d=a.datasets.find(d=>d.dataset==='2026-mayor-regional');
+          if(a.errors.length||d.sourceUnits!==6720||d.candidateVoteCells!==22675||d.counties.length!==20)throw Error(JSON.stringify({errors:a.errors,units:d.sourceUnits,votes:d.candidateVoteCells,counties:d.counties.length}));
+          console.log(JSON.stringify(a.summary));
+          NODE
+          git add assets/village-elections sources/villages/research-ledger.json reports/village-completeness.json reports/village-completeness.md reports/village-evaluation.json reports/village-backfill-queue.json reports/village-by-election-queue.json reports/research-handoffs
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'data: replay and validate Taipei Taichung Tainan mayor village shards'
+          git push origin HEAD:chat/village-three-metros-20261213
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: three-metros-mayor-intake
+          path: |
+            reports/research-handoffs/20261213-three-metros-mayor-intake.json
+            reports/village-completeness.json
+            reports/village-completeness.md
+          retention-days: 30
