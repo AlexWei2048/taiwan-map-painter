@@ -283,6 +283,48 @@ def evidence_presence(repo, base, head, paths):
     return {"rows":rows,"allExact":bool(rows) and all(x["status"]=="identical" for x in rows),
             "formalAcceptance":False,"mayClose":False}
 
+def metrics(records):
+    """Measure explicitly recorded unique field gains, never PR count as gain."""
+    from datetime import datetime
+    accepted = set()
+    reviewed = set()
+    durations = []
+    gains = defaultdict(set)
+    corrections = defaultdict(set)
+    seen_ci = Counter()
+    for row in records:
+        if row.get("taskKey"):
+            k = row["taskKey"]
+            if row.get("reviewStartedAt"):
+                reviewed.add(k)
+            if row.get("acceptedAt") and row.get("acceptanceRef") and k in reviewed:
+                accepted.add(k)
+                if row.get("readyAt"):
+                    a = datetime.fromisoformat(row["acceptedAt"].replace("Z","+00:00"))
+                    b = datetime.fromisoformat(row["readyAt"].replace("Z","+00:00"))
+                    require(a.tzinfo and b.tzinfo and a>=b,"invalid acceptance times")
+                    durations.append((a-b).total_seconds()/3600)
+        if row.get("releaseSha") and row.get("liveVerificationRef"):
+            require(re.fullmatch(r"[0-9a-f]{40}",row["releaseSha"]),"invalid publication SHA")
+            for item in row.get("actualChanges",[]):
+                require(item["id"] and item["kind"] in {"vote_cell","statistics_field","candidate_field","mapping","exact_boundary","geography_event","evidence"},"invalid gain")
+                if item["change"]=="new" and item["kind"]!="evidence":
+                    gains[item["kind"]].add(item["id"])
+                elif item["change"]=="correction":
+                    corrections[item["kind"]].add(item["id"])
+        for run in row.get("ciRuns",[]):
+            require(run["head"] and run["check"] and run["runId"] and run["attempt"],"invalid CI reference")
+            seen_ci[(run["head"],run["check"],run["runId"],run["attempt"])]=1
+    groups=Counter((h,c) for h,c,_,_ in seen_ci)
+    return {"reviewedTaskKeys":len(reviewed),"acceptedTaskKeys":len(accepted),
+            "acceptanceRate":len(accepted)/len(reviewed) if reviewed else None,
+            "acceptanceHoursSamples":len(durations),
+            "meanAcceptanceHours":sum(durations)/len(durations) if durations else None,
+            "publishedNewByKind":{k:len(v) for k,v in gains.items()},
+            "publishedCorrectionsByKind":{k:len(v) for k,v in corrections.items()},
+            "uniqueCiAttempts":len(seen_ci),"repeatCiAttempts":sum(n-1 for n in groups.values()),
+            "note":"Only explicit event records; unknown coverage must not be interpreted as zero."}
+
 def selftest():
     with tempfile.TemporaryDirectory() as d:
         root = Path(d)
@@ -346,11 +388,14 @@ def selftest():
             pass
         else:
             raise AssertionError("invalid reconciliation accepted")
+    assert metrics([])["acceptanceRate"] is None
+    record={"releaseSha":"1"*40,"liveVerificationRef":"run", "actualChanges":[{"id":"x","kind":"vote_cell","change":"new"},{"id":"y","kind":"evidence","change":"new"}]}
+    assert metrics([record,record])["publishedNewByKind"]=={"vote_cell":1}
     return {"selftest":"passed"}
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)
-    p.add_argument("command",choices=["validate","plan","stage","replay","branch-check","evidence-presence","backlog","ledger","selftest"])
+    p.add_argument("command",choices=["validate","plan","stage","replay","branch-check","evidence-presence","backlog","ledger","metrics","selftest"])
     p.add_argument("path",nargs="?")
     p.add_argument("--repo",default=".")
     p.add_argument("--approval")
@@ -365,6 +410,8 @@ def main():
         result=backlog(load(a.path))
     elif a.command=="ledger":
         result=ledger(load(a.path))
+    elif a.command=="metrics":
+        result=metrics(load(a.path))
     elif a.command=="branch-check":
         result=branch_check(a.repo,a.base,a.head)
     elif a.command=="evidence-presence":
