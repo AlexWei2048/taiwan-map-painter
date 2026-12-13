@@ -1,0 +1,958 @@
+{
+  "metrics": {
+    "districts": 6,
+    "towns": 18,
+    "candidates": 51,
+    "stations": 540,
+    "villages": 358,
+    "stationCandidateCells": 4777,
+    "villageCandidateCells": 3076,
+    "stationStatisticCells": 2160,
+    "villageStatisticCells": 1432,
+    "mainComparedFields": 291,
+    "mainDifferences": 0,
+    "certifiedWinners": 36,
+    "countyRegionalStatistics": {
+      "registered_voters": 408773,
+      "ballots_cast": 272641,
+      "valid_votes": 264891,
+      "invalid_votes": 7750
+    }
+  },
+  "districtChecks": [
+    {
+      "contestId": "council:10010:01",
+      "stats": {
+        "registered_voters": 86471,
+        "ballots_cast": 55970,
+        "valid_votes": 54772,
+        "invalid_votes": 1198
+      },
+      "candidates": {
+        "1": {
+          "rawName": "黃榮俊",
+          "markRaw": "◎",
+          "gender": "男",
+          "votes": 4929,
+          "recommendation": "民主進步黨"
+        },
+        "2": {
+          "rawName": "黃榮利",
+          "markRaw": "◎",
+          "gender": "男",
+          "votes": 5087,
+          "recommendation": "民主進步黨"
+        },
+        "3": {
+          "rawName": "戴光宗",
+          "markRaw": "◎",
+          "gender": "男",
+          "votes": 9806,
+          "recommendation": "民主進步黨"
+        },
+        "4": {
+          "rawName": "江佩曄",
+          "markRaw": "◎",
+          "gender": "女",
+          "votes": 6790,
+          "recommendation": "民主進步黨"
+        },
+        "5": {
+          "rawName": "楊秀琴",
+          "markRaw": "",
+          "gender": "女",
+          "votes": 4234,
+          "recommendation": "無黨籍及未經政黨推薦"
+        },
+        "6": {
+          "rawName": "王啓澧",
+          "markRaw": "◎",
+          "gender": "男",
+          "votes": 6548,
+          "recommendation": "中國國民黨"
+        },
+        "7": {
+          "rawName": "黃惠汝",
+          "markRaw": "◎",
+          "gender": "女",
+          "votes": 5809,
+          "recommendation": "民主進步黨"
+        },
+        "8": {
+          "rawName": "賴瓊如",
+          "markRaw": "◎",
+          "gender": "女",
+          "votes": 4745,
+          "recommendation": "無黨籍及未經政黨推薦"
+        },
+        "9": {
+          "rawName": "詹琬蓁",
+          "markRaw": "◎",
+          "gender": "女",
+          "votes": 6824,
+          "recommendation": "中國國民黨"
+        }
+      },
+      "districtVotePage": "T1_10010010000000000.html",
+      "townChecks": [
+        {
+          "town": "鹿草鄉",
+          "townCecId": "110",
+          "stations": 20,
+          "villages": 15,
+          "statistics": {
+            "registered_voters": 12094,
+            "ballots_cast": 8211,
+            "valid_votes": 8038,
+            "invalid_votes": 173
+          },
+          "votesPage": "T1_10010011100000000.html",
+          "statsPage": "ST_10010011100000000.html",
+          "mainComparedFields": 9
+        },
+        {
+          "town": "太保市",
+          "townCecId": "010",
+          "stations": 44,
+          "villages": 18,
+          "statistics": {
+            "registered_voters": 32964,
+            "ballots_cast": 21754,
+            "valid_votes": 21292,
+            "invalid_votes": 462
+          },
+          "votesPage": "T1_10010010100000000.html",
+          "statsPage": "ST_10010010100000000.html",
+          "mainComparedFields": 9
+        },
+        {
+          "town": "水上鄉",
+          "townCecId": "120",
+          "stations": 48,
+          "villages": 26,
+          "statistics": {
+            "registered_voters": 41413,
+            "ballots_cast": 26005,
+            "valid_votes": 25442,
+            "invalid_votes": 563
+          },
+          "votesPage": "T1_10010011200000000.html",
+          "statsPage": "ST_10010011200000000.html",
+          "mainComparedFields": 9
+        }
+      ],
+      "seats": 8,
+      "womenReserved": 2,
+      "officialRegisteredEvidence": {
+        "field": "registered_voters",
+        "oldValue": 86471,
+        "currentMainSource": {
+          "url": "https://web.cec.gov.tw/api/file/53697b0f-0c0e-4ac0-96e2-2d253882d767.pdf",
+          "kind": "official_pre_election_registered_voters",
+          "method": "direct_official_table",
+          "page": 1,
+          "countyTotalCrosscheck": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf"
+        },
+        "officialValue": 86471,
+        "sumsFrom": [
+          {
+            "url": "https://vote.cec.gov.tw/2026-local/zh-TW/ST/10010011100000000.html",
+            "table": "嘉義縣 縣議員選舉 第1選舉區 鹿草鄉 選舉概況",
+            "sha256": "b43feaffb40cebde991d93f31a500da6cd6b86104a46d6ead941707b6a394362",
+            "reportedTownSubtotal": 12094
+          },
+          {
+            "url": "https://vote.cec.gov.tw/2026-local/zh-TW/ST/10010010100000000.html",
+            "table": "嘉義縣 縣議員選舉 第1選舉區 太保市 選舉概況",
+            "sha256": "8f9b3f1907dbbb456d1e5cb98d94b6d300be06c59fea63d613e9c668721ea257",
+            "reportedTownSubtotal": 32964
+          },
+          {
+            "url": "https://vote.cec.gov.tw/2026-local/zh-TW/ST/10010011200000000.html",
+            "table": "嘉義縣 縣議員選舉 第1選舉區 水上鄉 選舉概況",
+            "sha256": "d86d40abac59b353eae5aff6f14fa90ed517c25af21da71fea916e7f93a2703a",
+            "reportedTownSubtotal": 41413
+          }
+        ]
+      },
+      "certifiedWinners": 8,
+      "mainFieldsCompared": 51
+    },
+    {
+      "contestId": "council:10010:02",
+      "stats": {
+        "registered_voters": 84947,
+        "ballots_cast": 56602,
+        "valid_votes": 55210,
+        "invalid_votes": 1392
+      },
+      "candidates": {
+        "1": {
+          "rawName": "劉明宗",
+          "markRaw": "",
+          "gender": "男",
+          "votes": 918,
+          "recommendation": "無黨籍及未經政黨推薦"
+        },
+        "2": {
+          "rawName": "簡嘉億",
+          "markRaw": "◎",
+          "gender": "男",
+          "votes": 7649,
+          "recommendation": "中國國民黨"
+        },
+        "3": {
+          "rawName": "魏彰儀",
+          "markRaw": "",
+          "gender": "男",
+          "votes": 177,
+          "recommendation": "無黨籍及未經政黨推薦"
+        },
+        "4": {
+          "rawName": "陳育勝",
+          "markRaw": "",
+          "gender": "男",
+          "votes": 306,
+          "recommendation": "無黨籍及未經政黨推薦"
+        },
+        "5": {
+          "rawName": "陳慶桐",
+          "markRaw": "◎",
+          "gender": "男",
+          "votes": 5551,
+          "recommendation": "無黨籍及未經政黨推薦"
+        },
+        "6": {
+          "rawName": "林秀琴",
+          "markRaw": "◎",
+          "gender": "女",
+          "votes": 4104,
+          "recommendation": "民主進步黨"
+        },
+        "7": {
+          "rawName": "何秀英",
+          "markRaw": "◎",
+          "gender": "女",
+          "votes": 4708,
+          "recommendation": "無黨籍及未經政黨推薦"
+        },
+        "8": {
+          "rawName": "陳文忠",
+          "markRaw": "",
+          "gender": "男",
+          "votes": 2942,
+          "recommendation": "無黨籍及未經政黨推薦"
+        },
+        "9": {
+          "rawName": "黃啟豪",
+          "markRaw": "◎",
+          "gender": "男",
+          "votes": 9871,
+          "recommendation": "民主進步黨"
+        },
+        "10": {
+          "rawName": "林岱杰",
+          "markRaw": "◎",
+          "gender": "男",
+          "votes": 6196,
+          "recommendation": "無黨籍及未經政黨推薦"
+        },
+        "11": {
+          "rawName": "廖昱婧",
+          "markRaw": "",
+          "gender": "女",
+          "votes": 1019,
+          "recommendation": "無黨籍及未經政黨推薦"
+        },
+        "12": {
+          "rawName": "何文華",
+          "markRaw": "◎",
+          "gender": "男",
+          "votes": 6156,
+          "recommendation": "民主進步黨"
+        },
+        "13": {
+          "rawName": "許韶珍",
+          "markRaw": "",
+          "gender": "女",
+          "votes": 181,
+          "recommendation": "無黨籍及未經政黨推薦"
+        },
+        "14": {
+          "rawName": "林淑完",
+          "markRaw": "◎",
+          "gender": "女",
+          "votes": 5432,
+          "recommendation": "民主進步黨"
+        }
+      },
+      "districtVotePage": "T1_10010020000000000.html",
+      "townChecks": [
+        {
+          "town": "民雄鄉",
+          "townCecId": "050",
+          "stations": 53,
+          "villages": 29,
+          "statistics": {
+            "registered_voters": 59766,
+            "ballots_cast": 38807,
+            "valid_votes": 37808,
+            "invalid_votes": 999
+          },
+          "votesPage": "T1_10010020500000000.html",
+          "statsPage": "ST_10010020500000000.html",
+          "mainComparedFields": 14
+        },
+        {
+          "town": "新港鄉",
+          "townCecId": "070",
+          "stations": 34,
+          "villages": 23,
+          "statistics": {
+            "registered_voters": 25181,
+            "ballots_cast": 17795,
+            "valid_votes": 17402,
+            "invalid_votes": 393
+          },
+          "votesPage": "T1_10010020700000000.html",
+          "statsPage": "ST_10010020700000000.html",
+          "mainComparedFields": 14
+        }
+      ],
+      "seats": 8,
+      "womenReserved": 2,
+      "officialRegisteredEvidence": {
+        "field": "registered_voters",
+        "oldValue": 84947,
+        "currentMainSource": {
+          "url": "https://web.cec.gov.tw/api/file/53697b0f-0c0e-4ac0-96e2-2d253882d767.pdf",
+          "kind": "official_pre_election_registered_voters",
+          "method": "direct_official_table",
+          "page": 1,
+          "countyTotalCrosscheck": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf"
+        },
+        "officialValue": 84947,
+        "sumsFrom": [
+          {
+            "url": "https://vote.cec.gov.tw/2026-local/zh-TW/ST/10010020500000000.html",
+            "table": "嘉義縣 縣議員選舉 第2選舉區 民雄鄉 選舉概況",
+            "sha256": "306e01470de2a221a67fc56945e4ced02598cb0ed955a4944d87be0d362e2e9f",
+            "reportedTownSubtotal": 59766
+          },
+          {
+            "url": "https://vote.cec.gov.tw/2026-local/zh-TW/ST/10010020700000000.html",
+            "table": "嘉義縣 縣議員選舉 第2選舉區 新港鄉 選舉概況",
+            "sha256": "abeb205951c6ab9bdc841334ddd5da0464dea57d28b766ee180f4fe7d412408c",
+            "reportedTownSubtotal": 25181
+          }
+        ]
+      },
+      "certifiedWinners": 8,
+      "mainFieldsCompared": 62
+    },
+    {
+      "contestId": "council:10010:03",
+      "stats": {
+        "registered_voters": 51983,
+        "ballots_cast": 35962,
+        "valid_votes": 34858,
+        "invalid_votes": 1104
+      },
+      "candidates": {
+        "1": {
+          "rawName": "江明赫",
+          "markRaw": "",
+          "gender": "男",
+          "votes": 3576,
+          "recommendation": "無黨籍及未經政黨推薦"
+        },
+        "2": {
+          "rawName": "吳思蓉",
+          "markRaw": "",
+          "gender": "女",
+          "votes": 4061,
+          "recommendation": "中國國民黨"
+        },
+        "3": {
+          "rawName": "江志明",
+          "markRaw": "◎",
+          "gender": "男",
+          "votes": 6518,
+          "recommendation": "民主進步黨"
+        },
+        "4": {
+          "rawName": "孫維聰",
+          "markRaw": "◎",
+          "gender": "男",
+          "votes": 7117,
+          "recommendation": "民主進步黨"
+        },
+        "5": {
+          "rawName": "簡志偉",
+          "markRaw": "",
+          "gender": "男",
+          "votes": 3029,
+          "recommendation": "無黨籍及未經政黨推薦"
+        },
+        "6": {
+          "rawName": "陳靖雅",
+          "markRaw": "◎",
+          "gender": "女",
+          "votes": 5628,
+          "recommendation": "中國國民黨"
+        },
+        "7": {
+          "rawName": "莊信宗",
+          "markRaw": "◎",
+          "gender": "男",
+          "votes": 4929,
+          "recommendation": "民主進步黨"
+        }
+      },
+      "districtVotePage": "T1_10010030000000000.html",
+      "townChecks": [
+        {
+          "town": "大林鎮",
+          "townCecId": "040",
+          "stations": 28,
+          "villages": 21,
+          "statistics": {
+            "registered_voters": 25593,
+            "ballots_cast": 17222,
+            "valid_votes": 16692,
+            "invalid_votes": 530
+          },
+          "votesPage": "T1_10010030400000000.html",
+          "statsPage": "ST_10010030400000000.html",
+          "mainComparedFields": 7
+        },
+        {
+          "town": "溪口鄉",
+          "townCecId": "060",
+          "stations": 17,
+          "villages": 14,
+          "statistics": {
+            "registered_voters": 11280,
+            "ballots_cast": 8305,
+            "valid_votes": 8040,
+            "invalid_votes": 265
+          },
+          "votesPage": "T1_10010030600000000.html",
+          "statsPage": "ST_10010030600000000.html",
+          "mainComparedFields": 7
+        },
+        {
+          "town": "梅山鄉",
+          "townCecId": "150",
+          "stations": 24,
+          "villages": 18,
+          "statistics": {
+            "registered_voters": 15110,
+            "ballots_cast": 10435,
+            "valid_votes": 10126,
+            "invalid_votes": 309
+          },
+          "votesPage": "T1_10010031500000000.html",
+          "statsPage": "ST_10010031500000000.html",
+          "mainComparedFields": 7
+        }
+      ],
+      "seats": 4,
+      "womenReserved": 1,
+      "officialRegisteredEvidence": {
+        "field": "registered_voters",
+        "oldValue": 51983,
+        "currentMainSource": {
+          "url": "https://web.cec.gov.tw/api/file/53697b0f-0c0e-4ac0-96e2-2d253882d767.pdf",
+          "kind": "official_pre_election_registered_voters",
+          "method": "direct_official_table",
+          "page": 1,
+          "countyTotalCrosscheck": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf"
+        },
+        "officialValue": 51983,
+        "sumsFrom": [
+          {
+            "url": "https://vote.cec.gov.tw/2026-local/zh-TW/ST/10010030400000000.html",
+            "table": "嘉義縣 縣議員選舉 第3選舉區 大林鎮 選舉概況",
+            "sha256": "74f881bce760259fce702843ae96b1a991aaa39d66a6bec9f5aa9bd5c5bcd164",
+            "reportedTownSubtotal": 25593
+          },
+          {
+            "url": "https://vote.cec.gov.tw/2026-local/zh-TW/ST/10010030600000000.html",
+            "table": "嘉義縣 縣議員選舉 第3選舉區 溪口鄉 選舉概況",
+            "sha256": "e26cd7682ff67c10728d2c6c3edd710ef3bcac7f923f5d6590a7c35fea9fb480",
+            "reportedTownSubtotal": 11280
+          },
+          {
+            "url": "https://vote.cec.gov.tw/2026-local/zh-TW/ST/10010031500000000.html",
+            "table": "嘉義縣 縣議員選舉 第3選舉區 梅山鄉 選舉概況",
+            "sha256": "1fef7583c91522494873a7f0f9c8662b9081cbe08d403b705050fcca8d83fe43",
+            "reportedTownSubtotal": 15110
+          }
+        ]
+      },
+      "certifiedWinners": 4,
+      "mainFieldsCompared": 41
+    },
+    {
+      "contestId": "council:10010:04",
+      "stats": {
+        "registered_voters": 71163,
+        "ballots_cast": 49206,
+        "valid_votes": 47565,
+        "invalid_votes": 1641
+      },
+      "candidates": {
+        "1": {
+          "rawName": "潘麗惠",
+          "markRaw": "◎",
+          "gender": "女",
+          "votes": 5465,
+          "recommendation": "無黨籍及未經政黨推薦"
+        },
+        "2": {
+          "rawName": "黃鈺惠",
+          "markRaw": "◎",
+          "gender": "女",
+          "votes": 7740,
+          "recommendation": "民主進步黨"
+        },
+        "3": {
+          "rawName": "姜鈞翔",
+          "markRaw": "",
+          "gender": "男",
+          "votes": 4366,
+          "recommendation": "無黨籍及未經政黨推薦"
+        },
+        "4": {
+          "rawName": "呂文正",
+          "markRaw": "◎",
+          "gender": "男",
+          "votes": 8658,
+          "recommendation": "民主進步黨"
+        },
+        "5": {
+          "rawName": "蔡政宜",
+          "markRaw": "◎",
+          "gender": "男",
+          "votes": 6170,
+          "recommendation": "無黨籍及未經政黨推薦"
+        },
+        "6": {
+          "rawName": "陳怡岳",
+          "markRaw": "◎",
+          "gender": "男",
+          "votes": 7192,
+          "recommendation": "民主進步黨"
+        },
+        "7": {
+          "rawName": "萬家甫",
+          "markRaw": "",
+          "gender": "男",
+          "votes": 1497,
+          "recommendation": "台灣民眾黨"
+        },
+        "8": {
+          "rawName": "李佳豪",
+          "markRaw": "◎",
+          "gender": "男",
+          "votes": 6477,
+          "recommendation": "中國國民黨"
+        }
+      },
+      "districtVotePage": "T1_10010040000000000.html",
+      "townChecks": [
+        {
+          "town": "朴子市",
+          "townCecId": "020",
+          "stations": 37,
+          "villages": 27,
+          "statistics": {
+            "registered_voters": 33605,
+            "ballots_cast": 23428,
+            "valid_votes": 22735,
+            "invalid_votes": 693
+          },
+          "votesPage": "T1_10010040200000000.html",
+          "statsPage": "ST_10010040200000000.html",
+          "mainComparedFields": 8
+        },
+        {
+          "town": "六腳鄉",
+          "townCecId": "080",
+          "stations": 30,
+          "villages": 25,
+          "statistics": {
+            "registered_voters": 18061,
+            "ballots_cast": 12591,
+            "valid_votes": 12069,
+            "invalid_votes": 522
+          },
+          "votesPage": "T1_10010040800000000.html",
+          "statsPage": "ST_10010040800000000.html",
+          "mainComparedFields": 8
+        },
+        {
+          "town": "東石鄉",
+          "townCecId": "090",
+          "stations": 28,
+          "villages": 23,
+          "statistics": {
+            "registered_voters": 19497,
+            "ballots_cast": 13187,
+            "valid_votes": 12761,
+            "invalid_votes": 426
+          },
+          "votesPage": "T1_10010040900000000.html",
+          "statsPage": "ST_10010040900000000.html",
+          "mainComparedFields": 8
+        }
+      ],
+      "seats": 6,
+      "womenReserved": 1,
+      "officialRegisteredEvidence": {
+        "field": "registered_voters",
+        "oldValue": 71163,
+        "currentMainSource": {
+          "url": "https://web.cec.gov.tw/api/file/53697b0f-0c0e-4ac0-96e2-2d253882d767.pdf",
+          "kind": "official_pre_election_registered_voters",
+          "method": "direct_official_table",
+          "page": 1,
+          "countyTotalCrosscheck": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf"
+        },
+        "officialValue": 71163,
+        "sumsFrom": [
+          {
+            "url": "https://vote.cec.gov.tw/2026-local/zh-TW/ST/10010040200000000.html",
+            "table": "嘉義縣 縣議員選舉 第4選舉區 朴子市 選舉概況",
+            "sha256": "08041a2a63e5aeaa0cfce9a9910d5ca90353043086cc209d1da375d830391a7a",
+            "reportedTownSubtotal": 33605
+          },
+          {
+            "url": "https://vote.cec.gov.tw/2026-local/zh-TW/ST/10010040800000000.html",
+            "table": "嘉義縣 縣議員選舉 第4選舉區 六腳鄉 選舉概況",
+            "sha256": "b4f3c198ab87f752e2d2f24cd005eac406e54dacf3f745f1f213a91fc48b82f7",
+            "reportedTownSubtotal": 18061
+          },
+          {
+            "url": "https://vote.cec.gov.tw/2026-local/zh-TW/ST/10010040900000000.html",
+            "table": "嘉義縣 縣議員選舉 第4選舉區 東石鄉 選舉概況",
+            "sha256": "e6b76ce417c45c192b18cea481d7be0e577c3c20fee99cf6fa6fb3f9f6514228",
+            "reportedTownSubtotal": 19497
+          }
+        ]
+      },
+      "certifiedWinners": 6,
+      "mainFieldsCompared": 46
+    },
+    {
+      "contestId": "council:10010:05",
+      "stats": {
+        "registered_voters": 35330,
+        "ballots_cast": 24418,
+        "valid_votes": 23567,
+        "invalid_votes": 851
+      },
+      "candidates": {
+        "1": {
+          "rawName": "翁聰賢",
+          "markRaw": "",
+          "gender": "男",
+          "votes": 5188,
+          "recommendation": "民主進步黨"
+        },
+        "2": {
+          "rawName": "蔡信典",
+          "markRaw": "◎",
+          "gender": "男",
+          "votes": 5813,
+          "recommendation": "中國國民黨"
+        },
+        "3": {
+          "rawName": "黃金茂",
+          "markRaw": "◎",
+          "gender": "男",
+          "votes": 6241,
+          "recommendation": "無黨籍及未經政黨推薦"
+        },
+        "4": {
+          "rawName": "陳鳳梅",
+          "markRaw": "◎",
+          "gender": "女",
+          "votes": 6325,
+          "recommendation": "民主進步黨"
+        }
+      },
+      "districtVotePage": "T1_10010050000000000.html",
+      "townChecks": [
+        {
+          "town": "布袋鎮",
+          "townCecId": "030",
+          "stations": 29,
+          "villages": 23,
+          "statistics": {
+            "registered_voters": 21012,
+            "ballots_cast": 13834,
+            "valid_votes": 13343,
+            "invalid_votes": 491
+          },
+          "votesPage": "T1_10010050300000000.html",
+          "statsPage": "ST_10010050300000000.html",
+          "mainComparedFields": 4
+        },
+        {
+          "town": "義竹鄉",
+          "townCecId": "100",
+          "stations": 28,
+          "villages": 22,
+          "statistics": {
+            "registered_voters": 14318,
+            "ballots_cast": 10584,
+            "valid_votes": 10224,
+            "invalid_votes": 360
+          },
+          "votesPage": "T1_10010051000000000.html",
+          "statsPage": "ST_10010051000000000.html",
+          "mainComparedFields": 4
+        }
+      ],
+      "seats": 3,
+      "womenReserved": 0,
+      "officialRegisteredEvidence": {
+        "field": "registered_voters",
+        "oldValue": 35330,
+        "currentMainSource": {
+          "url": "https://web.cec.gov.tw/api/file/53697b0f-0c0e-4ac0-96e2-2d253882d767.pdf",
+          "kind": "official_pre_election_registered_voters",
+          "method": "direct_official_table",
+          "page": 1,
+          "countyTotalCrosscheck": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf"
+        },
+        "officialValue": 35330,
+        "sumsFrom": [
+          {
+            "url": "https://vote.cec.gov.tw/2026-local/zh-TW/ST/10010050300000000.html",
+            "table": "嘉義縣 縣議員選舉 第5選舉區 布袋鎮 選舉概況",
+            "sha256": "fc56f941339d665bb03e6f97ea5dac053607c4bff7ab0e246ab636dfee13e339",
+            "reportedTownSubtotal": 21012
+          },
+          {
+            "url": "https://vote.cec.gov.tw/2026-local/zh-TW/ST/10010051000000000.html",
+            "table": "嘉義縣 縣議員選舉 第5選舉區 義竹鄉 選舉概況",
+            "sha256": "17b3e717b24450ab21b4c2bbb116f470c15b2020d8aaec2333dddf0ac6120cec",
+            "reportedTownSubtotal": 14318
+          }
+        ]
+      },
+      "certifiedWinners": 3,
+      "mainFieldsCompared": 22
+    },
+    {
+      "contestId": "council:10010:06",
+      "stats": {
+        "registered_voters": 78879,
+        "ballots_cast": 50483,
+        "valid_votes": 48919,
+        "invalid_votes": 1564
+      },
+      "candidates": {
+        "1": {
+          "rawName": "詹黃素蓮",
+          "markRaw": "◎",
+          "gender": "女",
+          "votes": 5760,
+          "recommendation": "中國國民黨"
+        },
+        "2": {
+          "rawName": "陳柏麟",
+          "markRaw": "◎",
+          "gender": "男",
+          "votes": 7102,
+          "recommendation": "民主進步黨"
+        },
+        "3": {
+          "rawName": "張明達",
+          "markRaw": "◎",
+          "gender": "男",
+          "votes": 9712,
+          "recommendation": "民主進步黨"
+        },
+        "4": {
+          "rawName": "詹志暉",
+          "markRaw": "",
+          "gender": "男",
+          "votes": 3566,
+          "recommendation": "無黨籍及未經政黨推薦"
+        },
+        "5": {
+          "rawName": "羅士洋",
+          "markRaw": "◎",
+          "gender": "男",
+          "votes": 3851,
+          "recommendation": "民主進步黨"
+        },
+        "6": {
+          "rawName": "張倖鈺",
+          "markRaw": "",
+          "gender": "女",
+          "votes": 1317,
+          "recommendation": "無黨籍及未經政黨推薦"
+        },
+        "7": {
+          "rawName": "莊竣傑",
+          "markRaw": "◎",
+          "gender": "男",
+          "votes": 5415,
+          "recommendation": "無黨籍及未經政黨推薦"
+        },
+        "8": {
+          "rawName": "江季珍",
+          "markRaw": "◎",
+          "gender": "女",
+          "votes": 4292,
+          "recommendation": "民主進步黨"
+        },
+        "9": {
+          "rawName": "曾亮哲",
+          "markRaw": "◎",
+          "gender": "男",
+          "votes": 7904,
+          "recommendation": "民主進步黨"
+        }
+      },
+      "districtVotePage": "T1_10010060000000000.html",
+      "townChecks": [
+        {
+          "town": "中埔鄉",
+          "townCecId": "130",
+          "stations": 44,
+          "villages": 22,
+          "statistics": {
+            "registered_voters": 36330,
+            "ballots_cast": 21812,
+            "valid_votes": 21090,
+            "invalid_votes": 722
+          },
+          "votesPage": "T1_10010061300000000.html",
+          "statsPage": "ST_10010061300000000.html",
+          "mainComparedFields": 9
+        },
+        {
+          "town": "竹崎鄉",
+          "townCecId": "140",
+          "stations": 38,
+          "villages": 24,
+          "statistics": {
+            "registered_voters": 28230,
+            "ballots_cast": 18767,
+            "valid_votes": 18339,
+            "invalid_votes": 428
+          },
+          "votesPage": "T1_10010061400000000.html",
+          "statsPage": "ST_10010061400000000.html",
+          "mainComparedFields": 9
+        },
+        {
+          "town": "番路鄉",
+          "townCecId": "160",
+          "stations": 16,
+          "villages": 11,
+          "statistics": {
+            "registered_voters": 9101,
+            "ballots_cast": 6463,
+            "valid_votes": 6200,
+            "invalid_votes": 263
+          },
+          "votesPage": "T1_10010061600000000.html",
+          "statsPage": "ST_10010061600000000.html",
+          "mainComparedFields": 9
+        },
+        {
+          "town": "大埔鄉",
+          "townCecId": "170",
+          "stations": 10,
+          "villages": 5,
+          "statistics": {
+            "registered_voters": 3619,
+            "ballots_cast": 2466,
+            "valid_votes": 2343,
+            "invalid_votes": 123
+          },
+          "votesPage": "T1_10010061700000000.html",
+          "statsPage": "ST_10010061700000000.html",
+          "mainComparedFields": 9
+        },
+        {
+          "town": "阿里山鄉",
+          "townCecId": "180",
+          "stations": 12,
+          "villages": 12,
+          "statistics": {
+            "registered_voters": 1599,
+            "ballots_cast": 975,
+            "valid_votes": 947,
+            "invalid_votes": 28
+          },
+          "votesPage": "T1_10010061800000000.html",
+          "statsPage": "ST_10010061800000000.html",
+          "mainComparedFields": 9
+        }
+      ],
+      "seats": 7,
+      "womenReserved": 1,
+      "officialRegisteredEvidence": {
+        "field": "registered_voters",
+        "oldValue": 78879,
+        "currentMainSource": {
+          "url": "https://web.cec.gov.tw/api/file/53697b0f-0c0e-4ac0-96e2-2d253882d767.pdf",
+          "kind": "official_pre_election_registered_voters",
+          "method": "direct_official_table",
+          "page": 1,
+          "countyTotalCrosscheck": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf"
+        },
+        "officialValue": 78879,
+        "sumsFrom": [
+          {
+            "url": "https://vote.cec.gov.tw/2026-local/zh-TW/ST/10010061300000000.html",
+            "table": "嘉義縣 縣議員選舉 第6選舉區 中埔鄉 選舉概況",
+            "sha256": "ac7c273a278ada92ec2e4a8f794a944d021e2c4e586ecbf68765f79eb1cd26ac",
+            "reportedTownSubtotal": 36330
+          },
+          {
+            "url": "https://vote.cec.gov.tw/2026-local/zh-TW/ST/10010061400000000.html",
+            "table": "嘉義縣 縣議員選舉 第6選舉區 竹崎鄉 選舉概況",
+            "sha256": "957e12b8faceb5abef64ff0af8e32d5a79f56cf38809057615c819b5fa2e5835",
+            "reportedTownSubtotal": 28230
+          },
+          {
+            "url": "https://vote.cec.gov.tw/2026-local/zh-TW/ST/10010061600000000.html",
+            "table": "嘉義縣 縣議員選舉 第6選舉區 番路鄉 選舉概況",
+            "sha256": "8f15b3191da5a359cfbd0f4976ee9d3bcce930bf81490717d838638a448ad325",
+            "reportedTownSubtotal": 9101
+          },
+          {
+            "url": "https://vote.cec.gov.tw/2026-local/zh-TW/ST/10010061700000000.html",
+            "table": "嘉義縣 縣議員選舉 第6選舉區 大埔鄉 選舉概況",
+            "sha256": "175109035eaa635db70c8a0d7beaf1db87dacf40a428c24aa856fc70c6de168d",
+            "reportedTownSubtotal": 3619
+          },
+          {
+            "url": "https://vote.cec.gov.tw/2026-local/zh-TW/ST/10010061800000000.html",
+            "table": "嘉義縣 縣議員選舉 第6選舉區 阿里山鄉 選舉概況",
+            "sha256": "69bf54c2fa16a1dc100f30225d16d2ebff58124f9790811c3759a68e26fe73da",
+            "reportedTownSubtotal": 1599
+          }
+        ]
+      },
+      "certifiedWinners": 7,
+      "mainFieldsCompared": 69
+    }
+  ],
+  "differences": [],
+  "taiwanvotesVillageCandidateCellsMatched": 3076,
+  "independentSources": {
+    "nccu": "no corresponding 2026 item in published catalog",
+    "taiwanvotes": "record, CEC-derived comparison not independent tally"
+  },
+  "boundary": "map reference only"
+}

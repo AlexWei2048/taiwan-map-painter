@@ -1,0 +1,49 @@
+{
+  "parent": {
+    "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/08207e7dad862cd39f1d7fdfa4b82b3429a114d5/assets/history-2026.json",
+    "sha256": "266ed0bbbfe63f0d81b33d59ad91ffefae49329f8aec29e4228be538c00a73f6",
+    "commit": "08207e7dad862cd39f1d7fdfa4b82b3429a114d5"
+  },
+  "currentMap": {
+    "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/08207e7dad862cd39f1d7fdfa4b82b3429a114d5/assets/map-villages-current-4.json",
+    "sha256": "d7795d93b77dd8e69c72e87a1a01ce6e9446c5699a2304d3825b98e074e956eb",
+    "role": "reference only"
+  },
+  "scope": {
+    "url": "https://info.cec.gov.tw/vote2026/static/json/tbox/10004/0110004.json",
+    "sha256": "4c2b8f49195a51d03ecb09ad8c377e27efbddec5980f25699f753ec963762bd9",
+    "voterCode": "01"
+  },
+  "noticePageIndex": {
+    "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/5abc091296a707be4352c5108ef381bd8730d980/sources/history-expansion/research/2026-hsinchu-county-magistrate-village-returns/notice-page-index.json.gz",
+    "sha256": "70381fc0bfb7bd83514f85d2106c18216ccf223ef52fa231faa3de631c2db4d9",
+    "pr": 773
+  },
+  "reference": {
+    "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/5abc091296a707be4352c5108ef381bd8730d980/sources/history-expansion/research/2026-hsinchu-county-magistrate-village-returns/reference-match.json.gz",
+    "sha256": "8c17a5f3da7c65a8274f1bfe49231356a1d69e34fe5c7bd336c7057c323f0125",
+    "pr": 773
+  },
+  "legal": {
+    "url": "https://info.cec.gov.tw/vote2026/static/file/2074fdd683844689b5bbdfe0e3ac48b3.pdf",
+    "sha256": "827bd5169868721cd45186c88ddc4206e17d6f202be07d02ebba80797b144629",
+    "pages": [
+      7
+    ],
+    "document": "中選務字第1153150253號"
+  },
+  "winners": {
+    "url": "https://web.cec.gov.tw/api/file/75e342d7-567e-48b9-bf11-bf9bf690df09.pdf",
+    "sha256": "0200a50191f8d473a620b4d0122251b0bd6d7ca826f61df3ef5bb4a2c7e87794",
+    "pages": [
+      16,
+      17
+    ],
+    "role": "formal winners"
+  },
+  "taiwanvotes": {
+    "url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E6%96%B0%E7%AB%B9%E7%B8%A3.csv?v=20261204022701",
+    "sha256": "745475f177ff9a1bfd5e4318bb5562ed34bb6a4137009252acd9980052948dc2",
+    "role": "same-origin comparison; not three independent counts"
+  }
+}

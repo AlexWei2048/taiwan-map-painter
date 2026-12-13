@@ -1,0 +1,1466 @@
+{
+  "metrics": {
+    "districts": 11,
+    "towns": 13,
+    "districtTownSubtotals": 14,
+    "candidates": 58,
+    "stations": 492,
+    "villages": 193,
+    "stationCandidateCells": 3716,
+    "villageCandidateCells": 1103,
+    "stationStatisticCells": 1968,
+    "villageStatisticCells": 772,
+    "mainComparedFields": 310,
+    "mainMatchedFields": 310,
+    "mainDifferences": 0,
+    "certifiedWinners": 34,
+    "countyRegionalStatistics": {
+      "registered_voters": 462328,
+      "ballots_cast": 299086,
+      "valid_votes": 289047,
+      "invalid_votes": 10039
+    }
+  },
+  "districtChecks": [
+    {
+      "contestId": "council:10004:01",
+      "stats": {
+        "registered_voters": 53422,
+        "ballots_cast": 34926,
+        "valid_votes": 34132,
+        "invalid_votes": 794
+      },
+      "candidates": {
+        "1": {
+          "rawName": "王炳漢",
+          "markRaw": "◎",
+          "gender": "男",
+          "votes": 7814,
+          "recommendation": "中國國民黨"
+        },
+        "2": {
+          "rawName": "陳凱榮",
+          "markRaw": "◎",
+          "gender": "男",
+          "votes": 6638,
+          "recommendation": "中國國民黨"
+        },
+        "3": {
+          "rawName": "陳秀玲",
+          "markRaw": "",
+          "gender": "女",
+          "votes": 1509,
+          "recommendation": "無黨籍及未經政黨推薦"
+        },
+        "4": {
+          "rawName": "李雅芬",
+          "markRaw": "◎",
+          "gender": "女",
+          "votes": 5398,
+          "recommendation": "時代力量"
+        },
+        "5": {
+          "rawName": "鄭美琴",
+          "markRaw": "",
+          "gender": "女",
+          "votes": 4171,
+          "recommendation": "無黨籍及未經政黨推薦"
+        },
+        "6": {
+          "rawName": "張珈源",
+          "markRaw": "◎",
+          "gender": "男",
+          "votes": 8602,
+          "recommendation": "民主進步黨"
+        }
+      },
+      "candidateBindings": {
+        "2": {
+          "candidateId": "council:10004:01:001",
+          "existingProjectName": "陈凯荣",
+          "existingParty": "中国国民党",
+          "existingGender": "男"
+        },
+        "1": {
+          "candidateId": "council:10004:01:002",
+          "existingProjectName": "王炳汉",
+          "existingParty": "中国国民党",
+          "existingGender": "男"
+        },
+        "6": {
+          "candidateId": "council:10004:01:003",
+          "existingProjectName": "张珈源",
+          "existingParty": "民主进步党",
+          "existingGender": "男"
+        },
+        "4": {
+          "candidateId": "council:10004:01:004",
+          "existingProjectName": "李雅芬",
+          "existingParty": "时代力量",
+          "existingGender": "女"
+        },
+        "5": {
+          "candidateId": "council:10004:01:005",
+          "existingProjectName": "郑美琴",
+          "existingParty": "无党籍",
+          "existingGender": "女"
+        },
+        "3": {
+          "candidateId": "council:10004:01:006",
+          "existingProjectName": "陈秀玲",
+          "existingParty": "无党籍",
+          "existingGender": "女"
+        }
+      },
+      "districtVotePage": "T1_10004010000000000.html",
+      "townChecks": [
+        {
+          "town": "竹北市",
+          "townCecId": "010",
+          "stations": 49,
+          "villages": 15,
+          "statistics": {
+            "registered_voters": 53422,
+            "ballots_cast": 34926,
+            "valid_votes": 34132,
+            "invalid_votes": 794
+          },
+          "votesPage": "T1_10004010100000000.html",
+          "statsPage": "ST_10004010100000000.html",
+          "mainComparedFields": 6
+        }
+      ],
+      "seats": 4,
+      "womenReserved": 1,
+      "officialRegisteredEvidence": {
+        "field": "registered_voters",
+        "oldValue": 53422,
+        "currentMainSource": {
+          "url": "https://zh.wikipedia.org/wiki/2026年中華民國直轄市議員及縣市議員選舉選舉區投票結果列表",
+          "kind": "secondary_district_electorates_county_total_reconciled",
+          "countyTotalCrosscheck": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
+          "sourceDate": null,
+          "retrievedOn": "2026-11-29",
+          "pendingOfficialTable": true
+        },
+        "officialValue": 53422,
+        "sumsFrom": [
+          {
+            "url": "https://vote.cec.gov.tw/2026-local/zh-TW/ST/10004010100000000.html",
+            "table": "新竹縣 縣議員選舉 第1選舉區 竹北市 選舉概況",
+            "sha256": "3538b9eb4014f5816ee82ff4e8ff01998a9dda3049e0fe24039480d0b50b2945",
+            "reportedTownSubtotal": 53422
+          }
+        ]
+      },
+      "certifiedWinners": 4,
+      "mainFieldsCompared": 30
+    },
+    {
+      "contestId": "council:10004:02",
+      "stats": {
+        "registered_voters": 109288,
+        "ballots_cast": 71642,
+        "valid_votes": 70088,
+        "invalid_votes": 1554
+      },
+      "candidates": {
+        "1": {
+          "rawName": "林禹佑",
+          "markRaw": "◎",
+          "gender": "男",
+          "votes": 7847,
+          "recommendation": "中國國民黨"
+        },
+        "2": {
+          "rawName": "范揚琪",
+          "markRaw": "",
+          "gender": "男",
+          "votes": 1506,
+          "recommendation": "無黨籍及未經政黨推薦"
+        },
+        "3": {
+          "rawName": "戴佩如",
+          "markRaw": "",
+          "gender": "女",
+          "votes": 3301,
+          "recommendation": "中國國民黨"
+        },
+        "4": {
+          "rawName": "杜文中",
+          "markRaw": "",
+          "gender": "男",
+          "votes": 3263,
+          "recommendation": "中國國民黨"
+        },
+        "5": {
+          "rawName": "邱靖雅",
+          "markRaw": "◎",
+          "gender": "女",
+          "votes": 6704,
+          "recommendation": "中國國民黨"
+        },
+        "6": {
+          "rawName": "歐陽霆",
+          "markRaw": "◎",
+          "gender": "男",
+          "votes": 8054,
+          "recommendation": "民主進步黨"
+        },
+        "7": {
+          "rawName": "游雅婷",
+          "markRaw": "◎",
+          "gender": "女",
+          "votes": 6187,
+          "recommendation": "台灣民眾黨"
+        },
+        "8": {
+          "rawName": "朱健銘",
+          "markRaw": "◎",
+          "gender": "男",
+          "votes": 5714,
+          "recommendation": "無黨籍及未經政黨推薦"
+        },
+        "9": {
+          "rawName": "蔡志環",
+          "markRaw": "",
+          "gender": "女",
+          "votes": 3854,
+          "recommendation": "中國國民黨"
+        },
+        "10": {
+          "rawName": "邵啟月",
+          "markRaw": "◎",
+          "gender": "女",
+          "votes": 6063,
+          "recommendation": "民主進步黨"
+        },
+        "11": {
+          "rawName": "蔡蕥鍹",
+          "markRaw": "◎",
+          "gender": "女",
+          "votes": 4410,
+          "recommendation": "民主進步黨"
+        },
+        "12": {
+          "rawName": "范格菱",
+          "markRaw": "",
+          "gender": "女",
+          "votes": 3756,
+          "recommendation": "民主進步黨"
+        },
+        "13": {
+          "rawName": "張育慈",
+          "markRaw": "◎",
+          "gender": "女",
+          "votes": 3991,
+          "recommendation": "時代力量"
+        },
+        "14": {
+          "rawName": "林碩彥",
+          "markRaw": "◎",
+          "gender": "男",
+          "votes": 5438,
+          "recommendation": "台灣民眾黨"
+        }
+      },
+      "candidateBindings": {
+        "9": {
+          "candidateId": "council:10004:02:001",
+          "existingProjectName": "蔡志环",
+          "existingParty": "中国国民党",
+          "existingGender": "女"
+        },
+        "1": {
+          "candidateId": "council:10004:02:002",
+          "existingProjectName": "林禹佑",
+          "existingParty": "中国国民党",
+          "existingGender": "男"
+        },
+        "5": {
+          "candidateId": "council:10004:02:003",
+          "existingProjectName": "邱靖雅",
+          "existingParty": "中国国民党",
+          "existingGender": "女"
+        },
+        "3": {
+          "candidateId": "council:10004:02:004",
+          "existingProjectName": "戴佩如",
+          "existingParty": "中国国民党",
+          "existingGender": "女"
+        },
+        "4": {
+          "candidateId": "council:10004:02:005",
+          "existingProjectName": "杜文中",
+          "existingParty": "中国国民党",
+          "existingGender": "男"
+        },
+        "6": {
+          "candidateId": "council:10004:02:006",
+          "existingProjectName": "欧阳霆",
+          "existingParty": "民主进步党",
+          "existingGender": "男"
+        },
+        "11": {
+          "candidateId": "council:10004:02:007",
+          "existingProjectName": "蔡蕥鍹",
+          "existingParty": "民主进步党",
+          "existingGender": "女"
+        },
+        "10": {
+          "candidateId": "council:10004:02:008",
+          "existingProjectName": "邵启月",
+          "existingParty": "民主进步党",
+          "existingGender": "女"
+        },
+        "12": {
+          "candidateId": "council:10004:02:009",
+          "existingProjectName": "范格菱",
+          "existingParty": "民主进步党",
+          "existingGender": "女"
+        },
+        "14": {
+          "candidateId": "council:10004:02:010",
+          "existingProjectName": "林硕彦",
+          "existingParty": "台湾民众党",
+          "existingGender": "男"
+        },
+        "7": {
+          "candidateId": "council:10004:02:011",
+          "existingProjectName": "游雅婷",
+          "existingParty": "台湾民众党",
+          "existingGender": "女"
+        },
+        "13": {
+          "candidateId": "council:10004:02:012",
+          "existingProjectName": "张育慈",
+          "existingParty": "时代力量",
+          "existingGender": "女"
+        },
+        "8": {
+          "candidateId": "council:10004:02:013",
+          "existingProjectName": "朱健铭",
+          "existingParty": "无党籍",
+          "existingGender": "男"
+        },
+        "2": {
+          "candidateId": "council:10004:02:014",
+          "existingProjectName": "范扬琪",
+          "existingParty": "无党籍",
+          "existingGender": "男"
+        }
+      },
+      "districtVotePage": "T1_10004020000000000.html",
+      "townChecks": [
+        {
+          "town": "竹北市",
+          "townCecId": "010",
+          "stations": 96,
+          "villages": 16,
+          "statistics": {
+            "registered_voters": 109288,
+            "ballots_cast": 71642,
+            "valid_votes": 70088,
+            "invalid_votes": 1554
+          },
+          "votesPage": "T1_10004020100000000.html",
+          "statsPage": "ST_10004020100000000.html",
+          "mainComparedFields": 14
+        }
+      ],
+      "seats": 9,
+      "womenReserved": 2,
+      "officialRegisteredEvidence": {
+        "field": "registered_voters",
+        "oldValue": 109288,
+        "currentMainSource": {
+          "url": "https://zh.wikipedia.org/wiki/2026年中華民國直轄市議員及縣市議員選舉選舉區投票結果列表",
+          "kind": "secondary_district_electorates_county_total_reconciled",
+          "countyTotalCrosscheck": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
+          "sourceDate": null,
+          "retrievedOn": "2026-11-29",
+          "pendingOfficialTable": true
+        },
+        "officialValue": 109288,
+        "sumsFrom": [
+          {
+            "url": "https://vote.cec.gov.tw/2026-local/zh-TW/ST/10004020100000000.html",
+            "table": "新竹縣 縣議員選舉 第2選舉區 竹北市 選舉概況",
+            "sha256": "a2f291f554cbe10b2505cac6f12c2f0c2c7b1adb1f72315fbe5ae54babe0e896",
+            "reportedTownSubtotal": 109288
+          }
+        ]
+      },
+      "certifiedWinners": 9,
+      "mainFieldsCompared": 62
+    },
+    {
+      "contestId": "council:10004:03",
+      "stats": {
+        "registered_voters": 68385,
+        "ballots_cast": 42377,
+        "valid_votes": 41405,
+        "invalid_votes": 972
+      },
+      "candidates": {
+        "1": {
+          "rawName": "余筱菁",
+          "markRaw": "◎",
+          "gender": "女",
+          "votes": 6244,
+          "recommendation": "民主進步黨"
+        },
+        "2": {
+          "rawName": "羅美文",
+          "markRaw": "◎",
+          "gender": "男",
+          "votes": 4445,
+          "recommendation": "勞動黨"
+        },
+        "3": {
+          "rawName": "陳栢誠",
+          "markRaw": "◎",
+          "gender": "男",
+          "votes": 4942,
+          "recommendation": "中國國民黨"
+        },
+        "4": {
+          "rawName": "賴寶鈺",
+          "markRaw": "",
+          "gender": "女",
+          "votes": 3067,
+          "recommendation": "中國國民黨"
+        },
+        "5": {
+          "rawName": "戴翊如",
+          "markRaw": "",
+          "gender": "女",
+          "votes": 1316,
+          "recommendation": "中國國民黨"
+        },
+        "6": {
+          "rawName": "楊勝馭",
+          "markRaw": "",
+          "gender": "男",
+          "votes": 1347,
+          "recommendation": "無黨籍及未經政黨推薦"
+        },
+        "7": {
+          "rawName": "吳菊花",
+          "markRaw": "◎",
+          "gender": "女",
+          "votes": 4400,
+          "recommendation": "中國國民黨"
+        },
+        "8": {
+          "rawName": "陳岫玫",
+          "markRaw": "",
+          "gender": "女",
+          "votes": 3882,
+          "recommendation": "台灣民眾黨"
+        },
+        "9": {
+          "rawName": "何建樺",
+          "markRaw": "",
+          "gender": "男",
+          "votes": 3727,
+          "recommendation": "民主進步黨"
+        },
+        "10": {
+          "rawName": "翁紹軒",
+          "markRaw": "",
+          "gender": "男",
+          "votes": 3871,
+          "recommendation": "無黨籍及未經政黨推薦"
+        },
+        "11": {
+          "rawName": "甄克堅",
+          "markRaw": "◎",
+          "gender": "男",
+          "votes": 4164,
+          "recommendation": "中國國民黨"
+        }
+      },
+      "candidateBindings": {
+        "11": {
+          "candidateId": "council:10004:03:001",
+          "existingProjectName": "甄克坚",
+          "existingParty": "中国国民党",
+          "existingGender": "男"
+        },
+        "7": {
+          "candidateId": "council:10004:03:002",
+          "existingProjectName": "吴菊花",
+          "existingParty": "中国国民党",
+          "existingGender": "女"
+        },
+        "3": {
+          "candidateId": "council:10004:03:003",
+          "existingProjectName": "陈栢诚",
+          "existingParty": "中国国民党",
+          "existingGender": "男"
+        },
+        "4": {
+          "candidateId": "council:10004:03:004",
+          "existingProjectName": "赖宝钰",
+          "existingParty": "中国国民党",
+          "existingGender": "女"
+        },
+        "5": {
+          "candidateId": "council:10004:03:005",
+          "existingProjectName": "戴翊如",
+          "existingParty": "中国国民党",
+          "existingGender": "女"
+        },
+        "9": {
+          "candidateId": "council:10004:03:006",
+          "existingProjectName": "何建桦",
+          "existingParty": "民主进步党",
+          "existingGender": "男"
+        },
+        "1": {
+          "candidateId": "council:10004:03:007",
+          "existingProjectName": "余筱菁",
+          "existingParty": "民主进步党",
+          "existingGender": "女"
+        },
+        "8": {
+          "candidateId": "council:10004:03:008",
+          "existingProjectName": "陈岫玫",
+          "existingParty": "台湾民众党",
+          "existingGender": "女"
+        },
+        "2": {
+          "candidateId": "council:10004:03:009",
+          "existingProjectName": "罗美文",
+          "existingParty": "劳动党",
+          "existingGender": "男"
+        },
+        "10": {
+          "candidateId": "council:10004:03:010",
+          "existingProjectName": "翁绍轩",
+          "existingParty": "无党籍",
+          "existingGender": "男"
+        },
+        "6": {
+          "candidateId": "council:10004:03:011",
+          "existingProjectName": "杨胜驭",
+          "existingParty": "无党籍",
+          "existingGender": "男"
+        }
+      },
+      "districtVotePage": "T1_10004030000000000.html",
+      "townChecks": [
+        {
+          "town": "湖口鄉",
+          "townCecId": "050",
+          "stations": 63,
+          "villages": 20,
+          "statistics": {
+            "registered_voters": 68385,
+            "ballots_cast": 42377,
+            "valid_votes": 41405,
+            "invalid_votes": 972
+          },
+          "votesPage": "T1_10004030500000000.html",
+          "statsPage": "ST_10004030500000000.html",
+          "mainComparedFields": 11
+        }
+      ],
+      "seats": 5,
+      "womenReserved": 1,
+      "officialRegisteredEvidence": {
+        "field": "registered_voters",
+        "oldValue": 68385,
+        "currentMainSource": {
+          "url": "https://zh.wikipedia.org/wiki/2026年中華民國直轄市議員及縣市議員選舉選舉區投票結果列表",
+          "kind": "secondary_district_electorates_county_total_reconciled",
+          "countyTotalCrosscheck": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
+          "sourceDate": null,
+          "retrievedOn": "2026-11-29",
+          "pendingOfficialTable": true
+        },
+        "officialValue": 68385,
+        "sumsFrom": [
+          {
+            "url": "https://vote.cec.gov.tw/2026-local/zh-TW/ST/10004030500000000.html",
+            "table": "新竹縣 縣議員選舉 第3選舉區 湖口鄉 選舉概況",
+            "sha256": "55e1b39602f86b5009d0f98aca9fdec8f3f58cfc4de1a52428fc8ea983ca13ad",
+            "reportedTownSubtotal": 68385
+          }
+        ]
+      },
+      "certifiedWinners": 5,
+      "mainFieldsCompared": 50
+    },
+    {
+      "contestId": "council:10004:04",
+      "stats": {
+        "registered_voters": 48066,
+        "ballots_cast": 30494,
+        "valid_votes": 29639,
+        "invalid_votes": 855
+      },
+      "candidates": {
+        "1": {
+          "rawName": "徐勝凌",
+          "markRaw": "◎",
+          "gender": "男",
+          "votes": 7108,
+          "recommendation": "台灣民眾黨"
+        },
+        "2": {
+          "rawName": "林茂青",
+          "markRaw": "",
+          "gender": "男",
+          "votes": 3658,
+          "recommendation": "無黨籍及未經政黨推薦"
+        },
+        "3": {
+          "rawName": "吳傳地",
+          "markRaw": "◎",
+          "gender": "男",
+          "votes": 9272,
+          "recommendation": "民主進步黨"
+        },
+        "4": {
+          "rawName": "張以聖",
+          "markRaw": "◎",
+          "gender": "男",
+          "votes": 7035,
+          "recommendation": "中國國民黨"
+        },
+        "5": {
+          "rawName": "何昌臨",
+          "markRaw": "",
+          "gender": "男",
+          "votes": 1274,
+          "recommendation": "無黨籍及未經政黨推薦"
+        },
+        "6": {
+          "rawName": "徐源發",
+          "markRaw": "",
+          "gender": "男",
+          "votes": 1292,
+          "recommendation": "中國國民黨"
+        }
+      },
+      "candidateBindings": {
+        "6": {
+          "candidateId": "council:10004:04:001",
+          "existingProjectName": "徐源发",
+          "existingParty": "中国国民党",
+          "existingGender": "男"
+        },
+        "4": {
+          "candidateId": "council:10004:04:002",
+          "existingProjectName": "张以圣",
+          "existingParty": "中国国民党",
+          "existingGender": "男"
+        },
+        "3": {
+          "candidateId": "council:10004:04:003",
+          "existingProjectName": "吴传地",
+          "existingParty": "民主进步党",
+          "existingGender": "男"
+        },
+        "1": {
+          "candidateId": "council:10004:04:004",
+          "existingProjectName": "徐胜凌",
+          "existingParty": "台湾民众党",
+          "existingGender": "男"
+        },
+        "5": {
+          "candidateId": "council:10004:04:005",
+          "existingProjectName": "何昌临",
+          "existingParty": "无党籍",
+          "existingGender": "男"
+        },
+        "2": {
+          "candidateId": "council:10004:04:006",
+          "existingProjectName": "林茂青",
+          "existingParty": "无党籍",
+          "existingGender": "男"
+        }
+      },
+      "districtVotePage": "T1_10004040000000000.html",
+      "townChecks": [
+        {
+          "town": "新豐鄉",
+          "townCecId": "060",
+          "stations": 48,
+          "villages": 18,
+          "statistics": {
+            "registered_voters": 48066,
+            "ballots_cast": 30494,
+            "valid_votes": 29639,
+            "invalid_votes": 855
+          },
+          "votesPage": "T1_10004040600000000.html",
+          "statsPage": "ST_10004040600000000.html",
+          "mainComparedFields": 6
+        }
+      ],
+      "seats": 3,
+      "womenReserved": 0,
+      "officialRegisteredEvidence": {
+        "field": "registered_voters",
+        "oldValue": 48066,
+        "currentMainSource": {
+          "url": "https://zh.wikipedia.org/wiki/2026年中華民國直轄市議員及縣市議員選舉選舉區投票結果列表",
+          "kind": "secondary_district_electorates_county_total_reconciled",
+          "countyTotalCrosscheck": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
+          "sourceDate": null,
+          "retrievedOn": "2026-11-29",
+          "pendingOfficialTable": true
+        },
+        "officialValue": 48066,
+        "sumsFrom": [
+          {
+            "url": "https://vote.cec.gov.tw/2026-local/zh-TW/ST/10004040600000000.html",
+            "table": "新竹縣 縣議員選舉 第4選舉區 新豐鄉 選舉概況",
+            "sha256": "059db792168048218729ac55116ac6731317f59a7f15a05a3a9cbd5917beb3ee",
+            "reportedTownSubtotal": 48066
+          }
+        ]
+      },
+      "certifiedWinners": 3,
+      "mainFieldsCompared": 30
+    },
+    {
+      "contestId": "council:10004:05",
+      "stats": {
+        "registered_voters": 23013,
+        "ballots_cast": 16024,
+        "valid_votes": 15494,
+        "invalid_votes": 530
+      },
+      "candidates": {
+        "1": {
+          "rawName": "徐瑜新",
+          "markRaw": "◎",
+          "gender": "男",
+          "votes": 6092,
+          "recommendation": "中國國民黨"
+        },
+        "2": {
+          "rawName": "蔡澄均",
+          "markRaw": "",
+          "gender": "男",
+          "votes": 4379,
+          "recommendation": "無黨籍及未經政黨推薦"
+        },
+        "3": {
+          "rawName": "羅仕琦",
+          "markRaw": "◎",
+          "gender": "男",
+          "votes": 5023,
+          "recommendation": "中國國民黨"
+        }
+      },
+      "candidateBindings": {
+        "3": {
+          "candidateId": "council:10004:05:001",
+          "existingProjectName": "罗仕琦",
+          "existingParty": "中国国民党",
+          "existingGender": "男"
+        },
+        "1": {
+          "candidateId": "council:10004:05:002",
+          "existingProjectName": "徐瑜新",
+          "existingParty": "中国国民党",
+          "existingGender": "男"
+        },
+        "2": {
+          "candidateId": "council:10004:05:003",
+          "existingProjectName": "蔡澄均",
+          "existingParty": "无党籍",
+          "existingGender": "男"
+        }
+      },
+      "districtVotePage": "T1_10004050000000000.html",
+      "townChecks": [
+        {
+          "town": "關西鎮",
+          "townCecId": "040",
+          "stations": 27,
+          "villages": 21,
+          "statistics": {
+            "registered_voters": 23013,
+            "ballots_cast": 16024,
+            "valid_votes": 15494,
+            "invalid_votes": 530
+          },
+          "votesPage": "T1_10004050400000000.html",
+          "statsPage": "ST_10004050400000000.html",
+          "mainComparedFields": 3
+        }
+      ],
+      "seats": 2,
+      "womenReserved": 0,
+      "officialRegisteredEvidence": {
+        "field": "registered_voters",
+        "oldValue": 23013,
+        "currentMainSource": {
+          "url": "https://zh.wikipedia.org/wiki/2026年中華民國直轄市議員及縣市議員選舉選舉區投票結果列表",
+          "kind": "secondary_district_electorates_county_total_reconciled",
+          "countyTotalCrosscheck": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
+          "sourceDate": null,
+          "retrievedOn": "2026-11-29",
+          "pendingOfficialTable": true
+        },
+        "officialValue": 23013,
+        "sumsFrom": [
+          {
+            "url": "https://vote.cec.gov.tw/2026-local/zh-TW/ST/10004050400000000.html",
+            "table": "新竹縣 縣議員選舉 第5選舉區 關西鎮 選舉概況",
+            "sha256": "a60ac734a19a8ef055c04382cd87b115b5df5047591fb18b27d060b53124b542",
+            "reportedTownSubtotal": 23013
+          }
+        ]
+      },
+      "certifiedWinners": 2,
+      "mainFieldsCompared": 18
+    },
+    {
+      "contestId": "council:10004:06",
+      "stats": {
+        "registered_voters": 29090,
+        "ballots_cast": 19621,
+        "valid_votes": 19051,
+        "invalid_votes": 570
+      },
+      "candidates": {
+        "1": {
+          "rawName": "呂宛庭",
+          "markRaw": "◎",
+          "gender": "女",
+          "votes": 8711,
+          "recommendation": "無黨籍及未經政黨推薦"
+        },
+        "2": {
+          "rawName": "黃路加",
+          "markRaw": "",
+          "gender": "男",
+          "votes": 3607,
+          "recommendation": "中國國民黨"
+        },
+        "3": {
+          "rawName": "陳新源",
+          "markRaw": "◎",
+          "gender": "男",
+          "votes": 6733,
+          "recommendation": "勞動黨"
+        }
+      },
+      "candidateBindings": {
+        "2": {
+          "candidateId": "council:10004:06:001",
+          "existingProjectName": "黄路加",
+          "existingParty": "中国国民党",
+          "existingGender": "男"
+        },
+        "3": {
+          "candidateId": "council:10004:06:002",
+          "existingProjectName": "陈新源",
+          "existingParty": "劳动党",
+          "existingGender": "男"
+        },
+        "1": {
+          "candidateId": "council:10004:06:003",
+          "existingProjectName": "吕宛庭",
+          "existingParty": "无党籍",
+          "existingGender": "女"
+        }
+      },
+      "districtVotePage": "T1_10004060000000000.html",
+      "townChecks": [
+        {
+          "town": "新埔鎮",
+          "townCecId": "030",
+          "stations": 34,
+          "villages": 19,
+          "statistics": {
+            "registered_voters": 29090,
+            "ballots_cast": 19621,
+            "valid_votes": 19051,
+            "invalid_votes": 570
+          },
+          "votesPage": "T1_10004060300000000.html",
+          "statsPage": "ST_10004060300000000.html",
+          "mainComparedFields": 3
+        }
+      ],
+      "seats": 2,
+      "womenReserved": 0,
+      "officialRegisteredEvidence": {
+        "field": "registered_voters",
+        "oldValue": 29090,
+        "currentMainSource": {
+          "url": "https://zh.wikipedia.org/wiki/2026年中華民國直轄市議員及縣市議員選舉選舉區投票結果列表",
+          "kind": "secondary_district_electorates_county_total_reconciled",
+          "countyTotalCrosscheck": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
+          "sourceDate": null,
+          "retrievedOn": "2026-11-29",
+          "pendingOfficialTable": true
+        },
+        "officialValue": 29090,
+        "sumsFrom": [
+          {
+            "url": "https://vote.cec.gov.tw/2026-local/zh-TW/ST/10004060300000000.html",
+            "table": "新竹縣 縣議員選舉 第6選舉區 新埔鎮 選舉概況",
+            "sha256": "647de2e955925fed7e93d120bc35d326d80e579419aa1af71318c7eaa806b847",
+            "reportedTownSubtotal": 29090
+          }
+        ]
+      },
+      "certifiedWinners": 2,
+      "mainFieldsCompared": 18
+    },
+    {
+      "contestId": "council:10004:07",
+      "stats": {
+        "registered_voters": 11274,
+        "ballots_cast": 8130,
+        "valid_votes": 7315,
+        "invalid_votes": 815
+      },
+      "candidates": {
+        "1": {
+          "rawName": "張良印",
+          "markRaw": "◎",
+          "gender": "男",
+          "votes": 7315,
+          "recommendation": "中國國民黨"
+        }
+      },
+      "candidateBindings": {
+        "1": {
+          "candidateId": "council:10004:07:001",
+          "existingProjectName": "张良印",
+          "existingParty": "中国国民党",
+          "existingGender": "男"
+        }
+      },
+      "districtVotePage": "T1_10004070000000000.html",
+      "townChecks": [
+        {
+          "town": "橫山鄉",
+          "townCecId": "080",
+          "stations": 17,
+          "villages": 11,
+          "statistics": {
+            "registered_voters": 10308,
+            "ballots_cast": 7476,
+            "valid_votes": 6734,
+            "invalid_votes": 742
+          },
+          "votesPage": "T1_10004070800000000.html",
+          "statsPage": "ST_10004070800000000.html",
+          "mainComparedFields": 1
+        },
+        {
+          "town": "尖石鄉",
+          "townCecId": "120",
+          "stations": 15,
+          "villages": 7,
+          "statistics": {
+            "registered_voters": 966,
+            "ballots_cast": 654,
+            "valid_votes": 581,
+            "invalid_votes": 73
+          },
+          "votesPage": "T1_10004071200000000.html",
+          "statsPage": "ST_10004071200000000.html",
+          "mainComparedFields": 1
+        }
+      ],
+      "seats": 1,
+      "womenReserved": 0,
+      "officialRegisteredEvidence": {
+        "field": "registered_voters",
+        "oldValue": 11274,
+        "currentMainSource": {
+          "url": "https://zh.wikipedia.org/wiki/2026年中華民國直轄市議員及縣市議員選舉選舉區投票結果列表",
+          "kind": "secondary_district_electorates_county_total_reconciled",
+          "countyTotalCrosscheck": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
+          "sourceDate": null,
+          "retrievedOn": "2026-11-29",
+          "pendingOfficialTable": true
+        },
+        "officialValue": 11274,
+        "sumsFrom": [
+          {
+            "url": "https://vote.cec.gov.tw/2026-local/zh-TW/ST/10004070800000000.html",
+            "table": "新竹縣 縣議員選舉 第7選舉區 橫山鄉 選舉概況",
+            "sha256": "6c1edf80766c024dbdcfcfbc819d06e19c1e33088ac51dde76e49e1a03e8f89f",
+            "reportedTownSubtotal": 10308
+          },
+          {
+            "url": "https://vote.cec.gov.tw/2026-local/zh-TW/ST/10004071200000000.html",
+            "table": "新竹縣 縣議員選舉 第7選舉區 尖石鄉 選舉概況",
+            "sha256": "f7e94b3d30e9582a2c2a7469810e822e2c853caf1d6cef22110cbc9374d30ba6",
+            "reportedTownSubtotal": 966
+          }
+        ]
+      },
+      "certifiedWinners": 1,
+      "mainFieldsCompared": 11
+    },
+    {
+      "contestId": "council:10004:08",
+      "stats": {
+        "registered_voters": 17583,
+        "ballots_cast": 11644,
+        "valid_votes": 9436,
+        "invalid_votes": 2208
+      },
+      "candidates": {
+        "1": {
+          "rawName": "黃正彪",
+          "markRaw": "◎",
+          "gender": "男",
+          "votes": 9436,
+          "recommendation": "中國國民黨"
+        }
+      },
+      "candidateBindings": {
+        "1": {
+          "candidateId": "council:10004:08:001",
+          "existingProjectName": "黄正彪",
+          "existingParty": "中国国民党",
+          "existingGender": "男"
+        }
+      },
+      "districtVotePage": "T1_10004080000000000.html",
+      "townChecks": [
+        {
+          "town": "芎林鄉",
+          "townCecId": "070",
+          "stations": 20,
+          "villages": 12,
+          "statistics": {
+            "registered_voters": 17583,
+            "ballots_cast": 11644,
+            "valid_votes": 9436,
+            "invalid_votes": 2208
+          },
+          "votesPage": "T1_10004080700000000.html",
+          "statsPage": "ST_10004080700000000.html",
+          "mainComparedFields": 1
+        }
+      ],
+      "seats": 1,
+      "womenReserved": 0,
+      "officialRegisteredEvidence": {
+        "field": "registered_voters",
+        "oldValue": 17583,
+        "currentMainSource": {
+          "url": "https://zh.wikipedia.org/wiki/2026年中華民國直轄市議員及縣市議員選舉選舉區投票結果列表",
+          "kind": "secondary_district_electorates_county_total_reconciled",
+          "countyTotalCrosscheck": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
+          "sourceDate": null,
+          "retrievedOn": "2026-11-29",
+          "pendingOfficialTable": true
+        },
+        "officialValue": 17583,
+        "sumsFrom": [
+          {
+            "url": "https://vote.cec.gov.tw/2026-local/zh-TW/ST/10004080700000000.html",
+            "table": "新竹縣 縣議員選舉 第8選舉區 芎林鄉 選舉概況",
+            "sha256": "d890f9508b633e706f7a7bc99c3753d7e2fc6390340a0ed1ebaa6b451a3ba425",
+            "reportedTownSubtotal": 17583
+          }
+        ]
+      },
+      "certifiedWinners": 1,
+      "mainFieldsCompared": 10
+    },
+    {
+      "contestId": "council:10004:09",
+      "stats": {
+        "registered_voters": 77712,
+        "ballots_cast": 47656,
+        "valid_votes": 46493,
+        "invalid_votes": 1163
+      },
+      "candidates": {
+        "1": {
+          "rawName": "鍾心渝",
+          "markRaw": "◎",
+          "gender": "女",
+          "votes": 6628,
+          "recommendation": "台灣民眾黨"
+        },
+        "2": {
+          "rawName": "林昭錡",
+          "markRaw": "",
+          "gender": "男",
+          "votes": 4492,
+          "recommendation": "無黨籍及未經政黨推薦"
+        },
+        "3": {
+          "rawName": "羅俊傑",
+          "markRaw": "◎",
+          "gender": "男",
+          "votes": 7450,
+          "recommendation": "中國國民黨"
+        },
+        "4": {
+          "rawName": "彭余美玲",
+          "markRaw": "",
+          "gender": "女",
+          "votes": 4918,
+          "recommendation": "中國國民黨"
+        },
+        "5": {
+          "rawName": "黃豪杰",
+          "markRaw": "◎",
+          "gender": "男",
+          "votes": 6301,
+          "recommendation": "中國國民黨"
+        },
+        "6": {
+          "rawName": "上官秋燕",
+          "markRaw": "",
+          "gender": "女",
+          "votes": 2962,
+          "recommendation": "中國國民黨"
+        },
+        "7": {
+          "rawName": "鄭朝鐘",
+          "markRaw": "◎",
+          "gender": "男",
+          "votes": 5849,
+          "recommendation": "無黨籍及未經政黨推薦"
+        },
+        "8": {
+          "rawName": "林裙靜",
+          "markRaw": "",
+          "gender": "女",
+          "votes": 1516,
+          "recommendation": "無黨籍及未經政黨推薦"
+        },
+        "9": {
+          "rawName": "楊昌德",
+          "markRaw": "◎",
+          "gender": "男",
+          "votes": 6377,
+          "recommendation": "民主進步黨"
+        }
+      },
+      "candidateBindings": {
+        "5": {
+          "candidateId": "council:10004:09:001",
+          "existingProjectName": "黄豪杰",
+          "existingParty": "中国国民党",
+          "existingGender": "男"
+        },
+        "6": {
+          "candidateId": "council:10004:09:002",
+          "existingProjectName": "上官秋燕",
+          "existingParty": "中国国民党",
+          "existingGender": "女"
+        },
+        "4": {
+          "candidateId": "council:10004:09:003",
+          "existingProjectName": "彭余美玲",
+          "existingParty": "中国国民党",
+          "existingGender": "女"
+        },
+        "3": {
+          "candidateId": "council:10004:09:004",
+          "existingProjectName": "罗俊杰",
+          "existingParty": "中国国民党",
+          "existingGender": "男"
+        },
+        "9": {
+          "candidateId": "council:10004:09:005",
+          "existingProjectName": "杨昌德",
+          "existingParty": "民主进步党",
+          "existingGender": "男"
+        },
+        "1": {
+          "candidateId": "council:10004:09:006",
+          "existingProjectName": "钟心渝",
+          "existingParty": "台湾民众党",
+          "existingGender": "女"
+        },
+        "2": {
+          "candidateId": "council:10004:09:007",
+          "existingProjectName": "林昭锜",
+          "existingParty": "无党籍",
+          "existingGender": "男"
+        },
+        "7": {
+          "candidateId": "council:10004:09:008",
+          "existingProjectName": "郑朝钟",
+          "existingParty": "无党籍",
+          "existingGender": "男"
+        },
+        "8": {
+          "candidateId": "council:10004:09:009",
+          "existingProjectName": "林裙静",
+          "existingParty": "无党籍",
+          "existingGender": "女"
+        }
+      },
+      "districtVotePage": "T1_10004090000000000.html",
+      "townChecks": [
+        {
+          "town": "竹東鎮",
+          "townCecId": "020",
+          "stations": 82,
+          "villages": 25,
+          "statistics": {
+            "registered_voters": 77360,
+            "ballots_cast": 47428,
+            "valid_votes": 46275,
+            "invalid_votes": 1153
+          },
+          "votesPage": "T1_10004090200000000.html",
+          "statsPage": "ST_10004090200000000.html",
+          "mainComparedFields": 9
+        },
+        {
+          "town": "五峰鄉",
+          "townCecId": "130",
+          "stations": 6,
+          "villages": 4,
+          "statistics": {
+            "registered_voters": 352,
+            "ballots_cast": 228,
+            "valid_votes": 218,
+            "invalid_votes": 10
+          },
+          "votesPage": "T1_10004091300000000.html",
+          "statsPage": "ST_10004091300000000.html",
+          "mainComparedFields": 9
+        }
+      ],
+      "seats": 5,
+      "womenReserved": 1,
+      "officialRegisteredEvidence": {
+        "field": "registered_voters",
+        "oldValue": 77712,
+        "currentMainSource": {
+          "url": "https://zh.wikipedia.org/wiki/2026年中華民國直轄市議員及縣市議員選舉選舉區投票結果列表",
+          "kind": "secondary_district_electorates_county_total_reconciled",
+          "countyTotalCrosscheck": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
+          "sourceDate": null,
+          "retrievedOn": "2026-11-29",
+          "pendingOfficialTable": true
+        },
+        "officialValue": 77712,
+        "sumsFrom": [
+          {
+            "url": "https://vote.cec.gov.tw/2026-local/zh-TW/ST/10004090200000000.html",
+            "table": "新竹縣 縣議員選舉 第9選舉區 竹東鎮 選舉概況",
+            "sha256": "3bda03f6573c0ed09fcad05e824e38958b7d2c1f6abd84ca66b0ae2f32c19412",
+            "reportedTownSubtotal": 77360
+          },
+          {
+            "url": "https://vote.cec.gov.tw/2026-local/zh-TW/ST/10004091300000000.html",
+            "table": "新竹縣 縣議員選舉 第9選舉區 五峰鄉 選舉概況",
+            "sha256": "9d1ff04d9c298fa627adc7cdc372e8cd0a7de1f534939f627f1b45529cdf4a7b",
+            "reportedTownSubtotal": 352
+          }
+        ]
+      },
+      "certifiedWinners": 5,
+      "mainFieldsCompared": 51
+    },
+    {
+      "contestId": "council:10004:10",
+      "stats": {
+        "registered_voters": 12822,
+        "ballots_cast": 8116,
+        "valid_votes": 7807,
+        "invalid_votes": 309
+      },
+      "candidates": {
+        "1": {
+          "rawName": "邱坤桶",
+          "markRaw": "◎",
+          "gender": "男",
+          "votes": 5256,
+          "recommendation": "中國國民黨"
+        },
+        "2": {
+          "rawName": "何時名",
+          "markRaw": "",
+          "gender": "男",
+          "votes": 2551,
+          "recommendation": "無黨籍及未經政黨推薦"
+        }
+      },
+      "candidateBindings": {
+        "1": {
+          "candidateId": "council:10004:10:001",
+          "existingProjectName": "邱坤桶",
+          "existingParty": "中国国民党",
+          "existingGender": "男"
+        },
+        "2": {
+          "candidateId": "council:10004:10:002",
+          "existingProjectName": "何时名",
+          "existingParty": "无党籍",
+          "existingGender": "男"
+        }
+      },
+      "districtVotePage": "T1_10004100000000000.html",
+      "townChecks": [
+        {
+          "town": "寶山鄉",
+          "townCecId": "100",
+          "stations": 15,
+          "villages": 10,
+          "statistics": {
+            "registered_voters": 12822,
+            "ballots_cast": 8116,
+            "valid_votes": 7807,
+            "invalid_votes": 309
+          },
+          "votesPage": "T1_10004101000000000.html",
+          "statsPage": "ST_10004101000000000.html",
+          "mainComparedFields": 2
+        }
+      ],
+      "seats": 1,
+      "womenReserved": 0,
+      "officialRegisteredEvidence": {
+        "field": "registered_voters",
+        "oldValue": 12822,
+        "currentMainSource": {
+          "url": "https://zh.wikipedia.org/wiki/2026年中華民國直轄市議員及縣市議員選舉選舉區投票結果列表",
+          "kind": "secondary_district_electorates_county_total_reconciled",
+          "countyTotalCrosscheck": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
+          "sourceDate": null,
+          "retrievedOn": "2026-11-29",
+          "pendingOfficialTable": true
+        },
+        "officialValue": 12822,
+        "sumsFrom": [
+          {
+            "url": "https://vote.cec.gov.tw/2026-local/zh-TW/ST/10004101000000000.html",
+            "table": "新竹縣 縣議員選舉 第10選舉區 寶山鄉 選舉概況",
+            "sha256": "3a06dc40f7304c496d99d71cb4c14f12799b981c6325408c38e0ef996bac1708",
+            "reportedTownSubtotal": 12822
+          }
+        ]
+      },
+      "certifiedWinners": 1,
+      "mainFieldsCompared": 14
+    },
+    {
+      "contestId": "council:10004:11",
+      "stats": {
+        "registered_voters": 11673,
+        "ballots_cast": 8456,
+        "valid_votes": 8187,
+        "invalid_votes": 269
+      },
+      "candidates": {
+        "1": {
+          "rawName": "王辰翔",
+          "markRaw": "◎",
+          "gender": "男",
+          "votes": 4866,
+          "recommendation": "中國國民黨"
+        },
+        "2": {
+          "rawName": "范文鴻",
+          "markRaw": "",
+          "gender": "男",
+          "votes": 3321,
+          "recommendation": "民主進步黨"
+        }
+      },
+      "candidateBindings": {
+        "1": {
+          "candidateId": "council:10004:11:001",
+          "existingProjectName": "王辰翔",
+          "existingParty": "中国国民党",
+          "existingGender": "男"
+        },
+        "2": {
+          "candidateId": "council:10004:11:002",
+          "existingProjectName": "范文鸿",
+          "existingParty": "民主进步党",
+          "existingGender": "男"
+        }
+      },
+      "districtVotePage": "T1_10004110000000000.html",
+      "townChecks": [
+        {
+          "town": "北埔鄉",
+          "townCecId": "090",
+          "stations": 11,
+          "villages": 9,
+          "statistics": {
+            "registered_voters": 7214,
+            "ballots_cast": 5148,
+            "valid_votes": 4983,
+            "invalid_votes": 165
+          },
+          "votesPage": "T1_10004110900000000.html",
+          "statsPage": "ST_10004110900000000.html",
+          "mainComparedFields": 2
+        },
+        {
+          "town": "峨眉鄉",
+          "townCecId": "110",
+          "stations": 9,
+          "villages": 6,
+          "statistics": {
+            "registered_voters": 4459,
+            "ballots_cast": 3308,
+            "valid_votes": 3204,
+            "invalid_votes": 104
+          },
+          "votesPage": "T1_10004111100000000.html",
+          "statsPage": "ST_10004111100000000.html",
+          "mainComparedFields": 2
+        }
+      ],
+      "seats": 1,
+      "womenReserved": 0,
+      "officialRegisteredEvidence": {
+        "field": "registered_voters",
+        "oldValue": 11673,
+        "currentMainSource": {
+          "url": "https://zh.wikipedia.org/wiki/2026年中華民國直轄市議員及縣市議員選舉選舉區投票結果列表",
+          "kind": "secondary_district_electorates_county_total_reconciled",
+          "countyTotalCrosscheck": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
+          "sourceDate": null,
+          "retrievedOn": "2026-11-29",
+          "pendingOfficialTable": true
+        },
+        "officialValue": 11673,
+        "sumsFrom": [
+          {
+            "url": "https://vote.cec.gov.tw/2026-local/zh-TW/ST/10004110900000000.html",
+            "table": "新竹縣 縣議員選舉 第11選舉區 北埔鄉 選舉概況",
+            "sha256": "53541e2ad2873e2ecc9a190f81067aef9e2a0aca97262e549b1b02490e6905d4",
+            "reportedTownSubtotal": 7214
+          },
+          {
+            "url": "https://vote.cec.gov.tw/2026-local/zh-TW/ST/10004111100000000.html",
+            "table": "新竹縣 縣議員選舉 第11選舉區 峨眉鄉 選舉概況",
+            "sha256": "9e5217aa1c5bbecb8145a430548de91e71ff1cae6e3ab65a1b850ac5fb9f4c53",
+            "reportedTownSubtotal": 4459
+          }
+        ]
+      },
+      "certifiedWinners": 1,
+      "mainFieldsCompared": 16
+    }
+  ],
+  "differences": [],
+  "taiwanvotesVillageCandidateCellsMatched": 1103,
+  "independentSources": {
+    "nccu": "unchecked for matching detailed records; not a claim of no record",
+    "taiwanvotes": "record, CEC-derived comparison not independent tally"
+  },
+  "boundary": "map reference only"
+}
