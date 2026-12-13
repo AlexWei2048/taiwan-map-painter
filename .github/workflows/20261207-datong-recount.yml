@@ -1,0 +1,53 @@
+name: Apply Datong judicial recount
+on:
+  push:
+    branches: [integration/20261207-datong-court-recount]
+    paths: [.github/workflows/20261207-datong-recount.yml]
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          python scripts/accept_2026_datong_recount.py
+          python scripts/accept_2026_datong_recount.py
+          python -m unittest discover -s tests -p test_2026_no_regression.py -v
+          python tests/test_official_2026_contract.py
+      - name: Check runtime snapshot
+        run: |
+          node <<'NODE'
+          const fs=require('node:fs'),assert=require('node:assert/strict'),{webcrypto}=require('node:crypto');
+          const Core=require('./history-core.js');
+          const raw=fs.readFileSync('assets/election-2026.js','utf8').trim();
+          const directory=JSON.parse(raw.slice('window.ELECTION_2026_DATA='.length,-1));
+          const manifest=JSON.parse(fs.readFileSync('assets/history-2026-availability.json'));
+          (async()=>{
+            const s=await Core.decodeOfficial2026(fs.readFileSync(manifest.file),manifest,directory,webcrypto);
+            assert.equal(s.candidacies.length,2049);assert.equal(s.contests.length,447);
+            const id='township:10002:10002110',c=s.contests.find(x=>x.contest_id===id);
+            assert.deepEqual([c.registered_voters,c.ballots_cast,c.valid_votes,c.invalid_votes],[4796,3936,3866,70]);
+            for(const [num,votes,won] of [['1',1932,false],['2',1934,true]]){
+              const x=s.candidacies.find(x=>x.contest_id===id&&x.ballot_number===num);
+              assert.equal(x.votes,votes);assert.equal(x.elected_official,won);
+              assert.equal(s.rows.find(r=>r.candidateId===x.candidate_id).votes,votes);
+            }
+          })().catch(e=>{console.error(e);process.exitCode=1});
+          NODE
+      - name: Commit isolated branch changes only
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/history-2026.json assets/history-2026-availability.json
+          git add -f reports/2026-datong-court-recount-20261207.json
+          git diff --cached --quiet && exit 0
+          git commit -m 'Apply verified Datong judicial recount'
+          git push origin HEAD:integration/20261207-datong-court-recount

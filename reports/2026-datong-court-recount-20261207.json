@@ -1,0 +1,57 @@
+{
+  "researchPR": 377,
+  "source": {
+    "authority": "臺灣宜蘭地方法院",
+    "date": "2026-12-07",
+    "url": "https://www.judicial.gov.tw/tw/cp-1888-1662615-e4bea-1.html",
+    "locator": "重新計票結果（一）至（五）",
+    "retrievedOn": "2026-12-07",
+    "htmlSha256": "5d5487ed8489c6c5c20e396a016aa81b1bced2df51b99be5e627ef851017eee9",
+    "precinctFirst": 420,
+    "precinctLast": 429,
+    "precinctCount": 10
+  },
+  "priorSource": "https://vote.cec.gov.tw/2026-local/zh-TW/TD/10002001100000000.html",
+  "priorTurnout": {
+    "registered_voters": 4796,
+    "ballots_cast": 3936,
+    "valid_votes": 3870,
+    "invalid_votes": 66
+  },
+  "recountTurnout": {
+    "registered_voters": 4796,
+    "ballots_cast": 3936,
+    "valid_votes": 3866,
+    "invalid_votes": 70
+  },
+  "changes": [
+    {
+      "id": "township:10002:10002110:001",
+      "before": 1934,
+      "after": 1932,
+      "voteShare": 49.974133,
+      "elected": false
+    },
+    {
+      "id": "township:10002:10002110:002",
+      "before": 1936,
+      "after": 1934,
+      "voteShare": 50.025867,
+      "elected": true
+    }
+  ],
+  "previousRecordDigest": "c55fe02c215a63bd86f473bb4de56328301363ac20013565daea2b405c14c82e",
+  "previousSnapshotSha256": "266ed0bbbfe63f0d81b33d59ad91ffefae49329f8aec29e4228be538c00a73f6",
+  "commissionRevisionPending": true,
+  "notes": "法院2026-12-07重新计票结果；尚未取得选委会修订公告。保留初次计票，不修改正式当选人标记。",
+  "validation": {
+    "contestChanges": 1,
+    "candidateChanges": 2,
+    "townRowsChanges": 2,
+    "unchangedOtherData": true,
+    "unchangedWinners": true,
+    "oldManifestVerified": true
+  },
+  "newSnapshotSha256": "be4e0d4878ada35fafd0f86f9aa7bab8d456c556a227075eb02ca18c977376f0",
+  "newRecordDigest": "901abb60389e25c8423605deefb68653e9c04507c6da3a7cd8f11d230fbd7cd0"
+}
