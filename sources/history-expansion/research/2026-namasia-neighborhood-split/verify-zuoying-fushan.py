@@ -31,6 +31,8 @@ def build(root,spec):
             row=s['neighbor']
             if re.fullmatch(r'[0-9]+(?:,[0-9]+)*',row):
                 by_village[name][s['tboxNo']]=sorted(set(map(int,row.split(','))))
+            elif (row==name and spec.get('wholeVillageOrdinaryScopes',{}).get(name,{}).get('station')==s['tboxNo']):
+                by_village[name][s['tboxNo']]='whole_village'
     relation_rows=defaultdict(lambda:defaultdict(set)); source_out=[]
     for fil in spec['documents']:
         path = root / fil['file']
@@ -48,7 +50,7 @@ def build(root,spec):
         source_out.append({**fil,'sha256':digest,'pages':pages})
     out=[]
     for (a,b,c,d),refs in sorted(relation_rows.items()):
-        hits=sorted(s for s,ns in by_village[c].items() if int(d) in ns)
+        hits=sorted(s for s,ns in by_village[c].items() if ns=='whole_village' or int(d) in ns)
         assert len(hits)<=1,(c,d,hits)
         out.append([a,b,c,d,codes[c],hits[0] if hits else None,{k:sorted(v) for k,v in sorted(refs.items())}])
     old={r[0] for r in out}; new={r[2] for r in out}
