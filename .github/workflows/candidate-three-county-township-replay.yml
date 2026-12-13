@@ -1,0 +1,30 @@
+name: Candidate three-county township original replay
+on:
+  push:
+    branches: [chat/20261213-three-county-township-replay]
+permissions:
+  contents: write
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install lxml
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python scripts/accept_three_county_township_2026.py
+      - run: node scripts/audit_village_elections.cjs
+      - run: node --test tests/village-election-core.test.cjs tests/village-evaluation.test.cjs
+      - name: Stage only audited candidate results (never main)
+        run: |
+          test "$GITHUB_REF_NAME" = 'chat/20261213-three-county-township-replay'
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -f assets/village-elections/2026-township-regional assets/village-elections/manifest.json sources/villages/research-ledger.json reports/village-backfill-queue.json reports/village-completeness.json reports/village-completeness.md reports/village-evaluation.json reports/research-handoffs/20261213-three-county-township-replay.json
+          git diff --cached --stat
+          git commit -m 'Record independently replayed township village returns and audits'
+          git push origin HEAD:refs/heads/chat/20261213-three-county-township-replay
