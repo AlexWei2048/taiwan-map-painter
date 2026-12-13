@@ -92,7 +92,13 @@ class Village2026(unittest.TestCase):
                 self.assertEqual(unit['boundaryStatus'], 'missing')
                 self.assertEqual(unit['comparability'], 'unverified')
         dataset = next(d for d in read('assets/village-elections/manifest.json')['datasets'] if d['id'] == '2026-mayor-regional')
-        self.assertEqual(dataset['coverage'], {'status': 'partial', 'includedCounties': 10, 'expectedCounties': 22})
+        codes = [c['code'] for c in dataset['counties']]
+        self.assertEqual(len(codes), len(set(codes)))
+        self.assertTrue({'65000', '09020', '10005', '10009', '10002', '10013', '10016', '10015', '10014', '09007'}.issubset(codes))
+        self.assertEqual(set(codes), {p.stem for p in (ROOT / 'assets/village-elections/2026-mayor-regional').glob('*.json')})
+        self.assertGreaterEqual(len(codes), 10)
+        self.assertLessEqual(len(codes), 22)
+        self.assertEqual(dataset['coverage'], {'status': 'partial' if len(codes) < 22 else 'complete', 'includedCounties': len(codes), 'expectedCounties': 22})
 
 
 if __name__ == '__main__':
