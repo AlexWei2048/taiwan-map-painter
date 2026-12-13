@@ -1,0 +1,42 @@
+{
+  "taskId": "village-scope:mayor:2026:彰化县",
+  "precinctCount": 1087,
+  "villageCount": 591,
+  "precinctCandidateCells": 4348,
+  "precinctStatisticsCells": 4348,
+  "villageCandidateCells": 2364,
+  "villageStatisticsCells": 2364,
+  "mainFieldsMatched": 216,
+  "referenceMapMatches": 591,
+  "taiwanVotesMatchedCandidateCells": 2364,
+  "parentHistorySha256": "266ed0bbbfe63f0d81b33d59ad91ffefae49329f8aec29e4228be538c00a73f6",
+  "date": "2026-11-28",
+  "office": "mayor",
+  "ballot": "regional",
+  "countyCode": "10007",
+  "county": "彰化县",
+  "status": "research_ready_for_main_review",
+  "researchBranch": "research/2026-changhua-county-magistrate-village-returns",
+  "oldProductionVillageShard": null,
+  "newResearchVillageArtifact": "village-returns.json.gz",
+  "candidateAndStatFields": [
+    "candidateVotes",
+    "registered_voters",
+    "ballots_cast",
+    "valid_votes",
+    "invalid_votes"
+  ],
+  "evidence": [
+    "source-manifest.json.gz",
+    "external-sources.json",
+    "raw-*.tar.gz"
+  ],
+  "handoff": "reports/research-handoffs/2026-changhua-county-magistrate-village-returns.md",
+  "unresolved": {
+    "stations": 0,
+    "villageDifferences": 0,
+    "directoryOnly": 0,
+    "electionDayBoundariesCertified": false
+  },
+  "suggestedNextResearch": "2026-11-28 彰化县26个乡镇市长竞选逐所及村里分项；启动时重新检查认领和已有PR。"
+}
