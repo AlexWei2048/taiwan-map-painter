@@ -37,8 +37,8 @@ test('Village sidebar filters and centered candidate results use one active tab'
  };
  await check();
  await p.selectOption('#villageTownFilter','63000010');
- await p.selectOption('#villageMetric','share');assert.equal(await p.locator('#historyControls #villageParty').isVisible(),true);
- await p.selectOption('#villageBasis','candidate');assert.equal(await p.locator('#historyControls #villageCandidate').isVisible(),true);
+ await p.selectOption('#villageMetric','share');assert.equal(await p.locator('#historyControls #villageCandidate').isVisible(),true);
+ assert.equal(await p.locator('#villageBasis').count(),0);
  await p.setViewportSize({width:390,height:844});await check();assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),true);
  await p.selectOption('#historyScale','town');assert.equal(await p.locator('#villageRangeControls,#villageDisplayControls').count(),0);assert.equal(await p.locator('#historyAdvancedSettings').isVisible(),true);
 });
@@ -207,7 +207,7 @@ test('Village presidential legends use complete tickets and precise tied village
   const exported=await p.evaluate(()=>new DOMParser().parseFromString(HistoryVillages.preparedSvg(),'image/svg+xml').documentElement.textContent);
   assert.match(exported,/赖清德 & 萧美琴/);assert.match(exported,/2 个村里并列领先/);
  }
- await p.selectOption('#villageBasis','candidate');
+ assert.equal(await p.locator('#villageBasis').count(),0);
  assert.match(await p.locator('#villageCandidate').innerText(),/柯文哲 & 吴欣盈/);
  await p.selectOption('#villageCandidate',await p.locator('#villageCandidate option').evaluateAll(os=>os.find(o=>o.textContent.includes('赖清德')).value));
  const selected=await p.locator('.village-legend-card').innerText();
@@ -590,3 +590,13 @@ test('Village Penghu 2024 avoids whole-village fills for partial or inconsistent
 });
 
  test('Mayor village legend lists actual candidates and aggregate shares, with canvas coordinates preserved',{timeout:90000},async t=>{const p=await page(t,route('mayor',2022,'台北市'));await p.locator('#villageMap path[data-unit]').first().waitFor();const result=await p.evaluate(()=>{const d=HistoryVillages.getData(),total=d.units.reduce((n,u)=>n+u.statistics.valid_votes,0),expected=[...d.candidates.values()].map(c=>({name:c.name,pct:(100*d.units.reduce((n,u)=>n+(u.votes.find(v=>v[0]===c.id)?.[1]||0),0)/total).toFixed(2)+'%'})),legend=document.querySelector('.village-legend-card').innerText;return {expected,legend}});for(const c of result.expected){assert.ok(result.legend.includes(c.name));assert.ok(result.legend.includes(c.pct));}assert.match(result.legend,/村里领先/);await p.selectOption('#historyCounty','');await p.waitForFunction(()=>HistoryVillages.getData()?.shards.length>20);assert.equal(await p.locator('#villageMap path[data-unit][data-island][transform]').count(),0);});
+
+ test('Village regional legislative legends automatically switch from party to candidate within a single constituency',{timeout:90000},async t=>{
+ const p=await page(t,route('legislative',2024,'台北市'));await p.locator('#villageMap path[data-unit]').first().waitFor();
+ const names=async()=>await p.locator('.village-gradient-row strong').allTextContents();
+ const checkParty=async()=>{assert.equal(await p.locator('#villageBasis').count(),0);assert.equal(await p.locator('#villageParty').isVisible(),true);assert.equal(await p.locator('#villageCandidate').count(),0);const rows=await names();assert.ok(rows.some(x=>x.startsWith('民主进步党 · ')));assert.ok(rows.some(x=>x.startsWith('中国国民党 · ')));assert.ok(rows.every(x=>!x.includes('｜')));assert.equal(new Set(rows.map(x=>x.split(' · ')[0])).size,rows.length);const e=await p.evaluate(()=>{const data=HistoryVillages.getData(),total=data.units.reduce((s,u)=>s+u.statistics.valid_votes,0),votes=data.units.reduce((s,u)=>s+u.votes.reduce((n,[id,v])=>n+(data.candidates.get(id).party==='民主进步党'?v:0),0),0);return (votes/total*100).toFixed(2)+'%'});assert.ok(rows.find(x=>x.startsWith('民主进步党 · ')).includes(e));};
+ for(const metric of ['share','votes']){await p.selectOption('#villageMetric',metric);await checkParty();}
+ await p.selectOption('#villageDistrictFilter','01');assert.equal(await p.locator('#villageBasis').count(),0);assert.equal(await p.locator('#villageCandidate').isVisible(),true);assert.equal(await p.locator('#villageParty').count(),0);assert.ok((await names()).some(x=>x.startsWith('吴思瑶｜民主进步党')));assert.ok((await names()).every(x=>x.includes('｜')));
+ const exported=await p.evaluate(()=>new DOMParser().parseFromString(HistoryVillages.preparedSvg(),'image/svg+xml').documentElement.textContent);assert.match(exported,/吴思瑶/);
+ await p.selectOption('#villageDistrictFilter','');await checkParty();for(const metric of ['party','candidate']){await p.selectOption('#villageMetric',metric);assert.equal(await p.locator('#villageBasis').count(),0);const labels=await p.locator('.village-legend-candidate strong').allTextContents();assert.ok(labels.includes('民主进步党')&&labels.includes('中国国民党'));assert.ok(labels.every(x=>!x.includes('｜')));}await p.selectOption('#villageDistrictFilter','01');assert.equal(await p.locator('#villageMetric option[value=candidate]').count(),0);assert.match(await p.locator('.village-legend-card').innerText(),/吴思瑶/);
+ });

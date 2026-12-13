@@ -6,8 +6,8 @@ const rows=[{party:'甲党',name:'甲一',votes:35,id:'1',number:1,electorate:'r
 const unit={statistics:{registered_voters:120,valid_votes:115,ballots_cast:115,invalid_votes:0},votes:rows.map(x=>[x.id,x.votes])};
 const town=history.slice(history.indexOf(' function aggregateMapPartyVotes('),history.indexOf(' function splitFeatureKey('));
 const pre=`let unmatchedDistricts,lastResult;const kind='council',legislativeMode=false,presidentialMode=false,candidateScope='top',selectedCandidate='';const councilTownView=()=>true,legislativeTownView=()=>false,allCouncil=()=>false,allLegislative=()=>false,areaLeading=()=>true,ensureHistoryGeometry=()=>{},recordsInView=()=>rows,areaKey=()=>'town',voteMetric=()=>false,county='',townshipCountySummary=()=>false,regionalCountySummary=()=>false;const historicalVoteRange=()=>({min:0,max:100});const HistoryCore=requireCore;`;
-const villageResults=village.slice(village.indexOf('function results(){'),village.indexOf('function download('));
-const villagePre=`const loaded={d:{office:'council'},candidates:rows};let state={metric,basis:'party',candidate:'',party:''};const filtered=()=>[unit];`;
+const villageResults=village.slice(village.indexOf('let singleRegionalContest=false;'),village.indexOf('function download('));
+const villagePre=`const loaded={d:{office:'council'},candidates:new Map(rows.map(c=>[c.id,c]))};let state={metric,basis:'party',candidate:'',party:''};const filtered=()=>[unit];`;
 for(const [metric,party,votes] of [['party','甲党',65],['candidate','乙党',50]]){
  const t=new Function('rows','metric','requireCore',pre+town+";return analyze().regions.get('town').top")(rows,metric,require('../history-core.js'));
  const v=new Function('rows','unit','C','metric',villagePre+villageResults+';return results()[0].chosen')(rows,unit,core,metric);

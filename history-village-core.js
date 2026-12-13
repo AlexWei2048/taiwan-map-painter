@@ -284,6 +284,12 @@ function mapMetric(r,metric){
 function electionStatus(c){return c?.listBallot===true?'not-applicable':c?.officialElected===true?'elected':c?.officialElected===false?'not-elected':'unverified'}
 function trendPoints(history,party){return history.flatMap((r,i)=>{const p=r.parties.find(x=>x.party===party);return Number.isFinite(p?.share)?[{index:i,year:r.year,share:p.share}]:[]})}
 // Shares use all recorded votes within the selected range, not only painted villages.
+// Regional legislative contests use candidate identities only inside one actual constituency.
+// District numbers alone repeat across counties; missing identities cannot imply a single contest.
+function legislativeVillageCandidateScope(units){
+ if(!units.length||units.some(u=>!u.countyCode||!u.districtCode))return false;
+ return new Set(units.map(u=>u.countyCode+'|'+u.districtCode)).size===1;
+}
 function legendVoteTotals(results,basis,keyFor){
  const totals=new Map();let total=0;
  for(const r of results){total+=r.unit.statistics.valid_votes;for(const c of basis==='party'?r.parties:r.rows){const key=keyFor(r,c);if(key)totals.set(key,(totals.get(key)||0)+c.votes)}}
@@ -298,5 +304,5 @@ function overviewMetrics(rs){
  const s=summary(rs),singles=rs.filter(r=>r.unit.unitType==='village'),combined=rs.filter(r=>r.unit.unitType==='combined').length;
  return {...s,singles:singles.length,combined,unresolved:rs.length-singles.length-combined,turnout:s.registered_voters>0?100*s.ballots_cast/s.registered_voters:null,validRate:s.ballots_cast>0?100*s.valid_votes/s.ballots_cast:null};
 }
-return{integer,validate,result,summary,referenceName,referenceMatch,referenceMatches,combinedReferences,geometrySelection,geometryLabel,divisionChanges,comparable,rateParties,parentScope,tieParties,mapMetric,overviewMetrics,electionStatus,trendPoints,legendVoteTotals,canvasInsetBox,fitCaptionFont};
+return{integer,validate,result,summary,referenceName,referenceMatch,referenceMatches,combinedReferences,geometrySelection,geometryLabel,divisionChanges,comparable,rateParties,parentScope,tieParties,mapMetric,overviewMetrics,electionStatus,trendPoints,legislativeVillageCandidateScope,legendVoteTotals,canvasInsetBox,fitCaptionFont};
 });
