@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "state": "staged_candidate_only_audits_not_regenerated",
+  "baseReleasePR": 866,
+  "baseReleaseHead": "3e189f9201bb88cb8fe34033e4e49f0e3c235b71",
+  "priorStagingCommit": "13a98cb8463bcb8972c5da00be8f30833a5d4f10",
+  "sourcePRs": [
+    846,
+    849
+  ],
+  "sourceHeads": [
+    "f86ab1b170e0ef6078e5d0c8c6f8e4997e861e5e",
+    "8ba821622bdcf732ce408af6ceebcac73684f83c"
+  ],
+  "counts": [
+    {
+      "dataset": "2026-township-regional",
+      "county": "66000",
+      "units": 8,
+      "cells": 40,
+      "stations": 17,
+      "checks": 9,
+      "combined": 0
+    },
+    {
+      "dataset": "2026-township-regional",
+      "county": "68000",
+      "units": 10,
+      "cells": 10,
+      "stations": 11,
+      "checks": 5,
+      "combined": 0
+    },
+    {
+      "dataset": "2026-council-plains",
+      "county": "10015",
+      "units": 178,
+      "cells": 748,
+      "stations": 344,
+      "checks": 76,
+      "combined": 0
+    },
+    {
+      "dataset": "2026-council-mountain",
+      "county": "10015",
+      "units": 176,
+      "cells": 448,
+      "stations": 338,
+      "checks": 50,
+      "combined": 2
+    }
+  ],
+  "added": {
+    "units": 372,
+    "candidateVoteCells": 1246,
+    "stationMappings": 710,
+    "statisticsFields": 1488,
+    "parentChecks": 140,
+    "exactBoundaries": 0
+  },
+  "totalStagedAfter866": {
+    "units": 5514,
+    "candidateVoteCells": 37358,
+    "stationMappings": 15485,
+    "statisticsFields": 22056,
+    "parentChecks": 2428
+  },
+  "originalReplay": [
+    {
+      "run": 49080190083,
+      "job": 150973215667,
+      "step": "success",
+      "wholeWorkflow": "failure"
+    },
+    {
+      "run": 49080639250,
+      "job": 150974631856,
+      "step": "success",
+      "wholeWorkflow": "failure"
+    }
+  ],
+  "note": "Two original replay steps succeeded; the only failed test in each run was stale coverage reporting because the workflow ran the report/manifest consistency test before regenerating reports. Do not claim full CI passed. Retain two combined mountain units and six unallocated zero-elector station records in the original research archive; no vote allocation. Do not publish before latest main rebase, gender correction script and #867 verification, combined regenerated audit and full release tests.",
+  "staleReports": [
+    "reports/village-completeness.json",
+    "reports/village-completeness.md",
+    "reports/village-evaluation.json",
+    "reports/village-backfill-queue.json",
+    "reports/village-by-election-queue.json"
+  ]
+}

@@ -1,0 +1,715 @@
+{
+  "schemaVersion": 1,
+  "year": 2026,
+  "nature": "regular",
+  "electionDate": "2026-11-28",
+  "office": "township",
+  "ballot": "regional",
+  "countyCode": "68000",
+  "county": "桃园市",
+  "candidates": [
+    {
+      "id": "township:68000:68000130:001",
+      "candidacyRef": "township:68000:68000130:001",
+      "contestId": "township:68000:68000130",
+      "number": "1",
+      "name": "苏佐玺",
+      "party": "无党籍",
+      "officialElected": true,
+      "gender": "男",
+      "incumbent": true
+    }
+  ],
+  "units": [
+    {
+      "id": "2026-11-28:township:68000:68000130:復興區:三光里",
+      "county": "桃园市",
+      "countyOfficial": "桃園市",
+      "countyCode": "68000",
+      "town": "复兴区",
+      "townOfficial": "復興區",
+      "townCode": "68000130",
+      "townCodeStatus": "same_election_township_contest_key",
+      "name": "三光里",
+      "nameOfficial": "三光里",
+      "sourceCode": null,
+      "sourceCodeStatus": "not_in_source_pending",
+      "cecTownId": "130",
+      "cecVillageId": "006",
+      "referenceMapId": "68000130006",
+      "districtCode": "00",
+      "contestId": "township:68000:68000130",
+      "unitType": "village",
+      "statistics": {
+        "registered_voters": 756,
+        "ballots_cast": 529,
+        "valid_votes": 502,
+        "invalid_votes": 27
+      },
+      "votes": [
+        [
+          "township:68000:68000130:001",
+          502
+        ]
+      ],
+      "stationIds": [
+        "0783"
+      ],
+      "sourceRows": [
+        10
+      ],
+      "stationEvidence": [
+        {
+          "id": "0783",
+          "sourcePR": 791,
+          "archiveFile": "sources/history-expansion/research/2026-taoyuan-fuxing-district-executive-village-returns/station-returns.json",
+          "archiveRecordRow": 10,
+          "statisticsPage": "SD.html",
+          "statisticsRow": "0783",
+          "candidatePage": "precinct/0783.html",
+          "scopeEvidence": {
+            "generalRegistryPR": 787,
+            "pdf": "notice.pdf",
+            "page": 39,
+            "scopeCaveat": "national operations p34: ordinary local ballots are not the transferred indigenous council vote"
+          }
+        }
+      ],
+      "candidateCsvRows": {
+        "township:68000:68000130:001": 7
+      },
+      "sourceGrain": "explicit_station_village_mapping",
+      "sourceId": "791:village",
+      "verification": "source_and_parent_reconciled",
+      "boundaryStatus": "missing",
+      "comparability": "unverified"
+    },
+    {
+      "id": "2026-11-28:township:68000:68000130:復興區:三民里",
+      "county": "桃园市",
+      "countyOfficial": "桃園市",
+      "countyCode": "68000",
+      "town": "复兴区",
+      "townOfficial": "復興區",
+      "townCode": "68000130",
+      "townCodeStatus": "same_election_township_contest_key",
+      "name": "三民里",
+      "nameOfficial": "三民里",
+      "sourceCode": null,
+      "sourceCodeStatus": "not_in_source_pending",
+      "cecTownId": "130",
+      "cecVillageId": "001",
+      "referenceMapId": "68000130001",
+      "districtCode": "00",
+      "contestId": "township:68000:68000130",
+      "unitType": "village",
+      "statistics": {
+        "registered_voters": 2136,
+        "ballots_cast": 1516,
+        "valid_votes": 1385,
+        "invalid_votes": 131
+      },
+      "votes": [
+        [
+          "township:68000:68000130:001",
+          1385
+        ]
+      ],
+      "stationIds": [
+        "0774",
+        "0775"
+      ],
+      "sourceRows": [
+        1,
+        2
+      ],
+      "stationEvidence": [
+        {
+          "id": "0774",
+          "sourcePR": 791,
+          "archiveFile": "sources/history-expansion/research/2026-taoyuan-fuxing-district-executive-village-returns/station-returns.json",
+          "archiveRecordRow": 1,
+          "statisticsPage": "SD.html",
+          "statisticsRow": "0774",
+          "candidatePage": "precinct/0774.html",
+          "scopeEvidence": {
+            "generalRegistryPR": 787,
+            "pdf": "notice.pdf",
+            "page": 39,
+            "scopeCaveat": "national operations p34: ordinary local ballots are not the transferred indigenous council vote"
+          }
+        },
+        {
+          "id": "0775",
+          "sourcePR": 791,
+          "archiveFile": "sources/history-expansion/research/2026-taoyuan-fuxing-district-executive-village-returns/station-returns.json",
+          "archiveRecordRow": 2,
+          "statisticsPage": "SD.html",
+          "statisticsRow": "0775",
+          "candidatePage": "precinct/0775.html",
+          "scopeEvidence": {
+            "generalRegistryPR": 787,
+            "pdf": "notice.pdf",
+            "page": 39,
+            "scopeCaveat": "national operations p34: ordinary local ballots are not the transferred indigenous council vote"
+          }
+        }
+      ],
+      "candidateCsvRows": {
+        "township:68000:68000130:001": 2
+      },
+      "sourceGrain": "explicit_station_village_mapping",
+      "sourceId": "791:village",
+      "verification": "source_and_parent_reconciled",
+      "boundaryStatus": "missing",
+      "comparability": "unverified"
+    },
+    {
+      "id": "2026-11-28:township:68000:68000130:復興區:奎輝里",
+      "county": "桃园市",
+      "countyOfficial": "桃園市",
+      "countyCode": "68000",
+      "town": "复兴区",
+      "townOfficial": "復興區",
+      "townCode": "68000130",
+      "townCodeStatus": "same_election_township_contest_key",
+      "name": "奎辉里",
+      "nameOfficial": "奎輝里",
+      "sourceCode": null,
+      "sourceCodeStatus": "not_in_source_pending",
+      "cecTownId": "130",
+      "cecVillageId": "007",
+      "referenceMapId": "68000130007",
+      "districtCode": "00",
+      "contestId": "township:68000:68000130",
+      "unitType": "village",
+      "statistics": {
+        "registered_voters": 782,
+        "ballots_cast": 557,
+        "valid_votes": 518,
+        "invalid_votes": 39
+      },
+      "votes": [
+        [
+          "township:68000:68000130:001",
+          518
+        ]
+      ],
+      "stationIds": [
+        "0781"
+      ],
+      "sourceRows": [
+        8
+      ],
+      "stationEvidence": [
+        {
+          "id": "0781",
+          "sourcePR": 791,
+          "archiveFile": "sources/history-expansion/research/2026-taoyuan-fuxing-district-executive-village-returns/station-returns.json",
+          "archiveRecordRow": 8,
+          "statisticsPage": "SD.html",
+          "statisticsRow": "0781",
+          "candidatePage": "precinct/0781.html",
+          "scopeEvidence": {
+            "generalRegistryPR": 787,
+            "pdf": "notice.pdf",
+            "page": 39,
+            "scopeCaveat": "national operations p34: ordinary local ballots are not the transferred indigenous council vote"
+          }
+        }
+      ],
+      "candidateCsvRows": {
+        "township:68000:68000130:001": 8
+      },
+      "sourceGrain": "explicit_station_village_mapping",
+      "sourceId": "791:village",
+      "verification": "source_and_parent_reconciled",
+      "boundaryStatus": "missing",
+      "comparability": "unverified"
+    },
+    {
+      "id": "2026-11-28:township:68000:68000130:復興區:澤仁里",
+      "county": "桃园市",
+      "countyOfficial": "桃園市",
+      "countyCode": "68000",
+      "town": "复兴区",
+      "townOfficial": "復興區",
+      "townCode": "68000130",
+      "townCodeStatus": "same_election_township_contest_key",
+      "name": "泽仁里",
+      "nameOfficial": "澤仁里",
+      "sourceCode": null,
+      "sourceCodeStatus": "not_in_source_pending",
+      "cecTownId": "130",
+      "cecVillageId": "002",
+      "referenceMapId": "68000130002",
+      "districtCode": "00",
+      "contestId": "township:68000:68000130",
+      "unitType": "village",
+      "statistics": {
+        "registered_voters": 1426,
+        "ballots_cast": 934,
+        "valid_votes": 825,
+        "invalid_votes": 109
+      },
+      "votes": [
+        [
+          "township:68000:68000130:001",
+          825
+        ]
+      ],
+      "stationIds": [
+        "0776"
+      ],
+      "sourceRows": [
+        3
+      ],
+      "stationEvidence": [
+        {
+          "id": "0776",
+          "sourcePR": 791,
+          "archiveFile": "sources/history-expansion/research/2026-taoyuan-fuxing-district-executive-village-returns/station-returns.json",
+          "archiveRecordRow": 3,
+          "statisticsPage": "SD.html",
+          "statisticsRow": "0776",
+          "candidatePage": "precinct/0776.html",
+          "scopeEvidence": {
+            "generalRegistryPR": 787,
+            "pdf": "notice.pdf",
+            "page": 39,
+            "scopeCaveat": "national operations p34: ordinary local ballots are not the transferred indigenous council vote"
+          }
+        }
+      ],
+      "candidateCsvRows": {
+        "township:68000:68000130:001": 3
+      },
+      "sourceGrain": "explicit_station_village_mapping",
+      "sourceId": "791:village",
+      "verification": "source_and_parent_reconciled",
+      "boundaryStatus": "missing",
+      "comparability": "unverified"
+    },
+    {
+      "id": "2026-11-28:township:68000:68000130:復興區:羅浮里",
+      "county": "桃园市",
+      "countyOfficial": "桃園市",
+      "countyCode": "68000",
+      "town": "复兴区",
+      "townOfficial": "復興區",
+      "townCode": "68000130",
+      "townCodeStatus": "same_election_township_contest_key",
+      "name": "罗浮里",
+      "nameOfficial": "羅浮里",
+      "sourceCode": null,
+      "sourceCodeStatus": "not_in_source_pending",
+      "cecTownId": "130",
+      "cecVillageId": "009",
+      "referenceMapId": "68000130009",
+      "districtCode": "00",
+      "contestId": "township:68000:68000130",
+      "unitType": "village",
+      "statistics": {
+        "registered_voters": 1140,
+        "ballots_cast": 764,
+        "valid_votes": 694,
+        "invalid_votes": 70
+      },
+      "votes": [
+        [
+          "township:68000:68000130:001",
+          694
+        ]
+      ],
+      "stationIds": [
+        "0779"
+      ],
+      "sourceRows": [
+        6
+      ],
+      "stationEvidence": [
+        {
+          "id": "0779",
+          "sourcePR": 791,
+          "archiveFile": "sources/history-expansion/research/2026-taoyuan-fuxing-district-executive-village-returns/station-returns.json",
+          "archiveRecordRow": 6,
+          "statisticsPage": "SD.html",
+          "statisticsRow": "0779",
+          "candidatePage": "precinct/0779.html",
+          "scopeEvidence": {
+            "generalRegistryPR": 787,
+            "pdf": "notice.pdf",
+            "page": 39,
+            "scopeCaveat": "national operations p34: ordinary local ballots are not the transferred indigenous council vote"
+          }
+        }
+      ],
+      "candidateCsvRows": {
+        "township:68000:68000130:001": 10
+      },
+      "sourceGrain": "explicit_station_village_mapping",
+      "sourceId": "791:village",
+      "verification": "source_and_parent_reconciled",
+      "boundaryStatus": "missing",
+      "comparability": "unverified"
+    },
+    {
+      "id": "2026-11-28:township:68000:68000130:復興區:義盛里",
+      "county": "桃园市",
+      "countyOfficial": "桃園市",
+      "countyCode": "68000",
+      "town": "复兴区",
+      "townOfficial": "復興區",
+      "townCode": "68000130",
+      "townCodeStatus": "same_election_township_contest_key",
+      "name": "义盛里",
+      "nameOfficial": "義盛里",
+      "sourceCode": null,
+      "sourceCodeStatus": "not_in_source_pending",
+      "cecTownId": "130",
+      "cecVillageId": "003",
+      "referenceMapId": "68000130003",
+      "districtCode": "00",
+      "contestId": "township:68000:68000130",
+      "unitType": "village",
+      "statistics": {
+        "registered_voters": 786,
+        "ballots_cast": 590,
+        "valid_votes": 545,
+        "invalid_votes": 45
+      },
+      "votes": [
+        [
+          "township:68000:68000130:001",
+          545
+        ]
+      ],
+      "stationIds": [
+        "0778"
+      ],
+      "sourceRows": [
+        5
+      ],
+      "stationEvidence": [
+        {
+          "id": "0778",
+          "sourcePR": 791,
+          "archiveFile": "sources/history-expansion/research/2026-taoyuan-fuxing-district-executive-village-returns/station-returns.json",
+          "archiveRecordRow": 5,
+          "statisticsPage": "SD.html",
+          "statisticsRow": "0778",
+          "candidatePage": "precinct/0778.html",
+          "scopeEvidence": {
+            "generalRegistryPR": 787,
+            "pdf": "notice.pdf",
+            "page": 39,
+            "scopeCaveat": "national operations p34: ordinary local ballots are not the transferred indigenous council vote"
+          }
+        }
+      ],
+      "candidateCsvRows": {
+        "township:68000:68000130:001": 4
+      },
+      "sourceGrain": "explicit_station_village_mapping",
+      "sourceId": "791:village",
+      "verification": "source_and_parent_reconciled",
+      "boundaryStatus": "missing",
+      "comparability": "unverified"
+    },
+    {
+      "id": "2026-11-28:township:68000:68000130:復興區:華陵里",
+      "county": "桃园市",
+      "countyOfficial": "桃園市",
+      "countyCode": "68000",
+      "town": "复兴区",
+      "townOfficial": "復興區",
+      "townCode": "68000130",
+      "townCodeStatus": "same_election_township_contest_key",
+      "name": "华陵里",
+      "nameOfficial": "華陵里",
+      "sourceCode": null,
+      "sourceCodeStatus": "not_in_source_pending",
+      "cecTownId": "130",
+      "cecVillageId": "008",
+      "referenceMapId": "68000130008",
+      "districtCode": "00",
+      "contestId": "township:68000:68000130",
+      "unitType": "village",
+      "statistics": {
+        "registered_voters": 1282,
+        "ballots_cast": 770,
+        "valid_votes": 703,
+        "invalid_votes": 67
+      },
+      "votes": [
+        [
+          "township:68000:68000130:001",
+          703
+        ]
+      ],
+      "stationIds": [
+        "0784"
+      ],
+      "sourceRows": [
+        11
+      ],
+      "stationEvidence": [
+        {
+          "id": "0784",
+          "sourcePR": 791,
+          "archiveFile": "sources/history-expansion/research/2026-taoyuan-fuxing-district-executive-village-returns/station-returns.json",
+          "archiveRecordRow": 11,
+          "statisticsPage": "SD.html",
+          "statisticsRow": "0784",
+          "candidatePage": "precinct/0784.html",
+          "scopeEvidence": {
+            "generalRegistryPR": 787,
+            "pdf": "notice.pdf",
+            "page": 39,
+            "scopeCaveat": "national operations p34: ordinary local ballots are not the transferred indigenous council vote"
+          }
+        }
+      ],
+      "candidateCsvRows": {
+        "township:68000:68000130:001": 9
+      },
+      "sourceGrain": "explicit_station_village_mapping",
+      "sourceId": "791:village",
+      "verification": "source_and_parent_reconciled",
+      "boundaryStatus": "missing",
+      "comparability": "unverified"
+    },
+    {
+      "id": "2026-11-28:township:68000:68000130:復興區:長興里",
+      "county": "桃园市",
+      "countyOfficial": "桃園市",
+      "countyCode": "68000",
+      "town": "复兴区",
+      "townOfficial": "復興區",
+      "townCode": "68000130",
+      "townCodeStatus": "same_election_township_contest_key",
+      "name": "长兴里",
+      "nameOfficial": "長興里",
+      "sourceCode": null,
+      "sourceCodeStatus": "not_in_source_pending",
+      "cecTownId": "130",
+      "cecVillageId": "005",
+      "referenceMapId": "68000130005",
+      "districtCode": "00",
+      "contestId": "township:68000:68000130",
+      "unitType": "village",
+      "statistics": {
+        "registered_voters": 672,
+        "ballots_cast": 457,
+        "valid_votes": 431,
+        "invalid_votes": 26
+      },
+      "votes": [
+        [
+          "township:68000:68000130:001",
+          431
+        ]
+      ],
+      "stationIds": [
+        "0780"
+      ],
+      "sourceRows": [
+        7
+      ],
+      "stationEvidence": [
+        {
+          "id": "0780",
+          "sourcePR": 791,
+          "archiveFile": "sources/history-expansion/research/2026-taoyuan-fuxing-district-executive-village-returns/station-returns.json",
+          "archiveRecordRow": 7,
+          "statisticsPage": "SD.html",
+          "statisticsRow": "0780",
+          "candidatePage": "precinct/0780.html",
+          "scopeEvidence": {
+            "generalRegistryPR": 787,
+            "pdf": "notice.pdf",
+            "page": 39,
+            "scopeCaveat": "national operations p34: ordinary local ballots are not the transferred indigenous council vote"
+          }
+        }
+      ],
+      "candidateCsvRows": {
+        "township:68000:68000130:001": 6
+      },
+      "sourceGrain": "explicit_station_village_mapping",
+      "sourceId": "791:village",
+      "verification": "source_and_parent_reconciled",
+      "boundaryStatus": "missing",
+      "comparability": "unverified"
+    },
+    {
+      "id": "2026-11-28:township:68000:68000130:復興區:霞雲里",
+      "county": "桃园市",
+      "countyOfficial": "桃園市",
+      "countyCode": "68000",
+      "town": "复兴区",
+      "townOfficial": "復興區",
+      "townCode": "68000130",
+      "townCodeStatus": "same_election_township_contest_key",
+      "name": "霞云里",
+      "nameOfficial": "霞雲里",
+      "sourceCode": null,
+      "sourceCodeStatus": "not_in_source_pending",
+      "cecTownId": "130",
+      "cecVillageId": "004",
+      "referenceMapId": "68000130004",
+      "districtCode": "00",
+      "contestId": "township:68000:68000130",
+      "unitType": "village",
+      "statistics": {
+        "registered_voters": 731,
+        "ballots_cast": 507,
+        "valid_votes": 482,
+        "invalid_votes": 25
+      },
+      "votes": [
+        [
+          "township:68000:68000130:001",
+          482
+        ]
+      ],
+      "stationIds": [
+        "0777"
+      ],
+      "sourceRows": [
+        4
+      ],
+      "stationEvidence": [
+        {
+          "id": "0777",
+          "sourcePR": 791,
+          "archiveFile": "sources/history-expansion/research/2026-taoyuan-fuxing-district-executive-village-returns/station-returns.json",
+          "archiveRecordRow": 4,
+          "statisticsPage": "SD.html",
+          "statisticsRow": "0777",
+          "candidatePage": "precinct/0777.html",
+          "scopeEvidence": {
+            "generalRegistryPR": 787,
+            "pdf": "notice.pdf",
+            "page": 39,
+            "scopeCaveat": "national operations p34: ordinary local ballots are not the transferred indigenous council vote"
+          }
+        }
+      ],
+      "candidateCsvRows": {
+        "township:68000:68000130:001": 5
+      },
+      "sourceGrain": "explicit_station_village_mapping",
+      "sourceId": "791:village",
+      "verification": "source_and_parent_reconciled",
+      "boundaryStatus": "missing",
+      "comparability": "unverified"
+    },
+    {
+      "id": "2026-11-28:township:68000:68000130:復興區:高義里",
+      "county": "桃园市",
+      "countyOfficial": "桃園市",
+      "countyCode": "68000",
+      "town": "复兴区",
+      "townOfficial": "復興區",
+      "townCode": "68000130",
+      "townCodeStatus": "same_election_township_contest_key",
+      "name": "高义里",
+      "nameOfficial": "高義里",
+      "sourceCode": null,
+      "sourceCodeStatus": "not_in_source_pending",
+      "cecTownId": "130",
+      "cecVillageId": "010",
+      "referenceMapId": "68000130010",
+      "districtCode": "00",
+      "contestId": "township:68000:68000130",
+      "unitType": "village",
+      "statistics": {
+        "registered_voters": 794,
+        "ballots_cast": 520,
+        "valid_votes": 486,
+        "invalid_votes": 34
+      },
+      "votes": [
+        [
+          "township:68000:68000130:001",
+          486
+        ]
+      ],
+      "stationIds": [
+        "0782"
+      ],
+      "sourceRows": [
+        9
+      ],
+      "stationEvidence": [
+        {
+          "id": "0782",
+          "sourcePR": 791,
+          "archiveFile": "sources/history-expansion/research/2026-taoyuan-fuxing-district-executive-village-returns/station-returns.json",
+          "archiveRecordRow": 9,
+          "statisticsPage": "SD.html",
+          "statisticsRow": "0782",
+          "candidatePage": "precinct/0782.html",
+          "scopeEvidence": {
+            "generalRegistryPR": 787,
+            "pdf": "notice.pdf",
+            "page": 39,
+            "scopeCaveat": "national operations p34: ordinary local ballots are not the transferred indigenous council vote"
+          }
+        }
+      ],
+      "candidateCsvRows": {
+        "township:68000:68000130:001": 11
+      },
+      "sourceGrain": "explicit_station_village_mapping",
+      "sourceId": "791:village",
+      "verification": "source_and_parent_reconciled",
+      "boundaryStatus": "missing",
+      "comparability": "unverified"
+    }
+  ],
+  "provenance": [
+    {
+      "id": "791:village",
+      "url": "https://vote.cec.gov.tw/2026-local/zh-TW/indexP.html",
+      "file": "sources/history-expansion/research/2026-taoyuan-fuxing-district-executive-village-returns/official-results-and-village-csv.tar.gz",
+      "locator": "逐所TD候选票、SD四项统计、原始辖里定位及CSV；原件复放待CI",
+      "delivery": "official_original",
+      "access": "record"
+    },
+    {
+      "id": "791:tv",
+      "url": "https://taiwanvotes.tw/data/csv/%E5%8E%9F%E4%BD%8F%E6%B0%91%E5%8D%80%E9%95%B7_2026_%E6%A1%83%E5%9C%92%E5%B8%82.csv",
+      "sha256": "97ee491ba9a0af90cec6b3a5793c5729754b72fb038be1f89165b553a631a950",
+      "file": "sources/history-expansion/research/2026-taoyuan-fuxing-district-executive-village-returns/official-results-and-village-csv.tar.gz",
+      "locator": "village.csv原行与逐所汇总交叉核对",
+      "delivery": "public_cec_data_distribution",
+      "access": "record"
+    }
+  ],
+  "verification": {
+    "cec": {
+      "status": "record",
+      "researchPRs": [
+        791,
+        787
+      ]
+    },
+    "taiwanvotes": {
+      "status": "record",
+      "matchingCells": 10,
+      "independence": "not independently verified"
+    },
+    "nccu": {
+      "status": "unchecked"
+    },
+    "decision": "逐所分票种转录与村里、上级结果复算一致；原件重新回放及完整CI待完成，参考地图不证明当届准确边界。"
+  },
+  "acceptance": {
+    "researchPR": 791,
+    "parentChecks": 5,
+    "reviewer": "主 Chat",
+    "date": "2026-12-13"
+  }
+}

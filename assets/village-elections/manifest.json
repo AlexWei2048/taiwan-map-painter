@@ -30,6 +30,18 @@
           "towns": 18,
           "sourceDeclaredVillageCount": null,
           "expectedVillageCount": null
+        },
+        {
+          "code": "10015",
+          "name": "花莲县",
+          "file": "assets/village-elections/2026-council-mountain/10015.json",
+          "units": 176,
+          "villages": 174,
+          "combined": 2,
+          "unresolved": 0,
+          "towns": 13,
+          "sourceDeclaredVillageCount": null,
+          "expectedVillageCount": null
         }
       ],
       "boundaryVersion": null,
@@ -37,13 +49,13 @@
       "independentVerification": "pending",
       "expectedVillageCount": null,
       "comparability": "unverified",
-      "unitCount": 1282,
-      "candidateVoteCells": 6848,
-      "parentChecks": 450,
+      "unitCount": 1458,
+      "candidateVoteCells": 7296,
+      "parentChecks": 500,
       "coverage": {
         "status": "partial",
         "expectedCounties": 18,
-        "includedCounties": 2
+        "includedCounties": 3
       },
       "sourceFiles": [
         {
@@ -81,6 +93,24 @@
           "delivery": "official_original",
           "id": "738",
           "locator": "分票种逐所候选票"
+        },
+        {
+          "id": "808:山地.csv",
+          "url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E8%8A%B1%E8%93%AE%E7%B8%A3.csv",
+          "sha256": "54fd7d7942513b3d6143f791c4e84f0b1efa1ea9a7b48f14dd4269bd597fc820",
+          "file": "sources/history-expansion/research/2026-hualien-indigenous-council-village-reconciliation/ballot-scope-and-original-rows.tar.gz",
+          "locator": "原始村里CSV候选人票及分票种辖里；逐所原票、统计定位见交叉表",
+          "delivery": "public_cec_data_distribution",
+          "access": "record"
+        },
+        {
+          "id": "808:cec",
+          "url": "https://info.cec.gov.tw/vote2026/static/json/tbox/10015/0210015.json",
+          "sha256": "d326d68111f07f6e4949edc85b659d50276ce5d8a643070618fd14df5c154e27",
+          "file": "sources/history-expansion/research/2026-hualien-indigenous-council-village-reconciliation/ballot-scope-and-original-rows.tar.gz",
+          "locator": "分票种当届辖里；电子缺行使用#693原始纸件明确原住民辖里栏",
+          "delivery": "official_original",
+          "access": "record"
         }
       ]
     },
@@ -113,6 +143,18 @@
           "towns": 18,
           "sourceDeclaredVillageCount": null,
           "expectedVillageCount": null
+        },
+        {
+          "code": "10015",
+          "name": "花莲县",
+          "file": "assets/village-elections/2026-council-plains/10015.json",
+          "units": 178,
+          "villages": 178,
+          "combined": 0,
+          "unresolved": 0,
+          "towns": 13,
+          "sourceDeclaredVillageCount": null,
+          "expectedVillageCount": null
         }
       ],
       "boundaryVersion": null,
@@ -120,13 +162,13 @@
       "independentVerification": "pending",
       "expectedVillageCount": null,
       "comparability": "unverified",
-      "unitCount": 1262,
-      "candidateVoteCells": 7774,
-      "parentChecks": 480,
+      "unitCount": 1440,
+      "candidateVoteCells": 8522,
+      "parentChecks": 556,
       "coverage": {
         "status": "partial",
         "expectedCounties": 17,
-        "includedCounties": 2
+        "includedCounties": 3
       },
       "sourceFiles": [
         {
@@ -164,6 +206,24 @@
           "delivery": "official_original",
           "id": "738",
           "locator": "分票种逐所候选票"
+        },
+        {
+          "id": "808:平地.csv",
+          "url": "https://taiwanvotes.tw/data/csv/%E5%B9%B3%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E8%8A%B1%E8%93%AE%E7%B8%A3.csv",
+          "sha256": "9c310e09c6a77e53fc036fa08b2ff4007087a219cb78fff9b7ab3b121a9a60e8",
+          "file": "sources/history-expansion/research/2026-hualien-indigenous-council-village-reconciliation/ballot-scope-and-original-rows.tar.gz",
+          "locator": "原始村里CSV候选人票及分票种辖里；逐所原票、统计定位见交叉表",
+          "delivery": "public_cec_data_distribution",
+          "access": "record"
+        },
+        {
+          "id": "808:cec",
+          "url": "https://info.cec.gov.tw/vote2026/static/json/tbox/10015/0310015.json",
+          "sha256": "bfefaafd0f4cc6c1ad643b305bfc9fb36654fd0742d11e49fa35c9967935a0f9",
+          "file": "sources/history-expansion/research/2026-hualien-indigenous-council-village-reconciliation/ballot-scope-and-original-rows.tar.gz",
+          "locator": "分票种当届辖里；电子缺行使用#693原始纸件明确原住民辖里栏",
+          "delivery": "official_original",
+          "access": "record"
         }
       ]
     },
@@ -1194,11 +1254,35 @@
           "towns": 3,
           "sourceDeclaredVillageCount": 15,
           "expectedVillageCount": null
+        },
+        {
+          "code": "66000",
+          "name": "台中市",
+          "file": "assets/village-elections/2026-township-regional/66000.json",
+          "units": 8,
+          "villages": 8,
+          "combined": 0,
+          "unresolved": 0,
+          "towns": 1,
+          "sourceDeclaredVillageCount": null,
+          "expectedVillageCount": null
+        },
+        {
+          "code": "68000",
+          "name": "桃园市",
+          "file": "assets/village-elections/2026-township-regional/68000.json",
+          "units": 10,
+          "villages": 10,
+          "combined": 0,
+          "unresolved": 0,
+          "towns": 1,
+          "sourceDeclaredVillageCount": null,
+          "expectedVillageCount": null
         }
       ],
-      "unitCount": 1830,
-      "candidateVoteCells": 4549,
-      "parentChecks": 844,
+      "unitCount": 1848,
+      "candidateVoteCells": 4599,
+      "parentChecks": 858,
       "boundaryVersion": null,
       "verification": "source_and_parent_reconciled",
       "independentVerification": "pending",
@@ -1207,7 +1291,7 @@
       "coverage": {
         "status": "partial",
         "expectedCounties": 17,
-        "includedCounties": 11
+        "includedCounties": 13
       },
       "sourceFiles": [
         {
@@ -1289,6 +1373,40 @@
           "file": "sources/history-expansion/research/2026-kaohsiung-indigenous-district-executive-village-returns/village-returns.json",
           "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/805",
           "delivery": "official_original_transcription",
+          "access": "record"
+        },
+        {
+          "id": "795:village",
+          "url": "https://vote.cec.gov.tw/2026-local/zh-TW/indexP.html",
+          "file": "sources/history-expansion/research/2026-taichung-heping-district-executive-village-returns/returns-originals.tar.gz",
+          "locator": "逐所TD候选票、SD四项统计、原始辖里定位及CSV；原件复放待CI",
+          "delivery": "official_original",
+          "access": "record"
+        },
+        {
+          "id": "795:tv",
+          "url": "https://taiwanvotes.tw/data/csv/%E5%8E%9F%E4%BD%8F%E6%B0%91%E5%8D%80%E9%95%B7_2026_%E8%87%BA%E4%B8%AD%E5%B8%82.csv",
+          "sha256": "398b673c8099256656938076019c6778ddb620f38dc18d3785743eae3b78a449",
+          "file": "sources/history-expansion/research/2026-taichung-heping-district-executive-village-returns/returns-originals.tar.gz",
+          "locator": "village.csv原行与逐所汇总交叉核对",
+          "delivery": "public_cec_data_distribution",
+          "access": "record"
+        },
+        {
+          "id": "791:village",
+          "url": "https://vote.cec.gov.tw/2026-local/zh-TW/indexP.html",
+          "file": "sources/history-expansion/research/2026-taoyuan-fuxing-district-executive-village-returns/official-results-and-village-csv.tar.gz",
+          "locator": "逐所TD候选票、SD四项统计、原始辖里定位及CSV；原件复放待CI",
+          "delivery": "official_original",
+          "access": "record"
+        },
+        {
+          "id": "791:tv",
+          "url": "https://taiwanvotes.tw/data/csv/%E5%8E%9F%E4%BD%8F%E6%B0%91%E5%8D%80%E9%95%B7_2026_%E6%A1%83%E5%9C%92%E5%B8%82.csv",
+          "sha256": "97ee491ba9a0af90cec6b3a5793c5729754b72fb038be1f89165b553a631a950",
+          "file": "sources/history-expansion/research/2026-taoyuan-fuxing-district-executive-village-returns/official-results-and-village-csv.tar.gz",
+          "locator": "village.csv原行与逐所汇总交叉核对",
+          "delivery": "public_cec_data_distribution",
           "access": "record"
         }
       ]

@@ -1841,6 +1841,82 @@
         "generatedCommit": "13b81971e9f9295adacb1350015c967540eacaa8",
         "status": "success"
       }
+    },
+    {
+      "id": "village-2026-heping-fuxing-intake-20261213",
+      "branch": "chat/village-heping-fuxing-20261213",
+      "owner": "主 Chat",
+      "claimedAt": "2026-12-13",
+      "scope": "2026台中和平区长、桃园复兴区长",
+      "taskIds": [
+        "village:2026:township:66000:66000290",
+        "village-scope:township:2026:桃园市／桃园县"
+      ],
+      "state": "original_replay_passed_pending_combined_audit_ci_and_merge",
+      "evidencePRs": [
+        795,
+        791
+      ],
+      "sourceUnits": 18,
+      "candidateVoteCells": 50,
+      "explicitStationMappings": 28,
+      "exactBoundaryIncrement": 0,
+      "validation": {
+        "parentChecks": 14,
+        "report": "reports/research-handoffs/20261213-heping-fuxing-intake.json"
+      },
+      "remaining": [
+        "统一重建审计及全站CI",
+        "独立三源核验",
+        "当届准确边界",
+        "跨年可比性",
+        "签章当选附件"
+      ],
+      "rawReplay": {
+        "run": 49080190083,
+        "job": 150973215667,
+        "originalReplayStep": "success",
+        "wholeWorkflow": "failure",
+        "failure": "coverage consistency test ran before audit regeneration; stale report had 228 batches while manifest had 230; other specialist tests passed"
+      }
+    },
+    {
+      "id": "village-2026-hualien-indigenous-808-20261213",
+      "branch": "chat/village-hualien-indigenous-808-20261213",
+      "owner": "主 Chat",
+      "claimedAt": "2026-12-13",
+      "scope": "2026花莲县平地及山地议员第5–10选区",
+      "state": "original_replay_passed_pending_combined_audit_ci_and_merge",
+      "evidencePRs": [
+        693,
+        722,
+        727,
+        808
+      ],
+      "sourceUnits": 354,
+      "individualVillages": 352,
+      "combinedUnits": 2,
+      "candidateVoteCells": 1196,
+      "explicitStationMappings": 682,
+      "exactBoundaryIncrement": 0,
+      "validation": {
+        "report": "reports/research-handoffs/20261213-hualien-indigenous-intake.json",
+        "parentChecks": 126
+      },
+      "remaining": [
+        "统一重建审计及全站CI",
+        "独立三源核验",
+        "当届准确边界",
+        "跨年可比性",
+        "原始村里代码"
+      ],
+      "rawReplay": {
+        "run": 49080639250,
+        "job": 150974631856,
+        "originalReplayStep": "success",
+        "wholeWorkflow": "failure",
+        "failure": "coverage consistency test ran before audit regeneration; stale report had 228 batches while manifest had 230; other specialist tests passed"
+      }
     }
   ]
 }
