@@ -1,0 +1,25 @@
+name: Collaboration v2 checks
+on:
+  pull_request:
+    paths:
+      - 'scripts/collaboration_v2.py'
+      - 'config/research-package-v2.example.json'
+      - 'docs/collaboration-v2.md'
+      - '.github/workflows/collaboration-v2.yml'
+permissions:
+  contents: read
+concurrency:
+  group: collaboration-v2-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+jobs:
+  collaboration-v2:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/collaboration_v2.py selftest
+      - run: python -m json.tool config/research-package-v2.example.json > /dev/null
