@@ -39,7 +39,7 @@ try{
   results.push(metrics);page.on('pageerror',e=>errors.push(e.message));
   try{
    metrics.ms.firstMap=await measured(page,async()=>{
-    await page.goto(base,{waitUntil:'domcontentloaded'});
+    await page.goto(base+'#/free/county',{waitUntil:'domcontentloaded'});
     await page.locator('#regions path[data-region]').first().waitFor({timeout:60000});
    });
    metrics.candidateDataAtFirstMap=await page.evaluate(()=>performance.getEntriesByType('resource').some(r=>new URL(r.name).pathname.endsWith('/assets/election-2026.js')));
