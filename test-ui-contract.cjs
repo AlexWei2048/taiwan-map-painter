@@ -1345,3 +1345,15 @@ test('Workspace branding uses approved image assets in the three existing tabs',
  assert.doesNotMatch(index,/岛屿观测/);
  assert.match(read('style.css'),/\.workspace-categories \.workspace-tab-logo\{order:-1;/);
 });
+
+
+test('Historical dropdown ordering keeps old county names adjacent and year choices descending',()=>{
+ const catalog=require('./history-election-catalog.js'),core=require('./history-core.js');
+ for(const office of Object.keys(catalog.offices))for(const analysis of [true,false]){
+  const years=catalog.workspaceYears(office,true,analysis);
+  assert.deepEqual(catalog.selectionYears(office,true,analysis),[...years].sort((a,b)=>b-a));
+ }
+ assert.deepEqual(core.orderedCountyNames(['连江县','原台中县','高雄市','台北县','台北市','新竹县','桃园县','原台中市','金门县','台北市']),['台北市','台北县','桃园县','原台中市','原台中县','高雄市','新竹县','金门县','连江县']);
+ for(const file of ['history-2022.js','history-early-workspace.js','history-by-election-ui.js'])assert.match(read(file),/\.orderedCountyNames\(/);
+ assert.match(read('history-by-election-ui.js'),/yearValues\.sort\(\(a,b\)=>Number\(b\[0\]\)-Number\(a\[0\]\)\)/);
+});

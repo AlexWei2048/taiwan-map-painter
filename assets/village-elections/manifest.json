@@ -404,11 +404,35 @@
           "towns": 13,
           "sourceDeclaredVillageCount": 529,
           "expectedVillageCount": null
+        },
+        {
+          "code": "10020",
+          "name": "嘉义市",
+          "file": "assets/village-elections/2026-council-regional/10020.json",
+          "units": 84,
+          "villages": 84,
+          "combined": 0,
+          "unresolved": 0,
+          "towns": 2,
+          "sourceDeclaredVillageCount": 84,
+          "expectedVillageCount": null
+        },
+        {
+          "code": "10018",
+          "name": "新竹市",
+          "file": "assets/village-elections/2026-council-regional/10018.json",
+          "units": 122,
+          "villages": 122,
+          "combined": 0,
+          "unresolved": 0,
+          "towns": 3,
+          "sourceDeclaredVillageCount": 122,
+          "expectedVillageCount": null
         }
       ],
-      "unitCount": 5509,
-      "candidateVoteCells": 53608,
-      "parentChecks": 3569,
+      "unitCount": 5715,
+      "candidateVoteCells": 56590,
+      "parentChecks": 3769,
       "boundaryVersion": null,
       "verification": "source_and_parent_reconciled",
       "independentVerification": "pending",
@@ -417,7 +441,7 @@
       "coverage": {
         "status": "partial",
         "expectedCounties": 22,
-        "includedCounties": 15
+        "includedCounties": 17
       },
       "sourceFiles": [
         {
@@ -526,6 +550,20 @@
           "id": "788",
           "file": "sources/history-expansion/research/2026-taoyuan-regional-council-village-returns/village-returns.json.gz",
           "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/788",
+          "delivery": "official_original_transcription",
+          "access": "record"
+        },
+        {
+          "id": "764",
+          "file": "sources/history-expansion/research/2026-chiayi-city-regional-council-villages/village-returns.json.gz",
+          "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/764",
+          "delivery": "official_original_transcription",
+          "access": "record"
+        },
+        {
+          "id": "760",
+          "file": "sources/history-expansion/research/2026-hsinchu-city-regional-council-villages/village-returns.json.gz",
+          "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/760",
           "delivery": "official_original_transcription",
           "access": "record"
         }

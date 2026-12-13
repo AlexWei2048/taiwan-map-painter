@@ -268,8 +268,7 @@
 
  function updateHistoricCounties(counties,wholeLabel='所有县市'){
   const list=el('historyCounty'),previous=county;
-  const ordered=[...new Set(counties)].sort((a,b)=>
-   HistoryCore.compareResultRows({county_name:a},{county_name:b},'mayor'));
+  const ordered=HistoryCore.orderedCountyNames(counties);
   syncHistoryOptions(list,[[wholeLabel,''],...ordered.map(c=>[c,c])]);
   county=ordered.includes(previous)?previous:'';
   list.value=county;
