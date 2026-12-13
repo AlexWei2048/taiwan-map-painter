@@ -59,7 +59,7 @@
   const steps=metric==='delta'?[1,5,10,20,30]:metric==='validRate'?[95,97,98,99,99.5]:
    metric==='turnout'?[40,50,60,70,80]:[20,30,40,50,60];
   const round=n=>Number(n.toPrecision(3));
-  const thresholds=metric==='share'&&min===0?Array.from({length:Math.max(0,Math.ceil(max/(max<=5?1:max<=50?5:10))-1)},(_,i)=>(i+1)*(max<=5?1:max<=50?5:10)):count?[.2,.4,.6,.8].map(f=>Math.ceil(round(min+(max-min)*f))).filter(n=>n>1&&n<=max):
+  const thresholds=metric==='share'&&min===0&&max<100?Array.from({length:Math.max(0,Math.ceil(max/(max<=5?1:max<=50?5:10))-1)},(_,i)=>(i+1)*(max<=5?1:max<=50?5:10)):count?[.2,.4,.6,.8].map(f=>Math.ceil(round(min+(max-min)*f))).filter(n=>n>1&&n<=max):
    steps.map(v=>metric==='delta'?v:round(min+(max-min)*v/100));
   const cuts=[...new Set(thresholds.filter(n=>n>0))];
   const bounds=[0,...cuts],fmt=v=>v.toLocaleString('zh-CN',{maximumFractionDigits:10});
