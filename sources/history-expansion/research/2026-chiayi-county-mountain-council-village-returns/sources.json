@@ -1,0 +1,71 @@
+{
+  "taskId": "village-scope:council:2026:嘉义县",
+  "district": 7,
+  "electionDate": "2026-11-28",
+  "electorate": "mountain",
+  "retrievedDateTaipei": "2026-12-13",
+  "parent": {
+    "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/08207e7dad862cd39f1d7fdfa4b82b3429a114d5/assets/history-2026.json",
+    "sha256": "266ed0bbbfe63f0d81b33d59ad91ffefae49329f8aec29e4228be538c00a73f6"
+  },
+  "generalScope": {
+    "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/f86f896d02e85bb48f06b076cb5a9e5896a94a19/sources/history-expansion/research/2026-chiayi-county-magistrate-village-returns/scope-json.tgz",
+    "sha256": "a379926c66c6c6861d532ad14e778e6805f830185fbf8f4905ac912d1955b1e5",
+    "role": "physical station to township only, not mountain village attribution"
+  },
+  "reference": {
+    "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/f86f896d02e85bb48f06b076cb5a9e5896a94a19/sources/history-expansion/research/2026-chiayi-county-magistrate-village-returns/reference-match.json",
+    "sha256": "30beb40a7ffcb452c8214118932e7d4755bebc6d9be96b4086b9428f29f61806",
+    "role": "reference ID only, non-certified historical geometry"
+  },
+  "scope02": {
+    "url": "https://info.cec.gov.tw/vote2026/static/json/tbox/10010/0210010.json",
+    "sha256": "07bcbc20676613dd1f8f14b951a27aae078b4cd2f82d6fe86e0b8ea7d3b18759",
+    "rawName": "02 山地原住民"
+  },
+  "neighbors02": {
+    "url": "https://info.cec.gov.tw/vote2026/static/json/tbox/10010/0210010_deptLiNeighbor.json",
+    "sha256": "dddebba9658a9fe19ad116794d47f9c4703d62eac3e58e0b8eee67f5adff8031"
+  },
+  "voterCodes": {
+    "url": "https://info.cec.gov.tw/vote2026/static/json/tbox/voter.json",
+    "sha256": "576bfbd43a4b60209cdf45703ed0d2507a76cc368a178b1417c756966e0e44d7"
+  },
+  "stationBulletin": {
+    "url": "https://web.cec.gov.tw/api/file/1b089ce2-9bb9-4887-a2e1-6eaa7c23dcab.pdf",
+    "sha256": "87925670e1e0a9a71b74b03be36e556a51ec680e949592f7124b6ba4aaab2aac",
+    "page": 2,
+    "title": "115年地方公職人員選舉及全國性公民投票投開票所設置地點",
+    "role": "county-wide setup table from county magistrate bulletin, read only explicitly mountain-tagged column"
+  },
+  "districtBulletin": {
+    "url": "https://web.cec.gov.tw/api/file/cdc4974b-e5ab-4ac0-ac3a-29e99167bc45.pdf",
+    "sha256": "bcc5035ba00b2c44538f72197fccb293f0ad787dde3a56cf05cc625b961d5a54",
+    "page": 1,
+    "role": "candidate roster, page 2 has no station table"
+  },
+  "law": {
+    "url": "https://info.cec.gov.tw/vote2026/static/file/2074fdd683844689b5bbdfe0e3ac48b3.pdf",
+    "sha256": "827bd5169868721cd45186c88ddc4206e17d6f202be07d02ebba80797b144629",
+    "page": 10,
+    "document": "中選務字第1153150253號"
+  },
+  "winners": {
+    "url": "https://web.cec.gov.tw/api/file/75e342d7-567e-48b9-bf11-bf9bf690df09.pdf",
+    "sha256": "0200a50191f8d473a620b4d0122251b0bd6d7ca826f61df3ef5bb4a2c7e87794",
+    "page": 25,
+    "document": "中選務字第1153150417號"
+  },
+  "taiwanvotes": {
+    "url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E5%98%89%E7%BE%A9%E7%B8%A3.csv?v=20261204022701",
+    "sha256": "7803345221e6dcc9b90dddcf55e866af2f0d899608928ab834bce09188b39629",
+    "state": "record",
+    "role": "CEC-derived source original statistical labels, candidate votes only, no station mapping or independent vote count",
+    "credit": "視覺化速查選舉資料庫（taiwanvotes.tw），整理自中央選舉委員會「選舉資料庫（含選舉區資料）」"
+  },
+  "nccu": {
+    "url": "https://vote.nccu.edu.tw/cec/ceclist.asp",
+    "state": "no_record",
+    "scope": "2026 not found in public county/city council section"
+  }
+}
