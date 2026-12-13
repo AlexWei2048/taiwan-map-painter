@@ -29,7 +29,8 @@ jobs:
       - run: node --test tests/village-election-core.test.cjs tests/village-evaluation.test.cjs
       - name: Commit generated data and audit to candidate only
         run: |
-          git add assets/village-elections/2026-council-{plains,mountain}/10008.json assets/village-elections/manifest.json sources/villages/research-ledger.json reports/research-handoffs/20261213-nantou-indigenous-intake.json reports/village-completeness.json reports/village-completeness.md reports/village-evaluation.json reports/village-backfill-queue.json reports/village-by-election-queue.json
+          git add -f sources/villages/research-ledger.json
+          git add assets/village-elections/2026-council-{plains,mountain}/10008.json assets/village-elections/manifest.json reports/research-handoffs/20261213-nantou-indigenous-intake.json reports/village-completeness.json reports/village-completeness.md reports/village-evaluation.json reports/village-backfill-queue.json reports/village-by-election-queue.json
           git diff --cached --check
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
