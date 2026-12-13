@@ -421,7 +421,7 @@ test('Village offshore geometry retains canvas coordinates and titles stay cente
    const c=f.dataset.insetCounty,b=f.getBoundingClientRect(),label=g.querySelector('[data-scope-id="'+c+'"]').getBoundingClientRect();
    const shapes=[...g.querySelectorAll('path[data-island="'+c+'"]')],rs=shapes.map(p=>p.getBoundingClientRect());
    const left=Math.min(...rs.map(r=>r.left)),right=Math.max(...rs.map(r=>r.right)),bottom=Math.max(...rs.map(r=>r.bottom));
-   return {c,inside:left>b.left&&right<b.right&&rs.every(r=>r.top>b.top)&&label.left>b.left&&label.right<b.right&&label.top>bottom&&label.bottom<b.bottom,
+   return {c,viewport:window.innerWidth,geometryInside:left>b.left&&right<b.right&&rs.every(r=>r.top>b.top),titleInside:label.left>b.left&&label.right<b.right&&label.top>bottom&&label.bottom<b.bottom,inside:left>b.left&&right<b.right&&rs.every(r=>r.top>b.top)&&label.left>b.left&&label.right<b.right&&label.top>bottom&&label.bottom<b.bottom,frame:[b.left,b.top,b.right,b.bottom],titleBounds:[label.left,label.top,label.right,label.bottom],shapeBounds:[left,Math.min(...rs.map(r=>r.top)),right,bottom],
     labelCentered:Math.abs(label.left+label.right-b.left-b.right)<2,
     sourceCoordinates:shapes.every(p=>p.getAttribute('d')===HistoryVillages.getData().features.get(p.dataset.unit)?.d&&!p.hasAttribute('transform')),
     canvasFrame:(()=>{const canonical=typeof insetDefinitions==='function'?insetDefinitions().find(q=>q.county===c):null;if(!canonical)return false;const q=f.getBBox(),[l,t,r,bt]=canonical.box;return q.x<=l+0.01&&q.y<=t+0.01&&q.x+q.width>=r-0.01&&q.y+q.height>=bt+23-0.01})(),

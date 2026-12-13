@@ -307,6 +307,18 @@ function updateMapLabels(layer,g,items,b,islands,index,interaction){layer.replac
   if(Math.hypot(placed.dx,placed.dy)>=16){const leaderBox=[Math.min(ax,placed.x),Math.min(ay,placed.y),Math.max(ax,placed.x),Math.max(ay,placed.y)];leaders.push(leaderBox);layer.prepend(svg('path',{d:'M'+item.x+','+item.y+'L'+x+','+y,fill:'none',stroke:'#557966','stroke-width':.8,'stroke-opacity':.65,'vector-effect':'non-scaling-stroke','data-village-label-leader':item.key}))}
   const label=svg('text',{x,y,'font-size':font,'font-weight':tier==='village'?500:650,'text-anchor':'middle','dominant-baseline':'middle',fill:'#234738',stroke:'#fff','stroke-width':font*.27,'paint-order':'stroke','stroke-linejoin':'round','data-label-tier':tier,'data-scope-id':item.key,class:'village-map-label'},item.text);label.style.textAnchor='middle';
   label.setAttribute('tabindex','0');label.setAttribute('role','button');label.setAttribute('aria-label',(tier==='village'?'查看结果：':'查看地图：')+item.text);label.style.pointerEvents='auto';label.onclick=()=>interaction.activate(item.key);label.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();label.onclick()}};interaction.bind(label,item.key);occupied.push(placed.box);layer.append(label);
+  if(item.caption){
+   const [left,top,right,bottom]=islands.get(item.county).box;
+   const strip=[left+3,bottom-23+3,right-3,bottom-3];
+   // The responsive CSS-pixel font can exceed the fixed map-coordinate caption strip.
+   // Measure real SVG glyph bounds (including font fallback/baseline), then fit and center
+   // within the strip without shifting the islands or altering the common canvas frame.
+   let box=label.getBBox();
+   const fitted=C.fitCaptionFont(font,box.width,box.height,strip[2]-strip[0],strip[3]-strip[1]);
+   if(fitted<font){label.setAttribute('font-size',fitted);label.setAttribute('stroke-width',fitted*.27);box=label.getBBox()}
+   label.setAttribute('x',x+(strip[0]+strip[2])/2-(box.x+box.width/2));
+   label.setAttribute('y',y+(strip[1]+strip[3])/2-(box.y+box.height/2));
+  }
  }
  // Prefer names; compact numbered labels are a second pass and never obscure names.
  if(tier!=='county'&&omitted.length){
