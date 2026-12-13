@@ -1,0 +1,219 @@
+#!/usr/bin/env python3
+"""Read-only research package gate; no execution of untrusted replay scripts."""
+import argparse
+import hashlib
+import json
+import re
+import tempfile
+from collections import Counter, defaultdict
+from pathlib import Path
+
+QUEUES = {"regular", "by-election", "village-regular", "village-by-election"}
+ROLES = {"raw", "structured", "candidate", "evidence", "reconciliation", "replay", "remaining"}
+SOURCES = {"nccu", "taiwanvotes", "cec"}
+SOURCE_STATES = {"record", "no_record", "unavailable", "unchecked"}
+
+def require(condition, message):
+    if not condition:
+        raise ValueError(message)
+
+def load(path):
+    def pairs(items):
+        result = {}
+        for k, v in items:
+            require(k not in result, "duplicate JSON key: " + k)
+            result[k] = v
+        return result
+    return json.loads(Path(path).read_text(encoding="utf-8"), object_pairs_hook=pairs,
+                      parse_constant=lambda v: (_ for _ in ()).throw(ValueError(v)))
+
+def safe_path(root, relative):
+    require(isinstance(relative, str) and relative and not Path(relative).is_absolute()
+            and "\\" not in relative and ".." not in Path(relative).parts,
+            "unsafe path: " + str(relative))
+    root = Path(root).resolve()
+    path = (root / relative).resolve()
+    require(path.is_relative_to(root), "path outside root: " + relative)
+    return path
+
+def key(task):
+    require(task["queue"] in QUEUES and isinstance(task["taskId"], str)
+            and task["taskId"].strip(), "invalid task key")
+    return task["queue"] + ":" + task["taskId"]
+
+def nonnegative(value):
+    return type(value) is int and value >= 0
+
+def validate(root):
+    m = load(safe_path(root, "research-package.json"))
+    require(m["schemaVersion"] == 2, "schema version")
+    require(re.fullmatch(r"[0-9a-f]{40}", m["baseSha"]) and set(m["baseSha"]) != {"0"}, "base SHA")
+    require(m["batchId"].strip() and m["owner"].strip(), "batch identity")
+    tasks = set()
+    for task in m["tasks"]:
+        k = key(task)
+        require(k not in tasks and task["scope"].strip(), "duplicate or empty task: " + k)
+        tasks.add(k)
+    require(tasks, "no tasks")
+    files = {}
+    for item in m["files"]:
+        p = item["path"]
+        require(p not in files and item["role"] in ROLES, "duplicate or invalid file: " + p)
+        f = safe_path(root, p)
+        require(f.is_file() and re.fullmatch(r"[0-9a-f]{64}", item["sha256"]), "missing file or digest: " + p)
+        require(hashlib.sha256(f.read_bytes()).hexdigest() == item["sha256"], "digest mismatch: " + p)
+        files[p] = item["role"]
+    require(ROLES <= set(files.values()), "missing package role")
+    evidence = set()
+    for e in m["evidence"]:
+        require(e["id"] and e["id"] not in evidence and e["locator"].strip()
+                and e["url"].startswith(("https://", "http://"))
+                and files.get(e["rawPath"]) == "raw", "invalid evidence")
+        require(set(e["primary"]) == SOURCES and set(e["primary"].values()) <= SOURCE_STATES,
+                "invalid source states")
+        evidence.add(e["id"])
+    require(evidence, "no evidence")
+    check_ids = set()
+    for c in m["checks"]:
+        require(c["id"] and c["id"] not in check_ids, "duplicate check")
+        check_ids.add(c["id"])
+        if c["kind"] == "turnout":
+            n, t, v, i = (c[x] for x in ("electorate", "cast", "valid", "invalid"))
+            require(all(map(nonnegative, (n,t,v,i))) and n >= t == v+i, "turnout mismatch: " + c["id"])
+        elif c["kind"] == "sum":
+            require(c["parts"] and all(map(nonnegative, c["parts"])) and nonnegative(c["total"])
+                    and sum(c["parts"]) == c["total"], "sum mismatch: " + c["id"])
+        else:
+            raise ValueError("unknown check kind")
+    require(check_ids, "no arithmetic checks")
+    seen = set()
+    for c in m["candidates"]:
+        require(key(c) in tasks and c["evidenceIds"] and set(c["evidenceIds"]) <= evidence,
+                "candidate without task or evidence")
+        require(c["file"].startswith("assets/") and c["file"].endswith(".json"), "unsupported target")
+        safe_path(root, c["file"])
+        parts = pointer_parts(c["pointer"])
+        target = (c["file"], tuple(parts))
+        require(target not in seen, "duplicate candidate target")
+        require(not any(f == target[0] and (p[:len(parts)] == tuple(parts) or tuple(parts)[:len(p)] == p)
+                        for f,p in seen), "overlapping candidate targets")
+        seen.add(target)
+        for field in ("expected", "value"):
+            require(field in c and type(c[field]) in (str,int,float,bool,type(None)), "only scalar replacement")
+        require(c["value"] is not None, "candidate must not erase data")
+    require(isinstance(m["remaining"], list), "remaining must be explicit")
+    return m
+
+def pointer_parts(pointer):
+    require(isinstance(pointer,str) and pointer.startswith("/") and not re.search(r"~(?![01])",pointer),
+            "invalid JSON pointer")
+    return [p.replace("~1","/").replace("~0","~") for p in pointer[1:].split("/")]
+
+def lookup(data, pointer):
+    for p in pointer_parts(pointer):
+        if isinstance(data, list):
+            require(re.fullmatch(r"0|[1-9][0-9]*",p), "invalid array index")
+            data = data[int(p)]
+        elif isinstance(data, dict):
+            data = data[p]
+        else:
+            raise ValueError("not a container")
+    return data
+
+def equal(a,b):
+    return type(a) is type(b) and a == b
+
+def plan(m, repo):
+    data = {}
+    results = []
+    for c in m["candidates"]:
+        try:
+            f = c["file"]
+            if f not in data:
+                data[f] = load(safe_path(repo,f))
+            current = lookup(data[f],c["pointer"])
+            status = ("same_value_only" if equal(current,c["value"]) else
+                      "candidate" if equal(current,c["expected"]) else "conflict")
+        except (OSError, KeyError, IndexError, ValueError, TypeError) as e:
+            status, current = "unreadable_or_missing", None
+        results.append({"taskKey":key(c), "file":c["file"],"pointer":c["pointer"],
+                        "status":status,"current":current,"proposed":c["value"]})
+    return {"counts":dict(Counter(x["status"] for x in results)), "rows":results}
+
+def backlog(rows):
+    active = [p for p in rows if p["kind"] == "research" and p["state"] not in
+              {"closed","verified","superseded"}]
+    require(len({p["number"] for p in rows}) == len(rows), "duplicate PR snapshot")
+    claims = defaultdict(set)
+    for p in active:
+        for k in p.get("taskKeys",[]):
+            claims[k].add(p["number"])
+    ready = sum(p["state"] == "ready" for p in active)
+    n = len(active)
+    return {"researchActive":n,"ready":ready,"unknownTaskKeys":sum(not p.get("taskKeys") for p in active),
+            "mode":"stop_new" if n>=50 else "drain" if n>=20 or ready>=10 else
+            "resume_eligible" if n<10 and ready<5 else "hold",
+            "duplicateClaims":{k:sorted(v) for k,v in claims.items() if len(v)>1}}
+
+def selftest():
+    with tempfile.TemporaryDirectory() as d:
+        root = Path(d)
+        (root/"assets").mkdir()
+        (root/"assets"/"x.json").write_text('{"a":null,"b":0,"c":1}')
+        base = {"queue":"regular","taskId":"t","file":"assets/x.json"}
+        m = {"candidates":[dict(base,pointer="/a",expected=None,value=8),
+             dict(base,pointer="/b",expected=None,value=0),dict(base,pointer="/c",expected=0,value=2),
+             dict(base,pointer="/missing",expected=None,value=2)]}
+        assert plan(m,root)["counts"] == {"candidate":1,"same_value_only":1,"conflict":1,"unreadable_or_missing":1}
+        assert not equal(False,0)
+        try:
+            safe_path(root,"../x")
+        except ValueError:
+            pass
+        else:
+            raise AssertionError("path traversal")
+        rows = [{"number":i,"kind":"research","state":"ready","taskKeys":["t"]} for i in range(50)]
+        assert backlog(rows)["mode"] == "stop_new"
+        assert len(backlog(rows)["duplicateClaims"]["t"]) == 50
+        files = []
+        for role in sorted(ROLES):
+            f = root/(role+".txt")
+            f.write_text(role)
+            files.append({"role":role,"path":f.name,"sha256":hashlib.sha256(f.read_bytes()).hexdigest()})
+        manifest = {"schemaVersion":2,"baseSha":"1"*40,"batchId":"test","owner":"test",
+                    "tasks":[{"queue":"regular","taskId":"t","scope":"test"}],"files":files,
+                    "evidence":[{"id":"e","url":"https://example.invalid","locator":"p1","rawPath":"raw.txt",
+                                 "primary":dict.fromkeys(SOURCES,"unchecked")}],
+                    "checks":[{"id":"v","kind":"turnout","electorate":10,"cast":9,"valid":8,"invalid":1}],
+                    "candidates":[dict(base,pointer="/a",expected=None,value=8,evidenceIds=["e"])],"remaining":[]}
+        path = root/"research-package.json"
+        path.write_text(json.dumps(manifest))
+        validate(root)
+        manifest["checks"][0]["valid"] = 7
+        path.write_text(json.dumps(manifest))
+        try:
+            validate(root)
+        except ValueError:
+            pass
+        else:
+            raise AssertionError("invalid reconciliation accepted")
+    return {"selftest":"passed"}
+
+def main():
+    p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument("command",choices=["validate","plan","backlog","selftest"])
+    p.add_argument("path",nargs="?")
+    p.add_argument("--repo",default=".")
+    a=p.parse_args()
+    if a.command=="selftest":
+        result=selftest()
+    elif a.command=="backlog":
+        result=backlog(load(a.path))
+    else:
+        m=validate(a.path)
+        result=plan(m,a.repo) if a.command=="plan" else {"structural_validation":"passed","tasks":len(m["tasks"]),
+                                                        "candidates":len(m["candidates"])}
+    print(json.dumps(result,ensure_ascii=False,indent=2))
+
+if __name__=="__main__":
+    main()
