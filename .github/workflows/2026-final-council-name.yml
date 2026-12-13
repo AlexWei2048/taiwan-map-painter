@@ -1,8 +1,5 @@
 name: 2026 final council name reconciliation
 on:
-  push:
-    branches: [main]
-    paths: [.github/workflows/2026-final-council-name.yml]
   workflow_dispatch:
 permissions:
   contents: write
@@ -11,10 +8,13 @@ concurrency:
   cancel-in-progress: false
 jobs:
   backfill:
+    if: github.ref_type == 'branch' && startsWith(github.ref_name, 'release/')
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -42,4 +42,4 @@ jobs:
           git add -f reports/2026-council-town-final-name-audit.json
           if git diff --cached --quiet; then exit 0; fi
           git commit -m 'Complete final 2026 council township breakdown if verified'
-          git push origin HEAD:main
+          bash scripts/push_release_branch.sh
