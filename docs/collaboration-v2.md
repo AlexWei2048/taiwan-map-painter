@@ -28,3 +28,6 @@
 - `ledger <状态事件数组JSON>` 验证状态转换、角色、验收与发布回执存在性。仅校验结构，实际回执和线上值须由主Chat验证。现阶段以既有四队列/台账为正式来源，事件日志待逐批迁移。
 - `backlog reports/collaboration-backlog-20261214.json` 读取真实开放PR快照；标题分类不等于审核，未知任务键不计重复或无重复。2026-12-14新加坡时间，本快照444个开放PR，423个标题标识研究，模式stop_new。须每轮重新获取完整分页，不用历史快照作现行数量。
 - 当前允许路径以 scripts/check_research_handoff.py 为准；村里研究亦使用 sources/history-expansion/research/ 独立包及 reports/research-handoffs/，不擅自修改共享生产路径。
+
+共享认领控制台为 [#901](https://github.com/AlexWei2048/taiwan-map-painter/issues/901)。`metrics <事件数组JSON>` 按任务键、字段ID和CI运行/尝试去重；采纳率、验收耗时及实际线上增量必须来自有凭证的事件，未知分母不报告100%。现有旧台账仍需逐批迁移，不自动把报告数字解释为新增数据。
+现有 research-handoff CI 读取基线上的可信检查脚本，校验研究路径和 ready manifest；研究中或受阻包只做轻量范围检查，不执行研究分支脚本，旧包暂保留兼容性。
