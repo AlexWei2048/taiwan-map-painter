@@ -1,0 +1,1281 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-11",
+  "baseRef": "584131627ab9e46a945b8766cdb4e7282dec7c7b",
+  "electionDate": "1998-01-24",
+  "office": "council",
+  "nature": "regular",
+  "county": "新竹縣",
+  "term": 14,
+  "taskId": "4e3078c22863a398bb739685",
+  "status": "two_incumbency_conflicts_for_review",
+  "sources": {
+    "countyGazette": {
+      "url": "https://www.hchcc.gov.tw/Tw/common/Downloader?id=60d323ae-0baa-40b7-b020-2a25c29f69b8",
+      "sha256": "3d9e9d18d1eed043b659cc211281afdedd9539e59c7f1eaca1ccae6ce1e6e6a3",
+      "localAgency": "新竹縣",
+      "locators": [
+        "PDF 77／印76／第13屆名冊與屆期（1994-03-01 至 1998-03-01）",
+        "PDF 240、242／印239、241／表3-3-12",
+        "PDF 243–246／印242–245／表3-3-14"
+      ],
+      "dependency": "1998 表3-3-14 明載轉錄中選會資料庫；候選結果不能算獨立來源，任期名單和1994工作報告各作不同證據。"
+    },
+    "councilProfile": {
+      "url": "https://www.hcc.gov.tw/member-detail?C=254&S=21&program=190",
+      "locator": "經歷：新竹縣議會第十三至十九屆議員；第一選區竹北市",
+      "sha256OfRetrievedHtml": "9c2c46425ddbeaa9b55992bee7ea63bc2286a3401d36ed4abb3d833cc7b9acc9"
+    },
+    "councilJournalIndex": {
+      "url": "https://hcc.digital.th.gov.tw/query.php?act=display&view=ccca2141b4f2ec0ed5173849daeaebe0",
+      "publicSearch": "https://hcc.digital.th.gov.tw/query.php",
+      "locator": "014c-13-08-060100-0105，印453，1997-11-06，第13屆第8次定期大會第二次會議",
+      "scope": "館藏公開目錄摘要，列余添棟以議員身份聯合質詢；直開影像頁顯示註冊失敗，未讀掃描原頁。"
+    },
+    "cecBaseline": {
+      "url": "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
+      "repoPath": "assets/history-local-1998.json",
+      "scope": "透過現庫中選會資料快照核對，未重下載全部壓縮檔。"
+    },
+    "taiwanvotes": {
+      "url": "https://www.taiwanvotes.tw/候選人/?n=鄭美琴",
+      "scope": "候選頁有1998選舉紀錄，但未見現任標記。"
+    }
+  },
+  "columns": [
+    "candidate_name",
+    "gender",
+    "party_raw",
+    "votes",
+    "vote_share_percent",
+    "elected_official",
+    "incumbent_at_election"
+  ],
+  "term13Roster": [
+    "黃煥吉",
+    "羅彭喜美",
+    "楊敬賜",
+    "陳德福",
+    "林礽松",
+    "黃齡慧",
+    "鄭美琴",
+    "徐里杰",
+    "羅世洞",
+    "徐文彬",
+    "吳俊雄",
+    "張春鳳",
+    "馮森江",
+    "黃秀輝",
+    "溫勝彥",
+    "張幸源",
+    "嚴盛雲",
+    "林章傑",
+    "彭然貴",
+    "溫文結",
+    "林礽俊",
+    "高瑞馨",
+    "彭有圓",
+    "范玉燕",
+    "彭俊宏",
+    "余添棟",
+    "萬榮河",
+    "何松旺",
+    "雲天寶",
+    "鄭永金"
+  ],
+  "rows": [
+    {
+      "pdfPage": 243,
+      "candidate": "1998-council:新竹县:regional:第1选举区:1",
+      "district": 1,
+      "ballot": 1,
+      "original": [
+        "劉文珍",
+        "男",
+        "中國國民黨",
+        603,
+        1.9,
+        false,
+        false
+      ]
+    },
+    {
+      "pdfPage": 243,
+      "candidate": "1998-council:新竹县:regional:第1选举区:2",
+      "district": 1,
+      "ballot": 2,
+      "original": [
+        "曾勝堂",
+        "男",
+        "中國國民黨",
+        1790,
+        5.63,
+        false,
+        false
+      ]
+    },
+    {
+      "pdfPage": 243,
+      "candidate": "1998-council:新竹县:regional:第1选举区:3",
+      "district": 1,
+      "ballot": 3,
+      "original": [
+        "劉家照",
+        "男",
+        "中國國民黨",
+        2789,
+        8.77,
+        false,
+        false
+      ]
+    },
+    {
+      "pdfPage": 243,
+      "candidate": "1998-council:新竹县:regional:第1选举区:4",
+      "district": 1,
+      "ballot": 4,
+      "original": [
+        "張木海",
+        "男",
+        "無",
+        2130,
+        6.69,
+        false,
+        false
+      ]
+    },
+    {
+      "pdfPage": 243,
+      "candidate": "1998-council:新竹县:regional:第1选举区:5",
+      "district": 1,
+      "ballot": 5,
+      "original": [
+        "郭憲堂",
+        "男",
+        "新黨",
+        1917,
+        6.03,
+        false,
+        false
+      ]
+    },
+    {
+      "pdfPage": 243,
+      "candidate": "1998-council:新竹县:regional:第1选举区:6",
+      "district": 1,
+      "ballot": 6,
+      "original": [
+        "林礽松",
+        "男",
+        "民主進步黨",
+        3879,
+        12.19,
+        true,
+        true
+      ]
+    },
+    {
+      "pdfPage": 243,
+      "candidate": "1998-council:新竹县:regional:第1选举区:7",
+      "district": 1,
+      "ballot": 7,
+      "original": [
+        "鄭美琴",
+        "女",
+        "無",
+        2797,
+        8.79,
+        true,
+        false
+      ]
+    },
+    {
+      "pdfPage": 243,
+      "candidate": "1998-council:新竹县:regional:第1选举区:8",
+      "district": 1,
+      "ballot": 8,
+      "original": [
+        "林為洲",
+        "男",
+        "無",
+        3996,
+        12.56,
+        true,
+        false
+      ]
+    },
+    {
+      "pdfPage": 243,
+      "candidate": "1998-council:新竹县:regional:第1选举区:9",
+      "district": 1,
+      "ballot": 9,
+      "original": [
+        "陳德福",
+        "男",
+        "中國國民黨",
+        3267,
+        10.27,
+        true,
+        true
+      ]
+    },
+    {
+      "pdfPage": 243,
+      "candidate": "1998-council:新竹县:regional:第1选举区:10",
+      "district": 1,
+      "ballot": 10,
+      "original": [
+        "陳峻松",
+        "男",
+        "中國國民黨",
+        1679,
+        5.28,
+        false,
+        false
+      ]
+    },
+    {
+      "pdfPage": 243,
+      "candidate": "1998-council:新竹县:regional:第1选举区:11",
+      "district": 1,
+      "ballot": 11,
+      "original": [
+        "黃永和",
+        "男",
+        "無",
+        2820,
+        8.86,
+        true,
+        false
+      ]
+    },
+    {
+      "pdfPage": 243,
+      "candidate": "1998-council:新竹县:regional:第1选举区:12",
+      "district": 1,
+      "ballot": 12,
+      "original": [
+        "黃齡慧",
+        "女",
+        "中國國民黨",
+        4148,
+        13.04,
+        true,
+        true
+      ]
+    },
+    {
+      "pdfPage": 244,
+      "candidate": "1998-council:新竹县:regional:第2选举区:1",
+      "district": 2,
+      "ballot": 1,
+      "original": [
+        "徐文彬",
+        "男",
+        "民主進步黨",
+        3141,
+        10.82,
+        true,
+        true
+      ]
+    },
+    {
+      "pdfPage": 244,
+      "candidate": "1998-council:新竹县:regional:第2选举区:2",
+      "district": 2,
+      "ballot": 2,
+      "original": [
+        "徐木通",
+        "男",
+        "無",
+        3092,
+        10.65,
+        false,
+        false
+      ]
+    },
+    {
+      "pdfPage": 244,
+      "candidate": "1998-council:新竹县:regional:第2选举区:3",
+      "district": 2,
+      "ballot": 3,
+      "original": [
+        "張炫滿",
+        "男",
+        "無",
+        3795,
+        13.07,
+        true,
+        false
+      ]
+    },
+    {
+      "pdfPage": 244,
+      "candidate": "1998-council:新竹县:regional:第2选举区:4",
+      "district": 2,
+      "ballot": 4,
+      "original": [
+        "馮森江",
+        "女",
+        "無",
+        3884,
+        13.38,
+        true,
+        true
+      ]
+    },
+    {
+      "pdfPage": 244,
+      "candidate": "1998-council:新竹县:regional:第2选举区:5",
+      "district": 2,
+      "ballot": 5,
+      "original": [
+        "盧廷宏",
+        "男",
+        "中國國民黨",
+        2872,
+        9.89,
+        false,
+        false
+      ]
+    },
+    {
+      "pdfPage": 244,
+      "candidate": "1998-council:新竹县:regional:第2选举区:6",
+      "district": 2,
+      "ballot": 6,
+      "original": [
+        "何玉蓮",
+        "女",
+        "新黨",
+        1134,
+        3.91,
+        false,
+        false
+      ]
+    },
+    {
+      "pdfPage": 244,
+      "candidate": "1998-council:新竹县:regional:第2选举区:7",
+      "district": 2,
+      "ballot": 7,
+      "original": [
+        "張春鳳",
+        "女",
+        "中國國民黨",
+        3604,
+        12.42,
+        true,
+        true
+      ]
+    },
+    {
+      "pdfPage": 244,
+      "candidate": "1998-council:新竹县:regional:第2选举区:8",
+      "district": 2,
+      "ballot": 8,
+      "original": [
+        "陳壂全",
+        "男",
+        "中國國民黨",
+        3875,
+        13.35,
+        true,
+        false
+      ]
+    },
+    {
+      "pdfPage": 244,
+      "candidate": "1998-council:新竹县:regional:第2选举区:9",
+      "district": 2,
+      "ballot": 9,
+      "original": [
+        "戴鴻儒",
+        "男",
+        "無",
+        430,
+        1.48,
+        false,
+        false
+      ]
+    },
+    {
+      "pdfPage": 244,
+      "candidate": "1998-council:新竹县:regional:第2选举区:10",
+      "district": 2,
+      "ballot": 10,
+      "original": [
+        "黃秀輝",
+        "男",
+        "無",
+        3200,
+        11.02,
+        true,
+        true
+      ]
+    },
+    {
+      "pdfPage": 244,
+      "candidate": "1998-council:新竹县:regional:第3选举区:1",
+      "district": 3,
+      "ballot": 1,
+      "original": [
+        "孫金清",
+        "男",
+        "民主進步黨",
+        3535,
+        20.29,
+        true,
+        false
+      ]
+    },
+    {
+      "pdfPage": 244,
+      "candidate": "1998-council:新竹县:regional:第3选举区:2",
+      "district": 3,
+      "ballot": 2,
+      "original": [
+        "官德伸",
+        "男",
+        "無",
+        929,
+        5.33,
+        false,
+        false
+      ]
+    },
+    {
+      "pdfPage": 244,
+      "candidate": "1998-council:新竹县:regional:第3选举区:3",
+      "district": 3,
+      "ballot": 3,
+      "original": [
+        "史金象",
+        "男",
+        "民主進步黨",
+        3458,
+        19.85,
+        false,
+        false
+      ]
+    },
+    {
+      "pdfPage": 244,
+      "candidate": "1998-council:新竹县:regional:第3选举区:4",
+      "district": 3,
+      "ballot": 4,
+      "original": [
+        "許槍榮",
+        "男",
+        "無",
+        4432,
+        25.44,
+        true,
+        false
+      ]
+    },
+    {
+      "pdfPage": 244,
+      "candidate": "1998-council:新竹县:regional:第3选举区:5",
+      "district": 3,
+      "ballot": 5,
+      "original": [
+        "謝彩威",
+        "男",
+        "中國國民黨",
+        583,
+        3.35,
+        false,
+        false
+      ]
+    },
+    {
+      "pdfPage": 244,
+      "candidate": "1998-council:新竹县:regional:第3选举区:6",
+      "district": 3,
+      "ballot": 6,
+      "original": [
+        "徐里杰",
+        "男",
+        "中國國民黨",
+        4487,
+        25.75,
+        true,
+        true
+      ]
+    },
+    {
+      "pdfPage": 244,
+      "candidate": "1998-council:新竹县:regional:第4选举区:1",
+      "district": 4,
+      "ballot": 1,
+      "original": [
+        "羅吉坤",
+        "男",
+        "無",
+        2044,
+        12.35,
+        false,
+        false
+      ]
+    },
+    {
+      "pdfPage": 244,
+      "candidate": "1998-council:新竹县:regional:第4选举区:2",
+      "district": 4,
+      "ballot": 2,
+      "original": [
+        "嚴盛雲",
+        "男",
+        "民主進步黨",
+        3307,
+        19.98,
+        true,
+        true
+      ]
+    },
+    {
+      "pdfPage": 244,
+      "candidate": "1998-council:新竹县:regional:第4选举区:3",
+      "district": 4,
+      "ballot": 3,
+      "original": [
+        "陳德田",
+        "男",
+        "中國國民黨",
+        4467,
+        26.99,
+        true,
+        false
+      ]
+    },
+    {
+      "pdfPage": 244,
+      "candidate": "1998-council:新竹县:regional:第4选举区:4",
+      "district": 4,
+      "ballot": 4,
+      "original": [
+        "黃源慶",
+        "男",
+        "無",
+        2121,
+        12.81,
+        false,
+        false
+      ]
+    },
+    {
+      "pdfPage": 244,
+      "candidate": "1998-council:新竹县:regional:第4选举区:5",
+      "district": 4,
+      "ballot": 5,
+      "original": [
+        "劉文禎",
+        "男",
+        "中國國民黨",
+        4241,
+        25.62,
+        true,
+        false
+      ]
+    },
+    {
+      "pdfPage": 244,
+      "candidate": "1998-council:新竹县:regional:第4选举区:6",
+      "district": 4,
+      "ballot": 6,
+      "original": [
+        "彭耀威",
+        "男",
+        "無",
+        372,
+        2.25,
+        false,
+        false
+      ]
+    },
+    {
+      "pdfPage": 244,
+      "candidate": "1998-council:新竹县:regional:第5选举区:1",
+      "district": 5,
+      "ballot": 1,
+      "original": [
+        "賴江海",
+        "男",
+        "中國國民黨",
+        2174,
+        12.8,
+        false,
+        false
+      ]
+    },
+    {
+      "pdfPage": 244,
+      "candidate": "1998-council:新竹县:regional:第5选举区:2",
+      "district": 5,
+      "ballot": 2,
+      "original": [
+        "蔡文正",
+        "男",
+        "中國國民黨",
+        2058,
+        12.12,
+        false,
+        false
+      ]
+    },
+    {
+      "pdfPage": 244,
+      "candidate": "1998-council:新竹县:regional:第5选举区:3",
+      "district": 5,
+      "ballot": 3,
+      "original": [
+        "陳英樓",
+        "男",
+        "中國國民黨",
+        3445,
+        20.28,
+        true,
+        false
+      ]
+    },
+    {
+      "pdfPage": 244,
+      "candidate": "1998-council:新竹县:regional:第5选举区:4",
+      "district": 5,
+      "ballot": 4,
+      "original": [
+        "張幸源",
+        "男",
+        "中國國民黨",
+        4002,
+        23.56,
+        true,
+        true
+      ]
+    },
+    {
+      "pdfPage": 244,
+      "candidate": "1998-council:新竹县:regional:第5选举区:5",
+      "district": 5,
+      "ballot": 5,
+      "original": [
+        "林章傑",
+        "男",
+        "民主進步黨",
+        2851,
+        16.79,
+        true,
+        true
+      ]
+    },
+    {
+      "pdfPage": 244,
+      "candidate": "1998-council:新竹县:regional:第5选举区:6",
+      "district": 5,
+      "ballot": 6,
+      "original": [
+        "劉漢苗",
+        "男",
+        "無",
+        1821,
+        10.72,
+        false,
+        false
+      ]
+    },
+    {
+      "pdfPage": 244,
+      "candidate": "1998-council:新竹县:regional:第5选举区:7",
+      "district": 5,
+      "ballot": 7,
+      "original": [
+        "劉復榮",
+        "男",
+        "無",
+        632,
+        3.72,
+        false,
+        false
+      ]
+    },
+    {
+      "pdfPage": 244,
+      "candidate": "1998-council:新竹县:regional:第6选举区:1",
+      "district": 6,
+      "ballot": 1,
+      "original": [
+        "張志弘",
+        "男",
+        "中國國民黨",
+        5255,
+        59.87,
+        true,
+        false
+      ]
+    },
+    {
+      "pdfPage": 244,
+      "candidate": "1998-council:新竹县:regional:第6选举区:2",
+      "district": 6,
+      "ballot": 2,
+      "original": [
+        "鐘文正",
+        "男",
+        "中國國民黨",
+        3522,
+        40.13,
+        false,
+        false
+      ]
+    },
+    {
+      "pdfPage": 245,
+      "candidate": "1998-council:新竹县:regional:第7选举区:1",
+      "district": 7,
+      "ballot": 1,
+      "original": [
+        "范揚桂",
+        "男",
+        "無",
+        1536,
+        16.27,
+        false,
+        false
+      ]
+    },
+    {
+      "pdfPage": 245,
+      "candidate": "1998-council:新竹县:regional:第7选举区:2",
+      "district": 7,
+      "ballot": 2,
+      "original": [
+        "黃正潮",
+        "男",
+        "民主進步黨",
+        1483,
+        15.71,
+        false,
+        false
+      ]
+    },
+    {
+      "pdfPage": 245,
+      "candidate": "1998-council:新竹县:regional:第7选举区:3",
+      "district": 7,
+      "ballot": 3,
+      "original": [
+        "林礽俊",
+        "男",
+        "中國國民黨",
+        2964,
+        31.39,
+        true,
+        true
+      ]
+    },
+    {
+      "pdfPage": 245,
+      "candidate": "1998-council:新竹县:regional:第7选举区:4",
+      "district": 7,
+      "ballot": 4,
+      "original": [
+        "彭然貴",
+        "男",
+        "無",
+        3459,
+        36.63,
+        true,
+        true
+      ]
+    },
+    {
+      "pdfPage": 245,
+      "candidate": "1998-council:新竹县:regional:第8选举区:1",
+      "district": 8,
+      "ballot": 1,
+      "original": [
+        "黃煥吉",
+        "男",
+        "中國國民黨",
+        5376,
+        12.76,
+        true,
+        true
+      ]
+    },
+    {
+      "pdfPage": 245,
+      "candidate": "1998-council:新竹县:regional:第8选举区:2",
+      "district": 8,
+      "ballot": 2,
+      "original": [
+        "蔡貴林",
+        "男",
+        "中國國民黨",
+        1010,
+        2.4,
+        false,
+        false
+      ]
+    },
+    {
+      "pdfPage": 245,
+      "candidate": "1998-council:新竹县:regional:第8选举区:3",
+      "district": 8,
+      "ballot": 3,
+      "original": [
+        "郭遠彰",
+        "男",
+        "無",
+        2602,
+        6.18,
+        true,
+        false
+      ]
+    },
+    {
+      "pdfPage": 245,
+      "candidate": "1998-council:新竹县:regional:第8选举区:4",
+      "district": 8,
+      "ballot": 4,
+      "original": [
+        "古興榮",
+        "男",
+        "新黨",
+        1437,
+        3.41,
+        false,
+        false
+      ]
+    },
+    {
+      "pdfPage": 245,
+      "candidate": "1998-council:新竹县:regional:第8选举区:5",
+      "district": 8,
+      "ballot": 5,
+      "original": [
+        "萬榮河",
+        "男",
+        "無",
+        2305,
+        5.47,
+        false,
+        true
+      ]
+    },
+    {
+      "pdfPage": 245,
+      "candidate": "1998-council:新竹县:regional:第8选举区:6",
+      "district": 8,
+      "ballot": 6,
+      "original": [
+        "羅吉祥",
+        "男",
+        "中國國民黨",
+        2286,
+        5.43,
+        false,
+        false
+      ]
+    },
+    {
+      "pdfPage": 245,
+      "candidate": "1998-council:新竹县:regional:第8选举区:7",
+      "district": 8,
+      "ballot": 7,
+      "original": [
+        "林朝政",
+        "男",
+        "無",
+        1773,
+        4.21,
+        false,
+        false
+      ]
+    },
+    {
+      "pdfPage": 245,
+      "candidate": "1998-council:新竹县:regional:第8选举区:8",
+      "district": 8,
+      "ballot": 8,
+      "original": [
+        "黎許傳",
+        "男",
+        "無",
+        926,
+        2.2,
+        false,
+        false
+      ]
+    },
+    {
+      "pdfPage": 245,
+      "candidate": "1998-council:新竹县:regional:第8选举区:9",
+      "district": 8,
+      "ballot": 9,
+      "original": [
+        "溫瑞鵬",
+        "男",
+        "中國國民黨",
+        1650,
+        3.92,
+        false,
+        false
+      ]
+    },
+    {
+      "pdfPage": 245,
+      "candidate": "1998-council:新竹县:regional:第8选举区:10",
+      "district": 8,
+      "ballot": 10,
+      "original": [
+        "楊春麟",
+        "男",
+        "民主進步黨",
+        550,
+        1.31,
+        false,
+        false
+      ]
+    },
+    {
+      "pdfPage": 245,
+      "candidate": "1998-council:新竹县:regional:第8选举区:11",
+      "district": 8,
+      "ballot": 11,
+      "original": [
+        "彭俊宏",
+        "男",
+        "無",
+        3011,
+        7.15,
+        true,
+        true
+      ]
+    },
+    {
+      "pdfPage": 245,
+      "candidate": "1998-council:新竹县:regional:第8选举区:12",
+      "district": 8,
+      "ballot": 12,
+      "original": [
+        "彭鈺雯",
+        "女",
+        "無",
+        531,
+        1.26,
+        false,
+        false
+      ]
+    },
+    {
+      "pdfPage": 245,
+      "candidate": "1998-council:新竹县:regional:第8选举区:13",
+      "district": 8,
+      "ballot": 13,
+      "original": [
+        "彭鐵鏡",
+        "男",
+        "無",
+        1759,
+        4.17,
+        false,
+        false
+      ]
+    },
+    {
+      "pdfPage": 245,
+      "candidate": "1998-council:新竹县:regional:第8选举区:14",
+      "district": 8,
+      "ballot": 14,
+      "original": [
+        "范玉燕",
+        "女",
+        "中國國民黨",
+        4106,
+        9.74,
+        true,
+        true
+      ]
+    },
+    {
+      "pdfPage": 245,
+      "candidate": "1998-council:新竹县:regional:第8选举区:15",
+      "district": 8,
+      "ballot": 15,
+      "original": [
+        "林統生",
+        "男",
+        "中國國民黨",
+        584,
+        1.39,
+        false,
+        false
+      ]
+    },
+    {
+      "pdfPage": 245,
+      "candidate": "1998-council:新竹县:regional:第8选举区:16",
+      "district": 8,
+      "ballot": 16,
+      "original": [
+        "鐘德才",
+        "男",
+        "民主進步黨",
+        1599,
+        3.79,
+        false,
+        false
+      ]
+    },
+    {
+      "pdfPage": 245,
+      "candidate": "1998-council:新竹县:regional:第8选举区:17",
+      "district": 8,
+      "ballot": 17,
+      "original": [
+        "余添棟",
+        "男",
+        "中國國民黨",
+        3146,
+        7.47,
+        true,
+        false
+      ]
+    },
+    {
+      "pdfPage": 245,
+      "candidate": "1998-council:新竹县:regional:第8选举区:18",
+      "district": 8,
+      "ballot": 18,
+      "original": [
+        "彭余美玲",
+        "女",
+        "中國國民黨",
+        3352,
+        7.96,
+        true,
+        false
+      ]
+    },
+    {
+      "pdfPage": 245,
+      "candidate": "1998-council:新竹县:regional:第8选举区:19",
+      "district": 8,
+      "ballot": 19,
+      "original": [
+        "葉國全",
+        "男",
+        "建國黨",
+        287,
+        0.68,
+        false,
+        false
+      ]
+    },
+    {
+      "pdfPage": 245,
+      "candidate": "1998-council:新竹县:regional:第8选举区:20",
+      "district": 8,
+      "ballot": 20,
+      "original": [
+        "吳勝松",
+        "男",
+        "無",
+        3846,
+        9.13,
+        true,
+        false
+      ]
+    },
+    {
+      "pdfPage": 245,
+      "candidate": "1998-council:新竹县:regional:第9选举区:1",
+      "district": 9,
+      "ballot": 1,
+      "original": [
+        "何松旺",
+        "男",
+        "中國國民黨",
+        5315,
+        52.1,
+        true,
+        true
+      ]
+    },
+    {
+      "pdfPage": 245,
+      "candidate": "1998-council:新竹县:regional:第9选举区:2",
+      "district": 9,
+      "ballot": 2,
+      "original": [
+        "劉國貞",
+        "男",
+        "民主進步黨",
+        4887,
+        47.9,
+        false,
+        false
+      ]
+    },
+    {
+      "pdfPage": 245,
+      "candidate": "1998-council:新竹县:mountain:第10选举区:1",
+      "district": 10,
+      "ballot": 1,
+      "original": [
+        "陳志炳",
+        "男",
+        "新黨",
+        175,
+        5.37,
+        false,
+        false
+      ]
+    },
+    {
+      "pdfPage": 245,
+      "candidate": "1998-council:新竹县:mountain:第10选举区:2",
+      "district": 10,
+      "ballot": 2,
+      "original": [
+        "阿棟．優帕司",
+        "男",
+        "無",
+        1445,
+        44.31,
+        false,
+        false
+      ]
+    },
+    {
+      "pdfPage": 245,
+      "candidate": "1998-council:新竹县:mountain:第10选举区:3",
+      "district": 10,
+      "ballot": 3,
+      "original": [
+        "雲天寶",
+        "男",
+        "中國國民黨",
+        1641,
+        50.32,
+        true,
+        true
+      ]
+    },
+    {
+      "pdfPage": 246,
+      "candidate": "1998-council:新竹县:mountain:第11选举区:1",
+      "district": 11,
+      "ballot": 1,
+      "original": [
+        "高瑞馨",
+        "男",
+        "中國國民黨",
+        1047,
+        37.04,
+        true,
+        true
+      ]
+    },
+    {
+      "pdfPage": 246,
+      "candidate": "1998-council:新竹县:mountain:第11选举区:2",
+      "district": 11,
+      "ballot": 2,
+      "original": [
+        "林煌春",
+        "男",
+        "無",
+        982,
+        34.74,
+        false,
+        false
+      ]
+    },
+    {
+      "pdfPage": 246,
+      "candidate": "1998-council:新竹县:mountain:第11选举区:3",
+      "district": 11,
+      "ballot": 3,
+      "original": [
+        "趙巨寶",
+        "男",
+        "無",
+        798,
+        28.23,
+        false,
+        false
+      ]
+    }
+  ],
+  "incumbencyReview": [
+    {
+      "recordId": "1998-council:新竹县:regional:第1选举区:7",
+      "candidate": "鄭美琴",
+      "district": 1,
+      "number": 7,
+      "field": "incumbent_at_election",
+      "oldValue": false,
+      "proposedValue": true,
+      "asPrinted1998": false,
+      "pdfPage1998": 243,
+      "status": "recommend_true_with_term_evidence",
+      "reason": "同屆任期名單與議會本人履歷都支持第13屆連續任職，任期跨過投票日；不是只因前屆當選。未見投票日任免文件，交主聊天審定。",
+      "sourceReview": {
+        "primary": {
+          "cec": {
+            "status": "record",
+            "value": false,
+            "source": "cecBaseline"
+          },
+          "nccu": {
+            "status": "unchecked"
+          },
+          "taiwanvotes": {
+            "status": "no_record",
+            "source": "taiwanvotes"
+          }
+        },
+        "external": [
+          "countyGazette",
+          "councilProfile"
+        ]
+      }
+    },
+    {
+      "recordId": "1998-council:新竹县:regional:第8选举区:17",
+      "candidate": "余添棟",
+      "district": 8,
+      "number": 17,
+      "field": "incumbent_at_election",
+      "oldValue": false,
+      "proposedValue": null,
+      "asPrinted1998": false,
+      "pdfPage1998": 245,
+      "status": "unresolved_but_evidence_supports_true",
+      "reason": "縣志第13屆任期名單、同縣同名同職，且離投票79日的議事錄目錄列為在任議員；原頁與投票日前是否另有離職或停職尚待查，建議保留衝突，不改正式值。",
+      "sourceReview": {
+        "primary": {
+          "cec": {
+            "status": "record",
+            "value": false,
+            "source": "cecBaseline"
+          },
+          "nccu": {
+            "status": "unchecked"
+          },
+          "taiwanvotes": {
+            "status": "unchecked",
+            "source": null
+          }
+        },
+        "external": [
+          "countyGazette",
+          "councilJournalIndex"
+        ]
+      }
+    }
+  ]
+}
