@@ -1,0 +1,35 @@
+#!/usr/bin/env bash
+set -euo pipefail
+case "${GITHUB_REF_NAME:-}" in release/*) ;; *) echo "Release branch required" >&2; exit 1;; esac
+git fetch origin main
+git merge-base --is-ancestor origin/main HEAD
+before="$(mktemp)"
+trap 'rm -f "$before"' EXIT
+cp reports/data-completeness.md "$before"
+node scripts/audit_data_completeness.cjs
+python3 - "$before" <<'PY'
+import json,pathlib,sys
+p=pathlib.Path('reports/data-completeness.md')
+marker='## 人工复核与下一阶段优先级'
+old=pathlib.Path(sys.argv[1]).read_text('utf-8')
+new=p.read_text('utf-8')
+if marker in old:
+    assert marker not in new, 'manual history would duplicate; review'
+    p.write_text(new.rstrip()+'\n\n'+old[old.index(marker):].rstrip()+'\n','utf-8')
+assert not json.loads(pathlib.Path('reports/data-completeness.json').read_text('utf-8'))['errors']
+PY
+node - <<'NODE'
+const fs=require('node:fs'),m=require('./reports/data-completeness.matrix.json');const a=[];
+for(const [office,t] of Object.entries(m.offices))for(const r of t.rows)for(const c of r.years)if(!['core','recorded','na'].includes(c.status))a.push({office,county:r.county,year:c.year,status:c.status,coreGaps:(c.metrics||[]).filter(x=>x.group==='core'&&x.complete<x.total).map(x=>[x.key,x.complete,x.total]),rosterVerified:c.rosterVerified});
+fs.writeFileSync('reports/core-completeness-remaining-20261202.json',JSON.stringify({revision:m.revision,remaining:a},null,2)+'\n');
+NODE
+node scripts/export_core_gap_diagnostics.cjs
+node scripts/build_data_backfill_priority.cjs
+node scripts/build_backfill_task_library.cjs
+node scripts/build_by_election_backfill_queue.cjs
+node scripts/audit_legacy_legislative_boundaries.cjs
+node scripts/audit_village_elections.cjs
+node scripts/build_history_trend_summaries.cjs
+node scripts/build_history_trend_summaries.cjs --check
+node --test tests/history-election-data-standard.test.cjs tests/election-queue-isolation.test.cjs tests/village-election-core.test.cjs tests/village-evaluation.test.cjs tests/history-trend-summary.test.cjs
+git add -f reports/data-completeness.json reports/data-completeness.csv reports/data-completeness.md reports/data-completeness.matrix.json reports/core-aggregate-completeness-20261202.json reports/core-completeness-remaining-20261202.json reports/core-gap-diagnostics-20261202.json reports/data-backfill-priority.json reports/backfill-task-library.json reports/backfill-task-library.csv reports/by-election-completeness.json reports/by-election-backfill-queue.json reports/by-election-backfill-queue.csv reports/village-completeness.json reports/village-completeness.md reports/village-evaluation.json reports/village-backfill-queue.json reports/village-by-election-queue.json assets/history-trend-summary-v1
