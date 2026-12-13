@@ -296,11 +296,59 @@
           "towns": 7,
           "sourceDeclaredVillageCount": null,
           "expectedVillageCount": null
+        },
+        {
+          "code": "64000",
+          "name": "高雄市",
+          "file": "assets/village-elections/2026-council-regional/64000.json",
+          "units": 893,
+          "villages": 893,
+          "combined": 0,
+          "unresolved": 0,
+          "towns": 38,
+          "sourceDeclaredVillageCount": 893,
+          "expectedVillageCount": null
+        },
+        {
+          "code": "63000",
+          "name": "台北市",
+          "file": "assets/village-elections/2026-council-regional/63000.json",
+          "units": 456,
+          "villages": 456,
+          "combined": 0,
+          "unresolved": 0,
+          "towns": 12,
+          "sourceDeclaredVillageCount": 456,
+          "expectedVillageCount": null
+        },
+        {
+          "code": "66000",
+          "name": "台中市",
+          "file": "assets/village-elections/2026-council-regional/66000.json",
+          "units": 625,
+          "villages": 625,
+          "combined": 0,
+          "unresolved": 0,
+          "towns": 29,
+          "sourceDeclaredVillageCount": 625,
+          "expectedVillageCount": null
+        },
+        {
+          "code": "68000",
+          "name": "桃园市",
+          "file": "assets/village-elections/2026-council-regional/68000.json",
+          "units": 529,
+          "villages": 529,
+          "combined": 0,
+          "unresolved": 0,
+          "towns": 13,
+          "sourceDeclaredVillageCount": 529,
+          "expectedVillageCount": null
         }
       ],
-      "unitCount": 3006,
-      "candidateVoteCells": 29211,
-      "parentChecks": 2294,
+      "unitCount": 5509,
+      "candidateVoteCells": 53608,
+      "parentChecks": 3569,
       "boundaryVersion": null,
       "verification": "source_and_parent_reconciled",
       "independentVerification": "pending",
@@ -309,7 +357,7 @@
       "coverage": {
         "status": "partial",
         "expectedCounties": 22,
-        "includedCounties": 11
+        "includedCounties": 15
       },
       "sourceFiles": [
         {
@@ -390,6 +438,34 @@
           "id": "keelung-two-ballots-20261213-council",
           "file": "reports/research-handoffs/20261213-keelung-two-ballots-intake.json",
           "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/757",
+          "delivery": "official_original_transcription",
+          "access": "record"
+        },
+        {
+          "id": "804",
+          "file": "sources/history-expansion/research/2026-kaohsiung-regional-council-village-returns/village-returns.json.gz",
+          "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/804",
+          "delivery": "official_original_transcription",
+          "access": "record"
+        },
+        {
+          "id": "785",
+          "file": "sources/history-expansion/research/2026-taipei-regional-council-village-returns/village-returns.json.gz",
+          "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/785",
+          "delivery": "official_original_transcription",
+          "access": "record"
+        },
+        {
+          "id": "793",
+          "file": "sources/history-expansion/research/2026-taichung-regional-council-village-returns/village-returns.json.gz",
+          "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/793",
+          "delivery": "official_original_transcription",
+          "access": "record"
+        },
+        {
+          "id": "788",
+          "file": "sources/history-expansion/research/2026-taoyuan-regional-council-village-returns/village-returns.json.gz",
+          "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/788",
           "delivery": "official_original_transcription",
           "access": "record"
         }
