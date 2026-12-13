@@ -41,7 +41,9 @@ def build(root, spec):
                 seen_pages |= pp
                 assert re.fullmatch(r'[0-9]{3}',old_no) and re.fullmatch(r'[0-9]{3}',new_no)
                 groups[old,old_no,new,new_no].extend(sorted(pp))
-            assert seen_pages==set(range(1,pages+1))
+            excluded = {x['page'] for x in src.get('nonDataPages', [])}
+            assert not excluded & seen_pages
+            assert seen_pages | excluded == set(range(1,pages+1))
         else:
             pages, groups = extract(path, src['town'])
         if 'sha256' in src:
