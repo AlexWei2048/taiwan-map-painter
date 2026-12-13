@@ -1,0 +1,59 @@
+{
+  "status": "reference_directory_crosscheck_only",
+  "electionDate": "2026-11-28",
+  "snapshotDate": "2026-11-26",
+  "releaseDate": "2026-12-01",
+  "researchPR": 810,
+  "researchHead": "2eeeed61ca7918a5dd53da06f95acccffb6b2910",
+  "reviewedAgainstMain": "6ed5ae4e350cc8154a275ffd0fd78c9d148b1b0a",
+  "reviewedAt": "2026-12-13",
+  "countyCount": 22,
+  "cecDirectoryCodes": 7789,
+  "exactCodeReferenceJoins": 7777,
+  "namedReferenceCodes": 7780,
+  "excludedUnnamedPolygons": 206,
+  "disabledDirectoryCodes": 11,
+  "directoryOmissions": 3,
+  "separateOverlappingSupplement": 1,
+  "datedBoundaryCorrections": [
+    "65000010055",
+    "65000010107"
+  ],
+  "evidenceDirectory": "sources/history-expansion/research/2026-nlsc-national-village-code-and-boundary-audit/",
+  "acceptanceReport": "reports/research-handoffs/20261213-national-village-directory-810-acceptance.json",
+  "originalElectionSourceCodeStatus": "unchanged",
+  "electionDateBoundaryStatus": "unverified",
+  "crossYearComparability": "unverified",
+  "notes": "当届中选会查询名录与测绘参考图的代码交叉证据；不将参考图ID推填为原票表sourceCode，不作准确历史边界或跨年同一性裁定；三和村附图重叠不得分票。苗栗277个已核测绘代码不重复计增量。",
+  "validation": {
+    "method": "主Chat通过GitHub接口独立解压十四份交叉表及22县市原始名录归档，gzip CRC和长度校验，逐代码县市乡镇原名对照，另读当前五个参考地图分片；未重下NLSC原SHP重新计算几何。",
+    "crosswalkRows": 7998,
+    "archiveDirectoryFiles": 22,
+    "originalDirectoryRowsReconciled": 7789,
+    "referenceMapFiles": 5,
+    "referenceMapRows": 7780,
+    "duplicateReferenceIds": 0,
+    "observedErrors": 0,
+    "archiveHashMatchesCurrentMap": true,
+    "exceptionChecks": {
+      "sanhePresentInMainMap": false,
+      "chiayiThreeCodesPresentInMainMap": true,
+      "banqiaoBothCodesPresentInMainMap": true
+    },
+    "ci": "pending"
+  },
+  "productionDelta": {
+    "candidateVoteCells": 0,
+    "originalStatistics": 0,
+    "stationMappings": 0,
+    "exactBoundaryCount": 0,
+    "originalSourceCodesFilled": 0
+  },
+  "remaining": [
+    "独立下载原SHP并重跑原始几何复核",
+    "投票日法律生效时间与板桥两里变界",
+    "三和村重叠图层的正式地理口径",
+    "逐票种原始统计单元与当届名录代码的直接关联",
+    "跨年同一性及独立三源"
+  ]
+}

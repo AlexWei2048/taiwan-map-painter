@@ -491,7 +491,14 @@ test('Linked village filters support nationwide shortcuts and clearing each leve
 
 test('Village 2026 general returns use distinct contests and never substitute regional votes for missing council ballots', {timeout:90000}, async t=>{
  const p=await page(t,route('council',2026,'苗栗县'));
- assert.match(await p.locator('#villagePartialCoverage').innerText(),/10\/22/);
+ const manifest=JSON.parse(await readFile(new URL('../assets/village-elections/manifest.json',import.meta.url),'utf8'));
+ const regional=manifest.datasets.find(d=>d.id==='2026-council-regional');
+ const names=regional.counties.map(c=>c.name);
+ assert.equal(new Set(names).size,names.length);assert.equal(regional.coverage.expectedCounties,22);assert.equal(regional.coverage.includedCounties,names.length);
+ for(const known of ['新北市','苗栗县','云林县','屏东县','澎湖县','宜兰县','花莲县','台东县','金门县','连江县'])assert.ok(names.includes(known),known+' must remain covered');
+ assert.deepEqual(await p.evaluate(()=>HistoryVillages.getData().d.counties.map(c=>c.name)),names);
+ if(names.length<22){assert.match(await p.locator('#villagePartialCoverage').innerText(),new RegExp(names.length+'/22'));assert.match(await p.locator('#villagePartialCoverage').innerText(),/其余县市待核/)}
+ else assert.equal(await p.locator('#villagePartialCoverage').count(),0);
  assert.equal(await p.locator('#villageMap path[data-unit]').count(),277);
  assert.equal(await p.locator('#villageDistrictFilter option').count(),7);
  await p.selectOption('#villageDistrictFilter','01');

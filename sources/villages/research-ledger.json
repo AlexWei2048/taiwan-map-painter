@@ -1390,6 +1390,65 @@
         "originalReplay": "archived official HTML and explicit general-elector scope passed",
         "run": 49071040230
       }
+    },
+    {
+      "id": "village-scope:mayor:2026:基隆市",
+      "scope": "2026-11-28 基隆市市长村里票表",
+      "owner": "主 Chat",
+      "branch": "chat/village-keelung-mayor-council-20261213",
+      "state": "production_shard_committed_reconciled_pending_audit_and_ci",
+      "researchPRs": [
+        756,
+        757,
+        758
+      ],
+      "sourceUnits": 157,
+      "candidateVoteCells": 471,
+      "statisticsFields": 628,
+      "explicitStationMappings": 288,
+      "parentChecks": 56,
+      "exactBoundaryCount": 0,
+      "sourceVerification": {
+        "cec": "archived original transcription and official scope JSON reconciled",
+        "nccu": "unchecked",
+        "taiwanvotes": "unchecked"
+      },
+      "remaining": [
+        "原始HTML重放",
+        "正式发布验收",
+        "独立三源核验",
+        "官方代码及当届准确边界",
+        "跨年关系"
+      ]
+    },
+    {
+      "id": "village-scope:council:2026:基隆市",
+      "scope": "2026-11-28 基隆市区域议员村里票表",
+      "owner": "主 Chat",
+      "branch": "chat/village-keelung-mayor-council-20261213",
+      "state": "production_shard_committed_reconciled_pending_audit_and_ci",
+      "researchPRs": [
+        757,
+        758
+      ],
+      "sourceUnits": 157,
+      "candidateVoteCells": 1205,
+      "statisticsFields": 628,
+      "explicitStationMappings": 288,
+      "parentChecks": 134,
+      "exactBoundaryCount": 0,
+      "sourceVerification": {
+        "cec": "archived original transcription and official scope JSON reconciled",
+        "nccu": "unchecked",
+        "taiwanvotes": "unchecked"
+      },
+      "remaining": [
+        "原始HTML重放",
+        "正式发布验收",
+        "独立三源核验",
+        "官方代码及当届准确边界",
+        "跨年关系"
+      ]
     }
   ]
 }
