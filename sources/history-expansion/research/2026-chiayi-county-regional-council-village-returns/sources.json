@@ -1,0 +1,57 @@
+{
+  "taskId": "village-scope:council:2026:嘉义县",
+  "electionDate": "2026-11-28",
+  "captureDateTaipei": "2026-12-13",
+  "office": "council",
+  "electorate": "regional",
+  "parent": {
+    "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/08207e7dad862cd39f1d7fdfa4b82b3429a114d5/assets/history-2026.json",
+    "sha256": "266ed0bbbfe63f0d81b33d59ad91ffefae49329f8aec29e4228be538c00a73f6"
+  },
+  "scopeArchive": {
+    "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/f86f896d02e85bb48f06b076cb5a9e5896a94a19/sources/history-expansion/research/2026-chiayi-county-magistrate-village-returns/scope-json.tgz",
+    "sha256": "a379926c66c6c6861d532ad14e778e6805f830185fbf8f4905ac912d1955b1e5",
+    "researchPR": 769
+  },
+  "noticePageIndex": {
+    "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/f86f896d02e85bb48f06b076cb5a9e5896a94a19/sources/history-expansion/research/2026-chiayi-county-magistrate-village-returns/notice-page-index.json",
+    "sha256": "bf6f4acc828c70889b170645eb613d732bc9fbca0dc1784b41e90208bf71c3ef",
+    "originalPdf": "https://web.cec.gov.tw/api/file/ff9ee718-06fc-453c-b627-55b47fd60918.pdf"
+  },
+  "reference": {
+    "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/f86f896d02e85bb48f06b076cb5a9e5896a94a19/sources/history-expansion/research/2026-chiayi-county-magistrate-village-returns/reference-match.json",
+    "sha256": "30beb40a7ffcb452c8214118932e7d4755bebc6d9be96b4086b9428f29f61806",
+    "role": "near-date reference only; not certified legal boundaries"
+  },
+  "legal": {
+    "url": "https://info.cec.gov.tw/vote2026/static/file/2074fdd683844689b5bbdfe0e3ac48b3.pdf",
+    "sha256": "827bd5169868721cd45186c88ddc4206e17d6f202be07d02ebba80797b144629",
+    "document": "中選務字第1153150253號",
+    "date": "2026-08-20",
+    "page": 10
+  },
+  "winners": {
+    "url": "https://web.cec.gov.tw/api/file/75e342d7-567e-48b9-bf11-bf9bf690df09.pdf",
+    "sha256": "0200a50191f8d473a620b4d0122251b0bd6d7ca826f61df3ef5bb4a2c7e87794",
+    "document": "中選務字第1153150417號",
+    "date": "2026-12-04",
+    "pages": [
+      23,
+      24,
+      25
+    ],
+    "landing": "https://web.cec.gov.tw/central/article/66573"
+  },
+  "taiwanvotes": {
+    "url": "https://taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_2026_%E5%98%89%E7%BE%A9%E7%B8%A3.csv?v=20261204022701",
+    "sha256": "a688366e948d43d7b26d82c198c60b1a1703e6f89383e68b8cc7b57abe0ac8eb",
+    "state": "record",
+    "role": "derived from CEC village candidate counts, not independent tally or a source for required turnout stats",
+    "credit": "視覺化速查選舉資料庫（taiwanvotes.tw），整理自中央選舉委員會「選舉資料庫（含選舉區資料）」"
+  },
+  "nccu": {
+    "url": "https://vote.nccu.edu.tw/cec/ceclist.asp",
+    "state": "no_record",
+    "scope": "public county council catalog through 2022"
+  }
+}
