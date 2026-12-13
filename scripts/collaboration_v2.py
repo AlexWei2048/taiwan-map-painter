@@ -141,6 +141,8 @@ def plan(m, repo):
     return {"counts":dict(Counter(x["status"] for x in results)), "rows":results}
 
 def backlog(rows):
+    if isinstance(rows,dict):
+        rows = rows["prs"]
     active = [p for p in rows if p["kind"] == "research" and p["state"] not in
               {"closed","verified","superseded"}]
     require(len({p["number"] for p in rows}) == len(rows), "duplicate PR snapshot")
@@ -154,6 +156,74 @@ def backlog(rows):
             "mode":"stop_new" if n>=50 else "drain" if n>=20 or ready>=10 else
             "resume_eligible" if n<10 and ready<5 else "hold",
             "duplicateClaims":{k:sorted(v) for k,v in claims.items() if len(v)>1}}
+
+def stage(m, package, repo, approval, out):
+    """Prepare isolated files; never write to the production checkout."""
+    a = load(approval)
+    digest = hashlib.sha256(safe_path(package,"research-package.json").read_bytes()).hexdigest()
+    require(a["manifestSha256"] == digest and a["reviewer"] == "main-chat"
+            and re.fullmatch(r"[0-9a-f]{40}",a["reviewHead"])
+            and a["reason"].strip(), "missing pinned independent approval")
+    selected = {(x["file"],x["pointer"]) for x in a["approvedTargets"]}
+    require(selected and len(selected)==len(a["approvedTargets"]), "invalid approval targets")
+    changes = {(c["file"],c["pointer"]):c for c in m["candidates"]}
+    require(selected <= changes.keys(), "unknown approval target")
+    repo = Path(repo).resolve()
+    out = Path(out).resolve()
+    require(not out.exists() and not out.is_relative_to(repo) and not repo.is_relative_to(out),
+            "output must be new and outside production repository")
+    files = {}
+    for target in sorted(selected):
+        c = changes[target]
+        f = c["file"]
+        if f not in files:
+            files[f] = load(safe_path(repo,f))
+        doc = files[f]
+        require(equal(lookup(doc,c["pointer"]),c["expected"]), "stale expected value: "+str(target))
+        require(not equal(c["expected"],c["value"]), "already same value: "+str(target))
+        parts = pointer_parts(c["pointer"])
+        parent = doc
+        for p in parts[:-1]:
+            parent = parent[int(p)] if isinstance(parent,list) else parent[p]
+        last = int(parts[-1]) if isinstance(parent,list) else parts[-1]
+        parent[last] = c["value"]
+    out.mkdir(parents=True)
+    for name,doc in files.items():
+        p = safe_path(out,name)
+        p.parent.mkdir(parents=True,exist_ok=True)
+        p.write_text(json.dumps(doc,ensure_ascii=False,indent=2)+"\\n",encoding="utf-8")
+    return {"stagedTargets":len(selected),"files":sorted(files),"output":str(out),
+            "formalImport":False,"packageSha256":digest}
+
+TRANSITIONS = {
+    "open":{"claimed"}, "claimed":{"researching","blocked"},
+    "researching":{"ready","blocked"}, "ready":{"reviewing","needs_revision"},
+    "reviewing":{"accepted","needs_revision","blocked"}, "needs_revision":{"researching"},
+    "blocked":{"claimed","researching","reviewing"}, "accepted":{"staged","needs_revision"},
+    "staged":{"merged","needs_revision"}, "merged":{"deployed"}, "deployed":{"verified"},
+    "verified":{"closed","needs_revision"}, "closed":set()
+}
+MAIN_STATES = {"reviewing","accepted","staged","merged","deployed","verified","closed"}
+def ledger(events):
+    states = {}
+    for e in events:
+        k = key(e)
+        old = states.get(k,"open")
+        new = e["state"]
+        require(new in TRANSITIONS.get(old,set()), "invalid transition: "+k+" "+old+" -> "+new)
+        require(e["actor"] in {"main-chat","eggroll"} and e["at"].strip() and e["reason"].strip()
+                and re.fullmatch(r"[0-9a-f]{40}",e["head"]), "missing event provenance")
+        require(new not in MAIN_STATES or e["actor"]=="main-chat", "review authority")
+        if new=="accepted":
+            require(e.get("acceptanceRef") and e.get("independentReplayRef"),"missing review receipts")
+        if new in {"merged","deployed","verified","closed"}:
+            require(re.fullmatch(r"[0-9a-f]{40}",e.get("releaseSha","")), "missing release SHA")
+        if new in {"verified","closed"}:
+            require(e.get("liveVerificationRef"),"missing live verification")
+        if new=="closed":
+            require(e.get("remaining")==[] and e.get("actualDataRef"),"remaining work or missing data proof")
+        states[k] = new
+    return {"states":states,"counts":dict(Counter(states.values()))}
 
 def selftest():
     with tempfile.TemporaryDirectory() as d:
@@ -189,6 +259,22 @@ def selftest():
         path = root/"research-package.json"
         path.write_text(json.dumps(manifest))
         validate(root)
+        approval = root/"approval.json"
+        approval.write_text(json.dumps({"manifestSha256":hashlib.sha256(path.read_bytes()).hexdigest(),
+            "reviewer":"main-chat","reviewHead":"1"*40,"reason":"test only",
+            "approvedTargets":[{"file":"assets/x.json","pointer":"/a"}]}))
+        with tempfile.TemporaryDirectory() as dest:
+            output=Path(dest)/"staged"
+            stage(manifest,root,root,approval,output)
+            assert load(output/"assets/x.json")["a"]==8 and load(root/"assets/x.json")["a"] is None
+        events=[dict(queue="regular",taskId="t",state="claimed",actor="eggroll",at="test",reason="test",head="1"*40)]
+        assert ledger(events)["states"]=={"regular:t":"claimed"}
+        try:
+            ledger(events+[dict(events[0],state="closed")])
+        except ValueError:
+            pass
+        else:
+            raise AssertionError("invalid closure accepted")
         manifest["checks"][0]["valid"] = 7
         path.write_text(json.dumps(manifest))
         try:
@@ -201,18 +287,26 @@ def selftest():
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)
-    p.add_argument("command",choices=["validate","plan","backlog","selftest"])
+    p.add_argument("command",choices=["validate","plan","stage","backlog","ledger","selftest"])
     p.add_argument("path",nargs="?")
     p.add_argument("--repo",default=".")
+    p.add_argument("--approval")
+    p.add_argument("--out")
     a=p.parse_args()
     if a.command=="selftest":
         result=selftest()
     elif a.command=="backlog":
         result=backlog(load(a.path))
+    elif a.command=="ledger":
+        result=ledger(load(a.path))
     else:
         m=validate(a.path)
-        result=plan(m,a.repo) if a.command=="plan" else {"structural_validation":"passed","tasks":len(m["tasks"]),
-                                                        "candidates":len(m["candidates"])}
+        if a.command=="stage":
+            require(a.approval and a.out,"stage needs --approval and --out")
+            result=stage(m,a.path,a.repo,a.approval,a.out)
+        else:
+            result=plan(m,a.repo) if a.command=="plan" else {"structural_validation":"passed","tasks":len(m["tasks"]),
+                                                            "candidates":len(m["candidates"])}
     print(json.dumps(result,ensure_ascii=False,indent=2))
 
 if __name__=="__main__":
