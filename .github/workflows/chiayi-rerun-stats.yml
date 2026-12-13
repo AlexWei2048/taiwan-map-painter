@@ -1,14 +1,10 @@
 name: Complete verified 2022 Chiayi mayoral rerun ward statistics
 on:
-  push:
-    branches: [main]
-    paths:
-      - scripts/enrich_2022_chiayi_rerun.py
-      - .github/workflows/chiayi-rerun-stats.yml
   workflow_dispatch:
 permissions: {contents: write}
 jobs:
   verify:
+    if: github.ref_type == 'branch' && startsWith(github.ref_name, 'release/')
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
@@ -38,5 +34,5 @@ jobs:
           git add assets/history-2022.json reports/2022-chiayi-mayor-rerun-turnout.json
           if ! git diff --cached --quiet; then
             git commit -m "Fill official 2022 Chiayi mayor rerun turnout for East and West wards"
-            git push origin HEAD:main
+            bash scripts/push_release_branch.sh
           fi

@@ -1,10 +1,5 @@
 name: Supplement only documented historic party emblems
 on:
-  push:
-    branches: [main]
-    paths:
-      - scripts/import_verified_historical_flags.py
-      - .github/workflows/historical-party-emblems.yml
   workflow_dispatch:
 permissions:
   contents: write
@@ -13,11 +8,13 @@ concurrency:
   cancel-in-progress: false
 jobs:
   verify:
+    if: github.ref_type == 'branch' && startsWith(github.ref_name, 'release/')
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
         with:
+          fetch-depth: 0
           persist-credentials: true
       - uses: actions/setup-python@v5
         with:
@@ -51,5 +48,5 @@ jobs:
           git add assets/party-logos-sourced.js assets/LICENSE-party-logos-sourced.txt reports/official-party-logos-import.json reports/coverage-audit.json reports/coverage-audit.md index.html
           if ! git diff --cached --quiet; then
             git commit -m "Embed documented Chinese Youth Party flag and refresh election archive emblem audit"
-            git push origin HEAD:main
+            bash scripts/push_release_branch.sh
           fi

@@ -1,8 +1,5 @@
 name: Historical council final 12 district reconciliation
 on:
-  push:
-    branches: [main]
-    paths: [.github/workflows/history-council-town-final-retry.yml]
   workflow_dispatch:
 permissions:
   contents: write
@@ -11,10 +8,13 @@ concurrency:
   cancel-in-progress: false
 jobs:
   backfill:
+    if: github.ref_type == 'branch' && startsWith(github.ref_name, 'release/')
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -31,4 +31,4 @@ jobs:
           git add -f reports/history-council-town-final-retry-20261130.json
           if git diff --cached --quiet; then exit 0; fi
           git commit -m 'Reconcile final historical council town gaps with archived name proofs and raw geographic levels'
-          git push origin HEAD:main
+          bash scripts/push_release_branch.sh

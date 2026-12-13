@@ -1,10 +1,6 @@
 name: Verify and repair historical geographic correspondence
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - '.github/workflows/historical-geography-repair-20261201.yml'
 permissions:
   contents: write
 concurrency:
@@ -12,12 +8,13 @@ concurrency:
   cancel-in-progress: false
 jobs:
   verify:
+    if: github.ref_type == 'branch' && startsWith(github.ref_name, 'release/')
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: main
+          ref: ${{ github.ref }}
           fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
@@ -44,8 +41,8 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add -f assets/history-legislative-2004.json assets/history-legislative-turnout-2004.json assets/history-trend-summary-v1 reports/data-completeness.json reports/data-completeness.csv reports/data-completeness.md reports/data-completeness.matrix.json reports/data-backfill-priority.json reports/backfill-task-library.json reports/backfill-task-library.csv
           git fetch origin main
-          test "$(git rev-parse HEAD)" = "$(git rev-parse origin/main)"
+          git merge-base --is-ancestor origin/main HEAD
           if ! git diff --cached --quiet; then
             git commit -m 'Reconcile 2004 Taipei mountain ballots and regenerate complete audits'
-            git push origin HEAD:main
+            bash scripts/push_release_branch.sh
           fi
