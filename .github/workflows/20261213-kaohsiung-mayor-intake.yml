@@ -1,0 +1,127 @@
+name: Replay 2026 Kaohsiung mayor original records and audit
+on:
+  push:
+    branches: [chat/village-kaohsiung-mayor-20261213]
+    paths: [.github/workflows/20261213-kaohsiung-mayor-intake.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: kaohsiung-mayor-intake
+  cancel-in-progress: false
+jobs:
+  intake:
+    if: github.ref == 'refs/heads/chat/village-kaohsiung-mayor-20261213'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          python -m pip install lxml
+          sudo apt-get install -y poppler-utils
+      - name: Archive pinned research and replay originals
+        run: |
+          p=sources/history-expansion/research/2026-kaohsiung-mayor-village-returns
+          git fetch --no-tags origin 51ffee99ec64ae2abc3a190599244f2d5b7c4c81
+          git checkout 51ffee99ec64ae2abc3a190599244f2d5b7c4c81 -- "$p" reports/research-handoffs/2026-kaohsiung-mayor-village-returns.md
+          python - <<'PY'
+          import pathlib,tempfile,tarfile,json,subprocess,shutil,hashlib,gzip
+          from urllib.request import urlopen,Request
+          from urllib.parse import urlparse
+          root=pathlib.Path.cwd()
+          src=root/'sources/history-expansion/research/2026-kaohsiung-mayor-village-returns'
+          shardfile=root/'assets/village-elections/2026-mayor-regional/64000.json'
+          shard=json.loads(shardfile.read_text())
+          def load(p):
+              return json.loads(gzip.decompress(p.read_bytes()) if p.suffix=='.gz' else p.read_bytes())
+          def sha(p):
+              return hashlib.sha256(p.read_bytes()).hexdigest()
+          with tempfile.TemporaryDirectory() as d:
+              work=pathlib.Path(d)
+              members={}
+              for archive in sorted(src.glob('*.tar.gz')):
+                  with tarfile.open(archive) as t:
+                      for m in t.getmembers():
+                          if m.isfile(): members[m.name.removeprefix('./')]=archive.name
+                      t.extractall(work,filter='data')
+              for n in ('verify.py','bulletin.py','sources.json'):
+                  shutil.copyfile(src/n,work/n)
+              source=load(work/'sources.json')
+              supplemental=[]
+              for n,info in source.items():
+                  p=work/n
+                  if not p.exists():
+                      p.parent.mkdir(parents=True,exist_ok=True)
+                      if n in ('history-2026.json','map-villages-current-5.json'):
+                          p.write_bytes(subprocess.check_output(['git','show','6ed5ae4e350cc8154a275ffd0fd78c9d148b1b0a:assets/'+n]))
+                      else:
+                          matches=[q for q in work.rglob(pathlib.Path(n).name) if q.is_file() and q!=p and sha(q)==info['sha256']]
+                          if matches:
+                              shutil.copyfile(matches[0],p)
+                          else:
+                              url=info['url']
+                              assert urlparse(url).scheme=='https' and urlparse(url).hostname in ('web.cec.gov.tw','info.cec.gov.tw','vote.cec.gov.tw','taiwanvotes.tw','www.taiwanvotes.tw')
+                              with urlopen(Request(url,headers={'User-Agent':'IslandPalette original replay/1.0'}),timeout=90) as response:
+                                  p.write_bytes(response.read())
+                          supplemental.append(n)
+                  assert sha(p)==info['sha256'],n
+              if supplemental:
+                  archive='intake-verified-originals.tar.gz'
+                  with tarfile.open(src/archive,'w:gz') as t:
+                      for n in sorted(supplemental):
+                          t.add(work/n,arcname=n)
+                          members[n]=archive
+              subprocess.run(['python','verify.py'],cwd=work,check=True)
+              outputs=list((work/'out').iterdir())
+              assert len(outputs)==6
+              for p in outputs:
+                  assert load(p)==load(src/p.name),p.name
+              villages=load(src/'village-returns.json.gz')
+              stations={x['station']:x for x in load(src/'station-statistics.json.gz')}
+              index={(v['townCecId'],v['villageCecId']):v for v in villages}
+              assert len(stations)==2089 and len(index)==len(shard['units'])==893
+              seen=set()
+              for u in shard['units']:
+                  v=index[u['cecTownId'],u['cecVillageId']]
+                  assert u['statistics']==v['statistics'] and dict(u['votes'])==v['candidateVotes']
+                  assert u['stationIds']==v['stationNumbers'] and u['candidateSource']==v['candidateSource']
+                  assert u['sourceCode'] is None and u['boundaryStatus']=='missing'
+                  for e in u['stationEvidence']:
+                      s=stations[e['id']]
+                      assert e['id'] not in seen and e['id'] in u['stationIds']
+                      seen.add(e['id'])
+                      assert e['mappingSheetRow']==s['scopeNoticeExpandedRow'] and e['odsXmlRow']==s['scopeNoticeRow']
+                      assert e['neighborhoodsOfficial']==s['scopeGeneralNeighborsRaw'] and e['onlineNeighbors']==s['officialOnlineNeighbors']
+              assert seen==set(stations)
+              for item in shard['provenance']:
+                  member=item['archiveMember']
+                  assert member in members and item['sha256']==source[member]['sha256']
+                  item['file']=str((src/members[member]).relative_to(root))
+              shardfile.write_text(json.dumps(shard,ensure_ascii=False,separators=(',',':'))+'\n')
+          PY
+      - name: Reconcile formal shard and update audit
+        run: |
+          node - <<'NODE'
+          const a=require('assert/strict'),C=require('./history-village-core.js'),{reconcile}=require('./scripts/village-reconciliation.cjs');
+          const s=require('./assets/village-elections/2026-mayor-regional/64000.json');
+          a.deepEqual(C.validate(s),[]);a.deepEqual(reconcile(s),{checks:351,issues:[]});
+          a.equal(C.referenceMatches(s.units,require('./assets/map-villages-current-5.json')).size,893);
+          NODE
+          node scripts/audit_village_elections.cjs
+          node --test tests/village-election-core.test.cjs tests/village-evaluation.test.cjs
+          python tests/test_village_local_2026.py
+      - name: Commit verified evidence and reports to isolated branch only
+        run: |
+          git add assets/village-elections/2026-mayor-regional/64000.json sources/history-expansion/research/2026-kaohsiung-mayor-village-returns reports/research-handoffs/2026-kaohsiung-mayor-village-returns.md reports/village-completeness.json reports/village-completeness.md reports/village-evaluation.json reports/village-backfill-queue.json reports/village-by-election-queue.json
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'data: verify Kaohsiung mayor original returns and refresh village audit'
+          git push origin HEAD:chat/village-kaohsiung-mayor-20261213
