@@ -546,7 +546,17 @@ test('Village 2026 New Taipei separates regional, plains and mountain reporting 
  ]){
   await p.selectOption('#villageBallot',value);
   await p.waitForFunction(b=>window.HistoryVillages.getData()?.d.ballot===b,value);
-  assert.match(await p.locator('#villagePartialCoverage').innerText(),new RegExp(label));
+  const coverage=await p.evaluate(()=>{const d=HistoryVillages.getData().d;return {status:d.coverage.status,included:d.coverage.includedCounties,expected:d.coverage.expectedCounties,count:d.counties.length}});
+  assert.equal(coverage.included,coverage.count);
+  if(coverage.included<coverage.expected){
+   assert.equal(coverage.status,'partial');
+   assert.match(await p.locator('#villagePartialCoverage').innerText(),new RegExp(label));
+   assert.match(await p.locator('#villagePartialCoverage').innerText(),new RegExp(coverage.included+'/'+coverage.expected));
+  }else{
+   assert.equal(coverage.included,coverage.expected);
+   assert.equal(coverage.status,'complete');
+   assert.equal(await p.locator('#villagePartialCoverage').count(),0);
+  }
   assert.deepEqual(await p.evaluate(()=>{
    const {units,matches,features}=HistoryVillages.getData();
    return [...['village','combined','unresolved'].map(k=>units.filter(u=>u.unitType===k).length),

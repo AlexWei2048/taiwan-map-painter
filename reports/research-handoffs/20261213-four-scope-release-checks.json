@@ -45,5 +45,53 @@
     "跨年可比性",
     "南投补充报表 #824 的独立口径与去重裁定"
   ],
-  "state": "accepted_pending_release_ci"
+  "state": "accepted_pending_release_ci",
+  "addedCandidate": {
+    "head": "e1bdfecea7511e5412b0ce2fdd302affa057cccc",
+    "sourcePRs": [
+      {
+        "pr": 796,
+        "head": "55f8a66d19250ff1702062a3fe593eea37d1401c",
+        "specializedRun": 49124163332
+      },
+      {
+        "pr": 827,
+        "head": "315feedf0911a3f6362adf8dc799e2a17c52b5e8",
+        "specializedRun": 49124546077
+      }
+    ],
+    "delta": {
+      "sourceUnits": 1200,
+      "singleVillages": 1160,
+      "combined": 40,
+      "unresolved": 0,
+      "candidateVoteCells": 3160,
+      "statisticsFields": 4800,
+      "explicitStationMappings": 1175,
+      "parentChecks": 168,
+      "exactBoundaryIncrement": 0
+    },
+    "held": [
+      "台北更正公告指纹不符 #786",
+      "台中龟売里平地及山地四项未核",
+      "7组不同报表口径不覆盖"
+    ]
+  },
+  "combinedDelta": {
+    "sourceUnits": 3429,
+    "singleVillages": 3217,
+    "combined": 89,
+    "unresolved": 123,
+    "candidateVoteCells": 15982,
+    "statisticsFields": 13716,
+    "explicitStationMappings": 5381,
+    "parentChecks": 1129,
+    "exactBoundaryIncrement": 0
+  },
+  "regressionCorrection": {
+    "failedRun": 49123642027,
+    "failedJob": 151110685934,
+    "reason": "区域议员22县市收录后部分收录提示正确消失，旧测试仍要求该提示；改为按清单实际覆盖状态验证，保留三票种各统计单元、地图匹配、部分单元不着色断言。",
+    "state": "pending_release_checks"
+  }
 }
