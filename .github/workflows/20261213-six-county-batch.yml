@@ -1,0 +1,40 @@
+name: Combined six-county candidate audit
+on:
+  push:
+    branches: [chat/20261213-six-county-batch]
+    paths: [.github/workflows/20261213-six-county-batch.yml]
+permissions:
+  contents: write
+concurrency:
+  group: six-county-batch
+  cancel-in-progress: false
+jobs:
+  audit:
+    if: github.ref == 'refs/heads/chat/20261213-six-county-batch'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate combined candidate counts and regenerate audit
+        run: |
+          node - <<'NODE'
+          const fs=require('fs'),m=require('./assets/village-elections/manifest.json');
+          for(const [id,c,u,v] of [['2026-council-regional',22,7770,74435],['2026-township-regional',17,3253,7647]]){
+            const d=m.datasets.find(d=>d.id===id);
+            if(!d||d.counties.length!==c||new Set(d.counties.map(x=>x.code)).size!==c||d.unitCount!==u||d.candidateVoteCells!==v)throw Error('Unexpected combined coverage '+id);
+          }
+          const a=require('./reports/research-handoffs/20261213-four-county-township-replay.json'),b=require('./reports/research-handoffs/20261213-two-county-regional-replay.json');
+          if(a.blocked.length||b.blocked.length||a.results.length!==4||b.results.length!==2)throw Error('Incomplete independent replays');
+          NODE
+          node scripts/audit_village_elections.cjs
+          node --test tests/village-election-core.test.cjs tests/village-evaluation.test.cjs
+      - name: Commit regenerated audit to isolated candidate
+        run: |
+          git add reports/village-completeness.json reports/village-completeness.md reports/village-evaluation.json reports/village-backfill-queue.json reports/village-by-election-queue.json
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git diff --cached --quiet || git commit -m 'Regenerate combined village audit on exact predecessor release tree'
+          git push origin HEAD:chat/20261213-six-county-batch
