@@ -2,7 +2,7 @@ name: Replay 2026 Kaohsiung mayor original records and audit
 on:
   push:
     branches: [chat/village-kaohsiung-mayor-20261213]
-    paths: [.github/workflows/20261213-kaohsiung-mayor-intake.yml]
+    paths: [.github/workflows/20261213-kaohsiung-mayor-intake.yml, tests/test_village_local_2026.py, tests/village-browser.mjs]
   workflow_dispatch:
 permissions:
   contents: write
