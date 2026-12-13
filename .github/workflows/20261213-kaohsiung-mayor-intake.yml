@@ -120,7 +120,9 @@ jobs:
           python tests/test_village_local_2026.py
       - name: Commit verified evidence and reports to isolated branch only
         run: |
-          git add assets/village-elections/2026-mayor-regional/64000.json sources/history-expansion/research/2026-kaohsiung-mayor-village-returns reports/research-handoffs/2026-kaohsiung-mayor-village-returns.md reports/village-completeness.json reports/village-completeness.md reports/village-evaluation.json reports/village-backfill-queue.json reports/village-by-election-queue.json
+          git add assets/village-elections/2026-mayor-regional/64000.json reports/research-handoffs/2026-kaohsiung-mayor-village-returns.md reports/village-completeness.json reports/village-completeness.md reports/village-evaluation.json reports/village-backfill-queue.json reports/village-by-election-queue.json
+          supplement=sources/history-expansion/research/2026-kaohsiung-mayor-village-returns/intake-verified-originals.tar.gz
+          if [ -f "$supplement" ]; then git add -f "$supplement"; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -m 'data: verify Kaohsiung mayor original returns and refresh village audit'
