@@ -34,15 +34,35 @@ def replay(folder,ref):
   for name in ('verify.py','bulletin.py','sources.json'):
    shutil.copyfile(folder/name,work/name)
   sources=read(folder/'sources.json')
+  supplemental=[]
   for name,src in sources.items():
    p=work/name
    if not p.exists():
-    # Only immutable repository inputs can be retrieved outside the archive.
-    assert name in ('history-2026.json','map-villages-current-1.json','map-villages-current-2.json'),('missing original',name)
-    commit=src['url'].split('/')[-3]
-    assert len(commit)==40
-    p.write_bytes(git('show',commit+':assets/'+name))
-   assert sha(p)==src['sha256'],name
+    p.parent.mkdir(parents=True,exist_ok=True)
+    if name in ('history-2026.json','map-villages-current-1.json','map-villages-current-2.json'):
+     commit=src['url'].split('/')[-3]
+     assert len(commit)==40
+     p.write_bytes(git('show',commit+':assets/'+name))
+    else:
+     # The research handoff explicitly specifies additional immutable-by-hash inputs.
+     matches=[q for q in work.rglob(Path(name).name) if q.is_file() and q!=p and sha(q)==src['sha256']]
+     if matches:
+      shutil.copyfile(matches[0],p)
+     else:
+      from urllib.request import urlopen,Request
+      from urllib.parse import urlparse
+      url=src['url']
+      assert urlparse(url).scheme=='https' and urlparse(url).hostname in ('web.cec.gov.tw','info.cec.gov.tw','vote.cec.gov.tw','taiwanvotes.tw','www.taiwanvotes.tw'),url
+      with urlopen(Request(url,headers={'User-Agent':'IslandPalette source replay/1.0'}),timeout=90) as response:
+       p.write_bytes(response.read())
+     supplemental.append(name)
+   assert sha(p)==src['sha256'],('source fingerprint mismatch',name)
+  if supplemental:
+   archive='intake-verified-originals.tar.gz'
+   with tarfile.open(folder/archive,'w:gz') as tar:
+    for name in sorted(supplemental):
+     tar.add(work/name,arcname=name)
+     archive_members[name]=archive
   subprocess.run(['python',str(work/'verify.py')],cwd=work,check=True)
   outputs=list((work/'out').iterdir())
   assert len(outputs) in (6,7)
