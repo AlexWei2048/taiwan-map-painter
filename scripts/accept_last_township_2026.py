@@ -15,6 +15,7 @@ def main():
     a=archive_members(F); m=read(F/'source-manifest.json.gz'); external=read(F/'external-sources.json')
     prior=SRC/'2026-changhua-county-magistrate-village-returns'/'station-returns.json.gz'
     require(sha(prior.read_bytes())==external['previousResearch']['sha256'],'general scope original fingerprint')
+    a['notice.ods'].update(archive_members(prior.parent).get('notice.ods',{}))
     sc=scope_ods(a,m); require(len(sc)==1087,'ODS scope count')
     raw,_=original(a,m,'tv-town.csv')
     csvrows={}
