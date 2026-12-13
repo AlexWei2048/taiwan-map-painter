@@ -1,7 +1,12 @@
 name: Website regression checks
 on:
+  # Production pushes and PRs run the complete release gate once per revision.
+  # Research-only handoffs are never production release candidates.
   push:
+    branches: [main]
   pull_request:
+    paths-ignore:
+      - 'sources/history-expansion/research/**'
   workflow_dispatch:
 permissions:
   contents: read

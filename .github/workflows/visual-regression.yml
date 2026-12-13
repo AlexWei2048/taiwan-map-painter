@@ -17,9 +17,14 @@ on:
       - tests/visual-regression.mjs
       - .github/workflows/visual-regression.yml
   pull_request:
+    paths-ignore:
+      - 'sources/history-expansion/research/**'
   workflow_dispatch:
 permissions:
   contents: read
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
 jobs:
   compare-visuals:
     runs-on: ubuntu-24.04
