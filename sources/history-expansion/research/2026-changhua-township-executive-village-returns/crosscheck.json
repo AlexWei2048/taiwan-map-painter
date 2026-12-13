@@ -1,0 +1,961 @@
+{
+  "taskId": "village-scope:township:2026:彰化县",
+  "countyStatistics": {
+    "registered_voters": 1012077,
+    "ballots_cast": 667434,
+    "valid_votes": 638970,
+    "invalid_votes": 28464
+  },
+  "countyStatisticsSource": "raw/SD_10007000000000000.html",
+  "townContests": 26,
+  "precincts": 1087,
+  "villages": 591,
+  "precinctCandidateCells": 2317,
+  "villageCandidateCells": 1243,
+  "precinctStatisticsCells": 4348,
+  "villageStatisticsCells": 2364,
+  "matchedMainFields": 160,
+  "matchedTaiwanVotesCells": 1243,
+  "formalWinnersMatched": 26,
+  "winnerOrthographicVariants": [
+    {
+      "town": "伸港鄉",
+      "ballotNumber": "1",
+      "officialHtmlRaw": "黄永欽",
+      "winnerNoticeRaw": "黃永欽",
+      "winnerNoticePage": 1
+    },
+    {
+      "town": "員林市",
+      "ballotNumber": "3",
+      "officialHtmlRaw": "凃俊任",
+      "winnerNoticeRaw": "涂俊任",
+      "winnerNoticePage": 1
+    },
+    {
+      "town": "埤頭鄉",
+      "ballotNumber": "1",
+      "officialHtmlRaw": "許豊麟",
+      "winnerNoticeRaw": "許豐麟",
+      "winnerNoticePage": 2
+    }
+  ],
+  "differentRegisteredStationCount": 716,
+  "referenceMapIds": 591,
+  "unassignedStations": 0,
+  "conflictingVillages": 0,
+  "missingVillages": 0,
+  "contests": [
+    {
+      "town": "彰化市",
+      "contestId": "township:10007:10007010",
+      "precinctCount": 189,
+      "statistics": {
+        "registered_voters": 180815,
+        "ballots_cast": 114571,
+        "valid_votes": 111478,
+        "invalid_votes": 3093
+      },
+      "candidateVotes": {
+        "township:10007:10007010:001": 65785,
+        "township:10007:10007010:002": 45693
+      },
+      "candidateIdentity": {
+        "1": [
+          "陳文賓",
+          "男",
+          "中國國民黨"
+        ],
+        "2": [
+          "黃柏瑜",
+          "男",
+          "民主進步黨"
+        ]
+      },
+      "winnerNotice": {
+        "page": 1,
+        "rawName": "陳文賓",
+        "votes": 65785
+      },
+      "statisticsSource": "raw/SD_10007000100000000.html",
+      "candidateSource": "raw/TD_10007000100000000.html"
+    },
+    {
+      "town": "鹿港鎮",
+      "contestId": "township:10007:10007020",
+      "precinctCount": 69,
+      "statistics": {
+        "registered_voters": 67088,
+        "ballots_cast": 43980,
+        "valid_votes": 43010,
+        "invalid_votes": 970
+      },
+      "candidateVotes": {
+        "township:10007:10007020:001": 16266,
+        "township:10007:10007020:002": 26744
+      },
+      "candidateIdentity": {
+        "1": [
+          "楊妙月",
+          "女",
+          "民主進步黨"
+        ],
+        "2": [
+          "施佩妤",
+          "女",
+          "無黨籍及未經政黨推薦"
+        ]
+      },
+      "winnerNotice": {
+        "page": 1,
+        "rawName": "施佩妤",
+        "votes": 26744
+      },
+      "statisticsSource": "raw/SD_10007000200000000.html",
+      "candidateSource": "raw/TD_10007000200000000.html"
+    },
+    {
+      "town": "和美鎮",
+      "contestId": "township:10007:10007030",
+      "precinctCount": 72,
+      "statistics": {
+        "registered_voters": 72286,
+        "ballots_cast": 44928,
+        "valid_votes": 41841,
+        "invalid_votes": 3087
+      },
+      "candidateVotes": {
+        "township:10007:10007030:001": 29708,
+        "township:10007:10007030:002": 12133
+      },
+      "candidateIdentity": {
+        "1": [
+          "葉嘉旭",
+          "男",
+          "無黨籍及未經政黨推薦"
+        ],
+        "2": [
+          "林庚壬",
+          "男",
+          "中國國民黨"
+        ]
+      },
+      "winnerNotice": {
+        "page": 1,
+        "rawName": "林庚壬",
+        "votes": 29708
+      },
+      "statisticsSource": "raw/SD_10007000300000000.html",
+      "candidateSource": "raw/TD_10007000300000000.html"
+    },
+    {
+      "town": "線西鄉",
+      "contestId": "township:10007:10007040",
+      "precinctCount": 12,
+      "statistics": {
+        "registered_voters": 13516,
+        "ballots_cast": 9361,
+        "valid_votes": 9061,
+        "invalid_votes": 300
+      },
+      "candidateVotes": {
+        "township:10007:10007040:001": 5452,
+        "township:10007:10007040:002": 237,
+        "township:10007:10007040:003": 2875,
+        "township:10007:10007040:004": 497
+      },
+      "candidateIdentity": {
+        "1": [
+          "林國華",
+          "男",
+          "無黨籍及未經政黨推薦"
+        ],
+        "2": [
+          "黃玉郎",
+          "男",
+          "無黨籍及未經政黨推薦"
+        ],
+        "3": [
+          "鐘帷茲",
+          "女",
+          "無黨籍及未經政黨推薦"
+        ],
+        "4": [
+          "黃漢皇",
+          "男",
+          "中國國民黨"
+        ]
+      },
+      "winnerNotice": {
+        "page": 1,
+        "rawName": "黃漢皇",
+        "votes": 5452
+      },
+      "statisticsSource": "raw/SD_10007000400000000.html",
+      "candidateSource": "raw/TD_10007000400000000.html"
+    },
+    {
+      "town": "伸港鄉",
+      "contestId": "township:10007:10007050",
+      "precinctCount": 30,
+      "statistics": {
+        "registered_voters": 31164,
+        "ballots_cast": 20073,
+        "valid_votes": 19337,
+        "invalid_votes": 736
+      },
+      "candidateVotes": {
+        "township:10007:10007050:001": 11926,
+        "township:10007:10007050:002": 7411
+      },
+      "candidateIdentity": {
+        "1": [
+          "黄永欽",
+          "男",
+          "無黨籍及未經政黨推薦"
+        ],
+        "2": [
+          "柯智偉",
+          "男",
+          "無黨籍及未經政黨推薦"
+        ]
+      },
+      "winnerNotice": {
+        "page": 1,
+        "rawName": "黃永欽",
+        "votes": 11926
+      },
+      "statisticsSource": "raw/SD_10007000500000000.html",
+      "candidateSource": "raw/TD_10007000500000000.html"
+    },
+    {
+      "town": "福興鄉",
+      "contestId": "township:10007:10007060",
+      "precinctCount": 34,
+      "statistics": {
+        "registered_voters": 37392,
+        "ballots_cast": 24851,
+        "valid_votes": 24320,
+        "invalid_votes": 531
+      },
+      "candidateVotes": {
+        "township:10007:10007060:001": 7720,
+        "township:10007:10007060:002": 5543,
+        "township:10007:10007060:003": 11057
+      },
+      "candidateIdentity": {
+        "1": [
+          "陳文福",
+          "男",
+          "無黨籍及未經政黨推薦"
+        ],
+        "2": [
+          "黃俊源",
+          "男",
+          "中國國民黨"
+        ],
+        "3": [
+          "黃椿𩃀",
+          "男",
+          "民主進步黨"
+        ]
+      },
+      "winnerNotice": {
+        "page": 1,
+        "rawName": "陳文福",
+        "votes": 11057
+      },
+      "statisticsSource": "raw/SD_10007000600000000.html",
+      "candidateSource": "raw/TD_10007000600000000.html"
+    },
+    {
+      "town": "秀水鄉",
+      "contestId": "township:10007:10007070",
+      "precinctCount": 38,
+      "statistics": {
+        "registered_voters": 30972,
+        "ballots_cast": 20961,
+        "valid_votes": 20342,
+        "invalid_votes": 619
+      },
+      "candidateVotes": {
+        "township:10007:10007070:001": 10397,
+        "township:10007:10007070:002": 9945
+      },
+      "candidateIdentity": {
+        "1": [
+          "葉國雄",
+          "男",
+          "民主進步黨"
+        ],
+        "2": [
+          "鄭倫杰",
+          "男",
+          "中國國民黨"
+        ]
+      },
+      "winnerNotice": {
+        "page": 1,
+        "rawName": "鄭倫杰",
+        "votes": 10397
+      },
+      "statisticsSource": "raw/SD_10007000700000000.html",
+      "candidateSource": "raw/TD_10007000700000000.html"
+    },
+    {
+      "town": "花壇鄉",
+      "contestId": "township:10007:10007080",
+      "precinctCount": 37,
+      "statistics": {
+        "registered_voters": 36985,
+        "ballots_cast": 24768,
+        "valid_votes": 24080,
+        "invalid_votes": 688
+      },
+      "candidateVotes": {
+        "township:10007:10007080:001": 11706,
+        "township:10007:10007080:002": 12374
+      },
+      "candidateIdentity": {
+        "1": [
+          "葉繼元",
+          "男",
+          "民主進步黨"
+        ],
+        "2": [
+          "沈文盛",
+          "男",
+          "中國國民黨"
+        ]
+      },
+      "winnerNotice": {
+        "page": 1,
+        "rawName": "葉繼元",
+        "votes": 12374
+      },
+      "statisticsSource": "raw/SD_10007000800000000.html",
+      "candidateSource": "raw/TD_10007000800000000.html"
+    },
+    {
+      "town": "芬園鄉",
+      "contestId": "township:10007:10007090",
+      "precinctCount": 22,
+      "statistics": {
+        "registered_voters": 18612,
+        "ballots_cast": 13158,
+        "valid_votes": 12461,
+        "invalid_votes": 697
+      },
+      "candidateVotes": {
+        "township:10007:10007090:001": 6917,
+        "township:10007:10007090:002": 5544
+      },
+      "candidateIdentity": {
+        "1": [
+          "洪千芸",
+          "女",
+          "中國國民黨"
+        ],
+        "2": [
+          "郭哲榮",
+          "男",
+          "民主進步黨"
+        ]
+      },
+      "winnerNotice": {
+        "page": 1,
+        "rawName": "洪千芸",
+        "votes": 6917
+      },
+      "statisticsSource": "raw/SD_10007000900000000.html",
+      "candidateSource": "raw/TD_10007000900000000.html"
+    },
+    {
+      "town": "員林市",
+      "contestId": "township:10007:10007100",
+      "precinctCount": 101,
+      "statistics": {
+        "registered_voters": 99343,
+        "ballots_cast": 64948,
+        "valid_votes": 63293,
+        "invalid_votes": 1655
+      },
+      "candidateVotes": {
+        "township:10007:10007100:001": 37305,
+        "township:10007:10007100:002": 24463,
+        "township:10007:10007100:003": 1525
+      },
+      "candidateIdentity": {
+        "1": [
+          "張政岳",
+          "男",
+          "民主進步黨"
+        ],
+        "2": [
+          "張裕國",
+          "男",
+          "無黨籍及未經政黨推薦"
+        ],
+        "3": [
+          "凃俊任",
+          "男",
+          "中國國民黨"
+        ]
+      },
+      "winnerNotice": {
+        "page": 1,
+        "rawName": "涂俊任",
+        "votes": 37305
+      },
+      "statisticsSource": "raw/SD_10007001000000000.html",
+      "candidateSource": "raw/TD_10007001000000000.html"
+    },
+    {
+      "town": "溪湖鎮",
+      "contestId": "township:10007:10007110",
+      "precinctCount": 43,
+      "statistics": {
+        "registered_voters": 42674,
+        "ballots_cast": 28757,
+        "valid_votes": 28170,
+        "invalid_votes": 587
+      },
+      "candidateVotes": {
+        "township:10007:10007110:001": 10281,
+        "township:10007:10007110:002": 17889
+      },
+      "candidateIdentity": {
+        "1": [
+          "陳貞妃",
+          "女",
+          "中國國民黨"
+        ],
+        "2": [
+          "何炳樺",
+          "男",
+          "無黨籍及未經政黨推薦"
+        ]
+      },
+      "winnerNotice": {
+        "page": 1,
+        "rawName": "何炳樺",
+        "votes": 17889
+      },
+      "statisticsSource": "raw/SD_10007001100000000.html",
+      "candidateSource": "raw/TD_10007001100000000.html"
+    },
+    {
+      "town": "田中鎮",
+      "contestId": "township:10007:10007120",
+      "precinctCount": 36,
+      "statistics": {
+        "registered_voters": 32739,
+        "ballots_cast": 21738,
+        "valid_votes": 20906,
+        "invalid_votes": 832
+      },
+      "candidateVotes": {
+        "township:10007:10007120:001": 12363,
+        "township:10007:10007120:002": 8543
+      },
+      "candidateIdentity": {
+        "1": [
+          "江宥增",
+          "男",
+          "無黨籍及未經政黨推薦"
+        ],
+        "2": [
+          "蕭淑芬",
+          "女",
+          "無黨籍及未經政黨推薦"
+        ]
+      },
+      "winnerNotice": {
+        "page": 1,
+        "rawName": "蕭淑芬",
+        "votes": 12363
+      },
+      "statisticsSource": "raw/SD_10007001200000000.html",
+      "candidateSource": "raw/TD_10007001200000000.html"
+    },
+    {
+      "town": "大村鄉",
+      "contestId": "township:10007:10007130",
+      "precinctCount": 33,
+      "statistics": {
+        "registered_voters": 32777,
+        "ballots_cast": 22167,
+        "valid_votes": 21457,
+        "invalid_votes": 710
+      },
+      "candidateVotes": {
+        "township:10007:10007130:001": 10440,
+        "township:10007:10007130:002": 3598,
+        "township:10007:10007130:003": 7419
+      },
+      "candidateIdentity": {
+        "1": [
+          "游盛",
+          "男",
+          "無黨籍及未經政黨推薦"
+        ],
+        "2": [
+          "賴茂勝",
+          "男",
+          "無黨籍及未經政黨推薦"
+        ],
+        "3": [
+          "賴志銘",
+          "男",
+          "無黨籍及未經政黨推薦"
+        ]
+      },
+      "winnerNotice": {
+        "page": 1,
+        "rawName": "賴志銘",
+        "votes": 10440
+      },
+      "statisticsSource": "raw/SD_10007001300000000.html",
+      "candidateSource": "raw/TD_10007001300000000.html"
+    },
+    {
+      "town": "埔鹽鄉",
+      "contestId": "township:10007:10007140",
+      "precinctCount": 31,
+      "statistics": {
+        "registered_voters": 25982,
+        "ballots_cast": 18149,
+        "valid_votes": 15650,
+        "invalid_votes": 2499
+      },
+      "candidateVotes": {
+        "township:10007:10007140:001": 15650
+      },
+      "candidateIdentity": {
+        "1": [
+          "施建樑",
+          "男",
+          "中國國民黨"
+        ]
+      },
+      "winnerNotice": {
+        "page": 1,
+        "rawName": "施建樑",
+        "votes": 15650
+      },
+      "statisticsSource": "raw/SD_10007001400000000.html",
+      "candidateSource": "raw/TD_10007001400000000.html"
+    },
+    {
+      "town": "埔心鄉",
+      "contestId": "township:10007:10007150",
+      "precinctCount": 31,
+      "statistics": {
+        "registered_voters": 28437,
+        "ballots_cast": 19468,
+        "valid_votes": 17467,
+        "invalid_votes": 2001
+      },
+      "candidateVotes": {
+        "township:10007:10007150:001": 17467
+      },
+      "candidateIdentity": {
+        "1": [
+          "張佩瑩",
+          "女",
+          "無黨籍及未經政黨推薦"
+        ]
+      },
+      "winnerNotice": {
+        "page": 1,
+        "rawName": "張佩瑩",
+        "votes": 17467
+      },
+      "statisticsSource": "raw/SD_10007001500000000.html",
+      "candidateSource": "raw/TD_10007001500000000.html"
+    },
+    {
+      "town": "永靖鄉",
+      "contestId": "township:10007:10007160",
+      "precinctCount": 34,
+      "statistics": {
+        "registered_voters": 29026,
+        "ballots_cast": 20593,
+        "valid_votes": 19960,
+        "invalid_votes": 633
+      },
+      "candidateVotes": {
+        "township:10007:10007160:001": 9717,
+        "township:10007:10007160:002": 10243
+      },
+      "candidateIdentity": {
+        "1": [
+          "林致安",
+          "男",
+          "無黨籍及未經政黨推薦"
+        ],
+        "2": [
+          "魏碩衛",
+          "男",
+          "民主進步黨"
+        ]
+      },
+      "winnerNotice": {
+        "page": 2,
+        "rawName": "林致安",
+        "votes": 10243
+      },
+      "statisticsSource": "raw/SD_10007001600000000.html",
+      "candidateSource": "raw/TD_10007001600000000.html"
+    },
+    {
+      "town": "社頭鄉",
+      "contestId": "township:10007:10007170",
+      "precinctCount": 38,
+      "statistics": {
+        "registered_voters": 34316,
+        "ballots_cast": 23030,
+        "valid_votes": 19876,
+        "invalid_votes": 3154
+      },
+      "candidateVotes": {
+        "township:10007:10007170:001": 19876
+      },
+      "candidateIdentity": {
+        "1": [
+          "蕭浚二",
+          "男",
+          "中國國民黨"
+        ]
+      },
+      "winnerNotice": {
+        "page": 2,
+        "rawName": "蕭浚二",
+        "votes": 19876
+      },
+      "statisticsSource": "raw/SD_10007001700000000.html",
+      "candidateSource": "raw/TD_10007001700000000.html"
+    },
+    {
+      "town": "二水鄉",
+      "contestId": "township:10007:10007180",
+      "precinctCount": 17,
+      "statistics": {
+        "registered_voters": 11729,
+        "ballots_cast": 8590,
+        "valid_votes": 8313,
+        "invalid_votes": 277
+      },
+      "candidateVotes": {
+        "township:10007:10007180:001": 4441,
+        "township:10007:10007180:002": 3872
+      },
+      "candidateIdentity": {
+        "1": [
+          "羅森澤",
+          "男",
+          "無黨籍及未經政黨推薦"
+        ],
+        "2": [
+          "許敏適",
+          "男",
+          "無黨籍及未經政黨推薦"
+        ]
+      },
+      "winnerNotice": {
+        "page": 2,
+        "rawName": "許敏適",
+        "votes": 4441
+      },
+      "statisticsSource": "raw/SD_10007001800000000.html",
+      "candidateSource": "raw/TD_10007001800000000.html"
+    },
+    {
+      "town": "北斗鎮",
+      "contestId": "township:10007:10007190",
+      "precinctCount": 30,
+      "statistics": {
+        "registered_voters": 27197,
+        "ballots_cast": 17735,
+        "valid_votes": 17116,
+        "invalid_votes": 619
+      },
+      "candidateVotes": {
+        "township:10007:10007190:001": 9104,
+        "township:10007:10007190:002": 8012
+      },
+      "candidateIdentity": {
+        "1": [
+          "顏宏霖",
+          "男",
+          "無黨籍及未經政黨推薦"
+        ],
+        "2": [
+          "楊麗香",
+          "女",
+          "無黨籍及未經政黨推薦"
+        ]
+      },
+      "winnerNotice": {
+        "page": 2,
+        "rawName": "顏宏霖",
+        "votes": 9104
+      },
+      "statisticsSource": "raw/SD_10007001900000000.html",
+      "candidateSource": "raw/TD_10007001900000000.html"
+    },
+    {
+      "town": "二林鎮",
+      "contestId": "township:10007:10007200",
+      "precinctCount": 42,
+      "statistics": {
+        "registered_voters": 39945,
+        "ballots_cast": 25282,
+        "valid_votes": 24528,
+        "invalid_votes": 754
+      },
+      "candidateVotes": {
+        "township:10007:10007200:001": 6881,
+        "township:10007:10007200:002": 8655,
+        "township:10007:10007200:003": 8992
+      },
+      "candidateIdentity": {
+        "1": [
+          "許杰霖",
+          "男",
+          "無黨籍及未經政黨推薦"
+        ],
+        "2": [
+          "吳聰明",
+          "男",
+          "民主進步黨"
+        ],
+        "3": [
+          "陳一惇",
+          "男",
+          "中國國民黨"
+        ]
+      },
+      "winnerNotice": {
+        "page": 2,
+        "rawName": "許杰霖",
+        "votes": 8992
+      },
+      "statisticsSource": "raw/SD_10007002000000000.html",
+      "candidateSource": "raw/TD_10007002000000000.html"
+    },
+    {
+      "town": "田尾鄉",
+      "contestId": "township:10007:10007210",
+      "precinctCount": 25,
+      "statistics": {
+        "registered_voters": 21583,
+        "ballots_cast": 14626,
+        "valid_votes": 14168,
+        "invalid_votes": 458
+      },
+      "candidateVotes": {
+        "township:10007:10007210:001": 6229,
+        "township:10007:10007210:002": 7939
+      },
+      "candidateIdentity": {
+        "1": [
+          "劉美蘭",
+          "女",
+          "無黨籍及未經政黨推薦"
+        ],
+        "2": [
+          "許淑美",
+          "女",
+          "無黨籍及未經政黨推薦"
+        ]
+      },
+      "winnerNotice": {
+        "page": 2,
+        "rawName": "劉美蘭",
+        "votes": 7939
+      },
+      "statisticsSource": "raw/SD_10007002100000000.html",
+      "candidateSource": "raw/TD_10007002100000000.html"
+    },
+    {
+      "town": "埤頭鄉",
+      "contestId": "township:10007:10007220",
+      "precinctCount": 27,
+      "statistics": {
+        "registered_voters": 23861,
+        "ballots_cast": 15959,
+        "valid_votes": 15240,
+        "invalid_votes": 719
+      },
+      "candidateVotes": {
+        "township:10007:10007220:001": 5781,
+        "township:10007:10007220:002": 1881,
+        "township:10007:10007220:003": 7578
+      },
+      "candidateIdentity": {
+        "1": [
+          "許豊麟",
+          "男",
+          "無黨籍及未經政黨推薦"
+        ],
+        "2": [
+          "張景舜",
+          "男",
+          "無黨籍及未經政黨推薦"
+        ],
+        "3": [
+          "張文良",
+          "男",
+          "無黨籍及未經政黨推薦"
+        ]
+      },
+      "winnerNotice": {
+        "page": 2,
+        "rawName": "許豐麟",
+        "votes": 7578
+      },
+      "statisticsSource": "raw/SD_10007002200000000.html",
+      "candidateSource": "raw/TD_10007002200000000.html"
+    },
+    {
+      "town": "芳苑鄉",
+      "contestId": "township:10007:10007230",
+      "precinctCount": 34,
+      "statistics": {
+        "registered_voters": 26036,
+        "ballots_cast": 17288,
+        "valid_votes": 15314,
+        "invalid_votes": 1974
+      },
+      "candidateVotes": {
+        "township:10007:10007230:001": 15314
+      },
+      "candidateIdentity": {
+        "1": [
+          "林保玲",
+          "女",
+          "無黨籍及未經政黨推薦"
+        ]
+      },
+      "winnerNotice": {
+        "page": 2,
+        "rawName": "林保玲",
+        "votes": 15314
+      },
+      "statisticsSource": "raw/SD_10007002300000000.html",
+      "candidateSource": "raw/TD_10007002300000000.html"
+    },
+    {
+      "town": "大城鄉",
+      "contestId": "township:10007:10007240",
+      "precinctCount": 17,
+      "statistics": {
+        "registered_voters": 12613,
+        "ballots_cast": 8730,
+        "valid_votes": 8427,
+        "invalid_votes": 303
+      },
+      "candidateVotes": {
+        "township:10007:10007240:001": 4026,
+        "township:10007:10007240:002": 4401
+      },
+      "candidateIdentity": {
+        "1": [
+          "陳玉照",
+          "男",
+          "無黨籍及未經政黨推薦"
+        ],
+        "2": [
+          "吳井萱",
+          "女",
+          "無黨籍及未經政黨推薦"
+        ]
+      },
+      "winnerNotice": {
+        "page": 2,
+        "rawName": "吳井萱",
+        "votes": 4401
+      },
+      "statisticsSource": "raw/SD_10007002400000000.html",
+      "candidateSource": "raw/TD_10007002400000000.html"
+    },
+    {
+      "town": "竹塘鄉",
+      "contestId": "township:10007:10007250",
+      "precinctCount": 16,
+      "statistics": {
+        "registered_voters": 11515,
+        "ballots_cast": 8215,
+        "valid_votes": 8065,
+        "invalid_votes": 150
+      },
+      "candidateVotes": {
+        "township:10007:10007250:001": 2402,
+        "township:10007:10007250:002": 5036,
+        "township:10007:10007250:003": 627
+      },
+      "candidateIdentity": {
+        "1": [
+          "戴孟書",
+          "男",
+          "無黨籍及未經政黨推薦"
+        ],
+        "2": [
+          "林淑女",
+          "女",
+          "無黨籍及未經政黨推薦"
+        ],
+        "3": [
+          "詹光信",
+          "男",
+          "無黨籍及未經政黨推薦"
+        ]
+      },
+      "winnerNotice": {
+        "page": 2,
+        "rawName": "詹光信",
+        "votes": 5036
+      },
+      "statisticsSource": "raw/SD_10007002500000000.html",
+      "candidateSource": "raw/TD_10007002500000000.html"
+    },
+    {
+      "town": "溪州鄉",
+      "contestId": "township:10007:10007260",
+      "precinctCount": 29,
+      "statistics": {
+        "registered_voters": 23474,
+        "ballots_cast": 15508,
+        "valid_votes": 15090,
+        "invalid_votes": 418
+      },
+      "candidateVotes": {
+        "township:10007:10007260:001": 6608,
+        "township:10007:10007260:002": 8482
+      },
+      "candidateIdentity": {
+        "1": [
+          "劉侑信",
+          "男",
+          "無黨籍及未經政黨推薦"
+        ],
+        "2": [
+          "巫宛萍",
+          "女",
+          "民主進步黨"
+        ]
+      },
+      "winnerNotice": {
+        "page": 2,
+        "rawName": "劉侑信",
+        "votes": 8482
+      },
+      "statisticsSource": "raw/SD_10007002600000000.html",
+      "candidateSource": "raw/TD_10007002600000000.html"
+    }
+  ],
+  "unassigned": [],
+  "conflicts": [],
+  "missing": []
+}
