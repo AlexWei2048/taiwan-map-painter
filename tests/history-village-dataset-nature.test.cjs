@@ -51,3 +51,31 @@ test('cross-cycle aggregation uses weighted ratios and never converts missing fi
  assert.equal(Core.overviewStrictSum([0,0]),0);assert.equal(Core.overviewStrictSum([0,null]),null);
  assert.equal(Core.overviewStrictSum([]),null);
 });
+
+
+test('overview exports a real four-sheet Excel workbook with numeric rates and missing values',()=>{
+ const bytes=Core.overviewWorkbook({
+  '选举概况':{head:['届次','有效票','投票率（%）','无效票','资料状态'],rows:[['2005/2006',123,'60.25',null,'待核 & <来源>'],[2022,0,0,0,'=1+1']]},
+  '地区明细':{head:['县市'],rows:[['金门']]},
+  '候选人结果':{head:['候选人'],rows:[]},
+  '政党统计':{head:['政党','得票率（%）'],rows:[['无党籍',12.5]]}
+ });
+ const zip=Buffer.from(bytes),files=new Map();let p=0;
+ while(zip.readUInt32LE(p)===0x04034b50){
+  const size=zip.readUInt32LE(p+18),nameLength=zip.readUInt16LE(p+26),extra=zip.readUInt16LE(p+28),name=zip.subarray(p+30,p+30+nameLength).toString(),start=p+30+nameLength+extra;
+  files.set(name,zip.subarray(start,start+size).toString());p=start+size;
+ }
+ assert.equal(zip.readUInt32LE(p),0x02014b50);assert.equal(zip.readUInt32LE(zip.length-22),0x06054b50);
+ assert.equal(files.size,9);
+ assert.deepEqual([...files.get('xl/workbook.xml').matchAll(/<sheet name="([^"]+)"/g)].map(m=>m[1]),['选举概况','地区明细','候选人结果','政党统计']);
+ const first=files.get('xl/worksheets/sheet1.xml');
+ assert.match(first,/<c r="B2"><v>123<\/v><\/c>/);
+ assert.match(first,/<c r="C2" s="2"><v>0\.6025<\/v><\/c>/);
+ assert.doesNotMatch(first,/r="D2"/);assert.match(first,/<c r="D3"><v>0<\/v><\/c>/);
+ assert.match(first,/2005\/2006/);assert.match(first,/待核 &amp; &lt;来源&gt;/);assert.match(first,/<t xml:space="preserve">=1\+1<\/t>/);assert.doesNotMatch(first,/<f>/);
+ assert.match(first,/<autoFilter ref="A1:E3"/);
+ assert.match(files.get('xl/worksheets/sheet2.xml'),/金门/);
+ assert.match(files.get('xl/worksheets/sheet3.xml'),/<dimension ref="A1:A1"/);
+ assert.match(files.get('xl/worksheets/sheet4.xml'),/<v>0\.125<\/v>/);
+ assert.match(files.get('xl/styles.xml'),/numFmtId="10"/);
+});
