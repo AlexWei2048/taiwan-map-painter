@@ -74,6 +74,28 @@ function evolutionMapStatus({snapshot,office,feature,entry,metric,normalize=norm
 }
 function marginBand(v){return !Number.isFinite(v)?-1:v<2?0:v<5?1:v<10?2:v<20?3:4}
 function dots(seats){if(!valid(seats)||seats<1)return [];const rings=Math.min(10,Math.max(1,Math.ceil(Math.sqrt(seats/6)))),weights=Array.from({length:rings},(_,i)=>i+2),sum=weights.reduce((a,b)=>a+b,0),counts=weights.map(w=>Math.floor(seats*w/sum));let left=seats-counts.reduce((a,b)=>a+b,0);for(let i=rings-1;left>0;i=(i+rings-1)%rings){counts[i]++;left--}const points=[];counts.forEach((n,i)=>{const r=62+i*112/Math.max(1,rings-1);for(let j=0;j<n;j++){const a=Math.PI-(j+.5)/n*Math.PI;points.push({a,x:200+Math.cos(a)*r,y:191-Math.sin(a)*r,r:Math.min(8,Math.max(1.6,Math.min(51/rings,r*Math.PI/n*.39)))})}});return points.sort((a,b)=>b.a-a.a||a.x-b.x)}
-const api={valid,party,offices,select,selectVillageDatasets,model,listModel,combine,margin,margins,marginMapStatus,marginDistrictKeys,matching,candidateRecords,listCandidateRecords,timelineRecords,evolutionLeader,evolutionMapStatus,marginBand,dots};
+
+// Cross-cycle comparison uses the selected modern county footprint only when
+// the historical county correspondence is known. No village/ward inference.
+const overviewCounties=Object.freeze(['台北市','新北市','桃园市','台中市','台南市','高雄市','新竹县','苗栗县','彰化县','南投县','云林县','嘉义县','屏东县','宜兰县','花莲县','台东县','澎湖县','基隆市','新竹市','嘉义市','金门','马祖']);
+function overviewCountyKey(value){const name=norm(value).replaceAll('門','门').replaceAll('馬','马');return name==='金门县'?'金门':name==='连江县'||name==='连江'?'马祖':name}
+function overviewHistoricalCounties(county,year,eventDate=''){
+ county=overviewCountyKey(county);
+ const old={'新北市':['台北县'],'桃园市':['桃园县'],'台中市':['台中市','台中县'],'台南市':['台南市','台南县'],'高雄市':['高雄市','高雄县']};
+ if(county==='桃园市'&&(Number(year)<2014||eventDate&&eventDate<'2014-12-25'))return old[county];
+ return (Number(year)<2010||eventDate&&eventDate<'2010-12-25')&&old[county]?[...old[county]]:[county];
+}
+function overviewStrictSum(values){return values.length&&values.every(valid)?values.reduce((a,b)=>a+b,0):null}
+function overviewRate(a,b){return valid(a)&&valid(b)&&b>0&&a<=b?a/b*100:null}
+function overviewCombineMetrics(parts){
+ const sum=k=>overviewStrictSum(parts.map(p=>p[k]));
+ const registeredVoters=sum('registeredVoters'),ballotsCast=sum('ballotsCast'),validVotes=sum('validVotes'),invalidVotes=sum('invalidVotes');
+ return {registeredVoters,ballotsCast,validVotes,invalidVotes,
+ turnout:parts.every(p=>Number.isFinite(p.turnout))&&parts.length?overviewRate(ballotsCast,registeredVoters):null,
+ validRate:parts.every(p=>Number.isFinite(p.validRate))&&valid(invalidVotes)&&valid(validVotes)&&valid(ballotsCast)&&validVotes+invalidVotes===ballotsCast?overviewRate(validVotes,ballotsCast):null,
+ candidateCount:sum('candidateCount'),electedCount:sum('electedCount')};
+}
+
+const api={overviewCounties,overviewCountyKey,overviewHistoricalCounties,overviewStrictSum,overviewRate,overviewCombineMetrics,valid,party,offices,select,selectVillageDatasets,model,listModel,combine,margin,margins,marginMapStatus,marginDistrictKeys,matching,candidateRecords,listCandidateRecords,timelineRecords,evolutionLeader,evolutionMapStatus,marginBand,dots};
 if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.HistoryObservationCore=api;
 })(typeof window==='undefined'?globalThis:window);
