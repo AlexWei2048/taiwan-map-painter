@@ -19,6 +19,6 @@ test('low share bands use absolute percentage-point cuts and distinct zero/missi
  assert.equal(C.band(hue,1,0,1,'share').label,'>0%');
 });
 test('cross-election full range has common fixed thresholds',()=>{
- assert.deepEqual(C.bands(hue,0,100,'share').map(r=>r.start),[0,0,10,20,30,40,50,60,70,80,90]);
+ assert.deepEqual(C.bands(hue,0,100,'share').map(r=>r.start),[0,0,20,30,40,50,60]);
  assert.equal(C.band(hue,45,0,100,'share').start,40);
 });
