@@ -109793,17 +109793,17 @@
       "office": "township",
       "ballot": "regional",
       "expectedVillageCount": null,
-      "sourceUnits": 1815,
-      "individualVillages": 1808,
+      "sourceUnits": 1830,
+      "individualVillages": 1823,
       "combinedUnits": 7,
       "unresolvedUnits": 0,
-      "candidateVoteCells": 4510,
-      "referenceMatched": 1807,
+      "candidateVoteCells": 4549,
+      "referenceMatched": 1822,
       "exactBoundaryCount": 0,
       "independentVerified": 0,
       "crossYearComparable": 0,
-      "officialVillageCodeMissing": 1815,
-      "explicitStationMappings": 3143,
+      "officialVillageCodeMissing": 1830,
+      "explicitStationMappings": 3158,
       "counties": [
         {
           "county": "新北市",
@@ -112030,6 +112030,63 @@
               "combinedReferenceUnits": [
                 "2026-11-28:township:09007:09007040:東引鄉:中柳村、樂華村"
               ]
+            }
+          ]
+        },
+        {
+          "county": "高雄市",
+          "countyCode": "64000",
+          "geometryVersion": "nlsc-2026-11-26",
+          "geometryDate": "2026-11-26",
+          "geometryStatus": "current_reference",
+          "towns": [
+            {
+              "townCode": "source:2026-mayor:64000:茂林區",
+              "town": "茂林区",
+              "sourceUnits": 3,
+              "individualVillages": 3,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 3,
+              "officialVillageCodeMissing": 3,
+              "explicitStationMappings": 3,
+              "candidateVoteCells": 3,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "source:2026-mayor:64000:桃源區",
+              "town": "桃源区",
+              "sourceUnits": 8,
+              "individualVillages": 8,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 8,
+              "officialVillageCodeMissing": 8,
+              "explicitStationMappings": 8,
+              "candidateVoteCells": 32,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "source:2026-mayor:64000:那瑪夏區",
+              "town": "那玛夏区",
+              "sourceUnits": 4,
+              "individualVillages": 4,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 4,
+              "officialVillageCodeMissing": 4,
+              "explicitStationMappings": 4,
+              "candidateVoteCells": 4,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
             }
           ]
         }
@@ -133917,9 +133974,189 @@
             "historical_geometry"
           ],
           "reason": "original combined statistics preserved without allocation"
+        },
+        {
+          "county": "高雄市",
+          "town": "茂林区",
+          "unitId": "2026-11-28:township:64000:64000360:茂林區:多納里",
+          "name": "多纳里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "高雄市",
+          "town": "茂林区",
+          "unitId": "2026-11-28:township:64000:64000360:茂林區:茂林里",
+          "name": "茂林里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "高雄市",
+          "town": "茂林区",
+          "unitId": "2026-11-28:township:64000:64000360:茂林區:萬山里",
+          "name": "万山里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "高雄市",
+          "town": "桃源区",
+          "unitId": "2026-11-28:township:64000:64000370:桃源區:勤和里",
+          "name": "勤和里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "高雄市",
+          "town": "桃源区",
+          "unitId": "2026-11-28:township:64000:64000370:桃源區:寶山里",
+          "name": "宝山里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "高雄市",
+          "town": "桃源区",
+          "unitId": "2026-11-28:township:64000:64000370:桃源區:建山里",
+          "name": "建山里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "高雄市",
+          "town": "桃源区",
+          "unitId": "2026-11-28:township:64000:64000370:桃源區:復興里",
+          "name": "复兴里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "高雄市",
+          "town": "桃源区",
+          "unitId": "2026-11-28:township:64000:64000370:桃源區:拉芙蘭里",
+          "name": "拉芙兰里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "高雄市",
+          "town": "桃源区",
+          "unitId": "2026-11-28:township:64000:64000370:桃源區:桃源里",
+          "name": "桃源里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "高雄市",
+          "town": "桃源区",
+          "unitId": "2026-11-28:township:64000:64000370:桃源區:梅山里",
+          "name": "梅山里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "高雄市",
+          "town": "桃源区",
+          "unitId": "2026-11-28:township:64000:64000370:桃源區:高中里",
+          "name": "高中里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "高雄市",
+          "town": "那玛夏区",
+          "unitId": "2026-11-28:township:64000:64000380:那瑪夏區:南沙魯里",
+          "name": "南沙鲁里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "高雄市",
+          "town": "那玛夏区",
+          "unitId": "2026-11-28:township:64000:64000380:那瑪夏區:瑪星哈蘭里",
+          "name": "玛星哈兰里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "高雄市",
+          "town": "那玛夏区",
+          "unitId": "2026-11-28:township:64000:64000380:那瑪夏區:瑪雅里",
+          "name": "玛雅里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "高雄市",
+          "town": "那玛夏区",
+          "unitId": "2026-11-28:township:64000:64000380:那瑪夏區:達卡努瓦里",
+          "name": "达卡努瓦里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
         }
       ],
-      "referenceMatchRate": 0.9955922865013774,
+      "referenceMatchRate": 0.9956284153005465,
       "boundaryCompleteness": null,
       "dataCompleteness": null,
       "independentStatus": "source_and_parent_reconciled; independent review pending"
@@ -216964,23 +217201,23 @@
   "summary": {
     "regular": {
       "na": 355,
-      "missing": 1065,
+      "missing": 1064,
       "partial_verified": 144,
-      "partial": 86,
+      "partial": 87,
       "unknown": 9
     },
     "byElection": {
       "missing": 175
     },
-    "parentChecks": 39190,
-    "mappedStations": 166335,
-    "referenceMatches": 73238,
+    "parentChecks": 39208,
+    "mappedStations": 166350,
+    "referenceMatches": 73253,
     "combinedReferences": 126,
-    "officialCodesMissing": 10326,
+    "officialCodesMissing": 10341,
     "combined": 481,
     "unresolved": 1601,
     "noticeStations": 233,
-    "storedScopes": 228,
+    "storedScopes": 229,
     "errors": 0
   }
 }
