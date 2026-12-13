@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
-  "release": "release/20261213-regional-village-dropdowns",
-  "base": "821349e0e3c3ae17e5bd9597dc4f14292eab5137",
-  "stagedCandidate": "6cfd579277fddf4a7d961c0231588eb74cd4b9d6",
+  "release": "release/20261213-core-scope-corrections",
+  "base": "55db23dfcc157d0aadc96cffaa12857c1083e074",
+  "stagedCandidate": "7fc46b12aa817b71d830f60b28fb94c985444027",
   "acceptedCandidates": [
     {
-      "pr": 872,
-      "head": "d6214ce62991921fee1b64c5f5bff05b178d41de",
-      "state": "source_replay_previously_verified_shard_checks_repeated_combined_audit_pending"
-    },
-    {
-      "pr": 876,
-      "head": "7223b72d2aaccf0718cd3247a0a9bfe26f5930ba",
-      "state": "reviewed_ordering_fix_shared_cache_conflicts_resolved"
+      "pr": 891,
+      "head": "7fc46b12aa817b71d830f60b28fb94c985444027",
+      "state": "field_level_reviewed_pending_specialized_tests_and_unified_audit",
+      "researchPRs": [
+        637,
+        636,
+        867
+      ]
     }
   ],
   "applyTainanGenderCorrection": false,
-  "purpose": "Integrate two 2026 regional council shards and historical dropdown ordering; preserve #875 party-only legend, rebuild regular/by-election/village audits and derived caches before full CI.",
+  "purpose": "整合1998新竹县议员现任字段、2006乌丘重行选举公告异文、2026台中工学里两所四条分票种辖邻更正；保留所有原票数、统计和边界状态；重新生成独立审计与派生缓存。",
   "preparationRevision": 1
 }
