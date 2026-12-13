@@ -1,0 +1,2030 @@
+{
+  "metrics": {
+    "stationBallotRecords": 992,
+    "positiveStationBallotRecords": 485,
+    "zeroElectorateRows": 507,
+    "candidateVoteCells": 939,
+    "fourStatisticsCells": 3968,
+    "unknownPositiveStations": 16,
+    "unknownValidVotes": 613,
+    "individualUnits": 332,
+    "groupedUnits": 49,
+    "partialIndividualUnits": 107,
+    "groupedValidVotes": 163,
+    "pairedTransfers": 63,
+    "parentDifferences": 0
+  },
+  "districts": [
+    {
+      "contestId": "council:10008:06",
+      "statistics": {
+        "registered_voters": 1529,
+        "ballots_cast": 1007,
+        "valid_votes": 958,
+        "invalid_votes": 49
+      },
+      "candidateRaw": {
+        "1": {
+          "name": "江秉翰",
+          "mark": "",
+          "gender": "男",
+          "votes": 458,
+          "party": "無黨籍及未經政黨推薦"
+        },
+        "2": {
+          "name": "石慶龍 Rungquan‧Lhkatafatu",
+          "mark": "◎",
+          "gender": "男",
+          "votes": 500,
+          "party": "無黨籍及未經政黨推薦"
+        }
+      },
+      "candidatePage": "T2_10008060000000000.html",
+      "checks": [
+        {
+          "town": "南投市",
+          "townCecId": "010",
+          "statistics": {
+            "registered_voters": 192,
+            "ballots_cast": 125,
+            "valid_votes": 122,
+            "invalid_votes": 3
+          },
+          "candidateVotes": {
+            "council:10008:06:002": 71,
+            "council:10008:06:001": 51
+          },
+          "statsPage": "ST_10008060100000000.html",
+          "votesPage": "T2_10008060100000000.html",
+          "stationRecords": 85,
+          "scopeUnresolvedPositive": 0
+        },
+        {
+          "town": "埔里鎮",
+          "townCecId": "020",
+          "statistics": {
+            "registered_voters": 238,
+            "ballots_cast": 146,
+            "valid_votes": 138,
+            "invalid_votes": 8
+          },
+          "candidateVotes": {
+            "council:10008:06:002": 55,
+            "council:10008:06:001": 83
+          },
+          "statsPage": "ST_10008060200000000.html",
+          "votesPage": "T2_10008060200000000.html",
+          "stationRecords": 70,
+          "scopeUnresolvedPositive": 0
+        },
+        {
+          "town": "草屯鎮",
+          "townCecId": "030",
+          "statistics": {
+            "registered_voters": 213,
+            "ballots_cast": 125,
+            "valid_votes": 118,
+            "invalid_votes": 7
+          },
+          "candidateVotes": {
+            "council:10008:06:002": 79,
+            "council:10008:06:001": 39
+          },
+          "statsPage": "ST_10008060300000000.html",
+          "votesPage": "T2_10008060300000000.html",
+          "stationRecords": 80,
+          "scopeUnresolvedPositive": 1
+        },
+        {
+          "town": "竹山鎮",
+          "townCecId": "040",
+          "statistics": {
+            "registered_voters": 103,
+            "ballots_cast": 63,
+            "valid_votes": 56,
+            "invalid_votes": 7
+          },
+          "candidateVotes": {
+            "council:10008:06:002": 35,
+            "council:10008:06:001": 21
+          },
+          "statsPage": "ST_10008060400000000.html",
+          "votesPage": "T2_10008060400000000.html",
+          "stationRecords": 51,
+          "scopeUnresolvedPositive": 2
+        },
+        {
+          "town": "集集鎮",
+          "townCecId": "050",
+          "statistics": {
+            "registered_voters": 18,
+            "ballots_cast": 13,
+            "valid_votes": 13,
+            "invalid_votes": 0
+          },
+          "candidateVotes": {
+            "council:10008:06:002": 11,
+            "council:10008:06:001": 2
+          },
+          "statsPage": "ST_10008060500000000.html",
+          "votesPage": "T2_10008060500000000.html",
+          "stationRecords": 14,
+          "scopeUnresolvedPositive": 0
+        },
+        {
+          "town": "名間鄉",
+          "townCecId": "060",
+          "statistics": {
+            "registered_voters": 63,
+            "ballots_cast": 40,
+            "valid_votes": 39,
+            "invalid_votes": 1
+          },
+          "candidateVotes": {
+            "council:10008:06:002": 26,
+            "council:10008:06:001": 13
+          },
+          "statsPage": "ST_10008060600000000.html",
+          "votesPage": "T2_10008060600000000.html",
+          "stationRecords": 37,
+          "scopeUnresolvedPositive": 0
+        },
+        {
+          "town": "鹿谷鄉",
+          "townCecId": "070",
+          "statistics": {
+            "registered_voters": 16,
+            "ballots_cast": 10,
+            "valid_votes": 9,
+            "invalid_votes": 1
+          },
+          "candidateVotes": {
+            "council:10008:06:002": 5,
+            "council:10008:06:001": 4
+          },
+          "statsPage": "ST_10008060700000000.html",
+          "votesPage": "T2_10008060700000000.html",
+          "stationRecords": 21,
+          "scopeUnresolvedPositive": 0
+        },
+        {
+          "town": "中寮鄉",
+          "townCecId": "080",
+          "statistics": {
+            "registered_voters": 18,
+            "ballots_cast": 10,
+            "valid_votes": 10,
+            "invalid_votes": 0
+          },
+          "candidateVotes": {
+            "council:10008:06:002": 8,
+            "council:10008:06:001": 2
+          },
+          "statsPage": "ST_10008060800000000.html",
+          "votesPage": "T2_10008060800000000.html",
+          "stationRecords": 24,
+          "scopeUnresolvedPositive": 0
+        },
+        {
+          "town": "魚池鄉",
+          "townCecId": "090",
+          "statistics": {
+            "registered_voters": 325,
+            "ballots_cast": 260,
+            "valid_votes": 251,
+            "invalid_votes": 9
+          },
+          "candidateVotes": {
+            "council:10008:06:002": 85,
+            "council:10008:06:001": 166
+          },
+          "statsPage": "ST_10008060900000000.html",
+          "votesPage": "T2_10008060900000000.html",
+          "stationRecords": 26,
+          "scopeUnresolvedPositive": 0
+        },
+        {
+          "town": "國姓鄉",
+          "townCecId": "100",
+          "statistics": {
+            "registered_voters": 20,
+            "ballots_cast": 7,
+            "valid_votes": 6,
+            "invalid_votes": 1
+          },
+          "candidateVotes": {
+            "council:10008:06:002": 5,
+            "council:10008:06:001": 1
+          },
+          "statsPage": "ST_10008061000000000.html",
+          "votesPage": "T2_10008061000000000.html",
+          "stationRecords": 20,
+          "scopeUnresolvedPositive": 0
+        },
+        {
+          "town": "水里鄉",
+          "townCecId": "110",
+          "statistics": {
+            "registered_voters": 79,
+            "ballots_cast": 49,
+            "valid_votes": 49,
+            "invalid_votes": 0
+          },
+          "candidateVotes": {
+            "council:10008:06:002": 29,
+            "council:10008:06:001": 20
+          },
+          "statsPage": "ST_10008061100000000.html",
+          "votesPage": "T2_10008061100000000.html",
+          "stationRecords": 22,
+          "scopeUnresolvedPositive": 0
+        },
+        {
+          "town": "信義鄉",
+          "townCecId": "120",
+          "statistics": {
+            "registered_voters": 94,
+            "ballots_cast": 62,
+            "valid_votes": 58,
+            "invalid_votes": 4
+          },
+          "candidateVotes": {
+            "council:10008:06:002": 21,
+            "council:10008:06:001": 37
+          },
+          "statsPage": "ST_10008061200000000.html",
+          "votesPage": "T2_10008061200000000.html",
+          "stationRecords": 22,
+          "scopeUnresolvedPositive": 1
+        },
+        {
+          "town": "仁愛鄉",
+          "townCecId": "130",
+          "statistics": {
+            "registered_voters": 150,
+            "ballots_cast": 97,
+            "valid_votes": 89,
+            "invalid_votes": 8
+          },
+          "candidateVotes": {
+            "council:10008:06:002": 28,
+            "council:10008:06:001": 61
+          },
+          "statsPage": "ST_10008061300000000.html",
+          "votesPage": "T2_10008061300000000.html",
+          "stationRecords": 24,
+          "scopeUnresolvedPositive": 0
+        }
+      ]
+    },
+    {
+      "contestId": "council:10008:07",
+      "statistics": {
+        "registered_voters": 8048,
+        "ballots_cast": 5759,
+        "valid_votes": 5584,
+        "invalid_votes": 175
+      },
+      "candidateRaw": {
+        "1": {
+          "name": "全文才 Balan‧Soqluman",
+          "mark": "◎",
+          "gender": "男",
+          "votes": 2474,
+          "party": "中國國民黨"
+        },
+        "2": {
+          "name": "王榮儀",
+          "mark": "",
+          "gender": "男",
+          "votes": 2017,
+          "party": "無黨籍及未經政黨推薦"
+        },
+        "3": {
+          "name": "田東憲",
+          "mark": "",
+          "gender": "男",
+          "votes": 1093,
+          "party": "無黨籍及未經政黨推薦"
+        }
+      },
+      "candidatePage": "T3_10008070000000000.html",
+      "checks": [
+        {
+          "town": "南投市",
+          "townCecId": "010",
+          "statistics": {
+            "registered_voters": 495,
+            "ballots_cast": 252,
+            "valid_votes": 244,
+            "invalid_votes": 8
+          },
+          "candidateVotes": {
+            "council:10008:07:001": 129,
+            "council:10008:07:002": 70,
+            "council:10008:07:003": 45
+          },
+          "statsPage": "ST_10008070100000000.html",
+          "votesPage": "T3_10008070100000000.html",
+          "stationRecords": 85,
+          "scopeUnresolvedPositive": 0
+        },
+        {
+          "town": "竹山鎮",
+          "townCecId": "040",
+          "statistics": {
+            "registered_voters": 149,
+            "ballots_cast": 76,
+            "valid_votes": 65,
+            "invalid_votes": 11
+          },
+          "candidateVotes": {
+            "council:10008:07:001": 36,
+            "council:10008:07:002": 19,
+            "council:10008:07:003": 10
+          },
+          "statsPage": "ST_10008070400000000.html",
+          "votesPage": "T3_10008070400000000.html",
+          "stationRecords": 51,
+          "scopeUnresolvedPositive": 1
+        },
+        {
+          "town": "集集鎮",
+          "townCecId": "050",
+          "statistics": {
+            "registered_voters": 73,
+            "ballots_cast": 45,
+            "valid_votes": 43,
+            "invalid_votes": 2
+          },
+          "candidateVotes": {
+            "council:10008:07:001": 24,
+            "council:10008:07:002": 11,
+            "council:10008:07:003": 8
+          },
+          "statsPage": "ST_10008070500000000.html",
+          "votesPage": "T3_10008070500000000.html",
+          "stationRecords": 14,
+          "scopeUnresolvedPositive": 0
+        },
+        {
+          "town": "名間鄉",
+          "townCecId": "060",
+          "statistics": {
+            "registered_voters": 91,
+            "ballots_cast": 55,
+            "valid_votes": 53,
+            "invalid_votes": 2
+          },
+          "candidateVotes": {
+            "council:10008:07:001": 23,
+            "council:10008:07:002": 18,
+            "council:10008:07:003": 12
+          },
+          "statsPage": "ST_10008070600000000.html",
+          "votesPage": "T3_10008070600000000.html",
+          "stationRecords": 37,
+          "scopeUnresolvedPositive": 5
+        },
+        {
+          "town": "鹿谷鄉",
+          "townCecId": "070",
+          "statistics": {
+            "registered_voters": 40,
+            "ballots_cast": 23,
+            "valid_votes": 23,
+            "invalid_votes": 0
+          },
+          "candidateVotes": {
+            "council:10008:07:001": 14,
+            "council:10008:07:002": 5,
+            "council:10008:07:003": 4
+          },
+          "statsPage": "ST_10008070700000000.html",
+          "votesPage": "T3_10008070700000000.html",
+          "stationRecords": 21,
+          "scopeUnresolvedPositive": 0
+        },
+        {
+          "town": "水里鄉",
+          "townCecId": "110",
+          "statistics": {
+            "registered_voters": 228,
+            "ballots_cast": 135,
+            "valid_votes": 123,
+            "invalid_votes": 12
+          },
+          "candidateVotes": {
+            "council:10008:07:001": 67,
+            "council:10008:07:002": 27,
+            "council:10008:07:003": 29
+          },
+          "statsPage": "ST_10008071100000000.html",
+          "votesPage": "T3_10008071100000000.html",
+          "stationRecords": 22,
+          "scopeUnresolvedPositive": 0
+        },
+        {
+          "town": "信義鄉",
+          "townCecId": "120",
+          "statistics": {
+            "registered_voters": 6972,
+            "ballots_cast": 5173,
+            "valid_votes": 5033,
+            "invalid_votes": 140
+          },
+          "candidateVotes": {
+            "council:10008:07:001": 2181,
+            "council:10008:07:002": 1867,
+            "council:10008:07:003": 985
+          },
+          "statsPage": "ST_10008071200000000.html",
+          "votesPage": "T3_10008071200000000.html",
+          "stationRecords": 22,
+          "scopeUnresolvedPositive": 3
+        }
+      ]
+    },
+    {
+      "contestId": "council:10008:08",
+      "statistics": {
+        "registered_voters": 12728,
+        "ballots_cast": 8860,
+        "valid_votes": 8212,
+        "invalid_votes": 648
+      },
+      "candidateRaw": {
+        "1": {
+          "name": "林庭秝 Ali Walis",
+          "mark": "◎",
+          "gender": "女",
+          "votes": 8212,
+          "party": "中國國民黨"
+        }
+      },
+      "candidatePage": "T3_10008080000000000.html",
+      "checks": [
+        {
+          "town": "埔里鎮",
+          "townCecId": "020",
+          "statistics": {
+            "registered_voters": 2478,
+            "ballots_cast": 1243,
+            "valid_votes": 1143,
+            "invalid_votes": 100
+          },
+          "candidateVotes": {
+            "council:10008:08:001": 1143
+          },
+          "statsPage": "ST_10008080200000000.html",
+          "votesPage": "T3_10008080200000000.html",
+          "stationRecords": 70,
+          "scopeUnresolvedPositive": 0
+        },
+        {
+          "town": "草屯鎮",
+          "townCecId": "030",
+          "statistics": {
+            "registered_voters": 304,
+            "ballots_cast": 161,
+            "valid_votes": 148,
+            "invalid_votes": 13
+          },
+          "candidateVotes": {
+            "council:10008:08:001": 148
+          },
+          "statsPage": "ST_10008080300000000.html",
+          "votesPage": "T3_10008080300000000.html",
+          "stationRecords": 80,
+          "scopeUnresolvedPositive": 0
+        },
+        {
+          "town": "中寮鄉",
+          "townCecId": "080",
+          "statistics": {
+            "registered_voters": 54,
+            "ballots_cast": 37,
+            "valid_votes": 36,
+            "invalid_votes": 1
+          },
+          "candidateVotes": {
+            "council:10008:08:001": 36
+          },
+          "statsPage": "ST_10008080800000000.html",
+          "votesPage": "T3_10008080800000000.html",
+          "stationRecords": 24,
+          "scopeUnresolvedPositive": 1
+        },
+        {
+          "town": "魚池鄉",
+          "townCecId": "090",
+          "statistics": {
+            "registered_voters": 111,
+            "ballots_cast": 60,
+            "valid_votes": 55,
+            "invalid_votes": 5
+          },
+          "candidateVotes": {
+            "council:10008:08:001": 55
+          },
+          "statsPage": "ST_10008080900000000.html",
+          "votesPage": "T3_10008080900000000.html",
+          "stationRecords": 26,
+          "scopeUnresolvedPositive": 2
+        },
+        {
+          "town": "國姓鄉",
+          "townCecId": "100",
+          "statistics": {
+            "registered_voters": 68,
+            "ballots_cast": 39,
+            "valid_votes": 38,
+            "invalid_votes": 1
+          },
+          "candidateVotes": {
+            "council:10008:08:001": 38
+          },
+          "statsPage": "ST_10008081000000000.html",
+          "votesPage": "T3_10008081000000000.html",
+          "stationRecords": 20,
+          "scopeUnresolvedPositive": 0
+        },
+        {
+          "town": "仁愛鄉",
+          "townCecId": "130",
+          "statistics": {
+            "registered_voters": 9713,
+            "ballots_cast": 7320,
+            "valid_votes": 6792,
+            "invalid_votes": 528
+          },
+          "candidateVotes": {
+            "council:10008:08:001": 6792
+          },
+          "statsPage": "ST_10008081300000000.html",
+          "votesPage": "T3_10008081300000000.html",
+          "stationRecords": 24,
+          "scopeUnresolvedPositive": 0
+        }
+      ]
+    }
+  ],
+  "parentDifferences": [],
+  "transfers": [
+    {
+      "contestId": "council:10008:06",
+      "from": {
+        "townCecId": "030",
+        "villageCecId": "015",
+        "village": "石川里",
+        "status": "excluded_original_location",
+        "scopeTextRaw": "石川里3鄰（不含平地原住民議員）",
+        "neighborRaw": "石川里3鄰（不含平地原住民議員）",
+        "sourceFile": "0310008.json",
+        "station": "0054"
+      },
+      "to": {
+        "townCecId": "030",
+        "villageCecId": "015",
+        "village": "石川里",
+        "status": "included_transferred",
+        "scopeTextRaw": "<span style=\"color:#E8710A\">石川里平地原住民議員異動至本所</span>",
+        "neighborRaw": "<span style=\"color:#E8710A\">石川里平地原住民議員異動至本所</span>",
+        "sourceFile": "0310008.json",
+        "station": "0053"
+      }
+    },
+    {
+      "contestId": "council:10008:06",
+      "from": {
+        "townCecId": "100",
+        "villageCecId": "003",
+        "village": "大旗村",
+        "status": "excluded_original_location",
+        "scopeTextRaw": "大旗村（不含平地原住民議員）",
+        "neighborRaw": "大旗村（不含平地原住民議員）",
+        "sourceFile": "0310008.json",
+        "station": "0085"
+      },
+      "to": {
+        "townCecId": "100",
+        "villageCecId": "003",
+        "village": "大旗村",
+        "status": "included_transferred",
+        "scopeTextRaw": "<span style=\"color:#E8710A\">大旗村平地原住民議員異動至本所</span>",
+        "neighborRaw": "<span style=\"color:#E8710A\">大旗村平地原住民議員異動至本所</span>",
+        "sourceFile": "0310008.json",
+        "station": "0081"
+      }
+    },
+    {
+      "contestId": "council:10008:06",
+      "from": {
+        "townCecId": "100",
+        "villageCecId": "007",
+        "village": "福龜村",
+        "status": "excluded_original_location",
+        "scopeTextRaw": "福龜村11-18鄰（不含平地原住民議員）",
+        "neighborRaw": "福龜村11-18鄰（不含平地原住民議員）",
+        "sourceFile": "0310008.json",
+        "station": "0093"
+      },
+      "to": {
+        "townCecId": "100",
+        "villageCecId": "007",
+        "village": "福龜村",
+        "status": "included_transferred",
+        "scopeTextRaw": "<span style=\"color:#E8710A\">福龜村平地原住民議員異動至本所</span>",
+        "neighborRaw": "<span style=\"color:#E8710A\">福龜村平地原住民議員異動至本所</span>",
+        "sourceFile": "0310008.json",
+        "station": "0094"
+      }
+    },
+    {
+      "contestId": "council:10008:06",
+      "from": {
+        "townCecId": "100",
+        "villageCecId": "009",
+        "village": "柑林村",
+        "status": "excluded_original_location",
+        "scopeTextRaw": "柑林村（不含平地原住民議員）",
+        "neighborRaw": "柑林村（不含平地原住民議員）",
+        "sourceFile": "0310008.json",
+        "station": "0095"
+      },
+      "to": {
+        "townCecId": "100",
+        "villageCecId": "009",
+        "village": "柑林村",
+        "status": "included_transferred",
+        "scopeTextRaw": "<span style=\"color:#E8710A\">柑林村、南港村平地原住民議員異動至本所</span>",
+        "neighborRaw": "<span style=\"color:#E8710A\">柑林村、南港村平地原住民議員異動至本所</span>",
+        "sourceFile": "0310008.json",
+        "station": "0098"
+      }
+    },
+    {
+      "contestId": "council:10008:06",
+      "from": {
+        "townCecId": "100",
+        "villageCecId": "011",
+        "village": "南港村",
+        "status": "excluded_original_location",
+        "scopeTextRaw": "南港村1-10鄰（不含平地原住民議員）",
+        "neighborRaw": "南港村1-10鄰（不含平地原住民議員）",
+        "sourceFile": "0310008.json",
+        "station": "0099"
+      },
+      "to": {
+        "townCecId": "100",
+        "villageCecId": "011",
+        "village": "南港村",
+        "status": "included_transferred",
+        "scopeTextRaw": "<span style=\"color:#E8710A\">柑林村、南港村平地原住民議員異動至本所</span>",
+        "neighborRaw": "<span style=\"color:#E8710A\">柑林村、南港村平地原住民議員異動至本所</span>",
+        "sourceFile": "0310008.json",
+        "station": "0098"
+      }
+    },
+    {
+      "contestId": "council:10008:06",
+      "from": {
+        "townCecId": "020",
+        "villageCecId": "002",
+        "village": "南門里",
+        "status": "excluded_original_location",
+        "scopeTextRaw": "南門里7鄰（不含平地原住民議員）",
+        "neighborRaw": "南門里7鄰（不含平地原住民議員）",
+        "sourceFile": "0310008.json",
+        "station": "0123"
+      },
+      "to": {
+        "townCecId": "020",
+        "villageCecId": "002",
+        "village": "南門里",
+        "status": "included_transferred",
+        "scopeTextRaw": "<span style=\"color:#E8710A\">南門里平地原住民議員異動至本所</span>",
+        "neighborRaw": "<span style=\"color:#E8710A\">南門里平地原住民議員異動至本所</span>",
+        "sourceFile": "0310008.json",
+        "station": "0103"
+      }
+    },
+    {
+      "contestId": "council:10008:06",
+      "from": {
+        "townCecId": "020",
+        "villageCecId": "005",
+        "village": "同聲里",
+        "status": "excluded_original_location",
+        "scopeTextRaw": "同聲里11鄰（不含平地原住民議員）",
+        "neighborRaw": "同聲里11鄰（不含平地原住民議員）",
+        "sourceFile": "0310008.json",
+        "station": "0140"
+      },
+      "to": {
+        "townCecId": "020",
+        "villageCecId": "005",
+        "village": "同聲里",
+        "status": "included_transferred",
+        "scopeTextRaw": "<span style=\"color:#E8710A\">同聲里平地原住民議員異動至本所</span>",
+        "neighborRaw": "<span style=\"color:#E8710A\">同聲里平地原住民議員異動至本所</span>",
+        "sourceFile": "0310008.json",
+        "station": "0104"
+      }
+    },
+    {
+      "contestId": "council:10008:06",
+      "from": {
+        "townCecId": "020",
+        "villageCecId": "023",
+        "village": "廣成里",
+        "status": "excluded_original_location",
+        "scopeTextRaw": "廣成里2鄰（不含平地原住民議員）",
+        "neighborRaw": "廣成里2鄰（不含平地原住民議員）",
+        "sourceFile": "0310008.json",
+        "station": "0165"
+      },
+      "to": {
+        "townCecId": "020",
+        "villageCecId": "023",
+        "village": "廣成里",
+        "status": "included_transferred",
+        "scopeTextRaw": "<span style=\"color:#E8710A\">廣成里平地原住民議員異動至本所</span>",
+        "neighborRaw": "<span style=\"color:#E8710A\">廣成里平地原住民議員異動至本所</span>",
+        "sourceFile": "0310008.json",
+        "station": "0162"
+      }
+    },
+    {
+      "contestId": "council:10008:06",
+      "from": {
+        "townCecId": "020",
+        "villageCecId": "025",
+        "village": "福興里",
+        "status": "excluded_original_location",
+        "scopeTextRaw": "福興里6鄰（不含平地原住民議員）",
+        "neighborRaw": "福興里6鄰（不含平地原住民議員）",
+        "sourceFile": "0310008.json",
+        "station": "0167"
+      },
+      "to": {
+        "townCecId": "020",
+        "villageCecId": "025",
+        "village": "福興里",
+        "status": "included_transferred",
+        "scopeTextRaw": "<span style=\"color:#E8710A\">福興里平地原住民議員異動至本所</span>",
+        "neighborRaw": "<span style=\"color:#E8710A\">福興里平地原住民議員異動至本所</span>",
+        "sourceFile": "0310008.json",
+        "station": "0166"
+      }
+    },
+    {
+      "contestId": "council:10008:06",
+      "from": {
+        "townCecId": "130",
+        "villageCecId": "012",
+        "village": "精英村",
+        "status": "excluded_original_location",
+        "scopeTextRaw": "精英村1,2,3,5,6,7,8鄰（不含平地原住民議員）",
+        "neighborRaw": "精英村1,2,3,5,6,7,8鄰（不含平地原住民議員）",
+        "sourceFile": "0310008.json",
+        "station": "0178"
+      },
+      "to": {
+        "townCecId": "130",
+        "villageCecId": "012",
+        "village": "精英村",
+        "status": "included_transferred",
+        "scopeTextRaw": "<span style=\"color:#E8710A\">精英村平地原住民議員異動至本所</span>",
+        "neighborRaw": "<span style=\"color:#E8710A\">精英村平地原住民議員異動至本所</span>",
+        "sourceFile": "0310008.json",
+        "station": "0179"
+      }
+    },
+    {
+      "contestId": "council:10008:06",
+      "from": {
+        "townCecId": "130",
+        "villageCecId": "014",
+        "village": "榮興村",
+        "status": "excluded_original_location",
+        "scopeTextRaw": "榮興村2-4鄰（不含平地原住民議員）",
+        "neighborRaw": "榮興村2-4鄰（不含平地原住民議員）",
+        "sourceFile": "0310008.json",
+        "station": "0176"
+      },
+      "to": {
+        "townCecId": "130",
+        "villageCecId": "014",
+        "village": "榮興村",
+        "status": "included_transferred",
+        "scopeTextRaw": "<span style=\"color:#E8710A\">榮興村平地原住民議員異動至本所</span>",
+        "neighborRaw": "<span style=\"color:#E8710A\">榮興村平地原住民議員異動至本所</span>",
+        "sourceFile": "0310008.json",
+        "station": "0185"
+      }
+    },
+    {
+      "contestId": "council:10008:06",
+      "from": {
+        "townCecId": "080",
+        "villageCecId": "001",
+        "village": "廣興村",
+        "status": "excluded_original_location",
+        "scopeTextRaw": "廣興村11鄰（不含平地原住民議員）",
+        "neighborRaw": "廣興村11鄰（不含平地原住民議員）",
+        "sourceFile": "0310008.json",
+        "station": "0195"
+      },
+      "to": {
+        "townCecId": "080",
+        "villageCecId": "001",
+        "village": "廣興村",
+        "status": "included_transferred",
+        "scopeTextRaw": "<span style=\"color:#E8710A\">廣興村、和興村平地原住民議員異動至本所</span>",
+        "neighborRaw": "<span style=\"color:#E8710A\">廣興村、和興村平地原住民議員異動至本所</span>",
+        "sourceFile": "0310008.json",
+        "station": "0204"
+      }
+    },
+    {
+      "contestId": "council:10008:06",
+      "from": {
+        "townCecId": "080",
+        "villageCecId": "004",
+        "village": "和興村",
+        "status": "excluded_original_location",
+        "scopeTextRaw": "和興村5鄰（不含平地原住民議員）",
+        "neighborRaw": "和興村5鄰（不含平地原住民議員）",
+        "sourceFile": "0310008.json",
+        "station": "0202"
+      },
+      "to": {
+        "townCecId": "080",
+        "villageCecId": "004",
+        "village": "和興村",
+        "status": "included_transferred",
+        "scopeTextRaw": "<span style=\"color:#E8710A\">廣興村、和興村平地原住民議員異動至本所</span>",
+        "neighborRaw": "<span style=\"color:#E8710A\">廣興村、和興村平地原住民議員異動至本所</span>",
+        "sourceFile": "0310008.json",
+        "station": "0204"
+      }
+    },
+    {
+      "contestId": "council:10008:06",
+      "from": {
+        "townCecId": "080",
+        "villageCecId": "014",
+        "village": "龍岩村",
+        "status": "excluded_original_location",
+        "scopeTextRaw": "龍岩村1鄰（不含平地原住民議員）",
+        "neighborRaw": "龍岩村1鄰（不含平地原住民議員）",
+        "sourceFile": "0310008.json",
+        "station": "0216"
+      },
+      "to": {
+        "townCecId": "080",
+        "villageCecId": "014",
+        "village": "龍岩村",
+        "status": "included_transferred",
+        "scopeTextRaw": "<span style=\"color:#E8710A\">龍安村、龍岩村平地原住民議員異動至本所</span>",
+        "neighborRaw": "<span style=\"color:#E8710A\">龍安村、龍岩村平地原住民議員異動至本所</span>",
+        "sourceFile": "0310008.json",
+        "station": "0213"
+      }
+    },
+    {
+      "contestId": "council:10008:06",
+      "from": {
+        "townCecId": "080",
+        "villageCecId": "013",
+        "village": "龍安村",
+        "status": "excluded_original_location",
+        "scopeTextRaw": "龍安村11鄰（不含平地原住民議員）",
+        "neighborRaw": "龍安村11鄰（不含平地原住民議員）",
+        "sourceFile": "0310008.json",
+        "station": "0214"
+      },
+      "to": {
+        "townCecId": "080",
+        "villageCecId": "013",
+        "village": "龍安村",
+        "status": "included_transferred",
+        "scopeTextRaw": "<span style=\"color:#E8710A\">龍安村、龍岩村平地原住民議員異動至本所</span>",
+        "neighborRaw": "<span style=\"color:#E8710A\">龍安村、龍岩村平地原住民議員異動至本所</span>",
+        "sourceFile": "0310008.json",
+        "station": "0213"
+      }
+    },
+    {
+      "contestId": "council:10008:06",
+      "from": {
+        "townCecId": "010",
+        "villageCecId": "003",
+        "village": "三民里",
+        "status": "excluded_original_location",
+        "scopeTextRaw": "三民里8鄰（不含平地原住民議員）",
+        "neighborRaw": "三民里8鄰（不含平地原住民議員）",
+        "sourceFile": "0310008.json",
+        "station": "0248"
+      },
+      "to": {
+        "townCecId": "010",
+        "villageCecId": "003",
+        "village": "三民里",
+        "status": "included_transferred",
+        "scopeTextRaw": "<span style=\"color:#E8710A\">三民里平地原住民議員異動至本所</span>",
+        "neighborRaw": "<span style=\"color:#E8710A\">三民里平地原住民議員異動至本所</span>",
+        "sourceFile": "0310008.json",
+        "station": "0247"
+      }
+    },
+    {
+      "contestId": "council:10008:06",
+      "from": {
+        "townCecId": "010",
+        "villageCecId": "005",
+        "village": "南投里",
+        "status": "excluded_original_location",
+        "scopeTextRaw": "南投里1鄰（不含平地原住民議員）",
+        "neighborRaw": "南投里1鄰（不含平地原住民議員）",
+        "sourceFile": "0310008.json",
+        "station": "0250"
+      },
+      "to": {
+        "townCecId": "010",
+        "villageCecId": "005",
+        "village": "南投里",
+        "status": "included_transferred",
+        "scopeTextRaw": "<span style=\"color:#E8710A\">南投里平地原住民議員異動至本所</span>",
+        "neighborRaw": "<span style=\"color:#E8710A\">南投里平地原住民議員異動至本所</span>",
+        "sourceFile": "0310008.json",
+        "station": "0249"
+      }
+    },
+    {
+      "contestId": "council:10008:06",
+      "from": {
+        "townCecId": "010",
+        "villageCecId": "014",
+        "village": "千秋里",
+        "status": "excluded_original_location",
+        "scopeTextRaw": "千秋里2鄰（不含平地原住民議員）",
+        "neighborRaw": "千秋里2鄰（不含平地原住民議員）",
+        "sourceFile": "0310008.json",
+        "station": "0276"
+      },
+      "to": {
+        "townCecId": "010",
+        "villageCecId": "014",
+        "village": "千秋里",
+        "status": "included_transferred",
+        "scopeTextRaw": "<span style=\"color:#E8710A\">千秋里平地原住民議員異動至本所</span>",
+        "neighborRaw": "<span style=\"color:#E8710A\">千秋里平地原住民議員異動至本所</span>",
+        "sourceFile": "0310008.json",
+        "station": "0275"
+      }
+    },
+    {
+      "contestId": "council:10008:06",
+      "from": {
+        "townCecId": "010",
+        "villageCecId": "011",
+        "village": "東山里",
+        "status": "excluded_original_location",
+        "scopeTextRaw": "東山里1鄰（不含平地原住民議員）",
+        "neighborRaw": "東山里1鄰（不含平地原住民議員）",
+        "sourceFile": "0310008.json",
+        "station": "0280"
+      },
+      "to": {
+        "townCecId": "010",
+        "villageCecId": "011",
+        "village": "東山里",
+        "status": "included_transferred",
+        "scopeTextRaw": "<span style=\"color:#E8710A\">東山里平地原住民議員異動至本所</span>",
+        "neighborRaw": "<span style=\"color:#E8710A\">東山里平地原住民議員異動至本所</span>",
+        "sourceFile": "0310008.json",
+        "station": "0277"
+      }
+    },
+    {
+      "contestId": "council:10008:06",
+      "from": {
+        "townCecId": "010",
+        "villageCecId": "034",
+        "village": "光輝里",
+        "status": "excluded_original_location",
+        "scopeTextRaw": "光輝里9鄰（不含平地原住民議員）",
+        "neighborRaw": "光輝里9鄰（不含平地原住民議員）",
+        "sourceFile": "0310008.json",
+        "station": "0297"
+      },
+      "to": {
+        "townCecId": "010",
+        "villageCecId": "034",
+        "village": "光輝里",
+        "status": "included_transferred",
+        "scopeTextRaw": "<span style=\"color:#E8710A\">光輝里平地原住民議員異動至本所</span>",
+        "neighborRaw": "<span style=\"color:#E8710A\">光輝里平地原住民議員異動至本所</span>",
+        "sourceFile": "0310008.json",
+        "station": "0298"
+      }
+    },
+    {
+      "contestId": "council:10008:06",
+      "from": {
+        "townCecId": "060",
+        "villageCecId": "023",
+        "village": "仁和村",
+        "status": "excluded_original_location",
+        "scopeTextRaw": "仁和村（不含平地原住民議員）",
+        "neighborRaw": "仁和村（不含平地原住民議員）",
+        "sourceFile": "0310008.json",
+        "station": "0347"
+      },
+      "to": {
+        "townCecId": "060",
+        "villageCecId": "023",
+        "village": "仁和村",
+        "status": "included_transferred",
+        "scopeTextRaw": "<span style=\"color:#E8710A\">仁和村平地原住民議員異動至本所</span>",
+        "neighborRaw": "<span style=\"color:#E8710A\">仁和村平地原住民議員異動至本所</span>",
+        "sourceFile": "0310008.json",
+        "station": "0345"
+      }
+    },
+    {
+      "contestId": "council:10008:06",
+      "from": {
+        "townCecId": "060",
+        "villageCecId": "006",
+        "village": "新民村",
+        "status": "excluded_original_location",
+        "scopeTextRaw": "新民村（不含平地原住民議員）",
+        "neighborRaw": "新民村（不含平地原住民議員）",
+        "sourceFile": "0310008.json",
+        "station": "0339"
+      },
+      "to": {
+        "townCecId": "060",
+        "villageCecId": "006",
+        "village": "新民村",
+        "status": "included_transferred",
+        "scopeTextRaw": "<span style=\"color:#E8710A\">新民村平地原住民議員異動至本所</span>",
+        "neighborRaw": "<span style=\"color:#E8710A\">新民村平地原住民議員異動至本所</span>",
+        "sourceFile": "0310008.json",
+        "station": "0338"
+      }
+    },
+    {
+      "contestId": "council:10008:06",
+      "from": {
+        "townCecId": "060",
+        "villageCecId": "005",
+        "village": "炭寮村",
+        "status": "excluded_original_location",
+        "scopeTextRaw": "炭寮村（不含平地原住民議員）",
+        "neighborRaw": "炭寮村（不含平地原住民議員）",
+        "sourceFile": "0310008.json",
+        "station": "0340"
+      },
+      "to": {
+        "townCecId": "060",
+        "villageCecId": "005",
+        "village": "炭寮村",
+        "status": "included_transferred",
+        "scopeTextRaw": "<span style=\"color:#E8710A\">炭寮村平地原住民議員異動至本所</span>",
+        "neighborRaw": "<span style=\"color:#E8710A\">炭寮村平地原住民議員異動至本所</span>",
+        "sourceFile": "0310008.json",
+        "station": "0344"
+      }
+    },
+    {
+      "contestId": "council:10008:06",
+      "from": {
+        "townCecId": "060",
+        "villageCecId": "012",
+        "village": "廍下村",
+        "status": "excluded_original_location",
+        "scopeTextRaw": "廍下村（不含平地原住民議員）",
+        "neighborRaw": "廍下村（不含平地原住民議員）",
+        "sourceFile": "0310008.json",
+        "station": "0353"
+      },
+      "to": {
+        "townCecId": "060",
+        "villageCecId": "012",
+        "village": "廍下村",
+        "status": "included_transferred",
+        "scopeTextRaw": "<span style=\"color:#E8710A\">廍下村平地原住民議員異動至本所</span>",
+        "neighborRaw": "<span style=\"color:#E8710A\">廍下村平地原住民議員異動至本所</span>",
+        "sourceFile": "0310008.json",
+        "station": "0349"
+      }
+    },
+    {
+      "contestId": "council:10008:06",
+      "from": {
+        "townCecId": "050",
+        "villageCecId": "005",
+        "village": "隘寮里",
+        "status": "excluded_original_location",
+        "scopeTextRaw": "隘寮里1鄰（不含平地原住民議員）",
+        "neighborRaw": "隘寮里1鄰（不含平地原住民議員）",
+        "sourceFile": "0310008.json",
+        "station": "0372"
+      },
+      "to": {
+        "townCecId": "050",
+        "villageCecId": "005",
+        "village": "隘寮里",
+        "status": "included_transferred",
+        "scopeTextRaw": "<span style=\"color:#E8710A\">隘寮里平地原住民議員異動至本所</span>",
+        "neighborRaw": "<span style=\"color:#E8710A\">隘寮里平地原住民議員異動至本所</span>",
+        "sourceFile": "0310008.json",
+        "station": "0370"
+      }
+    },
+    {
+      "contestId": "council:10008:06",
+      "from": {
+        "townCecId": "050",
+        "villageCecId": "010",
+        "village": "富山里",
+        "status": "excluded_original_location",
+        "scopeTextRaw": "富山里6鄰（不含平地原住民議員）",
+        "neighborRaw": "富山里6鄰（不含平地原住民議員）",
+        "sourceFile": "0310008.json",
+        "station": "0380"
+      },
+      "to": {
+        "townCecId": "050",
+        "villageCecId": "010",
+        "village": "富山里",
+        "status": "included_transferred",
+        "scopeTextRaw": "<span style=\"color:#E8710A\">富山里平地原住民議員異動至本所</span>",
+        "neighborRaw": "<span style=\"color:#E8710A\">富山里平地原住民議員異動至本所</span>",
+        "sourceFile": "0310008.json",
+        "station": "0377"
+      }
+    },
+    {
+      "contestId": "council:10008:06",
+      "from": {
+        "townCecId": "040",
+        "villageCecId": "001",
+        "village": "竹山里",
+        "status": "excluded_original_location",
+        "scopeTextRaw": "竹山里6鄰（不含平地原住民議員）",
+        "neighborRaw": "竹山里6鄰（不含平地原住民議員）",
+        "sourceFile": "0310008.json",
+        "station": "0381"
+      },
+      "to": {
+        "townCecId": "040",
+        "villageCecId": "001",
+        "village": "竹山里",
+        "status": "included_transferred",
+        "scopeTextRaw": "<span style=\"color:#E8710A\">竹山里、中崎里、秀林里平地原住民議員異動至本所</span>",
+        "neighborRaw": "<span style=\"color:#E8710A\">竹山里、中崎里、秀林里平地原住民議員異動至本所</span>",
+        "sourceFile": "0310008.json",
+        "station": "0384"
+      }
+    },
+    {
+      "contestId": "council:10008:06",
+      "from": {
+        "townCecId": "040",
+        "villageCecId": "026",
+        "village": "秀林里",
+        "status": "excluded_original_location",
+        "scopeTextRaw": "秀林里11鄰（不含平地原住民議員）",
+        "neighborRaw": "秀林里11鄰（不含平地原住民議員）",
+        "sourceFile": "0310008.json",
+        "station": "0402"
+      },
+      "to": {
+        "townCecId": "040",
+        "villageCecId": "026",
+        "village": "秀林里",
+        "status": "included_transferred",
+        "scopeTextRaw": "<span style=\"color:#E8710A\">竹山里、中崎里、秀林里平地原住民議員異動至本所</span>",
+        "neighborRaw": "<span style=\"color:#E8710A\">竹山里、中崎里、秀林里平地原住民議員異動至本所</span>",
+        "sourceFile": "0310008.json",
+        "station": "0384"
+      }
+    },
+    {
+      "contestId": "council:10008:06",
+      "from": {
+        "townCecId": "040",
+        "villageCecId": "009",
+        "village": "中崎里",
+        "status": "excluded_original_location",
+        "scopeTextRaw": "中崎里1鄰（不含平地原住民議員）",
+        "neighborRaw": "中崎里1鄰（不含平地原住民議員）",
+        "sourceFile": "0310008.json",
+        "station": "0400"
+      },
+      "to": {
+        "townCecId": "040",
+        "villageCecId": "009",
+        "village": "中崎里",
+        "status": "included_transferred",
+        "scopeTextRaw": "<span style=\"color:#E8710A\">竹山里、中崎里、秀林里平地原住民議員異動至本所</span>",
+        "neighborRaw": "<span style=\"color:#E8710A\">竹山里、中崎里、秀林里平地原住民議員異動至本所</span>",
+        "sourceFile": "0310008.json",
+        "station": "0384"
+      }
+    },
+    {
+      "contestId": "council:10008:06",
+      "from": {
+        "townCecId": "040",
+        "villageCecId": "018",
+        "village": "富州里",
+        "status": "excluded_original_location",
+        "scopeTextRaw": "富州里1鄰（不含平地原住民議員）",
+        "neighborRaw": "富州里1鄰（不含平地原住民議員）",
+        "sourceFile": "0310008.json",
+        "station": "0422"
+      },
+      "to": {
+        "townCecId": "040",
+        "villageCecId": "018",
+        "village": "富州里",
+        "status": "included_transferred",
+        "scopeTextRaw": "<span style=\"color:#E8710A\">富州里平地原住民議員異動至本所</span>",
+        "neighborRaw": "<span style=\"color:#E8710A\">富州里平地原住民議員異動至本所</span>",
+        "sourceFile": "0310008.json",
+        "station": "0421"
+      }
+    },
+    {
+      "contestId": "council:10008:06",
+      "from": {
+        "townCecId": "040",
+        "villageCecId": "024",
+        "village": "坪頂里",
+        "status": "excluded_original_location",
+        "scopeTextRaw": "坪頂里5鄰（不含平地原住民議員）",
+        "neighborRaw": "坪頂里5鄰（不含平地原住民議員）",
+        "sourceFile": "0310008.json",
+        "station": "0429"
+      },
+      "to": {
+        "townCecId": "040",
+        "villageCecId": "024",
+        "village": "坪頂里",
+        "status": "included_transferred",
+        "scopeTextRaw": "<span style=\"color:#E8710A\">坪頂里平地原住民議員異動至本所</span>",
+        "neighborRaw": "<span style=\"color:#E8710A\">坪頂里平地原住民議員異動至本所</span>",
+        "sourceFile": "0310008.json",
+        "station": "0430"
+      }
+    },
+    {
+      "contestId": "council:10008:06",
+      "from": {
+        "townCecId": "070",
+        "villageCecId": "010",
+        "village": "永隆村",
+        "status": "excluded_original_location",
+        "scopeTextRaw": "永隆村（不含平地原住民議員）",
+        "neighborRaw": "永隆村（不含平地原住民議員）",
+        "sourceFile": "0310008.json",
+        "station": "0439"
+      },
+      "to": {
+        "townCecId": "070",
+        "villageCecId": "010",
+        "village": "永隆村",
+        "status": "included_transferred",
+        "scopeTextRaw": "<span style=\"color:#E8710A\">鳳凰村、和雅村、永隆村、彰雅村平地原住民議員異動至本所</span>",
+        "neighborRaw": "<span style=\"color:#E8710A\">鳳凰村、和雅村、永隆村、彰雅村平地原住民議員異動至本所</span>",
+        "sourceFile": "0310008.json",
+        "station": "0437"
+      }
+    },
+    {
+      "contestId": "council:10008:06",
+      "from": {
+        "townCecId": "070",
+        "villageCecId": "009",
+        "village": "鳳凰村",
+        "status": "excluded_original_location",
+        "scopeTextRaw": "鳳凰村（不含平地原住民議員）",
+        "neighborRaw": "鳳凰村（不含平地原住民議員）",
+        "sourceFile": "0310008.json",
+        "station": "0440"
+      },
+      "to": {
+        "townCecId": "070",
+        "villageCecId": "009",
+        "village": "鳳凰村",
+        "status": "included_transferred",
+        "scopeTextRaw": "<span style=\"color:#E8710A\">鳳凰村、和雅村、永隆村、彰雅村平地原住民議員異動至本所</span>",
+        "neighborRaw": "<span style=\"color:#E8710A\">鳳凰村、和雅村、永隆村、彰雅村平地原住民議員異動至本所</span>",
+        "sourceFile": "0310008.json",
+        "station": "0437"
+      }
+    },
+    {
+      "contestId": "council:10008:06",
+      "from": {
+        "townCecId": "070",
+        "villageCecId": "003",
+        "village": "彰雅村",
+        "status": "excluded_original_location",
+        "scopeTextRaw": "彰雅村（不含平地原住民議員）",
+        "neighborRaw": "彰雅村（不含平地原住民議員）",
+        "sourceFile": "0310008.json",
+        "station": "0434"
+      },
+      "to": {
+        "townCecId": "070",
+        "villageCecId": "003",
+        "village": "彰雅村",
+        "status": "included_transferred",
+        "scopeTextRaw": "<span style=\"color:#E8710A\">鳳凰村、和雅村、永隆村、彰雅村平地原住民議員異動至本所</span>",
+        "neighborRaw": "<span style=\"color:#E8710A\">鳳凰村、和雅村、永隆村、彰雅村平地原住民議員異動至本所</span>",
+        "sourceFile": "0310008.json",
+        "station": "0437"
+      }
+    },
+    {
+      "contestId": "council:10008:06",
+      "from": {
+        "townCecId": "070",
+        "villageCecId": "008",
+        "village": "和雅村",
+        "status": "excluded_original_location",
+        "scopeTextRaw": "和雅村（不含平地原住民議員）",
+        "neighborRaw": "和雅村（不含平地原住民議員）",
+        "sourceFile": "0310008.json",
+        "station": "0444"
+      },
+      "to": {
+        "townCecId": "070",
+        "villageCecId": "008",
+        "village": "和雅村",
+        "status": "included_transferred",
+        "scopeTextRaw": "<span style=\"color:#E8710A\">鳳凰村、和雅村、永隆村、彰雅村平地原住民議員異動至本所</span>",
+        "neighborRaw": "<span style=\"color:#E8710A\">鳳凰村、和雅村、永隆村、彰雅村平地原住民議員異動至本所</span>",
+        "sourceFile": "0310008.json",
+        "station": "0437"
+      }
+    },
+    {
+      "contestId": "council:10008:06",
+      "from": {
+        "townCecId": "110",
+        "villageCecId": "010",
+        "village": "車埕村",
+        "status": "excluded_original_location",
+        "scopeTextRaw": "車埕村10鄰（不含平地原住民議員）",
+        "neighborRaw": "車埕村10鄰（不含平地原住民議員）",
+        "sourceFile": "0310008.json",
+        "station": "0459"
+      },
+      "to": {
+        "townCecId": "110",
+        "villageCecId": "010",
+        "village": "車埕村",
+        "status": "included_transferred",
+        "scopeTextRaw": "<span style=\"color:#E8710A\">車埕村平地原住民議員異動至本所</span>",
+        "neighborRaw": "<span style=\"color:#E8710A\">車埕村平地原住民議員異動至本所</span>",
+        "sourceFile": "0310008.json",
+        "station": "0453"
+      }
+    },
+    {
+      "contestId": "council:10008:06",
+      "from": {
+        "townCecId": "110",
+        "villageCecId": "005",
+        "village": "城中村",
+        "status": "excluded_original_location",
+        "scopeTextRaw": "城中村6鄰（不含平地原住民議員）",
+        "neighborRaw": "城中村6鄰（不含平地原住民議員）",
+        "sourceFile": "0310008.json",
+        "station": "0457"
+      },
+      "to": {
+        "townCecId": "110",
+        "villageCecId": "005",
+        "village": "城中村",
+        "status": "included_transferred",
+        "scopeTextRaw": "<span style=\"color:#E8710A\">城中村平地原住民議員異動至本所</span>",
+        "neighborRaw": "<span style=\"color:#E8710A\">城中村平地原住民議員異動至本所</span>",
+        "sourceFile": "0310008.json",
+        "station": "0454"
+      }
+    },
+    {
+      "contestId": "council:10008:06",
+      "from": {
+        "townCecId": "110",
+        "villageCecId": "016",
+        "village": "永興村",
+        "status": "excluded_original_location",
+        "scopeTextRaw": "永興村7鄰（不含平地原住民議員）",
+        "neighborRaw": "永興村7鄰（不含平地原住民議員）",
+        "sourceFile": "0310008.json",
+        "station": "0473"
+      },
+      "to": {
+        "townCecId": "110",
+        "villageCecId": "016",
+        "village": "永興村",
+        "status": "included_transferred",
+        "scopeTextRaw": "<span style=\"color:#E8710A\">永興村平地原住民議員異動至本所</span>",
+        "neighborRaw": "<span style=\"color:#E8710A\">永興村平地原住民議員異動至本所</span>",
+        "sourceFile": "0310008.json",
+        "station": "0474"
+      }
+    },
+    {
+      "contestId": "council:10008:06",
+      "from": {
+        "townCecId": "120",
+        "villageCecId": "006",
+        "village": "自強村",
+        "status": "excluded_original_location",
+        "scopeTextRaw": "自強村5鄰（不含平地原住民議員）",
+        "neighborRaw": "自強村5鄰（不含平地原住民議員）",
+        "sourceFile": "0310008.json",
+        "station": "0479"
+      },
+      "to": {
+        "townCecId": "120",
+        "villageCecId": "006",
+        "village": "自強村",
+        "status": "included_transferred",
+        "scopeTextRaw": "<span style=\"color:#E8710A\">自強村平地原住民議員異動至本所</span>",
+        "neighborRaw": "<span style=\"color:#E8710A\">自強村平地原住民議員異動至本所</span>",
+        "sourceFile": "0310008.json",
+        "station": "0478"
+      }
+    },
+    {
+      "contestId": "council:10008:07",
+      "from": {
+        "townCecId": "010",
+        "villageCecId": "004",
+        "village": "仁和里",
+        "status": "excluded_original_location",
+        "scopeTextRaw": "仁和里4鄰（不含山地原住民議員）",
+        "neighborRaw": "仁和里4鄰（不含山地原住民議員）",
+        "sourceFile": "0210008.json",
+        "station": "0249"
+      },
+      "to": {
+        "townCecId": "010",
+        "villageCecId": "004",
+        "village": "仁和里",
+        "status": "included_transferred",
+        "scopeTextRaw": "<span style=\"color:#E8710A\">仁和里山地原住民議員異動至本所</span>",
+        "neighborRaw": "<span style=\"color:#E8710A\">仁和里山地原住民議員異動至本所</span>",
+        "sourceFile": "0210008.json",
+        "station": "0248"
+      }
+    },
+    {
+      "contestId": "council:10008:07",
+      "from": {
+        "townCecId": "010",
+        "villageCecId": "033",
+        "village": "光明里",
+        "status": "excluded_original_location",
+        "scopeTextRaw": "光明里12鄰（不含山地原住民議員）",
+        "neighborRaw": "光明里12鄰（不含山地原住民議員）",
+        "sourceFile": "0210008.json",
+        "station": "0299"
+      },
+      "to": {
+        "townCecId": "010",
+        "villageCecId": "033",
+        "village": "光明里",
+        "status": "included_transferred",
+        "scopeTextRaw": "<span style=\"color:#E8710A\">光明里山地原住民議員異動至本所</span>",
+        "neighborRaw": "<span style=\"color:#E8710A\">光明里山地原住民議員異動至本所</span>",
+        "sourceFile": "0210008.json",
+        "station": "0298"
+      }
+    },
+    {
+      "contestId": "council:10008:07",
+      "from": {
+        "townCecId": "010",
+        "villageCecId": "022",
+        "village": "鳳山里",
+        "status": "excluded_original_location",
+        "scopeTextRaw": "鳳山里12鄰（不含山地原住民議員）",
+        "neighborRaw": "鳳山里12鄰（不含山地原住民議員）",
+        "sourceFile": "0210008.json",
+        "station": "0325"
+      },
+      "to": {
+        "townCecId": "010",
+        "villageCecId": "022",
+        "village": "鳳山里",
+        "status": "included_transferred",
+        "scopeTextRaw": "<span style=\"color:#E8710A\">鳳山里山地原住民議員異動至本所</span>",
+        "neighborRaw": "<span style=\"color:#E8710A\">鳳山里山地原住民議員異動至本所</span>",
+        "sourceFile": "0210008.json",
+        "station": "0326"
+      }
+    },
+    {
+      "contestId": "council:10008:07",
+      "from": {
+        "townCecId": "050",
+        "villageCecId": "002",
+        "village": "和平里",
+        "status": "excluded_original_location",
+        "scopeTextRaw": "和平里15鄰（不含山地原住民議員）",
+        "neighborRaw": "和平里15鄰（不含山地原住民議員）",
+        "sourceFile": "0210008.json",
+        "station": "0368"
+      },
+      "to": {
+        "townCecId": "050",
+        "villageCecId": "002",
+        "village": "和平里",
+        "status": "included_transferred",
+        "scopeTextRaw": "<span style=\"color:#E8710A\">和平里山地原住民議員異動至本所</span>",
+        "neighborRaw": "<span style=\"color:#E8710A\">和平里山地原住民議員異動至本所</span>",
+        "sourceFile": "0210008.json",
+        "station": "0369"
+      }
+    },
+    {
+      "contestId": "council:10008:07",
+      "from": {
+        "townCecId": "040",
+        "villageCecId": "019",
+        "village": "大鞍里",
+        "status": "excluded_original_location",
+        "scopeTextRaw": "大鞍里12鄰（不含山地原住民議員）",
+        "neighborRaw": "大鞍里12鄰（不含山地原住民議員）",
+        "sourceFile": "0210008.json",
+        "station": "0403"
+      },
+      "to": {
+        "townCecId": "040",
+        "villageCecId": "019",
+        "village": "大鞍里",
+        "status": "included_transferred",
+        "scopeTextRaw": "<span style=\"color:#E8710A\">中崎里、大鞍里山地原住民議員異動至本所</span>",
+        "neighborRaw": "<span style=\"color:#E8710A\">中崎里、大鞍里山地原住民議員異動至本所</span>",
+        "sourceFile": "0210008.json",
+        "station": "0384"
+      }
+    },
+    {
+      "contestId": "council:10008:07",
+      "from": {
+        "townCecId": "040",
+        "villageCecId": "009",
+        "village": "中崎里",
+        "status": "excluded_original_location",
+        "scopeTextRaw": "中崎里13鄰（不含山地原住民議員）",
+        "neighborRaw": "中崎里13鄰（不含山地原住民議員）",
+        "sourceFile": "0210008.json",
+        "station": "0400"
+      },
+      "to": {
+        "townCecId": "040",
+        "villageCecId": "009",
+        "village": "中崎里",
+        "status": "included_transferred",
+        "scopeTextRaw": "<span style=\"color:#E8710A\">中崎里、大鞍里山地原住民議員異動至本所</span>",
+        "neighborRaw": "<span style=\"color:#E8710A\">中崎里、大鞍里山地原住民議員異動至本所</span>",
+        "sourceFile": "0210008.json",
+        "station": "0384"
+      }
+    },
+    {
+      "contestId": "council:10008:07",
+      "from": {
+        "townCecId": "040",
+        "villageCecId": "021",
+        "village": "福興里",
+        "status": "excluded_original_location",
+        "scopeTextRaw": "福興里（不含山地原住民議員）",
+        "neighborRaw": "福興里（不含山地原住民議員）",
+        "sourceFile": "0210008.json",
+        "station": "0427"
+      },
+      "to": {
+        "townCecId": "040",
+        "villageCecId": "021",
+        "village": "福興里",
+        "status": "included_transferred",
+        "scopeTextRaw": "<span style=\"color:#E8710A\">福興里山地原住民議員異動至本所</span>",
+        "neighborRaw": "<span style=\"color:#E8710A\">福興里山地原住民議員異動至本所</span>",
+        "sourceFile": "0210008.json",
+        "station": "0426"
+      }
+    },
+    {
+      "contestId": "council:10008:07",
+      "from": {
+        "townCecId": "070",
+        "villageCecId": "007",
+        "village": "竹豐村",
+        "status": "excluded_original_location",
+        "scopeTextRaw": "竹豐村（不含山地原住民議員）",
+        "neighborRaw": "竹豐村（不含山地原住民議員）",
+        "sourceFile": "0210008.json",
+        "station": "0447"
+      },
+      "to": {
+        "townCecId": "070",
+        "villageCecId": "007",
+        "village": "竹豐村",
+        "status": "included_transferred",
+        "scopeTextRaw": "<span style=\"color:#E8710A\">竹豐村、彰雅村山地原住民議員異動至本所</span>",
+        "neighborRaw": "<span style=\"color:#E8710A\">竹豐村、彰雅村山地原住民議員異動至本所</span>",
+        "sourceFile": "0210008.json",
+        "station": "0437"
+      }
+    },
+    {
+      "contestId": "council:10008:07",
+      "from": {
+        "townCecId": "070",
+        "villageCecId": "003",
+        "village": "彰雅村",
+        "status": "excluded_original_location",
+        "scopeTextRaw": "彰雅村（不含山地原住民議員）",
+        "neighborRaw": "彰雅村（不含山地原住民議員）",
+        "sourceFile": "0210008.json",
+        "station": "0435"
+      },
+      "to": {
+        "townCecId": "070",
+        "villageCecId": "003",
+        "village": "彰雅村",
+        "status": "included_transferred",
+        "scopeTextRaw": "<span style=\"color:#E8710A\">竹豐村、彰雅村山地原住民議員異動至本所</span>",
+        "neighborRaw": "<span style=\"color:#E8710A\">竹豐村、彰雅村山地原住民議員異動至本所</span>",
+        "sourceFile": "0210008.json",
+        "station": "0437"
+      }
+    },
+    {
+      "contestId": "council:10008:07",
+      "from": {
+        "townCecId": "110",
+        "villageCecId": "004",
+        "village": "中央村",
+        "status": "excluded_original_location",
+        "scopeTextRaw": "中央村3鄰（不含山地原住民議員）",
+        "neighborRaw": "中央村3鄰（不含山地原住民議員）",
+        "sourceFile": "0210008.json",
+        "station": "0456"
+      },
+      "to": {
+        "townCecId": "110",
+        "villageCecId": "004",
+        "village": "中央村",
+        "status": "included_transferred",
+        "scopeTextRaw": "<span style=\"color:#E8710A\">中央村山地原住民議員異動至本所</span>",
+        "neighborRaw": "<span style=\"color:#E8710A\">中央村山地原住民議員異動至本所</span>",
+        "sourceFile": "0210008.json",
+        "station": "0454"
+      }
+    },
+    {
+      "contestId": "council:10008:07",
+      "from": {
+        "townCecId": "060",
+        "villageCecId": "013",
+        "village": "大坑村",
+        "status": "excluded_original_location",
+        "scopeTextRaw": "大坑村（不含山地原住民議員）",
+        "neighborRaw": "大坑村（不含山地原住民議員）",
+        "sourceFile": "0210008.json",
+        "station": "0350"
+      },
+      "to": {
+        "townCecId": "060",
+        "villageCecId": "013",
+        "village": "大坑村",
+        "status": "included_transferred",
+        "scopeTextRaw": "<span style=\"color:#E8710A\">大坑村山地原住民議員異動至本所</span>",
+        "neighborRaw": "<span style=\"color:#E8710A\">大坑村山地原住民議員異動至本所</span>",
+        "sourceFile": "0210008.json",
+        "station": "0351"
+      }
+    },
+    {
+      "contestId": "council:10008:07",
+      "from": {
+        "townCecId": "060",
+        "villageCecId": "012",
+        "village": "廍下村",
+        "status": "excluded_original_location",
+        "scopeTextRaw": "廍下村（不含山地原住民議員）",
+        "neighborRaw": "廍下村（不含山地原住民議員）",
+        "sourceFile": "0210008.json",
+        "station": "0353"
+      },
+      "to": {
+        "townCecId": "060",
+        "villageCecId": "012",
+        "village": "廍下村",
+        "status": "included_transferred",
+        "scopeTextRaw": "<span style=\"color:#E8710A\">廍下村山地原住民議員異動至本所</span>",
+        "neighborRaw": "<span style=\"color:#E8710A\">廍下村山地原住民議員異動至本所</span>",
+        "sourceFile": "0210008.json",
+        "station": "0349"
+      }
+    },
+    {
+      "contestId": "council:10008:07",
+      "from": {
+        "townCecId": "060",
+        "villageCecId": "015",
+        "village": "赤水村",
+        "status": "excluded_original_location",
+        "scopeTextRaw": "赤水村（不含山地原住民議員）",
+        "neighborRaw": "赤水村（不含山地原住民議員）",
+        "sourceFile": "0210008.json",
+        "station": "0354"
+      },
+      "to": {
+        "townCecId": "060",
+        "villageCecId": "015",
+        "village": "赤水村",
+        "status": "included_transferred",
+        "scopeTextRaw": "<span style=\"color:#E8710A\">赤水村山地原住民議員異動至本所</span>",
+        "neighborRaw": "<span style=\"color:#E8710A\">赤水村山地原住民議員異動至本所</span>",
+        "sourceFile": "0210008.json",
+        "station": "0357"
+      }
+    },
+    {
+      "contestId": "council:10008:07",
+      "from": {
+        "townCecId": "060",
+        "villageCecId": "019",
+        "village": "埔中村",
+        "status": "excluded_original_location",
+        "scopeTextRaw": "埔中村（不含山地原住民議員）",
+        "neighborRaw": "埔中村（不含山地原住民議員）",
+        "sourceFile": "0210008.json",
+        "station": "0363"
+      },
+      "to": {
+        "townCecId": "060",
+        "villageCecId": "019",
+        "village": "埔中村",
+        "status": "included_transferred",
+        "scopeTextRaw": "<span style=\"color:#E8710A\">埔中村山地原住民議員異動至本所</span>",
+        "neighborRaw": "<span style=\"color:#E8710A\">埔中村山地原住民議員異動至本所</span>",
+        "sourceFile": "0210008.json",
+        "station": "0362"
+      }
+    },
+    {
+      "contestId": "council:10008:08",
+      "from": {
+        "townCecId": "100",
+        "villageCecId": "013",
+        "village": "長豐村",
+        "status": "excluded_original_location",
+        "scopeTextRaw": "長豐村（不含山地原住民議員）",
+        "neighborRaw": "長豐村（不含山地原住民議員）",
+        "sourceFile": "0210008.json",
+        "station": "0088"
+      },
+      "to": {
+        "townCecId": "100",
+        "villageCecId": "013",
+        "village": "長豐村",
+        "status": "included_transferred",
+        "scopeTextRaw": "<span style=\"color:#E8710A\">長豐村山地原住民議員異動至本所</span>",
+        "neighborRaw": "<span style=\"color:#E8710A\">長豐村山地原住民議員異動至本所</span>",
+        "sourceFile": "0210008.json",
+        "station": "0089"
+      }
+    },
+    {
+      "contestId": "council:10008:08",
+      "from": {
+        "townCecId": "100",
+        "villageCecId": "012",
+        "village": "大石村",
+        "status": "excluded_original_location",
+        "scopeTextRaw": "大石村（不含山地原住民議員）",
+        "neighborRaw": "大石村（不含山地原住民議員）",
+        "sourceFile": "0210008.json",
+        "station": "0096"
+      },
+      "to": {
+        "townCecId": "100",
+        "villageCecId": "012",
+        "village": "大石村",
+        "status": "included_transferred",
+        "scopeTextRaw": "<span style=\"color:#E8710A\">大石村山地原住民議員異動至本所</span>",
+        "neighborRaw": "<span style=\"color:#E8710A\">大石村山地原住民議員異動至本所</span>",
+        "sourceFile": "0210008.json",
+        "station": "0097"
+      }
+    },
+    {
+      "contestId": "council:10008:08",
+      "from": {
+        "townCecId": "020",
+        "villageCecId": "016",
+        "village": "成功里",
+        "status": "excluded_original_location",
+        "scopeTextRaw": "成功里5鄰（不含山地原住民議員）",
+        "neighborRaw": "成功里5鄰（不含山地原住民議員）",
+        "sourceFile": "0210008.json",
+        "station": "0153"
+      },
+      "to": {
+        "townCecId": "020",
+        "villageCecId": "016",
+        "village": "成功里",
+        "status": "included_transferred",
+        "scopeTextRaw": "<span style=\"color:#E8710A\">成功里山地原住民議員異動至本所</span>",
+        "neighborRaw": "<span style=\"color:#E8710A\">成功里山地原住民議員異動至本所</span>",
+        "sourceFile": "0210008.json",
+        "station": "0152"
+      }
+    },
+    {
+      "contestId": "council:10008:08",
+      "from": {
+        "townCecId": "020",
+        "villageCecId": "021",
+        "village": "向善里",
+        "status": "excluded_original_location",
+        "scopeTextRaw": "向善里3鄰（不含山地原住民議員）",
+        "neighborRaw": "向善里3鄰（不含山地原住民議員）",
+        "sourceFile": "0210008.json",
+        "station": "0161"
+      },
+      "to": {
+        "townCecId": "020",
+        "villageCecId": "021",
+        "village": "向善里",
+        "status": "included_transferred",
+        "scopeTextRaw": "<span style=\"color:#E8710A\">向善里山地原住民議員異動至本所</span>",
+        "neighborRaw": "<span style=\"color:#E8710A\">向善里山地原住民議員異動至本所</span>",
+        "sourceFile": "0210008.json",
+        "station": "0157"
+      }
+    },
+    {
+      "contestId": "council:10008:08",
+      "from": {
+        "townCecId": "020",
+        "villageCecId": "022",
+        "village": "一新里",
+        "status": "excluded_original_location",
+        "scopeTextRaw": "一新里7鄰（不含山地原住民議員）",
+        "neighborRaw": "一新里7鄰（不含山地原住民議員）",
+        "sourceFile": "0210008.json",
+        "station": "0162"
+      },
+      "to": {
+        "townCecId": "020",
+        "villageCecId": "022",
+        "village": "一新里",
+        "status": "included_transferred",
+        "scopeTextRaw": "<span style=\"color:#E8710A\">一新里山地原住民議員異動至本所</span>",
+        "neighborRaw": "<span style=\"color:#E8710A\">一新里山地原住民議員異動至本所</span>",
+        "sourceFile": "0210008.json",
+        "station": "0165"
+      }
+    },
+    {
+      "contestId": "council:10008:08",
+      "from": {
+        "townCecId": "080",
+        "villageCecId": "002",
+        "village": "崁頂村",
+        "status": "excluded_original_location",
+        "scopeTextRaw": "崁頂村11鄰（不含山地原住民議員）",
+        "neighborRaw": "崁頂村11鄰（不含山地原住民議員）",
+        "sourceFile": "0210008.json",
+        "station": "0196"
+      },
+      "to": {
+        "townCecId": "080",
+        "villageCecId": "002",
+        "village": "崁頂村",
+        "status": "included_transferred",
+        "scopeTextRaw": "<span style=\"color:#E8710A\">崁頂村山地原住民議員異動至本所</span>",
+        "neighborRaw": "<span style=\"color:#E8710A\">崁頂村山地原住民議員異動至本所</span>",
+        "sourceFile": "0210008.json",
+        "station": "0199"
+      }
+    },
+    {
+      "contestId": "council:10008:08",
+      "from": {
+        "townCecId": "080",
+        "villageCecId": "016",
+        "village": "內城村",
+        "status": "excluded_original_location",
+        "scopeTextRaw": "內城村3鄰（不含山地原住民議員）",
+        "neighborRaw": "內城村3鄰（不含山地原住民議員）",
+        "sourceFile": "0210008.json",
+        "station": "0213"
+      },
+      "to": {
+        "townCecId": "080",
+        "villageCecId": "016",
+        "village": "內城村",
+        "status": "included_transferred",
+        "scopeTextRaw": "<span style=\"color:#E8710A\">內城村、龍岩村、永和村山地原住民議員異動至本所</span>",
+        "neighborRaw": "<span style=\"color:#E8710A\">內城村、龍岩村、永和村山地原住民議員異動至本所</span>",
+        "sourceFile": "0210008.json",
+        "station": "0215"
+      }
+    },
+    {
+      "contestId": "council:10008:08",
+      "from": {
+        "townCecId": "080",
+        "villageCecId": "014",
+        "village": "龍岩村",
+        "status": "excluded_original_location",
+        "scopeTextRaw": "龍岩村2鄰（不含山地原住民議員）",
+        "neighborRaw": "龍岩村2鄰（不含山地原住民議員）",
+        "sourceFile": "0210008.json",
+        "station": "0216"
+      },
+      "to": {
+        "townCecId": "080",
+        "villageCecId": "014",
+        "village": "龍岩村",
+        "status": "included_transferred",
+        "scopeTextRaw": "<span style=\"color:#E8710A\">內城村、龍岩村、永和村山地原住民議員異動至本所</span>",
+        "neighborRaw": "<span style=\"color:#E8710A\">內城村、龍岩村、永和村山地原住民議員異動至本所</span>",
+        "sourceFile": "0210008.json",
+        "station": "0215"
+      }
+    },
+    {
+      "contestId": "council:10008:08",
+      "from": {
+        "townCecId": "080",
+        "villageCecId": "015",
+        "village": "永和村",
+        "status": "excluded_original_location",
+        "scopeTextRaw": "永和村7鄰（不含山地原住民議員）",
+        "neighborRaw": "永和村7鄰（不含山地原住民議員）",
+        "sourceFile": "0210008.json",
+        "station": "0218"
+      },
+      "to": {
+        "townCecId": "080",
+        "villageCecId": "015",
+        "village": "永和村",
+        "status": "included_transferred",
+        "scopeTextRaw": "<span style=\"color:#E8710A\">內城村、龍岩村、永和村山地原住民議員異動至本所</span>",
+        "neighborRaw": "<span style=\"color:#E8710A\">內城村、龍岩村、永和村山地原住民議員異動至本所</span>",
+        "sourceFile": "0210008.json",
+        "station": "0215"
+      }
+    },
+    {
+      "contestId": "council:10008:08",
+      "from": {
+        "townCecId": "090",
+        "villageCecId": "008",
+        "village": "大雁村",
+        "status": "excluded_original_location",
+        "scopeTextRaw": "大雁村4-9鄰（不含山地原住民議員）",
+        "neighborRaw": "大雁村4-9鄰（不含山地原住民議員）",
+        "sourceFile": "0210008.json",
+        "station": "0234"
+      },
+      "to": {
+        "townCecId": "090",
+        "villageCecId": "008",
+        "village": "大雁村",
+        "status": "included_transferred",
+        "scopeTextRaw": "<span style=\"color:#E8710A\">大雁村山地原住民議員異動至本所</span>",
+        "neighborRaw": "<span style=\"color:#E8710A\">大雁村山地原住民議員異動至本所</span>",
+        "sourceFile": "0210008.json",
+        "station": "0230"
+      }
+    }
+  ],
+  "zeroPolicy": "original zero electorate and four zero values; candidate pages not downloaded for zero electorate; null, not fabricated votes",
+  "otherPrimarySources": {
+    "nccu": "unchecked",
+    "taiwanvotes": "unchecked"
+  },
+  "unresolvedPolicy": "no scope evidence from dedicated voting-day file; do not use general precinct list or assign votes to a reference map"
+}

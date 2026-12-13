@@ -1,0 +1,41 @@
+{
+  "taskIds": [
+    "village:2026:council:66000:15",
+    "village:2026:council:66000:16",
+    "village:2026:council:66000:17"
+  ],
+  "electionDate": "2026-11-28",
+  "office": "council",
+  "countyCode": "66000",
+  "electorates": [
+    "plains",
+    "mountain"
+  ],
+  "scope": "臺中市第15–17選舉區",
+  "baselineMain": "6ed5ae4e350cc8154a275ffd0fd78c9d148b1b0a",
+  "researchOwner": "蛋卷",
+  "claimedAt": "2026-12-13T05:18:23Z",
+  "branch": "research/2026-taichung-indigenous-council-village-returns",
+  "status": "ready_for_project_review",
+  "fields": [
+    "precinct registered_voters",
+    "precinct ballots_cast",
+    "precinct valid_votes",
+    "precinct invalid_votes",
+    "officialBallotSpecificVillageScope",
+    "originalVillageUnits candidateVotes",
+    "reconciledVillageStatistics"
+  ],
+  "priorScopeLookupPR": 792,
+  "nonOverlappingPRs": [
+    158,
+    793,
+    795
+  ],
+  "limitations": [
+    "CSV group-level candidate votes checked by town only; no precinct-level candidate votes",
+    "no independent signed relocation PDF checked; official CEC ballot-specific online table retained",
+    "unverified election-day precise boundaries",
+    "cross-village reported groups not apportioned"
+  ]
+}
