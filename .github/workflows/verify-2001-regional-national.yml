@@ -1,15 +1,11 @@
 name: Audit missing 2001 regional legislative national turnout
 on:
-  push:
-    branches: [main]
-    paths:
-      - scripts/verify_2001_regional_national_turnout.py
-      - .github/workflows/verify-2001-regional-national.yml
   workflow_dispatch:
 permissions:
   contents: write
 jobs:
   reconcile:
+    if: github.ref_type == 'branch' && startsWith(github.ref_name, 'release/')
     runs-on: ubuntu-latest
     timeout-minutes: 12
     steps:
@@ -38,5 +34,5 @@ jobs:
           git add assets/history-legislative-turnout-2001.json
           if ! git diff --cached --quiet; then
             git commit -m "Fill 2001 regional nationwide turnout with matched original CEC profile"
-            git push origin HEAD:main
+            bash scripts/push_release_branch.sh
           fi
