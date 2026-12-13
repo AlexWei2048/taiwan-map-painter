@@ -1,0 +1,49 @@
+{
+  "base": "543cf6c1d99db264e580a6683e42df8df3ea1b08",
+  "verifiedCandidate": "82e049fdfdf9305783f3a10761d17836b016d5be",
+  "sourcePRs": [
+    {
+      "pr": 768,
+      "head": "e79a8d0cc7a934ee8e3f28d61290e0e91a56d0b8",
+      "specializedRun": 49122731707
+    },
+    {
+      "pr": 781,
+      "head": "a768e05c9cdd4d54a7bc40108e5e1fc3987d32c1",
+      "specializedRun": 49123034822
+    },
+    {
+      "pr": 799,
+      "head": "21cfcc484fd6b060365515627b8158376d9c42b7",
+      "specializedRun": 49123034822
+    },
+    {
+      "pr": 780,
+      "head": "4d6913777ea5d84e364403b74bdc7f19024ce192",
+      "specializedRun": 49123499345
+    }
+  ],
+  "delta": {
+    "sourceUnits": 2229,
+    "singleVillages": 2057,
+    "combined": 49,
+    "unresolved": 123,
+    "candidateVoteCells": 12822,
+    "statisticsFields": 8916,
+    "explicitStationMappings": 4206,
+    "parentChecks": 961,
+    "exactBoundaryIncrement": 0
+  },
+  "thirdSource": {
+    "status": "access_failed",
+    "url": "https://vote.nccu.edu.tw/cec/ceclist.asp",
+    "note": "本轮公开目录访问失败，不判定无记录；TaiwanVotes 原始CSV同源分发与CEC逐格核对，不冒称三源独立一致。"
+  },
+  "remaining": [
+    "准确当届边界",
+    "官方村里代码",
+    "跨年可比性",
+    "南投补充报表 #824 的独立口径与去重裁定"
+  ],
+  "state": "accepted_pending_release_ci"
+}
