@@ -606,11 +606,44 @@
           "towns": 7,
           "sourceDeclaredVillageCount": null,
           "expectedVillageCount": null
+        },
+        {
+          "code": "63000",
+          "name": "台北市",
+          "file": "assets/village-elections/2026-mayor-regional/63000.json",
+          "units": 456,
+          "villages": 456,
+          "combined": 0,
+          "towns": 12,
+          "sourceDeclaredVillageCount": 456,
+          "expectedVillageCount": null
+        },
+        {
+          "code": "66000",
+          "name": "台中市",
+          "file": "assets/village-elections/2026-mayor-regional/66000.json",
+          "units": 625,
+          "villages": 625,
+          "combined": 0,
+          "towns": 29,
+          "sourceDeclaredVillageCount": 625,
+          "expectedVillageCount": null
+        },
+        {
+          "code": "67000",
+          "name": "台南市",
+          "file": "assets/village-elections/2026-mayor-regional/67000.json",
+          "units": 650,
+          "villages": 650,
+          "combined": 0,
+          "towns": 37,
+          "sourceDeclaredVillageCount": 650,
+          "expectedVillageCount": null
         }
       ],
-      "unitCount": 5146,
-      "candidateVoteCells": 15935,
-      "parentChecks": 1945,
+      "unitCount": 6877,
+      "candidateVoteCells": 23146,
+      "parentChecks": 2589,
       "boundaryVersion": null,
       "verification": "source_and_parent_reconciled",
       "independentVerification": "pending",
@@ -619,7 +652,7 @@
       "coverage": {
         "status": "partial",
         "expectedCounties": 22,
-        "includedCounties": 18
+        "includedCounties": 21
       },
       "sourceFiles": [
         {
@@ -912,6 +945,27 @@
           "file": "reports/research-handoffs/20261213-keelung-two-ballots-intake.json",
           "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/757",
           "delivery": "official_original_transcription",
+          "access": "record"
+        },
+        {
+          "id": "784",
+          "file": "reports/research-handoffs/2026-taipei-mayor-village-returns.md",
+          "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/784",
+          "delivery": "official_original",
+          "access": "record"
+        },
+        {
+          "id": "792",
+          "file": "reports/research-handoffs/2026-taichung-mayor-village-returns.md",
+          "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/792",
+          "delivery": "official_original",
+          "access": "record"
+        },
+        {
+          "id": "797",
+          "file": "reports/research-handoffs/2026-tainan-mayor-village-returns.md",
+          "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/797",
+          "delivery": "official_original",
           "access": "record"
         }
       ]
