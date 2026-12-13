@@ -2361,6 +2361,43 @@
         "original": "sources/villages/raw/2026/boundary-review/ys-cec.pdf.gz",
         "sha256": "5a8f3eb7c4ab203fbbdb7c09a03b30a99e272dd18665604e8f45842ea0e96b49"
       }
+    },
+    {
+      "id": "hualien-jian-2025-07-01-split",
+      "type": "split",
+      "county": "花莲县",
+      "townCode": "10015050",
+      "effectiveFrom": "2025-07-01",
+      "announcementDate": "2025-05-05",
+      "reviewer": "主 Chat",
+      "reviewedAt": "2026-12-13",
+      "verification": "official_notice_text_and_survey_release_crosschecked",
+      "geometryStatus": "not_certified",
+      "comparability": "not_directly_comparable_without_verified_common_geometry",
+      "changes": [
+        [
+          "吉安乡",
+          [
+            "北昌村"
+          ],
+          [
+            "北昌村",
+            "吉昌村"
+          ]
+        ]
+      ],
+      "evidence": {
+        "url": "https://www.ji-an.gov.tw/news/GHopUXk1Kyvk",
+        "notice": "吉鄉民字第1140011312B號",
+        "documentMirror": "https://xc.hlc.edu.tw/~scps_www/uploads/tadnews/tmp/7636/11.pdf",
+        "surveyRelease": "https://www.nlsc.gov.tw/NLSC_Content.aspx?n=1742&s=329231",
+        "researchPR": 882,
+        "sourceCommit": "56563be60884bdeb46addf93899947e1c6ecc016",
+        "acceptanceReport": "reports/research-handoffs/20261213-hualien-jian-split-acceptance.json",
+        "access": "record",
+        "note": "主Chat复阅公告文字与测绘中心发布网页；PDF截图与原始字节SHA未独立复验"
+      },
+      "note": "2025-07-01北昌村分为北昌村及吉昌村。2024及更早旧北昌村票不可分配给2026两村；同名北昌村不是已验证跨年同一地理单元。现行参考图不能代替投票日边界。"
     }
   ],
   "revisionRegister": {
