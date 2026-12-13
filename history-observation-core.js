@@ -77,8 +77,10 @@ function dots(seats){if(!valid(seats)||seats<1)return [];const rings=Math.min(10
 
 // Cross-cycle comparison uses the selected modern county footprint only when
 // the historical county correspondence is known. No village/ward inference.
-const overviewCounties=Object.freeze(['台北市','新北市','桃园市','台中市','台南市','高雄市','基隆市','新竹市','新竹县','苗栗县','彰化县','南投县','云林县','嘉义市','嘉义县','屏东县','宜兰县','花莲县','台东县','澎湖县','金门县','连江县']);
+const overviewCounties=Object.freeze(['台北市','新北市','桃园市','台中市','台南市','高雄市','新竹县','苗栗县','彰化县','南投县','云林县','嘉义县','屏东县','宜兰县','花莲县','台东县','澎湖县','基隆市','新竹市','嘉义市','金门','马祖']);
+function overviewCountyKey(value){const name=norm(value).replaceAll('門','门').replaceAll('馬','马');return name==='金门县'?'金门':name==='连江县'||name==='连江'?'马祖':name}
 function overviewHistoricalCounties(county,year,eventDate=''){
+ county=overviewCountyKey(county);
  const old={'新北市':['台北县'],'桃园市':['桃园县'],'台中市':['台中市','台中县'],'台南市':['台南市','台南县'],'高雄市':['高雄市','高雄县']};
  if(county==='桃园市'&&(Number(year)<2014||eventDate&&eventDate<'2014-12-25'))return old[county];
  return (Number(year)<2010||eventDate&&eventDate<'2010-12-25')&&old[county]?[...old[county]]:[county];
@@ -94,6 +96,6 @@ function overviewCombineMetrics(parts){
  candidateCount:sum('candidateCount'),electedCount:sum('electedCount')};
 }
 
-const api={overviewCounties,overviewHistoricalCounties,overviewStrictSum,overviewRate,overviewCombineMetrics,valid,party,offices,select,selectVillageDatasets,model,listModel,combine,margin,margins,marginMapStatus,marginDistrictKeys,matching,candidateRecords,listCandidateRecords,timelineRecords,evolutionLeader,evolutionMapStatus,marginBand,dots};
+const api={overviewCounties,overviewCountyKey,overviewHistoricalCounties,overviewStrictSum,overviewRate,overviewCombineMetrics,valid,party,offices,select,selectVillageDatasets,model,listModel,combine,margin,margins,marginMapStatus,marginDistrictKeys,matching,candidateRecords,listCandidateRecords,timelineRecords,evolutionLeader,evolutionMapStatus,marginBand,dots};
 if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.HistoryObservationCore=api;
 })(typeof window==='undefined'?globalThis:window);
