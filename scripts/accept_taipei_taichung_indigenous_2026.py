@@ -9,6 +9,7 @@ from accept_three_county_regional_2026 import save,count
 ROOT=Path(__file__).resolve().parents[1];SRC=ROOT/'sources/history-expansion/research';OUT=ROOT/'assets/village-elections'
 SPECS=[(786,'5abf8d40f1c930caaddbe0190bfefe4bb7407aed','63000','臺北市','2026-taipei-special-council-village-returns','2026-taipei-mayor-village-returns',3580,893,885),(796,'55f8a66d19250ff1702062a3fe593eea37d1401c','66000','臺中市','2026-taichung-indigenous-council-village-returns','2026-taichung-mayor-village-returns',3960,1202,1155)]
 DATE='2026-11-28'
+SOURCE_CACHE={}
 def sumdict(ds):
     out=C.Counter()
     for d in ds:out.update(d)
@@ -32,11 +33,18 @@ def replay(s):
                 if match:raw=match.read_bytes()
                 else:
                     raw=a.get(Path(name).name,{}).get(proof['sha256'])
+                    if raw is None:raw=SOURCE_CACHE.get(proof['sha256'])
+                    if raw is None:
+                        for other in (SRC/'2026-taichung-indigenous-council-village-returns',SRC/mayor):
+                            raw=archive_members(other).get(Path(name).name,{}).get(proof['sha256'])
+                            if raw is not None:break
                     if raw is None:
                         with urllib.request.urlopen(urllib.request.Request(proof['url'],headers={'User-Agent':'TaiwanMapPainter/1.0'}),timeout=45) as response:raw=response.read()
                 require(sha(raw)==proof['sha256'],'fixed source fingerprint',name)
                 dest.parent.mkdir(parents=True,exist_ok=True);dest.write_bytes(raw)
             require(sha(dest.read_bytes())==proof['sha256'],'fixed source fingerprint',name)
+        SOURCE_CACHE.update({proof['sha256']:(p/name).read_bytes() for name,proof in sources.items()})
+        shutil.copy2(f/'sources.json',p/'sources.json')
         for src in f.glob('*.py'):shutil.copy2(src,p/src.name)
         subprocess.run([sys.executable,str(p/'verify.py')],cwd=p,check=True)
         for name in ('station-ballot-statistics.json.gz','original-village-units.json.gz','reconciliation.json.gz','official-page-index.json.gz','metrics.json'):
@@ -97,7 +105,7 @@ def replay(s):
 def main():
     mp=OUT/'manifest.json';m=read(mp);lp=ROOT/'sources/villages/research-ledger.json';ledger=read(lp)
     results=[];held=[];blocked=[]
-    for spec in SPECS:
+    for spec in reversed(SPECS):
         try:
             records,miss=replay(spec)
             for shard,res in records:
