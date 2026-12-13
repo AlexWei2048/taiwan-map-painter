@@ -639,20 +639,32 @@
           "towns": 37,
           "sourceDeclaredVillageCount": 650,
           "expectedVillageCount": null
+        },
+        {
+          "code": "64000",
+          "name": "高雄市",
+          "file": "assets/village-elections/2026-mayor-regional/64000.json",
+          "units": 893,
+          "villages": 893,
+          "combined": 0,
+          "unresolved": 0,
+          "towns": 38,
+          "sourceDeclaredVillageCount": 893,
+          "expectedVillageCount": null
         }
       ],
-      "unitCount": 6877,
-      "candidateVoteCells": 23146,
-      "parentChecks": 2589,
+      "unitCount": 7770,
+      "candidateVoteCells": 27611,
+      "parentChecks": 2940,
       "boundaryVersion": null,
       "verification": "source_and_parent_reconciled",
       "independentVerification": "pending",
       "expectedVillageCount": null,
       "comparability": "unverified",
       "coverage": {
-        "status": "partial",
+        "status": "complete",
         "expectedCounties": 22,
-        "includedCounties": 21
+        "includedCounties": 22
       },
       "sourceFiles": [
         {
@@ -966,6 +978,13 @@
           "file": "reports/research-handoffs/2026-tainan-mayor-village-returns.md",
           "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/797",
           "delivery": "official_original",
+          "access": "record"
+        },
+        {
+          "id": "801",
+          "file": "sources/history-expansion/research/2026-kaohsiung-mayor-village-returns/village-returns.json.gz",
+          "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/801",
+          "delivery": "official_original_transcription",
           "access": "record"
         }
       ]
