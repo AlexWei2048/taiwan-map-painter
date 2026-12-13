@@ -1,0 +1,1080 @@
+{
+  "schemaVersion": 1,
+  "year": 2026,
+  "nature": "regular",
+  "electionDate": "2026-11-28",
+  "office": "township",
+  "ballot": "regional",
+  "countyCode": "64000",
+  "county": "高雄市",
+  "candidates": [
+    {
+      "id": "township:64000:64000360:001",
+      "candidacyRef": "township:64000:64000360:001",
+      "contestId": "township:64000:64000360",
+      "number": "1",
+      "name": "骆韦志",
+      "party": "无党籍",
+      "officialElected": true,
+      "gender": "男",
+      "incumbent": true
+    },
+    {
+      "id": "township:64000:64000370:001",
+      "candidacyRef": "township:64000:64000370:001",
+      "contestId": "township:64000:64000370",
+      "number": "1",
+      "name": "杜司伟 Andrew Isbabanal",
+      "party": "无党籍",
+      "officialElected": false,
+      "gender": "男",
+      "incumbent": true
+    },
+    {
+      "id": "township:64000:64000370:002",
+      "candidacyRef": "township:64000:64000370:002",
+      "contestId": "township:64000:64000370",
+      "number": "4",
+      "name": "陈德福",
+      "party": "无党籍",
+      "officialElected": true,
+      "gender": "男",
+      "incumbent": false
+    },
+    {
+      "id": "township:64000:64000370:003",
+      "candidacyRef": "township:64000:64000370:003",
+      "contestId": "township:64000:64000370",
+      "number": "2",
+      "name": "张志诚 Haisul· Ispalavi",
+      "party": "无党籍",
+      "officialElected": false,
+      "gender": "男",
+      "incumbent": false
+    },
+    {
+      "id": "township:64000:64000370:004",
+      "candidacyRef": "township:64000:64000370:004",
+      "contestId": "township:64000:64000370",
+      "number": "3",
+      "name": "伊斯坦大·贝雅夫·正福 Istanda· Paingav",
+      "party": "无党籍",
+      "officialElected": false,
+      "gender": "男",
+      "incumbent": false
+    },
+    {
+      "id": "township:64000:64000380:001",
+      "candidacyRef": "township:64000:64000380:001",
+      "contestId": "township:64000:64000380",
+      "number": "1",
+      "name": "孔贤杰",
+      "party": "无党籍",
+      "officialElected": true,
+      "gender": "男",
+      "incumbent": true
+    }
+  ],
+  "units": [
+    {
+      "id": "2026-11-28:township:64000:64000360:茂林區:多納里",
+      "county": "高雄市",
+      "countyOfficial": "高雄市",
+      "countyCode": "64000",
+      "town": "茂林区",
+      "townOfficial": "茂林區",
+      "townCode": "source:2026-mayor:64000:茂林區",
+      "townCodeStatus": "internal_source_key_not_official_code",
+      "name": "多纳里",
+      "nameOfficial": "多納里",
+      "sourceCode": null,
+      "sourceCodeStatus": "not_in_source_pending",
+      "cecTownId": "360",
+      "cecVillageId": "003",
+      "referenceMapId": "64000360003",
+      "districtCode": "00",
+      "contestId": "township:64000:64000360",
+      "unitType": "village",
+      "statistics": {
+        "registered_voters": 502,
+        "ballots_cast": 453,
+        "valid_votes": 398,
+        "invalid_votes": 55
+      },
+      "votes": [
+        [
+          "township:64000:64000360:001",
+          398
+        ]
+      ],
+      "stationIds": [
+        "0134"
+      ],
+      "stationEvidence": [
+        {
+          "id": "0134",
+          "sourcePR": 801,
+          "mappingSheetRow": 164,
+          "ballotPolicyOperationsPDFPage": 34,
+          "sourceVotePR": 805,
+          "statisticsPage": "SD_64000003600000000.html",
+          "statisticsRow": "0134",
+          "candidatePage": "TD_64000003600000134.html"
+        }
+      ],
+      "candidateCsvRows": {
+        "township:64000:64000360:001": 4
+      },
+      "sourceGrain": "explicit_station_village_mapping",
+      "sourceId": "805:raw/tv.csv",
+      "verification": "source_and_parent_reconciled",
+      "boundaryStatus": "missing",
+      "comparability": "unverified"
+    },
+    {
+      "id": "2026-11-28:township:64000:64000360:茂林區:茂林里",
+      "county": "高雄市",
+      "countyOfficial": "高雄市",
+      "countyCode": "64000",
+      "town": "茂林区",
+      "townOfficial": "茂林區",
+      "townCode": "source:2026-mayor:64000:茂林區",
+      "townCodeStatus": "internal_source_key_not_official_code",
+      "name": "茂林里",
+      "nameOfficial": "茂林里",
+      "sourceCode": null,
+      "sourceCodeStatus": "not_in_source_pending",
+      "cecTownId": "360",
+      "cecVillageId": "001",
+      "referenceMapId": "64000360001",
+      "districtCode": "00",
+      "contestId": "township:64000:64000360",
+      "unitType": "village",
+      "statistics": {
+        "registered_voters": 719,
+        "ballots_cast": 637,
+        "valid_votes": 575,
+        "invalid_votes": 62
+      },
+      "votes": [
+        [
+          "township:64000:64000360:001",
+          575
+        ]
+      ],
+      "stationIds": [
+        "0136"
+      ],
+      "stationEvidence": [
+        {
+          "id": "0136",
+          "sourcePR": 801,
+          "mappingSheetRow": 166,
+          "ballotPolicyOperationsPDFPage": 34,
+          "sourceVotePR": 805,
+          "statisticsPage": "SD_64000003600000000.html",
+          "statisticsRow": "0136",
+          "candidatePage": "TD_64000003600000136.html"
+        }
+      ],
+      "candidateCsvRows": {
+        "township:64000:64000360:001": 2
+      },
+      "sourceGrain": "explicit_station_village_mapping",
+      "sourceId": "805:raw/tv.csv",
+      "verification": "source_and_parent_reconciled",
+      "boundaryStatus": "missing",
+      "comparability": "unverified"
+    },
+    {
+      "id": "2026-11-28:township:64000:64000360:茂林區:萬山里",
+      "county": "高雄市",
+      "countyOfficial": "高雄市",
+      "countyCode": "64000",
+      "town": "茂林区",
+      "townOfficial": "茂林區",
+      "townCode": "source:2026-mayor:64000:茂林區",
+      "townCodeStatus": "internal_source_key_not_official_code",
+      "name": "万山里",
+      "nameOfficial": "萬山里",
+      "sourceCode": null,
+      "sourceCodeStatus": "not_in_source_pending",
+      "cecTownId": "360",
+      "cecVillageId": "002",
+      "referenceMapId": "64000360002",
+      "districtCode": "00",
+      "contestId": "township:64000:64000360",
+      "unitType": "village",
+      "statistics": {
+        "registered_voters": 361,
+        "ballots_cast": 321,
+        "valid_votes": 299,
+        "invalid_votes": 22
+      },
+      "votes": [
+        [
+          "township:64000:64000360:001",
+          299
+        ]
+      ],
+      "stationIds": [
+        "0135"
+      ],
+      "stationEvidence": [
+        {
+          "id": "0135",
+          "sourcePR": 801,
+          "mappingSheetRow": 165,
+          "ballotPolicyOperationsPDFPage": 34,
+          "sourceVotePR": 805,
+          "statisticsPage": "SD_64000003600000000.html",
+          "statisticsRow": "0135",
+          "candidatePage": "TD_64000003600000135.html"
+        }
+      ],
+      "candidateCsvRows": {
+        "township:64000:64000360:001": 3
+      },
+      "sourceGrain": "explicit_station_village_mapping",
+      "sourceId": "805:raw/tv.csv",
+      "verification": "source_and_parent_reconciled",
+      "boundaryStatus": "missing",
+      "comparability": "unverified"
+    },
+    {
+      "id": "2026-11-28:township:64000:64000370:桃源區:勤和里",
+      "county": "高雄市",
+      "countyOfficial": "高雄市",
+      "countyCode": "64000",
+      "town": "桃源区",
+      "townOfficial": "桃源區",
+      "townCode": "source:2026-mayor:64000:桃源區",
+      "townCodeStatus": "internal_source_key_not_official_code",
+      "name": "勤和里",
+      "nameOfficial": "勤和里",
+      "sourceCode": null,
+      "sourceCodeStatus": "not_in_source_pending",
+      "cecTownId": "370",
+      "cecVillageId": "005",
+      "referenceMapId": "64000370005",
+      "districtCode": "00",
+      "contestId": "township:64000:64000370",
+      "unitType": "village",
+      "statistics": {
+        "registered_voters": 216,
+        "ballots_cast": 185,
+        "valid_votes": 182,
+        "invalid_votes": 3
+      },
+      "votes": [
+        [
+          "township:64000:64000370:001",
+          34
+        ],
+        [
+          "township:64000:64000370:003",
+          43
+        ],
+        [
+          "township:64000:64000370:004",
+          28
+        ],
+        [
+          "township:64000:64000370:002",
+          77
+        ]
+      ],
+      "stationIds": [
+        "0004"
+      ],
+      "stationEvidence": [
+        {
+          "id": "0004",
+          "sourcePR": 801,
+          "mappingSheetRow": 7,
+          "ballotPolicyOperationsPDFPage": 34,
+          "sourceVotePR": 805,
+          "statisticsPage": "SD_64000003700000000.html",
+          "statisticsRow": "0004",
+          "candidatePage": "TD_64000003700000004.html"
+        }
+      ],
+      "candidateCsvRows": {
+        "township:64000:64000370:001": 21,
+        "township:64000:64000370:003": 22,
+        "township:64000:64000370:004": 23,
+        "township:64000:64000370:002": 24
+      },
+      "sourceGrain": "explicit_station_village_mapping",
+      "sourceId": "805:raw/tv.csv",
+      "verification": "source_and_parent_reconciled",
+      "boundaryStatus": "missing",
+      "comparability": "unverified"
+    },
+    {
+      "id": "2026-11-28:township:64000:64000370:桃源區:寶山里",
+      "county": "高雄市",
+      "countyOfficial": "高雄市",
+      "countyCode": "64000",
+      "town": "桃源区",
+      "townOfficial": "桃源區",
+      "townCode": "source:2026-mayor:64000:桃源區",
+      "townCodeStatus": "internal_source_key_not_official_code",
+      "name": "宝山里",
+      "nameOfficial": "寶山里",
+      "sourceCode": null,
+      "sourceCodeStatus": "not_in_source_pending",
+      "cecTownId": "370",
+      "cecVillageId": "002",
+      "referenceMapId": "64000370002",
+      "districtCode": "00",
+      "contestId": "township:64000:64000370",
+      "unitType": "village",
+      "statistics": {
+        "registered_voters": 425,
+        "ballots_cast": 367,
+        "valid_votes": 358,
+        "invalid_votes": 9
+      },
+      "votes": [
+        [
+          "township:64000:64000370:001",
+          44
+        ],
+        [
+          "township:64000:64000370:003",
+          57
+        ],
+        [
+          "township:64000:64000370:004",
+          71
+        ],
+        [
+          "township:64000:64000370:002",
+          186
+        ]
+      ],
+      "stationIds": [
+        "0008"
+      ],
+      "stationEvidence": [
+        {
+          "id": "0008",
+          "sourcePR": 801,
+          "mappingSheetRow": 11,
+          "ballotPolicyOperationsPDFPage": 34,
+          "sourceVotePR": 805,
+          "statisticsPage": "SD_64000003700000000.html",
+          "statisticsRow": "0008",
+          "candidatePage": "TD_64000003700000008.html"
+        }
+      ],
+      "candidateCsvRows": {
+        "township:64000:64000370:001": 9,
+        "township:64000:64000370:003": 10,
+        "township:64000:64000370:004": 11,
+        "township:64000:64000370:002": 12
+      },
+      "sourceGrain": "explicit_station_village_mapping",
+      "sourceId": "805:raw/tv.csv",
+      "verification": "source_and_parent_reconciled",
+      "boundaryStatus": "missing",
+      "comparability": "unverified"
+    },
+    {
+      "id": "2026-11-28:township:64000:64000370:桃源區:建山里",
+      "county": "高雄市",
+      "countyOfficial": "高雄市",
+      "countyCode": "64000",
+      "town": "桃源区",
+      "townOfficial": "桃源區",
+      "townCode": "source:2026-mayor:64000:桃源區",
+      "townCodeStatus": "internal_source_key_not_official_code",
+      "name": "建山里",
+      "nameOfficial": "建山里",
+      "sourceCode": null,
+      "sourceCodeStatus": "not_in_source_pending",
+      "cecTownId": "370",
+      "cecVillageId": "003",
+      "referenceMapId": "64000370003",
+      "districtCode": "00",
+      "contestId": "township:64000:64000370",
+      "unitType": "village",
+      "statistics": {
+        "registered_voters": 593,
+        "ballots_cast": 472,
+        "valid_votes": 468,
+        "invalid_votes": 4
+      },
+      "votes": [
+        [
+          "township:64000:64000370:001",
+          186
+        ],
+        [
+          "township:64000:64000370:003",
+          119
+        ],
+        [
+          "township:64000:64000370:004",
+          85
+        ],
+        [
+          "township:64000:64000370:002",
+          78
+        ]
+      ],
+      "stationIds": [
+        "0007"
+      ],
+      "stationEvidence": [
+        {
+          "id": "0007",
+          "sourcePR": 801,
+          "mappingSheetRow": 10,
+          "ballotPolicyOperationsPDFPage": 34,
+          "sourceVotePR": 805,
+          "statisticsPage": "SD_64000003700000000.html",
+          "statisticsRow": "0007",
+          "candidatePage": "TD_64000003700000007.html"
+        }
+      ],
+      "candidateCsvRows": {
+        "township:64000:64000370:001": 13,
+        "township:64000:64000370:003": 14,
+        "township:64000:64000370:004": 15,
+        "township:64000:64000370:002": 16
+      },
+      "sourceGrain": "explicit_station_village_mapping",
+      "sourceId": "805:raw/tv.csv",
+      "verification": "source_and_parent_reconciled",
+      "boundaryStatus": "missing",
+      "comparability": "unverified"
+    },
+    {
+      "id": "2026-11-28:township:64000:64000370:桃源區:復興里",
+      "county": "高雄市",
+      "countyOfficial": "高雄市",
+      "countyCode": "64000",
+      "town": "桃源区",
+      "townOfficial": "桃源區",
+      "townCode": "source:2026-mayor:64000:桃源區",
+      "townCodeStatus": "internal_source_key_not_official_code",
+      "name": "复兴里",
+      "nameOfficial": "復興里",
+      "sourceCode": null,
+      "sourceCodeStatus": "not_in_source_pending",
+      "cecTownId": "370",
+      "cecVillageId": "006",
+      "referenceMapId": "64000370006",
+      "districtCode": "00",
+      "contestId": "township:64000:64000370",
+      "unitType": "village",
+      "statistics": {
+        "registered_voters": 269,
+        "ballots_cast": 224,
+        "valid_votes": 223,
+        "invalid_votes": 1
+      },
+      "votes": [
+        [
+          "township:64000:64000370:001",
+          56
+        ],
+        [
+          "township:64000:64000370:003",
+          50
+        ],
+        [
+          "township:64000:64000370:004",
+          83
+        ],
+        [
+          "township:64000:64000370:002",
+          34
+        ]
+      ],
+      "stationIds": [
+        "0003"
+      ],
+      "stationEvidence": [
+        {
+          "id": "0003",
+          "sourcePR": 801,
+          "mappingSheetRow": 6,
+          "ballotPolicyOperationsPDFPage": 34,
+          "sourceVotePR": 805,
+          "statisticsPage": "SD_64000003700000000.html",
+          "statisticsRow": "0003",
+          "candidatePage": "TD_64000003700000003.html"
+        }
+      ],
+      "candidateCsvRows": {
+        "township:64000:64000370:001": 25,
+        "township:64000:64000370:003": 26,
+        "township:64000:64000370:004": 27,
+        "township:64000:64000370:002": 28
+      },
+      "sourceGrain": "explicit_station_village_mapping",
+      "sourceId": "805:raw/tv.csv",
+      "verification": "source_and_parent_reconciled",
+      "boundaryStatus": "missing",
+      "comparability": "unverified"
+    },
+    {
+      "id": "2026-11-28:township:64000:64000370:桃源區:拉芙蘭里",
+      "county": "高雄市",
+      "countyOfficial": "高雄市",
+      "countyCode": "64000",
+      "town": "桃源区",
+      "townOfficial": "桃源區",
+      "townCode": "source:2026-mayor:64000:桃源區",
+      "townCodeStatus": "internal_source_key_not_official_code",
+      "name": "拉芙兰里",
+      "nameOfficial": "拉芙蘭里",
+      "sourceCode": null,
+      "sourceCodeStatus": "not_in_source_pending",
+      "cecTownId": "370",
+      "cecVillageId": "007",
+      "referenceMapId": "64000370007",
+      "districtCode": "00",
+      "contestId": "township:64000:64000370",
+      "unitType": "village",
+      "statistics": {
+        "registered_voters": 255,
+        "ballots_cast": 205,
+        "valid_votes": 203,
+        "invalid_votes": 2
+      },
+      "votes": [
+        [
+          "township:64000:64000370:001",
+          47
+        ],
+        [
+          "township:64000:64000370:003",
+          97
+        ],
+        [
+          "township:64000:64000370:004",
+          45
+        ],
+        [
+          "township:64000:64000370:002",
+          14
+        ]
+      ],
+      "stationIds": [
+        "0002"
+      ],
+      "stationEvidence": [
+        {
+          "id": "0002",
+          "sourcePR": 801,
+          "mappingSheetRow": 4,
+          "ballotPolicyOperationsPDFPage": 34,
+          "sourceVotePR": 805,
+          "statisticsPage": "SD_64000003700000000.html",
+          "statisticsRow": "0002",
+          "candidatePage": "TD_64000003700000002.html"
+        }
+      ],
+      "candidateCsvRows": {
+        "township:64000:64000370:001": 29,
+        "township:64000:64000370:003": 30,
+        "township:64000:64000370:004": 31,
+        "township:64000:64000370:002": 32
+      },
+      "sourceGrain": "explicit_station_village_mapping",
+      "sourceId": "805:raw/tv.csv",
+      "verification": "source_and_parent_reconciled",
+      "boundaryStatus": "missing",
+      "comparability": "unverified"
+    },
+    {
+      "id": "2026-11-28:township:64000:64000370:桃源區:桃源里",
+      "county": "高雄市",
+      "countyOfficial": "高雄市",
+      "countyCode": "64000",
+      "town": "桃源区",
+      "townOfficial": "桃源區",
+      "townCode": "source:2026-mayor:64000:桃源區",
+      "townCodeStatus": "internal_source_key_not_official_code",
+      "name": "桃源里",
+      "nameOfficial": "桃源里",
+      "sourceCode": null,
+      "sourceCodeStatus": "not_in_source_pending",
+      "cecTownId": "370",
+      "cecVillageId": "001",
+      "referenceMapId": "64000370001",
+      "districtCode": "00",
+      "contestId": "township:64000:64000370",
+      "unitType": "village",
+      "statistics": {
+        "registered_voters": 737,
+        "ballots_cast": 572,
+        "valid_votes": 564,
+        "invalid_votes": 8
+      },
+      "votes": [
+        [
+          "township:64000:64000370:001",
+          111
+        ],
+        [
+          "township:64000:64000370:003",
+          157
+        ],
+        [
+          "township:64000:64000370:004",
+          122
+        ],
+        [
+          "township:64000:64000370:002",
+          174
+        ]
+      ],
+      "stationIds": [
+        "0005"
+      ],
+      "stationEvidence": [
+        {
+          "id": "0005",
+          "sourcePR": 801,
+          "mappingSheetRow": 8,
+          "ballotPolicyOperationsPDFPage": 34,
+          "sourceVotePR": 805,
+          "statisticsPage": "SD_64000003700000000.html",
+          "statisticsRow": "0005",
+          "candidatePage": "TD_64000003700000005.html"
+        }
+      ],
+      "candidateCsvRows": {
+        "township:64000:64000370:001": 5,
+        "township:64000:64000370:003": 6,
+        "township:64000:64000370:004": 7,
+        "township:64000:64000370:002": 8
+      },
+      "sourceGrain": "explicit_station_village_mapping",
+      "sourceId": "805:raw/tv.csv",
+      "verification": "source_and_parent_reconciled",
+      "boundaryStatus": "missing",
+      "comparability": "unverified"
+    },
+    {
+      "id": "2026-11-28:township:64000:64000370:桃源區:梅山里",
+      "county": "高雄市",
+      "countyOfficial": "高雄市",
+      "countyCode": "64000",
+      "town": "桃源区",
+      "townOfficial": "桃源區",
+      "townCode": "source:2026-mayor:64000:桃源區",
+      "townCodeStatus": "internal_source_key_not_official_code",
+      "name": "梅山里",
+      "nameOfficial": "梅山里",
+      "sourceCode": null,
+      "sourceCodeStatus": "not_in_source_pending",
+      "cecTownId": "370",
+      "cecVillageId": "008",
+      "referenceMapId": "64000370008",
+      "districtCode": "00",
+      "contestId": "township:64000:64000370",
+      "unitType": "village",
+      "statistics": {
+        "registered_voters": 256,
+        "ballots_cast": 218,
+        "valid_votes": 216,
+        "invalid_votes": 2
+      },
+      "votes": [
+        [
+          "township:64000:64000370:001",
+          34
+        ],
+        [
+          "township:64000:64000370:003",
+          75
+        ],
+        [
+          "township:64000:64000370:004",
+          80
+        ],
+        [
+          "township:64000:64000370:002",
+          27
+        ]
+      ],
+      "stationIds": [
+        "0001"
+      ],
+      "stationEvidence": [
+        {
+          "id": "0001",
+          "sourcePR": 801,
+          "mappingSheetRow": 3,
+          "ballotPolicyOperationsPDFPage": 34,
+          "sourceVotePR": 805,
+          "statisticsPage": "SD_64000003700000000.html",
+          "statisticsRow": "0001",
+          "candidatePage": "TD_64000003700000001.html"
+        }
+      ],
+      "candidateCsvRows": {
+        "township:64000:64000370:001": 33,
+        "township:64000:64000370:003": 34,
+        "township:64000:64000370:004": 35,
+        "township:64000:64000370:002": 36
+      },
+      "sourceGrain": "explicit_station_village_mapping",
+      "sourceId": "805:raw/tv.csv",
+      "verification": "source_and_parent_reconciled",
+      "boundaryStatus": "missing",
+      "comparability": "unverified"
+    },
+    {
+      "id": "2026-11-28:township:64000:64000370:桃源區:高中里",
+      "county": "高雄市",
+      "countyOfficial": "高雄市",
+      "countyCode": "64000",
+      "town": "桃源区",
+      "townOfficial": "桃源區",
+      "townCode": "source:2026-mayor:64000:桃源區",
+      "townCodeStatus": "internal_source_key_not_official_code",
+      "name": "高中里",
+      "nameOfficial": "高中里",
+      "sourceCode": null,
+      "sourceCodeStatus": "not_in_source_pending",
+      "cecTownId": "370",
+      "cecVillageId": "004",
+      "referenceMapId": "64000370004",
+      "districtCode": "00",
+      "contestId": "township:64000:64000370",
+      "unitType": "village",
+      "statistics": {
+        "registered_voters": 626,
+        "ballots_cast": 483,
+        "valid_votes": 477,
+        "invalid_votes": 6
+      },
+      "votes": [
+        [
+          "township:64000:64000370:001",
+          84
+        ],
+        [
+          "township:64000:64000370:003",
+          137
+        ],
+        [
+          "township:64000:64000370:004",
+          109
+        ],
+        [
+          "township:64000:64000370:002",
+          147
+        ]
+      ],
+      "stationIds": [
+        "0006"
+      ],
+      "stationEvidence": [
+        {
+          "id": "0006",
+          "sourcePR": 801,
+          "mappingSheetRow": 9,
+          "ballotPolicyOperationsPDFPage": 34,
+          "sourceVotePR": 805,
+          "statisticsPage": "SD_64000003700000000.html",
+          "statisticsRow": "0006",
+          "candidatePage": "TD_64000003700000006.html"
+        }
+      ],
+      "candidateCsvRows": {
+        "township:64000:64000370:001": 17,
+        "township:64000:64000370:003": 18,
+        "township:64000:64000370:004": 19,
+        "township:64000:64000370:002": 20
+      },
+      "sourceGrain": "explicit_station_village_mapping",
+      "sourceId": "805:raw/tv.csv",
+      "verification": "source_and_parent_reconciled",
+      "boundaryStatus": "missing",
+      "comparability": "unverified"
+    },
+    {
+      "id": "2026-11-28:township:64000:64000380:那瑪夏區:南沙魯里",
+      "county": "高雄市",
+      "countyOfficial": "高雄市",
+      "countyCode": "64000",
+      "town": "那玛夏区",
+      "townOfficial": "那瑪夏區",
+      "townCode": "source:2026-mayor:64000:那瑪夏區",
+      "townCodeStatus": "internal_source_key_not_official_code",
+      "name": "南沙鲁里",
+      "nameOfficial": "南沙魯里",
+      "sourceCode": null,
+      "sourceCodeStatus": "not_in_source_pending",
+      "cecTownId": "380",
+      "cecVillageId": "003",
+      "referenceMapId": "64000380003",
+      "districtCode": "00",
+      "contestId": "township:64000:64000380",
+      "unitType": "village",
+      "statistics": {
+        "registered_voters": 453,
+        "ballots_cast": 371,
+        "valid_votes": 338,
+        "invalid_votes": 33
+      },
+      "votes": [
+        [
+          "township:64000:64000380:001",
+          338
+        ]
+      ],
+      "stationIds": [
+        "0012"
+      ],
+      "stationEvidence": [
+        {
+          "id": "0012",
+          "sourcePR": 801,
+          "mappingSheetRow": 15,
+          "ballotPolicyOperationsPDFPage": 34,
+          "sourceVotePR": 805,
+          "statisticsPage": "SD_64000003800000000.html",
+          "statisticsRow": "0012",
+          "candidatePage": "TD_64000003800000012.html"
+        }
+      ],
+      "candidateCsvRows": {
+        "township:64000:64000380:001": 39
+      },
+      "sourceGrain": "explicit_station_village_mapping",
+      "sourceId": "805:raw/tv.csv",
+      "verification": "source_and_parent_reconciled",
+      "boundaryStatus": "missing",
+      "comparability": "unverified"
+    },
+    {
+      "id": "2026-11-28:township:64000:64000380:那瑪夏區:瑪星哈蘭里",
+      "county": "高雄市",
+      "countyOfficial": "高雄市",
+      "countyCode": "64000",
+      "town": "那玛夏区",
+      "townOfficial": "那瑪夏區",
+      "townCode": "source:2026-mayor:64000:那瑪夏區",
+      "townCodeStatus": "internal_source_key_not_official_code",
+      "name": "玛星哈兰里",
+      "nameOfficial": "瑪星哈蘭里",
+      "sourceCode": null,
+      "sourceCodeStatus": "not_in_source_pending",
+      "cecTownId": "380",
+      "cecVillageId": "004",
+      "referenceMapId": "64000380004",
+      "districtCode": "00",
+      "contestId": "township:64000:64000380",
+      "unitType": "village",
+      "statistics": {
+        "registered_voters": 490,
+        "ballots_cast": 422,
+        "valid_votes": 391,
+        "invalid_votes": 31
+      },
+      "votes": [
+        [
+          "township:64000:64000380:001",
+          391
+        ]
+      ],
+      "stationIds": [
+        "0010"
+      ],
+      "stationEvidence": [
+        {
+          "id": "0010",
+          "sourcePR": 801,
+          "mappingSheetRow": 13,
+          "ballotPolicyOperationsPDFPage": 34,
+          "sourceVotePR": 805,
+          "statisticsPage": "SD_64000003800000000.html",
+          "statisticsRow": "0010",
+          "candidatePage": "TD_64000003800000010.html"
+        }
+      ],
+      "candidateCsvRows": {
+        "township:64000:64000380:001": 40
+      },
+      "sourceGrain": "explicit_station_village_mapping",
+      "sourceId": "805:raw/tv.csv",
+      "verification": "source_and_parent_reconciled",
+      "boundaryStatus": "missing",
+      "comparability": "unverified"
+    },
+    {
+      "id": "2026-11-28:township:64000:64000380:那瑪夏區:瑪雅里",
+      "county": "高雄市",
+      "countyOfficial": "高雄市",
+      "countyCode": "64000",
+      "town": "那玛夏区",
+      "townOfficial": "那瑪夏區",
+      "townCode": "source:2026-mayor:64000:那瑪夏區",
+      "townCodeStatus": "internal_source_key_not_official_code",
+      "name": "玛雅里",
+      "nameOfficial": "瑪雅里",
+      "sourceCode": null,
+      "sourceCodeStatus": "not_in_source_pending",
+      "cecTownId": "380",
+      "cecVillageId": "002",
+      "referenceMapId": "64000380002",
+      "districtCode": "00",
+      "contestId": "township:64000:64000380",
+      "unitType": "village",
+      "statistics": {
+        "registered_voters": 613,
+        "ballots_cast": 498,
+        "valid_votes": 444,
+        "invalid_votes": 54
+      },
+      "votes": [
+        [
+          "township:64000:64000380:001",
+          444
+        ]
+      ],
+      "stationIds": [
+        "0011"
+      ],
+      "stationEvidence": [
+        {
+          "id": "0011",
+          "sourcePR": 801,
+          "mappingSheetRow": 14,
+          "ballotPolicyOperationsPDFPage": 34,
+          "sourceVotePR": 805,
+          "statisticsPage": "SD_64000003800000000.html",
+          "statisticsRow": "0011",
+          "candidatePage": "TD_64000003800000011.html"
+        }
+      ],
+      "candidateCsvRows": {
+        "township:64000:64000380:001": 38
+      },
+      "sourceGrain": "explicit_station_village_mapping",
+      "sourceId": "805:raw/tv.csv",
+      "verification": "source_and_parent_reconciled",
+      "boundaryStatus": "missing",
+      "comparability": "unverified"
+    },
+    {
+      "id": "2026-11-28:township:64000:64000380:那瑪夏區:達卡努瓦里",
+      "county": "高雄市",
+      "countyOfficial": "高雄市",
+      "countyCode": "64000",
+      "town": "那玛夏区",
+      "townOfficial": "那瑪夏區",
+      "townCode": "source:2026-mayor:64000:那瑪夏區",
+      "townCodeStatus": "internal_source_key_not_official_code",
+      "name": "达卡努瓦里",
+      "nameOfficial": "達卡努瓦里",
+      "sourceCode": null,
+      "sourceCodeStatus": "not_in_source_pending",
+      "cecTownId": "380",
+      "cecVillageId": "001",
+      "referenceMapId": "64000380001",
+      "districtCode": "00",
+      "contestId": "township:64000:64000380",
+      "unitType": "village",
+      "statistics": {
+        "registered_voters": 830,
+        "ballots_cast": 654,
+        "valid_votes": 605,
+        "invalid_votes": 49
+      },
+      "votes": [
+        [
+          "township:64000:64000380:001",
+          605
+        ]
+      ],
+      "stationIds": [
+        "0009"
+      ],
+      "stationEvidence": [
+        {
+          "id": "0009",
+          "sourcePR": 801,
+          "mappingSheetRow": 12,
+          "ballotPolicyOperationsPDFPage": 34,
+          "sourceVotePR": 805,
+          "statisticsPage": "SD_64000003800000000.html",
+          "statisticsRow": "0009",
+          "candidatePage": "TD_64000003800000009.html"
+        }
+      ],
+      "candidateCsvRows": {
+        "township:64000:64000380:001": 37
+      },
+      "sourceGrain": "explicit_station_village_mapping",
+      "sourceId": "805:raw/tv.csv",
+      "verification": "source_and_parent_reconciled",
+      "boundaryStatus": "missing",
+      "comparability": "unverified"
+    }
+  ],
+  "provenance": [
+    {
+      "id": "805:raw/tv.csv",
+      "url": "https://taiwanvotes.tw/data/csv/%E5%8E%9F%E4%BD%8F%E6%B0%91%E5%8D%80%E9%95%B7_2026_%E9%AB%98%E9%9B%84%E5%B8%82.csv",
+      "sha256": "13488f880fac2d46d3423a80367f60aa5350071aca783b688511311fa1a4e454",
+      "file": "sources/history-expansion/research/2026-kaohsiung-indigenous-district-executive-village-returns/precinct-pages-and-village-csv.tar.gz",
+      "archiveMember": "raw/tv.csv",
+      "locator": "39 candidate vote cells; original CSV rows",
+      "delivery": "public_cec_data_distribution",
+      "access": "record"
+    },
+    {
+      "id": "805:operations",
+      "url": "https://web.cec.gov.tw/api/file/591d12b3-cf91-4c6e-8fed-2273bc6f24ad.pdf",
+      "sha256": "b6af8680b5b17b80cb6bc1f979412b115931eb973fdfe27d3b35179e355db31a",
+      "file": "sources/history-expansion/research/2026-kaohsiung-indigenous-district-executive-village-returns/precinct-pages-and-village-csv.tar.gz",
+      "archiveMember": "operations.pdf",
+      "locator": "page 34 ballot-specific electorate",
+      "delivery": "official_original",
+      "access": "record"
+    },
+    {
+      "id": "801:scope",
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/51ffee99ec64ae2abc3a190599244f2d5b7c4c81/sources/history-expansion/research/2026-kaohsiung-mayor-village-returns/station-statistics.json.gz",
+      "sha256": "4b0d96e26d3883b405adefd3719ce06f945db1a964b40511d58c743fec76de7c",
+      "file": "sources/history-expansion/research/2026-kaohsiung-mayor-village-returns/station-statistics.json.gz",
+      "locator": "expanded ODS row and 15 station scope records",
+      "delivery": "official_original_transcription",
+      "access": "record"
+    }
+  ],
+  "verification": {
+    "cec": {
+      "status": "record",
+      "researchPRs": [
+        801,
+        805
+      ]
+    },
+    "taiwanvotes": {
+      "status": "record",
+      "matchingCells": 39,
+      "independence": "not independently verified"
+    },
+    "nccu": {
+      "status": "unchecked"
+    },
+    "decision": "分票种逐所与村里四项、候选票及3场上级结果闭合；参考地图不确认当届精确边界；签章当选附件未独立核对。"
+  },
+  "acceptance": {
+    "researchPR": 805,
+    "parentChecks": 18,
+    "reviewer": "主 Chat",
+    "date": "2026-12-13"
+  }
+}
