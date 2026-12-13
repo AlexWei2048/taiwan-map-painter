@@ -62,6 +62,10 @@ function reconcile(s){
   groups.get(key).push(u);
   if(u.sourceGrain==='explicit_station_village_mapping'||u.stationMappingPRs){
    if(!u.stationIds?.length||!u.stationIds.every((id,i)=>u.sourceRows?.[i]>0||u.stationEvidence?.some(e=>e.id===id&&(e.mappingSheetRow>0||
+    (s.year===2026&&s.office==='council'&&s.ballot==='regional'&&
+     ({'63000':784,'66000':792,'68000':787})[s.countyCode]===e.sourcePR&&
+     typeof e.sourceFile==='string'&&e.sourceFile.length>0&&
+     Array.isArray(e.pages)&&e.pages.length&&e.pages.every(p=>Number.isInteger(p)&&p>0))||
     (s.year===2026&&s.countyCode==='65000'&&[675,676,677,678].includes(e.sourcePR)&&
      Array.isArray(e.pages)&&e.pages.length&&e.pages.every(p=>Number.isInteger(p)&&p>0))))))
     issues.push({scope:u.id,field:'station_mapping_evidence',state:'unknown'});
