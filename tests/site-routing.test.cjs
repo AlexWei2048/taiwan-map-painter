@@ -31,3 +31,10 @@ test('Fresh canvas no longer overrides free defaults with a prediction session',
  assert.match(app,/const defaults=\(\)=>\(\{[^\n]*workspaceMode:'free'/);
  assert.doesNotMatch(workspace,/if\(!localStorage\.getItem\(KEY\)\)\{state\.workspaceMode='prediction'/);
 });
+
+test('Empty homepage uses the 2026 county mayor candidate results; explicit routes are preserved',()=>{
+ const home='#/history/mayor/2026?level=county&metric=party&view=candidates';
+ assert.equal(R.initialHash(''),home);
+ assert.deepEqual(R.parse(R.initialHash('')),{mode:'history',office:'mayor',year:2026,county:'',level:'county',metric:'party',view:'candidates'});
+ for(const hash of ['#/free/county','#/history/mayor/2022/台北市','#/history/council/2026?level=village','#/prediction/2026/mayor','#plan-v1=example','#invalid'])assert.equal(R.initialHash(hash),hash);
+});
