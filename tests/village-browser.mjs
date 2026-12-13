@@ -411,7 +411,7 @@ test('Village map stays above default candidate results and drills county then t
  await p.locator('#closeHistoryResult').click();await p.click('#villageView-statistics');assert.ok(await p.locator('#villageMap').isVisible());await p.click('#villageView-results');assert.ok(await p.locator('.village-grouped-table').isVisible());
 });
 
-test('Village offshore titles sit inside centered frames below every island, including on mobile and export',{timeout:90000},async t=>{
+test('Village offshore geometry retains canvas coordinates and titles stay centered inside frames on mobile and export',{timeout:90000},async t=>{
  const p=await page(t,route('president',2024));
  const map=p.locator('#villageMap');
  for(const width of [1920,390]){
@@ -422,11 +422,13 @@ test('Village offshore titles sit inside centered frames below every island, inc
    const shapes=[...g.querySelectorAll('path[data-island="'+c+'"]')],rs=shapes.map(p=>p.getBoundingClientRect());
    const left=Math.min(...rs.map(r=>r.left)),right=Math.max(...rs.map(r=>r.right)),bottom=Math.max(...rs.map(r=>r.bottom));
    return {c,inside:left>b.left&&right<b.right&&rs.every(r=>r.top>b.top)&&label.left>b.left&&label.right<b.right&&label.top>bottom&&label.bottom<b.bottom,
-    centered:Math.abs(left+right-b.left-b.right)<2&&Math.abs(label.left+label.right-b.left-b.right)<2,
+    labelCentered:Math.abs(label.left+label.right-b.left-b.right)<2,
+    sourceCoordinates:shapes.every(p=>p.getAttribute('d')===HistoryVillages.getData().features.get(p.dataset.unit)?.d&&!p.hasAttribute('transform')),
+    canvasFrame:(()=>{const canonical=typeof insetDefinitions==='function'?insetDefinitions().find(q=>q.county===c):null;if(!canonical)return false;const q=f.getBBox(),[l,t,r,bt]=canonical.box;return q.x<=l+0.01&&q.y<=t+0.01&&q.x+q.width>=r-0.01&&q.y+q.height>=bt+23-0.01})(),
     n:shapes.length,groups:shapes.filter(s=>s.dataset.combinedMembers).length,fills:shapes.map(s=>s.getAttribute('fill'))};
   }));
   assert.equal(boxes.length,3);
-  for(const x of boxes)assert.ok(x.inside&&x.centered,JSON.stringify(x));
+  for(const x of boxes)assert.ok(x.inside&&x.labelCentered&&x.sourceCoordinates&&x.canvasFrame,JSON.stringify(x));
   const m=boxes.find(x=>x.c==='连江县');
   assert.equal(m.n,9);assert.equal(m.groups,8);assert.equal(new Set(m.fills).size,1);assert.equal(m.fills[0],await p.evaluate(()=>predictionParty('中国国民党').color));
   await map.screenshot({path:'artifacts/village-browser/insets-'+width+'.png'});
@@ -435,6 +437,7 @@ test('Village offshore titles sit inside centered frames below every island, inc
  const file=await download;const raw=await readFile(await file.path(),'utf8');
  assert.equal((raw.match(/data-island="连江县"/g)||[]).length,9);
  assert.equal((raw.match(/data-inset-county=/g)||[]).length,3);
+ assert.ok(await p.evaluate(raw=>{const doc=new DOMParser().parseFromString(raw,'image/svg+xml');const paths=[...doc.querySelectorAll('path[data-island]')];return paths.length>0&&paths.every(x=>!x.hasAttribute('transform')&&x.getAttribute('d')===HistoryVillages.getData().features.get(x.dataset.unit)?.d)},raw),'Export must preserve the same unshifted village geometry');
  assert.match(raw,/合并统计单元整组着色/);
  await map.locator('[data-scope-id="连江县"]').click();await p.waitForFunction(()=>document.querySelector('#villageMap')?.dataset.labelTier==='town');
  assert.equal(await map.locator('[data-label-tier=town]').count(),4);
