@@ -1,14 +1,5 @@
 name: Build 2022 election history snapshot
 on:
-  push:
-    branches: [main]
-    paths:
-      - scripts/build_history_2022.py
-      - scripts/enrich_history_2022_cec.py
-      - scripts/sync_history_2022_council.cjs
-      - assets/history-council-districts-2022.json
-      - history-local.js
-      - .github/workflows/history-2022.yml
   workflow_dispatch:
 permissions:
   contents: write
@@ -17,10 +8,13 @@ concurrency:
   cancel-in-progress: false
 jobs:
   build:
+    if: github.ref_type == 'branch' && startsWith(github.ref_name, 'release/')
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -37,5 +31,5 @@ jobs:
           git add assets/history-2022.json
           if ! git diff --cached --quiet; then
             git commit -m "Synchronize 2022 council metadata while preserving verified ward returns"
-            git push origin HEAD:main
+            bash scripts/push_release_branch.sh
           fi

@@ -1,12 +1,6 @@
 name: Verify New Taipei 2026 official overview
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - '.github/workflows/backfill-2026-new-taipei.yml'
-      - 'scripts/backfill_2026_new_taipei_overview.py'
-      - 'sources/election-2026/results-staging/new-taipei-official-overview-20261130.json'
 permissions:
   contents: write
 concurrency:
@@ -14,9 +8,12 @@ concurrency:
   cancel-in-progress: false
 jobs:
   reconcile:
+    if: github.ref_type == 'branch' && startsWith(github.ref_name, 'release/')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -30,5 +27,5 @@ jobs:
           git add -f reports/2026-new-taipei-overview-audit.json
           if ! git diff --cached --quiet; then
             git commit -m "Reconcile verified New Taipei official overview"
-            git push origin HEAD:main
+            bash scripts/push_release_branch.sh
           fi

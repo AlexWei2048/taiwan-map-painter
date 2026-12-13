@@ -1,10 +1,5 @@
 name: Verify and enrich 2022 mayoral town turnout
 on:
-  push:
-    branches: [main]
-    paths:
-      - scripts/enrich_history_2022_town_profiles.py
-      - .github/workflows/history-town-profiles.yml
   workflow_dispatch:
 permissions:
   contents: write
@@ -13,11 +8,13 @@ concurrency:
   cancel-in-progress: false
 jobs:
   enrich:
+    if: github.ref_type == 'branch' && startsWith(github.ref_name, 'release/')
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
         with:
+          fetch-depth: 0
           persist-credentials: true
       - uses: actions/setup-python@v5
         with:
@@ -38,5 +35,5 @@ jobs:
           git add assets/history-2022.json
           if ! git diff --cached --quiet; then
             git commit -m "Enrich 366 mayoral wards with CEC-verified 2022 voter turnout"
-            git push origin HEAD:main
+            bash scripts/push_release_branch.sh
           fi
