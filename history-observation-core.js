@@ -89,8 +89,8 @@ function overviewCombineMetrics(parts){
  const sum=k=>overviewStrictSum(parts.map(p=>p[k]));
  const registeredVoters=sum('registeredVoters'),ballotsCast=sum('ballotsCast'),validVotes=sum('validVotes'),invalidVotes=sum('invalidVotes');
  return {registeredVoters,ballotsCast,validVotes,invalidVotes,
- turnout:parts.every(p=>p.turnout!==null)&&parts.length?overviewRate(ballotsCast,registeredVoters):null,
- validRate:valid(invalidVotes)&&valid(validVotes)&&valid(ballotsCast)&&validVotes+invalidVotes===ballotsCast?overviewRate(validVotes,ballotsCast):null,
+ turnout:parts.every(p=>Number.isFinite(p.turnout))&&parts.length?overviewRate(ballotsCast,registeredVoters):null,
+ validRate:parts.every(p=>Number.isFinite(p.validRate))&&valid(invalidVotes)&&valid(validVotes)&&valid(ballotsCast)&&validVotes+invalidVotes===ballotsCast?overviewRate(validVotes,ballotsCast):null,
  candidateCount:sum('candidateCount'),electedCount:sum('electedCount')};
 }
 
