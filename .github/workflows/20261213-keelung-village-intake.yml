@@ -1,0 +1,81 @@
+name: Replay Keelung original precinct records and regenerate village audit
+on:
+  push:
+    branches: [chat/village-keelung-mayor-council-20261213]
+    paths: [.github/workflows/20261213-keelung-village-intake.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  intake:
+    if: github.ref == 'refs/heads/chat/village-keelung-mayor-council-20261213'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python -m pip install lxml
+      - name: Archive exact research packages
+        run: |
+          p=sources/history-expansion/research
+          git fetch --no-tags origin 9ce3c29de2dd5a10f2dcea126f334a0a4bd84f83
+          git checkout 9ce3c29de2dd5a10f2dcea126f334a0a4bd84f83 -- "$p/2026-keelung-mayor-precinct-returns" reports/research-handoffs/2026-keelung-mayor-precinct-returns.md
+          git fetch --no-tags origin 9e4e4ea5099ce93cc526827ba014d6db27ae1098
+          git checkout 9e4e4ea5099ce93cc526827ba014d6db27ae1098 -- "$p/2026-keelung-council-village-returns" reports/research-handoffs/2026-keelung-council-village-returns.md
+          git fetch --no-tags origin b8213e6b57074d71da31f48d4d726933b92e2c39
+          git checkout b8213e6b57074d71da31f48d4d726933b92e2c39 -- "$p/2026-keelung-mayor-village-rollup" reports/research-handoffs/2026-keelung-mayor-village-rollup.md
+      - name: Replay and compare archived original pages
+        run: |
+          python sources/history-expansion/research/2026-keelung-mayor-precinct-returns/verify.py assets/history-2026.json
+          python - <<'PY'
+          import tempfile, pathlib, shutil, subprocess, tarfile, json, gzip
+          root=pathlib.Path.cwd()
+          src=root/'sources/history-expansion/research/2026-keelung-council-village-returns'
+          with tempfile.TemporaryDirectory() as d:
+              work=pathlib.Path(d)
+              for n in ['verify.py','roster.py','villages.py','scope.ods']:
+                  shutil.copyfile(src/n,work/n)
+              shutil.copytree(src/'voter-scope',work/'voter-scope')
+              for f in sorted(src.glob('source-*.tar.gz')):
+                  with tarfile.open(f) as t:t.extractall(work,filter='data')
+              subprocess.run(['python','verify.py',str(root/'assets/history-2026.json')],cwd=work,check=True)
+              subprocess.run(['python','villages.py'],cwd=work,check=True)
+              for n in ['station-returns.json.gz','village-returns.json.gz']:
+                  assert json.loads(gzip.decompress((src/n).read_bytes()))==json.loads(gzip.decompress((work/n).read_bytes())),n
+              for n in ['scope-check.json','station-village-crosswalk.json','crosscheck.json']:
+                  assert json.loads((src/n).read_text())==json.loads((work/n).read_text()),n
+              assert json.loads(gzip.decompress((src/'source-manifest.json.gz').read_bytes()))==json.loads((work/'source-manifest.json').read_text())
+          PY
+      - name: Verify both formal shards and regenerate audit
+        run: |
+          node - <<'NODE'
+          const fs=require('fs'),z=require('zlib'),C=require('./history-village-core.js'),{reconcile}=require('./scripts/village-reconciliation.cjs');
+          const a=require('assert/strict');
+          const p='sources/history-expansion/research/';
+          for(const [office,dir,cells,checks] of [['mayor','2026-keelung-mayor-village-rollup',471,56],['council','2026-keelung-council-village-returns',1205,134]]){
+            const s=require('./assets/village-elections/2026-'+office+'-regional/10017.json');
+            const original=JSON.parse(z.gunzipSync(fs.readFileSync(p+dir+'/village-returns.json.gz')));
+            const by=new Map(original.map(v=>[v.contestId+'|'+v.townCecId+'|'+v.villageCecId,v]));
+            a.equal(by.size,157);a.equal(s.units.length,157);a.deepEqual(C.validate(s),[]);
+            for(const u of s.units){const v=by.get(u.contestId+'|'+u.cecTownId+'|'+u.cecVillageId);a.ok(v);a.deepEqual(u.statistics,v.statistics);a.deepEqual(Object.fromEntries(u.votes),v.candidateVotes);a.deepEqual(u.stationIds,v.stationNumbers);a.equal(u.sourceCode,null);a.equal(u.boundaryStatus,'missing')}
+            a.equal(s.units.reduce((n,u)=>n+u.votes.length,0),cells);
+            a.deepEqual(reconcile(s),{checks,issues:[]});
+          }
+          NODE
+          node scripts/audit_village_elections.cjs
+          node --test tests/village-election-core.test.cjs tests/village-evaluation.test.cjs
+          python tests/test_village_local_2026.py
+      - name: Commit verified sources and generated reports on this branch
+        run: |
+          git add reports/village-completeness.json reports/village-completeness.md reports/village-evaluation.json reports/village-backfill-queue.json reports/village-by-election-queue.json
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'data: archive Keelung original evidence and regenerate village audit'
+          git push origin HEAD:chat/village-keelung-mayor-council-20261213
