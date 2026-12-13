@@ -1,41 +1,21 @@
 {
   "schemaVersion": 1,
-  "release": "release/20261213-village-batch",
-  "base": "efe09d89e5e2853313164d0178c9420ec36ab279",
-  "stagedCandidate": "324a378ac06249fead7004d987847fe24fa1de78",
+  "release": "release/20261213-regional-village-dropdowns",
+  "base": "821349e0e3c3ae17e5bd9597dc4f14292eab5137",
+  "stagedCandidate": "6cfd579277fddf4a7d961c0231588eb74cd4b9d6",
   "acceptedCandidates": [
     {
-      "pr": 800,
-      "state": "source_replay_or_individual_correction_verified_combined_audit_pending"
+      "pr": 872,
+      "head": "d6214ce62991921fee1b64c5f5bff05b178d41de",
+      "state": "source_replay_previously_verified_shard_checks_repeated_combined_audit_pending"
     },
     {
-      "pr": 813,
-      "state": "source_replay_or_individual_correction_verified_combined_audit_pending"
-    },
-    {
-      "pr": 818,
-      "state": "source_replay_or_individual_correction_verified_combined_audit_pending"
-    },
-    {
-      "pr": 812,
-      "state": "source_replay_or_individual_correction_verified_combined_audit_pending"
-    },
-    {
-      "pr": 846,
-      "state": "source_replay_or_individual_correction_verified_combined_audit_pending"
-    },
-    {
-      "pr": 849,
-      "state": "source_replay_or_individual_correction_verified_combined_audit_pending"
-    },
-    {
-      "pr": 802,
-      "state": "source_replay_or_individual_correction_verified_combined_audit_pending"
+      "pr": 876,
+      "head": "7223b72d2aaccf0718cd3247a0a9bfe26f5930ba",
+      "state": "reviewed_ordering_fix_shared_cache_conflicts_resolved"
     }
   ],
-  "applyTainanGenderCorrection": true,
-  "purpose": "Integrate 13 reviewed village shards, preserve latest six UI/test paths, apply guarded Tainan gender correction, regenerate combined audits before full CI. PR 867 neighborhood-only evidence deferred pending exact original replay; no vote allocation.",
-  "preparationRevision": 4,
-  "checksumNote": "Verify exact reviewed changes against current published snapshot, then synchronize availability SHA-256 before all audits; preserve publication status/counts.",
-  "directoryNote": "Preserve strict result/directory identity check; synchronize two reviewed candidate records while retaining printed roster variant and all stable IDs."
+  "applyTainanGenderCorrection": false,
+  "purpose": "Integrate two 2026 regional council shards and historical dropdown ordering; preserve #875 party-only legend, rebuild regular/by-election/village audits and derived caches before full CI.",
+  "preparationRevision": 1
 }
