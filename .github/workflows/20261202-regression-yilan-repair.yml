@@ -1,8 +1,5 @@
 name: Validate Yilan original party and repair regression contracts
 on:
-  push:
-    branches: [main]
-    paths: ['.github/workflows/20261202-regression-yilan-repair.yml']
   workflow_dispatch:
 permissions:
   contents: write
@@ -11,12 +8,13 @@ concurrency:
   cancel-in-progress: false
 jobs:
   repair:
+    if: github.ref_type == 'branch' && startsWith(github.ref_name, 'release/')
     runs-on: ubuntu-latest
     timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: main
+          ref: ${{ github.ref }}
           fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
@@ -49,9 +47,9 @@ jobs:
           git add scripts/import_1994_original_return_checks.cjs scripts/import_1994_township_reviewed_checks.cjs history-local.js history-loader.js index.html map-v60.html tests/history-1994-yilan-blank-party.test.cjs
           git diff --cached --stat
           git fetch origin main
-          test "$(git rev-parse HEAD)" = "$(git rev-parse origin/main)"
+          git merge-base --is-ancestor origin/main HEAD
           git commit -m 'Resolve six 1994 Yilan official mixed-page party blanks with provenance'
-          git push origin HEAD:main
+          bash scripts/push_release_branch.sh
       - name: Repair stale regression contracts and restore static help
         run: python3 scripts/repair_regression_contracts_20261202.py
       - name: Verify all 556 Node regression checks
@@ -64,7 +62,7 @@ jobs:
         run: |
           git add test-ui-contract.cjs tests/history-trends.test.cjs tests/history-workspace.test.cjs tests/party-logo-coverage.test.cjs tests/runtime-release-contract.test.cjs tests/visual-regression.mjs index.html
           git fetch origin main
-          test "$(git rev-parse HEAD)" = "$(git rev-parse origin/main)"
+          git merge-base --is-ancestor origin/main HEAD
           git diff --cached --stat
           git commit -m 'Repair outdated regression contracts and restore discoverable static help'
-          git push origin HEAD:main
+          bash scripts/push_release_branch.sh
