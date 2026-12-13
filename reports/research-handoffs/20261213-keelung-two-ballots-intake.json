@@ -1,0 +1,34 @@
+{
+  "base": "6ed5ae4e350cc8154a275ffd0fd78c9d148b1b0a",
+  "researchPRs": [
+    756,
+    757,
+    758
+  ],
+  "state": "formal_shards_committed_parent_reconciled_pending_original_replay_and_release",
+  "sourceCommits": {
+    "mayorPrecinct": "9ce3c29de2dd5a10f2dcea126f334a0a4bd84f83",
+    "council": "9e4e4ea5099ce93cc526827ba014d6db27ae1098",
+    "mayorVillage": "b8213e6b57074d71da31f48d4d726933b92e2c39"
+  },
+  "batches": [
+    {
+      "office": "mayor",
+      "units": 157,
+      "stationMappings": 288,
+      "candidateVoteCells": 471,
+      "statisticsFields": 628,
+      "parentChecks": 56
+    },
+    {
+      "office": "council",
+      "units": 157,
+      "stationMappings": 288,
+      "candidateVoteCells": 1205,
+      "statisticsFields": 628,
+      "parentChecks": 134
+    }
+  ],
+  "exactBoundaryCount": 0,
+  "verification": "Independently decoded archived precinct and village tables with CRC and length validation; compared official general-elector scope JSON row locators, precinct/village totals, unique station membership, candidate IDs and county/district/town parent values. Original HTML replay pending; no independent three-source verification."
+}
