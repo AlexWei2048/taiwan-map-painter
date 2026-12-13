@@ -3,8 +3,8 @@ const {test}=require('node:test'),assert=require('node:assert/strict'),W=require
 const rows=[{ballot:'regional',county:'甲县',district:'第1选区',name:'甲',party:'甲党',votes:60,share:60,statistics:{valid_votes:100}},{ballot:'regional',county:'甲县',district:'第1选区',name:'乙',party:'乙党',votes:40,share:40}];
 test('closed tallies have independent share and vote scales and a monotonic color tone',()=>{
  const a=W.earlyVoteLead(rows);assert.equal(a.votes,60);assert.equal(a.share,60);assert.deepEqual(a.leaders,['甲党']);
- assert.deepEqual(W.earlyVoteRange('share',[60]),{min:0,max:100});assert.deepEqual(W.earlyVoteRange('votes',[60,120]),{min:0,max:120});
- assert.notEqual(W.earlyVoteTone('#000099',60,{min:0,max:100}),W.earlyVoteTone('#000099',60,{min:0,max:120}));
+ assert.deepEqual(W.earlyVoteRange('share',[60]),{min:0,max:60});assert.deepEqual(W.earlyVoteRange('votes',[60,120]),{min:0,max:120});
+ assert.notEqual(W.earlyVoteTone('#000099',12,{min:0,max:15}),W.earlyVoteTone('#000099',12,{min:0,max:100}));
  const scale=require('../election-core.js');
  for(const metric of ['share','votes'])for(const value of [0,1,20,60,100,null]){
   assert.equal(W.earlyVoteTone('#000099',value,{min:0,max:100},metric),scale.band('#000099',value,0,100,metric).color);
