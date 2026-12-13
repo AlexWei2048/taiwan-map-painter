@@ -1,7 +1,7 @@
 name: Website regression checks
 on:
-  push:
   pull_request:
+    branches: [main]
   workflow_dispatch:
 permissions:
   contents: read
@@ -10,6 +10,7 @@ concurrency:
   cancel-in-progress: true
 jobs:
   test:
+    if: github.event_name != 'pull_request' || startsWith(github.head_ref, 'release/')
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
@@ -23,6 +24,7 @@ jobs:
         run: python3 tests/test_official_2026_contract.py
 
   browser:
+    if: github.event_name != 'pull_request' || startsWith(github.head_ref, 'release/')
     needs: test
     runs-on: ubuntu-24.04
     timeout-minutes: 15
@@ -68,6 +70,7 @@ jobs:
           if-no-files-found: warn
 
   compatibility:
+    if: github.event_name != 'pull_request' || startsWith(github.head_ref, 'release/')
     needs: test
     runs-on: ubuntu-24.04
     timeout-minutes: 18
@@ -118,6 +121,7 @@ jobs:
           if-no-files-found: warn
 
   data-audit:
+    if: github.event_name != 'pull_request' || startsWith(github.head_ref, 'release/')
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
@@ -159,6 +163,7 @@ jobs:
           if-no-files-found: error
 
   performance:
+    if: github.event_name != 'pull_request' || startsWith(github.head_ref, 'release/')
     needs: test
     runs-on: ubuntu-24.04
     timeout-minutes: 15
@@ -190,6 +195,8 @@ jobs:
     steps:
       - name: Require successful checks
         env:
+          EVENT: ${{ github.event_name }}
+          HEAD_REF: ${{ github.head_ref }}
           UNIT: ${{ needs.test.result }}
           AUDIT: ${{ needs.data-audit.result }}
           BROWSER: ${{ needs.browser.result }}
@@ -206,6 +213,10 @@ jobs:
             printf '| Firefox and WebKit compatibility | %s |\n' "$COMPATIBILITY"
             printf '| Performance audit | %s |\n' "$PERFORMANCE"
           } >> "$GITHUB_STEP_SUMMARY"
+          if [[ "$EVENT" == pull_request && "$HEAD_REF" != release/* ]]; then
+            echo 'Only reviewed release/* branches may enter main. Research and chat branches are staging only.' >&2
+            exit 1
+          fi
           test "$UNIT" = success
           test "$AUDIT" = success
           test "$BROWSER" = success

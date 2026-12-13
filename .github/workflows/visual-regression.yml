@@ -1,33 +1,22 @@
 name: Map visual regression (desktop, mobile and export)
 on:
-  push:
-    branches: [main, qa/history-early-map-regression]
-    paths:
-      - index.html
-      - app.js
-      - history-2022.js
-      - history-legislative.js
-      - history-workspace.js
-      - history-early-workspace.js
-      - history-export-core.js
-      - candidate-directory.js
-      - '*.css'
-      - assets/history-legislative-*.json
-      - assets/map-*.json
-      - tests/visual-regression.mjs
-      - .github/workflows/visual-regression.yml
   pull_request:
+    branches: [main]
   workflow_dispatch:
 permissions:
   contents: read
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
 jobs:
   compare-visuals:
+    if: github.event_name != 'pull_request' || startsWith(github.head_ref, 'release/')
     runs-on: ubuntu-24.04
     timeout-minutes: 18
     steps:
       - uses: actions/checkout@v4
         with:
-          fetch-depth: 2
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
@@ -45,7 +34,14 @@ jobs:
       - name: Compare against previous git revision
         run: |
           BASE_DIR="$(mktemp -d /tmp/island-palette-baseline-XXXXXX)"
-          git worktree add --detach "$BASE_DIR" HEAD^
+          if [[ "$GITHUB_EVENT_NAME" == pull_request ]]; then
+            BASE_SHA="$(git rev-parse HEAD^1)"
+          else
+            git fetch origin main
+            BASE_SHA="$(git merge-base HEAD origin/main)"
+            if [[ "$BASE_SHA" == "$(git rev-parse HEAD)" ]]; then BASE_SHA="$(git rev-parse HEAD^1)"; fi
+          fi
+          git worktree add --detach "$BASE_DIR" "$BASE_SHA"
           python3 -m http.server 8765 --bind 127.0.0.1 --directory "$GITHUB_WORKSPACE" >/tmp/visual-current.log 2>&1 &
           CURRENT_PID=$!
           python3 -m http.server 8766 --bind 127.0.0.1 --directory "$BASE_DIR" >/tmp/visual-baseline.log 2>&1 &

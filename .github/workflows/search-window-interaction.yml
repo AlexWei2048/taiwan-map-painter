@@ -1,8 +1,5 @@
 name: Search and floating window interaction
 on:
-  push:
-    branches: [main]
-    paths: ['index.html','style.css','history-discovery.js','prediction-dialog-interactions.js','tests/browser-smoke.mjs']
   workflow_dispatch:
 permissions:
   contents: read

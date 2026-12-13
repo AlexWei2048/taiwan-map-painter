@@ -1,0 +1,25 @@
+name: Research handoff validation
+on:
+  pull_request:
+    branches: [main, 'research/inbox']
+permissions:
+  contents: read
+concurrency:
+  group: research-handoff-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  research-handoff:
+    if: startsWith(github.head_ref, 'research/')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Verify research-only paths and preserve exact evidence
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+          HEAD: ${{ github.event.pull_request.head.sha }}
+        run: |
+          python3 scripts/check_research_handoff.py "$BASE" "$HEAD"
