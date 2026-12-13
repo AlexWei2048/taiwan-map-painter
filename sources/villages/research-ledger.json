@@ -1216,6 +1216,45 @@
       "pr": 754,
       "base": "main",
       "retargetedAfterDependencyMerge": true
+    },
+    {
+      "id": "village-scope:mayor:2026:高雄市",
+      "branch": "chat/village-kaohsiung-mayor-20261213",
+      "owner": "主 Chat",
+      "claimedAt": "2026-12-13T13:55:00+08:00",
+      "scope": "2026-11-28 高雄市长村里票",
+      "state": "formal_shard_prepared_pending_raw_replay_and_ci",
+      "researchPR": 801,
+      "sourceCommit": "51ffee99ec64ae2abc3a190599244f2d5b7c4c81",
+      "sourceUnits": 893,
+      "candidateVoteCells": 4465,
+      "statisticsFields": 3572,
+      "explicitStationMappings": 2089,
+      "parentChecks": 351,
+      "referenceMatches": 893,
+      "exactBoundaries": 0,
+      "checkedSources": {
+        "cec": {
+          "status": "record",
+          "scope": "当届一般选民辖里、逐所四项、乡镇县级原页和签章当选公告"
+        },
+        "taiwanvotes": {
+          "status": "record",
+          "matchingCells": 4465,
+          "independence": "not independently verified"
+        },
+        "nccu": {
+          "status": "unchecked"
+        }
+      },
+      "remaining": [
+        "原件回放",
+        "逐所候选票未取得",
+        "独立三源",
+        "官方行政区划代码",
+        "准确当届边界",
+        "跨年可比性"
+      ]
     }
   ]
 }
