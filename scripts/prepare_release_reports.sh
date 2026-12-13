@@ -41,7 +41,26 @@ assert json.loads(manifest.read_text()) in (old_manifest,new_manifest), 'unexpec
 manifest.write_text(json.dumps(new_manifest,ensure_ascii=False,indent=2)+'\n')
 print('Verified only two name fields and three gender fields changed; synchronized snapshot SHA-256:',new_manifest['sha256'])
 PY
-  git add assets/history-2026.json assets/history-2026-availability.json
+  python3 - <<'PY'
+import json,pathlib,subprocess
+p=pathlib.Path('assets/election-2026.js')
+req=json.loads(pathlib.Path('reports/release-preparation-request.json').read_text())
+base_text=subprocess.check_output(['git','show',req['base']+':'+str(p)]).decode('utf-8')
+prefix='window.ELECTION_2026_DATA='
+assert base_text.startswith(prefix) and base_text.strip().endswith(';')
+original=json.loads(base_text.strip()[len(prefix):-1]); expected=json.loads(base_text.strip()[len(prefix):-1])
+name=[c for c in expected['candidates'] if c['id']=='township:64000:64000360:001']
+assert len(name)==1 and name[0]['name']=='駱章志' and name[0]['nameSimplified']=='骆章志' and name[0]['nameOriginal']==name[0]['officialRegistrationSource']['name']=='駱韋志' and name[0]['number']==1
+name[0]['name']='駱韋志'; name[0]['nameSimplified']='骆韦志'
+name[0]['displayNameAdjudication']={'previousDisplay':'駱章志','adopted':'駱韋志','source':'当届正式当选公告及原始登记表；保留此前正式名单转录异文','evidence':'reports/research-handoffs/20261213-next-release-executives-core-corrections.json'}
+gender=[c for c in expected['candidates'] if c['id']=='council:67000:07:008']
+assert len(gender)==1 and gender[0]['nameOriginal']=='林乃立' and gender[0]['number']==6 and gender[0]['gender']=='男'
+gender[0]['gender']='女'; gender[0]['genderAdjudication']={'previous':'男','adopted':'女','evidence':'sources/election-2026/results-staging/official-candidate-gender-correction-20261213.json'}
+current=json.loads(p.read_text().strip()[len(prefix):-1]); assert current in (original,expected), 'Unexpected candidate directory differences'
+p.write_text(prefix+json.dumps(expected,ensure_ascii=False,separators=(',',':'))+';'+chr(10))
+print('Synchronized only two reviewed candidate directory records with the official snapshot')
+PY
+  git add assets/history-2026.json assets/history-2026-availability.json assets/election-2026.js
 fi
 node scripts/audit_data_completeness.cjs
 python3 - "$before" <<'PY'
