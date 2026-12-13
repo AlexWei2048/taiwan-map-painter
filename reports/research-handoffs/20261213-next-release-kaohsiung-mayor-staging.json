@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "state": "staged_candidate_only_audits_not_regenerated",
+  "baseReleasePR": 866,
+  "baseReleaseHead": "3e189f9201bb88cb8fe34033e4e49f0e3c235b71",
+  "priorStagingCommit": "5dc29dab389fa3bc6dc05d338282e68ccf3daeca",
+  "sourcePR": 813,
+  "sourceHead": "1838c45c2aa59e8acc06ab88455c91114b71b68c",
+  "sourceReplay": {
+    "run": 49077371255,
+    "job": 150964364387,
+    "generatedCommit": "1838c45c2aa59e8acc06ab88455c91114b71b68c",
+    "sourceHead": "51ffee99ec64ae2abc3a190599244f2d5b7c4c81",
+    "status": "success",
+    "scope": "Pinned original replay, matching six generated outputs, village and station evidence, 351 parent checks; latest combined audit pending"
+  },
+  "added": {
+    "units": 893,
+    "candidateVoteCells": 4465,
+    "stationMappings": 2089,
+    "statisticsFields": 3572,
+    "parentChecks": 351,
+    "exactBoundaries": 0
+  },
+  "totalStagedAfter866": {
+    "units": 2624,
+    "candidateVoteCells": 11676,
+    "stationMappings": 7422,
+    "statisticsFields": 10496,
+    "parentChecks": 995
+  },
+  "combinedMayor": {
+    "counties": 22,
+    "expectedCounties": 22,
+    "units": 7770,
+    "candidateVoteCells": 27611,
+    "parentChecks": 2940
+  },
+  "countyStats": {
+    "registered_voters": 2307917,
+    "ballots_cast": 1484602,
+    "valid_votes": 1464871,
+    "invalid_votes": 19731
+  },
+  "additionalComparison": {
+    "sourcePR": 864,
+    "sourceHead": "ff5a4c0419672b2709d57eb95253c0977e906bb7",
+    "districts": 38,
+    "registeredVoterDifferences": 0,
+    "scope": "Compared published research transcription; not independent original ODS replay or independent three-source verification"
+  },
+  "note": "Candidate only. Do not publish until #866 is merged and latest main (including UI fixes) is reconciled, shared audits regenerated, #867 scope amendment verified and full release checks pass. Coverage means county returns, not exact boundaries or independent three-source completeness. #819 station candidate votes not included.",
+  "staleReports": [
+    "reports/village-completeness.json",
+    "reports/village-completeness.md",
+    "reports/village-evaluation.json",
+    "reports/village-backfill-queue.json",
+    "reports/village-by-election-queue.json"
+  ]
+}

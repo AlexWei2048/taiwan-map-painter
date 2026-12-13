@@ -1449,6 +1449,474 @@
         "官方代码及当届准确边界",
         "跨年关系"
       ]
+    },
+    {
+      "id": "village-scope:mayor:2026:台北市",
+      "researchPR": 784,
+      "sourceCommit": "aca94ac0de0b189b80db31946686efbf8bd6ba13",
+      "owner": "主 Chat",
+      "branch": "chat/village-three-metros-20261213",
+      "state": "accepted_pending_ci_and_merge",
+      "scope": "2026-11-28 台北市市长票",
+      "sourceUnits": 456,
+      "candidateVoteCells": 2736,
+      "explicitStationMappings": 1790,
+      "statisticsFields": 1824,
+      "parentChecks": 130,
+      "checkedSources": {
+        "cec": {
+          "status": "record",
+          "researchPRs": [
+            784
+          ]
+        },
+        "taiwanvotes": {
+          "status": "record",
+          "independence": "same-origin not independently verified"
+        },
+        "nccu": {
+          "status": "unchecked"
+        },
+        "decision": "归档原件回放、逐所四项与当届一般辖里闭合；逐区与主库候选票对账；参考图仅定位，不认定准确边界。台北中山区逐所候选票裁定保留原值。"
+      },
+      "sourceFile": "reports/research-handoffs/2026-taipei-mayor-village-returns.md",
+      "remaining": [
+        "独立三源",
+        "官方行政区划代码",
+        "当届准确边界",
+        "跨年可比性"
+      ]
+    },
+    {
+      "id": "village-scope:mayor:2026:台中市",
+      "researchPR": 792,
+      "sourceCommit": "56e1cf9359392aa193887f9d0a3585b37dd555ca",
+      "owner": "主 Chat",
+      "branch": "chat/village-three-metros-20261213",
+      "state": "accepted_pending_ci_and_merge",
+      "scope": "2026-11-28 台中市市长票",
+      "sourceUnits": 625,
+      "candidateVoteCells": 1875,
+      "explicitStationMappings": 1980,
+      "statisticsFields": 2500,
+      "parentChecks": 210,
+      "checkedSources": {
+        "cec": {
+          "status": "record",
+          "researchPRs": [
+            792
+          ]
+        },
+        "taiwanvotes": {
+          "status": "record",
+          "independence": "same-origin not independently verified"
+        },
+        "nccu": {
+          "status": "unchecked"
+        },
+        "decision": "归档原件回放、逐所四项与当届一般辖里闭合；逐区与主库候选票对账；参考图仅定位，不认定准确边界。台北中山区逐所候选票裁定保留原值。"
+      },
+      "sourceFile": "reports/research-handoffs/2026-taichung-mayor-village-returns.md",
+      "remaining": [
+        "独立三源",
+        "官方行政区划代码",
+        "当届准确边界",
+        "跨年可比性"
+      ]
+    },
+    {
+      "id": "village-scope:mayor:2026:台南市",
+      "researchPR": 797,
+      "sourceCommit": "096c02d4249dfed0f24970592e467ae69fef0b3b",
+      "owner": "主 Chat",
+      "branch": "chat/village-three-metros-20261213",
+      "state": "accepted_pending_ci_and_merge",
+      "scope": "2026-11-28 台南市市长票",
+      "sourceUnits": 650,
+      "candidateVoteCells": 2600,
+      "explicitStationMappings": 1563,
+      "statisticsFields": 2600,
+      "parentChecks": 304,
+      "checkedSources": {
+        "cec": {
+          "status": "record",
+          "researchPRs": [
+            797
+          ]
+        },
+        "taiwanvotes": {
+          "status": "record",
+          "independence": "same-origin not independently verified"
+        },
+        "nccu": {
+          "status": "unchecked"
+        },
+        "decision": "归档原件回放、逐所四项与当届一般辖里闭合；逐区与主库候选票对账；参考图仅定位，不认定准确边界。台北中山区逐所候选票裁定保留原值。"
+      },
+      "sourceFile": "reports/research-handoffs/2026-tainan-mayor-village-returns.md",
+      "remaining": [
+        "独立三源",
+        "官方行政区划代码",
+        "当届准确边界",
+        "跨年可比性"
+      ]
+    },
+    {
+      "id": "village-scope:mayor:2026:高雄市",
+      "branch": "chat/village-kaohsiung-mayor-20261213",
+      "owner": "主 Chat",
+      "claimedAt": "2026-12-13T13:55:00+08:00",
+      "scope": "2026-11-28 高雄市长村里票",
+      "state": "accepted_pending_combined_ci_and_merge",
+      "researchPR": 801,
+      "sourceCommit": "51ffee99ec64ae2abc3a190599244f2d5b7c4c81",
+      "sourceUnits": 893,
+      "candidateVoteCells": 4465,
+      "statisticsFields": 3572,
+      "explicitStationMappings": 2089,
+      "parentChecks": 351,
+      "referenceMatches": 893,
+      "exactBoundaries": 0,
+      "checkedSources": {
+        "cec": {
+          "status": "record",
+          "scope": "当届一般选民辖里、逐所四项、乡镇县级原页和签章当选公告"
+        },
+        "taiwanvotes": {
+          "status": "record",
+          "matchingCells": 4465,
+          "independence": "not independently verified"
+        },
+        "nccu": {
+          "status": "unchecked"
+        }
+      },
+      "remaining": [
+        "逐所候选票未取得",
+        "独立三源",
+        "官方行政区划代码",
+        "准确当届边界",
+        "跨年可比性"
+      ],
+      "rawReplay": {
+        "run": 49077371255,
+        "job": 150964364387,
+        "generatedCommit": "1838c45c2aa59e8acc06ab88455c91114b71b68c",
+        "sourceHead": "51ffee99ec64ae2abc3a190599244f2d5b7c4c81",
+        "status": "success",
+        "scope": "Pinned original replay, matching six generated outputs, village and station evidence, 351 parent checks; latest combined audit pending"
+      }
+    },
+    {
+      "id": "village-scope:council:2026:高雄市:regional",
+      "branch": "chat/village-regional-council-four-metros-20261213",
+      "owner": "主 Chat",
+      "claimedAt": "2026-12-13",
+      "scope": "2026-11-28 区域议员村里票；不含平地、山地票",
+      "state": "accepted_pending_combined_ci_and_merge",
+      "researchPR": 804,
+      "scopeResearchPR": 801,
+      "sourceCommit": "0c2996460d5f4c3637757c374cbf05910676a052",
+      "scopeSourceCommit": "51ffee99ec64ae2abc3a190599244f2d5b7c4c81",
+      "sourceUnits": 893,
+      "candidateVoteCells": 7608,
+      "statisticsFields": 3572,
+      "explicitStationMappings": 2089,
+      "parentChecks": 404,
+      "referenceMatches": 893,
+      "exactBoundaries": 0,
+      "checkedSources": {
+        "cec": {
+          "status": "record",
+          "scope": "当届一般选民辖里、区域议员逐所四项、选区及乡镇原表"
+        },
+        "taiwanvotes": {
+          "status": "record",
+          "matchingCells": 7608,
+          "independence": "not independently verified"
+        },
+        "nccu": {
+          "status": "unchecked"
+        }
+      },
+      "remaining": [
+        "逐所候选人票未取得",
+        "独立三源核验",
+        "官方行政区划代码",
+        "准确历史边界",
+        "跨年可比性"
+      ],
+      "rawReplay": {
+        "run": 49077461961,
+        "job": 150966927366,
+        "generatedCommit": "c01b87475fab63d72a1b5eac4cc93187f73d2b7a",
+        "status": "success",
+        "scope": "original returns and general-elector mapping replay; latest combined audit pending"
+      }
+    },
+    {
+      "id": "village-scope:council:2026:台北市:regional",
+      "branch": "chat/village-regional-council-four-metros-20261213",
+      "owner": "主 Chat",
+      "claimedAt": "2026-12-13",
+      "scope": "2026-11-28 区域议员村里票；不含平地、山地票",
+      "state": "accepted_pending_combined_ci_and_merge",
+      "researchPR": 785,
+      "scopeResearchPR": 784,
+      "sourceCommit": "4894163152a249790336b10289463f73094dc9e0",
+      "scopeSourceCommit": "aca94ac0de0b189b80db31946686efbf8bd6ba13",
+      "sourceUnits": 456,
+      "candidateVoteCells": 7193,
+      "statisticsFields": 1824,
+      "explicitStationMappings": 1790,
+      "parentChecks": 300,
+      "referenceMatches": 456,
+      "exactBoundaries": 0,
+      "checkedSources": {
+        "cec": {
+          "status": "record",
+          "scope": "当届一般选民辖里、区域议员逐所四项、选区及乡镇原表"
+        },
+        "taiwanvotes": {
+          "status": "record",
+          "matchingCells": 7193,
+          "independence": "not independently verified"
+        },
+        "nccu": {
+          "status": "unchecked"
+        }
+      },
+      "remaining": [
+        "逐所候选人票未取得",
+        "独立三源核验",
+        "官方行政区划代码",
+        "准确历史边界",
+        "跨年可比性"
+      ],
+      "rawReplay": {
+        "run": 49077461961,
+        "job": 150966927366,
+        "generatedCommit": "c01b87475fab63d72a1b5eac4cc93187f73d2b7a",
+        "status": "success",
+        "scope": "original returns and general-elector mapping replay; latest combined audit pending"
+      }
+    },
+    {
+      "id": "village-scope:council:2026:台中市:regional",
+      "branch": "chat/village-regional-council-four-metros-20261213",
+      "owner": "主 Chat",
+      "claimedAt": "2026-12-13",
+      "scope": "2026-11-28 区域议员村里票；不含平地、山地票",
+      "state": "accepted_pending_combined_ci_and_merge",
+      "researchPR": 793,
+      "scopeResearchPR": 792,
+      "sourceCommit": "2cdee5010a0620e8cf066b8c0a420b055d10841e",
+      "scopeSourceCommit": "56e1cf9359392aa193887f9d0a3585b37dd555ca",
+      "sourceUnits": 625,
+      "candidateVoteCells": 4179,
+      "statisticsFields": 2500,
+      "explicitStationMappings": 1980,
+      "parentChecks": 330,
+      "referenceMatches": 625,
+      "exactBoundaries": 0,
+      "checkedSources": {
+        "cec": {
+          "status": "record",
+          "scope": "当届一般选民辖里、区域议员逐所四项、选区及乡镇原表"
+        },
+        "taiwanvotes": {
+          "status": "record",
+          "matchingCells": 4179,
+          "independence": "not independently verified"
+        },
+        "nccu": {
+          "status": "unchecked"
+        }
+      },
+      "remaining": [
+        "逐所候选人票未取得",
+        "独立三源核验",
+        "官方行政区划代码",
+        "准确历史边界",
+        "跨年可比性"
+      ],
+      "rawReplay": {
+        "run": 49077461961,
+        "job": 150966927366,
+        "generatedCommit": "c01b87475fab63d72a1b5eac4cc93187f73d2b7a",
+        "status": "success",
+        "scope": "original returns and general-elector mapping replay; latest combined audit pending"
+      }
+    },
+    {
+      "id": "village-scope:council:2026:桃园市:regional",
+      "branch": "chat/village-regional-council-four-metros-20261213",
+      "owner": "主 Chat",
+      "claimedAt": "2026-12-13",
+      "scope": "2026-11-28 区域议员村里票；不含平地、山地票",
+      "state": "accepted_pending_combined_ci_and_merge",
+      "researchPR": 788,
+      "scopeResearchPR": 787,
+      "sourceCommit": "983224bc0f8f0432ef570396ac72690e22d6c406",
+      "scopeSourceCommit": "2e35bff773f4b7a9869d21b3289903b6884fc49c",
+      "sourceUnits": 529,
+      "candidateVoteCells": 5417,
+      "statisticsFields": 2116,
+      "explicitStationMappings": 1479,
+      "parentChecks": 241,
+      "referenceMatches": 529,
+      "exactBoundaries": 0,
+      "checkedSources": {
+        "cec": {
+          "status": "record",
+          "scope": "当届一般选民辖里、区域议员逐所四项、选区及乡镇原表"
+        },
+        "taiwanvotes": {
+          "status": "record",
+          "matchingCells": 5417,
+          "independence": "not independently verified"
+        },
+        "nccu": {
+          "status": "unchecked"
+        }
+      },
+      "remaining": [
+        "逐所候选人票未取得",
+        "独立三源核验",
+        "官方行政区划代码",
+        "准确历史边界",
+        "跨年可比性"
+      ],
+      "rawReplay": {
+        "run": 49077461961,
+        "job": 150966927366,
+        "generatedCommit": "c01b87475fab63d72a1b5eac4cc93187f73d2b7a",
+        "status": "success",
+        "scope": "original returns and general-elector mapping replay; latest combined audit pending"
+      }
+    },
+    {
+      "id": "village-scope:township:2026:高雄市",
+      "owner": "主 Chat",
+      "branch": "chat/village-kaohsiung-district-executives-20261213",
+      "claimedAt": "2026-12-13T13:45:00+08:00",
+      "scope": "2026-11-28高雄茂林、桃源、那玛夏区长",
+      "state": "accepted_pending_combined_ci_and_merge",
+      "researchPR": 805,
+      "sourceCommit": "c642bf84fd18cea69ce7e3a807ac84bf04b8b8a0",
+      "scopeSourceCommit": "51ffee99ec64ae2abc3a190599244f2d5b7c4c81",
+      "sourceUnits": 15,
+      "candidateVoteCells": 39,
+      "statisticsFields": 60,
+      "explicitStationMappings": 15,
+      "parentChecks": 18,
+      "checkedSources": {
+        "cec": {
+          "status": "record",
+          "researchPRs": [
+            801,
+            805
+          ]
+        },
+        "taiwanvotes": {
+          "status": "record",
+          "matchingCells": 39,
+          "independence": "not independently verified"
+        },
+        "nccu": {
+          "status": "unchecked"
+        },
+        "decision": "分票种逐所与村里四项、候选票及3场上级结果闭合；参考地图不确认当届精确边界；签章当选附件未独立核对。"
+      },
+      "remaining": [
+        "签章当选附件",
+        "独立三源",
+        "官方行政区划代码",
+        "准确当届边界",
+        "跨年可比性"
+      ],
+      "rawReplay": {
+        "run": 49074696226,
+        "job": 150955885379,
+        "generatedCommit": "13b81971e9f9295adacb1350015c967540eacaa8",
+        "status": "success"
+      }
+    },
+    {
+      "id": "village-2026-heping-fuxing-intake-20261213",
+      "branch": "chat/village-heping-fuxing-20261213",
+      "owner": "主 Chat",
+      "claimedAt": "2026-12-13",
+      "scope": "2026台中和平区长、桃园复兴区长",
+      "taskIds": [
+        "village:2026:township:66000:66000290",
+        "village-scope:township:2026:桃园市／桃园县"
+      ],
+      "state": "original_replay_passed_pending_combined_audit_ci_and_merge",
+      "evidencePRs": [
+        795,
+        791
+      ],
+      "sourceUnits": 18,
+      "candidateVoteCells": 50,
+      "explicitStationMappings": 28,
+      "exactBoundaryIncrement": 0,
+      "validation": {
+        "parentChecks": 14,
+        "report": "reports/research-handoffs/20261213-heping-fuxing-intake.json"
+      },
+      "remaining": [
+        "统一重建审计及全站CI",
+        "独立三源核验",
+        "当届准确边界",
+        "跨年可比性",
+        "签章当选附件"
+      ],
+      "rawReplay": {
+        "run": 49080190083,
+        "job": 150973215667,
+        "originalReplayStep": "success",
+        "wholeWorkflow": "failure",
+        "failure": "coverage consistency test ran before audit regeneration; stale report had 228 batches while manifest had 230; other specialist tests passed"
+      }
+    },
+    {
+      "id": "village-2026-hualien-indigenous-808-20261213",
+      "branch": "chat/village-hualien-indigenous-808-20261213",
+      "owner": "主 Chat",
+      "claimedAt": "2026-12-13",
+      "scope": "2026花莲县平地及山地议员第5–10选区",
+      "state": "original_replay_passed_pending_combined_audit_ci_and_merge",
+      "evidencePRs": [
+        693,
+        722,
+        727,
+        808
+      ],
+      "sourceUnits": 354,
+      "individualVillages": 352,
+      "combinedUnits": 2,
+      "candidateVoteCells": 1196,
+      "explicitStationMappings": 682,
+      "exactBoundaryIncrement": 0,
+      "validation": {
+        "report": "reports/research-handoffs/20261213-hualien-indigenous-intake.json",
+        "parentChecks": 126
+      },
+      "remaining": [
+        "统一重建审计及全站CI",
+        "独立三源核验",
+        "当届准确边界",
+        "跨年可比性",
+        "原始村里代码"
+      ],
+      "rawReplay": {
+        "run": 49080639250,
+        "job": 150974631856,
+        "originalReplayStep": "success",
+        "wholeWorkflow": "failure",
+        "failure": "coverage consistency test ran before audit regeneration; stale report had 228 batches while manifest had 230; other specialist tests passed"
+      }
     }
   ]
 }

@@ -1,0 +1,31 @@
+{
+  "taskIds": [
+    "village:2026:township:64000:64000360",
+    "village:2026:township:64000:64000370",
+    "village:2026:township:64000:64000380"
+  ],
+  "electionDate": "2026-11-28",
+  "countyCode": "64000",
+  "office": "township",
+  "subtype": "indigenous_district_executive",
+  "scope": "高雄市茂林區、桃源區、那瑪夏區",
+  "fields": [
+    "candidateVotes",
+    "registered_voters",
+    "ballots_cast",
+    "valid_votes",
+    "invalid_votes",
+    "stationToVillage"
+  ],
+  "researchOwner": "蛋卷",
+  "claimedAt": "2026-12-13T05:34:00Z",
+  "baselineMain": "6ed5ae4e350cc8154a275ffd0fd78c9d148b1b0a",
+  "branch": "research/2026-kaohsiung-indigenous-district-executive-village-returns",
+  "scopeDependencyPR": 801,
+  "status": "ready_for_project_review",
+  "limitations": [
+    "signed winner attachment not inspected; official tabulation marks verified",
+    "reference geometry only",
+    "NCCU independent 2026 village source not checked"
+  ]
+}

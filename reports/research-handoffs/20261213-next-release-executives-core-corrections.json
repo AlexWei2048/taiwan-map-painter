@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "state": "staged_candidate_only_audits_not_regenerated",
+  "baseReleasePR": 866,
+  "baseReleaseHead": "3e189f9201bb88cb8fe34033e4e49f0e3c235b71",
+  "priorStagingCommit": "8283a55725fe33602de147068d15dac3616e5dc5",
+  "sourcePRs": [
+    812,
+    802
+  ],
+  "sourceHeads": [
+    "7e56c7acab4947fcd64845a7cc2e4e3a501b5af4",
+    "bc29966327aa8432eafb869dac477082e07ef486"
+  ],
+  "sourceReplay": {
+    "run": 49074696226,
+    "job": 150955885379,
+    "generatedCommit": "13b81971e9f9295adacb1350015c967540eacaa8",
+    "status": "success"
+  },
+  "added": {
+    "units": 15,
+    "candidateVoteCells": 39,
+    "stationMappings": 15,
+    "statisticsFields": 60,
+    "parentChecks": 18,
+    "exactBoundaries": 0
+  },
+  "coreCorrectionApplied": {
+    "candidateId": "township:64000:64000360:001",
+    "oldValue": "骆章志",
+    "newValue": "骆韦志",
+    "linkedRecords": 2,
+    "source": "project registration PDF 115/09/03; replay; exact baseline blob match and narrow prior commit diff",
+    "beforeBlob": "41a1862c7bcd774158bd24ade32323c495e967a2",
+    "afterBlob": "e96e9512dab222ce7efba799c2c49b333aee635b"
+  },
+  "pendingCoreCorrection": {
+    "candidateId": "council:67000:07:008",
+    "field": "gender",
+    "oldValue": "男",
+    "newValue": "女",
+    "linkedRecords": 3,
+    "source": "project uploaded 2026 six-city council bulletin physical page 97, candidate no. 6, visually reread; isolated correction run 49072298398",
+    "state": "evidence_and_guarded_patch_staged_not_applied",
+    "reason": "large JSON combined write transport failed; apply existing guarded script after latest main integration, then include regression test from #802"
+  },
+  "totalStagedAfter866": {
+    "units": 5142,
+    "candidateVoteCells": 36112,
+    "stationMappings": 14775,
+    "statisticsFields": 20568,
+    "parentChecks": 2288
+  },
+  "combinedTownship": {
+    "counties": 11,
+    "expectedCounties": 17,
+    "units": 1830,
+    "candidateVoteCells": 4549
+  },
+  "note": "Candidate only; latest main integration and combined audit pending; township county coverage is not village completeness.",
+  "staleReports": [
+    "reports/village-completeness.json",
+    "reports/village-completeness.md",
+    "reports/village-evaluation.json",
+    "reports/village-backfill-queue.json",
+    "reports/village-by-election-queue.json"
+  ]
+}

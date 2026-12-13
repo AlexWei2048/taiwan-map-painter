@@ -1,0 +1,127 @@
+{
+  "batches": [
+    {
+      "id": "village-scope:mayor:2026:台北市",
+      "researchPR": 784,
+      "sourceCommit": "aca94ac0de0b189b80db31946686efbf8bd6ba13",
+      "owner": "主 Chat",
+      "branch": "chat/village-three-metros-20261213",
+      "state": "accepted_pending_ci_and_merge",
+      "scope": "2026-11-28 台北市市长票",
+      "sourceUnits": 456,
+      "candidateVoteCells": 2736,
+      "explicitStationMappings": 1790,
+      "statisticsFields": 1824,
+      "parentChecks": 130,
+      "checkedSources": {
+        "cec": {
+          "status": "record",
+          "researchPRs": [
+            784
+          ]
+        },
+        "taiwanvotes": {
+          "status": "record",
+          "independence": "same-origin not independently verified"
+        },
+        "nccu": {
+          "status": "unchecked"
+        },
+        "decision": "归档原件回放、逐所四项与当届一般辖里闭合；逐区与主库候选票对账；参考图仅定位，不认定准确边界。台北中山区逐所候选票裁定保留原值。"
+      },
+      "sourceFile": "reports/research-handoffs/2026-taipei-mayor-village-returns.md",
+      "remaining": [
+        "独立三源",
+        "官方行政区划代码",
+        "当届准确边界",
+        "跨年可比性"
+      ]
+    },
+    {
+      "id": "village-scope:mayor:2026:台中市",
+      "researchPR": 792,
+      "sourceCommit": "56e1cf9359392aa193887f9d0a3585b37dd555ca",
+      "owner": "主 Chat",
+      "branch": "chat/village-three-metros-20261213",
+      "state": "accepted_pending_ci_and_merge",
+      "scope": "2026-11-28 台中市市长票",
+      "sourceUnits": 625,
+      "candidateVoteCells": 1875,
+      "explicitStationMappings": 1980,
+      "statisticsFields": 2500,
+      "parentChecks": 210,
+      "checkedSources": {
+        "cec": {
+          "status": "record",
+          "researchPRs": [
+            792
+          ]
+        },
+        "taiwanvotes": {
+          "status": "record",
+          "independence": "same-origin not independently verified"
+        },
+        "nccu": {
+          "status": "unchecked"
+        },
+        "decision": "归档原件回放、逐所四项与当届一般辖里闭合；逐区与主库候选票对账；参考图仅定位，不认定准确边界。台北中山区逐所候选票裁定保留原值。"
+      },
+      "sourceFile": "reports/research-handoffs/2026-taichung-mayor-village-returns.md",
+      "remaining": [
+        "独立三源",
+        "官方行政区划代码",
+        "当届准确边界",
+        "跨年可比性"
+      ]
+    },
+    {
+      "id": "village-scope:mayor:2026:台南市",
+      "researchPR": 797,
+      "sourceCommit": "096c02d4249dfed0f24970592e467ae69fef0b3b",
+      "owner": "主 Chat",
+      "branch": "chat/village-three-metros-20261213",
+      "state": "accepted_pending_ci_and_merge",
+      "scope": "2026-11-28 台南市市长票",
+      "sourceUnits": 650,
+      "candidateVoteCells": 2600,
+      "explicitStationMappings": 1563,
+      "statisticsFields": 2600,
+      "parentChecks": 304,
+      "checkedSources": {
+        "cec": {
+          "status": "record",
+          "researchPRs": [
+            797
+          ]
+        },
+        "taiwanvotes": {
+          "status": "record",
+          "independence": "same-origin not independently verified"
+        },
+        "nccu": {
+          "status": "unchecked"
+        },
+        "decision": "归档原件回放、逐所四项与当届一般辖里闭合；逐区与主库候选票对账；参考图仅定位，不认定准确边界。台北中山区逐所候选票裁定保留原值。"
+      },
+      "sourceFile": "reports/research-handoffs/2026-tainan-mayor-village-returns.md",
+      "remaining": [
+        "独立三源",
+        "官方行政区划代码",
+        "当届准确边界",
+        "跨年可比性"
+      ]
+    }
+  ],
+  "added": {
+    "villageUnits": 1731,
+    "candidateVoteCells": 7211,
+    "explicitStationMappings": 5333,
+    "statisticsFields": 6924,
+    "exactBoundaries": 0
+  },
+  "coverage": {
+    "status": "partial",
+    "expectedCounties": 22,
+    "includedCounties": 20
+  }
+}

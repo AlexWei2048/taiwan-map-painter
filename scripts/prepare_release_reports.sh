@@ -7,6 +7,61 @@ git merge-base --is-ancestor origin/main HEAD
 before="$(mktemp)"
 trap 'rm -f "$before"' EXIT
 cp reports/data-completeness.md "$before"
+# Explicit, idempotent reviewed candidate correction; only selected release requests opt in.
+if python3 -c 'import json,sys; sys.exit(0 if json.load(open("reports/release-preparation-request.json")).get("applyTainanGenderCorrection") is True else 1)'; then
+  python3 scripts/apply_2026_tainan_gender_adjudication.py
+  node --test tests/history-2026-tainan-gender-adjudication.test.cjs
+  python3 - <<'PY'
+import hashlib,json,pathlib,subprocess
+req=json.loads(pathlib.Path('reports/release-preparation-request.json').read_text())
+base=req['base']
+subprocess.run(['git','merge-base','--is-ancestor',base,'HEAD'],check=True)
+asset=pathlib.Path('assets/history-2026.json')
+manifest=pathlib.Path('assets/history-2026-availability.json')
+prior_bytes=subprocess.check_output(['git','show',base+':'+str(asset)])
+prior=json.loads(prior_bytes)
+old_manifest=json.loads(subprocess.check_output(['git','show',base+':'+str(manifest)]))
+assert hashlib.sha256(prior_bytes).hexdigest()==old_manifest['sha256'], 'base snapshot checksum mismatch'
+actual=json.loads(asset.read_bytes())
+name_id='township:64000:64000360:001'
+c=[x for x in prior['candidacies'] if x['candidate_id']==name_id]
+r=[x for x in prior['rows'] if x.get('candidateId')==name_id]
+assert len(c)==len(r)==1 and c[0]['candidate_name']==r[0]['name']=='骆章志' and c[0]['candidate_name_official']=='駱韋志'
+c[0]['candidate_name']=r[0]['name']='骆韦志'
+source='sources/election-2026/results-staging/official-candidate-gender-correction-20261213.json'
+e=json.loads(pathlib.Path(source).read_text())
+c=[x for x in prior['candidacies'] if x['candidacy_id']==e['candidateId']]
+r=[x for x in prior['rows'] if x.get('candidateId')==e['candidateId']]
+assert len(c)==1 and len(r)==2 and all(x['gender']==e['oldValue'] and x['votes']==e['votes'] for x in c+r)
+for x in c+r:x['gender']=e['adoptedValue']
+prior['provenance']['officialCandidateGenderCorrection20261213']={'path':source,'count':1,'researchPR':799}
+assert prior==actual, 'unexpected snapshot changes beyond the two reviewed corrections'
+new_manifest=dict(old_manifest,sha256=hashlib.sha256(asset.read_bytes()).hexdigest())
+assert json.loads(manifest.read_text()) in (old_manifest,new_manifest), 'unexpected availability metadata change'
+manifest.write_text(json.dumps(new_manifest,ensure_ascii=False,indent=2)+'\n')
+print('Verified only two name fields and three gender fields changed; synchronized snapshot SHA-256:',new_manifest['sha256'])
+PY
+  python3 - <<'PY'
+import json,pathlib,subprocess
+p=pathlib.Path('assets/election-2026.js')
+req=json.loads(pathlib.Path('reports/release-preparation-request.json').read_text())
+base_text=subprocess.check_output(['git','show',req['base']+':'+str(p)]).decode('utf-8')
+prefix='window.ELECTION_2026_DATA='
+assert base_text.startswith(prefix) and base_text.strip().endswith(';')
+original=json.loads(base_text.strip()[len(prefix):-1]); expected=json.loads(base_text.strip()[len(prefix):-1])
+name=[c for c in expected['candidates'] if c['id']=='township:64000:64000360:001']
+assert len(name)==1 and name[0]['name']=='駱章志' and name[0]['nameSimplified']=='骆章志' and name[0]['nameOriginal']==name[0]['officialRegistrationSource']['name']=='駱韋志' and name[0]['number']==1
+name[0]['name']='駱韋志'; name[0]['nameSimplified']='骆韦志'
+name[0]['displayNameAdjudication']={'previousDisplay':'駱章志','adopted':'駱韋志','source':'当届正式当选公告及原始登记表；保留此前正式名单转录异文','evidence':'reports/research-handoffs/20261213-next-release-executives-core-corrections.json'}
+gender=[c for c in expected['candidates'] if c['id']=='council:67000:07:008']
+assert len(gender)==1 and gender[0]['nameOriginal']=='林乃立' and gender[0]['number']==6 and gender[0]['gender']=='男'
+gender[0]['gender']='女'; gender[0]['genderAdjudication']={'previous':'男','adopted':'女','evidence':'sources/election-2026/results-staging/official-candidate-gender-correction-20261213.json'}
+current=json.loads(p.read_text().strip()[len(prefix):-1]); assert current in (original,expected), 'Unexpected candidate directory differences'
+p.write_text(prefix+json.dumps(expected,ensure_ascii=False,separators=(',',':'))+';'+chr(10))
+print('Synchronized only two reviewed candidate directory records with the official snapshot')
+PY
+  git add assets/history-2026.json assets/history-2026-availability.json assets/election-2026.js
+fi
 node scripts/audit_data_completeness.cjs
 python3 - "$before" <<'PY'
 import json,pathlib,sys

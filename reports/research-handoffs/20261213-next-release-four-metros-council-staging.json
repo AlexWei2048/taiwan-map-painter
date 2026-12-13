@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "state": "staged_candidate_only_audits_not_regenerated",
+  "baseReleasePR": 866,
+  "baseReleaseHead": "3e189f9201bb88cb8fe34033e4e49f0e3c235b71",
+  "priorStagingCommit": "95ccc367110f1be9d1991e83447bfc86c5908ab1",
+  "sourcePR": 818,
+  "sourceHead": "c01b87475fab63d72a1b5eac4cc93187f73d2b7a",
+  "sourceReplay": {
+    "run": 49077461961,
+    "job": 150966927366,
+    "generatedCommit": "c01b87475fab63d72a1b5eac4cc93187f73d2b7a",
+    "status": "success",
+    "scope": "original returns and general-elector mapping replay; latest combined audit pending"
+  },
+  "added": {
+    "units": 2503,
+    "candidateVoteCells": 24397,
+    "stationMappings": 7338,
+    "statisticsFields": 10012,
+    "parentChecks": 1275,
+    "exactBoundaries": 0
+  },
+  "counts": [
+    {
+      "county": "高雄市",
+      "units": 893,
+      "cells": 7608,
+      "stations": 2089,
+      "contests": 11,
+      "checks": 404
+    },
+    {
+      "county": "台北市",
+      "units": 456,
+      "cells": 7193,
+      "stations": 1790,
+      "contests": 6,
+      "checks": 300
+    },
+    {
+      "county": "台中市",
+      "units": 625,
+      "cells": 4179,
+      "stations": 1980,
+      "contests": 14,
+      "checks": 330
+    },
+    {
+      "county": "桃园市",
+      "units": 529,
+      "cells": 5417,
+      "stations": 1479,
+      "contests": 12,
+      "checks": 241
+    }
+  ],
+  "totalStagedAfter866": {
+    "units": 5127,
+    "candidateVoteCells": 36073,
+    "stationMappings": 14760,
+    "statisticsFields": 20508,
+    "parentChecks": 2270
+  },
+  "combinedCouncil": {
+    "counties": 15,
+    "expectedCounties": 22,
+    "units": 5509,
+    "candidateVoteCells": 53608,
+    "parentChecks": 3569
+  },
+  "sharedEvidence": {
+    "newPaths": 87,
+    "identicalExistingPaths": 73,
+    "conflictingPaths": 0
+  },
+  "note": "Candidate only. Requires latest main integration after #866, #867 correction review, unified audits and complete release tests; no new accurate boundaries or independent three-source certification; do not count scope evidence twice across ballots.",
+  "staleReports": [
+    "reports/village-completeness.json",
+    "reports/village-completeness.md",
+    "reports/village-evaluation.json",
+    "reports/village-backfill-queue.json",
+    "reports/village-by-election-queue.json"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "taskIds": [
+    "village:2026:council:10015:05",
+    "village:2026:council:10015:06",
+    "village:2026:council:10015:07",
+    "village:2026:council:10015:08",
+    "village:2026:council:10015:09",
+    "village:2026:council:10015:10"
+  ],
+  "electionDate": "2026-11-28",
+  "office": "council",
+  "electorates": [
+    "plains",
+    "mountain"
+  ],
+  "countyCode": "10015",
+  "scope": "districts 5–10",
+  "baselineMain": "6ed5ae4e350cc8154a275ffd0fd78c9d148b1b0a",
+  "researchOwner": "蛋卷",
+  "claimedAt": "2026-12-13T05:36:00Z",
+  "branch": "research/2026-hualien-indigenous-council-village-reconciliation",
+  "dependencies": [
+    693,
+    722,
+    727
+  ],
+  "status": "ready_for_project_review",
+  "fields": [
+    "TaiwanVotes source-preserved village candidate totals",
+    "official precinct scope cross-check",
+    "fully-reconciled village statistics where evidence allows"
+  ],
+  "limits": [
+    "two cross-village groups preserved; 86 missing online rows supported by explicit indigenous paper column; no exact historic polygons claimed",
+    "no actual historical map geometry confirmed"
+  ]
+}

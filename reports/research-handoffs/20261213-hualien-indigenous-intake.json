@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-13",
+  "base": "6ed5ae4e350cc8154a275ffd0fd78c9d148b1b0a",
+  "researchPR": 808,
+  "researchHead": "df8df0709a6da300ba2baf410e1406265d1431be",
+  "batches": [
+    {
+      "ballot": "plains",
+      "units": 178,
+      "singles": 178,
+      "combined": 0,
+      "cells": 748,
+      "statistics": 712,
+      "stations": 344,
+      "checks": 76
+    },
+    {
+      "ballot": "mountain",
+      "units": 176,
+      "singles": 174,
+      "combined": 2,
+      "cells": 448,
+      "statistics": 704,
+      "stations": 338,
+      "checks": 50
+    }
+  ],
+  "unmappedZeroElectorateRows": 6,
+  "retainedZeroRows": "station archive only; no village assignment",
+  "exactBoundaryIncrement": 0,
+  "validation": "Independent gzip CRC, candidate-level station to village and parent/candidate/town votes, reference codes. Original artifact replay and CI pending."
+}
