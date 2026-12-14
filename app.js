@@ -776,7 +776,8 @@ function mapFeatureLabel(f){
  if(!state.labels)return '';
  if(!number)return name;
  // A numbered constituency is not itself an administrative name. Keep only an actual geographic name, if present.
- const geographic=String(f.name||'').replace(/^(?:第\s*)?\d+\s*(?:选|選)(?:举|舉)?(?:区|區)?\s*/,'').replace(/^[（(\s·:：-]+|[）)\s]+$/g,'').trim();
+ const raw=String(f.name||'').trim(),local=f.county&&raw.startsWith(f.county)?raw.slice(f.county.length).trim():raw;
+ const geographic=local.replace(/^(?:第\s*)?\d+\s*(?:选|選)(?:举|舉)?(?:区|區)?\s*/,'').replace(/^[（(\s·:：-]+|[）)\s]+$/g,'').trim();
  return /^\d+$/.test(geographic)?'':geographic;
 }
 function mapLabelsVisible(){return state.labels||districtNumbersApplicable()&&districtNumbersVisible()}
