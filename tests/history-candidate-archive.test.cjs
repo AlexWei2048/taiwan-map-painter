@@ -25,3 +25,17 @@ test('1991 inventory chooses one archive per district and preserves unknowns',as
  assert(r.every(x=>x.archiveOnly));assert(!r.some(x=>x.listCandidate));
  assert.equal(new Set(r.map(x=>JSON.stringify([x.ballot,x.county,x.district,x.number]))).size,r.length);
 });
+
+
+test('candidate spectrum reports one reconciled national result per ticket, preserving unknown metadata',()=>{
+ const D=require('../history-discovery.js'), C=require('../history-observation-core.js');
+ for(const year of [1996,2000,2004,2008,2012,2016,2020,2024]){
+  const shard=require('../assets/history-president-'+year+'.json'), official=D.presidentSearchRecords(shard), local=C.candidateRecords(shard,'president');
+  const rows=A.nationalCandidateRecords(local,official);assert.equal(rows.length,official.length);assert.equal(rows.reduce((sum,r)=>sum+r.votes,0),shard.national.valid_votes);assert.ok(rows.every(r=>r.national&&r.district==='所有县市汇总'&&r.reportingCounties.length>0));
+  assert.ok(rows.every(r=>r.share===r.votes/shard.national.valid_votes*100));
+  if(year===2012){const ma=rows.find(r=>r.name==='马英九');assert.equal(ma.votes,6891139);assert.equal(ma.share.toFixed(2),'51.60');assert.equal(ma.elected,true)}
+  if(year===2008){const ma=rows.find(r=>r.name==='马英九');assert.equal(ma.votes,7659014);assert.equal(ma.share.toFixed(2),'58.45')}
+ }
+ assert.throws(()=>A.nationalCandidateRecords([],[]),/未能对账/);
+ const row={name:'甲',number:1,national:true};assert.equal(A.nationalCandidateRecords([{...row,incumbent:true},{...row,incumbent:false}],[row])[0].incumbent,null);
+});
