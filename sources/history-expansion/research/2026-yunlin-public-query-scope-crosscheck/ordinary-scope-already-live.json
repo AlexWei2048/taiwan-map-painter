@@ -1,0 +1,249 @@
+{
+  "base": "0d95edd83047a4998d5fd401f8c6cf4339037c4e",
+  "countySourcesReplayedWithSeparateVerifyPy": {
+    "amendment_numeric_agrees": 61,
+    "amendment_whole_village_agrees": 1,
+    "missing_online_confirmed_in_county_bulletin": 1,
+    "truncation_resolved_by_bulletin": 1,
+    "village_agrees": 574
+  },
+  "originalLookedAt": {
+    "county-bulletin.pdf": {
+      "physicalPage": 2,
+      "stations": {
+        "0475": "文化里1–12鄰",
+        "0476": "文化里13–21鄰"
+      }
+    },
+    "taixi.pdf": {
+      "physicalPage": 2,
+      "range": "和豐村21–27、32–37鄰",
+      "station": "0061"
+    }
+  },
+  "receipts": "reports/research-handoffs/20261213-yunlin-ordinary-neighborhood-acceptance.md",
+  "records": [
+    {
+      "identicalMainAndLiveSha256": "37568f9f8ae55cac96b42fbe121c064736abc25a54c30ff0ca4eb44a764373b1",
+      "path": "assets/village-elections/2026-mayor-regional/10009.json",
+      "records": [
+        {
+          "scopeEvidence": {
+            "id": "0061",
+            "neighborhoodsOfficial": "21-27,32-37",
+            "neighborhoodsOfficialOriginal": "21-27,32-",
+            "pages": [
+              2
+            ],
+            "scope": "ordinary_ballot_only",
+            "sourceCommit": "017fbcc92f68f5310fcf55287e86c6553312c041",
+            "sourceEvidenceCoverage": "supplemental_station_scope_not_full_station_evidence",
+            "sourceFile": "sources/history-expansion/research/2026-yunlin-public-query-scope-crosscheck/exceptions.json",
+            "sourcePR": 885,
+            "sourceReview": "official_bulletin_text_rechecked",
+            "sourceURL": "https://eebulletin.cec.gov.tw/115/11%E9%9B%B2%E6%9E%97%E7%B8%A3/03%E9%84%89%E9%8E%AE%E5%B8%82%E9%95%B7/%E5%8F%B0%E8%A5%BF%E9%84%89%E9%84%89%E9%95%B7-1%281%29.pdf"
+          },
+          "station": "0061",
+          "statisticsUntouched": true,
+          "unitId": "2026-11-28:mayor:10009:臺西鄉:和豐村",
+          "village": "和豐村",
+          "votesUntouched": true
+        },
+        {
+          "scopeEvidence": {
+            "id": "0475",
+            "neighborhoodsOfficial": "1-12",
+            "onlineOrdinaryScopeStatus": "not_listed_in_research_snapshot",
+            "pages": [
+              2
+            ],
+            "scope": "ordinary_ballot_only",
+            "sourceCommit": "017fbcc92f68f5310fcf55287e86c6553312c041",
+            "sourceEvidenceCoverage": "supplemental_station_scope_not_full_station_evidence",
+            "sourceFile": "sources/history-expansion/research/2026-yunlin-public-query-scope-crosscheck/exceptions.json",
+            "sourcePR": 885,
+            "sourceReview": "official_bulletin_text_rechecked",
+            "sourceURL": "https://eebulletin.cec.gov.tw/115/11%E9%9B%B2%E6%9E%97%E7%B8%A3/01%E7%B8%A3%E9%95%B7/%E9%9B%B2%E6%9E%97%E7%B8%A3%E7%AC%AC20%E5%B1%86%E7%B8%A3%E9%95%B7%E9%81%B8%E8%88%89.pdf"
+          },
+          "station": "0475",
+          "statisticsUntouched": true,
+          "unitId": "2026-11-28:mayor:10009:斗六市:文化里",
+          "village": "文化里",
+          "votesUntouched": true
+        }
+      ]
+    },
+    {
+      "identicalMainAndLiveSha256": "193669e156b700ea1ebbc7ec06e4dcd2d6074c7784cfab28225db1ad24a20e59",
+      "path": "assets/village-elections/2026-council-regional/10009.json",
+      "records": [
+        {
+          "scopeEvidence": {
+            "id": "0061",
+            "neighborhoodsOfficial": "21-27,32-37",
+            "neighborhoodsOfficialOriginal": "21-27,32-",
+            "pages": [
+              2
+            ],
+            "scope": "ordinary_ballot_only",
+            "sourceCommit": "017fbcc92f68f5310fcf55287e86c6553312c041",
+            "sourceEvidenceCoverage": "supplemental_station_scope_not_full_station_evidence",
+            "sourceFile": "sources/history-expansion/research/2026-yunlin-public-query-scope-crosscheck/exceptions.json",
+            "sourcePR": 885,
+            "sourceReview": "official_bulletin_text_rechecked",
+            "sourceURL": "https://eebulletin.cec.gov.tw/115/11%E9%9B%B2%E6%9E%97%E7%B8%A3/03%E9%84%89%E9%8E%AE%E5%B8%82%E9%95%B7/%E5%8F%B0%E8%A5%BF%E9%84%89%E9%84%89%E9%95%B7-1%281%29.pdf"
+          },
+          "station": "0061",
+          "statisticsUntouched": true,
+          "unitId": "2026-11-28:council:10009:05:臺西鄉:和豐村",
+          "village": "和豐村",
+          "votesUntouched": true
+        },
+        {
+          "scopeEvidence": {
+            "id": "0475",
+            "neighborhoodsOfficial": "1-12",
+            "onlineOrdinaryScopeStatus": "not_listed_in_research_snapshot",
+            "pages": [
+              2
+            ],
+            "scope": "ordinary_ballot_only",
+            "sourceCommit": "017fbcc92f68f5310fcf55287e86c6553312c041",
+            "sourceEvidenceCoverage": "supplemental_station_scope_not_full_station_evidence",
+            "sourceFile": "sources/history-expansion/research/2026-yunlin-public-query-scope-crosscheck/exceptions.json",
+            "sourcePR": 885,
+            "sourceReview": "official_bulletin_text_rechecked",
+            "sourceURL": "https://eebulletin.cec.gov.tw/115/11%E9%9B%B2%E6%9E%97%E7%B8%A3/01%E7%B8%A3%E9%95%B7/%E9%9B%B2%E6%9E%97%E7%B8%A3%E7%AC%AC20%E5%B1%86%E7%B8%A3%E9%95%B7%E9%81%B8%E8%88%89.pdf"
+          },
+          "station": "0475",
+          "statisticsUntouched": true,
+          "unitId": "2026-11-28:council:10009:01:斗六市:文化里",
+          "village": "文化里",
+          "votesUntouched": true
+        }
+      ]
+    },
+    {
+      "identicalMainAndLiveSha256": "a44e4aa80ea85ae85e47a0316bdbd6eae27ab3f63c70866d500588f1b8521358",
+      "path": "assets/village-elections/2026-township-regional/10009.json",
+      "records": [
+        {
+          "scopeEvidence": {
+            "id": "0061",
+            "neighborhoodsOfficial": "21-27,32-37",
+            "neighborhoodsOfficialOriginal": "21-27,32-",
+            "pages": [
+              2
+            ],
+            "scope": "ordinary_ballot_only",
+            "sourceCommit": "017fbcc92f68f5310fcf55287e86c6553312c041",
+            "sourceEvidenceCoverage": "supplemental_station_scope_not_full_station_evidence",
+            "sourceFile": "sources/history-expansion/research/2026-yunlin-public-query-scope-crosscheck/exceptions.json",
+            "sourcePR": 885,
+            "sourceReview": "official_bulletin_text_rechecked",
+            "sourceURL": "https://eebulletin.cec.gov.tw/115/11%E9%9B%B2%E6%9E%97%E7%B8%A3/03%E9%84%89%E9%8E%AE%E5%B8%82%E9%95%B7/%E5%8F%B0%E8%A5%BF%E9%84%89%E9%84%89%E9%95%B7-1%281%29.pdf"
+          },
+          "station": "0061",
+          "statisticsUntouched": true,
+          "unitId": "2026-11-28:township:10009:10009160:臺西鄉:和豐村",
+          "village": "和豐村",
+          "votesUntouched": true
+        },
+        {
+          "scopeEvidence": {
+            "id": "0475",
+            "neighborhoodsOfficial": "1-12",
+            "onlineOrdinaryScopeStatus": "not_listed_in_research_snapshot",
+            "pages": [
+              2
+            ],
+            "scope": "ordinary_ballot_only",
+            "sourceCommit": "017fbcc92f68f5310fcf55287e86c6553312c041",
+            "sourceEvidenceCoverage": "supplemental_station_scope_not_full_station_evidence",
+            "sourceFile": "sources/history-expansion/research/2026-yunlin-public-query-scope-crosscheck/exceptions.json",
+            "sourcePR": 885,
+            "sourceReview": "official_bulletin_text_rechecked",
+            "sourceURL": "https://eebulletin.cec.gov.tw/115/11%E9%9B%B2%E6%9E%97%E7%B8%A3/01%E7%B8%A3%E9%95%B7/%E9%9B%B2%E6%9E%97%E7%B8%A3%E7%AC%AC20%E5%B1%86%E7%B8%A3%E9%95%B7%E9%81%B8%E8%88%89.pdf"
+          },
+          "station": "0475",
+          "statisticsUntouched": true,
+          "unitId": "2026-11-28:township:10009:10009010:斗六市:文化里",
+          "village": "文化里",
+          "votesUntouched": true
+        }
+      ]
+    }
+  ],
+  "remaining": [
+    "全县线上村里标签对账不能证明其余所的精确辖邻。",
+    "0475山地仍为镇东里、文化里合报，保留5有效票，不套普通票辖区。"
+  ],
+  "retainedNotReallocated": [
+    {
+      "ballot": "plains",
+      "member": "全國投開票所一覽表/計票/10009雲林縣/縣表3-2-10009(雲林縣)-115年雲林縣縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+      "memberSha": "96bac2d7f4f88738c82e32a4435836c7985bc09d4e19f2ae34d2e9b1208224f7",
+      "officialBallotNumberVotes": {
+        "1": 0,
+        "2": 0,
+        "3": 0
+      },
+      "physicalRow": 543,
+      "printedScope": "文化里",
+      "sheet": "第7選舉區",
+      "stats": {
+        "ballots_cast": 0,
+        "invalid_votes": 0,
+        "registered_voters": 7,
+        "valid_votes": 0
+      }
+    },
+    {
+      "ballot": "mountain",
+      "member": "全國投開票所一覽表/計票/10009雲林縣/縣表3-2-10009(雲林縣)-115年雲林縣縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+      "memberSha": "96bac2d7f4f88738c82e32a4435836c7985bc09d4e19f2ae34d2e9b1208224f7",
+      "officialBallotNumberVotes": {
+        "1": 0,
+        "2": 2,
+        "3": 0,
+        "4": 3
+      },
+      "physicalRow": 543,
+      "printedScope": "鎮東里、文化里",
+      "sheet": "第8選舉區",
+      "stats": {
+        "ballots_cast": 5,
+        "invalid_votes": 0,
+        "registered_voters": 7,
+        "valid_votes": 5
+      }
+    }
+  ],
+  "scope": "existing_ordinary_scope_already_live_no_reimport",
+  "sourceFiles": {
+    "01.json": {
+      "sha256": "b46b8b2304dfa1eeb6310274cf83d6210b7cda27cac498de9f0f4eccd6ce8db9",
+      "url": "https://info.cec.gov.tw/vote2026/static/json/tbox/10009/0110009.json"
+    },
+    "02.json": {
+      "sha256": "5abac6c9c0c04b0c64db2a3e988dc735ea350ff4fd984138ceaad422b6298cf3",
+      "url": "https://info.cec.gov.tw/vote2026/static/json/tbox/10009/0210009.json"
+    },
+    "03.json": {
+      "sha256": "9920602ee2371ffe5ce3767b8966243c6f7c792ce66c575d8f620c11798ad973",
+      "url": "https://info.cec.gov.tw/vote2026/static/json/tbox/10009/0310009.json"
+    },
+    "county-bulletin.pdf": {
+      "sha256": "b43b8cee61ea232dd11eb3fb31223d3e001fc57bb40a14e3368d67facebfc961",
+      "url": "https://eebulletin.cec.gov.tw/115/11%E9%9B%B2%E6%9E%97%E7%B8%A3/01%E7%B8%A3%E9%95%B7/%E9%9B%B2%E6%9E%97%E7%B8%A3%E7%AC%AC20%E5%B1%86%E7%B8%A3%E9%95%B7%E9%81%B8%E8%88%89.pdf"
+    },
+    "returns.zip": {
+      "sha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d",
+      "url": "https://vote.cec.gov.tw/home/assets/all.zip"
+    },
+    "taixi.pdf": {
+      "sha256": "fd0256e5baa6622110551b31d946c760479ba877f8a143cabd6fe5bae66afe4f",
+      "url": "https://eebulletin.cec.gov.tw/115/11%E9%9B%B2%E6%9E%97%E7%B8%A3/03%E9%84%89%E9%8E%AE%E5%B8%82%E9%95%B7/%E5%8F%B0%E8%A5%BF%E9%84%89%E9%84%89%E9%95%B7-1%281%29.pdf"
+    }
+  }
+}
