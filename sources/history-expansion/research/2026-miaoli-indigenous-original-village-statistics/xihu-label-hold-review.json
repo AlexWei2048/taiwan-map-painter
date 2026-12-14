@@ -1,0 +1,85 @@
+{
+  "artifactId": 16724178295,
+  "artifactSha256": "4e8bc96019dba4b12b4807f2963b5ae8cb76e193fba516c1afac56b7d348da54",
+  "candidateOriginal": {
+    "candidateVotes": {
+      "council:10005:07:001": 0,
+      "council:10005:07:002": 0
+    },
+    "rawLabelLines": [
+      "三湖村"
+    ],
+    "rows": [
+      178
+    ],
+    "station": "0156",
+    "statistics": {
+      "ballots_cast": 0,
+      "invalid_votes": 0,
+      "registered_voters": 0,
+      "valid_votes": 0
+    }
+  },
+  "disposition": "hold_separate_original_zero_label_collision_non_additive",
+  "heldSha256": "97a9cb886948e3fdbff50b2ca3e1096db859418fd13790626d41f71191894462",
+  "main": "0d95edd83047a4998d5fd401f8c6cf4339037c4e",
+  "mainFileSha256": "d17a2a531e135d6174d0cf8b6c38d244d69a2a812414a50856d6b0be236ed5b5",
+  "mainPath": "assets/village-elections/2026-council-plains/10005.json",
+  "officialOriginalForMappedStation": {
+    "candidateVotes": {
+      "council:10005:07:001": 2,
+      "council:10005:07:002": 4
+    },
+    "rawLabelLines": [
+      "龍洞村、",
+      "湖東村、",
+      "二湖村"
+    ],
+    "rows": [
+      181,
+      182,
+      183
+    ],
+    "station": "0159",
+    "statistics": {
+      "ballots_cast": 8,
+      "invalid_votes": 2,
+      "registered_voters": 10,
+      "valid_votes": 6
+    }
+  },
+  "officialSheet": "第7選舉區",
+  "overlap": {
+    "labels": [
+      "三湖村"
+    ],
+    "stationIds": []
+  },
+  "production": {
+    "id": "2026-11-28:council:10005:07:西湖鄉:三湖村、二湖村、湖東村、龍洞村",
+    "printedVillageLabels": [
+      "三湖村",
+      "二湖村",
+      "湖東村",
+      "龍洞村"
+    ],
+    "sanhuSupportingRow": 55,
+    "stationEvidenceMappingSheetRow": 53,
+    "stationEvidenceSourcePR": 752,
+    "stationIds": [
+      "0159"
+    ],
+    "statistics": {
+      "ballots_cast": 8,
+      "invalid_votes": 2,
+      "registered_voters": 10,
+      "valid_votes": 6
+    }
+  },
+  "rationale": "原印0156单独明确为零；正式0159按票种设所表保留四村合报，所别不重合。命中的是三湖村标签，不代表同一个计票所或相同统计范围。保留正式四村合报，不替换、不拆票、不把零值当作全村统计，本轮维持隔离。",
+  "reportingKey": "5823087abb3181dd595a259e",
+  "researchHead": "5e86dcff9758c7c81b2f3499c3416b0a8aec8ea2",
+  "reviewHead": "bc3d375c24ad3c70697c8ee62ecb5bb51fb0d7a2",
+  "taskId": "village:2026-council-plains:10005:10005140",
+  "workbookSha256": "4c414e649bdab676be6db02239af8981d29e27a28e5cc9999d19571f05632858"
+}
