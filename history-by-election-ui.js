@@ -439,8 +439,8 @@ result.append(el('p',c.status==='catalog-only'?'已确认场次，候选人票�
  function insetFrames(layer,insets,t){
   for(const q of insets){
    const [x,y,r,b]=q.box;
-   const g=svg('g',{'data-inset':q.name,fill:'none',stroke:'#a3b5a8','stroke-width':.75,'pointer-events':'none'});
-   const p=q.d?svg('path',{d:q.d,transform:transformOf(t),'vector-effect':'non-scaling-stroke'}):svg('rect',{x:x*t.scale+t.tx,y:y*t.scale+t.ty,width:(r-x)*t.scale,height:(b-y)*t.scale,rx:3});
+   const g=svg('g',{'data-inset':q.name,...INSET_FRAME_STYLE});
+   const p=q.d?svg('path',{d:q.d,transform:transformOf(t),'vector-effect':'non-scaling-stroke'}):svg('rect',{x:x*t.scale+t.tx,y:y*t.scale+t.ty,width:(r-x)*t.scale,height:(b-y)*t.scale,rx:0,...INSET_FRAME_STYLE});
    g.append(p);layer.append(g);
   }
  }
