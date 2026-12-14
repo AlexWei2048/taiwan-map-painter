@@ -172,5 +172,5 @@
  });
  $c('workspacePrediction').addEventListener('click',selectFuture);
  $c('workspaceFree').addEventListener('click',selectFuture);
- select(document.body.classList.contains('history-mode')?'history':'future');
+ select(document.documentElement.classList.contains('atlas-boot')||document.body.classList.contains('history-mode')?'history':'future');
 })();
