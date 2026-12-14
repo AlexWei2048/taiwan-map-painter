@@ -136,8 +136,13 @@ def replay(city,z,cache,history,output):
                 v=cells[idx];person=roster[a];candidate=person['candidate_id']
                 assert v['candidate_id']==candidate
                 assert (v['town_name'],v['source_sheet'],ik(v['source_excel_row']),v['source_excel_column'])==(town,sh.name,i+1,xlrd.colname(a+2))
-                assert v.get('source_continuation_excel_row','')==';'.join(str(x+1) for x in cont)
-                assert v['original_village_label']==label and vec[a-1]==ik(v['votes'])
+                if code=='63000':
+                    # Taipei v1 package retains the base cell only; the original XLS supplies the continuation.
+                    assert 'source_continuation_excel_row' not in v and v['original_village_label']==row[1],(code,sh.name,i+1)
+                else:
+                    assert v['source_continuation_excel_row']==';'.join(str(x+1) for x in cont),(code,sh.name,i+1)
+                    assert v['original_village_label']==label,(code,sh.name,i+1)
+                assert vec[a-1]==ik(v['votes'])
                 if uid:uv[uid][candidate]+=vec[a-1]
                 recorded_votes.append([candidate,a,vec[a-1],v['source_excel_column']])
             counts['heldStationRows' if held else 'stationRows']+=1
@@ -177,7 +182,7 @@ def main():
     for r in reports: totals.update(r['counts'])
     assert totals['voteCells']==116408 and totals['stationRows']==20276
     assert totals['heldVoteCells']==1440 and totals['heldStationRows']==160
-    assert totals['continuationRows']==183
+    assert sum(r['counts'].get('continuationRows',0) for r in reports if r['code']!='63000')==183
     assert len({(r['countyCode'],r['contestId'],r['station']) for rs in output.values() for r in rs})==20276
     dest=ROOT/'assets/village-precincts';files=[]
     for ballot,rows in output.items():
