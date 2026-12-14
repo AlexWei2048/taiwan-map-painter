@@ -1,0 +1,30 @@
+name: Original reporting scope resolution candidate
+on:
+  pull_request:
+    paths:
+      - 'tests/council-reporting-scope-resolution.test.cjs'
+      - '.github/workflows/reporting-scope-resolution-candidate.yml'
+permissions:
+  contents: read
+jobs:
+  scope-resolution:
+    if: github.head_ref == 'chat/20261214-reporting-scope-reconciliation'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node scripts/audit_village_elections.cjs
+      - run: node --test tests/council-reporting-scope-resolution.test.cjs tests/council-reporting-extension.test.cjs tests/council-reporting-multicontest.test.cjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: scope-resolution-audit
+          path: |
+            reports/village-evaluation.json
+            reports/village-backfill-queue.json
+            reports/village-completeness.json
+          if-no-files-found: error
