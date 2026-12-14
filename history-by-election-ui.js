@@ -7,9 +7,10 @@
  const region=c=>[n(c.county),n(c.district)].filter((v,i,a)=>i===0||v!==a[0]).join(' · ');
  const contestText=c=>c.date+' · '+region(c)+(c.citywide_summary?' · 增额补选':'');
  // Map labels describe the contest, not its containing county. Full names remain in tooltips and tables.
+ function contestHasNumber(c){return ['council','legislative'].includes(c.office)&&c.districtNumber!=null&&String(c.districtNumber).trim()!==''&&Number(c.districtNumber)>0}
  function contestMapLabel(c){
   const district=n(c.district).trim(),county=n(c.county).trim();
-  if(c.districtNumber!=null&&String(c.districtNumber).trim()&&Number(c.districtNumber)>0&&['council','legislative'].includes(c.office))return '第'+c.districtNumber+'选区';
+  if(contestHasNumber(c)){if(state.districtNumbers!==false)return '第'+c.districtNumber+'选区';if(!state.labels)return '';const name=district.replace(/^(?:第\s*)?\d+\s*(?:选|選)(?:举|舉)?(?:区|區)?\s*/,'').replace(/^[（(\s·:：-]+|[）)\s]+$/g,'').trim();return name||county;}
   if(district&&district!==county&&county&&district.startsWith(county))return district.slice(county.length).replace(/^[\s·、：:／/－-]+/,'').trim()||district;
   // A county-wide contest may have the county itself as its official constituency name.
   return district||(c.office==='mayor'?county:'选区待核');
@@ -310,13 +311,14 @@ result.append(el('p',c.status==='catalog-only'?'已确认场次，候选人票�
  const byTiers={county:['countyBorderColor','countyBorderWidth'],town:['townBorderColor','townBorderWidth'],district:['borderColor','borderWidth']};
  function mapAppearance(){
   if(!graph)return;
-  for(const panel of renderedPanels){panel.names.setAttribute('display',$('showLabels').checked?'inline':'none');
+  for(const panel of renderedPanels){panel.names.setAttribute('display',($('showLabels').checked||['council','legislative'].includes(ctx?.office)&&state.districtNumbers!==false)?'inline':'none');
   for(const path of panel.map.querySelectorAll('[data-by-boundary]')){
    const tier=path.dataset.byBoundary,style=boundaryStyle(tier);
    const active=path.hasAttribute('data-by-region');path.setAttribute('stroke',style.color);path.setAttribute('stroke-width',style.width);path.setAttribute('stroke-opacity',active?'1':'.65');
   }}
  }
- $('showLabels').addEventListener('change',mapAppearance);
+ $('showLabels').addEventListener('change',()=>{if(ctx&&['council','legislative'].includes(ctx.office))draw();else mapAppearance()});
+ $('showDistrictNumbers').addEventListener('change',()=>{if(ctx&&['council','legislative'].includes(ctx.office))draw()});
  // The ordinary appearance controls own values/persistence; the independent
  // by-election SVG reflects changes without replacing the active map or focus.
  for(const control of document.querySelectorAll('.boundary-settings input'))
@@ -540,7 +542,7 @@ result.append(el('p',c.status==='catalog-only'?'已确认场次，候选人票�
       const [x,y]=geometryLabel(loc),marker=svg('circle',{cx:x*t.scale+t.tx,cy:y*t.scale+t.ty,r:5,fill:'#817561',stroke:'#fff','stroke-width':1.2,tabindex:0,role:'button','aria-label':contestText(c)+'，仅标位置，边界待核实'});
       marker.setAttribute('pointer-events','all');marker.onclick=action;marker.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();action()}};
       marker.append(svg('title',{},contestText(c)+' · 仅位置示意'));badges.append(marker);marker.dataset.byRegion=c.id;
-      if(!showTown.length)named.push({f:loc,label:contestMapLabel(c),indexLabel:region(c)+'（边界待核）',useName:true,external:true,anchor:{x:x*t.scale+t.tx,y:y*t.scale+t.ty},action,path:marker});
+      if(!showTown.length)named.push({f:loc,label:contestMapLabel(c),districtNumber:contestHasNumber(c)&&state.districtNumbers!==false,indexLabel:region(c)+'（边界待核）',useName:true,external:true,anchor:{x:x*t.scale+t.tx,y:y*t.scale+t.ty},action,path:marker});
      }
      continue;
     }
@@ -563,7 +565,7 @@ result.append(el('p',c.status==='catalog-only'?'已确认场次，候选人票�
     if(!showTown.length){
      const countyWide=local==='mayor'||countyWideLabel(c,f,countyFeature);
      const island=insets.some(q=>n(q.county)===n(c.county));
-     named.push({f,label:contestMapLabel(c),indexLabel:region(c),useName:true,external:!selected&&!countyWide&&!island,action,path});
+     named.push({f,label:contestMapLabel(c),districtNumber:contestHasNumber(c)&&state.districtNumbers!==false,indexLabel:region(c),useName:true,external:!selected&&!countyWide&&!island,action,path});
     }
     if(local==='council'&&metric==='party'&&!singleSeat&&!showTown.length){
      const [gx,gy]=geometryLabel(f),x=gx*t.scale+t.tx,y=gy*t.scale+t.ty+13;
@@ -588,7 +590,8 @@ result.append(el('p',c.status==='catalog-only'?'已确认场次，候选人票�
    insetFrames(frames,insets,t);
    const area={left:10,right:scene.width-48,top:48,bottom:scene.height-42};
    const allowIndex=!!(selected||ctx.county)&&!focus&&(showTown.length>0||local==='township');
-   const overflow=placeNames(names,named,t,area,scene.width<580?13:15,frame,insets,allowIndex);
+   const visibleNames=['council','legislative'].includes(local)?named.filter(q=>q.label&&(state.labels||q.districtNumber)):named;
+   const overflow=placeNames(names,visibleNames,t,area,scene.width<580?13:15,frame,insets,allowIndex);
    cartography.append(frames,locations,badges,names);map.append(cartography,furniture);
    fitViewBox=createNavigation(map,toolbar,furniture,t,scene.width,scene.height);mapFit=scene;
    if(selected||ctx.county&&!panelType){const back=el('div','','map-return-navigation by-election-return');back.append(button('← 返回上一级地图',()=>{if(town)choose(selected.id);else if(selected&&ctx.level!=='district'&&townRows(selected).length){ctx.level='district';draw();notify()}else{ctx.county='';choose('')}}),button('↖ 返回所有县市地图',()=>{ctx.county='';choose('')}));toolbar.prepend(back)}
