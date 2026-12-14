@@ -10,6 +10,9 @@ ROOT=Path(__file__).resolve().parents[1];SRC=ROOT/'sources/history-expansion/res
 SPECS=[(786,'5abf8d40f1c930caaddbe0190bfefe4bb7407aed','63000','臺北市','2026-taipei-special-council-village-returns','2026-taipei-mayor-village-returns',3580,893,885),(796,'55f8a66d19250ff1702062a3fe593eea37d1401c','66000','臺中市','2026-taichung-indigenous-council-village-returns','2026-taichung-mayor-village-returns',3960,1202,1155)]
 DATE='2026-11-28'
 SOURCE_CACHE={}
+AMENDMENT_REVIEW={}
+AMENDMENT_OLD='ba168a2d79cdb165ade49f8ce2dc153bd1209c110d64cf291674da26073b7f9b'
+AMENDMENT_NEW='141e09dba97d87105135b589684b27665078e21af44683c049f82ad50d77e783'
 def sumdict(ds):
     out=C.Counter()
     for d in ds:out.update(d)
@@ -41,15 +44,23 @@ def replay(s):
                             if raw is not None:break
                     if raw is None:
                         with urllib.request.urlopen(urllib.request.Request(proof['url'],headers={'User-Agent':'TaiwanMapPainter/1.0'}),timeout=45) as response:raw=response.read()
+                if name=='amendment.pdf' and sha(raw)!=proof['sha256']:
+                    require(proof['sha256']==AMENDMENT_OLD and sha(raw)==AMENDMENT_NEW,'unexpected amendment version',sha(raw))
+                    require(raw.startswith(b'%PDF-'),'official response not PDF',sha(raw),raw[:80])
+                    AMENDMENT_REVIEW.update(url=proof['url'],originalExpectedSha256=AMENDMENT_OLD,officialRetrievedSha256=AMENDMENT_NEW,originalBinaryRecovered=False,decision='new official version, require complete derived evidence equality; do not replace original hash')
+                    proof=dict(proof,sha256=AMENDMENT_NEW);sources[name]=proof
                 require(sha(raw)==proof['sha256'],'fixed source fingerprint',name,'actual',sha(raw),'expected',proof['sha256'])
                 dest.parent.mkdir(parents=True,exist_ok=True);dest.write_bytes(raw)
             require(sha(dest.read_bytes())==proof['sha256'],'fixed source fingerprint',name)
         SOURCE_CACHE.update({proof['sha256']:(p/name).read_bytes() for name,proof in sources.items()})
-        shutil.copy2(f/'sources.json',p/'sources.json')
+        # Only the isolated replay manifest may reference the freshly retrieved official PDF version.
+        # Never alter the archived research sources manifest or claim equal bytes.
+        (p/'sources.json').write_text(json.dumps(sources,ensure_ascii=False))
         for src in f.glob('*.py'):shutil.copy2(src,p/src.name)
         subprocess.run([sys.executable,str(p/'verify.py')],cwd=p,check=True)
         for name in ('station-ballot-statistics.json.gz','original-village-units.json.gz','reconciliation.json.gz','official-page-index.json.gz','metrics.json'):
             require(read(p/'out'/name)==read(f/name),'original replay disagrees',name)
+    if AMENDMENT_REVIEW: AMENDMENT_REVIEW['derivedEvidenceExactMatch']=True
     st=read(f/'station-ballot-statistics.json.gz');uv=read(f/'original-village-units.json.gz')
     require(len(st)==ns and len(uv)==nu,'record counts')
     lookup={(x['contestId'],x['station']):(i,x) for i,x in enumerate(st,1)}
@@ -109,8 +120,11 @@ def main():
     out.mkdir(parents=True,exist_ok=True)
     results=[]
     for shard,res in records:
+        if AMENDMENT_REVIEW:
+            shard['provenance'].append(dict(id='786:amendment-new-version',url=AMENDMENT_REVIEW['url'],sha256=AMENDMENT_NEW,locator='new official PDF parsed through fixed original extractor; all derived evidence equal',access='record'))
+            shard['verification']['amendmentVersionReview']=AMENDMENT_REVIEW
         save(out/(res['ballot']+'.json'),shard)
         results.append(res)
-    save(out/'verification.json',dict(status='candidate_only',baseline='595d304863c979d0d446ab2e885d4c3e0b757838',results=results,held=held,productionWrites=0))
-    print(json.dumps(dict(results=results,heldCount=len(held),productionWrites=0),ensure_ascii=False))
+    save(out/'verification.json',dict(status='candidate_only',baseline='595d304863c979d0d446ab2e885d4c3e0b757838',results=results,held=held,amendmentVersionReview=AMENDMENT_REVIEW,productionWrites=0))
+    print(json.dumps(dict(results=results,heldCount=len(held),amendmentVersionReview=AMENDMENT_REVIEW,productionWrites=0),ensure_ascii=False))
 if __name__=='__main__':main()
