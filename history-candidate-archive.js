@@ -120,6 +120,15 @@ async function snapshot(office,year){
  if(office==='national-assembly')return year===1996?root.HistoryAssembly1996.workspaceSnapshot(await root.HistoryAssembly1996.load(),root.simplify||String):root.HistoryNationalAssembly.workspaceSnapshot(await root.HistoryNationalAssembly.load(year));
  return root.HistoryQuery.snapshot(office,year);
 }
+// One legal constituency: use the reconciled national totals shared with search.
+function nationalCandidateRecords(local,nationalRows){
+ if(!nationalRows.length)throw Error('全区候选人总票表未能对账');
+ return nationalRows.map(r=>{
+  const matches=local.filter(p=>String(p.number)===String(r.number)&&p.name===r.name);
+  const common=k=>matches.length&&matches.every(p=>p[k]===matches[0][k])?matches[0][k]??null:null;
+  return {...r,county:'',district:'所有县市汇总',reportingCounties:[...new Set(matches.map(p=>p.county).filter(Boolean))],incumbent:common('incumbent'),evidence:common('evidence'),evidenceMethod:common('evidenceMethod'),sourceStatus:'全区总票表；核验见完整度'};
+ });
+}
 async function records(office,year){
  if(office==='council'&&[1989,1990].includes(year)||office==='township'&&year===1990)return (await root.HistoryEarlyLocalArchive.load(office,year)).filter(p=>!p.nameUnclear);
  if(office==='national-assembly'&&year===1991)return load1991();
@@ -128,12 +137,13 @@ async function records(office,year){
  const source=stagePaths[office+'|'+year];if(source){const res=await root.fetch(source,{cache:'no-cache'});if(!res.ok)throw Error('历史档案读取失败');const rows=stagedRecords(await res.json(),office,year);if(office==='legislative'&&year===1989){const p=await root.fetch('sources/history-expansion/legislative-1989-yilan-official-text.json',{cache:'no-cache'});if(!p.ok)throw Error('宜兰民代文字档案读取失败');return annotateLegislative1989(rows,await p.json())}return rows}
  const s=await snapshot(office,year),core=root.HistoryObservationCore;
  let rows=core.candidateRecords(s,office);
+ if(office==='president')return nationalCandidateRecords(rows,root.HistoryDiscovery.presidentSearchRecords(s));
  if(office==='governor')rows=rows.map(r=>({...r,county:'',district:'台湾省',sourceStatus:'全省法定选区'}));
  if(office==='provincial-council'||office==='national-assembly')rows=rows.map(r=>({...r,archiveOnly:r.ballot!=='regional',sourceStatus:'已收录结果；独立来源核验见完整度'}));
  if(office==='national-assembly')rows.push(...assemblyLists(s));
  if(office==='legislative')rows.push(...core.listCandidateRecords(root.HistoryLegislativeParty.build(year,s)));
  return rows;
 }
-const api={years,stagedRecords,annotateLegislative1989,assemblyLists,assemble1991,annotateAssembly1991,load1991,records,offices:catalog.offices};
+const api={years,nationalCandidateRecords,stagedRecords,annotateLegislative1989,assemblyLists,assemble1991,annotateAssembly1991,load1991,records,offices:catalog.offices};
 if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.HistoryCandidateArchive=api;
 })(typeof globalThis!=='undefined'?globalThis:this);
