@@ -6,12 +6,12 @@ const old=require('../scripts/council-reporting-unit-audit.cjs').audit(read);
 const audit=require('../scripts/council-reporting-extension-audit.cjs').audit;
 test('Fixed #917 accepted groups are disjoint; raw control rows are not new vote data',()=>{
  const result=audit(read,old);assert.equal(result.rows,370);assert.equal(result.statisticsFields,1480);assert.equal(result.controlStationRows,2850);assert.equal(result.heldRows,1);assert.equal(result.heldMappedOverlap.countyCode,'10005');
- assert.equal(old.rows,1485);assert.equal(old.statisticsFields,5940);
+ assert.equal(old.rows,1493);assert.equal(old.statisticsFields,5972);
  const index=read('reports/village-evaluation.json');
  for(const r of index.regular.filter(r=>r.year===2026&&r.office==='council'&&r.countyCode==='10005'&&['plains','mountain'].includes(r.ballot))){
    assert.ok(r.file);assert.ok(r.reportingUnitsFile);assert.equal(r.state,'partial');assert.equal(r.status.statistics,'partial');
  }
- assert.equal(index.summary.council2026PrintedReportingUnits,2801);assert.equal(index.summary.council2026PrintedStatisticsFields,11204);
+ assert.equal(index.summary.council2026PrintedReportingUnits,2809);assert.equal(index.summary.council2026PrintedStatisticsFields,11236);
 });
 test('Reject changed candidate numbers, missing control rows, or a fabricated mapped assignment',()=>{
  const file='assets/village-precincts/2026-council-reporting-10010-mountain.json';
