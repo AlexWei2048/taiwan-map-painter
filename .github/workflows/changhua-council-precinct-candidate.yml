@@ -1,0 +1,26 @@
+name: Changhua council precinct candidate replay
+on:
+  pull_request:
+    paths:
+      - 'scripts/verify_changhua_council_precinct_intake.py'
+      - '.github/workflows/changhua-council-precinct-candidate.yml'
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install xlrd==2.0.2
+      - run: python scripts/verify_changhua_council_precinct_intake.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: changhua-council-precinct-candidate
+          path: artifacts/changhua-precinct-candidate/
+          if-no-files-found: error
