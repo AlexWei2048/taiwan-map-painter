@@ -199,7 +199,7 @@ function publish(read,save,report,tasks,recorded,summary){
  summary.push('','## 2026五市市长逐所原始票表','',
  '逐所候选票格 '+mayorIntake.voteCells+'，所别记录 '+mayorIntake.stationRows+'；既有村里和区市合计保持不变，台北0929原始异文及既有裁定双存。','',
  '[逐所验收清单](../'+mayorIntake.file+')');
- summary.push('','## 2026七县市议员逐所原始票表','',
+ summary.push('','## 2026八县市议员逐所原始票表','',
   '逐所候选票格 '+stationIntake.voteCells+'，分票种所别记录 '+stationIntake.stationRows+'；不重复计为村里票格或新增映射。台中第4区 '+stationIntake.heldVoteCells+' 格、'+stationIntake.heldStationRows+' 所因重计版本差异暂隔离，少数民族票不分配村里。','',
   '[逐所验收清单](../'+stationIntake.file+')');
  const index={schemaVersion:2,dimensions,labels,policy:'evidence_based',parentCoreUnchanged:true,
