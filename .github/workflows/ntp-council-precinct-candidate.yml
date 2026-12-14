@@ -1,0 +1,29 @@
+name: New Taipei council precinct candidate replay
+on:
+  pull_request:
+    paths:
+      - 'scripts/verify_new_taipei_council_precinct_candidate.py'
+      - '.github/workflows/ntp-council-precinct-candidate.yml'
+permissions:
+  contents: read
+jobs:
+  replay:
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'chat/20261214-new-taipei-council-precinct'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          ref: ${{ github.event.pull_request.head.sha }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install xlrd==2.0.2
+      - run: python scripts/verify_new_taipei_council_precinct_candidate.py
+      - run: python scripts/verify_new_taipei_council_precinct_candidate.py --check
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ntp-council-precinct-candidate
+          path: artifacts/ntp-council-precinct-candidate/
+          if-no-files-found: error
