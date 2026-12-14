@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-11",
+  "checkedMain": "7d54c8493fdf55ea0cc1edb7855ae3d517411fef",
+  "taskId": "by:township:1992-10-03:南投县:鹿谷鄉#tickets",
+  "contestId": "by:township:1992-10-03:南投县:鹿谷鄉",
+  "date": "1992-10-03",
+  "term": 11,
+  "history": {
+    "county": "南投县",
+    "district": "鹿谷鄉",
+    "nature": "by-election",
+    "office": "township"
+  },
+  "fieldChange": {
+    "candidateName": "林民政",
+    "candidateNumber": null,
+    "field": "gender",
+    "oldValue": null,
+    "proposedValue": "男"
+  },
+  "sourceReview": {
+    "primary": {
+      "NCCU": {
+        "status": "unchecked"
+      },
+      "TaiwanVotes": {
+        "status": "unchecked"
+      },
+      "CEC": {
+        "status": "record",
+        "value": "男",
+        "scope": "2005年第16届议员第4区当届选举公报，第8号候选人栏，学经历确认曾任鹿谷乡第十一、十二届乡长。1992补选原公报未取到。"
+      }
+    },
+    "adjudication": {
+      "value": "男",
+      "reason": "2005官方公报同名、同县、同乡，且经历精确标明第11、12届鹿谷乡长，与已采1992第11届补选记录对应。2004年中选会名册标M作为辅助。未按姓名、照片或现任身份推断。"
+    }
+  },
+  "raw": [
+    {
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/094%E5%B9%B4/16%E5%8D%97%E6%8A%95%E7%B8%A3/%E5%8D%97%E6%8A%95%E7%B8%A3%E7%AC%AC4%E9%81%B8%E8%88%89%E5%8D%80%E8%AD%B0%E5%93%A1.pdf",
+      "file": "county2005.pdf",
+      "page": 1,
+      "locator": "最下方8号林民政，性别与学经历栏",
+      "sha256": "6d21710214b21c1661e9c92d312695f28be739f0085d8ab22047014544c6593e"
+    },
+    {
+      "url": "https://web.cec.gov.tw/api/file/722f052a-c2e7-4f77-a1d5-7c5498075058.pdf",
+      "file": "leg2004.pdf",
+      "page": 6,
+      "locator": "南投縣 林民政 M；跨届辅助",
+      "sha256": "79925bf3329bc52f794f6bef49c8175e230d4e5492c5b563cfd4f629318f1377"
+    }
+  ],
+  "excluded": [
+    "2005年议员号次为8，不迁移到1992",
+    "不改正式当选字段、现任、政党、号次、票数",
+    "四项乡级投票统计已由#472核实，不重复提交"
+  ]
+}
