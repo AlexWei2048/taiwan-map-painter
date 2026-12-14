@@ -1381,5 +1381,5 @@ test('Map display controls and independent boundary tiers stay flat in the sideb
  const p=index.indexOf('<div id="mapAdvancedAppearance"'),q=index.indexOf('</section>',p),block=index.slice(p,q);
  assert.ok(p>=0&&q>p);assert.doesNotMatch(block,/<details|<summary/);
  const tiers=['county','town','village','district'];let last=-1;for(const t of tiers){const i=block.indexOf('id="'+t+'BoundarySettings"');assert.ok(i>last,t);last=i;}
- assert.match(index,/<h2>外观与工具<\/h2>/);
+ assert.match(index,/<h2>地图外观<\/h2>/);
 });
