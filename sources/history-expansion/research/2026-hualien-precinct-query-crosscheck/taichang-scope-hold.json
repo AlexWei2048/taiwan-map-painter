@@ -1,0 +1,260 @@
+{
+  "action": "keep_2026_neighborhood_14_unresolved_leave_published_ballots_unchanged",
+  "base": "ad1ac57caa3a9877a40de9879db285865a65a863",
+  "firstCountOnly": [
+    {
+      "dataVersion": "first_count_not_judicial_recount",
+      "dataset": "2026-mayor-regional",
+      "exactMainAndLiveSha256": "2bbaaeeadb6643e83a7fb2a91d6fad70ade269a852c751079356c7e8f962fdd3",
+      "originalOpeningStatistics": {
+        "ballots_cast": 519,
+        "invalid_votes": 10,
+        "registered_voters": 1051,
+        "valid_votes": 509
+      },
+      "path": "assets/village-elections/2026-mayor-regional/10015.json",
+      "stations": [
+        {
+          "physicalRow": 320,
+          "station": "0304",
+          "statistics": {
+            "ballots_cast": 246,
+            "invalid_votes": 3,
+            "registered_voters": 436,
+            "valid_votes": 243
+          },
+          "votesByBallotNo": {
+            "1": 51,
+            "2": 93,
+            "3": 98,
+            "4": 1
+          }
+        },
+        {
+          "physicalRow": 321,
+          "station": "0305",
+          "statistics": {
+            "ballots_cast": 273,
+            "invalid_votes": 7,
+            "registered_voters": 615,
+            "valid_votes": 266
+          },
+          "votesByBallotNo": {
+            "1": 39,
+            "2": 88,
+            "3": 138,
+            "4": 1
+          }
+        }
+      ],
+      "unitId": "2026-11-28:mayor:10015:玉里鎮:泰昌里"
+    },
+    {
+      "dataVersion": "first_count",
+      "dataset": "2026-council-regional",
+      "exactMainAndLiveSha256": "c3bfb52bbf001459d50689f25155f6bf4e1c123af09b756579d13464f98a4d61",
+      "originalOpeningStatistics": {
+        "ballots_cast": 425,
+        "invalid_votes": 18,
+        "registered_voters": 892,
+        "valid_votes": 407
+      },
+      "path": "assets/village-elections/2026-council-regional/10015.json",
+      "stations": [
+        {
+          "physicalRow": 32,
+          "station": "0304",
+          "statistics": {
+            "ballots_cast": 231,
+            "invalid_votes": 8,
+            "registered_voters": 396,
+            "valid_votes": 223
+          },
+          "votesByBallotNo": {
+            "1": 18,
+            "2": 64,
+            "3": 11,
+            "4": 52,
+            "5": 78
+          }
+        },
+        {
+          "physicalRow": 33,
+          "station": "0305",
+          "statistics": {
+            "ballots_cast": 194,
+            "invalid_votes": 10,
+            "registered_voters": 496,
+            "valid_votes": 184
+          },
+          "votesByBallotNo": {
+            "1": 13,
+            "2": 49,
+            "3": 9,
+            "4": 42,
+            "5": 71
+          }
+        }
+      ],
+      "unitId": "2026-11-28:council:10015:04:玉里鎮:泰昌里"
+    },
+    {
+      "dataVersion": "first_count",
+      "dataset": "2026-council-plains",
+      "exactMainAndLiveSha256": "f6f7191eb854d7ef64831b5dce2870096551e001c6790d0e300fb462692b508d",
+      "originalOpeningStatistics": {
+        "ballots_cast": 66,
+        "invalid_votes": 4,
+        "registered_voters": 113,
+        "valid_votes": 62
+      },
+      "path": "assets/village-elections/2026-council-plains/10015.json",
+      "stations": [
+        {
+          "physicalRow": 32,
+          "station": "0304",
+          "statistics": {
+            "ballots_cast": 11,
+            "invalid_votes": 1,
+            "registered_voters": 26,
+            "valid_votes": 10
+          },
+          "votesByBallotNo": {
+            "1": 2,
+            "2": 4,
+            "3": 4
+          }
+        },
+        {
+          "physicalRow": 33,
+          "station": "0305",
+          "statistics": {
+            "ballots_cast": 55,
+            "invalid_votes": 3,
+            "registered_voters": 87,
+            "valid_votes": 52
+          },
+          "votesByBallotNo": {
+            "1": 9,
+            "2": 21,
+            "3": 22
+          }
+        }
+      ],
+      "unitId": "2026-11-28:council:10015:07:玉里鎮:泰昌里"
+    },
+    {
+      "dataVersion": "first_count",
+      "dataset": "2026-council-mountain",
+      "exactMainAndLiveSha256": "77d4b498902c62a437c6b2870d47c688b747ab6fcb58ec999a5703f446f0ea19",
+      "originalOpeningStatistics": {
+        "ballots_cast": 28,
+        "invalid_votes": 1,
+        "registered_voters": 46,
+        "valid_votes": 27
+      },
+      "path": "assets/village-elections/2026-council-mountain/10015.json",
+      "stations": [
+        {
+          "physicalRow": 18,
+          "station": "0304",
+          "statistics": {
+            "ballots_cast": 4,
+            "invalid_votes": 0,
+            "registered_voters": 14,
+            "valid_votes": 4
+          },
+          "votesByBallotNo": {
+            "1": 3,
+            "2": 1
+          }
+        },
+        {
+          "physicalRow": 19,
+          "station": "0305",
+          "statistics": {
+            "ballots_cast": 24,
+            "invalid_votes": 1,
+            "registered_voters": 32,
+            "valid_votes": 23
+          },
+          "votesByBallotNo": {
+            "1": 7,
+            "2": 16
+          }
+        }
+      ],
+      "unitId": "2026-11-28:council:10015:10:玉里鎮:泰昌里"
+    },
+    {
+      "dataVersion": "first_count",
+      "dataset": "2026-township-regional",
+      "exactMainAndLiveSha256": "05f8d704d091225412481c782b139e0fe7157227085392572d2d9cf75851e075",
+      "originalOpeningStatistics": {
+        "ballots_cast": 519,
+        "invalid_votes": 22,
+        "registered_voters": 1051,
+        "valid_votes": 497
+      },
+      "path": "assets/village-elections/2026-township-regional/10015.json",
+      "stations": [
+        {
+          "physicalRow": 18,
+          "station": "0304",
+          "statistics": {
+            "ballots_cast": 246,
+            "invalid_votes": 13,
+            "registered_voters": 436,
+            "valid_votes": 233
+          },
+          "votesByBallotNo": {
+            "1": 135,
+            "2": 98
+          }
+        },
+        {
+          "physicalRow": 19,
+          "station": "0305",
+          "statistics": {
+            "ballots_cast": 273,
+            "invalid_votes": 9,
+            "registered_voters": 615,
+            "valid_votes": 264
+          },
+          "votesByBallotNo": {
+            "1": 132,
+            "2": 132
+          }
+        }
+      ],
+      "unitId": "2026-11-28:township:10015:10015030:玉里鎮:泰昌里"
+    }
+  ],
+  "historicalEvidence": {
+    "conclusion": "2009公告按医院注明两段第14邻；这不是2026的逐户分所依据，不得把旧号或医院标签套入0304/0305。",
+    "oldScopes": {
+      "240": "泰昌里1-10鄰、14鄰(玉里榮民醫院)",
+      "241": "泰昌里11-20鄰、14鄰(玉里醫院)"
+    },
+    "physicalPage": 6,
+    "sha256": "d9aa1054c513951de6e2f771ab9a146d8e4b4ccb9bb1eabdf219cebf826f9913",
+    "url": "https://web.cec.gov.tw/api/file/ef36ce58-e531-48a9-9a7d-1ef7d7d68e38.pdf#page=6",
+    "year": 2009
+  },
+  "recountEvidence": {
+    "case": "115年度選聲字第1號",
+    "disposition": "本包不含法院复验逐所票或更新证明；台账保留509为县长原始开票，不能标为重计或依旧数推分。",
+    "officialProcedure": "https://www.judicial.gov.tw/tw/cp-1888-1662002-91d33-1.html"
+  },
+  "verifiedScopeOverlap": {
+    "legalPlacement": null,
+    "neighbor": 14,
+    "sourceCountsNotAllocated": true,
+    "stations": [
+      "0304",
+      "0305"
+    ],
+    "town": "玉里鎮",
+    "village": "泰昌里"
+  }
+}
