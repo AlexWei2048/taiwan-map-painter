@@ -2903,7 +2903,7 @@
       "id": "village-printed-reporting:2026-council:scope-difference-reconciliation-828",
       "owner": "主 Chat",
       "branch": "chat/20261214-reporting-scope-reconciliation",
-      "state": "original_scope_reconciled_staged_pending_release_ci",
+      "state": "merged_deployed_live_verified",
       "baselineMain": "78c81dac032e9ca11d89b8e4930c516eb1d23344",
       "researchPRs": [
         828,
@@ -2921,20 +2921,31 @@
         "newVillageMappings": 0,
         "exactBoundaryIncrement": 0,
         "stagedPrintedReportingUnits": 8,
-        "stagedPrintedStatisticsFields": 32
+        "stagedPrintedStatisticsFields": 32,
+        "newPrintedReportingUnits": 8,
+        "newPrintedStatisticsFields": 32
       },
       "remaining": [
-        "统一发布与线上核验",
         "原有两套统计与隔离档案永久保留",
         "法定范围、当届准确边界及独立来源核验"
       ],
-      "previousState": "candidate_staged_pending_specialized_tests_and_release",
+      "previousState": "original_scope_reconciled_staged_pending_release_ci",
       "candidatePR": 922,
       "candidateHead": "dd14e3dc6d402b07b17ac53b92abfe351720b0d9",
       "specializedRun": 49236917322,
       "candidateArtifact": 16727526574,
       "candidateArtifactSha256": "33f54dbb86c0e41dfb81e6f7f67275e080ac102c997165450b0d23fffe1b47ea",
-      "releaseBranch": "release/20261214-reporting-scope-resolution"
+      "releaseBranch": "release/20261214-reporting-scope-resolution",
+      "publication": {
+        "pr": 923,
+        "head": "864f07b018a56f8f05c2aaecdb8381890a2b507a",
+        "merge": "87abf89d08ac0bba36cbe8f391cce70b84b8e581",
+        "releaseReadyRun": 49237584485,
+        "compareVisualsRun": 49237584574,
+        "liveRun": 49239346556,
+        "exactPublicFiles": "17/17",
+        "liveBrowser": "success"
+      }
     }
   ]
 }
