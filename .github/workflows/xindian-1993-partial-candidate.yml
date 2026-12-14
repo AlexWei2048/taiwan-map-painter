@@ -49,7 +49,7 @@ jobs:
           fs=['reports/by-election-backfill-queue.csv','reports/by-election-backfill-queue.json','reports/by-election-completeness.json']
           out=root/'artifacts/xindian-candidate'
           q=json.loads((root/fs[1]).read_text())
-          assert any(t.get('taskId')=='by:township:1993-03-13:台北县:新店市#tickets' for t in q['tasks'])
+          assert any(t.get('taskId')=='by:township:1993-03-13:台北县:新店市#tickets' for t in q['records'])
           for f in fs: (out/pathlib.Path(f).name).write_bytes((root/f).read_bytes())
           print(json.dumps({f:hashlib.sha256((root/f).read_bytes()).hexdigest() for f in fs}))
           PY
