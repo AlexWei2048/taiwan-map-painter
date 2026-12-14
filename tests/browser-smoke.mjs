@@ -1539,6 +1539,26 @@ test('2022 vote percentage and absolute-count maps have distinct color ranges an
  assert.equal(await page.locator('#historyVoteUnit').count(),0);
 });
 
+test('Root URL opens the 2026 atlas directly without exposing a canvas or changing the URL',async t=>{
+ const page=await pageFor(t);
+ await page.addInitScript(()=>{
+  if(location.hash)return;
+  window.__firstVisibleMap=null;
+  const observe=()=>{if(window.__firstVisibleMap)return;const map=document.querySelector('#mapWithKey'),regions=document.querySelector('#regions path[data-region]');
+   if(map&&regions&&getComputedStyle(map).visibility==='visible')window.__firstVisibleMap={title:document.querySelector('#scopeTitle')?.textContent,history:document.querySelector('#categoryHistory')?.getAttribute('aria-selected')};};
+  new MutationObserver(observe).observe(document.documentElement,{subtree:true,childList:true,attributes:true});
+ });
+ await page.goto(base);
+ await page.waitForFunction(()=>!document.documentElement.classList.contains('atlas-boot')&&window.History2022View?.routeReady({office:'mayor',year:2026}),null,{timeout:90000});
+ assert.equal(new URL(page.url()).hash,'');
+ assert.deepEqual(await page.evaluate(()=>({year:History2022View.year(),office:History2022View.office(),county:History2022View.routeSelection().county,level:History2022View.routeSelection().level,metric:History2022View.routeSelection().metric})),{year:2026,office:'mayor',county:'',level:'county',metric:'party'});
+ assert.equal(await page.locator('#regions path[data-region]').count(),22);
+ assert.equal(await page.locator('#categoryHistory').getAttribute('aria-selected'),'true');
+ assert.equal(await page.locator('#mapSettings').isVisible(),false);
+ assert.match(await page.evaluate(()=>window.__firstVisibleMap?.title||document.querySelector('#scopeTitle').textContent),/2026/);
+ assert.equal(await page.locator('#insetFrames [data-inset="金门"] path').count(),1);
+ for(const name of ['马祖','澎湖','乌坵'])assert.equal(await page.locator('#insetFrames [data-inset="'+name+'"] rect').count(),1);
+});
 test('A fresh visitor can open history and loads its resources only when needed',async t=>{
  const page=await pageFor(t);
  const loaded=()=>page.evaluate(()=>[...new Set(performance.getEntriesByType('resource').filter(entry=>/\/history-(?:2022\.js|legislative\.css)$/.test(new URL(entry.name).pathname)).map(entry=>entry.name))].length);
@@ -2074,15 +2094,15 @@ test('County, township and constituency boundaries maintain visual hierarchy acr
   color:path.getAttribute('stroke'),width:Number(path.getAttribute('stroke-width'))
  }));
  const expected={
-  county:{color:'#3C5D53',width:1.4},
-  district:{color:'#738B82',width:0.8},
-  town:{color:'#B1C3B9',width:0.5}
+  county:{color:'#B6C5BE',width:1.2},
+  district:{color:'#A7B8B1',width:0.9},
+  town:{color:'#CAD5CF',width:0.6}
  };
  // County-only maps show the bold county tier, including coastlines in one-county mode.
  assert.equal(await page.evaluate(()=>state.level),'counties');
  assert.deepEqual(await inspect('#districtBorders path'),expected.county);
  assert.equal(await page.locator('#countyBoundaryColor').inputValue(),expected.county.color.toLowerCase());
- assert.equal(await page.locator('#countyBoundaryWidth').inputValue(),'1.4');
+ assert.equal(await page.locator('#countyBoundaryWidth').inputValue(),'1.2');
  await page.locator('#showCountyBoundaries').uncheck();assert.equal((await inspect('#districtBorders path')).width,0);
  await page.locator('#showCountyBoundaries').check();assert.deepEqual(await inspect('#districtBorders path'),expected.county);
  await page.locator('#county').selectOption({label:'台北市'});
@@ -2093,7 +2113,7 @@ test('County, township and constituency boundaries maintain visual hierarchy acr
  assert.deepEqual(await inspect('#districtBorders path'),expected.town);
  assert.deepEqual(await inspect('#borders path'),expected.county);
  assert.equal(await page.locator('#townBoundaryColor').inputValue(),expected.town.color.toLowerCase());
- assert.equal(await page.locator('#townBoundaryWidth').inputValue(),'0.5');
+ assert.equal(await page.locator('#townBoundaryWidth').inputValue(),'0.6');
  await page.locator('#showTownBoundaries').uncheck();assert.equal((await inspect('#districtBorders path')).width,0);assert.deepEqual(await inspect('#borders path'),expected.county);
  await page.locator('#showTownBoundaries').check();assert.deepEqual(await inspect('#districtBorders path'),expected.town);
  const source=await exportSvg(page);
@@ -2112,7 +2132,7 @@ test('County, township and constituency boundaries maintain visual hierarchy acr
  assert.equal(await page.evaluate(()=>state.level),'council');
  assert.deepEqual(await inspect('#districtBorders path'),expected.district);
  assert.deepEqual(await inspect('#borders path'),expected.county);
- assert.equal(await page.locator('#boundaryWidth').inputValue(),'0.8');
+ assert.equal(await page.locator('#boundaryWidth').inputValue(),'0.9');
  await page.locator('#showDistrictBoundaries').uncheck();assert.equal((await inspect('#districtBorders path')).width,0);assert.deepEqual(await inspect('#borders path'),expected.county);
  await page.locator('#showDistrictBoundaries').check();assert.deepEqual(await inspect('#districtBorders path'),expected.district);
  // A manually changed township style never changes the county tier.
