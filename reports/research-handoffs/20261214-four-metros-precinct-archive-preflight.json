@@ -1,0 +1,49 @@
+{
+  "kind": "research_archive_only",
+  "base": "6aa3721b1a45e7d45d158209da61dbaecfba098b",
+  "formalIntake": "assets/village-precincts/2026-council-intake.json",
+  "existingLiveVerification": 49296745106,
+  "pr": [
+    {
+      "pr": 895,
+      "head": "629aaa2e3f56f9bd40f31857d3c046d14f84da6e",
+      "missing": 12,
+      "same": 0
+    },
+    {
+      "pr": 897,
+      "head": "0291468627620e486db7f61a6eaa155e02e7f775",
+      "missing": 16,
+      "same": 0
+    },
+    {
+      "pr": 898,
+      "head": "a188ce762eb68f92888a370581fcfefb06b0692e",
+      "missing": 16,
+      "same": 0
+    },
+    {
+      "pr": 899,
+      "head": "2d3201bac3811081cc668ef9a824502f8161f135",
+      "missing": 16,
+      "same": 3
+    }
+  ],
+  "checks": {
+    "alreadyPublishedVoteCells": 116408,
+    "alreadyPublishedStationRows": 20276,
+    "arithmeticInvalid": 0,
+    "duplicateStationKeysByBallot": 0,
+    "heldD4Rows": 160,
+    "heldD4Cells": 1440,
+    "heldD4PresentInFormalData": 0
+  },
+  "newFormalVoteCells": 0,
+  "newVillageMappings": 0,
+  "newExactBoundaries": 0,
+  "limitations": [
+    "This round recomputed published per-station totals and compared fixed archive heads; original workbook re-download not performed.",
+    "Do not execute archived research scripts on production.",
+    "Final closure after unified publication and evidence replay review."
+  ]
+}

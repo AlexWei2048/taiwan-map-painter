@@ -1,0 +1,50 @@
+{
+  "evidence": [
+    {
+      "id": "cec-66000-council-xls",
+      "url": "https://vote.cec.gov.tw/home/assets/all.zip",
+      "locator": "縣表3-2-66000，第1–17選舉區，逐格行列及续行见 CSV",
+      "rawPath": "cec-66000-council.xls.gz",
+      "rawEncoding": "gzip",
+      "rawSha256": "d6e62ed4176adaf1c61006d09239249cafe8133b2f159565ae55d2b44658a67f",
+      "readStatus": "record",
+      "primary": {
+        "cec": "record",
+        "nccu": "unchecked",
+        "taiwanvotes": "unchecked"
+      }
+    }
+  ],
+  "statisticalJoinEvidence": {
+    "id": "cec-station-tabulations",
+    "status": "previous_transcription_not_independent_source",
+    "inputs": [
+      {
+        "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/85cd1448b198c6e72cd2ccea4ca6fb607c28b547/sources/history-expansion/research/2026-taichung-regional-council-village-returns/station-statistics.json.gz",
+        "sha256": "6cba2a5dc1d5680cdc4920e888b95070475e38b124f6aa9fd8a780e44d79d714"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/55f8a66d19250ff1702062a3fe593eea37d1401c/sources/history-expansion/research/2026-taichung-indigenous-council-village-returns/station-ballot-statistics.json.gz",
+        "sha256": "7cb08ba9e834845ed83a3d6125c97f3c21007e0778815b9d96602e9cb726303c"
+      }
+    ],
+    "locator": "原表统计页与所号随 CSV",
+    "newData": false
+  },
+  "versionIsolation": {
+    "districtId": "council:66000:04",
+    "stations": 160,
+    "candidateCells": 1440,
+    "validVotes": 116834,
+    "invalidVotes": 1790,
+    "ballotsCast": 118624,
+    "courtEvidence": "https://github.com/AlexWei2048/taiwan-map-painter/pull/887",
+    "courtDistrictTotals": {
+      "validVotes": 116833,
+      "invalidVotes": 1806,
+      "ballotsCast": 118639
+    },
+    "courtPrecinctRowsAvailable": false,
+    "automaticImportAllowed": false
+  }
+}

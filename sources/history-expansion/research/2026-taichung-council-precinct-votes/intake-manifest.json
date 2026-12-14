@@ -1,0 +1,98 @@
+{
+  "status": "candidate_intake_not_production",
+  "baselineMain": "85cd1448b198c6e72cd2ccea4ca6fb607c28b547",
+  "sourceResearch": "75e40b80e509a38e24e5230b862ce4ae16bd0816",
+  "electionDate": "2026-11-28",
+  "countyCode": "66000",
+  "office": "council",
+  "resultVersion": "official_opening_workbook",
+  "officialWorkbook": {
+    "url": "https://vote.cec.gov.tw/home/assets/all.zip",
+    "sheetPattern": "第1–17選舉區",
+    "member": "縣表3-2-66000",
+    "zipSha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d",
+    "xlsSha256": "d6e62ed4176adaf1c61006d09239249cafe8133b2f159565ae55d2b44658a67f"
+  },
+  "inputs": {
+    "candidate-votes.csv.gz": {
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/75e40b80e509a38e24e5230b862ce4ae16bd0816/sources/history-expansion/research/2026-taichung-council-precinct-votes/candidate-votes.csv.gz",
+      "sha256": "3ad69fdfc2c7988c8576285988bd14ee530bb235f98a0e9e5dac63ff7616a3e8"
+    },
+    "regional-candidate-votes.csv.gz": {
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/75e40b80e509a38e24e5230b862ce4ae16bd0816/sources/history-expansion/research/2026-taichung-council-precinct-votes/regional-candidate-votes.csv.gz",
+      "sha256": "8d849fac1fbbc733bee49e800f2b4c1565b92adb128c29afbb98e4c5766664e5"
+    },
+    "history-2026.json": {
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/85cd1448b198c6e72cd2ccea4ca6fb607c28b547/assets/history-2026.json",
+      "sha256": "22122c3afa097293f7f1a5801449cdd00035d627d48695d1b0183f7d1063e7db"
+    },
+    "village.json": {
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/85cd1448b198c6e72cd2ccea4ca6fb607c28b547/assets/village-elections/2026-council-regional/66000.json",
+      "sha256": "865882e9c40291bcc46fd8b2e79eccbd68750da0451a3cd21fb63bde86421a8a"
+    },
+    "station-statistics.json.gz": {
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/85cd1448b198c6e72cd2ccea4ca6fb607c28b547/sources/history-expansion/research/2026-taichung-regional-council-village-returns/station-statistics.json.gz",
+      "sha256": "6cba2a5dc1d5680cdc4920e888b95070475e38b124f6aa9fd8a780e44d79d714"
+    },
+    "station-ballot-statistics.json.gz": {
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/55f8a66d19250ff1702062a3fe593eea37d1401c/sources/history-expansion/research/2026-taichung-indigenous-council-village-returns/station-ballot-statistics.json.gz",
+      "sha256": "7cb08ba9e834845ed83a3d6125c97f3c21007e0778815b9d96602e9cb726303c"
+    }
+  },
+  "package": {
+    "file": "intake-csv.tar.gz",
+    "sha256": "a58d230167c538b1de282874cbfecdbf24c92afecf25b103a8623e2d20dc73a7",
+    "members": {
+      "station-voting-statistics.csv": "c429b76555dbe961db9a6d5a32f82095b9584ab657fa512a5ca4fcb8d8d590a8",
+      "held-d4-opening-only/station-voting-statistics.csv": "c46087c645ca5ecdd3904860b3fdfcf5699eaae2c396787773f5e45efb422874",
+      "station-candidate-votes.csv": "79a74d1abc34ac9bacb9c23c99198851ffaa8695f89ab0afe5543476bbee0563",
+      "held-d4-opening-only/station-candidate-votes.csv": "8c876a20bcb49ee95511e1abdeba91a91d50e28602e0c49b38f7664e3887f7e6"
+    }
+  },
+  "key": [
+    "election_date",
+    "county_code",
+    "office",
+    "ballot",
+    "district_id",
+    "station"
+  ],
+  "stationStatisticsRecords": 5940,
+  "candidateVoteRecords": 25198,
+  "candidateRecordsByBallot": {
+    "regional": 14498,
+    "plains": 3960,
+    "mountain": 6740
+  },
+  "matchedRegionalVillageUnitsOpeningReconciliation": 625,
+  "matchedDistricts": 17,
+  "ordinaryImport": {
+    "regionalCandidateCells": 13058,
+    "regionalStations": 1820,
+    "specialStagingCandidateCells": 10700,
+    "heldDistrictIncluded": false
+  },
+  "heldOpeningOnly": {
+    "districtId": "council:66000:04",
+    "stations": 160,
+    "candidateCells": 1440,
+    "validVotes": 116834,
+    "invalidVotes": 1790,
+    "ballotsCast": 118624,
+    "courtEvidence": "https://github.com/AlexWei2048/taiwan-map-painter/pull/887",
+    "courtDistrictTotals": {
+      "validVotes": 116833,
+      "invalidVotes": 1806,
+      "ballotsCast": 118639
+    },
+    "courtPrecinctRowsAvailable": false,
+    "automaticImportAllowed": false
+  },
+  "statisticsIncludedFor": "validation_and_join_not_new_research_values",
+  "productionWriteBlockers": [
+    "existing_2026_builder_registry_requires_main_chat_admission",
+    "special_ballots_no_production_unit_id_asserted",
+    "district_04_opening_only_not_a_recount_do_not_import_with_recount_totals",
+    "historical_geometry_not_confirmed"
+  ]
+}

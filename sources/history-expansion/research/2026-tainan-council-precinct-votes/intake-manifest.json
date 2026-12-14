@@ -1,0 +1,73 @@
+{
+  "status": "candidate_intake_not_production",
+  "baselineMain": "85cd1448b198c6e72cd2ccea4ca6fb607c28b547",
+  "sourceResearch": "90054b018f8e76f9dc229c48c887a5637b9c1e99",
+  "electionDate": "2026-11-28",
+  "countyCode": "67000",
+  "office": "council",
+  "resultVersion": "official_opening_workbook",
+  "officialWorkbook": {
+    "url": "https://vote.cec.gov.tw/home/assets/all.zip",
+    "sheetPattern": "第1–13選舉區",
+    "member": "縣表3-2-67000",
+    "zipSha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d",
+    "xlsSha256": "e08697edf977cb6fadb77389332c78cff54d39b0d5a4b3dda2fa3cd29d559047"
+  },
+  "inputs": {
+    "candidate-votes.csv.gz": {
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/90054b018f8e76f9dc229c48c887a5637b9c1e99/sources/history-expansion/research/2026-tainan-council-precinct-votes/candidate-votes.csv.gz",
+      "sha256": "a4999588fb3fbf4c203d7de39e6f2af05864fcb5c9e3baca6c0dbf7243d5dd81"
+    },
+    "regional-candidate-votes.csv.gz": {
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/90054b018f8e76f9dc229c48c887a5637b9c1e99/sources/history-expansion/research/2026-tainan-council-precinct-votes/regional-candidate-votes.csv.gz",
+      "sha256": "83d9643574c0a51328ef7961e6f79f722916e0d9c20155d19a1eea6ff3c327f8"
+    },
+    "history-2026.json": {
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/85cd1448b198c6e72cd2ccea4ca6fb607c28b547/assets/history-2026.json",
+      "sha256": "22122c3afa097293f7f1a5801449cdd00035d627d48695d1b0183f7d1063e7db"
+    },
+    "village.json": {
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/85cd1448b198c6e72cd2ccea4ca6fb607c28b547/assets/village-elections/2026-council-regional/67000.json",
+      "sha256": "ba4493d10b8d15a8f196b717f5c96bf74ad8b09769066e7ddab53d273e83a8b9"
+    },
+    "station-statistics.json.gz": {
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/85cd1448b198c6e72cd2ccea4ca6fb607c28b547/sources/history-expansion/research/2026-tainan-regional-council-village-returns/station-statistics.json.gz",
+      "sha256": "440998f35f08be5363e9a7008c4c694d781f35d293763059eec1d10bc6ddafec"
+    },
+    "station-ballot-statistics.json.gz": {
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/8e4fd2c9492234c616ea66a7ebbeb5b1f9bc1492/sources/history-expansion/research/2026-tainan-indigenous-council-village-returns/station-ballot-statistics.json.gz",
+      "sha256": "6cef67eb3548d86375417672f68250b82893fec355892992329294ec8c071d01"
+    }
+  },
+  "package": {
+    "file": "intake-csv.tar.gz",
+    "sha256": "b301b546370593ae10e05c6a0490a3477e0f40a6c11b5918870855dc4ce81da5",
+    "members": {
+      "station-voting-statistics.csv": "dad4fd5a99196e18b4ed37d7f2f049a85c07baf9517904926c896d40294d812e",
+      "station-candidate-votes.csv": "7e18bd825f9fd83f31d33922ebb625f3f5b2de6b80f3d6a1eb6b8ceb89068592"
+    }
+  },
+  "key": [
+    "election_date",
+    "county_code",
+    "office",
+    "ballot",
+    "district_id",
+    "station"
+  ],
+  "stationStatisticsRecords": 4689,
+  "candidateVoteRecords": 18809,
+  "candidateRecordsByBallot": {
+    "regional": 12557,
+    "plains": 3126,
+    "mountain": 3126
+  },
+  "matchedRegionalVillageUnits": 650,
+  "matchedDistricts": 13,
+  "statisticsIncludedFor": "validation_and_join_not_new_research_values",
+  "productionWriteBlockers": [
+    "existing_2026_builder_registry_requires_main_chat_admission",
+    "special_ballots_no_production_unit_id_asserted",
+    "historical_geometry_not_confirmed"
+  ]
+}
