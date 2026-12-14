@@ -1,23 +1,30 @@
 {
   "schemaVersion": 1,
-  "release": "release/20261214-north-chiayi-reporting",
-  "base": "0d95edd83047a4998d5fd401f8c6cf4339037c4e",
-  "stagedCandidate": "0008d436bf8a8ac40cbb300b75e0120b202c97b9",
+  "release": "release/20261214-multicontest-reporting",
+  "base": "ad1ac57caa3a9877a40de9879db285865a65a863",
+  "stagedCandidate": "1160fccea999e8b21975b96230738290d3468bb6",
   "acceptedCandidates": [
     {
-      "pr": 917,
-      "head": "bc3d375c24ad3c70697c8ee62ecb5bb51fb0d7a2",
-      "stageHead": "0008d436bf8a8ac40cbb300b75e0120b202c97b9",
+      "pr": 919,
+      "head": "0083828b2aa858056cdeda4718e9eaf0b440c21f",
+      "stageHead": "1160fccea999e8b21975b96230738290d3468bb6",
       "state": "independent_replay_and_candidate_stage_passed",
       "researchPRs": [
-        823,
-        833,
-        826,
-        825
+        824,
+        822
+      ]
+    },
+    {
+      "pr": 920,
+      "head": "923c5bd36dfbcbcf73b60640c13b520c76b94901",
+      "stageHead": "1160fccea999e8b21975b96230738290d3468bb6",
+      "state": "independent_replay_and_candidate_stage_passed",
+      "researchPRs": [
+        820
       ]
     }
   ],
   "applyTainanGenderCorrection": false,
-  "purpose": "370原印统计组与完整独立原表审计控制，保留正式村里映射及旧分片；统一重建四队列审计，不增加正式逐所票格及法定地理。",
+  "purpose": "合并南投、新竹县、宜兰、台东946原印统计组3784字段及19选区审计控制，保留正式映射和原有隔离项，统一重建四队列。",
   "preparationRevision": 1
 }
