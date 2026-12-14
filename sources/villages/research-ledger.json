@@ -2531,7 +2531,7 @@
       "branch": "release/20261214-kaohsiung-precinct-intake",
       "owner": "主 Chat",
       "claimedAt": "2026-12-14",
-      "state": "original_replay_passed_pending_release_generation",
+      "state": "original_replay_passed_staged_pending_release_ci",
       "scope": "2026-11-28 高雄三票种议员逐所候选票",
       "researchPR": 819,
       "sourceCommit": "d787a3aa8aeea8b19962045ebba09b26c3248937",
@@ -2549,11 +2549,14 @@
       },
       "evidence": "assets/village-precincts/2026-council-intake.json",
       "remaining": [
-        "正式生成及release-ready/compare-visuals",
+        "正式release-ready/compare-visuals",
         "Pages及线上核验",
         "其他主要来源逐所复核",
         "特殊票种村里范围与当届边界"
-      ]
+      ],
+      "previousState": "original_replay_passed_pending_release_generation",
+      "stagedCommit": "117aa4f21d1de5ebd72feaaa5332e85f6a6843b4",
+      "generationRun": 49191972365
     }
   ]
 }
