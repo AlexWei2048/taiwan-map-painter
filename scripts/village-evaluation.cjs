@@ -160,7 +160,7 @@ function publish(read,save,report,tasks,recorded,summary){
   r.precinctCoverage=g.coverage;r.precinctGrain='station_ballot_not_village';
  }
  report.councilPrecinctIntake=stationIntake;
- summary.push('','## 2026四市议员逐所原始票表','',
+ summary.push('','## 2026五市议员逐所原始票表','',
   '逐所候选票格 '+stationIntake.voteCells+'，分票种所别记录 '+stationIntake.stationRows+'；不重复计为村里票格或新增映射。台中第4区 '+stationIntake.heldVoteCells+' 格、'+stationIntake.heldStationRows+' 所因重计版本差异暂隔离，少数民族票不分配村里。','',
   '[逐所验收清单](../'+stationIntake.file+')');
  const index={schemaVersion:2,dimensions,labels,policy:'evidence_based',parentCoreUnchanged:true,
