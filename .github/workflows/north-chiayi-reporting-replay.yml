@@ -1,0 +1,27 @@
+name: Four-county printed reporting-unit replay
+on:
+  pull_request:
+    paths:
+      - 'scripts/verify_north_chiayi_reporting_units.py'
+      - '.github/workflows/north-chiayi-reporting-replay.yml'
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 4
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install xlrd==2.0.2
+      - run: python scripts/verify_north_chiayi_reporting_units.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: north-chiayi-reporting-replay
+          path: artifacts/north-chiayi-reporting-replay/
+          if-no-files-found: error
