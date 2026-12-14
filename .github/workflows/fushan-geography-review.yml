@@ -1,0 +1,21 @@
+name: Fushan legal division verification
+on:
+  pull_request:
+    paths:
+      - 'scripts/verify_fushan_geography.py'
+      - '.github/workflows/fushan-geography-review.yml'
+      - 'tests/village-fushan-history.test.cjs'
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python scripts/verify_fushan_geography.py
+      - run: node --test tests/village-fushan-history.test.cjs tests/village-election-core.test.cjs
+      - run: node scripts/audit_village_elections.cjs
+      - run: git diff --stat
