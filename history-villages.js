@@ -15,7 +15,7 @@ const shardCache=new Map(),geometryCache=new Map();
 
 const button=(text,fn)=>{const b=el('button',text,'button quiet');b.type='button';b.onclick=fn;return b};
 function select(parent,title,id,options,value,fn){const label=el('label',title,'label'),s=parent.savedControls?.get(id)||el('select');s.id=id;label.htmlFor=id;for(const [v,t]of options)s.add(new Option(t,v));s.value=value;s.onchange=()=>fn(s.value);parent.append(label,s);return s}
-function changed(){state.page=0;draw();root.dispatchEvent(new Event('site-route-commit'))}
+function changed(){state.page=0;ballotPages.clear();draw();root.dispatchEvent(new Event('site-route-commit'))}
 function setRange(town='',unit='',county=''){
  // A county shard already contains all its towns. Only a new county needs another load.
  if(context?.county!==county){state.candidate='';state.party='';state.district='';currentKey=''}
@@ -118,7 +118,7 @@ async function load(){const run=++request;pending=true;error='';allData=null;bal
   const unit=units.find(u=>u.id===state.unit&&(!state.town||state.town===u.townCode));if(unit)state.town=unit.townCode;else state.unit='';
   selected=state.unit||null;pending=false;draw();return;
  }
- loaded=await loadDataset(d,run,registry,geometryRunCache);if(run!==request)return;pending=false;if(!loaded){draw();return}
+ const one=await loadDataset(d,run,registry,geometryRunCache);if(run!==request)return;loaded=one;pending=false;if(!loaded){draw();return}
  const {candidates,units}=loaded;
  if(state.candidate&&!candidates.has(state.candidate))state.candidate='';
  if(state.party&&![...candidates.values()].some(c=>c.party===state.party))state.party='';
@@ -602,7 +602,7 @@ function drawMap(rs,controls,panel=null){
 }
 function value(r){return state.metric==='turnout'?r.turnout:state.metric==='validRate'?r.validRate:state.metric==='votes'?r.chosen?.votes:r.chosen?.share}
 function detailText(r){if(r.status==='ineligible')return '原表选举人数为0，无该票种选举人';if(state.metric==='turnout'||state.metric==='validRate')return '投票率 '+pct(r.turnout)+' · 有效率 '+pct(r.validRate);if(r.status==='zero-votes')return '零有效票，无领先者';if(r.status==='tie'&&(['party','candidate'].includes(state.metric)||!state.candidate&&!state.party))return '并列领先：'+r.leaders.map(x=>villageResultName(r,x)).join('、')+' · 各 '+num(r.leaders[0].votes)+' 票 · '+pct(r.leaders[0].share);return r.chosen?villageResultName(r,r.chosen)+(state.metric==='candidate'?'（'+r.chosen.party+'）':'')+' · '+num(r.chosen.votes)+' 票 · '+pct(r.chosen.share)+'；投票率 '+pct(r.turnout)+'；有效率 '+pct(r.validRate):'该候选人在本统计单元不适用，不补零'}
-function candidateInfo(r,c){const info=root.History2022View.villageCandidateInfo?.(r.unit,c)||{name:c.name,gender:c.gender||'',incumbent:c.incumbent??null};return loaded?.d.office==='president'?{...info,name:villageCandidateName(c)}:info}
+function candidateInfo(r,c){const info=root.History2022View.villageCandidateInfo?.(r.unit,c,loaded?.d.ballot)||{name:c.name,gender:c.gender||'',incumbent:c.incumbent??null};return loaded?.d.office==='president'?{...info,name:villageCandidateName(c)}:info}
 function openVillageResult(r){
  const u=r.unit,ballot=loaded.d.ballot,scopeId=rangeUnitId(u,ballot),source=sourceFor(u)?el('a','原始票表'):null;if(source){source.href=sourceFor(u);source.target='_blank';source.rel='noopener'}
  root.History2022View.openByElectionResult({title:u.county+' · '+u.town+' · '+u.name+' · '+context.year+'年 '+officeLabel(loaded.d)+'选举结果',message:'本地区得票 · '+r.rows.length+' 条记录 · 按得票数排序 · '+boundaryFor(u),sourceNode:source,
