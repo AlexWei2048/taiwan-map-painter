@@ -22,9 +22,15 @@
 
 缺口逐县市→乡镇→村里见 `village-completeness.json`；村里级原始行保留 `boundaryStatus`、`verification`、`comparability`。乡镇认领任务见 `village-backfill-queue.json`。三源记录与差异裁定见 `sources/villages/`。
 
-## 2026五市议员逐所原始票表
+## 2026五市市长逐所原始票表
 
-逐所候选票格 146061，分票种所别记录 26543；不重复计为村里票格或新增映射。台中第4区 1440 格、160 所因重计版本差异暂隔离，少数民族票不分配村里。
+逐所候选票格 36335，所别记录 8901；既有村里和区市合计保持不变，台北0929原始异文及既有裁定双存。
+
+[逐所验收清单](../assets/village-precincts/2026-mayor-five-city-intake.json)
+
+## 2026六县市议员逐所原始票表
+
+逐所候选票格 168289，分票种所别记录 29804；不重复计为村里票格或新增映射。台中第4区 1440 格、160 所因重计版本差异暂隔离，少数民族票不分配村里。
 
 [逐所验收清单](../assets/village-precincts/2026-council-intake.json)
 

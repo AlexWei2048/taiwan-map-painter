@@ -160,13 +160,24 @@ function publish(read,save,report,tasks,recorded,summary){
   r.precinctCoverage=g.coverage;r.precinctGrain='station_ballot_not_village';
  }
  report.councilPrecinctIntake=stationIntake;
- summary.push('','## 2026五市议员逐所原始票表','',
+ const mayorIntake=require('./mayor-five-city-precinct-audit.cjs').audit(read);
+ for(const r of regular){
+  if(r.year!==2026||r.office!=='mayor'||r.ballot!=='regional')continue;
+  const g=mayorIntake.groups[r.countyCode];if(!g)continue;
+  r.precinctFile=g.file;r.precinctStationRows=g.stationRows;r.precinctVoteCells=g.voteCells;
+  r.precinctCoverage=g.coverage;r.precinctGrain='station_ballot_not_village';
+ }
+ report.mayorPrecinctIntake=mayorIntake;
+ summary.push('','## 2026五市市长逐所原始票表','',
+ '逐所候选票格 '+mayorIntake.voteCells+'，所别记录 '+mayorIntake.stationRows+'；既有村里和区市合计保持不变，台北0929原始异文及既有裁定双存。','',
+ '[逐所验收清单](../'+mayorIntake.file+')');
+ summary.push('','## 2026六县市议员逐所原始票表','',
   '逐所候选票格 '+stationIntake.voteCells+'，分票种所别记录 '+stationIntake.stationRows+'；不重复计为村里票格或新增映射。台中第4区 '+stationIntake.heldVoteCells+' 格、'+stationIntake.heldStationRows+' 所因重计版本差异暂隔离，少数民族票不分配村里。','',
   '[逐所验收清单](../'+stationIntake.file+')');
  const index={schemaVersion:2,dimensions,labels,policy:'evidence_based',parentCoreUnchanged:true,
   summary:{regular:counts(regular),byElection:counts(special),parentChecks:sum('checks'),mappedStations:sum('stations'),
    referenceMatches:sum('matched'),combinedReferences:sum('combinedReferences'),officialCodesMissing:sum('missingCodes'),combined:sum('combined'),unresolved:sum('unresolved'),
-   noticeStations:notices.reduce((a,r)=>a+r[3],0),storedScopes:recorded.length,errors:report.errors.length,council2026PrecinctVoteCells:stationIntake.voteCells,council2026PrecinctStationRows:stationIntake.stationRows},
+   noticeStations:notices.reduce((a,r)=>a+r[3],0),storedScopes:recorded.length,errors:report.errors.length,council2026PrecinctVoteCells:stationIntake.voteCells,council2026PrecinctStationRows:stationIntake.stationRows,mayor2026PrecinctVoteCells:mayorIntake.voteCells,mayor2026PrecinctStationRows:mayorIntake.stationRows},
   regular,byElection:special};
  const link='reports/village-evaluation.json';
  report.evaluation=link;report.summary=index.summary;

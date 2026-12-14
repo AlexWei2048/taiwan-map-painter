@@ -388870,9 +388870,9 @@
   "errors": [],
   "councilPrecinctIntake": {
     "file": "assets/village-precincts/2026-council-intake.json",
-    "stationRows": 26543,
-    "voteCells": 146061,
-    "regionalUnitsChecked": 3099,
+    "stationRows": 29804,
+    "voteCells": 168289,
+    "regionalUnitsChecked": 3690,
     "heldStationRows": 160,
     "heldVoteCells": 1440,
     "groups": {
@@ -388969,6 +388969,22 @@
         ],
         "coverage": "all_contests_in_county_ballot"
       },
+      "10007:regional": {
+        "file": "assets/village-precincts/2026-council-regional.json",
+        "stationRows": 1087,
+        "voteCells": 11358,
+        "contests": [
+          "council:10007:01",
+          "council:10007:02",
+          "council:10007:03",
+          "council:10007:04",
+          "council:10007:05",
+          "council:10007:06",
+          "council:10007:07",
+          "council:10007:08"
+        ],
+        "coverage": "all_contests_in_county_ballot"
+      },
       "63000:plains": {
         "file": "assets/village-precincts/2026-council-plains.json",
         "stationRows": 1790,
@@ -389011,6 +389027,15 @@
         "voteCells": 6267,
         "contests": [
           "council:64000:12"
+        ],
+        "coverage": "all_contests_in_county_ballot"
+      },
+      "10007:plains": {
+        "file": "assets/village-precincts/2026-council-plains.json",
+        "stationRows": 1087,
+        "voteCells": 2174,
+        "contests": [
+          "council:10007:09"
         ],
         "coverage": "all_contests_in_county_ballot"
       },
@@ -389061,6 +389086,54 @@
           "council:64000:15"
         ],
         "coverage": "all_contests_in_county_ballot"
+      },
+      "10007:mountain": {
+        "file": "assets/village-precincts/2026-council-mountain.json",
+        "stationRows": 1087,
+        "voteCells": 8696,
+        "contests": [
+          "council:10007:10"
+        ],
+        "coverage": "all_contests_in_county_ballot"
+      }
+    }
+  },
+  "mayorPrecinctIntake": {
+    "file": "assets/village-precincts/2026-mayor-five-city-intake.json",
+    "stationRows": 8901,
+    "voteCells": 36335,
+    "regionalUnitsChecked": 3153,
+    "townsChecked": 129,
+    "groups": {
+      "63000": {
+        "file": "assets/village-precincts/2026-mayor-five-city-regional.json",
+        "stationRows": 1790,
+        "voteCells": 10740,
+        "coverage": "all_stations_in_county_ballot"
+      },
+      "64000": {
+        "file": "assets/village-precincts/2026-mayor-five-city-regional.json",
+        "stationRows": 2089,
+        "voteCells": 10445,
+        "coverage": "all_stations_in_county_ballot"
+      },
+      "66000": {
+        "file": "assets/village-precincts/2026-mayor-five-city-regional.json",
+        "stationRows": 1980,
+        "voteCells": 5940,
+        "coverage": "all_stations_in_county_ballot"
+      },
+      "67000": {
+        "file": "assets/village-precincts/2026-mayor-five-city-regional.json",
+        "stationRows": 1563,
+        "voteCells": 6252,
+        "coverage": "all_stations_in_county_ballot"
+      },
+      "68000": {
+        "file": "assets/village-precincts/2026-mayor-five-city-regional.json",
+        "stationRows": 1479,
+        "voteCells": 2958,
+        "coverage": "all_stations_in_county_ballot"
       }
     }
   },
@@ -389086,7 +389159,9 @@
     "noticeStations": 233,
     "storedScopes": 265,
     "errors": 0,
-    "council2026PrecinctVoteCells": 146061,
-    "council2026PrecinctStationRows": 26543
+    "council2026PrecinctVoteCells": 168289,
+    "council2026PrecinctStationRows": 29804,
+    "mayor2026PrecinctVoteCells": 36335,
+    "mayor2026PrecinctStationRows": 8901
   }
 }
