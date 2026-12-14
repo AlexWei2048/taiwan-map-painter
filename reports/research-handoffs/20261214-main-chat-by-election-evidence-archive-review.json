@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "reviewer": "main-chat",
+  "date": "2026-12-14",
+  "baseline": "6b4a0ecb04b515e8600ace2e5d47399456bd8ae4",
+  "kind": "evidence-archive-candidate-only",
+  "activeRelease": 928,
+  "records": [
+    {
+      "pr": 438,
+      "head": "76c5bdd70bba857c5652708947544a236ddb63eb",
+      "taskId": "by:council:2007-04-15:彰化县:9#tickets",
+      "existingEvidenceBlob": "7dbb339ae9d12ab0b7c37ff9efed06c2809253e1",
+      "existingValuesVerified": {
+        "incumbentFalse": 5,
+        "genderMale": "卡照‧撒都"
+      },
+      "archiveBlobs": [
+        "c0b8ed058fb5c13628fe2651bbd8f2e9a2d663d4",
+        "3fb3aac2e5972e772694a9016af81b8da1bb4162"
+      ],
+      "remaining": "四名落选者票数及当届完整原表未核"
+    },
+    {
+      "pr": 435,
+      "head": "3960c1de9e040634b65f0428deeafaa2b99ad205",
+      "taskId": "by:township:2008-01-26:云林县:斗六市#tickets",
+      "existingEvidenceBlob": "da89761efe8d494b9f4d348ee7d9e4ae19e2560b",
+      "existingValuesVerified": {
+        "陳慶興.gender": "男",
+        "張和平.incumbent": false
+      },
+      "archiveBlobs": [
+        "4a618af0c0b2d549497069951fa6958de9f00562",
+        "f133c7007c6b385360436381bb1304aede743856"
+      ],
+      "remaining": "当届正式公报、号次、推荐及统计待核"
+    },
+    {
+      "pr": 449,
+      "head": "096d62956907b63bdf1a037ee5d59a0a5975f616",
+      "taskId": "by:legislative:1997-11-29:嘉义市:all#turnout",
+      "existingEvidenceBlob": "521e5ff7a4878a2e33f820cc793835fe76de1b76",
+      "existingValuesVerified": {
+        "turnout": null,
+        "partialTurnout": {
+          "electorate": 177171,
+          "ballots": 118243,
+          "valid": 114417,
+          "invalid": 3826
+        },
+        "candidateVotes": [
+          63801,
+          50616
+        ]
+      },
+      "archiveBlobs": [
+        "8f152b50d6cef7d8857cdc0cc57347c7472cd1b3",
+        "738c336db4eb9e01075b85d6fd6a209167bb51c7"
+      ],
+      "remaining": "中央社转载无法读取，官方第234次会议原文文字可读、截图失败；只证明候选人票，不能升级四项统计"
+    }
+  ],
+  "sourceMirror": "sources/history-by-election-gazette-returns.json",
+  "runtimeMirror": "assets/history-by-elections.json",
+  "sourceMirrorBlob": "937af6873fcac64e05890e88e0693189a2f756a5",
+  "runtimeMirrorBlob": "1b3da475ae7dd0b4b51a1ddee4caf7811709ebbd",
+  "queueBlob": "07e084eaf64736b9902817454c6ee39dbd5c1809",
+  "additionalReview": {
+    "pr443": "三份研究blob与main相同；两人已为非现任，重新直读区公所三行任期，未独立获取HTML字节；票表任务继续开放",
+    "pr660": "原始报纸容器DNS失败、网页读取失败；五人票格不正式采纳，原任务仍开"
+  },
+  "limits": [
+    "六份归档blob均精确匹配研究head",
+    "未复放原件字节；旧验证脚本只归档，不执行",
+    "候选不改生产资产、审计、队列或正式发布分支；不提前关闭研究PR或任务"
+  ],
+  "netNewProductionValues": 0,
+  "newVillageVotes": 0,
+  "newExactBoundaries": 0
+}
