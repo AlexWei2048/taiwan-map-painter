@@ -9,7 +9,7 @@ permissions:
   actions: read
 jobs:
   stage:
-    if: github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'chat/20261214-pingtung-stage'
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'chat/20261214-pingtung-stage' && github.event.pull_request.head.sha == '8f6ab59a668dbb7332ea0970f740cc2e5f155536'
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
