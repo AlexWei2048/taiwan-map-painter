@@ -2817,6 +2817,48 @@
         "苗栗1组重叠及其他研究隔离事项",
         "法定映射、准确边界、独立其他来源"
       ]
+    },
+    {
+      "id": "village-printed-reporting:2026-council:multi-919-920",
+      "owner": "主 Chat",
+      "branch": "chat/20261214-multicontest-reporting-stage",
+      "state": "original_replay_passed_staged_pending_dependency_release_ci",
+      "baselineMain": "0d95edd83047a4998d5fd401f8c6cf4339037c4e",
+      "dependencyReleasePR": 918,
+      "dependencyReleaseHead": "a49405b6023ac531cd533c229862ff8c9a185885",
+      "researchPRs": [
+        824,
+        822,
+        820
+      ],
+      "candidatePRs": [
+        919,
+        920
+      ],
+      "candidateArtifacts": [
+        16724819141,
+        16724189339
+      ],
+      "replayRuns": [
+        49231135372,
+        49231759089
+      ],
+      "evidence": "assets/village-precincts/2026-council-reporting-extension-919-920.json",
+      "results": {
+        "printedReportingUnits": 946,
+        "printedStatisticsFields": 3784,
+        "rawControlStationRows": 3320,
+        "newVillageVoteCells": 0,
+        "newVillageMappings": 0,
+        "exactBoundaryIncrement": 0,
+        "newPrecinctVoteCells": 0
+      },
+      "remaining": [
+        "#918正式上线后基线核对",
+        "正式发布与线上复验",
+        "南投及宜兰原研究隔离项、新竹县#811既有研究",
+        "法定映射、准确边界、其他主要来源独立核验"
+      ]
     }
   ]
 }
