@@ -1,0 +1,51 @@
+name: Stage Kaohsiung printed statistics
+on:
+  push:
+    branches: ['chat/20261214-kaohsiung-reporting-stage']
+    paths:
+      - '.github/workflows/stage-kaohsiung-reporting.yml'
+      - 'scripts/stage_kaohsiung_reporting_units.py'
+      - 'scripts/council-reporting-unit-audit.cjs'
+permissions:
+  contents: write
+  actions: read
+jobs:
+  stage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/download-artifact@v4
+        with:
+          name: kaohsiung-reporting-replay
+          run-id: 49210665670
+          github-token: ${{ github.token }}
+          path: "${{ runner.temp }}/kaohsiung-replay"
+      - name: Independently generate and audit the candidate
+        run: |
+          set -euo pipefail
+          git merge-base --is-ancestor 4ccd543fabc2ddaa7f389aca81fbaf1682d63d59 HEAD
+          python scripts/stage_kaohsiung_reporting_units.py "$RUNNER_TEMP/kaohsiung-replay"
+          node scripts/audit_village_elections.cjs
+          node --test tests/village-election-core.test.cjs
+          git diff --check
+      - name: Commit only candidate output
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF" = refs/heads/chat/20261214-kaohsiung-reporting-stage
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          test "$(git ls-remote origin "$GITHUB_REF" | cut -f1)" = "$GITHUB_SHA"
+          git add -- assets/village-precincts/2026-council-reporting-64000-*.json assets/village-precincts/2026-council-reporting-intake.json reports/village-completeness.json reports/village-completeness.md reports/village-evaluation.json reports/village-backfill-queue.json scripts/village-evaluation.cjs docs/village-elections.md WORK_PROGRESS.md
+          git add -f -- sources/villages/research-ledger.json
+          git diff --cached --check
+          test -z "$(git diff --name-only)"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Stage independently verified Kaohsiung printed statistics and audit'
+          git -c credential.helper='!gh auth git-credential' push origin HEAD:"$GITHUB_REF"
+          git rev-parse HEAD
