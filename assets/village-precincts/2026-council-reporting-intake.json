@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-28",
+  "office": "council",
+  "baselineMain": "43d2de0f4c3e6714f76fb08f20e9268967f8c26d",
+  "grain": "original_printed_reporting_unit_not_legal_village_mapping",
+  "sourceArchive": {
+    "sha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d",
+    "url": "https://vote.cec.gov.tw/home/assets/all.zip"
+  },
+  "files": [
+    {
+      "countyCode": "10007",
+      "ballot": "plains",
+      "file": "assets/village-precincts/2026-council-reporting-10007-plains.json",
+      "sha256": "4384b1cd581be76e6affe780b0ae9368e3d56a1606f70a9bd49a3ccaa6585d5c",
+      "counts": {
+        "rows": 238,
+        "statisticsFields": 952,
+        "stationRows": 415,
+        "controls": 476,
+        "zero": 131,
+        "combined": 18,
+        "noPriorPartial": 136,
+        "samePriorPartial": 102
+      },
+      "heldRows": 5
+    },
+    {
+      "countyCode": "10007",
+      "ballot": "mountain",
+      "file": "assets/village-precincts/2026-council-reporting-10007-mountain.json",
+      "sha256": "463925a99ae6d34f32d21268b922079d0e44f8f3e1973a0fe1997b9e47adfde5",
+      "counts": {
+        "rows": 164,
+        "statisticsFields": 656,
+        "stationRows": 251,
+        "controls": 1312,
+        "zero": 123,
+        "combined": 4,
+        "noPriorPartial": 123,
+        "samePriorPartial": 41
+      },
+      "heldRows": 1
+    },
+    {
+      "countyCode": "67000",
+      "ballot": "plains",
+      "file": "assets/village-precincts/2026-council-reporting-67000-plains.json",
+      "sha256": "cf832c265d15cab9dc6ae890d1f49afc9ecbf4d01159dd447d58f2bee6fdf48a",
+      "counts": {
+        "rows": 109,
+        "statisticsFields": 436,
+        "stationRows": 159,
+        "controls": 218,
+        "zero": 109,
+        "combined": 0,
+        "noPriorPartial": 109,
+        "samePriorPartial": 0
+      },
+      "heldRows": 0
+    },
+    {
+      "countyCode": "67000",
+      "ballot": "mountain",
+      "file": "assets/village-precincts/2026-council-reporting-67000-mountain.json",
+      "sha256": "a2207289d4e9f98b538c2b788465448588c32852f1419342533abd886f19c88c",
+      "counts": {
+        "rows": 118,
+        "statisticsFields": 472,
+        "stationRows": 185,
+        "controls": 236,
+        "zero": 105,
+        "combined": 3,
+        "noPriorPartial": 106,
+        "samePriorPartial": 12
+      },
+      "heldRows": 0
+    },
+    {
+      "countyCode": "68000",
+      "ballot": "plains",
+      "file": "assets/village-precincts/2026-council-reporting-68000-plains.json",
+      "sha256": "148d44e4982dcc06e469f0b669cbaff13481df815a942bc05d7defb9a3da6d03",
+      "counts": {
+        "rows": 98,
+        "statisticsFields": 392,
+        "stationRows": 276,
+        "controls": 588,
+        "zero": 1,
+        "combined": 0,
+        "noPriorPartial": 2,
+        "samePriorPartial": 96
+      },
+      "heldRows": 1
+    },
+    {
+      "countyCode": "68000",
+      "ballot": "mountain",
+      "file": "assets/village-precincts/2026-council-reporting-68000-mountain.json",
+      "sha256": "54df8e25f8f9ff0de15b96fcfa2adb174fb04a41c35cffec5b2a1f2642541052",
+      "counts": {
+        "rows": 169,
+        "statisticsFields": 676,
+        "stationRows": 433,
+        "controls": 1352,
+        "zero": 10,
+        "combined": 0,
+        "noPriorPartial": 13,
+        "samePriorPartial": 156
+      },
+      "heldRows": 1
+    }
+  ],
+  "totals": {
+    "rows": 896,
+    "statisticsFields": 3584,
+    "stationRows": 1719,
+    "controls": 4182,
+    "zero": 479,
+    "combined": 25,
+    "noPriorPartial": 489,
+    "samePriorPartial": 407
+  },
+  "held": {
+    "file": "sources/villages/2026-council-reporting-held.json",
+    "sha256": "0d074667f12c45a98e83b955ef91e17ca135718c22159b1373d89137b0dc2394",
+    "counts": {
+      "rows": 8,
+      "statisticsFields": 32,
+      "stationRows": 25,
+      "controls": 32,
+      "zero": 0,
+      "combined": 1,
+      "noPriorPartial": 0,
+      "samePriorPartial": 0
+    }
+  },
+  "excludedEarlierConflictGroups": 44,
+  "acceptance": {
+    "pr": 912,
+    "head": "6017fa963aea38f31b8d35b396c1dea365ffbedf",
+    "run": 49208911718,
+    "artifact": 16716335171,
+    "artifactSha256": "00b766d8034806ee84d1868e2971d3b0abac66d427fb739feb3c382b64c24e56",
+    "candidateSha256": "04402fbe5eec66e8c9a0e881fd6ed89370b885a081f2be485807f2a5282ab323",
+    "heldSha256": "0d074667f12c45a98e83b955ef91e17ca135718c22159b1373d89137b0dc2394",
+    "researchPRs": [
+      828,
+      830,
+      832
+    ]
+  },
+  "priorSourceStatus": {
+    "cec": "record",
+    "nccu": "unchecked",
+    "taiwanvotes": "same_origin_not_independently_verified"
+  },
+  "newVillageVoteCells": 0,
+  "newLegalMappings": 0,
+  "newExactBoundaries": 0,
+  "limitations": [
+    "partial original printed statistics only",
+    "407 same-valued prior partial groups; no repeated research increment",
+    "489 groups with no prior partial statistic",
+    "8 held old partial differences and 44 earlier conflicts preserved",
+    "no complete village shard, no task closure, no geographical allocation"
+  ]
+}

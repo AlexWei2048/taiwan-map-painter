@@ -389137,13 +389137,95 @@
       }
     }
   },
+  "councilPrintedReportingUnits": {
+    "file": "assets/village-precincts/2026-council-reporting-intake.json",
+    "grain": "original_printed_reporting_unit_not_legal_village_mapping",
+    "groups": {
+      "10007:plains": {
+        "file": "assets/village-precincts/2026-council-reporting-10007-plains.json",
+        "rows": 238,
+        "statisticsFields": 952,
+        "stationRows": 415,
+        "controls": 476,
+        "zero": 131,
+        "combined": 18,
+        "noPriorPartial": 136,
+        "samePriorPartial": 102
+      },
+      "10007:mountain": {
+        "file": "assets/village-precincts/2026-council-reporting-10007-mountain.json",
+        "rows": 164,
+        "statisticsFields": 656,
+        "stationRows": 251,
+        "controls": 1312,
+        "zero": 123,
+        "combined": 4,
+        "noPriorPartial": 123,
+        "samePriorPartial": 41
+      },
+      "67000:plains": {
+        "file": "assets/village-precincts/2026-council-reporting-67000-plains.json",
+        "rows": 109,
+        "statisticsFields": 436,
+        "stationRows": 159,
+        "controls": 218,
+        "zero": 109,
+        "combined": 0,
+        "noPriorPartial": 109,
+        "samePriorPartial": 0
+      },
+      "67000:mountain": {
+        "file": "assets/village-precincts/2026-council-reporting-67000-mountain.json",
+        "rows": 118,
+        "statisticsFields": 472,
+        "stationRows": 185,
+        "controls": 236,
+        "zero": 105,
+        "combined": 3,
+        "noPriorPartial": 106,
+        "samePriorPartial": 12
+      },
+      "68000:plains": {
+        "file": "assets/village-precincts/2026-council-reporting-68000-plains.json",
+        "rows": 98,
+        "statisticsFields": 392,
+        "stationRows": 276,
+        "controls": 588,
+        "zero": 1,
+        "combined": 0,
+        "noPriorPartial": 2,
+        "samePriorPartial": 96
+      },
+      "68000:mountain": {
+        "file": "assets/village-precincts/2026-council-reporting-68000-mountain.json",
+        "rows": 169,
+        "statisticsFields": 676,
+        "stationRows": 433,
+        "controls": 1352,
+        "zero": 10,
+        "combined": 0,
+        "noPriorPartial": 13,
+        "samePriorPartial": 156
+      }
+    },
+    "rows": 896,
+    "statisticsFields": 3584,
+    "stationRows": 1719,
+    "controls": 4182,
+    "zero": 479,
+    "combined": 25,
+    "noPriorPartial": 489,
+    "samePriorPartial": 407,
+    "heldRows": 8,
+    "excludedEarlierConflictGroups": 44
+  },
   "evaluation": "reports/village-evaluation.json",
   "summary": {
     "regular": {
       "na": 355,
-      "missing": 1049,
+      "missing": 1043,
       "partial_verified": 144,
-      "partial": 123,
+      "partial": 129,
       "unknown": 9
     },
     "byElection": {
@@ -389162,6 +389244,11 @@
     "council2026PrecinctVoteCells": 168289,
     "council2026PrecinctStationRows": 29804,
     "mayor2026PrecinctVoteCells": 36335,
-    "mayor2026PrecinctStationRows": 8901
+    "mayor2026PrecinctStationRows": 8901,
+    "council2026PrintedReportingUnits": 896,
+    "council2026PrintedStatisticsFields": 3584,
+    "council2026PrintedNoPriorPartialGroups": 489,
+    "council2026PrintedSamePriorPartialGroups": 407,
+    "council2026PrintedHeldGroups": 8
   }
 }
