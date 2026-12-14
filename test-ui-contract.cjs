@@ -1372,3 +1372,14 @@ test('Historical dropdown ordering keeps old county names adjacent and year choi
  for(const file of ['history-2022.js','history-early-workspace.js','history-by-election-ui.js'])assert.match(read(file),/\.orderedCountyNames\(/);
  assert.match(read('history-by-election-ui.js'),/yearValues\.sort\(\(a,b\)=>Number\(b\[0\]\)-Number\(a\[0\]\)\)/);
 });
+
+// Flat shared controls: no duplicate township overlay or nested appearance menu.
+test('Map display controls and independent boundary tiers stay flat in the sidebar',()=>{
+ const index=fs.readFileSync('index.html','utf8');
+ assert.doesNotMatch(index,/id="historyTownBoundaries"|id="historyTownBoundaryBox"|叠加乡镇市区边界/);
+ assert.match(index,/<div id="historyAdvancedSettings" class="history-display-fields">/);
+ const p=index.indexOf('<div id="mapAdvancedAppearance"'),q=index.indexOf('</section>',p),block=index.slice(p,q);
+ assert.ok(p>=0&&q>p);assert.doesNotMatch(block,/<details|<summary/);
+ const tiers=['county','town','village','district'];let last=-1;for(const t of tiers){const i=block.indexOf('id="'+t+'BoundarySettings"');assert.ok(i>last,t);last=i;}
+ assert.match(index,/<h2>外观与工具<\/h2>/);
+});

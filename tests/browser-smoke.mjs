@@ -28,11 +28,9 @@ async function openHistory2022Fixture(page){
  assert.equal(ok,true);
 }
 async function openHistoryMapSettings(page){
- const details=page.locator('#historyAdvancedSettings');
- if(await details.count() && !await details.evaluate(node=>node.open)){
-  await details.locator('summary').click();
-  await details.evaluate(node=>{if(!node.open)throw Error('Map display settings did not expand');});
- }
+ const fields=page.locator('#historyAdvancedSettings');
+ assert.equal(await fields.evaluate(node=>node.tagName),'DIV');
+ assert.equal(await fields.locator('summary').count(),0);
 }
 async function download(page,selector){
  const [event]=await Promise.all([page.waitForEvent('download'),page.locator(selector).click()]);
@@ -3535,7 +3533,7 @@ test('Sidebar keeps workspace navigation first and site information accessible w
  await openHistory2022Fixture(page);
  await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022);
  assert.equal(await page.locator('#historyControls .section-label').innerText(),'选举与范围');
- assert.equal(await page.locator('.settings-panel .section-label').innerText(),'地图外观');
+ assert.equal(await page.locator('.settings-panel .section-label').innerText(),'外观与工具');
  assert.equal(await page.locator('#siteAbout').isVisible(),true);
  assert.equal(await page.locator('#siteGuide').count(),0);assert.equal(await page.locator('header #managePlans').count(),0);assert.equal(await page.locator('.sidebar #managePlans').count(),1);
  assert.equal(await page.locator('#siteAbout').evaluate(el=>el.tagName),'SECTION');
@@ -4347,7 +4345,11 @@ test('Township executive comparison supports town grain and retains map nodes wh
  assert.equal(await backup.getByRole('button',{name:'下载预测名单模板',exact:true}).isVisible(),true);
  await backup.getByRole('button',{name:'关闭',exact:true}).click();
  for(const id of ['showLabels','showCountyBoundaries','showTownBoundaries','showVillageBoundaries','countyBoundaryColor','townBoundaryColor','villageBoundaryColor'])assert.equal(await page.locator('#'+id).isVisible(),true,id+' is visible in the unified appearance panel');
- assert.equal(await page.locator('#mapAdvancedAppearance>summary').isVisible(),false);
+ assert.equal(await page.locator('#mapAdvancedAppearance summary').count(),0);
+ assert.deepEqual(await page.locator('#mapAdvancedAppearance>div').evaluateAll(nodes=>nodes.map(n=>n.id)),['countyBoundarySettings','townBoundarySettings','villageBoundarySettings','districtBoundarySettings']);
+ assert.equal(await page.locator('#historyTownBoundaries,#historyTownBoundaryBox').count(),0);
+ assert.equal(await page.locator('#historyControls #historyMetric').count(),1);
+ assert.equal(await page.locator('#historyAdvancedSettings').evaluate(n=>n.tagName),'DIV');
  assert.equal(await page.locator('#districtBoundarySettings').isVisible(),false);
  await page.locator('#categoryFuture').click();assert.equal(await page.locator('#predictionModeChoices').isVisible(),false);assert.equal(await page.locator('#bulkPaintOpen').isVisible(),true);
  await page.evaluate(()=>enterPrediction(state.predictionOffice||'mayor'));assert.equal(await page.locator('#predictionModeChoices').isVisible(),true);

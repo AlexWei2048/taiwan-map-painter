@@ -3060,7 +3060,9 @@ function syncBorderControls(){
  for(const [id,key] of [['boundaryWidthValue','borderWidth'],['countyBoundaryWidthValue','countyBorderWidth'],['townBoundaryWidthValue','townBorderWidth'],['villageBoundaryWidthValue','villageBorderWidth']])$(id).value=Number(state[key]??BOUNDARY_PRESET[key])+' px';
  const history=globalThis.History2022View?.active(),village=globalThis.History2022View?.villageActive?.(),by=globalThis.HistoryByElection?.active();
  const overlay=history&&!village&&state.boundaryVisibility?.village===true?historicalVillageOverlay: null;
- $('boundaryAvailability').textContent=overlay?.status==='loading'?'正在载入当届村里参考边界…':overlay?.features?.length?overlay.notes.join('；')+'（参考轮廓，非当届精确边界）'+(overlay.status==='partial'?'；部分县市未取得边界':''):overlay&&['unavailable','error'].includes(overlay.status)?'当前范围没有可用的当届村里参考边界；不绘制现行界线冒充。':history&&!village||by?'仅绘制已收录的当届边界；缺少当届村里或选区边界时不使用现行边界冒充。':'边界颜色、粗细及显示状态可分别设置。';
+ const availability=$('boundaryAvailability');
+ availability.textContent=overlay?.status==='loading'?'正在载入当届村里参考边界…':overlay?.features?.length?overlay.notes.join('；')+'（参考轮廓，非当届精确边界）'+(overlay.status==='partial'?'；部分县市未取得边界':''):overlay&&['unavailable','error'].includes(overlay.status)?'当前范围没有可用的当届村里参考边界；不绘制现行界线冒充。':'';
+ availability.hidden=!availability.textContent;
 }
 function applyBorders(){
  for(const p of document.querySelectorAll('#regions path')){p.setAttribute('stroke','none');p.setAttribute('stroke-width','0');p.style.stroke='none';p.style.strokeWidth='0'}
@@ -3072,7 +3074,7 @@ function applyBorders(){
   const tier=boundaryTiers[p.dataset.canvasCoast]||p.dataset.coastTier,style=boundaryStyle(tierKeys[tier]?tier:primaryBoundaryTier()),width=canvasCoastStrokeWidth(style.width,tier);
   p.setAttribute('stroke',style.color);p.setAttribute('stroke-width',width);p.style.stroke=style.color;p.style.strokeWidth=width;p.style.display='';
  }
- $('townBorders').style.display='';const historyToggle=$('historyTownBoundaries');if(historyToggle)historyToggle.checked=boundaryVisible('town');syncBorderControls();globalThis.HistoryVillages?.applyAppearance?.();globalThis.HistoryByElection?.applyAppearance?.();globalThis.HistoryEarlyWorkspace?.applyAppearance?.();
+ $('townBorders').style.display='';syncBorderControls();globalThis.HistoryVillages?.applyAppearance?.();globalThis.HistoryByElection?.applyAppearance?.();globalThis.HistoryEarlyWorkspace?.applyAppearance?.();
 }
 for(const [id,key]of borderControls){let edited=false;$(id).addEventListener('focus',()=>edited=false);$(id).addEventListener('pointerdown',()=>edited=false);$(id).addEventListener('input',()=>{const value=$(id).value;if(id.endsWith('Hex')&&!/^#[\da-f]{6}$/i.test(value))return;if(!edited){pushHistory();edited=true}state[borderControlKey(id,key)]=id.endsWith('Width')?Number(value):value;applyBorders();persist()});$(id).addEventListener('change',()=>syncBorderControls())}
 

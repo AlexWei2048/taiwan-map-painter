@@ -40,7 +40,7 @@ test('Village sidebar filters and centered candidate results use one active tab'
  await p.selectOption('#villageMetric','share');assert.equal(await p.locator('#historyControls #villageCandidate').isVisible(),true);
  assert.equal(await p.locator('#villageBasis').count(),0);
  await p.setViewportSize({width:390,height:844});await check();assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),true);
- await p.selectOption('#historyScale','town');assert.equal(await p.locator('#villageRangeControls,#villageDisplayControls').count(),0);assert.equal(await p.locator('#historyAdvancedSettings').isVisible(),true);
+ await p.selectOption('#historyScale','town');assert.equal(await p.locator('#villageRangeControls,#villageDisplayControls').count(),0);assert.equal(await p.locator('#historyAdvancedSettings').isVisible(),true);assert.equal(await p.locator('#historyAdvancedSettings summary').count(),0);
 });
 test('Village offshore combined units remain unsplit, and missing years never show a fabricated map',{timeout:90000},async t=>{
  const p=await page(t,route('president',2024,'连江县'));assert.equal(await p.locator('#villageFilter option').filter({hasText:'复兴村、福沃村'}).count(),0);await p.locator('.history-group-name').filter({hasText:'复兴村、福沃村'}).first().click();await p.locator('#villageResultsSection').waitFor();assert.equal(await p.locator('#villageMap path[data-unit]').count(),1);
@@ -429,7 +429,7 @@ test('Village offshore geometry retains canvas coordinates and titles stay cente
    return {c,viewport:window.innerWidth,geometryInside:left>b.left&&right<b.right&&rs.every(r=>r.top>b.top),titleInside:label.left>b.left&&label.right<b.right&&label.top>bottom&&label.bottom<b.bottom,inside:left>b.left&&right<b.right&&rs.every(r=>r.top>b.top)&&label.left>b.left&&label.right<b.right&&label.top>bottom&&label.bottom<b.bottom,frame:[b.left,b.top,b.right,b.bottom],titleBounds:[label.left,label.top,label.right,label.bottom],shapeBounds:[left,Math.min(...rs.map(r=>r.top)),right,bottom],
     labelCentered:Math.abs(label.left+label.right-b.left-b.right)<2,
     sourceCoordinates:shapes.every(p=>p.getAttribute('d')===HistoryVillages.getData().features.get(p.dataset.unit)?.d&&!p.hasAttribute('transform')),
-    canvasFrame:(()=>{const canonical=typeof insetDefinitions==='function'?insetDefinitions().find(q=>q.county===c):null;if(!canonical)return false;const q=f.getBBox(),[l,t,r,bt]=canonical.box;return q.x<=l+0.01&&q.y<=t+0.01&&q.x+q.width>=r-0.01&&q.y+q.height>=bt+23-0.01})(),
+    canvasFrame:(()=>{const canonical=typeof insetDefinitions==='function'?insetDefinitions().find(q=>q.county===c):null;if(!canonical)return false;const q=f.getBBox(),[l,t,r,bt]=canonical.box;return q.x<=l+0.01&&q.y<=t+0.01&&q.x+q.width>=r-0.01&&q.y+q.height>=bt-0.01})(),
     n:shapes.length,groups:shapes.filter(s=>s.dataset.combinedMembers).length,fills:shapes.map(s=>s.getAttribute('fill'))};
   }));
   assert.equal(boxes.length,3);
