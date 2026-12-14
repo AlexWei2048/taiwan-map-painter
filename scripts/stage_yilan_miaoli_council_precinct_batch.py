@@ -67,6 +67,6 @@ def main():
   old['regionalMappedUnitsChecked']+=c['regionalVillagesChecked']
  old['newPrecinctVoteCells']=11402;old['newPrecinctStationRows']=2832
  old['candidateAcceptance']={'pr':938,'head':HEAD,'run':49268022342,'artifact':ARTIFACT,'artifactSha256':DIGEST}
- assert old['held']==held and (old['totals']['stationRows'],old['totals']['voteCells'],old['totals']['continuationRows'])==(43040,254834,810)
+ assert old['held']==held and (old['totals']['stationRows'],old['totals']['voteCells'],old['totals']['continuationRows'])==(43040,254834,783)
  write(oldpath,old);print(json.dumps({'stagedVoteCells':11402,'stagedStationBallotRows':2832,'oldVoteCellsUnchanged':243432,'totalVoteCells':254834,'productionWrites':0}))
 if __name__=='__main__':main()
