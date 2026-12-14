@@ -1,0 +1,190 @@
+{
+  "schemaVersion": 1,
+  "status": "independently_reviewed_candidate_not_production",
+  "baseMain": "78c81dac032e9ca11d89b8e4930c516eb1d23344",
+  "sourcePR": 158,
+  "sourceHead": "6b4d974477d5faa391145dba25da7be9d887875f",
+  "target": "assets/history-2026.json",
+  "source": {
+    "document": "中選務字第1153150253號",
+    "date": "2026-08-20",
+    "url": "https://web.cec.gov.tw/api/file/45d8e965-f63a-46d5-b636-7d81e47cf4d1.pdf",
+    "sha256": "827bd5169868721cd45186c88ddc4206e17d6f202be07d02ebba80797b144629",
+    "pages": [
+      4,
+      5,
+      6
+    ],
+    "method": "project-upload exact SHA256 and rendered original pages; compared with official notice index",
+    "primary": {
+      "cec": "record",
+      "nccu": "unchecked",
+      "taiwanvotes": "unchecked"
+    }
+  },
+  "targets": [
+    {
+      "contestId": "council:66000:16",
+      "expected": {
+        "seats": 1,
+        "reserved_seats": 0,
+        "electorate": "mountain",
+        "absentKeys": [
+          "reserved_seats_group",
+          "reserved_seats_source",
+          "reserved_seats_method"
+        ]
+      },
+      "set": {
+        "reserved_seats_group": {
+          "id": "2026-council:台中市:mountainIndigenous:shared-quota",
+          "county": "台中市",
+          "electorate": "mountain",
+          "reserved": 0,
+          "contestIds": [
+            "council:66000:16",
+            "council:66000:17"
+          ],
+          "source": "https://web.cec.gov.tw/api/file/45d8e965-f63a-46d5-b636-7d81e47cf4d1.pdf",
+          "method": "official"
+        },
+        "reserved_seats_source": "https://web.cec.gov.tw/api/file/45d8e965-f63a-46d5-b636-7d81e47cf4d1.pdf",
+        "reserved_seats_method": "official_shared_group"
+      }
+    },
+    {
+      "contestId": "council:66000:17",
+      "expected": {
+        "seats": 1,
+        "reserved_seats": 0,
+        "electorate": "mountain",
+        "absentKeys": [
+          "reserved_seats_group",
+          "reserved_seats_source",
+          "reserved_seats_method"
+        ]
+      },
+      "set": {
+        "reserved_seats_group": {
+          "id": "2026-council:台中市:mountainIndigenous:shared-quota",
+          "county": "台中市",
+          "electorate": "mountain",
+          "reserved": 0,
+          "contestIds": [
+            "council:66000:16",
+            "council:66000:17"
+          ],
+          "source": "https://web.cec.gov.tw/api/file/45d8e965-f63a-46d5-b636-7d81e47cf4d1.pdf",
+          "method": "official"
+        },
+        "reserved_seats_source": "https://web.cec.gov.tw/api/file/45d8e965-f63a-46d5-b636-7d81e47cf4d1.pdf",
+        "reserved_seats_method": "official_shared_group"
+      }
+    },
+    {
+      "contestId": "council:64000:13",
+      "expected": {
+        "seats": 1,
+        "reserved_seats": 0,
+        "electorate": "mountain",
+        "absentKeys": [
+          "reserved_seats_group",
+          "reserved_seats_source",
+          "reserved_seats_method"
+        ]
+      },
+      "set": {
+        "reserved_seats_group": {
+          "id": "2026-council:高雄市:mountainIndigenous:shared-quota",
+          "county": "高雄市",
+          "electorate": "mountain",
+          "reserved": 0,
+          "contestIds": [
+            "council:64000:13",
+            "council:64000:14",
+            "council:64000:15"
+          ],
+          "source": "https://web.cec.gov.tw/api/file/45d8e965-f63a-46d5-b636-7d81e47cf4d1.pdf",
+          "method": "official"
+        },
+        "reserved_seats_source": "https://web.cec.gov.tw/api/file/45d8e965-f63a-46d5-b636-7d81e47cf4d1.pdf",
+        "reserved_seats_method": "official_shared_group"
+      }
+    },
+    {
+      "contestId": "council:64000:14",
+      "expected": {
+        "seats": 1,
+        "reserved_seats": 0,
+        "electorate": "mountain",
+        "absentKeys": [
+          "reserved_seats_group",
+          "reserved_seats_source",
+          "reserved_seats_method"
+        ]
+      },
+      "set": {
+        "reserved_seats_group": {
+          "id": "2026-council:高雄市:mountainIndigenous:shared-quota",
+          "county": "高雄市",
+          "electorate": "mountain",
+          "reserved": 0,
+          "contestIds": [
+            "council:64000:13",
+            "council:64000:14",
+            "council:64000:15"
+          ],
+          "source": "https://web.cec.gov.tw/api/file/45d8e965-f63a-46d5-b636-7d81e47cf4d1.pdf",
+          "method": "official"
+        },
+        "reserved_seats_source": "https://web.cec.gov.tw/api/file/45d8e965-f63a-46d5-b636-7d81e47cf4d1.pdf",
+        "reserved_seats_method": "official_shared_group"
+      }
+    },
+    {
+      "contestId": "council:64000:15",
+      "expected": {
+        "seats": 1,
+        "reserved_seats": 0,
+        "electorate": "mountain",
+        "absentKeys": [
+          "reserved_seats_group",
+          "reserved_seats_source",
+          "reserved_seats_method"
+        ]
+      },
+      "set": {
+        "reserved_seats_group": {
+          "id": "2026-council:高雄市:mountainIndigenous:shared-quota",
+          "county": "高雄市",
+          "electorate": "mountain",
+          "reserved": 0,
+          "contestIds": [
+            "council:64000:13",
+            "council:64000:14",
+            "council:64000:15"
+          ],
+          "source": "https://web.cec.gov.tw/api/file/45d8e965-f63a-46d5-b636-7d81e47cf4d1.pdf",
+          "method": "official"
+        },
+        "reserved_seats_source": "https://web.cec.gov.tw/api/file/45d8e965-f63a-46d5-b636-7d81e47cf4d1.pdf",
+        "reserved_seats_method": "official_shared_group"
+      }
+    }
+  ],
+  "checks": {
+    "contests": 447,
+    "councilContests": 221,
+    "councilSeats": 919,
+    "sharedMembersBefore": 30,
+    "sharedMembersAfter": 35,
+    "sharedGroupsAfter": 10,
+    "changedContestRecords": 5,
+    "otherFieldsUnchanged": true,
+    "candidateVotesUnchanged": true
+  },
+  "limitations": [
+    "仅补两个零席共享组关系，不增加席次/票数；实际生产导入、生成报告、正式CI与线上核验未完成",
+    "可读公告第4/5页跨页共享，6页三行合并；原始公告索引确认。盖章版本轮未独立复取。"
+  ]
+}
