@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "base": "ad1ac57caa3a9877a40de9879db285865a65a863",
+  "reviewDate": "2026-12-14",
+  "kind": "already_absorbed_evidence_archive_only",
+  "acceptedValuesAlreadyPresent": 42,
+  "newElectionFields": 0,
+  "newVillageVoteCells": 0,
+  "newLegalMappings": 0,
+  "newExactBoundaries": 0,
+  "records": [
+    {
+      "researchPR": 400,
+      "head": "e4c7d4dd8d1861bea1fb83e4a6e157e5f1bfe6a1",
+      "alreadyPresent": 13,
+      "acceptedCommit": "84c554f79d84415eb8145c13137bc79f02cc452d",
+      "county": "花蓮縣",
+      "evidence": "sources/history-expansion/research/1994-hualien-council-incumbency-late-roll/evidence.json",
+      "mainBlob": "7244736619030d312d3e8a2a40f9b590e4a0c808",
+      "researchBlob": "7244736619030d312d3e8a2a40f9b590e4a0c808"
+    },
+    {
+      "researchPR": 403,
+      "head": "96f47cc7f4910d23ba352d9c0c57d6357127fb23",
+      "alreadyPresent": 9,
+      "acceptedCommit": "2eab9506ad82c40605062c8bbaf3f0dedfd21684",
+      "county": "桃園縣",
+      "evidence": "sources/history-expansion/research/1994-taoyuan-council-prior-incumbency/evidence.json",
+      "mainBlob": "05be5808c3ffa64fc3f02010b99cbae1b02db8df",
+      "researchBlob": "05be5808c3ffa64fc3f02010b99cbae1b02db8df"
+    },
+    {
+      "researchPR": 406,
+      "head": "858922759be73f9e98d40cdbfe53ae64322a1666",
+      "alreadyPresent": 14,
+      "acceptedCommit": "4a061d1c3da9dd6d7b9541d384d4d3ce4a39e165",
+      "county": "雲林縣",
+      "evidence": "sources/history-expansion/research/1994-yunlin-council-incumbency-roll/evidence.json",
+      "mainBlob": "47ea5cca02891d062509f391e604c8d15448f00d",
+      "researchBlob": "47ea5cca02891d062509f391e604c8d15448f00d"
+    },
+    {
+      "researchPR": 406,
+      "head": "858922759be73f9e98d40cdbfe53ae64322a1666",
+      "alreadyPresent": 6,
+      "acceptedCommit": "114b23c5c02e08a2ea6b465c999bd686e308dba2",
+      "county": "雲林縣",
+      "evidence": "sources/history-expansion/research/1994-yunlin-council-incumbency-roll/additional-incumbents.json",
+      "mainBlob": "a92f191f54e9eba4fe9676019fb24b02ae8db0b5",
+      "researchBlob": "d12fc72a1294ff960017ad19b0fb676153df4ce7",
+      "preserveEnrichedMain": true,
+      "extraMainRows": 2
+    }
+  ],
+  "archives": [
+    {
+      "researchPR": 400,
+      "head": "e4c7d4dd8d1861bea1fb83e4a6e157e5f1bfe6a1",
+      "path": "reports/research-handoffs/1994-hualien-council-incumbency-late-roll.md",
+      "blob": "bfda752b7e8902cb8d9b41ee752f286009f12066"
+    },
+    {
+      "researchPR": 400,
+      "head": "e4c7d4dd8d1861bea1fb83e4a6e157e5f1bfe6a1",
+      "path": "sources/history-expansion/research/1994-hualien-council-incumbency-late-roll/verify.py",
+      "blob": "84315c4372eb408ff505645234b3a2e37f2cae2d"
+    },
+    {
+      "researchPR": 403,
+      "head": "96f47cc7f4910d23ba352d9c0c57d6357127fb23",
+      "path": "reports/research-handoffs/1994-taoyuan-council-prior-incumbency.md",
+      "blob": "cc5c0a861c1adddfd88a4beb02287e95cf0352f0"
+    },
+    {
+      "researchPR": 403,
+      "head": "96f47cc7f4910d23ba352d9c0c57d6357127fb23",
+      "path": "sources/history-expansion/research/1994-taoyuan-council-prior-incumbency/verify.py",
+      "blob": "4c57a6654d43fce94a22cb75831bc0894c637861"
+    },
+    {
+      "researchPR": 406,
+      "head": "858922759be73f9e98d40cdbfe53ae64322a1666",
+      "path": "reports/research-handoffs/1994-yunlin-council-incumbency-roll.md",
+      "blob": "5207041291902c2747c646bd9832aa6b04f4bce9"
+    },
+    {
+      "researchPR": 406,
+      "head": "858922759be73f9e98d40cdbfe53ae64322a1666",
+      "path": "sources/history-expansion/research/1994-yunlin-council-incumbency-roll/additional-handoff.md",
+      "blob": "ce04164ae7a9ce951efccf58ee41b4d49cf33a6e"
+    },
+    {
+      "researchPR": 406,
+      "head": "858922759be73f9e98d40cdbfe53ae64322a1666",
+      "path": "sources/history-expansion/research/1994-yunlin-council-incumbency-roll/verify-additional.cjs",
+      "blob": "51926c4e9de636b05e3785d29ecb31ed71274ce1"
+    },
+    {
+      "researchPR": 406,
+      "head": "858922759be73f9e98d40cdbfe53ae64322a1666",
+      "path": "sources/history-expansion/research/1994-yunlin-council-incumbency-roll/verify.py",
+      "blob": "1db5fef95b760debcd807c813df1e185568293c6"
+    }
+  ],
+  "limitations": [
+    "42 rows matched original ballot, name, votes and formal incumbent_sources value true; no fields modified",
+    "prior acceptance commits identified; public asset byte comparison and ancestry check still required",
+    "the six-row Yunlin additional package is a subset of accepted eight-row main evidence; do not overwrite enriched main",
+    "older scripts describe pre-intake state and must not be run against already absorbed production",
+    "unresolved identity aliases, election-day personnel roll limitations, Yunlin D6 dispute remain open; no implied full county completeness"
+  ]
+}
