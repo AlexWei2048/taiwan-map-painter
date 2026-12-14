@@ -3041,7 +3041,8 @@ function boundaryVisible(tier){
  if(tier==='district')return !globalThis.History2022View?.villageActive?.()&&primaryBoundaryTier()==='district';
  return true;
 }
-function boundaryStyle(tier){const [c,w]=tierKeys[tier];return{color:state[c]||BOUNDARY_PRESET[c],width:boundaryVisible(tier)?Number(state[w]??BOUNDARY_PRESET[w]):0}}
+function boundaryStyle(tier){const [c,w]=tierKeys[tier]||tierKeys.county;return{color:state[c]||BOUNDARY_PRESET[c],width:boundaryVisible(tier)?Number(state[w]??BOUNDARY_PRESET[w]):0}}
+function copyMapAppearance(target,source){for(const [color,width] of Object.values(tierKeys)){target[color]=source[color];target[width]=source[width]}for(const key of ['labels','districtLeaders','showTownBoundaries'])target[key]=source[key];target.boundaryVisibility={...source.boundaryVisibility};return target}
 function syncBorderControls(){
  const office=boundaryOffice(),electoral=['council','legislative','provincial-council','national-assembly'].includes(office);
  $('districtBoundarySettings').hidden=!electoral;
@@ -3431,7 +3432,7 @@ function appendAdditionalAppearanceBoundaries(group,panelled,items){
   // Clip optional overlays to the rendered election scope, including split
   // constituencies. Use the existing feature geometry, never infer a split.
   if(!visible?.length)return;
-  const clipId='appearance-boundary-clip-'+index,clip=svgEl('clipPath',{id:clipId}),shape=svgEl('path',{d:visible.map(f=>f.d).filter(Boolean).join(' '),'clip-rule':'evenodd',fill:'black'});clip.append(shape);
+  const clipId='appearance-boundary-clip-'+index,clip=svgEl('clipPath',{id:clipId});for(const f of visible)if(f.d)clip.append(svgEl('path',{d:f.d,'clip-rule':'evenodd',style:'fill:black'}));
   const clipped=svgEl('g',{'clip-path':'url(#'+clipId+')','pointer-events':'none'});
   if(villageRows.length)append(clipped,villageRows,'villages');
   if(electoral){const source=historical?(office==='council'?History2022View.features():History2022View.legislativeFeatures()):data[office];append(clipped,(source||[]).filter(f=>!identity||featureElectorate(f)===identity),office==='council'?'council':'legislative')}
