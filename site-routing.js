@@ -61,7 +61,7 @@
   const level=r.office==='council'?'council':r.office==='township'||['town','overlay'].includes(r.level)?'town':'county';
   return {mode:'free',level,county:r.county||'',...(level==='council'?{electorate:choose(r.electorate||r.scope,['regional','plains','mountain'],'regional')}: {})};
  }
- const defaultHistoryHash='#/history/mayor/2026?level=county&metric=party&view=candidates';
+ const defaultHistoryHash='#/history/mayor/2026?level=county&metric=party&view=map';
  function initialHash(hash){return hash||defaultHistoryHash}
  const api={parse,format,canvasRoute,initialHash};
  if(typeof module!=='undefined'&&module.exports){module.exports=api;return}
@@ -100,6 +100,8 @@
   }
   const hash=format(r);
   if(!hash)return;
+  // Keep the site's home URL at the home atlas; only non-default user selections create a fragment.
+  if(!root.location.hash&&r.mode==='history'&&r.office==='mayor'&&Number(r.year)===2026&&!r.county&&r.level==='county'&&r.metric==='party'&&r.view==='map'&&!r.nature&&!r.area&&!r.contest&&!r.focus&&!r.townFocus){lastHash='';return;}
   // Compare against the browser's encoded canonical fragment, not decoded text.
   if(root.location.hash!==hash){
    root.history[replace||root.parent!==root&&new URLSearchParams(root.location.search).get('compareCard')==='1'?'replaceState':'pushState'](null,'',root.location.pathname+root.location.search+hash);
@@ -123,6 +125,7 @@
   const token=++sequence;restoring=true;
   const r=parse(hash);
   const valid=()=>token===sequence;
+  let ready=false;
   try{
    if(!data){await mapPromise;if(!data)throw Error('基础地图尚未载入')}
    if(!valid())return;
@@ -130,6 +133,7 @@
    if(r?.mode==='history'){
     const ok=await root.SiteWorkspaceCategories.openHistory(r,valid);
     if(valid()&&!ok)throw Error('所选历史资料暂时无法载入');
+    ready=!!ok;
    }else if(r)applyFuture(r);
    else if(!initial)applyFuture({mode:'free',level:'county'});
   }catch(error){
@@ -137,6 +141,10 @@
   }finally{
    if(valid()){
     restoring=false;lastHash=root.location.hash;
+    if(initial&&document.documentElement.classList.contains('atlas-boot')){
+     if(ready){document.documentElement.classList.remove('atlas-boot');root.dispatchEvent(new Event('resize'));}
+     else{const message=$('atlasBootStatus'),retry=$('atlasBootRetry');if(message)message.textContent='选举结果暂未载入，请重新尝试。';if(retry)retry.hidden=false;return;}
+    }
     if(!r||r.mode!=='history'||r.nature==='by-election'&&root.HistoryByElection?.active()||root.History2022View?.routeReady?.(r))write(true);
    }
   }
@@ -162,9 +170,8 @@
  });
  function start(){
   if(started)return;started=true;
-  lastHash=initialHash(root.location.hash);
-  if(!root.location.hash)root.history.replaceState(null,'',root.location.pathname+root.location.search+lastHash);
-  apply(lastHash,true);
+  lastHash=root.location.hash;
+  apply(initialHash(lastHash),true);
  }
  if(document.readyState==='loading'||(document.currentScript?.defer&&document.readyState!=='complete'))document.addEventListener('DOMContentLoaded',start,{once:true});else start();
 })(typeof window==='undefined'?globalThis:window);
