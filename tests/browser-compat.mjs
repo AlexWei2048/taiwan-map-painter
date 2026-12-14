@@ -15,7 +15,11 @@ test(engine+' desktop and mobile core workflows', {timeout:180000},async t=>{
    // The third-party analytics beacon is not part of the local app under test.
    await context.route('https://static.cloudflareinsights.com/beacon.min.js*',route=>route.fulfill({contentType:'application/javascript',body:''}));
    const page=await context.newPage(),errors=[];page.on('pageerror',e=>errors.push(e.message));
-   await page.goto(base);await page.waitForFunction(()=>window.History2022View?.routeReady({office:'mayor',year:2026})&&!document.querySelector('#categoryHistory').hasAttribute('aria-busy')&&document.querySelector('#historyViewCandidates').getAttribute('aria-pressed')==='true',null,{timeout:90000});
+   await page.goto(base);await page.waitForFunction(()=>window.History2022View?.routeReady({office:'mayor',year:2026})&&!document.documentElement.classList.contains('atlas-boot')&&!document.querySelector('#categoryHistory').hasAttribute('aria-busy'),null,{timeout:90000});
+   assert.equal(new URL(page.url()).hash,'');
+   assert.equal(await page.evaluate(()=>History2022View.routeSelection().view),'map');
+   assert.equal(await page.locator('#regions path[data-region]').count(),22);
+   assert.equal(await page.locator('#categoryHistory').getAttribute('aria-selected'),'true');
    assert.equal(await page.locator('#loadError').isVisible(),false);
    await page.locator('#categoryFuture').click();await page.locator('#countyLevel').click();
    await page.locator('#county').selectOption('');await page.waitForFunction(()=>state.level==='counties'&&state.workspaceMode==='free');

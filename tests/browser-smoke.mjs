@@ -1546,7 +1546,7 @@ test('Root URL opens the 2026 atlas directly without exposing a canvas or changi
   window.__firstVisibleMap=null;
   const observe=()=>{if(window.__firstVisibleMap)return;const map=document.querySelector('#mapWithKey'),regions=document.querySelector('#regions path[data-region]');
    if(map&&regions&&getComputedStyle(map).visibility==='visible')window.__firstVisibleMap={title:document.querySelector('#scopeTitle')?.textContent,history:document.querySelector('#categoryHistory')?.getAttribute('aria-selected')};};
-  new MutationObserver(observe).observe(document.documentElement,{subtree:true,childList:true,attributes:true});
+  new MutationObserver(observe).observe(document,{subtree:true,childList:true,attributes:true});
  });
  await page.goto(base);
  await page.waitForFunction(()=>!document.documentElement.classList.contains('atlas-boot')&&window.History2022View?.routeReady({office:'mayor',year:2026}),null,{timeout:90000});
