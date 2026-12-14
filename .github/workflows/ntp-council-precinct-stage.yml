@@ -1,0 +1,55 @@
+name: Stage verified New Taipei precinct batch
+on:
+  pull_request:
+    paths:
+      - 'scripts/stage_ntp_council_precinct_batch.py'
+      - '.github/workflows/ntp-council-precinct-stage.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  stage:
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'chat/20261214-ntp-council-stage'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          ref: ${{ github.event.pull_request.head.sha }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Fetch fixed accepted artifact
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p artifacts/ntp-stage-input artifacts/ntp-stage
+          curl -fsSL --retry 3 -H "Authorization: Bearer $GH_TOKEN" -H 'Accept: application/vnd.github+json' https://api.github.com/repos/AlexWei2048/taiwan-map-painter/actions/artifacts/16739736505/zip -o artifacts/ntp-stage-input/accepted.zip
+      - name: Stage and run independent offline audit
+        run: |
+          python scripts/stage_ntp_council_precinct_batch.py artifacts/ntp-stage-input/accepted.zip
+          node scripts/audit_village_elections.cjs
+          python - <<'PY'
+          import hashlib,json,pathlib,subprocess,tarfile
+          root=pathlib.Path('.')
+          out=root/'artifacts/ntp-stage'
+          changed=set(subprocess.check_output(['git','diff','--name-only'],text=True).splitlines())
+          required={'assets/village-precincts/2026-council-intake.json',*(f'assets/village-precincts/2026-council-{b}.json' for b in ('regional','plains','mountain')),'reports/village-completeness.json','reports/village-completeness.md','reports/village-evaluation.json'}
+          assert changed==required,(changed-required,required-changed)
+          a=json.loads((root/'reports/village-completeness.json').read_text())
+          assert not a['errors']
+          assert a['councilPrecinctIntake']['voteCells']==243432 and a['councilPrecinctIntake']['stationRows']==40208
+          assert a['councilPrecinctIntake']['regionalUnitsChecked']==5172
+          assert a['mayorPrecinctIntake']['voteCells']==36335
+          m={'state':'isolated_candidate_staged_not_published','baselineMain':'081665fe7e27d58bc40e08ab5429a72a57e1de1e','acceptedVoteCells':63681,'acceptedStationBallotRows':8184,'files':{f:hashlib.sha256((root/f).read_bytes()).hexdigest() for f in sorted(changed)},'sourceArtifacts':[16739736505],'productionWrites':0}
+          (out/'stage-manifest.json').write_text(json.dumps(m,ensure_ascii=False,indent=2)+'\n')
+          with tarfile.open(out/'stage-files.tar.gz','w:gz') as tar:
+              for f in sorted(changed):tar.add(root/f,arcname=f)
+          print(json.dumps(m,ensure_ascii=False))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ntp-stage-verified-files
+          path: artifacts/ntp-stage/
+          if-no-files-found: error
