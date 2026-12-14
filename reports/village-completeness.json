@@ -389391,15 +389391,103 @@
         "combined": 3,
         "noPriorPartial": 68,
         "samePriorPartial": 0
+      },
+      "10008:plains": {
+        "file": "assets/village-precincts/2026-council-reporting-10008-plains.json",
+        "rows": 50,
+        "statisticsFields": 200,
+        "stationRows": 68,
+        "controls": 100,
+        "zero": 50,
+        "combined": 0,
+        "noPriorPartial": 50,
+        "samePriorPartial": 0
+      },
+      "10008:mountain": {
+        "file": "assets/village-precincts/2026-council-reporting-10008-mountain.json",
+        "rows": 23,
+        "statisticsFields": 92,
+        "stationRows": 27,
+        "controls": 53,
+        "zero": 23,
+        "combined": 0,
+        "noPriorPartial": 23,
+        "samePriorPartial": 0
+      },
+      "10004:plains": {
+        "file": "assets/village-precincts/2026-council-reporting-10004-plains.json",
+        "rows": 175,
+        "statisticsFields": 700,
+        "stationRows": 455,
+        "controls": 350,
+        "zero": 25,
+        "combined": 6,
+        "noPriorPartial": 175,
+        "samePriorPartial": 0
+      },
+      "10004:mountain": {
+        "file": "assets/village-precincts/2026-council-reporting-10004-mountain.json",
+        "rows": 165,
+        "statisticsFields": 660,
+        "stationRows": 433,
+        "controls": 729,
+        "zero": 8,
+        "combined": 4,
+        "noPriorPartial": 165,
+        "samePriorPartial": 0
+      },
+      "10002:plains": {
+        "file": "assets/village-precincts/2026-council-reporting-10002-plains.json",
+        "rows": 132,
+        "statisticsFields": 528,
+        "stationRows": 244,
+        "controls": 132,
+        "zero": 12,
+        "combined": 4,
+        "noPriorPartial": 132,
+        "samePriorPartial": 0
+      },
+      "10002:mountain": {
+        "file": "assets/village-precincts/2026-council-reporting-10002-mountain.json",
+        "rows": 123,
+        "statisticsFields": 492,
+        "stationRows": 223,
+        "controls": 246,
+        "zero": 6,
+        "combined": 7,
+        "noPriorPartial": 123,
+        "samePriorPartial": 0
+      },
+      "10014:plains": {
+        "file": "assets/village-precincts/2026-council-reporting-10014-plains.json",
+        "rows": 139,
+        "statisticsFields": 556,
+        "stationRows": 236,
+        "controls": 457,
+        "zero": 0,
+        "combined": 0,
+        "noPriorPartial": 139,
+        "samePriorPartial": 0
+      },
+      "10014:mountain": {
+        "file": "assets/village-precincts/2026-council-reporting-10014-mountain.json",
+        "rows": 139,
+        "statisticsFields": 556,
+        "stationRows": 236,
+        "controls": 342,
+        "zero": 3,
+        "combined": 0,
+        "noPriorPartial": 139,
+        "samePriorPartial": 0
       }
     },
-    "rows": 1855,
-    "statisticsFields": 7420,
-    "stationRows": 3572,
-    "controls": 6466,
-    "zero": 911,
-    "combined": 69,
-    "noPriorPartial": 1049,
+    "rows": 2801,
+    "statisticsFields": 11204,
+    "stationRows": 5494,
+    "controls": 8875,
+    "zero": 1038,
+    "combined": 90,
+    "noPriorPartial": 1995,
     "samePriorPartial": 806,
     "heldRows": 9,
     "excludedEarlierConflictGroups": 44,
@@ -389420,15 +389508,21 @@
         "2026-11-28:council:10005:07:西湖鄉:三湖村、二湖村、湖東村、龍洞村"
       ]
     },
-    "extensionControlStationRows": 2850
+    "extensionControlStationRows": 2850,
+    "multiFile": "assets/village-precincts/2026-council-reporting-extension-919-920.json",
+    "multiControlStationRows": 3320,
+    "priorYilanResearchGroups": 193,
+    "priorHsinchuResearchGroups": 23,
+    "priorYilanDifferencesHeld": 3,
+    "priorYilanWorkbookOnlyHeld": 32
   },
   "evaluation": "reports/village-evaluation.json",
   "summary": {
     "regular": {
       "na": 355,
-      "missing": 1036,
+      "missing": 1030,
       "partial_verified": 144,
-      "partial": 136,
+      "partial": 142,
       "unknown": 9
     },
     "byElection": {
@@ -389448,9 +389542,9 @@
     "council2026PrecinctStationRows": 29804,
     "mayor2026PrecinctVoteCells": 36335,
     "mayor2026PrecinctStationRows": 8901,
-    "council2026PrintedReportingUnits": 1855,
-    "council2026PrintedStatisticsFields": 7420,
-    "council2026PrintedNoPriorPartialGroups": 1049,
+    "council2026PrintedReportingUnits": 2801,
+    "council2026PrintedStatisticsFields": 11204,
+    "council2026PrintedNoPriorPartialGroups": 1995,
     "council2026PrintedSamePriorPartialGroups": 806,
     "council2026PrintedHeldGroups": 9
   }
