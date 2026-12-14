@@ -19,7 +19,6 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: node --test tests/history-by-election*.test.cjs
       - name: Verify partial mirror and evidence hashes
         run: |
           python - <<'PY'
@@ -40,6 +39,7 @@ jobs:
           print('Five source-reported votes, two reported counts and percentage; official fields unchanged.')
           PY
       - run: node scripts/build_by_election_backfill_queue.cjs
+      - run: node --test tests/history-by-election*.test.cjs
       - name: Preserve reports for later unified release
         run: |
           mkdir -p artifacts/xindian-candidate
