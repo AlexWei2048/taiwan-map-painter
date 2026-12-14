@@ -15,6 +15,8 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
+      - name: Install PDF verification tools
+        run: sudo apt-get update -qq && sudo apt-get install -y poppler-utils
       - run: python scripts/verify_fushan_geography.py
       - run: node --test tests/village-fushan-history.test.cjs tests/village-election-core.test.cjs
       - run: node scripts/audit_village_elections.cjs
