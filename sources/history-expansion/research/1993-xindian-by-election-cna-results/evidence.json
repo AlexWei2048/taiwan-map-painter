@@ -1,0 +1,166 @@
+{
+  "schemaVersion": 1,
+  "researchDate": "2026-12-11",
+  "baseRevision": "c83bc7ae7d9e9bdd250038ce68a98738eb1a62a2",
+  "contestId": "by:township:1993-03-13:台北县:新店市",
+  "taskIds": [
+    "by:township:1993-03-13:台北县:新店市#tickets"
+  ],
+  "election": {
+    "date": "1993-03-13",
+    "office": "township",
+    "nature": "by-election",
+    "term": 11,
+    "countyOriginal": "臺北縣",
+    "districtOriginal": "新店市",
+    "seats": 1
+  },
+  "researchStatus": "contemporary-result-official-return-pending",
+  "sources": {
+    "cna": {
+      "type": "contemporary-cna-dispatch-in-digitized-newspaper",
+      "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199303/pb19930314_01.jpg",
+      "title": "建國日報",
+      "date": "1993-03-14",
+      "page": 1,
+      "locator": "国内要闻，左中部〈新店市長選舉國民黨大勝〉，中央社焦興華台北十三日電",
+      "sha256": "77e286d6be8010fbb23f8d16b8e0ab37fb323222737617681a04b3d2df6d150b",
+      "dimensions": [
+        3000,
+        4066
+      ],
+      "cropPixelBox": [
+        910,
+        1175,
+        1450,
+        1815
+      ]
+    },
+    "archives": {
+      "url": "https://aa.archives.gov.tw/ELK/AllOwnFileResult?DisplayNumber=20&PageNow=1&fullpath=A315810000M%2F0082%2FV2-02-07-00%2F17",
+      "locator": "82.3.13补选投票公假通知，档案目录仅证日期和地点"
+    },
+    "tenure": {
+      "url": "https://www.xindian.ntpc.gov.tw/home.jsp?id=d127e0ce0f4f407b",
+      "locator": "郑三元1993-04-01开始任期，卢庆忠代理至3月31日；非当选公告"
+    }
+  },
+  "sourceReview": {
+    "primary": {
+      "nccu": {
+        "status": "unchecked"
+      },
+      "taiwanVotes": {
+        "status": "unchecked"
+      },
+      "cec": {
+        "status": "unchecked",
+        "note": "未取得本场正式返回；不把一般检索未命中当作数据库无记录"
+      }
+    },
+    "external": [
+      "cna",
+      "archives",
+      "tenure"
+    ],
+    "decision": "同期中央社开票报道转录，用于可复核的次级资料暂存。正式清册和公告仍待；数值闭合不代替正式核验。"
+  },
+  "previous": {
+    "status": "catalog-only",
+    "partialCandidateNames": [
+      "鄭三元",
+      "許曹德"
+    ],
+    "votes": [
+      null,
+      null
+    ],
+    "turnout": null
+  },
+  "candidateReturns": {
+    "rosterCompleteAsReported": true,
+    "officialRosterVerified": false,
+    "expectedCandidatesAsReported": 5,
+    "rows": [
+      {
+        "name": "鄭三元",
+        "votes": 49888,
+        "elected": true,
+        "number": null,
+        "gender": null,
+        "recommendedParty": null,
+        "printedAffiliation": "國民黨籍",
+        "source": "cna",
+        "electedProvenance": "explicitly-reported-winner",
+        "oldVotes": null
+      },
+      {
+        "name": "許曹德",
+        "votes": 23218,
+        "elected": false,
+        "number": null,
+        "gender": null,
+        "recommendedParty": null,
+        "printedAffiliation": "民進黨籍",
+        "source": "cna",
+        "electedProvenance": "one-seat-reported-result-inference",
+        "oldVotes": null
+      },
+      {
+        "name": "顏固傳",
+        "votes": 6413,
+        "elected": false,
+        "number": null,
+        "gender": null,
+        "recommendedParty": null,
+        "printedAffiliation": null,
+        "source": "cna",
+        "electedProvenance": "one-seat-reported-result-inference",
+        "oldVotes": null
+      },
+      {
+        "name": "高正義",
+        "votes": 1348,
+        "elected": false,
+        "number": null,
+        "gender": null,
+        "recommendedParty": null,
+        "printedAffiliation": null,
+        "source": "cna",
+        "electedProvenance": "one-seat-reported-result-inference",
+        "oldVotes": null
+      },
+      {
+        "name": "孫德紀",
+        "votes": 877,
+        "elected": false,
+        "number": null,
+        "gender": null,
+        "recommendedParty": null,
+        "printedAffiliation": null,
+        "source": "cna",
+        "electedProvenance": "one-seat-reported-result-inference",
+        "oldVotes": null
+      }
+    ]
+  },
+  "partialTurnout": {
+    "electorate": 163494,
+    "ballots": 82691,
+    "reportedTurnoutPercent": 50.58,
+    "valid": null,
+    "invalid": null,
+    "source": "cna"
+  },
+  "arithmeticOnly": {
+    "candidateVoteSum": 81744,
+    "ballotsMinusCandidateVoteSum": 947,
+    "winnerMargin": 26670,
+    "note": "报道没有单独印有效票及无效票，不填入原始统计格。"
+  },
+  "gaps": [
+    "正式候选人清册、号次、推荐政党及新增三人性别",
+    "选委会当选公告、完整投开票所原表与正式有效/无效数；不把党籍直接写成推荐",
+    "三源逐字段独立核实仍待"
+  ]
+}

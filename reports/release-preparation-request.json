@@ -1,20 +1,21 @@
 {
   "schemaVersion": 1,
-  "release": "release/20261214-zero-quota-groups",
-  "base": "87abf89d08ac0bba36cbe8f391cce70b84b8e581",
-  "stagedCandidate": "6892e4781ec836921d9745d2620c95a872faa651",
+  "release": "release/20261214-backlog-xindian-partial",
+  "base": "ffebfdbc38eeef2a9b026649cc6994aa2fa7c8cf",
+  "stagedCandidate": "61e572dcf0823d1200710d407ab0954b52e75ee2",
   "acceptedCandidates": [
     {
-      "pr": 924,
-      "head": "6892e4781ec836921d9745d2620c95a872faa651",
-      "state": "independent_source_and_expected_key_review_completed_pending_import_tests",
-      "researchPRs": [
-        158
-      ]
+      "pr": 943,
+      "head": "2712034f9b6eed2ccd16f6a437d55727e3c67db1"
+    },
+    {
+      "pr": 941,
+      "head": "965903fc7a3615eda52e394270f037e1f3fea774",
+      "state": "previously reviewed partial evidence, no complete tickets or turnout claim"
     }
   ],
   "applyTainanGenderCorrection": false,
-  "applyCouncilZeroQuotaGroups": true,
-  "purpose": "台中及高雄五个零席共享妇保组成员、两组关系；保留票数、席次、范围，更新#923线上回执。",
+  "applyCouncilZeroQuotaGroups": false,
+  "purpose": "Regenerate all derived reports from reviewed #944 inputs; resolve stale by-election audit; preserve unresolved Xindian ticket and turnout gaps.",
   "preparationRevision": 1
 }
