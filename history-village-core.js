@@ -252,7 +252,7 @@ function geometrySelection(registry,date,countyCode){
 function geometryLabel(g){return !g?'边界未取得':g.status==='read_failure'?'图资读取失败（'+g.date+'）':g.status==='historical_reference'?'历史参考边界 '+g.date:'现行参考边界 '+g.date}
 function divisionChanges(registry,u){
  if(u.unitType!=='village')return [];
- return (registry.administrativeEvents||[]).filter(e=>e.townCode===u.townCode&&e.county===u.county&&
+ return (registry.administrativeEvents||[]).filter(e=>(e.townCode===u.townCode||(Array.isArray(e.townCodes)&&e.townCodes.includes(u.townCode)))&&e.county===u.county&&
   e.changes?.some(([town,from,to])=>town===u.town&&([...from,...to].includes(u.name)||e.partialTransfers?.some(pair=>pair.includes(u.name)))));
 }
 function comparable(a,b,relations=[]){if(!a||!b||a.year===b.year)return false;return relations.some(r=>r.verified===true&&['unchanged','rename','verified_common_area'].includes(r.kind)&&r.evidence?.length&&r.from===a.id&&r.fromYear===a.year&&r.to===b.id&&r.toYear===b.year)}
