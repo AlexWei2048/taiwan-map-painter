@@ -7,7 +7,7 @@ const svg=(tag,attrs={},text)=>{const x=document.createElementNS(ns,tag);for(con
 const color=p=>predictionParty(p).color,num=n=>Number.isFinite(n)?n.toLocaleString('zh-CN'):'—',pct=n=>Number.isFinite(n)?n.toFixed(2)+'%':'—';
 let manifest=null,manifestPromise=null,context=null,host=null,request=0,currentKey='',loaded=null,error='',pending=false;
 let preparedBuilder=null;
-let mapLabelObservers=[],allData=null;
+let mapLabelObservers=[],allData=null,combinedRailBallot='regional';
 const ballotPages=new Map();
 function clearMapObservers(){for(const observer of mapLabelObservers)observer.disconnect();mapLabelObservers=[]}
 let state={town:'',unit:'',district:'',ballot:'',metric:'party',basis:'party',candidate:'',party:'',view:'results',query:'',page:0},selected=null;
@@ -42,7 +42,7 @@ function backActions(){
 async function json(url){const ctrl=new AbortController(),t=setTimeout(()=>ctrl.abort(),30000);try{const r=await fetch(url,{signal:ctrl.signal});if(!r.ok)throw Error('资料读取失败 HTTP '+r.status);return await r.json()}finally{clearTimeout(t)}}
 async function getManifest(){if(manifest)return manifest;if(!manifestPromise)manifestPromise=json('assets/village-elections/manifest.json?v=20261212-stations4').then(m=>{if(m.schemaVersion!==1||!Array.isArray(m.datasets))throw Error('村里目录版本错误');return manifest=m}).catch(e=>{manifestPromise=null;throw e});return manifestPromise}
 function ballotOptions(office=context.office){if(office==='council'){const present=root.History2022View?.combinedIdentities?.()||[],pooled=present.includes('indigenous')&&!present.includes('plains')&&!present.includes('mountain');return [['all','所有议员'],['regional','区域议员'],...(!pooled?[['plains','平地少数民族议员'],['mountain','山地少数民族议员']]:[]),...(present.includes('indigenous')?[['indigenous','少数民族（合设）议员']]:[])]}return office==='legislative'?[['all','所有民代'],['regional','区域民代'],...(context.year>=2008?[['party','不分区政党票']]:[]),['plains','平地少数民族民代'],['mountain','山地少数民族民代']]:[]}
-function effectiveBallot(){const ids=ballotOptions().map(([id])=>id);return ids.includes(state.ballot)?state.ballot:ids.includes(context.ballot)&&context.ballot!=='all'?context.ballot:'regional'}
+function effectiveBallot(){const ids=ballotOptions().map(([id])=>id);return ids.includes(state.ballot)?state.ballot:ids.includes('all')?'all':'regional'}
 function datasetFor(ballot){return manifest?.datasets.find(d=>d.year===context.year&&d.office===context.office&&d.ballot===ballot)}
 function dataset(){if(effectiveBallot()!=='all')return datasetFor(effectiveBallot());const ds=ballotOptions().slice(1).map(([id])=>datasetFor(id)),counties=[...new Map(ds.filter(Boolean).flatMap(d=>d.counties).map(c=>[c.code,c])).values()];return {year:context.year,office:context.office,ballot:'all',counties,coverage:{status:ds.some(d=>!d||d.coverage?.status==='partial')?'partial':'complete'}}}
 function villageScopeKey(u){return u.unitType==='village'?JSON.stringify([u.countyCode,u.townCode,u.nameOfficial||u.name]):''}
@@ -104,7 +104,7 @@ async function loadDataset(d,run,registry,geometryRunCache){
  return {d,shards,candidates,units,matches,combined,features:new Map([...matches,...combined]),registry,geometryByCounty,countyGeometry};
 }
 async function load(){const run=++request;pending=true;error='';allData=null;ballotPages.clear();draw();try{
- await getManifest();if(run!==request)return;const all=effectiveBallot()==='all',d=dataset();
+ await getManifest();if(run!==request)return;const all=effectiveBallot()==='all',d=dataset();if(all)state.ballot='all';
  if(!d){loaded=null;pending=false;draw();return}
  const registry=await json('assets/village-geography.json?v=20261214-fushan-split1'),geometryRunCache=new Map();
  if(run!==request)return;
@@ -251,7 +251,7 @@ function drawAllBallots(display,audit){
  const back=backActions();if(back)host.append(back);
  select(display,'地图显示内容','villageMetric',[['party','得票领先政党'],['candidate','最高票候选人所属政党'],['share','得票率'],['votes','得票数'],['turnout','投票率'],['validRate','有效率']],state.metric,v=>{state.metric=v;if(!['share','votes'].includes(v))state.party='';state.candidate='';changed()});
  if(['share','votes'].includes(state.metric)){const parties=[...new Set([...loaded.candidates.values()].map(c=>c.party))];select(display,'政党','villageParty',[['','当地最高票政党'],...parties.map(p=>[p,p])],state.party,v=>{state.party=v;changed()})}
- const grid=el('div',undefined,'village-ballot-grid');grid.dataset.ballotCount=allData.length;host.append(grid);const panels=[],extent=[];
+ const layout=el('div',undefined,'village-combined-layout'),grid=el('div',undefined,'village-ballot-grid'),side=el('aside',undefined,'village-combined-rail');side.setAttribute('aria-label','分票种选举概况与图例');grid.dataset.ballotCount=allData.length;layout.append(grid,side);host.append(layout);const panels=[],extent=[];
  // Match the township overview's shared geographic framing without filling missing ballot data.
  for(const p of allData){if(!p.data)continue;const panel=combinedPanel(p,grid);withPanel(panel,()=>{for(const u of filtered()){const f=loaded.features.get(u.id);if(f)extent.push(f)}if(!state.town&&!state.unit)for(const fs of loaded.countyGeometry.values())extent.push(...fs)})}
  let first=true;for(const p of allData){const panelHost=el('section',undefined,'village-ballot-panel');panelHost.dataset.villageBallot=p.ballot;panelHost.append(el('h3',p.label,'village-ballot-heading'));grid.append(panelHost);if(!p.data){panelHost.append(note(p.readError?'资料读取失败：'+p.readError:'当前范围的该票种村里资料尚未收录或核实。'));panels.push(p);continue}
@@ -259,6 +259,11 @@ function drawAllBallots(display,audit){
   const panel=combinedPanel(p,panelHost,first);panel.extent=extent;withPanel(panel,()=>{panel.rs=results();panel.singleRegionalContest=singleRegionalContest;drawMap(panel.rs,display,panel)});
   if(panel.builder)first=false;panels.push(panel);
  }
+ const available=panels.filter(p=>p.rail);if(!available.some(p=>p.ballot===combinedRailBallot))combinedRailBallot=available[0]?.ballot||'';
+ const tabsRail=el('div',undefined,'village-ballot-rail-switch');tabsRail.setAttribute('role','group');tabsRail.setAttribute('aria-label','查看票种统计与图例');side.append(tabsRail);
+ const activateRail=ballot=>{combinedRailBallot=ballot;for(const p of available){p.rail.hidden=p.ballot!==ballot;p.railButton.setAttribute('aria-pressed',String(p.ballot===ballot));p.railButton.classList.toggle('active',p.ballot===ballot)}};
+ for(const p of available){const b=button(p.label,()=>activateRail(p.ballot));p.railButton=b;b.dataset.villageRailBallot=p.ballot;p.rail.classList.add('village-ballot-rail-group');p.rail.dataset.villageRailGroup=p.ballot;tabsRail.append(b);side.append(p.rail)}
+ if(available.length)activateRail(combinedRailBallot);else side.append(note('当前范围暂无可汇总的村里资料。'));
  const build=(notes=[])=>combinedExport(panels,notes);preparedBuilder=build;
  const actions=el('div',undefined,'village-actions');actions.append(button('导出全部票种 SVG',()=>{const {out}=build();download(new XMLSerializer().serializeToString(out),context.year+'-'+context.office+'-所有票种-村里.svg','image/svg+xml;charset=utf-8')}),button('导出全部票种 PNG',async()=>{try{const {out,width,height}=build();download(await root.HistoryExport.pngBlob(new XMLSerializer().serializeToString(out),width,height),context.year+'-'+context.office+'-所有票种-村里.png','image/png')}catch(e){toast(e.message)}}));host.append(actions);
  const section=el('section',undefined,'history-result-section village-results-section');section.id='villageResultsSection';const heading=el('div',undefined,'history-result-heading'),tabs=el('div',undefined,'history-view-switch village-tabs');heading.append(el('h3','结果与统计'),tabs);
@@ -457,7 +462,7 @@ function villageOverview(rs){
 }
 function villageMapFrame(rs,panel=null){
  const layout=el('div',undefined,'village-map-layout'),main=el('div',undefined,'village-map-main'),frame=el('div',undefined,'village-map-frame'),toolbar=el('div',undefined,'village-map-toolbar'),back=panel?null:backActions(),rail=villageOverview(rs);
- if(back)toolbar.append(back);frame.append(toolbar);main.append(frame);layout.append(main,rail);host.append(layout);return{layout,main,frame,toolbar,rail};
+ if(back)toolbar.append(back);frame.append(toolbar);main.append(frame);layout.append(main);if(panel)panel.rail=rail;else layout.append(rail);host.append(layout);return{layout,main,frame,toolbar,rail};
 }
 const VILLAGE_STATUS={
  ineligible:{label:'无该票种选举人',color:'#c7cdd5'},
