@@ -135,7 +135,7 @@ function drawCouncilSeats(group,interactive){
     leaders.append(svgEl('circle',{cx:q.anchor.x,cy:q.anchor.y,r:4,fill:'#537d6b',style:'stroke:#fff;stroke-width:1.4px','data-seat-anchor':d.id}));
    }
    g.append(svgEl('rect',{x:q.rect[0],y:q.rect[1],width:q.w,height:q.h,rx:9,fill:q.outside?'#ffffffed':'#ffffff55',stroke:q.outside?'#dce5df':'none','data-seat-frame':d.id}));
-   const name=svgEl('text',{x:q.x,y:q.rect[1]+22,'text-anchor':'middle','font-size':24,fill:'#294a3a','paint-order':'stroke',stroke:'#fff','stroke-width':4,'data-label':f.id,'data-placement':'district-number'});name.textContent=districtMapNumber(f)||f.name;if(state.labels)g.append(name);
+   const name=svgEl('text',{x:q.x,y:q.rect[1]+22,'text-anchor':'middle','font-size':24,fill:'#294a3a','paint-order':'stroke',stroke:'#fff','stroke-width':4,'data-label':f.id,'data-placement':'district-number'});const number=districtMapNumber(f);name.textContent=number||f.name;if(number?districtNumbersVisible():state.labels)g.append(name);
    seats.forEach((c,i)=>{
 
     const row=Math.floor(i/q.cols),col=i%q.cols,rowCount=Math.min(q.cols,seats.length-row*q.cols),x=q.x+(col-(rowCount-1)/2)*q.pitch-q.size/2,y=q.rect[1]+33+row*q.pitch;
@@ -233,7 +233,7 @@ function drawHistoricalLegislativeSeats(group,t,interactive=false,items=currentI
    'stroke-width':4,'data-history-seat-number':number||f.name,
    'data-label':f.id,'data-placement':'district-number'});
   title.textContent=number||f.name;
-  if(state.labels)g.append(title);
+  if(number?districtNumbersVisible():state.labels)g.append(title);
   seats.forEach((seat,i)=>{
    const row=Math.floor(i/q.cols),col=i%q.cols,
     rowCount=Math.min(q.cols,seats.length-row*q.cols),

@@ -2305,10 +2305,10 @@
  }
  el('historyResultDialog').addEventListener('close',()=>{if(!el('historyResultDialog').open){externalDialogActions=null;villageDrilldownScope=null;routeDetail=null;window.dispatchEvent(new Event('site-route-change'))}});
 
- function villageCandidateInfo(u,c){
+ function villageCandidateInfo(u,c,ballot){
  const rows=presidentialMode?db.mayor:legislativeMode?db.legislative:db[kind]||[];
  const matched=rows.filter(r=>String(r.number)===String(c.number)&&normCandidate(r.name)===normCandidate(c.name)&&normalizeParty(r.party)===normalizeParty(c.party)&&
-  (presidentialMode||r.county===u.county)&&(!u.districtCode||!r.district||districtNumber(r.district)===districtNumber(u.districtCode)));
+  (presidentialMode||r.county===u.county)&&(!ballot||!legislativeMode&&kind!=='council'||r.electorate===ballot)&&(!u.districtCode||!r.district||districtNumber(r.district)===districtNumber(u.districtCode)));
  const names=[...new Set(matched.map(displayedCandidateName).filter(Boolean))],genders=[...new Set(matched.map(displayedGender).filter(x=>x&&x!=='—'))],incumbents=[...new Set(matched.map(r=>r.incumbent).filter(v=>typeof v==='boolean'))];
  return {name:names.length===1?names[0]:c.name,gender:genders.length===1?genders[0]:'',incumbent:incumbents.length===1?incumbents[0]:null};
  }
@@ -2370,7 +2370,7 @@
  if(el('historyResultParty'))el('historyResultParty').onchange=()=>{resultPage=0;if(currentResult)showRows(currentResult)};
  el('historyPrev').onclick=()=>{if(!currentResult||resultPage<=0)return;resultPage--;showRows(currentResult)};
  el('historyNext').onclick=()=>{if(!currentResult||el('historyNext').disabled)return;resultPage++;showRows(currentResult)};
- el('historyScale').onchange=()=>{villageLayerRequested=el('historyScale').value==='village';if(villageLayerRequested){if(councilTownView()&&['party','candidate'].includes(metric))window.HistoryVillages?.restore({...window.HistoryVillages.route(),villageMetric:metric});render();window.dispatchEvent(new Event('site-route-change'));return}if(window.HistoryVillages?.getState&&kind==='council'&&!legislativeMode&&el('historyScale').value==='town'&&document.body.classList.contains('village-history-mode')){const m=window.HistoryVillages.getState().metric;if(['party','candidate'].includes(m))metric=m}window.HistoryVillages?.deactivate();resultPage=0;scale=el('historyScale').value;legislativeFocus='';townFocus='';if(legislativeMode){el('historyCounty').value=county}switchMode();render()};
+ el('historyScale').onchange=()=>{villageLayerRequested=el('historyScale').value==='village';if(villageLayerRequested){const all=legislativeMode?legislativeBallot==='all':kind==='council'&&electorate==='all';if(all||councilTownView()&&['party','candidate'].includes(metric))window.HistoryVillages?.restore({...window.HistoryVillages.route(),...(all?{villageBallot:'all',villageDistrict:''}:{}),...(['party','candidate','share','votes'].includes(metric)?{villageMetric:metric}:{})});render();window.dispatchEvent(new Event('site-route-change'));return}if(window.HistoryVillages?.getState&&kind==='council'&&!legislativeMode&&el('historyScale').value==='town'&&document.body.classList.contains('village-history-mode')){const m=window.HistoryVillages.getState().metric;if(['party','candidate'].includes(m))metric=m}if(document.body.classList.contains('village-history-mode')&&el('historyScale').value==='town'&&window.HistoryVillages?.getState().ballot==='all'){if(legislativeMode&&legislativeOffice==='legislative')legislativeBallot='all';else if(kind==='council'&&!legislativeMode)electorate='all'}window.HistoryVillages?.deactivate();resultPage=0;scale=el('historyScale').value;legislativeFocus='';townFocus='';if(legislativeMode){el('historyCounty').value=county}switchMode();render()};
  if(el('historyFocus'))el('historyFocus').onchange=()=>{legislativeFocus=el('historyFocus').value;townFocus='';resultPage=0;switchMode();render()};
  el('historyCandidateScope').onchange=()=>{candidateScope=el('historyCandidateScope').value;render()};
  el('historyCandidate').onchange=()=>{selectedCandidate=el('historyCandidate').value;render()};

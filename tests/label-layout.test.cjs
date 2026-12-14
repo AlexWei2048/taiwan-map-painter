@@ -8,12 +8,12 @@ const overlap=(a,b)=>a[0]<b[2]&&a[2]>b[0]&&a[1]<b[3]&&a[3]>b[1];
 function layout(level='council',overrides={}){
  const state={level,county:'高雄市',labels:true,legend:{show:false},...overrides};
  return new Function('state','data','featureElectorate','shownLabel','regionContains','leaderOverlap','leaderIn',
-  'contentArea','sceneSpec','legendBox','svgEl','paint','$','identityPanelsActive','view','leaderFrames',
+  'contentArea','sceneSpec','legendBox','svgEl','paint','$','identityPanelsActive','view','leaderFrames','boundaryOffice',
   src+';return {labelLayout,mapOrderedLabelRows}')(
   state,{counties:[]},()=> 'regional',f=>f.name,
   (f,x,y)=>x>=f.box[0]&&x<=f.box[2]&&y>=f.box[1]&&y<=f.box[3],overlap,
   (x,y,b)=>x>=b[0]&&x<=b[2]&&y>=b[1]&&y<=b[3],()=>area,()=>({height:900}),()=>null,
-  ()=>{},()=>{},()=>null,()=>false,{},()=>[]);
+  ()=>{},()=>{},()=>null,()=>false,{},()=>[],()=>state.level);
 }
 const tiny=(id,x,y)=>({id,county:'高雄市',name:'狭小区域'+id,center:[x,y],box:[x-3,y-3,x+3,y+3]});
 test('Crowded official district numbers are complete, equally sized and keep their original values',()=>{
@@ -114,6 +114,6 @@ test('Unplaced index entries never advance the numeric reference sequence',()=>{
  const start=app.indexOf('function mapNumberRecord('),end=app.indexOf('function mapNumberNameCounts',start);
  const body=src.replace('let mapNumberRows=[],exportNumberRows=null,exportLabelExpected=null;',"let mapNumberRows=[{number:'1'},{number:'—'}],exportNumberRows=null,exportLabelExpected=null;");
  const state={level:'towns',county:'高雄市',labels:true,legend:{show:false}};
- const run=new Function('state','data','featureElectorate','shownLabel','regionContains','leaderOverlap','leaderIn','contentArea','sceneSpec','legendBox','svgEl','paint','$','identityPanelsActive','view','leaderFrames',body+';return labelLayout')(state,{counties:[]},()=> 'regional',f=>f.name,(f,x,y)=>x>=f.box[0]&&x<=f.box[2]&&y>=f.box[1]&&y<=f.box[3],overlap,(x,y,b)=>x>=b[0]&&x<=b[2]&&y>=b[1]&&y<=b[3],()=>area,()=>({height:900}),()=>null,()=>{},()=>{},()=>null,()=>false,{},()=>[]);
+ const run=new Function('state','data','featureElectorate','shownLabel','regionContains','leaderOverlap','leaderIn','contentArea','sceneSpec','legendBox','svgEl','paint','$','identityPanelsActive','view','leaderFrames','boundaryOffice',body+';return labelLayout')(state,{counties:[]},()=> 'regional',f=>f.name,(f,x,y)=>x>=f.box[0]&&x<=f.box[2]&&y>=f.box[1]&&y<=f.box[3],overlap,(x,y,b)=>x>=b[0]&&x<=b[2]&&y>=b[1]&&y<=b[3],()=>area,()=>({height:900}),()=>null,()=>{},()=>{},()=>null,()=>false,{},()=>[],()=>state.level);
  assert.equal(run([town],t,15)[0].text,'2');
 });
