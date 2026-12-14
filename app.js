@@ -45,8 +45,10 @@ function migrateBoundaryStyle(out,source){
   if(legacy&&(isColor?String(value).toLowerCase()===String(PREVIOUS_BOUNDARY_PRESET[key]).toLowerCase():value===PREVIOUS_BOUNDARY_PRESET[key]))value=BOUNDARY_PRESET[key];
   out[key]=value;
  }
- out.villageBorderColor=/^#[\da-f]{6}$/i.test(source.villageBorderColor||'')?source.villageBorderColor:BOUNDARY_PRESET.villageBorderColor;
- out.villageBorderWidth=Number.isFinite(source.villageBorderWidth)?Math.max(0,Math.min(3,source.villageBorderWidth)):BOUNDARY_PRESET.villageBorderWidth;
+ let oldVillage={};try{oldVillage=JSON.parse(globalThis.localStorage?.getItem('island-village-appearance-v1')||'{}')||{}}catch{}
+ const villageColor=source.villageBorderColor??oldVillage.color,villageWidth=source.villageBorderWidth??oldVillage.width;
+ out.villageBorderColor=/^#[\da-f]{6}$/i.test(villageColor||'')?villageColor:BOUNDARY_PRESET.villageBorderColor;
+ out.villageBorderWidth=Number.isFinite(villageWidth)?Math.max(0,Math.min(3,villageWidth)):BOUNDARY_PRESET.villageBorderWidth;
  out.boundaryVisibility=Object.fromEntries(['county','town','village','district'].filter(k=>typeof source.boundaryVisibility?.[k]==='boolean').map(k=>[k,source.boundaryVisibility[k]]));
  out.boundaryStyleRevision=2;
 }
@@ -3020,13 +3022,15 @@ const borderControls=[['boundaryColor','borderColor'],['boundaryHex','borderColo
 function primaryBoundaryTier(){
  const by=globalThis.HistoryByElection?.appearance?.();if(by)return by.tier;
  if(state.level==='counties'||mayorTownBoundaryOverlay()||councilCountyOverview()||townshipCountyOverview())return 'county';
- if(state.level==='towns'||state.level==='villages')return 'town';
+ if(state.level==='villages')return 'village';
+ if(state.level==='towns')return 'town';
  return 'district';
 }
 function primaryBoundaryKeys(){
  const tier=primaryBoundaryTier();
  return tier==='county'?{color:'countyBorderColor',width:'countyBorderWidth'}:
   tier==='town'?{color:'townBorderColor',width:'townBorderWidth'}:
+  tier==='village'?{color:'villageBorderColor',width:'villageBorderWidth'}:
   {color:'borderColor',width:'borderWidth'};
 }
 function borderControlKey(id,original){return original}
@@ -3036,7 +3040,7 @@ const boundaryToggleIds={county:'showCountyBoundaries',town:'showTownBoundaries'
 function boundaryOffice(){return globalThis.HistoryByElection?.active()?$('historyOffice').value:globalThis.History2022View?.active()?History2022View.office():state.workspaceMode==='prediction'?state.predictionOffice:state.level}
 function boundaryVisible(tier){
  const chosen=state.boundaryVisibility?.[tier];if(typeof chosen==='boolean')return chosen;
- if(tier==='town')return primaryBoundaryTier()==='town'&&state.level!=='villages'||!!state.showTownBoundaries||globalThis.History2022View?.villageActive?.();
+ if(tier==='town')return primaryBoundaryTier()==='town'||!!state.showTownBoundaries||!!globalThis.History2022View?.villageActive?.();
  if(tier==='village')return state.level==='villages'||!!globalThis.History2022View?.villageActive?.();
  if(tier==='district')return !globalThis.History2022View?.villageActive?.()&&primaryBoundaryTier()==='district';
  return true;
