@@ -62,6 +62,12 @@ print('Synchronized only two reviewed candidate directory records with the offic
 PY
   git add assets/history-2026.json assets/history-2026-availability.json assets/election-2026.js
 fi
+# Apply reviewed shared quota metadata only for the explicit release request.
+if python3 -c 'import json,sys; sys.exit(0 if json.load(open("reports/release-preparation-request.json")).get("applyCouncilZeroQuotaGroups") is True else 1)'; then
+  python3 scripts/apply_2026_council_zero_quota_groups.py
+  python3 scripts/apply_2026_council_zero_quota_groups.py --check
+  git add assets/history-2026.json assets/history-2026-availability.json assets/village-precincts/2026-council-intake.json assets/village-precincts/2026-mayor-five-city-intake.json
+fi
 node scripts/audit_data_completeness.cjs
 python3 - "$before" <<'PY'
 import json,pathlib,sys
