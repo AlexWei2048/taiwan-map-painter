@@ -187,16 +187,24 @@
 /* Match the standard historical vote composition and party marker row. */
 .village-vote-composition{display:grid;gap:5px;margin:0 0 3px}.village-vote-label{font-size:12px;color:#526c60}.village-vote-track{display:flex;overflow:hidden;height:12px;width:100%;border:1px solid #dce6df}.village-vote-track>span{display:block;flex-grow:0;flex-shrink:0;min-width:0}.village-legend-logo{flex:none;object-fit:contain;border-radius:50%}.village-map-rail .village-legend>span{gap:7px;align-items:center}.village-map-rail .village-legend-candidate{flex:1}.village-map-rail .village-legend-candidate strong{font-weight:500}.village-map-rail .village-legend>span>i{margin-top:0}.village-workspace .village-map-frame{background:transparent;border-color:transparent;padding:0}.village-map-layout{margin-top:0}.village-map-rail .map-rail-summary>h3{font-size:16px}.village-map-rail .map-rail-detail{margin-top:10px}
 
-/* Match the township multi-ballot overview: one map and independent legend per ballot. */
-.village-ballot-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start;margin:14px 0}
-.village-ballot-panel{min-width:0;border:1px solid #dce6df;border-radius:12px;background:#fff;padding:12px}
-.village-ballot-panel>.village-ballot-heading{font-size:17px;text-align:center;margin:3px 0 12px;padding-bottom:10px;border-bottom:1px solid #e3ebe5}
-.village-ballot-panel .village-map-layout{grid-template-columns:minmax(0,1fr);gap:10px;margin-top:0}
-.village-ballot-panel .village-map-rail{display:grid!important;grid-template-columns:minmax(0,1fr);gap:10px}
-.village-ballot-panel .village-map-frame :is(#villageMap,[data-village-ballot-map]){aspect-ratio:4/3;min-height:250px;max-height:560px}
-.village-ballot-panel .village-map-frame{padding:8px}
+/* Combined village maps: same primary map / stacked auxiliary maps / shared right rail as the township atlas. */
+.village-combined-layout{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;align-items:start;margin:14px 0}
+.village-ballot-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start;min-width:0}
+.village-ballot-panel{min-width:0;border:1px solid #dce6df;border-radius:10px;background:#f8faf6;padding:8px}
+.village-ballot-panel>.village-ballot-heading{font-size:14px;text-align:center;margin:2px 0 4px;line-height:1.4}
+.village-ballot-panel>.village-note{font-size:11px;text-align:center;margin:2px 0 6px;line-height:1.4}
+.village-ballot-panel .village-map-layout{display:block;margin:0}
+.village-ballot-panel .village-map-frame{padding:4px;border:0;background:transparent}
+.village-ballot-panel .village-map-toolbar .button{min-height:28px;padding:4px 7px;font-size:11px}
+.village-workspace .village-ballot-panel .village-map-frame :is(#villageMap,[data-village-ballot-map]){aspect-ratio:4/3;min-height:0;max-height:none;width:100%;height:auto}
+.village-ballot-panel .village-detail{font-size:12px;padding:6px;margin:4px 0 0;min-height:0;overflow-wrap:anywhere}
+.village-combined-rail{display:grid;gap:10px;min-width:0}
+.village-ballot-rail-switch{display:flex;flex-wrap:wrap;gap:4px;padding:5px;border-radius:8px;background:#edf3ee}
+.village-ballot-rail-switch .button{flex:1 1 auto;font-size:12px;padding:6px 8px;min-height:32px}
+.village-ballot-rail-switch .active{background:#1e5e47;color:#fff;border-color:#1e5e47}
+.village-ballot-rail-group{display:grid!important;grid-template-columns:minmax(0,1fr);gap:10px;min-width:0}
+.village-ballot-rail-group[hidden]{display:none!important}
 .village-ballot-results{margin-top:22px;padding-top:12px;border-top:1px solid #dce6df;min-width:0}
-@media(max-width:1000px){.village-ballot-grid{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:640px){.village-ballot-grid{gap:12px}.village-ballot-panel{padding:8px}.village-ballot-panel .village-map-frame :is(#villageMap,[data-village-ballot-map]){min-height:250px}}
-
-@media(min-width:1001px){.village-ballot-grid{grid-template-columns:minmax(0,1.65fr) minmax(0,1fr)}.village-ballot-grid[data-ballot-count="3"]>[data-village-ballot="regional"]{grid-row:span 2}.village-ballot-grid[data-ballot-count="4"]>[data-village-ballot="regional"]{grid-row:span 3}.village-ballot-grid[data-ballot-count="5"]>[data-village-ballot="regional"]{grid-row:span 4}.village-ballot-grid>[data-village-ballot="regional"] .village-map-frame :is(#villageMap,[data-village-ballot-map]){aspect-ratio:3/4;min-height:440px;max-height:800px}.village-ballot-grid>[data-village-ballot]:not([data-village-ballot="regional"]){grid-column:2}}
+@media(min-width:1200px){.village-combined-layout{grid-template-columns:minmax(0,1fr) minmax(255px,29%)}}
+@media(min-width:701px){.village-ballot-grid{grid-template-columns:minmax(0,1.75fr) minmax(0,1fr)}.village-ballot-grid[data-ballot-count="3"]>[data-village-ballot="regional"]{grid-row:span 2}.village-ballot-grid[data-ballot-count="4"]>[data-village-ballot="regional"]{grid-row:span 3}.village-ballot-grid[data-ballot-count="5"]>[data-village-ballot="regional"]{grid-row:span 4}.village-ballot-grid>[data-village-ballot]:not([data-village-ballot="regional"]){grid-column:2}.village-workspace .village-ballot-grid>[data-village-ballot="regional"] .village-map-frame :is(#villageMap,[data-village-ballot-map]){aspect-ratio:3/4}}
+@media(max-width:700px){.village-ballot-grid{grid-template-columns:minmax(0,1fr)}.village-ballot-panel .village-map-toolbar>.village-actions{flex:0 1 auto;margin-left:auto}.village-ballot-panel .village-map-toolbar .button{min-height:44px}.village-workspace .village-ballot-panel .village-map-frame :is(#villageMap,[data-village-ballot-map]){min-height:240px}}
