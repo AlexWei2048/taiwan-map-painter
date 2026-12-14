@@ -111,7 +111,7 @@ def main():
         member,=[n for n in z.namelist() if '縣表3-2-'+CODE in n and n.endswith('.xls')]
         xls=z.read(member)
     book=xlrd.open_workbook(file_contents=xls)
-    output={b:[] for b in BALLOTS}; seen=set(); differences=[]
+    output={b:[] for b in BALLOTS}; seen=set(); differences=[]; unresolved=[]
     uv,us=defaultdict(Counter),defaultdict(Counter)
     counts=defaultdict(Counter);candidate_count=0
     for district in range(1,17):
@@ -150,7 +150,14 @@ def main():
             label=str(row[1])+''.join(str(sh.cell_value(j,1)) for j in cont)
             if normalize(label)!=normalize(r['reported_scope']):
                 differences.append(dict(ballot=b,contestId=cid,station=s,workbook=label,pdf=r['reported_scope'],sourceRow=i+1,pdfPages=r['source_pdf_pages']))
-                assert b!='regional',('regional scope discrepancy requires review',k,label,r['reported_scope'])
+                # #871 documents these same national-workbook private-use glyph encodings.
+                # Compare only with the pinned PDF row at the exact town/district/station.
+                # Preserve the raw workbook string and never allocate new village scope.
+                glyphs={'\ue02d':'廍','\ue007':'売','\ue006':'塭','\ue000':'𦰡','\ue012':'檨','\ue001':'𥕢','\ue008':'磘'}
+                glyph_only=normalize(label.translate(str.maketrans(glyphs)))==normalize(r['reported_scope'])
+                differences[-1]['representationOnly']=glyph_only
+                differences[-1]['glyphEvidencePR']=871 if glyph_only else None
+                if b=='regional' and not glyph_only: unresolved.append(differences[-1])
             stats=dict(zip(FIELDS,(valid,invalid,cast,registered)))
             uid=None
             if b=='regional':
@@ -173,6 +180,7 @@ def main():
         counts[b]['townSubtotals']+=len(town_printed)
         assert [sums[i] for i in range(n)]==[roster[a]['votes'] for a in range(1,n+1)],cid
         assert [sums[i] for i in (n,n+1,n+2,n+6)]==[c[f] for f in FIELDS],cid
+    assert not unresolved, ('regional scope discrepancies require review',unresolved)
     assert candidate_count==87 and seen==research.keys()
     assert uv.keys()==us.keys()==units.keys()
     for uid,u in units.items():
