@@ -312,8 +312,8 @@ result.append(el('p',c.status==='catalog-only'?'已确认场次，候选人票�
   if(!graph)return;
   for(const panel of renderedPanels){panel.names.setAttribute('display',$('showLabels').checked?'inline':'none');
   for(const path of panel.map.querySelectorAll('[data-by-boundary]')){
-   const [color,width]=byTiers[path.dataset.byBoundary];
-   const active=path.hasAttribute('data-by-region'),customWidth=Number(state[width])!==Number(BOUNDARY_PRESET[width]);path.setAttribute('stroke',state[color]);path.setAttribute('stroke-width',customWidth?state[width]:active?Math.max(1.6,Number(state[width])||0):Math.min(.85,Number(state[width])||0));path.setAttribute('stroke-opacity',active?'1':'.65');
+   const tier=path.dataset.byBoundary,style=boundaryStyle(tier);
+   const active=path.hasAttribute('data-by-region');path.setAttribute('stroke',style.color);path.setAttribute('stroke-width',style.width);path.setAttribute('stroke-opacity',active?'1':'.65');
   }}
  }
  $('showLabels').addEventListener('change',mapAppearance);
@@ -741,5 +741,5 @@ result.append(el('p',c.status==='catalog-only'?'已确认场次，候选人票�
   for(const [view,label] of [['candidates','候选人结果'],['overview','选举概况']]){const b=button(label,()=>{resultView=view;renderPanel();notify()});b.dataset.view=view;switcher.append(b)}switcher.append(openCoverage);const csv=button('导出结果 CSV',()=>save(new Blob([rowsAsCsv(scope,town)],{type:'text/csv;charset=utf-8'}),HistoryExport.filename(title)+'.csv'));csv.title='导出当前选举范围的完整结果，不受候选人搜索、政党筛选或分页影响';head.append(csv);renderPanel();
   // All contests remain in the contest selector and candidate result listing; no duplicate annual table.
  }
- window.HistoryByElection={open,close,route,active:()=>!!ctx,appearance:()=>byAppearance,exportSource,exportReady:()=>!!graph,exportTitle:()=>currentTitle,exportKey:()=>JSON.stringify([route(),ctx?.level,ctx?.metric,ctx?.candidate,ctx?.party,ctx?.county])};
+ window.HistoryByElection={applyAppearance:mapAppearance,open,close,route,active:()=>!!ctx,appearance:()=>byAppearance,exportSource,exportReady:()=>!!graph,exportTitle:()=>currentTitle,exportKey:()=>JSON.stringify([route(),ctx?.level,ctx?.metric,ctx?.candidate,ctx?.party,ctx?.county])};
 })();
