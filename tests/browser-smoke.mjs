@@ -3533,7 +3533,7 @@ test('Sidebar keeps workspace navigation first and site information accessible w
  await openHistory2022Fixture(page);
  await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022);
  assert.equal(await page.locator('#historyControls .section-label').innerText(),'选举与范围');
- assert.equal(await page.locator('.settings-panel .section-label').innerText(),'外观与工具');
+ assert.equal(await page.locator('.settings-panel .section-label').innerText(),'地图外观');
  assert.equal(await page.locator('#siteAbout').isVisible(),true);
  assert.equal(await page.locator('#siteGuide').count(),0);assert.equal(await page.locator('header #managePlans').count(),0);assert.equal(await page.locator('.sidebar #managePlans').count(),1);
  assert.equal(await page.locator('#siteAbout').evaluate(el=>el.tagName),'SECTION');

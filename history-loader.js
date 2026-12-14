@@ -57,7 +57,7 @@
  Object.assign(versions,{'history-by-election-ui.js':'20261207-rail-results2'});
  Object.assign(versions,{'history-core.js':'20261207-panel-scope1','history-2022.js':'20261207-panel-scope1','history-early-workspace.js':'20261207-panel-scope1'});
  Object.assign(versions,{'history-core.js':'20261207-accuracy-guards1','history-observation-core.js':'20261207-accuracy-guards1','history-compare.js':'20261207-accuracy-guards1'});
- Object.assign(versions,{'history-early-workspace.js':'20261207-overview-integrity1','history-workspace.js':'20261207-overview-integrity1','history-by-election-core.js':'20261207-overview-integrity1','history-by-election-ui.js':'20261207-overview-integrity1'});
+ Object.assign(versions,{'history-early-workspace.js':'20261207-overview-integrity1','history-workspace.js':'20261207-overview-integrity1','history-by-election-core.js':'20261214-lugu-gender1','history-by-election-ui.js':'20261207-overview-integrity1'});
  Object.assign(versions,{'history-2022.js':'20261207-zero-vote-map1'});
  Object.assign(versions,{'history-core.js':'20261207-seat-coverage1','history-workspace.js':'20261207-seat-coverage1','history-2022.js':'20261207-seat-coverage1'});
  Object.assign(versions,{'history-core.js':'20261207-township-scope1','history-workspace.js':'20261207-township-scope1','history-2022.js':'20261207-township-scope1'});
@@ -158,7 +158,7 @@
    if(refresh)byDataPending=null;
    if(!byDataPending){
     const promise=Promise.all([loadByElectionCore(),(async()=>{
-     const r=await fetchByElection('assets/history-by-elections.json?v=20261207-name334',{cache:refresh?'reload':'no-cache'});
+     const r=await fetchByElection('assets/history-by-elections.json?v=20261214-lugu-gender1',{cache:refresh?'reload':'no-cache'});
      if(!r.ok)throw Error('补选资料 HTTP '+r.status);
      return r.json();
     })()]).then(([core,manifest])=>{const errors=core.validate(manifest);if(errors.length)throw Error(errors[0]);return core.activeManifest(manifest)});
