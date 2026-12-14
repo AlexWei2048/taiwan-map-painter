@@ -327,12 +327,12 @@ status.textContent=byResult?'找到 '+byResult.contests.length+' 场已收录补
 heading(host,'历史参选及政党记录');const wrap=el('div',undefined,'discovery-results search-result-grid');let shown=0;const more=el('button','显示更多','button quiet');more.type='button';
 function page(){for(const r of rows.slice(shown,shown+40)){
  const routes=searchResultRoutes(r),card=el('article',undefined,'search-result-card');
- const top=el('div',undefined,'search-result-top'),title=el('strong',r.name||'姓名待核'),year=el('span',r.nature==='by-election'?r.date:r.office==='council'&&[1989,1990].includes(r.year)?String(r.year):label(r.routeYear,r.office),'search-result-year');top.append(title,year);
- const party=el('div',(r.listedParty?'表列政党：':'')+(r.party||'政党待核'),'search-result-party'),location=r.national?'所有县市汇总':[displayCounty(r.county||''),r.district&&nk(r.district)!==nk(r.county)?r.district:''].filter(Boolean).join(' · ');
- const meta=el('p',[searchOffices[r.office]+(r.nature==='by-election'?'补选':''),location,r.sourceStatus].filter(Boolean).join(' · '),'search-result-meta');
+ const top=el('div',undefined,'search-result-top'),title=el('strong',norm(String(r.name||'姓名待核').replaceAll('乾','\uE000')).replaceAll('\uE000','乾')),year=el('span',r.nature==='by-election'?r.date:r.office==='council'&&[1989,1990].includes(r.year)?String(r.year):label(r.routeYear,r.office),'search-result-year');top.append(title,year);
+ const party=el('div',(r.listedParty?'表列政党：':'')+norm(r.party||'政党待核'),'search-result-party'),location=r.national?'所有县市汇总':[displayCounty(r.county||''),r.district&&nk(r.district)!==nk(r.county)?r.district:''].filter(Boolean).join(' · ');
+ const meta=el('p',[searchOffices[r.office]+(r.nature==='by-election'?'补选':''),location,norm(r.sourceStatus||'')].filter(Boolean).join(' · '),'search-result-meta');
  const stat=el('div',undefined,'search-result-stat');stat.append(el('strong',r.listCandidate?'名单候选人':fmt(r.votes)+'票'),el('span',r.listCandidate?'无个人得票':pct(r.share)));
  const statusLabel=r.ballot==='party'&&!r.listCandidate?'政党票':r.elected===true?'当选':r.elected===false?'未当选':'当选待核';
- const outcome=el('span',statusLabel,'search-result-outcome');if(r.elected===true)outcome.classList.add('is-elected');
+ const outcome=el('span',r.elected===true?undefined:statusLabel,'search-result-outcome');if(r.elected===true){const img=el('img',undefined,'spectrum-elected-mark');img.src='assets/elected-mark.png';img.alt='当选';img.title='当选';outcome.append(img);outcome.classList.add('is-elected')}
  const actions=el('div',undefined,'search-result-actions');
  const detail=link('查看结果','',root.SiteRouting.format(routes.detail));detail.className='button quiet search-result-action';detail.querySelector('small')?.remove();detail.setAttribute('aria-label','查看 '+r.name+' '+r.year+'年选举结果');
  const map=link(r.national?'得票率地图':'查看地图','',root.SiteRouting.format(routes.map));map.className='button quiet search-result-action';map.querySelector('small')?.remove();map.setAttribute('aria-label','查看 '+r.name+' '+r.year+'年地图');
