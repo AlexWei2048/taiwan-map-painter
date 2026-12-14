@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "reviewer": "main-chat",
+  "reviewDate": "2026-12-14",
+  "base": "6b4a0ecb04b515e8600ace2e5d47399456bd8ae4",
+  "status": "evidence-archive-only",
+  "previousRelease": {
+    "pr": 927,
+    "merge": "6b4a0ecb04b515e8600ace2e5d47399456bd8ae4",
+    "websiteRun": 49245690202,
+    "visualRun": 49245690224,
+    "liveRun": 49256063397,
+    "publicFilesMatched": "13/13",
+    "browserErrors": 0
+  },
+  "reviews": [
+    {
+      "prs": [
+        833
+      ],
+      "head": "6b9638d73dd9a09df4cc4d497b5f71267cc3037b",
+      "archiveFiles": 2,
+      "taskId": "village:2026-council-plains:10005:10005140",
+      "reportingKey": "5823087abb3181dd595a259e",
+      "verifiedCurrent": {
+        "station": "0159",
+        "statistics": {
+          "registered_voters": 10,
+          "ballots_cast": 8,
+          "valid_votes": 6,
+          "invalid_votes": 2
+        },
+        "candidateVotes": [
+          2,
+          4
+        ],
+        "sanhuMappingRow": 55
+      },
+      "disposition": "hold; 0156 original zero is not a whole village and is not the mapped station 0159",
+      "remaining": [
+        "original workbook and held artifact not independently replayed this round",
+        "village code, historical boundaries, mapping independent verification"
+      ]
+    },
+    {
+      "prs": [
+        439,
+        662
+      ],
+      "heads": [
+        "021b1112d086fa1a0ec680ad56517993383d0b8f",
+        "45f57c763f9769de24cbf73157ac908194e6a2e8"
+      ],
+      "archiveFiles": 8,
+      "contestId": "1998-council:台东县:regional:第1选举区",
+      "verifiedCurrent": {
+        "candidates": 26,
+        "winners": 10,
+        "townVoteCells": 78,
+        "mismatches": 0,
+        "statistics": [
+          67219,
+          45635,
+          44828,
+          807
+        ]
+      },
+      "disposition": "retain official return; canonical differential interpretation #439; #662 station 24 changes are transfers within valid votes; preserve both sources and their differences",
+      "remaining": [
+        "signed first announcement",
+        "complete original polling station return",
+        "possible reissued official tally",
+        "original source bytes not independently replayed this round"
+      ]
+    }
+  ],
+  "increment": {
+    "candidateVotes": 0,
+    "statistics": 0,
+    "mappings": 0,
+    "exactBoundaries": 0,
+    "archiveFiles": 10
+  },
+  "publication": "pending full CI and live verification; no production or audit values changed"
+}
