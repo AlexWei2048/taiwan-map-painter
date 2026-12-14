@@ -1,0 +1,55 @@
+name: Stage verified Yilan Miaoli precinct batch
+on:
+  pull_request:
+    paths:
+      - 'scripts/stage_yilan_miaoli_council_precinct_batch.py'
+      - '.github/workflows/yilan-miaoli-council-stage.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  stage:
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'chat/20261214-yilan-miaoli-council-stage'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          ref: ${{ github.event.pull_request.head.sha }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Fetch fixed accepted artifact
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p artifacts/yilan-miaoli-stage-input artifacts/yilan-miaoli-stage
+          curl -fsSL --retry 3 -H "Authorization: Bearer $GH_TOKEN" -H 'Accept: application/vnd.github+json' https://api.github.com/repos/AlexWei2048/taiwan-map-painter/actions/artifacts/16741572044/zip -o artifacts/yilan-miaoli-stage-input/accepted.zip
+      - name: Stage and independently audit
+        run: |
+          python scripts/stage_yilan_miaoli_council_precinct_batch.py artifacts/yilan-miaoli-stage-input/accepted.zip
+          node scripts/audit_village_elections.cjs
+          python - <<'PY'
+          import hashlib,json,pathlib,subprocess,tarfile
+          root=pathlib.Path('.')
+          out=root/'artifacts/yilan-miaoli-stage'
+          changed=set(subprocess.check_output(['git','diff','--name-only'],text=True).splitlines())
+          required={'assets/village-precincts/2026-council-intake.json',*(f'assets/village-precincts/2026-council-{b}.json' for b in ('regional','plains','mountain')),'reports/village-completeness.json','reports/village-completeness.md','reports/village-evaluation.json'}
+          assert changed==required,(changed-required,required-changed)
+          a=json.loads((root/'reports/village-completeness.json').read_text())
+          assert not a['errors']
+          assert a['councilPrecinctIntake']['voteCells']==254834 and a['councilPrecinctIntake']['stationRows']==43040
+          assert a['councilPrecinctIntake']['regionalUnitsChecked']==5686
+          assert a['mayorPrecinctIntake']['voteCells']==36335
+          m={'state':'isolated_candidate_staged_not_published','baselineMain':'a84d19e52a11e3861acff7596496718d47790411','acceptedVoteCells':11402,'acceptedStationBallotRows':2832,'files':{f:hashlib.sha256((root/f).read_bytes()).hexdigest() for f in sorted(changed)},'sourceArtifacts':[16741572044],'productionWrites':0}
+          (out/'stage-manifest.json').write_text(json.dumps(m,ensure_ascii=False,indent=2)+'\n')
+          with tarfile.open(out/'stage-files.tar.gz','w:gz') as tar:
+              for f in sorted(changed):tar.add(root/f,arcname=f)
+          print(json.dumps(m,ensure_ascii=False))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: yilan-miaoli-stage-verified-files
+          path: artifacts/yilan-miaoli-stage/
+          if-no-files-found: error
