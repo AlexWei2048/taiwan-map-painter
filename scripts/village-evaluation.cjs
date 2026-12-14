@@ -168,20 +168,31 @@ function publish(read,save,report,tasks,recorded,summary){
   r.precinctCoverage=g.coverage;r.precinctGrain='station_ballot_not_village';
  }
  report.mayorPrecinctIntake=mayorIntake;
- const printed=require('./council-reporting-unit-audit.cjs').audit(read);
+ const originalPrinted=require('./council-reporting-unit-audit.cjs').audit(read);
+ const extension=require('./council-reporting-extension-audit.cjs').audit(read,originalPrinted);
+ const printed={...originalPrinted,groups:{...originalPrinted.groups,...extension.groups},extensionFile:extension.file,extensionHeldMappedOverlap:extension.heldMappedOverlap,extensionControlStationRows:extension.controlStationRows};
+ for(const k of ['rows','statisticsFields','stationRows','controls','zero','combined','noPriorPartial','samePriorPartial','heldRows'])printed[k]=originalPrinted[k]+extension[k];
  for(const r of regular){
   if(r.year!==2026||r.office!=='council')continue;
-  const g=printed.groups[r.countyCode+':'+r.ballot];if(!g)continue;
-  if(r.file||r.state!=='missing')throw Error('复核原印统计与正式村里分片重叠 '+r.id);
-  r.reportingUnitsFile=g.file;r.reportingUnitRows=g.rows;r.reportingStatisticsFields=g.statisticsFields;
-  r.reportingGrain=printed.grain;r.status.statistics='partial_verified';r.state='partial';
-  const task=tasks.find(t=>t.id==='village:'+r.id);if(!task||!task.fields.includes('village_statistics'))throw Error('原印统计任务键不符 '+r.id);
-  task.reportingUnitsFile=g.file;task.reportingUnitRows=g.rows;task.reportingStatisticsFields=g.statisticsFields;
+  const k=r.countyCode+':'+r.ballot,g=printed.groups[k];if(!g)continue;
+  const isExtension=Object.hasOwn(extension.groups,k);
+  r.reportingUnitsFile=g.file;r.reportingUnitRows=g.rows;r.reportingStatisticsFields=g.statisticsFields;r.reportingGrain=printed.grain;
+  if(r.file){
+   // The extension audit proved these original printed scopes disjoint from formal mapped rows.
+   // Preserve the existing formal shard's status and denominator.
+   if(!isExtension||r.countyCode!=='10005')throw Error('复核原印统计与正式村里分片重叠 '+r.id);
+   for(const t of tasks.filter(t=>t.dataFile===r.file))t.supplementalReportingUnitsFile=g.file;
+  }else{
+   if(r.state!=='missing')throw Error('原印统计状态异常 '+r.id);
+   r.status.statistics='partial_verified';r.state='partial';
+   const task=tasks.find(t=>t.id==='village:'+r.id);if(!task||!task.fields.includes('village_statistics'))throw Error('原印统计任务键不符 '+r.id);
+   task.reportingUnitsFile=g.file;task.reportingUnitRows=g.rows;task.reportingStatisticsFields=g.statisticsFields;
+  }
  }
  report.councilPrintedReportingUnits=printed;
- summary.push('','## 2026四县市少数民族议员原印统计单元','',
-  '原印统计组 '+printed.rows+'，四项统计 '+printed.statisticsFields+'；其中原无部分统计 '+printed.noPriorPartial+' 组，旧部分统计同值 '+printed.samePriorPartial+' 组。保留 '+printed.heldRows+' 组旧值差异及44组此前冲突；另有高雄221组原印范围尚未接入（并非均为冲突）；不分配村里，不改变票数、正式映射及当届准确边界。','',
-  '[原印统计验收清单](../'+printed.file+')');
+ summary.push('','## 2026八县市少数民族议员原印统计单元','',
+  '原印统计组 '+printed.rows+'，四项统计 '+printed.statisticsFields+'；其中原无部分统计 '+printed.noPriorPartial+' 组，旧部分统计同值 '+printed.samePriorPartial+' 组。保留 '+originalPrinted.heldRows+' 组旧值差异、44组此前冲突、高雄221组未接入，以及苗栗1组正式映射重叠；控制层2850所×票种不计逐所票新增。不分配村里，不改变票数、正式映射及当届准确边界。','',
+  '[既有原印统计验收清单](../'+printed.file+')；[扩展原印统计验收清单](../'+extension.file+')');
  summary.push('','## 2026五市市长逐所原始票表','',
  '逐所候选票格 '+mayorIntake.voteCells+'，所别记录 '+mayorIntake.stationRows+'；既有村里和区市合计保持不变，台北0929原始异文及既有裁定双存。','',
  '[逐所验收清单](../'+mayorIntake.file+')');

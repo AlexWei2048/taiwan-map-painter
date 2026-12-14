@@ -1,28 +1,23 @@
 {
   "schemaVersion": 1,
-  "release": "release/20261214-kaohsiung-fushan",
-  "base": "5959ce39ca53ea94c473b98d9382da913179f27e",
-  "stagedCandidate": "2862ea4fad4bab78b799bab9b5af5adc19abaac8",
+  "release": "release/20261214-north-chiayi-reporting",
+  "base": "0d95edd83047a4998d5fd401f8c6cf4339037c4e",
+  "stagedCandidate": "0008d436bf8a8ac40cbb300b75e0120b202c97b9",
   "acceptedCandidates": [
     {
-      "pr": 914,
-      "head": "807e5c9914f69da25e44a20b0dd08237ba393c40",
-      "stageHead": "2862ea4fad4bab78b799bab9b5af5adc19abaac8",
+      "pr": 917,
+      "head": "bc3d375c24ad3c70697c8ee62ecb5bb51fb0d7a2",
+      "stageHead": "0008d436bf8a8ac40cbb300b75e0120b202c97b9",
       "state": "independent_replay_and_candidate_stage_passed",
       "researchPRs": [
-        829
-      ]
-    },
-    {
-      "pr": 915,
-      "head": "6c1482688c1ab05cb2b4b22a7056ee56c3d5ded3",
-      "state": "official_documents_and_existing_rows_replayed",
-      "researchPRs": [
-        889
+        823,
+        833,
+        826,
+        825
       ]
     }
   ],
   "applyTainanGenderCorrection": false,
-  "purpose": "统一高雄589原印统计组与福山分里历史行政事件，重新生成四队列审计，不改已有票格、映射、精确边界；保留旧冲突与排除项。",
+  "purpose": "370原印统计组与完整独立原表审计控制，保留正式村里映射及旧分片；统一重建四队列审计，不增加正式逐所票格及法定地理。",
   "preparationRevision": 1
 }

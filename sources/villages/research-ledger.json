@@ -2785,6 +2785,38 @@
         "当届准确边界及跨年同一性",
         "其他邻级关系未验收"
       ]
+    },
+    {
+      "id": "village-printed-reporting:2026-council:north-chiayi-917",
+      "owner": "主 Chat",
+      "branch": "chat/20261214-north-chiayi-reporting-stage",
+      "state": "original_replay_passed_staged_pending_release_ci",
+      "baselineMain": "0d95edd83047a4998d5fd401f8c6cf4339037c4e",
+      "researchPRs": [
+        823,
+        833,
+        826,
+        825
+      ],
+      "candidatePR": 917,
+      "candidateArtifact": 16724178295,
+      "replayRun": 49228971863,
+      "evidence": "assets/village-precincts/2026-council-reporting-extension-917.json",
+      "results": {
+        "printedReportingUnits": 370,
+        "printedStatisticsFields": 1480,
+        "heldGroups": 1,
+        "rawControlStationRows": 2850,
+        "newVillageVoteCells": 0,
+        "newVillageMappings": 0,
+        "exactBoundaryIncrement": 0,
+        "newPrecinctVoteCells": 0
+      },
+      "remaining": [
+        "正式发布与线上复验",
+        "苗栗1组重叠及其他研究隔离事项",
+        "法定映射、准确边界、独立其他来源"
+      ]
     }
   ]
 }
