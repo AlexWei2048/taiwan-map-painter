@@ -8,9 +8,6 @@ const color=p=>predictionParty(p).color,num=n=>Number.isFinite(n)?n.toLocaleStri
 let manifest=null,manifestPromise=null,context=null,host=null,request=0,currentKey='',loaded=null,error='',pending=false;
 let preparedBuilder=null;
 let mapLabelObserver=null;
-const appearance={color:'#FFFFFF',width:0.25};
-try{const a=JSON.parse(localStorage.getItem('island-village-appearance-v1')||'null');if(a&&/^#[0-9a-f]{6}$/i.test(a.color)&&Number.isFinite(a.width)&&a.width>=0&&a.width<=3)Object.assign(appearance,a)}catch{}
-function saveAppearance(){try{localStorage.setItem('island-village-appearance-v1',JSON.stringify(appearance))}catch{}}
 let state={town:'',unit:'',district:'',ballot:'',metric:'party',basis:'party',candidate:'',party:'',view:'results',query:'',page:0},selected=null;
 const shardCache=new Map(),geometryCache=new Map();
 
@@ -77,14 +74,13 @@ async function boundaryOverlay({office,year,ballot,county='',town=''}){
    const source=await shard(entry),plan=C.geometrySelection(registry,source.electionDate,source.countyCode);
    const contemporary=Number(year)===2026&&plan.status==='current_reference'&&plan.date&&plan.date<=source.electionDate&&(Date.parse(source.electionDate)-Date.parse(plan.date))/86400000<=31;
    if(plan.status!=='historical_reference'&&!contemporary||!plan.files.length){missing.push(entry.name);continue}
-   const rows=(await geometry(plan.files)).filter(f=>f.county===entry.name&&(!town||f.town===town||contextTownName(f)===town));
+   const rows=(await geometry(plan.files)).filter(f=>f.county===entry.name&&(!town||f.town===town));
    if(!rows.length){missing.push(entry.name);continue}
    features.push(...rows);notes.add(C.geometryLabel(plan));
   }catch(e){missing.push(entry.name)}
  }
- return {features,status:features.length?(missing.length?'partial':'ready'):'unavailable',notes:[...notes],missing};
+ return {features,status:features.length?(missing.length||!county&&entries.size<22?'partial':'ready'):'unavailable',notes:[...notes],missing};
 }
-function contextTownName(f){return data?.towns?.find(t=>t.id===f.townId&&t.county===f.county)?.name||''}
 async function load(){const run=++request;pending=true;error='';draw();try{
  await getManifest();if(run!==request)return;const d=dataset();if(!d){loaded=null;pending=false;draw();return}
  const entries=d.counties.filter(c=>!context.county||c.name===context.county);if(!entries.length){loaded=null;pending=false;draw();return}const shards=await Promise.all(entries.map(shard));
