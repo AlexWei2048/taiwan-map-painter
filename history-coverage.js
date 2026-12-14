@@ -4903,8 +4903,8 @@ if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Pr
    if(token!==request)return;
    villageReport=v;
    const previous=dimension.value;
-   dimension.replaceChildren(new Option('综合状态',''),...Object.entries(v.dimensions).map(([k,name])=>new Option('村里 · '+name,k)));
-   if(Object.hasOwn(v.dimensions,previous))dimension.value=previous;
+   dimension.replaceChildren(new Option('综合状态',''),new Option('村里专项','village'));
+   if(previous==='village')dimension.value=previous;
   }catch{if(token===request)dimension.replaceChildren(new Option('综合状态',''))}
  }
  function scopeIndex(office,isBy){
@@ -4918,8 +4918,8 @@ if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Pr
   }
   return map;
  }
- function scopeStatus(scopes,key){
-  const states=new Set(scopes.map(r=>r.status[key]||r.state));
+ function scopeStatus(scopes){
+  const states=new Set(scopes.map(r=>r.state));
   if(states.size>1)states.delete('na');
   if(states.size===1)return [...states][0];
   if(states.has('error'))return 'error';
@@ -4937,7 +4937,7 @@ if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Pr
   if(!villageReport)panel.append(element('p','村里审计读取失败，可重新检查。未计为资料缺失。','data-help'));
   else if(scopes.length){
    const sum=k=>scopes.reduce((a,r)=>a+(r[k]||0),0).toLocaleString('zh-CN');
-   const state=scopeStatus(scopes,dimension.value);
+   const state=scopeStatus(scopes);
    panel.append(element('p',(dimension.value?dimension.selectedOptions[0].textContent:'村里资料')+' · '+villageReport.labels[state]+
     (scopes.some(r=>r.file)?' · 原始单元 '+sum('units')+' · 票格 '+sum('cells')+' · 合并单元 '+sum('combined')+(sum('unresolved')?' · 范围待核 '+sum('unresolved'):''):''),'audit-overview'));
    const choices=element('div',undefined,'audit-choices'),body=element('div');
@@ -4948,7 +4948,7 @@ if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Pr
    else{
     const pick=element('select');pick.setAttribute('aria-label','原始统计单元与核验依据');
     pick.add(new Option('选择地区、票种或补选场次查看原始资料',''));
-    for(const r of sorted)pick.add(new Option(scopeTitle(r)+' · '+villageReport.labels[r.status[dimension.value]||r.state],r.id));
+    for(const r of sorted)pick.add(new Option(scopeTitle(r)+' · '+villageReport.labels[r.state],r.id));
     pick.onchange=()=>{detailRequest++;body.replaceChildren();const r=sorted.find(r=>r.id===pick.value);if(r)showVillageScope(r,body)};
     choices.append(pick);
    }
@@ -4965,7 +4965,7 @@ if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Pr
   const entry=(i,county)=>matrixEntry(results[years.indexOf(ys[i])],county,ys[i],office);
   const matches=(county,y,i)=>{
    const cell=entry(i,county),rs=scopes(county,y),filter=statusFilter.value;
-   if(dim)return rs.length&&matchStatus(scopeStatus(rs,dim),filter);
+   if(dim)return rs.length&&matchStatus(scopeStatus(rs),filter);
    return matrixMatches(cell,filter)||filter==='gaps'&&rs.some(r=>matchStatus(r.state,filter));
   };
   const names=['全部地区',...countyRows(results)].filter(county=>(!q||areaQuery(county+' '+ys.map(y=>countyLabel(county,y)).join(' ')).includes(q)||
@@ -4977,8 +4977,8 @@ if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Pr
    const tr=element('tr');tr.append(element('th',countyLabel(county,ys[0])==='所有县市'?(['governor','provincial-council'].includes(office)?'台湾省':'所有县市'):isJointKinma(county)?countyLabel(county,ys[0]):county));
    ys.forEach((y,i)=>{const cell=entry(i,county),td=element('td'),rs=scopes(county,y);
     if(dim&&!rs.length){td.textContent='—';tr.append(td);return}
-    const code=dim?scopeStatus(rs,dim):cell.status,caption=dim?villageReport.labels[code]:coverageStatusLabel(cell),b=element('button',caption);b.type='button';b.title='收录：'+({complete:'齐全',core_complete:'已知场次核心齐全，目录待核',partial:'有缺项',missing:'缺档',unknown:'待核定',conflict:'冲突'}[cell.dataStatus]||caption)+'；核验：'+({verified:'通过',contest_verified:'已知场次原表核验通过',partial:'部分通过',unverified:'待核验',conflict:'冲突',provisional:'待完整核验'}[cell.verificationStatus]||caption);if(cell.directoryUnknown)b.title=cell.reason;b.dataset.coverageStatus=code;
-    if(rs.length)b.title+='；村里资料：'+villageReport.labels[scopeStatus(rs,'')];
+    const code=dim?scopeStatus(rs):cell.status,caption=dim?villageReport.labels[code]:coverageStatusLabel(cell),b=element('button',caption);b.type='button';b.title='收录：'+({complete:'齐全',core_complete:'已知场次核心齐全，目录待核',partial:'有缺项',missing:'缺档',unknown:'待核定',conflict:'冲突'}[cell.dataStatus]||caption)+'；核验：'+({verified:'通过',contest_verified:'已知场次原表核验通过',partial:'部分通过',unverified:'待核验',conflict:'冲突',provisional:'待完整核验'}[cell.verificationStatus]||caption);if(cell.directoryUnknown)b.title=cell.reason;b.dataset.coverageStatus=code;
+    if(rs.length)b.title+='；村里资料：'+villageReport.labels[scopeStatus(rs)];
     if(dim)b.title=dimension.selectedOptions[0].textContent+' · '+caption;
     if(cell.byRecords){const missing=cell.byRecords.filter(r=>r.tickets==='pending').length;b.dataset.byMissingCount=String(missing);if(missing){b.title+='；'+missing+'场候选人票表待补';b.setAttribute('data-by-has-missing','true')}}b.setAttribute('aria-label',countyLabel(county,y)+' '+yearLabel(y)+' '+caption);b.onclick=()=>{
      host.querySelector('[aria-current]')?.removeAttribute('aria-current');b.setAttribute('aria-current','true');
