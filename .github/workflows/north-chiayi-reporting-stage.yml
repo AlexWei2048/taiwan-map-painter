@@ -1,0 +1,73 @@
+name: Stage reviewed north Chiayi reporting data
+on:
+  push:
+    branches: ['chat/20261214-north-chiayi-reporting-stage']
+    paths: ['.github/workflows/north-chiayi-reporting-stage.yml']
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: north-chiayi-reporting-stage
+  cancel-in-progress: false
+jobs:
+  stage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/download-artifact@v4
+        with:
+          name: north-chiayi-reporting-replay
+          run-id: 49228971863
+          github-token: ${{ github.token }}
+          path: /tmp/reviewed-917
+      - run: python -m pip install xlrd==2.0.2
+      - name: Stage fixed reviewed data and check audited controls
+        run: |
+          python scripts/stage_north_chiayi_reporting_units.py /tmp/reviewed-917
+          node scripts/audit_village_elections.cjs
+          node --test tests/council-reporting-extension.test.cjs tests/village-evaluation.test.cjs tests/village-election-core.test.cjs
+          git add -f assets/village-precincts/2026-council-reporting-extension-917.json assets/village-precincts/2026-council-reporting-10005-*.json assets/village-precincts/2026-council-reporting-10010-*.json assets/village-precincts/2026-council-reporting-10017-*.json assets/village-precincts/2026-council-reporting-10018-*.json sources/villages/2026-council-reporting-control-917.json sources/villages/2026-council-reporting-held-917.json sources/villages/research-ledger.json reports/village-completeness.json reports/village-completeness.md reports/village-evaluation.json reports/village-backfill-queue.json reports/village-by-election-queue.json
+          git diff --cached --check
+          git diff --cached --binary > /tmp/stage.patch
+      - uses: actions/upload-artifact@v4
+        with:
+          name: reviewed-stage-patch
+          path: /tmp/stage.patch
+          if-no-files-found: error
+  commit-stage:
+    needs: stage
+    permissions:
+      contents: write
+      actions: read
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+      - uses: actions/download-artifact@v4
+        with:
+          name: reviewed-stage-patch
+          path: /tmp/stage
+      - name: Commit reviewed patch to exact candidate branch only
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF_NAME" = chat/20261214-north-chiayi-reporting-stage
+          test "$(git ls-remote origin "refs/heads/$GITHUB_REF_NAME" | cut -f1)" = "$GITHUB_SHA"
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = 0d95edd83047a4998d5fd401f8c6cf4339037c4e
+          git apply --index /tmp/stage/stage.patch
+          git diff --cached --name-only
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Stage independently verified 370 reporting groups and regenerated village audits'
+          git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"
