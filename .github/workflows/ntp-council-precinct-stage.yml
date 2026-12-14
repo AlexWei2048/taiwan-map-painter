@@ -9,7 +9,7 @@ permissions:
   actions: read
 jobs:
   stage:
-    if: github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'chat/20261214-ntp-council-stage'
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'chat/20261214-ntp-council-stage' && github.event.pull_request.head.sha == '1b9f92deeea48b7631fb4274d0e7db4027f785b3'
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
