@@ -4655,7 +4655,7 @@ test('Governor 1994 uses shared map, single legal seat, overview and archive cut
  await page.locator('#historyOffice').selectOption('governor');
  await page.waitForFunction(()=>window.History2022View?.routeReady({office:'governor',year:1994}),{},{timeout:30000});
  assert.equal(await page.locator('#historyYear').inputValue(),'1994');
- assert.equal(await page.locator('#historyNatureBox').isVisible(),false);
+ assert.equal(await page.locator('#historyNatureBox').isVisible(),true);assert.equal(await page.locator('#historyNature').isDisabled(),true);assert.equal(await page.locator('#historyNature').inputValue(),'regular');
  assert.equal(await page.evaluate(()=>History2022View.items().length),21);
  assert.equal(await page.evaluate(()=>History2022View.snapshot().contests.length),1);
  assert.match(await page.locator('#scopeTitle').textContent(),/台湾省长.* · 台湾省 · /);
