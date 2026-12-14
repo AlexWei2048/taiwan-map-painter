@@ -1,0 +1,55 @@
+name: Stage verified 2026 precinct batch
+on:
+  pull_request:
+    paths:
+      - 'scripts/stage_2026_precinct_batch.py'
+      - '.github/workflows/precinct-batch-stage.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  stage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Fetch fixed accepted artifacts
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p artifacts/precinct-stage-input artifacts/precinct-stage
+          curl -fsSL --retry 3 -H "Authorization: Bearer $GH_TOKEN" -H 'Accept: application/vnd.github+json' https://api.github.com/repos/AlexWei2048/taiwan-map-painter/actions/artifacts/16712430294/zip -o artifacts/precinct-stage-input/changhua.zip
+          curl -fsSL --retry 3 -H "Authorization: Bearer $GH_TOKEN" -H 'Accept: application/vnd.github+json' https://api.github.com/repos/AlexWei2048/taiwan-map-painter/actions/artifacts/16712221851/zip -o artifacts/precinct-stage-input/mayor.zip
+      - name: Stage accepted data and run independent offline audit
+        run: |
+          python scripts/stage_2026_precinct_batch.py artifacts/precinct-stage-input/changhua.zip artifacts/precinct-stage-input/mayor.zip
+          node scripts/audit_village_elections.cjs
+          python - <<'PY'
+          import hashlib,json, pathlib,subprocess,tarfile
+          root=pathlib.Path('.')
+          out=root/'artifacts/precinct-stage'
+          tracked=set(subprocess.check_output(['git','diff','--name-only'],text=True).splitlines())
+          expected={'assets/village-precincts/2026-council-intake.json',*(f'assets/village-precincts/2026-council-{b}.json' for b in ('regional','plains','mountain')),'reports/village-completeness.json','reports/village-completeness.md','reports/village-evaluation.json','reports/village-backfill-queue.json','reports/village-by-election-queue.json'}
+          assert tracked<=expected,(tracked-expected)
+          added={'assets/village-precincts/2026-mayor-five-city-intake.json','assets/village-precincts/2026-mayor-five-city-regional.json'}
+          changes=sorted(tracked|added)
+          a=json.loads((root/'reports/village-completeness.json').read_text())
+          assert not a['errors']
+          assert a['councilPrecinctIntake']['voteCells']==168289
+          assert a['mayorPrecinctIntake']['voteCells']==36335
+          manifest={'state':'isolated_candidate_staged_not_published','baselineMain':'45cc1b825c298e40649c4dead1d0473e5d9d07f0','acceptedVoteCells':58563,'acceptedStationBallotRows':12162,'files':{f:hashlib.sha256((root/f).read_bytes()).hexdigest() for f in changes},'sourceArtifacts':[16712430294,16712221851],'productionWrites':0}
+          (out/'stage-manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n')
+          with tarfile.open(out/'stage-files.tar.gz','w:gz') as tar:
+              for f in changes:tar.add(root/f,arcname=f)
+          print(json.dumps(manifest,ensure_ascii=False))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: precinct-stage-verified-files
+          path: artifacts/precinct-stage/
+          if-no-files-found: error
