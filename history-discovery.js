@@ -328,7 +328,7 @@ heading(host,'历史参选及政党记录');const wrap=el('div',undefined,'disco
 function page(){for(const r of rows.slice(shown,shown+40)){
  const routes=searchResultRoutes(r),card=el('article',undefined,'search-result-card');
  const top=el('div',undefined,'search-result-top'),title=el('strong',norm(String(r.name||'姓名待核').replaceAll('乾','\uE000')).replaceAll('\uE000','乾')),year=el('span',r.nature==='by-election'?r.date:r.office==='council'&&[1989,1990].includes(r.year)?String(r.year):label(r.routeYear,r.office),'search-result-year');top.append(title,year);
- const party=el('div',(r.listedParty?'表列政党：':'')+norm(r.party||'政党待核'),'search-result-party'),location=r.national?'所有县市汇总':[displayCounty(r.county||''),r.district&&nk(r.district)!==nk(r.county)?r.district:''].filter(Boolean).join(' · ');
+ const party=el('div',(r.listedParty?'表列政党：':'')+norm(r.party||'政党待核'),'search-result-party'),location=r.national?'所有县市汇总':[displayCounty(r.county||''),r.district&&nk(r.district)!==nk(r.county)?norm(r.district):''].filter(Boolean).join(' · ');
  const meta=el('p',[searchOffices[r.office]+(r.nature==='by-election'?'补选':''),location,norm(r.sourceStatus||'')].filter(Boolean).join(' · '),'search-result-meta');
  const stat=el('div',undefined,'search-result-stat');stat.append(el('strong',r.listCandidate?'名单候选人':fmt(r.votes)+'票'),el('span',r.listCandidate?'无个人得票':pct(r.share)));
  const statusLabel=r.ballot==='party'&&!r.listCandidate?'政党票':r.elected===true?'当选':r.elected===false?'未当选':'当选待核';
