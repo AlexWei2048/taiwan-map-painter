@@ -635,10 +635,10 @@ test('Electoral districts display their own numbers without numeric lookup entri
  const el=(tag,attrs)=>({tag,attrs:attrs||{},style:{},children:[],setAttribute(key,v){this.attrs[key]=v},append(...items){this.children.push(...items)}});
  const $=()=>null;
  const logic=new Function('state','data','featureElectorate','shownLabel','regionContains','leaderOverlap',
-  'contentArea','sceneSpec','legendBox','svgEl','paint','$','identityPanelsActive','view','leaderFrames','historicalCombinedMap','isNationwide',
+  'contentArea','sceneSpec','legendBox','svgEl','paint','$','identityPanelsActive','view','leaderFrames','historicalCombinedMap','isNationwide','boundaryOffice',
   src+';return {labelLayout,drawLabels,mapNumberDisplayName,getRows:()=>mapNumberRows,resetRows:()=>{mapNumberRows=[]}}')(
   state,data,()=> 'regional',f=>f.name,()=>true,(a,b)=>a[0]<b[2]&&a[2]>b[0]&&a[1]<b[3]&&a[3]>b[1],
-  ()=>({left:0,right:1200,top:0,bottom:700}),()=>({width:1200,height:900}),()=>({}),el,()=>{},$,()=>false,{},()=>[],()=>false,()=>false);
+  ()=>({left:0,right:1200,top:0,bottom:700}),()=>({width:1200,height:900}),()=>({}),el,()=>{},$,()=>false,{},()=>[],()=>false,()=>false,()=>state.level);
  const fifth={id:'c5',name:'第5选区',number:5,county:'台北市',box:[0,0,100,100],center:[50,50]};
  const eighth={id:'c8',name:'第8选区',number:'第8選舉區',county:'台北市',box:[120,0,220,100],center:[170,50]};
  const g={children:[],replaceChildren(){this.children=[]},append(node){this.children.push(node)}};
@@ -682,9 +682,9 @@ test('Export recovers every label omitted by collision-free main map placement, 
  const svgEl=(tag,attrs)=>({tag,attrs:attrs||{},style:{},textContent:'',children:[],setAttribute(k,v){this.attrs[k]=v},append(...x){this.children.push(...x)},replaceChildren(){this.children=[]}});
  const overlap=(a,b)=>a[0]<b[2]&&a[2]>b[0]&&a[1]<b[3]&&a[3]>b[1];
  const logic=new Function('state','data','featureElectorate','shownLabel','regionContains','leaderOverlap',
-  'contentArea','sceneSpec','legendBox','svgEl','paint','$','identityPanelsActive','view','leaderFrames',src+';return {labelLayout,drawLabels}')(
+  'contentArea','sceneSpec','legendBox','svgEl','paint','$','identityPanelsActive','view','leaderFrames','boundaryOffice',src+';return {labelLayout,drawLabels}')(
    state,{counties:[]},()=> 'regional',f=>f.name,()=>true,overlap,
-   ()=>({left:0,right:1200,top:0,bottom:800}),()=>({height:950}),()=>({}),svgEl,()=>{},()=>null,()=>false,{},()=>[]);
+   ()=>({left:0,right:1200,top:0,bottom:800}),()=>({height:950}),()=>({}),svgEl,()=>{},()=>null,()=>false,{},()=>[],()=>state.level);
  const items=[
   {id:'named',name:'凤山区',county:'高雄市',box:[100,100,180,180],center:[140,140]},
   {id:'small',name:'前金区',county:'高雄市',box:[200,100,226,128],center:[213,114]},
@@ -729,14 +729,14 @@ test('Automatic export detail maps show each possible label without overlaps and
   Math.max(...items.map(f=>f.box[2])),Math.max(...items.map(f=>f.box[3]))
  ];
  const maker=new Function('state','svgEl','bounds','transformOf','fillColor','mapAdaptiveLabel',
-  'featureElectorate','districtMapNumber','wrapExportText','exportNumberRows',code+
+  'featureElectorate','districtMapNumber','wrapExportText','exportNumberRows','mapFeatureLabel',code+
   ';return {appendExportDetailInsets,exportLabelCoverage}');
  const supported=maker(state,svgEl,bounds,t=>'translate('+t.tx+' '+t.ty+') scale('+t.scale+')',
   ()=>'#a0c5b0',(f,t,value,font,used)=>{
    if(f.id==='no-room')return null;
    const x=(f.box[0]+f.box[2])/2*t.scale+t.tx,y=(f.box[1]+f.box[3])/2*t.scale+t.ty;
    return{x,y,font,rect:[x-12,y-12,x+12,y+12]};
-  },()=>'regional',f=>String(f.number||''),value=>[String(value)],[]);
+  },()=>'regional',f=>String(f.number||''),value=>[String(value)],[],f=>String(f.number||f.name));
  const features=[
   {id:'a',county:'高雄市',name:'第1选区',number:1,box:[0,0,10,10],d:'M0,0H10V10H0Z'},
   {id:'no-room',county:'高雄市',name:'第2选区',number:2,box:[20,0,30,10],d:'M20,0H30V10H20Z'}
