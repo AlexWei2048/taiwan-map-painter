@@ -1,21 +1,29 @@
 {
   "schemaVersion": 1,
-  "release": "release/20261214-backlog-xindian-partial",
-  "base": "ffebfdbc38eeef2a9b026649cc6994aa2fa7c8cf",
-  "stagedCandidate": "61e572dcf0823d1200710d407ab0954b52e75ee2",
+  "release": "release/20261214-unified-backlog-integration",
+  "base": "6aa3721b1a45e7d45d158209da61dbaecfba098b",
+  "stagedCandidate": "c72b0d360476d34ce0a4b0f79c75c517938a29ad",
   "acceptedCandidates": [
     {
-      "pr": 943,
-      "head": "2712034f9b6eed2ccd16f6a437d55727e3c67db1"
+      "pr": 945,
+      "head": "298f2528e9485120f614cca7e002af6fb3469dfb",
+      "state": "candidate integrated, scoped village contracts 4/4; full native and browser checks pending"
     },
     {
-      "pr": 941,
-      "head": "965903fc7a3615eda52e394270f037e1f3fea774",
-      "state": "previously reviewed partial evidence, no complete tickets or turnout claim"
+      "pr": 946,
+      "head": "cc2d3ffbaa81ea48896e915a73bd67ee0317c141",
+      "state": "candidate integrated, eight elections reconciled; full native and browser checks pending"
     }
+  ],
+  "archiveCandidateHeads": [
+    "fbc7e550dc4900488faa170b7e8f2fdb3ef1b828",
+    "e487f63567afeae5d4e60cbb6628d5a92bb40c22",
+    "793f8a11c16b8b68818ae30daea74aea758e252f",
+    "3f7c806bcae2f5e1653ca4fa731e171209fb61bb",
+    "32a36c8598a65c835860a7ac30cfc44cda3c67ac"
   ],
   "applyTainanGenderCorrection": false,
   "applyCouncilZeroQuotaGroups": false,
-  "purpose": "Regenerate all derived reports from reviewed #944 inputs; resolve stale by-election audit; preserve unresolved Xindian ticket and turnout gaps.",
+  "purpose": "Archive prior research evidence, retain blocked #599 preflight and #562 evidence correction; integrate two UI candidates. Rebuild four independent queues; no newly accepted production votes, fields, mappings, or boundaries. Full release CI and live verification mandatory.",
   "preparationRevision": 1
 }
