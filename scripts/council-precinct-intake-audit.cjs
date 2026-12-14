@@ -11,7 +11,7 @@ function audit(read){
  assert.equal(report.held.contestId,'council:66000:04');assert.equal(report.held.voteCells,1440);assert.equal(report.held.stationRows,160);
  assert.equal(report.newVillageVoteCells,0);assert.equal(report.newVillageMappings,0);assert.equal(report.newExactBoundaries,0);
  const codes=new Set(report.counties.map(c=>c.code));
- assert.deepEqual([...codes].sort(),['63000','66000','67000','68000']);
+ assert.deepEqual([...codes].sort(),['63000','64000','66000','67000','68000']);
  const contests=new Map(history.contests.filter(c=>c.election_id==='2026-council'&&codes.has(c.contest_id.split(':')[1])&&c.contest_id!==report.held.contestId).map(c=>[c.contest_id,c]));
  const roster=new Map();
  for(const c of history.candidacies)if(contests.has(c.contest_id)){
@@ -74,7 +74,7 @@ function audit(read){
   assert.equal(layer.stations.length,f.stationRows);assert.equal(n,f.voteCells);
   stationRows+=f.stationRows;voteCells+=n;
  }
- assert.equal(expectedStations.size,0);assert.equal(seenUnits.size,2206);
+ assert.equal(expectedStations.size,0);assert.equal(seenUnits.size,3099);
  for(const [id,u] of units){
   for(const k of FIELDS)assert.equal(unitStats.get(id+'\0'+k),u.statistics[k],id);
   for(const [cid,n] of u.votes)assert.equal(unitVotes.get(id+'\0'+cid),n,id);
@@ -83,11 +83,11 @@ function audit(read){
   for(const k of FIELDS)assert.equal(contestStats.get(cid+'\0'+k),c[k],cid);
   for(const candidate of roster.get(cid).values())assert.equal(contestVotes.get(cid+'\0'+candidate.candidate_id),candidate.votes,cid);
  }
- assert.equal(contests.size,51);assert.equal(groups.size,12);
+ assert.equal(contests.size,66);assert.equal(groups.size,15);
  for(const county of report.counties)for(const [ballot,counts] of Object.entries(county.ballots)){
   const g=groups.get(county.code+':'+ballot);assert.equal(g.stationRows,counts.stationRows);assert.equal(g.voteCells,counts.voteCells);
  }
- assert.equal(stationRows,20276);assert.equal(voteCells,116408);
+ assert.equal(stationRows,26543);assert.equal(voteCells,146061);
  assert.equal(report.totals.stationRows,stationRows);assert.equal(report.totals.voteCells,voteCells);
  return {file:reportFile,stationRows,voteCells,regionalUnitsChecked:seenUnits.size,heldStationRows:160,heldVoteCells:1440,
   groups:Object.fromEntries([...groups].map(([k,g])=>[k,{...g,contests:[...g.contests],coverage:k==='66000:regional'?'partial_district_4_held':'all_contests_in_county_ballot'}]))};
