@@ -2903,7 +2903,7 @@
       "id": "village-printed-reporting:2026-council:scope-difference-reconciliation-828",
       "owner": "主 Chat",
       "branch": "chat/20261214-reporting-scope-reconciliation",
-      "state": "candidate_staged_pending_specialized_tests_and_release",
+      "state": "original_scope_reconciled_staged_pending_release_ci",
       "baselineMain": "78c81dac032e9ca11d89b8e4930c516eb1d23344",
       "researchPRs": [
         828,
@@ -2924,12 +2924,17 @@
         "stagedPrintedStatisticsFields": 32
       },
       "remaining": [
-        "专项测试及统一生成报告",
-        "旧部分统计与原隔离证据保留，不计为重复数据",
-        "法定范围和独立来源核验",
-        "统一发布与线上核验"
+        "统一发布与线上核验",
+        "原有两套统计与隔离档案永久保留",
+        "法定范围、当届准确边界及独立来源核验"
       ],
-      "previousState": "candidate_prepared_pending_specialized_import"
+      "previousState": "candidate_staged_pending_specialized_tests_and_release",
+      "candidatePR": 922,
+      "candidateHead": "dd14e3dc6d402b07b17ac53b92abfe351720b0d9",
+      "specializedRun": 49236917322,
+      "candidateArtifact": 16727526574,
+      "candidateArtifactSha256": "33f54dbb86c0e41dfb81e6f7f67275e080ac102c997165450b0d23fffe1b47ea",
+      "releaseBranch": "release/20261214-reporting-scope-resolution"
     }
   ]
 }
