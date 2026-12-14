@@ -68,7 +68,7 @@ async function boundaryOverlay({office,year,ballot,county='',town=''}){
  const preferred=[...datasets].sort((a,b)=>Number(b.ballot===ballot)-Number(a.ballot===ballot));
  const entries=new Map();for(const d of preferred)for(const entry of d.counties)if((!county||entry.name===county)&&!entries.has(entry.code))entries.set(entry.code,entry);
  if(!entries.size)return {features:[],status:'unavailable',notes:[]};
- const registry=await json('assets/village-geography.json?v=20261212-stations4'),features=[],notes=new Set(),missing=[];
+ const registry=await json('assets/village-geography.json?v=20261214-fushan-split1'),features=[],notes=new Set(),missing=[];
  for(const entry of entries.values()){
   try{
    const source=await shard(entry),plan=C.geometrySelection(registry,source.electionDate,source.countyCode);
@@ -84,7 +84,7 @@ async function boundaryOverlay({office,year,ballot,county='',town=''}){
 async function load(){const run=++request;pending=true;error='';draw();try{
  await getManifest();if(run!==request)return;const d=dataset();if(!d){loaded=null;pending=false;draw();return}
  const entries=d.counties.filter(c=>!context.county||c.name===context.county);if(!entries.length){loaded=null;pending=false;draw();return}const shards=await Promise.all(entries.map(shard));
- const registry=await json('assets/village-geography.json?v=20261212-stations4');
+ const registry=await json('assets/village-geography.json?v=20261214-fushan-split1');
  const candidates=new Map(shards.flatMap(s=>s.candidates.map(c=>[c.id,c]))),units=shards.flatMap(s=>s.units),matches=new Map(),geometryByCounty=new Map(),countyGeometry=new Map();
  // Dates come from the original county shard, not the election-year dropdown.
  // Group identical file lists to avoid repeatedly fetching national reference shards.

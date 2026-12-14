@@ -2672,7 +2672,7 @@
       "owner": "主 Chat",
       "branch": "chat/20261214-reporting-units-stage",
       "claimedAt": "2026-12-14",
-      "state": "original_replay_passed_staged_pending_release_ci",
+      "state": "merged_deployed_live_verified",
       "baselineMain": "43d2de0f4c3e6714f76fb08f20e9268967f8c26d",
       "researchPRs": [
         828,
@@ -2694,11 +2694,96 @@
         "exactBoundaryIncrement": 0
       },
       "remaining": [
-        "正式发布及线上核验",
         "独立主要来源核验",
         "法定分票种村里映射",
         "8组旧部分统计差异及44组既有冲突",
         "完整村里票表及当届准确边界"
+      ],
+      "previousState": "original_replay_passed_staged_pending_release_ci",
+      "publication": {
+        "pr": 913,
+        "head": "4ccd543fabc2ddaa7f389aca81fbaf1682d63d59",
+        "merge": "5959ce39ca53ea94c473b98d9382da913179f27e",
+        "releaseReadyRun": 49210540370,
+        "visualRun": 49210540374,
+        "verifyLiveRun": 49212938457,
+        "exactPublicFiles": "18/18",
+        "liveBrowser": "success",
+        "performanceRun": 49212938466
+      },
+      "candidateClosed": {
+        "pr": 912,
+        "commentId": 7687696479
+      }
+    },
+    {
+      "id": "village-printed-reporting:2026-council:kaohsiung",
+      "owner": "主 Chat",
+      "branch": "chat/20261214-kaohsiung-reporting-stage",
+      "claimedAt": "2026-12-14",
+      "state": "original_replay_passed_staged_pending_release_ci",
+      "baselineMain": "43d2de0f4c3e6714f76fb08f20e9268967f8c26d",
+      "dependencyReleasePR": 913,
+      "dependencyReleaseHead": "4ccd543fabc2ddaa7f389aca81fbaf1682d63d59",
+      "researchPRs": [
+        829
+      ],
+      "candidatePR": 914,
+      "candidateArtifact": 16716337759,
+      "replayRun": 49210665670,
+      "evidence": "assets/village-precincts/2026-council-reporting-intake.json",
+      "results": {
+        "printedReportingUnits": 589,
+        "printedStatisticsFields": 2356,
+        "noPriorPartialGroups": 190,
+        "samePriorPartialGroups": 399,
+        "heldGroups": 0,
+        "newVillageVoteCells": 0,
+        "newVillageMappings": 0,
+        "exactBoundaryIncrement": 0
+      },
+      "remaining": [
+        "统一审计、全量正式CI及线上核验",
+        "其他主要来源独立核验",
+        "法定分票种村里映射、准确边界",
+        "221组尚未接入原印范围含左营0635异文"
+      ],
+      "previousState": "original_replay_passed_staged_pending_release_ci",
+      "releasePreparationBase": "5959ce39ca53ea94c473b98d9382da913179f27e",
+      "stageHead": "2862ea4fad4bab78b799bab9b5af5adc19abaac8",
+      "stageRun": 49211630728,
+      "releaseBranch": "release/20261214-kaohsiung-fushan"
+    },
+    {
+      "id": "village-geography:2026-07-01:64000:zuoying-fushan-split",
+      "owner": "主 Chat",
+      "branch": "release/20261214-kaohsiung-fushan",
+      "claimedAt": "2026-12-14",
+      "state": "original_replay_passed_staged_pending_release_ci",
+      "baselineMain": "5959ce39ca53ea94c473b98d9382da913179f27e",
+      "scope": "高雄左营福山里2026-07-01分里法定事件，四里名称更正及历史对比提示",
+      "researchPR": 889,
+      "sourceCommit": "05d75c5fcd225ccbc9a9238dbdfda2879ae57f15",
+      "candidatePR": 915,
+      "candidateHead": "6c1482688c1ab05cb2b4b22a7056ee56c3d5ded3",
+      "replayRun": 49211363678,
+      "evidence": "reports/research-handoffs/20261214-fushan-geography-acceptance.json",
+      "relatedTaskIds": [
+        "village:2024-president-regional:64000:64000030",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:左營區",
+        "village:2026-council-regional:64000:source:2026-mayor:64000:左營區"
+      ],
+      "results": {
+        "newAdministrativeEvents": 1,
+        "existingUnitsVerified": 9,
+        "newVoteCells": 0,
+        "newLegalMappings": 0,
+        "exactBoundaryIncrement": 0
+      },
+      "remaining": [
+        "统一审计、正式CI及线上核验",
+        "当届准确边界及跨年同一性",
+        "其他邻级关系未验收"
       ]
     }
   ]

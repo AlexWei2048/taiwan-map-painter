@@ -179,8 +179,8 @@ function publish(read,save,report,tasks,recorded,summary){
   task.reportingUnitsFile=g.file;task.reportingUnitRows=g.rows;task.reportingStatisticsFields=g.statisticsFields;
  }
  report.councilPrintedReportingUnits=printed;
- summary.push('','## 2026三县市少数民族议员原印统计单元','',
-  '原印统计组 '+printed.rows+'，四项统计 '+printed.statisticsFields+'；其中原无部分统计 '+printed.noPriorPartial+' 组，旧部分统计同值 '+printed.samePriorPartial+' 组。保留 '+printed.heldRows+' 组旧值差异及44组此前冲突；不分配村里，不改变票数、正式映射及当届准确边界。','',
+ summary.push('','## 2026四县市少数民族议员原印统计单元','',
+  '原印统计组 '+printed.rows+'，四项统计 '+printed.statisticsFields+'；其中原无部分统计 '+printed.noPriorPartial+' 组，旧部分统计同值 '+printed.samePriorPartial+' 组。保留 '+printed.heldRows+' 组旧值差异及44组此前冲突；另有高雄221组原印范围尚未接入（并非均为冲突）；不分配村里，不改变票数、正式映射及当届准确边界。','',
   '[原印统计验收清单](../'+printed.file+')');
  summary.push('','## 2026五市市长逐所原始票表','',
  '逐所候选票格 '+mayorIntake.voteCells+'，所别记录 '+mayorIntake.stationRows+'；既有村里和区市合计保持不变，台北0929原始异文及既有裁定双存。','',

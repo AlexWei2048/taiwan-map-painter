@@ -1,27 +1,28 @@
 {
   "schemaVersion": 1,
-  "release": "release/20261213-yunlin-jian-geography",
-  "base": "3daacf625656d39e0281b376e146282f3d6da8e6",
-  "stagedCandidate": "0e838b1921aca2aab1f265333153534848557ce3",
+  "release": "release/20261214-kaohsiung-fushan",
+  "base": "5959ce39ca53ea94c473b98d9382da913179f27e",
+  "stagedCandidate": "2862ea4fad4bab78b799bab9b5af5adc19abaac8",
   "acceptedCandidates": [
     {
-      "pr": 893,
-      "head": "3bf620ba8adf7ed55bf7bbe6e0e0aeae3a6dc468",
-      "state": "field_level_reviewed_pending_specialized_tests_and_unified_audit",
+      "pr": 914,
+      "head": "807e5c9914f69da25e44a20b0dd08237ba393c40",
+      "stageHead": "2862ea4fad4bab78b799bab9b5af5adc19abaac8",
+      "state": "independent_replay_and_candidate_stage_passed",
       "researchPRs": [
-        885
+        829
       ]
     },
     {
-      "pr": 894,
-      "head": "fdb1fdb53cbe20aecf146ea61bca71a101da96f0",
-      "state": "official_text_and_statistical_rows_reviewed_pending_specialized_tests_and_unified_audit",
+      "pr": 915,
+      "head": "6c1482688c1ab05cb2b4b22a7056ee56c3d5ded3",
+      "state": "official_documents_and_existing_rows_replayed",
       "researchPRs": [
-        882
+        889
       ]
     }
   ],
   "applyTainanGenderCorrection": false,
-  "purpose": "统一整合云林两所三票种六条辖邻证据和花莲吉安乡2025年北昌分村行政事件；逐项追加两条台账、不改既有票数或地图精确边界，原件字节与原图未独立复验；专项Node及全量正式门槛必须通过。",
+  "purpose": "统一高雄589原印统计组与福山分里历史行政事件，重新生成四队列审计，不改已有票格、映射、精确边界；保留旧冲突与排除项。",
   "preparationRevision": 1
 }
