@@ -179,7 +179,7 @@ function badge(g,p,x,y,size){const logo=partyLogo(p);if(logo&&typeof appendCircu
 function geographicFeatures(town=false,county=ctx.county){return earlyGeographicFeatures(town?geo?.towns:geo?.counties,ctx.rows,{office:ctx.office,county,normalize:n});}
 function insetFramesFor(fs){return earlyMapFrames(fs,typeof insetDefinitions==='function'?insetDefinitions():[],ctx.county,n);}
 function appendEarlyFrames(group,frames){
- for(const q of frames){const b=q.box,g=svg('g',{'data-inset':q.name,'pointer-events':'none'});g.append(q.d?svg('path',{d:q.d,fill:'none',stroke:'#a3b5a8','stroke-width':'.75','vector-effect':'non-scaling-stroke'}):svg('rect',{x:b[0],y:b[1],width:b[2]-b[0],height:b[3]-b[1],rx:1,fill:'none',stroke:'#a3b5a8','stroke-width':'.75','vector-effect':'non-scaling-stroke'}));group.append(g);}
+ for(const q of frames){const b=q.box,g=svg('g',{'data-inset':q.name,'pointer-events':'none'});g.append(q.d?svg('path',{d:q.d,...INSET_FRAME_STYLE}):svg('rect',{x:b[0],y:b[1],width:b[2]-b[0],height:b[3]-b[1],rx:0,...INSET_FRAME_STYLE}));group.append(g);}
 }
 // Use the existing county callout solver and the same typography in every
 // early full-size map. Draw leaders in a separate layer behind place names.
@@ -371,7 +371,7 @@ function draw1989Combined(){
   const title=svg('g',{'data-1989-panel-title':ballot,'pointer-events':'none','aria-label':ballots[ballot]+'地图'});title.append(svg('text',{x:x+w/2,y:y+16,'text-anchor':'middle','font-size':14,'font-weight':700,fill:'#294a3a'},ballots[ballot]),svg('text',{x:x+w/2,y:y+29,'text-anchor':'middle','font-size':10,fill:'#52675a'},'已收录 '+root.HistoryCore.panelScopeCount(rows,{level:'county',electorate:ballot,normalize:n,splitJoint:true})+' 个县市'));group.append(title);
   const area={left:x+8,right:x+w-8,top:y+head,bottom:y+h-12},scale=Math.min((w-pad*2)/(b[2]-b[0]),(h-head-18)/(b[3]-b[1])),tx=x+w/2-(b[0]+b[2])*scale/2,ty=(area.top+area.bottom)/2-(b[1]+b[3])*scale/2,t={scale,tx,ty,area,labelLeft:area.left,labelRight:area.right},transform='translate('+tx+' '+ty+') scale('+scale+')';
   const shapes=svg('g',{transform}),labels=svg('g',{'pointer-events':'none'});group.append(shapes,labels);
-  for(const q of frames){const z=q.box;shapes.append(q.d?svg('path',{d:q.d,fill:'none',stroke:'#a3b5a8','stroke-width':'.8','vector-effect':'non-scaling-stroke'}):svg('rect',{x:z[0],y:z[1],width:z[2]-z[0],height:z[3]-z[1],rx:1,fill:'none',stroke:'#a3b5a8','stroke-width':'.8','vector-effect':'non-scaling-stroke'}))}
+  for(const q of frames){const z=q.box;shapes.append(q.d?svg('path',{d:q.d,...INSET_FRAME_STYLE}):svg('rect',{x:z[0],y:z[1],width:z[2]-z[0],height:z[3]-z[1],rx:0,...INSET_FRAME_STYLE}))}
   for(const f of fs){const county=n(f.county||f.name),fr=rows.filter(r=>matchingCounty(r,county)),v=main?null:partyVoteLead(fr),leaders=main?groupData(fr).leaders:(v?.leaders||[]);
    const status=earlyMapStatus(fr,leaders.length>0&&leaders.every(p=>p!=='政党待核')),fill=status!=='result'?EARLY_MAP_STATES[status].color:leaders.length>1&&typeof localTiePatternFill==='function'?localTiePatternFill(defs,leaders.map(p=>({id:p,color:partyColorOf(p)})),3/scale):partyColorOf(leaders[0]);
    const detail=fr.length?(main?groupData(fr).o.parties.map(p=>p.party+' '+p.listed+'席').join('、'):(v?v.leaders.join('、')+' · '+fmt(v.votes)+'票 · '+pct(v.share):'地方票数待核')):'暂无地方得票资料';
