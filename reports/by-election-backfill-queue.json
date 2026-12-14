@@ -113,11 +113,11 @@
     "sourceReviewPending": 12,
     "partialRoster": {
       "contests": 33,
-      "candidates": 96,
+      "candidates": 99,
       "knownWinners": 34,
       "completeRosters": 11
     },
-    "partialTurnoutContests": 15,
+    "partialTurnoutContests": 16,
     "electorateConflictContests": 1,
     "partialTownVoteRecords": 12,
     "citywideSummaries": {
@@ -298,11 +298,11 @@
       "sourceReviewPending": 8,
       "partialRoster": {
         "contests": 16,
-        "candidates": 31,
+        "candidates": 34,
         "knownWinners": 13,
         "completeRosters": 5
       },
-      "partialTurnoutContests": 8,
+      "partialTurnoutContests": 9,
       "citywideSummaries": {
         "complete": 0,
         "partial": 0
@@ -1187,19 +1187,27 @@
       "missingCount": null,
       "source": "https://aa.archives.gov.tw/ELK/AllOwnFileResult?DisplayNumber=20&PageNow=1&fullpath=A315810000M%2F0082%2FV2-02-07-00%2F17",
       "research": {
-        "checkedAt": "2026-12-08",
+        "checkedAt": "2026-12-14",
         "state": "unresolved",
         "researchPRs": [
-          443
+          443,
+          660
         ],
         "checkedSources": [
           {
             "url": "https://www.xindian.ntpc.gov.tw/home.jsp?id=d127e0ce0f4f407b",
             "locator": "2026-12-08验收交接"
+          },
+          {
+            "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199303/pb19930314_01.jpg",
+            "locator": "建國日報1993-03-14第1版固定裁切，主Chat直接目验；全页本轮未独立下载",
+            "access": "fixed_research_clips_visually_reviewed",
+            "sourceSha256": "77e286d6be8010fbb23f8d16b8e0ab37fb323222737617681a04b3d2df6d150b",
+            "evidenceReport": "sources/history-expansion/research/1993-xindian-by-election-cna-results/evidence.json"
           }
         ],
-        "decision": "投票日卢庆忠代理，两位已知候选人均非现任。完整票表与统计仍缺。",
-        "acceptance": "取得完整候选人名录、正式结果及统计后复核"
+        "decision": "投票日卢庆忠代理，两位已知候选人均非现任。完整票表与统计仍缺。 2026-12-14：#660 主Chat直接目验固定研究head 0fe76b875两幅事实栏裁切，五人票数及选举人数163494、实投82691、报道投票率50.58%与转录一致。完整原JPEG本轮未独立重取；裁切不是正式清册。候选票合计81744，差额947不认定为无效票；号次、正式推荐、后三人性别/现任、正式票表/有效无效及三源核实仍待。仅同期报道部分数据，不确认完整官方名录，不升级为district-results。",
+        "acceptance": "正式候选人清册、当选公告、有效及无效票和三源核实后再审；新闻部分值不得关闭tickets任务。"
       },
       "acceptance": "完整候选人名录、逐人票数与当选结果通过对账；随后重审下游字段；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },

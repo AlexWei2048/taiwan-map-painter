@@ -62,11 +62,11 @@
     "sourceReviewPending": 12,
     "partialRoster": {
       "contests": 33,
-      "candidates": 96,
+      "candidates": 99,
       "knownWinners": 34,
       "completeRosters": 11
     },
-    "partialTurnoutContests": 15,
+    "partialTurnoutContests": 16,
     "electorateConflictContests": 1,
     "partialTownVoteRecords": 12,
     "citywideSummaries": {
@@ -247,11 +247,11 @@
       "sourceReviewPending": 8,
       "partialRoster": {
         "contests": 16,
-        "candidates": 31,
+        "candidates": 34,
         "knownWinners": 13,
         "completeRosters": 5
       },
-      "partialTurnoutContests": 8,
+      "partialTurnoutContests": 9,
       "citywideSummaries": {
         "complete": 0,
         "partial": 0
@@ -6047,7 +6047,7 @@
       "source": "https://aa.archives.gov.tw/ELK/AllOwnFileResult?DisplayNumber=20&PageNow=1&fullpath=A315810000M%2F0082%2FV2-02-07-00%2F17",
       "catalogSourceType": "supplemental-official-return",
       "resultSource": null,
-      "turnoutSource": null,
+      "turnoutSource": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199303/pb19930314_01.jpg",
       "townSource": null,
       "sourceReview": "na",
       "status": "missing",
@@ -6055,12 +6055,13 @@
       "turnout": "pending",
       "town": "na",
       "partialRoster": {
-        "count": 2,
-        "expected": null,
+        "count": 5,
+        "expected": 5,
         "complete": false,
         "knownWinners": 1,
         "source": "https://aa.archives.gov.tw/ELK/AllOwnFileResult?DisplayNumber=20&PageNow=1&fullpath=A315810000M%2F0082%2FV2-02-07-00%2F17"
       },
+      "partialTurnout": true,
       "towns": 0,
       "number": {
         "checked": 0,
