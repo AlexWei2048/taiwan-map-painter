@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 2,
+  "batchId": "example-only",
+  "baseSha": "0000000000000000000000000000000000000000",
+  "owner": "eggroll",
+  "tasks": [
+    {
+      "queue": "village-regular",
+      "taskId": "REPLACE_WITH_EXISTING_ID",
+      "scope": "实际投票日/票种/当届原始统计单元/字段",
+      "state": "researching"
+    }
+  ],
+  "files": [
+    {
+      "path": "raw/source.pdf",
+      "role": "raw",
+      "sha256": "REPLACE"
+    },
+    {
+      "path": "normalized.json",
+      "role": "structured",
+      "sha256": "REPLACE"
+    },
+    {
+      "path": "candidate.json",
+      "role": "candidate",
+      "sha256": "REPLACE"
+    },
+    {
+      "path": "evidence.json",
+      "role": "evidence",
+      "sha256": "REPLACE"
+    },
+    {
+      "path": "reconciliation.json",
+      "role": "reconciliation",
+      "sha256": "REPLACE"
+    },
+    {
+      "path": "reproduce.py",
+      "role": "replay",
+      "sha256": "REPLACE"
+    },
+    {
+      "path": "remaining.json",
+      "role": "remaining",
+      "sha256": "REPLACE"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "e1",
+      "url": "https://example.invalid/",
+      "locator": "页/行/格",
+      "rawPath": "raw/source.pdf",
+      "primary": {
+        "nccu": "unchecked",
+        "taiwanvotes": "unchecked",
+        "cec": "unchecked"
+      }
+    }
+  ],
+  "checks": [
+    {
+      "id": "example",
+      "kind": "turnout",
+      "electorate": 100,
+      "cast": 80,
+      "valid": 78,
+      "invalid": 2
+    },
+    {
+      "id": "example-sum",
+      "kind": "sum",
+      "parts": [
+        38,
+        40
+      ],
+      "total": 78
+    }
+  ],
+  "candidates": [
+    {
+      "taskId": "REPLACE_WITH_EXISTING_ID",
+      "queue": "village-regular",
+      "file": "assets/REPLACE.json",
+      "pointer": "/example",
+      "expected": null,
+      "value": 78,
+      "evidenceIds": [
+        "e1"
+      ]
+    }
+  ],
+  "remaining": [
+    "示例不是研究成果，必须替换全部占位值"
+  ]
+}

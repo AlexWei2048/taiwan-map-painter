@@ -1,4 +1,5 @@
 import importlib.util
+import sys
 import pathlib
 import unittest
 from unittest.mock import patch
@@ -9,7 +10,9 @@ ROOT=pathlib.Path(__file__).resolve().parents[1]
 def load(name):
     spec=importlib.util.spec_from_file_location(name,ROOT/'scripts'/f'{name}.py')
     mod=importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(mod)
+    # Match direct script execution: sibling modules resolve from scripts/.
+    with patch.object(sys, 'path', [str(ROOT/'scripts'), *sys.path]):
+        spec.loader.exec_module(mod)
     return mod
 
 class ReleaseTests(unittest.TestCase):
