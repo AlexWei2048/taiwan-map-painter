@@ -24,7 +24,25 @@ for b in evidence['benchmarks']:
     print(b['start'][:7], {o: [k[o], n] for o, n in b['counts'].items()})
 for hint in evidence['catalogLeads']:
     assert hint['pollDate'] is None and hint['officialWinner'] is None and hint['candidateVotes'] is None
-    assert not any(hint['district'] in c['district'] and hint['term'] == c['term'] for c in main), hint['researchKey']
+    matches = [c for c in main if (c['office'], c['nature'], c['county'], c['district'], c['term']) ==
+               ('township', 'by-election', hint['county'], hint['district'], hint['term'])]
+    if hint['researchKey'] == 'research:township:tainan:liuying:term15':
+        # This catalog-only entry was adopted after the historical research snapshot.
+        assert len(matches) == 1, matches
+        adopted = matches[0]
+        assert adopted['id'] == 'by:township:2007-12-01:台南县:柳營鄉'
+        assert adopted['date'] == hint['scheduledDate'] and adopted['status'] == 'catalog-only'
+        assert adopted['catalogVerification']['officialResultPending'] is True
+        assert all(adopted[k] is None for k in ('seats', 'candidates', 'turnout', 'geometry'))
+        partial = adopted['partial_candidate_returns']
+        assert partial['rosterComplete'] is False and partial['expectedCandidates'] is None
+        assert len(partial['rows']) == 1
+        row = partial['rows'][0]
+        assert row['name'] == '吳金松' and row['reportedElected'] is True
+        assert all(row[k] is None for k in ('number', 'party', 'votes', 'elected', 'incumbent'))
+        print('Liuying: catalog and reported succession already absorbed; no official results.')
+    else:
+        assert not matches, hint['researchKey']
 r = evidence['resultReview']
 c = contest[r['contestId']]
 assert set(r['taskIds']) <= tasks
@@ -33,4 +51,4 @@ assert sum(row[3] for row in r['rows']) == c['turnout']['valid']
 assert sum(row[4] for row in r['rows']) == c['seats']
 assert c['turnout']['ballots'] == c['turnout']['valid'] + c['turnout']['invalid']
 assert all(row[5] is None or row[5] == a['party'] for row,a in zip(r['rows'],sorted(c['candidates'],key=lambda a:a['number'])))
-print('Two unregistered leads remain distinct; three original results reconciled.')
+print('Chenggong remains a research lead; three Qingshui candidates reconcile.')
