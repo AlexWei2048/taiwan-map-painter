@@ -1,0 +1,56 @@
+name: Stage verified Pingtung precinct batch
+on:
+  pull_request:
+    paths:
+      - 'scripts/stage_pingtung_precinct_batch.py'
+      - '.github/workflows/pingtung-precinct-stage.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  stage:
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'chat/20261214-pingtung-stage'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          ref: ${{ github.event.pull_request.head.sha }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Fetch fixed accepted artifact
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p artifacts/pingtung-stage-input artifacts/pingtung-stage
+          curl -fsSL --retry 3 -H "Authorization: Bearer $GH_TOKEN" -H 'Accept: application/vnd.github+json' https://api.github.com/repos/AlexWei2048/taiwan-map-painter/actions/artifacts/16738630260/zip -o artifacts/pingtung-stage-input/accepted.zip
+      - name: Stage accepted data and run independent offline audit
+        run: |
+          python scripts/stage_pingtung_precinct_batch.py artifacts/pingtung-stage-input/accepted.zip
+          node scripts/audit_village_elections.cjs
+          python - <<'PY'
+          import hashlib,json,pathlib,subprocess,tarfile
+          root=pathlib.Path('.')
+          out=root/'artifacts/pingtung-stage'
+          changed=set(subprocess.check_output(['git','diff','--name-only'],text=True).splitlines())
+          expected={'assets/village-precincts/2026-council-intake.json',*(f'assets/village-precincts/2026-council-{b}.json' for b in ('regional','plains','mountain')),'reports/village-completeness.json','reports/village-completeness.md','reports/village-evaluation.json','reports/village-backfill-queue.json','reports/village-by-election-queue.json'}
+          assert changed<=expected,(changed-expected)
+          assert {'assets/village-precincts/2026-council-intake.json',*(f'assets/village-precincts/2026-council-{b}.json' for b in ('regional','plains','mountain')),'reports/village-completeness.json','reports/village-completeness.md','reports/village-evaluation.json'}<=changed
+          a=json.loads((root/'reports/village-completeness.json').read_text())
+          assert not a['errors']
+          assert a['councilPrecinctIntake']['voteCells']==179751 and a['councilPrecinctIntake']['stationRows']==32024
+          assert a['councilPrecinctIntake']['regionalUnitsChecked']==4133
+          assert a['mayorPrecinctIntake']['voteCells']==36335
+          m={'state':'isolated_candidate_staged_not_published','baselineMain':'a6a8f572886e1294e40d779b4f78cccc66f4b680','acceptedVoteCells':11462,'acceptedStationBallotRows':2220,'files':{f:hashlib.sha256((root/f).read_bytes()).hexdigest() for f in sorted(changed)},'sourceArtifacts':[16738630260],'productionWrites':0}
+          (out/'stage-manifest.json').write_text(json.dumps(m,ensure_ascii=False,indent=2)+'\n')
+          with tarfile.open(out/'stage-files.tar.gz','w:gz') as tar:
+              for f in sorted(changed):tar.add(root/f,arcname=f)
+          print(json.dumps(m,ensure_ascii=False))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pingtung-stage-verified-files
+          path: artifacts/pingtung-stage/
+          if-no-files-found: error
