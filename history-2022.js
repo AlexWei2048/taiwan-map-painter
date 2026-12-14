@@ -1215,14 +1215,14 @@
   if(kind==='council')state.councilViewScope='all';
   if((councilTownView()||legislativeTownView()||kind!=='council'&&!(legislativeMode&&legislativeBallot==='regional'&&legislativeYear<2008))&&metric==='seats')metric='party';el('historyMetric').value=metric;currentResult=loaded?analyze():null;
  }
- function activate(){
+ function activate({deferInitialRender=false}={}){
   if(!active){savedMapScope=clone(state);lastBoundaryScope='';check2026Availability()}
   active=true;document.body.classList.add('history-mode');
   el('historyControls').hidden=false;el('mapSettings').hidden=true;
   
   el('workspacePrediction').classList.remove('active');el('workspaceFree').classList.remove('active');
-  switchMode();render();
-  if(!snapshotData)snapshot().then(success=>{if(active&&success)render()})
+  if(!deferInitialRender){switchMode();render();
+  if(!snapshotData)snapshot().then(success=>{if(active&&success)render()})}
  }
  function syncAssemblyExportLabels(forceRegular=false){const list=!forceRegular&&assemblyMode(),check=el('exportWinnerTable'),scope=el('exportCandidateScope');if(check?.nextSibling?.nodeType===3)check.nextSibling.textContent=list?'添加名单票表格':'添加候选人表格';if(scope){const label=scope.parentNode.firstChild;if(label?.nodeType===3)label.textContent=list?'名单票表格范围':'候选人范围';scope.options[0].textContent=list?'显示当前范围汇总':'仅显示当选人';scope.options[1].textContent=list?'显示全部地区明细':'显示全部候选人';}}
  function deactivate(){
@@ -2252,7 +2252,7 @@
   return active&&current.office===route.office&&current.year===expected&&snapshotData?.year===expected&&snapshotData?.elections?.some(e=>e.office===route.office)&&el('historyLoadStatus').hidden;
  }
  async function restoreRoute(route,isCurrent=()=>true){
-  if(!active)activate();
+  if(!active)activate({deferInitialRender:document.documentElement.classList.contains('atlas-boot')});
   villageLayerRequested=route.level==='village';
   if(!villageLayerRequested&&window.HistoryElectionCatalog.archiveMap(route.office,Number(route.year))&&window.SiteWorkspaceCategories?.group()!=='analysis')return window.HistoryEarlyWorkspace.open(route,isCurrent);
   window.HistoryEarlyWorkspace?.close();
