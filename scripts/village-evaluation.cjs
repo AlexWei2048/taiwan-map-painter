@@ -150,10 +150,23 @@ function publish(read,save,report,tasks,recorded,summary){
     fields:['ballot_specific_station_mapping','combined_units','village_returns','village_statistics','historical_divisions','boundary']});
   }
  }
+ // Station-grain archives are supplemental: links do not mark village returns or mapping complete.
+ const stationIntake=require('./council-precinct-intake-audit.cjs').audit(read);
+ for(const r of regular){
+  if(r.year!==2026||r.office!=='council')continue;
+  const g=stationIntake.groups[r.countyCode+':'+r.ballot];
+  if(!g)continue;
+  r.precinctFile=g.file;r.precinctStationRows=g.stationRows;r.precinctVoteCells=g.voteCells;
+  r.precinctCoverage=g.coverage;r.precinctGrain='station_ballot_not_village';
+ }
+ report.councilPrecinctIntake=stationIntake;
+ summary.push('','## 2026四市议员逐所原始票表','',
+  '逐所候选票格 '+stationIntake.voteCells+'，分票种所别记录 '+stationIntake.stationRows+'；不重复计为村里票格或新增映射。台中第4区 '+stationIntake.heldVoteCells+' 格、'+stationIntake.heldStationRows+' 所因重计版本差异暂隔离，少数民族票不分配村里。','',
+  '[逐所验收清单](../'+stationIntake.file+')');
  const index={schemaVersion:2,dimensions,labels,policy:'evidence_based',parentCoreUnchanged:true,
   summary:{regular:counts(regular),byElection:counts(special),parentChecks:sum('checks'),mappedStations:sum('stations'),
    referenceMatches:sum('matched'),combinedReferences:sum('combinedReferences'),officialCodesMissing:sum('missingCodes'),combined:sum('combined'),unresolved:sum('unresolved'),
-   noticeStations:notices.reduce((a,r)=>a+r[3],0),storedScopes:recorded.length,errors:report.errors.length},
+   noticeStations:notices.reduce((a,r)=>a+r[3],0),storedScopes:recorded.length,errors:report.errors.length,council2026PrecinctVoteCells:stationIntake.voteCells,council2026PrecinctStationRows:stationIntake.stationRows},
   regular,byElection:special};
  const link='reports/village-evaluation.json';
  report.evaluation=link;report.summary=index.summary;
