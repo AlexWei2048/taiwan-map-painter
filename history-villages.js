@@ -287,9 +287,12 @@ function islandLayout(extent,tier){
    layouts.set(county,{box:[l-pad,t-pad,r+pad,b+pad]});continue;
   }
   const canonical=typeof insetDefinitions==='function'?insetDefinitions().find(q=>q.county===county):null;
-  const frame=C.canvasInsetBox(canonical?.box||[l-5,t-5,r+5,b+5],[l,t,r,b]);
-  // Source geometry uses the canvas projection/insets already. Do not shift it again.
-  layouts.set(county,{title,x:(frame[0]+frame[2])/2,y:frame[3]+13,box:[frame[0],frame[1],frame[2],frame[3]+23]});
+  const frame=C.canvasInsetBox(canonical?.box||[l-5,t-5,r+5,b+14],[l,t,r,b],0);
+  // Keep the shared island frame and place the name inside its bottom band.
+  // Only expand the frame when the source geometry truly falls outside it.
+  frame[3]=Math.max(frame[3],b+12);
+  const exact=canonical&&frame.every((v,i)=>v===canonical.box[i]);
+  layouts.set(county,{title,x:canonical?.label?.[0]??(frame[0]+frame[2])/2,y:(b+frame[3])/2,box:frame,d:exact?canonical.d:undefined,extra:county==='金门县'&&exact?insetDefinitions().filter(q=>q.town==='乌坵乡'):[]});
  }
  return layouts;
 }
@@ -488,7 +491,7 @@ function drawMap(rs,controls){
    if(inset.shift)p.setAttribute('transform',inset.shift)}
   if(bin)p.setAttribute('data-village-band',bin.label);p.append(svg('title',{},description));p.onclick=()=>{if(tier!=='village'){chooseRange(r.unit.county,tier==='town'?r.unit.townCode:'');return}selected=r.unit.id;for(const q of paths.children)q.classList.toggle('village-selected',q.dataset.unit===selected);showDetail(detail,r);openVillageResult(r)};p.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();p.onclick()}};p.onfocus=p.onpointerenter=()=>{if(!selected)detail.textContent=description};paths.append(p);if(r.unit.id===selected){p.classList.add('village-selected');showDetail(detail,r)}}
  const frames=svg('g',{'pointer-events':'none','aria-hidden':'true'});
- for(const [county,{box:[l,t,r,b]}] of islands)frames.append(svg('rect',{'data-inset-county':county,x:l,y:t,width:r-l,height:b-t,rx:Math.min(4,(r-l)*.03),fill:'none',stroke:'#a3b5a8','stroke-width':.75,'vector-effect':'non-scaling-stroke'}));
+ for(const [county,{box:[l,t,r,b],d,extra=[]}] of islands){frames.append(d?svg('path',{d,'data-inset-county':county,...INSET_FRAME_STYLE}):svg('rect',{'data-inset-county':county,x:l,y:t,width:r-l,height:b-t,rx:0,...INSET_FRAME_STYLE}));for(const q of extra){const [x,y,x2,y2]=q.box;frames.append(svg('rect',{'data-inset-town':q.town,x,y,width:x2-x,height:y2-y,rx:0,...INSET_FRAME_STYLE}))}}
  const unfilled=svg('g',{'pointer-events':'none','aria-hidden':'true'});
  for(const f of outline)unfilled.append(svg('path',{d:f.d,transform:islands.get(f.county)?.shift||'',fill:VILLAGE_STATUS.unallocated.color,stroke:boundaryStyle('village').color,'stroke-width':boundaryStyle('village').width,'data-village-outline':'','vector-effect':'non-scaling-stroke','fill-rule':'evenodd'}));
  if(outline.length)rememberStatus('unallocated',VILLAGE_STATUS.unallocated);
