@@ -1,0 +1,80 @@
+name: Stage reviewed multi-contest reporting data
+on:
+  push:
+    branches: ['chat/20261214-multicontest-reporting-stage']
+    paths: ['.github/workflows/multicontest-reporting-stage.yml']
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: multicontest-reporting-stage
+  cancel-in-progress: false
+jobs:
+  stage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/download-artifact@v4
+        with:
+          name: nantou-hsinchu-reporting-replay
+          run-id: 49231135372
+          github-token: ${{ github.token }}
+          path: /tmp/reviewed-919
+      - uses: actions/download-artifact@v4
+        with:
+          name: eastern-reporting-replay
+          run-id: 49231759089
+          github-token: ${{ github.token }}
+          path: /tmp/reviewed-920
+      - run: python -m pip install xlrd==2.0.2
+      - name: Stage reviewed candidates and verify raw controls
+        run: |
+          python scripts/stage_multicontest_reporting_units.py /tmp/reviewed-919 /tmp/reviewed-920
+          node scripts/audit_village_elections.cjs
+          node --test tests/council-reporting-multicontest.test.cjs tests/council-reporting-extension.test.cjs tests/village-evaluation.test.cjs tests/village-election-core.test.cjs
+          git add -f assets/village-precincts/2026-council-reporting-extension-919-920.json assets/village-precincts/2026-council-reporting-10008-*.json assets/village-precincts/2026-council-reporting-10004-*.json assets/village-precincts/2026-council-reporting-10002-*.json assets/village-precincts/2026-council-reporting-10014-*.json sources/villages/2026-council-reporting-control-919-920.json sources/villages/2026-council-reporting-acceptance-919-920.json sources/villages/research-ledger.json reports/village-completeness.json reports/village-completeness.md reports/village-evaluation.json reports/village-backfill-queue.json reports/village-by-election-queue.json
+          git diff --cached --check
+          git diff --cached --binary > /tmp/stage.patch
+      - uses: actions/upload-artifact@v4
+        with:
+          name: multicontest-reviewed-stage-patch
+          path: /tmp/stage.patch
+          if-no-files-found: error
+  commit-stage:
+    needs: stage
+    permissions:
+      contents: write
+      actions: read
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+      - uses: actions/download-artifact@v4
+        with:
+          name: multicontest-reviewed-stage-patch
+          path: /tmp/stage
+      - name: Commit verified patch to the exact candidate only
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF_NAME" = chat/20261214-multicontest-reporting-stage
+          test "$(git ls-remote origin "refs/heads/$GITHUB_REF_NAME" | cut -f1)" = "$GITHUB_SHA"
+          git fetch origin main
+          test "$(git rev-parse origin/main^{tree})" = "$(git rev-parse a49405b6023ac531cd533c229862ff8c9a185885^{tree})"
+          git apply --index /tmp/stage/stage.patch
+          git diff --cached --check
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Stage 946 independently reviewed original reporting groups and regenerated audits'
+          git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"
