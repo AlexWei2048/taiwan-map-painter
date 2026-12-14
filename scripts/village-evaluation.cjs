@@ -168,6 +168,20 @@ function publish(read,save,report,tasks,recorded,summary){
   r.precinctCoverage=g.coverage;r.precinctGrain='station_ballot_not_village';
  }
  report.mayorPrecinctIntake=mayorIntake;
+ const printed=require('./council-reporting-unit-audit.cjs').audit(read);
+ for(const r of regular){
+  if(r.year!==2026||r.office!=='council')continue;
+  const g=printed.groups[r.countyCode+':'+r.ballot];if(!g)continue;
+  if(r.file||r.state!=='missing')throw Error('复核原印统计与正式村里分片重叠 '+r.id);
+  r.reportingUnitsFile=g.file;r.reportingUnitRows=g.rows;r.reportingStatisticsFields=g.statisticsFields;
+  r.reportingGrain=printed.grain;r.status.statistics='partial_verified';r.state='partial';
+  const task=tasks.find(t=>t.id==='village:'+r.id);if(!task||!task.fields.includes('village_statistics'))throw Error('原印统计任务键不符 '+r.id);
+  task.reportingUnitsFile=g.file;task.reportingUnitRows=g.rows;task.reportingStatisticsFields=g.statisticsFields;
+ }
+ report.councilPrintedReportingUnits=printed;
+ summary.push('','## 2026三县市少数民族议员原印统计单元','',
+  '原印统计组 '+printed.rows+'，四项统计 '+printed.statisticsFields+'；其中原无部分统计 '+printed.noPriorPartial+' 组，旧部分统计同值 '+printed.samePriorPartial+' 组。保留 '+printed.heldRows+' 组旧值差异及44组此前冲突；不分配村里，不改变票数、正式映射及当届准确边界。','',
+  '[原印统计验收清单](../'+printed.file+')');
  summary.push('','## 2026五市市长逐所原始票表','',
  '逐所候选票格 '+mayorIntake.voteCells+'，所别记录 '+mayorIntake.stationRows+'；既有村里和区市合计保持不变，台北0929原始异文及既有裁定双存。','',
  '[逐所验收清单](../'+mayorIntake.file+')');
@@ -177,7 +191,7 @@ function publish(read,save,report,tasks,recorded,summary){
  const index={schemaVersion:2,dimensions,labels,policy:'evidence_based',parentCoreUnchanged:true,
   summary:{regular:counts(regular),byElection:counts(special),parentChecks:sum('checks'),mappedStations:sum('stations'),
    referenceMatches:sum('matched'),combinedReferences:sum('combinedReferences'),officialCodesMissing:sum('missingCodes'),combined:sum('combined'),unresolved:sum('unresolved'),
-   noticeStations:notices.reduce((a,r)=>a+r[3],0),storedScopes:recorded.length,errors:report.errors.length,council2026PrecinctVoteCells:stationIntake.voteCells,council2026PrecinctStationRows:stationIntake.stationRows,mayor2026PrecinctVoteCells:mayorIntake.voteCells,mayor2026PrecinctStationRows:mayorIntake.stationRows},
+   noticeStations:notices.reduce((a,r)=>a+r[3],0),storedScopes:recorded.length,errors:report.errors.length,council2026PrecinctVoteCells:stationIntake.voteCells,council2026PrecinctStationRows:stationIntake.stationRows,mayor2026PrecinctVoteCells:mayorIntake.voteCells,mayor2026PrecinctStationRows:mayorIntake.stationRows,council2026PrintedReportingUnits:printed.rows,council2026PrintedStatisticsFields:printed.statisticsFields,council2026PrintedNoPriorPartialGroups:printed.noPriorPartial,council2026PrintedSamePriorPartialGroups:printed.samePriorPartial,council2026PrintedHeldGroups:printed.heldRows},
   regular,byElection:special};
  const link='reports/village-evaluation.json';
  report.evaluation=link;report.summary=index.summary;

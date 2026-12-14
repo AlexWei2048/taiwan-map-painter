@@ -2570,7 +2570,7 @@
       "owner": "主 Chat",
       "branch": "chat/20261214-precinct-batch-stage",
       "claimedAt": "2026-12-14",
-      "state": "original_replay_passed_staged_pending_release_ci",
+      "state": "merged_deployed_live_verified",
       "baselineMain": "45cc1b825c298e40649c4dead1d0473e5d9d07f0",
       "candidateIntegrationPR": 910,
       "stageHead": "0169cfcc8ab3688f7a29574259101cc640aaafae",
@@ -2578,9 +2578,6 @@
       "stageArtifact": 16713030668,
       "stageArtifactSha256": "2f64c5d3a6616017748e6b49298a4980fa9a2625adad8b935e130a94cf6c0ac2",
       "remaining": [
-        "正式发布分支接入及最新main基线确认",
-        "release-ready/compare-visuals",
-        "Pages及线上核验",
         "其他两主要来源逐所核验",
         "当届准确边界及跨年同一性",
         "特殊票种原印范围保留，不分配村里"
@@ -2601,13 +2598,24 @@
         "newVillageMappings": 0,
         "exactBoundaryIncrement": 0
       },
-      "evidence": "assets/village-precincts/2026-council-intake.json"
+      "evidence": "assets/village-precincts/2026-council-intake.json",
+      "previousState": "original_replay_passed_staged_pending_release_ci",
+      "publication": {
+        "pr": 907,
+        "head": "24090fbe71cb0e0bf154d276bcef5c68f92cfbc9",
+        "merge": "43d2de0f4c3e6714f76fb08f20e9268967f8c26d",
+        "releaseReadyRun": 49207501136,
+        "visualRun": 49207501186,
+        "verifyLiveRun": 49208949290,
+        "exactPublicFiles": "24/24",
+        "liveBrowser": "success"
+      }
     },
     {
       "owner": "主 Chat",
       "branch": "chat/20261214-precinct-batch-stage",
       "claimedAt": "2026-12-14",
-      "state": "original_replay_passed_staged_pending_release_ci",
+      "state": "merged_deployed_live_verified",
       "baselineMain": "45cc1b825c298e40649c4dead1d0473e5d9d07f0",
       "candidateIntegrationPR": 910,
       "stageHead": "0169cfcc8ab3688f7a29574259101cc640aaafae",
@@ -2615,9 +2623,6 @@
       "stageArtifact": 16713030668,
       "stageArtifactSha256": "2f64c5d3a6616017748e6b49298a4980fa9a2625adad8b935e130a94cf6c0ac2",
       "remaining": [
-        "正式发布分支接入及最新main基线确认",
-        "release-ready/compare-visuals",
-        "Pages及线上核验",
         "其他两主要来源逐所核验",
         "当届准确边界及跨年同一性"
       ],
@@ -2649,7 +2654,52 @@
         "exactBoundaryIncrement": 0
       },
       "evidence": "assets/village-precincts/2026-mayor-five-city-intake.json",
-      "decision": "台北0929保留官方XLS原值及官方网页裁定；复用#870，不反推或覆盖原件。"
+      "decision": "台北0929保留官方XLS原值及官方网页裁定；复用#870，不反推或覆盖原件。",
+      "previousState": "original_replay_passed_staged_pending_release_ci",
+      "publication": {
+        "pr": 907,
+        "head": "24090fbe71cb0e0bf154d276bcef5c68f92cfbc9",
+        "merge": "43d2de0f4c3e6714f76fb08f20e9268967f8c26d",
+        "releaseReadyRun": 49207501136,
+        "visualRun": 49207501186,
+        "verifyLiveRun": 49208949290,
+        "exactPublicFiles": "24/24",
+        "liveBrowser": "success"
+      }
+    },
+    {
+      "id": "village-printed-reporting:2026-council:tainan-taoyuan-changhua",
+      "owner": "主 Chat",
+      "branch": "chat/20261214-reporting-units-stage",
+      "claimedAt": "2026-12-14",
+      "state": "original_replay_passed_staged_pending_release_ci",
+      "baselineMain": "43d2de0f4c3e6714f76fb08f20e9268967f8c26d",
+      "researchPRs": [
+        828,
+        830,
+        832
+      ],
+      "candidatePR": 912,
+      "candidateArtifact": 16716335171,
+      "replayRun": 49208911718,
+      "evidence": "assets/village-precincts/2026-council-reporting-intake.json",
+      "results": {
+        "printedReportingUnits": 896,
+        "printedStatisticsFields": 3584,
+        "noPriorPartialGroups": 489,
+        "samePriorPartialGroups": 407,
+        "heldGroups": 8,
+        "newVillageVoteCells": 0,
+        "newVillageMappings": 0,
+        "exactBoundaryIncrement": 0
+      },
+      "remaining": [
+        "正式发布及线上核验",
+        "独立主要来源核验",
+        "法定分票种村里映射",
+        "8组旧部分统计差异及44组既有冲突",
+        "完整村里票表及当届准确边界"
+      ]
     }
   ]
 }
