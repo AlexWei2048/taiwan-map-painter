@@ -63,6 +63,28 @@ async function resolveTownScope({office,year,ballot='regional',county,town,distr
 }
 async function shard(entry){if(shardCache.has(entry.file))return shardCache.get(entry.file);const x=await json(entry.file),errors=C.validate(x);if(errors.length)throw Error(errors.join('；'));shardCache.set(entry.file,x);while(shardCache.size>6)shardCache.delete(shardCache.keys().next().value);return x}
 async function geometry(files){const out=[];for(const path of files){if(!geometryCache.has(path)){const rows=await json(path+'?v=20261212-historical1');if(!Array.isArray(rows)||!rows.length)throw Error('地图分片无效：'+path);geometryCache.set(path,rows);while(geometryCache.size>5)geometryCache.delete(geometryCache.keys().next().value)}out.push(...geometryCache.get(path))}return out}
+// Optional historical overlays use the registered election-date reference
+// geometry. Current geometry is allowed only for the contemporaneous 2026
+// reference, explicitly identified as a reference and never as an exact line.
+async function boundaryOverlay({office,year,ballot,county='',town=''}){
+ const m=await getManifest(),datasets=m.datasets.filter(d=>d.office===office&&d.year===Number(year));
+ const preferred=[...datasets].sort((a,b)=>Number(b.ballot===ballot)-Number(a.ballot===ballot));
+ const entries=new Map();for(const d of preferred)for(const entry of d.counties)if((!county||entry.name===county)&&!entries.has(entry.code))entries.set(entry.code,entry);
+ if(!entries.size)return {features:[],status:'unavailable',notes:[]};
+ const registry=await json('assets/village-geography.json?v=20261212-stations4'),features=[],notes=new Set(),missing=[];
+ for(const entry of entries.values()){
+  try{
+   const source=await shard(entry),plan=C.geometrySelection(registry,source.electionDate,source.countyCode);
+   const contemporary=Number(year)===2026&&plan.status==='current_reference'&&plan.date&&plan.date<=source.electionDate&&(Date.parse(source.electionDate)-Date.parse(plan.date))/86400000<=31;
+   if(plan.status!=='historical_reference'&&!contemporary||!plan.files.length){missing.push(entry.name);continue}
+   const rows=(await geometry(plan.files)).filter(f=>f.county===entry.name&&(!town||f.town===town||contextTownName(f)===town));
+   if(!rows.length){missing.push(entry.name);continue}
+   features.push(...rows);notes.add(C.geometryLabel(plan));
+  }catch(e){missing.push(entry.name)}
+ }
+ return {features,status:features.length?(missing.length?'partial':'ready'):'unavailable',notes:[...notes],missing};
+}
+function contextTownName(f){return data?.towns?.find(t=>t.id===f.townId&&t.county===f.county)?.name||''}
 async function load(){const run=++request;pending=true;error='';draw();try{
  await getManifest();if(run!==request)return;const d=dataset();if(!d){loaded=null;pending=false;draw();return}
  const entries=d.counties.filter(c=>!context.county||c.name===context.county);if(!entries.length){loaded=null;pending=false;draw();return}const shards=await Promise.all(entries.map(shard));
@@ -531,5 +553,5 @@ async function drawTrends(){const section=el('section');host.append(section);sec
  const parties=C.rateParties(history),g=svg('svg',{viewBox:'0 0 760 330',role:'img','aria-label':'村里历届政党得票率，边界未核实年份不连线'});g.append(svg('rect',{width:760,height:330,fill:'#fff'}));for(let k=0;k<=100;k+=20){const y=280-k*2.3;g.append(svg('line',{x1:65,x2:720,y1:y,y2:y,stroke:'#e0e8e2'}),svg('text',{x:50,y:y+4,'text-anchor':'end','font-size':12},k+'%'))}
  const checks=el('div',undefined,'village-party-checks');for(const p of parties){const group=svg('g',{'data-party':p});for(const a of C.trendPoints(history,p)){const x=100+a.index*550/Math.max(1,history.length-1),dot=svg('circle',{cx:x,cy:280-a.share*2.3,r:5,fill:color(p),tabindex:0});dot.append(svg('title',{},a.year+' '+p+' '+pct(a.share)+'；边界同一性待核'));group.append(dot)}g.append(group);const l=el('label',undefined,'check'),b=el('input');b.type='checkbox';b.checked=true;b.onchange=()=>group.setAttribute('display',b.checked?'':'none');l.append(b,document.createTextNode(p));checks.append(l)}for(const [i,r]of history.entries())g.append(svg('text',{x:100+i*550/Math.max(1,history.length-1),y:310,'text-anchor':'middle','font-size':13},r.year));section.append(checks,mapControls(g,[0,0,760,330]),g);const priorBuilder=preparedBuilder;exports(g,'村里历届对比',[],section);preparedBuilder=priorBuilder||preparedBuilder;table(section,['年份','原始统计单元','政党','得票数','得票率','投票率','跨年可比性'],history.flatMap(r=>r.parties.filter(p=>parties.has(p.party)).map(p=>[r.year,r.unit.name,p.party,num(p.votes),pct(p.share),pct(r.turnout),'待核，不连接'])))
  }catch(e){if(section.isConnected)section.append(note(e.message+'；该届读取失败不补零。'))}}
-root.HistoryVillages={applyAppearance,preparedSvg:settings=>{if(!preparedBuilder)throw Error('请先载入村里结果地图或统计图，再导出。');const {out}=preparedBuilder(settings?.note?[settings.note]:[]);return new XMLSerializer().serializeToString(out)},render,deactivate,restore,route,setRange,resolveTownScope,getState:()=>({...state}),getData:()=>loaded};
+root.HistoryVillages={applyAppearance,boundaryOverlay,preparedSvg:settings=>{if(!preparedBuilder)throw Error('请先载入村里结果地图或统计图，再导出。');const {out}=preparedBuilder(settings?.note?[settings.note]:[]);return new XMLSerializer().serializeToString(out)},render,deactivate,restore,route,setRange,resolveTownScope,getState:()=>({...state}),getData:()=>loaded};
 })(globalThis);
