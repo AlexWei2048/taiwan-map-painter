@@ -2721,7 +2721,7 @@
       "owner": "主 Chat",
       "branch": "chat/20261214-kaohsiung-reporting-stage",
       "claimedAt": "2026-12-14",
-      "state": "original_replay_passed_staged_pending_release_ci",
+      "state": "merged_deployed_live_verified",
       "baselineMain": "43d2de0f4c3e6714f76fb08f20e9268967f8c26d",
       "dependencyReleasePR": 913,
       "dependencyReleaseHead": "4ccd543fabc2ddaa7f389aca81fbaf1682d63d59",
@@ -2743,7 +2743,6 @@
         "exactBoundaryIncrement": 0
       },
       "remaining": [
-        "统一审计、全量正式CI及线上核验",
         "其他主要来源独立核验",
         "法定分票种村里映射、准确边界",
         "221组尚未接入原印范围含左营0635异文"
@@ -2752,7 +2751,18 @@
       "releasePreparationBase": "5959ce39ca53ea94c473b98d9382da913179f27e",
       "stageHead": "2862ea4fad4bab78b799bab9b5af5adc19abaac8",
       "stageRun": 49211630728,
-      "releaseBranch": "release/20261214-kaohsiung-fushan"
+      "releaseBranch": "release/20261214-kaohsiung-fushan",
+      "publication": {
+        "pr": 916,
+        "head": "f99877dbe9bb5362c9961c8a1143cb5c68fe31e6",
+        "merge": "0d95edd83047a4998d5fd401f8c6cf4339037c4e",
+        "releaseReadyRun": 49213993680,
+        "visualRun": 49213993673,
+        "verifyLiveRun": 49228316782,
+        "exactPublicFiles": "18/18",
+        "liveBrowser": "success",
+        "performanceRun": 49228316633
+      }
     },
     {
       "id": "village-geography:2026-07-01:64000:zuoying-fushan-split",
@@ -2790,7 +2800,7 @@
       "id": "village-printed-reporting:2026-council:north-chiayi-917",
       "owner": "主 Chat",
       "branch": "chat/20261214-north-chiayi-reporting-stage",
-      "state": "original_replay_passed_staged_pending_release_ci",
+      "state": "merged_deployed_live_verified",
       "baselineMain": "0d95edd83047a4998d5fd401f8c6cf4339037c4e",
       "researchPRs": [
         823,
@@ -2813,16 +2823,26 @@
         "newPrecinctVoteCells": 0
       },
       "remaining": [
-        "正式发布与线上复验",
         "苗栗1组重叠及其他研究隔离事项",
         "法定映射、准确边界、独立其他来源"
-      ]
+      ],
+      "previousState": "original_replay_passed_staged_pending_release_ci",
+      "publication": {
+        "pr": 918,
+        "head": "a49405b6023ac531cd533c229862ff8c9a185885",
+        "merge": "ad1ac57caa3a9877a40de9879db285865a65a863",
+        "releaseReadyRun": 49230796470,
+        "visualRun": 49230796388,
+        "verifyLiveRun": 49232450549,
+        "exactPublicFiles": "20/20",
+        "liveBrowser": "success"
+      }
     },
     {
       "id": "village-printed-reporting:2026-council:multi-919-920",
       "owner": "主 Chat",
       "branch": "chat/20261214-multicontest-reporting-stage",
-      "state": "original_replay_passed_staged_pending_dependency_release_ci",
+      "state": "merged_deployed_live_verified",
       "baselineMain": "0d95edd83047a4998d5fd401f8c6cf4339037c4e",
       "dependencyReleasePR": 918,
       "dependencyReleaseHead": "a49405b6023ac531cd533c229862ff8c9a185885",
@@ -2854,10 +2874,58 @@
         "newPrecinctVoteCells": 0
       },
       "remaining": [
-        "#918正式上线后基线核对",
-        "正式发布与线上复验",
         "南投及宜兰原研究隔离项、新竹县#811既有研究",
         "法定映射、准确边界、其他主要来源独立核验"
+      ],
+      "previousState": "original_replay_passed_staged_pending_dependency_release_ci",
+      "publication": {
+        "pr": 921,
+        "head": "d92dc0fb0cd0437ed8391c54494c0290c9755a70",
+        "merge": "78c81dac032e9ca11d89b8e4930c516eb1d23344",
+        "releaseReadyRun": 49233409662,
+        "visualRun": 49233409609,
+        "verifyLiveRun": 49234908469,
+        "exactPublicFiles": "21/21",
+        "liveBrowser": "success"
+      },
+      "candidateClosed": [
+        {
+          "pr": 919,
+          "commentId": 7691005547
+        },
+        {
+          "pr": 920,
+          "commentId": 7691006338
+        }
+      ]
+    },
+    {
+      "id": "village-printed-reporting:2026-council:scope-difference-reconciliation-828",
+      "owner": "主 Chat",
+      "branch": "chat/20261214-reporting-scope-reconciliation",
+      "state": "candidate_prepared_pending_specialized_import",
+      "baselineMain": "78c81dac032e9ca11d89b8e4930c516eb1d23344",
+      "researchPRs": [
+        828,
+        830,
+        832
+      ],
+      "sourceHead": "e44e85efc175e2d24ef65aa3233f040aa29ba6c2",
+      "evidence": "sources/villages/2026-council-reporting-scope-resolution-candidate.json",
+      "results": {
+        "candidatePrintedReportingUnits": 8,
+        "candidatePrintedStatisticsFields": 32,
+        "stationEvidenceRows": 26,
+        "newVillageVoteCells": 0,
+        "newPrecinctVoteCells": 0,
+        "newVillageMappings": 0,
+        "exactBoundaryIncrement": 0
+      },
+      "remaining": [
+        "专用导入与审计更新后正式验收",
+        "原始隔离记录和旧部分统计继续保存",
+        "法定范围和独立来源核验",
+        "统一发布与线上核验"
       ]
     }
   ]
