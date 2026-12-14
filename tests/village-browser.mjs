@@ -605,3 +605,37 @@ test('Village Penghu 2024 avoids whole-village fills for partial or inconsistent
  const exported=await p.evaluate(()=>new DOMParser().parseFromString(HistoryVillages.preparedSvg(),'image/svg+xml').documentElement.textContent);assert.match(exported,/吴思瑶/);
  await p.selectOption('#villageDistrictFilter','');await checkParty();for(const metric of ['party','candidate']){await p.selectOption('#villageMetric',metric);assert.equal(await p.locator('#villageBasis').count(),0);const labels=await p.locator('.village-legend-candidate strong').allTextContents();assert.ok(labels.includes('民主进步党')&&labels.includes('中国国民党'));assert.ok(labels.every(x=>!x.includes('｜')));}await p.selectOption('#villageDistrictFilter','01');assert.equal(await p.locator('#villageMetric option[value=candidate]').count(),0);assert.match(await p.locator('.village-legend-card').innerText(),/吴思瑶/);
  });
+
+test('Village all legislators keeps four ballot maps, scopes, statistics and export independent',{timeout:120000},async t=>{
+ const p=await page(t,route('legislative',2024,'台北市'));
+ await p.selectOption('#villageBallot','all');
+ await p.waitForFunction(()=>HistoryVillages.getData()?.d.ballot==='all'&&document.querySelectorAll('[data-village-ballot-map]').length===4);
+ assert.equal(await p.locator('#villageBallot option[value=all]').textContent(),'所有民代');
+ assert.deepEqual(await p.locator('[data-village-ballot-map]').evaluateAll(ns=>ns.map(n=>n.dataset.villageBallotMap)),['regional','party','plains','mountain']);
+ assert.equal(await p.locator('[data-village-ballot-map=party] path[data-unit]').count(),456);
+ assert.equal(await p.locator('#villageMetric').count(),1);
+ assert.equal(await p.locator('#villageTownFilter').count(),1);
+ assert.equal(await p.locator('#villageFilter').count(),1);
+ const expected=await p.evaluate(()=>HistoryVillages.getData().panels.map(q=>[q.ballot,q.data.units.reduce((sum,u)=>sum+u.statistics.valid_votes,0)]));
+ assert.equal(expected.length,4);assert.ok(expected.every(q=>q[1]>0));
+ await p.locator('#villageView-statistics').click();
+ for(const [ballot,total] of expected){const row=p.locator('[data-village-result-ballot="'+ballot+'"] table').first().locator('tbody tr').first();assert.equal((await row.locator('td').nth(2).textContent()).replaceAll(',',''),String(total))}
+ const output=await p.evaluate(()=>new DOMParser().parseFromString(HistoryVillages.preparedSvg(),'image/svg+xml').documentElement.textContent);
+ for(const title of ['区域民代','不分区政党票','平地少数民族民代','山地少数民族民代'])assert.match(output,new RegExp(title));
+ const town=await p.locator('#villageTownFilter option').nth(1).getAttribute('value');
+ await p.selectOption('#villageTownFilter',town);await p.waitForFunction(()=>[...document.querySelectorAll('[data-village-ballot-map]')].every(g=>g.dataset.labelTier==='village'));
+ const unit=await p.locator('#villageFilter option').nth(1).getAttribute('value');await p.selectOption('#villageFilter',unit);
+ assert.equal(await p.locator('#villageBallot').inputValue(),'all');
+ assert.ok(await p.locator('[data-village-ballot-map=party] path[data-unit]').count()>0);
+ await p.selectOption('#villageBallot','party');await p.waitForFunction(()=>HistoryVillages.getData()?.d.ballot==='party');
+ assert.equal(await p.locator('#villageMap').count(),1);
+});
+test('Village all council maps preserve missing minority ballot coverage without substitute data',{timeout:120000},async t=>{
+ const p=await page(t,route('council',2026,'云林县'),{width:390,height:844});await p.selectOption('#villageBallot','all');await p.waitForFunction(()=>HistoryVillages.getData()?.d.ballot==='all'&&document.querySelectorAll('.village-ballot-panel').length===3);
+ assert.equal(await p.locator('#villageBallot option[value=all]').textContent(),'所有议员');
+ assert.equal(await p.locator('[data-village-ballot=regional] [data-village-ballot-map]').count(),1);
+ for(const ballot of ['plains','mountain']){const q=p.locator('[data-village-ballot="'+ballot+'"]');assert.equal(await q.locator('[data-village-ballot-map]').count(),0);assert.match(await q.innerText(),/尚未收录或核实/)}
+ assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+ await p.selectOption('#historyCounty','苗栗县');await p.waitForFunction(()=>HistoryVillages.getData()?.d.ballot==='all'&&document.querySelectorAll('[data-village-ballot-map]').length===3);
+ assert.equal(await p.locator('#villageBallot').inputValue(),'all');
+});
