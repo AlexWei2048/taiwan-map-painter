@@ -2081,8 +2081,10 @@ test('County, township and constituency boundaries maintain visual hierarchy acr
  // County-only maps show the bold county tier, including coastlines in one-county mode.
  assert.equal(await page.evaluate(()=>state.level),'counties');
  assert.deepEqual(await inspect('#districtBorders path'),expected.county);
- assert.equal(await page.locator('#boundaryColor').inputValue(),expected.county.color.toLowerCase());
- assert.equal(await page.locator('#boundaryWidth').inputValue(),'1.4');
+ assert.equal(await page.locator('#countyBoundaryColor').inputValue(),expected.county.color.toLowerCase());
+ assert.equal(await page.locator('#countyBoundaryWidth').inputValue(),'1.4');
+ await page.locator('#showCountyBoundaries').uncheck();assert.equal((await inspect('#districtBorders path')).width,0);
+ await page.locator('#showCountyBoundaries').check();assert.deepEqual(await inspect('#districtBorders path'),expected.county);
  await page.locator('#county').selectOption({label:'台北市'});
  assert.deepEqual(await inspect('#districtBorders path'),expected.county);
  // Township maps use finer internal outlines and retain a stronger parent county line.
@@ -2090,8 +2092,10 @@ test('County, township and constituency boundaries maintain visual hierarchy acr
  assert.equal(await page.evaluate(()=>state.level),'towns');
  assert.deepEqual(await inspect('#districtBorders path'),expected.town);
  assert.deepEqual(await inspect('#borders path'),expected.county);
- assert.equal(await page.locator('#boundaryColor').inputValue(),expected.town.color.toLowerCase());
- assert.equal(await page.locator('#boundaryWidth').inputValue(),'0.5');
+ assert.equal(await page.locator('#townBoundaryColor').inputValue(),expected.town.color.toLowerCase());
+ assert.equal(await page.locator('#townBoundaryWidth').inputValue(),'0.5');
+ await page.locator('#showTownBoundaries').uncheck();assert.equal((await inspect('#districtBorders path')).width,0);assert.deepEqual(await inspect('#borders path'),expected.county);
+ await page.locator('#showTownBoundaries').check();assert.deepEqual(await inspect('#districtBorders path'),expected.town);
  const source=await exportSvg(page);
  const exported=await page.evaluate(source=>{
   const doc=new DOMParser().parseFromString(source,'image/svg+xml');
@@ -2109,10 +2113,12 @@ test('County, township and constituency boundaries maintain visual hierarchy acr
  assert.deepEqual(await inspect('#districtBorders path'),expected.district);
  assert.deepEqual(await inspect('#borders path'),expected.county);
  assert.equal(await page.locator('#boundaryWidth').inputValue(),'0.8');
+ await page.locator('#showDistrictBoundaries').uncheck();assert.equal((await inspect('#districtBorders path')).width,0);assert.deepEqual(await inspect('#borders path'),expected.county);
+ await page.locator('#showDistrictBoundaries').check();assert.deepEqual(await inspect('#districtBorders path'),expected.district);
  // A manually changed township style never changes the county tier.
  await page.locator('#predictionOffice').selectOption('mayor');
  await page.locator('#predictionScale').selectOption('overlay');
- await page.locator('#boundaryColor').evaluate(input=>{
+ await page.locator('#townBoundaryColor').evaluate(input=>{
   input.value='#849f91';input.dispatchEvent(new Event('input',{bubbles:true}));
  });
  assert.equal(await page.evaluate(()=>state.townBorderColor),'#849f91');
@@ -3009,15 +3015,15 @@ test('Official Kaohsiung 2008–2016 village splits fill exactly one historic co
    }
    const town=document.querySelector('#townBorders path[data-shared-boundary="towns"]');
    const start={exists:!!town,length:town?.getAttribute('d')?.length||0,visible:document.querySelector('#townBorders').style.display!=='none',stroke:town?.getAttribute('stroke')};
-   const check=document.getElementById('historyTownBoundaries');
-   const available=!!check&&document.getElementById('historyTownBoundaryBox')?.hidden===false;
+   const check=document.getElementById('showTownBoundaries');
+   const available=!!check&&document.getElementById('townBoundarySettings')?.hidden===false;
    const before=check?.checked;
    if(!before){check.checked=true;check.dispatchEvent(new Event('change',{bubbles:true}));}
-   const shown=document.querySelector('#townBorders').style.display!=='none';
+   const shown=Number(town.getAttribute('stroke-width'))>0;
    check.checked=false;check.dispatchEvent(new Event('change',{bubbles:true}));
-   const hidden=document.querySelector('#townBorders').style.display==='none';
+   const hidden=Number(town.getAttribute('stroke-width'))===0;
    check.checked=true;check.dispatchEvent(new Event('change',{bubbles:true}));
-   return{year:y,misses,scanned:villages.length,town:start,toggleVisible:available,shown,hidden,restored:document.querySelector('#townBorders').style.display!=='none'};
+   return{year:y,misses,scanned:villages.length,town:start,toggleVisible:available,shown,hidden,restored:Number(town.getAttribute('stroke-width'))>0};
   },year);
   assert.deepEqual(result.misses,[],year+' official Kaohsiung village-split fills must be disjoint and exhaustive');
   assert.ok(result.scanned>120,year+' village polygons are loaded');
@@ -3509,7 +3515,7 @@ test('Sidebar keeps workspace navigation first and site information accessible w
  await openHistory2022Fixture(page);
  await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2022);
  assert.equal(await page.locator('#historyControls .section-label').innerText(),'选举与范围');
- assert.equal(await page.locator('.settings-panel .section-label').innerText(),'外观与工具');
+ assert.equal(await page.locator('.settings-panel .section-label').innerText(),'地图外观');
  assert.equal(await page.locator('#siteAbout').isVisible(),true);
  assert.equal(await page.locator('#siteGuide').count(),0);assert.equal(await page.locator('header #managePlans').count(),0);assert.equal(await page.locator('.sidebar #managePlans').count(),1);
  assert.equal(await page.locator('#siteAbout').evaluate(el=>el.tagName),'SECTION');
@@ -4320,9 +4326,9 @@ test('Township executive comparison supports town grain and retains map nodes wh
  assert.equal(await backup.getByRole('button',{name:'导入预测表格 CSV',exact:true}).isVisible(),true);
  assert.equal(await backup.getByRole('button',{name:'下载预测名单模板',exact:true}).isVisible(),true);
  await backup.getByRole('button',{name:'关闭',exact:true}).click();
- assert.equal(await page.locator('#showLabels').isVisible(),true);assert.equal(await page.locator('#boundaryColor').isVisible(),true);
- await page.locator('#mapAdvancedAppearance>summary').click();assert.equal(await page.locator('#boundaryColor').isVisible(),false);
- await page.locator('#mapAdvancedAppearance>summary').click();assert.equal(await page.locator('#boundaryColor').isVisible(),true);
+ for(const id of ['showLabels','showCountyBoundaries','showTownBoundaries','showVillageBoundaries','countyBoundaryColor','townBoundaryColor','villageBoundaryColor'])assert.equal(await page.locator('#'+id).isVisible(),true,id+' is visible in the unified appearance panel');
+ assert.equal(await page.locator('#mapAdvancedAppearance>summary').isVisible(),false);
+ assert.equal(await page.locator('#districtBoundarySettings').isVisible(),false);
  await page.locator('#categoryFuture').click();assert.equal(await page.locator('#predictionModeChoices').isVisible(),false);assert.equal(await page.locator('#bulkPaintOpen').isVisible(),true);
  await page.evaluate(()=>enterPrediction(state.predictionOffice||'mayor'));assert.equal(await page.locator('#predictionModeChoices').isVisible(),true);
  });
