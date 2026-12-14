@@ -1,0 +1,60 @@
+name: Verify Xindian reported return candidate
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/xindian-1993-partial-candidate.yml'
+      - 'tests/history-by-election-tainan-xindian-partial.test.cjs'
+permissions:
+  contents: read
+jobs:
+  candidate:
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'chat/20261214-xindian-1993-partial-return'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          ref: ${{ github.event.pull_request.head.sha }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test tests/history-by-election*.test.cjs
+      - name: Verify partial mirror and evidence hashes
+        run: |
+          python - <<'PY'
+          import json,hashlib,pathlib
+          root=pathlib.Path('.')
+          id='by:township:1993-03-13:台北县:新店市'
+          c=next(c for c in json.loads((root/'assets/history-by-elections.json').read_text())['contests'] if c['id']==id)
+          m=json.loads((root/'sources/history-by-election-gazette-returns.json').read_text())[id]['catalog']
+          for k in ('partial_candidate_returns','partial_turnout','turnout_source','source_notes'): assert c[k]==m[k],k
+          p=c['partial_candidate_returns'];t=c['partial_turnout']
+          assert [r['votes'] for r in p['rows']]==[49888,23218,6413,1348,877]
+          assert sum(r['votes'] for r in p['rows'])==81744 and t['ballots']-81744==947
+          assert t['invalid'] is None and t['valid'] is None and c['turnout'] is None and c['candidates'] is None
+          assert round(100*t['ballots']/t['electorate'],2)==t['reportedTurnoutPercent']
+          d=root/'sources/history-expansion/research/1993-xindian-by-election-cna-results/review-clips'
+          for f in json.loads((d/'clipping-provenance.json').read_text())['files']:
+              assert hashlib.sha256((d/f['file']).read_bytes()).hexdigest()==f['sha256']
+          print('Five source-reported votes, two reported counts and percentage; official fields unchanged.')
+          PY
+      - run: node scripts/build_by_election_backfill_queue.cjs
+      - name: Preserve reports for later unified release
+        run: |
+          mkdir -p artifacts/xindian-candidate
+          python - <<'PY'
+          import json,pathlib,hashlib
+          root=pathlib.Path('.')
+          fs=['reports/by-election-backfill-queue.csv','reports/by-election-backfill-queue.json','reports/by-election-completeness.json']
+          out=root/'artifacts/xindian-candidate'
+          q=json.loads((root/fs[1]).read_text())
+          assert any(t.get('taskId')=='by:township:1993-03-13:台北县:新店市#tickets' for t in q['tasks'])
+          for f in fs: (out/pathlib.Path(f).name).write_bytes((root/f).read_bytes())
+          print(json.dumps({f:hashlib.sha256((root/f).read_bytes()).hexdigest() for f in fs}))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: xindian-partial-candidate-reports
+          path: artifacts/xindian-candidate/
+          if-no-files-found: error
