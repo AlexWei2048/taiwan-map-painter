@@ -198,3 +198,5 @@
 .village-ballot-results{margin-top:22px;padding-top:12px;border-top:1px solid #dce6df;min-width:0}
 @media(max-width:1000px){.village-ballot-grid{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:640px){.village-ballot-grid{gap:12px}.village-ballot-panel{padding:8px}.village-ballot-panel .village-map-frame :is(#villageMap,[data-village-ballot-map]){min-height:250px}}
+
+@media(min-width:1001px){.village-ballot-grid{grid-template-columns:minmax(0,1.65fr) minmax(0,1fr)}.village-ballot-grid[data-ballot-count="3"]>[data-village-ballot="regional"]{grid-row:span 2}.village-ballot-grid[data-ballot-count="4"]>[data-village-ballot="regional"]{grid-row:span 3}.village-ballot-grid[data-ballot-count="5"]>[data-village-ballot="regional"]{grid-row:span 4}.village-ballot-grid>[data-village-ballot="regional"] .village-map-frame :is(#villageMap,[data-village-ballot-map]){aspect-ratio:3/4;min-height:440px;max-height:800px}.village-ballot-grid>[data-village-ballot]:not([data-village-ballot="regional"]){grid-column:2}}
