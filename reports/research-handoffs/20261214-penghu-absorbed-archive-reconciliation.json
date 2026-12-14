@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-14",
+  "baseline": "45cc1b825c298e40649c4dead1d0473e5d9d07f0",
+  "kind": "absorbed_research_archive_only",
+  "researchPRs": [
+    609,
+    610,
+    611,
+    612,
+    613,
+    607,
+    608,
+    618
+  ],
+  "verifiedExistingFields": {
+    "1990": 24,
+    "1994": 22
+  },
+  "publication": [
+    {
+      "pr": 625,
+      "merge": "d3516f7a7ef12c05bcc3009ab330f0028508c319",
+      "liveRun": 48715612635
+    },
+    {
+      "pr": 621,
+      "merge": "ccc87aef386fa8ce35047112142f4b3ed6a34cbc",
+      "liveRun": 48713784799
+    }
+  ],
+  "check": {
+    "1990": "24/24 acceptance records match source candidate keys, votes and null source fields; current appendPenghu1990Reviewed explicitly applies 8 council recommendations, 2 township recommendations, 10 incumbencies, county and 3 township electorates; old unknowns preserved",
+    "1994": "22/22 exact current formal candidate/contest values and resolved task records"
+  },
+  "originalResearchHeads": {
+    "607": "00f67c7e382694682b96f23a68b5844c6e9b8e11",
+    "608": "cb35afda14d6f2437d34ab4d5ac1b8845bd4bc5b",
+    "609": "56280100b20e45dcfe8a7c9fdd365c34151c3c5c",
+    "610": "c6d2ea356d22c438f82fcdbf1018b8faa754a5aa",
+    "611": "3f8af0c45d282f64d6bb91fbc757f716ba0dfd72",
+    "612": "8ea3866bc58d27b114bc59c194d3fdf3374fbce8",
+    "613": "51f12a973a2b5884362af1693f4d227c7e5e1e6c",
+    "618": "abad3e5c49adc8535c2ddd750bc5cad792c12961"
+  },
+  "files": [
+    {
+      "path": "reports/research-handoffs/20261211-1990-1994-penghu-huxi-baisha.md",
+      "sha": "2cd775bfee66267a8e15c1e052a00d66bf44d8e7"
+    },
+    {
+      "path": "sources/history-expansion/research/1990-1994-penghu-huxi-baisha/verify.py",
+      "sha": "9cc6522c196e88d6cd6691852c5aca78dd238676"
+    },
+    {
+      "path": "reports/research-handoffs/20261211-1994-penghu-four-town-incumbents.md",
+      "sha": "d9fb24db289129086e654276146920bc64f43786"
+    },
+    {
+      "path": "sources/history-expansion/research/1994-penghu-poll-day-incumbents/verify.py",
+      "sha": "cba71e42f3b50629253ed36d1d4f1587e08d88ca"
+    },
+    {
+      "path": "reports/research-handoffs/20261211-1994-penghu-baisha-incumbents.md",
+      "sha": "5d1a3edd6fd28d791fb720d73f80eda751f30cae"
+    },
+    {
+      "path": "sources/history-expansion/research/1994-penghu-baisha-poll-day-incumbents/verify.py",
+      "sha": "68f5838420e7e39f86fb466a4c3e7962e6482f00"
+    },
+    {
+      "path": "reports/research-handoffs/20261211-1994-penghu-council-prepoll-incumbents.md",
+      "sha": "8d67e528c1de7ea1816d8e99e355610fcfda2874"
+    },
+    {
+      "path": "sources/history-expansion/research/1994-penghu-council-prepoll-incumbents/verify.py",
+      "sha": "2d41f5af0440f31c4ab405a993da9e1424deb2bd"
+    },
+    {
+      "path": "reports/research-handoffs/20261211-1994-penghu-township-registration.md",
+      "sha": "4fd37d8925297c6486fdc94401a54a40012550d8"
+    },
+    {
+      "path": "sources/history-expansion/research/1994-penghu-township-registration/verify.py",
+      "sha": "b4ff72d17c8dec0f49e852c31cd2576fb4c5c58b"
+    },
+    {
+      "path": "reports/research-handoffs/20261211-1990-penghu-township-electorates.md",
+      "sha": "31aebe744c03dd7d0737aea477f4e952fc596352"
+    },
+    {
+      "path": "sources/history-expansion/research/1990-penghu-township-electorates/evidence.json",
+      "sha": "e058b313dd4c48e3b712ae08cf2f89048a734f87"
+    },
+    {
+      "path": "sources/history-expansion/research/1990-penghu-township-electorates/verify.py",
+      "sha": "4e367ed93d75cedace4b41e78995b5b7b7101a4a"
+    },
+    {
+      "path": "reports/research-handoffs/20261211-1990-penghu-township-incumbency.md",
+      "sha": "b12facf3a3697adc5b32dc667419fb7d9ee325e7"
+    },
+    {
+      "path": "sources/history-expansion/research/1990-penghu-township-incumbency/evidence.json",
+      "sha": "673bf1eacee8276ff33f97a03a93b905228bd94f"
+    },
+    {
+      "path": "sources/history-expansion/research/1990-penghu-township-incumbency/verify.py",
+      "sha": "5acbb4d61f2fff7edae4aa7804401de2f8130619"
+    },
+    {
+      "path": "reports/research-handoffs/20261211-1990-penghu-explicit-party-recommendations.md",
+      "sha": "99f453b14556fd551d55a3181ce36d2b28726938"
+    },
+    {
+      "path": "sources/history-expansion/research/1990-penghu-explicit-party-recommendations/evidence.json",
+      "sha": "3ec69e037a51a57d0eaaa2f521a3ec285b8d3975"
+    },
+    {
+      "path": "sources/history-expansion/research/1990-penghu-explicit-party-recommendations/verify.py",
+      "sha": "4e867e86ccaccd1fb20401c9bcdd1f9fc78dbf2e"
+    }
+  ],
+  "limitations": [
+    "Original scans not independently re-fetched this round; prior acceptance limitations preserved.",
+    "Archive scripts are historical baseline checks, not executed.",
+    "1990 county-level tasks remain partial; no vote, data field or boundary increment.",
+    "Candidate only; archive PR conclusion requires unified release and live verification."
+  ]
+}

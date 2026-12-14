@@ -289,10 +289,11 @@ function islandLayout(extent,tier){
   const canonical=typeof insetDefinitions==='function'?insetDefinitions().find(q=>q.county===county):null;
   const frame=C.canvasInsetBox(canonical?.box||[l-5,t-5,r+5,b+14],[l,t,r,b],0);
   // Keep the shared island frame and place the name inside its bottom band.
-  // Only expand the frame when the source geometry truly falls outside it.
-  frame[3]=Math.max(frame[3],b+12);
+  // Reserve a real 23-unit caption band below the source geometry, even when
+  // a shared canvas frame is too short; never move or rescale the islands.
+  frame[3]=Math.max(frame[3],b+23);
   const exact=canonical&&frame.every((v,i)=>v===canonical.box[i]);
-  layouts.set(county,{title,x:canonical?.label?.[0]??(frame[0]+frame[2])/2,y:(b+frame[3])/2,box:frame,d:exact?canonical.d:undefined,extra:county==='金门县'&&exact?insetDefinitions().filter(q=>q.town==='乌坵乡'):[]});
+  layouts.set(county,{title,x:canonical?.label?.[0]??(frame[0]+frame[2])/2,y:(b+frame[3])/2,geometryBottom:b,box:frame,d:exact?canonical.d:undefined,extra:county==='金门县'&&exact?insetDefinitions().filter(q=>q.town==='乌坵乡'):[]});
  }
  return layouts;
 }
@@ -345,8 +346,8 @@ function updateMapLabels(layer,g,items,b,islands,index,interaction){layer.replac
   const label=svg('text',{x,y,'font-size':font,'font-weight':tier==='village'?500:650,'text-anchor':'middle','dominant-baseline':'middle',fill:'#234738',stroke:'#fff','stroke-width':font*.27,'paint-order':'stroke','stroke-linejoin':'round','data-label-tier':tier,'data-scope-id':item.key,class:'village-map-label'},item.text);label.style.textAnchor='middle';
   label.setAttribute('tabindex','0');label.setAttribute('role','button');label.setAttribute('aria-label',(tier==='village'?'查看结果：':'查看地图：')+item.text);label.style.pointerEvents='auto';label.onclick=()=>interaction.activate(item.key);label.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();label.onclick()}};interaction.bind(label,item.key);occupied.push(placed.box);layer.append(label);
   if(item.caption){
-   const [left,top,right,bottom]=islands.get(item.county).box;
-   const strip=[left+3,bottom-23+3,right-3,bottom-3];
+   const {box:[left,top,right,bottom],geometryBottom}=islands.get(item.county);
+   const strip=[left+3,geometryBottom+3,right-3,bottom-3];
    // The responsive CSS-pixel font can exceed the fixed map-coordinate caption strip.
    // Measure real SVG glyph bounds (including font fallback/baseline), then fit and center
    // within the strip without shifting the islands or altering the common canvas frame.
