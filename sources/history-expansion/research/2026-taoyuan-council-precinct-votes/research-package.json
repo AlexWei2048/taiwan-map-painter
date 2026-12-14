@@ -1,0 +1,308 @@
+{
+  "schemaVersion": 2,
+  "batchId": "2026-taoyuan-council-precinct-votes",
+  "baseSha": "85cd1448b198c6e72cd2ccea4ca6fb607c28b547",
+  "owner": "eggroll",
+  "tasks": [
+    {
+      "queue": "village-regular",
+      "taskId": "village:2026-council-regional:68000:source:2026-mayor:68000:桃園區",
+      "scope": "2026-11-28 / 桃园市 / regional / 桃园区 / 逐所候选票候选入库，不结案村里或边界字段",
+      "state": "ready"
+    },
+    {
+      "queue": "village-regular",
+      "taskId": "village:2026-council-regional:68000:source:2026-mayor:68000:龜山區",
+      "scope": "2026-11-28 / 桃园市 / regional / 龟山区 / 逐所候选票候选入库，不结案村里或边界字段",
+      "state": "ready"
+    },
+    {
+      "queue": "village-regular",
+      "taskId": "village:2026-council-regional:68000:source:2026-mayor:68000:八德區",
+      "scope": "2026-11-28 / 桃园市 / regional / 八德区 / 逐所候选票候选入库，不结案村里或边界字段",
+      "state": "ready"
+    },
+    {
+      "queue": "village-regular",
+      "taskId": "village:2026-council-regional:68000:source:2026-mayor:68000:蘆竹區",
+      "scope": "2026-11-28 / 桃园市 / regional / 芦竹区 / 逐所候选票候选入库，不结案村里或边界字段",
+      "state": "ready"
+    },
+    {
+      "queue": "village-regular",
+      "taskId": "village:2026-council-regional:68000:source:2026-mayor:68000:大園區",
+      "scope": "2026-11-28 / 桃园市 / regional / 大园区 / 逐所候选票候选入库，不结案村里或边界字段",
+      "state": "ready"
+    },
+    {
+      "queue": "village-regular",
+      "taskId": "village:2026-council-regional:68000:source:2026-mayor:68000:大溪區",
+      "scope": "2026-11-28 / 桃园市 / regional / 大溪区 / 逐所候选票候选入库，不结案村里或边界字段",
+      "state": "ready"
+    },
+    {
+      "queue": "village-regular",
+      "taskId": "village:2026-council-regional:68000:source:2026-mayor:68000:復興區",
+      "scope": "2026-11-28 / 桃园市 / regional / 复兴区 / 逐所候选票候选入库，不结案村里或边界字段",
+      "state": "ready"
+    },
+    {
+      "queue": "village-regular",
+      "taskId": "village:2026-council-regional:68000:source:2026-mayor:68000:中壢區",
+      "scope": "2026-11-28 / 桃园市 / regional / 中坜区 / 逐所候选票候选入库，不结案村里或边界字段",
+      "state": "ready"
+    },
+    {
+      "queue": "village-regular",
+      "taskId": "village:2026-council-regional:68000:source:2026-mayor:68000:平鎮區",
+      "scope": "2026-11-28 / 桃园市 / regional / 平镇区 / 逐所候选票候选入库，不结案村里或边界字段",
+      "state": "ready"
+    },
+    {
+      "queue": "village-regular",
+      "taskId": "village:2026-council-regional:68000:source:2026-mayor:68000:楊梅區",
+      "scope": "2026-11-28 / 桃园市 / regional / 杨梅区 / 逐所候选票候选入库，不结案村里或边界字段",
+      "state": "ready"
+    },
+    {
+      "queue": "village-regular",
+      "taskId": "village:2026-council-regional:68000:source:2026-mayor:68000:龍潭區",
+      "scope": "2026-11-28 / 桃园市 / regional / 龙潭区 / 逐所候选票候选入库，不结案村里或边界字段",
+      "state": "ready"
+    },
+    {
+      "queue": "village-regular",
+      "taskId": "village:2026-council-regional:68000:source:2026-mayor:68000:新屋區",
+      "scope": "2026-11-28 / 桃园市 / regional / 新屋区 / 逐所候选票候选入库，不结案村里或边界字段",
+      "state": "ready"
+    },
+    {
+      "queue": "village-regular",
+      "taskId": "village:2026-council-regional:68000:source:2026-mayor:68000:觀音區",
+      "scope": "2026-11-28 / 桃园市 / regional / 观音区 / 逐所候选票候选入库，不结案村里或边界字段",
+      "state": "ready"
+    },
+    {
+      "queue": "village-regular",
+      "taskId": "village:2026-council-plains:68000",
+      "scope": "2026-11-28 / 桃园市 / plains / 全市 / 逐所候选票候选入库，不结案村里或边界字段",
+      "state": "ready"
+    },
+    {
+      "queue": "village-regular",
+      "taskId": "village:2026-council-mountain:68000",
+      "scope": "2026-11-28 / 桃园市 / mountain / 全市 / 逐所候选票候选入库，不结案村里或边界字段",
+      "state": "ready"
+    }
+  ],
+  "files": [
+    {
+      "path": "cec-68000-council.xls.gz",
+      "role": "raw",
+      "sha256": "c42c368599b52542dd877701d8475d906c388eaa8fa0944d2d8e45b4e2d8cc4a"
+    },
+    {
+      "path": "candidate-votes.csv.gz",
+      "role": "structured",
+      "sha256": "1203fc5d48d42e55ac5eaa396e4457a96bb476b4780e3b826ef53c5d60ce8506"
+    },
+    {
+      "path": "regional-candidate-votes.csv.gz",
+      "role": "structured",
+      "sha256": "fdff5d3e321e81486eaeda17495a487b5361352e6917b0958684327e04f734fb"
+    },
+    {
+      "path": "intake-csv.tar.gz",
+      "role": "candidate",
+      "sha256": "8004c9cc49a3e7e904ee2a7a4f47fb1c49eab7e8610624eb7733fcd3bcf93ca3"
+    },
+    {
+      "path": "intake-evidence.json",
+      "role": "evidence",
+      "sha256": "c7ccd0c465402ab3d4ee7d2a98c77f5ecc1018f942c4b0d599281fa0287e277f"
+    },
+    {
+      "path": "intake-manifest.json",
+      "role": "evidence",
+      "sha256": "d1febda66ec94a09774a995bc4f2e20da953533d28cbf7407e551ea590d8b40a"
+    },
+    {
+      "path": "verification.json",
+      "role": "reconciliation",
+      "sha256": "dc084303f213155fcaf555c2bb4c9acd46eaa76ff50ec20c470f0b8f3388281b"
+    },
+    {
+      "path": "regional-verification.json",
+      "role": "reconciliation",
+      "sha256": "7c5963c0a5daa5fcbf483f81d08cbbbbcdac57e232d8baa046345a140afad126"
+    },
+    {
+      "path": "verify.py",
+      "role": "replay",
+      "sha256": "2163e3d9bbb734b9448512f6fad09012573f496c74e1aac8a9ca322b0a8cb8e4"
+    },
+    {
+      "path": "verify-special.py",
+      "role": "replay",
+      "sha256": "db194df28d3402209c84942f393a79f87d3321c4b5b726de5704d034c402bfd2"
+    },
+    {
+      "path": "build-intake.py",
+      "role": "replay",
+      "sha256": "299317bcd8a877c33b942191b7905351aac6f6c07f23f03b0d661c53e0926a7e"
+    },
+    {
+      "path": "check-reader.py",
+      "role": "replay",
+      "sha256": "552a3f737a6dd5e1783b2521bc2c10a98a0ac0f0c8fcc2ae143419f50915aec2"
+    },
+    {
+      "path": "intake-remaining.json",
+      "role": "remaining",
+      "sha256": "5891e35ecad1d37e41299aefefa51e58160fcb8fbed7126b722182a8f9d333bd"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "cec-68000-council-xls",
+      "url": "https://vote.cec.gov.tw/home/assets/all.zip",
+      "locator": "縣表3-2-68000，第1–14選舉區，各票格的工作表与行列见 CSV",
+      "rawPath": "cec-68000-council.xls.gz",
+      "rawEncoding": "gzip",
+      "rawSha256": "953d8d9d2ea1746d47caccff0176093d87a5f7fd26b8231a564dd35d3cc98e54",
+      "readStatus": "record",
+      "primary": {
+        "cec": "record",
+        "nccu": "unchecked",
+        "taiwanvotes": "unchecked"
+      }
+    }
+  ],
+  "checks": [
+    {
+      "id": "council:68000:01",
+      "kind": "turnout",
+      "electorate": 383411,
+      "cast": 234938,
+      "valid": 231880,
+      "invalid": 3058
+    },
+    {
+      "id": "council:68000:02",
+      "kind": "turnout",
+      "electorate": 152466,
+      "cast": 89714,
+      "valid": 88204,
+      "invalid": 1510
+    },
+    {
+      "id": "council:68000:03",
+      "kind": "turnout",
+      "electorate": 170607,
+      "cast": 103239,
+      "valid": 101463,
+      "invalid": 1776
+    },
+    {
+      "id": "council:68000:04",
+      "kind": "turnout",
+      "electorate": 134721,
+      "cast": 83885,
+      "valid": 82458,
+      "invalid": 1427
+    },
+    {
+      "id": "council:68000:05",
+      "kind": "turnout",
+      "electorate": 72347,
+      "cast": 42163,
+      "valid": 41218,
+      "invalid": 945
+    },
+    {
+      "id": "council:68000:06",
+      "kind": "turnout",
+      "electorate": 76348,
+      "cast": 47746,
+      "valid": 46840,
+      "invalid": 906
+    },
+    {
+      "id": "council:68000:07",
+      "kind": "turnout",
+      "electorate": 351659,
+      "cast": 213718,
+      "valid": 209813,
+      "invalid": 3905
+    },
+    {
+      "id": "council:68000:08",
+      "kind": "turnout",
+      "electorate": 180258,
+      "cast": 110749,
+      "valid": 108883,
+      "invalid": 1866
+    },
+    {
+      "id": "council:68000:09",
+      "kind": "turnout",
+      "electorate": 146522,
+      "cast": 88203,
+      "valid": 86715,
+      "invalid": 1488
+    },
+    {
+      "id": "council:68000:10",
+      "kind": "turnout",
+      "electorate": 102011,
+      "cast": 61312,
+      "valid": 60287,
+      "invalid": 1025
+    },
+    {
+      "id": "council:68000:11",
+      "kind": "turnout",
+      "electorate": 41590,
+      "cast": 27693,
+      "valid": 27095,
+      "invalid": 598
+    },
+    {
+      "id": "council:68000:12",
+      "kind": "turnout",
+      "electorate": 62345,
+      "cast": 37877,
+      "valid": 37278,
+      "invalid": 599
+    },
+    {
+      "id": "council:68000:13",
+      "kind": "turnout",
+      "electorate": 35436,
+      "cast": 15610,
+      "valid": 15298,
+      "invalid": 312
+    },
+    {
+      "id": "council:68000:14",
+      "kind": "turnout",
+      "electorate": 28214,
+      "cast": 14981,
+      "valid": 14657,
+      "invalid": 324
+    }
+  ],
+  "candidates": [],
+  "candidateDelivery": {
+    "kind": "bulk_loader_input_not_scalar_replacement",
+    "artifact": "intake-csv.tar.gz",
+    "candidateEvidenceId": "cec-68000-council-xls"
+  },
+  "remaining": [
+    "主 Chat 尚未独立验收或接入，未写正式生产分片。",
+    "平地山地逐所票没有拟造的村里键；不把跨里范围或参考地理当法定村里。",
+    "八德大信里 0483 票表和同票种查询支持统计核对，签章辖区仍待核。",
+    "大园山地 0673 合报10票不拆；不推定当届精确边界。",
+    "政大、TaiwanVotes 逐所数据未查询，非无记录。"
+  ]
+}

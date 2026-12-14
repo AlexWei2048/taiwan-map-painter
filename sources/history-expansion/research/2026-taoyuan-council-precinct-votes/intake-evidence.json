@@ -1,0 +1,34 @@
+{
+  "evidence": [
+    {
+      "id": "cec-68000-council-xls",
+      "url": "https://vote.cec.gov.tw/home/assets/all.zip",
+      "locator": "縣表3-2-68000，第1–14選舉區，各票格的工作表与行列见 CSV",
+      "rawPath": "cec-68000-council.xls.gz",
+      "rawEncoding": "gzip",
+      "rawSha256": "953d8d9d2ea1746d47caccff0176093d87a5f7fd26b8231a564dd35d3cc98e54",
+      "readStatus": "record",
+      "primary": {
+        "cec": "record",
+        "nccu": "unchecked",
+        "taiwanvotes": "unchecked"
+      }
+    }
+  ],
+  "statisticalJoinEvidence": {
+    "id": "cec-station-tabulations",
+    "status": "previous_transcription_not_independent_source",
+    "inputs": [
+      {
+        "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/85cd1448b198c6e72cd2ccea4ca6fb607c28b547/sources/history-expansion/research/2026-taoyuan-regional-council-village-returns/station-statistics.json.gz",
+        "sha256": "cf06530cf242eda4463e5fb9c866c82f331f1a77541b3aab22522ff9e76cd054"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/817587cd010fc0dd8bd6bdb1496db3de432896e8/sources/history-expansion/research/2026-taoyuan-special-council-village-returns/station-ballot-statistics.json.gz",
+        "sha256": "07605cb7d9b2935b1d6fabfd5686f880ddb710b1ee7eade6d620bf4d4898a15a"
+      }
+    ],
+    "locator": "统计页代号和所号随 CSV",
+    "newData": false
+  }
+}

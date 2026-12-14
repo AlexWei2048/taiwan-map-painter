@@ -1,0 +1,151 @@
+{
+  "electionDate": "2026-11-28",
+  "countyCode": "68000",
+  "member": "全國投開票所一覽表/計票/68000桃園市/縣表3-2-68000(桃園市)-115年桃園市縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+  "relatedPRs": [
+    788,
+    830
+  ],
+  "ballots": [
+    {
+      "district": 13,
+      "ballot": "plains",
+      "stations": 1479,
+      "candidateCells": 8874,
+      "zeroCandidateCells": 6116,
+      "townSubtotalsMatched": 13,
+      "priorVillageGroupsMatched": 526,
+      "candidateTotals": {
+        "council:68000:13:003": 3269,
+        "council:68000:13:001": 2763,
+        "council:68000:13:006": 1161,
+        "council:68000:13:005": 2855,
+        "council:68000:13:002": 2943,
+        "council:68000:13:004": 2307
+      },
+      "candidateRoster": {
+        "council:68000:13:003": "林志強",
+        "council:68000:13:001": "王仙蓮",
+        "council:68000:13:006": "李鴻志",
+        "council:68000:13:005": "楊進福",
+        "council:68000:13:002": "陳卉蓁",
+        "council:68000:13:004": "張秀菊"
+      },
+      "effective": 15298,
+      "positiveElectorateCombinedSourceRows": []
+    },
+    {
+      "district": 14,
+      "ballot": "mountain",
+      "stations": 1479,
+      "candidateCells": 11832,
+      "zeroCandidateCells": 8943,
+      "townSubtotalsMatched": 13,
+      "priorVillageGroupsMatched": 514,
+      "candidateTotals": {
+        "council:68000:14:007": 1116,
+        "council:68000:14:003": 1421,
+        "council:68000:14:002": 3736,
+        "council:68000:14:004": 1573,
+        "council:68000:14:008": 1883,
+        "council:68000:14:001": 2396,
+        "council:68000:14:005": 2125,
+        "council:68000:14:006": 407
+      },
+      "candidateRoster": {
+        "council:68000:14:007": "邱伯倫",
+        "council:68000:14:003": "張倉豪",
+        "council:68000:14:002": "簡志偉",
+        "council:68000:14:004": "謝卓儒",
+        "council:68000:14:008": "曾庭筠",
+        "council:68000:14:001": "陳瑛",
+        "council:68000:14:005": "蘇偉恩",
+        "council:68000:14:006": "林秋霖"
+      },
+      "effective": 14657,
+      "positiveElectorateCombinedSourceRows": [
+        {
+          "station": "0673",
+          "town": "大園區",
+          "label": "大海里、竹圍里",
+          "effective": 10,
+          "excelRow": 683,
+          "labelContinuationExcelRow": 684
+        }
+      ]
+    }
+  ],
+  "groupDisagreements": [],
+  "accountedByAdditionalPrecinct": [
+    {
+      "ballot": "plains",
+      "town": "八德區",
+      "village": "大信里",
+      "oldStations": [
+        "0484"
+      ],
+      "additionalStation": "0483",
+      "additionalExcelRow": 491,
+      "verifiedExcelSubtotal": {
+        "council:68000:13:003": 19,
+        "council:68000:13:001": 18,
+        "council:68000:13:006": 13,
+        "council:68000:13:005": 7,
+        "council:68000:13:002": 11,
+        "council:68000:13:004": 18
+      },
+      "additionalCandidateVotes": {
+        "council:68000:13:003": 3,
+        "council:68000:13:001": 7,
+        "council:68000:13:006": 5,
+        "council:68000:13:005": 0,
+        "council:68000:13:002": 5,
+        "council:68000:13:004": 2
+      },
+      "additionalStatistics": {
+        "registered_voters": 59,
+        "ballots_cast": 23,
+        "valid_votes": 22,
+        "invalid_votes": 1
+      },
+      "scopeEvidence": "official XLS printed village + vote-specific CEC lookup + exact village reconciliation; signed paper not established"
+    },
+    {
+      "ballot": "mountain",
+      "town": "八德區",
+      "village": "大信里",
+      "oldStations": [
+        "0484"
+      ],
+      "additionalStation": "0483",
+      "additionalExcelRow": 491,
+      "verifiedExcelSubtotal": {
+        "council:68000:14:007": 7,
+        "council:68000:14:003": 0,
+        "council:68000:14:002": 6,
+        "council:68000:14:004": 5,
+        "council:68000:14:008": 6,
+        "council:68000:14:001": 4,
+        "council:68000:14:005": 3,
+        "council:68000:14:006": 1
+      },
+      "additionalCandidateVotes": {
+        "council:68000:14:007": 2,
+        "council:68000:14:003": 0,
+        "council:68000:14:002": 2,
+        "council:68000:14:004": 0,
+        "council:68000:14:008": 2,
+        "council:68000:14:001": 3,
+        "council:68000:14:005": 1,
+        "council:68000:14:006": 1
+      },
+      "additionalStatistics": {
+        "registered_voters": 22,
+        "ballots_cast": 11,
+        "valid_votes": 11,
+        "invalid_votes": 0
+      },
+      "scopeEvidence": "official XLS printed village + vote-specific CEC lookup + exact village reconciliation; signed paper not established"
+    }
+  ]
+}

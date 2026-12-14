@@ -1,0 +1,34 @@
+{
+  "evidence": [
+    {
+      "id": "cec-67000-council-xls",
+      "url": "https://vote.cec.gov.tw/home/assets/all.zip",
+      "locator": "縣表3-2-67000，第1–13選舉區，精确行列及续行见 CSV",
+      "rawPath": "cec-67000-council.xls.gz",
+      "rawEncoding": "gzip",
+      "rawSha256": "e08697edf977cb6fadb77389332c78cff54d39b0d5a4b3dda2fa3cd29d559047",
+      "readStatus": "record",
+      "primary": {
+        "cec": "record",
+        "nccu": "unchecked",
+        "taiwanvotes": "unchecked"
+      }
+    }
+  ],
+  "statisticalJoinEvidence": {
+    "id": "cec-station-tabulations",
+    "status": "previous_transcription_not_independent_source",
+    "inputs": [
+      {
+        "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/85cd1448b198c6e72cd2ccea4ca6fb607c28b547/sources/history-expansion/research/2026-tainan-regional-council-village-returns/station-statistics.json.gz",
+        "sha256": "440998f35f08be5363e9a7008c4c694d781f35d293763059eec1d10bc6ddafec"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/8e4fd2c9492234c616ea66a7ebbeb5b1f9bc1492/sources/history-expansion/research/2026-tainan-indigenous-council-village-returns/station-ballot-statistics.json.gz",
+        "sha256": "6cef67eb3548d86375417672f68250b82893fec355892992329294ec8c071d01"
+      }
+    ],
+    "locator": "原表统计页与所号随 CSV",
+    "newData": false
+  }
+}

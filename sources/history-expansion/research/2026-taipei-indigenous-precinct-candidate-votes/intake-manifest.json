@@ -1,0 +1,73 @@
+{
+  "status": "candidate_intake_not_production",
+  "baselineMain": "3daacf625656d39e0281b376e146282f3d6da8e6",
+  "sourceResearch": "3758a138676eb01d54a5e352df2a9b4cba56e087",
+  "electionDate": "2026-11-28",
+  "countyCode": "63000",
+  "office": "council",
+  "resultVersion": "official_opening_workbook",
+  "officialWorkbook": {
+    "url": "https://vote.cec.gov.tw/home/assets/all.zip",
+    "sheetPattern": "第1–8選舉區",
+    "member": "縣表3-2-63000",
+    "zipSha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d",
+    "xlsSha256": "d65ca9113e6ad4af2e9ac13091ab77d6ace36f7de522c280db08483bd1345612"
+  },
+  "inputs": {
+    "candidate-votes.csv.gz": {
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/3758a138676eb01d54a5e352df2a9b4cba56e087/sources/history-expansion/research/2026-taipei-indigenous-precinct-candidate-votes/candidate-votes.csv.gz",
+      "sha256": "767f148e82272e4c9c67908b6e4eae963a0dee891c82420f83ad1071f2de8d03"
+    },
+    "regional-candidate-votes.csv.gz": {
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/3758a138676eb01d54a5e352df2a9b4cba56e087/sources/history-expansion/research/2026-taipei-indigenous-precinct-candidate-votes/regional-candidate-votes.csv.gz",
+      "sha256": "d85515cfdfa5a8ebf2c16d62a1595b53c7b14ea95493b9a27591d1e8a5e9158b"
+    },
+    "history-2026.json": {
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/3daacf625656d39e0281b376e146282f3d6da8e6/assets/history-2026.json",
+      "sha256": "22122c3afa097293f7f1a5801449cdd00035d627d48695d1b0183f7d1063e7db"
+    },
+    "regional-villages.json": {
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/3daacf625656d39e0281b376e146282f3d6da8e6/assets/village-elections/2026-council-regional/63000.json",
+      "sha256": "9f2f70abf4d7415e24d43b9ed45e7bc9d09cd5509dc19fb537791652f87d7bca"
+    },
+    "regional-statistics.json.gz": {
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/3daacf625656d39e0281b376e146282f3d6da8e6/sources/history-expansion/research/2026-taipei-regional-council-village-returns/station-statistics.json.gz",
+      "sha256": "c942c797372417caf3c16a01e3312650e5c34d2399df4b235bd725f3ac3120b7"
+    },
+    "special-statistics.json.gz": {
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/5abf8d40f1c930caaddbe0190bfefe4bb7407aed/sources/history-expansion/research/2026-taipei-special-council-village-returns/station-ballot-statistics.json.gz",
+      "sha256": "d96a592ec003d96a103996af649ecd507af83f98b2309dbef54cdea5511111f1"
+    }
+  },
+  "package": {
+    "file": "intake-csv.tar.gz",
+    "sha256": "8bda50e148c3711a4a718a6460d221457282feb06bd73d55e7d0930b186e236c",
+    "members": {
+      "station-voting-statistics.csv": "bd6339a7b29fb1ebfb0750ab2848820cb2c2797f84b04f72361165de789f664e",
+      "station-candidate-votes.csv": "94bb24467f3bc404da72d638d55e2ada4a7aa986edcaab1963c633d808dafe7c"
+    }
+  },
+  "key": [
+    "election_date",
+    "county_code",
+    "office",
+    "ballot",
+    "district_id",
+    "station"
+  ],
+  "stationStatisticsRecords": 5370,
+  "candidateVoteRecords": 37127,
+  "candidateRecordsByBallot": {
+    "regional": 28177,
+    "plains": 3580,
+    "mountain": 5370
+  },
+  "matchedRegionalVillageUnits": 456,
+  "matchedDistricts": 8,
+  "statisticsIncludedFor": "validation_and_join_not_new_research_values",
+  "productionWriteBlockers": [
+    "existing_2026_builder_registry_requires_main_chat_admission",
+    "special_ballots_no_production_unit_id_asserted",
+    "historical_geometry_not_confirmed"
+  ]
+}

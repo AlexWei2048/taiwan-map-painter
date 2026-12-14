@@ -1,0 +1,73 @@
+{
+  "status": "candidate_intake_not_production",
+  "baselineMain": "85cd1448b198c6e72cd2ccea4ca6fb607c28b547",
+  "sourceResearch": "7373d5721498cc5b45c8fd382a55488d9f2e8508",
+  "electionDate": "2026-11-28",
+  "countyCode": "68000",
+  "office": "council",
+  "resultVersion": "official_opening_workbook",
+  "officialWorkbook": {
+    "url": "https://vote.cec.gov.tw/home/assets/all.zip",
+    "sheetPattern": "第1–14選舉區",
+    "member": "縣表3-2-68000",
+    "zipSha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d",
+    "xlsSha256": "953d8d9d2ea1746d47caccff0176093d87a5f7fd26b8231a564dd35d3cc98e54"
+  },
+  "inputs": {
+    "candidate-votes.csv.gz": {
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/7373d5721498cc5b45c8fd382a55488d9f2e8508/sources/history-expansion/research/2026-taoyuan-council-precinct-votes/candidate-votes.csv.gz",
+      "sha256": "1203fc5d48d42e55ac5eaa396e4457a96bb476b4780e3b826ef53c5d60ce8506"
+    },
+    "regional-candidate-votes.csv.gz": {
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/7373d5721498cc5b45c8fd382a55488d9f2e8508/sources/history-expansion/research/2026-taoyuan-council-precinct-votes/regional-candidate-votes.csv.gz",
+      "sha256": "fdff5d3e321e81486eaeda17495a487b5361352e6917b0958684327e04f734fb"
+    },
+    "history-2026.json": {
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/85cd1448b198c6e72cd2ccea4ca6fb607c28b547/assets/history-2026.json",
+      "sha256": "22122c3afa097293f7f1a5801449cdd00035d627d48695d1b0183f7d1063e7db"
+    },
+    "village.json": {
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/85cd1448b198c6e72cd2ccea4ca6fb607c28b547/assets/village-elections/2026-council-regional/68000.json",
+      "sha256": "d30146818f6e85651fac72221fb77910fe095bdd9b85738667632621608c47f1"
+    },
+    "station-statistics.json.gz": {
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/85cd1448b198c6e72cd2ccea4ca6fb607c28b547/sources/history-expansion/research/2026-taoyuan-regional-council-village-returns/station-statistics.json.gz",
+      "sha256": "cf06530cf242eda4463e5fb9c866c82f331f1a77541b3aab22522ff9e76cd054"
+    },
+    "station-ballot-statistics.json.gz": {
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/817587cd010fc0dd8bd6bdb1496db3de432896e8/sources/history-expansion/research/2026-taoyuan-special-council-village-returns/station-ballot-statistics.json.gz",
+      "sha256": "07605cb7d9b2935b1d6fabfd5686f880ddb710b1ee7eade6d620bf4d4898a15a"
+    }
+  },
+  "package": {
+    "file": "intake-csv.tar.gz",
+    "sha256": "8004c9cc49a3e7e904ee2a7a4f47fb1c49eab7e8610624eb7733fcd3bcf93ca3",
+    "members": {
+      "station-voting-statistics.csv": "8ccbd448c165393de608f33d04991d9bb8427247892b7ac76f1381391f6b396a",
+      "station-candidate-votes.csv": "d34e1ebc2d64306074f1db01853d20851b1fbdb2d11fde35dd84104c3d8e603a"
+    }
+  },
+  "key": [
+    "election_date",
+    "county_code",
+    "office",
+    "ballot",
+    "district_id",
+    "station"
+  ],
+  "stationStatisticsRecords": 4437,
+  "candidateVoteRecords": 36714,
+  "candidateRecordsByBallot": {
+    "regional": 16008,
+    "plains": 8874,
+    "mountain": 11832
+  },
+  "matchedRegionalVillageUnits": 529,
+  "matchedDistricts": 14,
+  "statisticsIncludedFor": "validation_and_join_not_new_research_values",
+  "productionWriteBlockers": [
+    "existing_2026_builder_registry_requires_main_chat_admission",
+    "special_ballots_no_production_unit_id_asserted",
+    "historical_geometry_not_confirmed"
+  ]
+}

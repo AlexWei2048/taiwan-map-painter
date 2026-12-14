@@ -4057,9 +4057,14 @@ test('Observation topics remain isolated from the history map and removed batch 
  await page.locator('#observationContent table').waitFor({timeout:90000});
  assert.match(await page.locator('#observationContent').textContent(),/县市议员/);
  await page.locator('[data-observation="candidate"]').click();await page.locator('#observationContent input[type=search]').fill('蒋万安');await page.locator('#observationContent button[type=submit]').click();
+ const card=page.locator('#observationContent .spectrum-card-grid .search-result-card').filter({hasText:'蒋万安'}).first();
+ await card.waitFor({timeout:90000});assert.match(await card.textContent(),/蒋万安/);
+ const display=page.locator('#observationContent select').filter({has:page.locator('option[value="timeline"]')});
+ assert.equal(await display.inputValue(),'cards');
+ await display.selectOption('table');
  await page.locator('#observationContent table').waitFor({timeout:90000});
- assert.match(await page.locator('#observationContent').textContent(),/蒋万安/);
- await page.locator('#observationContent select').filter({has:page.locator('option[value="timeline"]')}).selectOption('timeline');
+ assert.match(await page.locator('#observationContent table').textContent(),/蒋万安/);
+ await display.selectOption('timeline');
  await page.locator('.observation-timeline-item').first().waitFor();assert.ok(await page.locator('.observation-timeline-item').count()>0);
  await page.locator('#categoryHistory').click();await page.locator('#mapWithKey').waitFor({state:'visible'});assert.equal(await page.locator('#observationContent').isVisible(),false);
  assert.equal(await page.locator('#historyBatchDownload').count(),0);
