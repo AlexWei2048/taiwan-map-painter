@@ -2903,7 +2903,7 @@
       "id": "village-printed-reporting:2026-council:scope-difference-reconciliation-828",
       "owner": "主 Chat",
       "branch": "chat/20261214-reporting-scope-reconciliation",
-      "state": "candidate_prepared_pending_specialized_import",
+      "state": "candidate_staged_pending_specialized_tests_and_release",
       "baselineMain": "78c81dac032e9ca11d89b8e4930c516eb1d23344",
       "researchPRs": [
         828,
@@ -2919,14 +2919,17 @@
         "newVillageVoteCells": 0,
         "newPrecinctVoteCells": 0,
         "newVillageMappings": 0,
-        "exactBoundaryIncrement": 0
+        "exactBoundaryIncrement": 0,
+        "stagedPrintedReportingUnits": 8,
+        "stagedPrintedStatisticsFields": 32
       },
       "remaining": [
-        "专用导入与审计更新后正式验收",
-        "原始隔离记录和旧部分统计继续保存",
+        "专项测试及统一生成报告",
+        "旧部分统计与原隔离证据保留，不计为重复数据",
         "法定范围和独立来源核验",
         "统一发布与线上核验"
-      ]
+      ],
+      "previousState": "candidate_prepared_pending_specialized_import"
     }
   ]
 }
