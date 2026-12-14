@@ -43,9 +43,9 @@ jobs:
           test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
           test "$(git ls-remote origin refs/heads/main | cut -f1)" = 43d2de0f4c3e6714f76fb08f20e9268967f8c26d
           test "$(git ls-remote origin "$GITHUB_REF" | cut -f1)" = "$GITHUB_SHA"
-          git add -- assets/village-precincts/2026-council-reporting-*.json sources/villages/research-ledger.json reports/village-completeness.json reports/village-completeness.md reports/village-evaluation.json reports/village-backfill-queue.json scripts/village-evaluation.cjs history-coverage.js history-loader.js index.html docs/village-elections.md WORK_PROGRESS.md
-          # Only this audited conflict archive is intentionally tracked under ignored sources/.
-          git add -f -- sources/villages/2026-council-reporting-held.json
+          git add -- assets/village-precincts/2026-council-reporting-*.json reports/village-completeness.json reports/village-completeness.md reports/village-evaluation.json reports/village-backfill-queue.json scripts/village-evaluation.cjs history-coverage.js history-loader.js index.html docs/village-elections.md WORK_PROGRESS.md
+          # Only these two explicit audited evidence/ledger paths are tracked under ignored sources/.
+          git add -f -- sources/villages/2026-council-reporting-held.json sources/villages/research-ledger.json
           git diff --cached --check
           test -z "$(git diff --name-only)"
           git config user.name 'github-actions[bot]'
