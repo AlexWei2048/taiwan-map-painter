@@ -110,17 +110,51 @@
         "samePriorPartial": 156
       },
       "heldRows": 1
+    },
+    {
+      "countyCode": "64000",
+      "ballot": "plains",
+      "file": "assets/village-precincts/2026-council-reporting-64000-plains.json",
+      "sha256": "e89527da4f42fcf03be79564b5f01e6ff0db23ae5341b5b51ddb9c169e21216d",
+      "counts": {
+        "rows": 296,
+        "statisticsFields": 1184,
+        "stationRows": 618,
+        "controls": 888,
+        "zero": 94,
+        "combined": 16,
+        "noPriorPartial": 105,
+        "samePriorPartial": 191
+      },
+      "heldRows": 0
+    },
+    {
+      "countyCode": "64000",
+      "ballot": "mountain",
+      "file": "assets/village-precincts/2026-council-reporting-64000-mountain.json",
+      "sha256": "c52743ba8073eab42765da2169cb1505374962e45357abaf2ffff8fc0b157474",
+      "counts": {
+        "rows": 293,
+        "statisticsFields": 1172,
+        "stationRows": 745,
+        "controls": 650,
+        "zero": 74,
+        "combined": 9,
+        "noPriorPartial": 85,
+        "samePriorPartial": 208
+      },
+      "heldRows": 0
     }
   ],
   "totals": {
-    "rows": 896,
-    "statisticsFields": 3584,
-    "stationRows": 1719,
-    "controls": 4182,
-    "zero": 479,
-    "combined": 25,
-    "noPriorPartial": 489,
-    "samePriorPartial": 407
+    "rows": 1485,
+    "statisticsFields": 5940,
+    "stationRows": 3082,
+    "controls": 5720,
+    "zero": 647,
+    "combined": 50,
+    "noPriorPartial": 679,
+    "samePriorPartial": 806
   },
   "held": {
     "file": "sources/villages/2026-council-reporting-held.json",
@@ -161,9 +195,24 @@
   "newExactBoundaries": 0,
   "limitations": [
     "partial original printed statistics only",
-    "407 same-valued prior partial groups; no repeated research increment",
-    "489 groups with no prior partial statistic",
-    "8 held old partial differences and 44 earlier conflicts preserved",
+    "806 same-valued prior partial groups; no repeated research increment",
+    "679 groups with no prior partial statistic",
+    "8 held old partial differences and 44 earlier conflicts preserved; 221 Kaohsiung reporting groups separately excluded, not classified as conflicts",
     "no complete village shard, no task closure, no geographical allocation"
-  ]
+  ],
+  "kaohsiungAcceptance": {
+    "pr": 914,
+    "head": "807e5c9914f69da25e44a20b0dd08237ba393c40",
+    "run": 49210665670,
+    "artifact": 16716337759,
+    "artifactSha256": "ec76bb7eacb224be68391c84bd59002b67abcf8d9a611919e741495f6f8fc7ac",
+    "candidateSha256": "c620f3d0e4a0f69509e4bd181b9d3971dfadfc076fc67c380f1c6ef7675aa52e",
+    "heldSha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "researchPRs": [
+      829
+    ],
+    "sourceHead": "366ca206e424e778fa3ecdacbd786b31b10e933c",
+    "dependencyReleaseHead": "4ccd543fabc2ddaa7f389aca81fbaf1682d63d59"
+  },
+  "excludedKaohsiungReportingGroups": 221
 }

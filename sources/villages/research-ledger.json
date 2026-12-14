@@ -2700,6 +2700,40 @@
         "8组旧部分统计差异及44组既有冲突",
         "完整村里票表及当届准确边界"
       ]
+    },
+    {
+      "id": "village-printed-reporting:2026-council:kaohsiung",
+      "owner": "主 Chat",
+      "branch": "chat/20261214-kaohsiung-reporting-stage",
+      "claimedAt": "2026-12-14",
+      "state": "original_replay_passed_staged_pending_release_ci",
+      "baselineMain": "43d2de0f4c3e6714f76fb08f20e9268967f8c26d",
+      "dependencyReleasePR": 913,
+      "dependencyReleaseHead": "4ccd543fabc2ddaa7f389aca81fbaf1682d63d59",
+      "researchPRs": [
+        829
+      ],
+      "candidatePR": 914,
+      "candidateArtifact": 16716337759,
+      "replayRun": 49210665670,
+      "evidence": "assets/village-precincts/2026-council-reporting-intake.json",
+      "results": {
+        "printedReportingUnits": 589,
+        "printedStatisticsFields": 2356,
+        "noPriorPartialGroups": 190,
+        "samePriorPartialGroups": 399,
+        "heldGroups": 0,
+        "newVillageVoteCells": 0,
+        "newVillageMappings": 0,
+        "exactBoundaryIncrement": 0
+      },
+      "remaining": [
+        "确认#913正式合并及上线",
+        "最新main无冲突再整合并统一发布",
+        "其他主要来源独立核验",
+        "法定分票种村里映射、准确边界",
+        "221组尚未接入原印范围含左营0635异文"
+      ]
     }
   ]
 }
