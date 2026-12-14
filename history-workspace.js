@@ -618,7 +618,7 @@
   const geographicArea=overviewArea&&indexed?.contestsById?.get(overviewArea)?.district_name||
    (overviewScope==='town'?overviewArea.startsWith('town:')?overviewArea.slice(5).split('|')[0]:overviewArea:'');
   const district=['district','town'].includes(overviewScope)?
-   (['governor','national-assembly','provincial-council'].includes(state.office)?geographicArea:scoped?.result?.contests?.[0]?.district_name||geographicArea)||'':'';
+   (overviewScope==='town'||['governor','national-assembly','provincial-council'].includes(state.office)?geographicArea:scoped?.result?.contests?.[0]?.district_name||geographicArea)||'':'';
   const identity=scoped?.result?.contests?.length===1&&state.office==='council'?
    labels[scoped.result.contests[0].electorate]||'议员':name;
   title.textContent=[displayYear(state.year,state.office)+'年',all?(['governor','provincial-council'].includes(state.office)?'台湾省':'全部地区（含金门、马祖）'):county,district,
@@ -726,13 +726,19 @@
    if(state.office==='governor'){const area=el('historyTownFocus')?.value||'';const town=state.level==='town'&&!!state.county&&!!area;return governorRegionData(indexed,{...state,scope:town?'town':state.county?'county':'all',area},csvSimplify);}
    if(state.office==='council'&&state.level==='town')return councilTownResult(indexed,{...state,focus:el('historyFocus')?.value||'',town:el('historyTownFocus')?.value||''});
    if(state.office==='legislative'){
-    const town=state.level==='town'&&!!state.county,area=town?(el('historyTownFocus')?.value||(!el('historyFocus')?.value?.startsWith('district:')?el('historyFocus')?.value||'':'')):'';
-    const data=root.HistoryLegislativeData?.localResult(indexed,{year:state.year,electorate:state.electorate,scope:town?'town':state.county?'county':'all',county:state.county,area,focus:el('historyFocus')?.value||''});
+    const town=state.level==='town'&&!!state.county,focus=el('historyFocus')?.value||'',townArea=el('historyTownFocus')?.value||(!focus.startsWith('district:')?focus:'');
+    const district=state.level==='district'&&!!state.county&&!!focus&&state.electorate==='regional';
+    const contest=district?indexed.snapshot.contests.find(c=>c.county_name===state.county&&c.electorate==='regional'&&c.district_name===(focus.startsWith('district:')?focus.slice(9).split('|').slice(1).join('|'):focus)):null;
+    if(district&&!contest)return null;
+    const data=root.HistoryLegislativeData?.localResult(indexed,{year:state.year,electorate:state.electorate,scope:town?'town':district?'district':state.county?'county':'all',county:state.county,area:town?townArea:contest?.contest_id||'',focus});
     const result=data?.result||null;
     return {result,overview:data?.overview||null};
    }
    // Never fall back to all counties when the chosen historical county is absent.
-   if(state.county)return overviewRegionData(indexed,{...state,scope:'county'});
+   if(state.county){
+    const target=sidebarOverviewTarget();
+    return overviewRegionData(indexed,{...state,...target});
+   }
    const result=root.HistoryCore.filter(indexed,{year:state.year,office:state.office,electorate:state.electorate});
    return {result,overview:root.HistoryCore.overview(result)};
   });

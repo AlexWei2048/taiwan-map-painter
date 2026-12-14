@@ -10,7 +10,11 @@ test('County overview never shows candidate totals for a non-election or borrows
  const x=W.overviewRegionData(C.index(snap),{year:1994,office:'township',scope:'county',county:'乙市'});
  assert.equal(x.noElection,true);assert.equal(x.overview.hidePeopleMetrics,true);assert.equal(W.overviewCards(x.overview).some(c=>c.group==='people'),false);
  assert.equal(W.overviewRegionData(C.index(snap),{year:1994,office:'township',scope:'county',county:'丙市'}),null);
- const src=fs.readFileSync('history-workspace.js','utf8');assert.match(src,/if\(state\.county\)return overviewRegionData\(indexed,\{\.\.\.state,scope:'county'\}\)/);
+ const selection={year:1994,office:'township',county:'乙市',level:'town'};
+ const target=W.focusedOverviewTarget(C.index(snap),selection,{county:'乙市',scale:'town',townFocus:'不存在乡镇'});
+ assert.deepEqual(target,{scope:'county',county:'乙市',area:''});
+ assert.equal(W.overviewRegionData(C.index(snap),{...selection,...target}).noElection,true);
+ const src=fs.readFileSync('history-workspace.js','utf8');assert.match(src,/if\(state\.county\)\{\s*const target=sidebarOverviewTarget\(\);\s*return overviewRegionData\(indexed,\{\.\.\.state,\.\.\.target\}\)/);
 });
 test('Both overview shortcuts navigate to the overview and both CSV controls disclose complete-scope export',()=>{
  for(const path of ['map-workspace-layout.js','history-by-election-ui.js'])assert.match(fs.readFileSync(path,'utf8'),/查看选举概况 ↓/);

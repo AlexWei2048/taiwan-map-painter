@@ -40,7 +40,7 @@ test('Village sidebar filters and centered candidate results use one active tab'
  await p.selectOption('#villageMetric','share');assert.equal(await p.locator('#historyControls #villageCandidate').isVisible(),true);
  assert.equal(await p.locator('#villageBasis').count(),0);
  await p.setViewportSize({width:390,height:844});await check();assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),true);
- await p.selectOption('#historyScale','town');assert.equal(await p.locator('#villageRangeControls,#villageDisplayControls').count(),0);assert.equal(await p.locator('#historyAdvancedSettings').isVisible(),true);
+ await p.selectOption('#historyScale','town');assert.equal(await p.locator('#villageRangeControls,#villageDisplayControls').count(),0);assert.equal(await p.locator('#historyAdvancedSettings').isVisible(),true);assert.equal(await p.locator('#historyAdvancedSettings summary').count(),0);
 });
 test('Village offshore combined units remain unsplit, and missing years never show a fabricated map',{timeout:90000},async t=>{
  const p=await page(t,route('president',2024,'连江县'));assert.equal(await p.locator('#villageFilter option').filter({hasText:'复兴村、福沃村'}).count(),0);await p.locator('.history-group-name').filter({hasText:'复兴村、福沃村'}).first().click();await p.locator('#villageResultsSection').waitFor();assert.equal(await p.locator('#villageMap path[data-unit]').count(),1);
@@ -277,18 +277,23 @@ test('Village scope navigation, keyboard map movement and rerendered controls re
 test('Village boundary appearance and complete township label or index coverage in Kaohsiung',{timeout:90000},async t=>{
  const p=await page(t,route('president',2024,'高雄市'));
  await p.waitForFunction(()=>document.querySelector('#villageMap')?.dataset.labelTier==='town');
- assert.ok(await p.locator('#villageAppearance').isVisible());
+ assert.ok(await p.locator('#mapAdvancedAppearance').isVisible());assert.ok(await p.locator('#villageBoundarySettings').isVisible());
  const coverage=()=>p.evaluate(()=>{const d=HistoryVillages.getData(),towns=new Set(d.units.filter(u=>d.features.has(u.id)).map(u=>u.county+'|'+u.town)),shown=new Set([...document.querySelectorAll('#villageMap [data-scope-id]')].map(n=>n.dataset.scopeId));for(const n of document.querySelectorAll('[data-village-index-town]')){const u=d.units.find(u=>u.townCode===n.dataset.villageIndexTown);if(u)shown.add(u.county+'|'+u.town)}return [...towns].filter(t=>!shown.has(t))});
  assert.deepEqual(await coverage(),[]);
  await p.locator('#villageBoundaryColor').evaluate(n=>{n.value='#345678';n.dispatchEvent(new Event('input',{bubbles:true}))});
  await p.locator('#villageBoundaryWidth').evaluate(n=>{n.value='1';n.dispatchEvent(new Event('input',{bubbles:true}))});
  assert.equal(await p.locator('#villageMap path[data-unit]').first().getAttribute('stroke'),'#345678');
  assert.equal(await p.locator('#villageMap path[data-unit]').first().getAttribute('stroke-width'),'1');
+ await p.locator('#showVillageBoundaries').uncheck();assert.equal(await p.locator('#villageMap path[data-unit]').first().getAttribute('stroke-width'),'0');
+ await p.locator('#showVillageBoundaries').check();assert.equal(await p.locator('#villageMap path[data-unit]').first().getAttribute('stroke-width'),'1');
+ const townOutline=p.locator('#villageMap path[data-village-boundary-tier="town"]').first();assert.ok(await townOutline.count());
+ await p.locator('#showTownBoundaries').uncheck();assert.equal(await townOutline.getAttribute('stroke-width'),'0');assert.equal(await p.locator('#villageMap path[data-unit]').first().getAttribute('stroke-width'),'1');
+ await p.locator('#showTownBoundaries').check();assert.notEqual(await townOutline.getAttribute('stroke-width'),'0');
  const xml=await p.evaluate(()=>HistoryVillages.preparedSvg());
  assert.match(xml,/stroke="#345678"/);
  if(await p.locator('.village-admin-index').isVisible())assert.match(xml,/行政区索引/);
  await p.locator('#villageBoundaryWidth').evaluate(n=>{n.value='0';n.dispatchEvent(new Event('input',{bubbles:true}))});
- assert.equal(await p.locator('#villageMap path[data-unit]').first().getAttribute('stroke'),'none');
+ assert.equal(await p.locator('#villageMap path[data-unit]').first().getAttribute('stroke-width'),'0');assert.equal(await p.locator('#villageBoundaryColor').inputValue(),'#345678');
  await p.setViewportSize({width:390,height:844});
  await p.waitForFunction(()=>document.querySelector('#villageMap').getBoundingClientRect().width<390);
  assert.deepEqual(await coverage(),[]);
@@ -368,7 +373,7 @@ test('Cijin township view identifies every mapped village by name or index',{tim
  assert.equal(await p.locator('#villageMap path[data-unit]').count(),13);
  const check=()=>p.evaluate(()=>{const expected=[...document.querySelectorAll('#villageMap path[data-unit]')].map(n=>n.dataset.unit),shown=new Set([...document.querySelectorAll('#villageMap [data-scope-id]')].map(n=>n.dataset.scopeId));for(const n of document.querySelectorAll('[data-village-index-key]'))shown.add(n.dataset.villageIndexKey);return expected.filter(id=>!shown.has(id))});
  assert.deepEqual(await check(),[]);
- assert.ok(await p.locator('#villageAppearance').isVisible());
+ assert.ok(await p.locator('#mapAdvancedAppearance').isVisible());assert.ok(await p.locator('#villageBoundarySettings').isVisible());
  const legend=await p.locator('.village-legend-card').innerText();
  assert.match(legend,/赖清德|侯友宜/);assert.match(legend,/村里领先/);
  if(await p.locator('.village-admin-index').isVisible())assert.match(await p.evaluate(()=>HistoryVillages.preparedSvg()),/行政区索引/);
@@ -424,7 +429,7 @@ test('Village offshore geometry retains canvas coordinates and titles stay cente
    return {c,viewport:window.innerWidth,geometryInside:left>b.left&&right<b.right&&rs.every(r=>r.top>b.top),titleInside:label.left>b.left&&label.right<b.right&&label.top>bottom&&label.bottom<b.bottom,inside:left>b.left&&right<b.right&&rs.every(r=>r.top>b.top)&&label.left>b.left&&label.right<b.right&&label.top>bottom&&label.bottom<b.bottom,frame:[b.left,b.top,b.right,b.bottom],titleBounds:[label.left,label.top,label.right,label.bottom],shapeBounds:[left,Math.min(...rs.map(r=>r.top)),right,bottom],
     labelCentered:Math.abs(label.left+label.right-b.left-b.right)<2,
     sourceCoordinates:shapes.every(p=>p.getAttribute('d')===HistoryVillages.getData().features.get(p.dataset.unit)?.d&&!p.hasAttribute('transform')),
-    canvasFrame:(()=>{const canonical=typeof insetDefinitions==='function'?insetDefinitions().find(q=>q.county===c):null;if(!canonical)return false;const q=f.getBBox(),[l,t,r,bt]=canonical.box;return q.x<=l+0.01&&q.y<=t+0.01&&q.x+q.width>=r-0.01&&q.y+q.height>=bt+23-0.01})(),
+    canvasFrame:(()=>{const canonical=typeof insetDefinitions==='function'?insetDefinitions().find(q=>q.county===c):null;if(!canonical)return false;const q=f.getBBox(),[l,t,r,bt]=canonical.box;return q.x<=l+0.01&&q.y<=t+0.01&&q.x+q.width>=r-0.01&&q.y+q.height>=bt-0.01})(),
     n:shapes.length,groups:shapes.filter(s=>s.dataset.combinedMembers).length,fills:shapes.map(s=>s.getAttribute('fill'))};
   }));
   assert.equal(boxes.length,3);

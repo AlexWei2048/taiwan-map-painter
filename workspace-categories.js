@@ -129,7 +129,7 @@
  history.addEventListener('click',()=>openHistory());
  analysis?.addEventListener('click',()=>openHistory(null,()=>true,'analysis'));
  const nature=$c('historyNature'),office=$c('historyOffice');
- function syncNature(){if(!nature)return;$c('historyNatureBox').hidden=['president','governor'].includes(office.value)||group==='analysis';if(!window.HistoryByElection?.active())nature.value='regular'}
+ function syncNature(){if(!nature)return;$c('historyNatureBox').hidden=false;const regularOnly=['president','governor'].includes(office.value)||group==='analysis';nature.disabled=regularOnly;if(regularOnly||!window.HistoryByElection?.active())nature.value='regular'}
  // Numeric early years use the normal query route.
  $c('historyYear')?.addEventListener('change',event=>{
   if(group!=='history'||window.HistoryByElection?.active())return;
@@ -172,5 +172,5 @@
  });
  $c('workspacePrediction').addEventListener('click',selectFuture);
  $c('workspaceFree').addEventListener('click',selectFuture);
- select(document.body.classList.contains('history-mode')?'history':'future');
+ select(document.documentElement.classList.contains('atlas-boot')||document.body.classList.contains('history-mode')?'history':'future');
 })();

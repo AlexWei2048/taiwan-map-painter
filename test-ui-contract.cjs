@@ -50,7 +50,13 @@ test('Coastlines are excluded while all actual shared administrative borders rem
  assert.match(app,/appendSharedBorders\(districtGroup,mayorTownBoundaryOverlay\(\)\|\|councilCountyOverview\(\)\|\|townshipCountyOverview\(\)\?'counties':state.level/);
  assert.match(app,/appendSharedBorders\(borderGroup,'counties'\)/);
  assert.match(app,/appendSharedBorders\(group,'towns','regional',state.level==='villages'\)/);
- assert.match(app,/\['#regions path','none',0\]/);
+ const borderStart=app.indexOf('function applyBorders(){'),borderEnd=app.indexOf("\nfor(const [id,key]of borderControls)",borderStart);
+ assert.ok(borderStart>=0&&borderEnd>borderStart);
+ const borderCode=app.slice(borderStart,borderEnd);
+ assert.match(borderCode,/querySelectorAll\('#regions path'\)/);
+ assert.match(borderCode,/p\.setAttribute\('stroke','none'\)/);
+ assert.match(borderCode,/p\.setAttribute\('stroke-width','0'\)/);
+ assert.match(borderCode,/boundaryStyle\(tier\)/);
  assert.doesNotMatch(app,/for\(const f of countyOutlines\)/);
  assert.match(read('style.css'),/#regions path,#regions path:hover/);
  assert.match(index,/app\.js\?v=[\w-]+/);
@@ -873,7 +879,7 @@ test('Map recovery retries without reloading the page or clearing user predictio
  const state={county:'',fillMode:'solid'};
  const boot=new Function('$','fetchMapJson','document','state','data','COUNTY_ORDER','syncInputs','render','console',
   app.slice(start,end)+';return {retry:()=>$("retryMapLoad").onclick(),value:()=>data,promise:()=>mapPromise}')(
-  lookup,async()=>{downloads++;return valid()},{createElement:()=>({})},state,null,[],()=>{},()=>{renders++},{error(){}});
+  lookup,async()=>{downloads++;return valid()},{createElement:()=>({}),documentElement:{classList:{contains:()=>false}}},state,null,[],()=>{},()=>{renders++},{error(){}});
  await boot.promise();await Promise.resolve();
  assert.equal(nodes.loadError.hidden,true);
  assert.equal(renders,1);
@@ -969,7 +975,16 @@ test('2022 history opens directly from its tab without a redundant sub-button',(
 test('2022 history remains isolated from saved 2026 state',()=>{
  assert.doesNotMatch(index,/id="workspaceHistory"|id="historyModes"/);
  assert.match(history,/savedMapScope=clone\(state\)/);
- assert.match(history,/state=clone\(savedMapScope\)/);
+ assert.match(history,/state=copyMapAppearance\(clone\(savedMapScope\),state\)/);
+ const start=app.indexOf('function copyMapAppearance('),end=app.indexOf('\nfunction syncBorderControls',start);
+ assert.ok(start>=0&&end>start);
+ const copy=new Function('tierKeys',app.slice(start,end)+';return copyMapAppearance')({county:['countyBorderColor','countyBorderWidth'],town:['townBorderColor','townBorderWidth'],village:['villageBorderColor','villageBorderWidth'],district:['borderColor','borderWidth']});
+ const saved={county:'甲县',workspaceMode:'prediction',predictions:{keep:1},fills:{keep:2},countyBorderColor:'#111111',countyBorderWidth:1,boundaryVisibility:{county:true}};
+ const historical={county:'乙县',workspaceMode:'history',predictions:{wrong:9},fills:{wrong:9},countyBorderColor:'#abcdef',countyBorderWidth:2,labels:false,boundaryVisibility:{county:false}};
+ const result=copy(structuredClone(saved),historical);
+ for(const field of ['county','workspaceMode','predictions','fills'])assert.deepEqual(result[field],saved[field],field);
+ assert.equal(result.countyBorderColor,'#abcdef');assert.equal(result.countyBorderWidth,2);assert.equal(result.labels,false);
+ assert.deepEqual(result.boundaryVisibility,{county:false});assert.notEqual(result.boundaryVisibility,historical.boundaryVisibility);assert.deepEqual(saved.boundaryVisibility,{county:true});
  assert.match(history,/capture:true/);
  assert.match(history,/if\(!recordsInView\(\)\.length\)throw Error/);
 });
@@ -1102,7 +1117,7 @@ test('Historical exports use normalized metadata without entering saved predicti
  assert.match(historyWorkspace,/csvPercent/);
  assert.match(historyWorkspace,/const headers=\['年份','选举类别','县市','选区'/);
  assert.doesNotMatch(historyWorkspace,/县市规范名称|县市官方名称|候选人规范姓名|候选人官方姓名|官方当选/);
- assert.match(historyView,/projectStateForSave=function\(\)\{return active&&savedMapScope\?savedMapScope:defaultSaveState\(\)\}/);
+ assert.match(historyView,/projectStateForSave=function\(\)\{return active&&savedMapScope\?copyMapAppearance\(clone\(savedMapScope\),state\):defaultSaveState\(\)\}/);
  assert.doesNotMatch(historyWorkspace,/localStorage\.setItem\([^,]+JSON\.stringify\(state/);
  assert.doesNotMatch(historyView,/HistoryAccess|开发中，敬请期待/);
 });
@@ -1356,4 +1371,15 @@ test('Historical dropdown ordering keeps old county names adjacent and year choi
  assert.deepEqual(core.orderedCountyNames(['连江县','原台中县','高雄市','台北县','台北市','新竹县','桃园县','原台中市','金门县','台北市']),['台北市','台北县','桃园县','原台中市','原台中县','高雄市','新竹县','金门县','连江县']);
  for(const file of ['history-2022.js','history-early-workspace.js','history-by-election-ui.js'])assert.match(read(file),/\.orderedCountyNames\(/);
  assert.match(read('history-by-election-ui.js'),/yearValues\.sort\(\(a,b\)=>Number\(b\[0\]\)-Number\(a\[0\]\)\)/);
+});
+
+// Flat shared controls: no duplicate township overlay or nested appearance menu.
+test('Map display controls and independent boundary tiers stay flat in the sidebar',()=>{
+ const index=fs.readFileSync('index.html','utf8');
+ assert.doesNotMatch(index,/id="historyTownBoundaries"|id="historyTownBoundaryBox"|叠加乡镇市区边界/);
+ assert.match(index,/<div id="historyAdvancedSettings" class="history-display-fields">/);
+ const p=index.indexOf('<div id="mapAdvancedAppearance"'),q=index.indexOf('</section>',p),block=index.slice(p,q);
+ assert.ok(p>=0&&q>p);assert.doesNotMatch(block,/<details|<summary/);
+ const tiers=['county','town','village','district'];let last=-1;for(const t of tiers){const i=block.indexOf('id="'+t+'BoundarySettings"');assert.ok(i>last,t);last=i;}
+ assert.match(index,/<h2>地图外观<\/h2>/);
 });
