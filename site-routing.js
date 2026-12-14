@@ -170,6 +170,13 @@
  });
  function start(){
   if(started)return;started=true;
+  $('atlasBootRetry')?.addEventListener('click',()=>{
+   const retry=$('atlasBootRetry'),message=$('atlasBootStatus');
+   if(retry)retry.hidden=true;
+   if(message)message.textContent='正在核对并载入2026年正式选举结果…';
+   if(!data)startMapLoad();
+   apply(initialHash(root.location.hash),true);
+  });
   lastHash=root.location.hash;
   apply(initialHash(lastHash),true);
  }

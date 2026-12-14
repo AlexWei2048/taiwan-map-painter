@@ -5487,21 +5487,42 @@ test('Workspace module logos load above the labels on desktop and mobile',async 
 });
 
 
-test('Homepage opens the 2026 county mayor candidate results on desktop and mobile',async t=>{
+test('Homepage opens the 2026 county mayor winner map on desktop and mobile and supports candidate navigation',async t=>{
  for(const viewport of [{width:1440,height:950},{width:390,height:844}]){
   const context=await browser.newContext({viewport});t.after(()=>context.close());
   await context.route('https://static.cloudflareinsights.com/beacon.min.js*',route=>route.fulfill({contentType:'application/javascript',body:''}));
   const page=await context.newPage(),errors=[];page.on('pageerror',e=>errors.push(e.message));
   await page.goto(base);
-  await page.waitForFunction(()=>window.History2022View?.routeReady({office:'mayor',year:2026})&&!document.querySelector('#categoryHistory').hasAttribute('aria-busy')&&document.querySelector('#historyViewCandidates').getAttribute('aria-pressed')==='true',null,{timeout:90000});
-  const route=await page.evaluate(()=>SiteRouting.parse(location.hash));
-  assert.deepEqual([route.mode,route.office,route.year,route.county,route.level,route.metric,route.view],['history','mayor',2026,'','county','party','candidates']);
+  await page.waitForFunction(()=>window.History2022View?.routeReady({office:'mayor',year:2026})&&!document.documentElement.classList.contains('atlas-boot')&&!document.querySelector('#categoryHistory').hasAttribute('aria-busy'),null,{timeout:90000});
+  assert.equal(new URL(page.url()).hash,'');
+  const route=await page.evaluate(()=>History2022View.routeSelection());
+  assert.deepEqual([route.office,route.year,route.county,route.level,route.metric,route.view],['mayor',2026,'','county','party','map']);
   assert.equal(await page.locator('#categoryHistory').getAttribute('aria-selected'),'true');
   assert.equal(await page.locator('#regions path[data-region]').count(),22);
+  await page.locator('#historyViewCandidates').click();
+  await page.waitForFunction(()=>SiteRouting.parse(location.hash)?.view==='candidates');
   assert.equal(await page.locator('#historyCandidatesPanel').isVisible(),true);
   await page.locator('#categoryFuture').click();await page.locator('#freeLayerPicker').waitFor();
   await page.goto(base+'#/history/mayor/2022/'+encodeURIComponent('台北市'));
   await page.waitForFunction(()=>window.History2022View?.routeReady({office:'mayor',year:2022})&&History2022View.routeSelection().county==='台北市',null,{timeout:90000});
   assert.deepEqual(errors,[]);
  }
+});
+
+test('Root atlas retry recovers a failed base map without reloading the document',async t=>{
+ const context=await browser.newContext();t.after(()=>context.close());
+ let fail=true;
+ await context.route('https://static.cloudflareinsights.com/beacon.min.js*',route=>route.fulfill({contentType:'application/javascript',body:''}));
+ await context.route('**/assets/map-base.json*',route=>fail?route.fulfill({status:503,body:'temporary test failure'}):route.continue());
+ const page=await context.newPage(),errors=[];page.on('pageerror',e=>errors.push(e.message));
+ await page.goto(base);
+ await page.locator('#atlasBootRetry').waitFor({state:'visible',timeout:90000});
+ await page.evaluate(()=>{window.__atlasRetryMarker='same document'});
+ fail=false;
+ await page.locator('#atlasBootRetry').click();
+ await page.waitForFunction(()=>!document.documentElement.classList.contains('atlas-boot')&&window.History2022View?.routeReady({office:'mayor',year:2026}),null,{timeout:90000});
+ assert.equal(await page.evaluate(()=>window.__atlasRetryMarker),'same document');
+ assert.equal(new URL(page.url()).hash,'');
+ assert.equal(await page.locator('#regions path[data-region]').count(),22);
+ assert.deepEqual(errors,[]);
 });
