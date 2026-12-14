@@ -1,0 +1,186 @@
+{
+  "schema": "island-election-district-recount-candidate/v1",
+  "taskId": "research:recount:council:2026:66000:04",
+  "status": "verified_court_district_result_version_conflict_pending_election_authority_recertification",
+  "baseline": {
+    "commit": "85cd1448b198c6e72cd2ccea4ca6fb607c28b547",
+    "historySha256": "22122c3afa097293f7f1a5801449cdd00035d627d48695d1b0183f7d1063e7db"
+  },
+  "scope": {
+    "electionDate": "2026-11-28",
+    "office": "council",
+    "electorate": "regional",
+    "countyCode": "66000",
+    "contestId": "council:66000:04",
+    "areas": [
+      "后里區",
+      "豐原區"
+    ]
+  },
+  "versions": {
+    "opening": {
+      "evidenceId": "cec-original-d4",
+      "scope": "district_and_lower",
+      "worksheet": "第4選舉區",
+      "subtotalRows": [
+        6,
+        48
+      ]
+    },
+    "courtRecount": {
+      "evidenceId": "court-115-61",
+      "scope": "district_only",
+      "case": "115年度選聲字第1號",
+      "completed": "2026-12-10",
+      "publicationDate": "2026-12-11"
+    }
+  },
+  "evidence": {
+    "cec-original-d4": {
+      "url": "https://vote.cec.gov.tw/home/assets/all.zip",
+      "zipSha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d",
+      "workbook": "全國投開票所一覽表/計票/66000臺中市/縣表3-2-66000(臺中市)-115年臺中市縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+      "memberSha256": "d6e62ed4176adaf1c61006d09239249cafe8133b2f159565ae55d2b44658a67f",
+      "sheet": "第4選舉區",
+      "townSubtotalExcelRows": [
+        6,
+        48
+      ]
+    },
+    "court-115-61": {
+      "url": "https://www.judicial.gov.tw/tw/dl-280296-d2f4bc81eb57409a81a5ba14933cbb98.html",
+      "sha256": "432984f740a4eced0e66adf154da068cd7a58ebdb0471a66d375d88d17711d19",
+      "section": "三、重新計票結果；四、得票順序"
+    }
+  },
+  "candidates": [
+    {
+      "candidateId": "council:66000:04:007",
+      "ballotNumber": 1,
+      "nameOriginal": "黃朝淵",
+      "officialOpening": 5144,
+      "courtRecount": 5139,
+      "delta": -5,
+      "courtPdfPage": 1
+    },
+    {
+      "candidateId": "council:66000:04:003",
+      "ballotNumber": 2,
+      "nameOriginal": "連佳振",
+      "officialOpening": 9789,
+      "courtRecount": 9791,
+      "delta": 2,
+      "courtPdfPage": 2
+    },
+    {
+      "candidateId": "council:66000:04:005",
+      "ballotNumber": 3,
+      "nameOriginal": "蔡怡萱",
+      "officialOpening": 22826,
+      "courtRecount": 22816,
+      "delta": -10,
+      "courtPdfPage": 2
+    },
+    {
+      "candidateId": "council:66000:04:001",
+      "ballotNumber": 4,
+      "nameOriginal": "邱愛珊",
+      "officialOpening": 18427,
+      "courtRecount": 18428,
+      "delta": 1,
+      "courtPdfPage": 2
+    },
+    {
+      "candidateId": "council:66000:04:008",
+      "ballotNumber": 5,
+      "nameOriginal": "劉和豐",
+      "officialOpening": 215,
+      "courtRecount": 216,
+      "delta": 1,
+      "courtPdfPage": 2
+    },
+    {
+      "candidateId": "council:66000:04:006",
+      "ballotNumber": 6,
+      "nameOriginal": "連小華",
+      "officialOpening": 13352,
+      "courtRecount": 13348,
+      "delta": -4,
+      "courtPdfPage": 2
+    },
+    {
+      "candidateId": "council:66000:04:004",
+      "ballotNumber": 7,
+      "nameOriginal": "謝志忠",
+      "officialOpening": 24643,
+      "courtRecount": 24644,
+      "delta": 1,
+      "courtPdfPage": 2
+    },
+    {
+      "candidateId": "council:66000:04:009",
+      "ballotNumber": 8,
+      "nameOriginal": "王朝坤",
+      "officialOpening": 11070,
+      "courtRecount": 11068,
+      "delta": -2,
+      "courtPdfPage": 2
+    },
+    {
+      "candidateId": "council:66000:04:002",
+      "ballotNumber": 9,
+      "nameOriginal": "陳本添",
+      "officialOpening": 11368,
+      "courtRecount": 11383,
+      "delta": 15,
+      "courtPdfPage": 2
+    }
+  ],
+  "publishedCourtStats": {
+    "invalid_votes": 1806,
+    "invalidVotesPdfPage": 2,
+    "registered_voters": null,
+    "ballots_cast": null,
+    "valid_votes": null
+  },
+  "derivedCourtStats": {
+    "valid_votes": 116833,
+    "valid_plus_invalid": 118639,
+    "valid_plus_invalid_minus_opening_ballots_cast": 15
+  },
+  "openingStats": {
+    "registered_voters": 174472,
+    "ballots_cast": 118624,
+    "valid_votes": 116834,
+    "invalid_votes": 1790
+  },
+  "checks": {
+    "byteIdenticalEvidenceReplay": true,
+    "openingStationCount": 160,
+    "openingPrintedVillageLabels": 54,
+    "rankingUnchanged": true
+  },
+  "remaining": [
+    "Court precinct and village tables not published by this source",
+    "Difference of 15 between derived recount sum and opening ballots_cast unexplained"
+  ],
+  "policy": {
+    "allowProductionScalarReplacement": false,
+    "allowLowerLevelAllocation": false,
+    "allowTurnoutDerivation": false,
+    "electedStatusChangeEstablished": false
+  },
+  "mainChatReview": {
+    "date": "2026-12-14",
+    "baselineMain": "a272adc0594e7a04aa2a9e892cea19c73dcd5ebc",
+    "researchPR": 887,
+    "researchHead": "8c40a21a1f7033f557b8149cef153132da78ade2",
+    "source": "https://www.judicial.gov.tw/tw/cp-1888-1665964-d2623-1.html",
+    "method": "Official court indexed HTML body: checked all nine ballot-number totals, invalid ballots, same ranking, 2026-12-10 completion and 2026-12-11 publication. PDF endpoint direct open unavailable; original binary hash is research-provided, not independently recomputed here.",
+    "decision": "Court district-level candidate totals and invalid ballots accepted as a separate version. Court did not publish total ballots cast or station tables. Sum 118639 is derived, not directly published. Election authority re-certification/revised detailed returns not located in this round; keep current opening data and active version conflict, hold 160 stations/1440 candidate cells. Do not distribute delta or imply new elected result.",
+    "legalContext": {
+      "source": "https://web.law.ntpc.gov.tw/Scripts/FLAWDOC01.aspx?fcode=B0040017&flno=69",
+      "note": "Article 69 provides for competent election commission re-determination within seven days following court result; do not assume notification date."
+    }
+  }
+}

@@ -181,3 +181,8 @@ TaiwanVotes 四份 CSV 的共同覆盖字段逐格相符。新北第 12、13 选
 [公告核查结果](../reports/village-offshore-notices.json)从 2012 年连江公报和 2024 年连江、金门公告取得 113 所原始辖区。连江桥仔村 2012 年在第 4 所，2024 年在第 7 所。连江县选委会公告「連選一字第1123150108號」附件第 2 页第 6 所只有塘岐、后沃，已纠正 #666 的转录。金门按县选委会表列村里邻别记录普通配置，另标出六个全乡镇集中开票所。辖邻、开票统计单元和历史几何三者分存。运行 `python scripts/build_offshore_notices.py --check` 复核。
 
 与澎湖合计 233 个名义辖区，跨票种不重复计数。2012 年连江只收录公报，票表缺口保留。公告原件和纠正过程见[研究提交索引](../sources/villages/2012-2024-offshore-evidence.json)和各公告表的 sources 字段。
+
+
+## 2026四市议员逐所候选票（独立统计层）
+
+[验收清单](../assets/village-precincts/2026-council-intake.json)分别登记[区域](../assets/village-precincts/2026-council-regional.json)、[平地](../assets/village-precincts/2026-council-plains.json)、[山地](../assets/village-precincts/2026-council-mountain.json)三份逐所原始表。每份文件含台北、桃园、台南、台中四市，按县市代码、选区、票种、所号及正式候选ID区分；原件行列及续行保留。县市评价下载同票种文件，按县市代码筛选。台中第4区160所1,440格仅为初次开票版，与法院重计总计有差异，原件及旧研究保留，暂不纳入本批正式逐所文件。少数民族票保留原印范围，不赋予生产村里ID，也不推断村里票或边界。区域票仅对账既有映射。独立复放116,408票格、20,276条所×票种记录；不是新增村里票格、上级核心数据或映射数。另两主要来源逐所核验仍待补。复验：`python scripts/build_council_precinct_intake_2026.py --check`（需官方固定原档与研究包可读）；离线对账：`node scripts/audit_village_elections.cjs`。
