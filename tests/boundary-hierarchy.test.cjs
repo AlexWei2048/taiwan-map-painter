@@ -23,10 +23,10 @@ const same=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
 test('county > electoral > township boundaries use a balanced color and thickness hierarchy',()=>{
  const {preset}=styleFns({});
  assert.deepEqual(preset,{
-  borderColor:'#738B82',borderWidth:0.8,
-  countyBorderColor:'#3C5D53',countyBorderWidth:1.4,
-  townBorderColor:'#B1C3B9',townBorderWidth:0.5,
-  villageBorderColor:'#FFFFFF',villageBorderWidth:0.25
+  borderColor:'#A7B8B1',borderWidth:0.9,
+  countyBorderColor:'#B6C5BE',countyBorderWidth:1.2,
+  townBorderColor:'#CAD5CF',townBorderWidth:0.6,
+  villageBorderColor:'#E3EAE6',villageBorderWidth:0.3
  });
  assert.ok(preset.countyBorderWidth>preset.borderWidth&&preset.borderWidth>preset.townBorderWidth&&preset.townBorderWidth>preset.villageBorderWidth);
  for(const [field,input]of [
@@ -43,7 +43,9 @@ test('legacy saved default styles adopt the new initial appearance without chang
  });
  assert.deepEqual(Object.fromEntries(Object.keys(preset).map(k=>[k,out[k]])),preset);
  assert.deepEqual(out.boundaryVisibility,{});
- assert.equal(out.boundaryStyleRevision,2);
+ assert.equal(out.boundaryStyleRevision,3);
+ const revision2={borderColor:'#738B82',borderWidth:.8,countyBorderColor:'#3C5D53',countyBorderWidth:1.4,townBorderColor:'#B1C3B9',townBorderWidth:.5,villageBorderColor:'#FFFFFF',villageBorderWidth:.25,boundaryStyleRevision:2};
+ const migrated=styleFns(revision2).out;assert.deepEqual(Object.fromEntries(Object.keys(preset).map(k=>[k,migrated[k]])),preset);
  const changed=styleFns({
   ...previous,borderColor:'#445566',countyBorderWidth:2.7,townBorderColor:'#112233'
  }).out;
