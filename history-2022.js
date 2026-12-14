@@ -1231,7 +1231,7 @@
   syncAssemblyExportLabels(true);
   if(el('historyResultDialog').open)el('historyResultDialog').close();routeDetail=null;
   loadingPresidentialId++;active=false;document.body.classList.remove('history-mode');
-  if(savedMapScope){state=clone(savedMapScope);savedMapScope=null;}currentResult=null;resultTableCache=null;historyReferenceCache=null;districtTableKey='';el('headerExportPredictions').hidden=false;
+  if(savedMapScope){state=copyMapAppearance(clone(savedMapScope),state);savedMapScope=null;}currentResult=null;resultTableCache=null;historyReferenceCache=null;districtTableKey='';el('headerExportPredictions').hidden=false;
   el('historyControls').hidden=true;el('historyResultSection').hidden=true;el('mapSettings').hidden=false;
   if(data){syncInputs();render()}
  }
@@ -2442,7 +2442,7 @@
    if(archivedCouncil()&&nextCounty==='金门县')return toast('金门县议员选举的完整候选人得票明细待补');
    county=nextCounty;if(kind==='township')scale='town';if(kind==='council')scale='district';el('historyCounty').value=county;switchMode();render()
   }else openHistoryRegion(feature)};
- const defaultSaveState=projectStateForSave;projectStateForSave=function(){return active&&savedMapScope?savedMapScope:defaultSaveState()};
+ const defaultSaveState=projectStateForSave;projectStateForSave=function(){return active&&savedMapScope?copyMapAppearance(clone(savedMapScope),state):defaultSaveState()};
  const defaultRender=render;render=function(){if(active&&villageLayerRequested&&data){renderVillageLayer();return}if(!villageLayerRequested)window.HistoryVillages?.deactivate();if(active&&window.HistoryEarlyWorkspace?.active())return window.HistoryEarlyWorkspace.refreshAppearance();if(active&&data){delete el('legend').dataset.historyBox;syncHistoryControls();syncVillageLevel();syncTownFocusControl();currentResult=analyze()}defaultRender();if(active){update();syncVillageLevel();for(const id of ['workspacePrediction','workspaceFree']){el(id).classList.remove('active');el(id).setAttribute('aria-pressed','false')}}};
  const defaultLegendBox=legendBox;legendBox=function(spec){
   const historyBox=active&&el('legend')?.dataset.historyBox;
