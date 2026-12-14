@@ -1,0 +1,92 @@
+'use strict';
+// #919/#920 supplemental multi-contest original-print grain. Never count controls as new precinct returns.
+const assert=require('node:assert/strict'),crypto=require('node:crypto'),fs=require('node:fs'),path=require('node:path');
+const ROOT=path.resolve(__dirname,'..'),FILE='assets/village-precincts/2026-council-reporting-extension-919-920.json';
+const FIELDS=['registered_voters','ballots_cast','valid_votes','invalid_votes'];
+const GRAIN='original_printed_reporting_unit_not_legal_village_mapping',ZIP='29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d';
+const SPECS={'10008:plains':[824,50],'10008:mountain':[824,23],'10004:plains':[822,175],'10004:mountain':[822,165],'10002:plains':[820,132],'10002:mountain':[820,123],'10014:plains':[820,139],'10014:mountain':[820,139]};
+const HEADS={824:'eb72cd32da60cd17ef1122feca5c79a40e50cd4d',822:'1f4c632da1978c1c9abca22facf13bad09da875d',820:'cc5df7dbf21f576e8a5e77b1f1e7f0cfbf636a58'};
+const WORKBOOKS={'10008':'66c64f1f3f23817866563ca5498c9b271ece84710772276807a82ba5f0fad42f','10004':'c0715b52c21cd655aaa937a56f31b6c06c34fe68f372c16c627f23bf986fa8bd','10002':'e0c5eb10ffea94abf4a61e4c913e2a02ffa509736f3609cdba823b9f90c67579','10014':'6c13e69e43e10e5134ffd435e9a6ca612c752c8ff1c827fd6b03d07feb23d22c'};
+const DISTRICTS={'10008:06':496,'10008:07':252,'10008:08':244,'10004:12':492,'10004:13':349,'10004:14':143,'10002:11':436,'10002:12':242,'10002:13':194,'10014:07':91,'10014:08':26,'10014:09':34,'10014:10':42,'10014:11':43,'10014:12':66,'10014:13':37,'10014:14':116,'10014:15':13,'10014:16':4};
+const ACCEPTANCE=[{pr:919,head:'0083828b2aa858056cdeda4718e9eaf0b440c21f',run:49231135372,artifact:16724819141,artifactSha256:'d6c022d3b931943eca25b4ce58e90aa3147d157c8afaed1b00e0b9e91b900aac',counties:['10008','10004']},{pr:920,head:'923c5bd36dfbcbcf73b60640c13b520c76b94901',run:49231759089,artifact:16724189339,artifactSha256:'f7f06c861d843792da9fb9000995095642efb21bc579d4737464a8e0dc61fe36',counties:['10002','10014']}];
+const CANDIDATES={'10008':'497e82920664d22cea0762d9d355303076a1ea305e3ca61953d3dbd08d839372','10004':'db02704f071da2bcad4f43044a3b3fe32149e7bc7f7a2de57fa3f3312044fccb','10002':'9f332e94a1905dea6b6eae5e3ff6fbbfe04efae82a592696c367d78dae00d8a5','10014':'91c818011e80ed738f11a24e2519b616d60fb86fcee0d4931e8a7853af6db675'};
+const sha=p=>crypto.createHash('sha256').update(fs.readFileSync(path.join(ROOT,p))).digest('hex');
+const sorted=x=>[...x].sort();
+const names=x=>x.join('').replace(/^、+|、+$/g,'').split(/[、，,]/).sort();
+const key=(cid,t,m)=>JSON.stringify([cid,t,sorted(m)]);
+const tally=(m,k,n)=>m.set(k,(m.get(k)||0)+n);
+const combine=(a,b)=>{for(const [k,v] of Object.entries(b))a[k]=(a[k]||0)+v;return a};
+function check(s,v){assert.deepEqual(sorted(Object.keys(s)),sorted(FIELDS));assert.ok([...Object.values(s),...Object.values(v)].every(n=>Number.isSafeInteger(n)&&n>=0));assert.equal(s.valid_votes+s.invalid_votes,s.ballots_cast);assert.ok(s.ballots_cast<=s.registered_voters);assert.equal(Object.values(v).reduce((a,b)=>a+b,0),s.valid_votes)}
+function audit(read,old){
+ const m=read(FILE),base=read('assets/village-elections/manifest.json'),history=read('assets/history-2026.json');
+ assert.equal(m.date,'2026-11-28');assert.equal(m.office,'council');assert.equal(m.grain,GRAIN);assert.equal(m.sourceArchive.sha256,ZIP);
+ assert.deepEqual(m.acceptance,ACCEPTANCE);assert.equal(m.dependencyReleaseHead,'a49405b6023ac531cd533c229862ff8c9a185885');
+ assert.equal(m.receipts.file,'sources/villages/2026-council-reporting-acceptance-919-920.json');assert.equal(sha(m.receipts.file),m.receipts.sha256);
+ const receipts=read(m.receipts.file);assert.deepEqual(receipts.acceptance,ACCEPTANCE);assert.equal(receipts.dependencyReleaseHead,m.dependencyReleaseHead);assert.equal(receipts.baselineMain,'0d95edd83047a4998d5fd401f8c6cf4339037c4e');
+ for(const [code,digest] of Object.entries(CANDIDATES)){const r=receipts.receipts[code];assert.equal(r.candidateSha256,digest);assert.equal(r.productionWrites,0);assert.equal(r.heldGroups,0);}
+ assert.equal(receipts.receipts['10004'].prior811Compared,23);assert.equal(receipts.receipts['10002'].priorConfirmedNotResubmitted,193);assert.equal(receipts.receipts['10002'].priorDifferencesHeld,3);assert.equal(receipts.receipts['10002'].workbookOnlyHeld,32);
+ for(const k of ['newVillageVoteCells','newLegalMappings','newExactBoundaries','newPrecinctVoteCells'])assert.equal(m[k],0);
+ assert.equal(m.control.file,'sources/villages/2026-council-reporting-control-919-920.json');assert.equal(sha(m.control.file),m.control.sha256);
+ assert.equal(m.heldRows,0);
+ const controls=read(m.control.file);assert.equal(controls.grain,'raw_source_audit_control_not_new_precinct_returns');assert.deepEqual(controls.sourceArchive,m.sourceArchive);assert.equal(controls.contests.length,19);
+ const raw=new Map(),scope=new Map(),mapped=new Map(),source=new Map(),seenGroups=new Set(),seenStations=new Set(),output={};
+ let nrows=0;
+ for(const c of controls.contests){
+  const k=c.countyCode+':'+c.ballot, spec=SPECS[k];assert.ok(spec&&!source.has(c.contestId));assert.ok(!old.groups[k]);source.set(c.contestId,c);
+  assert.match(c.workbookSha256,/^[a-f0-9]{64}$/);if(WORKBOOKS[c.countyCode])assert.equal(c.workbookSha256,WORKBOOKS[c.countyCode]);
+  const parent=history.contests.find(p=>p.contest_id===c.contestId&&p.election_id==='2026-council'&&p.electorate===c.ballot);
+  assert.ok(parent&&c.contestId.startsWith('council:'+c.countyCode+':'));assert.equal(c.rows.length,DISTRICTS[c.contestId.slice(8)]);assert.ok(Object.hasOwn(DISTRICTS,c.contestId.slice(8)));
+  const candidates=history.candidacies.filter(p=>p.contest_id===c.contestId),ids=sorted(candidates.map(p=>p.candidate_id)),st=new Map(),vt=new Map(),towns=new Set();
+  for(const row of c.rows){
+   assert.equal(row.contestId,c.contestId);assert.equal(row.ballot,c.ballot);assert.match(row.station,/^\d{4}$/);
+   const sk=c.contestId+':'+row.station;assert.ok(!raw.has(sk));raw.set(sk,row);nrows++;
+   assert.ok(row.town&&row.sheet&&row.rows.length&&row.rows.length===row.lines.length);
+   assert.ok(row.rows.every((x,i)=>Number.isSafeInteger(x)&&x>0&&(!i||x===row.rows[i-1]+1)));
+   check(row.statistics,row.votes);assert.deepEqual(sorted(Object.keys(row.votes)),ids);
+   for(const [f,v] of Object.entries(row.statistics))tally(st,f,v);
+   for(const [f,v] of Object.entries(row.votes))tally(vt,f,v);
+   towns.add(row.town);
+   if(row.lines.join('').replace(/^、+|、+$/g,'')){const members=names(row.lines);assert.ok(members.every(Boolean)&&new Set(members).size===members.length);const g=key(c.contestId,row.town,members);if(!scope.has(g))scope.set(g,new Set());scope.get(g).add(sk)}
+  }
+  assert.deepEqual(Object.fromEntries(st),Object.fromEntries(FIELDS.map(f=>[f,parent[f]])));
+  assert.deepEqual(Object.fromEntries(vt),Object.fromEntries(candidates.map(p=>[p.candidate_id,p.votes])));
+  assert.deepEqual(c.parent.statistics,Object.fromEntries(st));assert.deepEqual(c.parent.candidateVotes,Object.fromEntries(vt));assert.equal(c.parent.stations,c.rows.length);assert.equal(c.parent.towns,towns.size);assert.deepEqual(c.parent,receipts.receipts[c.countyCode].parentChecks[c.contestId]);
+  const ds=base.datasets.find(d=>d.id==='2026-council-'+c.ballot);assert.ok(ds);
+  const county=ds.counties.filter(x=>x.code===c.countyCode);assert.equal(county.length,Number(c.countyCode==='10008'));
+  mapped.set(k,county.length?read(county[0].file).units:[]);
+ }
+ assert.equal(nrows,3320);assert.equal(m.control.stationRows,nrows);
+ function unit(u,k,held=false){
+  const [code,b]=k.split(':'),c=source.get(u.contestId),[pr]=SPECS[k];assert.ok(c&&c.countyCode===code&&c.ballot===b);
+  assert.equal(u.countyCode,code);assert.equal(u.ballot,b);assert.equal(u.contestId,c.contestId);assert.equal(u.electionDate,m.date);assert.equal(u.office,'council');assert.equal(u.nature,'regular');
+  assert.equal(u.researchPR,pr);assert.equal(u.researchHead,HEADS[pr]);assert.equal(u.scopeStatus,GRAIN);assert.equal(u.unitId,null);assert.equal(u.fullyMappedStatisticsBefore,null);assert.equal(u.priorPartialStatistics,null);assert.deepEqual(u.oldPartialDifferences,{});
+  assert.ok(u.mappingNotProposed&&u.boundaryNotProposed);assert.equal(u.sourceArchiveSha256,ZIP);assert.equal(u.originalWorkbook,c.originalWorkbook);assert.equal(u.workbookSha256,c.workbookSha256);
+  assert.ok(u.originalMembers.length&&new Set(u.originalMembers).size===u.originalMembers.length);assert.ok(u.taskId.startsWith('village:2026-council-'+b+':'+code));
+  const g=key(u.contestId,u.townOfficial,u.originalMembers);assert.ok(scope.has(g)&&!seenGroups.has(g));seenGroups.add(g);
+  const selected=new Set(),st=new Map(),vt=new Map();
+  for(const e of u.stationEvidence){
+   const sk=u.contestId+':'+e.station;assert.ok(!seenStations.has(sk));seenStations.add(sk);selected.add(sk);
+   const row=raw.get(sk);assert.ok(row);assert.equal(row.town,u.townOfficial);assert.equal(row.sheet,e.sheet??e.worksheet);assert.deepEqual(row.rows,e.rows??e.excelRows);assert.deepEqual(row.lines,e.originalLabelLines);assert.deepEqual(names(row.lines),sorted(u.originalMembers));
+   for(const [f,v] of Object.entries(row.statistics))tally(st,f,v);
+   for(const [f,v] of Object.entries(row.votes))tally(vt,f,v);
+  }
+  assert.deepEqual(sorted(selected),sorted(scope.get(g)));assert.deepEqual(Object.fromEntries(st),u.statisticsAfter);assert.deepEqual(Object.fromEntries(vt),u.candidateVotesControlOnly);check(u.statisticsAfter,u.candidateVotesControlOnly);
+  if(code==='10008')assert.ok(Object.values(u.statisticsAfter).every(n=>n===0));
+  const stationIds=new Set(u.stationEvidence.map(e=>e.station));
+  const overlaps=mapped.get(k).filter(v=>v.contestId===u.contestId&&((v.stationIds||[]).some(s=>stationIds.has(String(s).padStart(4,'0')))||(v.stationEvidence||[]).some(e=>e.id!=null&&stationIds.has(String(e.id).padStart(4,'0')))||(v.townOfficial===u.townOfficial&&(u.originalMembers.includes(v.nameOfficial)||(v.printedVillageLabels||[]).some(s=>u.originalMembers.includes(s)))))).map(v=>v.id);
+  assert.equal(overlaps.length>0,held,'mapped scope overlap');
+  return {counts:{rows:1,statisticsFields:4,stationRows:selected.size,controls:vt.size,zero:+(u.statisticsAfter.registered_voters===0),combined:+(u.originalMembers.length>1),noPriorPartial:1,samePriorPartial:0},overlaps};
+ }
+ const totals={};
+ assert.equal(m.files.length,8);
+ for(const f of m.files){
+  const k=f.countyCode+':'+f.ballot;assert.ok(SPECS[k]&&!output[k]);assert.equal(f.file,'assets/village-precincts/2026-council-reporting-'+f.countyCode+'-'+f.ballot+'.json');assert.equal(sha(f.file),f.sha256);
+  const data=read(f.file);assert.equal(data.countyCode,f.countyCode);assert.equal(data.ballot,f.ballot);assert.equal(data.date,m.date);assert.equal(data.grain,GRAIN);assert.deepEqual(data.sourceArchive,m.sourceArchive);
+  const count={};for(const u of data.units)combine(count,unit(u,k).counts);
+  assert.deepEqual(count,f.counts);output[k]={file:f.file,...count};combine(totals,count);
+ }
+ for(const [k,s] of Object.entries(SPECS))assert.equal(output[k].rows,s[1]);
+ assert.deepEqual(totals,m.totals);assert.equal(totals.rows,946);assert.equal(totals.statisticsFields,3784);assert.equal(totals.stationRows,1922);assert.equal(totals.zero,127);assert.equal(totals.combined,21);assert.equal(seenGroups.size,946);
+ return {file:FILE,grain:GRAIN,groups:output,...totals,heldRows:0,controlStationRows:nrows,priorYilanResearchGroups:193,priorHsinchuResearchGroups:23,priorYilanDifferencesHeld:3,priorYilanWorkbookOnlyHeld:32};
+}
+module.exports={audit};
