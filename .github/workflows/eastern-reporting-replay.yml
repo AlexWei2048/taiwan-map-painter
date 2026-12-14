@@ -1,0 +1,27 @@
+name: Eastern reporting-unit independent replay
+on:
+  pull_request:
+    paths:
+      - 'scripts/verify_eastern_reporting_units.py'
+      - '.github/workflows/eastern-reporting-replay.yml'
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install xlrd==2.0.2
+      - run: python scripts/verify_eastern_reporting_units.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: eastern-reporting-replay
+          path: artifacts/eastern-reporting-replay/
+          if-no-files-found: error
