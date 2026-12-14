@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Replay four fixed 2026 council research packages against official XLS and current main.
+"""Replay five fixed 2026 council research packages against official XLS and current main.
 Publish only verified station-ballot rows, never distribute shared special-ballot scopes.
 The Taichung district 4 opening workbook is checked but withheld from the release layer.
 """
@@ -11,7 +11,10 @@ import xlrd
 
 ROOT=Path(__file__).resolve().parents[1]
 DATE='2026-11-28'
-BASE='a272adc0594e7a04aa2a9e892cea19c73dcd5ebc'
+BASE='595d304863c979d0d446ab2e885d4c3e0b757838'
+PRIOR_REPORT_BLOB='3f873000e8f6e42ff5ad18b754d60a79622a0d6d'
+PRIOR_SHA256={"2026-council-regional.json":"dc08068d1552f5d79f49f73322f04fdb91501aa88e553afdd9ccab6e2b3af9a9","2026-council-plains.json":"8b31d246d6fb6522117fdce52bf5484b32e64788dbb8378db5828e9be61fbad9","2026-council-mountain.json":"0919633a2116ccfc09e10fe95c67174cffa01163c4d3b5aa07f418028134f364"}
+
 URL='https://vote.cec.gov.tw/home/assets/all.zip'
 ZIP_SHA='29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d'
 FIELDS=('valid_votes','invalid_votes','ballots_cast','registered_voters')
@@ -45,12 +48,24 @@ def fetch(url,p,expected=None):
     b=p.read_bytes()
     if expected: assert sha(b)==expected,p
     return b
-def save(path,obj,check):
+def save(path,obj,check,extend=False):
     raw=(json.dumps(obj,ensure_ascii=False,separators=(',',':'))+'\n').encode()
     if check: assert path.read_bytes()==raw,path
     else:
         # Never overwrite a different prior formal archive.
-        assert not path.exists() or path.read_bytes()==raw,path
+        if path.exists() and path.read_bytes()!=raw:
+            assert extend,path
+            prior=path.read_bytes()
+            if path.name=='2026-council-intake.json':
+                assert hashlib.sha1(('blob '+str(len(prior))+'\0').encode()+prior).hexdigest()==PRIOR_REPORT_BLOB,path
+                old=json.loads(prior)
+                assert old['counties']==obj['counties'][:4]
+                assert old['held']==obj['held'] and old['totals']['voteCells']==116408
+            else:
+                assert sha(prior)==PRIOR_SHA256[path.name],path
+                old=json.loads(prior)
+                assert old['stations']==[r for r in obj['stations'] if r['countyCode']!='64000'],path
+                assert old['source']['counties']==obj['source']['counties'][:4],path
         path.parent.mkdir(parents=True,exist_ok=True);path.write_bytes(raw)
     return sha(raw)
 
@@ -173,17 +188,21 @@ def replay(city,z,cache,history,output):
         primary={'cec':'record','nccu':'unchecked','taiwanvotes':'unchecked'})
 
 def main():
-    p=argparse.ArgumentParser();p.add_argument('--cache',type=Path,default=ROOT/'artifacts/council-precinct-intake-cache');p.add_argument('--check',action='store_true');a=p.parse_args()
+    p=argparse.ArgumentParser();p.add_argument('--cache',type=Path,default=ROOT/'artifacts/council-precinct-intake-cache');p.add_argument('--check',action='store_true');p.add_argument('--extend-kaohsiung',action='store_true');a=p.parse_args()
     hist_path=ROOT/'assets/history-2026.json';history=j(hist_path)
     output={b:[] for b in BALLOTS};raw=fetch(URL,a.cache/'all.zip',ZIP_SHA)
     with zipfile.ZipFile(io.BytesIO(raw)) as z:
         reports=[replay(c,z,a.cache,history,output) for c in CITIES]
+        from verify_kaohsiung_council_precinct_intake import replay as replay_kaohsiung
+        reports.append(replay_kaohsiung(('64000',819,'d787a3aa8aeea8b19962045ebba09b26c3248937',
+            '2026-five-municipal-council-official-precinct-workbooks',15,29653,6267,893,
+            '8470e1739da64e77b00e308355d1f55ac88cfa09e67e8e2da9275e17bc70c350'),z,a.cache,history,output))
     totals=Counter()
     for r in reports: totals.update(r['counts'])
-    assert totals['voteCells']==116408 and totals['stationRows']==20276
+    assert totals['voteCells']==146061 and totals['stationRows']==26543
     assert totals['heldVoteCells']==1440 and totals['heldStationRows']==160
-    assert sum(r['counts'].get('continuationRows',0) for r in reports if r['code']!='63000')==183
-    assert len({(r['countyCode'],r['contestId'],r['station']) for rs in output.values() for r in rs})==20276
+    assert sum(r['counts'].get('continuationRows',0) for r in reports if r['code'] not in ('63000','64000'))==183
+    assert len({(r['countyCode'],r['contestId'],r['station']) for rs in output.values() for r in rs})==26543
     dest=ROOT/'assets/village-precincts';files=[]
     for ballot,rows in output.items():
         filename=f'2026-council-{ballot}.json'
@@ -192,9 +211,9 @@ def main():
             source={'url':URL,'sha256':ZIP_SHA,'counties':[dict(code=r['code'],researchPR=r['researchPR'],
                 sourceHead=r['sourceHead'],member=r['member'],workbookSha256=r['workbookSha256'],packageSha256=r['packageSha256']) for r in reports]},
             voteFields=['candidateId','ballotNumber','votes','sourceColumn'],statisticsFields=list(FIELDS),
-            coverage='four_counties_only; regional_taichung_d4_excluded; special_ballots_no_village_allocation',
+            coverage='five_counties_only; regional_taichung_d4_excluded; special_ballots_no_village_allocation',
             stations=rows)
-        digest=save(dest/filename,data,a.check)
+        digest=save(dest/filename,data,a.check,a.extend_kaohsiung)
         files.append(dict(ballot=ballot,file=f'assets/village-precincts/{filename}',sha256=digest,
             stationRows=len(rows),voteCells=sum(len(r['votes']) for r in rows)))
     report=dict(schemaVersion=1,date=DATE,office='council',baselineMain=BASE,historySha256=sha(hist_path.read_bytes()),
@@ -205,10 +224,11 @@ def main():
             'opening':{'valid_votes':116834,'invalid_votes':1790,'ballots_cast':118624},
             'court':{'valid_votes':116833,'invalid_votes':1806,'ballots_cast':118639},
             'courtCastDerived':True,'reason':'court_recount_no_station_rows; do_not_allocate_difference'},
-        duplicateResearchPRExcluded=819,limitations=['Existing regional mapping checked, not new mapping.',
+        priorRelease={'pr':904,'merge':BASE,'voteCells':116408,'stationRows':20276,'liveRun':49191541377},
+        newPrecinctVoteCells=29653,newPrecinctStationRows=6267,duplicateResearchPRExcluded={'pr':819,'scope':'four-city-overlap-only','overlapVoteCells':117848,'heldVoteCells':1440},limitations=['Existing regional mapping checked, not new mapping.',
             'Special ballots retain raw original scopes and no village allocation.',
             'Other two primary sources not independently queried at station grain.',
             'Court recount not adjudicated; district 4 opening rows not included in formal archive.'])
-    save(dest/'2026-council-intake.json',report,a.check)
+    save(dest/'2026-council-intake.json',report,a.check,a.extend_kaohsiung)
     print(json.dumps(totals,sort_keys=True))
 if __name__=='__main__':main()

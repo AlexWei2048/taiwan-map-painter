@@ -388870,9 +388870,9 @@
   "errors": [],
   "councilPrecinctIntake": {
     "file": "assets/village-precincts/2026-council-intake.json",
-    "stationRows": 20276,
-    "voteCells": 116408,
-    "regionalUnitsChecked": 2206,
+    "stationRows": 26543,
+    "voteCells": 146061,
+    "regionalUnitsChecked": 3099,
     "heldStationRows": 160,
     "heldVoteCells": 1440,
     "groups": {
@@ -388950,6 +388950,25 @@
         ],
         "coverage": "partial_district_4_held"
       },
+      "64000:regional": {
+        "file": "assets/village-precincts/2026-council-regional.json",
+        "stationRows": 2089,
+        "voteCells": 18794,
+        "contests": [
+          "council:64000:01",
+          "council:64000:02",
+          "council:64000:03",
+          "council:64000:04",
+          "council:64000:05",
+          "council:64000:06",
+          "council:64000:07",
+          "council:64000:08",
+          "council:64000:09",
+          "council:64000:10",
+          "council:64000:11"
+        ],
+        "coverage": "all_contests_in_county_ballot"
+      },
       "63000:plains": {
         "file": "assets/village-precincts/2026-council-plains.json",
         "stationRows": 1790,
@@ -388983,6 +389002,15 @@
         "voteCells": 3960,
         "contests": [
           "council:66000:15"
+        ],
+        "coverage": "all_contests_in_county_ballot"
+      },
+      "64000:plains": {
+        "file": "assets/village-precincts/2026-council-plains.json",
+        "stationRows": 2089,
+        "voteCells": 6267,
+        "contests": [
+          "council:64000:12"
         ],
         "coverage": "all_contests_in_county_ballot"
       },
@@ -389022,6 +389050,17 @@
           "council:66000:17"
         ],
         "coverage": "all_contests_in_county_ballot"
+      },
+      "64000:mountain": {
+        "file": "assets/village-precincts/2026-council-mountain.json",
+        "stationRows": 2089,
+        "voteCells": 4592,
+        "contests": [
+          "council:64000:13",
+          "council:64000:14",
+          "council:64000:15"
+        ],
+        "coverage": "all_contests_in_county_ballot"
       }
     }
   },
@@ -389047,7 +389086,7 @@
     "noticeStations": 233,
     "storedScopes": 265,
     "errors": 0,
-    "council2026PrecinctVoteCells": 116408,
-    "council2026PrecinctStationRows": 20276
+    "council2026PrecinctVoteCells": 146061,
+    "council2026PrecinctStationRows": 26543
   }
 }
