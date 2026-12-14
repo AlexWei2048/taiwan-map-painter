@@ -1,0 +1,149 @@
+{
+  "checkedOriginals": {
+    "before-after.pdf": {
+      "sha256": "dff484f5a74bd37e32c548773491e5a46e727a5d1baf13a708fb89a25477e657",
+      "url": "https://ws.hl.gov.tw/Download.ashx?n=6Kq%2F5pW05YmN5b6M5ZyWLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNDkzL3JlbGZpbGUvMTk1MTUvMTc4MDEwL2Y4NDcxYzE3LWJkNTktNGU5OC1hMjVmLTViZTQ1N2Q3ODhmYy5wZGY%3D"
+    },
+    "directory.json": {
+      "sha256": "f33ce234e861b7919d76899b0620a3e3239e2a19deea361c7815ccdf708bd7a9",
+      "url": "https://info.cec.gov.tw/vote2026/static/json/dist/10015_deptLi.json"
+    },
+    "nlsc-changes.pdf": {
+      "sha256": "3657186ec2efe857b8f7a8c05902f21e0aa0f9858d69001bbca608ea8a1b38a4",
+      "url": "https://ws.moi.gov.tw/Download.ashx?n=MTE05bm0NuaciO%2BoiOaUv%2BWNgOeVjOe3mueVsOWLlea4heWWri5wZGY%3D&u=LzAwMS9VcGxvYWQvNDAwL3JlbGZpbGUvOTAwOS8zMjkyMzMvYzQxNDNlYTItMjBjYS00YzlkLWJiYWYtMjk0MmRiMGUwY2IwLnBkZg%3D%3D"
+    },
+    "nlsc.zip": {
+      "sha256": "892e12fb56b081fb5463f5c13a6b67ee48d658250b9b877250a5f809bcd9023d",
+      "url": "https://maps.nlsc.gov.tw/download/%E6%9D%91%28%E9%87%8C%29%E7%95%8C%28TWD97%E7%B6%93%E7%B7%AF%E5%BA%A6%29.zip"
+    },
+    "split-notice.pdf": {
+      "sha256": "0ee68b8dbe25b484e7156fd2681fbb7cfa0e02d38c73e8a44d06ace1f24ef68d",
+      "url": "https://ca.hl.gov.tw/Upload/202505061638374345011.pdf"
+    }
+  },
+  "eventId": "hualien-jian-2025-07-01-split",
+  "eventInMainAndLive": {
+    "announcementDate": "2025-05-05",
+    "changes": [
+      [
+        "吉安乡",
+        [
+          "北昌村"
+        ],
+        [
+          "北昌村",
+          "吉昌村"
+        ]
+      ]
+    ],
+    "comparability": "not_directly_comparable_without_verified_common_geometry",
+    "county": "花莲县",
+    "effectiveFrom": "2025-07-01",
+    "evidence": {
+      "acceptanceReport": "reports/research-handoffs/20261213-hualien-jian-split-acceptance.json",
+      "access": "record",
+      "documentMirror": "https://xc.hlc.edu.tw/~scps_www/uploads/tadnews/tmp/7636/11.pdf",
+      "note": "主Chat复阅公告文字与测绘中心发布网页；PDF截图与原始字节SHA未独立复验",
+      "notice": "吉鄉民字第1140011312B號",
+      "researchPR": 882,
+      "sourceCommit": "56563be60884bdeb46addf93899947e1c6ecc016",
+      "surveyRelease": "https://www.nlsc.gov.tw/NLSC_Content.aspx?n=1742&s=329231",
+      "url": "https://www.ji-an.gov.tw/news/GHopUXk1Kyvk"
+    },
+    "geometryStatus": "not_certified",
+    "id": "hualien-jian-2025-07-01-split",
+    "note": "2025-07-01北昌村分为北昌村及吉昌村。2024及更早旧北昌村票不可分配给2026两村；同名北昌村不是已验证跨年同一地理单元。现行参考图不能代替投票日边界。",
+    "reviewedAt": "2026-12-13",
+    "reviewer": "主 Chat",
+    "townCode": "10015050",
+    "type": "split",
+    "verification": "official_notice_text_and_survey_release_crosschecked"
+  },
+  "exactPreSplitBoundaryStillUnavailable": true,
+  "liveAssetSha256": "2504823bc7c0d2a1e804cc1782243c115f0f1267d51aa29ac895329e4ae869ed",
+  "liveAssetUrl": "https://alexwei2048.github.io/taiwan-map-painter/assets/village-geography.json",
+  "main": "0d95edd83047a4998d5fd401f8c6cf4339037c4e",
+  "mainAcceptanceReceipt": "reports/research-handoffs/20261213-hualien-jian-split-acceptance.json",
+  "mainAcceptanceReceiptSha256": "726bba72e7d96b280c05f308c3f96b9e3da4b3d377668d3759d3e40c98e1598d",
+  "mainAssetSha256": "2504823bc7c0d2a1e804cc1782243c115f0f1267d51aa29ac895329e4ae869ed",
+  "matchedProductionData": [
+    {
+      "dataset": "2024-legislative-mountain",
+      "fileSha256": "7a53976d81d8b68a17c16081b891cd6cecfd09f99d6072d718be18ffdd3c58fc",
+      "matchedUnitIds": [
+        "10:015:01:050:0001"
+      ],
+      "path": "assets/village-elections/2024-legislative-mountain/10015.json"
+    },
+    {
+      "dataset": "2024-legislative-party",
+      "fileSha256": "7224e48e3f4f769780ffcb9e6c4e05145ab9b443fb5550d3bd10f1dc96d8fce6",
+      "matchedUnitIds": [
+        "10:015:01:050:0001"
+      ],
+      "path": "assets/village-elections/2024-legislative-party/10015.json"
+    },
+    {
+      "dataset": "2024-legislative-plains",
+      "fileSha256": "102c05728b1160d741f48805f5bb6acccbc4ba1399a3e80e50ae48ffacbd04bd",
+      "matchedUnitIds": [
+        "10:015:01:050:0001"
+      ],
+      "path": "assets/village-elections/2024-legislative-plains/10015.json"
+    },
+    {
+      "dataset": "2024-legislative-regional",
+      "fileSha256": "91a09d1538a9732732f29de60f3067aebcb937a8cc875f17d3763be9eb7194bd",
+      "matchedUnitIds": [
+        "10:015:01:050:0001"
+      ],
+      "path": "assets/village-elections/2024-legislative-regional/10015.json"
+    },
+    {
+      "dataset": "2024-president-regional",
+      "fileSha256": "647dbf12fb2af245c7d314f9fce90e4bcd827dd1e77270a84ec5bb4ebe6bdf9c",
+      "matchedUnitIds": [
+        "10:015:01:050:0001"
+      ],
+      "path": "assets/village-elections/2024-president-regional/10015.json"
+    },
+    {
+      "dataset": "2026-council-regional",
+      "fileSha256": "c3bfb52bbf001459d50689f25155f6bf4e1c123af09b756579d13464f98a4d61",
+      "matchedUnitIds": [
+        "2026-11-28:council:10015:03:吉安鄉:北昌村",
+        "2026-11-28:council:10015:03:吉安鄉:吉昌村"
+      ],
+      "path": "assets/village-elections/2026-council-regional/10015.json"
+    },
+    {
+      "dataset": "2026-mayor-regional",
+      "fileSha256": "2bbaaeeadb6643e83a7fb2a91d6fad70ade269a852c751079356c7e8f962fdd3",
+      "matchedUnitIds": [
+        "2026-11-28:mayor:10015:吉安鄉:北昌村",
+        "2026-11-28:mayor:10015:吉安鄉:吉昌村"
+      ],
+      "path": "assets/village-elections/2026-mayor-regional/10015.json"
+    },
+    {
+      "dataset": "2026-township-regional",
+      "fileSha256": "05f8d704d091225412481c782b139e0fe7157227085392572d2d9cf75851e075",
+      "matchedUnitIds": [
+        "2026-11-28:township:10015:10015050:吉安鄉:北昌村",
+        "2026-11-28:township:10015:10015050:吉安鄉:吉昌村"
+      ],
+      "path": "assets/village-elections/2026-township-regional/10015.json"
+    }
+  ],
+  "noNewVoteTotals": true,
+  "postSplitReferenceNotCertifiedForElectionDay": true,
+  "reviewDisposition": "event_already_live_do_not_reimport_evidence_only",
+  "visuallyReviewedPages": {
+    "before-after.pdf": [
+      2
+    ],
+    "split-notice.pdf": [
+      1
+    ]
+  }
+}
