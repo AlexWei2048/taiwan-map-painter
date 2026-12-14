@@ -1,0 +1,27 @@
+name: Nantou and Hsinchu County reporting-unit replay
+on:
+  pull_request:
+    paths:
+      - 'scripts/verify_nantou_hsinchu_reporting_units.py'
+      - '.github/workflows/nantou-hsinchu-reporting-replay.yml'
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install xlrd==2.0.2
+      - run: python scripts/verify_nantou_hsinchu_reporting_units.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: nantou-hsinchu-reporting-replay
+          path: artifacts/nantou-hsinchu-replay/
+          if-no-files-found: error
