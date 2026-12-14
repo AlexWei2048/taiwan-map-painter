@@ -151,7 +151,7 @@
  }
  function navigation(){
   if(!started||root.location.hash===lastHash)return;
-  lastHash=root.location.hash;apply(lastHash);
+  lastHash=root.location.hash;apply(initialHash(lastHash));
  }
  // Future map actions persist only the local project; the route stores its view.
  const originalPersist=persist;persist=function(){originalPersist();schedule()};
