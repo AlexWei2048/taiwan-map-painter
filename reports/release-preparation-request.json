@@ -1,30 +1,22 @@
 {
   "schemaVersion": 1,
-  "release": "release/20261214-multicontest-reporting",
-  "base": "ad1ac57caa3a9877a40de9879db285865a65a863",
-  "stagedCandidate": "1160fccea999e8b21975b96230738290d3468bb6",
+  "release": "release/20261214-reporting-scope-resolution",
+  "base": "78c81dac032e9ca11d89b8e4930c516eb1d23344",
+  "stagedCandidate": "dd14e3dc6d402b07b17ac53b92abfe351720b0d9",
   "acceptedCandidates": [
     {
-      "pr": 919,
-      "head": "0083828b2aa858056cdeda4718e9eaf0b440c21f",
-      "stageHead": "1160fccea999e8b21975b96230738290d3468bb6",
+      "pr": 922,
+      "head": "dd14e3dc6d402b07b17ac53b92abfe351720b0d9",
+      "stageHead": "dd14e3dc6d402b07b17ac53b92abfe351720b0d9",
       "state": "independent_replay_and_candidate_stage_passed",
       "researchPRs": [
-        824,
-        822
-      ]
-    },
-    {
-      "pr": 920,
-      "head": "923c5bd36dfbcbcf73b60640c13b520c76b94901",
-      "stageHead": "1160fccea999e8b21975b96230738290d3468bb6",
-      "state": "independent_replay_and_candidate_stage_passed",
-      "researchPRs": [
-        820
+        828,
+        830,
+        832
       ]
     }
   ],
   "applyTainanGenderCorrection": false,
-  "purpose": "合并南投、新竹县、宜兰、台东946原印统计组3784字段及19选区审计控制，保留正式映射和原有隔离项，统一重建四队列。",
+  "purpose": "桃园彰化8组原印统计口径差异32字段，保留历史隔离证据，三批已上线研究台账更新，统一生成四队列。",
   "preparationRevision": 1
 }

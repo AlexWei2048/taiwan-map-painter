@@ -8,9 +8,9 @@ const audit=require('../scripts/council-reporting-multicontest-audit.cjs').audit
 test('Multi-contest reporting groups preserve original grain, dependencies and old statistics',()=>{
  const r=audit(read,prior);
  assert.equal(r.rows,946);assert.equal(r.statisticsFields,3784);assert.equal(r.controlStationRows,3320);assert.equal(r.heldRows,0);
- assert.equal(r.priorYilanResearchGroups,193);assert.equal(r.priorHsinchuResearchGroups,23);assert.equal(old.rows,1485);assert.equal(first.rows,370);
+ assert.equal(r.priorYilanResearchGroups,193);assert.equal(r.priorHsinchuResearchGroups,23);assert.equal(old.rows,1493);assert.equal(first.rows,370);
  const index=read('reports/village-evaluation.json');
- assert.equal(index.summary.council2026PrintedReportingUnits,2801);assert.equal(index.summary.council2026PrintedStatisticsFields,11204);
+ assert.equal(index.summary.council2026PrintedReportingUnits,2809);assert.equal(index.summary.council2026PrintedStatisticsFields,11236);
  const added=index.regular.filter(x=>x.year===2026&&x.office==='council'&&['10008','10004','10002','10014'].includes(x.countyCode)&&['plains','mountain'].includes(x.ballot));
  assert.equal(added.length,8);assert.ok(added.every(x=>x.reportingUnitsFile&&x.state==='partial'));
  assert.ok(added.filter(x=>x.countyCode==='10008').every(x=>x.file&&x.status.statistics==='partial'));

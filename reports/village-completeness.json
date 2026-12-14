@@ -389229,25 +389229,27 @@
     "groups": {
       "10007:plains": {
         "file": "assets/village-precincts/2026-council-reporting-10007-plains.json",
-        "rows": 238,
-        "statisticsFields": 952,
-        "stationRows": 415,
-        "controls": 476,
+        "rows": 243,
+        "statisticsFields": 972,
+        "stationRows": 429,
+        "controls": 486,
         "zero": 131,
-        "combined": 18,
+        "combined": 19,
         "noPriorPartial": 136,
-        "samePriorPartial": 102
+        "samePriorPartial": 102,
+        "scopeResolvedRows": 5
       },
       "10007:mountain": {
         "file": "assets/village-precincts/2026-council-reporting-10007-mountain.json",
-        "rows": 164,
-        "statisticsFields": 656,
-        "stationRows": 251,
-        "controls": 1312,
+        "rows": 165,
+        "statisticsFields": 660,
+        "stationRows": 256,
+        "controls": 1320,
         "zero": 123,
         "combined": 4,
         "noPriorPartial": 123,
-        "samePriorPartial": 41
+        "samePriorPartial": 41,
+        "scopeResolvedRows": 1
       },
       "67000:plains": {
         "file": "assets/village-precincts/2026-council-reporting-67000-plains.json",
@@ -389258,7 +389260,8 @@
         "zero": 109,
         "combined": 0,
         "noPriorPartial": 109,
-        "samePriorPartial": 0
+        "samePriorPartial": 0,
+        "scopeResolvedRows": 0
       },
       "67000:mountain": {
         "file": "assets/village-precincts/2026-council-reporting-67000-mountain.json",
@@ -389269,29 +389272,32 @@
         "zero": 105,
         "combined": 3,
         "noPriorPartial": 106,
-        "samePriorPartial": 12
+        "samePriorPartial": 12,
+        "scopeResolvedRows": 0
       },
       "68000:plains": {
         "file": "assets/village-precincts/2026-council-reporting-68000-plains.json",
-        "rows": 98,
-        "statisticsFields": 392,
-        "stationRows": 276,
-        "controls": 588,
+        "rows": 99,
+        "statisticsFields": 396,
+        "stationRows": 279,
+        "controls": 594,
         "zero": 1,
         "combined": 0,
         "noPriorPartial": 2,
-        "samePriorPartial": 96
+        "samePriorPartial": 96,
+        "scopeResolvedRows": 1
       },
       "68000:mountain": {
         "file": "assets/village-precincts/2026-council-reporting-68000-mountain.json",
-        "rows": 169,
-        "statisticsFields": 676,
-        "stationRows": 433,
-        "controls": 1352,
+        "rows": 170,
+        "statisticsFields": 680,
+        "stationRows": 436,
+        "controls": 1360,
         "zero": 10,
         "combined": 0,
         "noPriorPartial": 13,
-        "samePriorPartial": 156
+        "samePriorPartial": 156,
+        "scopeResolvedRows": 1
       },
       "64000:plains": {
         "file": "assets/village-precincts/2026-council-reporting-64000-plains.json",
@@ -389302,7 +389308,8 @@
         "zero": 94,
         "combined": 16,
         "noPriorPartial": 105,
-        "samePriorPartial": 191
+        "samePriorPartial": 191,
+        "scopeResolvedRows": 0
       },
       "64000:mountain": {
         "file": "assets/village-precincts/2026-council-reporting-64000-mountain.json",
@@ -389313,7 +389320,8 @@
         "zero": 74,
         "combined": 9,
         "noPriorPartial": 85,
-        "samePriorPartial": 208
+        "samePriorPartial": 208,
+        "scopeResolvedRows": 0
       },
       "10010:mountain": {
         "file": "assets/village-precincts/2026-council-reporting-10010-mountain.json",
@@ -389481,15 +389489,18 @@
         "samePriorPartial": 0
       }
     },
-    "rows": 2801,
-    "statisticsFields": 11204,
-    "stationRows": 5494,
-    "controls": 8875,
+    "rows": 2809,
+    "statisticsFields": 11236,
+    "stationRows": 5519,
+    "controls": 8907,
     "zero": 1038,
-    "combined": 90,
+    "combined": 91,
     "noPriorPartial": 1995,
     "samePriorPartial": 806,
-    "heldRows": 9,
+    "heldRows": 1,
+    "scopeResolvedRows": 8,
+    "archivedHeldRows": 8,
+    "scopeResolutionFile": "sources/villages/2026-council-reporting-scope-resolution-candidate.json",
     "excludedEarlierConflictGroups": 44,
     "excludedKaohsiungReportingGroups": 221,
     "extensionFile": "assets/village-precincts/2026-council-reporting-extension-917.json",
@@ -389542,10 +389553,11 @@
     "council2026PrecinctStationRows": 29804,
     "mayor2026PrecinctVoteCells": 36335,
     "mayor2026PrecinctStationRows": 8901,
-    "council2026PrintedReportingUnits": 2801,
-    "council2026PrintedStatisticsFields": 11204,
+    "council2026PrintedReportingUnits": 2809,
+    "council2026PrintedStatisticsFields": 11236,
     "council2026PrintedNoPriorPartialGroups": 1995,
     "council2026PrintedSamePriorPartialGroups": 806,
-    "council2026PrintedHeldGroups": 9
+    "council2026PrintedHeldGroups": 1,
+    "council2026PrintedScopeResolvedGroups": 8
   }
 }

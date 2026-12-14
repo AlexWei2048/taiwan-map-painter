@@ -1,0 +1,1753 @@
+{
+  "schemaVersion": 1,
+  "state": "candidate_prepared_not_production",
+  "baselineMain": "78c81dac032e9ca11d89b8e4930c516eb1d23344",
+  "sourceReview": {
+    "researchPR": 828,
+    "researchHead": "e44e85efc175e2d24ef65aa3233f040aa29ba6c2",
+    "sourceBlob": "a0137d4c045e34703fce60b491be58fe896f5c66",
+    "officialArchiveSha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d",
+    "independentCheck": "existing independently replayed official station layer; no new independent third source",
+    "inputs": [
+      {
+        "file": "assets/village-precincts/2026-council-plains.json",
+        "gitBlob": "38caba621d1056acc6e774a3e0a495db573bde1b"
+      },
+      {
+        "file": "assets/village-precincts/2026-council-mountain.json",
+        "gitBlob": "1ac5da0ed63c883e05febf19b23e7095f9e10db8"
+      },
+      {
+        "file": "sources/villages/2026-council-reporting-held.json",
+        "gitBlob": "07acc9a586b937d324bab6b3c7ba4951f836f92f"
+      },
+      {
+        "file": "assets/village-precincts/2026-council-reporting-intake.json",
+        "gitBlob": "cd246210eb17220b6a292694bda8f02742cce50b"
+      },
+      {
+        "file": "assets/village-elections/manifest.json",
+        "gitBlob": "de497f6ef11a2bed21255218ca5221046294f5c9"
+      }
+    ]
+  },
+  "counts": {
+    "candidatePrintedGroups": 8,
+    "candidatePrintedStatisticsFields": 32,
+    "stationEvidenceRows": 26,
+    "newVillageVoteCells": 0,
+    "newPrecinctVoteCells": 0,
+    "newLegalMappings": 0,
+    "newExactBoundaries": 0,
+    "productionWrites": 0
+  },
+  "targetCounts": {
+    "assets/village-precincts/2026-council-reporting-68000-plains.json": 1,
+    "assets/village-precincts/2026-council-reporting-68000-mountain.json": 1,
+    "assets/village-precincts/2026-council-reporting-10007-plains.json": 5,
+    "assets/village-precincts/2026-council-reporting-10007-mountain.json": 1
+  },
+  "remaining": [
+    "specialized import and audit updates",
+    "keep original held evidence as historical record",
+    "no legal village mapping or duplicate totals",
+    "release CI and online verification"
+  ],
+  "records": [
+    {
+      "key": [
+        "council:68000:13",
+        "八德區",
+        [
+          "大信里"
+        ]
+      ],
+      "targetFile": "assets/village-precincts/2026-council-reporting-68000-plains.json",
+      "decision": "accept_original_printed_scope_only_preserve_old_partial_and_legal_mapping_unknown",
+      "expectedAbsentInTarget": true,
+      "unit": {
+        "ballot": "plains",
+        "boundaryNotProposed": true,
+        "candidateVotesControlOnly": {
+          "council:68000:13:001": 18,
+          "council:68000:13:002": 11,
+          "council:68000:13:003": 19,
+          "council:68000:13:004": 18,
+          "council:68000:13:005": 7,
+          "council:68000:13:006": 13
+        },
+        "contestId": "council:68000:13",
+        "countyCode": "68000",
+        "electionDate": "2026-11-28",
+        "fullyMappedStatisticsBefore": null,
+        "mappingNotProposed": true,
+        "nature": "regular",
+        "office": "council",
+        "oldPartialDifferences": {
+          "ballots_cast": {
+            "old": 64,
+            "raw": 87
+          },
+          "invalid_votes": {
+            "old": 0,
+            "raw": 1
+          },
+          "registered_voters": {
+            "old": 148,
+            "raw": 207
+          },
+          "valid_votes": {
+            "old": 64,
+            "raw": 86
+          }
+        },
+        "originalMembers": [
+          "大信里"
+        ],
+        "originalWorkbook": "全國投開票所一覽表/計票/68000桃園市/縣表3-2-68000(桃園市)-115年桃園市縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+        "priorCandidateSource": {
+          "file": "raw/平地.csv",
+          "rows": {
+            "council:68000:13:001": 2193,
+            "council:68000:13:002": 2196,
+            "council:68000:13:003": 2192,
+            "council:68000:13:004": 2197,
+            "council:68000:13:005": 2195,
+            "council:68000:13:006": 2194
+          }
+        },
+        "priorPartialStatistics": {
+          "ballots_cast": 64,
+          "invalid_votes": 0,
+          "registered_voters": 148,
+          "valid_votes": 64
+        },
+        "researchHead": "124075eae5ad83d057c92b80f67e87f129db8a81",
+        "scopeStatus": "original_printed_reporting_unit_not_legal_village_mapping",
+        "scopeType": "original_single_village_reporting_unit",
+        "sourceArchiveSha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d",
+        "stationEvidence": [
+          {
+            "originalLabelLines": [
+              "大信里"
+            ],
+            "rows": [
+              491
+            ],
+            "scopeEvidenceStatus": "unresolved_ballot_scope",
+            "sheet": "第13選舉區",
+            "station": "0483"
+          },
+          {
+            "originalLabelLines": [
+              "大信里"
+            ],
+            "rows": [
+              492
+            ],
+            "scopeEvidenceStatus": "explicit_scope_matches_original_unit",
+            "sheet": "第13選舉區",
+            "station": "0484"
+          },
+          {
+            "originalLabelLines": [
+              "大信里"
+            ],
+            "rows": [
+              493
+            ],
+            "scopeEvidenceStatus": "zero_electorate",
+            "sheet": "第13選舉區",
+            "station": "0485"
+          }
+        ],
+        "statisticsAfter": {
+          "ballots_cast": 87,
+          "invalid_votes": 1,
+          "registered_voters": 207,
+          "valid_votes": 86
+        },
+        "targetFields": [
+          "registered_voters",
+          "ballots_cast",
+          "valid_votes",
+          "invalid_votes"
+        ],
+        "taskId": "village:2026-council-plains:68000",
+        "townOfficial": "八德區",
+        "unitId": null,
+        "workbookSha256": "953d8d9d2ea1746d47caccff0176093d87a5f7fd26b8231a564dd35d3cc98e54"
+      },
+      "scopeEvidence": {
+        "addedStations": [
+          "0483",
+          "0485"
+        ],
+        "contestId": "council:68000:13",
+        "countyCode": "68000",
+        "delta": {
+          "ballots_cast": 23,
+          "invalid_votes": 1,
+          "registered_voters": 59,
+          "valid_votes": 22
+        },
+        "existingCandidateVotesUnchanged": {
+          "council:68000:13:001": 18,
+          "council:68000:13:002": 11,
+          "council:68000:13:003": 19,
+          "council:68000:13:004": 18,
+          "council:68000:13:005": 7,
+          "council:68000:13:006": 13
+        },
+        "newReporting": {
+          "ballots_cast": 87,
+          "invalid_votes": 1,
+          "registered_voters": 207,
+          "valid_votes": 86
+        },
+        "oldPartial": {
+          "ballots_cast": 64,
+          "invalid_votes": 0,
+          "registered_voters": 148,
+          "valid_votes": 64
+        },
+        "omittedStations": [],
+        "originalMembers": [
+          "大信里"
+        ],
+        "stationEvidence": [
+          {
+            "ballotLabel": "大信里",
+            "excelRows": [
+              491
+            ],
+            "inOldPartial": false,
+            "inPrinted": true,
+            "oldEvidenceLabel": null,
+            "priorScopeStatus": "unresolved_ballot_scope",
+            "sheet": "第13選舉區",
+            "station": "0483",
+            "statistics": {
+              "ballots_cast": 23,
+              "invalid_votes": 1,
+              "registered_voters": 59,
+              "valid_votes": 22
+            }
+          },
+          {
+            "ballotLabel": "大信里",
+            "excelRows": [
+              492
+            ],
+            "inOldPartial": true,
+            "inPrinted": true,
+            "oldEvidenceLabel": "大信里",
+            "priorScopeStatus": "explicit_scope_matches_original_unit",
+            "sheet": "第13選舉區",
+            "station": "0484",
+            "statistics": {
+              "ballots_cast": 64,
+              "invalid_votes": 0,
+              "registered_voters": 148,
+              "valid_votes": 64
+            }
+          },
+          {
+            "ballotLabel": "大信里",
+            "excelRows": [
+              493
+            ],
+            "inOldPartial": false,
+            "inPrinted": true,
+            "oldEvidenceLabel": null,
+            "priorScopeStatus": "zero_electorate",
+            "sheet": "第13選舉區",
+            "station": "0485",
+            "statistics": {
+              "ballots_cast": 0,
+              "invalid_votes": 0,
+              "registered_voters": 0,
+              "valid_votes": 0
+            }
+          }
+        ],
+        "status": "scope_difference_preserve_both_no_legal_mapping",
+        "town": "八德區",
+        "workbookMember": "全國投開票所一覽表/計票/68000桃園市/縣表3-2-68000(桃園市)-115年桃園市縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+        "workbookSha256": "953d8d9d2ea1746d47caccff0176093d87a5f7fd26b8231a564dd35d3cc98e54"
+      }
+    },
+    {
+      "key": [
+        "council:68000:14",
+        "八德區",
+        [
+          "大信里"
+        ]
+      ],
+      "targetFile": "assets/village-precincts/2026-council-reporting-68000-mountain.json",
+      "decision": "accept_original_printed_scope_only_preserve_old_partial_and_legal_mapping_unknown",
+      "expectedAbsentInTarget": true,
+      "unit": {
+        "ballot": "mountain",
+        "boundaryNotProposed": true,
+        "candidateVotesControlOnly": {
+          "council:68000:14:001": 4,
+          "council:68000:14:002": 6,
+          "council:68000:14:003": 0,
+          "council:68000:14:004": 5,
+          "council:68000:14:005": 3,
+          "council:68000:14:006": 1,
+          "council:68000:14:007": 7,
+          "council:68000:14:008": 6
+        },
+        "contestId": "council:68000:14",
+        "countyCode": "68000",
+        "electionDate": "2026-11-28",
+        "fullyMappedStatisticsBefore": null,
+        "mappingNotProposed": true,
+        "nature": "regular",
+        "office": "council",
+        "oldPartialDifferences": {
+          "ballots_cast": {
+            "old": 21,
+            "raw": 32
+          },
+          "registered_voters": {
+            "old": 57,
+            "raw": 79
+          },
+          "valid_votes": {
+            "old": 21,
+            "raw": 32
+          }
+        },
+        "originalMembers": [
+          "大信里"
+        ],
+        "originalWorkbook": "全國投開票所一覽表/計票/68000桃園市/縣表3-2-68000(桃園市)-115年桃園市縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+        "priorCandidateSource": {
+          "file": "raw/山地.csv",
+          "rows": {
+            "council:68000:14:001": 2919,
+            "council:68000:14:002": 2916,
+            "council:68000:14:003": 2915,
+            "council:68000:14:004": 2917,
+            "council:68000:14:005": 2920,
+            "council:68000:14:006": 2921,
+            "council:68000:14:007": 2914,
+            "council:68000:14:008": 2918
+          }
+        },
+        "priorPartialStatistics": {
+          "ballots_cast": 21,
+          "invalid_votes": 0,
+          "registered_voters": 57,
+          "valid_votes": 21
+        },
+        "researchHead": "124075eae5ad83d057c92b80f67e87f129db8a81",
+        "scopeStatus": "original_printed_reporting_unit_not_legal_village_mapping",
+        "scopeType": "original_single_village_reporting_unit",
+        "sourceArchiveSha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d",
+        "stationEvidence": [
+          {
+            "originalLabelLines": [
+              "大信里"
+            ],
+            "rows": [
+              491
+            ],
+            "scopeEvidenceStatus": "unresolved_ballot_scope",
+            "sheet": "第14選舉區",
+            "station": "0483"
+          },
+          {
+            "originalLabelLines": [
+              "大信里"
+            ],
+            "rows": [
+              492
+            ],
+            "scopeEvidenceStatus": "explicit_scope_matches_original_unit",
+            "sheet": "第14選舉區",
+            "station": "0484"
+          },
+          {
+            "originalLabelLines": [
+              "大信里"
+            ],
+            "rows": [
+              493
+            ],
+            "scopeEvidenceStatus": "zero_electorate",
+            "sheet": "第14選舉區",
+            "station": "0485"
+          }
+        ],
+        "statisticsAfter": {
+          "ballots_cast": 32,
+          "invalid_votes": 0,
+          "registered_voters": 79,
+          "valid_votes": 32
+        },
+        "targetFields": [
+          "registered_voters",
+          "ballots_cast",
+          "valid_votes",
+          "invalid_votes"
+        ],
+        "taskId": "village:2026-council-mountain:68000",
+        "townOfficial": "八德區",
+        "unitId": null,
+        "workbookSha256": "953d8d9d2ea1746d47caccff0176093d87a5f7fd26b8231a564dd35d3cc98e54"
+      },
+      "scopeEvidence": {
+        "addedStations": [
+          "0483",
+          "0485"
+        ],
+        "contestId": "council:68000:14",
+        "countyCode": "68000",
+        "delta": {
+          "ballots_cast": 11,
+          "invalid_votes": 0,
+          "registered_voters": 22,
+          "valid_votes": 11
+        },
+        "existingCandidateVotesUnchanged": {
+          "council:68000:14:001": 4,
+          "council:68000:14:002": 6,
+          "council:68000:14:003": 0,
+          "council:68000:14:004": 5,
+          "council:68000:14:005": 3,
+          "council:68000:14:006": 1,
+          "council:68000:14:007": 7,
+          "council:68000:14:008": 6
+        },
+        "newReporting": {
+          "ballots_cast": 32,
+          "invalid_votes": 0,
+          "registered_voters": 79,
+          "valid_votes": 32
+        },
+        "oldPartial": {
+          "ballots_cast": 21,
+          "invalid_votes": 0,
+          "registered_voters": 57,
+          "valid_votes": 21
+        },
+        "omittedStations": [],
+        "originalMembers": [
+          "大信里"
+        ],
+        "stationEvidence": [
+          {
+            "ballotLabel": "大信里",
+            "excelRows": [
+              491
+            ],
+            "inOldPartial": false,
+            "inPrinted": true,
+            "oldEvidenceLabel": null,
+            "priorScopeStatus": "unresolved_ballot_scope",
+            "sheet": "第14選舉區",
+            "station": "0483",
+            "statistics": {
+              "ballots_cast": 11,
+              "invalid_votes": 0,
+              "registered_voters": 22,
+              "valid_votes": 11
+            }
+          },
+          {
+            "ballotLabel": "大信里",
+            "excelRows": [
+              492
+            ],
+            "inOldPartial": true,
+            "inPrinted": true,
+            "oldEvidenceLabel": "大信里",
+            "priorScopeStatus": "explicit_scope_matches_original_unit",
+            "sheet": "第14選舉區",
+            "station": "0484",
+            "statistics": {
+              "ballots_cast": 21,
+              "invalid_votes": 0,
+              "registered_voters": 57,
+              "valid_votes": 21
+            }
+          },
+          {
+            "ballotLabel": "大信里",
+            "excelRows": [
+              493
+            ],
+            "inOldPartial": false,
+            "inPrinted": true,
+            "oldEvidenceLabel": null,
+            "priorScopeStatus": "zero_electorate",
+            "sheet": "第14選舉區",
+            "station": "0485",
+            "statistics": {
+              "ballots_cast": 0,
+              "invalid_votes": 0,
+              "registered_voters": 0,
+              "valid_votes": 0
+            }
+          }
+        ],
+        "status": "scope_difference_preserve_both_no_legal_mapping",
+        "town": "八德區",
+        "workbookMember": "全國投開票所一覽表/計票/68000桃園市/縣表3-2-68000(桃園市)-115年桃園市縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+        "workbookSha256": "953d8d9d2ea1746d47caccff0176093d87a5f7fd26b8231a564dd35d3cc98e54"
+      }
+    },
+    {
+      "key": [
+        "council:10007:09",
+        "北斗鎮",
+        [
+          "大新里"
+        ]
+      ],
+      "targetFile": "assets/village-precincts/2026-council-reporting-10007-plains.json",
+      "decision": "accept_original_printed_scope_only_preserve_old_partial_and_legal_mapping_unknown",
+      "expectedAbsentInTarget": true,
+      "unit": {
+        "ballot": "plains",
+        "candidateVotesControlOnly": {
+          "council:10007:09:001": 2,
+          "council:10007:09:002": 1
+        },
+        "contestId": "council:10007:09",
+        "countyCode": "10007",
+        "electionDate": "2026-11-28",
+        "fullyMappedStatisticsBefore": null,
+        "legalMappingNotProposed": true,
+        "nature": "regular",
+        "office": "council",
+        "oldPartialDifferences": {
+          "ballots_cast": {
+            "old": 3,
+            "raw": 4
+          },
+          "registered_voters": {
+            "old": 7,
+            "raw": 9
+          },
+          "valid_votes": {
+            "old": 2,
+            "raw": 3
+          }
+        },
+        "originalMembers": [
+          "大新里"
+        ],
+        "originalScope": "village",
+        "originalWorkbook": "全國投開票所一覽表/計票/10007彰化縣/縣表3-2-10007(彰化縣)-115年彰化縣縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+        "priorCandidateSource": {
+          "file": "raw/平地.csv",
+          "rows": {
+            "council:10007:09:001": 787,
+            "council:10007:09:002": 786
+          }
+        },
+        "priorPartialStatistics": {
+          "ballots_cast": 3,
+          "invalid_votes": 1,
+          "registered_voters": 7,
+          "valid_votes": 2
+        },
+        "researchHead": "f586d615ae4529f2efe0f2365e72c9bf2465f03d",
+        "scopeStatus": "original_printed_reporting_unit_not_legal_village_mapping",
+        "sourceArchiveSha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d",
+        "stationEvidence": [
+          {
+            "excelRows": [
+              979
+            ],
+            "originalLabelLines": [
+              "大新里"
+            ],
+            "priorScopeStatus": "unresolved_ballot_scope",
+            "station": "0896",
+            "worksheet": "第9選舉區"
+          },
+          {
+            "excelRows": [
+              980
+            ],
+            "originalLabelLines": [
+              "大新里"
+            ],
+            "priorScopeStatus": "explicit_scope_matches_original_unit",
+            "station": "0897",
+            "worksheet": "第9選舉區"
+          }
+        ],
+        "statisticsAfter": {
+          "ballots_cast": 4,
+          "invalid_votes": 1,
+          "registered_voters": 9,
+          "valid_votes": 3
+        },
+        "taskId": "village:2026-council-plains:10007",
+        "townOfficial": "北斗鎮",
+        "unitId": null,
+        "workbookSha256": "3bf86d6fa07824ed2267536e88fe9e31650b2f91733a5ca3bff3dd2856c5cf10"
+      },
+      "scopeEvidence": {
+        "addedStations": [
+          "0896"
+        ],
+        "contestId": "council:10007:09",
+        "countyCode": "10007",
+        "delta": {
+          "ballots_cast": 1,
+          "invalid_votes": 0,
+          "registered_voters": 2,
+          "valid_votes": 1
+        },
+        "existingCandidateVotesUnchanged": {
+          "council:10007:09:001": 2,
+          "council:10007:09:002": 1
+        },
+        "newReporting": {
+          "ballots_cast": 4,
+          "invalid_votes": 1,
+          "registered_voters": 9,
+          "valid_votes": 3
+        },
+        "oldPartial": {
+          "ballots_cast": 3,
+          "invalid_votes": 1,
+          "registered_voters": 7,
+          "valid_votes": 2
+        },
+        "omittedStations": [],
+        "originalMembers": [
+          "大新里"
+        ],
+        "stationEvidence": [
+          {
+            "ballotLabel": "大新里",
+            "excelRows": [
+              979
+            ],
+            "inOldPartial": false,
+            "inPrinted": true,
+            "oldEvidenceLabel": null,
+            "priorScopeStatus": "unresolved_ballot_scope",
+            "sheet": "第9選舉區",
+            "station": "0896",
+            "statistics": {
+              "ballots_cast": 1,
+              "invalid_votes": 0,
+              "registered_voters": 2,
+              "valid_votes": 1
+            }
+          },
+          {
+            "ballotLabel": "大新里",
+            "excelRows": [
+              980
+            ],
+            "inOldPartial": true,
+            "inPrinted": true,
+            "oldEvidenceLabel": "大新里",
+            "priorScopeStatus": "explicit_scope_matches_original_unit",
+            "sheet": "第9選舉區",
+            "station": "0897",
+            "statistics": {
+              "ballots_cast": 3,
+              "invalid_votes": 1,
+              "registered_voters": 7,
+              "valid_votes": 2
+            }
+          }
+        ],
+        "status": "scope_difference_preserve_both_no_legal_mapping",
+        "town": "北斗鎮",
+        "workbookMember": "全國投開票所一覽表/計票/10007彰化縣/縣表3-2-10007(彰化縣)-115年彰化縣縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+        "workbookSha256": "3bf86d6fa07824ed2267536e88fe9e31650b2f91733a5ca3bff3dd2856c5cf10"
+      }
+    },
+    {
+      "key": [
+        "council:10007:09",
+        "員林市",
+        [
+          "南平里"
+        ]
+      ],
+      "targetFile": "assets/village-precincts/2026-council-reporting-10007-plains.json",
+      "decision": "accept_original_printed_scope_only_preserve_old_partial_and_legal_mapping_unknown",
+      "expectedAbsentInTarget": true,
+      "unit": {
+        "ballot": "plains",
+        "candidateVotesControlOnly": {
+          "council:10007:09:001": 5,
+          "council:10007:09:002": 5
+        },
+        "contestId": "council:10007:09",
+        "countyCode": "10007",
+        "electionDate": "2026-11-28",
+        "fullyMappedStatisticsBefore": null,
+        "legalMappingNotProposed": true,
+        "nature": "regular",
+        "office": "council",
+        "oldPartialDifferences": {
+          "ballots_cast": {
+            "old": 8,
+            "raw": 11
+          },
+          "registered_voters": {
+            "old": 14,
+            "raw": 17
+          },
+          "valid_votes": {
+            "old": 7,
+            "raw": 10
+          }
+        },
+        "originalMembers": [
+          "南平里"
+        ],
+        "originalScope": "village",
+        "originalWorkbook": "全國投開票所一覽表/計票/10007彰化縣/縣表3-2-10007(彰化縣)-115年彰化縣縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+        "priorCandidateSource": {
+          "file": "raw/平地.csv",
+          "rows": {
+            "council:10007:09:001": 425,
+            "council:10007:09:002": 424
+          }
+        },
+        "priorPartialStatistics": {
+          "ballots_cast": 8,
+          "invalid_votes": 1,
+          "registered_voters": 14,
+          "valid_votes": 7
+        },
+        "researchHead": "f586d615ae4529f2efe0f2365e72c9bf2465f03d",
+        "scopeStatus": "original_printed_reporting_unit_not_legal_village_mapping",
+        "sourceArchiveSha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d",
+        "stationEvidence": [
+          {
+            "excelRows": [
+              635
+            ],
+            "originalLabelLines": [
+              "南平里"
+            ],
+            "priorScopeStatus": "zero_electorate",
+            "station": "0591",
+            "worksheet": "第9選舉區"
+          },
+          {
+            "excelRows": [
+              636
+            ],
+            "originalLabelLines": [
+              "南平里"
+            ],
+            "priorScopeStatus": "unresolved_ballot_scope",
+            "station": "0592",
+            "worksheet": "第9選舉區"
+          },
+          {
+            "excelRows": [
+              637
+            ],
+            "originalLabelLines": [
+              "南平里"
+            ],
+            "priorScopeStatus": "explicit_scope_matches_original_unit",
+            "station": "0593",
+            "worksheet": "第9選舉區"
+          },
+          {
+            "excelRows": [
+              638
+            ],
+            "originalLabelLines": [
+              "南平里"
+            ],
+            "priorScopeStatus": "zero_electorate",
+            "station": "0594",
+            "worksheet": "第9選舉區"
+          },
+          {
+            "excelRows": [
+              639
+            ],
+            "originalLabelLines": [
+              "南平里"
+            ],
+            "priorScopeStatus": "explicit_scope_matches_original_unit",
+            "station": "0595",
+            "worksheet": "第9選舉區"
+          }
+        ],
+        "statisticsAfter": {
+          "ballots_cast": 11,
+          "invalid_votes": 1,
+          "registered_voters": 17,
+          "valid_votes": 10
+        },
+        "taskId": "village:2026-council-plains:10007",
+        "townOfficial": "員林市",
+        "unitId": null,
+        "workbookSha256": "3bf86d6fa07824ed2267536e88fe9e31650b2f91733a5ca3bff3dd2856c5cf10"
+      },
+      "scopeEvidence": {
+        "addedStations": [
+          "0591",
+          "0592",
+          "0594"
+        ],
+        "contestId": "council:10007:09",
+        "countyCode": "10007",
+        "delta": {
+          "ballots_cast": 3,
+          "invalid_votes": 0,
+          "registered_voters": 3,
+          "valid_votes": 3
+        },
+        "existingCandidateVotesUnchanged": {
+          "council:10007:09:001": 5,
+          "council:10007:09:002": 5
+        },
+        "newReporting": {
+          "ballots_cast": 11,
+          "invalid_votes": 1,
+          "registered_voters": 17,
+          "valid_votes": 10
+        },
+        "oldPartial": {
+          "ballots_cast": 8,
+          "invalid_votes": 1,
+          "registered_voters": 14,
+          "valid_votes": 7
+        },
+        "omittedStations": [],
+        "originalMembers": [
+          "南平里"
+        ],
+        "stationEvidence": [
+          {
+            "ballotLabel": "南平里",
+            "excelRows": [
+              635
+            ],
+            "inOldPartial": false,
+            "inPrinted": true,
+            "oldEvidenceLabel": null,
+            "priorScopeStatus": "zero_electorate",
+            "sheet": "第9選舉區",
+            "station": "0591",
+            "statistics": {
+              "ballots_cast": 0,
+              "invalid_votes": 0,
+              "registered_voters": 0,
+              "valid_votes": 0
+            }
+          },
+          {
+            "ballotLabel": "南平里",
+            "excelRows": [
+              636
+            ],
+            "inOldPartial": false,
+            "inPrinted": true,
+            "oldEvidenceLabel": null,
+            "priorScopeStatus": "unresolved_ballot_scope",
+            "sheet": "第9選舉區",
+            "station": "0592",
+            "statistics": {
+              "ballots_cast": 3,
+              "invalid_votes": 0,
+              "registered_voters": 3,
+              "valid_votes": 3
+            }
+          },
+          {
+            "ballotLabel": "南平里",
+            "excelRows": [
+              637
+            ],
+            "inOldPartial": true,
+            "inPrinted": true,
+            "oldEvidenceLabel": "南平里",
+            "priorScopeStatus": "explicit_scope_matches_original_unit",
+            "sheet": "第9選舉區",
+            "station": "0593",
+            "statistics": {
+              "ballots_cast": 2,
+              "invalid_votes": 0,
+              "registered_voters": 6,
+              "valid_votes": 2
+            }
+          },
+          {
+            "ballotLabel": "南平里",
+            "excelRows": [
+              638
+            ],
+            "inOldPartial": false,
+            "inPrinted": true,
+            "oldEvidenceLabel": null,
+            "priorScopeStatus": "zero_electorate",
+            "sheet": "第9選舉區",
+            "station": "0594",
+            "statistics": {
+              "ballots_cast": 0,
+              "invalid_votes": 0,
+              "registered_voters": 0,
+              "valid_votes": 0
+            }
+          },
+          {
+            "ballotLabel": "南平里",
+            "excelRows": [
+              639
+            ],
+            "inOldPartial": true,
+            "inPrinted": true,
+            "oldEvidenceLabel": "南平里",
+            "priorScopeStatus": "explicit_scope_matches_original_unit",
+            "sheet": "第9選舉區",
+            "station": "0595",
+            "statistics": {
+              "ballots_cast": 6,
+              "invalid_votes": 1,
+              "registered_voters": 8,
+              "valid_votes": 5
+            }
+          }
+        ],
+        "status": "scope_difference_preserve_both_no_legal_mapping",
+        "town": "員林市",
+        "workbookMember": "全國投開票所一覽表/計票/10007彰化縣/縣表3-2-10007(彰化縣)-115年彰化縣縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+        "workbookSha256": "3bf86d6fa07824ed2267536e88fe9e31650b2f91733a5ca3bff3dd2856c5cf10"
+      }
+    },
+    {
+      "key": [
+        "council:10007:09",
+        "員林市",
+        [
+          "浮圳里"
+        ]
+      ],
+      "targetFile": "assets/village-precincts/2026-council-reporting-10007-plains.json",
+      "decision": "accept_original_printed_scope_only_preserve_old_partial_and_legal_mapping_unknown",
+      "expectedAbsentInTarget": true,
+      "unit": {
+        "ballot": "plains",
+        "candidateVotesControlOnly": {
+          "council:10007:09:001": 0,
+          "council:10007:09:002": 3
+        },
+        "contestId": "council:10007:09",
+        "countyCode": "10007",
+        "electionDate": "2026-11-28",
+        "fullyMappedStatisticsBefore": null,
+        "legalMappingNotProposed": true,
+        "nature": "regular",
+        "office": "council",
+        "oldPartialDifferences": {
+          "ballots_cast": {
+            "old": 1,
+            "raw": 3
+          },
+          "registered_voters": {
+            "old": 2,
+            "raw": 4
+          },
+          "valid_votes": {
+            "old": 1,
+            "raw": 3
+          }
+        },
+        "originalMembers": [
+          "浮圳里"
+        ],
+        "originalScope": "village",
+        "originalWorkbook": "全國投開票所一覽表/計票/10007彰化縣/縣表3-2-10007(彰化縣)-115年彰化縣縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+        "priorCandidateSource": {
+          "file": "raw/平地.csv",
+          "rows": {
+            "council:10007:09:001": 455,
+            "council:10007:09:002": 454
+          }
+        },
+        "priorPartialStatistics": {
+          "ballots_cast": 1,
+          "invalid_votes": 0,
+          "registered_voters": 2,
+          "valid_votes": 1
+        },
+        "researchHead": "f586d615ae4529f2efe0f2365e72c9bf2465f03d",
+        "scopeStatus": "original_printed_reporting_unit_not_legal_village_mapping",
+        "sourceArchiveSha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d",
+        "stationEvidence": [
+          {
+            "excelRows": [
+              556
+            ],
+            "originalLabelLines": [
+              "浮圳里"
+            ],
+            "priorScopeStatus": "explicit_scope_matches_original_unit",
+            "station": "0517",
+            "worksheet": "第9選舉區"
+          },
+          {
+            "excelRows": [
+              557
+            ],
+            "originalLabelLines": [
+              "浮圳里"
+            ],
+            "priorScopeStatus": "unresolved_ballot_scope",
+            "station": "0518",
+            "worksheet": "第9選舉區"
+          }
+        ],
+        "statisticsAfter": {
+          "ballots_cast": 3,
+          "invalid_votes": 0,
+          "registered_voters": 4,
+          "valid_votes": 3
+        },
+        "taskId": "village:2026-council-plains:10007",
+        "townOfficial": "員林市",
+        "unitId": null,
+        "workbookSha256": "3bf86d6fa07824ed2267536e88fe9e31650b2f91733a5ca3bff3dd2856c5cf10"
+      },
+      "scopeEvidence": {
+        "addedStations": [
+          "0518"
+        ],
+        "contestId": "council:10007:09",
+        "countyCode": "10007",
+        "delta": {
+          "ballots_cast": 2,
+          "invalid_votes": 0,
+          "registered_voters": 2,
+          "valid_votes": 2
+        },
+        "existingCandidateVotesUnchanged": {
+          "council:10007:09:001": 0,
+          "council:10007:09:002": 3
+        },
+        "newReporting": {
+          "ballots_cast": 3,
+          "invalid_votes": 0,
+          "registered_voters": 4,
+          "valid_votes": 3
+        },
+        "oldPartial": {
+          "ballots_cast": 1,
+          "invalid_votes": 0,
+          "registered_voters": 2,
+          "valid_votes": 1
+        },
+        "omittedStations": [],
+        "originalMembers": [
+          "浮圳里"
+        ],
+        "stationEvidence": [
+          {
+            "ballotLabel": "浮圳里",
+            "excelRows": [
+              556
+            ],
+            "inOldPartial": true,
+            "inPrinted": true,
+            "oldEvidenceLabel": "浮圳里",
+            "priorScopeStatus": "explicit_scope_matches_original_unit",
+            "sheet": "第9選舉區",
+            "station": "0517",
+            "statistics": {
+              "ballots_cast": 1,
+              "invalid_votes": 0,
+              "registered_voters": 2,
+              "valid_votes": 1
+            }
+          },
+          {
+            "ballotLabel": "浮圳里",
+            "excelRows": [
+              557
+            ],
+            "inOldPartial": false,
+            "inPrinted": true,
+            "oldEvidenceLabel": null,
+            "priorScopeStatus": "unresolved_ballot_scope",
+            "sheet": "第9選舉區",
+            "station": "0518",
+            "statistics": {
+              "ballots_cast": 2,
+              "invalid_votes": 0,
+              "registered_voters": 2,
+              "valid_votes": 2
+            }
+          }
+        ],
+        "status": "scope_difference_preserve_both_no_legal_mapping",
+        "town": "員林市",
+        "workbookMember": "全國投開票所一覽表/計票/10007彰化縣/縣表3-2-10007(彰化縣)-115年彰化縣縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+        "workbookSha256": "3bf86d6fa07824ed2267536e88fe9e31650b2f91733a5ca3bff3dd2856c5cf10"
+      }
+    },
+    {
+      "key": [
+        "council:10007:09",
+        "彰化市",
+        [
+          "延和里"
+        ]
+      ],
+      "targetFile": "assets/village-precincts/2026-council-reporting-10007-plains.json",
+      "decision": "accept_original_printed_scope_only_preserve_old_partial_and_legal_mapping_unknown",
+      "expectedAbsentInTarget": true,
+      "unit": {
+        "ballot": "plains",
+        "candidateVotesControlOnly": {
+          "council:10007:09:001": 2,
+          "council:10007:09:002": 1
+        },
+        "contestId": "council:10007:09",
+        "countyCode": "10007",
+        "electionDate": "2026-11-28",
+        "fullyMappedStatisticsBefore": null,
+        "legalMappingNotProposed": true,
+        "nature": "regular",
+        "office": "council",
+        "oldPartialDifferences": {
+          "registered_voters": {
+            "old": 10,
+            "raw": 15
+          }
+        },
+        "originalMembers": [
+          "延和里"
+        ],
+        "originalScope": "village",
+        "originalWorkbook": "全國投開票所一覽表/計票/10007彰化縣/縣表3-2-10007(彰化縣)-115年彰化縣縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+        "priorCandidateSource": {
+          "file": "raw/平地.csv",
+          "rows": {
+            "council:10007:09:001": 57,
+            "council:10007:09:002": 56
+          }
+        },
+        "priorPartialStatistics": {
+          "ballots_cast": 3,
+          "invalid_votes": 0,
+          "registered_voters": 10,
+          "valid_votes": 3
+        },
+        "researchHead": "f586d615ae4529f2efe0f2365e72c9bf2465f03d",
+        "scopeStatus": "original_printed_reporting_unit_not_legal_village_mapping",
+        "sourceArchiveSha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d",
+        "stationEvidence": [
+          {
+            "excelRows": [
+              33
+            ],
+            "originalLabelLines": [
+              "延和里"
+            ],
+            "priorScopeStatus": "explicit_scope_matches_original_unit",
+            "station": "0026",
+            "worksheet": "第9選舉區"
+          },
+          {
+            "excelRows": [
+              34
+            ],
+            "originalLabelLines": [
+              "延和里"
+            ],
+            "priorScopeStatus": "explicit_scope_matches_original_unit",
+            "station": "0027",
+            "worksheet": "第9選舉區"
+          },
+          {
+            "excelRows": [
+              35
+            ],
+            "originalLabelLines": [
+              "延和里"
+            ],
+            "priorScopeStatus": "unresolved_ballot_scope",
+            "station": "0028",
+            "worksheet": "第9選舉區"
+          },
+          {
+            "excelRows": [
+              36
+            ],
+            "originalLabelLines": [
+              "延和里"
+            ],
+            "priorScopeStatus": "zero_electorate",
+            "station": "0029",
+            "worksheet": "第9選舉區"
+          }
+        ],
+        "statisticsAfter": {
+          "ballots_cast": 3,
+          "invalid_votes": 0,
+          "registered_voters": 15,
+          "valid_votes": 3
+        },
+        "taskId": "village:2026-council-plains:10007",
+        "townOfficial": "彰化市",
+        "unitId": null,
+        "workbookSha256": "3bf86d6fa07824ed2267536e88fe9e31650b2f91733a5ca3bff3dd2856c5cf10"
+      },
+      "scopeEvidence": {
+        "addedStations": [
+          "0028",
+          "0029"
+        ],
+        "contestId": "council:10007:09",
+        "countyCode": "10007",
+        "delta": {
+          "ballots_cast": 0,
+          "invalid_votes": 0,
+          "registered_voters": 5,
+          "valid_votes": 0
+        },
+        "existingCandidateVotesUnchanged": {
+          "council:10007:09:001": 2,
+          "council:10007:09:002": 1
+        },
+        "newReporting": {
+          "ballots_cast": 3,
+          "invalid_votes": 0,
+          "registered_voters": 15,
+          "valid_votes": 3
+        },
+        "oldPartial": {
+          "ballots_cast": 3,
+          "invalid_votes": 0,
+          "registered_voters": 10,
+          "valid_votes": 3
+        },
+        "omittedStations": [],
+        "originalMembers": [
+          "延和里"
+        ],
+        "stationEvidence": [
+          {
+            "ballotLabel": "延和里",
+            "excelRows": [
+              33
+            ],
+            "inOldPartial": true,
+            "inPrinted": true,
+            "oldEvidenceLabel": "延和里",
+            "priorScopeStatus": "explicit_scope_matches_original_unit",
+            "sheet": "第9選舉區",
+            "station": "0026",
+            "statistics": {
+              "ballots_cast": 3,
+              "invalid_votes": 0,
+              "registered_voters": 4,
+              "valid_votes": 3
+            }
+          },
+          {
+            "ballotLabel": "延和里",
+            "excelRows": [
+              34
+            ],
+            "inOldPartial": true,
+            "inPrinted": true,
+            "oldEvidenceLabel": "延和里",
+            "priorScopeStatus": "explicit_scope_matches_original_unit",
+            "sheet": "第9選舉區",
+            "station": "0027",
+            "statistics": {
+              "ballots_cast": 0,
+              "invalid_votes": 0,
+              "registered_voters": 6,
+              "valid_votes": 0
+            }
+          },
+          {
+            "ballotLabel": "延和里",
+            "excelRows": [
+              35
+            ],
+            "inOldPartial": false,
+            "inPrinted": true,
+            "oldEvidenceLabel": null,
+            "priorScopeStatus": "unresolved_ballot_scope",
+            "sheet": "第9選舉區",
+            "station": "0028",
+            "statistics": {
+              "ballots_cast": 0,
+              "invalid_votes": 0,
+              "registered_voters": 5,
+              "valid_votes": 0
+            }
+          },
+          {
+            "ballotLabel": "延和里",
+            "excelRows": [
+              36
+            ],
+            "inOldPartial": false,
+            "inPrinted": true,
+            "oldEvidenceLabel": null,
+            "priorScopeStatus": "zero_electorate",
+            "sheet": "第9選舉區",
+            "station": "0029",
+            "statistics": {
+              "ballots_cast": 0,
+              "invalid_votes": 0,
+              "registered_voters": 0,
+              "valid_votes": 0
+            }
+          }
+        ],
+        "status": "scope_difference_preserve_both_no_legal_mapping",
+        "town": "彰化市",
+        "workbookMember": "全國投開票所一覽表/計票/10007彰化縣/縣表3-2-10007(彰化縣)-115年彰化縣縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+        "workbookSha256": "3bf86d6fa07824ed2267536e88fe9e31650b2f91733a5ca3bff3dd2856c5cf10"
+      }
+    },
+    {
+      "key": [
+        "council:10007:09",
+        "芬園鄉",
+        [
+          "嘉興村",
+          "茄荖村"
+        ]
+      ],
+      "targetFile": "assets/village-precincts/2026-council-reporting-10007-plains.json",
+      "decision": "accept_original_printed_scope_only_preserve_old_partial_and_legal_mapping_unknown",
+      "expectedAbsentInTarget": true,
+      "unit": {
+        "ballot": "plains",
+        "candidateVotesControlOnly": {
+          "council:10007:09:001": 1,
+          "council:10007:09:002": 3
+        },
+        "contestId": "council:10007:09",
+        "countyCode": "10007",
+        "electionDate": "2026-11-28",
+        "fullyMappedStatisticsBefore": null,
+        "legalMappingNotProposed": true,
+        "nature": "regular",
+        "office": "council",
+        "oldPartialDifferences": {
+          "registered_voters": {
+            "old": 8,
+            "raw": 4
+          }
+        },
+        "originalMembers": [
+          "嘉興村",
+          "茄荖村"
+        ],
+        "originalScope": "composite_villages",
+        "originalWorkbook": "全國投開票所一覽表/計票/10007彰化縣/縣表3-2-10007(彰化縣)-115年彰化縣縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+        "priorCandidateSource": {
+          "file": "raw/平地.csv",
+          "rows": {
+            "council:10007:09:001": 407,
+            "council:10007:09:002": 406
+          }
+        },
+        "priorPartialStatistics": {
+          "ballots_cast": 4,
+          "invalid_votes": 0,
+          "registered_voters": 8,
+          "valid_votes": 4
+        },
+        "researchHead": "f586d615ae4529f2efe0f2365e72c9bf2465f03d",
+        "scopeStatus": "original_printed_reporting_unit_not_legal_village_mapping",
+        "sourceArchiveSha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d",
+        "stationEvidence": [
+          {
+            "excelRows": [
+              255,
+              256
+            ],
+            "originalLabelLines": [
+              "茄荖村、",
+              "嘉興村"
+            ],
+            "priorScopeStatus": "explicit_scope_matches_original_unit",
+            "station": "0237",
+            "worksheet": "第9選舉區"
+          }
+        ],
+        "statisticsAfter": {
+          "ballots_cast": 4,
+          "invalid_votes": 0,
+          "registered_voters": 4,
+          "valid_votes": 4
+        },
+        "taskId": "village:2026-council-plains:10007",
+        "townOfficial": "芬園鄉",
+        "unitId": null,
+        "workbookSha256": "3bf86d6fa07824ed2267536e88fe9e31650b2f91733a5ca3bff3dd2856c5cf10"
+      },
+      "scopeEvidence": {
+        "addedStations": [],
+        "contestId": "council:10007:09",
+        "countyCode": "10007",
+        "delta": {
+          "ballots_cast": 0,
+          "invalid_votes": 0,
+          "registered_voters": -4,
+          "valid_votes": 0
+        },
+        "existingCandidateVotesUnchanged": {
+          "council:10007:09:001": 1,
+          "council:10007:09:002": 3
+        },
+        "newReporting": {
+          "ballots_cast": 4,
+          "invalid_votes": 0,
+          "registered_voters": 4,
+          "valid_votes": 4
+        },
+        "oldPartial": {
+          "ballots_cast": 4,
+          "invalid_votes": 0,
+          "registered_voters": 8,
+          "valid_votes": 4
+        },
+        "omittedStations": [
+          "0236"
+        ],
+        "originalMembers": [
+          "嘉興村",
+          "茄荖村"
+        ],
+        "stationEvidence": [
+          {
+            "ballotLabel": "茄荖村",
+            "excelRows": [
+              254
+            ],
+            "inOldPartial": true,
+            "inPrinted": false,
+            "oldEvidenceLabel": "茄荖村、嘉興村",
+            "priorScopeStatus": "explicit_scope_matches_original_unit",
+            "sheet": "第9選舉區",
+            "station": "0236",
+            "statistics": {
+              "ballots_cast": 0,
+              "invalid_votes": 0,
+              "registered_voters": 4,
+              "valid_votes": 0
+            }
+          },
+          {
+            "ballotLabel": "茄荖村、嘉興村",
+            "excelRows": [
+              255,
+              256
+            ],
+            "inOldPartial": true,
+            "inPrinted": true,
+            "oldEvidenceLabel": "茄荖村、嘉興村",
+            "priorScopeStatus": "explicit_scope_matches_original_unit",
+            "sheet": "第9選舉區",
+            "station": "0237",
+            "statistics": {
+              "ballots_cast": 4,
+              "invalid_votes": 0,
+              "registered_voters": 4,
+              "valid_votes": 4
+            }
+          }
+        ],
+        "status": "scope_difference_preserve_both_no_legal_mapping",
+        "town": "芬園鄉",
+        "workbookMember": "全國投開票所一覽表/計票/10007彰化縣/縣表3-2-10007(彰化縣)-115年彰化縣縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+        "workbookSha256": "3bf86d6fa07824ed2267536e88fe9e31650b2f91733a5ca3bff3dd2856c5cf10"
+      }
+    },
+    {
+      "key": [
+        "council:10007:10",
+        "員林市",
+        [
+          "南平里"
+        ]
+      ],
+      "targetFile": "assets/village-precincts/2026-council-reporting-10007-mountain.json",
+      "decision": "accept_original_printed_scope_only_preserve_old_partial_and_legal_mapping_unknown",
+      "expectedAbsentInTarget": true,
+      "unit": {
+        "ballot": "mountain",
+        "candidateVotesControlOnly": {
+          "council:10007:10:001": 0,
+          "council:10007:10:002": 0,
+          "council:10007:10:003": 1,
+          "council:10007:10:004": 1,
+          "council:10007:10:005": 0,
+          "council:10007:10:006": 0,
+          "council:10007:10:007": 0,
+          "council:10007:10:008": 1
+        },
+        "contestId": "council:10007:10",
+        "countyCode": "10007",
+        "electionDate": "2026-11-28",
+        "fullyMappedStatisticsBefore": null,
+        "legalMappingNotProposed": true,
+        "nature": "regular",
+        "office": "council",
+        "oldPartialDifferences": {
+          "registered_voters": {
+            "old": 5,
+            "raw": 9
+          }
+        },
+        "originalMembers": [
+          "南平里"
+        ],
+        "originalScope": "village",
+        "originalWorkbook": "全國投開票所一覽表/計票/10007彰化縣/縣表3-2-10007(彰化縣)-115年彰化縣縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+        "priorCandidateSource": {
+          "file": "raw/山地.csv",
+          "rows": {
+            "council:10007:10:001": 1688,
+            "council:10007:10:002": 1689,
+            "council:10007:10:003": 1683,
+            "council:10007:10:004": 1684,
+            "council:10007:10:005": 1687,
+            "council:10007:10:006": 1686,
+            "council:10007:10:007": 1682,
+            "council:10007:10:008": 1685
+          }
+        },
+        "priorPartialStatistics": {
+          "ballots_cast": 4,
+          "invalid_votes": 1,
+          "registered_voters": 5,
+          "valid_votes": 3
+        },
+        "researchHead": "f586d615ae4529f2efe0f2365e72c9bf2465f03d",
+        "scopeStatus": "original_printed_reporting_unit_not_legal_village_mapping",
+        "sourceArchiveSha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d",
+        "stationEvidence": [
+          {
+            "excelRows": [
+              636
+            ],
+            "originalLabelLines": [
+              "南平里"
+            ],
+            "priorScopeStatus": "zero_electorate",
+            "station": "0591",
+            "worksheet": "第10選舉區"
+          },
+          {
+            "excelRows": [
+              637
+            ],
+            "originalLabelLines": [
+              "南平里"
+            ],
+            "priorScopeStatus": "unresolved_ballot_scope",
+            "station": "0592",
+            "worksheet": "第10選舉區"
+          },
+          {
+            "excelRows": [
+              638
+            ],
+            "originalLabelLines": [
+              "南平里"
+            ],
+            "priorScopeStatus": "explicit_scope_matches_original_unit",
+            "station": "0593",
+            "worksheet": "第10選舉區"
+          },
+          {
+            "excelRows": [
+              639
+            ],
+            "originalLabelLines": [
+              "南平里"
+            ],
+            "priorScopeStatus": "zero_electorate",
+            "station": "0594",
+            "worksheet": "第10選舉區"
+          },
+          {
+            "excelRows": [
+              640
+            ],
+            "originalLabelLines": [
+              "南平里"
+            ],
+            "priorScopeStatus": "zero_electorate",
+            "station": "0595",
+            "worksheet": "第10選舉區"
+          }
+        ],
+        "statisticsAfter": {
+          "ballots_cast": 4,
+          "invalid_votes": 1,
+          "registered_voters": 9,
+          "valid_votes": 3
+        },
+        "taskId": "village:2026-council-mountain:10007",
+        "townOfficial": "員林市",
+        "unitId": null,
+        "workbookSha256": "3bf86d6fa07824ed2267536e88fe9e31650b2f91733a5ca3bff3dd2856c5cf10"
+      },
+      "scopeEvidence": {
+        "addedStations": [
+          "0591",
+          "0592",
+          "0594",
+          "0595"
+        ],
+        "contestId": "council:10007:10",
+        "countyCode": "10007",
+        "delta": {
+          "ballots_cast": 0,
+          "invalid_votes": 0,
+          "registered_voters": 4,
+          "valid_votes": 0
+        },
+        "existingCandidateVotesUnchanged": {
+          "council:10007:10:001": 0,
+          "council:10007:10:002": 0,
+          "council:10007:10:003": 1,
+          "council:10007:10:004": 1,
+          "council:10007:10:005": 0,
+          "council:10007:10:006": 0,
+          "council:10007:10:007": 0,
+          "council:10007:10:008": 1
+        },
+        "newReporting": {
+          "ballots_cast": 4,
+          "invalid_votes": 1,
+          "registered_voters": 9,
+          "valid_votes": 3
+        },
+        "oldPartial": {
+          "ballots_cast": 4,
+          "invalid_votes": 1,
+          "registered_voters": 5,
+          "valid_votes": 3
+        },
+        "omittedStations": [],
+        "originalMembers": [
+          "南平里"
+        ],
+        "stationEvidence": [
+          {
+            "ballotLabel": "南平里",
+            "excelRows": [
+              636
+            ],
+            "inOldPartial": false,
+            "inPrinted": true,
+            "oldEvidenceLabel": null,
+            "priorScopeStatus": "zero_electorate",
+            "sheet": "第10選舉區",
+            "station": "0591",
+            "statistics": {
+              "ballots_cast": 0,
+              "invalid_votes": 0,
+              "registered_voters": 0,
+              "valid_votes": 0
+            }
+          },
+          {
+            "ballotLabel": "南平里",
+            "excelRows": [
+              637
+            ],
+            "inOldPartial": false,
+            "inPrinted": true,
+            "oldEvidenceLabel": null,
+            "priorScopeStatus": "unresolved_ballot_scope",
+            "sheet": "第10選舉區",
+            "station": "0592",
+            "statistics": {
+              "ballots_cast": 0,
+              "invalid_votes": 0,
+              "registered_voters": 4,
+              "valid_votes": 0
+            }
+          },
+          {
+            "ballotLabel": "南平里",
+            "excelRows": [
+              638
+            ],
+            "inOldPartial": true,
+            "inPrinted": true,
+            "oldEvidenceLabel": "南平里",
+            "priorScopeStatus": "explicit_scope_matches_original_unit",
+            "sheet": "第10選舉區",
+            "station": "0593",
+            "statistics": {
+              "ballots_cast": 4,
+              "invalid_votes": 1,
+              "registered_voters": 5,
+              "valid_votes": 3
+            }
+          },
+          {
+            "ballotLabel": "南平里",
+            "excelRows": [
+              639
+            ],
+            "inOldPartial": false,
+            "inPrinted": true,
+            "oldEvidenceLabel": null,
+            "priorScopeStatus": "zero_electorate",
+            "sheet": "第10選舉區",
+            "station": "0594",
+            "statistics": {
+              "ballots_cast": 0,
+              "invalid_votes": 0,
+              "registered_voters": 0,
+              "valid_votes": 0
+            }
+          },
+          {
+            "ballotLabel": "南平里",
+            "excelRows": [
+              640
+            ],
+            "inOldPartial": false,
+            "inPrinted": true,
+            "oldEvidenceLabel": null,
+            "priorScopeStatus": "zero_electorate",
+            "sheet": "第10選舉區",
+            "station": "0595",
+            "statistics": {
+              "ballots_cast": 0,
+              "invalid_votes": 0,
+              "registered_voters": 0,
+              "valid_votes": 0
+            }
+          }
+        ],
+        "status": "scope_difference_preserve_both_no_legal_mapping",
+        "town": "員林市",
+        "workbookMember": "全國投開票所一覽表/計票/10007彰化縣/縣表3-2-10007(彰化縣)-115年彰化縣縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+        "workbookSha256": "3bf86d6fa07824ed2267536e88fe9e31650b2f91733a5ca3bff3dd2856c5cf10"
+      }
+    }
+  ]
+}
