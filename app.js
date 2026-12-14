@@ -55,7 +55,7 @@ function migrateBoundaryStyle(out,source){
  if(Number(source.boundaryStyleRevision||0)<3&&source.boundaryStyleRevision===2){if(villageColor===REVISION_2_BOUNDARY_PRESET.villageBorderColor&&!oldVillage.color)out.villageBorderColor=BOUNDARY_PRESET.villageBorderColor;if(villageWidth===REVISION_2_BOUNDARY_PRESET.villageBorderWidth&&!Number.isFinite(oldVillage.width))out.villageBorderWidth=BOUNDARY_PRESET.villageBorderWidth;}
  out.boundaryStyleRevision=3;
 }
-const defaults=()=>({version:1,title:'',legendTitle:'图例',county:'',villageTown:'',villageUnit:'',districtLeaders:false,level:'counties',workspaceMode:'free',electorate:{council:'regional',legislative:'regional'},predictionOffice:'mayor',predictionDisplay:'composition',predictionCandidateScope:'topVote',predictionVoteMetric:'share',predictionScale:'district',councilViewScope:'all',localPredictions:{},localPredictionDisplay:'',localDisplayCandidate:'',localTown:'',predictions:{},labels:true,...BOUNDARY_PRESET,boundaryStyleRevision:3,boundaryVisibility:{},showTownBoundaries:false,selected:'blue',palette:presetPalette(),settingsRevision:2,paletteRevision:3,fills:{towns:{},counties:{},council:{},legislative:{},villages:{}},legislativeTownFills:{party:{},plains:{},mountain:{}},fillMode:'solid',gradient:{groupBy:'candidate',metric:'share',min:0,max:null,marginManual:false},legend:{show:true,onlyUsed:false,fontSize:12,caption:'',hidden:[]},exportSettings:{winnerTable:true,candidateScope:'winners',note:'',councilScope:'all',layout:'compact'},elections:{towns:{},counties:{},council:{},legislative:{},villages:{}}});
+const defaults=()=>({version:1,title:'',legendTitle:'图例',county:'',villageTown:'',villageUnit:'',districtLeaders:false,districtNumbers:true,level:'counties',workspaceMode:'free',electorate:{council:'regional',legislative:'regional'},predictionOffice:'mayor',predictionDisplay:'composition',predictionCandidateScope:'topVote',predictionVoteMetric:'share',predictionScale:'district',councilViewScope:'all',localPredictions:{},localPredictionDisplay:'',localDisplayCandidate:'',localTown:'',predictions:{},labels:true,...BOUNDARY_PRESET,boundaryStyleRevision:3,boundaryVisibility:{},showTownBoundaries:false,selected:'blue',palette:presetPalette(),settingsRevision:2,paletteRevision:3,fills:{towns:{},counties:{},council:{},legislative:{},villages:{}},legislativeTownFills:{party:{},plains:{},mountain:{}},fillMode:'solid',gradient:{groupBy:'candidate',metric:'share',min:0,max:null,marginManual:false},legend:{show:true,onlyUsed:false,fontSize:12,caption:'',hidden:[]},exportSettings:{winnerTable:true,candidateScope:'winners',note:'',councilScope:'all',layout:'compact'},elections:{towns:{},counties:{},council:{},legislative:{},villages:{}}});
 let state=defaults(),data=null,undo=[],redo=[],view=null,baseView=null,erase=false,drag=null,moved=false,toastTimer,persistTimer;
 const clone=x=>JSON.parse(JSON.stringify(x));
 function cleanProject(s){
@@ -63,7 +63,7 @@ function cleanProject(s){
  const out=defaults(),ids=new Set();out.palette=s.palette.map(p=>{if(typeof p.id!=='string'||!p.id||p.id.length>80||ids.has(p.id)||!/^#[\da-f]{6}$/i.test(p.color))throw Error('颜色信息不正确');ids.add(p.id);return{id:p.id,name:simplify(String(p.name||'未命名')).slice(0,40),color:p.color,...(Object.hasOwn(p,'logo')?{logo:cleanLogo(p.logo)}:{})}});
  for(const level of LEVELS){out.fills[level]={};for(const [k,v]of Object.entries(s.fills[level]||{})){if(/^\d{5,11}(?:-\d{2})?$/.test(k)&&ids.has(v))out.fills[level][k]=v}}
  for(const identity of ['party','plains','mountain'])for(const [k,v]of Object.entries(s.legislativeTownFills?.[identity]||{}))if(/^\d{8}$/.test(k)&&ids.has(v))out.legislativeTownFills[identity][k]=v;
- out.title=simplify(String(s.title||'')).slice(0,80);out.legendTitle=simplify(String(s.legendTitle||'图例')).slice(0,40);out.county=simplify(String(s.county||''));out.level=LEVELS.includes(s.level)?s.level:'towns';out.labels=s.labels!==false;out.selected=ids.has(s.selected)?s.selected:out.palette[0].id;if(s.settingsRevision!==2){for(const p of out.palette){const preset=partyMatch(p.name)||PARTY_PRESETS.find(x=>x.id===p.id&&['blue','green','aqua','gray','red'].includes(x.id));if(preset){p.name=preset.name;p.color=preset.color}}for(const p of presetPalette())if(!out.palette.some(x=>partyMatch(x.name)?.id===p.id))out.palette.push(p);out.labels=true;}out.settingsRevision=2;if(![2,3].includes(Number(s.paletteRevision)))out.palette=upgradeDefaultPalette(out.palette);out.paletteRevision=Number(s.paletteRevision)===3?3:2;migrateBoundaryStyle(out,s);out.showTownBoundaries=s.showTownBoundaries===true;out.villageTown=String(s.villageTown||'').slice(0,11);out.villageUnit=/^\d{11}$/.test(s.villageUnit)?s.villageUnit:'';out.districtLeaders=s.districtLeaders===true;const cleaned=sanitizeElectionState(out,s);if(cleaned.paletteRevision!==3){pruneUnusedAutoPredictionPalette(cleaned);cleaned.paletteRevision=3}standardIndependentColors(cleaned.palette);return cleaned;
+ out.title=simplify(String(s.title||'')).slice(0,80);out.legendTitle=simplify(String(s.legendTitle||'图例')).slice(0,40);out.county=simplify(String(s.county||''));out.level=LEVELS.includes(s.level)?s.level:'towns';out.labels=s.labels!==false;out.districtNumbers=s.districtNumbers!==false;out.selected=ids.has(s.selected)?s.selected:out.palette[0].id;if(s.settingsRevision!==2){for(const p of out.palette){const preset=partyMatch(p.name)||PARTY_PRESETS.find(x=>x.id===p.id&&['blue','green','aqua','gray','red'].includes(x.id));if(preset){p.name=preset.name;p.color=preset.color}}for(const p of presetPalette())if(!out.palette.some(x=>partyMatch(x.name)?.id===p.id))out.palette.push(p);out.labels=true;}out.settingsRevision=2;if(![2,3].includes(Number(s.paletteRevision)))out.palette=upgradeDefaultPalette(out.palette);out.paletteRevision=Number(s.paletteRevision)===3?3:2;migrateBoundaryStyle(out,s);out.showTownBoundaries=s.showTownBoundaries===true;out.villageTown=String(s.villageTown||'').slice(0,11);out.villageUnit=/^\d{11}$/.test(s.villageUnit)?s.villageUnit:'';out.districtLeaders=s.districtLeaders===true;const cleaned=sanitizeElectionState(out,s);if(cleaned.paletteRevision!==3){pruneUnusedAutoPredictionPalette(cleaned);cleaned.paletteRevision=3}standardIndependentColors(cleaned.palette);return cleaned;
 }
 let planBundle=null,planRaw=null,legacyRaw=null,legacyStorageBlocked=false,planStorageBlocked=false;
 try{if(!comparisonEmbedded)legacyRaw=localStorage.getItem(KEY);if(legacyRaw!==null)state=cleanProject(JSON.parse(legacyRaw))}catch(e){legacyStorageBlocked=true;console.warn('浏览器保存的方案未载入，保留原始存储',e.message)}
@@ -766,6 +766,20 @@ function districtMapNumber(f){
  const embedded=String(f.name||'').match(/第\s*(\d+)\s*(?:选|選)(?:举|舉)?(?:区|區)?/);
  return embedded?String(Number(embedded[1])):'';
 }
+// Electoral numbers are distinct from administrative names and index references.
+function districtNumbersApplicable(){return ['council','legislative'].includes(boundaryOffice())}
+function districtNumbersVisible(){return districtNumbersApplicable()?state.districtNumbers!==false:state.labels}
+function mapFeatureLabel(f){
+ const number=districtMapNumber(f),name=shownLabel(f);
+ if(!districtNumbersApplicable())return state.labels?name:'';
+ if(number&&districtNumbersVisible())return number;
+ if(!state.labels)return '';
+ if(!number)return name;
+ // A numbered constituency is not itself an administrative name. Keep only an actual geographic name, if present.
+ const geographic=String(f.name||'').replace(/^(?:第\s*)?\d+\s*(?:选|選)(?:举|舉)?(?:区|區)?\s*/,'').replace(/^[（(\s·:：-]+|[）)\s]+$/g,'').trim();
+ return /^\d+$/.test(geographic)?'':geographic;
+}
+function mapLabelsVisible(){return state.labels||districtNumbersApplicable()&&districtNumbersVisible()}
 // The detail-map renderer can adapt names; main-map numbers keep one font size.
 function mapAdaptiveLabel(f,t,text,font,used,area,reserve){
  for(const ratio of [1]){
@@ -1524,7 +1538,7 @@ function labelLayout(items,t,font=15){
  // Place fixed offshore titles before flexible interior labels and callouts.
  const fixed=new Set();
  for(const f of sorted){
-  const name=shownLabel(f);if(!name)continue;
+  const name=mapFeatureLabel(f);if(!name)continue;
   let pos=null;
   if(belowIslandTown(f))pos=belowIslandTownLabel(f,t,name,font);
   else if(OFFSHORE_COUNTIES.has(f.name)&&f.name===f.county)pos=countyIslandName(f,t,name,font);
@@ -1532,10 +1546,10 @@ function labelLayout(items,t,font=15){
  }
  for(const f of sorted){
   if(fixed.has(f))continue;
-  const name=shownLabel(f);if(!name)continue;
+  const name=mapFeatureLabel(f);if(!name)continue;
   // A fixed island label that could not be safely placed uses the normal
   // checked name/number placement path rather than overlapping another label.
-  if(['council','legislative'].includes(state.level)&&!f.parentDistrictId&&!f.legislativeTown&&districtMapNumber(f)){
+  if(['council','legislative'].includes(state.level)&&!f.parentDistrictId&&!f.legislativeTown&&districtMapNumber(f)&&districtNumbersVisible()){
    const districtNumber=districtMapNumber(f),text=districtNumber||name;
    const pos=mapNumberLabelFit(f,t,text,font,used,area,reserve);
    if(pos){
@@ -1645,7 +1659,7 @@ function drawLabels(group,items,t,font=15,interactive=false,countyNamesOnly=fals
  const mapLeaderLayer=svgEl('g',{'data-map-leader-layer':'true'});
  if(directTownNameLabels())mapLeaderLayer.setAttribute('data-town-leader-layer','true');
  group.append(mapLeaderLayer);
- const named=rendered.filter(f=>shownLabel(f));
+ const named=rendered.filter(f=>uniformCounty?state.labels&&shownLabel(f):mapFeatureLabel(f));
  if(exportLabelExpected!==null)exportLabelExpected.push(...named);
  const area=t.area||contentArea(sceneSpec()),reserve=state.legend.show?legendBox(sceneSpec()):null;
  const placements=customLayout?customLayout(named,t,font,area,reserve):uniformCounty?uniformHistoricalCountyLayout(named,t,font,area,reserve):labelLayout(named,t,font);
@@ -1706,7 +1720,7 @@ function drawLabels(group,items,t,font=15,interactive=false,countyNamesOnly=fals
 }
 function drawIdentityPanelLabels(group,interactive=false,exportAll=false){
  group.replaceChildren();
- if(historicalCombinedMap()){for(const panel of identityPanelLayouts()){const layer=svgEl('g',{'data-electorate-labels':panel.identity});group.append(layer);if(History2022View.allLegislative()&&panel.identity==='regional'&&historicalLegislativeMultiBadges()){if(typeof drawHistoricalLegislativeSeats==='function')drawHistoricalLegislativeSeats(layer,panel.t,interactive,panel.items);continue}if(!state.labels)continue;const national=!state.county;const items=national&&panel.identity==='regional'&&History2022View.allLegislative()?History2022View.historicalCountyFeatures():panel.items;const showLabels=panel.identity==='regional'||!panelIdentities().includes('regional')&&panel.identity===panelIdentities()[0]; if(showLabels&&items.length)drawLabels(layer,items,panel.t,panel.identity==='regional'?sceneSpec().font:18,interactive&&!national,national); }return}
+ if(historicalCombinedMap()){for(const panel of identityPanelLayouts()){const layer=svgEl('g',{'data-electorate-labels':panel.identity});group.append(layer);if(History2022View.allLegislative()&&panel.identity==='regional'&&historicalLegislativeMultiBadges()){if(typeof drawHistoricalLegislativeSeats==='function')drawHistoricalLegislativeSeats(layer,panel.t,interactive,panel.items);continue}if(!mapLabelsVisible())continue;const national=!state.county;const items=national&&panel.identity==='regional'&&History2022View.allLegislative()?History2022View.historicalCountyFeatures():panel.items;const showLabels=panel.identity==='regional'||!panelIdentities().includes('regional')&&panel.identity===panelIdentities()[0]; if(showLabels&&items.length)drawLabels(layer,items,panel.t,panel.identity==='regional'?sceneSpec().font:18,interactive&&!national,national); }return}
  const countyOverview=state.level==='council'&&!state.county;
  const condensed=state.level==='legislative'&&!state.county&&!exportAll&&view&&view.w>=sceneSpec().width*.72;
  const panels=identityPanelLayouts();
@@ -1765,11 +1779,11 @@ function renderLabels(){
  clearTimeout(navigationLabelTimer);navigationLabelTimer=0;
  const group=$('labels');group.replaceChildren();mapNumberRows=[];
  // Match council maps: hiding number labels does not hide elected-seat logos.
- if((state.labels||historicalLegislativeMultiBadges())&&view){
+ if((mapLabelsVisible()||historicalLegislativeMultiBadges())&&view){
   if(historicalCombinedMap())drawIdentityPanelLabels(group,true,false);
   else if(historicalLegislativeNationalRegional()||historicalLegislativeMultiBadges())drawHistoricalLegislativeRegionalLabels(group,true);
   else if(identityPanelsActive())drawIdentityPanelLabels(group,true,false);
-  else if(freeNationwideDistrictMap())drawFreeNationwideDistrictLabels(group);
+  else if(freeNationwideDistrictMap()){if(state.labels)drawFreeNationwideDistrictLabels(group)}
   else {const items=currentItems(),layout=geometryLayout(items,true);if(state.level==='villages')drawVillageLabels(group,items,layout,view,true);else drawLabels(group,items,layout,sceneSpec().font,true)}
  }
  renderMapNumberTable();
@@ -2131,8 +2145,8 @@ function zoomedView(current,base,factor,anchor=[.5,.5]){
  const w=Math.max(base.w/16,Math.min(base.w*2,current.w*factor));if(w===current.w)return null;
  const ratio=w/current.w;return {x:current.x+current.w*anchor[0]*(1-ratio),y:current.y+current.h*anchor[1]*(1-ratio),w,h:current.h*ratio};
 }
-function zoom(factor,anchor){const next=zoomedView(view,baseView,factor,anchor);if(!next)return;view=next;applyView();if(state.labels&&['council','legislative'].includes(state.level))scheduleNavigationLabels()}
-$('county').onchange=()=>{state.county=$('county').value;state.villageTown='';state.villageUnit='';syncVillageControls();render();persist()};for(const [id,level]of [['townLevel','towns'],['countyLevel','counties'],['councilLevel','council'],['legislativeLevel','legislative'],['villageLevel','villages']])if($(id))$(id).onclick=()=>{if(state.level===level)return;state.level=level;state.villageTown='';state.villageUnit='';if(level==='counties')state.showTownBoundaries=false;if(state.fillMode==='prediction'&&state.predictionOffice==='mayor'&&state.predictionScale==='town'&&['towns','counties'].includes(level))state.predictionScale='district';if(typeof predictionLevelChanged==='function')predictionLevelChanged(level);syncInputs();render();persist();toast('各地图图层的填色和数据分别保存')};$('showLabels').onchange=()=>{state.labels=$('showLabels').checked;render();persist()};$('search').oninput=renderList;for(const [id,key]of [['mapTitle','title'],['legendTitle','legendTitle']]){let editing=false;$(id).onfocus=()=>editing=false;$(id).oninput=()=>{if(!editing){pushHistory();editing=true}state[key]=simplify($(id).value);if(key==='legendTitle')renderLegend();persist()};}$('eraser').onclick=()=>{erase=!erase;renderPalette();updateBrush()};$('undo').onclick=()=>restore('undo');$('redo').onclick=()=>restore('redo');$('zoomIn').onclick=()=>zoom(.8);$('zoomOut').onclick=()=>zoom(1.25);$('fit').onclick=fit;
+function zoom(factor,anchor){const next=zoomedView(view,baseView,factor,anchor);if(!next)return;view=next;applyView();if(mapLabelsVisible()&&['council','legislative'].includes(state.level))scheduleNavigationLabels()}
+$('county').onchange=()=>{state.county=$('county').value;state.villageTown='';state.villageUnit='';syncVillageControls();render();persist()};for(const [id,level]of [['townLevel','towns'],['countyLevel','counties'],['councilLevel','council'],['legislativeLevel','legislative'],['villageLevel','villages']])if($(id))$(id).onclick=()=>{if(state.level===level)return;state.level=level;state.villageTown='';state.villageUnit='';if(level==='counties')state.showTownBoundaries=false;if(state.fillMode==='prediction'&&state.predictionOffice==='mayor'&&state.predictionScale==='town'&&['towns','counties'].includes(level))state.predictionScale='district';if(typeof predictionLevelChanged==='function')predictionLevelChanged(level);syncInputs();render();persist();toast('各地图图层的填色和数据分别保存')};$('showLabels').onchange=()=>{state.labels=$('showLabels').checked;render();persist()};$('showDistrictNumbers').onchange=()=>{state.districtNumbers=$('showDistrictNumbers').checked;renderLabels();persist()};$('search').oninput=renderList;for(const [id,key]of [['mapTitle','title'],['legendTitle','legendTitle']]){let editing=false;$(id).onfocus=()=>editing=false;$(id).oninput=()=>{if(!editing){pushHistory();editing=true}state[key]=simplify($(id).value);if(key==='legendTitle')renderLegend();persist()};}$('eraser').onclick=()=>{erase=!erase;renderPalette();updateBrush()};$('undo').onclick=()=>restore('undo');$('redo').onclick=()=>restore('redo');$('zoomIn').onclick=()=>zoom(.8);$('zoomOut').onclick=()=>zoom(1.25);$('fit').onclick=fit;
 $('map').addEventListener('wheel',e=>{
  if(!view||!paintedView||!e.deltaY)return;if(globalThis.IslandMapLayout?.pageScrollWheel()&&!e.ctrlKey&&!e.metaKey)return;e.preventDefault();
  // The CTM reflects the last painted view, not the pending animation frame.
@@ -2176,7 +2190,7 @@ window.addEventListener('pointermove',e=>{
     const [a,b]=pointerPair(),distance=Math.hypot(a.x-b.x,a.y-b.y);
     const point=new DOMPoint((a.x+b.x)/2,(a.y+b.y)/2).matrixTransform(mapPinch.matrix);
     const next=pinchView(mapPinch.initial,mapPinch.base,mapPinch.distance,distance,mapPinch.center,point);
-    if(next){view=next;applyView();if(state.labels&&['council','legislative'].includes(state.level))scheduleNavigationLabels()}
+    if(next){view=next;applyView();if(mapLabelsVisible()&&['council','legislative'].includes(state.level))scheduleNavigationLabels()}
    }
    return;
   }
@@ -2702,7 +2716,7 @@ function appendExportDetailInsets(root,features,targetIds,y,width){
   panel.append(land);
   const used=[];
   for(const f of [...items].sort((a,b)=>(b.box[2]-b.box[0])*(b.box[3]-b.box[1])-(a.box[2]-a.box[0])*(a.box[3]-a.box[1]))){
-   const text=['council','legislative'].includes(state.level)?districtMapNumber(f)||f.name:f.name;
+   const text=mapFeatureLabel(f);
    if(!text)continue;
    const pos=mapAdaptiveLabel(f,t,text,16,used,t.area,null);
    if(!pos)continue;
@@ -2768,10 +2782,10 @@ function exportSvg(){
  exportNumberRows=[];exportLabelExpected=[];
  try{
   for(const id of ['seatTiePatterns','predictionPatterns','insetFrames','canvasCoasts','regions','townBorders','districtBorders','borders','labels','mapFurniture','legend']){
-   if(id==='labels'&&!state.labels&&!historicalLegislativeMultiBadges())continue;if(!$(id))continue;
+   if(id==='labels'&&!mapLabelsVisible()&&!historicalLegislativeMultiBadges())continue;if(!$(id))continue;
    const g=$(id).cloneNode(true);g.removeAttribute('id');for(const node of g.querySelectorAll('[data-map-link],[data-party-keys],[data-party-link],.map-linked-highlight,.party-linked-highlight')){node.removeAttribute('data-map-link');node.removeAttribute('data-party-keys');if(node.hasAttribute('data-party-link')){node.removeAttribute('data-party-link');node.removeAttribute('tabindex')}node.classList.remove('map-linked-highlight','party-linked-highlight')}if(id==='legend')g.setAttribute('data-export-map-legend','true');
    if(id==='labels'&&identityPanelsActive())drawIdentityPanelLabels(g,false,true);
-   else if(id==='labels'&&freeNationwideDistrictMap())drawFreeNationwideDistrictLabels(g);
+   else if(id==='labels'&&freeNationwideDistrictMap()){g.replaceChildren();if(state.labels)drawFreeNationwideDistrictLabels(g)}
     else if(id==='labels'&&(historicalLegislativeNationalRegional()||historicalLegislativeMultiBadges()))drawHistoricalLegislativeRegionalLabels(g,false);
    else if(id==='labels'&&state.level!=='villages')drawLabels(g,currentItems(),geometryLayout(currentItems(),true),sceneSpec().font,false);
    else if(id==='labels'&&state.level==='villages')drawVillageLabels(g,currentItems(),geometryLayout(currentItems(),true),fittedView(),false);
@@ -3050,10 +3064,11 @@ function boundaryVisible(tier){
  return true;
 }
 function boundaryStyle(tier){const [c,w]=tierKeys[tier]||tierKeys.county;return{color:state[c]||BOUNDARY_PRESET[c],width:boundaryVisible(tier)?Number(state[w]??BOUNDARY_PRESET[w]):0}}
-function copyMapAppearance(target,source){for(const [color,width] of Object.values(tierKeys)){target[color]=source[color];target[width]=source[width]}for(const key of ['labels','districtLeaders','showTownBoundaries'])target[key]=source[key];target.boundaryVisibility={...source.boundaryVisibility};return target}
+function copyMapAppearance(target,source){for(const [color,width] of Object.values(tierKeys)){target[color]=source[color];target[width]=source[width]}for(const key of ['labels','districtNumbers','districtLeaders','showTownBoundaries'])target[key]=source[key];target.boundaryVisibility={...source.boundaryVisibility};return target}
 function syncBorderControls(){
  const office=boundaryOffice(),electoral=['council','legislative','provincial-council','national-assembly'].includes(office);
  $('districtBoundarySettings').hidden=!electoral;
+ $('districtNumberControls').hidden=!districtNumbersApplicable();$('showDistrictNumbers').checked=state.districtNumbers!==false;
  $('countyBoundarySettings').hidden=false;$('townBoundarySettings').hidden=false;$('villageBoundarySettings').hidden=false;
  for(const [tier,id] of Object.entries(boundaryToggleIds))$(id).checked=boundaryVisible(tier);
  for(const [id,key]of borderControls){const value=state[key]??BOUNDARY_PRESET[key];$(id).value=id.endsWith('Hex')?String(value).toUpperCase():value;}
