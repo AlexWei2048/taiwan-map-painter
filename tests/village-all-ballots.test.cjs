@@ -1,9 +1,9 @@
 'use strict';
 const {test}=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
 const source=fs.readFileSync('history-villages.js','utf8');
-function scope(office,year,present=[]){
+function scope(office,year,present=[],ballot=''){
  const a=source.indexOf('function ballotOptions('),b=source.indexOf('function withPanel(');
- return vm.runInNewContext(source.slice(a,b)+';({ballotOptions,allRangeUnits,villageScopeKey})',{context:{office,year},root:{History2022View:{combinedIdentities:()=>present}}});
+ return vm.runInNewContext(source.slice(a,b)+';({ballotOptions,effectiveBallot,allRangeUnits,villageScopeKey})',{state:{ballot},context:{office,year},root:{History2022View:{combinedIdentities:()=>present}}});
 }
 test('Village all-ballot options respect actual election systems',()=>{
  const ids=(office,year,present)=>Array.from(scope(office,year,present).ballotOptions(),x=>x[0]);
@@ -29,4 +29,12 @@ test('Combined results, export and map controls keep ballots separate',()=>{
  assert.match(source,/panel\.extent=extent/);
  assert.match(source,/!state\.combined&&state\.party/);
  assert.match(source,/\['all','regional','party','plains','mountain','indigenous'\]\.includes\(r\.villageBallot\)/);
+});
+
+test('Village defaults to all ballots, explicit ballot routes remain valid',()=>{
+ assert.equal(scope('council',2026).effectiveBallot(),'all');
+ assert.equal(scope('legislative',2024).effectiveBallot(),'all');
+ assert.equal(scope('legislative',2024,[],'party').effectiveBallot(),'party');
+ assert.equal(scope('council',1994,['regional','indigenous'],'plains').effectiveBallot(),'all');
+ assert.equal(scope('mayor',2026).effectiveBallot(),'regional');
 });
