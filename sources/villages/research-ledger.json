@@ -2531,7 +2531,7 @@
       "branch": "release/20261214-kaohsiung-precinct-intake",
       "owner": "主 Chat",
       "claimedAt": "2026-12-14",
-      "state": "original_replay_passed_staged_pending_release_ci",
+      "state": "merged_deployed_live_verified",
       "scope": "2026-11-28 高雄三票种议员逐所候选票",
       "researchPR": 819,
       "sourceCommit": "d787a3aa8aeea8b19962045ebba09b26c3248937",
@@ -2549,14 +2549,107 @@
       },
       "evidence": "assets/village-precincts/2026-council-intake.json",
       "remaining": [
-        "正式release-ready/compare-visuals",
-        "Pages及线上核验",
         "其他主要来源逐所复核",
         "特殊票种村里范围与当届边界"
       ],
-      "previousState": "original_replay_passed_pending_release_generation",
+      "previousState": "original_replay_passed_staged_pending_release_ci",
       "stagedCommit": "117aa4f21d1de5ebd72feaaa5332e85f6a6843b4",
-      "generationRun": 49191972365
+      "generationRun": 49191972365,
+      "publication": {
+        "pr": 905,
+        "head": "1c277affc58b0ae36e59fa74d3d9561dac39081b",
+        "merge": "45cc1b825c298e40649c4dead1d0473e5d9d07f0",
+        "releaseReadyRun": 49192229275,
+        "visualRun": 49192229161,
+        "verifyLiveRun": 49197899409,
+        "exactPublicFiles": "12/12",
+        "liveBrowser": "success"
+      }
+    },
+    {
+      "owner": "主 Chat",
+      "branch": "chat/20261214-precinct-batch-stage",
+      "claimedAt": "2026-12-14",
+      "state": "original_replay_passed_staged_pending_release_ci",
+      "baselineMain": "45cc1b825c298e40649c4dead1d0473e5d9d07f0",
+      "candidateIntegrationPR": 910,
+      "stageHead": "0169cfcc8ab3688f7a29574259101cc640aaafae",
+      "stageRun": 49201366165,
+      "stageArtifact": 16713030668,
+      "stageArtifactSha256": "2f64c5d3a6616017748e6b49298a4980fa9a2625adad8b935e130a94cf6c0ac2",
+      "remaining": [
+        "正式发布分支接入及最新main基线确认",
+        "release-ready/compare-visuals",
+        "Pages及线上核验",
+        "其他两主要来源逐所核验",
+        "当届准确边界及跨年同一性",
+        "特殊票种原印范围保留，不分配村里"
+      ],
+      "id": "village-precincts:2026-council:changhua-station-archive",
+      "scope": "彰化县议员三票种独立逐所档案",
+      "researchPR": 821,
+      "sourceCommit": "4793dc3ee0e532d8a664dcc22901e718db3fa3bb",
+      "candidatePR": 908,
+      "candidateReplayHead": "1b6aa54e35d9d39f3db94946130fe8a6abf67d2b",
+      "replayRun": 49199825032,
+      "candidateArtifact": 16712430294,
+      "results": {
+        "newPrecinctVoteCells": 22228,
+        "stationBallotRows": 3261,
+        "regionalMappedUnitsReconciled": 591,
+        "newVillageVoteCells": 0,
+        "newVillageMappings": 0,
+        "exactBoundaryIncrement": 0
+      },
+      "evidence": "assets/village-precincts/2026-council-intake.json"
+    },
+    {
+      "owner": "主 Chat",
+      "branch": "chat/20261214-precinct-batch-stage",
+      "claimedAt": "2026-12-14",
+      "state": "original_replay_passed_staged_pending_release_ci",
+      "baselineMain": "45cc1b825c298e40649c4dead1d0473e5d9d07f0",
+      "candidateIntegrationPR": 910,
+      "stageHead": "0169cfcc8ab3688f7a29574259101cc640aaafae",
+      "stageRun": 49201366165,
+      "stageArtifact": 16713030668,
+      "stageArtifactSha256": "2f64c5d3a6616017748e6b49298a4980fa9a2625adad8b935e130a94cf6c0ac2",
+      "remaining": [
+        "正式发布分支接入及最新main基线确认",
+        "release-ready/compare-visuals",
+        "Pages及线上核验",
+        "其他两主要来源逐所核验",
+        "当届准确边界及跨年同一性"
+      ],
+      "id": "village-precincts:2026-mayor:five-city-station-archive",
+      "scope": "台北、桃园、台中、台南、高雄市长独立逐所档案",
+      "researchPRs": [
+        814,
+        815,
+        816,
+        817
+      ],
+      "sourceCommits": [
+        "fcd3fc796f68d2488b2242ca25a8dddad26a0750",
+        "0dca3ae49e05860f2f36a09c82200b0387932592",
+        "cc13ec82e02e1991545fad6c49ad6484501c48c7",
+        "6b381dcf1897e5ab4a163411275b1beb94b99140"
+      ],
+      "candidatePR": 909,
+      "candidateReplayHead": "732c2973b2535315695293ea75e0f151e544e5a5",
+      "replayRun": 49200228220,
+      "candidateArtifact": 16712221851,
+      "results": {
+        "newPrecinctVoteCells": 36335,
+        "stationBallotRows": 8901,
+        "regionalMappedUnitsReconciled": 3153,
+        "townsReconciled": 129,
+        "newVillageVoteCells": 0,
+        "newVillageMappings": 0,
+        "exactBoundaryIncrement": 0
+      },
+      "evidence": "assets/village-precincts/2026-mayor-five-city-intake.json",
+      "decision": "台北0929保留官方XLS原值及官方网页裁定；复用#870，不反推或覆盖原件。"
     }
   ]
 }
