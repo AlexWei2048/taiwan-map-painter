@@ -2398,6 +2398,47 @@
         "note": "主Chat复阅公告文字与测绘中心发布网页；PDF截图与原始字节SHA未独立复验"
       },
       "note": "2025-07-01北昌村分为北昌村及吉昌村。2024及更早旧北昌村票不可分配给2026两村；同名北昌村不是已验证跨年同一地理单元。现行参考图不能代替投票日边界。"
+    },
+    {
+      "id": "kaohsiung-zuoying-2026-07-01-fushan-split",
+      "type": "split",
+      "county": "高雄市",
+      "townCodes": [
+        "64000030",
+        "source:2026-mayor:64000:左營區"
+      ],
+      "effectiveFrom": "2026-07-01",
+      "announcementDate": "2026-03-27",
+      "reviewer": "主 Chat",
+      "reviewedAt": "2026-12-14",
+      "verification": "official_correcting_notice_text_and_election_roster",
+      "geometryStatus": "not_certified",
+      "comparability": "not_directly_comparable_without_verified_common_geometry",
+      "changes": [
+        [
+          "左营区",
+          [
+            "福山里"
+          ],
+          [
+            "福山里",
+            "福荣里",
+            "福华里",
+            "福爱里"
+          ]
+        ]
+      ],
+      "evidence": {
+        "researchPR": 889,
+        "sourceCommit": "05d75c5fcd225ccbc9a9238dbdfda2879ae57f15",
+        "notice": "高市府民區字第11530636300號",
+        "transmittal": "高市府民區字第11530694300號",
+        "url": "https://www.orps.kh.edu.tw/view/index.php?DataId=184937&MainMenuId=37462&MainType=0&SearchStr=&SubMenuId=78111&SubType=101&TypeChange=&WebID=106&Work=View&page=1",
+        "householdOffice": "https://zuoying-house.kcg.gov.tw/News2.aspx?n=ED2666FB876F4E37&sms=326D6EFD8D6DDF84",
+        "acceptanceReport": "reports/research-handoffs/20261214-fushan-geography-acceptance.json",
+        "note": "主Chat复核4月1日转发函文字和户政公告目录；PDF截图工具失败，原件字节及名录由独立候选CI复验。"
+      },
+      "note": "旧福山里分成四里；福槟为生效前被替换名称，不是投票日里名。同名新福山不证明同边界，不分配旧票。两种当届镇区键分别由正式原票表核实。"
     }
   ],
   "revisionRegister": {

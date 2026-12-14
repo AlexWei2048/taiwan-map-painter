@@ -67023,7 +67023,29 @@
               "expectedVillageCount": null,
               "exactBoundaryCount": 0,
               "independentVerification": "pending",
-              "crossYearComparability": "unverified"
+              "crossYearComparability": "unverified",
+              "administrativeChanges": [
+                [
+                  "2026-11-28:council:64000:04:左營區:福山里",
+                  "kaohsiung-zuoying-2026-07-01-fushan-split",
+                  "2026-07-01"
+                ],
+                [
+                  "2026-11-28:council:64000:04:左營區:福愛里",
+                  "kaohsiung-zuoying-2026-07-01-fushan-split",
+                  "2026-07-01"
+                ],
+                [
+                  "2026-11-28:council:64000:04:左營區:福榮里",
+                  "kaohsiung-zuoying-2026-07-01-fushan-split",
+                  "2026-07-01"
+                ],
+                [
+                  "2026-11-28:council:64000:04:左營區:福華里",
+                  "kaohsiung-zuoying-2026-07-01-fushan-split",
+                  "2026-07-01"
+                ]
+              ]
             },
             {
               "townCode": "source:2026-mayor:64000:大社區",
@@ -169078,7 +169100,29 @@
               "expectedVillageCount": null,
               "exactBoundaryCount": 0,
               "independentVerification": "pending",
-              "crossYearComparability": "unverified"
+              "crossYearComparability": "unverified",
+              "administrativeChanges": [
+                [
+                  "2026-11-28:mayor:64000:左營區:福山里",
+                  "kaohsiung-zuoying-2026-07-01-fushan-split",
+                  "2026-07-01"
+                ],
+                [
+                  "2026-11-28:mayor:64000:左營區:福愛里",
+                  "kaohsiung-zuoying-2026-07-01-fushan-split",
+                  "2026-07-01"
+                ],
+                [
+                  "2026-11-28:mayor:64000:左營區:福榮里",
+                  "kaohsiung-zuoying-2026-07-01-fushan-split",
+                  "2026-07-01"
+                ],
+                [
+                  "2026-11-28:mayor:64000:左營區:福華里",
+                  "kaohsiung-zuoying-2026-07-01-fushan-split",
+                  "2026-07-01"
+                ]
+              ]
             },
             {
               "townCode": "source:2026-mayor:64000:楠梓區",
@@ -326564,7 +326608,14 @@
               "expectedVillageCount": null,
               "exactBoundaryCount": 0,
               "independentVerification": "pending",
-              "crossYearComparability": "unverified"
+              "crossYearComparability": "unverified",
+              "administrativeChanges": [
+                [
+                  "64:000:01:030:0044",
+                  "kaohsiung-zuoying-2026-07-01-fushan-split",
+                  "2026-07-01"
+                ]
+              ]
             },
             {
               "townCode": "64000040",
@@ -350346,7 +350397,14 @@
               "expectedVillageCount": null,
               "exactBoundaryCount": 0,
               "independentVerification": "pending",
-              "crossYearComparability": "unverified"
+              "crossYearComparability": "unverified",
+              "administrativeChanges": [
+                [
+                  "64:000:03:030:0044",
+                  "kaohsiung-zuoying-2026-07-01-fushan-split",
+                  "2026-07-01"
+                ]
+              ]
             },
             {
               "townCode": "64000040",
@@ -356362,7 +356420,14 @@
               "expectedVillageCount": null,
               "exactBoundaryCount": 0,
               "independentVerification": "pending",
-              "crossYearComparability": "unverified"
+              "crossYearComparability": "unverified",
+              "administrativeChanges": [
+                [
+                  "64:000:01:030:0044",
+                  "kaohsiung-zuoying-2026-07-01-fushan-split",
+                  "2026-07-01"
+                ]
+              ]
             },
             {
               "townCode": "64000040",
@@ -362698,7 +362763,14 @@
               "expectedVillageCount": null,
               "exactBoundaryCount": 0,
               "independentVerification": "pending",
-              "crossYearComparability": "unverified"
+              "crossYearComparability": "unverified",
+              "administrativeChanges": [
+                [
+                  "64:000:00:030:0044",
+                  "kaohsiung-zuoying-2026-07-01-fushan-split",
+                  "2026-07-01"
+                ]
+              ]
             },
             {
               "townCode": "64000040",
@@ -374087,7 +374159,14 @@
               "expectedVillageCount": null,
               "exactBoundaryCount": 0,
               "independentVerification": "pending",
-              "crossYearComparability": "unverified"
+              "crossYearComparability": "unverified",
+              "administrativeChanges": [
+                [
+                  "64:000:01:030:0044",
+                  "kaohsiung-zuoying-2026-07-01-fushan-split",
+                  "2026-07-01"
+                ]
+              ]
             },
             {
               "townCode": "64000040",
@@ -381161,7 +381240,14 @@
               "expectedVillageCount": null,
               "exactBoundaryCount": 0,
               "independentVerification": "pending",
-              "crossYearComparability": "unverified"
+              "crossYearComparability": "unverified",
+              "administrativeChanges": [
+                [
+                  "64:000:01:030:0044",
+                  "kaohsiung-zuoying-2026-07-01-fushan-split",
+                  "2026-07-01"
+                ]
+              ]
             },
             {
               "townCode": "64000040",
@@ -389206,26 +389292,49 @@
         "combined": 0,
         "noPriorPartial": 13,
         "samePriorPartial": 156
+      },
+      "64000:plains": {
+        "file": "assets/village-precincts/2026-council-reporting-64000-plains.json",
+        "rows": 296,
+        "statisticsFields": 1184,
+        "stationRows": 618,
+        "controls": 888,
+        "zero": 94,
+        "combined": 16,
+        "noPriorPartial": 105,
+        "samePriorPartial": 191
+      },
+      "64000:mountain": {
+        "file": "assets/village-precincts/2026-council-reporting-64000-mountain.json",
+        "rows": 293,
+        "statisticsFields": 1172,
+        "stationRows": 745,
+        "controls": 650,
+        "zero": 74,
+        "combined": 9,
+        "noPriorPartial": 85,
+        "samePriorPartial": 208
       }
     },
-    "rows": 896,
-    "statisticsFields": 3584,
-    "stationRows": 1719,
-    "controls": 4182,
-    "zero": 479,
-    "combined": 25,
-    "noPriorPartial": 489,
-    "samePriorPartial": 407,
+    "rows": 1485,
+    "statisticsFields": 5940,
+    "stationRows": 3082,
+    "controls": 5720,
+    "zero": 647,
+    "combined": 50,
+    "noPriorPartial": 679,
+    "samePriorPartial": 806,
     "heldRows": 8,
-    "excludedEarlierConflictGroups": 44
+    "excludedEarlierConflictGroups": 44,
+    "excludedKaohsiungReportingGroups": 221
   },
   "evaluation": "reports/village-evaluation.json",
   "summary": {
     "regular": {
       "na": 355,
-      "missing": 1043,
+      "missing": 1041,
       "partial_verified": 144,
-      "partial": 129,
+      "partial": 131,
       "unknown": 9
     },
     "byElection": {
@@ -389245,10 +389354,10 @@
     "council2026PrecinctStationRows": 29804,
     "mayor2026PrecinctVoteCells": 36335,
     "mayor2026PrecinctStationRows": 8901,
-    "council2026PrintedReportingUnits": 896,
-    "council2026PrintedStatisticsFields": 3584,
-    "council2026PrintedNoPriorPartialGroups": 489,
-    "council2026PrintedSamePriorPartialGroups": 407,
+    "council2026PrintedReportingUnits": 1485,
+    "council2026PrintedStatisticsFields": 5940,
+    "council2026PrintedNoPriorPartialGroups": 679,
+    "council2026PrintedSamePriorPartialGroups": 806,
     "council2026PrintedHeldGroups": 8
   }
 }

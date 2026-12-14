@@ -1,0 +1,120 @@
+{
+  "kind": "gazetted_name_correction_before_effective_reorganization",
+  "town": "左營區",
+  "preAdjustmentVillage": "福山里",
+  "initialTransmittal": {
+    "date": "2025-12-29",
+    "ref": "高市府民區字第11432739000號",
+    "targetNames": [
+      "福山里",
+      "福華里",
+      "福檳里",
+      "福榮里"
+    ],
+    "evidence": "as cited by later transmittal, not original of December notice"
+  },
+  "correctingNotice": {
+    "date": "2026-03-27",
+    "ref": "高市府民區字第11530636300號",
+    "targetNames": [
+      "福山里",
+      "福榮里",
+      "福華里",
+      "福愛里"
+    ]
+  },
+  "correctingTransmittal": {
+    "date": "2026-04-01",
+    "ref": "高市府民區字第11530694300號"
+  },
+  "effectiveDate": "2026-07-01",
+  "effectiveDateEvidence": "https://meinong-district.kcg.gov.tw/News_Content.aspx?n=F7E7AD6A86D0BC6A&s=716837D8FD6B55E7&sms=4C05973CA2EB8C79",
+  "electionDate": "2026-11-28",
+  "baseMain": "55db23dfcc157d0aadc96cffaa12857c1083e074",
+  "cecRosterUrl": "https://info.cec.gov.tw/vote2026/static/json/dist/64000_deptLi.json",
+  "documents": [
+    {
+      "file": "legal.pdf",
+      "url": "https://www.orps.kh.edu.tw/upload/106/101_78111/01-1%20%E9%99%84%E4%BB%B6-%E9%AB%98%E9%9B%84%E5%B8%82%E6%94%BF%E5%BA%9C%E5%85%AC%E5%91%8A_1.pdf",
+      "pages": 1,
+      "locator": "physical p1, notice item 1, visually transcribed",
+      "sha256": "a204388fa62eb061d2813089ffe2e0b8ef2f3252ae2f1c8b71c66fb5f1313e34"
+    },
+    {
+      "file": "legal-cover.pdf",
+      "url": "https://www.orps.kh.edu.tw/upload/106/101_78111/01-0%20%E5%85%AC%E6%96%87-%E6%AA%A2%E9%80%81%E4%BF%AE%E6%AD%A3%E9%AB%98%E9%9B%84%E5%B8%82114%E5%B9%B4%E5%B7%A6%E7%87%9F%E5%8D%80%E7%A6%8F%E5%B1%B1%E9%87%8C%E8%A1%8C%E6%94%BF%E5%8D%80%E5%9F%9F%E8%AA%BF%E6%95%B4%E5%BE%8C%E9%87%8C%E5%90%8D%E7%A8%B1%E5%85%AC%E5%91%8A1%E4%BB%BD.pdf",
+      "pages": 1,
+      "locator": "physical p1, explanation compares previous and corrected list",
+      "sha256": "796a5509bf163bd283793eb0c469011105f73a4d49fd8bd0d0ce29da1722f24e"
+    }
+  ],
+  "disposition": {
+    "福檳里": "superseded_before_effective_date_not_in_election_day_directory",
+    "sameNameRetention": "福山里 same name is not boundary continuity",
+    "voteTransfersAllowed": false,
+    "preciseHistoricalGeometryProven": false
+  },
+  "cecRosterSha256": "1ac5b3f00ed6d0b2e872cfe4b138b4b067c77032557e26b40972fcb89d76de9c",
+  "electionDateCecVillageCodes": {
+    "福山里": "044",
+    "福榮里": "047",
+    "福華里": "046",
+    "福愛里": "045"
+  },
+  "confirmedExistingUnits": [
+    {
+      "dataset": "2024-president",
+      "electionDate": "2024-01-13",
+      "village": "福山里",
+      "unitId": "64:000:01:030:0044"
+    },
+    {
+      "dataset": "2026-mayor",
+      "electionDate": "2026-11-28",
+      "village": "福山里",
+      "unitId": "2026-11-28:mayor:64000:左營區:福山里"
+    },
+    {
+      "dataset": "2026-mayor",
+      "electionDate": "2026-11-28",
+      "village": "福愛里",
+      "unitId": "2026-11-28:mayor:64000:左營區:福愛里"
+    },
+    {
+      "dataset": "2026-mayor",
+      "electionDate": "2026-11-28",
+      "village": "福榮里",
+      "unitId": "2026-11-28:mayor:64000:左營區:福榮里"
+    },
+    {
+      "dataset": "2026-mayor",
+      "electionDate": "2026-11-28",
+      "village": "福華里",
+      "unitId": "2026-11-28:mayor:64000:左營區:福華里"
+    },
+    {
+      "dataset": "2026-council",
+      "electionDate": "2026-11-28",
+      "village": "福山里",
+      "unitId": "2026-11-28:council:64000:04:左營區:福山里"
+    },
+    {
+      "dataset": "2026-council",
+      "electionDate": "2026-11-28",
+      "village": "福愛里",
+      "unitId": "2026-11-28:council:64000:04:左營區:福愛里"
+    },
+    {
+      "dataset": "2026-council",
+      "electionDate": "2026-11-28",
+      "village": "福榮里",
+      "unitId": "2026-11-28:council:64000:04:左營區:福榮里"
+    },
+    {
+      "dataset": "2026-council",
+      "electionDate": "2026-11-28",
+      "village": "福華里",
+      "unitId": "2026-11-28:council:64000:04:左營區:福華里"
+    }
+  ]
+}

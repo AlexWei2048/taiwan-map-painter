@@ -22,9 +22,9 @@
 
 缺口逐县市→乡镇→村里见 `village-completeness.json`；村里级原始行保留 `boundaryStatus`、`verification`、`comparability`。乡镇认领任务见 `village-backfill-queue.json`。三源记录与差异裁定见 `sources/villages/`。
 
-## 2026三县市少数民族议员原印统计单元
+## 2026四县市少数民族议员原印统计单元
 
-原印统计组 896，四项统计 3584；其中原无部分统计 489 组，旧部分统计同值 407 组。保留 8 组旧值差异及44组此前冲突；不分配村里，不改变票数、正式映射及当届准确边界。
+原印统计组 1485，四项统计 5940；其中原无部分统计 679 组，旧部分统计同值 806 组。保留 8 组旧值差异及44组此前冲突；另有高雄221组原印范围尚未接入（并非均为冲突）；不分配村里，不改变票数、正式映射及当届准确边界。
 
 [原印统计验收清单](../assets/village-precincts/2026-council-reporting-intake.json)
 
