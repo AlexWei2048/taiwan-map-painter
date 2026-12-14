@@ -10,7 +10,7 @@
  function contestHasNumber(c){return ['council','legislative'].includes(c.office)&&c.districtNumber!=null&&String(c.districtNumber).trim()!==''&&Number(c.districtNumber)>0}
  function contestMapLabel(c){
   const district=n(c.district).trim(),county=n(c.county).trim();
-  if(contestHasNumber(c)){if(state.districtNumbers!==false)return '第'+c.districtNumber+'选区';if(!state.labels)return '';const name=district.replace(/^(?:第\s*)?\d+\s*(?:选|選)(?:举|舉)?(?:区|區)?\s*/,'').replace(/^[（(\s·:：-]+|[）)\s]+$/g,'').trim();return name||county;}
+  if(contestHasNumber(c)){if(state.districtNumbers!==false)return '第'+c.districtNumber+'选区';if(!state.labels)return '';const local=county&&district.startsWith(county)?district.slice(county.length).trim():district;const name=local.replace(/^(?:第\s*)?\d+\s*(?:选|選)(?:举|舉)?(?:区|區)?\s*/,'').replace(/^[（(\s·:：-]+|[）)\s]+$/g,'').trim();return name||county;}
   if(district&&district!==county&&county&&district.startsWith(county))return district.slice(county.length).replace(/^[\s·、：:／/－-]+/,'').trim()||district;
   // A county-wide contest may have the county itself as its official constituency name.
   return district||(c.office==='mayor'?county:'选区待核');
