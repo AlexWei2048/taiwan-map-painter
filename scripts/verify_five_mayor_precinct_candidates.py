@@ -208,7 +208,9 @@ def main():
     path.write_bytes(b)
     out['taipeiSupplemental']={'path':path.name,'rows':948,'sha256':h(b)}
     assert out['totals']==EXPECTED['totals']
-    assert out['exception']==EXPECTED['exception']
+    # Ballot numbers are integer keys in memory and string keys in the JSON manifest.
+    # Canonicalize only key representation, retaining every raw and adjudicated vote and source field.
+    assert json.loads(json.dumps(out['exception'],ensure_ascii=False))==EXPECTED['exception'],out['exception']
     for co,v in out['cities'].items():
         assert v==EXPECTED['cities'][co],co
     assert out['taipeiSupplemental']==EXPECTED['taipeiSupplemental']
