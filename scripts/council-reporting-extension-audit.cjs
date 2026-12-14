@@ -6,7 +6,7 @@ const FIELDS=['registered_voters','ballots_cast','valid_votes','invalid_votes'];
 const GRAIN='original_printed_reporting_unit_not_legal_village_mapping',ZIP='29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d';
 const SPECS={'10010:mountain':[823,148,540],'10005:plains':[833,42,508],'10005:mountain':[833,46,508],'10018:plains':[826,8,359],'10018:mountain':[826,6,359],'10017:plains':[825,53,288],'10017:mountain':[825,68,288]};
 const HEADS={823:'cc7b47b86b4a3f87818df37e38064ca3b9d4b950',833:'5e86dcff9758c7c81b2f3499c3416b0a8aec8ea2',826:'bebabcaafeefd4b86f9ee2035fa03e76c598e9b7',825:'8431e88a68bab8533ae165f8d32f0522a1a6231f'};
-const WORKBOOKS={'10010':'','10005':'','10018':'','10017':'3501be01e534a674af312f87d65c20806d9d2ca1ecb9fc673da39a245a060a03'};
+const WORKBOOKS={'10010':'525171f4c6636334051b5067abd8770bae77013e3e5e77b83a74dcb1dfdd7a8a','10005':'4c414e649bdab676be6db02239af8981d29e27a28e5cc9999d19571f05632858','10018':'b1d18bbd341657c4cae2a9a7109355b1aa04f8b6b0a1b154f37f6522da0ae248','10017':'3501be01e534a674af312f87d65c20806d9d2ca1ecb9fc673da39a245a060a03'};
 const sha=p=>crypto.createHash('sha256').update(fs.readFileSync(path.join(ROOT,p))).digest('hex');
 const sorted=x=>[...x].sort();
 const names=x=>x.join('').replace(/^、+|、+$/g,'').split(/[、，,]/).sort();
