@@ -12,26 +12,27 @@ const styleFns=new Function('source',app.slice(presetStart,presetEnd)+
 const tierStart=app.indexOf('function primaryBoundaryTier(){');
 const tierEnd=app.indexOf('\nfunction syncBorderControls(){',tierStart);
 assert.ok(tierStart>=0&&tierEnd>tierStart);
-const tierFns=new Function('state','councilCountyOverview','mayorTownBoundaryOverlay','townshipCountyOverview',
- app.slice(tierStart,tierEnd)+';return {tier:primaryBoundaryTier(),keys:primaryBoundaryKeys(),key:borderControlKey}');
+const tierFns=new Function('state','councilCountyOverview','mayorTownBoundaryOverlay','townshipCountyOverview','BOUNDARY_PRESET',
+ app.slice(tierStart,tierEnd)+';return {tier:primaryBoundaryTier(),keys:primaryBoundaryKeys(),key:borderControlKey,style:boundaryStyle,copy:copyMapAppearance}');
 const readTier=(level,overview=false,townshipOverview=false)=>{
- const state={level};
- return tierFns(state,()=>overview,()=>false,()=>townshipOverview);
+ const {preset}=styleFns({});const state={...preset,level,boundaryVisibility:{}};
+ return {...tierFns(state,()=>overview,()=>false,()=>townshipOverview,preset),state};
 };
 const same=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
 
 test('county > electoral > township boundaries use a balanced color and thickness hierarchy',()=>{
  const {preset}=styleFns({});
  assert.deepEqual(preset,{
-  borderColor:'#738B82',borderWidth:0.8,
-  countyBorderColor:'#3C5D53',countyBorderWidth:1.4,
-  townBorderColor:'#B1C3B9',townBorderWidth:0.5
+  borderColor:'#A7B8B1',borderWidth:0.9,
+  countyBorderColor:'#B6C5BE',countyBorderWidth:1.2,
+  townBorderColor:'#CAD5CF',townBorderWidth:0.6,
+  villageBorderColor:'#E3EAE6',villageBorderWidth:0.3
  });
- assert.ok(preset.countyBorderWidth>preset.borderWidth&&preset.borderWidth>preset.townBorderWidth);
+ assert.ok(preset.countyBorderWidth>preset.borderWidth&&preset.borderWidth>preset.townBorderWidth&&preset.townBorderWidth>preset.villageBorderWidth);
  for(const [field,input]of [
-  ['borderColor','boundaryColor'],['countyBorderColor','countyBoundaryColor'],['townBorderColor','townBoundaryColor']
+  ['borderColor','boundaryColor'],['countyBorderColor','countyBoundaryColor'],['townBorderColor','townBoundaryColor'],['villageBorderColor','villageBoundaryColor']
  ]){
-  assert.ok(html.includes('id="'+input+'" type="color" value="'+preset[field]+'"'),input+' should have consistent HTML fallback');
+  const tag=html.match(new RegExp('<input[^>]*id="'+input+'"[^>]*>'))?.[0]||'';assert.ok(tag.includes('type="color"')&&tag.includes('value="'+preset[field]+'"'),input+' should have consistent HTML fallback');
  }
  assert.match(html,/app\.js\?v=[\w-]+/);
 });
@@ -40,8 +41,11 @@ test('legacy saved default styles adopt the new initial appearance without chang
  const {preset,previous,out}=styleFns({
   ...styleFns({}).previous,showTownBoundaries:false,
  });
- assert.ok(same({...out,boundaryStyleRevision:undefined},{...preset,boundaryStyleRevision:undefined}));
- assert.equal(out.boundaryStyleRevision,2);
+ assert.deepEqual(Object.fromEntries(Object.keys(preset).map(k=>[k,out[k]])),preset);
+ assert.deepEqual(out.boundaryVisibility,{});
+ assert.equal(out.boundaryStyleRevision,3);
+ const revision2={borderColor:'#738B82',borderWidth:.8,countyBorderColor:'#3C5D53',countyBorderWidth:1.4,townBorderColor:'#B1C3B9',townBorderWidth:.5,villageBorderColor:'#FFFFFF',villageBorderWidth:.25,boundaryStyleRevision:2};
+ const migrated=styleFns(revision2).out;assert.deepEqual(Object.fromEntries(Object.keys(preset).map(k=>[k,migrated[k]])),preset);
  const changed=styleFns({
   ...previous,borderColor:'#445566',countyBorderWidth:2.7,townBorderColor:'#112233'
  }).out;
@@ -59,30 +63,31 @@ test('legacy saved default styles adopt the new initial appearance without chang
  assert.equal(invalid.countyBorderWidth,0);
 });
 
-test('primary boundary UI controls and SVG tier follow the selected map layer',()=>{
- for(const level of ['counties']){
+test('explicit boundary controls retain their tier on every map layer',()=>{
+ const expected={counties:'county',towns:'town',villages:'village',council:'district',legislative:'district'};
+ for(const [level,tier] of Object.entries(expected)){
   const ui=readTier(level);
-  assert.equal(ui.tier,'county');
-  assert.deepEqual(ui.keys,{color:'countyBorderColor',width:'countyBorderWidth'});
-  assert.equal(ui.key('boundaryWidth','borderWidth'),'countyBorderWidth');
+  assert.equal(ui.tier,tier);
+  for(const [id,key] of [['boundaryColor','borderColor'],['countyBoundaryWidth','countyBorderWidth'],['townBoundaryColor','townBorderColor'],['villageBoundaryWidth','villageBorderWidth']])assert.equal(ui.key(id,key),key);
+  for(const [t,w] of [['county','countyBorderWidth'],['district','borderWidth'],['town','townBorderWidth'],['village','villageBorderWidth']]){
+   const configured=ui.state[w];
+   ui.state.boundaryVisibility[t]=false;assert.equal(ui.style(t).width,0);
+   assert.equal(ui.state[w],configured,'hiding preserves custom width');
+   ui.state.boundaryVisibility[t]=true;assert.equal(ui.style(t).width,configured);
+  }
+  const copy=ui.copy({},ui.state);assert.deepEqual(copy.boundaryVisibility,ui.state.boundaryVisibility);assert.notEqual(copy.boundaryVisibility,ui.state.boundaryVisibility);
  }
- for(const level of ['towns','villages']){
-  const ui=readTier(level);
-  assert.equal(ui.tier,'town');
-  assert.deepEqual(ui.keys,{color:'townBorderColor',width:'townBorderWidth'});
-  assert.equal(ui.key('boundaryColor','borderColor'),'townBorderColor');
- }
- for(const level of ['council','legislative']){
-  const ui=readTier(level);
-  assert.equal(ui.tier,'district');
-  assert.deepEqual(ui.keys,{color:'borderColor',width:'borderWidth'});
-  assert.equal(ui.key('countyBoundaryWidth','countyBorderWidth'),'countyBorderWidth');
- }
- assert.equal(readTier('council',true).tier,'county','county overview uses county rather than electorate style');
- assert.equal(readTier('towns',false,true).tier,'county','nationwide township overview uses county boundaries');
- assert.ok(app.includes("['#districtBorders path',state[primary.color],state[primary.width]]"));
- assert.ok(app.includes("['#borders path',state.countyBorderColor,state.countyBorderWidth]"));
- assert.ok(app.includes("['#townBorders path',state.townBorderColor,state.townBorderWidth]"));
+ assert.equal(readTier('council',true).tier,'county');
+ assert.equal(readTier('towns',false,true).tier,'county');
+ const saved=styleFns({villageBorderWidth:1.2,villageBorderColor:'#ABCDEF',boundaryVisibility:{county:false,town:true,village:false,district:true,other:true}}).out;
+ assert.equal(saved.villageBorderWidth,1.2);assert.equal(saved.villageBorderColor,'#ABCDEF');assert.deepEqual(saved.boundaryVisibility,{county:false,town:true,village:false,district:true});
+ for(const id of ['showCountyBoundaries','showTownBoundaries','showVillageBoundaries','showDistrictBoundaries','showLabels'])assert.equal((html.match(new RegExp('id="'+id+'"','g'))||[]).length,1);
+ assert.ok(app.includes('boundaryTiers[p.dataset.sharedBoundary]'));
  assert.ok(app.includes('state[borderControlKey(id,key)]='));
- assert.ok(app.includes("const historicCounty=p.hasAttribute('data-historical-county-outline')"));
+});
+test('history sidebar exposes the six primary settings in order and one appearance panel',()=>{
+ const ids=['historyOffice','historyNature','historyYear','historyScale','historyScopeHeading','historyMetric'];
+ assert.ok(ids.every((id,i)=>!i||html.indexOf('id="'+id+'"')>html.indexOf('id="'+ids[i-1]+'"')));
+ assert.ok(html.includes('<h2>地图外观</h2>'));
+ assert.ok(!html.includes('<h2>外观与工具</h2>'));
 });
