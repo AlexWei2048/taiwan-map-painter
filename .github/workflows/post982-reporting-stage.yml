@@ -1,0 +1,63 @@
+name: Stage reviewed reporting supplements and cache receipts
+on:
+  push:
+    branches: ['chat/post982-scope-receipts']
+    paths: ['scripts/stage_post982_reporting.py','.github/workflows/post982-reporting-stage.yml','scripts/council-reporting-supplement-audit.cjs','tests/council-reporting-supplement.test.cjs']
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: post982-reporting-stage
+  cancel-in-progress: true
+jobs:
+  stage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Fetch fixed data and successful independent replay
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF" = refs/heads/chat/post982-scope-receipts
+          git fetch --no-tags --depth=1 origin 48e10aaff908aae708ac0407ecc4c5e669e784fc 1ba18f9161c1d79fe415b3804a513593e1bc8fe4 19587213c18d345f0facec892ecb34bec49c5a3d 3fe0759223a18fc639f700c7ea6c5619941a24de
+          gh run view 49598252047 --json conclusion,headSha --jq 'select(.conclusion=="success" and .headSha=="fee21d4890ef3d4801c969617314fd98140f9233")|.headSha' | grep -Fx fee21d4890ef3d4801c969617314fd98140f9233
+          gh run download 49598252047 --name post982-reporting-replay --dir /tmp/replay
+          python scripts/stage_post982_reporting.py --replay /tmp/replay/replay.json
+      - name: Rebuild village audits and test
+        run: |
+          set -euo pipefail
+          node scripts/audit_village_elections.cjs
+          node --test tests/council-reporting-supplement.test.cjs tests/council-reporting-multicontest.test.cjs tests/council-reporting-extension.test.cjs tests/village-evaluation.test.cjs
+      - name: Check four fixed partial cache receipts
+        run: |
+          PYTHONPATH=scripts python - <<'PY'
+          import json
+          from pathlib import Path
+          from pr_review_cache import build_plan,git_blob
+          base='48e10aaff908aae708ac0407ecc4c5e669e784fc'
+          d=json.loads(Path('reports/pr-backlog/review-cache-v1.json').read_text())
+          rows=[{'number':r['number'],'head':r['head'],'githubState':'Open','branch':'research/partial'} for r in d['receipts']]
+          def blob(p):
+              if p=='reports/pr-backlog/20261216-post982-review-scope-audit.json':
+                  return '78cc29a815d164e68627764ca8703b6e50413242'
+              return git_blob(Path('.'),base,p)
+          plan=build_plan({'baselineMain':base,'prs':rows},d['receipts'],base,blob)
+          assert plan['reusePartialReview']==[189,337,777,873] and not plan['closurePreflight'],plan
+          print('Four partial scopes reusable on fixed baseline; remaining tasks kept.')
+          PY
+      - name: Commit generated files to candidate branch only
+        run: |
+          set -euo pipefail
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = 48e10aaff908aae708ac0407ecc4c5e669e784fc
+          test "$(git ls-remote origin refs/heads/chat/post982-scope-receipts | cut -f1)" = "$GITHUB_SHA"
+          git add assets/village-precincts/2026-council-reporting-*-expanded.json assets/village-precincts/2026-council-reporting-supplement-20261216.json sources/villages/2026-council-reporting-supplement-20261216-replay.json
+          git add -f reports/village-completeness.json reports/village-completeness.md reports/village-evaluation.json reports/village-backfill-queue.json reports/village-by-election-queue.json
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git diff --cached --stat
+          git commit -m 'Stage 101 original printed supplemental groups with separate audit and combined downloads'
+          git push origin HEAD:refs/heads/chat/post982-scope-receipts
