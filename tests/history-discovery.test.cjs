@@ -76,3 +76,14 @@ test('Regional archive share trend joins predecessor county and upgraded city wi
  assert.equal(D.searchPartyName('表列政党：中国国民党'),'中国国民党');assert.equal(D.searchPartyName('表列政黨：新黨'),'新黨');
  const stat=D.listSearchInfo({partyVotes:100,partyShare:25,number:2,partySeats:1,partyNominations:4});assert.match(stat.main,/政党得票/);assert.match(stat.context,/1 \/ 4/);
  });
+
+
+test('Region archive share legend uses full-history five-percent or official seats and groups remaining parties',()=>{
+ const entry=(parties,seats)=>({complete:true,parties,seats});
+ const rec=[{y:1994,entry:entry({'甲党':{share:90,seats:1},'早期达标党':{share:5,seats:0},'无席小党':{share:4.99,seats:0},'无党籍':{share:0.01,seats:0}},1)},{y:2022,entry:entry({'甲党':{share:90,seats:2},'早期达标党':{share:1,seats:0},'小席党':{share:2,seats:1},'无席小党':{share:4.9,seats:0},'另一小党':{share:2.1,seats:0}},3)},{y:2026,entry:entry({'甲党':{share:98,seats:null},'无席小党':{share:2,seats:1}},null)},{y:2027,entry:{complete:false,parties:{'另一小党':{share:99,seats:1}},seats:1}}];
+ const rows=D.archiveTrendRows(rec,'台北市','share'),selected=rows.slice(1),g=D.archiveVoteShareGroups(selected,rows),T=require('../history-trends.js');
+ assert.deepEqual(new Set(g.individual),new Set(['甲党','早期达标党','小席党']));assert.deepEqual(new Set(g.other),new Set(['无席小党','另一小党']));
+ assert.equal(T.partyTrendValue(rows[1],'',g.other),7);assert.equal(T.partyTrendValue(rows[2],'',g.other),2);assert.equal(T.partyTrendValue(rows[3],'',g.other),null);
+ assert.equal(rows[2].officialSeats['无席小党'],undefined);assert.equal(D.archiveVoteShareGroups(rows,rows).individual.includes('无党籍'),true);
+ for(const row of rows.filter(r=>r.complete)){const all=D.archiveVoteShareGroups(rows,rows);const sum=all.individual.reduce((n,p)=>n+(T.partyTrendValue(row,p)||0),0)+(T.partyTrendValue(row,'',all.other)||0);assert.ok(Math.abs(sum-100)<1e-9)}
+});
