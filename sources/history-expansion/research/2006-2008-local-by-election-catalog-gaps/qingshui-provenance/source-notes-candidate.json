@@ -1,0 +1,55 @@
+{
+  "kind": "specialized-provenance-only",
+  "contestId": "by:township:2007-10-20:台中县:清水鎮",
+  "logicalChanges": 2,
+  "mirroredPointers": [
+    {
+      "file": "sources/history-by-election-gazette-returns.json",
+      "pointer": "/by:township:2007-10-20:台中县:清水鎮/source_notes",
+      "expected": "选委会结果清册与《台中县统计要览》有效票25,468相符；末位候选人按原件图像转录为楊世黨，不照抄自动识别。颜秋月和杨世党的推荐政党栏为空，个人党籍不替代正式推荐。 2026-12-03依据台中市政府发布清水镇志表4-1-9代表政党及11600票，补录颜秋月国民党，注明正式推荐书待核；杨世党仍留缺项。https://www.taichung.gov.tw/media/270401/551110255171.pdf#page=307",
+      "value": "选委会结果清册与《台中县统计要览》有效票25,468相符；末位候选人按原件图像转录为楊世黨，不照抄自动识别。颜秋月和杨世党的推荐政党栏为空，个人党籍不替代正式推荐。 2026-12-03依据台中市政府发布清水镇志表4-1-9代表政党及11600票，补录颜秋月国民党，注明正式推荐书待核；杨世党仍留缺项。https://www.taichung.gov.tw/media/270401/551110255171.pdf#page=307 2026-12-15复取当届结果清册第1/1页，逐号核三人姓名、性别、得票、当选及1号正式推荐；2、3号原印空白。候选票合计25,468仅作与既有有效票一致性控制；清册本页不载四项投票统计。",
+      "evidenceIds": [
+        "official-page1"
+      ]
+    },
+    {
+      "file": "sources/history-by-election-gazette-returns.json",
+      "pointer": "/by:township:2007-10-20:台中县:清水鎮/candidates/1/party_source_note",
+      "expected": "清水镇志表4-1-9明确当届代表政党为国民党、得票11600；与当届票表相符，但票表推荐栏为空，正式推荐书仍待查，暂据镇志代表政党收录。原页图像无法访问。",
+      "value": "《重修清水镇志》PDF第307页（印303页）表4-1-9原页复核：顏秋月代表政党为中国国民党、得票11,600；当届县选委会正式结果清册2号推荐栏原印空白。保留代表政党资料，不算当届正式推荐。",
+      "evidenceIds": [
+        "official-page1",
+        "town-p307"
+      ]
+    },
+    {
+      "file": "assets/history-by-elections.json",
+      "pointer": "/contests/112/source_notes",
+      "expected": "选委会结果清册与《台中县统计要览》有效票25,468相符；末位候选人按原件图像转录为楊世黨，不照抄自动识别。颜秋月和杨世党的推荐政党栏为空，个人党籍不替代正式推荐。 2026-12-03依据台中市政府发布清水镇志表4-1-9代表政党及11600票，补录颜秋月国民党，注明正式推荐书待核；杨世党仍留缺项。https://www.taichung.gov.tw/media/270401/551110255171.pdf#page=307",
+      "value": "选委会结果清册与《台中县统计要览》有效票25,468相符；末位候选人按原件图像转录为楊世黨，不照抄自动识别。颜秋月和杨世党的推荐政党栏为空，个人党籍不替代正式推荐。 2026-12-03依据台中市政府发布清水镇志表4-1-9代表政党及11600票，补录颜秋月国民党，注明正式推荐书待核；杨世党仍留缺项。https://www.taichung.gov.tw/media/270401/551110255171.pdf#page=307 2026-12-15复取当届结果清册第1/1页，逐号核三人姓名、性别、得票、当选及1号正式推荐；2、3号原印空白。候选票合计25,468仅作与既有有效票一致性控制；清册本页不载四项投票统计。",
+      "evidenceIds": [
+        "official-page1"
+      ]
+    },
+    {
+      "file": "assets/history-by-elections.json",
+      "pointer": "/contests/112/candidates/1/party_source_note",
+      "expected": "清水镇志表4-1-9明确当届代表政党为国民党、得票11600；与当届票表相符，但票表推荐栏为空，正式推荐书仍待查，暂据镇志代表政党收录。原页图像无法访问。",
+      "value": "《重修清水镇志》PDF第307页（印303页）表4-1-9原页复核：顏秋月代表政党为中国国民党、得票11,600；当届县选委会正式结果清册2号推荐栏原印空白。保留代表政党资料，不算当届正式推荐。",
+      "evidenceIds": [
+        "official-page1",
+        "town-p307"
+      ]
+    }
+  ],
+  "numericChanges": 0,
+  "blankPartyBallots": [
+    2,
+    3
+  ],
+  "retainStatus": "secondary-primary-pending",
+  "remaining": [
+    "by:township:2007-10-20:台中县:清水鎮#primary-source",
+    "by:township:2007-10-20:台中县:清水鎮#party"
+  ]
+}

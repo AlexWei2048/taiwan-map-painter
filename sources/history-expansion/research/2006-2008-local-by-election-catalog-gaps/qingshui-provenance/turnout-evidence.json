@@ -1,0 +1,26 @@
+{
+  "scope": "2007 former Taichung County township-chief by-elections; township totals only",
+  "filedYearbookUrl": "https://www.dbas.taichung.gov.tw/media/205055/27413395071.pdf#page=82",
+  "yearbook": {
+    "publication": "臺中縣政府編印《臺中縣統計要覽》民國97年/98年，第60/61期",
+    "sourceStatement": "本縣選舉委員會",
+    "table": "3-11 鄉鎮市長選舉概況；PDF物理第82頁",
+    "urls": ["https://www.dbas.taichung.gov.tw/media/205057/27413403271.pdf#page=82", "https://www.dbas.taichung.gov.tw/media/205055/27413395071.pdf#page=82"],
+    "access": "indexed PDF text read; direct binaries HTTP 503; original SHA-256 unavailable; two editions have same source agency, do not count as independent original records",
+    "nameVariant": "民國97年版索引霧峰勝者林淑清，98年版索引林海清；未見两年报頁面图像，不判纸印或OCR。保留县选委会同届原件明列林海清，不改库名。"
+  },
+  "wufongDirect": {
+    "url": "https://web.cec.gov.tw/api/file/e0a100f2-eee2-49df-8863-64d4b6c718e9.pdf#page=1",
+    "sha256": "815d2b860910ef8651ad84db71cf07e0104c7dedefa5bda5b15c42b049a978f8",
+    "locator": "物理第1頁，候選人得票數初步統計表；上表候選人4，下表霧峰鄉統計",
+    "candidateVotes": {"1":7450,"2":912,"3":3682,"4":8071},
+    "ballotAccounting": {"issued_not_cast":1,"issued_ballots":20333,"unused_ballots":27413},
+    "uses": "直接核验既有投票统计及候选人名称票数；不冒称正式当选公告；领发余票保留于研究附件，不扩生产字段。"
+  },
+  "shengangOfficial": {"url":"https://web.cec.gov.tw/api/file/b31f3e45-dd40-43c4-9a89-d9ef11fa6005.pdf#page=1","sha256":"f8d3c9f3ffb591f42f358d97cd023696e7f4d04afa19ec7e2a327f05de184997","locator":"第1页清册及第2页当选名单","note":"两页可读；清册#2推荐原印空白；未印四项投票统计。"},
+  "cases": [
+    {"id":"by:township:2007-03-17:台中县:霧峰鄉","currentWinner":"林海清","candidates":4,"authorizedPrimary":true,"turnout":{"electorate":47746,"ballots":20332,"valid":20115,"invalid":217}},
+    {"id":"by:township:2007-06-30:台中县:神岡鄉","currentWinner":"羅永珍","candidates":3,"turnout":{"electorate":46716,"ballots":21564,"valid":21244,"invalid":320}},
+    {"id":"by:township:2007-10-20:台中县:清水鎮","currentWinner":"顏秋月","candidates":3,"turnout":{"electorate":62935,"ballots":25774,"valid":25468,"invalid":306}}
+  ]
+}

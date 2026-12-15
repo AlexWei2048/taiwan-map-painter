@@ -389437,6 +389437,33 @@
     "statisticsFields": 8696,
     "differentRegisteredStationCount": 716
   },
+  "yunlinRegionalPrecinctIntake": {
+    "file": "assets/village-precincts/2026-yunlin-regional-intake.json",
+    "groups": {
+      "mayor": {
+        "file": "assets/village-precincts/2026-mayor-regional-yunlin.json",
+        "stationRows": 638,
+        "voteCells": 2552,
+        "statisticsFields": 2552
+      },
+      "township": {
+        "file": "assets/village-precincts/2026-township-regional-yunlin.json",
+        "stationRows": 638,
+        "voteCells": 1568,
+        "statisticsFields": 2552
+      },
+      "council": {
+        "file": "assets/village-precincts/2026-council-regional-yunlin.json",
+        "stationRows": 638,
+        "voteCells": 7150,
+        "statisticsFields": 2552
+      }
+    },
+    "stationRows": 1914,
+    "voteCells": 11270,
+    "statisticsFields": 7656,
+    "differentRegisteredStationCount": 335
+  },
   "councilPrintedReportingUnits": {
     "file": "assets/village-precincts/2026-council-reporting-intake.json",
     "grain": "original_printed_reporting_unit_not_legal_village_mapping",
@@ -389776,6 +389803,9 @@
     "changhua2026ExecutivePrecinctVoteCells": 6665,
     "changhua2026ExecutivePrecinctStationRows": 2174,
     "changhua2026ExecutiveStatisticsFields": 8696,
+    "yunlin2026RegionalPrecinctVoteCells": 11270,
+    "yunlin2026RegionalPrecinctStationRows": 1914,
+    "yunlin2026RegionalStatisticsFields": 7656,
     "council2026PrintedReportingUnits": 2809,
     "council2026PrintedStatisticsFields": 11236,
     "council2026PrintedNoPriorPartialGroups": 1995,

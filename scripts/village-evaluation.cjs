@@ -200,6 +200,16 @@ function publish(read,save,report,tasks,recorded,summary){
  }
  report.changhuaExecutivePrecinctIntake=changhua;
  summary.push('','## 2026彰化县长及乡镇市长逐所原始票表','','逐所票格 '+changhua.voteCells+'，所×票种 '+changhua.stationRows+'，四项统计 '+changhua.statisticsFields+'；716所的两票种选举人数不同，分别保存。不改变村里票表、法定映射或准确边界。','','[逐所验收清单](../'+changhua.file+')');
+ const yunlinRegional=require('./yunlin-precinct-audit.cjs').audit(read);
+ for(const r of regular){
+  if(r.year!==2026||r.ballot!=='regional'||r.countyCode!=='10009')continue;
+  const g=yunlinRegional.groups[r.office];if(!g)continue;
+  if(r.precinctFile)throw Error('云林逐所资料重复接线 '+r.id);
+  r.precinctFile=g.file;r.precinctStationRows=g.stationRows;r.precinctVoteCells=g.voteCells;
+  r.precinctCoverage='all_stations_in_county_ballot';r.precinctGrain='station_ballot_not_village';
+ }
+ report.yunlinRegionalPrecinctIntake=yunlinRegional;
+ summary.push('','## 2026云林县长、乡镇市长及区域议员逐所原始票表','','逐所票格 '+yunlinRegional.voteCells+'，所×票种 '+yunlinRegional.stationRows+'，四项统计 '+yunlinRegional.statisticsFields+'；335所县长与乡镇市长分母不同，按票种保存。议员第7/8区及原印合报独立待验，不新增村里票、映射或准确边界。','','[逐所验收清单](../'+yunlinRegional.file+')');
  const originalPrinted=require('./council-reporting-unit-audit.cjs').audit(read);
  const extension=require('./council-reporting-extension-audit.cjs').audit(read,originalPrinted);
  const priorPrinted={...originalPrinted,groups:{...originalPrinted.groups,...extension.groups},extensionFile:extension.file,extensionHeldMappedOverlap:extension.heldMappedOverlap,extensionControlStationRows:extension.controlStationRows};
@@ -237,7 +247,7 @@ function publish(read,save,report,tasks,recorded,summary){
  const index={schemaVersion:2,dimensions,labels,policy:'evidence_based',parentCoreUnchanged:true,
   summary:{regular:counts(regular),byElection:counts(special),parentChecks:sum('checks'),mappedStations:sum('stations'),
    referenceMatches:sum('matched'),combinedReferences:sum('combinedReferences'),officialCodesMissing:sum('missingCodes'),combined:sum('combined'),unresolved:sum('unresolved'),
-   noticeStations:notices.reduce((a,r)=>a+r[3],0),storedScopes:recorded.length,errors:report.errors.length,council2026PrecinctVoteCells:stationIntake.voteCells,council2026PrecinctStationRows:stationIntake.stationRows,mayor2026PrecinctVoteCells:mayorIntake.voteCells,mayor2026PrecinctStationRows:mayorIntake.stationRows,miaoli2026ExecutivePrecinctVoteCells:miaoliExecutive.voteCells,miaoli2026ExecutivePrecinctStationRows:miaoliExecutive.stationRows,miaoli2026ExecutiveStatisticsFields:miaoliExecutive.statisticsFields,kinmen2026LocalPrecinctVoteCells:kinmen.voteCells,kinmen2026LocalPrecinctStationRows:kinmen.stationRows,kinmen2026LocalStatisticsFields:kinmen.statisticsFields,changhua2026ExecutivePrecinctVoteCells:changhua.voteCells,changhua2026ExecutivePrecinctStationRows:changhua.stationRows,changhua2026ExecutiveStatisticsFields:changhua.statisticsFields,council2026PrintedReportingUnits:printed.rows,council2026PrintedStatisticsFields:printed.statisticsFields,council2026PrintedNoPriorPartialGroups:printed.noPriorPartial,council2026PrintedSamePriorPartialGroups:printed.samePriorPartial,council2026PrintedHeldGroups:printed.heldRows,council2026PrintedScopeResolvedGroups:originalPrinted.scopeResolvedRows},
+   noticeStations:notices.reduce((a,r)=>a+r[3],0),storedScopes:recorded.length,errors:report.errors.length,council2026PrecinctVoteCells:stationIntake.voteCells,council2026PrecinctStationRows:stationIntake.stationRows,mayor2026PrecinctVoteCells:mayorIntake.voteCells,mayor2026PrecinctStationRows:mayorIntake.stationRows,miaoli2026ExecutivePrecinctVoteCells:miaoliExecutive.voteCells,miaoli2026ExecutivePrecinctStationRows:miaoliExecutive.stationRows,miaoli2026ExecutiveStatisticsFields:miaoliExecutive.statisticsFields,kinmen2026LocalPrecinctVoteCells:kinmen.voteCells,kinmen2026LocalPrecinctStationRows:kinmen.stationRows,kinmen2026LocalStatisticsFields:kinmen.statisticsFields,changhua2026ExecutivePrecinctVoteCells:changhua.voteCells,changhua2026ExecutivePrecinctStationRows:changhua.stationRows,changhua2026ExecutiveStatisticsFields:changhua.statisticsFields,yunlin2026RegionalPrecinctVoteCells:yunlinRegional.voteCells,yunlin2026RegionalPrecinctStationRows:yunlinRegional.stationRows,yunlin2026RegionalStatisticsFields:yunlinRegional.statisticsFields,council2026PrintedReportingUnits:printed.rows,council2026PrintedStatisticsFields:printed.statisticsFields,council2026PrintedNoPriorPartialGroups:printed.noPriorPartial,council2026PrintedSamePriorPartialGroups:printed.samePriorPartial,council2026PrintedHeldGroups:printed.heldRows,council2026PrintedScopeResolvedGroups:originalPrinted.scopeResolvedRows},
   regular,byElection:special};
  const link='reports/village-evaluation.json';
  report.evaluation=link;report.summary=index.summary;

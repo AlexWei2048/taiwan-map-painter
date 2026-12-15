@@ -1,24 +1,25 @@
 {
   "schemaVersion": 1,
-  "release": "release/20261215-council2022-shared-quota",
-  "base": "611307d54ecf108dd913fb5f5fe8e535f657eb06",
+  "release": "release/20261215-yunlin-assembly-wufong",
+  "base": "e5075ea29c4636b4f74dba2bddf9b41c517a038c",
   "applyTainanGenderCorrection": false,
   "applyCouncilZeroQuotaGroups": false,
   "applyPr157TaoyuanQuota": false,
   "applyPr634MiaoliNotices": false,
   "acceptedCandidates": [
     {
-      "commit": "5e453de49df7ae5a9c262961d9028671db0b5698",
-      "scope": "#157 ten shared quota groups 35 districts, independent official notice rendered-page verification, node scoped 3/3; raw 2022 snapshot unchanged; exclude temporary workflow."
+      "commit": "eb9fce33bdcaceda437a9b89969a4accf940f0be",
+      "scope": "#189 three names and #337 one turnout source, fixed independently replayed candidates and lifecycle metadata; prior generated reports not copied"
     },
     {
-      "commit": "e476c8d560061310493f57d4d8d64f77291a59c4",
-      "scope": "#97/#343/#453 fifteen exact historical research files and candidate receipts, no old source overwrite or new numbers."
+      "commit": "789ce869c4d5b7dcc2f01eeba9a9d048394b3fe1",
+      "scope": "#698-701 Yunlin regional station archives, 11270 vote cells, 1914 records, 7656 statistics, three exact candidate SHA256 match"
     }
   ],
   "remaining": [
-    "Full release generation, full CI and browser verification of shared quota labels before claiming release",
-    "No legacy archive scripts to be executed automatically",
-    "All unrelated remaining tasks and source conflicts unchanged"
+    "regenerate all independent reports and derived caches, scoped and full CI",
+    "exclude council 7/8 special ballots, no new village mapping or boundary",
+    "source families NCCU/TaiwanVotes same-grain unchecked",
+    "verify Pages before claiming live"
   ]
 }
