@@ -114,3 +114,9 @@ body:not(.analysis-mode) #historyReferenceYearHelp{display:none!important}
  .spectrum-compare-view .compare-workspace-tabs button{flex:1;min-height:44px;white-space:normal}
  .spectrum-inline-view .discovery-table-wrap{max-height:55dvh!important}
 }
+
+.spectrum-archive-highlights{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:10px;margin:14px 0 18px}
+.spectrum-archive-highlight{display:grid;gap:6px;align-content:start;border:1px solid #dce5df;border-radius:9px;background:#fff;padding:14px;min-width:0}
+.spectrum-highlight-label{font-weight:650;font-size:13px;color:#526d60}.spectrum-highlight-value{font-size:23px;line-height:1.2;color:#233d39;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}.spectrum-archive-highlight small{margin:0;line-height:1.5}
+.spectrum-inline-view .discovery-table-wrap:focus-visible{outline:2px solid #147d68;outline-offset:2px}
+@media(max-width:700px){.spectrum-archive-highlights{grid-template-columns:repeat(2,minmax(0,1fr))}.spectrum-highlight-value{font-size:20px}.spectrum-archive-highlight{padding:11px}}
