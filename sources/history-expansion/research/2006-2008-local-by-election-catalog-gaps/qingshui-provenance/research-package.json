@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 2,
+  "baseSha": "5801f75aa39a97ae505ed9eb963667636c3d5001",
+  "batchId": "qingshui-2007-candidate-source-provenance",
+  "owner": "eggroll",
+  "status": "reviewing",
+  "tasks": [
+    {
+      "queue": "by-election",
+      "taskId": "by:township:2007-10-20:台中县:清水鎮#primary-source",
+      "scope": "当届清册的三人结果和源档范围说明",
+      "state": "reviewing"
+    },
+    {
+      "queue": "by-election",
+      "taskId": "by:township:2007-10-20:台中县:清水鎮#party",
+      "scope": "顏秋月代表政党与推荐原栏分离",
+      "state": "reviewing"
+    }
+  ],
+  "files": [
+    {
+      "path": "raw/qingshui-page1-candidate-fields.png",
+      "role": "raw",
+      "sha256": "5a618a2ecb6ad3dc4172e49adc2053f02caf821b61e67bfb3f4434f9aee8d952"
+    },
+    {
+      "path": "raw/town-chronicle-p307.png",
+      "role": "raw",
+      "sha256": "ebe0b9d6b191c2bf62dd71b058230db95f4422dc6a2342ac89c1446ba67f4b2e"
+    },
+    {
+      "path": "printed-fields.json",
+      "role": "structured",
+      "sha256": "7d90843960494fc17b2072a5a03f158245a98ebdc249cbb19c960e71bc702b55"
+    },
+    {
+      "path": "source-notes-candidate.json",
+      "role": "candidate",
+      "sha256": "557484fae5fa4771793966689353dc29d2f57284709890cd6e70b023b92299e9"
+    },
+    {
+      "path": "evidence.json",
+      "role": "evidence",
+      "sha256": "b786fdd50f40dad2e82a708c87396e085b5ab09c3d4ecf135f0ca7de3fd85d09"
+    },
+    {
+      "path": "replay.py",
+      "role": "replay",
+      "sha256": "af7b3fc3ed5e8285e3c9f2a6bd185fdd1b11b0ce4f2b98bb29be70b3d78417c0"
+    },
+    {
+      "path": "remaining.json",
+      "role": "remaining",
+      "sha256": "19beea58d7762ec496b94f0b80b89668ad4e80a816f46d627fdabf3f0a8e653c"
+    },
+    {
+      "path": "reconciliation.json",
+      "role": "reconciliation",
+      "sha256": "7a3cb13f24021d6b50cdb3456082472e1f0a88f098fa6f8b55b71e89748957df"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "official-page1",
+      "url": "https://web.cec.gov.tw/api/file/c18c374c-dfba-43ce-9d9b-fd0e3f3d16cd.pdf#page=1",
+      "locator": "正式清册第1/1页、结果表2/1/3三行",
+      "rawPath": "raw/qingshui-page1-candidate-fields.png",
+      "originalExternallyHeld": true,
+      "primary": {
+        "cec": "record",
+        "nccu": "unchecked",
+        "taiwanvotes": "unchecked"
+      }
+    },
+    {
+      "id": "town-p307",
+      "url": "https://www.taichung.gov.tw/media/270401/551110255171.pdf#page=307",
+      "locator": "PDF第307页/印303页表4-1-9，末行",
+      "rawPath": "raw/town-chronicle-p307.png",
+      "originalExternallyHeld": true,
+      "primary": {
+        "cec": "unchecked",
+        "nccu": "unchecked",
+        "taiwanvotes": "unchecked"
+      }
+    }
+  ],
+  "checks": [
+    {
+      "id": "candidate-votes-control",
+      "kind": "sum",
+      "parts": [
+        9598,
+        11600,
+        4270
+      ],
+      "total": 25468
+    }
+  ],
+  "candidates": [],
+  "specializedCandidate": {
+    "path": "source-notes-candidate.json",
+    "manualReviewRequired": true,
+    "note": "两逻辑来源备注，双镜像四指针；既有来源状态不改。"
+  },
+  "remaining": [
+    "2、3号正式推荐本页留白；不判无党籍。",
+    "独立投票四项原表本轮503；不关闭整场原件任务。",
+    "三大库只在同口径有相应实际记录时计入，政大/TaiwanVotes本轮未核。"
+  ]
+}
