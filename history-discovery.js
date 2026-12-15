@@ -92,16 +92,22 @@ const finite=v=>typeof v==='number'&&Number.isFinite(v)&&v>=0;
 const publicParty=p=>/^(?:无党籍|無黨籍|连署|連署)(?:[（(]\s*(?:连署|連署)\s*[）)])?$/.test(p)?'无党籍':p;
 function archiveTrendRows(records,county,metric){
  const result=[];
- for(const rec of records){const x=rec.entry,parties=Object.create(null);
+ for(const rec of records){const x=rec.entry,parties=Object.create(null),officialSeats=Object.create(null);
   if(x?.complete){
    if(['share','votes','seats'].includes(metric)){for(const [p,v] of Object.entries(x.parties||{})){
     if(!p||/政党资料缺失|待核|未知/.test(p)||!finite(v[metric])||metric==='seats'&&!finite(x.seats))continue;
-    const key=publicParty(p);parties[key]=(parties[key]||0)+v[metric]
+    const key=metric==='share'?archiveIdentity(publicParty(p)):publicParty(p);parties[key]=(parties[key]||0)+v[metric];
+    if(metric==='share'&&Number.isSafeInteger(x.seats)&&x.seats>0&&Number.isSafeInteger(v.seats)&&v.seats>0)officialSeats[key]=(officialSeats[key]||0)+v.seats
    }}else if(finite(x.profile?.[metric]))parties[chartMetrics[metric]]=x.profile[metric];
   }
-  result.push({year:rec.y,label:rec.label||String(rec.y),county,scopeLabel:partition(rec.scopeCounty||county,rec.y),scopeSeries:metric==='share'?'':partition(rec.scopeCounty||county,rec.y),complete:Object.keys(parties).length>0,parties,source:rec})
+  result.push({year:rec.y,label:rec.label||String(rec.y),county,scopeLabel:partition(rec.scopeCounty||county,rec.y),scopeSeries:metric==='share'?'':partition(rec.scopeCounty||county,rec.y),complete:Object.keys(parties).length>0,parties,officialSeats,source:rec})
  }
  return result.sort((a,b)=>a.year-b.year)
+}
+// Use the same vote-share qualification as the main historical trend view, across all loaded years.
+function archiveVoteShareGroups(selected,history){
+ const T=typeof module!=='undefined'&&module.exports?require('./history-trends.js'):root.HistoryTrends;
+ return T.voteShareTrendGroups(selected,history);
 }
 function archiveSections(rows){const m=new Map();for(const row of rows){const k=row.scopeSeries||'';if(!m.has(k))m.set(k,[]);m.get(k).push(row)}return [...m].map(([label,rows])=>({label,rows}))}
 function archiveCSV(records,county,town=''){
@@ -234,7 +240,7 @@ function archiveDistrictContests(snapshot,office,ballot,county,n=normalized){
  const ids=new Set((snapshot.elections||[]).filter(e=>e.office===office).map(e=>e.election_id));
  return (snapshot.contests||[]).filter(c=>ids.has(c.election_id)&&n(c.county_name)===n(county)&&(c.electorate||'regional')===ballot&&c.contest_id);
 }
-const api={archivePartyIdentity,archiveDistrictContests,archiveCountyCandidates,archiveTownKey,archiveTownScope,archiveMapSelection,archiveScopeLabel,regionDetailGroups,offices,counties,normalized,parseQuery,countyMatches,partition,searchRows,scopedSearchRows,localSearchRows,byElectionSearch,searchCycleMatches,recentEntries,presidentSearchRecords,searchResultRoutes,nationalSearchResult,searchPartyName,listSearchInfo,archiveTrendRows,archiveSections,archiveCSV,partyArchiveRecord,partyArchiveCSV};
+const api={archivePartyIdentity,archiveDistrictContests,archiveCountyCandidates,archiveTownKey,archiveTownScope,archiveMapSelection,archiveScopeLabel,regionDetailGroups,offices,counties,normalized,parseQuery,countyMatches,partition,searchRows,scopedSearchRows,localSearchRows,byElectionSearch,searchCycleMatches,recentEntries,presidentSearchRecords,searchResultRoutes,nationalSearchResult,searchPartyName,listSearchInfo,archiveTrendRows,archiveVoteShareGroups,archiveSections,archiveCSV,partyArchiveRecord,partyArchiveCSV};
 if(typeof module!=='undefined'&&module.exports){module.exports=api;return}
 root.HistoryDiscovery=api;
 const $=id=>document.getElementById(id),sd=$('siteSearchDialog'),rd=$('regionArchiveDialog'),pd=$('partyArchiveDialog');if(!sd||!rd)return;
@@ -281,10 +287,13 @@ function archiveCharts(parent,rows,county,town,active){
  async function render(){const token=++version;if(!active()||!disclosure.open)return;out.replaceChildren();readout.replaceChildren();status.textContent='正在载入图表…';try{
   await root.HistoryLoader.loadTrends();if(token!==version||!active()||!disclosure.open)return;const engine=root.HistoryTrendCharts;if(!engine)throw Error('图表组件尚未载入');
   const kind=metric.value,sorted=archiveTrendRows(rows,county,kind),selected=range.value==='all'?sorted:sorted.slice(-Number(range.value));const sections=archiveSections(selected),names=[...new Set(selected.flatMap(r=>Object.keys(r.parties)))];
-  const stack=kind==='seats',pct=kind==='share'||kind==='turnout',single=kind==='turnout'||kind==='registered',max=Math.max(1,...selected.flatMap(r=>stack?[Object.values(r.parties).reduce((a,b)=>a+b,0)]:Object.values(r.parties)));
-  const series=names.map(name=>({name,color:single?'#147d68':stack?engine.seatColor(name):engine.color(name),get:r=>r.parties[name]??null}));
+  const stack=kind==='seats',pct=kind==='share'||kind==='turnout',single=kind==='turnout'||kind==='registered';
+  const groups=kind==='share'?archiveVoteShareGroups(selected,sorted):null;
+  const series=(groups?groups.individual:names).map(name=>({name,color:single?'#147d68':stack?engine.seatColor(name):engine.color(name),get:r=>r.parties[name]??null}));
+  if(groups?.other.length)series.push({name:'其他政党',color:engine.color('其他政党'),get:r=>root.HistoryTrends.partyTrendValue(r,'',groups.other)});
+  const max=Math.max(1,...selected.flatMap(r=>stack?[series.reduce((sum,s)=>sum+(s.get(r)||0),0)]:series.map(s=>s.get(r))).filter(finite));
   const title=[displayCounty(county),town,offices[rows[0].office]+(['legislative','council'].includes(rows[0].office)?'（'+ballotText(rows[0].ballot)+'）':''),chartMetrics[kind]].filter(Boolean).join(' · ');
-  status.textContent=kind==='share'?'各届政党得票率在同一张图中连续展示，按当届行政区口径统计；未参选、缺档不填零。':sections.length>1?'合并前后分别绘制，共用纵轴尺度；未参选、缺档不填零。':'未参选、缺档不填零；同一类别、同一票种按当届口径统计。';
+  status.textContent=kind==='share'?'按当前选举类别、票种及地区，单列历届曾获正式席次或得票率达到5%的政党；其他政党合并，无党籍单列。资格按全部届次判断，未参选、缺档不填零。':sections.length>1?'合并前后分别绘制，共用纵轴尺度；未参选、缺档不填零。':'未参选、缺档不填零；同一类别、同一票种按当届口径统计。';
   for(const section of sections){const sr=series.filter(s=>section.rows.some(r=>finite(s.get(r))));if(!sr.length){out.append(el('p',(section.label||'当前届次')+'：没有可绘制的核实数据。','data-help'));continue}
    const name=title+(section.label?' · '+section.label:''),graph=engine.chart(section.rows,sr,name,{pct,stack,integer:!pct,axisMax:max,hiddenSeries,onPoint:(row,summary)=>{readout.replaceChildren(el('strong',summary),archiveLink(row.source,county,town));}});
    out.append(engine.card(name,'',graph,name,{prefix:'地区档案',office:offices[rows[0].office],status}))
