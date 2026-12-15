@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 2,
+  "baseSha": "b6f85a200602748bc543e336b237ea15d20b8684",
+  "batchId": "pr170-1991-city-certified-first-winner-display",
+  "owner": "蛋卷",
+  "tasks": [
+    {
+      "queue": "regular",
+      "taskId": "3843fddf292a8c4ba4563136",
+      "scope": "1991当届台北市首次当选运行时已核候选；不认为完整正式票表已齐"
+    },
+    {
+      "queue": "regular",
+      "taskId": "5ef0f3c9b640116eb5495a40",
+      "scope": "1991当届原高雄市首次当选运行时已核候选；不认为完整正式票表已齐"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "CEC-38157-CITY-P47-P48",
+      "url": "https://www.judicial.gov.tw/tw/communique/dl-48675-8b2a7dd310e74026a6d377c8b9aeda7f.html",
+      "locator": "司法院公報第34卷第1期，印47–48/物理1–2；台北市三选区与高雄市两选区",
+      "rawPath": "raw/cec-38157.pdf",
+      "primary": {
+        "cec": "record",
+        "nccu": "unchecked",
+        "taiwanvotes": "unchecked"
+      }
+    }
+  ],
+  "checks": [
+    {
+      "id": "notice-coverage-臺北市",
+      "kind": "sum",
+      "parts": [
+        0,
+        27,
+        1
+      ],
+      "total": 28
+    },
+    {
+      "id": "notice-coverage-高雄市",
+      "kind": "sum",
+      "parts": [
+        0,
+        14,
+        0
+      ],
+      "total": 14
+    },
+    {
+      "id": "notice-coverage-臺北縣",
+      "kind": "sum",
+      "parts": [
+        31,
+        0,
+        0
+      ],
+      "total": 31
+    },
+    {
+      "id": "notice-coverage-宜蘭縣",
+      "kind": "sum",
+      "parts": [
+        5,
+        0,
+        0
+      ],
+      "total": 5
+    }
+  ],
+  "candidates": [],
+  "specializedCandidate": "north-runtime-candidates.json",
+  "remaining": [
+    "台北市第1选区第2号曾憲棨/曾憲榮一笔保留异文，不改主键。",
+    "未纳入原台北县与宜兰县任何候选变动，36笔已在已发布加载器正式显示。",
+    "仅初次当选资格，不补落选记录、不升级二手票表整组、不修改性别、政党、票数、席次或边界。"
+  ],
+  "files": [
+    {
+      "path": "raw/cec-38157.pdf",
+      "role": "raw",
+      "sha256": "a6bc1c0073cdd08521f45735bf06dcc9c2c631078917ea01ff880bd37d7f18bb"
+    },
+    {
+      "path": "north-notice-rows.json",
+      "role": "structured",
+      "sha256": "24bfe6500c2ca1a3b5222f9472f424393838b6805403a8566fb7c72b2f9ebb25"
+    },
+    {
+      "path": "north-runtime-evidence.json",
+      "role": "evidence",
+      "sha256": "72c5a89f29846eccb4541819c8220cde4680e2406c12a178bffb77d8c3c5a107"
+    },
+    {
+      "path": "north-runtime-candidates.json",
+      "role": "candidate",
+      "sha256": "649819cc2b15e232c5ee346156d35dc1b2b48aa75d5362b4dcbafd2464b4b45d"
+    },
+    {
+      "path": "north-runtime-reconciliation.json",
+      "role": "reconciliation",
+      "sha256": "902a04d45f84622a61839af20730007d5963c1cff1de893a02a607a3eca42dae"
+    },
+    {
+      "path": "audit-north-runtime.cjs",
+      "role": "replay",
+      "sha256": "08baa9aaafc603b9be60727de6fa60b575d9bc67116cd89167a80f2a855713ca"
+    },
+    {
+      "path": "north-runtime-remaining.json",
+      "role": "remaining",
+      "sha256": "d4a96fd3581bb60e070d8237f72c2d1c7d7b11588e175a8470aae659b1734b76"
+    }
+  ]
+}
