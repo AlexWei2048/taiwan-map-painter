@@ -1,0 +1,45 @@
+name: Independent historical originals replay 20261215
+on:
+  push:
+    branches: [chat/20261215-historical-original-replay]
+permissions: {}
+jobs:
+  independent-fetch:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Fetch exact official originals without research scripts or credentials
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import concurrent.futures, hashlib, json, pathlib, urllib.request
+          sources=json.loads("[{\"pr\":96,\"label\":\"hsinchu-p820\",\"url\":\"https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/a5052ec1-0a3f-4342-a3fa-e79ea643f2e1/99ac1b5d-d062-43ff-85d0-6e9da9b1ac00.jpg\",\"sha\":\"0caf5123b654800ba6df97bd8fb8fb81a70e2df259ab2fd521795c79622ead8a\"},{\"pr\":160,\"label\":\"taipei-overview\",\"url\":\"https://web.cec.gov.tw/api/file/dc55f0b4-0509-4111-abed-c753b29f781f.pdf\",\"sha\":\"4b69096daeccafb51333653a5db30f670f03ccb806498a9853f8a3843931f4f8\"},{\"pr\":161,\"label\":\"guishan\",\"url\":\"https://ws.tycg.gov.tw/Download.ashx?n=5Y%2BD44CB6KGM5pS%2F57WE57mU6IiH5Zyw5pa56YG46IiJLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvOTIvUmVsRmlsZS8xMjE0My83MDI2NDAv5Y%2BD44CB6KGM5pS%2F57WE57mU6IiH5Zyw5pa56YG46IiJLnBkZg%3D%3D\",\"sha\":\"be2c60e501adfa89d44942ecc08a39a29bea41190b6b8338d43d46f6aad6db01\"},{\"pr\":161,\"label\":\"luzhu\",\"url\":\"https://ws.tycg.gov.tw/Download.ashx?n=OTnlubTluqbomIbnq7nphInntbHoqIjopoHopr0tNC5wZGY%3D&u=LzAwMS9VcGxvYWQvODgvUmVsRmlsZS8xMjY4NC8xMTc5Njk0Lzk55bm05bqm6JiG56u56YSJ57Wx6KiI6KaB6Ka9LTQucGRm\",\"sha\":\"7a05de4b9dd18c4c416c774e93c815dc0c532f58bdbe42c4c3d4b183b2bdc166\"},{\"pr\":167,\"label\":\"assembly-notice\",\"url\":\"https://www.judicial.gov.tw/tw/communique/dl-48675-8b2a7dd310e74026a6d377c8b9aeda7f.html\",\"sha\":\"a6bc1c0073cdd08521f45735bf06dcc9c2c631078917ea01ff880bd37d7f18bb\"}]")
+          def fetch(s):
+              out=dict(s)
+              try:
+                  with urllib.request.urlopen(urllib.request.Request(s["url"],headers={"User-Agent":"Mozilla/5.0"}),timeout=45) as f:
+                      b=f.read(100*1024*1024+1)
+                      out.update(http=f.status, bytes=len(b), actual=hashlib.sha256(b).hexdigest(), content_type=f.headers.get("Content-Type"), final_url=f.geturl())
+                      out["status"]="exact_match" if out["actual"]==s["sha"] else "hash_mismatch"
+                      if out["status"]=="exact_match":
+                          pathlib.Path("originals").mkdir(exist_ok=True)
+                          pathlib.Path("originals",s["label"]+(".jpg" if s["label"]=="hsinchu-p820" else ".pdf")).write_bytes(b)
+              except Exception as e:
+                  out.update(status="access_failure",error=str(e))
+              return out
+          with concurrent.futures.ThreadPoolExecutor(max_workers=5) as p:
+              results=list(p.map(fetch,sources))
+          print(json.dumps(results,ensure_ascii=False,indent=2))
+          pathlib.Path("source-replay.json").write_text(json.dumps(results,ensure_ascii=False,indent=2))
+          if any(x["status"]!="exact_match" for x in results):
+              raise SystemExit("At least one independent source failed; partial matches retained; no production approval")
+                    PY
+      - name: Save immutable source receipt and successful originals
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: historical-source-replay
+          path: |
+            source-replay.json
+            originals/
+          if-no-files-found: error
