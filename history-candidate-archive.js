@@ -5,13 +5,41 @@ const catalog=typeof module!=='undefined'&&module.exports?require('./history-ele
 const valid=v=>Number.isSafeInteger(v)&&v>=0;
 const yesno=v=>typeof v==='boolean'?v:null;
 const text=v=>String(v??'').trim();
+// Single-day regular elections whose archived snapshots omit the date.
+// Sources: https://db.cec.gov.tw/ElecTable/Election?type=President
+// https://db.cec.gov.tw/ElecTable/Election?type=Legislator
+// https://web.cec.gov.tw/central/article/18789 (1990 council/township)
+// https://web.cec.gov.tw/central/article/18801 (1989 municipal council)
+// Early 1989, 1991, 1996 and 2005 archives contain the same polling dates.
+const regularPollingDates=Object.freeze({
+ president:{1996:'1996-03-23',2000:'2000-03-18',2004:'2004-03-20',2008:'2008-03-22',2012:'2012-01-14',2016:'2016-01-16',2020:'2020-01-11',2024:'2024-01-13'},
+ legislative:{1989:'1989-12-02',1992:'1992-12-19',1995:'1995-12-02',1998:'1998-12-05',2001:'2001-12-01',2004:'2004-12-11',2008:'2008-01-12',2012:'2012-01-14',2016:'2016-01-16',2020:'2020-01-11',2024:'2024-01-13'},
+ mayor:{1989:'1989-12-02'},council:{1989:'1989-12-02',1990:'1990-01-20'},township:{1990:'1990-01-20'},
+ 'provincial-council':{1989:'1989-12-02',1994:'1994-12-03'},governor:{1994:'1994-12-03'},'national-assembly':{1991:'1991-12-21',1996:'1996-03-23',2005:'2005-05-14'}
+});
+function validPollingDate(value){
+ if(typeof value!=='string'||!/^\d{4}-\d{2}-\d{2}$/.test(value))return null;
+ const d=new Date(value+'T00:00:00Z');return Number.isFinite(d.getTime())&&d.toISOString().slice(0,10)===value?value:null;
+}
+function withPollingDates(rows,office,year,snapshot=null){
+ const elections=new Map((snapshot?.elections||[]).filter(e=>e.office===office).map(e=>[e.election_id,e]));
+ const contests=new Map((snapshot?.contests||[]).filter(c=>elections.has(c.election_id)).map(c=>[c.contest_id,c]));
+ // Never substitute a different county's polling date in a multi-date local cycle.
+ const singleDay=regularPollingDates[office]?.[year]||null;
+ return rows.map(r=>{
+  const c=contests.get(r.contestId),e=c&&elections.get(c.election_id);
+  const date=validPollingDate(r.date)||validPollingDate(c?.election_date)||validPollingDate(e?.election_date)||(r.nature!=='by-election'?singleDay:null);
+  return {...r,date};
+ });
+}
+function candidateDateLabel(r){return validPollingDate(r.date)||(r.year?String(r.year)+' · 投票日期待核':'投票日期待核')}
 const stagePaths={'legislative|1989':'sources/history-expansion/legislative-1989-secondary-staging.json','provincial-council|1989':'sources/history-expansion/provincial-council-1989-secondary-staging.json'};
 function stagedRecords(raw,office,year){
  if(raw?.office!==office||raw.year!==year||!Array.isArray(raw.contests))throw Error('档案类别或年份不符');
  return raw.contests.flatMap(c=>{
   if(!Array.isArray(c.candidates))throw Error('候选人表缺失');
   const total=c.statistics?.valid_votes,ok=valid(total)&&total>0&&c.candidates.every(p=>valid(p.votes))&&c.candidates.reduce((n,p)=>n+p.votes,0)===total;
-  return c.candidates.filter(p=>text(p.name)).map(p=>({office,year,routeYear:year,ballot:c.electorate,county:c.county||'',district:c.district||c.county||'',name:p.name,party:p.party_as_listed||'',number:valid(p.number)?p.number:null,votes:valid(p.votes)?p.votes:null,share:ok?p.votes/total*100:null,elected:null,incumbent:null,gender:null,archiveOnly:true,listedParty:true,statistics:c.statistics||null,sourceStatus:'二手表列记录，未作正式裁定'+(ok?'':'；票数合计待核'),reportedElected:yesno(p.elected_as_listed??p.elected)}));
+  return c.candidates.filter(p=>text(p.name)).map(p=>({office,year,routeYear:year,date:validPollingDate(c.election_date||c.date||raw.date),ballot:c.electorate,county:c.county||'',district:c.district||c.county||'',name:p.name,party:p.party_as_listed||'',number:valid(p.number)?p.number:null,votes:valid(p.votes)?p.votes:null,share:ok?p.votes/total*100:null,elected:null,incumbent:null,gender:null,archiveOnly:true,listedParty:true,statistics:c.statistics||null,sourceStatus:'二手表列记录，未作正式裁定'+(ok?'':'；票数合计待核'),reportedElected:yesno(p.elected_as_listed??p.elected)}));
  });
 }
 // County election commission PDF text is a corroboration, not a reviewed page image.
@@ -127,10 +155,10 @@ function nationalCandidateRecords(local,nationalRows){
  return nationalRows.map(r=>{
   const matches=local.filter(p=>String(p.number)===String(r.number)&&p.name===r.name);
   const common=k=>matches.length&&matches.every(p=>p[k]===matches[0][k])?matches[0][k]??null:null;
-  return {...r,county:'',district:'所有县市汇总',reportingCounties:[...new Set(matches.map(p=>p.county).filter(Boolean))],incumbent:common('incumbent'),evidence:common('evidence'),evidenceMethod:common('evidenceMethod'),sourceStatus:'全区总票表；核验见完整度'};
+  return {...r,date:validPollingDate(r.date)||common('date'),county:'',district:'所有县市汇总',reportingCounties:[...new Set(matches.map(p=>p.county).filter(Boolean))],incumbent:common('incumbent'),evidence:common('evidence'),evidenceMethod:common('evidenceMethod'),sourceStatus:'全区总票表；核验见完整度'};
  });
 }
-async function records(office,year){
+async function undatedRecords(office,year){
  if(office==='council'&&[1989,1990].includes(year)||office==='township'&&year===1990)return (await root.HistoryEarlyLocalArchive.load(office,year)).filter(p=>!p.nameUnclear);
  if(office==='national-assembly'&&year===1991)return load1991();
  if(office==='provincial-council'&&year===1989)return root.HistoryEarlySeatMap.loadProvincial();
@@ -138,7 +166,7 @@ async function records(office,year){
  const source=stagePaths[office+'|'+year];if(source){const res=await root.fetch(source,{cache:'no-cache'});if(!res.ok)throw Error('历史档案读取失败');const rows=stagedRecords(await res.json(),office,year);if(office==='legislative'&&year===1989){const p=await root.fetch('sources/history-expansion/legislative-1989-yilan-official-text.json',{cache:'no-cache'});if(!p.ok)throw Error('宜兰民代文字档案读取失败');return annotateLegislative1989(rows,await p.json())}return rows}
  const s=await snapshot(office,year),core=root.HistoryObservationCore;
  let rows=core.candidateRecords(s,office);
- if(office==='president')return nationalCandidateRecords(rows,root.HistoryDiscovery.presidentSearchRecords(s));
+ if(office==='president')return withPollingDates(nationalCandidateRecords(withPollingDates(rows,office,year,s),root.HistoryDiscovery.presidentSearchRecords(s)),office,year,s);
  if(office==='governor')rows=rows.map(r=>({...r,county:'',district:'台湾省',sourceStatus:'全省法定选区'}));
  if(office==='provincial-council'||office==='national-assembly')rows=rows.map(r=>({...r,archiveOnly:r.ballot!=='regional',sourceStatus:'已收录结果；独立来源核验见完整度'}));
  if(office==='national-assembly')rows.push(...assemblyLists(s));
@@ -146,8 +174,9 @@ async function records(office,year){
   rows=rows.map(r=>['plains','mountain'].includes(r.ballot)?{...r,national:true,county:'',district:'所有县市汇总',reportingCounties:[...new Set((s.rows||[]).filter(p=>p.level==='county'&&p.electorate===r.ballot&&String(p.number)===String(r.number)&&p.name===r.name).map(p=>p.county).filter(Boolean))]}:r);
   rows.push(...core.listCandidateRecords(root.HistoryLegislativeParty.build(year,s),root.HistoryLegislativeParty.nominationCount(year)));
  }
- return rows;
+ return withPollingDates(rows,office,year,s);
 }
-const api={years,nationalCandidateRecords,stagedRecords,annotateLegislative1989,assemblyLists,assemble1991,annotateAssembly1991,load1991,records,offices:catalog.offices};
+async function records(office,year){return withPollingDates(await undatedRecords(office,year),office,year)}
+const api={years,withPollingDates,validPollingDate,candidateDateLabel,nationalCandidateRecords,stagedRecords,annotateLegislative1989,assemblyLists,assemble1991,annotateAssembly1991,load1991,records,offices:catalog.offices};
 if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.HistoryCandidateArchive=api;
 })(typeof globalThis!=='undefined'?globalThis:this);
