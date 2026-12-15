@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 2,
+  "batchId": "pr634-miaoli-notice-only",
+  "baseSha": "472d60f9f0ee0511d0cc67e45836276f3a650d93",
+  "owner": "eggroll",
+  "tasks": [
+    {
+      "queue": "by-election",
+      "taskId": "by:township:2020-03-21:苗栗县:南庄鄉#primary-source",
+      "scope": "鄉長補選選舉及候選人登記公告，不含當選或開票原件",
+      "state": "researching"
+    },
+    {
+      "queue": "by-election",
+      "taskId": "by:township:2020-05-16:苗栗县:銅鑼鄉#primary-source",
+      "scope": "鄉長補選選舉及候選人登記公告，不含當選或開票原件",
+      "state": "researching"
+    }
+  ],
+  "files": [
+    {
+      "path": "n.pdf",
+      "role": "raw",
+      "sha256": "c452f336e457553fc1aedb5b579583bec0a1b6f6dc8dcfe96165d968a22a2f15"
+    },
+    {
+      "path": "nd.pdf",
+      "role": "raw",
+      "sha256": "695636a32d569d30a9477a44cbb27c9c5a724b79c653e91a9f1369ee169e8ede"
+    },
+    {
+      "path": "t.pdf",
+      "role": "raw",
+      "sha256": "71a341ab778c8d37f6e0c2a74e735e5ac06bbbffbe74c46b4351b0b818ec9df4"
+    },
+    {
+      "path": "td.pdf",
+      "role": "raw",
+      "sha256": "dff9c854e8e155c2b19edc8cccd19370e104b6fb31409cb05979d58b1c90d832"
+    },
+    {
+      "path": "evidence.json",
+      "role": "evidence",
+      "sha256": "1378b7310288ddd72daafc6fbeca2ea61601719b74b36493dce29ace06cc2edd"
+    },
+    {
+      "path": "notice-intake-preview.json",
+      "role": "candidate",
+      "sha256": "548df603adb892bf689044bcd0d938c0fd7b788871a15335d7cc09862885afc0"
+    },
+    {
+      "path": "snapshot-conflicts.json",
+      "role": "reconciliation",
+      "sha256": "fd9ed039d39b83ce59f29d06e2836667272a354e85276b06a95bca11604b7690"
+    },
+    {
+      "path": "verify.py",
+      "role": "replay",
+      "sha256": "7e25aca9ce8ff46c8635dcb6e438109707bd737703b0f24d6e603263f60d841b"
+    },
+    {
+      "path": "preview-notice-only.py",
+      "role": "replay",
+      "sha256": "b2f2df8d1ee855ff81e1dab4998d05774914b16c84b592c71063d22cc4f58601"
+    },
+    {
+      "path": "NOTICE-INTAKE-HANDOFF.md",
+      "role": "remaining",
+      "sha256": "319ab05bdbb10b376bc07e7805e2afd105479fefd2a177015296c4d7d3d0759f"
+    },
+    {
+      "path": "signed-notice-controls.json",
+      "role": "structured",
+      "sha256": "9a8de64cadb0328790ffb1a4a4c0693b1609dcd07855672346f33aefd3ee9bf8"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "苗縣選一字第1093150021號",
+      "url": "https://web.cec.gov.tw/api/file/874a2f24-0d4a-4819-bb39-29c61f48507c.pdf#page=1",
+      "locator": "已用印PDF物理第1頁，發文資訊／公告事項",
+      "rawPath": "n.pdf",
+      "primary": {
+        "nccu": "unchecked",
+        "taiwanvotes": "unchecked",
+        "cec": "record"
+      }
+    },
+    {
+      "id": "苗縣選一字第1093150022號",
+      "url": "https://web.cec.gov.tw/api/file/523bbc7e-bed9-428e-aed1-9957c53d4504.pdf#page=1",
+      "locator": "已用印PDF物理第1頁，發文資訊／公告事項",
+      "rawPath": "nd.pdf",
+      "primary": {
+        "nccu": "unchecked",
+        "taiwanvotes": "unchecked",
+        "cec": "record"
+      }
+    },
+    {
+      "id": "苗縣選一字第1093150078號",
+      "url": "https://web.cec.gov.tw/api/file/c690e03a-11e8-4339-afed-46ceff39f69b.pdf#page=1",
+      "locator": "已用印PDF物理第1頁，發文資訊／公告事項",
+      "rawPath": "t.pdf",
+      "primary": {
+        "nccu": "unchecked",
+        "taiwanvotes": "unchecked",
+        "cec": "record"
+      }
+    },
+    {
+      "id": "苗縣選一字第1093150079號",
+      "url": "https://web.cec.gov.tw/api/file/36f3a4c8-05ed-4ad6-a65d-a29ab1d2e419.pdf#page=1",
+      "locator": "已用印PDF物理第1頁，發文資訊／公告事項",
+      "rawPath": "td.pdf",
+      "primary": {
+        "nccu": "unchecked",
+        "taiwanvotes": "unchecked",
+        "cec": "record"
+      }
+    }
+  ],
+  "checks": [
+    {
+      "id": "by:township:2020-03-21:苗栗县:南庄鄉",
+      "kind": "turnout",
+      "electorate": 8305,
+      "cast": 4380,
+      "valid": 4339,
+      "invalid": 41
+    },
+    {
+      "id": "by:township:2020-05-16:苗栗县:銅鑼鄉",
+      "kind": "turnout",
+      "electorate": 14756,
+      "cast": 7679,
+      "valid": 7607,
+      "invalid": 72
+    }
+  ],
+  "candidates": [],
+  "remaining": [
+    "無獨立用印當選公告及完整投開票原表",
+    "銅鑼第3號性別未核，不升證推薦",
+    "兩鏡像只讀預覽等待主Chat正式處理，不使用舊快照全量覆蓋"
+  ]
+}

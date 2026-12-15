@@ -82,6 +82,13 @@ for(const x of changes){assert.equal(fs.readFileSync(x.c.path,'utf8'),x.expected
 NODE
   git add assets/history-2022.json assets/history-council-districts-2022.json
 fi
+# Apply PR634 only in its explicitly reviewed release; PR338 metadata is already staged by exact blob.
+if python3 -c 'import json,os,sys; r=json.load(open("reports/release-preparation-request.json")); sys.exit(0 if r.get("applyPr634MiaoliNotices") is True and r.get("release")==os.environ.get("GITHUB_REF_NAME") else 1)'; then
+  python3 scripts/apply_pr634_miaoli_notices.py --write
+  python3 scripts/apply_pr634_miaoli_notices.py
+  node --test tests/history-by-election-2006-chiayi-precinct-evidence.test.cjs
+  git add assets/history-by-elections.json sources/history-by-election-gazette-returns.json
+fi
 node scripts/audit_data_completeness.cjs
 python3 - "$before" <<'PY'
 import json,pathlib,sys

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "base": "a595bef511efc4975388b47ab079b7719e4563f0",
+  "reviewHead": "253ae2cd6cac81c34dda2bb4b7e6f59f40b2d82d",
+  "researchPR": 338,
+  "kind": "precinct-evidence-only",
+  "status": "candidate-not-published",
+  "mirrorBlobs": {
+    "runtime": "b476241ff7f0c686f5f2fe740d0c8ebb466fdaea",
+    "source": "f946c4fafe2864539ba28c0b013662813a397fa5"
+  },
+  "review": "Main Chat connector rechecked all 189 sequential rows, four integer accounting equations per row, two candidate totals and four turnout fields at east/west/city; old values untouched, source and runtime attach identical metadata only.",
+  "independentReceipt": "https://github.com/AlexWei2048/taiwan-map-painter/issues/901#issuecomment-7721560467",
+  "scope": {
+    "precincts": 189,
+    "voteCells": 378,
+    "turnoutCells": 756,
+    "villageMappings": 0,
+    "accurateBoundaries": 0
+  },
+  "remaining": "Village mapping and boundary unresolved. Shoufeng excluded. Candidate not tested in repository or released."
+}

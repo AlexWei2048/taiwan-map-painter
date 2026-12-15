@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "status": "research-preview-not-production",
+  "contestId": "by:legislative:2006-03-11:嘉义市:all",
+  "nature": "by-election",
+  "electionDate": "2006-03-11",
+  "ballot": "regional",
+  "proposal": {
+    "key": "precinctReturnEvidence",
+    "expected": "missing-key-not-null",
+    "targets": [
+      "assets/history-by-elections.json",
+      "sources/history-by-election-gazette-returns.json"
+    ],
+    "value": {
+      "source": "https://web.cec.gov.tw/api/file/02bffdfa-fbb4-4392-b6dc-085049e6b9f7.pdf",
+      "sourceSha256": "0935d451420d602a149af059cee75772b74113b184657fe1547ab3b961ccfad6",
+      "precinctCount": 189,
+      "totals": {
+        "electorate": 195641,
+        "ballots": 83109,
+        "valid": 82720,
+        "invalid": 389,
+        "candidateVotes": [
+          39841,
+          42879
+        ]
+      },
+      "evidenceLevel": "official-text-total-checked-research-transcription-reconciled",
+      "evidenceReport": "sources/history-expansion/research/2006-chiayi-shoufeng-precincts/precinct-intake.json",
+      "researchPR": 338,
+      "review": "同届五页开票表重放189所；按东、西区及全市对账。原列里名仅保留原字，不建立村里映射；寿丰另案不含。"
+    }
+  },
+  "parentReconciliation": [
+    {
+      "area": "全市合計",
+      "stations": 189,
+      "totals": {
+        "votes1": 39841,
+        "votes2": 42879,
+        "valid": 82720,
+        "invalid": 389,
+        "ballots": 83109,
+        "issuedNotCast": 2,
+        "issued": 83111,
+        "unused": 112530,
+        "electorate": 195641
+      }
+    },
+    {
+      "area": "東區",
+      "stations": 90,
+      "totals": {
+        "votes1": 17782,
+        "votes2": 21753,
+        "valid": 39535,
+        "invalid": 186,
+        "ballots": 39721,
+        "issuedNotCast": 0,
+        "issued": 39721,
+        "unused": 53003,
+        "electorate": 92724
+      }
+    },
+    {
+      "area": "西區",
+      "stations": 99,
+      "totals": {
+        "votes1": 22059,
+        "votes2": 21126,
+        "valid": 43185,
+        "invalid": 203,
+        "ballots": 43388,
+        "issuedNotCast": 2,
+        "issued": 43390,
+        "unused": 59527,
+        "electorate": 102917
+      }
+    }
+  ],
+  "geometryOrVillageMappingProposed": false,
+  "shoufengIncluded": false
+}
