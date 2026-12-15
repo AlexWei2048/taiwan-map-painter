@@ -47,3 +47,11 @@
 ## 第四阶段：历史回执迁移第一批
 
 固定发布 #979 / `a1045b2e2fdfc67e080d4f26afc8848acc300b04`，核实 #189 三姓名及 #337 雾峰统计来源一逻辑字段（两个正式镜像），合计五处存储值。保留独立验收与线上回执、研究head及候选head、证据/生产/加载器/规则/范围审计指纹。两条皆为部分落实，closureApproved=false，剩余范围仍待审，不关闭。历史原样快照 `reports/pr-backlog/20261216-review-cache-migration-batch1.json` 与可更新缓存分离，防止未来增加回执破坏历史回归；当前main依赖变化时缓存仍须重新审核。候选CI回放固定发布树及实际发布凭证。此次迁移没有新增正式选举数据。
+
+## 第五阶段：受控结案执行器（默认只读）
+
+`python scripts/pr_close_batch.py --inventory /tmp/inventory.json --current-live-run <当前main真实线上核验run> --journal /安全持久目录/closure.jsonl --limit 20`
+
+仅从当前正式 main 读可信回执及 `config/pr-closure-policy.json`，重新生成结案预检并重查真实发布凭证；不信任外部计划或研究分支回执。默认 dry-run。只有正式 main 的 applyEnabled 为 true 且显式 --apply，才可调用 GitHub close API。目前 applyEnabled=false；任何 PR 测试、workflow_run 均不得写入。仅同仓 research/*、明确全部数据范围已落实、closureApproved=true 的 PR 可处理；部分成果、研究归档及替代关系不在该写入范围。逐个检查 GitHub 真实 branch lock、enforce_admins、禁强推/删除/分叉同步及精确 ref；协作评论或普通本地锁不能代替服务端冻结。锁配置由独立、唯一主 Chat 发布协调管理；执行器不自动创建、解除或覆盖既有分支规则，更不修改 main 保护。
+
+关闭前再次核实 main、PR head、冻结，持久化 attempt_started 并 fsync；关闭后再次读取状态、head 和冻结。API 超时/失联/漂移停止该批、保存 uncertain；以同一 journal 重启时先重新核验未决项，已关闭且原意图匹配只记 reconciled_closed，不重复关闭；其他人关闭记 already_closed_unattributed。不自动重开、不删除分支、不宣称数据新增。main 或审核依赖变化后未决项须重新裁定，不能静默重放。单批最多50，默认20；文件 flock 仅保护同一主机上的 journal，跨主机必须由唯一主 Chat 调度/共享执行互斥保证，并持久保存 journal。现有正式发布调度不能与写入结案窗口并行。GitHub REST close 本身没有 expected-head CAS；即使锁生效，也需确认管理员不会并发改变保护/主库，故必须完成真实冻结及共享互斥演练后才打开写入开关。访问保护 API 需要具备相应权限，读取失败不绕过。测试通过不等于已在真实 PR 验证写入或冻结。任何运行均不计选举数据增量。
