@@ -1,25 +1,25 @@
 {
   "schemaVersion": 1,
-  "release": "release/20261215-yunlin-assembly-wufong",
-  "base": "e5075ea29c4636b4f74dba2bddf9b41c517a038c",
+  "release": "release/20261216-indigenous-intake-lifecycle",
+  "base": "a1045b2e2fdfc67e080d4f26afc8848acc300b04",
   "applyTainanGenderCorrection": false,
   "applyCouncilZeroQuotaGroups": false,
   "applyPr157TaoyuanQuota": false,
   "applyPr634MiaoliNotices": false,
   "acceptedCandidates": [
     {
-      "commit": "eb9fce33bdcaceda437a9b89969a4accf940f0be",
-      "scope": "#189 three names and #337 one turnout source, fixed independently replayed candidates and lifecycle metadata; prior generated reports not copied"
+      "commit": "26d1287a2658ac0e1f391d866c6a9b986bbf53a0",
+      "scope": "#873/#777 independently replayed CEC original station archives; 11 districts, 4368 station-ballot records, 11884 vote cells, 17472 statistics, no village assignments; 30/30 targeted tests run 49583425182"
     },
     {
-      "commit": "789ce869c4d5b7dcc2f01eeba9a9d048394b3fe1",
-      "scope": "#698-701 Yunlin regional station archives, 11270 vote cells, 1914 records, 7656 statistics, three exact candidate SHA256 match"
+      "commit": "1288260e84a31745d3ccf00bcdd4f49b8013f7ad",
+      "scope": "#980 read-only PR lifecycle inventory and incremental review infrastructure; scoped CI 49583144365 success; no PR mutation or scheduling authority"
     }
   ],
   "remaining": [
     "regenerate all independent reports and derived caches, scoped and full CI",
-    "exclude council 7/8 special ballots, no new village mapping or boundary",
-    "source families NCCU/TaiwanVotes same-grain unchecked",
+    "preserve original 228 cross-village station scopes; no new village mapping/boundaries",
+    "NCCU/TaiwanVotes same-grain unchecked",
     "verify Pages before claiming live"
   ]
 }
