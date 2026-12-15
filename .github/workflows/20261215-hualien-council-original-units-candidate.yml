@@ -1,0 +1,12 @@
+name: 2014 Hualien council original reporting unit isolated check
+on:
+  push:
+    branches: ['chat/20261215-hualien2014-council-original-units']
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/check_2014_hualien_council_original_unit_candidate.py
