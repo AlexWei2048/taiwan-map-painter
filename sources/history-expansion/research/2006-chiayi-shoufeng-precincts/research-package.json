@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "batchId": "pr338-chiayi-2006-precinct-intake",
-  "baseSha": "91fa2cd7102d66abe245eeebdd306761d2ed6e15",
+  "baseSha": "fb08f3b19e4d56c6f663a6151c092153515e6b2d",
   "owner": "eggroll",
   "tasks": [
     {
@@ -71,6 +71,21 @@
       "path": "precinct-intake-remaining.md",
       "role": "remaining",
       "sha256": "3299b864b7296aa98c870a5979f5cac7965493b7f91d2b5f3d40e412ce72d63f"
+    },
+    {
+      "path": "preview-chiayi-precinct-return.py",
+      "role": "replay",
+      "sha256": "bc812fcf9beb317fdd60d84824c480cea3a04de97da0bc6f305171b4473bf5ba"
+    },
+    {
+      "path": "chiayi-precinct-attach-proposal.json",
+      "role": "candidate",
+      "sha256": "604ac5948698f6f6aa833e383f207196176c097a4d50a75436cf0c64b7f11f69"
+    },
+    {
+      "path": "chiayi-precinct-loader-receipt.md",
+      "role": "remaining",
+      "sha256": "c30ecbd04623999715f0cca4d2949a53ee371ac961d9b469536d42687d702069"
     }
   ],
   "evidence": [
