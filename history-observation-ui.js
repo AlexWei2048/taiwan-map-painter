@@ -633,8 +633,8 @@ async function crossOverview(s,c,side){
     const dates=[...new Set((native?[native]:usable).flatMap(p=>p.dates.split('；')).filter(Boolean))].sort().join('；');
     const meta=[label(y,c.office),catalog.offices[c.office],'定期选举',ballot,region,expected.join('、'),dates,note||'已收录资料'];
     if(!special&&!missing.length){
-     const universe=[...new Set(C.overviewCounties.flatMap(x=>C.overviewHistoricalCounties(x,y)))],included=expected.filter(x=>!notHeld.includes(x)),excluded=universe.filter(x=>!included.includes(x));
-     if(included.length&&included.every(x=>universe.includes(x)))scopeLabels.set(JSON.stringify(meta),excluded.length===0?'所有县市':included.length>excluded.length?'除'+excluded.join('、')+'外所有县市':included.join('、'));
+     const universe=[...new Set(C.overviewCounties.flatMap(x=>C.overviewHistoricalCounties(x,y)))],included=expected.filter(x=>!notHeld.includes(x));
+     if(included.length&&included.every(x=>universe.includes(x)))scopeLabels.set(JSON.stringify(meta),C.overviewScopeLabel(included,universe));
     }
     rows.push([...meta,...crossMetrics(metrics)]);
     for(const {name,part} of parts){const m=part?.m||{},dm=[...meta.slice(0,5),name,part?.dates||'',part?.note||'资料缺失或范围待核实'];details.push([...dm,'县市合计',...crossMetrics(m)])}
