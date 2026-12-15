@@ -1,0 +1,22 @@
+name: Changhua executive precinct independent replay
+on:
+  push:
+    branches:
+      - chat/20261215-changhua-executive-replay
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Independent archive HTML replay and formal cross-check
+        run: python3 scripts/replay_changhua_executive_precinct.py "$RUNNER_TEMP/changhua-candidate"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: changhua-executive-verified-candidate
+          path: ${{ runner.temp }}/changhua-candidate
+          if-no-files-found: error
