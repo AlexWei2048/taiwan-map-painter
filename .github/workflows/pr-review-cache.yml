@@ -7,6 +7,9 @@ on:
       - 'scripts/test_pr_review_cache.py'
       - 'scripts/pr_release_proof.py'
       - 'scripts/test_pr_release_proof.py'
+      - 'scripts/pr_close_batch.py'
+      - 'scripts/test_pr_close_batch.py'
+      - 'config/pr-closure-policy.json'
       - 'reports/pr-backlog/review-cache-v1.json'
       - 'reports/pr-backlog/20261216-review-cache-migration-batch1.json'
       - '.github/workflows/pr-review-cache.yml'
@@ -36,6 +39,8 @@ jobs:
       - run: |
           python scripts/test_pr_review_cache.py -v
           python scripts/test_pr_release_proof.py -v
+          python scripts/test_pr_close_batch.py -v
+          python -c "import json; assert json.load(open('config/pr-closure-policy.json'))['applyEnabled'] is False"
 
       - name: Replay historical release proof against GitHub API
         if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
