@@ -1,25 +1,24 @@
 {
   "schemaVersion": 1,
-  "release": "release/20261216-indigenous-intake-lifecycle",
-  "base": "a1045b2e2fdfc67e080d4f26afc8848acc300b04",
+  "release": "release/20261216-printed-supplement-cache",
+  "base": "48e10aaff908aae708ac0407ecc4c5e669e784fc",
   "applyTainanGenderCorrection": false,
   "applyCouncilZeroQuotaGroups": false,
   "applyPr157TaoyuanQuota": false,
   "applyPr634MiaoliNotices": false,
   "acceptedCandidates": [
     {
-      "commit": "26d1287a2658ac0e1f391d866c6a9b986bbf53a0",
-      "scope": "#873/#777 independently replayed CEC original station archives; 11 districts, 4368 station-ballot records, 11884 vote cells, 17472 statistics, no village assignments; 30/30 targeted tests run 49583425182"
+      "commit": "c04bca55ae36c43f6baed2c4c6f38df700f3dd3c",
+      "scope": "101 original printed reporting units, 404 statistics fields, 154 control station-ballots; official ZIP independently replayed across 2552 rows; 92 printed zero groups and 9 separate original-vs-partial scopes; no new votes, village mapping or boundaries. Replay 49598252047, stage 49599152892 17/17, village audit 0 errors."
     },
     {
-      "commit": "1288260e84a31745d3ccf00bcdd4f49b8013f7ad",
-      "scope": "#980 read-only PR lifecycle inventory and incremental review infrastructure; scoped CI 49583144365 success; no PR mutation or scheduling authority"
+      "commit": "4182705c0bed8fccc8e6927dad65d25f00539f22",
+      "scope": "Four partial review receipts; all remaining scopes retained and closureApproved=false; stage run 49599152892 verified fixed-baseline cache. Runtime fingerprints of #873/#777 revalidated against scoped changes and passing existing-station tests."
     }
   ],
   "remaining": [
-    "regenerate all independent reports and derived caches, scoped and full CI",
-    "preserve original 228 cross-village station scopes; no new village mapping/boundaries",
-    "NCCU/TaiwanVotes same-grain unchecked",
-    "verify Pages before claiming live"
+    "regenerate all independent reports and derived caches; full release CI and live verification",
+    "Preserve historical reporting proof files, use combined derived download without counting duplicates",
+    "No automatic research closure, no new legal village mapping or boundaries"
   ]
 }

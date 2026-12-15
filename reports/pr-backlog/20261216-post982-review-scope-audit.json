@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "baselineMain": "48e10aaff908aae708ac0407ecc4c5e669e784fc",
+  "release": {
+    "releasePR": 982,
+    "releaseHead": "eb506c0b62db194dd3967c97b04aff6ad5b5983e",
+    "mergeSha": "48e10aaff908aae708ac0407ecc4c5e669e784fc",
+    "regressionRun": 49590576676,
+    "visualRun": 49590576880,
+    "pagesRun": 49592799629,
+    "verifyLiveRun": 49592801941,
+    "verifiedPublicFiles": "22/22",
+    "browserErrors": 0
+  },
+  "actualAutomation": {
+    "inventory": {
+      "run": 49592801902,
+      "artifact": 16905238138,
+      "total": 981,
+      "open": 221,
+      "merged": 394,
+      "closedUnmerged": 366,
+      "missing": 0
+    },
+    "cache": {
+      "run": 49592985628,
+      "artifact": 16903739639,
+      "reuse": 0,
+      "needsReview": 981,
+      "closurePreflight": 0
+    },
+    "closureRehearsal": {
+      "run": 49593230389,
+      "artifact": 16904643806,
+      "eligible": 0,
+      "mode": "dry-run"
+    }
+  },
+  "candidateClosures": [
+    {
+      "pr": 980,
+      "head": "1288260e84a31745d3ccf00bcdd4f49b8013f7ad",
+      "filesSame": 4,
+      "receipt": 7742482280
+    },
+    {
+      "pr": 981,
+      "head": "75930f7d233555bbb2bceb23ec6c20eabf9d7b78",
+      "filesSame": 12,
+      "receipt": 7742486126
+    }
+  ],
+  "revalidatedPartial": [
+    {
+      "pr": 189,
+      "head": "b98b0bcba0ab49fee3e0d1b8e8b548106ee0a543",
+      "logicalFields": 3,
+      "reason": "Previous approved receipt dependencies unchanged except village documentation append unrelated to this 1996 name scope; required cache script now present at expected blob. Prior original review/release retained."
+    },
+    {
+      "pr": 337,
+      "head": "6bac1f8a391314f7e961d2b8d6d94eb32764b993",
+      "logicalFields": 1,
+      "mirrors": 2,
+      "reason": "Same rule-document append, no relevant production/evidence/runtime/audit dependency changed."
+    }
+  ],
+  "newPartial": [
+    {
+      "pr": 873,
+      "head": "284f0e4dad8af4afcd24830d82387af3abb6393e",
+      "rows": 4019,
+      "voteCells": 10139,
+      "statisticsFields": 16076,
+      "compositeRows": 225,
+      "reviewReceipt": 7741269939
+    },
+    {
+      "pr": 777,
+      "head": "6afd299f2729b83686d532fa6356cc22db15bd2c",
+      "rows": 349,
+      "voteCells": 1745,
+      "statisticsFields": 1396,
+      "compositeRows": 3,
+      "reviewReceipt": 7741271286
+    }
+  ],
+  "independentOriginalReplay": 49582010278,
+  "formalCandidateTests": 49583425182,
+  "manifest": "assets/village-precincts/2026-council-indigenous-11-district-intake.json",
+  "scope": "Post-release cache candidate only, four partial scopes, no whole research PR closure. No new election data in this candidate; #982 increment already published. Preserve unresolved original printed scopes, three-source checks, mapping and boundaries. Do not infer legal mapping from station data."
+}
