@@ -1,29 +1,29 @@
 {
   "schemaVersion": 1,
-  "release": "release/20261215-hsinchu1989-mountain-nomination",
-  "base": "05dd6d44d3366d6b9b81def6955eb3e045bd5e37",
+  "release": "release/20261215-assembly1991-lifecycle",
+  "base": "b6f85a200602748bc543e336b237ea15d20b8684",
   "applyTainanGenderCorrection": false,
   "applyCouncilZeroQuotaGroups": false,
   "applyPr157TaoyuanQuota": false,
   "applyPr634MiaoliNotices": false,
   "acceptedCandidates": [
     {
-      "commit": "9ba9c4f3fa474c9431ead9aa5986ab8cd370c935",
-      "stageRun": 49528338095,
-      "scope": "#96 6 county-level mountain ballot cells; #176 one nomination field; preserve upper level, existing 4 statistics, town returns and seats; prior independent review receipts in candidate reports",
-      "sourceReplayRun": 49525495068,
-      "sourceArtifact": 16870334103
+      "commit": "e8a0d584941c9d59c7bff1347bb60042fe2f897c",
+      "stageRun": 49534504218,
+      "scope": "#167 two name corrections, 12 exact source mirrors, runtime derived text checks, retain prior 1989 release",
+      "sourceReplayRuns": [
+        49525495068,
+        49527911271
+      ]
+    },
+    {
+      "commit": "a0365b0d2a9fb7f74fa7703939711fd50dc7060d",
+      "scope": "seven research PRs #396/#400/#403/#406/#409/#410/#411, 81 existing incumbent fields reviewed; evidence archive only, 22 files; no production field increment"
     }
   ],
   "remaining": [
-    "Historical boundary and other county data remain incomplete",
-    "NCCU/TaiwanVotes unchecked for #176; primary city original returns not independently recovered for #96",
-    "Other isolated candidates not included"
-  ],
-  "preparationRevision": 2,
-  "auditCorrection": {
-    "reason": "The first generated audit classified the new county metric as town_returns because of its label. Use explicit county_returns; denominator unknown and status unverified, not proven missing.",
-    "priorPreparationRun": 49533089873,
-    "expectedPreviousMisclassifiedRows": 25
-  }
+    "#972 independent UI candidate; browser expectations must be updated and tested before later release",
+    "#169 runtime elected fields require independent replay",
+    "NCCU/TaiwanVotes not checked for #167 two name corrections; other list original rows not upgraded"
+  ]
 }
