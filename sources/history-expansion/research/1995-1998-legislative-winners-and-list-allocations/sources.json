@@ -1,0 +1,260 @@
+{
+  "schemaVersion": 1,
+  "baseRevision": "6b3f50ae7d3f170e5cc379b958fac8f7e99eb9c3",
+  "office": "legislative",
+  "nature": "regular",
+  "taskIds": {
+    "1995": [
+      "db8b54841a5f0c285738c91b",
+      "f8a7294d3b02361ec9caca12"
+    ],
+    "1998": [
+      "71cf453767d035be5c5788dc",
+      "822e7c52c23152c704dd09c6"
+    ]
+  },
+  "sources": [
+    {
+      "file": "nccu95seats.pdf",
+      "pdfPages": [
+        1
+      ],
+      "url": "https://vote.nccu.edu.tw/cec/B1995006.PDF#page=1",
+      "issuer": "政大选研中心／资料来源中选会",
+      "sha256": "e2d2706674cffee8c1f327b6710ba4521456deef412d9b1f0d0e889067de4ce2",
+      "sourceKind": "official-data-derived-aggregate"
+    },
+    {
+      "file": "nccu98seats.pdf",
+      "pdfPages": [
+        1
+      ],
+      "url": "https://vote.nccu.edu.tw/cec/B1998006.PDF#page=1",
+      "issuer": "政大选研中心／资料来源中选会",
+      "sha256": "3dd6892faf8cce3fdf385a70ad30287ee1a1b21fe1338ebc5c4df98ffee4206d",
+      "sourceKind": "official-data-derived-aggregate"
+    },
+    {
+      "file": "tp95winners.pdf",
+      "pdfPages": [
+        1,
+        2
+      ],
+      "printedPages": [
+        348,
+        349
+      ],
+      "url": "https://web.cec.gov.tw/api/file/84213ee6-ef3a-49bd-bb88-c1c61e5a5013.pdf",
+      "issuer": "新北市选委会所藏原台北县档案",
+      "sha256": "3b441f1ba850a69c19085fc34383ff9498e87dc458f00429b47881ee3a7f4e21",
+      "sourceKind": "county-archived-winners-roster"
+    },
+    {
+      "file": "tp98winners.pdf",
+      "pdfPages": [
+        1
+      ],
+      "printedPages": [
+        301
+      ],
+      "url": "https://web.cec.gov.tw/api/file/3f166b9b-327f-4d28-a285-ddb7c7e3eabb.pdf",
+      "issuer": "原台北县选委会编造",
+      "sha256": "9419bdb6360b81e1f5ec8ecaadde30e1b69b28d7c3e1bdcec79346343d167200",
+      "sourceKind": "county-compiled-winners-roster"
+    },
+    {
+      "file": "nccu95regional.html",
+      "url": "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=J9AA%3DI8888888888iii%28%28",
+      "issuer": "政大选研中心",
+      "sha256": "81a8f2526c54bf8f2dc677c1218ef42f11af1e6c03ead66917367e5ac8b6dcea",
+      "sourceKind": "same-election-candidate-return"
+    }
+  ],
+  "allocations": [
+    {
+      "year": 1995,
+      "atLarge": {
+        "中国国民党": [
+          28,
+          15
+        ],
+        "民主进步党": [
+          18,
+          11
+        ],
+        "新党": [
+          8,
+          4
+        ],
+        "中国台湾原住民党": [
+          0,
+          0
+        ],
+        "全国民主非政党联盟": [
+          0,
+          0
+        ],
+        "劳动党": [
+          0,
+          0
+        ],
+        "公民党": [
+          0,
+          0
+        ],
+        "无党籍及其他": [
+          0,
+          0
+        ]
+      },
+      "overseas": {
+        "中国国民党": [
+          6,
+          3
+        ],
+        "民主进步党": [
+          4,
+          2
+        ],
+        "新党": [
+          1,
+          1
+        ],
+        "中国台湾原住民党": [
+          0,
+          0
+        ],
+        "全国民主非政党联盟": [
+          0,
+          0
+        ],
+        "劳动党": [
+          0,
+          0
+        ],
+        "公民党": [
+          0,
+          0
+        ],
+        "无党籍及其他": [
+          0,
+          0
+        ]
+      },
+      "seatSource": "https://vote.nccu.edu.tw/cec/B1995006.PDF#page=1",
+      "cells": [
+        "printed_candidate_count",
+        "printed_elected_seats"
+      ]
+    },
+    {
+      "year": 1998,
+      "atLarge": {
+        "中国国民党": [
+          38,
+          23
+        ],
+        "民主进步党": [
+          29,
+          15
+        ],
+        "新党": [
+          13,
+          3
+        ],
+        "建国党": [
+          3,
+          0
+        ],
+        "中国台湾原住民党": [
+          0,
+          0
+        ],
+        "全国民主非政党联盟": [
+          0,
+          0
+        ],
+        "民主联盟": [
+          4,
+          0
+        ],
+        "新国家连线": [
+          0,
+          0
+        ],
+        "无党籍及其他": [
+          0,
+          0
+        ]
+      },
+      "overseas": {
+        "中国国民党": [
+          8,
+          4
+        ],
+        "民主进步党": [
+          4,
+          3
+        ],
+        "新党": [
+          2,
+          1
+        ],
+        "建国党": [
+          0,
+          0
+        ],
+        "中国台湾原住民党": [
+          0,
+          0
+        ],
+        "全国民主非政党联盟": [
+          0,
+          0
+        ],
+        "民主联盟": [
+          0,
+          0
+        ],
+        "新国家连线": [
+          0,
+          0
+        ],
+        "无党籍及其他": [
+          0,
+          0
+        ]
+      },
+      "seatSource": "https://vote.nccu.edu.tw/cec/B1998006.PDF#page=1",
+      "cells": [
+        "printed_candidate_count",
+        "printed_elected_seats"
+      ]
+    }
+  ],
+  "knownConflict": {
+    "year": 1995,
+    "party": "民主进步党",
+    "category": "atLarge",
+    "nccuCandidateCount": 18,
+    "siteRosterCount": 19,
+    "reason": "政大表仅刊总数，不给逐人剔除依据；现库中的19人不因此删减。",
+    "recommendedStatus": "unresolved_count_definition_or_source_difference"
+  },
+  "limitations": [
+    "政大两份席次表支持政党层人数及席次，不等于个别当选人、提名顺序或初次第81241号全国公告。",
+    "县档只有已当选者，无原印号次；序号来自站内逐人记录加名字及票数匹配，不倒填为原文。",
+    "1998县档第301页与#351第298–300页大致同一编印谱系，正式结果册互校而非另一独立机构。"
+  ],
+  "nameResolution": {
+    "ballotNumber": 46,
+    "year": 1995,
+    "county": "台北县",
+    "namePrintedInRoster": "鄭達時",
+    "nameInNccu": "鄭逢時",
+    "nameInProject": "郑逢时",
+    "votes": 46451,
+    "independentNameReference": "https://www.ly.gov.tw/Pages/List.aspx?nodeid=817",
+    "recommendation": "保留现行显示与原图异文；政大同届号次和票数吻合，立法院第3届名单直接支持逢。"
+  }
+}

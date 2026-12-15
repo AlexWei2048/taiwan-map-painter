@@ -1,0 +1,21 @@
+{
+  "researchDate": "2026-12-06",
+  "electionDate": "1998-01-24",
+  "county": "屏东县",
+  "office": "council",
+  "source": {
+    "landing": "https://web.cec.gov.tw/ptec/article/14995",
+    "pdf": "https://web.cec.gov.tw/api/file/a32b8600-c34a-4652-9ff0-54c3867fa13e.pdf",
+    "sha256": "b30d31febd12476cf290c9aaa6bb2d691f386073d7b5f61765a8d20d1382fdab",
+    "subtotalPages": {"1":[1,4,7,10,13,16],"2":[19,23,27,31],"3":[35,39,43,47],"4":[51,54,57],"5":[60,62],"6":[64,66]}
+  },
+  "taskIds": {
+    "source_verification": "11c27a07f53862a6398bd0de",
+    "geography_verification": "557d6b16f9272357594fe873",
+    "boundary_verification": "b603faef578b4b70c98f6792",
+    "reserved_seats": "bfbf257199846f48d3cf6793"
+  },
+  "related": "https://github.com/AlexWei2048/taiwan-map-painter/pull/261",
+  "scope": "第1至6区。第1区只有屏东市一个汇报辖区，区总数与市总数为同一组。第2、3、6区的汇报乡镇不是排他法定辖区或全乡选民。",
+  "remaining": ["仅为开票原表，4条姓名异文保留待核正式候选登记/公报","法定妇保","历史矢量边界","逐人性别、当选公告、推荐与现任未独立核"]
+}
