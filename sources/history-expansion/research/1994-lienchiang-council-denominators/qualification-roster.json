@@ -1,0 +1,139 @@
+{
+  "election_date": "1994-01-29",
+  "county": "連江縣",
+  "baseline_main": "d377e888d4d6cb6b98d3dbdf7aafa12d24e3c84f",
+  "task_ids": {
+    "council_independent_roster": "cdb5541ae256af5572b5a1a7",
+    "council_gender_still_missing": "2b03187ec5a592b34d2c467e",
+    "township_party_still_missing": "277ea5a4f31d3bcfd82f4ce5"
+  },
+  "sources": [
+    {
+      "id": "preliminary",
+      "type": "contemporaneous_press_report_of_county_election_authority",
+      "date": "1993-12-31",
+      "printed_page": 2,
+      "pdf_page": 61,
+      "url": "https://client.matsu.idv.tw/literature/matsunews/1993_12.pdf#page=61",
+      "sha256": "a3676ff6f3af219e72b51657480eee1327fae771656cab366ed1477d37b11139",
+      "new_to_research": true
+    },
+    {
+      "id": "final_count",
+      "type": "contemporaneous_press_report_of_provincial_election_authority",
+      "date": "1994-01-11",
+      "printed_page": 2,
+      "pdf_page": 21,
+      "url": "https://client.matsu.idv.tw/literature/matsunews/1994_01.pdf#page=21",
+      "sha256": "ee3fccdb484f7a6ad19b40112c11c2c8b42ea4344f086d6886afdd642cbc60f5",
+      "new_to_research": true,
+      "note": "仅提取正文明确写出的马祖两项小计；金马合计标题和正文口径不一致，不录。正文不逐名。"
+    },
+    {
+      "id": "draw",
+      "type": "contemporaneous_press_report_of_ballot_draw",
+      "date": "1994-01-16",
+      "printed_page": 2,
+      "pdf_page": 31,
+      "url": "https://client.matsu.idv.tw/literature/matsunews/1994_01.pdf#page=31",
+      "sha256": "ee3fccdb484f7a6ad19b40112c11c2c8b42ea4344f086d6886afdd642cbc60f5",
+      "new_to_research": false,
+      "note": "现有政党证据报告已引用；只用于县议员号次对账，不支持乡长号次。"
+    }
+  ],
+  "council": [
+    {
+      "district": 1,
+      "town": "南竿鄉",
+      "qualified_preliminary_order": [
+        "林貽祥",
+        "葉世福",
+        "陳瑄健",
+        "陳振清",
+        "李金梅",
+        "陳書建",
+        "曹以雄"
+      ],
+      "ballot_order": [
+        "李金梅",
+        "陳瑄健",
+        "林貽祥",
+        "陳振清",
+        "曹以雄",
+        "陳書建",
+        "葉世福"
+      ]
+    },
+    {
+      "district": 2,
+      "town": "北竿鄉",
+      "qualified_preliminary_order": [
+        "陳兆鎮",
+        "陳貴忠",
+        "陳功漢",
+        "陳鵬舉"
+      ],
+      "ballot_order": [
+        "陳鵬舉",
+        "陳貴忠",
+        "陳兆鎮",
+        "陳功漢"
+      ]
+    },
+    {
+      "district": 3,
+      "town": "莒光鄉",
+      "qualified_preliminary_order": [
+        "劉美官",
+        "陳寶官"
+      ],
+      "ballot_order": [
+        "陳寶官",
+        "劉美官"
+      ]
+    },
+    {
+      "district": 4,
+      "town": "東引鄉",
+      "qualified_preliminary_order": [
+        "陳杭輝",
+        "陳鳳儀"
+      ],
+      "ballot_order": [
+        "陳鳳儀",
+        "陳杭輝"
+      ]
+    }
+  ],
+  "township": [
+    {
+      "town": "南竿鄉",
+      "repo_town": "南竿乡",
+      "qualified_preliminary_name": "陳書禮",
+      "ballot_number_observed": null
+    },
+    {
+      "town": "北竿鄉",
+      "repo_town": "北竿乡",
+      "qualified_preliminary_name": "王詩乾",
+      "ballot_number_observed": null
+    },
+    {
+      "town": "莒光鄉",
+      "repo_town": "莒光乡",
+      "qualified_preliminary_name": "王大捷",
+      "ballot_number_observed": null
+    },
+    {
+      "town": "東引鄉",
+      "repo_town": "东引乡",
+      "qualified_preliminary_name": "林日福",
+      "ballot_number_observed": null
+    }
+  ],
+  "final_pass_counts": {
+    "county_council": 15,
+    "township_head": 4
+  },
+  "scope": "新增为初审名录和省选委会复审人数两份同期证据，无新增结果票数、性别、推荐政党或实投／无效票；不自动关闭独立完整票表核验任务，不调整核心完整度。"
+}

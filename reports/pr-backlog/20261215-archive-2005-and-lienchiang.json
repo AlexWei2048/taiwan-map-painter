@@ -1,0 +1,354 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-15",
+  "baseMain": "fb08f3b19e4d56c6f663a6151c092153515e6b2d",
+  "mode": "stop_new",
+  "kind": "archive-only",
+  "reviewer": "main-chat",
+  "independentReceipts": [
+    "https://github.com/AlexWei2048/taiwan-map-painter/issues/901#issuecomment-7721168092",
+    "https://github.com/AlexWei2048/taiwan-map-painter/issues/901#issuecomment-7721361723",
+    "https://github.com/AlexWei2048/taiwan-map-painter/issues/901#issuecomment-7721093331"
+  ],
+  "records": [
+    {
+      "pr": 134,
+      "head": "c543797ce1fc02faa6cf407b9cf54cb29bb30ca0",
+      "added": [
+        {
+          "path": "reports/research-handoffs/2005-assembly-official-gazette-registrations.md",
+          "blob": "de675c6b9517bd0c32f4d85f5315228ce7e8dff7"
+        },
+        {
+          "path": "sources/history-expansion/research/2005-assembly-official-gazette-registrations/miaoli-april29.tsv",
+          "blob": "33d65d1a54af9a4ce02a6fac3c78beac468dbdd3"
+        },
+        {
+          "path": "sources/history-expansion/research/2005-assembly-official-gazette-registrations/parse_county_minutes.py",
+          "blob": "1306b607f102e5f5fdc13a91e1797faeae48882c"
+        },
+        {
+          "path": "sources/history-expansion/research/2005-assembly-official-gazette-registrations/verify.py",
+          "blob": "789c7870eeb1be6b491ba39addc98ccc692eda39"
+        }
+      ],
+      "alreadyArchived": [
+        {
+          "path": "sources/history-expansion/research/2005-assembly-official-gazette-registrations/cec-final-verified-three-lists.tsv",
+          "blob": "be65e242983d60951976da0613d246500d849121"
+        }
+      ],
+      "scope": "2005正式名册与会前底稿分离，底稿仅历史证据"
+    },
+    {
+      "pr": 136,
+      "head": "ce1f742126a015e94e4fc14574bebb685e75e23a",
+      "added": [
+        {
+          "path": "reports/research-handoffs/2005-assembly-registration-and-certified-replacements.md",
+          "blob": "50877c71fe90e54863b5b88cf3c6f94d43a43a9b"
+        },
+        {
+          "path": "sources/history-expansion/research/2005-assembly-registration-and-certified-replacements/evidence.json",
+          "blob": "d9e48f46182584218e865679217f25e9e1ea9055"
+        },
+        {
+          "path": "sources/history-expansion/research/2005-assembly-registration-and-certified-replacements/verify.py",
+          "blob": "0f6390a4f92edaa4b9a450d139f39dad217e28b9"
+        }
+      ],
+      "alreadyArchived": [
+        {
+          "path": "sources/history-expansion/research/2005-assembly-registration-and-certified-replacements/cecbulletin-final-3-4-12.tsv",
+          "blob": "68c5caec70e4cd4de2220de783ca5b92d4870731"
+        }
+      ],
+      "scope": "2005正式登记名册/法定保障证据；不改现有名单或配额"
+    },
+    {
+      "pr": 138,
+      "head": "2cd26fe59aa82b553a0517e59cf3fdb5893a0e0f",
+      "added": [
+        {
+          "path": "reports/research-handoffs/2005-assembly-gazette-lists-1-2-9.md",
+          "blob": "47cfc20dc1727b789a4de266ecae9dacdfb07fae"
+        },
+        {
+          "path": "sources/history-expansion/research/2005-assembly-gazette-lists-1-2-9/evidence.json",
+          "blob": "bce342be2e19ee13b2b3f35022ef58023bc3069a"
+        },
+        {
+          "path": "sources/history-expansion/research/2005-assembly-gazette-lists-1-2-9/verify.py",
+          "blob": "9eb27525597df1f25e29c5b904a5717390a2b070"
+        }
+      ],
+      "alreadyArchived": [
+        {
+          "path": "sources/history-expansion/research/2005-assembly-gazette-lists-1-2-9/cecbulletin-final-1-2-9.tsv",
+          "blob": "4cdc1b8126949346ce12fd234c0257f2b1aa8b92"
+        }
+      ],
+      "scope": "2005正式登记名册/法定保障证据；不改现有名单或配额"
+    },
+    {
+      "pr": 140,
+      "head": "b84c230d4f965c9fa229e04a37b35c11d5047be5",
+      "added": [
+        {
+          "path": "reports/research-handoffs/2005-assembly-gazette-list-11.md",
+          "blob": "563f5484a2f615283c4b7066e9233dfaab4f0846"
+        },
+        {
+          "path": "sources/history-expansion/research/2005-assembly-gazette-list-11/evidence.json",
+          "blob": "b6a14f75c7074364faefbda897a7db5690eb19f4"
+        },
+        {
+          "path": "sources/history-expansion/research/2005-assembly-gazette-list-11/verify.py",
+          "blob": "491b1f0db5c2f05c5752031b7548db96c54489aa"
+        }
+      ],
+      "alreadyArchived": [
+        {
+          "path": "sources/history-expansion/research/2005-assembly-gazette-list-11/cec-final-11.tsv",
+          "blob": "554e5ea77da41ca5353c9e8943c5fd2ef03d1c12"
+        }
+      ],
+      "scope": "2005正式登记名册/法定保障证据；不改现有名单或配额"
+    },
+    {
+      "pr": 141,
+      "head": "dd659e7a06937db5b9e6f633c9c7be227d46356e",
+      "added": [
+        {
+          "path": "reports/research-handoffs/2005-assembly-gazette-list-8.md",
+          "blob": "c045898a2f8b2b82707c9ca840d71dd21b6055e2"
+        },
+        {
+          "path": "sources/history-expansion/research/2005-assembly-gazette-list-8/evidence.json",
+          "blob": "289074ff9d2438122bd4daeadaa45d043e349eee"
+        },
+        {
+          "path": "sources/history-expansion/research/2005-assembly-gazette-list-8/verify.py",
+          "blob": "1adc45d180704bb30cd8a601422732bb41d2f0f6"
+        }
+      ],
+      "alreadyArchived": [
+        {
+          "path": "sources/history-expansion/research/2005-assembly-gazette-list-8/cec-gazette-list8.tsv",
+          "blob": "19ce66d0b83c2251e133398e2ab45ad7e6c29dd9"
+        }
+      ],
+      "scope": "2005正式登记名册/法定保障证据；不改现有名单或配额"
+    },
+    {
+      "pr": 143,
+      "head": "6ef99432997954fc8f3326bd0f062c26f092fc23",
+      "added": [
+        {
+          "path": "reports/research-handoffs/2005-assembly-gazette-list-10.md",
+          "blob": "6834a8ce6e7779a82d44a2fc0f3412dcb4d0c681"
+        },
+        {
+          "path": "sources/history-expansion/research/2005-assembly-gazette-list-10/evidence.json",
+          "blob": "26e6ce161f8172f6fe4afa6064071f1814756e60"
+        },
+        {
+          "path": "sources/history-expansion/research/2005-assembly-gazette-list-10/verify.py",
+          "blob": "4a9faa255caff51deb38edbbbe7c877956bf92ae"
+        }
+      ],
+      "alreadyArchived": [
+        {
+          "path": "sources/history-expansion/research/2005-assembly-gazette-list-10/cec-gazette-list10.tsv",
+          "blob": "015c97cff74ae168f6eec51657dcada76391709a"
+        }
+      ],
+      "scope": "2005正式登记名册/法定保障证据；不改现有名单或配额"
+    },
+    {
+      "pr": 145,
+      "head": "ee91727324d2fba726a9639d80f5cde6e444ca77",
+      "added": [
+        {
+          "path": "reports/research-handoffs/2005-assembly-list-legal-quotas.md",
+          "blob": "b43876f8dd99636f3c4f8eacc34bf8d73279b35e"
+        },
+        {
+          "path": "sources/history-expansion/research/2005-assembly-list-legal-quotas/verify.py",
+          "blob": "97b855d7d15c0524f5986ffce1f276e289a6e4be"
+        }
+      ],
+      "alreadyArchived": [
+        {
+          "path": "sources/history-expansion/research/2005-assembly-list-legal-quotas/evidence.json",
+          "blob": "338c38cfbbfcbea4285c25cdcc2c2ca1beb43571"
+        },
+        {
+          "path": "sources/history-expansion/research/2005-assembly-list-legal-quotas/legal-list-quotas.tsv",
+          "blob": "51d8be6736a1f2724b080ff16cecce6cd5e13e3b"
+        }
+      ],
+      "scope": "2005正式登记名册/法定保障证据；不改现有名单或配额"
+    },
+    {
+      "pr": 146,
+      "head": "379b9fc9e7376837307cce5684bd4036ce095878",
+      "added": [
+        {
+          "path": "reports/research-handoffs/2005-assembly-kaohsiung-original-returns.md",
+          "blob": "3ede51e395e6acf1e40170b07749db785502cfc8"
+        },
+        {
+          "path": "sources/history-expansion/research/2005-assembly-kaohsiung-original-returns/evidence.json",
+          "blob": "3867f310a5d18f732c9c57a114d8682ebfd9d878"
+        },
+        {
+          "path": "sources/history-expansion/research/2005-assembly-kaohsiung-original-returns/kaohsiung-county.tsv",
+          "blob": "140cf7ed4257a9e726d0dda31c419f61aa85f54b"
+        },
+        {
+          "path": "sources/history-expansion/research/2005-assembly-kaohsiung-original-returns/verify.py",
+          "blob": "f30783884e195b1c910bab474670ba3440bfd502"
+        }
+      ],
+      "alreadyArchived": [],
+      "scope": "2005县乡名单票核验；金门/台北/苗栗分乡、基隆分区及边界缺口保留"
+    },
+    {
+      "pr": 147,
+      "head": "0766d2eb98afab1ac9d7fcde845cb6ccc3330d9f",
+      "added": [
+        {
+          "path": "reports/research-handoffs/2005-assembly-kinmen-taipei-crosscheck.md",
+          "blob": "de9c966ffaced4550b81a88cbd4a12863970092b"
+        },
+        {
+          "path": "sources/history-expansion/research/2005-assembly-kinmen-taipei-crosscheck/evidence.json",
+          "blob": "81d118f686e1b00d151f2aca7781ea45aa74ed52"
+        },
+        {
+          "path": "sources/history-expansion/research/2005-assembly-kinmen-taipei-crosscheck/kinmen-press.tsv",
+          "blob": "096ad68c82ffe6f1d36e48f272ec845f4e554301"
+        },
+        {
+          "path": "sources/history-expansion/research/2005-assembly-kinmen-taipei-crosscheck/taipei-county.tsv",
+          "blob": "43fe7aeab1f0d088774643dffd9d50fa2114c29e"
+        },
+        {
+          "path": "sources/history-expansion/research/2005-assembly-kinmen-taipei-crosscheck/verify.py",
+          "blob": "94c9a7ee57df46f4ad39f5dc227dd1ef9641c750"
+        }
+      ],
+      "alreadyArchived": [],
+      "scope": "2005金门名单票核验；县实投差1及乌坵、烈屿原件缺口保持"
+    },
+    {
+      "pr": 150,
+      "head": "ac6382cc1cb5d4de19b1e26f8d3d0291438423a5",
+      "added": [
+        {
+          "path": "reports/research-handoffs/2005-assembly-taipei-miaoli-certified-returns.md",
+          "blob": "b301cb509267a33555115bc1d0b0c3b8404d3f93"
+        },
+        {
+          "path": "sources/history-expansion/research/2005-assembly-taipei-miaoli-certified-returns/evidence.json",
+          "blob": "d28f031541cdbe03e63cf4f82bc238fc3ae5ffa4"
+        },
+        {
+          "path": "sources/history-expansion/research/2005-assembly-taipei-miaoli-certified-returns/list-votes.tsv",
+          "blob": "25bbf506c07450ca197293e601844e890b19cb1d"
+        },
+        {
+          "path": "sources/history-expansion/research/2005-assembly-taipei-miaoli-certified-returns/verify.py",
+          "blob": "fb3ce3d09137d316d139c1343bb2c157df05a357"
+        }
+      ],
+      "alreadyArchived": [],
+      "scope": "2005县乡名单票核验；金门/台北/苗栗分乡、基隆分区及边界缺口保留"
+    },
+    {
+      "pr": 151,
+      "head": "48bf5d0679f7f8fd5c634fbbf0b70d0946bd4bd9",
+      "added": [
+        {
+          "path": "reports/research-handoffs/2005-assembly-chiayi-keelung-official.md",
+          "blob": "e71756a7396c8471311258308c12504bc1001179"
+        },
+        {
+          "path": "sources/history-expansion/research/2005-assembly-chiayi-keelung-official/chiayi-town-official.tsv",
+          "blob": "e3ae0d7c3937ca30c1a5d3ac1f7652d6c9796ca1"
+        },
+        {
+          "path": "sources/history-expansion/research/2005-assembly-chiayi-keelung-official/evidence.json",
+          "blob": "534ca2c57009107fc77b509fa99fc8080de0cd0d"
+        },
+        {
+          "path": "sources/history-expansion/research/2005-assembly-chiayi-keelung-official/verify.py",
+          "blob": "eada811bbd8b9ec5ddf8befde79ed82f885b598b"
+        }
+      ],
+      "alreadyArchived": [],
+      "scope": "2005县乡名单票核验；金门/台北/苗栗分乡、基隆分区及边界缺口保留"
+    },
+    {
+      "pr": 152,
+      "head": "07c8df6b290b634a7f0458c407f4b40ce1df5d77",
+      "added": [
+        {
+          "path": "reports/research-handoffs/2005-assembly-chiayi-precinct-reconciliation.md",
+          "blob": "0b77e3024ee8ebceef038ddebf556c461653faff"
+        },
+        {
+          "path": "sources/history-expansion/research/2005-assembly-chiayi-precinct-reconciliation/chiayi-aggregation.tsv",
+          "blob": "69449741eacc303122a5ec73a317f567c30af416"
+        },
+        {
+          "path": "sources/history-expansion/research/2005-assembly-chiayi-precinct-reconciliation/evidence.json",
+          "blob": "1909a0cf97f036d1311bfddf72fb7f8785e89da4"
+        },
+        {
+          "path": "sources/history-expansion/research/2005-assembly-chiayi-precinct-reconciliation/reconcile.py",
+          "blob": "95af1af26e1d78ae9b67a70b606a0cf5d3023925"
+        }
+      ],
+      "alreadyArchived": [],
+      "scope": "2005县乡名单票核验；金门/台北/苗栗分乡、基隆分区及边界缺口保留"
+    },
+    {
+      "pr": 212,
+      "head": "fc9545c4eef437aed2e8293fe5fc9f3947379097",
+      "added": [
+        {
+          "path": "sources/history-expansion/research/1994-lienchiang-council-denominators/qualification-handoff.md",
+          "blob": "42fabf13c4288205b1b15757bb37996a33736f68"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-lienchiang-council-denominators/qualification-roster.json",
+          "blob": "a1c6d0cc81ed52dc05926a09da802db510e54daa"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-lienchiang-council-denominators/verify-qualification-roster.cjs",
+          "blob": "a90b6855bb2752ab57793a23cdac1fae5caae4a1"
+        }
+      ],
+      "alreadyArchived": [
+        {
+          "path": "reports/research-handoffs/1994-lienchiang-council-denominators.md",
+          "blob": "9d5c9f514b6d341222b805ab1adf937df668e544"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-lienchiang-council-denominators/registration-and-winners.json",
+          "blob": "04ccc2333b02ef24831db9754f75fc8aaf9d57fc"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-lienchiang-council-denominators/verify.cjs",
+          "blob": "45a86ffb78dfcb907fa6b3f4ef27acc63af1f30a"
+        }
+      ],
+      "scope": "1994连江已采用资格证据；四乡正式实投、无效及完整逐人票表不结"
+    }
+  ],
+  "addedEvidenceFiles": 45,
+  "productionDataDelta": 0,
+  "limits": "精确保留旧研究blob；仅归档，不自动关闭PR/数据任务，不修改生产、审计或队列。复用独立原件/线上回执，本轮未重复下载或执行原件脚本；正式发布后再确认每项剩余范围。"
+}

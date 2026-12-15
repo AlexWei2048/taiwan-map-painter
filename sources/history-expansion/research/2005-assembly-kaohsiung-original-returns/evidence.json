@@ -1,0 +1,25 @@
+{
+  "status": "research_only",
+  "checked_on": "2026-12-05",
+  "election_date": "2005-05-14",
+  "office": "national-assembly",
+  "electorate": "party",
+  "baseline": {"main":"ff182b5585bda9be0e309e36182109e5a31f9bef","audit_input":"18e509799786c6d649af6ae27168a63233bf7925","task_count":6343},
+  "kaohsiung_county": {
+    "url":"https://web.cec.gov.tw/api/file/377a0523-8ff0-41bd-b63c-a77fa05d3b0f.pdf",
+    "sha256":"8368e9bc197dd8ef8e3ce96e6df26f39f1c3aa3669be50594cf7c4bd41247763",
+    "issuer":"高雄縣選舉委員會",
+    "print_date":"2005-05-14",
+    "county_locator":"PDF p1, 表十三",
+    "town_locator":"PDF p2–3, 表六: list numbers 1–6 on p2; numbers 7–12 and four required statistics on p3. PDF pp4–5, 表九, repeats the same votes with shares.",
+    "covered_towns":27, "checked_vote_cells":336, "checked_stat_cells":112,
+    "task_ids":{"source_verification":"77bf2ffa8518d49673ccbefb","geography_verification":"445d7305b4b6e975d9c7f0dd"},
+    "excluded_columns":{"issued_not_cast":4,"issued_ballots":226980,"unused_ballots":703024},
+    "notes":"Transcribed by inspecting the rotated image, not searchable OCR. The historical reporting row 三民鄉 is preserved. County/municipal rows report votes only, no local seats."
+  },
+  "partial_city_checks": [
+    {"county":"高雄市","registered_voters":1132353,"ballots_cast":302000,"printed_turnout_pct":26.67,"task_id":"8493edede24bfe9ec89663c4","source":"https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/412/relfile/74512/221667/158fe76d-9471-474b-926e-011b14c301f7.pdf#page=37","sha256":"4668841b04110654a46a33fe865dbffc72e08eb4ba5dc43c6c5ca07e2ff985a6","locator":"高雄市行政概況 PDF p37, printed p32, Table 14; 民政局 row 民國94年"},
+    {"county":"臺北市","registered_voters":1992765,"ballots_cast":540184,"printed_turnout_pct":27.11,"task_id":"fa1e28396f14d154b34a8adf","source":"https://www-ws.gov.taipei/001/Upload/334/relfile/16108/2550655/042615135010.pdf#page=7","sha256":"31febdaf3e77bbf5d5f551bdd906bc77b67c696288f810b5a12b866fa4157431","locator":"民政局重要業務執行情形 PDF p7, subsection 協辦任務型國民大會代表選舉; dated election 94-05-14. The catalog title's year differs from the contemporaneous section date."}
+  ],
+  "limits":"Verification against existing fields; no vote changes. Administrative reporting labels are corroborated, not geometric boundaries. Partial city totals do not verify valid/invalid votes, list counts or district detail."
+}
