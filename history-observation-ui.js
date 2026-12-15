@@ -519,7 +519,7 @@ function singleOverviewView(s,c,filterHost=host){
 let crossMode='cross',crossState={key:'',years:[],counties:[]};
 const crossFields=['选举人数','投票人数','有效票','无效票','投票率（%）','有效率（%）','候选人数','当选人数'];
 const crossBallotLabel=b=>({regional:'区域',party:'不分区政党票',plains:'平地少数民族',mountain:'山地少数民族',indigenous:'少数民族（合设）',minority:'少数民族',all:'全部',unknown:'票种待核'})[b]||b;
-const crossMeta=['届次','选举类别','选举性质','票种','统计范围','实际历史辖区','实际选举日期','资料状态'];
+const crossMeta=['届次','选举类别','选举性质','票种','统计范围','选举范围','实际选举日期','资料状态'];
 const crossMetrics=m=>[m.registeredVoters,m.ballotsCast,m.validVotes,m.invalidVotes,m.turnout?.toFixed(2),m.validRate?.toFixed(2),m.candidateCount,m.electedCount];
 function crossDates(s,contests){
  const ids=new Set(contests.map(x=>x.election_id));
@@ -615,7 +615,7 @@ async function crossOverview(s,c,side){
  const selected=availableYears.filter(y=>crossState.years.includes(y)),chosen=counties.filter(x=>crossState.counties.includes(x)),all=chosen.length===counties.length&&chosen.length>0;
  if(!selected.length||!chosen.length){body.append(el('p','请在左侧勾选至少一个届次和县市。','data-help'));return}
  body.append(el('p','正在读取所选届次…','data-help'));
- const rows=[],details=[],cands=[],partyRows=[];
+ const rows=[],details=[],cands=[],partyRows=[],scopeLabels=new Map();
  for(const y of selected){
   const region=all?'所有县市':chosen.join('、'),expected=[...new Set(chosen.flatMap(x=>special?[x]:C.overviewHistoricalCounties(x,y)))];
   try{
@@ -632,6 +632,10 @@ async function crossOverview(s,c,side){
     const note=[...new Set([native?.note,...usable.map(p=>p.note),missing.length?'资料缺失或范围待核：'+missing.join('、'):'',notHeld.length?'当届未举行：'+notHeld.join('、'):'',expected.some(x=>!chosen.includes(x))?'按当届原县市统计；历史范围非现行边界':''].filter(Boolean))].join('；');
     const dates=[...new Set((native?[native]:usable).flatMap(p=>p.dates.split('；')).filter(Boolean))].sort().join('；');
     const meta=[label(y,c.office),catalog.offices[c.office],'定期选举',ballot,region,expected.join('、'),dates,note||'已收录资料'];
+    if(!special&&!missing.length){
+     const universe=[...new Set(C.overviewCounties.flatMap(x=>C.overviewHistoricalCounties(x,y)))],included=expected.filter(x=>!notHeld.includes(x)),excluded=universe.filter(x=>!included.includes(x));
+     if(included.length&&included.every(x=>universe.includes(x)))scopeLabels.set(JSON.stringify(meta),excluded.length===0?'所有县市':included.length>excluded.length?'除'+excluded.join('、')+'外所有县市':included.join('、'));
+    }
     rows.push([...meta,...crossMetrics(metrics)]);
     for(const {name,part} of parts){const m=part?.m||{},dm=[...meta.slice(0,5),name,part?.dates||'',part?.note||'资料缺失或范围待核实'];details.push([...dm,'县市合计',...crossMetrics(m)])}
     const resultParts=native?[native]:parts.map(x=>x.part).filter(p=>!p?.notHeld);
@@ -640,18 +644,37 @@ async function crossOverview(s,c,side){
    }
   }catch(e){if(!alive())return;rows.push([label(y,c.office),catalog.offices[c.office],'定期选举',c.electorate||'all',region,expected.join('、'),'','读取失败：'+e.message,...crossFields.map(()=>null)])}
  }
- if(alive())crossRender(body,rows,details,cands,partyRows);
+ if(alive())crossRender(body,rows,details,cands,partyRows,scopeLabels);
 }
-function crossRender(body,rows,details,cands,parties){
- body.replaceChildren();body.append(el('h3','跨届选举统计'),el('p','比例按原始票数重新计算；不同票种分列。空值表示缺失或不适用。实际历史辖区与原选举日期见明细；村里、乡镇及选区查询请切换单届明细。','data-help'));
+function crossRender(body,rows,details,cands,parties,scopeLabels=new Map()){
+ body.replaceChildren();body.append(el('h3','跨届选举统计'),el('p','比例按原始票数重新计算；不同票种分列。空值表示缺失或不适用。选举范围与原选举日期见明细；村里、乡镇及选区查询请切换单届明细。','data-help'));
  if(!rows.length){body.append(el('p','没有选定数据。'));return}
  
  const summaryHead=[...crossMeta,...crossFields],detailHead=[...crossMeta,'地区／选区',...crossFields],candidateHead=[...crossMeta,'县市','法定选区／统计单元','号次','候选人','政党','得票数','得票率（%）','原选区当选'],partyHead=[...crossMeta,'政党','得票数','得票率（%）','提名／参选人数','当选人数','席次率（%）','提名当选率（%）'];
  const actions=el('div',undefined,'observation-toolbar');body.append(actions);const stem=['选举数据',rows[0]?.[1],rows[0]?.[2],[...new Set(rows.map(r=>r[0]))].join('_')].filter(Boolean).join('-').replace(/[\\/:*?"<>|]/g,'_');const sheet=overviewExport(actions,stem);sheet('选举概况',summaryHead,rows);sheet('地区明细',detailHead,details);sheet('候选人结果',candidateHead,cands);sheet('政党统计',partyHead,parties);
- const visible=[0,3,5,8,9,10,11,12,13,14,15,7];const display=(x,i)=>i===3?crossBallotLabel(x[i]):i===5&&x[4]==='所有县市'?'所有县市（'+x[5].split('、').length+'个当届辖区）':[8,9,10,11,14,15].includes(i)&&ovCount(x[i])?num(x[i]):x[i];table(body,visible.map(i=>summaryHead[i]),rows.map(x=>visible.map(i=>display(x,i))),null,null,30);
- const chart=el('section',undefined,'observation-card');chart.append(el('h3','各届投票率'));
- for(const row of rows.filter(x=>x[12]!==null&&x[12]!==undefined)){const val=Number(row[12]);if(!Number.isFinite(val))continue;const line=el('div');line.style.cssText='display:grid;grid-template-columns:minmax(80px,1fr) minmax(70px,3fr) auto;gap:8px;align-items:center;margin:7px 0';const track=el('div');track.style.cssText='background:#eef1ef;border-radius:4px;height:12px';const bar=el('div');bar.style.cssText='height:12px;border-radius:4px;background:#497e76;width:'+val+'%';track.append(bar);line.append(el('span',row[0]+' · '+crossBallotLabel(row[3])),track,el('span',val.toFixed(2)+'%'));chart.append(line)}if(chart.children.length>1)body.append(chart);
- for(const [title,h,data] of [['县市／场次明细',detailHead,details],['政党统计',partyHead,parties],['候选人结果',candidateHead,cands]]){const d=el('details',undefined,'observation-card');d.append(el('summary',title+'（'+data.length+'条）'));if(data.length){const cols=[0,3,5,6,7,...h.slice(8).map((_,i)=>i+8)];table(d,cols.map(i=>h[i]),data.map(x=>cols.map(i=>i===3?crossBallotLabel(x[i]):x[i])),null,null,40)}else d.append(el('p','暂无可核实数据。','data-help'));body.append(d)}
+ const visible=[0,3,5,8,9,10,11,12,13,14,15,7];const display=(x,i)=>i===3?crossBallotLabel(x[i]):i===5?(scopeLabels.get(JSON.stringify(x.slice(0,8)))||x[5]):[8,9,10,11,14,15].includes(i)&&ovCount(x[i])?num(x[i]):x[i];table(body,visible.map(i=>summaryHead[i]),rows.map(x=>visible.map(i=>display(x,i))),null,null,30);
+ const grid=el('div');grid.style.cssText='display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px;margin:12px 0';
+ const barLine=(parent,label,val,color,maximum=100,suffix='%')=>{
+  if(val===null||val===undefined||val===''||!Number.isFinite(Number(val))||Number(val)<0)return;
+  const v=Number(val),line=el('div'),track=el('div'),bar=el('div');
+  line.style.cssText='display:grid;grid-template-columns:minmax(85px,1fr) minmax(50px,2fr) auto;gap:8px;align-items:center;margin:8px 0';
+  track.style.cssText='background:#e9efeb;border-radius:4px;height:12px';bar.style.cssText='height:12px;border-radius:4px;background:'+color+';width:'+Math.min(100,v/maximum*100)+'%';
+  track.append(bar);track.setAttribute('aria-hidden','true');line.append(el('span',label),track,el('span',suffix==='%'?v.toFixed(2)+'%':num(v)));parent.append(line);
+ };
+ for(const [title,index,color] of [['各届投票率',12,'#497e76'],['各届有效率',13,'#547eae']]){
+  const chart=el('section',undefined,'observation-card');chart.append(el('h3',title));
+  for(const row of rows)barLine(chart,row[0]+' · '+crossBallotLabel(row[3]),row[index],color);
+  if(chart.children.length>1)grid.append(chart);
+ }
+ const valid=rows.filter(x=>ovCount(x[10])&&ovCount(x[11])&&ovCount(x[9])&&x[10]+x[11]===x[9]);
+ if(valid.length){const chart=el('section',undefined,'observation-card');chart.append(el('h3','各届有效票与无效票'));const max=Math.max(1,...valid.map(x=>x[9]));for(const row of valid){const title=el('strong',row[0]+' · '+crossBallotLabel(row[3]));chart.append(title);barLine(chart,'有效票',row[10],'#497e76',max,'');barLine(chart,'无效票',row[11],'#a67864',max,'')}grid.append(chart)}
+ const eligible=rows.filter(row=>parties.some(p=>JSON.stringify(p.slice(0,8))===JSON.stringify(row.slice(0,8))&&p[10]!=null));
+ if(eligible.length){const chart=el('section',undefined,'observation-card'),select=el('select'),out=el('div');chart.append(el('h3','政党得票率与席次率'),select,out);select.setAttribute('aria-label','政党图表届次与票种');select.replaceChildren(...eligible.map((row,i)=>new Option(row[0]+' · '+crossBallotLabel(row[3]),String(i))));
+  const draw=()=>{out.replaceChildren();const row=eligible[Number(select.value)];if(!row)return;const ps=parties.filter(p=>JSON.stringify(p.slice(0,8))===JSON.stringify(row.slice(0,8))).sort((a,b)=>(Number(b[10])||0)-(Number(a[10])||0));for(const p of ps){let color='#497e76';try{const preset=PARTY_PRESETS.find(q=>root.HistoryCore.partyIdentity(q.name)===root.HistoryCore.partyIdentity(p[8]));if(/^#[0-9a-f]{6}$/i.test(preset?.color||''))color=preset.color}catch{}out.append(el('strong',p[8]));barLine(out,'得票率',p[10],color);barLine(out,'席次率',p[13],color)}};
+  select.onchange=draw;draw();grid.append(chart);
+ }
+ if(grid.children.length)body.append(grid);
+ for(const [title,h,data] of [['县市／场次明细',detailHead,details],['政党统计',partyHead,parties],['候选人结果',candidateHead,cands]]){const d=el('details',undefined,'observation-card');d.append(el('summary',title+'（'+data.length+'条）'));if(data.length){const cols=[0,3,5,6,7,...h.slice(8).map((_,i)=>i+8)];table(d,cols.map(i=>h[i]),data.map(x=>cols.map(i=>i===3?crossBallotLabel(x[i]):i===5&&title==='政党统计'?(scopeLabels.get(JSON.stringify(x.slice(0,8)))||x[i]):x[i])),null,null,40)}else d.append(el('p','暂无可核实数据。','data-help'));body.append(d)}
 }
 function overviewView(s,c){
  const side=crossSidebar();side.replaceChildren();document.body.dataset.overviewMode=crossMode;
