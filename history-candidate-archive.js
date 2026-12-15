@@ -29,7 +29,7 @@ function withPollingDates(rows,office,year,snapshot=null){
  return rows.map(r=>{
   const c=contests.get(r.contestId),e=c&&elections.get(c.election_id);
   const date=validPollingDate(r.date)||validPollingDate(c?.election_date)||validPollingDate(e?.election_date)||(r.nature!=='by-election'?singleDay:null);
-  return {...r,date};
+  return {...r,...(date?{year:Number(date.slice(0,4))}:{}),date};
  });
 }
 function candidateDateLabel(r){return validPollingDate(r.date)||(r.year?String(r.year)+' · 投票日期待核':'投票日期待核')}
