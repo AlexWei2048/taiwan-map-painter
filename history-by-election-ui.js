@@ -223,6 +223,13 @@
   if(c.electorateEvidence){const e=c.electorateEvidence;source.append(' · ',official(e.byElectionSource?'补选选区类型公告':'同届选区类型依据',e.byElectionSource||e.source));if(!e.byElectionSource)source.append('（同届定期选举选区匹配）')}
   if(c.town_scope_source)source.append(' · ',official('单一乡镇范围依据',c.town_scope_source));
   result.append(source);
+  const archive=!town&&core.precinctArchiveReference(c);
+  if(archive){
+   const note=el('p','已归档 '+fmt(archive.count)+' 个投开票所的原始票表；不代表村里票表或历史边界已完整核实。','data-help');
+   const link=el('a','查看2010年三场补选逐所档案（JSON）');
+   link.href=archive.path;link.target='_blank';link.rel='noopener noreferrer';
+   note.append(' · ',official('官方原表',archive.source),' · ',link);result.append(note);
+  }
   if(town?.reporting_group){const g=town.reporting_group,p=el('p','原表共同统计：'+g.members.map(m=>n(m.name)+'选举人数 '+fmt(m.electorate)).join('、')+'；得票及投票人数不拆分，历史边界未核。','data-help');p.append(' · ',official('选举人数公告',g.source),' · ',official('共同投票规则',g.rule_source));result.append(p);}
   if(partialTown(town))result.append(el('p',partialLabel(town),'data-help'));
   else if(!town&&c.partial_town_results?.length)result.append(el('p',c.partial_turnout?.status==='electorate-conflict-ballots-verified'?'六乡候选人得票与投票人数、有效票、无效票已对账。可选择乡镇查看；全县选举人数仍待核。':'已取得 '+c.partial_town_results.length+' 个乡镇市区的部分资料，可通过乡镇市区选择器查看；完整分区票表仍待核。','data-help'));

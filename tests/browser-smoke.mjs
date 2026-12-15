@@ -5487,13 +5487,14 @@ test('Option finder matches separate keywords and disambiguates identical option
  for(const width of [320,390,1440]){
   const context=await browser.newContext({viewport:{width,height:844}});t.after(()=>context.close());
   const page=await context.newPage();
-  await page.setContent('<label for="partyArchiveCounty">地图范围</label><select id="partyArchiveCounty"><option>全部地区</option><optgroup label="台北市"><option value="a">大安区</option><option>中山区</option></optgroup><optgroup label="台中市"><option value="b">大安区</option><option>西区</option></optgroup><optgroup disabled label="台北市"><option>大安区</option></optgroup>'+Array.from({length:20},(_,i)=>'<option>其他地区'+i+'</option>').join('')+'</select>');
-  await page.evaluate(()=>{window.changes=0;document.getElementById('partyArchiveCounty').addEventListener('change',()=>window.changes++)});
+  await page.setContent('<label for="compareCounty">地图范围</label><select id="compareCounty"><option>全部地区</option><optgroup label="台北市"><option value="a">大安区</option><option>中山区</option></optgroup><optgroup label="台中市"><option value="b">大安区</option><option>西区</option></optgroup><optgroup disabled label="台北市"><option>大安区</option></optgroup>'+Array.from({length:20},(_,i)=>'<option>其他地区'+i+'</option>').join('')+'</select><label for="partyArchiveCounty">政党档案范围</label><select id="partyArchiveCounty">'+Array.from({length:20},(_,i)=>'<option>地区'+i+'</option>').join('')+'</select>');
+  await page.evaluate(()=>{window.changes=0;document.getElementById('compareCounty').addEventListener('change',()=>window.changes++)});
   await page.addScriptTag({content:await readFile(new URL('../option-finder.js',import.meta.url),'utf8')});
-  const trigger=page.locator('[data-find-select="partyArchiveCounty"]'),q=page.locator('#optionFinderQuery'),results=page.locator('#optionFinderResults button');
+  const trigger=page.locator('[data-find-select="compareCounty"]'),q=page.locator('#optionFinderQuery'),results=page.locator('#optionFinderResults button');
+  assert.equal(await page.locator('[data-find-select="partyArchiveCounty"]').count(),0,'Party archive must not have redundant option finder');
   await trigger.click();await q.fill('臺北 大安');assert.equal(await results.count(),1);assert.match(await results.first().textContent(),/台北市/);
-  await q.press('Enter');assert.equal(await page.locator('#partyArchiveCounty').inputValue(),'a');assert.equal(await page.evaluate(()=>window.changes),1);
-  await trigger.click();await q.fill('大安 臺中');assert.equal(await results.count(),1);await q.press('Enter');assert.equal(await page.locator('#partyArchiveCounty').inputValue(),'b');
+  await q.press('Enter');assert.equal(await page.locator('#compareCounty').inputValue(),'a');assert.equal(await page.evaluate(()=>window.changes),1);
+  await trigger.click();await q.fill('大安 臺中');assert.equal(await results.count(),1);await q.press('Enter');assert.equal(await page.locator('#compareCounty').inputValue(),'b');
   await trigger.click();await q.fill('大安');assert.equal(await results.count(),2);await q.press('Enter');assert.equal(await page.locator('#optionFinderDialog').evaluate(e=>e.open),true);await q.press('Escape');await page.locator('#optionFinderDialog').waitFor({state:'hidden'});
   assert.equal(await page.evaluate(()=>window.changes),2);
  }

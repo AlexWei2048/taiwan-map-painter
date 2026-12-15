@@ -92,6 +92,24 @@
    e.partyColumnAsPrinted==='黨籍'&&c.candidates.every((r,i)=>{const x=e.candidateRows[i];return Array.isArray(x)&&x[0]===r.number&&x[1]===r.name&&x[2]===r.gender&&x[3]===r.party_membership_as_printed&&
     (x[3]==='無'?'無黨籍':x[3])===r.party&&x[4]===r.votes&&x[5]===r.elected&&r.party_source_status==='historical-membership-only'});
  }
+ // The 2010 archive is an existing public evidence file, not a new village return.
+ const precinctArchive2010='reports/research-handoffs/20261207-2010-byelection-505-returns-acceptance.json';
+ const precinctArchiveCounts2010=new Map([
+  ['by:legislative:2010-01-09:桃園县:2',177],
+  ['by:legislative:2010-01-09:台中县:3',170],
+  ['by:legislative:2010-02-27:桃園县:3',158]
+ ]);
+ function precinctArchiveReference(c){
+  const count=precinctArchiveCounts2010.get(c?.id),e=c?.precinctReturnEvidence,t=e?.totals;
+  if(!count||!e||e.evidenceReport!==precinctArchive2010||e.precinctCount!==count||e.researchPR!==314||
+     !/^https:\/\/web\.cec\.gov\.tw\/api\/file\/[0-9a-f-]+\.pdf#page=\d+$/.test(e.source||'')||
+     !/^[0-9a-f]{64}$/.test(e.sourceSha256||'')||!t||!c.turnout||!Array.isArray(c.candidates)||!Array.isArray(t.candidateVotes))return null;
+  const votes=c.candidates.slice().sort((a,b)=>a.number-b.number).map(r=>r.votes);
+  if(!['electorate','ballots','valid','invalid'].every(k=>isCount(t[k])&&t[k]===c.turnout[k])||
+    t.electorate<t.ballots||t.ballots!==t.valid+t.invalid||votes.length!==t.candidateVotes.length||
+    !votes.every((v,i)=>isCount(v)&&v===t.candidateVotes[i])||votes.reduce((a,b)=>a+b,0)!==t.valid)return null;
+  return {path:precinctArchive2010,source:e.source,count};
+ }
  function validate(manifest){
   const errors=[],ids=new Set();
   if(manifest?.schemaVersion!==1||manifest?.nature!=="by-election"||!Array.isArray(manifest?.contests))return ["不兼容的补选数据"];
@@ -103,6 +121,7 @@
    // Exact official municipal archive exception for the 2003 Taichung result release.
    if(typeof c.source_url!=="string"||(!/^https:\/\/(?:[^/]+\.)?cec\.gov\.tw\//.test(c.source_url)&&!(c.catalogSourceType==="supplemental-official-return"&&c.source_url==="https://www.taichung.gov.tw/8868/8872/9962/920806")&&!isXindianArchive(c,c.source_url)&&!isLinxiCouncilRecord(c,c.source_url)&&!verifiedJinchengGazette(c,c.source_url)&&!verifiedLuguCatalog(c,c.source_url)&&!verifiedLocalTownHistory(c,c.source_url)&&!citywideSummary(c)))issue("缺少官方来源");
    if((c.citywide_summary!==undefined||c.subtype==='incorporation-supplementary')&&!citywideSummary(c))issue("增额补选全市统计无法对账");
+   if(precinctArchiveCounts2010.has(c.id)&&c.precinctReturnEvidence!==undefined&&!precinctArchiveReference(c))issue("2010逐所档案引用无法对账");
    if(c.official_induction_evidence!==undefined&&!verifiedHualienInduction(c,c.partial_candidate_returns?.rows?.[0]))issue("当届宣誓记录无法对账");
    if(c.womenGuaranteedSeats!==undefined){const w=c.womenQuotaEvidence;if(c.office!=="council"||!isCount(c.womenGuaranteedSeats)||!isCount(c.scheduledSeats)||c.womenGuaranteedSeats>c.scheduledSeats||w?.method!=="official-notice"||!w.documentNumber||typeof w.source!=="string"||!w.source.startsWith("https://"))issue("妇女保障名额或原公告无效");}
    if(c.status==="catalog-only"){if((c.id==="by:township:1992-10-03:南投县:鹿谷鄉"||c.partial_turnout!==undefined)&&!verifiedLuguCatalog(c,c.source_url)&&!verifiedXindianDispatch(c))issue("仅目录场次统计证据无法对账");if(c.candidates!==null||c.turnout!==null)issue("仅目录场次不得包含未验证票表");const p=c.partial_candidate_returns;if(p!==undefined){const nums=new Set(),names=new Set();
@@ -343,5 +362,5 @@
   const records=scope.filter(r=>!status||status==='gaps'&&(r.status!=='core'||r.town==='pending'||r.sourceReview==='pending'||['number','gender','incumbent','party'].some(k=>r[k].checked<r[k].expected))||r.status===status);
   return {catalogStatus:scope.length?'recorded':'unverified',stats:coverageStats(scope),records};
  }
- return {scopeStart,inScope,activeManifest,offices,validate,years,contestsFor,latestForMap,candidateRows,overviewData,coverage,mapStatus,completeness,coverageSelection};
+ return {scopeStart,inScope,activeManifest,offices,validate,precinctArchiveReference,years,contestsFor,latestForMap,candidateRows,overviewData,coverage,mapStatus,completeness,coverageSelection};
 });
