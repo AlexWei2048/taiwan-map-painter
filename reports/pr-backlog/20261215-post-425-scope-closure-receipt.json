@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "baselineMain": "d2ad90d28136e380f3e50b773723a57295608f51",
+  "inventory": {
+    "open": 231,
+    "merged": 388,
+    "closedUnmerged": 355,
+    "total": 974,
+    "unique": 974,
+    "openPages": [
+      100,
+      100,
+      31
+    ],
+    "nonOpenPages": [
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      43
+    ],
+    "kind": "REST metadata snapshot, not all-field acceptance"
+  },
+  "records": [
+    {
+      "number": 425,
+      "headSha": "6005392c4e57cbbbd1899988d4e80a1c6bc0863e",
+      "githubState": "Closed",
+      "implementationState": "research_scope_closed",
+      "receipt": 7737115780,
+      "productionBlob": "080413d7be72f453c6e2e42aa884c5dcc04723d0",
+      "evidenceBlob": "807071c76a891b6b7fecd44a2dba20da283ac2fb",
+      "checks": {
+        "districts": 6,
+        "candidates": 42,
+        "elected": 19,
+        "reelected": 11,
+        "newlyElected": 8,
+        "statistics": [
+          64330,
+          46361,
+          45729,
+          632
+        ],
+        "errors": 0
+      },
+      "remainingTaskIds": [
+        "2ba37909d0e74414dc4126a6",
+        "4cf5c494f6361c3487e4527a"
+      ],
+      "remaining": [
+        "official nomination",
+        "nonwinner incumbency",
+        "official seat and reserved-seat notice",
+        "township statistics"
+      ],
+      "sourceReplay": "prior independent dot replay and Pages hash receipt; not downloaded again"
+    },
+    {
+      "number": 465,
+      "headSha": "88ca6572ac9e0fd438749e4b13aff4c038764a78",
+      "githubState": "Open",
+      "implementationState": "existing field absorbed; stale note candidate",
+      "candidateCommit": "57660cb6a3648a6242c671edb741c4670f355f3e",
+      "pointer": "/partialTownshipReturns/0/incumbency_review_note/unresolved/0",
+      "checks": {
+        "exactReadback": true,
+        "reverseRestore": true,
+        "winnersUnchanged": true
+      },
+      "remaining": [
+        "full regression and release",
+        "other appointment evidence",
+        "full candidate results and statistics"
+      ]
+    },
+    {
+      "number": 424,
+      "headSha": "f087cd8cd4919cfea068ed684a1b85b83240bfa5",
+      "githubState": "Closed",
+      "implementationState": "previously accepted scope; all 4 evidence blobs still match",
+      "priorRelease": 432,
+      "remaining": [
+        "official nominations",
+        "township statistics",
+        "original official roster"
+      ]
+    },
+    {
+      "number": 730,
+      "headSha": "2a4795db3e323ae70f0d1b31e408fbd592d3cee4",
+      "githubState": "Merged",
+      "implementationState": "precinct intake stage and release 960 receipts reviewed; do not reimport",
+      "priorRelease": 960,
+      "priorVoteCells": 5564,
+      "priorStationRows": 900,
+      "priorStatisticsFields": 3600,
+      "remaining": [
+        "legal historical village mapping",
+        "exact election-date geometry",
+        "531 original printed groups not confirmed village returns"
+      ]
+    }
+  ],
+  "formalDataIncrement": {
+    "fields": 0,
+    "voteCells": 0,
+    "statisticsFields": 0,
+    "mappings": 0,
+    "exactBoundaries": 0
+  },
+  "onlineDataIncrement": 0
+}

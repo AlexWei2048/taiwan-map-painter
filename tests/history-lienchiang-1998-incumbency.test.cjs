@@ -17,7 +17,10 @@ test('1998 Lienchiang eight corrected incumbent values reach runtime rows; prese
   const rows=loaded.rows.filter(r=>r.type===office&&r.county==='连江县'&&r.name===before.candidate_name&&Number(r.number)===Number(before.ballot_number)&&(office==='township'?r.town===d.district_name:r.district===d.district_name));
   assert.equal(rows.length,1);assert.equal(rows[0].incumbent,true);assert.equal(rows[0].votes,before.votes);
  }
- const other=loaded.candidacies.filter(c=>c.contest_id.includes(':连江县:')&&!fixes.includes(c.candidacy_id));
+ const newId='1998-township:连江县:regional:莒光乡:2';
+ const added=loaded.candidacies.find(c=>c.candidacy_id===newId),original=raw.candidacies.find(c=>c.candidacy_id===newId);
+ assert.equal(original.incumbent_at_election,false);assert.equal(added.incumbent_at_election,true);assert.equal(added.incumbent_at_election_original,false);assert.equal(added.votes,380);assert.equal(added.elected_official,original.elected_official);
+ const other=loaded.candidacies.filter(c=>c.contest_id.includes(':连江县:')&&!fixes.includes(c.candidacy_id)&&c.candidacy_id!==newId);
  for(const c of other)assert.equal(c.incumbent_at_election,raw.candidacies.find(x=>x.candidacy_id===c.candidacy_id).incumbent_at_election);
  const q=loaded.contests.find(c=>c.contest_id===proof.quotaEvidence.contestId);
  assert.equal(q.reserved_seats,1);assert.equal(q.reserved_seats_corroboration.original_notice_verified,false);

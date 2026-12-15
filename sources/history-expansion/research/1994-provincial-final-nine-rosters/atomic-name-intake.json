@@ -1,0 +1,40 @@
+{
+  "status": "research-only atomic effective-name scope, immutable raw continues",
+  "names": [
+    {
+      "id": "provincial-council:1994:regional:01|001:6",
+      "ballot": 6,
+      "votes": 78529,
+      "expected": "周鍚瑋",
+      "value": "周錫瑋"
+    },
+    {
+      "id": "provincial-council:1994:regional:01|001:13",
+      "ballot": 13,
+      "votes": 90018,
+      "expected": "林鍚耀",
+      "value": "林錫耀"
+    }
+  ],
+  "winnerPdfSha256": "0e9b62d82b5fe48eb78ebf34ae6d508f6fbdd2f09d48a87128aff0b9bd4b470d",
+  "winnerPdf": "印298／物理第1页",
+  "compareRegistration": "registration-proof.json",
+  "target": "history-provincial-council.js effective result after existing adjudication; production loader not changed in this PR",
+  "rejectLegacyTwoScalarPlan": true,
+  "held": [
+    {
+      "district": "桃園縣",
+      "key": 3,
+      "registration": "林禧模",
+      "nccu": "林僖模",
+      "votes": 46246
+    },
+    {
+      "district": "新竹縣",
+      "key": 1,
+      "registration": "李庭增",
+      "nccu": "李庭階",
+      "votes": 1409
+    }
+  ]
+}

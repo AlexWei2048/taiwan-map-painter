@@ -51,7 +51,7 @@ const api=(function createAPI(root){
  }
 
  // The original mirror stays immutable. Effective data are produced by explicit, fail-closed adjudications.
- const ADJUDICATION_URL='assets/history-provincial-council-1994-adjudications.json?v=20261205-identity1';
+ const ADJUDICATION_URL='assets/history-provincial-council-1994-adjudications.json?v=20261215-atomic-names1';
  function adjudicate(d,proof){
   const fail=()=>{throw Error('1994省议员原件纠错档案不符')};
   const ds=proof?.decisions,local=proof?.localReporting,cells=local?.cells,groups=local?.groups;
@@ -78,9 +78,25 @@ const api=(function createAPI(root){
    for(const t of g.reporting_towns)if(!towns.includes(townKey(t.town))||sum(xs.filter(x=>townKey(x.town)===townKey(t.town)),x=>x.votes)!==t.valid_votes_derived||['registered_voters','ballots_cast','invalid_votes'].some(k=>t[k]!==null))fail();
   }
   const effective={...d,candidacies,rows,identityAdjudications:ds,localMinorityReporting:local};
-  if(validate(effective).length)fail();return effective;
+  if(validate(effective).length)fail();return adjudicateNames(effective,proof.nameCorrections);
  }
 
+ // Name corrections apply atomically to the effective dataset; keep raw mirror unchanged.
+ function adjudicateNames(d,proof){
+  const fail=()=>{throw Error('1994省议员姓名原件纠错档案不符')};
+  const expected=[['6',78529,'周鍚瑋','周錫瑋'],['13',90018,'林鍚耀','林錫耀']];
+  if(proof?.researchPR!==343||proof.researchHead!=='3a9081028c74eb7e972dcec5f3827f1b0899f979'||proof.noticeSha256!=='0e9b62d82b5fe48eb78ebf34ae6d508f6fbdd2f09d48a87128aff0b9bd4b470d'||proof.registrationSha256!=='6686234c1b3eca889088704ae83728392156692ca0ba914bb14bb0ad39ff6801'||proof.evidence!=='sources/history-expansion/research/1994-provincial-final-nine-rosters/atomic-name-intake.json'||proof.names?.length!==2)fail();
+  const by=new Map();
+  for(const [number,votes,oldName,newName] of expected){
+   const id='provincial-council:1994:regional:01|001:'+number,x=proof.names.find(x=>x.id===id),c=d.candidacies.filter(c=>c.candidacy_id===id),rs=d.rows.filter(r=>r.candidacy_id===id);
+   if(!x||x.ballot!==Number(number)||x.votes!==votes||x.expected!==oldName||x.value!==newName||c.length!==1||c[0].candidate_name!==oldName||c[0].candidate_name_official!==oldName||c[0].votes!==votes||c[0].ballot_number!==number||c[0].elected_official!==true||rs.length!==30||rs.filter(r=>r.level==='district').length!==1||rs.filter(r=>r.level==='town').length!==29||rs.some(r=>r.name!==oldName||r.number!==number||r.contest_id!==c[0].contest_id))fail();
+   by.set(id,x);
+  }
+  const candidacies=d.candidacies.map(c=>{const x=by.get(c.candidacy_id);return x?{...c,candidate_name:x.value,candidate_name_official:x.value}:c});
+  const rows=d.rows.map(r=>{const x=by.get(r.candidacy_id);return x?{...r,name:x.value}:r});
+  const effective={...d,candidacies,rows,nameAdjudications:proof};
+  if(validate(effective).length)fail();return effective;
+ }
  let pending=null;
  async function load(year=1994,fetcher=root.fetch){
   if(Number(year)!==1994)throw Error('不支持的省议员选举年份');
