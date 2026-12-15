@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "electionDate": "1994-12-03",
+  "variant": "regular",
+  "county": "高雄縣",
+  "verifiedBy": "visual transcription and independent arithmetic checks",
+  "sources": [
+    {
+      "title": "八十三年臺灣省省議員暨省長選舉開票結果統計表（高雄縣）",
+      "url": "https://web.cec.gov.tw/api/file/e9d962fc-e772-41c8-840e-6516005ecacd.pdf",
+      "sha256": "b2c6a2435251c864711ae9dea2f582bc67838e66313c90c3e814c2209e35369f",
+      "scope": [
+        {"pdfPage":1,"printedPage":1,"content":"county summary by ballot type"},
+        {"pdfPage":2,"printedPage":2,"content":"governor political-party aggregates; not retranscribed"},
+        {"pdfPage":3,"printedPage":5,"content":"governor county total and first 13 localities"},
+        {"pdfPage":4,"printedPage":6,"content":"governor last 14 localities"}
+      ]
+    },
+    {
+      "title": "原高雄縣山地少數民族省議員逐鄉票表",
+      "url": "https://web.cec.gov.tw/api/file/246c4ebe-120f-4c39-a43d-4ce7c8b563b4.pdf",
+      "sha256": "cb767999939ff1a051a9feb3ea1d6072ee1360ef09c13418374d9cca0bb40633",
+      "pdfPages": [11,12],
+      "printedPages": [326,327]
+    }
+  ],
+  "governorTaskIds": ["21951ee9438152a28a3dcb14","4f53e7a85a7e9684aa96ea71"],
+  "councilTaskIds": ["041f1b2eca8f3154db6ac122","0ebd80c452710a136bab222c","90274cc28a9bb78553b344de"],
+  "variantFindings": [
+    {"electorate":"mountain","ballotNumber":1,"candidatePrinted":"林福喜","countySummaryVotes":21,"townshipPrintAndSumVotes":22,"status":"unresolved"},
+    {"electorate":"mountain","ballotNumber":2,"candidatePrinted":"黃金英","countySummaryVotes":40,"townshipPrintAndSumVotes":39,"status":"unresolved"}
+  ],
+  "ballotAccounting": {
+    "printedRateBasis": "ballots_issued / registered_voters",
+    "ballotsCast": 615966,
+    "ballotsIssued": 615983,
+    "issuedNotCast": 17,
+    "placesWhereTwoDecimalRatesDiffer": ["鳳山市","鳥松鄉","茄萣鄉","彌陀鄉","桃源鄉"]
+  }
+}

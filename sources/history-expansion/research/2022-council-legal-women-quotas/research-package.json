@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 2,
+  "batchId": "pr157-taoyuan-plains-quota",
+  "baseSha": "fb08f3b19e4d56c6f663a6151c092153515e6b2d",
+  "owner": "eggroll",
+  "tasks": [
+    {
+      "queue": "regular",
+      "taskId": "5d9754cc3f8178be8c567d3d",
+      "scope": "2022桃园市平地原住民第13区妇保来源核验；修正候选仅一逻辑字段",
+      "state": "researching"
+    }
+  ],
+  "files": [
+    {
+      "path": "cec-page-4.pdf",
+      "sha256": "902d13b62eb4beea3019ee41320290107bd58cbee409eca56ca1b4e3582e2875",
+      "role": "raw"
+    },
+    {
+      "path": "district-quotas.tsv",
+      "sha256": "8e7c28b2f2fd0917fe8c8c478d0ce3c2aa8e43323bc22d6285b75b610f22e8c3",
+      "role": "structured"
+    },
+    {
+      "path": "candidate-quota.json",
+      "sha256": "2b808186f4dd67da36a6492ae085037e94ef58a4b1be7f7b1cd267db41f94ab7",
+      "role": "candidate"
+    },
+    {
+      "path": "evidence.json",
+      "sha256": "1cedb60497b07e0a42d7aa2614dd6b0cc7d485cb86c4b59946e7b15f8968a775",
+      "role": "evidence"
+    },
+    {
+      "path": "quota-reconciliation.json",
+      "sha256": "cc445ca3e6e928f8c883bd3543d47fcf3e45d3e9838cb1273137c3e48b2f3415",
+      "role": "reconciliation"
+    },
+    {
+      "path": "replay-quota.py",
+      "sha256": "c0271e50a0ec90fce4ec77c51b5f668b81b24470d785962319894a91b12022c1",
+      "role": "replay"
+    },
+    {
+      "path": "remaining-quota.md",
+      "sha256": "940a25cc6b0692d79dad022fcb6765c6eddb1801a673bc9b6e14c99bfad6f2b5",
+      "role": "remaining"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "cec-2022-1113150255",
+      "url": "https://web.cec.gov.tw/api/file/72529fa8-25c6-4260-bcbc-7de268017766.pdf",
+      "rawPath": "cec-page-4.pdf",
+      "locator": "2022-08-18第1113150255号附件PDF第4页（印第4页），桃园市第13选区",
+      "primary": {
+        "cec": "record",
+        "nccu": "unchecked",
+        "taiwanvotes": "unchecked"
+      }
+    }
+  ],
+  "checks": [
+    {
+      "id": "taoyuan-seats-by-electorate",
+      "kind": "sum",
+      "parts": [
+        56,
+        4,
+        3
+      ],
+      "total": 63
+    },
+    {
+      "id": "district13-preserved-turnout",
+      "kind": "turnout",
+      "electorate": 31164,
+      "cast": 13358,
+      "valid": 13042,
+      "invalid": 316
+    }
+  ],
+  "candidates": [
+    {
+      "queue": "regular",
+      "taskId": "5d9754cc3f8178be8c567d3d",
+      "file": "assets/history-2022.json",
+      "pointer": "/contests/388/reserved_seats",
+      "expected": 0,
+      "value": 1,
+      "evidenceIds": [
+        "cec-2022-1113150255"
+      ]
+    },
+    {
+      "queue": "regular",
+      "taskId": "5d9754cc3f8178be8c567d3d",
+      "file": "assets/history-council-districts-2022.json",
+      "pointer": "/rows/162/womenReserved",
+      "expected": 0,
+      "value": 1,
+      "evidenceIds": [
+        "cec-2022-1113150255"
+      ]
+    }
+  ],
+  "remaining": [
+    "10共享组另审，不在本次标量替换",
+    "需主Chat验收、检查同步生成器和两种公开展示；不确认历史几何或改当选名单"
+  ]
+}

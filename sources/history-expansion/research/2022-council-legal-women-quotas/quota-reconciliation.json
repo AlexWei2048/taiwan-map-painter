@@ -1,0 +1,24 @@
+{
+  "checks": [
+    {
+      "id": "taoyuan-seats-by-electorate",
+      "kind": "sum",
+      "parts": [
+        56,
+        4,
+        3
+      ],
+      "total": 63
+    },
+    {
+      "id": "district13-preserved-turnout",
+      "kind": "turnout",
+      "electorate": 31164,
+      "cast": 13358,
+      "valid": 13042,
+      "invalid": 316
+    }
+  ],
+  "unchanged": "既有票数、4席、当选人、地理",
+  "scope": "一个逻辑值，两份现行资产镜像"
+}

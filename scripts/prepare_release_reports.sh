@@ -68,6 +68,20 @@ if python3 -c 'import json,sys; sys.exit(0 if json.load(open("reports/release-pr
   python3 scripts/apply_2026_council_zero_quota_groups.py --check
   git add assets/history-2026.json assets/history-2026-availability.json assets/village-precincts/2026-council-intake.json assets/village-precincts/2026-mayor-five-city-intake.json
 fi
+# Explicit opt-in: main Chat's reviewed 2022 Taoyuan quota correction (PR #157).
+if python3 -c 'import json,os,sys; r=json.load(open("reports/release-preparation-request.json")); sys.exit(0 if r.get("applyPr157TaoyuanQuota") is True and r.get("release")==os.environ.get("GITHUB_REF_NAME") else 1)'; then
+  node - <<'NODE'
+const fs=require('node:fs'), cp=require('node:child_process'), assert=require('node:assert/strict');
+const {configs,patch,run}=require('./scripts/apply_pr157_taoyuan_quota.cjs');
+const req=require('./reports/release-preparation-request.json');
+cp.execFileSync('git',['merge-base','--is-ancestor',req.base,'HEAD']);
+const changes=configs.map(c=>{const prior=cp.execFileSync('git',['show',req.base+':'+c.path],{encoding:'utf8',maxBuffer:16*1024*1024});assert.equal(cp.execFileSync('git',['rev-parse',req.base+':'+c.path],{encoding:'utf8'}).trim(),c.blob);const expected=patch(prior,c),actual=fs.readFileSync(c.path,'utf8');assert(actual===prior||actual===expected,'unexpected asset changes '+c.path);return {c,prior,expected,actual};});
+assert(changes.every(x=>x.actual===x.prior)||changes.every(x=>x.actual===x.expected),'mixed mirror state');
+if(changes.every(x=>x.actual===x.prior))run(process.cwd(),true);
+for(const x of changes){assert.equal(fs.readFileSync(x.c.path,'utf8'),x.expected); console.log(x.c.path+' exactly one character corrected');}
+NODE
+  git add assets/history-2022.json assets/history-council-districts-2022.json
+fi
 node scripts/audit_data_completeness.cjs
 python3 - "$before" <<'PY'
 import json,pathlib,sys
