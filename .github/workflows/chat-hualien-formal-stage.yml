@@ -1,0 +1,38 @@
+name: Hualien precinct formal candidate staging
+on:
+  push:
+    branches: [chat/20261215-hualien-formal-stage]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  stage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify baseline
+        run: git merge-base --is-ancestor 2c396d394eab4ea375094b10cec26cb37dc7d641 HEAD
+      - uses: actions/download-artifact@v4
+        with:
+          name: hualien-2014-precinct-candidate
+          run-id: 49498060893
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/hualien2014
+      - uses: actions/download-artifact@v4
+        with:
+          name: hualien-2026-precinct-candidate
+          run-id: 49498540064
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/hualien2026
+      - name: Stage and verify every station and candidate key
+        run: |
+          python -m py_compile scripts/stage_hualien_precinct_candidates.py
+          python scripts/stage_hualien_precinct_candidates.py "$RUNNER_TEMP/hualien2014" "$RUNNER_TEMP/hualien2026" "$RUNNER_TEMP/hualien-stage"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hualien-precinct-formal-stage
+          path: ${{ runner.temp }}/hualien-stage
+          if-no-files-found: error
