@@ -7,3 +7,11 @@
 - 法定名额线索：1992年10月发布的公告在《总统府公报》第5634号第3–5页（国图索引 E0912903）；存档网页可定位，当前未取得可校验的 PDF，暂不转录、不从当选性别反推妇保。
 
 核验（仓库根目录）：`node sources/history-expansion/research/1992-legislative-kaohsiung-city-hualien/verify.cjs`。检查唯一候选号次及名称、当选人/得票/性别、11区无重叠，以及花莲两席的最终状态。未新增票数。
+
+## 原公告补回（2026-12-15）
+
+本节替代上文“原公告尚未取得”的旧状态，既有票数不变。1992-12-26〔八十一中選一字第四四九九一號〕见[初次公告](https://www.judicial.gov.tw/tw/communique/dl-48430-ad0fb0d0ea22462aaf66a2c49400be38.html#page=3)《司法院公報》35卷1期印38（物理3），列謝深山46,527票。1993-03-18〔八十二中選一字第四五四二五號〕见[补行公告](https://www.judicial.gov.tw/tw/communique/dl-48336-c9dd46302d404e7f9e3e6c9ba66d877e.html#page=1)35卷5期印14–15（物理1–2），列黃信介26,605票。两份均属1992-12-19同一场选举，不是补选。
+
+初次公告记花莲市54所中12所开出票数与发出票数不符，共差738票；补行公告确认其中534票属魏木村并自其得票扣除。不把738视为无效票，不把534再从正式库的26,133重复扣除，不用204反推任何候选人或投开票所。修正后逐所及分乡表未取得，选举人数、实投、无效仍缺。两份是不同日期的中选会原公告，经司法院公报存档，不算两个独立票表来源。
+
+[研究包](../../sources/history-expansion/research/1992-legislative-kaohsiung-city-hualien/research-package.json)只交接公告证据候选，任务 `6f6f2c1755831de60bca5118`。以仓库根目录运行 `python sources/history-expansion/research/1992-legislative-kaohsiung-city-hualien/replay-hualien-notices.py assets/history-legislative-1992.json assets/history-legislative-candidates.js`；两份原件SHA-256、八名候选票、两名当选结果及现有运行时性别分别核验。公报为扫描件，原文由目读转录。

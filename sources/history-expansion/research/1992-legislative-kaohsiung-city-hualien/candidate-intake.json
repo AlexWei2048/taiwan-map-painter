@@ -1,0 +1,57 @@
+{
+  "task": {
+    "queue": "regular",
+    "taskId": "6f6f2c1755831de60bca5118",
+    "scope": "1992-12-19 区域立委花莲第15区，分次公告的原始公告证据；不涉及补选或统计变更"
+  },
+  "target": "contest-provenance archive (no generic JSON scalar patch)",
+  "targetAnchor": {
+    "file": "assets/history-legislative-1992.json",
+    "key": "contest_id",
+    "value": "legislative:1992:regional:花莲县:花莲县"
+  },
+  "addIfAbsentBy": "notice number; identical means no-op; differing record means review only",
+  "candidate": {
+    "recordType": "regular_election_winner_notices",
+    "electionDate": "1992-12-19",
+    "contestId": "legislative:1992:regional:花莲县:花莲县",
+    "notices": [
+      {
+        "evidenceId": "CEC-1992-12-26",
+        "date": "1992-12-26",
+        "number": "八十一中選一字第四四九九一號",
+        "kind": "initial_winner_announcement",
+        "nameRaw": "謝深山",
+        "ballot": "02",
+        "candidacyId": "legislative:1992:regional:花莲县:花莲县:02:谢深山",
+        "votes": 46527,
+        "genderRaw": "男",
+        "partyRaw": "中國國民黨",
+        "partyCanonical": "中国国民党"
+      },
+      {
+        "evidenceId": "CEC-1993-03-18",
+        "date": "1993-03-18",
+        "number": "八十二中選一字第四五四二五號",
+        "kind": "supplementary_winner_announcement",
+        "nameRaw": "黃信介",
+        "ballot": "06",
+        "candidacyId": "legislative:1992:regional:花莲县:花莲县:06:黄信介",
+        "votes": 26605,
+        "genderRaw": "男",
+        "partyRaw": "民主進步黨",
+        "partyCanonical": "民主进步党"
+      }
+    ],
+    "discrepancy": {
+      "all_hualien_city_stations": 54,
+      "stations_with_reported_discrepancies": 12,
+      "reported_tallied_vs_issued_difference": 738,
+      "votes_attributed_and_deducted_from_wei_mu_cun": 534,
+      "discrepancy_is_not_invalid_votes": true,
+      "amended_station_breakdown": null
+    }
+  },
+  "productionVoteAndWinnerChanges": 0,
+  "byElectionCreated": false
+}
