@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "baselineMain": "5801f75aa39a97ae505ed9eb963667636c3d5001",
+  "release": "release/20261215-historical-proof-archive",
+  "scope": "archive-only; do not repeat formal data or mutate old verification scripts",
+  "accepted": [
+    {
+      "pr": 181,
+      "head": "f5b05e39ade0e8fa62441e8e9af39a946a325766",
+      "files": [
+        {
+          "path": "reports/research-handoffs/1996-assembly-taipei-city-bulletins.md",
+          "blob": "86fa4c4c8097fc951b92dc7962b5611af6eecdfd"
+        },
+        {
+          "path": "sources/history-expansion/research/1996-assembly-taipei-city-bulletins/returns-observations.csv",
+          "blob": "6ce39852181207f7704a5f79e6681db3c22b9573"
+        },
+        {
+          "path": "sources/history-expansion/research/1996-assembly-taipei-city-bulletins/verify.py",
+          "blob": "3b093453ce59272d3bae5717fb22e77ab1ddb4fa"
+        }
+      ],
+      "checks": {
+        "candidateRows": 50,
+        "uniqueKeys": 50,
+        "party": 42,
+        "blank": 5,
+        "explicitNone": 2,
+        "occupation": 1,
+        "returns": 26,
+        "winners": 15,
+        "scopes": 3,
+        "adminAreas": 12,
+        "district3ValidVotes": 475058,
+        "errors": 0
+      },
+      "remaining": "原完整票表、四项统计、现任与原件核验未决，不扩展结论"
+    },
+    {
+      "pr": 465,
+      "head": "88ca6572ac9e0fd438749e4b13aff4c038764a78",
+      "files": [
+        {
+          "path": "reports/research-handoffs/20261208-1994-kinhu-mayoral-tenure.md",
+          "blob": "56a6078e7b6bb43cd80b344cfd0ce717d4aee64a"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-kinhu-mayoral-tenure/verify.py",
+          "blob": "5003bdb9446a72e5e4490b7469be8ef80b9fe10a"
+        }
+      ],
+      "checks": {
+        "existingEvidenceBlob": "df4f2abd262012fa3f9b178098e50e169367edc6",
+        "existingSourceAndRuntimeIncumbency": false,
+        "votes": 3135
+      },
+      "remaining": "旧研究脚本保留历史基线null断言，不自动执行；逐日任免/代理证据、落选者、正式推荐、号次与统计未决"
+    }
+  ],
+  "closed": [
+    {
+      "pr": 487,
+      "head": "d9192f574956c6fa01e3f289be9f1ff33b1f303c",
+      "receipt": 7738071510,
+      "scope": "已采纳研究范围",
+      "newData": 0
+    }
+  ],
+  "inventory": {
+    "total": 975,
+    "open": 226,
+    "merged": 390,
+    "closed": 359,
+    "pagination": "open 100+100+27, closed 100×7+48; then #487 closed"
+  },
+  "newData": 0,
+  "onlineGain": 0,
+  "limitations": [
+    "原PDF本轮未重取，复用已有原件指纹及独立复放回执",
+    "不包含#157接线或其他候选数据",
+    "正式发布仍须必要CI和线上核验"
+  ]
+}

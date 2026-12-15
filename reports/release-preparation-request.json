@@ -1,39 +1,25 @@
 {
   "schemaVersion": 1,
-  "release": "release/20261215-historical-identity-intake",
-  "base": "3da8deacab881f4e97785583dd24d6fb378853a8",
+  "release": "release/20261215-historical-proof-archive",
+  "base": "5801f75aa39a97ae505ed9eb963667636c3d5001",
   "applyTainanGenderCorrection": false,
   "applyCouncilZeroQuotaGroups": false,
   "applyPr157TaoyuanQuota": false,
   "applyPr634MiaoliNotices": false,
   "acceptedCandidates": [
     {
-      "commit": "183211b9652202232bf90ab98ed84f77787bc3e1",
-      "stageRun": 49545299441,
-      "scope": "#343 effective name corrections 2 identities/64 mirrored fields; immutable raw and two held variants"
+      "commit": "f5b05e39ade0e8fa62441e8e9af39a946a325766",
+      "scope": "#181 three missing evidence/archive files, exact blob; 50 identities, 26 returns, zero disagreements"
     },
     {
-      "commit": "fd1fb019692090dd53ecf393f28f018e7d27cd99",
-      "scope": "#129 two incumbency corrections/4 mirrored fields; prior independent local official term evidence and exact reverse replay"
-    },
-    {
-      "commit": "57660cb6a3648a6242c671edb741c4670f355f3e",
-      "scope": "#465 one stale note only; winner records unchanged"
-    },
-    {
-      "commit": "ab1f26db188e1f0d806ca3940f50ccec3cb52df9",
-      "scope": "rebased with both #975 shared-file changes retained; closure receipts #425 and prior inventory"
+      "commit": "88ca6572ac9e0fd438749e4b13aff4c038764a78",
+      "scope": "#465 two historical evidence/archive files only; existing formal decision unchanged"
     }
   ],
   "remaining": [
-    "#157 ten shared quota groups need dedicated runtime adapter and independent original notice verification",
-    "#343 two unresolved names; #129 other candidate fields remain",
-    "#465 other appointment evidence and full returns",
-    "#975 verified live; new candidate requires fresh complete regression and Pages"
-  ],
-  "regressionRepair": {
-    "failedHead": "bb3540497c3a454b2460926b676e1de3a74c1e12",
-    "job": 152585994706,
-    "scope": "Synchronize exact #465 source/runtime note; scope #129 candidate roster adjudications to exact original row and proof, retain all unrelated checks; regenerate audits."
-  }
+    "#157 dedicated group runtime adapter and full tests",
+    "#189 independent original review",
+    "#337 source-layer candidate review",
+    "All unrelated remaining tasks unchanged"
+  ]
 }
