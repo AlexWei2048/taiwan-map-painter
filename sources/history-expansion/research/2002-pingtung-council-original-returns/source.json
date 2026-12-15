@@ -1,0 +1,105 @@
+{
+  "researchDate": "2026-12-06",
+  "electionDate": "2002-01-26",
+  "county": "屏东县",
+  "office": "council",
+  "official_returns": {
+    "pdf": "https://web.cec.gov.tw/api/file/944f16bf-e1ba-46ee-9f99-46b21540a5a5.pdf",
+    "sha256": "97e50e866f22d9f1466ad94c54fd21a3802cf34b8edd74becb01248eae0631a3",
+    "subtotals": {
+      "1": [
+        1,
+        4,
+        7,
+        10,
+        13
+      ],
+      "2": [
+        16,
+        20,
+        24
+      ],
+      "3": [
+        28,
+        32,
+        36,
+        40
+      ],
+      "4": [
+        44,
+        47,
+        50
+      ],
+      "5": [
+        53,
+        55
+      ],
+      "6": [
+        57,
+        59
+      ],
+      "7": [
+        61,
+        62
+      ],
+      "8": [
+        63,
+        78
+      ],
+      "9": [
+        93,
+        96
+      ],
+      "10": [
+        99,
+        104
+      ],
+      "11": [
+        109,
+        112
+      ],
+      "12": [
+        115,
+        118
+      ],
+      "13": [
+        121,
+        124
+      ],
+      "14": [
+        127,
+        128
+      ],
+      "15": [
+        129,
+        131
+      ],
+      "16": [
+        133,
+        134
+      ]
+    }
+  },
+  "primary_crosscheck": {
+    "nccu_candidate_roster": "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=O%3A88%3A8%3E%3A9%3B888888iii%28%28",
+    "findings": "同届政大名录明确支持现有黃木水、李瑪麗、賴金成。保留地方开票表黃木火、李美麗、顏金成异文，不覆盖现库。",
+    "nccu_district_statistics": "https://vote.nccu.edu.tw/cec/vote4211.asp?pass1=O%3A88%3A8%3E%3A9%3B88888",
+    "district_statistics_html_sha256": "3458c97337798b60a201700bf0e6b523a73ceb67b5df32d9c174471bfafb4ed4"
+  },
+  "taskIds": {
+    "geography_verification": "1a73c77a73ca4baa24b4b22f",
+    "boundary_verification": "a5210e5d95cdbabc0ed1711a",
+    "source_verification": "a885a2a54041d1083ff8ea52"
+  },
+  "knownMismatch": {
+    "district": 1,
+    "scope": "屏东市",
+    "printedRegistration": 151254,
+    "existingRegistration": 151532,
+    "printedDistrictVoteCast": 93916,
+    "printedDistrictIssued": 93732,
+    "detail": "PDF13–15分计115所，书面原表两个字段均从115行复算得到。第49所清溪里原表实投777、已领未投0、发出593，少184张，与全区发出票短差相同；这184不能解释与现库选举人数的全部278差，不能用算术改写公告数。",
+    "decision": "依政大同届概况保留151532。地方开票表及分所原值另存；不能说已经裁定两个来源的口径。"
+  },
+  "scopeCorrection": "第9区原表三地門鄉，现有源写地门乡；相同主键组票数3358、选民4815、实投3670、无效312完全吻合，系乡名缺一字，不另建镇级记录。"
+}

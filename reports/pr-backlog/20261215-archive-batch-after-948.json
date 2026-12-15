@@ -1,0 +1,324 @@
+{
+  "schemaVersion": 1,
+  "base": "61dc1f3e4bb5caa523e8278b7bed767b969c5b37",
+  "scope": "Archive-only; no production writes; no automatic task closure; historical research documents are snapshots, not current recommendations. Existing archived scripts are evidence, not automatically executed.",
+  "plans": [
+    {
+      "pr": 259,
+      "head": "735908bc2577794878f597c9f4b5759e2a2e8210",
+      "receipt": "https://github.com/AlexWei2048/taiwan-map-painter/issues/901#issuecomment-7708120635",
+      "added": [
+        {
+          "path": "reports/research-handoffs/20261206-2002-2004-yilan-council-returns.md",
+          "blob": "af1d0d1770feec442b714b71fab95b670a8f9fd9"
+        },
+        {
+          "path": "sources/history-expansion/research/2002-2004-yilan-council-returns/regular-candidate-returns.csv",
+          "blob": "a54fd295200ca69cd277e8cc3451bd679b7c032e"
+        },
+        {
+          "path": "sources/history-expansion/research/2002-2004-yilan-council-returns/regular-council-scope.csv",
+          "blob": "0dec9299b8cd90343c72a40ffa81713a67abd341"
+        },
+        {
+          "path": "sources/history-expansion/research/2002-2004-yilan-council-returns/regular-differences.json",
+          "blob": "21ff0dc873ec1d64a6b2507877de09da9e7d2c42"
+        },
+        {
+          "path": "sources/history-expansion/research/2002-2004-yilan-council-returns/sources.json",
+          "blob": "94b6956b0353f392b11023b5f126712d4bf6a0e1"
+        },
+        {
+          "path": "sources/history-expansion/research/2002-2004-yilan-council-returns/verify.py",
+          "blob": "ae14141d0e814d4c80bc815a6887b05b2c6e98d0"
+        }
+      ],
+      "alreadyPresent": [
+        "sources/history-expansion/research/2002-2004-yilan-council-returns/by-election-staging.json"
+      ]
+    },
+    {
+      "pr": 261,
+      "head": "6de26acdad78afeb8ad4b289e73ac39dccf2035a",
+      "receipt": "https://github.com/AlexWei2048/taiwan-map-painter/issues/901#issuecomment-7708860271",
+      "added": [
+        {
+          "path": "reports/research-handoffs/20261206-1998-pingtung-council-early-returns.md",
+          "blob": "9e73de784b562d34f70e7f7e4664fd4de89f268f"
+        },
+        {
+          "path": "sources/history-expansion/research/1998-pingtung-council-early-returns/district-statistics-differences.csv",
+          "blob": "f3df2627e86c21b203214db526708d79244ca0f0"
+        },
+        {
+          "path": "sources/history-expansion/research/1998-pingtung-council-early-returns/name-variants.csv",
+          "blob": "3c5a5b343c8dd76611776d06f281b36a1a90b1e4"
+        },
+        {
+          "path": "sources/history-expansion/research/1998-pingtung-council-early-returns/source.json",
+          "blob": "503e1dab139264e909a0128cdc3d80b8259a9138"
+        },
+        {
+          "path": "sources/history-expansion/research/1998-pingtung-council-early-returns/town-and-district-statistics.csv",
+          "blob": "bf65cef47ecb1b014522e6798ea94fc3199a4f12"
+        },
+        {
+          "path": "sources/history-expansion/research/1998-pingtung-council-early-returns/town-candidate-returns.csv",
+          "blob": "0eaf8a161a188668baf93882c8719a91d580fec9"
+        },
+        {
+          "path": "sources/history-expansion/research/1998-pingtung-council-early-returns/town-profile-differences.csv",
+          "blob": "82d08f22660953fd268366c4a4641bb7ae124750"
+        },
+        {
+          "path": "sources/history-expansion/research/1998-pingtung-council-early-returns/town-profile-missing.csv",
+          "blob": "a86ceee7f4cccaa38f4bdd37537e9cb8228cd948"
+        },
+        {
+          "path": "sources/history-expansion/research/1998-pingtung-council-early-returns/verify.py",
+          "blob": "949c9e6087da8c2c3660d8a011723883b1e6df1f"
+        },
+        {
+          "path": "sources/history-expansion/research/1998-pingtung-council-early-returns/vote-discrepancies.csv",
+          "blob": "3aacf3f933c71c46ac8be82fde4c5c6f3620d297"
+        }
+      ],
+      "alreadyPresent": []
+    },
+    {
+      "pr": 262,
+      "head": "da849fbe0bbcd011375f0187bd5e920b22795b88",
+      "receipt": "https://github.com/AlexWei2048/taiwan-map-painter/issues/901#issuecomment-7708860271",
+      "added": [
+        {
+          "path": "reports/research-handoffs/20261206-1998-pingtung-council-regional-1-6.md",
+          "blob": "5ca274f88186c2c9de19df00d4f6f39e28ba3786"
+        },
+        {
+          "path": "sources/history-expansion/research/1998-pingtung-council-regional-1-6/differences.csv",
+          "blob": "21353fc06034fd00381c2e4ac7d29b5524300c37"
+        },
+        {
+          "path": "sources/history-expansion/research/1998-pingtung-council-regional-1-6/district-town-statistics.csv",
+          "blob": "ab06849b289d33c6d922a25c9a2ae61bb2a454c4"
+        },
+        {
+          "path": "sources/history-expansion/research/1998-pingtung-council-regional-1-6/source.json",
+          "blob": "1c38f75cbda4685fc04794dd3b7ac88b25634ba2"
+        },
+        {
+          "path": "sources/history-expansion/research/1998-pingtung-council-regional-1-6/town-candidate-votes.csv",
+          "blob": "6daf0e3a729e0edf440733862372e350cda31622"
+        },
+        {
+          "path": "sources/history-expansion/research/1998-pingtung-council-regional-1-6/verify.py",
+          "blob": "9c6bfb2906b7f29ef1e42bd9716f4fa4778f3db5"
+        }
+      ],
+      "alreadyPresent": []
+    },
+    {
+      "pr": 265,
+      "head": "9adbfd57e90bd86de353d7481acd101cd88824a2",
+      "receipt": "https://github.com/AlexWei2048/taiwan-map-painter/issues/901#issuecomment-7708860271",
+      "added": [
+        {
+          "path": "reports/research-handoffs/20261206-2002-pingtung-council-original-returns.md",
+          "blob": "2fb42d738f00d3c0c4bb93464d60095ba47be1fc"
+        },
+        {
+          "path": "sources/history-expansion/research/2002-pingtung-council-original-returns/differences.csv",
+          "blob": "cb524cbfb11cc793780e7899ea11e502f88838c1"
+        },
+        {
+          "path": "sources/history-expansion/research/2002-pingtung-council-original-returns/district-town-statistics.csv",
+          "blob": "a6512b290378961fcd28731168e4a4e3eae2153d"
+        },
+        {
+          "path": "sources/history-expansion/research/2002-pingtung-council-original-returns/district1-precinct-sums.csv",
+          "blob": "d0c1318e193f297deedd096c43db784f641b9e9d"
+        },
+        {
+          "path": "sources/history-expansion/research/2002-pingtung-council-original-returns/internal-arithmetic.csv",
+          "blob": "212f3093f17d7c1f23d57d8630319d5126675d3c"
+        },
+        {
+          "path": "sources/history-expansion/research/2002-pingtung-council-original-returns/nccu-district-statistics.csv",
+          "blob": "422508ebe4ff1c6c221c5626a8298d2b12ee808a"
+        },
+        {
+          "path": "sources/history-expansion/research/2002-pingtung-council-original-returns/source.json",
+          "blob": "6e01332a5e642dcf9fb16bb0034552778dfac493"
+        },
+        {
+          "path": "sources/history-expansion/research/2002-pingtung-council-original-returns/town-candidate-votes.csv",
+          "blob": "dfbd77f0e1dbdf63ec7a8f4e9c65819aeab09ce1"
+        },
+        {
+          "path": "sources/history-expansion/research/2002-pingtung-council-original-returns/verify.py",
+          "blob": "8da40acf6b356c3a1e28a80e3d8a187354ad0dda"
+        }
+      ],
+      "alreadyPresent": []
+    },
+    {
+      "pr": 279,
+      "head": "e24ad81dc2e5544ec88cba4ac04b2a23ea39cdbf",
+      "receipt": "https://github.com/AlexWei2048/taiwan-map-painter/issues/901#issuecomment-7712135296",
+      "added": [
+        {
+          "path": "reports/research-handoffs/1996-assembly-pingtung-incumbency-bulletin.md",
+          "blob": "dfc5ccdcc39ccf85e7ecf21e2ac1a7992fe401b1"
+        },
+        {
+          "path": "sources/history-expansion/research/1996-assembly-pingtung-incumbency-bulletin/verify.py",
+          "blob": "3137409c37f59566c0d2d236e2b6098ed38180c1"
+        }
+      ],
+      "alreadyPresent": [
+        "sources/history-expansion/research/1996-assembly-pingtung-incumbency-bulletin/evidence.json",
+        "sources/history-expansion/research/1996-assembly-pingtung-incumbency-bulletin/printed-registration.tsv"
+      ]
+    },
+    {
+      "pr": 351,
+      "head": "ecabc636dfe434a1a59d3f30fa31b3695da5320c",
+      "receipt": "https://github.com/AlexWei2048/taiwan-map-painter/issues/901#issuecomment-7719599201",
+      "added": [
+        {
+          "path": "reports/research-handoffs/20261207-legislative1998-taipei-county-results.md",
+          "blob": "7ba650e7f4b8b04c03109463f69db0168cc6b810"
+        },
+        {
+          "path": "sources/history-expansion/research/1998-legislative-taipei-county-returns/returns.csv",
+          "blob": "d7585fc598bd5121860843e9087d735ea5d22bb1"
+        },
+        {
+          "path": "sources/history-expansion/research/1998-legislative-taipei-county-returns/sources.json",
+          "blob": "e2b8db4d4c15d2e82226a2b43c607fc2a676764b"
+        },
+        {
+          "path": "sources/history-expansion/research/1998-legislative-taipei-county-returns/verify.py",
+          "blob": "1d82f4c2ba928f9002738edf14f447732ac6b4b2"
+        }
+      ],
+      "alreadyPresent": []
+    },
+    {
+      "pr": 353,
+      "head": "b8b8e24c0a5363de85599d5b183e571d13a50bba",
+      "receipt": "https://github.com/AlexWei2048/taiwan-map-painter/issues/901#issuecomment-7719599201",
+      "added": [
+        {
+          "path": "reports/research-handoffs/20261207-legislative1995-1998-original-winners-and-lists.md",
+          "blob": "8422a4208e75f5547c5d1a3e66d7236911a1ac41"
+        },
+        {
+          "path": "sources/history-expansion/research/1995-1998-legislative-winners-and-list-allocations/county-winners.csv",
+          "blob": "3a44843e193af9432b18c3c07db1cfec68359bce"
+        },
+        {
+          "path": "sources/history-expansion/research/1995-1998-legislative-winners-and-list-allocations/sources.json",
+          "blob": "dbfc728cee88504a8fd41a0f68d54581e871a42b"
+        },
+        {
+          "path": "sources/history-expansion/research/1995-1998-legislative-winners-and-list-allocations/verify.cjs",
+          "blob": "fb5e828cb946b8c9d788a9ea44a0ff190976f781"
+        }
+      ],
+      "alreadyPresent": []
+    },
+    {
+      "pr": 354,
+      "head": "ecceeec635997a0f448bd7b6a854088df2643308",
+      "receipt": "https://github.com/AlexWei2048/taiwan-map-painter/issues/901#issuecomment-7719599201",
+      "added": [
+        {
+          "path": "reports/research-handoffs/20261207-legislative1995-taipei-county-full-return.md",
+          "blob": "00aeb728398a1528ad1e5fab56f8b63d9af7e0a3"
+        },
+        {
+          "path": "sources/history-expansion/research/1995-legislative-taipei-county-full-return/county-return.csv",
+          "blob": "052a741a5f157f9673bc4ca0d02469d064b4092b"
+        },
+        {
+          "path": "sources/history-expansion/research/1995-legislative-taipei-county-full-return/sources.json",
+          "blob": "8c9adf89217f7fe8acab8a38a05956ee6e0b5fd9"
+        },
+        {
+          "path": "sources/history-expansion/research/1995-legislative-taipei-county-full-return/verify.py",
+          "blob": "cc683f48e1ea83de9a503d784c8e595bf3df8e0c"
+        }
+      ],
+      "alreadyPresent": []
+    },
+    {
+      "pr": 358,
+      "head": "8ac96f94625942fc3bdf965fad70e5234432b466",
+      "receipt": "https://github.com/AlexWei2048/taiwan-map-painter/issues/901#issuecomment-7720105143",
+      "added": [
+        {
+          "path": "reports/research-handoffs/20261207-2026-council-post-election-turnout.md",
+          "blob": "86440a43de7baf2746c039c9060fc51a8340b843"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-council-post-election-turnout/cec-overviews.zip",
+          "blob": "f74187c0b83ea43ee002b21bd176fc749b9f4a97"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-council-post-election-turnout/district-turnout.json",
+          "blob": "9cf0b13f96ce3a9808b213a1a62f70e3d99db1ce"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-council-post-election-turnout/verify.py",
+          "blob": "50a21368356a9d59a152bac4c895d12e9acc9705"
+        }
+      ],
+      "alreadyPresent": []
+    },
+    {
+      "pr": 361,
+      "head": "26a8efa5e92bbb5239ac8cdcdb42e3c7e2f36d45",
+      "receipt": "https://github.com/AlexWei2048/taiwan-map-painter/issues/901#issuecomment-7720105143",
+      "added": [
+        {
+          "path": "reports/research-handoffs/20261207-2026-mayor-township-post-election-turnout.md",
+          "blob": "a8df54693e6758b4881973667b87a890d50d56c8"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-mayor-township-post-election-turnout/cec-overviews.zip",
+          "blob": "27d2359d17600291f0fb79d119e32a90a19fd415"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-mayor-township-post-election-turnout/sources.json",
+          "blob": "c73090b246a44c515c37f39baaa8f5fcb01aeb27"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-mayor-township-post-election-turnout/turnout-evidence.csv",
+          "blob": "d39193fe4d4d3095fda1e3353dcbc8cdfe07aeee"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-mayor-township-post-election-turnout/verify.py",
+          "blob": "a8663dd6de472c29a5ae14dbb89df1b92aeb5574"
+        }
+      ],
+      "alreadyPresent": []
+    }
+  ],
+  "remaining": [
+    "#259 turnout/town/party, independent roster/turnout",
+    " #261/#262 printed discrepancies retained per #266; no historic boundary claim",
+    "#265 Pingtung district1 electorate discrepancy 151254/151532 remains",
+    "#279 independent remaining scope not implied",
+    "#351 first notice full text unavailable",
+    "#353/#354 19/18 list discrepancy, name variants; no list or seat change",
+    "#358/#361 no candidate/turnout modifications; retain Dongyin corrected values"
+  ],
+  "increments": {
+    "candidateFields": 0,
+    "voteCells": 0,
+    "turnoutCells": 0,
+    "villageMappings": 0,
+    "accurateBoundaries": 0
+  }
+}

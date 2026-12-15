@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "baseRevision": "90323fec859265119944fbd1abf00d022fb92145",
+  "year": 1995,
+  "pollDate": "1995-12-02",
+  "office": "legislative",
+  "nature": "regular",
+  "contestId": "legislative:1995:regional:台北县:台北县选举区",
+  "taskIds": [
+    "db8b54841a5f0c285738c91b",
+    "f8a7294d3b02361ec9caca12"
+  ],
+  "sources": [
+    {
+      "file": "county95.pdf",
+      "url": "https://web.cec.gov.tw/api/file/a6c12d37-7953-4155-8add-18a57ebcdaa8.pdf",
+      "archiveIndex": "https://web.cec.gov.tw/tpcec/article/16257",
+      "type": "official_county_archived_result_roll",
+      "title": "第三屆立法委員選舉選舉結果清冊・臺灣省第一選舉區臺北縣",
+      "pdfPages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "printedPages": [
+        344,
+        345,
+        346,
+        347
+      ],
+      "sha256": "a3febb5f13df834be13dbcb0b0ccf1b18e574507cd1801e4c449b0067744d434"
+    },
+    {
+      "file": "nccu95.html",
+      "url": "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=J9AA%3DI8888888888iii%28%28",
+      "type": "same_election_candidate_return",
+      "sha256": "81a8f2526c54bf8f2dc677c1218ef42f11af1e6c03ead66917367e5ac8b6dcea"
+    },
+    {
+      "file": "list95.pdf",
+      "url": "https://web.cec.gov.tw/api/file/1e2b67f6-1a6c-4d9e-8a1e-778c1fe1b88c.pdf",
+      "type": "official_printed_nomination_bulletin",
+      "pdfPages": [
+        1
+      ],
+      "printedPages": [
+        3
+      ],
+      "sha256": "2795c35ec8071ca03b221b6a7d5dde9a4bfc65c993635f29b4b42ccf57d24168"
+    }
+  ],
+  "rollMetrics": {
+    "candidates": 50,
+    "nonwinnersNewToOriginalSourceReview": 33,
+    "priorWinnerEvidenceOverlap": 17,
+    "rawBlankRecommendations": 22,
+    "votes": 1414946
+  },
+  "nameFindings": [
+    {
+      "ballotNumber": 46,
+      "source": "鄭達時",
+      "nccu": "鄭逢時",
+      "site": "郑逢时",
+      "status": "retain_site_with_printed_variant",
+      "note": "与#353同一人异文，仅用全表确认原印号次46；不创建新人或重复计入。"
+    },
+    {
+      "ballotNumber": 49,
+      "source": "傅崐成",
+      "nccu": "傅崑成",
+      "site": "傅崐成",
+      "status": "same_person_glyph_variant",
+      "note": "原图与站内字形相同，政大使用异体；均记43,643票及同届当选，不覆盖。"
+    }
+  ],
+  "legacyListCountFollowup": {
+    "priorPr": 353,
+    "party": "民主进步党",
+    "nccuAggregateCount": 18,
+    "officialBulletinPrintedCount": 19,
+    "printedSequences": [
+      [
+        1,
+        10
+      ],
+      [
+        11,
+        19
+      ]
+    ],
+    "lastPrintedNominee": "林聖崇",
+    "printedPage": 3,
+    "pdfPage": 1,
+    "nccuElectedSeats": 11,
+    "status": "19_printed_confirmed_effective_count_still_unresolved",
+    "interpretation": "原选举公报印至第19名；是正面证据支持保留全体刊印名单。没有再撤销或更正文件，不用18删除任何个人，也不能据印发的候选公报直接断定最终口径有误。"
+  },
+  "limitations": [
+    "县票表没有四项投票统计、投票日现任、法定妇保或矢量信息。",
+    "#353当选档页与此清册相邻编印、不算另一独立机构，17条标为互校；新增33条未当选者原档。",
+    "中选会当届最终全国名单候选资格审查及更正文件仍未取得，不反复搜索同一入口。"
+  ]
+}
