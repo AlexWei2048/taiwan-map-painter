@@ -36,11 +36,17 @@ class ReviewCacheTests(unittest.TestCase):
         self.assertEqual(run(snapshot(row()),[])['needsReview'],[1])
         self.assertEqual(run(snapshot(row()),[receipt()],lambda p:None)['needsReview'],[1])
     def test_remaining_or_accepted_not_close(self):
-        for change in (dict(remaining=['missing boundary']),dict(disposition='accepted')):
-            r=receipt();r.update(change)
-            out=run(snapshot(row()),[r])
-            self.assertEqual(out['reuseReview'],[1])
-            self.assertEqual(out['closurePreflight'],[])
+        r=receipt();r['remaining']=['missing boundary']
+        out=run(snapshot(row()),[r])
+        self.assertEqual(out['reusePartialReview'],[1])
+        self.assertEqual(out['reuseReview'],[])
+        self.assertEqual(out['needsReview'],[1])
+        self.assertEqual(out['reasons'][0]['reusableTaskKeys'],r['taskKeys'])
+        self.assertEqual(out['closurePreflight'],[])
+        r=receipt();r['disposition']='accepted'
+        out=run(snapshot(row()),[r])
+        self.assertEqual(out['reuseReview'],[1])
+        self.assertEqual(out['closurePreflight'],[])
     def test_closed_and_nonresearch_never_close(self):
         for p in (row(state='Closed'),row(state='Merged'),row(branch='release/x')):
             self.assertEqual(run(snapshot(p),[receipt()])['closurePreflight'],[])
