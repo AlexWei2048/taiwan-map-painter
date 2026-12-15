@@ -1,25 +1,24 @@
 {
   "schemaVersion": 1,
-  "release": "release/20261215-historical-proof-archive",
-  "base": "5801f75aa39a97ae505ed9eb963667636c3d5001",
+  "release": "release/20261215-council2022-shared-quota",
+  "base": "611307d54ecf108dd913fb5f5fe8e535f657eb06",
   "applyTainanGenderCorrection": false,
   "applyCouncilZeroQuotaGroups": false,
   "applyPr157TaoyuanQuota": false,
   "applyPr634MiaoliNotices": false,
   "acceptedCandidates": [
     {
-      "commit": "f5b05e39ade0e8fa62441e8e9af39a946a325766",
-      "scope": "#181 three missing evidence/archive files, exact blob; 50 identities, 26 returns, zero disagreements"
+      "commit": "5e453de49df7ae5a9c262961d9028671db0b5698",
+      "scope": "#157 ten shared quota groups 35 districts, independent official notice rendered-page verification, node scoped 3/3; raw 2022 snapshot unchanged; exclude temporary workflow."
     },
     {
-      "commit": "88ca6572ac9e0fd438749e4b13aff4c038764a78",
-      "scope": "#465 two historical evidence/archive files only; existing formal decision unchanged"
+      "commit": "e476c8d560061310493f57d4d8d64f77291a59c4",
+      "scope": "#97/#343/#453 fifteen exact historical research files and candidate receipts, no old source overwrite or new numbers."
     }
   ],
   "remaining": [
-    "#157 dedicated group runtime adapter and full tests",
-    "#189 independent original review",
-    "#337 source-layer candidate review",
-    "All unrelated remaining tasks unchanged"
+    "Full release generation, full CI and browser verification of shared quota labels before claiming release",
+    "No legacy archive scripts to be executed automatically",
+    "All unrelated remaining tasks and source conflicts unchanged"
   ]
 }

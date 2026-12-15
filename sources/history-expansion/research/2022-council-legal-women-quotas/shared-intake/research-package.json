@@ -1,0 +1,166 @@
+{
+  "schemaVersion": 2,
+  "baseSha": "3da8deacab881f4e97785583dd24d6fb378853a8",
+  "batchId": "pr157-2022-legal-shared-women-quotas",
+  "owner": "蛋卷",
+  "tasks": [
+    {
+      "queue": "regular",
+      "taskId": "e177e9fc9e8a8c2d2cfc0dd9",
+      "scope": "2022南投县法定妇保共享组；限原印组，不等同整县完成"
+    },
+    {
+      "queue": "regular",
+      "taskId": "569a057b47996bd59d32c7cc",
+      "scope": "2022台东县法定妇保共享组；限原印组，不等同整县完成"
+    },
+    {
+      "queue": "regular",
+      "taskId": "f1b885bcf3ae15443315ccae",
+      "scope": "2022台中市法定妇保共享组；限原印组，不等同整县完成"
+    },
+    {
+      "queue": "regular",
+      "taskId": "9346869140003efa7a8de2e1",
+      "scope": "2022宜兰县法定妇保共享组；限原印组，不等同整县完成"
+    },
+    {
+      "queue": "regular",
+      "taskId": "7609387697d7fab5a215e546",
+      "scope": "2022屏东县法定妇保共享组；限原印组，不等同整县完成"
+    },
+    {
+      "queue": "regular",
+      "taskId": "bade462bcd60108f073c67cb",
+      "scope": "2022新竹县法定妇保共享组；限原印组，不等同整县完成"
+    },
+    {
+      "queue": "regular",
+      "taskId": "8f9ef8c1765655f9767eb1e8",
+      "scope": "2022花莲县法定妇保共享组；限原印组，不等同整县完成"
+    },
+    {
+      "queue": "regular",
+      "taskId": "5a51a52cd72e87f65df6ac63",
+      "scope": "2022高雄市法定妇保共享组；限原印组，不等同整县完成"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "CEC-1113150255-SHARED",
+      "rawPath": "raw/official-notice.pdf",
+      "url": "https://web.cec.gov.tw/api/file/72529fa8-25c6-4260-bcbc-7de268017766.pdf",
+      "locator": "中選務字第1113150255號 附件婦保欄合併格，印／物理5–13頁；逐組頁碼見候選清單",
+      "primary": {
+        "cec": "record",
+        "nccu": "unchecked",
+        "taiwanvotes": "unchecked"
+      }
+    }
+  ],
+  "files": [
+    {
+      "path": "raw/official-notice.pdf",
+      "role": "raw",
+      "sha256": "becab69e962574306eb572633e72a820d9f1bbf58b33d66fdc03c0d40aaa3bfb"
+    },
+    {
+      "path": "group-attachment-candidate.json",
+      "role": "candidate",
+      "sha256": "586ae2a34aedfd1baf4a4418418e28b35d84c3e372ac74f233649ec93504f718"
+    },
+    {
+      "path": "group-source-evidence.json",
+      "role": "evidence",
+      "sha256": "4a8a7e6bbb831dbc5131c580410f0b977a5226d031ab15ed60737fd8f8ab8cea"
+    },
+    {
+      "path": "group-reconciliation.json",
+      "role": "reconciliation",
+      "sha256": "ab930e7a705bb9ab17cd369c08f07dd8eda753cc21e4d9a6d3d2e328a95e8eb1"
+    },
+    {
+      "path": "replay-group-candidate.cjs",
+      "role": "replay",
+      "sha256": "6ec59f066026d463e732d7dcee8410e46699ffa5272960f68440b4f6780e7257"
+    },
+    {
+      "path": "group-remaining.json",
+      "role": "remaining",
+      "sha256": "de13396dadf7192983525f93724619560c1317e0be0bb59850dd99113331b3fa"
+    },
+    {
+      "path": "official-groups-structured.json",
+      "role": "structured",
+      "sha256": "db64668aa5a40cdd07189728a808d3c8ef3e43f6662737332d3ee881f5ab22bf"
+    },
+    {
+      "path": "RUNTIME-PREVIEW.md",
+      "role": "evidence",
+      "sha256": "9fa25db67a8f32f326835b1a7c453b1c22afbf8f843525a7fe7c32acae5625d3"
+    },
+    {
+      "path": "preview-runtime-attachment.cjs",
+      "role": "replay",
+      "sha256": "7db39d9904675e58c63f2b2390181d3046a13eb3c28ae0ec903de902982d6d96"
+    },
+    {
+      "path": "runtime-attachment-receipt.json",
+      "role": "reconciliation",
+      "sha256": "1f5130bc17b75ab7eeb6db7e4c513c96917673ea54dd793c064616f5f4fa2521"
+    }
+  ],
+  "checks": [
+    {
+      "id": "distinct-group-seat-control",
+      "kind": "sum",
+      "parts": [
+        155,
+        6
+      ],
+      "total": 161
+    },
+    {
+      "id": "shared-legal-quota",
+      "kind": "sum",
+      "parts": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        1,
+        0,
+        2,
+        1
+      ],
+      "total": 6
+    },
+    {
+      "id": "shared-group-members",
+      "kind": "sum",
+      "parts": [
+        2,
+        3,
+        2,
+        2,
+        8,
+        2,
+        3,
+        3,
+        5,
+        5
+      ],
+      "total": 35
+    }
+  ],
+  "candidates": [],
+  "specializedCandidate": "group-attachment-candidate.json",
+  "remaining": [
+    "正式采用、挂接、测试及发布由主Chat决定。共享范围不分配到任何成员区，也不能复制为独立名额。",
+    "成员区原数字0作为原始占位保留，不为任何区新分配法定席；全台161只是对账，不是重新分配或改变当选。",
+    "桃园第13区额1已线上采用，排除；同届女当选342及依法定妇保当选人数既有，不在本包修改。",
+    "零组构造带完整成员身份；当前既有显示函数对该类仍展示0席，本批不改文案。"
+  ]
+}
