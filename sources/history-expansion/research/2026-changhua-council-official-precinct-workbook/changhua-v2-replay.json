@@ -1,0 +1,141 @@
+{
+  "candidateStationHashes": {
+    "mountain": "56c180b8530e4540390b1157e21448cd528162c2277f42ed74e4b9d3d762b3e9",
+    "plains": "6eacdfb14db866dd29db5fc19d6f5a8701d0de0a3d38df97c8fda04a022b464d",
+    "regional": "4dfe5b6549ae15ffb319dad8e3a0092f3c43c41599cced93f042b21d18afc3d6"
+  },
+  "existingReleaseStationBallotKeys": 20276,
+  "newVillageMappings": 0,
+  "newVillageVotes": 0,
+  "note": "The normalized pack exists only in temporary memory/cache. Existing archived scope rows retain original grain.",
+  "officialReplayScriptSha256": "fb79c32010ce09dba7b355974a8f23b55efd95e7b65d9604cec746f407751cd3",
+  "originalManifestSha256": "92952eb7cfbb513f9d88b47cd3ff600c3a583db4466177b3601bb391b6d46c41",
+  "overlapStationBallotKeys": 0,
+  "productionWrites": 0,
+  "publishedFourCityManifestSha256": "7dc9d6511bd7b4e51623db1a25e1c2a497a3ebb00261f5b32767659ded558131",
+  "referenceMain": "595d304863c979d0d446ab2e885d4c3e0b757838",
+  "regionalLabelVariants": [
+    {
+      "existingOfficial": "磚磘里",
+      "original": "磚里",
+      "station": "0096"
+    },
+    {
+      "existingOfficial": "磚磘里",
+      "original": "磚里",
+      "station": "0097"
+    },
+    {
+      "existingOfficial": "磚磘里",
+      "original": "磚里",
+      "station": "0098"
+    },
+    {
+      "existingOfficial": "下廍里",
+      "original": "下里",
+      "station": "0129"
+    },
+    {
+      "existingOfficial": "下廍里",
+      "original": "下里",
+      "station": "0130"
+    },
+    {
+      "existingOfficial": "下廍里",
+      "original": "下里",
+      "station": "0131"
+    },
+    {
+      "existingOfficial": "下廍里",
+      "original": "下里",
+      "station": "0132"
+    },
+    {
+      "existingOfficial": "下廍里",
+      "original": "下里",
+      "station": "0133"
+    },
+    {
+      "existingOfficial": "寶廍里",
+      "original": "寶里",
+      "station": "0138"
+    },
+    {
+      "existingOfficial": "廍子村",
+      "original": "子村",
+      "station": "0719"
+    },
+    {
+      "existingOfficial": "瓦磘村",
+      "original": "瓦村",
+      "station": "0727"
+    },
+    {
+      "existingOfficial": "頂廍村",
+      "original": "頂村",
+      "station": "1051"
+    }
+  ],
+  "replay": {
+    "ballots": {
+      "mountain": {
+        "stationRows": 1087,
+        "voteCells": 8696
+      },
+      "plains": {
+        "stationRows": 1087,
+        "voteCells": 2174
+      },
+      "regional": {
+        "stationRows": 1087,
+        "voteCells": 11358
+      }
+    },
+    "code": "10007",
+    "counts": {
+      "continuationRows": 180,
+      "stationRows": 3261,
+      "voteCells": 22228
+    },
+    "county": "彰化县",
+    "districts": 10,
+    "manifestSha256": "3e2ac2cce605a47ce38916415b92545e3efa54709a2684c8d0bd6c2d063457df",
+    "member": "全國投開票所一覽表/計票/10007彰化縣/縣表3-2-10007(彰化縣)-115年彰化縣縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+    "packageSha256": "73779c48ac169a5c34916ed520145358b9b4b603dd8c292ef698b9b5fa3b66be",
+    "primary": {
+      "cec": "record",
+      "nccu": "unchecked",
+      "taiwanvotes": "unchecked"
+    },
+    "regionalVillagesChecked": 591,
+    "researchPR": 821,
+    "sourceHead": "4793dc3ee0e532d8a664dcc22901e718db3fa3bb",
+    "townSubtotalCells": {
+      "mountain": 390,
+      "plains": 234,
+      "regional": 427
+    },
+    "villageShardSha256": "61dcbf2b5fcc5986c79c240bbb1172b58f1f253ba382f2b8792ae18c7ff3aad9",
+    "workbookSha256": "3bf86d6fa07824ed2267536e88fe9e31650b2f91733a5ca3bff3dd2856c5cf10"
+  },
+  "researchArchives": {
+    "mountain": {
+      "heldScopeRowsSeparate": 1087,
+      "statisticsRows": 1087,
+      "votes": 8696
+    },
+    "plains": {
+      "heldScopeRowsSeparate": 1087,
+      "statisticsRows": 1087,
+      "votes": 2174
+    },
+    "regional": {
+      "heldScopeRowsSeparate": 0,
+      "statisticsRows": 1087,
+      "votes": 11358
+    }
+  },
+  "sourceHead": "4793dc3ee0e532d8a664dcc22901e718db3fa3bb",
+  "sourceResearchPR": 821,
+  "status": "read_only_candidate_replayed_not_production"
+}
