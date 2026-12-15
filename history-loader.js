@@ -111,7 +111,7 @@
  Object.assign(versions,{'history-villages.js':'20261212-index-interaction1','history-villages.css':'20261212-index-interaction1'});
  for(const file of ['history-villages.js','history-2022.js','history-village-core.js','history-coverage.js'])versions[file]='20261212-notices5';
  versions['history-observation-ui.js']='20261213-overview-workbook1';
- versions['history-observation-core.js']='20261213-overview-workbook1';
+ versions['history-observation-core.js']='20261215-spectrum-scope2';
  for(const file of ['history-village-core.js','history-villages.js','history-villages.css','history-workspace.js','history-2022.js','history-early-workspace.js','history-by-election-ui.js'])versions[file]='20261213-canvas-legend-order3';
  versions['history-villages.js']='20261213-party-legend1';
  for(const file of ['history-core.js','history-2022.js','history-early-workspace.js','history-by-election-ui.js'])versions[file]='20261213-dropdown-reconcile1';
