@@ -364,6 +364,16 @@
   return {...shard,candidacies:shard.candidacies.map(x=>x===cs[0]?{...x,incumbent_at_election:true,incumbent_at_election_original:false,incumbent_source:proof}:x),rows:shard.rows.map(x=>x===rs[0]?{...x,incumbent:true}:x)};
  }
 
+ const lienchiangTownshipTenureFixes=[{"year":1998,"date":"1998-01-24","name":"王大捷","town":"莒光乡","number":2,"votes":380,"start":"1994-03-01","end":"1998-02-28","url":"https://www.chukuang.gov.tw/Chhtml/Detail/2579?mcid=52317","locator":"第八节莒光乡公所，第五届任期"},{"year":2002,"date":"2002-01-26","name":"王朝生","town":"北竿乡","number":1,"votes":450,"start":"1998-03-01","end":"2006-03-01","url":"https://www.beigan.gov.tw/Chhtml/content/2199","locator":"历任乡长王朝生条","corroboration":"https://www.beigan.gov.tw/chhtml/Detail/2347?mcid=32449"}];
+ function enrichLienchiangTownshipTenure(shard){
+  const fix=lienchiangTownshipTenureFixes.find(f=>f.year===shard.year);if(!fix)return shard;
+  const contestId=fix.year+'-township:连江县:regional:'+fix.town,id=contestId+':'+fix.number;
+  const cs=shard.candidacies.filter(c=>c.candidacy_id===id),ds=shard.contests.filter(c=>c.contest_id===contestId),rs=shard.rows.filter(r=>r.type==='township'&&r.level==='town'&&r.county==='连江县'&&r.electorate==='regional'&&r.town===fix.town&&Number(r.number)===fix.number&&r.name===fix.name);
+  if(cs.length!==1||rs.length!==1||ds.length!==1||ds[0].election_date!==fix.date||!(fix.start<=fix.date&&fix.date<fix.end)||cs[0].contest_id!==contestId||cs[0].candidate_name!==fix.name||cs[0].candidate_name_official!==fix.name||Number(cs[0].ballot_number)!==fix.number||cs[0].votes!==fix.votes||rs[0].votes!==fix.votes||cs[0].incumbent_at_election!==false||rs[0].incumbent!==false)throw Error('连江县乡镇首长任期证据与原快照不符：'+id);
+  const proof={source_url:fix.url,source_locator:fix.locator,corroboration_url:fix.corroboration||null,source_report:'sources/history-expansion/research/lienchiang-township-1990-2005-tenure/incumbency-sources.json',source_head:'7bcbe71a47acbb288f581e7828d2082a1934fc2b',method:'official_continuous_term_contains_polling_date',election_date:fix.date,term_start:fix.start,term_end:fix.end,note:'公所明确任期跨投票日；旧中选会布尔值保留，三源同口径仍待核；同机构传略非独立第二源。'};
+  return {...shard,candidacies:shard.candidacies.map(c=>c===cs[0]?{...c,incumbent_at_election:true,incumbent_at_election_original:false,incumbent_source:proof}:c),rows:shard.rows.map(r=>r===rs[0]?{...r,incumbent:true}:r)};
+ }
+
  async function load(year,fetcher=root.fetch){
   if(!Object.values(YEARS).some(list=>list.includes(year))||year===2022)throw Error('不支持的地方选举年份');
   return pending.get(year,async()=>{
@@ -375,7 +385,7 @@
    const shard=await response.json();
    if(shard.schemaVersion!==2||shard.year!==year||!shard.rows?.length||!shard.candidacies?.length||
       !shard.contests?.length||!shard.elections?.length)throw Error('历史选举数据不完整');
-   const loaded=enrich1998HsinchuIncumbency(enrich1998LienchiangIncumbency(reconcile2002KaohsiungParty(reconcile2006KaohsiungIndigenous(reconcile1994KaohsiungIndigenous(enrich2002Incumbency(fillRegionalCouncilQuotas(applyCouncilSupplement(shard,supplement))))))));
+   const loaded=enrichLienchiangTownshipTenure(enrich1998HsinchuIncumbency(enrich1998LienchiangIncumbency(reconcile2002KaohsiungParty(reconcile2006KaohsiungIndigenous(reconcile1994KaohsiungIndigenous(enrich2002Incumbency(fillRegionalCouncilQuotas(applyCouncilSupplement(shard,supplement)))))))));
    // #308: correct report grouping only; the historical legal geometry is still unverified.
    if(year!==1998)return loaded;
    const six=loaded.contests.find(d=>d.contest_id==='1998-council:花莲县:plains:第6选举区'),seven=loaded.contests.find(d=>d.contest_id==='1998-council:花莲县:plains:第7选举区');
@@ -1125,7 +1135,7 @@
   }
   return [...new Set(names.filter(n=>typeof n==='string'&&n.trim()).map(normalize))];
  }
- const api={applyLienchiang1994CouncilEvidence,applyHualien1994CouncilEvidence,applyHsinchu1994CouncilEvidence,councilTownViewData,councilTownDetail2026,availableCounties,merge2002TaipeiAdjudicatedProfiles,mergeConflictTownProfiles,mergeNccuCouncilTownVerification,reconcile2005IndigenousTownCodes,reconcile2006KaohsiungIndigenous,merge2006KaohsiungCouncilTownProfiles,merge2002NantouCouncilTownProfiles,merge2002LienchiangCouncilTownProfiles,merge2005HsinchuCouncilTownProfiles,mergeCouncilTownProfiles,reconcile1994KaohsiungIndigenous,assemble1994CouncilTownArchive,validateCouncilTownArchive,loadCouncilTownArchive,trendSummarySourceVersion,reconcile2022Council,YEARS,years,yearLabel,cycleYear,load,loadCycle,geometry,councilMap,applyCouncilSupplement,fillRegionalCouncilQuotas,correctElectionDates,enrichLegacyGender,enrich2002Incumbency};
+ const api={applyLienchiang1994CouncilEvidence,applyHualien1994CouncilEvidence,applyHsinchu1994CouncilEvidence,councilTownViewData,councilTownDetail2026,availableCounties,merge2002TaipeiAdjudicatedProfiles,mergeConflictTownProfiles,mergeNccuCouncilTownVerification,reconcile2005IndigenousTownCodes,reconcile2006KaohsiungIndigenous,merge2006KaohsiungCouncilTownProfiles,merge2002NantouCouncilTownProfiles,merge2002LienchiangCouncilTownProfiles,merge2005HsinchuCouncilTownProfiles,mergeCouncilTownProfiles,reconcile1994KaohsiungIndigenous,assemble1994CouncilTownArchive,validateCouncilTownArchive,loadCouncilTownArchive,trendSummarySourceVersion,reconcile2022Council,YEARS,years,yearLabel,cycleYear,load,loadCycle,geometry,councilMap,applyCouncilSupplement,fillRegionalCouncilQuotas,correctElectionDates,enrichLegacyGender,enrich2002Incumbency,enrichLienchiangTownshipTenure};
  if(typeof module!=='undefined'&&module.exports)module.exports=api;
  else root.HistoryLocal=api;
 })(typeof window==='undefined'?{}:window);

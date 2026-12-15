@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "baselineMain": "d2ad90d28136e380f3e50b773723a57295608f51",
+  "activeRelease": 975,
+  "sourcePRs": [
+    {
+      "number": 129,
+      "head": "7bcbe71a47acbb288f581e7828d2082a1934fc2b",
+      "independentReviewReceipt": 7735743070,
+      "mainRawReplay": [
+        {
+          "year": 1998,
+          "blob": "c48d770280f510f24869cc3ca72f2f878215abdc",
+          "pointers": [
+            "/candidacies/2999/incumbent_at_election",
+            "/rows/3079/incumbent"
+          ],
+          "votes": 380,
+          "reversible": true
+        },
+        {
+          "year": 2002,
+          "blob": "9c25813d230886641d87b3914c833bc3b3d6869b",
+          "pointers": [
+            "/candidacies/3170/incumbent_at_election",
+            "/rows/3249/incumbent"
+          ],
+          "votes": 450,
+          "reversible": true
+        }
+      ],
+      "fields": 2,
+      "mirrors": 4
+    },
+    {
+      "number": 343,
+      "head": "3a9081028c74eb7e972dcec5f3827f1b0899f979",
+      "previousCandidate": "183211b9652202232bf90ab98ed84f77787bc3e1",
+      "previousSpecializedRun": 49545299441,
+      "reviewedNames": 2,
+      "mirrors": 64
+    }
+  ],
+  "formalGain": 0,
+  "onlineGain": 0,
+  "limitations": [
+    "#129 raw values checked and reversible in isolated main-Chat replay; Node/browser/official release not run for this candidate yet",
+    "prior independent source review reused; three primary incumbency sources unchecked",
+    "#343 two held variants remain; no new independent original retrieval",
+    "reconcile cache keys against post-975 main before release"
+  ]
+}

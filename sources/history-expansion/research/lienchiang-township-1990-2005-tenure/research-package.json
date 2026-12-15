@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 2,
+  "baseSha": "5492ebcde86dfecbeb898411b95123b6ca2f3de1",
+  "batchId": "pr129-independent-matched-incumbency-pair",
+  "owner": "蛋卷",
+  "tasks": [
+    {
+      "queue": "regular",
+      "taskId": "17a509c1d888ce37535b7a18",
+      "scope": "1998-01-24 莒光乡 王大捷 投票日现任"
+    },
+    {
+      "queue": "regular",
+      "taskId": "63bf1549673d2d7a196928fe",
+      "scope": "2002-01-26 北竿乡 王朝生 投票日现任"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "chukuang",
+      "url": "https://www.chukuang.gov.tw/Chhtml/Detail/2579?mcid=52317",
+      "locator": "第八节莒光乡公所，五、六届原段：1994-03-01至1998-02-28；继任者1998-03-01起",
+      "rawPath": "source-excerpts/chukuang.txt",
+      "primary": {
+        "cec": "unchecked",
+        "taiwanvotes": "unchecked",
+        "nccu": "unchecked"
+      }
+    },
+    {
+      "id": "beigan",
+      "url": "https://www.beigan.gov.tw/Chhtml/content/2199",
+      "locator": "历任乡长逐项任期：王朝生87-03-01至95-03-01",
+      "rawPath": "source-excerpts/beigan.txt",
+      "primary": {
+        "cec": "unchecked",
+        "taiwanvotes": "unchecked",
+        "nccu": "unchecked"
+      }
+    },
+    {
+      "id": "gazette",
+      "url": "https://www.beigan.gov.tw/chhtml/Detail/2347?mcid=32449",
+      "locator": "北竿乡公所·历任乡长传略·王朝生，91年连任；与公所任期表属同机构",
+      "rawPath": "source-excerpts/gazette.txt",
+      "primary": {
+        "cec": "unchecked",
+        "taiwanvotes": "unchecked",
+        "nccu": "unchecked"
+      }
+    },
+    {
+      "id": "news",
+      "url": "https://www.matsu-news.gov.tw/news/article/51530?type=1",
+      "locator": "同期报道北竿“現任鄉長王朝生同額參選”；页面日期与正文“昨天”不齐，引用仅认定现任，不作日期凭证",
+      "rawPath": "source-excerpts/news.txt",
+      "primary": {
+        "cec": "unchecked",
+        "taiwanvotes": "unchecked",
+        "nccu": "unchecked"
+      }
+    }
+  ],
+  "files": [
+    {
+      "path": "source-excerpts/chukuang.txt",
+      "role": "raw",
+      "sha256": "d6417e23e3687ed521b5eacc14532c813ac8c0e18051f5e04d77e545c9ef2ef1"
+    },
+    {
+      "path": "source-excerpts/beigan.txt",
+      "role": "raw",
+      "sha256": "300d93b2050d3d1ea6d88c97601c36b7ddf880b1368a4a3de9fec1e0cd5ba29d"
+    },
+    {
+      "path": "source-excerpts/gazette.txt",
+      "role": "raw",
+      "sha256": "536a0ac55f027168d0f838234dac206524fb32dfa90fc2de3b312e109b903b88"
+    },
+    {
+      "path": "source-excerpts/news.txt",
+      "role": "raw",
+      "sha256": "72d877cd54226a6613f2f6e304565620960fd811d11c9bcbcd2c854c4678d454"
+    },
+    {
+      "path": "incumbency-sources.json",
+      "role": "evidence",
+      "sha256": "adba21195fa7c681853b0a188e677cf216537e079ba6d5b99eeae15f92e1c19a"
+    },
+    {
+      "path": "incumbency-intake.json",
+      "role": "structured",
+      "sha256": "ade8589779ac916dc1ca42b916a0ec0328fdb042a76f1e94a0889881f4b9be4c"
+    },
+    {
+      "path": "incumbency-reconciliation.json",
+      "role": "reconciliation",
+      "sha256": "f6c45bcc0b2942b21050438157f048b64f3196f4062b8486aa7154a2835455fc"
+    },
+    {
+      "path": "incumbency-remaining.json",
+      "role": "remaining",
+      "sha256": "5b20827510a3d9cb41e1b3f4b1093560806ba08565511a8bd8d82856a95f1343"
+    },
+    {
+      "path": "replay-incumbency-pair.cjs",
+      "role": "replay",
+      "sha256": "e67dc8c884b68294427745cada56abc1ab53fd4d67f6ee9b18c14dba417c92e2"
+    },
+    {
+      "path": "incumbency-field-candidate.json",
+      "role": "candidate",
+      "sha256": "0fb6354ba62486c714a80a01279f6556aade7168c89822565a6fdc489e7eefb3"
+    }
+  ],
+  "checks": [
+    {
+      "id": "mirror-field-coverage",
+      "kind": "sum",
+      "parts": [
+        2,
+        2
+      ],
+      "total": 4
+    }
+  ],
+  "candidates": [],
+  "specializedCandidate": "incumbency-field-candidate.json",
+  "remaining": [
+    "三大票源同口径现任字段未重取；地方乡公所跨投票日任期及北竿同期报道是该字段的直接证据。",
+    "四网页实际返回200并保留完整响应指纹和精确定位；仓库只保存支持结论的短摘录，不重复发布全文。",
+    "同期报纸日期栏与正文昨天用语有歧义，以项目既有投票日期，不用报纸日期倒推。",
+    "不关闭两上位来源核验任务；不涉及其他年份、其他人、补选、票数、席次。"
+  ]
+}

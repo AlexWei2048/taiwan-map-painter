@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "base": "5492ebcde86dfecbeb898411b95123b6ca2f3de1",
+  "reviewHead": "3a9081028c74eb7e972dcec5f3827f1b0899f979",
+  "rawBlob": "ce812580a7159b099febee68f69bae2105071320",
+  "previousAdjudicationBlob": "13ef0c998d7a8d50a126d59ef261c8e58fe078cc",
+  "pr": 343,
+  "reviewed": 2,
+  "mirrorValues": 64,
+  "scope": "candidate runtime overlay; immutable raw; existing adopted roster and initial winner notice corroboration",
+  "counts": {
+    "identityFields": 4,
+    "districtRows": 2,
+    "townRows": 58
+  },
+  "unchanged": {
+    "votes": true,
+    "seats": true,
+    "statistics": true,
+    "geography": true
+  },
+  "held": [
+    {
+      "district": "桃園縣",
+      "key": 3,
+      "registration": "林禧模",
+      "nccu": "林僖模",
+      "votes": 46246
+    },
+    {
+      "district": "新竹縣",
+      "key": 1,
+      "registration": "李庭增",
+      "nccu": "李庭階",
+      "votes": 1409
+    }
+  ],
+  "limitations": [
+    "registration full original not independently retrieved in this turn; archived derivative and existing roster/notice evidence reused",
+    "NCCU and TaiwanVotes registration fields unchecked",
+    "formal CI and release not yet passed"
+  ],
+  "formalGain": 0,
+  "onlineGain": 0
+}
