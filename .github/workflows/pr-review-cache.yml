@@ -10,6 +10,7 @@ on:
       - 'scripts/pr_close_batch.py'
       - 'scripts/test_pr_close_batch.py'
       - 'config/pr-closure-policy.json'
+      - '.github/workflows/pr-closure-rehearsal.yml'
       - 'reports/pr-backlog/review-cache-v1.json'
       - 'reports/pr-backlog/20261216-review-cache-migration-batch1.json'
       - '.github/workflows/pr-review-cache.yml'
