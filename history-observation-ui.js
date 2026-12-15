@@ -417,6 +417,27 @@ async function byOverview(c,filters,redraw){
  }catch(e){if(alive())body.replaceChildren(el('p','补选资料读取失败：'+e.message))}
 }
 
+function stationArchiveDownload(parent,c,st,ballot){
+ if(![2014,2026].includes(Number(c.year))||!['mayor','council','township'].includes(c.office)||(Number(c.year)===2014&&c.office==='township')||!['all','county'].includes(st.scope)||(st.scope==='county'&&n(st.county)!=='花莲县'))return;
+ const wrap=el('div',undefined,'data-help'),b=el('button','花莲县逐所档案（JSON）');b.type='button';wrap.append(b);parent.append(wrap);
+ b.onclick=async()=>{
+  b.disabled=true;const result=el('div');wrap.append(result);
+  try{
+   const m=await overviewJson('assets/village-precincts/hualien-intake.json?v=20261215');
+   if(m.schemaVersion!==1||m.countyCode!=='10015'||!Array.isArray(m.files))throw Error('档案索引不正确');
+   const files=m.files.filter(f=>Number(f.year)===Number(c.year)&&f.office===c.office&&(ballot==='all'||ballot===f.ballot||c.office!=='council'));
+   if(!files.length){result.textContent='该票种暂无已收录逐所档案。';return}
+   result.append(el('p','仅花莲县逐所档案；并非村里边界或完整村里得票。2026年保留初次开票口径。'));
+   const labels={regional:'区域',plains:'平地少数民族',mountain:'山地少数民族'};
+   for(const f of files){
+    const expected='assets/village-precincts/'+f.year+'-'+f.office+'-'+f.ballot+'-hualien.json';
+    if(f.file!==expected||!Object.hasOwn(labels,f.ballot))throw Error('档案路径不正确');
+    const line=el('div'),a=el('a',labels[f.ballot]+' · '+f.stationRows+'所 · '+(f.voteCells?f.voteCells+'票格':'仅投票统计'));
+    a.href=f.file;a.download=f.file.split('/').pop();line.append(a);result.append(line)
+   }
+  }catch(e){result.textContent='逐所档案读取失败：'+e.message;b.disabled=false;b.onclick=()=>{result.remove();stationArchiveDownload(parent,c,st,ballot);wrap.remove()}}
+ }
+}
 function singleOverviewView(s,c,filterHost=host){
  const W=root.HistoryWorkspace,Core=root.HistoryCore;
  host.append(el('h3','选举概况 · '+(root.HistoryCandidateArchive?.offices?.[c.office]||C.offices?.[c.office]||({'governor':'台湾省长','provincial-council':'台湾省议员','national-assembly':'“国大代表”'}[c.office])||c.office)+(overviewNature==='by-election'&&['mayor','council','township','legislative'].includes(c.office)?' · 补选':' · '+label(c.year,c.office))),el('p','按当届选区及实际投票统计。地方得票与法定当选结果分别显示；缺失不作零值。','data-help'));
@@ -454,6 +475,7 @@ function singleOverviewView(s,c,filterHost=host){
  const chart=el('div',undefined,'history-overview-charts');W.renderSharedOverviewCharts(chart,o,selection);host.append(chart);
  const downloadBar=el('div',undefined,'observation-toolbar');host.append(downloadBar);
  const sheet=overviewExport(downloadBar,stem+'-选举数据');
+ stationArchiveDownload(downloadBar,c,st,ballot);
  const fields=['选举人数','投票人数','有效票','无效票','投票率（%）','有效率（%）','候选人数','当选人数','统计说明'];
  const metricRows=g=>[g.registeredVoters,g.ballotsCast,g.validVotes,g.invalidVotes,g.partial?.turnout?null:ovRatio(g.ballotsCast,g.registeredVoters),g.partial?.validRate||ovCount(g.invalidVotes)&&g.validVotes+g.invalidVotes!==g.ballotsCast?null:ovRatio(g.validVotes,g.ballotsCast),g.hidePeopleMetrics?null:g.candidateCount,g.hidePeopleMetrics||g.partial?.electedCount?null:g.electedCount,note].map(x=>x??'');
  const separated=W.separateOverviewBallots(o);

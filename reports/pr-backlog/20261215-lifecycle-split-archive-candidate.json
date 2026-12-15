@@ -1,0 +1,208 @@
+{
+  "schemaVersion": 1,
+  "baselineMain": "2c396d394eab4ea375094b10cec26cb37dc7d641",
+  "status": "candidate_pending_release",
+  "scope": "exact missing research files only; existing enhanced assets preserved",
+  "formalDataDelta": 0,
+  "onlineDataDelta": 0,
+  "eggrollReceipt": 7728702680,
+  "formal2024TurnoutBlob": "23c795c10a154df2dfb3e83df41aa6cf42cc56a7",
+  "mergedSuccessor": {
+    "number": 382,
+    "head": "83707bc6eb7aba742c8b941b061d9a77981378ac",
+    "state": "reported_adopted_split_scope"
+  },
+  "existingSplitGroups": 24,
+  "existingSplitFields": 96,
+  "records": [
+    {
+      "number": 373,
+      "head": "ff5f8b08a824b5ce544b65e7e665edbf0f5382d3",
+      "githubState": "open",
+      "implementationState": "adopted_values_reported_archive_candidate",
+      "evidenceFiles": [
+        {
+          "path": "reports/research-handoffs/20261207-taoyuan2024-five-ballots.md",
+          "headBlob": "d88b9a0c0a1a7587c0bb156dc6b925a6cfd6f941",
+          "baseState": "absent"
+        },
+        {
+          "path": "sources/history-expansion/research/2024-taoyuan-five-ballots/verify.py",
+          "headBlob": "1708fe2bc7fa214e3dbba84593f0f55e4485f5e1",
+          "baseState": "absent"
+        }
+      ],
+      "remaining": "current 2024 turnout asset unchanged across #958; verify post-release evidence archive before closing research scope; source/boundary tasks retained",
+      "formalDataDelta": 0,
+      "onlineDataDelta": 0
+    },
+    {
+      "number": 381,
+      "head": "e8f8b677e656281bbe913376b87cc6443de721c4",
+      "githubState": "open",
+      "implementationState": "adopted_values_reported_archive_candidate",
+      "evidenceFiles": [
+        {
+          "path": "reports/research-handoffs/20261207-2024-kaohsiung-regional-turnout.md",
+          "headBlob": "de94c79f74bed32517d0d462b41c5820a65003e0",
+          "baseState": "absent"
+        },
+        {
+          "path": "sources/history-expansion/research/2024-kaohsiung-regional-turnout/verify.py",
+          "headBlob": "bbd2868ad1c289846058876003bfef0da8902dae",
+          "baseState": "absent"
+        }
+      ],
+      "remaining": "current 2024 turnout asset unchanged across #958; verify post-release evidence archive before closing research scope; source/boundary tasks retained",
+      "formalDataDelta": 0,
+      "onlineDataDelta": 0
+    },
+    {
+      "number": 385,
+      "head": "a8bb83aa3095fc4d84524d3a27560667010f4863",
+      "githubState": "open",
+      "implementationState": "adopted_values_reported_archive_candidate",
+      "evidenceFiles": [
+        {
+          "path": "reports/research-handoffs/20261207-2024-new-taipei-regional-turnout.md",
+          "headBlob": "c367a8c4f8e5248d91694579106f57864aeded92",
+          "baseState": "absent"
+        },
+        {
+          "path": "sources/history-expansion/research/2024-new-taipei-regional-turnout/verify.py",
+          "headBlob": "1be38071615dab504676ed51f403d15f59d15d3d",
+          "baseState": "absent"
+        }
+      ],
+      "remaining": "current 2024 turnout asset unchanged across #958; verify post-release evidence archive before closing research scope; source/boundary tasks retained",
+      "formalDataDelta": 0,
+      "onlineDataDelta": 0
+    },
+    {
+      "number": 387,
+      "head": "91ab56ae39650db2021b2c2890e38d72ea6e7c22",
+      "githubState": "open",
+      "implementationState": "adopted_values_reported_archive_candidate",
+      "evidenceFiles": [
+        {
+          "path": "reports/research-handoffs/20261207-2024-taipei-five-ballots.md",
+          "headBlob": "470e70138e81100bc1dc1013a8d15d395a534e75",
+          "baseState": "absent"
+        },
+        {
+          "path": "sources/history-expansion/research/2024-taipei-five-ballots/verify.py",
+          "headBlob": "82e702a2dd7f09a78e7b3f63e8ffe03264839182",
+          "baseState": "absent"
+        }
+      ],
+      "remaining": "current 2024 turnout asset unchanged across #958; verify post-release evidence archive before closing research scope; source/boundary tasks retained",
+      "formalDataDelta": 0,
+      "onlineDataDelta": 0
+    },
+    {
+      "number": 388,
+      "head": "9ffe4bfc81aefec04d4f0b95c0627f3ce85ea41b",
+      "githubState": "open",
+      "implementationState": "adopted_values_reported_archive_candidate",
+      "evidenceFiles": [
+        {
+          "path": "reports/research-handoffs/20261207-2024-tainan-hsinchu-regional-splits.md",
+          "headBlob": "27a44040257c5cecba265834a43c5a6b1f493396",
+          "baseState": "absent"
+        },
+        {
+          "path": "sources/history-expansion/research/2024-tainan-hsinchu-regional-splits/verify.py",
+          "headBlob": "011d84a87af70861d36617cfd1b70bcc1246b3c2",
+          "baseState": "absent"
+        }
+      ],
+      "remaining": "current 2024 turnout asset unchanged across #958; verify post-release evidence archive before closing research scope; source/boundary tasks retained",
+      "formalDataDelta": 0,
+      "onlineDataDelta": 0
+    },
+    {
+      "number": 384,
+      "head": "153f1b11e68d31aaa87c1f8b30e733c7b81e771b",
+      "githubState": "closed",
+      "implementationState": "valid_evidence_archive_candidate",
+      "evidenceFiles": [
+        {
+          "path": "sources/history-expansion/research/2020-penghu-local-election-night/evidence.json",
+          "headBlob": "fb2a0ce77d9c4cc1091aa2a400bb8c0369da25cc",
+          "baseState": "absent"
+        },
+        {
+          "path": "sources/history-expansion/research/2020-taichung-four-ballots/evidence.json",
+          "headBlob": "ee0eb7030284ea220d6e1ea6940a3b768b5c9223",
+          "baseState": "absent"
+        }
+      ],
+      "remaining": "successor #401; do not restore old JS or reopen; source scope pending",
+      "formalDataDelta": 0,
+      "onlineDataDelta": 0
+    }
+  ],
+  "releaseReceipt": {
+    "number": 958,
+    "head": "d9056a378b3c992e34b06e642656ce8d4f3f3b9c",
+    "merge": "2c396d394eab4ea375094b10cec26cb37dc7d641",
+    "releaseReady": 49497026747,
+    "visual": 49497026790,
+    "pages": 49498801940,
+    "verifyLive": 49498803315,
+    "exactPublicFiles": "15/15",
+    "performance": 49498803350,
+    "priorReleaseDataDelta": {
+      "voteCells": 6665,
+      "stationRows": 2174,
+      "statisticsFields": 8696
+    },
+    "receipt": 7728793107
+  },
+  "closedReceipts": [
+    {
+      "number": 895,
+      "head": "629aaa2e3f56f9bd40f31857d3c046d14f84da6e",
+      "receipt": 7728728736,
+      "existingVotes": 37127,
+      "remainingTasks": 14
+    },
+    {
+      "number": 897,
+      "head": "0291468627620e486db7f61a6eaa155e02e7f775",
+      "receipt": 7728730779,
+      "existingVotes": 36714,
+      "remainingTasks": 15
+    },
+    {
+      "number": 898,
+      "head": "a188ce762eb68f92888a370581fcfefb06b0692e",
+      "receipt": 7728732892,
+      "existingVotes": 18809,
+      "remainingTasks": 39
+    }
+  ],
+  "candidateReceipts": [
+    {
+      "year": 2014,
+      "head": "a9daa4087ab9da700a766856137b9c391ddfc8a4",
+      "run": 49498060893,
+      "artifact": 16858278138,
+      "candidateSha256": "25972150e91ccd54f26df6c8675ba70e5fb4aeab689e8ca6d5c2ce221badb342",
+      "votes": 7364,
+      "stationRows": 1200,
+      "stats": 4800
+    },
+    {
+      "year": 2026,
+      "head": "d8f3b8a1dcfa47466fb1ab2c7b21005fb0b9fa5c",
+      "run": 49498540064,
+      "artifact": 16858462034,
+      "candidateSha256": "19ca0e21347ab06921c07f598b4a58907050a2433346314763dddf75f239d9f0",
+      "votes": 1376,
+      "stationRows": 1720,
+      "stats": 6880,
+      "freshDownload": false
+    }
+  ]
+}
