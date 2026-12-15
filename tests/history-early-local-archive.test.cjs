@@ -14,7 +14,7 @@ test('1990 council map includes only existing candidate tables, not term rosters
 });
 test('1990 township map includes 54 individual township contests, never county winner totals',async()=>{
  const r=A.records(await H.loadEarlyLocalCoverage('township',1990,undefined,fetcher)),m=M.model(r,'township');
- assert.equal(r.length,132);assert.equal(m.counties.length,54);assert.equal(r.filter(x=>x.county==='台北县').length,78);assert(r.filter(x=>!x.derivedSingleCandidate&&!x.unknownNumberEvidence).every(x=>x.share===null));assert.equal(M.geographicLookup(m).size,54);
+ assert.equal(r.length,132);assert.equal(m.counties.length,54);const tp=r.filter(x=>x.county==='台北县');assert.equal(tp.length,78);assert(tp.every(x=>x.statistics&&x.statistics.valid_votes>0&&x.share===100*x.votes/x.statistics.valid_votes));assert.equal(new Set(tp.map(x=>x.district)).size,29);for(const d of new Set(tp.map(x=>x.district)))assert(Math.abs(tp.filter(x=>x.district===d).reduce((s,x)=>s+x.share,0)-100)<1e-8);assert(r.filter(x=>x.county!=='台北县'&&!x.derivedSingleCandidate&&!x.unknownNumberEvidence).every(x=>x.share===null));assert.equal(M.geographicLookup(m).size,54);
  const east=r.filter(x=>x.derivedSingleCandidate);assert.equal(east.length,3);assert.deepEqual(east.map(x=>x.votes),[4266,1253,1276]);assert(east.every(x=>x.number===null&&!x.party&&x.incumbent===null&&x.share===100&&x.elected===true));assert(!r.some(x=>x.county==='台东县'&&x.district==='鹿野乡'));
  assert(m.counties.every(g=>g.seats===1));assert.equal(r.filter(x=>x.nameUnclear).length,4);assert(C.years('township').includes(1990));
  assert.equal(M.townKey('台北县','板桥市'),M.townKey('台北县','板桥区'));
