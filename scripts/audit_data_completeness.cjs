@@ -60,7 +60,7 @@ for(const office of ['mayor','council','township','president','legislative',...E
   }
   if(office==='legislative'&&year===1989){
    const r=await C.loadLegislative1989Coverage(norm,fetcher),source='sources/history-expansion/legislative-1989-secondary-staging.json';
-   const issues=[...r.counties,r.all].flatMap(c=>c.metrics.filter(m=>m.total===null||m.complete<m.total).map(m=>({year,office,level:c===r.all?'national':'county',county:c.county,electorate:'',district:'',id:m.label,name:'',status:m.group==='core'?'conflict':'unverified',fields:m.label.includes('现任')?'incumbent_at_election':m.label.includes('性别')?'gender':m.label.includes('推荐')?'party':m.label.includes('乡镇')?'town_returns':m.label.includes('当选')?'elected':m.group==='core'?'source_conflict':m.group==='statistics'?'turnout':'independent_roster',source,note:m.label+'：'+m.complete+' / '+(m.total??'待核')})));
+   const issues=[...r.counties,r.all].flatMap(c=>c.metrics.filter(m=>m.total===null||m.complete<m.total).map(m=>({year,office,level:c===r.all?'national':'county',county:c.county,electorate:'',district:'',id:m.label,name:'',status:m.group==='core'?'conflict':'unverified',fields:m.auditField||(m.label.includes('现任')?'incumbent_at_election':m.label.includes('性别')?'gender':m.label.includes('推荐')?'party':m.label.includes('乡镇')?'town_returns':m.label.includes('当选')?'elected':m.group==='core'?'source_conflict':m.group==='statistics'?'turnout':'independent_roster'),source,note:m.label+'：'+m.complete+' / '+(m.total??'待核')})));
    reports.push({issues,coverage:[{year,office,electorate:'secondary_staging',contests:r.all.contests,candidateRecords:r.all.candidates,source}]});baselineAll.push({year,...r.all});results.push(r);continue;
   }
   if(C.isEarlyLocalCycle(office,year)){

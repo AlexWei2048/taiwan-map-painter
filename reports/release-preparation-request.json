@@ -1,28 +1,29 @@
 {
   "schemaVersion": 1,
-  "release": "release/20261215-taipei1990-overview-intake",
-  "base": "be4315cd4097d9183b57b0d6af0ab0f1e3f6a853",
+  "release": "release/20261215-hsinchu1989-mountain-nomination",
+  "base": "05dd6d44d3366d6b9b81def6955eb3e045bd5e37",
   "applyTainanGenderCorrection": false,
   "applyCouncilZeroQuotaGroups": false,
   "applyPr157TaoyuanQuota": false,
   "applyPr634MiaoliNotices": false,
   "acceptedCandidates": [
     {
-      "commit": "b5d1594fc0d7b093d512b04260d648d663b70f24",
-      "stageRun": 49527162678,
+      "commit": "9ba9c4f3fa474c9431ead9aa5986ab8cd370c935",
+      "stageRun": 49528338095,
+      "scope": "#96 6 county-level mountain ballot cells; #176 one nomination field; preserve upper level, existing 4 statistics, town returns and seats; prior independent review receipts in candidate reports",
       "sourceReplayRun": 49525495068,
-      "sourceArtifact": 16870334103,
-      "scope": "#160 original official overview: 29 townships 116 fields, 3 new county fields; unchanged 78 candidate votes/29 seats; map and archive share wiring"
-    },
-    {
-      "commit": "00a49dca08ea8e156726e4ad8b33e31f8b77f15e",
-      "scope": "10 exact research files + 1 receipt; no new data; #293 #301 #383 evidence archive"
+      "sourceArtifact": 16870334103
     }
   ],
   "remaining": [
-    "Historical boundary accuracy and candidate nomination/incumbency not inferred",
-    "Other county overview gaps",
-    "PR #96 #161 #167 independent source review completed in part; no unreviewed data promoted"
+    "Historical boundary and other county data remain incomplete",
+    "NCCU/TaiwanVotes unchecked for #176; primary city original returns not independently recovered for #96",
+    "Other isolated candidates not included"
   ],
-  "preparationRevision": 1
+  "preparationRevision": 2,
+  "auditCorrection": {
+    "reason": "The first generated audit classified the new county metric as town_returns because of its label. Use explicit county_returns; denominator unknown and status unverified, not proven missing.",
+    "priorPreparationRun": 49533089873,
+    "expectedPreviousMisclassifiedRows": 25
+  }
 }
