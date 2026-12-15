@@ -1,0 +1,18 @@
+name: Isolated 1990 Taipei township overview intake tests
+on:
+  push:
+    branches: [chat/20261215-taipei1990-official-overview-intake]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test tests/history-taipei-1990-township-official.test.cjs tests/history-early-local-archive.test.cjs tests/history-expansion-archive-coverage.test.cjs tests/history-early-local-shared-coverage.test.cjs tests/history-backfill-task-library.test.cjs

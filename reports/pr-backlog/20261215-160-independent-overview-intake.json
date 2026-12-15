@@ -1,0 +1,300 @@
+{
+  "schemaVersion": 1,
+  "baselineMain": "be4315cd4097d9183b57b0d6af0ab0f1e3f6a853",
+  "researchPR": 160,
+  "researchHead": "d62556a570ff9f753285a8ef7ec9b8247203f159",
+  "taskId": "719d920e5bbda1c5c716975d",
+  "scope": "candidate only; source visually re-reviewed; no production writes",
+  "sourceReplay": {
+    "run": 49525495068,
+    "artifact": 16870334103,
+    "sha256": "4b69096daeccafb51333653a5db30f670f03ccb806498a9853f8a3843931f4f8",
+    "printedPages": [
+      383,
+      384
+    ],
+    "manualReview": true,
+    "independentRows": [
+      [
+        "板橋市",
+        301484,
+        204148,
+        198830,
+        5318
+      ],
+      [
+        "三重市",
+        218825,
+        141872,
+        137766,
+        4106
+      ],
+      [
+        "中和市",
+        222139,
+        129516,
+        113598,
+        15918
+      ],
+      [
+        "永和市",
+        152039,
+        81451,
+        78393,
+        3058
+      ],
+      [
+        "新莊市",
+        152798,
+        104565,
+        101241,
+        3324
+      ],
+      [
+        "新店市",
+        143804,
+        79292,
+        77224,
+        2068
+      ],
+      [
+        "樹林鎮",
+        60042,
+        36926,
+        35164,
+        1762
+      ],
+      [
+        "鶯歌鎮",
+        36719,
+        27409,
+        26738,
+        671
+      ],
+      [
+        "三峽鎮",
+        35889,
+        25602,
+        24755,
+        847
+      ],
+      [
+        "淡水鎮",
+        49486,
+        36791,
+        35843,
+        948
+      ],
+      [
+        "汐止鎮",
+        54388,
+        36343,
+        35471,
+        872
+      ],
+      [
+        "瑞芳鎮",
+        35615,
+        23933,
+        23456,
+        477
+      ],
+      [
+        "土城鄉",
+        73028,
+        49049,
+        47735,
+        1314
+      ],
+      [
+        "蘆洲鄉",
+        52642,
+        40561,
+        38823,
+        1738
+      ],
+      [
+        "五股鄉",
+        25992,
+        20623,
+        19999,
+        624
+      ],
+      [
+        "泰山鄉",
+        27935,
+        21468,
+        20780,
+        688
+      ],
+      [
+        "林口鄉",
+        18105,
+        16165,
+        15744,
+        421
+      ],
+      [
+        "深坑鄉",
+        7736,
+        6217,
+        6049,
+        168
+      ],
+      [
+        "石碇鄉",
+        4933,
+        4015,
+        3936,
+        79
+      ],
+      [
+        "坪林鄉",
+        3682,
+        3356,
+        3301,
+        55
+      ],
+      [
+        "三芝鄉",
+        10404,
+        7923,
+        7745,
+        178
+      ],
+      [
+        "石門鄉",
+        6171,
+        5416,
+        5337,
+        79
+      ],
+      [
+        "八里鄉",
+        10100,
+        8794,
+        8596,
+        198
+      ],
+      [
+        "平溪鄉",
+        5328,
+        4390,
+        4306,
+        84
+      ],
+      [
+        "雙溪鄉",
+        8520,
+        4560,
+        4235,
+        325
+      ],
+      [
+        "貢寮鄉",
+        9504,
+        6542,
+        6409,
+        133
+      ],
+      [
+        "金山鄉",
+        11653,
+        8571,
+        8450,
+        121
+      ],
+      [
+        "萬里鄉",
+        11700,
+        9330,
+        9144,
+        186
+      ],
+      [
+        "烏來鄉",
+        2106,
+        1554,
+        1532,
+        22
+      ]
+    ]
+  },
+  "comparison": {
+    "townRows": 29,
+    "coreTownFields": 116,
+    "countyNewFields": 3,
+    "countyExistingFields": 1,
+    "candidateRowsUnchanged": 78,
+    "legalSeatsUnchanged": 29,
+    "countySums": [
+      1752767,
+      1146382,
+      1100600,
+      45782
+    ],
+    "sourceDifferences": 0,
+    "arithmeticFailures": 0
+  },
+  "remaining": [
+    "原表党籍不是推荐",
+    "姓名未读清及现任待核",
+    "当届精确边界待核",
+    "其他县域资料不因本县补齐视作完整"
+  ],
+  "provenance": [
+    {
+      "path": "reports/research-handoffs/1990-taipei-township-official-overview.md",
+      "blob": "7df2fb5360b04fc2365fb912cd0636943e8cbe24"
+    },
+    {
+      "path": "sources/history-expansion/research/1990-taipei-township-official-overview/OVERVIEW-INTAKE.md",
+      "blob": "5260c17d9af4e2aaa38ce25fce574865106fbbd1"
+    },
+    {
+      "path": "sources/history-expansion/research/1990-taipei-township-official-overview/candidate-overview-intake.json",
+      "blob": "34a09b1555440802dee517bfd6f548c3a095bdf1"
+    },
+    {
+      "path": "sources/history-expansion/research/1990-taipei-township-official-overview/evidence-overview.json",
+      "blob": "77ef8eed7bf7c43d024c350433425fb0221de17f"
+    },
+    {
+      "path": "sources/history-expansion/research/1990-taipei-township-official-overview/official-overview.csv",
+      "blob": "ab551fcb41cb1cac949fd07ca17a835cfdc9de67"
+    },
+    {
+      "path": "sources/history-expansion/research/1990-taipei-township-official-overview/overview-reconciliation.json",
+      "blob": "e9c1f1c7b19728c3d461578e996514839a87860f"
+    },
+    {
+      "path": "sources/history-expansion/research/1990-taipei-township-official-overview/raw/official-overview.pdf",
+      "blob": "d3e9658eeb5654328da33dce956e743314a0727a"
+    },
+    {
+      "path": "sources/history-expansion/research/1990-taipei-township-official-overview/remaining.json",
+      "blob": "c0b5ab33f58785d97559e1bf0fdc7ee62a9f92c3"
+    },
+    {
+      "path": "sources/history-expansion/research/1990-taipei-township-official-overview/replay-overview-intake.py",
+      "blob": "0644817fc8576dbb2a6d78af0bd1765b694d9caf"
+    },
+    {
+      "path": "sources/history-expansion/research/1990-taipei-township-official-overview/replay-transcription.csv",
+      "blob": "ab551fcb41cb1cac949fd07ca17a835cfdc9de67"
+    },
+    {
+      "path": "sources/history-expansion/research/1990-taipei-township-official-overview/research-package.json",
+      "blob": "483445fadbbf12cd815bab70e847069dc253ce89"
+    },
+    {
+      "path": "sources/history-expansion/research/1990-taipei-township-official-overview/source.json",
+      "blob": "4910bbeaa7dbd96651611aa6b380eac56dde960a"
+    },
+    {
+      "path": "sources/history-expansion/research/1990-taipei-township-official-overview/verify.py",
+      "blob": "0635457c9abc02ae5114ea35b414434a4edfa02a"
+    }
+  ],
+  "workflowExcludedFromRelease": true
+}
