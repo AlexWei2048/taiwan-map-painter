@@ -1,0 +1,59 @@
+name: PR closure rehearsal
+on:
+  workflow_run:
+    workflows: ['Verify published map labels']
+    types: [completed]
+    branches: [main]
+
+permissions:
+  contents: read
+  pull-requests: read
+  actions: read
+
+concurrency:
+  group: pr-closure-rehearsal-main
+  cancel-in-progress: true
+
+jobs:
+  rehearsal:
+    if: github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_repository.full_name == github.repository && github.event.workflow_run.head_branch == 'main' && github.event.workflow_run.event == 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+          fetch-depth: 1
+      - name: Rehearse closure on exact verified main, without write permissions
+        env:
+          GH_TOKEN: ${{ github.token }}
+          LIVE_SHA: ${{ github.event.workflow_run.head_sha }}
+          LIVE_RUN: ${{ github.event.workflow_run.id }}
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$LIVE_SHA"
+          mkdir -p result inventory
+          run_id=$(gh run list --workflow pr-lifecycle-inventory.yml --branch main --commit "$LIVE_SHA" --status success --limit 1 --json databaseId --jq '.[0].databaseId // empty')
+          if [ -n "$run_id" ]; then
+            gh run download "$run_id" --name pr-lifecycle-inventory --dir inventory || true
+          fi
+          if [ ! -s inventory/inventory.json ]; then
+            python scripts/pr_lifecycle_scan.py --repo "$GITHUB_REPOSITORY" --out inventory/inventory.json
+          fi
+          python scripts/pr_close_batch.py --inventory inventory/inventory.json --current-live-run "$LIVE_RUN" --journal result/closure.jsonl --limit 20
+          python - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import collections,json
+          from pathlib import Path
+          rows=[json.loads(l) for l in Path('result/closure.jsonl').read_text().splitlines() if l.strip()]
+          print('## PR closure dry-run (read-only)')
+          print(dict(collections.Counter(r['status'] for r in rows)))
+          print('No PRs closed; no production data modified. Empty journal is not a proof of cleared backlog.')
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pr-closure-rehearsal
+          path: result/closure.jsonl
+          if-no-files-found: warn
+          retention-days: 30

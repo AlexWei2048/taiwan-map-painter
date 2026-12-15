@@ -1,0 +1,140 @@
+name: PR review cache preflight
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'scripts/pr_review_cache.py'
+      - 'scripts/test_pr_review_cache.py'
+      - 'scripts/pr_release_proof.py'
+      - 'scripts/test_pr_release_proof.py'
+      - 'scripts/pr_close_batch.py'
+      - 'scripts/test_pr_close_batch.py'
+      - 'config/pr-closure-policy.json'
+      - '.github/workflows/pr-closure-rehearsal.yml'
+      - 'reports/pr-backlog/review-cache-v1.json'
+      - 'reports/pr-backlog/20261216-review-cache-migration-batch1.json'
+      - '.github/workflows/pr-review-cache.yml'
+  workflow_run:
+    workflows: ['PR lifecycle inventory']
+    types: [completed]
+    branches: [main]
+
+permissions:
+  contents: read
+  pull-requests: read
+  actions: read
+
+concurrency:
+  group: pr-review-cache-${{ github.event_name == 'pull_request' && github.event.pull_request.number || 'main' }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    if: github.event_name == 'pull_request' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_repository.full_name == github.repository && github.event.workflow_run.head_branch == 'main' && (github.event.workflow_run.event == 'push' || github.event.workflow_run.event == 'workflow_dispatch'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: |
+          python scripts/test_pr_review_cache.py -v
+          python scripts/test_pr_release_proof.py -v
+          python scripts/test_pr_close_batch.py -v
+          python -c "import json; assert json.load(open('config/pr-closure-policy.json'))['applyEnabled'] is False"
+
+      - name: Replay historical release proof against GitHub API
+        if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          PYTHONPATH=scripts python - <<'PY'
+          import os
+          from pr_backlog_audit import api
+          from pr_release_proof import verify_release
+          repo=os.environ['GITHUB_REPOSITORY']
+          root='https://api.github.com/repos/'+repo+'/'
+          def get(path):
+              return api(root+path)[0]
+          def ancestor(a,b):
+              d=get('compare/'+a+'...'+b)
+              return d.get('merge_base_commit',{}).get('sha')==a and d.get('status') in ('ahead','identical')
+          base=get('git/ref/heads/main')['object']['sha']
+          proof=dict(releasePR=979,releaseHead='86e567f93700c0fe819a81b0b903cf227035dcbe',
+                     mergeSha='a1045b2e2fdfc67e080d4f26afc8848acc300b04',
+                     regressionRun=49578301514,visualRun=49578301621,
+                     pagesRun=49581073352,verifyLiveRun=49581077932)
+          print('Actual historical release proof:',verify_release(repo,proof,base,get,ancestor))
+          PY
+
+      - name: Verify migrated partial review receipts against recorded release tree
+        if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
+        run: |
+          set -euo pipefail
+          git fetch --no-tags --depth=1 origin a1045b2e2fdfc67e080d4f26afc8848acc300b04
+          PYTHONPATH=scripts python - <<'PY'
+          import json
+          from pathlib import Path
+          from pr_review_cache import build_plan, git, git_blob
+          root=Path('.')
+          base='a1045b2e2fdfc67e080d4f26afc8848acc300b04'
+          ledger=json.loads(Path('reports/pr-backlog/20261216-review-cache-migration-batch1.json').read_text())
+          receipts=ledger['receipts']
+          assert sorted(r['number'] for r in receipts)==[189,337]
+          def blob(path):
+              return 'bd7abec3b4459480c092edca564b7e8db839beeb' if path=='scripts/pr_review_cache.py' else git_blob(root,base,path)
+          def pointer(value, key):
+              for token in key.split('/')[1:]:
+                  token=token.replace('~1','/').replace('~0','~')
+                  value=value[int(token)] if isinstance(value,list) else value[token]
+              return value
+          for r in receipts:
+              assert r['remaining'] and r['closureApproved'] is False
+              assert r['reviewedAtMain']==base
+              for f in r['fields']:
+                  data=json.loads(git(root,'show',base+':'+f['file']))
+                  assert pointer(data,f['pointer'])==f['value'],f
+          snap={'baselineMain':base,'prs':[{'number':r['number'],'head':r['head'],
+                'githubState':'Open','branch':'research/partial'} for r in receipts]}
+          plan=build_plan(snap,receipts,base,blob)
+          assert plan['reusePartialReview']==[189,337],plan
+          assert plan['needsReview']==[189,337] and not plan['closurePreflight'],plan
+          print('PASS: actual #979 release tree, 2 partial receipts, 5 exact stored values; no closure.')
+          PY
+
+  preflight:
+    if: github.event_name == 'workflow_run'
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - name: Verify upstream inventory matches current main
+        env:
+          INVENTORY_SHA: ${{ github.event.workflow_run.head_sha }}
+          INVENTORY_RUN: ${{ github.event.workflow_run.id }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$INVENTORY_SHA"
+          gh run download "$INVENTORY_RUN" --name pr-lifecycle-inventory --dir inventory
+          python scripts/pr_review_cache.py --inventory inventory/inventory.json --out result/review-plan.json
+          python - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json
+          with open('result/review-plan.json') as f:
+              r=json.load(f)
+          print('## Read-only review cache preflight')
+          print('Main:',r['baselineMain'])
+          for k in ('reuseReview','reusePartialReview','needsReview','closurePreflight','orphanReceipts','missingFromScan'):
+              print(f'- {k}: {len(r[k])}')
+          print('No mutation authorization; closure candidates require independent release/live verification.')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pr-review-plan
+          path: result/review-plan.json
+          if-no-files-found: error
+          retention-days: 30
