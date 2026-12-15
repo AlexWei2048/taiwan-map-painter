@@ -86,6 +86,13 @@ function overviewHistoricalCounties(county,year,eventDate=''){
  if(county==='桃园市'&&(Number(year)<2014||eventDate&&eventDate<'2014-12-25'))return old[county];
  return (Number(year)<2010||eventDate&&eventDate<'2010-12-25')&&old[county]?[...old[county]]:[county];
 }
+// Compact only a known legal county universe; retain detailed names in exports.
+function overviewScopeLabel(included,universe){
+ const chosen=[...new Set(included||[])],all=[...new Set(universe||[])];
+ if(!chosen.length||!all.length||chosen.some(x=>!all.includes(x)))return chosen.join('、');
+ const omitted=all.filter(x=>!chosen.includes(x));
+ return omitted.length===0?'所有县市':chosen.length>omitted.length?'除'+omitted.join('、')+'外所有县市':chosen.join('、');
+}
 function overviewStrictSum(values){return values.length&&values.every(valid)?values.reduce((a,b)=>a+b,0):null}
 function overviewRate(a,b){return valid(a)&&valid(b)&&b>0&&a<=b?a/b*100:null}
 function overviewCombineMetrics(parts){
@@ -142,6 +149,6 @@ function overviewWorkbook(sheets){
  const out=new Uint8Array(offset+size+22);let at=0;for(const part of [...chunks,...central,end]){out.set(part,at);at+=part.length}return out;
 }
 
-const api={overviewWorkbook,overviewSheetNames,overviewCounties,overviewCountyKey,overviewHistoricalCounties,overviewStrictSum,overviewRate,overviewCombineMetrics,valid,party,offices,select,selectVillageDatasets,model,listModel,combine,margin,margins,marginMapStatus,marginDistrictKeys,matching,candidateRecords,listCandidateRecords,timelineRecords,evolutionLeader,evolutionMapStatus,marginBand,dots};
+const api={overviewScopeLabel,overviewWorkbook,overviewSheetNames,overviewCounties,overviewCountyKey,overviewHistoricalCounties,overviewStrictSum,overviewRate,overviewCombineMetrics,valid,party,offices,select,selectVillageDatasets,model,listModel,combine,margin,margins,marginMapStatus,marginDistrictKeys,matching,candidateRecords,listCandidateRecords,timelineRecords,evolutionLeader,evolutionMapStatus,marginBand,dots};
 if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.HistoryObservationCore=api;
 })(typeof window==='undefined'?globalThis:window);
