@@ -38,3 +38,8 @@
 必须在与 inventory 基线完全一致的本地 main 执行。程序直接从该 commit 读取回执，检查全部依赖 Git blob，不读取 PR 提供的回执，不写仓库。跨 main 仅复用依赖指纹均相同的回执。缺失 PR 编号不视为关闭，存在缺失时不生成任何结案预检。输出的 closurePreflight 只是**下一步需要查证的候选**，不是关闭授权；后续执行器必须验证正式发布祖先、真实 release PR 与 CI、Pages/verify-live 的实际 head、最新 main、PR 当前 head、完整任务范围，并确认数据与证据仍在线。禁止凭回执字符串关闭 PR。当前自动关闭、自动合并和正式入库均未开启。
 
 首次运行空台账将报告全部 PR 需要审核，不代表全部尚未研究或全部数据缺失。下一批优先迁移有独立验收及上线回执的成果，按真实范围填充依赖；避免重做已有独立复验。旧台账保留，不覆盖历史记录。后续加入独立发布回执核验器、只读批量结案计划和受控写入执行器。
+
+## 第三阶段：真实发布凭证核验
+
+`python scripts/pr_release_proof.py --inventory /tmp/inventory.json --current-live-run <真实当前main线上核验run> --out /tmp/closure-proof.json --limit 50`。
+在具备完整 Git 历史的正式 main 工作区执行。除既有依赖回执外，必须由主 Chat 明确记录 `closureApproved: true` 且全部范围已落实、remaining为空；release 附固定 releaseHead、mergeSha、releasePR、regressionRun、visualRun、pagesRun、verifyLiveRun。程序读取真实 GitHub PR 与工作流/任务状态，校验同仓 release 分支、合并祖先、精确 head、必要检查、Pages 部署和当前 main verify-live，重读 main 与研究 head，拒绝失效凭证。输出只是核验计划，不是写权限。GitHub关闭接口没有预期head条件，尚需落实研究分支互斥/冻结与并发验证后才启用写入。Pages run事件/命名及workflow identity需在真实正式环境验证，不能以测试fixture代替。未增加定时发布调度。
