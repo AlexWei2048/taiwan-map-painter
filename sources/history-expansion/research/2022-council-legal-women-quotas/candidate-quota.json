@@ -1,0 +1,34 @@
+{
+  "date": "2022-11-26",
+  "office": "council",
+  "county": "桃園市",
+  "electorate": "plains",
+  "district": 13,
+  "seats": 4,
+  "oldLogicalValue": 0,
+  "proposedLogicalValue": 1,
+  "source": "https://web.cec.gov.tw/api/file/72529fa8-25c6-4260-bcbc-7de268017766.pdf",
+  "physicalPage": 4,
+  "printedPage": 4,
+  "fullOriginalSha256": "becab69e962574306eb572633e72a820d9f1bbf58b33d66fdc03c0d40aaa3bfb",
+  "pageExtractSha256": "902d13b62eb4beea3019ee41320290107bd58cbee409eca56ca1b4e3582e2875",
+  "pageExtractMethod": "pdfseparate -f 4 -l 4 INPUT OUTPUT-%d.pdf",
+  "targets": [
+    {
+      "file": "assets/history-2022.json",
+      "pointer": "/contests/388/reserved_seats",
+      "keyField": "contest_id",
+      "stableId": "2022-council:11e471a629f871a79767",
+      "expected": 0,
+      "value": 1
+    },
+    {
+      "file": "assets/history-council-districts-2022.json",
+      "pointer": "/rows/162/womenReserved",
+      "keyField": "id",
+      "stableId": "2022:桃園市:plains:桃園市第13選舉區",
+      "expected": 0,
+      "value": 1
+    }
+  ]
+}
