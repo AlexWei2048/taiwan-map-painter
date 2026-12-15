@@ -891,7 +891,7 @@
   if(text!==undefined)node.textContent=text;return node;
  }
  function archiveAction(text,callback,title){const button=createHistoryElement('button','archive-inline-link',text);button.type='button';button.title=title;button.onclick=callback;return button}
- function candidateArchiveAction(row,label){if(governorMode()||assemblyOffice()||provinceMode())return document.createTextNode(label);return archiveAction(label,()=>window.HistoryDiscovery?.openCandidate(row.name,{office:presidentialMode?presidentialOffice:legislativeMode?legislativeOffice:kind}),'按姓名查询历届参选记录（同名不代表同一人）')}
+ function candidateArchiveAction(row,label){if(governorMode()||assemblyOffice()||provinceMode())return document.createTextNode(label);return archiveAction(label,()=>window.HistoryDiscovery?.openCandidate(row.name,{office:presidentialMode?presidentialOffice:legislativeMode?legislativeOffice:kind}),'查看人物档案（同名不代表同一人）')}
  function partyArchiveAction(row){if(governorMode()||assemblyOffice()||provinceMode())return document.createTextNode(row.party);return archiveAction(row.party,()=>window.HistoryDiscovery?.openParty(row.party,{office:presidentialMode?presidentialOffice:legislativeMode?legislativeOffice:kind,ballot:legislativeMode?row.electorate:kind==='council'?row.electorate:'all',county:row.county&&row.county!=='全部地区'?row.county:''}),'查询该政党的历届选举档案')}
  function appendHistoryParty(cell,party){
   const p=predictionParty(party),logo=logoFor(p);
