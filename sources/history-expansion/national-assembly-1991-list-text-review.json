@@ -2340,15 +2340,15 @@
     "completeCandidateRoster": false,
     "verifiedWinnerCount": 80,
     "verifiedNominationRanks": 0,
-    "exactNameMatches": 74,
-    "explicitTextGenderMatches": 54,
+    "exactNameMatches": 73,
+    "explicitTextGenderMatches": 53,
     "previousGenderTextMissing": 20,
     "nameTextDifferences": [
       {
-        "announcement": "郎裕惠",
+        "announcement": "郎裕憲",
         "priorUnverifiedText": "郭裕惠",
         "priorTextPosition": 6,
-        "review": "公告照录；暂存候选公报文字的相应位置待核原图，不自动判为同一人或改提名顺序。"
+        "review": "当届登记公报与首次当选公告原图独立复阅，姓名为郎裕憲；原未核文字郭裕惠及旧公告转录郎裕惠保留于裁定回执。"
       },
       {
         "announcement": "黃鏡峰",
@@ -2379,6 +2379,12 @@
         "priorUnverifiedText": "焦再娜南",
         "priorTextPosition": 58,
         "review": "公告照录；暂存候选公报文字的相应位置待核原图，不自动判为同一人或改提名顺序。"
+      },
+      {
+        "announcement": "劉裕獻",
+        "priorUnverifiedText": "劉裕敬",
+        "priorTextPosition": 44,
+        "review": "当届登记公报与首次当选公告原图独立复阅，姓名为劉裕獻；原未核文字和旧公告转录劉裕敬保留于裁定回执。"
       }
     ],
     "matchingNameWithDifferentPublishedWinnerPosition": [
@@ -2455,7 +2461,7 @@
         "referenceNominationRankUnverified": 5
       },
       {
-        "candidateName": "郎裕惠",
+        "candidateName": "郎裕憲",
         "recommendedParty": "中國國民黨",
         "gender": "男",
         "elected": true,
@@ -2873,7 +2879,7 @@
         "referenceNominationRankUnverified": 43
       },
       {
-        "candidateName": "劉裕敬",
+        "candidateName": "劉裕獻",
         "recommendedParty": "中國國民黨",
         "gender": "男",
         "elected": true,
@@ -2881,7 +2887,7 @@
         "votes": null,
         "printedPage": 57,
         "announcementPositionInParty": 44,
-        "referenceNominationRankUnverified": 44
+        "referenceNominationRankUnverified": null
       },
       {
         "candidateName": "林恆生",
@@ -3548,7 +3554,7 @@
     "notInitiallyElectedCount": 56,
     "exactWinnerNameMatches": 78,
     "orthographicWinnerMatches": 2,
-    "previousTextDifferences": 7,
+    "previousTextDifferences": 8,
     "previouslyMissingRows": 14,
     "winnerOrthography": {
       "黃鏡峯": "黃鏡峰",
@@ -3616,14 +3622,14 @@
         "previousUnverifiedNameText": null
       },
       {
-        "candidateName": "郎裕惠",
+        "candidateName": "郎裕憲",
         "recommendedParty": "中國國民黨",
         "gender": "男",
         "nominationRank": 6,
         "nominationPdfPage": 1,
         "elected": true,
         "votes": null,
-        "initialAnnouncementName": "郎裕惠",
+        "initialAnnouncementName": "郎裕憲",
         "initialAnnouncementPdfPage": 10,
         "previousUnverifiedNameText": "郭裕惠"
       },
@@ -4072,16 +4078,16 @@
         "previousUnverifiedNameText": null
       },
       {
-        "candidateName": "劉裕敬",
+        "candidateName": "劉裕獻",
         "recommendedParty": "中國國民黨",
         "gender": "男",
         "nominationRank": 44,
         "nominationPdfPage": 1,
         "elected": true,
         "votes": null,
-        "initialAnnouncementName": "劉裕敬",
+        "initialAnnouncementName": "劉裕獻",
         "initialAnnouncementPdfPage": 11,
-        "previousUnverifiedNameText": null
+        "previousUnverifiedNameText": "劉裕敬"
       },
       {
         "candidateName": "林恒生",
@@ -5188,5 +5194,10 @@
         "previousUnverifiedNameText": null
       }
     ]
+  },
+  "scopedNameAdjudication": {
+    "researchPR": 167,
+    "receipt": "reports/pr-backlog/20261215-lifecycle-167-name-adjudication-candidate.json",
+    "people": 2
   }
 }

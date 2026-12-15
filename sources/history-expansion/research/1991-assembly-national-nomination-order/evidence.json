@@ -44,7 +44,7 @@
     "exactWinnerNameMatches": 78,
     "orthographicWinnerMatches": 2,
     "winnerGenderAndPartyMatches": 80,
-    "correctedPreviousTextNames": 7,
+    "correctedPreviousTextNames": 8,
     "additionalPreviouslyMissingNominationRows": 14,
     "previousText": "sources/history-expansion/national-assembly-1991-list-text-review.json",
     "winnerOrthography": {
@@ -115,14 +115,14 @@
       "initialAnnouncementPdfPage": 10
     },
     {
-      "name": "郎裕惠",
+      "name": "郎裕憲",
       "recommendedParty": "中國國民黨",
       "nominationRank": 6,
       "gender": "男",
       "nominationPdfPage": 1,
       "electedInitially": true,
       "votes": null,
-      "initialAnnouncementName": "郎裕惠",
+      "initialAnnouncementName": "郎裕憲",
       "initialAnnouncementPdfPage": 10,
       "previousUnverifiedNameText": "郭裕惠"
     },
@@ -539,15 +539,16 @@
       "initialAnnouncementPdfPage": 11
     },
     {
-      "name": "劉裕敬",
+      "name": "劉裕獻",
       "recommendedParty": "中國國民黨",
       "nominationRank": 44,
       "gender": "男",
       "nominationPdfPage": 1,
       "electedInitially": true,
       "votes": null,
-      "initialAnnouncementName": "劉裕敬",
-      "initialAnnouncementPdfPage": 11
+      "initialAnnouncementName": "劉裕獻",
+      "initialAnnouncementPdfPage": 11,
+      "previousUnverifiedNameText": "劉裕敬"
     },
     {
       "name": "林恒生",
@@ -1452,5 +1453,10 @@
       "electedInitially": false,
       "votes": null
     }
-  ]
+  ],
+  "scopedNameAdjudication": {
+    "researchPR": 167,
+    "receipt": "reports/pr-backlog/20261215-lifecycle-167-name-adjudication-candidate.json",
+    "people": 2
+  }
 }
