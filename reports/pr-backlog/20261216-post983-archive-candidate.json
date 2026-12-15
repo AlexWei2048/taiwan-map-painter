@@ -1,0 +1,563 @@
+{
+  "schemaVersion": 1,
+  "baselineMain": "48e10aaff908aae708ac0407ecc4c5e669e784fc",
+  "mode": "archive_only",
+  "scope": "fixed research Git blobs; no data import, execution or whole-PR acceptance",
+  "sourceReceipts": [
+    "https://github.com/AlexWei2048/taiwan-map-painter/issues/901#issuecomment-7743844188",
+    "https://github.com/AlexWei2048/taiwan-map-painter/issues/901#issuecomment-7744150786"
+  ],
+  "originalPaths": 95,
+  "distinctBlobs": 93,
+  "formalDataIncrement": 0,
+  "onlineDataIncrement": 0,
+  "records": [
+    {
+      "pr": 828,
+      "head": "94a5f7823446553c64a1eb1e1de1dbb320c50467",
+      "archiveStatus": "candidate_only",
+      "closureApproved": false,
+      "remaining": "已发布台南227组；11组差异保持隔离；桃园同源不能重复计数。",
+      "files": [
+        {
+          "path": "reports/research-handoffs/2026-tainan-indigenous-official-report-unit-statistics.md",
+          "blob": "8e48bd83d4f600de6699c7b14f7eb72adc255e66",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-tainan-indigenous-official-report-unit-statistics/67000-candidate-original-reporting-units-v2.json.gz",
+          "blob": "da4bb183fe269939e0ac9c58dc9e8cf7f179f9a0",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-tainan-indigenous-official-report-unit-statistics/67000-reporting-units-v2.json",
+          "blob": "f8ead68659c5cf9ae4f6d4468152e44a3da20348",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-tainan-indigenous-official-report-unit-statistics/68000-candidate-original-reporting-units-v2.json.gz",
+          "blob": "ec83491a29ef8e0b57c9900014f6056b4b9026b1",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-tainan-indigenous-official-report-unit-statistics/68000-reporting-units-v2.json",
+          "blob": "5714de6af7dfc41b1a22e47f14a03bae0c2d151a",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-tainan-indigenous-official-report-unit-statistics/EIGHT-REPORTING-SCOPES.md",
+          "blob": "63a5034ec61033eaecda0bf2873cd1594c782f9a",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-tainan-indigenous-official-report-unit-statistics/RELEASE-923-RECEIPT.md",
+          "blob": "ee051c49ed737343857e2f38d0e0874c191f79d8",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-tainan-indigenous-official-report-unit-statistics/TWO-CITY-REPORTING-UNITS.md",
+          "blob": "c9879d0cc4d67705f603aadcfbcff255b5785189",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-tainan-indigenous-official-report-unit-statistics/eight-differences.json",
+          "blob": "a0137d4c045e34703fce60b491be58fe896f5c66",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-tainan-indigenous-official-report-unit-statistics/fetch-inputs.sh",
+          "blob": "0ce933026e981f572444795f6dbdbcb879f14cec",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-tainan-indigenous-official-report-unit-statistics/fetch-two-city-reporting.py",
+          "blob": "d2305302f869fe5239103c5a2d616f35392da62a",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-tainan-indigenous-official-report-unit-statistics/metrics-and-sources.json",
+          "blob": "2c846666a30076de2b15b3cacdb744bf8759571b",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-tainan-indigenous-official-report-unit-statistics/new-original-report-unit-statistics.json.gz",
+          "blob": "2e13e622dbffe11ddc7a6e330f03b0934b635b1c",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-tainan-indigenous-official-report-unit-statistics/publication-receipt-923.json",
+          "blob": "d2e1a895d14dfcd207b228906f2b458f53f25d0b",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-tainan-indigenous-official-report-unit-statistics/reconcile-cities.py",
+          "blob": "bd7bf985eccebd1988d6433eb5ce4e5abd417da1",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-tainan-indigenous-official-report-unit-statistics/reference-inputs.tsv",
+          "blob": "34e055a4aff77f91892147682303999df6794f2f",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-tainan-indigenous-official-report-unit-statistics/review-eight.py",
+          "blob": "39c80f138d5ec6d6dc1ad8b8001fda6078a7113c",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-tainan-indigenous-official-report-unit-statistics/scope-and-reporting-differences.json.gz",
+          "blob": "c617449d01413e39ce3c049f97fc8c339cc04729",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-tainan-indigenous-official-report-unit-statistics/two-city-reporting-replay.py",
+          "blob": "33406775ad3521dd26cab4e420abbe8e7009a185",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-tainan-indigenous-official-report-unit-statistics/verify-county.py",
+          "blob": "cea2d4653d6faded9d8b3107afa708465b74b7c2",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-tainan-indigenous-official-report-unit-statistics/verify-scope-release.py",
+          "blob": "d4b81dfde097375fe466912e7284b61f5dee6744",
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "pr": 830,
+      "head": "2f55d0e357e59ee14527bb44f00189d031a30bb2",
+      "archiveStatus": "candidate_only",
+      "closureApproved": false,
+      "remaining": "已发布269组，与#828重复；1个零值同口径复验待完成。",
+      "files": [
+        {
+          "path": "reports/research-handoffs/2026-taoyuan-indigenous-official-report-unit-statistics.md",
+          "blob": "b2b64e1349994afbc54d399e40cbd655e62a0596",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-indigenous-official-report-unit-statistics/fetch-inputs.sh",
+          "blob": "0ce933026e981f572444795f6dbdbcb879f14cec",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-indigenous-official-report-unit-statistics/metrics-and-sources.json",
+          "blob": "9f2fd09c083ce250af88096ee79918304a558e2d",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-indigenous-official-report-unit-statistics/new-original-report-unit-statistics.json.gz",
+          "blob": "7244a365fb7e406a8f4adf73a0c9bf153356b04d",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-indigenous-official-report-unit-statistics/reconcile-cities.py",
+          "blob": "b07e1b21884411374f0a27a0341ef8ce5b2f6caf",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-indigenous-official-report-unit-statistics/reference-inputs.tsv",
+          "blob": "3d0f797b053748318bdaf3c072689d7b58a3682b",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-indigenous-official-report-unit-statistics/scope-and-reporting-differences.json.gz",
+          "blob": "eb4a560586c41e4858a79e0d320951387bb5c14d",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-indigenous-official-report-unit-statistics/verify-county.py",
+          "blob": "593a7f28afb858d19836c0beaff3a0192d7dcff1",
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "pr": 832,
+      "head": "f586d615ae4529f2efe0f2365e72c9bf2465f03d",
+      "archiveStatus": "candidate_only",
+      "closureApproved": false,
+      "remaining": "已发布408组；0875两票不另加，法定辖区未确认。",
+      "files": [
+        {
+          "path": "reports/research-handoffs/2026-changhua-indigenous-official-report-unit-statistics.md",
+          "blob": "7b2f3ace321aa19438bad52d181f0a8371ebb704",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-changhua-indigenous-official-report-unit-statistics/CHANGHUA-REPORTING-INTAKE.md",
+          "blob": "eae0e3c2dd121f2a21cc4e89b6495784a8a67774",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-changhua-indigenous-official-report-unit-statistics/UNRESOLVED-CHECKSUMS.sha256",
+          "blob": "9a378fcd2659be3c9b18fd550bb81babcd7fe8f6",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-changhua-indigenous-official-report-unit-statistics/UNRESOLVED-SCOPE.md",
+          "blob": "fa54ca99e0fff2d63cd2ed938887971e1eed362c",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-changhua-indigenous-official-report-unit-statistics/candidate-changhua-reporting-units.json.gz",
+          "blob": "93a27c1e8a984e5c7edc2df322dbca12fc26f6bf",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-changhua-indigenous-official-report-unit-statistics/changhua-reporting-candidate.json",
+          "blob": "a19940193334e2da3102a7a6aff8d5d4a6dd459b",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-changhua-indigenous-official-report-unit-statistics/cross-check-832.py",
+          "blob": "cfc45a1aaac71238df0cfbb9fda2f2a86e2652e3",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-changhua-indigenous-official-report-unit-statistics/fetch-inputs.sh",
+          "blob": "0ce933026e981f572444795f6dbdbcb879f14cec",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-changhua-indigenous-official-report-unit-statistics/metrics-and-sources.json",
+          "blob": "3facdbabd9fae3c76553461accfda17b1135d531",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-changhua-indigenous-official-report-unit-statistics/new-original-report-unit-statistics.json.gz",
+          "blob": "ea55e1f8bfdce5275dd0f6778920d462f5fb481b",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-changhua-indigenous-official-report-unit-statistics/reconcile-changhua.py",
+          "blob": "e89678d312026c26a08e22197f5ba91b5dbb450a",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-changhua-indigenous-official-report-unit-statistics/reference-inputs.tsv",
+          "blob": "4b2e96824be787bcdd477a51b21a2475b3493663",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-changhua-indigenous-official-report-unit-statistics/scope-and-reporting-differences.json.gz",
+          "blob": "c1e472b9f8228eeae564f0a2fba570a9b2d44b27",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-changhua-indigenous-official-report-unit-statistics/unresolved-sources.json",
+          "blob": "2008c01c145b20d0f1d7f42ccd6f8f9f063f2864",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-changhua-indigenous-official-report-unit-statistics/unresolved-stations.json",
+          "blob": "5f59e9ec54b1a7455ee31b8fdd1ae959b60d25e3",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-changhua-indigenous-official-report-unit-statistics/verify-county.py",
+          "blob": "216d74bfc2bebd89ad4867e807e5dc0a7f33ca14",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-changhua-indigenous-official-report-unit-statistics/verify-unresolved-stations.py",
+          "blob": "dcbddee258329193b3b964c2f0c494900d742338",
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "pr": 862,
+      "head": "05d58b276b44d9c6da9c2253dbefb78265dcae55",
+      "archiveStatus": "candidate_only",
+      "closureApproved": false,
+      "remaining": "版面勘误优先于旧路由，11条合报不拆。",
+      "files": [
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-november-precinct-amendment/CHECKSUMS.sha256",
+          "blob": "107bae7e05b66bbd4e60e69cfeabcb95060e684a",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-november-precinct-amendment/HANDOFF.md",
+          "blob": "15f9a955f3260433daa4fd18f0b78439b206f6e7",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-november-precinct-amendment/MOVE-REVIEW.md",
+          "blob": "6d4b64b56c359f9c905478fb727085c687a71564",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-november-precinct-amendment/NOTICE-SCOPE.md",
+          "blob": "784b22a3f3ec933150440d259e14bbf81b5e86e8",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-november-precinct-amendment/build-move-review.py",
+          "blob": "c786d8b28a348c2201aab111fdcbd7f06b80902f",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-november-precinct-amendment/layout-corrections.json",
+          "blob": "c461f2bd00746c576837c5229b3a33a6634a9a9e",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-november-precinct-amendment/move-review.json",
+          "blob": "b76fd8617be30c08bcc913fa03262bf1f152ce6a",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-november-precinct-amendment/notice-moves.tsv",
+          "blob": "c05a356aa9e6a2e68c9625202d693fcb33e5935b",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-november-precinct-amendment/precinct-notice-scope-receipt.json",
+          "blob": "6b6e0718e6aabc40f2782afd833509e250fef12d",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-november-precinct-amendment/published-kaohsiung-station-receipt.json",
+          "blob": "4c3409ac2f659525d7135849b138b5df48c6aaee",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-november-precinct-amendment/routing.json",
+          "blob": "fc5aa0f0691255c22de89020902e9d9cafaa9a08",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-november-precinct-amendment/sources.json",
+          "blob": "168282be5fe436e439f42790a12e580ef3d738d2",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-november-precinct-amendment/verify-layout-corrections.py",
+          "blob": "9ef76b24dcb3b81b1b976f72839347ef822be580",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-november-precinct-amendment/verify-notice-scope.py",
+          "blob": "892a37b9bc5faee4fe97a1e8e55cc7de2a85a61f",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-november-precinct-amendment/verify-published-kaohsiung-stations.py",
+          "blob": "0470c78d630783882b205192d8c7a9a622f93c28",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-november-precinct-amendment/verify.py",
+          "blob": "5fea5e8c8f7c196affc9bd8da627b6dda97b798e",
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "pr": 864,
+      "head": "ff5a4c0419672b2709d57eb95253c0977e906bb7",
+      "archiveStatus": "candidate_only",
+      "closureApproved": false,
+      "remaining": "8356人数为控制量，不据此裁定票种辖区。",
+      "files": [
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-final-precinct-electorate-reconciliation/CHECKSUMS.sha256",
+          "blob": "982b553dec477e865a1bc340218fe80644881da2",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-final-precinct-electorate-reconciliation/HANDOFF.md",
+          "blob": "b3c274181f5b144c97b8cc92badfb1bfceeb7307",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-final-precinct-electorate-reconciliation/reconciliation.json",
+          "blob": "d863d17023e5492bafcaa31b06564da54d3c1b74",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-final-precinct-electorate-reconciliation/sources.json",
+          "blob": "3bcc71af48f4f48b2ed4d6b0a0663b2a1ed8e5be",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-final-precinct-electorate-reconciliation/verify.py",
+          "blob": "b55a179fc6a46ad8b475eae3e5e25b99dc5a3de4",
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "pr": 865,
+      "head": "8a3a951c003f6b748c9a1246be6ff414ae614378",
+      "archiveStatus": "candidate_only",
+      "closureApproved": false,
+      "remaining": "赤山村11–18邻非整村映射；零票数新增。",
+      "files": [
+        {
+          "path": "sources/history-expansion/research/2026-pingtung-wanluan-0444-indigenous-correction/CHECKSUMS.sha256",
+          "blob": "bd08217eed1037d08763f6d5da0f0ac9e81737dd",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-pingtung-wanluan-0444-indigenous-correction/HANDOFF.md",
+          "blob": "79d8825359b7eaf585f1476a16809dca3cdb6edf",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-pingtung-wanluan-0444-indigenous-correction/build-0444-scope-review.py",
+          "blob": "506528c765142c1ec5eeb16ea2ffcdc6a75de36a",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-pingtung-wanluan-0444-indigenous-correction/scope-correction.json",
+          "blob": "0208a70cab64c73a6499b6412fd19204e1db890a",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-pingtung-wanluan-0444-indigenous-correction/sources.json",
+          "blob": "009ca50334bcc8622c7c0a436713e5051ca1af58",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-pingtung-wanluan-0444-indigenous-correction/verify.py",
+          "blob": "778d661102ba88f33f4fe40ebe972bd18afb5520",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-pingtung-wanluan-0444-indigenous-correction/wanluan-0444-scope-review.json",
+          "blob": "62caeeb89c5e2102d081ea36dc0c7e128bc866d8",
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "pr": 868,
+      "head": "0ace89855686ac411863ab224dc357b7ae514f20",
+      "archiveStatus": "candidate_only",
+      "closureApproved": false,
+      "remaining": "10条改所与#826零组不重叠；8合报47票不拆；逐所档缺。",
+      "files": [
+        {
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-paper-precinct-scope/CHECKSUMS.sha256",
+          "blob": "fc54c8b7f510d1d607079c68ea09ee2bde4bd73a",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-paper-precinct-scope/HANDOFF.md",
+          "blob": "6d526f3350dc287d35b0a59771ff39b077da1c98",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-paper-precinct-scope/build-scope-evidence.py",
+          "blob": "430bfa8dd60cab1bd0d3a27f1c5db2317ab2ac1b",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-paper-precinct-scope/notice-rows.tsv",
+          "blob": "d93c87c0ffdde69deea2646670354ea1fc48a8ba",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-paper-precinct-scope/scope-evidence-crosswalk.json",
+          "blob": "be895849e5f5be21ef2a8893421efa2b285995f0",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-paper-precinct-scope/sources.json",
+          "blob": "b64a9e55086ae021cc1cf769b5a569a6bb1f52cb",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-paper-precinct-scope/verify.py",
+          "blob": "e59511415066eb09bf34cb97cf75fef74554ba2d",
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "pr": 869,
+      "head": "0a8286795a8e26eb5b0ccb5d909eae11d58fe8dc",
+      "archiveStatus": "candidate_only",
+      "closureApproved": false,
+      "remaining": "72双边范围、78隔离、283控制端点，不据此赋村里ID。",
+      "files": [
+        {
+          "path": "sources/history-expansion/research/2026-pingtung-indigenous-precinct-transfer-annotations/CHECKSUMS.sha256",
+          "blob": "3d8284685c9d586a47131223a4499a2e45dc58c6",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-pingtung-indigenous-precinct-transfer-annotations/HANDOFF.md",
+          "blob": "a80a0e13dff1be7fa3f748e192ae3d3f43dbc618",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-pingtung-indigenous-precinct-transfer-annotations/ONLINE-CHECKSUMS.sha256",
+          "blob": "5d7280d4f6f21cb4402db8455d04e8a67c959921",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-pingtung-indigenous-precinct-transfer-annotations/ONLINE-REVIEW.md",
+          "blob": "f2d0ee82af2ec8eae88348d0ffe6a45aa6440b60",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-pingtung-indigenous-precinct-transfer-annotations/build-transfer-review.py",
+          "blob": "0bb4059b4b90fbdcc164a2ab460eba8ba3bc3c86",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-pingtung-indigenous-precinct-transfer-annotations/extract.py",
+          "blob": "ea61bb1c89d49ccafdc27773e83cbc1c1dcfdfc4",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-pingtung-indigenous-precinct-transfer-annotations/moves.tsv",
+          "blob": "13dc0b001ac5aede8754167a729f84953d1c543d",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-pingtung-indigenous-precinct-transfer-annotations/online-check.tsv",
+          "blob": "e68b71d452bec5e38fe8ea23d227ce011a4f3134",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-pingtung-indigenous-precinct-transfer-annotations/online-sources.json",
+          "blob": "c5976671564869ed8a3dd64268a097cde89cded1",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-pingtung-indigenous-precinct-transfer-annotations/published-transfer-control-receipt.json.gz",
+          "blob": "0a2b5432f86b117e083bf68193699d0f9d824793",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-pingtung-indigenous-precinct-transfer-annotations/sources.json",
+          "blob": "174f671f1566835d2b8c89bdaf5824348475cf1f",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-pingtung-indigenous-precinct-transfer-annotations/transfer-evidence-review.json.gz",
+          "blob": "20cd165d9fdba0cf5d344495a5660349b4e52c62",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-pingtung-indigenous-precinct-transfer-annotations/verify-online.py",
+          "blob": "f3d814bed3332dd76d87950dee8cc177a36d33a2",
+          "mode": "100644"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-pingtung-indigenous-precinct-transfer-annotations/verify-published-transfer-controls.py",
+          "blob": "d48dfccf2d48c811386b512f8a8b07c1ff3329d4",
+          "mode": "100644"
+        }
+      ]
+    }
+  ]
+}

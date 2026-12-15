@@ -1,0 +1,415 @@
+{
+  "comparison826": {
+    "crossBallotSameNumber": [
+      {
+        "ballot": "plains",
+        "reportingKey": "fbcf06b40e8e44228e815757",
+        "station": "0170"
+      },
+      {
+        "ballot": "plains",
+        "reportingKey": "b1e753a1c91ca9477a66376e",
+        "station": "0004"
+      },
+      {
+        "ballot": "mountain",
+        "reportingKey": "5b7cbc847dbbb5c259f9846f",
+        "station": "0171"
+      },
+      {
+        "ballot": "mountain",
+        "reportingKey": "b8f5083d93b26254c46a798a",
+        "station": "0201"
+      }
+    ],
+    "disposition": "do_not_copy_between_ballots",
+    "sameBallotOverlap": []
+  },
+  "countyCode": "10018",
+  "electionDate": "2026-11-28",
+  "kind": "evidence_only_existing_mapping_no_import",
+  "limitations": [
+    "不另发布含地址的扫描件；按固定 URL 和 SHA-256 取得原件。",
+    "官方纸本和线上属同一选务系统；政大及TaiwanVotes不用于辖区裁定。",
+    "不认证历史边界，不增加票数或统计、不拆跨里合报。"
+  ],
+  "mainReviewed": "0d95edd83047a4998d5fd401f8c6cf4339037c4e",
+  "prerequisite": "#761 scope evidence; no replacements proposed",
+  "priorCandidateControlValid": {
+    "mountain": 1002,
+    "plains": 840
+  },
+  "retainedJointGroups": [
+    {
+      "ballot": "plains",
+      "contestId": "council:10018:06",
+      "disposition": "retain_unsplit_existing_761_scope",
+      "members": [
+        {
+          "village": "中正里",
+          "villageCecId": "012"
+        },
+        {
+          "village": "親仁里",
+          "villageCecId": "017"
+        }
+      ],
+      "priorRecordIndex1": 3,
+      "station": "0003",
+      "statistics": {
+        "ballots_cast": 2,
+        "invalid_votes": 0,
+        "registered_voters": 11,
+        "valid_votes": 2
+      }
+    },
+    {
+      "ballot": "plains",
+      "contestId": "council:10018:06",
+      "disposition": "retain_unsplit_existing_761_scope",
+      "members": [
+        {
+          "village": "潛園里",
+          "villageCecId": "003"
+        },
+        {
+          "village": "中央里",
+          "villageCecId": "004"
+        },
+        {
+          "village": "興南里",
+          "villageCecId": "007"
+        }
+      ],
+      "priorRecordIndex1": 172,
+      "station": "0172",
+      "statistics": {
+        "ballots_cast": 1,
+        "invalid_votes": 0,
+        "registered_voters": 4,
+        "valid_votes": 1
+      }
+    },
+    {
+      "ballot": "plains",
+      "contestId": "council:10018:06",
+      "disposition": "retain_unsplit_existing_761_scope",
+      "members": [
+        {
+          "village": "客雅里",
+          "villageCecId": "030"
+        },
+        {
+          "village": "西雅里",
+          "villageCecId": "033"
+        }
+      ],
+      "priorRecordIndex1": 188,
+      "station": "0188",
+      "statistics": {
+        "ballots_cast": 7,
+        "invalid_votes": 0,
+        "registered_voters": 11,
+        "valid_votes": 7
+      }
+    },
+    {
+      "ballot": "plains",
+      "contestId": "council:10018:06",
+      "disposition": "retain_unsplit_existing_761_scope",
+      "members": [
+        {
+          "village": "大同里",
+          "villageCecId": "010"
+        },
+        {
+          "village": "中山里",
+          "villageCecId": "011"
+        },
+        {
+          "village": "水田里",
+          "villageCecId": "015"
+        }
+      ],
+      "priorRecordIndex1": 227,
+      "station": "0227",
+      "statistics": {
+        "ballots_cast": 9,
+        "invalid_votes": 1,
+        "registered_voters": 18,
+        "valid_votes": 8
+      }
+    },
+    {
+      "ballot": "mountain",
+      "contestId": "council:10018:07",
+      "disposition": "retain_unsplit_existing_761_scope",
+      "members": [
+        {
+          "village": "榮光里",
+          "villageCecId": "006"
+        },
+        {
+          "village": "親仁里",
+          "villageCecId": "017"
+        }
+      ],
+      "priorRecordIndex1": 362,
+      "station": "0003",
+      "statistics": {
+        "ballots_cast": 1,
+        "invalid_votes": 0,
+        "registered_voters": 3,
+        "valid_votes": 1
+      }
+    },
+    {
+      "ballot": "mountain",
+      "contestId": "council:10018:07",
+      "disposition": "retain_unsplit_existing_761_scope",
+      "members": [
+        {
+          "village": "竹蓮里",
+          "villageCecId": "009"
+        },
+        {
+          "village": "寺前里",
+          "villageCecId": "010"
+        }
+      ],
+      "priorRecordIndex1": 497,
+      "station": "0138",
+      "statistics": {
+        "ballots_cast": 7,
+        "invalid_votes": 0,
+        "registered_voters": 8,
+        "valid_votes": 7
+      }
+    },
+    {
+      "ballot": "mountain",
+      "contestId": "council:10018:07",
+      "disposition": "retain_unsplit_existing_761_scope",
+      "members": [
+        {
+          "village": "西門里",
+          "villageCecId": "001"
+        },
+        {
+          "village": "潛園里",
+          "villageCecId": "003"
+        }
+      ],
+      "priorRecordIndex1": 531,
+      "station": "0172",
+      "statistics": {
+        "ballots_cast": 2,
+        "invalid_votes": 0,
+        "registered_voters": 5,
+        "valid_votes": 2
+      }
+    },
+    {
+      "ballot": "mountain",
+      "contestId": "council:10018:07",
+      "disposition": "retain_unsplit_existing_761_scope",
+      "members": [
+        {
+          "village": "舊港里",
+          "villageCecId": "025"
+        },
+        {
+          "village": "康樂里",
+          "villageCecId": "026"
+        }
+      ],
+      "priorRecordIndex1": 643,
+      "station": "0284",
+      "statistics": {
+        "ballots_cast": 19,
+        "invalid_votes": 0,
+        "registered_voters": 32,
+        "valid_votes": 19
+      }
+    }
+  ],
+  "sources": {
+    "826-mountain.gz": {
+      "sha256": "cb8c902543080fa70a0cf53da039904a02c1f3d1a1ce522e6a554b75a94c3bb0",
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/bebabcaafeefd4b86f9ee2035fa03e76c598e9b7/sources/history-expansion/research/2026-hsinchu-city-indigenous-explicit-zero-reporting-units/candidate-hsinchu-city-mountain-reporting.json.gz"
+    },
+    "826-plains.gz": {
+      "sha256": "53cd25274f9e7d04bb69b21ebd32d6d331b0d7f8c797252fcd73f93ff8557038",
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/bebabcaafeefd4b86f9ee2035fa03e76c598e9b7/sources/history-expansion/research/2026-hsinchu-city-indigenous-explicit-zero-reporting-units/candidate-hsinchu-city-plains-reporting.json.gz"
+    },
+    "mountain": {
+      "locator": "山地选民范围",
+      "sha256": "c58658f0a64cb216c94b21ff56b4654f9d462cc58eb2935c730138c296185dac",
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/797e496f28c0ea7091e2712840775d86d4a92f92/sources/history-expansion/research/2026-hsinchu-city-indigenous-council-villages/0210018.json"
+    },
+    "notice": {
+      "locator": "p1公告；p3–11附件，四个原住民范围列；p2、12无表格",
+      "sha256": "7733e3964cdbcc7bab2270776b0a3aed3ef433ea0ae189a5b0020578b0edd7a4",
+      "url": "https://web.cec.gov.tw/api/file/0f5a4ff9-df41-416b-8b4a-acf5493bd1fa.pdf"
+    },
+    "plain": {
+      "locator": "平地选民范围",
+      "sha256": "f70c1caeb74f376bb8892c47ba6f9bb3c3123816c837f36ac4023714b83ab812",
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/797e496f28c0ea7091e2712840775d86d4a92f92/sources/history-expansion/research/2026-hsinchu-city-indigenous-council-villages/0310018.json"
+    },
+    "prior_returns": {
+      "locator": "#761 逐所辖区与计票",
+      "sha256": "b83679b137f7868b7b9fdea4ab772d4f9a4c389cf410f22a6d093668defc6771",
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/797e496f28c0ea7091e2712840775d86d4a92f92/sources/history-expansion/research/2026-hsinchu-city-indigenous-council-villages/station-returns.json.gz"
+    },
+    "prior_review": {
+      "locator": "#761 transfers",
+      "sha256": "bae68779c22c4fe2aec301ba84374035c102afdfb41323f63fc31813053361f9",
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/797e496f28c0ea7091e2712840775d86d4a92f92/sources/history-expansion/research/2026-hsinchu-city-indigenous-council-villages/crosscheck.json"
+    }
+  },
+  "transfers": [
+    {
+      "ballot": "plains",
+      "contestId": "council:10018:06",
+      "destination": "0003",
+      "evidenceType": "official_scope_crosscheck_existing_761_transfer_no_data_patch",
+      "excludes": "中正里（不含平地原住民議員）",
+      "includes": "<span style=\"color:#E8710A\">中正里平地原住民議員異動至本所</span>",
+      "onlineSourceKey": "plain",
+      "origin": "0007",
+      "physicalPdfPage": 3,
+      "transcriptionLine": 7,
+      "village": "中正里"
+    },
+    {
+      "ballot": "plains",
+      "contestId": "council:10018:06",
+      "destination": "0172",
+      "evidenceType": "official_scope_crosscheck_existing_761_transfer_no_data_patch",
+      "excludes": "中央里（不含平地原住民議員）",
+      "includes": "<span style=\"color:#E8710A\">中央里、興南里平地原住民議員異動至本所</span>",
+      "onlineSourceKey": "plain",
+      "origin": "0171",
+      "physicalPdfPage": 7,
+      "transcriptionLine": 56,
+      "village": "中央里"
+    },
+    {
+      "ballot": "plains",
+      "contestId": "council:10018:06",
+      "destination": "0172",
+      "evidenceType": "official_scope_crosscheck_existing_761_transfer_no_data_patch",
+      "excludes": "興南里（不含平地原住民議員）",
+      "includes": "<span style=\"color:#E8710A\">中央里、興南里平地原住民議員異動至本所</span>",
+      "onlineSourceKey": "plain",
+      "origin": "0175",
+      "physicalPdfPage": 7,
+      "transcriptionLine": 60,
+      "village": "興南里"
+    },
+    {
+      "ballot": "plains",
+      "contestId": "council:10018:06",
+      "destination": "0188",
+      "evidenceType": "official_scope_crosscheck_existing_761_transfer_no_data_patch",
+      "excludes": "客雅里（不含平地原住民議員）",
+      "includes": "<span style=\"color:#E8710A\">客雅里平地原住民議員異動至本所</span>",
+      "onlineSourceKey": "plain",
+      "origin": "0192",
+      "physicalPdfPage": 7,
+      "transcriptionLine": 66,
+      "village": "客雅里"
+    },
+    {
+      "ballot": "plains",
+      "contestId": "council:10018:06",
+      "destination": "0227",
+      "evidenceType": "official_scope_crosscheck_existing_761_transfer_no_data_patch",
+      "excludes": "大同里（不含平地原住民議員）",
+      "includes": "<span style=\"color:#E8710A\">大同里、中山里平地原住民議員異動至本所</span>",
+      "onlineSourceKey": "plain",
+      "origin": "0201",
+      "physicalPdfPage": 8,
+      "transcriptionLine": 70,
+      "village": "大同里"
+    },
+    {
+      "ballot": "plains",
+      "contestId": "council:10018:06",
+      "destination": "0227",
+      "evidenceType": "official_scope_crosscheck_existing_761_transfer_no_data_patch",
+      "excludes": "中山里（不含平地原住民議員）",
+      "includes": "<span style=\"color:#E8710A\">大同里、中山里平地原住民議員異動至本所</span>",
+      "onlineSourceKey": "plain",
+      "origin": "0202",
+      "physicalPdfPage": 8,
+      "transcriptionLine": 71,
+      "village": "中山里"
+    },
+    {
+      "ballot": "mountain",
+      "contestId": "council:10018:07",
+      "destination": "0003",
+      "evidenceType": "official_scope_crosscheck_existing_761_transfer_no_data_patch",
+      "excludes": "榮光里（不含山地原住民議員）",
+      "includes": "<span style=\"color:#E8710A\">榮光里山地原住民議員異動至本所</span>",
+      "onlineSourceKey": "mountain",
+      "origin": "0004",
+      "physicalPdfPage": 3,
+      "transcriptionLine": 4,
+      "village": "榮光里"
+    },
+    {
+      "ballot": "mountain",
+      "contestId": "council:10018:07",
+      "destination": "0138",
+      "evidenceType": "official_scope_crosscheck_existing_761_transfer_no_data_patch",
+      "excludes": "竹蓮里（不含山地原住民議員）",
+      "includes": "<span style=\"color:#E8710A\">竹蓮里山地原住民議員異動至本所</span>",
+      "onlineSourceKey": "mountain",
+      "origin": "0139",
+      "physicalPdfPage": 6,
+      "transcriptionLine": 45,
+      "village": "竹蓮里"
+    },
+    {
+      "ballot": "mountain",
+      "contestId": "council:10018:07",
+      "destination": "0172",
+      "evidenceType": "official_scope_crosscheck_existing_761_transfer_no_data_patch",
+      "excludes": "西門里（不含山地原住民議員）",
+      "includes": "<span style=\"color:#E8710A\">西門里山地原住民議員異動至本所</span>",
+      "onlineSourceKey": "mountain",
+      "origin": "0170",
+      "physicalPdfPage": 6,
+      "transcriptionLine": 55,
+      "village": "西門里"
+    },
+    {
+      "ballot": "mountain",
+      "contestId": "council:10018:07",
+      "destination": "0284",
+      "evidenceType": "official_scope_crosscheck_existing_761_transfer_no_data_patch",
+      "excludes": "舊港里（不含山地原住民議員）",
+      "includes": "<span style=\"color:#E8710A\">舊港里山地原住民議員異動至本所</span>",
+      "onlineSourceKey": "mountain",
+      "origin": "0295",
+      "physicalPdfPage": 10,
+      "transcriptionLine": 99,
+      "village": "舊港里"
+    }
+  ],
+  "verifiedPaperPages": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "verifiedPaperRows": 122
+}

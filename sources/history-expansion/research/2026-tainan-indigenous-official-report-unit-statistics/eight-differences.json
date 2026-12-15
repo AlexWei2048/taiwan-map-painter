@@ -1,0 +1,816 @@
+{
+  "baseline": "43d2de0f4c3e6714f76fb08f20e9268967f8c26d",
+  "cecZipSha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d",
+  "changedOfficialVotes": 0,
+  "electionDate": "2026-11-28",
+  "rows": [
+    {
+      "addedStations": [
+        "0483",
+        "0485"
+      ],
+      "contestId": "council:68000:13",
+      "countyCode": "68000",
+      "delta": {
+        "ballots_cast": 23,
+        "invalid_votes": 1,
+        "registered_voters": 59,
+        "valid_votes": 22
+      },
+      "existingCandidateVotesUnchanged": {
+        "council:68000:13:001": 18,
+        "council:68000:13:002": 11,
+        "council:68000:13:003": 19,
+        "council:68000:13:004": 18,
+        "council:68000:13:005": 7,
+        "council:68000:13:006": 13
+      },
+      "newReporting": {
+        "ballots_cast": 87,
+        "invalid_votes": 1,
+        "registered_voters": 207,
+        "valid_votes": 86
+      },
+      "oldPartial": {
+        "ballots_cast": 64,
+        "invalid_votes": 0,
+        "registered_voters": 148,
+        "valid_votes": 64
+      },
+      "omittedStations": [],
+      "originalMembers": [
+        "大信里"
+      ],
+      "stationEvidence": [
+        {
+          "ballotLabel": "大信里",
+          "excelRows": [
+            491
+          ],
+          "inOldPartial": false,
+          "inPrinted": true,
+          "oldEvidenceLabel": null,
+          "priorScopeStatus": "unresolved_ballot_scope",
+          "sheet": "第13選舉區",
+          "station": "0483",
+          "statistics": {
+            "ballots_cast": 23,
+            "invalid_votes": 1,
+            "registered_voters": 59,
+            "valid_votes": 22
+          }
+        },
+        {
+          "ballotLabel": "大信里",
+          "excelRows": [
+            492
+          ],
+          "inOldPartial": true,
+          "inPrinted": true,
+          "oldEvidenceLabel": "大信里",
+          "priorScopeStatus": "explicit_scope_matches_original_unit",
+          "sheet": "第13選舉區",
+          "station": "0484",
+          "statistics": {
+            "ballots_cast": 64,
+            "invalid_votes": 0,
+            "registered_voters": 148,
+            "valid_votes": 64
+          }
+        },
+        {
+          "ballotLabel": "大信里",
+          "excelRows": [
+            493
+          ],
+          "inOldPartial": false,
+          "inPrinted": true,
+          "oldEvidenceLabel": null,
+          "priorScopeStatus": "zero_electorate",
+          "sheet": "第13選舉區",
+          "station": "0485",
+          "statistics": {
+            "ballots_cast": 0,
+            "invalid_votes": 0,
+            "registered_voters": 0,
+            "valid_votes": 0
+          }
+        }
+      ],
+      "status": "scope_difference_preserve_both_no_legal_mapping",
+      "town": "八德區",
+      "workbookMember": "全國投開票所一覽表/計票/68000桃園市/縣表3-2-68000(桃園市)-115年桃園市縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+      "workbookSha256": "953d8d9d2ea1746d47caccff0176093d87a5f7fd26b8231a564dd35d3cc98e54"
+    },
+    {
+      "addedStations": [
+        "0483",
+        "0485"
+      ],
+      "contestId": "council:68000:14",
+      "countyCode": "68000",
+      "delta": {
+        "ballots_cast": 11,
+        "invalid_votes": 0,
+        "registered_voters": 22,
+        "valid_votes": 11
+      },
+      "existingCandidateVotesUnchanged": {
+        "council:68000:14:001": 4,
+        "council:68000:14:002": 6,
+        "council:68000:14:003": 0,
+        "council:68000:14:004": 5,
+        "council:68000:14:005": 3,
+        "council:68000:14:006": 1,
+        "council:68000:14:007": 7,
+        "council:68000:14:008": 6
+      },
+      "newReporting": {
+        "ballots_cast": 32,
+        "invalid_votes": 0,
+        "registered_voters": 79,
+        "valid_votes": 32
+      },
+      "oldPartial": {
+        "ballots_cast": 21,
+        "invalid_votes": 0,
+        "registered_voters": 57,
+        "valid_votes": 21
+      },
+      "omittedStations": [],
+      "originalMembers": [
+        "大信里"
+      ],
+      "stationEvidence": [
+        {
+          "ballotLabel": "大信里",
+          "excelRows": [
+            491
+          ],
+          "inOldPartial": false,
+          "inPrinted": true,
+          "oldEvidenceLabel": null,
+          "priorScopeStatus": "unresolved_ballot_scope",
+          "sheet": "第14選舉區",
+          "station": "0483",
+          "statistics": {
+            "ballots_cast": 11,
+            "invalid_votes": 0,
+            "registered_voters": 22,
+            "valid_votes": 11
+          }
+        },
+        {
+          "ballotLabel": "大信里",
+          "excelRows": [
+            492
+          ],
+          "inOldPartial": true,
+          "inPrinted": true,
+          "oldEvidenceLabel": "大信里",
+          "priorScopeStatus": "explicit_scope_matches_original_unit",
+          "sheet": "第14選舉區",
+          "station": "0484",
+          "statistics": {
+            "ballots_cast": 21,
+            "invalid_votes": 0,
+            "registered_voters": 57,
+            "valid_votes": 21
+          }
+        },
+        {
+          "ballotLabel": "大信里",
+          "excelRows": [
+            493
+          ],
+          "inOldPartial": false,
+          "inPrinted": true,
+          "oldEvidenceLabel": null,
+          "priorScopeStatus": "zero_electorate",
+          "sheet": "第14選舉區",
+          "station": "0485",
+          "statistics": {
+            "ballots_cast": 0,
+            "invalid_votes": 0,
+            "registered_voters": 0,
+            "valid_votes": 0
+          }
+        }
+      ],
+      "status": "scope_difference_preserve_both_no_legal_mapping",
+      "town": "八德區",
+      "workbookMember": "全國投開票所一覽表/計票/68000桃園市/縣表3-2-68000(桃園市)-115年桃園市縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+      "workbookSha256": "953d8d9d2ea1746d47caccff0176093d87a5f7fd26b8231a564dd35d3cc98e54"
+    },
+    {
+      "addedStations": [
+        "0896"
+      ],
+      "contestId": "council:10007:09",
+      "countyCode": "10007",
+      "delta": {
+        "ballots_cast": 1,
+        "invalid_votes": 0,
+        "registered_voters": 2,
+        "valid_votes": 1
+      },
+      "existingCandidateVotesUnchanged": {
+        "council:10007:09:001": 2,
+        "council:10007:09:002": 1
+      },
+      "newReporting": {
+        "ballots_cast": 4,
+        "invalid_votes": 1,
+        "registered_voters": 9,
+        "valid_votes": 3
+      },
+      "oldPartial": {
+        "ballots_cast": 3,
+        "invalid_votes": 1,
+        "registered_voters": 7,
+        "valid_votes": 2
+      },
+      "omittedStations": [],
+      "originalMembers": [
+        "大新里"
+      ],
+      "stationEvidence": [
+        {
+          "ballotLabel": "大新里",
+          "excelRows": [
+            979
+          ],
+          "inOldPartial": false,
+          "inPrinted": true,
+          "oldEvidenceLabel": null,
+          "priorScopeStatus": "unresolved_ballot_scope",
+          "sheet": "第9選舉區",
+          "station": "0896",
+          "statistics": {
+            "ballots_cast": 1,
+            "invalid_votes": 0,
+            "registered_voters": 2,
+            "valid_votes": 1
+          }
+        },
+        {
+          "ballotLabel": "大新里",
+          "excelRows": [
+            980
+          ],
+          "inOldPartial": true,
+          "inPrinted": true,
+          "oldEvidenceLabel": "大新里",
+          "priorScopeStatus": "explicit_scope_matches_original_unit",
+          "sheet": "第9選舉區",
+          "station": "0897",
+          "statistics": {
+            "ballots_cast": 3,
+            "invalid_votes": 1,
+            "registered_voters": 7,
+            "valid_votes": 2
+          }
+        }
+      ],
+      "status": "scope_difference_preserve_both_no_legal_mapping",
+      "town": "北斗鎮",
+      "workbookMember": "全國投開票所一覽表/計票/10007彰化縣/縣表3-2-10007(彰化縣)-115年彰化縣縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+      "workbookSha256": "3bf86d6fa07824ed2267536e88fe9e31650b2f91733a5ca3bff3dd2856c5cf10"
+    },
+    {
+      "addedStations": [
+        "0591",
+        "0592",
+        "0594"
+      ],
+      "contestId": "council:10007:09",
+      "countyCode": "10007",
+      "delta": {
+        "ballots_cast": 3,
+        "invalid_votes": 0,
+        "registered_voters": 3,
+        "valid_votes": 3
+      },
+      "existingCandidateVotesUnchanged": {
+        "council:10007:09:001": 5,
+        "council:10007:09:002": 5
+      },
+      "newReporting": {
+        "ballots_cast": 11,
+        "invalid_votes": 1,
+        "registered_voters": 17,
+        "valid_votes": 10
+      },
+      "oldPartial": {
+        "ballots_cast": 8,
+        "invalid_votes": 1,
+        "registered_voters": 14,
+        "valid_votes": 7
+      },
+      "omittedStations": [],
+      "originalMembers": [
+        "南平里"
+      ],
+      "stationEvidence": [
+        {
+          "ballotLabel": "南平里",
+          "excelRows": [
+            635
+          ],
+          "inOldPartial": false,
+          "inPrinted": true,
+          "oldEvidenceLabel": null,
+          "priorScopeStatus": "zero_electorate",
+          "sheet": "第9選舉區",
+          "station": "0591",
+          "statistics": {
+            "ballots_cast": 0,
+            "invalid_votes": 0,
+            "registered_voters": 0,
+            "valid_votes": 0
+          }
+        },
+        {
+          "ballotLabel": "南平里",
+          "excelRows": [
+            636
+          ],
+          "inOldPartial": false,
+          "inPrinted": true,
+          "oldEvidenceLabel": null,
+          "priorScopeStatus": "unresolved_ballot_scope",
+          "sheet": "第9選舉區",
+          "station": "0592",
+          "statistics": {
+            "ballots_cast": 3,
+            "invalid_votes": 0,
+            "registered_voters": 3,
+            "valid_votes": 3
+          }
+        },
+        {
+          "ballotLabel": "南平里",
+          "excelRows": [
+            637
+          ],
+          "inOldPartial": true,
+          "inPrinted": true,
+          "oldEvidenceLabel": "南平里",
+          "priorScopeStatus": "explicit_scope_matches_original_unit",
+          "sheet": "第9選舉區",
+          "station": "0593",
+          "statistics": {
+            "ballots_cast": 2,
+            "invalid_votes": 0,
+            "registered_voters": 6,
+            "valid_votes": 2
+          }
+        },
+        {
+          "ballotLabel": "南平里",
+          "excelRows": [
+            638
+          ],
+          "inOldPartial": false,
+          "inPrinted": true,
+          "oldEvidenceLabel": null,
+          "priorScopeStatus": "zero_electorate",
+          "sheet": "第9選舉區",
+          "station": "0594",
+          "statistics": {
+            "ballots_cast": 0,
+            "invalid_votes": 0,
+            "registered_voters": 0,
+            "valid_votes": 0
+          }
+        },
+        {
+          "ballotLabel": "南平里",
+          "excelRows": [
+            639
+          ],
+          "inOldPartial": true,
+          "inPrinted": true,
+          "oldEvidenceLabel": "南平里",
+          "priorScopeStatus": "explicit_scope_matches_original_unit",
+          "sheet": "第9選舉區",
+          "station": "0595",
+          "statistics": {
+            "ballots_cast": 6,
+            "invalid_votes": 1,
+            "registered_voters": 8,
+            "valid_votes": 5
+          }
+        }
+      ],
+      "status": "scope_difference_preserve_both_no_legal_mapping",
+      "town": "員林市",
+      "workbookMember": "全國投開票所一覽表/計票/10007彰化縣/縣表3-2-10007(彰化縣)-115年彰化縣縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+      "workbookSha256": "3bf86d6fa07824ed2267536e88fe9e31650b2f91733a5ca3bff3dd2856c5cf10"
+    },
+    {
+      "addedStations": [
+        "0518"
+      ],
+      "contestId": "council:10007:09",
+      "countyCode": "10007",
+      "delta": {
+        "ballots_cast": 2,
+        "invalid_votes": 0,
+        "registered_voters": 2,
+        "valid_votes": 2
+      },
+      "existingCandidateVotesUnchanged": {
+        "council:10007:09:001": 0,
+        "council:10007:09:002": 3
+      },
+      "newReporting": {
+        "ballots_cast": 3,
+        "invalid_votes": 0,
+        "registered_voters": 4,
+        "valid_votes": 3
+      },
+      "oldPartial": {
+        "ballots_cast": 1,
+        "invalid_votes": 0,
+        "registered_voters": 2,
+        "valid_votes": 1
+      },
+      "omittedStations": [],
+      "originalMembers": [
+        "浮圳里"
+      ],
+      "stationEvidence": [
+        {
+          "ballotLabel": "浮圳里",
+          "excelRows": [
+            556
+          ],
+          "inOldPartial": true,
+          "inPrinted": true,
+          "oldEvidenceLabel": "浮圳里",
+          "priorScopeStatus": "explicit_scope_matches_original_unit",
+          "sheet": "第9選舉區",
+          "station": "0517",
+          "statistics": {
+            "ballots_cast": 1,
+            "invalid_votes": 0,
+            "registered_voters": 2,
+            "valid_votes": 1
+          }
+        },
+        {
+          "ballotLabel": "浮圳里",
+          "excelRows": [
+            557
+          ],
+          "inOldPartial": false,
+          "inPrinted": true,
+          "oldEvidenceLabel": null,
+          "priorScopeStatus": "unresolved_ballot_scope",
+          "sheet": "第9選舉區",
+          "station": "0518",
+          "statistics": {
+            "ballots_cast": 2,
+            "invalid_votes": 0,
+            "registered_voters": 2,
+            "valid_votes": 2
+          }
+        }
+      ],
+      "status": "scope_difference_preserve_both_no_legal_mapping",
+      "town": "員林市",
+      "workbookMember": "全國投開票所一覽表/計票/10007彰化縣/縣表3-2-10007(彰化縣)-115年彰化縣縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+      "workbookSha256": "3bf86d6fa07824ed2267536e88fe9e31650b2f91733a5ca3bff3dd2856c5cf10"
+    },
+    {
+      "addedStations": [
+        "0028",
+        "0029"
+      ],
+      "contestId": "council:10007:09",
+      "countyCode": "10007",
+      "delta": {
+        "ballots_cast": 0,
+        "invalid_votes": 0,
+        "registered_voters": 5,
+        "valid_votes": 0
+      },
+      "existingCandidateVotesUnchanged": {
+        "council:10007:09:001": 2,
+        "council:10007:09:002": 1
+      },
+      "newReporting": {
+        "ballots_cast": 3,
+        "invalid_votes": 0,
+        "registered_voters": 15,
+        "valid_votes": 3
+      },
+      "oldPartial": {
+        "ballots_cast": 3,
+        "invalid_votes": 0,
+        "registered_voters": 10,
+        "valid_votes": 3
+      },
+      "omittedStations": [],
+      "originalMembers": [
+        "延和里"
+      ],
+      "stationEvidence": [
+        {
+          "ballotLabel": "延和里",
+          "excelRows": [
+            33
+          ],
+          "inOldPartial": true,
+          "inPrinted": true,
+          "oldEvidenceLabel": "延和里",
+          "priorScopeStatus": "explicit_scope_matches_original_unit",
+          "sheet": "第9選舉區",
+          "station": "0026",
+          "statistics": {
+            "ballots_cast": 3,
+            "invalid_votes": 0,
+            "registered_voters": 4,
+            "valid_votes": 3
+          }
+        },
+        {
+          "ballotLabel": "延和里",
+          "excelRows": [
+            34
+          ],
+          "inOldPartial": true,
+          "inPrinted": true,
+          "oldEvidenceLabel": "延和里",
+          "priorScopeStatus": "explicit_scope_matches_original_unit",
+          "sheet": "第9選舉區",
+          "station": "0027",
+          "statistics": {
+            "ballots_cast": 0,
+            "invalid_votes": 0,
+            "registered_voters": 6,
+            "valid_votes": 0
+          }
+        },
+        {
+          "ballotLabel": "延和里",
+          "excelRows": [
+            35
+          ],
+          "inOldPartial": false,
+          "inPrinted": true,
+          "oldEvidenceLabel": null,
+          "priorScopeStatus": "unresolved_ballot_scope",
+          "sheet": "第9選舉區",
+          "station": "0028",
+          "statistics": {
+            "ballots_cast": 0,
+            "invalid_votes": 0,
+            "registered_voters": 5,
+            "valid_votes": 0
+          }
+        },
+        {
+          "ballotLabel": "延和里",
+          "excelRows": [
+            36
+          ],
+          "inOldPartial": false,
+          "inPrinted": true,
+          "oldEvidenceLabel": null,
+          "priorScopeStatus": "zero_electorate",
+          "sheet": "第9選舉區",
+          "station": "0029",
+          "statistics": {
+            "ballots_cast": 0,
+            "invalid_votes": 0,
+            "registered_voters": 0,
+            "valid_votes": 0
+          }
+        }
+      ],
+      "status": "scope_difference_preserve_both_no_legal_mapping",
+      "town": "彰化市",
+      "workbookMember": "全國投開票所一覽表/計票/10007彰化縣/縣表3-2-10007(彰化縣)-115年彰化縣縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+      "workbookSha256": "3bf86d6fa07824ed2267536e88fe9e31650b2f91733a5ca3bff3dd2856c5cf10"
+    },
+    {
+      "addedStations": [],
+      "contestId": "council:10007:09",
+      "countyCode": "10007",
+      "delta": {
+        "ballots_cast": 0,
+        "invalid_votes": 0,
+        "registered_voters": -4,
+        "valid_votes": 0
+      },
+      "existingCandidateVotesUnchanged": {
+        "council:10007:09:001": 1,
+        "council:10007:09:002": 3
+      },
+      "newReporting": {
+        "ballots_cast": 4,
+        "invalid_votes": 0,
+        "registered_voters": 4,
+        "valid_votes": 4
+      },
+      "oldPartial": {
+        "ballots_cast": 4,
+        "invalid_votes": 0,
+        "registered_voters": 8,
+        "valid_votes": 4
+      },
+      "omittedStations": [
+        "0236"
+      ],
+      "originalMembers": [
+        "嘉興村",
+        "茄荖村"
+      ],
+      "stationEvidence": [
+        {
+          "ballotLabel": "茄荖村",
+          "excelRows": [
+            254
+          ],
+          "inOldPartial": true,
+          "inPrinted": false,
+          "oldEvidenceLabel": "茄荖村、嘉興村",
+          "priorScopeStatus": "explicit_scope_matches_original_unit",
+          "sheet": "第9選舉區",
+          "station": "0236",
+          "statistics": {
+            "ballots_cast": 0,
+            "invalid_votes": 0,
+            "registered_voters": 4,
+            "valid_votes": 0
+          }
+        },
+        {
+          "ballotLabel": "茄荖村、嘉興村",
+          "excelRows": [
+            255,
+            256
+          ],
+          "inOldPartial": true,
+          "inPrinted": true,
+          "oldEvidenceLabel": "茄荖村、嘉興村",
+          "priorScopeStatus": "explicit_scope_matches_original_unit",
+          "sheet": "第9選舉區",
+          "station": "0237",
+          "statistics": {
+            "ballots_cast": 4,
+            "invalid_votes": 0,
+            "registered_voters": 4,
+            "valid_votes": 4
+          }
+        }
+      ],
+      "status": "scope_difference_preserve_both_no_legal_mapping",
+      "town": "芬園鄉",
+      "workbookMember": "全國投開票所一覽表/計票/10007彰化縣/縣表3-2-10007(彰化縣)-115年彰化縣縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+      "workbookSha256": "3bf86d6fa07824ed2267536e88fe9e31650b2f91733a5ca3bff3dd2856c5cf10"
+    },
+    {
+      "addedStations": [
+        "0591",
+        "0592",
+        "0594",
+        "0595"
+      ],
+      "contestId": "council:10007:10",
+      "countyCode": "10007",
+      "delta": {
+        "ballots_cast": 0,
+        "invalid_votes": 0,
+        "registered_voters": 4,
+        "valid_votes": 0
+      },
+      "existingCandidateVotesUnchanged": {
+        "council:10007:10:001": 0,
+        "council:10007:10:002": 0,
+        "council:10007:10:003": 1,
+        "council:10007:10:004": 1,
+        "council:10007:10:005": 0,
+        "council:10007:10:006": 0,
+        "council:10007:10:007": 0,
+        "council:10007:10:008": 1
+      },
+      "newReporting": {
+        "ballots_cast": 4,
+        "invalid_votes": 1,
+        "registered_voters": 9,
+        "valid_votes": 3
+      },
+      "oldPartial": {
+        "ballots_cast": 4,
+        "invalid_votes": 1,
+        "registered_voters": 5,
+        "valid_votes": 3
+      },
+      "omittedStations": [],
+      "originalMembers": [
+        "南平里"
+      ],
+      "stationEvidence": [
+        {
+          "ballotLabel": "南平里",
+          "excelRows": [
+            636
+          ],
+          "inOldPartial": false,
+          "inPrinted": true,
+          "oldEvidenceLabel": null,
+          "priorScopeStatus": "zero_electorate",
+          "sheet": "第10選舉區",
+          "station": "0591",
+          "statistics": {
+            "ballots_cast": 0,
+            "invalid_votes": 0,
+            "registered_voters": 0,
+            "valid_votes": 0
+          }
+        },
+        {
+          "ballotLabel": "南平里",
+          "excelRows": [
+            637
+          ],
+          "inOldPartial": false,
+          "inPrinted": true,
+          "oldEvidenceLabel": null,
+          "priorScopeStatus": "unresolved_ballot_scope",
+          "sheet": "第10選舉區",
+          "station": "0592",
+          "statistics": {
+            "ballots_cast": 0,
+            "invalid_votes": 0,
+            "registered_voters": 4,
+            "valid_votes": 0
+          }
+        },
+        {
+          "ballotLabel": "南平里",
+          "excelRows": [
+            638
+          ],
+          "inOldPartial": true,
+          "inPrinted": true,
+          "oldEvidenceLabel": "南平里",
+          "priorScopeStatus": "explicit_scope_matches_original_unit",
+          "sheet": "第10選舉區",
+          "station": "0593",
+          "statistics": {
+            "ballots_cast": 4,
+            "invalid_votes": 1,
+            "registered_voters": 5,
+            "valid_votes": 3
+          }
+        },
+        {
+          "ballotLabel": "南平里",
+          "excelRows": [
+            639
+          ],
+          "inOldPartial": false,
+          "inPrinted": true,
+          "oldEvidenceLabel": null,
+          "priorScopeStatus": "zero_electorate",
+          "sheet": "第10選舉區",
+          "station": "0594",
+          "statistics": {
+            "ballots_cast": 0,
+            "invalid_votes": 0,
+            "registered_voters": 0,
+            "valid_votes": 0
+          }
+        },
+        {
+          "ballotLabel": "南平里",
+          "excelRows": [
+            640
+          ],
+          "inOldPartial": false,
+          "inPrinted": true,
+          "oldEvidenceLabel": null,
+          "priorScopeStatus": "zero_electorate",
+          "sheet": "第10選舉區",
+          "station": "0595",
+          "statistics": {
+            "ballots_cast": 0,
+            "invalid_votes": 0,
+            "registered_voters": 0,
+            "valid_votes": 0
+          }
+        }
+      ],
+      "status": "scope_difference_preserve_both_no_legal_mapping",
+      "town": "員林市",
+      "workbookMember": "全國投開票所一覽表/計票/10007彰化縣/縣表3-2-10007(彰化縣)-115年彰化縣縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+      "workbookSha256": "3bf86d6fa07824ed2267536e88fe9e31650b2f91733a5ca3bff3dd2856c5cf10"
+    }
+  ],
+  "status": "evidence_only",
+  "websitePublicationNotRequiredForScopeAdjudication": true
+}

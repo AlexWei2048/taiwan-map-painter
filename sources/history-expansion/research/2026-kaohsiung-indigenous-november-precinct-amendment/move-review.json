@@ -1,0 +1,1934 @@
+{
+  "baselineHashes": {
+    "reports/village-backfill-queue.json": "10feaf7a39b60f2fe771389bbb63efad06b5827cb423c7a66c2ac537340a7cf4",
+    "reports/village-completeness.json": "8c32c144c2bf517081e14f4650627b97d16a2fd5df3e1797365a825bb94b3bbd",
+    "sources/villages/research-ledger.json": "ddaf8cbe4c6056d16b4d0c7c5475754064d69a64f9b6d4ecbae21fe900662ecb"
+  },
+  "comparison": "CEC sources from different stages, not independently originated",
+  "counts": {
+    "addedExactBoundaries": 0,
+    "addedMappings": 0,
+    "addedVotes": 0,
+    "byDisposition": {
+      "co_reported_scope_evidence_only": 11,
+      "hold_destination_label_contradiction": 2,
+      "single_label_scope_evidence_only": 4,
+      "zero_registered_on_ballot_scope_only": 3
+    },
+    "changes": 20,
+    "citywideElectorateChecks": 8356,
+    "stationBallotControls": 35
+  },
+  "countyCode": "64000",
+  "electionDate": "2026-11-28",
+  "electorateNotice": {
+    "date": "2026-11-27",
+    "file": "f022cf17-e582-4fa1-9a5b-cc9cd3ce6407.ods",
+    "sheet": "高雄市"
+  },
+  "endpoints": {
+    "mountain:0260": {
+      "countingWorksheet": {
+        "excelRows": [
+          92
+        ],
+        "registeredVoters": 2,
+        "sheet": "第14選舉區",
+        "town": "田寮區",
+        "validVotes": 0,
+        "villageLabels": [
+          "鹿埔里"
+        ]
+      },
+      "electorateNotice": {
+        "column": "F",
+        "printedTown": "田寮區",
+        "printedValue": "2",
+        "registeredVoters": 2,
+        "xmlRow": 264
+      },
+      "statistics": {
+        "ballots_cast": 1,
+        "ballots_issued": 1,
+        "invalid_votes": 1,
+        "issued_not_cast": 0,
+        "registered_voters": 2,
+        "unused_ballots": 1,
+        "valid_votes": 0
+      }
+    },
+    "mountain:0263": {
+      "countingWorksheet": {
+        "excelRows": [
+          95,
+          96,
+          97
+        ],
+        "registeredVoters": 3,
+        "sheet": "第14選舉區",
+        "town": "田寮區",
+        "validVotes": 0,
+        "villageLabels": [
+          "南安里",
+          "大同里",
+          "七星里"
+        ]
+      },
+      "electorateNotice": {
+        "column": "F",
+        "printedTown": "田寮區",
+        "printedValue": "3",
+        "registeredVoters": 3,
+        "xmlRow": 267
+      },
+      "statistics": {
+        "ballots_cast": 0,
+        "ballots_issued": 0,
+        "invalid_votes": 0,
+        "issued_not_cast": 0,
+        "registered_voters": 3,
+        "unused_ballots": 3,
+        "valid_votes": 0
+      }
+    },
+    "mountain:0269": {
+      "countingWorksheet": {
+        "excelRows": [
+          103,
+          104
+        ],
+        "registeredVoters": 3,
+        "sheet": "第14選舉區",
+        "town": "田寮區",
+        "validVotes": 2,
+        "villageLabels": [
+          "崇德里",
+          "古亭里"
+        ]
+      },
+      "electorateNotice": {
+        "column": "F",
+        "printedTown": "田寮區",
+        "printedValue": "3",
+        "registeredVoters": 3,
+        "xmlRow": 273
+      },
+      "statistics": {
+        "ballots_cast": 2,
+        "ballots_issued": 2,
+        "invalid_votes": 0,
+        "issued_not_cast": 0,
+        "registered_voters": 3,
+        "unused_ballots": 1,
+        "valid_votes": 2
+      }
+    },
+    "mountain:0613": {
+      "countingWorksheet": {
+        "excelRows": [
+          419,
+          420,
+          421,
+          422
+        ],
+        "registeredVoters": 17,
+        "sheet": "第13選舉區",
+        "town": "左營區",
+        "validVotes": 8,
+        "villageLabels": [
+          "進學里",
+          "尾西里",
+          "廟北里",
+          "頂西里"
+        ]
+      },
+      "electorateNotice": {
+        "column": "F",
+        "printedTown": "左營區",
+        "printedValue": "17",
+        "registeredVoters": 17,
+        "xmlRow": 617
+      },
+      "statistics": {
+        "ballots_cast": 8,
+        "ballots_issued": 8,
+        "invalid_votes": 0,
+        "issued_not_cast": 0,
+        "registered_voters": 17,
+        "unused_ballots": 9,
+        "valid_votes": 8
+      }
+    },
+    "mountain:0614": {
+      "countingWorksheet": {
+        "excelRows": [
+          423
+        ],
+        "registeredVoters": 0,
+        "sheet": "第13選舉區",
+        "town": "左營區",
+        "validVotes": 0,
+        "villageLabels": [
+          "尾西里"
+        ]
+      },
+      "electorateNotice": {
+        "column": "F",
+        "printedTown": "左營區",
+        "printedValue": "0",
+        "registeredVoters": 0,
+        "xmlRow": 618
+      },
+      "statistics": {
+        "ballots_cast": 0,
+        "ballots_issued": 0,
+        "invalid_votes": 0,
+        "issued_not_cast": 0,
+        "registered_voters": 0,
+        "unused_ballots": 0,
+        "valid_votes": 0
+      }
+    },
+    "mountain:0618": {
+      "countingWorksheet": {
+        "excelRows": [
+          427
+        ],
+        "registeredVoters": 0,
+        "sheet": "第13選舉區",
+        "town": "左營區",
+        "validVotes": 0,
+        "villageLabels": [
+          "廟北里"
+        ]
+      },
+      "electorateNotice": {
+        "column": "F",
+        "printedTown": "左營區",
+        "printedValue": "0",
+        "registeredVoters": 0,
+        "xmlRow": 622
+      },
+      "statistics": {
+        "ballots_cast": 0,
+        "ballots_issued": 0,
+        "invalid_votes": 0,
+        "issued_not_cast": 0,
+        "registered_voters": 0,
+        "unused_ballots": 0,
+        "valid_votes": 0
+      }
+    },
+    "mountain:0630": {
+      "countingWorksheet": {
+        "excelRows": [
+          439
+        ],
+        "registeredVoters": 0,
+        "sheet": "第13選舉區",
+        "town": "左營區",
+        "validVotes": 0,
+        "villageLabels": [
+          "頂西里"
+        ]
+      },
+      "electorateNotice": {
+        "column": "F",
+        "printedTown": "左營區",
+        "printedValue": "0",
+        "registeredVoters": 0,
+        "xmlRow": 634
+      },
+      "statistics": {
+        "ballots_cast": 0,
+        "ballots_issued": 0,
+        "invalid_votes": 0,
+        "issued_not_cast": 0,
+        "registered_voters": 0,
+        "unused_ballots": 0,
+        "valid_votes": 0
+      }
+    },
+    "mountain:0968": {
+      "countingWorksheet": {
+        "excelRows": [
+          329,
+          330,
+          331,
+          332,
+          333
+        ],
+        "registeredVoters": 10,
+        "sheet": "第14選舉區",
+        "town": "鼓山區",
+        "validVotes": 2,
+        "villageLabels": [
+          "鼓岩里",
+          "樹德里",
+          "寶樹里",
+          "登山里",
+          "麗興里"
+        ]
+      },
+      "electorateNotice": {
+        "column": "F",
+        "printedTown": "鼓山區",
+        "printedValue": "10",
+        "registeredVoters": 10,
+        "xmlRow": 972
+      },
+      "statistics": {
+        "ballots_cast": 2,
+        "ballots_issued": 2,
+        "invalid_votes": 0,
+        "issued_not_cast": 0,
+        "registered_voters": 10,
+        "unused_ballots": 8,
+        "valid_votes": 2
+      }
+    },
+    "mountain:0977": {
+      "countingWorksheet": {
+        "excelRows": [
+          342
+        ],
+        "registeredVoters": 2,
+        "sheet": "第14選舉區",
+        "town": "鼓山區",
+        "validVotes": 0,
+        "villageLabels": [
+          "新民里"
+        ]
+      },
+      "electorateNotice": {
+        "column": "F",
+        "printedTown": "鼓山區",
+        "printedValue": "2",
+        "registeredVoters": 2,
+        "xmlRow": 981
+      },
+      "statistics": {
+        "ballots_cast": 0,
+        "ballots_issued": 0,
+        "invalid_votes": 0,
+        "issued_not_cast": 0,
+        "registered_voters": 2,
+        "unused_ballots": 2,
+        "valid_votes": 0
+      }
+    },
+    "mountain:1204": {
+      "countingWorksheet": {
+        "excelRows": [
+          725
+        ],
+        "registeredVoters": 4,
+        "sheet": "第13選舉區",
+        "town": "三民區",
+        "validVotes": 3,
+        "villageLabels": [
+          "同德里"
+        ]
+      },
+      "electorateNotice": {
+        "column": "F",
+        "printedTown": "三民區",
+        "printedValue": "4",
+        "registeredVoters": 4,
+        "xmlRow": 1208
+      },
+      "statistics": {
+        "ballots_cast": 3,
+        "ballots_issued": 3,
+        "invalid_votes": 0,
+        "issued_not_cast": 0,
+        "registered_voters": 4,
+        "unused_ballots": 1,
+        "valid_votes": 3
+      }
+    },
+    "mountain:1211": {
+      "countingWorksheet": {
+        "excelRows": [
+          732
+        ],
+        "registeredVoters": 5,
+        "sheet": "第13選舉區",
+        "town": "三民區",
+        "validVotes": 5,
+        "villageLabels": [
+          "安生里"
+        ]
+      },
+      "electorateNotice": {
+        "column": "F",
+        "printedTown": "三民區",
+        "printedValue": "5",
+        "registeredVoters": 5,
+        "xmlRow": 1215
+      },
+      "statistics": {
+        "ballots_cast": 5,
+        "ballots_issued": 5,
+        "invalid_votes": 0,
+        "issued_not_cast": 0,
+        "registered_voters": 5,
+        "unused_ballots": 0,
+        "valid_votes": 5
+      }
+    },
+    "mountain:1232": {
+      "countingWorksheet": {
+        "excelRows": [
+          755
+        ],
+        "registeredVoters": 0,
+        "sheet": "第13選舉區",
+        "town": "三民區",
+        "validVotes": 0,
+        "villageLabels": [
+          "立業里"
+        ]
+      },
+      "electorateNotice": {
+        "column": "F",
+        "printedTown": "三民區",
+        "printedValue": "0",
+        "registeredVoters": 0,
+        "xmlRow": 1236
+      },
+      "statistics": {
+        "ballots_cast": 0,
+        "ballots_issued": 0,
+        "invalid_votes": 0,
+        "issued_not_cast": 0,
+        "registered_voters": 0,
+        "unused_ballots": 0,
+        "valid_votes": 0
+      }
+    },
+    "mountain:1244": {
+      "countingWorksheet": {
+        "excelRows": [
+          767,
+          768,
+          769,
+          770
+        ],
+        "registeredVoters": 5,
+        "sheet": "第13選舉區",
+        "town": "三民區",
+        "validVotes": 2,
+        "villageLabels": [
+          "長明里",
+          "鳳南里",
+          "鳳北里",
+          "千北里"
+        ]
+      },
+      "electorateNotice": {
+        "column": "F",
+        "printedTown": "三民區",
+        "printedValue": "5",
+        "registeredVoters": 5,
+        "xmlRow": 1248
+      },
+      "statistics": {
+        "ballots_cast": 2,
+        "ballots_issued": 2,
+        "invalid_votes": 0,
+        "issued_not_cast": 0,
+        "registered_voters": 5,
+        "unused_ballots": 3,
+        "valid_votes": 2
+      }
+    },
+    "mountain:1672": {
+      "countingWorksheet": {
+        "excelRows": [
+          550,
+          551
+        ],
+        "registeredVoters": 6,
+        "sheet": "第15選舉區",
+        "town": "鳳山區",
+        "validVotes": 1,
+        "villageLabels": [
+          "鎮南里",
+          "南和里"
+        ]
+      },
+      "electorateNotice": {
+        "column": "F",
+        "printedTown": "鳳山區",
+        "printedValue": "6",
+        "registeredVoters": 6,
+        "xmlRow": 1676
+      },
+      "statistics": {
+        "ballots_cast": 1,
+        "ballots_issued": 1,
+        "invalid_votes": 0,
+        "issued_not_cast": 0,
+        "registered_voters": 6,
+        "unused_ballots": 5,
+        "valid_votes": 1
+      }
+    },
+    "mountain:1684": {
+      "countingWorksheet": {
+        "excelRows": [
+          564
+        ],
+        "registeredVoters": 0,
+        "sheet": "第15選舉區",
+        "town": "鳳山區",
+        "validVotes": 0,
+        "villageLabels": [
+          "南和里"
+        ]
+      },
+      "electorateNotice": {
+        "column": "F",
+        "printedTown": "鳳山區",
+        "printedValue": "0",
+        "registeredVoters": 0,
+        "xmlRow": 1688
+      },
+      "statistics": {
+        "ballots_cast": 0,
+        "ballots_issued": 0,
+        "invalid_votes": 0,
+        "issued_not_cast": 0,
+        "registered_voters": 0,
+        "unused_ballots": 0,
+        "valid_votes": 0
+      }
+    },
+    "plains:0025": {
+      "countingWorksheet": {
+        "excelRows": [
+          37,
+          38,
+          39
+        ],
+        "registeredVoters": 6,
+        "sheet": "第12選舉區",
+        "town": "六龜區",
+        "validVotes": 2,
+        "villageLabels": [
+          "新發里",
+          "荖濃里",
+          "寶來里"
+        ]
+      },
+      "electorateNotice": {
+        "column": "E",
+        "printedTown": "六龜區",
+        "printedValue": "6",
+        "registeredVoters": 6,
+        "xmlRow": 29
+      },
+      "statistics": {
+        "ballots_cast": 2,
+        "ballots_issued": 2,
+        "invalid_votes": 0,
+        "issued_not_cast": 0,
+        "registered_voters": 6,
+        "unused_ballots": 4,
+        "valid_votes": 2
+      }
+    },
+    "plains:0030": {
+      "countingWorksheet": {
+        "excelRows": [
+          44
+        ],
+        "registeredVoters": 0,
+        "sheet": "第12選舉區",
+        "town": "六龜區",
+        "validVotes": 0,
+        "villageLabels": [
+          "寶來里"
+        ]
+      },
+      "electorateNotice": {
+        "column": "E",
+        "printedTown": "六龜區",
+        "printedValue": "0",
+        "registeredVoters": 0,
+        "xmlRow": 34
+      },
+      "statistics": {
+        "ballots_cast": 0,
+        "ballots_issued": 0,
+        "invalid_votes": 0,
+        "issued_not_cast": 0,
+        "registered_voters": 0,
+        "unused_ballots": 0,
+        "valid_votes": 0
+      }
+    },
+    "plains:0053": {
+      "countingWorksheet": {
+        "excelRows": [
+          73,
+          74
+        ],
+        "registeredVoters": 6,
+        "sheet": "第12選舉區",
+        "town": "內門區",
+        "validVotes": 3,
+        "villageLabels": [
+          "觀亭里",
+          "瑞山里"
+        ]
+      },
+      "electorateNotice": {
+        "column": "E",
+        "printedTown": "內門區",
+        "printedValue": "6",
+        "registeredVoters": 6,
+        "xmlRow": 57
+      },
+      "statistics": {
+        "ballots_cast": 3,
+        "ballots_issued": 3,
+        "invalid_votes": 0,
+        "issued_not_cast": 0,
+        "registered_voters": 6,
+        "unused_ballots": 3,
+        "valid_votes": 3
+      }
+    },
+    "plains:0062": {
+      "countingWorksheet": {
+        "excelRows": [
+          83
+        ],
+        "registeredVoters": 0,
+        "sheet": "第12選舉區",
+        "town": "內門區",
+        "validVotes": 0,
+        "villageLabels": [
+          "瑞山里"
+        ]
+      },
+      "electorateNotice": {
+        "column": "E",
+        "printedTown": "內門區",
+        "printedValue": "0",
+        "registeredVoters": 0,
+        "xmlRow": 66
+      },
+      "statistics": {
+        "ballots_cast": 0,
+        "ballots_issued": 0,
+        "invalid_votes": 0,
+        "issued_not_cast": 0,
+        "registered_voters": 0,
+        "unused_ballots": 0,
+        "valid_votes": 0
+      }
+    },
+    "plains:0150": {
+      "countingWorksheet": {
+        "excelRows": [
+          185,
+          186,
+          187,
+          188
+        ],
+        "registeredVoters": 4,
+        "sheet": "第12選舉區",
+        "town": "茄萣區",
+        "validVotes": 1,
+        "villageLabels": [
+          "嘉定里",
+          "吉定里",
+          "嘉福里",
+          "和協里"
+        ]
+      },
+      "electorateNotice": {
+        "column": "E",
+        "printedTown": "茄萣區",
+        "printedValue": "4",
+        "registeredVoters": 4,
+        "xmlRow": 154
+      },
+      "statistics": {
+        "ballots_cast": 1,
+        "ballots_issued": 1,
+        "invalid_votes": 0,
+        "issued_not_cast": 0,
+        "registered_voters": 4,
+        "unused_ballots": 3,
+        "valid_votes": 1
+      }
+    },
+    "plains:0151": {
+      "countingWorksheet": {
+        "excelRows": [
+          189
+        ],
+        "registeredVoters": 0,
+        "sheet": "第12選舉區",
+        "town": "茄萣區",
+        "validVotes": 0,
+        "villageLabels": [
+          "和協里"
+        ]
+      },
+      "electorateNotice": {
+        "column": "E",
+        "printedTown": "茄萣區",
+        "printedValue": "0",
+        "registeredVoters": 0,
+        "xmlRow": 155
+      },
+      "statistics": {
+        "ballots_cast": 0,
+        "ballots_issued": 0,
+        "invalid_votes": 0,
+        "issued_not_cast": 0,
+        "registered_voters": 0,
+        "unused_ballots": 0,
+        "valid_votes": 0
+      }
+    },
+    "plains:0613": {
+      "countingWorksheet": {
+        "excelRows": [
+          677,
+          678,
+          679
+        ],
+        "registeredVoters": 25,
+        "sheet": "第12選舉區",
+        "town": "左營區",
+        "validVotes": 6,
+        "villageLabels": [
+          "進學里",
+          "中北里",
+          "尾南里"
+        ]
+      },
+      "electorateNotice": {
+        "column": "E",
+        "printedTown": "左營區",
+        "printedValue": "25",
+        "registeredVoters": 25,
+        "xmlRow": 617
+      },
+      "statistics": {
+        "ballots_cast": 6,
+        "ballots_issued": 6,
+        "invalid_votes": 0,
+        "issued_not_cast": 0,
+        "registered_voters": 25,
+        "unused_ballots": 19,
+        "valid_votes": 6
+      }
+    },
+    "plains:0638": {
+      "countingWorksheet": {
+        "excelRows": [
+          704
+        ],
+        "registeredVoters": 0,
+        "sheet": "第12選舉區",
+        "town": "左營區",
+        "validVotes": 0,
+        "villageLabels": [
+          "埤東里"
+        ]
+      },
+      "electorateNotice": {
+        "column": "E",
+        "printedTown": "左營區",
+        "printedValue": "0",
+        "registeredVoters": 0,
+        "xmlRow": 642
+      },
+      "statistics": {
+        "ballots_cast": 0,
+        "ballots_issued": 0,
+        "invalid_votes": 0,
+        "issued_not_cast": 0,
+        "registered_voters": 0,
+        "unused_ballots": 0,
+        "valid_votes": 0
+      }
+    },
+    "plains:0968": {
+      "countingWorksheet": {
+        "excelRows": [
+          1041,
+          1042,
+          1043,
+          1044
+        ],
+        "registeredVoters": 13,
+        "sheet": "第12選舉區",
+        "town": "鼓山區",
+        "validVotes": 3,
+        "villageLabels": [
+          "自強里",
+          "樹德里",
+          "寶樹里",
+          "惠安里"
+        ]
+      },
+      "electorateNotice": {
+        "column": "E",
+        "printedTown": "鼓山區",
+        "printedValue": "13",
+        "registeredVoters": 13,
+        "xmlRow": 972
+      },
+      "statistics": {
+        "ballots_cast": 3,
+        "ballots_issued": 3,
+        "invalid_votes": 0,
+        "issued_not_cast": 0,
+        "registered_voters": 13,
+        "unused_ballots": 10,
+        "valid_votes": 3
+      }
+    },
+    "plains:0969": {
+      "countingWorksheet": {
+        "excelRows": [
+          1045
+        ],
+        "registeredVoters": 0,
+        "sheet": "第12選舉區",
+        "town": "鼓山區",
+        "validVotes": 0,
+        "villageLabels": [
+          "興宗里"
+        ]
+      },
+      "electorateNotice": {
+        "column": "E",
+        "printedTown": "鼓山區",
+        "printedValue": "0",
+        "registeredVoters": 0,
+        "xmlRow": 973
+      },
+      "statistics": {
+        "ballots_cast": 0,
+        "ballots_issued": 0,
+        "invalid_votes": 0,
+        "issued_not_cast": 0,
+        "registered_voters": 0,
+        "unused_ballots": 0,
+        "valid_votes": 0
+      }
+    },
+    "plains:0980": {
+      "countingWorksheet": {
+        "excelRows": [
+          1056
+        ],
+        "registeredVoters": 0,
+        "sheet": "第12選舉區",
+        "town": "鼓山區",
+        "validVotes": 0,
+        "villageLabels": [
+          "惠安里"
+        ]
+      },
+      "electorateNotice": {
+        "column": "E",
+        "printedTown": "鼓山區",
+        "printedValue": "0",
+        "registeredVoters": 0,
+        "xmlRow": 984
+      },
+      "statistics": {
+        "ballots_cast": 0,
+        "ballots_issued": 0,
+        "invalid_votes": 0,
+        "issued_not_cast": 0,
+        "registered_voters": 0,
+        "unused_ballots": 0,
+        "valid_votes": 0
+      }
+    },
+    "plains:0986": {
+      "countingWorksheet": {
+        "excelRows": [
+          1063
+        ],
+        "registeredVoters": 3,
+        "sheet": "第12選舉區",
+        "town": "鹽埕區",
+        "validVotes": 1,
+        "villageLabels": [
+          "壽星里"
+        ]
+      },
+      "electorateNotice": {
+        "column": "E",
+        "printedTown": "鹽埕區",
+        "printedValue": "3",
+        "registeredVoters": 3,
+        "xmlRow": 990
+      },
+      "statistics": {
+        "ballots_cast": 1,
+        "ballots_issued": 1,
+        "invalid_votes": 0,
+        "issued_not_cast": 0,
+        "registered_voters": 3,
+        "unused_ballots": 2,
+        "valid_votes": 1
+      }
+    },
+    "plains:0992": {
+      "countingWorksheet": {
+        "excelRows": [
+          1069,
+          1070,
+          1071,
+          1072
+        ],
+        "registeredVoters": 7,
+        "sheet": "第12選舉區",
+        "town": "鹽埕區",
+        "validVotes": 3,
+        "villageLabels": [
+          "光明里",
+          "河濱里",
+          "沙地里",
+          "北端里"
+        ]
+      },
+      "electorateNotice": {
+        "column": "E",
+        "printedTown": "鹽埕區",
+        "printedValue": "7",
+        "registeredVoters": 7,
+        "xmlRow": 996
+      },
+      "statistics": {
+        "ballots_cast": 3,
+        "ballots_issued": 3,
+        "invalid_votes": 0,
+        "issued_not_cast": 0,
+        "registered_voters": 7,
+        "unused_ballots": 4,
+        "valid_votes": 3
+      }
+    },
+    "plains:1212": {
+      "countingWorksheet": {
+        "excelRows": [
+          1299,
+          1300,
+          1301,
+          1302
+        ],
+        "registeredVoters": 4,
+        "sheet": "第12選舉區",
+        "town": "三民區",
+        "validVotes": 0,
+        "villageLabels": [
+          "德東里",
+          "德行里",
+          "精華里",
+          "民享里"
+        ]
+      },
+      "electorateNotice": {
+        "column": "E",
+        "printedTown": "三民區",
+        "printedValue": "4",
+        "registeredVoters": 4,
+        "xmlRow": 1216
+      },
+      "statistics": {
+        "ballots_cast": 0,
+        "ballots_issued": 0,
+        "invalid_votes": 0,
+        "issued_not_cast": 0,
+        "registered_voters": 4,
+        "unused_ballots": 4,
+        "valid_votes": 0
+      }
+    },
+    "plains:1213": {
+      "countingWorksheet": {
+        "excelRows": [
+          1303
+        ],
+        "registeredVoters": 0,
+        "sheet": "第12選舉區",
+        "town": "三民區",
+        "validVotes": 0,
+        "villageLabels": [
+          "德行里"
+        ]
+      },
+      "electorateNotice": {
+        "column": "E",
+        "printedTown": "三民區",
+        "printedValue": "0",
+        "registeredVoters": 0,
+        "xmlRow": 1217
+      },
+      "statistics": {
+        "ballots_cast": 0,
+        "ballots_issued": 0,
+        "invalid_votes": 0,
+        "issued_not_cast": 0,
+        "registered_voters": 0,
+        "unused_ballots": 0,
+        "valid_votes": 0
+      }
+    },
+    "plains:1244": {
+      "countingWorksheet": {
+        "excelRows": [
+          1334,
+          1335
+        ],
+        "registeredVoters": 2,
+        "sheet": "第12選舉區",
+        "town": "三民區",
+        "validVotes": 0,
+        "villageLabels": [
+          "鳳南里",
+          "力行里"
+        ]
+      },
+      "electorateNotice": {
+        "column": "E",
+        "printedTown": "三民區",
+        "printedValue": "2",
+        "registeredVoters": 2,
+        "xmlRow": 1248
+      },
+      "statistics": {
+        "ballots_cast": 0,
+        "ballots_issued": 0,
+        "invalid_votes": 0,
+        "issued_not_cast": 0,
+        "registered_voters": 2,
+        "unused_ballots": 2,
+        "valid_votes": 0
+      }
+    },
+    "plains:1270": {
+      "countingWorksheet": {
+        "excelRows": [
+          1362,
+          1363,
+          1364,
+          1365,
+          1366,
+          1367
+        ],
+        "registeredVoters": 6,
+        "sheet": "第12選舉區",
+        "town": "前金區",
+        "validVotes": 1,
+        "villageLabels": [
+          "三川里",
+          "後金里",
+          "民生里",
+          "復元里",
+          "國民里",
+          "社東里"
+        ]
+      },
+      "electorateNotice": {
+        "column": "E",
+        "printedTown": "前金區",
+        "printedValue": "6",
+        "registeredVoters": 6,
+        "xmlRow": 1274
+      },
+      "statistics": {
+        "ballots_cast": 1,
+        "ballots_issued": 1,
+        "invalid_votes": 0,
+        "issued_not_cast": 0,
+        "registered_voters": 6,
+        "unused_ballots": 5,
+        "valid_votes": 1
+      }
+    },
+    "plains:1274": {
+      "countingWorksheet": {
+        "excelRows": [
+          1371
+        ],
+        "registeredVoters": 0,
+        "sheet": "第12選舉區",
+        "town": "前金區",
+        "validVotes": 0,
+        "villageLabels": [
+          "社東里"
+        ]
+      },
+      "electorateNotice": {
+        "column": "E",
+        "printedTown": "前金區",
+        "printedValue": "0",
+        "registeredVoters": 0,
+        "xmlRow": 1278
+      },
+      "statistics": {
+        "ballots_cast": 0,
+        "ballots_issued": 0,
+        "invalid_votes": 0,
+        "issued_not_cast": 0,
+        "registered_voters": 0,
+        "unused_ballots": 0,
+        "valid_votes": 0
+      }
+    },
+    "plains:1294": {
+      "countingWorksheet": {
+        "excelRows": [
+          1392,
+          1393,
+          1394,
+          1395,
+          1396,
+          1397
+        ],
+        "registeredVoters": 7,
+        "sheet": "第12選舉區",
+        "town": "新興區",
+        "validVotes": 1,
+        "villageLabels": [
+          "德望里",
+          "黎明里",
+          "愛平里",
+          "秋山里",
+          "長驛里",
+          "東坡里"
+        ]
+      },
+      "electorateNotice": {
+        "column": "E",
+        "printedTown": "新興區",
+        "printedValue": "7",
+        "registeredVoters": 7,
+        "xmlRow": 1298
+      },
+      "statistics": {
+        "ballots_cast": 1,
+        "ballots_issued": 1,
+        "invalid_votes": 0,
+        "issued_not_cast": 0,
+        "registered_voters": 7,
+        "unused_ballots": 6,
+        "valid_votes": 1
+      }
+    },
+    "plains:1295": {
+      "countingWorksheet": {
+        "excelRows": [
+          1398
+        ],
+        "registeredVoters": 2,
+        "sheet": "第12選舉區",
+        "town": "新興區",
+        "validVotes": 1,
+        "villageLabels": [
+          "華聲里"
+        ]
+      },
+      "electorateNotice": {
+        "column": "E",
+        "printedTown": "新興區",
+        "printedValue": "2",
+        "registeredVoters": 2,
+        "xmlRow": 1299
+      },
+      "statistics": {
+        "ballots_cast": 1,
+        "ballots_issued": 1,
+        "invalid_votes": 0,
+        "issued_not_cast": 0,
+        "registered_voters": 2,
+        "unused_ballots": 1,
+        "valid_votes": 1
+      }
+    }
+  },
+  "items": [
+    {
+      "ballot": "plains",
+      "disposition": "co_reported_scope_evidence_only",
+      "endpoints": {
+        "after": "plains:0025",
+        "before": "plains:0030"
+      },
+      "findings": [],
+      "noticeChangeGroup": "explicit_november_annotation",
+      "noticePagesAfter": [
+        2
+      ],
+      "noticePagesBefore": [
+        2
+      ],
+      "noticeScope": "全里",
+      "octoberOriginal": [
+        {
+          "printedNote": "",
+          "printedScope": "全里",
+          "printedVillage": "寶來里",
+          "town": "六龜區",
+          "xmlRow": 37
+        }
+      ],
+      "officialTown": "六龜區",
+      "officialVillage": "寶來里",
+      "productionWriteAllowed": false,
+      "taskId": "village:2026-council-plains:64000"
+    },
+    {
+      "ballot": "plains",
+      "disposition": "co_reported_scope_evidence_only",
+      "endpoints": {
+        "after": "plains:0053",
+        "before": "plains:0062"
+      },
+      "findings": [],
+      "noticeChangeGroup": "explicit_november_annotation",
+      "noticePagesAfter": [
+        3
+      ],
+      "noticePagesBefore": [
+        4
+      ],
+      "noticeScope": "全里",
+      "octoberOriginal": [
+        {
+          "printedNote": "",
+          "printedScope": "全里",
+          "printedVillage": "瑞山里",
+          "town": "內門區",
+          "xmlRow": 79
+        }
+      ],
+      "officialTown": "內門區",
+      "officialVillage": "瑞山里",
+      "productionWriteAllowed": false,
+      "taskId": "village:2026-council-plains:64000"
+    },
+    {
+      "ballot": "plains",
+      "disposition": "co_reported_scope_evidence_only",
+      "endpoints": {
+        "after": "plains:0150",
+        "before": "plains:0151"
+      },
+      "findings": [],
+      "noticeChangeGroup": "explicit_november_annotation",
+      "noticePagesAfter": [
+        4,
+        5
+      ],
+      "noticePagesBefore": [
+        5
+      ],
+      "noticeScope": "全里",
+      "octoberOriginal": [
+        {
+          "printedNote": "",
+          "printedScope": "全里",
+          "printedVillage": "和協里",
+          "town": "茄萣區",
+          "xmlRow": 186
+        }
+      ],
+      "officialTown": "茄萣區",
+      "officialVillage": "和協里",
+      "productionWriteAllowed": false,
+      "taskId": "village:2026-council-plains:64000"
+    },
+    {
+      "ballot": "mountain",
+      "disposition": "co_reported_scope_evidence_only",
+      "endpoints": {
+        "after": "mountain:0613",
+        "before": "mountain:0614"
+      },
+      "findings": [],
+      "noticeChangeGroup": "explicit_november_annotation",
+      "noticePagesAfter": [
+        7
+      ],
+      "noticePagesBefore": [
+        7
+      ],
+      "noticeScope": "全里",
+      "octoberOriginal": [
+        {
+          "printedNote": "",
+          "printedScope": "全里",
+          "printedVillage": "尾西里",
+          "town": "左營區",
+          "xmlRow": 680
+        }
+      ],
+      "officialTown": "左營區",
+      "officialVillage": "尾西里",
+      "productionWriteAllowed": false,
+      "taskId": "village:2026-council-mountain:64000"
+    },
+    {
+      "ballot": "mountain",
+      "disposition": "co_reported_scope_evidence_only",
+      "endpoints": {
+        "after": "mountain:0613",
+        "before": "mountain:0618"
+      },
+      "findings": [],
+      "noticeChangeGroup": "explicit_november_annotation",
+      "noticePagesAfter": [
+        7
+      ],
+      "noticePagesBefore": [
+        7
+      ],
+      "noticeScope": "全里",
+      "octoberOriginal": [
+        {
+          "printedNote": "",
+          "printedScope": "全里",
+          "printedVillage": "廟北里",
+          "town": "左營區",
+          "xmlRow": 684
+        }
+      ],
+      "officialTown": "左營區",
+      "officialVillage": "廟北里",
+      "productionWriteAllowed": false,
+      "taskId": "village:2026-council-mountain:64000"
+    },
+    {
+      "ballot": "mountain",
+      "disposition": "co_reported_scope_evidence_only",
+      "endpoints": {
+        "after": "mountain:0613",
+        "before": "mountain:0630"
+      },
+      "findings": [],
+      "noticeChangeGroup": "explicit_november_annotation",
+      "noticePagesAfter": [
+        7
+      ],
+      "noticePagesBefore": [
+        8
+      ],
+      "noticeScope": "全里",
+      "octoberOriginal": [
+        {
+          "printedNote": "",
+          "printedScope": "全里",
+          "printedVillage": "頂西里",
+          "town": "左營區",
+          "xmlRow": 696
+        }
+      ],
+      "officialTown": "左營區",
+      "officialVillage": "頂西里",
+      "productionWriteAllowed": false,
+      "taskId": "village:2026-council-mountain:64000"
+    },
+    {
+      "ballot": "plains",
+      "disposition": "co_reported_scope_evidence_only",
+      "endpoints": {
+        "after": "plains:0968",
+        "before": "plains:0980"
+      },
+      "findings": [],
+      "noticeChangeGroup": "explicit_november_annotation",
+      "noticePagesAfter": [
+        8,
+        9
+      ],
+      "noticePagesBefore": [
+        10
+      ],
+      "noticeScope": "全里",
+      "octoberOriginal": [
+        {
+          "printedNote": "",
+          "printedScope": "全里",
+          "printedVillage": "惠安里",
+          "town": "鼓山區",
+          "xmlRow": 1057
+        }
+      ],
+      "officialTown": "鼓山區",
+      "officialVillage": "惠安里",
+      "productionWriteAllowed": false,
+      "taskId": "village:2026-council-plains:64000"
+    },
+    {
+      "ballot": "plains",
+      "disposition": "co_reported_scope_evidence_only",
+      "endpoints": {
+        "after": "plains:0992",
+        "before": "plains:0986"
+      },
+      "findings": [
+        "0986_october_ods_and_workbook_label_shouxing_not_beiduan"
+      ],
+      "noticeChangeGroup": "explicit_november_annotation",
+      "noticePagesAfter": [
+        10,
+        11
+      ],
+      "noticePagesBefore": [
+        10
+      ],
+      "noticeScope": "全里",
+      "octoberOriginal": [
+        {
+          "printedNote": "",
+          "printedScope": "全里",
+          "printedVillage": "壽星里",
+          "town": "鹽埕區",
+          "xmlRow": 1063
+        }
+      ],
+      "officialTown": "鹽埕區",
+      "officialVillage": "北端里",
+      "productionWriteAllowed": false,
+      "taskId": "village:2026-council-plains:64000"
+    },
+    {
+      "ballot": "plains",
+      "disposition": "co_reported_scope_evidence_only",
+      "endpoints": {
+        "after": "plains:1212",
+        "before": "plains:1213"
+      },
+      "findings": [],
+      "noticeChangeGroup": "explicit_november_annotation",
+      "noticePagesAfter": [
+        12,
+        13
+      ],
+      "noticePagesBefore": [
+        12,
+        13
+      ],
+      "noticeScope": "全里",
+      "octoberOriginal": [
+        {
+          "printedNote": "山地原住民投票所異動至編號1212投票所",
+          "printedScope": "全里",
+          "printedVillage": "德行里",
+          "town": "三民區",
+          "xmlRow": 1305
+        }
+      ],
+      "officialTown": "三民區",
+      "officialVillage": "德行里",
+      "productionWriteAllowed": false,
+      "taskId": "village:2026-council-plains:64000"
+    },
+    {
+      "ballot": "mountain",
+      "disposition": "co_reported_scope_evidence_only",
+      "endpoints": {
+        "after": "mountain:1672",
+        "before": "mountain:1684"
+      },
+      "findings": [],
+      "noticeChangeGroup": "explicit_november_annotation",
+      "noticePagesAfter": [
+        19
+      ],
+      "noticePagesBefore": [
+        20
+      ],
+      "noticeScope": "全里",
+      "octoberOriginal": [
+        {
+          "printedNote": "",
+          "printedScope": "全里",
+          "printedVillage": "南和里",
+          "town": "鳳山區",
+          "xmlRow": 1821
+        }
+      ],
+      "officialTown": "鳳山區",
+      "officialVillage": "南和里",
+      "productionWriteAllowed": false,
+      "taskId": "village:2026-council-mountain:64000"
+    },
+    {
+      "ballot": "mountain",
+      "disposition": "single_label_scope_evidence_only",
+      "endpoints": {
+        "after": "mountain:0260",
+        "before": "mountain:0269"
+      },
+      "findings": [
+        "october_ods_lists_extra_0263_mountain_row"
+      ],
+      "noticeChangeGroup": "paired_before_after",
+      "noticePagesAfter": [
+        5,
+        6
+      ],
+      "noticePagesBefore": [
+        5,
+        6
+      ],
+      "noticeScope": "全里",
+      "octoberOriginal": [
+        {
+          "printedNote": "115年9月異動",
+          "printedScope": "全里",
+          "printedVillage": "鹿埔里",
+          "town": "田寮區",
+          "xmlRow": 318
+        }
+      ],
+      "officialTown": "田寮區",
+      "officialVillage": "鹿埔里",
+      "productionWriteAllowed": false,
+      "taskId": "village:2026-council-mountain:64000"
+    },
+    {
+      "ballot": "mountain",
+      "disposition": "hold_destination_label_contradiction",
+      "endpoints": {
+        "after": "mountain:0263",
+        "before": "mountain:0269"
+      },
+      "findings": [
+        "active_old_station_still_labels_village",
+        "new_station_label_does_not_list_village"
+      ],
+      "noticeChangeGroup": "paired_before_after",
+      "noticePagesAfter": [
+        5,
+        6
+      ],
+      "noticePagesBefore": [
+        6
+      ],
+      "noticeScope": "全里",
+      "octoberOriginal": [
+        {
+          "printedNote": "115年9月異動",
+          "printedScope": "全里",
+          "printedVillage": "崇德里",
+          "town": "田寮區",
+          "xmlRow": 317
+        }
+      ],
+      "officialTown": "田寮區",
+      "officialVillage": "崇德里",
+      "productionWriteAllowed": false,
+      "taskId": "village:2026-council-mountain:64000"
+    },
+    {
+      "ballot": "plains",
+      "disposition": "zero_registered_on_ballot_scope_only",
+      "endpoints": {
+        "after": "plains:0638",
+        "before": "plains:0613"
+      },
+      "findings": [
+        "target_selected_ballot_zero_registered"
+      ],
+      "noticeChangeGroup": "paired_before_after",
+      "noticePagesAfter": [
+        7,
+        8
+      ],
+      "noticePagesBefore": [
+        7,
+        8
+      ],
+      "noticeScope": "全里",
+      "octoberOriginal": [
+        {
+          "printedNote": "115年9月異動",
+          "printedScope": "全里",
+          "printedVillage": "埤東里",
+          "town": "左營區",
+          "xmlRow": 679
+        }
+      ],
+      "officialTown": "左營區",
+      "officialVillage": "埤東里",
+      "productionWriteAllowed": false,
+      "taskId": "village:2026-council-plains:64000"
+    },
+    {
+      "ballot": "plains",
+      "disposition": "zero_registered_on_ballot_scope_only",
+      "endpoints": {
+        "after": "plains:0969",
+        "before": "plains:0968"
+      },
+      "findings": [
+        "target_selected_ballot_zero_registered"
+      ],
+      "noticeChangeGroup": "paired_before_after",
+      "noticePagesAfter": [
+        8,
+        9
+      ],
+      "noticePagesBefore": [
+        8,
+        9
+      ],
+      "noticeScope": "全里",
+      "octoberOriginal": [
+        {
+          "printedNote": "115年9月異動",
+          "printedScope": "全里",
+          "printedVillage": "興宗里",
+          "town": "鼓山區",
+          "xmlRow": 1042
+        }
+      ],
+      "officialTown": "鼓山區",
+      "officialVillage": "興宗里",
+      "productionWriteAllowed": false,
+      "taskId": "village:2026-council-plains:64000"
+    },
+    {
+      "ballot": "mountain",
+      "disposition": "single_label_scope_evidence_only",
+      "endpoints": {
+        "after": "mountain:0977",
+        "before": "mountain:0968"
+      },
+      "findings": [],
+      "noticeChangeGroup": "paired_before_after",
+      "noticePagesAfter": [
+        8,
+        9
+      ],
+      "noticePagesBefore": [
+        8,
+        9
+      ],
+      "noticeScope": "全里",
+      "octoberOriginal": [
+        {
+          "printedNote": "115年9月異動",
+          "printedScope": "全里",
+          "printedVillage": "新民里",
+          "town": "鼓山區",
+          "xmlRow": 1045
+        }
+      ],
+      "officialTown": "鼓山區",
+      "officialVillage": "新民里",
+      "productionWriteAllowed": false,
+      "taskId": "village:2026-council-mountain:64000"
+    },
+    {
+      "ballot": "mountain",
+      "disposition": "single_label_scope_evidence_only",
+      "endpoints": {
+        "after": "mountain:1204",
+        "before": "mountain:1211"
+      },
+      "findings": [],
+      "noticeChangeGroup": "paired_before_after",
+      "noticePagesAfter": [
+        11,
+        12
+      ],
+      "noticePagesBefore": [
+        11,
+        12
+      ],
+      "noticeScope": "全里",
+      "octoberOriginal": [
+        {
+          "printedNote": "115年9月異動",
+          "printedScope": "全里",
+          "printedVillage": "同德里",
+          "town": "三民區",
+          "xmlRow": 1298
+        }
+      ],
+      "officialTown": "三民區",
+      "officialVillage": "同德里",
+      "productionWriteAllowed": false,
+      "taskId": "village:2026-council-mountain:64000"
+    },
+    {
+      "ballot": "mountain",
+      "disposition": "zero_registered_on_ballot_scope_only",
+      "endpoints": {
+        "after": "mountain:1232",
+        "before": "mountain:1244"
+      },
+      "findings": [
+        "target_selected_ballot_zero_registered"
+      ],
+      "noticeChangeGroup": "paired_before_after",
+      "noticePagesAfter": [
+        13,
+        14
+      ],
+      "noticePagesBefore": [
+        13,
+        14
+      ],
+      "noticeScope": "全里",
+      "octoberOriginal": [
+        {
+          "printedNote": "115年9月異動",
+          "printedScope": "全里",
+          "printedVillage": "立業里",
+          "town": "三民區",
+          "xmlRow": 1337
+        }
+      ],
+      "officialTown": "三民區",
+      "officialVillage": "立業里",
+      "productionWriteAllowed": false,
+      "taskId": "village:2026-council-mountain:64000"
+    },
+    {
+      "ballot": "plains",
+      "disposition": "hold_destination_label_contradiction",
+      "endpoints": {
+        "after": "plains:1244",
+        "before": "plains:1270"
+      },
+      "findings": [
+        "active_old_station_still_labels_village",
+        "new_station_label_does_not_list_village",
+        "destination_station_official_town_differs_from_village_town"
+      ],
+      "noticeChangeGroup": "paired_before_after",
+      "noticePagesAfter": [
+        14,
+        15
+      ],
+      "noticePagesBefore": [
+        14,
+        15
+      ],
+      "noticeScope": "全里",
+      "octoberOriginal": [
+        {
+          "printedNote": "115年9月異動",
+          "printedScope": "全里",
+          "printedVillage": "後金里",
+          "town": "前金區",
+          "xmlRow": 1367
+        }
+      ],
+      "officialTown": "前金區",
+      "officialVillage": "後金里",
+      "productionWriteAllowed": false,
+      "taskId": "village:2026-council-plains:64000"
+    },
+    {
+      "ballot": "plains",
+      "disposition": "co_reported_scope_evidence_only",
+      "endpoints": {
+        "after": "plains:1270",
+        "before": "plains:1274"
+      },
+      "findings": [],
+      "noticeChangeGroup": "paired_before_after",
+      "noticePagesAfter": [
+        15,
+        16
+      ],
+      "noticePagesBefore": [
+        15,
+        16
+      ],
+      "noticeScope": "全里",
+      "octoberOriginal": [
+        {
+          "printedNote": "",
+          "printedScope": "全里",
+          "printedVillage": "社東里",
+          "town": "前金區",
+          "xmlRow": 1377
+        }
+      ],
+      "officialTown": "前金區",
+      "officialVillage": "社東里",
+      "productionWriteAllowed": false,
+      "taskId": "village:2026-council-plains:64000"
+    },
+    {
+      "ballot": "plains",
+      "disposition": "single_label_scope_evidence_only",
+      "endpoints": {
+        "after": "plains:1295",
+        "before": "plains:1294"
+      },
+      "findings": [],
+      "noticeChangeGroup": "paired_before_after",
+      "noticePagesAfter": [
+        18,
+        19
+      ],
+      "noticePagesBefore": [
+        17,
+        18,
+        19
+      ],
+      "noticeScope": "全里",
+      "octoberOriginal": [
+        {
+          "printedNote": "115年9月異動",
+          "printedScope": "全里",
+          "printedVillage": "華聲里",
+          "town": "新興區",
+          "xmlRow": 1404
+        }
+      ],
+      "officialTown": "新興區",
+      "officialVillage": "華聲里",
+      "productionWriteAllowed": false,
+      "taskId": "village:2026-council-plains:64000"
+    }
+  ],
+  "legacyReconciliationSha256": "5862407d42ef080a4edc9cd419180d3f2985882df870bb91c1e8645898d89ce6",
+  "legacyRoutingSha256": "475c8abaeb1059e5542f0960e6ba4ea37406fc53482dd10a3b51215fdf35ce79",
+  "limitations": [
+    "No vote allocation or village-ID derivation",
+    "Electorate agreement does not settle village labels",
+    "No task closure or production edits"
+  ],
+  "office": "council",
+  "priorResearchPRs": [
+    862,
+    864
+  ],
+  "schemaVersion": 1,
+  "separateIssues": [
+    {
+      "ballot": "plains",
+      "physicalPages": [
+        3
+      ],
+      "reason": "Nov 13 comparison shows 內興 in 0053 and in 0061 after rows; October ODS 0061 note sends plains to 0060. Workbooks do not resolve this village-specific discrepancy.",
+      "station": "0053/0060/0061",
+      "status": "unresolved_multiple_scope_signals_no_route_exported",
+      "town": "內門區",
+      "village": "內興里"
+    },
+    {
+      "physicalPages": [
+        2
+      ],
+      "reason": "Nov before row prints 山地/山地; October ODS says 平地/山地 and both explicit Nov transfer indications refer to plains. No claim that the printed typo modifies the ballot.",
+      "station": "0030",
+      "status": "raw_typo_retained",
+      "town": "六龜區",
+      "village": "寶來里"
+    }
+  ],
+  "sourceNotice": {
+    "date": "2026-11-13",
+    "documentId": "高市選一字第11531503092號",
+    "file": "nov.pdf"
+  },
+  "status": "research_evidence_review_only",
+  "taskIds": {
+    "mountain": "village:2026-council-mountain:64000",
+    "plains": "village:2026-council-plains:64000"
+  },
+  "verifiedMain": "85cd1448b198c6e72cd2ccea4ca6fb607c28b547",
+  "verifiedSourceFiles": {
+    "council01.json.gz": {
+      "sha256": "5aa806388fba4c4f4e8d1c1c1f40c854d503a73523cba88a855e926cf3c7e2dd",
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/35e12d4589bd045b79c3bbdfc1ff65e2ae0752a2/sources/history-expansion/research/2026-five-municipal-council-official-precinct-workbooks/64000-01-precinct.json.gz"
+    },
+    "council02.json.gz": {
+      "sha256": "38db8196ce3a3bf1a850cc59eb0d019287c6e5eda79ada6333b55de1ee6c38f6",
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/35e12d4589bd045b79c3bbdfc1ff65e2ae0752a2/sources/history-expansion/research/2026-five-municipal-council-official-precinct-workbooks/64000-02-precinct.json.gz"
+    },
+    "council03.json.gz": {
+      "sha256": "7f2bd61a2ecd7faf583950e961ca5c7f0cdad03b8ec5ef09c897e64457cf751d",
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/35e12d4589bd045b79c3bbdfc1ff65e2ae0752a2/sources/history-expansion/research/2026-five-municipal-council-official-precinct-workbooks/64000-03-precinct.json.gz"
+    },
+    "council04.json.gz": {
+      "sha256": "eabb7ea1c24f84680587baf49793207d2b0f467b8681616952657badf81c524f",
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/35e12d4589bd045b79c3bbdfc1ff65e2ae0752a2/sources/history-expansion/research/2026-five-municipal-council-official-precinct-workbooks/64000-04-precinct.json.gz"
+    },
+    "council05.json.gz": {
+      "sha256": "e4474dd4e5753169c531977bb3927d697c3771a848358fc7b3e90331942e57cb",
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/35e12d4589bd045b79c3bbdfc1ff65e2ae0752a2/sources/history-expansion/research/2026-five-municipal-council-official-precinct-workbooks/64000-05-precinct.json.gz"
+    },
+    "council06.json.gz": {
+      "sha256": "c054551d6e48629b9c6b14819151fb526136565ced7b72eb5ff19551604a9ca7",
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/35e12d4589bd045b79c3bbdfc1ff65e2ae0752a2/sources/history-expansion/research/2026-five-municipal-council-official-precinct-workbooks/64000-06-precinct.json.gz"
+    },
+    "council07.json.gz": {
+      "sha256": "7b89ef124dd8052f2da4a0605369d6105e7adf69a7fdc0a06981f37d66b2dff2",
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/35e12d4589bd045b79c3bbdfc1ff65e2ae0752a2/sources/history-expansion/research/2026-five-municipal-council-official-precinct-workbooks/64000-07-precinct.json.gz"
+    },
+    "council08.json.gz": {
+      "sha256": "947c50b61029890e7c34de91e295457ac50c6acf2a8759783612fa860799e7ad",
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/35e12d4589bd045b79c3bbdfc1ff65e2ae0752a2/sources/history-expansion/research/2026-five-municipal-council-official-precinct-workbooks/64000-08-precinct.json.gz"
+    },
+    "council09.json.gz": {
+      "sha256": "e85a739cdf746f231baf411b063b0e12d9b37ef8702f3013f3a32f8f1783f47b",
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/35e12d4589bd045b79c3bbdfc1ff65e2ae0752a2/sources/history-expansion/research/2026-five-municipal-council-official-precinct-workbooks/64000-09-precinct.json.gz"
+    },
+    "council10.json.gz": {
+      "sha256": "32ece14e5960da82d7a5c205c812b9ac01b10b2a1c1f34f38edcd7f40a4fb7b8",
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/35e12d4589bd045b79c3bbdfc1ff65e2ae0752a2/sources/history-expansion/research/2026-five-municipal-council-official-precinct-workbooks/64000-10-precinct.json.gz"
+    },
+    "council11.json.gz": {
+      "sha256": "acc9580936883bbfd56fdd986fa9b2dc84d54b4ccea46ca170a7ea3f2c7d1144",
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/35e12d4589bd045b79c3bbdfc1ff65e2ae0752a2/sources/history-expansion/research/2026-five-municipal-council-official-precinct-workbooks/64000-11-precinct.json.gz"
+    },
+    "council12.json.gz": {
+      "sha256": "d0fa3f9c3b99cb14c7b2bff5c969242b145c3478850038f1501a782c489009bb",
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/35e12d4589bd045b79c3bbdfc1ff65e2ae0752a2/sources/history-expansion/research/2026-five-municipal-council-official-precinct-workbooks/64000-12-precinct.json.gz"
+    },
+    "council13.json.gz": {
+      "sha256": "1bc9157de267e72ac774931477d83a1bb2f8ebf99befd28d7c9bc90b412681ce",
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/35e12d4589bd045b79c3bbdfc1ff65e2ae0752a2/sources/history-expansion/research/2026-five-municipal-council-official-precinct-workbooks/64000-13-precinct.json.gz"
+    },
+    "council14.json.gz": {
+      "sha256": "1840f3edbc3ee45250ba34d4d35b2c49e60930e4292cf8cf412736f7f8d5f942",
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/35e12d4589bd045b79c3bbdfc1ff65e2ae0752a2/sources/history-expansion/research/2026-five-municipal-council-official-precinct-workbooks/64000-14-precinct.json.gz"
+    },
+    "council15.json.gz": {
+      "sha256": "14a50cb8c5d803642ecd3d2ed76c3219170499ce833de0c58f9843ba7fbfd4e7",
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/35e12d4589bd045b79c3bbdfc1ff65e2ae0752a2/sources/history-expansion/research/2026-five-municipal-council-official-precinct-workbooks/64000-15-precinct.json.gz"
+    },
+    "f022cf17-e582-4fa1-9a5b-cc9cd3ce6407.ods": {
+      "sha256": "88da18ae2d5d8dc8294f5f7a6a3ba0a78f8dff675d731ea208f97f10e69d55fc",
+      "url": "https://web.cec.gov.tw/api/file/f022cf17-e582-4fa1-9a5b-cc9cd3ce6407.ods"
+    },
+    "mayor.json.gz": {
+      "sha256": "4b0d96e26d3883b405adefd3719ce06f945db1a964b40511d58c743fec76de7c",
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/51ffee99ec64ae2abc3a190599244f2d5b7c4c81/sources/history-expansion/research/2026-kaohsiung-mayor-village-returns/station-statistics.json.gz"
+    },
+    "nov.pdf": {
+      "sha256": "1593da8a75139f9a88ec72a28c565685922174682504277252f579363972b252",
+      "url": "https://web.cec.gov.tw/api/file/d94fe10e-91a2-4fce-8fbb-dd6cee3687a4.pdf"
+    },
+    "oct.ods": {
+      "sha256": "cfad23cd734b34a4b90d694f26ac288548521a546c447ce37e47c28a99fbc469",
+      "url": "https://web.cec.gov.tw/api/file/f32a6a13-5c30-4943-84b6-e88a99ea9047.ods"
+    }
+  }
+}
