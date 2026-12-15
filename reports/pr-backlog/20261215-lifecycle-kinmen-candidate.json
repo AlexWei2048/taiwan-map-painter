@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "baselineMain": "a76456208f6e3eb5d55061527d10b92d0f0e07f0",
+  "release956": {
+    "merge": "a76456208f6e3eb5d55061527d10b92d0f0e07f0",
+    "verifyLive": 49492817844,
+    "performance": 49492817909,
+    "exactPublicFiles": "12/12",
+    "formalAndOnlineVoteCells": 2193,
+    "stationRows": 1016,
+    "statisticsFields": 4064,
+    "closedResearch": [
+      {
+        "pr": 148,
+        "receipt": 7727936929
+      },
+      {
+        "pr": 149,
+        "receipt": 7727938742
+      }
+    ]
+  },
+  "records": [
+    {
+      "pr": 163,
+      "head": "4f3bc0266fcc39fc2643f410d97b2622411858b3",
+      "files": [
+        {
+          "path": "reports/research-handoffs/1992-original-regional-and-minority-bulletins.md",
+          "blob": "58269f45ec27a9665bb879bd5d080bd61e65ee21"
+        },
+        {
+          "path": "sources/history-expansion/research/1992-regional-and-minority-original-bulletin-identity/EFFECTIVE-IDENTITY-REPLAY.md",
+          "blob": "9ccf80b1abeb6be3482dde15ee442a7d77667fbe"
+        },
+        {
+          "path": "sources/history-expansion/research/1992-regional-and-minority-original-bulletin-identity/effective-identity-receipt.json",
+          "blob": "82f67ea2358a0100dfb28faebdf32f3f1ae8580d"
+        },
+        {
+          "path": "sources/history-expansion/research/1992-regional-and-minority-original-bulletin-identity/evidence.json",
+          "blob": "73e6bd7c05a807db2edb0169765021a1e880a1fa"
+        },
+        {
+          "path": "sources/history-expansion/research/1992-regional-and-minority-original-bulletin-identity/replay-effective-identities.cjs",
+          "blob": "fb0f49ae99b4f1cd4ef5cfef168057488c0d73b1"
+        },
+        {
+          "path": "sources/history-expansion/research/1992-regional-and-minority-original-bulletin-identity/verify-and-structure.cjs",
+          "blob": "891720c0c4aeb9ef4ce24e5fcfd7388bfeb1bf26"
+        }
+      ],
+      "state": "archive_candidate",
+      "dataIncrement": 0
+    },
+    {
+      "pr": 116,
+      "head": "39b396db57c26e7acbb57810fbcc48a49e574bea",
+      "files": [
+        {
+          "path": "reports/research-handoffs/kaohsiung-2004-by-election-legal-scope.md",
+          "blob": "76956137b67bda23396b8c5a3d306d8b7a53f1e4"
+        },
+        {
+          "path": "sources/history-expansion/research/kaohsiung-2004-by-election-legal-scope/evidence.json",
+          "blob": "516afbeb234560fef2d0d93e26ace088b605f490"
+        },
+        {
+          "path": "sources/history-expansion/research/kaohsiung-2004-by-election-legal-scope/verify.py",
+          "blob": "f824848a6b95a2e4d0fa31a095c59cd38d0117fb"
+        }
+      ],
+      "state": "archive_candidate",
+      "dataIncrement": 0
+    }
+  ],
+  "kinmen": {
+    "groups": {
+      "mayor": {
+        "file": "assets/village-precincts/2026-mayor-regional-kinmen.json",
+        "stationRows": 101,
+        "voteCells": 707,
+        "statisticsFields": 404,
+        "villageControlCount": 37,
+        "contestCount": 1,
+        "sourcePR": 670,
+        "sourceHead": "880afc3498bf05f2ff3ffcad6e14c585407705a4",
+        "sourceBlob": "3842728f712c1991537f3e40fd8e4109881b5960",
+        "villageBlob": "6796f2187e05d5b4d1a56695838c1d06a67a7306"
+      },
+      "township": {
+        "file": "assets/village-precincts/2026-township-regional-kinmen.json",
+        "stationRows": 101,
+        "voteCells": 274,
+        "statisticsFields": 404,
+        "villageControlCount": 37,
+        "contestCount": 6,
+        "sourcePR": 671,
+        "sourceHead": "4c49381233cd7be9ec0a15a7a86ca1202258badc",
+        "sourceBlob": "34c0f782cc8e0d333ae2b42cccabd5afcc2731b7",
+        "villageBlob": "299695788fc3c8ac2b16418d41b7bf9f0074833e"
+      },
+      "council": {
+        "file": "assets/village-precincts/2026-council-regional-kinmen.json",
+        "stationRows": 101,
+        "voteCells": 1519,
+        "statisticsFields": 404,
+        "villageControlCount": 37,
+        "contestCount": 3,
+        "sourcePR": 672,
+        "sourceHead": "81734091bfa0b67ed75d75bbb66312f5c4905196",
+        "sourceBlob": "93b09ec93469592f14c67406fb4dc87e4eb4c6b7",
+        "villageBlob": "3fa14d20e803a78503425faeab68a45ce7351d3f"
+      }
+    },
+    "stage": "verified_candidate_pending_release",
+    "voteCells": 2500,
+    "stationRows": 303,
+    "statisticsFields": 1212,
+    "newVillageVoteCells": 0,
+    "replayRun": 49493541867,
+    "candidateHead": "18e648f0a4a88ee7461c8972db523aa0cdf6aafd",
+    "originalPDFSha256": "2609db6713acd64552435018b295e56d7c508cc66bd292dec16d95fa8f60dbb1"
+  },
+  "limitations": [
+    "Formal CI and live verification pending",
+    "No new village mapping or exact boundaries",
+    "Other two primary sources unchecked at station grain"
+  ],
+  "releaseBranch": "release/20261215-kinmen-precinct-lifecycle"
+}
