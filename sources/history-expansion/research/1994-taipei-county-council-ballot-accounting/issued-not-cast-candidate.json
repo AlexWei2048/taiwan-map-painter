@@ -1,0 +1,182 @@
+{
+  "status": "research-preview-not-production",
+  "sidecarOnly": false,
+  "target": "assets/history-local-1994-council.json",
+  "formalAndPagesSha256": "9bd25264c9311f157a80820a3af8eb5fd43a7fcdb3bae8bfb3360d4356acf0d7",
+  "source": {
+    "article_id": 16569,
+    "source_url": "https://web.cec.gov.tw/tpcec/article/16569",
+    "pdf_url": "https://web.cec.gov.tw/api/file/aace42d6-ad12-4cb7-b01d-16b5b36f400d.pdf",
+    "pdf_page": 1,
+    "printed_page": null,
+    "sha256": "14ab0ba47ba612470a6f145f0de154f4db29168ae2d7f74ba82007da8775c9e8",
+    "source_locator": "縣議員選舉結果概況表（上表）"
+  },
+  "rows": [
+    {
+      "selector": {
+        "county": "臺北縣",
+        "date": "1994-01-29",
+        "district": 1,
+        "electorate": "regional",
+        "scopeAsPrinted": "板橋市"
+      },
+      "baselineIndex": 0,
+      "expected": "missing-key-not-null",
+      "target": "issued_not_cast",
+      "proposed": 1
+    },
+    {
+      "selector": {
+        "county": "臺北縣",
+        "date": "1994-01-29",
+        "district": 2,
+        "electorate": "regional",
+        "scopeAsPrinted": "中和市"
+      },
+      "baselineIndex": 1,
+      "expected": "missing-key-not-null",
+      "target": "issued_not_cast",
+      "proposed": 16
+    },
+    {
+      "selector": {
+        "county": "臺北縣",
+        "date": "1994-01-29",
+        "district": 3,
+        "electorate": "regional",
+        "scopeAsPrinted": "永和市"
+      },
+      "baselineIndex": 2,
+      "expected": "missing-key-not-null",
+      "target": "issued_not_cast",
+      "proposed": 0
+    },
+    {
+      "selector": {
+        "county": "臺北縣",
+        "date": "1994-01-29",
+        "district": 4,
+        "electorate": "regional",
+        "scopeAsPrinted": "土城市、樹林鎮、鶯歌鎮、三峽鎮"
+      },
+      "baselineIndex": 3,
+      "expected": "missing-key-not-null",
+      "target": "issued_not_cast",
+      "proposed": 4
+    },
+    {
+      "selector": {
+        "county": "臺北縣",
+        "date": "1994-01-29",
+        "district": 5,
+        "electorate": "regional",
+        "scopeAsPrinted": "三重市、蘆洲鄉"
+      },
+      "baselineIndex": 4,
+      "expected": "missing-key-not-null",
+      "target": "issued_not_cast",
+      "proposed": 0
+    },
+    {
+      "selector": {
+        "county": "臺北縣",
+        "date": "1994-01-29",
+        "district": 6,
+        "electorate": "regional",
+        "scopeAsPrinted": "新莊市、泰山鄉、五股鄉、林口鄉"
+      },
+      "baselineIndex": 5,
+      "expected": "missing-key-not-null",
+      "target": "issued_not_cast",
+      "proposed": 3
+    },
+    {
+      "selector": {
+        "county": "臺北縣",
+        "date": "1994-01-29",
+        "district": 7,
+        "electorate": "regional",
+        "scopeAsPrinted": "淡水鎮、八里鄉、三芝鄉、石門鄉"
+      },
+      "baselineIndex": 6,
+      "expected": "missing-key-not-null",
+      "target": "issued_not_cast",
+      "proposed": 1
+    },
+    {
+      "selector": {
+        "county": "臺北縣",
+        "date": "1994-01-29",
+        "district": 8,
+        "electorate": "regional",
+        "scopeAsPrinted": "汐止鎮、金山鄉、萬里鄉"
+      },
+      "baselineIndex": 7,
+      "expected": "missing-key-not-null",
+      "target": "issued_not_cast",
+      "proposed": 3
+    },
+    {
+      "selector": {
+        "county": "臺北縣",
+        "date": "1994-01-29",
+        "district": 9,
+        "electorate": "regional",
+        "scopeAsPrinted": "瑞芳鎮、雙溪鄉、貢寮鄉、平溪鄉"
+      },
+      "baselineIndex": 8,
+      "expected": "missing-key-not-null",
+      "target": "issued_not_cast",
+      "proposed": 1
+    },
+    {
+      "selector": {
+        "county": "臺北縣",
+        "date": "1994-01-29",
+        "district": 10,
+        "electorate": "regional",
+        "scopeAsPrinted": "新店市、深坑鄉、石碇鄉、坪林鄉、烏來鄉"
+      },
+      "baselineIndex": 9,
+      "expected": "missing-key-not-null",
+      "target": "issued_not_cast",
+      "proposed": 2
+    },
+    {
+      "selector": {
+        "county": "臺北縣",
+        "date": "1994-01-29",
+        "district": 11,
+        "electorate": "plains",
+        "scopeAsPrinted": "平地山胞"
+      },
+      "baselineIndex": 10,
+      "expected": "missing-key-not-null",
+      "target": "issued_not_cast",
+      "proposed": 0
+    },
+    {
+      "selector": {
+        "county": "臺北縣",
+        "date": "1994-01-29",
+        "district": 12,
+        "electorate": "mountain",
+        "scopeAsPrinted": "山地山胞"
+      },
+      "baselineIndex": 11,
+      "expected": "missing-key-not-null",
+      "target": "issued_not_cast",
+      "proposed": 0
+    }
+  ],
+  "derivedCountyControlNotSeparatePatch": 31,
+  "explicitZeroCount": 4,
+  "alreadyMatchingCoreStatistics": 48,
+  "discrepancyNotPatched": {
+    "field": "electorateOverPopulation",
+    "printed": "62.53",
+    "recalculated": "62.86"
+  },
+  "guard": "New key supplemental only. No change to four core figures, geographic keys, historical boundaries, completeness or derived total."
+}
