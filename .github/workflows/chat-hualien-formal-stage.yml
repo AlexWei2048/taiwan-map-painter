@@ -13,8 +13,11 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
+          fetch-depth: 4
       - name: Verify baseline
-        run: git merge-base --is-ancestor 2c396d394eab4ea375094b10cec26cb37dc7d641 HEAD
+        run: |
+          git merge-base --is-ancestor 2c396d394eab4ea375094b10cec26cb37dc7d641 HEAD
+          git diff --exit-code 2c396d394eab4ea375094b10cec26cb37dc7d641 HEAD -- assets/history-local-2014.json assets/history-2026.json assets/history-council-town-2014.json assets/village-elections/2014-mayor-regional/10015.json assets/village-elections/2026-mayor-regional/10015.json
       - uses: actions/download-artifact@v4
         with:
           name: hualien-2014-precinct-candidate
