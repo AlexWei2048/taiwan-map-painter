@@ -52,7 +52,7 @@ print(json.dumps({
   "specialRemarks":marks,
   "chronicleChecks":[{"year":1994,"district":5,"chroniclePage":193,
     "omits":"賴翰霆","registerVotes":3990,"registerElected": True,
-    "officialRegisterPage":2,"officialRegisterURL":"https://web.cec.gov.tw/api/file/8c0c7bea-1128-43b9-aec7-4e18-bc46-c499271fae92.pdf",
+    "officialRegisterPage":2,"officialRegisterURL":"https://web.cec.gov.tw/api/file/8c0c7bea-1128-43b9-aec7-47e7f5c1bfd9.pdf",
     "officialRegisterSHA256":"d8a2e62683e0bcdd32ac07d2fdadd6783155868294401bf75f0740f87638b77b"},
     {"year":1998,"district":6,"chroniclePage":193,"winners":chronicle_winners,"registerWinners":actual,"same":True}],
   "limits":["空白是原印空白，不当作原件明确印無，不认定私人党籍。","一项妇女保障为当选备注，不替代各区法定妇保名额。","未包括乡镇投票四项和现任；没有变更任何正式数据。"]
