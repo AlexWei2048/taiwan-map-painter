@@ -1,5 +1,5 @@
 """Read-only: python verify-name-intake.py CURRENT_STAGING_JSON ORIGINAL_TWO_PAGE_PDF"""
-import csv,hashlib,json,sys
+import copy,csv,hashlib,json,sys
 from pathlib import Path
 d=Path(__file__).resolve().parent
 sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
@@ -24,5 +24,18 @@ for v in ctl:
  if v['suggested'] is None: continue
  assert v['suggested']==next(r['official_name_as_printed'] for r in rows if k(r)==(v['ballot'],v['party'],v['rank']))
  changes.append(dict(file='sources/history-expansion/national-assembly-1996-list-roster-staging.json',pointer=f'/groups/{gi}/candidates/{ci}/name',expected=c['name'],value=v['suggested'],evidenceIds=[v['id']],ballot=v['ballot'],party=v['party'],rank=v['rank']))
-assert len(changes)==2
-print(json.dumps(dict(taskId='65526f0f5eb71b59297a8402',office=a['office'],electionDate=a['date'],matchedNominationKeys=77,retainedExistingGender=77,retainedExistingNames=74,heldNames=1,changes=changes),ensure_ascii=False,indent=2))
+assert len(changes)==3
+after=copy.deepcopy(a)
+def resolve(root,pointer):
+    for x in pointer.split('/')[1:-1]:
+        root=root[int(x)] if isinstance(root,list) else root[x]
+    return root
+for c in changes:
+    rec=resolve(after,c['pointer'])
+    assert rec['name']==c['expected'] and rec['genderEvidence']['originalName']==c['value']
+    rec['name']=c['value']
+    assert rec['votes'] is None and rec['elected'] is False
+for c in changes:
+    resolve(after,c['pointer'])['name']=c['expected']
+assert after==a
+print(json.dumps(dict(taskId='65526f0f5eb71b59297a8402',office=a['office'],electionDate=a['date'],matchedNominationKeys=77,retainedExistingGender=77,retainedExistingNames=74,heldNames=0,changes=changes),ensure_ascii=False,indent=2))

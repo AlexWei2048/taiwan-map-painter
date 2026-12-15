@@ -5,7 +5,7 @@
   "matchedNominationKeys": 77,
   "retainedExistingGender": 77,
   "retainedExistingNames": 74,
-  "heldNames": 1,
+  "heldNames": 0,
   "changes": [
     {
       "file": "sources/history-expansion/national-assembly-1996-list-roster-staging.json",
@@ -30,6 +30,18 @@
       "ballot": "national",
       "party": "綠色本土清新黨",
       "rank": 3
+    },
+    {
+      "file": "sources/history-expansion/national-assembly-1996-list-roster-staging.json",
+      "pointer": "/groups/2/candidates/13/name",
+      "expected": "黃鴻釣",
+      "value": "黃鴻鈞",
+      "evidenceIds": [
+        "p2-np14"
+      ],
+      "ballot": "national",
+      "party": "新黨",
+      "rank": 14
     }
   ]
 }

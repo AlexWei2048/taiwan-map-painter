@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
-  "baseSha": "be4315cd4097d9183b57b0d6af0ab0f1e3f6a853",
-  "batchId": "1996-assembly-list-page2-name-deltas",
+  "baseSha": "3da8deacab881f4e97785583dd24d6fb378853a8",
+  "batchId": "1996-assembly-list-page2-three-name-deltas",
   "owner": "eggroll",
-  "status": "needs_revision",
+  "status": "reviewing",
   "tasks": [
     {
       "queue": "regular",
       "taskId": "65526f0f5eb71b59297a8402",
-      "scope": "1996-03-23侨选及不分区原公报物理2页，仅两项清晰姓名异文",
+      "scope": "1996-03-23原公报物理第2页，三个名单登记姓名",
       "state": "reviewing"
     }
   ],
@@ -21,12 +21,12 @@
     {
       "path": "name-intake.json",
       "role": "candidate",
-      "sha256": "46b2231553d6b1b94dd2df5603c39a99e7a9e2f03c09fe7c3f22c53dab00d73e"
+      "sha256": "c68111397f528802a7d48fb235b416a568488ffc81a4bb7d247c215a88e09e49"
     },
     {
       "path": "name-source-control.json",
       "role": "evidence",
-      "sha256": "e6657ad11e0afe48cbee3b57ba3e7545c688b02ca4c41840625f600edeec3948"
+      "sha256": "6c572a908977e04c21c48d7f1c0d268e71bdc9a36f7dc5863b6fb5aba79b90b1"
     },
     {
       "path": "source.json",
@@ -41,12 +41,12 @@
     {
       "path": "name-remaining.json",
       "role": "remaining",
-      "sha256": "9a1f59257f8396f159265fd27b02df023f23a5e512c5b133b74826f0d6d03e23"
+      "sha256": "f043c3cb46b29f6ff8d8d7a68d55a45ff5bc32b54128fa9a922dce2f39ff4318"
     },
     {
       "path": "verify-name-intake.py",
       "role": "replay",
-      "sha256": "0ee7904e3750a65d1057bff9ecc2efd832b31dd6d5cb6130c3e29241d2aa1481"
+      "sha256": "38ca9aa24c7e799e3087b18caa03ea0f72b8fb2b24c79e0aca0cc1d9ea6d5c17"
     },
     {
       "path": "compare.py",
@@ -67,6 +67,16 @@
       "path": "national-np14.png",
       "role": "raw",
       "sha256": "e6f0d579891e3e19eaebf223f3e459b455a48091f233e975d69a1728b285559c"
+    },
+    {
+      "path": "national-np14-native.png",
+      "role": "raw",
+      "sha256": "f086d965e550c1f44d52b248ca092f4c6396872d0f1c24b4e0775fed698f939e"
+    },
+    {
+      "path": "verify-name-runtime.cjs",
+      "role": "replay",
+      "sha256": "42d6290532636ec2756b1e8cd2e8f4cd8ba2dbae481143ada6974d3dd2bf30ab"
     }
   ],
   "evidence": [
@@ -97,8 +107,8 @@
     {
       "id": "p2-np14",
       "url": "https://web.cec.gov.tw/api/file/a4394409-e884-4a28-a159-cc6b171974bc.pdf#page=2",
-      "locator": "物理2页右半最下横区右侧，新黨不分區第14欄；舊轉錄鈞、現庫釣，末字影像辨讀不足單裁。",
-      "rawPath": "national-np14.png",
+      "locator": "物理第2页，右下新黨不分區第14欄；原嵌入11056×8056图像未降采样，末字勻部有两笔，原印鈞。",
+      "rawPath": "national-np14-native.png",
       "primary": {
         "cec": "record",
         "nccu": "unchecked",
@@ -113,8 +123,7 @@
       "kind": "sum",
       "parts": [
         74,
-        2,
-        1
+        3
       ],
       "total": 77
     }
@@ -122,12 +131,12 @@
   "candidates": [],
   "specializedCandidate": {
     "path": "name-intake.json",
-    "formalFieldCount": 2,
+    "formalFieldCount": 3,
     "manualReviewRequired": true
   },
   "remaining": [
-    "黃鴻鈞／黃鴻釣留待更清楚同届原件；1998同名出现不能替代1996登记。",
-    "本批仅两个名单登记姓名，不改选后当选、递补、性别、排名、席次或票数。",
-    "同一份官方公报仅算一项原始来源；整版重取，仓内只留所需名次与姓名格。"
+    "这3项仅更正1996原公报登记姓名，不变更首次当选、递补、性别、排名、席次和个人票。",
+    "新党14后续曾任的资料只是同时代姓名与人身旁证，任期起点不由本包裁定。",
+    "整版原件可按原URL和SHA复放；仓仅留排名、姓名局部，同一原件两入口不当独立。"
   ]
 }
