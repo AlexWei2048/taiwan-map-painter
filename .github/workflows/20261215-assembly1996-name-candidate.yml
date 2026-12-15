@@ -1,0 +1,43 @@
+name: Independent 1996 name and 2007 turnout source replay
+on:
+  push:
+    branches: ['chat/20261215-assembly1996-name-intake']
+permissions:
+  contents: read
+jobs:
+  assembly-1996:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Independently download official original and check fingerprint
+        shell: bash
+        run: |
+          set -euo pipefail
+          url='https://web.cec.gov.tw/api/file/a4394409-e884-4a28-a159-cc6b171974bc.pdf'
+          alt='https://bulletin.cec.gov.tw/01選舉公報/09國大代表/085年/02全國不分區及僑居國外國民/00全國不分區及僑居國外國民國大代表.pdf'
+          alt=$(python3 -c 'import sys,urllib.parse; print(urllib.parse.quote(sys.argv[1],safe=":/"))' "$alt")
+          curl -fL --retry 1 --max-time 90 "$url" -o /tmp/assembly-original.pdf || curl -fL --retry 1 --max-time 90 "$alt" -o /tmp/assembly-original.pdf
+          echo 'ed1d91023dbf3c8a4943df3b6d8ffdca6635bbe7fc1fb83d0740c002b5c116fa  /tmp/assembly-original.pdf' | sha256sum -c -
+          file /tmp/assembly-original.pdf
+      - name: Verify exact candidate changes and runtime
+        run: |
+          node .candidate-1996-name-replay.cjs
+          node --test tests/history-assembly-1996-adapter.test.cjs tests/history-assembly-list-evidence.test.cjs tests/history-hsinchu1990-assembly1996-gender.test.cjs
+  wufong-2007:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Independently download preliminary official returns
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl -fL --retry 1 --max-time 90 'https://web.cec.gov.tw/api/file/e0a100f2-eee2-49df-8863-64d4b6c718e9.pdf' -o /tmp/wufong-original.pdf
+          echo '815d2b860910ef8651ad84db71cf07e0104c7dedefa5bda5b15c42b049a978f8  /tmp/wufong-original.pdf' | sha256sum -c -
+          file /tmp/wufong-original.pdf
