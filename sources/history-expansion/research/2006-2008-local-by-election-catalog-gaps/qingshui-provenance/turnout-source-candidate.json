@@ -1,0 +1,26 @@
+{
+  "kind": "specialized-provenance-only",
+  "changes": [
+    {
+      "file": "sources/history-by-election-gazette-returns.json",
+      "pointer": "/by:township:2007-03-17:台中县:霧峰鄉/turnout_source",
+      "expected": "https://www.dbas.taichung.gov.tw/media/205055/27413395071.pdf#page=82",
+      "value": "https://web.cec.gov.tw/api/file/e0a100f2-eee2-49df-8863-64d4b6c718e9.pdf#page=1",
+      "evidenceIds": [
+        "wufong-preliminary-p1"
+      ]
+    },
+    {
+      "file": "assets/history-by-elections.json",
+      "pointer": "/contests/123/turnout_source",
+      "expected": "https://www.dbas.taichung.gov.tw/media/205055/27413395071.pdf#page=82",
+      "value": "https://web.cec.gov.tw/api/file/e0a100f2-eee2-49df-8863-64d4b6c718e9.pdf#page=1",
+      "evidenceIds": [
+        "wufong-preliminary-p1"
+      ]
+    }
+  ],
+  "numericChanges": 0,
+  "reconciledCases": 3,
+  "logicalTurnoutFields": 12
+}

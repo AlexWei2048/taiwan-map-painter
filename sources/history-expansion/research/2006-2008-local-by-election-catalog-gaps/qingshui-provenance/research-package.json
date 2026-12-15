@@ -58,6 +58,26 @@
       "path": "reconciliation.json",
       "role": "reconciliation",
       "sha256": "7a3cb13f24021d6b50cdb3456082472e1f0a88f098fa6f8b55b71e89748957df"
+    },
+    {
+      "path": "turnout-evidence.json",
+      "role": "evidence",
+      "sha256": "c270bc5bd9060bc50acce09252295ebd69a54f37bee579b7e8aea5b137779fec"
+    },
+    {
+      "path": "replay-turnout.py",
+      "role": "replay",
+      "sha256": "227fe2ea71be63bc93dbcbf7efd4bc8bfd1c47c08fe0ade967d6ef417d301ca5"
+    },
+    {
+      "path": "turnout-source-candidate.json",
+      "role": "candidate",
+      "sha256": "d475eae3d038c7aa9d1a9ff30bccc8ffe8a06db12a5c65aeb4f7cf60dcac6e94"
+    },
+    {
+      "path": "raw/wufong-preliminary-original.pdf",
+      "role": "raw",
+      "sha256": "815d2b860910ef8651ad84db71cf07e0104c7dedefa5bda5b15c42b049a978f8"
     }
   ],
   "evidence": [
@@ -84,6 +104,18 @@
         "nccu": "unchecked",
         "taiwanvotes": "unchecked"
       }
+    },
+    {
+      "id": "wufong-preliminary-p1",
+      "url": "https://web.cec.gov.tw/api/file/e0a100f2-eee2-49df-8863-64d4b6c718e9.pdf#page=1",
+      "locator": "第1页霧峰乡投票统计及上表候选人第4号；原件指纹见 turnout-evidence.json",
+      "originalExternallyHeld": false,
+      "primary": {
+        "cec": "record",
+        "nccu": "unchecked",
+        "taiwanvotes": "unchecked"
+      },
+      "rawPath": "raw/wufong-preliminary-original.pdf"
     }
   ],
   "checks": [
@@ -106,7 +138,12 @@
   },
   "remaining": [
     "2、3号正式推荐本页留白；不判无党籍。",
-    "独立投票四项原表本轮503；不关闭整场原件任务。",
+    "清水、神冈、雾峰统计要览索引三行可读，原PDF仍503；仅雾峰另有县选委会同届初步表原件及精确来源候选，保留当选公告层级。",
     "三大库只在同口径有相应实际记录时计入，政大/TaiwanVotes本轮未核。"
-  ]
+  ],
+  "supplementaryTurnoutReview": {
+    "path": "turnout-source-candidate.json",
+    "status": "reviewing",
+    "note": "仅雾峰1逻辑投票统计来源、2镜像指针。三场12项现有统计对账，不重复导入。"
+  }
 }
