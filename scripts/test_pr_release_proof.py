@@ -9,7 +9,7 @@ def pr(n,head,branch,merged=False):
             'merge_commit_sha':C if merged else None}
 def run(i,head,event,wid,name):
     return {'id':i,'head_sha':head,'event':event,'workflow_id':wid,'name':name,
-            'status':'completed','conclusion':'success','head_branch':'main' if event=='push' else 'release/test',
+            'status':'completed','conclusion':'success','head_branch':'main' if event in ('push','dynamic') else 'release/test',
             'repository':{'full_name':REPO}}
 def fixture():
     release=dict(releasePR=979,releaseHead=B,mergeSha=C,regressionRun=11,visualRun=12,pagesRun=13,verifyLiveRun=14)
@@ -72,6 +72,9 @@ class ReleaseProofTests(unittest.TestCase):
         with self.assertRaises(ProofError): self.check(f)
     def test_wrong_pages_sha(self):
         f=fixture();f[4][13]['head_sha']=E
+        with self.assertRaises(ProofError): self.check(f)
+    def test_wrong_pages_branch(self):
+        f=fixture();f[4][13]['head_branch']='release/test'
         with self.assertRaises(ProofError): self.check(f)
     def test_missing_release_proof(self):
         f=fixture();f[0].pop('pagesRun')
