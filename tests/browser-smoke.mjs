@@ -5652,8 +5652,12 @@ test('Cross-cycle overview removes website status column and shows ballot-colore
  assert.ok((await headers.allTextContents()).includes('当选率（%）'));assert.ok(!(await headers.allTextContents()).includes('资料状态'));
  const colors=await panel.locator('table').first().locator('[data-overview-ballot]').evaluateAll(ns=>[...new Set(ns.map(n=>n.style.color))]);
  assert.ok(colors.length>=4);
+ await page.getByRole('checkbox',{name:'选举年份 2020',exact:true}).check();
+ await page.waitForFunction(()=>[...document.querySelectorAll('#observationContent table:first-of-type tbody tr')].some(r=>r.cells[0]?.textContent==='2020'),{},{timeout:90000});
  const trend=panel.locator('[data-overview-party-trend]');
  await trend.locator('svg[data-trend-line-chart]').first().waitFor({timeout:90000});
  assert.ok(await trend.locator('svg[data-trend-line-chart]').count()>=1);
  assert.match(await trend.textContent(),/政党得票率.*政党席次率/s);
+ const years=await trend.locator('circle[data-trend-year]').evaluateAll(ns=>[...new Set(ns.map(n=>n.getAttribute('data-trend-year')))]);
+ assert.ok(years.includes('2020')&&years.includes('2024'),JSON.stringify(years));
 });

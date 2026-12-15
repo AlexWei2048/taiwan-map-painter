@@ -701,8 +701,8 @@ function crossRender(body,rows,details,cands,parties,office,scopeLabels=new Map(
  const groups=C.overviewPartyTrendGroups(rows,parties,office);
  if(groups.length){
   const chart=card('政党得票率与席次率趋势'),controls=el('div',undefined,'observation-toolbar'),out=el('div');
-  chart.dataset.overviewPartyTrend='true';out.dataset.trendSeriesScope='overview-party-trends';out.style.cssText='display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:12px;min-width:0';
-  chart.append(el('p','按同一票种比较所选全部届次，政党颜色保持一致；缺失、未参选或不适用指标不填零。旧制席次计算票与独立政党票分别绘制。','data-help'),controls,out);body.append(chart);
+  chart.dataset.overviewPartyTrend='true';out.dataset.trendSeriesScope='overview-party-trends';out.style.cssText='display:grid;grid-template-columns:minmax(0,1fr);gap:12px;min-width:0';
+  chart.append(el('p','政党颜色保持一致；缺失、未参选或不适用指标不填零。'+(office==='legislative'?'旧制席次计算票与独立政党票分别绘制。':'')+'','data-help'),controls,out);body.append(chart);
   let chosen=groups[0].key;
   const groupName=g=>showBallot?(g.label||'票种待核'):'全部所选届次';
   const readout=el('p','点击数据点查看对应年份及数值。','data-help');chart.append(readout);
@@ -715,12 +715,13 @@ function crossRender(body,rows,details,cands,parties,office,scopeLabels=new Map(
    names.sort((a,b)=>Math.max(peak(b,'vote'),peak(b,'seat'))-Math.max(peak(a,'vote'),peak(a,'seat'))||a.localeCompare(b,'zh-CN'));
    const hiddenSeries=new Set(names.filter(p=>peak(p,'seat')<=0&&peak(p,'vote')<5&&p!=='无党籍'));
    if(hiddenSeries.size===names.length&&names.length)hiddenSeries.delete(names[0]);
+   const axisMax=Math.max(1,...group.rows.flatMap(r=>[...Object.values(r.vote),...Object.values(r.seat)]).filter(Number.isFinite));
    for(const [metric,title] of [['vote','政党得票率'],['seat','政党席次率']]){
     const list=names.filter(p=>group.rows.some(r=>Number.isFinite(r[metric][p]))),heading=[title,showBallot?groupName(group):''].filter(Boolean).join(' · ');
     if(!list.length){const empty=card(heading);empty.append(el('p','所选范围没有可核实的'+title+'；不分摊法定席次。','data-help'));out.append(empty);continue}
     const chartRows=group.rows.map(r=>({...r,complete:true}));
     const series=list.map(p=>({name:p,color:engine.color(p),get:r=>r[metric][p]??null}));
-    const graph=engine.chart(chartRows,series,heading,{pct:true,hiddenSeries,onPoint:(r,summary)=>{readout.textContent=summary}});
+    const graph=engine.chart(chartRows,series,heading,{pct:true,axisMax,hiddenSeries,onPoint:(r,summary)=>{readout.textContent=summary}});
     const node=engine.card(heading,'',graph,heading,{prefix:'选举概况',office:rows[0][1]});node.style.minWidth='0';out.append(node);
    }
   };
