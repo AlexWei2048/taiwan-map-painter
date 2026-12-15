@@ -389390,6 +389390,32 @@
     "statisticsFields": 4064,
     "registeredVoterControlsAlreadyArchived": 1016
   },
+  "kinmenLocalPrecinctIntake": {
+    "file": "assets/village-precincts/2026-kinmen-local-intake.json",
+    "groups": {
+      "mayor": {
+        "file": "assets/village-precincts/2026-mayor-regional-kinmen.json",
+        "stationRows": 101,
+        "voteCells": 707,
+        "statisticsFields": 404
+      },
+      "township": {
+        "file": "assets/village-precincts/2026-township-regional-kinmen.json",
+        "stationRows": 101,
+        "voteCells": 274,
+        "statisticsFields": 404
+      },
+      "council": {
+        "file": "assets/village-precincts/2026-council-regional-kinmen.json",
+        "stationRows": 101,
+        "voteCells": 1519,
+        "statisticsFields": 404
+      }
+    },
+    "stationRows": 303,
+    "voteCells": 2500,
+    "statisticsFields": 1212
+  },
   "councilPrintedReportingUnits": {
     "file": "assets/village-precincts/2026-council-reporting-intake.json",
     "grain": "original_printed_reporting_unit_not_legal_village_mapping",
@@ -389723,6 +389749,9 @@
     "miaoli2026ExecutivePrecinctVoteCells": 2193,
     "miaoli2026ExecutivePrecinctStationRows": 1016,
     "miaoli2026ExecutiveStatisticsFields": 4064,
+    "kinmen2026LocalPrecinctVoteCells": 2500,
+    "kinmen2026LocalPrecinctStationRows": 303,
+    "kinmen2026LocalStatisticsFields": 1212,
     "council2026PrintedReportingUnits": 2809,
     "council2026PrintedStatisticsFields": 11236,
     "council2026PrintedNoPriorPartialGroups": 1995,
