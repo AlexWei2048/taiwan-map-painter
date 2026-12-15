@@ -1,0 +1,542 @@
+{
+  "schemaVersion": 1,
+  "analysisBase": "31bb8d6dd36d71f307dbf1d8f5fa4362b3ed0113",
+  "auditBase": "40e97e45e8c717c120b1a55b7c80ff09e2095026",
+  "statisticsOrder": [
+    "registered_voters",
+    "ballots_cast",
+    "valid_votes",
+    "invalid_votes"
+  ],
+  "sources": {
+    "m96": {
+      "file": "1996_03.pdf",
+      "url": "https://client.matsu.idv.tw/literature/matsunews/1996_03.pdf#page=47",
+      "pdfPage": 47,
+      "printedPage": 2,
+      "sha256": "a8a73eade5715c6b12ebfe2d923f1c83c37cc14e3646ef95eed7db1cb5568a0f"
+    },
+    "m98": {
+      "file": "1998_01.pdf",
+      "url": "https://client.matsu.idv.tw/literature/matsunews/1998_01.pdf#page=48",
+      "pdfPage": 48,
+      "printedPage": 2,
+      "sha256": "3034277ecf2545fe141dcb232ab935b0c2b2b5ef1393d6ec2ba9099c120b9e56"
+    },
+    "dongyin": {
+      "url": "https://www.dongyin.gov.tw/chhtml/Detail/2537?mcid=97270",
+      "heading": "歷任鄉長任期表"
+    },
+    "nankan": {
+      "url": "https://www.nankan.gov.tw/chhtml/content/2173",
+      "heading": "歷屆鄉長列表"
+    },
+    "chukuangNarrative": {
+      "url": "https://www.chukuang.gov.tw/chhtml/Detail/2579?mcid=52317",
+      "role": "鄉公所沿革確認1998第六屆姜繼興當選"
+    },
+    "chukuangPriorOffice": {
+      "url": "https://www.matsu.idv.tw/print.php?f=1&p=1&t=71704",
+      "role": "地方报道明确王大捷寻求连任败于姜繼興；作为补充线索，与第5届当选和当届完整票表对照"
+    }
+  },
+  "local1998": {
+    "date": "1998-01-24",
+    "contests": [
+      {
+        "id": "1998-council:连江县:regional:第1选举区",
+        "office": "council",
+        "town": "南竿乡",
+        "statistics": [
+          3242,
+          2429,
+          2390,
+          39
+        ],
+        "candidates": [
+          {
+            "number": 1,
+            "name": "曹依弟",
+            "votes": 182,
+            "partyPrinted": "中國國民黨",
+            "elected": false
+          },
+          {
+            "number": 2,
+            "name": "李金梅",
+            "votes": 242,
+            "partyPrinted": "中國國民黨",
+            "elected": true
+          },
+          {
+            "number": 3,
+            "name": "周芳君",
+            "votes": 92,
+            "partyPrinted": "新黨",
+            "elected": false
+          },
+          {
+            "number": 4,
+            "name": "葉世福",
+            "votes": 113,
+            "partyPrinted": "中國國民黨",
+            "elected": false
+          },
+          {
+            "number": 5,
+            "name": "曹以標",
+            "votes": 278,
+            "partyPrinted": "新黨",
+            "elected": false
+          },
+          {
+            "number": 6,
+            "name": "曹以雄",
+            "votes": 316,
+            "partyPrinted": "中國國民黨",
+            "elected": true
+          },
+          {
+            "number": 7,
+            "name": "林貽祥",
+            "votes": 357,
+            "partyPrinted": "中國國民黨",
+            "elected": true
+          },
+          {
+            "number": 8,
+            "name": "莊秉諺",
+            "votes": 29,
+            "partyPrinted": null,
+            "elected": false
+          },
+          {
+            "number": 9,
+            "name": "陳書建",
+            "votes": 300,
+            "partyPrinted": "中國國民黨",
+            "elected": true
+          },
+          {
+            "number": 10,
+            "name": "陳振清",
+            "votes": 481,
+            "partyPrinted": "中國國民黨",
+            "elected": true
+          }
+        ]
+      },
+      {
+        "id": "1998-council:连江县:regional:第2选举区",
+        "office": "council",
+        "town": "北竿乡",
+        "statistics": [
+          1394,
+          1110,
+          1088,
+          22
+        ],
+        "candidates": [
+          {
+            "number": 1,
+            "name": "謝承春",
+            "votes": 381,
+            "partyPrinted": "新黨",
+            "elected": true
+          },
+          {
+            "number": 2,
+            "name": "陳功漢",
+            "votes": 323,
+            "partyPrinted": "中國國民黨",
+            "elected": false
+          },
+          {
+            "number": 3,
+            "name": "陳貴忠",
+            "votes": 384,
+            "partyPrinted": "中國國民黨",
+            "elected": true
+          }
+        ]
+      },
+      {
+        "id": "1998-council:连江县:regional:第3选举区",
+        "office": "council",
+        "town": "莒光乡",
+        "statistics": [
+          1106,
+          848,
+          822,
+          26
+        ],
+        "candidates": [
+          {
+            "number": 1,
+            "name": "陳寶官",
+            "votes": 394,
+            "partyPrinted": "中國國民黨",
+            "elected": false
+          },
+          {
+            "number": 2,
+            "name": "劉榮華",
+            "votes": 428,
+            "partyPrinted": "中國國民黨",
+            "elected": true
+          }
+        ]
+      },
+      {
+        "id": "1998-council:连江县:regional:第4选举区",
+        "office": "council",
+        "town": "东引乡",
+        "statistics": [
+          537,
+          394,
+          388,
+          6
+        ],
+        "candidates": [
+          {
+            "number": 1,
+            "name": "劉家國",
+            "votes": 233,
+            "partyPrinted": "新黨",
+            "elected": true
+          },
+          {
+            "number": 2,
+            "name": "陳杭輝",
+            "votes": 155,
+            "partyPrinted": "中國國民黨",
+            "elected": false
+          }
+        ]
+      },
+      {
+        "id": "1998-township:连江县:regional:南竿乡",
+        "office": "township",
+        "town": "南竿乡",
+        "statistics": [
+          3214,
+          2406,
+          2318,
+          88
+        ],
+        "candidates": [
+          {
+            "number": 1,
+            "name": "陳瑄健",
+            "votes": 1105,
+            "partyPrinted": "新黨",
+            "elected": false
+          },
+          {
+            "number": 2,
+            "name": "陳秀華",
+            "votes": 1213,
+            "partyPrinted": "中國國民黨",
+            "elected": true
+          }
+        ]
+      },
+      {
+        "id": "1998-township:连江县:regional:北竿乡",
+        "office": "township",
+        "town": "北竿乡",
+        "statistics": [
+          1332,
+          1057,
+          1028,
+          29
+        ],
+        "candidates": [
+          {
+            "number": 1,
+            "name": "黃啟忠",
+            "votes": 452,
+            "partyPrinted": "中國國民黨",
+            "elected": false
+          },
+          {
+            "number": 2,
+            "name": "王朝生",
+            "votes": 576,
+            "partyPrinted": "中國國民黨",
+            "elected": true
+          }
+        ]
+      },
+      {
+        "id": "1998-township:连江县:regional:莒光乡",
+        "office": "township",
+        "town": "莒光乡",
+        "statistics": [
+          1103,
+          847,
+          830,
+          17
+        ],
+        "candidates": [
+          {
+            "number": 1,
+            "name": "姜繼興",
+            "votes": 450,
+            "partyPrinted": "中國國民黨",
+            "elected": true
+          },
+          {
+            "number": 2,
+            "name": "王大捷",
+            "votes": 380,
+            "partyPrinted": "中國國民黨",
+            "elected": false
+          }
+        ]
+      },
+      {
+        "id": "1998-township:连江县:regional:东引乡",
+        "office": "township",
+        "town": "东引乡",
+        "statistics": [
+          497,
+          378,
+          328,
+          50
+        ],
+        "candidates": [
+          {
+            "number": 1,
+            "name": "林日福",
+            "votes": 328,
+            "partyPrinted": "中國國民黨",
+            "elected": true
+          }
+        ]
+      }
+    ],
+    "countyTotals": {
+      "council": [
+        6279,
+        4781,
+        4688,
+        93
+      ],
+      "township": [
+        6146,
+        4688,
+        4504,
+        184
+      ]
+    },
+    "womenReservation": {
+      "contestId": "1998-council:连江县:regional:第1选举区",
+      "confirmedMinimum": 1,
+      "actualApplied": 1,
+      "candidate": "李金梅",
+      "evidence": "同期报纸正文明确以妇女保障当选，242票；第5高票曹以標278票未当选。确数待当届公告，不给其他选区填0。"
+    },
+    "partyNotes": [
+      "莊秉諺推荐栏原印空白，不以此单独裁定正式无推荐。",
+      "姓名用现库匹配键；以场次、号次及票数联合匹配，不在本轮归并字形差异。"
+    ],
+    "incumbency": [
+      {
+        "contestId": "1998-township:连江县:regional:东引乡",
+        "number": 1,
+        "name": "林日福",
+        "incumbent": true,
+        "source": "dongyin",
+        "officeHolder": "林日福",
+        "start": "1994-03-01",
+        "end": "2001-06-20"
+      },
+      {
+        "contestId": "1998-township:连江县:regional:南竿乡",
+        "number": 1,
+        "name": "陳瑄健",
+        "incumbent": false,
+        "source": "nankan",
+        "officeHolder": "陳書禮",
+        "start": "1990-03-01",
+        "end": "1998-03-01"
+      },
+      {
+        "contestId": "1998-township:连江县:regional:南竿乡",
+        "number": 2,
+        "name": "陳秀華",
+        "incumbent": false,
+        "source": "nankan",
+        "officeHolder": "陳書禮",
+        "start": "1990-03-01",
+        "end": "1998-03-01"
+      }
+    ],
+    "incumbencySecondary": {
+      "contestId": "1998-township:连江县:regional:莒光乡",
+      "number": 2,
+      "name": "王大捷",
+      "incumbent": true,
+      "evidenceStatus": "local-contemporaneous-retrospective-plus-contest-crosscheck",
+      "pending": "连续任期原件或当届公报"
+    }
+  },
+  "assembly1996": {
+    "date": "1996-03-23",
+    "contestCode": "03|023|01",
+    "candidateOrder": [
+      "陳元利",
+      "魏耀乾",
+      "陳雪生",
+      "曹原彰"
+    ],
+    "countyCandidateVotes": [
+      669,
+      29,
+      800,
+      1091
+    ],
+    "countyStatistics": [
+      3794,
+      2622,
+      2589,
+      33
+    ],
+    "rows": [
+      {
+        "town": "南竿鄉",
+        "station": 1,
+        "votes": [
+          337,
+          9,
+          247,
+          532
+        ],
+        "statistics": [
+          1507,
+          1133,
+          1125,
+          8
+        ],
+        "plainsNo1Printed": 1
+      },
+      {
+        "town": "南竿鄉",
+        "station": 2,
+        "votes": [
+          92,
+          8,
+          221,
+          204
+        ],
+        "statistics": [
+          732,
+          532,
+          525,
+          7
+        ],
+        "plainsNo1Printed": 0
+      },
+      {
+        "town": "北竿鄉",
+        "station": 3,
+        "votes": [
+          86,
+          5,
+          125,
+          120
+        ],
+        "statistics": [
+          517,
+          341,
+          336,
+          5
+        ],
+        "plainsNo1Printed": null
+      },
+      {
+        "town": "北竿鄉",
+        "station": 4,
+        "votes": [
+          20,
+          3,
+          30,
+          90
+        ],
+        "statistics": [
+          238,
+          147,
+          143,
+          4
+        ],
+        "plainsNo1Printed": null
+      },
+      {
+        "town": "莒光鄉",
+        "station": 5,
+        "votes": [
+          34,
+          3,
+          38,
+          26
+        ],
+        "statistics": [
+          228,
+          105,
+          101,
+          4
+        ],
+        "plainsNo1Printed": null
+      },
+      {
+        "town": "莒光鄉",
+        "station": 6,
+        "votes": [
+          23,
+          0,
+          17,
+          24
+        ],
+        "statistics": [
+          148,
+          64,
+          64,
+          0
+        ],
+        "plainsNo1Printed": null
+      },
+      {
+        "town": "東引鄉",
+        "station": 7,
+        "votes": [
+          77,
+          1,
+          122,
+          95
+        ],
+        "statistics": [
+          424,
+          300,
+          295,
+          5
+        ],
+        "plainsNo1Printed": null
+      }
+    ],
+    "plainsLocalObservation": {
+      "candidate": "廖國棟",
+      "number": 1,
+      "county": "連江縣",
+      "town": "南竿鄉",
+      "station": 1,
+      "votes": 1,
+      "candidateVoteStatus": "同期原表明载；全国候选同名同号，仅供县、乡地域票证据，不在县乡创建席次。",
+      "nonReportingTowns": "留空的平地票格不补零，县合计平地栏空白，不据此提供县四项统计。"
+    },
+    "interpretiveNotes": [
+      "南竿实投采用两所1133+532=1665，并与15无效、1650有效、74.36%和现库相符；手填小计不如明细可辨。",
+      "同版另一半为地区领导人票表，本批不把两类统计混入。"
+    ]
+  }
+}

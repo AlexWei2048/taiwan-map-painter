@@ -1,0 +1,65 @@
+name: Stage independently verified Changhua executive candidate
+on:
+  push:
+    branches: ['chat/20261215-changhua-executive-intake']
+    paths: ['.github/workflows/20261215-changhua-executive-stage.yml']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  stage:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/download-artifact@v4
+        with:
+          name: changhua-executive-verified-candidate
+          path: ${{ runner.temp }}/changhua
+          github-token: ${{ github.token }}
+          run-id: 49495371663
+      - name: Verify fixed artifact files and stage only new paths
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import os,hashlib,json
+          p=Path(os.environ['RUNNER_TEMP'])/'changhua'
+          receipt=json.loads((p/'receipt.json').read_text())
+          assert receipt['baselineMain']=='a76456208f6e3eb5d55061527d10b92d0f0e07f0'
+          assert [receipt[k] for k in ('stationRows','voteCells','statisticsFields','differentRegisteredStationCount')]==[2174,6665,8696,716]
+          assert [receipt[k] for k in ('newVillageVoteCells','newVillageMappings','newExactBoundaries')]==[0,0,0]
+          groups={}
+          for office,digest in [('mayor','69007e944afd6dd3e87b61001681095f5807b1cb292efc733daa9602af4b41f7'),('township','2f1bfde01f23bc120a289fe874dbaf5ff2bb6f8c37a8d644007bf133092cfe81')]:
+            name=f'2026-{office}-regional-changhua.json'
+            data=(p/name).read_bytes()
+            assert hashlib.sha256(data).hexdigest()==digest==receipt['groups'][office]['sha256']
+            out=Path('assets/village-precincts')/name
+            assert not out.exists()
+            out.write_bytes(data)
+            groups[office]=dict(receipt['groups'][office],file=str(out))
+          manifest=dict(receipt,groups=groups,countyCode='10007',date='2026-11-28',releaseBase='ba0bd1d61a5770db441396a7df1f1b049d3a3457',acceptance={'state':'candidate_pending_release','replayCommit':'97a1e0bef07a48391d40f065e6419450fe56b55d','replayRun':49495371663,'artifact':16856803204})
+          out=Path('assets/village-precincts/2026-changhua-executive-intake.json')
+          assert not out.exists()
+          out.write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n')
+          PY
+          node scripts/changhua-executive-precinct-audit.cjs
+          node --check history-coverage.js
+          node scripts/audit_village_elections.cjs
+          node --test tests/changhua-executive-precinct-intake.test.cjs
+          git diff --exit-code -- reports/village-backfill-queue.json reports/village-by-election-queue.json
+      - name: Commit verified candidate only
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          test "$GITHUB_REF_NAME" = 'chat/20261215-changhua-executive-intake'
+          git add assets/village-precincts/2026-mayor-regional-changhua.json assets/village-precincts/2026-township-regional-changhua.json assets/village-precincts/2026-changhua-executive-intake.json reports/village-completeness.json reports/village-completeness.md reports/village-evaluation.json
+          git diff --cached --check
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Stage verified Changhua station files and regenerated village reports'
+          git -c http.extraheader="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)" push origin HEAD:refs/heads/chat/20261215-changhua-executive-intake
