@@ -5619,9 +5619,25 @@ test('Region archive keeps 22 county families and separate historical jurisdicti
  const charts=page.locator('.region-trend-output svg[data-trend-line-chart]');
  await page.waitForFunction(()=>document.querySelectorAll('.region-trend-output svg[data-trend-line-chart]').length===3,{},{timeout:90000});
  assert.equal(await charts.count(),3);
+ const slotLabels=await charts.locator('circle[data-trend-slot-label]').evaluateAll(nodes=>nodes.map(n=>n.getAttribute('data-trend-slot-label')));
+ assert.ok(slotLabels.length>0);assert.ok(slotLabels.every(x=>/^\d{4}(?:\s|$)/.test(x)&&! /\d{4}\/\d{4}/.test(x)),slotLabels.join(', '));
+ for(const y of ['1993','1997','2001','2005'])assert.ok(slotLabels.some(x=>x.startsWith(y+' ')||x===y),'missing actual local year '+y);
  const [event]=await Promise.all([page.waitForEvent('download'),page.locator('#regionArchiveResults').getByRole('button',{name:'导出地区档案 CSV',exact:true}).click()]);
  const csv=await readFile(await event.path(),'utf8');
  for(const label of ['原台中县','原台中市','合并后台中市'])assert.ok(csv.includes(label),'CSV scope missing '+label);
  assert.match(csv,/(?:^|,)["]?台中县["]?(?:,|$)/m);assert.match(csv,/(?:^|,)["]?台中市["]?(?:,|$)/m);
  console.log('Verified 22 county-family options; three original/merged chart scopes; actual historical county keys in CSV');
+});
+
+
+test('Historical single-contest map legend ranks candidates by vote share and marks official winners',async t=>{
+ const page=await pageFor(t,{width:1440,height:950},false);
+ const ok=await page.evaluate(()=>window.SiteWorkspaceCategories.openHistory({mode:'history',office:'mayor',year:2006,county:'台中市',level:'county',metric:'party',view:'map'}));
+ assert.equal(ok,true);
+ const labels=page.locator('#legend [data-history-legend-candidate]:not([data-history-legend-candidate=""])');
+ await page.waitForFunction(()=>document.querySelectorAll('#legend [data-history-legend-candidate]:not([data-history-legend-candidate=""])').length===4,{},{timeout:90000});
+ const rows=await labels.evaluateAll(nodes=>nodes.map(n=>[n.getAttribute('data-history-legend-candidate'),n.getAttribute('data-history-legend-elected'),n.textContent]));
+ assert.deepEqual(rows.map(r=>r[0]),['胡志强','林佳龙','沈智慧','李贵富']);
+ assert.deepEqual(rows.map(r=>r[1]),['true','false','false','false']);
+ assert.match(rows[0][2],/✓\s*当选/);
 });

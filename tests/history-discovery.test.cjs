@@ -120,3 +120,11 @@ test('Concrete region trends use original contest years, not shared election cyc
  const rows=D.archiveTrendRows([{y:2006,label:'2005/2006',actualYearLabel:'2005',scopeCounty:'台中县'}],'台中市','share');
  assert.equal(rows[0].label,'2005');assert.equal(rows[0].year,2006);
 });
+
+test('Actual archived county ballots select the correct year in the shared 2005/2006 cycle',()=>{
+ const a=require('../assets/history-local-2005.json'),b=require('../assets/history-local-2006.json');
+ const snapshot={year:2006,elections:[...a.elections,...b.elections],contests:[...a.contests,...b.contests]};
+ assert.equal(D.archiveActualYearLabel(snapshot,'mayor','台中县','','all','2005/2006'),'2005');
+ assert.equal(D.archiveActualYearLabel(snapshot,'mayor','台中市','','all','2005/2006'),'2005');
+ assert.equal(D.archiveActualYearLabel(snapshot,'mayor','台北市','','all','2005/2006'),'2006');
+});
