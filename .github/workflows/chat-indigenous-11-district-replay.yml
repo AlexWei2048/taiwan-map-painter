@@ -1,0 +1,106 @@
+name: Independent 11-district indigenous station replay
+on:
+  push:
+    branches: [chat/20261215-indigenous-11-district-replay]
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: a1045b2e2fdfc67e080d4f26afc8848acc300b04
+          path: baseline
+      - uses: actions/checkout@v4
+        with:
+          ref: 284f0e4dad8af4afcd24830d82387af3abb6393e
+          path: rollup
+          sparse-checkout: sources/history-expansion/research/2026-indigenous-cross-village-reporting-rollups
+      - uses: actions/checkout@v4
+        with:
+          ref: 6afd299f2729b83686d532fa6356cc22db15bd2c
+          path: d13
+          sparse-checkout: sources/history-expansion/research/2026-hsinchu-county-mountain-council-village-returns
+      - name: Retrieve original XLS and PDF independently
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/intake /tmp/out
+          curl -fL --retry 2 --max-time 240 https://vote.cec.gov.tw/home/assets/all.zip -o /tmp/returns.zip
+          curl -fL --retry 2 --max-time 240 https://web.cec.gov.tw/api/file/38395c23-7329-43d1-a4ea-2d9740370e8d.pdf -o /tmp/yunlin.pdf
+          echo '29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d  /tmp/returns.zip' | sha256sum -c
+          echo '2c8424c927872bcdcd7148b99321f9e6c46781652575c2a03ae254ed74c56a2f  /tmp/yunlin.pdf' | sha256sum -c
+          python -m pip install xlrd==2.0.1
+          command -v pdftotext || (sudo apt-get update && sudo apt-get install -y poppler-utils)
+      - name: Reproduce all three candidates
+        shell: bash
+        run: |
+          set -euo pipefail
+          R="$PWD/rollup/sources/history-expansion/research/2026-indigenous-cross-village-reporting-rollups"
+          D="$PWD/d13/sources/history-expansion/research/2026-hsinchu-county-mountain-council-village-returns"
+          cp "$R"/{additional-sources.json,additional-counties.ndjson,final-counties.ndjson,remaining-reporting-layer-receipt.json.gz} /tmp/intake/
+          python - <<'PY'
+          import json, pathlib, urllib.request, hashlib
+          p=pathlib.Path('/tmp/intake')
+          d=json.loads((p/'additional-sources.json').read_text())
+          for k in ('10004','10008','10010','10017'):
+              name=f'metrics-{k}.json'
+              v=d[name]
+              b=urllib.request.urlopen(v['url'],timeout=90).read()
+              assert hashlib.sha256(b).hexdigest()==v['sha256'],name
+              (p/name).write_bytes(b)
+          PY
+          python "$R/stage-four-county-indigenous.py" /tmp/returns.zip baseline /tmp/intake > /tmp/out/four.json
+          python "$R/stage-yunlin-indigenous.py" /tmp/yunlin.pdf baseline/sources/history-expansion/research/2026-yunlin-council-precincts "$R/remaining-reporting-layer-receipt.json.gz" baseline > /tmp/out/yunlin.json
+          python "$D/d13/stage-d13.py" /tmp/returns.zip baseline "$D" /tmp/intake/metrics-10004.json > /tmp/out/d13.json
+          echo '5a3720ea2102ad9170b980f011dbd6ae621c6e935b09bd38a11382c4539622d9  /tmp/out/four.json' | sha256sum -c
+          echo '72ce3545995b817439748cb7d74d30847def6052b4e87024a272589e3b8f4b56  /tmp/out/yunlin.json' | sha256sum -c
+          echo '7cff05878bc949534a5ad5dd434ca1a468059323ae1d51f429d2ca22dc706485  /tmp/out/d13.json' | sha256sum -c
+      - name: Independent grain and total controls
+        shell: bash
+        run: |
+          python - <<'PY'
+          import json, pathlib, collections
+          p=pathlib.Path('/tmp/out')
+          load=lambda p:json.loads(pathlib.Path(p).read_text())
+          h=load('baseline/assets/history-2026.json')
+          candidates={x['candidacy_id']:x for x in h['candidacies']}
+          contests={x['contest_id']:x for x in h['contests']}
+          fields=['registered_voters','ballots_cast','valid_votes','invalid_votes']
+          existing=set()
+          for b in ('plains','mountain'):
+              for x in load(f'baseline/assets/village-precincts/2026-council-{b}.json')['stations']:
+                  existing.add((str(x['countyCode']),x['contestId'],str(x['station']).zfill(4)))
+          rows=[]
+          for name,key in [('four','stationsByDistrict'),('yunlin','stationsByBallot')]:
+              for group in load(p/f'{name}.json')[key].values(): rows+=group
+          rows+=load(p/'d13.json')['stations']
+          seen=set(); stats=collections.defaultdict(collections.Counter); votes=collections.Counter(); composite=0
+          for x in rows:
+              cid=x['contestId']; key=(str(x['countyCode']),cid,str(x['station']).zfill(4))
+              assert key not in seen and key not in existing,key
+              seen.add(key)
+              assert x['unitId'] is None
+              composite+=x['scopeStatus']=='source_multi_village_unsplit'
+              s=x['statistics']; assert all(type(s[k]) is int and s[k]>=0 for k in fields)
+              assert s['valid_votes']+s['invalid_votes']==s['ballots_cast']<=s['registered_voters']
+              assert sum(v[2] for v in x['votes'])==s['valid_votes']
+              assert {v[0] for v in x['votes']}=={k for k,c in candidates.items() if c['contest_id']==cid}
+              for v in x['votes']:
+                  c=candidates[v[0]]
+                  assert c['contest_id']==cid and int(c['ballot_number'])==v[1] and type(v[2]) is int and v[2]>=0
+                  votes[v[0]]+=v[2]
+              stats[cid].update(s)
+          assert len(rows)==4368 and sum(len(x['votes']) for x in rows)==11884 and len(stats)==11 and composite==228
+          assert all(all(s[k]==contests[cid][k] for k in fields) for cid,s in stats.items())
+          assert all(v==candidates[k]['votes'] for k,v in votes.items())
+          report={'stations':len(rows),'candidateCells':sum(len(x['votes']) for x in rows),'statisticsFields':len(rows)*4,'districts':len(stats),'compositeRows':composite,'newVillageMappings':0,'duplicateKeys':0,'candidateTotals':len(votes),'status':'independent_replay_candidate_not_production'}
+          (p/'independent-receipt.json').write_text(json.dumps(report,indent=2))
+          print(report)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: indigenous-11-district-independent-candidates
+          path: /tmp/out/
