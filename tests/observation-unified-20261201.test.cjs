@@ -13,9 +13,9 @@ test('minority county results reconcile against national candidates; no local se
 });
 test('list candidates are people; personal votes do not exist',()=>{
  const s={year:2008,matchesOfficial:true,total:100,totalAssigned:1,parties:[{party:'新党',votes:100,seats:1,winners:[{name:'甲',rank:1,elected:true},{name:'乙',rank:2,elected:false},{name:'丙',disqualified:true}]}]};
- const r=C.listCandidateRecords(s);
+ const r=C.listCandidateRecords(s,3);
  assert.equal(r.length,2);assert.ok(r.every(x=>x.votes===null&&x.share===null));
- assert.equal(r[1].elected,false);assert.equal(C.timelineRecords(r).length,2);
+ assert.equal(r[1].elected,false);assert.equal(r[1].partyVotes,100);assert.equal(r[1].partyShare,100);assert.equal(r[1].partySeats,1);assert.equal(r[1].partyNominations,2);assert.equal(C.listCandidateRecords(s)[0].partyNominations,null);assert.equal(C.timelineRecords(r).length,2);
  assert.equal(C.listModel(s,3).parties[0].candidates,2);
  assert.equal(C.listModel(s,4).parties[0].candidates,null);
  assert.equal(C.listModel(s).parties[0].candidates,undefined);

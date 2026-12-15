@@ -70,3 +70,9 @@ test('Regional archive share trend joins predecessor county and upgraded city wi
  const rows=D.archiveTrendRows([{y:2005,scopeCounty:'台中县',entry:entry(51)},{y:2010,scopeCounty:'台中市',entry:entry(49)},{y:2014,entry:null}], '台中市','share');
  assert.equal(D.archiveSections(rows).length,1);assert.deepEqual(rows.map(r=>r.parties.甲党),[51,49,undefined]);assert.equal(rows[0].scopeLabel,'合并前县');assert.equal(rows[1].scopeLabel,'合并后市');assert.equal(rows[2].complete,false);
 });
+
+ test('search routes use all counties for legal all-area contests and one map entry',()=>{
+ for(const [office,year,ballot] of [['president',2012,'regional'],['legislative',2024,'party'],['legislative',2024,'plains'],['legislative',2024,'mountain'],['national-assembly',2005,'party']]){const x=D.searchResultRoutes({office,year,ballot,county:'台北市',contest:'local',name:'甲',number:1});assert.equal(x.detail.county,'');assert.equal(x.detail.contest,undefined);assert.equal(x.map.county,'');assert.equal(x.map.view,'map');}
+ assert.equal(D.searchPartyName('表列政党：中国国民党'),'中国国民党');assert.equal(D.searchPartyName('表列政黨：新黨'),'新黨');
+ const stat=D.listSearchInfo({partyVotes:100,partyShare:25,number:2,partySeats:1,partyNominations:4});assert.match(stat.main,/政党得票/);assert.match(stat.context,/1 \/ 4/);
+ });

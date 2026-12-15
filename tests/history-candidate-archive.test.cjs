@@ -6,7 +6,7 @@ test('staged rows preserve the raw vote but do not certify nomination or elected
  assert(A.years('legislative').includes(1989));assert(A.years('provincial-council').includes(1989));assert(A.years('national-assembly').includes(1991));
 });
 test('2005 final nominees have documented ranks and no personal votes',()=>{
- const raw=require('../assets/history-national-assembly-2005.json'),r=A.assemblyLists(raw);assert.equal(r.length,686);assert.equal(r.filter(x=>x.elected===true).length,300);assert(r.every(x=>x.votes===null&&x.share===null&&Number.isInteger(x.number)&&x.archiveOnly));
+ const raw=require('../assets/history-national-assembly-2005.json'),r=A.assemblyLists(raw);assert.equal(r.length,686);assert.equal(r.filter(x=>x.elected===true).length,300);assert(r.every(x=>x.votes===null&&x.share===null&&Number.isInteger(x.number)&&!x.archiveOnly&&x.national&&Number.isInteger(x.partyVotes)&&Number.isInteger(x.partySeats)&&Number.isInteger(x.partyNominations)));
 });
 test('1996 list rows require explicit evidence for elected status',()=>{
  const l=require('../sources/history-expansion/national-assembly-1996-list-roster-staging.json'),e=require('../sources/history-expansion/national-assembly-1996-list-election-evidence.json'),r=A.assemblyLists({year:1996,listGroups:l.groups,listEvidence:e});

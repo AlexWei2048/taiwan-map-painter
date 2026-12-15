@@ -31,8 +31,9 @@ function annotateLegislative1989(rows,proof){
 }
 function assemblyLists(s){
  if(s.year===2005){
-  if(s.nominationRosterStatus==='final-gazette-transcribed-and-certified-winners-reconciled')return (s.lists||[]).flatMap(g=>g.nominees.map(p=>({office:'national-assembly',year:2005,routeYear:2005,ballot:'party',listCandidate:true,county:'',district:'正式提名名单',name:p.name,party:g.name,number:p.nominationRank,votes:null,share:null,elected:p.elected,incumbent:null,gender:p.gender,archiveOnly:true,sourceStatus:'最终公报提名与正式当选公告核对'})));
-  return (s.lists||[]).flatMap(g=>(g.members||[]).filter(p=>text(p.name)).map(p=>({office:'national-assembly',year:2005,routeYear:2005,ballot:'party',listCandidate:true,county:'',district:'名单当选公告',name:p.name,party:g.name,number:p.nominationRank??null,votes:null,share:null,elected:true,incumbent:null,gender:p.genderMarker||null,archiveOnly:true,sourceStatus:'正式当选公告；最终提名顺序及原件仍需逐项核验'})));
+  const stats=g=>({national:true,partyVotes:valid(g.votes)?g.votes:null,partyShare:valid(g.votes)&&valid(s.national?.valid_votes)&&s.national.valid_votes>0?g.votes/s.national.valid_votes*100:null,partySeats:valid(g.seats)?g.seats:null,partyNominations:s.nominationRosterStatus==='final-gazette-transcribed-and-certified-winners-reconciled'&&Array.isArray(g.nominees)?g.nominees.length:null,partyVoteBasis:'party'});
+  if(s.nominationRosterStatus==='final-gazette-transcribed-and-certified-winners-reconciled')return (s.lists||[]).flatMap(g=>g.nominees.map(p=>({office:'national-assembly',year:2005,routeYear:2005,ballot:'party',listCandidate:true,...stats(g),county:'',district:'正式提名名单',name:p.name,party:g.name,number:p.nominationRank,votes:null,share:null,elected:p.elected,incumbent:null,gender:p.gender,archiveOnly:false,sourceStatus:'最终公报提名与正式当选公告核对'})));
+  return (s.lists||[]).flatMap(g=>(g.members||[]).filter(p=>text(p.name)).map(p=>({office:'national-assembly',year:2005,routeYear:2005,ballot:'party',listCandidate:true,...stats(g),county:'',district:'名单当选公告',name:p.name,party:g.name,number:p.nominationRank??null,votes:null,share:null,elected:true,incumbent:null,gender:p.genderMarker||null,archiveOnly:false,sourceStatus:'正式当选公告；最终提名顺序及原件仍需逐项核验'})));
  }
  const evidence=s.listEvidence?.groups||[];
  return (s.listGroups||[]).flatMap(g=>(g.candidates||[]).filter(p=>text(p.name)).map(p=>{
@@ -141,7 +142,10 @@ async function records(office,year){
  if(office==='governor')rows=rows.map(r=>({...r,county:'',district:'台湾省',sourceStatus:'全省法定选区'}));
  if(office==='provincial-council'||office==='national-assembly')rows=rows.map(r=>({...r,archiveOnly:r.ballot!=='regional',sourceStatus:'已收录结果；独立来源核验见完整度'}));
  if(office==='national-assembly')rows.push(...assemblyLists(s));
- if(office==='legislative')rows.push(...core.listCandidateRecords(root.HistoryLegislativeParty.build(year,s)));
+ if(office==='legislative'){
+  rows=rows.map(r=>['plains','mountain'].includes(r.ballot)?{...r,national:true,county:'',district:'所有县市汇总',reportingCounties:[...new Set((s.rows||[]).filter(p=>p.level==='county'&&p.electorate===r.ballot&&String(p.number)===String(r.number)&&p.name===r.name).map(p=>p.county).filter(Boolean))]}:r);
+  rows.push(...core.listCandidateRecords(root.HistoryLegislativeParty.build(year,s),root.HistoryLegislativeParty.nominationCount(year)));
+ }
  return rows;
 }
 const api={years,nationalCandidateRecords,stagedRecords,annotateLegislative1989,assemblyLists,assemble1991,annotateAssembly1991,load1991,records,offices:catalog.offices};

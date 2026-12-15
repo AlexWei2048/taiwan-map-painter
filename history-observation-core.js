@@ -48,11 +48,12 @@ function selectVillageDatasets(manifest,office,year,nature='regular'){
 function candidateRecords(s,o){return select(s,o).flatMap(({contest:c,rows})=>rows.map(r=>({year:Number(String(c.election_date||'').slice(0,4))||s.year,office:o,routeYear:s.year,contestId:c.contest_id,ballot:c.electorate||'regional',county:c.county_name,district:c.district_name,name:r.candidate_name,party:r.party_name,number:r.ballot_number,votes:valid(r.votes)?r.votes:null,share:valid(r.votes)&&valid(c.valid_votes)&&c.valid_votes>0?r.votes/c.valid_votes*100:null,elected:typeof r.elected_official==='boolean'?r.elected_official:null,incumbent:typeof r.incumbent_at_election==='boolean'?r.incumbent_at_election:null,evidence:r.incumbent_evidence||r.incumbent_source||null,evidenceMethod:r.incumbent_source_method||null})))}
 function matching(s,o,name,n=norm,partial=false){const q=n(name);if(!q)return [];return candidateRecords(s,o).filter(r=>partial?n(r.name).includes(q):n(r.name)===q)}
 // List nominees are persons, not party-vote rows. Personal votes are not applicable.
-function listCandidateRecords(m){
+function listCandidateRecords(m,expectedNominationCount=null){
  if(!m||!Array.isArray(m.parties))return [];
- const out=[];
+ const out=[],rosterComplete=Number.isInteger(expectedNominationCount)&&m.parties.reduce((n,p)=>n+(p.winners||[]).length+(m.old?(p.overseasNominees||[]).length:0),0)===expectedNominationCount;
  for(const p of m.parties){
-  const add=(name,rank,elected,incumbent,district)=>{if(!name)return;out.push({year:m.year,routeYear:m.year,office:'legislative',ballot:'party',listCandidate:true,county:'',district,name,party:p.party,number:Number.isInteger(rank)?rank:null,votes:null,share:null,elected:m.matchesOfficial&&typeof elected==='boolean'?elected:null,incumbent:typeof incumbent==='boolean'?incumbent:null,evidence:null,evidenceMethod:null})};
+  const partyStats={national:true,partyVotes:valid(p.votes)?p.votes:null,partyShare:valid(p.votes)&&valid(m.total)&&m.total>0?p.votes/m.total*100:null,partySeats:m.matchesOfficial&&valid(p.seats)?p.seats:null,partyNominations:rosterComplete?(p.winners||[]).filter(x=>!x.disqualified).length+(m.old?(p.overseasNominees||[]).length:0):null,partyVoteBasis:m.old?'allocation':'party'};
+  const add=(name,rank,elected,incumbent,district)=>{if(!name)return;out.push({year:m.year,routeYear:m.year,office:'legislative',ballot:'party',listCandidate:true,...partyStats,county:'',district,name,party:p.party,number:Number.isInteger(rank)?rank:null,votes:null,share:null,elected:m.matchesOfficial&&typeof elected==='boolean'?elected:null,incumbent:typeof incumbent==='boolean'?incumbent:null,evidence:null,evidenceMethod:null})};
   for(const r of p.winners||[])if(!r.disqualified)add(r.name,r.rank,r.elected,r.incumbent,'不分区民代');
   if(m.old){const nominees=p.overseasNominees||[],winners=new Set(p.overseasWinners||[]);for(const name of new Set([...nominees,...winners]))add(name,null,winners.has(name),p.overseasIncumbent?.[name],'侨选民代')}
  }
