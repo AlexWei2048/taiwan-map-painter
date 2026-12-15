@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "releasePR": 960,
+  "headSha": "2e4c6800cd957c213033b3b89b2bcdc4c8f6ec34",
+  "mergeSha": "aba4597258b41f7e153744809f057254d8208435",
+  "regression": 49506566512,
+  "visual": 49506566393,
+  "pages": 49508477812,
+  "verifyLive": 49508480546,
+  "performance": 49508480532,
+  "exactPublicFiles": {
+    "matched": 21,
+    "total": 21
+  },
+  "records": [
+    {
+      "number": 373,
+      "headSha": "ff5f8b08a824b5ce544b65e7e665edbf0f5382d3",
+      "receipt": 7730303192,
+      "githubState": "Closed",
+      "implementationState": "research_scope_closed",
+      "remaining": [
+        "independent source review",
+        "election-date boundaries",
+        "other unverified tasks"
+      ],
+      "formalDataIncrement": 0,
+      "onlineDataIncrement": 0
+    },
+    {
+      "number": 381,
+      "headSha": "e8f8b677e656281bbe913376b87cc6443de721c4",
+      "receipt": 7730305971,
+      "githubState": "Closed",
+      "implementationState": "research_scope_closed",
+      "remaining": [
+        "independent source review",
+        "election-date boundaries",
+        "other unverified tasks"
+      ],
+      "formalDataIncrement": 0,
+      "onlineDataIncrement": 0
+    },
+    {
+      "number": 385,
+      "headSha": "a8bb83aa3095fc4d84524d3a27560667010f4863",
+      "receipt": 7730306916,
+      "githubState": "Closed",
+      "implementationState": "research_scope_closed",
+      "remaining": [
+        "independent source review",
+        "election-date boundaries",
+        "other unverified tasks"
+      ],
+      "formalDataIncrement": 0,
+      "onlineDataIncrement": 0
+    },
+    {
+      "number": 387,
+      "headSha": "91ab56ae39650db2021b2c2890e38d72ea6e7c22",
+      "receipt": 7730304970,
+      "githubState": "Closed",
+      "implementationState": "research_scope_closed",
+      "remaining": [
+        "independent source review",
+        "election-date boundaries",
+        "other unverified tasks"
+      ],
+      "formalDataIncrement": 0,
+      "onlineDataIncrement": 0
+    },
+    {
+      "number": 388,
+      "headSha": "9ffe4bfc81aefec04d4f0b95c0627f3ce85ea41b",
+      "receipt": 7730304084,
+      "githubState": "Closed",
+      "implementationState": "research_scope_closed",
+      "remaining": [
+        "independent source review",
+        "election-date boundaries",
+        "other unverified tasks"
+      ],
+      "formalDataIncrement": 0,
+      "onlineDataIncrement": 0
+    }
+  ],
+  "closedEvidence": [
+    {
+      "number": 384,
+      "headSha": "153f1b11e68d31aaa87c1f8b30e733c7b81e771b",
+      "matchingEvidenceFiles": 2,
+      "remaining": "successor #401; do not restore old JS"
+    }
+  ],
+  "formalDataIncrement": {
+    "voteCells": 8740,
+    "stationRows": 2920,
+    "statisticsFields": 11680,
+    "villageVotes": 0,
+    "mappings": 0,
+    "exactBoundaries": 0
+  },
+  "onlineDataIncrement": {
+    "voteCells": 8740,
+    "stationRows": 2920,
+    "statisticsFields": 11680,
+    "villageVotes": 0,
+    "mappings": 0,
+    "exactBoundaries": 0
+  },
+  "closureControlReceipt": 7730315661
+}

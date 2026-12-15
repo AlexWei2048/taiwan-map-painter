@@ -111,7 +111,7 @@
  Object.assign(versions,{'history-villages.js':'20261212-index-interaction1','history-villages.css':'20261212-index-interaction1'});
  for(const file of ['history-villages.js','history-2022.js','history-village-core.js','history-coverage.js'])versions[file]='20261212-notices5';
  versions['history-observation-ui.js']='20261213-overview-workbook1';
- versions['history-observation-core.js']='20261213-overview-workbook1';
+ versions['history-observation-core.js']='20261215-spectrum-scope2';
  for(const file of ['history-village-core.js','history-villages.js','history-villages.css','history-workspace.js','history-2022.js','history-early-workspace.js','history-by-election-ui.js'])versions[file]='20261213-canvas-legend-order3';
  versions['history-villages.js']='20261213-party-legend1';
  for(const file of ['history-core.js','history-2022.js','history-early-workspace.js','history-by-election-ui.js'])versions[file]='20261213-dropdown-reconcile1';
@@ -127,7 +127,7 @@
  for(const file of ['history-village-core.js','history-villages.js'])versions[file]='20261214-fushan-split1';
  for(const file of ['history-villages.js','history-villages.css','history-2022.js'])versions[file]='20261214-village-shared-rail1';
  Object.assign(versions,{'history-candidate-archive.js':'20261214-candidate-spectrum1','history-observation-ui.js':'20261215-candidate-history2'});
- Object.assign(versions,{'history-observation-ui.js':'20261215-spectrum-inline1','history-compare.js':'20261215-spectrum-inline1','history-2022.js':'20261215-spectrum-inline1'});
+ Object.assign(versions,{'history-observation-ui.js':'20261215-spectrum-scope2','history-compare.js':'20261215-spectrum-inline1','history-2022.js':'20261215-spectrum-inline1'});
  function createHistoryLoader({loadStyle,loadScript,getView,getCandidates=()=>null,preloadScripts=()=>{},getByElectionCore=()=>null,fetchByElection=(url,options)=>globalThis.fetch(url,options)}){
   let pending=null,trendPending=null,candidatePending=null,byPending=null,byCorePending=null,byDataPending=null;
   function load(){
