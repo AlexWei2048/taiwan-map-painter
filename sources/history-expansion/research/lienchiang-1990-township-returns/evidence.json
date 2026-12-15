@@ -1,0 +1,58 @@
+{
+  "status": "research_only",
+  "checked_on": "2026-12-05",
+  "office": "township",
+  "nature": "regular",
+  "county": "连江县",
+  "date": "1990-01-20",
+  "local_term": 4,
+  "sources": {
+    "period_returns": {
+      "url": "https://client.matsu.idv.tw/literature/matsunews/1990_01.pdf#page=41",
+      "issue_date": "1990-01-21",
+      "printed_page": 2,
+      "pdf_page": 41,
+      "sha256": "6409f7dd0299e72e33d61a34c1d4f9d01e9b16246a13aa75ac9ab171e3009df7",
+      "read": "Original period newspaper scan, dedicated township-head returns in central box; not signed election commission return."
+    },
+    "period_poll_date": "https://client.matsu.idv.tw/literature/matsunews/1990_01.pdf#page=39",
+    "county_gazetteer_transcription": "https://board.matsu.idv.tw/board_view.php?board=142&link=69962&pid=69962&start=28",
+    "nangan_election_chronicle": "https://www.nankan.gov.tw/chhtml/Detail/2417?mcid=33000",
+    "nangan_tenure": "https://www.nankan.gov.tw/chhtml/content/2173",
+    "beigan_tenure": "https://www.beigan.gov.tw/Chhtml/content/2199",
+    "dongyin_gazetteer_transcription": "https://www.matsu.idv.tw/print.php?f=28&p=1&t=88224"
+  },
+  "contests": [
+    {"district": "南竿鄉", "seats_filled": 1, "valid_votes_from_candidate_total": 1328, "candidates": [
+      {"name": "陳書禮", "votes": 1328, "elected_reported": true, "incumbent_at_election": false, "incumbency_source": "nangan_tenure"}
+    ]},
+    {"district": "北竿鄉", "seats_filled": 1, "valid_votes_from_candidate_total": 552, "candidates": [
+      {"name": "王詩乾", "votes": 552, "elected_reported": true, "incumbent_at_election": false, "incumbency_source": "beigan_tenure"}
+    ]},
+    {"district": "莒光鄉", "seats_filled": 1, "valid_votes_from_candidate_total": 305, "candidates": [
+      {"name": "曹爾思", "votes": 180, "elected_reported": true, "incumbent_at_election": null},
+      {"name": "陳樂團", "votes": 125, "elected_reported": false, "incumbent_at_election": null}
+    ]},
+    {"district": "東引鄉", "seats_filled": 1, "valid_votes_from_candidate_total": 286, "candidates": [
+      {"name": "陳寶銘", "votes": 286, "elected_reported": true, "incumbent_at_election": true, "incumbency_source": "dongyin_gazetteer_transcription"}
+    ]}
+  ],
+  "county_valid_votes_from_complete_candidate_totals": 2471,
+  "juguang_original_internal_check_only": {
+    "coverage": "East and West portions of the same township; not separate contests, not extra publication levels.",
+    "candidate_votes": {"曹爾思": {"東莒": 99, "西莒": 81}, "陳樂團": {"東莒": 29, "西莒": 96}}
+  },
+  "applicable_but_unresolved": {
+    "ballot_numbers": null,
+    "registered_voters": null,
+    "ballots_cast": null,
+    "invalid_votes": null,
+    "official_party_recommendation": null,
+    "gender_from_same_contest": null
+  },
+  "warnings": [
+    "Derive candidate vote share only from township valid-vote totals; the newspaper does not print ballots cast, registered voters or invalid votes for this office.",
+    "The January 18/22 advisor-election elector/participation figures are a concurrent but different election. Do not reuse those figures or map advisory representatives to council seats.",
+    "The gazetteer transcription may derive from the same primary press reporting; matching figures are not represented as an independent signed return."
+  ]
+}

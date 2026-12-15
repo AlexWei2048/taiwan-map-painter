@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "baselineMain": "a76456208f6e3eb5d55061527d10b92d0f0e07f0",
+  "groups": {
+    "mayor": {
+      "file": "assets/village-precincts/2026-mayor-regional-changhua.json",
+      "sha256": "69007e944afd6dd3e87b61001681095f5807b1cb292efc733daa9602af4b41f7",
+      "stationRows": 1087,
+      "voteCells": 4348,
+      "statisticsFields": 4348,
+      "villageControls": 591,
+      "contestCount": 1,
+      "originalHTMLFiles": 1113
+    },
+    "township": {
+      "file": "assets/village-precincts/2026-township-regional-changhua.json",
+      "sha256": "2f1bfde01f23bc120a289fe874dbaf5ff2bb6f8c37a8d644007bf133092cfe81",
+      "stationRows": 1087,
+      "voteCells": 2317,
+      "statisticsFields": 4348,
+      "villageControls": 591,
+      "contestCount": 26,
+      "originalHTMLFiles": 1113
+    }
+  },
+  "stationRows": 2174,
+  "voteCells": 6665,
+  "statisticsFields": 8696,
+  "differentRegisteredStationCount": 716,
+  "newVillageVoteCells": 0,
+  "newVillageMappings": 0,
+  "newExactBoundaries": 0,
+  "limits": [
+    "Archived CEC HTML hash and independent parse; not new download",
+    "No historical boundary certification",
+    "Do not conflate ballot denominators",
+    "Candidate only; not published"
+  ],
+  "countyCode": "10007",
+  "date": "2026-11-28",
+  "releaseBase": "ba0bd1d61a5770db441396a7df1f1b049d3a3457",
+  "acceptance": {
+    "state": "candidate_pending_release",
+    "replayCommit": "97a1e0bef07a48391d40f065e6419450fe56b55d",
+    "replayRun": 49495371663,
+    "artifact": 16856803204
+  }
+}
