@@ -20,5 +20,10 @@
     "NCCU/TaiwanVotes unchecked for #176; primary city original returns not independently recovered for #96",
     "Other isolated candidates not included"
   ],
-  "preparationRevision": 1
+  "preparationRevision": 2,
+  "auditCorrection": {
+    "reason": "The first generated audit classified the new county metric as town_returns because of its label. Use explicit county_returns; denominator unknown and status unverified, not proven missing.",
+    "priorPreparationRun": 49533089873,
+    "expectedPreviousMisclassifiedRows": 25
+  }
 }
