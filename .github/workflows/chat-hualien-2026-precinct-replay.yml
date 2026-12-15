@@ -1,0 +1,39 @@
+name: Hualien 2026 archived original replay and council receipt check
+on:
+  push:
+    branches: [chat/20261215-hualien-2026-precinct-replay]
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Replay archived original official fragments in isolation
+        shell: bash
+        run: |
+          set -euo pipefail
+          tmp=$(mktemp -d)
+          src=sources/history-expansion/research
+          cp -a "$src/2026-hualien-precinct-turnout" "$tmp/turnout"
+          cp -a "$src/2026-hualien-mayor-precinct-votes" "$tmp/mayor"
+          env -i PATH="$PATH" HOME="$tmp" python "$tmp/turnout/verify.py" "$PWD/assets/history-2026.json" "$PWD/$src/2026-hualien-precinct-assignments/assignments.json"
+          env -i PATH="$PATH" HOME="$tmp" python "$tmp/mayor/verify.py" "$PWD/assets/history-2026.json" "$tmp/turnout/station-voting-statistics.csv.gz"
+          python scripts/replay_hualien_2026_candidate.py "$tmp" "$RUNNER_TEMP/hualien-candidate"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hualien-2026-precinct-candidate
+          path: ${{ runner.temp }}/hualien-candidate
+          if-no-files-found: error
+  council-receipts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify actual public shards and evaluation links against fixed main
+        run: python scripts/check_council_lifecycle_receipts.py
