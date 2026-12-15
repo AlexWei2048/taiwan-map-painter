@@ -1,0 +1,40 @@
+{
+  "baselineMain": "611307d54ecf108dd913fb5f5fe8e535f657eb06",
+  "sourcePR": 337,
+  "sourceHead": "6bac1f8a391314f7e961d2b8d6d94eb32764b993",
+  "scope": "2007-03-17 Wufong township by-election direct preliminary source only",
+  "candidate": {
+    "id": "by:township:2007-03-17:台中县:霧峰鄉",
+    "old": "https://www.dbas.taichung.gov.tw/media/205055/27413395071.pdf#page=82",
+    "new": "https://web.cec.gov.tw/api/file/e0a100f2-eee2-49df-8863-64d4b6c718e9.pdf#page=1",
+    "files": [
+      "sources/history-by-election-gazette-returns.json",
+      "assets/history-by-elections.json"
+    ],
+    "logicalFields": 1,
+    "mirrorFields": 2
+  },
+  "officialSource": {
+    "sha256": "815d2b860910ef8651ad84db71cf07e0104c7dedefa5bda5b15c42b049a978f8",
+    "independentDownloadRun": 49571083362,
+    "job": 152636501703
+  },
+  "turnout": {
+    "electorate": 47746,
+    "ballots": 20332,
+    "valid": 20115,
+    "invalid": 217
+  },
+  "votes": [
+    7450,
+    912,
+    3682,
+    8071
+  ],
+  "remaining": [
+    "original signed result notice and formal recommendation",
+    "Qingshui/Shengang primary turnout originals",
+    "NCCU and TaiwanVotes same-grain independent verification"
+  ],
+  "disposition": "Candidate only; preserve old yearbook URL and provenance, not numerical changes. Whole PR not closed. Official original independently downloaded with matching SHA, table visual review by researcher; main Chat confirms existing exact figures and arithmetic; no new numeric results."
+}

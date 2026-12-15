@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "baselineMain": "e5075ea29c4636b4f74dba2bddf9b41c517a038c",
+  "scope": "isolated candidate integration; not deployed",
+  "candidates": [
+    {
+      "pr": 189,
+      "head": "118922e24fc8a19bc0989c85b4b757b4bec183d1",
+      "run": 49571083362,
+      "scope": "three 1996 list candidate name corrections; 15 exact evidence files"
+    },
+    {
+      "pr": 337,
+      "head": "db25a972b16b147da4e9f2464d91459181f6c882",
+      "run": 49572625889,
+      "scope": "one Wufong logical source field mirrored twice, no vote changes; source archive"
+    }
+  ],
+  "excluded": [
+    "temporary root replay scripts",
+    "candidate workflows",
+    "derived by-election-completeness.json (regenerate on release)"
+  ],
+  "remaining": [
+    "Yunlin #698–701 candidate artifact 16894139463: formal conversion, runtime wiring, source status, audit, CI",
+    "regenerate four queues and derived caches on unique release",
+    "full release-ready, compare-visuals, Pages and verify-live"
+  ],
+  "count": 32
+}
