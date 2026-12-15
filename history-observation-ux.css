@@ -69,3 +69,9 @@ body:not(.analysis-mode) #historyReferenceYearHelp{display:none!important}
 /* Candidate spectrum: reuse global search cards and elected emblem. */
 #observationContent .spectrum-card-grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));align-items:stretch;margin:10px 0}
 .spectrum-elected-mark{width:16px;height:16px;object-fit:contain;vertical-align:middle;margin-inline:5px}
+
+/* Candidate search keeps the election kind visually distinct and the return action accessible. */
+.spectrum-office-label{display:block;font-size:14px;font-weight:750;color:#233d39;line-height:1.45}
+#returnCandidateHistory{white-space:nowrap;font-weight:700}
+#returnCandidateHistory[hidden]{display:none!important}
+.observation-timeline-year{overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
