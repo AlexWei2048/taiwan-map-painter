@@ -1,0 +1,629 @@
+{
+  "status": "verified-read-only-candidate-not-formal-ingestion",
+  "base": "c31307457f1fb732cda04fd538d7b0fcf0592877",
+  "source_pr": 157,
+  "source": {
+    "issuer": "中央選舉委員會",
+    "document_id": "中選務字第1113150255號",
+    "date": "2022-08-18",
+    "catalog": "https://web.cec.gov.tw/central/article/35637",
+    "pdf": "https://web.cec.gov.tw/api/file/72529fa8-25c6-4260-bcbc-7de268017766.pdf",
+    "sha256": "becab69e962574306eb572633e72a820d9f1bbf58b33d66fdc03c0d40aaa3bfb",
+    "stamped_copy_url": "https://web.cec.gov.tw/api/file/1dc2a749-cd2a-4ce0-a2ba-0a5b8d7c0eab.pdf",
+    "stamped_copy_sha256": "1fb658e8351d5ede22c16fbd74a8d14150744dd8e0ba190a7ceb229181935893",
+    "format_note": "原PDF的檔案內嵌標題為舊標題；以公文正文1113150255及投票日認定。"
+  },
+  "visual_review": "Official notice pp.5–7,9–13; stamped copy and official public PDF; no fresh byte hash claimed",
+  "counts": {
+    "contests": 215,
+    "seats": 910,
+    "members": 35,
+    "solo": 155,
+    "group": 6
+  },
+  "taoyuan": [
+    {
+      "id": "2022-council:11e471a629f871a79767",
+      "reserved": 1,
+      "metadata": [
+        1
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "2022-council:台中市:16-17",
+      "county_id": "台中市",
+      "members": [
+        16,
+        17
+      ],
+      "reserved_seats": 0,
+      "notice_pages": [
+        5
+      ],
+      "stamped_copy_pdf_pages": [
+        5
+      ],
+      "electorate": "mountain",
+      "announced_seats": 2,
+      "baseline_contest_ids": [
+        "2022-council:b761be4e3ffc8facb9f2",
+        "2022-council:ffbf9001f2dec77216ae"
+      ],
+      "disposition": "new_shared_group",
+      "rows": [
+        {
+          "contest_id": "2022-council:b761be4e3ffc8facb9f2",
+          "contest_district_id": "台中市:mountain:臺中市第16選舉區",
+          "metadata_district_id": "2022:臺中市:mountain:臺中市第16選舉區",
+          "district_number": 16,
+          "seats": 1,
+          "expected_reserved_seats": 0,
+          "expected_womenReserved": 0
+        },
+        {
+          "contest_id": "2022-council:ffbf9001f2dec77216ae",
+          "contest_district_id": "台中市:mountain:臺中市第17選舉區",
+          "metadata_district_id": "2022:臺中市:mountain:臺中市第17選舉區",
+          "district_number": 17,
+          "seats": 1,
+          "expected_reserved_seats": 0,
+          "expected_womenReserved": 0
+        }
+      ]
+    },
+    {
+      "id": "2022-council:高雄市:13-15",
+      "county_id": "高雄市",
+      "members": [
+        13,
+        14,
+        15
+      ],
+      "reserved_seats": 0,
+      "notice_pages": [
+        6,
+        7
+      ],
+      "stamped_copy_pdf_pages": [
+        6,
+        7
+      ],
+      "electorate": "mountain",
+      "announced_seats": 3,
+      "baseline_contest_ids": [
+        "2022-council:a9788901ba4221905cd8",
+        "2022-council:969a5445642853b37854",
+        "2022-council:d29d779dc2992b7c2544"
+      ],
+      "disposition": "new_shared_group",
+      "rows": [
+        {
+          "contest_id": "2022-council:a9788901ba4221905cd8",
+          "contest_district_id": "高雄市:mountain:高雄市第13選舉區",
+          "metadata_district_id": "2022:高雄市:mountain:高雄市第13選舉區",
+          "district_number": 13,
+          "seats": 1,
+          "expected_reserved_seats": 0,
+          "expected_womenReserved": 0
+        },
+        {
+          "contest_id": "2022-council:969a5445642853b37854",
+          "contest_district_id": "高雄市:mountain:高雄市第14選舉區",
+          "metadata_district_id": "2022:高雄市:mountain:高雄市第14選舉區",
+          "district_number": 14,
+          "seats": 1,
+          "expected_reserved_seats": 0,
+          "expected_womenReserved": 0
+        },
+        {
+          "contest_id": "2022-council:d29d779dc2992b7c2544",
+          "contest_district_id": "高雄市:mountain:高雄市第15選舉區",
+          "metadata_district_id": "2022:高雄市:mountain:高雄市第15選舉區",
+          "district_number": 15,
+          "seats": 1,
+          "expected_reserved_seats": 0,
+          "expected_womenReserved": 0
+        }
+      ]
+    },
+    {
+      "id": "2022-council:新竹县:12-13",
+      "county_id": "新竹县",
+      "members": [
+        12,
+        13
+      ],
+      "reserved_seats": 0,
+      "notice_pages": [
+        7
+      ],
+      "stamped_copy_pdf_pages": [
+        7
+      ],
+      "electorate": "mountain",
+      "announced_seats": 2,
+      "baseline_contest_ids": [
+        "2022-council:51346f776331105adb6d",
+        "2022-council:ebed91040593426a93a8"
+      ],
+      "disposition": "new_shared_group",
+      "rows": [
+        {
+          "contest_id": "2022-council:51346f776331105adb6d",
+          "contest_district_id": "新竹县:mountain:新竹縣第12選舉區",
+          "metadata_district_id": "2022:新竹縣:mountain:新竹縣第12選舉區",
+          "district_number": 12,
+          "seats": 1,
+          "expected_reserved_seats": 0,
+          "expected_womenReserved": 0
+        },
+        {
+          "contest_id": "2022-council:ebed91040593426a93a8",
+          "contest_district_id": "新竹县:mountain:新竹縣第13選舉區",
+          "metadata_district_id": "2022:新竹縣:mountain:新竹縣第13選舉區",
+          "district_number": 13,
+          "seats": 1,
+          "expected_reserved_seats": 0,
+          "expected_womenReserved": 0
+        }
+      ]
+    },
+    {
+      "id": "2022-council:南投县:7-8",
+      "county_id": "南投县",
+      "members": [
+        7,
+        8
+      ],
+      "reserved_seats": 0,
+      "notice_pages": [
+        9
+      ],
+      "stamped_copy_pdf_pages": [
+        9
+      ],
+      "electorate": "mountain",
+      "announced_seats": 2,
+      "baseline_contest_ids": [
+        "2022-council:1a8f4d419d2bd6616833",
+        "2022-council:790d87eaa77f6e1a4b81"
+      ],
+      "disposition": "new_shared_group",
+      "rows": [
+        {
+          "contest_id": "2022-council:1a8f4d419d2bd6616833",
+          "contest_district_id": "南投县:mountain:南投縣第07選舉區",
+          "metadata_district_id": "2022:南投縣:mountain:南投縣第07選舉區",
+          "district_number": 7,
+          "seats": 1,
+          "expected_reserved_seats": 0,
+          "expected_womenReserved": 0
+        },
+        {
+          "contest_id": "2022-council:790d87eaa77f6e1a4b81",
+          "contest_district_id": "南投县:mountain:南投縣第08選舉區",
+          "metadata_district_id": "2022:南投縣:mountain:南投縣第08選舉區",
+          "district_number": 8,
+          "seats": 1,
+          "expected_reserved_seats": 0,
+          "expected_womenReserved": 0
+        }
+      ]
+    },
+    {
+      "id": "2022-council:屏东县:9-16",
+      "county_id": "屏东县",
+      "members": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "reserved_seats": 2,
+      "notice_pages": [
+        10
+      ],
+      "stamped_copy_pdf_pages": [
+        10
+      ],
+      "electorate": "mountain",
+      "announced_seats": 8,
+      "baseline_contest_ids": [
+        "2022-council:9cbb066b59a27b7ac0de",
+        "2022-council:395368815875f16af1fa",
+        "2022-council:e0ae44a38c729358c0ee",
+        "2022-council:ff44d6aaa97b91dfc161",
+        "2022-council:fbacbbceadfc5c5a67bf",
+        "2022-council:46e2012c3a2c4f22a432",
+        "2022-council:2f412fc0576e77de1e84",
+        "2022-council:5d47a09c4d93ba25e433"
+      ],
+      "disposition": "new_shared_group",
+      "rows": [
+        {
+          "contest_id": "2022-council:9cbb066b59a27b7ac0de",
+          "contest_district_id": "屏东县:mountain:屏東縣第09選舉區",
+          "metadata_district_id": "2022:屏東縣:mountain:屏東縣第09選舉區",
+          "district_number": 9,
+          "seats": 1,
+          "expected_reserved_seats": 0,
+          "expected_womenReserved": 0
+        },
+        {
+          "contest_id": "2022-council:395368815875f16af1fa",
+          "contest_district_id": "屏东县:mountain:屏東縣第10選舉區",
+          "metadata_district_id": "2022:屏東縣:mountain:屏東縣第10選舉區",
+          "district_number": 10,
+          "seats": 1,
+          "expected_reserved_seats": 0,
+          "expected_womenReserved": 0
+        },
+        {
+          "contest_id": "2022-council:e0ae44a38c729358c0ee",
+          "contest_district_id": "屏东县:mountain:屏東縣第11選舉區",
+          "metadata_district_id": "2022:屏東縣:mountain:屏東縣第11選舉區",
+          "district_number": 11,
+          "seats": 1,
+          "expected_reserved_seats": 0,
+          "expected_womenReserved": 0
+        },
+        {
+          "contest_id": "2022-council:ff44d6aaa97b91dfc161",
+          "contest_district_id": "屏东县:mountain:屏東縣第12選舉區",
+          "metadata_district_id": "2022:屏東縣:mountain:屏東縣第12選舉區",
+          "district_number": 12,
+          "seats": 1,
+          "expected_reserved_seats": 0,
+          "expected_womenReserved": 0
+        },
+        {
+          "contest_id": "2022-council:fbacbbceadfc5c5a67bf",
+          "contest_district_id": "屏东县:mountain:屏東縣第13選舉區",
+          "metadata_district_id": "2022:屏東縣:mountain:屏東縣第13選舉區",
+          "district_number": 13,
+          "seats": 1,
+          "expected_reserved_seats": 0,
+          "expected_womenReserved": 0
+        },
+        {
+          "contest_id": "2022-council:46e2012c3a2c4f22a432",
+          "contest_district_id": "屏东县:mountain:屏東縣第14選舉區",
+          "metadata_district_id": "2022:屏東縣:mountain:屏東縣第14選舉區",
+          "district_number": 14,
+          "seats": 1,
+          "expected_reserved_seats": 0,
+          "expected_womenReserved": 0
+        },
+        {
+          "contest_id": "2022-council:2f412fc0576e77de1e84",
+          "contest_district_id": "屏东县:mountain:屏東縣第15選舉區",
+          "metadata_district_id": "2022:屏東縣:mountain:屏東縣第15選舉區",
+          "district_number": 15,
+          "seats": 1,
+          "expected_reserved_seats": 0,
+          "expected_womenReserved": 0
+        },
+        {
+          "contest_id": "2022-council:5d47a09c4d93ba25e433",
+          "contest_district_id": "屏东县:mountain:屏東縣第16選舉區",
+          "metadata_district_id": "2022:屏東縣:mountain:屏東縣第16選舉區",
+          "district_number": 16,
+          "seats": 1,
+          "expected_reserved_seats": 0,
+          "expected_womenReserved": 0
+        }
+      ]
+    },
+    {
+      "id": "2022-council:宜兰县:12-13",
+      "county_id": "宜兰县",
+      "members": [
+        12,
+        13
+      ],
+      "reserved_seats": 0,
+      "notice_pages": [
+        11
+      ],
+      "stamped_copy_pdf_pages": [
+        11
+      ],
+      "electorate": "mountain",
+      "announced_seats": 2,
+      "baseline_contest_ids": [
+        "2022-council:14ad48086c95756d3c9f",
+        "2022-council:5e7f8c5568f6a86b03a6"
+      ],
+      "disposition": "new_shared_group",
+      "rows": [
+        {
+          "contest_id": "2022-council:14ad48086c95756d3c9f",
+          "contest_district_id": "宜兰县:mountain:宜蘭縣第12選舉區",
+          "metadata_district_id": "2022:宜蘭縣:mountain:宜蘭縣第12選舉區",
+          "district_number": 12,
+          "seats": 1,
+          "expected_reserved_seats": 0,
+          "expected_womenReserved": 0
+        },
+        {
+          "contest_id": "2022-council:5e7f8c5568f6a86b03a6",
+          "contest_district_id": "宜兰县:mountain:宜蘭縣第13選舉區",
+          "metadata_district_id": "2022:宜蘭縣:mountain:宜蘭縣第13選舉區",
+          "district_number": 13,
+          "seats": 1,
+          "expected_reserved_seats": 0,
+          "expected_womenReserved": 0
+        }
+      ]
+    },
+    {
+      "id": "2022-council:花莲县:5-7",
+      "county_id": "花莲县",
+      "members": [
+        5,
+        6,
+        7
+      ],
+      "reserved_seats": 1,
+      "notice_pages": [
+        11
+      ],
+      "stamped_copy_pdf_pages": [
+        11
+      ],
+      "electorate": "plains",
+      "announced_seats": 7,
+      "baseline_contest_ids": [
+        "2022-council:ecf4fb32487251d1be6b",
+        "2022-council:5f023bdba303598ece85",
+        "2022-council:5eaea45cae84e504f532"
+      ],
+      "disposition": "new_shared_group",
+      "rows": [
+        {
+          "contest_id": "2022-council:ecf4fb32487251d1be6b",
+          "contest_district_id": "花莲县:plains:花蓮縣第05選舉區",
+          "metadata_district_id": "2022:花蓮縣:plains:花蓮縣第05選舉區",
+          "district_number": 5,
+          "seats": 3,
+          "expected_reserved_seats": 0,
+          "expected_womenReserved": 0
+        },
+        {
+          "contest_id": "2022-council:5f023bdba303598ece85",
+          "contest_district_id": "花莲县:plains:花蓮縣第06選舉區",
+          "metadata_district_id": "2022:花蓮縣:plains:花蓮縣第06選舉區",
+          "district_number": 6,
+          "seats": 2,
+          "expected_reserved_seats": 0,
+          "expected_womenReserved": 0
+        },
+        {
+          "contest_id": "2022-council:5eaea45cae84e504f532",
+          "contest_district_id": "花莲县:plains:花蓮縣第07選舉區",
+          "metadata_district_id": "2022:花蓮縣:plains:花蓮縣第07選舉區",
+          "district_number": 7,
+          "seats": 2,
+          "expected_reserved_seats": 0,
+          "expected_womenReserved": 0
+        }
+      ]
+    },
+    {
+      "id": "2022-council:花莲县:8-10",
+      "county_id": "花莲县",
+      "members": [
+        8,
+        9,
+        10
+      ],
+      "reserved_seats": 0,
+      "notice_pages": [
+        12
+      ],
+      "stamped_copy_pdf_pages": [
+        12
+      ],
+      "electorate": "mountain",
+      "announced_seats": 3,
+      "baseline_contest_ids": [
+        "2022-council:cc29b345227dda10f787",
+        "2022-council:832b82939f53f1229f59",
+        "2022-council:41f528d94d46d15e8457"
+      ],
+      "disposition": "new_shared_group",
+      "rows": [
+        {
+          "contest_id": "2022-council:cc29b345227dda10f787",
+          "contest_district_id": "花莲县:mountain:花蓮縣第08選舉區",
+          "metadata_district_id": "2022:花蓮縣:mountain:花蓮縣第08選舉區",
+          "district_number": 8,
+          "seats": 1,
+          "expected_reserved_seats": 0,
+          "expected_womenReserved": 0
+        },
+        {
+          "contest_id": "2022-council:832b82939f53f1229f59",
+          "contest_district_id": "花莲县:mountain:花蓮縣第09選舉區",
+          "metadata_district_id": "2022:花蓮縣:mountain:花蓮縣第09選舉區",
+          "district_number": 9,
+          "seats": 1,
+          "expected_reserved_seats": 0,
+          "expected_womenReserved": 0
+        },
+        {
+          "contest_id": "2022-council:41f528d94d46d15e8457",
+          "contest_district_id": "花莲县:mountain:花蓮縣第10選舉區",
+          "metadata_district_id": "2022:花蓮縣:mountain:花蓮縣第10選舉區",
+          "district_number": 10,
+          "seats": 1,
+          "expected_reserved_seats": 0,
+          "expected_womenReserved": 0
+        }
+      ]
+    },
+    {
+      "id": "2022-council:台东县:7-11",
+      "county_id": "台东县",
+      "members": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "reserved_seats": 2,
+      "notice_pages": [
+        12
+      ],
+      "stamped_copy_pdf_pages": [
+        12
+      ],
+      "electorate": "plains",
+      "announced_seats": 8,
+      "baseline_contest_ids": [
+        "2022-council:0afdcfb2c711aacc76a4",
+        "2022-council:4cfac69b4f261d81e0d3",
+        "2022-council:ba2613fb4b625acf1307",
+        "2022-council:63328990f43065c40a48",
+        "2022-council:93f18d4d07638cc50284"
+      ],
+      "disposition": "new_shared_group",
+      "rows": [
+        {
+          "contest_id": "2022-council:0afdcfb2c711aacc76a4",
+          "contest_district_id": "台东县:plains:臺東縣第07選舉區",
+          "metadata_district_id": "2022:臺東縣:plains:臺東縣第07選舉區",
+          "district_number": 7,
+          "seats": 3,
+          "expected_reserved_seats": 0,
+          "expected_womenReserved": 0
+        },
+        {
+          "contest_id": "2022-council:4cfac69b4f261d81e0d3",
+          "contest_district_id": "台东县:plains:臺東縣第08選舉區",
+          "metadata_district_id": "2022:臺東縣:plains:臺東縣第08選舉區",
+          "district_number": 8,
+          "seats": 1,
+          "expected_reserved_seats": 0,
+          "expected_womenReserved": 0
+        },
+        {
+          "contest_id": "2022-council:ba2613fb4b625acf1307",
+          "contest_district_id": "台东县:plains:臺東縣第09選舉區",
+          "metadata_district_id": "2022:臺東縣:plains:臺東縣第09選舉區",
+          "district_number": 9,
+          "seats": 1,
+          "expected_reserved_seats": 0,
+          "expected_womenReserved": 0
+        },
+        {
+          "contest_id": "2022-council:63328990f43065c40a48",
+          "contest_district_id": "台东县:plains:臺東縣第10選舉區",
+          "metadata_district_id": "2022:臺東縣:plains:臺東縣第10選舉區",
+          "district_number": 10,
+          "seats": 1,
+          "expected_reserved_seats": 0,
+          "expected_womenReserved": 0
+        },
+        {
+          "contest_id": "2022-council:93f18d4d07638cc50284",
+          "contest_district_id": "台东县:plains:臺東縣第11選舉區",
+          "metadata_district_id": "2022:臺東縣:plains:臺東縣第11選舉區",
+          "district_number": 11,
+          "seats": 2,
+          "expected_reserved_seats": 0,
+          "expected_womenReserved": 0
+        }
+      ]
+    },
+    {
+      "id": "2022-council:台东县:12-16",
+      "county_id": "台东县",
+      "members": [
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "reserved_seats": 1,
+      "notice_pages": [
+        12,
+        13
+      ],
+      "stamped_copy_pdf_pages": [
+        12,
+        13
+      ],
+      "electorate": "mountain",
+      "announced_seats": 5,
+      "baseline_contest_ids": [
+        "2022-council:1eaf29262cb0838d8784",
+        "2022-council:ddf731122edea345754f",
+        "2022-council:1044d69623b9ba3c196b",
+        "2022-council:473c94f249309fdaabac",
+        "2022-council:58b3bceb66b49ea4b692"
+      ],
+      "disposition": "new_shared_group",
+      "rows": [
+        {
+          "contest_id": "2022-council:1eaf29262cb0838d8784",
+          "contest_district_id": "台东县:mountain:臺東縣第12選舉區",
+          "metadata_district_id": "2022:臺東縣:mountain:臺東縣第12選舉區",
+          "district_number": 12,
+          "seats": 1,
+          "expected_reserved_seats": 0,
+          "expected_womenReserved": 0
+        },
+        {
+          "contest_id": "2022-council:ddf731122edea345754f",
+          "contest_district_id": "台东县:mountain:臺東縣第13選舉區",
+          "metadata_district_id": "2022:臺東縣:mountain:臺東縣第13選舉區",
+          "district_number": 13,
+          "seats": 1,
+          "expected_reserved_seats": 0,
+          "expected_womenReserved": 0
+        },
+        {
+          "contest_id": "2022-council:1044d69623b9ba3c196b",
+          "contest_district_id": "台东县:mountain:臺東縣第14選舉區",
+          "metadata_district_id": "2022:臺東縣:mountain:臺東縣第14選舉區",
+          "district_number": 14,
+          "seats": 1,
+          "expected_reserved_seats": 0,
+          "expected_womenReserved": 0
+        },
+        {
+          "contest_id": "2022-council:473c94f249309fdaabac",
+          "contest_district_id": "台东县:mountain:臺東縣第15選舉區",
+          "metadata_district_id": "2022:臺東縣:mountain:臺東縣第15選舉區",
+          "district_number": 15,
+          "seats": 1,
+          "expected_reserved_seats": 0,
+          "expected_womenReserved": 0
+        },
+        {
+          "contest_id": "2022-council:58b3bceb66b49ea4b692",
+          "contest_district_id": "台东县:mountain:臺東縣第16選舉區",
+          "metadata_district_id": "2022:臺東縣:mountain:臺東縣第16選舉區",
+          "district_number": 16,
+          "seats": 1,
+          "expected_reserved_seats": 0,
+          "expected_womenReserved": 0
+        }
+      ]
+    }
+  ],
+  "implementation_constraints": [
+    "Positive shared groups use null individual quota plus shared group reference; zero groups retain zero plus shared reference.",
+    "Modify runtime reconcile2022Council, metadata validation, builder and sync, both formal mirrors and coverage/display before release; do not assign entire group quota to each district.",
+    "No vote, candidate, elected or seat changes."
+  ]
+}
