@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "status": "review-candidate-not-imported",
+  "reviewPr": 121,
+  "overlapPr": 456,
+  "contest": {
+    "office": "national-assembly",
+    "ballot": "regional",
+    "date": "1991-12-21",
+    "county": "連江縣",
+    "seats": 2
+  },
+  "taskId": "159c53f3721271d143cb2155",
+  "scope": "registered-voter counts only; review current runtime archive guard before adoption",
+  "source": {
+    "id": "matsu-1991-12-23-p2",
+    "url": "https://client.matsu.idv.tw/literature/matsunews/1991_12.pdf#page=45",
+    "sha256": "f89b332b4a4944d1aef64264a5ee0b2e285c1ce5785d177fb39bf9a9709e9890",
+    "printedPage": 2,
+    "pdfPage": 45,
+    "position": "各鄉村實際投票人數知多少？",
+    "tier": "contemporary secondary report; not signed election return",
+    "primary": {
+      "NCCU": "unchecked",
+      "TaiwanVotes": "unchecked",
+      "CEC": "unchecked"
+    }
+  },
+  "changes": [
+    {
+      "town": "南竿鄉",
+      "file": "sources/history-expansion/research/1991-lienchiang-assembly-local-returns/evidence.json",
+      "pointer": "/towns/0/registeredVoters",
+      "expected": null,
+      "value": 1727,
+      "evidenceId": "matsu-1991-12-23-p2"
+    },
+    {
+      "town": "北竿鄉",
+      "file": "sources/history-expansion/research/1991-lienchiang-assembly-local-returns/evidence.json",
+      "pointer": "/towns/1/registeredVoters",
+      "expected": null,
+      "value": 670,
+      "evidenceId": "matsu-1991-12-23-p2"
+    },
+    {
+      "town": "莒光鄉",
+      "file": "sources/history-expansion/research/1991-lienchiang-assembly-local-returns/evidence.json",
+      "pointer": "/towns/2/registeredVoters",
+      "expected": null,
+      "value": 316,
+      "evidenceId": "matsu-1991-12-23-p2"
+    },
+    {
+      "town": "東引鄉",
+      "file": "sources/history-expansion/research/1991-lienchiang-assembly-local-returns/evidence.json",
+      "pointer": "/towns/3/registeredVoters",
+      "expected": null,
+      "value": 449,
+      "evidenceId": "matsu-1991-12-23-p2"
+    }
+  ],
+  "control": {
+    "existingTownVoteCells": 12,
+    "existingDerivedValidTotals": 4,
+    "countyRegistered": 3162,
+    "countyValid": 2415,
+    "countyCast": 2445,
+    "reportedTownCastSum": 2475,
+    "hold": [
+      "ballotsCast",
+      "invalidVotes"
+    ]
+  },
+  "loader": "history-coverage.js: appendAssembly1991Lienchiang (requires coordinated archive validator and test update; do not apply raw pointers automatically)"
+}
