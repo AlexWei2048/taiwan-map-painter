@@ -1,0 +1,23 @@
+name: Miaoli archived station candidate replay (read only)
+on:
+  push:
+    branches:
+      - chat/20261215-miaoli-station-preflight
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Replay pinned archived inputs and match candidate SHA-256
+        run: python scripts/replay_miaoli_station_candidate.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: miaoli-station-preflight
+          path: artifacts/miaoli-station-preflight/
+          if-no-files-found: error
