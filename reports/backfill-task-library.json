@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "revision": "f0a8b47b09ee5dbfe8f33c848d19bd623dd3fcec",
+  "revision": "6b0027ae8a2f5cd7bd94f9b44013506cb65d4e04",
   "sourceVerification": {
     "version": "2026-12-11",
     "method": "evidence_based",
     "config": "config/election-data-requirements.json#sourceVerification"
   },
-  "taskCount": 6094,
+  "taskCount": 6092,
   "byPriority": {
-    "P0": 488,
+    "P0": 486,
     "P1": 390,
     "P2": 194,
     "P3": 4104,
@@ -22,10 +22,10 @@
     "1994": 1899,
     "1995": 78,
     "1996": 221,
-    "1998": 282,
+    "1998": 281,
     "2000": 76,
     "2001": 78,
-    "2002": 199,
+    "2002": 198,
     "2004": 153,
     "2005": 155,
     "2006": 140,
@@ -45,20 +45,20 @@
     "council": 1898,
     "legislative": 1129,
     "provincial-council": 307,
-    "township": 908,
+    "township": 906,
     "national-assembly": 510,
     "mayor": 688,
     "governor": 89,
     "president": 565
   },
   "byAuditStatus": {
-    "conflict": 55,
+    "conflict": 53,
     "missing": 1279,
     "unverified": 4521,
     "partial": 239
   },
   "conflictBreakdown": {
-    "core": 37,
+    "core": 35,
     "ancillary": 18
   },
   "records": [
@@ -11663,31 +11663,6 @@
       "acceptance": "三源差异及原值留档，按证据裁定并对账；证据不足不关闭冲突"
     },
     {
-      "taskId": "66b809b72bacc4b2edc42b74",
-      "year": 1998,
-      "office": "township",
-      "electorate": "",
-      "level": "evidence",
-      "county": "连江县",
-      "district": "",
-      "recordId": "candidate_records",
-      "name": "完整名录与七项候选资料逐人核对",
-      "field": "external_evidence",
-      "auditStatus": "conflict",
-      "collectionState": "not_determined",
-      "verificationState": "conflict",
-      "sources": [
-        "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=P9AA@8>9:A888888iii(("
-      ],
-      "notes": [
-        "外部依据 [[\"1998-township:连江县:regional:东引乡:1\",\"林日福\",\"1\",\"中国国民党\",\"男\",true,true,328],[\"1998-township:连江县:regional:北竿乡:1\",\"黄启忠\",\"1\",\"中国国民党\",\"男\",false,false,452],[\"1998-township:连江县:regional:北竿乡:2\",\"王朝生\",\"2\",\"中国国民党\",\"男\",false,true,576],[\"1998-township:连江县:regional:南竿乡:1\",\"陈瑄健\",\"1\",\"新党\",\"男\",false,false,1105],[\"1998-township:连江县:regional:南竿乡:2\",\"陈秀华\",\"2\",\"中国国民党\",\"男\",false,true,1213],[\"1998-township:连江县:regional:莒光乡:1\",\"姜继兴\",\"1\",\"中国国民党\",\"男\",false,true,450],[\"1998-township:连江县:regional:莒光乡:2\",\"王大捷\",\"2\",\"中国国民党\",\"男\",false,false,380]]；站内 [[\"1998-township:连江县:regional:东引乡:1\",\"林日福\",\"1\",\"中国国民党\",\"男\",true,true,328],[\"1998-township:连江县:regional:北竿乡:1\",\"黄启忠\",\"1\",\"中国国民党\",\"男\",false,false,452],[\"1998-township:连江县:regional:北竿乡:2\",\"王朝生\",\"2\",\"中国国民党\",\"男\",false,true,576],[\"1998-township:连江县:regional:南竿乡:1\",\"陈瑄健\",\"1\",\"新党\",\"男\",false,false,1105],[\"1998-township:连江县:regional:南竿乡:2\",\"陈秀华\",\"2\",\"中国国民党\",\"男\",false,true,1213],[\"1998-township:连江县:regional:莒光乡:1\",\"姜继兴\",\"1\",\"中国国民党\",\"男\",false,true,450],[\"1998-township:连江县:regional:莒光乡:2\",\"王大捷\",\"2\",\"中国国民党\",\"男\",true,false,380]]；逐人比较姓名、号次、政党、性别、当届现任、当选及得票；不替代乡镇票表、统计及历史边界核验。"
-      ],
-      "conflictScope": "core",
-      "priority": "P0",
-      "research": null,
-      "acceptance": "三源差异及原值留档，按证据裁定并对账；证据不足不关闭冲突"
-    },
-    {
       "taskId": "ff2909ec57bfd147ec8d2b1e",
       "year": 1998,
       "office": "township",
@@ -11737,31 +11712,6 @@
         "decision": "第278次中选会会议记录已独立核实司法勘验票数为江瑞乾1423、曾効忠1422，并要求依法重行审定、重行公告；2005年候选人公报的「尖石乡二届乡长」只能证明曾任两届，不能单独确定1998年最终任期。尚未取得尖石乡地方正式重行公告及日期，继续保留P0来源冲突，不改原公告票数、不新增补选。",
         "acceptance": "取得正式重行公告及日期、正式修订统计；在此之前保留冲突，不升格核心完整。"
       },
-      "acceptance": "三源差异及原值留档，按证据裁定并对账；证据不足不关闭冲突"
-    },
-    {
-      "taskId": "56028c2b0c937810ef754e4a",
-      "year": 2002,
-      "office": "township",
-      "electorate": "",
-      "level": "evidence",
-      "county": "连江县",
-      "district": "",
-      "recordId": "candidate_records",
-      "name": "完整名录与七项候选资料逐人核对",
-      "field": "external_evidence",
-      "auditStatus": "conflict",
-      "collectionState": "not_determined",
-      "verificationState": "conflict",
-      "sources": [
-        "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=P:88:8>9:A888888iii(("
-      ],
-      "notes": [
-        "外部依据 [[\"2002-township:连江县:regional:东引乡:1\",\"林光东\",\"1\",\"中国国民党\",\"男\",false,false,123],[\"2002-township:连江县:regional:东引乡:2\",\"陈宝铭\",\"2\",\"中国国民党\",\"男\",false,true,335],[\"2002-township:连江县:regional:北竿乡:1\",\"王朝生\",\"1\",\"中国国民党\",\"男\",false,true,450],[\"2002-township:连江县:regional:南竿乡:1\",\"陈志铭\",\"1\",\"中国国民党\",\"男\",false,false,853],[\"2002-township:连江县:regional:南竿乡:2\",\"林庆官\",\"2\",\"亲民党\",\"男\",false,false,688],[\"2002-township:连江县:regional:南竿乡:3\",\"林树清\",\"3\",\"中国国民党\",\"男\",false,true,1165],[\"2002-township:连江县:regional:莒光乡:1\",\"陈宜道\",\"1\",\"中国国民党\",\"男\",false,false,140],[\"2002-township:连江县:regional:莒光乡:2\",\"王大捷\",\"2\",\"中国国民党\",\"男\",false,true,265]]；站内 [[\"2002-township:连江县:regional:东引乡:1\",\"林光东\",\"1\",\"中国国民党\",\"男\",false,false,123],[\"2002-township:连江县:regional:东引乡:2\",\"陈宝铭\",\"2\",\"中国国民党\",\"男\",false,true,335],[\"2002-township:连江县:regional:北竿乡:1\",\"王朝生\",\"1\",\"中国国民党\",\"男\",true,true,450],[\"2002-township:连江县:regional:南竿乡:1\",\"陈志铭\",\"1\",\"中国国民党\",\"男\",false,false,853],[\"2002-township:连江县:regional:南竿乡:2\",\"林庆官\",\"2\",\"亲民党\",\"男\",false,false,688],[\"2002-township:连江县:regional:南竿乡:3\",\"林树清\",\"3\",\"中国国民党\",\"男\",false,true,1165],[\"2002-township:连江县:regional:莒光乡:1\",\"陈宜道\",\"1\",\"中国国民党\",\"男\",false,false,140],[\"2002-township:连江县:regional:莒光乡:2\",\"王大捷\",\"2\",\"中国国民党\",\"男\",false,true,265]]；逐人比较姓名、号次、政党、性别、当届现任、当选及得票；不替代乡镇票表、统计及历史边界核验。"
-      ],
-      "conflictScope": "core",
-      "priority": "P0",
-      "research": null,
       "acceptance": "三源差异及原值留档，按证据裁定并对账；证据不足不关闭冲突"
     },
     {
