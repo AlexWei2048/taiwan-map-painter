@@ -1,0 +1,224 @@
+{
+  "schemaVersion": 1,
+  "baselineMain": "a76456208f6e3eb5d55061527d10b92d0f0e07f0",
+  "scope": "PR lifecycle incremental review and archive candidate",
+  "status": "candidate_pending_release",
+  "formalDataDelta": 0,
+  "onlineDataDelta": 0,
+  "records": [
+    {
+      "pr": 118,
+      "head": "b02211aa6b7b4221ecc127586b5946a18aebf37f",
+      "githubState": "Open",
+      "implementationState": "archive_only_preserve_conflict",
+      "missingEvidenceFiles": [
+        {
+          "path": "reports/research-handoffs/kinmen-lienchiang-1992-1998-original-crosscheck.md",
+          "blob": "2a4c09de890155bc596a14cc7c9e4fc81c71a4c4"
+        },
+        {
+          "path": "sources/history-expansion/research/kinmen-lienchiang-1992-1998-original-crosscheck/evidence.json",
+          "blob": "64039fe58586090545a22e8fdde8ec206dae6d51"
+        },
+        {
+          "path": "sources/history-expansion/research/kinmen-lienchiang-1992-1998-original-crosscheck/verify.py",
+          "blob": "cededcd4ec7500c59df099f4e58458fa77200d5a"
+        },
+        {
+          "path": "sources/history-expansion/research/kinmen-lienchiang-1992-1998-original-crosscheck/printed-station-evidence.csv",
+          "blob": "fa7096659b2c5e62c54a1efae1cc017d832f1127"
+        }
+      ],
+      "remaining": [
+        "1995平地唯一票号名及归属冲突",
+        "1992连江旧异值"
+      ],
+      "verification": "main path absent (404) and fixed head blob verified in current turn; earlier Eggroll field replay receipt 7727940216 reused, not independent original replay this turn; no closure before archive publication and remaining field checks"
+    },
+    {
+      "pr": 119,
+      "head": "7c37d2aefeae1b9aa11d7b403ebe5122e7fdd33e",
+      "githubState": "Open",
+      "implementationState": "archive_only_pending_field_check",
+      "missingEvidenceFiles": [
+        {
+          "path": "reports/research-handoffs/lienchiang-1996-1998-contemporary-returns.md",
+          "blob": "10dbd154a9f44e39e34a1819c9f3d903fc90bcd5"
+        },
+        {
+          "path": "sources/history-expansion/research/lienchiang-1996-1998-contemporary-returns/evidence.json",
+          "blob": "822d2143c78b8d668e93b9b33b7a346c9acf63f9"
+        },
+        {
+          "path": "sources/history-expansion/research/lienchiang-1996-1998-contemporary-returns/verify.py",
+          "blob": "8ba5e7bca0fa120ef8ea2bd410af541c55b5b99f"
+        }
+      ],
+      "remaining": [
+        "1996平地分乡一票运行层需逐键确认",
+        "妇保法定数"
+      ],
+      "verification": "main path absent (404) and fixed head blob verified in current turn; earlier Eggroll field replay receipt 7727940216 reused, not independent original replay this turn; no closure before archive publication and remaining field checks"
+    },
+    {
+      "pr": 122,
+      "head": "0bd857273b3b226a083494f70e24e07c2c60fb77",
+      "githubState": "Open",
+      "implementationState": "archive_only_possible_unapplied",
+      "missingEvidenceFiles": [
+        {
+          "path": "reports/research-handoffs/lienchiang-1989-legislative-1993-1997-mayor.md",
+          "blob": "64bc24142dfa09f052daf398f579f4f14283587d"
+        },
+        {
+          "path": "sources/history-expansion/research/lienchiang-1989-legislative-1993-1997-mayor/evidence.json",
+          "blob": "421609b6fb4c7f1f11992852baae77264713b5b2"
+        },
+        {
+          "path": "sources/history-expansion/research/lienchiang-1989-legislative-1993-1997-mayor/check.py",
+          "blob": "a2b45709960eec0866a48cfae9c48a0a0f1351c3"
+        }
+      ],
+      "remaining": [
+        "1989连江16乡候选票正式运行层待核，合设选区不增加县席",
+        "1993南竿原印1977/正式1997异文保留"
+      ],
+      "verification": "main path absent (404) and fixed head blob verified in current turn; earlier Eggroll field replay receipt 7727940216 reused, not independent original replay this turn; no closure before archive publication and remaining field checks"
+    },
+    {
+      "pr": 125,
+      "head": "9bd5e8318afba43c0a54e9a2a44850caecf58724",
+      "githubState": "Open",
+      "implementationState": "archive_only_related_453",
+      "missingEvidenceFiles": [
+        {
+          "path": "reports/research-handoffs/kinmen-1990-township-1992-jincheng-by-election.md",
+          "blob": "eb151453339d8c0c55784febd932b389414615e4"
+        },
+        {
+          "path": "sources/history-expansion/research/kinmen-1990-township-1992-jincheng-by-election/evidence.json",
+          "blob": "a3102668561d3c3a63a68da51d72c2604b1cd981"
+        },
+        {
+          "path": "sources/history-expansion/research/kinmen-1990-township-1992-jincheng-by-election/check.py",
+          "blob": "3d07da2ce6656386882c37052aa76bfad4cec8e0"
+        }
+      ],
+      "remaining": [
+        "1990完整候选票与范围冲突",
+        "1992补选落选票、号次、推荐与四项"
+      ],
+      "verification": "main path absent (404) and fixed head blob verified in current turn; earlier Eggroll field replay receipt 7727940216 reused, not independent original replay this turn; no closure before archive publication and remaining field checks"
+    },
+    {
+      "pr": 127,
+      "head": "db536eed398b3e13e0a8b1af096b9a2c5ee4ee0f",
+      "githubState": "Open",
+      "implementationState": "archive_only_related_454",
+      "missingEvidenceFiles": [
+        {
+          "path": "reports/research-handoffs/lienchiang-1990-township-returns.md",
+          "blob": "6b27ba1dd9b0657a03f67b6078b209b7121b3d80"
+        },
+        {
+          "path": "sources/history-expansion/research/lienchiang-1990-township-returns/evidence.json",
+          "blob": "ebc3e2b4b0db14e673fb5a677f5700418d24a518"
+        },
+        {
+          "path": "sources/history-expansion/research/lienchiang-1990-township-returns/check.py",
+          "blob": "8000eccb48a08ec4a804ebc958ea6d18d0b5b672"
+        }
+      ],
+      "remaining": [
+        "号次、正式推荐、性别、未核投票统计"
+      ],
+      "verification": "main path absent (404) and fixed head blob verified in current turn; earlier Eggroll field replay receipt 7727940216 reused, not independent original replay this turn; no closure before archive publication and remaining field checks"
+    },
+    {
+      "pr": 131,
+      "head": "7968bcef4890b22649278130668b78331ce25d54",
+      "githubState": "Open",
+      "implementationState": "archive_only_no_nomination_promotion",
+      "missingEvidenceFiles": [
+        {
+          "path": "reports/research-handoffs/2005-assembly-lienchiang-returns-pfp-nominations.md",
+          "blob": "7930ed2b7ed509c61408159e1c285662a731a83c"
+        },
+        {
+          "path": "sources/history-expansion/research/2005-assembly-lienchiang-returns-pfp-nominations/evidence.json",
+          "blob": "8cbc95a379c5924ead0da5385e43a21e1321fc84"
+        },
+        {
+          "path": "sources/history-expansion/research/2005-assembly-lienchiang-returns-pfp-nominations/verify.py",
+          "blob": "36c93537812d3c7ad2bf7aa79bf647d460ca60af"
+        }
+      ],
+      "remaining": [
+        "党内83人提名不等于最终登记；不覆盖正式名册"
+      ],
+      "verification": "main path absent (404) and fixed head blob verified in current turn; earlier Eggroll field replay receipt 7727940216 reused, not independent original replay this turn; no closure before archive publication and remaining field checks"
+    }
+  ],
+  "closedReceipts": [
+    {
+      "pr": 552,
+      "head": "e80080e8fb98d83ba50490bcf95623a34699caaa",
+      "state": "research_scope_closed",
+      "receipt": 7728150717,
+      "verifiedSixElectorateFields": true,
+      "remainingTasks": 22,
+      "delta": 0
+    }
+  ],
+  "dedup": [
+    {
+      "pr": 682,
+      "githubState": "Merged",
+      "head": "f05f3837bb6fd894b8e1d7630d47d0ea46078232",
+      "implementationState": "existing_live_per_eggroll_receipt",
+      "receipt": 7728067903,
+      "stationRows": 600,
+      "voteCells": 4920,
+      "statisticsFields": 2400,
+      "delta": 0,
+      "verification": "reuse prior direct original/Pages replay; no duplicate import"
+    }
+  ],
+  "acceptedCandidate": [
+    {
+      "prs": [
+        779,
+        780
+      ],
+      "heads": [
+        "76a1420fe1b67d60fd45aae46709be588a07b931",
+        "4d6913777ea5d84e364403b74bdc7f19024ce192"
+      ],
+      "githubState": "Closed_unmerged",
+      "implementationState": "independent_station_candidate_verified_pending_release",
+      "replayCommit": "97a1e0bef07a48391d40f065e6419450fe56b55d",
+      "run": 49495371663,
+      "artifact": 16856803204,
+      "artifactSha256": "9c8177adb793c55a7eaffa8474b9365dcd3beeda71dc611902c40be1829a02d2",
+      "stationRows": 2174,
+      "voteCells": 6665,
+      "statisticsFields": 8696,
+      "originalHTMLFiles": 2226,
+      "mayorSha256": "69007e944afd6dd3e87b61001681095f5807b1cb292efc733daa9602af4b41f7",
+      "townshipSha256": "2f1bfde01f23bc120a289fe874dbaf5ff2bb6f8c37a8d644007bf133092cfe81",
+      "villageControls": 1182,
+      "differingStationElectorates": 716,
+      "newVillageMappings": 0,
+      "newExactBoundaries": 0,
+      "remaining": [
+        "archive hash replay, no new original download",
+        "runtime integration and release checks",
+        "independent sources and historical geometry"
+      ]
+    }
+  ],
+  "limits": [
+    "Only candidate archive; no production paths, no PR closure, no data delta",
+    "Original scripts archived not executed"
+  ]
+}
