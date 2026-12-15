@@ -402,7 +402,7 @@ function render(){
  const available=chosen?comparableCounty(chosen,as,bs)&&as.counties.has(chosen)&&bs.counties.has(chosen):true;
  const x=chosen?as.counties.get(chosen):as.all,y=chosen?bs.counties.get(chosen):bs.all,host=$('compareTable');host.replaceChildren();
  const heading=node('h3',chosen?areaLabel(chosen):as.level==='town'?'全部地区（县级汇总）':'全部地区');host.append(heading);
- if(chosen&&root.HistoryDiscovery?.openRegion){const action=node('button','查看地区档案');action.type='button';action.className='button quiet';action.onclick=()=>{const [county,town]=chosen.split('|');dialog.close();root.HistoryDiscovery.openRegion(county,{office:as.office,ballot:as.ballot,town:town||''})};host.append(action)}
+ if(chosen&&root.HistoryDiscovery?.openRegion){const action=node('button','查看地区档案');action.type='button';action.className='button quiet';action.onclick=()=>{const [county,town]=chosen.split('|');root.HistoryDiscovery.openRegion(county,{office:as.office,ballot:as.ballot,town:town||''})};host.append(action)}
  if(x?.profile||y?.profile){const stats=node('p');stats.textContent='选举人数：'+(x?.profile?.registered?.toLocaleString('zh-CN')??'—')+' → '+(y?.profile?.registered?.toLocaleString('zh-CN')??'—')+'（'+signed(available?profileChange(x,y,'registered'):null,0)+'人）；投票率：'+rate(x?.profile?.turnout)+' → '+rate(y?.profile?.turnout)+'（'+signed(available?profileChange(x,y,'turnout'):null)+'个百分点）';host.append(stats)}
  if(!available)host.append(node('p','当届行政区范围不同或资料不存在，不计算该地区变化值。'));if(chosen&&as.office==='township'&&as.level==='town'&&(!x||!y))host.append(node('p','未收录直选记录的地区可能为不适用的普通市辖区，也可能缺档，不计为零票或零席。'));
  if(x&&!x.complete)host.append(node('p',label(as.year,as.office)+'：'+x.reason));if(y&&!y.complete)host.append(node('p',label(bs.year,bs.office)+'：'+y.reason));
@@ -445,7 +445,7 @@ async function refresh(){
   status.textContent='已载入；灰色表示无适用或可核实结果，并非零票。';render();
  }catch(e){if(my===token){models=null;status.textContent='载入失败：'+e.message}}
 }
-open.onclick=()=>{if(!savedCompare){office.value=root.History2022View?.office()||'mayor';chosen='';mode.value='results';setBallots();setYears(root.History2022View?.year())}dialog.showModal();root.dispatchEvent(new Event('observationdialogchange'));refresh()};
+function openLegacy(){if(!savedCompare){const wanted=root.History2022View?.office();office.value=[...office.options].some(o=>o.value===wanted)?wanted:'mayor';chosen='';mode.value='results';setBallots();setYears(root.History2022View?.year());savedCompare=true}refresh()}
 office.onchange=()=>{chosen='';setBallots();setYears();refresh()};ballot.onchange=()=>{setYears();refresh()};left.onchange=right.onchange=refresh;level.onchange=()=>{chosen='';refresh()};party.onchange=()=>{if(mode.value==='turnover')mode.value='results';render()};mode.onchange=render;county.onchange=()=>{chosen=county.value;render()};
 if(ranking){for(const el of [rankOrder,rankMissing])el.onchange=()=>{rankingLimit=30;renderRanking()};rankSearch.oninput=()=>{rankingLimit=30;renderRanking()};$('compareRankMore').onclick=()=>{rankingLimit+=50;renderRanking()}}
 $('compareZoomIn').onclick=()=>{zoom=Math.min(5,zoom*1.25);setBox()};$('compareZoomOut').onclick=()=>{zoom=Math.max(1,zoom/1.25);if(baseBox){const mx=baseBox[2]*(1-1/zoom)/2,my=baseBox[3]*(1-1/zoom)/2;offsetX=Math.max(-mx,Math.min(mx,offsetX));offsetY=Math.max(-my,Math.min(my,offsetY))}setBox()};$('compareFit').onclick=()=>{zoom=1;offsetX=offsetY=0;setBox()};$('compareRetry').onclick=refresh;
@@ -525,14 +525,14 @@ async function exportComparison(format){
  }catch(e){status.textContent=e.message||'导出失败'}finally{if(url)URL.revokeObjectURL(url);exporting=false;buttons.forEach(id=>$(id).disabled=!models)}
 }
 $('compareExportSvg').onclick=()=>exportComparison('svg');$('compareExportCsv').onclick=()=>exportComparison('csv');$('compareExportPng').onclick=()=>exportComparison('png');$('compareExportPdf').onclick=()=>exportComparison('pdf');
-dialog.addEventListener('close',()=>{savedCompare=true;token++;models=null;drawnModels=null;root.dispatchEvent(new Event('observationdialogchange'))});
+
 $('compareSwap')?.addEventListener('click',()=>{const a=left.value;left.value=right.value;right.value=a;refresh()});
 
 /* Every independent card is a read-only instance of the actual island atlas.
  * No duplicated option catalog, vote calculation, geometry or color logic. */
 const makeButton=(label,action)=>{const b=node('button',label);b.type='button';b.className='button quiet';b.onclick=action;return b};
 const element=(tag,cls,t)=>{const el=node(tag,t);if(cls)el.className=cls;return el};
-const oldOpen=open.onclick,legacyHost=element('div','compare-legacy'),multi=element('section','compare-multi');
+const legacyHost=element('div','compare-legacy'),multi=element('section','compare-multi');
 const controls=dialog.querySelector('.compare-controls'),bodyHost=controls.parentElement;
 bodyHost.insertBefore(legacyHost,controls);
 for(let n=controls;n;){const next=n.nextElementSibling;if(n.matches('.floating-dialog-corner,.floating-dialog-drag,.floating-dialog-scroll'))break;legacyHost.append(n);n=next}
@@ -545,7 +545,7 @@ const add=makeButton('＋ 添加选举',()=>addCard()),exportButtons=['SVG','PNG
 top.append(add,...exportButtons);multi.append(intro,top,multiStatus,cardsHost,tableHost);
 const officeNames={president:'台湾地区领导人',legislative:'立法机构民代',mayor:'县市长',council:'县市议员',township:'乡镇市区长'};
 function mapRoute(r={}){const {office='mayor',year=2022,county='',level,electorate,metric,focus,townFocus,candidateScope,candidate,party,yearLabel}=r;return {mode:'history',office,year,yearLabel,county,level,electorate,metric,focus,townFocus,candidateScope,candidate,party,view:'map'}}
-function initialRoute(){return mapRoute(root.History2022View?.routeSelection()||{})}
+function initialRoute(){const r=root.History2022View?.routeSelection()||{};return Object.hasOwn(officeNames,r.office)?mapRoute(r):mapRoute({office:'mayor',year:years('mayor').at(-1)})}
 function frameURL(r){const u=new URL('index.html',root.location.href);u.search='?compareCard=1';u.hash=root.SiteRouting.format(mapRoute(r));return u.href}
 function renumber(){cards.forEach((c,i)=>{c.num.textContent='地图 '+(i+1);c.remove.disabled=cards.length<=1;c.frame.title='地图 '+(i+1)+' · 独立历史选举地图'})}
 function addCard(initial=initialRoute(),deferSummary=false){
@@ -569,7 +569,7 @@ function syncCard(c){
   return true;
  }catch(err){const changed=!!c.snapshot;c.snapshot=null;c.key='';c.status.hidden=false;c.status.textContent='地图载入失败：'+err.message;return changed}
 }
-function startSync(){if(timer!==null)return;timer=root.setInterval(()=>{if(!dialog.open||!independent)return;let changed=false;for(const c of cards)changed=syncCard(c)||changed;if(changed)renderSummary()},350)}
+function startSync(){if(timer!==null)return;timer=root.setInterval(()=>{if(dialog.hidden||!independent||!document.body.classList.contains('analysis-mode'))return;let changed=false;for(const c of cards)changed=syncCard(c)||changed;if(changed)renderSummary()},350)}
 function renderSummary(){
  const ready=cards.filter(c=>c.snapshot).length,statusText=cards.length+' 场选举 · '+ready+' 场已载入'+(exportStatus?' · '+exportStatus:'');
  if(multiStatus.textContent!==statusText)multiStatus.textContent=statusText;
@@ -608,7 +608,7 @@ const fmtVote=v=>Number.isFinite(v)?v.toLocaleString('zh-CN'):'—',fmtShare=v=>
 const recordKey=r=>[r.office,r.routeYear||r.year,r.contestId||r.district,r.ballot,r.county,r.number,r.name,r.listCandidate?'list':''].join('|');
 function openImport(mode){
  importRun++;importMode=mode;importPanel.hidden=false;importForm.replaceChildren();importResults.replaceChildren();importStatus.textContent='';
- const heading=element('div','compare-import-heading');heading.append(node('h3',mode==='candidate'?'按候选人导入历届参选记录':'按地区导入历届选举'),closeImport);importForm.append(heading);
+ const heading=element('div','compare-import-heading');heading.append(node('h3',mode==='candidate'?'按候选人导入参选记录':'按地区导入历届选举'),closeImport);importForm.append(heading);
  const fields=element('div','compare-import-fields');importForm.append(fields);
  const r=initialRoute();let names,office,county,town,kind,year,district;
  if(mode==='candidate'){
@@ -723,9 +723,13 @@ function appendImportedTable(){
 }
 
 function showMulti(){independent=true;legacyHost.hidden=true;multi.hidden=false;multiTab.setAttribute('aria-pressed','true');legacyTab.setAttribute('aria-pressed','false');token++;if(!cards.length){const r=initialRoute(),ys=years(r.office),previous=ys.filter(y=>y<r.year).at(-1)||r.year;addCard({...r,year:previous,yearLabel:undefined,focus:'',townFocus:'',candidate:''});addCard(r)}startSync()}
-function showLegacy(){if(timer!==null){root.clearInterval(timer);timer=null}independent=false;multi.hidden=true;legacyHost.hidden=false;multiTab.setAttribute('aria-pressed','false');legacyTab.setAttribute('aria-pressed','true');oldOpen()}
-open.onclick=()=>{dialog.showModal();root.dispatchEvent(new Event('observationdialogchange'));showMulti()};
-dialog.addEventListener('close',()=>{if(timer!==null){root.clearInterval(timer);timer=null}});
+function showLegacy(){if(timer!==null){root.clearInterval(timer);timer=null}independent=false;multi.hidden=true;legacyHost.hidden=false;multiTab.setAttribute('aria-pressed','false');legacyTab.setAttribute('aria-pressed','true');openLegacy()}
+let initializedCompare=false;
+root.HistoryComparePage={setActive(active){
+ if(!active){if(timer!==null){root.clearInterval(timer);timer=null}return}
+ if(!initializedCompare){initializedCompare=true;showMulti();return}
+ if(independent){for(const c of cards)syncCard(c);renderSummary();startSync()}
+}};
 function prefixSvgIds(graph,prefix){
  const ids=new Map();for(const e of [graph,...graph.querySelectorAll('[id]')])if(e.id){ids.set(e.id,prefix+e.id);e.id=prefix+e.id}
  for(const e of [graph,...graph.querySelectorAll('*')])for(const a of [...e.attributes]){let value=a.value;value=value.replace(/url\(#([^)]*)\)/g,(m,id)=>ids.has(id)?'url(#'+ids.get(id)+')':m);if((a.localName==='href'||a.name==='href')&&value.startsWith('#')&&ids.has(value.slice(1)))value='#'+ids.get(value.slice(1));if(value!==a.value)e.setAttributeNS(a.namespaceURI,a.name,value)}
