@@ -1,0 +1,432 @@
+{
+  "baselineMain": "e5075ea29c4636b4f74dba2bddf9b41c517a038c",
+  "sourceResearchPR": 700,
+  "scopeResearchPR": 873,
+  "countyCode": "10009",
+  "date": "2026-11-28",
+  "status": "candidate_not_production",
+  "publishedBaselineSha256": {
+    "plains": "6c06de84723b2dfdbe0f5cf96d6bb34008d7877783da71102759ce5091961617",
+    "mountain": "5ab47a149f6decce821b3f51e5b78c321ade79006cb49add9f72550bb80143a7"
+  },
+  "source": {
+    "pdf": "https://web.cec.gov.tw/api/file/38395c23-7329-43d1-a4ea-2d9740370e8d.pdf",
+    "sha256": "2c8424c927872bcdcd7148b99321f9e6c46781652575c2a03ae254ed74c56a2f",
+    "table": "縣表3-2"
+  },
+  "counts": {
+    "plains": {
+      "stations": 638,
+      "candidateCells": 1914,
+      "statisticsFields": 2552,
+      "zeroElectorate": 351,
+      "multiVillageStationRows": 52
+    },
+    "mountain": {
+      "stations": 638,
+      "candidateCells": 2552,
+      "statisticsFields": 2552,
+      "zeroElectorate": 383,
+      "multiVillageStationRows": 45
+    }
+  },
+  "topLevelControls": {
+    "plains": {
+      "registered_voters": 1266,
+      "ballots_cast": 705,
+      "valid_votes": 679,
+      "invalid_votes": 26
+    },
+    "mountain": {
+      "registered_voters": 1183,
+      "ballots_cast": 728,
+      "valid_votes": 703,
+      "invalid_votes": 25
+    }
+  },
+  "pendingRollupsCompared": 12,
+  "distinctControlStationBallots": 54,
+  "crosscheck": [
+    {
+      "group": [
+        "final-counties.ndjson",
+        2
+      ],
+      "ballot": "plains",
+      "contestId": "council:10009:07",
+      "originalMembers": [
+        "甘厝村",
+        "莿桐村"
+      ],
+      "originalStations": [
+        "0420",
+        "0421",
+        "0422",
+        "0423",
+        "0424",
+        "0425"
+      ],
+      "stats": {
+        "registered_voters": 11,
+        "ballots_cast": 7,
+        "valid_votes": 6,
+        "invalid_votes": 1
+      },
+      "votes": {
+        "council:10009:07:001": 1,
+        "council:10009:07:002": 3,
+        "council:10009:07:003": 2
+      },
+      "mayAllocate": false
+    },
+    {
+      "group": [
+        "final-counties.ndjson",
+        3
+      ],
+      "ballot": "plains",
+      "contestId": "council:10009:07",
+      "originalMembers": [
+        "坪頂村",
+        "林北村"
+      ],
+      "originalStations": [
+        "0453",
+        "0454",
+        "0455"
+      ],
+      "stats": {
+        "registered_voters": 5,
+        "ballots_cast": 2,
+        "valid_votes": 2,
+        "invalid_votes": 0
+      },
+      "votes": {
+        "council:10009:07:001": 1,
+        "council:10009:07:002": 0,
+        "council:10009:07:003": 1
+      },
+      "mayAllocate": false
+    },
+    {
+      "group": [
+        "final-counties.ndjson",
+        4
+      ],
+      "ballot": "plains",
+      "contestId": "council:10009:07",
+      "originalMembers": [
+        "下崙村",
+        "崙東村"
+      ],
+      "originalStations": [
+        "0241",
+        "0242",
+        "0245"
+      ],
+      "stats": {
+        "registered_voters": 5,
+        "ballots_cast": 1,
+        "valid_votes": 1,
+        "invalid_votes": 0
+      },
+      "votes": {
+        "council:10009:07:001": 1,
+        "council:10009:07:002": 0,
+        "council:10009:07:003": 0
+      },
+      "mayAllocate": false
+    },
+    {
+      "group": [
+        "final-counties.ndjson",
+        5
+      ],
+      "ballot": "mountain",
+      "contestId": "council:10009:08",
+      "originalMembers": [
+        "文化里",
+        "鎮東里"
+      ],
+      "originalStations": [
+        "0473",
+        "0474",
+        "0475",
+        "0476"
+      ],
+      "stats": {
+        "registered_voters": 10,
+        "ballots_cast": 7,
+        "valid_votes": 7,
+        "invalid_votes": 0
+      },
+      "votes": {
+        "council:10009:08:001": 3,
+        "council:10009:08:002": 4,
+        "council:10009:08:003": 0,
+        "council:10009:08:004": 0
+      },
+      "mayAllocate": false
+    },
+    {
+      "group": [
+        "final-counties.ndjson",
+        6
+      ],
+      "ballot": "mountain",
+      "contestId": "council:10009:08",
+      "originalMembers": [
+        "社口里",
+        "鎮南里"
+      ],
+      "originalStations": [
+        "0503",
+        "0504",
+        "0505",
+        "0506",
+        "0507"
+      ],
+      "stats": {
+        "registered_voters": 11,
+        "ballots_cast": 4,
+        "valid_votes": 4,
+        "invalid_votes": 0
+      },
+      "votes": {
+        "council:10009:08:001": 1,
+        "council:10009:08:002": 1,
+        "council:10009:08:003": 2,
+        "council:10009:08:004": 0
+      },
+      "mayAllocate": false
+    },
+    {
+      "group": [
+        "final-counties.ndjson",
+        7
+      ],
+      "ballot": "mountain",
+      "contestId": "council:10009:08",
+      "originalMembers": [
+        "崙峯里",
+        "龍潭里"
+      ],
+      "originalStations": [
+        "0508",
+        "0509",
+        "0511",
+        "0512"
+      ],
+      "stats": {
+        "registered_voters": 8,
+        "ballots_cast": 4,
+        "valid_votes": 4,
+        "invalid_votes": 0
+      },
+      "votes": {
+        "council:10009:08:001": 1,
+        "council:10009:08:002": 1,
+        "council:10009:08:003": 2,
+        "council:10009:08:004": 0
+      },
+      "mayAllocate": false
+    },
+    {
+      "group": [
+        "final-counties.ndjson",
+        8
+      ],
+      "ballot": "mountain",
+      "contestId": "council:10009:08",
+      "originalMembers": [
+        "榴中里",
+        "榴北里"
+      ],
+      "originalStations": [
+        "0530",
+        "0531",
+        "0532",
+        "0533",
+        "0534"
+      ],
+      "stats": {
+        "registered_voters": 13,
+        "ballots_cast": 5,
+        "valid_votes": 4,
+        "invalid_votes": 1
+      },
+      "votes": {
+        "council:10009:08:001": 0,
+        "council:10009:08:002": 0,
+        "council:10009:08:003": 3,
+        "council:10009:08:004": 1
+      },
+      "mayAllocate": false
+    },
+    {
+      "group": [
+        "final-counties.ndjson",
+        9
+      ],
+      "ballot": "mountain",
+      "contestId": "council:10009:08",
+      "originalMembers": [
+        "廉使里",
+        "興中里"
+      ],
+      "originalStations": [
+        "0160",
+        "0161",
+        "0162",
+        "0163",
+        "0164",
+        "0165"
+      ],
+      "stats": {
+        "registered_voters": 5,
+        "ballots_cast": 4,
+        "valid_votes": 4,
+        "invalid_votes": 0
+      },
+      "votes": {
+        "council:10009:08:001": 2,
+        "council:10009:08:002": 2,
+        "council:10009:08:003": 0,
+        "council:10009:08:004": 0
+      },
+      "mayAllocate": false
+    },
+    {
+      "group": [
+        "final-counties.ndjson",
+        10
+      ],
+      "ballot": "mountain",
+      "contestId": "council:10009:08",
+      "originalMembers": [
+        "新街里",
+        "樹腳里",
+        "草湖里"
+      ],
+      "originalStations": [
+        "0309",
+        "0310",
+        "0311",
+        "0312",
+        "0313",
+        "0314",
+        "0320",
+        "0321",
+        "0327",
+        "0328",
+        "0329"
+      ],
+      "stats": {
+        "registered_voters": 18,
+        "ballots_cast": 11,
+        "valid_votes": 11,
+        "invalid_votes": 0
+      },
+      "votes": {
+        "council:10009:08:001": 2,
+        "council:10009:08:002": 1,
+        "council:10009:08:003": 7,
+        "council:10009:08:004": 1
+      },
+      "mayAllocate": false
+    },
+    {
+      "group": [
+        "final-counties.ndjson",
+        11
+      ],
+      "ballot": "mountain",
+      "contestId": "council:10009:08",
+      "originalMembers": [
+        "林中村",
+        "林南村"
+      ],
+      "originalStations": [
+        "0448",
+        "0449",
+        "0450",
+        "0451",
+        "0452"
+      ],
+      "stats": {
+        "registered_voters": 8,
+        "ballots_cast": 4,
+        "valid_votes": 4,
+        "invalid_votes": 0
+      },
+      "votes": {
+        "council:10009:08:001": 2,
+        "council:10009:08:002": 2,
+        "council:10009:08:003": 0,
+        "council:10009:08:004": 0
+      },
+      "mayAllocate": false
+    },
+    {
+      "group": [
+        "scoped-variants.ndjson",
+        1
+      ],
+      "ballot": "plains",
+      "contestId": "council:10009:07",
+      "originalMembers": [
+        "七座里、公舘里"
+      ],
+      "originalStations": [
+        "0412"
+      ],
+      "stats": {
+        "registered_voters": 2,
+        "ballots_cast": 1,
+        "valid_votes": 1,
+        "invalid_votes": 0
+      },
+      "votes": {
+        "council:10009:07:001": 1,
+        "council:10009:07:002": 0,
+        "council:10009:07:003": 0
+      },
+      "mayAllocate": false
+    },
+    {
+      "group": [
+        "scoped-variants.ndjson",
+        2
+      ],
+      "ballot": "mountain",
+      "contestId": "council:10009:08",
+      "originalMembers": [
+        "鹿北村、瓦磘村"
+      ],
+      "originalStations": [
+        "0226"
+      ],
+      "stats": {
+        "registered_voters": 5,
+        "ballots_cast": 4,
+        "valid_votes": 4,
+        "invalid_votes": 0
+      },
+      "votes": {
+        "council:10009:08:001": 0,
+        "council:10009:08:002": 3,
+        "council:10009:08:003": 1,
+        "council:10009:08:004": 0
+      },
+      "mayAllocate": false
+    }
+  ],
+  "newVillageVoteCells": 0,
+  "newVillageMappings": 0,
+  "newExactBoundaries": 0,
+  "pending": [
+    "Other counties, vote types and task scopes are not included",
+    "No legal village assignment inferred; 97 multi-village station rows kept as printed.",
+    "Same authority PDF vs XLS; not independent three-source election data."
+  ]
+}
