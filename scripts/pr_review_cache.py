@@ -97,7 +97,7 @@ def build_plan(snapshot, receipts, current_main, get_blob):
     if not isinstance(missing,list) or any(not positive_int(n) for n in missing):
         raise ValueError('invalid missing list')
     blob=functools.lru_cache(maxsize=None)(get_blob)
-    reuse, needs, closure, details=[],[],[],[]
+    reuse, partial, needs, closure, details=[],[],[],[],[]
     for p in sorted(rows,key=lambda x:x['number']):
         n=p['number']
         r=review.get(n)
@@ -105,6 +105,11 @@ def build_plan(snapshot, receipts, current_main, get_blob):
         if reason:
             needs.append(n)
             details.append({'number':n,'reason':reason})
+            continue
+        if r['remaining']:
+            partial.append(n)
+            needs.append(n)
+            details.append({'number':n,'reason':'partial_scope_remaining','remaining':r['remaining'],'reusableTaskKeys':r['taskKeys']})
             continue
         reuse.append(n)
         rel=r.get('release')
@@ -116,7 +121,7 @@ def build_plan(snapshot, receipts, current_main, get_blob):
                 and positive_int(rel.get('verifyLiveRun'))):
             closure.append(n)
     return dict(schemaVersion=1, baselineMain=current_main,
-                reuseReview=reuse, needsReview=needs, closurePreflight=closure,
+                reuseReview=reuse, reusePartialReview=partial, needsReview=needs, closurePreflight=closure,
                 missingFromScan=sorted(set(missing)), orphanReceipts=sorted(set(review)-ids),
                 reasons=details, safeForMutation=False,
                 limitations=['Dependency completeness requires independent main-chat approval.',
