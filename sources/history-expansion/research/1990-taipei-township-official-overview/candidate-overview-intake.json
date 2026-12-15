@@ -1,0 +1,731 @@
+{
+  "schemaVersion": 1,
+  "baseSha": "147b9a75922138f9891cc6a733819fcd0ddc7886",
+  "targetFile": "sources/history-expansion/township-taipei-1990-official.json",
+  "targetSHA256": "68f6504e4c2295ddec9c0154d35ea567f871ec1cec92d4590016d61ca79a3162",
+  "tasks": [
+    "719d920e5bbda1c5c716975d"
+  ],
+  "contestDate": "1990-01-20",
+  "county": "臺北縣",
+  "office": "township",
+  "nature": "regular",
+  "inputKind": "guarded-research-candidate-not-production-patch",
+  "rows": [
+    {
+      "town": "總計",
+      "level": "county-aggregate",
+      "targetPointer": "/county_partial_statistics",
+      "expected": {
+        "ballots_cast": {
+          "state": "null",
+          "value": null
+        },
+        "valid_votes": {
+          "state": "null",
+          "value": null
+        },
+        "invalid_votes": {
+          "state": "null",
+          "value": null
+        }
+      },
+      "proposedCore": {
+        "ballots_cast": 1146382,
+        "valid_votes": 1100600,
+        "invalid_votes": 45782
+      },
+      "issuedNotCastAsPrinted": 41,
+      "printedTurnoutPct": "65.40",
+      "recomputedTurnoutPct": "65.40",
+      "rawPage": 1,
+      "printedPage": 383,
+      "evidenceId": "official-overview-p1",
+      "taskId": "719d920e5bbda1c5c716975d"
+    },
+    {
+      "town": "板橋市",
+      "level": "township-contest",
+      "targetPointer": "/towns/0/statistics",
+      "expected": {
+        "statistics": {
+          "state": "absent"
+        }
+      },
+      "proposedCore": {
+        "registered_voters": 301484,
+        "ballots_cast": 204148,
+        "valid_votes": 198830,
+        "invalid_votes": 5318
+      },
+      "issuedNotCastAsPrinted": 6,
+      "printedTurnoutPct": "67.71",
+      "recomputedTurnoutPct": "67.71",
+      "rawPage": 1,
+      "printedPage": 383,
+      "evidenceId": "official-overview-p1",
+      "taskId": "719d920e5bbda1c5c716975d"
+    },
+    {
+      "town": "三重市",
+      "level": "township-contest",
+      "targetPointer": "/towns/1/statistics",
+      "expected": {
+        "statistics": {
+          "state": "absent"
+        }
+      },
+      "proposedCore": {
+        "registered_voters": 218825,
+        "ballots_cast": 141872,
+        "valid_votes": 137766,
+        "invalid_votes": 4106
+      },
+      "issuedNotCastAsPrinted": 5,
+      "printedTurnoutPct": "64.83",
+      "recomputedTurnoutPct": "64.83",
+      "rawPage": 1,
+      "printedPage": 383,
+      "evidenceId": "official-overview-p1",
+      "taskId": "719d920e5bbda1c5c716975d"
+    },
+    {
+      "town": "中和市",
+      "level": "township-contest",
+      "targetPointer": "/towns/2/statistics",
+      "expected": {
+        "statistics": {
+          "state": "absent"
+        }
+      },
+      "proposedCore": {
+        "registered_voters": 222139,
+        "ballots_cast": 129516,
+        "valid_votes": 113598,
+        "invalid_votes": 15918
+      },
+      "issuedNotCastAsPrinted": 5,
+      "printedTurnoutPct": "58.26",
+      "recomputedTurnoutPct": "58.30",
+      "rawPage": 1,
+      "printedPage": 383,
+      "evidenceId": "official-overview-p1",
+      "taskId": "719d920e5bbda1c5c716975d"
+    },
+    {
+      "town": "永和市",
+      "level": "township-contest",
+      "targetPointer": "/towns/3/statistics",
+      "expected": {
+        "statistics": {
+          "state": "absent"
+        }
+      },
+      "proposedCore": {
+        "registered_voters": 152039,
+        "ballots_cast": 81451,
+        "valid_votes": 78393,
+        "invalid_votes": 3058
+      },
+      "issuedNotCastAsPrinted": 1,
+      "printedTurnoutPct": "53.57",
+      "recomputedTurnoutPct": "53.57",
+      "rawPage": 1,
+      "printedPage": 383,
+      "evidenceId": "official-overview-p1",
+      "taskId": "719d920e5bbda1c5c716975d"
+    },
+    {
+      "town": "新莊市",
+      "level": "township-contest",
+      "targetPointer": "/towns/4/statistics",
+      "expected": {
+        "statistics": {
+          "state": "absent"
+        }
+      },
+      "proposedCore": {
+        "registered_voters": 152798,
+        "ballots_cast": 104565,
+        "valid_votes": 101241,
+        "invalid_votes": 3324
+      },
+      "issuedNotCastAsPrinted": 0,
+      "printedTurnoutPct": "68.43",
+      "recomputedTurnoutPct": "68.43",
+      "rawPage": 1,
+      "printedPage": 383,
+      "evidenceId": "official-overview-p1",
+      "taskId": "719d920e5bbda1c5c716975d"
+    },
+    {
+      "town": "新店市",
+      "level": "township-contest",
+      "targetPointer": "/towns/5/statistics",
+      "expected": {
+        "statistics": {
+          "state": "absent"
+        }
+      },
+      "proposedCore": {
+        "registered_voters": 143804,
+        "ballots_cast": 79292,
+        "valid_votes": 77224,
+        "invalid_votes": 2068
+      },
+      "issuedNotCastAsPrinted": 4,
+      "printedTurnoutPct": "55.14",
+      "recomputedTurnoutPct": "55.14",
+      "rawPage": 1,
+      "printedPage": 383,
+      "evidenceId": "official-overview-p1",
+      "taskId": "719d920e5bbda1c5c716975d"
+    },
+    {
+      "town": "樹林鎮",
+      "level": "township-contest",
+      "targetPointer": "/towns/6/statistics",
+      "expected": {
+        "statistics": {
+          "state": "absent"
+        }
+      },
+      "proposedCore": {
+        "registered_voters": 60042,
+        "ballots_cast": 36926,
+        "valid_votes": 35164,
+        "invalid_votes": 1762
+      },
+      "issuedNotCastAsPrinted": 3,
+      "printedTurnoutPct": "61.50",
+      "recomputedTurnoutPct": "61.50",
+      "rawPage": 1,
+      "printedPage": 383,
+      "evidenceId": "official-overview-p1",
+      "taskId": "719d920e5bbda1c5c716975d"
+    },
+    {
+      "town": "鶯歌鎮",
+      "level": "township-contest",
+      "targetPointer": "/towns/7/statistics",
+      "expected": {
+        "statistics": {
+          "state": "absent"
+        }
+      },
+      "proposedCore": {
+        "registered_voters": 36719,
+        "ballots_cast": 27409,
+        "valid_votes": 26738,
+        "invalid_votes": 671
+      },
+      "issuedNotCastAsPrinted": 5,
+      "printedTurnoutPct": "74.65",
+      "recomputedTurnoutPct": "74.65",
+      "rawPage": 1,
+      "printedPage": 383,
+      "evidenceId": "official-overview-p1",
+      "taskId": "719d920e5bbda1c5c716975d"
+    },
+    {
+      "town": "三峽鎮",
+      "level": "township-contest",
+      "targetPointer": "/towns/8/statistics",
+      "expected": {
+        "statistics": {
+          "state": "absent"
+        }
+      },
+      "proposedCore": {
+        "registered_voters": 35889,
+        "ballots_cast": 25602,
+        "valid_votes": 24755,
+        "invalid_votes": 847
+      },
+      "issuedNotCastAsPrinted": 0,
+      "printedTurnoutPct": "71.34",
+      "recomputedTurnoutPct": "71.34",
+      "rawPage": 1,
+      "printedPage": 383,
+      "evidenceId": "official-overview-p1",
+      "taskId": "719d920e5bbda1c5c716975d"
+    },
+    {
+      "town": "淡水鎮",
+      "level": "township-contest",
+      "targetPointer": "/towns/9/statistics",
+      "expected": {
+        "statistics": {
+          "state": "absent"
+        }
+      },
+      "proposedCore": {
+        "registered_voters": 49486,
+        "ballots_cast": 36791,
+        "valid_votes": 35843,
+        "invalid_votes": 948
+      },
+      "issuedNotCastAsPrinted": 0,
+      "printedTurnoutPct": "74.35",
+      "recomputedTurnoutPct": "74.35",
+      "rawPage": 1,
+      "printedPage": 383,
+      "evidenceId": "official-overview-p1",
+      "taskId": "719d920e5bbda1c5c716975d"
+    },
+    {
+      "town": "汐止鎮",
+      "level": "township-contest",
+      "targetPointer": "/towns/10/statistics",
+      "expected": {
+        "statistics": {
+          "state": "absent"
+        }
+      },
+      "proposedCore": {
+        "registered_voters": 54388,
+        "ballots_cast": 36343,
+        "valid_votes": 35471,
+        "invalid_votes": 872
+      },
+      "issuedNotCastAsPrinted": 1,
+      "printedTurnoutPct": "66.82",
+      "recomputedTurnoutPct": "66.82",
+      "rawPage": 1,
+      "printedPage": 383,
+      "evidenceId": "official-overview-p1",
+      "taskId": "719d920e5bbda1c5c716975d"
+    },
+    {
+      "town": "瑞芳鎮",
+      "level": "township-contest",
+      "targetPointer": "/towns/11/statistics",
+      "expected": {
+        "statistics": {
+          "state": "absent"
+        }
+      },
+      "proposedCore": {
+        "registered_voters": 35615,
+        "ballots_cast": 23933,
+        "valid_votes": 23456,
+        "invalid_votes": 477
+      },
+      "issuedNotCastAsPrinted": 2,
+      "printedTurnoutPct": "67.20",
+      "recomputedTurnoutPct": "67.20",
+      "rawPage": 2,
+      "printedPage": 384,
+      "evidenceId": "official-overview-p2",
+      "taskId": "719d920e5bbda1c5c716975d"
+    },
+    {
+      "town": "土城鄉",
+      "level": "township-contest",
+      "targetPointer": "/towns/12/statistics",
+      "expected": {
+        "statistics": {
+          "state": "absent"
+        }
+      },
+      "proposedCore": {
+        "registered_voters": 73028,
+        "ballots_cast": 49049,
+        "valid_votes": 47735,
+        "invalid_votes": 1314
+      },
+      "issuedNotCastAsPrinted": 7,
+      "printedTurnoutPct": "67.16",
+      "recomputedTurnoutPct": "67.16",
+      "rawPage": 2,
+      "printedPage": 384,
+      "evidenceId": "official-overview-p2",
+      "taskId": "719d920e5bbda1c5c716975d"
+    },
+    {
+      "town": "蘆洲鄉",
+      "level": "township-contest",
+      "targetPointer": "/towns/13/statistics",
+      "expected": {
+        "statistics": {
+          "state": "absent"
+        }
+      },
+      "proposedCore": {
+        "registered_voters": 52642,
+        "ballots_cast": 40561,
+        "valid_votes": 38823,
+        "invalid_votes": 1738
+      },
+      "issuedNotCastAsPrinted": 0,
+      "printedTurnoutPct": "77.05",
+      "recomputedTurnoutPct": "77.05",
+      "rawPage": 2,
+      "printedPage": 384,
+      "evidenceId": "official-overview-p2",
+      "taskId": "719d920e5bbda1c5c716975d"
+    },
+    {
+      "town": "五股鄉",
+      "level": "township-contest",
+      "targetPointer": "/towns/14/statistics",
+      "expected": {
+        "statistics": {
+          "state": "absent"
+        }
+      },
+      "proposedCore": {
+        "registered_voters": 25992,
+        "ballots_cast": 20623,
+        "valid_votes": 19999,
+        "invalid_votes": 624
+      },
+      "issuedNotCastAsPrinted": 0,
+      "printedTurnoutPct": "79.34",
+      "recomputedTurnoutPct": "79.34",
+      "rawPage": 2,
+      "printedPage": 384,
+      "evidenceId": "official-overview-p2",
+      "taskId": "719d920e5bbda1c5c716975d"
+    },
+    {
+      "town": "泰山鄉",
+      "level": "township-contest",
+      "targetPointer": "/towns/15/statistics",
+      "expected": {
+        "statistics": {
+          "state": "absent"
+        }
+      },
+      "proposedCore": {
+        "registered_voters": 27935,
+        "ballots_cast": 21468,
+        "valid_votes": 20780,
+        "invalid_votes": 688
+      },
+      "issuedNotCastAsPrinted": 0,
+      "printedTurnoutPct": "76.85",
+      "recomputedTurnoutPct": "76.85",
+      "rawPage": 2,
+      "printedPage": 384,
+      "evidenceId": "official-overview-p2",
+      "taskId": "719d920e5bbda1c5c716975d"
+    },
+    {
+      "town": "林口鄉",
+      "level": "township-contest",
+      "targetPointer": "/towns/16/statistics",
+      "expected": {
+        "statistics": {
+          "state": "absent"
+        }
+      },
+      "proposedCore": {
+        "registered_voters": 18105,
+        "ballots_cast": 16165,
+        "valid_votes": 15744,
+        "invalid_votes": 421
+      },
+      "issuedNotCastAsPrinted": 0,
+      "printedTurnoutPct": "89.28",
+      "recomputedTurnoutPct": "89.28",
+      "rawPage": 2,
+      "printedPage": 384,
+      "evidenceId": "official-overview-p2",
+      "taskId": "719d920e5bbda1c5c716975d"
+    },
+    {
+      "town": "深坑鄉",
+      "level": "township-contest",
+      "targetPointer": "/towns/17/statistics",
+      "expected": {
+        "statistics": {
+          "state": "absent"
+        }
+      },
+      "proposedCore": {
+        "registered_voters": 7736,
+        "ballots_cast": 6217,
+        "valid_votes": 6049,
+        "invalid_votes": 168
+      },
+      "issuedNotCastAsPrinted": 0,
+      "printedTurnoutPct": "80.36",
+      "recomputedTurnoutPct": "80.36",
+      "rawPage": 2,
+      "printedPage": 384,
+      "evidenceId": "official-overview-p2",
+      "taskId": "719d920e5bbda1c5c716975d"
+    },
+    {
+      "town": "石碇鄉",
+      "level": "township-contest",
+      "targetPointer": "/towns/18/statistics",
+      "expected": {
+        "statistics": {
+          "state": "absent"
+        }
+      },
+      "proposedCore": {
+        "registered_voters": 4933,
+        "ballots_cast": 4015,
+        "valid_votes": 3936,
+        "invalid_votes": 79
+      },
+      "issuedNotCastAsPrinted": 0,
+      "printedTurnoutPct": "81.39",
+      "recomputedTurnoutPct": "81.39",
+      "rawPage": 2,
+      "printedPage": 384,
+      "evidenceId": "official-overview-p2",
+      "taskId": "719d920e5bbda1c5c716975d"
+    },
+    {
+      "town": "坪林鄉",
+      "level": "township-contest",
+      "targetPointer": "/towns/19/statistics",
+      "expected": {
+        "statistics": {
+          "state": "absent"
+        }
+      },
+      "proposedCore": {
+        "registered_voters": 3682,
+        "ballots_cast": 3356,
+        "valid_votes": 3301,
+        "invalid_votes": 55
+      },
+      "issuedNotCastAsPrinted": 0,
+      "printedTurnoutPct": "91.15",
+      "recomputedTurnoutPct": "91.15",
+      "rawPage": 2,
+      "printedPage": 384,
+      "evidenceId": "official-overview-p2",
+      "taskId": "719d920e5bbda1c5c716975d"
+    },
+    {
+      "town": "三芝鄉",
+      "level": "township-contest",
+      "targetPointer": "/towns/20/statistics",
+      "expected": {
+        "statistics": {
+          "state": "absent"
+        }
+      },
+      "proposedCore": {
+        "registered_voters": 10404,
+        "ballots_cast": 7923,
+        "valid_votes": 7745,
+        "invalid_votes": 178
+      },
+      "issuedNotCastAsPrinted": 1,
+      "printedTurnoutPct": "76.15",
+      "recomputedTurnoutPct": "76.15",
+      "rawPage": 2,
+      "printedPage": 384,
+      "evidenceId": "official-overview-p2",
+      "taskId": "719d920e5bbda1c5c716975d"
+    },
+    {
+      "town": "石門鄉",
+      "level": "township-contest",
+      "targetPointer": "/towns/21/statistics",
+      "expected": {
+        "statistics": {
+          "state": "absent"
+        }
+      },
+      "proposedCore": {
+        "registered_voters": 6171,
+        "ballots_cast": 5416,
+        "valid_votes": 5337,
+        "invalid_votes": 79
+      },
+      "issuedNotCastAsPrinted": 0,
+      "printedTurnoutPct": "87.77",
+      "recomputedTurnoutPct": "87.77",
+      "rawPage": 2,
+      "printedPage": 384,
+      "evidenceId": "official-overview-p2",
+      "taskId": "719d920e5bbda1c5c716975d"
+    },
+    {
+      "town": "八里鄉",
+      "level": "township-contest",
+      "targetPointer": "/towns/22/statistics",
+      "expected": {
+        "statistics": {
+          "state": "absent"
+        }
+      },
+      "proposedCore": {
+        "registered_voters": 10100,
+        "ballots_cast": 8794,
+        "valid_votes": 8596,
+        "invalid_votes": 198
+      },
+      "issuedNotCastAsPrinted": 0,
+      "printedTurnoutPct": "87.07",
+      "recomputedTurnoutPct": "87.07",
+      "rawPage": 2,
+      "printedPage": 384,
+      "evidenceId": "official-overview-p2",
+      "taskId": "719d920e5bbda1c5c716975d"
+    },
+    {
+      "town": "平溪鄉",
+      "level": "township-contest",
+      "targetPointer": "/towns/23/statistics",
+      "expected": {
+        "statistics": {
+          "state": "absent"
+        }
+      },
+      "proposedCore": {
+        "registered_voters": 5328,
+        "ballots_cast": 4390,
+        "valid_votes": 4306,
+        "invalid_votes": 84
+      },
+      "issuedNotCastAsPrinted": 0,
+      "printedTurnoutPct": "82.39",
+      "recomputedTurnoutPct": "82.39",
+      "rawPage": 2,
+      "printedPage": 384,
+      "evidenceId": "official-overview-p2",
+      "taskId": "719d920e5bbda1c5c716975d"
+    },
+    {
+      "town": "雙溪鄉",
+      "level": "township-contest",
+      "targetPointer": "/towns/24/statistics",
+      "expected": {
+        "statistics": {
+          "state": "absent"
+        }
+      },
+      "proposedCore": {
+        "registered_voters": 8520,
+        "ballots_cast": 4560,
+        "valid_votes": 4235,
+        "invalid_votes": 325
+      },
+      "issuedNotCastAsPrinted": 0,
+      "printedTurnoutPct": "53.52",
+      "recomputedTurnoutPct": "53.52",
+      "rawPage": 2,
+      "printedPage": 384,
+      "evidenceId": "official-overview-p2",
+      "taskId": "719d920e5bbda1c5c716975d"
+    },
+    {
+      "town": "貢寮鄉",
+      "level": "township-contest",
+      "targetPointer": "/towns/25/statistics",
+      "expected": {
+        "statistics": {
+          "state": "absent"
+        }
+      },
+      "proposedCore": {
+        "registered_voters": 9504,
+        "ballots_cast": 6542,
+        "valid_votes": 6409,
+        "invalid_votes": 133
+      },
+      "issuedNotCastAsPrinted": 0,
+      "printedTurnoutPct": "68.83",
+      "recomputedTurnoutPct": "68.83",
+      "rawPage": 2,
+      "printedPage": 384,
+      "evidenceId": "official-overview-p2",
+      "taskId": "719d920e5bbda1c5c716975d"
+    },
+    {
+      "town": "金山鄉",
+      "level": "township-contest",
+      "targetPointer": "/towns/26/statistics",
+      "expected": {
+        "statistics": {
+          "state": "absent"
+        }
+      },
+      "proposedCore": {
+        "registered_voters": 11653,
+        "ballots_cast": 8571,
+        "valid_votes": 8450,
+        "invalid_votes": 121
+      },
+      "issuedNotCastAsPrinted": 0,
+      "printedTurnoutPct": "73.55",
+      "recomputedTurnoutPct": "73.55",
+      "rawPage": 2,
+      "printedPage": 384,
+      "evidenceId": "official-overview-p2",
+      "taskId": "719d920e5bbda1c5c716975d"
+    },
+    {
+      "town": "萬里鄉",
+      "level": "township-contest",
+      "targetPointer": "/towns/27/statistics",
+      "expected": {
+        "statistics": {
+          "state": "absent"
+        }
+      },
+      "proposedCore": {
+        "registered_voters": 11700,
+        "ballots_cast": 9330,
+        "valid_votes": 9144,
+        "invalid_votes": 186
+      },
+      "issuedNotCastAsPrinted": 1,
+      "printedTurnoutPct": "79.74",
+      "recomputedTurnoutPct": "79.74",
+      "rawPage": 2,
+      "printedPage": 384,
+      "evidenceId": "official-overview-p2",
+      "taskId": "719d920e5bbda1c5c716975d"
+    },
+    {
+      "town": "烏來鄉",
+      "level": "township-contest",
+      "targetPointer": "/towns/28/statistics",
+      "expected": {
+        "statistics": {
+          "state": "absent"
+        }
+      },
+      "proposedCore": {
+        "registered_voters": 2106,
+        "ballots_cast": 1554,
+        "valid_votes": 1532,
+        "invalid_votes": 22
+      },
+      "issuedNotCastAsPrinted": 0,
+      "printedTurnoutPct": "73.79",
+      "recomputedTurnoutPct": "73.79",
+      "rawPage": 2,
+      "printedPage": 384,
+      "evidenceId": "official-overview-p2",
+      "taskId": "719d920e5bbda1c5c716975d"
+    }
+  ],
+  "counts": {
+    "townshipRows": 29,
+    "newCoreTownshipFields": 116,
+    "newCoreCountyFields": 3,
+    "existingCountyElectorateControl": 1,
+    "existingCandidateVoteControls": 78,
+    "optionalTownIssuedNotCast": 29,
+    "explicitZeroOptionalTown": 17,
+    "countyIssuedNotCastControl": 41
+  },
+  "turnoutDiscrepancy": [
+    [
+      "中和市",
+      "58.26",
+      "58.30"
+    ]
+  ]
+}
