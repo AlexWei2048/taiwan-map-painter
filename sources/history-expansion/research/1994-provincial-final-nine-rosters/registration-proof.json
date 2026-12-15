@@ -1,0 +1,14 @@
+{
+  "sourceUrl": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/08%E7%9C%81%E8%AD%B0%E5%93%A1/083%E5%B9%B4/07%E8%87%BA%E5%8C%97%E7%B8%A3%E7%9C%81%E8%AD%B0%E5%93%A1.pdf",
+  "fullSourceSha256": "6686234c1b3eca889088704ae83728392156692ca0ba914bb14bb0ad39ff6801",
+  "fullSourceBytes": 32390183,
+  "pdfPage": 1,
+  "locator": "当届登记公报物理第1页，第6号周錫瑋、第13号林錫耀。提取仅含号次和姓名两格。",
+  "excerptPath": "raw/taipei-registration-name-excerpt.png",
+  "excerptSha256": "8240cd69ace45723b8dde9305b516d8cd8d09b5c2cfd469347be93c40acc95b0",
+  "derivative": true,
+  "fullOriginalLinkedNotInPack": true,
+  "render": "pdftoppm -f 1 -l 1 -scale-to 4200 -png <verified-pdf> output; crop 215x75+2065+127/552+127 and 215x53+2065+414/552+414; montage two by two",
+  "taiwanvotesSameRegistrationFields": "unchecked",
+  "nccuSameRegistrationFields": "unchecked"
+}

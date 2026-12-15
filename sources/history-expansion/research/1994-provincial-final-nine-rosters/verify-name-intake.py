@@ -8,7 +8,7 @@ src=read(here/'sources.json')['comparisonSources']['taipeiElected']
 assert hashlib.sha256((here/'taipei-winners-original.pdf').read_bytes()).hexdigest()==src['sha256']
 subprocess.run([sys.executable,str(here/'verify.py'),str(root)],check=True)
 d=read(root/'assets/history-provincial-council-1994.json')
-m=read(here/'research-package.json')
+m=read(here/'legacy-two-scalar-audit.json')
 r=read(here/'two-name-candidate.json')
 assert len(m['candidates'])==len(r['rows'])==2
 for c,z in zip(m['candidates'],r['rows']):

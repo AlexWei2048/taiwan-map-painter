@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "batchId": "pr343-taipei-two-name-variants",
-  "baseSha": "91fa2cd7102d66abe245eeebdd306761d2ed6e15",
+  "batchId": "pr343-1994-taipei-two-name-atomic-effective-intake",
+  "baseSha": "5492ebcde86dfecbeb898411b95123b6ca2f3de1",
   "owner": "eggroll",
   "tasks": [
     {
@@ -29,7 +29,7 @@
     },
     {
       "path": "two-name-candidate.json",
-      "role": "candidate",
+      "role": "structured",
       "sha256": "c2eee07a8335656cfb334ebdec2504b1476dbb851aed12ba84b7e25da737ff6e"
     },
     {
@@ -50,7 +50,7 @@
     {
       "path": "verify-name-intake.py",
       "role": "replay",
-      "sha256": "9c7ab130ae3cb4e1550b80ae283de1cb6f2e6ffe6af8c8270cab248a83bc9022"
+      "sha256": "14e8b9e3d21e00ef52a132e3f5aeeb8ff7084b044ae836274e9c3826511ee82f"
     },
     {
       "path": "two-name-reconciliation.json",
@@ -61,6 +61,36 @@
       "path": "two-name-remaining.md",
       "role": "remaining",
       "sha256": "e5bdddba430ae70484dec51058a49476d12e20be6a648823797a8c7c51ef25d4"
+    },
+    {
+      "path": "raw/taipei-registration-name-excerpt.png",
+      "role": "structured",
+      "sha256": "8240cd69ace45723b8dde9305b516d8cd8d09b5c2cfd469347be93c40acc95b0"
+    },
+    {
+      "path": "registration-proof.json",
+      "role": "evidence",
+      "sha256": "d3ef7a69b983299c301b3451b712d710cc68420740a0f7ff073a3fed63a394b4"
+    },
+    {
+      "path": "atomic-name-intake.json",
+      "role": "candidate",
+      "sha256": "d38f11f1dddf236c71fc455e41c4faa0c0ff613be70ad959d73457c5a64b1959"
+    },
+    {
+      "path": "replay-atomic-name-intake.cjs",
+      "role": "replay",
+      "sha256": "896a871d61d9b4ab519d267889ad78523e0e5b76e106563ed8f0aeb17e711460"
+    },
+    {
+      "path": "atomic-name-reconciliation.json",
+      "role": "reconciliation",
+      "sha256": "d2010c6f92031b8f318d458ba814f80af77187ed4832ede550ed3b972d6a72bc"
+    },
+    {
+      "path": "legacy-two-scalar-audit.json",
+      "role": "evidence",
+      "sha256": "1631cd942457c3510e25650fa44526f1fc6dab34def0d18813a0bd92ed8a6a26"
     }
   ],
   "evidence": [
@@ -113,34 +143,24 @@
       "cast": 1568659,
       "valid": 1526644,
       "invalid": 42015
-    }
-  ],
-  "candidates": [
-    {
-      "queue": "regular",
-      "taskId": "e0fccbf1e8075653d1a0097d",
-      "file": "assets/history-provincial-council-1994.json",
-      "pointer": "/candidacies/5/candidate_name",
-      "expected": "周鍚瑋",
-      "value": "周錫瑋",
-      "evidenceIds": [
-        "tp-elected"
-      ]
     },
     {
-      "queue": "regular",
-      "taskId": "e0fccbf1e8075653d1a0097d",
-      "file": "assets/history-provincial-council-1994.json",
-      "pointer": "/candidacies/12/candidate_name",
-      "expected": "林鍚耀",
-      "value": "林錫耀",
-      "evidenceIds": [
-        "tp-elected"
-      ]
+      "id": "atomic-effective-name-value-coverage",
+      "kind": "sum",
+      "parts": [
+        4,
+        2,
+        58
+      ],
+      "total": 64
     }
   ],
+  "candidates": [],
   "remaining": [
-    "完整登记公报为外链原件，未随包归档；本包不标 ready",
-    "其余两项姓名异文、正式采用及显示验证待主 Chat；不改票数、性别或党籍"
-  ]
+    "完整登记公报原件3210万字节已独立复取验证SHA；Git包保存最小号次、姓名影像摘录及原件链接/指纹，非宣称完整登记原件归档。独立审核时请重取完整登记来源。",
+    "两份当届原件都明确为錫；保留桃园、新竹县另外两项公报／政大异文，不覆盖。",
+    "主Chat若采纳，可对正式加载后的数据有限接线，严格保留原始镜像、候选人主键、票数和现有裁定；整组文件必须有效，不可用旧两条标量计划。"
+  ],
+  "specializedCandidate": "atomic-name-intake.json",
+  "specializedReplay": "replay-atomic-name-intake.cjs"
 }
