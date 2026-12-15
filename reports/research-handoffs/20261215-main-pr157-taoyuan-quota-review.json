@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "reviewer": "main-chat",
+  "date": "2026-12-15",
+  "baseMain": "fb08f3b19e4d56c6f663a6151c092153515e6b2d",
+  "researchPR": 157,
+  "researchHead": "a334f08261f2c52307eb93f141186375f5ecaee0",
+  "taskId": "5d9754cc3f8178be8c567d3d",
+  "source": "https://web.cec.gov.tw/api/file/72529fa8-25c6-4260-bcbc-7de268017766.pdf#page=4",
+  "decision": "接受一个逻辑字段0→1；原公告印刷第4页及页面图像直接确认桃园第13区4席、妇保1。正式两镜像原值均0。当前内存逐字符预检两份实际Git blob，仅各一字符差异。现有build_history_2022.py及sync_history_2022_council.cjs从metadata复制名额，补丁须两镜像同时应用。",
+  "results": [
+    {
+      "path": "assets/history-2022.json",
+      "length": 3223757,
+      "changedCharacters": 1,
+      "oldValue": 0,
+      "newValue": 1
+    },
+    {
+      "path": "assets/history-council-districts-2022.json",
+      "length": 63182,
+      "changedCharacters": 1,
+      "oldValue": 0,
+      "newValue": 1
+    }
+  ],
+  "limits": "独立PDF网页原图与文本已核；本地DNS失败，未下载字节核SHA；大blob写入连接错误，未正式写资产。脚本已在隔离候选分支准备，需执行 --write、专项测试、重新生成审计、正式发布门槛；共享组与其他任务不改。",
+  "next": "先完成#950，基于当时最新main重新检查目标；本候选不直接合并main，不产生新release。"
+}

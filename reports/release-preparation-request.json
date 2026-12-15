@@ -1,29 +1,138 @@
 {
   "schemaVersion": 1,
-  "release": "release/20261214-unified-backlog-integration",
-  "base": "6aa3721b1a45e7d45d158209da61dbaecfba098b",
-  "stagedCandidate": "c72b0d360476d34ce0a4b0f79c75c517938a29ad",
-  "acceptedCandidates": [
-    {
-      "pr": 945,
-      "head": "298f2528e9485120f614cca7e002af6fb3469dfb",
-      "state": "candidate integrated, scoped village contracts 4/4; full native and browser checks pending"
-    },
-    {
-      "pr": 946,
-      "head": "cc2d3ffbaa81ea48896e915a73bd67ee0317c141",
-      "state": "candidate integrated, eight elections reconciled; full native and browser checks pending"
-    }
-  ],
-  "archiveCandidateHeads": [
-    "fbc7e550dc4900488faa170b7e8f2fdb3ef1b828",
-    "e487f63567afeae5d4e60cbb6628d5a92bb40c22",
-    "793f8a11c16b8b68818ae30daea74aea758e252f",
-    "3f7c806bcae2f5e1653ca4fa731e171209fb61bb",
-    "32a36c8598a65c835860a7ac30cfc44cda3c67ac"
-  ],
+  "release": "release/20261215-taoyuan-quota-and-evidence",
+  "base": "a595bef511efc4975388b47ab079b7719e4563f0",
   "applyTainanGenderCorrection": false,
   "applyCouncilZeroQuotaGroups": false,
-  "purpose": "Archive prior research evidence, retain blocked #599 preflight and #562 evidence correction; integrate two UI candidates. Rebuild four independent queues; no newly accepted production votes, fields, mappings, or boundaries. Full release CI and live verification mandatory.",
+  "applyPr157TaoyuanQuota": true,
+  "acceptedCandidates": [
+    {
+      "pr": 157,
+      "head": "a334f08261f2c52307eb93f141186375f5ecaee0",
+      "review": "ab979fcb489661b29c63b78e5c7e1a7d7d89bdb5"
+    }
+  ],
+  "archiveRecords": [
+    {
+      "pr": 154,
+      "files": [
+        {
+          "path": "reports/research-handoffs/chiayi-city-1989-2014-original-evidence.md",
+          "blob": "1014088c65f83a13be84c69df4490ddaf8a78ded"
+        },
+        {
+          "path": "sources/history-expansion/research/chiayi-city-1989-2014-original-evidence/2014-returns.tsv",
+          "blob": "e579a43b32b7ec0fb9e5cb9e41c390da04013fcf"
+        },
+        {
+          "path": "sources/history-expansion/research/chiayi-city-1989-2014-original-evidence/evidence.json",
+          "blob": "6a476a64eae15160be5b83452c6bc543281232e4"
+        },
+        {
+          "path": "sources/history-expansion/research/chiayi-city-1989-2014-original-evidence/verify.py",
+          "blob": "4c1bf5550ec4982d301f4d628757079a1be8b82d"
+        }
+      ],
+      "head": "5d81fc27578523c56977e1e16e55fdbfea5575ee"
+    },
+    {
+      "pr": 155,
+      "files": [
+        {
+          "path": "reports/research-handoffs/2014-council-legal-women-quotas.md",
+          "blob": "a9b7aa8a293e533fff9a2d7733a35dea98c2e30b"
+        },
+        {
+          "path": "sources/history-expansion/research/2014-council-legal-women-quotas/district-quotas.tsv",
+          "blob": "f3545b1564d9578d637f98a0bce8224ed8fce042"
+        },
+        {
+          "path": "sources/history-expansion/research/2014-council-legal-women-quotas/evidence.json",
+          "blob": "24fefc62d1d8e1925fa355c8ac13e54b76c7d046"
+        },
+        {
+          "path": "sources/history-expansion/research/2014-council-legal-women-quotas/reconcile.py",
+          "blob": "fdc1f3cd73b5850b67a9af7791ae2856669d4574"
+        }
+      ],
+      "head": "e04ad5d97f3208e4bd5521e597def3537680a1b5"
+    },
+    {
+      "pr": 156,
+      "files": [
+        {
+          "path": "reports/research-handoffs/2018-council-legal-women-quotas.md",
+          "blob": "ddeb4ed0e280094c615d2a97689b30159043cab6"
+        },
+        {
+          "path": "sources/history-expansion/research/2018-council-legal-women-quotas/district-quotas.tsv",
+          "blob": "87e203755b1bbbe3c8e85effd0b858b01d7b2928"
+        },
+        {
+          "path": "sources/history-expansion/research/2018-council-legal-women-quotas/evidence.json",
+          "blob": "fbc3825171c797e569c078c032a46cf7359ae362"
+        },
+        {
+          "path": "sources/history-expansion/research/2018-council-legal-women-quotas/reconcile.py",
+          "blob": "b8d1d62c71e1c4c68e75fa6793b73425b64642af"
+        }
+      ],
+      "head": "0fd6c6abbac40cca955099898226ad85fc49d4e4"
+    },
+    {
+      "pr": 339,
+      "files": [
+        {
+          "path": "reports/research-handoffs/20261207-1994-kaohsiung-governor-official.md",
+          "blob": "174d4fdf4a08e084fbdd8379fd36710d10228521"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-kaohsiung-governor-official/check.py",
+          "blob": "2fde7b095860539b3ac462afb7f94cc0ce6a73a8"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-kaohsiung-governor-official/council-counties.json",
+          "blob": "a173c28836973bbded9a7762bdd8e6f893893949"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-kaohsiung-governor-official/governor-town-returns.csv",
+          "blob": "1169d01dcf6c7bc9fa57ceba6790dba864de6366"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-kaohsiung-governor-official/source-evidence.json",
+          "blob": "c2fc96f4113edeaf6da7fa12342bd9ed1734aca8"
+        }
+      ],
+      "head": "d1a23443a34bfbd9da6062c91435cfef90608626"
+    },
+    {
+      "pr": 340,
+      "files": [
+        {
+          "path": "reports/research-handoffs/20261207-1994-taipei-governor-official.md",
+          "blob": "3e528c84027c6870de4a374789a05c941380f9f8"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-taipei-governor-official/check.py",
+          "blob": "69ae4b6ad1317719af4694db06e5232771cfb940"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-taipei-governor-official/returns.csv",
+          "blob": "76e9f31b58bb3888070f8ea247b5c5f169c2ef85"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-taipei-governor-official/source-evidence.json",
+          "blob": "e63d1a213dd5924c5de9c798380ab64bee39107e"
+        }
+      ],
+      "head": "ebc8cebec0da30c89e892ad6ff6a321e55705f8f"
+    }
+  ],
+  "receipts": [
+    "7721432134",
+    "7721622444",
+    "7721572873"
+  ],
+  "purpose": "One reviewed logical quota correction 0 to 1 in two mirrors; archive 21 prior evidence files and 12 reviewed candidate files. No other data changes; retain remaining conflicts and all queue scopes.",
   "preparationRevision": 1
 }
