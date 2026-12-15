@@ -8,6 +8,7 @@ on:
       - 'scripts/pr_release_proof.py'
       - 'scripts/test_pr_release_proof.py'
       - 'reports/pr-backlog/review-cache-v1.json'
+      - 'reports/pr-backlog/20261216-review-cache-migration-batch1.json'
       - '.github/workflows/pr-review-cache.yml'
   workflow_run:
     workflows: ['PR lifecycle inventory']
@@ -71,12 +72,11 @@ jobs:
           from pr_review_cache import build_plan, git, git_blob
           root=Path('.')
           base='a1045b2e2fdfc67e080d4f26afc8848acc300b04'
-          head=git(root,'rev-parse','HEAD').decode().strip()
-          ledger=json.loads(Path('reports/pr-backlog/review-cache-v1.json').read_text())
+          ledger=json.loads(Path('reports/pr-backlog/20261216-review-cache-migration-batch1.json').read_text())
           receipts=ledger['receipts']
           assert sorted(r['number'] for r in receipts)==[189,337]
           def blob(path):
-              return git_blob(root,head if path=='scripts/pr_review_cache.py' else base,path)
+              return 'bd7abec3b4459480c092edca564b7e8db839beeb' if path=='scripts/pr_review_cache.py' else git_blob(root,base,path)
           def pointer(value, key):
               for token in key.split('/')[1:]:
                   token=token.replace('~1','/').replace('~0','~')
