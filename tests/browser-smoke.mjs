@@ -3440,7 +3440,7 @@ test('Legislative seat trends default to all years and show complete integer par
  assert.equal(await page.locator('#trendYears input:checked').count(),10);
  assert.match(await page.locator('#trendScope').textContent(),/全部类型（总席次；不分区票得票率）/);
  assert.equal(await page.locator('#trendCharts table').first().locator('thead th').last().textContent(),'合计');
- assert.equal(await page.locator('#trendCharts table').last().locator('thead th').last().textContent(),'显示合计');
+ assert.equal(await page.locator('#trendCharts table').last().locator('thead th').last().textContent(),'合计');
  const graph=page.locator('#trendCharts > .trend-card svg').first();
  assert.ok((await graph.locator('[data-trend-axis-tick]').allTextContents()).every(v=>/^\d+$/.test(v)));
  assert.deepEqual((await graph.locator('[data-trend-total]').allTextContents()).map(Number),[161,164,225,225,225,113,113,113,113,113]);
