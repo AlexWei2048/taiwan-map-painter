@@ -5,6 +5,8 @@ on:
     paths:
       - 'scripts/pr_review_cache.py'
       - 'scripts/test_pr_review_cache.py'
+      - 'scripts/pr_release_proof.py'
+      - 'scripts/test_pr_release_proof.py'
       - 'reports/pr-backlog/review-cache-v1.json'
       - '.github/workflows/pr-review-cache.yml'
   workflow_run:
@@ -30,7 +32,9 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - run: python scripts/test_pr_review_cache.py -v
+      - run: |
+          python scripts/test_pr_review_cache.py -v
+          python scripts/test_pr_release_proof.py -v
 
   preflight:
     if: github.event_name == 'workflow_run'
