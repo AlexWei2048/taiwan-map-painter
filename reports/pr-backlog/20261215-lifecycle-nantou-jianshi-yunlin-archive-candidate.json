@@ -4,7 +4,79 @@
   "scope": "隔离候选：六件已部分吸收研究的原始档案精确补归档，非正式验收；#160独立正式数据预检",
   "releaseLock": {
     "pr": 965,
-    "head": "745298cef3268820ff7af83dcf3a0eee165c1c99"
+    "head": "745298cef3268820ff7af83dcf3a0eee165c1c99",
+    "status": {
+      "head": "745298cef3268820ff7af83dcf3a0eee165c1c99",
+      "websiteJobs": [
+        {
+          "name": "data-audit",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "test",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "compatibility (webkit)",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "performance",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "compatibility (firefox)",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "browser (^H)",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "browser (^O)",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "browser (^[MN])",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "browser (^[ATP])",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "browser (^[BDEGJKLQRSUVWXYZ])",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "name": "browser (^[2I])",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "browser (^[CF])",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "visualJobs": [
+        {
+          "name": "compare-visuals",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    }
   },
   "records": [
     {
@@ -272,5 +344,89 @@
     "四云林PR前轮已核JSON，未重复对账；本轮仅准备缺失归档",
     "#413研究CSV和正式原始所表需逐值比对（已读取两表相同），司法重验不覆盖原公告",
     "#418/#413/#483/#484/#487/#490 不自动结案；原件复验、正式字段与发布状态依各自剩余范围"
-  ]
+  ],
+  "lifecycleAdditional": {
+    "merged": [
+      {
+        "number": 810,
+        "headSha": "2eeeed61ca7918a5dd53da06f95acccffb6b2910",
+        "identicalFiles": 22,
+        "implementationState": "research_archive_present_exact_boundary_not_certified"
+      },
+      {
+        "number": 755,
+        "headSha": "c2b1ad1dd6a981d399123ed8a8e98fec5198eca7",
+        "identicalFiles": 7,
+        "implementationState": "research_archive_present_exact_boundary_not_certified"
+      },
+      {
+        "number": 730,
+        "headSha": "2a4795db3e323ae70f0d1b31e408fbd592d3cee4",
+        "identicalFiles": 9,
+        "implementationState": "formal_station_archive_present_no_village_mapping",
+        "formalManifest": "assets/village-precincts/hualien-intake.json",
+        "stationRows": 900,
+        "voteCells": 5564,
+        "statisticsFields": 3600,
+        "remaining": [
+          "no new mapping; village-completeness 2014 council dataset absent; boundary not verified",
+          "reuse release #960, not new intake"
+        ]
+      }
+    ],
+    "closedUnmerged": [
+      {
+        "number": 808,
+        "headSha": "df8df0709a6da300ba2baf410e1406265d1431be",
+        "identicalFiles": 9,
+        "implementationState": "reuse_existing_release_870_archive_receipt",
+        "remaining": "prior explicit unresolved scope remains; no new audit credit"
+      },
+      {
+        "number": 805,
+        "headSha": "c642bf84fd18cea69ce7e3a807ac84bf04b8b8a0",
+        "identicalFiles": 9,
+        "implementationState": "reuse_existing_release_870_archive_receipt",
+        "remaining": "prior explicit unresolved scope remains; no new audit credit"
+      },
+      {
+        "number": 804,
+        "headSha": "0c2996460d5f4c3637757c374cbf05910676a052",
+        "identicalFiles": 19,
+        "implementationState": "reuse_existing_release_870_archive_receipt",
+        "remaining": "prior explicit unresolved scope remains; no new audit credit"
+      }
+    ]
+  },
+  "recentReportingUnits": {
+    "files": [
+      {
+        "pr": 776,
+        "countyCode": "10004",
+        "ballot": "plains",
+        "units": 175,
+        "path": "assets/village-precincts/2026-council-reporting-10004-plains.json",
+        "grain": "original_printed_reporting_unit_not_legal_village_mapping"
+      },
+      {
+        "pr": 777,
+        "countyCode": "10004",
+        "ballot": "mountain",
+        "units": 165,
+        "path": "assets/village-precincts/2026-council-reporting-10004-mountain.json",
+        "grain": "original_printed_reporting_unit_not_legal_village_mapping"
+      },
+      {
+        "pr": 772,
+        "countyCode": "10010",
+        "ballot": "mountain",
+        "units": 148,
+        "path": "assets/village-precincts/2026-council-reporting-10010-mountain.json",
+        "grain": "original_printed_reporting_unit_not_legal_village_mapping"
+      }
+    ],
+    "totalUnits": 488,
+    "statisticsFields": 1952,
+    "remaining": "already in formal reporting archives, not new; candidateVotesControlOnly not formal station candidate votes; pending legal village mapping and exact boundaries; compare remaining stations/controls before further import"
+  }
 }
