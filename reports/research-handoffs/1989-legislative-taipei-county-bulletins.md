@@ -10,3 +10,7 @@
 补查 1989 年 12 月 9 日当选公告，找到[国图目录入口存档](https://web.archive.org/web/20251211142752/https://gaz.ncl.edu.tw/browse.jsp?jid=D8904193)（馆藏号 D8904193），但馆藏页及存档尚未提供第 6–13 页扫描，卷号还有二手的 5179/5180 差异，先不裁定。司法院公报相邻索引只找到选举与登记公告，不替代当选原册。
 
 [结构化核查、来源及哈希](../../sources/history-expansion/research/1989-legislative-taipei-county-bulletins/evidence.json)；[逐人核查 CSV](../../sources/history-expansion/research/1989-legislative-taipei-county-bulletins/ballot-roster.csv)。
+
+## 2026-12-15 现行存量对账
+
+基线 `be4315cd4097d9183b57b0d6af0ab0f1e3f6a853`：71人姓名及性别均已吻合（商业2号姓氏及六名农民性别不再重提），25项明印推荐已有24项。仅全国商业团体第5号鄭聰課正式推荐 `null → 中國青年黨` 建议送审；党籍和既有300票不改。两张完整官方扫描实际重取与原SHA一致，目读第1份物理1页下半部第5号党籍原印推薦；仓中仅该数字表格的党籍字格。生产候选指针、原件哈希、逐人对账及错件拒绝详见原研究包。现行 main 与实取 Pages 复放同结果，不把公共审计状态当验收。
