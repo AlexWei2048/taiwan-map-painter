@@ -2615,15 +2615,15 @@ function assembly1991ListTextCoverage(out,report){
  out.all.verificationReports.push(path);
  const nat=report.officialNationalWinnerEvidence,nr=nat?.records,ng=gs.filter(g=>g.ballot==='national'),np='sources/history-expansion/research/1991-assembly-national-official-winners/evidence.json';
  const bad=()=>{throw Error('1991代表不分区当选公告补证不符')};
- if(nat?.sourcePath!==np||nat.source?.noticeDate!=='1991-12-28'||nat.source?.noticeNumber!=='八十中選一字第三八一五七號'||JSON.stringify(nat.source?.printedPages)!=='[55,56,57,58]'||nat.source.sha256!==proof.source.sha256||nat.completeWinnerRoster!==true||nat.completeCandidateRoster!==false||nat.originalImageReopenedByReviewer!==false||nat.verifiedWinnerCount!==80||nat.verifiedNominationRanks!==0||nr?.length!==80||new Set(nr.map(r=>r.recommendedParty+'|'+r.candidateName)).size!==80||nr.filter(r=>r.gender==='女').length!==8||ng.some(g=>nr.filter(r=>r.recommendedParty===g.partyReference).length!==g.seatsReference)||nat.nameTextDifferences?.length!==6)bad();
+ if(nat?.sourcePath!==np||nat.source?.noticeDate!=='1991-12-28'||nat.source?.noticeNumber!=='八十中選一字第三八一五七號'||JSON.stringify(nat.source?.printedPages)!=='[55,56,57,58]'||nat.source.sha256!==proof.source.sha256||nat.completeWinnerRoster!==true||nat.completeCandidateRoster!==false||nat.originalImageReopenedByReviewer!==false||nat.verifiedWinnerCount!==80||nat.verifiedNominationRanks!==0||nr?.length!==80||new Set(nr.map(r=>r.recommendedParty+'|'+r.candidateName)).size!==80||nr.filter(r=>r.gender==='女').length!==8||ng.some(g=>nr.filter(r=>r.recommendedParty===g.partyReference).length!==g.seatsReference)||nat.nameTextDifferences?.length!==7)bad();
  let exact=0,gender=0,missing=0,unmatched=0,positionDiff=0;
  for(const r of nr){const g=ng.find(g=>g.partyReference===r.recommendedParty);if(!g||r.elected!==true||r.nominationRank!==null||r.votes!==null||!['男','女'].includes(r.gender)||![55,56,57,58].includes(r.printedPage)||!r.candidateName)bad();const t=g.rows.filter(t=>t.nameText===r.candidateName);if(t.length>1)bad();
  if(t.length===1){const x=t[0];exact++;if(x.rankText!==r.referenceNominationRankUnverified)bad();if(x.rankText!==r.announcementPositionInParty)positionDiff++;if(x.genderText===null)missing++;else if(x.genderText===r.gender)gender++;else bad();}
  else{unmatched++;if(r.referenceNominationRankUnverified!==null||nat.nameTextDifferences.filter(v=>v.announcement===r.candidateName&&g.rows.some(x=>x.nameText===v.priorUnverifiedText&&x.rankText===v.priorTextPosition)).length!==1)bad();}}
- if(exact!==74||gender!==54||missing!==20||unmatched!==6||positionDiff!==3||nat.exactNameMatches!==exact||nat.explicitTextGenderMatches!==gender||nat.previousGenderTextMissing!==missing||ng.some(g=>nr.filter(r=>r.recommendedParty===g.partyReference).some((r,i)=>r.announcementPositionInParty!==i+1)))bad();
+ if(exact!==73||gender!==53||missing!==20||unmatched!==7||positionDiff!==3||nat.exactNameMatches!==exact||nat.explicitTextGenderMatches!==gender||nat.previousGenderTextMissing!==missing||ng.some(g=>nr.filter(r=>r.recommendedParty===g.partyReference).some((r,i)=>r.announcementPositionInParty!==i+1)))bad();
  m.complete+=80;out.all.officialNationalWinnerEvidence=nat;
- out.all.officialListWinnerEvidence={winners:100,genderFields:100,exactNomineeNameMatches:94,unresolvedNameVariants:6,completeWinnerRoster:true,completeCandidateRoster:false,verifiedNominationRanks:0};
- out.all.coverageNotes.push('不分区80名首次公告当选者补证：国民党60、民进党20，女性8；74名与提名文字同名，其中54名性别文字相符、20名原性别文字缺失；6处姓名异文、3处公告位置与提名参考位置差异分别保留。不将当选顺序当提名排序。连同侨选20名，旧制名单当选名录100/100，完整提名名录与原图仍待核。');
+ out.all.officialListWinnerEvidence={winners:100,genderFields:100,exactNomineeNameMatches:93,unresolvedNameVariants:7,completeWinnerRoster:true,completeCandidateRoster:false,verifiedNominationRanks:0};
+ out.all.coverageNotes.push('不分区80名首次公告当选者补证：国民党60、民进党20，女性8；73名与旧提名文字同名，其中53名性别文字相符、20名原性别文字缺失；7处姓名异文、3处公告位置与提名参考位置差异分别保留。不将当选顺序当提名排序。连同侨选20名，旧制名单当选名录100/100，完整提名名录与原图仍待核。');
  out.all.verificationReports.push(np);
  const on=report.officialOverseasNominationEvidence,or=on?.records,op='sources/history-expansion/research/1991-assembly-overseas-nomination-order/evidence.json';
  const onFail=()=>{throw Error('1991代表侨选提名公报补证不符')};
@@ -2641,10 +2641,10 @@ function assembly1991ListTextCoverage(out,report){
  const t=prior?.rows[i];if(!t)added++;else{if(t.nameText!==r.candidateName){if(r.previousUnverifiedNameText!==t.nameText)nf();changed++;}if(t.genderText!==null&&t.genderText!==r.gender)nf();}
  if(r.elected){const hit=nr.filter(w=>w.candidateName===r.initialAnnouncementName&&w.recommendedParty===r.recommendedParty&&w.gender===r.gender&&w.printedPage===r.initialAnnouncementPdfPage+46),k=r.recommendedParty+'|'+r.initialAnnouncementName;if(hit.length!==1||seen.has(k))nf();seen.add(k);if(r.candidateName===r.initialAnnouncementName)ex++;else{if(![['黃鏡峯','黃鏡峰'],['林恒生','林恆生']].some(([a,b])=>a===r.candidateName&&b===r.initialAnnouncementName))nf();orth++;}}
  else if(r.initialAnnouncementName!==null||r.initialAnnouncementPdfPage!==null||nr.some(w=>w.candidateName===r.candidateName&&w.recommendedParty===r.recommendedParty))nf();}}
- if(ngs.length!==5||ex!==78||orth!==2||changed!==7||added!==14||seen.size!==80||nn.exactWinnerNameMatches!==ex||nn.orthographicWinnerMatches!==orth||nn.previousTextDifferences!==changed||nn.previouslyMissingRows!==added)nf();
+ if(ngs.length!==5||ex!==78||orth!==2||changed!==8||added!==14||seen.size!==80||nn.exactWinnerNameMatches!==ex||nn.orthographicWinnerMatches!==orth||nn.previousTextDifferences!==changed||nn.previouslyMissingRows!==added)nf();
  nm.complete=160;nm.total=160;out.all.officialNationalNominationEvidence=nn;Object.assign(out.all.officialListWinnerEvidence,{completeCandidateRoster:true,verifiedNominationRanks:160,matchedNomineeGenderFields:160,registrationAndFirstElectionRosterComplete:true,unresolvedNameVariants:0,retainedOrthographicVariants:2});
- out.all.coverageNotes.push('不分区五组136名登记公报研究转录与首次当选公告逐键对账：78名当选姓名完全一致、2处字形保留两版；14条原文本缺失位置补齐，7处旧文字异文保留。连同侨选24名，160名正式提名排序、性别及首次当选结果均有来源；未独立重阅原图，不等于整届核心完整。');
- out.all.verificationReports.push(nnp);return out;
+ out.all.coverageNotes.push('不分区五组136名登记公报研究转录与首次当选公告逐键对账：78名当选姓名完全一致、2处字形保留两版；14条原文本缺失位置补齐，8处旧文字异文保留。连同侨选24名，160名正式提名排序、性别及首次当选结果均有来源；本批仅郎裕憲、刘裕献双原件独立复阅，其余原图未升级核验，不等于整届核心完整。');
+ out.all.verificationReports.push(nnp,'reports/pr-backlog/20261215-lifecycle-167-name-adjudication-candidate.json');return out;
 }
 function assembly1996PartyCountCoverage(out,report,snapshot){
  if(out.office!=='national-assembly'||out.year!==1996||report.year!==1996||report.checks?.length!==30||report.partyColumns?.length!==9||new Set(report.partyColumns).size!==9||report.totals?.comparedCells!==540||report.source.screenshotChineseLabelsReadable!==false)throw Error('1996代表政党席次数值核查范围错误');

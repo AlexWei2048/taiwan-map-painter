@@ -1,0 +1,17 @@
+name: 1991 Assembly two names isolated check
+on:
+  push:
+    branches: [chat/20261215-assembly1991-two-name-adjudication]
+permissions:
+  contents: read
+jobs:
+  scoped-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node --test tests/history-assembly-1991-list-winners.test.cjs tests/history-assembly-1991-*.test.cjs tests/history-national-assembly*.test.cjs
