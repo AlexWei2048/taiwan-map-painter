@@ -1370,9 +1370,9 @@ test('Free regional legislators use a single unframed regional-only map and show
 test('2022 council uses all historical district geometries and actual elected seat symbols',async t=>{
  const page=await pageFor(t);await openHistory2022Fixture(page);await page.locator('#historyOffice').selectOption('council');
  await page.waitForFunction(()=>document.querySelector('#historySummary').textContent.includes('910席'));
- await page.locator('#historyViewOverview').click();await page.waitForFunction(()=>document.querySelectorAll('.history-overview-card').length===8);
+ await page.locator('#historyViewOverview').click();await page.waitForFunction(()=>document.querySelectorAll('.history-overview-card').length===9);
  assert.deepEqual(await page.locator('#historyOverviewCards .history-overview-card > span').allTextContents(),
-  ['选举人数','投票人数','投票率','有效票','无效票','有效率','候选人数','当选人数']);
+  ['选举人数','投票人数','投票率','有效票','无效票','有效率','候选人数','当选人数','当选率']);
  assert.equal(await page.locator('#historyOverviewCharts .history-chart-card').count(),4);
  assert.deepEqual(await page.locator('#historyOverviewCharts .history-chart-card h4').allTextContents(),
   ['区域议员','平地少数民族议员','山地少数民族议员','候选与当选对比']);
@@ -1530,7 +1530,7 @@ test('2022 vote percentage and absolute-count maps have distinct color ranges an
  assert.match(votes.summary,/得票数分级/);
  assert.doesNotMatch(votes.legend,/按得票率着色|按得票数着色/);
  assert.doesNotMatch(votes.legend,/参考|中位数换算/);
- assert.match(votes.legend,/蒋万安｜中国国民党（42\.29%）/,'A candidate summary keeps its verified overall share without adding a percent axis');
+ assert.match(votes.legend,/蒋万安｜中国国民党\s*✓\s*当选（42\.29%）/,'A candidate summary keeps its verified overall share without adding a percent axis');
  assert.match(votes.exportName,/得票数/);
  assert.equal(votes.stops.length,6);
  assert.notEqual(votes.fill,'#edf1e9');
@@ -1838,9 +1838,9 @@ test('2022 actual result overview has responsive metrics and turnout visualizati
  await page.waitForFunction(()=>History2022View.office()==='mayor'&&History2022View.year()===2022);
  await page.locator('#historyCounty').selectOption({label:'台北市'});
  await page.locator('#historyViewOverview').click();
- await page.waitForFunction(()=>document.querySelectorAll('#historyOverviewCards .history-overview-card').length===8);
+ await page.waitForFunction(()=>document.querySelectorAll('#historyOverviewCards .history-overview-card').length===9);
  const labels=await page.locator('#historyOverviewCards .history-overview-card > span').allTextContents();
- assert.deepEqual(labels,['选举人数','投票人数','投票率','有效票','无效票','有效率','候选人数','当选人数']);
+ assert.deepEqual(labels,['选举人数','投票人数','投票率','有效票','无效票','有效率','候选人数','当选人数','当选率']);
  assert.equal(await page.locator('#historyOverviewCharts .history-chart-card').count(),3);
  assert.deepEqual(await page.locator('#historyOverviewCharts .history-chart-card h4').allTextContents(),
   ['投票参与','选票有效情况','候选与当选对比']);
@@ -1850,6 +1850,7 @@ test('2022 actual result overview has responsive metrics and turnout visualizati
  assert.notEqual(summary[0],'暂无资料');
  assert.notEqual(summary[1],'暂无资料');
  assert.match(summary[2],/\d+\.\d{2}%/);
+ assert.equal(summary[8],(100*Number(summary[7].replaceAll(',',''))/Number(summary[6].replaceAll(',',''))).toFixed(2)+'%');
  const layout=await page.evaluate(()=>{
   const visuals=document.querySelector('#historyOverviewCharts');
   const cards=[...visuals.querySelectorAll('.history-chart-card')];
@@ -2077,7 +2078,7 @@ test('2022 mayor legend shows candidate name only in a specific county and stays
  assert.doesNotMatch(await page.locator('#legend').textContent(),/蒋万安/,'nationwide county mayor party map remains party-only');
  await page.locator('#historyCounty').selectOption({label:'台北市'});
  let legend=await page.locator('#legend').textContent();
- assert.match(legend,/蒋万安｜中国国民党（1席）（42\.29%）/);
+ assert.match(legend,/蒋万安｜中国国民党\s*✓\s*当选（1席）（42\.29%）/);
  assert.match(await exportSvg(page),/蒋万安｜中国国民党/);
  await openHistoryMapSettings(page);await page.locator('#historyMetric').selectOption('share');
  legend=await page.locator('#legend').textContent();
@@ -5619,9 +5620,45 @@ test('Region archive keeps 22 county families and separate historical jurisdicti
  const charts=page.locator('.region-trend-output svg[data-trend-line-chart]');
  await page.waitForFunction(()=>document.querySelectorAll('.region-trend-output svg[data-trend-line-chart]').length===3,{},{timeout:90000});
  assert.equal(await charts.count(),3);
+ const slotLabels=await charts.locator('circle[data-trend-slot-label]').evaluateAll(nodes=>nodes.map(n=>n.getAttribute('data-trend-slot-label')));
+ assert.ok(slotLabels.length>0);assert.ok(slotLabels.every(x=>/^\d{4}(?:\s|$)/.test(x)&&! /\d{4}\/\d{4}/.test(x)),slotLabels.join(', '));
+ for(const y of ['1993','1997','2001','2005'])assert.ok(slotLabels.some(x=>x.startsWith(y+' ')||x===y),'missing actual local year '+y);
  const [event]=await Promise.all([page.waitForEvent('download'),page.locator('#regionArchiveResults').getByRole('button',{name:'导出地区档案 CSV',exact:true}).click()]);
  const csv=await readFile(await event.path(),'utf8');
  for(const label of ['原台中县','原台中市','合并后台中市'])assert.ok(csv.includes(label),'CSV scope missing '+label);
  assert.match(csv,/(?:^|,)["]?台中县["]?(?:,|$)/m);assert.match(csv,/(?:^|,)["]?台中市["]?(?:,|$)/m);
  console.log('Verified 22 county-family options; three original/merged chart scopes; actual historical county keys in CSV');
+});
+
+
+test('Historical single-contest map legend ranks candidates by vote share and marks official winners',async t=>{
+ const page=await pageFor(t,{width:1440,height:950},false);
+ const ok=await page.evaluate(()=>window.SiteWorkspaceCategories.openHistory({mode:'history',office:'mayor',year:2006,county:'台中市',level:'county',metric:'party',view:'map'}));
+ assert.equal(ok,true);
+ const labels=page.locator('#legend [data-history-legend-candidate]:not([data-history-legend-candidate=""])');
+ await page.waitForFunction(()=>document.querySelectorAll('#legend [data-history-legend-candidate]:not([data-history-legend-candidate=""])').length===4,{},{timeout:90000});
+ const rows=await labels.evaluateAll(nodes=>nodes.map(n=>[n.getAttribute('data-history-legend-candidate'),n.getAttribute('data-history-legend-elected'),n.textContent]));
+ assert.deepEqual(rows.map(r=>r[0]),['胡志强','林佳龙','沈智慧','李贵富']);
+ assert.deepEqual(rows.map(r=>r[1]),['true','false','false','false']);
+ assert.match(rows[0][2],/✓\s*当选/);
+});
+
+
+test('Cross-cycle overview removes website status column and shows ballot-colored rates and party trends',async t=>{
+ const page=await pageFor(t,{width:1440,height:950},false);
+ const ok=await page.evaluate(()=>window.SiteWorkspaceCategories.openHistory({mode:'history',office:'legislative',year:2024,electorate:'all',view:'trends',analysis:'overview'},()=>true,'analysis'));
+ assert.equal(ok,true);
+ const panel=page.locator('#observationContent'),headers=panel.locator('table').first().locator('thead th');
+ await page.waitForFunction(()=>[...document.querySelectorAll('#observationContent table thead th')].some(n=>n.textContent==='当选率（%）'),{},{timeout:90000});
+ assert.ok((await headers.allTextContents()).includes('当选率（%）'));assert.ok(!(await headers.allTextContents()).includes('资料状态'));
+ const colors=await panel.locator('table').first().locator('[data-overview-ballot]').evaluateAll(ns=>[...new Set(ns.map(n=>n.style.color))]);
+ assert.ok(colors.length>=4);
+ await page.getByRole('checkbox',{name:'选举年份 2020',exact:true}).check();
+ await page.waitForFunction(()=>[...document.querySelectorAll('#observationContent table:first-of-type tbody tr')].some(r=>r.cells[0]?.textContent==='2020'),{},{timeout:90000});
+ const trend=panel.locator('[data-overview-party-trend]');
+ await trend.locator('svg[data-trend-line-chart]').first().waitFor({timeout:90000});
+ assert.ok(await trend.locator('svg[data-trend-line-chart]').count()>=1);
+ assert.match(await trend.textContent(),/政党得票率.*政党席次率/s);
+ const years=await trend.locator('circle[data-trend-year]').evaluateAll(ns=>[...new Set(ns.map(n=>n.getAttribute('data-trend-year')))]);
+ assert.ok(years.includes('2020')&&years.includes('2024'),JSON.stringify(years));
 });

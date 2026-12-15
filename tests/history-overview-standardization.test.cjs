@@ -29,6 +29,6 @@ test('early partial totals retain coverage and do not imply complete participati
 });
 test('multi-contest by-election headlines are records accumulated across events',()=>{
  const c=W.overviewCards({accumulated:true,registeredVoters:200,ballotsCast:160,validVotes:150,invalidVotes:10,turnout:80,candidateCount:4,electedCount:2});
- assert.equal(c[0].label,'累计选举人数');assert.equal(c[1].label,'累计投票人数');assert.equal(c.at(-1).label,'累计当选人数');
+ assert.equal(c[0].label,'累计选举人数');assert.equal(c[1].label,'累计投票人数');assert.equal(c.at(-2).label,'累计当选人数');assert.equal(c.at(-1).label,'当选率');assert.equal(c.at(-1).value,'50.00%');
  assert.equal(c[2].value,'80.00%');
 });

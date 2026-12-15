@@ -95,6 +95,40 @@ function overviewScopeLabel(included,universe){
 }
 function overviewStrictSum(values){return values.length&&values.every(valid)?values.reduce((a,b)=>a+b,0):null}
 function overviewRate(a,b){return valid(a)&&valid(b)&&b>0&&a<=b?a/b*100:null}
+const overviewRepresentativeOffice=office=>['legislative','council','provincial-council','national-assembly'].includes(office);
+function overviewBallotLabel(office,ballot,year){
+ if(office==='township')return ballot==='mountain'?'山地原住民区长':ballot==='plains'?'乡镇市长（平地类别）':'乡镇市长';
+ if(!overviewRepresentativeOffice(office))return '';
+ if(office==='national-assembly')return ballot==='party'?'名单票':ballot==='regional'?'区域代表':({'plains':'平地少数民族代表','mountain':'山地少数民族代表'}[ballot]||'');
+ if(office==='legislative'&&ballot==='party'&&Number(year)<2008)return '旧制席次计算票';
+ return ({regional:'区域',party:'不分区政党票',plains:'平地少数民族',mountain:'山地少数民族',indigenous:'少数民族（合设）',minority:'少数民族',all:'全部票种',unknown:'票种待核'})[ballot]||ballot||'';
+}
+function overviewBallotColor(office,ballot){
+ if(!overviewRepresentativeOffice(office)&&office!=='township')return '#497e76';
+ return ({regional:'#3569a8',party:'#8656ab',plains:'#18816f',mountain:'#b46c29',indigenous:'#65758e',minority:'#65758e'})[ballot]||'#497e76';
+}
+function overviewElectionRate(m){
+ return m?.hidePeopleMetrics||m?.peopleComparison===false||m?.partial?.candidateCount||m?.partial?.electedCount||m?.seatCoverage?.complete===false?null:overviewRate(m?.electedCount,m?.candidateCount);
+}
+// Never turn missing values or an absent party into zero; keep incompatible ballot regimes separate.
+function overviewPartyTrendGroups(rows,parties,office){
+ const key=r=>JSON.stringify(r.slice(0,8)),byMeta=new Map();
+ const percent=v=>v!==null&&v!==undefined&&String(v).trim()!==''&&Number.isFinite(Number(v))&&Number(v)>=0&&Number(v)<=100?Number(v):null;
+ for(const p of parties){const k=key(p);if(!byMeta.has(k))byMeta.set(k,[]);byMeta.get(k).push(p)}
+ const groups=new Map();
+ for(const r of rows){
+  const year=Number(String(r[0]).match(/\d{4}/g)?.at(-1)),dates=String(r[6]||'').split('；').filter(d=>/^\d{4}-\d{2}-\d{2}$/.test(d));
+  const actualYears=[...new Set(dates.map(d=>d.slice(0,4)))];
+  if(!Number.isFinite(year))continue;
+  const ballot=r[3]||'',regime=office==='legislative'&&ballot==='party'&&year<2008?'old-list':'';
+  const groupKey=ballot+'|'+regime,group=groups.get(groupKey)||{key:groupKey,ballot,label:overviewBallotLabel(office,ballot,year),rows:[]};
+  const vote=Object.create(null),seat=Object.create(null);
+  for(const p of byMeta.get(key(r))||[]){if(!p[8])continue;vote[p[8]]=percent(p[10]);seat[p[8]]=percent(p[13])}
+  group.rows.push({year,label:actualYears.length===1?actualYears[0]:String(r[0]),dates,vote,seat,complete:Object.values(vote).some(Number.isFinite)||Object.values(seat).some(Number.isFinite)});
+  groups.set(groupKey,group);
+ }
+ return [...groups.values()].filter(g=>g.rows.some(r=>r.complete)).map(g=>({...g,rows:g.rows.sort((a,b)=>a.year-b.year)}));
+}
 function overviewCombineMetrics(parts){
  const sum=k=>overviewStrictSum(parts.map(p=>p[k]));
  const registeredVoters=sum('registeredVoters'),ballotsCast=sum('ballotsCast'),validVotes=sum('validVotes'),invalidVotes=sum('invalidVotes');
@@ -149,6 +183,6 @@ function overviewWorkbook(sheets){
  const out=new Uint8Array(offset+size+22);let at=0;for(const part of [...chunks,...central,end]){out.set(part,at);at+=part.length}return out;
 }
 
-const api={overviewScopeLabel,overviewWorkbook,overviewSheetNames,overviewCounties,overviewCountyKey,overviewHistoricalCounties,overviewStrictSum,overviewRate,overviewCombineMetrics,valid,party,offices,select,selectVillageDatasets,model,listModel,combine,margin,margins,marginMapStatus,marginDistrictKeys,matching,candidateRecords,listCandidateRecords,timelineRecords,evolutionLeader,evolutionMapStatus,marginBand,dots};
+const api={overviewRepresentativeOffice,overviewBallotLabel,overviewBallotColor,overviewElectionRate,overviewPartyTrendGroups,overviewScopeLabel,overviewWorkbook,overviewSheetNames,overviewCounties,overviewCountyKey,overviewHistoricalCounties,overviewStrictSum,overviewRate,overviewCombineMetrics,valid,party,offices,select,selectVillageDatasets,model,listModel,combine,margin,margins,marginMapStatus,marginDistrictKeys,matching,candidateRecords,listCandidateRecords,timelineRecords,evolutionLeader,evolutionMapStatus,marginBand,dots};
 if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.HistoryObservationCore=api;
 })(typeof window==='undefined'?globalThis:window);

@@ -22,7 +22,7 @@ test('workspace offers the correct geography levels and electorate choices',()=>
  assert.deepEqual(Workspace.levelOptions('council'),[['district','选举区'],['county','县市'],['town','乡镇市区']]);
  assert.deepEqual(Workspace.levelOptions('township'),[['town','乡镇市区'],['county','县市']]);
  assert.deepEqual(Workspace.electorateOptions('council').map(item=>item[0]),['all','regional','minority']);
- assert.deepEqual(Workspace.electorateOptions('mayor'),[['regional','区域选举']]);
+ assert.deepEqual(Workspace.electorateOptions('mayor'),[['regional','选举']]);
 });
 
 test('all councillor identities keep separate turnout cards and never create a combined turnout',()=>{
@@ -42,7 +42,7 @@ test('all councillor identities keep separate turnout cards and never create a c
 
 test('single-electorate overview produces one explicit card even when turnout is unavailable',()=>{
  const cards=Workspace.turnoutCards({turnout:null,turnoutGroups:[{electorate:'regional',registeredVoters:null,ballotsCast:null,turnout:null}]},{office:'mayor',electorate:'regional'});
- assert.deepEqual(cards,[{electorate:'regional',title:'区域选举',registeredVoters:null,ballotsCast:null,validVotes:null,invalidVotes:null,turnout:null,validRate:null}]);
+ assert.deepEqual(cards,[{electorate:'regional',title:'投票统计',registeredVoters:null,ballotsCast:null,validVotes:null,invalidVotes:null,turnout:null,validRate:null}]);
  const partial=Workspace.turnoutCards({turnoutGroups:[{electorate:'regional',validVotes:100,partial:{validVotes:'1/2区'}}]},{office:'mayor'});
  assert.deepEqual(partial[0].partial,{validVotes:'1/2区'});
 });
@@ -78,15 +78,15 @@ test('candidate result rows search and filter by stable candidacy data without i
  assert.equal(Workspace.candidateRows(rows,{party:'甲党'})[1].elected_official,false);
 });
 
-test('overview cards expose eight ordered combined metrics while charts group electorates',()=>{
+test('overview cards expose nine ordered combined metrics including election rate while charts group electorates',()=>{
  const cards=Workspace.overviewCards({candidateCount:12,electedCount:3,validVotes:1234,invalidVotes:null,incumbentCount:2});
- assert.deepEqual(cards.map(card=>card.label),['选举人数','投票人数','投票率','有效票','无效票','有效率','候选人数','当选人数']);
- assert.deepEqual(cards.map(card=>card.value),['暂无资料','暂无资料','暂无资料','1,234','暂无资料','暂无资料','12','3']);
+ assert.deepEqual(cards.map(card=>card.label),['选举人数','投票人数','投票率','有效票','无效票','有效率','候选人数','当选人数','当选率']);
+ assert.deepEqual(cards.map(card=>card.value),['暂无资料','暂无资料','暂无资料','1,234','暂无资料','暂无资料','12','3','25.00%']);
  const complete=Workspace.overviewCards({candidateCount:12,electedCount:3,registeredVoters:100,ballotsCast:73,validVotes:70,invalidVotes:3,turnout:73});
- assert.deepEqual(complete.map(card=>card.value),['100','73','73.00%','70','3','95.89%','12','3']);
+ assert.deepEqual(complete.map(card=>card.value),['100','73','73.00%','70','3','95.89%','12','3','25.00%']);
  const summed=Workspace.overviewCards({candidateCount:12,electedCount:3,registeredVoters:160,ballotsCast:118,validVotes:115,invalidVotes:3,turnout:73.75,
   turnoutGroups:[{electorate:'regional'},{electorate:'mountain'}]});
- assert.deepEqual(summed.map(card=>card.value),['160','118','73.75%','115','3','97.46%','12','3']);
+ assert.deepEqual(summed.map(card=>card.value),['160','118','73.75%','115','3','97.46%','12','3','25.00%']);
  assert.match(summed[0].detail,/类别加总/);
 });
 

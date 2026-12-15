@@ -30,7 +30,7 @@
  const countKnown=n=>Number.isSafeInteger(n)&&n>=0;
  const rate=(valid,cast,invalid)=>!countKnown(valid)?null:countKnown(cast)?(cast>0&&valid<=cast&&(!countKnown(invalid)||valid+invalid===cast)?valid/cast*100:null):countKnown(invalid)&&valid+invalid>0?valid/(valid+invalid)*100:null;
  const levelOptions=(office,year=2024,electorate='regional',county='')=>office==='provincial-council'?(county?[['district','县市（选区）'],['town','乡镇市区']]:[['county','县市'],['town','乡镇市区']]):office==='national-assembly'?(Number(year)===1996?(county?[['district','选举区'],['town','乡镇市区']]:[['county','县市'],['town','乡镇市区']]):[['county','县市'],['town','乡镇市区']]):office==='legislative'?((root.HistoryLegislative||(typeof module!=='undefined'&&module.exports?require('./history-legislative.js'):null))?.levels(year,electorate)||[['district','选举区']]):['mayor','president','governor'].includes(office)?[['county','县市'],['town','乡镇市区']]:office==='council'?[['district','选举区'],['county','县市'],['town','乡镇市区']]:[['town','乡镇市区'],['county','县市']];
- const electorateOptions=(office,year=2024)=>office==='national-assembly'?(Number(year)===1996?[['regional','区域代表']]:[['party','名单票']]):office==='legislative'?(root.HistoryLegislative?.ballots(year)||[]).map(item=>[item.value,item.label]):office==='council'?[['all','全部类型'],['regional','区域议员'],['minority','少数民族']]:[['regional','区域选举']];
+ const electorateOptions=(office,year=2024)=>office==='national-assembly'?(Number(year)===1996?[['regional','区域代表']]:[['party','名单票']]):office==='legislative'?(root.HistoryLegislative?.ballots(year)||[]).map(item=>[item.value,item.label]):office==='council'?[['all','全部类型'],['regional','区域议员'],['minority','少数民族']]:[['regional','选举']];
  function normalizeSelection(input={},years=null){
   const office=OFFICES.has(input.office)?input.office:'mayor';
   const available=(years||yearsForOffice(office)).map(Number).filter(Number.isFinite);
@@ -51,9 +51,9 @@
   const visible=groups;
   return visible.map(group=>({
    electorate:group.electorate,
-   title:group.title|| (selection.office==='national-assembly'?(Number(selection.year)===1996?'区域代表':'名单票'):selection.office==='legislative'?legislativeBallotLabel(selection.year,group.electorate):
+   title:['mayor','president','governor'].includes(selection.office)?'投票统计':group.title|| (selection.office==='national-assembly'?(Number(selection.year)===1996?'区域代表':'名单票'):selection.office==='legislative'?legislativeBallotLabel(selection.year,group.electorate):
     selection.office==='council'?(labels[group.electorate]||'其他议员'):
-    selection.office==='township'?(group.electorate==='mountain'?'山地少数民族区长':group.electorate==='plains'?'平地少数民族乡镇市长':'区域乡镇市长'):'区域选举'),
+    selection.office==='township'?(group.electorate==='mountain'?'山地原住民区长':group.electorate==='plains'?'乡镇市长（平地类别）':'乡镇市长'):'投票统计'),
    ...(group.partial&&Object.keys(group.partial).length?{partial:group.partial}:{}),
    registeredVoters:group.registeredVoters??null,
    ballotsCast:group.ballotsCast??null,
@@ -340,6 +340,7 @@
   const countValue=(key)=>value(overview[key])+(countKnown(overview[key])&&overview.partial?.[key]?'（部分）':'');
   const isSeparated=separateOverviewBallots(overview),acc=overview.accumulated===true,pre=acc?'累计':'';
   const people=overview.hidePeopleMetrics?[]:overview.peopleMetrics?overview.peopleMetrics.map(m=>({label:m.label,value:value(m.value),group:'people',detail:m.detail})): [{label:pre+'候选人数',value:value(overview.candidateCount),group:'people',detail:acc?'按场次累计，未按人去重':'本范围候选人'},{label:overview.partial?.electedCount?'已收录当选人数':pre+'当选人数',value:countValue('electedCount'),group:'people',detail:detail('electedCount',acc?'按场次累计的正式当选记录':'当选人数')}];
+  if(!overview.hidePeopleMetrics&&overview.peopleComparison!==false&&!overview.peopleMetrics&&!overview.partial?.candidateCount&&!overview.partial?.electedCount&&overview.seatCoverage?.complete!==false&&countKnown(overview.candidateCount)&&countKnown(overview.electedCount)&&overview.candidateCount>0&&overview.electedCount<=overview.candidateCount)people.push({label:'当选率',value:percent(overview.electedCount/overview.candidateCount*100,overview.candidateCount),group:'people',detail:'正式当选人数／候选人数'});
   if(isSeparated)return[
    {label:'投票统计',value:'按票种分别统计',group:'scope',detail:'不同票种不合并为选民人数；详见分票种统计'},
    ...people
@@ -376,7 +377,7 @@
     const field=(name,key)=>name+' '+summaryFormat(group[key])+(group.partial?.[key]?'（部分）':'');
     const clean=key=>group.partial?.[key]?null:group[key];
     const turnoutTotal=group.partial?.turnout?null:clean('registeredVoters'),validTotal=group.partial?.validRate?null:clean('ballotsCast');
-    result.push({type:'electorate',title:group.title,eyebrow:'分组选举统计',
+    result.push({type:'electorate',electorate:group.electorate,title:group.title,eyebrow:'分组选举统计',
      subtitle:[field('选举人数','registeredVoters'),field('投票人数','ballotsCast'),field('有效票','validVotes'),field('无效票','invalidVotes')].join(' · '),
      bars:[
       breakdown('投票率',clean('ballotsCast'),
@@ -756,7 +757,7 @@
    if(text!==undefined)node.textContent=text;
    return node;
   };
-  function appendBar(container,bar){
+  function appendBar(container,bar,ballotColor){
    const block=make('div','history-chart-stat');
    block.dataset.kind=bar.title==='有效率'?'valid':'turnout';
    const heading=make('div','history-chart-stat-head');
@@ -769,7 +770,7 @@
     track.setAttribute('aria-label',bar.firstLabel+' '+fmt(bar.first)+'，'+bar.secondLabel+' '+fmt(bar.second));
     const a=make('span','history-chart-segment history-chart-segment--primary');
     const b=make('span','history-chart-segment history-chart-segment--secondary');
-    a.style.width=bar.percent+'%';b.style.width=(100-bar.percent)+'%';
+    a.style.width=bar.percent+'%';b.style.width=(100-bar.percent)+'%';if(ballotColor){a.style.background=ballotColor;b.style.background='#dfe5e2'}
     track.append(a,b);block.append(track);
     const caption=make('div','history-chart-legend');
     for(const [label,value,type] of [[bar.firstLabel,bar.first,'primary'],[bar.secondLabel,bar.second,'secondary']]){
@@ -806,7 +807,7 @@
     }else card.append(make('p','history-chart-empty','暂无可用候选人统计'));
    }else{
     card.append(make('p','history-chart-subtitle',model.subtitle));
-    for(const bar of model.bars)appendBar(card,bar);
+    for(const bar of model.bars)appendBar(card,bar,model.type==='electorate'?root.HistoryObservationCore?.overviewBallotColor(selection.office,model.electorate):null);
    }
    rootNode.append(card);
   }

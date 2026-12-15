@@ -129,6 +129,8 @@
  Object.assign(versions,{'history-candidate-archive.js':'20261214-candidate-spectrum1','history-observation-ui.js':'20261215-candidate-history2'});
  Object.assign(versions,{'history-observation-ui.js':'20261215-spectrum-scope2','history-compare.js':'20261215-spectrum-inline1','history-2022.js':'20261215-spectrum-inline1'});
  Object.assign(versions,{'history-candidate-archive.js':'20261215-initial-winners1','history-observation-core.js':'20261215-polling-date1','history-observation-ui.js':'20261215-polling-date1'});
+ Object.assign(versions,{'history-core.js':'20261215-exact-candidate-order1','history-2022.js':'20261215-exact-candidate-order1'});
+ Object.assign(versions,{'history-observation-ui.js':'20261215-cross-overview-trends1','history-observation-core.js':'20261215-cross-overview-trends1','history-workspace.js':'20261215-cross-overview-trends1','history-2022.js':'20261215-cross-overview-trends1'});
  function createHistoryLoader({loadStyle,loadScript,getView,getCandidates=()=>null,preloadScripts=()=>{},getByElectionCore=()=>null,fetchByElection=(url,options)=>globalThis.fetch(url,options)}){
   let pending=null,trendPending=null,candidatePending=null,byPending=null,byCorePending=null,byDataPending=null;
   function load(){
