@@ -1,0 +1,22 @@
+name: Verify Wufong turnout provenance candidate
+on:
+  push:
+    branches: ['chat/20261215-wufong-turnout-source']
+permissions:
+  contents: read
+jobs:
+  scoped-provenance:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check both official source mirrors
+        run: |
+          node .candidate-wufong-replay.cjs
+          node --test tests/history-by-election-core.test.cjs tests/history-by-election-2007-taichung-joint.test.cjs
