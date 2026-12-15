@@ -150,8 +150,15 @@ def main():
         with urlopen(req,timeout=45) as response:
             json.load(response)
     def ancestor(older,newer):
-        return subprocess.run(['git','-C',str(a.repo),'merge-base','--is-ancestor',older,newer],
-                              stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL).returncode==0
+        if older==newer:
+            return True
+        if subprocess.run(['git','-C',str(a.repo),'merge-base','--is-ancestor',older,newer],
+                          stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL).returncode==0:
+            return True
+        # A shallow checkout may lack the release ancestor. GitHub compare
+        # operates on immutable SHAs, avoiding a full repository history fetch.
+        d=get('compare/'+older+'...'+newer)
+        return d.get('merge_base_commit',{}).get('sha')==older and d.get('status') in ('ahead','identical')
     assert_main(get,current)
     ledger=json.loads(git(a.repo,'show',current+':'+LEDGER))
     require(ledger.get('schemaVersion')==1,'unsupported receipt ledger')
