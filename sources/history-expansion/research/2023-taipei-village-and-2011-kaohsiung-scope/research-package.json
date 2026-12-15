@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "batchId": "pr335-taipei-2023-village-intake",
-  "baseSha": "fb08f3b19e4d56c6f663a6151c092153515e6b2d",
+  "baseSha": "472d60f9f0ee0511d0cc67e45836276f3a650d93",
   "owner": "eggroll",
   "tasks": [
     {
@@ -61,6 +61,21 @@
       "path": "loader-preview-receipt.md",
       "role": "remaining",
       "sha256": "d2129610911dfec7ba57d9f2454271ef3ec5e628e01b2aef3d8ee5074291c337"
+    },
+    {
+      "path": "check-scenario-routing.cjs",
+      "role": "replay",
+      "sha256": "1c7596d5fdf8fdaab5c31173803363fb35ca70fa41151961883ae1426cc001bf"
+    },
+    {
+      "path": "scenario-routing-receipt.json",
+      "role": "reconciliation",
+      "sha256": "7a046d19953bc53b8099a194c9a5f9c1692fc29e961c597cc10ae9705dbb57af"
+    },
+    {
+      "path": "SCENARIO-ROUTING-HANDOFF.md",
+      "role": "remaining",
+      "sha256": "912ca2400387c201c9c2805e26fcf83d1bb122f5025069498ca30104baa12263"
     }
   ],
   "evidence": [
