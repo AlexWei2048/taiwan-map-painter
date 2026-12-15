@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "batchId": "pr345-original-taipei-display-names",
-  "baseSha": "91fa2cd7102d66abe245eeebdd306761d2ed6e15",
+  "baseSha": "ac439afbc57e48e61079cd35eed1ddc3e48176a9",
   "owner": "eggroll",
   "tasks": [
     {
@@ -9,6 +9,12 @@
       "taskId": "3cdadd7af4f1b3b900d78cca",
       "scope": "1996-03-23 原台北县3个分乡标签的当届历史显示名；原始文本和分乡票不改",
       "state": "researching"
+    },
+    {
+      "queue": "regular",
+      "taskId": "3e07c72dcc96322d399ed8b3",
+      "scope": "1996-03-23原台北县7区域选区29分乡统计单元的三项票券附属值；不重报核心",
+      "state": "ready"
     }
   ],
   "files": [
@@ -51,6 +57,16 @@
       "path": "label-candidate-remaining.md",
       "role": "remaining",
       "sha256": "74c2e3ad17bcab689745272f30281a4ebfdf04863ba0f175ec39583cc5b02d8b"
+    },
+    {
+      "path": "accounting-intake.json",
+      "role": "candidate",
+      "sha256": "184b7b603686bc5a4aa842a23e63662b3bb91cbd4bed93cc5c3d7f57c7ecff42"
+    },
+    {
+      "path": "replay-ballot-accounting.py",
+      "role": "replay",
+      "sha256": "e2ba7c0a54c5610dbf723b129980b51fa44f3c3419dbe76c591ba021da02f8b7"
     }
   ],
   "evidence": [
@@ -58,6 +74,17 @@
       "id": "tp-results",
       "url": "https://web.cec.gov.tw/api/file/98b14b7c-1f22-4ec3-992f-bcf3e80d9f89.pdf",
       "locator": "原台北县选委会开票原表物理第1及3页（印409、411），乡镇名称栏",
+      "rawPath": "original-taipei-county.pdf",
+      "primary": {
+        "nccu": "unchecked",
+        "taiwanvotes": "unchecked",
+        "cec": "record"
+      }
+    },
+    {
+      "id": "tp-vote-accounting",
+      "url": "https://web.cec.gov.tw/api/file/98b14b7c-1f22-4ec3-992f-bcf3e80d9f89.pdf",
+      "locator": "原开票统计物理1–3页、印409–411，已领未投/发出/剩余票三原印栏：七区各列与乡镇，不取同PDF的少数民族页",
       "rawPath": "original-taipei-county.pdf",
       "primary": {
         "nccu": "unchecked",
@@ -892,11 +919,37 @@
         40814
       ],
       "total": 185028
+    },
+    {
+      "id": "county-optional-accounting-control",
+      "kind": "sum",
+      "parts": [
+        1628709,
+        19,
+        487899
+      ],
+      "total": 2116627
     }
   ],
   "candidates": [],
   "remaining": [
     "保留源值；交主Chat采用显示映射，通用标量工具不适用",
-    "不认定法定边界，亦不覆盖既有候选与票表"
+    "不认定法定边界，亦不覆盖既有候选与票表",
+    "附属统计108格不可替换核心四项；36项原印率只作证据，县合计是回加控制、不当独立新原印。",
+    "账项不改旧三名称候选状态，发布时不要把两个交付物捆绑验收。"
+  ],
+  "status": "ready",
+  "specializedCandidates": [
+    {
+      "path": "historical-label-candidate.json",
+      "previousBase": "91fa2cd7102d66abe245eeebdd306761d2ed6e15",
+      "role": "researching_display_mapping",
+      "manualReviewRequired": true
+    },
+    {
+      "path": "accounting-intake.json",
+      "role": "ready_for_optional_field_intake_review",
+      "manualReviewRequired": true
+    }
   ]
 }
