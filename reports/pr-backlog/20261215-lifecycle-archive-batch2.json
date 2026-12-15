@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "baselineMain": "3bc54bb13d681e441e239a9bf5dcebf91f5d40c8",
+  "scope": "archive only; actual values previously adopted per independent replay; pending release and online verification",
+  "records": [
+    {
+      "number": 148,
+      "headSha": "2fc675b61d940800446d684c5fc4b1d21e6d58e6",
+      "receipt": "https://github.com/AlexWei2048/taiwan-map-painter/pull/148#issuecomment-7727352867",
+      "additions": [
+        {
+          "path": "reports/research-handoffs/1999-assembly-by-election-official-yilan.md",
+          "blob": "145b65b28992dbf54cdc2c85fd1eff8c4c4f60bd"
+        },
+        {
+          "path": "sources/history-expansion/research/1999-assembly-by-election-official-yilan/verify.py",
+          "blob": "0da314ebfea9f8805028c2966426b0956497391c"
+        },
+        {
+          "path": "sources/history-expansion/research/1999-assembly-by-election-official-yilan/yilan-town-votes.tsv",
+          "blob": "7d8aee7b31ba8bafaa08551fd231b958cca5a435"
+        }
+      ],
+      "existing": [
+        {
+          "path": "sources/history-expansion/research/1999-assembly-by-election-official-yilan/evidence.json",
+          "originalBlob": "b61abb2aca3a1aa05294974f951348a0f8bfde60",
+          "mainBlob": "f882f27f63679c5d2a33813f11a1be710b5b06ae",
+          "decision": "preserve main enhanced version; original fields structurally identical plus main_verification, no overwrite"
+        }
+      ]
+    },
+    {
+      "number": 149,
+      "headSha": "e2cdbbb6c2099cbfb99f4b03363b667654253944",
+      "receipt": "https://github.com/AlexWei2048/taiwan-map-painter/pull/149#issuecomment-7727352555",
+      "additions": [
+        {
+          "path": "reports/research-handoffs/1993-1999-assembly-by-election-scope.md",
+          "blob": "a27a4a63a92a07fd58dea50036630476500e07a5"
+        },
+        {
+          "path": "sources/history-expansion/research/1993-1999-assembly-by-election-scope/evidence.json",
+          "blob": "ef419e6667d53f0d5f27fe96c219c9ee61272f3c"
+        },
+        {
+          "path": "sources/history-expansion/research/1993-1999-assembly-by-election-scope/verify.py",
+          "blob": "48278e13f5bc0b2cd1d51b58fb2741bd274d941e"
+        }
+      ],
+      "existing": []
+    }
+  ],
+  "closedStudy": {
+    "number": 568,
+    "headSha": "e03cb1d1f8587ed4838a98e0016a039150a81bd6",
+    "state": "Closed",
+    "receipt": "https://github.com/AlexWei2048/taiwan-map-painter/pull/568#issuecomment-7727555871",
+    "taskKeys": [
+      "4389e2dc813bd6817df50ff0"
+    ],
+    "remaining": [
+      "original candidate return",
+      "nonwinner nomination and number"
+    ],
+    "dataIncrement": 0
+  },
+  "miaoli": {
+    "researchPRs": [
+      731,
+      732,
+      734
+    ],
+    "state": "staged_candidate",
+    "replayRun": 49490547255,
+    "replayArtifact": 16854878196,
+    "stageRun": 49490893470,
+    "stageArtifact": 16856246346,
+    "stationRows": 1016,
+    "candidateVoteCells": 2193,
+    "statisticFields": 4064,
+    "registeredVoterControlsAlreadyArchived": 1016,
+    "productionIncrement": 0,
+    "onlineIncrement": 0
+  }
+}

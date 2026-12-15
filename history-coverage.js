@@ -5024,7 +5024,7 @@ if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Pr
    detail.append(element('p',r.state==='na'?'本届该范围不适用。':r.state==='unknown'?'当届适用范围待核实，暂不认定为缺档。':r.state==='error'?'源文件读取失败，需复查。':'该范围尚无正式村里分片。核实原始票种、当届名录、统计口径及边界后方可评价。','data-help'));return;
   }
   detail.append(element('p',(showCounts?'原始单元 '+r.units+'，合并单元 '+r.combined+(r.unresolved?'，范围待核 '+r.unresolved:'')+'，票格 '+r.cells+'，':'')+'缺代码 '+r.missingCodes+'，单村里参考匹配 '+r.matched+'，整组显示 '+(r.combinedReferences??'待核')+'，已核当届边界 '+r.exactBoundaries+'，明确对应投开票所 '+r.stations+'，上级对账 '+r.checks+' 项。','data-help'));
-  if(r.precinctFile&&/^assets\/village-precincts\/\d{4}-[a-z]+-[a-z]+(?:-city|-prv)?\.json$/.test(r.precinctFile)){
+  if(r.precinctFile&&(/^assets\/village-precincts\/\d{4}-[a-z]+-[a-z]+(?:-city|-prv)?\.json$/.test(r.precinctFile)||/^assets\/village-precincts\/2026-(mayor|township)-regional-miaoli\.json$/.test(r.precinctFile))){
    const link=element('a','下载本批投开票所明细（JSON）');
    link.href=r.precinctFile;link.download=r.precinctFile.split('/').pop();detail.append(link);
   }

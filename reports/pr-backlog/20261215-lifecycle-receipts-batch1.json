@@ -1,0 +1,640 @@
+{
+  "schemaVersion": 1,
+  "baseSha": "c31307457f1fb732cda04fd538d7b0fcf0592877",
+  "scope": "Incremental lifecycle receipts; candidate only, no inferred completeness; evidence archive separate from adoption; not a full inventory",
+  "records": [
+    {
+      "number": 104,
+      "githubState": "Closed",
+      "headSha": "780ca5ef6796ab9696bef8ecc13171190f228d84",
+      "mergeSha": null,
+      "implementationState": "research_scope_closed",
+      "reason": "1994 governor: 1680 town cells, 336 towns, 8405930 valid votes; 1677 printed + 3 omitted; Baisha 68",
+      "receipt": "https://github.com/AlexWei2048/taiwan-map-painter/pull/104#issuecomment-7727436088",
+      "releaseVerification": {
+        "baseSha": "c31307457f1fb732cda04fd538d7b0fcf0592877",
+        "existingVerifyLiveRun": 49483960742,
+        "reused": true,
+        "newByteCheck": false
+      },
+      "evidenceFiles": [
+        {
+          "path": "reports/research-handoffs/1994-governor-nccu-direct-and-hsinchu.md",
+          "headBlob": "31096db2a6bc59679ddd5757787a09a863cbbcac",
+          "mainBlob": "07ac27b8e234f926e3fc6af32fa6607ae71c5b92",
+          "comparison": "different"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-governor-nccu-direct-and-hsinchu/check.py",
+          "headBlob": "eb68eb216f2af112719330c3aaa11a4fe5e7a918",
+          "mainBlob": "eb68eb216f2af112719330c3aaa11a4fe5e7a918",
+          "comparison": "identical"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-governor-nccu-direct-and-hsinchu/county-verification-summary.csv",
+          "headBlob": "09bff4970876ef34a67f92d9411df7aade7a54eb",
+          "mainBlob": "09bff4970876ef34a67f92d9411df7aade7a54eb",
+          "comparison": "identical"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-governor-nccu-direct-and-hsinchu/source-evidence.json",
+          "headBlob": "b53b019c13e67b9dab8df71291d2863259daa10a",
+          "mainBlob": "61561f36538d486ba13cb43e2cd4240f1fbf7114",
+          "comparison": "different"
+        }
+      ],
+      "assets": [
+        {
+          "path": "reports/history-expansion-governor-1994-nccu-direct-integration.json",
+          "mainBlob": "a1d30629df6c4b8af6becb9ac01e06974b5b0a1b"
+        },
+        {
+          "path": "assets/history-governor-1994.json",
+          "mainBlob": "f407b1c8fda51f3b85df0b6046a5503984bf1468"
+        }
+      ],
+      "taskKeys": [],
+      "remaining": [
+        "preserve printed 65 variant, exact historic boundary and independent local statistics gaps"
+      ],
+      "actualDataIncrement": 0,
+      "onlineDataIncrement": 0,
+      "reviewDepth": "main assets and scope closure, reuse independent replay"
+    },
+    {
+      "number": 107,
+      "githubState": "Closed",
+      "headSha": "d5ba85fca71737af4b2d23d27be5d2406b802925",
+      "mergeSha": null,
+      "implementationState": "research_scope_closed",
+      "reason": "1994 provincial review and 1996 plains-south by-election adopted in actual coverage loader; 44337 registered, 16507 ballots; candidate votes null",
+      "receipt": "https://github.com/AlexWei2048/taiwan-map-painter/pull/107#issuecomment-7727453102",
+      "releaseVerification": {
+        "baseSha": "c31307457f1fb732cda04fd538d7b0fcf0592877",
+        "existingVerifyLiveRun": 49483960742,
+        "reused": true,
+        "newByteCheck": false
+      },
+      "evidenceFiles": [
+        {
+          "path": "reports/research-handoffs/1994-1996-provincial-direct-and-by-election.md",
+          "headBlob": "b8c9000185ebd213cdc9497ef36c7cc6e39a6948",
+          "mainBlob": "b8c9000185ebd213cdc9497ef36c7cc6e39a6948",
+          "comparison": "identical"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-1996-provincial-direct-and-by-election/by-election-staging.json",
+          "headBlob": "3a8b2e31c39d777af00029e31c88b602ece57c10",
+          "mainBlob": "5c1e7aaf3f1649bc1d022b38fd67cf8275d6e16b",
+          "comparison": "different"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-1996-provincial-direct-and-by-election/direct-verification.json",
+          "headBlob": "c11daa6c6aa8ff9b88e1d5c8df8142db2e799e0f",
+          "mainBlob": "d4912fe6ec21601abd14e56ee67800a117eef6e7",
+          "comparison": "different"
+        }
+      ],
+      "assets": [
+        {
+          "path": "history-coverage.js",
+          "mainBlob": "47e5b2fe35affe79c3e607f963dd315c6b103e89"
+        },
+        {
+          "path": "reports/provincial-council-by-election-completeness.json",
+          "mainBlob": "ea2ef732ef32caaf339c3fdb6fcecfb8a3437fe1"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-1996-provincial-direct-and-by-election/by-election-staging.json",
+          "mainBlob": "5c1e7aaf3f1649bc1d022b38fd67cf8275d6e16b"
+        }
+      ],
+      "taskKeys": [
+        "by:provincial-council:1996-05-12:plains-south"
+      ],
+      "remaining": [
+        "11 remaining by-election fields, 1994 minority local tables and boundary"
+      ],
+      "actualDataIncrement": 0,
+      "onlineDataIncrement": 0,
+      "reviewDepth": "main assets and scope closure, reuse independent replay"
+    },
+    {
+      "number": 148,
+      "githubState": "Open",
+      "headSha": "2fc675b61d940800446d684c5fc4b1d21e6d58e6",
+      "mergeSha": null,
+      "implementationState": "adopted_values_archive_pending",
+      "reason": "Eggroll reports 1999 Yilan by-election six towns 12 candidate cells adopted; original evidence differs or absent, no closure",
+      "receipt": "https://github.com/AlexWei2048/taiwan-map-painter/pull/148#issuecomment-7727352867",
+      "releaseVerification": {
+        "baseSha": "c31307457f1fb732cda04fd538d7b0fcf0592877",
+        "existingVerifyLiveRun": 49483960742,
+        "reused": true,
+        "newByteCheck": false
+      },
+      "evidenceFiles": [
+        {
+          "path": "reports/research-handoffs/1999-assembly-by-election-official-yilan.md",
+          "headBlob": "145b65b28992dbf54cdc2c85fd1eff8c4c4f60bd",
+          "mainBlob": null,
+          "comparison": "absent"
+        },
+        {
+          "path": "sources/history-expansion/research/1999-assembly-by-election-official-yilan/evidence.json",
+          "headBlob": "b61abb2aca3a1aa05294974f951348a0f8bfde60",
+          "mainBlob": "f882f27f63679c5d2a33813f11a1be710b5b06ae",
+          "comparison": "different"
+        },
+        {
+          "path": "sources/history-expansion/research/1999-assembly-by-election-official-yilan/verify.py",
+          "headBlob": "0da314ebfea9f8805028c2966426b0956497391c",
+          "mainBlob": null,
+          "comparison": "absent"
+        },
+        {
+          "path": "sources/history-expansion/research/1999-assembly-by-election-official-yilan/yilan-town-votes.tsv",
+          "headBlob": "7d8aee7b31ba8bafaa08551fd231b958cca5a435",
+          "mainBlob": null,
+          "comparison": "absent"
+        }
+      ],
+      "assets": [],
+      "taskKeys": [],
+      "remaining": [
+        "archive and compare evidence; township four statistics and incumbency"
+      ],
+      "actualDataIncrement": 0,
+      "onlineDataIncrement": 0,
+      "reviewDepth": "main blob comparison plus referenced independent replay; candidate/remaining scope not newly accepted"
+    },
+    {
+      "number": 149,
+      "githubState": "Open",
+      "headSha": "e2cdbbb6c2099cbfb99f4b03363b667654253944",
+      "mergeSha": null,
+      "implementationState": "adopted_values_archive_pending",
+      "reason": "Eggroll reports Taichung six towns and Tainan four historical districts adopted; original evidence not in main",
+      "receipt": "https://github.com/AlexWei2048/taiwan-map-painter/pull/149#issuecomment-7727352555",
+      "releaseVerification": {
+        "baseSha": "c31307457f1fb732cda04fd538d7b0fcf0592877",
+        "existingVerifyLiveRun": 49483960742,
+        "reused": true,
+        "newByteCheck": false
+      },
+      "evidenceFiles": [
+        {
+          "path": "reports/research-handoffs/1993-1999-assembly-by-election-scope.md",
+          "headBlob": "a27a4a63a92a07fd58dea50036630476500e07a5",
+          "mainBlob": null,
+          "comparison": "absent"
+        },
+        {
+          "path": "sources/history-expansion/research/1993-1999-assembly-by-election-scope/evidence.json",
+          "headBlob": "ef419e6667d53f0d5f27fe96c219c9ee61272f3c",
+          "mainBlob": null,
+          "comparison": "absent"
+        },
+        {
+          "path": "sources/history-expansion/research/1993-1999-assembly-by-election-scope/verify.py",
+          "headBlob": "48278e13f5bc0b2cd1d51b58fb2741bd274d941e",
+          "mainBlob": null,
+          "comparison": "absent"
+        }
+      ],
+      "assets": [],
+      "taskKeys": [],
+      "remaining": [
+        "retain printed 17.65% evidence; archive; not exact boundary"
+      ],
+      "actualDataIncrement": 0,
+      "onlineDataIncrement": 0,
+      "reviewDepth": "main blob comparison plus referenced independent replay; candidate/remaining scope not newly accepted"
+    },
+    {
+      "number": 731,
+      "githubState": "Merged",
+      "headSha": "ce3efd25bdd4dc8048b3e0e1882500f00dffc3fc",
+      "mergeSha": "6e4644b8f10aa1cdf02f9ec866648ea700eccc52",
+      "implementationState": "partially_implemented",
+      "reason": "Eggroll reports 1524 council station-ballot groups adopted; 1016 mayor/township groups remain separate from village",
+      "receipt": "https://github.com/AlexWei2048/taiwan-map-painter/issues/901#issuecomment-7727365338",
+      "releaseVerification": {
+        "baseSha": "c31307457f1fb732cda04fd538d7b0fcf0592877",
+        "existingVerifyLiveRun": 49483960742,
+        "reused": true,
+        "newByteCheck": false
+      },
+      "evidenceFiles": [
+        {
+          "path": "reports/research-handoffs/2026-12-12-2026-miaoli-precinct-turnout.md",
+          "headBlob": "ed77e2a26900b529493d398c06a65c127a55b06d",
+          "mainBlob": "ed77e2a26900b529493d398c06a65c127a55b06d",
+          "comparison": "identical"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-miaoli-precinct-turnout/crosscheck.json",
+          "headBlob": "518c53fb42161524ca48df5713ad164ef30cd9d9",
+          "mainBlob": "518c53fb42161524ca48df5713ad164ef30cd9d9",
+          "comparison": "identical"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-miaoli-precinct-turnout/inputs.tsv",
+          "headBlob": "6d75519da95f281290c1576687cea81091e234a9",
+          "mainBlob": "6d75519da95f281290c1576687cea81091e234a9",
+          "comparison": "identical"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-miaoli-precinct-turnout/ledger-entry.json",
+          "headBlob": "1de8f609d547380b39c197ba0de49262cf668a4d",
+          "mainBlob": "1de8f609d547380b39c197ba0de49262cf668a4d",
+          "comparison": "identical"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-miaoli-precinct-turnout/official-cec-fragments.tar.gz",
+          "headBlob": "2db841b198c2d3d1633d1c1537a23233ad113054",
+          "mainBlob": "2db841b198c2d3d1633d1c1537a23233ad113054",
+          "comparison": "identical"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-miaoli-precinct-turnout/source-manifest.json",
+          "headBlob": "45fd1f9d3b07e05b8014173eecfeac9119c98f23",
+          "mainBlob": "45fd1f9d3b07e05b8014173eecfeac9119c98f23",
+          "comparison": "identical"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-miaoli-precinct-turnout/station-voting-statistics.csv.gz",
+          "headBlob": "d1ddf2c1de8613766a553b2f74f1a61efb1b427f",
+          "mainBlob": "d1ddf2c1de8613766a553b2f74f1a61efb1b427f",
+          "comparison": "identical"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-miaoli-precinct-turnout/verify.py",
+          "headBlob": "b893264803364e88275f2a63296a737f719bb4ee",
+          "mainBlob": "b893264803364e88275f2a63296a737f719bb4ee",
+          "comparison": "identical"
+        }
+      ],
+      "assets": [
+        {
+          "path": "assets/village-precincts/2026-council-intake.json",
+          "mainBlob": "6242996bd75cff20d127e47927e7b0cd982e1ec4"
+        },
+        {
+          "path": "assets/village-elections/2026-mayor-regional/10005.json",
+          "mainBlob": "afdb6a3e72aed098c29a05fd06b67f2663fe4131"
+        },
+        {
+          "path": "assets/village-elections/2026-township-regional/10005.json",
+          "mainBlob": "3feeaca61691afbfbca3edc66a2cbb8b66032280"
+        }
+      ],
+      "taskKeys": [],
+      "remaining": [
+        "verify target for 4064 statistics fields including 1016 previously registered denominators; no new village votes"
+      ],
+      "actualDataIncrement": 0,
+      "onlineDataIncrement": 0,
+      "reviewDepth": "main blob comparison plus referenced independent replay; candidate/remaining scope not newly accepted"
+    },
+    {
+      "number": 734,
+      "githubState": "Merged",
+      "headSha": "b420dba1c4a4964cde42725985ed8618848a7fa3",
+      "mergeSha": "6e4644b8f10aa1cdf02f9ec866648ea700eccc52",
+      "implementationState": "partially_implemented",
+      "reason": "Eggroll reports archived 508 stations 1177 candidate cells, 18 contests 39 candidates; village totals already match",
+      "receipt": "https://github.com/AlexWei2048/taiwan-map-painter/issues/901#issuecomment-7727365338",
+      "releaseVerification": {
+        "baseSha": "c31307457f1fb732cda04fd538d7b0fcf0592877",
+        "existingVerifyLiveRun": 49483960742,
+        "reused": true,
+        "newByteCheck": false
+      },
+      "evidenceFiles": [
+        {
+          "path": "reports/research-handoffs/2026-12-12-2026-miaoli-township-precinct-votes.md",
+          "headBlob": "ce57c41daa47bd20b305507ee26faf1147bf3aac",
+          "mainBlob": "ce57c41daa47bd20b305507ee26faf1147bf3aac",
+          "comparison": "identical"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-miaoli-township-precinct-votes/cec-source-01.tar.gz",
+          "headBlob": "3eaa14134b54be100fed04c25d2e030f9ed0ee97",
+          "mainBlob": "3eaa14134b54be100fed04c25d2e030f9ed0ee97",
+          "comparison": "identical"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-miaoli-township-precinct-votes/cec-source-02.tar.gz",
+          "headBlob": "484b280e5997464d48eae393bc0535f4bea572cc",
+          "mainBlob": "484b280e5997464d48eae393bc0535f4bea572cc",
+          "comparison": "identical"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-miaoli-township-precinct-votes/cec-source-03.tar.gz",
+          "headBlob": "5e89384608c82b42949c64d8a81475a238acddaf",
+          "mainBlob": "5e89384608c82b42949c64d8a81475a238acddaf",
+          "comparison": "identical"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-miaoli-township-precinct-votes/cec-source-04.tar.gz",
+          "headBlob": "8a211140af1ba008e6c7139437c65e6f8e999d54",
+          "mainBlob": "8a211140af1ba008e6c7139437c65e6f8e999d54",
+          "comparison": "identical"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-miaoli-township-precinct-votes/cec-source-05.tar.gz",
+          "headBlob": "b85ffb92e52a4ada9596748e0419f0bfebf77afc",
+          "mainBlob": "b85ffb92e52a4ada9596748e0419f0bfebf77afc",
+          "comparison": "identical"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-miaoli-township-precinct-votes/crosscheck.json",
+          "headBlob": "4ae5e1ac74998ef0b342ba4d509bfeb9e358d9d3",
+          "mainBlob": "4ae5e1ac74998ef0b342ba4d509bfeb9e358d9d3",
+          "comparison": "identical"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-miaoli-township-precinct-votes/ledger-entry.json",
+          "headBlob": "73611d888c07707cfdffe35224726a873f50eace",
+          "mainBlob": "73611d888c07707cfdffe35224726a873f50eace",
+          "comparison": "identical"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-miaoli-township-precinct-votes/source-manifest.json",
+          "headBlob": "ea5114e513aca4b940ce6ed82509d3950831d70e",
+          "mainBlob": "ea5114e513aca4b940ce6ed82509d3950831d70e",
+          "comparison": "identical"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-miaoli-township-precinct-votes/station-candidate-votes.csv.gz",
+          "headBlob": "e1ea99b42abd47231347043a08c93db1ce6b6a80",
+          "mainBlob": "e1ea99b42abd47231347043a08c93db1ce6b6a80",
+          "comparison": "identical"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-miaoli-township-precinct-votes/verify.py",
+          "headBlob": "25bedf9f238a062463e6b7e9361f0aec8e286a88",
+          "mainBlob": "25bedf9f238a062463e6b7e9361f0aec8e286a88",
+          "comparison": "identical"
+        }
+      ],
+      "assets": [
+        {
+          "path": "assets/village-elections/2026-township-regional/10005.json",
+          "mainBlob": "3feeaca61691afbfbca3edc66a2cbb8b66032280"
+        }
+      ],
+      "taskKeys": [
+        "village-scope:township:2026:苗栗县"
+      ],
+      "remaining": [
+        "station-level intake/loader preflight; do not duplicate village votes"
+      ],
+      "actualDataIncrement": 0,
+      "onlineDataIncrement": 0,
+      "reviewDepth": "main blob comparison plus referenced independent replay; candidate/remaining scope not newly accepted"
+    },
+    {
+      "number": 738,
+      "githubState": "Merged",
+      "headSha": "f19bc6131b42312519685c7cd5a57b59a89ee68e",
+      "mergeSha": "6e4644b8f10aa1cdf02f9ec866648ea700eccc52",
+      "implementationState": "adopted_station_values_mapping_pending",
+      "reason": "Eggroll reports 2032 candidate station cells already adopted, including 1120 explicit zeros",
+      "receipt": "https://github.com/AlexWei2048/taiwan-map-painter/issues/901#issuecomment-7727365338",
+      "releaseVerification": {
+        "baseSha": "c31307457f1fb732cda04fd538d7b0fcf0592877",
+        "existingVerifyLiveRun": 49483960742,
+        "reused": true,
+        "newByteCheck": false
+      },
+      "evidenceFiles": [
+        {
+          "path": "reports/research-handoffs/2026-miaoli-indigenous-council-precinct-votes.md",
+          "headBlob": "c43814e10b5d7e632c46b6ebb47f036a762fb178",
+          "mainBlob": "c43814e10b5d7e632c46b6ebb47f036a762fb178",
+          "comparison": "identical"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-miaoli-indigenous-council-precinct-votes/candidate-display-pairs.json",
+          "headBlob": "ff9f2712294b0b50f5a7c44da020e1be6c31ac4e",
+          "mainBlob": "ff9f2712294b0b50f5a7c44da020e1be6c31ac4e",
+          "comparison": "identical"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-miaoli-indigenous-council-precinct-votes/cec-source-01.tar.gz",
+          "headBlob": "6d544fcd9ac9d9093c87dc876021069002a2217c",
+          "mainBlob": "6d544fcd9ac9d9093c87dc876021069002a2217c",
+          "comparison": "identical"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-miaoli-indigenous-council-precinct-votes/cec-source-02.tar.gz",
+          "headBlob": "ca0fd6b8cb58393ca1dd29ad88532fb2936b1dec",
+          "mainBlob": "ca0fd6b8cb58393ca1dd29ad88532fb2936b1dec",
+          "comparison": "identical"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-miaoli-indigenous-council-precinct-votes/cec-source-03.tar.gz",
+          "headBlob": "393e23232431a5e6ad82295cc09d026b6f4be2b3",
+          "mainBlob": "393e23232431a5e6ad82295cc09d026b6f4be2b3",
+          "comparison": "identical"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-miaoli-indigenous-council-precinct-votes/cec-source-04.tar.gz",
+          "headBlob": "fa83e2fe005aa582c4a122db37964ff9cf5b741c",
+          "mainBlob": "fa83e2fe005aa582c4a122db37964ff9cf5b741c",
+          "comparison": "identical"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-miaoli-indigenous-council-precinct-votes/cec-source-05.tar.gz",
+          "headBlob": "054b0ac8eb1dee508d8641bca68a8b12a2c8e145",
+          "mainBlob": "054b0ac8eb1dee508d8641bca68a8b12a2c8e145",
+          "comparison": "identical"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-miaoli-indigenous-council-precinct-votes/cec-source-06.tar.gz",
+          "headBlob": "0a0e4e7895328b359cf1a882cb71b68486b92d73",
+          "mainBlob": "0a0e4e7895328b359cf1a882cb71b68486b92d73",
+          "comparison": "identical"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-miaoli-indigenous-council-precinct-votes/cec-source-07.tar.gz",
+          "headBlob": "8b84bedf6d3c9cdaac36bad2762d5615ed41c2a1",
+          "mainBlob": "8b84bedf6d3c9cdaac36bad2762d5615ed41c2a1",
+          "comparison": "identical"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-miaoli-indigenous-council-precinct-votes/cec-source-08.tar.gz",
+          "headBlob": "f8672fc7546e05fdcb9eab1971949a479a803d8b",
+          "mainBlob": "f8672fc7546e05fdcb9eab1971949a479a803d8b",
+          "comparison": "identical"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-miaoli-indigenous-council-precinct-votes/cec-source-09.tar.gz",
+          "headBlob": "bd57dab568896bd66fcef00f04a55e4a4015f20c",
+          "mainBlob": "bd57dab568896bd66fcef00f04a55e4a4015f20c",
+          "comparison": "identical"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-miaoli-indigenous-council-precinct-votes/cec-source-10.tar.gz",
+          "headBlob": "7f557b99e46cca60f33751b14efb220c9cfabd91",
+          "mainBlob": "7f557b99e46cca60f33751b14efb220c9cfabd91",
+          "comparison": "identical"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-miaoli-indigenous-council-precinct-votes/crosscheck.json",
+          "headBlob": "7040c796d8f4e73eab8fa56e4f3f5026f5579379",
+          "mainBlob": "7040c796d8f4e73eab8fa56e4f3f5026f5579379",
+          "comparison": "identical"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-miaoli-indigenous-council-precinct-votes/inputs.tsv",
+          "headBlob": "7d8957505e80032826a2fc640dd2cc073f0b605d",
+          "mainBlob": "7d8957505e80032826a2fc640dd2cc073f0b605d",
+          "comparison": "identical"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-miaoli-indigenous-council-precinct-votes/ledger-entry.json",
+          "headBlob": "5bf949410a9864f2b656ce5bcb3e6f568ee334d1",
+          "mainBlob": "5bf949410a9864f2b656ce5bcb3e6f568ee334d1",
+          "comparison": "identical"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-miaoli-indigenous-council-precinct-votes/source-manifest.json",
+          "headBlob": "62545f6a14a71724358d6f31a603419265f29d6a",
+          "mainBlob": "62545f6a14a71724358d6f31a603419265f29d6a",
+          "comparison": "identical"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-miaoli-indigenous-council-precinct-votes/station-candidate-votes.csv.gz",
+          "headBlob": "b421ccc31cfea3227b473c4ad30981aae762e98a",
+          "mainBlob": "b421ccc31cfea3227b473c4ad30981aae762e98a",
+          "comparison": "identical"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-miaoli-indigenous-council-precinct-votes/verify.py",
+          "headBlob": "b5add2c5b3225acacbd03f07423befc1f09e62c4",
+          "mainBlob": "b5add2c5b3225acacbd03f07423befc1f09e62c4",
+          "comparison": "identical"
+        }
+      ],
+      "assets": [
+        {
+          "path": "assets/village-precincts/2026-council-plains.json",
+          "mainBlob": "f7af696e4f17acad8227fcef6578ca215ecb9f8f"
+        },
+        {
+          "path": "assets/village-precincts/2026-council-mountain.json",
+          "mainBlob": "dbe70d913b94d3e96cc98af3c53a2599b007a71d"
+        }
+      ],
+      "taskKeys": [
+        "53120929cfb0e527c3f5bdc6"
+      ],
+      "remaining": [
+        "mapping and independent source task remain"
+      ],
+      "actualDataIncrement": 0,
+      "onlineDataIncrement": 0,
+      "reviewDepth": "main blob comparison plus referenced independent replay; candidate/remaining scope not newly accepted"
+    },
+    {
+      "number": 791,
+      "githubState": "Closed",
+      "headSha": "19303ed2780c264b71b325ae5839944b920ba097",
+      "mergeSha": null,
+      "implementationState": "closed_adopted",
+      "reason": "Eggroll reports 10 village records and 11 station references; signed winner notice now adopted; not independent station data or exact boundary",
+      "receipt": "https://github.com/AlexWei2048/taiwan-map-painter/issues/901#issuecomment-7727365338",
+      "releaseVerification": {
+        "baseSha": "c31307457f1fb732cda04fd538d7b0fcf0592877",
+        "existingVerifyLiveRun": 49483960742,
+        "reused": true,
+        "newByteCheck": false
+      },
+      "evidenceFiles": [
+        {
+          "path": "reports/research-handoffs/2026-taoyuan-fuxing-district-executive-village-returns.md",
+          "headBlob": "3b84b5add880278304fe09c6e7df37b893c9e023",
+          "mainBlob": "3b84b5add880278304fe09c6e7df37b893c9e023",
+          "comparison": "identical"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-fuxing-district-executive-village-returns/metrics.json",
+          "headBlob": "03f2d0461cae33d74a1973e646c4b48f7f12cb2a",
+          "mainBlob": "03f2d0461cae33d74a1973e646c4b48f7f12cb2a",
+          "comparison": "identical"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-fuxing-district-executive-village-returns/official-results-and-village-csv.tar.gz",
+          "headBlob": "fed8a9c41b99506251babfca1320e4d05e4e4384",
+          "mainBlob": "fed8a9c41b99506251babfca1320e4d05e4e4384",
+          "comparison": "identical"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-fuxing-district-executive-village-returns/page-index.json",
+          "headBlob": "3e8dbfbe0ea5e382221c5d63817efb2b552f4f55",
+          "mainBlob": "3e8dbfbe0ea5e382221c5d63817efb2b552f4f55",
+          "comparison": "identical"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-fuxing-district-executive-village-returns/research-record.json",
+          "headBlob": "ca1adbc6a894d08d82d27f855bf8aa2b7f8fd578",
+          "mainBlob": "ca1adbc6a894d08d82d27f855bf8aa2b7f8fd578",
+          "comparison": "identical"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-fuxing-district-executive-village-returns/sources.json",
+          "headBlob": "246994baa90e3683774f456680fd324228af29ca",
+          "mainBlob": "246994baa90e3683774f456680fd324228af29ca",
+          "comparison": "identical"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-fuxing-district-executive-village-returns/station-returns.json",
+          "headBlob": "54e9d4b611a6ca02c5f74cb428f7325ac2adca57",
+          "mainBlob": "54e9d4b611a6ca02c5f74cb428f7325ac2adca57",
+          "comparison": "identical"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-fuxing-district-executive-village-returns/verify.py",
+          "headBlob": "84857fdfcc7cbbb293eed19cc831f5fe7a525ac0",
+          "mainBlob": "84857fdfcc7cbbb293eed19cc831f5fe7a525ac0",
+          "comparison": "identical"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-fuxing-district-executive-village-returns/village-returns.json",
+          "headBlob": "87ad61e48f2d6040e363ee6998fc44219968d7c7",
+          "mainBlob": "87ad61e48f2d6040e363ee6998fc44219968d7c7",
+          "comparison": "identical"
+        }
+      ],
+      "assets": [
+        {
+          "path": "assets/history-2026-winner-notices.json",
+          "mainBlob": "7544e43af165cf8c31a1985ca518b4edb3ea5a4d"
+        }
+      ],
+      "taskKeys": [
+        "township:68000:68000130"
+      ],
+      "remaining": [
+        "historical geometry and distinct station-data scope not certified"
+      ],
+      "actualDataIncrement": 0,
+      "onlineDataIncrement": 0,
+      "reviewDepth": "main blob comparison plus referenced independent replay; candidate/remaining scope not newly accepted"
+    }
+  ],
+  "counts": {
+    "reviewedRecords": 8,
+    "closedThisRound": 2,
+    "formalDataIncrement": 0,
+    "onlineDataIncrement": 0,
+    "evidenceFilesNewlyArchived": 0
+  },
+  "limitations": [
+    "Formal audit ledger not yet merged. Existing verify-live and Eggroll replay reused, no new external source replay or online byte retrieval this round.",
+    "Missing or changed evidence files are not inferred as absent research. Remaining fields are preserved; no task deletion."
+  ]
+}
