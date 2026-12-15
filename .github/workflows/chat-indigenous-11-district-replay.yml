@@ -6,7 +6,7 @@ permissions:
   contents: read
 jobs:
   replay:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
@@ -34,6 +34,7 @@ jobs:
           echo '2c8424c927872bcdcd7148b99321f9e6c46781652575c2a03ae254ed74c56a2f  /tmp/yunlin.pdf' | sha256sum -c
           python -m pip install xlrd==2.0.1
           command -v pdftotext || (sudo apt-get update && sudo apt-get install -y poppler-utils)
+          pdftotext -v
       - name: Reproduce all three candidates
         shell: bash
         run: |
