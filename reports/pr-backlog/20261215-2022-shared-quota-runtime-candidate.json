@@ -1,0 +1,20 @@
+{
+  "baselineMain": "5801f75aa39a97ae505ed9eb963667636c3d5001",
+  "sourcePR": 157,
+  "sourceHead": "7facc18eaecdaa4626ae7585d2ce0dac934466da",
+  "sourceCandidateBlob": "0cd19902c58c7977a77f6c02cdd53d0c14b9563f",
+  "scope": "candidate runtime and metadata only",
+  "sourceDocument": "https://web.cec.gov.tw/api/file/72529fa8-25c6-4260-bcbc-7de268017766.pdf",
+  "sourceSha256": "becab69e962574306eb572633e72a820d9f1bbf58b33d66fdc03c0d40aaa3bfb",
+  "groups": 10,
+  "members": 35,
+  "scalarSeats": 155,
+  "sharedSeats": 6,
+  "totalLegalWomenSeats": 161,
+  "totalCouncilSeats": 910,
+  "positiveGroupMembers": 21,
+  "zeroGroupMembers": 14,
+  "rawSnapshotUnchanged": true,
+  "limitations": "Prior main-chat receipt independently matched IDs; this turn rechecked raw and metadata against fixed group candidate. Original PDF not independently opened in this turn; full source, Node, audit and browser tests still pending. No production release; no vote or boundary increment.",
+  "legacyScalar": "Metadata retains original scalar zero in grouped rows; runtime positive group uses null plus complete group, zero group uses zero. Never allocate group seats."
+}

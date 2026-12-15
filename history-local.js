@@ -537,15 +537,24 @@
   const counts=new Map();
   for(const c of shard.candidacies)if(c.elected_official===true)counts.set(c.contest_id,(counts.get(c.contest_id)||0)+1);
   if(metadata.year!==2022||index.size!==215||metadata.rows.length!==215)throw Error('2022议员选区索引异常');
-  const matched=new Set();let seats=0;
+  const matched=new Set(),shared=new Map();let seats=0;
   const contests=shard.contests.map(d=>{
    if(!councilIds.has(d.election_id))return d;
    const k=key(d.county_name,d.electorate,d.district_number||number(d.district_name)),m=index.get(k);
    if(!m||matched.has(k)||!Number.isInteger(m.seats)||m.seats<1||!Number.isInteger(m.womenReserved)||!Array.isArray(m.scopeTowns)||!m.scopeTowns.length||counts.get(d.contest_id)!==m.seats)throw Error('2022议员选区核验失败：'+k);
    matched.add(k);seats+=m.seats;
+   const group=m.womenReservedGroup;
+   if(group){
+    if(m.womenReserved!==0||!group.id||!group.source||!Number.isInteger(group.reserved)||group.reserved<0||!Array.isArray(group.contestIds)||group.contestIds.length<2||new Set(group.contestIds).size!==group.contestIds.length||!group.contestIds.includes(d.contest_id)||!Array.isArray(group.districts)||group.districts.length!==group.contestIds.length||!group.districts.includes(m.number)||key(group.county,group.electorate,m.number)!==k)throw Error('2022共享妇保选区核验失败：'+k);
+    const entry=shared.get(group.id)||{group,ids:new Set(),numbers:new Set(),seats:0};
+    if(JSON.stringify(entry.group)!==JSON.stringify(group)||entry.ids.has(d.contest_id)||entry.numbers.has(m.number))throw Error('2022共享妇保组重复或不一致：'+group.id);
+    entry.ids.add(d.contest_id);entry.numbers.add(m.number);entry.seats+=m.seats;shared.set(group.id,entry);
+    return {...d,seats:m.seats,reserved_seats:group.reserved===0?0:null,reserved_seats_group:group,reserved_seats_source:group.source,reserved_seats_method:'official_shared_group',scope_names:m.scopeTowns.map(normalize)};
+   }
    return {...d,seats:m.seats,reserved_seats:m.womenReserved,scope_names:m.scopeTowns.map(normalize)};
   });
   if(matched.size!==215||seats!==910)throw Error('2022议员名额总数核验失败');
+  for(const {group,ids,numbers,seats:groupSeats} of shared.values())if(ids.size!==group.contestIds.length||!group.contestIds.every(id=>ids.has(id))||!group.districts.every(n=>numbers.has(n))||group.reserved>groupSeats)throw Error('2022共享妇保组范围不完整：'+group.id);
   return {...shard,contests};
  }
  // Council town archives are supplementary vote details, not extra election
