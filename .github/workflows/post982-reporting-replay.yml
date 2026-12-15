@@ -1,0 +1,36 @@
+name: Original reporting supplemental candidate replay
+on:
+  push:
+    branches: ['chat/post982-scope-receipts']
+    paths: ['scripts/replay_post982_reporting.py','.github/workflows/post982-reporting-replay.yml']
+permissions:
+  contents: read
+concurrency:
+  group: post982-reporting-replay
+  cancel-in-progress: true
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Fetch fixed data-only research commits
+        run: |
+          git fetch --no-tags --depth=1 origin 48e10aaff908aae708ac0407ecc4c5e669e784fc 1ba18f9161c1d79fe415b3804a513593e1bc8fe4 19587213c18d345f0facec892ecb34bec49c5a3d 3fe0759223a18fc639f700c7ea6c5619941a24de
+          python -m pip install xlrd==2.0.2
+      - name: Replay official original and published station controls
+        run: |
+          mkdir -p result
+          curl --fail --location --retry 2 --connect-timeout 20 --max-time 240 https://vote.cec.gov.tw/home/assets/all.zip -o /tmp/cec-all.zip
+          python scripts/replay_post982_reporting.py --zip /tmp/cec-all.zip --out result/replay.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: post982-reporting-replay
+          path: result/replay.json
+          if-no-files-found: error
