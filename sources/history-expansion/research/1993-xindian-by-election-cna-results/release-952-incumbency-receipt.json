@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "release": "34ceb74dca41409d255fe4306c119ff4fe60f720",
+  "previous": "472d60f9f0ee0511d0cc67e45836276f3a650d93",
+  "contestId": "by:township:1993-03-13:台北县:新店市",
+  "taskId": "by:township:1993-03-13:台北县:新店市#tickets",
+  "changedUnrelatedContests": {
+    "history-by-elections.json": [
+      "by:legislative:2006-03-11:嘉义市:all",
+      "by:township:2020-03-21:苗栗县:南庄鄉",
+      "by:township:2020-05-16:苗栗县:銅鑼鄉"
+    ],
+    "history-by-election-gazette-returns.json": [
+      "by:legislative:2006-03-11:嘉义市:all",
+      "by:township:2020-03-21:苗栗县:南庄鄉",
+      "by:township:2020-05-16:苗栗县:銅鑼鄉"
+    ]
+  },
+  "productionGitMatchesPages": [
+    "history-by-elections.json",
+    "history-by-election-gazette-returns.json",
+    "by-election-backfill-queue.json",
+    "history-by-election-core.js"
+  ],
+  "previousInputSHA256": {
+    "history-by-elections.json": "8129ad560d7f546d3b7442a57722a1690abb6861b9187762549f3d1f2c160cd9",
+    "history-by-election-gazette-returns.json": "2874135aa067528f6c00c3d6666084c4247a4204bf8bb400b1a4eabc3f8a4b20",
+    "by-election-backfill-queue.json": "27d2699e10c371abadbcae06be04ccffb1d2bfea9e243fd27d54c637bb910a65",
+    "history-by-election-core.js": "7285f8e80fae194302808139dbcc561fe6661036c7dc6b46d6e77c7038795db8"
+  },
+  "verifiedInputSHA256": {
+    "history-by-elections.json": "ff7700178c9d9ee5ae51dc5d495189660e0024fa966e966281bbfbef008f8a7c",
+    "history-by-election-gazette-returns.json": "351330c59f459fb95f0c0b86e8ca9a49e3fed68353f96d462296a1e7b94bf15c",
+    "by-election-backfill-queue.json": "27d2699e10c371abadbcae06be04ccffb1d2bfea9e243fd27d54c637bb910a65",
+    "history-by-election-core.js": "7285f8e80fae194302808139dbcc561fe6661036c7dc6b46d6e77c7038795db8"
+  },
+  "unchangedScopedPatch": [
+    {
+      "name": "顏固傳",
+      "reportedVotesAnchor": 6413,
+      "expected": null,
+      "value": false,
+      "meta": {
+        "incumbentSource": "https://www.xindian.ntpc.gov.tw/home.jsp?id=d127e0ce0f4f407b",
+        "incumbentSourceStatus": "official-tenure-register",
+        "incumbentEvidenceReport": "sources/history-expansion/research/1993-xindian-by-election-cna-results/partial-incumbency-review.json"
+      },
+      "targets": [
+        {
+          "file": "assets/history-by-elections.json",
+          "pointer": "/contests/159/partial_candidate_returns/rows/2/incumbent"
+        },
+        {
+          "file": "sources/history-by-election-gazette-returns.json",
+          "pointer": "/by:township:1993-03-13:台北县:新店市/catalog/partial_candidate_returns/rows/2/incumbent"
+        }
+      ]
+    },
+    {
+      "name": "高正義",
+      "reportedVotesAnchor": 1348,
+      "expected": null,
+      "value": false,
+      "meta": {
+        "incumbentSource": "https://www.xindian.ntpc.gov.tw/home.jsp?id=d127e0ce0f4f407b",
+        "incumbentSourceStatus": "official-tenure-register",
+        "incumbentEvidenceReport": "sources/history-expansion/research/1993-xindian-by-election-cna-results/partial-incumbency-review.json"
+      },
+      "targets": [
+        {
+          "file": "assets/history-by-elections.json",
+          "pointer": "/contests/159/partial_candidate_returns/rows/3/incumbent"
+        },
+        {
+          "file": "sources/history-by-election-gazette-returns.json",
+          "pointer": "/by:township:1993-03-13:台北县:新店市/catalog/partial_candidate_returns/rows/3/incumbent"
+        }
+      ]
+    },
+    {
+      "name": "孫德紀",
+      "reportedVotesAnchor": 877,
+      "expected": null,
+      "value": false,
+      "meta": {
+        "incumbentSource": "https://www.xindian.ntpc.gov.tw/home.jsp?id=d127e0ce0f4f407b",
+        "incumbentSourceStatus": "official-tenure-register",
+        "incumbentEvidenceReport": "sources/history-expansion/research/1993-xindian-by-election-cna-results/partial-incumbency-review.json"
+      },
+      "targets": [
+        {
+          "file": "assets/history-by-elections.json",
+          "pointer": "/contests/159/partial_candidate_returns/rows/4/incumbent"
+        },
+        {
+          "file": "sources/history-by-election-gazette-returns.json",
+          "pointer": "/by:township:1993-03-13:台北县:新店市/catalog/partial_candidate_returns/rows/4/incumbent"
+        }
+      ]
+    }
+  ],
+  "existingLoaderStillRejectsUncoordinatedDataOnly": [
+    "by:township:1993-03-13:台北县:新店市: 仅目录场次统计证据无法对账",
+    "by:township:1993-03-13:台北县:新店市: 同期报道字段无效",
+    "by:township:1993-03-13:台北县:新店市: 部分候选人字段或官方来源无效",
+    "by:township:1993-03-13:台北县:新店市: 部分候选人字段或官方来源无效",
+    "by:township:1993-03-13:台北县:新店市: 部分候选人字段或官方来源无效"
+  ],
+  "trial": {
+    "catalogBefore": 173,
+    "originalPasses": true,
+    "patchedCandidatePasses": true,
+    "rejections": [
+      "partial adoption",
+      "wrong person",
+      "unsupported incumbent",
+      "missing evidence pointer",
+      "unverified tenure URL",
+      "vote drift",
+      "invalid promoted from arithmetic",
+      "roster promotion"
+    ],
+    "unchangedResults": true,
+    "sourceMirrorShape": "/contestId/catalog",
+    "taskStillUnresolved": true
+  }
+}

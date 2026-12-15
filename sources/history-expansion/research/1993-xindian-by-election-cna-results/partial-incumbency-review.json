@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "status": "partial_candidate_for_main_review",
+  "taskId": "by:township:1993-03-13:台北县:新店市#tickets",
+  "contestId": "by:township:1993-03-13:台北县:新店市",
+  "office": "township",
+  "electionDate": "1993-03-13",
+  "countyOriginal": "臺北縣",
+  "districtOriginal": "新店市",
+  "baseline": "6aa3721b1a45e7d45d158209da61dbaecfba098b",
+  "researchParent": "0fe76b875aad3c2b97be3afe14384a4be485c774",
+  "sources": {
+    "officeTenure": {
+      "url": "https://www.xindian.ntpc.gov.tw/home.jsp?id=d127e0ce0f4f407b",
+      "kind": "official_municipal_tenure_register",
+      "sha256": "160565905a505a8e3478b2f2a363c1d659fbf7623fc334344c10e349f044820c",
+      "locator": "历届首长及任期，改制前臺北縣新店市公所，连续三个表格行",
+      "rawRows": [
+        [
+          "鄭貞德",
+          "75.03.01-82.01.13",
+          ""
+        ],
+        [
+          "盧慶忠",
+          "82.01.14-82.03.31",
+          "代理市長"
+        ],
+        [
+          "鄭三元",
+          "82.04.01-87.02.28",
+          ""
+        ]
+      ],
+      "actingInterval": [
+        "1993-01-14",
+        "1993-03-31"
+      ]
+    },
+    "candidateAnchor": {
+      "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199303/pb19930314_01.jpg",
+      "kind": "contemporaneous_report_only",
+      "sha256": "77e286d6be8010fbb23f8d16b8e0ab37fb323222737617681a04b3d2df6d150b",
+      "locator": "《建國日報》1993-03-14 第1版；中央社焦興華台北13日电；原像素框[910,1175,1450,1815]。"
+    }
+  },
+  "primaryCheck": {
+    "nccu": {
+      "status": "unchecked",
+      "note": "未逐字段从政大正式返回核实；公开检索未命中不视为无记录。"
+    },
+    "taiwanVotes": {
+      "status": "unchecked",
+      "note": "未从本场正式记录核实。"
+    },
+    "cec": {
+      "status": "unchecked",
+      "note": "所获县级附件为1990及2002定期选举，未证1993补选返回；非明确无记录。"
+    }
+  },
+  "targets": [
+    {
+      "name": "顏固傳",
+      "reportedVotesAnchor": 6413,
+      "file": "assets/history-by-elections.json",
+      "pointer": "/contests/159/partial_candidate_returns/rows/2/incumbent",
+      "expected": null,
+      "value": false,
+      "evidenceIds": [
+        "officeTenure",
+        "candidateAnchor"
+      ]
+    },
+    {
+      "name": "高正義",
+      "reportedVotesAnchor": 1348,
+      "file": "assets/history-by-elections.json",
+      "pointer": "/contests/159/partial_candidate_returns/rows/3/incumbent",
+      "expected": null,
+      "value": false,
+      "evidenceIds": [
+        "officeTenure",
+        "candidateAnchor"
+      ]
+    },
+    {
+      "name": "孫德紀",
+      "reportedVotesAnchor": 877,
+      "file": "assets/history-by-elections.json",
+      "pointer": "/contests/159/partial_candidate_returns/rows/4/incumbent",
+      "expected": null,
+      "value": false,
+      "evidenceIds": [
+        "officeTenure",
+        "candidateAnchor"
+      ]
+    }
+  ],
+  "judgment": "投票日为1993-03-13，原正任任期于1月13日结束，区公所列卢庆忠1月14日至3月31日代理，郑三元4月1日才上任。三名同期已报候选人与前任、代理及新任为不同姓名；按同席实际任职口径，是否计代理都不影响这三项。沿用#443对同期场次同席履职的判断，不把其他职务当市长现任。结论仅针对已报道三名候选人，不升级为正式候选名录。",
+  "limits": [
+    "先按场次、原名及报道票锚重绑，严禁按数组顺序盲改；脚本只读。",
+    "不改已有两人的非现任、票数、选民、实投、当选、正式推荐、性别、号次、投票统计、地图。",
+    "81,744与947仅复算，正式有效/无效继续空；本候选不满足完整票表任务ready，须主Chat独立裁定后才能入库。",
+    "任期网页为动态HTML，原字节不符时须检查原因，不悄悄接受；仓库不转载整页。"
+  ]
+}

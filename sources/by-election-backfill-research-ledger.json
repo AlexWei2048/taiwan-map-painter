@@ -1469,7 +1469,7 @@
       "acceptance": "取得完整候选人名录、正式结果及统计后复核"
     },
     "by:township:1993-03-13:台北县:新店市#tickets": {
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
       "state": "unresolved",
       "researchPRs": [
         443,
@@ -1486,9 +1486,15 @@
           "access": "fixed_research_clips_visually_reviewed",
           "sourceSha256": "77e286d6be8010fbb23f8d16b8e0ab37fb323222737617681a04b3d2df6d150b",
           "evidenceReport": "sources/history-expansion/research/1993-xindian-by-election-cna-results/evidence.json"
+        },
+        {
+          "url": "https://www.xindian.ntpc.gov.tw/home.jsp?id=d127e0ce0f4f407b",
+          "locator": "历届首长任期：郑贞德1月13日离任，卢庆忠1月14日至3月31日代理，郑三元4月1日就任；固定研究头 d21055580ab68512c5d044c03308f14c8c3d1b65",
+          "evidenceReport": "sources/history-expansion/research/1993-xindian-by-election-cna-results/partial-incumbency-review.json",
+          "access": "prior_independent_main_chat_receipt_7704787197"
         }
       ],
-      "decision": "投票日卢庆忠代理，两位已知候选人均非现任。完整票表与统计仍缺。 2026-12-14：#660 主Chat直接目验固定研究head 0fe76b875两幅事实栏裁切，五人票数及选举人数163494、实投82691、报道投票率50.58%与转录一致。完整原JPEG本轮未独立重取；裁切不是正式清册。候选票合计81744，差额947不认定为无效票；号次、正式推荐、后三人性别/现任、正式票表/有效无效及三源核实仍待。仅同期报道部分数据，不确认完整官方名录，不升级为district-results。",
+      "decision": "投票日卢庆忠代理，两位已知候选人均非现任。完整票表与统计仍缺。 2026-12-14：#660 主Chat直接目验固定研究head 0fe76b875两幅事实栏裁切，五人票数及选举人数163494、实投82691、报道投票率50.58%与转录一致。完整原JPEG本轮未独立重取；裁切不是正式清册。候选票合计81744，差额947不认定为无效票；号次、正式推荐、后三人性别/现任、正式票表/有效无效及三源核实仍待。仅同期报道部分数据，不确认完整官方名录，不升级为district-results。 2026-12-15：主Chat按固定候选姓名及同期报道票锚复核，顏固傳6413、高正義1348、孫德紀877三项现任身份由null改false（部分名录），两镜像同步，保留旧报道值；上述后三人现任待核已被本次裁定取代，其他缺口及tickets仍unresolved。",
       "acceptance": "正式候选人清册、当选公告、有效及无效票和三源核实后再审；新闻部分值不得关闭tickets任务。"
     },
     "by:council:2004-07-17:高雄市:5#tickets": {
