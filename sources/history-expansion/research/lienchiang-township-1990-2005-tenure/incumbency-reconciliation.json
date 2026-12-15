@@ -1,0 +1,39 @@
+{
+  "rows": [
+    {
+      "id": "1998-township:连江县:regional:莒光乡:2",
+      "date": "1998-01-24",
+      "physicalFields": [
+        "/candidacies/2999/incumbent_at_election",
+        "/rows/3079/incumbent"
+      ],
+      "votes": 380,
+      "old": false,
+      "proposed": true,
+      "result": "actual adapter preserves every other effective value"
+    },
+    {
+      "id": "2002-township:连江县:regional:北竿乡:1",
+      "date": "2002-01-26",
+      "physicalFields": [
+        "/candidacies/3170/incumbent_at_election",
+        "/rows/3249/incumbent"
+      ],
+      "votes": 450,
+      "old": false,
+      "proposed": true,
+      "result": "actual adapter preserves every other effective value"
+    }
+  ],
+  "formalAndPublishedLoadersMatch": true,
+  "formerCandidateDeduplicated": "2002 北竿王朝生之前仅在同PR评论，今合并为同一个结构化候选，不另计数据发现",
+  "alreadyAdoptedNotRepeated": [
+    "1990莒光 陈乐团 true",
+    "1990莒光 曹尔思 false"
+  ],
+  "negativeControl": [
+    "1998姜繼興上任晚于投票",
+    "2002王大捷不在本次修改范围"
+  ],
+  "countingRule": "两位候选人的两个业务字段，4个镜像布尔值，票数和当选不变"
+}
