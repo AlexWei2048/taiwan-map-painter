@@ -512,5 +512,28 @@
     "保留原始镜像与政大逐人表原值；当届公报纠错不覆盖票数或席次。",
     "原图及哈希来自研究交接，本轮未重新下载。",
     "新竹市少数民族地方报告仅是部分分乡票数，不推定投票统计或边界。"
-  ]
+  ],
+  "nameCorrections": {
+    "researchHead": "3a9081028c74eb7e972dcec5f3827f1b0899f979",
+    "researchPR": 343,
+    "noticeSha256": "0e9b62d82b5fe48eb78ebf34ae6d508f6fbdd2f09d48a87128aff0b9bd4b470d",
+    "registrationSha256": "6686234c1b3eca889088704ae83728392156692ca0ba914bb14bb0ad39ff6801",
+    "evidence": "sources/history-expansion/research/1994-provincial-final-nine-rosters/atomic-name-intake.json",
+    "names": [
+      {
+        "id": "provincial-council:1994:regional:01|001:6",
+        "ballot": 6,
+        "votes": 78529,
+        "expected": "周鍚瑋",
+        "value": "周錫瑋"
+      },
+      {
+        "id": "provincial-council:1994:regional:01|001:13",
+        "ballot": 13,
+        "votes": 90018,
+        "expected": "林鍚耀",
+        "value": "林錫耀"
+      }
+    ]
+  }
 }

@@ -1,0 +1,16 @@
+name: Provincial 1994 atomic names isolated check
+on:
+  push:
+    branches: ['chat/20261215-provincial94-atomic-names']
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --check history-provincial-council.js && node --check history-loader.js
+      - run: node --test tests/history-provincial*.test.cjs

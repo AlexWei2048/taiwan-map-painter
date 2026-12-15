@@ -1,0 +1,25 @@
+'use strict';
+const {test}=require('node:test'),a=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),P=require('../history-provincial-council.js'),raw=require('../assets/history-provincial-council-1994.json'),proof=require('../assets/history-provincial-council-1994-adjudications.json'),roster=require('../reports/research-handoffs/20261207-provincial94-regional-roster-341-343.json');
+const root=path.resolve(__dirname,'..','sources/history-expansion/research/1994-provincial-final-nine-rosters/');
+test('two name corrections preserve raw, votes, counts and unrelated fields',async()=>{
+ const hash=f=>crypto.createHash('sha256').update(fs.readFileSync(path.join(root,f))).digest('hex');
+ const registration=require(path.join(root,'registration-proof.json')),reconciliation=require(path.join(root,'atomic-name-reconciliation.json')),intake=require(path.join(root,'atomic-name-intake.json'));
+ a.equal(hash('taipei-winners-original.pdf'),proof.nameCorrections.noticeSha256);
+ a.equal(hash(registration.excerptPath),registration.excerptSha256);
+ a.equal(registration.fullSourceSha256,proof.nameCorrections.registrationSha256);
+ a.deepEqual(proof.nameCorrections.names,intake.names);
+ const before=JSON.stringify(raw),d=P.adjudicate(raw,proof);
+ a.deepEqual(P.validate(d),[]);a.deepEqual(P.coverage(d),P.coverage(raw));a.equal(JSON.stringify(raw),before);
+ const changes=reconciliation.plan;a.equal(changes.length,64);a.equal(new Set(changes.map(x=>x.path)).size,64);
+ const reversed=structuredClone(d);
+ for(const x of changes){const [,table,i,key]=x.path.split('/');a.equal(raw[table][i][key],x.expected);a.equal(d[table][i][key],x.value);a.equal(d[table][i].candidacy_id,x.id);reversed[table][i][key]=x.expected;}
+ for(const table of ['candidacies','rows']){
+  const earlier=new Set(proof.decisions.map(x=>x.id));
+  for(let i=0;i<raw[table].length;i++)if(!earlier.has(raw[table][i].candidacy_id))a.deepEqual(reversed[table][i],raw[table][i]);
+ }
+ a.deepEqual(d.townProfiles,raw.townProfiles);a.deepEqual(d.contests,raw.contests);
+ for(const x of intake.names){a.ok(roster.winners.some(w=>w.number===x.ballot&&w.name===x.value&&w.votes===x.votes));a.equal(d.candidacies.find(c=>c.candidacy_id===x.id).candidate_name,x.value);}
+ for(const x of intake.held){const c=d.candidacies.find(c=>c.ballot_number===String(x.key)&&c.votes===x.votes);a.equal(c.candidate_name,x.nccu);}
+ const bad=structuredClone(proof);bad.nameCorrections.names[0].votes++;a.throws(()=>P.adjudicate(raw,bad),/姓名原件纠错档案不符/);
+ P.clearPending();try{const runtime=await P.load(1994,async f=>({ok:true,json:async()=>JSON.parse(fs.readFileSync(path.resolve(__dirname,'..',f.split('?')[0]),'utf8'))}));a.deepEqual(runtime,d);const csv=P.exportSelection(runtime,{scope:'county',county:'臺北縣'});a.ok(csv.includes('周錫瑋'));a.ok(csv.includes('林錫耀'));}finally{P.clearPending();}
+});
