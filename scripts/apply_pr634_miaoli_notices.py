@@ -2,10 +2,10 @@
 import copy, hashlib, json, pathlib, subprocess, sys
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 REQ=ROOT/'reports/release-preparation-request.json'
-BASE='3fa71197a3ee4640b99a7b1f21512c4299b483b0'
+BASE='472d60f9f0ee0511d0cc67e45836276f3a650d93'
 DIR=ROOT/'sources/history-expansion/research/20261211-miaoli-signed-election-notices'
 paths=['assets/history-by-elections.json','sources/history-by-election-gazette-returns.json']
-blobs=['b476241ff7f0c686f5f2fe740d0c8ebb466fdaea','f946c4fafe2864539ba28c0b013662813a397fa5']
+blobs=['9acbeb15c4653fd69a2e128d63e102e36d98326f','1d80e4b5fb0d2166fd75b3e9613234dbd98be13c']
 def read(p): return json.loads(p.read_text(encoding='utf-8'))
 def old(p,sha):
     assert subprocess.check_output(['git','rev-parse',BASE+':'+p],cwd=ROOT,text=True).strip()==sha
@@ -16,6 +16,12 @@ def records(pair,cid):
     return rows[0],pair[1][cid]
 def expected():
     prior=[old(p,s) for p,s in zip(paths,blobs)]
+    # Reconstruct the only approved PR338 metadata from the pinned research proposal,
+    # so a detached chat candidate commit need not be fetched by CI.
+    proposal338=read(ROOT/'sources/history-expansion/research/2006-chiayi-shoufeng-precincts/chiayi-precinct-attach-proposal.json')
+    for obj in records(prior,'by:legislative:2006-03-11:嘉义市:all'):
+        assert 'precinctReturnEvidence' not in obj
+        obj['precinctReturnEvidence']=copy.deepcopy(proposal338['proposal']['value'])
     after=copy.deepcopy(prior)
     proposal=read(DIR/'notice-intake-preview.json')
     ev=read(DIR/'evidence.json')
