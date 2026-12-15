@@ -1,0 +1,30 @@
+{
+  "status":"research_only",
+  "checked_on":"2026-12-05",
+  "office":"national-assembly",
+  "nature":"by-election",
+  "baseline":{"main":"75c3b9a0e0f1207399bea8a10c19c237db0af9ef","audit_input":"b86a20c56e53ca0a53b3ae50ca69d3d3a802df4e","task_count":6295},
+  "taichung_1993":{
+    "district":"臺中縣第三選舉區",
+    "poll_date":"1993-10-02",
+    "initial_notice_date":"1993-08-20",
+    "cec_chronology":{"url":"https://web.cec.gov.tw/api/file/e1ab8c94-5361-44bf-b117-38ad84ba29d1.pdf#page=6","sha256":"fcc68b05c414ec379e6b49debeefe487faa97fab38541d10f81a5d495a47671e","locator":"PDF p6, entries 82.08.20 and 82.10.02"},
+    "preceding_regular_election":{"url":"https://bulletin.cec.gov.tw/01選舉公報/09國大代表/080年/01區域/14臺中縣/03臺中縣第3選區選舉國大代表.pdf","sha256":"800b4c2f7cf695b4a4f4933eae171f6e068fbe1a501cd599bc8d1c401cbbf3f3","locator":"1991 official bulletin p1, as transcribed in the earlier 1991 Taichung evidence; 4 regular seats, not 1993 replacement seats","towns":["沙鹿鎮","龍井鄉","大肚鄉","烏日鄉","梧棲鎮","清水鎮"]},
+    "limits":"Election occurrence and dates are upgraded to official; scope is supporting term evidence, not the missing 1993 notice attachment. Prior PR #114 district tally remains secondary. Still seek CEC meeting volume 8 No.182 printed pp85–89."
+  },
+  "tainan_1999":{
+    "district":"臺南市第一選舉區",
+    "poll_date":"1999-03-27",
+    "towns":["東區","南區","中區","安平區"],
+    "turnout_pct_reported":17.65,
+    "turnout_source":{"url":"https://web.cec.gov.tw/api/file/3dba7e76-c7bb-4155-97f9-89e7086377e8.pdf#page=6","sha256":"09a2ec32ce4233d7ac8f147cd244cd1247fdfd680a558953b7bd9f6636699d96","locator":"第258次會議 agenda 5 PDF p6 printed p52 city report for completed by-election; p7 printed p53 current districts and decision","original_number":"一七點六五","web_ocr_error":"一點六五"},
+    "identity_evidence":[
+      {"name":"褚顯明","gender":"男","source":"https://web.cec.gov.tw/api/file/342466dd-a783-4d92-af41-34a71191191a.pdf#page=22","source_type":"previous Tainan city council official candidate row; published M"},
+      {"name":"錢林慧君","gender":"女","source":"https://www.president.gov.tw/NEWS/12340","source_type":"public official biography and explicit honorific, corroborated by CEC same PDF p22 which marks F"},
+      {"name":"蔣月琴","gender":"女","source":"https://web.cec.gov.tw/api/file/72500233-eb30-47c6-a013-72cf3802b520.pdf","source_type":"CEC 2005 gazette, PFP list rank 42 and later Tainan government published sex marker; cross-election identity evidence only"},
+      {"name":"蔡啟新","gender":null,"source":null,"source_type":"No direct official gender field recovered"}
+    ],
+    "identity_archive_pdf_sha256":"7985ae01261e9cc43e41b83e7cb42f9175453099adb10181d564654b226c86df",
+    "limits":"This confirms the rounded participation rate, not separate official verification of the two source counts. Never replace historical 中區 with the full modern 中西區, because 西區 was in district 2. Other contest fields are not altered; do not transfer party affiliation or office across elections."
+  }
+}

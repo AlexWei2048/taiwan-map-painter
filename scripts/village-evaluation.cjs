@@ -168,6 +168,18 @@ function publish(read,save,report,tasks,recorded,summary){
   r.precinctCoverage=g.coverage;r.precinctGrain='station_ballot_not_village';
  }
  report.mayorPrecinctIntake=mayorIntake;
+ const miaoliExecutive=require('./miaoli-executive-precinct-audit.cjs').audit(read);
+ for(const r of regular){
+  if(r.year!==2026||r.ballot!=='regional'||r.countyCode!=='10005')continue;
+  const g=miaoliExecutive.groups[r.office];if(!g)continue;
+  if(r.precinctFile)throw Error('苗栗逐所资料重复接线 '+r.id);
+  r.precinctFile=g.file;r.precinctStationRows=g.stationRows;r.precinctVoteCells=g.voteCells;
+  r.precinctCoverage='all_stations_in_county_ballot';r.precinctGrain='station_ballot_not_village';
+ }
+ report.miaoliExecutivePrecinctIntake=miaoliExecutive;
+ summary.push('','## 2026苗栗县长及乡镇市长逐所原始票表','',
+  '逐所候选票格 '+miaoliExecutive.voteCells+'，所×票种 '+miaoliExecutive.stationRows+'，四项统计 '+miaoliExecutive.statisticsFields+'；与现有村里票表对账，不改变村里映射或准确边界。','',
+  '[逐所验收清单](../'+miaoliExecutive.file+')');
  const originalPrinted=require('./council-reporting-unit-audit.cjs').audit(read);
  const extension=require('./council-reporting-extension-audit.cjs').audit(read,originalPrinted);
  const priorPrinted={...originalPrinted,groups:{...originalPrinted.groups,...extension.groups},extensionFile:extension.file,extensionHeldMappedOverlap:extension.heldMappedOverlap,extensionControlStationRows:extension.controlStationRows};
@@ -205,7 +217,7 @@ function publish(read,save,report,tasks,recorded,summary){
  const index={schemaVersion:2,dimensions,labels,policy:'evidence_based',parentCoreUnchanged:true,
   summary:{regular:counts(regular),byElection:counts(special),parentChecks:sum('checks'),mappedStations:sum('stations'),
    referenceMatches:sum('matched'),combinedReferences:sum('combinedReferences'),officialCodesMissing:sum('missingCodes'),combined:sum('combined'),unresolved:sum('unresolved'),
-   noticeStations:notices.reduce((a,r)=>a+r[3],0),storedScopes:recorded.length,errors:report.errors.length,council2026PrecinctVoteCells:stationIntake.voteCells,council2026PrecinctStationRows:stationIntake.stationRows,mayor2026PrecinctVoteCells:mayorIntake.voteCells,mayor2026PrecinctStationRows:mayorIntake.stationRows,council2026PrintedReportingUnits:printed.rows,council2026PrintedStatisticsFields:printed.statisticsFields,council2026PrintedNoPriorPartialGroups:printed.noPriorPartial,council2026PrintedSamePriorPartialGroups:printed.samePriorPartial,council2026PrintedHeldGroups:printed.heldRows,council2026PrintedScopeResolvedGroups:originalPrinted.scopeResolvedRows},
+   noticeStations:notices.reduce((a,r)=>a+r[3],0),storedScopes:recorded.length,errors:report.errors.length,council2026PrecinctVoteCells:stationIntake.voteCells,council2026PrecinctStationRows:stationIntake.stationRows,mayor2026PrecinctVoteCells:mayorIntake.voteCells,mayor2026PrecinctStationRows:mayorIntake.stationRows,miaoli2026ExecutivePrecinctVoteCells:miaoliExecutive.voteCells,miaoli2026ExecutivePrecinctStationRows:miaoliExecutive.stationRows,miaoli2026ExecutiveStatisticsFields:miaoliExecutive.statisticsFields,council2026PrintedReportingUnits:printed.rows,council2026PrintedStatisticsFields:printed.statisticsFields,council2026PrintedNoPriorPartialGroups:printed.noPriorPartial,council2026PrintedSamePriorPartialGroups:printed.samePriorPartial,council2026PrintedHeldGroups:printed.heldRows,council2026PrintedScopeResolvedGroups:originalPrinted.scopeResolvedRows},
   regular,byElection:special};
  const link='reports/village-evaluation.json';
  report.evaluation=link;report.summary=index.summary;
