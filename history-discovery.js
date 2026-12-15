@@ -287,10 +287,11 @@ function archiveCharts(parent,rows,county,town,active){
  async function render(){const token=++version;if(!active()||!disclosure.open)return;out.replaceChildren();readout.replaceChildren();status.textContent='正在载入图表…';try{
   await root.HistoryLoader.loadTrends();if(token!==version||!active()||!disclosure.open)return;const engine=root.HistoryTrendCharts;if(!engine)throw Error('图表组件尚未载入');
   const kind=metric.value,sorted=archiveTrendRows(rows,county,kind),selected=range.value==='all'?sorted:sorted.slice(-Number(range.value));const sections=archiveSections(selected),names=[...new Set(selected.flatMap(r=>Object.keys(r.parties)))];
-  const stack=kind==='seats',pct=kind==='share'||kind==='turnout',single=kind==='turnout'||kind==='registered',max=Math.max(1,...selected.flatMap(r=>stack?[Object.values(r.parties).reduce((a,b)=>a+b,0)]:Object.values(r.parties)));
+  const stack=kind==='seats',pct=kind==='share'||kind==='turnout',single=kind==='turnout'||kind==='registered';
   const groups=kind==='share'?archiveVoteShareGroups(selected,sorted):null;
   const series=(groups?groups.individual:names).map(name=>({name,color:single?'#147d68':stack?engine.seatColor(name):engine.color(name),get:r=>r.parties[name]??null}));
   if(groups?.other.length)series.push({name:'其他政党',color:engine.color('其他政党'),get:r=>root.HistoryTrends.partyTrendValue(r,'',groups.other)});
+  const max=Math.max(1,...selected.flatMap(r=>stack?[series.reduce((sum,s)=>sum+(s.get(r)||0),0)]:series.map(s=>s.get(r))).filter(finite));
   const title=[displayCounty(county),town,offices[rows[0].office]+(['legislative','council'].includes(rows[0].office)?'（'+ballotText(rows[0].ballot)+'）':''),chartMetrics[kind]].filter(Boolean).join(' · ');
   status.textContent=kind==='share'?'按当前选举类别、票种及地区，单列历届曾获正式席次或得票率达到5%的政党；其他政党合并，无党籍单列。资格按全部届次判断，未参选、缺档不填零。':sections.length>1?'合并前后分别绘制，共用纵轴尺度；未参选、缺档不填零。':'未参选、缺档不填零；同一类别、同一票种按当届口径统计。';
   for(const section of sections){const sr=series.filter(s=>section.rows.some(r=>finite(s.get(r))));if(!sr.length){out.append(el('p',(section.label||'当前届次')+'：没有可绘制的核实数据。','data-help'));continue}
