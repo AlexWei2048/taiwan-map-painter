@@ -31,10 +31,14 @@ test(engine+' desktop and mobile core workflows', {timeout:180000},async t=>{
    await page.locator('#historyViewCandidates').click();await page.locator('#historyResults tbody tr').first().waitFor();
    await page.locator('#categoryAnalysis').click();await page.locator('#historyCompareOpen').click();await page.getByRole('button',{name:'同类选举变化分析'}).click();
    await page.waitForFunction(()=>!document.getElementById('compareExportSvg').disabled,{},{timeout:90000});
-   const dialog=page.locator('#historyCompareDialog'),box=await dialog.boundingBox();assert.ok(box&&box.x>=-1&&box.x+box.width<=viewport.width+1,'dialog must fit viewport');
+   const dialog=page.locator('#historyCompareDialog'),box=await dialog.boundingBox();assert.equal(await dialog.evaluate(n=>n.tagName),'SECTION');assert.ok(box&&box.x>=-1&&box.x+box.width<=viewport.width+1,'inline comparison must fit viewport');
    const event=page.waitForEvent('download');await page.locator('#compareExportSvg').click();const file=await event;
    assert.match(file.suggestedFilename(),/\.svg$/);const svg=await readFile(await file.path(),'utf8');assert.match(svg,/<svg\b/);assert.match(svg,/选举地图对比/);
-   await page.keyboard.press('Escape');await dialog.waitFor({state:'hidden'});
+   await page.locator('#historyViewTrends').click();await dialog.waitFor({state:'hidden'});
+   await page.locator('#historyTrendsPanel').waitFor({state:'visible'});
+   await page.locator('#historyCompareOpen').click();await dialog.waitFor({state:'visible'});
+   await page.locator('#categoryHistory').click();await dialog.waitFor({state:'hidden'});
+   await page.locator('#mapWithKey').waitFor({state:'visible'});
    assert.deepEqual(errors,[],engine+' '+viewport.width+' page exceptions');
   }finally{await context.close()}
  }
