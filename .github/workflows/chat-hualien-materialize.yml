@@ -1,0 +1,72 @@
+name: Chat Hualien materialize reviewed archive
+on:
+  push:
+    branches: [chat/20261215-hualien-formal-stage]
+    paths: ['.github/workflows/chat-hualien-materialize.yml']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  materialize:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/download-artifact@v4
+        with:
+          name: hualien-precinct-formal-stage
+          run-id: 49501169707
+          github-token: ${{ github.token }}
+          path: /tmp/hualien-reviewed
+      - name: Verify fixed receipt and materialize candidate archive
+        run: |
+          test "$(git rev-parse origin/main)" = "2c396d394eab4ea375094b10cec26cb37dc7d641"
+          python - <<'PY'
+          import hashlib, json, pathlib
+          src=pathlib.Path('/tmp/hualien-reviewed')
+          dest=pathlib.Path('assets/village-precincts')
+          receipt=src/'stage-receipt.json'
+          assert hashlib.sha256(receipt.read_bytes()).hexdigest()=='0e9aaacd624a2b02659148fbfceed7f707cdf3ed787316dfbf87cfb0658af237'
+          r=json.loads(receipt.read_text())
+          assert r['baselineMain']=='2c396d394eab4ea375094b10cec26cb37dc7d641'
+          manifest={'schemaVersion':1,'countyCode':'10015','county':'花莲县','sourceStageRun':49501169707,'sourceArtifact':16859304838,'stageReceiptSha256':hashlib.sha256(receipt.read_bytes()).hexdigest(),'files':[],'newVillageMappings':0,'newExactBoundaries':0}
+          seen=set()
+          for report in r['reports']:
+              for f in report['files']:
+                  p=src/f['file']; raw=p.read_bytes()
+                  assert hashlib.sha256(raw).hexdigest()==f['sha256'] and not f['heldRows']
+                  j=json.loads(raw)
+                  assert j['status']=='candidate_not_production' and j['countyCode']=='10015' and j['noNewVillageMapping']
+                  for row in j['stations']:
+                      key=(j['year'],j['office'],j['ballot'],row['station'])
+                      assert key not in seen
+                      seen.add(key)
+                  assert len(j['stations'])==f['stationRows']
+                  assert sum(len(x.get('votes') or []) for x in j['stations'])==f['voteCells']
+                  assert sum(len(x['statistics']) for x in j['stations'])==f['statisticsFields']
+                  j['status']='station_archive'
+                  j['stageRun']=49501169707
+                  j['stageFileSha256']=f['sha256']
+                  out=dest/p.name
+                  assert not out.exists()
+                  data=(json.dumps(j,ensure_ascii=False,separators=(',',':'),sort_keys=True)+'\n').encode()
+                  out.write_bytes(data)
+                  manifest['files'].append({'year':j['year'],'office':j['office'],'ballot':j['ballot'],'file':str(out),'sha256':hashlib.sha256(data).hexdigest(),'stationRows':f['stationRows'],'voteCells':f['voteCells'],'statisticsFields':f['statisticsFields'],'initialCountOnly':j['initialCountOnly']})
+          assert len(seen)==2920 and len(manifest['files'])==9
+          assert sum(f['voteCells'] for f in manifest['files'])==8740
+          assert sum(f['statisticsFields'] for f in manifest['files'])==11680
+          (dest/'hualien-intake.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n')
+          out=pathlib.Path('reports/pr-backlog/20261215-hualien-precinct-stage-receipt.json')
+          assert not out.exists()
+          out.write_bytes(receipt.read_bytes())
+          print('verified 9 files, 2920 station-ballot rows, 8740 vote cells, 11680 statistics')
+          PY
+      - name: Commit only candidate archive
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/village-precincts/*-hualien.json assets/village-precincts/hualien-intake.json reports/pr-backlog/20261215-hualien-precinct-stage-receipt.json
+          git diff --cached --stat
+          git commit -m 'Materialize fixed Hualien station archive candidate'
+          git push origin HEAD:refs/heads/chat/20261215-hualien-formal-stage
