@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "baselineMain": "4b7d8aaa212d3e40be660adb95e8a93f0833afe3",
+  "scope": "incremental lifecycle evidence archive candidate; no production data modifications",
+  "records": [
+    {
+      "number": 314,
+      "head": "9fbd0adfba5c6a5c70ceaeeb9a01b014ba34a0ad",
+      "githubState": "Open",
+      "implementation": "505 existing rows and all three formal archive links absorbed by #962; 9 provenance paths missing",
+      "independentComparison": {
+        "stationRows": 505,
+        "uniqueKeys": 505,
+        "candidateVoteCells": 1503,
+        "statFields": 2020,
+        "rowDifferences": 0,
+        "arithmeticFailures": 0,
+        "legalScopeObjectEqual": true,
+        "mirrorLinksEqual": 3
+      },
+      "archive": [
+        {
+          "path": "reports/research-handoffs/2010-taoyuan-taichung-legislative-byelection-returns.md",
+          "blob": "64e8cb5578ce339207fca00b9898d501c18e25ea"
+        },
+        {
+          "path": "sources/history-expansion/research/2010-taoyuan-taichung-legislative-byelection-returns/ARCHIVE-INTAKE.md",
+          "blob": "c2dccd4c826e9b434c8b0b54fa6f3c8c6efe9eeb"
+        },
+        {
+          "path": "sources/history-expansion/research/2010-taoyuan-taichung-legislative-byelection-returns/precinct-link-candidate.json",
+          "blob": "ccd329cf91e23f3c4c8cc80dd0b23080e29f2748"
+        },
+        {
+          "path": "sources/history-expansion/research/2010-taoyuan-taichung-legislative-byelection-returns/precinct-returns.csv",
+          "blob": "c31a205015496eaeaecc608b15a2fe780ac2c452"
+        },
+        {
+          "path": "sources/history-expansion/research/2010-taoyuan-taichung-legislative-byelection-returns/preview-505-evidence.py",
+          "blob": "ee65b21b19d5f962169ced3e2820294fd5176918"
+        },
+        {
+          "path": "sources/history-expansion/research/2010-taoyuan-taichung-legislative-byelection-returns/town-returns.csv",
+          "blob": "98cd007fbac00848385797ee940bab124eff6f28"
+        },
+        {
+          "path": "sources/history-expansion/research/2010-taoyuan-taichung-legislative-byelection-returns/verify.py",
+          "blob": "b07991e31f751f627404630b12158e1cdb80ea3d"
+        },
+        {
+          "path": "sources/history-expansion/research/2010-taoyuan-taichung-legislative-byelection-returns/village-aggregates.csv",
+          "blob": "ee29f780b6d5d85a7d98856648383f913d53dda2"
+        },
+        {
+          "path": "sources/history-expansion/research/2010-taoyuan-taichung-legislative-byelection-returns/zhongli-legal-scope.json",
+          "blob": "c16d401a97cc0b4d126dd0a85b0f85b7f5c1cb2a"
+        }
+      ],
+      "remaining": "No independent official PDF re-download in this round; legal scope is not certified geometry or village ID; retain village-by-election queue."
+    },
+    {
+      "number": 819,
+      "head": "85c3c7c6897ec8f6c6bb39f2ad1787a505cfe0a9",
+      "githubState": "ClosedUnmerged",
+      "implementation": "published research scope; 90/93 exact archive blobs, three redundant integrated packages omitted",
+      "receipt": 7732331686,
+      "priorFormalVoteCells": 146061,
+      "remaining": "#887 judicial recount and village legal scope/geometry/source independence retained"
+    },
+    {
+      "number": 821,
+      "head": "1a984c33627e9f479696b9154da9cf87f3b12698",
+      "githubState": "ClosedUnmerged",
+      "implementation": "published research scope; 24/27 exact archive blobs, three redundant integrated packages omitted",
+      "receipt": 7732333980,
+      "priorFormalVoteCells": 22228,
+      "remaining": "village legal scope/geometry/source independence retained"
+    },
+    {
+      "number": 922,
+      "githubState": "Merged",
+      "implementation": "file-level incremental check only",
+      "identicalPaths": 10,
+      "modifiedPaths": [
+        "scripts/village-evaluation.cjs",
+        "sources/villages/research-ledger.json"
+      ],
+      "missingPath": ".github/workflows/reporting-scope-resolution-candidate.yml",
+      "remaining": "candidate-only workflow not restored; current generated fields still require targeted verification"
+    },
+    {
+      "number": 938,
+      "githubState": "ClosedUnmerged",
+      "implementation": "file-level incremental check only",
+      "identicalPaths": 1,
+      "missingPath": ".github/workflows/yilan-miaoli-council-candidate.yml",
+      "remaining": "candidate-only workflow not restored; verify formal intake receipts before claim"
+    }
+  ],
+  "release966": {
+    "head": "da02e8d26ce17134e59051ed43444fa00b0b2cd1",
+    "merge": "4b7d8aaa212d3e40be660adb95e8a93f0833afe3",
+    "website": 49521530959,
+    "visual": 49521530936,
+    "verifyLive": 49523014872,
+    "state": "merged_pending_online_verification"
+  },
+  "gain": {
+    "formalFields": 0,
+    "voteCells": 0,
+    "mappings": 0,
+    "exactBoundaries": 0,
+    "online": 0
+  },
+  "mode": "stop_new",
+  "protection": "disabled"
+}

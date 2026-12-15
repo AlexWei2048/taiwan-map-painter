@@ -1,0 +1,137 @@
+{
+  "status": "research-preview-not-production",
+  "publicArchiveAlreadyContainsAllRows": true,
+  "newPublishedVotes": 0,
+  "newPublishedStatistics": 0,
+  "newVillageKeysOrBoundaries": 0,
+  "formalAndActualPagesSha256": "0fb96157557d81fa8d028fea730fff65ac8c2b1799e5a90bf18ba818a9abafe2",
+  "archiveMainAndPagesSha256": "44fd6bfb76ce42250bd8e99ff8409835d9bbbae6b1ce9ae873c684df03ee9f22",
+  "items": [
+    {
+      "contestId": "by:legislative:2010-01-09:桃園县:2",
+      "taskReference": "village:by:legislative:2010-01-09:桃園县:2",
+      "status": "reference-wiring-review-only",
+      "counts": {
+        "precincts": 177,
+        "candidateVoteCells": 531,
+        "turnoutCells": 708,
+        "townParents": 4,
+        "printedScopeGroups": 99
+      },
+      "noticeTextAlreadyPresent": true,
+      "matchingExistingPublicStationRows": 177,
+      "proposal": {
+        "key": "precinctReturnEvidence",
+        "expected": "missing-key-not-null",
+        "targets": [
+          "assets/history-by-elections.json",
+          "sources/history-by-election-gazette-returns.json"
+        ],
+        "value": {
+          "source": "https://web.cec.gov.tw/api/file/bf2ad3fb-c7b3-4f00-bba5-6d6019a6910b.pdf#page=77",
+          "sourceSha256": "c5e1550eb18d6682a5ebfc2bbab2aece42719d075f31744b33069e6e16d0661e",
+          "precinctCount": 177,
+          "totals": {
+            "electorate": 241609,
+            "ballots": 92836,
+            "valid": 92382,
+            "invalid": 454,
+            "candidateVotes": [
+              36989,
+              1760,
+              53633
+            ]
+          },
+          "evidenceReport": "reports/research-handoffs/20261207-2010-byelection-505-returns-acceptance.json",
+          "researchPR": 314,
+          "evidenceLevel": "official-text-total-checked-research-transcription-reconciled",
+          "review": "用全场ID在已公开档案提取；官方PDF 77–82页。保持原列里名，未生成村里键、边界或新票表。"
+        }
+      }
+    },
+    {
+      "contestId": "by:legislative:2010-01-09:台中县:3",
+      "taskReference": "village:by:legislative:2010-01-09:台中县:3",
+      "status": "reference-wiring-review-only",
+      "counts": {
+        "precincts": 170,
+        "candidateVoteCells": 340,
+        "turnoutCells": 680,
+        "townParents": 2,
+        "printedScopeGroups": 64
+      },
+      "noticeTextAlreadyPresent": true,
+      "matchingExistingPublicStationRows": 170,
+      "proposal": {
+        "key": "precinctReturnEvidence",
+        "expected": "missing-key-not-null",
+        "targets": [
+          "assets/history-by-elections.json",
+          "sources/history-by-election-gazette-returns.json"
+        ],
+        "value": {
+          "source": "https://web.cec.gov.tw/api/file/88cfa0a3-5e66-4f94-be57-c053a3a33b77.pdf#page=1",
+          "sourceSha256": "c230aad44e40869ab6197dd7b298bd9bc345a68711d266f9dbe60e7d987dc625",
+          "precinctCount": 170,
+          "totals": {
+            "electorate": 257460,
+            "ballots": 116095,
+            "valid": 115111,
+            "invalid": 984,
+            "candidateVotes": [
+              51776,
+              63335
+            ]
+          },
+          "evidenceReport": "reports/research-handoffs/20261207-2010-byelection-505-returns-acceptance.json",
+          "researchPR": 314,
+          "evidenceLevel": "official-text-total-checked-research-transcription-reconciled",
+          "review": "用全场ID在已公开档案提取；官方PDF 1–8页。保持原列里名，未生成村里键、边界或新票表。"
+        }
+      }
+    },
+    {
+      "contestId": "by:legislative:2010-02-27:桃園县:3",
+      "taskReference": "village:by:legislative:2010-02-27:桃園县:3",
+      "status": "reference-wiring-review-only",
+      "counts": {
+        "precincts": 158,
+        "candidateVoteCells": 632,
+        "turnoutCells": 632,
+        "townParents": 1,
+        "printedScopeGroups": 73
+      },
+      "noticeTextAlreadyPresent": true,
+      "matchingExistingPublicStationRows": 158,
+      "proposal": {
+        "key": "precinctReturnEvidence",
+        "expected": "missing-key-not-null",
+        "targets": [
+          "assets/history-by-elections.json",
+          "sources/history-by-election-gazette-returns.json"
+        ],
+        "value": {
+          "source": "https://web.cec.gov.tw/api/file/bf2ad3fb-c7b3-4f00-bba5-6d6019a6910b.pdf#page=193",
+          "sourceSha256": "c5e1550eb18d6682a5ebfc2bbab2aece42719d075f31744b33069e6e16d0661e",
+          "precinctCount": 158,
+          "totals": {
+            "electorate": 233116,
+            "ballots": 96449,
+            "valid": 96004,
+            "invalid": 445,
+            "candidateVotes": [
+              42600,
+              4424,
+              45363,
+              3617
+            ]
+          },
+          "evidenceReport": "reports/research-handoffs/20261207-2010-byelection-505-returns-acceptance.json",
+          "researchPR": 314,
+          "evidenceLevel": "official-text-total-checked-research-transcription-reconciled",
+          "review": "用全场ID在已公开档案提取；官方PDF 193–197页。保持原列里名，未生成村里键、边界或新票表。"
+        }
+      }
+    }
+  ]
+}
