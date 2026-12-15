@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "scope": "Independently reviewed, released partial field scopes; no whole-PR acceptance inferred",
+  "scope": "Four independently verified partial released scopes; no whole PR closure approval",
   "receipts": [
     {
       "number": 189,
       "head": "b98b0bcba0ab49fee3e0d1b8e8b548106ee0a543",
       "acceptedCandidateHead": "118922e24fc8a19bc0989c85b4b757b4bec183d1",
-      "reviewedAtMain": "a1045b2e2fdfc67e080d4f26afc8848acc300b04",
+      "reviewedAtMain": "48e10aaff908aae708ac0407ecc4c5e669e784fc",
       "reviewActor": "main-chat",
       "reviewId": "https://github.com/AlexWei2048/taiwan-map-painter/pull/189#issuecomment-7740953211",
       "independentReview": "https://github.com/AlexWei2048/taiwan-map-painter/pull/189#issuecomment-7739790253",
@@ -74,7 +74,7 @@
         {
           "kind": "rule",
           "path": "docs/village-elections.md",
-          "blob": "57e3207517e2e4e3f03aed9b2b629c8b0ce50d20"
+          "blob": "647434bc5c39e312330fd4333d16e4f4c76922e4"
         },
         {
           "kind": "rule",
@@ -135,14 +135,24 @@
           "kind": "audit",
           "path": "reports/pr-backlog/20261215-assembly-wufong-unified-intake.json",
           "blob": "7ffdba763be28e0f09b8ed8b085fe83b1b5f3bfa"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261216-post982-review-scope-audit.json",
+          "blob": "78cc29a815d164e68627764ca8703b6e50413242"
         }
-      ]
+      ],
+      "revalidation": {
+        "atMain": "48e10aaff908aae708ac0407ecc4c5e669e784fc",
+        "reason": "Only unrelated village release description appended; fixed PR heads unchanged and remaining dependencies unmodified, including expected newly published cache script blob.",
+        "previousReviewedAtMain": "a1045b2e2fdfc67e080d4f26afc8848acc300b04"
+      }
     },
     {
       "number": 337,
       "head": "6bac1f8a391314f7e961d2b8d6d94eb32764b993",
       "acceptedCandidateHead": "db25a972b16b147da4e9f2464d91459181f6c882",
-      "reviewedAtMain": "a1045b2e2fdfc67e080d4f26afc8848acc300b04",
+      "reviewedAtMain": "48e10aaff908aae708ac0407ecc4c5e669e784fc",
       "reviewActor": "main-chat",
       "reviewId": "https://github.com/AlexWei2048/taiwan-map-painter/pull/337#issuecomment-7740954307",
       "independentReview": "https://github.com/AlexWei2048/taiwan-map-painter/pull/337#issuecomment-7739791407",
@@ -206,7 +216,7 @@
         {
           "kind": "rule",
           "path": "docs/village-elections.md",
-          "blob": "57e3207517e2e4e3f03aed9b2b629c8b0ce50d20"
+          "blob": "647434bc5c39e312330fd4333d16e4f4c76922e4"
         },
         {
           "kind": "rule",
@@ -262,9 +272,367 @@
           "kind": "audit",
           "path": "reports/pr-backlog/20261215-wufong-turnout-source-candidate.json",
           "blob": "290ac8b99a4d06cc55a21be5dc97ec157ea90f90"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261216-post982-review-scope-audit.json",
+          "blob": "78cc29a815d164e68627764ca8703b6e50413242"
+        }
+      ],
+      "revalidation": {
+        "atMain": "48e10aaff908aae708ac0407ecc4c5e669e784fc",
+        "reason": "Only unrelated village release description appended; fixed PR heads unchanged and remaining dependencies unmodified, including expected newly published cache script blob.",
+        "previousReviewedAtMain": "a1045b2e2fdfc67e080d4f26afc8848acc300b04"
+      }
+    },
+    {
+      "number": 873,
+      "head": "284f0e4dad8af4afcd24830d82387af3abb6393e",
+      "reviewId": "https://github.com/AlexWei2048/taiwan-map-painter/pull/873#issuecomment-7741269939",
+      "taskKeys": [
+        "scope:2026-council-indigenous:four-county-eight-district-station-archive",
+        "scope:2026-council-indigenous:yunlin-d7-d8-station-archive"
+      ],
+      "acceptedFields": {
+        "stationRows": 4019,
+        "voteCells": 10139,
+        "statisticsFields": 16076
+      },
+      "remaining": [
+        "Other #873 grouped-report reconciliation and evidence archive scope not entirely accepted",
+        "225 composite station rows retained, legal station-village mapping and exact historical boundaries unverified",
+        "Pingtung Linbian 20-vote geographic discrepancy and other retained geographic issues",
+        "NCCU/TaiwanVotes same-grain independent verification"
+      ],
+      "acceptedCandidateHead": "26d1287a2658ac0e1f391d866c6a9b986bbf53a0",
+      "reviewActor": "main-chat",
+      "reviewedAtMain": "48e10aaff908aae708ac0407ecc4c5e669e784fc",
+      "scope": "data",
+      "taskKeyNote": "Explicit scoped review identifiers; not claimed to match existing taskId.",
+      "disposition": "verified",
+      "closureApproved": false,
+      "independentReplay": 49582010278,
+      "formalCandidateTests": 49583425182,
+      "release": {
+        "releasePR": 982,
+        "releaseHead": "eb506c0b62db194dd3967c97b04aff6ad5b5983e",
+        "mergeSha": "48e10aaff908aae708ac0407ecc4c5e669e784fc",
+        "regressionRun": 49590576676,
+        "visualRun": 49590576880,
+        "pagesRun": 49592799629,
+        "verifyLiveRun": 49592801941
+      },
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "d58d7cefcee058a0dcefc11e175e2a85a6ca00de"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "8f4a0e415a2937ece5be2288ecada1e218966367"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "2ee118c996fcfb28e7f2395aedb907fbe11413e8"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "647434bc5c39e312330fd4333d16e4f4c76922e4"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-indigenous-11-district-intake/four.json.gz",
+          "blob": "9ca9e5b430754eb7e64e271f008d275388510c04"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-indigenous-11-district-intake/yunlin.json.gz",
+          "blob": "91087a664c5c09f0cc8027e849b2b65887097cf0"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-indigenous-11-district-intake/d13.json.gz",
+          "blob": "89a6e813b7bbfb63f063e63fa117f36a710067b6"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-indigenous-11-district-intake.json",
+          "blob": "8496b0cbb50e92008e25fd4531a5e899de5bad07"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-2026.json",
+          "blob": "c344b7d6bafaf01405bccb5013e8aaacf993b6f4"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-mountain-10004.json",
+          "blob": "7b553596dd2dc352116d4e3dbda212fbbe096d0f"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-plains-10004.json",
+          "blob": "86d07fc0164b60174bcbbd70d3a39a4292e99e58"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-mountain-10008.json",
+          "blob": "ced343f5b7dabcc8c6f6d2c363b8a0995ee34dae"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-plains-10008.json",
+          "blob": "ace144a9a825f7575f7ef2004db5508a83777a3f"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-mountain-10009.json",
+          "blob": "4b004900af71b4f719433a977918f524ed47be81"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-plains-10009.json",
+          "blob": "4e76e7fd53a0b7333cb7affeeb47cd06858dcc5e"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-mountain-10010.json",
+          "blob": "47021593aa9b37b1794ad3e0df9d887c5b69d9a5"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-mountain-10017.json",
+          "blob": "37625481eb617445d1fafaf0bdc53c0a9f77daf3"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-plains-10017.json",
+          "blob": "1aedada8e0dc14c11a5c6cdaf6495d65cd0fc634"
+        },
+        {
+          "kind": "runtime",
+          "path": "scripts/indigenous-station-intake.cjs",
+          "blob": "4cbef0adb8dc2b63f1255e1e26f1135460e1705e"
+        },
+        {
+          "kind": "runtime",
+          "path": "scripts/village-evaluation.cjs",
+          "blob": "dc60ffd793f85ade93cf29303ebdc720b9802e3d"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "a82465b37849c829896242ee09a2325a08f53a3b"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-villages.js",
+          "blob": "594e147b24d13a079808b8ce883aba148e514cd7"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "fef34fa967435eb7d74c7d302dcad930ddaed3f2"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261216-post982-review-scope-audit.json",
+          "blob": "78cc29a815d164e68627764ca8703b6e50413242"
+        }
+      ]
+    },
+    {
+      "number": 777,
+      "head": "6afd299f2729b83686d532fa6356cc22db15bd2c",
+      "reviewId": "https://github.com/AlexWei2048/taiwan-map-painter/pull/777#issuecomment-7741271286",
+      "taskKeys": [
+        "scope:2026-council-mountain:10004:d13-station-archive"
+      ],
+      "acceptedFields": {
+        "stationRows": 349,
+        "voteCells": 1745,
+        "statisticsFields": 1396
+      },
+      "remaining": [
+        "Three D13 composite scopes retained; no village assignment",
+        "Other #777 source and precinct-specific legal scope (including historic 187 pending stations) not adjudicated by this receipt",
+        "Exact historical boundary and same-grain independent NCCU/TaiwanVotes verification"
+      ],
+      "acceptedCandidateHead": "26d1287a2658ac0e1f391d866c6a9b986bbf53a0",
+      "reviewActor": "main-chat",
+      "reviewedAtMain": "48e10aaff908aae708ac0407ecc4c5e669e784fc",
+      "scope": "data",
+      "taskKeyNote": "Explicit scoped review identifiers; not claimed to match existing taskId.",
+      "disposition": "verified",
+      "closureApproved": false,
+      "independentReplay": 49582010278,
+      "formalCandidateTests": 49583425182,
+      "release": {
+        "releasePR": 982,
+        "releaseHead": "eb506c0b62db194dd3967c97b04aff6ad5b5983e",
+        "mergeSha": "48e10aaff908aae708ac0407ecc4c5e669e784fc",
+        "regressionRun": 49590576676,
+        "visualRun": 49590576880,
+        "pagesRun": 49592799629,
+        "verifyLiveRun": 49592801941
+      },
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "d58d7cefcee058a0dcefc11e175e2a85a6ca00de"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "8f4a0e415a2937ece5be2288ecada1e218966367"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "2ee118c996fcfb28e7f2395aedb907fbe11413e8"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "647434bc5c39e312330fd4333d16e4f4c76922e4"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-indigenous-11-district-intake/four.json.gz",
+          "blob": "9ca9e5b430754eb7e64e271f008d275388510c04"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-indigenous-11-district-intake/yunlin.json.gz",
+          "blob": "91087a664c5c09f0cc8027e849b2b65887097cf0"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-indigenous-11-district-intake/d13.json.gz",
+          "blob": "89a6e813b7bbfb63f063e63fa117f36a710067b6"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-indigenous-11-district-intake.json",
+          "blob": "8496b0cbb50e92008e25fd4531a5e899de5bad07"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-2026.json",
+          "blob": "c344b7d6bafaf01405bccb5013e8aaacf993b6f4"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-mountain-10004.json",
+          "blob": "7b553596dd2dc352116d4e3dbda212fbbe096d0f"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-plains-10004.json",
+          "blob": "86d07fc0164b60174bcbbd70d3a39a4292e99e58"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-mountain-10008.json",
+          "blob": "ced343f5b7dabcc8c6f6d2c363b8a0995ee34dae"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-plains-10008.json",
+          "blob": "ace144a9a825f7575f7ef2004db5508a83777a3f"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-mountain-10009.json",
+          "blob": "4b004900af71b4f719433a977918f524ed47be81"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-plains-10009.json",
+          "blob": "4e76e7fd53a0b7333cb7affeeb47cd06858dcc5e"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-mountain-10010.json",
+          "blob": "47021593aa9b37b1794ad3e0df9d887c5b69d9a5"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-mountain-10017.json",
+          "blob": "37625481eb617445d1fafaf0bdc53c0a9f77daf3"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-plains-10017.json",
+          "blob": "1aedada8e0dc14c11a5c6cdaf6495d65cd0fc634"
+        },
+        {
+          "kind": "runtime",
+          "path": "scripts/indigenous-station-intake.cjs",
+          "blob": "4cbef0adb8dc2b63f1255e1e26f1135460e1705e"
+        },
+        {
+          "kind": "runtime",
+          "path": "scripts/village-evaluation.cjs",
+          "blob": "dc60ffd793f85ade93cf29303ebdc720b9802e3d"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "a82465b37849c829896242ee09a2325a08f53a3b"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-villages.js",
+          "blob": "594e147b24d13a079808b8ce883aba148e514cd7"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "fef34fa967435eb7d74c7d302dcad930ddaed3f2"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261216-post982-review-scope-audit.json",
+          "blob": "78cc29a815d164e68627764ca8703b6e50413242"
         }
       ]
     }
   ],
-  "migrationNote": "Main a1045b2e exact values and selected source file blobs checked against fixed research head; original independent review and #979 live receipts retained. Rule/file changes invalidate reuse; no closure approval."
+  "migrationNote": "Batch2 candidate after #982 live verification; two prior scopes refreshed, two partial indigenous station scopes added, preserve remaining tasks."
 }
