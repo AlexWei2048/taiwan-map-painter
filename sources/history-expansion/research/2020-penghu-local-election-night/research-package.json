@@ -1,0 +1,363 @@
+{
+  "schemaVersion": 2,
+  "status": "researching",
+  "batchId": "2020-penghu-precinct-lifecycle-379",
+  "baseSha": "2c396d394eab4ea375094b10cec26cb37dc7d641",
+  "owner": "eggroll",
+  "tasks": [
+    {
+      "queue": "regular",
+      "taskId": "9698aaae5864c78c488ff8bd",
+      "scope": "president 澎湖县 2020-01-11 逐所研究、仅对应上级核验范围",
+      "state": "researching"
+    },
+    {
+      "queue": "regular",
+      "taskId": "c91b0976bcd7afd57efc1bb3",
+      "scope": "president 澎湖县 2020-01-11 逐所研究、仅对应上级核验范围",
+      "state": "researching"
+    },
+    {
+      "queue": "regular",
+      "taskId": "99eb4970517f914831ebb490",
+      "scope": "regional 澎湖县 2020-01-11 逐所研究、仅对应上级核验范围",
+      "state": "researching"
+    },
+    {
+      "queue": "regular",
+      "taskId": "34136763f3d5c24863505df2",
+      "scope": "regional 澎湖县 2020-01-11 逐所研究、仅对应上级核验范围",
+      "state": "researching"
+    }
+  ],
+  "files": [
+    {
+      "path": "original/regional.pdf",
+      "role": "raw",
+      "sha256": "098d316172eb5d037ec86355cf94bb3ef76341fa283c61b3875043c935bcce2d"
+    },
+    {
+      "path": "original/president.pdf",
+      "role": "raw",
+      "sha256": "77ca4fbad83b28b9cecdd2f5a276c51fa567dc1d1da67a93a83b19a560d673b6"
+    },
+    {
+      "path": "evidence.json",
+      "role": "structured",
+      "sha256": "34aa1a0ba4a20247439c8889cf85d8c0487b077c2566101b63d31aa69bfe6bf3"
+    },
+    {
+      "path": "INTAKE.md",
+      "role": "evidence",
+      "sha256": "656f86fd6ee10412b17f3cbf0d793aea7af14e87adfad091f75881275e93a30d"
+    },
+    {
+      "path": "regional-station-candidate.json",
+      "role": "candidate",
+      "sha256": "7546dd01385b10884b718e5ea25c6c5843fdeff2944b488f66f55e7440473aca"
+    },
+    {
+      "path": "intake-reconciliation.json",
+      "role": "reconciliation",
+      "sha256": "bdcec15b5cf63ad55f7a128d8073f4c765d5742911d4c0c0ab9abe0f467bfe69"
+    },
+    {
+      "path": "reconcile-intake.py",
+      "role": "replay",
+      "sha256": "831a8311b893d758e86a6ab589f38ff43838dc0afef875b3f5fc4349f45859e5"
+    },
+    {
+      "path": "remaining.json",
+      "role": "remaining",
+      "sha256": "6cb629631ca65c34b7fb71967e4836d905ff18ead8aac13100aff94204bac3cc"
+    },
+    {
+      "path": "verify.py",
+      "role": "replay",
+      "sha256": "a63ee2761029384d02aa3e07c0a2bb636bb4858d94982c920c15cab126be42eb"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "phec-president",
+      "url": "https://web.cec.gov.tw/api/file/265b69fb-c7f4-484c-b1e0-122e4a123cf4.pdf",
+      "locator": "PDF第1页县乡小计、第2–7页原刊逐所",
+      "rawPath": "original/president.pdf",
+      "primary": {
+        "nccu": "unchecked",
+        "taiwanvotes": "unchecked",
+        "cec": "record"
+      }
+    },
+    {
+      "id": "phec-regional",
+      "url": "https://web.cec.gov.tw/api/file/d50b1ff2-547e-4187-a489-f3f3fd05a3da.pdf",
+      "locator": "PDF第1页县乡小计、第2–7页原刊逐所",
+      "rawPath": "original/regional.pdf",
+      "primary": {
+        "nccu": "unchecked",
+        "taiwanvotes": "unchecked",
+        "cec": "record"
+      }
+    }
+  ],
+  "checks": [
+    {
+      "id": "president-马公市",
+      "kind": "turnout",
+      "electorate": 52019,
+      "cast": 32930,
+      "valid": 32539,
+      "invalid": 391
+    },
+    {
+      "id": "president-马公市-valid",
+      "kind": "sum",
+      "parts": [
+        1664,
+        13672,
+        17203
+      ],
+      "total": 32539
+    },
+    {
+      "id": "president-湖西乡",
+      "kind": "turnout",
+      "electorate": 12974,
+      "cast": 7656,
+      "valid": 7531,
+      "invalid": 125
+    },
+    {
+      "id": "president-湖西乡-valid",
+      "kind": "sum",
+      "parts": [
+        394,
+        2636,
+        4501
+      ],
+      "total": 7531
+    },
+    {
+      "id": "president-白沙乡",
+      "kind": "turnout",
+      "electorate": 8452,
+      "cast": 4344,
+      "valid": 4306,
+      "invalid": 38
+    },
+    {
+      "id": "president-白沙乡-valid",
+      "kind": "sum",
+      "parts": [
+        169,
+        1896,
+        2241
+      ],
+      "total": 4306
+    },
+    {
+      "id": "president-西屿乡",
+      "kind": "turnout",
+      "electorate": 7182,
+      "cast": 3827,
+      "valid": 3772,
+      "invalid": 55
+    },
+    {
+      "id": "president-西屿乡-valid",
+      "kind": "sum",
+      "parts": [
+        177,
+        1555,
+        2040
+      ],
+      "total": 3772
+    },
+    {
+      "id": "president-望安乡",
+      "kind": "turnout",
+      "electorate": 4550,
+      "cast": 1569,
+      "valid": 1559,
+      "invalid": 10
+    },
+    {
+      "id": "president-望安乡-valid",
+      "kind": "sum",
+      "parts": [
+        89,
+        542,
+        928
+      ],
+      "total": 1559
+    },
+    {
+      "id": "president-七美乡",
+      "kind": "turnout",
+      "electorate": 3255,
+      "cast": 1222,
+      "valid": 1197,
+      "invalid": 25
+    },
+    {
+      "id": "president-七美乡-valid",
+      "kind": "sum",
+      "parts": [
+        90,
+        610,
+        497
+      ],
+      "total": 1197
+    },
+    {
+      "id": "president-county",
+      "kind": "turnout",
+      "electorate": 88432,
+      "cast": 51548,
+      "valid": 50904,
+      "invalid": 644
+    },
+    {
+      "id": "president-county-valid",
+      "kind": "sum",
+      "parts": [
+        2583,
+        20911,
+        27410
+      ],
+      "total": 50904
+    },
+    {
+      "id": "regional-马公市",
+      "kind": "turnout",
+      "electorate": 51293,
+      "cast": 32537,
+      "valid": 31699,
+      "invalid": 838
+    },
+    {
+      "id": "regional-马公市-valid",
+      "kind": "sum",
+      "parts": [
+        435,
+        14134,
+        17130
+      ],
+      "total": 31699
+    },
+    {
+      "id": "regional-湖西乡",
+      "kind": "turnout",
+      "electorate": 12767,
+      "cast": 7592,
+      "valid": 7435,
+      "invalid": 157
+    },
+    {
+      "id": "regional-湖西乡-valid",
+      "kind": "sum",
+      "parts": [
+        75,
+        3098,
+        4262
+      ],
+      "total": 7435
+    },
+    {
+      "id": "regional-白沙乡",
+      "kind": "turnout",
+      "electorate": 8388,
+      "cast": 4314,
+      "valid": 4247,
+      "invalid": 67
+    },
+    {
+      "id": "regional-白沙乡-valid",
+      "kind": "sum",
+      "parts": [
+        37,
+        2159,
+        2051
+      ],
+      "total": 4247
+    },
+    {
+      "id": "regional-西屿乡",
+      "kind": "turnout",
+      "electorate": 7106,
+      "cast": 3801,
+      "valid": 3664,
+      "invalid": 137
+    },
+    {
+      "id": "regional-西屿乡-valid",
+      "kind": "sum",
+      "parts": [
+        59,
+        1643,
+        1962
+      ],
+      "total": 3664
+    },
+    {
+      "id": "regional-望安乡",
+      "kind": "turnout",
+      "electorate": 4503,
+      "cast": 1555,
+      "valid": 1510,
+      "invalid": 45
+    },
+    {
+      "id": "regional-望安乡-valid",
+      "kind": "sum",
+      "parts": [
+        20,
+        662,
+        828
+      ],
+      "total": 1510
+    },
+    {
+      "id": "regional-七美乡",
+      "kind": "turnout",
+      "electorate": 3230,
+      "cast": 1214,
+      "valid": 1167,
+      "invalid": 47
+    },
+    {
+      "id": "regional-七美乡-valid",
+      "kind": "sum",
+      "parts": [
+        27,
+        636,
+        504
+      ],
+      "total": 1167
+    },
+    {
+      "id": "regional-county",
+      "kind": "turnout",
+      "electorate": 87287,
+      "cast": 51013,
+      "valid": 49722,
+      "invalid": 1291
+    },
+    {
+      "id": "regional-county-valid",
+      "kind": "sum",
+      "parts": [
+        653,
+        22332,
+        26737
+      ],
+      "total": 49722
+    }
+  ],
+  "candidates": [],
+  "remaining": [
+    "政大、TaiwanVotes同等逐所粒度尚未查询；三源独立性仍待核。",
+    "专用逐所导入及运行时接线、独立人工验收未完成；辖邻与当届边界未认定；不补其他票种。"
+  ]
+}
