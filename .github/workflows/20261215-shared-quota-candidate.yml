@@ -1,0 +1,23 @@
+name: Verify 2022 shared quota candidate
+on:
+  push:
+    branches: ['chat/20261215-council2022-shared-quota-intake']
+permissions:
+  contents: read
+jobs:
+  scoped-quota:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check runtime and unchanged 2022 archive contract
+        run: |
+          node --check history-local.js
+          node --check history-2022.js
+          node --check history-loader.js
+          node --test tests/history-2022-shared-quota.test.cjs tests/history-2022-council-sync.test.cjs tests/history-2022-taoyuan-quota-adjudication.test.cjs

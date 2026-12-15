@@ -15,6 +15,105 @@
   "positiveGroupMembers": 21,
   "zeroGroupMembers": 14,
   "rawSnapshotUnchanged": true,
-  "limitations": "Prior main-chat receipt independently matched IDs; this turn rechecked raw and metadata against fixed group candidate. Original PDF not independently opened in this turn; full source, Node, audit and browser tests still pending. No production release; no vote or boundary increment.",
-  "legacyScalar": "Metadata retains original scalar zero in grouped rows; runtime positive group uses null plus complete group, zero group uses zero. Never allocate group seats."
+  "limitations": "Independent official rendered PDF visual check now completed for all ten groups; independent raw SHA256 re-download not performed. Candidate runtime, unit, audit and browser checks pending. Temporary scoped CI workflow is candidate-only and must not enter release; no production or online increment.",
+  "legacyScalar": "Metadata retains original scalar zero in grouped rows; runtime positive group uses null plus complete group, zero group uses zero. Never allocate group seats.",
+  "independentOfficialNoticeVisualReplay": {
+    "url": "https://web.cec.gov.tw/api/file/72529fa8-25c6-4260-bcbc-7de268017766.pdf",
+    "document": "中選務字第1113150255號",
+    "published": "2022-08-18",
+    "electionDate": "2022-11-26",
+    "printedPages": [
+      5,
+      6,
+      7,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "checkedGroups": [
+      [
+        "台中市",
+        "山地",
+        16,
+        17,
+        2,
+        0
+      ],
+      [
+        "高雄市",
+        "山地",
+        13,
+        15,
+        3,
+        0
+      ],
+      [
+        "新竹县",
+        "山地",
+        12,
+        13,
+        2,
+        0
+      ],
+      [
+        "南投县",
+        "山地",
+        7,
+        8,
+        2,
+        0
+      ],
+      [
+        "屏东县",
+        "山地",
+        9,
+        16,
+        8,
+        2
+      ],
+      [
+        "宜兰县",
+        "山地",
+        12,
+        13,
+        2,
+        0
+      ],
+      [
+        "花莲县",
+        "平地",
+        5,
+        7,
+        7,
+        1
+      ],
+      [
+        "花莲县",
+        "山地",
+        8,
+        10,
+        3,
+        0
+      ],
+      [
+        "台东县",
+        "平地",
+        7,
+        11,
+        8,
+        2
+      ],
+      [
+        "台东县",
+        "山地",
+        12,
+        16,
+        5,
+        1
+      ]
+    ],
+    "finding": "All ten merged table cells, scope, ballot type, and seat counts matched fixed research candidate by independent visual inspection of official PDF pages. Web rendered pages do not independently verify raw SHA256; stored source blob preserved."
+  }
 }
