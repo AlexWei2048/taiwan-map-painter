@@ -1,0 +1,181 @@
+{
+  "schemaVersion": 1,
+  "baseSha": "147b9a75922138f9891cc6a733819fcd0ddc7886",
+  "scope": {
+    "date": "1991-12-21",
+    "office": "national-assembly",
+    "ballot": "national",
+    "nature": "regular"
+  },
+  "sourceHeads": {
+    "165": "ed2f85fd23d07810e424039c4c60a67ae85cf1c6",
+    "166": "06f8b1fd3bba35d3087d5daff427d25c6b845399",
+    "167": "3d2b6af98e1e94bf286174dd0951d8962a0223da",
+    "515": "7b31919b82a5468da625d8c18a96a2c446cf5703"
+  },
+  "status": "scoped-identity-review-no-direct-import",
+  "originals": [
+    {
+      "file": "nominations.pdf",
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/080%E5%B9%B4/02%E5%85%A8%E5%9C%8B%E4%B8%8D%E5%88%86%E5%8D%80%E5%8F%8A%E5%83%91%E5%B1%85%E5%9C%8B%E5%A4%96%E5%9C%8B%E6%B0%91/00%E5%85%A8%E5%9C%8B%E4%B8%8D%E5%88%86%E5%8D%80%E5%8F%8A%E5%83%91%E5%B1%85%E5%9C%8B%E5%A4%96%E5%9C%8B%E6%B0%91%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+      "sha256": "08df962164da9c6acf363c69900745c42380324c83039330dadd2a84b26c8fb5",
+      "locator": "第1页國民黨第6及第44欄、原印姓名與性別"
+    },
+    {
+      "file": "winners.pdf",
+      "url": "https://www.judicial.gov.tw/tw/communique/dl-48675-8b2a7dd310e74026a6d377c8b9aeda7f.html",
+      "sha256": "a6bc1c0073cdd08521f45735bf06dcc9c2c631078917ea01ff880bd37d7f18bb",
+      "locator": "PDF10页印56上半郎、PDF11页印57上半劉；初次公告38157號"
+    }
+  ],
+  "sourceReview": {
+    "nccuElectionDb": "unchecked",
+    "taiwanvotes": "unchecked",
+    "cec": "record: contemporaneous campaign bulletin and certified first result; judicial gazette is archival reprint, not independent original"
+  },
+  "external": [
+    {
+      "name": "郎裕憲",
+      "url": "https://www.president.gov.tw/NEWS/3914",
+      "role": "later institutional name corroboration only"
+    },
+    {
+      "name": "劉裕獻",
+      "url": "https://web.cec.gov.tw/api/file/a4394409-e884-4a28-a159-cc6b171974bc.pdf#page=1",
+      "role": "1996 bulletin name corroboration only, not 1991 rank/party proof"
+    }
+  ],
+  "targets": [
+    {
+      "path": "sources/history-expansion/national-assembly-1991-list-text-review.json",
+      "sha256": "017bab287d8dcb196c9442457353814fba436d628dcde2970176daa88452f5a5"
+    },
+    {
+      "path": "sources/history-expansion/research/1991-assembly-national-nomination-order/evidence.json",
+      "sha256": "71bb11c4046da1cb4a916cd923f0ed19dc235490a4c868747ac667540829bdbf"
+    },
+    {
+      "path": "sources/history-expansion/research/1991-assembly-national-official-winners/evidence.json",
+      "sha256": "b611e7395cb1a3cb8812a5764fd9e1df4e9256d5ba08c3ed8c90b6d15ab2a50a"
+    }
+  ],
+  "corrections": [
+    {
+      "party": "中國國民黨",
+      "nominationRank": 6,
+      "expected": "郎裕惠",
+      "proposed": "郎裕憲",
+      "nominationPdfPage": 1,
+      "announcementPdfPage": 10,
+      "printedAnnouncementPage": 56,
+      "mirrorDiff": [
+        {
+          "path": "sources/history-expansion/national-assembly-1991-list-text-review.json",
+          "pointer": "/officialNationalNominationEvidence/records/5/candidateName"
+        },
+        {
+          "path": "sources/history-expansion/national-assembly-1991-list-text-review.json",
+          "pointer": "/officialNationalNominationEvidence/records/5/initialAnnouncementName"
+        },
+        {
+          "path": "sources/history-expansion/national-assembly-1991-list-text-review.json",
+          "pointer": "/officialNationalWinnerEvidence/records/5/candidateName"
+        },
+        {
+          "path": "sources/history-expansion/research/1991-assembly-national-nomination-order/evidence.json",
+          "pointer": "/records/5/name"
+        },
+        {
+          "path": "sources/history-expansion/research/1991-assembly-national-nomination-order/evidence.json",
+          "pointer": "/records/5/initialAnnouncementName"
+        },
+        {
+          "path": "sources/history-expansion/research/1991-assembly-national-official-winners/evidence.json",
+          "pointer": "/records/5/name"
+        }
+      ],
+      "taskKeys": [
+        "5406b01f1cf492906b1ba932",
+        "1c0de18853f56d8d87299b8b"
+      ],
+      "state": "review_required"
+    },
+    {
+      "party": "中國國民黨",
+      "nominationRank": 44,
+      "expected": "劉裕敬",
+      "proposed": "劉裕獻",
+      "nominationPdfPage": 1,
+      "announcementPdfPage": 11,
+      "printedAnnouncementPage": 57,
+      "mirrorDiff": [
+        {
+          "path": "sources/history-expansion/national-assembly-1991-list-text-review.json",
+          "pointer": "/officialNationalNominationEvidence/records/43/candidateName"
+        },
+        {
+          "path": "sources/history-expansion/national-assembly-1991-list-text-review.json",
+          "pointer": "/officialNationalNominationEvidence/records/43/initialAnnouncementName"
+        },
+        {
+          "path": "sources/history-expansion/national-assembly-1991-list-text-review.json",
+          "pointer": "/officialNationalWinnerEvidence/records/43/candidateName"
+        },
+        {
+          "path": "sources/history-expansion/research/1991-assembly-national-nomination-order/evidence.json",
+          "pointer": "/records/43/name"
+        },
+        {
+          "path": "sources/history-expansion/research/1991-assembly-national-nomination-order/evidence.json",
+          "pointer": "/records/43/initialAnnouncementName"
+        },
+        {
+          "path": "sources/history-expansion/research/1991-assembly-national-official-winners/evidence.json",
+          "pointer": "/records/43/name"
+        }
+      ],
+      "taskKeys": [
+        "5406b01f1cf492906b1ba932",
+        "1c0de18853f56d8d87299b8b"
+      ],
+      "state": "review_required"
+    }
+  ],
+  "preserved": [
+    {
+      "rank": 33,
+      "party": "中國國民黨",
+      "current": "胡僑榮",
+      "disposition": "提名及當選清楚作榮；舊研究胡僑業為誤讀，不改正式值"
+    },
+    {
+      "rank": 3,
+      "party": "中華社會民主黨",
+      "current": "尚潔梅／男",
+      "disposition": "原公報性別清楚作男，舊研究女不採；姓名異讀不併入本更正"
+    },
+    {
+      "rank": 45,
+      "party": "中國國民黨",
+      "current": "提名林恒生；公告鏡像林恆生",
+      "disposition": "公告原印恒，另存原字形讀值；現行異體映射、計數及硬編碼驗證需主Chat整體重審，本包不自動覆蓋"
+    },
+    {
+      "rank": 58,
+      "party": "中國國民黨",
+      "current": "焦再娜甫",
+      "disposition": "保留，非本批裁定"
+    }
+  ],
+  "remaining": [
+    "不新增任何名單席次、現任、性別、逐人票或當選結果。兩人次、12個鏡像純姓名欄，不是12人。",
+    "附屬舊文字對照、衍生計數與載入器約束請主Chat另作逐項驗收；禁止全域字串替換。",
+    "維持首次公告、後續遞補分立。"
+  ],
+  "pinnedTranscriptions": {
+    "165/nominations.csv": "1611a8a1bb85a412277b50c96705e223515dc54770eadda24fe20d79bca29531",
+    "166/nominations.csv": "814a5880400a3cc0b7e561946cd87a7006a490f451a6d6f7a1554b8152757daa",
+    "167/initial-elected.csv": "4559d515f47d1f55aa4fcf752ee91f9d9423267674ced27fc274ef473f3dcd48",
+    "167/not-listed-in-initial-notice.csv": "dde798af055546fb1f8a3d4690f4ddeb5850a2e378639ffcf1d8422a46ed878a"
+  }
+}
