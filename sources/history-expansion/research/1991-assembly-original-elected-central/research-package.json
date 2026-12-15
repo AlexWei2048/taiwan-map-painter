@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 2,
+  "baseSha": "05dd6d44d3366d6b9b81def6955eb3e045bd5e37",
+  "batchId": "pr169-taichung3-initial-winner-runtime-gap",
+  "owner": "蛋卷",
+  "tasks": [
+    {
+      "queue": "regular",
+      "taskId": "a37b9f839b9e4b4a4934ea3a",
+      "scope": "原台中县第三区两笔正式首次当选显示；不结案完整原始候选票表"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "CEC-38157-TAICHUNG3",
+      "url": "https://www.judicial.gov.tw/tw/communique/dl-48675-8b2a7dd310e74026a6d377c8b9aeda7f.html",
+      "locator": "物理4页/印50下半末三栏、物理5页/印51上半起首1栏，共4人；页4原印張文儀 34207，楊斌建未见整组公告。",
+      "rawPath": "raw/cec-38157.pdf",
+      "primary": {
+        "cec": "record",
+        "nccu": "unchecked",
+        "taiwanvotes": "unchecked"
+      }
+    }
+  ],
+  "specializedCandidate": "runtime-candidate.json",
+  "candidates": [],
+  "remaining": [
+    "正式原始完整候选票表、分乡明细及历史边界仍未取得，勿以当选公告全部结案。",
+    "第5号公告读法楊嘉獻／正式公报登记楊嘉猷，须独立再看影像；不改候选人身份、不扩大候选至其他名录。",
+    "运行时仅限原PR的2个旧纠错记录；其他4人不随此变更。"
+  ],
+  "checks": [
+    {
+      "id": "unchanged-existing-candidate-tally",
+      "kind": "sum",
+      "parts": [
+        28611,
+        35549,
+        34207,
+        27736,
+        38472,
+        2496
+      ],
+      "total": 167071
+    }
+  ],
+  "files": [
+    {
+      "path": "raw/cec-38157.pdf",
+      "role": "raw",
+      "sha256": "a6bc1c0073cdd08521f45735bf06dcc9c2c631078917ea01ff880bd37d7f18bb"
+    },
+    {
+      "path": "initial-status-correction.csv",
+      "role": "structured",
+      "sha256": "bb4b03ec3068f1ddef55805474e933f3308d5f7609ba4ca5e2c26dfe97513be8"
+    },
+    {
+      "path": "runtime-evidence.json",
+      "role": "evidence",
+      "sha256": "e82395ffb951fa671725a2dbaec2ce6661c3663fe59671429b52d1a14d4074c2"
+    },
+    {
+      "path": "runtime-candidate.json",
+      "role": "candidate",
+      "sha256": "b0541f4f31f552287f44a3b40dd78c30cc0a050929556fedba64ecd16d90ff57"
+    },
+    {
+      "path": "runtime-receipt.json",
+      "role": "reconciliation",
+      "sha256": "9279028aa0b824e1859bce6170e6fa949492be564b96b31d92823ce935d1aa4a"
+    },
+    {
+      "path": "runtime-intake.cjs",
+      "role": "replay",
+      "sha256": "81abfdf05c7d26ddb395bbb4eb18897a16d9c60f926d421a32da8691844d1921"
+    },
+    {
+      "path": "runtime-remaining.json",
+      "role": "remaining",
+      "sha256": "28813788af78e9c81463c9565368aaf921673b222ffa55f52e1c7a5ad6a3c44f"
+    }
+  ]
+}

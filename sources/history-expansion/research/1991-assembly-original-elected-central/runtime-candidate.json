@@ -1,0 +1,49 @@
+{
+  "task": {
+    "queue": "regular",
+    "taskId": "a37b9f839b9e4b4a4934ea3a",
+    "scope": "原台中县第三区两笔正式首次当选显示；不结案完整原始候选票表"
+  },
+  "kind": "review-only-runtime-qualification",
+  "target": "history-candidate-archive.js / load1991 / assemble1991 produced records",
+  "scope": {
+    "date": "1991-12-21",
+    "office": "national-assembly",
+    "ballot": "regional",
+    "county": "臺中縣",
+    "district": 3
+  },
+  "proposals": [
+    {
+      "ballot": 3,
+      "name": "張文儀",
+      "votes": 34207,
+      "expected": null,
+      "proposed": true,
+      "evidenceId": "CEC-38157-TAICHUNG3"
+    },
+    {
+      "ballot": 4,
+      "name": "楊斌建",
+      "votes": 27736,
+      "expected": null,
+      "proposed": false,
+      "evidenceId": "CEC-38157-TAICHUNG3"
+    }
+  ],
+  "doNotModify": [
+    "候选票",
+    "既有档案标记",
+    "全国其他选区",
+    "先后届补选",
+    "选区原件与县级完整度"
+  ],
+  "sourceConflictCandidate": {
+    "field": "announcementName (annotation only, not candidate canonical name)",
+    "currentFormalTranscription": "楊嘉猷",
+    "independentPage4Reading": "楊嘉獻",
+    "state": "needs-second-image-review",
+    "canonicalNameUnchanged": "楊嘉猷",
+    "votes": 38472
+  }
+}
