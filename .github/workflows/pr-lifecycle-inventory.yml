@@ -1,0 +1,81 @@
+name: PR lifecycle inventory
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+    paths:
+      - 'scripts/pr_lifecycle_scan.py'
+      - 'scripts/test_pr_lifecycle_scan.py'
+      - 'scripts/pr_backlog_audit.py'
+      - 'scripts/test_pr_backlog_audit.py'
+      - '.github/workflows/pr-lifecycle-inventory.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pull-requests: read
+  actions: read
+
+concurrency:
+  group: pr-lifecycle-inventory-${{ github.event_name == 'pull_request' && github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: |
+          python scripts/test_pr_backlog_audit.py
+          python scripts/test_pr_lifecycle_scan.py
+
+  inventory:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Restore last successful inventory, or use committed baseline
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p previous
+          run_id=$(gh run list --workflow pr-lifecycle-inventory.yml --branch main --status success --limit 1 --json databaseId --jq '.[0].databaseId // empty')
+          if [ -n "$run_id" ]; then
+            if ! gh run download "$run_id" --name pr-lifecycle-inventory --dir previous; then
+              echo "::warning::Previous artifact unavailable; using committed baseline."
+            fi
+          fi
+          if [ ! -s previous/inventory.json ]; then
+            cp reports/pr-backlog/20261215-post-978-lifecycle-inventory.json previous/inventory.json
+          fi
+      - name: Scan all PRs and compute metadata delta
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python scripts/pr_lifecycle_scan.py --repo "$GITHUB_REPOSITORY" --previous previous/inventory.json --out result/inventory.json
+          python - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json
+          with open('result/inventory.json') as f:
+              r=json.load(f)
+          print('## PR lifecycle inventory (read-only)')
+          print('Main:', r['baselineMain'])
+          print('Counts:', r['counts'])
+          for k in ('unchangedHead','needsSourceReview','needsFormalRecheck','missingFromScan','openRelease'):
+              print(f'- {k}: {len(r[k])}')
+          print('Metadata delta only; no acceptance, closure or deployment inferred.')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pr-lifecycle-inventory
+          path: result/inventory.json
+          if-no-files-found: error
+          retention-days: 30
