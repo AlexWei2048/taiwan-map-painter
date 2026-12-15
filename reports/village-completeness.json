@@ -389369,6 +389369,27 @@
       }
     }
   },
+  "miaoliExecutivePrecinctIntake": {
+    "file": "assets/village-precincts/2026-miaoli-executive-intake.json",
+    "groups": {
+      "mayor": {
+        "file": "assets/village-precincts/2026-mayor-regional-miaoli.json",
+        "stationRows": 508,
+        "voteCells": 1016,
+        "statisticsFields": 2032
+      },
+      "township": {
+        "file": "assets/village-precincts/2026-township-regional-miaoli.json",
+        "stationRows": 508,
+        "voteCells": 1177,
+        "statisticsFields": 2032
+      }
+    },
+    "stationRows": 1016,
+    "voteCells": 2193,
+    "statisticsFields": 4064,
+    "registeredVoterControlsAlreadyArchived": 1016
+  },
   "councilPrintedReportingUnits": {
     "file": "assets/village-precincts/2026-council-reporting-intake.json",
     "grain": "original_printed_reporting_unit_not_legal_village_mapping",
@@ -389699,6 +389720,9 @@
     "council2026PrecinctStationRows": 43040,
     "mayor2026PrecinctVoteCells": 36335,
     "mayor2026PrecinctStationRows": 8901,
+    "miaoli2026ExecutivePrecinctVoteCells": 2193,
+    "miaoli2026ExecutivePrecinctStationRows": 1016,
+    "miaoli2026ExecutiveStatisticsFields": 4064,
     "council2026PrintedReportingUnits": 2809,
     "council2026PrintedStatisticsFields": 11236,
     "council2026PrintedNoPriorPartialGroups": 1995,
