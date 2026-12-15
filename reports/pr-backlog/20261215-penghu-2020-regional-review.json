@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "pr": 379,
+  "head": "c6151a797beab7f0d341decdc6a7891da4cfa1c8",
+  "main": "2c396d394eab4ea375094b10cec26cb37dc7d641",
+  "candidateBlob": "72bbac3f75561255ede9816f926d00d2fc2679fd",
+  "parentVoteBlob": "0f737266ee80bf05a5d072120c71cb12811aa2f6",
+  "parentTurnoutBlob": "f6c346c78b96c0fe7dde17f8f843a8143126c534",
+  "stationRows": 119,
+  "voteCells": 357,
+  "statisticsFields": 476,
+  "countyStatistics": {
+    "registered_voters": 87287,
+    "ballots_cast": 51013,
+    "valid_votes": 49722,
+    "invalid_votes": 1291
+  },
+  "townCandidateControls": 18,
+  "townStatisticControls": 24,
+  "districtCandidateControls": 3,
+  "allMatched": true,
+  "issuedNotCast": {
+    "station": "0029",
+    "count": 1
+  },
+  "originalIndependentReplayByMain": false,
+  "formalDataDelta": 0,
+  "onlineDataDelta": 0,
+  "status": "arithmetic_and_parent_reconciled_candidate",
+  "remaining": [
+    "fixed original replay",
+    "source independence review",
+    "release integration",
+    "legal village mapping"
+  ],
+  "duplicateExcluded": {
+    "pr": 750,
+    "office": "president",
+    "voteCells": 357
+  }
+}
