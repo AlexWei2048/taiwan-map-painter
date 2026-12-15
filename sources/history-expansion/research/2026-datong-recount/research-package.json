@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "batchId": "pr377-datong-formal-amendment",
-  "baseSha": "a595bef511efc4975388b47ab079b7719e4563f0",
+  "baseSha": "472d60f9f0ee0511d0cc67e45836276f3a650d93",
   "owner": "eggroll",
   "tasks": [
     {
@@ -61,6 +61,21 @@
       "path": "amendment-reconciliation.json",
       "role": "reconciliation",
       "sha256": "c0d7e416ff2b0257ad4a4aa1252476529ea43c28525f5c2094718036be7bfc16"
+    },
+    {
+      "path": "preview-release-pair.py",
+      "role": "replay",
+      "sha256": "c12dfe503af3ed0db323a1f2610bb118decb0d026cf7cbd94fd67ecad699e912"
+    },
+    {
+      "path": "release-pair-preview.json",
+      "role": "candidate",
+      "sha256": "acce61e9322fd26b7373b6b2e9cc79fc1a753ccfc1d8cafc72df9e91772ff2e4"
+    },
+    {
+      "path": "RELEASE-PAIR-HANDOFF.md",
+      "role": "remaining",
+      "sha256": "1862ac320ca4b04f00637328dea2c38d6723a4b0b5aa8cedf0b8aac6fa52c812"
     }
   ],
   "evidence": [

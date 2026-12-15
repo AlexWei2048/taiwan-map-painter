@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "mode": "detached-preview-main-chat-must-review-and-release",
+  "baseMain": "472d60f9f0ee0511d0cc67e45836276f3a650d93",
+  "baseAvailabilitySha256": "5436f640778ba509a95e9798f62667da5b4bd23444bba8880c7abe5d669abd18",
+  "newAvailabilitySha256": "c45b12ef80859d7ce7cfe2bf0a3a42a5a3840e963af0a74772c2c73d0ffc73ce",
+  "changesByCollection": {
+    "contests": 1,
+    "candidacies": 2,
+    "rows": 2
+  },
+  "newHistorySha256": "4941ed75b8b0886e75b99ab6469d0fdfaab2a0b4a112d3724bfdb9f83bab7628",
+  "newRecordDigest": "901abb60389e25c8423605deefb68653e9c04507c6da3a7cd8f11d230fbd7cd0",
+  "proof": {
+    "scope": "township:10002:10002110",
+    "researchPR": 377,
+    "oldPRNotToApply": 392,
+    "versionKind": "court-tally-plus-winner-only-commission-amendment",
+    "priorTurnout": {
+      "registered_voters": 4796,
+      "ballots_cast": 3936,
+      "valid_votes": 3870,
+      "invalid_votes": 66
+    },
+    "recountTurnout": {
+      "registered_voters": 4796,
+      "ballots_cast": 3936,
+      "valid_votes": 3866,
+      "invalid_votes": 70
+    },
+    "countyAmendment": {
+      "date": "2026-12-14",
+      "documentNumber": "宜選一字第1153150248號",
+      "supersedesFieldFrom": "宜選一字第1153150231號",
+      "courtTransmittalDate": "2026-12-09",
+      "courtTransmittalNumber": "宜院偉民宜115選聲1字第1159008845號",
+      "winner": "賴正蘭",
+      "originalVotes": 1936,
+      "amendedVotes": 1934,
+      "onlyCorrectsWinnerVotes": true
+    },
+    "signedSource": {
+      "id": "county-amendment",
+      "url": "https://web.cec.gov.tw/api/file/45b68c53-821d-41e1-8e43-921e1c436beb.pdf",
+      "path": "county-amendment-signed.pdf",
+      "sha256": "a911c7ec48e7bed5977f2496f6727b940e54d90969d742d098c7475c797dbc77",
+      "locator": "物理第1頁，主旨及公告事項（用印）"
+    },
+    "courtSource": {
+      "id": "court-recount",
+      "url": "https://www.judicial.gov.tw/tw/cp-1888-1662615-e4bea-1.html",
+      "path": "court-release-20261207.txt",
+      "sha256": "b239185096fc4b908b66bd8124f291d073471d20714350747b149cf3a16c4c2f",
+      "locator": "12/07重新計票結果（一）至（五）；此次網站HTML指紋，不宣稱與先前快照相同"
+    },
+    "changes": [
+      {
+        "id": "township:10002:10002110:001",
+        "ballotNumber": 1,
+        "before": 1934,
+        "after": 1932,
+        "beforeVoteShare": 49.97416,
+        "afterVoteShare": 49.974133,
+        "electionCommissionAmendedVotes": null,
+        "elected": false
+      },
+      {
+        "id": "township:10002:10002110:002",
+        "ballotNumber": 2,
+        "before": 1936,
+        "after": 1934,
+        "beforeVoteShare": 50.02584,
+        "afterVoteShare": 50.025867,
+        "electionCommissionAmendedVotes": 1934,
+        "elected": true
+      }
+    ],
+    "previousSnapshotSha256": "e674ec410d4998676ae6c9d205e22f7574f49e3a5b8f0dfca38377bff5e5be92",
+    "previousRecordDigest": "c55fe02c215a63bd86f473bb4de56328301363ac20013565daea2b405c14c82e",
+    "limitations": [
+      "Only the winner vote number is amended in the commission notice.",
+      "Other candidate votes and invalid ballots are court values; valid and cast totals are reconciled.",
+      "No ward, village, station or other contest changes."
+    ]
+  }
+}
