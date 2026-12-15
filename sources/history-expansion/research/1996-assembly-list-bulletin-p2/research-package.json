@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 2,
+  "baseSha": "be4315cd4097d9183b57b0d6af0ab0f1e3f6a853",
+  "batchId": "1996-assembly-list-page2-name-deltas",
+  "owner": "eggroll",
+  "status": "needs_revision",
+  "tasks": [
+    {
+      "queue": "regular",
+      "taskId": "65526f0f5eb71b59297a8402",
+      "scope": "1996-03-23侨选及不分区原公报物理2页，仅两项清晰姓名异文",
+      "state": "reviewing"
+    }
+  ],
+  "files": [
+    {
+      "path": "candidate-comparison.csv",
+      "role": "structured",
+      "sha256": "91c658b38f0607d1c2578aed5bd7290dffaea40c258cfed0e0d01ee7edc3ba87"
+    },
+    {
+      "path": "name-intake.json",
+      "role": "candidate",
+      "sha256": "46b2231553d6b1b94dd2df5603c39a99e7a9e2f03c09fe7c3f22c53dab00d73e"
+    },
+    {
+      "path": "name-source-control.json",
+      "role": "evidence",
+      "sha256": "e6657ad11e0afe48cbee3b57ba3e7545c688b02ca4c41840625f600edeec3948"
+    },
+    {
+      "path": "source.json",
+      "role": "evidence",
+      "sha256": "7b6469b5755d572e79bd00e06bd83634dcd86bd160cfbb5c0e2152beb2c308ae"
+    },
+    {
+      "path": "transcription.txt",
+      "role": "reconciliation",
+      "sha256": "219e62daef3e5ab788e00684350527c5fb41e86191dee1da025bf717f16e580a"
+    },
+    {
+      "path": "name-remaining.json",
+      "role": "remaining",
+      "sha256": "9a1f59257f8396f159265fd27b02df023f23a5e512c5b133b74826f0d6d03e23"
+    },
+    {
+      "path": "verify-name-intake.py",
+      "role": "replay",
+      "sha256": "0ee7904e3750a65d1057bff9ecc2efd832b31dd6d5cb6130c3e29241d2aa1481"
+    },
+    {
+      "path": "compare.py",
+      "role": "replay",
+      "sha256": "df1c3fe54a7cc59de06b040f775fc411374a39efa627acb2d2b245376c30b86d"
+    },
+    {
+      "path": "overseas-kmt17.png",
+      "role": "raw",
+      "sha256": "3fb98ee7de78a17ff09f84ebb2d3503c7f4d2db0fda52615a71058d95bb0f181"
+    },
+    {
+      "path": "national-green3.png",
+      "role": "raw",
+      "sha256": "fda9e7bc58cd6010d922598b7c3fa3d3b5db7dbeb5fdc51fa2c1f87d0d235d15"
+    },
+    {
+      "path": "national-np14.png",
+      "role": "raw",
+      "sha256": "e6f0d579891e3e19eaebf223f3e459b455a48091f233e975d69a1728b285559c"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "p2-kmt17",
+      "url": "https://web.cec.gov.tw/api/file/a4394409-e884-4a28-a159-cc6b171974bc.pdf#page=2",
+      "locator": "物理2页左半第2横区，國民黨侨选第17欄，原印珉。",
+      "rawPath": "overseas-kmt17.png",
+      "primary": {
+        "cec": "record",
+        "nccu": "unchecked",
+        "taiwanvotes": "unchecked"
+      },
+      "originalExternallyHeld": true
+    },
+    {
+      "id": "p2-green3",
+      "url": "https://web.cec.gov.tw/api/file/a4394409-e884-4a28-a159-cc6b171974bc.pdf#page=2",
+      "locator": "物理2页右半最下横区左侧，綠色本土清新黨不分區第3欄，原印炎。",
+      "rawPath": "national-green3.png",
+      "primary": {
+        "cec": "record",
+        "nccu": "unchecked",
+        "taiwanvotes": "unchecked"
+      },
+      "originalExternallyHeld": true
+    },
+    {
+      "id": "p2-np14",
+      "url": "https://web.cec.gov.tw/api/file/a4394409-e884-4a28-a159-cc6b171974bc.pdf#page=2",
+      "locator": "物理2页右半最下横区右侧，新黨不分區第14欄；舊轉錄鈞、現庫釣，末字影像辨讀不足單裁。",
+      "rawPath": "national-np14.png",
+      "primary": {
+        "cec": "record",
+        "nccu": "unchecked",
+        "taiwanvotes": "unchecked"
+      },
+      "originalExternallyHeld": true
+    }
+  ],
+  "checks": [
+    {
+      "id": "nominee-name-review-count",
+      "kind": "sum",
+      "parts": [
+        74,
+        2,
+        1
+      ],
+      "total": 77
+    }
+  ],
+  "candidates": [],
+  "specializedCandidate": {
+    "path": "name-intake.json",
+    "formalFieldCount": 2,
+    "manualReviewRequired": true
+  },
+  "remaining": [
+    "黃鴻鈞／黃鴻釣留待更清楚同届原件；1998同名出现不能替代1996登记。",
+    "本批仅两个名单登记姓名，不改选后当选、递补、性别、排名、席次或票数。",
+    "同一份官方公报仅算一项原始来源；整版重取，仓内只留所需名次与姓名格。"
+  ]
+}

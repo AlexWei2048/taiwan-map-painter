@@ -1,0 +1,35 @@
+{
+  "taskId": "65526f0f5eb71b59297a8402",
+  "office": "national-assembly",
+  "electionDate": "1996-03-23",
+  "matchedNominationKeys": 77,
+  "retainedExistingGender": 77,
+  "retainedExistingNames": 74,
+  "heldNames": 1,
+  "changes": [
+    {
+      "file": "sources/history-expansion/national-assembly-1996-list-roster-staging.json",
+      "pointer": "/groups/4/candidates/16/name",
+      "expected": "楊鑑珪",
+      "value": "楊鑑珉",
+      "evidenceIds": [
+        "p2-kmt17"
+      ],
+      "ballot": "overseas",
+      "party": "中國國民黨",
+      "rank": 17
+    },
+    {
+      "file": "sources/history-expansion/national-assembly-1996-list-roster-staging.json",
+      "pointer": "/groups/3/candidates/2/name",
+      "expected": "高成英",
+      "value": "高成炎",
+      "evidenceIds": [
+        "p2-green3"
+      ],
+      "ballot": "national",
+      "party": "綠色本土清新黨",
+      "rank": 3
+    }
+  ]
+}
