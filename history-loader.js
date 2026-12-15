@@ -128,6 +128,7 @@
  for(const file of ['history-villages.js','history-villages.css','history-2022.js'])versions[file]='20261214-village-shared-rail1';
  Object.assign(versions,{'history-candidate-archive.js':'20261214-candidate-spectrum1','history-observation-ui.js':'20261215-candidate-history2'});
  Object.assign(versions,{'history-observation-ui.js':'20261215-spectrum-scope2','history-compare.js':'20261215-spectrum-inline1','history-2022.js':'20261215-spectrum-inline1'});
+ Object.assign(versions,{'history-candidate-archive.js':'20261215-polling-date1','history-observation-core.js':'20261215-polling-date1','history-observation-ui.js':'20261215-polling-date1'});
  function createHistoryLoader({loadStyle,loadScript,getView,getCandidates=()=>null,preloadScripts=()=>{},getByElectionCore=()=>null,fetchByElection=(url,options)=>globalThis.fetch(url,options)}){
   let pending=null,trendPending=null,candidatePending=null,byPending=null,byCorePending=null,byDataPending=null;
   function load(){

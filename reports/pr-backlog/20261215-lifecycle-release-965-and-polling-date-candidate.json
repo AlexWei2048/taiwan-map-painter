@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "baseMain": "13f39997a08347862763dcb63ab90c823c4b6eb9",
+  "priority": "2026-12-15 user-requested today's PR",
+  "priorRelease": {
+    "pr": 965,
+    "merge": "13f39997a08347862763dcb63ab90c823c4b6eb9",
+    "verifyLive": 49520292661,
+    "exactFiles": "10/10",
+    "performance": 49520292507
+  },
+  "candidate": {
+    "pr": 964,
+    "head": "9c7e01c729a53c383aee407a2d1309da52481288",
+    "scope": "实际投票日期、补选标记、时间轴、CSV与详情；四个非冲突文件按固定blob，loader/index单独整合缓存"
+  },
+  "archive": {
+    "head": "85cca9c14996c6000ec3df703a2799459dae86b7",
+    "researchFiles": 15,
+    "receipts": 2,
+    "scope": "仅归档；不改变生产数据或认定缺口结案"
+  },
+  "formalGain": {
+    "fields": 0,
+    "voteCells": 0,
+    "mappings": 0,
+    "exactBoundaries": 0
+  },
+  "limitations": [
+    "#160/#161/#167原件独立复验及接线未完成，不混入",
+    "仍须正式CI及线上核验；不得提前关闭候选PR"
+  ],
+  "mode": "stop_new",
+  "protection": "disabled"
+}

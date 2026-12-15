@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "baselineMain": "147b9a75922138f9891cc6a733819fcd0ddc7886",
+  "postMergeMain": "13f39997a08347862763dcb63ab90c823c4b6eb9",
+  "scope": "1990连江乡长研究证据归档补充，不覆盖正式数据",
+  "inventoryBeforeMerge": {
+    "open": 236,
+    "merged": 380,
+    "closedUnmerged": 348,
+    "total": 964,
+    "openPages": [
+      100,
+      100,
+      36,
+      0
+    ],
+    "closedPages": [
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      28
+    ],
+    "implementationCoverage": null
+  },
+  "records": [
+    {
+      "pr": 127,
+      "head": "db536eed398b3e13e0a8b1af096b9a2c5ee4ee0f",
+      "state": "open",
+      "exactArchiveFiles": 3,
+      "missing": 0,
+      "implementation": "formal scope previously adopted; no new intake",
+      "remaining": "原始正式号次、推荐及尚缺统计等仍按原队列保留；不将同源重复计独立证据"
+    },
+    {
+      "pr": 454,
+      "head": "af6630faeb243536d19502c4839f54bd94b01fff",
+      "state": "open",
+      "exactArchiveFiles": 1,
+      "missing": 2,
+      "implementation": "previously accepted vote table; two missing research archive files staged only",
+      "acceptance": "reports/research-handoffs/20261208-main-lienchiang1990-acceptance.md",
+      "laterElectorates": "reports/research-handoffs/20261209-main-lienchiang1990-electorates-acceptance.md",
+      "remaining": "莒光和县级选举人数、三乡实投/无效、号次及推荐等依最新队列复核；不覆盖后续性别、选举人数补录"
+    }
+  ],
+  "archive": [
+    {
+      "path": "reports/research-handoffs/20261208-lienchiang1990-township-returns.md",
+      "sha": "9e6279079ed7446330082b47b86eb505ce9858e9"
+    },
+    {
+      "path": "sources/history-expansion/research/1990-lienchiang-township-returns/verify.py",
+      "sha": "15b22f7a0e49fd355e16504953aea10b3ae0c18f"
+    }
+  ],
+  "limitations": [
+    "只核Git blob及既有主Chat验收，未独立重新取报纸或运行研究脚本；不关闭PR，不提升核验等级",
+    "正式票格、统计、映射、准确边界及线上净增均0"
+  ],
+  "release": {
+    "pr": 965,
+    "head": "745298cef3268820ff7af83dcf3a0eee165c1c99",
+    "merge": "13f39997a08347862763dcb63ab90c823c4b6eb9",
+    "website": 49518125355,
+    "visual": 49518125473,
+    "verifyLive": 49520292661,
+    "state": "merged_pending_online_verification"
+  },
+  "mode": "stop_new",
+  "protection": "disabled"
+}
