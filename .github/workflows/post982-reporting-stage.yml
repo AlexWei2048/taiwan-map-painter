@@ -54,7 +54,7 @@ jobs:
           set -euo pipefail
           test "$(git ls-remote origin refs/heads/main | cut -f1)" = 48e10aaff908aae708ac0407ecc4c5e669e784fc
           test "$(git ls-remote origin refs/heads/chat/post982-scope-receipts | cut -f1)" = "$GITHUB_SHA"
-          git add assets/village-precincts/2026-council-reporting-*-expanded.json assets/village-precincts/2026-council-reporting-supplement-20261216.json sources/villages/2026-council-reporting-supplement-20261216-replay.json
+          git add -f assets/village-precincts/2026-council-reporting-*-expanded.json assets/village-precincts/2026-council-reporting-supplement-20261216.json sources/villages/2026-council-reporting-supplement-20261216-replay.json
           git add -f reports/village-completeness.json reports/village-completeness.md reports/village-evaluation.json reports/village-backfill-queue.json reports/village-by-election-queue.json
           git config user.name github-actions[bot]
           git config user.email 41898282+github-actions[bot]@users.noreply.github.com
