@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "mode": "detached research only",
+  "baseline": "34ceb74dca41409d255fe4306c119ff4fe60f720",
+  "contestId": "township:10002:10002110",
+  "sourceInputs": {
+    "assets/history-2026.json": "e674ec410d4998676ae6c9d205e22f7574f49e3a5b8f0dfca38377bff5e5be92",
+    "assets/history-2026-winner-notices.json": "f1fad930425c146da88105c34a94d8b8aafb35c553ca1c9c1dba4b1f81d2f94f",
+    "assets/village-elections/2026-township-regional/10002.json": "d763be5326f29ee053485fb7dde011a50fed81d02bfa0273442eac78941eee53",
+    "assets/history-2026-availability.json": "5436f640778ba509a95e9798f62667da5b4bd23444bba8880c7abe5d669abd18"
+  },
+  "previewSha256": "4941ed75b8b0886e75b99ab6469d0fdfaab2a0b4a112d3724bfdb9f83bab7628",
+  "amendment": {
+    "contestId": "township:10002:10002110",
+    "candidateId": "township:10002:10002110:002",
+    "document": "宜選一字第1153150248號",
+    "supersedes": "宜選一字第1153150231號",
+    "priorVotes": 1936,
+    "amendedVotes": 1934,
+    "sha256": "a911c7ec48e7bed5977f2496f6727b940e54d90969d742d098c7475c797dbc77",
+    "url": "https://web.cec.gov.tw/api/file/45b68c53-821d-41e1-8e43-921e1c436beb.pdf",
+    "page": 1
+  },
+  "affectedNoticeCounty": [
+    "宜兰县"
+  ],
+  "rosterChecks": 17,
+  "certifiedWinnerRows": 204,
+  "opening": {
+    "stations": [
+      "0420",
+      "0421",
+      "0422",
+      "0423",
+      "0424",
+      "0425",
+      "0426",
+      "0427",
+      "0428",
+      "0429"
+    ],
+    "villages": 10,
+    "votes": [
+      1934,
+      1936
+    ],
+    "turnout": [
+      4796,
+      3936,
+      3870,
+      66
+    ]
+  },
+  "courtRecount": {
+    "tag": "court-recount",
+    "villageRows": null,
+    "stationRows": null,
+    "reason": "no_recount_village_or_station_returns",
+    "votes": [
+      1932,
+      1934
+    ],
+    "turnout": [
+      4796,
+      3936,
+      3866,
+      70
+    ]
+  },
+  "rejections": [
+    "contestId",
+    "candidateId",
+    "supersedes",
+    "document",
+    "sha256",
+    "page",
+    "amendedVotes",
+    "wrong snapshot mode (both directions)"
+  ]
+}
