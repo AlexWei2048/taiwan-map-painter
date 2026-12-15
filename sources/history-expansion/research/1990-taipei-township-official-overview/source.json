@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "office": "township",
+  "nature": "regular",
+  "poll_date": "1990-01-20",
+  "county": "臺北縣",
+  "status": "verified_research_only",
+  "source": {
+    "title": "臺灣省臺北縣第十一屆鄉鎮市長選舉概況表",
+    "directory": "https://web.cec.gov.tw/tpcec/article/16624",
+    "url": "https://web.cec.gov.tw/api/file/dc55f0b4-0509-4111-abed-c753b29f781f.pdf",
+    "sha256": "4b69096daeccafb51333653a5db30f670f03ccb806498a9853f8a3843931f4f8",
+    "pdf_pages": [1, 2],
+    "printed_pages": [383, 384],
+    "review_date": "2026-12-05",
+    "method": "Manual transcription of both county electoral commission scans, validated against the published county aggregate and the existing candidate returns."
+  },
+  "candidate_baseline": "sources/history-expansion/township-taipei-1990-official.json",
+  "core_fields": ["registered_voters", "ballots_cast", "valid_votes", "invalid_votes"],
+  "supplementary_ballot_field": "issued_not_cast",
+  "turnout_conflicts": [
+    {
+      "town_as_printed": "中和市",
+      "pdf_page": 1,
+      "printed_page": 383,
+      "turnout_pct_as_printed": "58.26",
+      "turnout_pct_calculated": "58.30",
+      "ballots_cast": 129516,
+      "registered_voters": 222139,
+      "resolution": "Use counts as printed (consistent across row, county and candidate sum); preserve printed rate separately and compute display turnout from the counts."
+    }
+  ]
+}

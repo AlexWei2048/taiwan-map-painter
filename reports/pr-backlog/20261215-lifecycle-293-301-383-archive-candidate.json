@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "baselineMain": "4b7d8aaa212d3e40be660adb95e8a93f0833afe3",
+  "scope": "isolated provenance archive candidate, no production changes",
+  "records": [
+    {
+      "number": 293,
+      "head": "67b6cca5659843d28d1ed4b0e5e68bf63d337526",
+      "githubState": "Open",
+      "implementation": "8 local statistics groups 32 values and 6 regional candidate identities/genders/staging votes/status already adopted; original two vote discrepancies retained; 3 research archive paths missing",
+      "comparison": [
+        [
+          "蔡仁堅",
+          52893,
+          52898
+        ],
+        [
+          "趙福龍",
+          1493,
+          1439
+        ]
+      ],
+      "remaining": "independent primary page unavailable in this turn; party nomination, original record, conflict, boundaries and seats verification separate"
+    },
+    {
+      "number": 301,
+      "head": "f948b4184c420e69810c624fcdf40c05824dc0b4",
+      "githubState": "Open",
+      "implementation": "8 local statistics groups 32 values and 24 regional candidate identity/number/votes/status matched actual staging, 5 research archive paths missing",
+      "remaining": "town and other candidate fields outstanding; no independent original archive retrieval this turn"
+    },
+    {
+      "number": 383,
+      "head": "52fd04104223afdf100407c2308f8c6551d1ad79",
+      "githubState": "Open",
+      "implementation": "evidence.json already identical (ee0eb7030284ea220d6e1ea6940a3b768b5c9223); 2 provenance paths missing; prior receipt not repeated",
+      "remaining": "no independent source PDF retrieval or geometry/precinct verification"
+    }
+  ],
+  "comparison": {
+    "hsinchuCandidates": 6,
+    "hsinchuStats": 8,
+    "kaohsiungCandidates": 24,
+    "kaohsiungStats": 8,
+    "hsinchuSourceVoteDiscrepancies": [
+      [
+        "蔡仁堅",
+        52893,
+        52898
+      ],
+      [
+        "趙福龍",
+        1493,
+        1439
+      ]
+    ]
+  },
+  "archive": [
+    {
+      "number": 293,
+      "path": "reports/research-handoffs/1989-legislative-hsinchu-city-and-seats.md",
+      "blob": "ee5e1e8d9167d3ac72cc3f5a6d07c0816cb7fdd7"
+    },
+    {
+      "number": 293,
+      "path": "sources/history-expansion/research/1989-legislative-hsinchu-city-and-seats/evidence.json",
+      "blob": "6cba794e4f409485d9b79fc1d6fc6c698817ac56"
+    },
+    {
+      "number": 293,
+      "path": "sources/history-expansion/research/1989-legislative-hsinchu-city-and-seats/verify.py",
+      "blob": "8efc9a10f49ff2da6bb649f82b5b75017062d71b"
+    },
+    {
+      "number": 301,
+      "path": "reports/research-handoffs/1989-kaohsiung-city-legislative-original-returns.md",
+      "blob": "34cf4de810a224111e411a0ed33b4b2b5441b510"
+    },
+    {
+      "number": 301,
+      "path": "sources/history-expansion/research/1989-kaohsiung-city-legislative-original-returns/evidence.json",
+      "blob": "c820e3fc265449d1c832340587582a0cc3b255df"
+    },
+    {
+      "number": 301,
+      "path": "sources/history-expansion/research/1989-kaohsiung-city-legislative-original-returns/regional-results.csv",
+      "blob": "84b8e180b1ea16a6356e6a04b1f70e0492c70800"
+    },
+    {
+      "number": 301,
+      "path": "sources/history-expansion/research/1989-kaohsiung-city-legislative-original-returns/turnout.csv",
+      "blob": "b3b72e9d529c50e1e5362d5c3859cc3c5b25447d"
+    },
+    {
+      "number": 301,
+      "path": "sources/history-expansion/research/1989-kaohsiung-city-legislative-original-returns/verify.py",
+      "blob": "dcd73a3d4442f8340792475e2031e75153ec9ada"
+    },
+    {
+      "number": 383,
+      "path": "reports/research-handoffs/20261207-2020-taichung-four-ballots.md",
+      "blob": "cebca909171b1c92c19f572ebd45d84ee6ee0a64"
+    },
+    {
+      "number": 383,
+      "path": "sources/history-expansion/research/2020-taichung-four-ballots/verify.py",
+      "blob": "9106038402de62e7af07fad55050b30ee27c976f"
+    }
+  ],
+  "gain": {
+    "formalFields": 0,
+    "voteCells": 0,
+    "mappings": 0,
+    "exactBoundaries": 0,
+    "online": 0
+  },
+  "mode": "stop_new",
+  "protection": "disabled"
+}

@@ -1078,12 +1078,25 @@ function taipeiTownship1990Coverage(a,normalize=defaultNorm){
   }
  }
  if(String(byPage)!=='19,21,22,16')throw Error('1990台北县逐页人数错误');
+ const ov=a.official_overview,fields=['registered_voters','ballots_cast','valid_votes','invalid_votes'];
+ if(ov!==undefined){
+  const fail=()=>{throw Error('1990台北县独立投票概况核验失败')},os=ov?.source,ot=ov?.towns,ct=ov?.county_statistics;
+  const check=s=>s&&fields.every(k=>Number.isSafeInteger(s[k])&&s[k]>=0)&&s.registered_voters>=s.ballots_cast&&s.ballots_cast===s.valid_votes+s.invalid_votes;
+  if(ov.schema_version!==1||ov.date!==a.date||ov.county!==a.county||os?.url!=='https://web.cec.gov.tw/api/file/dc55f0b4-0509-4111-abed-c753b29f781f.pdf'||os.sha256!=='4b69096daeccafb51333653a5db30f670f03ccb806498a9853f8a3843931f4f8'||String(os.printed_pages)!=='383,384'||os.originalPagesVisuallyReviewed!==true||!Array.isArray(ot)||ot.length!==29||!check(ct)||fields.some((k,i)=>ct[k]!==[1752767,1146382,1100600,45782][i]))fail();
+  for(const [i,t] of ot.entries())if(t.town!==cs[i].town||t.printed_page!==(i<11?383:384)||!check(t.statistics)||t.statistics.valid_votes!==cs[i].candidate_vote_sum)fail();
+  if(fields.some(k=>ct[k]!==sum(ot,t=>t.statistics[k]))||ot[2].printed_turnout_percent!=='58.26')fail();
+ }
  const rows=cs.flatMap(c=>c.candidates),count=rows.length;
  const metric=(group,label,complete,total)=>({group,label,complete,total});
  const county=countyKey(normalize(a.county),year),entry={county,status:'partial_verified',dataStatus:'partial',verificationStatus:'partial',sourceState:'partial_verified',rosterCountVerified:true,contests:cs.length,candidates:count,towns:0,townRows:0,
-  metrics:[metric('coverage','原台北县取得候选人结果的乡镇市选区',cs.length,cs.length),metric('core','原表候选人票数',count,count),metric('identity','候选号次',count,count),metric('identity','可读姓名',rows.filter(r=>r.name!==null).length,count),metric('identity','性别',count,count),metric('identity','原表党籍（含明确“无”，不等于推荐）',rows.filter(r=>r.affiliation_as_printed!==null).length,count),metric('identity','正式推荐政党',0,count),metric('identity','原表当选席次',cs.length,cs.length),metric('identity','现任身份',0,count),metric('statistics','原县已有全县选举人数',1,1),metric('statistics','原县已有公布投票率',1,1),metric('statistics','独立原表四项投票统计',0,cs.length)],
+  metrics:[metric('coverage','原台北县取得候选人结果的乡镇市选区',cs.length,cs.length),metric('core','原表候选人票数',count,count),metric('identity','候选号次',count,count),metric('identity','可读姓名',rows.filter(r=>r.name!==null).length,count),metric('identity','性别',count,count),metric('identity','原表党籍（含明确“无”，不等于推荐）',rows.filter(r=>r.affiliation_as_printed!==null).length,count),metric('identity','正式推荐政党',0,count),metric('identity','原表当选席次',cs.length,cs.length),metric('identity','现任身份',0,count),metric('statistics','原县已有全县选举人数',1,1),metric('statistics','原县已有公布投票率',1,1),metric('statistics','独立原表四项投票统计',ov?cs.length:0,cs.length)],
   verificationReports:[taipeiTownship1990Path],coverageNotes:['1990-01-20 原台北县选委会原件（印刷395–398页）。原印空白不等同“无”；候选人票之和不等同已核的选举概况。','续修台北县志引当届选务实录：全县选举人数 '+stats.registered_voters.toLocaleString('zh-CN')+'，公布投票率 '+stats.published_turnout_percent+'%。不从投票率回填投票人数。','对读县志与公所资料核正蔡火石、刘文秀；双溪林庆麒保留县志写法异文。','只展示已核原县乡镇市长档案，不使用现代行政区或显示地图；本级就是乡镇市选区，不重复算作分乡镇得票。']};
- const archiveTownships=cs.map(c=>({...c,town:normalize(c.town),candidates:c.candidates.map(r=>({...r,name:r.name===null?null:normalize(r.name),affiliation_as_printed:r.affiliation_as_printed===null?null:normalize(r.affiliation_as_printed)}))}));
+ if(ov){
+  entry.coverageNotes.push('独立重取原台北县选委会印383–384页概况表，29乡镇四项及县级四项闭合；县级选举人数已有，新增3个县级统计。中和原印58.26%，按原数计算58.30%。保留旧县志统计及原印异文。');
+  entry.centralEarlySections=[{title:'1990年原台北县乡镇市长选举概况（当届原表）',headers:['乡镇市','选举人数','投票人数','有效票','无效票'],rows:[['原台北县合计',...fields.map(k=>ov.county_statistics[k])],...ov.towns.map(t=>[normalize(t.town),...fields.map(k=>t.statistics[k])])],links:[['当届选举概况原表',ov.source.url]]}];
+  entry.archiveOverview=ov.county_statistics;
+ }
+ const archiveTownships=cs.map((c,i)=>({...c,town:normalize(c.town),...(ov?{statistics:ov.towns[i].statistics,statisticsSource:'1990-taipei-official-overview'}:{}),candidates:c.candidates.map(r=>({...r,name:r.name===null?null:normalize(r.name),affiliation_as_printed:r.affiliation_as_printed===null?null:normalize(r.affiliation_as_printed)}))}));
  return {office,year,counties:[{...entry,archiveTownships,archiveSource:src.url,archiveSecondarySource:guide.url}],all:{...entry,county:'全部地区',status:'partial',rosterCountVerified:false,metrics:[metric('coverage','已录县域（其他地区范围待核）',1,null),...entry.metrics],coverageNotes:[...entry.coverageNotes,'本年度仅已取得原台北县资料，不表示全域齐全；其他适用县域目录与原表继续追查。']}};
 }
 const yilanTownship1990Path='sources/history-expansion/township-yilan-1990-official.json';

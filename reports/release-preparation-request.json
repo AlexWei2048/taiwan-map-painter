@@ -1,30 +1,28 @@
 {
   "schemaVersion": 1,
-  "release": "release/20261215-hualien-precinct-lifecycle",
-  "base": "2c396d394eab4ea375094b10cec26cb37dc7d641",
+  "release": "release/20261215-taipei1990-overview-intake",
+  "base": "be4315cd4097d9183b57b0d6af0ab0f1e3f6a853",
   "applyTainanGenderCorrection": false,
   "applyCouncilZeroQuotaGroups": false,
   "applyPr157TaoyuanQuota": false,
   "applyPr634MiaoliNotices": false,
   "acceptedCandidates": [
     {
-      "commit": "370f53f410dba3508e6c5c01d41e874adc447178",
-      "stageRun": 49501169707,
-      "artifact": 16859304838,
-      "materializeRun": 49501887643,
-      "scope": "2014/2026 Hualien station archive: 8740 vote cells, 2920 station-ballot rows, 11680 statistics, 355 existing village controls, zero new village claims"
+      "commit": "b5d1594fc0d7b093d512b04260d648d663b70f24",
+      "stageRun": 49527162678,
+      "sourceReplayRun": 49525495068,
+      "sourceArtifact": 16870334103,
+      "scope": "#160 original official overview: 29 townships 116 fields, 3 new county fields; unchanged 78 candidate votes/29 seats; map and archive share wiring"
     },
     {
-      "commit": "411ef4433e84435266d2aa6487ba3f7d939a92ec",
-      "scope": "12 exact evidence blobs; full 957 PR inventory; #379 arithmetic review only, no new formal data"
+      "commit": "00a49dca08ea8e156726e4ad8b33e31f8b77f15e",
+      "scope": "10 exact research files + 1 receipt; no new data; #293 #301 #383 evidence archive"
     }
   ],
   "remaining": [
-    "2014 council village identity/official boundaries",
-    "2026 four ballots candidate station returns and recount differences",
-    "three-source station-level independent review",
-    "Penghu #379 fixed original replay and integration",
-    "historical source and geography gaps"
+    "Historical boundary accuracy and candidate nomination/incumbency not inferred",
+    "Other county overview gaps",
+    "PR #96 #161 #167 independent source review completed in part; no unreviewed data promoted"
   ],
   "preparationRevision": 1
 }
