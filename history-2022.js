@@ -709,6 +709,11 @@
    ['party','elected'].includes(metric)&&!oldRegionalCountyVote()&&!areaLeading()&&!allLegislative()&&(kind==='council'||legislativeMode&&legislativeBallot==='regional')||allLegislative()
   );
  }
+ function namedLegendEntries(result,entries){
+  const rows=result.rows||[];
+  return HistoryCore.candidateLegendOrder(entries,rows).map(entry=>({...entry,officialWinner:rows.some(r=>r.party===entry.party&&r.name===entry.name&&String(r.number??'')===String(entry.number??'')&&r.electorate!=='party'&&isOfficialWinner(r))}));
+ }
+ const legendOutcomeLabel=entry=>legendLabel(entry)+(entry.officialWinner?' ✓ 当选':'');
  function historyLegendLayout(result){
   const dock=typeof dockedLegendSize==='function'?dockedLegendSize():null,font=dock?.font||historyLegendFont(),geometry=legendRowGeometry(font),width=dock?.width||Math.max(identityPanelsActive()?560:detailedLegend(result)?480:isNationwide()?350:300,geometry.labelX+font*8+18);
   const localLeaders=areaLeading()&&(!voteMetric()||candidateScope!=='candidate');
@@ -718,7 +723,7 @@
   const seatMode=typeof metric!=='undefined'&&['party','elected'].includes(metric)&&!oldRegionalCountyVote()&&!areaLeading()&&!allLegislative()&&(kind==='council'||typeof legislativeMode!=='undefined'&&legislativeMode&&legislativeBallot==='regional');
   const mixed=allLegislative();
   const rawEntries=combinedSeats?.complete?combinedSeats.rows:allLegislative()&&county?[...new Set(result.rows.map(r=>r.party))].map(party=>({party,name:'',count:0,share:legendShare(result,{party,name:''})})):legendEntries(result).map(e=>({...e,share:legendShare(result,e)}));
-  const entries=(seatMode?HistoryCore.seatLegendOrder(rawEntries):rawEntries.sort((a,b)=>b.count-a.count)).map(entry=>{
+  const entries=(!mixed&&rawEntries.length&&rawEntries.every(e=>e.name)?namedLegendEntries(result,rawEntries):seatMode?HistoryCore.seatLegendOrder(rawEntries):rawEntries.sort((a,b)=>b.count-a.count)).map(entry=>{
    if(seatMode&&!entry.name){
     const available=width-geometry.labelX-18,label=legendLabel(entry),share=entry.share==='得票率暂无资料'?'—':entry.share;
     // Keep the full party name together whenever it fits the available row.
@@ -732,12 +737,12 @@
     if(dock){const ballotFont=font*.85,cellSpace=width-geometry.labelX-18,ballotColumns=cellSpace>=ballotFont*22?2:1,cellWidth=cellSpace/ballotColumns,ballotCells=ballotRates.map(value=>legendTextLines(value,cellWidth-(ballotColumns===2?8:0),ballotFont));let offset=0;const ballotLayout=[];for(let i=0;i<ballotCells.length;i+=ballotColumns){const row=ballotCells.slice(i,i+ballotColumns);row.forEach((cell,col)=>ballotLayout.push({lines:cell,col,offset}));offset+=Math.max(...row.map(cell=>cell.length))*ballotFont*1.45;}return {...entry,lines,ballotRates,ballotLayout,ballotColumns,ballotFont,height:Math.max(geometry.rowHeight,lines.length*font*1.4+offset+16)};}
     return {...entry,lines,ballotRates,height:Math.max(geometry.rowHeight,lines.length*font*1.4+Math.ceil(ballotRates.length/2)*font*1.25+12)};}
 
-   const text=dock&&entry.name?legendLabel(entry):legendLabel(entry)+(allLegislative()||!entry.count?'':'（'+entry.count+legendUnit()+'）')+'（'+entry.share+'）';
+   const text=dock&&entry.name?legendOutcomeLabel(entry):legendOutcomeLabel(entry)+(allLegislative()||!entry.count?'':'（'+entry.count+legendUnit()+'）')+'（'+entry.share+'）';
    const lines=legendTextLines(text,width-geometry.labelX-18,font);
    const detail=dock&&entry.name?legendTextLines((entry.count?entry.count+legendUnit()+' · ':'')+entry.share,width-geometry.labelX-18,font*.88):[];
    return {...entry,lines,detail,height:Math.max(geometry.rowHeight,lines.length*font*1.4+detail.length*font*1.25+10)};
   });
-  const gradients=gradientParties(result).map(entry=>{const lines=legendTextLines(legendLabel(entry)+(mixed?'':'（'+legendShare(result,entry)+'）'),width-36-font*1.35,font*.88);return {...entry,lines,extra:Math.max(0,lines.length-1)*font*1.2}});
+  const gradientEntries=gradientParties(result),gradients=(gradientEntries.length&&gradientEntries.every(e=>e.name)?namedLegendEntries(result,gradientEntries):gradientEntries).map(entry=>{const lines=legendTextLines(legendOutcomeLabel(entry)+(mixed?'':'（'+legendShare(result,entry)+'）'),width-36-font*1.35,font*.88);return {...entry,lines,extra:Math.max(0,lines.length-1)*font*1.2}});
   const voteSegments=!gradients.length&&!mixed&&typeof HistoryCore!=='undefined'&&HistoryCore.voteLegendComposition?HistoryCore.voteLegendComposition(result.rows,entries):[];
   const composition=voteSegments.length>0;
   const seatChart=(seatMode||combinedSeats?.complete&&!combinedSeats.local)&&entries.reduce((n,e)=>n+e.count,0)>1&&entries.every(e=>!e.name);
@@ -797,7 +802,7 @@
    const bx=x+18,bw=width-36,range=metric==='seats'?result.seatRange:result.range;
    for(const [index,entry] of gradients.entries()){
     const party=entry.party;
-    const group=svg('g',{'data-history-gradient-party':party,'data-history-gradient-candidate':entry.name||'','data-history-party-filter':party,'data-party-link':partyLinkKey(party,entry.name),'tabindex':0,'aria-label':legendLabel(entry)+'，聚焦关联地图区域'});
+    const group=svg('g',{'data-history-gradient-party':party,'data-history-gradient-candidate':entry.name||'','data-history-legend-elected':entry.officialWinner?'true':'false','data-history-party-filter':party,'data-party-link':partyLinkKey(party,entry.name),'tabindex':0,'aria-label':legendLabel(entry)+'，聚焦关联地图区域'});
     group.append(svg('rect',{x:bx,y:rowY+3,width:font,height:font,rx:3,fill:ticketMapColor(party,entry.name)}));
     const label=svg('text',{x:bx+font*1.35,y:rowY+font,'font-size':font*.88,'font-weight':600,fill:'#426052'});
     appendLegendLines(group,label,entry.lines,bx+font*1.35,font*1.2);
@@ -815,7 +820,7 @@
    const group=svg('g',{'data-history-party-filter':party,'data-party-link':partyLinkKey(party,entry.name),'tabindex':0,'aria-label':legendLabel(entry)+'，聚焦关联地图区域'});
    group.append(svg('rect',{x:x+18,y:rowY+3,width:font,height:font,rx:3,fill:ticketMapColor(party,entry.name)}));
    if(logo)appendCircularPartyLogo(group,logo,x+geometry.logoX,rowY,geometry.logoSize);
-   const label=svg('text',{x:x+geometry.labelX,y:rowY+font+1,'font-size':font,fill:'#426052','data-history-legend-candidate':entry.name||''});appendLegendLines(group,label,entry.lines,x+geometry.labelX,font*1.4);
+   const label=svg('text',{x:x+geometry.labelX,y:rowY+font+1,'font-size':font,fill:'#426052','data-history-legend-candidate':entry.name||'','data-history-legend-elected':entry.officialWinner?'true':'false'});appendLegendLines(group,label,entry.lines,x+geometry.labelX,font*1.4);
    if(entry.detail?.length){const t=svg('text',{x:x+geometry.labelX,y:rowY+font+1+entry.lines.length*font*1.4,'font-size':font*.88,fill:'#526c60'});appendLegendLines(group,t,entry.detail,x+geometry.labelX,font*1.25);}
    if(entry.seatColumns||entry.detail?.length&&!entry.name&&seatChart)group.setAttribute('data-seat-legend-row','true');
    if(entry.seatColumns){for(const [value,px] of [[entry.count+'席',x+width-18-font*4.15],[entry.share,x+width-18]]){const t=svg('text',{x:px,y:rowY+font+1,'text-anchor':'end','font-size':font*.94,fill:'#426052'});t.textContent=value==='得票率暂无资料'?'—':value;group.append(t)}}

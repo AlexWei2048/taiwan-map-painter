@@ -105,3 +105,18 @@ test('Regional family loads both pre-merger jurisdictions and preserves actual m
  assert.equal(D.archiveMapSelection(records[0],'台中市','').county,'台中县');assert.deepEqual(D.archiveCSV(records,'台中市').slice(1).map(x=>x[3]),['台中县','台中市','台中市']);
  const townSummary={counties:new Map([['台中县|丰原市',{}],['台中市|中区',{}]])};assert.deepEqual(D.regionArchiveScopes({rows:[]},townSummary,'台中市','丰原区',2006,'mayor'),[{county:'台中县',town:'丰原市'}]);
 });
+
+
+test('Concrete region trends use original contest years, not shared election cycles',()=>{
+ const snapshot={year:2006,elections:[{election_id:'a',office:'mayor'},{election_id:'b',office:'council'}],contests:[
+ {election_id:'a',county_name:'台中县',election_date:'2005-12-03'},
+ {election_id:'a',county_name:'台中市',election_date:'2005-12-03'},
+ {election_id:'a',county_name:'台北市',election_date:'2006-12-09'},
+ {election_id:'b',county_name:'台中县',election_date:'2006-12-09'}]};
+ assert.equal(D.archiveActualYearLabel(snapshot,'mayor','台中县','','all','2005/2006'),'2005');
+ assert.equal(D.archiveActualYearLabel(snapshot,'mayor','台北市','','all','2005/2006'),'2006');
+ assert.equal(D.archiveActualYearLabel(snapshot,'mayor','未知','','all','2005/2006'),'年份待核');
+ assert.equal(D.archiveActualYearLabel({},'mayor','台北市','','all','2026'),'2026');
+ const rows=D.archiveTrendRows([{y:2006,label:'2005/2006',actualYearLabel:'2005',scopeCounty:'台中县'}],'台中市','share');
+ assert.equal(rows[0].label,'2005');assert.equal(rows[0].year,2006);
+});
