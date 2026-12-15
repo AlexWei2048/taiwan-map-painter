@@ -1,0 +1,54 @@
+name: Isolated PR closure permission canary
+on:
+  pull_request:
+    branches: ['chat/closure-permission-canary-base-20261216']
+    types: [opened]
+permissions:
+  contents: read
+  pull-requests: write
+concurrency:
+  group: isolated-pr-closure-permission-canary-20261216
+  cancel-in-progress: false
+jobs:
+  permission-probe:
+    if: github.repository == 'AlexWei2048/taiwan-map-painter' && github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.base.repo.full_name == github.repository && github.head_ref == 'chat/closure-permission-canary-head-20261216' && github.base_ref == 'chat/closure-permission-canary-base-20261216'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+      PR_NUMBER: ${{ github.event.pull_request.number }}
+      EXPECTED_HEAD: ${{ github.event.pull_request.head.sha }}
+      EXPECTED_BASE: ${{ github.event.pull_request.base.sha }}
+    steps:
+      - name: Close only the disposable test PR and verify
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p canary
+          [[ "$PR_NUMBER" =~ ^[1-9][0-9]*$ ]]
+          api="repos/$GITHUB_REPOSITORY/pulls/$PR_NUMBER"
+          gh api "$api" > canary/before.json
+          jq -e --arg h "$EXPECTED_HEAD" --arg b "$EXPECTED_BASE" --arg repo "$GITHUB_REPOSITORY" '
+            .state == "open" and .merged == false and .title == "[CANARY] isolated closure permission probe 20261216" and
+            .head.ref == "chat/closure-permission-canary-head-20261216" and .base.ref == "chat/closure-permission-canary-base-20261216" and
+            .head.repo.full_name == $repo and .base.repo.full_name == $repo and .head.sha == $h and .base.sha == $b and .changed_files == 1
+          ' canary/before.json >/dev/null
+          gh api "$api/files" --jq 'map(.filename)' > canary/paths.json
+          jq -e '. == ["reports/pr-backlog/closure-permission-canary-20261216.txt"]' canary/paths.json >/dev/null
+          printf '{"pr":%s,"head":"%s","base":"%s","run":%s,"intent":"close_test_pr_only"}\n' "$PR_NUMBER" "$EXPECTED_HEAD" "$EXPECTED_BASE" "$GITHUB_RUN_ID" > canary/intent.json
+          gh api --method PATCH "$api" -f state=closed --jq '{number,state,merged}' > canary/patch.json
+          gh api "$api" --jq '{number,state,merged,head:.head.sha,base:.base.sha}' > canary/after.json
+          jq -e --arg h "$EXPECTED_HEAD" --arg b "$EXPECTED_BASE" '.state=="closed" and .merged==false and .head==$h and .base==$b' canary/after.json >/dev/null
+          rm canary/before.json
+          cat canary/after.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: isolated-closure-permission-receipt
+          path: |
+            canary/intent.json
+            canary/paths.json
+            canary/patch.json
+            canary/after.json
+          if-no-files-found: warn
+          retention-days: 30
