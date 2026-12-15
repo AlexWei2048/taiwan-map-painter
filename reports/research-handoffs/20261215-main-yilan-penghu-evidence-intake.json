@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "base": "a9f86c0c174549aed5e415ff2cf17bcf17777d27",
+  "state": "candidate_evidence_only_pending_release",
+  "actor": "main-chat",
+  "sourcePRs": [
+    {
+      "number": 197,
+      "head": "3fbf7f8ae4fe7eb55cf647a76aa5ed4b8e5a36ba",
+      "receipt": "https://github.com/AlexWei2048/taiwan-map-painter/pull/197#issuecomment-7723522950",
+      "checks": {
+        "candidates": 69,
+        "districts": 12,
+        "initialWinners": 34,
+        "explicitRecommendations": 51,
+        "printedBlanks": 18,
+        "prior1994LaiVotes": 3990,
+        "prior1994LaiElected": true
+      },
+      "remaining": "18 blank recommendations not inferred; 1998 subsequent replacements, historical boundaries and other unverified fields remain"
+    },
+    {
+      "number": 492,
+      "head": "250562e2164b3de566ce833bacc2c7a98d05818d",
+      "receipt": "https://github.com/AlexWei2048/taiwan-map-painter/pull/492#issuecomment-7723297816",
+      "checks": {
+        "exactCandidateIdentities": 8,
+        "unchangedGenderValues": 8,
+        "possibleProvenanceUpgrades": 7,
+        "sourceHashMatchesExistingRegistrationEvidence": true
+      },
+      "remaining": "No official registration bulletin; no inference of formal party or incumbency; provenance only, no overwrite of existing gender source."
+    }
+  ],
+  "archiveEntries": [
+    {
+      "path": "reports/research-handoffs/1998-yilan-council-register.md",
+      "blob": "981067dd69b134efb1d7a6527e20725fb2a1243e"
+    },
+    {
+      "path": "sources/history-expansion/research/1998-yilan-council-register/compare.py",
+      "blob": "e282ae7ea63b2998303e782bb1ac4af33c417f8d"
+    },
+    {
+      "path": "sources/history-expansion/research/1998-yilan-council-register/reconciliation.json",
+      "blob": "7ea70f2a5087a1499f24e53c2e3a2f9bb7c84138"
+    },
+    {
+      "path": "sources/history-expansion/research/1998-yilan-council-register/replay-official-register.py",
+      "blob": "03314cdbb590c760c625fccbfa1f239cc2c840d4"
+    },
+    {
+      "path": "sources/history-expansion/research/1994-penghu-township-nonwinners-gender/registration-origin.json",
+      "blob": "50bde98831cd49248aa04da7c97b282d3b218ed9"
+    },
+    {
+      "path": "sources/history-expansion/research/1994-penghu-township-nonwinners-gender/verify-registration-origin.py",
+      "blob": "4c5522d3d50e3c789c664f17bbe4076cda4b78b9"
+    }
+  ],
+  "newFields": 0,
+  "newVoteCells": 0,
+  "newStatistics": 0,
+  "newMappings": 0,
+  "newExactBoundaries": 0,
+  "limits": "Reused original replay receipts and independently compared current formal JSON and archived evidence; no new downloads or execution of research code in credentialed environment. Stage only; do not close until formally archived and online verified."
+}
