@@ -1,23 +1,46 @@
-name: Miaoli archived station candidate replay (read only)
+name: Miaoli archived station intake (candidate only)
 on:
   push:
     branches:
       - chat/20261215-miaoli-station-preflight
 permissions:
-  contents: read
+  contents: write
 jobs:
-  replay:
+  stage:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
-          persist-credentials: false
-      - name: Replay pinned archived inputs and match candidate SHA-256
-        run: python scripts/replay_miaoli_station_candidate.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Replay and stage separate station archives
+        run: |
+          test "$GITHUB_REF_NAME" = "chat/20261215-miaoli-station-preflight"
+          python scripts/replay_miaoli_station_candidate.py
+          python scripts/stage_miaoli_executive_precincts.py
+          node -e "const a=require('./scripts/miaoli-executive-precinct-audit.cjs'); console.log(JSON.stringify(a.audit(p=>JSON.parse(require('fs').readFileSync(p,'utf8')))))"
+          node scripts/audit_village_elections.cjs
+          git diff --exit-code -- assets/village-elections reports/village-backfill-queue.json reports/village-by-election-queue.json
       - uses: actions/upload-artifact@v4
         with:
-          name: miaoli-station-preflight
-          path: artifacts/miaoli-station-preflight/
+          name: miaoli-executive-staged
+          path: |
+            assets/village-precincts/2026-miaoli-executive-intake.json
+            assets/village-precincts/2026-mayor-regional-miaoli.json
+            assets/village-precincts/2026-township-regional-miaoli.json
+            reports/village-completeness.json
+            reports/village-completeness.md
+            reports/village-evaluation.json
           if-no-files-found: error
+      - name: Commit only staged station archives and generated reports to chat branch
+        run: |
+          test "$GITHUB_REF_NAME" = "chat/20261215-miaoli-station-preflight"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/village-precincts/2026-miaoli-executive-intake.json assets/village-precincts/2026-mayor-regional-miaoli.json assets/village-precincts/2026-township-regional-miaoli.json reports/village-completeness.json reports/village-completeness.md reports/village-evaluation.json
+          git diff --cached --check
+          git commit -m 'Stage reconciled Miaoli executive station archives and audit (candidate only)'
+          git push origin HEAD:refs/heads/chat/20261215-miaoli-station-preflight
