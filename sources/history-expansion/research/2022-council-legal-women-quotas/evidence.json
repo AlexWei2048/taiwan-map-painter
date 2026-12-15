@@ -1,0 +1,517 @@
+{
+  "schema_version": 1,
+  "date": "2022-11-26",
+  "office": "council",
+  "nature": "regular",
+  "status": "research-only",
+  "main_revision": "ed3981522ef9833d0df4a4be1d0e5a465ad61579",
+  "audit_revision": "0711f23d962bebeb72aa41e5c38c880204d07d48",
+  "source": {
+    "issuer": "中央選舉委員會",
+    "document_id": "中選務字第1113150255號",
+    "date": "2022-08-18",
+    "catalog": "https://web.cec.gov.tw/central/article/35637",
+    "pdf": "https://web.cec.gov.tw/api/file/72529fa8-25c6-4260-bcbc-7de268017766.pdf",
+    "sha256": "becab69e962574306eb572633e72a820d9f1bbf58b33d66fdc03c0d40aaa3bfb",
+    "stamped_copy_url": "https://web.cec.gov.tw/api/file/1dc2a749-cd2a-4ce0-a2ba-0a5b8d7c0eab.pdf",
+    "stamped_copy_sha256": "1fb658e8351d5ede22c16fbd74a8d14150744dd8e0ba190a7ceb229181935893",
+    "format_note": "原PDF的檔案內嵌標題為舊標題；以公文正文1113150255及投票日認定。"
+  },
+  "summary": {
+    "counties": 22,
+    "districts": 215,
+    "sum_announced_seats": 910,
+    "shared_groups": 10,
+    "announced_quota_sum": 161,
+    "explicit_zero_single": 71,
+    "zero_shared_groups": 6,
+    "district_dispositions": {
+      "already_in_main": 179,
+      "quota_difference_review": 1,
+      "replace_flat_group_member_with_reference": 35
+    }
+  },
+  "seats_by_county_electorate": {
+    "台北市": {
+      "regional": 59,
+      "plains": 1,
+      "mountain": 1
+    },
+    "新北市": {
+      "regional": 62,
+      "plains": 3,
+      "mountain": 1
+    },
+    "桃园市": {
+      "regional": 56,
+      "plains": 4,
+      "mountain": 3
+    },
+    "台中市": {
+      "regional": 62,
+      "plains": 1,
+      "mountain": 2
+    },
+    "台南市": {
+      "regional": 55,
+      "plains": 1,
+      "mountain": 1
+    },
+    "高雄市": {
+      "regional": 61,
+      "plains": 1,
+      "mountain": 3
+    },
+    "新竹县": {
+      "regional": 34,
+      "plains": 1,
+      "mountain": 2
+    },
+    "苗栗县": {
+      "regional": 36,
+      "plains": 1,
+      "mountain": 1
+    },
+    "彰化县": {
+      "regional": 53,
+      "plains": 1
+    },
+    "南投县": {
+      "regional": 34,
+      "plains": 1,
+      "mountain": 2
+    },
+    "云林县": {
+      "regional": 43
+    },
+    "嘉义县": {
+      "regional": 36,
+      "mountain": 1
+    },
+    "屏东县": {
+      "regional": 46,
+      "plains": 1,
+      "mountain": 8
+    },
+    "宜兰县": {
+      "regional": 31,
+      "plains": 1,
+      "mountain": 2
+    },
+    "花莲县": {
+      "regional": 23,
+      "plains": 7,
+      "mountain": 3
+    },
+    "台东县": {
+      "regional": 17,
+      "plains": 8,
+      "mountain": 5
+    },
+    "澎湖县": {
+      "regional": 19
+    },
+    "金门县": {
+      "regional": 19
+    },
+    "连江县": {
+      "regional": 9
+    },
+    "基隆市": {
+      "regional": 30,
+      "plains": 1
+    },
+    "新竹市": {
+      "regional": 33,
+      "plains": 1
+    },
+    "嘉义市": {
+      "regional": 23
+    }
+  },
+  "shared_groups": [
+    {
+      "id": "2022-council:台中市:16-17",
+      "county_id": "台中市",
+      "members": [
+        16,
+        17
+      ],
+      "reserved_seats": 0,
+      "notice_pages": [
+        5
+      ],
+      "stamped_copy_pdf_pages": [
+        5
+      ],
+      "electorate": "mountain",
+      "announced_seats": 2,
+      "baseline_contest_ids": [
+        "2022-council:b761be4e3ffc8facb9f2",
+        "2022-council:ffbf9001f2dec77216ae"
+      ],
+      "disposition": "new_shared_group"
+    },
+    {
+      "id": "2022-council:高雄市:13-15",
+      "county_id": "高雄市",
+      "members": [
+        13,
+        14,
+        15
+      ],
+      "reserved_seats": 0,
+      "notice_pages": [
+        6,
+        7
+      ],
+      "stamped_copy_pdf_pages": [
+        6,
+        7
+      ],
+      "electorate": "mountain",
+      "announced_seats": 3,
+      "baseline_contest_ids": [
+        "2022-council:a9788901ba4221905cd8",
+        "2022-council:969a5445642853b37854",
+        "2022-council:d29d779dc2992b7c2544"
+      ],
+      "disposition": "new_shared_group"
+    },
+    {
+      "id": "2022-council:新竹县:12-13",
+      "county_id": "新竹县",
+      "members": [
+        12,
+        13
+      ],
+      "reserved_seats": 0,
+      "notice_pages": [
+        7
+      ],
+      "stamped_copy_pdf_pages": [
+        7
+      ],
+      "electorate": "mountain",
+      "announced_seats": 2,
+      "baseline_contest_ids": [
+        "2022-council:51346f776331105adb6d",
+        "2022-council:ebed91040593426a93a8"
+      ],
+      "disposition": "new_shared_group"
+    },
+    {
+      "id": "2022-council:南投县:7-8",
+      "county_id": "南投县",
+      "members": [
+        7,
+        8
+      ],
+      "reserved_seats": 0,
+      "notice_pages": [
+        9
+      ],
+      "stamped_copy_pdf_pages": [
+        9
+      ],
+      "electorate": "mountain",
+      "announced_seats": 2,
+      "baseline_contest_ids": [
+        "2022-council:1a8f4d419d2bd6616833",
+        "2022-council:790d87eaa77f6e1a4b81"
+      ],
+      "disposition": "new_shared_group"
+    },
+    {
+      "id": "2022-council:屏东县:9-16",
+      "county_id": "屏东县",
+      "members": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "reserved_seats": 2,
+      "notice_pages": [
+        10
+      ],
+      "stamped_copy_pdf_pages": [
+        10
+      ],
+      "electorate": "mountain",
+      "announced_seats": 8,
+      "baseline_contest_ids": [
+        "2022-council:9cbb066b59a27b7ac0de",
+        "2022-council:395368815875f16af1fa",
+        "2022-council:e0ae44a38c729358c0ee",
+        "2022-council:ff44d6aaa97b91dfc161",
+        "2022-council:fbacbbceadfc5c5a67bf",
+        "2022-council:46e2012c3a2c4f22a432",
+        "2022-council:2f412fc0576e77de1e84",
+        "2022-council:5d47a09c4d93ba25e433"
+      ],
+      "disposition": "new_shared_group"
+    },
+    {
+      "id": "2022-council:宜兰县:12-13",
+      "county_id": "宜兰县",
+      "members": [
+        12,
+        13
+      ],
+      "reserved_seats": 0,
+      "notice_pages": [
+        11
+      ],
+      "stamped_copy_pdf_pages": [
+        11
+      ],
+      "electorate": "mountain",
+      "announced_seats": 2,
+      "baseline_contest_ids": [
+        "2022-council:14ad48086c95756d3c9f",
+        "2022-council:5e7f8c5568f6a86b03a6"
+      ],
+      "disposition": "new_shared_group"
+    },
+    {
+      "id": "2022-council:花莲县:5-7",
+      "county_id": "花莲县",
+      "members": [
+        5,
+        6,
+        7
+      ],
+      "reserved_seats": 1,
+      "notice_pages": [
+        11
+      ],
+      "stamped_copy_pdf_pages": [
+        11
+      ],
+      "electorate": "plains",
+      "announced_seats": 7,
+      "baseline_contest_ids": [
+        "2022-council:ecf4fb32487251d1be6b",
+        "2022-council:5f023bdba303598ece85",
+        "2022-council:5eaea45cae84e504f532"
+      ],
+      "disposition": "new_shared_group"
+    },
+    {
+      "id": "2022-council:花莲县:8-10",
+      "county_id": "花莲县",
+      "members": [
+        8,
+        9,
+        10
+      ],
+      "reserved_seats": 0,
+      "notice_pages": [
+        12
+      ],
+      "stamped_copy_pdf_pages": [
+        12
+      ],
+      "electorate": "mountain",
+      "announced_seats": 3,
+      "baseline_contest_ids": [
+        "2022-council:cc29b345227dda10f787",
+        "2022-council:832b82939f53f1229f59",
+        "2022-council:41f528d94d46d15e8457"
+      ],
+      "disposition": "new_shared_group"
+    },
+    {
+      "id": "2022-council:台东县:7-11",
+      "county_id": "台东县",
+      "members": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "reserved_seats": 2,
+      "notice_pages": [
+        12
+      ],
+      "stamped_copy_pdf_pages": [
+        12
+      ],
+      "electorate": "plains",
+      "announced_seats": 8,
+      "baseline_contest_ids": [
+        "2022-council:0afdcfb2c711aacc76a4",
+        "2022-council:4cfac69b4f261d81e0d3",
+        "2022-council:ba2613fb4b625acf1307",
+        "2022-council:63328990f43065c40a48",
+        "2022-council:93f18d4d07638cc50284"
+      ],
+      "disposition": "new_shared_group"
+    },
+    {
+      "id": "2022-council:台东县:12-16",
+      "county_id": "台东县",
+      "members": [
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "reserved_seats": 1,
+      "notice_pages": [
+        12,
+        13
+      ],
+      "stamped_copy_pdf_pages": [
+        12,
+        13
+      ],
+      "electorate": "mountain",
+      "announced_seats": 5,
+      "baseline_contest_ids": [
+        "2022-council:1eaf29262cb0838d8784",
+        "2022-council:ddf731122edea345754f",
+        "2022-council:1044d69623b9ba3c196b",
+        "2022-council:473c94f249309fdaabac",
+        "2022-council:58b3bceb66b49ea4b692"
+      ],
+      "disposition": "new_shared_group"
+    }
+  ],
+  "results_crosscheck": {
+    "reported_totals": [
+      910,
+      342,
+      4
+    ],
+    "column_order": [
+      "all_elected",
+      "women_elected",
+      "elected_by_reserved_seat_rule"
+    ],
+    "reported_and_matched_by_county": {
+      "台北市": [
+        61,
+        30,
+        0
+      ],
+      "新北市": [
+        66,
+        28,
+        0
+      ],
+      "桃园市": [
+        63,
+        22,
+        0
+      ],
+      "台中市": [
+        65,
+        22,
+        0
+      ],
+      "台南市": [
+        57,
+        23,
+        1
+      ],
+      "高雄市": [
+        65,
+        25,
+        0
+      ],
+      "新竹县": [
+        37,
+        10,
+        1
+      ],
+      "苗栗县": [
+        38,
+        17,
+        1
+      ],
+      "彰化县": [
+        54,
+        23,
+        0
+      ],
+      "南投县": [
+        37,
+        15,
+        0
+      ],
+      "云林县": [
+        43,
+        14,
+        0
+      ],
+      "嘉义县": [
+        37,
+        13,
+        0
+      ],
+      "屏东县": [
+        55,
+        21,
+        0
+      ],
+      "宜兰县": [
+        34,
+        9,
+        0
+      ],
+      "花莲县": [
+        33,
+        15,
+        0
+      ],
+      "台东县": [
+        30,
+        10,
+        0
+      ],
+      "澎湖县": [
+        19,
+        6,
+        0
+      ],
+      "金门县": [
+        19,
+        4,
+        1
+      ],
+      "连江县": [
+        9,
+        1,
+        0
+      ],
+      "基隆市": [
+        31,
+        12,
+        0
+      ],
+      "新竹市": [
+        34,
+        15,
+        0
+      ],
+      "嘉义市": [
+        23,
+        7,
+        0
+      ]
+    },
+    "not_the_statutory_quota": true,
+    "source": {
+      "url": "https://web.cec.gov.tw/api/file/01efb638-4925-4dd5-9cd6-a4490821ab29.pdf#page=1",
+      "sha256": "e74a8f3d103257f3792ef8596376ccf3230553ff25d798485dc9c8b55cbcc40e"
+    }
+  }
+}
