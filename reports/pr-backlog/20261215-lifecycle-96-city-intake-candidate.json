@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "baseMain": "be4315cd4097d9183b57b0d6af0ab0f1e3f6a853",
+  "pr": 96,
+  "head": "b00c657a0a14fc864ba6fda7c4c4e3c3af76c618",
+  "scope": "1989-12-02 Hsinchu City mountain ballot, county-level only",
+  "source": {
+    "type": "municipal chronicle transcribing original",
+    "printedPage": 820,
+    "sha256": "0caf5123b654800ba6df97bd8fb8fb81a70e2df259ab2fd521795c79622ead8a",
+    "independentReplayRun": 49525495068,
+    "artifact": 16870334103,
+    "priorReceipt": 7732859381
+  },
+  "values": [
+    {
+      "number": 1,
+      "name": "陳正樹",
+      "votes": 2
+    },
+    {
+      "number": 2,
+      "name": "高天來",
+      "votes": 68
+    },
+    {
+      "number": 3,
+      "name": "蔡金福",
+      "votes": 1
+    },
+    {
+      "number": 4,
+      "name": "華加志",
+      "votes": 7
+    },
+    {
+      "number": 5,
+      "name": "林天生",
+      "votes": 7
+    },
+    {
+      "number": 6,
+      "name": "林文正",
+      "votes": 3
+    }
+  ],
+  "stats": {
+    "registered_voters": 165,
+    "ballots_cast": 93,
+    "valid_votes": 88,
+    "invalid_votes": 5
+  },
+  "checks": {
+    "rosterMatches": 6,
+    "voteSum": 88,
+    "cityValid": 88,
+    "nationalTotalsUnchanged": true,
+    "townRowsUnchanged": true
+  },
+  "remaining": [
+    "CEC original signed returns still unlocated",
+    "plains discrepancy 9 retained",
+    "regional two discrepancies retained",
+    "no new boundaries or station mappings"
+  ],
+  "candidateOnly": true,
+  "taskIds": [
+    "136f4fa78d6e869fa24b867d",
+    "27af7a38bbb4db576fbf152c"
+  ],
+  "gain": {
+    "candidateCountyVoteCells": 6,
+    "formal": 0,
+    "online": 0
+  }
+}
