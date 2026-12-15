@@ -113,8 +113,15 @@ function archiveCSV(records,county,town=''){
 }
 // Recognize documented name changes, not inferred affiliations or successor parties.
 const archiveIdentity=v=>(typeof module!=='undefined'&&module.exports?require('./history-core.js'):root.HistoryCore)?.partyIdentity(v)||v;
-function partyArchiveRecord(model,name,n=String){
- const key=normalized(archiveIdentity(publicParty(name)),n),matches=(model?.parties||[]).filter(p=>normalized(archiveIdentity(publicParty(p.party)),n)===key);
+function archivePartyIdentity(value,core,presets=[],normalize=String){
+ const p=core.partyIdentity(core.historicalParty(value,normalize));
+ const preset=presets.find(q=>[q.name,...(q.aliases||[])].some(v=>normalized(v,normalize)===normalized(p,normalize)));
+ return core.partyIdentity(preset?.name||p);
+}
+function partyArchiveRecord(model,name,n=String,presets=[]){
+ const core=typeof module!=='undefined'&&module.exports?require('./history-core.js'):root.HistoryCore;
+ const identity=v=>core?archivePartyIdentity(publicParty(v),core,presets,n):archiveIdentity(publicParty(v));
+ const key=normalized(identity(name),n),matches=(model?.parties||[]).filter(p=>normalized(identity(p.party),n)===key);
  const known=finite(model?.votes)&&model.votes>0,seatKnown=finite(model?.seats);
  const incomplete=!known&&!seatKnown||model?.parties?.some(p=>!p.party||/政党资料缺失|待核|未知/.test(p.party));
  if(incomplete)return {status:'未核实',votes:null,share:null,seats:null,seatShare:null};
@@ -227,7 +234,7 @@ function archiveDistrictContests(snapshot,office,ballot,county,n=normalized){
  const ids=new Set((snapshot.elections||[]).filter(e=>e.office===office).map(e=>e.election_id));
  return (snapshot.contests||[]).filter(c=>ids.has(c.election_id)&&n(c.county_name)===n(county)&&(c.electorate||'regional')===ballot&&c.contest_id);
 }
-const api={archiveDistrictContests,archiveCountyCandidates,archiveTownKey,archiveTownScope,archiveMapSelection,archiveScopeLabel,regionDetailGroups,offices,counties,normalized,parseQuery,countyMatches,partition,searchRows,scopedSearchRows,localSearchRows,byElectionSearch,searchCycleMatches,recentEntries,presidentSearchRecords,searchResultRoutes,nationalSearchResult,searchPartyName,listSearchInfo,archiveTrendRows,archiveSections,archiveCSV,partyArchiveRecord,partyArchiveCSV};
+const api={archivePartyIdentity,archiveDistrictContests,archiveCountyCandidates,archiveTownKey,archiveTownScope,archiveMapSelection,archiveScopeLabel,regionDetailGroups,offices,counties,normalized,parseQuery,countyMatches,partition,searchRows,scopedSearchRows,localSearchRows,byElectionSearch,searchCycleMatches,recentEntries,presidentSearchRecords,searchResultRoutes,nationalSearchResult,searchPartyName,listSearchInfo,archiveTrendRows,archiveSections,archiveCSV,partyArchiveRecord,partyArchiveCSV};
 if(typeof module!=='undefined'&&module.exports){module.exports=api;return}
 root.HistoryDiscovery=api;
 const $=id=>document.getElementById(id),sd=$('siteSearchDialog'),rd=$('regionArchiveDialog'),pd=$('partyArchiveDialog');if(!sd||!rd)return;
@@ -436,9 +443,7 @@ const formerPartyNames={
  '台湾SoR无法党':['台湾双语无法党'],'大爱宪改':['制宪联盟','大爱宪改联盟'],'台湾照生党':['台湾革命党']
 };
 function canonicalParty(value){
- const C=root.HistoryCore,p=C.partyIdentity(C.historicalParty(value,norm));
- const preset=PARTY_PRESETS.find(q=>[q.name,...(q.aliases||[])].some(v=>nk(v)===nk(p)));
- return C.partyIdentity(preset?.name||p);
+ return archivePartyIdentity(value,root.HistoryCore,PARTY_PRESETS,norm);
 }
 function partyImage(name,preset){
  try{return (preset&&(SOURCED_PARTY_LOGOS_BY_ID[preset.id]||PARTY_LOGOS[preset.id]))||
@@ -526,7 +531,7 @@ if(pd){
     m=x?.complete?{votes:x.valid,seats:null,parties:Object.entries(x.parties).map(([party,v])=>({party,...v}))}:{votes:null,seats:null,parties:[]};
    }else m=C.model(s,o,ballot,county,norm,true);
    if(o==='president'&&!county&&finite(s.national?.valid_votes)&&s.national.valid_votes!==m.votes)m={votes:null,seats:null,parties:m.parties};
-   return {office:o,ballot,y,label:label(y,o),...partyArchiveRecord(m,name,norm)}
+   return {office:o,ballot,y,label:label(y,o),...partyArchiveRecord(m,name,norm,PARTY_PRESETS)}
   },(done,total)=>ps.textContent='已查询 '+done+' / '+total+' 届…');if(!active())return;
   const rows=[...out,...fail.map(([o,y])=>({office:o,ballot,y,label:label(y,o),status:'读取失败',votes:null,share:null,seats:null,seatShare:null}))].sort((a,b)=>a.y-b.y);
   ps.textContent=name+' · '+offices[office]+' · '+(county?displayCounty(county):'已收录地区汇总')+'：'+rows.filter(r=>r.status==='已收录').length+' 届有可用指标。';
