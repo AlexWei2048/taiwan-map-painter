@@ -2,7 +2,7 @@ const test=require('node:test'),assert=require('node:assert/strict'),D=require('
 test('history search recognizes year, office and historical county separately',()=>{assert.deepEqual(D.parseQuery('2022年台北市长'),{year:2022,office:'mayor',county:'台北市',keyword:''});assert.equal(D.parseQuery('2022年台北市县市长').county,'台北市');assert.equal(D.countyMatches('台北县',2022),false);assert.equal(D.partition('高雄市',2006),'合并前市');assert.equal(D.partition('高雄市',2022),'合并后市')});
 test('candidate search preserves names and distinguishes party and candidate modes',()=>{const rows=[{name:'李乾',party:'甲党',year:2022},{name:'李甲',party:'乙党',year:2018}];assert.equal(D.searchRows(rows,'乾','candidate').length,1);assert.equal(D.searchRows(rows,'甲党','party').length,1);assert.equal(D.searchRows(rows,'甲党','candidate').length,0)});
 
-test('Region vote-share trend joins merger periods; other metrics retain scopes and missing values',()=>{const rec=[{office:'mayor',y:2006,entry:{complete:true,valid:100,seats:1,parties:{甲党:{share:60,votes:60,seats:1},乙党:{share:40,votes:40,seats:0}},profile:{turnout:70,registered:200}}},{office:'mayor',y:2010,entry:{complete:true,valid:100,seats:1,parties:{甲党:{share:100,votes:100,seats:1}}}},{office:'mayor',y:2014,entry:{complete:false,parties:{乙党:{share:50}}}}];const r=D.archiveTrendRows(rec,'高雄市','share');assert.equal(r[1].parties.乙党,undefined);assert.equal(r[2].complete,false);assert.equal(D.archiveSections(r).length,1);assert.ok(r.every(row=>row.scopeSeries===''));assert.equal(r[0].scopeLabel,'合并前市');assert.equal(r[1].scopeLabel,'合并后市');assert.equal(D.archiveSections(D.archiveTrendRows(rec,'高雄市','votes')).length,2);assert.equal(D.archiveTrendRows(rec,'高雄市','turnout')[1].complete,false);assert.equal(D.archiveTrendRows(rec,'高雄市','seats')[0].parties.乙党,0);const csv=D.archiveCSV(rec,'高雄市');assert.equal(csv.length,5);assert.equal(csv.at(-1).at(-1),'缺档或未核实')});
+test('Region vote-share trend separates different merger jurisdictions and retains missing values',()=>{const rec=[{office:'mayor',y:2006,entry:{complete:true,valid:100,seats:1,parties:{甲党:{share:60,votes:60,seats:1},乙党:{share:40,votes:40,seats:0}},profile:{turnout:70,registered:200}}},{office:'mayor',y:2010,entry:{complete:true,valid:100,seats:1,parties:{甲党:{share:100,votes:100,seats:1}}}},{office:'mayor',y:2014,entry:{complete:false,parties:{乙党:{share:50}}}}];const r=D.archiveTrendRows(rec,'高雄市','share');assert.equal(r[1].parties.乙党,undefined);assert.equal(r[2].complete,false);assert.equal(D.archiveSections(r).length,2);assert.ok(r.every(row=>row.scopeSeries));assert.equal(r[0].scopeLabel,'合并前市');assert.equal(r[1].scopeLabel,'合并后市');assert.equal(D.archiveSections(D.archiveTrendRows(rec,'高雄市','votes')).length,2);assert.equal(D.archiveTrendRows(rec,'高雄市','turnout')[1].complete,false);assert.equal(D.archiveTrendRows(rec,'高雄市','seats')[0].parties.乙党,0);const csv=D.archiveCSV(rec,'高雄市');assert.equal(csv.length,5);assert.equal(csv.at(-1).at(-1),'缺档或未核实')});
 
 test('Party archive never fills absent parties or incomplete metrics with zeros',()=>{const m={votes:100,seats:2,parties:[{party:'甲党',votes:60,seats:1},{party:'乙党',votes:40,seats:0}]};assert.deepEqual(D.partyArchiveRecord(m,'甲党'),{status:'已收录',votes:60,share:60,seats:1,seatShare:50});assert.equal(D.partyArchiveRecord(m,'乙党').seats,0);assert.equal(D.partyArchiveRecord(m,'丙党').votes,null);assert.equal(D.partyArchiveRecord({votes:null,seats:null,parties:[]},'甲党').status,'未核实');assert.equal(D.partyArchiveRecord({votes:100,seats:null,parties:m.parties},'甲党').seats,null);assert.equal(D.partyArchiveCSV([{office:'mayor',ballot:'all',y:2022,status:'未核实'}],'甲党','台北市')[1][6],'')});
 
@@ -65,10 +65,10 @@ test('Township legal constituency can qualify a name or party search without ass
  assert.deepEqual(D.localSearchRows([a,z],D.parseQuery('2022乙乡乡长简称甲乙'),'all',String,p),[a]);assert.deepEqual(D.localSearchRows([a,z],D.parseQuery('2022乙乡乡长'),'all'),[a]);assert.deepEqual(D.localSearchRows([{...a,office:'council'}],D.parseQuery('2022乙乡议员'),'all'),[]);
 });
 
-test('Regional archive share trend joins predecessor county and upgraded city without changing votes',()=>{
+test('Regional archive share trend separates predecessor county and merged city without changing votes',()=>{
  const entry=share=>({complete:true,parties:{甲党:{share}}});
  const rows=D.archiveTrendRows([{y:2005,scopeCounty:'台中县',entry:entry(51)},{y:2010,scopeCounty:'台中市',entry:entry(49)},{y:2014,entry:null}], '台中市','share');
- assert.equal(D.archiveSections(rows).length,1);assert.deepEqual(rows.map(r=>r.parties.甲党),[51,49,undefined]);assert.equal(rows[0].scopeLabel,'合并前县');assert.equal(rows[1].scopeLabel,'合并后市');assert.equal(rows[2].complete,false);
+ assert.equal(D.archiveSections(rows).length,2);assert.deepEqual(rows.map(r=>r.parties.甲党),[51,49,undefined]);assert.equal(rows[0].scopeLabel,'合并前县');assert.equal(rows[1].scopeLabel,'合并后市');assert.equal(rows[2].complete,false);
 });
 
  test('search routes use all counties for legal all-area contests and one map entry',()=>{
@@ -86,4 +86,22 @@ test('Region archive share legend uses full-history five-percent or official sea
  assert.equal(T.partyTrendValue(rows[1],'',g.other),7);assert.equal(T.partyTrendValue(rows[2],'',g.other),2);assert.equal(T.partyTrendValue(rows[3],'',g.other),null);
  assert.equal(rows[2].officialSeats['无席小党'],undefined);assert.equal(D.archiveVoteShareGroups(rows,rows).individual.includes('无党籍'),true);
  for(const row of rows.filter(r=>r.complete)){const all=D.archiveVoteShareGroups(rows,rows);const sum=all.individual.reduce((n,p)=>n+(T.partyTrendValue(row,p)||0),0)+(T.partyTrendValue(row,'',all.other)||0);assert.ok(Math.abs(sum-100)<1e-9)}
+});
+
+
+test('Region archive has 22 county families with unique modern keys and exact upgrade labels',()=>{
+ const options=D.regionArchiveCountyOptions();assert.equal(options.length,22);assert.equal(new Set(options.map(x=>x.value)).size,22);
+ for(const [city,old,label] of [['新北市','台北县','新北市（原台北县）'],['桃园市','桃园县','桃园市（原桃园县）'],['台中市','台中县','台中市（原台中市+原台中县）'],['台南市','台南县','台南市（原台南市+原台南县）'],['高雄市','高雄县','高雄市（原高雄市+原高雄县）']]){assert.equal(D.regionArchiveCountyKey(old),city);assert.equal(options.find(x=>x.value===city).label,label);assert.ok(!options.some(x=>x.value===old));}
+ assert.equal(D.regionArchiveCountyKey('臺中縣'),'台中市');assert.equal(D.regionArchiveCountyKey('台北市'),'台北市');assert.equal(D.countyMatches('台中县',2022),false);
+});
+test('Regional family loads both pre-merger jurisdictions and preserves actual map and export scopes',()=>{
+ const s={year:2006,elections:[{election_id:'e',office:'council'}],contests:[{election_id:'e',contest_id:'city',county_name:'台中市',electorate:'regional'},{election_id:'e',contest_id:'county',county_name:'台中县',electorate:'regional'},{election_id:'e',contest_id:'other',county_name:'彰化县',electorate:'regional'}]},summary={counties:new Map()};
+ assert.deepEqual(D.regionArchiveScopes(s,summary,'台中市','',2006,'council').map(x=>x.county),['台中市','台中县']);
+ assert.deepEqual(D.archiveDistrictContests(s,'council','regional','台中市').map(c=>c.contest_id),['city','county']);
+ assert.deepEqual(D.archiveCountyCandidates('台中市','',2010),['台中市']);assert.deepEqual(D.archiveCountyCandidates('桃园市','',2010),['桃园县']);assert.deepEqual(D.archiveCountyCandidates('桃园市','',2014),['桃园市']);
+ assert.deepEqual(D.regionArchiveScopes(s,summary,'台中市','',2006,'township').map(x=>x.county),['台中县']);assert.equal(D.regionArchiveScopes(s,summary,'台中市','',2009,'township').length,0);
+ const records=[{office:'council',y:2006,scopeCounty:'台中县',entry:{complete:true,parties:{甲党:{share:10}}}},{office:'council',y:2006,scopeCounty:'台中市',entry:{complete:true,parties:{甲党:{share:20}}}},{office:'council',y:2010,scopeCounty:'台中市',entry:{complete:true,parties:{甲党:{share:30}}}}];
+ assert.deepEqual(D.archiveSections(D.archiveTrendRows(records,'台中市','share')).map(x=>x.label),['原台中县','原台中市','合并后台中市']);
+ assert.equal(D.archiveMapSelection(records[0],'台中市','').county,'台中县');assert.deepEqual(D.archiveCSV(records,'台中市').slice(1).map(x=>x[3]),['台中县','台中市','台中市']);
+ const townSummary={counties:new Map([['台中县|丰原市',{}],['台中市|中区',{}]])};assert.deepEqual(D.regionArchiveScopes({rows:[]},townSummary,'台中市','丰原区',2006,'mayor'),[{county:'台中县',town:'丰原市'}]);
 });
