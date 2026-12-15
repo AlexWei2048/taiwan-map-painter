@@ -36,6 +36,30 @@ jobs:
           python scripts/test_pr_review_cache.py -v
           python scripts/test_pr_release_proof.py -v
 
+      - name: Replay historical release proof against GitHub API
+        if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          PYTHONPATH=scripts python - <<'PY'
+          import os
+          from pr_backlog_audit import api
+          from pr_release_proof import verify_release
+          repo=os.environ['GITHUB_REPOSITORY']
+          root='https://api.github.com/repos/'+repo+'/'
+          def get(path):
+              return api(root+path)[0]
+          def ancestor(a,b):
+              d=get('compare/'+a+'...'+b)
+              return d.get('merge_base_commit',{}).get('sha')==a and d.get('status') in ('ahead','identical')
+          base=get('git/ref/heads/main')['object']['sha']
+          proof=dict(releasePR=979,releaseHead='86e567f93700c0fe819a81b0b903cf227035dcbe',
+                     mergeSha='a1045b2e2fdfc67e080d4f26afc8848acc300b04',
+                     regressionRun=49578301514,visualRun=49578301621,
+                     pagesRun=49581073352,verifyLiveRun=49581077932)
+          print('Actual historical release proof:',verify_release(repo,proof,base,get,ancestor))
+          PY
+
   preflight:
     if: github.event_name == 'workflow_run'
     needs: test
