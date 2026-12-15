@@ -1,0 +1,43 @@
+{
+  "baseMain": "df36a8189c5a47bce017f782b57ee21c51aea0f4",
+  "taskId": "ff2909ec57bfd147ec8d2b1e",
+  "contestId": "1998-township:新竹县:regional:尖石乡",
+  "electionDate": "1998-01-24",
+  "existingRecountEvidence": "sources/history-1998-jianshi-township-recount-20261204.json",
+  "courtDecision": {
+    "court": "臺灣高等法院",
+    "date": "1998-10-20",
+    "case": "87年度選上字第1號",
+    "url": "https://lawplayer.com/valuable-judgment/646b3ba1c3e2a9cc78b2dd10",
+    "format": "判决全文转载 HTML，不是法院网站或原件扫描",
+    "sourceSha256": "aa8793f5a44615250c7a74e8ab442480894373bda3489cb6bace99d3568a8ddd",
+    "locator": "理由三首段（公告号及一审卷第52–64页）、三（一）（逐所原始票）、三（二）第12项（一审全乡票）、三（五）第12项（二审追加认定）、四（二审逐人得票）"
+  },
+  "originalProclamation": {
+    "date": "1998-01-31",
+    "documentNumber": "八七新縣選一字第二六九號",
+    "status": "文号见判决理由三，未取得公告原件"
+  },
+  "originalPrecinctEvidence": {
+    "file": "original-counting-stations.csv",
+    "rangeInclusive": [274, 285],
+    "status": "判决明录各所原始票数，供汇总验算，不增设公开投开票所层级"
+  },
+  "judicialRecountTotals": {
+    "registeredVoters": 5301,
+    "ballotsCast": 3879,
+    "validVotes": 3776,
+    "invalidVotes": 103,
+    "valueBasis": {
+      "registeredVoters": "原场次现库值，与重验分类无关，非新取得司法或地方公告数值",
+      "ballotsCast": "原始十二所票数加总，并与一审票数守恒对账",
+      "validVotes": "二审理由四三名候选人得票加总",
+      "invalidVotes": "一审判决统计117减二审由无效改有效的8+6；另以3879−3776独立验算"
+    },
+    "trial": {"ballot1Votes": 1416, "ballot2Votes": 931, "ballot3Votes": 1415, "invalidVotes": 117},
+    "appealNewlyValidFromTrial": {"1": 6, "2": 0, "3": 8},
+    "reproclamationDate": null,
+    "reproclamationSource": null,
+    "status": "unique-arithmetic-closure-for-judicial-recount-not-formally-reproclaimed"
+  }
+}

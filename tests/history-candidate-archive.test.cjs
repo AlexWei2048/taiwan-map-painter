@@ -39,3 +39,24 @@ test('candidate spectrum reports one reconciled national result per ticket, pres
  assert.throws(()=>A.nationalCandidateRecords([],[]),/未能对账/);
  const row={name:'甲',number:1,national:true};assert.equal(A.nationalCandidateRecords([{...row,incumbent:true},{...row,incumbent:false}],[row])[0].incumbent,null);
 });
+
+test('Candidate archives keep exact contest dates instead of a merged cycle year',()=>{
+ const C=require('../history-observation-core.js');
+ const s={year:2022,elections:[{election_id:'mayor',office:'mayor',election_date:'2022-11-26'}],contests:[{contest_id:'a',election_id:'mayor',county_name:'嘉义市',election_date:'2022-12-18'},{contest_id:'b',election_id:'mayor',county_name:'台北市'},{contest_id:'c',election_id:'mayor',county_name:'台南市',election_date:'2022-11-26'}],candidacies:['a','b','c'].map(contest_id=>({contest_id,candidate_name:'甲'}))};
+ const rows=A.withPollingDates(C.candidateRecords(s,'mayor'),'mayor',2022,s);
+ assert.deepEqual(rows.map(r=>r.date),['2022-12-18','2022-11-26','2022-11-26']);
+ assert.equal(A.candidateDateLabel(rows[0]),'2022-12-18');
+ assert.equal(C.timelineRecords(rows)[0].records.at(-1).date,'2022-12-18');
+ const combined={year:2006,elections:[{election_id:'a',office:'mayor',election_date:'2005-12-03'},{election_id:'b',office:'mayor',election_date:'2006-12-09'}],contests:[{contest_id:'a',election_id:'a'},{contest_id:'b',election_id:'b'}]};
+ assert.deepEqual(A.withPollingDates([{contestId:'a'},{contestId:'b'},{contestId:'missing'}],'mayor',2006,combined).map(r=>r.date),['2005-12-03','2006-12-09',null]);
+});
+test('Candidate archive dates cover missing single-day snapshots, historical rosters and by-elections without guessing',()=>{
+ for(const [office,year,date] of [['president',2024,'2024-01-13'],['legislative',2016,'2016-01-16'],['legislative',2012,'2012-01-14'],['council',1989,'1989-12-02'],['township',1990,'1990-01-20'],['national-assembly',1991,'1991-12-21'],['national-assembly',2005,'2005-05-14']]){
+  assert.equal(A.withPollingDates([{year}],office,year)[0].date,date);
+ }
+ assert.equal(A.withPollingDates([{date:'2020-08-15',nature:'by-election'}],'mayor',2020)[0].date,'2020-08-15');
+ assert.equal(A.withPollingDates([{nature:'by-election'}],'legislative',2020)[0].date,null);
+ assert.equal(A.candidateDateLabel({year:1994,date:null}),'1994 · 投票日期待核');
+ assert.equal(A.validPollingDate('2022-02-30'),null);
+ assert.equal(A.validPollingDate('2022'),null);
+});
