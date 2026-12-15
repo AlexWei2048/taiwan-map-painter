@@ -1,0 +1,68 @@
+{
+  "baselineMain": "611307d54ecf108dd913fb5f5fe8e535f657eb06",
+  "priorCandidate": "e56afa6f3f57926aafc78ecb4f4a1179c11865ca",
+  "scope": "batch exact archive candidate; no production imports",
+  "records": [
+    {
+      "pr": 343,
+      "head": "3a9081028c74eb7e972dcec5f3827f1b0899f979",
+      "missing": [
+        {
+          "path": "sources/history-expansion/research/1994-provincial-final-nine-rosters/legacy-two-scalar-audit.json",
+          "blob": "47f0b984ffc92dd967964bf0c98357e94c618083"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-provincial-final-nine-rosters/replay-atomic-name-intake.cjs",
+          "blob": "e8859bc46ae5be65b51c303d24e2ab6bc193c7ed"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-provincial-final-nine-rosters/research-package.json",
+          "blob": "59b679dfd787e4f74eb4d7b20bb616b8352f6e87"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-provincial-final-nine-rosters/two-name-candidate.json",
+          "blob": "e7a373e128f192dd45ce3bb53d091f4dd57be0ab"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-provincial-final-nine-rosters/two-name-reconciliation.json",
+          "blob": "e1f78d5cd153d486291eaa638d919d4fd1ea9cd4"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-provincial-final-nine-rosters/two-name-remaining.md",
+          "blob": "2106cf05320bd0d36ddebf8adefde7c1e80ddae1"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-provincial-final-nine-rosters/verify-name-intake.py",
+          "blob": "2ce033f150517dd81d77e315a44bbe448daa7d36"
+        }
+      ],
+      "alreadySame": 11,
+      "differentPreserved": [],
+      "classification": "archive-only candidate"
+    },
+    {
+      "pr": 453,
+      "head": "14658061ab5694e1b95c9da3e19309fcb461e821",
+      "missing": [
+        {
+          "path": "reports/research-handoffs/20261208-kinmen1990-jincheng1992-returns.md",
+          "blob": "d9d4202787544fb80340c537fcd46c5019d2fbb2"
+        },
+        {
+          "path": "sources/history-expansion/research/1990-1992-kinmen-township-returns/verify.py",
+          "blob": "c23d7e12b45f3a07e02ee25b6645a9e3800bd222"
+        }
+      ],
+      "alreadySame": 0,
+      "differentPreserved": [
+        "sources/history-expansion/research/1990-1992-kinmen-township-returns/evidence.json"
+      ],
+      "classification": "archive-only candidate"
+    }
+  ],
+  "notes": [
+    "#343 #976 existing two name adjudications remain; the prior two-scalar candidate and replay are historical evidence only, not executed or re-imported; unresolved Taoyuan/Hsinchu name variants remain.",
+    "#453 main evidence is a strict object superset of fixed old evidence; no replacement of main evidence; preserve new incumbencyReview; 1990 county denominator/winner-count conflict and 1992 loser votes, ballot number, recommendation and statistics remain.",
+    "#97 seven prior candidate files copied intact. No new votes, stats, map boundaries, or live increments. Formal release still waits for #977 online verification."
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "baselineMain": "5801f75aa39a97ae505ed9eb963667636c3d5001",
+  "sourcePR": 97,
+  "sourceHead": "f6a872d4aade6b18e58a94f87b444b5e2c0a7778",
+  "classification": "archive-only candidate; not formal intake or release",
+  "sourceBlobMatches": [
+    {
+      "path": "reports/research-handoffs/1992-1995-legislative-hsinchu-city.md",
+      "sha": "c35ed4d79fb8a79e18b7d3849e40f3e9ce233331"
+    },
+    {
+      "path": "sources/history-expansion/research/1992-1995-legislative-hsinchu-city/candidate-evidence.csv",
+      "sha": "6e50cb603f4607cbf69bbe3f86ea3138dbccdb4f"
+    },
+    {
+      "path": "sources/history-expansion/research/1992-1995-legislative-hsinchu-city/compare.py",
+      "sha": "5c1eb9a81a125a1bd978560f8680d1c858e149ee"
+    },
+    {
+      "path": "sources/history-expansion/research/1992-1995-legislative-hsinchu-city/source-evidence.json",
+      "sha": "2d49c24a3c04b15b72acbc19e6342dffc82d72ae"
+    },
+    {
+      "path": "sources/history-expansion/research/1992-1995-legislative-hsinchu-city/statistics-comparison.csv",
+      "sha": "0e4f7b38385291c5dffda58c2371e65573a4d255"
+    },
+    {
+      "path": "sources/history-expansion/research/1992-1995-legislative-hsinchu-city/vote-comparison.csv",
+      "sha": "592d2dc9cd062657aebfd9077cb0dfc66fc75517"
+    }
+  ],
+  "independentCurrentDataReplay": {
+    "voteCells": 150,
+    "printedStatistics": 48,
+    "candidateGenders": 50,
+    "explicitPositiveIncumbency": 8,
+    "arithmeticGroups": 18,
+    "differences": 0,
+    "identityKeys": "year, electorate, town or contest, candidate number, existing candidate name"
+  },
+  "sourceLimits": [
+    "Earlier #901 Eggroll receipt 2026-12-15T14:25:46Z reports eight of thirteen scans re-fetched with matching hashes; five not re-fetched. This Chat independently replayed values against fixed main but did not re-fetch images.",
+    "1995 plains and mountain district cast/invalid ballots remain without original printed evidence.",
+    "No new votes, statistics, boundaries or mapping; preserve source variants and unresolved tasks."
+  ],
+  "next": "After #977 is verified, integrate only absent fixed blobs into next sole release after checking latest main; do not execute legacy script blindly or claim source completeness."
+}

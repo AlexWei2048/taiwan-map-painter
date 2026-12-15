@@ -1,0 +1,31 @@
+{
+  "baselineMain": "611307d54ecf108dd913fb5f5fe8e535f657eb06",
+  "release": "release/20261215-council2022-shared-quota",
+  "sourceCandidate": "5e453de49df7ae5a9c262961d9028671db0b5698",
+  "archiveCandidate": "e476c8d560061310493f57d4d8d64f77291a59c4",
+  "sourcePRs": [
+    157,
+    97,
+    343,
+    453
+  ],
+  "scope": "10 shared quota group metadata, source archives, adapter and tests; not yet online",
+  "officialNoticeVisualReplay": "pages 5,6,7,9,10,11,12,13; 10/10 matched",
+  "candidateRun": 49566427250,
+  "candidateJob": 152619803094,
+  "candidateTests": "3/3 passed",
+  "previousRelease": {
+    "number": 977,
+    "merge": "611307d54ecf108dd913fb5f5fe8e535f657eb06",
+    "pages": 49566207180,
+    "verify": 49566209410
+  },
+  "archiveFiles": 29,
+  "rawSnapshotUnchanged": true,
+  "excludedTemporaryWorkflow": ".github/workflows/20261215-shared-quota-candidate.yml",
+  "newVotes": 0,
+  "newStatistics": 0,
+  "newMappings": 0,
+  "newExactBoundaries": 0,
+  "limits": "Independent PDF visual review done, no independent raw SHA256 re-download; full audit, browser and online tests pending; evidence archive not data increment."
+}

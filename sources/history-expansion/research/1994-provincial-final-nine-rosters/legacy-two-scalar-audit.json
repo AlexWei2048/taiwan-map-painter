@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 2,
+  "batchId": "pr343-taipei-two-name-variants",
+  "baseSha": "91fa2cd7102d66abe245eeebdd306761d2ed6e15",
+  "owner": "eggroll",
+  "tasks": [
+    {
+      "queue": "regular",
+      "taskId": "e0fccbf1e8075653d1a0097d",
+      "scope": "1994-12-03 原台北县区域第6号及第13号姓名，仅此两键；原台北县名录任务仍留存",
+      "state": "researching"
+    }
+  ],
+  "files": [
+    {
+      "path": "taipei-winners-original.pdf",
+      "role": "raw",
+      "sha256": "0e9b62d82b5fe48eb78ebf34ae6d508f6fbdd2f09d48a87128aff0b9bd4b470d"
+    },
+    {
+      "path": "roster.csv",
+      "role": "structured",
+      "sha256": "cd144bb6f9afc91b93d28eb81ea53c079ce6df479172fc729990d451475ff9b3"
+    },
+    {
+      "path": "taipei-elected.csv",
+      "role": "structured",
+      "sha256": "45c8a31edd811b73e91421a1b73c86041be85f35812c389599da2814fc6e229b"
+    },
+    {
+      "path": "two-name-candidate.json",
+      "role": "candidate",
+      "sha256": "c2eee07a8335656cfb334ebdec2504b1476dbb851aed12ba84b7e25da737ff6e"
+    },
+    {
+      "path": "sources.json",
+      "role": "evidence",
+      "sha256": "cf827799310f063364b720b147c22c3c38ad1475fe63182fa7f010dc1c053cba"
+    },
+    {
+      "path": "variants.json",
+      "role": "evidence",
+      "sha256": "6a3055caaf8a046b28ff467db6e4c887110d0fc7684d5089a283021913821ce7"
+    },
+    {
+      "path": "verify.py",
+      "role": "replay",
+      "sha256": "cfc69a95c37701b728dc5f755f076c813f350b884a5a42025394df07a957f600"
+    },
+    {
+      "path": "verify-name-intake.py",
+      "role": "replay",
+      "sha256": "9c7ab130ae3cb4e1550b80ae283de1cb6f2e6ffe6af8c8270cab248a83bc9022"
+    },
+    {
+      "path": "two-name-reconciliation.json",
+      "role": "reconciliation",
+      "sha256": "bdf8edfe783d75be81b02c9ccf6c83da943572ed8a173ba8cd827281e159d155"
+    },
+    {
+      "path": "two-name-remaining.md",
+      "role": "remaining",
+      "sha256": "e5bdddba430ae70484dec51058a49476d12e20be6a648823797a8c7c51ef25d4"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "tp-elected",
+      "url": "https://web.cec.gov.tw/api/file/33fa8302-fe9f-4215-b30a-bf1639c3af7d.pdf#page=1",
+      "locator": "PDF物理第1页（印298），原台北县姓名及得票栏；号次从同届公报见候选档",
+      "rawPath": "taipei-winners-original.pdf",
+      "primary": {
+        "nccu": "unchecked",
+        "taiwanvotes": "unchecked",
+        "cec": "record"
+      }
+    }
+  ],
+  "checks": [
+    {
+      "id": "district-candidate-votes",
+      "kind": "sum",
+      "parts": [
+        123448,
+        44038,
+        12333,
+        2795,
+        91420,
+        78529,
+        4040,
+        104669,
+        139741,
+        7956,
+        76991,
+        23875,
+        90018,
+        131712,
+        51261,
+        115359,
+        124792,
+        48674,
+        58019,
+        97369,
+        11789,
+        87816
+      ],
+      "total": 1526644
+    },
+    {
+      "id": "district-ballots",
+      "kind": "turnout",
+      "electorate": 2065188,
+      "cast": 1568659,
+      "valid": 1526644,
+      "invalid": 42015
+    }
+  ],
+  "candidates": [
+    {
+      "queue": "regular",
+      "taskId": "e0fccbf1e8075653d1a0097d",
+      "file": "assets/history-provincial-council-1994.json",
+      "pointer": "/candidacies/5/candidate_name",
+      "expected": "周鍚瑋",
+      "value": "周錫瑋",
+      "evidenceIds": [
+        "tp-elected"
+      ]
+    },
+    {
+      "queue": "regular",
+      "taskId": "e0fccbf1e8075653d1a0097d",
+      "file": "assets/history-provincial-council-1994.json",
+      "pointer": "/candidacies/12/candidate_name",
+      "expected": "林鍚耀",
+      "value": "林錫耀",
+      "evidenceIds": [
+        "tp-elected"
+      ]
+    }
+  ],
+  "remaining": [
+    "完整登记公报为外链原件，未随包归档；本包不标 ready",
+    "其余两项姓名异文、正式采用及显示验证待主 Chat；不改票数、性别或党籍"
+  ]
+}
