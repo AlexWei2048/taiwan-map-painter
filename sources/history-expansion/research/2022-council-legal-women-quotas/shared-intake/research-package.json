@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "baseSha": "d2ad90d28136e380f3e50b773723a57295608f51",
+  "baseSha": "3da8deacab881f4e97785583dd24d6fb378853a8",
   "batchId": "pr157-2022-legal-shared-women-quotas",
   "owner": "蛋卷",
   "tasks": [
@@ -93,6 +93,21 @@
       "path": "official-groups-structured.json",
       "role": "structured",
       "sha256": "db64668aa5a40cdd07189728a808d3c8ef3e43f6662737332d3ee881f5ab22bf"
+    },
+    {
+      "path": "RUNTIME-PREVIEW.md",
+      "role": "evidence",
+      "sha256": "9fa25db67a8f32f326835b1a7c453b1c22afbf8f843525a7fe7c32acae5625d3"
+    },
+    {
+      "path": "preview-runtime-attachment.cjs",
+      "role": "replay",
+      "sha256": "7db39d9904675e58c63f2b2390181d3046a13eb3c28ae0ec903de902982d6d96"
+    },
+    {
+      "path": "runtime-attachment-receipt.json",
+      "role": "reconciliation",
+      "sha256": "1f5130bc17b75ab7eeb6db7e4c513c96917673ea54dd793c064616f5f4fa2521"
     }
   ],
   "checks": [
