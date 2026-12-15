@@ -1,5 +1,270 @@
 {
   "schemaVersion": 1,
-  "scope": "Main-chat independently verified dependency-pinned review receipts only; intentionally empty until migrated",
-  "receipts": []
+  "scope": "Independently reviewed, released partial field scopes; no whole-PR acceptance inferred",
+  "receipts": [
+    {
+      "number": 189,
+      "head": "b98b0bcba0ab49fee3e0d1b8e8b548106ee0a543",
+      "acceptedCandidateHead": "118922e24fc8a19bc0989c85b4b757b4bec183d1",
+      "reviewedAtMain": "a1045b2e2fdfc67e080d4f26afc8848acc300b04",
+      "reviewActor": "main-chat",
+      "reviewId": "https://github.com/AlexWei2048/taiwan-map-painter/pull/189#issuecomment-7740953211",
+      "independentReview": "https://github.com/AlexWei2048/taiwan-map-painter/pull/189#issuecomment-7739790253",
+      "scope": "data",
+      "taskKeys": [
+        "regular:65526f0f5eb71b59297a8402:three-names"
+      ],
+      "remaining": [
+        "第1页82名仍待独立核实；后续递补与任职不由本研究裁定；保留原PR剩余范围"
+      ],
+      "disposition": "verified",
+      "closureApproved": false,
+      "release": {
+        "releasePR": 979,
+        "releaseHead": "86e567f93700c0fe819a81b0b903cf227035dcbe",
+        "mergeSha": "a1045b2e2fdfc67e080d4f26afc8848acc300b04",
+        "regressionRun": 49578301514,
+        "visualRun": 49578301621,
+        "pagesRun": 49581073352,
+        "verifyLiveRun": 49581077932
+      },
+      "fields": [
+        {
+          "file": "sources/history-expansion/national-assembly-1996-list-roster-staging.json",
+          "pointer": "/groups/4/candidates/16/name",
+          "value": "楊鑑珉"
+        },
+        {
+          "file": "sources/history-expansion/national-assembly-1996-list-roster-staging.json",
+          "pointer": "/groups/3/candidates/2/name",
+          "value": "高成炎"
+        },
+        {
+          "file": "sources/history-expansion/national-assembly-1996-list-roster-staging.json",
+          "pointer": "/groups/2/candidates/13/name",
+          "value": "黃鴻鈞"
+        }
+      ],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "d58d7cefcee058a0dcefc11e175e2a85a6ca00de"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "8f4a0e415a2937ece5be2288ecada1e218966367"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "2ee118c996fcfb28e7f2395aedb907fbe11413e8"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "57e3207517e2e4e3f03aed9b2b629c8b0ce50d20"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-list-bulletin-p2/name-intake.json",
+          "blob": "a13b60089a8e2f657dc1f9473a08123599d78f68"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-list-bulletin-p2/name-source-control.json",
+          "blob": "32a45e84a5d9dd840dcbc84c9389dd006b3aa140"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-list-bulletin-p2/candidate-comparison.csv",
+          "blob": "efde1f4d551da0b267ea762376101f5aa6f59c0c"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-list-bulletin-p2/source.json",
+          "blob": "bfdb73cf737e2de6ce6b86bc4b229bce96fdc1ab"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-list-bulletin-p2/national-green3.png",
+          "blob": "6f4e7fb29d8147c5e53022925f746ea9e737f324"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-list-bulletin-p2/national-np14-native.png",
+          "blob": "87c25ee367780fc4be322aa960b2a68375c8fc8c"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-list-bulletin-p2/overseas-kmt17.png",
+          "blob": "f81610e2957f56c511d01778cacfc616b4503984"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-list-bulletin-p2/verify-name-runtime.cjs",
+          "blob": "af93cbe23b7e680480b4aad20aa51421cbec26f4"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/national-assembly-1996-list-roster-staging.json",
+          "blob": "5ac6f9644fd0737f9a8ab4d2bf11b02a83754b82"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-assembly-1996.js",
+          "blob": "5752f08dbeb32746f695c0157877828b98fffb94"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261215-assembly-wufong-unified-intake.json",
+          "blob": "7ffdba763be28e0f09b8ed8b085fe83b1b5f3bfa"
+        }
+      ]
+    },
+    {
+      "number": 337,
+      "head": "6bac1f8a391314f7e961d2b8d6d94eb32764b993",
+      "acceptedCandidateHead": "db25a972b16b147da4e9f2464d91459181f6c882",
+      "reviewedAtMain": "a1045b2e2fdfc67e080d4f26afc8848acc300b04",
+      "reviewActor": "main-chat",
+      "reviewId": "https://github.com/AlexWei2048/taiwan-map-painter/pull/337#issuecomment-7740954307",
+      "independentReview": "https://github.com/AlexWei2048/taiwan-map-painter/pull/337#issuecomment-7739791407",
+      "scope": "data",
+      "taskKeys": [
+        "by-election:scope:by:township:2007-03-17:台中县:霧峰鄉#turnout_source"
+      ],
+      "taskKeyNote": "Explicit field-scope identifier, not asserted to be an existing queue taskId.",
+      "remaining": [
+        "雾峰正式当选公告及正式推荐；清水、神冈原始投票统计及其余原PR目录范围；政大与TaiwanVotes同粒度独立核实"
+      ],
+      "disposition": "verified",
+      "closureApproved": false,
+      "release": {
+        "releasePR": 979,
+        "releaseHead": "86e567f93700c0fe819a81b0b903cf227035dcbe",
+        "mergeSha": "a1045b2e2fdfc67e080d4f26afc8848acc300b04",
+        "regressionRun": 49578301514,
+        "visualRun": 49578301621,
+        "pagesRun": 49581073352,
+        "verifyLiveRun": 49581077932
+      },
+      "fields": [
+        {
+          "file": "sources/history-by-election-gazette-returns.json",
+          "pointer": "/by:township:2007-03-17:台中县:霧峰鄉/turnout_source",
+          "value": "https://web.cec.gov.tw/api/file/e0a100f2-eee2-49df-8863-64d4b6c718e9.pdf#page=1"
+        },
+        {
+          "file": "assets/history-by-elections.json",
+          "pointer": "/contests/123/turnout_source",
+          "value": "https://web.cec.gov.tw/api/file/e0a100f2-eee2-49df-8863-64d4b6c718e9.pdf#page=1"
+        }
+      ],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "d58d7cefcee058a0dcefc11e175e2a85a6ca00de"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "8f4a0e415a2937ece5be2288ecada1e218966367"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "2ee118c996fcfb28e7f2395aedb907fbe11413e8"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "57e3207517e2e4e3f03aed9b2b629c8b0ce50d20"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2006-2008-local-by-election-catalog-gaps/qingshui-provenance/turnout-source-candidate.json",
+          "blob": "570f1bdc9538b4da68c6492cea5b083330272b66"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2006-2008-local-by-election-catalog-gaps/qingshui-provenance/turnout-evidence.json",
+          "blob": "73d5a64d8f217ba1fa80eccc38c05d41b426777a"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2006-2008-local-by-election-catalog-gaps/qingshui-provenance/raw/wufong-preliminary-original.pdf",
+          "blob": "a377aa5283d1d4a6eba81b4512d27bcd54266536"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2006-2008-local-by-election-catalog-gaps/qingshui-provenance/replay-turnout.py",
+          "blob": "c55a55dcd342cab3954d80328c69c1fe46a9254b"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-by-election-gazette-returns.json",
+          "blob": "269958321126dfee5901dc82af8cf22f6414191e"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-by-elections.json",
+          "blob": "e623c8aa981da8cd5a02a7872965ffd1deb80f98"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-by-election-core.js",
+          "blob": "2e845cd413808e93de4e4a591e63689f7bda4721"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-by-election-ui.js",
+          "blob": "c21df99c905f9d4eb8615e011e868ed3dda2a2f1"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261215-assembly-wufong-unified-intake.json",
+          "blob": "7ffdba763be28e0f09b8ed8b085fe83b1b5f3bfa"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261215-wufong-turnout-source-candidate.json",
+          "blob": "290ac8b99a4d06cc55a21be5dc97ec157ea90f90"
+        }
+      ]
+    }
+  ],
+  "migrationNote": "Main a1045b2e exact values and selected source file blobs checked against fixed research head; original independent review and #979 live receipts retained. Rule/file changes invalidate reuse; no closure approval."
 }
