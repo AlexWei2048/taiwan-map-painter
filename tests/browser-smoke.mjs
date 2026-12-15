@@ -5550,3 +5550,37 @@ test('Root atlas retry recovers a failed base map without reloading the document
  assert.equal(await page.locator('#regions path[data-region]').count(),22);
  assert.deepEqual(errors,[]);
 });
+
+test('Observation candidate result opens in place and maps return to the preserved search including by-elections',async t=>{
+ const page=await pageFor(t,{width:1440,height:950},false);
+ await page.locator('#categoryAnalysis').click();
+ await page.locator('[data-observation="candidate"]').click();
+ const q=page.locator('#observationContent input[type=search]'),submit=page.locator('#observationContent button[type=submit]');
+ const office=page.locator('#observationContent select').filter({has:page.locator('option[value="president"]')});
+ const dialog=page.locator('#historyResultDialog');
+ assert.equal(await q.getAttribute('placeholder'),'输入姓名');
+ await office.selectOption('president');await q.fill('赖清德');await submit.click();
+ const president=page.locator('#observationContent .search-result-card').filter({hasText:'赖清德'}).first();
+ await president.waitFor({timeout:90000});
+ await president.getByRole('button',{name:'查看结果',exact:true}).click();
+ await dialog.waitFor({state:'visible'});assert.equal(await page.locator('#categoryAnalysis').getAttribute('aria-selected'),'true');
+ assert.match(await page.locator('#historyDialogRows').textContent(),/赖清德.*萧美琴/);
+ assert.match(await page.locator('#historyDialogRows').textContent(),/5,586,019/);
+ assert.equal(await page.locator('#historyDialogRows tr').count(),3);
+ await page.locator('#historyDialogOverview').click();await dialog.waitFor({state:'hidden'});assert.equal(await q.inputValue(),'赖清德');
+ await president.getByRole('link',{name:'查看地图',exact:true}).click();
+ await page.locator('#returnCandidateHistory').waitFor({state:'visible'});
+ await page.locator('#returnCandidateHistory').click();
+ await president.waitFor({timeout:90000});assert.equal(await q.inputValue(),'赖清德');assert.equal(await office.inputValue(),'president');
+ await office.selectOption('legislative');await q.fill('林静仪');await submit.click();
+ const by=page.locator('#observationContent .search-result-card').filter({hasText:'2022-01-09'});
+ await by.waitFor({timeout:90000});assert.match(await by.textContent(),/立法机构民代补选/);
+ await by.getByRole('button',{name:'查看结果',exact:true}).click();await dialog.waitFor({state:'visible'});
+ assert.match(await page.locator('#historyDialogTitle').textContent(),/补选结果/);
+ assert.match(await page.locator('#historyDialogRows').textContent(),/88,752/);
+ assert.equal(await page.locator('#historyDialogRows tr').count(),5);
+ await page.locator('#historyDialogOverview').click();await dialog.waitFor({state:'hidden'});
+ await by.getByRole('link',{name:'查看地图',exact:true}).click();await page.locator('#returnCandidateHistory').waitFor({state:'visible'});
+ await page.locator('#returnCandidateHistory').click();await by.waitFor({timeout:90000});
+ assert.equal(await q.inputValue(),'林静仪');assert.equal(await office.inputValue(),'legislative');
+});
