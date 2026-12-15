@@ -1,33 +1,30 @@
 {
   "schemaVersion": 1,
-  "release": "release/20261215-kinmen-precinct-lifecycle",
-  "base": "a76456208f6e3eb5d55061527d10b92d0f0e07f0",
+  "release": "release/20261215-changhua-executive-lifecycle",
+  "base": "ba0bd1d61a5770db441396a7df1f1b049d3a3457",
   "applyTainanGenderCorrection": false,
   "applyCouncilZeroQuotaGroups": false,
   "applyPr157TaoyuanQuota": false,
   "applyPr634MiaoliNotices": false,
   "acceptedCandidates": [
     {
-      "commit": "18e648f0a4a88ee7461c8972db523aa0cdf6aafd",
-      "replayRun": 49493541867,
-      "scope": "2026 Kinmen three ballots; 2500 station cells/303 station-ballot/1212 stats; existing village control only"
+      "commit": "5abdbccc5b01c472e63cfaffba84ce99616b7f27",
+      "replayCommit": "97a1e0bef07a48391d40f065e6419450fe56b55d",
+      "replayRun": 49495371663,
+      "stageRun": 49496191389,
+      "artifact": 16856803204,
+      "scope": "2026 Changhua county magistrate and township executive independent station archives, 6665 vote cells/2174 station-ballots/8696 statistic fields; 1182 existing village controls; 716 differing electorates"
     },
     {
-      "pr": 163,
-      "head": "4f3bc0266fcc39fc2643f410d97b2622411858b3",
-      "scope": "6 exact evidence blobs, no value update"
-    },
-    {
-      "pr": 116,
-      "head": "39b396db57c26e7acbb57810fbcc48a49e574bea",
-      "scope": "3 exact evidence blobs, no value update"
+      "commit": "26caf4d6fb317d2d5bd068e048552da6f0ebf448",
+      "scope": "19 exact missing research evidence blobs across #118/#119/#122/#125/#127/#131; archive only, unresolved fields retained"
     }
   ],
   "remaining": [
-    "historical boundaries and village codes",
-    "other two primary sources at station grain",
-    "2004 Kaohsiung full original returns and nominations",
-    "1992 remaining historical source fields"
+    "Independent three-source review at station grain",
+    "Historical official village codes, exact boundaries, cross-year identity",
+    "1989 Lienchiang town vote coverage and 1996 plains single vote runtime verification",
+    "Historical nomination/turnout/conflict gaps"
   ],
   "preparationRevision": 1
 }
