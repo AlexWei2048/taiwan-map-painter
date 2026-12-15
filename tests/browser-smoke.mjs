@@ -5641,3 +5641,19 @@ test('Historical single-contest map legend ranks candidates by vote share and ma
  assert.deepEqual(rows.map(r=>r[1]),['true','false','false','false']);
  assert.match(rows[0][2],/✓\s*当选/);
 });
+
+
+test('Cross-cycle overview removes website status column and shows ballot-colored rates and party trends',async t=>{
+ const page=await pageFor(t,{width:1440,height:950},false);
+ const ok=await page.evaluate(()=>window.SiteWorkspaceCategories.openHistory({mode:'history',office:'legislative',year:2024,electorate:'all',view:'trends',analysis:'overview'},()=>true,'analysis'));
+ assert.equal(ok,true);
+ const panel=page.locator('#observationContent'),headers=panel.locator('table').first().locator('thead th');
+ await page.waitForFunction(()=>[...document.querySelectorAll('#observationContent table thead th')].some(n=>n.textContent==='当选率（%）'),{},{timeout:90000});
+ assert.ok((await headers.allTextContents()).includes('当选率（%）'));assert.ok(!(await headers.allTextContents()).includes('资料状态'));
+ const colors=await panel.locator('table').first().locator('[data-overview-ballot]').evaluateAll(ns=>[...new Set(ns.map(n=>n.style.color))]);
+ assert.ok(colors.length>=4);
+ const trend=panel.locator('[data-overview-party-trend]');
+ await trend.locator('svg[data-trend-line-chart]').first().waitFor({timeout:90000});
+ assert.ok(await trend.locator('svg[data-trend-line-chart]').count()>=1);
+ assert.match(await trend.textContent(),/政党得票率.*政党席次率/s);
+});
