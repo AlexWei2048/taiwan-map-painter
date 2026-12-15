@@ -1,0 +1,111 @@
+{
+  "adoptedDistricts": [],
+  "checkedCoreCells": 48,
+  "countyAggregateNotCandidate": 31,
+  "missingCandidateRows": [
+    {
+      "district": 1,
+      "evidenceId": "TPCEC-16569",
+      "file": "assets/history-local-1994-council.json",
+      "operation": "add_if_key_absent",
+      "pointer": "/districts/0/issued_not_cast",
+      "value": 1
+    },
+    {
+      "district": 2,
+      "evidenceId": "TPCEC-16569",
+      "file": "assets/history-local-1994-council.json",
+      "operation": "add_if_key_absent",
+      "pointer": "/districts/1/issued_not_cast",
+      "value": 16
+    },
+    {
+      "district": 3,
+      "evidenceId": "TPCEC-16569",
+      "file": "assets/history-local-1994-council.json",
+      "operation": "add_if_key_absent",
+      "pointer": "/districts/2/issued_not_cast",
+      "value": 0
+    },
+    {
+      "district": 4,
+      "evidenceId": "TPCEC-16569",
+      "file": "assets/history-local-1994-council.json",
+      "operation": "add_if_key_absent",
+      "pointer": "/districts/3/issued_not_cast",
+      "value": 4
+    },
+    {
+      "district": 5,
+      "evidenceId": "TPCEC-16569",
+      "file": "assets/history-local-1994-council.json",
+      "operation": "add_if_key_absent",
+      "pointer": "/districts/4/issued_not_cast",
+      "value": 0
+    },
+    {
+      "district": 6,
+      "evidenceId": "TPCEC-16569",
+      "file": "assets/history-local-1994-council.json",
+      "operation": "add_if_key_absent",
+      "pointer": "/districts/5/issued_not_cast",
+      "value": 3
+    },
+    {
+      "district": 7,
+      "evidenceId": "TPCEC-16569",
+      "file": "assets/history-local-1994-council.json",
+      "operation": "add_if_key_absent",
+      "pointer": "/districts/6/issued_not_cast",
+      "value": 1
+    },
+    {
+      "district": 8,
+      "evidenceId": "TPCEC-16569",
+      "file": "assets/history-local-1994-council.json",
+      "operation": "add_if_key_absent",
+      "pointer": "/districts/7/issued_not_cast",
+      "value": 3
+    },
+    {
+      "district": 9,
+      "evidenceId": "TPCEC-16569",
+      "file": "assets/history-local-1994-council.json",
+      "operation": "add_if_key_absent",
+      "pointer": "/districts/8/issued_not_cast",
+      "value": 1
+    },
+    {
+      "district": 10,
+      "evidenceId": "TPCEC-16569",
+      "file": "assets/history-local-1994-council.json",
+      "operation": "add_if_key_absent",
+      "pointer": "/districts/9/issued_not_cast",
+      "value": 2
+    },
+    {
+      "district": 11,
+      "evidenceId": "TPCEC-16569",
+      "file": "assets/history-local-1994-council.json",
+      "operation": "add_if_key_absent",
+      "pointer": "/districts/10/issued_not_cast",
+      "value": 0
+    },
+    {
+      "district": 12,
+      "evidenceId": "TPCEC-16569",
+      "file": "assets/history-local-1994-council.json",
+      "operation": "add_if_key_absent",
+      "pointer": "/districts/11/issued_not_cast",
+      "value": 0
+    }
+  ],
+  "scopeOriginalsChecked": 7,
+  "formalAndPagesSha256": "9bd25264c9311f157a80820a3af8eb5fd43a7fcdb3bae8bfb3360d4356acf0d7",
+  "originalFingerprints": {
+    "overview": "14ab0ba47ba612470a6f145f0de154f4db29168ae2d7f74ba82007da8775c9e8",
+    "otherPagesManifest": "source-manifest.json",
+    "otherPagesHostedOnly": 7
+  },
+  "note": "12项缺键（非null）；4项原印零；县总计31只作算术对账。原印选举人数占人口62.53与复算62.86并列，不改投票率62.13。"
+}
