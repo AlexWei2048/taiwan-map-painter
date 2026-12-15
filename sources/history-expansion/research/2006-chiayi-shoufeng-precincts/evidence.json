@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-07",
+  "columns": ["votes1","votes2","valid","invalid","ballots","issuedNotCast","issued","unused","electorate"],
+  "contests": [
+    {
+      "id": "by:legislative:2006-03-11:嘉义市:all",
+      "source": "https://web.cec.gov.tw/api/file/02bffdfa-fbb4-4392-b6dc-085049e6b9f7.pdf",
+      "sha256": "0935d451420d602a149af059cee75772b74113b184657fe1547ab3b961ccfad6",
+      "pages": [1,2,3,4,5],
+      "candidateOrder": ["陳麗貞","江義雄"],
+      "precinctCount": 189,
+      "villageLabelGroups": 108,
+      "subtotals": {"全市合計":[39841,42879,82720,389,83109,2,83111,112530,195641],"東區":[17782,21753,39535,186,39721,0,39721,53003,92724],"西區":[22059,21126,43185,203,43388,2,43390,59527,102917]},
+      "geographyException": {"stations":[126,127,128],"page":4,"asPrintedVisible":"磚","possibleFullLabel":"磚磘里","laterNameReference":"https://web.cec.gov.tw/api/file/be524864-f34e-44ba-a436-49013f74c6a9.pdf#page=1","status":"partial-glyph-retained; 2014 same-area name is corroboration, not same-election station assignment"}
+    },
+    {
+      "id": "by:township:2006-11-04:花莲县:壽豐鄉",
+      "source": "https://web.archive.org/web/20240218094317id_/https://web.cec.gov.tw/old_upload/16/1016/attach/15/20090925153231.pdf",
+      "formerOfficialUrl": "https://web.cec.gov.tw/old_upload/16/1016/attach/15/20090925153231.pdf",
+      "sha256": "4fd3530863b964bb3b470e92bd907a9af594795c605afcb1723e337fd9f3873a",
+      "compiledBy": "花蓮縣壽豐鄉公所",
+      "pages": [1],
+      "printedPage": 138,
+      "candidateOrder": ["葉鯤璟","邱美淑"],
+      "precinctCount": 21,
+      "summaryAsPrinted":[3414,4131,7545,97,7642,0,7642,7681,15323],
+      "balanceException": {"station":21,"location":"芳寮舊分校","rawBallots":56,"reconciledBallots":54,"valid":53,"invalid":1,"issued":54,"issuedNotCast":0,"electorate":118,"printedTurnoutPercent":"45.76","rawPrecinctSum":7644,"reconciledPrecinctSum":7642,"status":"reconciled-not-official-erratum","reason":"当所有效+无效、发出与已领未投、原印投票率，以及乡级原印合计四重支持54。永久保留原印56，不伪称已获更正公告。"}
+    }
+  ]
+}

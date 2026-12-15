@@ -1,0 +1,3324 @@
+{
+  "schemaVersion": 2,
+  "batchId": "pr338-chiayi-2006-precinct-intake",
+  "baseSha": "fb08f3b19e4d56c6f663a6151c092153515e6b2d",
+  "owner": "eggroll",
+  "tasks": [
+    {
+      "queue": "village-by-election",
+      "taskId": "village:by:legislative:2006-03-11:嘉义市:all",
+      "scope": "2006-03-11 嘉义市区域民代补选：逐所候选票及四项，不含已认证村里映射",
+      "state": "researching"
+    }
+  ],
+  "files": [
+    {
+      "path": "chiayi-original.pdf",
+      "role": "raw",
+      "sha256": "0935d451420d602a149af059cee75772b74113b184657fe1547ab3b961ccfad6"
+    },
+    {
+      "path": "chiayi-precincts.csv",
+      "role": "structured",
+      "sha256": "9b55f1a82575061563fca0ea9db697447416db7a291c6dc9fe71d8b3bbbb308e"
+    },
+    {
+      "path": "chiayi-village-rollup.csv",
+      "role": "structured",
+      "sha256": "0c4d8613f34e461c6e643c0b7ca642fe4573aeed8e3084c3a560623ee2fb957e"
+    },
+    {
+      "path": "shoufeng-transcription.csv",
+      "role": "structured",
+      "sha256": "3e3401756c4552f950432cc6a03044bfe4062df5c6c35d5986dbfecf1cb49a59"
+    },
+    {
+      "path": "shoufeng-precincts.csv",
+      "role": "structured",
+      "sha256": "ff35a9ecd8fd879f56661403b2fa2aa58fd5f95a5ff65625cfe9ca9dfa5a5752"
+    },
+    {
+      "path": "shoufeng-review-only.json",
+      "role": "structured",
+      "sha256": "8762ef7885abdb346c78f76e0545afdc9b1efa32c1d530ab59fee6d6bc16be6e"
+    },
+    {
+      "path": "precinct-intake.json",
+      "role": "candidate",
+      "sha256": "c6938125141d90e1df4b67854a218dae49abbe78b500c46950048f1e65c649a3"
+    },
+    {
+      "path": "evidence.json",
+      "role": "evidence",
+      "sha256": "64ec0fef58878f5b00cbba56449318eae0f9e326435a1bdf267c60b4364e02e1"
+    },
+    {
+      "path": "precinct-reconciliation.json",
+      "role": "reconciliation",
+      "sha256": "879c21f91e5937ab2113a398147e80b65619b0020b28283439d14985be08a327"
+    },
+    {
+      "path": "extract.py",
+      "role": "replay",
+      "sha256": "3263d635932b320812eb40296bb9d9715907571b9c27c53d4b12a9a85ed72607"
+    },
+    {
+      "path": "replay-precinct-intake.py",
+      "role": "replay",
+      "sha256": "66858b138d42d96f6b8211e73bf13aad682fa0728aa7d55532780b149662d5f0"
+    },
+    {
+      "path": "precinct-intake-remaining.md",
+      "role": "remaining",
+      "sha256": "3299b864b7296aa98c870a5979f5cac7965493b7f91d2b5f3d40e412ce72d63f"
+    },
+    {
+      "path": "preview-chiayi-precinct-return.py",
+      "role": "replay",
+      "sha256": "bc812fcf9beb317fdd60d84824c480cea3a04de97da0bc6f305171b4473bf5ba"
+    },
+    {
+      "path": "chiayi-precinct-attach-proposal.json",
+      "role": "candidate",
+      "sha256": "604ac5948698f6f6aa833e383f207196176c097a4d50a75436cf0c64b7f11f69"
+    },
+    {
+      "path": "chiayi-precinct-loader-receipt.md",
+      "role": "remaining",
+      "sha256": "c30ecbd04623999715f0cca4d2949a53ee371ac961d9b469536d42687d702069"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "cy-table",
+      "url": "https://web.cec.gov.tw/api/file/02bffdfa-fbb4-4392-b6dc-085049e6b9f7.pdf",
+      "locator": "投开票逐所原表 PDF物理1–5页，逐行见候选记录",
+      "rawPath": "chiayi-original.pdf",
+      "primary": {
+        "nccu": "unchecked",
+        "taiwanvotes": "unchecked",
+        "cec": "record"
+      }
+    }
+  ],
+  "checks": [
+    {
+      "id": "CY1:turnout",
+      "kind": "turnout",
+      "electorate": 1277,
+      "cast": 529,
+      "valid": 526,
+      "invalid": 3
+    },
+    {
+      "id": "CY1:votes",
+      "kind": "sum",
+      "parts": [
+        234,
+        292
+      ],
+      "total": 526
+    },
+    {
+      "id": "CY2:turnout",
+      "kind": "turnout",
+      "electorate": 1314,
+      "cast": 498,
+      "valid": 494,
+      "invalid": 4
+    },
+    {
+      "id": "CY2:votes",
+      "kind": "sum",
+      "parts": [
+        207,
+        287
+      ],
+      "total": 494
+    },
+    {
+      "id": "CY3:turnout",
+      "kind": "turnout",
+      "electorate": 1528,
+      "cast": 628,
+      "valid": 625,
+      "invalid": 3
+    },
+    {
+      "id": "CY3:votes",
+      "kind": "sum",
+      "parts": [
+        252,
+        373
+      ],
+      "total": 625
+    },
+    {
+      "id": "CY4:turnout",
+      "kind": "turnout",
+      "electorate": 792,
+      "cast": 381,
+      "valid": 379,
+      "invalid": 2
+    },
+    {
+      "id": "CY4:votes",
+      "kind": "sum",
+      "parts": [
+        142,
+        237
+      ],
+      "total": 379
+    },
+    {
+      "id": "CY5:turnout",
+      "kind": "turnout",
+      "electorate": 692,
+      "cast": 333,
+      "valid": 332,
+      "invalid": 1
+    },
+    {
+      "id": "CY5:votes",
+      "kind": "sum",
+      "parts": [
+        112,
+        220
+      ],
+      "total": 332
+    },
+    {
+      "id": "CY6:turnout",
+      "kind": "turnout",
+      "electorate": 609,
+      "cast": 235,
+      "valid": 234,
+      "invalid": 1
+    },
+    {
+      "id": "CY6:votes",
+      "kind": "sum",
+      "parts": [
+        157,
+        77
+      ],
+      "total": 234
+    },
+    {
+      "id": "CY7:turnout",
+      "kind": "turnout",
+      "electorate": 1207,
+      "cast": 531,
+      "valid": 529,
+      "invalid": 2
+    },
+    {
+      "id": "CY7:votes",
+      "kind": "sum",
+      "parts": [
+        240,
+        289
+      ],
+      "total": 529
+    },
+    {
+      "id": "CY8:turnout",
+      "kind": "turnout",
+      "electorate": 1433,
+      "cast": 548,
+      "valid": 544,
+      "invalid": 4
+    },
+    {
+      "id": "CY8:votes",
+      "kind": "sum",
+      "parts": [
+        188,
+        356
+      ],
+      "total": 544
+    },
+    {
+      "id": "CY9:turnout",
+      "kind": "turnout",
+      "electorate": 1042,
+      "cast": 474,
+      "valid": 473,
+      "invalid": 1
+    },
+    {
+      "id": "CY9:votes",
+      "kind": "sum",
+      "parts": [
+        175,
+        298
+      ],
+      "total": 473
+    },
+    {
+      "id": "CY10:turnout",
+      "kind": "turnout",
+      "electorate": 926,
+      "cast": 459,
+      "valid": 459,
+      "invalid": 0
+    },
+    {
+      "id": "CY10:votes",
+      "kind": "sum",
+      "parts": [
+        171,
+        288
+      ],
+      "total": 459
+    },
+    {
+      "id": "CY11:turnout",
+      "kind": "turnout",
+      "electorate": 1577,
+      "cast": 644,
+      "valid": 641,
+      "invalid": 3
+    },
+    {
+      "id": "CY11:votes",
+      "kind": "sum",
+      "parts": [
+        247,
+        394
+      ],
+      "total": 641
+    },
+    {
+      "id": "CY12:turnout",
+      "kind": "turnout",
+      "electorate": 945,
+      "cast": 447,
+      "valid": 445,
+      "invalid": 2
+    },
+    {
+      "id": "CY12:votes",
+      "kind": "sum",
+      "parts": [
+        168,
+        277
+      ],
+      "total": 445
+    },
+    {
+      "id": "CY13:turnout",
+      "kind": "turnout",
+      "electorate": 629,
+      "cast": 310,
+      "valid": 306,
+      "invalid": 4
+    },
+    {
+      "id": "CY13:votes",
+      "kind": "sum",
+      "parts": [
+        94,
+        212
+      ],
+      "total": 306
+    },
+    {
+      "id": "CY14:turnout",
+      "kind": "turnout",
+      "electorate": 824,
+      "cast": 378,
+      "valid": 375,
+      "invalid": 3
+    },
+    {
+      "id": "CY14:votes",
+      "kind": "sum",
+      "parts": [
+        151,
+        224
+      ],
+      "total": 375
+    },
+    {
+      "id": "CY15:turnout",
+      "kind": "turnout",
+      "electorate": 1192,
+      "cast": 559,
+      "valid": 556,
+      "invalid": 3
+    },
+    {
+      "id": "CY15:votes",
+      "kind": "sum",
+      "parts": [
+        205,
+        351
+      ],
+      "total": 556
+    },
+    {
+      "id": "CY16:turnout",
+      "kind": "turnout",
+      "electorate": 1062,
+      "cast": 468,
+      "valid": 468,
+      "invalid": 0
+    },
+    {
+      "id": "CY16:votes",
+      "kind": "sum",
+      "parts": [
+        153,
+        315
+      ],
+      "total": 468
+    },
+    {
+      "id": "CY17:turnout",
+      "kind": "turnout",
+      "electorate": 1040,
+      "cast": 483,
+      "valid": 480,
+      "invalid": 3
+    },
+    {
+      "id": "CY17:votes",
+      "kind": "sum",
+      "parts": [
+        183,
+        297
+      ],
+      "total": 480
+    },
+    {
+      "id": "CY18:turnout",
+      "kind": "turnout",
+      "electorate": 1335,
+      "cast": 541,
+      "valid": 539,
+      "invalid": 2
+    },
+    {
+      "id": "CY18:votes",
+      "kind": "sum",
+      "parts": [
+        208,
+        331
+      ],
+      "total": 539
+    },
+    {
+      "id": "CY19:turnout",
+      "kind": "turnout",
+      "electorate": 1358,
+      "cast": 546,
+      "valid": 546,
+      "invalid": 0
+    },
+    {
+      "id": "CY19:votes",
+      "kind": "sum",
+      "parts": [
+        249,
+        297
+      ],
+      "total": 546
+    },
+    {
+      "id": "CY20:turnout",
+      "kind": "turnout",
+      "electorate": 1094,
+      "cast": 499,
+      "valid": 499,
+      "invalid": 0
+    },
+    {
+      "id": "CY20:votes",
+      "kind": "sum",
+      "parts": [
+        192,
+        307
+      ],
+      "total": 499
+    },
+    {
+      "id": "CY21:turnout",
+      "kind": "turnout",
+      "electorate": 1162,
+      "cast": 532,
+      "valid": 532,
+      "invalid": 0
+    },
+    {
+      "id": "CY21:votes",
+      "kind": "sum",
+      "parts": [
+        164,
+        368
+      ],
+      "total": 532
+    },
+    {
+      "id": "CY22:turnout",
+      "kind": "turnout",
+      "electorate": 1389,
+      "cast": 644,
+      "valid": 642,
+      "invalid": 2
+    },
+    {
+      "id": "CY22:votes",
+      "kind": "sum",
+      "parts": [
+        245,
+        397
+      ],
+      "total": 642
+    },
+    {
+      "id": "CY23:turnout",
+      "kind": "turnout",
+      "electorate": 921,
+      "cast": 374,
+      "valid": 372,
+      "invalid": 2
+    },
+    {
+      "id": "CY23:votes",
+      "kind": "sum",
+      "parts": [
+        124,
+        248
+      ],
+      "total": 372
+    },
+    {
+      "id": "CY24:turnout",
+      "kind": "turnout",
+      "electorate": 1025,
+      "cast": 422,
+      "valid": 419,
+      "invalid": 3
+    },
+    {
+      "id": "CY24:votes",
+      "kind": "sum",
+      "parts": [
+        152,
+        267
+      ],
+      "total": 419
+    },
+    {
+      "id": "CY25:turnout",
+      "kind": "turnout",
+      "electorate": 1241,
+      "cast": 554,
+      "valid": 553,
+      "invalid": 1
+    },
+    {
+      "id": "CY25:votes",
+      "kind": "sum",
+      "parts": [
+        135,
+        418
+      ],
+      "total": 553
+    },
+    {
+      "id": "CY26:turnout",
+      "kind": "turnout",
+      "electorate": 1008,
+      "cast": 493,
+      "valid": 490,
+      "invalid": 3
+    },
+    {
+      "id": "CY26:votes",
+      "kind": "sum",
+      "parts": [
+        121,
+        369
+      ],
+      "total": 490
+    },
+    {
+      "id": "CY27:turnout",
+      "kind": "turnout",
+      "electorate": 1679,
+      "cast": 710,
+      "valid": 706,
+      "invalid": 4
+    },
+    {
+      "id": "CY27:votes",
+      "kind": "sum",
+      "parts": [
+        279,
+        427
+      ],
+      "total": 706
+    },
+    {
+      "id": "CY28:turnout",
+      "kind": "turnout",
+      "electorate": 1123,
+      "cast": 545,
+      "valid": 541,
+      "invalid": 4
+    },
+    {
+      "id": "CY28:votes",
+      "kind": "sum",
+      "parts": [
+        209,
+        332
+      ],
+      "total": 541
+    },
+    {
+      "id": "CY29:turnout",
+      "kind": "turnout",
+      "electorate": 494,
+      "cast": 255,
+      "valid": 254,
+      "invalid": 1
+    },
+    {
+      "id": "CY29:votes",
+      "kind": "sum",
+      "parts": [
+        104,
+        150
+      ],
+      "total": 254
+    },
+    {
+      "id": "CY30:turnout",
+      "kind": "turnout",
+      "electorate": 529,
+      "cast": 269,
+      "valid": 267,
+      "invalid": 2
+    },
+    {
+      "id": "CY30:votes",
+      "kind": "sum",
+      "parts": [
+        158,
+        109
+      ],
+      "total": 267
+    },
+    {
+      "id": "CY31:turnout",
+      "kind": "turnout",
+      "electorate": 498,
+      "cast": 254,
+      "valid": 254,
+      "invalid": 0
+    },
+    {
+      "id": "CY31:votes",
+      "kind": "sum",
+      "parts": [
+        171,
+        83
+      ],
+      "total": 254
+    },
+    {
+      "id": "CY32:turnout",
+      "kind": "turnout",
+      "electorate": 692,
+      "cast": 270,
+      "valid": 270,
+      "invalid": 0
+    },
+    {
+      "id": "CY32:votes",
+      "kind": "sum",
+      "parts": [
+        175,
+        95
+      ],
+      "total": 270
+    },
+    {
+      "id": "CY33:turnout",
+      "kind": "turnout",
+      "electorate": 477,
+      "cast": 254,
+      "valid": 253,
+      "invalid": 1
+    },
+    {
+      "id": "CY33:votes",
+      "kind": "sum",
+      "parts": [
+        139,
+        114
+      ],
+      "total": 253
+    },
+    {
+      "id": "CY34:turnout",
+      "kind": "turnout",
+      "electorate": 422,
+      "cast": 205,
+      "valid": 203,
+      "invalid": 2
+    },
+    {
+      "id": "CY34:votes",
+      "kind": "sum",
+      "parts": [
+        95,
+        108
+      ],
+      "total": 203
+    },
+    {
+      "id": "CY35:turnout",
+      "kind": "turnout",
+      "electorate": 1282,
+      "cast": 593,
+      "valid": 591,
+      "invalid": 2
+    },
+    {
+      "id": "CY35:votes",
+      "kind": "sum",
+      "parts": [
+        304,
+        287
+      ],
+      "total": 591
+    },
+    {
+      "id": "CY36:turnout",
+      "kind": "turnout",
+      "electorate": 593,
+      "cast": 282,
+      "valid": 280,
+      "invalid": 2
+    },
+    {
+      "id": "CY36:votes",
+      "kind": "sum",
+      "parts": [
+        169,
+        111
+      ],
+      "total": 280
+    },
+    {
+      "id": "CY37:turnout",
+      "kind": "turnout",
+      "electorate": 967,
+      "cast": 454,
+      "valid": 451,
+      "invalid": 3
+    },
+    {
+      "id": "CY37:votes",
+      "kind": "sum",
+      "parts": [
+        235,
+        216
+      ],
+      "total": 451
+    },
+    {
+      "id": "CY38:turnout",
+      "kind": "turnout",
+      "electorate": 385,
+      "cast": 193,
+      "valid": 192,
+      "invalid": 1
+    },
+    {
+      "id": "CY38:votes",
+      "kind": "sum",
+      "parts": [
+        82,
+        110
+      ],
+      "total": 192
+    },
+    {
+      "id": "CY39:turnout",
+      "kind": "turnout",
+      "electorate": 1085,
+      "cast": 488,
+      "valid": 486,
+      "invalid": 2
+    },
+    {
+      "id": "CY39:votes",
+      "kind": "sum",
+      "parts": [
+        233,
+        253
+      ],
+      "total": 486
+    },
+    {
+      "id": "CY40:turnout",
+      "kind": "turnout",
+      "electorate": 612,
+      "cast": 307,
+      "valid": 306,
+      "invalid": 1
+    },
+    {
+      "id": "CY40:votes",
+      "kind": "sum",
+      "parts": [
+        157,
+        149
+      ],
+      "total": 306
+    },
+    {
+      "id": "CY41:turnout",
+      "kind": "turnout",
+      "electorate": 797,
+      "cast": 354,
+      "valid": 353,
+      "invalid": 1
+    },
+    {
+      "id": "CY41:votes",
+      "kind": "sum",
+      "parts": [
+        165,
+        188
+      ],
+      "total": 353
+    },
+    {
+      "id": "CY42:turnout",
+      "kind": "turnout",
+      "electorate": 688,
+      "cast": 320,
+      "valid": 319,
+      "invalid": 1
+    },
+    {
+      "id": "CY42:votes",
+      "kind": "sum",
+      "parts": [
+        145,
+        174
+      ],
+      "total": 319
+    },
+    {
+      "id": "CY43:turnout",
+      "kind": "turnout",
+      "electorate": 629,
+      "cast": 301,
+      "valid": 301,
+      "invalid": 0
+    },
+    {
+      "id": "CY43:votes",
+      "kind": "sum",
+      "parts": [
+        130,
+        171
+      ],
+      "total": 301
+    },
+    {
+      "id": "CY44:turnout",
+      "kind": "turnout",
+      "electorate": 617,
+      "cast": 312,
+      "valid": 310,
+      "invalid": 2
+    },
+    {
+      "id": "CY44:votes",
+      "kind": "sum",
+      "parts": [
+        147,
+        163
+      ],
+      "total": 310
+    },
+    {
+      "id": "CY45:turnout",
+      "kind": "turnout",
+      "electorate": 1012,
+      "cast": 454,
+      "valid": 452,
+      "invalid": 2
+    },
+    {
+      "id": "CY45:votes",
+      "kind": "sum",
+      "parts": [
+        272,
+        180
+      ],
+      "total": 452
+    },
+    {
+      "id": "CY46:turnout",
+      "kind": "turnout",
+      "electorate": 1247,
+      "cast": 568,
+      "valid": 564,
+      "invalid": 4
+    },
+    {
+      "id": "CY46:votes",
+      "kind": "sum",
+      "parts": [
+        312,
+        252
+      ],
+      "total": 564
+    },
+    {
+      "id": "CY47:turnout",
+      "kind": "turnout",
+      "electorate": 689,
+      "cast": 302,
+      "valid": 301,
+      "invalid": 1
+    },
+    {
+      "id": "CY47:votes",
+      "kind": "sum",
+      "parts": [
+        124,
+        177
+      ],
+      "total": 301
+    },
+    {
+      "id": "CY48:turnout",
+      "kind": "turnout",
+      "electorate": 1350,
+      "cast": 603,
+      "valid": 599,
+      "invalid": 4
+    },
+    {
+      "id": "CY48:votes",
+      "kind": "sum",
+      "parts": [
+        259,
+        340
+      ],
+      "total": 599
+    },
+    {
+      "id": "CY49:turnout",
+      "kind": "turnout",
+      "electorate": 890,
+      "cast": 358,
+      "valid": 352,
+      "invalid": 6
+    },
+    {
+      "id": "CY49:votes",
+      "kind": "sum",
+      "parts": [
+        186,
+        166
+      ],
+      "total": 352
+    },
+    {
+      "id": "CY50:turnout",
+      "kind": "turnout",
+      "electorate": 857,
+      "cast": 347,
+      "valid": 346,
+      "invalid": 1
+    },
+    {
+      "id": "CY50:votes",
+      "kind": "sum",
+      "parts": [
+        177,
+        169
+      ],
+      "total": 346
+    },
+    {
+      "id": "CY51:turnout",
+      "kind": "turnout",
+      "electorate": 1274,
+      "cast": 607,
+      "valid": 605,
+      "invalid": 2
+    },
+    {
+      "id": "CY51:votes",
+      "kind": "sum",
+      "parts": [
+        336,
+        269
+      ],
+      "total": 605
+    },
+    {
+      "id": "CY52:turnout",
+      "kind": "turnout",
+      "electorate": 1278,
+      "cast": 474,
+      "valid": 473,
+      "invalid": 1
+    },
+    {
+      "id": "CY52:votes",
+      "kind": "sum",
+      "parts": [
+        271,
+        202
+      ],
+      "total": 473
+    },
+    {
+      "id": "CY53:turnout",
+      "kind": "turnout",
+      "electorate": 1298,
+      "cast": 515,
+      "valid": 511,
+      "invalid": 4
+    },
+    {
+      "id": "CY53:votes",
+      "kind": "sum",
+      "parts": [
+        234,
+        277
+      ],
+      "total": 511
+    },
+    {
+      "id": "CY54:turnout",
+      "kind": "turnout",
+      "electorate": 899,
+      "cast": 383,
+      "valid": 383,
+      "invalid": 0
+    },
+    {
+      "id": "CY54:votes",
+      "kind": "sum",
+      "parts": [
+        170,
+        213
+      ],
+      "total": 383
+    },
+    {
+      "id": "CY55:turnout",
+      "kind": "turnout",
+      "electorate": 1310,
+      "cast": 465,
+      "valid": 461,
+      "invalid": 4
+    },
+    {
+      "id": "CY55:votes",
+      "kind": "sum",
+      "parts": [
+        207,
+        254
+      ],
+      "total": 461
+    },
+    {
+      "id": "CY56:turnout",
+      "kind": "turnout",
+      "electorate": 823,
+      "cast": 371,
+      "valid": 371,
+      "invalid": 0
+    },
+    {
+      "id": "CY56:votes",
+      "kind": "sum",
+      "parts": [
+        168,
+        203
+      ],
+      "total": 371
+    },
+    {
+      "id": "CY57:turnout",
+      "kind": "turnout",
+      "electorate": 1175,
+      "cast": 595,
+      "valid": 594,
+      "invalid": 1
+    },
+    {
+      "id": "CY57:votes",
+      "kind": "sum",
+      "parts": [
+        319,
+        275
+      ],
+      "total": 594
+    },
+    {
+      "id": "CY58:turnout",
+      "kind": "turnout",
+      "electorate": 1037,
+      "cast": 467,
+      "valid": 463,
+      "invalid": 4
+    },
+    {
+      "id": "CY58:votes",
+      "kind": "sum",
+      "parts": [
+        244,
+        219
+      ],
+      "total": 463
+    },
+    {
+      "id": "CY59:turnout",
+      "kind": "turnout",
+      "electorate": 1019,
+      "cast": 454,
+      "valid": 451,
+      "invalid": 3
+    },
+    {
+      "id": "CY59:votes",
+      "kind": "sum",
+      "parts": [
+        228,
+        223
+      ],
+      "total": 451
+    },
+    {
+      "id": "CY60:turnout",
+      "kind": "turnout",
+      "electorate": 833,
+      "cast": 392,
+      "valid": 391,
+      "invalid": 1
+    },
+    {
+      "id": "CY60:votes",
+      "kind": "sum",
+      "parts": [
+        225,
+        166
+      ],
+      "total": 391
+    },
+    {
+      "id": "CY61:turnout",
+      "kind": "turnout",
+      "electorate": 1081,
+      "cast": 427,
+      "valid": 424,
+      "invalid": 3
+    },
+    {
+      "id": "CY61:votes",
+      "kind": "sum",
+      "parts": [
+        194,
+        230
+      ],
+      "total": 424
+    },
+    {
+      "id": "CY62:turnout",
+      "kind": "turnout",
+      "electorate": 1185,
+      "cast": 497,
+      "valid": 494,
+      "invalid": 3
+    },
+    {
+      "id": "CY62:votes",
+      "kind": "sum",
+      "parts": [
+        230,
+        264
+      ],
+      "total": 494
+    },
+    {
+      "id": "CY63:turnout",
+      "kind": "turnout",
+      "electorate": 1559,
+      "cast": 598,
+      "valid": 597,
+      "invalid": 1
+    },
+    {
+      "id": "CY63:votes",
+      "kind": "sum",
+      "parts": [
+        257,
+        340
+      ],
+      "total": 597
+    },
+    {
+      "id": "CY64:turnout",
+      "kind": "turnout",
+      "electorate": 1345,
+      "cast": 494,
+      "valid": 491,
+      "invalid": 3
+    },
+    {
+      "id": "CY64:votes",
+      "kind": "sum",
+      "parts": [
+        243,
+        248
+      ],
+      "total": 491
+    },
+    {
+      "id": "CY65:turnout",
+      "kind": "turnout",
+      "electorate": 1842,
+      "cast": 664,
+      "valid": 660,
+      "invalid": 4
+    },
+    {
+      "id": "CY65:votes",
+      "kind": "sum",
+      "parts": [
+        247,
+        413
+      ],
+      "total": 660
+    },
+    {
+      "id": "CY66:turnout",
+      "kind": "turnout",
+      "electorate": 1138,
+      "cast": 383,
+      "valid": 380,
+      "invalid": 3
+    },
+    {
+      "id": "CY66:votes",
+      "kind": "sum",
+      "parts": [
+        210,
+        170
+      ],
+      "total": 380
+    },
+    {
+      "id": "CY67:turnout",
+      "kind": "turnout",
+      "electorate": 1092,
+      "cast": 446,
+      "valid": 443,
+      "invalid": 3
+    },
+    {
+      "id": "CY67:votes",
+      "kind": "sum",
+      "parts": [
+        159,
+        284
+      ],
+      "total": 443
+    },
+    {
+      "id": "CY68:turnout",
+      "kind": "turnout",
+      "electorate": 830,
+      "cast": 311,
+      "valid": 308,
+      "invalid": 3
+    },
+    {
+      "id": "CY68:votes",
+      "kind": "sum",
+      "parts": [
+        162,
+        146
+      ],
+      "total": 308
+    },
+    {
+      "id": "CY69:turnout",
+      "kind": "turnout",
+      "electorate": 1285,
+      "cast": 501,
+      "valid": 499,
+      "invalid": 2
+    },
+    {
+      "id": "CY69:votes",
+      "kind": "sum",
+      "parts": [
+        186,
+        313
+      ],
+      "total": 499
+    },
+    {
+      "id": "CY70:turnout",
+      "kind": "turnout",
+      "electorate": 1127,
+      "cast": 443,
+      "valid": 439,
+      "invalid": 4
+    },
+    {
+      "id": "CY70:votes",
+      "kind": "sum",
+      "parts": [
+        211,
+        228
+      ],
+      "total": 439
+    },
+    {
+      "id": "CY71:turnout",
+      "kind": "turnout",
+      "electorate": 819,
+      "cast": 353,
+      "valid": 351,
+      "invalid": 2
+    },
+    {
+      "id": "CY71:votes",
+      "kind": "sum",
+      "parts": [
+        201,
+        150
+      ],
+      "total": 351
+    },
+    {
+      "id": "CY72:turnout",
+      "kind": "turnout",
+      "electorate": 657,
+      "cast": 321,
+      "valid": 319,
+      "invalid": 2
+    },
+    {
+      "id": "CY72:votes",
+      "kind": "sum",
+      "parts": [
+        147,
+        172
+      ],
+      "total": 319
+    },
+    {
+      "id": "CY73:turnout",
+      "kind": "turnout",
+      "electorate": 979,
+      "cast": 460,
+      "valid": 459,
+      "invalid": 1
+    },
+    {
+      "id": "CY73:votes",
+      "kind": "sum",
+      "parts": [
+        199,
+        260
+      ],
+      "total": 459
+    },
+    {
+      "id": "CY74:turnout",
+      "kind": "turnout",
+      "electorate": 803,
+      "cast": 365,
+      "valid": 364,
+      "invalid": 1
+    },
+    {
+      "id": "CY74:votes",
+      "kind": "sum",
+      "parts": [
+        167,
+        197
+      ],
+      "total": 364
+    },
+    {
+      "id": "CY75:turnout",
+      "kind": "turnout",
+      "electorate": 571,
+      "cast": 247,
+      "valid": 246,
+      "invalid": 1
+    },
+    {
+      "id": "CY75:votes",
+      "kind": "sum",
+      "parts": [
+        96,
+        150
+      ],
+      "total": 246
+    },
+    {
+      "id": "CY76:turnout",
+      "kind": "turnout",
+      "electorate": 851,
+      "cast": 413,
+      "valid": 412,
+      "invalid": 1
+    },
+    {
+      "id": "CY76:votes",
+      "kind": "sum",
+      "parts": [
+        275,
+        137
+      ],
+      "total": 412
+    },
+    {
+      "id": "CY77:turnout",
+      "kind": "turnout",
+      "electorate": 465,
+      "cast": 226,
+      "valid": 225,
+      "invalid": 1
+    },
+    {
+      "id": "CY77:votes",
+      "kind": "sum",
+      "parts": [
+        139,
+        86
+      ],
+      "total": 225
+    },
+    {
+      "id": "CY78:turnout",
+      "kind": "turnout",
+      "electorate": 1497,
+      "cast": 586,
+      "valid": 579,
+      "invalid": 7
+    },
+    {
+      "id": "CY78:votes",
+      "kind": "sum",
+      "parts": [
+        251,
+        328
+      ],
+      "total": 579
+    },
+    {
+      "id": "CY79:turnout",
+      "kind": "turnout",
+      "electorate": 1317,
+      "cast": 584,
+      "valid": 580,
+      "invalid": 4
+    },
+    {
+      "id": "CY79:votes",
+      "kind": "sum",
+      "parts": [
+        245,
+        335
+      ],
+      "total": 580
+    },
+    {
+      "id": "CY80:turnout",
+      "kind": "turnout",
+      "electorate": 1198,
+      "cast": 548,
+      "valid": 546,
+      "invalid": 2
+    },
+    {
+      "id": "CY80:votes",
+      "kind": "sum",
+      "parts": [
+        246,
+        300
+      ],
+      "total": 546
+    },
+    {
+      "id": "CY81:turnout",
+      "kind": "turnout",
+      "electorate": 958,
+      "cast": 400,
+      "valid": 396,
+      "invalid": 4
+    },
+    {
+      "id": "CY81:votes",
+      "kind": "sum",
+      "parts": [
+        192,
+        204
+      ],
+      "total": 396
+    },
+    {
+      "id": "CY82:turnout",
+      "kind": "turnout",
+      "electorate": 1607,
+      "cast": 624,
+      "valid": 620,
+      "invalid": 4
+    },
+    {
+      "id": "CY82:votes",
+      "kind": "sum",
+      "parts": [
+        271,
+        349
+      ],
+      "total": 620
+    },
+    {
+      "id": "CY83:turnout",
+      "kind": "turnout",
+      "electorate": 1450,
+      "cast": 593,
+      "valid": 592,
+      "invalid": 1
+    },
+    {
+      "id": "CY83:votes",
+      "kind": "sum",
+      "parts": [
+        299,
+        293
+      ],
+      "total": 592
+    },
+    {
+      "id": "CY84:turnout",
+      "kind": "turnout",
+      "electorate": 907,
+      "cast": 404,
+      "valid": 404,
+      "invalid": 0
+    },
+    {
+      "id": "CY84:votes",
+      "kind": "sum",
+      "parts": [
+        261,
+        143
+      ],
+      "total": 404
+    },
+    {
+      "id": "CY85:turnout",
+      "kind": "turnout",
+      "electorate": 674,
+      "cast": 224,
+      "valid": 223,
+      "invalid": 1
+    },
+    {
+      "id": "CY85:votes",
+      "kind": "sum",
+      "parts": [
+        142,
+        81
+      ],
+      "total": 223
+    },
+    {
+      "id": "CY86:turnout",
+      "kind": "turnout",
+      "electorate": 1336,
+      "cast": 436,
+      "valid": 436,
+      "invalid": 0
+    },
+    {
+      "id": "CY86:votes",
+      "kind": "sum",
+      "parts": [
+        163,
+        273
+      ],
+      "total": 436
+    },
+    {
+      "id": "CY87:turnout",
+      "kind": "turnout",
+      "electorate": 1278,
+      "cast": 465,
+      "valid": 464,
+      "invalid": 1
+    },
+    {
+      "id": "CY87:votes",
+      "kind": "sum",
+      "parts": [
+        238,
+        226
+      ],
+      "total": 464
+    },
+    {
+      "id": "CY88:turnout",
+      "kind": "turnout",
+      "electorate": 1497,
+      "cast": 549,
+      "valid": 549,
+      "invalid": 0
+    },
+    {
+      "id": "CY88:votes",
+      "kind": "sum",
+      "parts": [
+        218,
+        331
+      ],
+      "total": 549
+    },
+    {
+      "id": "CY89:turnout",
+      "kind": "turnout",
+      "electorate": 990,
+      "cast": 375,
+      "valid": 373,
+      "invalid": 2
+    },
+    {
+      "id": "CY89:votes",
+      "kind": "sum",
+      "parts": [
+        185,
+        188
+      ],
+      "total": 373
+    },
+    {
+      "id": "CY90:turnout",
+      "kind": "turnout",
+      "electorate": 1204,
+      "cast": 553,
+      "valid": 550,
+      "invalid": 3
+    },
+    {
+      "id": "CY90:votes",
+      "kind": "sum",
+      "parts": [
+        250,
+        300
+      ],
+      "total": 550
+    },
+    {
+      "id": "CY91:turnout",
+      "kind": "turnout",
+      "electorate": 1005,
+      "cast": 463,
+      "valid": 462,
+      "invalid": 1
+    },
+    {
+      "id": "CY91:votes",
+      "kind": "sum",
+      "parts": [
+        252,
+        210
+      ],
+      "total": 462
+    },
+    {
+      "id": "CY92:turnout",
+      "kind": "turnout",
+      "electorate": 588,
+      "cast": 266,
+      "valid": 266,
+      "invalid": 0
+    },
+    {
+      "id": "CY92:votes",
+      "kind": "sum",
+      "parts": [
+        117,
+        149
+      ],
+      "total": 266
+    },
+    {
+      "id": "CY93:turnout",
+      "kind": "turnout",
+      "electorate": 463,
+      "cast": 207,
+      "valid": 205,
+      "invalid": 2
+    },
+    {
+      "id": "CY93:votes",
+      "kind": "sum",
+      "parts": [
+        128,
+        77
+      ],
+      "total": 205
+    },
+    {
+      "id": "CY94:turnout",
+      "kind": "turnout",
+      "electorate": 627,
+      "cast": 285,
+      "valid": 282,
+      "invalid": 3
+    },
+    {
+      "id": "CY94:votes",
+      "kind": "sum",
+      "parts": [
+        141,
+        141
+      ],
+      "total": 282
+    },
+    {
+      "id": "CY95:turnout",
+      "kind": "turnout",
+      "electorate": 590,
+      "cast": 282,
+      "valid": 280,
+      "invalid": 2
+    },
+    {
+      "id": "CY95:votes",
+      "kind": "sum",
+      "parts": [
+        178,
+        102
+      ],
+      "total": 280
+    },
+    {
+      "id": "CY96:turnout",
+      "kind": "turnout",
+      "electorate": 756,
+      "cast": 397,
+      "valid": 396,
+      "invalid": 1
+    },
+    {
+      "id": "CY96:votes",
+      "kind": "sum",
+      "parts": [
+        247,
+        149
+      ],
+      "total": 396
+    },
+    {
+      "id": "CY97:turnout",
+      "kind": "turnout",
+      "electorate": 547,
+      "cast": 252,
+      "valid": 248,
+      "invalid": 4
+    },
+    {
+      "id": "CY97:votes",
+      "kind": "sum",
+      "parts": [
+        151,
+        97
+      ],
+      "total": 248
+    },
+    {
+      "id": "CY98:turnout",
+      "kind": "turnout",
+      "electorate": 1113,
+      "cast": 559,
+      "valid": 556,
+      "invalid": 3
+    },
+    {
+      "id": "CY98:votes",
+      "kind": "sum",
+      "parts": [
+        319,
+        237
+      ],
+      "total": 556
+    },
+    {
+      "id": "CY99:turnout",
+      "kind": "turnout",
+      "electorate": 833,
+      "cast": 448,
+      "valid": 442,
+      "invalid": 6
+    },
+    {
+      "id": "CY99:votes",
+      "kind": "sum",
+      "parts": [
+        275,
+        167
+      ],
+      "total": 442
+    },
+    {
+      "id": "CY100:turnout",
+      "kind": "turnout",
+      "electorate": 820,
+      "cast": 402,
+      "valid": 402,
+      "invalid": 0
+    },
+    {
+      "id": "CY100:votes",
+      "kind": "sum",
+      "parts": [
+        204,
+        198
+      ],
+      "total": 402
+    },
+    {
+      "id": "CY101:turnout",
+      "kind": "turnout",
+      "electorate": 525,
+      "cast": 252,
+      "valid": 250,
+      "invalid": 2
+    },
+    {
+      "id": "CY101:votes",
+      "kind": "sum",
+      "parts": [
+        153,
+        97
+      ],
+      "total": 250
+    },
+    {
+      "id": "CY102:turnout",
+      "kind": "turnout",
+      "electorate": 800,
+      "cast": 384,
+      "valid": 383,
+      "invalid": 1
+    },
+    {
+      "id": "CY102:votes",
+      "kind": "sum",
+      "parts": [
+        200,
+        183
+      ],
+      "total": 383
+    },
+    {
+      "id": "CY103:turnout",
+      "kind": "turnout",
+      "electorate": 543,
+      "cast": 270,
+      "valid": 266,
+      "invalid": 4
+    },
+    {
+      "id": "CY103:votes",
+      "kind": "sum",
+      "parts": [
+        157,
+        109
+      ],
+      "total": 266
+    },
+    {
+      "id": "CY104:turnout",
+      "kind": "turnout",
+      "electorate": 540,
+      "cast": 296,
+      "valid": 293,
+      "invalid": 3
+    },
+    {
+      "id": "CY104:votes",
+      "kind": "sum",
+      "parts": [
+        157,
+        136
+      ],
+      "total": 293
+    },
+    {
+      "id": "CY105:turnout",
+      "kind": "turnout",
+      "electorate": 422,
+      "cast": 195,
+      "valid": 195,
+      "invalid": 0
+    },
+    {
+      "id": "CY105:votes",
+      "kind": "sum",
+      "parts": [
+        107,
+        88
+      ],
+      "total": 195
+    },
+    {
+      "id": "CY106:turnout",
+      "kind": "turnout",
+      "electorate": 339,
+      "cast": 137,
+      "valid": 136,
+      "invalid": 1
+    },
+    {
+      "id": "CY106:votes",
+      "kind": "sum",
+      "parts": [
+        95,
+        41
+      ],
+      "total": 136
+    },
+    {
+      "id": "CY107:turnout",
+      "kind": "turnout",
+      "electorate": 611,
+      "cast": 256,
+      "valid": 251,
+      "invalid": 5
+    },
+    {
+      "id": "CY107:votes",
+      "kind": "sum",
+      "parts": [
+        148,
+        103
+      ],
+      "total": 251
+    },
+    {
+      "id": "CY108:turnout",
+      "kind": "turnout",
+      "electorate": 703,
+      "cast": 371,
+      "valid": 368,
+      "invalid": 3
+    },
+    {
+      "id": "CY108:votes",
+      "kind": "sum",
+      "parts": [
+        209,
+        159
+      ],
+      "total": 368
+    },
+    {
+      "id": "CY109:turnout",
+      "kind": "turnout",
+      "electorate": 595,
+      "cast": 320,
+      "valid": 319,
+      "invalid": 1
+    },
+    {
+      "id": "CY109:votes",
+      "kind": "sum",
+      "parts": [
+        198,
+        121
+      ],
+      "total": 319
+    },
+    {
+      "id": "CY110:turnout",
+      "kind": "turnout",
+      "electorate": 958,
+      "cast": 406,
+      "valid": 404,
+      "invalid": 2
+    },
+    {
+      "id": "CY110:votes",
+      "kind": "sum",
+      "parts": [
+        253,
+        151
+      ],
+      "total": 404
+    },
+    {
+      "id": "CY111:turnout",
+      "kind": "turnout",
+      "electorate": 1138,
+      "cast": 428,
+      "valid": 427,
+      "invalid": 1
+    },
+    {
+      "id": "CY111:votes",
+      "kind": "sum",
+      "parts": [
+        230,
+        197
+      ],
+      "total": 427
+    },
+    {
+      "id": "CY112:turnout",
+      "kind": "turnout",
+      "electorate": 1260,
+      "cast": 453,
+      "valid": 453,
+      "invalid": 0
+    },
+    {
+      "id": "CY112:votes",
+      "kind": "sum",
+      "parts": [
+        214,
+        239
+      ],
+      "total": 453
+    },
+    {
+      "id": "CY113:turnout",
+      "kind": "turnout",
+      "electorate": 1286,
+      "cast": 545,
+      "valid": 543,
+      "invalid": 2
+    },
+    {
+      "id": "CY113:votes",
+      "kind": "sum",
+      "parts": [
+        284,
+        259
+      ],
+      "total": 543
+    },
+    {
+      "id": "CY114:turnout",
+      "kind": "turnout",
+      "electorate": 1457,
+      "cast": 582,
+      "valid": 581,
+      "invalid": 1
+    },
+    {
+      "id": "CY114:votes",
+      "kind": "sum",
+      "parts": [
+        261,
+        320
+      ],
+      "total": 581
+    },
+    {
+      "id": "CY115:turnout",
+      "kind": "turnout",
+      "electorate": 879,
+      "cast": 418,
+      "valid": 415,
+      "invalid": 3
+    },
+    {
+      "id": "CY115:votes",
+      "kind": "sum",
+      "parts": [
+        221,
+        194
+      ],
+      "total": 415
+    },
+    {
+      "id": "CY116:turnout",
+      "kind": "turnout",
+      "electorate": 1319,
+      "cast": 543,
+      "valid": 543,
+      "invalid": 0
+    },
+    {
+      "id": "CY116:votes",
+      "kind": "sum",
+      "parts": [
+        254,
+        289
+      ],
+      "total": 543
+    },
+    {
+      "id": "CY117:turnout",
+      "kind": "turnout",
+      "electorate": 1295,
+      "cast": 493,
+      "valid": 492,
+      "invalid": 1
+    },
+    {
+      "id": "CY117:votes",
+      "kind": "sum",
+      "parts": [
+        248,
+        244
+      ],
+      "total": 492
+    },
+    {
+      "id": "CY118:turnout",
+      "kind": "turnout",
+      "electorate": 747,
+      "cast": 297,
+      "valid": 297,
+      "invalid": 0
+    },
+    {
+      "id": "CY118:votes",
+      "kind": "sum",
+      "parts": [
+        176,
+        121
+      ],
+      "total": 297
+    },
+    {
+      "id": "CY119:turnout",
+      "kind": "turnout",
+      "electorate": 859,
+      "cast": 352,
+      "valid": 352,
+      "invalid": 0
+    },
+    {
+      "id": "CY119:votes",
+      "kind": "sum",
+      "parts": [
+        174,
+        178
+      ],
+      "total": 352
+    },
+    {
+      "id": "CY120:turnout",
+      "kind": "turnout",
+      "electorate": 1061,
+      "cast": 482,
+      "valid": 477,
+      "invalid": 5
+    },
+    {
+      "id": "CY120:votes",
+      "kind": "sum",
+      "parts": [
+        233,
+        244
+      ],
+      "total": 477
+    },
+    {
+      "id": "CY121:turnout",
+      "kind": "turnout",
+      "electorate": 1086,
+      "cast": 376,
+      "valid": 375,
+      "invalid": 1
+    },
+    {
+      "id": "CY121:votes",
+      "kind": "sum",
+      "parts": [
+        165,
+        210
+      ],
+      "total": 375
+    },
+    {
+      "id": "CY122:turnout",
+      "kind": "turnout",
+      "electorate": 1291,
+      "cast": 525,
+      "valid": 523,
+      "invalid": 2
+    },
+    {
+      "id": "CY122:votes",
+      "kind": "sum",
+      "parts": [
+        255,
+        268
+      ],
+      "total": 523
+    },
+    {
+      "id": "CY123:turnout",
+      "kind": "turnout",
+      "electorate": 1336,
+      "cast": 580,
+      "valid": 578,
+      "invalid": 2
+    },
+    {
+      "id": "CY123:votes",
+      "kind": "sum",
+      "parts": [
+        359,
+        219
+      ],
+      "total": 578
+    },
+    {
+      "id": "CY124:turnout",
+      "kind": "turnout",
+      "electorate": 918,
+      "cast": 346,
+      "valid": 345,
+      "invalid": 1
+    },
+    {
+      "id": "CY124:votes",
+      "kind": "sum",
+      "parts": [
+        246,
+        99
+      ],
+      "total": 345
+    },
+    {
+      "id": "CY125:turnout",
+      "kind": "turnout",
+      "electorate": 885,
+      "cast": 351,
+      "valid": 347,
+      "invalid": 4
+    },
+    {
+      "id": "CY125:votes",
+      "kind": "sum",
+      "parts": [
+        215,
+        132
+      ],
+      "total": 347
+    },
+    {
+      "id": "CY126:turnout",
+      "kind": "turnout",
+      "electorate": 1274,
+      "cast": 533,
+      "valid": 529,
+      "invalid": 4
+    },
+    {
+      "id": "CY126:votes",
+      "kind": "sum",
+      "parts": [
+        328,
+        201
+      ],
+      "total": 529
+    },
+    {
+      "id": "CY127:turnout",
+      "kind": "turnout",
+      "electorate": 1002,
+      "cast": 394,
+      "valid": 390,
+      "invalid": 4
+    },
+    {
+      "id": "CY127:votes",
+      "kind": "sum",
+      "parts": [
+        204,
+        186
+      ],
+      "total": 390
+    },
+    {
+      "id": "CY128:turnout",
+      "kind": "turnout",
+      "electorate": 878,
+      "cast": 321,
+      "valid": 318,
+      "invalid": 3
+    },
+    {
+      "id": "CY128:votes",
+      "kind": "sum",
+      "parts": [
+        152,
+        166
+      ],
+      "total": 318
+    },
+    {
+      "id": "CY129:turnout",
+      "kind": "turnout",
+      "electorate": 881,
+      "cast": 393,
+      "valid": 392,
+      "invalid": 1
+    },
+    {
+      "id": "CY129:votes",
+      "kind": "sum",
+      "parts": [
+        214,
+        178
+      ],
+      "total": 392
+    },
+    {
+      "id": "CY130:turnout",
+      "kind": "turnout",
+      "electorate": 1171,
+      "cast": 518,
+      "valid": 515,
+      "invalid": 3
+    },
+    {
+      "id": "CY130:votes",
+      "kind": "sum",
+      "parts": [
+        258,
+        257
+      ],
+      "total": 515
+    },
+    {
+      "id": "CY131:turnout",
+      "kind": "turnout",
+      "electorate": 685,
+      "cast": 330,
+      "valid": 329,
+      "invalid": 1
+    },
+    {
+      "id": "CY131:votes",
+      "kind": "sum",
+      "parts": [
+        127,
+        202
+      ],
+      "total": 329
+    },
+    {
+      "id": "CY132:turnout",
+      "kind": "turnout",
+      "electorate": 1443,
+      "cast": 843,
+      "valid": 836,
+      "invalid": 7
+    },
+    {
+      "id": "CY132:votes",
+      "kind": "sum",
+      "parts": [
+        42,
+        794
+      ],
+      "total": 836
+    },
+    {
+      "id": "CY133:turnout",
+      "kind": "turnout",
+      "electorate": 765,
+      "cast": 508,
+      "valid": 502,
+      "invalid": 6
+    },
+    {
+      "id": "CY133:votes",
+      "kind": "sum",
+      "parts": [
+        13,
+        489
+      ],
+      "total": 502
+    },
+    {
+      "id": "CY134:turnout",
+      "kind": "turnout",
+      "electorate": 1055,
+      "cast": 558,
+      "valid": 555,
+      "invalid": 3
+    },
+    {
+      "id": "CY134:votes",
+      "kind": "sum",
+      "parts": [
+        139,
+        416
+      ],
+      "total": 555
+    },
+    {
+      "id": "CY135:turnout",
+      "kind": "turnout",
+      "electorate": 1029,
+      "cast": 498,
+      "valid": 497,
+      "invalid": 1
+    },
+    {
+      "id": "CY135:votes",
+      "kind": "sum",
+      "parts": [
+        178,
+        319
+      ],
+      "total": 497
+    },
+    {
+      "id": "CY136:turnout",
+      "kind": "turnout",
+      "electorate": 599,
+      "cast": 268,
+      "valid": 267,
+      "invalid": 1
+    },
+    {
+      "id": "CY136:votes",
+      "kind": "sum",
+      "parts": [
+        149,
+        118
+      ],
+      "total": 267
+    },
+    {
+      "id": "CY137:turnout",
+      "kind": "turnout",
+      "electorate": 640,
+      "cast": 296,
+      "valid": 296,
+      "invalid": 0
+    },
+    {
+      "id": "CY137:votes",
+      "kind": "sum",
+      "parts": [
+        182,
+        114
+      ],
+      "total": 296
+    },
+    {
+      "id": "CY138:turnout",
+      "kind": "turnout",
+      "electorate": 882,
+      "cast": 346,
+      "valid": 343,
+      "invalid": 3
+    },
+    {
+      "id": "CY138:votes",
+      "kind": "sum",
+      "parts": [
+        158,
+        185
+      ],
+      "total": 343
+    },
+    {
+      "id": "CY139:turnout",
+      "kind": "turnout",
+      "electorate": 1022,
+      "cast": 420,
+      "valid": 420,
+      "invalid": 0
+    },
+    {
+      "id": "CY139:votes",
+      "kind": "sum",
+      "parts": [
+        225,
+        195
+      ],
+      "total": 420
+    },
+    {
+      "id": "CY140:turnout",
+      "kind": "turnout",
+      "electorate": 1565,
+      "cast": 614,
+      "valid": 611,
+      "invalid": 3
+    },
+    {
+      "id": "CY140:votes",
+      "kind": "sum",
+      "parts": [
+        275,
+        336
+      ],
+      "total": 611
+    },
+    {
+      "id": "CY141:turnout",
+      "kind": "turnout",
+      "electorate": 1350,
+      "cast": 532,
+      "valid": 529,
+      "invalid": 3
+    },
+    {
+      "id": "CY141:votes",
+      "kind": "sum",
+      "parts": [
+        241,
+        288
+      ],
+      "total": 529
+    },
+    {
+      "id": "CY142:turnout",
+      "kind": "turnout",
+      "electorate": 1697,
+      "cast": 686,
+      "valid": 686,
+      "invalid": 0
+    },
+    {
+      "id": "CY142:votes",
+      "kind": "sum",
+      "parts": [
+        312,
+        374
+      ],
+      "total": 686
+    },
+    {
+      "id": "CY143:turnout",
+      "kind": "turnout",
+      "electorate": 1401,
+      "cast": 662,
+      "valid": 660,
+      "invalid": 2
+    },
+    {
+      "id": "CY143:votes",
+      "kind": "sum",
+      "parts": [
+        302,
+        358
+      ],
+      "total": 660
+    },
+    {
+      "id": "CY144:turnout",
+      "kind": "turnout",
+      "electorate": 1433,
+      "cast": 565,
+      "valid": 562,
+      "invalid": 3
+    },
+    {
+      "id": "CY144:votes",
+      "kind": "sum",
+      "parts": [
+        265,
+        297
+      ],
+      "total": 562
+    },
+    {
+      "id": "CY145:turnout",
+      "kind": "turnout",
+      "electorate": 1575,
+      "cast": 602,
+      "valid": 600,
+      "invalid": 2
+    },
+    {
+      "id": "CY145:votes",
+      "kind": "sum",
+      "parts": [
+        275,
+        325
+      ],
+      "total": 600
+    },
+    {
+      "id": "CY146:turnout",
+      "kind": "turnout",
+      "electorate": 1326,
+      "cast": 542,
+      "valid": 539,
+      "invalid": 3
+    },
+    {
+      "id": "CY146:votes",
+      "kind": "sum",
+      "parts": [
+        271,
+        268
+      ],
+      "total": 539
+    },
+    {
+      "id": "CY147:turnout",
+      "kind": "turnout",
+      "electorate": 1278,
+      "cast": 499,
+      "valid": 498,
+      "invalid": 1
+    },
+    {
+      "id": "CY147:votes",
+      "kind": "sum",
+      "parts": [
+        276,
+        222
+      ],
+      "total": 498
+    },
+    {
+      "id": "CY148:turnout",
+      "kind": "turnout",
+      "electorate": 923,
+      "cast": 326,
+      "valid": 326,
+      "invalid": 0
+    },
+    {
+      "id": "CY148:votes",
+      "kind": "sum",
+      "parts": [
+        137,
+        189
+      ],
+      "total": 326
+    },
+    {
+      "id": "CY149:turnout",
+      "kind": "turnout",
+      "electorate": 1379,
+      "cast": 525,
+      "valid": 524,
+      "invalid": 1
+    },
+    {
+      "id": "CY149:votes",
+      "kind": "sum",
+      "parts": [
+        232,
+        292
+      ],
+      "total": 524
+    },
+    {
+      "id": "CY150:turnout",
+      "kind": "turnout",
+      "electorate": 953,
+      "cast": 419,
+      "valid": 416,
+      "invalid": 3
+    },
+    {
+      "id": "CY150:votes",
+      "kind": "sum",
+      "parts": [
+        200,
+        216
+      ],
+      "total": 416
+    },
+    {
+      "id": "CY151:turnout",
+      "kind": "turnout",
+      "electorate": 1251,
+      "cast": 466,
+      "valid": 464,
+      "invalid": 2
+    },
+    {
+      "id": "CY151:votes",
+      "kind": "sum",
+      "parts": [
+        234,
+        230
+      ],
+      "total": 464
+    },
+    {
+      "id": "CY152:turnout",
+      "kind": "turnout",
+      "electorate": 1078,
+      "cast": 439,
+      "valid": 438,
+      "invalid": 1
+    },
+    {
+      "id": "CY152:votes",
+      "kind": "sum",
+      "parts": [
+        283,
+        155
+      ],
+      "total": 438
+    },
+    {
+      "id": "CY153:turnout",
+      "kind": "turnout",
+      "electorate": 1438,
+      "cast": 647,
+      "valid": 646,
+      "invalid": 1
+    },
+    {
+      "id": "CY153:votes",
+      "kind": "sum",
+      "parts": [
+        315,
+        331
+      ],
+      "total": 646
+    },
+    {
+      "id": "CY154:turnout",
+      "kind": "turnout",
+      "electorate": 922,
+      "cast": 335,
+      "valid": 334,
+      "invalid": 1
+    },
+    {
+      "id": "CY154:votes",
+      "kind": "sum",
+      "parts": [
+        146,
+        188
+      ],
+      "total": 334
+    },
+    {
+      "id": "CY155:turnout",
+      "kind": "turnout",
+      "electorate": 1296,
+      "cast": 489,
+      "valid": 488,
+      "invalid": 1
+    },
+    {
+      "id": "CY155:votes",
+      "kind": "sum",
+      "parts": [
+        215,
+        273
+      ],
+      "total": 488
+    },
+    {
+      "id": "CY156:turnout",
+      "kind": "turnout",
+      "electorate": 1667,
+      "cast": 654,
+      "valid": 652,
+      "invalid": 2
+    },
+    {
+      "id": "CY156:votes",
+      "kind": "sum",
+      "parts": [
+        288,
+        364
+      ],
+      "total": 652
+    },
+    {
+      "id": "CY157:turnout",
+      "kind": "turnout",
+      "electorate": 1467,
+      "cast": 587,
+      "valid": 585,
+      "invalid": 2
+    },
+    {
+      "id": "CY157:votes",
+      "kind": "sum",
+      "parts": [
+        261,
+        324
+      ],
+      "total": 585
+    },
+    {
+      "id": "CY158:turnout",
+      "kind": "turnout",
+      "electorate": 1071,
+      "cast": 466,
+      "valid": 464,
+      "invalid": 2
+    },
+    {
+      "id": "CY158:votes",
+      "kind": "sum",
+      "parts": [
+        242,
+        222
+      ],
+      "total": 464
+    },
+    {
+      "id": "CY159:turnout",
+      "kind": "turnout",
+      "electorate": 1105,
+      "cast": 486,
+      "valid": 485,
+      "invalid": 1
+    },
+    {
+      "id": "CY159:votes",
+      "kind": "sum",
+      "parts": [
+        238,
+        247
+      ],
+      "total": 485
+    },
+    {
+      "id": "CY160:turnout",
+      "kind": "turnout",
+      "electorate": 957,
+      "cast": 432,
+      "valid": 427,
+      "invalid": 5
+    },
+    {
+      "id": "CY160:votes",
+      "kind": "sum",
+      "parts": [
+        232,
+        195
+      ],
+      "total": 427
+    },
+    {
+      "id": "CY161:turnout",
+      "kind": "turnout",
+      "electorate": 1280,
+      "cast": 520,
+      "valid": 520,
+      "invalid": 0
+    },
+    {
+      "id": "CY161:votes",
+      "kind": "sum",
+      "parts": [
+        312,
+        208
+      ],
+      "total": 520
+    },
+    {
+      "id": "CY162:turnout",
+      "kind": "turnout",
+      "electorate": 989,
+      "cast": 396,
+      "valid": 393,
+      "invalid": 3
+    },
+    {
+      "id": "CY162:votes",
+      "kind": "sum",
+      "parts": [
+        232,
+        161
+      ],
+      "total": 393
+    },
+    {
+      "id": "CY163:turnout",
+      "kind": "turnout",
+      "electorate": 1066,
+      "cast": 472,
+      "valid": 470,
+      "invalid": 2
+    },
+    {
+      "id": "CY163:votes",
+      "kind": "sum",
+      "parts": [
+        285,
+        185
+      ],
+      "total": 470
+    },
+    {
+      "id": "CY164:turnout",
+      "kind": "turnout",
+      "electorate": 1127,
+      "cast": 446,
+      "valid": 440,
+      "invalid": 6
+    },
+    {
+      "id": "CY164:votes",
+      "kind": "sum",
+      "parts": [
+        253,
+        187
+      ],
+      "total": 440
+    },
+    {
+      "id": "CY165:turnout",
+      "kind": "turnout",
+      "electorate": 882,
+      "cast": 361,
+      "valid": 358,
+      "invalid": 3
+    },
+    {
+      "id": "CY165:votes",
+      "kind": "sum",
+      "parts": [
+        223,
+        135
+      ],
+      "total": 358
+    },
+    {
+      "id": "CY166:turnout",
+      "kind": "turnout",
+      "electorate": 459,
+      "cast": 227,
+      "valid": 224,
+      "invalid": 3
+    },
+    {
+      "id": "CY166:votes",
+      "kind": "sum",
+      "parts": [
+        119,
+        105
+      ],
+      "total": 224
+    },
+    {
+      "id": "CY167:turnout",
+      "kind": "turnout",
+      "electorate": 635,
+      "cast": 268,
+      "valid": 266,
+      "invalid": 2
+    },
+    {
+      "id": "CY167:votes",
+      "kind": "sum",
+      "parts": [
+        186,
+        80
+      ],
+      "total": 266
+    },
+    {
+      "id": "CY168:turnout",
+      "kind": "turnout",
+      "electorate": 767,
+      "cast": 309,
+      "valid": 307,
+      "invalid": 2
+    },
+    {
+      "id": "CY168:votes",
+      "kind": "sum",
+      "parts": [
+        197,
+        110
+      ],
+      "total": 307
+    },
+    {
+      "id": "CY169:turnout",
+      "kind": "turnout",
+      "electorate": 697,
+      "cast": 313,
+      "valid": 310,
+      "invalid": 3
+    },
+    {
+      "id": "CY169:votes",
+      "kind": "sum",
+      "parts": [
+        161,
+        149
+      ],
+      "total": 310
+    },
+    {
+      "id": "CY170:turnout",
+      "kind": "turnout",
+      "electorate": 1350,
+      "cast": 532,
+      "valid": 532,
+      "invalid": 0
+    },
+    {
+      "id": "CY170:votes",
+      "kind": "sum",
+      "parts": [
+        303,
+        229
+      ],
+      "total": 532
+    },
+    {
+      "id": "CY171:turnout",
+      "kind": "turnout",
+      "electorate": 932,
+      "cast": 369,
+      "valid": 369,
+      "invalid": 0
+    },
+    {
+      "id": "CY171:votes",
+      "kind": "sum",
+      "parts": [
+        230,
+        139
+      ],
+      "total": 369
+    },
+    {
+      "id": "CY172:turnout",
+      "kind": "turnout",
+      "electorate": 928,
+      "cast": 378,
+      "valid": 377,
+      "invalid": 1
+    },
+    {
+      "id": "CY172:votes",
+      "kind": "sum",
+      "parts": [
+        187,
+        190
+      ],
+      "total": 377
+    },
+    {
+      "id": "CY173:turnout",
+      "kind": "turnout",
+      "electorate": 1076,
+      "cast": 434,
+      "valid": 432,
+      "invalid": 2
+    },
+    {
+      "id": "CY173:votes",
+      "kind": "sum",
+      "parts": [
+        213,
+        219
+      ],
+      "total": 432
+    },
+    {
+      "id": "CY174:turnout",
+      "kind": "turnout",
+      "electorate": 1114,
+      "cast": 423,
+      "valid": 423,
+      "invalid": 0
+    },
+    {
+      "id": "CY174:votes",
+      "kind": "sum",
+      "parts": [
+        190,
+        233
+      ],
+      "total": 423
+    },
+    {
+      "id": "CY175:turnout",
+      "kind": "turnout",
+      "electorate": 868,
+      "cast": 368,
+      "valid": 366,
+      "invalid": 2
+    },
+    {
+      "id": "CY175:votes",
+      "kind": "sum",
+      "parts": [
+        259,
+        107
+      ],
+      "total": 366
+    },
+    {
+      "id": "CY176:turnout",
+      "kind": "turnout",
+      "electorate": 1004,
+      "cast": 417,
+      "valid": 414,
+      "invalid": 3
+    },
+    {
+      "id": "CY176:votes",
+      "kind": "sum",
+      "parts": [
+        222,
+        192
+      ],
+      "total": 414
+    },
+    {
+      "id": "CY177:turnout",
+      "kind": "turnout",
+      "electorate": 1422,
+      "cast": 582,
+      "valid": 581,
+      "invalid": 1
+    },
+    {
+      "id": "CY177:votes",
+      "kind": "sum",
+      "parts": [
+        368,
+        213
+      ],
+      "total": 581
+    },
+    {
+      "id": "CY178:turnout",
+      "kind": "turnout",
+      "electorate": 1412,
+      "cast": 657,
+      "valid": 654,
+      "invalid": 3
+    },
+    {
+      "id": "CY178:votes",
+      "kind": "sum",
+      "parts": [
+        408,
+        246
+      ],
+      "total": 654
+    },
+    {
+      "id": "CY179:turnout",
+      "kind": "turnout",
+      "electorate": 1607,
+      "cast": 617,
+      "valid": 615,
+      "invalid": 2
+    },
+    {
+      "id": "CY179:votes",
+      "kind": "sum",
+      "parts": [
+        287,
+        328
+      ],
+      "total": 615
+    },
+    {
+      "id": "CY180:turnout",
+      "kind": "turnout",
+      "electorate": 1546,
+      "cast": 601,
+      "valid": 600,
+      "invalid": 1
+    },
+    {
+      "id": "CY180:votes",
+      "kind": "sum",
+      "parts": [
+        270,
+        330
+      ],
+      "total": 600
+    },
+    {
+      "id": "CY181:turnout",
+      "kind": "turnout",
+      "electorate": 1472,
+      "cast": 512,
+      "valid": 509,
+      "invalid": 3
+    },
+    {
+      "id": "CY181:votes",
+      "kind": "sum",
+      "parts": [
+        214,
+        295
+      ],
+      "total": 509
+    },
+    {
+      "id": "CY182:turnout",
+      "kind": "turnout",
+      "electorate": 1570,
+      "cast": 561,
+      "valid": 557,
+      "invalid": 4
+    },
+    {
+      "id": "CY182:votes",
+      "kind": "sum",
+      "parts": [
+        287,
+        270
+      ],
+      "total": 557
+    },
+    {
+      "id": "CY183:turnout",
+      "kind": "turnout",
+      "electorate": 1138,
+      "cast": 488,
+      "valid": 488,
+      "invalid": 0
+    },
+    {
+      "id": "CY183:votes",
+      "kind": "sum",
+      "parts": [
+        271,
+        217
+      ],
+      "total": 488
+    },
+    {
+      "id": "CY184:turnout",
+      "kind": "turnout",
+      "electorate": 1166,
+      "cast": 460,
+      "valid": 452,
+      "invalid": 8
+    },
+    {
+      "id": "CY184:votes",
+      "kind": "sum",
+      "parts": [
+        265,
+        187
+      ],
+      "total": 452
+    },
+    {
+      "id": "CY185:turnout",
+      "kind": "turnout",
+      "electorate": 1172,
+      "cast": 482,
+      "valid": 482,
+      "invalid": 0
+    },
+    {
+      "id": "CY185:votes",
+      "kind": "sum",
+      "parts": [
+        330,
+        152
+      ],
+      "total": 482
+    },
+    {
+      "id": "CY186:turnout",
+      "kind": "turnout",
+      "electorate": 1240,
+      "cast": 494,
+      "valid": 494,
+      "invalid": 0
+    },
+    {
+      "id": "CY186:votes",
+      "kind": "sum",
+      "parts": [
+        261,
+        233
+      ],
+      "total": 494
+    },
+    {
+      "id": "CY187:turnout",
+      "kind": "turnout",
+      "electorate": 1173,
+      "cast": 446,
+      "valid": 444,
+      "invalid": 2
+    },
+    {
+      "id": "CY187:votes",
+      "kind": "sum",
+      "parts": [
+        221,
+        223
+      ],
+      "total": 444
+    },
+    {
+      "id": "CY188:turnout",
+      "kind": "turnout",
+      "electorate": 1274,
+      "cast": 459,
+      "valid": 456,
+      "invalid": 3
+    },
+    {
+      "id": "CY188:votes",
+      "kind": "sum",
+      "parts": [
+        254,
+        202
+      ],
+      "total": 456
+    },
+    {
+      "id": "CY189:turnout",
+      "kind": "turnout",
+      "electorate": 898,
+      "cast": 378,
+      "valid": 377,
+      "invalid": 1
+    },
+    {
+      "id": "CY189:votes",
+      "kind": "sum",
+      "parts": [
+        218,
+        159
+      ],
+      "total": 377
+    }
+  ],
+  "candidates": [],
+  "remaining": [
+    "正式结构验收、非中选会独立印证、里别代码、历史边界仍待",
+    "寿丰仅附录，不进入本轮候选写入；第21所56/54未有正式勘误"
+  ]
+}
