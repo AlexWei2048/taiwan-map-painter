@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 2,
+  "batchId": "pr286-taiping-election-day-name",
+  "baseSha": "61dc1f3e4bb5caa523e8278b7bed767b969c5b37",
+  "owner": "eggroll",
+  "tasks": [
+    {
+      "queue": "regular",
+      "taskId": "2d0046c4b389e798742dfd40",
+      "scope": "1996-03-23 原台中县第四区太平乡当届显示名，不触及统计及边界",
+      "state": "researching"
+    }
+  ],
+  "files": [
+    {
+      "path": "evidence.json",
+      "role": "evidence",
+      "sha256": "9f8d361adf41e5b413ab015f5528695bd58c426d7c5ec09ca446a135639ff61b"
+    },
+    {
+      "path": "city-scope.csv",
+      "role": "structured",
+      "sha256": "bf3fc834afc9adcf0302a00d489f5b86c684f108617abf4ccb79f70f31dcc2ef"
+    },
+    {
+      "path": "roster.csv",
+      "role": "structured",
+      "sha256": "13335c5ea5fb70dbc57f83f739540b657616ef888c97dfbdbc15fa800a8bff42"
+    },
+    {
+      "path": "verify.py",
+      "role": "replay",
+      "sha256": "682c16dd63c904a2bfec79cff960786719f27a12483902ffda32e2a101f91e73"
+    },
+    {
+      "path": "moi-page-5.pdf",
+      "role": "raw",
+      "sha256": "1ae42bb9f27b3de64b42db6bb5ab0e40926145f545614cc9d8d1b1bbaabdfee8"
+    },
+    {
+      "path": "taiping-display-candidate.json",
+      "role": "candidate",
+      "sha256": "f9eebb002697b001b5ba0279484d4d1ccb072b8ae3755457ad84d9f84c2cc124"
+    },
+    {
+      "path": "taiping-reconciliation.json",
+      "role": "reconciliation",
+      "sha256": "91ca0093275ebb0a95e2ec8940e30d97f9ac2c5d9deaca6fd4793915127fb21f"
+    },
+    {
+      "path": "replay-taiping.py",
+      "role": "replay",
+      "sha256": "0cb4019cc9f4ad95bd70ae5f3bc26eb0d700d377488e1bdf0ca82aaede5c9168"
+    },
+    {
+      "path": "taiping-remaining.md",
+      "role": "remaining",
+      "sha256": "5ad9d2118a388928822e4f9aa9ff00551da0a6228edafa4950c41f8b6b7e0d86"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "moi-history",
+      "url": "https://ws.moi.gov.tw/Download.ashx?icon=.pdf&n=MjAxMDExMTIxODk1OTk4MDkwMeOAjOiHuuS4ree4o%2B%2B8iOW4gu%2B8ieWQiOS9teaUueWItuioiOeVq%2BOAjeaguOWumuacrC5wZGY%3D&u=LzAwMS9VcGxvYWQvT2xkRmlsZS9zaXRlX25vZGVfZmlsZS80NDMwLzIwMTAxMTEyMTg5NTk5ODA5MDHjgIzoh7rkuK3nuKPvvIjluILvvInlkIjkvbXmlLnliLboqIjnlavjgI3moLjlrprmnKwucGRm",
+      "locator": "核定计划物理/印刷第5页，沿革段；回溯资料，非1996改制公告；随包为物理第5页单页直提，完整原件哈希见候选JSON",
+      "rawPath": "moi-page-5.pdf",
+      "primary": {
+        "cec": "unchecked",
+        "nccu": "unchecked",
+        "taiwanvotes": "unchecked"
+      }
+    }
+  ],
+  "checks": [
+    {
+      "id": "03|006|04|019|0000:turnout",
+      "kind": "turnout",
+      "electorate": 42816,
+      "cast": 34825,
+      "valid": 33921,
+      "invalid": 904
+    },
+    {
+      "id": "03|006|04|019|0000:votes",
+      "kind": "sum",
+      "parts": [
+        4224,
+        4643,
+        2220,
+        15434,
+        3410,
+        3805,
+        185
+      ],
+      "total": 33921
+    },
+    {
+      "id": "03|006|04|020|0000:turnout",
+      "kind": "turnout",
+      "electorate": 92262,
+      "cast": 70786,
+      "valid": 68017,
+      "invalid": 2769
+    },
+    {
+      "id": "03|006|04|020|0000:votes",
+      "kind": "sum",
+      "parts": [
+        8702,
+        2349,
+        13967,
+        13878,
+        13706,
+        14889,
+        526
+      ],
+      "total": 68017
+    },
+    {
+      "id": "03|006|04|021|0000:turnout",
+      "kind": "turnout",
+      "electorate": 95671,
+      "cast": 74575,
+      "valid": 71670,
+      "invalid": 2905
+    },
+    {
+      "id": "03|006|04|021|0000:votes",
+      "kind": "sum",
+      "parts": [
+        12212,
+        3259,
+        16107,
+        15083,
+        10172,
+        12738,
+        2099
+      ],
+      "total": 71670
+    },
+    {
+      "id": "03|006|04:turnout",
+      "kind": "turnout",
+      "electorate": 230749,
+      "cast": 180186,
+      "valid": 173608,
+      "invalid": 6578
+    },
+    {
+      "id": "03|006|04:votes",
+      "kind": "sum",
+      "parts": [
+        25138,
+        10251,
+        32294,
+        44395,
+        27288,
+        31432,
+        2810
+      ],
+      "total": 173608
+    },
+    {
+      "id": "district-rollup:registered_voters",
+      "kind": "sum",
+      "parts": [
+        42816,
+        92262,
+        95671
+      ],
+      "total": 230749
+    },
+    {
+      "id": "district-rollup:ballots_cast",
+      "kind": "sum",
+      "parts": [
+        34825,
+        70786,
+        74575
+      ],
+      "total": 180186
+    },
+    {
+      "id": "district-rollup:valid_votes",
+      "kind": "sum",
+      "parts": [
+        33921,
+        68017,
+        71670
+      ],
+      "total": 173608
+    },
+    {
+      "id": "district-rollup:invalid_votes",
+      "kind": "sum",
+      "parts": [
+        904,
+        2769,
+        2905
+      ],
+      "total": 6578
+    }
+  ],
+  "candidates": [],
+  "remaining": [
+    "需主 Chat 专用适配器与地图/筛选复核；不改原值",
+    "既有7件原件按外链和真实哈希管理；不标 ready",
+    "精确历史边界及1996原改制公告未取得"
+  ]
+}
