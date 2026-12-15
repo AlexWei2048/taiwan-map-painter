@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "base": "b6f85a200602748bc543e336b237ea15d20b8684",
+  "candidateBeforeTestPortability": "f152dea3d7a8acab65fc61eb9bac38caac4c62d4",
+  "sourceReplay": {
+    "run": 49540383091,
+    "job": 152527689923,
+    "tests": 12,
+    "pass": 12,
+    "fail": 0,
+    "delta": 43,
+    "unmodified": 425,
+    "rawSha256Verified": true,
+    "heldVariants": 2,
+    "independentCurrentSourceUrlRead": "failed; reused existing archived original and previous official reviews"
+  },
+  "oldFullHistoryTest": "actual fixed previous loader compared with new loader on same current data",
+  "newTest": "shallow-checkout safe comparison against identical pre-overlay pipeline",
+  "research": {
+    "169": "a5f0bbb390ef97c30927ecd7babe0f8db8e47aed",
+    "170": "ee2b4bef683662308167a1b47c11c11053070f6a"
+  },
+  "formalGain": 0,
+  "onlineGain": 0,
+  "remaining": "Full release acceptance and actual online verification; held variant originals; other primary sources unchecked"
+}
