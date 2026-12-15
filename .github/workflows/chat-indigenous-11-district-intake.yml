@@ -1,0 +1,56 @@
+name: Build reviewed indigenous station intake candidate
+on:
+  push:
+    branches: [chat/20261215-indigenous-11-district-intake]
+    paths: ['.github/workflows/chat-indigenous-11-district-intake.yml']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/download-artifact@v4
+        with:
+          name: indigenous-11-district-independent-candidates
+          run-id: 49582010278
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: /tmp/candidates
+      - name: Preserve independently reviewed candidates and build formal-format shards
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse origin/main)" = 'a1045b2e2fdfc67e080d4f26afc8848acc300b04'
+          mkdir -p sources/history-expansion/research/2026-indigenous-11-district-intake
+          python - <<'PY'
+          import gzip,hashlib,pathlib
+          out=pathlib.Path('sources/history-expansion/research/2026-indigenous-11-district-intake')
+          expected={'four':'5a3720ea2102ad9170b980f011dbd6ae621c6e935b09bd38a11382c4539622d9','yunlin':'72ce3545995b817439748cb7d74d30847def6052b4e87024a272589e3b8f4b56','d13':'7cff05878bc949534a5ad5dd434ca1a468059323ae1d51f429d2ca22dc706485'}
+          for n,h in expected.items():
+              raw=(pathlib.Path('/tmp/candidates')/(n+'.json')).read_bytes()
+              assert hashlib.sha256(raw).hexdigest()==h
+              (out/(n+'.json.gz')).write_bytes(gzip.compress(raw,mtime=0))
+          PY
+          node scripts/indigenous-station-intake.cjs --build
+          node scripts/audit_village_elections.cjs
+          node --check history-coverage.js
+          node --test tests/village-election-core.test.cjs tests/village-evaluation.test.cjs
+      - name: Retain candidate on isolated branch only
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF_NAME" = 'chat/20261215-indigenous-11-district-intake'
+          test "$(git ls-remote origin "refs/heads/$GITHUB_REF_NAME" | cut -f1)" = "$(git rev-parse HEAD)"
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = 'a1045b2e2fdfc67e080d4f26afc8848acc300b04'
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -f assets/village-precincts/2026-council-indigenous-11-district-intake.json assets/village-precincts/2026-council-{plains,mountain}-[0-9]*.json sources/history-expansion/research/2026-indigenous-11-district-intake/*.gz reports/village-completeness.json reports/village-completeness.md reports/village-evaluation.json reports/village-backfill-queue.json reports/village-by-election-queue.json
+          git diff --cached --check
+          git commit -m 'Build independently replayed indigenous station intake candidate and village audit'
+          git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"
