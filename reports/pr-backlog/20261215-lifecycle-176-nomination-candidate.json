@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "baseMain": "be4315cd4097d9183b57b0d6af0ab0f1e3f6a853",
+  "pr": 176,
+  "head": "62f75db416c1af5d9c95cb56f47ae2fa4d73cbbf",
+  "taskId": "d50a66b86e867d00fff10e36",
+  "claimComment": 7733129660,
+  "candidateOnly": true,
+  "evidence": {
+    "url": "https://web.cec.gov.tw/api/file/e7294a1a-04a0-470c-87db-435138d9abae.pdf",
+    "locator": "县选委会汇编第贰张／物理1页，下半部商业团体第5列；姓名与党籍两格右读。",
+    "printedRecommendation": "中國青年黨推薦",
+    "originalSha256ReportedByResearch": "e423414c65e2e8ab183d10829da7ad071d83bfc3fd41bfbd8f8b1eb2528136a2",
+    "mainChatMethod": "independent official PDF screenshot visual reading, physical page 1; byte hash not independently recomputed in this turn",
+    "sourceReview": {
+      "cec": "record",
+      "nccu": "unchecked",
+      "taiwanvotes": "unchecked"
+    }
+  },
+  "change": {
+    "key": "商業團體:5",
+    "before": {
+      "name": "鄭聰課",
+      "gender": "男",
+      "nomination": null,
+      "incumbent": null
+    },
+    "after": {
+      "name": "鄭聰課",
+      "gender": "男",
+      "nomination": "中國青年黨",
+      "incumbent": null
+    },
+    "number": 5,
+    "votes": 300,
+    "party_as_listed": "中國青年黨"
+  },
+  "unchanged": {
+    "priorMatchedNameGender": 71,
+    "priorExplicitRecommendations": 24
+  },
+  "gain": {
+    "candidateRecommendationFields": 1,
+    "formal": 0,
+    "online": 0
+  }
+}

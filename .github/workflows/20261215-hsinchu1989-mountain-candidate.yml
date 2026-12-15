@@ -14,4 +14,4 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: node --test tests/history-legislative-1989-mountain-city.test.cjs tests/history-legislative-1989-local-returns.test.cjs tests/history-legislative-1989-source.test.cjs tests/history-early-legislative-map.test.cjs
+      - run: node --test tests/history-legislative-1989-mountain-city.test.cjs tests/history-legislative-1989-local-returns.test.cjs tests/history-legislative-1989-source.test.cjs tests/history-early-legislative-map.test.cjs tests/legislative1989-registration-acceptance.test.cjs tests/history-legislative-1989-yilan.test.cjs
