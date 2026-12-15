@@ -1,0 +1,23 @@
+name: Region archive county families isolated check
+on:
+  push:
+    branches: ['chat/20261215-region-archive-county-families']
+permissions:
+  contents: read
+jobs:
+  region:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test tests/history-discovery.test.cjs
+      - run: npm install --no-save --no-package-lock playwright@1.56.1
+      - run: npx playwright install --with-deps chromium
+      - name: Run only affected archive browser cases
+        run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 > /tmp/region-test-server.log 2>&1 &
+          for i in $(seq 1 30); do curl -fs http://127.0.0.1:8765/ >/dev/null && break; sleep 1; done
+          node --test --test-name-pattern '^(Historical search opens an exact year and region|Region archive keeps 22 county families)' tests/browser-smoke.mjs
