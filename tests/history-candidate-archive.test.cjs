@@ -18,7 +18,7 @@ test('1991 inventory chooses one archive per district and preserves unknowns',as
  const r=await A.load1991(async p=>({ok:true,json:async()=>JSON.parse(await fs.readFile(path.join(__dirname,'..',p),'utf8'))}));
  assert.equal(r.length,468);assert.equal(r.filter(x=>x.ballot==='regional').length,459);assert.equal(r.filter(x=>x.ballot!=='regional').length,9);
  assert.equal(r.filter(x=>x.sourceStatus.startsWith('当届选委会原件')).length,100);
- assert(r.filter(x=>x.sourceStatus.startsWith('二手票表')).every(x=>x.elected===null&&x.incumbent===null));
+ assert(r.filter(x=>x.sourceStatus.startsWith('二手票表')).every(x=>x.incumbent===null&&(x.initialElectedEvidence?typeof x.elected==='boolean':x.elected===null)));
  assert.equal(r.filter(x=>x.bulletinSource).length,306);assert.equal(r.filter(x=>x.bulletinNameVariant).length,5);assert.equal(r.filter(x=>x.bulletinSource&&!x.bulletinNameVariant&&x.gender!==null).length,301);assert.equal(r.filter(x=>x.registrationRecommendationVerified).length,265);
  assert(r.filter(x=>x.bulletinNameVariant).every(x=>x.gender===null));const conflict=r.find(x=>x.name==='許家琛');assert.equal(conflict.party,'無黨籍');assert.equal(conflict.bulletinRecommendation,'中國國民黨');assert.equal(conflict.registrationRecommendationVerified,false);
  const cancelled=r.filter(x=>x.sourceStatus.includes('撤销登记'));assert.equal(cancelled.length,1);assert.equal(cancelled[0].votes,null);assert.equal(cancelled[0].elected,null);
@@ -59,4 +59,39 @@ test('Candidate archive dates cover missing single-day snapshots, historical ros
  assert.equal(A.candidateDateLabel({year:1994,date:null}),'1994 · 投票日期待核');
  assert.equal(A.validPollingDate('2022-02-30'),null);
  assert.equal(A.validPollingDate('2022'),null);
+});
+
+test('1991 initial winner overlay is limited to 43 evidence-matched records and preserves every other field',async()=>{
+ const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),cp=require('node:child_process'),Module=require('node:module');
+ const root=path.resolve(__dirname,'..'),read=p=>JSON.parse(fs.readFileSync(path.join(root,p),'utf8'));
+ const proof=read('sources/history-expansion/national-assembly-1991-initial-winner-runtime-review.json'),raw=fs.readFileSync(path.join(root,proof.rawPath));
+ assert.equal(crypto.createHash('sha256').update(raw).digest('hex'),proof.sha256);
+ assert.equal(proof.entries.length,43);assert.equal(proof.entries.filter(x=>x.elected===true).length,42);
+ const fetcher=async p=>({ok:true,json:async()=>read(p)});
+ // Load pre-fix implementation on identical current inputs to test regression without weakening old guarantees.
+ const filename=path.join(root,'history-candidate-archive.js'),previous=new Module(filename,module);
+ previous.filename=filename;previous.paths=module.paths;previous._compile(cp.execFileSync('git',['show',proof.base+':history-candidate-archive.js'],{cwd:root,encoding:'utf8'}),filename);
+ const old=await previous.exports.load1991(fetcher),next=await A.load1991(fetcher);
+ assert.equal(old.length,468);assert.equal(next.length,old.length);
+ const key=r=>[r.county,r.district,r.number,r.name,r.votes,r.sourcePath].join('|');
+ const entries=new Map(proof.entries.map(x=>[[x.county,'第'+x.district+'选区',x.number,x.name,x.votes,x.sourcePath].join('|'),x]));
+ assert.equal(entries.size,43);let changed=0;
+ for(const [i,r] of old.entries()){
+  const n=next[i],x=entries.get(key(r));
+  if(!x){assert.deepEqual(n,r);continue}
+  const source=read(x.sourcePath),group=source.districts.filter(d=>d.county===x.county&&d.number===x.district);
+  assert.equal(group.length,1);assert.equal(group[0].candidates.filter(p=>p.number===x.number&&p.name===x.name&&p.votes===x.votes&&p.elected===x.elected).length,1);
+  const archive=read(x.proofPath);assert.equal(archive.source.sha256,proof.sha256);
+  const match=archive.records.filter(p=>p.county===x.county&&p.district===x.district&&p.referenceBallotNumber===x.number&&(p.candidateName??p.referenceName)===x.name&&p.votes===x.votes&&p.elected===true);
+  assert.equal(match.length,Number(x.elected));if(x.elected)assert.equal(match[0].printedPage,x.printedPage);
+  else{assert.equal(group[0].candidates.find(p=>p.number===x.number).electedVerification,'official-initial-announcement');assert.deepEqual(archive.records.filter(p=>p.county==='臺中縣'&&p.district===3).map(p=>p.referenceBallotNumber).sort((a,b)=>a-b),[1,2,3,5]);}
+  assert.equal(r.elected,null);assert.equal(r.reportedElected,x.elected);
+  assert.deepEqual(n,{...r,elected:x.elected,initialElectedEvidence:x.proofPath,initialElectedNotice:proof.noticeNumber,sourceStatus:r.sourceStatus.replace('正式当选及推荐待核','首次当选公告逐人核验；正式推荐仍待核')});
+  changed++;
+ }
+ assert.equal(changed,43);
+ for(const h of proof.held){const match=next.filter(x=>x.county===h.county&&x.district==='第'+h.district+'选区'&&x.number===h.number&&x.name===h.name&&x.votes===h.votes);assert.equal(match.length,1);assert.equal(match[0].elected,null);}
+ const bad=structuredClone(proof);bad.entries[0].votes++;
+ await assert.rejects(A.load1991(async p=>({ok:true,json:async()=>p==='sources/history-expansion/national-assembly-1991-initial-winner-runtime-review.json'?bad:read(p)})),/核验不符/);
+ console.log('Exact runtime delta: 43 elected fields (42 true, 1 false); 425 other records unchanged; raw SHA-256 verified; held variants unchanged');
 });
