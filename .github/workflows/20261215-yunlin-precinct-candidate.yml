@@ -1,0 +1,36 @@
+name: Independently replay 2026 Yunlin regional precinct originals
+on:
+  push:
+    branches: ['chat/20261215-yunlin-precinct-replay']
+permissions:
+  contents: read
+jobs:
+  original-replay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Download independent county election original
+        run: |
+          set -euo pipefail
+          command -v pdftotext || (sudo apt-get update && sudo apt-get install -y poppler-utils)
+          mkdir -p /tmp/yunlin-precinct-candidate
+          curl -fL --retry 2 --max-time 180 'https://web.cec.gov.tw/api/file/38395c23-7329-43d1-a4ea-2d9740370e8d.pdf' -o /tmp/yunlin.pdf
+          echo '2c8424c927872bcdcd7148b99321f9e6c46781652575c2a03ae254ed74c56a2f  /tmp/yunlin.pdf' | sha256sum -c -
+      - name: Independently replay pinned originals and compare published village controls
+        run: |
+          set -euo pipefail
+          python .candidate-yunlin-mayor.py /tmp/yunlin.pdf "$PWD" > /tmp/yunlin-precinct-candidate/mayor.json
+          python .candidate-yunlin-contests.py township /tmp/yunlin.pdf "$PWD" > /tmp/yunlin-precinct-candidate/township.json
+          python .candidate-yunlin-contests.py council /tmp/yunlin.pdf "$PWD" > /tmp/yunlin-precinct-candidate/council.json
+          cd /tmp/yunlin-precinct-candidate
+          printf '%s\n' '1138f057d0002a9812e04b4f2bdd7e9516c4cd2a5805a57af5273419a283aaf0  mayor.json' '7e0e2c787fa3e52f9b8ab3b3c151238d221f7aa85752c1178af96c67ce94c61a  township.json' '28dfa1b0ea1da86d9580ebfe7b910adab5dfcd7eb23e6f4baa5d271ee32034a8  council.json' | sha256sum -c -
+      - name: Independently validate all station keys, candidate identities and county contest controls
+        run: python .candidate-yunlin-control.py /tmp/yunlin-precinct-candidate
+      - uses: actions/upload-artifact@v4
+        with:
+          name: yunlin-2026-regional-precinct-candidates
+          path: /tmp/yunlin-precinct-candidate/
+          if-no-files-found: error
