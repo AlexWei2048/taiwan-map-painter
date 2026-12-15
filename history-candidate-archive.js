@@ -134,13 +134,29 @@ function annotateAssembly1991(rows,proofs){
  }
  return result;
 }
+// Exact, individually adjudicated initial-election fields; never promote a secondary archive as a whole.
+const initialWinnerReview1991='sources/history-expansion/national-assembly-1991-initial-winner-runtime-review.json';
+function annotateAssembly1991InitialWinners(rows,proof){
+ if(proof?.schemaVersion!==1||proof.office!=='national-assembly'||proof.date!=='1991-12-21'||proof.ballot!=='regional'||proof.noticeDate!=='1991-12-28'||proof.noticeNumber!=='八十中選一字第三八一五七號'||proof.entries?.length!==43)throw Error('1991首次当选核验范围错误');
+ const result=rows.map(r=>({...r})),seen=new Set(),counts={};
+ for(const x of proof.entries){
+  const city=['臺北市','高雄市'].includes(x.county),central=x.county==='臺中縣'&&x.district===3;
+  if(!(city&&x.elected===true&&x.sourcePath==='sources/history-expansion/national-assembly-1991-taipei-kaohsiung-cities-secondary-staging.json'&&x.proofPath==='sources/history-expansion/national-assembly-1991-city-winner-review.json'||central&&[3,4].includes(x.number)&&x.elected===(x.number===3)&&x.sourcePath==='sources/history-expansion/national-assembly-1991-taoyuan-taichung-changhua-secondary-staging.json'&&x.proofPath==='sources/history-expansion/national-assembly-1991-central-winner-review.json')||!Number.isSafeInteger(x.votes))throw Error('1991首次当选核验键错误');
+  const hits=result.filter(r=>r.ballot==='regional'&&r.county===x.county&&r.district==='第'+x.district+'选区'&&r.number===x.number&&r.name===x.name&&r.votes===x.votes&&r.sourcePath===x.sourcePath);
+  if(hits.length!==1||seen.has(hits[0])||hits[0].elected!==null||hits[0].reportedElected!==x.elected||!hits[0].sourceStatus.startsWith('二手票表'))throw Error('1991首次当选核验不符：'+x.name);
+  const r=hits[0];seen.add(r);counts[x.county]=(counts[x.county]||0)+1;r.elected=x.elected;r.initialElectedEvidence=x.proofPath;r.initialElectedNotice=proof.noticeNumber;r.sourceStatus=r.sourceStatus.replace('正式当选及推荐待核','首次当选公告逐人核验；正式推荐仍待核');
+ }
+ if(counts['臺北市']!==27||counts['高雄市']!==14||counts['臺中縣']!==2)throw Error('1991首次当选核验计数错误');
+ return result;
+}
 async function load1991(fetcher=root.fetch){
  const read=async path=>{const res=await fetcher(path,{cache:'no-cache'});if(!res.ok)throw Error('1991代表档案读取失败：'+path);return res.json()};
  const inventory=await read(inventory1991);
  const paths=[...new Set([...(inventory.districts||[]).map(d=>d.sourceFile),minority1991])];
  if(paths.some(p=>typeof p!=='string'||!/^sources\/history-expansion\/national-assembly-[a-z0-9-]+\.json$/.test(p)))throw Error('1991代表来源路径错误');
  const files=Object.fromEntries(await Promise.all(paths.map(async p=>[p,await read(p)])));
- return annotateAssembly1991(assemble1991(inventory,files),await Promise.all(bulletins1991.map(read)));
+ const rows=annotateAssembly1991(assemble1991(inventory,files),await Promise.all(bulletins1991.map(read)));
+ return annotateAssembly1991InitialWinners(rows,await read(initialWinnerReview1991));
 }
 function years(office,published2026=false){const base=catalog.mapYears(office,published2026);return office==='council'?[1989,1990,...base]:office==='township'?[1990,...base]:office==='national-assembly'?[1991,...base]:office==='mayor'||Object.hasOwn(stagePaths,office+'|1989')?[1989,...base]:base}
 async function snapshot(office,year){

@@ -5595,3 +5595,33 @@ test('Observation candidate result opens in place and maps return to the preserv
  await page.locator('#returnCandidateHistory').click();await by.waitFor({timeout:90000});
  assert.equal(await q.inputValue(),'林静仪');assert.equal(await office.inputValue(),'legislative');
 });
+
+test('Region archive keeps 22 county families and separate historical jurisdictions in the live UI',async t=>{
+ const page=await pageFor(t,{width:1440,height:950});
+ await page.locator('#categoryAnalysis').click();
+ await page.locator('#observationRegionOpen').click();
+ const county=page.locator('#regionArchiveCounty');
+ await page.waitForFunction(()=>document.querySelectorAll('#regionArchiveCounty option[value]:not([value=""])').length===22);
+ const options=await county.locator('option').evaluateAll(ns=>ns.filter(n=>n.value).map(n=>[n.value,n.textContent]));
+ assert.equal(options.length,22);assert.equal(new Set(options.map(x=>x[0])).size,22);
+ for(const [modern,old,label] of [['新北市','台北县','新北市（原台北县）'],['桃园市','桃园县','桃园市（原桃园县）'],['台中市','台中县','台中市（原台中市+原台中县）'],['台南市','台南县','台南市（原台南市+原台南县）'],['高雄市','高雄县','高雄市（原高雄市+原高雄县）']]){
+  assert.equal(options.find(x=>x[0]===modern)?.[1],label);assert.ok(!options.some(x=>x[0]===old));
+ }
+ await page.locator('#regionArchiveOffice').selectOption('mayor');
+ await county.selectOption('台中市');
+ await page.waitForFunction(()=>document.querySelector('#regionArchiveStatus')?.textContent?.includes('台中市：')&&document.querySelector('#regionArchiveStatus')?.textContent?.includes('条当届行政区结果可核实'),{},{timeout:90000});
+ const table=page.locator('#regionArchiveResults table.history-candidate-table').first();await table.waitFor({timeout:90000});
+ const rows=await table.locator('tbody > tr').evaluateAll(ns=>ns.filter(n=>n.cells.length===6).map(n=>[n.cells[0].textContent,n.cells[1].textContent]));
+ for(const label of ['原台中县','原台中市','合并后台中市'])assert.ok(rows.some(r=>r[1]===label),'missing '+label);
+ const oldCounty=rows.filter(r=>r[1]==='原台中县').map(r=>r[0]),oldCity=rows.filter(r=>r[1]==='原台中市').map(r=>r[0]);
+ assert.ok(oldCounty.some(y=>oldCity.includes(y)),'same-cycle original jurisdictions must have separate rows');
+ await page.locator('.region-trend-disclosure summary').first().click();
+ const charts=page.locator('.region-trend-output svg[data-trend-line-chart]');
+ await page.waitForFunction(()=>document.querySelectorAll('.region-trend-output svg[data-trend-line-chart]').length===3,{},{timeout:90000});
+ assert.equal(await charts.count(),3);
+ const [event]=await Promise.all([page.waitForEvent('download'),page.locator('#regionArchiveResults').getByRole('button',{name:'导出地区档案 CSV',exact:true}).click()]);
+ const csv=await readFile(await event.path(),'utf8');
+ for(const label of ['原台中县','原台中市','合并后台中市'])assert.ok(csv.includes(label),'CSV scope missing '+label);
+ assert.match(csv,/(?:^|,)["]?台中县["]?(?:,|$)/m);assert.match(csv,/(?:^|,)["]?台中市["]?(?:,|$)/m);
+ console.log('Verified 22 county-family options; three original/merged chart scopes; actual historical county keys in CSV');
+});

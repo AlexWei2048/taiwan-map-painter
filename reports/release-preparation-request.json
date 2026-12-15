@@ -1,29 +1,30 @@
 {
   "schemaVersion": 1,
-  "release": "release/20261215-assembly1991-lifecycle",
-  "base": "b6f85a200602748bc543e336b237ea15d20b8684",
+  "release": "release/20261215-initial-winners-region-families",
+  "base": "5492ebcde86dfecbeb898411b95123b6ca2f3de1",
   "applyTainanGenderCorrection": false,
   "applyCouncilZeroQuotaGroups": false,
   "applyPr157TaoyuanQuota": false,
   "applyPr634MiaoliNotices": false,
   "acceptedCandidates": [
     {
-      "commit": "e8a0d584941c9d59c7bff1347bb60042fe2f897c",
-      "stageRun": 49534504218,
-      "scope": "#167 two name corrections, 12 exact source mirrors, runtime derived text checks, retain prior 1989 release",
+      "commit": "8c9741e3c7b53dff512bcf025988a69a174f2abc",
+      "stageRun": 49541008925,
       "sourceReplayRuns": [
-        49525495068,
-        49527911271
-      ]
+        49540383091
+      ],
+      "scope": "43 initial-election elected fields (42 true, 1 false), 425 unchanged; archived original SHA verified; direct URL unavailable, two variants held; no votes or seat totals changed"
     },
     {
-      "commit": "a0365b0d2a9fb7f74fa7703939711fd50dc7060d",
-      "scope": "seven research PRs #396/#400/#403/#406/#409/#410/#411, 81 existing incumbent fields reviewed; evidence archive only, 22 files; no production field increment"
+      "commit": "1f8022dbb47346f2dca4bc2ed23cc2720041c6a3",
+      "stageRun": 49541152926,
+      "scope": "22 modern county family options and separate historical scopes/chart/CSV; no election data change"
     }
   ],
   "remaining": [
-    "#972 independent UI candidate; browser expectations must be updated and tested before later release",
-    "#169 runtime elected fields require independent replay",
-    "NCCU/TaiwanVotes not checked for #167 two name corrections; other list original rows not upgraded"
+    "#169 latest head ff517bf72b373acff18f676221075c94ddd1ca09 adds 71 pending, not accepted in this release",
+    "#168 55 candidate statuses; #516 26 overlap not double counted",
+    "#730 original reporting units not yet integrated; no mapping/boundary inference",
+    "full release CI and Pages required"
   ]
 }
