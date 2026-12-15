@@ -1,0 +1,284 @@
+{
+  "schemaVersion": 1,
+  "baselineMain": "05dd6d44d3366d6b9b81def6955eb3e045bd5e37",
+  "scope": "seven Open PRs, 81 existing incumbency fields independently checked against current official candidate identity/ballot/votes/explicit value/source path; 2 held nulls retained; no new production values",
+  "source": "assets/history-local-1994-council.json",
+  "previousEggrollReceipt": 7733418605,
+  "mainChatReceipts": [
+    7733981926,
+    7733983152
+  ],
+  "records": [
+    {
+      "number": 396,
+      "githubState": "Open",
+      "head": "e82d30ac62682fd8825cc421f6de516abe91e32c",
+      "implementation": "adopted_values_archive_candidate",
+      "adoptedFields": 1,
+      "files": [
+        {
+          "path": "reports/research-handoffs/1994-lienchiang-council-d1-incumbency-identity.md",
+          "researchBlob": "8456dc9fea124038081a82c0a07ab11a61529f9f",
+          "formalBlob": null,
+          "state": "archive_missing"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-lienchiang-council-d1-incumbency-identity/evidence.json",
+          "researchBlob": "e77009b28e46d9622eb7ab5253b921ab7be1d2f8",
+          "formalBlob": "e77009b28e46d9622eb7ab5253b921ab7be1d2f8",
+          "state": "already_exact"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-lienchiang-council-d1-incumbency-identity/verify.py",
+          "researchBlob": "865571d652367e796fb743b92145160bbd3cdd02",
+          "formalBlob": null,
+          "state": "archive_missing"
+        }
+      ],
+      "remaining": "not a poll-day personnel roll; independent original access not upgraded",
+      "gain": 0
+    },
+    {
+      "number": 400,
+      "githubState": "Open",
+      "head": "0dc778c7da03eb566722fbee4830edcd49f6449e",
+      "implementation": "adopted_values_archive_candidate",
+      "adoptedFields": 13,
+      "files": [
+        {
+          "path": "reports/research-handoffs/1994-hualien-council-incumbency-late-roll.md",
+          "researchBlob": "6fa967b24ef278ef6d93e245cc96fee6595fadd8",
+          "formalBlob": null,
+          "state": "archive_missing"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-hualien-council-incumbency-late-roll/adoption-receipt.json",
+          "researchBlob": "9689de2fd03160b76021f8c10a4f5d16b485a279",
+          "formalBlob": null,
+          "state": "archive_missing"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-hualien-council-incumbency-late-roll/evidence.json",
+          "researchBlob": "7244736619030d312d3e8a2a40f9b590e4a0c808",
+          "formalBlob": "7244736619030d312d3e8a2a40f9b590e4a0c808",
+          "state": "already_exact"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-hualien-council-incumbency-late-roll/raw/1062.jpg",
+          "researchBlob": "ba441d10bb08072167578015c0aeb6604db19134",
+          "formalBlob": null,
+          "state": "archive_missing"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-hualien-council-incumbency-late-roll/raw/1063.jpg",
+          "researchBlob": "e9c6cd805d98a52db9e3b5410e6dbe549a1e4d05",
+          "formalBlob": null,
+          "state": "archive_missing"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-hualien-council-incumbency-late-roll/raw/1072.jpg",
+          "researchBlob": "513d426b71fbf123fbda89aca69080ab5a4d8534",
+          "formalBlob": null,
+          "state": "archive_missing"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-hualien-council-incumbency-late-roll/replay-adoption.py",
+          "researchBlob": "a369edc616898a9b2018fa6ff7d5c436ab3e46cd",
+          "formalBlob": null,
+          "state": "archive_missing"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-hualien-council-incumbency-late-roll/verify.py",
+          "researchBlob": "84315c4372eb408ff505645234b3a2e37f2cae2d",
+          "formalBlob": null,
+          "state": "archive_missing"
+        }
+      ],
+      "remaining": "three newly supplied scans are research archive, not independently re-read this turn; additional six from #402 outside this PR",
+      "gain": 0
+    },
+    {
+      "number": 403,
+      "githubState": "Open",
+      "head": "96f47cc7f4910d23ba352d9c0c57d6357127fb23",
+      "implementation": "adopted_values_archive_candidate",
+      "adoptedFields": 9,
+      "files": [
+        {
+          "path": "reports/research-handoffs/1994-taoyuan-council-prior-incumbency.md",
+          "researchBlob": "cc5c0a861c1adddfd88a4beb02287e95cf0352f0",
+          "formalBlob": null,
+          "state": "archive_missing"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-taoyuan-council-prior-incumbency/evidence.json",
+          "researchBlob": "05be5808c3ffa64fc3f02010b99cbae1b02db8df",
+          "formalBlob": "05be5808c3ffa64fc3f02010b99cbae1b02db8df",
+          "state": "already_exact"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-taoyuan-council-prior-incumbency/verify.py",
+          "researchBlob": "4c57a6654d43fce94a22cb75831bc0894c637861",
+          "formalBlob": null,
+          "state": "archive_missing"
+        }
+      ],
+      "remaining": "曾榮鑑/曾榮斌 unresolved; do not infer",
+      "gain": 0
+    },
+    {
+      "number": 406,
+      "githubState": "Open",
+      "head": "858922759be73f9e98d40cdbfe53ae64322a1666",
+      "implementation": "adopted_values_archive_candidate",
+      "adoptedFields": 20,
+      "files": [
+        {
+          "path": "reports/research-handoffs/1994-yunlin-council-incumbency-roll.md",
+          "researchBlob": "5207041291902c2747c646bd9832aa6b04f4bce9",
+          "formalBlob": null,
+          "state": "archive_missing"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-yunlin-council-incumbency-roll/additional-handoff.md",
+          "researchBlob": "ce04164ae7a9ce951efccf58ee41b4d49cf33a6e",
+          "formalBlob": null,
+          "state": "archive_missing"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-yunlin-council-incumbency-roll/additional-incumbents.json",
+          "researchBlob": "d12fc72a1294ff960017ad19b0fb676153df4ce7",
+          "formalBlob": "a92f191f54e9eba4fe9676019fb24b02ae8db0b5",
+          "state": "preserve_newer_formal_blob"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-yunlin-council-incumbency-roll/evidence.json",
+          "researchBlob": "47ea5cca02891d062509f391e604c8d15448f00d",
+          "formalBlob": "47ea5cca02891d062509f391e604c8d15448f00d",
+          "state": "already_exact"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-yunlin-council-incumbency-roll/verify-additional.cjs",
+          "researchBlob": "51926c4e9de636b05e3785d29ecb31ed71274ce1",
+          "formalBlob": null,
+          "state": "archive_missing"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-yunlin-council-incumbency-roll/verify.py",
+          "researchBlob": "1db5fef95b760debcd807c813df1e185568293c6",
+          "formalBlob": null,
+          "state": "archive_missing"
+        }
+      ],
+      "remaining": "preserve expanded 8-row official supplement (two further records outside 6 original); no vote conflict changes",
+      "gain": 0
+    },
+    {
+      "number": 409,
+      "githubState": "Open",
+      "head": "cbc99b41c9926b359f0f7e5dcadf1c21816f4509",
+      "implementation": "adopted_values_archive_candidate",
+      "adoptedFields": 15,
+      "files": [
+        {
+          "path": "reports/research-handoffs/1994-nantou-council-incumbency.md",
+          "researchBlob": "30231318edb3b598ff893e8a5f86644ded85b6cb",
+          "formalBlob": null,
+          "state": "archive_missing"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-nantou-council-incumbency/evidence.json",
+          "researchBlob": "b2886e33109c7d2f44d410a9c8e941a581532d0c",
+          "formalBlob": "b2886e33109c7d2f44d410a9c8e941a581532d0c",
+          "state": "already_exact"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-nantou-council-incumbency/verify.py",
+          "researchBlob": "51f485b0b02bc3574241cdc36248c6ee296c9527",
+          "formalBlob": null,
+          "state": "archive_missing"
+        }
+      ],
+      "remaining": "two name variants (district1 ballot16, district4 ballot9) remain null; legal scope unaffected",
+      "gain": 0
+    },
+    {
+      "number": 410,
+      "githubState": "Open",
+      "head": "8e44343fb3352de214746019e904f8a09782b7db",
+      "implementation": "adopted_values_archive_candidate",
+      "adoptedFields": 12,
+      "files": [
+        {
+          "path": "reports/research-handoffs/1994-keelung-council-incumbency.md",
+          "researchBlob": "cc634229e68820a904ee30130161e00d4d239ad3",
+          "formalBlob": null,
+          "state": "archive_missing"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-keelung-council-incumbency/evidence.json",
+          "researchBlob": "5c01807542ca7cb0bf8598843cba39693720be5d",
+          "formalBlob": "5c01807542ca7cb0bf8598843cba39693720be5d",
+          "state": "already_exact"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-keelung-council-incumbency/verify.py",
+          "researchBlob": "7eb3c45a6e9b1ff1c1a2523ffa717e54c82a59ac",
+          "formalBlob": null,
+          "state": "archive_missing"
+        }
+      ],
+      "remaining": "楊勇傳/楊永傳 remains held",
+      "gain": 0
+    },
+    {
+      "number": 411,
+      "githubState": "Open",
+      "head": "f6b3d5e220e22b13e20c7587b49fbcfdb4b09de0",
+      "implementation": "adopted_values_archive_candidate",
+      "adoptedFields": 11,
+      "files": [
+        {
+          "path": "reports/research-handoffs/1994-tainan-city-incumbency.md",
+          "researchBlob": "9323a9ef252821c6f19af52fd7f52ef522782608",
+          "formalBlob": null,
+          "state": "archive_missing"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-tainan-city-incumbency/evidence.json",
+          "researchBlob": "22f396d2031ac0bc5d789247e088a89a5bdd431b",
+          "formalBlob": "22f396d2031ac0bc5d789247e088a89a5bdd431b",
+          "state": "already_exact"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-tainan-city-incumbency/verify.py",
+          "researchBlob": "11dc3e13cf5047532fd9e7458293d1201ebd4607",
+          "formalBlob": null,
+          "state": "archive_missing"
+        }
+      ],
+      "remaining": "successor and death record remain separate; no inferred status",
+      "gain": 0
+    }
+  ],
+  "mergedReview": {
+    "number": 402,
+    "merge": "84c554f79d84415eb8145c13137bc79f02cc452d",
+    "implemented": 19,
+    "scope": "13 regional plus 6 minority; 6 additional not included in 81"
+  },
+  "archivedFiles": 21,
+  "gain": {
+    "fields": 0,
+    "voteCells": 0,
+    "statistics": 0,
+    "mappings": 0,
+    "exactBoundaries": 0,
+    "online": 0
+  },
+  "limitations": [
+    "Original images not independently re-downloaded this turn; prior evidence grades retained.",
+    "Missing paths from exact main source directory listing and full Git tree of handoff directory. Newer Yunlin expanded evidence not overwritten.",
+    "Do not execute archived research scripts automatically. Do not close any research PR until formal archive release and remaining scope review."
+  ]
+}
