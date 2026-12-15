@@ -1,0 +1,40 @@
+# PR 增量验收缓存与结案预检（第二阶段候选）
+
+本阶段与 #980 的只读生命周期扫描衔接，不新增正式发布调度，不改变 stop_new、Main Release Protection Disabled 或现有四队列。只读 workflow 在 main 上的生命周期扫描成功后自动执行，非 PR 研究脚本不被执行；没有写权限。候选 PR 只执行专项测试，最终仍需进入唯一 release PR。
+
+## 可信验收回执
+
+唯一输入是正式 main 上 `reports/pr-backlog/review-cache-v1.json`，初始空数组，**不自动导入旧台账或推断已验收**。由主 Chat 在独立原件复放、逐字段正式数据核对及范围裁定后填充，在唯一正式 release 合并。单条记录格式（下述值为说明，并非实际回执）：
+
+```json
+{
+  "number": 123,
+  "head": "<40位研究head>",
+  "reviewActor": "main-chat",
+  "reviewId": "<实际独立审核回执定位>",
+  "scope": "data",
+  "taskKeys": ["<队列:任务键:字段>"],
+  "remaining": [],
+  "disposition": "verified",
+  "dependencies": [
+    {"kind":"rule","path":"AGENTS.md","blob":"<40位Git blob SHA>"},
+    {"kind":"evidence","path":"sources/...","blob":"<40位Git blob SHA>"},
+    {"kind":"production","path":"assets/...","blob":"<40位Git blob SHA>"},
+    {"kind":"runtime","path":"history-coverage.js","blob":"<40位Git blob SHA>"},
+    {"kind":"audit","path":"reports/...","blob":"<40位Git blob SHA>"}
+  ],
+  "release": {"mergeSha":"<实际发布SHA>","releasePR":123,"verifyLiveRun":123}
+}
+```
+
+示例省略其他必需 rule 文件。实际需包含程序 RULES 中全部规则文件及审核范围依赖的每一个证据、数据、加载器、审计文件；不使用占位值。使用 `git rev-parse <commit>:<path>` 获取实际 Git blob SHA。规则或任一相关文件改动即失效，main 改动但全部依赖不变时可复用既有审核，仍须检查来源与回执。审计文件应优先采用可独立保留的范围级真实回执；若共享审计文件变化则保守重查。可在 accepted 状态保留已核证据和 remaining，不得将 accepted 当作已上线。
+
+`scope=research_archive` 专用于研究证据归档，不产生数据结案预检；重合、替代和遗留 PR 在真实证据未确认前由主 Chat 判定。若研究 head 或规则变更、文件缺失、范围不全、没有可信回执均进入 needsReview。
+
+## 运行与解释
+
+`python scripts/pr_review_cache.py --inventory /tmp/inventory.json --out /tmp/review-plan.json`
+
+必须在与 inventory 基线完全一致的本地 main 执行。程序直接从该 commit 读取回执，检查全部依赖 Git blob，不读取 PR 提供的回执，不写仓库。跨 main 仅复用依赖指纹均相同的回执。缺失 PR 编号不视为关闭，存在缺失时不生成任何结案预检。输出的 closurePreflight 只是**下一步需要查证的候选**，不是关闭授权；后续执行器必须验证正式发布祖先、真实 release PR 与 CI、Pages/verify-live 的实际 head、最新 main、PR 当前 head、完整任务范围，并确认数据与证据仍在线。禁止凭回执字符串关闭 PR。当前自动关闭、自动合并和正式入库均未开启。
+
+首次运行空台账将报告全部 PR 需要审核，不代表全部尚未研究或全部数据缺失。下一批优先迁移有独立验收及上线回执的成果，按真实范围填充依赖；避免重做已有独立复验。旧台账保留，不覆盖历史记录。后续加入独立发布回执核验器、只读批量结案计划和受控写入执行器。
