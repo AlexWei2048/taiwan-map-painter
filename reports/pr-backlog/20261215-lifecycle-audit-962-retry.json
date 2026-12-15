@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "baselineMain": "aba4597258b41f7e153744809f057254d8208435",
+  "scope": "complete current PR status counts, not complete implementation audit",
+  "date": "2026-12-15",
+  "countMethod": "GitHub search disjoint creation date buckets, all buckets below 100, rolling non-atomic",
+  "counts": {
+    "Open": 236,
+    "Merged": 379,
+    "ClosedUnmerged": 346,
+    "Total": 961
+  },
+  "openBuckets": {
+    "before2026-12-01": 0,
+    "2026-12-01..05": 58,
+    "2026-12-06": 9,
+    "2026-12-07": 35,
+    "2026-12-08..10": 51,
+    "2026-12-11..12": 14,
+    "2026-12-13": 66,
+    "2026-12-14": 0,
+    "from2026-12-15": 3
+  },
+  "mergedBuckets": [
+    39,
+    0,
+    0,
+    0,
+    4,
+    31,
+    31,
+    45,
+    35,
+    19,
+    11,
+    37,
+    70,
+    26,
+    19,
+    12
+  ],
+  "closedUnmergedBuckets": [
+    3,
+    0,
+    0,
+    0,
+    0,
+    59,
+    63,
+    45,
+    22,
+    39,
+    18,
+    16,
+    16,
+    40,
+    25,
+    0
+  ],
+  "bucketOrder": [
+    "before2026-12-01",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-06",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-14",
+    "from2026-12-15"
+  ],
+  "previousInventory": "reports/pr-backlog/20261215-full-lifecycle-inventory.json",
+  "release": {
+    "number": 962,
+    "head": "d943517c9f9ad5e3173b1717b26dfe8a211ebe76",
+    "website": 49512218525,
+    "visual": 49512218495,
+    "status": "in_progress",
+    "previousFailure": 49510079054,
+    "fixReceipt": 7730685003
+  },
+  "records": [
+    {
+      "number": 159,
+      "head": "3c14ea3fc3125de81bf8615a969efd6bacbaeecd",
+      "receipt": 7730781209,
+      "implementationState": "candidate_crosschecked_original_access_blocked",
+      "missingOptionalFields": 12,
+      "coreFieldsMatched": 48,
+      "explicitZeroCount": 4,
+      "sum": 31,
+      "scopeMatches": 12,
+      "formalIncrement": 0
+    },
+    {
+      "number": 175,
+      "head": "24586e6d7b42ed56e1d40f99a2e0cfc0c7183fd8",
+      "receipt": 7730782017,
+      "implementationState": "partial_existing_evidence_reconciled",
+      "matchedPriorEvidence": 14,
+      "totalPositiveCitationTargets": 19,
+      "remaining": "five Taipei city quota rows, original independent retrieval; no group-to-district distribution",
+      "formalIncrement": 0
+    },
+    {
+      "number": 533,
+      "head": "a3a24cde706c8a22bfca6a178805b5466f617efa",
+      "githubState": "ClosedUnmerged",
+      "implementationState": "evidence_present",
+      "matchingBlob": "608729707d5082508361881690826094b25cfd4c",
+      "formalIncrement": 0
+    }
+  ],
+  "formalDataIncrement": 0,
+  "onlineDataIncrement": 0
+}

@@ -476,3 +476,18 @@ test('Geographic list trends reject duplicate and per-party offset errors while 
  assert.equal(T.legislativeVoteShares({...s,rows:rows.filter((r,i)=>i!==3)},conf)[0].complete,false);
  assert.equal(T.legislativeVoteShares({...s,rows:rows.filter((r,i)=>i!==0)}, {...conf,county:''})[0].complete,false);
 });
+
+
+test('Trend parties qualify by verified seat or at least five percent in the same full history',()=>{
+ const row={complete:true,parties:{'甲':50,'乙':4.99,'丙':5,'丁':0.5,'戊':3,'无党籍':0.1,'己':1,'庚':0.1}};
+ const history=[row,{complete:true,parties:{'戊':6},officialSeats:{'丁':1}},{complete:false,parties:{'乙':20},officialSeats:{'庚':1}},{complete:true,parties:{'己':2},seatComplete:false,seats:{'己':1}}];
+ const g=T.voteShareTrendGroups([row],history);
+ assert.deepEqual(new Set(g.individual),new Set(['甲','丙','丁','戊','无党籍','庚']));
+ assert.deepEqual(new Set(g.other),new Set(['乙','己']));
+ assert.ok(Math.abs(T.partyTrendValue(row,'',g.other)-5.99)<1e-9);
+ assert.equal(T.partyTrendValue({complete:false,parties:{}},'',g.other),null);
+ assert.equal(T.partyTrendValue({complete:true,parties:{甲:100}},'',g.other),null);
+ assert.equal(T.TREND_PARTY_VOTE_THRESHOLD,5);
+ const council=T.voteShareTrendGroups([row],[row,{complete:false,seatComplete:true,seats:{'乙':1},parties:{}}]);
+ assert.ok(council.individual.includes('乙'));
+});

@@ -3440,7 +3440,7 @@ test('Legislative seat trends default to all years and show complete integer par
  assert.equal(await page.locator('#trendYears input:checked').count(),10);
  assert.match(await page.locator('#trendScope').textContent(),/全部类型（总席次；不分区票得票率）/);
  assert.equal(await page.locator('#trendCharts table').first().locator('thead th').last().textContent(),'合计');
- assert.equal(await page.locator('#trendCharts table').last().locator('thead th').last().textContent(),'显示合计');
+ assert.equal(await page.locator('#trendCharts table').last().locator('thead th').last().textContent(),'合计');
  const graph=page.locator('#trendCharts > .trend-card svg').first();
  assert.ok((await graph.locator('[data-trend-axis-tick]').allTextContents()).every(v=>/^\d+$/.test(v)));
  assert.deepEqual((await graph.locator('[data-trend-total]').allTextContents()).map(Number),[161,164,225,225,225,113,113,113,113,113]);
@@ -4070,7 +4070,7 @@ test('Observation topics remain isolated from the history map and removed batch 
  assert.equal(await page.locator('#historyBatchDownload').count(),0);
 });
 
-test('Party-list trend displays only the nine specified parties plus others and excludes independents',async t=>{
+test('Party-list trend groups parties by historical official seats or five percent and preserves raw exports',async t=>{
  const page=await pageFor(t,{width:1440,height:950});
  await openHistory2022Fixture(page);
  await page.locator('#historyOffice').selectOption('legislative');
@@ -4081,7 +4081,7 @@ test('Party-list trend displays only the nine specified parties plus others and 
  await chart.waitFor({timeout:120000});
  const plain=p=>p.replace(/[“”]/g,'');
  const names=(await chart.locator('[data-trend-legend]').evaluateAll(nodes=>nodes.map(n=>n.getAttribute('data-trend-legend')))).map(plain);
- assert.deepEqual(names,['中国国民党','民主进步党','亲民党','新党','台湾团结联盟','台湾民众党','时代力量','台湾基进','无党团结联盟','其他政党']);
+ assert.ok(names.includes('中国国民党')&&names.includes('民主进步党')&&names.includes('其他政党'));assert.equal(new Set(names).size,names.length);assert.ok(!names.includes('无党籍'));
  assert.equal(await chart.getAttribute('data-trend-y-max'),'70');
  assert.deepEqual((await chart.locator('[data-trend-axis-tick]').allTextContents()),['0%','10%','20%','30%','40%','50%','60%','70%']);
  assert.equal(await chart.locator('[data-trend-series] path').first().getAttribute('stroke-width'),'1.4');
@@ -4111,13 +4111,20 @@ test('Party-list trend displays only the nine specified parties plus others and 
  await card.locator('[data-trend-zoom-action="out"]').click();assert.ok(Number(await chart.getAttribute('data-trend-y-max'))>70);
  await card.locator('[data-trend-zoom-action="reset"]').click();
  const table=page.locator('#trendCharts .history-table-wrap').filter({hasText:'对应票种得票率逐届明细'});
- assert.match(await table.textContent(),/显示合计/);assert.doesNotMatch(await table.locator('thead').textContent(),/无党籍|基进党|绿党/);assert.match(await table.locator('thead').textContent(),/民主联盟/);
+ const headers=(await table.locator('thead th').allTextContents()).map(plain);assert.equal(headers.at(-1),'合计');assert.deepEqual(new Set(headers.slice(3,-1)),new Set(names));
  const early=await table.locator('tbody tr').evaluateAll(ns=>ns.filter(n=>Number(n.cells[0].textContent)<2008).map(n=>n.cells[n.cells.length-1].textContent));assert.equal(early.length,5);assert.ok(early.every(v=>v==='100.00%'));
  const download=page.waitForEvent('download');await page.locator('#trendCsv').click();const file=await download;const csv=await readFile(await file.path(),'utf8');assert.match(csv,/"得票率","民主联盟","/);assert.doesNotMatch(csv,/"得票率","其他政党","/);
+ const csvRows=csv.trim().split(/\r?\n/).map(line=>(line.match(/"(?:[^"]|"")*"/g)||[]).map(cell=>cell.slice(1,-1).replace(/""/g,'"')));
+ const voteRecords=csvRows.filter(r=>r[6]==='得票率'&&r[7]&&r[8]!==''),seatRecords=csvRows.filter(r=>r[6]==='正式当选席次'&&r[7]&&Number(r[8])>0);
+ assert.ok(voteRecords.length>20&&seatRecords.length>5);const peak=new Map(),official=new Set(seatRecords.map(r=>plain(r[7])));
+ for(const row of voteRecords){const party=plain(row[7]);peak.set(party,Math.max(peak.get(party)||0,Number(row[8])))}
+ // The raw CSV rounds to two decimals. Leave exactly 5.00 to the exact-value unit test.
+ function assertThreshold(legend,present){for(const p of present){const v=peak.get(p);if(official.has(p)||v>5)assert.ok(legend.includes(p),'Qualified party missing: '+p);else if(v<5)assert.ok(!legend.includes(p),'Unqualified party separately listed: '+p)}for(const p of legend)if(p!=='其他政党')assert.ok(present.has(p),'Unexpected series '+p);if([...present].some(p=>!official.has(p)&&peak.get(p)<5))assert.ok(legend.includes('其他政党'))}
+ assertThreshold(names,new Set(peak.keys()));
  await page.evaluate(()=>HistoryTrendsUI.restoreRouteYears('2024'));
  await page.waitForFunction(()=>document.querySelector('#trendStatus')?.textContent.includes('1 届')&&!!document.querySelector('#trendCharts svg[aria-label*="旧制席次计算票得票率趋势"]'));
  const filtered=(await chart.locator('[data-trend-legend]').evaluateAll(nodes=>nodes.map(n=>n.getAttribute('data-trend-legend')))).map(plain);
- assert.ok(filtered.includes('台湾基进'));assert.ok(filtered.includes('时代力量'));assert.ok(!filtered.includes('民主联盟'));assert.ok(!filtered.includes('无党籍'));
+ assertThreshold(filtered,new Set(voteRecords.filter(r=>r[4]==='2024').map(r=>plain(r[7]))));assert.ok(filtered.includes('台湾民众党'));assert.ok(filtered.includes('时代力量'));assert.ok(!filtered.includes('无党籍'));
 });
 
 test('Presidential party vote trend merges independents in black with an automatic percentage axis',async t=>{
@@ -5315,18 +5322,18 @@ test('Local party legends retain historical winners, use familiar aliases and le
  await page.waitForFunction(()=>History2022View.office()==='legislative');
  await page.locator('#historyElectorate').selectOption('party');await page.locator('#historyCounty').selectOption('台北市');
  const list=page.locator('#trendCharts svg[aria-label*="旧制席次计算票得票率趋势"]');await list.waitFor({timeout:120000});
- const listNames=await names(list);assert.ok(listNames.includes('台湾民众党'));assert.ok(listNames.includes('台湾基进'));
+ const listNames=await names(list);assert.ok(listNames.includes('台湾民众党'));assert.ok(listNames.includes('其他政党'));assert.ok(!listNames.includes('台湾基进'),'County list votes cannot inherit nationally elected seats or a fixed party list');
  await assertGaps(list);
 });
 
 
-test('Vote-share legends include parties above one percent without elected seats and retain historical peaks',async t=>{
+test('Vote-share legends include parties reaching five percent without elected seats and retain historical peaks',async t=>{
  const page=await pageFor(t,{width:1440,height:950});
  await openHistory2022Fixture(page);await page.locator('#historyScale').selectOption('town');
  await page.locator('#historyCounty').selectOption('台北市');await page.locator('#categoryAnalysis').click();
  const chart=page.locator('#trendCharts svg[aria-label*="候选人票得票率趋势"]');await chart.waitFor({timeout:120000});
  const names=()=>chart.locator('[data-trend-legend-label]').allTextContents();
- assert.ok((await names()).includes('新党'),'1994 New Party mayor vote exceeded 1 percent without winning');
+ assert.ok((await names()).includes('新党'),'1994 New Party mayor vote exceeded 5 percent without winning');
  const newParty=chart.locator('[data-trend-series="新党"]');
  assert.ok(Number(await newParty.locator('circle[data-trend-year="1994"]').getAttribute('data-trend-value'))>30);
  await chart.screenshot({path:'artifacts/browser-regression/taipei-mayor-share-threshold.png'});

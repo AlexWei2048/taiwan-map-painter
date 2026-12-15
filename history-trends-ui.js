@@ -794,11 +794,18 @@ function renderLegislativePart(conf,anchor,out,nested=false){
   if(seatRows.length)renderParliaments(out,seatRows,{...effective,metric:'party'},allSeats);
  }
  const listMode=listVoteChart(conf);
- const voteHistory=!listMode?[...baselineModels.values()].flatMap(item=>item.snapshot?(isLeg?legislativeTrendCache.read(item.snapshot,conf,anchor).votes:T.councilBallotRows(item.snapshot,conf)):[]):null;
+ const voteHistory=[...baselineModels.values()].flatMap(item=>{
+  if(!item.snapshot)return [];
+  if(!isLeg)return T.councilBallotRows(item.snapshot,conf);
+  const history=legislativeTrendCache.read(item.snapshot,conf,anchor);
+  // A list-ballot subtotal does not elect county seats; all-ballot charts use the list seat allocation, not district seats.
+  const qualifyingSeats=listMode?(conf.county?[]:legislativeTrendCache.read(item.snapshot,{...conf,electorate:'party'},anchor).seats):history.seats;
+  return history.votes.map(r=>({...r,officialSeats:qualifyingSeats.filter(s=>s.complete&&(s.county||'')===(r.county||'')&&(!s.scopeSeries||s.scopeSeries===r.scopeSeries)).reduce((acc,s)=>{for(const [p,n] of Object.entries(s.parties||{}))if(Number.isSafeInteger(n)&&n>0){const k=listMode?T.partyListTrendKey(p):p;acc[k]=(acc[k]||0)+n}return acc},Object.create(null))}));
+ });
  const voteSeries=partySeries(voteRows,listMode,false,false,voteHistory),voteType=ballot==='all'?(isLeg?'不分区':'全部议员'):({regional:'区域',plains:'平地少数民族',mountain:'山地少数民族',party:'不分区',indigenous:'少数民族（合设）'}[ballot]||ballot);
  const voteSubject=ballot==='all'?(isLeg?'不分区民代':'全部议员'):voteType+(isLeg?'民代':'议员');
  const voteTitle=voteSubject+' · '+(isLeg&&(ballot==='all'||ballot==='party')?'政党票／旧制席次计算票得票率趋势':'候选人票得票率趋势（按所属政党汇总）');
- const groupingNote=voteHistory?'按当前区域与票种的已收录历届得票率单列曾超过1%的政党；其余政党合并为其他政党，无党籍单列。':'';
+ const groupingNote='按当前选举类别、区域与票种，单列曾取得正式席次或任一届得票率达到5%的政党；其余归入其他政党，无党籍单列。';
  const voteNote=groupingNote+(isLeg&&(ballot==='all'||ballot==='party')?'2008年前为各党推荐的区域与少数民族候选人票汇总，用于分配名单席次；2008年起为独立政党票。两种票源分别绘制，不跨制度连线。2008年前以扣除无党籍后的政党得票总数为分母；2008年起按实际政党票计算。':!isLeg&&ballot==='all'?'区域和少数民族选票分别统计后汇总党派候选人票，分母为这些票数之和；选民可能投不同类别选票，不代表单一选民支持率。':'每个政党的候选人得票之和除以当前票种、当前范围的有效票；各党占比合计为100%。');
  if(voteRows.length)appendTrendCharts(out,voteRows,voteSeries,voteTitle,voteNote,{pct:true,breakOld:isLeg&&(ballot==='all'||ballot==='party'),voteHistory},conf.county);
  const valuesTable=(rows,series,pct,title,displayedOnly=false)=>{
@@ -810,7 +817,7 @@ function renderLegislativePart(conf,anchor,out,nested=false){
   table.append(body);wrap.append(node('h4','',title),table);out.append(wrap);
  };
  if(seatBallot&&seatRows.length)valuesTable(seatRows,seatSeries,false,'当选席次逐届明细');
- if(voteRows.length)valuesTable(voteRows,listMode?partySeries(voteRows,true,false,true):voteSeries,true,'对应票种得票率逐届明细',listMode);
+ if(voteRows.length)valuesTable(voteRows,voteSeries,true,'对应票种得票率逐届明细');
  if(!nested){const readout=node('div','trend-point-readout','点击图中的数据点查看对应届次。');readout.id='trendPointReadout';out.prepend(readout);}
  legislativeExport={seatRows,seatSeries,voteRows,voteSeries,ballot,seatBallot};
  lastRows=allRows;lastTitle='民代席次与得票率趋势';$('trendCsv').disabled=!allRows.length;
@@ -1121,9 +1128,9 @@ function render(){
  for(const v of ['届次',...(showCounty?['当届县市']:[]),'投票日期',...series.map(s=>s.name),...(showTotal?['合计']:[])])header.append(node('th','',v));thead.append(header);table.append(thead);
  const body=node('tbody');for(const r of rows){const tr=node('tr');tr.append(node('td','',r.label));if(showCounty)tr.append(node('td','',r.county||conf.county));tr.append(node('td','',r.dates?.join(' / ')||'—'));for(const s of series)tr.append(node('td','',fmt(s.get(r),pct)));if(showTotal)tr.append(node('td','',r.complete?fmt(Object.values(r.parties).reduce((n,v)=>n+v,0)):'—'));body.append(tr)}table.append(body);wrap.append(table);out.append(wrap);
  const voteRows=models.flatMap(item=>item.summary?item.summary[conf.level].voteRows:item.snapshot?T.localPartyVoteShares(item.snapshot,conf):[{year:item.year,label:label(item.year,conf.office),complete:false,reason:item.error,status:'error',parties:{},valid:null}]).map(T.mergePresidentialIndependents);
- const voteHistory=[...baselineModels.values()].flatMap(item=>item.snapshot?T.localPartyVoteShares(item.snapshot,conf).map(T.mergePresidentialIndependents):[]);
+ const voteHistory=[...baselineModels.values()].flatMap(item=>item.snapshot?T.localPartyVoteShares(item.snapshot,conf).map(r=>({...T.mergePresidentialIndependents(r),officialSeats:T.localTrendOfficialSeats(item.snapshot,conf,r.county)})):[]);
  const voteSeries=partySeries(voteRows,false,false,false,voteHistory),voteTitle='候选人票得票率趋势（按所属政党汇总）';
- const voteNote='按当前区域与票种的已收录历届得票率单列曾超过1%的政党；其余政党合并为其他政党，无党籍单列。按当前选举类别和地图范围核对候选人票数及有效票；资料不全的地区或届次不计算总体比例；同届多组无党籍候选人合并为同一类别，悬停可查看各候选人。'+(conf.office==='president'?'无党籍与连署统一为无党籍。':'')+(conf.office==='mayor'&&conf.level==='town'&&models.some(item=>item.year===2018)?'2018年台北市区级采用政大刊载的投票日资料，市级采用重计结果。':'');
+ const voteNote='按当前选举类别与区域，单列曾取得正式席次或任一届得票率达到5%的政党；其余归入其他政党，无党籍单列。按当前选举类别和地图范围核对候选人票数及有效票；资料不全的地区或届次不计算总体比例；同届多组无党籍候选人合并为同一类别，悬停可查看各候选人。'+(conf.office==='president'?'无党籍与连署统一为无党籍。':'')+(conf.office==='mayor'&&conf.level==='town'&&models.some(item=>item.year===2018)?'2018年台北市区级采用政大刊载的投票日资料，市级采用重计结果。':'');
  appendTrendCharts(out,voteRows,voteSeries,voteTitle,voteNote,{pct:true,voteHistory},conf.county);
  const voteWrap=node('div','history-table-wrap'),voteTable=node('table','history-candidate-table'),voteHead=node('thead'),voteHeader=node('tr');
  for(const heading of ['届次','当届县市','投票日期',...voteSeries.map(s=>s.name),'合计'])voteHeader.append(node('th','',heading));voteHead.append(voteHeader);voteTable.append(voteHead);
