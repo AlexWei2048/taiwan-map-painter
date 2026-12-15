@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
-  "revision": "0fb877dea81fc2de1c4c0099c6888501cab5bbe9",
+  "revision": "f0a8b47b09ee5dbfe8f33c848d19bd623dd3fcec",
   "scope": "所有县市",
   "before": {
     "partial": 2,
     "core": 30,
-    "conflict": 12,
-    "partial_verified": 12
+    "conflict": 13,
+    "partial_verified": 11
   },
   "after": {
     "partial": 2,
-    "core": 42,
-    "conflict": 12
+    "core": 41,
+    "conflict": 13
   },
   "conflictScopeCounts": {
-    "core": 11,
+    "core": 12,
     "ancillary": 1,
     "unclassified": 0
   },
@@ -1415,7 +1415,7 @@
       "status": "conflict",
       "conflictScope": "core",
       "conflictBreakdown": {
-        "core": 1,
+        "core": 2,
         "ancillary": 0
       },
       "rosterVerified": false,
@@ -1442,11 +1442,23 @@
       ],
       "coreGaps": [],
       "otherGaps": [],
-      "conflicts": [],
+      "conflicts": [
+        {
+          "county": "连江县",
+          "kind": "candidate_records",
+          "expected": "7 records",
+          "actual": "7 records",
+          "source": "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=P9AA@8>9:A888888iii(("
+        }
+      ],
       "geographicConflicts": [],
       "countyBlockers": [
         {
           "county": "新竹县",
+          "status": "conflict"
+        },
+        {
+          "county": "连江县",
           "status": "conflict"
         }
       ]
@@ -1455,11 +1467,11 @@
       "office": "township",
       "year": 2002,
       "scope": "所有县市",
-      "before": "partial_verified",
-      "status": "core",
-      "conflictScope": null,
+      "before": "conflict",
+      "status": "conflict",
+      "conflictScope": "core",
       "conflictBreakdown": {
-        "core": 0,
+        "core": 1,
         "ancillary": 0
       },
       "rosterVerified": true,
@@ -1469,9 +1481,22 @@
       "coverageGaps": [],
       "coreGaps": [],
       "otherGaps": [],
-      "conflicts": [],
+      "conflicts": [
+        {
+          "county": "连江县",
+          "kind": "candidate_records",
+          "expected": "8 records",
+          "actual": "8 records",
+          "source": "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=P:88:8>9:A888888iii(("
+        }
+      ],
       "geographicConflicts": [],
-      "countyBlockers": []
+      "countyBlockers": [
+        {
+          "county": "连江县",
+          "status": "conflict"
+        }
+      ]
     },
     {
       "office": "township",
