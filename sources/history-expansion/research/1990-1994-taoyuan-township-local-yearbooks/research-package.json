@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 2,
+  "batchId": "taoyuan-1990-1994-guishan-luzhu-township-intake",
+  "baseSha": "13f39997a08347862763dcb63ab90c823c4b6eb9",
+  "owner": "eggroll",
+  "status": "ready",
+  "tasks": [
+    {
+      "queue": "regular",
+      "taskId": "19f154f1a62889b7335e3185",
+      "scope": "1990-01-20 原桃園縣鄉鎮市長 龜山四項／蘆竹選民",
+      "state": "ready"
+    },
+    {
+      "queue": "regular",
+      "taskId": "33a764fb950cfb20a7c52332",
+      "scope": "1994-01-29 原桃園縣龜山鄉鄉長 已領未投",
+      "state": "ready"
+    }
+  ],
+  "files": [
+    {
+      "path": "raw/guishan.pdf",
+      "role": "raw",
+      "sha256": "be2c60e501adfa89d44942ecc08a39a29bea41190b6b8338d43d46f6aad6db01"
+    },
+    {
+      "path": "raw/luzhu.pdf",
+      "role": "raw",
+      "sha256": "7a05de4b9dd18c4c416c774e93c815dc0c532f58bdbe42c4c3d4b183b2bdc166"
+    },
+    {
+      "path": "taoyuan-intake-source.json",
+      "role": "evidence",
+      "sha256": "f097199b44c5dd034667bddbac75298db6417e8a6ca1e234b431c718697c1c71"
+    },
+    {
+      "path": "verified-source-rows.csv",
+      "role": "structured",
+      "sha256": "b3c848294cda1d5ab2167ae71d5915d40c9030922a4e127aaa410713e1115426"
+    },
+    {
+      "path": "yearbook-intake-candidate.json",
+      "role": "candidate",
+      "sha256": "3df2b9db3e07a1a8219be90beaa30bc2aac22715b8509757f86207a97bcd6c0e"
+    },
+    {
+      "path": "replay-yearbook-intake.py",
+      "role": "replay",
+      "sha256": "65d460ed8be6113ac0ee6d19a1baf2657c1221581feb5508bef48ecabe0ecb6e"
+    },
+    {
+      "path": "yearbook-reconciliation.json",
+      "role": "reconciliation",
+      "sha256": "40a0e109337761e411707df3e2f975c77919987570821413bc5a31691c2c0eb8"
+    },
+    {
+      "path": "yearbook-remaining.json",
+      "role": "remaining",
+      "sha256": "bc6f2f514deaa0f450a903be0ee8ba4a62ce19a75629c93a969b6e954cfc4784"
+    },
+    {
+      "path": "raw/luzhu_crosscheck.pdf",
+      "role": "raw",
+      "sha256": "291564cd4eed8d349cef04fd7a858eb32cddbd0c593a7684b5a5cf55ee305e53"
+    },
+    {
+      "path": "raw/pingzhen.pdf",
+      "role": "raw",
+      "sha256": "3f26d0bb46915573217c0abc826d044c0e7743e216ba79bc66e3d6e117ffe36f"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "guishan-p16",
+      "url": "https://ws.tycg.gov.tw/Download.ashx?n=5Y%2BD44CB6KGM5pS%2F57WE57mU6IiH5Zyw5pa56YG46IiJLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvOTIvUmVsRmlsZS8xMjE0My83MDI2NDAv5Y%2BD44CB6KGM5pS%2F57WE57mU6IiH5Zyw5pa56YG46IiJLnBkZg%3D%3D#page=16",
+      "locator": "龜山區志表3-7，第十一、十二屆",
+      "rawPath": "raw/guishan.pdf",
+      "primary": {
+        "cec": "unchecked",
+        "nccu": "unchecked",
+        "taiwanvotes": "unchecked"
+      }
+    },
+    {
+      "id": "luzhu-p5",
+      "url": "https://ws.tycg.gov.tw/Download.ashx?n=OTnlubTluqbomIbnq7nphInntbHoqIjopoHopr0tNC5wZGY%3D&u=LzAwMS9VcGxvYWQvODgvUmVsRmlsZS8xMjY4NC8xMTc5Njk0Lzk55bm05bqm6JiG56u56YSJ57Wx6KiI6KaB6Ka9LTQucGRm#page=5",
+      "locator": "蘆竹統計要覽表4-2第十一屆左頁選舉人數",
+      "rawPath": "raw/luzhu.pdf",
+      "primary": {
+        "cec": "unchecked",
+        "nccu": "unchecked",
+        "taiwanvotes": "unchecked"
+      }
+    },
+    {
+      "id": "luzhu-p6",
+      "url": "https://ws.tycg.gov.tw/Download.ashx?n=OTnlubTluqbomIbnq7nphInntbHoqIjopoHopr0tNC5wZGY%3D&u=LzAwMS9VcGxvYWQvODgvUmVsRmlsZS8xMjY4NC8xMTc5Njk0Lzk55bm05bqm6JiG56u56YSJ57Wx6KiI6KaB6Ka9LTQucGRm#page=6",
+      "locator": "蘆竹統計要覽表4-2第十一屆右頁票務異文",
+      "rawPath": "raw/luzhu.pdf",
+      "primary": {
+        "cec": "unchecked",
+        "nccu": "unchecked",
+        "taiwanvotes": "unchecked"
+      }
+    },
+    {
+      "id": "luzhu_crosscheck",
+      "url": "https://ws.tycg.gov.tw/Download.ashx?n=My7ooYzmlL%2FntYTnuZToiIflnLDmlrnpgbjoiIkucGRm&u=LzAwMS9VcGxvYWQvODgvUmVsRmlsZS8xMjY4NC8xMTgwMDc0LzMu6KGM5pS%2F57WE57mU6IiH5Zyw5pa56YG46IiJLnBkZg%3D%3D#page=6",
+      "locator": "改制後統計資料表3-2，第十一屆右頁，僅異文復驗",
+      "rawPath": "raw/luzhu_crosscheck.pdf",
+      "primary": {
+        "cec": "unchecked",
+        "nccu": "unchecked",
+        "taiwanvotes": "unchecked"
+      }
+    },
+    {
+      "id": "pingzhen",
+      "url": "https://ws.tycg.gov.tw/Download.ashx?n=MTA15bm057Wx6KiI5bm05aCxLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNzUvUmVsRmlsZS8xMTg0Ny82ODE1MjUvMTA15bm057Wx6KiI5bm05aCxLnBkZg%3D%3D#page=13",
+      "locator": "平鎮105年統計年報，任期表；僅旁證",
+      "rawPath": "raw/pingzhen.pdf",
+      "primary": {
+        "cec": "unchecked",
+        "nccu": "unchecked",
+        "taiwanvotes": "unchecked"
+      }
+    }
+  ],
+  "checks": [
+    {
+      "id": "1990-guishan",
+      "kind": "turnout",
+      "electorate": 53100,
+      "cast": 40258,
+      "valid": 39058,
+      "invalid": 1200
+    },
+    {
+      "id": "1994-guishan-existing",
+      "kind": "turnout",
+      "electorate": 53373,
+      "cast": 38228,
+      "valid": 37261,
+      "invalid": 967
+    }
+  ],
+  "candidates": [],
+  "specializedCandidate": {
+    "path": "yearbook-intake-candidate.json",
+    "manualReviewRequired": true
+  },
+  "remaining": [
+    "蘆竹年度統計互相承接，不能解決實投與有效、無效之和差1；保留三個原值及已領未投原印，不入庫、不補差。",
+    "1990平鎮任期和1994改制只作旁證；不增加候選人得票、正式推薦或選區邊界。",
+    "縣合計已上線，不修改County totals。主Chat需接入鄉級專用候選；通用v2不套用新鍵。"
+  ]
+}

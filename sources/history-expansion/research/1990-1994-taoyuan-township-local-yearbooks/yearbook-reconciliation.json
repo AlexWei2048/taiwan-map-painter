@@ -1,0 +1,37 @@
+{
+  "checks": [
+    {
+      "id": "1990-guishan",
+      "kind": "turnout",
+      "electorate": 53100,
+      "cast": 40258,
+      "valid": 39058,
+      "invalid": 1200
+    },
+    {
+      "id": "1994-guishan-existing",
+      "kind": "turnout",
+      "electorate": 53373,
+      "cast": 38228,
+      "valid": 37261,
+      "invalid": 967
+    }
+  ],
+  "luzhu": {
+    "difference": 1,
+    "asPrinted": {
+      "ballots_cast": 27680,
+      "valid_votes": 26983,
+      "invalid_votes": 696,
+      "issued_not_cast": 1,
+      "turnoutPct": "86.27",
+      "reason": "printed ballot components are short by one; neither edition is independent; none of these held values may land in runtime totals"
+    },
+    "action": "only electorate proposed; not a closed turnout group"
+  },
+  "counts": {
+    "required": 5,
+    "optional": 1,
+    "alreadyAdoptedCountyFour": 4
+  }
+}
