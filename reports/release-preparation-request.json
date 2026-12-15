@@ -1,30 +1,34 @@
 {
   "schemaVersion": 1,
-  "release": "release/20261215-initial-winners-region-families",
-  "base": "5492ebcde86dfecbeb898411b95123b6ca2f3de1",
+  "release": "release/20261215-historical-identity-intake",
+  "base": "3da8deacab881f4e97785583dd24d6fb378853a8",
   "applyTainanGenderCorrection": false,
   "applyCouncilZeroQuotaGroups": false,
   "applyPr157TaoyuanQuota": false,
   "applyPr634MiaoliNotices": false,
   "acceptedCandidates": [
     {
-      "commit": "8c9741e3c7b53dff512bcf025988a69a174f2abc",
-      "stageRun": 49541008925,
-      "sourceReplayRuns": [
-        49540383091
-      ],
-      "scope": "43 initial-election elected fields (42 true, 1 false), 425 unchanged; archived original SHA verified; direct URL unavailable, two variants held; no votes or seat totals changed"
+      "commit": "183211b9652202232bf90ab98ed84f77787bc3e1",
+      "stageRun": 49545299441,
+      "scope": "#343 effective name corrections 2 identities/64 mirrored fields; immutable raw and two held variants"
     },
     {
-      "commit": "1f8022dbb47346f2dca4bc2ed23cc2720041c6a3",
-      "stageRun": 49541152926,
-      "scope": "22 modern county family options and separate historical scopes/chart/CSV; no election data change"
+      "commit": "fd1fb019692090dd53ecf393f28f018e7d27cd99",
+      "scope": "#129 two incumbency corrections/4 mirrored fields; prior independent local official term evidence and exact reverse replay"
+    },
+    {
+      "commit": "57660cb6a3648a6242c671edb741c4670f355f3e",
+      "scope": "#465 one stale note only; winner records unchanged"
+    },
+    {
+      "commit": "ab1f26db188e1f0d806ca3940f50ccec3cb52df9",
+      "scope": "rebased with both #975 shared-file changes retained; closure receipts #425 and prior inventory"
     }
   ],
   "remaining": [
-    "#169 latest head ff517bf72b373acff18f676221075c94ddd1ca09 adds 71 pending, not accepted in this release",
-    "#168 55 candidate statuses; #516 26 overlap not double counted",
-    "#730 original reporting units not yet integrated; no mapping/boundary inference",
-    "full release CI and Pages required"
+    "#157 ten shared quota groups need dedicated runtime adapter and independent original notice verification",
+    "#343 two unresolved names; #129 other candidate fields remain",
+    "#465 other appointment evidence and full returns",
+    "#975 verified live; new candidate requires fresh complete regression and Pages"
   ]
 }
