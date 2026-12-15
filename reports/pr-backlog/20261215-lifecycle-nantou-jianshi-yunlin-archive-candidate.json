@@ -1,0 +1,276 @@
+{
+  "schemaVersion": 1,
+  "baseSha": "147b9a75922138f9891cc6a733819fcd0ddc7886",
+  "scope": "隔离候选：六件已部分吸收研究的原始档案精确补归档，非正式验收；#160独立正式数据预检",
+  "releaseLock": {
+    "pr": 965,
+    "head": "745298cef3268820ff7af83dcf3a0eee165c1c99"
+  },
+  "records": [
+    {
+      "number": 418,
+      "headSha": "8443859f7bc23ce9de52c76026f0c4c4a8f9c5af",
+      "githubState": "Open",
+      "implementationState": "evidence_partially_archived",
+      "files": [
+        {
+          "path": "reports/research-handoffs/1994-nantou-council-town-turnout.md",
+          "headBlob": "1e900e1398e5272da14589d0b906dab8815d5d46",
+          "mainBlob": null,
+          "comparison": "missing"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-nantou-council-town-turnout/district-derived.csv",
+          "headBlob": "390c59006a334e86b3f9dd465d83055c0afbcbd4",
+          "mainBlob": "390c59006a334e86b3f9dd465d83055c0afbcbd4",
+          "comparison": "identical"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-nantou-council-town-turnout/evidence.json",
+          "headBlob": "ef89556e6c007fe870eb1ec1eec848463aaccfc3",
+          "mainBlob": "ef89556e6c007fe870eb1ec1eec848463aaccfc3",
+          "comparison": "identical"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-nantou-council-town-turnout/town-as-printed.csv",
+          "headBlob": "c16610caa6ccfb86ef24a76adac6870e5742fc60",
+          "mainBlob": "c16610caa6ccfb86ef24a76adac6870e5742fc60",
+          "comparison": "identical"
+        },
+        {
+          "path": "sources/history-expansion/research/1994-nantou-council-town-turnout/verify.py",
+          "headBlob": "b1d5e1cb0b7d171d46d00d27c8bcb5f628eb8a79",
+          "mainBlob": null,
+          "comparison": "missing"
+        }
+      ],
+      "remaining": [
+        "乡镇原印统计不可分摊逐人票；山地重复计入、法定席次异文保留"
+      ],
+      "formalIncrement": 0,
+      "onlineIncrement": 0
+    },
+    {
+      "number": 413,
+      "headSha": "62207de16fa47d48a0737beb7c9f4cac4a1e85be",
+      "githubState": "Open",
+      "implementationState": "partial_formal_evidence_conflict_retained",
+      "files": [
+        {
+          "path": "reports/research-handoffs/20261208-jianshi1998-recount-statistics.md",
+          "headBlob": "ff3d80af63ffcdaee0ce5a2b2930a2f30876b0f4",
+          "mainBlob": null,
+          "comparison": "missing"
+        },
+        {
+          "path": "sources/history-expansion/research/1998-jianshi-recount-statistics/evidence.json",
+          "headBlob": "95482bb066a81a61e3baaa11618df41207a5478e",
+          "mainBlob": null,
+          "comparison": "missing"
+        },
+        {
+          "path": "sources/history-expansion/research/1998-jianshi-recount-statistics/original-counting-stations.csv",
+          "headBlob": "ea1163b72db22ad0a7f9ce4a1ecc5eba62016329",
+          "mainBlob": null,
+          "comparison": "missing"
+        },
+        {
+          "path": "sources/history-expansion/research/1998-jianshi-recount-statistics/verify.py",
+          "headBlob": "e58ca8ae5153da75afc1386fe25451e5029ea41d",
+          "mainBlob": null,
+          "comparison": "missing"
+        }
+      ],
+      "remaining": [
+        "正式重行公告及当选裁定未核，保留冲突任务 ff2909ec57bfd147ec8d2b1e",
+        "本轮未取得法院原件"
+      ],
+      "formalIncrement": 0,
+      "onlineIncrement": 0
+    },
+    {
+      "number": 483,
+      "headSha": "a87501831d18af3d90e3be04f7cd75df04442173",
+      "githubState": "Open",
+      "implementationState": "evidence_partially_archived",
+      "files": [
+        {
+          "path": "reports/research-handoffs/20261208-yunlin-kouhu-tuku-returns.md",
+          "headBlob": "c82116d7eb94119b30f54dd056663b1efbe61ab6",
+          "mainBlob": null,
+          "comparison": "missing"
+        },
+        {
+          "path": "sources/history-expansion/research/yunlin-kouhu-tuku-1990-1994/evidence.json",
+          "headBlob": "23e19fba36b612a441f3881f5748db653c0f7bbf",
+          "mainBlob": "23e19fba36b612a441f3881f5748db653c0f7bbf",
+          "comparison": "identical"
+        },
+        {
+          "path": "sources/history-expansion/research/yunlin-kouhu-tuku-1990-1994/verify.py",
+          "headBlob": "b4260b45f0880a9dc92a14b1186b1b23b038cd89",
+          "mainBlob": null,
+          "comparison": "missing"
+        }
+      ],
+      "remaining": [
+        "完整候选票表、推荐及其他未核字段按原队列保留"
+      ],
+      "formalIncrement": 0,
+      "onlineIncrement": 0
+    },
+    {
+      "number": 484,
+      "headSha": "dda9008ed0273b5d72739b9b16f552a5a4c54da6",
+      "githubState": "Open",
+      "implementationState": "evidence_partially_archived",
+      "files": [
+        {
+          "path": "reports/research-handoffs/1990-1994-yunlin-gukeng-beigang.md",
+          "headBlob": "56bf4cc86a3c5c3bfb8da289cb9e93371cc480b2",
+          "mainBlob": null,
+          "comparison": "missing"
+        },
+        {
+          "path": "sources/history-expansion/research/1990-1994-yunlin-gukeng-beigang/evidence.json",
+          "headBlob": "b38c910f8efb7e8f54e21e55fe368f5b5fc0a504",
+          "mainBlob": "b38c910f8efb7e8f54e21e55fe368f5b5fc0a504",
+          "comparison": "identical"
+        },
+        {
+          "path": "sources/history-expansion/research/1990-1994-yunlin-gukeng-beigang/town-profiles.csv",
+          "headBlob": "1d2c72b6be3a04939d04958eed4d7f2fa7e904f0",
+          "mainBlob": null,
+          "comparison": "missing"
+        },
+        {
+          "path": "sources/history-expansion/research/1990-1994-yunlin-gukeng-beigang/verify.py",
+          "headBlob": "d87580a2abb4ac83b18c3c85a0a5d73f53d9448d",
+          "mainBlob": null,
+          "comparison": "missing"
+        }
+      ],
+      "remaining": [
+        "完整候选票表、推荐及其他未核字段按原队列保留"
+      ],
+      "formalIncrement": 0,
+      "onlineIncrement": 0
+    },
+    {
+      "number": 487,
+      "headSha": "d9192f574956c6fa01e3f289be9f1ff33b1f303c",
+      "githubState": "Open",
+      "implementationState": "evidence_partially_archived",
+      "files": [
+        {
+          "path": "reports/research-handoffs/1990-1994-yunlin-dongshi-taixi.md",
+          "headBlob": "9d14ff281148e0b111947a222592e7d0b7c9db26",
+          "mainBlob": null,
+          "comparison": "missing"
+        },
+        {
+          "path": "sources/history-expansion/research/1990-1994-yunlin-dongshi-taixi/evidence.json",
+          "headBlob": "0239c4aa589ccb6e71bff99badb642a9bc4019ef",
+          "mainBlob": "0239c4aa589ccb6e71bff99badb642a9bc4019ef",
+          "comparison": "identical"
+        },
+        {
+          "path": "sources/history-expansion/research/1990-1994-yunlin-dongshi-taixi/profiles.csv",
+          "headBlob": "e29c27259237e68e6d35bc72b304021631e1f60f",
+          "mainBlob": "e29c27259237e68e6d35bc72b304021631e1f60f",
+          "comparison": "identical"
+        },
+        {
+          "path": "sources/history-expansion/research/1990-1994-yunlin-dongshi-taixi/verify.py",
+          "headBlob": "d01ee5da7519790579cd5b97edc9238eb0655f07",
+          "mainBlob": "d01ee5da7519790579cd5b97edc9238eb0655f07",
+          "comparison": "identical"
+        }
+      ],
+      "remaining": [
+        "完整候选票表、推荐及其他未核字段按原队列保留"
+      ],
+      "formalIncrement": 0,
+      "onlineIncrement": 0
+    },
+    {
+      "number": 490,
+      "headSha": "c8927db1e1bd42b0a80d65acba2fe2677e6f1546",
+      "githubState": "Open",
+      "implementationState": "evidence_partially_archived",
+      "files": [
+        {
+          "path": "reports/research-handoffs/1990-1994-yunlin-lunbei.md",
+          "headBlob": "7053d24773ac384aa2740687fc12f41751558f2a",
+          "mainBlob": null,
+          "comparison": "missing"
+        },
+        {
+          "path": "sources/history-expansion/research/1990-1994-yunlin-lunbei/evidence.json",
+          "headBlob": "bdf644b78f4fd907d8b2516cbc12d17f62e4d5c0",
+          "mainBlob": "bdf644b78f4fd907d8b2516cbc12d17f62e4d5c0",
+          "comparison": "identical"
+        },
+        {
+          "path": "sources/history-expansion/research/1990-1994-yunlin-lunbei/profile.csv",
+          "headBlob": "17d59acd10c589daac6412ba027c1c31433e07f4",
+          "mainBlob": "17d59acd10c589daac6412ba027c1c31433e07f4",
+          "comparison": "identical"
+        },
+        {
+          "path": "sources/history-expansion/research/1990-1994-yunlin-lunbei/verify.py",
+          "headBlob": "b658715059839ebcd02f65d6aa2f3672f35fa9a4",
+          "mainBlob": "b658715059839ebcd02f65d6aa2f3672f35fa9a4",
+          "comparison": "identical"
+        }
+      ],
+      "remaining": [
+        "完整候选票表、推荐及其他未核字段按原队列保留"
+      ],
+      "formalIncrement": 0,
+      "onlineIncrement": 0
+    }
+  ],
+  "archive": {
+    "files": 13,
+    "method": "exact existing Git blob, no execution of research scripts",
+    "stage": "candidate_only"
+  },
+  "candidate160": {
+    "number": 160,
+    "headSha": "d62556a570ff9f753285a8ef7ec9b8247203f159",
+    "taskKey": "719d920e5bbda1c5c716975d",
+    "target": "sources/history-expansion/township-taipei-1990-official.json",
+    "targetBlob": "ec415cdbf626519c3458c8e295fe8bfbd3748750",
+    "candidateBlob": "34a09b1555440802dee517bfd6f548c3a095bdf1",
+    "townMatches": 29,
+    "candidateRows": 78,
+    "fieldCandidates": 119,
+    "countySums": {
+      "registered_voters": 1752767,
+      "ballots_cast": 1146382,
+      "valid_votes": 1100600,
+      "invalid_votes": 45782
+    },
+    "state": "preflight_passed_source_replay_and_loader_required",
+    "remaining": [
+      "官方PDF入口可见但两页截图失败，容器DNS无法重取；未独立确认原件指纹",
+      "history-coverage.js taipeiTownship1990Coverage 明确拒绝 statistics 对象和县级三项非null，且全域聚合四项完整数硬编码；需专用接线与审计测试",
+      "保留中和原印58.26与复算58.30"
+    ],
+    "formalIncrement": 0,
+    "onlineIncrement": 0
+  },
+  "gain": {
+    "formalFields": 0,
+    "voteCells": 0,
+    "mappings": 0,
+    "exactBoundaries": 0,
+    "online": 0
+  },
+  "limitations": [
+    "四云林PR前轮已核JSON，未重复对账；本轮仅准备缺失归档",
+    "#413研究CSV和正式原始所表需逐值比对（已读取两表相同），司法重验不覆盖原公告",
+    "#418/#413/#483/#484/#487/#490 不自动结案；原件复验、正式字段与发布状态依各自剩余范围"
+  ]
+}
