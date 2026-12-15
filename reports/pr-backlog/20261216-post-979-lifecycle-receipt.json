@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "base": "a1045b2e2fdfc67e080d4f26afc8848acc300b04",
+  "scan": {
+    "total": 979,
+    "open": 220,
+    "merged": 393,
+    "closedUnmerged": 366,
+    "duplicate": 0,
+    "method": "REST open/closed full pagination; merged_at classification"
+  },
+  "verifiedRelease": {
+    "pr": 979,
+    "commit": "a1045b2e2fdfc67e080d4f26afc8848acc300b04",
+    "releaseReady": 49578301514,
+    "visual": 49578301621,
+    "pages": 49581073352,
+    "live": 49581077932
+  },
+  "closedDuplicateResearch": [
+    {
+      "pr": 843,
+      "head": "e542493ddc64512bf60b0492a3ccbffad0f8b198",
+      "successor": 889,
+      "records": 17,
+      "receipt": 7741058521
+    },
+    {
+      "pr": 844,
+      "head": "942712e27ec85253aafef9b138cbc25c2e762aff",
+      "successor": 889,
+      "records": 10,
+      "receipt": 7741061422
+    },
+    {
+      "pr": 845,
+      "head": "db90c46886422d31f43b706ed4ad33d3a5c8a0a7",
+      "successor": 889,
+      "records": 4,
+      "receipt": 7741063838
+    }
+  ],
+  "candidate": {
+    "pr": [
+      873,
+      777
+    ],
+    "commit": "26d1287a2658ac0e1f391d866c6a9b986bbf53a0",
+    "replay": 49582010278,
+    "build": 49583425182,
+    "status": "accepted_candidate_not_live"
+  },
+  "automation": {
+    "pr": 980,
+    "head": "1288260e84a31745d3ccf00bcdd4f49b8013f7ad",
+    "ci": 49583144365,
+    "status": "scoped_test_pass_not_live"
+  },
+  "limitations": [
+    "full lifecycle metadata scan, not complete field-level implementation audit",
+    "successor #889 remains open; no geography formal gain",
+    "#817 evidence-only archive separately queued"
+  ]
+}

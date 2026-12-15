@@ -124,3 +124,16 @@ test('Yunlin station archive preserves three ballot denominators and exposes dis
  for(const office of ['mayor','township','council']){const r=index.regular.find(x=>x.year===2026&&x.countyCode==='10009'&&x.ballot==='regional'&&x.office===office);assert.equal(r.precinctFile,a.groups[office].file);assert.equal(r.precinctVoteCells,a.groups[office].voteCells);assert.equal(r.precinctStationRows,638);assert.equal(r.precinctGrain,'station_ballot_not_village');}
  for(const r of index.regular.filter(x=>x.year===2026&&x.countyCode==='10009'&&x.ballot!=='regional'))assert.ok(!String(r.precinctFile).includes('regional-yunlin'));
 });
+
+test('Five-county indigenous station archives remain separate from village and printed reporting grains',()=>{
+ const fs=require('node:fs'),path=require('node:path'),read=p=>JSON.parse(fs.readFileSync(path.resolve(__dirname,'..',p),'utf8'));
+ const a=require('../scripts/indigenous-station-intake.cjs').audit(read);
+ assert.deepEqual([a.stationRows,a.voteCells,a.statisticsFields,a.districts,a.compositeRows],[4368,11884,17472,11,228]);
+ assert.deepEqual([a.newVillageVoteCells,a.newVillageMappings,a.newExactBoundaries],[0,0,0]);
+ for(const [key,g] of Object.entries(a.groups)){
+  const [countyCode,ballot]=key.split(':');const r=index.regular.find(x=>x.year===2026&&x.office==='council'&&x.countyCode===countyCode&&x.ballot===ballot);
+  assert.ok(r,key);assert.equal(r.precinctFile,g.file);assert.equal(r.precinctVoteCells,g.voteCells);assert.equal(r.precinctGrain,'station_ballot_not_village');assert.equal(r.precinctStationRows,g.stationRows);
+  assert.ok(read(g.file).stations.every(s=>s.unitId===null));
+ }
+ assert.equal(index.summary.indigenous2026PrecinctVoteCells,11884);
+});
