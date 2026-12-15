@@ -389416,6 +389416,27 @@
     "voteCells": 2500,
     "statisticsFields": 1212
   },
+  "changhuaExecutivePrecinctIntake": {
+    "file": "assets/village-precincts/2026-changhua-executive-intake.json",
+    "groups": {
+      "mayor": {
+        "file": "assets/village-precincts/2026-mayor-regional-changhua.json",
+        "stationRows": 1087,
+        "voteCells": 4348,
+        "statisticsFields": 4348
+      },
+      "township": {
+        "file": "assets/village-precincts/2026-township-regional-changhua.json",
+        "stationRows": 1087,
+        "voteCells": 2317,
+        "statisticsFields": 4348
+      }
+    },
+    "stationRows": 2174,
+    "voteCells": 6665,
+    "statisticsFields": 8696,
+    "differentRegisteredStationCount": 716
+  },
   "councilPrintedReportingUnits": {
     "file": "assets/village-precincts/2026-council-reporting-intake.json",
     "grain": "original_printed_reporting_unit_not_legal_village_mapping",
@@ -389752,6 +389773,9 @@
     "kinmen2026LocalPrecinctVoteCells": 2500,
     "kinmen2026LocalPrecinctStationRows": 303,
     "kinmen2026LocalStatisticsFields": 1212,
+    "changhua2026ExecutivePrecinctVoteCells": 6665,
+    "changhua2026ExecutivePrecinctStationRows": 2174,
+    "changhua2026ExecutiveStatisticsFields": 8696,
     "council2026PrintedReportingUnits": 2809,
     "council2026PrintedStatisticsFields": 11236,
     "council2026PrintedNoPriorPartialGroups": 1995,
