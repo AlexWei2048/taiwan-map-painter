@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 2,
+  "batchId": "pr883-hualien-county-recount",
+  "baseSha": "a595bef511efc4975388b47ab079b7719e4563f0",
+  "owner": "eggroll",
+  "tasks": [
+    {
+      "queue": "regular",
+      "taskId": "court-recount:2026-12-14:mayor:10015",
+      "scope": "既有PR的2026花蓮縣長統計版本；研究鍵、非宣稱正式taskId",
+      "state": "researching"
+    }
+  ],
+  "files": [
+    {
+      "path": "court-115-039.pdf",
+      "role": "raw",
+      "sha256": "bc9e8902afaa22607045e1c1cccf1b3c82eda7617a94da99cfa63def7f4d6bd5"
+    },
+    {
+      "path": "cec-turnout.txt",
+      "role": "raw",
+      "sha256": "7dc4569470439c31c1711835dda47782a7eae138238f6320f79040f0b2dba31d"
+    },
+    {
+      "path": "county-scope.tsv",
+      "role": "structured",
+      "sha256": "f662d199f1c8ddaf06a7de334afd4658f84ac59e414902ec2395ca327f963c0e"
+    },
+    {
+      "path": "county-recount-sources.json",
+      "role": "evidence",
+      "sha256": "3d9033fe171cf01646a71d0f7602d35b3fd91f60b929145e26147b6d6d4a30b5"
+    },
+    {
+      "path": "county-recount-control.json",
+      "role": "reconciliation",
+      "sha256": "f2101ed18e3eca3aaeb095d159dc9aeb81981029183fe352420cb85663f8b0ec"
+    },
+    {
+      "path": "county-recount-versions.json",
+      "role": "candidate",
+      "sha256": "8f90a6c1286baf7efd1d0c45c20c64cbbd61d33306c8ad472d9d6e2b5e045a61"
+    },
+    {
+      "path": "verify-county-recount.py",
+      "role": "replay",
+      "sha256": "f03037c29e0fa31abbab69ae49675c5a843c8516371670e10d809ab239dd5901"
+    },
+    {
+      "path": "COUNTY-RECOUNT-HANDOFF.md",
+      "role": "remaining",
+      "sha256": "9f2cfda2311b2ed95bb4f45b458f488457fc962affb9a1a453676aaaa26361d9"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "court",
+      "url": "https://www.judicial.gov.tw/tw/dl-280376-468691bb5de447a885ec000a67ac4b61.html",
+      "locator": "物理第1頁，第1–2段；第2頁僅續載通知",
+      "rawPath": "court-115-039.pdf",
+      "primary": {
+        "nccu": "unchecked",
+        "taiwanvotes": "unchecked",
+        "cec": "unchecked"
+      }
+    },
+    {
+      "id": "cec",
+      "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/10015000000000000.html",
+      "locator": "初次開票，縣級投開票概況",
+      "rawPath": "cec-turnout.txt",
+      "primary": {
+        "nccu": "unchecked",
+        "taiwanvotes": "unchecked",
+        "cec": "record"
+      }
+    }
+  ],
+  "checks": [
+    {
+      "id": "initial",
+      "kind": "turnout",
+      "electorate": 264472,
+      "cast": 169944,
+      "valid": 167302,
+      "invalid": 2642
+    },
+    {
+      "id": "court-candidate-sum",
+      "kind": "sum",
+      "parts": [
+        41006,
+        62548,
+        62786,
+        621
+      ],
+      "total": 166961
+    },
+    {
+      "id": "court-counted-ballots-arithmetic",
+      "kind": "sum",
+      "parts": [
+        166961,
+        2993
+      ],
+      "total": 169954
+    }
+  ],
+  "candidates": [],
+  "remaining": [
+    "No station, village or township recount numbers published in the court release.",
+    "Do not label either arithmetic total or the unclassified 20-ballot residual as a separately reported count.",
+    "Preserve official initial version and original station/village ties until separately adjudicated."
+  ]
+}
