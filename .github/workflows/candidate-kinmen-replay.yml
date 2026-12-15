@@ -1,0 +1,28 @@
+name: Candidate Kinmen original replay
+on:
+  push:
+    branches: ['chat/20261215-kinmen-precinct-lifecycle']
+    paths: ['scripts/verify_kinmen_precinct_original.py','assets/village-precincts/2026-kinmen-local-intake.json']
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Read original PDF, replay all three ballots
+        run: |
+          command -v pdftotext || (sudo apt-get update -qq && sudo apt-get install -y poppler-utils)
+          python3 scripts/verify_kinmen_precinct_original.py
+      - name: Reconcile current formal villages and contests
+        run: node scripts/kinmen-precinct-audit.cjs
+      - name: Validate candidate runtime syntax
+        run: |
+          node --check history-coverage.js
+          node --check scripts/village-evaluation.cjs
