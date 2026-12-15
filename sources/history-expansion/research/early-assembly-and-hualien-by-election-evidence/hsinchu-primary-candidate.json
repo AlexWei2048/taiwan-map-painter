@@ -1,0 +1,57 @@
+{
+  "state": "verified_metadata_candidate_not_published",
+  "scopeKey": "1998-04-25|新竹市|新竹市選舉區",
+  "associatedResearchTaskId": "national-assembly-by-election:1998-04-25:新竹市:official-return-verification",
+  "file": "sources/history-expansion/national-assembly-by-elections-staging.json",
+  "baselineSha256": "c75e5ee03fac01e6c98684ecef56eb58b5edf21fa211094bcf67c86fe45c5f52",
+  "evidence": {
+    "source": "https://web.cec.gov.tw/api/file/e55806e9-56a4-4447-acf3-f98db9beeb00.pdf",
+    "sha256": "00ff92dab2811c3cf556e8995a1ffaa18dce053e7e794c31a7381b7db51a9109",
+    "statisticsAndCandidatePage": 1,
+    "certificationPages": [
+      3,
+      4,
+      5
+    ]
+  },
+  "fields": [
+    {
+      "pointer": "/records/2/verification",
+      "expected": "candidate-registration-primary; returns-secondary",
+      "value": "official-votes-and-winners; other-fields-secondary"
+    },
+    {
+      "pointer": "/records/2/officialReturnEvidence/status",
+      "expected": "research-primary-transcription-crosschecked; independent-original-review-pending",
+      "value": "primary-original-independent-replay-verified"
+    }
+  ],
+  "direct": {
+    "candidateVotes": [
+      22363,
+      12162
+    ],
+    "registeredVoters": 234589,
+    "ballotsCast": 35240,
+    "turnoutPublishedPercent": 15.02
+  },
+  "derived": {
+    "validVotes": 34525,
+    "invalidVotes": 715
+  },
+  "unchanged": [
+    "votes",
+    "elected",
+    "ballot_number",
+    "party",
+    "gender",
+    "incumbent",
+    "all other records"
+  ],
+  "open": [
+    "signed winner notice",
+    "full town returns",
+    "separate official valid/invalid values",
+    "independent three-source confirmation"
+  ]
+}
