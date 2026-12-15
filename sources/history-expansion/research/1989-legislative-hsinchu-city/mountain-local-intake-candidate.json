@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "baseSha": "4b7d8aaa212d3e40be660adb95e8a93f0833afe3",
+  "targetFile": "sources/history-expansion/legislative-1989-secondary-staging.json",
+  "status": "review-only-city-local-reporting",
+  "taskId": "136f4fa78d6e869fa24b867d",
+  "relatedTasks": [
+    "27af7a38bbb4db576fbf152c"
+  ],
+  "electionDate": "1989-12-02",
+  "office": "legislative",
+  "nature": "regular",
+  "electorate": "mountain",
+  "originalDistrict": "山地山胞選舉區",
+  "reportingCounty": "新竹市",
+  "grain": "city-local-only",
+  "candidatePersonalVotes": [
+    {
+      "ballotNumber": 1,
+      "candidateName": "陳正樹",
+      "votes": 2,
+      "field": "votes_in_city_reporting_scope",
+      "oldValue": {
+        "state": "not_connected"
+      },
+      "nationwideReferenceVotes": 6288,
+      "sourceId": "hsinchu-820-table-3-5"
+    },
+    {
+      "ballotNumber": 2,
+      "candidateName": "高天來",
+      "votes": 68,
+      "field": "votes_in_city_reporting_scope",
+      "oldValue": {
+        "state": "not_connected"
+      },
+      "nationwideReferenceVotes": 18063,
+      "sourceId": "hsinchu-820-table-3-5"
+    },
+    {
+      "ballotNumber": 3,
+      "candidateName": "蔡金福",
+      "votes": 1,
+      "field": "votes_in_city_reporting_scope",
+      "oldValue": {
+        "state": "not_connected"
+      },
+      "nationwideReferenceVotes": 1560,
+      "sourceId": "hsinchu-820-table-3-5"
+    },
+    {
+      "ballotNumber": 4,
+      "candidateName": "華加志",
+      "votes": 7,
+      "field": "votes_in_city_reporting_scope",
+      "oldValue": {
+        "state": "not_connected"
+      },
+      "nationwideReferenceVotes": 23129,
+      "sourceId": "hsinchu-820-table-3-5"
+    },
+    {
+      "ballotNumber": 5,
+      "candidateName": "林天生",
+      "votes": 7,
+      "field": "votes_in_city_reporting_scope",
+      "oldValue": {
+        "state": "not_connected"
+      },
+      "nationwideReferenceVotes": 10683,
+      "sourceId": "hsinchu-820-table-3-5"
+    },
+    {
+      "ballotNumber": 6,
+      "candidateName": "林文正",
+      "votes": 3,
+      "field": "votes_in_city_reporting_scope",
+      "oldValue": {
+        "state": "not_connected"
+      },
+      "nationwideReferenceVotes": 1553,
+      "sourceId": "hsinchu-820-table-3-5"
+    }
+  ],
+  "formalCityStats": {
+    "registered_voters": 165,
+    "ballots_cast": 93,
+    "valid_votes": 88,
+    "invalid_votes": 5
+  },
+  "unchangedNationwide": true,
+  "legalAdditionalSeats": 0,
+  "heldPlains": {
+    "candidatePrintedSubtotal": 48,
+    "existingCityValidVotes": 57,
+    "unallocated": 9,
+    "status": "conflict_hold_no_distribution"
+  },
+  "notes": [
+    "地方志轉錄，表內山地6人只為新竹市全部地方票的可審候選，並非全域得票。",
+    "不改區域兩個票數異文；不把黨籍配對當正式推薦。"
+  ]
+}
