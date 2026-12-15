@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "releasePR": 951,
+  "reviewedResearchPR": 157,
+  "preCorrectionBase": "a595bef511efc4975388b47ab079b7719e4563f0",
+  "failedHead": "15cca7eea9838da11b67b346da0464530ce22928",
+  "failureRun": 49451583820,
+  "failedTest": "Council town detail validates all candidates and preserves base 2022",
+  "oldBaseSnapshotSha256": "932854cb226a21728cc8e227c7bfa6a3dafc3cb85c4c30b73b1c9e5723950336",
+  "newBaseSnapshotSha256": "ab8e30648e7403438190988f54ff268f1b2e6b1bd530b3d0f4ef95a5ca0f2910",
+  "archiveOldBlob": "567023fad9d8671dc7edae4bbbb2de0951a11e0d",
+  "archiveNewBlob": "9d9ef92194176d840491bff106991b3b9d89b8d4",
+  "archiveContests": 215,
+  "archiveRows": 5349,
+  "scope": "Only baseSnapshotSha256 changes in archive; every row, per-contest source_snapshot_sha256 and historical audit retained. Required tests unchanged; additional regression test checks both quota mirrors and archived source provenance.",
+  "status": "candidate-pending-ci"
+}
