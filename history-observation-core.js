@@ -45,7 +45,7 @@ function selectVillageDatasets(manifest,office,year,nature='regular'){
  const datasets=Array.isArray(manifest?.datasets)?manifest.datasets:[];
  return datasets.filter(d=>d.office===office&&Number(d.year)===Number(year)&&(d.nature||'regular')===nature);
 }
-function candidateRecords(s,o){return select(s,o).flatMap(({contest:c,rows})=>rows.map(r=>({year:Number(String(c.election_date||'').slice(0,4))||s.year,office:o,routeYear:s.year,contestId:c.contest_id,ballot:c.electorate||'regional',county:c.county_name,district:c.district_name,name:r.candidate_name,party:r.party_name,number:r.ballot_number,votes:valid(r.votes)?r.votes:null,share:valid(r.votes)&&valid(c.valid_votes)&&c.valid_votes>0?r.votes/c.valid_votes*100:null,elected:typeof r.elected_official==='boolean'?r.elected_official:null,incumbent:typeof r.incumbent_at_election==='boolean'?r.incumbent_at_election:null,evidence:r.incumbent_evidence||r.incumbent_source||null,evidenceMethod:r.incumbent_source_method||null})))}
+function candidateRecords(s,o){return select(s,o).flatMap(({contest:c,rows})=>rows.map(r=>({year:Number(String(c.election_date||'').slice(0,4))||s.year,date:c.election_date||null,office:o,routeYear:s.year,contestId:c.contest_id,ballot:c.electorate||'regional',county:c.county_name,district:c.district_name,name:r.candidate_name,party:r.party_name,number:r.ballot_number,votes:valid(r.votes)?r.votes:null,share:valid(r.votes)&&valid(c.valid_votes)&&c.valid_votes>0?r.votes/c.valid_votes*100:null,elected:typeof r.elected_official==='boolean'?r.elected_official:null,incumbent:typeof r.incumbent_at_election==='boolean'?r.incumbent_at_election:null,evidence:r.incumbent_evidence||r.incumbent_source||null,evidenceMethod:r.incumbent_source_method||null})))}
 function matching(s,o,name,n=norm,partial=false){const q=n(name);if(!q)return [];return candidateRecords(s,o).filter(r=>partial?n(r.name).includes(q):n(r.name)===q)}
 // List nominees are persons, not party-vote rows. Personal votes are not applicable.
 function listCandidateRecords(m,expectedNominationCount=null){
@@ -60,7 +60,7 @@ function listCandidateRecords(m,expectedNominationCount=null){
  return out;
 }
 // A timeline groups written names only; no inferred personal identity.
-function timelineRecords(rows,n=norm){const groups=new Map();for(const r of rows){if(r.ballot==='party'&&!r.listCandidate||!n(r.name))continue;const k=n(r.name);if(!groups.has(k))groups.set(k,[]);groups.get(k).push(r)}return [...groups].map(([name,records])=>({name,records:[...records].sort((a,b)=>a.year-b.year||Object.keys(offices).indexOf(a.office)-Object.keys(offices).indexOf(b.office)||String(a.county).localeCompare(String(b.county))||String(a.district).localeCompare(String(b.district)))}))}
+function timelineRecords(rows,n=norm){const groups=new Map();for(const r of rows){if(r.ballot==='party'&&!r.listCandidate||!n(r.name))continue;const k=n(r.name);if(!groups.has(k))groups.set(k,[]);groups.get(k).push(r)}return [...groups].map(([name,records])=>({name,records:[...records].sort((a,b)=>a.year-b.year||String(a.date||'').localeCompare(String(b.date||''))||Object.keys(offices).indexOf(a.office)-Object.keys(offices).indexOf(b.office)||String(a.county).localeCompare(String(b.county))||String(a.district).localeCompare(String(b.district)))}))}
 function evolutionLeader(entry,metric){
  if(!entry?.complete||!['seats','votes'].includes(metric)||metric==='seats'&&!valid(entry.seats))return [];
  const ps=Object.entries(entry.parties||{});if(!ps.length||ps.some(([p,v])=>!p||/缺失|待核|未知/.test(p)||!valid(v[metric])))return [];
