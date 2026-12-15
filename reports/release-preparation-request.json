@@ -1,23 +1,33 @@
 {
   "schemaVersion": 1,
-  "release": "release/20261215-xindian-incumbency",
-  "base": "34ceb74dca41409d255fe4306c119ff4fe60f720",
+  "release": "release/20261215-kinmen-precinct-lifecycle",
+  "base": "a76456208f6e3eb5d55061527d10b92d0f0e07f0",
   "applyTainanGenderCorrection": false,
   "applyCouncilZeroQuotaGroups": false,
   "applyPr157TaoyuanQuota": false,
   "applyPr634MiaoliNotices": false,
   "acceptedCandidates": [
     {
-      "pr": 660,
-      "head": "d21055580ab68512c5d044c03308f14c8c3d1b65",
-      "receipt": "7704787197/7722443043/7723186429",
-      "scope": "three partial incumbency fields; two mirrors and strict loader; no official roster upgrade"
+      "commit": "18e648f0a4a88ee7461c8972db523aa0cdf6aafd",
+      "replayRun": 49493541867,
+      "scope": "2026 Kinmen three ballots; 2500 station cells/303 station-ballot/1212 stats; existing village control only"
+    },
+    {
+      "pr": 163,
+      "head": "4f3bc0266fcc39fc2643f410d97b2622411858b3",
+      "scope": "6 exact evidence blobs, no value update"
+    },
+    {
+      "pr": 116,
+      "head": "39b396db57c26e7acbb57810fbcc48a49e574bea",
+      "scope": "3 exact evidence blobs, no value update"
     }
   ],
   "remaining": [
-    "#377/#392 winner notice and original village version isolation required",
-    "#335 by-election village route",
-    "#660 official tickets, remaining candidate fields and turnout"
+    "historical boundaries and village codes",
+    "other two primary sources at station grain",
+    "2004 Kaohsiung full original returns and nominations",
+    "1992 remaining historical source fields"
   ],
   "preparationRevision": 1
 }
