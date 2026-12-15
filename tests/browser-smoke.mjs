@@ -1370,9 +1370,9 @@ test('Free regional legislators use a single unframed regional-only map and show
 test('2022 council uses all historical district geometries and actual elected seat symbols',async t=>{
  const page=await pageFor(t);await openHistory2022Fixture(page);await page.locator('#historyOffice').selectOption('council');
  await page.waitForFunction(()=>document.querySelector('#historySummary').textContent.includes('910席'));
- await page.locator('#historyViewOverview').click();await page.waitForFunction(()=>document.querySelectorAll('.history-overview-card').length===8);
+ await page.locator('#historyViewOverview').click();await page.waitForFunction(()=>document.querySelectorAll('.history-overview-card').length===9);
  assert.deepEqual(await page.locator('#historyOverviewCards .history-overview-card > span').allTextContents(),
-  ['选举人数','投票人数','投票率','有效票','无效票','有效率','候选人数','当选人数']);
+  ['选举人数','投票人数','投票率','有效票','无效票','有效率','候选人数','当选人数','当选率']);
  assert.equal(await page.locator('#historyOverviewCharts .history-chart-card').count(),4);
  assert.deepEqual(await page.locator('#historyOverviewCharts .history-chart-card h4').allTextContents(),
   ['区域议员','平地少数民族议员','山地少数民族议员','候选与当选对比']);
@@ -1530,7 +1530,7 @@ test('2022 vote percentage and absolute-count maps have distinct color ranges an
  assert.match(votes.summary,/得票数分级/);
  assert.doesNotMatch(votes.legend,/按得票率着色|按得票数着色/);
  assert.doesNotMatch(votes.legend,/参考|中位数换算/);
- assert.match(votes.legend,/蒋万安｜中国国民党（42\.29%）/,'A candidate summary keeps its verified overall share without adding a percent axis');
+ assert.match(votes.legend,/蒋万安｜中国国民党\s*✓\s*当选（42\.29%）/,'A candidate summary keeps its verified overall share without adding a percent axis');
  assert.match(votes.exportName,/得票数/);
  assert.equal(votes.stops.length,6);
  assert.notEqual(votes.fill,'#edf1e9');
@@ -1838,9 +1838,9 @@ test('2022 actual result overview has responsive metrics and turnout visualizati
  await page.waitForFunction(()=>History2022View.office()==='mayor'&&History2022View.year()===2022);
  await page.locator('#historyCounty').selectOption({label:'台北市'});
  await page.locator('#historyViewOverview').click();
- await page.waitForFunction(()=>document.querySelectorAll('#historyOverviewCards .history-overview-card').length===8);
+ await page.waitForFunction(()=>document.querySelectorAll('#historyOverviewCards .history-overview-card').length===9);
  const labels=await page.locator('#historyOverviewCards .history-overview-card > span').allTextContents();
- assert.deepEqual(labels,['选举人数','投票人数','投票率','有效票','无效票','有效率','候选人数','当选人数']);
+ assert.deepEqual(labels,['选举人数','投票人数','投票率','有效票','无效票','有效率','候选人数','当选人数','当选率']);
  assert.equal(await page.locator('#historyOverviewCharts .history-chart-card').count(),3);
  assert.deepEqual(await page.locator('#historyOverviewCharts .history-chart-card h4').allTextContents(),
   ['投票参与','选票有效情况','候选与当选对比']);
@@ -1850,6 +1850,7 @@ test('2022 actual result overview has responsive metrics and turnout visualizati
  assert.notEqual(summary[0],'暂无资料');
  assert.notEqual(summary[1],'暂无资料');
  assert.match(summary[2],/\d+\.\d{2}%/);
+ assert.equal(summary[8],(100*Number(summary[7].replaceAll(',',''))/Number(summary[6].replaceAll(',',''))).toFixed(2)+'%');
  const layout=await page.evaluate(()=>{
   const visuals=document.querySelector('#historyOverviewCharts');
   const cards=[...visuals.querySelectorAll('.history-chart-card')];
@@ -2077,7 +2078,7 @@ test('2022 mayor legend shows candidate name only in a specific county and stays
  assert.doesNotMatch(await page.locator('#legend').textContent(),/蒋万安/,'nationwide county mayor party map remains party-only');
  await page.locator('#historyCounty').selectOption({label:'台北市'});
  let legend=await page.locator('#legend').textContent();
- assert.match(legend,/蒋万安｜中国国民党（1席）（42\.29%）/);
+ assert.match(legend,/蒋万安｜中国国民党\s*✓\s*当选（1席）（42\.29%）/);
  assert.match(await exportSvg(page),/蒋万安｜中国国民党/);
  await openHistoryMapSettings(page);await page.locator('#historyMetric').selectOption('share');
  legend=await page.locator('#legend').textContent();
