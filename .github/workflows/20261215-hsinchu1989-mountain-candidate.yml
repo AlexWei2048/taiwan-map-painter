@@ -1,0 +1,17 @@
+name: 1989 Hsinchu mountain county isolated check
+on:
+  push:
+    branches: [chat/20261215-hsinchu1989-mountain-city-candidate]
+permissions:
+  contents: read
+jobs:
+  scoped-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node --test tests/history-legislative-1989-mountain-city.test.cjs tests/history-legislative-1989-local-returns.test.cjs tests/history-legislative-1989-source.test.cjs tests/history-early-legislative-map.test.cjs
