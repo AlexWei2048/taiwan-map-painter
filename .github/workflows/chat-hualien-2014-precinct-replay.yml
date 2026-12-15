@@ -1,0 +1,34 @@
+name: 2014 Hualien independent precinct replay
+on:
+  push:
+    branches: [chat/20261215-hualien-2014-precinct-replay]
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install PDF extractor
+        run: sudo apt-get update -qq && sudo apt-get install -y poppler-utils
+      - name: Independently download and replay official documents
+        shell: bash
+        run: |
+          set -euo pipefail
+          tmp=$(mktemp -d)
+          cp -a sources/history-expansion/research/2014-hualien-mayor-precinct-villages "$tmp/mayor"
+          cp -a sources/history-expansion/research/2014-hualien-council-precinct-villages "$tmp/council"
+          curl --fail --location --retry 2 --max-time 120 'https://web.cec.gov.tw/api/file/75b10f79-c5f4-4105-96fa-540dcce792d8.pdf' -o "$tmp/mayor/cec-precinct-votes.pdf"
+          curl --fail --location --retry 2 --max-time 120 'https://web.cec.gov.tw/api/file/69eef8ce-540a-491b-b4bf-ecf3731765e3.pdf' -o "$tmp/council/cec-precinct-votes.pdf"
+          printf '%s  %s\n' 4e93cc6572d9b6a03ab9d6d51b2325049b1e0016fad0f3223eb267f7a663c7e5 "$tmp/mayor/cec-precinct-votes.pdf" be88b35c6cb812ffcb0f54230439f75061902c58ccb9056d0308528e58bd3e0c "$tmp/council/cec-precinct-votes.pdf" | sha256sum -c -
+          env -i PATH="$PATH" HOME="$tmp" python "$tmp/mayor/verify.py" "$PWD/assets/history-local-2014.json"
+          env -i PATH="$PATH" HOME="$tmp" python "$tmp/council/verify.py" "$PWD/assets/history-local-2014.json" "$PWD/assets/history-council-town-2014.json" "$tmp/council/cec-precinct-votes.pdf"
+          python scripts/replay_hualien_2014_candidate.py "$tmp" "$RUNNER_TEMP/hualien-candidate"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hualien-2014-precinct-candidate
+          path: ${{ runner.temp }}/hualien-candidate
+          if-no-files-found: error
