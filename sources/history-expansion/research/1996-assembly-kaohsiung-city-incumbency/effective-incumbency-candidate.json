@@ -1,0 +1,256 @@
+{
+  "status": "evidence_verified_needs_effective_field_routing",
+  "taskId": "95071c69f6749ae75fde728a",
+  "relatedConflictTaskId": "14130cecac8d9396690fe631",
+  "electionDate": "1996-03-23",
+  "office": "national-assembly",
+  "electorate": "regional",
+  "historicalCounty": "高雄市",
+  "effectiveField": "incumbent_at_election",
+  "rawPath": "sources/history-expansion/national-assembly-1996-regional-raw-reconciled.json",
+  "rawSha256": "1a5f2dddfb2856b296205362d3f9f7dc4d2bb206fce1631246b209986fb355cf",
+  "adapterPath": "history-assembly-1996.js",
+  "adapterSha256": "9b3b45c2244addf2b707c85bc2df6b0dd0096ec6f479d5e0a433ea962e92659f",
+  "evidenceSources": {
+    "nccu_candidate": {
+      "url": "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=K9AA%3EI8888888888iii%28%28",
+      "sha256": "58ee5dbe1b82cc6498cf5f51d1153f83320ac144c17dd5af8fe6176b14ee2fc1"
+    },
+    "cec_北": {
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/06%E9%AB%98%E9%9B%84%E5%B8%82/01%E9%AB%98%E9%9B%84%E5%B8%82%E5%8C%97%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+      "sha256": "678276e49bacebe6984d9f0380ad78f87786b038a299e3bd1827d89b81b21f39"
+    },
+    "cec_南": {
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/06%E9%AB%98%E9%9B%84%E5%B8%82/02%E9%AB%98%E9%9B%84%E5%B8%82%E5%8D%97%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+      "sha256": "06a9aeb733412f5265f82cf0499413cfbd7e97d86e65ef86e7b2eda16769f27e"
+    }
+  },
+  "candidateChanges": [
+    {
+      "candidacyId": "national-assembly:1996:regional:02|000|01:11",
+      "contestId": "national-assembly:1996:regional:02|000|01",
+      "districtCode": "02|000|01",
+      "number": 11,
+      "name": "顏明聖",
+      "elected": true,
+      "votes": 25147,
+      "rawIncumbent": false,
+      "effectiveIncumbent": null,
+      "nccuIncumbent": true,
+      "proposedIncumbent": true,
+      "status": "confirmed_current",
+      "source": {
+        "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/06%E9%AB%98%E9%9B%84%E5%B8%82/01%E9%AB%98%E9%9B%84%E5%B8%82%E5%8C%97%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+        "sha256": "678276e49bacebe6984d9f0380ad78f87786b038a299e3bd1827d89b81b21f39",
+        "page": 1
+      },
+      "locator": "職業欄直接列「國民大會代表」。"
+    },
+    {
+      "candidacyId": "national-assembly:1996:regional:02|000|01:14",
+      "contestId": "national-assembly:1996:regional:02|000|01",
+      "districtCode": "02|000|01",
+      "number": 14,
+      "name": "周信男",
+      "elected": false,
+      "votes": 22149,
+      "rawIncumbent": false,
+      "effectiveIncumbent": null,
+      "nccuIncumbent": true,
+      "proposedIncumbent": true,
+      "status": "confirmed_current",
+      "source": {
+        "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/06%E9%AB%98%E9%9B%84%E5%B8%82/01%E9%AB%98%E9%9B%84%E5%B8%82%E5%8C%97%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+        "sha256": "678276e49bacebe6984d9f0380ad78f87786b038a299e3bd1827d89b81b21f39",
+        "page": 1
+      },
+      "locator": "經歷直接列「現任：國大代表、主席團主席」。"
+    },
+    {
+      "candidacyId": "national-assembly:1996:regional:02|000|02:2",
+      "contestId": "national-assembly:1996:regional:02|000|02",
+      "districtCode": "02|000|02",
+      "number": 2,
+      "name": "劉貞祥",
+      "elected": true,
+      "votes": 49208,
+      "rawIncumbent": false,
+      "effectiveIncumbent": null,
+      "nccuIncumbent": true,
+      "proposedIncumbent": true,
+      "status": "confirmed_current",
+      "source": {
+        "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/06%E9%AB%98%E9%9B%84%E5%B8%82/02%E9%AB%98%E9%9B%84%E5%B8%82%E5%8D%97%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+        "sha256": "06a9aeb733412f5265f82cf0499413cfbd7e97d86e65ef86e7b2eda16769f27e",
+        "page": 1
+      },
+      "locator": "經歷直接列「現任：一、國民大會代表」；職業欄的「無」不能取代經歷。"
+    }
+  ],
+  "alreadyAdopted": [
+    {
+      "candidacyId": "national-assembly:1996:regional:02|000|01:4",
+      "contestId": "national-assembly:1996:regional:02|000|01",
+      "districtCode": "02|000|01",
+      "number": 4,
+      "name": "劉憲同",
+      "elected": true,
+      "votes": 49700,
+      "rawIncumbent": false,
+      "effectiveIncumbent": true,
+      "nccuIncumbent": true,
+      "proposedIncumbent": null,
+      "status": "term_role_corroborates_nccu",
+      "source": {
+        "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/06%E9%AB%98%E9%9B%84%E5%B8%82/01%E9%AB%98%E9%9B%84%E5%B8%82%E5%8C%97%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+        "sha256": "678276e49bacebe6984d9f0380ad78f87786b038a299e3bd1827d89b81b21f39",
+        "page": 1
+      },
+      "locator": "經歷列「國民大會主席團主席」，無任期或現任標記；與政大逐人 Y 相符。",
+      "adoptedEvidencePath": "reports/research-handoffs/20261207-assembly96-incumbency-34.json"
+    }
+  ],
+  "held": [
+    {
+      "candidacyId": "national-assembly:1996:regional:02|000|01:2",
+      "contestId": "national-assembly:1996:regional:02|000|01",
+      "districtCode": "02|000|01",
+      "number": 2,
+      "name": "謝仲瑜",
+      "elected": true,
+      "votes": 28529,
+      "rawIncumbent": true,
+      "effectiveIncumbent": null,
+      "nccuIncumbent": false,
+      "proposedIncumbent": null,
+      "status": "existing_only_conflict_unresolved",
+      "source": {
+        "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/06%E9%AB%98%E9%9B%84%E5%B8%82/01%E9%AB%98%E9%9B%84%E5%B8%82%E5%8C%97%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+        "sha256": "678276e49bacebe6984d9f0380ad78f87786b038a299e3bd1827d89b81b21f39",
+        "page": 1
+      },
+      "locator": "公報列律師等資歷，未見當屆國民大會代表身分；不能用未見記載判定非現任。"
+    },
+    {
+      "candidacyId": "national-assembly:1996:regional:02|000|02:1",
+      "contestId": "national-assembly:1996:regional:02|000|02",
+      "districtCode": "02|000|02",
+      "number": 1,
+      "name": "于樹潔",
+      "elected": true,
+      "votes": 38522,
+      "rawIncumbent": false,
+      "effectiveIncumbent": null,
+      "nccuIncumbent": true,
+      "proposedIncumbent": null,
+      "status": "nccu_only_unresolved",
+      "source": {
+        "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/06%E9%AB%98%E9%9B%84%E5%B8%82/02%E9%AB%98%E9%9B%84%E5%B8%82%E5%8D%97%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+        "sha256": "06a9aeb733412f5265f82cf0499413cfbd7e97d86e65ef86e7b2eda16769f27e",
+        "page": 1
+      },
+      "locator": "公報第 1 頁未見足以單獨確認當屆現任的明文。"
+    },
+    {
+      "candidacyId": "national-assembly:1996:regional:02|000|02:3",
+      "contestId": "national-assembly:1996:regional:02|000|02",
+      "districtCode": "02|000|02",
+      "number": 3,
+      "name": "黃哲三",
+      "elected": true,
+      "votes": 48716,
+      "rawIncumbent": false,
+      "effectiveIncumbent": null,
+      "nccuIncumbent": true,
+      "proposedIncumbent": null,
+      "status": "nccu_only_unresolved",
+      "source": {
+        "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/06%E9%AB%98%E9%9B%84%E5%B8%82/02%E9%AB%98%E9%9B%84%E5%B8%82%E5%8D%97%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+        "sha256": "06a9aeb733412f5265f82cf0499413cfbd7e97d86e65ef86e7b2eda16769f27e",
+        "page": 1
+      },
+      "locator": "公報第 1 頁未見足以單獨確認當屆現任的明文。"
+    },
+    {
+      "candidacyId": "national-assembly:1996:regional:02|000|02:7",
+      "contestId": "national-assembly:1996:regional:02|000|02",
+      "districtCode": "02|000|02",
+      "number": 7,
+      "name": "蔡信德",
+      "elected": true,
+      "votes": 26342,
+      "rawIncumbent": false,
+      "effectiveIncumbent": null,
+      "nccuIncumbent": true,
+      "proposedIncumbent": null,
+      "status": "nccu_only_unresolved",
+      "source": {
+        "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/06%E9%AB%98%E9%9B%84%E5%B8%82/02%E9%AB%98%E9%9B%84%E5%B8%82%E5%8D%97%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+        "sha256": "06a9aeb733412f5265f82cf0499413cfbd7e97d86e65ef86e7b2eda16769f27e",
+        "page": 1
+      },
+      "locator": "公報第 1 頁未見足以單獨確認當屆現任的明文。"
+    },
+    {
+      "candidacyId": "national-assembly:1996:regional:02|000|02:8",
+      "contestId": "national-assembly:1996:regional:02|000|02",
+      "districtCode": "02|000|02",
+      "number": 8,
+      "name": "吳靜瑜",
+      "elected": true,
+      "votes": 33114,
+      "rawIncumbent": false,
+      "effectiveIncumbent": null,
+      "nccuIncumbent": true,
+      "proposedIncumbent": null,
+      "status": "nccu_only_unresolved",
+      "source": {
+        "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/06%E9%AB%98%E9%9B%84%E5%B8%82/02%E9%AB%98%E9%9B%84%E5%B8%82%E5%8D%97%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+        "sha256": "06a9aeb733412f5265f82cf0499413cfbd7e97d86e65ef86e7b2eda16769f27e",
+        "page": 1
+      },
+      "locator": "公報第 1 頁未見足以單獨確認當屆現任的明文。"
+    },
+    {
+      "candidacyId": "national-assembly:1996:regional:02|000|02:13",
+      "contestId": "national-assembly:1996:regional:02|000|02",
+      "districtCode": "02|000|02",
+      "number": 13,
+      "name": "陳村雄",
+      "elected": true,
+      "votes": 34900,
+      "rawIncumbent": false,
+      "effectiveIncumbent": null,
+      "nccuIncumbent": true,
+      "proposedIncumbent": null,
+      "status": "nccu_only_unresolved",
+      "source": {
+        "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/06%E9%AB%98%E9%9B%84%E5%B8%82/02%E9%AB%98%E9%9B%84%E5%B8%82%E5%8D%97%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+        "sha256": "06a9aeb733412f5265f82cf0499413cfbd7e97d86e65ef86e7b2eda16769f27e",
+        "page": 1
+      },
+      "locator": "公報第 1 頁未見足以單獨確認當屆現任的明文。"
+    },
+    {
+      "candidacyId": "national-assembly:1996:regional:02|000|02:14",
+      "contestId": "national-assembly:1996:regional:02|000|02",
+      "districtCode": "02|000|02",
+      "number": 14,
+      "name": "劉孟昌",
+      "elected": true,
+      "votes": 21071,
+      "rawIncumbent": false,
+      "effectiveIncumbent": null,
+      "nccuIncumbent": true,
+      "proposedIncumbent": null,
+      "status": "term_role_corroborates_nccu",
+      "source": {
+        "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/06%E9%AB%98%E9%9B%84%E5%B8%82/02%E9%AB%98%E9%9B%84%E5%B8%82%E5%8D%97%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+        "sha256": "06a9aeb733412f5265f82cf0499413cfbd7e97d86e65ef86e7b2eda16769f27e",
+        "page": 1
+      },
+      "locator": "經歷列「第二屆國民大會代表」及「第二屆國民大會主席團主席」；與政大逐人 Y 相符，公報未明示現任。"
+    }
+  ],
+  "productionUpdates": []
+}
