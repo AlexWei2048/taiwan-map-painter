@@ -60,6 +60,42 @@ jobs:
           print('Actual historical release proof:',verify_release(repo,proof,base,get,ancestor))
           PY
 
+      - name: Verify migrated partial review receipts against recorded release tree
+        if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
+        run: |
+          set -euo pipefail
+          git fetch --no-tags --depth=1 origin a1045b2e2fdfc67e080d4f26afc8848acc300b04
+          PYTHONPATH=scripts python - <<'PY'
+          import json
+          from pathlib import Path
+          from pr_review_cache import build_plan, git, git_blob
+          root=Path('.')
+          base='a1045b2e2fdfc67e080d4f26afc8848acc300b04'
+          head=git(root,'rev-parse','HEAD').decode().strip()
+          ledger=json.loads(Path('reports/pr-backlog/review-cache-v1.json').read_text())
+          receipts=ledger['receipts']
+          assert sorted(r['number'] for r in receipts)==[189,337]
+          def blob(path):
+              return git_blob(root,head if path=='scripts/pr_review_cache.py' else base,path)
+          def pointer(value, key):
+              for token in key.split('/')[1:]:
+                  token=token.replace('~1','/').replace('~0','~')
+                  value=value[int(token)] if isinstance(value,list) else value[token]
+              return value
+          for r in receipts:
+              assert r['remaining'] and r['closureApproved'] is False
+              assert r['reviewedAtMain']==base
+              for f in r['fields']:
+                  data=json.loads(git(root,'show',base+':'+f['file']))
+                  assert pointer(data,f['pointer'])==f['value'],f
+          snap={'baselineMain':base,'prs':[{'number':r['number'],'head':r['head'],
+                'githubState':'Open','branch':'research/partial'} for r in receipts]}
+          plan=build_plan(snap,receipts,base,blob)
+          assert plan['reusePartialReview']==[189,337],plan
+          assert plan['needsReview']==[189,337] and not plan['closurePreflight'],plan
+          print('PASS: actual #979 release tree, 2 partial receipts, 5 exact stored values; no closure.')
+          PY
+
   preflight:
     if: github.event_name == 'workflow_run'
     needs: test
@@ -86,7 +122,7 @@ jobs:
               r=json.load(f)
           print('## Read-only review cache preflight')
           print('Main:',r['baselineMain'])
-          for k in ('reuseReview','needsReview','closurePreflight','orphanReceipts','missingFromScan'):
+          for k in ('reuseReview','reusePartialReview','needsReview','closurePreflight','orphanReceipts','missingFromScan'):
               print(f'- {k}: {len(r[k])}')
           print('No mutation authorization; closure candidates require independent release/live verification.')
           PY
