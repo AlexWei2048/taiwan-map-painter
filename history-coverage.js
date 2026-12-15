@@ -3171,16 +3171,26 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
   }
   const union=options.disableCountyRosterUnion?null:composeLocalRoster(office,year,result,byEvidence,contestIds,candidateIds);
   if(union)byEvidence.set('全部地区',union);
-  // The NCCU original roster retained false for Lin Ri-fu; the separately adjudicated
-  // officeholder tenure covers the 1998 poll day. Do not change the raw source or
-  // waive any other fields: compare the complete roster against the explicit correction.
+  // Keep the NCCU original roster immutable. Only exact, independently reviewed tenure
+  // corrections may change the expected incumbent cell; every other cell is still compared.
   const checked=checks.map(e=>{
-   const actual=checkValue(e),id='1998-township:连江县:regional:东引乡:1';
-   if(year===1998&&office==='township'&&e.kind==='candidate_records'&&e.county==='连江县'&&Array.isArray(e.expected)&&e.expected.length===7){
-    const originals=e.expected.filter(row=>row[0]===id),c=snapshot.candidacies?.find(x=>x.candidacy_id===id),src=c?.incumbent_source;
-    if(originals.length===1&&same(originals[0],[id,'林日福','1','中国国民党','男',false,true,328])&&c?.incumbent_at_election_original===false&&c.incumbent_at_election===true&&src?.source_url==='https://www.dongyin.gov.tw/chhtml/Detail/2537?mcid=97270'&&src.election_date==='1998-01-24'&&src.method==='contemporary_officeholder_and_term_crosscheck'){
-     const expected=e.expected.map(row=>row[0]===id?row.map((v,i)=>i===5?true:v):row);
-     return {...e,originalExpected:e.expected,expected,actual,adjudication:{candidateId:id,field:'incumbent_at_election',original:false,accepted:true,source:src.source_url,report:src.source_report,note:'1994-03-01至2001-06-20连续任期覆盖1998-01-24；保留政大原值，仅裁定此一字段。'},passed:same(actual,expected)};
+   const actual=checkValue(e);
+   if(office==='township'&&e.kind==='candidate_records'&&e.county==='连江县'&&Array.isArray(e.expected)&&e.expected.length===(year===1998?7:year===2002?8:-1)){
+    const rules=[
+     {year:1998,row:['1998-township:连江县:regional:东引乡:1','林日福','1','中国国民党','男',false,true,328],url:'https://www.dongyin.gov.tw/chhtml/Detail/2537?mcid=97270',date:'1998-01-24',method:'contemporary_officeholder_and_term_crosscheck',note:'1994-03-01至2001-06-20连续任期覆盖1998-01-24；保留政大原值。'},
+     {year:1998,row:['1998-township:连江县:regional:莒光乡:2','王大捷','2','中国国民党','男',false,false,380],url:'https://www.chukuang.gov.tw/Chhtml/Detail/2579?mcid=52317',date:'1998-01-24',method:'official_continuous_term_contains_polling_date',start:'1994-03-01',end:'1998-02-28'},
+     {year:2002,row:['2002-township:连江县:regional:北竿乡:1','王朝生','1','中国国民党','男',false,true,450],url:'https://www.beigan.gov.tw/Chhtml/content/2199',date:'2002-01-26',method:'official_continuous_term_contains_polling_date',start:'1998-03-01',end:'2006-03-01'}
+    ].filter(r=>r.year===year);
+    const adjudications=[];
+    for(const r of rules){
+     const id=r.row[0],originals=e.expected.filter(row=>row[0]===id),cs=(snapshot.candidacies||[]).filter(x=>x.candidacy_id===id),x=cs[0],src=x?.incumbent_source;
+     if(originals.length!==1||!same(originals[0],r.row)||cs.length!==1||x.incumbent_at_election_original!==false||x.incumbent_at_election!==true||src?.source_url!==r.url||src.election_date!==r.date||src.method!==r.method)continue;
+     if(r.start&&(src.term_start!==r.start||src.term_end!==r.end||src.source_head!=='7bcbe71a47acbb288f581e7828d2082a1934fc2b'||src.source_report!=='sources/history-expansion/research/lienchiang-township-1990-2005-tenure/incumbency-sources.json'||!(r.start<=r.date&&r.date<r.end)))continue;
+     adjudications.push({candidateId:id,field:'incumbent_at_election',original:false,accepted:true,source:src.source_url,report:src.source_report,note:r.note||r.start+'至'+r.end+'任期覆盖'+r.date+'；保留政大原值，仅裁定此一字段。'});
+    }
+    if(adjudications.length){
+     const ids=new Set(adjudications.map(x=>x.candidateId)),expected=e.expected.map(row=>ids.has(row[0])?row.map((v,i)=>i===5?true:v):row);
+     return {...e,originalExpected:e.expected,expected,actual,adjudication:adjudications[0],adjudications,passed:same(actual,expected)};
     }
    }
    return {...e,actual,passed:same(actual,e.expected)};

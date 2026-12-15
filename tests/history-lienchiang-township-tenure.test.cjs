@@ -10,3 +10,13 @@ for(const f of fixes)test('PR129 official tenure '+f.year+' '+f.name,async()=>{
  const actual=await L.load(f.year,async p=>({ok:true,json:async()=>read(p)}));assert.equal(actual.candidacies.find(c=>c.candidacy_id===id).incumbent_at_election,true);assert.equal(actual.rows.filter(r=>r.type==='township'&&r.level==='town'&&r.county==='连江县'&&r.town===f.town&&Number(r.number)===f.number&&r.name===f.name)[0].incumbent,true);
  const bad=structuredClone(before);bad.candidacies[ci].votes++;assert.throws(()=>L.enrichLienchiangTownshipTenure(bad),/原快照不符/);
 });
+
+for(const f of fixes)test('PR129 coverage keeps raw roster and rejects missing proof '+f.year,async()=>{
+ const H=require('../history-coverage.js'),e=read('reports/coverage-evidence-v2.json'),id=f.year+'-township:连江县:regional:'+f.town+':'+f.number;
+ const entries=e.entries.filter(x=>x.year===f.year&&x.office==='township'&&x.county==='连江县'),verifiedChecks=e.verifiedChecks.filter(x=>x.year===f.year&&x.office==='township'&&x.county==='连江县'&&x.kind==='candidate_records');
+ assert.equal(verifiedChecks.length,1);const snapshot=await L.load(f.year,async p=>({ok:true,json:async()=>read(p)}));
+ const check=s=>H.analyze(s,'township',undefined,{evidence:{entries,verifiedChecks}}).counties.find(x=>x.county==='连江县').verificationChecks.find(x=>x.kind==='candidate_records');
+ const a=check(snapshot);assert.equal(a.passed,true);assert.equal(a.originalExpected.find(x=>x[0]===id)[5],false);assert.equal(a.expected.find(x=>x[0]===id)[5],true);assert.equal(verifiedChecks[0].expected.find(x=>x[0]===id)[5],false);
+ assert.equal(check({...snapshot,candidacies:snapshot.candidacies.map(x=>x.candidacy_id===id?{...x,incumbent_source:undefined}:x)}).passed,false);
+ assert.equal(check({...snapshot,candidacies:snapshot.candidacies.map(x=>x.candidacy_id===id?{...x,votes:x.votes+1}:x)}).passed,false);
+});
