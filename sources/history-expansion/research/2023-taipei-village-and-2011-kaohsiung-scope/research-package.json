@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "batchId": "pr335-taipei-2023-village-intake",
-  "baseSha": "91fa2cd7102d66abe245eeebdd306761d2ed6e15",
+  "baseSha": "fb08f3b19e4d56c6f663a6151c092153515e6b2d",
   "owner": "eggroll",
   "tasks": [
     {
@@ -51,6 +51,16 @@
       "path": "taipei-village-remaining.md",
       "role": "remaining",
       "sha256": "845f149692d3a7f1314205dc6ef9eb90a3ed6f8917eab42b1cc218969caef6a1"
+    },
+    {
+      "path": "preview-by-election-loader.cjs",
+      "role": "replay",
+      "sha256": "397d0b0acbb4da71e4c7ca95148a6abb1c47ca7ea3262a3394659e334548dbd3"
+    },
+    {
+      "path": "loader-preview-receipt.md",
+      "role": "remaining",
+      "sha256": "d2129610911dfec7ba57d9f2454271ef3ec5e628e01b2aef3d8ee5074291c337"
     }
   ],
   "evidence": [
