@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "countyCode": "10009",
+  "date": "2026-11-28",
+  "baselineMain": "e5075ea29c4636b4f74dba2bddf9b41c517a038c",
+  "historySha256": "e674ec410d4998676ae6c9d205e22f7574f49e3a5b8f0dfca38377bff5e5be92",
+  "candidateAcceptance": {
+    "head": "789ce869c4d5b7dcc2f01eeba9a9d048394b3fe1",
+    "run": 49573131713,
+    "artifact": 16894139463,
+    "artifactSha256": "e07bac15a2ed7aa0a5d7c28de98817aa95d7c1b62bef963a95f451fec69e534e"
+  },
+  "primary": {
+    "cec": "record",
+    "nccu": "unchecked",
+    "taiwanvotes": "unchecked"
+  },
+  "groups": {
+    "mayor": {
+      "file": "assets/village-precincts/2026-mayor-regional-yunlin.json",
+      "sha256": "a8dcc2111959bb11401c0c1bf84562a3fae9e6215371bbd2a310113d5e051090",
+      "candidateSha256": "1138f057d0002a9812e04b4f2bdd7e9516c4cd2a5805a57af5273419a283aaf0",
+      "stationRows": 638,
+      "voteCells": 2552,
+      "statisticsFields": 2552,
+      "villageControls": 392,
+      "contestCount": 1,
+      "sourcePR": 698,
+      "sourceHead": "125c267c15e4b27c3d2636f906eeb1d94f9dfffd"
+    },
+    "township": {
+      "file": "assets/village-precincts/2026-township-regional-yunlin.json",
+      "sha256": "94ffa2e7538d821f38b138737948b2844a3ce6c1c71dc6c32832cc69776b1402",
+      "candidateSha256": "7e0e2c787fa3e52f9b8ab3b3c151238d221f7aa85752c1178af96c67ce94c61a",
+      "stationRows": 638,
+      "voteCells": 1568,
+      "statisticsFields": 2552,
+      "villageControls": 392,
+      "contestCount": 20,
+      "sourcePR": 699,
+      "sourceHead": "90be1f3bc581ec9d5b2aa04114b56c8ba112b8ef"
+    },
+    "council": {
+      "file": "assets/village-precincts/2026-council-regional-yunlin.json",
+      "sha256": "605ef53366b2b98fe63d8831692cafc51699c0ec61075f3fc543b742ea4c1819",
+      "candidateSha256": "28dfa1b0ea1da86d9580ebfe7b910adab5dfcd7eb23e6f4baa5d271ee32034a8",
+      "stationRows": 638,
+      "voteCells": 7150,
+      "statisticsFields": 2552,
+      "villageControls": 392,
+      "contestCount": 6,
+      "sourcePR": 700,
+      "sourceHead": "44ccd08e55cbdeb7d2d822fbae3058804d0fc12c"
+    }
+  },
+  "differentRegisteredStationCount": 335,
+  "excluded": [
+    "council districts 7 and 8",
+    "97 original combined special-ballot units"
+  ],
+  "newVillageVoteCells": 0,
+  "newVillageMappings": 0,
+  "newExactBoundaries": 0
+}

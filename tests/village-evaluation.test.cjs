@@ -116,3 +116,11 @@ test('Nominal precinct announcements are scoped by date and do not create any vo
  assert.equal(km.rows.filter(r=>r.indigenousTownwide).length,6);
  assert.equal(index.summary.noticeStations,233);
 });
+
+test('Yunlin station archive preserves three ballot denominators and exposes distinct download links',()=>{
+ const fs=require('node:fs'),path=require('node:path'),read=p=>JSON.parse(fs.readFileSync(path.resolve(__dirname,'..',p),'utf8'));
+ const a=require('../scripts/yunlin-precinct-audit.cjs').audit(read);
+ assert.deepEqual([a.stationRows,a.voteCells,a.statisticsFields,a.differentRegisteredStationCount],[1914,11270,7656,335]);
+ for(const office of ['mayor','township','council']){const r=index.regular.find(x=>x.year===2026&&x.countyCode==='10009'&&x.ballot==='regional'&&x.office===office);assert.equal(r.precinctFile,a.groups[office].file);assert.equal(r.precinctVoteCells,a.groups[office].voteCells);assert.equal(r.precinctStationRows,638);assert.equal(r.precinctGrain,'station_ballot_not_village');}
+ for(const r of index.regular.filter(x=>x.year===2026&&x.countyCode==='10009'&&x.ballot!=='regional'))assert.ok(!String(r.precinctFile).includes('regional-yunlin'));
+});
