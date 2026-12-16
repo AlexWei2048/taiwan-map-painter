@@ -1,0 +1,136 @@
+"""Main-only, read-only acceptance queue. Never run code from PRs."""
+import json
+import os
+from pathlib import Path
+import subprocess
+import sys
+import time
+from urllib.error import HTTPError, URLError
+from pr_backlog_audit import api
+from pr_lifecycle_scan import collect, plan
+from pr_review_cache import build_plan, LEDGER, git, git_blob
+from pr_release_proof import LIVE, verify_run, same_repo
+
+REPO = 'AlexWei2048/taiwan-map-painter'
+ROOT = 'https://api.github.com/repos/' + REPO + '/'
+OUT = Path('dispatcher-results')
+
+
+def read(url):
+    if not url.startswith((ROOT, 'https://api.github.com/repositories/1437261395/')):
+        raise ValueError('unexpected repository')
+    for delay in (0, 2, 6):
+        time.sleep(delay)
+        try:
+            return api(url)
+        except HTTPError as e:
+            if e.code not in (429, 500, 502, 503, 504):
+                raise
+        except (URLError, TimeoutError):
+            pass
+    raise RuntimeError('GitHub unavailable after retries')
+
+
+def get(path):
+    return read(ROOT + path)[0]
+
+
+def save(name, obj):
+    (OUT / name).write_text(json.dumps(obj, ensure_ascii=False, indent=2)+'\n')
+
+
+def diff_status(files, expected, tree):
+    if not expected or len(files) != expected or len({f['filename'] for f in files}) != expected:
+        return 'incomplete_file_list', []
+    missing = [f['filename'] for f in files if f['status'] not in ('added', 'modified')
+               or not f.get('sha') or tree.get(f['filename']) != f['sha']]
+    return ('all_blobs_match_review_required' if not missing else
+            'partial_file_match' if len(missing) < expected else 'review_required'), missing
+
+
+def inspect_pr(p, tree):
+    path = 'pulls/' + str(p['number'])
+    url = ROOT + path + '/files?per_page=100'
+    files, seen = [], set()
+    while url:
+        if url in seen or len(seen) >= 30:
+            return 'incomplete_file_list', []
+        seen.add(url)
+        batch, url = read(url)
+        files.extend(batch)
+    now = get(path)
+    if not same_repo(now, REPO) or now['state'] != 'open' or now['head']['sha'] != p['head']['sha']:
+        return 'changed_during_scan', []
+    return diff_status(files, now['changed_files'], tree)
+
+
+def main():
+    OUT.mkdir(exist_ok=True)
+    head = git('.', 'rev-parse', 'HEAD').decode().strip()
+    base, rows = collect(REPO, read)
+    if base != head:
+        raise ValueError('checkout is stale')
+    snap = plan(base, rows, {})
+    save('inventory.json', snap)
+    # Prove Administration read separately from a protected branch existing.
+    protection = 'unknown'
+    try:
+        get('branches/main/protection')
+        protection = 'readable'
+    except HTTPError as exc:
+        if exc.code != 404:
+            raise
+        protection = 'main_unprotected_or_unavailable'
+    ledger = json.loads(Path(LEDGER).read_text())['receipts']
+    review = build_plan(snap, ledger, head, lambda path: git_blob('.', head, path))
+    save('review.json', review)
+    receipts = {r['number']: r for r in ledger}
+    approved = [n for n in review['closurePreflight'] if receipts[n].get('closureApproved') is True]
+    opened = [p for p in rows if p['state'] == 'open']
+    research = sorted([p for p in opened if same_repo(p, REPO)
+                       and p['head']['ref'].startswith('research/')], key=lambda p:p['number'])
+    # Rotate through the entire queue without relying on Actions caches.
+    slot = int(os.environ.get('GITHUB_RUN_NUMBER', '1')) - 1
+    size = 40
+    start = (slot % max(1, (len(research)+size-1)//size))*size
+    tree = {}
+    for line in git('.', 'ls-tree', '-rz', head).split(b'\0'):
+        if line:
+            meta, path = line.split(b'\t', 1)
+            if meta.startswith(b'100'):
+                tree[path.decode('utf-8','surrogateescape')] = meta.split()[2].decode()
+    comparisons = []
+    for p in research[start:start+size]:
+        try:
+            state, missing = inspect_pr(p, tree)
+        except HTTPError as exc:
+            if exc.code not in (404, 422):
+                raise
+            state, missing = 'unavailable', []
+        comparisons.append(dict(number=p['number'], head=p['head']['sha'],
+                                status=state, unmatched=missing))
+    save('file-review.json', comparisons)
+    summary = dict(main=head, **snap['counts'], research=len(research),
+                   reviewedFilesForPRs=len(comparisons), partial=review['reusePartialReview'],
+                   preflightApproved=approved, protection=protection, closedByDispatcher=0)
+    save('summary.json', summary)
+    print(summary)
+    if 'GITHUB_STEP_SUMMARY' in os.environ:
+        with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as log:
+            print('### Read-only acceptance\n', json.dumps(summary), file=log)
+            print('File matches require scope review. No publication or closure inferred.', file=log)
+    if get('git/ref/heads/main')['object']['sha'] != head:
+        raise ValueError('main advanced during review')
+    runs = get(f'actions/workflows/{LIVE}/runs?branch=main&event=push&head_sha={head}&per_page=1')['workflow_runs']
+    if not runs:
+        raise ValueError('no live verification run for this main')
+    live = verify_run(REPO, get, runs[0]['id'], head, {'push'}, ['verify-live'], LIVE)
+    subprocess.run([sys.executable, 'scripts/pr_close_batch.py', '--inventory',
+                    str(OUT/'inventory.json'), '--current-live-run', str(live),
+                    '--journal', str(OUT/'dry-run.jsonl'), '--limit', '50'], check=True)
+    if research and not approved:
+        print('::warning::No fully approved research receipt. Review remaining scopes and evidence.')
+
+
+if __name__ == '__main__':
+    main()
