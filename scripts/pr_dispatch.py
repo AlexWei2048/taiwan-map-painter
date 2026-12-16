@@ -142,6 +142,15 @@ def main():
     checks = [json.loads(line) for line in (OUT/'dry-run.jsonl').read_text().splitlines()]
     outcomes = [(row['number'], row['status'], row.get('reason','')) for row in checks]
     print('Closure preflight:', outcomes)
+    if not snap['openRelease'] and 'GITHUB_OUTPUT' in os.environ:
+        freeze = [n for n,status,reason in outcomes if status=='blocked'
+                  and reason=='branch missing, changed or not protected'
+                  and n in approved and receipts[n].get('freezeApproved') is True][:5]
+        if freeze:
+            with open(os.environ['GITHUB_OUTPUT'],'a') as log:
+                print('freeze='+json.dumps(freeze), file=log)
+                print('live='+str(live), file=log)
+            print('::warning::Pending dedicated freeze job:',freeze)
     with open(os.environ.get('GITHUB_STEP_SUMMARY',os.devnull), 'a') as file:
         print('\nClosure preflight', outcomes, file=file)
     if any(x['status']=='blocked' for x in checks):

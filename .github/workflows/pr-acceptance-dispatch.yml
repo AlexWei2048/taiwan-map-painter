@@ -16,6 +16,9 @@ jobs:
   acceptance:
     if: github.repository == 'AlexWei2048/taiwan-map-painter' && github.ref == 'refs/heads/main' && (github.event_name != 'workflow_run' || (github.event.workflow_run.event == 'push' && github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_repository.full_name == github.repository))
     runs-on: ubuntu-latest
+    outputs:
+      freeze: ${{ steps.scan.outputs.freeze }}
+      live: ${{ steps.scan.outputs.live }}
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
@@ -37,6 +40,7 @@ jobs:
           permission-contents: read
           permission-pull-requests: read
       - name: Check installation and reconcile receipts
+        id: scan
         env:
           GH_TOKEN: ${{ steps.app.outputs.token }}
         run: python3 scripts/pr_dispatch.py
@@ -78,3 +82,39 @@ jobs:
           path: batch-journal.jsonl
           if-no-files-found: error
           retention-days: 90
+
+  freeze:
+    needs: acceptance
+    if: needs.acceptance.outputs.freeze != '' && vars.ISLAND_AUTO_FREEZE == 'true' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    environment: island-freeze
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: main
+          persist-credentials: false
+      - id: reader
+        uses: actions/create-github-app-token@fee1f7d63c2ff003460e3d139729b119787bc349
+        with:
+          app-id: ${{ secrets.ISLAND_APP_ID }}
+          private-key: ${{ secrets.ISLAND_APP_PRIVATE_KEY }}
+          repositories: taiwan-map-painter
+          permission-actions: read
+          permission-administration: read
+          permission-contents: read
+          permission-pull-requests: read
+      - id: locker
+        uses: actions/create-github-app-token@fee1f7d63c2ff003460e3d139729b119787bc349
+        with:
+          app-id: ${{ secrets.FREEZE_APP_ID }}
+          private-key: ${{ secrets.FREEZE_APP_PRIVATE_KEY }}
+          repositories: taiwan-map-painter
+          permission-administration: write
+      - name: Create exact research locks only after independent approval and live verification
+        env:
+          GH_TOKEN: ${{ steps.reader.outputs.token }}
+          FREEZE_TOKEN: ${{ steps.locker.outputs.token }}
+          FREEZE_TARGETS: ${{ needs.acceptance.outputs.freeze }}
+          LIVE_RUN: ${{ needs.acceptance.outputs.live }}
+        run: python3 scripts/pr_freeze.py

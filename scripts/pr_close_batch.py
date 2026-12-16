@@ -87,6 +87,7 @@ def execute_one(repo, receipt, main, live, get, ancestor, patch, append, history
         if apply:
             append(result)
         return result
+    require(not initial.get('draft'), 'draft PR')
     try:
         verify_candidate(repo,receipt,main,live,get,ancestor)
     except ProofError as exc:
@@ -140,6 +141,15 @@ def main():
                 rows.extend(data['jobs'])
             return {'jobs':rows}
         return api(root+path)[0]
+    def check_events(n):
+        url=root+'issues/'+str(n)+'/events?per_page=100'
+        seen=set()
+        while url:
+            require(url not in seen and len(seen)<30, 'incomplete PR events')
+            seen.add(url)
+            events,url=api(url)
+            require(isinstance(events,list) and not any(e.get('event') in ('closed','reopened')
+                    for e in events),'previously closed or reopened; independent reconciliation required')
     def patch(n):
         require(a.apply and policy.get('applyEnabled') is True,'write disabled')
         require(n in targets and n not in policy['retired'],'target outside intent')
@@ -223,6 +233,8 @@ def main():
                                            for e in history):
                 raise CloseUncertain('unresolved attempt belongs to another version')
             try:
+                if a.apply:
+                    check_events(n)
                 result=execute_one(REPO,index[n],current,a.current_live_run,get,ancestor,
                                    patch,append,list(history),a.apply,policy.get('applyEnabled') is True)
                 if result['status'] not in ('closed_verified','reconciled_closed') or not a.apply:

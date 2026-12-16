@@ -60,3 +60,10 @@ class BatchTest(unittest.TestCase):
     def test_incomplete(self):
         self.s['missingFromScan']=[1]
         self.assertFalse(self.pick())
+
+class FreezeTest(unittest.TestCase):
+    def test_literal_only(self):
+        from pr_freeze import safe_ref
+        self.assertTrue(safe_ref('research/20261216-1/field'))
+        for ref in ['main','release/ready','research/*','research/a[0]','research/a?','research/../main','research/a\\b']:
+            self.assertFalse(safe_ref(ref))
