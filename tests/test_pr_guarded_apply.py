@@ -1,44 +1,69 @@
 import sys
 import unittest
-from pathlib import Path
-sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'scripts'))
+sys.path.insert(0,'scripts')
 from pr_guarded_apply import REPO, select
 from pr_close_batch import CloseBlocked
 
 
-class PilotTest(unittest.TestCase):
+class BatchTest(unittest.TestCase):
     def setUp(self):
-        self.p = dict(repository=REPO, pilotPR=830, applyEnabled=True)
-        self.r = dict(number=830,head='a'*40,closureApproved=True)
-        self.s = dict(baselineMain='b'*40,openRelease=[],prs=[dict(self.r,githubState='Open')])
-        self.e = dict(self.r,main='b'*40,status='ready_dry_run')
+        self.p = dict(repository=REPO, mode='verified-batch', applyEnabled=True,
+                      maxBatch=5, retired=[830])
+        self.r = [dict(number=i,head='a'*40,closureApproved=True,remaining=[],
+                       scope='data',disposition='verified',reviewId='review',
+                       release=dict(mergeSha='c'*40)) for i in range(830,838)]
+        self.s = dict(baselineMain='b'*40,openRelease=[],
+                      prs=[dict(r,githubState='Open',branch='research/test') for r in self.r])
+        self.e = [dict(r,main='b'*40,status='ready_dry_run',releaseMerge='c'*40) for r in self.r]
 
-    def test_enabled(self):
-        self.assertEqual(select(self.p,[self.r],self.s,[self.e]), self.e)
+    def pick(self):
+        return select(self.p,self.r,self.s,self.e)
+
+    def test_bounded_retired(self):
+        self.assertEqual(self.pick(),self.e[1:6])
 
     def test_disabled(self):
-        self.assertIsNone(select(dict(self.p,applyEnabled=False),[],{},[]))
+        self.p['applyEnabled']=False
+        self.assertFalse(self.pick())
 
-    def test_no_reclose(self):
-        self.s['prs'][0]['githubState']='Closed'
-        self.assertIsNone(select(self.p,[self.r],self.s,[]))
+    def test_skip_blocked(self):
+        self.e[1]['status']='blocked'
+        self.assertEqual(self.pick(),self.e[2:7])
 
     def test_nonunique(self):
+        self.r.append(self.r[1])
         with self.assertRaises(CloseBlocked):
-            select(self.p,[self.r,self.r],self.s,[self.e])
+            self.pick()
 
     def test_drift(self):
-        with self.assertRaises(CloseBlocked):
-            select(self.p,[self.r],self.s,[dict(self.e,head='x')])
+        for key in ('head','main','reviewId','releaseMerge'):
+            original=self.e[1][key]
+            self.e[1][key]='changed'
+            with self.assertRaises(CloseBlocked):
+                self.pick()
+            self.e[1][key]=original
 
-    def test_not_ready(self):
+    def test_no_partial(self):
+        self.r[1]['remaining']=['conflict']
         with self.assertRaises(CloseBlocked):
-            select(self.p,[self.r],self.s,[dict(self.e,status='blocked')])
+            self.pick()
 
     def test_release(self):
+        self.s['openRelease']=[999]
+        self.assertFalse(self.pick())
+
+    def test_no_unapproved(self):
+        self.r[1]['closureApproved']=False
         with self.assertRaises(CloseBlocked):
-            select(self.p,[self.r],dict(self.s,openRelease=[990]),[self.e])
+            self.pick()
 
+    def test_incomplete(self):
+        self.s['missingFromScan']=[1]
+        self.assertFalse(self.pick())
 
-if __name__=='__main__':
-    unittest.main()
+class FreezeTest(unittest.TestCase):
+    def test_literal_only(self):
+        from pr_freeze import safe_ref
+        self.assertTrue(safe_ref('research/20261216-1/field'))
+        for ref in ['main','release/ready','research/*','research/a[0]','research/a?','research/../main','research/a\\b']:
+            self.assertFalse(safe_ref(ref))

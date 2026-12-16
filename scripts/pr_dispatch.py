@@ -110,6 +110,15 @@ def main():
         comparisons.append(dict(number=p['number'], head=p['head']['sha'],
                                 status=state, unmatched=missing))
     save('file-review.json', comparisons)
+    # Expose a bounded worklist in logs even when artifact download is unavailable.
+    queue = [dict(number=c['number'], head=c['head'], status=c['status'],
+                  remaining=receipts.get(c['number'], {}).get('remaining', []))
+             for c in comparisons if c['number'] not in approved]
+    queue.sort(key=lambda q: (q['status']!='all_blobs_match_review_required',
+                              q['status']!='partial_file_match', q['number']))
+    save('next-review.json', queue)
+    print('NEXT_REVIEW', json.dumps([q['number'] for q in queue]))
+    print('INVENTORY', json.dumps([p['number'] for p in opened]))
     summary = dict(main=head, **snap['counts'], research=len(research),
                    reviewedFilesForPRs=len(comparisons), partial=review['reusePartialReview'],
                    preflightApproved=approved, protection=protection, closedByDispatcher=0)
@@ -118,6 +127,7 @@ def main():
     if 'GITHUB_STEP_SUMMARY' in os.environ:
         with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as log:
             print('### Read-only acceptance\n', json.dumps(summary), file=log)
+            print('Next independent reviews:', [q['number'] for q in queue], file=log)
             print('File matches require scope review. No publication or closure inferred.', file=log)
     if get('git/ref/heads/main')['object']['sha'] != head:
         raise ValueError('main advanced during review')
@@ -132,6 +142,15 @@ def main():
     checks = [json.loads(line) for line in (OUT/'dry-run.jsonl').read_text().splitlines()]
     outcomes = [(row['number'], row['status'], row.get('reason','')) for row in checks]
     print('Closure preflight:', outcomes)
+    if not snap['openRelease'] and 'GITHUB_OUTPUT' in os.environ:
+        freeze = [n for n,status,reason in outcomes if status=='blocked'
+                  and reason=='branch missing, changed or not protected'
+                  and n in approved and receipts[n].get('freezeApproved') is True][:5]
+        if freeze:
+            with open(os.environ['GITHUB_OUTPUT'],'a') as log:
+                print('freeze='+json.dumps(freeze), file=log)
+                print('live='+str(live), file=log)
+            print('::warning::Pending dedicated freeze job:',freeze)
     with open(os.environ.get('GITHUB_STEP_SUMMARY',os.devnull), 'a') as file:
         print('\nClosure preflight', outcomes, file=file)
     if any(x['status']=='blocked' for x in checks):
