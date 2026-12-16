@@ -142,7 +142,7 @@ def main():
         return api(root+path)[0]
     def patch(n):
         require(a.apply and policy.get('applyEnabled') is True,'write disabled')
-        require(positive_int(n),'invalid PR')
+        require(n==830 and n==policy['pilotPR'],'invalid pilot PR')
         req=Request(root+'pulls/'+str(n),method='PATCH',
                     data=json.dumps({'state':'closed'}).encode(),
                     headers={'Authorization':'Bearer '+token,'Accept':'application/vnd.github+json',
@@ -168,6 +168,12 @@ def main():
     pre=build_plan(snap,receipts,current,blob)
     require(not pre['missingFromScan'],'incomplete inventory')
     index={r['number']:r for r in receipts}
+    if a.apply:
+        from pr_pilot_window import authorized
+        require(authorized(policy,current,a.current_live_run), 'outside pilot event')
+        require(a.limit==1 and pre['closurePreflight']==[830] and not snap['openRelease']
+                and index[830]['head']==policy['pilotHead'], 'wrong target')
+        require(os.getenv('INTENT_ID','').isdigit(), 'missing persisted intent')
     # Local process lock only. Production invocation must also use the sole
     # main-chat dispatcher / shared concurrency group, not a parallel publisher.
     a.journal.parent.mkdir(parents=True,exist_ok=True)
