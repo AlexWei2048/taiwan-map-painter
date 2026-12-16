@@ -110,6 +110,15 @@ def main():
         comparisons.append(dict(number=p['number'], head=p['head']['sha'],
                                 status=state, unmatched=missing))
     save('file-review.json', comparisons)
+    # Expose a bounded worklist in logs even when artifact download is unavailable.
+    queue = [dict(number=c['number'], head=c['head'], status=c['status'],
+                  remaining=receipts.get(c['number'], {}).get('remaining', []))
+             for c in comparisons if c['number'] not in approved]
+    queue.sort(key=lambda q: (q['status']!='all_blobs_match_review_required',
+                              q['status']!='partial_file_match', q['number']))
+    save('next-review.json', queue)
+    print('NEXT_REVIEW', json.dumps([q['number'] for q in queue]))
+    print('INVENTORY', json.dumps([p['number'] for p in opened]))
     summary = dict(main=head, **snap['counts'], research=len(research),
                    reviewedFilesForPRs=len(comparisons), partial=review['reusePartialReview'],
                    preflightApproved=approved, protection=protection, closedByDispatcher=0)
@@ -118,6 +127,7 @@ def main():
     if 'GITHUB_STEP_SUMMARY' in os.environ:
         with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as log:
             print('### Read-only acceptance\n', json.dumps(summary), file=log)
+            print('Next independent reviews:', [q['number'] for q in queue], file=log)
             print('File matches require scope review. No publication or closure inferred.', file=log)
     if get('git/ref/heads/main')['object']['sha'] != head:
         raise ValueError('main advanced during review')

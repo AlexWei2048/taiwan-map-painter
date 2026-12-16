@@ -23,6 +23,8 @@ jobs:
           ref: main
           persist-credentials: false
           fetch-depth: 1
+      - name: Test admission and batch policy
+        run: python3 -m unittest discover -s tests -p 'test_pr_*.py'
       - name: Authenticate for this repository only
         id: app
         uses: actions/create-github-app-token@fee1f7d63c2ff003460e3d139729b119787bc349
@@ -38,7 +40,7 @@ jobs:
         env:
           GH_TOKEN: ${{ steps.app.outputs.token }}
         run: python3 scripts/pr_dispatch.py
-      - name: Check single-use policy and persist intent
+      - name: Check bounded batch policy and persist intent
         id: gate
         env:
           GH_TOKEN: ${{ steps.app.outputs.token }}
@@ -51,8 +53,8 @@ jobs:
           path: dispatcher-results/
           retention-days: 30
           if-no-files-found: error
-      - name: Request scoped write access only for a verified pilot
-        id: pilot
+      - name: Request scoped write access only for a verified batch
+        id: batch
         if: success() && steps.gate.outputs.armed == 'true'
         uses: actions/create-github-app-token@fee1f7d63c2ff003460e3d139729b119787bc349
         with:
@@ -66,13 +68,13 @@ jobs:
       - name: Revalidate live commit, branch lock, receipt and exact head before closure
         if: success() && steps.gate.outputs.armed == 'true'
         env:
-          GH_TOKEN: ${{ steps.pilot.outputs.token }}
+          GH_TOKEN: ${{ steps.batch.outputs.token }}
           INTENT_ID: ${{ steps.evidence.outputs.artifact-id }}
         run: python3 scripts/pr_guarded_apply.py apply
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always() && steps.gate.outputs.armed == 'true'
         with:
-          name: pilot-result-${{ github.run_id }}
-          path: pilot-journal.jsonl
+          name: batch-result-${{ github.run_id }}
+          path: batch-journal.jsonl
           if-no-files-found: error
           retention-days: 90

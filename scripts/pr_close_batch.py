@@ -142,7 +142,7 @@ def main():
         return api(root+path)[0]
     def patch(n):
         require(a.apply and policy.get('applyEnabled') is True,'write disabled')
-        require(n==830 and n==policy['pilotPR'],'invalid pilot PR')
+        require(n in targets and n not in policy['retired'],'target outside intent')
         req=Request(root+'pulls/'+str(n),method='PATCH',
                     data=json.dumps({'state':'closed'}).encode(),
                     headers={'Authorization':'Bearer '+token,'Accept':'application/vnd.github+json',
@@ -170,9 +170,14 @@ def main():
     index={r['number']:r for r in receipts}
     if a.apply:
         from pr_pilot_window import authorized
-        require(authorized(policy,current,a.current_live_run), 'outside pilot event')
-        require(a.limit==1 and pre['closurePreflight']==[830] and not snap['openRelease']
-                and index[830]['head']==policy['pilotHead'], 'wrong target')
+        require(authorized(policy,current,a.current_live_run), 'outside dispatcher event')
+        from pr_guarded_apply import select
+        folder = a.inventory.parent
+        checks = [json.loads(line) for line in (folder/'dry-run.jsonl').read_text().splitlines()]
+        intent = select(policy, receipts, snap, checks)
+        require(intent and json.loads((folder/'intent.json').read_text())==intent, 'intent changed')
+        targets = [e['number'] for e in intent]
+        require(len(targets)==a.limit and set(targets)<=set(pre['closurePreflight']), 'invalid batch')
         require(os.getenv('INTENT_ID','').isdigit(), 'missing persisted intent')
     # Local process lock only. Production invocation must also use the sole
     # main-chat dispatcher / shared concurrency group, not a parallel publisher.
@@ -197,6 +202,15 @@ def main():
                 unresolved.discard(n)
         rows={p['number']:p for p in snap['prs']}
         numbers=sorted(unresolved)+[n for n in pre['closurePreflight'] if n not in unresolved]
+        if a.apply:
+            require(not history, 'non-empty journal needs reconciliation')
+            numbers = targets
+        else:
+            numbers = [n for n in numbers if index[n].get('closureApproved') is True
+                       and n not in policy.get('retired', [])]
+            if numbers:
+                start = ((int(os.getenv('GITHUB_RUN_NUMBER','1'))-1)*a.limit) % len(numbers)
+                numbers = numbers[start:] + numbers[:start]
         for n in numbers[:a.limit]:
             if n not in index or n not in rows or check_receipt(index[n],rows[n],blob):
                 append(dict(number=n,main=current,status='blocked',reason='receipt or dependencies changed'))

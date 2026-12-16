@@ -2,8 +2,7 @@
   "schemaVersion": 1,
   "repository": "AlexWei2048/taiwan-map-painter",
   "applyEnabled": true,
-  "pilotPR": 830,
-  "pilotHead": "2f55d0e357e59ee14527bb44f00189d031a30bb2",
-  "pilotParent": "41cb0e19730eca9cae4de6e16326658f2e80f278",
-  "reason": "One locked PR only on first successful live trigger for the direct merge on this parent. Scheduled scans and later releases remain read-only."
+  "mode": "verified-batch",
+  "maxBatch": 5,
+  "retired": [830]
 }

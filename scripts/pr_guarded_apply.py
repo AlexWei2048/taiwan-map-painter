@@ -1,4 +1,4 @@
-"""Single approved pilot. Require successful preflight and an uploaded intent before PATCH."""
+"""Bounded approved batch. Require successful preflight and an uploaded intent before PATCH."""
 import json
 import os
 from pathlib import Path
@@ -13,20 +13,31 @@ from pr_review_cache import LEDGER, git, positive_int
 def select(policy, receipts, snapshot, events):
     if policy.get('applyEnabled') is not True:
         return None
-    pilot = policy.get('pilotPR')
-    require(positive_int(pilot) and policy.get('repository') == REPO, 'no single pilot authorized')
-    selected = [r for r in receipts if r.get('closureApproved') is True]
-    require(len(selected)==1 and selected[0]['number']==pilot, 'pilot is not the sole approval')
-    receipt = selected[0]
-    rows = [r for r in snapshot['prs'] if r['number']==pilot]
-    require(len(rows)==1 and rows[0]['head']==receipt['head'], 'pilot changed')
-    if rows[0]['githubState'] != 'Open':
-        return None
-    require(not snapshot['openRelease'], 'release in progress')
-    require(len(events)==1 and events[0]['status']=='ready_dry_run' and
-            events[0]['number']==pilot and events[0]['head']==receipt['head']
-            and events[0]['main']==snapshot['baselineMain'], 'unverified preflight')
-    return events[0]
+    limit = policy.get('maxBatch')
+    require(positive_int(limit) and limit <= 5 and policy.get('repository') == REPO
+            and policy.get('mode') == 'verified-batch', 'invalid batch policy')
+    if snapshot['openRelease'] or snapshot.get('missingFromScan'):
+        return []
+    index = {r['number']: r for r in receipts}
+    rows = {r['number']: r for r in snapshot['prs']}
+    require(len(index)==len(receipts) and len(rows)==len(snapshot['prs']), 'duplicate records')
+    ready = []
+    seen = set()
+    for e in events:
+        n = e['number']
+        require(n not in seen, 'duplicate preflight')
+        seen.add(n)
+        if e['status'] != 'ready_dry_run' or n in policy['retired']:
+            continue
+        r, row = index[n], rows[n]
+        require(row['githubState']=='Open' and row['branch'].startswith('research/')
+                and e['head']==r['head']==row['head'] and e['main']==snapshot['baselineMain']
+                and r.get('closureApproved') is True and r['remaining']==[]
+                and r['scope']=='data' and r['disposition']=='verified'
+                and e['reviewId']==r['reviewId'] and e['releaseMerge']==r['release']['mergeSha'],
+                'unverified preflight')
+        ready.append(e)
+    return ready[:limit]
 
 
 def main():
@@ -36,24 +47,23 @@ def main():
     events = [json.loads(line) for line in (OUT/'dry-run.jsonl').read_text().splitlines()]
     from pr_pilot_window import authorized
     if not authorized(policy, snapshot['baselineMain'], int((OUT/'live-run').read_text())):
-        require(sys.argv[1:]==['prepare'], 'outside approved pilot')
+        require(sys.argv[1:]==['prepare'], 'outside approved trigger')
         print('Read-only trigger')
         return
-    pilot = select(policy, receipts, snapshot, events)
-    if not pilot:
+    batch = select(policy, receipts, snapshot, events)
+    if not batch:
         print('No write requested')
         return
     require(os.environ['GITHUB_REPOSITORY']==REPO and os.environ['GITHUB_REF']=='refs/heads/main'
             and os.environ['GITHUB_RUN_ATTEMPT']=='1', 'invalid runner context')
-    require(git('.', 'rev-parse','HEAD').decode().strip()==pilot['main'], 'wrong checkout')
-    require(get('git/ref/heads/main')['object']['sha']==pilot['main'], 'stale main')
-    require(pilot['head']==policy['pilotHead'], 'unapproved revision')
+    require(git('.', 'rev-parse','HEAD').decode().strip()==batch[0]['main'], 'wrong checkout')
+    require(get('git/ref/heads/main')['object']['sha']==batch[0]['main'], 'stale main')
     if sys.argv[1:]==['prepare']:
-        (OUT/'intent.json').write_text(json.dumps(pilot))
+        (OUT/'intent.json').write_text(json.dumps(batch))
         with open(os.environ['GITHUB_OUTPUT'],'a') as log:
             print('armed=true',file=log)
         return
-    require(sys.argv[1:]==['apply'] and json.loads((OUT/'intent.json').read_text())==pilot,
+    require(sys.argv[1:]==['apply'] and json.loads((OUT/'intent.json').read_text())==batch,
             'missing prior intent')
     artifact = get('actions/artifacts/'+str(int(os.environ['INTENT_ID'])))
     run = int(os.environ['GITHUB_RUN_ID'])
@@ -61,10 +71,10 @@ def main():
             and not artifact['expired'], 'intent not persisted')
     live = int((OUT/'live-run').read_text())
     subprocess.run([sys.executable,'scripts/pr_close_batch.py','--inventory',str(OUT/'inventory.json'),
-                    '--current-live-run',str(live),'--journal','pilot-journal.jsonl',
-                    '--limit','1','--apply'],check=True)
-    results = [json.loads(x) for x in Path('pilot-journal.jsonl').read_text().splitlines()]
-    require(results[-1]['status']=='closed_verified' and results[-1]['number']==pilot['number'],
+                    '--current-live-run',str(live),'--journal','batch-journal.jsonl',
+                    '--limit',str(len(batch)),'--apply'],check=True)
+    results = [json.loads(x) for x in Path('batch-journal.jsonl').read_text().splitlines()]
+    require([r['number'] for r in results if r['status']=='closed_verified']==[e['number'] for e in batch],
             'manual reconciliation needed')
 
 
