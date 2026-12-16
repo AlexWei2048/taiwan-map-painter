@@ -146,7 +146,7 @@ def main():
         freeze = [n for n,status,reason in outcomes if status=='blocked'
                   and reason=='branch missing, changed or not protected'
                   and n in approved and receipts[n].get('freezeApproved') is True][:5]
-        if freeze:
+        if freeze and not any(status=='ready_dry_run' for _,status,_ in outcomes):
             with open(os.environ['GITHUB_OUTPUT'],'a') as log:
                 print('freeze='+json.dumps(freeze), file=log)
                 print('live='+str(live), file=log)

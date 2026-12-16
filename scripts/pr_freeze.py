@@ -62,6 +62,7 @@ def main():
         assert_identity(REPO,pr,receipt,'open')
         branch = pr['head']['ref']
         require(safe_ref(branch) and not pr['draft'], 'unsafe ref or draft')
+        require(sum(p['state']=='open' and p['head']['ref']==branch for p in prs)==1, 'shared branch')
         b = get('branches/'+quote(branch,safe=''))
         require(b['name']==branch and b['commit']['sha']==receipt['head'] and
                 b['protected'] is False, 'changed or already protected')
