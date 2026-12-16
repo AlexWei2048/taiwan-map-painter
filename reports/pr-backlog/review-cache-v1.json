@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "scope": "Four independently verified partial released scopes; no whole PR closure approval",
+  "scope": "Partial releases only. No whole PR approval.",
   "receipts": [
     {
       "number": 189,
@@ -665,6 +665,443 @@
             "blob": "a82465b37849c829896242ee09a2325a08f53a3b"
           }
         ]
+      }
+    },
+    {
+      "number": 824,
+      "head": "1ba18f9161c1d79fe415b3804a513593e1bc8fe4",
+      "reviewActor": "main-chat",
+      "reviewId": "post983-824-printed",
+      "reviewedAtMain": "ba019726f1c9038cee6c6f894f5badfb5177f224",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": false,
+      "taskKeys": [
+        "2026-council:10008:printed:063f7d17d75a13e07dea2fb8",
+        "2026-council:10008:printed:0908907ac10eda435c2c4e77",
+        "2026-council:10008:printed:0a1003292caf6c7eefd68f98",
+        "2026-council:10008:printed:0d32cb7511c4e325227615b1",
+        "2026-council:10008:printed:0e6593e47790b20ee7a58134",
+        "2026-council:10008:printed:1597dc0163767e2f7097c32b",
+        "2026-council:10008:printed:19c381b1b370f9d0c24be3ab",
+        "2026-council:10008:printed:1ae08034fcbd0e5c32e2e5f9",
+        "2026-council:10008:printed:24e270f5f58736172bc1a08e",
+        "2026-council:10008:printed:25f1af2f077cef3c884d562a",
+        "2026-council:10008:printed:299417f9743a2f65c3f1a549",
+        "2026-council:10008:printed:2bee80146464170ee194ff9d",
+        "2026-council:10008:printed:2d6430ac4f25f0ebb0e3ca53",
+        "2026-council:10008:printed:2dc60cdc27bf4ee2d8d63358",
+        "2026-council:10008:printed:305ad62197c22349c00fba8b",
+        "2026-council:10008:printed:31435705d7d35afd79c0c78d",
+        "2026-council:10008:printed:3426fa48f15e3d45be3f6714",
+        "2026-council:10008:printed:35a4e6d52fe81f8e7d38ede9",
+        "2026-council:10008:printed:363b0d0dc7a5f7d2c586fba0",
+        "2026-council:10008:printed:3d6100df6f522859c6c8c0c4",
+        "2026-council:10008:printed:403efa1bebcad4e5aa356630",
+        "2026-council:10008:printed:4a9cfbec1ee7ff8ce7074976",
+        "2026-council:10008:printed:4af2424b649777d7679e5696",
+        "2026-council:10008:printed:4b5ec6027befbc6d35b5a39e",
+        "2026-council:10008:printed:4db8c53c647a272d73e7aa29",
+        "2026-council:10008:printed:52bb423d08e3eabe0192ca24",
+        "2026-council:10008:printed:53c3c769caf3cf1bec497ca1",
+        "2026-council:10008:printed:54311966fefa479b1adea2f9",
+        "2026-council:10008:printed:558bd4515c6391d207c7795e",
+        "2026-council:10008:printed:5838191c3e94b2fa44501b3f",
+        "2026-council:10008:printed:58c3bcb095df70c511b88fb6",
+        "2026-council:10008:printed:63f5c4035aeb287c242e740a",
+        "2026-council:10008:printed:6603e73b6fcb3fb14d9f630c",
+        "2026-council:10008:printed:679552f0847e67e74188f94c",
+        "2026-council:10008:printed:68da445b8b9a1b12d12cfe4b",
+        "2026-council:10008:printed:6e8038d17cf3605d9df152a0",
+        "2026-council:10008:printed:717f2272afb5e46f2c835d5c",
+        "2026-council:10008:printed:73f44a7119a97423775972b8",
+        "2026-council:10008:printed:752a0d8b5c2d9e4672ceb0e2",
+        "2026-council:10008:printed:76a489db61ee8280c9e0f99f",
+        "2026-council:10008:printed:787fce2e6b35d3bbad9d3647",
+        "2026-council:10008:printed:7efde81b685f17d83138e9e8",
+        "2026-council:10008:printed:7f59c831f53a3921e39a2f8a",
+        "2026-council:10008:printed:809be246b2f62404f8896086",
+        "2026-council:10008:printed:86c45ad19bead6f7a8c33c7d",
+        "2026-council:10008:printed:8cf2d34a2c485f4cce9d7bc5",
+        "2026-council:10008:printed:8d293a05463412193a3ea16c",
+        "2026-council:10008:printed:8d6c819405495c0ae215f41d",
+        "2026-council:10008:printed:8e38c68084746d29a6399d89",
+        "2026-council:10008:printed:8f58807feb91ecb4d604931a",
+        "2026-council:10008:printed:8feb9ee49116f46a70b4a617",
+        "2026-council:10008:printed:934eed82944286d1bd82a029",
+        "2026-council:10008:printed:9730c193512135204ffffb51",
+        "2026-council:10008:printed:992903f8fe3b09ccecb2f631",
+        "2026-council:10008:printed:9e8625812deae2a6b5d18ef4",
+        "2026-council:10008:printed:a3a933c98277527fc1a33e1b",
+        "2026-council:10008:printed:a5f03136fdbb2e7b237f4422",
+        "2026-council:10008:printed:a87cb82a57b22e97d93bd93b",
+        "2026-council:10008:printed:b4e7d8cef5643f10952d6430",
+        "2026-council:10008:printed:b9559451c713400b39ffef30",
+        "2026-council:10008:printed:bdb9b10fe52b1186171d83aa",
+        "2026-council:10008:printed:bffee4b790360664260df17f",
+        "2026-council:10008:printed:c781e6184842cf6a7d893c7b",
+        "2026-council:10008:printed:d28fb2e274b1b9bcbe4e8b15",
+        "2026-council:10008:printed:d435fe76b80ed2aa0fc4da85",
+        "2026-council:10008:printed:d50f7e55fbf243d783530e7a",
+        "2026-council:10008:printed:e0dd7b767a20d5a210b089ac",
+        "2026-council:10008:printed:e15c64ac2f83cef5494cdaed",
+        "2026-council:10008:printed:ebbe33fa079586f63b0b9e4a",
+        "2026-council:10008:printed:ebd0f63a1e5e6afcb77095f7",
+        "2026-council:10008:printed:f3afbccaa87a491749d41cb0",
+        "2026-council:10008:printed:f4393d18841eceb97feda130",
+        "2026-council:10008:printed:f9e556caf7032d14f106efcc",
+        "2026-council:10008:printed:fe5641b3d330fbedeab49505"
+      ],
+      "remaining": [
+        "核查原研究包其余范围及此前入库组与原始证据归档的逐键对应，未证明整包均已吸收。"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "d58d7cefcee058a0dcefc11e175e2a85a6ca00de",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "8f4a0e415a2937ece5be2288ecada1e218966367",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "2ee118c996fcfb28e7f2395aedb907fbe11413e8",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "647434bc5c39e312330fd4333d16e4f4c76922e4",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "sources/villages/2026-council-reporting-supplement-20261216-replay.json",
+          "blob": "5d056a497b822ffcd6be5e9bb2f4ea0f3f27bbf6",
+          "kind": "evidence"
+        },
+        {
+          "path": "assets/village-precincts/2026-council-reporting-supplement-20261216.json",
+          "blob": "1f10571aa2d884857ad91573754469aeb8217c4e",
+          "kind": "production"
+        },
+        {
+          "path": "scripts/village-evaluation.cjs",
+          "blob": "ba92524e61bcbbbe99b8b0881b652051569ca8d9",
+          "kind": "runtime"
+        },
+        {
+          "path": "reports/village-completeness.json",
+          "blob": "f945b48844144ba963d26752e16b9da63c22f8f3",
+          "kind": "audit"
+        },
+        {
+          "path": "scripts/council-reporting-supplement-audit.cjs",
+          "blob": "c48382fa34d0308702cdd11a7a11e3f9cd6ddf0a",
+          "kind": "runtime"
+        },
+        {
+          "path": "assets/village-precincts/2026-council-reporting-10008-plains-expanded.json",
+          "blob": "0073b274d6710383a497ac53836422daa6a743d2",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-precincts/2026-council-reporting-10008-plains.json",
+          "blob": "8dc0bab40662f4d753211130284c20d457463fe0",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-precincts/2026-council-reporting-10008-mountain-expanded.json",
+          "blob": "147b0308ba003c949d0ab53e964bf2902f9075e8",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-precincts/2026-council-reporting-10008-mountain.json",
+          "blob": "0f2002f87d5ee6127449a720db05f6515b8e8028",
+          "kind": "production"
+        }
+      ],
+      "release": {
+        "releasePR": 983,
+        "releaseHead": "5fe60ce68039ad94f5305dad55c19b2632dfbac4",
+        "mergeSha": "ba019726f1c9038cee6c6f894f5badfb5177f224",
+        "regressionRun": 49604682572,
+        "visualRun": 49604682509,
+        "pagesRun": 49698662175,
+        "verifyLiveRun": 49698664245
+      },
+      "review": {
+        "sourceReplay": 49598252047,
+        "candidateGroups": 74,
+        "candidateFields": 296,
+        "scope": "原印统计组及四项统计。校验新旧文件摘要、旧行不变、逐键对应、选票恒等式。不合并跨里，不认定村里映射。"
+      }
+    },
+    {
+      "number": 822,
+      "head": "19587213c18d345f0facec892ecb34bec49c5a3d",
+      "reviewActor": "main-chat",
+      "reviewId": "post983-822-printed",
+      "reviewedAtMain": "ba019726f1c9038cee6c6f894f5badfb5177f224",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": false,
+      "taskKeys": [
+        "2026-council:10004:printed:0448df4e884862431417c2c8",
+        "2026-council:10004:printed:15498ecbc35d9fc55a983795",
+        "2026-council:10004:printed:35da6ed3cca3e64a75bec39b",
+        "2026-council:10004:printed:3fc0043b47cd9d201b0eb857",
+        "2026-council:10004:printed:4e6c1d8a6122f8af3af4a798",
+        "2026-council:10004:printed:568eaa2b8a7fad08c283da6d",
+        "2026-council:10004:printed:5a0b27fc82a2d1db9d43d2b6",
+        "2026-council:10004:printed:67d96f759fde9568a3995620",
+        "2026-council:10004:printed:73218db7ae9438519524d3bd",
+        "2026-council:10004:printed:7f401f31280330a6785b5c47",
+        "2026-council:10004:printed:8553dd8b68b006be7c7c2744",
+        "2026-council:10004:printed:8689dc909976b02f587c3fc6",
+        "2026-council:10004:printed:9237cd5a73ebe718f8bca8dc",
+        "2026-council:10004:printed:b1c893e9ac58763eaa7d7571",
+        "2026-council:10004:printed:b7ad8e87c058012078997500",
+        "2026-council:10004:printed:ba168762ef5aa54121dab152",
+        "2026-council:10004:printed:db43d72584d9a9f19cff01d3",
+        "2026-council:10004:printed:e47c3ee6c903a4ad750d7a05"
+      ],
+      "remaining": [
+        "核查原研究包其余范围及此前入库组与原始证据归档的逐键对应，未证明整包均已吸收。"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "d58d7cefcee058a0dcefc11e175e2a85a6ca00de",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "8f4a0e415a2937ece5be2288ecada1e218966367",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "2ee118c996fcfb28e7f2395aedb907fbe11413e8",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "647434bc5c39e312330fd4333d16e4f4c76922e4",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "sources/villages/2026-council-reporting-supplement-20261216-replay.json",
+          "blob": "5d056a497b822ffcd6be5e9bb2f4ea0f3f27bbf6",
+          "kind": "evidence"
+        },
+        {
+          "path": "assets/village-precincts/2026-council-reporting-supplement-20261216.json",
+          "blob": "1f10571aa2d884857ad91573754469aeb8217c4e",
+          "kind": "production"
+        },
+        {
+          "path": "scripts/village-evaluation.cjs",
+          "blob": "ba92524e61bcbbbe99b8b0881b652051569ca8d9",
+          "kind": "runtime"
+        },
+        {
+          "path": "reports/village-completeness.json",
+          "blob": "f945b48844144ba963d26752e16b9da63c22f8f3",
+          "kind": "audit"
+        },
+        {
+          "path": "scripts/council-reporting-supplement-audit.cjs",
+          "blob": "c48382fa34d0308702cdd11a7a11e3f9cd6ddf0a",
+          "kind": "runtime"
+        },
+        {
+          "path": "assets/village-precincts/2026-council-reporting-10004-plains-expanded.json",
+          "blob": "3d4a009b1c9927e923484a2bffe37a8651fd6ad5",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-precincts/2026-council-reporting-10004-plains.json",
+          "blob": "bf21c202c86a0c50d115df27a744c5a490f01ebd",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-precincts/2026-council-reporting-10004-mountain-expanded.json",
+          "blob": "8a67dddf731bd80a30cf625c7cbb8014a3ba6f4f",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-precincts/2026-council-reporting-10004-mountain.json",
+          "blob": "50d91e460b383ba43574598f44572fe7d722251f",
+          "kind": "production"
+        }
+      ],
+      "release": {
+        "releasePR": 983,
+        "releaseHead": "5fe60ce68039ad94f5305dad55c19b2632dfbac4",
+        "mergeSha": "ba019726f1c9038cee6c6f894f5badfb5177f224",
+        "regressionRun": 49604682572,
+        "visualRun": 49604682509,
+        "pagesRun": 49698662175,
+        "verifyLiveRun": 49698664245
+      },
+      "review": {
+        "sourceReplay": 49598252047,
+        "candidateGroups": 18,
+        "candidateFields": 72,
+        "scope": "原印统计组及四项统计。校验新旧文件摘要、旧行不变、逐键对应、选票恒等式。不合并跨里，不认定村里映射。"
+      }
+    },
+    {
+      "number": 825,
+      "head": "3fe0759223a18fc639f700c7ea6c5619941a24de",
+      "reviewActor": "main-chat",
+      "reviewId": "post983-825-printed",
+      "reviewedAtMain": "ba019726f1c9038cee6c6f894f5badfb5177f224",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": false,
+      "taskKeys": [
+        "2026-council:10017:printed:20f83f00bf2dca0f2b5df937",
+        "2026-council:10017:printed:87d69e586c2c1fc91a24084c",
+        "2026-council:10017:printed:a7df5a42cc5497717e4945b4",
+        "2026-council:10017:printed:b87a04a91a3a67a1a532028a",
+        "2026-council:10017:printed:c92a4fc85b9bcfea647fb961",
+        "2026-council:10017:printed:e0b5cac189e00d55af045df2",
+        "2026-council:10017:printed:e244bdda935e83000c1035f5",
+        "2026-council:10017:printed:e88f21460decd774369df724",
+        "2026-council:10017:printed:ec65196addce218659591fd1"
+      ],
+      "remaining": [
+        "核查原研究包其余范围及此前入库组与原始证据归档的逐键对应，未证明整包均已吸收。"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "d58d7cefcee058a0dcefc11e175e2a85a6ca00de",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "8f4a0e415a2937ece5be2288ecada1e218966367",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "2ee118c996fcfb28e7f2395aedb907fbe11413e8",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "647434bc5c39e312330fd4333d16e4f4c76922e4",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "sources/villages/2026-council-reporting-supplement-20261216-replay.json",
+          "blob": "5d056a497b822ffcd6be5e9bb2f4ea0f3f27bbf6",
+          "kind": "evidence"
+        },
+        {
+          "path": "assets/village-precincts/2026-council-reporting-supplement-20261216.json",
+          "blob": "1f10571aa2d884857ad91573754469aeb8217c4e",
+          "kind": "production"
+        },
+        {
+          "path": "scripts/village-evaluation.cjs",
+          "blob": "ba92524e61bcbbbe99b8b0881b652051569ca8d9",
+          "kind": "runtime"
+        },
+        {
+          "path": "reports/village-completeness.json",
+          "blob": "f945b48844144ba963d26752e16b9da63c22f8f3",
+          "kind": "audit"
+        },
+        {
+          "path": "scripts/council-reporting-supplement-audit.cjs",
+          "blob": "c48382fa34d0308702cdd11a7a11e3f9cd6ddf0a",
+          "kind": "runtime"
+        },
+        {
+          "path": "assets/village-precincts/2026-council-reporting-10017-plains-expanded.json",
+          "blob": "70bd726dfc008687e4278b04df285dfffab91ea1",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-precincts/2026-council-reporting-10017-plains.json",
+          "blob": "bae6b0e74dc47dc858e2491b254b6223cf54d735",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-precincts/2026-council-reporting-10017-mountain-expanded.json",
+          "blob": "78f4a080b0bd165b387a090253ac2851fb0b99e7",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-precincts/2026-council-reporting-10017-mountain.json",
+          "blob": "f3a25c6722b3ee859de3001208d909b50caf29be",
+          "kind": "production"
+        }
+      ],
+      "release": {
+        "releasePR": 983,
+        "releaseHead": "5fe60ce68039ad94f5305dad55c19b2632dfbac4",
+        "mergeSha": "ba019726f1c9038cee6c6f894f5badfb5177f224",
+        "regressionRun": 49604682572,
+        "visualRun": 49604682509,
+        "pagesRun": 49698662175,
+        "verifyLiveRun": 49698664245
+      },
+      "review": {
+        "sourceReplay": 49598252047,
+        "candidateGroups": 9,
+        "candidateFields": 36,
+        "scope": "原印统计组及四项统计。校验新旧文件摘要、旧行不变、逐键对应、选票恒等式。不合并跨里，不认定村里映射。"
       }
     }
   ],
