@@ -125,9 +125,17 @@ def main():
     if not runs:
         raise ValueError('no live verification run for this main')
     live = verify_run(REPO, get, runs[0]['id'], head, {'push'}, ['verify-live'], LIVE)
+    (OUT/'live-run').write_text(str(live))
     subprocess.run([sys.executable, 'scripts/pr_close_batch.py', '--inventory',
                     str(OUT/'inventory.json'), '--current-live-run', str(live),
                     '--journal', str(OUT/'dry-run.jsonl'), '--limit', '50'], check=True)
+    checks = [json.loads(line) for line in (OUT/'dry-run.jsonl').read_text().splitlines()]
+    outcomes = [(row['number'], row['status'], row.get('reason','')) for row in checks]
+    print('Closure preflight:', outcomes)
+    with open(os.environ.get('GITHUB_STEP_SUMMARY',os.devnull), 'a') as file:
+        print('\nClosure preflight', outcomes, file=file)
+    if any(x['status']=='blocked' for x in checks):
+        print('::warning::At least one approved receipt is blocked. See closure preflight.')
     if research and not approved:
         print('::warning::No fully approved research receipt. Review remaining scopes and evidence.')
 
