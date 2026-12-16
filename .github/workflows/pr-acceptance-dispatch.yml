@@ -1,0 +1,47 @@
+name: PR acceptance dispatcher
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17,47 * * * *'
+  workflow_run:
+    workflows: ['Verify published map labels']
+    types: [completed]
+    branches: [main]
+permissions:
+  contents: read
+concurrency:
+  group: island-single-release-dispatcher
+  cancel-in-progress: false
+jobs:
+  acceptance:
+    if: github.repository == 'AlexWei2048/taiwan-map-painter' && github.ref == 'refs/heads/main' && (github.event_name != 'workflow_run' || (github.event.workflow_run.event == 'push' && github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_repository.full_name == github.repository))
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: main
+          persist-credentials: false
+          fetch-depth: 0
+      - name: Authenticate for this repository only
+        id: app
+        uses: actions/create-github-app-token@fee1f7d63c2ff003460e3d139729b119787bc349
+        with:
+          app-id: ${{ secrets.ISLAND_APP_ID }}
+          private-key: ${{ secrets.ISLAND_APP_PRIVATE_KEY }}
+          repositories: taiwan-map-painter
+          permission-actions: read
+          permission-administration: read
+          permission-contents: read
+          permission-pull-requests: read
+      - name: Check installation and reconcile receipts
+        env:
+          GH_TOKEN: ${{ steps.app.outputs.token }}
+        run: python3 scripts/pr_dispatch.py
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: acceptance-${{ github.run_id }}-${{ github.run_attempt }}
+          path: dispatcher-results/
+          retention-days: 30
+          if-no-files-found: error
