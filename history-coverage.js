@@ -5046,7 +5046,7 @@ if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Pr
    link.href=r.noticeFile;link.download=r.noticeFile.split('/').pop();detail.append(link);
    detail.append(element('p','公告列出设所范围。各票种开票范围须分别核对。','data-help'));
   }
-  if(r.reportingUnitsFile&&/^assets\/village-precincts\/2026-council-reporting-\d{5}-(plains|mountain)\.json$/.test(r.reportingUnitsFile)){
+  if(r.reportingUnitsFile&&/^assets\/village-precincts\/2026-council-reporting-\d{5}-(plains|mountain)(?:-expanded)?\.json$/.test(r.reportingUnitsFile)){
    const link=element('a','原印统计单元 · '+r.reportingUnitRows+' 组、'+r.reportingStatisticsFields+' 项投票统计（JSON）');
    link.href=r.reportingUnitsFile;link.download=r.reportingUnitsFile.split('/').pop();detail.append(link);
    detail.append(element('p','仅为已核实原表统计范围；不等于完整村里票表、法定辖里映射或历史边界。','data-help'));

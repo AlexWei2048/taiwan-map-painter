@@ -54,9 +54,9 @@
 
 ## 2026十二县市少数民族议员原印统计单元
 
-原印统计组 2809，四项统计 11236；其中原无部分统计 1995 组，旧部分统计同值 806 组，另有 8 组原印与旧部分统计口径差异已裁定（双值及旧隔离档案保留）。保留44组此前冲突、高雄221组未接入，以及苗栗1组正式映射重叠；南投和宜兰既有差异继续隔离；新竹县23组、宜兰193组既有研究不重复计量。控制层6170所×票种不计逐所票新增。不分配村里，不改变票数、正式映射及当届准确边界。
+原印统计组 2910，四项统计 11640；其中原无部分统计 2087 组，旧部分统计同值 806 组，另有 8 组原印与旧部分统计口径差异已裁定（双值及旧隔离档案保留）。保留44组此前冲突、高雄221组未接入，以及苗栗1组正式映射重叠；南投和宜兰既有差异继续隔离；新竹县23组、宜兰193组既有研究不重复计量。补充原印101组、404字段（92组原印零、9组保留旧部分范围），逐所控制层不计新增选票。不分配村里，不改变票数、正式映射及当届准确边界。
 
-[既有原印统计验收清单](../assets/village-precincts/2026-council-reporting-intake.json)；[扩展原印统计验收清单](../assets/village-precincts/2026-council-reporting-extension-917.json)；[多选区扩展验收清单](../assets/village-precincts/2026-council-reporting-extension-919-920.json)
+[既有原印统计验收清单](../assets/village-precincts/2026-council-reporting-intake.json)；[扩展原印统计验收清单](../assets/village-precincts/2026-council-reporting-extension-917.json)；[多选区扩展验收清单](../assets/village-precincts/2026-council-reporting-extension-919-920.json)；[补充原印统计验收清单](../assets/village-precincts/2026-council-reporting-supplement-20261216.json)
 
 ## 2026五市市长逐所原始票表
 
