@@ -5,6 +5,8 @@ on:
     paths:
       - 'scripts/pr_dispatch.py'
       - 'scripts/pr_guarded_apply.py'
+      - 'scripts/pr_pilot_window.py'
+      - 'tests/test_pr_pilot_window.py'
       - 'scripts/verify_printed_archive.py'
       - 'tests/test_pr_dispatch.py'
       - 'tests/test_pr_guarded_apply.py'
@@ -49,7 +51,7 @@ jobs:
           python scripts/test_pr_review_cache.py -v
           python scripts/test_pr_release_proof.py -v
           python scripts/test_pr_close_batch.py -v
-          python -c "import json; assert json.load(open('config/pr-closure-policy.json'))['applyEnabled'] is False"
+          python tests/test_pr_pilot_window.py
 
       - name: Reconcile 904 printed rows against pinned archive
         if: github.event_name == 'pull_request' && contains(github.head_ref, '20261216-verified-archive-pilot')

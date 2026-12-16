@@ -34,6 +34,11 @@ def main():
     snapshot = json.loads((OUT/'inventory.json').read_text())
     receipts = json.loads(Path(LEDGER).read_text())['receipts']
     events = [json.loads(line) for line in (OUT/'dry-run.jsonl').read_text().splitlines()]
+    from pr_pilot_window import authorized
+    if not authorized(policy, snapshot['baselineMain'], int((OUT/'live-run').read_text())):
+        require(sys.argv[1:]==['prepare'], 'outside approved pilot')
+        print('Read-only trigger')
+        return
     pilot = select(policy, receipts, snapshot, events)
     if not pilot:
         print('No write requested')
@@ -42,7 +47,7 @@ def main():
             and os.environ['GITHUB_RUN_ATTEMPT']=='1', 'invalid runner context')
     require(git('.', 'rev-parse','HEAD').decode().strip()==pilot['main'], 'wrong checkout')
     require(get('git/ref/heads/main')['object']['sha']==pilot['main'], 'stale main')
-    require(os.environ["GITHUB_EVENT_NAME"]=="workflow_run" and os.environ["GITHUB_RUN_NUMBER"]==str(policy.get("pilotRunNumber")), "outside single-use pilot window")
+    require(pilot['head']==policy['pilotHead'], 'unapproved revision')
     if sys.argv[1:]==['prepare']:
         (OUT/'intent.json').write_text(json.dumps(pilot))
         with open(os.environ['GITHUB_OUTPUT'],'a') as log:
