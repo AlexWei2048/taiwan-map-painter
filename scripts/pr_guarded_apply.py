@@ -67,7 +67,9 @@ def main():
             'missing prior intent')
     artifact = get('actions/artifacts/'+str(int(os.environ['INTENT_ID'])))
     run = int(os.environ['GITHUB_RUN_ID'])
-    require(artifact['workflow_run']['id']==run and artifact['name']==f'acceptance-{run}-1'
+    job = os.environ['GITHUB_JOB']
+    require(job in ('acceptance','reconcile'), 'unexpected job')
+    require(artifact['workflow_run']['id']==run and artifact['name']==f'{job}-{run}-1'
             and not artifact['expired'], 'intent not persisted')
     live = int((OUT/'live-run').read_text())
     subprocess.run([sys.executable,'scripts/pr_close_batch.py','--inventory',str(OUT/'inventory.json'),

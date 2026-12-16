@@ -20,7 +20,7 @@ jobs:
       freeze: ${{ steps.scan.outputs.freeze }}
       live: ${{ steps.scan.outputs.live }}
     timeout-minutes: 25
-    steps:
+    steps: &review_steps
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
           ref: main
@@ -53,7 +53,7 @@ jobs:
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
-          name: acceptance-${{ github.run_id }}-${{ github.run_attempt }}
+          name: ${{ github.job }}-${{ github.run_id }}-${{ github.run_attempt }}
           path: dispatcher-results/
           retention-days: 30
           if-no-files-found: error
@@ -78,7 +78,7 @@ jobs:
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always() && steps.gate.outputs.armed == 'true'
         with:
-          name: batch-result-${{ github.run_id }}
+          name: batch-result-${{ github.job }}-${{ github.run_id }}
           path: batch-journal.jsonl
           if-no-files-found: error
           retention-days: 90
@@ -118,3 +118,10 @@ jobs:
           FREEZE_TARGETS: ${{ needs.acceptance.outputs.freeze }}
           LIVE_RUN: ${{ needs.acceptance.outputs.live }}
         run: python3 scripts/pr_freeze.py
+
+  reconcile:
+    needs: freeze
+    if: needs.freeze.result == 'success' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps: *review_steps

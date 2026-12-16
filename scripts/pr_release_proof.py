@@ -76,6 +76,8 @@ def verify_candidate(repo, receipt, current_main, current_live, get, is_ancestor
     require(p.get('number')==n and p.get('state')=='open' and p.get('merged') is False
             and same_repo(p,repo) and p.get('head',{}).get('ref','').startswith('research/')
             and p['head'].get('sha')==receipt['head'],'research PR changed or not eligible')
+    if receipt.get('initialRelease'):
+        verify_release(repo,receipt['initialRelease'],current_main,get,is_ancestor)
     merge=verify_release(repo,receipt.get('release'),current_main,get,is_ancestor)
     verify_run(repo,get,current_live,current_main,{'push'},['verify-live'],LIVE)
     return dict(number=n,head=receipt['head'],releaseMerge=merge,currentLiveRun=current_live,
