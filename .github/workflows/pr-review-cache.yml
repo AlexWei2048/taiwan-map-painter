@@ -3,6 +3,12 @@ on:
   pull_request:
     branches: [main]
     paths:
+      - 'scripts/pr_dispatch.py'
+      - 'scripts/pr_guarded_apply.py'
+      - 'scripts/verify_printed_archive.py'
+      - 'tests/test_pr_dispatch.py'
+      - 'tests/test_pr_guarded_apply.py'
+      - '.github/workflows/pr-acceptance-dispatch.yml'
       - 'scripts/pr_review_cache.py'
       - 'scripts/test_pr_review_cache.py'
       - 'scripts/pr_release_proof.py'
@@ -38,11 +44,16 @@ jobs:
         with:
           persist-credentials: false
       - run: |
+          python tests/test_pr_dispatch.py
+          python tests/test_pr_guarded_apply.py
           python scripts/test_pr_review_cache.py -v
           python scripts/test_pr_release_proof.py -v
           python scripts/test_pr_close_batch.py -v
           python -c "import json; assert json.load(open('config/pr-closure-policy.json'))['applyEnabled'] is False"
 
+      - name: Reconcile 904 printed rows against pinned archive
+        if: github.event_name == 'pull_request' && contains(github.head_ref, '20261216-verified-archive-pilot')
+        run: python scripts/verify_printed_archive.py
       - name: Replay historical release proof against GitHub API
         if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
         env:

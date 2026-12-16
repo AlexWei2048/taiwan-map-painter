@@ -1,0 +1,73 @@
+{
+  "baselineMain": "45cc1b825c298e40649c4dead1d0473e5d9d07f0",
+  "candidateFile": {
+    "fields": 908,
+    "path": "candidate-original-reporting-units-v2.json.gz",
+    "rows": 227,
+    "sha256": "18f371c7037d53e34243e2a495e996abc6eba8e4ef629fc4a4f0d2109ad84c40"
+  },
+  "officialIntakeSha256": "7de8453ea574812889b3ff68c5149a86c244559eba8fe6f3ec854b54e409421d",
+  "publishedPrecinctPR": 904,
+  "reconciliation": {
+    "additionalPrecinctRows": 0,
+    "byBallot": {
+      "mountain": {
+        "composites": 3,
+        "explicitZeroElectorate": 105,
+        "fields": 472,
+        "precinctRows": 185,
+        "units": 118,
+        "validVotes": 37
+      },
+      "plains": {
+        "composites": 0,
+        "explicitZeroElectorate": 109,
+        "fields": 436,
+        "precinctRows": 159,
+        "units": 109,
+        "validVotes": 0
+      }
+    },
+    "conflictGroupsNotOverwritten": 11,
+    "excludedGroups": 231,
+    "excludedPositiveElectorateGroups": 11,
+    "newCandidateVoteCells": 0,
+    "newExactBoundaries": 0,
+    "newLegalMappings": 0,
+    "oldGroupsNotResubmitted": 925,
+    "publishedPrecinctCandidateCells": 6252,
+    "publishedPrecinctRows": 3126,
+    "sameExistingReportingUnits": 925
+  },
+  "sourceArtifactSha256": {
+    "metrics-and-sources.json": "4a0bf6151a3ced80768f0e8a284c5e362477c876b5fc67543a819a0882379d87",
+    "new-original-report-unit-statistics.json.gz": "8f269e1ca57e21f40f5604cecb23011bfb9e67c97fd78c691188eaa5d13afea0",
+    "scope-and-reporting-differences.json.gz": "4541495a20df082810f73832b9d9b3f87d0b2bc2461fac3d3dafc8e6c645e7be"
+  },
+  "sourceResearchPRs": [
+    798,
+    828
+  ],
+  "sources": {
+    "cec": {
+      "member": "全國投開票所一覽表/計票/67000臺南市/縣表3-2-67000(臺南市)-115年臺南市縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+      "memberSha256": "e08697edf977cb6fadb77389332c78cff54d39b0d5a4b3dda2fa3cd29d559047",
+      "status": "record",
+      "url": "https://vote.cec.gov.tw/home/assets/all.zip",
+      "zipSha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d"
+    },
+    "nccu": {
+      "status": "unchecked"
+    },
+    "taiwanvotes": {
+      "independence": "same-origin not independently verified",
+      "status": "record"
+    }
+  },
+  "status": "candidate_only",
+  "taskIds": {
+    "mountain": "village:2026-council-mountain:67000",
+    "plains": "village:2026-council-plains:67000"
+  },
+  "villageManifestSha256": "4b2dce45585f1936a4ae7c7ba5b85cab794cc537a44c46bc1461ff1053307271"
+}

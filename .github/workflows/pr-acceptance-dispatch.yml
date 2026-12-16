@@ -22,7 +22,7 @@ jobs:
         with:
           ref: main
           persist-credentials: false
-          fetch-depth: 0
+          fetch-depth: 1
       - name: Authenticate for this repository only
         id: app
         uses: actions/create-github-app-token@fee1f7d63c2ff003460e3d139729b119787bc349
@@ -38,10 +38,41 @@ jobs:
         env:
           GH_TOKEN: ${{ steps.app.outputs.token }}
         run: python3 scripts/pr_dispatch.py
-      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+      - name: Check single-use policy and persist intent
+        id: gate
+        env:
+          GH_TOKEN: ${{ steps.app.outputs.token }}
+        run: python3 scripts/pr_guarded_apply.py prepare
+      - id: evidence
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
           name: acceptance-${{ github.run_id }}-${{ github.run_attempt }}
           path: dispatcher-results/
           retention-days: 30
           if-no-files-found: error
+      - name: Request scoped write access only for a verified pilot
+        id: pilot
+        if: success() && steps.gate.outputs.armed == 'true'
+        uses: actions/create-github-app-token@fee1f7d63c2ff003460e3d139729b119787bc349
+        with:
+          app-id: ${{ secrets.ISLAND_APP_ID }}
+          private-key: ${{ secrets.ISLAND_APP_PRIVATE_KEY }}
+          repositories: taiwan-map-painter
+          permission-actions: read
+          permission-administration: read
+          permission-contents: read
+          permission-pull-requests: write
+      - name: Revalidate live commit, branch lock, receipt and exact head before closure
+        if: success() && steps.gate.outputs.armed == 'true'
+        env:
+          GH_TOKEN: ${{ steps.pilot.outputs.token }}
+          INTENT_ID: ${{ steps.evidence.outputs.artifact-id }}
+        run: python3 scripts/pr_guarded_apply.py apply
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always() && steps.gate.outputs.armed == 'true'
+        with:
+          name: pilot-result-${{ github.run_id }}
+          path: pilot-journal.jsonl
+          if-no-files-found: error
+          retention-days: 90
