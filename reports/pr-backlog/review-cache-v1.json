@@ -5305,6 +5305,428 @@
       "exclusions": [
         "法定歷史界線、完整村里映射和 #871 的跨來源異文屬其他獨立任務，不作補零、分攤或另行關閉。"
       ]
+    },
+    {
+      "number": 301,
+      "head": "f948b4184c420e69810c624fcdf40c05824dc0b4",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex 授权的唯一发布执行者）",
+      "reviewId": "20261217-legacy-closure-301-fixed-scope",
+      "reviewedAtMain": "e5afbd8ca96e3af2c35048cd7e20486122914771",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "legacy-delivery:1989-kaohsiung-301-original-count-scope"
+      ],
+      "remaining": [],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "ceec84856d07070ea3279f101fcbcd49840c5e5c"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/legislative-1989-secondary-staging.json",
+          "blob": "f674b8ea6c64bb85ed0934ac6d2857ac51ad2603"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "a5cfc45ccf28c25b97b56279b8d66ad9025ad0a1"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261215-lifecycle-293-301-383-archive-candidate.json",
+          "blob": "db6a02ce162c086fa5cdeb1613604b8a434dfe99"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/1989-kaohsiung-city-legislative-original-returns.md",
+          "blob": "34cf4de810a224111e411a0ed33b4b2b5441b510"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-kaohsiung-city-legislative-original-returns/evidence.json",
+          "blob": "c820e3fc265449d1c832340587582a0cc3b255df"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-kaohsiung-city-legislative-original-returns/regional-results.csv",
+          "blob": "84b8e180b1ea16a6356e6a04b1f70e0492c70800"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-kaohsiung-city-legislative-original-returns/turnout.csv",
+          "blob": "b3b72e9d529c50e1e5362d5c3859cc3c5b25447d"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-kaohsiung-city-legislative-original-returns/verify.py",
+          "blob": "dcd73a3d4442f8340792475e2031e75153ec9ada"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261217-301-314-383-scoped-closure.json",
+          "blob": "b65680532f2edda74c1cfee27f54ab4703f6085d"
+        }
+      ],
+      "release": {
+        "releasePR": 968,
+        "releaseHead": "6d7d55b89212ef598fd5cb15e46f8a2f1494ad29",
+        "mergeSha": "ac439afbc57e48e61079cd35eed1ddc3e48176a9",
+        "regressionRun": 49527810382,
+        "visualRun": 49527810378,
+        "pagesRun": 49530344442,
+        "verifyLiveRun": 49530346948
+      },
+      "review": {
+        "actualFormalAdoption": {
+          "releasePR": 968,
+          "releaseHead": "6d7d55b89212ef598fd5cb15e46f8a2f1494ad29",
+          "mergeSha": "ac439afbc57e48e61079cd35eed1ddc3e48176a9",
+          "regressionRun": 49527810382,
+          "visualRun": 49527810378,
+          "pagesRun": 49530344442,
+          "verifyLiveRun": 49530346948
+        },
+        "sourceReview": "https://github.com/AlexWei2048/taiwan-map-painter/pull/301#issuecomment-7784108224",
+        "currentScopeProof": "reports/research-handoffs/20261217-301-314-383-scoped-closure.json",
+        "fixedArchiveFiles": 5,
+        "reconciled": {
+          "candidates": 24,
+          "winners": 8,
+          "districtStatistics": 8,
+          "localOnlyStatistics": 32
+        },
+        "formalIncrement": 0
+      },
+      "exclusions": [
+        "性别、投票日现任、推荐政党、分乡票表及法定边界不在本窄交付；新竹 #293 异文不在本次结案。"
+      ]
+    },
+    {
+      "number": 314,
+      "head": "9fbd0adfba5c6a5c70ceaeeb9a01b014ba34a0ad",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex 授权的唯一发布执行者）",
+      "reviewId": "20261217-legacy-closure-314-fixed-scope",
+      "reviewedAtMain": "e5afbd8ca96e3af2c35048cd7e20486122914771",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "legacy-delivery:2010-314-three-by-elections-station-archive-scope"
+      ],
+      "remaining": [],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "ceec84856d07070ea3279f101fcbcd49840c5e5c"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-by-elections.json",
+          "blob": "07d2cce6901a1812fb5260c30b194305724aca08"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-by-election-gazette-returns.json",
+          "blob": "269958321126dfee5901dc82af8cf22f6414191e"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-by-election-core.js",
+          "blob": "41cd3b1d630f4e0e50a6289626572b13bb3ee894"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-by-election-ui.js",
+          "blob": "c21df99c905f9d4eb8615e011e868ed3dda2a2f1"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261207-2010-byelection-505-returns-acceptance.json",
+          "blob": "bd1ec0b85a14774352f3c1bc98ab7292415c7d4c"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/2010-taoyuan-taichung-legislative-byelection-returns.md",
+          "blob": "64e8cb5578ce339207fca00b9898d501c18e25ea"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2010-taoyuan-taichung-legislative-byelection-returns/ARCHIVE-INTAKE.md",
+          "blob": "c2dccd4c826e9b434c8b0b54fa6f3c8c6efe9eeb"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2010-taoyuan-taichung-legislative-byelection-returns/precinct-link-candidate.json",
+          "blob": "ccd329cf91e23f3c4c8cc80dd0b23080e29f2748"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2010-taoyuan-taichung-legislative-byelection-returns/precinct-returns.csv",
+          "blob": "c31a205015496eaeaecc608b15a2fe780ac2c452"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2010-taoyuan-taichung-legislative-byelection-returns/preview-505-evidence.py",
+          "blob": "ee65b21b19d5f962169ced3e2820294fd5176918"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2010-taoyuan-taichung-legislative-byelection-returns/town-returns.csv",
+          "blob": "98cd007fbac00848385797ee940bab124eff6f28"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2010-taoyuan-taichung-legislative-byelection-returns/verify.py",
+          "blob": "b07991e31f751f627404630b12158e1cdb80ea3d"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2010-taoyuan-taichung-legislative-byelection-returns/village-aggregates.csv",
+          "blob": "ee29f780b6d5d85a7d98856648383f913d53dda2"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2010-taoyuan-taichung-legislative-byelection-returns/zhongli-legal-scope.json",
+          "blob": "c16d401a97cc0b4d126dd0a85b0f85b7f5c1cb2a"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261217-301-314-383-scoped-closure.json",
+          "blob": "b65680532f2edda74c1cfee27f54ab4703f6085d"
+        }
+      ],
+      "release": {
+        "releasePR": 967,
+        "releaseHead": "6cb817fcbb09ba5e571cebc3644762555773e2c6",
+        "mergeSha": "be4315cd4097d9183b57b0d6af0ab0f1e3f6a853",
+        "regressionRun": 49524449529,
+        "visualRun": 49524449730,
+        "pagesRun": 49526114307,
+        "verifyLiveRun": 49526117677
+      },
+      "review": {
+        "actualFormalAdoption": {
+          "releasePR": 962,
+          "releaseHead": "d943517c9f9ad5e3173b1717b26dfe8a211ebe76",
+          "mergeSha": "147b9a75922138f9891cc6a733819fcd0ddc7886",
+          "regressionRun": 49512218525,
+          "visualRun": 49512218495,
+          "pagesRun": 49514807770,
+          "verifyLiveRun": 49514809931
+        },
+        "sourceReview": "https://github.com/AlexWei2048/taiwan-map-painter/pull/314#issuecomment-7783057590",
+        "currentScopeProof": "reports/research-handoffs/20261217-301-314-383-scoped-closure.json",
+        "fixedArchiveFiles": 9,
+        "reconciled": {
+          "stations": 505,
+          "statistics": 2020,
+          "voteCells": 1503,
+          "printedVillageSubtotalGroups": 236
+        },
+        "formalIncrement": 0
+      },
+      "exclusions": [
+        "原表里名与中壢、大里范围证据不等于已知当届村里代码、精确边界或额外投开票所映射；既有底层补选村里任务不关闭。"
+      ]
+    },
+    {
+      "number": 383,
+      "head": "52fd04104223afdf100407c2308f8c6551d1ad79",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex 授权的唯一发布执行者）",
+      "reviewId": "20261217-legacy-closure-383-fixed-scope",
+      "reviewedAtMain": "e5afbd8ca96e3af2c35048cd7e20486122914771",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "legacy-delivery:2020-383-taichung-four-ballots-official-evidence-scope"
+      ],
+      "remaining": [],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "ceec84856d07070ea3279f101fcbcd49840c5e5c"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-legislative-2020.json",
+          "blob": "0f737266ee80bf05a5d072120c71cb12811aa2f6"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-legislative-turnout-2020.json",
+          "blob": "f6c346c78b96c0fe7dde17f8f843a8143126c534"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-legislative-data.js",
+          "blob": "1ebd63226fb7f70f2bc1532f790f0ae62320ef35"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-legislative-turnout.js",
+          "blob": "ec2bcd773e673d67ca9caae2e23ef1ba893e3239"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261215-lifecycle-293-301-383-archive-candidate.json",
+          "blob": "db6a02ce162c086fa5cdeb1613604b8a434dfe99"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261207-2020-taichung-four-ballots.md",
+          "blob": "cebca909171b1c92c19f572ebd45d84ee6ee0a64"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2020-taichung-four-ballots/evidence.json",
+          "blob": "ee0eb7030284ea220d6e1ea6940a3b768b5c9223"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2020-taichung-four-ballots/verify.py",
+          "blob": "9106038402de62e7af07fad55050b30ee27c976f"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261217-301-314-383-scoped-closure.json",
+          "blob": "b65680532f2edda74c1cfee27f54ab4703f6085d"
+        }
+      ],
+      "release": {
+        "releasePR": 968,
+        "releaseHead": "6d7d55b89212ef598fd5cb15e46f8a2f1494ad29",
+        "mergeSha": "ac439afbc57e48e61079cd35eed1ddc3e48176a9",
+        "regressionRun": 49527810382,
+        "visualRun": 49527810378,
+        "pagesRun": 49530344442,
+        "verifyLiveRun": 49530346948
+      },
+      "review": {
+        "actualFormalAdoption": {
+          "releasePR": 968,
+          "releaseHead": "6d7d55b89212ef598fd5cb15e46f8a2f1494ad29",
+          "mergeSha": "ac439afbc57e48e61079cd35eed1ddc3e48176a9",
+          "regressionRun": 49527810382,
+          "visualRun": 49527810378,
+          "pagesRun": 49530344442,
+          "verifyLiveRun": 49530346948
+        },
+        "sourceReview": "https://github.com/AlexWei2048/taiwan-map-painter/pull/383#issuecomment-7784107653",
+        "currentScopeProof": "reports/research-handoffs/20261217-301-314-383-scoped-closure.json",
+        "fixedArchiveFiles": 3,
+        "reconciled": {
+          "rows": 127,
+          "statistics": 508,
+          "voteCells": 1375
+        },
+        "formalIncrement": 0
+      },
+      "exclusions": [
+        "2c41c39cdfcc13462c12d2a2 / 72cb1420009064c6f56c7aa3 相关的当届准确边界、逐所或映射独立缺口不关闭；本 PR 并未交付这些字段。"
+      ]
     }
   ],
   "migrationNote": "Batch2 candidate after #982 live verification; two prior scopes refreshed, two partial indigenous station scopes added, preserve remaining tasks.; the two #982 station scopes use the exact new runtime blobs, independently reviewed as reporting-only changes and tested by stage run 49599152892. All four retain remaining work."
