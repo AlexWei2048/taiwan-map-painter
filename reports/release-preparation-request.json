@@ -1,16 +1,19 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "archive-190-and-retry-fresh-closure-artifact-metadata",
-  "release": "release/20261217-archive-190-closure-artifact-read-retry",
-  "base": "4d003e5c5552d50bba3fb5fa4ec7af8fe06f0250",
+  "reviewRevision": "verified-1996-national-assembly-nomination-closures-189-190",
+  "release": "release/20261217-1996-assembly-verified-nomination-closures",
+  "base": "ec318000260a770b83f40e97db39dbb2769dbfb3",
   "acceptedCandidates": [
     {
+      "commit": "b98b0bcba0ab49fee3e0d1b8e8b548106ee0a543",
+      "scope": "Exact nomination research delivered in #189, 77 already online; close only after controlled reconciliation."
+    },
+    {
       "commit": "13c01821f64b147e2101f4830b2facc1438aacc9",
-      "scope": "Five byte-identical archive files for #190 and verified archive metadata; no production data changes."
+      "scope": "Exact nomination research delivered in #190, 82 already online; close only after controlled reconciliation."
     }
   ],
   "remaining": [
-    "No new election data. #409/#410/#411 controlled close needs a fresh eligible run after #1007 receipt deployment. Retry only fresh intent artifact metadata GET 404; no permissions, policy, or closure guard changes.",
-    "Do not close #189 or #190 before separately verifying archive deployment and meeting closure rules."
+    "No production data changes. Original winners, succession and individual votes remain out of this scope."
   ]
 }
