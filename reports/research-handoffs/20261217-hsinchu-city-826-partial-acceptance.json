@@ -1,0 +1,540 @@
+{
+  "schemaVersion": 1,
+  "researchPR": 826,
+  "researchHead": "bebabcaafeefd4b86f9ee2035fa03e76c598e9b7",
+  "formalIntake": "https://github.com/AlexWei2048/taiwan-map-painter/pull/918",
+  "formalMerge": "ad1ac57caa3a9877a40de9879db285865a65a863",
+  "formalVerification": "https://github.com/AlexWei2048/taiwan-map-painter/actions/runs/49232450549",
+  "replayReceipt": "https://github.com/AlexWei2048/taiwan-map-painter/issues/901#issuecomment-7795560217",
+  "source": {
+    "url": "https://vote.cec.gov.tw/home/assets/all.zip",
+    "memberSha256": "b1d18bbd341657c4cae2a9a7109355b1aa04f8b6b0a1b154f37f6522da0ae248",
+    "locators": [
+      "縣表3-2／新竹市／第6選舉區",
+      "縣表3-2／新竹市／第7選舉區"
+    ]
+  },
+  "counts": {
+    "archiveFiles": 16,
+    "archiveNew": 15,
+    "publishedOriginalReportingGroups": 14,
+    "publishedOriginalStatistics": 56,
+    "heldWholeVillageClaims": 15,
+    "netNewProductionValues": 0
+  },
+  "decisions": [
+    "只核验原印统计单元四项；正式票种文件与线上一致。",
+    "未采用15组合报中的推断整里零，逐所原值不改；法定村里映射继续由既有村里任务跟踪。",
+    "政大同口径未核；TaiwanVotes候选票及标签不独立证明四项。",
+    "PR正文将15组注明留待核，本轮仅验收已正式采用的14组；保留研究PR开放，不把资料归档计成数据净增、结案或界线确认。"
+  ],
+  "residualTasks": [
+    "village:2026-council-plains:10018",
+    "village:2026-council-mountain:10018"
+  ],
+  "files": [
+    {
+      "path": "reports/research-handoffs/2026-hsinchu-city-indigenous-explicit-zero-reporting-units.md",
+      "blob": "2e57fa22addd0200e9333a264267c804463ea3bf",
+      "alreadySame": false
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-explicit-zero-reporting-units/INTAKE.md",
+      "blob": "b84eed6bf85ea572c506be28b909858bed351511",
+      "alreadySame": false
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-explicit-zero-reporting-units/candidate-hsinchu-city-mountain-reporting.json.gz",
+      "blob": "c76d9d1dd6056f168f1f0bedb1a6ca34bc7eb7af",
+      "alreadySame": false
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-explicit-zero-reporting-units/candidate-hsinchu-city-plains-reporting.json.gz",
+      "blob": "b1218aa459f3ae6eeeee201bca5a5a3ebbb8b78c",
+      "alreadySame": false
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-explicit-zero-reporting-units/cec-hsinchu-city-table-3-2.xls.gz",
+      "blob": "37f05f9cdbc612e93dbe2d885e4463f2c1470808",
+      "alreadySame": true
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-explicit-zero-reporting-units/fetch-inputs.sh",
+      "blob": "0ce933026e981f572444795f6dbdbcb879f14cec",
+      "alreadySame": false
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-explicit-zero-reporting-units/held-scope-and-group-differences.json.gz",
+      "blob": "1f64a371394fe138ef16a9316de41fe14fdddf6b",
+      "alreadySame": false
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-explicit-zero-reporting-units/hsinchu-intake-reconciliation.json",
+      "blob": "a2d97119739f8fa2fc005e85479cf7876bc75874",
+      "alreadySame": false
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-explicit-zero-reporting-units/metrics-and-source.json",
+      "blob": "46fb2947ec7b93760a4e9e20a5a572fa156f7769",
+      "alreadySame": false
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-explicit-zero-reporting-units/new-report-unit-statistics.json.gz",
+      "blob": "ed5d9bbbc4348bbb8090dfe39b8ef8d397c8b3cd",
+      "alreadySame": false
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-explicit-zero-reporting-units/partial-unit-replacements.json.gz",
+      "blob": "95890a0fc5a9cb9fb6bbd8f48425a8887b043a6e",
+      "alreadySame": false
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-explicit-zero-reporting-units/prepare-intake.py",
+      "blob": "b2afa6f5d47d2763885aff8a047a1f9636a65d84",
+      "alreadySame": false
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-explicit-zero-reporting-units/reconcile-north.py",
+      "blob": "24e9775cd278a271653e2e926a30155c60b323b9",
+      "alreadySame": false
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-explicit-zero-reporting-units/reference-inputs.tsv",
+      "blob": "ff9d20da4430408b9f9a040684c009b24a12b8e3",
+      "alreadySame": false
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-explicit-zero-reporting-units/research-package.json",
+      "blob": "8c5918146a4887781dd2d7724cb61501777015d9",
+      "alreadySame": false
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-explicit-zero-reporting-units/verify-county.py",
+      "blob": "8dbcd3e15d261ae51e19bd06fcd04db66ea0ea23",
+      "alreadySame": false
+    }
+  ],
+  "fields": [
+    {
+      "ballot": "plains",
+      "file": "assets/village-precincts/2026-council-reporting-10018-plains.json",
+      "blob": "4b035f551c9ae0fbed2fd6c6a8acc83044720ef4",
+      "pointer": "/units/0/statisticsAfter",
+      "key": "a571cea3da03d493c29198e0",
+      "value": {
+        "ballots_cast": 0,
+        "invalid_votes": 0,
+        "registered_voters": 0,
+        "valid_votes": 0
+      },
+      "taskId": "village:2026-council-plains:10018",
+      "town": "北區",
+      "workbook": "全國投開票所一覽表/計票/10018新竹市/縣表3-2-10018(新竹市)-115年新竹市縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+      "stationEvidence": [
+        {
+          "originalLabelLines": [
+            "仁德里"
+          ],
+          "rows": [
+            187
+          ],
+          "scopeEvidenceStatus": "zero_registered_original",
+          "sheet": "第6選舉區",
+          "station": "0177"
+        }
+      ]
+    },
+    {
+      "ballot": "plains",
+      "file": "assets/village-precincts/2026-council-reporting-10018-plains.json",
+      "blob": "4b035f551c9ae0fbed2fd6c6a8acc83044720ef4",
+      "pointer": "/units/1/statisticsAfter",
+      "key": "467318ad9aadf36a69151be6",
+      "value": {
+        "ballots_cast": 0,
+        "invalid_votes": 0,
+        "registered_voters": 0,
+        "valid_votes": 0
+      },
+      "taskId": "village:2026-council-plains:10018",
+      "town": "北區",
+      "workbook": "全國投開票所一覽表/計票/10018新竹市/縣表3-2-10018(新竹市)-115年新竹市縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+      "stationEvidence": [
+        {
+          "originalLabelLines": [
+            "北門里"
+          ],
+          "rows": [
+            219
+          ],
+          "scopeEvidenceStatus": "zero_registered_original",
+          "sheet": "第6選舉區",
+          "station": "0208"
+        }
+      ]
+    },
+    {
+      "ballot": "plains",
+      "file": "assets/village-precincts/2026-council-reporting-10018-plains.json",
+      "blob": "4b035f551c9ae0fbed2fd6c6a8acc83044720ef4",
+      "pointer": "/units/2/statisticsAfter",
+      "key": "c9bf6dee352b7ac2196a7eef",
+      "value": {
+        "ballots_cast": 0,
+        "invalid_votes": 0,
+        "registered_voters": 0,
+        "valid_votes": 0
+      },
+      "taskId": "village:2026-council-plains:10018",
+      "town": "北區",
+      "workbook": "全國投開票所一覽表/計票/10018新竹市/縣表3-2-10018(新竹市)-115年新竹市縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+      "stationEvidence": [
+        {
+          "originalLabelLines": [
+            "崇禮里"
+          ],
+          "rows": [
+            183
+          ],
+          "scopeEvidenceStatus": "zero_registered_original",
+          "sheet": "第6選舉區",
+          "station": "0173"
+        }
+      ]
+    },
+    {
+      "ballot": "plains",
+      "file": "assets/village-precincts/2026-council-reporting-10018-plains.json",
+      "blob": "4b035f551c9ae0fbed2fd6c6a8acc83044720ef4",
+      "pointer": "/units/3/statisticsAfter",
+      "key": "fbcf06b40e8e44228e815757",
+      "value": {
+        "ballots_cast": 0,
+        "invalid_votes": 0,
+        "registered_voters": 0,
+        "valid_votes": 0
+      },
+      "taskId": "village:2026-council-plains:10018",
+      "town": "北區",
+      "workbook": "全國投開票所一覽表/計票/10018新竹市/縣表3-2-10018(新竹市)-115年新竹市縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+      "stationEvidence": [
+        {
+          "originalLabelLines": [
+            "西門里"
+          ],
+          "rows": [
+            178
+          ],
+          "scopeEvidenceStatus": "zero_registered_original",
+          "sheet": "第6選舉區",
+          "station": "0170"
+        }
+      ]
+    },
+    {
+      "ballot": "plains",
+      "file": "assets/village-precincts/2026-council-reporting-10018-plains.json",
+      "blob": "4b035f551c9ae0fbed2fd6c6a8acc83044720ef4",
+      "pointer": "/units/4/statisticsAfter",
+      "key": "46217ce3e38582facd612d0f",
+      "value": {
+        "ballots_cast": 0,
+        "invalid_votes": 0,
+        "registered_voters": 0,
+        "valid_votes": 0
+      },
+      "taskId": "village:2026-council-plains:10018",
+      "town": "東區",
+      "workbook": "全國投開票所一覽表/計票/10018新竹市/縣表3-2-10018(新竹市)-115年新竹市縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+      "stationEvidence": [
+        {
+          "originalLabelLines": [
+            "仙宮里"
+          ],
+          "rows": [
+            131
+          ],
+          "scopeEvidenceStatus": "zero_registered_original",
+          "sheet": "第6選舉區",
+          "station": "0124"
+        }
+      ]
+    },
+    {
+      "ballot": "plains",
+      "file": "assets/village-precincts/2026-council-reporting-10018-plains.json",
+      "blob": "4b035f551c9ae0fbed2fd6c6a8acc83044720ef4",
+      "pointer": "/units/5/statisticsAfter",
+      "key": "35ef58bf8c80df18009fd0a1",
+      "value": {
+        "ballots_cast": 0,
+        "invalid_votes": 0,
+        "registered_voters": 0,
+        "valid_votes": 0
+      },
+      "taskId": "village:2026-council-plains:10018",
+      "town": "東區",
+      "workbook": "全國投開票所一覽表/計票/10018新竹市/縣表3-2-10018(新竹市)-115年新竹市縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+      "stationEvidence": [
+        {
+          "originalLabelLines": [
+            "東門里"
+          ],
+          "rows": [
+            12
+          ],
+          "scopeEvidenceStatus": "zero_registered_original",
+          "sheet": "第6選舉區",
+          "station": "0005"
+        }
+      ]
+    },
+    {
+      "ballot": "plains",
+      "file": "assets/village-precincts/2026-council-reporting-10018-plains.json",
+      "blob": "4b035f551c9ae0fbed2fd6c6a8acc83044720ef4",
+      "pointer": "/units/6/statisticsAfter",
+      "key": "b1e753a1c91ca9477a66376e",
+      "value": {
+        "ballots_cast": 0,
+        "invalid_votes": 0,
+        "registered_voters": 0,
+        "valid_votes": 0
+      },
+      "taskId": "village:2026-council-plains:10018",
+      "town": "東區",
+      "workbook": "全國投開票所一覽表/計票/10018新竹市/縣表3-2-10018(新竹市)-115年新竹市縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+      "stationEvidence": [
+        {
+          "originalLabelLines": [
+            "榮光里"
+          ],
+          "rows": [
+            11
+          ],
+          "scopeEvidenceStatus": "zero_registered_original",
+          "sheet": "第6選舉區",
+          "station": "0004"
+        }
+      ]
+    },
+    {
+      "ballot": "plains",
+      "file": "assets/village-precincts/2026-council-reporting-10018-plains.json",
+      "blob": "4b035f551c9ae0fbed2fd6c6a8acc83044720ef4",
+      "pointer": "/units/7/statisticsAfter",
+      "key": "c3845aba7ba0a653669fb7af",
+      "value": {
+        "ballots_cast": 0,
+        "invalid_votes": 0,
+        "registered_voters": 0,
+        "valid_votes": 0
+      },
+      "taskId": "village:2026-council-plains:10018",
+      "town": "香山區",
+      "workbook": "全國投開票所一覽表/計票/10018新竹市/縣表3-2-10018(新竹市)-115年新竹市縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+      "stationEvidence": [
+        {
+          "originalLabelLines": [
+            "大湖里"
+          ],
+          "rows": [
+            372
+          ],
+          "scopeEvidenceStatus": "zero_registered_original",
+          "sheet": "第6選舉區",
+          "station": "0358"
+        }
+      ]
+    },
+    {
+      "ballot": "mountain",
+      "file": "assets/village-precincts/2026-council-reporting-10018-mountain.json",
+      "blob": "e9d20a34545450dbd5cc5ab62f2cab68caf93a8a",
+      "pointer": "/units/0/statisticsAfter",
+      "key": "5b7cbc847dbbb5c259f9846f",
+      "value": {
+        "ballots_cast": 0,
+        "invalid_votes": 0,
+        "registered_voters": 0,
+        "valid_votes": 0
+      },
+      "taskId": "village:2026-council-mountain:10018",
+      "town": "北區",
+      "workbook": "全國投開票所一覽表/計票/10018新竹市/縣表3-2-10018(新竹市)-115年新竹市縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+      "stationEvidence": [
+        {
+          "originalLabelLines": [
+            "中央里"
+          ],
+          "rows": [
+            180
+          ],
+          "scopeEvidenceStatus": "zero_registered_original",
+          "sheet": "第7選舉區",
+          "station": "0171"
+        }
+      ]
+    },
+    {
+      "ballot": "mountain",
+      "file": "assets/village-precincts/2026-council-reporting-10018-mountain.json",
+      "blob": "e9d20a34545450dbd5cc5ab62f2cab68caf93a8a",
+      "pointer": "/units/1/statisticsAfter",
+      "key": "34c75a87b8c1729e74d85ea5",
+      "value": {
+        "ballots_cast": 0,
+        "invalid_votes": 0,
+        "registered_voters": 0,
+        "valid_votes": 0
+      },
+      "taskId": "village:2026-council-mountain:10018",
+      "town": "北區",
+      "workbook": "全國投開票所一覽表/計票/10018新竹市/縣表3-2-10018(新竹市)-115年新竹市縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+      "stationEvidence": [
+        {
+          "originalLabelLines": [
+            "中興里"
+          ],
+          "rows": [
+            213
+          ],
+          "scopeEvidenceStatus": "zero_registered_original",
+          "sheet": "第7選舉區",
+          "station": "0203"
+        }
+      ]
+    },
+    {
+      "ballot": "mountain",
+      "file": "assets/village-precincts/2026-council-reporting-10018-mountain.json",
+      "blob": "e9d20a34545450dbd5cc5ab62f2cab68caf93a8a",
+      "pointer": "/units/2/statisticsAfter",
+      "key": "e3084c57334a0f6598043048",
+      "value": {
+        "ballots_cast": 0,
+        "invalid_votes": 0,
+        "registered_voters": 0,
+        "valid_votes": 0
+      },
+      "taskId": "village:2026-council-mountain:10018",
+      "town": "北區",
+      "workbook": "全國投開票所一覽表/計票/10018新竹市/縣表3-2-10018(新竹市)-115年新竹市縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+      "stationEvidence": [
+        {
+          "originalLabelLines": [
+            "仁德里"
+          ],
+          "rows": [
+            187
+          ],
+          "scopeEvidenceStatus": "zero_registered_original",
+          "sheet": "第7選舉區",
+          "station": "0177"
+        }
+      ]
+    },
+    {
+      "ballot": "mountain",
+      "file": "assets/village-precincts/2026-council-reporting-10018-mountain.json",
+      "blob": "e9d20a34545450dbd5cc5ab62f2cab68caf93a8a",
+      "pointer": "/units/3/statisticsAfter",
+      "key": "b8f5083d93b26254c46a798a",
+      "value": {
+        "ballots_cast": 0,
+        "invalid_votes": 0,
+        "registered_voters": 0,
+        "valid_votes": 0
+      },
+      "taskId": "village:2026-council-mountain:10018",
+      "town": "北區",
+      "workbook": "全國投開票所一覽表/計票/10018新竹市/縣表3-2-10018(新竹市)-115年新竹市縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+      "stationEvidence": [
+        {
+          "originalLabelLines": [
+            "大同里"
+          ],
+          "rows": [
+            211
+          ],
+          "scopeEvidenceStatus": "zero_registered_original",
+          "sheet": "第7選舉區",
+          "station": "0201"
+        }
+      ]
+    },
+    {
+      "ballot": "mountain",
+      "file": "assets/village-precincts/2026-council-reporting-10018-mountain.json",
+      "blob": "e9d20a34545450dbd5cc5ab62f2cab68caf93a8a",
+      "pointer": "/units/4/statisticsAfter",
+      "key": "5112061b5a8f7637e0f74e5a",
+      "value": {
+        "ballots_cast": 0,
+        "invalid_votes": 0,
+        "registered_voters": 0,
+        "valid_votes": 0
+      },
+      "taskId": "village:2026-council-mountain:10018",
+      "town": "東區",
+      "workbook": "全國投開票所一覽表/計票/10018新竹市/縣表3-2-10018(新竹市)-115年新竹市縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+      "stationEvidence": [
+        {
+          "originalLabelLines": [
+            "東門里"
+          ],
+          "rows": [
+            12
+          ],
+          "scopeEvidenceStatus": "zero_registered_original",
+          "sheet": "第7選舉區",
+          "station": "0005"
+        }
+      ]
+    },
+    {
+      "ballot": "mountain",
+      "file": "assets/village-precincts/2026-council-reporting-10018-mountain.json",
+      "blob": "e9d20a34545450dbd5cc5ab62f2cab68caf93a8a",
+      "pointer": "/units/5/statisticsAfter",
+      "key": "eaa81c00d65d933040466d41",
+      "value": {
+        "ballots_cast": 0,
+        "invalid_votes": 0,
+        "registered_voters": 0,
+        "valid_votes": 0
+      },
+      "taskId": "village:2026-council-mountain:10018",
+      "town": "東區",
+      "workbook": "全國投開票所一覽表/計票/10018新竹市/縣表3-2-10018(新竹市)-115年新竹市縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+      "stationEvidence": [
+        {
+          "originalLabelLines": [
+            "關帝里"
+          ],
+          "rows": [
+            132
+          ],
+          "scopeEvidenceStatus": "zero_registered_original",
+          "sheet": "第7選舉區",
+          "station": "0125"
+        }
+      ]
+    }
+  ],
+  "baselineMain": "8418219620c8a9c4c5756208f3219392d217c6b0",
+  "releaseProof": {
+    "releasePR": 918,
+    "releaseHead": "a49405b6023ac531cd533c229862ff8c9a185885",
+    "mergeSha": "ad1ac57caa3a9877a40de9879db285865a65a863",
+    "regressionRun": 49230796470,
+    "visualRun": 49230796388,
+    "pagesRun": 49232449081,
+    "verifyLiveRun": 49232450549
+  },
+  "closureApproved": false,
+  "freezeApproved": false,
+  "remaining": [
+    "15组原合报单位没有同口径村里对应；20个原所明确零，仅可保留在逐所层。须取得当届同票种投开票所辖区或同口径的原印全里统计。"
+  ]
+}
