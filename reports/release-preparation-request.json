@@ -1,19 +1,15 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "strict-chronicle-locator-and-null-fields",
-  "release": "release/20261217-taitung-chronicle-lienchiang-replay",
-  "base": "c266f81ce1de232f447ea2ec8880e49541274019",
+  "release": "release/20261217-hsinchu-indigenous-village-scopes-761",
+  "base": "58f01da938d47c9369473612746312c45a3c7f87",
   "acceptedCandidates": [
     {
-      "commit": "baf2b54bcdb3093ea6c3f59f77e392c84bad12d6",
-      "scope": "One county-chronicle reported winner lead; no formal winner, roster, vote or turnout change."
-    },
-    {
-      "commit": "c609247a5c4c1dfc6a47cfcd7f462390c62e8555",
-      "scope": "Independently replayed contemporary newspaper page; no legal status, counts or geography changed."
+      "commit": "797e496f28c0ea7091e2712840775d86d4a92f92",
+      "scope": "Positive-electorate village reporting scopes only (108 plains,112 mountain); no second precinct publication. Unsplit across-village totals; no exact boundaries."
     }
   ],
   "remaining": [
-    "Official Taidong by-election returns and Lienchiang election commission precinct returns not obtained. No research closure."
+    "Do not infer any zero scope; actual held stations by ballots are 251 and 247, published at precinct level.",
+    "Existing 14 original-print zero groups remain separate and unchanged; exact vote-date village geometry not attested."
   ]
 }

@@ -248,7 +248,8 @@ function publish(read,save,report,tasks,recorded,summary){
   if(r.file){
    // The extension audit proved these original printed scopes disjoint from formal mapped rows.
    // Preserve the existing formal shard's status and denominator.
-   if(!(isExtension&&r.countyCode==='10005')&&!(isMulti&&r.countyCode==='10008')&&!(Object.hasOwn(glyph.groups,k)&&r.countyCode==='66000'))throw Error('复核原印统计与正式村里分片重叠 '+r.id);
+   if(r.countyCode==='10018'&&['plains','mountain'].includes(r.ballot))require('./hsinchu-city-indigenous-village-761-audit.cjs').auditBallot(read,r.ballot,g.file);
+   else if(!(isExtension&&r.countyCode==='10005')&&!(isMulti&&r.countyCode==='10008')&&!(Object.hasOwn(glyph.groups,k)&&r.countyCode==='66000'))throw Error('复核原印统计与正式村里分片重叠 '+r.id);
    for(const t of tasks.filter(t=>t.dataFile===r.file))t.supplementalReportingUnitsFile=g.file;
   }else{
    if(r.state!=='missing')throw Error('原印统计状态异常 '+r.id);

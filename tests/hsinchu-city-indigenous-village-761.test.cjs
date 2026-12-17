@@ -1,0 +1,5 @@
+'use strict';
+const test=require('node:test'),a=require('node:assert/strict'),fs=require('node:fs'),{auditBallot}=require('../scripts/hsinchu-city-indigenous-village-761-audit.cjs');
+const read=p=>JSON.parse(fs.readFileSync(p,'utf8')),print=b=>'assets/village-precincts/2026-council-reporting-10018-'+b+'.json';
+test('keeps both positive scopes and separate explicit-zero original statistics',()=>{const p=auditBallot(read,'plains',print('plains')),m=auditBallot(read,'mountain',print('mountain'));a.deepEqual([p.scopeRows+m.scopeRows,p.candidateVoteCells+m.candidateVoteCells,p.statisticsCells+m.statisticsCells,p.combinedValid+m.combinedValid],[220,776,880,47]);});
+test('rejects an overlapping printed scope and any claimed exact boundary',()=>{a.throws(()=>auditBallot(p=>{const v=read(p);if(p===print('plains'))v.units[0].stationEvidence[0].station='0001';return v;},'plains',print('plains')));a.throws(()=>auditBallot(p=>{const v=read(p);if(p==='assets/village-elections/2026-council-mountain/10018.json')v.units[0].boundaryStatus='verified';return v;},'mountain',print('mountain')));});
