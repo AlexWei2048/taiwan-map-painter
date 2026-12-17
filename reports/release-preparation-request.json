@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "release": "release/20261217-hsinchu-city-indigenous-precincts",
-  "base": "6efe440679cff9a0f416ae70e2c01da4e2355ba7",
+  "release": "release/20261217-taipei-831-printed-statistics",
+  "base": "ddbdc2e061d4132995493845c4e78ac08f991c8f",
   "acceptedCandidates": [
     {
-      "commit": "339bea4a4b7cba71dee7bfbe4bd8280fe60586b7",
-      "scope": "#761: verified Hsinchu City 2026 plains and mountain council station archive, 718 station/ballot keys, 2513 vote cells, 2872 statistics. Existing reporting units and village maps unchanged."
+      "commit": "192d5af8107be528f3bca845f10681385c55a3cc",
+      "scope": "#831 Taipei Indigenous council ballot districts 7 and 8: eight original-print reporting groups, fixed official workbook and 18 physically verified station rows; 32 statistics, no votes or village assignments."
     }
   ],
   "remaining": [
-    "verify release-ready and compare-visuals, confirm Pages/verify-live and separately review remaining research scope before closure"
+    "Verify generated reports, release-ready, compare-visuals, Pages and exact public shards; keep #831 open for 39 held groups and two prior conflicts."
   ]
 }
