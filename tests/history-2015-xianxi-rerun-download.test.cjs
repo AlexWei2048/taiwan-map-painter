@@ -1,0 +1,25 @@
+const assert = require('node:assert/strict');
+const {test} = require('node:test');
+const fs = require('node:fs');
+const crypto = require('node:crypto');
+const path = require('node:path');
+const read = (name) => JSON.parse(fs.readFileSync(path.join(__dirname, '..', name), 'utf8'));
+const source = 'sources/history-expansion/research/2015-xianxi-township-re-election';
+test('Xianxi 2015 rerun is an independent source download', () => {
+  const x = read('assets/historical-re-elections/2015-xianxi-township.json');
+  const r = read(source + '/rerun-archive-candidate.json');
+  assert.equal(x.contest.nature, 're-election');
+  assert.equal(x.contest.date, '2015-02-07');
+  assert.equal(x.contest.exclude_from_by_election_denominator, true);
+  assert.deepEqual(x.stationReturns, r.stationReturns);
+  assert.deepEqual(x.villageReturns, r.villageReturns);
+  assert.deepEqual(x.candidates, r.candidates);
+  assert.deepEqual(x.candidates.map(c => [c.votes, c.elected, c.incumbent]), [[1882,false,null],[3040,true,null],[2666,false,null]]);
+  assert.deepEqual(x.stationReturns.map(s => s.station), Array.from({length:12}, (_,i) => String(i+1).padStart(3,'0')));
+  assert.equal(Object.keys(x.villageReturns).length, 8);
+  for (const [k,v] of Object.entries(x.statistics)) assert.equal(x.stationReturns.reduce((sum,s) => sum+s[k],0),v);
+  assert.equal(crypto.createHash('sha256').update(fs.readFileSync(path.join(__dirname,'..', source, '604-precincts.pdf'))).digest('hex'),x.sources.precincts.sha256);
+  assert.equal(read('assets/history-by-elections.json').contests.filter(c => c.date === '2015-02-07' && c.county === '彰化县').map(c => c.id).join(), 'by:legislative:2015-02-07:彰化县:4');
+  const regular = read('assets/history-local-2014.json').contests.filter(c => c.election_id === '2014-township' && c.county_id === '彰化县' && c.district_name === '线西乡');
+  assert.deepEqual(regular.map(c=>c.election_date),['2014-11-29']);
+});
