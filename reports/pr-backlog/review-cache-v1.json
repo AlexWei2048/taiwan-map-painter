@@ -5087,6 +5087,224 @@
         "准确投票日历史边界和正式行政区代码仍由既有村里任务跟踪，不是这两个 PR 的交付，不作推定。",
         "合报不拆、同号不同票种不转用、逐所原零不当整里零。"
       ]
+    },
+    {
+      "number": 829,
+      "head": "f3ef685abb3c72871ddab92e37b7813d2dd9f5a5",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex 授权的唯一发布执行者）",
+      "reviewId": "20261217-kaohsiung-829-printed-scope-closure",
+      "reviewedAtMain": "ebb0939231d703e0ddd485d49d36d77cfe847c04",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "legacy-delivery:2026-council-64000-829-original-reporting-only"
+      ],
+      "remaining": [],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "ceec84856d07070ea3279f101fcbcd49840c5e5c"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_release_proof.py",
+          "blob": "65e66ee1b6823effe9b64086a82484610af8a488"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-reporting-64000-plains.json",
+          "blob": "d673ad1adf1e4b4bee0117f29f5111bdb67922cd"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-plains.json",
+          "blob": "f7af696e4f17acad8227fcef6578ca215ecb9f8f"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-reporting-64000-mountain.json",
+          "blob": "99c65f106f3be584920a81311f2a004d98ab0e82"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-mountain.json",
+          "blob": "dbe70d913b94d3e96cc98af3c53a2599b007a71d"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-reporting-64000-mountain-expanded.json",
+          "blob": "e212191bde9480a9c5ea5ae95c37e21e98dedc76"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-villages.js",
+          "blob": "594e147b24d13a079808b8ce883aba148e514cd7"
+        },
+        {
+          "kind": "runtime",
+          "path": "scripts/village-evaluation.cjs",
+          "blob": "def1d6b6c11b22e5790a5b6f92062d25967d0ada"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/village-backfill-queue.json",
+          "blob": "f9aba9b08802bf3a0946dba865d379344f2e34db"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/village-completeness.json",
+          "blob": "477266ca3a3df69b3e3c33530ab8bda98a7c5707"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261217-kaohsiung-829-printed-scope-closure.json",
+          "blob": "a3de429fb093282623042692d7eb711b0f264d54"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261217-kaohsiung-829-printed-scope-closure-replay.py",
+          "blob": "aeffe5903fdea82c1c13d572af8c82fdb76a479e"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261217-kaohsiung-829-printed-scope-closure-excluded-217.json.gz",
+          "blob": "56c8e055eab9fae809b968023432f9e17158f26c"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/2026-kaohsiung-indigenous-official-report-unit-statistics.md",
+          "blob": "1d4365c619cdcba02995607bd3cd117cad80a129"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-official-report-unit-statistics/EXCLUDED-ORIGINAL-UNITS.md",
+          "blob": "b228f723e4826fda4bdb7a340b91d53d63b0ada1"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-official-report-unit-statistics/REPORTING-UNITS-V2.md",
+          "blob": "b26a35fa9adde1e38565b11f3d56d5029c07cc05"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-official-report-unit-statistics/candidate-original-reporting-units-v2.json.gz",
+          "blob": "e60b021a79c0f038499ef915616032008f3c29d2"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-official-report-unit-statistics/excluded-recheck.json.gz",
+          "blob": "3f1c3620d11245fcb93d71318997a15e4b720cd7"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-official-report-unit-statistics/fetch-inputs.sh",
+          "blob": "0ce933026e981f572444795f6dbdbcb879f14cec"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-official-report-unit-statistics/metrics-and-sources.json",
+          "blob": "18be8dbb1286cdbaa4f53d87744c579ce4cbded0"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-official-report-unit-statistics/new-original-report-unit-statistics.json.gz",
+          "blob": "bbe7e1da0b0cfb8dbf38a5f3887d47e4705165b9"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-official-report-unit-statistics/reconcile-cities.py",
+          "blob": "a26ca14a17c77db22e44335caa2c570fa3272cdf"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-official-report-unit-statistics/reference-inputs.tsv",
+          "blob": "95f6478c4a5aae83205035dbb92c6e31fbcb689d"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-official-report-unit-statistics/replay-reporting-units-v2.py",
+          "blob": "e42a4c12a9fb7f3cf89adfd30f01c21d12c0ebf7"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-official-report-unit-statistics/reporting-units-v2.json",
+          "blob": "602aaf9ed760350cf08e8404b47f296a2a6c0998"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-official-report-unit-statistics/scope-and-reporting-differences.json.gz",
+          "blob": "6cc8a1570b305c538fe3e811e330618b35a53cfe"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-official-report-unit-statistics/verify-county.py",
+          "blob": "7c7ab9035867bef3f5c4eabda0440bf5bef813ad"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-kaohsiung-indigenous-official-report-unit-statistics/verify-excluded.py",
+          "blob": "6c4d605bf380047a0dd7db5f646f1d1f7648a4e2"
+        }
+      ],
+      "release": {
+        "releasePR": 916,
+        "releaseHead": "f99877dbe9bb5362c9961c8a1143cb5c68fe31e6",
+        "mergeSha": "0d95edd83047a4998d5fd401f8c6cf4339037c4e",
+        "regressionRun": 49213993680,
+        "visualRun": 49213993673,
+        "pagesRun": 49228314046,
+        "verifyLiveRun": 49228316782
+      },
+      "review": {
+        "exactOfficialPublicInputs": [
+          "assets/village-precincts/2026-council-reporting-64000-plains.json",
+          "assets/village-precincts/2026-council-reporting-64000-mountain.json",
+          "assets/village-precincts/2026-council-plains.json",
+          "assets/village-precincts/2026-council-mountain.json"
+        ],
+        "adoptedValues": 2356,
+        "excludedEvidence": 217,
+        "parallelGlyphReviewPR": 871,
+        "candidateCommit": "d2e272af16d508d069f188d6a228d7779cbb03fb",
+        "formalIncrement": 0
+      },
+      "exclusions": [
+        "法定歷史界線、完整村里映射和 #871 的跨來源異文屬其他獨立任務，不作補零、分攤或另行關閉。"
+      ]
     }
   ],
   "migrationNote": "Batch2 candidate after #982 live verification; two prior scopes refreshed, two partial indigenous station scopes added, preserve remaining tasks.; the two #982 station scopes use the exact new runtime blobs, independently reviewed as reporting-only changes and tested by stage run 49599152892. All four retain remaining work."
