@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "baselineMain": "54a2dade0cbeb2f3631a298f851386fdd28e0cd7",
+  "researchPR": 828,
+  "researchHead": "b04e4ac39d6ba6cde0f0351c3a7eb3477977ebbb",
+  "reportingKey": "6f073491c7b825da5b5f12ea",
+  "originalRowsReplayed": 1563,
+  "districtStatistics": {
+    "registered_voters": 4067,
+    "ballots_cast": 2262,
+    "valid_votes": 2192,
+    "invalid_votes": 70
+  },
+  "districtVotes": {
+    "council:67000:13:002": 1247,
+    "council:67000:13:001": 945
+  },
+  "candidateFileSha256": "b7577d81dea9bb32f17f4b51fb3620dbedeb0f74c0d00e8c81083febf71b3c7c",
+  "workbookSha256": "e08697edf977cb6fadb77389332c78cff54d39b0d5a4b3dda2fa3cd29d559047",
+  "stationSha256": "5ab47a149f6decce821b3f51e5b78c321ade79006cb49add9f72550bb80143a7",
+  "priorPrintedSha256": "eeac272a1354e30ffb4638d7e02650a3f4e4b9008eeb7fb22919198529259c91",
+  "rosterSha256": "d4ff40e49f53937e60b2db71a2f8399433bd09d2d28c9d3e2d0b554afa6fc2e2",
+  "sourceRoster": "https://info.cec.gov.tw/vote2026/static/json/tbox/67000/0267000.json",
+  "matchedMinisterialStation": "0359",
+  "noDuplicateReportingKey": true,
+  "noDuplicateReportingStation": true,
+  "existingVillageShard": false,
+  "newPrintedGroups": 1,
+  "newPrintedStatisticsFields": 4,
+  "newVotes": 0,
+  "newVillageMappings": 0,
+  "newBoundaries": 0,
+  "addition": {
+    "taskId": "village:2026-council-mountain:67000",
+    "countyCode": "67000",
+    "electionDate": "2026-11-28",
+    "nature": "regular",
+    "office": "council",
+    "contestId": "council:67000:13",
+    "ballot": "mountain",
+    "townOfficial": "西港區",
+    "originalWorkbook": "全國投開票所一覽表/計票/67000臺南市/縣表3-2-67000(臺南市)-115年臺南市縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+    "workbookSha256": "e08697edf977cb6fadb77389332c78cff54d39b0d5a4b3dda2fa3cd29d559047",
+    "sourceArchiveSha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d",
+    "originalMembers": [
+      "後營里",
+      "檨林里"
+    ],
+    "stationEvidence": [
+      {
+        "station": "0359",
+        "scopeEvidenceStatus": "explicit_scope_matches_original_unit",
+        "sheet": "第13選舉區",
+        "rows": [
+          405,
+          406
+        ],
+        "originalLabelLines": [
+          "檨林里、",
+          "後營里"
+        ]
+      }
+    ],
+    "scopeType": "original_composite_reporting_unit",
+    "scopeStatus": "original_printed_reporting_unit_not_legal_village_mapping",
+    "unitId": null,
+    "statisticsAfter": {
+      "registered_voters": 8,
+      "ballots_cast": 6,
+      "valid_votes": 6,
+      "invalid_votes": 0
+    },
+    "targetFields": [
+      "registered_voters",
+      "ballots_cast",
+      "valid_votes",
+      "invalid_votes"
+    ],
+    "candidateVotesControlOnly": {
+      "council:67000:13:002": 4,
+      "council:67000:13:001": 2
+    },
+    "oldPartialDifferences": {},
+    "priorPartialStatistics": null,
+    "fullyMappedStatisticsBefore": null,
+    "mappingNotProposed": true,
+    "boundaryNotProposed": true,
+    "researchPR": 828,
+    "researchHead": "b04e4ac39d6ba6cde0f0351c3a7eb3477977ebbb",
+    "reportingKey": "6f073491c7b825da5b5f12ea"
+  }
+}

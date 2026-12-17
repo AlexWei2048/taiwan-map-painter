@@ -13,7 +13,15 @@ test('publish only seven original-print units without changing prior accepted st
  const idx=read('reports/village-evaluation.json');
  for(const f of manifest.files){
   const entry=idx.regular.find(x=>x.id==='2026-council-'+f.ballot+':'+f.countyCode);
-  assert.equal(entry.reportingUnitsFile,f.file);assert.equal(entry.reportingUnitRows,f.oldRows+f.counts.rows);
+  if(f.countyCode==='67000'&&f.ballot==='mountain'){
+   const extension=read('assets/village-precincts/2026-council-reporting-extension-828.json');
+   assert.equal(extension.baseFile,f.file);assert.equal(extension.baseSha256,f.sha256);
+   assert.equal(entry.reportingUnitsFile,extension.file);
+   assert.equal(entry.reportingUnitRows,f.oldRows+f.counts.rows+1);
+   assert.equal(entry.reportingStatisticsFields,4*(f.oldRows+f.counts.rows+1));
+  }else{
+   assert.equal(entry.reportingUnitsFile,f.file);assert.equal(entry.reportingUnitRows,f.oldRows+f.counts.rows);
+  }
   if(f.countyCode==='66000'){assert.ok(entry.file);assert.equal(entry.status.statistics,'partial');}
  }
 });
