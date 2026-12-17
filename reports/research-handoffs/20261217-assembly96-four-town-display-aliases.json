@@ -1,0 +1,261 @@
+{
+  "schemaVersion": 1,
+  "electionDate": "1996-03-23",
+  "meaning": "Historical display names only; original source names, vote counts, district allocation and present-map reference geometry stay unchanged.",
+  "officialBoundaryVerified": false,
+  "sourceProofs": {
+    "taipei": {
+      "url": "https://web.cec.gov.tw/api/file/98b14b7c-1f22-4ec3-992f-bcf3e80d9f89.pdf",
+      "sha256": "d052de5c500a779a08f4b2d7b4a25ef6c57511049eb48f26054821223e01f7bd",
+      "publishedPaperPages": [
+        409,
+        411
+      ]
+    },
+    "taiping": {
+      "url": "https://ws.moi.gov.tw/Download.ashx?icon=.pdf&n=MjAxMDExMTIxODk1OTk4MDkwMeOAjOiHuuS4ree4o%2B%2B8iOW4gu%2B8ieWQiOS9teaUueWItuioiOeVq%2BOAjeaguOWumuacrC5wZGY%3D&u=LzAwMS9VcGxvYWQvT2xkRmlsZS9zaXRlX25vZGVfZmlsZS80NDMwLzIwMTAxMTEyMTg5NTk5ODA5MDHjgIzoh7rkuK3nuKPvvIjluILvvInlkIjkvbXmlLnliLboqIjnlavjgI3moLjlrprmnKwucGRm",
+      "sha256": "d139dbe4581cbf7936de33fcb19d3da112926be17250227bae06589b7e197630",
+      "printedPage": 5,
+      "officialCorroboration": "https://www.dbas.taichung.gov.tw/832082/post",
+      "actualChangeDate": "1996-08-01",
+      "gazetteTaskDateAnchor": {
+        "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/14%E8%87%BA%E4%B8%AD%E7%B8%A3/04%E8%87%BA%E4%B8%AD%E7%B8%A3%E7%AC%AC4%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+        "locator": "PDF第1页；逐人转录见 reports/research-handoffs/20261207-assembly96-registration-285-290.json",
+        "sha256": "aebf08fd1cc51a6f36df1bf60a080bcf5dc9f60fb24cae055a47e08f608ddddf",
+        "access": "Independently downloaded and checked physical page 1 for date and district. The bulletin is a date/district cross-check, not geometry evidence."
+      }
+    }
+  },
+  "aliases": [
+    {
+      "sourceCode": "03|001|01|001|0000",
+      "raw": "樹林市",
+      "display": "樹林鎮",
+      "stats": {
+        "registered_voters": 80359,
+        "ballots_cast": 62907,
+        "valid_votes": 61217,
+        "invalid_votes": 1690
+      },
+      "proof": "taipei",
+      "page": 1,
+      "printedPage": 409,
+      "researchPR": 345,
+      "sourceTask": "3cdadd7af4f1b3b900d78cca",
+      "candidateVotes": [
+        {
+          "number": 1,
+          "votes": 1141
+        },
+        {
+          "number": 2,
+          "votes": 12576
+        },
+        {
+          "number": 3,
+          "votes": 6289
+        },
+        {
+          "number": 4,
+          "votes": 1075
+        },
+        {
+          "number": 5,
+          "votes": 380
+        },
+        {
+          "number": 6,
+          "votes": 11549
+        },
+        {
+          "number": 7,
+          "votes": 698
+        },
+        {
+          "number": 8,
+          "votes": 26367
+        },
+        {
+          "number": 9,
+          "votes": 1142
+        }
+      ],
+      "referenceMap": {
+        "sourceId": "65000070",
+        "contestId": "national-assembly:1996:regional:03|001|01",
+        "pathSha256": "24d187b6d0b40cc1bfa12a8bb3450acb42dc151a7d49d03009704280650342d4"
+      }
+    },
+    {
+      "sourceCode": "03|001|03|007|0000",
+      "raw": "蘆洲市",
+      "display": "蘆洲鄉",
+      "stats": {
+        "registered_voters": 82555,
+        "ballots_cast": 63950,
+        "valid_votes": 61727,
+        "invalid_votes": 2223
+      },
+      "proof": "taipei",
+      "page": 1,
+      "printedPage": 409,
+      "researchPR": 345,
+      "sourceTask": "3cdadd7af4f1b3b900d78cca",
+      "candidateVotes": [
+        {
+          "number": 1,
+          "votes": 5817
+        },
+        {
+          "number": 2,
+          "votes": 1292
+        },
+        {
+          "number": 3,
+          "votes": 2775
+        },
+        {
+          "number": 4,
+          "votes": 5699
+        },
+        {
+          "number": 5,
+          "votes": 8300
+        },
+        {
+          "number": 6,
+          "votes": 10930
+        },
+        {
+          "number": 7,
+          "votes": 2883
+        },
+        {
+          "number": 8,
+          "votes": 5625
+        },
+        {
+          "number": 9,
+          "votes": 18406
+        }
+      ],
+      "referenceMap": {
+        "sourceId": "65000140",
+        "contestId": "national-assembly:1996:regional:03|001|03",
+        "pathSha256": "f90bd8705e01901aadd7d8802600aed67b307bd247be3304b7da514c72ea17af"
+      }
+    },
+    {
+      "sourceCode": "03|001|07|021|0000",
+      "raw": "汐止市",
+      "display": "汐止鎮",
+      "stats": {
+        "registered_voters": 79636,
+        "ballots_cast": 61298,
+        "valid_votes": 59062,
+        "invalid_votes": 2236
+      },
+      "proof": "taipei",
+      "page": 3,
+      "printedPage": 411,
+      "researchPR": 345,
+      "sourceTask": "3cdadd7af4f1b3b900d78cca",
+      "candidateVotes": [
+        {
+          "number": 1,
+          "votes": 22870
+        },
+        {
+          "number": 2,
+          "votes": 7342
+        },
+        {
+          "number": 3,
+          "votes": 11725
+        },
+        {
+          "number": 4,
+          "votes": 1236
+        },
+        {
+          "number": 5,
+          "votes": 2807
+        },
+        {
+          "number": 6,
+          "votes": 1429
+        },
+        {
+          "number": 7,
+          "votes": 11653
+        }
+      ],
+      "referenceMap": {
+        "sourceId": "65000110",
+        "contestId": "national-assembly:1996:regional:03|001|07",
+        "pathSha256": "87b31c31f5b2ace3c3c775f54df174ee228809ddab50695378729f7604d63bc9"
+      }
+    },
+    {
+      "sourceCode": "03|006|04|020|0000",
+      "raw": "太平市",
+      "display": "太平鄉",
+      "stats": {
+        "registered_voters": 92262,
+        "ballots_cast": 70786,
+        "valid_votes": 68017,
+        "invalid_votes": 2769
+      },
+      "proof": "taiping",
+      "page": 5,
+      "printedPage": 5,
+      "researchPR": 286,
+      "sourceTask": "regular:2d0046c4b389e798742dfd40",
+      "candidateVotes": [
+        {
+          "number": 1,
+          "votes": 8702
+        },
+        {
+          "number": 2,
+          "votes": 2349
+        },
+        {
+          "number": 3,
+          "votes": 13967
+        },
+        {
+          "number": 4,
+          "votes": 13878
+        },
+        {
+          "number": 5,
+          "votes": 13706
+        },
+        {
+          "number": 6,
+          "votes": 14889
+        },
+        {
+          "number": 7,
+          "votes": 526
+        }
+      ],
+      "referenceMap": {
+        "sourceId": "66000270",
+        "contestId": "national-assembly:1996:regional:03|006|04",
+        "pathSha256": "528acff4cb573f807cfb6635fa9f20e18b1b43bb76be39f42b61c3346e8dbc88"
+      }
+    }
+  ],
+  "researchHeads": {
+    "286": "14544c78b6029f5923baf875cb969fe1ce8afe51",
+    "345": "a0b5e6354e5de0809aceff72165acd83a21b5981"
+  },
+  "outsideScope": [
+    "民國85年行政區界線與當屆投票區界",
+    "原始資料名與代碼",
+    "其他選務統計新增",
+    "原研究 PR 的較廣未決範圍"
+  ]
+}

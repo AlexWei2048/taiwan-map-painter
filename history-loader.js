@@ -80,6 +80,7 @@
  Object.assign(versions,{'history-by-election-ui.js':'20261208-by-legend-dock1','history-by-election.css':'20261208-by-legend-dock1'});
  Object.assign(versions,{'history-2022.js':'20261209-district-town-detail1','history-by-election-ui.js':'20261209-district-town-detail1'});
  Object.assign(versions,{'history-assembly-1996.js':'20261208-taipei-incumbency2','history-coverage.js':'20261209-assembly-by-local2'});
+ Object.assign(versions,{'history-assembly-1996.js':'20261217-assembly96-historical-town-labels1'});
  Object.assign(versions,{'history-early-workspace.js':'20261211-early-layout-isolation1'});
  Object.assign(versions,{'history-2022.js':'20261211-election-scope1','history-core.js':'20261211-election-scope1'});
  Object.assign(versions,{'history-core.js':'20261211-council-scope-evidence1'});
