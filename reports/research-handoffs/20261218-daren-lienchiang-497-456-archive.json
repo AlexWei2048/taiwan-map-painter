@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "baselineMain": "b40a49fc94ea98b9bb5f72aebff5e7fb7503a0a7",
+  "netNew": 0,
+  "scope": {
+    "456": "仅收录四乡12格和13个原报单位作为同期报纸证据，桥仔原空不改；未取得选委会正式逐所表、乡级三项或当届边界，不升级证据。",
+    "497": "1990四项及人口统计按已采纳公所年报概况；1994原印2937只作暂存，疑似串用三项不填；1998、2011正式值不变。七份同系列并非七个独立来源。"
+  },
+  "checks": [
+    {
+      "number": 497,
+      "head": "c9525f5459335efa43f4833b34f2d9416beca84f",
+      "adoptionPR": 500,
+      "officialEditions": [
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114
+      ],
+      "exactOriginalRows": 28,
+      "sourceNote": "见#901 issuecomment-7814432047。公开加载器实际返回2673/1822/1765/57；1994三项为空；2011实投1919。",
+      "releaseAnchor": 1024,
+      "verification": 50114040329
+    },
+    {
+      "number": 456,
+      "head": "c609247a5c4c1dfc6a47cfcd7f462390c62e8555",
+      "adoptionPR": 457,
+      "newspaperReviewPR": 1001,
+      "sourceNote": "见#901 issuecomment-7814502799。公开证据逐字节与main匹配，13原报单位、38原印数值与1原空，四乡1333/497/242/343。",
+      "releaseAnchor": 1001,
+      "verification": 50000159594
+    }
+  ],
+  "archives": [
+    [
+      "reports/research-handoffs/1990-1994-taitung-daren-yearbook.md",
+      "841d4f3590f6ee25d612611909aa66e01e1f0f16"
+    ],
+    [
+      "sources/history-expansion/research/1990-1994-taitung-daren-yearbook/1990-profile.csv",
+      "b63412f40714849d612af4b0872a1660928856b7"
+    ],
+    [
+      "sources/history-expansion/research/1990-1994-taitung-daren-yearbook/YEARBOOK-SERIES-HANDOFF.md",
+      "3fab87f943861884229650459dbf548fec7a34df"
+    ],
+    [
+      "sources/history-expansion/research/1990-1994-taitung-daren-yearbook/daren108.xls",
+      "05b00cf9911ad254bc3efa3edd114876f1767252"
+    ],
+    [
+      "sources/history-expansion/research/1990-1994-taitung-daren-yearbook/earlier-series.json",
+      "a25e25a99daad397da1644821e734fcc569c6882"
+    ],
+    [
+      "sources/history-expansion/research/1990-1994-taitung-daren-yearbook/evidence.json",
+      "73f297c97e14a1e8b9dee4dba8a2fb518b378149"
+    ],
+    [
+      "sources/history-expansion/research/1990-1994-taitung-daren-yearbook/verify-yearbook-series.py",
+      "f940d56951a83dfb6843b64847e0dd26b1826dbb"
+    ],
+    [
+      "sources/history-expansion/research/1990-1994-taitung-daren-yearbook/verify.py",
+      "f637531ed45b4a5368d8849140cc42951d5dc383"
+    ],
+    [
+      "reports/research-handoffs/20261208-lienchiang1991-assembly-local-returns.md",
+      "ad0ee3163bd67107c1f30d27014af80bc32a2d30"
+    ],
+    [
+      "sources/history-expansion/research/1991-lienchiang-assembly-local-returns/evidence.json",
+      "bfe373d766c5aeff74543fed0b7d7fbdf9492465"
+    ],
+    [
+      "sources/history-expansion/research/1991-lienchiang-assembly-local-returns/verify.py",
+      "976db1cd9d7b9da8b2a6daea9907797de8069c05"
+    ]
+  ]
+}
