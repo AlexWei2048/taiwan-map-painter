@@ -239,6 +239,10 @@ function publish(read,save,report,tasks,recorded,summary){
  Object.assign(printed.groups,glyph.groups);
  for(const k of ['rows','statisticsFields','stationRows','controls','zero','combined','noPriorPartial'])printed[k]+=glyph[k];
  printed.glyphFile=glyph.file;
+ const xigang=require('./council-reporting-xigang-828-audit.cjs').audit(read,printed);
+ Object.assign(printed.groups,xigang.groups);
+ for(const k of ['rows','statisticsFields','stationRows','controls','zero','combined','noPriorPartial'])printed[k]+=xigang[k];
+ printed.xigangFile=xigang.file;
 
  for(const r of regular){
   if(r.year!==2026||r.office!=='council')continue;
@@ -260,8 +264,8 @@ function publish(read,save,report,tasks,recorded,summary){
  }
  report.councilPrintedReportingUnits=printed;
  summary.push('','## 2026少数民族议员原印统计单元','',
-  '原印统计组 '+printed.rows+'，四项统计 '+printed.statisticsFields+'；其中原无部分统计 '+printed.noPriorPartial+' 组，旧部分统计同值 '+printed.samePriorPartial+' 组，另有 '+originalPrinted.scopeResolvedRows+' 组原印与旧部分统计口径差异已裁定（双值及旧隔离档案保留）。保留44组此前冲突、高雄221组未接入，以及苗栗1组正式映射重叠；南投和宜兰既有差异继续隔离；新竹县23组、宜兰193组既有研究不重复计量。补充原印101组、404字段（92组原印零、9组保留旧部分范围）；台北另补8组原印32项；造字核对后补7组原印28项，另有两组同值仅存来源，不计新增。逐所控制层不计新增选票。不分配村里，不改变票数、正式映射及当届准确边界。','',
-  '[既有原印统计验收清单](../'+printed.file+')；[扩展原印统计验收清单](../'+extension.file+')；[多选区扩展验收清单](../'+multi.file+')；[补充原印统计验收清单](../'+supplement.file+')；[台北原印统计验收清单](../'+taipei.file+')；[造字统计验收清单](../'+glyph.file+')');
+  '原印统计组 '+printed.rows+'，四项统计 '+printed.statisticsFields+'；其中原无部分统计 '+printed.noPriorPartial+' 组，旧部分统计同值 '+printed.samePriorPartial+' 组，另有 '+originalPrinted.scopeResolvedRows+' 组原印与旧部分统计口径差异已裁定（双值及旧隔离档案保留）。保留44组此前冲突、高雄221组未接入，以及苗栗1组正式映射重叠；南投和宜兰既有差异继续隔离；新竹县23组、宜兰193组既有研究不重复计量。补充原印101组、404字段（92组原印零、9组保留旧部分范围）；台北另补8组原印32项；造字核对后补7组原印28项，另有两组同值仅存来源，不计新增。台南西港追加1组两里合报的四项原印统计，不拆票。逐所控制层不计新增选票。不分配村里，不改变票数、正式映射及当届准确边界。','',
+  '[既有原印统计验收清单](../'+printed.file+')；[扩展原印统计验收清单](../'+extension.file+')；[多选区扩展验收清单](../'+multi.file+')；[补充原印统计验收清单](../'+supplement.file+')；[台北原印统计验收清单](../'+taipei.file+')；[造字统计验收清单](../'+glyph.file+')；[台南西港原印合报](../'+xigang.file+')');
  summary.push('','## 2026五市市长逐所原始票表','',
  '逐所候选票格 '+mayorIntake.voteCells+'，所别记录 '+mayorIntake.stationRows+'；既有村里和区市合计保持不变，台北0929原始异文及既有裁定双存。','',
  '[逐所验收清单](../'+mayorIntake.file+')');
