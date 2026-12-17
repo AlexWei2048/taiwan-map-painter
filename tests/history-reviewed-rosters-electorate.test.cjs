@@ -3,15 +3,35 @@ const {test}=require('node:test'),assert=require('node:assert/strict'),fs=requir
 const root=path.resolve(__dirname,'..'),read=p=>JSON.parse(fs.readFileSync(path.join(root,p),'utf8'));
 const L=require('../history-local.js'),source=read('sources/history-1994-official-term-nonmatches-20261201.json');
 const archive=read('assets/history-local-1994-council.json');
+const nantouEvidencePath='sources/history-1994-nantou-incumbency-alias-20261217.json';
+const nantouAliasEvidence=read(nantouEvidencePath);
 test('62 official-roster nonmatches fill only reviewed missing identities; held incumbents remain unknown unless individually resolved by later reviewed evidence',()=>{
  assert.deepEqual(source.counties.map(c=>[c.rosterCount,c.newRecords.length,c.heldRecords.length]),[[37,43,17],[25,19,10]]);
+ const consumedAliases=new Set();
  for(const county of source.counties){
   assert.equal(new Set(county.officialRosterNames).size,county.rosterCount);
   assert.deepEqual(county.pages.flatMap(p=>p.names),county.officialRosterNames);
   for(const row of [...county.newRecords,...county.heldRecords]){
    const d=archive.districts.find(d=>d.county===row.county&&d.number===row.district),c=d.candidates.find(c=>c[0]===row.ballot),proof=d.incumbent_sources?.[String(row.ballot)];
    assert.deepEqual([c[1],c[2]],[row.name,row.votes]);
-   if(county.heldRecords.includes(row)){const reviewed=read('reports/research-handoffs/20261208-three-county-incumbency-nantou-turnout-acceptance.json').applied.find(x=>x.county===row.county&&x.number===row.district&&x.ballot===row.ballot&&x.name===row.name&&x.votes===row.votes);if(reviewed){assert.equal(reviewed.n,409);assert.equal(proof.value,true);assert.equal(proof.original_name,row.name);assert.equal(proof.votes,row.votes);assert.equal(proof.source_report,'sources/history-expansion/research/1994-nantou-council-incumbency/evidence.json');assert.match(proof.source_sha256,/^[a-f0-9]{64}$/);}else assert.equal(proof,undefined,row.name);continue}
+   if(county.heldRecords.includes(row)){
+    const reviewed=read('reports/research-handoffs/20261208-three-county-incumbency-nantou-turnout-acceptance.json').applied.find(x=>x.county===row.county&&x.number===row.district&&x.ballot===row.ballot&&x.name===row.name&&x.votes===row.votes);
+    const alias=row.county===nantouAliasEvidence.county&&nantouAliasEvidence.rows.find(x=>x.district===row.district&&x.ballot===row.ballot&&x.officialName===row.name&&x.votes===row.votes);
+    if(reviewed||alias){
+     assert.ok(!(reviewed&&alias),row.name);
+     if(reviewed)assert.equal(reviewed.n,409);
+     assert.equal(proof.value,true);
+     assert.equal(proof.original_name,row.name);
+     assert.equal(proof.votes,row.votes);
+     assert.equal(proof.source_report,alias?nantouEvidencePath:'sources/history-expansion/research/1994-nantou-council-incumbency/evidence.json');
+     assert.match(proof.source_sha256,/^[a-f0-9]{64}$/);
+     if(alias){
+      assert.equal(proof.source_sha256,nantouAliasEvidence.evidence[alias.evidence[0]].sha256);
+      consumedAliases.add(alias.recordId);
+     }
+    }else assert.equal(proof,undefined,row.name);
+    continue;
+   }
    assert.equal(proof.value,false);assert.equal(proof.confidence,'inferred_from_official_complete_prior_term_roster');
    assert.equal(proof.source_report,'sources/history-1994-official-term-nonmatches-20261201.json');
    assert.equal(proof.election_date,'1994-01-29');assert.equal(county.officialRosterNames.includes(row.name),false);
@@ -21,6 +41,10 @@ test('62 official-roster nonmatches fill only reviewed missing identities; held 
    assert.equal(d.incumbent_sources[String(row.ballot)].value,row.value);
   }
  }
+ assert.deepEqual([...consumedAliases].sort(),[
+  '1994-council-counties:南投县:regional:第1选举区:16',
+  '1994-council-counties:南投县:regional:第4选举区:9'
+ ]);
 });
 test('2002 district electorate correction preserves every candidate and all other statistics, and updates bound archive hash',async()=>{
  const shard=read('assets/history-local-2002.json'),proof=read('reports/2002-taipei-district10-original-electorate-20261201.json');
