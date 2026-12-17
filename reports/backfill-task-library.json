@@ -1,25 +1,25 @@
 {
   "schemaVersion": 1,
-  "revision": "be6e4868ae128ea56ca122424c29cdf060207b17",
+  "revision": "8ab56faa9c8f136bc59624dc75fb1e954db18d75",
   "sourceVerification": {
     "version": "2026-12-11",
     "method": "evidence_based",
     "config": "config/election-data-requirements.json#sourceVerification"
   },
-  "taskCount": 6009,
+  "taskCount": 6007,
   "byPriority": {
     "P0": 486,
     "P1": 390,
     "P2": 194,
     "P3": 4104,
-    "P4": 835
+    "P4": 833
   },
   "byYear": {
     "1989": 648,
     "1990": 250,
     "1991": 260,
     "1992": 115,
-    "1994": 1816,
+    "1994": 1814,
     "1995": 78,
     "1996": 221,
     "1998": 281,
@@ -42,7 +42,7 @@
     "2026": 181
   },
   "byOffice": {
-    "council": 1815,
+    "council": 1813,
     "legislative": 1129,
     "provincial-council": 307,
     "township": 906,
@@ -53,7 +53,7 @@
   },
   "byAuditStatus": {
     "conflict": 53,
-    "missing": 1196,
+    "missing": 1194,
     "unverified": 4521,
     "partial": 239
   },
@@ -140008,28 +140008,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "677b39a386547dbc5e3227e3",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "南投县",
-      "district": "第4选举区",
-      "recordId": "1994-council-counties:南投县:regional:第4选举区:9",
-      "name": "陈彩凤",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "6843592c8b238c95b6c5e4c7",
       "year": 1994,
       "office": "council",
@@ -145583,28 +145561,6 @@
       "district": "第2选举区",
       "recordId": "1994-council-counties:云林县:regional:第2选举区:12",
       "name": "黄清水",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "ccfc2ddd0ad786ab572f47a3",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "南投县",
-      "district": "第1选举区",
-      "recordId": "1994-council-counties:南投县:regional:第1选举区:16",
-      "name": "许孟晪",
       "field": "incumbent_at_election",
       "auditStatus": "missing",
       "collectionState": "gap",
