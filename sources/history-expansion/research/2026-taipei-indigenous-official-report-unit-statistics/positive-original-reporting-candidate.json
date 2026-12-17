@@ -1,0 +1,1234 @@
+{
+  "schemaVersion": 1,
+  "status": "candidate_only",
+  "baselineMain": "be027a82e13564e24e824f3537cfe2604a34b5c4",
+  "sourceProof": {
+    "file": "verified-scope-addendum.json",
+    "sha256": "6b3da5abe8f7bd82d211ad049a3cf62c241e38bc7618fecc69a4d040dd2320ed"
+  },
+  "sourceArchive": {
+    "url": "https://vote.cec.gov.tw/home/assets/all.zip",
+    "sha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d",
+    "worksheetFile": "全國投開票所一覽表/計票/63000臺北市/縣表3-2-63000(臺北市)-115年臺北市縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+    "worksheetFileSha256": "d65ca9113e6ad4af2e9ac13091ab77d6ace36f7de522c280db08483bd1345612"
+  },
+  "sourceScope": {
+    "url": "https://web.cec.gov.tw/api/file/ce11a7bc-9795-4e72-a299-5ed970f4643b.pdf",
+    "sha256": "ba168a2d79cdb165ade49f8ce2dc153bd1209c110d64cf291674da26073b7f9b"
+  },
+  "dependencies": [
+    {
+      "file": "assets/village-precincts/2026-council-plains.json",
+      "sha256": "6c06de84723b2dfdbe0f5cf96d6bb34008d7877783da71102759ce5091961617"
+    },
+    {
+      "file": "assets/village-precincts/2026-council-reporting-63000-plains.json",
+      "sha256": "95f8a62f3d5dcad7ffd0b62800b9ae7da61dbfa180b9e5dc4a31f9be245203e1"
+    },
+    {
+      "file": "assets/village-precincts/2026-council-mountain.json",
+      "sha256": "5ab47a149f6decce821b3f51e5b78c321ade79006cb49add9f72550bb80143a7"
+    },
+    {
+      "file": "assets/village-precincts/2026-council-reporting-63000-mountain.json",
+      "sha256": "2ea13d49be57494105772173119751dc00979cbbc7a9e61f9ac38cae04bef23e"
+    }
+  ],
+  "reportingGroups": 21,
+  "reportingStatistics": 84,
+  "stationControlRows": 27,
+  "candidateVoteControls": 54,
+  "existingValidVotes": 145,
+  "netNewPrecinctVotes": 0,
+  "retainedOldZeroGroups": 8,
+  "villageGeometryAdded": 0,
+  "legalGeometryNotProposed": true,
+  "closureApproved": false,
+  "notes": [
+    "19 combined groups remain whole; no splits or imputation. The other two groups use the same-ballot original label with a paper-confirmed municipality alias.",
+    "The 145 votes are already published in precinct files. Proposed additional coverage is original reporting units only; this candidate does not modify public data, map, or audit."
+  ],
+  "units": [
+    {
+      "reportingKey": "0a7cbf268873acda0443f597",
+      "researchPR": 831,
+      "researchHead": "05dd0a2c04db9dd5059a30a180359148abe745fc",
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "nature": "regular",
+      "countyCode": "63000",
+      "taskId": "village:2026-council-mountain:63000",
+      "ballot": "mountain",
+      "contestId": "council:63000:08",
+      "townOfficial": "信義區",
+      "unitId": null,
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "scopeType": "combined_original_village_labels",
+      "scopeStatus": "original_printed_reporting_unit_not_legal_village_mapping",
+      "originalMembers": [
+        "五全里",
+        "五常里"
+      ],
+      "originalPositiveStationLabel": "五常里、五全里",
+      "stationEvidence": [
+        {
+          "station": "0793",
+          "sheet": "第8選舉區",
+          "rows": [
+            809,
+            810
+          ],
+          "originalLabelLines": [
+            "五常里、五全里"
+          ]
+        }
+      ],
+      "scopeEvidence": {
+        "page": [
+          9
+        ],
+        "originalCountStation": "0793"
+      },
+      "statisticsAfter": {
+        "registered_voters": 6,
+        "ballots_cast": 5,
+        "valid_votes": 5,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:63000:08:003": 1,
+        "council:63000:08:002": 3,
+        "council:63000:08:001": 1
+      },
+      "oldReportingUnit": null
+    },
+    {
+      "reportingKey": "bb1cd424ddf74ff3f10b0f23",
+      "researchPR": 831,
+      "researchHead": "05dd0a2c04db9dd5059a30a180359148abe745fc",
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "nature": "regular",
+      "countyCode": "63000",
+      "taskId": "village:2026-council-mountain:63000",
+      "ballot": "mountain",
+      "contestId": "council:63000:08",
+      "townOfficial": "信義區",
+      "unitId": null,
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "scopeType": "combined_original_village_labels",
+      "scopeStatus": "original_printed_reporting_unit_not_legal_village_mapping",
+      "originalMembers": [
+        "嘉興里",
+        "黎順里"
+      ],
+      "originalPositiveStationLabel": "嘉興里、黎順里",
+      "stationEvidence": [
+        {
+          "station": "0903",
+          "sheet": "第8選舉區",
+          "rows": [
+            919,
+            920
+          ],
+          "originalLabelLines": [
+            "嘉興里、黎順里"
+          ]
+        }
+      ],
+      "scopeEvidence": {
+        "page": [
+          10
+        ],
+        "originalCountStation": "0903"
+      },
+      "statisticsAfter": {
+        "registered_voters": 5,
+        "ballots_cast": 4,
+        "valid_votes": 4,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:63000:08:003": 0,
+        "council:63000:08:002": 1,
+        "council:63000:08:001": 3
+      },
+      "oldReportingUnit": null
+    },
+    {
+      "reportingKey": "44d75aa2078729a0f98dfdc7",
+      "researchPR": 831,
+      "researchHead": "05dd0a2c04db9dd5059a30a180359148abe745fc",
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "nature": "regular",
+      "countyCode": "63000",
+      "taskId": "village:2026-council-mountain:63000",
+      "ballot": "mountain",
+      "contestId": "council:63000:08",
+      "townOfficial": "北投區",
+      "unitId": null,
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "scopeType": "combined_original_village_labels",
+      "scopeStatus": "original_printed_reporting_unit_not_legal_village_mapping",
+      "originalMembers": [
+        "湖山里",
+        "湖田里"
+      ],
+      "originalPositiveStationLabel": "湖山里、湖田里",
+      "stationEvidence": [
+        {
+          "station": "0170",
+          "sheet": "第8選舉區",
+          "rows": [
+            176,
+            177
+          ],
+          "originalLabelLines": [
+            "湖山里、湖田里"
+          ]
+        }
+      ],
+      "scopeEvidence": {
+        "page": [
+          2
+        ],
+        "originalCountStation": "0170"
+      },
+      "statisticsAfter": {
+        "registered_voters": 4,
+        "ballots_cast": 3,
+        "valid_votes": 3,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:63000:08:003": 0,
+        "council:63000:08:002": 2,
+        "council:63000:08:001": 1
+      },
+      "oldReportingUnit": null
+    },
+    {
+      "reportingKey": "6006f0eb81a7231f73f1679e",
+      "researchPR": 831,
+      "researchHead": "05dd0a2c04db9dd5059a30a180359148abe745fc",
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "nature": "regular",
+      "countyCode": "63000",
+      "taskId": "village:2026-council-mountain:63000",
+      "ballot": "mountain",
+      "contestId": "council:63000:08",
+      "townOfficial": "南港區",
+      "unitId": null,
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "scopeType": "combined_original_village_labels",
+      "scopeStatus": "original_printed_reporting_unit_not_legal_village_mapping",
+      "originalMembers": [
+        "成福里",
+        "鴻福里"
+      ],
+      "originalPositiveStationLabel": "成福里、鴻福里",
+      "stationEvidence": [
+        {
+          "station": "0606",
+          "sheet": "第8選舉區",
+          "rows": [
+            615,
+            616
+          ],
+          "originalLabelLines": [
+            "成福里、鴻福里"
+          ]
+        }
+      ],
+      "scopeEvidence": {
+        "page": [
+          7
+        ],
+        "originalCountStation": "0606"
+      },
+      "statisticsAfter": {
+        "registered_voters": 16,
+        "ballots_cast": 10,
+        "valid_votes": 10,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:63000:08:003": 1,
+        "council:63000:08:002": 1,
+        "council:63000:08:001": 8
+      },
+      "oldReportingUnit": null
+    },
+    {
+      "reportingKey": "819698a7c1faf9338ae5245b",
+      "researchPR": 831,
+      "researchHead": "05dd0a2c04db9dd5059a30a180359148abe745fc",
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "nature": "regular",
+      "countyCode": "63000",
+      "taskId": "village:2026-council-mountain:63000",
+      "ballot": "mountain",
+      "contestId": "council:63000:08",
+      "townOfficial": "士林區",
+      "unitId": null,
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "scopeType": "combined_original_village_labels",
+      "scopeStatus": "original_printed_reporting_unit_not_legal_village_mapping",
+      "originalMembers": [
+        "溪山里",
+        "臨溪里"
+      ],
+      "originalPositiveStationLabel": "溪山里、臨溪里",
+      "stationEvidence": [
+        {
+          "station": "0364",
+          "sheet": "第8選舉區",
+          "rows": [
+            372,
+            373
+          ],
+          "originalLabelLines": [
+            "溪山里、臨溪里"
+          ]
+        }
+      ],
+      "scopeEvidence": {
+        "page": [
+          5
+        ],
+        "originalCountStation": "0364"
+      },
+      "statisticsAfter": {
+        "registered_voters": 34,
+        "ballots_cast": 21,
+        "valid_votes": 20,
+        "invalid_votes": 1
+      },
+      "candidateVotesControlOnly": {
+        "council:63000:08:003": 2,
+        "council:63000:08:002": 3,
+        "council:63000:08:001": 15
+      },
+      "oldReportingUnit": null
+    },
+    {
+      "reportingKey": "fac1aad1a792bc6ef40ce575",
+      "researchPR": 831,
+      "researchHead": "05dd0a2c04db9dd5059a30a180359148abe745fc",
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "nature": "regular",
+      "countyCode": "63000",
+      "taskId": "village:2026-council-mountain:63000",
+      "ballot": "mountain",
+      "contestId": "council:63000:08",
+      "townOfficial": "大同區",
+      "unitId": null,
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "scopeType": "combined_original_village_labels",
+      "scopeStatus": "original_printed_reporting_unit_not_legal_village_mapping",
+      "originalMembers": [
+        "建明里",
+        "建泰里"
+      ],
+      "originalPositiveStationLabel": "建明里、建泰里",
+      "stationEvidence": [
+        {
+          "station": "1084",
+          "sheet": "第8選舉區",
+          "rows": [
+            1104,
+            1105
+          ],
+          "originalLabelLines": [
+            "建明里、建泰里"
+          ]
+        }
+      ],
+      "scopeEvidence": {
+        "page": [
+          12
+        ],
+        "originalCountStation": "1084"
+      },
+      "statisticsAfter": {
+        "registered_voters": 7,
+        "ballots_cast": 4,
+        "valid_votes": 4,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:63000:08:003": 0,
+        "council:63000:08:002": 1,
+        "council:63000:08:001": 3
+      },
+      "oldReportingUnit": null
+    },
+    {
+      "reportingKey": "97e847805c3071806abd177a",
+      "researchPR": 831,
+      "researchHead": "05dd0a2c04db9dd5059a30a180359148abe745fc",
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "nature": "regular",
+      "countyCode": "63000",
+      "taskId": "village:2026-council-mountain:63000",
+      "ballot": "mountain",
+      "contestId": "council:63000:08",
+      "townOfficial": "大安區",
+      "unitId": null,
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "scopeType": "combined_original_village_labels",
+      "scopeStatus": "original_printed_reporting_unit_not_legal_village_mapping",
+      "originalMembers": [
+        "光武里",
+        "建安里"
+      ],
+      "originalPositiveStationLabel": "光武里、建安里",
+      "stationEvidence": [
+        {
+          "station": "1453",
+          "sheet": "第8選舉區",
+          "rows": [
+            1478,
+            1479
+          ],
+          "originalLabelLines": [
+            "光武里、建安里"
+          ]
+        }
+      ],
+      "scopeEvidence": {
+        "page": [
+          17
+        ],
+        "originalCountStation": "1453"
+      },
+      "statisticsAfter": {
+        "registered_voters": 20,
+        "ballots_cast": 15,
+        "valid_votes": 15,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:63000:08:003": 4,
+        "council:63000:08:002": 2,
+        "council:63000:08:001": 9
+      },
+      "oldReportingUnit": null
+    },
+    {
+      "reportingKey": "392cdfa3435e473f39731a4b",
+      "researchPR": 831,
+      "researchHead": "05dd0a2c04db9dd5059a30a180359148abe745fc",
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "nature": "regular",
+      "countyCode": "63000",
+      "taskId": "village:2026-council-mountain:63000",
+      "ballot": "mountain",
+      "contestId": "council:63000:08",
+      "townOfficial": "大安區",
+      "unitId": null,
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "scopeType": "combined_original_village_labels",
+      "scopeStatus": "original_printed_reporting_unit_not_legal_village_mapping",
+      "originalMembers": [
+        "正聲里",
+        "華聲里"
+      ],
+      "originalPositiveStationLabel": "正聲里、華聲里",
+      "stationEvidence": [
+        {
+          "station": "1592",
+          "sheet": "第8選舉區",
+          "rows": [
+            1618,
+            1619
+          ],
+          "originalLabelLines": [
+            "正聲里、華聲里"
+          ]
+        }
+      ],
+      "scopeEvidence": {
+        "page": [
+          19
+        ],
+        "originalCountStation": "1592"
+      },
+      "statisticsAfter": {
+        "registered_voters": 6,
+        "ballots_cast": 5,
+        "valid_votes": 5,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:63000:08:003": 0,
+        "council:63000:08:002": 1,
+        "council:63000:08:001": 4
+      },
+      "oldReportingUnit": null
+    },
+    {
+      "reportingKey": "07462908cc8c9193aef66f7a",
+      "researchPR": 831,
+      "researchHead": "05dd0a2c04db9dd5059a30a180359148abe745fc",
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "nature": "regular",
+      "countyCode": "63000",
+      "taskId": "village:2026-council-mountain:63000",
+      "ballot": "mountain",
+      "contestId": "council:63000:08",
+      "townOfficial": "大安區",
+      "unitId": null,
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "scopeType": "combined_original_village_labels",
+      "scopeStatus": "original_printed_reporting_unit_not_legal_village_mapping",
+      "originalMembers": [
+        "義村里",
+        "誠安里"
+      ],
+      "originalPositiveStationLabel": "義村里、誠安里",
+      "stationEvidence": [
+        {
+          "station": "1452",
+          "sheet": "第8選舉區",
+          "rows": [
+            1476,
+            1477
+          ],
+          "originalLabelLines": [
+            "義村里、誠安里"
+          ]
+        }
+      ],
+      "scopeEvidence": {
+        "page": [
+          17
+        ],
+        "originalCountStation": "1452"
+      },
+      "statisticsAfter": {
+        "registered_voters": 13,
+        "ballots_cast": 8,
+        "valid_votes": 7,
+        "invalid_votes": 1
+      },
+      "candidateVotesControlOnly": {
+        "council:63000:08:003": 1,
+        "council:63000:08:002": 1,
+        "council:63000:08:001": 5
+      },
+      "oldReportingUnit": null
+    },
+    {
+      "reportingKey": "370c42aae65ef94800deebef",
+      "researchPR": 831,
+      "researchHead": "05dd0a2c04db9dd5059a30a180359148abe745fc",
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "nature": "regular",
+      "countyCode": "63000",
+      "taskId": "village:2026-council-mountain:63000",
+      "ballot": "mountain",
+      "contestId": "council:63000:08",
+      "townOfficial": "松山區",
+      "unitId": null,
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "scopeType": "combined_original_village_labels",
+      "scopeStatus": "original_printed_reporting_unit_not_legal_village_mapping",
+      "originalMembers": [
+        "中正里",
+        "松基里"
+      ],
+      "originalPositiveStationLabel": "中正里、松基里",
+      "stationEvidence": [
+        {
+          "station": "0720",
+          "sheet": "第8選舉區",
+          "rows": [
+            731,
+            732
+          ],
+          "originalLabelLines": [
+            "中正里、松基里"
+          ]
+        }
+      ],
+      "scopeEvidence": {
+        "page": [
+          8
+        ],
+        "originalCountStation": "0720"
+      },
+      "statisticsAfter": {
+        "registered_voters": 24,
+        "ballots_cast": 17,
+        "valid_votes": 17,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:63000:08:003": 4,
+        "council:63000:08:002": 4,
+        "council:63000:08:001": 9
+      },
+      "oldReportingUnit": null
+    },
+    {
+      "reportingKey": "0810a9a118aaf92dc557d2e3",
+      "researchPR": 831,
+      "researchHead": "05dd0a2c04db9dd5059a30a180359148abe745fc",
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "nature": "regular",
+      "countyCode": "63000",
+      "taskId": "village:2026-council-mountain:63000",
+      "ballot": "mountain",
+      "contestId": "council:63000:08",
+      "townOfficial": "松山區",
+      "unitId": null,
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "scopeType": "combined_original_village_labels",
+      "scopeStatus": "original_printed_reporting_unit_not_legal_village_mapping",
+      "originalMembers": [
+        "東昌里",
+        "龍田里"
+      ],
+      "originalPositiveStationLabel": "龍田里、東昌里",
+      "stationEvidence": [
+        {
+          "station": "0654",
+          "sheet": "第8選舉區",
+          "rows": [
+            666,
+            667
+          ],
+          "originalLabelLines": [
+            "龍田里、東昌里"
+          ]
+        }
+      ],
+      "scopeEvidence": {
+        "page": [
+          8
+        ],
+        "originalCountStation": "0654"
+      },
+      "statisticsAfter": {
+        "registered_voters": 12,
+        "ballots_cast": 8,
+        "valid_votes": 8,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:63000:08:003": 0,
+        "council:63000:08:002": 3,
+        "council:63000:08:001": 5
+      },
+      "oldReportingUnit": null
+    },
+    {
+      "reportingKey": "c7573c71472a9a7d55a9c0c5",
+      "researchPR": 831,
+      "researchHead": "05dd0a2c04db9dd5059a30a180359148abe745fc",
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "nature": "regular",
+      "countyCode": "63000",
+      "taskId": "village:2026-council-mountain:63000",
+      "ballot": "mountain",
+      "contestId": "council:63000:08",
+      "townOfficial": "萬華區",
+      "unitId": null,
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "scopeType": "single_original_village_label",
+      "scopeStatus": "original_printed_reporting_unit_not_legal_village_mapping",
+      "originalMembers": [
+        "糖廍里"
+      ],
+      "originalPositiveStationLabel": "糖里",
+      "stationEvidence": [
+        {
+          "station": "1330",
+          "sheet": "第8選舉區",
+          "rows": [
+            1353
+          ],
+          "originalLabelLines": [
+            "糖里"
+          ]
+        },
+        {
+          "station": "1331",
+          "sheet": "第8選舉區",
+          "rows": [
+            1354
+          ],
+          "originalLabelLines": [
+            "糖里"
+          ]
+        },
+        {
+          "station": "1332",
+          "sheet": "第8選舉區",
+          "rows": [
+            1355
+          ],
+          "originalLabelLines": [
+            "糖里"
+          ]
+        },
+        {
+          "station": "1333",
+          "sheet": "第8選舉區",
+          "rows": [
+            1356
+          ],
+          "originalLabelLines": [
+            "糖里"
+          ]
+        }
+      ],
+      "scopeEvidence": {
+        "page": [
+          15
+        ],
+        "originalCountStation": "1331"
+      },
+      "statisticsAfter": {
+        "registered_voters": 4,
+        "ballots_cast": 1,
+        "valid_votes": 1,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:63000:08:003": 0,
+        "council:63000:08:002": 1,
+        "council:63000:08:001": 0
+      },
+      "oldReportingUnit": null
+    },
+    {
+      "reportingKey": "a454865a1a84cd1c2d9bd393",
+      "researchPR": 831,
+      "researchHead": "05dd0a2c04db9dd5059a30a180359148abe745fc",
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "nature": "regular",
+      "countyCode": "63000",
+      "taskId": "village:2026-council-plains:63000",
+      "ballot": "plains",
+      "contestId": "council:63000:07",
+      "townOfficial": "中山區",
+      "unitId": null,
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "scopeType": "combined_original_village_labels",
+      "scopeStatus": "original_printed_reporting_unit_not_legal_village_mapping",
+      "originalMembers": [
+        "埤頭里",
+        "朱崙里"
+      ],
+      "originalPositiveStationLabel": "埤頭里、朱崙里",
+      "stationEvidence": [
+        {
+          "station": "1064",
+          "sheet": "第7選舉區",
+          "rows": [
+            1078,
+            1079
+          ],
+          "originalLabelLines": [
+            "埤頭里、朱崙里"
+          ]
+        }
+      ],
+      "scopeEvidence": {
+        "page": [
+          12
+        ],
+        "originalCountStation": "1064"
+      },
+      "statisticsAfter": {
+        "registered_voters": 6,
+        "ballots_cast": 3,
+        "valid_votes": 3,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:63000:07:002": 0,
+        "council:63000:07:001": 3
+      },
+      "oldReportingUnit": null
+    },
+    {
+      "reportingKey": "2769469ca13430b9cf1e034f",
+      "researchPR": 831,
+      "researchHead": "05dd0a2c04db9dd5059a30a180359148abe745fc",
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "nature": "regular",
+      "countyCode": "63000",
+      "taskId": "village:2026-council-plains:63000",
+      "ballot": "plains",
+      "contestId": "council:63000:07",
+      "townOfficial": "中正區",
+      "unitId": null,
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "scopeType": "combined_original_village_labels",
+      "scopeStatus": "original_printed_reporting_unit_not_legal_village_mapping",
+      "originalMembers": [
+        "建國里",
+        "愛國里"
+      ],
+      "originalPositiveStationLabel": "愛國里、建國里",
+      "stationEvidence": [
+        {
+          "station": "1227",
+          "sheet": "第7選舉區",
+          "rows": [
+            1244,
+            1245
+          ],
+          "originalLabelLines": [
+            "愛國里、建國里"
+          ]
+        }
+      ],
+      "scopeEvidence": {
+        "page": [
+          14
+        ],
+        "originalCountStation": "1227"
+      },
+      "statisticsAfter": {
+        "registered_voters": 5,
+        "ballots_cast": 5,
+        "valid_votes": 5,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:63000:07:002": 4,
+        "council:63000:07:001": 1
+      },
+      "oldReportingUnit": null
+    },
+    {
+      "reportingKey": "cfcd07e71bb9ae9adc8e4718",
+      "researchPR": 831,
+      "researchHead": "05dd0a2c04db9dd5059a30a180359148abe745fc",
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "nature": "regular",
+      "countyCode": "63000",
+      "taskId": "village:2026-council-plains:63000",
+      "ballot": "plains",
+      "contestId": "council:63000:07",
+      "townOfficial": "中正區",
+      "unitId": null,
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "scopeType": "combined_original_village_labels",
+      "scopeStatus": "original_printed_reporting_unit_not_legal_village_mapping",
+      "originalMembers": [
+        "板溪里",
+        "螢圃里"
+      ],
+      "originalPositiveStationLabel": "板溪里、螢圃里",
+      "stationEvidence": [
+        {
+          "station": "1276",
+          "sheet": "第7選舉區",
+          "rows": [
+            1293,
+            1294
+          ],
+          "originalLabelLines": [
+            "板溪里、螢圃里"
+          ]
+        }
+      ],
+      "scopeEvidence": {
+        "page": [
+          15
+        ],
+        "originalCountStation": "1276"
+      },
+      "statisticsAfter": {
+        "registered_voters": 9,
+        "ballots_cast": 5,
+        "valid_votes": 5,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:63000:07:002": 1,
+        "council:63000:07:001": 4
+      },
+      "oldReportingUnit": null
+    },
+    {
+      "reportingKey": "52a6d1c34e83dec2613bba0c",
+      "researchPR": 831,
+      "researchHead": "05dd0a2c04db9dd5059a30a180359148abe745fc",
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "nature": "regular",
+      "countyCode": "63000",
+      "taskId": "village:2026-council-plains:63000",
+      "ballot": "plains",
+      "contestId": "council:63000:07",
+      "townOfficial": "北投區",
+      "unitId": null,
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "scopeType": "combined_original_village_labels",
+      "scopeStatus": "original_printed_reporting_unit_not_legal_village_mapping",
+      "originalMembers": [
+        "湖山里",
+        "湖田里"
+      ],
+      "originalPositiveStationLabel": "湖山里、湖田里",
+      "stationEvidence": [
+        {
+          "station": "0170",
+          "sheet": "第7選舉區",
+          "rows": [
+            176,
+            177
+          ],
+          "originalLabelLines": [
+            "湖山里、湖田里"
+          ]
+        }
+      ],
+      "scopeEvidence": {
+        "page": [
+          2
+        ],
+        "originalCountStation": "0170"
+      },
+      "statisticsAfter": {
+        "registered_voters": 9,
+        "ballots_cast": 6,
+        "valid_votes": 6,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:63000:07:002": 0,
+        "council:63000:07:001": 6
+      },
+      "oldReportingUnit": null
+    },
+    {
+      "reportingKey": "5a86cb3d26456953fe011812",
+      "researchPR": 831,
+      "researchHead": "05dd0a2c04db9dd5059a30a180359148abe745fc",
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "nature": "regular",
+      "countyCode": "63000",
+      "taskId": "village:2026-council-plains:63000",
+      "ballot": "plains",
+      "contestId": "council:63000:07",
+      "townOfficial": "士林區",
+      "unitId": null,
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "scopeType": "combined_original_village_labels",
+      "scopeStatus": "original_printed_reporting_unit_not_legal_village_mapping",
+      "originalMembers": [
+        "公館里",
+        "菁山里"
+      ],
+      "originalPositiveStationLabel": "公館里、菁山里",
+      "stationEvidence": [
+        {
+          "station": "0350",
+          "sheet": "第7選舉區",
+          "rows": [
+            358,
+            359
+          ],
+          "originalLabelLines": [
+            "公館里、菁山里"
+          ]
+        }
+      ],
+      "scopeEvidence": {
+        "page": [
+          4
+        ],
+        "originalCountStation": "0350"
+      },
+      "statisticsAfter": {
+        "registered_voters": 3,
+        "ballots_cast": 3,
+        "valid_votes": 3,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:63000:07:002": 0,
+        "council:63000:07:001": 3
+      },
+      "oldReportingUnit": null
+    },
+    {
+      "reportingKey": "3f209e40138e314f43241ade",
+      "researchPR": 831,
+      "researchHead": "05dd0a2c04db9dd5059a30a180359148abe745fc",
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "nature": "regular",
+      "countyCode": "63000",
+      "taskId": "village:2026-council-plains:63000",
+      "ballot": "plains",
+      "contestId": "council:63000:07",
+      "townOfficial": "大安區",
+      "unitId": null,
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "scopeType": "combined_original_village_labels",
+      "scopeStatus": "original_printed_reporting_unit_not_legal_village_mapping",
+      "originalMembers": [
+        "昌隆里",
+        "誠安里"
+      ],
+      "originalPositiveStationLabel": "昌隆里、誠安里",
+      "stationEvidence": [
+        {
+          "station": "1452",
+          "sheet": "第7選舉區",
+          "rows": [
+            1473,
+            1474
+          ],
+          "originalLabelLines": [
+            "昌隆里、誠安里"
+          ]
+        }
+      ],
+      "scopeEvidence": {
+        "page": [
+          17
+        ],
+        "originalCountStation": "1452"
+      },
+      "statisticsAfter": {
+        "registered_voters": 6,
+        "ballots_cast": 3,
+        "valid_votes": 3,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:63000:07:002": 2,
+        "council:63000:07:001": 1
+      },
+      "oldReportingUnit": null
+    },
+    {
+      "reportingKey": "dac505112d0fd91659e0bab7",
+      "researchPR": 831,
+      "researchHead": "05dd0a2c04db9dd5059a30a180359148abe745fc",
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "nature": "regular",
+      "countyCode": "63000",
+      "taskId": "village:2026-council-plains:63000",
+      "ballot": "plains",
+      "contestId": "council:63000:07",
+      "townOfficial": "大安區",
+      "unitId": null,
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "scopeType": "combined_original_village_labels",
+      "scopeStatus": "original_printed_reporting_unit_not_legal_village_mapping",
+      "originalMembers": [
+        "福住里",
+        "龍安里"
+      ],
+      "originalPositiveStationLabel": "龍安里、福住里",
+      "stationEvidence": [
+        {
+          "station": "1473",
+          "sheet": "第7選舉區",
+          "rows": [
+            1495,
+            1496
+          ],
+          "originalLabelLines": [
+            "龍安里、福住里"
+          ]
+        }
+      ],
+      "scopeEvidence": {
+        "page": [
+          17
+        ],
+        "originalCountStation": "1473"
+      },
+      "statisticsAfter": {
+        "registered_voters": 14,
+        "ballots_cast": 8,
+        "valid_votes": 8,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:63000:07:002": 4,
+        "council:63000:07:001": 4
+      },
+      "oldReportingUnit": null
+    },
+    {
+      "reportingKey": "b88425d4ea18fda9ed5ae939",
+      "researchPR": 831,
+      "researchHead": "05dd0a2c04db9dd5059a30a180359148abe745fc",
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "nature": "regular",
+      "countyCode": "63000",
+      "taskId": "village:2026-council-plains:63000",
+      "ballot": "plains",
+      "contestId": "council:63000:07",
+      "townOfficial": "大安區",
+      "unitId": null,
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "scopeType": "combined_original_village_labels",
+      "scopeStatus": "original_printed_reporting_unit_not_legal_village_mapping",
+      "originalMembers": [
+        "臥龍里",
+        "虎嘯里"
+      ],
+      "originalPositiveStationLabel": "虎嘯里、臥龍里",
+      "stationEvidence": [
+        {
+          "station": "1550",
+          "sheet": "第7選舉區",
+          "rows": [
+            1573,
+            1574
+          ],
+          "originalLabelLines": [
+            "虎嘯里、臥龍里"
+          ]
+        }
+      ],
+      "scopeEvidence": {
+        "page": [
+          18
+        ],
+        "originalCountStation": "1550"
+      },
+      "statisticsAfter": {
+        "registered_voters": 4,
+        "ballots_cast": 3,
+        "valid_votes": 3,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:63000:07:002": 1,
+        "council:63000:07:001": 2
+      },
+      "oldReportingUnit": null
+    },
+    {
+      "reportingKey": "b8f63c2a0d5b9567241b84e9",
+      "researchPR": 831,
+      "researchHead": "05dd0a2c04db9dd5059a30a180359148abe745fc",
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "nature": "regular",
+      "countyCode": "63000",
+      "taskId": "village:2026-council-plains:63000",
+      "ballot": "plains",
+      "contestId": "council:63000:07",
+      "townOfficial": "萬華區",
+      "unitId": null,
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "scopeType": "single_original_village_label",
+      "scopeStatus": "original_printed_reporting_unit_not_legal_village_mapping",
+      "originalMembers": [
+        "糖廍里"
+      ],
+      "originalPositiveStationLabel": "糖里",
+      "stationEvidence": [
+        {
+          "station": "1330",
+          "sheet": "第7選舉區",
+          "rows": [
+            1350
+          ],
+          "originalLabelLines": [
+            "糖里"
+          ]
+        },
+        {
+          "station": "1331",
+          "sheet": "第7選舉區",
+          "rows": [
+            1351
+          ],
+          "originalLabelLines": [
+            "糖里"
+          ]
+        },
+        {
+          "station": "1332",
+          "sheet": "第7選舉區",
+          "rows": [
+            1352
+          ],
+          "originalLabelLines": [
+            "糖里"
+          ]
+        },
+        {
+          "station": "1333",
+          "sheet": "第7選舉區",
+          "rows": [
+            1353
+          ],
+          "originalLabelLines": [
+            "糖里"
+          ]
+        }
+      ],
+      "scopeEvidence": {
+        "page": [
+          15
+        ],
+        "originalCountStation": "1331"
+      },
+      "statisticsAfter": {
+        "registered_voters": 13,
+        "ballots_cast": 10,
+        "valid_votes": 10,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:63000:07:002": 5,
+        "council:63000:07:001": 5
+      },
+      "oldReportingUnit": null
+    }
+  ]
+}
