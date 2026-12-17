@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "baselineMain": "0f40cae16630699f0c043225907d06a425341014",
+  "scope": "1990 and 1994 Nantou regular township chief source findings; closure scoped to research deliverable already absorbed, plus exact archival",
+  "netNew": 0,
+  "source": {
+    "url": "https://www.nantou.gov.tw/upload/100565_1.rar",
+    "title": "南投縣96年統計要覽",
+    "publisher": "南投縣政府主計處；表3-11由縣選委會供數",
+    "sha256": "83c950b32ea5d5dfced6174b8334bff13e6cffaefa604b47a9ec242f07113dba",
+    "pages": "3-26–3-29",
+    "independence": "兩份Excel是同一出版物，不算獨立票源。現行原值和差異均保留。",
+    "archiveRecovery": {
+      "script": "reports/research-handoffs/20261218-nantou-yearbook-replay-pinned.py",
+      "reason": "Whole-archive listing stops at a damaged RAR header; do not change original. Use pinned header CRC and packed-byte offsets for two requested files, then reject if any output SHA-256 differs.",
+      "members": [
+        {
+          "name": "96年/原始檔/3行政組織/3-11.xls",
+          "offset": 3987709,
+          "header": 98,
+          "packed": 9876,
+          "sha256": "0f20965c9c63a82fcc14890eb7f5c9a189b24bf9ead1a4dcaf90815217ed1edb"
+        },
+        {
+          "name": "96年/原始檔/3行政組織/行政組織彙整表.xls",
+          "offset": 4071840,
+          "header": 118,
+          "packed": 41500,
+          "sha256": "44643004baf78653647e1252566176599abff6dbbce4dd2469f6a79c489e7457"
+        }
+      ]
+    }
+  },
+  "research": {
+    "474": {
+      "head": "36c05f1ce9aac21e64f45173231d5f378184a001",
+      "date": "1990-01-20",
+      "rows": 13,
+      "reportedWinners": 13,
+      "reportedCandidates": 34,
+      "publishedStatFields": 49,
+      "fullProfiles": 12,
+      "replaySHA256": "4c7e3e43e4ffd030f85f2b006ab3229d3e2b31006054caaf7553be932c89a543",
+      "originalIntakePR": 475,
+      "excluded": {
+        "luhgu": "原報10949實投，10793有效加210無效為11003，差54；正式僅保留14906選舉人；不補三空，不　合併1992補選。",
+        "roster": "只對賬已刊概況；不是13場正式候選人票表或當選公告。"
+      }
+    },
+    "476": {
+      "head": "6571665c9626647dc6e54c2440f148dfd425b010",
+      "date": "1994-01-29",
+      "rows": 13,
+      "statFields": 52,
+      "previouslyAdoptedProfiles": 11,
+      "previouslyExistingProfiles": 2,
+      "countyTotals": [
+        358703,
+        274818,
+        266629,
+        8189
+      ],
+      "replaySHA256": "0dbc435caad5e7729cbfa6dca61e340665876aa428fdf75ff7c672b18157697a",
+      "originalIntakePR": 477,
+      "legacyPagesWarning": "#477 historical Pages run 48028800492 was cancelled; this is not live proof. Current successful formal release anchor plus independent current public byte reads confirm the unchanged adopted data.",
+      "differences": [
+        {
+          "town": "竹山鎮",
+          "printedOld": 61681,
+          "verifiedBallots": 31681
+        },
+        {
+          "town": "名間鄉",
+          "printedOld": 23334,
+          "verifiedBallots": 23354
+        }
+      ],
+      "excluded": "原印投票率異文、各候選人票表、正式推薦黨、任期及精確歷史邊界未一併結案。"
+    }
+  },
+  "formalAnchor": {
+    "releasePR": 1023,
+    "head": "81a17f12ff4417abb2fea8fb14caedc7bcd81b99",
+    "merge": "0f40cae16630699f0c043225907d06a425341014",
+    "regressionRun": 50108255526,
+    "visualRun": 50108255567,
+    "pagesRun": 50110144808,
+    "verifyLiveRun": 50110149078,
+    "verifiedPublicDependencies": [
+      {
+        "path": "history-coverage.js",
+        "blob": "a5cfc45ccf28c25b97b56279b8d66ad9025ad0a1"
+      },
+      {
+        "path": "history-early-local-archive.js",
+        "blob": "33134baeefb2fbaf2526fc39b20f678378cfe6fc"
+      },
+      {
+        "path": "sources/history-expansion/research/1990-nantou-township-yearbook/evidence.json",
+        "blob": "f526b8f6029d58a867e49bc88f0d178e3c529fe8"
+      },
+      {
+        "path": "sources/history-expansion/research/1994-nantou-township-yearbook-turnout/evidence.json",
+        "blob": "f301ece045ec4dabc81e29cba5b052609ed93f54"
+      },
+      {
+        "path": "sources/history-1994-township.json",
+        "blob": "b697db24efa37e03002480c442ee9e1e7fadcc58"
+      },
+      {
+        "path": "assets/history-local-1994.json",
+        "blob": "125be3151d0321eabbbfb7b11a04b95b3efaf4ee"
+      }
+    ]
+  },
+  "missingArchives": [
+    {
+      "number": 474,
+      "path": "reports/research-handoffs/20261208-1990-nantou-township-yearbook.md",
+      "blob": "4d69dd719265321845d66ceb3636bc8126f41490"
+    },
+    {
+      "number": 474,
+      "path": "sources/history-expansion/research/1990-nantou-township-yearbook/extract.py",
+      "blob": "6968141c6fa4815115c2bd92fdf95afd6ceb19ba"
+    },
+    {
+      "number": 476,
+      "path": "reports/research-handoffs/20261208-1994-nantou-township-yearbook-turnout.md",
+      "blob": "70e410a3e3f1394098dc68e173804f34737699a4"
+    },
+    {
+      "number": 476,
+      "path": "sources/history-expansion/research/1994-nantou-township-yearbook-turnout/extract.py",
+      "blob": "2bf05922d1f8f4add38b60d04bdb7cbef8a303c7"
+    }
+  ],
+  "status": "Source replay and current production cross-check verified; new records 0"
+}
