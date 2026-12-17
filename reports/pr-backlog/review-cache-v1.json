@@ -7661,6 +7661,198 @@
       "exclusions": [
         "不关闭候选人在任、当届精确图形或代码；不变动2014原届及同日立委补选。逐村为按官方标签派生，不重复抵扣。"
       ]
+    },
+    {
+      "number": 871,
+      "head": "72b3a5db735842fda9ac050935609de9c435300e",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一发布执行者）",
+      "reviewId": "20261218-871-fixed-scope-delivery",
+      "reviewedAtMain": "bb9bbd2fff637dba370366492ae85c8073a168aa",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "village:2026-11-28:council-indigenous:pr871:original-reporting-and-glyph-scope"
+      ],
+      "remaining": [],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "c7fa67c9f7423598513e6674102add7b40fa1e3b"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-reporting-extension-871.json",
+          "blob": "30ad3654c633801f66f1c55a9945dde4366ceaa7"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-reporting-66000-plains.json",
+          "blob": "ba79d4fbcf9707ef132468ae2a29c37614ff9073"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-reporting-66000-mountain.json",
+          "blob": "fa46ffab817618697ea5428b44b09de5a342875e"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-reporting-67000-plains-expanded.json",
+          "blob": "880609f446dcf56e2ed8e49d73314e9ed7df2e8e"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-reporting-67000-mountain-expanded.json",
+          "blob": "2dd7404a5380d22198dbbc85f21f44f896583f85"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-reporting-64000-mountain-expanded.json",
+          "blob": "e212191bde9480a9c5ea5ae95c37e21e98dedc76"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-reporting-10007-mountain-expanded.json",
+          "blob": "602656b7880bace4a863e9ff83a09e7f19755ce4"
+        },
+        {
+          "kind": "runtime",
+          "path": "scripts/council-reporting-glyph-871-audit.cjs",
+          "blob": "913fba576860668487f675f369523de708c12e0f"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-plains.json",
+          "blob": "f7af696e4f17acad8227fcef6578ca215ecb9f8f"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/villages/2026-council-reporting-871-replay.json",
+          "blob": "2699109100c0aad706822af24d9b377b8df982e5"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-five-county-indigenous-workbook-glyph-reconciliation/CHANGHUA-AGGREGATE-REVIEW.md",
+          "blob": "811317d7d5928e0ac2653fc2353de527c6042ea0"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-five-county-indigenous-workbook-glyph-reconciliation/CHANGHUA-CHECKSUMS.sha256",
+          "blob": "67d44f3820a91977ce334d440b3b2699d303be5b"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-five-county-indigenous-workbook-glyph-reconciliation/CHECKSUMS.sha256",
+          "blob": "485ae3f25a75a709780670fed49c4a880b2b1793"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-five-county-indigenous-workbook-glyph-reconciliation/HANDOFF.md",
+          "blob": "f12dd96e03c25e3ef6e80c8e50350f94632845a2"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-five-county-indigenous-workbook-glyph-reconciliation/changhua-aggregate-reconciliation.json",
+          "blob": "fd76c39bbb97f77281b051da0447ad98bc70d8b2"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-five-county-indigenous-workbook-glyph-reconciliation/changhua-aggregate-sources.json",
+          "blob": "0ded80b7230a8309557faa5305cc18f7df6beb03"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-five-county-indigenous-workbook-glyph-reconciliation/reconciliation.ndjson",
+          "blob": "63c599c0c0cf0610bcb6f43bc3ff1107041e63bb"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-five-county-indigenous-workbook-glyph-reconciliation/sources.json",
+          "blob": "0c64b89061cfd210e0a3a384faed98a1259aee26"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-five-county-indigenous-workbook-glyph-reconciliation/verify-changhua-aggregates.py",
+          "blob": "e4746c162709b9eb6e697ec02d331de83d592883"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-five-county-indigenous-workbook-glyph-reconciliation/verify.py",
+          "blob": "b6f37e47300e3c8de661f527f76c9b6e873016b4"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261218-604-557-closure-proof.json",
+          "blob": "664becbdecece90754662c6dd61c0d88385fc503"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261218-871-scoped-closure.json",
+          "blob": "077822e920065f7f90ee58262af53bac624c7cf7"
+        }
+      ],
+      "initialRelease": {
+        "releasePR": 1000,
+        "releaseHead": "76df1e0775e1d10375bb801924253474af272fa8",
+        "mergeSha": "c266f81ce1de232f447ea2ec8880e49541274019",
+        "regressionRun": 49992615875,
+        "visualRun": 49992615932,
+        "pagesRun": 49996276950,
+        "verifyLiveRun": 49996278858
+      },
+      "release": {
+        "releasePR": 1033,
+        "releaseHead": "5e2ff32c1339c54448db884dff25107a43d3fdca",
+        "mergeSha": "bb9bbd2fff637dba370366492ae85c8073a168aa",
+        "regressionRun": 50178801823,
+        "visualRun": 50178801849,
+        "pagesRun": 50180994799,
+        "verifyLiveRun": 50180995397
+      },
+      "review": {
+        "publishedOriginalGroups": 7,
+        "publishedOriginalStats": 28,
+        "sameValueProofOnly": 2,
+        "netNew": 0,
+        "scopeProof": "reports/research-handoffs/20261218-871-scoped-closure.json"
+      },
+      "exclusions": [
+        "不关闭独立地图边界、未获原件的他处映射和跨里拆分。",
+        "两个同值组仍保留既有四项；两个合报差不重复累加，也不拆给成员。"
+      ]
     }
   ],
   "migrationNote": "Batch2 candidate after #982 live verification; two prior scopes refreshed, two partial indigenous station scopes added, preserve remaining tasks.; the two #982 station scopes use the exact new runtime blobs, independently reviewed as reporting-only changes and tested by stage run 49599152892. All four retain remaining work."
