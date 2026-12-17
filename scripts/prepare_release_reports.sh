@@ -89,6 +89,12 @@ if python3 -c 'import json,os,sys; r=json.load(open("reports/release-preparation
   node --test tests/history-by-election-2006-chiayi-precinct-evidence.test.cjs
   git add assets/history-by-elections.json sources/history-by-election-gazette-returns.json
 fi
+# Apply only the fixed, reviewed 2026 Taoyuan District source update on its named release.
+if python3 -c 'import json,os,sys; r=json.load(open("reports/release-preparation-request.json")); sys.exit(0 if r.get("applyPr887TaoyuanElectorateSource") is True and r.get("release")==os.environ.get("GITHUB_REF_NAME") else 1)'; then
+  python3 scripts/apply_pr887_taoyuan_electorate_source.py . sources/villages/2026-kaohsiung-taoyuan-electorate-887-acceptance.json --write
+  python3 scripts/apply_pr887_taoyuan_electorate_source.py . sources/villages/2026-kaohsiung-taoyuan-electorate-887-acceptance.json
+  git add assets/history-2026.json assets/history-2026-availability.json
+fi
 node scripts/audit_data_completeness.cjs
 python3 - "$before" <<'PY'
 import json,pathlib,sys

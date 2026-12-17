@@ -1,0 +1,91 @@
+{
+  "baseline": "8418219620c8a9c4c5756208f3219392d217c6b0",
+  "researchPR": 887,
+  "researchHead": "7d7a5c86ae17c80e75f9a9f0e57c304c9015242b",
+  "target": "assets/history-2026.json",
+  "targetBlob": "c344b7d6bafaf01405bccb5013e8aaacf993b6f4",
+  "contestId": "township:64000:64000370",
+  "pointer": "/contests/247/registered_voters_source",
+  "value": 3377,
+  "old": {
+    "kind": "unique_residual",
+    "url": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
+    "sourceDate": "2026-11-24",
+    "countyTotal": 7345,
+    "otherDistrictElectorates": {
+      "township:64000:64000360": 1582,
+      "township:64000:64000380": 2386
+    },
+    "pendingDirectTable": true
+  },
+  "pdf": {
+    "url": "https://web.cec.gov.tw/api/file/643e3894-b35e-408a-bceb-1b127bcdcdb0.pdf#page=3",
+    "page": 3,
+    "table": "縣表8-3／桃源區／選舉人數（人）",
+    "sha256": "20756234220a7c04848b9054159cd8757dbf037aa566bfb1fe534915495589c3",
+    "row": {
+      "registered_voters": 3377,
+      "ballots_cast": 2726,
+      "valid_votes": 2691,
+      "invalid_votes": 35
+    }
+  },
+  "xlsx": {
+    "url": "https://vote.cec.gov.tw/home/assets/all.zip",
+    "locator": "桃源區!N6",
+    "sha256": "520c83c2b1ba90aab8fa17f4ba009298725d215f7e259d00cf75682946d3e11c"
+  },
+  "netNewStatistics": 0,
+  "sourceChanges": 1,
+  "remaining": "台中第4区司法重计/逐所范围不在此变更，不批准整个#887结案。",
+  "replacement": {
+    "kind": "official_local_election_commission_table_8",
+    "url": "https://web.cec.gov.tw/api/file/643e3894-b35e-408a-bceb-1b127bcdcdb0.pdf",
+    "sourceDate": "2026-11-28",
+    "page": 3,
+    "pendingDirectTable": false,
+    "locator": "縣表8-3／桃源區／選舉人數（人）",
+    "sourceSha256": "20756234220a7c04848b9054159cd8757dbf037aa566bfb1fe534915495589c3",
+    "corroboration": {
+      "kind": "direct_cec_workbook",
+      "url": "https://vote.cec.gov.tw/home/assets/all.zip",
+      "sheet": "桃源區",
+      "cell": "N6",
+      "member": "全國投開票所一覽表/計票/64000高雄市/縣表3-3-64000(高雄市)-115年高雄市原住民區長選舉候選人各投開票所得票數一覽表.xls",
+      "workbookSha256": "520c83c2b1ba90aab8fa17f4ba009298725d215f7e259d00cf75682946d3e11c"
+    },
+    "supersededEvidence": {
+      "kind": "unique_residual",
+      "url": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
+      "sourceDate": "2026-11-24",
+      "countyTotal": 7345,
+      "otherDistrictElectorates": {
+        "township:64000:64000360": 1582,
+        "township:64000:64000380": 2386
+      },
+      "pendingDirectTable": true
+    }
+  },
+  "checkedSameScopeRows": {
+    "桃源區": [
+      3377,
+      2726,
+      2691,
+      35
+    ],
+    "茂林區": [
+      1582,
+      1411,
+      1272,
+      139
+    ],
+    "那瑪夏區": [
+      2386,
+      1945,
+      1778,
+      167
+    ]
+  },
+  "releaseBaseline": "b3ee40a1d51cfb732abb640c73458054878e6874",
+  "candidateSnapshotSha256": "5b0b2f3990133997c73310325722e64e0a32b410b8fba90f5f6949b09c235f60"
+}
