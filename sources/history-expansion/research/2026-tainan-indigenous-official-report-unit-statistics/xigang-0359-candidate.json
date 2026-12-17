@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "taskId": "village:2026-council-mountain:67000",
+  "candidateStatus": "original_printed_reporting_only_review_required",
+  "countyCode": "67000",
+  "electionDate": "2026-11-28",
+  "office": "council",
+  "nature": "regular",
+  "ballot": "mountain",
+  "contestId": "council:67000:13",
+  "townOfficial": "西港區",
+  "scopeType": "original_composite_reporting_unit",
+  "scopeStatus": "original_printed_reporting_unit_not_legal_village_mapping",
+  "unitId": null,
+  "originalMembers": [
+    "後營里",
+    "檨林里"
+  ],
+  "originalWorkbook": "全國投開票所一覽表/計票/67000臺南市/縣表3-2-67000(臺南市)-115年臺南市縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+  "sourceArchiveSha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d",
+  "oldPartialDifferences": {},
+  "stationEvidence": [
+    {
+      "station": "0359",
+      "scopeEvidenceStatus": "explicit_scope_matches_original_unit",
+      "sheet": "第13選舉區",
+      "rows": [
+        405,
+        406
+      ],
+      "originalLabelLines": [
+        "檨林里、",
+        "後營里"
+      ]
+    }
+  ],
+  "fullyMappedStatisticsBefore": null,
+  "priorPartialStatistics": null,
+  "statisticsAfter": {
+    "registered_voters": 8,
+    "ballots_cast": 6,
+    "valid_votes": 6,
+    "invalid_votes": 0
+  },
+  "targetFields": [
+    "registered_voters",
+    "ballots_cast",
+    "valid_votes",
+    "invalid_votes"
+  ],
+  "candidateVotesControlOnly": {
+    "council:67000:13:002": 4,
+    "council:67000:13:001": 2
+  },
+  "ballotNumberVotesControlOnly": {
+    "1": 4,
+    "2": 2
+  },
+  "mappingNotProposed": true,
+  "boundaryNotProposed": true,
+  "newVotes": 0,
+  "formalTarget": "assets/village-precincts/2026-council-reporting-67000-mountain-expanded.json",
+  "workbookSha256": "e08697edf977cb6fadb77389332c78cff54d39b0d5a4b3dda2fa3cd29d559047",
+  "sourceArchive": {
+    "url": "https://vote.cec.gov.tw/home/assets/all.zip",
+    "sha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d"
+  },
+  "independentSources": {
+    "CEC": "official worksheets and ballot-specific assignment site; same agency, different evidence functions",
+    "TaiwanVotes": "previous group matched values; data independence not demonstrated",
+    "NCCU": "no independently verified record used"
+  },
+  "note": "0360及0361山地原印零均未单独并入；普通或平地辖区不复用，本案不得拆票。",
+  "fixedMain": "54a2dade0cbeb2f3631a298f851386fdd28e0cd7",
+  "fixedResearchHead": "94a5f7823446553c64a1eb1e1de1dbb320c50467",
+  "fingerprints": {
+    "conflicts.gz": "4541495a20df082810f73832b9d9b3f87d0b2bc2461fac3d3dafc8e6c645e7be",
+    "cecplains.json": "1c04d93d05a2b6d8809d79a0cf6dcb65e25e5be9999dae764d5ae7903b930988",
+    "cecmountain.json": "d4ff40e49f53937e60b2db71a2f8399433bd09d2d28c9d3e2d0b554afa6fc2e2",
+    "plains.json": "6c06de84723b2dfdbe0f5cf96d6bb34008d7877783da71102759ce5091961617",
+    "mountain.json": "5ab47a149f6decce821b3f51e5b78c321ade79006cb49add9f72550bb80143a7",
+    "expanded.json": "eeac272a1354e30ffb4638d7e02650a3f4e4b9008eeb7fb22919198529259c91",
+    "expanded-plains.json": "777805c581ff20d85ae8dfbeac723dcf5dcd017c8046596a2661e55227a62890"
+  }
+}
