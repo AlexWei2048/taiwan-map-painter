@@ -3463,6 +3463,383 @@
         "与#127重叠范围只结两个PR，不重复计算五笔票；东引额外实投/无效与莒光在任有明确资料，不扩用其他乡。",
         "未交付/已单列的原票表、号次及剩余统计继续保留；不直接宣布这一年核心完整。"
       ]
+    },
+    {
+      "number": 409,
+      "head": "cbc99b41c9926b359f0f7e5dcadf1c21816f4509",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一发布执行者）",
+      "reviewId": "20261217-409-1994-council-incumbency-scope-verified",
+      "reviewedAtMain": "3061694b8acb29ef48299add83a08fce18fb9c2d",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "regular:ccfc2ddd0ad786ab572f47a3",
+        "regular:907edbaf6fcfc8490f1e271c",
+        "regular:6947e666d79092e6140667da",
+        "regular:3f729cbf7a2d59b65974857e",
+        "regular:2c5d244a6444ee111e35feae",
+        "regular:5e08f2df7329de9cf161d678",
+        "regular:fd0ce59db364d3fe70db9773",
+        "regular:efa0412e6acc5e3dd5c3cc96",
+        "regular:6ccd5d813322f00425185674",
+        "regular:73e0f364a0180e2d247ecaea",
+        "regular:32c88c98269fa8f76188b924",
+        "regular:677b39a386547dbc5e3227e3",
+        "regular:a78b7bab2503a909571553cd",
+        "regular:15a8838d68c4bbdf16104361",
+        "regular:c413243d4ca76a81c63e875b",
+        "regular:b93a43a5c4de2caa6ca7aaee",
+        "regular:5d770efdbf9973fe18d7c146"
+      ],
+      "remaining": [],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "ceec84856d07070ea3279f101fcbcd49840c5e5c"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-1994-council.json",
+          "blob": "624e050f9d04a29de901f538479f8c35c4f85bc8"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-local.js",
+          "blob": "58dd05f6162bc91c9b73a9ffdc7f9eabe8cad3ab"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "cfb75baef2472c1d3bd5cbf1250c3f533ad09397"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261208-three-county-incumbency-nantou-turnout-acceptance.json",
+          "blob": "b1cb809131ab52cb1ba18cf92ca5711746f3c355"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/1994-nantou-council-incumbency.md",
+          "blob": "30231318edb3b598ff893e8a5f86644ded85b6cb"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-nantou-council-incumbency/evidence.json",
+          "blob": "b2886e33109c7d2f44d410a9c8e941a581532d0c"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-nantou-council-incumbency/verify.py",
+          "blob": "51f485b0b02bc3574241cdc36248c6ee296c9527"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-1994-nantou-incumbency-alias-20261217.json",
+          "blob": "28d0e5907af77e7f3f002760609acdbf66a7bbad"
+        }
+      ],
+      "release": {
+        "releasePR": 1006,
+        "releaseHead": "e0e44811a8cecd3ce7f337424befee66e7dba10e",
+        "mergeSha": "3061694b8acb29ef48299add83a08fce18fb9c2d",
+        "regressionRun": 50026312057,
+        "visualRun": 50026312077,
+        "pagesRun": 50030022340,
+        "verifyLiveRun": 50030025079
+      },
+      "review": {
+        "sourceReceipt": "https://github.com/AlexWei2048/taiwan-map-painter/issues/901#issuecomment-7801743111",
+        "incumbencyFields": 17,
+        "actuallyImportedThisRelease": 2,
+        "originalFilesMatched": 9,
+        "formalBallotsRetained": true,
+        "archivePathsExact": 3,
+        "officialEditionOriginalsRequiredForUnresolvedCases": true,
+        "verifiedReleaseReport": "https://github.com/AlexWei2048/taiwan-map-painter/issues/901#issuecomment-7802780272"
+      },
+      "exclusions": [
+        "原研究17项交付均复核。先前15项不重计，本次只新增两个现任值；缺历史轮替任免总表不冒充取得，不推定其他候选人。"
+      ]
+    },
+    {
+      "number": 410,
+      "head": "8e44343fb3352de214746019e904f8a09782b7db",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一发布执行者）",
+      "reviewId": "20261217-410-1994-council-incumbency-scope-verified",
+      "reviewedAtMain": "3061694b8acb29ef48299add83a08fce18fb9c2d",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "regular:7dac622cb5c40d61d1b4e4a9",
+        "regular:4f749e2773b215f416e1ef47",
+        "regular:344ae0be503e1675795b2d42",
+        "regular:3fb514c2d4286fcd8049d75b",
+        "regular:c30fa1aa1ce665f05e2e4d37",
+        "regular:bbf4621233aa0563e779b9f3",
+        "regular:0539650b1d1acef4e70f8985",
+        "regular:acb060833e856fae22180685",
+        "regular:f3d31953fa41e004c1e00346",
+        "regular:1a7864b3bb98dc21689b7f13",
+        "regular:931d59e209d72fbe4809f426",
+        "regular:3048081e3fbd8b4dd5c8fb17"
+      ],
+      "remaining": [],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "ceec84856d07070ea3279f101fcbcd49840c5e5c"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-1994-council.json",
+          "blob": "624e050f9d04a29de901f538479f8c35c4f85bc8"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-local.js",
+          "blob": "58dd05f6162bc91c9b73a9ffdc7f9eabe8cad3ab"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "cfb75baef2472c1d3bd5cbf1250c3f533ad09397"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261208-three-county-incumbency-nantou-turnout-acceptance.json",
+          "blob": "b1cb809131ab52cb1ba18cf92ca5711746f3c355"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/1994-keelung-council-incumbency.md",
+          "blob": "cc634229e68820a904ee30130161e00d4d239ad3"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-keelung-council-incumbency/evidence.json",
+          "blob": "5c01807542ca7cb0bf8598843cba39693720be5d"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-keelung-council-incumbency/verify.py",
+          "blob": "7eb3c45a6e9b1ff1c1a2523ffa717e54c82a59ac"
+        }
+      ],
+      "release": {
+        "releasePR": 1006,
+        "releaseHead": "e0e44811a8cecd3ce7f337424befee66e7dba10e",
+        "mergeSha": "3061694b8acb29ef48299add83a08fce18fb9c2d",
+        "regressionRun": 50026312057,
+        "visualRun": 50026312077,
+        "pagesRun": 50030022340,
+        "verifyLiveRun": 50030025079
+      },
+      "review": {
+        "sourceReceipt": "https://github.com/AlexWei2048/taiwan-map-painter/issues/901#issuecomment-7802250566",
+        "incumbencyFields": 12,
+        "actuallyImportedThisRelease": 0,
+        "originalFilesMatched": 11,
+        "formalBallotsRetained": true,
+        "archivePathsExact": 3,
+        "officialEditionOriginalsRequiredForUnresolvedCases": true,
+        "verifiedReleaseReport": "https://github.com/AlexWei2048/taiwan-map-painter/issues/901#issuecomment-7802780272"
+      },
+      "exclusions": [
+        "不解决原研究保留的楊勇傳／楊永傳异文，任务 f211445b30fb0428b7237f28 独立继续；不使用2月16日会议纪要的错列作为出席证明，不补投票统计。"
+      ]
+    },
+    {
+      "number": 411,
+      "head": "f6b3d5e220e22b13e20c7587b49fbcfdb4b09de0",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一发布执行者）",
+      "reviewId": "20261217-411-1994-council-incumbency-scope-verified",
+      "reviewedAtMain": "3061694b8acb29ef48299add83a08fce18fb9c2d",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "regular:d75c0bca5ce83ee64e3f0fe7",
+        "regular:bf6a34c521abb52833f1fcf6",
+        "regular:7352d9eb38a9cd8756247971",
+        "regular:dbcf41308dfb3e27f50b7151",
+        "regular:6f512fc8929c1efa7838500c",
+        "regular:f81907b60ee2291a4b893558",
+        "regular:2978d53809b23ddadd64953e",
+        "regular:94b6ca58ad4e5126f7fbdaea",
+        "regular:27d4e4af0ca731a621e49a21",
+        "regular:c42a0f84f65276f0b61b4507",
+        "regular:3050e22e3dff5e1d5c98462d"
+      ],
+      "remaining": [],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "ceec84856d07070ea3279f101fcbcd49840c5e5c"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-1994-council.json",
+          "blob": "624e050f9d04a29de901f538479f8c35c4f85bc8"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-local.js",
+          "blob": "58dd05f6162bc91c9b73a9ffdc7f9eabe8cad3ab"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "cfb75baef2472c1d3bd5cbf1250c3f533ad09397"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261208-three-county-incumbency-nantou-turnout-acceptance.json",
+          "blob": "b1cb809131ab52cb1ba18cf92ca5711746f3c355"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/1994-tainan-city-incumbency.md",
+          "blob": "9323a9ef252821c6f19af52fd7f52ef522782608"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-tainan-city-incumbency/evidence.json",
+          "blob": "22f396d2031ac0bc5d789247e088a89a5bdd431b"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-tainan-city-incumbency/verify.py",
+          "blob": "11dc3e13cf5047532fd9e7458293d1201ebd4607"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-tainan-city-incumbency/accepted-incumbency-followup-20261209.json",
+          "blob": "30d5b58cfdba7b10446ae875b67e2cac046607d3"
+        }
+      ],
+      "release": {
+        "releasePR": 1006,
+        "releaseHead": "e0e44811a8cecd3ce7f337424befee66e7dba10e",
+        "mergeSha": "3061694b8acb29ef48299add83a08fce18fb9c2d",
+        "regressionRun": 50026312057,
+        "visualRun": 50026312077,
+        "pagesRun": 50030022340,
+        "verifyLiveRun": 50030025079
+      },
+      "review": {
+        "sourceReceipt": "https://github.com/AlexWei2048/taiwan-map-painter/issues/901#issuecomment-7802250566",
+        "incumbencyFields": 11,
+        "actuallyImportedThisRelease": 0,
+        "originalFilesMatched": 8,
+        "formalBallotsRetained": true,
+        "archivePathsExact": 3,
+        "officialEditionOriginalsRequiredForUnresolvedCases": true,
+        "verifiedReleaseReport": "https://github.com/AlexWei2048/taiwan-map-painter/issues/901#issuecomment-7802780272"
+      },
+      "exclusions": [
+        "謝艷德初始当选值保持。未找到递补公告，不推定补位或将40名宣誓者替代41名初始当选者；其推荐政党和现任未知独立保留。"
+      ]
     }
   ],
   "migrationNote": "Batch2 candidate after #982 live verification; two prior scopes refreshed, two partial indigenous station scopes added, preserve remaining tasks.; the two #982 station scopes use the exact new runtime blobs, independently reviewed as reporting-only changes and tested by stage run 49599152892. All four retain remaining work."
