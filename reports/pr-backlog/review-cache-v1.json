@@ -7402,6 +7402,265 @@
         "PR #167 是独立首次当选公告任务；林恒生／林恆生公告转录和其他异体字不由本批裁定。",
         "公报中的尚潔梅原印男、胡僑榮原印榮。旧研究CSV错字原样存档，不改正式有效值。"
       ]
+    },
+    {
+      "number": 557,
+      "head": "8fef776dcf374ad5d49819f74b46c5cb0dcdcf92",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一发布执行者）",
+      "reviewId": "20261218-verified-delivery-557",
+      "reviewedAtMain": "be027a82e13564e24e824f3537cfe2604a34b5c4",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "regular:5bdaca37a9b53c33f73a988c"
+      ],
+      "remaining": [],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "c7fa67c9f7423598513e6674102add7b40fa1e3b"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261209-kinmen1990-incumbency.md",
+          "blob": "161568bc6955d5c890ad9f0a7c0156ac02e3e8c8"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1990-kinmen-township-incumbency/evidence.json",
+          "blob": "0e896816418c82d02bc4da7a14e419cd74a29e47"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1990-kinmen-township-incumbency/verify.py",
+          "blob": "6e4b1310d9b1d4394090cea84ddc6bf6736b773a"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/research/1990-1992-kinmen-township-returns/evidence.json",
+          "blob": "2743046847a269e6d16de6fedc6ba48b4d733ab9"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-early-local-archive.js",
+          "blob": "33134baeefb2fbaf2526fc39b20f678378cfe6fc"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "a5cfc45ccf28c25b97b56279b8d66ad9025ad0a1"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261209-main-kinmen1990-incumbency-acceptance.md",
+          "blob": "5ca905b3ac363b1f385f1b9866b69af7c86a1773"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261218-604-557-closure-proof.json",
+          "blob": "664becbdecece90754662c6dd61c0d88385fc503"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261218-604-557-release-intake.md",
+          "blob": "a21167b99b1ecf4426e35e46f1c29ec217c3da01"
+        }
+      ],
+      "release": {
+        "releasePR": 1032,
+        "releaseHead": "6de4aaf7d7f71f9b2309e27d0e2b3c223192ad9e",
+        "mergeSha": "be027a82e13564e24e824f3537cfe2604a34b5c4",
+        "regressionRun": 50175061202,
+        "visualRun": 50175061375,
+        "pagesRun": 50177232243,
+        "verifyLiveRun": 50177234091
+      },
+      "review": {
+        "scopeProof": "reports/research-handoffs/20261218-604-557-closure-proof.json",
+        "netNew": 0,
+        "scope": "只结三镇投票日现任三个字段",
+        "onlineProofRun": 50177234091,
+        "originalApproval": "独立验收已实现，限本PR明确交付范围；结案工作流另验头/发布/锁支。"
+      },
+      "exclusions": [
+        "烈屿、其他候选人、未收录票表保留；金宁为独立已验收 #606，不算这三个字段。"
+      ]
+    },
+    {
+      "number": 604,
+      "head": "d6845ed90a7d33c5893bff7c108a042f772dc90d",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一发布执行者）",
+      "reviewId": "20261218-verified-delivery-604",
+      "reviewedAtMain": "be027a82e13564e24e824f3537cfe2604a34b5c4",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "rerun:township:2015-02-07:彰化县:線西鄉"
+      ],
+      "remaining": [],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "c7fa67c9f7423598513e6674102add7b40fa1e3b"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261210-2015-xianxi-re-election.md",
+          "blob": "77d7bddc4061c5d96422991b4495f115818e779c"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2015-xianxi-township-re-election/ORIGINAL-REPLAY.md",
+          "blob": "394d567cc602c882d215334d2517b6141cc49c09"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2015-xianxi-township-re-election/evidence.json",
+          "blob": "357f8007b3bead237693a31ace94aee7471d261b"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2015-xianxi-township-re-election/replay-rerun.py",
+          "blob": "5a906e4770f5a4e22526dfc77259231be762ed8b"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2015-xianxi-township-re-election/rerun-archive-candidate.json",
+          "blob": "735e51f71dadd79d07ae54dc26f78d9bd4deb12a"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2015-xianxi-township-re-election/verify.py",
+          "blob": "736ceefeaadfecec2246397ad713d10b2de9d690"
+        },
+        {
+          "kind": "production",
+          "path": "assets/historical-re-elections/2015-xianxi-township.json",
+          "blob": "1f577631ac897af58049d6a2b735ec8227ac81f4"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-2014.json",
+          "blob": "e6f1d273d46e6866decce523174726a0a6669430"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-by-elections.json",
+          "blob": "07d2cce6901a1812fb5260c30b194305724aca08"
+        },
+        {
+          "kind": "runtime",
+          "path": ".nojekyll",
+          "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+        },
+        {
+          "kind": "runtime",
+          "path": "tests/history-2015-xianxi-rerun-download.test.cjs",
+          "blob": "31fc55f69f19d08d7196d50d60b58df4c9513dce"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2015-xianxi-township-re-election/604-precincts.pdf",
+          "blob": "b47f826fdc5b3eedd41a361b9e35dc811f8bf07d"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261218-604-557-closure-proof.json",
+          "blob": "664becbdecece90754662c6dd61c0d88385fc503"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261218-604-557-release-intake.md",
+          "blob": "a21167b99b1ecf4426e35e46f1c29ec217c3da01"
+        }
+      ],
+      "release": {
+        "releasePR": 1032,
+        "releaseHead": "6de4aaf7d7f71f9b2309e27d0e2b3c223192ad9e",
+        "mergeSha": "be027a82e13564e24e824f3537cfe2604a34b5c4",
+        "regressionRun": 50175061202,
+        "visualRun": 50175061375,
+        "pagesRun": 50177232243,
+        "verifyLiveRun": 50177234091
+      },
+      "review": {
+        "scopeProof": "reports/research-handoffs/20261218-604-557-closure-proof.json",
+        "netNew": 0,
+        "scope": "只结已证实的2015线西乡长重行选举票表与独立档案",
+        "onlineProofRun": 50177234091,
+        "originalApproval": "独立验收已实现，限本PR明确交付范围；结案工作流另验头/发布/锁支。"
+      },
+      "exclusions": [
+        "不关闭候选人在任、当届精确图形或代码；不变动2014原届及同日立委补选。逐村为按官方标签派生，不重复抵扣。"
+      ]
     }
   ],
   "migrationNote": "Batch2 candidate after #982 live verification; two prior scopes refreshed, two partial indigenous station scopes added, preserve remaining tasks.; the two #982 station scopes use the exact new runtime blobs, independently reviewed as reporting-only changes and tested by stage run 49599152892. All four retain remaining work."

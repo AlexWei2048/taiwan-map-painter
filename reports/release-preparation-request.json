@@ -1,20 +1,25 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "20261218-xianxi-rerun-and-kinmen-archive",
-  "release": "release/20261218-xianxi-rerun-and-kinmen-archive",
-  "base": "d470a000b031d65d0699d8dac3cb55e564baad46",
+  "reviewRevision": "20261218-kinmen-xianxi-scoped-closure",
+  "release": "release/20261218-kinmen-xianxi-scoped-closure",
+  "base": "be027a82e13564e24e824f3537cfe2604a34b5c4",
   "acceptedCandidates": [
     {
-      "commit": "d6845ed90a7d33c5893bff7c108a042f772dc90d",
-      "scope": "#604 仅独立下载：2015-02-07线西乡长重行选举，官方12所与36候选票格、84个统计栏；8原表标注村组为派生小计，另列不重复计。"
+      "commit": "8fef776dcf374ad5d49819f74b46c5cb0dcdcf92",
+      "scope": "#557 三个已上线在任项及三档完整，提交限原PR范围结案回执，不重导。"
     },
     {
-      "commit": "8fef776dcf374ad5d49819f74b46c5cb0dcdcf92",
-      "scope": "#557 只归档3件固定研究证据；3个现任字段已线上，不重导、不直接结案。"
+      "commit": "d6845ed90a7d33c5893bff7c108a042f772dc90d",
+      "scope": "#604 重行选举已上线独立下载，六固定文件和正式页齐；只为有验证的交付范围进入结案。"
+    },
+    {
+      "commit": "72b3a5db735842fda9ac050935609de9c435300e",
+      "scope": "#871 十个现有研究文件精确归档，已上线7组28项不重导，两组同值证据维持；本次不批准结案。"
     }
   ],
   "remaining": [
-    "#604 逐人投票日在任、当届村里代码和准确边界未获证据；不改变定期与补选分母。",
-    "#557 烈屿与其他候选人或票表属于独立缺口，保持待核；结案待受控流程核验。"
+    "#831 原PR已补证，仅留待正式村里层预检；本次不改票或地图。",
+    "#871 该 release 只归档，实际结案另核。",
+    "#557 烈屿与其他未核票表；#604 当届几何、候选人现任，不填不结其独立缺口。"
   ]
 }

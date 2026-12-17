@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 1,
+  "reviewedAtMain": "be027a82e13564e24e824f3537cfe2604a34b5c4",
+  "publicBytes": [
+    {
+      "path": "sources/history-expansion/research/1990-1992-kinmen-township-returns/evidence.json",
+      "sha256": "a6a45b9fe8c280fd777ccd9f6eb9fb4102c200bb6844cd50969018a9faa754bf",
+      "blob": "2743046847a269e6d16de6fedc6ba48b4d733ab9"
+    },
+    {
+      "path": "assets/historical-re-elections/2015-xianxi-township.json",
+      "sha256": "d721ca74e76911cd365d65dfe79236ed100335017c31d2e9ff387896ed1f7418",
+      "blob": "1f577631ac897af58049d6a2b735ec8227ac81f4"
+    },
+    {
+      "path": "sources/history-expansion/research/2015-xianxi-township-re-election/604-precincts.pdf",
+      "sha256": "cfcf306f63d763e3441ee7704dc4293853f35b01f472569baadd78e1124b9541",
+      "blob": "b47f826fdc5b3eedd41a361b9e35dc811f8bf07d"
+    },
+    {
+      "path": "history-early-local-archive.js",
+      "sha256": "eff4abdc42e4fe6faaf2ebe08fc8bab3e86039603d76682cba33422f6b5a488b",
+      "blob": "33134baeefb2fbaf2526fc39b20f678378cfe6fc"
+    },
+    {
+      "path": "history-coverage.js",
+      "sha256": "43f37495ce448c0cb1e3008401fe6d8a955f4c55c9c66b8fa84cfffd61708033",
+      "blob": "a5cfc45ccf28c25b97b56279b8d66ad9025ad0a1"
+    }
+  ],
+  "adoptedRelease": {
+    "releasePR": 1032,
+    "releaseHead": "6de4aaf7d7f71f9b2309e27d0e2b3c223192ad9e",
+    "mergeSha": "be027a82e13564e24e824f3537cfe2604a34b5c4",
+    "regressionRun": 50175061202,
+    "visualRun": 50175061375,
+    "pagesRun": 50177232243,
+    "verifyLiveRun": 50177234091
+  },
+  "reviewedBy": "蛋卷（Alex授权的唯一发布执行者）",
+  "cases": [
+    {
+      "number": 557,
+      "fixedHead": "8fef776dcf374ad5d49819f74b46c5cb0dcdcf92",
+      "scope": "只结三镇投票日现任三个字段",
+      "originalAdoptionCommit": "7c9ac2f83e696376e8e1bb87671336a9e8ff366b",
+      "field": "sources/history-expansion/research/1990-1992-kinmen-township-returns/evidence.json#/incumbencyReview/rows",
+      "values": [
+        {
+          "district": "金城鎮",
+          "name": "徐文理",
+          "incumbent": false
+        },
+        {
+          "district": "金湖鎮",
+          "name": "陳永財",
+          "incumbent": false
+        },
+        {
+          "district": "金沙鎮",
+          "name": "陳佳結",
+          "incumbent": true
+        }
+      ],
+      "archives": [
+        [
+          "reports/research-handoffs/20261209-kinmen1990-incumbency.md",
+          "161568bc6955d5c890ad9f0a7c0156ac02e3e8c8"
+        ],
+        [
+          "sources/history-expansion/research/1990-kinmen-township-incumbency/evidence.json",
+          "0e896816418c82d02bc4da7a14e419cd74a29e47"
+        ],
+        [
+          "sources/history-expansion/research/1990-kinmen-township-incumbency/verify.py",
+          "6e4b1310d9b1d4394090cea84ddc6bf6736b773a"
+        ]
+      ],
+      "scopeEvidence": "历任表已按任期语义复核，旧整页 HTML 指纹与新版不同；县志只用于独立核查日期上下文，不把不可下载当绝对无记录。",
+      "exclusions": "烈屿、其他候选人、未收录票表保留；金宁为独立已验收 #606，不算这三个字段。",
+      "comment": 7694748186
+    },
+    {
+      "number": 604,
+      "fixedHead": "d6845ed90a7d33c5893bff7c108a042f772dc90d",
+      "scope": "只结已证实的2015线西乡长重行选举票表与独立档案",
+      "path": "assets/historical-re-elections/2015-xianxi-township.json",
+      "originalCandidateSha256": "6df967e018ed4b2d41c5f79eb7b6ebe0f7434a7f4eb26ab5a790f14b59c33ba4",
+      "sourceDocumentHashes": [
+        "abe86a9788f1074e92e0bf7320eca80b9e319202f5ede73b66f0acdcf8315a3b",
+        "cfcf306f63d763e3441ee7704dc4293853f35b01f472569baadd78e1124b9541",
+        "bb597e9398c5e319493c4fe5e6531c32c294a8bb512ba28c89ee362608af3b59"
+      ],
+      "verifiedOfficialStationRows": 12,
+      "originalCandidateVotes": 36,
+      "originalStats": 84,
+      "derivedVillageGroups": 8,
+      "upperScope": [
+        13405,
+        7709,
+        7588,
+        121
+      ],
+      "archives": [
+        [
+          "reports/research-handoffs/20261210-2015-xianxi-re-election.md",
+          "77d7bddc4061c5d96422991b4495f115818e779c"
+        ],
+        [
+          "sources/history-expansion/research/2015-xianxi-township-re-election/ORIGINAL-REPLAY.md",
+          "394d567cc602c882d215334d2517b6141cc49c09"
+        ],
+        [
+          "sources/history-expansion/research/2015-xianxi-township-re-election/evidence.json",
+          "357f8007b3bead237693a31ace94aee7471d261b"
+        ],
+        [
+          "sources/history-expansion/research/2015-xianxi-township-re-election/replay-rerun.py",
+          "5a906e4770f5a4e22526dfc77259231be762ed8b"
+        ],
+        [
+          "sources/history-expansion/research/2015-xianxi-township-re-election/rerun-archive-candidate.json",
+          "735e51f71dadd79d07ae54dc26f78d9bd4deb12a"
+        ],
+        [
+          "sources/history-expansion/research/2015-xianxi-township-re-election/verify.py",
+          "736ceefeaadfecec2246397ad713d10b2de9d690"
+        ]
+      ],
+      "exclusions": "不关闭候选人在任、当届精确图形或代码；不变动2014原届及同日立委补选。逐村为按官方标签派生，不重复抵扣。",
+      "comment": 7823769921
+    }
+  ],
+  "archiveOnly": [
+    {
+      "number": 871,
+      "fixedHead": "72b3a5db735842fda9ac050935609de9c435300e",
+      "existingOriginalGroups": 7,
+      "existingStatistics": 28,
+      "sameValueEvidenceGroups": 2,
+      "netNew": 0,
+      "closureApproved": false,
+      "reason": "先保存十件精确研究档；核查两项造字/不同票种的作用范围后再判定结案，不覆盖既有正值或分摊票数。",
+      "files": [
+        [
+          "sources/history-expansion/research/2026-five-county-indigenous-workbook-glyph-reconciliation/CHANGHUA-AGGREGATE-REVIEW.md",
+          "811317d7d5928e0ac2653fc2353de527c6042ea0"
+        ],
+        [
+          "sources/history-expansion/research/2026-five-county-indigenous-workbook-glyph-reconciliation/CHANGHUA-CHECKSUMS.sha256",
+          "67d44f3820a91977ce334d440b3b2699d303be5b"
+        ],
+        [
+          "sources/history-expansion/research/2026-five-county-indigenous-workbook-glyph-reconciliation/CHECKSUMS.sha256",
+          "485ae3f25a75a709780670fed49c4a880b2b1793"
+        ],
+        [
+          "sources/history-expansion/research/2026-five-county-indigenous-workbook-glyph-reconciliation/HANDOFF.md",
+          "f12dd96e03c25e3ef6e80c8e50350f94632845a2"
+        ],
+        [
+          "sources/history-expansion/research/2026-five-county-indigenous-workbook-glyph-reconciliation/changhua-aggregate-reconciliation.json",
+          "fd76c39bbb97f77281b051da0447ad98bc70d8b2"
+        ],
+        [
+          "sources/history-expansion/research/2026-five-county-indigenous-workbook-glyph-reconciliation/changhua-aggregate-sources.json",
+          "0ded80b7230a8309557faa5305cc18f7df6beb03"
+        ],
+        [
+          "sources/history-expansion/research/2026-five-county-indigenous-workbook-glyph-reconciliation/reconciliation.ndjson",
+          "63c599c0c0cf0610bcb6f43bc3ff1107041e63bb"
+        ],
+        [
+          "sources/history-expansion/research/2026-five-county-indigenous-workbook-glyph-reconciliation/sources.json",
+          "0c64b89061cfd210e0a3a384faed98a1259aee26"
+        ],
+        [
+          "sources/history-expansion/research/2026-five-county-indigenous-workbook-glyph-reconciliation/verify-changhua-aggregates.py",
+          "e4746c162709b9eb6e697ec02d331de83d592883"
+        ],
+        [
+          "sources/history-expansion/research/2026-five-county-indigenous-workbook-glyph-reconciliation/verify.py",
+          "b6f37e47300e3c8de661f527f76c9b6e873016b4"
+        ]
+      ]
+    }
+  ],
+  "netNewOnlineThisRelease": 0
+}
