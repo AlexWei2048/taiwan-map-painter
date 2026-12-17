@@ -235,6 +235,10 @@ function publish(read,save,report,tasks,recorded,summary){
  Object.assign(printed.groups,taipei.groups);
  for(const k of ['rows','statisticsFields','stationRows','controls','zero','combined','noPriorPartial'])printed[k]+=taipei[k];
  printed.taipeiFile=taipei.file;
+ const glyph=require('./council-reporting-glyph-871-audit.cjs').audit(read,printed);
+ Object.assign(printed.groups,glyph.groups);
+ for(const k of ['rows','statisticsFields','stationRows','controls','zero','combined','noPriorPartial'])printed[k]+=glyph[k];
+ printed.glyphFile=glyph.file;
 
  for(const r of regular){
   if(r.year!==2026||r.office!=='council')continue;
@@ -244,7 +248,7 @@ function publish(read,save,report,tasks,recorded,summary){
   if(r.file){
    // The extension audit proved these original printed scopes disjoint from formal mapped rows.
    // Preserve the existing formal shard's status and denominator.
-   if(!(isExtension&&r.countyCode==='10005')&&!(isMulti&&r.countyCode==='10008'))throw Error('复核原印统计与正式村里分片重叠 '+r.id);
+   if(!(isExtension&&r.countyCode==='10005')&&!(isMulti&&r.countyCode==='10008')&&!(Object.hasOwn(glyph.groups,k)&&r.countyCode==='66000'))throw Error('复核原印统计与正式村里分片重叠 '+r.id);
    for(const t of tasks.filter(t=>t.dataFile===r.file))t.supplementalReportingUnitsFile=g.file;
   }else{
    if(r.state!=='missing')throw Error('原印统计状态异常 '+r.id);
@@ -254,9 +258,9 @@ function publish(read,save,report,tasks,recorded,summary){
   }
  }
  report.councilPrintedReportingUnits=printed;
- summary.push('','## 2026十三县市少数民族议员原印统计单元','',
-  '原印统计组 '+printed.rows+'，四项统计 '+printed.statisticsFields+'；其中原无部分统计 '+printed.noPriorPartial+' 组，旧部分统计同值 '+printed.samePriorPartial+' 组，另有 '+originalPrinted.scopeResolvedRows+' 组原印与旧部分统计口径差异已裁定（双值及旧隔离档案保留）。保留44组此前冲突、高雄221组未接入，以及苗栗1组正式映射重叠；南投和宜兰既有差异继续隔离；新竹县23组、宜兰193组既有研究不重复计量。补充原印101组、404字段（92组原印零、9组保留旧部分范围）；台北另补8组原印32项、仅原表统计单元。逐所控制层不计新增选票。不分配村里，不改变票数、正式映射及当届准确边界。','',
-  '[既有原印统计验收清单](../'+printed.file+')；[扩展原印统计验收清单](../'+extension.file+')；[多选区扩展验收清单](../'+multi.file+')；[补充原印统计验收清单](../'+supplement.file+')；[台北原印统计验收清单](../'+taipei.file+')');
+ summary.push('','## 2026少数民族议员原印统计单元','',
+  '原印统计组 '+printed.rows+'，四项统计 '+printed.statisticsFields+'；其中原无部分统计 '+printed.noPriorPartial+' 组，旧部分统计同值 '+printed.samePriorPartial+' 组，另有 '+originalPrinted.scopeResolvedRows+' 组原印与旧部分统计口径差异已裁定（双值及旧隔离档案保留）。保留44组此前冲突、高雄221组未接入，以及苗栗1组正式映射重叠；南投和宜兰既有差异继续隔离；新竹县23组、宜兰193组既有研究不重复计量。补充原印101组、404字段（92组原印零、9组保留旧部分范围）；台北另补8组原印32项；造字核对后补7组原印28项，另有两组同值仅存来源，不计新增。逐所控制层不计新增选票。不分配村里，不改变票数、正式映射及当届准确边界。','',
+  '[既有原印统计验收清单](../'+printed.file+')；[扩展原印统计验收清单](../'+extension.file+')；[多选区扩展验收清单](../'+multi.file+')；[补充原印统计验收清单](../'+supplement.file+')；[台北原印统计验收清单](../'+taipei.file+')；[造字统计验收清单](../'+glyph.file+')');
  summary.push('','## 2026五市市长逐所原始票表','',
  '逐所候选票格 '+mayorIntake.voteCells+'，所别记录 '+mayorIntake.stationRows+'；既有村里和区市合计保持不变，台北0929原始异文及既有裁定双存。','',
  '[逐所验收清单](../'+mayorIntake.file+')');
