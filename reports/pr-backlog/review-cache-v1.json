@@ -7178,6 +7178,230 @@
       "exclusions": [
         "仅对1996-03-23区域代表基隆市、新竹市、新竹县三个登记公报及4名已采纳正向现任身份验收归档；3处推荐原印空白保留，不误判法律推荐。范扬恭曾任不推断当届现任；其余未证个人、历史边界、少数民族及票统计不在本研究范围。"
       ]
+    },
+    {
+      "number": 165,
+      "head": "ed2f85fd23d07810e424039c4c60a67ae85cf1c6",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一发布执行者）",
+      "reviewId": "20261218-closure-165-nomination-only",
+      "reviewedAtMain": "47aa5505c5402479362ed50165beff8a96f97165",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "regular:1991-12-21:national-assembly:list-nomination:original-batch-165"
+      ],
+      "remaining": [],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "ceec84856d07070ea3279f101fcbcd49840c5e5c"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261218-assembly91-165-166-nomination-archive.json",
+          "blob": "75beafaa68619aecf0106834eac125a514ba2f04"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/1991-assembly-original-slate-bulletin-first-batch.md",
+          "blob": "38b9b099a36fe251233b3803ecaf898154d2dae1"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-assembly-original-slate-bulletin-first-batch/nominations.csv",
+          "blob": "d14fe3aa7688703402d2655936b5338b25a4c732"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-assembly-original-slate-bulletin-first-batch/source.json",
+          "blob": "107c398551c35619df780cd27a4bad72b8a4fc37"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/national-assembly-1991-list-text-review.json",
+          "blob": "cd5813052105a855d2da5007e8afa4802a54405a"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "a5cfc45ccf28c25b97b56279b8d66ad9025ad0a1"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-assembly-national-nomination-order/evidence.json",
+          "blob": "3ac66181a6075c02ba72b69018089a0c22b85b66"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-assembly-overseas-nomination-order/evidence.json",
+          "blob": "0fe228993bf6cce70cb7b3af009d854c22024b95"
+        }
+      ],
+      "release": {
+        "releasePR": 1027,
+        "releaseHead": "ac8180543fa99be7701518c17f865c800d5bfb50",
+        "mergeSha": "47aa5505c5402479362ed50165beff8a96f97165",
+        "regressionRun": 50139208144,
+        "visualRun": 50139208163,
+        "pagesRun": 50141510562,
+        "verifyLiveRun": 50141513785
+      },
+      "review": {
+        "scopeProof": "reports/research-handoffs/20261218-assembly91-165-166-nomination-archive.json",
+        "adoptionRelease": 973,
+        "netNew": 0
+      },
+      "exclusions": [
+        "仅保存两件原研究及已发布提名范围，不倒推未列名票、首次当选情况或之后递补。",
+        "PR #167 是独立首次当选公告任务；林恒生／林恆生公告转录和其他异体字不由本批裁定。",
+        "公报中的尚潔梅原印男、胡僑榮原印榮。旧研究CSV错字原样存档，不改正式有效值。"
+      ]
+    },
+    {
+      "number": 166,
+      "head": "06f8b1fd3bba35d3087d5daff427d25c6b845399",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一发布执行者）",
+      "reviewId": "20261218-closure-166-nomination-only",
+      "reviewedAtMain": "47aa5505c5402479362ed50165beff8a96f97165",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "regular:1991-12-21:national-assembly:list-nomination:original-batch-166"
+      ],
+      "remaining": [],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "ceec84856d07070ea3279f101fcbcd49840c5e5c"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261218-assembly91-165-166-nomination-archive.json",
+          "blob": "75beafaa68619aecf0106834eac125a514ba2f04"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/1991-assembly-original-slate-bulletin-completion.md",
+          "blob": "66a6911a59d2bb232cd77c92d3710ab708e44ed3"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-assembly-original-slate-bulletin-completion/nominations.csv",
+          "blob": "b20901afb6d509a0dcb18e5d4cca8390f96c2793"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-assembly-original-slate-bulletin-completion/source.json",
+          "blob": "5ded11f49113c2eea1506c4524fd0c77a8c0a06b"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/national-assembly-1991-list-text-review.json",
+          "blob": "cd5813052105a855d2da5007e8afa4802a54405a"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "a5cfc45ccf28c25b97b56279b8d66ad9025ad0a1"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-assembly-national-nomination-order/evidence.json",
+          "blob": "3ac66181a6075c02ba72b69018089a0c22b85b66"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-assembly-overseas-nomination-order/evidence.json",
+          "blob": "0fe228993bf6cce70cb7b3af009d854c22024b95"
+        }
+      ],
+      "release": {
+        "releasePR": 1027,
+        "releaseHead": "ac8180543fa99be7701518c17f865c800d5bfb50",
+        "mergeSha": "47aa5505c5402479362ed50165beff8a96f97165",
+        "regressionRun": 50139208144,
+        "visualRun": 50139208163,
+        "pagesRun": 50141510562,
+        "verifyLiveRun": 50141513785
+      },
+      "review": {
+        "scopeProof": "reports/research-handoffs/20261218-assembly91-165-166-nomination-archive.json",
+        "adoptionRelease": 973,
+        "netNew": 0
+      },
+      "exclusions": [
+        "仅保存两件原研究及已发布提名范围，不倒推未列名票、首次当选情况或之后递补。",
+        "PR #167 是独立首次当选公告任务；林恒生／林恆生公告转录和其他异体字不由本批裁定。",
+        "公报中的尚潔梅原印男、胡僑榮原印榮。旧研究CSV错字原样存档，不改正式有效值。"
+      ]
     }
   ],
   "migrationNote": "Batch2 candidate after #982 live verification; two prior scopes refreshed, two partial indigenous station scopes added, preserve remaining tasks.; the two #982 station scopes use the exact new runtime blobs, independently reviewed as reporting-only changes and tested by stage run 49599152892. All four retain remaining work."
