@@ -9,7 +9,11 @@ import urllib.parse
 import urllib.request
 
 ROOT = "https://alexwei2048.github.io/taiwan-map-painter/"
-ALWAYS = {"index.html", "app.js", "assets/village-elections/manifest.json",
+# Explicitly list runtime data kept outside assets/. Do not include research archives.
+PUBLIC_RUNTIME_SOURCE_JSON = {
+    "sources/history-expansion/national-assembly-1996-regional-raw-reconciled.json",
+}
+ALWAYS = PUBLIC_RUNTIME_SOURCE_JSON | {"index.html", "app.js", "assets/village-elections/manifest.json",
           "assets/village-geography.json", "reports/village-completeness.json",
           "reports/data-completeness.matrix.json", "assets/history-2026-availability.json"}
 
@@ -17,6 +21,8 @@ def git(*args):
     return subprocess.check_output(["git", *args])
 
 def public(path):
+    if path in PUBLIC_RUNTIME_SOURCE_JSON:
+        return True
     p = pathlib.PurePosixPath(path)
     if len(p.parts) == 1 and p.suffix in {".html", ".js", ".css"}:
         return True
@@ -43,6 +49,7 @@ def main():
     changed = git("diff", "--name-only", "--diff-filter=ACMRT", "-z", "HEAD^1", "HEAD")
     names = ALWAYS | {p.decode("utf-8") for p in changed.split(b"\0") if p and public(p.decode("utf-8"))}
     pending = {name: hashlib.sha256(pathlib.Path(name).read_bytes()).hexdigest() for name in sorted(names)}
+    runtime_pins = {path: pending[path] for path in sorted(PUBLIC_RUNTIME_SOURCE_JSON)}
     deadline = time.monotonic() + 360
     attempt = 0
     while pending:
@@ -53,6 +60,8 @@ def main():
         pending = {name: pending[name] for name, _ in errors}
         print(f"{sha}: {len(names)-len(pending)}/{len(names)} exact public files matched", flush=True)
         if not pending:
+            for path, digest in runtime_pins.items():
+                print(f"Verified runtime source: {path} sha256={digest}", flush=True)
             return
         if time.monotonic() >= deadline:
             raise SystemExit("Published version not verified: "+repr(errors))

@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "taipei-county-1996-ballot-accounting-only-345",
-  "release": "release/20261217-taipei-county-1996-ballot-accounting",
-  "base": "c1a443171cb19f8717f1c1c6d11966c0617f1ff7",
+  "reviewRevision": "verify-1996-assembly-runtime-public-bytes",
+  "release": "release/20261217-verify-assembly-runtime-data",
+  "base": "63c7474244bde99b80b71ca4bc3cd49e8a5ef81f",
   "acceptedCandidates": [
     {
-      "commit": "a0b5e6354e5de0809aceff72165acd83a21b5981",
-      "scope": "Original Taipei County 1996-03-23 regional Assembly returns, printed pp.409–411. Add 108 optional ticket-accounting fields only across 29 town units plus 7 districts, verified under pinned material. Archive five exact source/replay files. Do not close #345."
+      "commit": "20ebdec43d031dcd951b15a821edb954955399b9",
+      "scope": "Already merged #1011: verify the existing public 1996 Assembly regional source by exact checksum. No data reimport, closure approval, or UI change."
     }
   ],
   "remaining": [
-    "County subtotal is crosscheck only; 36 source percentages archive only. Core stats and votes unchanged. No geographic updates or UI addition; wider #345 scope stays open."
+    "Repeat online verification after Pages; runtime target checksum previously omitted from standard gate. Exact history geometries and broader #345 research remain open."
   ]
 }
