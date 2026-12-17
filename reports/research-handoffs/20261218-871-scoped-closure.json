@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "number": 871,
+  "fixedResearchHead": "72b3a5db735842fda9ac050935609de9c435300e",
+  "reviewedAtMain": "bb9bbd2fff637dba370366492ae85c8073a168aa",
+  "releaseProof": {
+    "releasePR": 1000,
+    "releaseHead": "76df1e0775e1d10375bb801924253474af272fa8",
+    "mergeSha": "c266f81ce1de232f447ea2ec8880e49541274019",
+    "regressionRun": 49992615875,
+    "visualRun": 49992615932,
+    "pagesRun": 49996276950,
+    "verifyLiveRun": 49996278858
+  },
+  "archiveProof": {
+    "releasePR": 1033,
+    "releaseHead": "5e2ff32c1339c54448db884dff25107a43d3fdca",
+    "mergeSha": "bb9bbd2fff637dba370366492ae85c8073a168aa",
+    "regressionRun": 50178801823,
+    "visualRun": 50178801849,
+    "pagesRun": 50180994799,
+    "verifyLiveRun": 50180995397
+  },
+  "scope": "五县市原表造字及其数据交付：7组已发布的28个原印原值；2组与既有统计完全同值，保留出处不重复；26项已覆盖，4项仅正名，2项旧票差已证实为单所/合报的统计粒度不同。",
+  "sameValueEvidence": [
+    [
+      "左營區廍後里",
+      "council:64000:12",
+      "0635",
+      4,
+      3,
+      3,
+      0
+    ],
+    [
+      "彰化市下廍里",
+      "council:10007:09",
+      "0129–0133",
+      8,
+      5,
+      5,
+      0
+    ]
+  ],
+  "sameScopeComposite": [
+    [
+      "古夷里＋寶廍里",
+      4,
+      11,
+      6,
+      6,
+      0
+    ],
+    [
+      "東芳里＋磚磘里",
+      6,
+      27,
+      15,
+      14,
+      1
+    ]
+  ],
+  "archiveExactBlobs": [
+    [
+      "sources/history-expansion/research/2026-five-county-indigenous-workbook-glyph-reconciliation/CHANGHUA-AGGREGATE-REVIEW.md",
+      "811317d7d5928e0ac2653fc2353de527c6042ea0"
+    ],
+    [
+      "sources/history-expansion/research/2026-five-county-indigenous-workbook-glyph-reconciliation/CHANGHUA-CHECKSUMS.sha256",
+      "67d44f3820a91977ce334d440b3b2699d303be5b"
+    ],
+    [
+      "sources/history-expansion/research/2026-five-county-indigenous-workbook-glyph-reconciliation/CHECKSUMS.sha256",
+      "485ae3f25a75a709780670fed49c4a880b2b1793"
+    ],
+    [
+      "sources/history-expansion/research/2026-five-county-indigenous-workbook-glyph-reconciliation/HANDOFF.md",
+      "f12dd96e03c25e3ef6e80c8e50350f94632845a2"
+    ],
+    [
+      "sources/history-expansion/research/2026-five-county-indigenous-workbook-glyph-reconciliation/changhua-aggregate-reconciliation.json",
+      "fd76c39bbb97f77281b051da0447ad98bc70d8b2"
+    ],
+    [
+      "sources/history-expansion/research/2026-five-county-indigenous-workbook-glyph-reconciliation/changhua-aggregate-sources.json",
+      "0ded80b7230a8309557faa5305cc18f7df6beb03"
+    ],
+    [
+      "sources/history-expansion/research/2026-five-county-indigenous-workbook-glyph-reconciliation/reconciliation.ndjson",
+      "63c599c0c0cf0610bcb6f43bc3ff1107041e63bb"
+    ],
+    [
+      "sources/history-expansion/research/2026-five-county-indigenous-workbook-glyph-reconciliation/sources.json",
+      "0c64b89061cfd210e0a3a384faed98a1259aee26"
+    ],
+    [
+      "sources/history-expansion/research/2026-five-county-indigenous-workbook-glyph-reconciliation/verify-changhua-aggregates.py",
+      "e4746c162709b9eb6e697ec02d331de83d592883"
+    ],
+    [
+      "sources/history-expansion/research/2026-five-county-indigenous-workbook-glyph-reconciliation/verify.py",
+      "b6f37e47300e3c8de661f527f76c9b6e873016b4"
+    ]
+  ],
+  "liveOriginalReportingShards": [
+    "assets/village-precincts/2026-council-reporting-66000-plains.json",
+    "assets/village-precincts/2026-council-reporting-66000-mountain.json",
+    "assets/village-precincts/2026-council-reporting-67000-plains-expanded.json",
+    "assets/village-precincts/2026-council-reporting-67000-mountain-expanded.json",
+    "assets/village-precincts/2026-council-reporting-64000-mountain-expanded.json",
+    "assets/village-precincts/2026-council-reporting-10007-mountain-expanded.json"
+  ],
+  "liveSameValueReceipt": "sources/villages/2026-council-reporting-871-replay.json",
+  "oldCoverageOnly": 26,
+  "oldNormalizationOnly": 4,
+  "originalGroupsPublished": 7,
+  "originalStatisticsPublished": 28,
+  "newValuesThisRelease": 0,
+  "exclusions": [
+    "不关闭独立地图边界、未获原件的他处映射和跨里拆分。",
+    "两个同值组仍保留既有四项；两个合报差不重复累加，也不拆给成员。"
+  ],
+  "remainingWithinThisResearchDelivery": []
+}

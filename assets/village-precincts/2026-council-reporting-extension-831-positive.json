@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-28",
+  "office": "council",
+  "grain": "original_printed_reporting_unit_not_legal_village_mapping",
+  "baselineMain": "bb9bbd2fff637dba370366492ae85c8073a168aa",
+  "researchPR": 831,
+  "researchHead": "623c81cd5fd51c0763c0d7873d0c0e97203c5fce",
+  "candidate": {
+    "file": "sources/history-expansion/research/2026-taipei-indigenous-official-report-unit-statistics/positive-original-reporting-candidate.json",
+    "sha256": "47797ec00fb8c84fd937202509bff3b123e3691aaa168a245aa710aaa6b5f6e9"
+  },
+  "scope": {
+    "file": "sources/history-expansion/research/2026-taipei-indigenous-official-report-unit-statistics/verified-scope-addendum.json",
+    "sha256": "6b3da5abe8f7bd82d211ad049a3cf62c241e38bc7618fecc69a4d040dd2320ed"
+  },
+  "files": [
+    {
+      "countyCode": "63000",
+      "ballot": "plains",
+      "file": "assets/village-precincts/2026-council-reporting-63000-plains-positive-expanded.json",
+      "sha256": "b908e85390e121c1854246f071e0c3f787bc07b3e37c38a7b48f41549c26f339",
+      "baseFile": "assets/village-precincts/2026-council-reporting-63000-plains.json",
+      "baseSha256": "95f8a62f3d5dcad7ffd0b62800b9ae7da61dbfa180b9e5dc4a31f9be245203e1",
+      "controlFile": "assets/village-precincts/2026-council-plains.json",
+      "controlSha256": "6c06de84723b2dfdbe0f5cf96d6bb34008d7877783da71102759ce5091961617",
+      "oldRows": 4,
+      "counts": {
+        "rows": 9,
+        "statisticsFields": 36,
+        "stationRows": 12,
+        "controls": 18,
+        "zero": 0,
+        "combined": 8,
+        "noPriorPartial": 9
+      }
+    },
+    {
+      "countyCode": "63000",
+      "ballot": "mountain",
+      "file": "assets/village-precincts/2026-council-reporting-63000-mountain-positive-expanded.json",
+      "sha256": "40c8ad2ed2e97fa8148ef6eff8bfcf3291651c42350e08ad1cd87a29b1f66dea",
+      "baseFile": "assets/village-precincts/2026-council-reporting-63000-mountain.json",
+      "baseSha256": "2ea13d49be57494105772173119751dc00979cbbc7a9e61f9ac38cae04bef23e",
+      "controlFile": "assets/village-precincts/2026-council-mountain.json",
+      "controlSha256": "5ab47a149f6decce821b3f51e5b78c321ade79006cb49add9f72550bb80143a7",
+      "oldRows": 4,
+      "counts": {
+        "rows": 12,
+        "statisticsFields": 48,
+        "stationRows": 15,
+        "controls": 36,
+        "zero": 0,
+        "combined": 11,
+        "noPriorPartial": 12
+      }
+    }
+  ],
+  "totals": {
+    "rows": 21,
+    "statisticsFields": 84,
+    "stationRows": 27,
+    "controls": 54,
+    "zero": 0,
+    "combined": 19,
+    "noPriorPartial": 21
+  },
+  "newVotes": 0,
+  "newVillageMappings": 0,
+  "newBoundaries": 0,
+  "existingValidVotes": 145
+}
