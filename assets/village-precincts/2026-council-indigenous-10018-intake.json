@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-28",
+  "office": "council",
+  "baselineMain": "6efe440679cff9a0f416ae70e2c01da4e2355ba7",
+  "scope": "station archive only, no village assignment",
+  "sourceHeads": {
+    "761": "797e496f28c0ea7091e2712840775d86d4a92f92",
+    "826": "bebabcaafeefd4b86f9ee2035fa03e76c598e9b7"
+  },
+  "sourceWorkbook": {
+    "sha256": "b1d18bbd341657c4cae2a9a7109355b1aa04f8b6b0a1b154f37f6522da0ae248",
+    "gzipSha256": "348462cc47dc19e839c22108081e9848b497fbdd50eed9ef7ff5769b910ce0c1",
+    "locator": [
+      "第6選舉區",
+      "第7選舉區"
+    ],
+    "pr": 826,
+    "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-explicit-zero-reporting-units/cec-hsinchu-city-table-3-2.xls.gz"
+  },
+  "sourceResearch": {
+    "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-council-villages/station-returns.json.gz",
+    "gzipSha256": "b83679b137f7868b7b9fdea4ab772d4f9a4c389cf410f22a6d093668defc6771",
+    "pr": 761,
+    "replay": [
+      "https://github.com/AlexWei2048/taiwan-map-painter/pull/761#issuecomment-7794517593",
+      "https://github.com/AlexWei2048/taiwan-map-painter/pull/761#issuecomment-7794561584"
+    ]
+  },
+  "primary": {
+    "cec": "record",
+    "nccu": "unchecked",
+    "taiwanvotes": "unchecked"
+  },
+  "groups": {
+    "10018:plains": {
+      "file": "assets/village-precincts/2026-council-plains-10018.json",
+      "sha256": "677f37da2ff55868e72c36256f34d32580a9fd99c48ef81409dfb1d6a34f6673",
+      "stationRows": 359,
+      "voteCells": 718,
+      "statisticsFields": 1436,
+      "contests": [
+        "council:10018:06"
+      ],
+      "coverage": "all_contests_in_county_ballot"
+    },
+    "10018:mountain": {
+      "file": "assets/village-precincts/2026-council-mountain-10018.json",
+      "sha256": "7b790bb491a37f311194859b2d7d086ef4481ee53dc2eada73af707d2b09fbc7",
+      "stationRows": 359,
+      "voteCells": 1795,
+      "statisticsFields": 1436,
+      "contests": [
+        "council:10018:07"
+      ],
+      "coverage": "all_contests_in_county_ballot"
+    }
+  },
+  "stationRows": 718,
+  "voteCells": 2513,
+  "statisticsFields": 2872,
+  "districts": 2,
+  "compositeRows": 8,
+  "newVillageVoteCells": 0,
+  "newVillageMappings": 0,
+  "newExactBoundaries": 0
+}

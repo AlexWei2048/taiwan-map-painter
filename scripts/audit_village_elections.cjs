@@ -2,6 +2,8 @@
 const fs=require('node:fs'),path=require('node:path'),C=require('../history-village-core.js');
 const root=path.resolve(__dirname,'..'),read=p=>JSON.parse(fs.readFileSync(path.join(root,p),'utf8')),save=(p,x,compact=false)=>fs.writeFileSync(path.join(root,p),JSON.stringify(x,null,compact?0:2)+'\n');
 const {attachPrecincts}=require('./village-precinct-audit.cjs');
+const hsinchuCityStationAudit=require('./hsinchu-city-indigenous-station-intake.cjs');
+hsinchuCityStationAudit.audit();
 const intake=read('reports/village-precinct-intake.json');
 const V=require('./village-evaluation.cjs'),recorded=[];
 const reviews=read('sources/villages/accepted-scope-reviews.json').scopes;
