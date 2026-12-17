@@ -1,0 +1,955 @@
+{
+  "schemaVersion": 2,
+  "batchId": "pr345-original-taipei-display-names",
+  "baseSha": "ac439afbc57e48e61079cd35eed1ddc3e48176a9",
+  "owner": "eggroll",
+  "tasks": [
+    {
+      "queue": "regular",
+      "taskId": "3cdadd7af4f1b3b900d78cca",
+      "scope": "1996-03-23 原台北县3个分乡标签的当届历史显示名；原始文本和分乡票不改",
+      "state": "researching"
+    },
+    {
+      "queue": "regular",
+      "taskId": "3e07c72dcc96322d399ed8b3",
+      "scope": "1996-03-23原台北县7区域选区29分乡统计单元的三项票券附属值；不重报核心",
+      "state": "ready"
+    }
+  ],
+  "files": [
+    {
+      "path": "original-taipei-county.pdf",
+      "role": "raw",
+      "sha256": "d052de5c500a779a08f4b2d7b4a25ef6c57511049eb48f26054821223e01f7bd"
+    },
+    {
+      "path": "regional-rows.tsv",
+      "role": "structured",
+      "sha256": "848a1f02591617d7b286a26fd879193343a4bc37268f94307d828b60fac4f56f"
+    },
+    {
+      "path": "source.json",
+      "role": "evidence",
+      "sha256": "0853f913aebcf456e36fc83073bfb7c3db7ca922b71bfe625a82bb6ea98ef1c9"
+    },
+    {
+      "path": "historical-label-candidate.json",
+      "role": "candidate",
+      "sha256": "ca87bc89ba77b4aae965c302b8c704ecb5fcd680e7536a13e5f85141b41a7af3"
+    },
+    {
+      "path": "label-candidate-reconciliation.json",
+      "role": "reconciliation",
+      "sha256": "de09db270dcb98d6fbe8aa1f8ef27e5e8fba1ea1a9185d40b7331cc589864c74"
+    },
+    {
+      "path": "verify.py",
+      "role": "replay",
+      "sha256": "c2fad63d3db57a5406198172fa1719a0fbd4e6d0839547640536e50eb0769ce6"
+    },
+    {
+      "path": "replay-label-candidate.py",
+      "role": "replay",
+      "sha256": "846e80735f37a3a9ee85412e93e10d1efebaf766777ce5549913d1ccc049cbc2"
+    },
+    {
+      "path": "label-candidate-remaining.md",
+      "role": "remaining",
+      "sha256": "74c2e3ad17bcab689745272f30281a4ebfdf04863ba0f175ec39583cc5b02d8b"
+    },
+    {
+      "path": "accounting-intake.json",
+      "role": "candidate",
+      "sha256": "184b7b603686bc5a4aa842a23e63662b3bb91cbd4bed93cc5c3d7f57c7ecff42"
+    },
+    {
+      "path": "replay-ballot-accounting.py",
+      "role": "replay",
+      "sha256": "e2ba7c0a54c5610dbf723b129980b51fa44f3c3419dbe76c591ba021da02f8b7"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "tp-results",
+      "url": "https://web.cec.gov.tw/api/file/98b14b7c-1f22-4ec3-992f-bcf3e80d9f89.pdf",
+      "locator": "原台北县选委会开票原表物理第1及3页（印409、411），乡镇名称栏",
+      "rawPath": "original-taipei-county.pdf",
+      "primary": {
+        "nccu": "unchecked",
+        "taiwanvotes": "unchecked",
+        "cec": "record"
+      }
+    },
+    {
+      "id": "tp-vote-accounting",
+      "url": "https://web.cec.gov.tw/api/file/98b14b7c-1f22-4ec3-992f-bcf3e80d9f89.pdf",
+      "locator": "原开票统计物理1–3页、印409–411，已领未投/发出/剩余票三原印栏：七区各列与乡镇，不取同PDF的少数民族页",
+      "rawPath": "original-taipei-county.pdf",
+      "primary": {
+        "nccu": "unchecked",
+        "taiwanvotes": "unchecked",
+        "cec": "record"
+      }
+    }
+  ],
+  "checks": [
+    {
+      "id": "1:土城市:turnout",
+      "kind": "turnout",
+      "electorate": 113251,
+      "cast": 86350,
+      "valid": 83688,
+      "invalid": 2662
+    },
+    {
+      "id": "1:土城市:votes",
+      "kind": "sum",
+      "parts": [
+        1973,
+        1709,
+        13775,
+        18484,
+        434,
+        15988,
+        23239,
+        1790,
+        6296
+      ],
+      "total": 83688
+    },
+    {
+      "id": "1:樹林鎮:turnout",
+      "kind": "turnout",
+      "electorate": 80359,
+      "cast": 62907,
+      "valid": 61217,
+      "invalid": 1690
+    },
+    {
+      "id": "1:樹林鎮:votes",
+      "kind": "sum",
+      "parts": [
+        1141,
+        12576,
+        6289,
+        1075,
+        380,
+        11549,
+        698,
+        26367,
+        1142
+      ],
+      "total": 61217
+    },
+    {
+      "id": "1:鶯歌鎮:turnout",
+      "kind": "turnout",
+      "electorate": 43184,
+      "cast": 34208,
+      "valid": 33155,
+      "invalid": 1053
+    },
+    {
+      "id": "1:鶯歌鎮:votes",
+      "kind": "sum",
+      "parts": [
+        16027,
+        1894,
+        3281,
+        1374,
+        409,
+        6215,
+        1280,
+        807,
+        1868
+      ],
+      "total": 33155
+    },
+    {
+      "id": "1:三峽鎮:turnout",
+      "kind": "turnout",
+      "electorate": 44836,
+      "cast": 34346,
+      "valid": 33334,
+      "invalid": 1012
+    },
+    {
+      "id": "1:三峽鎮:votes",
+      "kind": "sum",
+      "parts": [
+        4366,
+        2194,
+        3408,
+        1942,
+        8688,
+        6232,
+        1429,
+        2577,
+        2498
+      ],
+      "total": 33334
+    },
+    {
+      "id": "1:合計:turnout",
+      "kind": "turnout",
+      "electorate": 281630,
+      "cast": 217811,
+      "valid": 211394,
+      "invalid": 6417
+    },
+    {
+      "id": "1:合計:votes",
+      "kind": "sum",
+      "parts": [
+        23507,
+        18373,
+        26753,
+        22875,
+        9911,
+        39984,
+        26646,
+        31541,
+        11804
+      ],
+      "total": 211394
+    },
+    {
+      "id": "2:板橋市:turnout",
+      "kind": "turnout",
+      "electorate": 334033,
+      "cast": 256663,
+      "valid": 247908,
+      "invalid": 8755
+    },
+    {
+      "id": "2:板橋市:votes",
+      "kind": "sum",
+      "parts": [
+        33454,
+        44499,
+        24243,
+        53516,
+        9735,
+        31093,
+        2759,
+        27099,
+        21510
+      ],
+      "total": 247908
+    },
+    {
+      "id": "2:合計:turnout",
+      "kind": "turnout",
+      "electorate": 334033,
+      "cast": 256663,
+      "valid": 247908,
+      "invalid": 8755
+    },
+    {
+      "id": "2:合計:votes",
+      "kind": "sum",
+      "parts": [
+        33454,
+        44499,
+        24243,
+        53516,
+        9735,
+        31093,
+        2759,
+        27099,
+        21510
+      ],
+      "total": 247908
+    },
+    {
+      "id": "3:三重市:turnout",
+      "kind": "turnout",
+      "electorate": 244603,
+      "cast": 189801,
+      "valid": 182974,
+      "invalid": 6827
+    },
+    {
+      "id": "3:三重市:votes",
+      "kind": "sum",
+      "parts": [
+        19550,
+        1436,
+        10512,
+        16745,
+        29358,
+        32356,
+        21919,
+        37373,
+        13725
+      ],
+      "total": 182974
+    },
+    {
+      "id": "3:蘆洲鄉:turnout",
+      "kind": "turnout",
+      "electorate": 82555,
+      "cast": 63950,
+      "valid": 61727,
+      "invalid": 2223
+    },
+    {
+      "id": "3:蘆洲鄉:votes",
+      "kind": "sum",
+      "parts": [
+        5817,
+        1292,
+        2775,
+        5699,
+        8300,
+        10930,
+        2883,
+        5625,
+        18406
+      ],
+      "total": 61727
+    },
+    {
+      "id": "3:八里鄉:turnout",
+      "kind": "turnout",
+      "electorate": 14370,
+      "cast": 11282,
+      "valid": 10868,
+      "invalid": 414
+    },
+    {
+      "id": "3:八里鄉:votes",
+      "kind": "sum",
+      "parts": [
+        1087,
+        160,
+        407,
+        993,
+        1044,
+        1299,
+        661,
+        2467,
+        2750
+      ],
+      "total": 10868
+    },
+    {
+      "id": "3:合計:turnout",
+      "kind": "turnout",
+      "electorate": 341528,
+      "cast": 265033,
+      "valid": 255569,
+      "invalid": 9464
+    },
+    {
+      "id": "3:合計:votes",
+      "kind": "sum",
+      "parts": [
+        26454,
+        2888,
+        13694,
+        23437,
+        38702,
+        44585,
+        25463,
+        45465,
+        34881
+      ],
+      "total": 255569
+    },
+    {
+      "id": "4:新莊市:turnout",
+      "kind": "turnout",
+      "electorate": 200236,
+      "cast": 153087,
+      "valid": 147186,
+      "invalid": 5901
+    },
+    {
+      "id": "4:新莊市:votes",
+      "kind": "sum",
+      "parts": [
+        6708,
+        2975,
+        18255,
+        14593,
+        20786,
+        23546,
+        6336,
+        20059,
+        18585,
+        15343
+      ],
+      "total": 147186
+    },
+    {
+      "id": "4:五股鄉:turnout",
+      "kind": "turnout",
+      "electorate": 35196,
+      "cast": 27385,
+      "valid": 26672,
+      "invalid": 713
+    },
+    {
+      "id": "4:五股鄉:votes",
+      "kind": "sum",
+      "parts": [
+        13968,
+        413,
+        4254,
+        2319,
+        2408,
+        585,
+        252,
+        1551,
+        469,
+        453
+      ],
+      "total": 26672
+    },
+    {
+      "id": "4:泰山鄉:turnout",
+      "kind": "turnout",
+      "electorate": 35857,
+      "cast": 28487,
+      "valid": 27549,
+      "invalid": 938
+    },
+    {
+      "id": "4:泰山鄉:votes",
+      "kind": "sum",
+      "parts": [
+        5089,
+        377,
+        4054,
+        7745,
+        2350,
+        3074,
+        454,
+        1692,
+        1539,
+        1175
+      ],
+      "total": 27549
+    },
+    {
+      "id": "4:林口鄉:turnout",
+      "kind": "turnout",
+      "electorate": 25699,
+      "cast": 19763,
+      "valid": 18975,
+      "invalid": 788
+    },
+    {
+      "id": "4:林口鄉:votes",
+      "kind": "sum",
+      "parts": [
+        3966,
+        431,
+        2705,
+        2651,
+        2008,
+        3292,
+        350,
+        1625,
+        853,
+        1094
+      ],
+      "total": 18975
+    },
+    {
+      "id": "4:合計:turnout",
+      "kind": "turnout",
+      "electorate": 296988,
+      "cast": 228722,
+      "valid": 220382,
+      "invalid": 8340
+    },
+    {
+      "id": "4:合計:votes",
+      "kind": "sum",
+      "parts": [
+        29731,
+        4196,
+        29268,
+        27308,
+        27552,
+        30497,
+        7392,
+        24927,
+        21446,
+        18065
+      ],
+      "total": 220382
+    },
+    {
+      "id": "5:中和市:turnout",
+      "kind": "turnout",
+      "electorate": 258114,
+      "cast": 198203,
+      "valid": 191374,
+      "invalid": 6829
+    },
+    {
+      "id": "5:中和市:votes",
+      "kind": "sum",
+      "parts": [
+        24600,
+        27259,
+        14229,
+        23526,
+        1813,
+        29810,
+        32012,
+        15708,
+        6342,
+        16075
+      ],
+      "total": 191374
+    },
+    {
+      "id": "5:永和市:turnout",
+      "kind": "turnout",
+      "electorate": 156979,
+      "cast": 121459,
+      "valid": 117697,
+      "invalid": 3762
+    },
+    {
+      "id": "5:永和市:votes",
+      "kind": "sum",
+      "parts": [
+        7977,
+        15207,
+        13471,
+        16759,
+        797,
+        16021,
+        24349,
+        6859,
+        6472,
+        9785
+      ],
+      "total": 117697
+    },
+    {
+      "id": "5:合計:turnout",
+      "kind": "turnout",
+      "electorate": 415093,
+      "cast": 319662,
+      "valid": 309071,
+      "invalid": 10591
+    },
+    {
+      "id": "5:合計:votes",
+      "kind": "sum",
+      "parts": [
+        32577,
+        42466,
+        27700,
+        40285,
+        2610,
+        45831,
+        56361,
+        22567,
+        12814,
+        25860
+      ],
+      "total": 309071
+    },
+    {
+      "id": "6:新店市:turnout",
+      "kind": "turnout",
+      "electorate": 172907,
+      "cast": 129946,
+      "valid": 125958,
+      "invalid": 3988
+    },
+    {
+      "id": "6:新店市:votes",
+      "kind": "sum",
+      "parts": [
+        25422,
+        3028,
+        48130,
+        34900,
+        14478
+      ],
+      "total": 125958
+    },
+    {
+      "id": "6:深坑鄉:turnout",
+      "kind": "turnout",
+      "electorate": 11764,
+      "cast": 9122,
+      "valid": 8739,
+      "invalid": 383
+    },
+    {
+      "id": "6:深坑鄉:votes",
+      "kind": "sum",
+      "parts": [
+        2182,
+        335,
+        2012,
+        3568,
+        642
+      ],
+      "total": 8739
+    },
+    {
+      "id": "6:石碇鄉:turnout",
+      "kind": "turnout",
+      "electorate": 5966,
+      "cast": 4452,
+      "valid": 4305,
+      "invalid": 147
+    },
+    {
+      "id": "6:石碇鄉:votes",
+      "kind": "sum",
+      "parts": [
+        1333,
+        149,
+        411,
+        2173,
+        239
+      ],
+      "total": 4305
+    },
+    {
+      "id": "6:坪林鄉:turnout",
+      "kind": "turnout",
+      "electorate": 4623,
+      "cast": 3185,
+      "valid": 3026,
+      "invalid": 159
+    },
+    {
+      "id": "6:坪林鄉:votes",
+      "kind": "sum",
+      "parts": [
+        988,
+        114,
+        168,
+        1286,
+        470
+      ],
+      "total": 3026
+    },
+    {
+      "id": "6:烏來鄉:turnout",
+      "kind": "turnout",
+      "electorate": 1399,
+      "cast": 1054,
+      "valid": 1020,
+      "invalid": 34
+    },
+    {
+      "id": "6:烏來鄉:votes",
+      "kind": "sum",
+      "parts": [
+        273,
+        29,
+        142,
+        445,
+        131
+      ],
+      "total": 1020
+    },
+    {
+      "id": "6:合計:turnout",
+      "kind": "turnout",
+      "electorate": 196659,
+      "cast": 147759,
+      "valid": 143048,
+      "invalid": 4711
+    },
+    {
+      "id": "6:合計:votes",
+      "kind": "sum",
+      "parts": [
+        30198,
+        3655,
+        50863,
+        42372,
+        15960
+      ],
+      "total": 143048
+    },
+    {
+      "id": "7:淡水鎮:turnout",
+      "kind": "turnout",
+      "electorate": 63957,
+      "cast": 50914,
+      "valid": 48091,
+      "invalid": 2823
+    },
+    {
+      "id": "7:淡水鎮:votes",
+      "kind": "sum",
+      "parts": [
+        4808,
+        1535,
+        7024,
+        894,
+        19500,
+        2366,
+        11964
+      ],
+      "total": 48091
+    },
+    {
+      "id": "7:汐止鎮:turnout",
+      "kind": "turnout",
+      "electorate": 79636,
+      "cast": 61298,
+      "valid": 59062,
+      "invalid": 2236
+    },
+    {
+      "id": "7:汐止鎮:votes",
+      "kind": "sum",
+      "parts": [
+        22870,
+        7342,
+        11725,
+        1236,
+        2807,
+        1429,
+        11653
+      ],
+      "total": 59062
+    },
+    {
+      "id": "7:瑞芳鎮:turnout",
+      "kind": "turnout",
+      "electorate": 36275,
+      "cast": 26855,
+      "valid": 25970,
+      "invalid": 885
+    },
+    {
+      "id": "7:瑞芳鎮:votes",
+      "kind": "sum",
+      "parts": [
+        3667,
+        612,
+        2196,
+        330,
+        4006,
+        10042,
+        5117
+      ],
+      "total": 25970
+    },
+    {
+      "id": "7:三芝鄉:turnout",
+      "kind": "turnout",
+      "electorate": 12946,
+      "cast": 11094,
+      "valid": 10405,
+      "invalid": 689
+    },
+    {
+      "id": "7:三芝鄉:votes",
+      "kind": "sum",
+      "parts": [
+        1705,
+        746,
+        535,
+        131,
+        4772,
+        901,
+        1615
+      ],
+      "total": 10405
+    },
+    {
+      "id": "7:石門鄉:turnout",
+      "kind": "turnout",
+      "electorate": 7053,
+      "cast": 5734,
+      "valid": 5524,
+      "invalid": 210
+    },
+    {
+      "id": "7:石門鄉:votes",
+      "kind": "sum",
+      "parts": [
+        770,
+        576,
+        304,
+        72,
+        2054,
+        685,
+        1063
+      ],
+      "total": 5524
+    },
+    {
+      "id": "7:平溪鄉:turnout",
+      "kind": "turnout",
+      "electorate": 5100,
+      "cast": 3593,
+      "valid": 3468,
+      "invalid": 125
+    },
+    {
+      "id": "7:平溪鄉:votes",
+      "kind": "sum",
+      "parts": [
+        759,
+        116,
+        257,
+        57,
+        639,
+        990,
+        650
+      ],
+      "total": 3468
+    },
+    {
+      "id": "7:雙溪鄉:turnout",
+      "kind": "turnout",
+      "electorate": 8347,
+      "cast": 6022,
+      "valid": 5908,
+      "invalid": 114
+    },
+    {
+      "id": "7:雙溪鄉:votes",
+      "kind": "sum",
+      "parts": [
+        592,
+        63,
+        241,
+        61,
+        1191,
+        2973,
+        787
+      ],
+      "total": 5908
+    },
+    {
+      "id": "7:貢寮鄉:turnout",
+      "kind": "turnout",
+      "electorate": 10348,
+      "cast": 7055,
+      "valid": 6826,
+      "invalid": 229
+    },
+    {
+      "id": "7:貢寮鄉:votes",
+      "kind": "sum",
+      "parts": [
+        678,
+        145,
+        506,
+        93,
+        1047,
+        2151,
+        2206
+      ],
+      "total": 6826
+    },
+    {
+      "id": "7:金山鄉:turnout",
+      "kind": "turnout",
+      "electorate": 13439,
+      "cast": 10311,
+      "valid": 9952,
+      "invalid": 359
+    },
+    {
+      "id": "7:金山鄉:votes",
+      "kind": "sum",
+      "parts": [
+        2139,
+        1253,
+        631,
+        99,
+        1252,
+        1045,
+        3533
+      ],
+      "total": 9952
+    },
+    {
+      "id": "7:萬里鄉:turnout",
+      "kind": "turnout",
+      "electorate": 13595,
+      "cast": 10183,
+      "valid": 9822,
+      "invalid": 361
+    },
+    {
+      "id": "7:萬里鄉:votes",
+      "kind": "sum",
+      "parts": [
+        1338,
+        550,
+        911,
+        104,
+        1797,
+        2896,
+        2226
+      ],
+      "total": 9822
+    },
+    {
+      "id": "7:合計:turnout",
+      "kind": "turnout",
+      "electorate": 250696,
+      "cast": 193059,
+      "valid": 185028,
+      "invalid": 8031
+    },
+    {
+      "id": "7:合計:votes",
+      "kind": "sum",
+      "parts": [
+        39326,
+        12938,
+        24330,
+        3077,
+        39065,
+        25478,
+        40814
+      ],
+      "total": 185028
+    },
+    {
+      "id": "county-optional-accounting-control",
+      "kind": "sum",
+      "parts": [
+        1628709,
+        19,
+        487899
+      ],
+      "total": 2116627
+    }
+  ],
+  "candidates": [],
+  "remaining": [
+    "保留源值；交主Chat采用显示映射，通用标量工具不适用",
+    "不认定法定边界，亦不覆盖既有候选与票表",
+    "附属统计108格不可替换核心四项；36项原印率只作证据，县合计是回加控制、不当独立新原印。",
+    "账项不改旧三名称候选状态，发布时不要把两个交付物捆绑验收。"
+  ],
+  "status": "ready",
+  "specializedCandidates": [
+    {
+      "path": "historical-label-candidate.json",
+      "previousBase": "91fa2cd7102d66abe245eeebdd306761d2ed6e15",
+      "role": "researching_display_mapping",
+      "manualReviewRequired": true
+    },
+    {
+      "path": "accounting-intake.json",
+      "role": "ready_for_optional_field_intake_review",
+      "manualReviewRequired": true
+    }
+  ]
+}

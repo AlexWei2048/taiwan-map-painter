@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "scope": "display-only, manual integration",
+  "taskKey": "regular:2d0046c4b389e798742dfd40",
+  "date": "1996-03-23",
+  "office": "national-assembly",
+  "ballot": "regional",
+  "districtCode": "03|006|04",
+  "sourceCode": "03|006|04|020|0000",
+  "rawFile": "sources/history-expansion/national-assembly-1996-regional-raw-reconciled.json",
+  "adapterFile": "history-assembly-1996.js",
+  "target": "aliases[sourceCode] and sourceAliases[sourceCode] for this historical election only",
+  "expectedRawAndDisplay": "太平市",
+  "proposedElectionDayDisplay": "太平鄉",
+  "cityStatusEffective": "1996-08-01",
+  "historicalEvidence": {
+    "evidenceId": "moi-history",
+    "url": "https://ws.moi.gov.tw/Download.ashx?icon=.pdf&n=MjAxMDExMTIxODk1OTk4MDkwMeOAjOiHuuS4ree4o%2B%2B8iOW4gu%2B8ieWQiOS9teaUueWItuioiOeVq%2BOAjeaguOWumuacrC5wZGY%3D&u=LzAwMS9VcGxvYWQvT2xkRmlsZS9zaXRlX25vZGVfZmlsZS80NDMwLzIwMTAxMTEyMTg5NTk5ODA5MDHjgIzoh7rkuK3nuKPvvIjluILvvInlkIjkvbXmlLnliLboqIjnlavjgI3moLjlrprmnKwucGRm",
+    "pdfPhysicalPage": 5,
+    "pdfPrintedPage": 5,
+    "originalSha256": "d139dbe4581cbf7936de33fcb19d3da112926be17250227bae06589b7e197630",
+    "originalBytes": 2955651,
+    "localPageExtract": "moi-page-5.pdf",
+    "pageExtractSha256": "1ae42bb9f27b3de64b42db6bb5ab0e40926145f545614cc9d8d1b1bbaabdfee8",
+    "pageExtractMethod": "pdfseparate -f 5 -l 5 <full-original.pdf> moi-page-%d.pdf"
+  },
+  "unchangedStatistics": {
+    "registered_voters": 92262,
+    "ballots_cast": 70786,
+    "valid_votes": 68017,
+    "invalid_votes": 2769
+  },
+  "unchangedCandidateVotes": [
+    {
+      "number": 1,
+      "votes": 8702
+    },
+    {
+      "number": 2,
+      "votes": 2349
+    },
+    {
+      "number": 3,
+      "votes": 13967
+    },
+    {
+      "number": 4,
+      "votes": 13878
+    },
+    {
+      "number": 5,
+      "votes": 13706
+    },
+    {
+      "number": 6,
+      "votes": 14889
+    },
+    {
+      "number": 7,
+      "votes": 526
+    }
+  ],
+  "rawMirrorValue": "太平市",
+  "nccuTownValueFromPriorResearch": "太平市",
+  "nccuTownReplayedInThisBatch": false,
+  "noGeometryChange": true
+}

@@ -1,0 +1,339 @@
+{
+  "schemaVersion": 1,
+  "baselineMain": "f0c216b5953472af8b73ff3cda24aeac168a5ef0",
+  "status": "scoped verification; no production changes",
+  "netNew": 0,
+  "research": {
+    "286": {
+      "head": "14544c78b6029f5923baf875cb969fe1ce8afe51",
+      "taskKeys": [
+        "regular:01b0c387dc180c945eeec422",
+        "regular:2d0046c4b389e798742dfd40",
+        "regular:2f5da3ccb72587900c3e4676",
+        "regular:a6ea9ed58bd99a3beb6ae969",
+        "regular:f007677143b0f5f4955e99ab",
+        "regular:04968a63fac6f09f63e8cb67"
+      ],
+      "verifiedRoster": 40,
+      "partyBlankNotInferred": 8,
+      "printedCityRangeCount": 8,
+      "archiveExactFileCount": 11,
+      "releasePR": 1010,
+      "remaining": "台中县其余选区的完整法定辖区与历史图形仍未证；公告是登记证据，非开票表。"
+    },
+    "345": {
+      "head": "a0b5e6354e5de0809aceff72165acd83a21b5981",
+      "taskKeys": [
+        "regular:3e07c72dcc96322d399ed8b3",
+        "regular:3cdadd7af4f1b3b900d78cca"
+      ],
+      "districts": 7,
+      "towns": 29,
+      "statutorySeats": 33,
+      "townVotes": 227,
+      "districtVotes": 59,
+      "coreCells": 144,
+      "optionalAlreadyLive": 108,
+      "printedTurnoutRatesArchiveOnly": 36,
+      "archiveExactFileCount": 12,
+      "releasePRs": [
+        1010,
+        1011
+      ],
+      "remaining": "历史法定边界、早期候选人现任和党籍证据未一并确认；县级算术汇总仅对账。"
+    }
+  },
+  "independentReplay": {
+    "originalGazettesAndNccu": {
+      "13-01.pdf": {
+        "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/13%E8%87%BA%E4%B8%AD%E5%B8%82/01%E8%87%BA%E4%B8%AD%E5%B8%82%E7%AC%AC1%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+        "sha256": "80200425caa9affb45c2ae9fff1f7af7dc1da40bbd27fd72fdeaed9cfd060099"
+      },
+      "13-02.pdf": {
+        "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/13%E8%87%BA%E4%B8%AD%E5%B8%82/02%E8%87%BA%E4%B8%AD%E5%B8%82%E7%AC%AC2%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+        "sha256": "e312c387b893b9d139c7f09e8551dd20cbd2326c29c06a4eb91f1fbddf7e5d3a"
+      },
+      "14-01.pdf": {
+        "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/14%E8%87%BA%E4%B8%AD%E7%B8%A3/01%E8%87%BA%E4%B8%AD%E7%B8%A3%E7%AC%AC1%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+        "sha256": "ac3d995475eda1eb1157469e401d07ce4442d629d77e96fb7d879d9c94127749"
+      },
+      "14-02.pdf": {
+        "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/14%E8%87%BA%E4%B8%AD%E7%B8%A3/02%E8%87%BA%E4%B8%AD%E7%B8%A3%E7%AC%AC2%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+        "sha256": "c64d0676035a61cf6d21f9a8bd593d58e9c6c574b80f18423c214007cb3d2e8e"
+      },
+      "14-03.pdf": {
+        "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/14%E8%87%BA%E4%B8%AD%E7%B8%A3/03%E8%87%BA%E4%B8%AD%E7%B8%A3%E7%AC%AC3%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+        "sha256": "aec2c630dc6f271bb81ff57c22aadc23167095324f0bf6d04f27042adcc3ffb7"
+      },
+      "14-04.pdf": {
+        "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/14%E8%87%BA%E4%B8%AD%E7%B8%A3/04%E8%87%BA%E4%B8%AD%E7%B8%A3%E7%AC%AC4%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+        "sha256": "aebf08fd1cc51a6f36df1bf60a080bcf5dc9f60fb24cae055a47e08f608ddddf"
+      },
+      "nccu.html": {
+        "url": "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=K9AA%3EI8888888888iii%28%28",
+        "sha256": "58ee5dbe1b82cc6498cf5f51d1153f83320ac144c17dd5af8fe6176b14ee2fc1"
+      }
+    },
+    "primarySourcePdfs": {
+      "taipei": {
+        "url": "https://web.cec.gov.tw/api/file/98b14b7c-1f22-4ec3-992f-bcf3e80d9f89.pdf",
+        "sha256": "d052de5c500a779a08f4b2d7b4a25ef6c57511049eb48f26054821223e01f7bd",
+        "publishedPaperPages": [
+          409,
+          411
+        ]
+      },
+      "taiping": {
+        "url": "https://ws.moi.gov.tw/Download.ashx?icon=.pdf&n=MjAxMDExMTIxODk1OTk4MDkwMeOAjOiHuuS4ree4o%2B%2B8iOW4gu%2B8ieWQiOS9teaUueWItuioiOeVq%2BOAjeaguOWumuacrC5wZGY%3D&u=LzAwMS9VcGxvYWQvT2xkRmlsZS9zaXRlX25vZGVfZmlsZS80NDMwLzIwMTAxMTEyMTg5NTk5ODA5MDHjgIzoh7rkuK3nuKPvvIjluILvvInlkIjkvbXmlLnliLboqIjnlavjgI3moLjlrprmnKwucGRm",
+        "sha256": "d139dbe4581cbf7936de33fcb19d3da112926be17250227bae06589b7e197630",
+        "printedPage": 5,
+        "officialCorroboration": "https://www.dbas.taichung.gov.tw/832082/post",
+        "actualChangeDate": "1996-08-01",
+        "gazetteTaskDateAnchor": {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/14%E8%87%BA%E4%B8%AD%E7%B8%A3/04%E8%87%BA%E4%B8%AD%E7%B8%A3%E7%AC%AC4%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf",
+          "locator": "PDF第1页；逐人转录见 reports/research-handoffs/20261207-assembly96-registration-285-290.json",
+          "sha256": "aebf08fd1cc51a6f36df1bf60a080bcf5dc9f60fb24cae055a47e08f608ddddf",
+          "access": "Independently downloaded and checked physical page 1 for date and district. The bulletin is a date/district cross-check, not geometry evidence."
+        }
+      }
+    },
+    "electionDate": "1996-03-23",
+    "exactPublicFiles": [
+      {
+        "path": "index.html",
+        "sha256": "84511500bd1b47b8d6b6d0f812921408bff5e46a86c865a7bb4d9cf86b482e91"
+      },
+      {
+        "path": "history-loader.js",
+        "sha256": "c92b67ff9afbd36ce7be267823a769fdc57468af07e1d6fa6e6dfe549a2b1eff"
+      },
+      {
+        "path": "history-assembly-1996.js",
+        "sha256": "bb6340c1a6c96a264c22c77d5361d54add0c90b7934c6eb856e5e1cea958d61d"
+      },
+      {
+        "path": "sources/history-expansion/national-assembly-1996-regional-raw-reconciled.json",
+        "sha256": "61162fe1b6f2d8f5153991de834eb39daf39e80c566e517f6b6e0fcb2441ccf7"
+      }
+    ],
+    "results": [
+      "58ee5dbe1b82cc6498cf5f51d1153f83320ac144c17dd5af8fe6176b14ee2fc1  roster-originals/nccu.html\nVerified 40 roster records, eight printed city-scope names, and one historical name proposal.",
+      "184b7b603686bc5a4aa842a23e63662b3bb91cbd4bed93cc5c3d7f57c7ecff42  replay-out.json",
+      "227 township vote cells, 59 district candidate totals, 144 core/stat field cells and 108 optional values match on current public data; no differences."
+    ],
+    "instructions": [
+      "#286: Re-fetch the pinned official public sources and run the archived verify.py against the current regional JSON from the repository root.",
+      "#345: Run archived replay-ballot-accounting.py on the pre-import baseline 699f328899f868e7bd189e93a79e740da233787c and the exact original PDF; compare canonical result to the archived candidate, then verify the same keys on current raw data. The original candidate generator intentionally refuses an already-landed input."
+    ],
+    "historicalDisplay": [
+      {
+        "sourceCode": "03|001|01|001|0000",
+        "raw": "樹林市",
+        "display": "樹林鎮"
+      },
+      {
+        "sourceCode": "03|001|03|007|0000",
+        "raw": "蘆洲市",
+        "display": "蘆洲鄉"
+      },
+      {
+        "sourceCode": "03|001|07|021|0000",
+        "raw": "汐止市",
+        "display": "汐止鎮"
+      },
+      {
+        "sourceCode": "03|006|04|020|0000",
+        "raw": "太平市",
+        "display": "太平鄉"
+      }
+    ],
+    "releaseChecks": [
+      [
+        1010,
+        "pull_request",
+        [
+          [
+            "Research handoff validation",
+            50041254483,
+            "skipped"
+          ],
+          [
+            "Website regression checks",
+            50041254496,
+            "success"
+          ],
+          [
+            "Map visual regression (desktop, mobile and export)",
+            50041254514,
+            "success"
+          ]
+        ]
+      ],
+      [
+        1010,
+        "dynamic",
+        [
+          [
+            "pages build and deployment",
+            50042629146,
+            "success"
+          ]
+        ]
+      ],
+      [
+        1010,
+        "push",
+        [
+          [
+            "Map performance and label audit",
+            50042635170,
+            "success"
+          ],
+          [
+            "PR lifecycle inventory",
+            50042630641,
+            "success"
+          ],
+          [
+            "Verify published map labels",
+            50042630689,
+            "success"
+          ]
+        ]
+      ],
+      [
+        1011,
+        "pull_request",
+        [
+          [
+            "Map visual regression (desktop, mobile and export)",
+            50043504194,
+            "success"
+          ],
+          [
+            "Website regression checks",
+            50043504225,
+            "success"
+          ],
+          [
+            "Research handoff validation",
+            50043504186,
+            "skipped"
+          ]
+        ]
+      ],
+      [
+        1011,
+        "dynamic",
+        [
+          [
+            "pages build and deployment",
+            50045219992,
+            "success"
+          ]
+        ]
+      ],
+      [
+        1011,
+        "push",
+        [
+          [
+            "PR lifecycle inventory",
+            50045221863,
+            "success"
+          ],
+          [
+            "Verify published map labels",
+            50045221868,
+            "success"
+          ]
+        ]
+      ]
+    ]
+  },
+  "newArchiveFiles": [
+    {
+      "pr": 286,
+      "head": "14544c78b6029f5923baf875cb969fe1ce8afe51",
+      "path": "sources/history-expansion/research/1996-assembly-taichung-roster-scope/moi-page-5.pdf",
+      "blob": "2150a8e90347a9f92e2d2ad0eacf9f42860fb0bc"
+    },
+    {
+      "pr": 286,
+      "head": "14544c78b6029f5923baf875cb969fe1ce8afe51",
+      "path": "sources/history-expansion/research/1996-assembly-taichung-roster-scope/replay-taiping.py",
+      "blob": "4a28318c20c933fff3250577df2de918e723c497"
+    },
+    {
+      "pr": 286,
+      "head": "14544c78b6029f5923baf875cb969fe1ce8afe51",
+      "path": "sources/history-expansion/research/1996-assembly-taichung-roster-scope/research-package.json",
+      "blob": "bf4545201a39d6b4d7cbf9d532657f94b5aeeb14"
+    },
+    {
+      "pr": 286,
+      "head": "14544c78b6029f5923baf875cb969fe1ce8afe51",
+      "path": "sources/history-expansion/research/1996-assembly-taichung-roster-scope/taiping-display-candidate.json",
+      "blob": "4f90c5ea037cf4b64f447d9c84945c178b895b8a"
+    },
+    {
+      "pr": 286,
+      "head": "14544c78b6029f5923baf875cb969fe1ce8afe51",
+      "path": "sources/history-expansion/research/1996-assembly-taichung-roster-scope/taiping-reconciliation.json",
+      "blob": "0963c59ddf594b0e77641610c549a6f048e35a3f"
+    },
+    {
+      "pr": 286,
+      "head": "14544c78b6029f5923baf875cb969fe1ce8afe51",
+      "path": "sources/history-expansion/research/1996-assembly-taichung-roster-scope/taiping-remaining.md",
+      "blob": "b4fd7470390a06e2e6681f28708760cd04d4fc40"
+    },
+    {
+      "pr": 345,
+      "head": "a0b5e6354e5de0809aceff72165acd83a21b5981",
+      "path": "reports/research-handoffs/20261207-assembly96-taipei-county-original-town-returns.md",
+      "blob": "24ae6405fdfd1b82cc2800631927cdd4a1f6baaa"
+    },
+    {
+      "pr": 345,
+      "head": "a0b5e6354e5de0809aceff72165acd83a21b5981",
+      "path": "sources/history-expansion/research/1996-assembly-taipei-county-original-towns/historical-label-candidate.json",
+      "blob": "595f888d73c38e122d70a500b32b0df3cb149b7c"
+    },
+    {
+      "pr": 345,
+      "head": "a0b5e6354e5de0809aceff72165acd83a21b5981",
+      "path": "sources/history-expansion/research/1996-assembly-taipei-county-original-towns/label-candidate-reconciliation.json",
+      "blob": "95c65c8431e326d48827f0c47c29b1debe365e04"
+    },
+    {
+      "pr": 345,
+      "head": "a0b5e6354e5de0809aceff72165acd83a21b5981",
+      "path": "sources/history-expansion/research/1996-assembly-taipei-county-original-towns/label-candidate-remaining.md",
+      "blob": "de0261ec4a6ae05cc4214ac2e15950b894135df8"
+    },
+    {
+      "pr": 345,
+      "head": "a0b5e6354e5de0809aceff72165acd83a21b5981",
+      "path": "sources/history-expansion/research/1996-assembly-taipei-county-original-towns/replay-label-candidate.py",
+      "blob": "a40daf65c24e58a998e24405026dbab0ccdacb35"
+    },
+    {
+      "pr": 345,
+      "head": "a0b5e6354e5de0809aceff72165acd83a21b5981",
+      "path": "sources/history-expansion/research/1996-assembly-taipei-county-original-towns/research-package.json",
+      "blob": "3046e12037e537a7125638c2bfa7e2e87d982063"
+    },
+    {
+      "pr": 345,
+      "head": "a0b5e6354e5de0809aceff72165acd83a21b5981",
+      "path": "sources/history-expansion/research/1996-assembly-taipei-county-original-towns/verify.py",
+      "blob": "1d819a2001f751f57f76357571bbca154bacaf6a"
+    }
+  ],
+  "exclusions": [
+    "Not a claim of historical GIS boundary verification or of new votes.",
+    "Keep the 36 as-printed rates in the archive, not newly imported.",
+    "TaiwanVotes mirrors and CEC source echoes are not assumed independent."
+  ]
+}

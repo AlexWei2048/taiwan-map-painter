@@ -6207,6 +6207,341 @@
       "exclusions": [
         "只结金宁许加发1990-01-20投票日在第四届任期、现任=true、既有3266票不更动。烈屿动荡交接仍未知，未得完整候选名单，不关闭任何相关缺口。"
       ]
+    },
+    {
+      "number": 286,
+      "head": "14544c78b6029f5923baf875cb969fe1ce8afe51",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一发布执行者）",
+      "reviewId": "20261218-closure-286-verified-original-scope",
+      "reviewedAtMain": "f0c216b5953472af8b73ff3cda24aeac168a5ef0",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "regular:01b0c387dc180c945eeec422",
+        "regular:2d0046c4b389e798742dfd40",
+        "regular:2f5da3ccb72587900c3e4676",
+        "regular:a6ea9ed58bd99a3beb6ae969",
+        "regular:f007677143b0f5f4955e99ab",
+        "regular:04968a63fac6f09f63e8cb67"
+      ],
+      "remaining": [],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "ceec84856d07070ea3279f101fcbcd49840c5e5c"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/national-assembly-1996-regional-raw-reconciled.json",
+          "blob": "8b8c7b6c6a05056132edad20770b255ebe8c39ba"
+        },
+        {
+          "kind": "runtime",
+          "path": "index.html",
+          "blob": "f989bb8e9e538dc79d425087e41a40b6ac0e61ed"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "cb3d6466be67779f1eabc51200dfbf554c3589c8"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-assembly-1996.js",
+          "blob": "24344df640b7e9e0ba2794933f71f76f4db12dc6"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261218-assembly96-286-345-scoped-closure.json",
+          "blob": "7b5e197af57a1818423f4e006347ae1b344513df"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261217-assembly96-four-town-display-aliases.json",
+          "blob": "ed8ed6feb8aa0e0f406b2823d837a35b7de7d233"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/1996-assembly-taichung-roster-scope.md",
+          "blob": "aaab083eb6bf9ebc2f8205e88757377251c8b93d"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-taichung-roster-scope/city-scope.csv",
+          "blob": "a83a1d72b5ec41986dcf272b982eec823ec9156e"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-taichung-roster-scope/evidence.json",
+          "blob": "c3a2282082547ed60e889fc4b080a9aa193e5ec9"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-taichung-roster-scope/moi-page-5.pdf",
+          "blob": "2150a8e90347a9f92e2d2ad0eacf9f42860fb0bc"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-taichung-roster-scope/replay-taiping.py",
+          "blob": "4a28318c20c933fff3250577df2de918e723c497"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-taichung-roster-scope/research-package.json",
+          "blob": "bf4545201a39d6b4d7cbf9d532657f94b5aeeb14"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-taichung-roster-scope/roster.csv",
+          "blob": "016e4b83bc9e44055e08bae6c91af5a6f3693ee2"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-taichung-roster-scope/taiping-display-candidate.json",
+          "blob": "4f90c5ea037cf4b64f447d9c84945c178b895b8a"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-taichung-roster-scope/taiping-reconciliation.json",
+          "blob": "0963c59ddf594b0e77641610c549a6f048e35a3f"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-taichung-roster-scope/taiping-remaining.md",
+          "blob": "b4fd7470390a06e2e6681f28708760cd04d4fc40"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-taichung-roster-scope/verify.py",
+          "blob": "42b881f2e45fa60c54bfd7067cde70897fde3f5d"
+        }
+      ],
+      "release": {
+        "releasePR": 1010,
+        "releaseHead": "2077c74ed2fe2b85aaebc7ed77eadf155bb2dc14",
+        "mergeSha": "c1a443171cb19f8717f1c1c6d11966c0617f1ff7",
+        "regressionRun": 50041254496,
+        "visualRun": 50041254514,
+        "pagesRun": 50042629146,
+        "verifyLiveRun": 50042630689
+      },
+      "review": {
+        "scopeProof": "reports/research-handoffs/20261218-assembly96-286-345-scoped-closure.json",
+        "archiveCount": 11,
+        "netNew": 0
+      },
+      "exclusions": [
+        "台中县其余选区的完整法定辖区与历史图形仍未证；公告是登记证据，非开票表。"
+      ]
+    },
+    {
+      "number": 345,
+      "head": "a0b5e6354e5de0809aceff72165acd83a21b5981",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一发布执行者）",
+      "reviewId": "20261218-closure-345-verified-original-scope",
+      "reviewedAtMain": "f0c216b5953472af8b73ff3cda24aeac168a5ef0",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "regular:3e07c72dcc96322d399ed8b3",
+        "regular:3cdadd7af4f1b3b900d78cca"
+      ],
+      "remaining": [],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "ceec84856d07070ea3279f101fcbcd49840c5e5c"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/national-assembly-1996-regional-raw-reconciled.json",
+          "blob": "8b8c7b6c6a05056132edad20770b255ebe8c39ba"
+        },
+        {
+          "kind": "runtime",
+          "path": "index.html",
+          "blob": "f989bb8e9e538dc79d425087e41a40b6ac0e61ed"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "cb3d6466be67779f1eabc51200dfbf554c3589c8"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-assembly-1996.js",
+          "blob": "24344df640b7e9e0ba2794933f71f76f4db12dc6"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261218-assembly96-286-345-scoped-closure.json",
+          "blob": "7b5e197af57a1818423f4e006347ae1b344513df"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261217-assembly96-four-town-display-aliases.json",
+          "blob": "ed8ed6feb8aa0e0f406b2823d837a35b7de7d233"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261217-assembly96-taipei-county-ballot-accounting-review.json",
+          "blob": "fa08f3be5061ccdbe48c62cd4e382b9707533d7d"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261207-assembly96-taipei-county-original-town-returns.md",
+          "blob": "24ae6405fdfd1b82cc2800631927cdd4a1f6baaa"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-taipei-county-original-towns/accounting-intake.json",
+          "blob": "82f18e2fa0713aecad7231ea9e542a52d9520d2b"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-taipei-county-original-towns/historical-label-candidate.json",
+          "blob": "595f888d73c38e122d70a500b32b0df3cb149b7c"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-taipei-county-original-towns/label-candidate-reconciliation.json",
+          "blob": "95c65c8431e326d48827f0c47c29b1debe365e04"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-taipei-county-original-towns/label-candidate-remaining.md",
+          "blob": "de0261ec4a6ae05cc4214ac2e15950b894135df8"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-taipei-county-original-towns/original-taipei-county.pdf",
+          "blob": "c0d710ec04182c4e2ed47c48e2280ae45eee4ffc"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-taipei-county-original-towns/regional-rows.tsv",
+          "blob": "c15261bb65965b9839e90699b4d9c234f3bb5e0f"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-taipei-county-original-towns/replay-ballot-accounting.py",
+          "blob": "01c6be57b35e0aaeadb7a1f89c57d735941aea86"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-taipei-county-original-towns/replay-label-candidate.py",
+          "blob": "a40daf65c24e58a998e24405026dbab0ccdacb35"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-taipei-county-original-towns/research-package.json",
+          "blob": "3046e12037e537a7125638c2bfa7e2e87d982063"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-taipei-county-original-towns/source.json",
+          "blob": "81ea83cada0279b2283c7edc0ff4e4ddb2648be5"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-taipei-county-original-towns/verify.py",
+          "blob": "1d819a2001f751f57f76357571bbca154bacaf6a"
+        }
+      ],
+      "release": {
+        "releasePR": 1011,
+        "releaseHead": "20ebdec43d031dcd951b15a821edb954955399b9",
+        "mergeSha": "63c7474244bde99b80b71ca4bc3cd49e8a5ef81f",
+        "regressionRun": 50043504225,
+        "visualRun": 50043504194,
+        "pagesRun": 50045219992,
+        "verifyLiveRun": 50045221868
+      },
+      "review": {
+        "historicalNamesRelease": {
+          "releasePR": 1010,
+          "releaseHead": "2077c74ed2fe2b85aaebc7ed77eadf155bb2dc14",
+          "mergeSha": "c1a443171cb19f8717f1c1c6d11966c0617f1ff7",
+          "regressionRun": 50041254496,
+          "visualRun": 50041254514,
+          "pagesRun": 50042629146,
+          "verifyLiveRun": 50042630689
+        },
+        "scopeProof": "reports/research-handoffs/20261218-assembly96-286-345-scoped-closure.json",
+        "archiveCount": 12,
+        "netNew": 0
+      },
+      "exclusions": [
+        "历史法定边界、早期候选人现任和党籍证据未一并确认；县级算术汇总仅对账。"
+      ]
     }
   ],
   "migrationNote": "Batch2 candidate after #982 live verification; two prior scopes refreshed, two partial indigenous station scopes added, preserve remaining tasks.; the two #982 station scopes use the exact new runtime blobs, independently reviewed as reporting-only changes and tested by stage run 49599152892. All four retain remaining work."
