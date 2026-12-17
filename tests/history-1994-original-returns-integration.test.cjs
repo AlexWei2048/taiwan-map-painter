@@ -27,7 +27,7 @@ test('1994 original Taipei and Kaohsiung registers verify 271 candidate returns 
  const accepted=new Set();
  for(const row of intake.rows){
   const [district,ballot,name,votes]=row.needle;
-  const contests=snapshot.contests.filter(c=>c.county_name_official==='臺北縣'&&c.district_number===district&&c.electorate==='regional');
+  const contests=snapshot.contests.filter(c=>c.county_name_official==='臺北縣'&&c.district_number===district&&c.electorate===row.recordId.split(':')[2]);
   assert.equal(contests.length,1,row.recordId);
   const item=snapshot.candidacies.find(c=>c.contest_id===contests[0].contest_id&&Number(c.ballot_number)===ballot);
   assert.ok(item,row.recordId);assert.ok(!accepted.has(item.candidacy_id),row.recordId);accepted.add(item.candidacy_id);
