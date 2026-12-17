@@ -1,0 +1,36 @@
+{
+  "taskKey": "village-geography:hualien-jian:2025-07-01-split",
+  "sourceArchive": {
+    "date": "2023-09-28",
+    "member": "村里界歷史圖資_112/VILLAGE_NLSC_1120928.shp",
+    "sha256": "4ab0c97114524a0f159f25356aaf74dfe6cb486fb4dfcc3a30d4e9934daa09ab",
+    "fid": 3983,
+    "geometryWkbSha256": "57974b201114a82b69d231ce00cba69366d843452f4f68b3114389b4d3c41c8a",
+    "declaredCrs": "EPSG:3824, official metadata; no PRJ in archive",
+    "url": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/16ACD8E3-6A33-4245-95B7-16819EE74DD0/resource/F9B46555-ABB3-4BEF-AD32-1F7717E24207/download"
+  },
+  "postSplitSource": {
+    "date": "2026-11-26",
+    "sha256": "94d4b1567e92745d240e7c02003665cb28796725d12ac1ff2d87c9bdd9358566",
+    "fixedResearchHead": "247320d037d33feec0ebf8f5f9d0097ab3a83a43"
+  },
+  "areaSquareMetresEpsg3826": {
+    "before": 1093848.51,
+    "afterUnion": 1093847.437,
+    "oldOnly": 1.073,
+    "unionOnly": 0.0,
+    "overlap": 1093847.436,
+    "postSplitOverlap": 0.0
+  },
+  "beforeCodes": [
+    "10015050001"
+  ],
+  "afterCodes": [
+    "10015050001",
+    "10015050019"
+  ],
+  "electionDateBoundaryVerified": false,
+  "votesAllocated": false,
+  "referenceOnly": true,
+  "verificationStatus": "dated_source_snapshot_not_election_day"
+}

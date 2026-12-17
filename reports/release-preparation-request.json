@@ -1,14 +1,16 @@
 {
   "schemaVersion": 1,
-  "release": "release/20261217-taipei-831-printed-statistics",
-  "base": "ddbdc2e061d4132995493845c4e78ac08f991c8f",
+  "release": "release/20261217-kaohsiung-hualien-evidence-sources",
+  "base": "b3ee40a1d51cfb732abb640c73458054878e6874",
+  "applyPr887TaoyuanElectorateSource": true,
   "acceptedCandidates": [
     {
-      "commit": "192d5af8107be528f3bca845f10681385c55a3cc",
-      "scope": "#831 Taipei Indigenous council ballot districts 7 and 8: eight original-print reporting groups, fixed official workbook and 18 physically verified station rows; 32 statistics, no votes or village assignments."
+      "commit": "427c5b7807562725081b01fd00e4f2ea05e2b83a",
+      "scope": "Archive 23 original research files for #829 and #882, preserve all formal statistics and geometry; update only verified official provenance for Kaohsiung Taoyuan Indigenous district mayor electorate 3377 (#887)."
     }
   ],
   "remaining": [
-    "Verify generated reports, release-ready, compare-visuals, Pages and exact public shards; keep #831 open for 39 held groups and two prior conflicts."
+    "Keep #829, #882 and #887 open for residual verification. Do not apply any judicial-recount number or new village mapping. Verify all required release checks and exact public files.",
+    "Synchronize only historySha256 in the four present-day precinct intake manifests. No source-workbook or historical receipt fingerprints change."
   ]
 }
