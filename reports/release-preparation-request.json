@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "positive-village-versus-original-zero-disjoint-audit",
-  "release": "release/20261217-hsinchu-indigenous-village-scopes-761",
-  "base": "58f01da938d47c9369473612746312c45a3c7f87",
+  "reviewRevision": "chiayi-2014-two-quota-source-fields-only",
+  "release": "release/20261217-chiayi-2014-quota-provenance-154",
+  "base": "8fd2638feb04d4eb87e6debdf45cb0c22238e74d",
   "acceptedCandidates": [
     {
-      "commit": "797e496f28c0ea7091e2712840775d86d4a92f92",
-      "scope": "Positive-electorate village reporting scopes only (108 plains,112 mountain); no second precinct publication. Unsplit across-village totals; no exact boundaries."
+      "commit": "5d81fc27578523c56977e1e16e55fdbfea5575ee",
+      "scope": "Two already-published Chiayi City 2014 district quota values: add the exact CEC gazette locator to the runtime provenance only."
     }
   ],
   "remaining": [
-    "Do not infer any zero scope; actual held stations by ballots are 251 and 247, published at precinct level.",
-    "Existing 14 original-print zero groups remain separate and unchanged; exact vote-date village geometry not attested."
+    "1989 Zhang Rongcang official party nomination remains unresolved and outside release scope; no research PR closure approval.",
+    "No change in seats, quota values, candidates, voting figures or geometry."
   ]
 }
