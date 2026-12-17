@@ -3124,6 +3124,345 @@
       "exclusions": [
         "只确认 #131 同头交付；不将跨届边界、后续分所或其他名单原图缺口视为结案，不构成正式数据净增。"
       ]
+    },
+    {
+      "number": 125,
+      "head": "9bd5e8318afba43c0a54e9a2a44850caecf58724",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一发布执行者）",
+      "reviewId": "20261217-kinmen-lienchiang-absorbed-scope-125",
+      "reviewedAtMain": "bfb8df6c73f7da66af4849ee89a90294c8995bd6",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "legacy-delivery:1990-01-20:kinmen:township:county-yearbook",
+        "legacy-delivery:1992-03-28:jincheng:basic-by-election-catalog"
+      ],
+      "remaining": [],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "ceec84856d07070ea3279f101fcbcd49840c5e5c"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-by-elections.json",
+          "blob": "07d2cce6901a1812fb5260c30b194305724aca08"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/research/1990-1992-kinmen-township-returns/evidence.json",
+          "blob": "2743046847a269e6d16de6fedc6ba48b4d733ab9"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "a5cfc45ccf28c25b97b56279b8d66ad9025ad0a1"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-by-election-core.js",
+          "blob": "41cd3b1d630f4e0e50a6289626572b13bb3ee894"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/kinmen-1990-township-1992-jincheng-by-election/check.py",
+          "blob": "3d07da2ce6656386882c37052aa76bfad4cec8e0"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/kinmen-1990-township-1992-jincheng-by-election/evidence.json",
+          "blob": "a3102668561d3c3a63a68da51d72c2604b1cd981"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/kinmen-1990-township-1992-jincheng-by-election.md",
+          "blob": "eb151453339d8c0c55784febd932b389414615e4"
+        }
+      ],
+      "release": {
+        "releasePR": 958,
+        "releaseHead": "d9056a378b3c992e34b06e642656ce8d4f3f3b9c",
+        "mergeSha": "2c396d394eab4ea375094b10cec26cb37dc7d641",
+        "regressionRun": 49497026747,
+        "visualRun": 49497026790,
+        "pagesRun": 49498801940,
+        "verifyLiveRun": 49498803315
+      },
+      "review": {
+        "pollDateAndCandidateRows": "1992-03-28, 許永鎮 true and 許金象 false, via #453",
+        "scope1990": {
+          "electors": 23944,
+          "cast": 20753,
+          "candidates": 9,
+          "printedTurnout": 86.67,
+          "annalsWinners": 5,
+          "printedRatioImpliedWinners": 6
+        },
+        "yearbookSha256": "0e23a4952500d19019d114bf08def977a5b69d9513b25435b39f739565a9955a",
+        "countyAnnalsSha256": "c5fb8171b136cf0e83a63a8c0f5b862eb0cc18b9ed34ea85e88add848e72de59"
+      },
+      "exclusions": [
+        "1990五/六人口径冲突(57c0248f62fb709e589e9269)、四项及各乡统计(3fad6f2a6e54cdb7cb771b6c)、其余候选人票表(e7bc76d3a6d7dbfe4835be6f)保持开放。",
+        "1992未交正式原票、号次、推荐和四项，由 by:township:1992-03-28:金门县:金城鎮#tickets 继续追踪；不把结案当完整场次。"
+      ]
+    },
+    {
+      "number": 127,
+      "head": "db536eed398b3e13e0a8b1af096b9a2c5ee4ee0f",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一发布执行者）",
+      "reviewId": "20261217-kinmen-lienchiang-absorbed-scope-127",
+      "reviewedAtMain": "bfb8df6c73f7da66af4849ee89a90294c8995bd6",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "legacy-delivery:1990-01-20:lienchiang:township:five-vote-rows-and-four-winners"
+      ],
+      "remaining": [],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "ceec84856d07070ea3279f101fcbcd49840c5e5c"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/research/1990-lienchiang-township-returns/evidence.json",
+          "blob": "2862f913195b4f42350ae283700e25b0fc81d249"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "a5cfc45ccf28c25b97b56279b8d66ad9025ad0a1"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-early-local-archive.js",
+          "blob": "33134baeefb2fbaf2526fc39b20f678378cfe6fc"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/lienchiang-1990-township-returns/check.py",
+          "blob": "8000eccb48a08ec4a804ebc958ea6d18d0b5b672"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/lienchiang-1990-township-returns/evidence.json",
+          "blob": "ebc3e2b4b0db14e673fb5a677f5700418d24a518"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/lienchiang-1990-township-returns.md",
+          "blob": "6b27ba1dd9b0657a03f67b6078b209b7121b3d80"
+        }
+      ],
+      "release": {
+        "releasePR": 958,
+        "releaseHead": "d9056a378b3c992e34b06e642656ce8d4f3f3b9c",
+        "mergeSha": "2c396d394eab4ea375094b10cec26cb37dc7d641",
+        "regressionRun": 49497026747,
+        "visualRun": 49497026790,
+        "pagesRun": 49498801940,
+        "verifyLiveRun": 49498803315
+      },
+      "review": {
+        "papersha256": "6409f7dd0299e72e33d61a34c1d4f9d01e9b16246a13aa75ac9ab171e3009df7",
+        "locator": "1990-01-21 print p.2/PDF41",
+        "results": [
+          1328,
+          552,
+          180,
+          125,
+          286
+        ],
+        "countyDerivedValidTotal": 2471,
+        "originalAbsorbedBy454": true
+      },
+      "exclusions": [
+        "非交付范围统计任务08a3d24e06238d38852a4ef1、9ef958511ae518502af526bb、ffef09cec1fd767bf45f074f及号次a6d25390dd8a3f95651963ce和推荐eaf915845a7750cc82c41640继续保持开放。",
+        "仅吸收原报候选票、四乡胜负及对账。东莒/西莒不成新选区，也不把2471称作实投。"
+      ]
+    },
+    {
+      "number": 454,
+      "head": "af6630faeb243536d19502c4839f54bd94b01fff",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一发布执行者）",
+      "reviewId": "20261217-kinmen-lienchiang-absorbed-scope-454",
+      "reviewedAtMain": "bfb8df6c73f7da66af4849ee89a90294c8995bd6",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "legacy-delivery:1990-01-20:lienchiang:township:archived-official-archive-return-and-tenure"
+      ],
+      "remaining": [],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "ceec84856d07070ea3279f101fcbcd49840c5e5c"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/research/1990-lienchiang-township-returns/evidence.json",
+          "blob": "2862f913195b4f42350ae283700e25b0fc81d249"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "a5cfc45ccf28c25b97b56279b8d66ad9025ad0a1"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-early-local-archive.js",
+          "blob": "33134baeefb2fbaf2526fc39b20f678378cfe6fc"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1990-lienchiang-township-returns/verify.py",
+          "blob": "15b22f7a0e49fd355e16504953aea10b3ae0c18f"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/lienchiang-1990-township-returns/evidence.json",
+          "blob": "ebc3e2b4b0db14e673fb5a677f5700418d24a518"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261208-lienchiang1990-township-returns.md",
+          "blob": "9e6279079ed7446330082b47b86eb505ce9858e9"
+        }
+      ],
+      "release": {
+        "releasePR": 966,
+        "releaseHead": "da02e8d26ce17134e59051ed43444fa00b0b2cd1",
+        "mergeSha": "4b7d8aaa212d3e40be660adb95e8a93f0833afe3",
+        "regressionRun": 49521530959,
+        "visualRun": 49521530936,
+        "pagesRun": 49523012630,
+        "verifyLiveRun": 49523014872
+      },
+      "review": {
+        "papersha256": "6409f7dd0299e72e33d61a34c1d4f9d01e9b16246a13aa75ac9ab171e3009df7",
+        "locator": "1990-01-21 print p.2/PDF41",
+        "results": [
+          1328,
+          552,
+          180,
+          125,
+          286
+        ],
+        "countyDerivedValidTotal": 2471,
+        "dongyin": {
+          "ballotsCast": 391,
+          "validVotes": 286,
+          "invalidVotes": 105,
+          "source": "https://www.dongyin.gov.tw/chhtml/Detail/2537?mcid=61622",
+          "locator": "第四屆鄉長選舉；同日代表票無效60不是鄉長票"
+        }
+      },
+      "exclusions": [
+        "与#127重叠范围只结两个PR，不重复计算五笔票；东引额外实投/无效与莒光在任有明确资料，不扩用其他乡。",
+        "未交付/已单列的原票表、号次及剩余统计继续保留；不直接宣布这一年核心完整。"
+      ]
     }
   ],
   "migrationNote": "Batch2 candidate after #982 live verification; two prior scopes refreshed, two partial indigenous station scopes added, preserve remaining tasks.; the two #982 station scopes use the exact new runtime blobs, independently reviewed as reporting-only changes and tested by stage run 49599152892. All four retain remaining work."
