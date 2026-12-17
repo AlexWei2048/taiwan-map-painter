@@ -1,0 +1,27 @@
+{
+  "election_date": "1996-03-23",
+  "office": "national-assembly",
+  "baseline_main": "6c2ddd427a41cee1bc2b8126f1e983d2dc93a849",
+  "source": {
+    "title": "第三屆國民大會代表全國不分區選舉選舉公報",
+    "publisher_as_printed": "臺灣省新竹縣選舉委員會",
+    "url": "https://web.cec.gov.tw/api/file/a4394409-e884-4a28-a159-cc6b171974bc.pdf#page=1",
+    "file_page_count": 2,
+    "pdf_page": 1,
+    "sha256": "ed1d91023dbf3c8a4943df3b6d8ffdca6635bbe7fc1fb83d0740c002b5c116fa",
+    "method": "原件转图后，按每组右起逐栏读取姓名、名次和性别行；A、B、C、D从上至下"
+  },
+  "evidence_scope": {
+    "nomination_keys_verified": 82,
+    "names_match": 82,
+    "missing_genders_filled_in_research": 82,
+    "group_counts": [
+      {"party": "中國國民黨", "ranks": [1, 68], "male": 59, "female": 9},
+      {"party": "民主進步黨", "ranks": [1, 14], "male": 11, "female": 3}
+    ],
+    "baseline_nominee_gender_count": [77, 159],
+    "potential_nominee_gender_count_after_integration": [159, 159],
+    "complementary_pr": "https://github.com/AlexWei2048/taiwan-map-painter/pull/189"
+  },
+  "limits": "不含当选、现任及个人票数，不转录公报年龄、地址等无关字段。不同来源名字异文保留，不将当选转录替换。"
+}

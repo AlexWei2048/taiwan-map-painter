@@ -1,23 +1,16 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "verified-1994-incumbency-closures-409-410-411",
-  "release": "release/20261217-verified-1994-incumbency-closures",
-  "base": "3061694b8acb29ef48299add83a08fce18fb9c2d",
+  "reviewRevision": "archive-190-and-retry-fresh-closure-artifact-metadata",
+  "release": "release/20261217-archive-190-closure-artifact-read-retry",
+  "base": "4d003e5c5552d50bba3fb5fa4ec7af8fe06f0250",
   "acceptedCandidates": [
     {
-      "commit": "cbc99b41c9926b359f0f7e5dcadf1c21816f4509",
-      "scope": "Exact delivered incumbency scope of #409, 17 already published records; archival receipt only."
-    },
-    {
-      "commit": "8e44343fb3352de214746019e904f8a09782b7db",
-      "scope": "Exact delivered incumbency scope of #410, 12 already published records; archival receipt only."
-    },
-    {
-      "commit": "f6b3d5e220e22b13e20c7587b49fbcfdb4b09de0",
-      "scope": "Exact delivered incumbency scope of #411, 11 already published records; archival receipt only."
+      "commit": "13c01821f64b147e2101f4830b2facc1438aacc9",
+      "scope": "Five byte-identical archive files for #190 and verified archive metadata; no production data changes."
     }
   ],
   "remaining": [
-    "No new election data in this release. Unresolved Keelung name variant and Tainan succession remain outside accepted delivery scope. Controlled closure only."
+    "No new election data. #409/#410/#411 controlled close needs a fresh eligible run after #1007 receipt deployment. Retry only fresh intent artifact metadata GET 404; no permissions, policy, or closure guard changes.",
+    "Do not close #189 or #190 before separately verifying archive deployment and meeting closure rules."
   ]
 }

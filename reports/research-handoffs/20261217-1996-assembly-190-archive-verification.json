@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "researchPR": 190,
+  "head": "13c01821f64b147e2101f4830b2facc1438aacc9",
+  "relatedResearchPR": 189,
+  "originalSourceURL": "https://web.cec.gov.tw/api/file/a4394409-e884-4a28-a159-cc6b171974bc.pdf#page=1",
+  "originalSourceSHA256": "ed1d91023dbf3c8a4943df3b6d8ffdca6635bbe7fc1fb83d0740c002b5c116fa",
+  "scope": "1996-03-23 national list ballot, registration name/rank/sex only",
+  "archiveFiles": [
+    {
+      "path": "reports/research-handoffs/1996-assembly-list-bulletin-p1.md",
+      "blob": "1d5c3b635c685ac83b2c20a54f3540c60330fa2f",
+      "sha256": "9458bfe1e4dfb07f521e9ca3b14a6d6ff4ab629aeeb91e4220d9f6c4b0456989",
+      "bytes": 1568
+    },
+    {
+      "path": "sources/history-expansion/research/1996-assembly-list-bulletin-p1/candidate-comparison.csv",
+      "blob": "8223959a6d067eb73c32e5fc2670a956a11a09b9",
+      "sha256": "425836f2db416a51f86e809f197ce769ab5af2047333ed5dad76c98016a8624b",
+      "bytes": 7687
+    },
+    {
+      "path": "sources/history-expansion/research/1996-assembly-list-bulletin-p1/compare.py",
+      "blob": "06361013e7d36fbc9cc830ec45bd5f83d31498c3",
+      "sha256": "65a179928e4ee87c1d9a7e62929dcc5283171f731bbcb136708dc8ac1463cca3",
+      "bytes": 2009
+    },
+    {
+      "path": "sources/history-expansion/research/1996-assembly-list-bulletin-p1/source.json",
+      "blob": "032d0b6d48b48d23b24a9fd4ba4805f95ae568f3",
+      "sha256": "507f18e84377634a60dfc8a6871dd18d987c1aecde5436e37c37bd1e673b9b46",
+      "bytes": 1313
+    },
+    {
+      "path": "sources/history-expansion/research/1996-assembly-list-bulletin-p1/transcription.txt",
+      "blob": "80aec0aff1bc77c552fc7b3159d9ea95a25b9455",
+      "sha256": "2d39c26316b311b909bc2114f0f3f240b081f59de6cf7aae2e24fb4785ee3825",
+      "bytes": 1148
+    }
+  ],
+  "replayedAgainst": "6c2ddd427a41cee1bc2b8126f1e983d2dc93a849",
+  "replayedCsvByteMatch": true,
+  "liveRosterBlob": "5ac6f9644fd0737f9a8ab4d2bf11b02a83754b82",
+  "matchedLiveRows": 82,
+  "adjacentPageMatchedRows": 77,
+  "totalDistinctNominations": 159,
+  "netNewElectionData": 0,
+  "exclusiveChecks": [
+    "Exact 5 files only; no overwrites allowed.",
+    "Closure only after unique release and exact public verification.",
+    "Does not certify initial winners, succession or individual votes."
+  ],
+  "reviewComment": "https://github.com/AlexWei2048/taiwan-map-painter/pull/190#issuecomment-7802919518"
+}
