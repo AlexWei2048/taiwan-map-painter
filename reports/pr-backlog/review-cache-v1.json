@@ -7068,6 +7068,116 @@
       "exclusions": [
         "仅收录四乡12格和13个原报单位作为同期报纸证据，桥仔原空不改；未取得选委会正式逐所表、乡级三项或当届边界，不升级证据。"
       ]
+    },
+    {
+      "number": 86,
+      "head": "e5fe8a82bddbad9b2489a2cb63e18052e4bfb85c",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一发布执行者）",
+      "reviewId": "20261218-closure-86-original-registration-scope",
+      "reviewedAtMain": "98549263a7d287a3e6a77dfb4a8bb82680db68e2",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "regular:1996-03-23:national-assembly:regional:keelung-hsinchu-bulletin-registration"
+      ],
+      "remaining": [],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "ceec84856d07070ea3279f101fcbcd49840c5e5c"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261218-assembly96-86-87-scoped-evidence.json",
+          "blob": "42044f7e8ec5dd1ef848eeda70feebe7e4c16333"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/1996-assembly-keelung-hsinchu-bulletins.md",
+          "blob": "994b6b4839067e2db5bc421c1153611858c42c00"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-keelung-hsinchu-bulletins/bulletin-candidate-fields.csv",
+          "blob": "f6e7060b480cdb1fa21e4347a3d51fadd4311455"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-keelung-hsinchu-bulletins/evidence.json",
+          "blob": "c2f9e43530699ac0714df9b74ee4dfb32638d47a"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261207-assembly96-incumbency-34.json",
+          "blob": "2c4813a6ba58be10afb8d4c440cee9d08a517a97"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/national-assembly-1996-regional-raw-reconciled.json",
+          "blob": "8b8c7b6c6a05056132edad20770b255ebe8c39ba"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-assembly-1996.js",
+          "blob": "07012704786e23b2563df3c7811348c4ed4c33f2"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "cb3d6466be67779f1eabc51200dfbf554c3589c8"
+        }
+      ],
+      "release": {
+        "releasePR": 1026,
+        "releaseHead": "5c88138c748cf963de4e64893729f9bf5057deef",
+        "mergeSha": "98549263a7d287a3e6a77dfb4a8bb82680db68e2",
+        "regressionRun": 50134261127,
+        "visualRun": 50134260776,
+        "pagesRun": 50136025495,
+        "verifyLiveRun": 50136029445
+      },
+      "review": {
+        "scopeProof": "reports/research-handoffs/20261218-assembly96-86-87-scoped-evidence.json",
+        "adoptionResearchPR": 282,
+        "netNew": 0
+      },
+      "exclusions": [
+        "仅对1996-03-23区域代表基隆市、新竹市、新竹县三个登记公报及4名已采纳正向现任身份验收归档；3处推荐原印空白保留，不误判法律推荐。范扬恭曾任不推断当届现任；其余未证个人、历史边界、少数民族及票统计不在本研究范围。"
+      ]
     }
   ],
   "migrationNote": "Batch2 candidate after #982 live verification; two prior scopes refreshed, two partial indigenous station scopes added, preserve remaining tasks.; the two #982 station scopes use the exact new runtime blobs, independently reviewed as reporting-only changes and tested by stage run 49599152892. All four retain remaining work."
