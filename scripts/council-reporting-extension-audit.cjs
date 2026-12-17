@@ -45,7 +45,14 @@ function audit(read,old){
   assert.deepEqual(Object.fromEntries(vt),Object.fromEntries(candidates.map(p=>[p.candidate_id,p.votes])));
   assert.deepEqual(c.parent.statistics,Object.fromEntries(st));assert.deepEqual(c.parent.candidateVotes,Object.fromEntries(vt));assert.equal(c.parent.stations,c.rows.length);assert.equal(c.parent.towns,towns.size);
   const ds=base.datasets.find(d=>d.id==='2026-council-'+c.ballot);assert.ok(ds);
-  const county=ds.counties.filter(x=>x.code===c.countyCode);assert.equal(county.length,Number(c.countyCode==='10005'));
+  const county=ds.counties.filter(x=>x.code===c.countyCode);
+  if(c.countyCode==='10018'&&county.length){
+   // #761 adds positive scopes in a separate village shard. The original-zero
+   // rows below still must be disjoint by station and full scoped member name.
+   assert.equal(county.length,1);
+   assert.equal(county[0].file,'assets/village-elections/2026-council-'+c.ballot+'/10018.json');
+   assert.equal(county[0].units,c.ballot==='plains'?108:112);
+  }else assert.equal(county.length,Number(c.countyCode==='10005'));
   mapped.set(k,county.length?read(county[0].file).units:[]);
  }
  assert.equal(nrows,2850);assert.equal(m.control.stationRows,nrows);

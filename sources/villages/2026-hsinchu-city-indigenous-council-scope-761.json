@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-28",
+  "office": "council",
+  "countyCode": "10018",
+  "researchPR": 761,
+  "sourceHead": "797e496f28c0ea7091e2712840775d86d4a92f92",
+  "stationRelease": 994,
+  "stationIntake": "assets/village-precincts/2026-council-indigenous-10018-intake.json",
+  "boundary": "not_verified_no_geometries_published",
+  "scopeAudit": "https://github.com/AlexWei2048/taiwan-map-painter/pull/761#issuecomment-7798601717",
+  "groups": {
+    "plains": {
+      "file": "assets/village-elections/2026-council-plains/10018.json",
+      "scopeRows": 108,
+      "single": 104,
+      "combined": 4,
+      "combinedValid": 18,
+      "candidateVoteCells": 216,
+      "statisticsCells": 432,
+      "statTotals": [
+        1753,
+        879,
+        840,
+        39
+      ],
+      "oldPrintedZeroRows": 8,
+      "held": 251,
+      "stationRows": 108
+    },
+    "mountain": {
+      "file": "assets/village-elections/2026-council-mountain/10018.json",
+      "scopeRows": 112,
+      "single": 108,
+      "combined": 4,
+      "combinedValid": 29,
+      "candidateVoteCells": 560,
+      "statisticsCells": 448,
+      "statTotals": [
+        1838,
+        1018,
+        1002,
+        16
+      ],
+      "oldPrintedZeroRows": 6,
+      "held": 247,
+      "stationRows": 112
+    }
+  }
+}
