@@ -30,7 +30,7 @@
 
 ## 统一发布机制（2026-12-13）
 
-正式发布仅允许正式发布执行者 认领一个 `release/*` 分支，由最新 main 创建；详见 [发布流程](docs/release-process.md)。蛋卷只在 `research/*` 做来源研究并提交证据 PR，不直接发布；正式发布执行者 在 `chat/*` 做局部核验、修复及专项测试，合格候选整合到当前 `release/*`，逐文件/分片合并共享清单、台账、地图关联和生成报告，禁止旧审计覆盖新成果。正式发布 PR 才运行全量 `release-ready`（计算、审计、Chromium、Firefox/WebKit、性能）及 `compare-visuals`，两个检查都须成功且基线最新；研究轻量检查不是正式验收。所有直接 main 写入的旧自动化逐步改为发布分支人工触发，未迁移不得执行，不得直接推 main。规则集 Disabled 或保护未验证时不得合并；Active 后仅对审查通过的同仓 release PR 启用原生 auto-merge。Pages 部署和实际线上字节校验、地图浏览器核验是独立状态；仅在全部完成后宣布上线。不得把 GitHub Actions 队列状态当成成功。
+正式发布仅允许正式发布执行者 认领一个 `release/*` 分支，由最新 main 创建；详见 [发布流程](docs/release-process.md)。研究分支 `research/*` 只接收来源证据，不直接发布；正式发布执行者 在 `chat/*` 做局部核验、修复及专项测试，合格候选整合到当前 `release/*`，逐文件/分片合并共享清单、台账、地图关联和生成报告，禁止旧审计覆盖新成果。正式发布 PR 才运行全量 `release-ready`（计算、审计、Chromium、Firefox/WebKit、性能）及 `compare-visuals`，两个检查都须成功且基线最新；研究轻量检查不是正式验收。所有直接 main 写入的旧自动化逐步改为发布分支人工触发，未迁移不得执行，不得直接推 main。规则集 Disabled 或保护未验证时不得合并；Active 后仅对审查通过的同仓 release PR 启用原生 auto-merge。Pages 部署和实际线上字节校验、地图浏览器核验是独立状态；仅在全部完成后宣布上线。不得把 GitHub Actions 队列状态当成成功。
 
 
 ## 协作协议 v2（2026-12-14）
