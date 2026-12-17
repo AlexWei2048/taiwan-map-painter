@@ -1,0 +1,121 @@
+{
+  "base": "916aa0d5452c00e5943bca03cf24d8c10c9b3032",
+  "formalBlob": "42d5b48bb462cde62b815a25d05bc2847c5789c3",
+  "file": "assets/history-local-1994-council.json",
+  "researchHead": "cbc99b41c9926b359f0f7e5dcadf1c21816f4509",
+  "date": "1994-01-29",
+  "county": "南投縣",
+  "office": "council",
+  "electorate": "regional",
+  "method": "prior_term_documented_continuity_with_official_name_crosswalk",
+  "rows": [
+    {
+      "taskId": "ccfc2ddd0ad786ab572f47a3",
+      "recordId": "1994-council-counties:南投县:regional:第1选举区:16",
+      "district": 1,
+      "ballot": 16,
+      "officialName": "許孟晪",
+      "priorRosterName": "許孟映",
+      "votes": 5110,
+      "from": null,
+      "to": true,
+      "evidence": [
+        "d1-term12",
+        "d1-term13",
+        "prior-chair",
+        "prior-debate",
+        "oath"
+      ]
+    },
+    {
+      "taskId": "677b39a386547dbc5e3227e3",
+      "recordId": "1994-council-counties:南投县:regional:第4选举区:9",
+      "district": 4,
+      "ballot": 9,
+      "officialName": "陳彩鳳",
+      "priorRosterName": "陳採鳳",
+      "votes": 5497,
+      "from": null,
+      "to": true,
+      "evidence": [
+        "d4-term12",
+        "d4-term13",
+        "county-journal-alias",
+        "prior-chair",
+        "oath"
+      ]
+    }
+  ],
+  "evidence": {
+    "d1-term12": {
+      "url": "https://www.ntcc.gov.tw/tw/rep/p02.aspx?period=12&district=1",
+      "sha256": "54e403c357138e93f83e2a755678ad11669c29d882bd07367f24db6d6f8fbd61",
+      "locator": "第12屆第一選區：許孟晪"
+    },
+    "d1-term13": {
+      "url": "https://www.ntcc.gov.tw/tw/rep/p02.aspx?period=13&district=1",
+      "sha256": "d9cf32a1d19f90b4991e8992c7e75287a073686b969e7762c20424a66a42243b",
+      "locator": "第13屆第一選區：許孟晪"
+    },
+    "d4-term12": {
+      "url": "https://www.ntcc.gov.tw/tw/rep/p02.aspx?period=12&district=4",
+      "sha256": "4fdc0d5a4ad9d37ef702787bf953c86cdfcb759903fe2b61ba5f2e79be2fea79",
+      "locator": "第12屆第四選區：陳採鳳"
+    },
+    "d4-term13": {
+      "url": "https://www.ntcc.gov.tw/tw/rep/p02.aspx?period=13&district=4",
+      "sha256": "7dc89154c0865fdf093a588eaf19d41b26fa2be25aa71b490aa0e3e549bd5567",
+      "locator": "第13屆第四選區：陳彩鳳"
+    },
+    "county-journal-alias": {
+      "url": "https://www.nantou.gov.tw/ebook/pages/ebook_131.pdf#page=23",
+      "sha256": "33a63c1a342a244080208f8e1fd9d65b52908ec502d201cd672303f39be5c14b",
+      "locator": "南投县刊2006年2月印23/PDF23，同篇正文陳採鳳、图说陳彩鳳，为同一位县议员"
+    },
+    "prior-chair": {
+      "url": "https://ntcc.digital.th.gov.tw/application.php?act=getimg&file=018c-12-08/018c-12-08-0013.jpg",
+      "sha256": "6ad92fb7d0b4fcd617e7abef14fe7dd8581793b0077b867bfdaf1240386fd8d4",
+      "locator": "第12屆第8次大会座席，印5"
+    },
+    "prior-debate": {
+      "url": "https://ntcc.digital.th.gov.tw/application.php?act=getimg&file=018c-12-08/018c-12-08-0261.jpg",
+      "sha256": "5c7155d0ec1e4eb50b9651fe3b0f78c4683118ed17ec71cd756d202737f64af3",
+      "locator": "1993-12-18第17次会议，印247，許孟映記名質詢"
+    },
+    "oath": {
+      "url": "https://ntcc.digital.th.gov.tw/application.php?act=getimg&file=018c-13-01/018c-13-01-0014.jpg",
+      "sha256": "77a10699908157ac586bb43937a5301914e7e7e5c41e3c9ee929617690972293",
+      "locator": "第13屆宣誓名册，印4"
+    }
+  },
+  "scopeGuard": "只补现任附有理由与异文；官方姓名、票数、号次、推荐及当选保持。非投票日逐日任免簿；不得类推其他人。",
+  "aggregateCheck": {
+    "source": {
+      "file": "018c-13-01/0013.jpg",
+      "printed_page": 3,
+      "date_or_range": "1994-03-01",
+      "source_kind": "第十三屆就職典禮，報十四位連任、廿三位新任",
+      "archive": "國史館臺灣文獻館／南投縣議會議事錄",
+      "url": "https://ntcc.digital.th.gov.tw/application.php?act=getimg&file=018c-13-01/018c-13-01-0013.jpg",
+      "sha256": "7a1c3255151198e078e97fda9b5e74a661d1b897f6d716991ce3f2b63bf77e17"
+    },
+    "elected": 37,
+    "reelected": 14,
+    "newlyElected": 23,
+    "notElectedIncumbents": 7,
+    "baselineMissingIncumbencyAmongWinners": 2,
+    "note": "就職總數僅作交叉核驗，不用總數識別個人"
+  },
+  "field": "incumbent_at_election",
+  "crossSources": {
+    "nccu": "本次未取得可判定兩人投票日現任的獨立記錄；不當作反證",
+    "taiwanVotes": "未取得可判定兩人投票日現任的獨立記錄；不當作反證",
+    "cec": "正式庫既有姓名、票數與當選作鍵，非兩筆當日現任的直接證明；由縣議會名錄、同屆議事錄與縣刊聯合裁定"
+  },
+  "checks": {
+    "scope": "Two fields only; names, parties, votes, winners, turnout and cached trend input signature unchanged.",
+    "releaseProof": "https://github.com/AlexWei2048/taiwan-map-painter/issues/901#issuecomment-7801743111",
+    "sourcePr": 409,
+    "formerAcceptedFieldsUntouched": 15
+  }
+}

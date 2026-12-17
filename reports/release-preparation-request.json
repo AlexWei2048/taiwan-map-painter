@@ -1,24 +1,15 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "group-closure-receipts-125-127-454",
-  "release": "release/20261217-verified-kinmen-lienchiang-closures",
-  "base": "bfb8df6c73f7da66af4849ee89a90294c8995bd6",
+  "reviewRevision": "1994-nantou-council-two-independently-reviewed-incumbencies",
+  "release": "release/20261217-nantou-1994-incumbency",
+  "base": "916aa0d5452c00e5943bca03cf24d8c10c9b3032",
   "acceptedCandidates": [
     {
-      "commit": "9bd5e8318afba43c0a54e9a2a44850caecf58724",
-      "scope": "Verified delivery scope of #125 only; no production data changes."
-    },
-    {
-      "commit": "db536eed398b3e13e0a8b1af096b9a2c5ee4ee0f",
-      "scope": "Verified delivery scope of #127 only; no production data changes."
-    },
-    {
-      "commit": "af6630faeb243536d19502c4839f54bd94b01fff",
-      "scope": "Verified delivery scope of #454 only; no production data changes."
+      "commit": "cbc99b41c9926b359f0f7e5dcadf1c21816f4509",
+      "scope": "#409 historical incumbent review; adopt exact two supplemental alias crosswalk fields only; no votes, winners, parties or geography changes."
     }
   ],
   "remaining": [
-    "Original results, turnout, candidacy, statutory nominations and recorded conflicts outside the submitted scopes stay in the task queue.",
-    "#127/#454 duplication is not a new data contribution. Do not close either before the existing guarded workflow checks the exact heads and locks."
+    "Do not infer incumbency for any candidate outside these two keys. #409 closure handled separately only after exact public verification."
   ]
 }
