@@ -270,3 +270,7 @@ TaiwanVotes 四份 CSV 的共同覆盖字段逐格相符。新北第 12、13 选
 离线复算：`python3 scripts/build_1998_hsinchu_source_returns.py --check`。
 
 来源：視覺化速查選舉資料庫（taiwanvotes.tw）[2026-12-15 分发及授权](https://www.taiwanvotes.tw/download/#license)，北京时间 2026-12-18 取得。整理层为 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，上游中选会资料适用[政府资料开放授权条款第 1 版](https://data.gov.tw/license)。本项目仅重组字段、标记统计粒度并添加原 CSV 行号，未改票值。
+
+### 2015 年彰化线西乡长重行选举（独立下载）
+
+2015 年 2 月 7 日第 17 届线西乡长重行选举的[官方逐所票表整理（JSON）](../assets/historical-re-elections/2015-xianxi-township.json)及[投开票原表（PDF）](../sources/history-expansion/research/2015-xianxi-township-re-election/604-precincts.pdf)。12 所、3 位候选人；8 个村的表格由原件明列的村名分组加总，未拆票，不代表当届村界已经核实。原 2014 年定期选举与同日立法机构民代补选不变；本场不纳入两者的目录或统计，不用于填色。

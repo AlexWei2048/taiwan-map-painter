@@ -1,0 +1,300 @@
+{
+  "schema_version": 1,
+  "base_commit": "ce05b41c9fd753224091032fd65236642b3282a5",
+  "storage_status": "research_handoff_not_production",
+  "contest": {
+    "id": "rerun:township:2015-02-07:彰化县:線西鄉",
+    "date": "2015-02-07",
+    "office": "township",
+    "historical_county": "彰化縣",
+    "district": "線西鄉",
+    "term": 17,
+    "seats": 1,
+    "nature": "re-election",
+    "exclude_from_by_election_catalog": true,
+    "exclude_from_by_election_denominator": true,
+    "old_value": null,
+    "notes": "前次当选人就职前去世。选务机关当届公告作重行选举；不覆盖2014-11-29结果，不与2000、2007缺额补选混用。同日彰化第4选区立委缺额补选仍独立。"
+  },
+  "sources": {
+    "results": {
+      "url": "https://web.cec.gov.tw/api/file/73813d9d-25bc-408c-a07f-12edd9faa34b.pdf#page=1",
+      "locator": "第1页：重行選舉結果清冊、當選人名單、概況表",
+      "sha256": "abe86a9788f1074e92e0bf7320eca80b9e319202f5ede73b66f0acdcf8315a3b"
+    },
+    "precincts": {
+      "url": "https://web.cec.gov.tw/api/file/c7323085-79c5-4617-afb1-12c82a3a6881.pdf#page=1",
+      "locator": "第1页附件1：合计及001至012所",
+      "sha256": "cfcf306f63d763e3441ee7704dc4293853f35b01f472569baadd78e1124b9541"
+    },
+    "notice": {
+      "url": "https://web.cec.gov.tw/api/file/b1ef57f5-daf1-4f23-9ac4-151ea490a7ca.pdf#page=1",
+      "date": "2015-02-12",
+      "document_number": "彰選一字第1043150046號",
+      "sha256": "bb597e9398c5e319493c4fe5e6531c32c294a8bb512ba28c89ee362608af3b59"
+    },
+    "classification": {
+      "url": "https://web.cec.gov.tw/chec/article/5390",
+      "locator": "同一份县选委会通知区分：立委缺額補選、鄉長重行選舉"
+    },
+    "context": {
+      "url": "https://www.cna.com.tw/news/firstnews/201412035008.aspx",
+      "locator": "当选未就职；新闻标题和部分回顾使用补选泛称，不优先于当届公告"
+    }
+  },
+  "candidates": [
+    {
+      "candidate_id": "rerun:township:2015-02-07:彰化县:線西鄉:1",
+      "number": 1,
+      "name": "柯耀庭",
+      "gender": "男",
+      "party_raw": "民主進步黨",
+      "votes": 1882,
+      "elected": false,
+      "incumbent": null
+    },
+    {
+      "candidate_id": "rerun:township:2015-02-07:彰化县:線西鄉:2",
+      "number": 2,
+      "name": "黃浚豪",
+      "gender": "男",
+      "party_raw": "無",
+      "votes": 3040,
+      "elected": true,
+      "incumbent": null
+    },
+    {
+      "candidate_id": "rerun:township:2015-02-07:彰化县:線西鄉:3",
+      "number": 3,
+      "name": "劉彩雲",
+      "gender": "女",
+      "party_raw": "中國國民黨",
+      "votes": 2666,
+      "elected": false,
+      "incumbent": null
+    }
+  ],
+  "turnout": {
+    "station": null,
+    "village": null,
+    "candidate_votes": [
+      1882,
+      3040,
+      2666
+    ],
+    "valid_votes": 7588,
+    "invalid_votes": 121,
+    "ballots_cast": 7709,
+    "issued_not_cast": 0,
+    "issued": 7709,
+    "unused": 5696,
+    "registered_voters": 13405,
+    "turnout_pct_printed": "57.51%"
+  },
+  "precincts": [
+    {
+      "station": "001",
+      "village": "線西村",
+      "candidate_votes": [
+        120,
+        252,
+        165
+      ],
+      "valid_votes": 537,
+      "invalid_votes": 10,
+      "ballots_cast": 547,
+      "issued_not_cast": 0,
+      "issued": 547,
+      "unused": 450,
+      "registered_voters": 997,
+      "turnout_pct_printed": "54.86%"
+    },
+    {
+      "station": "002",
+      "village": "線西村",
+      "candidate_votes": [
+        117,
+        361,
+        152
+      ],
+      "valid_votes": 630,
+      "invalid_votes": 9,
+      "ballots_cast": 639,
+      "issued_not_cast": 0,
+      "issued": 639,
+      "unused": 486,
+      "registered_voters": 1125,
+      "turnout_pct_printed": "56.80%"
+    },
+    {
+      "station": "003",
+      "village": "頂庄村",
+      "candidate_votes": [
+        128,
+        281,
+        230
+      ],
+      "valid_votes": 639,
+      "invalid_votes": 9,
+      "ballots_cast": 648,
+      "issued_not_cast": 0,
+      "issued": 648,
+      "unused": 598,
+      "registered_voters": 1246,
+      "turnout_pct_printed": "52.01%"
+    },
+    {
+      "station": "004",
+      "village": "寓埔村",
+      "candidate_votes": [
+        139,
+        330,
+        132
+      ],
+      "valid_votes": 601,
+      "invalid_votes": 15,
+      "ballots_cast": 616,
+      "issued_not_cast": 0,
+      "issued": 616,
+      "unused": 486,
+      "registered_voters": 1102,
+      "turnout_pct_printed": "55.90%"
+    },
+    {
+      "station": "005",
+      "village": "寓埔村",
+      "candidate_votes": [
+        124,
+        402,
+        128
+      ],
+      "valid_votes": 654,
+      "invalid_votes": 4,
+      "ballots_cast": 658,
+      "issued_not_cast": 0,
+      "issued": 658,
+      "unused": 406,
+      "registered_voters": 1064,
+      "turnout_pct_printed": "61.84%"
+    },
+    {
+      "station": "006",
+      "village": "塭仔村",
+      "candidate_votes": [
+        152,
+        187,
+        317
+      ],
+      "valid_votes": 656,
+      "invalid_votes": 6,
+      "ballots_cast": 662,
+      "issued_not_cast": 0,
+      "issued": 662,
+      "unused": 569,
+      "registered_voters": 1231,
+      "turnout_pct_printed": "53.78%"
+    },
+    {
+      "station": "007",
+      "village": "溝內村",
+      "candidate_votes": [
+        104,
+        296,
+        232
+      ],
+      "valid_votes": 632,
+      "invalid_votes": 12,
+      "ballots_cast": 644,
+      "issued_not_cast": 0,
+      "issued": 644,
+      "unused": 487,
+      "registered_voters": 1131,
+      "turnout_pct_printed": "56.94%"
+    },
+    {
+      "station": "008",
+      "village": "下犁村",
+      "candidate_votes": [
+        292,
+        111,
+        152
+      ],
+      "valid_votes": 555,
+      "invalid_votes": 18,
+      "ballots_cast": 573,
+      "issued_not_cast": 0,
+      "issued": 573,
+      "unused": 385,
+      "registered_voters": 958,
+      "turnout_pct_printed": "59.81%"
+    },
+    {
+      "station": "009",
+      "village": "下犁村",
+      "candidate_votes": [
+        326,
+        94,
+        156
+      ],
+      "valid_votes": 576,
+      "invalid_votes": 9,
+      "ballots_cast": 585,
+      "issued_not_cast": 0,
+      "issued": 585,
+      "unused": 327,
+      "registered_voters": 912,
+      "turnout_pct_printed": "64.14%"
+    },
+    {
+      "station": "010",
+      "village": "頂犁村",
+      "candidate_votes": [
+        83,
+        179,
+        424
+      ],
+      "valid_votes": 686,
+      "invalid_votes": 7,
+      "ballots_cast": 693,
+      "issued_not_cast": 0,
+      "issued": 693,
+      "unused": 560,
+      "registered_voters": 1253,
+      "turnout_pct_printed": "55.31%"
+    },
+    {
+      "station": "011",
+      "village": "頂犁村",
+      "candidate_votes": [
+        149,
+        178,
+        310
+      ],
+      "valid_votes": 637,
+      "invalid_votes": 10,
+      "ballots_cast": 647,
+      "issued_not_cast": 0,
+      "issued": 647,
+      "unused": 466,
+      "registered_voters": 1113,
+      "turnout_pct_printed": "58.13%"
+    },
+    {
+      "station": "012",
+      "village": "德興村",
+      "candidate_votes": [
+        148,
+        369,
+        268
+      ],
+      "valid_votes": 785,
+      "invalid_votes": 12,
+      "ballots_cast": 797,
+      "issued_not_cast": 0,
+      "issued": 797,
+      "unused": 476,
+      "registered_voters": 1273,
+      "turnout_pct_printed": "62.61%"
+    }
+  ]
+}

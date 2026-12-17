@@ -1,10 +1,20 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "20261218-hsinchu-1998-download-returns",
-  "release": "release/20261218-hsinchu-1998-download-returns",
-  "base": "c3c6ec5994b52c58b6a0351e76f3d9967a0ff854",
+  "reviewRevision": "20261218-xianxi-rerun-and-kinmen-archive",
+  "release": "release/20261218-xianxi-rerun-and-kinmen-archive",
+  "base": "d470a000b031d65d0699d8dac3cb55e564baad46",
   "acceptedCandidates": [
-    {"commit": "f43df40beaf0b2603ac7e781c4a3acd14f1998e9", "scope": "#637 证据续件7821784561；1998新竹县24场候选票，415村里×票种及山地第10区7条乡镇合报，作为独立下载，不修改上级票、覆盖率、映射与地图。"}
+    {
+      "commit": "d6845ed90a7d33c5893bff7c108a042f772dc90d",
+      "scope": "#604 仅独立下载：2015-02-07线西乡长重行选举，官方12所与36候选票格、84个统计栏；8原表标注村组为派生小计，另列不重复计。"
+    },
+    {
+      "commit": "8fef776dcf374ad5d49819f74b46c5cb0dcdcf92",
+      "scope": "#557 只归档3件固定研究证据；3个现任字段已线上，不重导、不直接结案。"
+    }
   ],
-  "remaining": ["#637余添棟投票日任免与初始当选/就任口径，仍无足够原件。", "逐所、投票统计、当届村里名录、代码、边界与映射另核。", "政大与TaiwanVotes同口径记录不作为独立双源，加总同中选会正式上级对照不等于签章村里原件。"]
+  "remaining": [
+    "#604 逐人投票日在任、当届村里代码和准确边界未获证据；不改变定期与补选分母。",
+    "#557 烈屿与其他候选人或票表属于独立缺口，保持待核；结案待受控流程核验。"
+  ]
 }
