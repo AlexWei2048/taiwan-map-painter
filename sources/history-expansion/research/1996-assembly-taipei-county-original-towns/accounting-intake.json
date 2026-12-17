@@ -1,0 +1,1254 @@
+{
+  "taskKey": "regular:3e07c72dcc96322d399ed8b3",
+  "date": "1996-03-23",
+  "office": "national-assembly",
+  "ballot": "regional",
+  "countyAsPrinted": "臺北縣",
+  "sourceTarget": "sources/history-expansion/national-assembly-1996-regional-raw-reconciled.json",
+  "dataScope": "optional ballot accounting only; no edits to candidate votes, labels or boundary geometry",
+  "sourceDigest": "d052de5c500a779a08f4b2d7b4a25ef6c57511049eb48f26054821223e01f7bd",
+  "newOptionalCells": 108,
+  "printedRateArchiveOnlyCells": 36,
+  "unchangedCoreCells": 144,
+  "counter": {
+    "districtVoteCells": 59,
+    "townVoteCells": 227,
+    "alreadyPresentOptional": 0,
+    "explicitZerosInNewOptional": 18
+  },
+  "countyControlOnly": {
+    "registered_voters": 2116627,
+    "ballots_cast": 1628709,
+    "valid_votes": 1572400,
+    "invalid_votes": 56309,
+    "issued_not_cast": 19,
+    "issued_ballots": 1628728,
+    "unused_ballots": 487899
+  },
+  "rows": [
+    {
+      "code": "03|001|01|004|0000",
+      "districtCode": "03|001|01",
+      "level": "town",
+      "nameAsPrinted": "土城市",
+      "baselineTownName": "土城市",
+      "pointer": "/districts/5/towns/3",
+      "printedPage": 409,
+      "pdfPage": 1,
+      "tableName": "原臺北縣區域代表開票統計",
+      "evidenceId": "tp-vote-accounting",
+      "unchangedCore": {
+        "registered_voters": 113251,
+        "ballots_cast": 86350,
+        "valid_votes": 83688,
+        "invalid_votes": 2662
+      },
+      "optionalDeltas": {
+        "issued_not_cast": {
+          "operation": "add_only_if_absent",
+          "value": 3
+        },
+        "issued_ballots": {
+          "operation": "add_only_if_absent",
+          "value": 86353
+        },
+        "unused_ballots": {
+          "operation": "add_only_if_absent",
+          "value": 26898
+        }
+      },
+      "printedTurnoutPercent": "76.25",
+      "printedRateArchiveOnly": true
+    },
+    {
+      "code": "03|001|01|001|0000",
+      "districtCode": "03|001|01",
+      "level": "town",
+      "nameAsPrinted": "樹林鎮",
+      "baselineTownName": "樹林市",
+      "pointer": "/districts/5/towns/0",
+      "printedPage": 409,
+      "pdfPage": 1,
+      "tableName": "原臺北縣區域代表開票統計",
+      "evidenceId": "tp-vote-accounting",
+      "unchangedCore": {
+        "registered_voters": 80359,
+        "ballots_cast": 62907,
+        "valid_votes": 61217,
+        "invalid_votes": 1690
+      },
+      "optionalDeltas": {
+        "issued_not_cast": {
+          "operation": "add_only_if_absent",
+          "value": 2
+        },
+        "issued_ballots": {
+          "operation": "add_only_if_absent",
+          "value": 62909
+        },
+        "unused_ballots": {
+          "operation": "add_only_if_absent",
+          "value": 17450
+        }
+      },
+      "printedTurnoutPercent": "78.28",
+      "printedRateArchiveOnly": true
+    },
+    {
+      "code": "03|001|01|002|0000",
+      "districtCode": "03|001|01",
+      "level": "town",
+      "nameAsPrinted": "鶯歌鎮",
+      "baselineTownName": "鶯歌鎮",
+      "pointer": "/districts/5/towns/1",
+      "printedPage": 409,
+      "pdfPage": 1,
+      "tableName": "原臺北縣區域代表開票統計",
+      "evidenceId": "tp-vote-accounting",
+      "unchangedCore": {
+        "registered_voters": 43184,
+        "ballots_cast": 34208,
+        "valid_votes": 33155,
+        "invalid_votes": 1053
+      },
+      "optionalDeltas": {
+        "issued_not_cast": {
+          "operation": "add_only_if_absent",
+          "value": 0
+        },
+        "issued_ballots": {
+          "operation": "add_only_if_absent",
+          "value": 34208
+        },
+        "unused_ballots": {
+          "operation": "add_only_if_absent",
+          "value": 8976
+        }
+      },
+      "printedTurnoutPercent": "79.21",
+      "printedRateArchiveOnly": true
+    },
+    {
+      "code": "03|001|01|003|0000",
+      "districtCode": "03|001|01",
+      "level": "town",
+      "nameAsPrinted": "三峽鎮",
+      "baselineTownName": "三峽鎮",
+      "pointer": "/districts/5/towns/2",
+      "printedPage": 409,
+      "pdfPage": 1,
+      "tableName": "原臺北縣區域代表開票統計",
+      "evidenceId": "tp-vote-accounting",
+      "unchangedCore": {
+        "registered_voters": 44836,
+        "ballots_cast": 34346,
+        "valid_votes": 33334,
+        "invalid_votes": 1012
+      },
+      "optionalDeltas": {
+        "issued_not_cast": {
+          "operation": "add_only_if_absent",
+          "value": 0
+        },
+        "issued_ballots": {
+          "operation": "add_only_if_absent",
+          "value": 34346
+        },
+        "unused_ballots": {
+          "operation": "add_only_if_absent",
+          "value": 10490
+        }
+      },
+      "printedTurnoutPercent": "76.60",
+      "printedRateArchiveOnly": true
+    },
+    {
+      "code": "03|001|01",
+      "districtCode": "03|001|01",
+      "level": "district",
+      "nameAsPrinted": "合計",
+      "baselineTownName": null,
+      "pointer": "/districts/5",
+      "printedPage": 409,
+      "pdfPage": 1,
+      "tableName": "原臺北縣區域代表開票統計",
+      "evidenceId": "tp-vote-accounting",
+      "unchangedCore": {
+        "registered_voters": 281630,
+        "ballots_cast": 217811,
+        "valid_votes": 211394,
+        "invalid_votes": 6417
+      },
+      "optionalDeltas": {
+        "issued_not_cast": {
+          "operation": "add_only_if_absent",
+          "value": 5
+        },
+        "issued_ballots": {
+          "operation": "add_only_if_absent",
+          "value": 217816
+        },
+        "unused_ballots": {
+          "operation": "add_only_if_absent",
+          "value": 63814
+        }
+      },
+      "printedTurnoutPercent": "77.34",
+      "printedRateArchiveOnly": true
+    },
+    {
+      "code": "03|001|02|005|0000",
+      "districtCode": "03|001|02",
+      "level": "town",
+      "nameAsPrinted": "板橋市",
+      "baselineTownName": "板橋市",
+      "pointer": "/districts/6/towns/0",
+      "printedPage": 409,
+      "pdfPage": 1,
+      "tableName": "原臺北縣區域代表開票統計",
+      "evidenceId": "tp-vote-accounting",
+      "unchangedCore": {
+        "registered_voters": 334033,
+        "ballots_cast": 256663,
+        "valid_votes": 247908,
+        "invalid_votes": 8755
+      },
+      "optionalDeltas": {
+        "issued_not_cast": {
+          "operation": "add_only_if_absent",
+          "value": 3
+        },
+        "issued_ballots": {
+          "operation": "add_only_if_absent",
+          "value": 256666
+        },
+        "unused_ballots": {
+          "operation": "add_only_if_absent",
+          "value": 77367
+        }
+      },
+      "printedTurnoutPercent": "76.84",
+      "printedRateArchiveOnly": true
+    },
+    {
+      "code": "03|001|02",
+      "districtCode": "03|001|02",
+      "level": "district",
+      "nameAsPrinted": "合計",
+      "baselineTownName": null,
+      "pointer": "/districts/6",
+      "printedPage": 409,
+      "pdfPage": 1,
+      "tableName": "原臺北縣區域代表開票統計",
+      "evidenceId": "tp-vote-accounting",
+      "unchangedCore": {
+        "registered_voters": 334033,
+        "ballots_cast": 256663,
+        "valid_votes": 247908,
+        "invalid_votes": 8755
+      },
+      "optionalDeltas": {
+        "issued_not_cast": {
+          "operation": "add_only_if_absent",
+          "value": 3
+        },
+        "issued_ballots": {
+          "operation": "add_only_if_absent",
+          "value": 256666
+        },
+        "unused_ballots": {
+          "operation": "add_only_if_absent",
+          "value": 77367
+        }
+      },
+      "printedTurnoutPercent": "76.84",
+      "printedRateArchiveOnly": true
+    },
+    {
+      "code": "03|001|03|006|0000",
+      "districtCode": "03|001|03",
+      "level": "town",
+      "nameAsPrinted": "三重市",
+      "baselineTownName": "三重市",
+      "pointer": "/districts/7/towns/0",
+      "printedPage": 409,
+      "pdfPage": 1,
+      "tableName": "原臺北縣區域代表開票統計",
+      "evidenceId": "tp-vote-accounting",
+      "unchangedCore": {
+        "registered_voters": 244603,
+        "ballots_cast": 189801,
+        "valid_votes": 182974,
+        "invalid_votes": 6827
+      },
+      "optionalDeltas": {
+        "issued_not_cast": {
+          "operation": "add_only_if_absent",
+          "value": 1
+        },
+        "issued_ballots": {
+          "operation": "add_only_if_absent",
+          "value": 189802
+        },
+        "unused_ballots": {
+          "operation": "add_only_if_absent",
+          "value": 54801
+        }
+      },
+      "printedTurnoutPercent": "77.60",
+      "printedRateArchiveOnly": true
+    },
+    {
+      "code": "03|001|03|007|0000",
+      "districtCode": "03|001|03",
+      "level": "town",
+      "nameAsPrinted": "蘆洲鄉",
+      "baselineTownName": "蘆洲市",
+      "pointer": "/districts/7/towns/1",
+      "printedPage": 409,
+      "pdfPage": 1,
+      "tableName": "原臺北縣區域代表開票統計",
+      "evidenceId": "tp-vote-accounting",
+      "unchangedCore": {
+        "registered_voters": 82555,
+        "ballots_cast": 63950,
+        "valid_votes": 61727,
+        "invalid_votes": 2223
+      },
+      "optionalDeltas": {
+        "issued_not_cast": {
+          "operation": "add_only_if_absent",
+          "value": 1
+        },
+        "issued_ballots": {
+          "operation": "add_only_if_absent",
+          "value": 63951
+        },
+        "unused_ballots": {
+          "operation": "add_only_if_absent",
+          "value": 18604
+        }
+      },
+      "printedTurnoutPercent": "77.46",
+      "printedRateArchiveOnly": true
+    },
+    {
+      "code": "03|001|03|008|0000",
+      "districtCode": "03|001|03",
+      "level": "town",
+      "nameAsPrinted": "八里鄉",
+      "baselineTownName": "八里鄉",
+      "pointer": "/districts/7/towns/2",
+      "printedPage": 409,
+      "pdfPage": 1,
+      "tableName": "原臺北縣區域代表開票統計",
+      "evidenceId": "tp-vote-accounting",
+      "unchangedCore": {
+        "registered_voters": 14370,
+        "ballots_cast": 11282,
+        "valid_votes": 10868,
+        "invalid_votes": 414
+      },
+      "optionalDeltas": {
+        "issued_not_cast": {
+          "operation": "add_only_if_absent",
+          "value": 0
+        },
+        "issued_ballots": {
+          "operation": "add_only_if_absent",
+          "value": 11282
+        },
+        "unused_ballots": {
+          "operation": "add_only_if_absent",
+          "value": 3088
+        }
+      },
+      "printedTurnoutPercent": "78.51",
+      "printedRateArchiveOnly": true
+    },
+    {
+      "code": "03|001|03",
+      "districtCode": "03|001|03",
+      "level": "district",
+      "nameAsPrinted": "合計",
+      "baselineTownName": null,
+      "pointer": "/districts/7",
+      "printedPage": 409,
+      "pdfPage": 1,
+      "tableName": "原臺北縣區域代表開票統計",
+      "evidenceId": "tp-vote-accounting",
+      "unchangedCore": {
+        "registered_voters": 341528,
+        "ballots_cast": 265033,
+        "valid_votes": 255569,
+        "invalid_votes": 9464
+      },
+      "optionalDeltas": {
+        "issued_not_cast": {
+          "operation": "add_only_if_absent",
+          "value": 2
+        },
+        "issued_ballots": {
+          "operation": "add_only_if_absent",
+          "value": 265035
+        },
+        "unused_ballots": {
+          "operation": "add_only_if_absent",
+          "value": 76493
+        }
+      },
+      "printedTurnoutPercent": "77.60",
+      "printedRateArchiveOnly": true
+    },
+    {
+      "code": "03|001|04|009|0000",
+      "districtCode": "03|001|04",
+      "level": "town",
+      "nameAsPrinted": "新莊市",
+      "baselineTownName": "新莊市",
+      "pointer": "/districts/8/towns/0",
+      "printedPage": 410,
+      "pdfPage": 2,
+      "tableName": "原臺北縣區域代表開票統計",
+      "evidenceId": "tp-vote-accounting",
+      "unchangedCore": {
+        "registered_voters": 200236,
+        "ballots_cast": 153087,
+        "valid_votes": 147186,
+        "invalid_votes": 5901
+      },
+      "optionalDeltas": {
+        "issued_not_cast": {
+          "operation": "add_only_if_absent",
+          "value": 1
+        },
+        "issued_ballots": {
+          "operation": "add_only_if_absent",
+          "value": 153088
+        },
+        "unused_ballots": {
+          "operation": "add_only_if_absent",
+          "value": 47148
+        }
+      },
+      "printedTurnoutPercent": "76.45",
+      "printedRateArchiveOnly": true
+    },
+    {
+      "code": "03|001|04|010|0000",
+      "districtCode": "03|001|04",
+      "level": "town",
+      "nameAsPrinted": "五股鄉",
+      "baselineTownName": "五股鄉",
+      "pointer": "/districts/8/towns/1",
+      "printedPage": 410,
+      "pdfPage": 2,
+      "tableName": "原臺北縣區域代表開票統計",
+      "evidenceId": "tp-vote-accounting",
+      "unchangedCore": {
+        "registered_voters": 35196,
+        "ballots_cast": 27385,
+        "valid_votes": 26672,
+        "invalid_votes": 713
+      },
+      "optionalDeltas": {
+        "issued_not_cast": {
+          "operation": "add_only_if_absent",
+          "value": 0
+        },
+        "issued_ballots": {
+          "operation": "add_only_if_absent",
+          "value": 27385
+        },
+        "unused_ballots": {
+          "operation": "add_only_if_absent",
+          "value": 7811
+        }
+      },
+      "printedTurnoutPercent": "77.81",
+      "printedRateArchiveOnly": true
+    },
+    {
+      "code": "03|001|04|011|0000",
+      "districtCode": "03|001|04",
+      "level": "town",
+      "nameAsPrinted": "泰山鄉",
+      "baselineTownName": "泰山鄉",
+      "pointer": "/districts/8/towns/2",
+      "printedPage": 410,
+      "pdfPage": 2,
+      "tableName": "原臺北縣區域代表開票統計",
+      "evidenceId": "tp-vote-accounting",
+      "unchangedCore": {
+        "registered_voters": 35857,
+        "ballots_cast": 28487,
+        "valid_votes": 27549,
+        "invalid_votes": 938
+      },
+      "optionalDeltas": {
+        "issued_not_cast": {
+          "operation": "add_only_if_absent",
+          "value": 0
+        },
+        "issued_ballots": {
+          "operation": "add_only_if_absent",
+          "value": 28487
+        },
+        "unused_ballots": {
+          "operation": "add_only_if_absent",
+          "value": 7370
+        }
+      },
+      "printedTurnoutPercent": "79.45",
+      "printedRateArchiveOnly": true
+    },
+    {
+      "code": "03|001|04|012|0000",
+      "districtCode": "03|001|04",
+      "level": "town",
+      "nameAsPrinted": "林口鄉",
+      "baselineTownName": "林口鄉",
+      "pointer": "/districts/8/towns/3",
+      "printedPage": 410,
+      "pdfPage": 2,
+      "tableName": "原臺北縣區域代表開票統計",
+      "evidenceId": "tp-vote-accounting",
+      "unchangedCore": {
+        "registered_voters": 25699,
+        "ballots_cast": 19763,
+        "valid_votes": 18975,
+        "invalid_votes": 788
+      },
+      "optionalDeltas": {
+        "issued_not_cast": {
+          "operation": "add_only_if_absent",
+          "value": 1
+        },
+        "issued_ballots": {
+          "operation": "add_only_if_absent",
+          "value": 19764
+        },
+        "unused_ballots": {
+          "operation": "add_only_if_absent",
+          "value": 5935
+        }
+      },
+      "printedTurnoutPercent": "76.90",
+      "printedRateArchiveOnly": true
+    },
+    {
+      "code": "03|001|04",
+      "districtCode": "03|001|04",
+      "level": "district",
+      "nameAsPrinted": "合計",
+      "baselineTownName": null,
+      "pointer": "/districts/8",
+      "printedPage": 410,
+      "pdfPage": 2,
+      "tableName": "原臺北縣區域代表開票統計",
+      "evidenceId": "tp-vote-accounting",
+      "unchangedCore": {
+        "registered_voters": 296988,
+        "ballots_cast": 228722,
+        "valid_votes": 220382,
+        "invalid_votes": 8340
+      },
+      "optionalDeltas": {
+        "issued_not_cast": {
+          "operation": "add_only_if_absent",
+          "value": 2
+        },
+        "issued_ballots": {
+          "operation": "add_only_if_absent",
+          "value": 228724
+        },
+        "unused_ballots": {
+          "operation": "add_only_if_absent",
+          "value": 68264
+        }
+      },
+      "printedTurnoutPercent": "77.01",
+      "printedRateArchiveOnly": true
+    },
+    {
+      "code": "03|001|05|013|0000",
+      "districtCode": "03|001|05",
+      "level": "town",
+      "nameAsPrinted": "中和市",
+      "baselineTownName": "中和市",
+      "pointer": "/districts/9/towns/0",
+      "printedPage": 410,
+      "pdfPage": 2,
+      "tableName": "原臺北縣區域代表開票統計",
+      "evidenceId": "tp-vote-accounting",
+      "unchangedCore": {
+        "registered_voters": 258114,
+        "ballots_cast": 198203,
+        "valid_votes": 191374,
+        "invalid_votes": 6829
+      },
+      "optionalDeltas": {
+        "issued_not_cast": {
+          "operation": "add_only_if_absent",
+          "value": 1
+        },
+        "issued_ballots": {
+          "operation": "add_only_if_absent",
+          "value": 198204
+        },
+        "unused_ballots": {
+          "operation": "add_only_if_absent",
+          "value": 59910
+        }
+      },
+      "printedTurnoutPercent": "76.79",
+      "printedRateArchiveOnly": true
+    },
+    {
+      "code": "03|001|05|014|0000",
+      "districtCode": "03|001|05",
+      "level": "town",
+      "nameAsPrinted": "永和市",
+      "baselineTownName": "永和市",
+      "pointer": "/districts/9/towns/1",
+      "printedPage": 410,
+      "pdfPage": 2,
+      "tableName": "原臺北縣區域代表開票統計",
+      "evidenceId": "tp-vote-accounting",
+      "unchangedCore": {
+        "registered_voters": 156979,
+        "ballots_cast": 121459,
+        "valid_votes": 117697,
+        "invalid_votes": 3762
+      },
+      "optionalDeltas": {
+        "issued_not_cast": {
+          "operation": "add_only_if_absent",
+          "value": 0
+        },
+        "issued_ballots": {
+          "operation": "add_only_if_absent",
+          "value": 121459
+        },
+        "unused_ballots": {
+          "operation": "add_only_if_absent",
+          "value": 35520
+        }
+      },
+      "printedTurnoutPercent": "77.37",
+      "printedRateArchiveOnly": true
+    },
+    {
+      "code": "03|001|05",
+      "districtCode": "03|001|05",
+      "level": "district",
+      "nameAsPrinted": "合計",
+      "baselineTownName": null,
+      "pointer": "/districts/9",
+      "printedPage": 410,
+      "pdfPage": 2,
+      "tableName": "原臺北縣區域代表開票統計",
+      "evidenceId": "tp-vote-accounting",
+      "unchangedCore": {
+        "registered_voters": 415093,
+        "ballots_cast": 319662,
+        "valid_votes": 309071,
+        "invalid_votes": 10591
+      },
+      "optionalDeltas": {
+        "issued_not_cast": {
+          "operation": "add_only_if_absent",
+          "value": 1
+        },
+        "issued_ballots": {
+          "operation": "add_only_if_absent",
+          "value": 319663
+        },
+        "unused_ballots": {
+          "operation": "add_only_if_absent",
+          "value": 95430
+        }
+      },
+      "printedTurnoutPercent": "77.01",
+      "printedRateArchiveOnly": true
+    },
+    {
+      "code": "03|001|06|015|0000",
+      "districtCode": "03|001|06",
+      "level": "town",
+      "nameAsPrinted": "新店市",
+      "baselineTownName": "新店市",
+      "pointer": "/districts/10/towns/0",
+      "printedPage": 410,
+      "pdfPage": 2,
+      "tableName": "原臺北縣區域代表開票統計",
+      "evidenceId": "tp-vote-accounting",
+      "unchangedCore": {
+        "registered_voters": 172907,
+        "ballots_cast": 129946,
+        "valid_votes": 125958,
+        "invalid_votes": 3988
+      },
+      "optionalDeltas": {
+        "issued_not_cast": {
+          "operation": "add_only_if_absent",
+          "value": 0
+        },
+        "issued_ballots": {
+          "operation": "add_only_if_absent",
+          "value": 129946
+        },
+        "unused_ballots": {
+          "operation": "add_only_if_absent",
+          "value": 42961
+        }
+      },
+      "printedTurnoutPercent": "75.15",
+      "printedRateArchiveOnly": true
+    },
+    {
+      "code": "03|001|06|016|0000",
+      "districtCode": "03|001|06",
+      "level": "town",
+      "nameAsPrinted": "深坑鄉",
+      "baselineTownName": "深坑鄉",
+      "pointer": "/districts/10/towns/1",
+      "printedPage": 410,
+      "pdfPage": 2,
+      "tableName": "原臺北縣區域代表開票統計",
+      "evidenceId": "tp-vote-accounting",
+      "unchangedCore": {
+        "registered_voters": 11764,
+        "ballots_cast": 9122,
+        "valid_votes": 8739,
+        "invalid_votes": 383
+      },
+      "optionalDeltas": {
+        "issued_not_cast": {
+          "operation": "add_only_if_absent",
+          "value": 0
+        },
+        "issued_ballots": {
+          "operation": "add_only_if_absent",
+          "value": 9122
+        },
+        "unused_ballots": {
+          "operation": "add_only_if_absent",
+          "value": 2642
+        }
+      },
+      "printedTurnoutPercent": "77.54",
+      "printedRateArchiveOnly": true
+    },
+    {
+      "code": "03|001|06|017|0000",
+      "districtCode": "03|001|06",
+      "level": "town",
+      "nameAsPrinted": "石碇鄉",
+      "baselineTownName": "石碇鄉",
+      "pointer": "/districts/10/towns/2",
+      "printedPage": 410,
+      "pdfPage": 2,
+      "tableName": "原臺北縣區域代表開票統計",
+      "evidenceId": "tp-vote-accounting",
+      "unchangedCore": {
+        "registered_voters": 5966,
+        "ballots_cast": 4452,
+        "valid_votes": 4305,
+        "invalid_votes": 147
+      },
+      "optionalDeltas": {
+        "issued_not_cast": {
+          "operation": "add_only_if_absent",
+          "value": 0
+        },
+        "issued_ballots": {
+          "operation": "add_only_if_absent",
+          "value": 4452
+        },
+        "unused_ballots": {
+          "operation": "add_only_if_absent",
+          "value": 1514
+        }
+      },
+      "printedTurnoutPercent": "74.62",
+      "printedRateArchiveOnly": true
+    },
+    {
+      "code": "03|001|06|018|0000",
+      "districtCode": "03|001|06",
+      "level": "town",
+      "nameAsPrinted": "坪林鄉",
+      "baselineTownName": "坪林鄉",
+      "pointer": "/districts/10/towns/3",
+      "printedPage": 410,
+      "pdfPage": 2,
+      "tableName": "原臺北縣區域代表開票統計",
+      "evidenceId": "tp-vote-accounting",
+      "unchangedCore": {
+        "registered_voters": 4623,
+        "ballots_cast": 3185,
+        "valid_votes": 3026,
+        "invalid_votes": 159
+      },
+      "optionalDeltas": {
+        "issued_not_cast": {
+          "operation": "add_only_if_absent",
+          "value": 0
+        },
+        "issued_ballots": {
+          "operation": "add_only_if_absent",
+          "value": 3185
+        },
+        "unused_ballots": {
+          "operation": "add_only_if_absent",
+          "value": 1438
+        }
+      },
+      "printedTurnoutPercent": "68.89",
+      "printedRateArchiveOnly": true
+    },
+    {
+      "code": "03|001|06|019|0000",
+      "districtCode": "03|001|06",
+      "level": "town",
+      "nameAsPrinted": "烏來鄉",
+      "baselineTownName": "烏來鄉",
+      "pointer": "/districts/10/towns/4",
+      "printedPage": 410,
+      "pdfPage": 2,
+      "tableName": "原臺北縣區域代表開票統計",
+      "evidenceId": "tp-vote-accounting",
+      "unchangedCore": {
+        "registered_voters": 1399,
+        "ballots_cast": 1054,
+        "valid_votes": 1020,
+        "invalid_votes": 34
+      },
+      "optionalDeltas": {
+        "issued_not_cast": {
+          "operation": "add_only_if_absent",
+          "value": 0
+        },
+        "issued_ballots": {
+          "operation": "add_only_if_absent",
+          "value": 1054
+        },
+        "unused_ballots": {
+          "operation": "add_only_if_absent",
+          "value": 345
+        }
+      },
+      "printedTurnoutPercent": "75.34",
+      "printedRateArchiveOnly": true
+    },
+    {
+      "code": "03|001|06",
+      "districtCode": "03|001|06",
+      "level": "district",
+      "nameAsPrinted": "合計",
+      "baselineTownName": null,
+      "pointer": "/districts/10",
+      "printedPage": 410,
+      "pdfPage": 2,
+      "tableName": "原臺北縣區域代表開票統計",
+      "evidenceId": "tp-vote-accounting",
+      "unchangedCore": {
+        "registered_voters": 196659,
+        "ballots_cast": 147759,
+        "valid_votes": 143048,
+        "invalid_votes": 4711
+      },
+      "optionalDeltas": {
+        "issued_not_cast": {
+          "operation": "add_only_if_absent",
+          "value": 0
+        },
+        "issued_ballots": {
+          "operation": "add_only_if_absent",
+          "value": 147759
+        },
+        "unused_ballots": {
+          "operation": "add_only_if_absent",
+          "value": 48900
+        }
+      },
+      "printedTurnoutPercent": "75.13",
+      "printedRateArchiveOnly": true
+    },
+    {
+      "code": "03|001|07|020|0000",
+      "districtCode": "03|001|07",
+      "level": "town",
+      "nameAsPrinted": "淡水鎮",
+      "baselineTownName": "淡水鎮",
+      "pointer": "/districts/11/towns/0",
+      "printedPage": 411,
+      "pdfPage": 3,
+      "tableName": "原臺北縣區域代表開票統計",
+      "evidenceId": "tp-vote-accounting",
+      "unchangedCore": {
+        "registered_voters": 63957,
+        "ballots_cast": 50914,
+        "valid_votes": 48091,
+        "invalid_votes": 2823
+      },
+      "optionalDeltas": {
+        "issued_not_cast": {
+          "operation": "add_only_if_absent",
+          "value": 0
+        },
+        "issued_ballots": {
+          "operation": "add_only_if_absent",
+          "value": 50914
+        },
+        "unused_ballots": {
+          "operation": "add_only_if_absent",
+          "value": 13043
+        }
+      },
+      "printedTurnoutPercent": "79.61",
+      "printedRateArchiveOnly": true
+    },
+    {
+      "code": "03|001|07|021|0000",
+      "districtCode": "03|001|07",
+      "level": "town",
+      "nameAsPrinted": "汐止鎮",
+      "baselineTownName": "汐止市",
+      "pointer": "/districts/11/towns/1",
+      "printedPage": 411,
+      "pdfPage": 3,
+      "tableName": "原臺北縣區域代表開票統計",
+      "evidenceId": "tp-vote-accounting",
+      "unchangedCore": {
+        "registered_voters": 79636,
+        "ballots_cast": 61298,
+        "valid_votes": 59062,
+        "invalid_votes": 2236
+      },
+      "optionalDeltas": {
+        "issued_not_cast": {
+          "operation": "add_only_if_absent",
+          "value": 1
+        },
+        "issued_ballots": {
+          "operation": "add_only_if_absent",
+          "value": 61299
+        },
+        "unused_ballots": {
+          "operation": "add_only_if_absent",
+          "value": 18337
+        }
+      },
+      "printedTurnoutPercent": "76.97",
+      "printedRateArchiveOnly": true
+    },
+    {
+      "code": "03|001|07|022|0000",
+      "districtCode": "03|001|07",
+      "level": "town",
+      "nameAsPrinted": "瑞芳鎮",
+      "baselineTownName": "瑞芳鎮",
+      "pointer": "/districts/11/towns/2",
+      "printedPage": 411,
+      "pdfPage": 3,
+      "tableName": "原臺北縣區域代表開票統計",
+      "evidenceId": "tp-vote-accounting",
+      "unchangedCore": {
+        "registered_voters": 36275,
+        "ballots_cast": 26855,
+        "valid_votes": 25970,
+        "invalid_votes": 885
+      },
+      "optionalDeltas": {
+        "issued_not_cast": {
+          "operation": "add_only_if_absent",
+          "value": 0
+        },
+        "issued_ballots": {
+          "operation": "add_only_if_absent",
+          "value": 26855
+        },
+        "unused_ballots": {
+          "operation": "add_only_if_absent",
+          "value": 9420
+        }
+      },
+      "printedTurnoutPercent": "74.03",
+      "printedRateArchiveOnly": true
+    },
+    {
+      "code": "03|001|07|023|0000",
+      "districtCode": "03|001|07",
+      "level": "town",
+      "nameAsPrinted": "三芝鄉",
+      "baselineTownName": "三芝鄉",
+      "pointer": "/districts/11/towns/3",
+      "printedPage": 411,
+      "pdfPage": 3,
+      "tableName": "原臺北縣區域代表開票統計",
+      "evidenceId": "tp-vote-accounting",
+      "unchangedCore": {
+        "registered_voters": 12946,
+        "ballots_cast": 11094,
+        "valid_votes": 10405,
+        "invalid_votes": 689
+      },
+      "optionalDeltas": {
+        "issued_not_cast": {
+          "operation": "add_only_if_absent",
+          "value": 0
+        },
+        "issued_ballots": {
+          "operation": "add_only_if_absent",
+          "value": 11094
+        },
+        "unused_ballots": {
+          "operation": "add_only_if_absent",
+          "value": 1852
+        }
+      },
+      "printedTurnoutPercent": "85.69",
+      "printedRateArchiveOnly": true
+    },
+    {
+      "code": "03|001|07|024|0000",
+      "districtCode": "03|001|07",
+      "level": "town",
+      "nameAsPrinted": "石門鄉",
+      "baselineTownName": "石門鄉",
+      "pointer": "/districts/11/towns/4",
+      "printedPage": 411,
+      "pdfPage": 3,
+      "tableName": "原臺北縣區域代表開票統計",
+      "evidenceId": "tp-vote-accounting",
+      "unchangedCore": {
+        "registered_voters": 7053,
+        "ballots_cast": 5734,
+        "valid_votes": 5524,
+        "invalid_votes": 210
+      },
+      "optionalDeltas": {
+        "issued_not_cast": {
+          "operation": "add_only_if_absent",
+          "value": 3
+        },
+        "issued_ballots": {
+          "operation": "add_only_if_absent",
+          "value": 5737
+        },
+        "unused_ballots": {
+          "operation": "add_only_if_absent",
+          "value": 1316
+        }
+      },
+      "printedTurnoutPercent": "81.30",
+      "printedRateArchiveOnly": true
+    },
+    {
+      "code": "03|001|07|025|0000",
+      "districtCode": "03|001|07",
+      "level": "town",
+      "nameAsPrinted": "平溪鄉",
+      "baselineTownName": "平溪鄉",
+      "pointer": "/districts/11/towns/5",
+      "printedPage": 411,
+      "pdfPage": 3,
+      "tableName": "原臺北縣區域代表開票統計",
+      "evidenceId": "tp-vote-accounting",
+      "unchangedCore": {
+        "registered_voters": 5100,
+        "ballots_cast": 3593,
+        "valid_votes": 3468,
+        "invalid_votes": 125
+      },
+      "optionalDeltas": {
+        "issued_not_cast": {
+          "operation": "add_only_if_absent",
+          "value": 1
+        },
+        "issued_ballots": {
+          "operation": "add_only_if_absent",
+          "value": 3594
+        },
+        "unused_ballots": {
+          "operation": "add_only_if_absent",
+          "value": 1506
+        }
+      },
+      "printedTurnoutPercent": "70.45",
+      "printedRateArchiveOnly": true
+    },
+    {
+      "code": "03|001|07|026|0000",
+      "districtCode": "03|001|07",
+      "level": "town",
+      "nameAsPrinted": "雙溪鄉",
+      "baselineTownName": "雙溪鄉",
+      "pointer": "/districts/11/towns/6",
+      "printedPage": 411,
+      "pdfPage": 3,
+      "tableName": "原臺北縣區域代表開票統計",
+      "evidenceId": "tp-vote-accounting",
+      "unchangedCore": {
+        "registered_voters": 8347,
+        "ballots_cast": 6022,
+        "valid_votes": 5908,
+        "invalid_votes": 114
+      },
+      "optionalDeltas": {
+        "issued_not_cast": {
+          "operation": "add_only_if_absent",
+          "value": 0
+        },
+        "issued_ballots": {
+          "operation": "add_only_if_absent",
+          "value": 6022
+        },
+        "unused_ballots": {
+          "operation": "add_only_if_absent",
+          "value": 2325
+        }
+      },
+      "printedTurnoutPercent": "72.15",
+      "printedRateArchiveOnly": true
+    },
+    {
+      "code": "03|001|07|027|0000",
+      "districtCode": "03|001|07",
+      "level": "town",
+      "nameAsPrinted": "貢寮鄉",
+      "baselineTownName": "貢寮鄉",
+      "pointer": "/districts/11/towns/7",
+      "printedPage": 411,
+      "pdfPage": 3,
+      "tableName": "原臺北縣區域代表開票統計",
+      "evidenceId": "tp-vote-accounting",
+      "unchangedCore": {
+        "registered_voters": 10348,
+        "ballots_cast": 7055,
+        "valid_votes": 6826,
+        "invalid_votes": 229
+      },
+      "optionalDeltas": {
+        "issued_not_cast": {
+          "operation": "add_only_if_absent",
+          "value": 1
+        },
+        "issued_ballots": {
+          "operation": "add_only_if_absent",
+          "value": 7056
+        },
+        "unused_ballots": {
+          "operation": "add_only_if_absent",
+          "value": 3292
+        }
+      },
+      "printedTurnoutPercent": "68.18",
+      "printedRateArchiveOnly": true
+    },
+    {
+      "code": "03|001|07|028|0000",
+      "districtCode": "03|001|07",
+      "level": "town",
+      "nameAsPrinted": "金山鄉",
+      "baselineTownName": "金山鄉",
+      "pointer": "/districts/11/towns/8",
+      "printedPage": 411,
+      "pdfPage": 3,
+      "tableName": "原臺北縣區域代表開票統計",
+      "evidenceId": "tp-vote-accounting",
+      "unchangedCore": {
+        "registered_voters": 13439,
+        "ballots_cast": 10311,
+        "valid_votes": 9952,
+        "invalid_votes": 359
+      },
+      "optionalDeltas": {
+        "issued_not_cast": {
+          "operation": "add_only_if_absent",
+          "value": 0
+        },
+        "issued_ballots": {
+          "operation": "add_only_if_absent",
+          "value": 10311
+        },
+        "unused_ballots": {
+          "operation": "add_only_if_absent",
+          "value": 3128
+        }
+      },
+      "printedTurnoutPercent": "76.72",
+      "printedRateArchiveOnly": true
+    },
+    {
+      "code": "03|001|07|029|0000",
+      "districtCode": "03|001|07",
+      "level": "town",
+      "nameAsPrinted": "萬里鄉",
+      "baselineTownName": "萬里鄉",
+      "pointer": "/districts/11/towns/9",
+      "printedPage": 411,
+      "pdfPage": 3,
+      "tableName": "原臺北縣區域代表開票統計",
+      "evidenceId": "tp-vote-accounting",
+      "unchangedCore": {
+        "registered_voters": 13595,
+        "ballots_cast": 10183,
+        "valid_votes": 9822,
+        "invalid_votes": 361
+      },
+      "optionalDeltas": {
+        "issued_not_cast": {
+          "operation": "add_only_if_absent",
+          "value": 0
+        },
+        "issued_ballots": {
+          "operation": "add_only_if_absent",
+          "value": 10183
+        },
+        "unused_ballots": {
+          "operation": "add_only_if_absent",
+          "value": 3412
+        }
+      },
+      "printedTurnoutPercent": "74.90",
+      "printedRateArchiveOnly": true
+    },
+    {
+      "code": "03|001|07",
+      "districtCode": "03|001|07",
+      "level": "district",
+      "nameAsPrinted": "合計",
+      "baselineTownName": null,
+      "pointer": "/districts/11",
+      "printedPage": 411,
+      "pdfPage": 3,
+      "tableName": "原臺北縣區域代表開票統計",
+      "evidenceId": "tp-vote-accounting",
+      "unchangedCore": {
+        "registered_voters": 250696,
+        "ballots_cast": 193059,
+        "valid_votes": 185028,
+        "invalid_votes": 8031
+      },
+      "optionalDeltas": {
+        "issued_not_cast": {
+          "operation": "add_only_if_absent",
+          "value": 6
+        },
+        "issued_ballots": {
+          "operation": "add_only_if_absent",
+          "value": 193065
+        },
+        "unused_ballots": {
+          "operation": "add_only_if_absent",
+          "value": 57631
+        }
+      },
+      "printedTurnoutPercent": "77.01",
+      "printedRateArchiveOnly": true
+    }
+  ]
+}
