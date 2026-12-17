@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "20261217-tainan-828-ten-positive-reporting",
-  "release": "release/20261217-tainan-828-ten-positive-reporting",
-  "base": "edabac5bdec4aaf58ddab13709bce79eaa36bc01",
+  "reviewRevision": "20261217-tainan-828-scoped-closure",
+  "release": "release/20261217-tainan-828-scoped-closure",
+  "base": "ea835139ec74680772609291e88a9c19685d161b",
   "acceptedCandidates": [
     {
       "commit": "25b7ae503cfc557424194bf046707fe936aa8cfe",
-      "scope": "2026 台南原印平地6、山地4组，40项统计；两票种20所控制，不增加候选票或原地理映射。"
+      "scope": "#828 原印统计范围结案及9项补充证据归档；不直接新增正式票数或地图。"
     }
   ],
   "remaining": [
-    "上线后另做 #828 完整交付范围裁定；不动 #832 北斗不明辖区，不以原印里名认定边界。"
+    "#832北斗仍缺最终辖区原件；其他独立历史边界和映射缺口不关闭。"
   ]
 }
