@@ -1,24 +1,18 @@
 {
   "schemaVersion": 1,
-  "release": "release/20261216-printed-supplement-cache",
-  "base": "48e10aaff908aae708ac0407ecc4c5e669e784fc",
+  "release": "release/20261217-taipei-council-incumbency",
+  "base": "59b0e81114dcb3f5817148820d79e9c6f7c9258e",
   "applyTainanGenderCorrection": false,
   "applyCouncilZeroQuotaGroups": false,
   "applyPr157TaoyuanQuota": false,
   "applyPr634MiaoliNotices": false,
   "acceptedCandidates": [
     {
-      "commit": "c04bca55ae36c43f6baed2c4c6f38df700f3dd3c",
-      "scope": "101 original printed reporting units, 404 statistics fields, 154 control station-ballots; official ZIP independently replayed across 2552 rows; 92 printed zero groups and 9 separate original-vs-partial scopes; no new votes, village mapping or boundaries. Replay 49598252047, stage 49599152892 17/17, village audit 0 errors."
-    },
-    {
-      "commit": "4182705c0bed8fccc8e6927dad65d25f00539f22",
-      "scope": "Four partial review receipts; all remaining scopes retained and closureApproved=false; stage run 49599152892 verified fixed-baseline cache. Runtime fingerprints of #873/#777 revalidated against scoped changes and passing existing-station tests."
+      "commit": "419dab48a3835b65c00714adcb46c35d9b1df81b",
+      "scope": "PR #599: 83 previously unknown historical incumbency fields, two same-term council rolls and initial winner list. All 11 original files reverified; no candidate metadata or votes changed."
     }
   ],
   "remaining": [
-    "regenerate all independent reports and derived caches; full release CI and live verification",
-    "Preserve historical reporting proof files, use combined derived download without counting duplicates",
-    "No automatic research closure, no new legal village mapping or boundaries"
+    "release-ready and compare-visuals on final prepared head; publish and verify"
   ]
 }

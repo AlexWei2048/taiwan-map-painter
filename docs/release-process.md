@@ -19,7 +19,7 @@
 2. 独立重放原件、逐票种核对候选票格、四项统计、投开票所辖里与上级；当届边界和参考几何分开。运行适用专项测试。逐文件与最新 main 三方合并；共享 manifest、台账、审计不能取任一旧分支整份覆盖。
 3. 同一批次在 release 分支运行生成报告流程；定期、补选、村里各自审计，保留人工研究和历史说明。涉及旧证据导入时，使用相应的手工 replay 工作流；所有生成工作只提交发布分支，不推 main。用正常非强制推送避免并行覆盖，基线变化须重新整合。生成器由 GITHUB_TOKEN 推分支后，可能不会自动产生可满足 PR 门槛的检查；在生成结束后由正式发布执行者 创建/更新发布 PR，核对 PR 最新 head 的真实检查，必要时重新触发 PR 同步（不得把手工 dispatch 的独立结果冒充 PR 门槛）。
 4. 生成和专项测试通过后开一个 release PR（不要每次研究提交触发整套浏览器）。对 main 的发布 PR 运行一次网站回归、一次视觉回归。PR 新 head 自动取消同一 PR 旧运行；不同 PR 不互相取消。完整回归仍包括所有 Chromium 分组、村里和补选浏览器、Firefox/WebKit、性能、数据审计、计算与源数据约束，保留报告和截图。性能、搜索、乡镇专项原工作流保留手动诊断入口。
-5. 明确检查 head、base、冲突、source replay 和必需检查 release-ready、compare-visuals 均成功。规则集未启用或无法确认时暂停合并并记录阻塞，不手工兜底。Main Release Protection Active 后，由正式发布执行者对已验收且同仓 release PR 启用原生 auto-merge（merge commit）；严格要求与 main 最新一致，其他分支及研究 PR 不启用。不得使用管理员 bypass，禁止旧分支覆盖 main。
+5. 明确检查 head、base、冲突、source replay 和必需检查 release-ready、compare-visuals 均成功。规则集未启用或无法确认时暂停合并并记录阻塞，不手工兜底。Main Release Protection Active 后，优先尝试原生 auto-merge（merge commit）。如同仓唯一 release PR 已通过所有门槛且 GitHub 原生 auto-merge 不可用，可按 Alex 2026-12-17 的授权使用普通受保护的 PR 合并接口，传入固定 expected head SHA；不得直接推 main 或忽略检查。严格要求与 main 最新一致，其他分支及研究 PR 不启用。不得使用管理员 bypass，禁止旧分支覆盖 main。
 
 ## 发布与线上核验
 
