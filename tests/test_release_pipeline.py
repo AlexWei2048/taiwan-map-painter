@@ -5,6 +5,7 @@ import unittest
 from unittest.mock import patch
 import hashlib
 import io
+from urllib.error import HTTPError
 
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 def load(name):
@@ -50,4 +51,28 @@ class ReleaseTests(unittest.TestCase):
         self.assertIn('git merge-base --is-ancestor origin/main HEAD',p)
         self.assertIn('HEAD:refs/heads/$GITHUB_REF_NAME',p)
         self.assertNotIn('HEAD:main',p)
+    def test_guarded_intent_waits_for_rest_visibility_and_checks_identity(self):
+        m=load('pr_guarded_apply')
+        good={'workflow_run':{'id':123},'name':'reconcile-123-1','expired':False}
+        missing=HTTPError('https://api.github.com/artifact',404,'not visible',None,None)
+        with patch.object(m,'get',side_effect=[missing,missing,good]) as get, patch('time.sleep') as sleep:
+            m.require_persisted_intent('9',123,'reconcile')
+            self.assertEqual(get.call_count,3)
+            self.assertTrue(all(call.args==('actions/artifacts/9',) for call in get.call_args_list))
+            self.assertEqual([call.args[0] for call in sleep.call_args_list],[2,4])
+        for wrong in [dict(good,expired=True),dict(good,name='reconcile-123-2'),dict(good,workflow_run={'id':124})]:
+            with patch.object(m,'get',return_value=wrong) as get, patch('time.sleep') as sleep:
+                with self.assertRaises(ValueError):
+                    m.require_persisted_intent('9',123,'reconcile')
+                get.assert_called_once()
+                sleep.assert_not_called()
+    def test_guarded_intent_never_applies_when_artifact_stays_missing_or_forbidden(self):
+        m=load('pr_guarded_apply')
+        for code, attempts, delays in [(404,4,[2,4,8]),(403,1,[])]:
+            error=HTTPError('https://api.github.com/artifact',code,'unavailable',None,None)
+            with patch.object(m,'get',side_effect=error) as get, patch('time.sleep') as sleep:
+                with self.assertRaises(HTTPError):
+                    m.require_persisted_intent('9',123,'reconcile')
+                self.assertEqual(get.call_count,attempts)
+                self.assertEqual([call.args[0] for call in sleep.call_args_list],delays)
 if __name__=='__main__':unittest.main()

@@ -4,6 +4,8 @@ import os
 from pathlib import Path
 import subprocess
 import sys
+import time
+from urllib.error import HTTPError
 
 from pr_close_batch import POLICY, REPO, require
 from pr_dispatch import OUT, get
@@ -40,6 +42,23 @@ def select(policy, receipts, snapshot, events):
     return ready[:limit]
 
 
+def require_persisted_intent(artifact_id, run, job):
+    require(job in ('acceptance','reconcile'), 'unexpected job')
+    path = 'actions/artifacts/' + str(int(artifact_id))
+    # The upload service can acknowledge an artifact before the REST metadata is visible.
+    for delay in (0, 2, 4, 8):
+        if delay:
+            time.sleep(delay)
+        try:
+            artifact = get(path)
+            break
+        except HTTPError as exc:
+            if exc.code != 404 or delay == 8:
+                raise
+    require(artifact['workflow_run']['id']==run and artifact['name']==f'{job}-{run}-1'
+            and not artifact['expired'], 'intent not persisted')
+
+
 def main():
     policy = json.loads(Path(POLICY).read_text())
     snapshot = json.loads((OUT/'inventory.json').read_text())
@@ -65,12 +84,7 @@ def main():
         return
     require(sys.argv[1:]==['apply'] and json.loads((OUT/'intent.json').read_text())==batch,
             'missing prior intent')
-    artifact = get('actions/artifacts/'+str(int(os.environ['INTENT_ID'])))
-    run = int(os.environ['GITHUB_RUN_ID'])
-    job = os.environ['GITHUB_JOB']
-    require(job in ('acceptance','reconcile'), 'unexpected job')
-    require(artifact['workflow_run']['id']==run and artifact['name']==f'{job}-{run}-1'
-            and not artifact['expired'], 'intent not persisted')
+    require_persisted_intent(os.environ['INTENT_ID'], int(os.environ['GITHUB_RUN_ID']), os.environ['GITHUB_JOB'])
     live = int((OUT/'live-run').read_text())
     subprocess.run([sys.executable,'scripts/pr_close_batch.py','--inventory',str(OUT/'inventory.json'),
                     '--current-live-run',str(live),'--journal','batch-journal.jsonl',
