@@ -1,18 +1,14 @@
 {
   "schemaVersion": 1,
-  "release": "release/20261217-taipei-council-incumbency",
-  "base": "59b0e81114dcb3f5817148820d79e9c6f7c9258e",
-  "applyTainanGenderCorrection": false,
-  "applyCouncilZeroQuotaGroups": false,
-  "applyPr157TaoyuanQuota": false,
-  "applyPr634MiaoliNotices": false,
+  "release": "release/20261217-hsinchu-city-indigenous-precincts",
+  "base": "6efe440679cff9a0f416ae70e2c01da4e2355ba7",
   "acceptedCandidates": [
     {
-      "commit": "419dab48a3835b65c00714adcb46c35d9b1df81b",
-      "scope": "PR #599: 83 previously unknown historical incumbency fields, two same-term council rolls and initial winner list. All 11 original files reverified; no candidate metadata or votes changed."
+      "commit": "339bea4a4b7cba71dee7bfbe4bd8280fe60586b7",
+      "scope": "#761: verified Hsinchu City 2026 plains and mountain council station archive, 718 station/ballot keys, 2513 vote cells, 2872 statistics. Existing reporting units and village maps unchanged."
     }
   ],
   "remaining": [
-    "release-ready and compare-visuals on final prepared head; publish and verify"
+    "verify release-ready and compare-visuals, confirm Pages/verify-live and separately review remaining research scope before closure"
   ]
 }
