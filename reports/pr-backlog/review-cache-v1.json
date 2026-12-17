@@ -6823,6 +6823,251 @@
         "原件未覆盖的身份字段与选区公告",
         "只结原1994乡镇长附属统计。两处原印差、埔里草屯率差和完整候选人票表留作证据，不覆盖既有口径。"
       ]
+    },
+    {
+      "number": 497,
+      "head": "c9525f5459335efa43f4833b34f2d9416beca84f",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一发布执行者）",
+      "reviewId": "20261218-closure-497-verified-original-scope",
+      "reviewedAtMain": "b40a49fc94ea98b9bb5f72aebff5e7fb7503a0a7",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "regular:f73b2c0752e7d94b2237bf22"
+      ],
+      "remaining": [],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "ceec84856d07070ea3279f101fcbcd49840c5e5c"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261218-daren-lienchiang-497-456-archive.json",
+          "blob": "de81dfbed3d36e2e08c833d186c00855d00cd081"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "a5cfc45ccf28c25b97b56279b8d66ad9025ad0a1"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "cb3d6466be67779f1eabc51200dfbf554c3589c8"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/1990-1994-taitung-daren-yearbook.md",
+          "blob": "841d4f3590f6ee25d612611909aa66e01e1f0f16"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1990-1994-taitung-daren-yearbook/1990-profile.csv",
+          "blob": "b63412f40714849d612af4b0872a1660928856b7"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1990-1994-taitung-daren-yearbook/YEARBOOK-SERIES-HANDOFF.md",
+          "blob": "3fab87f943861884229650459dbf548fec7a34df"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1990-1994-taitung-daren-yearbook/daren108.xls",
+          "blob": "05b00cf9911ad254bc3efa3edd114876f1767252"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1990-1994-taitung-daren-yearbook/earlier-series.json",
+          "blob": "a25e25a99daad397da1644821e734fcc569c6882"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1990-1994-taitung-daren-yearbook/evidence.json",
+          "blob": "73f297c97e14a1e8b9dee4dba8a2fb518b378149"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1990-1994-taitung-daren-yearbook/verify-yearbook-series.py",
+          "blob": "f940d56951a83dfb6843b64847e0dd26b1826dbb"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1990-1994-taitung-daren-yearbook/verify.py",
+          "blob": "f637531ed45b4a5368d8849140cc42951d5dc383"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-1994.json",
+          "blob": "125be3151d0321eabbbfb7b11a04b95b3efaf4ee"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-1998.json",
+          "blob": "c48d770280f510f24869cc3ca72f2f878215abdc"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-by-elections.json",
+          "blob": "07d2cce6901a1812fb5260c30b194305724aca08"
+        }
+      ],
+      "release": {
+        "releasePR": 1024,
+        "releaseHead": "578d70809840fefa2f5a50a1fe858bac4671875c",
+        "mergeSha": "b40a49fc94ea98b9bb5f72aebff5e7fb7503a0a7",
+        "regressionRun": 50112144398,
+        "visualRun": 50112144148,
+        "pagesRun": 50114038044,
+        "verifyLiveRun": 50114040329
+      },
+      "review": {
+        "scopeProof": "reports/research-handoffs/20261218-daren-lienchiang-497-456-archive.json",
+        "adoptionPR": 500,
+        "netNew": 0
+      },
+      "exclusions": [
+        "1990四项及人口统计按已采纳公所年报概况；1994原印2937只作暂存，疑似串用三项不填；1998、2011正式值不变。七份同系列并非七个独立来源。"
+      ]
+    },
+    {
+      "number": 456,
+      "head": "c609247a5c4c1dfc6a47cfcd7f462390c62e8555",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一发布执行者）",
+      "reviewId": "20261218-closure-456-verified-original-scope",
+      "reviewedAtMain": "b40a49fc94ea98b9bb5f72aebff5e7fb7503a0a7",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "regular:1991-12-21:national-assembly:regional:lienchiang:local-research"
+      ],
+      "remaining": [],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "ceec84856d07070ea3279f101fcbcd49840c5e5c"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261218-daren-lienchiang-497-456-archive.json",
+          "blob": "de81dfbed3d36e2e08c833d186c00855d00cd081"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "a5cfc45ccf28c25b97b56279b8d66ad9025ad0a1"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "cb3d6466be67779f1eabc51200dfbf554c3589c8"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261208-lienchiang1991-assembly-local-returns.md",
+          "blob": "ad0ee3163bd67107c1f30d27014af80bc32a2d30"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-lienchiang-assembly-local-returns/evidence.json",
+          "blob": "bfe373d766c5aeff74543fed0b7d7fbdf9492465"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-lienchiang-assembly-local-returns/verify.py",
+          "blob": "976db1cd9d7b9da8b2a6daea9907797de8069c05"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/research/1991-lienchiang-assembly-local-returns/newspaper-replay.json",
+          "blob": "fefef1f5be651f7209601d1f245b07a285f9b7d8"
+        }
+      ],
+      "release": {
+        "releasePR": 1001,
+        "releaseHead": "c93063dc1dbaf138366a9ace58f4c70fd8f1f996",
+        "mergeSha": "58f01da938d47c9369473612746312c45a3c7f87",
+        "regressionRun": 49997734232,
+        "visualRun": 49997734259,
+        "pagesRun": 50000157771,
+        "verifyLiveRun": 50000159594
+      },
+      "review": {
+        "scopeProof": "reports/research-handoffs/20261218-daren-lienchiang-497-456-archive.json",
+        "adoptionPR": 457,
+        "netNew": 0
+      },
+      "exclusions": [
+        "仅收录四乡12格和13个原报单位作为同期报纸证据，桥仔原空不改；未取得选委会正式逐所表、乡级三项或当届边界，不升级证据。"
+      ]
     }
   ],
   "migrationNote": "Batch2 candidate after #982 live verification; two prior scopes refreshed, two partial indigenous station scopes added, preserve remaining tasks.; the two #982 station scopes use the exact new runtime blobs, independently reviewed as reporting-only changes and tested by stage run 49599152892. All four retain remaining work."
