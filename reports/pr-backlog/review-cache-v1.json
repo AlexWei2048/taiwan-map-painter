@@ -2863,20 +2863,17 @@
       "number": 826,
       "head": "bebabcaafeefd4b86f9ee2035fa03e76c598e9b7",
       "reviewActor": "main-chat",
-      "reviewedBy": "蛋卷（Alex授权的唯一发布执行者）",
-      "reviewId": "20261217-826-hsinchu-city-four-statistics-partial",
-      "reviewedAtMain": "8418219620c8a9c4c5756208f3219392d217c6b0",
+      "reviewedBy": "蛋卷（Alex 授权的唯一发布执行者）",
+      "reviewId": "20261217-hsinchu-city-761-826-scoped-closure-826",
+      "reviewedAtMain": "c567bc3a67587452877b2c168340b7116756a50d",
       "scope": "data",
       "disposition": "verified",
-      "closureApproved": false,
-      "freezeApproved": false,
+      "closureApproved": true,
+      "freezeApproved": true,
       "taskKeys": [
-        "village:2026-council-plains:10018",
-        "village:2026-council-mountain:10018"
+        "legacy-delivery:2026-council-10018-826-verified-scope"
       ],
-      "remaining": [
-        "15组原合报单位没有同口径村里对应；20个原所明确零，仅可保留在逐所层。须取得当届同票种投开票所辖区或同口径的原印全里统计。"
-      ],
+      "remaining": [],
       "dependencies": [
         {
           "kind": "rule",
@@ -2919,14 +2916,14 @@
           "blob": "65e66ee1b6823effe9b64086a82484610af8a488"
         },
         {
-          "kind": "runtime",
-          "path": "scripts/village-evaluation.cjs",
-          "blob": "ba92524e61bcbbbe99b8b0881b652051569ca8d9"
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-plains-10018.json",
+          "blob": "30838825f73bc3c4d30e378c75612f4ff396ed56"
         },
         {
-          "kind": "audit",
-          "path": "reports/village-completeness.json",
-          "blob": "f945b48844144ba963d26752e16b9da63c22f8f3"
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-mountain-10018.json",
+          "blob": "9daa3f789eff0bda0f586beb7b8f9ba8ff7d6db5"
         },
         {
           "kind": "production",
@@ -2940,13 +2937,123 @@
         },
         {
           "kind": "production",
-          "path": "assets/village-precincts/2026-council-reporting-extension-917.json",
-          "blob": "488495ce200f914dbb04c393d2fa719b94e1932c"
+          "path": "assets/village-elections/2026-council-plains/10018.json",
+          "blob": "0b5a3a0d64a2214edeffb1c87973fb8bfedb4af0"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-elections/2026-council-mountain/10018.json",
+          "blob": "f4cf125febe139b1196888a5b25ab38503a6b48a"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-indigenous-10018-intake.json",
+          "blob": "6ef424f44e2e321422812ae59614f9aabb47382f"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-elections/manifest.json",
+          "blob": "7983dcae8ae10536ff679091a886fee917e1e0b1"
+        },
+        {
+          "kind": "runtime",
+          "path": "scripts/village-evaluation.cjs",
+          "blob": "def1d6b6c11b22e5790a5b6f92062d25967d0ada"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-villages.js",
+          "blob": "594e147b24d13a079808b8ce883aba148e514cd7"
         },
         {
           "kind": "audit",
-          "path": "reports/research-handoffs/20261217-hsinchu-city-826-partial-acceptance.json",
-          "blob": "530c6992bafa2f4f54d34a5ce2e06c0727bc18c3"
+          "path": "reports/village-completeness.json",
+          "blob": "477266ca3a3df69b3e3c33530ab8bda98a7c5707"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/village-backfill-queue.json",
+          "blob": "f9aba9b08802bf3a0946dba865d379344f2e34db"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/2026-hsinchu-city-indigenous-council-villages.md",
+          "blob": "d0879e73948d968e1e876b88ba132ac0facf4fcd"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-council-villages/0210018.json",
+          "blob": "8e6e33bc32a4f1f98d63a7752428cc990c721383"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-council-villages/0210018_deptLiNeighbor.json",
+          "blob": "f5702222858ba2da51567d8216867d449de30541"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-council-villages/0310018.json",
+          "blob": "3bf07a99ca7349524c19e4f204a7a61fde17df4a"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-council-villages/0310018_deptLiNeighbor.json",
+          "blob": "507e1027dffd18d85b0810fcaf4c19827a4cc6de"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-council-villages/cec-source-01.tar.gz",
+          "blob": "ecfdadc7f62948279ab5ba7705d795807c8f0863"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-council-villages/cec-source-02.tar.gz",
+          "blob": "319915f55ce9889d477f1584f3154610db7c1965"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-council-villages/cec-source-03.tar.gz",
+          "blob": "bfea24589fe8fef751b82494e534e859e2253e31"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-council-villages/cec-source-04.tar.gz",
+          "blob": "be78628bc6f3f4c62d3d33877a1b6c7a53f78b32"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-council-villages/crosscheck.json",
+          "blob": "038491c0339c3b8a5d2d67c50a1d615f7dcfd9a4"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-council-villages/ledger-entry.json",
+          "blob": "df2ad80a97d7bfd1589069f5f84f30d1be73c451"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-council-villages/source-manifest.json.gz",
+          "blob": "d069cb5f9983f40f839e9f6e5ee18558cee17404"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-council-villages/station-returns.json.gz",
+          "blob": "4b7f6f27bc791057532aef1f608022ff6b35f4f9"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-council-villages/verify.py",
+          "blob": "15244f508be8c702517830a61b184e4059f6a5da"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-council-villages/village-units.json.gz",
+          "blob": "e4cd3aaf60534eb31fb088ba475ef19162dbdee6"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-council-villages/voter.json",
+          "blob": "3a407c2c98e811e8f020b007f8fd7d48807a84fe"
         },
         {
           "kind": "audit",
@@ -3027,6 +3134,31 @@
           "kind": "evidence",
           "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-explicit-zero-reporting-units/verify-county.py",
           "blob": "8dbcd3e15d261ae51e19bd06fcd04db66ea0ea23"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261217-hsinchu-city-826-partial-acceptance.json",
+          "blob": "530c6992bafa2f4f54d34a5ce2e06c0727bc18c3"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261217-hsinchu-city-indigenous-scope-archive-review.json",
+          "blob": "b10aa2e821ce9f8f09838169bc7117b63802dcbf"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/villages/2026-hsinchu-city-indigenous-council-scope-761.json",
+          "blob": "42eadd7e2b77cbd2619b5b6c6fad6bdfa24b9de6"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261217-hsinchu-city-826-held-scope.json",
+          "blob": "6dad3abc63cff2de8ba9c393535ca3cd27b2b1f4"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261217-hsinchu-city-826-held-scope-replay.py",
+          "blob": "a4a47900d9e7bd5e94f12dadcbd8fcfb4f32f087"
         }
       ],
       "release": {
@@ -3039,11 +3171,50 @@
         "verifyLiveRun": 49232450549
       },
       "review": {
-        "report": "reports/research-handoffs/20261217-hsinchu-city-826-partial-acceptance.json",
-        "fieldCount": 56,
-        "heldGroups": 15,
-        "netNew": 0
-      }
+        "formalStationAdoption": {
+          "releasePR": 994,
+          "releaseHead": "6443e696b5cced52a3f41ac8db3ff75c9d603b9f",
+          "mergeSha": "358043809964aeb058d4085a1c3b4be7d21fa1e1",
+          "regressionRun": 49974654394,
+          "visualRun": 49974654401,
+          "pagesRun": 49975917871,
+          "verifyLiveRun": 49975919257
+        },
+        "formalVillageAdoption": {
+          "releasePR": 1002,
+          "releaseHead": "5ac8bcd858d7b4558db70b4867b892e8be42d214",
+          "mergeSha": "8fd2638feb04d4eb87e6debdf45cb0c22238e74d",
+          "regressionRun": 50002215376,
+          "visualRun": 50002215443,
+          "pagesRun": 50006474431,
+          "verifyLiveRun": 50006476311
+        },
+        "formalPrintedZeroAdoption": {
+          "releasePR": 918,
+          "releaseHead": "a49405b6023ac531cd533c229862ff8c9a185885",
+          "mergeSha": "ad1ac57caa3a9877a40de9879db285865a65a863",
+          "regressionRun": 49230796470,
+          "visualRun": 49230796388,
+          "pagesRun": 49232449081,
+          "verifyLiveRun": 49232450549
+        },
+        "publicSha256AtCurrentMain": {
+          "liveplains": "b0bdb491b6a1d0a42872e43c58105d02a471295d75788cdacf5ee42021d1a3cd",
+          "livemountain": "ef4522606bb4137e6ba345b02b8827254a92940b8c03d66e828a916d6a95ad34",
+          "outplains": "b48c17af72d7291253403d6e4b24dc7a31ce900966c7e71204190eaeeadc7928",
+          "outmountain": "9ca8cb0d2eca862651f648fa41961f942cab7769436e20efffdce1cfcafaf94e",
+          "stationPlains": "677f37da2ff55868e72c36256f34d32580a9fd99c48ef81409dfb1d6a34f6673",
+          "stationMountain": "7b790bb491a37f311194859b2d7d086ef4481ee53dc2eada73af707d2b09fbc7"
+        },
+        "sourceReuse": "既有固定原件复放；新增辖里逐格对账实际重跑",
+        "scopedDecision": "#918 已覆盖 14 组原印四项 56 值；余下 15 组核实同票种转所／合报，均属于 8 个已上线合报单元，不能当整里零，不补录。",
+        "candidateEvidenceCommit": "4cc70032cfbc34bf1001d6b994f7b1ec06b555a7",
+        "formalIncrement": 0
+      },
+      "exclusions": [
+        "准确投票日历史边界和正式行政区代码仍由既有村里任务跟踪，不是这两个 PR 的交付，不作推定。",
+        "合报不拆、同号不同票种不转用、逐所原零不当整里零。"
+      ]
     },
     {
       "number": 131,
@@ -4558,6 +4729,363 @@
       },
       "exclusions": [
         "完整逐人票表、正式推薦、號次、投票日現任及原印缺值不在窄交付，不關閉任何底層資料缺口。既有待補任務識別：6324d81782f7680e149fc2bd, 771d8130bb3ff29df4b27abe"
+      ]
+    },
+    {
+      "number": 761,
+      "head": "797e496f28c0ea7091e2712840775d86d4a92f92",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex 授权的唯一发布执行者）",
+      "reviewId": "20261217-hsinchu-city-761-826-scoped-closure-761",
+      "reviewedAtMain": "c567bc3a67587452877b2c168340b7116756a50d",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "legacy-delivery:2026-council-10018-761-verified-scope"
+      ],
+      "remaining": [],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "ceec84856d07070ea3279f101fcbcd49840c5e5c"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_release_proof.py",
+          "blob": "65e66ee1b6823effe9b64086a82484610af8a488"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-plains-10018.json",
+          "blob": "30838825f73bc3c4d30e378c75612f4ff396ed56"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-mountain-10018.json",
+          "blob": "9daa3f789eff0bda0f586beb7b8f9ba8ff7d6db5"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-reporting-10018-plains.json",
+          "blob": "4b035f551c9ae0fbed2fd6c6a8acc83044720ef4"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-reporting-10018-mountain.json",
+          "blob": "e9d20a34545450dbd5cc5ab62f2cab68caf93a8a"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-elections/2026-council-plains/10018.json",
+          "blob": "0b5a3a0d64a2214edeffb1c87973fb8bfedb4af0"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-elections/2026-council-mountain/10018.json",
+          "blob": "f4cf125febe139b1196888a5b25ab38503a6b48a"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-indigenous-10018-intake.json",
+          "blob": "6ef424f44e2e321422812ae59614f9aabb47382f"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-elections/manifest.json",
+          "blob": "7983dcae8ae10536ff679091a886fee917e1e0b1"
+        },
+        {
+          "kind": "runtime",
+          "path": "scripts/village-evaluation.cjs",
+          "blob": "def1d6b6c11b22e5790a5b6f92062d25967d0ada"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-villages.js",
+          "blob": "594e147b24d13a079808b8ce883aba148e514cd7"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/village-completeness.json",
+          "blob": "477266ca3a3df69b3e3c33530ab8bda98a7c5707"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/village-backfill-queue.json",
+          "blob": "f9aba9b08802bf3a0946dba865d379344f2e34db"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/2026-hsinchu-city-indigenous-council-villages.md",
+          "blob": "d0879e73948d968e1e876b88ba132ac0facf4fcd"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-council-villages/0210018.json",
+          "blob": "8e6e33bc32a4f1f98d63a7752428cc990c721383"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-council-villages/0210018_deptLiNeighbor.json",
+          "blob": "f5702222858ba2da51567d8216867d449de30541"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-council-villages/0310018.json",
+          "blob": "3bf07a99ca7349524c19e4f204a7a61fde17df4a"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-council-villages/0310018_deptLiNeighbor.json",
+          "blob": "507e1027dffd18d85b0810fcaf4c19827a4cc6de"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-council-villages/cec-source-01.tar.gz",
+          "blob": "ecfdadc7f62948279ab5ba7705d795807c8f0863"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-council-villages/cec-source-02.tar.gz",
+          "blob": "319915f55ce9889d477f1584f3154610db7c1965"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-council-villages/cec-source-03.tar.gz",
+          "blob": "bfea24589fe8fef751b82494e534e859e2253e31"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-council-villages/cec-source-04.tar.gz",
+          "blob": "be78628bc6f3f4c62d3d33877a1b6c7a53f78b32"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-council-villages/crosscheck.json",
+          "blob": "038491c0339c3b8a5d2d67c50a1d615f7dcfd9a4"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-council-villages/ledger-entry.json",
+          "blob": "df2ad80a97d7bfd1589069f5f84f30d1be73c451"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-council-villages/source-manifest.json.gz",
+          "blob": "d069cb5f9983f40f839e9f6e5ee18558cee17404"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-council-villages/station-returns.json.gz",
+          "blob": "4b7f6f27bc791057532aef1f608022ff6b35f4f9"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-council-villages/verify.py",
+          "blob": "15244f508be8c702517830a61b184e4059f6a5da"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-council-villages/village-units.json.gz",
+          "blob": "e4cd3aaf60534eb31fb088ba475ef19162dbdee6"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-council-villages/voter.json",
+          "blob": "3a407c2c98e811e8f020b007f8fd7d48807a84fe"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/2026-hsinchu-city-indigenous-explicit-zero-reporting-units.md",
+          "blob": "2e57fa22addd0200e9333a264267c804463ea3bf"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-explicit-zero-reporting-units/INTAKE.md",
+          "blob": "b84eed6bf85ea572c506be28b909858bed351511"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-explicit-zero-reporting-units/candidate-hsinchu-city-mountain-reporting.json.gz",
+          "blob": "c76d9d1dd6056f168f1f0bedb1a6ca34bc7eb7af"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-explicit-zero-reporting-units/candidate-hsinchu-city-plains-reporting.json.gz",
+          "blob": "b1218aa459f3ae6eeeee201bca5a5a3ebbb8b78c"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-explicit-zero-reporting-units/cec-hsinchu-city-table-3-2.xls.gz",
+          "blob": "37f05f9cdbc612e93dbe2d885e4463f2c1470808"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-explicit-zero-reporting-units/fetch-inputs.sh",
+          "blob": "0ce933026e981f572444795f6dbdbcb879f14cec"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-explicit-zero-reporting-units/held-scope-and-group-differences.json.gz",
+          "blob": "1f64a371394fe138ef16a9316de41fe14fdddf6b"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-explicit-zero-reporting-units/hsinchu-intake-reconciliation.json",
+          "blob": "a2d97119739f8fa2fc005e85479cf7876bc75874"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-explicit-zero-reporting-units/metrics-and-source.json",
+          "blob": "46fb2947ec7b93760a4e9e20a5a572fa156f7769"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-explicit-zero-reporting-units/new-report-unit-statistics.json.gz",
+          "blob": "ed5d9bbbc4348bbb8090dfe39b8ef8d397c8b3cd"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-explicit-zero-reporting-units/partial-unit-replacements.json.gz",
+          "blob": "95890a0fc5a9cb9fb6bbd8f48425a8887b043a6e"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-explicit-zero-reporting-units/prepare-intake.py",
+          "blob": "b2afa6f5d47d2763885aff8a047a1f9636a65d84"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-explicit-zero-reporting-units/reconcile-north.py",
+          "blob": "24e9775cd278a271653e2e926a30155c60b323b9"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-explicit-zero-reporting-units/reference-inputs.tsv",
+          "blob": "ff9d20da4430408b9f9a040684c009b24a12b8e3"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-explicit-zero-reporting-units/research-package.json",
+          "blob": "8c5918146a4887781dd2d7724cb61501777015d9"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-explicit-zero-reporting-units/verify-county.py",
+          "blob": "8dbcd3e15d261ae51e19bd06fcd04db66ea0ea23"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261217-hsinchu-city-826-partial-acceptance.json",
+          "blob": "530c6992bafa2f4f54d34a5ce2e06c0727bc18c3"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261217-hsinchu-city-indigenous-scope-archive-review.json",
+          "blob": "b10aa2e821ce9f8f09838169bc7117b63802dcbf"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/villages/2026-hsinchu-city-indigenous-council-scope-761.json",
+          "blob": "42eadd7e2b77cbd2619b5b6c6fad6bdfa24b9de6"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261217-hsinchu-city-826-held-scope.json",
+          "blob": "6dad3abc63cff2de8ba9c393535ca3cd27b2b1f4"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261217-hsinchu-city-826-held-scope-replay.py",
+          "blob": "a4a47900d9e7bd5e94f12dadcbd8fcfb4f32f087"
+        }
+      ],
+      "release": {
+        "releasePR": 1002,
+        "releaseHead": "5ac8bcd858d7b4558db70b4867b892e8be42d214",
+        "mergeSha": "8fd2638feb04d4eb87e6debdf45cb0c22238e74d",
+        "regressionRun": 50002215376,
+        "visualRun": 50002215443,
+        "pagesRun": 50006474431,
+        "verifyLiveRun": 50006476311
+      },
+      "review": {
+        "formalStationAdoption": {
+          "releasePR": 994,
+          "releaseHead": "6443e696b5cced52a3f41ac8db3ff75c9d603b9f",
+          "mergeSha": "358043809964aeb058d4085a1c3b4be7d21fa1e1",
+          "regressionRun": 49974654394,
+          "visualRun": 49974654401,
+          "pagesRun": 49975917871,
+          "verifyLiveRun": 49975919257
+        },
+        "formalVillageAdoption": {
+          "releasePR": 1002,
+          "releaseHead": "5ac8bcd858d7b4558db70b4867b892e8be42d214",
+          "mergeSha": "8fd2638feb04d4eb87e6debdf45cb0c22238e74d",
+          "regressionRun": 50002215376,
+          "visualRun": 50002215443,
+          "pagesRun": 50006474431,
+          "verifyLiveRun": 50006476311
+        },
+        "formalPrintedZeroAdoption": {
+          "releasePR": 918,
+          "releaseHead": "a49405b6023ac531cd533c229862ff8c9a185885",
+          "mergeSha": "ad1ac57caa3a9877a40de9879db285865a65a863",
+          "regressionRun": 49230796470,
+          "visualRun": 49230796388,
+          "pagesRun": 49232449081,
+          "verifyLiveRun": 49232450549
+        },
+        "publicSha256AtCurrentMain": {
+          "liveplains": "b0bdb491b6a1d0a42872e43c58105d02a471295d75788cdacf5ee42021d1a3cd",
+          "livemountain": "ef4522606bb4137e6ba345b02b8827254a92940b8c03d66e828a916d6a95ad34",
+          "outplains": "b48c17af72d7291253403d6e4b24dc7a31ce900966c7e71204190eaeeadc7928",
+          "outmountain": "9ca8cb0d2eca862651f648fa41961f942cab7769436e20efffdce1cfcafaf94e",
+          "stationPlains": "677f37da2ff55868e72c36256f34d32580a9fd99c48ef81409dfb1d6a34f6673",
+          "stationMountain": "7b790bb491a37f311194859b2d7d086ef4481ee53dc2eada73af707d2b09fbc7"
+        },
+        "sourceReuse": "既有固定原件复放；新增辖里逐格对账实际重跑",
+        "scopedDecision": "#994 已覆盖 718 个分票种逐所记录及 2,872 四项值；#1002 已覆盖原研究 220 村里或合报组、776 候选票格和 880 统计值。8 组合报保留，10 个成对转所仅采信当届明确分票种辖里。",
+        "candidateEvidenceCommit": "4cc70032cfbc34bf1001d6b994f7b1ec06b555a7",
+        "formalIncrement": 0
+      },
+      "exclusions": [
+        "准确投票日历史边界和正式行政区代码仍由既有村里任务跟踪，不是这两个 PR 的交付，不作推定。",
+        "合报不拆、同号不同票种不转用、逐所原零不当整里零。"
       ]
     }
   ],
