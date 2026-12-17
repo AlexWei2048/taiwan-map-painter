@@ -93,7 +93,7 @@ fi
 if python3 -c 'import json,os,sys; r=json.load(open("reports/release-preparation-request.json")); sys.exit(0 if r.get("applyPr887TaoyuanElectorateSource") is True and r.get("release")==os.environ.get("GITHUB_REF_NAME") else 1)'; then
   python3 scripts/apply_pr887_taoyuan_electorate_source.py . sources/villages/2026-kaohsiung-taoyuan-electorate-887-acceptance.json --write
   python3 scripts/apply_pr887_taoyuan_electorate_source.py . sources/villages/2026-kaohsiung-taoyuan-electorate-887-acceptance.json
-  git add assets/history-2026.json assets/history-2026-availability.json
+  git add assets/history-2026.json assets/history-2026-availability.json assets/village-precincts/2026-mayor-five-city-intake.json assets/village-precincts/2026-council-intake.json assets/village-precincts/2026-miaoli-executive-intake.json assets/village-precincts/2026-yunlin-regional-intake.json
 fi
 node scripts/audit_data_completeness.cjs
 python3 - "$before" <<'PY'

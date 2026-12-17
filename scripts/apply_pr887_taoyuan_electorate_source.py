@@ -3,6 +3,7 @@ import argparse
 import copy
 import hashlib
 import json
+import re
 from pathlib import Path
 
 CONTEST='township:64000:64000370'
@@ -11,6 +12,21 @@ EXPECTED_NEW_SHA='5b0b2f3990133997c73310325722e64e0a32b410b8fba90f5f6949b09c235f
 def sha(b): return hashlib.sha256(b).hexdigest()
 def block(x):
     return ('      "registered_voters_source": '+json.dumps(x,ensure_ascii=False,indent=2).replace('\n','\n      ')).encode()
+MANIFEST_PATHS=(
+    'assets/village-precincts/2026-mayor-five-city-intake.json',
+    'assets/village-precincts/2026-council-intake.json',
+    'assets/village-precincts/2026-miaoli-executive-intake.json',
+    'assets/village-precincts/2026-yunlin-regional-intake.json',
+)
+def rebind_manifest(raw):
+    original=json.loads(raw); before=original['historySha256']
+    assert before in (EXPECTED_OLD_SHA,EXPECTED_NEW_SHA), 'unexpected live manifest snapshot'
+    if before==EXPECTED_NEW_SHA: return raw
+    token=re.compile(rb'("historySha256"\s*:\s*")'+before.encode()+rb'(")')
+    changed,n=token.subn(lambda m:m[1]+EXPECTED_NEW_SHA.encode()+m[2],raw)
+    assert n==1 and json.loads(changed)==dict(original,historySha256=EXPECTED_NEW_SHA)
+    return changed
+
 def build(raw,avail,proof):
     assert proof['contestId']==CONTEST and proof['target']=='assets/history-2026.json'
     old,new=proof['old'],proof['replacement']
@@ -46,7 +62,13 @@ if __name__=='__main__':
     b=args.root/'assets/history-2026-availability.json'
     originalA,originalB=a.read_bytes(),b.read_bytes()
     nextA,nextB=build(originalA,originalB,json.loads(args.proof.read_bytes()))
+    dependent={}
+    for name in MANIFEST_PATHS:
+        target=args.root/name; before=target.read_bytes()
+        dependent[target]=(before,rebind_manifest(before))
     if args.write:
         if nextA!=originalA:a.write_bytes(nextA)
         if nextB!=originalB:b.write_bytes(nextB)
+        for target,(before,after) in dependent.items():
+            if after!=before:target.write_bytes(after)
     print('Reviewed provenance only; numeric data unchanged. Snapshot SHA-256',sha(nextA))
