@@ -1,0 +1,57 @@
+{
+  "base": "8fd2638feb04d4eb87e6debdf45cb0c22238e74d",
+  "baseBlob": "6a6f8e9816f6913763682c0ae873a5ca759e5eda",
+  "path": "assets/history-local-council-supplement.json",
+  "changes": [
+    {
+      "contestId": "2014-council:嘉义市:regional:第1选举区",
+      "seats": 11,
+      "reservedSeats": {
+        "before": 2,
+        "after": 2
+      },
+      "runtimeSourceBefore": null,
+      "quotaSourceAfter": "https://web.cec.gov.tw/api/file/8a1b2ec1-a867-4b3a-abf5-08d73375f63b.pdf#page=14",
+      "quotaMethodAfter": "official"
+    },
+    {
+      "contestId": "2014-council:嘉义市:regional:第2选举区",
+      "seats": 13,
+      "reservedSeats": {
+        "before": 3,
+        "after": 3
+      },
+      "runtimeSourceBefore": null,
+      "quotaSourceAfter": "https://web.cec.gov.tw/api/file/8a1b2ec1-a867-4b3a-abf5-08d73375f63b.pdf#page=14",
+      "quotaMethodAfter": "official"
+    }
+  ],
+  "numericDelta": 0,
+  "reviewDate": "2026-12-17",
+  "reviewer": "蛋卷",
+  "researchPR": 154,
+  "sourceHead": "5d81fc27578523c56977e1e16e55fdbfea5575ee",
+  "partial": true,
+  "closureApproved": false,
+  "pollingDate": "2014-11-29",
+  "primarySourceDisposition": "CEC original gazette authoritative for the statutory quota; TaiwanVotes and NCCU same-field values not relied on (not represented as no_record). The published municipal election report reproduces the same gazette, not an independent witness.",
+  "evidence": [
+    {
+      "agency": "中央選舉委員會",
+      "document": "中選務字第1033150145號",
+      "physicalPage": 14,
+      "url": "https://web.cec.gov.tw/api/file/8a1b2ec1-a867-4b3a-abf5-08d73375f63b.pdf#page=14",
+      "sha256": "0cc91b59c22fcadf8f937327cf7fdd1b88d8e5d28169cfe4fffe329b8d8215a5"
+    },
+    {
+      "agency": "嘉義市選舉委員會",
+      "physicalPage": 54,
+      "printedPage": 44,
+      "url": "https://web.cec.gov.tw/api/file/b537f0f3-907f-4d01-bf0c-803147b34cbe.pdf#page=54",
+      "sha256": "15747b2e263a13108d09d432565e2c8b6cfeab8a23d21d354a8bf31e18bab4d3"
+    }
+  ],
+  "runtimeTest": "tests/chiayi-2014-quota-provenance.test.cjs",
+  "researchReceipt": "https://github.com/AlexWei2048/taiwan-map-painter/pull/154#issuecomment-7800084184",
+  "unresolved": "1989 Zhang Rongcang official party nomination remains unresolved and outside release scope; no research PR closure approval."
+}

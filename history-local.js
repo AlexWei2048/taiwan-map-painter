@@ -168,7 +168,7 @@
  async function loadSupplement(fetcher){
   if(!supplementRequest){
    supplementRequest=(async()=>{
-    const response=await fetcher(supplementUrl+'&provenance=20261127-v7');
+    const response=await fetcher(supplementUrl+'&provenance=20261217-chiayi-2014-quota');
     if(!response.ok)throw Error('历史议员补充资料 HTTP '+response.status);
     const supplement=await response.json();
     if(supplement.version!==1||!Array.isArray(supplement.paths)||!supplement.years)throw Error('历史议员补充资料不完整');
