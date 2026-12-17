@@ -3,10 +3,11 @@ import json
 import os
 from pathlib import Path
 import re
+from urllib.error import HTTPError, URLError
 from urllib.parse import quote
 from urllib.request import Request, urlopen
 
-from pr_close_batch import REPO, POLICY, assert_identity, assert_main, assert_frozen, require
+from pr_close_batch import CloseBlocked, REPO, POLICY, assert_identity, assert_main, assert_frozen, require
 from pr_dispatch import get, read
 from pr_lifecycle_scan import collect, plan
 from pr_pilot_window import authorized
@@ -17,6 +18,35 @@ from pr_review_cache import LEDGER, build_plan, git, git_blob
 def safe_ref(branch):
     return bool(re.fullmatch(r'research/[A-Za-z0-9][A-Za-z0-9._/-]*', branch)
                 and '..' not in branch and '//' not in branch and not branch.endswith('/'))
+
+
+def lock_diagnostic(reason, headers, status=None):
+    # Do not echo the GraphQL body, provider message, request headers, or credentials.
+    req_id = headers.get('X-GitHub-Request-Id', '') if headers is not None else ''
+    request = req_id if re.fullmatch(r'[0-9A-Fa-f]{2,32}(?::[0-9A-Fa-f]{2,32}){2,6}', req_id) else 'unavailable'
+    return ('protection creation not confirmed; github_reason=' + reason
+            + (f' http_status={status}' if status is not None else '') + ' request_id=' + request)
+
+
+def graphql_lock_reason(errors):
+    items = [e for e in errors if isinstance(e, dict)] if isinstance(errors, list) else []
+    msgs = ' '.join(str(e.get('message', '')) for e in items).lower()
+    codes = {str(e.get('type', '')).upper() for e in items}
+    if 'RATE_LIMITED' in codes or 'rate limit' in msgs or 'abuse detection' in msgs:
+        return 'RATE_LIMITED'
+    if ('branch protection' in msgs or 'protection rule' in msgs) and any(
+            w in msgs for w in ('maximum', 'too many', 'limit reached', 'exceeded')):
+        return 'RULE_CAPACITY_LIMIT'
+    if any(w in msgs for w in ('already exists', 'already taken', 'has already been taken')):
+        return 'RULE_ALREADY_EXISTS'
+    if codes & {'FORBIDDEN', 'UNAUTHORIZED', 'INSUFFICIENT_SCOPES'} or any(
+            w in msgs for w in ('resource not accessible', 'permission', 'not authorized')):
+        return 'GRAPHQL_ACCESS_DENIED'
+    if 'NOT_FOUND' in codes or 'could not resolve' in msgs:
+        return 'GRAPHQL_RESOURCE_NOT_FOUND'
+    if codes & {'UNPROCESSABLE', 'VALIDATION_FAILED'}:
+        return 'GRAPHQL_VALIDATION_FAILED'
+    return 'UNCLASSIFIED_GRAPHQL_ERROR'
 
 
 def create_lock(node, branch):
@@ -30,11 +60,29 @@ def create_lock(node, branch):
                   data=json.dumps(dict(query=query, variables=dict(input=inputs))).encode(),
                   headers={'Authorization':'Bearer '+os.environ['FREEZE_TOKEN'],
                            'Content-Type':'application/json'})
-    with urlopen(req,timeout=45) as response:
-        result = json.load(response)
-    require(not result.get('errors') and
-            result['data']['createBranchProtectionRule']['branchProtectionRule'] ==
-            dict(pattern=branch,lockBranch=True), 'protection creation not confirmed')
+    try:
+        with urlopen(req,timeout=45) as response:
+            headers = response.headers
+            result = json.load(response)
+    except HTTPError as exc:
+        code = exc.code
+        headers = exc.headers
+        limited = code == 429 or (code == 403 and headers is not None and
+                                  (headers.get('X-RateLimit-Remaining') == '0' or headers.get('Retry-After')))
+        reason = ('RATE_LIMITED' if limited else 'HTTP_ACCESS_DENIED' if code in (401, 403)
+                  else 'HTTP_SERVER_ERROR' if 500 <= code < 600 else 'HTTP_REQUEST_REJECTED')
+        raise CloseBlocked(lock_diagnostic(reason, headers, code)) from None
+    except (URLError, TimeoutError):
+        raise CloseBlocked(lock_diagnostic('NETWORK_ERROR', None)) from None
+    except (ValueError, UnicodeError):
+        raise CloseBlocked(lock_diagnostic('INVALID_JSON_RESPONSE', None)) from None
+    require(isinstance(result, dict), lock_diagnostic('LOCK_RESPONSE_MISMATCH', headers))
+    if result.get('errors'):
+        raise CloseBlocked(lock_diagnostic(graphql_lock_reason(result['errors']), headers))
+    data = result.get('data')
+    created = data.get('createBranchProtectionRule') if isinstance(data, dict) else None
+    rule = created.get('branchProtectionRule') if isinstance(created, dict) else None
+    require(rule == dict(pattern=branch, lockBranch=True), lock_diagnostic('LOCK_RESPONSE_MISMATCH', headers))
 
 
 def main():
