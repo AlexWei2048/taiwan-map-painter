@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-28",
+  "office": "council",
+  "grain": "original_printed_reporting_unit_not_legal_village_mapping",
+  "countyCode": "66000",
+  "ballot": "mountain",
+  "sourceArchive": {
+    "url": "https://vote.cec.gov.tw/home/assets/all.zip",
+    "sha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d"
+  },
+  "statisticsFields": [
+    "registered_voters",
+    "ballots_cast",
+    "valid_votes",
+    "invalid_votes"
+  ],
+  "units": [
+    {
+      "reportingKey": "1f7658547cde20de88f37adc",
+      "contestId": "council:66000:16",
+      "countyCode": "66000",
+      "ballot": "mountain",
+      "electionDate": "2026-11-28",
+      "nature": "regular",
+      "office": "council",
+      "researchPR": 871,
+      "researchHead": "72b3a5db735842fda9ac050935609de9c435300e",
+      "taskId": "village:2026-council-mountain:66000",
+      "townOfficial": "大安區",
+      "originalMembers": [
+        "龜売里"
+      ],
+      "rawOriginalMembers": [
+        "龜里"
+      ],
+      "scopeStatus": "original_printed_reporting_unit_not_legal_village_mapping",
+      "unitId": null,
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "originalScope": "village",
+      "fullyMappedStatisticsBefore": null,
+      "priorPartialStatistics": null,
+      "oldPartialDifferences": {},
+      "statisticsAfter": {
+        "valid_votes": 0,
+        "invalid_votes": 0,
+        "ballots_cast": 0,
+        "registered_voters": 0
+      },
+      "originalWorkbook": "全國投開票所一覽表/計票/66000臺中市/縣表3-2-66000(臺中市)-115年臺中市縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+      "workbookSha256": "d6e62ed4176adaf1c61006d09239249cafe8133b2f159565ae55d2b44658a67f",
+      "sourceArchiveSha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d",
+      "candidateVotesControlOnly": {
+        "council:66000:16:001": 0,
+        "council:66000:16:002": 0
+      },
+      "taiwanVotesCsvRows": [
+        1420,
+        1421
+      ],
+      "stationEvidence": [
+        {
+          "station": "0066",
+          "sheet": "第16選舉區",
+          "rows": [
+            78
+          ],
+          "originalLabelLines": [
+            "龜里"
+          ]
+        },
+        {
+          "station": "0067",
+          "sheet": "第16選舉區",
+          "rows": [
+            79
+          ],
+          "originalLabelLines": [
+            "龜里"
+          ]
+        }
+      ]
+    }
+  ]
+}

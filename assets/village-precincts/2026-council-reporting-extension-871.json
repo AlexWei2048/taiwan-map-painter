@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-28",
+  "office": "council",
+  "grain": "original_printed_reporting_unit_not_legal_village_mapping",
+  "baselineMain": "598da9823883e0f59ec00f0fdaafa12e08406841",
+  "researchPR": 871,
+  "researchHead": "72b3a5db735842fda9ac050935609de9c435300e",
+  "sourceArchive": {
+    "url": "https://vote.cec.gov.tw/home/assets/all.zip",
+    "sha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d"
+  },
+  "newVotes": 0,
+  "newVillageMappings": 0,
+  "newBoundaries": 0,
+  "receipt": {
+    "file": "sources/villages/2026-council-reporting-871-replay.json",
+    "sha256": "0f4127ec7dce259acfa161692f61349a92c0d47d33d5c514d1112a162d6fdb6d"
+  },
+  "files": [
+    {
+      "countyCode": "66000",
+      "ballot": "plains",
+      "file": "assets/village-precincts/2026-council-reporting-66000-plains.json",
+      "sha256": "a30c3b94d52d876a4198fd8cd54e46511140e38323d3b776d787c6ec671dc434",
+      "baseFile": null,
+      "baseSha256": null,
+      "oldRows": 0,
+      "controlFile": "assets/village-precincts/2026-council-plains.json",
+      "controlSha256": "6c06de84723b2dfdbe0f5cf96d6bb34008d7877783da71102759ce5091961617",
+      "counts": {
+        "rows": 1,
+        "statisticsFields": 4,
+        "stationRows": 2,
+        "controls": 2,
+        "zero": 1,
+        "combined": 0,
+        "noPriorPartial": 1
+      }
+    },
+    {
+      "countyCode": "66000",
+      "ballot": "mountain",
+      "file": "assets/village-precincts/2026-council-reporting-66000-mountain.json",
+      "sha256": "2f8bb7b7d66e42141a4d39e5782e6d840490af02b39c1a563da3b7b83c9feff7",
+      "baseFile": null,
+      "baseSha256": null,
+      "oldRows": 0,
+      "controlFile": "assets/village-precincts/2026-council-mountain.json",
+      "controlSha256": "5ab47a149f6decce821b3f51e5b78c321ade79006cb49add9f72550bb80143a7",
+      "counts": {
+        "rows": 1,
+        "statisticsFields": 4,
+        "stationRows": 2,
+        "controls": 2,
+        "zero": 1,
+        "combined": 0,
+        "noPriorPartial": 1
+      }
+    },
+    {
+      "countyCode": "67000",
+      "ballot": "plains",
+      "file": "assets/village-precincts/2026-council-reporting-67000-plains-expanded.json",
+      "sha256": "777805c581ff20d85ae8dfbeac723dcf5dcd017c8046596a2661e55227a62890",
+      "baseFile": "assets/village-precincts/2026-council-reporting-67000-plains.json",
+      "baseSha256": "cf832c265d15cab9dc6ae890d1f49afc9ecbf4d01159dd447d58f2bee6fdf48a",
+      "oldRows": 109,
+      "controlFile": "assets/village-precincts/2026-council-plains.json",
+      "controlSha256": "6c06de84723b2dfdbe0f5cf96d6bb34008d7877783da71102759ce5091961617",
+      "counts": {
+        "rows": 1,
+        "statisticsFields": 4,
+        "stationRows": 1,
+        "controls": 2,
+        "zero": 1,
+        "combined": 0,
+        "noPriorPartial": 1
+      }
+    },
+    {
+      "countyCode": "67000",
+      "ballot": "mountain",
+      "file": "assets/village-precincts/2026-council-reporting-67000-mountain-expanded.json",
+      "sha256": "eeac272a1354e30ffb4638d7e02650a3f4e4b9008eeb7fb22919198529259c91",
+      "baseFile": "assets/village-precincts/2026-council-reporting-67000-mountain.json",
+      "baseSha256": "a2207289d4e9f98b538c2b788465448588c32852f1419342533abd886f19c88c",
+      "oldRows": 118,
+      "controlFile": "assets/village-precincts/2026-council-mountain.json",
+      "controlSha256": "5ab47a149f6decce821b3f51e5b78c321ade79006cb49add9f72550bb80143a7",
+      "counts": {
+        "rows": 2,
+        "statisticsFields": 8,
+        "stationRows": 3,
+        "controls": 4,
+        "zero": 2,
+        "combined": 0,
+        "noPriorPartial": 2
+      }
+    },
+    {
+      "countyCode": "64000",
+      "ballot": "mountain",
+      "file": "assets/village-precincts/2026-council-reporting-64000-mountain-expanded.json",
+      "sha256": "e234f871d2bf97ed6aca6aa0be658fe747025d4337b7da89c9663f1ea0fc7079",
+      "baseFile": "assets/village-precincts/2026-council-reporting-64000-mountain.json",
+      "baseSha256": "c52743ba8073eab42765da2169cb1505374962e45357abaf2ffff8fc0b157474",
+      "oldRows": 293,
+      "controlFile": "assets/village-precincts/2026-council-mountain.json",
+      "controlSha256": "5ab47a149f6decce821b3f51e5b78c321ade79006cb49add9f72550bb80143a7",
+      "counts": {
+        "rows": 1,
+        "statisticsFields": 4,
+        "stationRows": 1,
+        "controls": 2,
+        "zero": 1,
+        "combined": 0,
+        "noPriorPartial": 1
+      }
+    },
+    {
+      "countyCode": "10007",
+      "ballot": "mountain",
+      "file": "assets/village-precincts/2026-council-reporting-10007-mountain-expanded.json",
+      "sha256": "f80cc83f8cbae6272a5cb76b66655f90d24284f552f2f9830a93c2c28275492d",
+      "baseFile": "assets/village-precincts/2026-council-reporting-10007-mountain.json",
+      "baseSha256": "7f8d2de69e298b8e509bc375ea97457060c958c68a5dcbb25f92ae2102968ed7",
+      "oldRows": 165,
+      "controlFile": "assets/village-precincts/2026-council-mountain.json",
+      "controlSha256": "5ab47a149f6decce821b3f51e5b78c321ade79006cb49add9f72550bb80143a7",
+      "counts": {
+        "rows": 1,
+        "statisticsFields": 4,
+        "stationRows": 1,
+        "controls": 8,
+        "zero": 1,
+        "combined": 0,
+        "noPriorPartial": 1
+      }
+    }
+  ],
+  "totals": {
+    "rows": 7,
+    "statisticsFields": 28,
+    "stationRows": 10,
+    "controls": 20,
+    "zero": 7,
+    "combined": 0,
+    "noPriorPartial": 7
+  }
+}
