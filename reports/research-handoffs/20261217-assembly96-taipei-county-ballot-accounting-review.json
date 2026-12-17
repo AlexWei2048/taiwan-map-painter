@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "reviewScope": "optional_accounting_only",
+  "candidateOnly": true,
+  "office": "national-assembly",
+  "pollingDate": "1996-03-23",
+  "ballot": "regional",
+  "county": "臺北縣",
+  "research": {
+    "pr": 345,
+    "head": "a0b5e6354e5de0809aceff72165acd83a21b5981"
+  },
+  "base": "699f328899f868e7bd189e93a79e740da233787c",
+  "productionPath": "sources/history-expansion/national-assembly-1996-regional-raw-reconciled.json",
+  "candidateBlob": "8b8c7b6c6a05056132edad20770b255ebe8c39ba",
+  "verified": {
+    "taskId": "regular:3e07c72dcc96322d399ed8b3",
+    "baseBlob": "994abdda3df052249f0645458c6bfc211677cc0b",
+    "sourceSHA256": "d052de5c500a779a08f4b2d7b4a25ef6c57511049eb48f26054821223e01f7bd",
+    "units": 36,
+    "fields": 108,
+    "zeros": 18,
+    "voteCells": 286,
+    "coreCells": 144,
+    "sourceRatesArchiveOnly": 36,
+    "countyControlOnly": {
+      "registered_voters": 2116627,
+      "ballots_cast": 1628709,
+      "valid_votes": 1572400,
+      "invalid_votes": 56309,
+      "issued_not_cast": 19,
+      "issued_ballots": 1628728,
+      "unused_ballots": 487899
+    },
+    "closureNotProposed": true
+  },
+  "evidence": {
+    "id": "tp-vote-accounting",
+    "source": "臺北縣選舉委員會",
+    "url": "https://web.cec.gov.tw/api/file/98b14b7c-1f22-4ec3-992f-bcf3e80d9f89.pdf",
+    "blob": "c0d710ec04182c4e2ed47c48e2280ae45eee4ffc",
+    "pdfPages": [
+      1,
+      2,
+      3
+    ],
+    "printedPages": [
+      409,
+      410,
+      411
+    ],
+    "canonicalReplaySHA256": "25adbbb6bbe98a972fefcbfa567aa05bfa6f3362733aff9de6d133c682e055b7"
+  },
+  "sourceReview": {
+    "nccu": {
+      "status": "unchecked",
+      "scope": "Public candidate totals listing checked; no accounting columns in that listing. Detailed optional data not presumed absent.",
+      "url": "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=K9AA%3EI8888888888iii%28%28"
+    },
+    "taiwanVotes": {
+      "status": "unchecked",
+      "scope": "Public download catalogue checked; not a verified accounting table.",
+      "url": "https://www.taiwanvotes.tw/download/"
+    },
+    "cec": {
+      "status": "unchecked",
+      "scope": "National candidate results checked; local CEC official returns directly encode the optional values (external evidence). National data raw accounting equivalence not yet verified.",
+      "url": "https://db.cec.gov.tw/ElecTable/Election/ElecTickets?areaCode=00&cityCode=001&dataLevel=A&dataType=tickets&deptCode=000&legisId=N1&liCode=0000&prvCode=03&subjectId=N0&themeId=040a6f261826dc8c7f3a8c15c679e4ef&typeId=ELC"
+    }
+  },
+  "excludes": [
+    "County-level 7-column arithmetic subtotal is control only",
+    "36 printed turnout percentages are archive only",
+    "No vote counts, four core fields, voter eligibility, historical labels or exact geographic boundaries changed",
+    "No claim of web UI display, new formal data or disposition of general #345 scope"
+  ],
+  "threeSourceAssessment": {
+    "fields": [
+      "issued_not_cast",
+      "issued_ballots",
+      "unused_ballots"
+    ],
+    "scope": "36 original Taipei County March 23, 1996 regional Assembly units only",
+    "nccu": {
+      "status": "no_record",
+      "scope": "1996 contest total listing and all seven published township candidate returns only; published outputs contain candidate vote/percentage but not these three accounting columns.",
+      "urls": [
+        "https://vote.nccu.edu.tw/cec/vote31.asp?pass1=K9AA%3EI%3E%3A8989888888",
+        "https://vote.nccu.edu.tw/cec/vote31.asp?pass1=K9AA%3EI%3E%3A898%3A888888",
+        "https://vote.nccu.edu.tw/cec/vote31.asp?pass1=K9AA%3EI%3E%3A898%3B888888",
+        "https://vote.nccu.edu.tw/cec/vote31.asp?pass1=K9AA%3EI%3E%3A898%3C888888",
+        "https://vote.nccu.edu.tw/cec/vote31.asp?pass1=K9AA%3EI%3E%3A898%3D888888",
+        "https://vote.nccu.edu.tw/cec/vote31.asp?pass1=K9AA%3EI%3E%3A898%3E888888",
+        "https://vote.nccu.edu.tw/cec/vote31.asp?pass1=K9AA%3EI%3E%3A898%3F888888"
+      ]
+    },
+    "taiwanVotes": {
+      "status": "no_record",
+      "scope": "National Assembly is not listed in published election coverage; no equivalent contest by catalogue.",
+      "url": "https://www.taiwanvotes.tw/about/"
+    },
+    "cec": {
+      "status": "no_record",
+      "scope": "The national downloadable election-profile table, as mirrored at pinned Git blob, contains none of these three optional columns. This does not imply absence from local official archives.",
+      "nationalMirror": {
+        "blob": "b1e8a81802c58ecceefa9b89d07e54ef4958e080",
+        "url": "https://api.github.com/repos/MISNUK/CECDataSet/git/blobs/b1e8a81802c58ecceefa9b89d07e54ef4958e080",
+        "format": "https://github.com/MISNUK/CECDataSet/blob/master/RawData_Format.md#elprofcsv",
+        "units": 36,
+        "coreValuesMatched": 144,
+        "printedTurnoutMatched": 36
+      }
+    },
+    "adjudication": {
+      "reviewer": "蛋卷",
+      "date": "2026-12-17",
+      "scope": "draft release admission for 108 optional values; not an acceptance receipt or evidence of publication",
+      "evidenceId": "tp-vote-accounting",
+      "reason": "The local commission's contemporaneous returns explicitly print exactly the missing three columns, including real zeros. All shared 144 core stats and 36 rounded turnout rates match the national mirror, and ballots/candidate votes roll up to all 7 districts and the county control. No derived value is substituted for a source cell. Source columns are absent, not conflicting, in the checked public digital tables."
+    }
+  }
+}

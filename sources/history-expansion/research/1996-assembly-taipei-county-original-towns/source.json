@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "office": "national-assembly",
+  "electionDate": "1996-03-23",
+  "county": "臺北縣",
+  "countyCode": "03|001",
+  "ballot": "regional",
+  "tasks": {
+    "3e07c72dcc96322d399ed8b3": "Independent contemporary returns evidence for seven districts, all 29 town reporting units; only for votes and turnout fields checked.",
+    "3cdadd7af4f1b3b900d78cca": "District-to-town reporting crosswalk and three election-day name corrections. Not boundary geometry.",
+    "1d03a88fae48b50acfc553fa": "Evidence of reporting coverage only; do not close original legal boundary task."
+  },
+  "source": {
+    "publisher": "臺北縣選舉委員會",
+    "index": "https://web.cec.gov.tw/tpcec/article/16360",
+    "pdf": "https://web.cec.gov.tw/api/file/98b14b7c-1f22-4ec3-992f-bcf3e80d9f89.pdf",
+    "sha256": "d052de5c500a779a08f4b2d7b4a25ef6c57511049eb48f26054821223e01f7bd",
+    "pdfPages": [1, 2, 3],
+    "printedPages": [409, 410, 411],
+    "method": "90-degree rotation, checked image by image; literal official values including optional issued/unissued counts and printed turnout."
+  },
+  "districtSeatsAsPrinted": [5, 5, 5, 5, 6, 3, 4],
+  "comparisonFile": "sources/history-expansion/national-assembly-1996-regional-raw-reconciled.json",
+  "existingIndependentVoteEvidence": "reports/research-handoffs/1996-assembly-nccu-town-vote-crosscheck.md",
+  "excludedAsAlreadyCovered": "Same PDF pages 4–5 are minority ballots; winner announcement separate.",
+  "electionDayNames": [
+    {"district": 1, "townAsPrinted": "樹林鎮", "laterMirrorName": "樹林市", "redesignationDate": "1999-10-04", "source": "https://www.shulin.ntpc.gov.tw/home.jsp?id=d127e0ce0f4f407b"},
+    {"district": 3, "townAsPrinted": "蘆洲鄉", "laterMirrorName": "蘆洲市", "redesignationDate": "1997-10-06", "source": "https://www.luzhou.ntpc.gov.tw/userfiles/3081300/files/lc14.pdf#page=9"},
+    {"district": 7, "townAsPrinted": "汐止鎮", "laterMirrorName": "汐止市", "redesignationDate": "1999-06-28", "source": "https://xizhi.health.ntpc.gov.tw/article/%E6%AD%B7%E5%8F%B2%E6%B2%BF%E9%9D%A9"}
+  ]
+}

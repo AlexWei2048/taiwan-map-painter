@@ -1,19 +1,15 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "1996-assembly-historical-town-displays-286-345",
-  "release": "release/20261217-assembly96-historical-town-labels",
-  "base": "699f328899f868e7bd189e93a79e740da233787c",
+  "reviewRevision": "taipei-county-1996-ballot-accounting-only-345",
+  "release": "release/20261217-taipei-county-1996-ballot-accounting",
+  "base": "c1a443171cb19f8717f1c1c6d11966c0617f1ff7",
   "acceptedCandidates": [
     {
-      "commit": "14544c78b6029f5923baf875cb969fe1ce8afe51",
-      "scope": "1996 old Taichung district 4: official historical display alias 太平鄉 only. Broader roster/evidence scope not closed."
-    },
-    {
       "commit": "a0b5e6354e5de0809aceff72165acd83a21b5981",
-      "scope": "1996 old Taipei county official returns pages 409/411: historical display aliases 樹林鎮、蘆洲鄉、汐止鎮 only. Broader source/statistical/boundary scope not closed."
+      "scope": "Original Taipei County 1996-03-23 regional Assembly returns, printed pp.409–411. Add 108 optional ticket-accounting fields only across 29 town units plus 7 districts, verified under pinned material. Archive five exact source/replay files. Do not close #345."
     }
   ],
   "remaining": [
-    "No vote, candidate, seat, turnout, source names or reference map shapes modified; historical boundaries and broader archive evidence still tracked. No closure/freeze approvals for #286 or #345."
+    "County subtotal is crosscheck only; 36 source percentages archive only. Core stats and votes unchanged. No geographic updates or UI addition; wider #345 scope stays open."
   ]
 }
