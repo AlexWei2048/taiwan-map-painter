@@ -3006,6 +3006,124 @@
         "heldGroups": 15,
         "netNew": 0
       }
+    },
+    {
+      "number": 131,
+      "head": "7968bcef4890b22649278130668b78331ce25d54",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一发布执行者）",
+      "reviewId": "20261217-131-lienchiang-pfp-final-scope-verified",
+      "reviewedAtMain": "8ecd4bcc6b50d64d9c4ab58448a6527e7a166014",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "regular:75a6747ac3f4f66fa5627d68"
+      ],
+      "remaining": [],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "ceec84856d07070ea3279f101fcbcd49840c5e5c"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-national-assembly-2005.json",
+          "blob": "de99f28de7b9b6912e0c2bf0c396de703bf1d045"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-national-assembly.js",
+          "blob": "d24c10864992af8ce380be981ee98428820251c5"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-assembly-lienchiang-returns-pfp-nominations/evidence.json",
+          "blob": "8cbc95a379c5924ead0da5385e43a21e1321fc84"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-assembly-lienchiang-returns-pfp-nominations/verify.py",
+          "blob": "36c93537812d3c7ad2bf7aa79bf647d460ca60af"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2005-assembly-official-gazette-registrations/cec-final-verified-three-lists.tsv",
+          "blob": "be65e242983d60951976da0613d246500d849121"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/2005-assembly-lienchiang-returns-pfp-nominations.md",
+          "blob": "7930ed2b7ed509c61408159e1c285662a731a83c"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/history-expansion-national-assembly-2005-audit.json",
+          "blob": "378afedb800b0f8157f36c84e760d1e4c02ca651"
+        }
+      ],
+      "release": {
+        "releasePR": 958,
+        "releaseHead": "d9056a378b3c992e34b06e642656ce8d4f3f3b9c",
+        "mergeSha": "2c396d394eab4ea375094b10cec26cb37dc7d641",
+        "regressionRun": 49497026747,
+        "visualRun": 49497026790,
+        "pagesRun": 49498801940,
+        "verifyLiveRun": 49498803315
+      },
+      "review": {
+        "archivedIn958": true,
+        "productionOriginallyAdoptedIn376": true,
+        "verifiedOnlineBlob": "de99f28de7b9b6912e0c2bf0c396de703bf1d045",
+        "sourceReceipt": "https://github.com/AlexWei2048/taiwan-map-painter/pull/131#issuecomment-7800510959",
+        "voteCells": 60,
+        "turnoutFields": 20,
+        "printedTurnoutRates": 5,
+        "nominations": 83,
+        "explicitGenderMarks": 27,
+        "certifiedWinners": 18,
+        "rawVariantAtRank34": {
+          "partyNomination": "時龍棣",
+          "finalOfficial": "時龍棟",
+          "officialPage": 2
+        },
+        "unchangedFormalData": true
+      },
+      "exclusions": [
+        "只确认 #131 同头交付；不将跨届边界、后续分所或其他名单原图缺口视为结案，不构成正式数据净增。"
+      ]
     }
   ],
   "migrationNote": "Batch2 candidate after #982 live verification; two prior scopes refreshed, two partial indigenous station scopes added, preserve remaining tasks.; the two #982 station scopes use the exact new runtime blobs, independently reviewed as reporting-only changes and tested by stage run 49599152892. All four retain remaining work."
