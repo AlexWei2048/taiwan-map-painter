@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "chiayi-2014-two-quota-source-fields-only",
-  "release": "release/20261217-chiayi-2014-quota-provenance-154",
-  "base": "8fd2638feb04d4eb87e6debdf45cb0c22238e74d",
+  "reviewRevision": "closure-receipt-131-only",
+  "release": "release/20261217-verified-closure-receipt-131",
+  "base": "8ecd4bcc6b50d64d9c4ab58448a6527e7a166014",
   "acceptedCandidates": [
     {
-      "commit": "5d81fc27578523c56977e1e16e55fdbfea5575ee",
-      "scope": "Two already-published Chiayi City 2014 district quota values: add the exact CEC gazette locator to the runtime provenance only."
+      "commit": "7968bcef4890b22649278130668b78331ce25d54",
+      "scope": "Verified delivery scope only. Evidence archive #958; formal 2005 nomination list #376. No new votes, candidates, seats, or boundaries. Existing main workflow consumes review record after deployment."
     }
   ],
   "remaining": [
-    "1989 Zhang Rongcang official party nomination remains unresolved and outside release scope; no research PR closure approval.",
-    "No change in seats, quota values, candidates, voting figures or geometry."
+    "Only PR #131 is a closure candidate. #125 stays open; separate queue remainders are untouched.",
+    "Any head, evidence, rules, production, or runtime drift blocks closure. Do not lock or close manually."
   ]
 }
