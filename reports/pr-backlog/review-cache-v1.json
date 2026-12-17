@@ -2820,6 +2820,192 @@
         "只覆盖 #576 中和、永和七行；不代表其他1994票券、选区边界和身份缺口已结案。",
         "劉逢雄非现任依据两个完整同期名册及首榜；当届公报只证明曾任第10、11届，不单独裁定。"
       ]
+    },
+    {
+      "number": 826,
+      "head": "bebabcaafeefd4b86f9ee2035fa03e76c598e9b7",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一发布执行者）",
+      "reviewId": "20261217-826-hsinchu-city-four-statistics-partial",
+      "reviewedAtMain": "8418219620c8a9c4c5756208f3219392d217c6b0",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "village:2026-council-plains:10018",
+        "village:2026-council-mountain:10018"
+      ],
+      "remaining": [
+        "15组原合报单位没有同口径村里对应；20个原所明确零，仅可保留在逐所层。须取得当届同票种投开票所辖区或同口径的原印全里统计。"
+      ],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "ceec84856d07070ea3279f101fcbcd49840c5e5c"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_release_proof.py",
+          "blob": "65e66ee1b6823effe9b64086a82484610af8a488"
+        },
+        {
+          "kind": "runtime",
+          "path": "scripts/village-evaluation.cjs",
+          "blob": "ba92524e61bcbbbe99b8b0881b652051569ca8d9"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/village-completeness.json",
+          "blob": "f945b48844144ba963d26752e16b9da63c22f8f3"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-reporting-10018-plains.json",
+          "blob": "4b035f551c9ae0fbed2fd6c6a8acc83044720ef4"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-reporting-10018-mountain.json",
+          "blob": "e9d20a34545450dbd5cc5ab62f2cab68caf93a8a"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-reporting-extension-917.json",
+          "blob": "488495ce200f914dbb04c393d2fa719b94e1932c"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261217-hsinchu-city-826-partial-acceptance.json",
+          "blob": "530c6992bafa2f4f54d34a5ce2e06c0727bc18c3"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/2026-hsinchu-city-indigenous-explicit-zero-reporting-units.md",
+          "blob": "2e57fa22addd0200e9333a264267c804463ea3bf"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-explicit-zero-reporting-units/INTAKE.md",
+          "blob": "b84eed6bf85ea572c506be28b909858bed351511"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-explicit-zero-reporting-units/candidate-hsinchu-city-mountain-reporting.json.gz",
+          "blob": "c76d9d1dd6056f168f1f0bedb1a6ca34bc7eb7af"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-explicit-zero-reporting-units/candidate-hsinchu-city-plains-reporting.json.gz",
+          "blob": "b1218aa459f3ae6eeeee201bca5a5a3ebbb8b78c"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-explicit-zero-reporting-units/cec-hsinchu-city-table-3-2.xls.gz",
+          "blob": "37f05f9cdbc612e93dbe2d885e4463f2c1470808"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-explicit-zero-reporting-units/fetch-inputs.sh",
+          "blob": "0ce933026e981f572444795f6dbdbcb879f14cec"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-explicit-zero-reporting-units/held-scope-and-group-differences.json.gz",
+          "blob": "1f64a371394fe138ef16a9316de41fe14fdddf6b"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-explicit-zero-reporting-units/hsinchu-intake-reconciliation.json",
+          "blob": "a2d97119739f8fa2fc005e85479cf7876bc75874"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-explicit-zero-reporting-units/metrics-and-source.json",
+          "blob": "46fb2947ec7b93760a4e9e20a5a572fa156f7769"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-explicit-zero-reporting-units/new-report-unit-statistics.json.gz",
+          "blob": "ed5d9bbbc4348bbb8090dfe39b8ef8d397c8b3cd"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-explicit-zero-reporting-units/partial-unit-replacements.json.gz",
+          "blob": "95890a0fc5a9cb9fb6bbd8f48425a8887b043a6e"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-explicit-zero-reporting-units/prepare-intake.py",
+          "blob": "b2afa6f5d47d2763885aff8a047a1f9636a65d84"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-explicit-zero-reporting-units/reconcile-north.py",
+          "blob": "24e9775cd278a271653e2e926a30155c60b323b9"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-explicit-zero-reporting-units/reference-inputs.tsv",
+          "blob": "ff9d20da4430408b9f9a040684c009b24a12b8e3"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-explicit-zero-reporting-units/research-package.json",
+          "blob": "8c5918146a4887781dd2d7724cb61501777015d9"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-explicit-zero-reporting-units/verify-county.py",
+          "blob": "8dbcd3e15d261ae51e19bd06fcd04db66ea0ea23"
+        }
+      ],
+      "release": {
+        "releasePR": 918,
+        "releaseHead": "a49405b6023ac531cd533c229862ff8c9a185885",
+        "mergeSha": "ad1ac57caa3a9877a40de9879db285865a65a863",
+        "regressionRun": 49230796470,
+        "visualRun": 49230796388,
+        "pagesRun": 49232449081,
+        "verifyLiveRun": 49232450549
+      },
+      "review": {
+        "report": "reports/research-handoffs/20261217-hsinchu-city-826-partial-acceptance.json",
+        "fieldCount": 56,
+        "heldGroups": 15,
+        "netNew": 0
+      }
     }
   ],
   "migrationNote": "Batch2 candidate after #982 live verification; two prior scopes refreshed, two partial indigenous station scopes added, preserve remaining tasks.; the two #982 station scopes use the exact new runtime blobs, independently reviewed as reporting-only changes and tested by stage run 49599152892. All four retain remaining work."
