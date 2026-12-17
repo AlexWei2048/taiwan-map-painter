@@ -1,0 +1,138 @@
+{
+  "checks": [
+    {
+      "id": "03|006|04|019|0000:turnout",
+      "kind": "turnout",
+      "electorate": 42816,
+      "cast": 34825,
+      "valid": 33921,
+      "invalid": 904
+    },
+    {
+      "id": "03|006|04|019|0000:votes",
+      "kind": "sum",
+      "parts": [
+        4224,
+        4643,
+        2220,
+        15434,
+        3410,
+        3805,
+        185
+      ],
+      "total": 33921
+    },
+    {
+      "id": "03|006|04|020|0000:turnout",
+      "kind": "turnout",
+      "electorate": 92262,
+      "cast": 70786,
+      "valid": 68017,
+      "invalid": 2769
+    },
+    {
+      "id": "03|006|04|020|0000:votes",
+      "kind": "sum",
+      "parts": [
+        8702,
+        2349,
+        13967,
+        13878,
+        13706,
+        14889,
+        526
+      ],
+      "total": 68017
+    },
+    {
+      "id": "03|006|04|021|0000:turnout",
+      "kind": "turnout",
+      "electorate": 95671,
+      "cast": 74575,
+      "valid": 71670,
+      "invalid": 2905
+    },
+    {
+      "id": "03|006|04|021|0000:votes",
+      "kind": "sum",
+      "parts": [
+        12212,
+        3259,
+        16107,
+        15083,
+        10172,
+        12738,
+        2099
+      ],
+      "total": 71670
+    },
+    {
+      "id": "03|006|04:turnout",
+      "kind": "turnout",
+      "electorate": 230749,
+      "cast": 180186,
+      "valid": 173608,
+      "invalid": 6578
+    },
+    {
+      "id": "03|006|04:votes",
+      "kind": "sum",
+      "parts": [
+        25138,
+        10251,
+        32294,
+        44395,
+        27288,
+        31432,
+        2810
+      ],
+      "total": 173608
+    },
+    {
+      "id": "district-rollup:registered_voters",
+      "kind": "sum",
+      "parts": [
+        42816,
+        92262,
+        95671
+      ],
+      "total": 230749
+    },
+    {
+      "id": "district-rollup:ballots_cast",
+      "kind": "sum",
+      "parts": [
+        34825,
+        70786,
+        74575
+      ],
+      "total": 180186
+    },
+    {
+      "id": "district-rollup:valid_votes",
+      "kind": "sum",
+      "parts": [
+        33921,
+        68017,
+        71670
+      ],
+      "total": 173608
+    },
+    {
+      "id": "district-rollup:invalid_votes",
+      "kind": "sum",
+      "parts": [
+        904,
+        2769,
+        2905
+      ],
+      "total": 6578
+    }
+  ],
+  "source": "固定正式票表，仅数值对账，非独立原始开票统计",
+  "unchanged": {
+    "towns": 3,
+    "candidateCellsInTargetTown": 7,
+    "statsInTargetTown": 4
+  }
+}
