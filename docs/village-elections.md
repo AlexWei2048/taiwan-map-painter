@@ -253,3 +253,8 @@ TaiwanVotes 四份 CSV 的共同覆盖字段逐格相符。新北第 12、13 选
 ### 2026 新竹市少数民族议员逐所档案
 
 [验收清单](../assets/village-precincts/2026-council-indigenous-10018-intake.json)附[平地第6区](../assets/village-precincts/2026-council-plains-10018.json)和[山地第7区](../assets/village-precincts/2026-council-mountain-10018.json)两个正式逐所下载档。按中选会原版 XLS 复放 718 条所×票种记录、2,513 候选票格和 2,872 项四统计；718 组四统计与 #761 原逐所记录一致，776 份原已取得票格同值，其余 1,737 格的零可在当届 XLS 定位。六组乡镇合计、两个法定选区统计和七名候选人的选区总票全部一致。8 条跨里续行保留原样不拆，任何一行均无村里 ID。不覆盖独立统计层 #826 原有的 14 组原印数据，也不改变地图、正式村里票表、准确边界或完整度分母。政大和 TaiwanVotes 的同粒度票格尚未确认。仅提供逐所档案下载，非新增地图图层。专项检查：`node scripts/hsinchu-city-indigenous-station-intake.cjs`，已接入既有村里审计门槛。
+
+
+### 2026 台东县议员原住民票：原表逐所档案（#806 部分验收）
+
+[验收清单](../assets/village-precincts/2026-council-indigenous-10014-intake.json)附[平地第7–11区](../assets/village-precincts/2026-council-plains-10014.json)和[山地第12–16区](../assets/village-precincts/2026-council-mountain-10014.json)。中选会原 XLS 与原网投开票所票录逐所一致：472 条所×票种、1,478 候选票格、1,888 项四统计，10个选区各候选人总票与四统计均对上正式总表。政大及 TaiwanVotes 暂无本批同粒度独立逐所对照；TaiwanVotes 的村里原列对照不当作逐所三源。原已公开278组不重录；美农／北源仍待正式辖区证据，无村里分票、地图或边界变更。仅提供逐所档案下载。专项：`node scripts/taitung-indigenous-station-intake.cjs`。
