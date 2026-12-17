@@ -48,7 +48,20 @@ def diff_status(files, expected, tree):
             'partial_file_match' if len(missing) < expected else 'review_required'), missing
 
 
-def inspect_pr(p, tree):
+def evidence_index(files, tree, archives):
+    """Read-only evidence for reviewers. No inference about data acceptance."""
+    result = []
+    for f in files:
+        path, blob = f['filename'], f.get('sha')
+        usable = bool(blob) and f['status'] in ('added', 'modified')
+        match = None
+        if usable:
+            match = path if tree.get(path) == blob else archives.get(blob)
+        result.append(dict(path=path, blob=blob, change=f['status'], matchedPath=match))
+    return result
+
+
+def inspect_pr(p, tree, archives=None, evidence=None):
     path = 'pulls/' + str(p['number'])
     url = ROOT + path + '/files?per_page=100'
     files, seen = [], set()
@@ -61,7 +74,10 @@ def inspect_pr(p, tree):
     now = get(path)
     if not same_repo(now, REPO) or now['state'] != 'open' or now['head']['sha'] != p['head']['sha']:
         return 'changed_during_scan', []
-    return diff_status(files, now['changed_files'], tree)
+    status, missing = diff_status(files, now['changed_files'], tree)
+    if evidence is not None and status != 'incomplete_file_list':
+        evidence.extend(evidence_index(files, tree, archives))
+    return status, missing
 
 
 def main():
@@ -99,24 +115,30 @@ def main():
             meta, path = line.split(b'\t', 1)
             if meta.startswith(b'100'):
                 tree[path.decode('utf-8','surrogateescape')] = meta.split()[2].decode()
+    archives = {blob: path for path, blob in tree.items()
+                if path.startswith('sources/pr-archive/')}
     comparisons = []
     for p in research[start:start+size]:
+        evidence = []
         try:
-            state, missing = inspect_pr(p, tree)
+            state, missing = inspect_pr(p, tree, archives, evidence)
         except HTTPError as exc:
             if exc.code not in (404, 422):
                 raise
             state, missing = 'unavailable', []
         comparisons.append(dict(number=p['number'], head=p['head']['sha'],
-                                status=state, unmatched=missing))
+                                status=state, unmatched=missing, files=evidence,
+                                evidenceComplete=bool(evidence) and all(f["matchedPath"] for f in evidence)))
     save('file-review.json', comparisons)
     # Expose a bounded worklist in logs even when artifact download is unavailable.
     queue = [dict(number=c['number'], head=c['head'], status=c['status'],
+                  evidenceComplete=c['evidenceComplete'],
                   remaining=receipts.get(c['number'], {}).get('remaining', []))
              for c in comparisons if c['number'] not in approved]
-    queue.sort(key=lambda q: (q['status']!='all_blobs_match_review_required',
+    queue.sort(key=lambda q: (not q['evidenceComplete'], q['status']!='all_blobs_match_review_required',
                               q['status']!='partial_file_match', q['number']))
     save('next-review.json', queue)
+    print('EVIDENCE_MATCH_REVIEW_ONLY', [q['number'] for q in queue if q['evidenceComplete']])
     print('NEXT_REVIEW', json.dumps([q['number'] for q in queue]))
     print('INVENTORY', json.dumps([p['number'] for p in opened]))
     summary = dict(main=head, **snap['counts'], research=len(research),

@@ -28,6 +28,14 @@ class DispatchTests(unittest.TestCase):
         self.assertEqual(d.diff_status([self.f,dict(self.f,filename='other')],2,self.tree),
                          ('partial_file_match',['other']))
 
+    def test_archive_match_is_not_production_or_approval(self):
+        archived = {'a'*40: 'sources/pr-archive/demo/file'}
+        files = [self.f, dict(self.f, filename='gone', status='removed')]
+        result = d.evidence_index(files, {}, archived)
+        self.assertEqual(result[0]['matchedPath'], archived['a'*40])
+        self.assertIsNone(result[1]['matchedPath'])
+        self.assertEqual(d.diff_status([self.f], 1, {})[0], 'review_required')
+
     def test_changed_head(self):
         repo = dict(full_name=d.REPO)
         p = dict(number=100, state='open', head=dict(repo=repo,sha='a'*40),
