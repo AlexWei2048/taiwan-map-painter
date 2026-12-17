@@ -2663,6 +2663,163 @@
           "blob": "dcbddee258329193b3b964c2f0c494900d742338"
         }
       ]
+    },
+    {
+      "number": 576,
+      "head": "7ad4a0159bf4a6cf3e0e73609cb819aef31e15f5",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一发布执行者）",
+      "reviewId": "20261217-576-zhonghe-yonghe-published-evidence",
+      "reviewedAtMain": "d07fc62a6feec286bc4ec9f98228cc70f3b0513f",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "regular:6305d7ea47d7ad1c927a4664"
+      ],
+      "remaining": [],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "647434bc5c39e312330fd4333d16e4f4c76922e4"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261210-taipei-county-zhonghe-yonghe-bulletin.md",
+          "blob": "f58a7899d71dcfaae36349942fabe88f321afe20"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-taipei-county-zhonghe-yonghe-bulletin/evidence.json",
+          "blob": "90026a11bfb2b9e2c000bf1eaeb4a61b6e70a2ab"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-local.js",
+          "blob": "9ad30baea4455f4aaae00cc2ddbbb0859450249a"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+          "blob": "f8dc7196de12dcb7903985b385c140fe9a5a39dc"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261217-taipei-council-incumbency-acceptance.json",
+          "blob": "ea4eb42ed13e07a61fd3d809305eae9079c65eb4"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-1994-council.json",
+          "blob": "42d5b48bb462cde62b815a25d05bc2847c5789c3"
+        }
+      ],
+      "release": {
+        "releasePR": 992,
+        "releaseHead": "75008e83cd3551f1a9cc6ef548bc9ae4e864df9a",
+        "mergeSha": "d07fc62a6feec286bc4ec9f98228cc70f3b0513f",
+        "regressionRun": 49969044655,
+        "visualRun": 49969044592,
+        "pagesRun": 49970538603,
+        "verifyLiveRun": 49970540635
+      },
+      "review": {
+        "verification": "线上文件 SHA 与固定 main 相同，逐键核对姓名、号次、原票及现任值。前六项先前已上线，仅劉逢雄由 #992 新增。",
+        "onlineSha256": "4f1b097f484cbfb57d5f0c57aa2bb2ef87b2568d863960c1f822bd8521ee5a0e",
+        "bulletin": {
+          "index": "https://web.cec.gov.tw/tpcec/article/5558",
+          "url": "https://web.cec.gov.tw/api/file/fe98abbe-2577-4c9e-9092-6d9a1a6c89d4.pdf#page=1",
+          "sha256": "31cec4dfa1a227a24f4b23ae8c090515867bdb6468ccb85d65ef9be8956d43a4"
+        },
+        "netNewFieldsIn992": 1
+      },
+      "fields": [
+        {
+          "file": "assets/history-local-1994-council.json",
+          "pointer": "/districts/1/incumbent_sources/1/value",
+          "value": true,
+          "name": "呂芳煙",
+          "votes": 18121
+        },
+        {
+          "file": "assets/history-local-1994-council.json",
+          "pointer": "/districts/1/incumbent_sources/6/value",
+          "value": true,
+          "name": "邱垂益",
+          "votes": 13855
+        },
+        {
+          "file": "assets/history-local-1994-council.json",
+          "pointer": "/districts/1/incumbent_sources/10/value",
+          "value": true,
+          "name": "游詩源",
+          "votes": 13971
+        },
+        {
+          "file": "assets/history-local-1994-council.json",
+          "pointer": "/districts/1/incumbent_sources/12/value",
+          "value": true,
+          "name": "游輝廷",
+          "votes": 14066
+        },
+        {
+          "file": "assets/history-local-1994-council.json",
+          "pointer": "/districts/2/incumbent_sources/6/value",
+          "value": true,
+          "name": "石筑翎",
+          "votes": 7604
+        },
+        {
+          "file": "assets/history-local-1994-council.json",
+          "pointer": "/districts/2/incumbent_sources/7/value",
+          "value": true,
+          "name": "蘇貴碧",
+          "votes": 13763
+        },
+        {
+          "file": "assets/history-local-1994-council.json",
+          "pointer": "/districts/2/incumbent_sources/3/value",
+          "value": false,
+          "name": "劉逢雄",
+          "votes": 9052
+        }
+      ],
+      "exclusions": [
+        "只覆盖 #576 中和、永和七行；不代表其他1994票券、选区边界和身份缺口已结案。",
+        "劉逢雄非现任依据两个完整同期名册及首榜；当届公报只证明曾任第10、11届，不单独裁定。"
+      ]
     }
   ],
   "migrationNote": "Batch2 candidate after #982 live verification; two prior scopes refreshed, two partial indigenous station scopes added, preserve remaining tasks.; the two #982 station scopes use the exact new runtime blobs, independently reviewed as reporting-only changes and tested by stage run 49599152892. All four retain remaining work."
