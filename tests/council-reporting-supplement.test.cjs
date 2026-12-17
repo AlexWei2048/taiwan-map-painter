@@ -10,7 +10,7 @@ const audit=require('../scripts/council-reporting-supplement-audit.cjs').audit;
 test('101 original printed supplement groups, old rows preserved, no new village assignment',()=>{
  const a=audit(read,all);assert.equal(a.rows,101);assert.equal(a.statisticsFields,404);assert.equal(a.stationRows,154);
  const index=read('reports/village-evaluation.json');
- assert.equal(index.summary.council2026PrintedReportingUnits,2910+8+7+1+10);assert.equal(index.summary.council2026PrintedStatisticsFields,11640+32+28+4+40);
+ assert.equal(index.summary.council2026PrintedReportingUnits,2910+8+7+1+10+21);assert.equal(index.summary.council2026PrintedStatisticsFields,11640+32+28+4+40+84);
  for(const [k,g] of Object.entries(a.groups)){const [county,ballot]=k.split(':');const r=index.regular.find(r=>r.year===2026&&r.office==='council'&&r.countyCode===county&&r.ballot===ballot);assert.equal(r.reportingUnitsFile,g.file);assert.equal(r.reportingUnitRows,g.rows);assert.equal(r.reportingStatisticsFields,g.statisticsFields);assert.equal(r.state,'partial');}
 });
 test('Reject changed old row, false village assignment, partial omission or wrong original statistic',()=>{
