@@ -1,0 +1,695 @@
+{
+  "schemaVersion": 1,
+  "baselineMain": "e5afbd8ca96e3af2c35048cd7e20486122914771",
+  "sourcePR828": "b04e4ac39d6ba6cde0f0351c3a7eb3477977ebbb",
+  "glyphEvidencePR871": "72b3a5db735842fda9ac050935609de9c435300e",
+  "sources": {
+    "cec": {
+      "url": "https://vote.cec.gov.tw/home/assets/all.zip",
+      "workbookSha256": "e08697edf977cb6fadb77389332c78cff54d39b0d5a4b3dda2fa3cd29d559047",
+      "zipSha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d"
+    },
+    "nccu": "未以独立细目核验",
+    "taiwanVotes": "与原印组及四统计同值；独立源头未确认"
+  },
+  "formalFiles": {
+    "plains": "assets/village-precincts/2026-council-reporting-67000-plains-expanded.json",
+    "mountain": "assets/village-precincts/2026-council-reporting-67000-mountain-xigang-extension.json"
+  },
+  "fingerprints": {
+    "plains.json": "6c06de84723b2dfdbe0f5cf96d6bb34008d7877783da71102759ce5091961617",
+    "mountain.json": "5ab47a149f6decce821b3f51e5b78c321ade79006cb49add9f72550bb80143a7",
+    "current-plains.json": "777805c581ff20d85ae8dfbeac723dcf5dcd017c8046596a2661e55227a62890",
+    "current-mountain.json": "7f1d58a8096798897ccb23567d75c01f2b369652bf5efcd5426feea7964fd94c",
+    "current-villages.json": "6a1ce4c5026ceeb8e129d2d021d0c91b056d1c6a0bf1964211777a95b97e6317",
+    "ten-seeds.json": "76c0de67687d39d4a00c1fe22ec5a64890b15eccc367a8348addddef4ae2d512"
+  },
+  "groups": 10,
+  "fields": 40,
+  "stationEvidenceRows": 20,
+  "netNewVotes": 0,
+  "newVillageMappings": 0,
+  "newBoundaries": 0,
+  "units": [
+    {
+      "taskId": "village:2026-council-plains:67000",
+      "ballot": "plains",
+      "contestId": "council:67000:12",
+      "townOfficial": "安南區",
+      "electionDate": "2026-11-28",
+      "countyCode": "67000",
+      "office": "council",
+      "originalMembers": [
+        "公塭里"
+      ],
+      "rawOriginalMembers": [
+        "公里"
+      ],
+      "statisticsAfter": {
+        "ballots_cast": 3,
+        "invalid_votes": 0,
+        "registered_voters": 5,
+        "valid_votes": 3
+      },
+      "statisticsBeforePrinted": null,
+      "priorReferenceScopeStatistics": {
+        "ballots_cast": 3,
+        "invalid_votes": 0,
+        "registered_voters": 5,
+        "valid_votes": 3
+      },
+      "candidateVotesControlOnly": {
+        "council:67000:12:002": 3,
+        "council:67000:12:001": 0
+      },
+      "candidateVotesByBallotNumberControlOnly": {
+        "1": 3,
+        "2": 0
+      },
+      "stationEvidence": [
+        {
+          "station": "0748",
+          "sheet": "第12選舉區",
+          "rows": [
+            836
+          ],
+          "originalLabelLines": [
+            "公里"
+          ]
+        }
+      ],
+      "taiwanVotesCsvRows": [
+        1042,
+        1043
+      ],
+      "unitId": null,
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "scopeStatus": "original_printed_reporting_unit_not_legal_village_mapping"
+    },
+    {
+      "taskId": "village:2026-council-plains:67000",
+      "ballot": "plains",
+      "contestId": "council:67000:12",
+      "townOfficial": "安南區",
+      "electionDate": "2026-11-28",
+      "countyCode": "67000",
+      "office": "council",
+      "originalMembers": [
+        "塭南里"
+      ],
+      "rawOriginalMembers": [
+        "南里"
+      ],
+      "statisticsAfter": {
+        "ballots_cast": 5,
+        "invalid_votes": 0,
+        "registered_voters": 9,
+        "valid_votes": 5
+      },
+      "statisticsBeforePrinted": null,
+      "priorReferenceScopeStatistics": {
+        "ballots_cast": 5,
+        "invalid_votes": 0,
+        "registered_voters": 9,
+        "valid_votes": 5
+      },
+      "candidateVotesControlOnly": {
+        "council:67000:12:002": 5,
+        "council:67000:12:001": 0
+      },
+      "candidateVotesByBallotNumberControlOnly": {
+        "1": 5,
+        "2": 0
+      },
+      "stationEvidence": [
+        {
+          "station": "0673",
+          "sheet": "第12選舉區",
+          "rows": [
+            759
+          ],
+          "originalLabelLines": [
+            "南里"
+          ]
+        },
+        {
+          "station": "0674",
+          "sheet": "第12選舉區",
+          "rows": [
+            760
+          ],
+          "originalLabelLines": [
+            "南里"
+          ]
+        },
+        {
+          "station": "0675",
+          "sheet": "第12選舉區",
+          "rows": [
+            761
+          ],
+          "originalLabelLines": [
+            "南里"
+          ]
+        },
+        {
+          "station": "0676",
+          "sheet": "第12選舉區",
+          "rows": [
+            762
+          ],
+          "originalLabelLines": [
+            "南里"
+          ]
+        }
+      ],
+      "taiwanVotesCsvRows": [
+        1004,
+        1005
+      ],
+      "unitId": null,
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "scopeStatus": "original_printed_reporting_unit_not_legal_village_mapping"
+    },
+    {
+      "taskId": "village:2026-council-plains:67000",
+      "ballot": "plains",
+      "contestId": "council:67000:12",
+      "townOfficial": "官田區",
+      "electionDate": "2026-11-28",
+      "countyCode": "67000",
+      "office": "council",
+      "originalMembers": [
+        "南廍里"
+      ],
+      "rawOriginalMembers": [
+        "南里"
+      ],
+      "statisticsAfter": {
+        "ballots_cast": 1,
+        "invalid_votes": 0,
+        "registered_voters": 2,
+        "valid_votes": 1
+      },
+      "statisticsBeforePrinted": null,
+      "priorReferenceScopeStatistics": {
+        "ballots_cast": 1,
+        "invalid_votes": 0,
+        "registered_voters": 2,
+        "valid_votes": 1
+      },
+      "candidateVotesControlOnly": {
+        "council:67000:12:002": 0,
+        "council:67000:12:001": 1
+      },
+      "candidateVotesByBallotNumberControlOnly": {
+        "1": 0,
+        "2": 1
+      },
+      "stationEvidence": [
+        {
+          "station": "0469",
+          "sheet": "第12選舉區",
+          "rows": [
+            528
+          ],
+          "originalLabelLines": [
+            "南里"
+          ]
+        }
+      ],
+      "taiwanVotesCsvRows": [
+        242,
+        243
+      ],
+      "unitId": null,
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "scopeStatus": "original_printed_reporting_unit_not_legal_village_mapping"
+    },
+    {
+      "taskId": "village:2026-council-plains:67000",
+      "ballot": "plains",
+      "contestId": "council:67000:12",
+      "townOfficial": "新化區",
+      "electionDate": "2026-11-28",
+      "countyCode": "67000",
+      "office": "council",
+      "originalMembers": [
+        "𦰡拔里"
+      ],
+      "rawOriginalMembers": [
+        "拔里"
+      ],
+      "statisticsAfter": {
+        "ballots_cast": 4,
+        "invalid_votes": 0,
+        "registered_voters": 5,
+        "valid_votes": 4
+      },
+      "statisticsBeforePrinted": null,
+      "priorReferenceScopeStatistics": {
+        "ballots_cast": 4,
+        "invalid_votes": 0,
+        "registered_voters": 5,
+        "valid_votes": 4
+      },
+      "candidateVotesControlOnly": {
+        "council:67000:12:002": 4,
+        "council:67000:12:001": 0
+      },
+      "candidateVotesByBallotNumberControlOnly": {
+        "1": 4,
+        "2": 0
+      },
+      "stationEvidence": [
+        {
+          "station": "0667",
+          "sheet": "第12選舉區",
+          "rows": [
+            752
+          ],
+          "originalLabelLines": [
+            "拔里"
+          ]
+        },
+        {
+          "station": "0668",
+          "sheet": "第12選舉區",
+          "rows": [
+            753
+          ],
+          "originalLabelLines": [
+            "拔里"
+          ]
+        }
+      ],
+      "taiwanVotesCsvRows": [
+        426,
+        427
+      ],
+      "unitId": null,
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "scopeStatus": "original_printed_reporting_unit_not_legal_village_mapping"
+    },
+    {
+      "taskId": "village:2026-council-plains:67000",
+      "ballot": "plains",
+      "contestId": "council:67000:12",
+      "townOfficial": "西港區",
+      "electionDate": "2026-11-28",
+      "countyCode": "67000",
+      "office": "council",
+      "originalMembers": [
+        "檨林里"
+      ],
+      "rawOriginalMembers": [
+        "林里"
+      ],
+      "statisticsAfter": {
+        "ballots_cast": 2,
+        "invalid_votes": 0,
+        "registered_voters": 2,
+        "valid_votes": 2
+      },
+      "statisticsBeforePrinted": null,
+      "priorReferenceScopeStatistics": {
+        "ballots_cast": 2,
+        "invalid_votes": 0,
+        "registered_voters": 2,
+        "valid_votes": 2
+      },
+      "candidateVotesControlOnly": {
+        "council:67000:12:002": 1,
+        "council:67000:12:001": 1
+      },
+      "candidateVotesByBallotNumberControlOnly": {
+        "1": 1,
+        "2": 1
+      },
+      "stationEvidence": [
+        {
+          "station": "0359",
+          "sheet": "第12選舉區",
+          "rows": [
+            404
+          ],
+          "originalLabelLines": [
+            "林里"
+          ]
+        },
+        {
+          "station": "0360",
+          "sheet": "第12選舉區",
+          "rows": [
+            405
+          ],
+          "originalLabelLines": [
+            "林里"
+          ]
+        }
+      ],
+      "taiwanVotesCsvRows": [
+        324,
+        325
+      ],
+      "unitId": null,
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "scopeStatus": "original_printed_reporting_unit_not_legal_village_mapping"
+    },
+    {
+      "taskId": "village:2026-council-plains:67000",
+      "ballot": "plains",
+      "contestId": "council:67000:12",
+      "townOfficial": "麻豆區",
+      "electionDate": "2026-11-28",
+      "countyCode": "67000",
+      "office": "council",
+      "originalMembers": [
+        "寮廍里"
+      ],
+      "rawOriginalMembers": [
+        "寮里"
+      ],
+      "statisticsAfter": {
+        "ballots_cast": 2,
+        "invalid_votes": 0,
+        "registered_voters": 4,
+        "valid_votes": 2
+      },
+      "statisticsBeforePrinted": null,
+      "priorReferenceScopeStatistics": {
+        "ballots_cast": 2,
+        "invalid_votes": 0,
+        "registered_voters": 4,
+        "valid_votes": 2
+      },
+      "candidateVotesControlOnly": {
+        "council:67000:12:002": 2,
+        "council:67000:12:001": 0
+      },
+      "candidateVotesByBallotNumberControlOnly": {
+        "1": 2,
+        "2": 0
+      },
+      "stationEvidence": [
+        {
+          "station": "0439",
+          "sheet": "第12選舉區",
+          "rows": [
+            494
+          ],
+          "originalLabelLines": [
+            "寮里"
+          ]
+        },
+        {
+          "station": "0440",
+          "sheet": "第12選舉區",
+          "rows": [
+            495
+          ],
+          "originalLabelLines": [
+            "寮里"
+          ]
+        }
+      ],
+      "taiwanVotesCsvRows": [
+        172,
+        173
+      ],
+      "unitId": null,
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "scopeStatus": "original_printed_reporting_unit_not_legal_village_mapping"
+    },
+    {
+      "taskId": "village:2026-council-mountain:67000",
+      "ballot": "mountain",
+      "contestId": "council:67000:13",
+      "townOfficial": "安南區",
+      "electionDate": "2026-11-28",
+      "countyCode": "67000",
+      "office": "council",
+      "originalMembers": [
+        "公塭里"
+      ],
+      "rawOriginalMembers": [
+        "公里"
+      ],
+      "statisticsAfter": {
+        "ballots_cast": 1,
+        "invalid_votes": 0,
+        "registered_voters": 2,
+        "valid_votes": 1
+      },
+      "statisticsBeforePrinted": null,
+      "priorReferenceScopeStatistics": {
+        "ballots_cast": 1,
+        "invalid_votes": 0,
+        "registered_voters": 2,
+        "valid_votes": 1
+      },
+      "candidateVotesControlOnly": {
+        "council:67000:13:002": 1,
+        "council:67000:13:001": 0
+      },
+      "candidateVotesByBallotNumberControlOnly": {
+        "1": 1,
+        "2": 0
+      },
+      "stationEvidence": [
+        {
+          "station": "0748",
+          "sheet": "第13選舉區",
+          "rows": [
+            829
+          ],
+          "originalLabelLines": [
+            "公里"
+          ]
+        }
+      ],
+      "taiwanVotesCsvRows": [
+        1062,
+        1063
+      ],
+      "unitId": null,
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "scopeStatus": "original_printed_reporting_unit_not_legal_village_mapping"
+    },
+    {
+      "taskId": "village:2026-council-mountain:67000",
+      "ballot": "mountain",
+      "contestId": "council:67000:13",
+      "townOfficial": "安南區",
+      "electionDate": "2026-11-28",
+      "countyCode": "67000",
+      "office": "council",
+      "originalMembers": [
+        "塭南里"
+      ],
+      "rawOriginalMembers": [
+        "南里"
+      ],
+      "statisticsAfter": {
+        "ballots_cast": 4,
+        "invalid_votes": 0,
+        "registered_voters": 10,
+        "valid_votes": 4
+      },
+      "statisticsBeforePrinted": null,
+      "priorReferenceScopeStatistics": {
+        "ballots_cast": 4,
+        "invalid_votes": 0,
+        "registered_voters": 10,
+        "valid_votes": 4
+      },
+      "candidateVotesControlOnly": {
+        "council:67000:13:002": 3,
+        "council:67000:13:001": 1
+      },
+      "candidateVotesByBallotNumberControlOnly": {
+        "1": 3,
+        "2": 1
+      },
+      "stationEvidence": [
+        {
+          "station": "0673",
+          "sheet": "第13選舉區",
+          "rows": [
+            753
+          ],
+          "originalLabelLines": [
+            "南里"
+          ]
+        },
+        {
+          "station": "0674",
+          "sheet": "第13選舉區",
+          "rows": [
+            754
+          ],
+          "originalLabelLines": [
+            "南里"
+          ]
+        },
+        {
+          "station": "0675",
+          "sheet": "第13選舉區",
+          "rows": [
+            755
+          ],
+          "originalLabelLines": [
+            "南里"
+          ]
+        },
+        {
+          "station": "0676",
+          "sheet": "第13選舉區",
+          "rows": [
+            756
+          ],
+          "originalLabelLines": [
+            "南里"
+          ]
+        }
+      ],
+      "taiwanVotesCsvRows": [
+        1024,
+        1025
+      ],
+      "unitId": null,
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "scopeStatus": "original_printed_reporting_unit_not_legal_village_mapping"
+    },
+    {
+      "taskId": "village:2026-council-mountain:67000",
+      "ballot": "mountain",
+      "contestId": "council:67000:13",
+      "townOfficial": "官田區",
+      "electionDate": "2026-11-28",
+      "countyCode": "67000",
+      "office": "council",
+      "originalMembers": [
+        "南廍里"
+      ],
+      "rawOriginalMembers": [
+        "南里"
+      ],
+      "statisticsAfter": {
+        "ballots_cast": 3,
+        "invalid_votes": 0,
+        "registered_voters": 3,
+        "valid_votes": 3
+      },
+      "statisticsBeforePrinted": null,
+      "priorReferenceScopeStatistics": {
+        "ballots_cast": 3,
+        "invalid_votes": 0,
+        "registered_voters": 3,
+        "valid_votes": 3
+      },
+      "candidateVotesControlOnly": {
+        "council:67000:13:002": 2,
+        "council:67000:13:001": 1
+      },
+      "candidateVotesByBallotNumberControlOnly": {
+        "1": 2,
+        "2": 1
+      },
+      "stationEvidence": [
+        {
+          "station": "0469",
+          "sheet": "第13選舉區",
+          "rows": [
+            528
+          ],
+          "originalLabelLines": [
+            "南里"
+          ]
+        }
+      ],
+      "taiwanVotesCsvRows": [
+        252,
+        253
+      ],
+      "unitId": null,
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "scopeStatus": "original_printed_reporting_unit_not_legal_village_mapping"
+    },
+    {
+      "taskId": "village:2026-council-mountain:67000",
+      "ballot": "mountain",
+      "contestId": "council:67000:13",
+      "townOfficial": "新化區",
+      "electionDate": "2026-11-28",
+      "countyCode": "67000",
+      "office": "council",
+      "originalMembers": [
+        "𦰡拔里"
+      ],
+      "rawOriginalMembers": [
+        "拔里"
+      ],
+      "statisticsAfter": {
+        "ballots_cast": 1,
+        "invalid_votes": 0,
+        "registered_voters": 5,
+        "valid_votes": 1
+      },
+      "statisticsBeforePrinted": null,
+      "priorReferenceScopeStatistics": {
+        "ballots_cast": 1,
+        "invalid_votes": 0,
+        "registered_voters": 5,
+        "valid_votes": 1
+      },
+      "candidateVotesControlOnly": {
+        "council:67000:13:002": 1,
+        "council:67000:13:001": 0
+      },
+      "candidateVotesByBallotNumberControlOnly": {
+        "1": 1,
+        "2": 0
+      },
+      "stationEvidence": [
+        {
+          "station": "0667",
+          "sheet": "第13選舉區",
+          "rows": [
+            746
+          ],
+          "originalLabelLines": [
+            "拔里"
+          ]
+        },
+        {
+          "station": "0668",
+          "sheet": "第13選舉區",
+          "rows": [
+            747
+          ],
+          "originalLabelLines": [
+            "拔里"
+          ]
+        }
+      ],
+      "taiwanVotesCsvRows": [
+        430,
+        431
+      ],
+      "unitId": null,
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "scopeStatus": "original_printed_reporting_unit_not_legal_village_mapping"
+    }
+  ]
+}

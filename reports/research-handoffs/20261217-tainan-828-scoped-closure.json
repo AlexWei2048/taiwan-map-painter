@@ -1,0 +1,239 @@
+{
+  "baselineMain": "ea835139ec74680772609291e88a9c19685d161b",
+  "fixedResearchHead": "25b7ae503cfc557424194bf046707fe936aa8cfe",
+  "onlineExact": [
+    {
+      "path": "assets/village-precincts/2026-council-reporting-67000-plains-positive-originals.json",
+      "sha256": "4012a9addcbd205215f830b2979f920efb5a5a4a5a615dfacdd2e31105db457c",
+      "blob": "addeb68196a29e58eaea1d71cdbcbf88d37f2206"
+    },
+    {
+      "path": "assets/village-precincts/2026-council-reporting-67000-mountain-positive-originals.json",
+      "sha256": "2edae87a398cc65e0d193d96c3169b0d718840fa77a95a6de7e7e166ad80da5c",
+      "blob": "760e6ac527a1829ebba83a03a2e59a24ba0f0057"
+    },
+    {
+      "path": "assets/village-precincts/2026-council-reporting-68000-plains.json",
+      "sha256": "eb9207aa32593404bbb2c3386d06439202ecbf5547a23e104d5dea9d59e24281",
+      "blob": "9447672ac7817d3b8fb311bddbf113e66a3d4e1b"
+    },
+    {
+      "path": "assets/village-precincts/2026-council-reporting-68000-mountain.json",
+      "sha256": "cef6e718838fbb3ed1fb7cabae98bfc538f3c8a8a712b24f7f367b534e563473",
+      "blob": "8ed993cb48a94135c6db21bff7efa5971ebc7769"
+    },
+    {
+      "path": "assets/village-precincts/2026-council-reporting-10007-plains.json",
+      "sha256": "5ad487cba1dcda1035f5af091303b7b2760243ace95e6a76d2c840ab85fffbb5",
+      "blob": "dbc902f9a77cf37049d540d6789df5358e87e464"
+    },
+    {
+      "path": "assets/village-precincts/2026-council-reporting-10007-mountain.json",
+      "sha256": "7f8d2de69e298b8e509bc375ea97457060c958c68a5dcbb25f92ae2102968ed7",
+      "blob": "eda0ee9c5cd15bbd981a2daa3b41a9c9885a5028"
+    },
+    {
+      "path": "assets/village-elections/manifest.json",
+      "sha256": "6a1ce4c5026ceeb8e129d2d021d0c91b056d1c6a0bf1964211777a95b97e6317",
+      "blob": "7983dcae8ae10536ff679091a886fee917e1e0b1"
+    }
+  ],
+  "verified": {
+    "tainanOldGroups": 227,
+    "taoyuanOldGroups": 269,
+    "tainanAddedWest": 1,
+    "tainanAddedTen": 10,
+    "tainanIndependentAliasGroups": 3,
+    "taoyuanScopeCorrectionsCovered": 2,
+    "changhuaScopeCorrectionsCovered": 6,
+    "tainanPrintedNow": 241,
+    "taoyuanPrintedNow": 269,
+    "changhuaPrintedReferenceOnly": 408,
+    "nonzeroDestinationsNoWholeVillageZero": 203,
+    "priorAliasDuplicateAuditRows": 6
+  },
+  "netNewStatFieldsThisArchive": 0,
+  "netNewVotes": 0,
+  "scope": "The original printed report handoff is fully accounted for; no legal village assignments, boundaries, station vote reimport, or #832 Beidou scope resolution.",
+  "formalRelease": {
+    "releasePR": 1019,
+    "releaseHead": "ae1c9d13bb71870cc71093a02533612f77c79219",
+    "mergeSha": "ea835139ec74680772609291e88a9c19685d161b",
+    "regressionRun": 50088520978,
+    "visualRun": 50088520956,
+    "pagesRun": 50091115784,
+    "verifyLiveRun": 50091120136
+  },
+  "priorAdoption": [
+    {
+      "releasePR": 913,
+      "mergeSha": "5959ce39ca53ea94c473b98d9382da913179f27e"
+    },
+    {
+      "releasePR": 923,
+      "mergeSha": "87abf89d08ac0bba36cbe8f391cce70b84b8e581"
+    },
+    {
+      "releasePR": 1017,
+      "mergeSha": "e5afbd8ca96e3af2c35048cd7e20486122914771",
+      "verifyLiveRun": 50081273863
+    }
+  ],
+  "archive": [
+    {
+      "researchPath": "reports/research-handoffs/2026-tainan-indigenous-official-report-unit-statistics.md",
+      "archivePath": "sources/pr-archive/printed-2026/828/2026-tainan-indigenous-official-report-unit-statistics.md",
+      "blob": "8e48bd83d4f600de6699c7b14f7eb72adc255e66"
+    },
+    {
+      "researchPath": "sources/history-expansion/research/2026-tainan-indigenous-official-report-unit-statistics/67000-candidate-original-reporting-units-v2.json.gz",
+      "archivePath": "sources/pr-archive/printed-2026/828/67000-candidate-original-reporting-units-v2.json.gz",
+      "blob": "da4bb183fe269939e0ac9c58dc9e8cf7f179f9a0"
+    },
+    {
+      "researchPath": "sources/history-expansion/research/2026-tainan-indigenous-official-report-unit-statistics/67000-reporting-units-v2.json",
+      "archivePath": "sources/pr-archive/printed-2026/828/67000-reporting-units-v2.json",
+      "blob": "f8ead68659c5cf9ae4f6d4468152e44a3da20348"
+    },
+    {
+      "researchPath": "sources/history-expansion/research/2026-tainan-indigenous-official-report-unit-statistics/68000-candidate-original-reporting-units-v2.json.gz",
+      "archivePath": "sources/pr-archive/printed-2026/828/68000-candidate-original-reporting-units-v2.json.gz",
+      "blob": "ec83491a29ef8e0b57c9900014f6056b4b9026b1"
+    },
+    {
+      "researchPath": "sources/history-expansion/research/2026-tainan-indigenous-official-report-unit-statistics/68000-reporting-units-v2.json",
+      "archivePath": "sources/pr-archive/printed-2026/828/68000-reporting-units-v2.json",
+      "blob": "5714de6af7dfc41b1a22e47f14a03bae0c2d151a"
+    },
+    {
+      "researchPath": "sources/history-expansion/research/2026-tainan-indigenous-official-report-unit-statistics/EIGHT-REPORTING-SCOPES.md",
+      "archivePath": "sources/pr-archive/printed-2026/828/EIGHT-REPORTING-SCOPES.md",
+      "blob": "63a5034ec61033eaecda0bf2873cd1594c782f9a"
+    },
+    {
+      "researchPath": "sources/history-expansion/research/2026-tainan-indigenous-official-report-unit-statistics/RELEASE-923-RECEIPT.md",
+      "archivePath": "sources/pr-archive/printed-2026/828/RELEASE-923-RECEIPT.md",
+      "blob": "ee051c49ed737343857e2f38d0e0874c191f79d8"
+    },
+    {
+      "researchPath": "sources/history-expansion/research/2026-tainan-indigenous-official-report-unit-statistics/TEN-REMAINING-PRINTED-UNITS.md",
+      "archivePath": "sources/pr-archive/printed-2026/828/TEN-REMAINING-PRINTED-UNITS.md",
+      "blob": "58137a8fc29c8c5063513f1efa28458f6fc8221c"
+    },
+    {
+      "researchPath": "sources/history-expansion/research/2026-tainan-indigenous-official-report-unit-statistics/TWO-CITY-REPORTING-UNITS.md",
+      "archivePath": "sources/pr-archive/printed-2026/828/TWO-CITY-REPORTING-UNITS.md",
+      "blob": "c9879d0cc4d67705f603aadcfbcff255b5785189"
+    },
+    {
+      "researchPath": "sources/history-expansion/research/2026-tainan-indigenous-official-report-unit-statistics/XIGANG-0359-CHECKSUMS.sha256",
+      "archivePath": "sources/pr-archive/printed-2026/828/XIGANG-0359-CHECKSUMS.sha256",
+      "blob": "84da5ecac5424dd1364acb4205d53f72c8b58988"
+    },
+    {
+      "researchPath": "sources/history-expansion/research/2026-tainan-indigenous-official-report-unit-statistics/XIGANG-0359-REVIEW.md",
+      "archivePath": "sources/pr-archive/printed-2026/828/XIGANG-0359-REVIEW.md",
+      "blob": "39a2d26beb4cdbc7d8c5fca9e5cc337ac8bf1e4e"
+    },
+    {
+      "researchPath": "sources/history-expansion/research/2026-tainan-indigenous-official-report-unit-statistics/eight-differences.json",
+      "archivePath": "sources/pr-archive/printed-2026/828/eight-differences.json",
+      "blob": "a0137d4c045e34703fce60b491be58fe896f5c66"
+    },
+    {
+      "researchPath": "sources/history-expansion/research/2026-tainan-indigenous-official-report-unit-statistics/fetch-inputs.sh",
+      "archivePath": "sources/pr-archive/printed-2026/828/fetch-inputs.sh",
+      "blob": "0ce933026e981f572444795f6dbdbcb879f14cec"
+    },
+    {
+      "researchPath": "sources/history-expansion/research/2026-tainan-indigenous-official-report-unit-statistics/fetch-two-city-reporting.py",
+      "archivePath": "sources/pr-archive/printed-2026/828/fetch-two-city-reporting.py",
+      "blob": "d2305302f869fe5239103c5a2d616f35392da62a"
+    },
+    {
+      "researchPath": "sources/history-expansion/research/2026-tainan-indigenous-official-report-unit-statistics/held-220-recheck.json.gz",
+      "archivePath": "sources/pr-archive/printed-2026/828/held-220-recheck.json.gz",
+      "blob": "9592fa0d2548d8844bac9e2114812e533905ea62"
+    },
+    {
+      "researchPath": "sources/history-expansion/research/2026-tainan-indigenous-official-report-unit-statistics/metrics-and-sources.json",
+      "archivePath": "sources/pr-archive/printed-2026/828/metrics-and-sources.json",
+      "blob": "2c846666a30076de2b15b3cacdb744bf8759571b"
+    },
+    {
+      "researchPath": "sources/history-expansion/research/2026-tainan-indigenous-official-report-unit-statistics/new-original-report-unit-statistics.json.gz",
+      "archivePath": "sources/pr-archive/printed-2026/828/new-original-report-unit-statistics.json.gz",
+      "blob": "2e13e622dbffe11ddc7a6e330f03b0934b635b1c"
+    },
+    {
+      "researchPath": "sources/history-expansion/research/2026-tainan-indigenous-official-report-unit-statistics/publication-receipt-923.json",
+      "archivePath": "sources/pr-archive/printed-2026/828/publication-receipt-923.json",
+      "blob": "d2e1a895d14dfcd207b228906f2b458f53f25d0b"
+    },
+    {
+      "researchPath": "sources/history-expansion/research/2026-tainan-indigenous-official-report-unit-statistics/reconcile-cities.py",
+      "archivePath": "sources/pr-archive/printed-2026/828/reconcile-cities.py",
+      "blob": "bd7bf985eccebd1988d6433eb5ce4e5abd417da1"
+    },
+    {
+      "researchPath": "sources/history-expansion/research/2026-tainan-indigenous-official-report-unit-statistics/reference-inputs.tsv",
+      "archivePath": "sources/pr-archive/printed-2026/828/reference-inputs.tsv",
+      "blob": "34e055a4aff77f91892147682303999df6794f2f"
+    },
+    {
+      "researchPath": "sources/history-expansion/research/2026-tainan-indigenous-official-report-unit-statistics/review-eight.py",
+      "archivePath": "sources/pr-archive/printed-2026/828/review-eight.py",
+      "blob": "39c80f138d5ec6d6dc1ad8b8001fda6078a7113c"
+    },
+    {
+      "researchPath": "sources/history-expansion/research/2026-tainan-indigenous-official-report-unit-statistics/scope-and-reporting-differences.json.gz",
+      "archivePath": "sources/pr-archive/printed-2026/828/scope-and-reporting-differences.json.gz",
+      "blob": "c617449d01413e39ce3c049f97fc8c339cc04729"
+    },
+    {
+      "researchPath": "sources/history-expansion/research/2026-tainan-indigenous-official-report-unit-statistics/ten-printed-candidates.json",
+      "archivePath": "sources/pr-archive/printed-2026/828/ten-printed-candidates.json",
+      "blob": "357fcd32e04656a7d665888c40a1b2b2db8e9d5d"
+    },
+    {
+      "researchPath": "sources/history-expansion/research/2026-tainan-indigenous-official-report-unit-statistics/ten-seeds.json",
+      "archivePath": "sources/pr-archive/printed-2026/828/ten-seeds.json",
+      "blob": "daefbdb2ec8ea9d04296af06b6a23eb1278bca92"
+    },
+    {
+      "researchPath": "sources/history-expansion/research/2026-tainan-indigenous-official-report-unit-statistics/two-city-reporting-replay.py",
+      "archivePath": "sources/pr-archive/printed-2026/828/two-city-reporting-replay.py",
+      "blob": "33406775ad3521dd26cab4e420abbe8e7009a185"
+    },
+    {
+      "researchPath": "sources/history-expansion/research/2026-tainan-indigenous-official-report-unit-statistics/verify-county.py",
+      "archivePath": "sources/pr-archive/printed-2026/828/verify-county.py",
+      "blob": "cea2d4653d6faded9d8b3107afa708465b74b7c2"
+    },
+    {
+      "researchPath": "sources/history-expansion/research/2026-tainan-indigenous-official-report-unit-statistics/verify-scope-release.py",
+      "archivePath": "sources/pr-archive/printed-2026/828/verify-scope-release.py",
+      "blob": "d4b81dfde097375fe466912e7284b61f5dee6744"
+    },
+    {
+      "researchPath": "sources/history-expansion/research/2026-tainan-indigenous-official-report-unit-statistics/verify-ten-printed.py",
+      "archivePath": "sources/pr-archive/printed-2026/828/verify-ten-printed.py",
+      "blob": "7d308d94e816dd23cbda63018b36b2e56dc037b3"
+    },
+    {
+      "researchPath": "sources/history-expansion/research/2026-tainan-indigenous-official-report-unit-statistics/verify-xigang-0359.py",
+      "archivePath": "sources/pr-archive/printed-2026/828/verify-xigang-0359.py",
+      "blob": "b1b41419b337837edeef99b267144383f5aaffc3"
+    },
+    {
+      "researchPath": "sources/history-expansion/research/2026-tainan-indigenous-official-report-unit-statistics/xigang-0359-candidate.json",
+      "archivePath": "sources/pr-archive/printed-2026/828/xigang-0359-candidate.json",
+      "blob": "bec7196b441c5bca17aa21f844c81e40ccdc3097"
+    }
+  ],
+  "reviewNotes": [
+    "原印范围的全部可交付统计已确认，220条旧隔离不再整组滞留。",
+    "本批不变更数据或边界，不涉北斗0875其他逐所范围；#832 独立保持开放。",
+    "原印跨里不拆票；#830 已结案的桃园范围仅对账，不重导、不再关闭。"
+  ]
+}

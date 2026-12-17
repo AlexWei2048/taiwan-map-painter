@@ -2116,100 +2116,64 @@
     },
     {
       "number": 828,
-      "head": "94a5f7823446553c64a1eb1e1de1dbb320c50467",
+      "head": "25b7ae503cfc557424194bf046707fe936aa8cfe",
       "reviewActor": "main-chat",
-      "reviewedAtMain": "ba019726f1c9038cee6c6f894f5badfb5177f224",
-      "reviewId": "20261216-printed-archive-828",
+      "reviewedBy": "蛋卷（Alex 授权的唯一发布执行者）",
+      "reviewId": "20261217-tainan-828-printed-scope-closure",
+      "reviewedAtMain": "ea835139ec74680772609291e88a9c19685d161b",
       "scope": "data",
       "disposition": "verified",
-      "closureApproved": false,
+      "closureApproved": true,
+      "freezeApproved": true,
       "taskKeys": [
-        "2026:67000:printed:227",
-        "2026:68000:printed:269",
-        "2026:10007:scope:6"
+        "legacy-delivery:2026-council-67000-828-printed-scope"
       ],
-      "remaining": [
-        "复核台南11组分列口径与跨范围补件，不能按合计重复入库。"
-      ],
-      "exclusions": [],
-      "release": {
-        "releasePR": 923,
-        "releaseHead": "864f07b018a56f8f05c2aaecdb8381890a2b507a",
-        "mergeSha": "87abf89d08ac0bba36cbe8f391cce70b84b8e581",
-        "regressionRun": 49237584485,
-        "visualRun": 49237584574,
-        "pagesRun": 49239344499,
-        "verifyLiveRun": 49239346556
-      },
-      "initialRelease": {
-        "releasePR": 913,
-        "releaseHead": "4ccd543fabc2ddaa7f389aca81fbaf1682d63d59",
-        "mergeSha": "5959ce39ca53ea94c473b98d9382da913179f27e",
-        "regressionRun": 49210540370,
-        "visualRun": 49210540374,
-        "pagesRun": 49212937196,
-        "verifyLiveRun": 49212938457
-      },
+      "remaining": [],
       "dependencies": [
         {
+          "kind": "rule",
           "path": "AGENTS.md",
-          "blob": "d58d7cefcee058a0dcefc11e175e2a85a6ca00de",
-          "kind": "rule"
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
         },
         {
+          "kind": "rule",
           "path": "docs/election-data-standard.md",
-          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
-          "kind": "rule"
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
         },
         {
+          "kind": "rule",
           "path": "config/election-data-requirements.json",
-          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
-          "kind": "rule"
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
         },
         {
+          "kind": "rule",
           "path": "docs/collaboration-v2.md",
-          "blob": "8f4a0e415a2937ece5be2288ecada1e218966367",
-          "kind": "rule"
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
         },
         {
+          "kind": "rule",
           "path": "docs/release-process.md",
-          "blob": "2ee118c996fcfb28e7f2395aedb907fbe11413e8",
-          "kind": "rule"
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
         },
         {
+          "kind": "rule",
           "path": "docs/village-elections.md",
-          "blob": "647434bc5c39e312330fd4333d16e4f4c76922e4",
-          "kind": "rule"
+          "blob": "ceec84856d07070ea3279f101fcbcd49840c5e5c"
         },
         {
+          "kind": "rule",
           "path": "scripts/pr_review_cache.py",
-          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
-          "kind": "rule"
-        },
-        {
-          "path": "scripts/village-evaluation.cjs",
-          "blob": "ba92524e61bcbbbe99b8b0881b652051569ca8d9",
-          "kind": "runtime"
-        },
-        {
-          "path": "reports/village-completeness.json",
-          "blob": "f945b48844144ba963d26752e16b9da63c22f8f3",
-          "kind": "audit"
-        },
-        {
-          "path": "scripts/council-reporting-supplement-audit.cjs",
-          "blob": "c48382fa34d0308702cdd11a7a11e3f9cd6ddf0a",
-          "kind": "runtime"
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
         },
         {
           "kind": "production",
-          "path": "assets/village-precincts/2026-council-reporting-67000-plains.json",
-          "blob": "e2ebe6cb71bb7928380e1b75662c08053c255339"
+          "path": "assets/village-precincts/2026-council-reporting-67000-plains-positive-originals.json",
+          "blob": "addeb68196a29e58eaea1d71cdbcbf88d37f2206"
         },
         {
           "kind": "production",
-          "path": "assets/village-precincts/2026-council-reporting-67000-mountain.json",
-          "blob": "6ccce783e14e33bdbaa60ea857a058f6e6ce61f4"
+          "path": "assets/village-precincts/2026-council-reporting-67000-mountain-positive-originals.json",
+          "blob": "760e6ac527a1829ebba83a03a2e59a24ba0f0057"
         },
         {
           "kind": "production",
@@ -2230,6 +2194,31 @@
           "kind": "production",
           "path": "assets/village-precincts/2026-council-reporting-10007-mountain.json",
           "blob": "eda0ee9c5cd15bbd981a2daa3b41a9c9885a5028"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-elections/manifest.json",
+          "blob": "7983dcae8ae10536ff679091a886fee917e1e0b1"
+        },
+        {
+          "kind": "runtime",
+          "path": "scripts/village-evaluation.cjs",
+          "blob": "d35ed04c8267a96468f759eabb0fd84bac48bdd3"
+        },
+        {
+          "kind": "runtime",
+          "path": "scripts/council-reporting-tainan-828-positive-audit.cjs",
+          "blob": "fbbd53642e6336ae051fe204885f669843c88bd1"
+        },
+        {
+          "kind": "runtime",
+          "path": "scripts/council-reporting-xigang-828-audit.cjs",
+          "blob": "1353e08ec961e16555f628027438ab544679cf55"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261217-tainan-828-scoped-closure.json",
+          "blob": "19ea80aaf01a53e3fb61f073c480c2194b08d166"
         },
         {
           "kind": "evidence",
@@ -2268,8 +2257,23 @@
         },
         {
           "kind": "evidence",
+          "path": "sources/pr-archive/printed-2026/828/TEN-REMAINING-PRINTED-UNITS.md",
+          "blob": "58137a8fc29c8c5063513f1efa28458f6fc8221c"
+        },
+        {
+          "kind": "evidence",
           "path": "sources/pr-archive/printed-2026/828/TWO-CITY-REPORTING-UNITS.md",
           "blob": "c9879d0cc4d67705f603aadcfbcff255b5785189"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/pr-archive/printed-2026/828/XIGANG-0359-CHECKSUMS.sha256",
+          "blob": "84da5ecac5424dd1364acb4205d53f72c8b58988"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/pr-archive/printed-2026/828/XIGANG-0359-REVIEW.md",
+          "blob": "39a2d26beb4cdbc7d8c5fca9e5cc337ac8bf1e4e"
         },
         {
           "kind": "evidence",
@@ -2285,6 +2289,11 @@
           "kind": "evidence",
           "path": "sources/pr-archive/printed-2026/828/fetch-two-city-reporting.py",
           "blob": "d2305302f869fe5239103c5a2d616f35392da62a"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/pr-archive/printed-2026/828/held-220-recheck.json.gz",
+          "blob": "9592fa0d2548d8844bac9e2114812e533905ea62"
         },
         {
           "kind": "evidence",
@@ -2323,6 +2332,16 @@
         },
         {
           "kind": "evidence",
+          "path": "sources/pr-archive/printed-2026/828/ten-printed-candidates.json",
+          "blob": "357fcd32e04656a7d665888c40a1b2b2db8e9d5d"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/pr-archive/printed-2026/828/ten-seeds.json",
+          "blob": "daefbdb2ec8ea9d04296af06b6a23eb1278bca92"
+        },
+        {
+          "kind": "evidence",
           "path": "sources/pr-archive/printed-2026/828/two-city-reporting-replay.py",
           "blob": "33406775ad3521dd26cab4e420abbe8e7009a185"
         },
@@ -2335,7 +2354,75 @@
           "kind": "evidence",
           "path": "sources/pr-archive/printed-2026/828/verify-scope-release.py",
           "blob": "d4b81dfde097375fe466912e7284b61f5dee6744"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/pr-archive/printed-2026/828/verify-ten-printed.py",
+          "blob": "7d308d94e816dd23cbda63018b36b2e56dc037b3"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/pr-archive/printed-2026/828/verify-xigang-0359.py",
+          "blob": "b1b41419b337837edeef99b267144383f5aaffc3"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/pr-archive/printed-2026/828/xigang-0359-candidate.json",
+          "blob": "bec7196b441c5bca17aa21f844c81e40ccdc3097"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/pr-archive/printed-2026/828/replay-closure-current.py",
+          "blob": "83342abeb26d1e05b08a6199dc1d4f98291fdaf4"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/villages/2026-tainan-828-positive-originals-replay.json",
+          "blob": "1d2d4fd4c82ad75ecbd6f7c54509de830d8ae1b4"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/villages/2026-tainan-xigang-828-replay.json",
+          "blob": "61ef04904f855f3b7ec71cef9dffb00c26692846"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/villages/2026-council-reporting-scope-resolution-candidate.json",
+          "blob": "2f7d25f3a6c24c220705bba27e34b4fc296f42cf"
         }
+      ],
+      "release": {
+        "releasePR": 1019,
+        "releaseHead": "ae1c9d13bb71870cc71093a02533612f77c79219",
+        "mergeSha": "ea835139ec74680772609291e88a9c19685d161b",
+        "regressionRun": 50088520978,
+        "visualRun": 50088520956,
+        "pagesRun": 50091115784,
+        "verifyLiveRun": 50091120136
+      },
+      "review": {
+        "proof": "reports/research-handoffs/20261217-tainan-828-scoped-closure.json",
+        "coverage": {
+          "tainanOldGroups": 227,
+          "taoyuanOldGroups": 269,
+          "tainanAddedWest": 1,
+          "tainanAddedTen": 10,
+          "tainanIndependentAliasGroups": 3,
+          "taoyuanScopeCorrectionsCovered": 2,
+          "changhuaScopeCorrectionsCovered": 6,
+          "tainanPrintedNow": 241,
+          "taoyuanPrintedNow": 269,
+          "changhuaPrintedReferenceOnly": 408,
+          "nonzeroDestinationsNoWholeVillageZero": 203,
+          "priorAliasDuplicateAuditRows": 6
+        },
+        "completeArchiveFiles": 30,
+        "formalIncrement": 0
+      },
+      "exclusions": [
+        "仅关闭原印范围下已采纳的统计与证据交付。没有证明法定历史边界或新增村里映射。",
+        "彰化 #832 的北斗 0875 按逐所保留 2 票，仍需同票种最终辖区证据，不以本件关闭那个缺口。",
+        "#830 桃园已关闭，不重复关闭。"
       ]
     },
     {
