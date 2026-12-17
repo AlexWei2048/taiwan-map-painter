@@ -1,17 +1,10 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "20261218-governor94-kaohsiung-ballot-accounting",
-  "release": "release/20261218-governor94-kaohsiung-ballot-accounting",
-  "base": "4c0ce261d527b3337df348c728c2fe515c91880e",
+  "reviewRevision": "20261218-hsinchu-1998-download-returns",
+  "release": "release/20261218-hsinchu-1998-download-returns",
+  "base": "c3c6ec5994b52c58b6a0351e76f3d9967a0ff854",
   "acceptedCandidates": [
-    {
-      "commit": "d1a23443a34bfbd9da6062c91435cfef90608626",
-      "scope": "#339 原高雄县1994省长：27乡镇市及县计，直接录入原打印的已领未投、发出、用余共84项。"
-    }
+    {"commit": "f43df40beaf0b2603ac7e781c4a3acd14f1998e9", "scope": "#637 证据续件7821784561；1998新竹县24场候选票，415村里×票种及山地第10区7条乡镇合报，作为独立下载，不修改上级票、覆盖率、映射与地图。"}
   ],
-  "remaining": [
-    "省议员山地县合报21／40、分乡合计22／39仍冲突，不移票。",
-    "选举独立当选公告、当届历史边界和逐所票表不由本批裁定。",
-    "原印百分比为发出票／选举人数，只保留证据，不替代现行实投率。"
-  ]
+  "remaining": ["#637余添棟投票日任免与初始当选/就任口径，仍无足够原件。", "逐所、投票统计、当届村里名录、代码、边界与映射另核。", "政大与TaiwanVotes同口径记录不作为独立双源，加总同中选会正式上级对照不等于签章村里原件。"]
 }

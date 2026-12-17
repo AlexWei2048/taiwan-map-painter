@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "date": "1998-01-24",
+  "scope": "original statistical labels; candidate vote counts only; archived CSV is the download distribution, not signed paperwork",
+  "fixedResearchHead": "f43df40beaf0b2603ac7e781c4a3acd14f1998e9",
+  "researchPR": 637,
+  "reviewBaseline": "c3c6ec5994b52c58b6a0351e76f3d9967a0ff854",
+  "sourceCandidateSHA256": "2e4c52181a25829677de9237eca08933923732dced64f78af213687de17e3b2d",
+  "review": "https://github.com/AlexWei2048/taiwan-map-painter/pull/637#issuecomment-7821784561",
+  "taskKeys": [
+    "village-scope:council:1998:新竹县",
+    "village-scope:township:1998:新竹县"
+  ],
+  "sources": {
+    "hc-council": {
+      "url": "https://www.taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_1997-98_%E6%96%B0%E7%AB%B9%E7%B8%A3.csv?v=20261215012911",
+      "sha256": "5c73ab3dfbf2acc77bc183786c860822c38c0c5f310164f3db98973073862117",
+      "rows": "physical CSV data row, one-based excluding header",
+      "archive": "sources/villages/1998-hsinchu-county/hc-council.csv.gz"
+    },
+    "hc-council-mtn": {
+      "url": "https://www.taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_1997-98_%E6%96%B0%E7%AB%B9%E7%B8%A3.csv?v=20261215012911",
+      "sha256": "c4d1f72e3ab6c452ccee2726562a1a1a905040b9033fa49b69baacec7aa01591",
+      "rows": "physical CSV data row, one-based excluding header",
+      "archive": "sources/villages/1998-hsinchu-county/hc-council-mtn.csv.gz"
+    },
+    "hc-township": {
+      "url": "https://www.taiwanvotes.tw/data/csv/%E9%84%89%E9%8E%AE%E5%B8%82%E9%95%B7_1997-98_%E6%96%B0%E7%AB%B9%E7%B8%A3.csv?v=20261215012911",
+      "sha256": "c9b21b3e7609d7b3bd223f8b0fde7624c97448c0c99bf82c42734c798a162da3",
+      "rows": "physical CSV data row, one-based excluding header",
+      "archive": "sources/villages/1998-hsinchu-county/hc-township.csv.gz"
+    }
+  },
+  "parentControl": {
+    "path": "assets/history-local-1998.json",
+    "sha256": "b355cc46b58fb106aeb4d40075918cf000336113e7b4acc91409441b36237072"
+  },
+  "sourceAssessment": {
+    "TaiwanVotes": "Three fixed CSV distributions, archived bytes and all normalized keys.",
+    "NCCU": "District 8 prior page replay agrees at village grain; possibly the same underlying publication.",
+    "CEC": "Existing formal same-date candidate parent controls; independently signed same-grain record not obtained."
+  },
+  "limitations": [
+    "station rows kept separate",
+    "polling statistics",
+    "historical codes and boundaries",
+    "incumbency",
+    "unresolved source discrepancies",
+    "Confirm election-day roster, boundaries and any relation to modern geographic identifiers before mapping.",
+    "District 10 mountain rows are town aggregates on the source file, not villages.",
+    "No production map, measurements of coverage, or incumbency ruling implied."
+  ],
+  "attribution": {
+    "distribution": "視覺化速查選舉資料庫（taiwanvotes.tw）",
+    "terms": "https://www.taiwanvotes.tw/download/#license",
+    "distributionLicense": "https://creativecommons.org/licenses/by/4.0/",
+    "upstreamOpenDataLicense": "https://data.gov.tw/license",
+    "upstream": "中央選舉委員會「選舉資料庫（含選舉區資料）」，較早資料視類別以國立政治大學選舉研究中心補充",
+    "distributionBuild": "2026-12-15",
+    "retrievedAtTaipeiDate": "2026-12-18",
+    "changes": "原分發 CSV 只作 gzip 容器封存；下載 JSON 按指定縣市、場次、統計原名和候選號整理並附原表行號，沒有增改票值。"
+  }
+}
