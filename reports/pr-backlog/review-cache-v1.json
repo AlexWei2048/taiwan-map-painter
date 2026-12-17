@@ -5814,6 +5814,399 @@
       "exclusions": [
         "2c41c39cdfcc13462c12d2a2 / 72cb1420009064c6f56c7aa3 相关的当届准确边界、逐所或映射独立缺口不关闭；本 PR 并未交付这些字段。"
       ]
+    },
+    {
+      "number": 396,
+      "head": "e82d30ac62682fd8825cc421f6de516abe91e32c",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一发布执行者）",
+      "reviewId": "20261218-closure-396-verified-original-scope",
+      "reviewedAtMain": "0edbceb14a1fab5f8331c69570271f996a7481fa",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "regular:4d7c1eff17699d118361d12a"
+      ],
+      "remaining": [],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "ceec84856d07070ea3279f101fcbcd49840c5e5c"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-1994-council.json",
+          "blob": "624e050f9d04a29de901f538479f8c35c4f85bc8"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-local.js",
+          "blob": "58dd05f6162bc91c9b73a9ffdc7f9eabe8cad3ab"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "cb3d6466be67779f1eabc51200dfbf554c3589c8"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261218-396-418-606-scoped-closure.json",
+          "blob": "a850b383ceed729bd8685694278b8ac17d378247"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261218-396-418-606-replay.py",
+          "blob": "d3aa85dc9a52732e8b42e61613aef23fddec988c"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/1994-lienchiang-council-d1-incumbency-identity.md",
+          "blob": "8456dc9fea124038081a82c0a07ab11a61529f9f"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-lienchiang-council-d1-incumbency-identity/evidence.json",
+          "blob": "e77009b28e46d9622eb7ab5253b921ab7be1d2f8"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-lienchiang-council-d1-incumbency-identity/verify.py",
+          "blob": "865571d652367e796fb743b92145160bbd3cdd02"
+        }
+      ],
+      "release": {
+        "releasePR": 973,
+        "releaseHead": "f03accd5bb8b78c561130e618ea1cb66b4ca89a5",
+        "mergeSha": "5492ebcde86dfecbeb898411b95123b6ca2f3de1",
+        "regressionRun": 49539864781,
+        "visualRun": 49539864605,
+        "pagesRun": 49542223645,
+        "verifyLiveRun": 49542225756
+      },
+      "review": {
+        "adoptionPR": 398,
+        "scopeProof": "reports/research-handoffs/20261218-396-418-606-scoped-closure.json",
+        "observations": {
+          "verifiedField": false,
+          "candidate": "陳書建",
+          "votes": 295,
+          "officialHtmlSha256": {
+            "interim": "0c937a17a4b0e490674c67147f67325539d391aae815506a0cac5e01acf82f75",
+            "first": "99362325726a4fe8e70e85c818b3cfdba7ff6c3cd590f8b565255ffaa5b3b024"
+          },
+          "profileBirthYearsROC": {
+            "interimDifferentPerson": 44,
+            "firstCouncilCandidate": 46
+          },
+          "separatePollDayRegisterNotObtained": true
+        },
+        "netNew": 0
+      },
+      "exclusions": [
+        "只结第一选区6号陳書建、295票对应投票日现任=false；临时议会陳書平与第一届陳書建两位，不以相似姓名混同。未取得逐人在任签章簿，不关闭第4区性别、乡镇统计等独立任务。"
+      ]
+    },
+    {
+      "number": 418,
+      "head": "8443859f7bc23ce9de52c76026f0c4c4a8f9c5af",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一发布执行者）",
+      "reviewId": "20261218-closure-418-verified-original-scope",
+      "reviewedAtMain": "0edbceb14a1fab5f8331c69570271f996a7481fa",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "legacy-delivery:1994-nantou-418-seven-district-statistics"
+      ],
+      "remaining": [],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "ceec84856d07070ea3279f101fcbcd49840c5e5c"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-1994-council.json",
+          "blob": "624e050f9d04a29de901f538479f8c35c4f85bc8"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-local.js",
+          "blob": "58dd05f6162bc91c9b73a9ffdc7f9eabe8cad3ab"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "a5cfc45ccf28c25b97b56279b8d66ad9025ad0a1"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261218-396-418-606-scoped-closure.json",
+          "blob": "a850b383ceed729bd8685694278b8ac17d378247"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261218-396-418-606-replay.py",
+          "blob": "d3aa85dc9a52732e8b42e61613aef23fddec988c"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/1994-nantou-council-town-turnout.md",
+          "blob": "1e900e1398e5272da14589d0b906dab8815d5d46"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-nantou-council-town-turnout/district-derived.csv",
+          "blob": "390c59006a334e86b3f9dd465d83055c0afbcbd4"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-nantou-council-town-turnout/evidence.json",
+          "blob": "ef89556e6c007fe870eb1ec1eec848463aaccfc3"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-nantou-council-town-turnout/town-as-printed.csv",
+          "blob": "c16610caa6ccfb86ef24a76adac6870e5742fc60"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-nantou-council-town-turnout/verify.py",
+          "blob": "b1d5e1cb0b7d171d46d00d27c8bcb5f628eb8a79"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261208-three-county-incumbency-nantou-turnout-acceptance.json",
+          "blob": "b1cb809131ab52cb1ba18cf92ca5711746f3c355"
+        }
+      ],
+      "release": {
+        "releasePR": 966,
+        "releaseHead": "da02e8d26ce17134e59051ed43444fa00b0b2cd1",
+        "mergeSha": "4b7d8aaa212d3e40be660adb95e8a93f0833afe3",
+        "regressionRun": 49521530959,
+        "visualRun": 49521530936,
+        "pagesRun": 49523012630,
+        "verifyLiveRun": 49523014872
+      },
+      "review": {
+        "adoptionPR": 427,
+        "scopeProof": "reports/research-handoffs/20261218-396-418-606-scoped-closure.json",
+        "observations": {
+          "districts": 7,
+          "stats": 28,
+          "priorLogicalAdditions": 21,
+          "originalTownCells": 52,
+          "totals": {
+            "registered_voters": 360037,
+            "ballots_cast": 275659,
+            "valid_votes": 271015,
+            "invalid_votes": 4644
+          },
+          "imageSha256": "d0a98abd8d7ec2dbb4e9794fb03c7be44f5544d746a3e02357e46c33e341a5b9"
+        },
+        "netNew": 0
+      },
+      "exclusions": [
+        "七区21项新增历史统计已由#427正式采纳，28格与县级总计复核无差；独立52个分票种原印整数归档。原书、县志末栏、席次和妇保异文及分乡逐候选票不是这次交付，不关闭底层任务。"
+      ]
+    },
+    {
+      "number": 606,
+      "head": "6f16ba56e96504a1770a80e4b7e9e6c4f51130ac",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一发布执行者）",
+      "reviewId": "20261218-closure-606-verified-original-scope",
+      "reviewedAtMain": "0edbceb14a1fab5f8331c69570271f996a7481fa",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "regular:5bdaca37a9b53c33f73a988c"
+      ],
+      "remaining": [],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "ceec84856d07070ea3279f101fcbcd49840c5e5c"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/research/1990-1992-kinmen-township-returns/evidence.json",
+          "blob": "2743046847a269e6d16de6fedc6ba48b4d733ab9"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "a5cfc45ccf28c25b97b56279b8d66ad9025ad0a1"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-early-local-archive.js",
+          "blob": "33134baeefb2fbaf2526fc39b20f678378cfe6fc"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261218-396-418-606-scoped-closure.json",
+          "blob": "a850b383ceed729bd8685694278b8ac17d378247"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261218-396-418-606-replay.py",
+          "blob": "d3aa85dc9a52732e8b42e61613aef23fddec988c"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261210-1990-jinning-incumbency.md",
+          "blob": "11a0f3800a3f195874159d2e10d1f79a0fce6005"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1990-jinning-township-incumbency/evidence.json",
+          "blob": "f81cac597fa0c44159d56790f7d2db4c43836e86"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1990-jinning-township-incumbency/verify.py",
+          "blob": "bde392ac569ba127b9f8788700d1e86a3545402f"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261217-jinning-606-archive-receipt.json",
+          "blob": "6901aa345bc9153639b69f83b97ad0f02185bd5e"
+        }
+      ],
+      "release": {
+        "releasePR": 993,
+        "releaseHead": "7fd4bc9d625b6492503d201468e42edd829b07d6",
+        "mergeSha": "6efe440679cff9a0f416ae70e2c01da4e2355ba7",
+        "regressionRun": 49971109074,
+        "visualRun": 49971109054,
+        "pagesRun": 49972225687,
+        "verifyLiveRun": 49972227326
+      },
+      "review": {
+        "adoptionPR": 630,
+        "scopeProof": "reports/research-handoffs/20261218-396-418-606-scoped-closure.json",
+        "observations": {
+          "verifiedField": true,
+          "candidate": "許加發",
+          "votes": 3266,
+          "rawSourceFingerprints": {
+            "jnTenure": "8692f1e770f16e7398dc6eb0870ee56aeb8b60a671bf40e446472b9ad7194718",
+            "jnNarrative": "c560a472beec79439818ca4abe8ff2694de32ea915209f3ac6e43d0a2862cc9c",
+            "kcChronicle": "c5fb8171b136cf0e83a63a8c0f5b862eb0cc18b9ed34ea85e88add848e72de59"
+          },
+          "days": [
+            "1986-02-01",
+            "1990-01-20",
+            "1990-01-31"
+          ],
+          "lieyuUnknown": true
+        },
+        "netNew": 0
+      },
+      "exclusions": [
+        "只结金宁许加发1990-01-20投票日在第四届任期、现任=true、既有3266票不更动。烈屿动荡交接仍未知，未得完整候选名单，不关闭任何相关缺口。"
+      ]
     }
   ],
   "migrationNote": "Batch2 candidate after #982 live verification; two prior scopes refreshed, two partial indigenous station scopes added, preserve remaining tasks.; the two #982 station scopes use the exact new runtime blobs, independently reviewed as reporting-only changes and tested by stage run 49599152892. All four retain remaining work."

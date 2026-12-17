@@ -1,0 +1,215 @@
+{
+  "baselineMain": "0edbceb14a1fab5f8331c69570271f996a7481fa",
+  "publicBytes": [
+    {
+      "path": "assets/history-local-1994-council.json",
+      "blob": "624e050f9d04a29de901f538479f8c35c4f85bc8",
+      "sha256": "0a70d447e36e8f3a077b4a9cacafd4c4466c7cf6ddf2d72206de91925d4e60ad"
+    },
+    {
+      "path": "history-local.js",
+      "blob": "58dd05f6162bc91c9b73a9ffdc7f9eabe8cad3ab",
+      "sha256": "4b031e0a48263456400a435aca2673d2e6134d190ee8264c52f10a6c66eea580"
+    },
+    {
+      "path": "history-coverage.js",
+      "blob": "a5cfc45ccf28c25b97b56279b8d66ad9025ad0a1",
+      "sha256": "43f37495ce448c0cb1e3008401fe6d8a955f4c55c9c66b8fa84cfffd61708033"
+    },
+    {
+      "path": "sources/history-expansion/research/1994-nantou-council-town-turnout/district-derived.csv",
+      "blob": "390c59006a334e86b3f9dd465d83055c0afbcbd4",
+      "sha256": "d88d1b20a35d5e818409525336a12e29719e3d703d83cf25bee6ed762f397874"
+    },
+    {
+      "path": "sources/history-expansion/research/1994-nantou-council-town-turnout/town-as-printed.csv",
+      "blob": "c16610caa6ccfb86ef24a76adac6870e5742fc60",
+      "sha256": "fc3e24e9e70301b5a8ea9ade33dc177f7627209a8877b49300f773166d72c828"
+    },
+    {
+      "path": "sources/history-expansion/research/1990-1992-kinmen-township-returns/evidence.json",
+      "blob": "2743046847a269e6d16de6fedc6ba48b4d733ab9",
+      "sha256": "a6a45b9fe8c280fd777ccd9f6eb9fb4102c200bb6844cd50969018a9faa754bf"
+    },
+    {
+      "path": "sources/history-expansion/research/1994-lienchiang-council-d1-incumbency-identity/evidence.json",
+      "blob": "e77009b28e46d9622eb7ab5253b921ab7be1d2f8",
+      "sha256": "2ce55f33f6e518b2c9d645fe9d901f3cf456bda49d2b4b8c04d8684df733c227"
+    },
+    {
+      "path": "sources/history-expansion/research/1990-jinning-township-incumbency/evidence.json",
+      "blob": "f81cac597fa0c44159d56790f7d2db4c43836e86",
+      "sha256": "7af5db2eefae496d1d4da296f9f549c504746591c22493e5e13572ec35f4f5e2"
+    },
+    {
+      "path": "sources/history-expansion/research/1994-nantou-council-town-turnout/evidence.json",
+      "blob": "ef89556e6c007fe870eb1ec1eec848463aaccfc3",
+      "sha256": "c14b11f777c5c7637cb72d658628971e9c069c7e939d3b28f65fb7d81ad30e41"
+    }
+  ],
+  "lienchiang": {
+    "verifiedField": false,
+    "candidate": "陳書建",
+    "votes": 295,
+    "officialHtmlSha256": {
+      "interim": "0c937a17a4b0e490674c67147f67325539d391aae815506a0cac5e01acf82f75",
+      "first": "99362325726a4fe8e70e85c818b3cfdba7ff6c3cd590f8b565255ffaa5b3b024"
+    },
+    "profileBirthYearsROC": {
+      "interimDifferentPerson": 44,
+      "firstCouncilCandidate": 46
+    },
+    "separatePollDayRegisterNotObtained": true
+  },
+  "nantou": {
+    "districts": 7,
+    "stats": 28,
+    "priorLogicalAdditions": 21,
+    "originalTownCells": 52,
+    "totals": {
+      "registered_voters": 360037,
+      "ballots_cast": 275659,
+      "valid_votes": 271015,
+      "invalid_votes": 4644
+    },
+    "imageSha256": "d0a98abd8d7ec2dbb4e9794fb03c7be44f5544d746a3e02357e46c33e341a5b9"
+  },
+  "jinning": {
+    "verifiedField": true,
+    "candidate": "許加發",
+    "votes": 3266,
+    "rawSourceFingerprints": {
+      "jnTenure": "8692f1e770f16e7398dc6eb0870ee56aeb8b60a671bf40e446472b9ad7194718",
+      "jnNarrative": "c560a472beec79439818ca4abe8ff2694de32ea915209f3ac6e43d0a2862cc9c",
+      "kcChronicle": "c5fb8171b136cf0e83a63a8c0f5b862eb0cc18b9ed34ea85e88add848e72de59"
+    },
+    "days": [
+      "1986-02-01",
+      "1990-01-20",
+      "1990-01-31"
+    ],
+    "lieyuUnknown": true
+  },
+  "netNew": 0,
+  "runtimeReadback": "Lienchiang public export + isolated exact same Pages adapter for Kinmen; Lieyu unknown",
+  "scope": "三件旧研究的独立原件指纹、现行 Pages 逐字段及运行层复核。正式净增0。",
+  "cases": [
+    {
+      "number": 396,
+      "fixedHead": "e82d30ac62682fd8825cc421f6de516abe91e32c",
+      "adoptionPR": 398,
+      "archivalRelease": {
+        "releasePR": 973,
+        "releaseHead": "f03accd5bb8b78c561130e618ea1cb66b4ca89a5",
+        "mergeSha": "5492ebcde86dfecbeb898411b95123b6ca2f3de1",
+        "regressionRun": 49539864781,
+        "visualRun": 49539864605,
+        "pagesRun": 49542223645,
+        "verifyLiveRun": 49542225756
+      },
+      "scope": "只结第一选区6号陳書建、295票对应投票日现任=false；临时议会陳書平与第一届陳書建两位，不以相似姓名混同。未取得逐人在任签章簿，不关闭第4区性别、乡镇统计等独立任务。",
+      "archive": [
+        {
+          "p": "reports/research-handoffs/1994-lienchiang-council-d1-incumbency-identity.md",
+          "b": "8456dc9fea124038081a82c0a07ab11a61529f9f",
+          "e": true,
+          "alt": []
+        },
+        {
+          "p": "sources/history-expansion/research/1994-lienchiang-council-d1-incumbency-identity/evidence.json",
+          "b": "e77009b28e46d9622eb7ab5253b921ab7be1d2f8",
+          "e": true,
+          "alt": []
+        },
+        {
+          "p": "sources/history-expansion/research/1994-lienchiang-council-d1-incumbency-identity/verify.py",
+          "b": "865571d652367e796fb743b92145160bbd3cdd02",
+          "e": true,
+          "alt": []
+        }
+      ]
+    },
+    {
+      "number": 418,
+      "fixedHead": "8443859f7bc23ce9de52c76026f0c4c4a8f9c5af",
+      "adoptionPR": 427,
+      "archivalRelease": {
+        "releasePR": 966,
+        "releaseHead": "da02e8d26ce17134e59051ed43444fa00b0b2cd1",
+        "mergeSha": "4b7d8aaa212d3e40be660adb95e8a93f0833afe3",
+        "regressionRun": 49521530959,
+        "visualRun": 49521530936,
+        "pagesRun": 49523012630,
+        "verifyLiveRun": 49523014872
+      },
+      "scope": "七区21项新增历史统计已由#427正式采纳，28格与县级总计复核无差；独立52个分票种原印整数归档。原书、县志末栏、席次和妇保异文及分乡逐候选票不是这次交付，不关闭底层任务。",
+      "archive": [
+        {
+          "p": "reports/research-handoffs/1994-nantou-council-town-turnout.md",
+          "b": "1e900e1398e5272da14589d0b906dab8815d5d46",
+          "e": true,
+          "alt": []
+        },
+        {
+          "p": "sources/history-expansion/research/1994-nantou-council-town-turnout/district-derived.csv",
+          "b": "390c59006a334e86b3f9dd465d83055c0afbcbd4",
+          "e": true,
+          "alt": []
+        },
+        {
+          "p": "sources/history-expansion/research/1994-nantou-council-town-turnout/evidence.json",
+          "b": "ef89556e6c007fe870eb1ec1eec848463aaccfc3",
+          "e": true,
+          "alt": []
+        },
+        {
+          "p": "sources/history-expansion/research/1994-nantou-council-town-turnout/town-as-printed.csv",
+          "b": "c16610caa6ccfb86ef24a76adac6870e5742fc60",
+          "e": true,
+          "alt": []
+        },
+        {
+          "p": "sources/history-expansion/research/1994-nantou-council-town-turnout/verify.py",
+          "b": "b1d5e1cb0b7d171d46d00d27c8bcb5f628eb8a79",
+          "e": true,
+          "alt": []
+        }
+      ]
+    },
+    {
+      "number": 606,
+      "fixedHead": "6f16ba56e96504a1770a80e4b7e9e6c4f51130ac",
+      "adoptionPR": 630,
+      "archivalRelease": {
+        "releasePR": 993,
+        "releaseHead": "7fd4bc9d625b6492503d201468e42edd829b07d6",
+        "mergeSha": "6efe440679cff9a0f416ae70e2c01da4e2355ba7",
+        "regressionRun": 49971109074,
+        "visualRun": 49971109054,
+        "pagesRun": 49972225687,
+        "verifyLiveRun": 49972227326
+      },
+      "scope": "只结金宁许加发1990-01-20投票日在第四届任期、现任=true、既有3266票不更动。烈屿动荡交接仍未知，未得完整候选名单，不关闭任何相关缺口。",
+      "archive": [
+        {
+          "p": "reports/research-handoffs/20261210-1990-jinning-incumbency.md",
+          "b": "11a0f3800a3f195874159d2e10d1f79a0fce6005",
+          "e": true,
+          "alt": []
+        },
+        {
+          "p": "sources/history-expansion/research/1990-jinning-township-incumbency/evidence.json",
+          "b": "f81cac597fa0c44159d56790f7d2db4c43836e86",
+          "e": true,
+          "alt": []
+        },
+        {
+          "p": "sources/history-expansion/research/1990-jinning-township-incumbency/verify.py",
+          "b": "bde392ac569ba127b9f8788700d1e86a3545402f",
+          "e": true,
+          "alt": []
+        }
+      ]
+    }
+  ]
+}
