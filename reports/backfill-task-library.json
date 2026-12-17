@@ -1,25 +1,25 @@
 {
   "schemaVersion": 1,
-  "revision": "44c61fc376843721f3d50ac90e623bc2ffd58004",
+  "revision": "2f164fc969ae1dc1141eab3f89923fb9c1d838bc",
   "sourceVerification": {
     "version": "2026-12-11",
     "method": "evidence_based",
     "config": "config/election-data-requirements.json#sourceVerification"
   },
-  "taskCount": 6092,
+  "taskCount": 6009,
   "byPriority": {
     "P0": 486,
     "P1": 390,
     "P2": 194,
     "P3": 4104,
-    "P4": 918
+    "P4": 835
   },
   "byYear": {
     "1989": 648,
     "1990": 250,
     "1991": 260,
     "1992": 115,
-    "1994": 1899,
+    "1994": 1816,
     "1995": 78,
     "1996": 221,
     "1998": 281,
@@ -42,7 +42,7 @@
     "2026": 181
   },
   "byOffice": {
-    "council": 1898,
+    "council": 1815,
     "legislative": 1129,
     "provincial-council": 307,
     "township": 906,
@@ -53,7 +53,7 @@
   },
   "byAuditStatus": {
     "conflict": 53,
-    "missing": 1279,
+    "missing": 1196,
     "unverified": 4521,
     "partial": 239
   },
@@ -133472,40 +133472,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "00548bc93cec1cdede72d467",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第1选举区",
-      "recordId": "1994-council-counties:台北县:regional:第1选举区:12",
-      "name": "陈献桢",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "陳獻楨",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "005fa75eda03efd43d034cbb",
       "year": 1994,
       "office": "council",
@@ -133591,40 +133557,6 @@
       "notes": [],
       "priority": "P4",
       "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "0170f6d9227a32e1b6f8344f",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第9选举区",
-      "recordId": "1994-council-counties:台北县:regional:第9选举区:4",
-      "name": "胡宪章",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "胡憲章",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
@@ -133826,40 +133758,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "03d6500d2d93d5251edb3462",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第7选举区",
-      "recordId": "1994-council-counties:台北县:regional:第7选举区:3",
-      "name": "王文宾",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "王文賓",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "040066ba9a1024332ede0d28",
       "year": 1994,
       "office": "council",
@@ -134016,40 +133914,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "05348fe76ebf3bdfcd1065f2",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第2选举区",
-      "recordId": "1994-council-counties:台北县:regional:第2选举区:9",
-      "name": "徐秉贤",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "徐秉賢",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "05378c2b82b51d85b731d0a5",
       "year": 1994,
       "office": "council",
@@ -134135,40 +133999,6 @@
       "notes": [],
       "priority": "P4",
       "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "077195c76f5fd1a787131f94",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第5选举区",
-      "recordId": "1994-council-counties:台北县:regional:第5选举区:12",
-      "name": "黄明宪",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "黃明憲",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
@@ -134370,40 +134200,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "0ac65dee841aa064e3eedf95",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第1选举区",
-      "recordId": "1994-council-counties:台北县:regional:第1选举区:5",
-      "name": "高苏省",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "高蘇省",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "0add5d52255c483cb487e3bf",
       "year": 1994,
       "office": "council",
@@ -134445,40 +134241,6 @@
       "notes": [],
       "priority": "P4",
       "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "0be441f76ffcdbcd81efc152",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第1选举区",
-      "recordId": "1994-council-counties:台北县:regional:第1选举区:9",
-      "name": "江贵洋",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "江貴洋",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
@@ -134875,40 +134637,6 @@
       "notes": [],
       "priority": "P4",
       "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "0ffe8dcc563fbab6034af3c7",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第1选举区",
-      "recordId": "1994-council-counties:台北县:regional:第1选举区:14",
-      "name": "郑登文",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "鄭登文",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
@@ -136100,74 +135828,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "20a1e06b6ff3d21e3cb593aa",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第6选举区",
-      "recordId": "1994-council-counties:台北县:regional:第6选举区:10",
-      "name": "周衡",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "周衡",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "2125e053d9de38dc9499bf90",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第6选举区",
-      "recordId": "1994-council-counties:台北县:regional:第6选举区:13",
-      "name": "张孟育",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "張孟育",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "2183c38fa0453dda5c6f649a",
       "year": 1994,
       "office": "council",
@@ -136300,40 +135960,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "24b35844e5cd6a5170741769",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第4选举区",
-      "recordId": "1994-council-counties:台北县:regional:第4选举区:4",
-      "name": "江泽龙",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "江澤龍",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "25ad260a0ba382d6074312fa",
       "year": 1994,
       "office": "council",
@@ -136444,40 +136070,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "27ed4796f092682b30493c5b",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第8选举区",
-      "recordId": "1994-council-counties:台北县:regional:第8选举区:2",
-      "name": "孙焰龙",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "孫焰龍",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "2817283eccb5d03a8294082f",
       "year": 1994,
       "office": "council",
@@ -136563,40 +136155,6 @@
       "notes": [],
       "priority": "P4",
       "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "29e4bb07e1ed91b8ee1e6956",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第1选举区",
-      "recordId": "1994-council-counties:台北县:regional:第1选举区:1",
-      "name": "郑永森",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "鄭永森",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
@@ -136839,40 +136397,6 @@
       "notes": [],
       "priority": "P4",
       "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "2d2991ed0704f7e8bb9b901c",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第1选举区",
-      "recordId": "1994-council-counties:台北县:regional:第1选举区:3",
-      "name": "林士森",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "林士森",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
@@ -137140,40 +136664,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "312c0768c3983ad2a8ee4eee",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第1选举区",
-      "recordId": "1994-council-counties:台北县:regional:第1选举区:24",
-      "name": "吴竹林",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "吳竹林",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "313f037597b915d075d1af1e",
       "year": 1994,
       "office": "council",
@@ -137215,40 +136705,6 @@
       "notes": [],
       "priority": "P4",
       "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "319c92164827413b396af7d2",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第4选举区",
-      "recordId": "1994-council-counties:台北县:regional:第4选举区:13",
-      "name": "董尚中",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "董尚中",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
@@ -137538,40 +136994,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "38e72f5d6ebdac4b9ff42678",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第8选举区",
-      "recordId": "1994-council-counties:台北县:regional:第8选举区:9",
-      "name": "江炉",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "江爐",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "398074826d66ef42568b83e6",
       "year": 1994,
       "office": "council",
@@ -137701,40 +137123,6 @@
       "notes": [],
       "priority": "P4",
       "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "3cc9cca05c83e80feeb56ca6",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第6选举区",
-      "recordId": "1994-council-counties:台北县:regional:第6选举区:20",
-      "name": "张英豪",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "張英豪",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
@@ -137911,40 +137299,6 @@
       "notes": [],
       "priority": "P4",
       "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "3efa06ca122d609d683dac25",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第4选举区",
-      "recordId": "1994-council-counties:台北县:regional:第4选举区:22",
-      "name": "陈万田",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "陳萬田",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
@@ -138278,40 +137632,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "438e98ea60202d99f1fc2e60",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第4选举区",
-      "recordId": "1994-council-counties:台北县:regional:第4选举区:9",
-      "name": "吴庚林",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "吳庚林",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "4498fa782360851f64bb0b84",
       "year": 1994,
       "office": "council",
@@ -138331,40 +137651,6 @@
       "notes": [],
       "priority": "P4",
       "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "449d3b80299314c103a0828a",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第4选举区",
-      "recordId": "1994-council-counties:台北县:regional:第4选举区:20",
-      "name": "简长文",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "簡長文",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
@@ -138475,74 +137761,6 @@
       "notes": [],
       "priority": "P4",
       "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "4626f4030dff183265fd7f02",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第4选举区",
-      "recordId": "1994-council-counties:台北县:regional:第4选举区:14",
-      "name": "石进隆",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "石進隆",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "466ff71f2bbe3189aa2df69e",
-      "year": 1994,
-      "office": "council",
-      "electorate": "mountain",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第12选举区",
-      "recordId": "1994-council-counties:台北县:mountain:第12选举区:1",
-      "name": "蔡马新",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "蔡馬新",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
@@ -138763,40 +137981,6 @@
       "notes": [],
       "priority": "P4",
       "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "49fe6469d9a950676a38642c",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第6选举区",
-      "recordId": "1994-council-counties:台北县:regional:第6选举区:12",
-      "name": "郑汉腾",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "鄭漢騰",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
@@ -139042,40 +138226,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "4d432b6423bf7f8f84271b73",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第4选举区",
-      "recordId": "1994-council-counties:台北县:regional:第4选举区:15",
-      "name": "高文振",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "高文振",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "4d7617a18611e2c464de6c4c",
       "year": 1994,
       "office": "council",
@@ -139161,40 +138311,6 @@
       "notes": [],
       "priority": "P4",
       "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "4eb9a92a1be5712751a79236",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第9选举区",
-      "recordId": "1994-council-counties:台北县:regional:第9选举区:1",
-      "name": "颜世雄",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "顏世雄",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
@@ -139308,40 +138424,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "4f3da01931be266204dcec4a",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第3选举区",
-      "recordId": "1994-council-counties:台北县:regional:第3选举区:8",
-      "name": "李正权",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "李正權",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "50c9e372f94bb400966554ac",
       "year": 1994,
       "office": "council",
@@ -139383,40 +138465,6 @@
       "notes": [],
       "priority": "P4",
       "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "5139987f193c638becb348a9",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第5选举区",
-      "recordId": "1994-council-counties:台北县:regional:第5选举区:11",
-      "name": "李秋金",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "李秋金",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
@@ -139860,40 +138908,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "5721edd6d2e1d8a6aba4dc71",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第6选举区",
-      "recordId": "1994-council-counties:台北县:regional:第6选举区:19",
-      "name": "谢美云",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "謝美雲",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "579d31b25ad966c23a119c70",
       "year": 1994,
       "office": "council",
@@ -140067,40 +139081,6 @@
       "notes": [],
       "priority": "P4",
       "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "59b6efbfdfb35dd047209c4a",
-      "year": 1994,
-      "office": "council",
-      "electorate": "plains",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第11选举区",
-      "recordId": "1994-council-counties:台北县:plains:第11选举区:4",
-      "name": "黄来富",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "黃來富",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
@@ -140610,40 +139590,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "60fcc15d58e7dba566d8de88",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第1选举区",
-      "recordId": "1994-council-counties:台北县:regional:第1选举区:22",
-      "name": "黄忠信",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "黃忠信",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "610b7579a9ffb424bea65d3f",
       "year": 1994,
       "office": "council",
@@ -140864,40 +139810,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "6305d7ea47d7ad1c927a4664",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第3选举区",
-      "recordId": "1994-council-counties:台北县:regional:第3选举区:3",
-      "name": "刘逢雄",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "劉逢雄",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "6394d72e3eec708b2c8b24cb",
       "year": 1994,
       "office": "council",
@@ -140983,74 +139895,6 @@
       "notes": [],
       "priority": "P4",
       "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "65402e56b08b979c704e88cb",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第5选举区",
-      "recordId": "1994-council-counties:台北县:regional:第5选举区:2",
-      "name": "吴叁宝",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "吳叁寶",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "654ae22efc5f42fb91c6dc92",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第4选举区",
-      "recordId": "1994-council-counties:台北县:regional:第4选举区:6",
-      "name": "谢宗保",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "謝宗保",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
@@ -141230,40 +140074,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "68972004ea321e714dab2c50",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第3选举区",
-      "recordId": "1994-council-counties:台北县:regional:第3选举区:2",
-      "name": "林雪琴",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "林雪琴",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "69f5870735f387890ce2a63c",
       "year": 1994,
       "office": "council",
@@ -141305,40 +140115,6 @@
       "notes": [],
       "priority": "P4",
       "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "6b525d239dc6f7cfb9d87493",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第2选举区",
-      "recordId": "1994-council-counties:台北县:regional:第2选举区:7",
-      "name": "许宏恩",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "許宏恩",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
@@ -141408,40 +140184,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "6c5d7afc02ed645ede557f74",
-      "year": 1994,
-      "office": "council",
-      "electorate": "plains",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第11选举区",
-      "recordId": "1994-council-counties:台北县:plains:第11选举区:1",
-      "name": "林坤荣",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "林坤榮",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "6c6113215928b7b6ac8baf8b",
       "year": 1994,
       "office": "council",
@@ -141483,40 +140225,6 @@
       "notes": [],
       "priority": "P4",
       "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "6c72f6cbc2394bde295190cc",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第1选举区",
-      "recordId": "1994-council-counties:台北县:regional:第1选举区:8",
-      "name": "林爽",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "林爽",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
@@ -141564,40 +140272,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "6d4f7167f2a82d800f96a405",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第5选举区",
-      "recordId": "1994-council-counties:台北县:regional:第5选举区:10",
-      "name": "谭量吉",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "譚量吉",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "6d697cf06ffba8b1559481f7",
       "year": 1994,
       "office": "council",
@@ -141639,40 +140313,6 @@
       "notes": [],
       "priority": "P4",
       "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "6e0deca634d6de83a87f6e91",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第8选举区",
-      "recordId": "1994-council-counties:台北县:regional:第8选举区:4",
-      "name": "杨孙祺",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "楊孫祺",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
@@ -141940,40 +140580,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "738ea96fc5ea71f502bc2528",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第5选举区",
-      "recordId": "1994-council-counties:台北县:regional:第5选举区:14",
-      "name": "林文樟",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "林文樟",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "7411bcc20f297b7d31cd114a",
       "year": 1994,
       "office": "council",
@@ -142059,40 +140665,6 @@
       "notes": [],
       "priority": "P4",
       "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "74f76c482598d68f6d93b651",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第4选举区",
-      "recordId": "1994-council-counties:台北县:regional:第4选举区:21",
-      "name": "陈阿治",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "陳阿治",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
@@ -142206,40 +140778,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "7945adedff07050f45f8b4e4",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第1选举区",
-      "recordId": "1994-council-counties:台北县:regional:第1选举区:21",
-      "name": "林妈开",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "林媽開",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "7990d4ea6517e6e80c6b4783",
       "year": 1994,
       "office": "council",
@@ -142303,40 +140841,6 @@
       "notes": [],
       "priority": "P4",
       "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "7a8fb912614697ab48a58839",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第4选举区",
-      "recordId": "1994-council-counties:台北县:regional:第4选举区:19",
-      "name": "邱奕丰",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "邱奕豐",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
@@ -142469,40 +140973,6 @@
       "notes": [],
       "priority": "P4",
       "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "7ccf83d77cf44a9082ab74d9",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第10选举区",
-      "recordId": "1994-council-counties:台北县:regional:第10选举区:6",
-      "name": "曾令伟",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "曾令偉",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
@@ -142990,40 +141460,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "84b9e7620f7257886a850679",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第5选举区",
-      "recordId": "1994-council-counties:台北县:regional:第5选举区:8",
-      "name": "杨灿煌",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "楊燦煌",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "84bc51af9b5ad20c6f56f8b1",
       "year": 1994,
       "office": "council",
@@ -143200,40 +141636,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "8680166488a790551cc3b200",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第8选举区",
-      "recordId": "1994-council-counties:台北县:regional:第8选举区:7",
-      "name": "周文",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "周文",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "86b2708b8728ccb717554b91",
       "year": 1994,
       "office": "council",
@@ -143297,40 +141699,6 @@
       "notes": [],
       "priority": "P4",
       "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "885ba5c1f7d1b39dbb864f39",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第1选举区",
-      "recordId": "1994-council-counties:台北县:regional:第1选举区:4",
-      "name": "林嘉全",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "林嘉全",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
@@ -143862,40 +142230,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "913fe3e2919fe52927b169a4",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第6选举区",
-      "recordId": "1994-council-counties:台北县:regional:第6选举区:3",
-      "name": "蔡正钦",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "蔡正欽",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "9151aa0e314c21f6fe44872c",
       "year": 1994,
       "office": "council",
@@ -143959,40 +142293,6 @@
       "notes": [],
       "priority": "P4",
       "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "925bae7512643298a8fef351",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第6选举区",
-      "recordId": "1994-council-counties:台北县:regional:第6选举区:8",
-      "name": "丁小川",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "丁小川",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
@@ -144304,40 +142604,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "94bea668efb088e8d9299054",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第5选举区",
-      "recordId": "1994-council-counties:台北县:regional:第5选举区:4",
-      "name": "叶逸文",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "葉逸文",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "957a731201ce96bf802e600c",
       "year": 1994,
       "office": "council",
@@ -144580,40 +142846,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "9b4e9929018abb27e405f55b",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第1选举区",
-      "recordId": "1994-council-counties:台北县:regional:第1选举区:13",
-      "name": "汤明达",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "湯明達",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "9bf74522951f37c25802aeae",
       "year": 1994,
       "office": "council",
@@ -144743,74 +142975,6 @@
       "notes": [],
       "priority": "P4",
       "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "9dcb7550fc7085f0979a98bb",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第6选举区",
-      "recordId": "1994-council-counties:台北县:regional:第6选举区:14",
-      "name": "庄明昌",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "莊明昌",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "9de8de339c1525adede992e8",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第1选举区",
-      "recordId": "1994-council-counties:台北县:regional:第1选举区:18",
-      "name": "陈福寿",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "陳福壽",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
@@ -145056,40 +143220,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "a160bb23f3ebd4c656721ad9",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第5选举区",
-      "recordId": "1994-council-counties:台北县:regional:第5选举区:6",
-      "name": "王祥义",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "王祥義",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "a1a0c8fc7f47940552c3661e",
       "year": 1994,
       "office": "council",
@@ -145131,40 +143261,6 @@
       "notes": [],
       "priority": "P4",
       "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "a1d2fcfed21066a555029001",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第10选举区",
-      "recordId": "1994-council-counties:台北县:regional:第10选举区:3",
-      "name": "吴至正",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "吳至正",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
@@ -145652,40 +143748,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "ab351de59911296fdadd8b4f",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第5选举区",
-      "recordId": "1994-council-counties:台北县:regional:第5选举区:15",
-      "name": "李清海",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "李清海",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "ab508e3ef32eb0e31cc011b6",
       "year": 1994,
       "office": "council",
@@ -145925,40 +143987,6 @@
       "notes": [],
       "priority": "P4",
       "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "af30b482f999c575d0c3feb4",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第6选举区",
-      "recordId": "1994-council-counties:台北县:regional:第6选举区:16",
-      "name": "许李美珠",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "許李美珠",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
@@ -146245,40 +144273,6 @@
       "notes": [],
       "priority": "P4",
       "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "b3fd0329c66d6d4e676800f2",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第5选举区",
-      "recordId": "1994-council-counties:台北县:regional:第5选举区:16",
-      "name": "吴子宏",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "吳子宏",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
@@ -146590,40 +144584,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "b8ab762411201f3187ece0f6",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第5选举区",
-      "recordId": "1994-council-counties:台北县:regional:第5选举区:7",
-      "name": "林海瑞",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "林海瑞",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "b8b7c45eb21a11d1bfa5befb",
       "year": 1994,
       "office": "council",
@@ -146709,40 +144669,6 @@
       "notes": [],
       "priority": "P4",
       "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "bae21da26a2a07f554d3d69a",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第4选举区",
-      "recordId": "1994-council-counties:台北县:regional:第4选举区:16",
-      "name": "苏伯聪",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "蘇伯聰",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
@@ -147227,40 +145153,6 @@
       "notes": [],
       "priority": "P4",
       "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "c3c085068b16b254290ed39d",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第4选举区",
-      "recordId": "1994-council-counties:台北县:regional:第4选举区:11",
-      "name": "柯家声",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "柯家聲",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
@@ -148122,40 +146014,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "d0f737f8c159eeb6228f1f96",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第8选举区",
-      "recordId": "1994-council-counties:台北县:regional:第8选举区:3",
-      "name": "白添枝",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "白添枝",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "d0fe1ab1d52e0f6d983f8a69",
       "year": 1994,
       "office": "council",
@@ -148332,40 +146190,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "d5634f664e62a744cd9e6ca7",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第5选举区",
-      "recordId": "1994-council-counties:台北县:regional:第5选举区:9",
-      "name": "刘天生",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "劉天生",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "d5af5220c99511a6e11e8bb8",
       "year": 1994,
       "office": "council",
@@ -148432,40 +146256,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "d64fe279c59cf63995caa591",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第2选举区",
-      "recordId": "1994-council-counties:台北县:regional:第2选举区:2",
-      "name": "黄政瑞",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "黃政瑞",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "d81baad7085b02ea156664af",
       "year": 1994,
       "office": "council",
@@ -148510,40 +146300,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "d9083322b840513b6ee809eb",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第2选举区",
-      "recordId": "1994-council-counties:台北县:regional:第2选举区:4",
-      "name": "潘秋玉",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "潘秋玉",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "d91efc74c0dd3838b0092e74",
       "year": 1994,
       "office": "council",
@@ -148563,40 +146319,6 @@
       "notes": [],
       "priority": "P4",
       "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "d9b06da81a6dcf29d2e558ee",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第8选举区",
-      "recordId": "1994-council-counties:台北县:regional:第8选举区:1",
-      "name": "林义仁",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "林義仁",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
@@ -148641,74 +146363,6 @@
       "notes": [],
       "priority": "P4",
       "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "db2bbdbdab7f3918e0a93b1d",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第4选举区",
-      "recordId": "1994-council-counties:台北县:regional:第4选举区:3",
-      "name": "林阿坤",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "林阿坤",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "db426fe18b606dfc0c43c90c",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第4选举区",
-      "recordId": "1994-council-counties:台北县:regional:第4选举区:7",
-      "name": "廖志明",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "廖志明",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
@@ -148976,40 +146630,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "de6e77e677d97dbcf6b19dbb",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第2选举区",
-      "recordId": "1994-council-counties:台北县:regional:第2选举区:3",
-      "name": "张两旺",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "張兩旺",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "dea28543ca240325e5f623af",
       "year": 1994,
       "office": "council",
@@ -149095,40 +146715,6 @@
       "notes": [],
       "priority": "P4",
       "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "e0c61367d859be6728a4badc",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第6选举区",
-      "recordId": "1994-council-counties:台北县:regional:第6选举区:9",
-      "name": "涂秀云",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "塗秀雲",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
@@ -149396,40 +146982,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "e4912bd7e4940af5891c585d",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第8选举区",
-      "recordId": "1994-council-counties:台北县:regional:第8选举区:5",
-      "name": "黄贤吉",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "黃賢吉",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "e4abbb458934cc44772b4a20",
       "year": 1994,
       "office": "council",
@@ -149647,74 +147199,6 @@
       "notes": [],
       "priority": "P4",
       "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "e8f574214d3ba10c0d2c2929",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第3选举区",
-      "recordId": "1994-council-counties:台北县:regional:第3选举区:4",
-      "name": "冯正午",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "馮正午",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "e95b282dc0676f1911d30961",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第2选举区",
-      "recordId": "1994-council-counties:台北县:regional:第2选举区:5",
-      "name": "蔡宪威",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "蔡憲威",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
@@ -150092,40 +147576,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "ee6d3a860a6da3dccf80b4cf",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第6选举区",
-      "recordId": "1994-council-counties:台北县:regional:第6选举区:17",
-      "name": "蔡家和",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "蔡家和",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "ee777a23699e1cddc6fc40d1",
       "year": 1994,
       "office": "council",
@@ -150211,40 +147661,6 @@
       "notes": [],
       "priority": "P4",
       "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "ef3fcb85ab28f910112ff208",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第5选举区",
-      "recordId": "1994-council-counties:台北县:regional:第5选举区:22",
-      "name": "江振雄",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "江振雄",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
@@ -150622,40 +148038,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "f38e36cea86ec4a6acd426ea",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第5选举区",
-      "recordId": "1994-council-counties:台北县:regional:第5选举区:20",
-      "name": "连丽利",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "連麗利",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "f3949529fab0e9c1fb35bf35",
       "year": 1994,
       "office": "council",
@@ -151008,74 +148390,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "f9bbd3d2d120c77e8d1aa879",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第6选举区",
-      "recordId": "1994-council-counties:台北县:regional:第6选举区:7",
-      "name": "黄宏进",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "黃宏進",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "f9c4a9ebf9896a5d4e367921",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第6选举区",
-      "recordId": "1994-council-counties:台北县:regional:第6选举区:11",
-      "name": "蔡培钦",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "蔡培欽",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "fa0fda097f9f34ca9c6ce1f1",
       "year": 1994,
       "office": "council",
@@ -151117,40 +148431,6 @@
       "notes": [],
       "priority": "P4",
       "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "faf0b45ebf779baf7d4249a7",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第4选举区",
-      "recordId": "1994-council-counties:台北县:regional:第4选举区:18",
-      "name": "陈登琼",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "陳登瓊",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
@@ -151352,40 +148632,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "fded99e9fcb6c9a09e453361",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第1选举区",
-      "recordId": "1994-council-counties:台北县:regional:第1选举区:17",
-      "name": "洪文芳",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "洪文芳",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "fdee2cd4ac87beee80185f74",
       "year": 1994,
       "office": "council",
@@ -151427,74 +148673,6 @@
       "notes": [],
       "priority": "P4",
       "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "fee078b801bf162d4be3c2bd",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第1选举区",
-      "recordId": "1994-council-counties:台北县:regional:第1选举区:2",
-      "name": "潘金宗",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "潘金宗",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "ff21fc1592a2ee6f3f3471ff",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台北县",
-      "district": "第6选举区",
-      "recordId": "1994-council-counties:台北县:regional:第6选举区:5",
-      "name": "邱德舜",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-10",
-        "state": "unresolved",
-        "researchPRs": [
-          599
-        ],
-        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
-        "candidate": "邱德舜",
-        "proposedValue": false,
-        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
-        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
-        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
-      },
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
@@ -159618,6 +156796,1417 @@
         ],
         "decision": "已有单候选人票表及四项投票统计经两版年报对账，按海端乡等既有规则转入正式选区、候选人和乡镇地图行；1号为历史条文推导，推荐政党仍未知，原始开票表及任免证据待查。仅关闭完整候选票表缺口，不宣称全部字段已核。",
         "acceptance": "完整候选人数、个人票数、当选状态及投票统计闭合；剩余字段由审计另行追踪。"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "00548bc93cec1cdede72d467",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "陳獻楨",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "0170f6d9227a32e1b6f8344f",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "胡憲章",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "03d6500d2d93d5251edb3462",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "王文賓",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "05348fe76ebf3bdfcd1065f2",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "徐秉賢",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "077195c76f5fd1a787131f94",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "黃明憲",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "0ac65dee841aa064e3eedf95",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "高蘇省",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "0be441f76ffcdbcd81efc152",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "江貴洋",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "0ffe8dcc563fbab6034af3c7",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "鄭登文",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "20a1e06b6ff3d21e3cb593aa",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "周衡",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "2125e053d9de38dc9499bf90",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "張孟育",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "24b35844e5cd6a5170741769",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "江澤龍",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "27ed4796f092682b30493c5b",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "孫焰龍",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "29e4bb07e1ed91b8ee1e6956",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "鄭永森",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "2d2991ed0704f7e8bb9b901c",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "林士森",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "312c0768c3983ad2a8ee4eee",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "吳竹林",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "319c92164827413b396af7d2",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "董尚中",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "38e72f5d6ebdac4b9ff42678",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "江爐",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "3cc9cca05c83e80feeb56ca6",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "張英豪",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "3efa06ca122d609d683dac25",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "陳萬田",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "438e98ea60202d99f1fc2e60",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "吳庚林",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "449d3b80299314c103a0828a",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "簡長文",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "4626f4030dff183265fd7f02",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "石進隆",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "466ff71f2bbe3189aa2df69e",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "蔡馬新",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "49fe6469d9a950676a38642c",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "鄭漢騰",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "4d432b6423bf7f8f84271b73",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "高文振",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "4eb9a92a1be5712751a79236",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "顏世雄",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "4f3da01931be266204dcec4a",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "李正權",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "5139987f193c638becb348a9",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "李秋金",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "5721edd6d2e1d8a6aba4dc71",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "謝美雲",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "59b6efbfdfb35dd047209c4a",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "黃來富",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "60fcc15d58e7dba566d8de88",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "黃忠信",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "6305d7ea47d7ad1c927a4664",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "劉逢雄",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "65402e56b08b979c704e88cb",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "吳叁寶",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "654ae22efc5f42fb91c6dc92",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "謝宗保",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "68972004ea321e714dab2c50",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "林雪琴",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "6b525d239dc6f7cfb9d87493",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "許宏恩",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "6c5d7afc02ed645ede557f74",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "林坤榮",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "6c72f6cbc2394bde295190cc",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "林爽",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "6d4f7167f2a82d800f96a405",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "譚量吉",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "6e0deca634d6de83a87f6e91",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "楊孫祺",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "738ea96fc5ea71f502bc2528",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "林文樟",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "74f76c482598d68f6d93b651",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "陳阿治",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "7945adedff07050f45f8b4e4",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "林媽開",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "7a8fb912614697ab48a58839",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "邱奕豐",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "7ccf83d77cf44a9082ab74d9",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "曾令偉",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "84b9e7620f7257886a850679",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "楊燦煌",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "8680166488a790551cc3b200",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "周文",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "885ba5c1f7d1b39dbb864f39",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "林嘉全",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "913fe3e2919fe52927b169a4",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "蔡正欽",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "925bae7512643298a8fef351",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "丁小川",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "94bea668efb088e8d9299054",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "葉逸文",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "9b4e9929018abb27e405f55b",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "湯明達",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "9dcb7550fc7085f0979a98bb",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "莊明昌",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "9de8de339c1525adede992e8",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "陳福壽",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "a160bb23f3ebd4c656721ad9",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "王祥義",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "a1d2fcfed21066a555029001",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "吳至正",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "ab351de59911296fdadd8b4f",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "李清海",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "af30b482f999c575d0c3feb4",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "許李美珠",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "b3fd0329c66d6d4e676800f2",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "吳子宏",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "b8ab762411201f3187ece0f6",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "林海瑞",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "bae21da26a2a07f554d3d69a",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "蘇伯聰",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "c3c085068b16b254290ed39d",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "柯家聲",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "d0f737f8c159eeb6228f1f96",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "白添枝",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "d5634f664e62a744cd9e6ca7",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "劉天生",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "d64fe279c59cf63995caa591",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "黃政瑞",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "d9083322b840513b6ee809eb",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "潘秋玉",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "d9b06da81a6dcf29d2e558ee",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "林義仁",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "db2bbdbdab7f3918e0a93b1d",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "林阿坤",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "db426fe18b606dfc0c43c90c",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "廖志明",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "de6e77e677d97dbcf6b19dbb",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "張兩旺",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "e0c61367d859be6728a4badc",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "塗秀雲",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "e4912bd7e4940af5891c585d",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "黃賢吉",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "e8f574214d3ba10c0d2c2929",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "馮正午",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "e95b282dc0676f1911d30961",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "蔡憲威",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "ee6d3a860a6da3dccf80b4cf",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "蔡家和",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "ef3fcb85ab28f910112ff208",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "江振雄",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "f38e36cea86ec4a6acd426ea",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "連麗利",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "f9bbd3d2d120c77e8d1aa879",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "黃宏進",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "f9c4a9ebf9896a5d4e367921",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "蔡培欽",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "faf0b45ebf779baf7d4249a7",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "陳登瓊",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "fded99e9fcb6c9a09e453361",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "洪文芳",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "fee078b801bf162d4be3c2bd",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "潘金宗",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "ff21fc1592a2ee6f3f3471ff",
+      "research": {
+        "checkedAt": "2026-12-10",
+        "state": "unresolved",
+        "researchPRs": [
+          599
+        ],
+        "decision": "投票日前后两份61人完整在席名册转录一致；候选键与上届当选名册及当届145人逐键匹配，建议非现任。尚未独立重阅原图，不写正式字段。",
+        "candidate": "邱德舜",
+        "proposedValue": false,
+        "evidenceReport": "sources/history-expansion/research/1994-taipei-county-council-bracketing-rolls/evidence.json",
+        "acceptance": "复阅八张原图、校验指纹及完整名册；如有投票日任免原件，以任免原件为准。近名项另核辨名证据。",
+        "handoff": "reports/research-handoffs/20261210-1994-taipei-county-council-bracketing-rolls.md"
       },
       "state": "not_in_current_audit_needs_acceptance"
     },
