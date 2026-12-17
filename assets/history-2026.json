@@ -12125,15 +12125,32 @@
       "valid_votes": 2691,
       "invalid_votes": 35,
       "registered_voters_source": {
-        "kind": "unique_residual",
-        "url": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
-        "sourceDate": "2026-11-24",
-        "countyTotal": 7345,
-        "otherDistrictElectorates": {
-          "township:64000:64000360": 1582,
-          "township:64000:64000380": 2386
+        "kind": "official_local_election_commission_table_8",
+        "url": "https://web.cec.gov.tw/api/file/643e3894-b35e-408a-bceb-1b127bcdcdb0.pdf",
+        "sourceDate": "2026-11-28",
+        "page": 3,
+        "pendingDirectTable": false,
+        "locator": "縣表8-3／桃源區／選舉人數（人）",
+        "sourceSha256": "20756234220a7c04848b9054159cd8757dbf037aa566bfb1fe534915495589c3",
+        "corroboration": {
+          "kind": "direct_cec_workbook",
+          "url": "https://vote.cec.gov.tw/home/assets/all.zip",
+          "sheet": "桃源區",
+          "cell": "N6",
+          "member": "全國投開票所一覽表/計票/64000高雄市/縣表3-3-64000(高雄市)-115年高雄市原住民區長選舉候選人各投開票所得票數一覽表.xls",
+          "workbookSha256": "520c83c2b1ba90aab8fa17f4ba009298725d215f7e259d00cf75682946d3e11c"
         },
-        "pendingDirectTable": true
+        "supersededEvidence": {
+          "kind": "unique_residual",
+          "url": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
+          "sourceDate": "2026-11-24",
+          "countyTotal": 7345,
+          "otherDistrictElectorates": {
+            "township:64000:64000360": 1582,
+            "township:64000:64000380": 2386
+          },
+          "pendingDirectTable": true
+        }
       },
       "turnout_source": {
         "kind": "official_local_election_commission_table_8",
