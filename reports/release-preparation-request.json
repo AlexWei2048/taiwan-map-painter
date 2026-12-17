@@ -1,15 +1,19 @@
 {
   "schemaVersion": 1,
-  "release": "release/20261217-indigenous-original-statistics-871",
-  "base": "598da9823883e0f59ec00f0fdaafa12e08406841",
-  "applyPr871OriginalReportingUnits": true,
+  "reviewRevision": "strict-chronicle-locator-and-null-fields",
+  "release": "release/20261217-taitung-chronicle-lienchiang-replay",
+  "base": "c266f81ce1de232f447ea2ec8880e49541274019",
   "acceptedCandidates": [
     {
-      "commit": "72b3a5db735842fda9ac050935609de9c435300e",
-      "scope": "Exactly seven CEC workbook-printed zero groups, four statistics per group. Preserve all prior accepted records; retain two positive same-value groups only as evidence."
+      "commit": "baf2b54bcdb3093ea6c3f59f77e392c84bad12d6",
+      "scope": "One county-chronicle reported winner lead; no formal winner, roster, vote or turnout change."
+    },
+    {
+      "commit": "c609247a5c4c1dfc6a47cfcd7f462390c62e8555",
+      "scope": "Independently replayed contemporary newspaper page; no legal status, counts or geography changed."
     }
   ],
   "remaining": [
-    "No new candidate votes, legal mapping or historical boundaries. Keep #871 open for unresolved/other equivalence evidence; do not duplicate same-value groups."
+    "Official Taidong by-election returns and Lienchiang election commission precinct returns not obtained. No research closure."
   ]
 }

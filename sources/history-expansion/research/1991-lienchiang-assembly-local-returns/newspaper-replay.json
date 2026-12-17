@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "baselineMain": "c266f81ce1de232f447ea2ec8880e49541274019",
+  "researchPR": 456,
+  "researchHead": "c609247a5c4c1dfc6a47cfcd7f462390c62e8555",
+  "comparedEvidence": {
+    "path": "sources/history-expansion/research/1991-lienchiang-assembly-local-returns/evidence.json",
+    "gitBlob": "bfe373d766c5aeff74543fed0b7d7fbdf9492465"
+  },
+  "source": {
+    "url": "https://client.matsu.idv.tw/literature/matsunews/1991_12.pdf#page=43",
+    "date": "1991-12-22",
+    "pdfPage": 43,
+    "printedPage": 2,
+    "sha256": "f89b332b4a4944d1aef64264a5ee0b2e285c1ce5785d177fb39bf9a9709e9890",
+    "locators": [
+      "中段“三候選人各鄉村得票統計出爐”，逐列轉錄",
+      "左下投票率報導，引用縣選委會的人數、實投及無效票"
+    ],
+    "method": "visual transcription from contemporary newspaper reporting county election commission tabulation"
+  },
+  "method": "以原报物理页43图像逐行独立转录；与原研究档逐格对照。",
+  "scope": "同期报纸，同步验证原印范围，不升格为选委会正式逐所或行政界资料。",
+  "originalPrintedNumericCells": 38,
+  "originalBlankCells": 1,
+  "rawStationRows": [
+    [
+      "南竿鄉",
+      "介壽村",
+      354,
+      61,
+      84
+    ],
+    [
+      "南竿鄉",
+      "復興村",
+      189,
+      12,
+      18
+    ],
+    [
+      "南竿鄉",
+      "經澤村",
+      55,
+      102,
+      15
+    ],
+    [
+      "南竿鄉",
+      "清水村",
+      59,
+      23,
+      10
+    ],
+    [
+      "南竿鄉",
+      "仁愛、津沙村",
+      96,
+      23,
+      27
+    ],
+    [
+      "南竿鄉",
+      "馬祖、珠螺、四維",
+      101,
+      35,
+      69
+    ],
+    [
+      "北竿鄉",
+      "塘岐、后沃",
+      81,
+      186,
+      15
+    ],
+    [
+      "北竿鄉",
+      "橋仔",
+      1,
+      56,
+      null
+    ],
+    [
+      "北竿鄉",
+      "芹壁",
+      9,
+      39,
+      3
+    ],
+    [
+      "北竿鄉",
+      "坂里、白沙",
+      26,
+      66,
+      15
+    ],
+    [
+      "莒光鄉",
+      "西莒",
+      64,
+      41,
+      28
+    ],
+    [
+      "莒光鄉",
+      "東莒",
+      43,
+      60,
+      6
+    ],
+    [
+      "東引鄉",
+      "東引",
+      198,
+      126,
+      19
+    ]
+  ],
+  "townTotals": [
+    [
+      "南竿鄉",
+      854,
+      256,
+      223,
+      1333
+    ],
+    [
+      "北竿鄉",
+      117,
+      347,
+      33,
+      497
+    ],
+    [
+      "莒光鄉",
+      107,
+      101,
+      34,
+      242
+    ],
+    [
+      "東引鄉",
+      198,
+      126,
+      19,
+      343
+    ]
+  ],
+  "countyCandidateTotals": [
+    1276,
+    830,
+    309
+  ],
+  "county": {
+    "registeredVoters": 3162,
+    "ballotsCast": 2445,
+    "validVotes": 2415,
+    "invalidVotes": 30,
+    "turnoutPrintedPct": 77.33,
+    "turnoutRecalculatedPct": 77.32
+  },
+  "unresolved": [
+    "桥仔刘秋贵栏原报留空，0仅作闭合推导",
+    "四乡选举人数、实投、无效票尚无原件",
+    "原报合报单位不拆分",
+    "仍缺选委会正式逐所表及当届边界"
+  ]
+}

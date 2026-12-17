@@ -1,0 +1,45 @@
+{
+  "task": "by:council:1999-06-26:台东县:2#tickets",
+  "researchPR": 440,
+  "researchHead": "baf2b54bcdb3093ea6c3f59f77e392c84bad12d6",
+  "baselineMain": "c266f81ce1de232f447ea2ec8880e49541274019",
+  "asset": "assets/history-by-elections.json",
+  "before": {
+    "partial_candidate_returns": null
+  },
+  "after": {
+    "rosterComplete": false,
+    "expectedCandidates": null,
+    "rows": [
+      {
+        "name": "張清忠",
+        "reportedElected": true,
+        "elected": null,
+        "gender": null,
+        "incumbent": null,
+        "number": null,
+        "party": null,
+        "votes": null,
+        "source": "https://tm.ncl.edu.tw/article?u=017_042_0000426499",
+        "winnerSource": "https://tm.ncl.edu.tw/article?u=017_042_0000426499",
+        "winnerSourceStatus": "county-chronicle-reported-official-return-pending",
+        "evidenceReport": "sources/history-expansion/research/1999-taitung-d2-440/chronicle-replay.json"
+      }
+    ],
+    "notes": "臺東縣政府《臺東縣史》下冊記載張清忠當選；中選會資料僅確認補選日期及選區。尚無正式當選公告或候選人票表；不補正式當選、得票及其他候選欄位。"
+  },
+  "chronicle": {
+    "item": "017_042_0000426499",
+    "collection": "002372232",
+    "textSha256": "e55270f599a256dd3c231e0740eb1c948c2ab7c7575529d1abb9ea4edd1ca6c6"
+  },
+  "dateEvidence": {
+    "url": "https://web.cec.gov.tw/api/file/3dba7e76-c7bb-4155-97f9-89e7086377e8.pdf#page=1",
+    "sha256": "09a2ec32ce4233d7ac8f147cd244cd1247fdfd680a558953b7bd9f6636699d96",
+    "rank": "official_schedule_only"
+  },
+  "actualDateEvidence": {
+    "url": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=11",
+    "sha256": "c22cc82f0875d83306c447569aae12cc9336f31f581175dcc1013d395749b81e"
+  }
+}
