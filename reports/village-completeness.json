@@ -389886,15 +389886,35 @@
         "combined": 0,
         "noPriorPartial": 139,
         "samePriorPartial": 0
+      },
+      "63000:plains": {
+        "file": "assets/village-precincts/2026-council-reporting-63000-plains.json",
+        "rows": 4,
+        "statisticsFields": 16,
+        "stationRows": 10,
+        "controls": 8,
+        "zero": 4,
+        "combined": 0,
+        "noPriorPartial": 4
+      },
+      "63000:mountain": {
+        "file": "assets/village-precincts/2026-council-reporting-63000-mountain.json",
+        "rows": 4,
+        "statisticsFields": 16,
+        "stationRows": 8,
+        "controls": 12,
+        "zero": 4,
+        "combined": 0,
+        "noPriorPartial": 4
       }
     },
-    "rows": 2910,
-    "statisticsFields": 11640,
-    "stationRows": 5673,
-    "controls": 9147,
-    "zero": 1130,
+    "rows": 2918,
+    "statisticsFields": 11672,
+    "stationRows": 5691,
+    "controls": 9167,
+    "zero": 1138,
     "combined": 91,
-    "noPriorPartial": 2087,
+    "noPriorPartial": 2095,
     "samePriorPartial": 806,
     "heldRows": 1,
     "scopeResolvedRows": 8,
@@ -389926,15 +389946,16 @@
     "priorYilanDifferencesHeld": 3,
     "priorYilanWorkbookOnlyHeld": 32,
     "supplementFile": "assets/village-precincts/2026-council-reporting-supplement-20261216.json",
-    "supplementDifferentPriorPartial": 9
+    "supplementDifferentPriorPartial": 9,
+    "taipeiFile": "assets/village-precincts/2026-council-reporting-extension-831.json"
   },
   "evaluation": "reports/village-evaluation.json",
   "summary": {
     "regular": {
       "na": 355,
-      "missing": 1030,
+      "missing": 1028,
       "partial_verified": 144,
-      "partial": 142,
+      "partial": 144,
       "unknown": 9
     },
     "byElection": {
@@ -389969,9 +389990,9 @@
     "yunlin2026RegionalPrecinctVoteCells": 11270,
     "yunlin2026RegionalPrecinctStationRows": 1914,
     "yunlin2026RegionalStatisticsFields": 7656,
-    "council2026PrintedReportingUnits": 2910,
-    "council2026PrintedStatisticsFields": 11640,
-    "council2026PrintedNoPriorPartialGroups": 2087,
+    "council2026PrintedReportingUnits": 2918,
+    "council2026PrintedStatisticsFields": 11672,
+    "council2026PrintedNoPriorPartialGroups": 2095,
     "council2026PrintedSamePriorPartialGroups": 806,
     "council2026PrintedHeldGroups": 1,
     "council2026PrintedScopeResolvedGroups": 8
