@@ -268,3 +268,5 @@ TaiwanVotes 四份 CSV 的共同覆盖字段逐格相符。新北第 12、13 选
 2026-12-18 复验：24 场选举，415 条村里×票种原始单元的 2,292 项候选票，另有山地议员第10区 7 条乡镇合报的 21 项候选票。村里和乡镇合报分列；每个票格都可定位到原 CSV 数据行，并可用正式候选 ID 对照。上级已公布的票数不重复入库。该文件只供下载，不接入地图或村里完整度。未加入投开票所、选举人数、无效票、实投、村里代码、当届边界或现任状态。没有把原印里名配给现在的地图。
 
 离线复算：`python3 scripts/build_1998_hsinchu_source_returns.py --check`。
+
+来源：視覺化速查選舉資料庫（taiwanvotes.tw）[2026-12-15 分发及授权](https://www.taiwanvotes.tw/download/#license)，北京时间 2026-12-18 取得。整理层为 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，上游中选会资料适用[政府资料开放授权条款第 1 版](https://data.gov.tw/license)。本项目仅重组字段、标记统计粒度并添加原 CSV 行号，未改票值。

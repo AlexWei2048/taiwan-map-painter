@@ -49,5 +49,15 @@
     "Confirm election-day roster, boundaries and any relation to modern geographic identifiers before mapping.",
     "District 10 mountain rows are town aggregates on the source file, not villages.",
     "No production map, measurements of coverage, or incumbency ruling implied."
-  ]
+  ],
+  "attribution": {
+    "distribution": "視覺化速查選舉資料庫（taiwanvotes.tw）",
+    "terms": "https://www.taiwanvotes.tw/download/#license",
+    "distributionLicense": "https://creativecommons.org/licenses/by/4.0/",
+    "upstreamOpenDataLicense": "https://data.gov.tw/license",
+    "upstream": "中央選舉委員會「選舉資料庫（含選舉區資料）」，較早資料視類別以國立政治大學選舉研究中心補充",
+    "distributionBuild": "2026-12-15",
+    "retrievedAtTaipeiDate": "2026-12-18",
+    "changes": "原分發 CSV 只作 gzip 容器封存；下載 JSON 按指定縣市、場次、統計原名和候選號整理並附原表行號，沒有增改票值。"
+  }
 }
