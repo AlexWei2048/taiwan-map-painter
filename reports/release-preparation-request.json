@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "20261217-hualien-1994-pr400-exact-closure-receipt",
-  "release": "release/20261217-hualien-1994-closure",
-  "base": "f7890ec664844d7df75c61ee32611ac275d97ada",
+  "reviewRevision": "20261217-yunlin-483-484-490-closure",
+  "release": "release/20261217-yunlin-483-484-490-closure",
+  "base": "b2cd3e6a5687da1b4abf55ca37a53c815f10cd89",
   "acceptedCandidates": [
     {
-      "commit": "aab212f5ab4de57fac9d16ad9d672c4c51326a62",
-      "scope": "Already-adopted #400: 13 1994 Hualien regional-council incumbency fields; 3 archive images independently SHA-256 verified, exact published official asset, no data reimport."
+      "commit": "27ad761725270d4fd33c72d5f23e34efe1f3c3a9",
+      "scope": "云林 #483/#484/#490 原窄交付独立复放、公开字节核验及结案凭证（选举数据净增0）"
     }
   ],
   "remaining": [
-    "The six separate #402 extensions are outside original #400. Await guarded dispatcher closure after verified release."
+    "正式逐人票表、号次、推荐与投票日现任缺口继续保留，不关闭数据任务。"
   ]
 }
