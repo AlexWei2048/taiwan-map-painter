@@ -1,10 +1,23 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "20261218-freeze-diagnostic",
-  "release": "release/20261218-freeze-diagnostic",
-  "base": "ec590c65ca8f35c2676dc8aa1642c9b94be1206a",
-  "acceptedCandidates": [],
+  "reviewRevision": "20261218-legacy-396-418-606-scoped-closure",
+  "release": "release/20261218-legacy-396-418-606-scoped-closure",
+  "base": "0edbceb14a1fab5f8331c69570271f996a7481fa",
+  "acceptedCandidates": [
+    {
+      "commit": "e82d30ac62682fd8825cc421f6de516abe91e32c",
+      "scope": "只结第一选区6号陳書建、295票对应投票日现任=false；临时议会陳書平与第一届陳書建两位，不以相似姓名混同。未取得逐人在任签章簿，不关闭第4区性别、乡镇统计等独立任务。"
+    },
+    {
+      "commit": "8443859f7bc23ce9de52c76026f0c4c4a8f9c5af",
+      "scope": "七区21项新增历史统计已由#427正式采纳，28格与县级总计复核无差；独立52个分票种原印整数归档。原书、县志末栏、席次和妇保异文及分乡逐候选票不是这次交付，不关闭底层任务。"
+    },
+    {
+      "commit": "6f16ba56e96504a1770a80e4b7e9e6c4f51130ac",
+      "scope": "只结金宁许加发1990-01-20投票日在第四届任期、现任=true、既有3266票不更动。烈屿动荡交接仍未知，未得完整候选名单，不关闭任何相关缺口。"
+    }
+  ],
   "remaining": [
-    "仅发布 GitHub 冻结失败诊断，既有规则和权限不变。#828 实际锁定和受控结案另验。"
+    "保持 #832 北斗逐所与辖区隔离；不关闭任何未证的历史地理、乡镇逐候选或烈屿任期任务。"
   ]
 }
