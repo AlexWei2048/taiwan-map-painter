@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "baselineMain": "edabac5bdec4aaf58ddab13709bce79eaa36bc01",
+  "researchHead": "25b7ae503cfc557424194bf046707fe936aa8cfe",
+  "researchPR": 828,
+  "date": "2026-11-28",
+  "office": "council",
+  "grain": "original_printed_reporting_unit_not_legal_village_mapping",
+  "files": [
+    {
+      "countyCode": "67000",
+      "ballot": "plains",
+      "baseFile": "assets/village-precincts/2026-council-reporting-67000-plains-expanded.json",
+      "baseSha256": "777805c581ff20d85ae8dfbeac723dcf5dcd017c8046596a2661e55227a62890",
+      "file": "assets/village-precincts/2026-council-reporting-67000-plains-positive-originals.json",
+      "sha256": "4012a9addcbd205215f830b2979f920efb5a5a4a5a615dfacdd2e31105db457c",
+      "oldRows": 110,
+      "addedRows": 6,
+      "newRows": 116,
+      "controlFile": "assets/village-precincts/2026-council-plains.json",
+      "controlSha256": "6c06de84723b2dfdbe0f5cf96d6bb34008d7877783da71102759ce5091961617",
+      "counts": {
+        "rows": 6,
+        "statisticsFields": 24,
+        "stationRows": 12,
+        "controls": 12,
+        "zero": 0,
+        "combined": 0,
+        "noPriorPartial": 6
+      }
+    },
+    {
+      "countyCode": "67000",
+      "ballot": "mountain",
+      "baseFile": "assets/village-precincts/2026-council-reporting-67000-mountain-xigang-extension.json",
+      "baseSha256": "7f1d58a8096798897ccb23567d75c01f2b369652bf5efcd5426feea7964fd94c",
+      "file": "assets/village-precincts/2026-council-reporting-67000-mountain-positive-originals.json",
+      "sha256": "2edae87a398cc65e0d193d96c3169b0d718840fa77a95a6de7e7e166ad80da5c",
+      "oldRows": 121,
+      "addedRows": 4,
+      "newRows": 125,
+      "controlFile": "assets/village-precincts/2026-council-mountain.json",
+      "controlSha256": "5ab47a149f6decce821b3f51e5b78c321ade79006cb49add9f72550bb80143a7",
+      "counts": {
+        "rows": 4,
+        "statisticsFields": 16,
+        "stationRows": 8,
+        "controls": 8,
+        "zero": 0,
+        "combined": 0,
+        "noPriorPartial": 4
+      }
+    }
+  ],
+  "newVotes": 0,
+  "newVillageMappings": 0,
+  "newBoundaries": 0,
+  "totals": {
+    "rows": 10,
+    "statisticsFields": 40,
+    "stationRows": 20,
+    "controls": 20,
+    "zero": 0,
+    "combined": 0,
+    "noPriorPartial": 10
+  },
+  "receipt": {
+    "file": "sources/villages/2026-tainan-828-positive-originals-replay.json",
+    "sha256": "fa56914da1ec9fe3949325114fd5d25b4481d9659f686b8029f2d7fa031b822a"
+  }
+}

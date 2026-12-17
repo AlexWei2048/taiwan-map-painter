@@ -10,7 +10,7 @@ test('Multi-contest reporting groups preserve original grain, dependencies and o
  assert.equal(r.rows,946);assert.equal(r.statisticsFields,3784);assert.equal(r.controlStationRows,3320);assert.equal(r.heldRows,0);
  assert.equal(r.priorYilanResearchGroups,193);assert.equal(r.priorHsinchuResearchGroups,23);assert.equal(old.rows,1493);assert.equal(first.rows,370);
  const index=read('reports/village-evaluation.json');
- assert.equal(index.summary.council2026PrintedReportingUnits,2910+8+7+1);assert.equal(index.summary.council2026PrintedStatisticsFields,11640+32+28+4);
+ assert.equal(index.summary.council2026PrintedReportingUnits,2910+8+7+1+10);assert.equal(index.summary.council2026PrintedStatisticsFields,11640+32+28+4+40);
  const added=index.regular.filter(x=>x.year===2026&&x.office==='council'&&['10008','10004','10002','10014'].includes(x.countyCode)&&['plains','mountain'].includes(x.ballot));
  assert.equal(added.length,8);assert.ok(added.every(x=>x.reportingUnitsFile&&x.state==='partial'));
  assert.ok(added.filter(x=>x.countyCode==='10008').every(x=>x.file&&x.status.statistics==='partial'));

@@ -16,9 +16,16 @@ test('publish only seven original-print units without changing prior accepted st
   if(f.countyCode==='67000'&&f.ballot==='mountain'){
    const extension=read('assets/village-precincts/2026-council-reporting-extension-828.json');
    assert.equal(extension.baseFile,f.file);assert.equal(extension.baseSha256,f.sha256);
-   assert.equal(entry.reportingUnitsFile,extension.file);
-   assert.equal(entry.reportingUnitRows,f.oldRows+f.counts.rows+1);
-   assert.equal(entry.reportingStatisticsFields,4*(f.oldRows+f.counts.rows+1));
+   const final=read('assets/village-precincts/2026-council-reporting-extension-828-positive.json').files.find(x=>x.ballot==='mountain');
+   assert.equal(final.baseFile,extension.file);assert.equal(final.baseSha256,extension.sha256);
+   assert.equal(entry.reportingUnitsFile,final.file);
+   assert.equal(entry.reportingUnitRows,f.oldRows+f.counts.rows+1+4);
+   assert.equal(entry.reportingStatisticsFields,4*(f.oldRows+f.counts.rows+1+4));
+  }else if(f.countyCode==='67000'&&f.ballot==='plains'){
+   const final=read('assets/village-precincts/2026-council-reporting-extension-828-positive.json').files.find(x=>x.ballot==='plains');
+   assert.equal(final.baseFile,f.file);assert.equal(final.baseSha256,f.sha256);
+   assert.equal(entry.reportingUnitsFile,final.file);assert.equal(entry.reportingUnitRows,f.oldRows+f.counts.rows+6);
+   assert.equal(entry.reportingStatisticsFields,4*(f.oldRows+f.counts.rows+6));
   }else{
    assert.equal(entry.reportingUnitsFile,f.file);assert.equal(entry.reportingUnitRows,f.oldRows+f.counts.rows);
   }
