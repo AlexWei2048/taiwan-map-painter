@@ -1,0 +1,656 @@
+{
+  "schemaVersion": 1,
+  "reviewedResearchHead": "7efb576bfa8c17ad817a6d0dd580f172ea1a1faf",
+  "baselineMain": "d470a000b031d65d0699d8dac3cb55e564baad46",
+  "researchPR": 831,
+  "sources": {
+    "signedAnnouncement": {
+      "url": "https://web.cec.gov.tw/api/file/6a2b4f0a-78c7-4694-8e21-4b93ca29d47c.pdf",
+      "sha256": "dc05f3ff6c4f37313f140184def4183d5471a3ea5c0fc7db95fd6151d7d7c3e5"
+    },
+    "scopeAttachment": {
+      "url": "https://web.cec.gov.tw/api/file/ce11a7bc-9795-4e72-a299-5ed970f4643b.pdf",
+      "sha256": "ba168a2d79cdb165ade49f8ce2dc153bd1209c110d64cf291674da26073b7f9b"
+    },
+    "officialCountArchive": {
+      "url": "https://vote.cec.gov.tw/home/assets/all.zip",
+      "sha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d",
+      "worksheetFile": "全國投開票所一覽表/計票/63000臺北市/縣表3-2-63000(臺北市)-115年臺北市縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+      "worksheetFileSha256": "d65ca9113e6ad4af2e9ac13091ab77d6ace36f7de522c280db08483bd1345612"
+    }
+  },
+  "rejectedWholeVillageZeroCount": 37,
+  "uniqueOriginalCombinedStationBallotCount": 19,
+  "verifiedSameVillageAliasCount": 2,
+  "combinedStationValidVotesAlreadyOnline": 134,
+  "stationValuesNew": 0,
+  "geometryNew": 0,
+  "closureApproved": false,
+  "verifiedCombinedStations": [
+    {
+      "ballot": "plains",
+      "town": "中山區",
+      "station": "1064",
+      "confirmedPaperMembers": [
+        "埤頭里",
+        "朱崙里"
+      ],
+      "heldOriginalZeros": [
+        "埤頭里",
+        "朱崙里"
+      ],
+      "pages": [
+        12
+      ],
+      "printedCountLabel": "埤頭里、朱崙里",
+      "sourceRow": 1078,
+      "valid": 3,
+      "candidateStatus": "scope evidence; preserve station number, not independent original village report",
+      "statistics": {
+        "registered_voters": 6,
+        "ballots_cast": 3,
+        "valid_votes": 3,
+        "invalid_votes": 0
+      },
+      "candidateVotes": {
+        "council:63000:07:002": 0,
+        "council:63000:07:001": 3
+      }
+    },
+    {
+      "ballot": "plains",
+      "town": "中正區",
+      "station": "1227",
+      "confirmedPaperMembers": [
+        "建國里",
+        "愛國里"
+      ],
+      "heldOriginalZeros": [
+        "建國里",
+        "愛國里"
+      ],
+      "pages": [
+        14
+      ],
+      "printedCountLabel": "愛國里、建國里",
+      "sourceRow": 1244,
+      "valid": 5,
+      "candidateStatus": "scope evidence; preserve station number, not independent original village report",
+      "statistics": {
+        "registered_voters": 5,
+        "ballots_cast": 5,
+        "valid_votes": 5,
+        "invalid_votes": 0
+      },
+      "candidateVotes": {
+        "council:63000:07:002": 4,
+        "council:63000:07:001": 1
+      }
+    },
+    {
+      "ballot": "plains",
+      "town": "中正區",
+      "station": "1276",
+      "confirmedPaperMembers": [
+        "板溪里",
+        "螢圃里"
+      ],
+      "heldOriginalZeros": [
+        "板溪里",
+        "螢圃里"
+      ],
+      "pages": [
+        15
+      ],
+      "printedCountLabel": "板溪里、螢圃里",
+      "sourceRow": 1293,
+      "valid": 5,
+      "candidateStatus": "scope evidence; preserve station number, not independent original village report",
+      "statistics": {
+        "registered_voters": 9,
+        "ballots_cast": 5,
+        "valid_votes": 5,
+        "invalid_votes": 0
+      },
+      "candidateVotes": {
+        "council:63000:07:002": 1,
+        "council:63000:07:001": 4
+      }
+    },
+    {
+      "ballot": "plains",
+      "town": "北投區",
+      "station": "0170",
+      "confirmedPaperMembers": [
+        "湖山里",
+        "湖田里"
+      ],
+      "heldOriginalZeros": [
+        "湖山里",
+        "湖田里"
+      ],
+      "pages": [
+        2
+      ],
+      "printedCountLabel": "湖山里、湖田里",
+      "sourceRow": 176,
+      "valid": 6,
+      "candidateStatus": "scope evidence; preserve station number, not independent original village report",
+      "statistics": {
+        "registered_voters": 9,
+        "ballots_cast": 6,
+        "valid_votes": 6,
+        "invalid_votes": 0
+      },
+      "candidateVotes": {
+        "council:63000:07:002": 0,
+        "council:63000:07:001": 6
+      }
+    },
+    {
+      "ballot": "plains",
+      "town": "士林區",
+      "station": "0350",
+      "confirmedPaperMembers": [
+        "公館里",
+        "菁山里"
+      ],
+      "heldOriginalZeros": [
+        "菁山里"
+      ],
+      "pages": [
+        4
+      ],
+      "printedCountLabel": "公館里、菁山里",
+      "sourceRow": 358,
+      "valid": 3,
+      "candidateStatus": "scope evidence; preserve station number, not independent original village report",
+      "statistics": {
+        "registered_voters": 3,
+        "ballots_cast": 3,
+        "valid_votes": 3,
+        "invalid_votes": 0
+      },
+      "candidateVotes": {
+        "council:63000:07:002": 0,
+        "council:63000:07:001": 3
+      }
+    },
+    {
+      "ballot": "plains",
+      "town": "大安區",
+      "station": "1452",
+      "confirmedPaperMembers": [
+        "昌隆里",
+        "誠安里"
+      ],
+      "heldOriginalZeros": [
+        "昌隆里",
+        "誠安里"
+      ],
+      "pages": [
+        17
+      ],
+      "printedCountLabel": "昌隆里、誠安里",
+      "sourceRow": 1473,
+      "valid": 3,
+      "candidateStatus": "scope evidence; preserve station number, not independent original village report",
+      "statistics": {
+        "registered_voters": 6,
+        "ballots_cast": 3,
+        "valid_votes": 3,
+        "invalid_votes": 0
+      },
+      "candidateVotes": {
+        "council:63000:07:002": 2,
+        "council:63000:07:001": 1
+      }
+    },
+    {
+      "ballot": "plains",
+      "town": "大安區",
+      "station": "1473",
+      "confirmedPaperMembers": [
+        "福住里",
+        "龍安里"
+      ],
+      "heldOriginalZeros": [
+        "福住里",
+        "龍安里"
+      ],
+      "pages": [
+        17
+      ],
+      "printedCountLabel": "龍安里、福住里",
+      "sourceRow": 1495,
+      "valid": 8,
+      "candidateStatus": "scope evidence; preserve station number, not independent original village report",
+      "statistics": {
+        "registered_voters": 14,
+        "ballots_cast": 8,
+        "valid_votes": 8,
+        "invalid_votes": 0
+      },
+      "candidateVotes": {
+        "council:63000:07:002": 4,
+        "council:63000:07:001": 4
+      }
+    },
+    {
+      "ballot": "plains",
+      "town": "大安區",
+      "station": "1550",
+      "confirmedPaperMembers": [
+        "臥龍里",
+        "虎嘯里"
+      ],
+      "heldOriginalZeros": [
+        "臥龍里",
+        "虎嘯里"
+      ],
+      "pages": [
+        18
+      ],
+      "printedCountLabel": "虎嘯里、臥龍里",
+      "sourceRow": 1573,
+      "valid": 3,
+      "candidateStatus": "scope evidence; preserve station number, not independent original village report",
+      "statistics": {
+        "registered_voters": 4,
+        "ballots_cast": 3,
+        "valid_votes": 3,
+        "invalid_votes": 0
+      },
+      "candidateVotes": {
+        "council:63000:07:002": 1,
+        "council:63000:07:001": 2
+      }
+    },
+    {
+      "ballot": "mountain",
+      "town": "信義區",
+      "station": "0793",
+      "confirmedPaperMembers": [
+        "五全里",
+        "五常里"
+      ],
+      "heldOriginalZeros": [
+        "五全里",
+        "五常里"
+      ],
+      "pages": [
+        9
+      ],
+      "printedCountLabel": "五常里、五全里",
+      "sourceRow": 809,
+      "valid": 5,
+      "candidateStatus": "scope evidence; preserve station number, not independent original village report",
+      "statistics": {
+        "registered_voters": 6,
+        "ballots_cast": 5,
+        "valid_votes": 5,
+        "invalid_votes": 0
+      },
+      "candidateVotes": {
+        "council:63000:08:003": 1,
+        "council:63000:08:002": 3,
+        "council:63000:08:001": 1
+      }
+    },
+    {
+      "ballot": "mountain",
+      "town": "信義區",
+      "station": "0903",
+      "confirmedPaperMembers": [
+        "嘉興里",
+        "黎順里"
+      ],
+      "heldOriginalZeros": [
+        "嘉興里",
+        "黎順里"
+      ],
+      "pages": [
+        10
+      ],
+      "printedCountLabel": "嘉興里、黎順里",
+      "sourceRow": 919,
+      "valid": 4,
+      "candidateStatus": "scope evidence; preserve station number, not independent original village report",
+      "statistics": {
+        "registered_voters": 5,
+        "ballots_cast": 4,
+        "valid_votes": 4,
+        "invalid_votes": 0
+      },
+      "candidateVotes": {
+        "council:63000:08:003": 0,
+        "council:63000:08:002": 1,
+        "council:63000:08:001": 3
+      }
+    },
+    {
+      "ballot": "mountain",
+      "town": "北投區",
+      "station": "0170",
+      "confirmedPaperMembers": [
+        "湖山里",
+        "湖田里"
+      ],
+      "heldOriginalZeros": [
+        "湖山里",
+        "湖田里"
+      ],
+      "pages": [
+        2
+      ],
+      "printedCountLabel": "湖山里、湖田里",
+      "sourceRow": 176,
+      "valid": 3,
+      "candidateStatus": "scope evidence; preserve station number, not independent original village report",
+      "statistics": {
+        "registered_voters": 4,
+        "ballots_cast": 3,
+        "valid_votes": 3,
+        "invalid_votes": 0
+      },
+      "candidateVotes": {
+        "council:63000:08:003": 0,
+        "council:63000:08:002": 2,
+        "council:63000:08:001": 1
+      }
+    },
+    {
+      "ballot": "mountain",
+      "town": "南港區",
+      "station": "0606",
+      "confirmedPaperMembers": [
+        "成福里",
+        "鴻福里"
+      ],
+      "heldOriginalZeros": [
+        "成福里",
+        "鴻福里"
+      ],
+      "pages": [
+        7
+      ],
+      "printedCountLabel": "成福里、鴻福里",
+      "sourceRow": 615,
+      "valid": 10,
+      "candidateStatus": "scope evidence; preserve station number, not independent original village report",
+      "statistics": {
+        "registered_voters": 16,
+        "ballots_cast": 10,
+        "valid_votes": 10,
+        "invalid_votes": 0
+      },
+      "candidateVotes": {
+        "council:63000:08:003": 1,
+        "council:63000:08:002": 1,
+        "council:63000:08:001": 8
+      }
+    },
+    {
+      "ballot": "mountain",
+      "town": "士林區",
+      "station": "0364",
+      "confirmedPaperMembers": [
+        "溪山里",
+        "臨溪里"
+      ],
+      "heldOriginalZeros": [
+        "溪山里",
+        "臨溪里"
+      ],
+      "pages": [
+        5
+      ],
+      "printedCountLabel": "溪山里、臨溪里",
+      "sourceRow": 372,
+      "valid": 20,
+      "candidateStatus": "scope evidence; preserve station number, not independent original village report",
+      "statistics": {
+        "registered_voters": 34,
+        "ballots_cast": 21,
+        "valid_votes": 20,
+        "invalid_votes": 1
+      },
+      "candidateVotes": {
+        "council:63000:08:003": 2,
+        "council:63000:08:002": 3,
+        "council:63000:08:001": 15
+      }
+    },
+    {
+      "ballot": "mountain",
+      "town": "大同區",
+      "station": "1084",
+      "confirmedPaperMembers": [
+        "建明里",
+        "建泰里"
+      ],
+      "heldOriginalZeros": [
+        "建明里",
+        "建泰里"
+      ],
+      "pages": [
+        12
+      ],
+      "printedCountLabel": "建明里、建泰里",
+      "sourceRow": 1104,
+      "valid": 4,
+      "candidateStatus": "scope evidence; preserve station number, not independent original village report",
+      "statistics": {
+        "registered_voters": 7,
+        "ballots_cast": 4,
+        "valid_votes": 4,
+        "invalid_votes": 0
+      },
+      "candidateVotes": {
+        "council:63000:08:003": 0,
+        "council:63000:08:002": 1,
+        "council:63000:08:001": 3
+      }
+    },
+    {
+      "ballot": "mountain",
+      "town": "大安區",
+      "station": "1452",
+      "confirmedPaperMembers": [
+        "義村里",
+        "誠安里"
+      ],
+      "heldOriginalZeros": [
+        "義村里",
+        "誠安里"
+      ],
+      "pages": [
+        17
+      ],
+      "printedCountLabel": "義村里、誠安里",
+      "sourceRow": 1476,
+      "valid": 7,
+      "candidateStatus": "scope evidence; preserve station number, not independent original village report",
+      "statistics": {
+        "registered_voters": 13,
+        "ballots_cast": 8,
+        "valid_votes": 7,
+        "invalid_votes": 1
+      },
+      "candidateVotes": {
+        "council:63000:08:003": 1,
+        "council:63000:08:002": 1,
+        "council:63000:08:001": 5
+      }
+    },
+    {
+      "ballot": "mountain",
+      "town": "大安區",
+      "station": "1453",
+      "confirmedPaperMembers": [
+        "光武里",
+        "建安里"
+      ],
+      "heldOriginalZeros": [
+        "光武里",
+        "建安里"
+      ],
+      "pages": [
+        17
+      ],
+      "printedCountLabel": "光武里、建安里",
+      "sourceRow": 1478,
+      "valid": 15,
+      "candidateStatus": "scope evidence; preserve station number, not independent original village report",
+      "statistics": {
+        "registered_voters": 20,
+        "ballots_cast": 15,
+        "valid_votes": 15,
+        "invalid_votes": 0
+      },
+      "candidateVotes": {
+        "council:63000:08:003": 4,
+        "council:63000:08:002": 2,
+        "council:63000:08:001": 9
+      }
+    },
+    {
+      "ballot": "mountain",
+      "town": "大安區",
+      "station": "1592",
+      "confirmedPaperMembers": [
+        "正聲里",
+        "華聲里"
+      ],
+      "heldOriginalZeros": [
+        "正聲里",
+        "華聲里"
+      ],
+      "pages": [
+        19
+      ],
+      "printedCountLabel": "正聲里、華聲里",
+      "sourceRow": 1618,
+      "valid": 5,
+      "candidateStatus": "scope evidence; preserve station number, not independent original village report",
+      "statistics": {
+        "registered_voters": 6,
+        "ballots_cast": 5,
+        "valid_votes": 5,
+        "invalid_votes": 0
+      },
+      "candidateVotes": {
+        "council:63000:08:003": 0,
+        "council:63000:08:002": 1,
+        "council:63000:08:001": 4
+      }
+    },
+    {
+      "ballot": "mountain",
+      "town": "松山區",
+      "station": "0654",
+      "confirmedPaperMembers": [
+        "東昌里",
+        "龍田里"
+      ],
+      "heldOriginalZeros": [
+        "東昌里",
+        "龍田里"
+      ],
+      "pages": [
+        8
+      ],
+      "printedCountLabel": "龍田里、東昌里",
+      "sourceRow": 666,
+      "valid": 8,
+      "candidateStatus": "scope evidence; preserve station number, not independent original village report",
+      "statistics": {
+        "registered_voters": 12,
+        "ballots_cast": 8,
+        "valid_votes": 8,
+        "invalid_votes": 0
+      },
+      "candidateVotes": {
+        "council:63000:08:003": 0,
+        "council:63000:08:002": 3,
+        "council:63000:08:001": 5
+      }
+    },
+    {
+      "ballot": "mountain",
+      "town": "松山區",
+      "station": "0720",
+      "confirmedPaperMembers": [
+        "中正里",
+        "松基里"
+      ],
+      "heldOriginalZeros": [
+        "中正里",
+        "松基里"
+      ],
+      "pages": [
+        8
+      ],
+      "printedCountLabel": "中正里、松基里",
+      "sourceRow": 731,
+      "valid": 17,
+      "candidateStatus": "scope evidence; preserve station number, not independent original village report",
+      "statistics": {
+        "registered_voters": 24,
+        "ballots_cast": 17,
+        "valid_votes": 17,
+        "invalid_votes": 0
+      },
+      "candidateVotes": {
+        "council:63000:08:003": 4,
+        "council:63000:08:002": 4,
+        "council:63000:08:001": 9
+      }
+    }
+  ],
+  "verifiedSingleVillageScope": [
+    {
+      "ballot": "plains",
+      "town": "萬華區",
+      "printedCountLabel": "糖里",
+      "officialVillage": "糖廍里",
+      "station": "1331",
+      "attachmentPage": 15,
+      "scopeAsPrinted": "全里",
+      "sourceRow": 1351,
+      "statistics": {
+        "registered_voters": 13,
+        "ballots_cast": 10,
+        "valid_votes": 10,
+        "invalid_votes": 0
+      },
+      "candidateVotes": {
+        "council:63000:07:002": 5,
+        "council:63000:07:001": 5
+      },
+      "status": "same ballot scope and alias verified; no geometry asserted"
+    },
+    {
+      "ballot": "mountain",
+      "town": "萬華區",
+      "printedCountLabel": "糖里",
+      "officialVillage": "糖廍里",
+      "station": "1331",
+      "attachmentPage": 15,
+      "scopeAsPrinted": "全里",
+      "sourceRow": 1354,
+      "statistics": {
+        "registered_voters": 4,
+        "ballots_cast": 1,
+        "valid_votes": 1,
+        "invalid_votes": 0
+      },
+      "candidateVotes": {
+        "council:63000:08:003": 0,
+        "council:63000:08:002": 1,
+        "council:63000:08:001": 0
+      },
+      "status": "same ballot scope and alias verified; no geometry asserted"
+    }
+  ]
+}
