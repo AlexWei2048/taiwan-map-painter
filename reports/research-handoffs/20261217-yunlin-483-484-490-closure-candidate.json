@@ -1,0 +1,321 @@
+{
+  "schemaVersion": 1,
+  "checkedMain": "b2cd3e6a5687da1b4abf55ca37a53c815f10cd89",
+  "scope": "僅結算三件原窄交付；正式候選票表缺口仍開啟，沒有新資料入庫。",
+  "fixedHeads": {
+    "483": "a87501831d18af3d90e3be04f7cd75df04442173",
+    "484": "dda9008ed0273b5d72739b9b16f552a5a4c54da6",
+    "490": "c8927db1e1bd42b0a80d65acba2fe2677e6f1546"
+  },
+  "exactResearchFiles": {
+    "483": [
+      {
+        "path": "reports/research-handoffs/20261208-yunlin-kouhu-tuku-returns.md",
+        "blob": "c82116d7eb94119b30f54dd056663b1efbe61ab6"
+      },
+      {
+        "path": "sources/history-expansion/research/yunlin-kouhu-tuku-1990-1994/evidence.json",
+        "blob": "23e19fba36b612a441f3881f5748db653c0f7bbf"
+      },
+      {
+        "path": "sources/history-expansion/research/yunlin-kouhu-tuku-1990-1994/verify.py",
+        "blob": "b4260b45f0880a9dc92a14b1186b1b23b038cd89"
+      }
+    ],
+    "484": [
+      {
+        "path": "reports/research-handoffs/1990-1994-yunlin-gukeng-beigang.md",
+        "blob": "56bf4cc86a3c5c3bfb8da289cb9e93371cc480b2"
+      },
+      {
+        "path": "sources/history-expansion/research/1990-1994-yunlin-gukeng-beigang/evidence.json",
+        "blob": "b38c910f8efb7e8f54e21e55fe368f5b5fc0a504"
+      },
+      {
+        "path": "sources/history-expansion/research/1990-1994-yunlin-gukeng-beigang/town-profiles.csv",
+        "blob": "1d2c72b6be3a04939d04958eed4d7f2fa7e904f0"
+      },
+      {
+        "path": "sources/history-expansion/research/1990-1994-yunlin-gukeng-beigang/verify.py",
+        "blob": "d87580a2abb4ac83b18c3c85a0a5d73f53d9448d"
+      }
+    ],
+    "490": [
+      {
+        "path": "reports/research-handoffs/1990-1994-yunlin-lunbei.md",
+        "blob": "7053d24773ac384aa2740687fc12f41751558f2a"
+      },
+      {
+        "path": "sources/history-expansion/research/1990-1994-yunlin-lunbei/evidence.json",
+        "blob": "bdf644b78f4fd907d8b2516cbc12d17f62e4d5c0"
+      },
+      {
+        "path": "sources/history-expansion/research/1990-1994-yunlin-lunbei/profile.csv",
+        "blob": "17d59acd10c589daac6412ba027c1c31433e07f4"
+      },
+      {
+        "path": "sources/history-expansion/research/1990-1994-yunlin-lunbei/verify.py",
+        "blob": "b658715059839ebcd02f65d6aa2f3672f35fa9a4"
+      }
+    ]
+  },
+  "originalSourceReplays": [
+    {
+      "title": "《口湖鄉志》第三篇〈政事〉",
+      "url": "https://ws.yunlin.gov.tw/001/Upload/609/ebook/ebook_366292/pdf/full.pdf",
+      "sha256": "9ee9b33b21d6e6eab6ff1e1b1e0ab9a4df368baf3914c1c48a37c2abf186dc93",
+      "locators": [
+        {
+          "pdfPage": 124,
+          "printPage": "3-124",
+          "tables": [
+            "3-9-7（县选委会供数）",
+            "3-9-8（转引苏俊豪2004论文页141）"
+          ]
+        },
+        {
+          "pdfPage": 38,
+          "locator": "梧北村歷屆村長名錄中的同地同名，仅用作字形交叉，不把该职务转录为本届乡长身份"
+        },
+        {
+          "pdfPage": 31,
+          "printPage": "3-31",
+          "table": "3-2-6 歷屆鄉長名單与任期"
+        }
+      ],
+      "verification": "已下载并通过PDF渲染人工对读表3-9-7、3-9-8。两表并非两个独立的候选人名册。"
+    },
+    {
+      "title": "土庫鎮公所101年統計要覽",
+      "url": "https://ws.yunlin.gov.tw/001/Upload/512/relfile/16236/304357/16210644-0223-4fb6-b613-232256cead7a.pdf",
+      "catalogUrl": "https://tuku.yunlin.gov.tw/News.aspx?n=9664&sms=16236",
+      "sha256": "75458ad68287ff33ed3f9924df8b252b0689850bfaa198fd30ef841611596b22",
+      "locators": [
+        {
+          "pdfPage": 33,
+          "printPage": 22,
+          "table": "3-2第12届，日期、选民及候选人数量"
+        },
+        {
+          "pdfPage": 34,
+          "printPage": 23,
+          "table": "3-2续表，未标届次且与左页错位"
+        }
+      ],
+      "verification": "两跨页原图已对读；只推荐可唯一对应日期的左页数据。"
+    },
+    {
+      "title": "土庫鎮公所113年統計年報",
+      "url": "https://ws.yunlin.gov.tw/001/Upload/512/relfile/16236/576023/4c5619be-e370-4a4d-ac54-2d32006baf3f.pdf",
+      "sha256": "487e312684e34aec23d63576e6035dcf4f5a3eaad5b886abd5c4c926209e96d5",
+      "locators": [
+        {
+          "pdfPage": 63,
+          "printPage": 42,
+          "table": "3-6第12届选举人及候选人数"
+        },
+        {
+          "pdfPage": 64,
+          "printPage": 43,
+          "table": "3-6第12届实投、有效、无效、当选及两项比例"
+        }
+      ],
+      "verification": "原件扫描版，人工逐列读图；印刷42–43页九行对应，日期、名次、比率及相邻届次两栏均对读。与101年统计要览为同一公所系列，不算独立来源。"
+    },
+    {
+      "source_id": "gukeng113",
+      "filename": "gukeng113.pdf",
+      "url": "https://ws.yunlin.gov.tw/001/Upload/518/relfile/15275/295261/d2fa5b9a-6015-4254-9f5f-eb6abff54ead.pdf",
+      "pdf_pages": [
+        54,
+        55
+      ],
+      "printed_pages": [
+        30,
+        31
+      ],
+      "table": "3-6",
+      "attributed_to": "雲林縣統計年報",
+      "sha256": "f3ca642b19a6b993c2dab05f178f9928742b8c4db55ca102527441171b315780"
+    },
+    {
+      "source_id": "beigang113",
+      "filename": "bg113.pdf",
+      "url": "https://ws.yunlin.gov.tw/001/Upload/498/relfile/21004/577055/aa72d2fd-adfd-442b-87d8-35d614a13a43.pdf",
+      "pdf_pages": [
+        55,
+        56
+      ],
+      "printed_pages": [
+        38,
+        39
+      ],
+      "table": "3-6",
+      "attributed_to": "雲林縣選舉委員會",
+      "sha256": "f815258c5160cb4478087960b958f29eaaff04f165e8ae59d258ae216b341928"
+    },
+    {
+      "source_id": "beigang109",
+      "filename": "bg109.pdf",
+      "url": "https://ws.yunlin.gov.tw/001/Upload/498/relfile/21004/470008/97704aec-dd3f-4a13-b110-35538b68d285.pdf",
+      "pdf_pages": [
+        55,
+        56
+      ],
+      "printed_pages": [
+        38,
+        39
+      ],
+      "table": "3-6",
+      "attributed_to": "雲林縣選舉委員會",
+      "sha256": "89994fb1357ee0fe2e638a32c51ba222a04f7c76d3360ae6b12495bc41c32ab6"
+    },
+    {
+      "file": "lun112.pdf",
+      "edition_roc": 112,
+      "url": "https://ws.yunlin.gov.tw/001/Upload/490/relfile/16233/515226/60d5ff45-b89f-4739-befe-cd265f3d2610.pdf",
+      "pdf_pages": [
+        63,
+        64
+      ],
+      "printed_pages": [
+        44,
+        45
+      ],
+      "table": "3-6",
+      "upstream": "雲林縣統計年報",
+      "method": "manual visual transcription",
+      "sha256": "02b5a1a63e6d2054c1ad8cd137cfbdb41d3b04d6a774eeda2e51d3176aaf5508"
+    },
+    {
+      "file": "lun113.pdf",
+      "edition_roc": 113,
+      "url": "https://ws.yunlin.gov.tw/001/Upload/490/relfile/16233/593141/165ce27b-8f66-41da-9d6d-4b31ac2cebf7.pdf",
+      "pdf_pages": [
+        63,
+        64
+      ],
+      "printed_pages": [
+        44,
+        45
+      ],
+      "table": "3-6",
+      "upstream": "雲林縣統計年報",
+      "method": "manual visual transcription",
+      "sha256": "530a8a23527fe0c5759fa571278942b826ceeab46b57273e094762fae04c1459"
+    }
+  ],
+  "sourcePolicy": "鄉鎮公所年報刊載縣年報或縣選委會供數，不把不同版次當獨立來源；口湖鄉志表3-9-8轉引蘇俊豪2004 p141，僅名錄及原始派系標籤；表3-9-7另列縣選委會供數。沒有足以替代的三源逐人原表，不以派系推正式推薦。",
+  "originalReplayResults": [
+    "#483 原 verify.py 針對原研究基線 61445a849e43a8bd39c32937fc48a11254187c47 通過，新 main 另逐值對帳；獨立對讀口湖PDF124與土庫113版PDF63–64。101版73.56/39.22留異文，不能覆蓋113版79.12/50.00。",
+    "#484 原 verify.py 重跑通過、北港兩版 PDF55–56文字逐格核，古坑PDF54–55掃描逐格核。",
+    "#490 原 verify.py 重跑通過，112/113 原件PDF63–64人工對讀；1990原印橫線仍未知。"
+  ],
+  "alreadyAdoptedStats": [
+    {
+      "date": "1994-01-29",
+      "town": "土庫鎮",
+      "path": "assets/history-local-1994.json",
+      "values": {
+        "registered_voters": 22102,
+        "ballots_cast": 17487,
+        "valid_votes": 17221,
+        "invalid_votes": 266
+      }
+    },
+    {
+      "date": "1994-01-29",
+      "town": "古坑鄉",
+      "path": "assets/history-local-1994.json",
+      "values": {
+        "registered_voters": 25487,
+        "ballots_cast": 19345,
+        "valid_votes": 18846,
+        "invalid_votes": 499
+      }
+    },
+    {
+      "date": "1994-01-29",
+      "town": "北港鎮",
+      "path": "assets/history-local-1994.json",
+      "values": {
+        "registered_voters": 33054,
+        "ballots_cast": 24736,
+        "valid_votes": 24160,
+        "invalid_votes": 576
+      }
+    },
+    {
+      "date": "1994-01-29",
+      "town": "崙背鄉",
+      "path": "assets/history-local-1994.json",
+      "values": {
+        "registered_voters": 20340,
+        "ballots_cast": 15079,
+        "valid_votes": 14883,
+        "invalid_votes": 196
+      }
+    },
+    {
+      "date": "1990-01-20",
+      "town": "古坑鄉",
+      "path": "sources/history-expansion/research/1990-yunlin-gukeng-tuku-kouhu/evidence.json",
+      "values": {
+        "registered_voters": 24436,
+        "ballots_cast": 18128,
+        "valid_votes": 17805,
+        "invalid_votes": 323
+      }
+    }
+  ],
+  "scopes": {
+    "483": "1994 土庫鎮四項，1994 口湖鄉姓名李印綬，以及 1990 口湖鄉兩名落選人王文祥、林明登及既有鄉志名錄。",
+    "484": "1990 古坑鄉、1994 古坑鄉與北港鎮共12個投票統計；兩屆黃燦昭性別及1994蘇晉卿當選核對。",
+    "490": "1994 崙背鄉四項，及 1990 崙背鄉年報直接印載當選林明和。"
+  },
+  "replayWebsite": [
+    {
+      "path": "assets/history-local-1994.json",
+      "blob": "125be3151d0321eabbbfb7b11a04b95b3efaf4ee",
+      "sha256": "69ad0a65e78375f9e290e92c9d4feb3f6c6f260928ab1f5fac0a313e3eabc774",
+      "url": "https://alexwei2048.github.io/taiwan-map-painter/assets/history-local-1994.json",
+      "method": "HTTPS GET + cmp pinned GitHub bytes, git hash-object and sha256sum"
+    },
+    {
+      "path": "sources/history-expansion/research/1990-yunlin-gukeng-tuku-kouhu/evidence.json",
+      "blob": "2d26ae0d0ed13999b65565e697588fc79eb370e1",
+      "sha256": "b7180f69029a6e112847d1eea06e75f0ec0a0ac640eb889bd2bbcdb7f48c5567",
+      "url": "https://alexwei2048.github.io/taiwan-map-painter/sources/history-expansion/research/1990-yunlin-gukeng-tuku-kouhu/evidence.json",
+      "method": "HTTPS GET + cmp pinned GitHub bytes, git hash-object and sha256sum"
+    }
+  ],
+  "dataAdoptionPRs": [
+    486,
+    491
+  ],
+  "proofOfDeployedBaseline": {
+    "releasePR": 1013,
+    "mergeSha": "b2cd3e6a5687da1b4abf55ca37a53c815f10cd89",
+    "pagesRun": 50055061618,
+    "verifyLiveRun": 50055063433,
+    "note": "Listed two files verified by separate direct byte compare, not claimed as included in general 11-file workflow."
+  },
+  "openUnderlyingTasks": {
+    "483": [
+      "83ba7f0aaba63a5e524cb222",
+      "771d8130bb3ff29df4b27abe",
+      "15bda1120672d544a638b6db",
+      "c0153c09a3388b6b1f99fcfd"
+    ],
+    "484": [
+      "c6f7b7cd81d6db9167c88da5",
+      "444a2950cf2e9858c03e6958",
+      "72f2063e9089f2688fa5cc19"
+    ],
+    "490": [
+      "6324d81782f7680e149fc2bd",
+      "771d8130bb3ff29df4b27abe"
+    ]
+  },
+  "formalIncrement": 0
+}
