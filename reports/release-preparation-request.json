@@ -1,15 +1,23 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "20261217-tainan-xigang-828-printed-reporting",
-  "release": "release/20261217-tainan-xigang-828-printed-reporting",
-  "base": "54a2dade0cbeb2f3631a298f851386fdd28e0cd7",
+  "reviewRevision": "20261217-legacy-301-314-383-scoped-closure",
+  "release": "release/20261217-legacy-301-314-383-scoped-closure",
+  "base": "e5afbd8ca96e3af2c35048cd7e20486122914771",
   "acceptedCandidates": [
     {
-      "commit": "b04e4ac39d6ba6cde0f0351c3a7eb3477977ebbb",
-      "scope": "台南西港 0359 山地議員檨林里、後營里合報：1 组 4 项原印统计，0 新增票或映射。"
+      "commit": "f948b4184c420e69810c624fcdf40c05824dc0b4",
+      "scope": "原高雄市两区24人、8个当选和2区四项，以及8项地方非区域票种的32个统计字段。已实跑线上模块读出8个地方组。仅验证对应档案范围，绝不升级为全国票或正式推荐。"
+    },
+    {
+      "commit": "9fbd0adfba5c6a5c70ceaeeb9a01b014ba34a0ad",
+      "scope": "桃园第2区177所，原台中县第3区170所，桃园第3区158所，正式两镜像与档案逐项合计相同，线上 runtime 正确认出3个档案引用；保留中壢69+4原印范围。"
+    },
+    {
+      "commit": "52fd04104223afdf100407c2308f8c6551d1ad79",
+      "scope": "2020 台中四票种的 8 区、29行政区及上级原表核验与三份证据归档；现行两个公开数据文件逐字段0差。"
     }
   ],
   "remaining": [
-    "#828 其余证据保留原研究，不以本组采纳审批整件结案；不拆票，不改变原正式历史区划。"
+    "不改正式票表：#293、#338、#339、#343、#828 余项及原有边界、映射、逐所缺口保留。"
   ]
 }

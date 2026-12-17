@@ -1,0 +1,306 @@
+{
+  "schemaVersion": 1,
+  "baselineMain": "e5afbd8ca96e3af2c35048cd7e20486122914771",
+  "operator": "蛋卷（Alex 授权的唯一发布执行者）",
+  "prAcceptanceDispatcher": 50081526487,
+  "method": "固定研究头及主分支依赖审计；复用原件重取与复放回执，重新逐字段核对目前真实线上文件和运行时，不重复下载未变原件。",
+  "formalIncrement": 0,
+  "closedAtPreparation": 0,
+  "receipts": [
+    {
+      "number": 301,
+      "head": "f948b4184c420e69810c624fcdf40c05824dc0b4",
+      "githubEvidence": "https://github.com/AlexWei2048/taiwan-map-painter/pull/301#issuecomment-7784108224",
+      "metrics": {
+        "candidates": 24,
+        "winners": 8,
+        "districtStatistics": 8,
+        "localOnlyStatistics": 32
+      },
+      "scope": "原高雄市两区24人、8个当选和2区四项，以及8项地方非区域票种的32个统计字段。已实跑线上模块读出8个地方组。仅验证对应档案范围，绝不升级为全国票或正式推荐。",
+      "sourceProofs": [
+        {
+          "url": "https://web.cec.gov.tw/api/file/7469c79a-1afe-4a28-8b7f-aeaac74df2f1.zip",
+          "sha256": "75d168d6dbefb902d72c24ffe48b65f021e34b168c10a7f2aafa9082c4d48ce1",
+          "member": "0781202",
+          "memberSha256": "8748683acbfc5952763565e8a0a4290598acabdc0b2e215b3da24b839d3a0f66",
+          "printedPages": [
+            234,
+            235
+          ]
+        }
+      ],
+      "previousRelease": {
+        "releasePR": 968,
+        "releaseHead": "6d7d55b89212ef598fd5cb15e46f8a2f1494ad29",
+        "mergeSha": "ac439afbc57e48e61079cd35eed1ddc3e48176a9",
+        "regressionRun": 49527810382,
+        "visualRun": 49527810378,
+        "pagesRun": 49530344442,
+        "verifyLiveRun": 49530346948
+      },
+      "formalAdoption": null,
+      "liveMatches": [
+        {
+          "path": "sources/history-expansion/legislative-1989-secondary-staging.json",
+          "sha256": "d08ab2a12bb754d42327d29792531cd7b616ecce5954c2e3e2bcb2e7da64dd18",
+          "blob": "f674b8ea6c64bb85ed0934ac6d2857ac51ad2603"
+        },
+        {
+          "path": "history-coverage.js",
+          "sha256": "43f37495ce448c0cb1e3008401fe6d8a955f4c55c9c66b8fa84cfffd61708033",
+          "blob": "a5cfc45ccf28c25b97b56279b8d66ad9025ad0a1"
+        }
+      ],
+      "exactArchiveFiles": [
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/1989-kaohsiung-city-legislative-original-returns.md",
+          "blob": "34cf4de810a224111e411a0ed33b4b2b5441b510"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-kaohsiung-city-legislative-original-returns/evidence.json",
+          "blob": "c820e3fc265449d1c832340587582a0cc3b255df"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-kaohsiung-city-legislative-original-returns/regional-results.csv",
+          "blob": "84b8e180b1ea16a6356e6a04b1f70e0492c70800"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-kaohsiung-city-legislative-original-returns/turnout.csv",
+          "blob": "b3b72e9d529c50e1e5362d5c3859cc3c5b25447d"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1989-kaohsiung-city-legislative-original-returns/verify.py",
+          "blob": "dcd73a3d4442f8340792475e2031e75153ec9ada"
+        }
+      ],
+      "exclusions": [
+        "性别、投票日现任、推荐政党、分乡票表及法定边界不在本窄交付；新竹 #293 异文不在本次结案。"
+      ],
+      "formalIncrement": 0
+    },
+    {
+      "number": 314,
+      "head": "9fbd0adfba5c6a5c70ceaeeb9a01b014ba34a0ad",
+      "githubEvidence": "https://github.com/AlexWei2048/taiwan-map-painter/pull/314#issuecomment-7783057590",
+      "metrics": {
+        "stations": 505,
+        "statistics": 2020,
+        "voteCells": 1503,
+        "printedVillageSubtotalGroups": 236
+      },
+      "scope": "桃园第2区177所，原台中县第3区170所，桃园第3区158所，正式两镜像与档案逐项合计相同，线上 runtime 正确认出3个档案引用；保留中壢69+4原印范围。",
+      "sourceProofs": [
+        {
+          "url": "https://web.cec.gov.tw/api/file/bf2ad3fb-c7b3-4f00-bba5-6d6019a6910b.pdf",
+          "sha256": "c5e1550eb18d6682a5ebfc2bbab2aece42719d075f31744b33069e6e16d0661e",
+          "pages": "77–82, 154–155, 158, 193–197"
+        },
+        {
+          "url": "https://web.cec.gov.tw/api/file/88cfa0a3-5e66-4f94-be57-c053a3a33b77.pdf",
+          "sha256": "c230aad44e40869ab6197dd7b298bd9bc345a68711d266f9dbe60e7d987dc625",
+          "pages": "1–8"
+        }
+      ],
+      "previousRelease": {
+        "releasePR": 967,
+        "releaseHead": "6cb817fcbb09ba5e571cebc3644762555773e2c6",
+        "mergeSha": "be4315cd4097d9183b57b0d6af0ab0f1e3f6a853",
+        "regressionRun": 49524449529,
+        "visualRun": 49524449730,
+        "pagesRun": 49526114307,
+        "verifyLiveRun": 49526117677
+      },
+      "formalAdoption": {
+        "releasePR": 962,
+        "releaseHead": "d943517c9f9ad5e3173b1717b26dfe8a211ebe76",
+        "mergeSha": "147b9a75922138f9891cc6a733819fcd0ddc7886",
+        "regressionRun": 49512218525,
+        "visualRun": 49512218495,
+        "pagesRun": 49514807770,
+        "verifyLiveRun": 49514809931
+      },
+      "liveMatches": [
+        {
+          "path": "assets/history-by-elections.json",
+          "sha256": "aa5d3bf93d51cb3d7f8f426165b67facbcbe5013e7b8e5730ec6c543b1625ea1",
+          "blob": "07d2cce6901a1812fb5260c30b194305724aca08"
+        },
+        {
+          "path": "history-by-election-core.js",
+          "sha256": "a5fc577eeb2c734c8fdbbc1ac90b86b972b58c224fa7b49a5b9d7091b887038a",
+          "blob": "41cd3b1d630f4e0e50a6289626572b13bb3ee894"
+        },
+        {
+          "path": "history-by-election-ui.js",
+          "sha256": "249a41e08ce17650c2683381febb78c43555311f5171fb1dc7fda81e440a7de2",
+          "blob": "c21df99c905f9d4eb8615e011e868ed3dda2a2f1"
+        },
+        {
+          "path": "reports/research-handoffs/20261207-2010-byelection-505-returns-acceptance.json",
+          "sha256": "44fd6bfb76ce42250bd8e99ff8409835d9bbbae6b1ce9ae873c684df03ee9f22",
+          "blob": "bd1ec0b85a14774352f3c1bc98ab7292415c7d4c"
+        },
+        {
+          "path": "sources/history-by-election-gazette-returns.json",
+          "blob": "269958321126dfee5901dc82af8cf22f6414191e",
+          "sha256": "2db65d47a6239b599031dffc6f614181a8cbb06d09579952cefa3f51ef6c99f3"
+        }
+      ],
+      "exactArchiveFiles": [
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/2010-taoyuan-taichung-legislative-byelection-returns.md",
+          "blob": "64e8cb5578ce339207fca00b9898d501c18e25ea"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2010-taoyuan-taichung-legislative-byelection-returns/ARCHIVE-INTAKE.md",
+          "blob": "c2dccd4c826e9b434c8b0b54fa6f3c8c6efe9eeb"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2010-taoyuan-taichung-legislative-byelection-returns/precinct-link-candidate.json",
+          "blob": "ccd329cf91e23f3c4c8cc80dd0b23080e29f2748"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2010-taoyuan-taichung-legislative-byelection-returns/precinct-returns.csv",
+          "blob": "c31a205015496eaeaecc608b15a2fe780ac2c452"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2010-taoyuan-taichung-legislative-byelection-returns/preview-505-evidence.py",
+          "blob": "ee65b21b19d5f962169ced3e2820294fd5176918"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2010-taoyuan-taichung-legislative-byelection-returns/town-returns.csv",
+          "blob": "98cd007fbac00848385797ee940bab124eff6f28"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2010-taoyuan-taichung-legislative-byelection-returns/verify.py",
+          "blob": "b07991e31f751f627404630b12158e1cdb80ea3d"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2010-taoyuan-taichung-legislative-byelection-returns/village-aggregates.csv",
+          "blob": "ee29f780b6d5d85a7d98856648383f913d53dda2"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2010-taoyuan-taichung-legislative-byelection-returns/zhongli-legal-scope.json",
+          "blob": "c16d401a97cc0b4d126dd0a85b0f85b7f5c1cb2a"
+        }
+      ],
+      "exclusions": [
+        "原表里名与中壢、大里范围证据不等于已知当届村里代码、精确边界或额外投开票所映射；既有底层补选村里任务不关闭。"
+      ],
+      "formalIncrement": 0
+    },
+    {
+      "number": 383,
+      "head": "52fd04104223afdf100407c2308f8c6551d1ad79",
+      "githubEvidence": "https://github.com/AlexWei2048/taiwan-map-painter/pull/383#issuecomment-7784107653",
+      "metrics": {
+        "rows": 127,
+        "statistics": 508,
+        "voteCells": 1375
+      },
+      "scope": "2020 台中四票种的 8 区、29行政区及上级原表核验与三份证据归档；现行两个公开数据文件逐字段0差。",
+      "sourceProofs": [
+        {
+          "url": "https://web.cec.gov.tw/api/file/254e12cf-1297-412c-8a1f-a2bc6efcde9b.pdf",
+          "sha256": "bf11c8574f4474aedaefccb68ddd53794227a234a8639c2ad5ae1fe0b37b3b11",
+          "pages": "1–11, 106–113, 374–377"
+        }
+      ],
+      "previousRelease": {
+        "releasePR": 968,
+        "releaseHead": "6d7d55b89212ef598fd5cb15e46f8a2f1494ad29",
+        "mergeSha": "ac439afbc57e48e61079cd35eed1ddc3e48176a9",
+        "regressionRun": 49527810382,
+        "visualRun": 49527810378,
+        "pagesRun": 49530344442,
+        "verifyLiveRun": 49530346948
+      },
+      "formalAdoption": null,
+      "liveMatches": [
+        {
+          "path": "assets/history-legislative-2020.json",
+          "sha256": "e0d3b0e99314517a7945128e875c663e0caefd63252ce3203e21e02101313428",
+          "blob": "0f737266ee80bf05a5d072120c71cb12811aa2f6"
+        },
+        {
+          "path": "assets/history-legislative-turnout-2020.json",
+          "sha256": "c2ee576b5834f33cbbad2dbc1896c15d6d0f5822db5df5535db071e92ba54475",
+          "blob": "f6c346c78b96c0fe7dde17f8f843a8143126c534"
+        },
+        {
+          "path": "history-legislative-data.js",
+          "sha256": "f5fdf1bdab69465fcc63c1053de9f984c72421f77ba3fba168f8f2a98b8b1018",
+          "blob": "1ebd63226fb7f70f2bc1532f790f0ae62320ef35"
+        },
+        {
+          "path": "history-legislative-turnout.js",
+          "sha256": "68ce2415bb064a2efe3da162dc2136091b5e22b18dc6cdd17db61e6156e58063",
+          "blob": "ec2bcd773e673d67ca9caae2e23ef1ba893e3239"
+        },
+        {
+          "path": "sources/history-expansion/research/2020-taichung-four-ballots/evidence.json",
+          "sha256": "12a2775635a8ed57eca226b09d738175ab49ba752a473a4a8e21b5d180759e62",
+          "blob": "ee0eb7030284ea220d6e1ea6940a3b768b5c9223"
+        }
+      ],
+      "exactArchiveFiles": [
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261207-2020-taichung-four-ballots.md",
+          "blob": "cebca909171b1c92c19f572ebd45d84ee6ee0a64"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2020-taichung-four-ballots/evidence.json",
+          "blob": "ee0eb7030284ea220d6e1ea6940a3b768b5c9223"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2020-taichung-four-ballots/verify.py",
+          "blob": "9106038402de62e7af07fad55050b30ee27c976f"
+        }
+      ],
+      "exclusions": [
+        "2c41c39cdfcc13462c12d2a2 / 72cb1420009064c6f56c7aa3 相关的当届准确边界、逐所或映射独立缺口不关闭；本 PR 并未交付这些字段。"
+      ],
+      "formalIncrement": 0
+    }
+  ],
+  "notApproved": [
+    {
+      "number": 293,
+      "reason": "两处票数异文仍未裁定"
+    },
+    {
+      "number": 338,
+      "reason": "寿丰逐所两值和嘉义原始私用字未完成"
+    },
+    {
+      "number": 339,
+      "reason": "山地省议员县汇总和分乡异值仍存"
+    },
+    {
+      "number": 343,
+      "reason": "桃园、新竹姓名异文尚未裁定"
+    },
+    {
+      "number": 828,
+      "reason": "#1017 仅采用西港山地合报一组，余范围不得自动结案"
+    }
+  ]
+}
