@@ -1,0 +1,427 @@
+{
+  "schemaVersion": 1,
+  "primary": {
+    "cec": "当届开票原表 PDF3–4",
+    "nccu": "候选票及既有四统计交叉校验，未确认同三列",
+    "taiwanvotes": "未确认同三列"
+  },
+  "researchPR": 339,
+  "fixedHead": "d1a23443a34bfbd9da6062c91435cfef90608626",
+  "base": "4c0ce261d527b3337df348c728c2fe515c91880e",
+  "tasks": [
+    "21951ee9438152a28a3dcb14",
+    "4f53e7a85a7e9684aa96ea71"
+  ],
+  "target": "assets/history-governor-1994.json",
+  "sourceURL": "https://web.cec.gov.tw/api/file/e9d962fc-e772-41c8-840e-6516005ecacd.pdf",
+  "sourceSha256": "b2c6a2435251c864711ae9dea2f582bc67838e66313c90c3e814c2209e35369f",
+  "sourceArchive": "sources/history-expansion/research/1994-kaohsiung-governor-official/original-governor-kaohsiung.pdf",
+  "scope": {
+    "office": "governor",
+    "date": "1994-12-03",
+    "county": "高雄县",
+    "countyRows": 1,
+    "townRows": 27
+  },
+  "submittedFields": 84,
+  "currentValues": "all 84 absent at baseline",
+  "originalPrintedRatesImported": 0,
+  "rows": [
+    {
+      "level": "county",
+      "town": null,
+      "sourcePage": 3,
+      "printedPage": 5,
+      "label": "合計",
+      "fields": {
+        "issued_not_cast": 17,
+        "issued_ballots": 615983,
+        "unused_ballots": 165146
+      },
+      "printedIssuedRate": "78.86",
+      "castRateControl": "78.86"
+    },
+    {
+      "level": "town",
+      "town": "鳳山市",
+      "sourcePage": 3,
+      "printedPage": 5,
+      "label": "鳳山市",
+      "fields": {
+        "issued_not_cast": 3,
+        "issued_ballots": 149321,
+        "unused_ballots": 44514
+      },
+      "printedIssuedRate": "77.04",
+      "castRateControl": "77.03"
+    },
+    {
+      "level": "town",
+      "town": "林园乡",
+      "sourcePage": 3,
+      "printedPage": 5,
+      "label": "林園鄉",
+      "fields": {
+        "issued_not_cast": 1,
+        "issued_ballots": 33258,
+        "unused_ballots": 9701
+      },
+      "printedIssuedRate": "77.42",
+      "castRateControl": "77.42"
+    },
+    {
+      "level": "town",
+      "town": "大寮乡",
+      "sourcePage": 3,
+      "printedPage": 5,
+      "label": "大寮鄉",
+      "fields": {
+        "issued_not_cast": 2,
+        "issued_ballots": 55713,
+        "unused_ballots": 15150
+      },
+      "printedIssuedRate": "78.62",
+      "castRateControl": "78.62"
+    },
+    {
+      "level": "town",
+      "town": "大樹乡",
+      "sourcePage": 3,
+      "printedPage": 5,
+      "label": "大樹鄉",
+      "fields": {
+        "issued_not_cast": 0,
+        "issued_ballots": 25341,
+        "unused_ballots": 6000
+      },
+      "printedIssuedRate": "80.86",
+      "castRateControl": "80.86"
+    },
+    {
+      "level": "town",
+      "town": "仁武乡",
+      "sourcePage": 3,
+      "printedPage": 5,
+      "label": "仁武鄉",
+      "fields": {
+        "issued_not_cast": 0,
+        "issued_ballots": 20934,
+        "unused_ballots": 5771
+      },
+      "printedIssuedRate": "78.39",
+      "castRateControl": "78.39"
+    },
+    {
+      "level": "town",
+      "town": "大社乡",
+      "sourcePage": 3,
+      "printedPage": 5,
+      "label": "大社鄉",
+      "fields": {
+        "issued_not_cast": 0,
+        "issued_ballots": 15396,
+        "unused_ballots": 4232
+      },
+      "printedIssuedRate": "78.44",
+      "castRateControl": "78.44"
+    },
+    {
+      "level": "town",
+      "town": "鳥松乡",
+      "sourcePage": 3,
+      "printedPage": 5,
+      "label": "鳥松鄉",
+      "fields": {
+        "issued_not_cast": 1,
+        "issued_ballots": 16884,
+        "unused_ballots": 4432
+      },
+      "printedIssuedRate": "79.21",
+      "castRateControl": "79.20"
+    },
+    {
+      "level": "town",
+      "town": "岡山镇",
+      "sourcePage": 3,
+      "printedPage": 5,
+      "label": "岡山鎮",
+      "fields": {
+        "issued_not_cast": 2,
+        "issued_ballots": 47566,
+        "unused_ballots": 10940
+      },
+      "printedIssuedRate": "81.30",
+      "castRateControl": "81.30"
+    },
+    {
+      "level": "town",
+      "town": "橋頭乡",
+      "sourcePage": 3,
+      "printedPage": 5,
+      "label": "橋頭鄉",
+      "fields": {
+        "issued_not_cast": 0,
+        "issued_ballots": 21081,
+        "unused_ballots": 4008
+      },
+      "printedIssuedRate": "84.02",
+      "castRateControl": "84.02"
+    },
+    {
+      "level": "town",
+      "town": "燕巢乡",
+      "sourcePage": 3,
+      "printedPage": 5,
+      "label": "燕巢鄉",
+      "fields": {
+        "issued_not_cast": 1,
+        "issued_ballots": 18395,
+        "unused_ballots": 4342
+      },
+      "printedIssuedRate": "80.90",
+      "castRateControl": "80.90"
+    },
+    {
+      "level": "town",
+      "town": "田寮乡",
+      "sourcePage": 3,
+      "printedPage": 5,
+      "label": "田寮鄉",
+      "fields": {
+        "issued_not_cast": 0,
+        "issued_ballots": 5966,
+        "unused_ballots": 1876
+      },
+      "printedIssuedRate": "76.08",
+      "castRateControl": "76.08"
+    },
+    {
+      "level": "town",
+      "town": "阿莲乡",
+      "sourcePage": 3,
+      "printedPage": 5,
+      "label": "阿蓮鄉",
+      "fields": {
+        "issued_not_cast": 0,
+        "issued_ballots": 15859,
+        "unused_ballots": 3792
+      },
+      "printedIssuedRate": "80.70",
+      "castRateControl": "80.70"
+    },
+    {
+      "level": "town",
+      "town": "路竹乡",
+      "sourcePage": 3,
+      "printedPage": 5,
+      "label": "路竹鄉",
+      "fields": {
+        "issued_not_cast": 0,
+        "issued_ballots": 28126,
+        "unused_ballots": 6061
+      },
+      "printedIssuedRate": "82.27",
+      "castRateControl": "82.27"
+    },
+    {
+      "level": "town",
+      "town": "湖內乡",
+      "sourcePage": 4,
+      "printedPage": 6,
+      "label": "湖內鄉",
+      "fields": {
+        "issued_not_cast": 0,
+        "issued_ballots": 14432,
+        "unused_ballots": 3278
+      },
+      "printedIssuedRate": "81.49",
+      "castRateControl": "81.49"
+    },
+    {
+      "level": "town",
+      "town": "茄萣乡",
+      "sourcePage": 4,
+      "printedPage": 6,
+      "label": "茄萣鄉",
+      "fields": {
+        "issued_not_cast": 2,
+        "issued_ballots": 17915,
+        "unused_ballots": 4233
+      },
+      "printedIssuedRate": "80.89",
+      "castRateControl": "80.88"
+    },
+    {
+      "level": "town",
+      "town": "彌陀乡",
+      "sourcePage": 4,
+      "printedPage": 6,
+      "label": "彌陀鄉",
+      "fields": {
+        "issued_not_cast": 2,
+        "issued_ballots": 12081,
+        "unused_ballots": 2279
+      },
+      "printedIssuedRate": "84.13",
+      "castRateControl": "84.12"
+    },
+    {
+      "level": "town",
+      "town": "永安乡",
+      "sourcePage": 4,
+      "printedPage": 6,
+      "label": "永安鄉",
+      "fields": {
+        "issued_not_cast": 0,
+        "issued_ballots": 6885,
+        "unused_ballots": 1608
+      },
+      "printedIssuedRate": "81.07",
+      "castRateControl": "81.07"
+    },
+    {
+      "level": "town",
+      "town": "梓官乡",
+      "sourcePage": 4,
+      "printedPage": 6,
+      "label": "梓官鄉",
+      "fields": {
+        "issued_not_cast": 0,
+        "issued_ballots": 20633,
+        "unused_ballots": 4583
+      },
+      "printedIssuedRate": "81.83",
+      "castRateControl": "81.83"
+    },
+    {
+      "level": "town",
+      "town": "旗山镇",
+      "sourcePage": 4,
+      "printedPage": 6,
+      "label": "旗山鎮",
+      "fields": {
+        "issued_not_cast": 0,
+        "issued_ballots": 26047,
+        "unused_ballots": 7021
+      },
+      "printedIssuedRate": "78.77",
+      "castRateControl": "78.77"
+    },
+    {
+      "level": "town",
+      "town": "美濃镇",
+      "sourcePage": 4,
+      "printedPage": 6,
+      "label": "美濃鎮",
+      "fields": {
+        "issued_not_cast": 0,
+        "issued_ballots": 27829,
+        "unused_ballots": 8046
+      },
+      "printedIssuedRate": "77.57",
+      "castRateControl": "77.57"
+    },
+    {
+      "level": "town",
+      "town": "六龜乡",
+      "sourcePage": 4,
+      "printedPage": 6,
+      "label": "六龜鄉",
+      "fields": {
+        "issued_not_cast": 0,
+        "issued_ballots": 9447,
+        "unused_ballots": 4078
+      },
+      "printedIssuedRate": "69.85",
+      "castRateControl": "69.85"
+    },
+    {
+      "level": "town",
+      "town": "甲仙乡",
+      "sourcePage": 4,
+      "printedPage": 6,
+      "label": "甲仙鄉",
+      "fields": {
+        "issued_not_cast": 0,
+        "issued_ballots": 4870,
+        "unused_ballots": 1597
+      },
+      "printedIssuedRate": "75.31",
+      "castRateControl": "75.31"
+    },
+    {
+      "level": "town",
+      "town": "杉林乡",
+      "sourcePage": 4,
+      "printedPage": 6,
+      "label": "杉林鄉",
+      "fields": {
+        "issued_not_cast": 0,
+        "issued_ballots": 7389,
+        "unused_ballots": 3006
+      },
+      "printedIssuedRate": "71.08",
+      "castRateControl": "71.08"
+    },
+    {
+      "level": "town",
+      "town": "內門乡",
+      "sourcePage": 4,
+      "printedPage": 6,
+      "label": "內門鄉",
+      "fields": {
+        "issued_not_cast": 0,
+        "issued_ballots": 10802,
+        "unused_ballots": 2615
+      },
+      "printedIssuedRate": "80.51",
+      "castRateControl": "80.51"
+    },
+    {
+      "level": "town",
+      "town": "茂林乡",
+      "sourcePage": 4,
+      "printedPage": 6,
+      "label": "茂林鄉",
+      "fields": {
+        "issued_not_cast": 0,
+        "issued_ballots": 834,
+        "unused_ballots": 301
+      },
+      "printedIssuedRate": "73.48",
+      "castRateControl": "73.48"
+    },
+    {
+      "level": "town",
+      "town": "桃源乡",
+      "sourcePage": 4,
+      "printedPage": 6,
+      "label": "桃源鄉",
+      "fields": {
+        "issued_not_cast": 3,
+        "issued_ballots": 1831,
+        "unused_ballots": 1066
+      },
+      "printedIssuedRate": "63.20",
+      "castRateControl": "63.10"
+    },
+    {
+      "level": "town",
+      "town": "三民乡",
+      "sourcePage": 4,
+      "printedPage": 6,
+      "label": "三民鄉",
+      "fields": {
+        "issued_not_cast": 0,
+        "issued_ballots": 1148,
+        "unused_ballots": 616
+      },
+      "printedIssuedRate": "65.08",
+      "castRateControl": "65.08"
+    }
+  ],
+  "remaining": [
+    "省议员山地县合报21／40、分乡合计22／39仍冲突，不移票。",
+    "选举独立当选公告、当届历史边界和逐所票表不由本批裁定。"
+  ]
+}
