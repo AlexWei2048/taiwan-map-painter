@@ -258,3 +258,13 @@ TaiwanVotes 四份 CSV 的共同覆盖字段逐格相符。新北第 12、13 选
 ### 2026 台东县议员原住民票：原表逐所档案（#806 部分验收）
 
 [验收清单](../assets/village-precincts/2026-council-indigenous-10014-intake.json)附[平地第7–11区](../assets/village-precincts/2026-council-plains-10014.json)和[山地第12–16区](../assets/village-precincts/2026-council-mountain-10014.json)。中选会原 XLS 与原网投开票所票录逐所一致：472 条所×票种、1,478 候选票格、1,888 项四统计，10个选区各候选人总票与四统计均对上正式总表。政大及 TaiwanVotes 暂无本批同粒度独立逐所对照；TaiwanVotes 的村里原列对照不当作逐所三源。原已公开278组不重录；美农／北源仍待正式辖区证据，无村里分票、地图或边界变更。仅提供逐所档案下载。专项：`node scripts/taitung-indigenous-station-intake.cjs`。
+
+## 1998-01-24 新竹县村里与乡镇原印票表下载
+
+[下载 JSON](../assets/village-historical-returns/1998-hsinchu-county.json) ·
+[来源、完整指纹与限制](../sources/villages/1998-hsinchu-county/evidence.json) ·
+[验收 #637](https://github.com/AlexWei2048/taiwan-map-painter/pull/637#issuecomment-7821784561)
+
+2026-12-18 复验：24 场选举，415 条村里×票种原始单元的 2,292 项候选票，另有山地议员第10区 7 条乡镇合报的 21 项候选票。村里和乡镇合报分列；每个票格都可定位到原 CSV 数据行，并可用正式候选 ID 对照。上级已公布的票数不重复入库。该文件只供下载，不接入地图或村里完整度。未加入投开票所、选举人数、无效票、实投、村里代码、当届边界或现任状态。没有把原印里名配给现在的地图。
+
+离线复算：`python3 scripts/build_1998_hsinchu_source_returns.py --check`。
