@@ -5,51 +5,24 @@
     {
       "number": 189,
       "head": "b98b0bcba0ab49fee3e0d1b8e8b548106ee0a543",
-      "acceptedCandidateHead": "118922e24fc8a19bc0989c85b4b757b4bec183d1",
-      "reviewedAtMain": "48e10aaff908aae708ac0407ecc4c5e669e784fc",
       "reviewActor": "main-chat",
-      "reviewId": "https://github.com/AlexWei2048/taiwan-map-painter/pull/189#issuecomment-7740953211",
-      "independentReview": "https://github.com/AlexWei2048/taiwan-map-painter/pull/189#issuecomment-7739790253",
+      "reviewedBy": "蛋卷（Alex授权的唯一发布执行者）",
+      "reviewId": "20261217-189-1996-nomination-scope-verified",
+      "reviewedAtMain": "ec318000260a770b83f40e97db39dbb2769dbfb3",
       "scope": "data",
-      "taskKeys": [
-        "regular:65526f0f5eb71b59297a8402:three-names"
-      ],
-      "remaining": [
-        "第1页82名仍待独立核实；后续递补与任职不由本研究裁定；保留原PR剩余范围"
-      ],
       "disposition": "verified",
-      "closureApproved": false,
-      "release": {
-        "releasePR": 979,
-        "releaseHead": "86e567f93700c0fe819a81b0b903cf227035dcbe",
-        "mergeSha": "a1045b2e2fdfc67e080d4f26afc8848acc300b04",
-        "regressionRun": 49578301514,
-        "visualRun": 49578301621,
-        "pagesRun": 49581073352,
-        "verifyLiveRun": 49581077932
-      },
-      "fields": [
-        {
-          "file": "sources/history-expansion/national-assembly-1996-list-roster-staging.json",
-          "pointer": "/groups/4/candidates/16/name",
-          "value": "楊鑑珉"
-        },
-        {
-          "file": "sources/history-expansion/national-assembly-1996-list-roster-staging.json",
-          "pointer": "/groups/3/candidates/2/name",
-          "value": "高成炎"
-        },
-        {
-          "file": "sources/history-expansion/national-assembly-1996-list-roster-staging.json",
-          "pointer": "/groups/2/candidates/13/name",
-          "value": "黃鴻鈞"
-        }
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "legacy-delivery:1996-03-23:assembly-nomination-list-page2-national",
+        "legacy-delivery:1996-03-23:assembly-nomination-list-page2-overseas"
       ],
+      "remaining": [],
       "dependencies": [
         {
           "kind": "rule",
           "path": "AGENTS.md",
-          "blob": "d58d7cefcee058a0dcefc11e175e2a85a6ca00de"
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
         },
         {
           "kind": "rule",
@@ -64,62 +37,22 @@
         {
           "kind": "rule",
           "path": "docs/collaboration-v2.md",
-          "blob": "8f4a0e415a2937ece5be2288ecada1e218966367"
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
         },
         {
           "kind": "rule",
           "path": "docs/release-process.md",
-          "blob": "2ee118c996fcfb28e7f2395aedb907fbe11413e8"
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
         },
         {
           "kind": "rule",
           "path": "docs/village-elections.md",
-          "blob": "647434bc5c39e312330fd4333d16e4f4c76922e4"
+          "blob": "ceec84856d07070ea3279f101fcbcd49840c5e5c"
         },
         {
           "kind": "rule",
           "path": "scripts/pr_review_cache.py",
           "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/1996-assembly-list-bulletin-p2/name-intake.json",
-          "blob": "a13b60089a8e2f657dc1f9473a08123599d78f68"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/1996-assembly-list-bulletin-p2/name-source-control.json",
-          "blob": "32a45e84a5d9dd840dcbc84c9389dd006b3aa140"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/1996-assembly-list-bulletin-p2/candidate-comparison.csv",
-          "blob": "efde1f4d551da0b267ea762376101f5aa6f59c0c"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/1996-assembly-list-bulletin-p2/source.json",
-          "blob": "bfdb73cf737e2de6ce6b86bc4b229bce96fdc1ab"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/1996-assembly-list-bulletin-p2/national-green3.png",
-          "blob": "6f4e7fb29d8147c5e53022925f746ea9e737f324"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/1996-assembly-list-bulletin-p2/national-np14-native.png",
-          "blob": "87c25ee367780fc4be322aa960b2a68375c8fc8c"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/1996-assembly-list-bulletin-p2/overseas-kmt17.png",
-          "blob": "f81610e2957f56c511d01778cacfc616b4503984"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/1996-assembly-list-bulletin-p2/verify-name-runtime.cjs",
-          "blob": "af93cbe23b7e680480b4aad20aa51421cbec26f4"
         },
         {
           "kind": "production",
@@ -133,20 +66,125 @@
         },
         {
           "kind": "audit",
+          "path": "reports/research-handoffs/20261217-1996-assembly-190-archive-verification.json",
+          "blob": "f3eaf866e9e8d069f903901563bb75d051aa7bec"
+        },
+        {
+          "kind": "audit",
           "path": "reports/pr-backlog/20261215-assembly-wufong-unified-intake.json",
           "blob": "7ffdba763be28e0f09b8ed8b085fe83b1b5f3bfa"
         },
         {
           "kind": "audit",
-          "path": "reports/pr-backlog/20261216-post982-review-scope-audit.json",
-          "blob": "78cc29a815d164e68627764ca8703b6e50413242"
+          "path": "reports/research-handoffs/1996-assembly-list-bulletin-p2.md",
+          "blob": "1bba6b5ec29d28ec4fd8148175e358c7585c15e1"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-list-bulletin-p2/candidate-comparison.csv",
+          "blob": "efde1f4d551da0b267ea762376101f5aa6f59c0c"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-list-bulletin-p2/compare.py",
+          "blob": "75e82f59bb7e3a1ea12fe219abdbb1a056038473"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-list-bulletin-p2/name-intake.json",
+          "blob": "a13b60089a8e2f657dc1f9473a08123599d78f68"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-list-bulletin-p2/name-remaining.json",
+          "blob": "a66664c66a707ba00c6b7c965eb84dca3608ccdf"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-list-bulletin-p2/name-source-control.json",
+          "blob": "32a45e84a5d9dd840dcbc84c9389dd006b3aa140"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-list-bulletin-p2/national-green3.png",
+          "blob": "6f4e7fb29d8147c5e53022925f746ea9e737f324"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-list-bulletin-p2/national-np14-native.png",
+          "blob": "87c25ee367780fc4be322aa960b2a68375c8fc8c"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-list-bulletin-p2/national-np14.png",
+          "blob": "ae6b6bd60f8e39941abe1a4680cda07a7187e60c"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-list-bulletin-p2/overseas-kmt17.png",
+          "blob": "f81610e2957f56c511d01778cacfc616b4503984"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-list-bulletin-p2/research-package.json",
+          "blob": "986477527bb09311386c871c18d61a9ecdaf32d1"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-list-bulletin-p2/source.json",
+          "blob": "bfdb73cf737e2de6ce6b86bc4b229bce96fdc1ab"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-list-bulletin-p2/transcription.txt",
+          "blob": "42b2c39b9f564208e7b55700f0c714e83d81f5cb"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-list-bulletin-p2/verify-name-intake.py",
+          "blob": "1c3b756452dea3dd94d02d6ae09bbdae79d0b818"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-list-bulletin-p2/verify-name-runtime.cjs",
+          "blob": "af93cbe23b7e680480b4aad20aa51421cbec26f4"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-list-bulletin-p1/source.json",
+          "blob": "032d0b6d48b48d23b24a9fd4ba4805f95ae568f3"
         }
       ],
-      "revalidation": {
-        "atMain": "48e10aaff908aae708ac0407ecc4c5e669e784fc",
-        "reason": "Only unrelated village release description appended; fixed PR heads unchanged and remaining dependencies unmodified, including expected newly published cache script blob.",
-        "previousReviewedAtMain": "a1045b2e2fdfc67e080d4f26afc8848acc300b04"
-      }
+      "release": {
+        "releasePR": 1008,
+        "releaseHead": "1ef1c580f42e324e2f30c75b2eac7faba786a0eb",
+        "mergeSha": "ec318000260a770b83f40e97db39dbb2769dbfb3",
+        "regressionRun": 50034859089,
+        "visualRun": 50034859097,
+        "pagesRun": 50036529914,
+        "verifyLiveRun": 50036531126
+      },
+      "initialRelease": {
+        "releasePR": 979,
+        "releaseHead": "86e567f93700c0fe819a81b0b903cf227035dcbe",
+        "mergeSha": "a1045b2e2fdfc67e080d4f26afc8848acc300b04",
+        "regressionRun": 49578301514,
+        "visualRun": 49578301621,
+        "pagesRun": 49581073352,
+        "verifyLiveRun": 49581077932
+      },
+      "review": {
+        "verifiedNominations": 77,
+        "alreadyInProduction": 77,
+        "originalChangedFilesExact": 15,
+        "newFormalNominationData": 0,
+        "basis": "https://github.com/AlexWei2048/taiwan-map-painter/issues/901#issuecomment-7802837800",
+        "archiveReplay": null,
+        "verifiedReleaseReport": "https://github.com/AlexWei2048/taiwan-map-painter/issues/901#issuecomment-7803700257"
+      },
+      "exclusions": [
+        "第2页自身交付77人已采纳；第1页82人属 #190 独立取证，待其全部五档正式归档后解除本PR旧范围保留。不裁定首次当选、递补或个人票数。"
+      ]
     },
     {
       "number": 337,
@@ -3839,6 +3877,121 @@
       },
       "exclusions": [
         "謝艷德初始当选值保持。未找到递补公告，不推定补位或将40名宣誓者替代41名初始当选者；其推荐政党和现任未知独立保留。"
+      ]
+    },
+    {
+      "number": 190,
+      "head": "13c01821f64b147e2101f4830b2facc1438aacc9",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一发布执行者）",
+      "reviewId": "20261217-190-1996-nomination-scope-verified",
+      "reviewedAtMain": "ec318000260a770b83f40e97db39dbb2769dbfb3",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "legacy-delivery:1996-03-23:assembly-nomination-list-page1-kmt-ranks-1-68",
+        "legacy-delivery:1996-03-23:assembly-nomination-list-page1-dpp-ranks-1-14"
+      ],
+      "remaining": [],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "ceec84856d07070ea3279f101fcbcd49840c5e5c"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/national-assembly-1996-list-roster-staging.json",
+          "blob": "5ac6f9644fd0737f9a8ab4d2bf11b02a83754b82"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-assembly-1996.js",
+          "blob": "5752f08dbeb32746f695c0157877828b98fffb94"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261217-1996-assembly-190-archive-verification.json",
+          "blob": "f3eaf866e9e8d069f903901563bb75d051aa7bec"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/1996-assembly-list-bulletin-p1.md",
+          "blob": "1d5c3b635c685ac83b2c20a54f3540c60330fa2f"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-list-bulletin-p1/candidate-comparison.csv",
+          "blob": "8223959a6d067eb73c32e5fc2670a956a11a09b9"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-list-bulletin-p1/compare.py",
+          "blob": "06361013e7d36fbc9cc830ec45bd5f83d31498c3"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-list-bulletin-p1/source.json",
+          "blob": "032d0b6d48b48d23b24a9fd4ba4805f95ae568f3"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-list-bulletin-p1/transcription.txt",
+          "blob": "80aec0aff1bc77c552fc7b3159d9ea95a25b9455"
+        }
+      ],
+      "release": {
+        "releasePR": 1008,
+        "releaseHead": "1ef1c580f42e324e2f30c75b2eac7faba786a0eb",
+        "mergeSha": "ec318000260a770b83f40e97db39dbb2769dbfb3",
+        "regressionRun": 50034859089,
+        "visualRun": 50034859097,
+        "pagesRun": 50036529914,
+        "verifyLiveRun": 50036531126
+      },
+      "review": {
+        "verifiedNominations": 82,
+        "alreadyInProduction": 82,
+        "originalChangedFilesExact": 5,
+        "newFormalNominationData": 0,
+        "basis": "https://github.com/AlexWei2048/taiwan-map-painter/issues/901#issuecomment-7802837800",
+        "archiveReplay": "https://github.com/AlexWei2048/taiwan-map-painter/pull/190#issuecomment-7802919518",
+        "verifiedReleaseReport": "https://github.com/AlexWei2048/taiwan-map-painter/issues/901#issuecomment-7803700257"
+      },
+      "exclusions": [
+        "不分区登记名单身份与性别，非初次当选、递补、现任或个人票数依据；刘裕献／刘裕猷按照原口径保留，不从政党名单推算。"
       ]
     }
   ],
