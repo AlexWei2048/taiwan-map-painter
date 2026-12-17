@@ -1,15 +1,10 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "20261217-tainan-828-scoped-closure",
-  "release": "release/20261217-tainan-828-scoped-closure",
-  "base": "ea835139ec74680772609291e88a9c19685d161b",
-  "acceptedCandidates": [
-    {
-      "commit": "25b7ae503cfc557424194bf046707fe936aa8cfe",
-      "scope": "#828 原印统计范围结案及9项补充证据归档；不直接新增正式票数或地图。"
-    }
-  ],
+  "reviewRevision": "20261218-freeze-diagnostic",
+  "release": "release/20261218-freeze-diagnostic",
+  "base": "ec590c65ca8f35c2676dc8aa1642c9b94be1206a",
+  "acceptedCandidates": [],
   "remaining": [
-    "#832北斗仍缺最终辖区原件；其他独立历史边界和映射缺口不关闭。"
+    "仅发布 GitHub 冻结失败诊断，既有规则和权限不变。#828 实际锁定和受控结案另验。"
   ]
 }
