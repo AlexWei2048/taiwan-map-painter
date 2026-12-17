@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
-  "revision": "631e4018b5abd5db0ee0ac16ba85f41a5eee8c96",
+  "revision": "f6e70b81d73f94a1a556c4204c89945daea6e466",
   "sourceVerification": {
     "version": "2026-12-11",
     "method": "evidence_based",
     "config": "config/election-data-requirements.json#sourceVerification"
   },
   "counts": {
-    "conflict": 53,
-    "unverified": 836,
+    "conflict": 51,
+    "unverified": 837,
     "missing": 953,
     "partial": 238,
     "not_applicable": 6
   },
   "conflictBreakdown": {
     "core": 35,
-    "ancillary": 18
+    "ancillary": 16
   },
   "fieldCounts": {
     "votes": 2,
@@ -27,7 +27,7 @@
     "town_returns": 75,
     "turnout": 49,
     "party": 177,
-    "source_conflict": 42,
+    "source_conflict": 41,
     "town_turnout": 8,
     "source_verification": 146,
     "reserved_seats_original_notice": 45,
@@ -31820,26 +31820,11 @@
       "",
       "incumbent_at_election",
       "",
-      "conflict",
+      "unverified",
       "incumbent_at_election",
       "sources/history-expansion/national-assembly-1996-regional-raw-reconciled.json",
-      "区域候选人现任（含逐人证据裁定）：1 / 29；专项统计及来源核查，不等同缺失候选人数。",
-      "ancillary"
-    ],
-    [
-      1996,
-      "national-assembly",
-      "",
-      "county",
-      "原高雄市",
-      "",
-      "source_conflict",
-      "",
-      "conflict",
-      "source_conflict",
-      "sources/history-expansion/national-assembly-1996-regional-raw-reconciled.json",
-      "1996年区域档案逐级对账通过，仍待政大原表独立复核和历史边界核查。；1996年区域代表已纳入历史地图工作台；少数民族及旧制名单不开放地图，原始边界仍待核查。；政大当选人资历汇总：席次及男女总数相符；现任数镜像 1、政大 4。两来源冲突，本县候选人现任标待核，不反推个人。；政大逐乡票与中选会资料镜像按选区、乡镇编码及候选号次对账：2区、11个报告地区、160个已刊票格一致。不重复增加现有得票；不代表法定范围、投票统计或历史边界已核。；本批逐人证据确认 1 名当届现任，原镜像否值留档。其他候选人仍按原冲突处理，不由汇总差额反推。；姓名、号次、性别与原始名录相符；原印推荐空白和非政党文字保留，不认证当届现任、全量来源或历史边界。；1996原高雄市两区8、7席，全市15席共用1名妇女保障名额；29候选票及15当选标记一致，个人现任冲突仍保留。；当届县市组 15 席，法定妇保 1 名。已对账席次＋法条计算；各分区共享，不预分给任何一个选区。",
-      "ancillary"
+      "区域候选人现任（含逐人证据裁定）：4 / 29；专项统计及来源核查，不等同缺失候选人数。",
+      ""
     ],
     [
       1996,
