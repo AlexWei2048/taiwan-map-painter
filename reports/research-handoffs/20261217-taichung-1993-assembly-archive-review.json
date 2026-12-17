@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "baselineMain": "72a0ceeb599ab463f55f0421cda9798b504832d8",
+  "scope": {
+    "date": "1993-10-02",
+    "county": "臺中縣",
+    "district": "第三選舉區",
+    "office": "national-assembly",
+    "nature": "by-election",
+    "disposition": "research_archive_only"
+  },
+  "sourceHeads": {
+    "171": "af2627b2b5d8f8cfdc007193687d729276aaf805",
+    "463": "8f5999b5b305eac0e0f86c03a9c6fbc6856692ae"
+  },
+  "published": {
+    "priorAdoptionPr": 486,
+    "scopeExtensionPr": 563,
+    "path": "sources/history-expansion/national-assembly-by-elections-staging.json",
+    "liveSha256": "c75e5ee03fac01e6c98684ecef56eb58b5edf21fa211094bcf67c86fe45c5f52",
+    "runtime": "history-coverage.js / assemblyByElectionCoverage",
+    "state": "archiveOnly; two verified initial winners; roster incomplete; voting statistics unknown"
+  },
+  "sources": [
+    {
+      "type": "official_initial_winner_notice",
+      "url": "https://www.judicial.gov.tw/tw/communique/dl-48175-ae175dd061a741ff82e7492d591de5f0.html",
+      "sha256": "b5092cb603edbbbf1134a59c993c24b6cd8ac9f13e2a14b5d917e1e2e610662d",
+      "pdf_page": 1,
+      "printed_page": 37
+    },
+    {
+      "type": "official_registration_amendment",
+      "url": "https://www.judicial.gov.tw/tw/communique/dl-48204-e8df484a5cdc472dbf4bc1bc0b0facd9.html",
+      "sha256": "fafb0fa0c1e36804cfafcbffac90131a5f0bbecc47dae47e61ab5e0f54e1df24",
+      "pdf_page": 1,
+      "printed_page": 23
+    },
+    {
+      "type": "official_event_chronology",
+      "url": "https://web.cec.gov.tw/api/file/e1ab8c94-5361-44bf-b117-38ad84ba29d1.pdf#page=6",
+      "sha256": "fcc68b05c414ec379e6b49debeefe487faa97fab38541d10f81a5d495a47671e",
+      "pdf_page": 6
+    },
+    {
+      "type": "same_term_regular_electoral_scope",
+      "url": "https://www.judicial.gov.tw/tw/communique/dl-48719-871d4c5b10fc43f99d9a07a73990e330.html#page=2",
+      "sha256": "d8590f3ea862eff2b47c1384988a64bb3be1d6d8bf337c1845236a2b155e7c94",
+      "pdf_page": 2,
+      "printed_page": 22
+    }
+  ],
+  "archivedFiles": [
+    {
+      "pr": 171,
+      "path": "reports/research-handoffs/1993-assembly-taichung-d3-by-election.md",
+      "blob": "d19d09fb58d33eb8c0a80ac3d5544650fe6b654f"
+    },
+    {
+      "pr": 171,
+      "path": "sources/history-expansion/research/1993-assembly-taichung-d3-by-election/ORIGINAL-REPLAY-HANDOFF.md",
+      "blob": "3f7d77903ccfae0874203a9b6d6e9674f4427422"
+    },
+    {
+      "pr": 171,
+      "path": "sources/history-expansion/research/1993-assembly-taichung-d3-by-election/evidence.json",
+      "blob": "84001052a885862ca9462e22202a69924e9c5f05"
+    },
+    {
+      "pr": 171,
+      "path": "sources/history-expansion/research/1993-assembly-taichung-d3-by-election/official-winners.csv",
+      "blob": "803ae8e0eb988e3d8c8f4784453949d5ec47488c"
+    },
+    {
+      "pr": 171,
+      "path": "sources/history-expansion/research/1993-assembly-taichung-d3-by-election/taichung-1993-archive-replay.json",
+      "blob": "2269c42556de71f17fff10d64ddc7f4ecb8cc593"
+    },
+    {
+      "pr": 463,
+      "path": "reports/research-handoffs/20261208-taichung1993-na-d3-winners.md",
+      "blob": "6a61c4fc23856105619742733fb9c40d7d1d174d"
+    },
+    {
+      "pr": 463,
+      "path": "sources/history-expansion/research/1993-taichung-na-d3-official-winners/verify.py",
+      "blob": "9a5e991b5e197e09c3ea324f19b2a4b772b56fe7"
+    }
+  ],
+  "alreadyMain": [
+    {
+      "pr": 463,
+      "path": "sources/history-expansion/research/1993-taichung-na-d3-official-winners/evidence.json",
+      "blob": "3b27e2a57e05861c2861e7f272c7387ca0d7f60e"
+    }
+  ],
+  "checkedFields": [
+    {
+      "candidate_name": "蘇秀姃",
+      "gender": "女",
+      "party_name": "中國國民黨",
+      "votes": 36278,
+      "votes_as_printed": "三六、二七八",
+      "elected_official": true,
+      "ballot_number": null,
+      "incumbent_at_election": null
+    },
+    {
+      "candidate_name": "周家齊",
+      "gender": "男",
+      "party_name": "民主進步黨",
+      "votes": 34566,
+      "votes_as_printed": "三四、五六六",
+      "elected_official": true,
+      "ballot_number": null,
+      "incumbent_at_election": null
+    }
+  ],
+  "scopeNote": "六乡镇为同届定期文字范围与补选登记选区串证，不是补选投开票所配置或历史几何；第182次会议第五案完整原件仍未取得。",
+  "nextLead": "中选会第182次会议（1993-10-07）第八辑页85–89；当日原始逐人及全区票表。",
+  "netNewCandidateVotes": 0,
+  "netNewStatistics": 0,
+  "autoClosureApproved": false
+}
