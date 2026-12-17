@@ -4,6 +4,7 @@ const root=path.resolve(__dirname,'..'),read=p=>JSON.parse(fs.readFileSync(path.
 const {attachPrecincts}=require('./village-precinct-audit.cjs');
 const hsinchuCityStationAudit=require('./hsinchu-city-indigenous-station-intake.cjs');
 hsinchuCityStationAudit.audit();
+require('./taitung-indigenous-station-intake.cjs').audit();
 const intake=read('reports/village-precinct-intake.json');
 const V=require('./village-evaluation.cjs'),recorded=[];
 const reviews=read('sources/villages/accepted-scope-reviews.json').scopes;
