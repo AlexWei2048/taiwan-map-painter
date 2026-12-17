@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "reviewedMain": "ebb0939231d703e0ddd485d49d36d77cfe847c04",
+  "sourceHead": "f3ef685abb3c72871ddab92e37b7813d2dd9f5a5",
+  "pr": 829,
+  "scope": "2026-11-28 高雄市第12至15選舉區原印統計單元；不承認未驗證法定村里邊界、不作分票或重複入庫。",
+  "counts": {
+    "published": 589,
+    "alreadyAdoptedStatistics": 2356,
+    "fixedEvidenceGitBlobs": 15,
+    "priorExcludedKeys": 221,
+    "verifiedStationZeroNotWholeVillageZero": 217,
+    "heldZeroStationBallots": 281,
+    "positiveDestinationStationBallots": 99,
+    "positiveDestinationValidVotesOnlyAtFullStationGrain": 396,
+    "decoupledGlyphResearchKeys": 4,
+    "formalDataIncrement": 0
+  },
+  "inputs": {
+    "notice": "https://web.cec.gov.tw/api/file/9776d8f1-ae6c-4d73-9241-fae7abc9cb28.pdf",
+    "fixed": "https://web.cec.gov.tw/api/file/d94fe10e-91a2-4fce-8fbb-dd6cee3687a4.pdf",
+    "ods": "https://web.cec.gov.tw/api/file/f32a6a13-5c30-4943-84b6-e88a99ea9047.ods",
+    "cecplains": "https://info.cec.gov.tw/vote2026/static/json/tbox/64000/0364000.json",
+    "cecmountain": "https://info.cec.gov.tw/vote2026/static/json/tbox/64000/0264000.json",
+    "stationsplains": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/ebb0939231d703e0ddd485d49d36d77cfe847c04/assets/village-precincts/2026-council-plains.json",
+    "stationsmountain": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/ebb0939231d703e0ddd485d49d36d77cfe847c04/assets/village-precincts/2026-council-mountain.json",
+    "candidate-original-reporting-units-v2.json.gz": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/ebb0939231d703e0ddd485d49d36d77cfe847c04/sources/history-expansion/research/2026-kaohsiung-indigenous-official-report-unit-statistics/candidate-original-reporting-units-v2.json.gz",
+    "excluded-recheck.json.gz": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/ebb0939231d703e0ddd485d49d36d77cfe847c04/sources/history-expansion/research/2026-kaohsiung-indigenous-official-report-unit-statistics/excluded-recheck.json.gz",
+    "plains": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/ebb0939231d703e0ddd485d49d36d77cfe847c04/assets/village-precincts/2026-council-reporting-64000-plains.json",
+    "mountain": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/ebb0939231d703e0ddd485d49d36d77cfe847c04/assets/village-precincts/2026-council-reporting-64000-mountain.json",
+    "mountain-expanded": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/ebb0939231d703e0ddd485d49d36d77cfe847c04/assets/village-precincts/2026-council-reporting-64000-mountain-expanded.json"
+  },
+  "hashes": {
+    "stationsplains.json": "6c06de84723b2dfdbe0f5cf96d6bb34008d7877783da71102759ce5091961617",
+    "stationsmountain.json": "5ab47a149f6decce821b3f51e5b78c321ade79006cb49add9f72550bb80143a7",
+    "candidate-original-reporting-units-v2.json.gz": "7ca7dc65788b22ff2592dfcabd32e2e55e061ad35cfc3efc64caacf6493a5ac8",
+    "excluded-recheck.json.gz": "d11ec1701b77edcd3c79e1ebfd580cda6f7a32d116106f86cce309a1ae8a9a57",
+    "scope-and-reporting-differences.json.gz": "0c4740b5aa2a0b65654ea6e9f8f93fcee2b41e1567b2a1cf1064b9abb9b33bc9",
+    "notice.pdf": "5c4a06e01fc79db978716ac2a1c6c000700b0db3b0f0ffc3b27ca99fcd23d4a8",
+    "fixed.pdf": "1593da8a75139f9a88ec72a28c565685922174682504277252f579363972b252",
+    "cecmountain.json": "9491dd0ee9422109aaf7856ba6c7725675357cf0f1aef665999b3c0b39bcc000",
+    "cecplains.json": "3cbec86ba6ed0bab22ecc0edc2ddc2e75ab743c569a40efe0d13ebe095cd862e",
+    "result.json.gz": "6cb09912ee4f0bbb5146f766908da9bb85c840439116a4a0a6247867339d24c3",
+    "plains.json": "e89527da4f42fcf03be79564b5f01e6ff0db23ae5341b5b51ddb9c169e21216d",
+    "mountain.json": "c52743ba8073eab42765da2169cb1505374962e45357abaf2ffff8fc0b157474",
+    "mountain-expanded.json": "e234f871d2bf97ed6aca6aa0be658fe747025d4337b7da89c9663f1ea0fc7079"
+  },
+  "decision": "217 個單里印刷標籤的原所零，當屆中選會按原住民票種明列轉入正選民所；396 是完整目的站有效票合計，不能拆給這217個里。當屆高雄市選委會11/13更正PDF物理p2，正式把六龜寶來里平地改至0025，與平地查詢名錄吻合。其餘4鍵是左營0635兩個原印與各自舊異文：第12區平地保留4選民、3實投／有效；第13區山地只保留四項零，擴展原印統計已在庫。其原始異文繼續由 #871 追蹤；不把兩票種混用。",
+  "replay": {
+    "code": "reports/research-handoffs/20261217-kaohsiung-829-printed-scope-closure-replay.py",
+    "output": "reports/research-handoffs/20261217-kaohsiung-829-printed-scope-closure-excluded-217.json.gz",
+    "instructions": "将 inputs 保存为相应的文件名（notice.pdf/fixed.pdf 可依定位另查；其余无后缀键添加 .json）。同一目录运行 Python 3 脚本；输出 classify-result.json，以 gzip -n 生成同指纹。"
+  },
+  "verifiedOnlinePaths": [
+    "assets/village-precincts/2026-council-reporting-64000-plains.json",
+    "assets/village-precincts/2026-council-reporting-64000-mountain.json",
+    "assets/village-precincts/2026-council-plains.json",
+    "assets/village-precincts/2026-council-mountain.json"
+  ],
+  "sourceStatus": "當屆縣表3-2（既有原件復放、物理行列）、同票種中選會查詢名錄獨立再取，另有高雄選委會簽章相互印證例；不宣稱有三個獨立統計來源。",
+  "remainingOutsideDelivery": "村里法定邊界、可分配票別、里級逐人得票等既有任務繼續追蹤，不擅自關。"
+}
