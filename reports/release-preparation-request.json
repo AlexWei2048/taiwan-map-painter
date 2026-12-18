@@ -1,10 +1,15 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "20261218-807-yilan-original-reporting",
-  "release": "release/20261218-807-yilan-reporting",
-  "base": "2f80c817cf89f79bbe0799aa80989cb80bc7b1e8",
+  "reviewRevision": "20261218-833-873-fixed-evidence-archive",
+  "release": "release/20261218-833-873-evidence-archive",
+  "base": "8b307794914b23f8a48bce9a1f46529c3c8202ca",
   "acceptedCandidates": [
-    {"commit": "62bf98697ef5c42bc267725af86bc4ff2603eefa", "scope": "#807 宜兰原印完整统计单元149组，596项；候选票只作已有逐所控制，保留8个多村里合报，既有261组原样。"}
+    {
+      "commit": "d63a2a5d6984349e92685795c99b7d8ff1a27b7a",
+      "scope": "#833/#873 仅归档52份研究材料、3份交接，正式数据零增量；历史档案中的旧候选计数不代表本次新增。"
+    }
   ],
-  "remaining": ["45组旧候选仅有部分原印站号或与既有正式范围重叠，不入库；不直接关闭#807。已发布的候选票、法定村里边界和投开票所映射不修改。"]
+  "remaining": [
+    "#833 西湖原印范围冲突、当届边界及票种映射仍待核；#873 32个算术组合不作为原印合报，其他冲突继续隔离。两研究PR不申请结案。"
+  ]
 }

@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "status": "confirmed_reported_group_scope_no_village_allocation",
+  "electionDate": "2026-11-28",
+  "countyCode": "10013",
+  "town": "林邊鄉",
+  "ballot": "mountain",
+  "district": 13,
+  "publishedBase": "6aa3721b1a45e7d45d158209da61dbaecfba098b",
+  "previousResearchHead": "abb002192a9c91c40a2490cd3b16ea21fe463cb7",
+  "taskId": "village:2026-council-mountain:10013",
+  "fieldOrder": [
+    "registered_voters",
+    "ballots_cast",
+    "valid_votes",
+    "invalid_votes"
+  ],
+  "sources": {
+    "notice.pdf": {
+      "url": "https://web.cec.gov.tw/api/file/ca55e649-b85e-49ad-a5a8-5fa470ced522.pdf#page=48",
+      "sha256": "6dea64b8d18cc33054a44255a1f476a16e36122b15e36f6aa4039f659d1ace8b",
+      "locator": "公告65120附件，物理48页，0604–0606含票种栏。"
+    },
+    "notice-odt": {
+      "url": "https://web.cec.gov.tw/api/file/a1307141-1ce8-479b-b658-294dabf85f8c.odt",
+      "sha256": "0c7d879b9a875647ca8adc69d5cef1fd0deef9d246f4d96fbf34bd81d2f515e0",
+      "locator": "公告65120同件ODT，第一表XML零基row 624–626，0605与注记位于同一行。"
+    },
+    "returns.pdf": {
+      "url": "https://web.cec.gov.tw/api/file/ac887837-c99c-4d84-be9d-7abcb362bc3b.pdf#page=146",
+      "sha256": "f63cd0c990950890141fd4f6ee542fed028212b9e841bc6975934ea91cb1becc",
+      "locator": "屏东县选委会县表3-2，第13选区，物理146–147页（印118–119），林边乡合计及全17所；另用物理115页第8区平地票说明0604不同口径。"
+    },
+    "town-electors": {
+      "url": "https://web.cec.gov.tw/api/file/66714ac2-5e9c-4209-82bb-9baef274dc00.pdf",
+      "sha256": "70e951ff6d7dd1fd8cadd97ae8f8912efae0c85ac847d107b3224dd609ae8f0b",
+      "locator": "县选委会66094按乡镇市区选举人公告，唯一页，林邊鄉县议员山地栏小计64，不是平地51。"
+    },
+    "query": {
+      "url": "https://info.cec.gov.tw/vote2026/static/json/tbox/10013/0210013.json",
+      "sha256": "cc0b37c501131c8e7908d49e87ccf865569d8ecc58952feaad6bb1b8a6c3a6c5",
+      "locator": "山地公开查询仍把崎峯村（007）列在0604且不列0605，保留原异值。"
+    }
+  },
+  "queryWarning": "https://info.cec.gov.tw/vote2026/voteSearch/?mode=cand&prvCityCode=63000&typeCode=C1",
+  "production": {
+    "2026-council-mountain.json": "5ab47a149f6decce821b3f51e5b78c321ade79006cb49add9f72550bb80143a7",
+    "2026-council-intake.json": "062c4473059eb8c80631419feb8138b0c29c0e63cef01e8ac070e5d8a907069c"
+  },
+  "controls": {
+    "town": {
+      "stationRange": [
+        "0593",
+        "0609"
+      ],
+      "stationCount": 17,
+      "statistics": [
+        64,
+        47,
+        38,
+        9
+      ],
+      "candidateVotesByNumber": [
+        6,
+        32
+      ]
+    },
+    "reportedGroup": {
+      "stations": [
+        "0605",
+        "0606"
+      ],
+      "labels": [
+        "崎峯村",
+        "水利村"
+      ],
+      "registeredVoters": 28,
+      "ballotsCast": 22,
+      "validVotes": 20,
+      "invalidVotes": 2,
+      "candidateVotesByNumber": [
+        1,
+        19
+      ]
+    },
+    "station0604": {
+      "plainCandidateVotes": [
+        2
+      ],
+      "plainStatistics": [
+        3,
+        2,
+        2,
+        0
+      ],
+      "mountainCandidateVotes": [
+        0,
+        0
+      ],
+      "mountainStatistics": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "zeroIsPrinted": true
+    }
+  },
+  "judgment": "采县选委会按票种设所原公告及实际第13区逐所开票PDF解释已发布的原统计范围：0604的崎峯只保留平地选民，公告山投改到0605与水利1–7邻合报；0604仍在山地空白模板有一行，但原表各字段明确为零。0606水利8–14邻另报。其两所归组的20有效票可以按原合报范围说明；不把公开查询的旧站号当成实际收录，也不声称已取个人通知单。",
+  "limits": [
+    "不分0605的15票，不将0606的5票和合报合计作为额外独立生产记录。",
+    "只支持公开原表报告口径；未认证村里精确历史边界，不写unitId、地图或选民个别路由。",
+    "PDF/ODT同公告，选举结果、设所公告及查询均同一政府体系，不宣称三源独立一致。",
+    "不改变既有102组统计口径，不升级未发布34组，也不单凭本件关闭整PR。"
+  ]
+}
