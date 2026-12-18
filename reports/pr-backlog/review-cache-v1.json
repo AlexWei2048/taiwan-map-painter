@@ -9107,6 +9107,140 @@
         },
         "netNew": 0
       }
+    },
+    {
+      "number": 637,
+      "head": "f43df40beaf0b2603ac7e781c4a3acd14f1998e9",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex 授权的唯一正式发布执行者）",
+      "reviewId": "20261219-637-hsinchu-incumbency-scope-verified",
+      "reviewedAtMain": "1fbbff961b503e70cb84901bff52cec7eb52411d",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "regular:4e3078c22863a398bb739685"
+      ],
+      "remaining": [],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "0f6eed30a1c8fa68f9da6d9c4cde258162e55e67"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/20261211-1998-hsinchu-council-incumbency/evidence.json",
+          "blob": "ed693374d7a2cc3c3ce9d7ed36574f92dde1bafa"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/20261211-1998-hsinchu-council-incumbency/verify.py",
+          "blob": "6b66a382d18dc54b31e4c70a30dd57685b2ae092"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-1998.json",
+          "blob": "c48d770280f510f24869cc3ca72f2f878215abdc"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-council-supplement.json",
+          "blob": "2439fe951552750a1f8863257eb906e431c8e630"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-local.js",
+          "blob": "cf5410c2f305f008130acef2124fad756662b110"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "ed404a15d32bf1797f263096383480339310ca4f"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-query-cache.js",
+          "blob": "80c55c10c5d16823ceaca25f9c8a6280d8e5e912"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261211-1998-hsinchu-council-incumbency.md",
+          "blob": "49c69ee80308ad8b164580d8bbf92837b3e66462"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261218-637-yu-incumbency.json",
+          "blob": "5d79d4ce1001f391dd62591441b9a487fb2f7641"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261219-pr637-scoped-closure.json",
+          "blob": "a041a5e61f15edfe7cd32494d68e8871f2dfa3e8"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261219-pr637-scoped-closure-replay.cjs",
+          "blob": "2ec599c65e1d1c052cef388cd1876bbf67ef4f42"
+        }
+      ],
+      "exclusions": [
+        "宝山乡分乡统计、区划与投开票所映射不属 #637 原交付范围。",
+        "原验证器最后一行写死 33；原件逐行 ◎ 与 11 选区正式席位均合计 34。保持原档、选票、当选及席次不变。",
+        "县志候选结果是中选会转录，不能作为独立票源；具名任期来自县志第13届名册及议会记录。"
+      ],
+      "release": {
+        "releasePR": 1040,
+        "releaseHead": "2715f40b38a2b6dcb770a95b281f5c34bfbc71af",
+        "mergeSha": "982a5f51c6a46c2aea1587c722bc31d521364968",
+        "regressionRun": 50205488517,
+        "visualRun": 50205488235,
+        "pagesRun": 50208351964,
+        "verifyLiveRun": 50208354351
+      },
+      "review": {
+        "scopeProof": "reports/pr-backlog/20261219-pr637-scoped-closure.json",
+        "observations": {
+          "districts": 11,
+          "candidates": 75,
+          "elected": 34,
+          "rawIncumbencyRetained": false,
+          "productionIncumbencyConfirmed": true,
+          "netNew": 0
+        },
+        "netNew": 0
+      }
     }
   ],
   "migrationNote": "Batch2 candidate after #982 live verification; two prior scopes refreshed, two partial indigenous station scopes added, preserve remaining tasks.; the two #982 station scopes use the exact new runtime blobs, independently reviewed as reporting-only changes and tested by stage run 49599152892. All four retain remaining work."

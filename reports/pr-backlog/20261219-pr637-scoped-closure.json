@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "researchPR": 637,
+  "researchHead": "f43df40beaf0b2603ac7e781c4a3acd14f1998e9",
+  "reviewedAtMain": "1fbbff961b503e70cb84901bff52cec7eb52411d",
+  "evidencePath": "sources/history-expansion/research/20261211-1998-hsinchu-council-incumbency/evidence.json",
+  "archives": [
+    {
+      "path": "reports/research-handoffs/20261211-1998-hsinchu-council-incumbency.md",
+      "blob": "49c69ee80308ad8b164580d8bbf92837b3e66462"
+    },
+    {
+      "path": "sources/history-expansion/research/20261211-1998-hsinchu-council-incumbency/evidence.json",
+      "blob": "ed693374d7a2cc3c3ce9d7ed36574f92dde1bafa"
+    },
+    {
+      "path": "sources/history-expansion/research/20261211-1998-hsinchu-council-incumbency/verify.py",
+      "blob": "6b66a382d18dc54b31e4c70a30dd57685b2ae092"
+    }
+  ],
+  "release": {
+    "releasePR": 1040,
+    "releaseHead": "2715f40b38a2b6dcb770a95b281f5c34bfbc71af",
+    "mergeSha": "982a5f51c6a46c2aea1587c722bc31d521364968",
+    "regressionRun": 50205488517,
+    "visualRun": 50205488235,
+    "pagesRun": 50208351964,
+    "verifyLiveRun": 50208354351
+  },
+  "earlierZhengReleasePR": 892,
+  "taskKeys": [
+    "regular:4e3078c22863a398bb739685"
+  ],
+  "publicFiles": {
+    "history-local.js": "0321937b6286f52948ad659eaf8cb1081131c6b23b52433160808bd8bf639b4d",
+    "history-loader.js": "647be2f7e40f909465fce29ae8ffc97218c58cd4c3019c7da61512f30cb9aac1",
+    "history-query-cache.js": "1b0a6991f4dc06d59136a1f323cd314dc9ff748fce92d4c6d207fa9e9ab4dbd3",
+    "assets/history-local-1998.json": "b355cc46b58fb106aeb4d40075918cf000336113e7b4acc91409441b36237072",
+    "assets/history-local-council-supplement.json": "804c5cd34778b769689616426a11a1833c17f2c61d675fb4df1b602a5970d7ca"
+  },
+  "evidence": {
+    "url": "https://www.hchcc.gov.tw/Tw/common/Downloader?id=60d323ae-0baa-40b7-b020-2a25c29f69b8",
+    "sha256": "3d9e9d18d1eed043b659cc211281afdedd9539e59c7f1eaca1ccae6ce1e6e6a3",
+    "localAgency": "新竹縣",
+    "locators": [
+      "PDF 77／印76／第13屆名冊與屆期（1994-03-01 至 1998-03-01）",
+      "PDF 240、242／印239、241／表3-3-12",
+      "PDF 243–246／印242–245／表3-3-14"
+    ],
+    "dependency": "1998 表3-3-14 明載轉錄中選會資料庫；候選結果不能算獨立來源，任期名單和1994工作報告各作不同證據。"
+  },
+  "observations": {
+    "districts": 11,
+    "candidates": 75,
+    "elected": 34,
+    "rawIncumbencyRetained": false,
+    "productionIncumbencyConfirmed": true,
+    "netNew": 0
+  },
+  "incumbency": [
+    [
+      "鄭美琴",
+      1,
+      7,
+      2797
+    ],
+    [
+      "余添棟",
+      8,
+      17,
+      3146
+    ]
+  ],
+  "exclusions": [
+    "宝山乡分乡统计、区划与投开票所映射不属 #637 原交付范围。",
+    "原验证器最后一行写死 33；原件逐行 ◎ 与 11 选区正式席位均合计 34。保持原档、选票、当选及席次不变。",
+    "县志候选结果是中选会转录，不能作为独立票源；具名任期来自县志第13届名册及议会记录。"
+  ]
+}
