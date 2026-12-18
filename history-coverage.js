@@ -938,6 +938,12 @@ function appendTaoyuanEarly(out,a,reference=null,normalize=defaultNorm){
   note='桃园县统计要览表'+x.table+'：选举人数 '+x.registered.toLocaleString('zh-CN')+'、实投 '+x.ballots_cast.toLocaleString('zh-CN')+'、有效 '+x.valid_votes.toLocaleString('zh-CN')+'、无效 '+x.invalid_votes.toLocaleString('zh-CN')+'。候选人数 '+x.candidate_total+'（男'+x.candidate_male+'、女'+x.candidate_female+'）仅为合计；'+(out.office==='council'?'当选56（男49、女7），非应选名额或完整票表。':out.office==='township'?'全县汇总，非单一选区，不推当选人数。':'既有四人票数和有效票相符，当选刘邦友，不重复录票或推个人性别。');
   row.taoyuanEarlyEvidence={office:out.office,record:a,profile:x};
  }
+ if(out.office==='township'&&a.guishan_township_profile){
+  const g=a.guishan_township_profile,s=g.statistics,p=g.source,fields=['registered_voters','ballots_cast','valid_votes','invalid_votes'];
+  if(g.date!=='1990-01-20'||g.county!==a.historical_county||g.town!=='龜山鄉'||g.office!==out.office||g.nature!=='regular'||g.scope!=='town'||!p?.url?.startsWith('https://ws.tycg.gov.tw/Download.ashx?')||p.pdf_page!==16||p.table!=='3-7'||p.sha256!=='be2c60e501adfa89d44942ecc08a39a29bea41190b6b8338d43d46f6aad6db01'||fields.some(f=>!valid(s?.[f]))||s.valid_votes+s.invalid_votes!==s.ballots_cast||s.ballots_cast>s.registered_voters)bad();
+  row.centralEarlySections=[...(row.centralEarlySections||[]),{title:'1990年龟山乡长选举投票统计（区志表3-7）',headers:['乡镇','选举人数','投票人数','有效票','无效票'],rows:[[normalize(g.town),...fields.map(f=>s[f])]],links:[['龟山区志第16页',p.url+'#page='+p.pdf_page]]}];
+  for(const e of [row,out.all])e.metrics.push(m('statistics','龟山乡区志四项投票统计',4,4));
+ }
  for(const e of [row,out.all]){e.metrics.push(metric);e.coverageNotes.push(note);e.verificationReports.push(taoyuanEarlyPath);}
  return {...out,counties:[...out.counties.filter(x=>x.county!==county),row]};
 }

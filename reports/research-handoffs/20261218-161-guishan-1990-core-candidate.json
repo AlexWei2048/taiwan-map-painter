@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "status": "candidate-only",
+  "base": "633eb44f9ae46ec707afc8f5502931ee3faf20d8",
+  "researchPR": 161,
+  "researchHead": "967f83def1c2bf32c722e7015643564c1622031b",
+  "taskId": "19f154f1a62889b7335e3185",
+  "electionDate": "1990-01-20",
+  "office": "township",
+  "nature": "regular",
+  "historicalCounty": "桃園縣",
+  "historicalTown": "龜山鄉",
+  "level": "town",
+  "proposed": {
+    "registered_voters": 53100,
+    "ballots_cast": 40258,
+    "valid_votes": 39058,
+    "invalid_votes": 1200
+  },
+  "old": "no town profile; already present county totals remain unchanged",
+  "originalLocation": {
+    "path": "sources/history-expansion/research/1990-1994-taoyuan-township-local-yearbooks/raw/guishan.pdf",
+    "gitBlob": "b684309b633bf447f5519a5ce86bd1188a3bc47e",
+    "sha256": "be2c60e501adfa89d44942ecc08a39a29bea41190b6b8338d43d46f6aad6db01",
+    "pdfPage": 16,
+    "table": "表3-7",
+    "row": "第十一屆 79年1月20日",
+    "tier": "official retrospective local yearbook, not independently signed contemporaneous return"
+  },
+  "replay": {
+    "countyTotalsUnchanged": {
+      "registered_voters": 779087,
+      "ballots_cast": 588471,
+      "valid_votes": 569051,
+      "invalid_votes": 19420
+    },
+    "sameContestType": true,
+    "validPlusInvalidEqualsBallots": true
+  },
+  "remaining": [
+    "无逐人候选票数或原选区地图；不从实投推算。",
+    "芦竹乡1票不闭合，另案保留；不要用其同源年报作独立证据。",
+    "已另外处理的1994龟山附加票券字段不是此场，不重复。"
+  ],
+  "closureApproved": false
+}

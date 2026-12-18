@@ -597,5 +597,29 @@
     "增額立法機構民代的區域票四项与现有二手数据相符；不重复录入已有四项，其他票种县内统计按原表单列。表3-7中文页注明本县选委会，英文页脚却写高雄县，保留出处差异。",
     "女性候选人栏为横杠且候选总数等于男性数时，用结构性零，并记录原值为横杠。商业团体已领未投是空白；加总能对账不等于空白可定为零。",
     "任期、当选者党籍或统计表登载的类别不代替当届推荐；没有原表时不填个别性别、票数、现任身份，不研究选后人事变动。"
-  ]
+  ],
+  "guishan_township_profile": {
+    "date": "1990-01-20",
+    "county": "桃園縣",
+    "town": "龜山鄉",
+    "office": "township",
+    "nature": "regular",
+    "scope": "town",
+    "statistics": {
+      "registered_voters": 53100,
+      "ballots_cast": 40258,
+      "valid_votes": 39058,
+      "invalid_votes": 1200
+    },
+    "source": {
+      "url": "https://ws.tycg.gov.tw/Download.ashx?n=5Y%2BD44CB6KGM5pS%2F57WE57mU6IiH5Zyw5pa56YG46IiJLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvOTIvUmVsRmlsZS8xMjE0My83MDI2NDAv5Y%2BD44CB6KGM5pS%2F57WE57mU6IiH5Zyw5pa56YG46IiJLnBkZg%3D%3D",
+      "path": "sources/history-expansion/research/1990-1994-taoyuan-township-local-yearbooks/raw/guishan.pdf",
+      "pdf_page": 16,
+      "table": "3-7",
+      "sha256": "be2c60e501adfa89d44942ecc08a39a29bea41190b6b8338d43d46f6aad6db01",
+      "tier": "official_retrospective_local_gazetteer"
+    },
+    "research_pr": 161,
+    "research_head": "967f83def1c2bf32c722e7015643564c1622031b"
+  }
 }
