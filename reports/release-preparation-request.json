@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "20261218-chiayi-2006-precinct-download-legacy-link-isolation",
-  "release": "release/20261218-chiayi-2006-precinct-download",
-  "base": "c680cea96e4c833392963258040949d4be5900b5",
+  "reviewRevision": "20261218-penghu-2020-regional-precincts",
+  "release": "release/20261218-penghu-2020-regional-precincts",
+  "base": "ac051e79ff4d37219ad1ac44ab8668df7ad80ef4",
   "acceptedCandidates": [
     {
-      "commit": "d81e8e3a7baa0c3ba4edd7ee8d91753283de99dd",
-      "scope": "#338 cfd32ff9b6c7af3dedf82f1a6f0d8969106229bc：2006-03-11 嘉义市区域民代补选，开放189所（378票格、756四项统计）下载。已存在正式选举结果、统计、证据元数据不变。"
+      "commit": "7ddee1c944cff94d0afde52eabf7c0e197020118",
+      "scope": "#379：2020澎湖县区域民代119所逐所票表、357候选票格和476四项统计提供下载；先前上市的领导人票不重复，两类上级统计不变。"
     }
   ],
   "remaining": [
-    "西区126–128所原里名不完整。所有行不绑定正式村里键，不推画边界，不公开附加票券字段。寿丰另案隔离。"
+    "不公开领票未投，不新增村里映射或历史边界，保留参考表性质；不请求结案。"
   ]
 }
