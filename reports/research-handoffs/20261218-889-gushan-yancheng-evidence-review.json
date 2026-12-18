@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "baseMain": "c32dc5744c58aaf8fd49d2d0162329a1cc32c8e5",
+  "researchPR": 889,
+  "researchHead": "05d75c5fcd225ccbc9a9238dbdfda2879ae57f15",
+  "scope": "listed parts of neighborhoods only",
+  "sourcePath": "sources/history-expansion/research/2026-namasia-neighborhood-split/gushan-yancheng-relations.json",
+  "sourceBlob": "4230bec57575c1b90c1198bed33829f64b675947",
+  "verifiedSourceReplay": "https://github.com/AlexWei2048/taiwan-map-painter/pull/889#issuecomment-7769057101",
+  "sourceReportingDependencies": [
+    {
+      "path": "assets/village-elections/2024-president-regional/64000.json",
+      "blob": "3d158524bc2d0835b0bc9d27eea45cde36f479c8"
+    },
+    {
+      "path": "assets/village-elections/2026-mayor-regional/64000.json",
+      "blob": "62752ab9e9422121ede337a69136b93d58145505"
+    },
+    {
+      "path": "assets/village-elections/2026-council-regional/64000.json",
+      "blob": "9b6bc282018ae3e4429880b8e333db88580dcd63"
+    }
+  ],
+  "districts": [
+    {
+      "town": "鼓山區",
+      "pages": 465,
+      "relations": 52,
+      "sha256": "315c8b542fce2a25bbdbe64959ba0b17fc2de27956e195d4affa0928f5bbfb20",
+      "pdfURL": "https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/221/RelFile/15024/528850/ce7b319f-e385-48a5-b74f-c08dbf593e6a.pdf"
+    },
+    {
+      "town": "鹽埕區",
+      "pages": 15,
+      "relations": 13,
+      "sha256": "a83b5baee62e13fdafa701acadbf93ba5b7d35353b3d94252cfadba7f41e435b",
+      "pdfURL": "https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/221/RelFile/15024/528849/a29cb01d-7930-492d-a9d4-0b635fa88643.pdf"
+    }
+  ],
+  "independentAcceptance": "Rechecked unique old/new keys, every physical page exactly once, and exact blob equivalence of three production dependencies with the original independent replay baseline. No repeat download; fixed inputs unchanged.",
+  "noPrecinctJurisdiction": true,
+  "noExactBoundary": true,
+  "noVoteAllocation": true,
+  "noClosureApproval": true
+}
