@@ -86,6 +86,21 @@
       "path": "chiayi-precinct-loader-receipt.md",
       "role": "remaining",
       "sha256": "c30ecbd04623999715f0cca4d2949a53ee371ac961d9b469536d42687d702069"
+    },
+    {
+      "path": "shoufeng-original-page138.pdf",
+      "role": "raw",
+      "sha256": "4fd3530863b964bb3b470e92bd907a9af594795c605afcb1723e337fd9f3873a"
+    },
+    {
+      "path": "replay-shoufeng-page138.py",
+      "role": "replay",
+      "sha256": "8b95a4d56b8a56efdc7d219a21a4bfe4ad115e10616a89fb0240abd1470e1b83"
+    },
+    {
+      "path": "shoufeng-page138-candidate.json",
+      "role": "candidate",
+      "sha256": "b4c072203f42b004904ad7cf447ade7e59192693594efcde00488f9e24a8578e"
     }
   ],
   "evidence": [
@@ -94,6 +109,18 @@
       "url": "https://web.cec.gov.tw/api/file/02bffdfa-fbb4-4392-b6dc-085049e6b9f7.pdf",
       "locator": "投开票逐所原表 PDF物理1–5页，逐行见候选记录",
       "rawPath": "chiayi-original.pdf",
+      "primary": {
+        "nccu": "unchecked",
+        "taiwanvotes": "unchecked",
+        "cec": "record"
+      }
+    },
+    {
+      "id": "sf-page138-restored",
+      "url": "https://web.archive.org/web/20240218094317/https://web.cec.gov.tw/old_upload/16/1016/attach/15/20090925153231.pdf",
+      "locator": "物理第1页、印刷第138页；标题后原印投票日期，所号1–21与总计行。存档是中选会旧站原 PDF 的副本，不是独立证据。",
+      "sha256": "4fd3530863b964bb3b470e92bd907a9af594795c605afcb1723e337fd9f3873a",
+      "rawPath": "shoufeng-original-page138.pdf",
       "primary": {
         "nccu": "unchecked",
         "taiwanvotes": "unchecked",
@@ -3319,6 +3346,6 @@
   "candidates": [],
   "remaining": [
     "正式结构验收、非中选会独立印证、里别代码、历史边界仍待",
-    "寿丰仅附录，不进入本轮候选写入；第21所56/54未有正式勘误"
+    "寿丰 p.138 原件恢复；20所对账通过、另1所原印56/算术54，无正式勘误。逐所只作专用候选，仍需正式入库检查；乡级日期可从旧二手待核更新为公所原表确认（#542）；不推断候选人正式推荐或村界。"
   ]
 }
