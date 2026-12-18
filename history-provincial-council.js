@@ -78,7 +78,7 @@ const api=(function createAPI(root){
    for(const t of g.reporting_towns)if(!towns.includes(townKey(t.town))||sum(xs.filter(x=>townKey(x.town)===townKey(t.town)),x=>x.votes)!==t.valid_votes_derived||['registered_voters','ballots_cast','invalid_votes'].some(k=>t[k]!==null))fail();
   }
   const effective={...d,candidacies,rows,identityAdjudications:ds,localMinorityReporting:local};
-  if(validate(effective).length)fail();return adjudicateNames(effective,proof.nameCorrections);
+  if(validate(effective).length)fail();return adjudicateRegionalNames(adjudicateNames(effective,proof.nameCorrections),proof.regionalNameCorrections);
  }
 
  // Name corrections apply atomically to the effective dataset; keep raw mirror unchanged.
@@ -95,6 +95,27 @@ const api=(function createAPI(root){
   const candidacies=d.candidacies.map(c=>{const x=by.get(c.candidacy_id);return x?{...c,candidate_name:x.value,candidate_name_official:x.value}:c});
   const rows=d.rows.map(r=>{const x=by.get(r.candidacy_id);return x?{...r,name:x.value}:r});
   const effective={...d,candidacies,rows,nameAdjudications:proof};
+  if(validate(effective).length)fail();return effective;
+ }
+ // Preserve the older Taipei rule and the unchanged official names in the raw data.
+ function adjudicateRegionalNames(d,proof){
+  const fail=()=>{throw Error('1994桃园及新竹省议员姓名原件纠错档案不符')};
+  const expected=[
+   ["provincial-council:1994:regional:01|003:3","3",46246,"林僖模","林熺模","0894ea110b3812f0f5d6f5b2993e571905c5ae77ed0c1d49e047f87902922fa5"],
+   ["provincial-council:1994:regional:01|004:1","1",1409,"李庭階","李庭堦","3c44a4839b17638759ebf79c42534e5d974fd3879005cc7bbe9cefa849abf118"]
+  ];
+  if(proof?.researchPR!==343||proof.researchHead!=='3a9081028c74eb7e972dcec5f3827f1b0899f979'||proof.evidence!=='reports/pr-backlog/20261219-pr343-regional-name-adjudication.json'||!Array.isArray(proof.names)||proof.names.length!==expected.length)fail();
+  const names=new Map();
+  for(const [id,ballot,votes,oldName,value,sha256] of expected){
+   const p=proof.names.find(x=>x.id===id),cs=d.candidacies.filter(c=>c.candidacy_id===id),rows=d.rows.filter(r=>r.candidacy_id===id);
+   if(!p||p.ballot!==ballot||p.votes!==votes||p.oldName!==oldName||p.value!==value||p.sha256!==sha256||p.page!==1||cs.length!==1)fail();
+   const c=cs[0],district=rows.filter(r=>r.level==='district'),town=rows.filter(r=>r.level==='town');
+   if(c.ballot_number!==ballot||c.votes!==votes||c.elected_official!==false||c.candidate_name!==oldName||c.candidate_name_official!==value||rows.length!==14||district.length!==1||district[0].votes!==votes||town.length!==13||sum(town,r=>r.votes)!==votes||rows.some(r=>r.number!==ballot||r.name!==oldName||r.contest_id!==c.contest_id||r.elected!==false))fail();
+   names.set(id,value);
+  }
+  const candidacies=d.candidacies.map(c=>names.has(c.candidacy_id)?{...c,candidate_name:names.get(c.candidacy_id)}:c);
+  const rows=d.rows.map(r=>names.has(r.candidacy_id)?{...r,name:names.get(r.candidacy_id)}:r);
+  const effective={...d,candidacies,rows,regionalNameAdjudications:proof};
   if(validate(effective).length)fail();return effective;
  }
  let pending=null;

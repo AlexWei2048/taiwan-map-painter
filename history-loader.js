@@ -132,7 +132,7 @@
  Object.assign(versions,{'history-candidate-archive.js':'20261215-initial-winners1','history-observation-core.js':'20261215-polling-date1','history-observation-ui.js':'20261215-polling-date1'});
  Object.assign(versions,{'history-core.js':'20261215-exact-candidate-order1','history-2022.js':'20261215-exact-candidate-order1'});
  Object.assign(versions,{'history-observation-ui.js':'20261215-cross-overview-trends1','history-observation-core.js':'20261215-cross-overview-trends1','history-workspace.js':'20261215-cross-overview-trends1','history-2022.js':'20261215-cross-overview-trends1'});
- Object.assign(versions,{'history-local.js':'20261215-lienchiang-tenure1','history-provincial-council.js':'20261215-provincial-atomic-names1'});
+ Object.assign(versions,{'history-local.js':'20261215-lienchiang-tenure1','history-provincial-council.js':'20261219-provincial-regional-names1'});
  Object.assign(versions,{'history-local.js':'20261215-shared-quota1','history-2022.js':'20261215-shared-quota1'});
  versions['history-local.js']='20261218-south-ballot-control80';
  Object.assign(versions,{'history-legislative.js':'20261218-penghu-precinct1','history-2022.js':'20261218-penghu-precinct1'});
