@@ -6,7 +6,7 @@
  const labels={recorded:'完整收录',core:'核心完整',partial:'部分缺失',missing:'缺档',conflict:'数据冲突',unknown:'待核实',partial_verified:'部分已核实',na:'不适用',error:'读取失败'};
  const valid=v=>Number.isSafeInteger(v)&&v>=0;
  // Keep ballot-accounting values in source records, not in visitor-facing coverage.
- const publicCoverageNote=value=>String(value??'').replace(/概[况況][表]([\d,，]+)包含[已]?[领領]未投\d+张，实际投票([\d,，]+)；/gu,'实际投票$2；').split(/(?<=[。；;！？!?])/u).filter(part=>!/(?:[领領](?:[票取][的之]?)?\s*未投|[领領]票[、，\s]*(?:但|後|后)?未投)/u.test(part)).join('').trim().replace(/^[；;]+|[；;]+$/gu,'');
+ const publicCoverageNote=value=>String(value??'').replace(/，已[领領]未投\d+[张張]不计入实投(?=。)/gu,'').replace(/概[况況][表]([\d,，]+)包含[已]?[领領]未投\d+张，实际投票([\d,，]+)；/gu,'实际投票$2；').split(/(?<=[。；;！？!?])/u).filter(part=>!/(?:[领領](?:[票取][的之]?)?\s*未投|[领領]票[、，\s]*(?:但|後|后)?未投)/u.test(part)).join('').trim().replace(/^[；;]+|[；;]+$/gu,'');
  const minorityVotingSummary=p=>({headers:['票种','选举人数','实投','有效票','无效票'],rows:[['平地',...p.plainsCityOnly.slice(0,4)],['山地',...p.mountainCityOnly.slice(0,4)]]});
  // Exact aliases confirmed in the original council town archives. Never infer a missing vote.
  const townArchiveAliases=Object.freeze({"石門区":"石门区","新莊区":"新庄区","蘆洲区":"芦洲区","板橋区":"板桥区","樹林区":"树林区","鶯歌区":"莺歌区","三峽区":"三峡区","烏來区":"乌来区","雙溪区":"双溪区","貢寮区":"贡寮区","萬里区":"万里区"});
