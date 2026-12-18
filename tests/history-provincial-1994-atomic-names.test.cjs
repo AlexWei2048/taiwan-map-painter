@@ -13,13 +13,21 @@ test('two name corrections preserve raw, votes, counts and unrelated fields',asy
  const changes=reconciliation.plan;a.equal(changes.length,64);a.equal(new Set(changes.map(x=>x.path)).size,64);
  const reversed=structuredClone(d);
  for(const x of changes){const [,table,i,key]=x.path.split('/');a.equal(raw[table][i][key],x.expected);a.equal(d[table][i][key],x.value);a.equal(d[table][i].candidacy_id,x.id);reversed[table][i][key]=x.expected;}
+  for(const [i,c] of reversed.candidacies.entries()){
+   const x=proof.regionalNameCorrections.names.find(n=>n.id===c.candidacy_id);
+   if(x){a.equal(raw.candidacies[i].candidate_name,x.oldName);a.equal(c.candidate_name,x.value);c.candidate_name=x.oldName;}
+  }
+  for(const [i,r] of reversed.rows.entries()){
+   const x=proof.regionalNameCorrections.names.find(n=>n.id===r.candidacy_id);
+   if(x){a.equal(raw.rows[i].name,x.oldName);a.equal(r.name,x.value);r.name=x.oldName;}
+  }
  for(const table of ['candidacies','rows']){
   const earlier=new Set(proof.decisions.map(x=>x.id));
   for(let i=0;i<raw[table].length;i++)if(!earlier.has(raw[table][i].candidacy_id))a.deepEqual(reversed[table][i],raw[table][i]);
  }
  a.deepEqual(d.townProfiles,raw.townProfiles);a.deepEqual(d.contests,raw.contests);
  for(const x of intake.names){a.ok(roster.winners.some(w=>w.number===x.ballot&&w.name===x.value&&w.votes===x.votes));a.equal(d.candidacies.find(c=>c.candidacy_id===x.id).candidate_name,x.value);}
- for(const x of intake.held){const c=d.candidacies.find(c=>c.ballot_number===String(x.key)&&c.votes===x.votes);a.equal(c.candidate_name,x.nccu);}
+ for(const x of intake.held){const c=d.candidacies.find(c=>c.ballot_number===String(x.key)&&c.votes===x.votes);a.equal(raw.candidacies.find(y=>y.candidacy_id===c.candidacy_id).candidate_name,x.nccu);a.equal(c.candidate_name,proof.regionalNameCorrections.names.find(y=>y.id===c.candidacy_id).value);}
  const bad=structuredClone(proof);bad.nameCorrections.names[0].votes++;a.throws(()=>P.adjudicate(raw,bad),/姓名原件纠错档案不符/);
  P.clearPending();try{const runtime=await P.load(1994,async f=>({ok:true,json:async()=>JSON.parse(fs.readFileSync(path.resolve(__dirname,'..',f.split('?')[0]),'utf8'))}));a.deepEqual(runtime,d);const county=runtime.rows.find(r=>r.candidacy_id===intake.names[0].id&&r.level==='district').county;const csv=P.exportSelection(runtime,{scope:'county',county});a.ok(csv.includes('周錫瑋'));a.ok(csv.includes('林錫耀'));a.ok(!csv.includes('周鍚瑋'));a.ok(!csv.includes('林鍚耀'));const norm=require('../assets/opencc.js').Converter({from:'t',to:'cn'});const localized=P.exportSelection(runtime,{scope:'county',county:norm(county)},norm);a.ok(localized.includes(norm('周錫瑋')));a.ok(localized.includes(norm('林錫耀')));}finally{P.clearPending();}
 });
