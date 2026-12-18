@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "status": "public_contemporaneous_report_only_incomplete_not_for_production",
+  "scope": {
+    "date": "2005-05-14",
+    "office": "national-assembly",
+    "ballot": "party",
+    "county": "金門縣"
+  },
+  "baseline": "8b307794914b23f8a48bce9a1f46529c3c8202ca",
+  "researchPR": 147,
+  "researchHead": "0766d2eb98afab1ac9d7fcde845cb6ccc3330d9f",
+  "formalFileBlobs": {
+    "assets/history-national-assembly-2005.json": "de99f28de7b9b6912e0c2bf0c396de703bf1d045",
+    "sources/history-expansion/research/2005-assembly-kinmen-taipei-crosscheck/evidence.json": "81d118f686e1b00d151f2aca7781ea45aa74ed52",
+    "sources/history-expansion/research/2005-assembly-kinmen-taipei-crosscheck/kinmen-press.tsv": "096ad68c82ffe6f1d36e48f272ec845f4e554301",
+    "sources/history-expansion/research/2005-assembly-kinmen-taipei-crosscheck/taipei-county.tsv": "43fe7aeab1f0d088774643dffd9d50fa2114c29e"
+  },
+  "source": {
+    "county": "https://www.kmdn.gov.tw/1117/1271/1272/126518/?cprint=pt",
+    "townAndStations": "https://www.kmdn.gov.tw/1117/1271/1272/126523",
+    "date": "2005-05-15",
+    "countyScope": "press attributes county turnout to election commission; primary signed report not obtained",
+    "townScope": "金沙／金湖 township paragraphs, no extrapolation of unprinted fields",
+    "signedPrimary": null
+  },
+  "validation": {
+    "existingVoteCellsMatched": 84,
+    "existingMandatoryStatisticsMatched": 22,
+    "existingTaipeiCountySharesMatched": 12,
+    "kinmenCountyCast": {
+      "current": 12990,
+      "contemporaryPress": 12991,
+      "sumOfSixFormalTowns": 12990,
+      "derivedFromFormalValidPlusInvalid": 12990,
+      "action": "retain current; press difference not proved to be the same uncast ballot"
+    }
+  },
+  "optionalObservations": [
+    {
+      "town": "金沙鎮",
+      "field": "ballots_issued",
+      "newObserved": 2322,
+      "old": null
+    },
+    {
+      "town": "金沙鎮",
+      "field": "ballots_unused",
+      "newObserved": 6216,
+      "old": null
+    },
+    {
+      "town": "金沙鎮",
+      "field": "issued_not_cast",
+      "newObserved": 1,
+      "old": null
+    },
+    {
+      "town": "金湖鎮",
+      "field": "issued_not_cast",
+      "newObserved": 0,
+      "old": null
+    }
+  ],
+  "partialStationPartyVoteObservations": [
+    {
+      "town": "金沙鎮",
+      "originalStationNumber": 30,
+      "originalPlace": "汶沙里",
+      "listNumber": 10,
+      "party": "中國國民黨",
+      "votes": 249,
+      "locator": "paragraph following nine-station list; second Wensha station",
+      "formalTarget": null,
+      "preciseHistoricalBoundary": null
+    },
+    {
+      "town": "金沙鎮",
+      "originalStationNumber": 36,
+      "originalPlace": "大洋里",
+      "listNumber": 10,
+      "party": "中國國民黨",
+      "votes": 140,
+      "locator": "same paragraph; Dayang maps to one station in printed list",
+      "formalTarget": null,
+      "preciseHistoricalBoundary": null
+    },
+    {
+      "town": "金沙鎮",
+      "originalStationNumber": 31,
+      "originalPlace": "何斗里",
+      "listNumber": 8,
+      "party": "民主進步黨",
+      "votes": 32,
+      "locator": "following DPP paragraph; one station in printed list",
+      "formalTarget": null,
+      "preciseHistoricalBoundary": null
+    },
+    {
+      "town": "金沙鎮",
+      "originalStationNumber": 33,
+      "originalPlace": "西園里",
+      "listNumber": 8,
+      "party": "民主進步黨",
+      "votes": 15,
+      "locator": "following DPP paragraph; one station in printed list",
+      "formalTarget": null,
+      "preciseHistoricalBoundary": null
+    },
+    {
+      "town": "金沙鎮",
+      "originalStationNumber": 37,
+      "originalPlace": "光前里",
+      "listNumber": 8,
+      "party": "民主進步黨",
+      "votes": 12,
+      "locator": "following DPP paragraph; one station in printed list",
+      "formalTarget": null,
+      "preciseHistoricalBoundary": null
+    }
+  ],
+  "limitations": [
+    "Five partial party vote cells only; no absent party value is zero.",
+    "Printed place names and station ordinal are archived, not assigned to formal village IDs.",
+    "No documented linkage between the one extra county attendee and the 金沙 uncast ballot.",
+    "No formal writes, no claim of PR closure."
+  ]
+}
