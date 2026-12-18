@@ -1,0 +1,710 @@
+{
+  "baselineMain": "276c27b0626ef9f3568b77430d2347efcbbdc724",
+  "researchPR": 777,
+  "researchHead": "6afd299f2729b83686d532fa6356cc22db15bd2c",
+  "scope": "read-only overlap check; public station archive versus fixed research, and co-grain printed unit labels only",
+  "proof": {
+    "13-station-evidence.json.gz": {
+      "sha256": "fac305a5986b099cd3a2be734c5cfc8315346b00f5ab19d093648fc2b80a38ea",
+      "gitBlob": "5f7ca42836a29d1c6c2736ce34b3b6be9730d117"
+    },
+    "13-taiwanvotes-original-village-units.json.gz": {
+      "sha256": "e87ca3a5cc4b8824d48e445e6c6f9e93427df15dbea440f3be96764fb8275917",
+      "gitBlob": "e0477435fa19a34e8a75b9a1801088f0fcba326a"
+    },
+    "14-station-evidence.json.gz": {
+      "sha256": "6316cc1061e8d4b37a424915e30df89e722e8d9388dad2886a56b1c1f64312df",
+      "gitBlob": "6f071ba1736c8c0f8b62eacb444392eb3b9432cc"
+    },
+    "14-taiwanvotes-original-village-units.json.gz": {
+      "sha256": "e12e5eab399c33bf03c3c5e6acda1ede45f6a2bb09b90272a6e9987aabbb8247",
+      "gitBlob": "da36944541bc67d6d06f8f68a4ea67e21fff5317"
+    }
+  },
+  "public": {
+    "2026-council-mountain-10004": {
+      "sha256": "b979c2f690b0c8fa47ed870b5aa647fb4c086a65d900040c6995fd49a5545244",
+      "gitBlob": "7b553596dd2dc352116d4e3dbda212fbbe096d0f"
+    },
+    "2026-council-reporting-10004-mountain-expanded": {
+      "sha256": "f5e78886e1ccc275fa2cdc30c342d7c18c6f49f427f956cafd40546d05bc062d",
+      "gitBlob": "8a67dddf731bd80a30cf625c7cbb8014a3ba6f4f"
+    }
+  },
+  "districts": {
+    "13": {
+      "stations": 349,
+      "fourStatisticsMatched": 1396,
+      "originalWebCandidateCellsMatched": 1310,
+      "webCandidateCellsNotCollectedBecauseZeroElectorateStations": 87,
+      "separateExactWorkbookPrintedZeroCellsNotCountedInWebMatch": 435,
+      "countyTotals": [
+        8213,
+        5741,
+        5619,
+        122
+      ],
+      "originalTaiwanVotesReportingGroups": 124,
+      "originalTaiwanVotesCandidateCells": 620,
+      "reportingComparison": {
+        "same_group_same_vote_controls": 117,
+        "no_unique_same_printed_label_group": 7
+      },
+      "scopeUnresolvedStations": 180,
+      "scopeUnresolvedValidVotes": 548,
+      "differentControlExamples": [],
+      "unmatchedOriginalLabels": [
+        {
+          "town": "尖石鄉",
+          "originalLabel": "嘉樂村",
+          "members": [
+            "嘉樂村"
+          ],
+          "researchVotes": [
+            {
+              "candidateId": "council:10004:13:001",
+              "number": "1",
+              "votes": 149
+            },
+            {
+              "candidateId": "council:10004:13:004",
+              "number": "2",
+              "votes": 6
+            },
+            {
+              "candidateId": "council:10004:13:003",
+              "number": "3",
+              "votes": 13
+            },
+            {
+              "candidateId": "council:10004:13:002",
+              "number": "4",
+              "votes": 25
+            },
+            {
+              "candidateId": "council:10004:13:005",
+              "number": "5",
+              "votes": 171
+            }
+          ],
+          "formalComparableCount": 0,
+          "doNotImport": true
+        },
+        {
+          "town": "尖石鄉",
+          "originalLabel": "新樂村",
+          "members": [
+            "新樂村"
+          ],
+          "researchVotes": [
+            {
+              "candidateId": "council:10004:13:001",
+              "number": "1",
+              "votes": 236
+            },
+            {
+              "candidateId": "council:10004:13:004",
+              "number": "2",
+              "votes": 86
+            },
+            {
+              "candidateId": "council:10004:13:003",
+              "number": "3",
+              "votes": 58
+            },
+            {
+              "candidateId": "council:10004:13:002",
+              "number": "4",
+              "votes": 75
+            },
+            {
+              "candidateId": "council:10004:13:005",
+              "number": "5",
+              "votes": 283
+            }
+          ],
+          "formalComparableCount": 0,
+          "doNotImport": true
+        },
+        {
+          "town": "尖石鄉",
+          "originalLabel": "梅花村",
+          "members": [
+            "梅花村"
+          ],
+          "researchVotes": [
+            {
+              "candidateId": "council:10004:13:001",
+              "number": "1",
+              "votes": 126
+            },
+            {
+              "candidateId": "council:10004:13:004",
+              "number": "2",
+              "votes": 63
+            },
+            {
+              "candidateId": "council:10004:13:003",
+              "number": "3",
+              "votes": 28
+            },
+            {
+              "candidateId": "council:10004:13:002",
+              "number": "4",
+              "votes": 35
+            },
+            {
+              "candidateId": "council:10004:13:005",
+              "number": "5",
+              "votes": 185
+            }
+          ],
+          "formalComparableCount": 0,
+          "doNotImport": true
+        },
+        {
+          "town": "尖石鄉",
+          "originalLabel": "玉峰村",
+          "members": [
+            "玉峰村"
+          ],
+          "researchVotes": [
+            {
+              "candidateId": "council:10004:13:001",
+              "number": "1",
+              "votes": 189
+            },
+            {
+              "candidateId": "council:10004:13:004",
+              "number": "2",
+              "votes": 66
+            },
+            {
+              "candidateId": "council:10004:13:003",
+              "number": "3",
+              "votes": 37
+            },
+            {
+              "candidateId": "council:10004:13:002",
+              "number": "4",
+              "votes": 353
+            },
+            {
+              "candidateId": "council:10004:13:005",
+              "number": "5",
+              "votes": 220
+            }
+          ],
+          "formalComparableCount": 0,
+          "doNotImport": true
+        },
+        {
+          "town": "尖石鄉",
+          "originalLabel": "秀巒村",
+          "members": [
+            "秀巒村"
+          ],
+          "researchVotes": [
+            {
+              "candidateId": "council:10004:13:001",
+              "number": "1",
+              "votes": 428
+            },
+            {
+              "candidateId": "council:10004:13:004",
+              "number": "2",
+              "votes": 168
+            },
+            {
+              "candidateId": "council:10004:13:003",
+              "number": "3",
+              "votes": 48
+            },
+            {
+              "candidateId": "council:10004:13:002",
+              "number": "4",
+              "votes": 202
+            },
+            {
+              "candidateId": "council:10004:13:005",
+              "number": "5",
+              "votes": 265
+            }
+          ],
+          "formalComparableCount": 0,
+          "doNotImport": true
+        },
+        {
+          "town": "尖石鄉",
+          "originalLabel": "義興村",
+          "members": [
+            "義興村"
+          ],
+          "researchVotes": [
+            {
+              "candidateId": "council:10004:13:001",
+              "number": "1",
+              "votes": 109
+            },
+            {
+              "candidateId": "council:10004:13:004",
+              "number": "2",
+              "votes": 31
+            },
+            {
+              "candidateId": "council:10004:13:003",
+              "number": "3",
+              "votes": 15
+            },
+            {
+              "candidateId": "council:10004:13:002",
+              "number": "4",
+              "votes": 27
+            },
+            {
+              "candidateId": "council:10004:13:005",
+              "number": "5",
+              "votes": 106
+            }
+          ],
+          "formalComparableCount": 0,
+          "doNotImport": true
+        },
+        {
+          "town": "尖石鄉",
+          "originalLabel": "錦屏村",
+          "members": [
+            "錦屏村"
+          ],
+          "researchVotes": [
+            {
+              "candidateId": "council:10004:13:001",
+              "number": "1",
+              "votes": 185
+            },
+            {
+              "candidateId": "council:10004:13:004",
+              "number": "2",
+              "votes": 247
+            },
+            {
+              "candidateId": "council:10004:13:003",
+              "number": "3",
+              "votes": 26
+            },
+            {
+              "candidateId": "council:10004:13:002",
+              "number": "4",
+              "votes": 77
+            },
+            {
+              "candidateId": "council:10004:13:005",
+              "number": "5",
+              "votes": 259
+            }
+          ],
+          "formalComparableCount": 0,
+          "doNotImport": true
+        }
+      ]
+    },
+    "14": {
+      "stations": 143,
+      "fourStatisticsMatched": 572,
+      "originalWebCandidateCellsMatched": 369,
+      "webCandidateCellsNotCollectedBecauseZeroElectorateStations": 20,
+      "separateExactWorkbookPrintedZeroCellsNotCountedInWebMatch": 60,
+      "countyTotals": [
+        6037,
+        3869,
+        3761,
+        108
+      ],
+      "originalTaiwanVotesReportingGroups": 62,
+      "originalTaiwanVotesCandidateCells": 186,
+      "reportingComparison": {
+        "same_group_same_vote_controls": 48,
+        "no_unique_same_printed_label_group": 14
+      },
+      "scopeUnresolvedStations": 7,
+      "scopeUnresolvedValidVotes": 37,
+      "differentControlExamples": [],
+      "unmatchedOriginalLabels": [
+        {
+          "town": "竹東鎮",
+          "originalLabel": "柯湖里、二重里",
+          "members": [
+            "二重里",
+            "柯湖里"
+          ],
+          "researchVotes": [
+            {
+              "candidateId": "council:10004:14:002",
+              "number": "1",
+              "votes": 17
+            },
+            {
+              "candidateId": "council:10004:14:003",
+              "number": "2",
+              "votes": 5
+            },
+            {
+              "candidateId": "council:10004:14:001",
+              "number": "3",
+              "votes": 10
+            }
+          ],
+          "formalComparableCount": 0,
+          "doNotImport": true
+        },
+        {
+          "town": "北埔鄉",
+          "originalLabel": "埔尾村、南埔村",
+          "members": [
+            "南埔村",
+            "埔尾村"
+          ],
+          "researchVotes": [
+            {
+              "candidateId": "council:10004:14:002",
+              "number": "1",
+              "votes": 3
+            },
+            {
+              "candidateId": "council:10004:14:003",
+              "number": "2",
+              "votes": 8
+            },
+            {
+              "candidateId": "council:10004:14:001",
+              "number": "3",
+              "votes": 2
+            }
+          ],
+          "formalComparableCount": 0,
+          "doNotImport": true
+        },
+        {
+          "town": "寶山鄉",
+          "originalLabel": "三峰村、新城村",
+          "members": [
+            "三峰村",
+            "新城村"
+          ],
+          "researchVotes": [
+            {
+              "candidateId": "council:10004:14:002",
+              "number": "1",
+              "votes": 5
+            },
+            {
+              "candidateId": "council:10004:14:003",
+              "number": "2",
+              "votes": 0
+            },
+            {
+              "candidateId": "council:10004:14:001",
+              "number": "3",
+              "votes": 1
+            }
+          ],
+          "formalComparableCount": 0,
+          "doNotImport": true
+        },
+        {
+          "town": "寶山鄉",
+          "originalLabel": "大崎村",
+          "members": [
+            "大崎村"
+          ],
+          "researchVotes": [
+            {
+              "candidateId": "council:10004:14:002",
+              "number": "1",
+              "votes": 0
+            },
+            {
+              "candidateId": "council:10004:14:003",
+              "number": "2",
+              "votes": 0
+            },
+            {
+              "candidateId": "council:10004:14:001",
+              "number": "3",
+              "votes": 2
+            }
+          ],
+          "formalComparableCount": 0,
+          "doNotImport": true
+        },
+        {
+          "town": "寶山鄉",
+          "originalLabel": "寶山村",
+          "members": [
+            "寶山村"
+          ],
+          "researchVotes": [
+            {
+              "candidateId": "council:10004:14:002",
+              "number": "1",
+              "votes": 0
+            },
+            {
+              "candidateId": "council:10004:14:003",
+              "number": "2",
+              "votes": 0
+            },
+            {
+              "candidateId": "council:10004:14:001",
+              "number": "3",
+              "votes": 0
+            }
+          ],
+          "formalComparableCount": 0,
+          "doNotImport": true
+        },
+        {
+          "town": "寶山鄉",
+          "originalLabel": "寶斗村",
+          "members": [
+            "寶斗村"
+          ],
+          "researchVotes": [
+            {
+              "candidateId": "council:10004:14:002",
+              "number": "1",
+              "votes": 0
+            },
+            {
+              "candidateId": "council:10004:14:003",
+              "number": "2",
+              "votes": 0
+            },
+            {
+              "candidateId": "council:10004:14:001",
+              "number": "3",
+              "votes": 0
+            }
+          ],
+          "formalComparableCount": 0,
+          "doNotImport": true
+        },
+        {
+          "town": "寶山鄉",
+          "originalLabel": "山湖村",
+          "members": [
+            "山湖村"
+          ],
+          "researchVotes": [
+            {
+              "candidateId": "council:10004:14:002",
+              "number": "1",
+              "votes": 0
+            },
+            {
+              "candidateId": "council:10004:14:003",
+              "number": "2",
+              "votes": 0
+            },
+            {
+              "candidateId": "council:10004:14:001",
+              "number": "3",
+              "votes": 0
+            }
+          ],
+          "formalComparableCount": 0,
+          "doNotImport": true
+        },
+        {
+          "town": "寶山鄉",
+          "originalLabel": "油田村",
+          "members": [
+            "油田村"
+          ],
+          "researchVotes": [
+            {
+              "candidateId": "council:10004:14:002",
+              "number": "1",
+              "votes": 0
+            },
+            {
+              "candidateId": "council:10004:14:003",
+              "number": "2",
+              "votes": 0
+            },
+            {
+              "candidateId": "council:10004:14:001",
+              "number": "3",
+              "votes": 0
+            }
+          ],
+          "formalComparableCount": 0,
+          "doNotImport": true
+        },
+        {
+          "town": "寶山鄉",
+          "originalLabel": "雙新村",
+          "members": [
+            "雙新村"
+          ],
+          "researchVotes": [
+            {
+              "candidateId": "council:10004:14:002",
+              "number": "1",
+              "votes": 2
+            },
+            {
+              "candidateId": "council:10004:14:003",
+              "number": "2",
+              "votes": 2
+            },
+            {
+              "candidateId": "council:10004:14:001",
+              "number": "3",
+              "votes": 0
+            }
+          ],
+          "formalComparableCount": 0,
+          "doNotImport": true
+        },
+        {
+          "town": "寶山鄉",
+          "originalLabel": "雙溪村",
+          "members": [
+            "雙溪村"
+          ],
+          "researchVotes": [
+            {
+              "candidateId": "council:10004:14:002",
+              "number": "1",
+              "votes": 5
+            },
+            {
+              "candidateId": "council:10004:14:003",
+              "number": "2",
+              "votes": 2
+            },
+            {
+              "candidateId": "council:10004:14:001",
+              "number": "3",
+              "votes": 2
+            }
+          ],
+          "formalComparableCount": 0,
+          "doNotImport": true
+        },
+        {
+          "town": "五峰鄉",
+          "originalLabel": "大隘村",
+          "members": [
+            "大隘村"
+          ],
+          "researchVotes": [
+            {
+              "candidateId": "council:10004:14:002",
+              "number": "1",
+              "votes": 510
+            },
+            {
+              "candidateId": "council:10004:14:003",
+              "number": "2",
+              "votes": 256
+            },
+            {
+              "candidateId": "council:10004:14:001",
+              "number": "3",
+              "votes": 113
+            }
+          ],
+          "formalComparableCount": 0,
+          "doNotImport": true
+        },
+        {
+          "town": "五峰鄉",
+          "originalLabel": "桃山村",
+          "members": [
+            "桃山村"
+          ],
+          "researchVotes": [
+            {
+              "candidateId": "council:10004:14:002",
+              "number": "1",
+              "votes": 455
+            },
+            {
+              "candidateId": "council:10004:14:003",
+              "number": "2",
+              "votes": 134
+            },
+            {
+              "candidateId": "council:10004:14:001",
+              "number": "3",
+              "votes": 292
+            }
+          ],
+          "formalComparableCount": 0,
+          "doNotImport": true
+        },
+        {
+          "town": "五峰鄉",
+          "originalLabel": "竹林村",
+          "members": [
+            "竹林村"
+          ],
+          "researchVotes": [
+            {
+              "candidateId": "council:10004:14:002",
+              "number": "1",
+              "votes": 143
+            },
+            {
+              "candidateId": "council:10004:14:003",
+              "number": "2",
+              "votes": 77
+            },
+            {
+              "candidateId": "council:10004:14:001",
+              "number": "3",
+              "votes": 20
+            }
+          ],
+          "formalComparableCount": 0,
+          "doNotImport": true
+        },
+        {
+          "town": "五峰鄉",
+          "originalLabel": "花園村",
+          "members": [
+            "花園村"
+          ],
+          "researchVotes": [
+            {
+              "candidateId": "council:10004:14:002",
+              "number": "1",
+              "votes": 284
+            },
+            {
+              "candidateId": "council:10004:14:003",
+              "number": "2",
+              "votes": 108
+            },
+            {
+              "candidateId": "council:10004:14:001",
+              "number": "3",
+              "votes": 76
+            }
+          ],
+          "formalComparableCount": 0,
+          "doNotImport": true
+        }
+      ]
+    }
+  },
+  "closuresApproved": [],
+  "productionNet": 0,
+  "limits": [
+    "TaiwanVotes data have the same central election source. Printed-group vote control comparison does not certify village boundaries or voter jurisdiction.",
+    "Precinct-level publication already complete for these rows; do not re-import.",
+    "11/19 signed attachment and legal scope not resolved. No inferred apportionment."
+  ]
+}
