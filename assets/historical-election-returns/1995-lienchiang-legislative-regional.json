@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 1,
+  "electionDate": "1995-12-02",
+  "office": "legislative",
+  "ballot": "regional",
+  "county": "连江县",
+  "level": "polling-place",
+  "scopeNote": "只列区域候选人原印得票；每所保留当届公报合报范围，不按村里分配；不列混合票种统计。",
+  "sources": {
+    "returns": {
+      "url": "https://client.matsu.idv.tw/literature/matsunews/1995_12.pdf#page=5",
+      "sha256": "13fec2ee9cc967fac1d8e103a92b82d980c0a17004f2ec598a9a66d59d74b27c",
+      "pdfPage": 5,
+      "printedPage": 2,
+      "locator": "1995-12-03 号「第三屆立法委員選舉連江縣投開票結果統計表」；仅抓取四行区域候选人票，不用区域小计行或合计行。"
+    },
+    "jurisdictions": {
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/02%E7%AB%8B%E6%B3%95%E5%A7%94%E5%93%A1/084%E5%B9%B4%E7%AC%AC3%E5%B1%86/01%E5%8D%80%E5%9F%9F/29%E9%80%A3%E6%B1%9F%E7%B8%A3/%E9%80%A3%E6%B1%9F%E7%B8%A3%E7%AB%8B%E5%A7%94%E9%81%B8%E8%88%89.pdf#page=1",
+      "sha256": "9080f28316a8ec6e2624f56931b1b1a25e020af3b8344b5c5c0ace95d9ee695c",
+      "pdfPage": 1,
+      "locator": "区域四名候选人、投票日期；「連江縣投（開）票所設置地點一覽表」之「配置前往投票村別」。非票数来源。"
+    }
+  },
+  "candidates": [
+    {
+      "number": 1,
+      "nameAsPrinted": "陳源奇"
+    },
+    {
+      "number": 2,
+      "nameAsPrinted": "魏耀乾"
+    },
+    {
+      "number": 3,
+      "nameAsPrinted": "曹爾忠"
+    },
+    {
+      "number": 4,
+      "nameAsPrinted": "曹原彰"
+    }
+  ],
+  "precincts": [
+    {
+      "station": "0001",
+      "town": "南竿乡",
+      "scope": "combined-villages",
+      "villagesAsPrinted": [
+        "介壽村",
+        "復興村",
+        "經澤村"
+      ],
+      "votes": [
+        1,
+        11,
+        739,
+        546
+      ]
+    },
+    {
+      "station": "0002",
+      "town": "南竿乡",
+      "scope": "combined-villages",
+      "villagesAsPrinted": [
+        "馬祖村",
+        "津沙村",
+        "仁愛村",
+        "四維村",
+        "珠螺村",
+        "清水村"
+      ],
+      "votes": [
+        2,
+        6,
+        349,
+        244
+      ]
+    },
+    {
+      "station": "0003",
+      "town": "北竿乡",
+      "scope": "combined-villages",
+      "villagesAsPrinted": [
+        "塘岐村",
+        "后沃村",
+        "橋仔村"
+      ],
+      "votes": [
+        1,
+        4,
+        225,
+        190
+      ]
+    },
+    {
+      "station": "0004",
+      "town": "北竿乡",
+      "scope": "combined-villages",
+      "villagesAsPrinted": [
+        "坂里村",
+        "白沙村",
+        "芹壁村"
+      ],
+      "votes": [
+        0,
+        0,
+        67,
+        116
+      ]
+    },
+    {
+      "station": "0005",
+      "town": "莒光乡",
+      "scope": "combined-villages",
+      "villagesAsPrinted": [
+        "青帆村",
+        "田沃村",
+        "西坵村"
+      ],
+      "votes": [
+        0,
+        7,
+        123,
+        47
+      ]
+    },
+    {
+      "station": "0006",
+      "town": "莒光乡",
+      "scope": "combined-villages",
+      "villagesAsPrinted": [
+        "大坪村",
+        "福正村"
+      ],
+      "votes": [
+        0,
+        1,
+        85,
+        41
+      ]
+    },
+    {
+      "station": "0007",
+      "town": "东引乡",
+      "scope": "combined-villages",
+      "villagesAsPrinted": [
+        "中柳村",
+        "樂華村"
+      ],
+      "votes": [
+        1,
+        4,
+        155,
+        148
+      ]
+    }
+  ]
+}
