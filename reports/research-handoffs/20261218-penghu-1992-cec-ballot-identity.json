@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "election": {
+    "date": "1992-12-19",
+    "county": "澎湖縣",
+    "office": "第二屆立法委員",
+    "ballot": "區域"
+  },
+  "source": {
+    "agency": "澎湖縣選舉委員會",
+    "title": "第二屆立法委員選舉澎湖縣選舉區選舉公報",
+    "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/02%E7%AB%8B%E6%B3%95%E5%A7%94%E5%93%A1/081%E5%B9%B4%E7%AC%AC2%E5%B1%86/01%E5%8D%80%E5%9F%9F/27%E6%BE%8E%E6%B9%96%E7%B8%A3/%E6%BE%8E%E6%B9%96%E7%B8%A3%E7%AB%8B%E5%A7%94%E9%81%B8%E8%88%89.pdf",
+    "pdfPage": 1,
+    "pdfBytes": 9728646,
+    "sha256": "e75929fd468b0c209aebc9e429b0a2a7f9af4ddc02fa1056010384c5868de9cd",
+    "locator": "公報上半頁：號次、姓名欄；刊頭與投票時間"
+  },
+  "comparison": {
+    "baseline": "59771428fe07da69ddb40dc00d40952984693641",
+    "productionFile": "assets/historical-election-returns/1992-penghu-legislative-regional-partial.json",
+    "ballotOrder": [
+      {
+        "number": 1,
+        "name": "林炳坤"
+      },
+      {
+        "number": 2,
+        "name": "陳癸淼"
+      },
+      {
+        "number": 3,
+        "name": "顏明聖"
+      }
+    ],
+    "matchesFormal": 3
+  },
+  "researchPRs": [
+    614,
+    615,
+    619
+  ],
+  "scope": "當屆公報只證明候選人及號次，不是開票表，不裁定馬公第22所或湖西1票差，不推定所轄區。",
+  "archivalLead": {
+    "title": "第二屆立法委員選舉澎湖縣選舉實錄",
+    "publisher": "澎湖縣選舉委員會",
+    "year": 1993,
+    "citation": "https://jestw.nccu.edu.tw/uploads/paper/tw/11-2%E8%94%A1%E6%98%8E%E6%83%A0.pdf#page=25",
+    "status": "bibliographic reference only; no original returns acquired"
+  },
+  "productionNet": 0
+}
