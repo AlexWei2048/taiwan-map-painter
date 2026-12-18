@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-28",
+  "office": "council",
+  "grain": "original_printed_reporting_unit_not_legal_village_mapping",
+  "countyCode": "10009",
+  "ballot": "mountain",
+  "scopeStatus": "original_printed_reporting_unit_not_legal_village_mapping",
+  "units": [
+    {
+      "reportingKey": "c4122fb2bcfaca11e2819fa9",
+      "researchPR": 873,
+      "researchHead": "0c9079163642b930f1dd3abdb7bdd7629a633afd",
+      "electionDate": "2026-11-28",
+      "countyCode": "10009",
+      "ballot": "mountain",
+      "office": "council",
+      "nature": "regular",
+      "contestId": "council:10009:08",
+      "townOfficial": "元長鄉",
+      "taskId": "village:2026-council-mountain:10009",
+      "scopeStatus": "original_printed_reporting_unit_not_legal_village_mapping",
+      "scopeType": "combined_original_village_labels",
+      "originalMembers": [
+        "瓦磘村",
+        "鹿北村"
+      ],
+      "unitId": null,
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "oldReportingUnit": null,
+      "allocateToMemberVillage": false,
+      "statisticsAfter": {
+        "registered_voters": 5,
+        "ballots_cast": 4,
+        "valid_votes": 4,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10009:08:004": 0,
+        "council:10009:08:002": 3,
+        "council:10009:08:003": 1,
+        "council:10009:08:001": 0
+      },
+      "stationEvidence": [
+        {
+          "station": "0226",
+          "locator": {
+            "table": "縣表3-2",
+            "firstPdfPage": 111,
+            "lastPdfPage": 111,
+            "station": "0226"
+          },
+          "originalLabelLines": [
+            "鹿北村、瓦磘村"
+          ]
+        }
+      ],
+      "variantScopeEvidence": [
+        {
+          "name": "鹿北村",
+          "code": "016",
+          "station": "0226",
+          "scope": "鹿北村",
+          "neighbor": "鹿北村"
+        },
+        {
+          "name": "瓦磘村",
+          "code": "018",
+          "station": "0226",
+          "scope": "瓦磘村山地原住民議員異動至本所",
+          "neighbor": "瓦磘村山地原住民議員異動至本所"
+        }
+      ]
+    }
+  ]
+}

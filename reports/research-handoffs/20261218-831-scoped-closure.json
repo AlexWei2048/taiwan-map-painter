@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "reviewedAtMain": "51050429b03840efec8cffebbf26cc850dcbfadb",
+  "number": 831,
+  "fixedHead": "623c81cd5fd51c0763c0d7873d0c0e97203c5fce",
+  "scope": "2026台北原住民议员第7/8区明确原印统计、所别与异值说明，只结此数据交付。",
+  "initialRelease": {
+    "releasePR": 998,
+    "releaseHead": "0a8391a4510a16e642b887b7014a962666f46d4c",
+    "mergeSha": "b3ee40a1d51cfb732abb640c73458054878e6874",
+    "regressionRun": 49982344604,
+    "visualRun": 49982344512,
+    "pagesRun": 49984117602,
+    "verifyLiveRun": 49984119479
+  },
+  "release": {
+    "releasePR": 1034,
+    "releaseHead": "32e84546b8a02a3ae2d1e4a51cb513f9f573a47d",
+    "mergeSha": "51050429b03840efec8cffebbf26cc850dcbfadb",
+    "regressionRun": 50184410620,
+    "visualRun": 50184410338,
+    "pagesRun": 50186169752,
+    "verifyLiveRun": 50186171340
+  },
+  "earliestEightOriginalZeroGroups": {
+    "rows": 8,
+    "statistics": 32,
+    "unchanged": true
+  },
+  "positiveOriginalGroups": {
+    "rows": 21,
+    "statistics": 84,
+    "combined": 19,
+    "singleAlias": 2,
+    "existingPrecinctValidVotes": 145,
+    "alreadyLive": true
+  },
+  "isolatedWholeVillageZeroLabels": 37,
+  "decision": "当届公文逐一证实另有正数选民进入19组官方合报所，故37项均不得补作逐村零；保留原始标签与统计。糖廍里私用字两票种均按独有原印标签与1331所同口径接入。未暗推边界。",
+  "previouslyCoveredGroups": 883,
+  "oldCoverageRepeated": 0,
+  "archivedResearchFiles": [
+    [
+      "reports/research-handoffs/2026-taipei-indigenous-official-report-unit-statistics.md",
+      "a0a73f0f4759103ae7eae24110c7e97e19b5d6da"
+    ],
+    [
+      "sources/history-expansion/research/2026-taipei-indigenous-official-report-unit-statistics/fetch-inputs.sh",
+      "0ce933026e981f572444795f6dbdbcb879f14cec"
+    ],
+    [
+      "sources/history-expansion/research/2026-taipei-indigenous-official-report-unit-statistics/metrics-and-sources.json",
+      "0903ddb3f9d888c97ab63233f37820090d4d351d"
+    ],
+    [
+      "sources/history-expansion/research/2026-taipei-indigenous-official-report-unit-statistics/new-original-report-unit-statistics.json.gz",
+      "ba135488d5b5d2af998de1a2298365529d5fef94"
+    ],
+    [
+      "sources/history-expansion/research/2026-taipei-indigenous-official-report-unit-statistics/positive-original-reporting-candidate.json",
+      "ca7ab7f7f016ba5f4afb674d3612176d68e80ceb"
+    ],
+    [
+      "sources/history-expansion/research/2026-taipei-indigenous-official-report-unit-statistics/prepare-831-positive-groups.py",
+      "6ce2b4c11eca4245a37c612f281950887368a41f"
+    ],
+    [
+      "sources/history-expansion/research/2026-taipei-indigenous-official-report-unit-statistics/reconcile-cities.py",
+      "919febe93394503de3f884240a3a3c1ed2e0bd70"
+    ],
+    [
+      "sources/history-expansion/research/2026-taipei-indigenous-official-report-unit-statistics/reference-inputs.tsv",
+      "9961fd5dd95901d6ed3707bac2011917b345b1d5"
+    ],
+    [
+      "sources/history-expansion/research/2026-taipei-indigenous-official-report-unit-statistics/scope-and-reporting-differences.json.gz",
+      "9eb2485dbdd5b6a90a86cc3d994fc5918dc408a8"
+    ],
+    [
+      "sources/history-expansion/research/2026-taipei-indigenous-official-report-unit-statistics/verified-scope-addendum.json",
+      "d3c24b31949b9bf0887e08b207cae2347971dc7d"
+    ],
+    [
+      "sources/history-expansion/research/2026-taipei-indigenous-official-report-unit-statistics/verify-831-scope.py",
+      "1320274b4cbd3f72773f121b50b5a7a251de7a1b"
+    ],
+    [
+      "sources/history-expansion/research/2026-taipei-indigenous-official-report-unit-statistics/verify-county.py",
+      "c46f30a3934cfce7c20310a8a758d355d54b39f2"
+    ]
+  ],
+  "publicFiles": [
+    {
+      "path": "assets/village-precincts/2026-council-reporting-extension-831-positive.json",
+      "sha256": "5ada98da91641151be74b54242ddc63e15650d07d2462ee6faaa5a0e8c6b0e6b",
+      "blob": "2b1aa04f930928ab1d713626b487c960e3c43edb"
+    },
+    {
+      "path": "assets/village-precincts/2026-council-reporting-63000-plains-positive-expanded.json",
+      "sha256": "b908e85390e121c1854246f071e0c3f787bc07b3e37c38a7b48f41549c26f339",
+      "blob": "502eca36046961f6bb3ad166ecb865599aa2aa86"
+    },
+    {
+      "path": "assets/village-precincts/2026-council-reporting-63000-mountain-positive-expanded.json",
+      "sha256": "40c8ad2ed2e97fa8148ef6eff8bfcf3291651c42350e08ad1cd87a29b1f66dea",
+      "blob": "ef050366484838dadb8f8d452eea4c858938b2ea"
+    },
+    {
+      "path": "assets/village-precincts/2026-council-reporting-63000-plains.json",
+      "sha256": "95f8a62f3d5dcad7ffd0b62800b9ae7da61dbfa180b9e5dc4a31f9be245203e1",
+      "blob": "ed3160457f1f5868e1d229cbf13f03e4b583dd53"
+    },
+    {
+      "path": "assets/village-precincts/2026-council-reporting-63000-mountain.json",
+      "sha256": "2ea13d49be57494105772173119751dc00979cbbc7a9e61f9ac38cae04bef23e",
+      "blob": "56e9f3637494b688b8e236b8d840188730e70c34"
+    }
+  ],
+  "originalScopeProof": "https://github.com/AlexWei2048/taiwan-map-painter/pull/831#issuecomment-7823529557",
+  "actualLiveReceipt": "https://github.com/AlexWei2048/taiwan-map-painter/pull/831#issuecomment-7824967213",
+  "remainingWithinDelivery": [],
+  "exclusions": [
+    "不填地理ID、边界和当届法定几何、不把整组判给任何单里。",
+    "本次无新票数；释放的是经证明的原印统计粒度，不称全台村里地图完整。"
+  ]
+}

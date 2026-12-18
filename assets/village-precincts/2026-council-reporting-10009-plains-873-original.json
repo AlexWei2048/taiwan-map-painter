@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-28",
+  "office": "council",
+  "grain": "original_printed_reporting_unit_not_legal_village_mapping",
+  "countyCode": "10009",
+  "ballot": "plains",
+  "scopeStatus": "original_printed_reporting_unit_not_legal_village_mapping",
+  "units": [
+    {
+      "reportingKey": "0befdd608a210c38d7a3196a",
+      "researchPR": 873,
+      "researchHead": "0c9079163642b930f1dd3abdb7bdd7629a633afd",
+      "electionDate": "2026-11-28",
+      "countyCode": "10009",
+      "ballot": "plains",
+      "office": "council",
+      "nature": "regular",
+      "contestId": "council:10009:07",
+      "townOfficial": "西螺鎮",
+      "taskId": "village:2026-council-plains:10009",
+      "scopeStatus": "original_printed_reporting_unit_not_legal_village_mapping",
+      "scopeType": "combined_original_village_labels",
+      "originalMembers": [
+        "七座里",
+        "公舘里"
+      ],
+      "unitId": null,
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "oldReportingUnit": null,
+      "allocateToMemberVillage": false,
+      "statisticsAfter": {
+        "registered_voters": 2,
+        "ballots_cast": 1,
+        "valid_votes": 1,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10009:07:002": 0,
+        "council:10009:07:001": 1,
+        "council:10009:07:003": 0
+      },
+      "stationEvidence": [
+        {
+          "station": "0412",
+          "locator": {
+            "table": "縣表3-2",
+            "firstPdfPage": 93,
+            "lastPdfPage": 93,
+            "station": "0412"
+          },
+          "originalLabelLines": [
+            "七座里、公館里"
+          ]
+        }
+      ],
+      "variantScopeEvidence": [
+        {
+          "name": "七座里",
+          "code": "026",
+          "station": "0412",
+          "scope": "七座里",
+          "neighbor": "七座里"
+        },
+        {
+          "name": "公舘里",
+          "code": "027",
+          "station": "0412",
+          "scope": "公舘里平地原住民議員異動至本所",
+          "neighbor": "公舘里平地原住民議員異動至本所"
+        }
+      ]
+    }
+  ]
+}
