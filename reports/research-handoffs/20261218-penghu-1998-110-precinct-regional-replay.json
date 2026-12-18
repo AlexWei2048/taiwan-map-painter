@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "baseline": "8cae773780da03763798bafa8ce425451dae0273",
+  "previousCandidate": "03bca245f8ec65f29e7deac9479da96e19cb6c71",
+  "projectTaskScope": {
+    "date": "1998-12-05",
+    "office": "legislative",
+    "ballot": "regional",
+    "county": "澎湖县",
+    "level": "polling-place"
+  },
+  "candidate": "assets/historical-election-returns/1998-penghu-legislative-regional.json",
+  "sourceComparison": {
+    "cec": "正式现库候选人票及四项统计均对到同届三乡；中选会公报仅作选票身份、分所辖区原证。",
+    "taiwanVotes": "现库电子表与此源关系不作为独立逐所复证。",
+    "nccu": "未取得其直接逐所表，本切片不把未取得当无资料。"
+  },
+  "sourceFingerprints": {
+    "returns": {
+      "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19981225_08.jpg&imgFolder=rb19981225_197",
+      "publication": "路與橋第197期（1998-12-25）",
+      "printedPage": 8,
+      "sha256": "5776f72c98da257f37b7837cd6a31255c0c900d30d4a1478c370bf34dcf14be7",
+      "locator": "印8页列第53–110所。按候选人原印栏、有效 A、无效 B、实投合计 C=A+B、选举人数 G。"
+    },
+    "header": {
+      "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb19981225_09.jpg&imgFolder=rb19981225_197",
+      "printedPage": 9,
+      "sha256": "b50ae962c0ee792448ae840d850a69d2689d5be7e4270f7e685f2e644ca4d4b2",
+      "locator": "印9页顶部列选票表头、县和两乡合计；第1–52所逐所明细。"
+    },
+    "officialScope": {
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/02%E7%AB%8B%E6%B3%95%E5%A7%94%E5%93%A1/087%E5%B9%B4%E7%AC%AC4%E5%B1%86/01%E5%8D%80%E5%9F%9F/27%E6%BE%8E%E6%B9%96%E7%B8%A3/%E6%BE%8E%E6%B9%96%E7%B8%A3%E7%AB%8B%E5%A7%94%E9%81%B8%E8%88%89.pdf#page=1",
+      "sha256": "78596177958dba55a6dd1226512492abb716abbd238626dfd4bdec9c29c58030",
+      "pdfPage": 1,
+      "locator": "左下投开票所设置地点一览表四段（1–28、29–55、56–82、83–110）；逐列核实编号、村里和所辖邻别。"
+    }
+  },
+  "coverage": {
+    "precincts": 110,
+    "originalCandidateVoteCells": 330,
+    "originalCoreStatistics": 440,
+    "officialNeighborRangeGroups": 111,
+    "villageLabels": 97,
+    "multiStationVillageLabels": 12,
+    "priorReplayedSlice": 28,
+    "newlyResolvedSlice": 82
+  },
+  "comparisons": {
+    "county": {
+      "candidateVotes": [
+        22342,
+        11079,
+        2169
+      ],
+      "statistics": [
+        64104,
+        36081,
+        35590,
+        491
+      ]
+    },
+    "townCandidatesMatched": 18,
+    "townCoreStatisticsMatched": 24,
+    "countyExistingValuesUnchanged": true,
+    "countyStatsAsset": "assets/history-legislative-turnout-1998.json",
+    "countyVotesAsset": "assets/history-legislative-1998.json"
+  },
+  "remaining": [
+    "原刊为同期刊载票表，未获得县选委会独立签章逐所电子原档；正式上级总数并非第二份逐所证据。",
+    "原住民票不在范围；不把辖邻与当届村里空间边界混同，不生成历史图形。"
+  ],
+  "replay": "分别核对两张原印票表和当届公报源文件SHA-256；逐栏读取7个字段，执行 node --test tests/history-legislative-1998-penghu-precinct-archive.test.cjs"
+}
