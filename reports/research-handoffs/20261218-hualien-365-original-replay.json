@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "kind": "by-election-precinct-scope-only",
+  "reviewedMain": "c702998ff47646aa3dd0e206c621f810779a192b",
+  "researchPR": 365,
+  "researchHead": "726b53a6958621e56b193eac86abe3b648a9dd41",
+  "contestId": "by:council:2019-10-26:花莲县:8",
+  "expectedFormalPath": "assets/history-by-elections.json",
+  "expectedCurrent": {
+    "precinctScopeEvidence": null
+  },
+  "candidateScope": {
+    "source": "https://web.cec.gov.tw/api/file/a35c21d9-0dc6-4ee6-abea-0055f49b73d1.pdf#page=2",
+    "sourceSha256": "78b2eb88e4c34789111d9e5af6933738ace3723a116c06f6a51a878ec15f9821",
+    "pdfPage": 2,
+    "precinctCount": 28,
+    "precinctCounts": {
+      "花蓮市": 3,
+      "新城鄉": 3,
+      "秀林鄉": 18,
+      "吉安鄉": 3,
+      "壽豐鄉": 1
+    },
+    "distinctTownVillageLabels": 94,
+    "stationVillageLinks": 103,
+    "scopeGroups": {
+      "singleVillage": 18,
+      "multipleVillages": 10
+    },
+    "evidenceLevel": "official-bulletin-independently-replayed",
+    "evidenceReport": "sources/history-expansion/research/2019-hualien-council-byelection-bulletin/polling-jurisdiction.json",
+    "researchPR": 365
+  },
+  "replay": {
+    "argv": [
+      "python3",
+      "extract-village-scope.py",
+      "bulletin.pdf",
+      "--out",
+      "replay.json"
+    ],
+    "originalSha256Verified": true,
+    "candidateSha256": "2f55c411957f30cc8892c27c5a65b169108445e7f71fee7cd3b844d0cc789488",
+    "byteEqual": true,
+    "allDistrictVotes": [
+      2730,
+      3308
+    ],
+    "allDistrictCoreFields": [
+      15693,
+      6098,
+      6038,
+      60
+    ],
+    "resultsSha256": "ff9cdefea732f33285e8028f2994dc6089d4bddb9abc44c25bb8820d02ab9c1d",
+    "stationCountCorroboration": {
+      "source": "https://web.cec.gov.tw/api/file/a98d6185-141d-4765-aece-46b3aad00913.pdf",
+      "locator": "案號2-4；投開票所應置監察員名額基準案",
+      "independentInstitution": false
+    }
+  },
+  "notAccepted": [
+    "station votes",
+    "town vote and turnout totals",
+    "village codes and geometry",
+    "allocation of multi-village station totals"
+  ],
+  "runtimeDataChanged": false
+}
