@@ -150,17 +150,17 @@ function annotateAssembly1991InitialWinners(rows,proof){
  return result;
 }
 function annotateAssembly1991Central169(rows,s){
- if(!s||s.researchHead!=='ff517bf72b373acff18f676221075c94ddd1ca09'||s.sourceSha256!=='a6bc1c0073cdd08521f45735bf06dcc9c2c631078917ea01ff880bd37d7f18bb'||s.entries?.length!==71||s.held?.length!==4)throw Error('1991中央首次当选补件口径错误');
+ if(!s||s.researchHead!=='ff517bf72b373acff18f676221075c94ddd1ca09'||s.sourceSha256!=='a6bc1c0073cdd08521f45735bf06dcc9c2c631078917ea01ff880bd37d7f18bb'||s.entries?.length!==74||s.held?.length!==4)throw Error('1991中央首次当选补件口径错误');
  const out=rows.map(r=>({...r})),used=new Set(),counts={};
  const sources={
  'sources/history-expansion/national-assembly-1991-taoyuan-taichung-changhua-secondary-staging.json':36,
  'sources/history-expansion/national-assembly-1991-central-four-counties-secondary-staging.json':25,
- 'sources/history-expansion/national-assembly-1991-five-counties-secondary-staging.json':4,
+ 'sources/history-expansion/national-assembly-1991-five-counties-secondary-staging.json':7,
  'sources/history-expansion/national-assembly-1991-south-and-taichung-city-secondary-staging.json':6};
- const allow={'sources/history-expansion/national-assembly-1991-central-winner-review.json':48,'sources/history-expansion/research/1991-assembly-gazette-winners-page49/evidence.json':23},e={};
+ const allow={'sources/history-expansion/national-assembly-1991-central-winner-review.json':48,'sources/history-expansion/research/1991-assembly-gazette-winners-page49/evidence.json':23,'reports/research-handoffs/20261218-515-chiayi-initial-winners.json':3},e={};
  for(const x of s.entries){
   const label=x.district===null?x.county:'第'+x.district+'选区';
-  if(!Object.hasOwn(sources,x.sourcePath)||!Object.hasOwn(allow,x.proofPath)||x.elected!==true||!Number.isInteger(x.number)||x.number<1||!Number.isSafeInteger(x.votes)||x.votes<=0||![3,4,5,6].includes(x.pdfPage)||x.printedPage!==x.pdfPage+46)throw Error('1991中央首次当选补件键错误');
+  if(!Object.hasOwn(sources,x.sourcePath)||!Object.hasOwn(allow,x.proofPath)||x.elected!==true||!Number.isInteger(x.number)||x.number<1||!Number.isSafeInteger(x.votes)||x.votes<=0||!(x.proofPath==='reports/research-handoffs/20261218-515-chiayi-initial-winners.json'?x.pdfPage===8&&x.county==='嘉義市'&&x.district===null:[3,4,5,6].includes(x.pdfPage))||x.printedPage!==x.pdfPage+46)throw Error('1991中央首次当选补件键错误');
   const hit=out.filter(r=>r.ballot==='regional'&&r.county===x.county&&r.district===label&&r.number===x.number&&r.name===x.name&&r.votes===x.votes&&r.sourcePath===x.sourcePath);
   if(hit.length!==1||used.has(hit[0])||hit[0].elected!==null||hit[0].reportedElected!==true||!hit[0].sourceStatus.startsWith('二手票表'))throw Error('1991中央首次当选补件核验不符：'+x.name);
   const r=hit[0];used.add(r);counts[x.sourcePath]=(counts[x.sourcePath]??0)+1;e[x.proofPath]=(e[x.proofPath]??0)+1;
