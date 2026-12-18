@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "scope": "Verified generation receipt only. No data or workflow changes in this synchronization commit.",
+  "researchPR": 638,
+  "releasePR": 1041,
+  "base": "982a5f51c6a46c2aea1587c722bc31d521364968",
+  "preparedSeed": "f5148ebaf8e9903dc4f397b19f333998956415bc",
+  "generatedHead": "6f817a7d2f096590faeaca8088edaaa9ad3fa2fb",
+  "reportWorkflowRun": 50210685539,
+  "migrationPreflightRun": 50210685552,
+  "generatedPaths": [
+    "reports/backfill-task-library.json",
+    "reports/core-aggregate-completeness-20261202.json",
+    "reports/core-completeness-remaining-20261202.json",
+    "reports/data-backfill-priority.json",
+    "reports/data-completeness.json",
+    "reports/data-completeness.matrix.json",
+    "reports/data-completeness.md"
+  ],
+  "blockedGeneratedRun": {
+    "id": 50210862908,
+    "actor": "github-actions[bot]",
+    "conclusion": "action_required"
+  },
+  "verification": "Run normal PR regressions on the resulting exact head. Do not use previous results to merge."
+}
