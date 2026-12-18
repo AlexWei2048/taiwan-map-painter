@@ -1,0 +1,512 @@
+{
+  "schemaVersion": 1,
+  "researchPR": 540,
+  "researchHead": "eb67a1bf181aa3591b9cdd259d498bb87ee5c139",
+  "base": "6b67dd2dec5d17cec914d59aafa900588aa0dc9d",
+  "targetAsset": "assets/history-by-elections.json",
+  "assetGitBlob": "aac7d715659c8523ec55be734c758b2c156a91cc",
+  "status": "partially_adopted_and_remaining_not_inferable",
+  "adopted": {
+    "contest": "by:legislative:1997-11-29:嘉义市:all",
+    "viaResearchPR": 555,
+    "ballotNumbers": [
+      {
+        "name": "蔡同榮",
+        "ballotNumber": 1,
+        "votes": 63801,
+        "source": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/086%E5%B9%B4/18%E5%98%89%E7%BE%A9%E5%B8%82%E5%B8%82%E9%95%B7.pdf#page=1",
+        "sourceSha256": "a68542fd9d7e6a316f067fe2f7c6287035bd0d98fb4f05cc86084504b79ea4fa"
+      },
+      {
+        "name": "黃敏惠",
+        "ballotNumber": 2,
+        "votes": 50616,
+        "source": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/086%E5%B9%B4/18%E5%98%89%E7%BE%A9%E5%B8%82%E5%B8%82%E9%95%B7.pdf#page=1",
+        "sourceSha256": "a68542fd9d7e6a316f067fe2f7c6287035bd0d98fb4f05cc86084504b79ea4fa"
+      }
+    ],
+    "provenanceLimitation": "Existing candidate field is based on the official bulletin inspection in #555; not a new image replay."
+  },
+  "remaining": {
+    "contest": "by:council:2024-04-13:台中市:15",
+    "proofOfficialElectorate": "https://web.cec.gov.tw/api/file/d00d20c1-de98-4d1f-98bc-a99e802d4224.pdf",
+    "countyOfficialTotal": {
+      "electorate": 10851,
+      "ballots": 2312,
+      "valid": 2300,
+      "invalid": 12
+    },
+    "precinctCount": 35,
+    "totalEligibleMinusValid": 8551,
+    "definition": "Ranges are feasibility bounds only, not factual precinct returns. Each of 29 districts can hold all 12 invalid ballots under the available constraints; none uniquely resolves.",
+    "districts": [
+      {
+        "name": "大甲區",
+        "code": "66000110",
+        "officialElectorate": 115,
+        "validFromExistingVotes": 10,
+        "ballots": null,
+        "invalid": null,
+        "possibleInvalidOnlyForTriage": [
+          0,
+          12
+        ],
+        "possibleBallotsOnlyForTriage": [
+          10,
+          22
+        ]
+      },
+      {
+        "name": "大安區",
+        "code": "66000220",
+        "officialElectorate": 26,
+        "validFromExistingVotes": 4,
+        "ballots": null,
+        "invalid": null,
+        "possibleInvalidOnlyForTriage": [
+          0,
+          12
+        ],
+        "possibleBallotsOnlyForTriage": [
+          4,
+          16
+        ]
+      },
+      {
+        "name": "外埔區",
+        "code": "66000210",
+        "officialElectorate": 82,
+        "validFromExistingVotes": 15,
+        "ballots": null,
+        "invalid": null,
+        "possibleInvalidOnlyForTriage": [
+          0,
+          12
+        ],
+        "possibleBallotsOnlyForTriage": [
+          15,
+          27
+        ]
+      },
+      {
+        "name": "清水區",
+        "code": "66000120",
+        "officialElectorate": 278,
+        "validFromExistingVotes": 60,
+        "ballots": null,
+        "invalid": null,
+        "possibleInvalidOnlyForTriage": [
+          0,
+          12
+        ],
+        "possibleBallotsOnlyForTriage": [
+          60,
+          72
+        ]
+      },
+      {
+        "name": "梧棲區",
+        "code": "66000140",
+        "officialElectorate": 461,
+        "validFromExistingVotes": 126,
+        "ballots": null,
+        "invalid": null,
+        "possibleInvalidOnlyForTriage": [
+          0,
+          12
+        ],
+        "possibleBallotsOnlyForTriage": [
+          126,
+          138
+        ]
+      },
+      {
+        "name": "沙鹿區",
+        "code": "66000130",
+        "officialElectorate": 402,
+        "validFromExistingVotes": 94,
+        "ballots": null,
+        "invalid": null,
+        "possibleInvalidOnlyForTriage": [
+          0,
+          12
+        ],
+        "possibleBallotsOnlyForTriage": [
+          94,
+          106
+        ]
+      },
+      {
+        "name": "龍井區",
+        "code": "66000250",
+        "officialElectorate": 443,
+        "validFromExistingVotes": 123,
+        "ballots": null,
+        "invalid": null,
+        "possibleInvalidOnlyForTriage": [
+          0,
+          12
+        ],
+        "possibleBallotsOnlyForTriage": [
+          123,
+          135
+        ]
+      },
+      {
+        "name": "大肚區",
+        "code": "66000240",
+        "officialElectorate": 603,
+        "validFromExistingVotes": 171,
+        "ballots": null,
+        "invalid": null,
+        "possibleInvalidOnlyForTriage": [
+          0,
+          12
+        ],
+        "possibleBallotsOnlyForTriage": [
+          171,
+          183
+        ]
+      },
+      {
+        "name": "烏日區",
+        "code": "66000230",
+        "officialElectorate": 303,
+        "validFromExistingVotes": 42,
+        "ballots": null,
+        "invalid": null,
+        "possibleInvalidOnlyForTriage": [
+          0,
+          12
+        ],
+        "possibleBallotsOnlyForTriage": [
+          42,
+          54
+        ]
+      },
+      {
+        "name": "后里區",
+        "code": "66000150",
+        "officialElectorate": 206,
+        "validFromExistingVotes": 46,
+        "ballots": null,
+        "invalid": null,
+        "possibleInvalidOnlyForTriage": [
+          0,
+          12
+        ],
+        "possibleBallotsOnlyForTriage": [
+          46,
+          58
+        ]
+      },
+      {
+        "name": "豐原區",
+        "code": "66000090",
+        "officialElectorate": 444,
+        "validFromExistingVotes": 82,
+        "ballots": null,
+        "invalid": null,
+        "possibleInvalidOnlyForTriage": [
+          0,
+          12
+        ],
+        "possibleBallotsOnlyForTriage": [
+          82,
+          94
+        ]
+      },
+      {
+        "name": "神岡區",
+        "code": "66000160",
+        "officialElectorate": 317,
+        "validFromExistingVotes": 86,
+        "ballots": null,
+        "invalid": null,
+        "possibleInvalidOnlyForTriage": [
+          0,
+          12
+        ],
+        "possibleBallotsOnlyForTriage": [
+          86,
+          98
+        ]
+      },
+      {
+        "name": "大雅區",
+        "code": "66000180",
+        "officialElectorate": 761,
+        "validFromExistingVotes": 285,
+        "ballots": null,
+        "invalid": null,
+        "possibleInvalidOnlyForTriage": [
+          0,
+          12
+        ],
+        "possibleBallotsOnlyForTriage": [
+          285,
+          297
+        ]
+      },
+      {
+        "name": "潭子區",
+        "code": "66000170",
+        "officialElectorate": 519,
+        "validFromExistingVotes": 109,
+        "ballots": null,
+        "invalid": null,
+        "possibleInvalidOnlyForTriage": [
+          0,
+          12
+        ],
+        "possibleBallotsOnlyForTriage": [
+          109,
+          121
+        ]
+      },
+      {
+        "name": "西屯區",
+        "code": "66000060",
+        "officialElectorate": 697,
+        "validFromExistingVotes": 99,
+        "ballots": null,
+        "invalid": null,
+        "possibleInvalidOnlyForTriage": [
+          0,
+          12
+        ],
+        "possibleBallotsOnlyForTriage": [
+          99,
+          111
+        ]
+      },
+      {
+        "name": "南屯區",
+        "code": "66000070",
+        "officialElectorate": 467,
+        "validFromExistingVotes": 82,
+        "ballots": null,
+        "invalid": null,
+        "possibleInvalidOnlyForTriage": [
+          0,
+          12
+        ],
+        "possibleBallotsOnlyForTriage": [
+          82,
+          94
+        ]
+      },
+      {
+        "name": "北屯區",
+        "code": "66000080",
+        "officialElectorate": 1008,
+        "validFromExistingVotes": 139,
+        "ballots": null,
+        "invalid": null,
+        "possibleInvalidOnlyForTriage": [
+          0,
+          12
+        ],
+        "possibleBallotsOnlyForTriage": [
+          139,
+          151
+        ]
+      },
+      {
+        "name": "北區",
+        "code": "66000050",
+        "officialElectorate": 434,
+        "validFromExistingVotes": 52,
+        "ballots": null,
+        "invalid": null,
+        "possibleInvalidOnlyForTriage": [
+          0,
+          12
+        ],
+        "possibleBallotsOnlyForTriage": [
+          52,
+          64
+        ]
+      },
+      {
+        "name": "中區",
+        "code": "66000010",
+        "officialElectorate": 30,
+        "validFromExistingVotes": 2,
+        "ballots": null,
+        "invalid": null,
+        "possibleInvalidOnlyForTriage": [
+          0,
+          12
+        ],
+        "possibleBallotsOnlyForTriage": [
+          2,
+          14
+        ]
+      },
+      {
+        "name": "西區",
+        "code": "66000040",
+        "officialElectorate": 176,
+        "validFromExistingVotes": 11,
+        "ballots": null,
+        "invalid": null,
+        "possibleInvalidOnlyForTriage": [
+          0,
+          12
+        ],
+        "possibleBallotsOnlyForTriage": [
+          11,
+          23
+        ]
+      },
+      {
+        "name": "東區",
+        "code": "66000020",
+        "officialElectorate": 170,
+        "validFromExistingVotes": 27,
+        "ballots": null,
+        "invalid": null,
+        "possibleInvalidOnlyForTriage": [
+          0,
+          12
+        ],
+        "possibleBallotsOnlyForTriage": [
+          27,
+          39
+        ]
+      },
+      {
+        "name": "南區",
+        "code": "66000030",
+        "officialElectorate": 313,
+        "validFromExistingVotes": 38,
+        "ballots": null,
+        "invalid": null,
+        "possibleInvalidOnlyForTriage": [
+          0,
+          12
+        ],
+        "possibleBallotsOnlyForTriage": [
+          38,
+          50
+        ]
+      },
+      {
+        "name": "太平區",
+        "code": "66000270",
+        "officialElectorate": 1173,
+        "validFromExistingVotes": 300,
+        "ballots": null,
+        "invalid": null,
+        "possibleInvalidOnlyForTriage": [
+          0,
+          12
+        ],
+        "possibleBallotsOnlyForTriage": [
+          300,
+          312
+        ]
+      },
+      {
+        "name": "大里區",
+        "code": "66000280",
+        "officialElectorate": 728,
+        "validFromExistingVotes": 132,
+        "ballots": null,
+        "invalid": null,
+        "possibleInvalidOnlyForTriage": [
+          0,
+          12
+        ],
+        "possibleBallotsOnlyForTriage": [
+          132,
+          144
+        ]
+      },
+      {
+        "name": "霧峰區",
+        "code": "66000260",
+        "officialElectorate": 312,
+        "validFromExistingVotes": 79,
+        "ballots": null,
+        "invalid": null,
+        "possibleInvalidOnlyForTriage": [
+          0,
+          12
+        ],
+        "possibleBallotsOnlyForTriage": [
+          79,
+          91
+        ]
+      },
+      {
+        "name": "東勢區",
+        "code": "66000100",
+        "officialElectorate": 100,
+        "validFromExistingVotes": 17,
+        "ballots": null,
+        "invalid": null,
+        "possibleInvalidOnlyForTriage": [
+          0,
+          12
+        ],
+        "possibleBallotsOnlyForTriage": [
+          17,
+          29
+        ]
+      },
+      {
+        "name": "石岡區",
+        "code": "66000200",
+        "officialElectorate": 26,
+        "validFromExistingVotes": 5,
+        "ballots": null,
+        "invalid": null,
+        "possibleInvalidOnlyForTriage": [
+          0,
+          12
+        ],
+        "possibleBallotsOnlyForTriage": [
+          5,
+          17
+        ]
+      },
+      {
+        "name": "新社區",
+        "code": "66000190",
+        "officialElectorate": 61,
+        "validFromExistingVotes": 18,
+        "ballots": null,
+        "invalid": null,
+        "possibleInvalidOnlyForTriage": [
+          0,
+          12
+        ],
+        "possibleBallotsOnlyForTriage": [
+          18,
+          30
+        ]
+      },
+      {
+        "name": "和平區",
+        "code": "66000290",
+        "officialElectorate": 196,
+        "validFromExistingVotes": 46,
+        "ballots": null,
+        "invalid": null,
+        "possibleInvalidOnlyForTriage": [
+          0,
+          12
+        ],
+        "possibleBallotsOnlyForTriage": [
+          46,
+          58
+        ]
+      }
+    ],
+    "releaseEligibleNewVoteOrStatFields": 0,
+    "nextEvidence": "Find readable official precinct returns or the complete invalid-vote column in the official counting recording; use the existing 35-to-29 electorate mapping and reconcile the whole contest."
+  },
+  "closureApproved": false
+}
