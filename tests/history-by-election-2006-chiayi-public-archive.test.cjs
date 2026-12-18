@@ -4,10 +4,10 @@ const data=require('../assets/history-by-elections.json'),core=require('../histo
 const id='by:legislative:2006-03-11:嘉义市:all', path='assets/historical-by-election-returns/2006-chiayi-city-legislative.json';
 const c=data.contests.find(x=>x.id===id);
 test('2006 Chiayi by-election links only the matching, fixed polling-station archive',()=>{
-  const link=core.precinctArchiveReference(c);
+  const link=core.chiayiPrecinctArchiveReference(c);
   a.equal(link?.path,path);a.equal(link?.count,189);a.match(link?.label,/嘉义市/);
   for(const mutate of [x=>x.date='2006-03-12',x=>x.precinctReturnEvidence.sourceSha256='a'.repeat(64),x=>x.precinctReturnEvidence.precinctCount=188,x=>x.turnout.valid--,x=>x.candidates[1].votes--]){
-    const wrong=structuredClone(c);mutate(wrong);a.equal(core.precinctArchiveReference(wrong),null);
+    const wrong=structuredClone(c);mutate(wrong);a.equal(core.chiayiPrecinctArchiveReference(wrong),null);
   }
 });
 test('all 189 public rows reconcile individually, by district, and citywide, with no ballot-control fields',()=>{

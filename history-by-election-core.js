@@ -117,8 +117,8 @@
   ['by:legislative:2010-01-09:台中县:3',170],
   ['by:legislative:2010-02-27:桃園县:3',158]
  ]);
- function precinctArchiveReference(c){
-  if(c?.id==='by:legislative:2006-03-11:嘉义市:all'){
+ function chiayiPrecinctArchiveReference(c){
+  if(c?.id!=='by:legislative:2006-03-11:嘉义市:all')return null;
    const e=c.precinctReturnEvidence,t=e?.totals,source='https://web.cec.gov.tw/api/file/02bffdfa-fbb4-4392-b6dc-085049e6b9f7.pdf';
    const rows=c.candidates?.slice().sort((a,b)=>a.number-b.number);
    if(c.date!=='2006-03-11'||c.nature!=='by-election'||c.office!=='legislative'||c.county!=='嘉义市'||c.electorate!=='regional'||e?.source!==source||
@@ -127,7 +127,8 @@
       rows?.length!==2||t.candidateVotes?.length!==2||
       ![['陳麗貞',39841],['江義雄',42879]].every(([name,v],i)=>rows[i].number===i+1&&rows[i].name===name&&rows[i].votes===v&&t.candidateVotes[i]===v))return null;
    return {path:'assets/historical-by-election-returns/2006-chiayi-city-legislative.json',source,count:189,label:'下载嘉义市补选逐所票表（JSON）'};
-  }
+ }
+ function precinctArchiveReference(c){
   const count=precinctArchiveCounts2010.get(c?.id),e=c?.precinctReturnEvidence,t=e?.totals;
   if(!count||!e||e.evidenceReport!==precinctArchive2010||e.precinctCount!==count||e.researchPR!==314||
      !/^https:\/\/web\.cec\.gov\.tw\/api\/file\/[0-9a-f-]+\.pdf#page=\d+$/.test(e.source||'')||
@@ -391,5 +392,5 @@
   const records=scope.filter(r=>!status||status==='gaps'&&(r.status!=='core'||r.town==='pending'||r.sourceReview==='pending'||['number','gender','incumbent','party'].some(k=>r[k].checked<r[k].expected))||r.status===status);
   return {catalogStatus:scope.length?'recorded':'unverified',stats:coverageStats(scope),records};
  }
- return {scopeStart,inScope,activeManifest,offices,validate,precinctArchiveReference,years,contestsFor,latestForMap,candidateRows,overviewData,coverage,mapStatus,completeness,coverageSelection};
+ return {scopeStart,inScope,activeManifest,offices,validate,precinctArchiveReference,chiayiPrecinctArchiveReference,years,contestsFor,latestForMap,candidateRows,overviewData,coverage,mapStatus,completeness,coverageSelection};
 });

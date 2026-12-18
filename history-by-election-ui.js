@@ -223,7 +223,7 @@
   if(c.electorateEvidence){const e=c.electorateEvidence;source.append(' · ',official(e.byElectionSource?'补选选区类型公告':'同届选区类型依据',e.byElectionSource||e.source));if(!e.byElectionSource)source.append('（同届定期选举选区匹配）')}
   if(c.town_scope_source)source.append(' · ',official('单一乡镇范围依据',c.town_scope_source));
   result.append(source);
-  const archive=!town&&core.precinctArchiveReference(c);
+  const archive=!town&&(core.precinctArchiveReference(c)||core.chiayiPrecinctArchiveReference(c));
   if(archive){
    const note=el('p','已归档 '+fmt(archive.count)+' 个投开票所的原始票表；不代表村里票表或历史边界已完整核实。','data-help');
    const link=el('a',archive.label||'查看2010年三场补选逐所档案（JSON）');
