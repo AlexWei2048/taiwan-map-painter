@@ -1,0 +1,2032 @@
+{
+  "schemaVersion": 1,
+  "publicationStatus": "precinct-download-only",
+  "scope": "polling-station-not-village",
+  "electionDate": "2020-01-11",
+  "county": "澎湖县",
+  "office": "legislative",
+  "ballot": "regional",
+  "contestId": "legislative:2020:regional:澎湖县:澎湖县第01选区",
+  "source": {
+    "url": "https://web.cec.gov.tw/api/file/d50b1ff2-547e-4187-a489-f3f3fd05a3da.pdf",
+    "sha256": "098d316172eb5d037ec86355cf94bb3ef76341fa283c61b3875043c935bcce2d",
+    "kind": "county_election_commission_reference_copy",
+    "researchPR": 379,
+    "researchHead": "c6151a797beab7f0d341decdc6a7891da4cfa1c8",
+    "pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ]
+  },
+  "candidates": [
+    {
+      "ballot": 1,
+      "name": "吕应宏",
+      "id": "legislative:2020:regional:澎湖县:澎湖县第01选区:1:吕应宏"
+    },
+    {
+      "ballot": 2,
+      "name": "欧中慨",
+      "id": "legislative:2020:regional:澎湖县:澎湖县第01选区:2:欧中慨"
+    },
+    {
+      "ballot": 3,
+      "name": "杨曜",
+      "id": "legislative:2020:regional:澎湖县:澎湖县第01选区:3:杨曜"
+    }
+  ],
+  "townTotals": {
+    "马公市": {
+      "votes": [
+        435,
+        14134,
+        17130
+      ],
+      "electorate": 51293,
+      "ballots": 32537,
+      "valid": 31699,
+      "invalid": 838
+    },
+    "湖西乡": {
+      "votes": [
+        75,
+        3098,
+        4262
+      ],
+      "electorate": 12767,
+      "ballots": 7592,
+      "valid": 7435,
+      "invalid": 157
+    },
+    "白沙乡": {
+      "votes": [
+        37,
+        2159,
+        2051
+      ],
+      "electorate": 8388,
+      "ballots": 4314,
+      "valid": 4247,
+      "invalid": 67
+    },
+    "西屿乡": {
+      "votes": [
+        59,
+        1643,
+        1962
+      ],
+      "electorate": 7106,
+      "ballots": 3801,
+      "valid": 3664,
+      "invalid": 137
+    },
+    "望安乡": {
+      "votes": [
+        20,
+        662,
+        828
+      ],
+      "electorate": 4503,
+      "ballots": 1555,
+      "valid": 1510,
+      "invalid": 45
+    },
+    "七美乡": {
+      "votes": [
+        27,
+        636,
+        504
+      ],
+      "electorate": 3230,
+      "ballots": 1214,
+      "valid": 1167,
+      "invalid": 47
+    }
+  },
+  "countyTotals": {
+    "votes": [
+      653,
+      22332,
+      26737
+    ],
+    "electorate": 87287,
+    "ballots": 51013,
+    "valid": 49722,
+    "invalid": 1291
+  },
+  "rows": [
+    {
+      "station": "0001",
+      "town": "马公市",
+      "villageLabelAsPrinted": "復興里",
+      "villageId": null,
+      "ballotVotes": [
+        6,
+        119,
+        154
+      ],
+      "electorate": 486,
+      "ballots": 289,
+      "valid": 279,
+      "invalid": 10,
+      "pdfPage": 2
+    },
+    {
+      "station": "0002",
+      "town": "马公市",
+      "villageLabelAsPrinted": "長安里",
+      "villageId": null,
+      "ballotVotes": [
+        11,
+        153,
+        194
+      ],
+      "electorate": 540,
+      "ballots": 363,
+      "valid": 358,
+      "invalid": 5,
+      "pdfPage": 2
+    },
+    {
+      "station": "0003",
+      "town": "马公市",
+      "villageLabelAsPrinted": "中央里",
+      "villageId": null,
+      "ballotVotes": [
+        5,
+        151,
+        161
+      ],
+      "electorate": 518,
+      "ballots": 324,
+      "valid": 317,
+      "invalid": 7,
+      "pdfPage": 2
+    },
+    {
+      "station": "0004",
+      "town": "马公市",
+      "villageLabelAsPrinted": "啟明里",
+      "villageId": null,
+      "ballotVotes": [
+        12,
+        202,
+        355
+      ],
+      "electorate": 867,
+      "ballots": 584,
+      "valid": 569,
+      "invalid": 15,
+      "pdfPage": 2
+    },
+    {
+      "station": "0005",
+      "town": "马公市",
+      "villageLabelAsPrinted": "重慶里",
+      "villageId": null,
+      "ballotVotes": [
+        20,
+        270,
+        355
+      ],
+      "electorate": 975,
+      "ballots": 665,
+      "valid": 645,
+      "invalid": 20,
+      "pdfPage": 2
+    },
+    {
+      "station": "0006",
+      "town": "马公市",
+      "villageLabelAsPrinted": "中興里",
+      "villageId": null,
+      "ballotVotes": [
+        5,
+        213,
+        248
+      ],
+      "electorate": 738,
+      "ballots": 481,
+      "valid": 466,
+      "invalid": 15,
+      "pdfPage": 2
+    },
+    {
+      "station": "0007",
+      "town": "马公市",
+      "villageLabelAsPrinted": "光復里",
+      "villageId": null,
+      "ballotVotes": [
+        5,
+        211,
+        336
+      ],
+      "electorate": 902,
+      "ballots": 569,
+      "valid": 552,
+      "invalid": 17,
+      "pdfPage": 2
+    },
+    {
+      "station": "0008",
+      "town": "马公市",
+      "villageLabelAsPrinted": "光復里",
+      "villageId": null,
+      "ballotVotes": [
+        8,
+        284,
+        273
+      ],
+      "electorate": 967,
+      "ballots": 588,
+      "valid": 565,
+      "invalid": 23,
+      "pdfPage": 2
+    },
+    {
+      "station": "0009",
+      "town": "马公市",
+      "villageLabelAsPrinted": "光明里",
+      "villageId": null,
+      "ballotVotes": [
+        8,
+        347,
+        327
+      ],
+      "electorate": 1159,
+      "ballots": 702,
+      "valid": 682,
+      "invalid": 20,
+      "pdfPage": 2
+    },
+    {
+      "station": "0010",
+      "town": "马公市",
+      "villageLabelAsPrinted": "光榮里",
+      "villageId": null,
+      "ballotVotes": [
+        10,
+        526,
+        300
+      ],
+      "electorate": 1355,
+      "ballots": 863,
+      "valid": 836,
+      "invalid": 27,
+      "pdfPage": 2
+    },
+    {
+      "station": "0011",
+      "town": "马公市",
+      "villageLabelAsPrinted": "光榮里",
+      "villageId": null,
+      "ballotVotes": [
+        14,
+        424,
+        431
+      ],
+      "electorate": 1337,
+      "ballots": 897,
+      "valid": 869,
+      "invalid": 28,
+      "pdfPage": 2
+    },
+    {
+      "station": "0012",
+      "town": "马公市",
+      "villageLabelAsPrinted": "光榮里",
+      "villageId": null,
+      "ballotVotes": [
+        11,
+        412,
+        395
+      ],
+      "electorate": 1279,
+      "ballots": 835,
+      "valid": 818,
+      "invalid": 17,
+      "pdfPage": 2
+    },
+    {
+      "station": "0013",
+      "town": "马公市",
+      "villageLabelAsPrinted": "朝陽里",
+      "villageId": null,
+      "ballotVotes": [
+        8,
+        368,
+        378
+      ],
+      "electorate": 1216,
+      "ballots": 782,
+      "valid": 754,
+      "invalid": 28,
+      "pdfPage": 2
+    },
+    {
+      "station": "0014",
+      "town": "马公市",
+      "villageLabelAsPrinted": "朝陽里",
+      "villageId": null,
+      "ballotVotes": [
+        9,
+        291,
+        390
+      ],
+      "electorate": 1140,
+      "ballots": 704,
+      "valid": 690,
+      "invalid": 14,
+      "pdfPage": 2
+    },
+    {
+      "station": "0015",
+      "town": "马公市",
+      "villageLabelAsPrinted": "朝陽里",
+      "villageId": null,
+      "ballotVotes": [
+        11,
+        379,
+        449
+      ],
+      "electorate": 1324,
+      "ballots": 854,
+      "valid": 839,
+      "invalid": 15,
+      "pdfPage": 2
+    },
+    {
+      "station": "0016",
+      "town": "马公市",
+      "villageLabelAsPrinted": "朝陽里",
+      "villageId": null,
+      "ballotVotes": [
+        12,
+        394,
+        458
+      ],
+      "electorate": 1317,
+      "ballots": 892,
+      "valid": 864,
+      "invalid": 28,
+      "pdfPage": 2
+    },
+    {
+      "station": "0017",
+      "town": "马公市",
+      "villageLabelAsPrinted": "陽明里",
+      "villageId": null,
+      "ballotVotes": [
+        6,
+        278,
+        392
+      ],
+      "electorate": 1127,
+      "ballots": 702,
+      "valid": 676,
+      "invalid": 26,
+      "pdfPage": 2
+    },
+    {
+      "station": "0018",
+      "town": "马公市",
+      "villageLabelAsPrinted": "陽明里",
+      "villageId": null,
+      "ballotVotes": [
+        12,
+        305,
+        402
+      ],
+      "electorate": 1212,
+      "ballots": 748,
+      "valid": 719,
+      "invalid": 29,
+      "pdfPage": 2
+    },
+    {
+      "station": "0019",
+      "town": "马公市",
+      "villageLabelAsPrinted": "重光里",
+      "villageId": null,
+      "ballotVotes": [
+        15,
+        363,
+        529
+      ],
+      "electorate": 1427,
+      "ballots": 925,
+      "valid": 907,
+      "invalid": 18,
+      "pdfPage": 2
+    },
+    {
+      "station": "0020",
+      "town": "马公市",
+      "villageLabelAsPrinted": "西衛里",
+      "villageId": null,
+      "ballotVotes": [
+        11,
+        326,
+        345
+      ],
+      "electorate": 1110,
+      "ballots": 707,
+      "valid": 682,
+      "invalid": 25,
+      "pdfPage": 2
+    },
+    {
+      "station": "0021",
+      "town": "马公市",
+      "villageLabelAsPrinted": "西衛里",
+      "villageId": null,
+      "ballotVotes": [
+        5,
+        384,
+        472
+      ],
+      "electorate": 1289,
+      "ballots": 887,
+      "valid": 861,
+      "invalid": 26,
+      "pdfPage": 2
+    },
+    {
+      "station": "0022",
+      "town": "马公市",
+      "villageLabelAsPrinted": "西衛里",
+      "villageId": null,
+      "ballotVotes": [
+        10,
+        447,
+        453
+      ],
+      "electorate": 1375,
+      "ballots": 937,
+      "valid": 910,
+      "invalid": 27,
+      "pdfPage": 2
+    },
+    {
+      "station": "0023",
+      "town": "马公市",
+      "villageLabelAsPrinted": "西衛里",
+      "villageId": null,
+      "ballotVotes": [
+        32,
+        225,
+        727
+      ],
+      "electorate": 1413,
+      "ballots": 1015,
+      "valid": 984,
+      "invalid": 31,
+      "pdfPage": 2
+    },
+    {
+      "station": "0024",
+      "town": "马公市",
+      "villageLabelAsPrinted": "西文里",
+      "villageId": null,
+      "ballotVotes": [
+        7,
+        267,
+        319
+      ],
+      "electorate": 935,
+      "ballots": 607,
+      "valid": 593,
+      "invalid": 14,
+      "pdfPage": 2
+    },
+    {
+      "station": "0025",
+      "town": "马公市",
+      "villageLabelAsPrinted": "西文里",
+      "villageId": null,
+      "ballotVotes": [
+        9,
+        300,
+        327
+      ],
+      "electorate": 1020,
+      "ballots": 657,
+      "valid": 636,
+      "invalid": 21,
+      "pdfPage": 2
+    },
+    {
+      "station": "0026",
+      "town": "马公市",
+      "villageLabelAsPrinted": "西文里",
+      "villageId": null,
+      "ballotVotes": [
+        13,
+        265,
+        340
+      ],
+      "electorate": 1030,
+      "ballots": 638,
+      "valid": 618,
+      "invalid": 20,
+      "pdfPage": 2
+    },
+    {
+      "station": "0027",
+      "town": "马公市",
+      "villageLabelAsPrinted": "東文里",
+      "villageId": null,
+      "ballotVotes": [
+        14,
+        267,
+        349
+      ],
+      "electorate": 974,
+      "ballots": 653,
+      "valid": 630,
+      "invalid": 23,
+      "pdfPage": 2
+    },
+    {
+      "station": "0028",
+      "town": "马公市",
+      "villageLabelAsPrinted": "東文里",
+      "villageId": null,
+      "ballotVotes": [
+        7,
+        292,
+        341
+      ],
+      "electorate": 1055,
+      "ballots": 660,
+      "valid": 640,
+      "invalid": 20,
+      "pdfPage": 2
+    },
+    {
+      "station": "0029",
+      "town": "马公市",
+      "villageLabelAsPrinted": "東文里",
+      "villageId": null,
+      "ballotVotes": [
+        7,
+        308,
+        357
+      ],
+      "electorate": 1039,
+      "ballots": 685,
+      "valid": 672,
+      "invalid": 13,
+      "pdfPage": 2
+    },
+    {
+      "station": "0030",
+      "town": "马公市",
+      "villageLabelAsPrinted": "案山里",
+      "villageId": null,
+      "ballotVotes": [
+        5,
+        245,
+        241
+      ],
+      "electorate": 958,
+      "ballots": 503,
+      "valid": 491,
+      "invalid": 12,
+      "pdfPage": 2
+    },
+    {
+      "station": "0031",
+      "town": "马公市",
+      "villageLabelAsPrinted": "案山里",
+      "villageId": null,
+      "ballotVotes": [
+        9,
+        263,
+        274
+      ],
+      "electorate": 838,
+      "ballots": 563,
+      "valid": 546,
+      "invalid": 17,
+      "pdfPage": 2
+    },
+    {
+      "station": "0032",
+      "town": "马公市",
+      "villageLabelAsPrinted": "光華里",
+      "villageId": null,
+      "ballotVotes": [
+        9,
+        183,
+        310
+      ],
+      "electorate": 887,
+      "ballots": 513,
+      "valid": 502,
+      "invalid": 11,
+      "pdfPage": 2
+    },
+    {
+      "station": "0033",
+      "town": "马公市",
+      "villageLabelAsPrinted": "前寮里",
+      "villageId": null,
+      "ballotVotes": [
+        4,
+        254,
+        334
+      ],
+      "electorate": 897,
+      "ballots": 602,
+      "valid": 592,
+      "invalid": 10,
+      "pdfPage": 2
+    },
+    {
+      "station": "0034",
+      "town": "马公市",
+      "villageLabelAsPrinted": "石泉里",
+      "villageId": null,
+      "ballotVotes": [
+        9,
+        466,
+        502
+      ],
+      "electorate": 1430,
+      "ballots": 999,
+      "valid": 977,
+      "invalid": 22,
+      "pdfPage": 2
+    },
+    {
+      "station": "0035",
+      "town": "马公市",
+      "villageLabelAsPrinted": "石泉里",
+      "villageId": null,
+      "ballotVotes": [
+        4,
+        335,
+        316
+      ],
+      "electorate": 1061,
+      "ballots": 672,
+      "valid": 655,
+      "invalid": 17,
+      "pdfPage": 2
+    },
+    {
+      "station": "0036",
+      "town": "马公市",
+      "villageLabelAsPrinted": "菜園里",
+      "villageId": null,
+      "ballotVotes": [
+        5,
+        116,
+        148
+      ],
+      "electorate": 426,
+      "ballots": 272,
+      "valid": 269,
+      "invalid": 3,
+      "pdfPage": 2
+    },
+    {
+      "station": "0037",
+      "town": "马公市",
+      "villageLabelAsPrinted": "東衛里",
+      "villageId": null,
+      "ballotVotes": [
+        15,
+        351,
+        326
+      ],
+      "electorate": 1094,
+      "ballots": 704,
+      "valid": 692,
+      "invalid": 12,
+      "pdfPage": 2
+    },
+    {
+      "station": "0038",
+      "town": "马公市",
+      "villageLabelAsPrinted": "東衛里",
+      "villageId": null,
+      "ballotVotes": [
+        9,
+        310,
+        271
+      ],
+      "electorate": 930,
+      "ballots": 599,
+      "valid": 590,
+      "invalid": 9,
+      "pdfPage": 2
+    },
+    {
+      "station": "0039",
+      "town": "马公市",
+      "villageLabelAsPrinted": "安宅里",
+      "villageId": null,
+      "ballotVotes": [
+        4,
+        155,
+        242
+      ],
+      "electorate": 622,
+      "ballots": 404,
+      "valid": 401,
+      "invalid": 3,
+      "pdfPage": 2
+    },
+    {
+      "station": "0040",
+      "town": "马公市",
+      "villageLabelAsPrinted": "興仁里",
+      "villageId": null,
+      "ballotVotes": [
+        7,
+        294,
+        372
+      ],
+      "electorate": 1085,
+      "ballots": 685,
+      "valid": 673,
+      "invalid": 12,
+      "pdfPage": 2
+    },
+    {
+      "station": "0041",
+      "town": "马公市",
+      "villageLabelAsPrinted": "烏崁里",
+      "villageId": null,
+      "ballotVotes": [
+        4,
+        218,
+        388
+      ],
+      "electorate": 980,
+      "ballots": 625,
+      "valid": 610,
+      "invalid": 15,
+      "pdfPage": 2
+    },
+    {
+      "station": "0042",
+      "town": "马公市",
+      "villageLabelAsPrinted": "鐵線里",
+      "villageId": null,
+      "ballotVotes": [
+        2,
+        130,
+        267
+      ],
+      "electorate": 595,
+      "ballots": 408,
+      "valid": 399,
+      "invalid": 9,
+      "pdfPage": 2
+    },
+    {
+      "station": "0043",
+      "town": "马公市",
+      "villageLabelAsPrinted": "鎖港里",
+      "villageId": null,
+      "ballotVotes": [
+        5,
+        316,
+        515
+      ],
+      "electorate": 1366,
+      "ballots": 854,
+      "valid": 836,
+      "invalid": 18,
+      "pdfPage": 2
+    },
+    {
+      "station": "0044",
+      "town": "马公市",
+      "villageLabelAsPrinted": "鎖港里",
+      "villageId": null,
+      "ballotVotes": [
+        5,
+        197,
+        386
+      ],
+      "electorate": 1051,
+      "ballots": 601,
+      "valid": 588,
+      "invalid": 13,
+      "pdfPage": 2
+    },
+    {
+      "station": "0045",
+      "town": "马公市",
+      "villageLabelAsPrinted": "山水里",
+      "villageId": null,
+      "ballotVotes": [
+        2,
+        192,
+        254
+      ],
+      "electorate": 763,
+      "ballots": 462,
+      "valid": 448,
+      "invalid": 14,
+      "pdfPage": 2
+    },
+    {
+      "station": "0046",
+      "town": "马公市",
+      "villageLabelAsPrinted": "山水里",
+      "villageId": null,
+      "ballotVotes": [
+        7,
+        214,
+        324
+      ],
+      "electorate": 889,
+      "ballots": 551,
+      "valid": 545,
+      "invalid": 6,
+      "pdfPage": 2
+    },
+    {
+      "station": "0047",
+      "town": "马公市",
+      "villageLabelAsPrinted": "五德里",
+      "villageId": null,
+      "ballotVotes": [
+        5,
+        97,
+        111
+      ],
+      "electorate": 417,
+      "ballots": 223,
+      "valid": 213,
+      "invalid": 10,
+      "pdfPage": 2
+    },
+    {
+      "station": "0048",
+      "town": "马公市",
+      "villageLabelAsPrinted": "井垵里",
+      "villageId": null,
+      "ballotVotes": [
+        5,
+        109,
+        113
+      ],
+      "electorate": 366,
+      "ballots": 232,
+      "valid": 227,
+      "invalid": 5,
+      "pdfPage": 2
+    },
+    {
+      "station": "0049",
+      "town": "马公市",
+      "villageLabelAsPrinted": "嵵裡里",
+      "villageId": null,
+      "ballotVotes": [
+        9,
+        424,
+        217
+      ],
+      "electorate": 1143,
+      "ballots": 665,
+      "valid": 650,
+      "invalid": 15,
+      "pdfPage": 2
+    },
+    {
+      "station": "0050",
+      "town": "马公市",
+      "villageLabelAsPrinted": "風櫃里",
+      "villageId": null,
+      "ballotVotes": [
+        2,
+        281,
+        445
+      ],
+      "electorate": 1340,
+      "ballots": 741,
+      "valid": 728,
+      "invalid": 13,
+      "pdfPage": 2
+    },
+    {
+      "station": "0051",
+      "town": "马公市",
+      "villageLabelAsPrinted": "虎井里",
+      "villageId": null,
+      "ballotVotes": [
+        6,
+        143,
+        138
+      ],
+      "electorate": 739,
+      "ballots": 294,
+      "valid": 287,
+      "invalid": 7,
+      "pdfPage": 2
+    },
+    {
+      "station": "0052",
+      "town": "马公市",
+      "villageLabelAsPrinted": "桶盤里",
+      "villageId": null,
+      "ballotVotes": [
+        0,
+        70,
+        79
+      ],
+      "electorate": 290,
+      "ballots": 152,
+      "valid": 149,
+      "invalid": 3,
+      "pdfPage": 2
+    },
+    {
+      "station": "0053",
+      "town": "湖西乡",
+      "villageLabelAsPrinted": "湖西村",
+      "villageId": null,
+      "ballotVotes": [
+        4,
+        320,
+        370
+      ],
+      "electorate": 1119,
+      "ballots": 705,
+      "valid": 694,
+      "invalid": 11,
+      "pdfPage": 3
+    },
+    {
+      "station": "0054",
+      "town": "湖西乡",
+      "villageLabelAsPrinted": "湖東村",
+      "villageId": null,
+      "ballotVotes": [
+        2,
+        96,
+        101
+      ],
+      "electorate": 331,
+      "ballots": 202,
+      "valid": 199,
+      "invalid": 3,
+      "pdfPage": 3
+    },
+    {
+      "station": "0055",
+      "town": "湖西乡",
+      "villageLabelAsPrinted": "青螺村",
+      "villageId": null,
+      "ballotVotes": [
+        0,
+        44,
+        63
+      ],
+      "electorate": 229,
+      "ballots": 109,
+      "valid": 107,
+      "invalid": 2,
+      "pdfPage": 3
+    },
+    {
+      "station": "0056",
+      "town": "湖西乡",
+      "villageLabelAsPrinted": "白坑村",
+      "villageId": null,
+      "ballotVotes": [
+        3,
+        90,
+        65
+      ],
+      "electorate": 285,
+      "ballots": 164,
+      "valid": 158,
+      "invalid": 6,
+      "pdfPage": 3
+    },
+    {
+      "station": "0057",
+      "town": "湖西乡",
+      "villageLabelAsPrinted": "南寮村",
+      "villageId": null,
+      "ballotVotes": [
+        4,
+        110,
+        256
+      ],
+      "electorate": 662,
+      "ballots": 377,
+      "valid": 370,
+      "invalid": 7,
+      "pdfPage": 3
+    },
+    {
+      "station": "0058",
+      "town": "湖西乡",
+      "villageLabelAsPrinted": "北寮村",
+      "villageId": null,
+      "ballotVotes": [
+        0,
+        74,
+        129
+      ],
+      "electorate": 329,
+      "ballots": 205,
+      "valid": 203,
+      "invalid": 2,
+      "pdfPage": 3
+    },
+    {
+      "station": "0059",
+      "town": "湖西乡",
+      "villageLabelAsPrinted": "紅羅村",
+      "villageId": null,
+      "ballotVotes": [
+        4,
+        147,
+        289
+      ],
+      "electorate": 733,
+      "ballots": 450,
+      "valid": 440,
+      "invalid": 10,
+      "pdfPage": 3
+    },
+    {
+      "station": "0060",
+      "town": "湖西乡",
+      "villageLabelAsPrinted": "西溪村",
+      "villageId": null,
+      "ballotVotes": [
+        4,
+        168,
+        204
+      ],
+      "electorate": 715,
+      "ballots": 389,
+      "valid": 376,
+      "invalid": 13,
+      "pdfPage": 3
+    },
+    {
+      "station": "0061",
+      "town": "湖西乡",
+      "villageLabelAsPrinted": "成功村",
+      "villageId": null,
+      "ballotVotes": [
+        0,
+        190,
+        254
+      ],
+      "electorate": 742,
+      "ballots": 453,
+      "valid": 444,
+      "invalid": 9,
+      "pdfPage": 3
+    },
+    {
+      "station": "0062",
+      "town": "湖西乡",
+      "villageLabelAsPrinted": "東石村",
+      "villageId": null,
+      "ballotVotes": [
+        1,
+        44,
+        55
+      ],
+      "electorate": 121,
+      "ballots": 102,
+      "valid": 100,
+      "invalid": 2,
+      "pdfPage": 3
+    },
+    {
+      "station": "0063",
+      "town": "湖西乡",
+      "villageLabelAsPrinted": "沙港村",
+      "villageId": null,
+      "ballotVotes": [
+        6,
+        143,
+        312
+      ],
+      "electorate": 779,
+      "ballots": 471,
+      "valid": 461,
+      "invalid": 10,
+      "pdfPage": 3
+    },
+    {
+      "station": "0064",
+      "town": "湖西乡",
+      "villageLabelAsPrinted": "中西村",
+      "villageId": null,
+      "ballotVotes": [
+        4,
+        43,
+        65
+      ],
+      "electorate": 205,
+      "ballots": 115,
+      "valid": 112,
+      "invalid": 3,
+      "pdfPage": 3
+    },
+    {
+      "station": "0065",
+      "town": "湖西乡",
+      "villageLabelAsPrinted": "鼎灣村",
+      "villageId": null,
+      "ballotVotes": [
+        4,
+        106,
+        133
+      ],
+      "electorate": 663,
+      "ballots": 252,
+      "valid": 243,
+      "invalid": 9,
+      "pdfPage": 3
+    },
+    {
+      "station": "0066",
+      "town": "湖西乡",
+      "villageLabelAsPrinted": "潭邊村",
+      "villageId": null,
+      "ballotVotes": [
+        1,
+        104,
+        107
+      ],
+      "electorate": 283,
+      "ballots": 215,
+      "valid": 212,
+      "invalid": 3,
+      "pdfPage": 3
+    },
+    {
+      "station": "0067",
+      "town": "湖西乡",
+      "villageLabelAsPrinted": "許家村",
+      "villageId": null,
+      "ballotVotes": [
+        4,
+        95,
+        95
+      ],
+      "electorate": 326,
+      "ballots": 196,
+      "valid": 194,
+      "invalid": 2,
+      "pdfPage": 3
+    },
+    {
+      "station": "0068",
+      "town": "湖西乡",
+      "villageLabelAsPrinted": "城北村",
+      "villageId": null,
+      "ballotVotes": [
+        1,
+        103,
+        86
+      ],
+      "electorate": 289,
+      "ballots": 193,
+      "valid": 190,
+      "invalid": 3,
+      "pdfPage": 3
+    },
+    {
+      "station": "0069",
+      "town": "湖西乡",
+      "villageLabelAsPrinted": "太武村",
+      "villageId": null,
+      "ballotVotes": [
+        0,
+        30,
+        28
+      ],
+      "electorate": 92,
+      "ballots": 60,
+      "valid": 58,
+      "invalid": 2,
+      "pdfPage": 3
+    },
+    {
+      "station": "0070",
+      "town": "湖西乡",
+      "villageLabelAsPrinted": "隘門村",
+      "villageId": null,
+      "ballotVotes": [
+        6,
+        199,
+        292
+      ],
+      "electorate": 814,
+      "ballots": 500,
+      "valid": 497,
+      "invalid": 3,
+      "pdfPage": 3
+    },
+    {
+      "station": "0071",
+      "town": "湖西乡",
+      "villageLabelAsPrinted": "林投村",
+      "villageId": null,
+      "ballotVotes": [
+        7,
+        242,
+        335
+      ],
+      "electorate": 955,
+      "ballots": 600,
+      "valid": 584,
+      "invalid": 16,
+      "pdfPage": 3
+    },
+    {
+      "station": "0072",
+      "town": "湖西乡",
+      "villageLabelAsPrinted": "尖山村",
+      "villageId": null,
+      "ballotVotes": [
+        3,
+        124,
+        228
+      ],
+      "electorate": 644,
+      "ballots": 362,
+      "valid": 355,
+      "invalid": 7,
+      "pdfPage": 3
+    },
+    {
+      "station": "0073",
+      "town": "湖西乡",
+      "villageLabelAsPrinted": "龍門村",
+      "villageId": null,
+      "ballotVotes": [
+        5,
+        230,
+        270
+      ],
+      "electorate": 879,
+      "ballots": 518,
+      "valid": 505,
+      "invalid": 13,
+      "pdfPage": 3
+    },
+    {
+      "station": "0074",
+      "town": "湖西乡",
+      "villageLabelAsPrinted": "龍門村",
+      "villageId": null,
+      "ballotVotes": [
+        9,
+        201,
+        300
+      ],
+      "electorate": 842,
+      "ballots": 519,
+      "valid": 510,
+      "invalid": 9,
+      "pdfPage": 3
+    },
+    {
+      "station": "0075",
+      "town": "湖西乡",
+      "villageLabelAsPrinted": "菓葉村",
+      "villageId": null,
+      "ballotVotes": [
+        3,
+        195,
+        225
+      ],
+      "electorate": 730,
+      "ballots": 435,
+      "valid": 423,
+      "invalid": 12,
+      "pdfPage": 3
+    },
+    {
+      "station": "0076",
+      "town": "白沙乡",
+      "villageLabelAsPrinted": "中屯村",
+      "villageId": null,
+      "ballotVotes": [
+        4,
+        154,
+        167
+      ],
+      "electorate": 500,
+      "ballots": 335,
+      "valid": 325,
+      "invalid": 10,
+      "pdfPage": 4
+    },
+    {
+      "station": "0077",
+      "town": "白沙乡",
+      "villageLabelAsPrinted": "講美村",
+      "villageId": null,
+      "ballotVotes": [
+        1,
+        177,
+        196
+      ],
+      "electorate": 637,
+      "ballots": 379,
+      "valid": 374,
+      "invalid": 5,
+      "pdfPage": 4
+    },
+    {
+      "station": "0078",
+      "town": "白沙乡",
+      "villageLabelAsPrinted": "城前村",
+      "villageId": null,
+      "ballotVotes": [
+        0,
+        30,
+        38
+      ],
+      "electorate": 113,
+      "ballots": 68,
+      "valid": 68,
+      "invalid": 0,
+      "pdfPage": 4
+    },
+    {
+      "station": "0079",
+      "town": "白沙乡",
+      "villageLabelAsPrinted": "鎮海村",
+      "villageId": null,
+      "ballotVotes": [
+        2,
+        53,
+        34
+      ],
+      "electorate": 156,
+      "ballots": 89,
+      "valid": 89,
+      "invalid": 0,
+      "pdfPage": 4
+    },
+    {
+      "station": "0080",
+      "town": "白沙乡",
+      "villageLabelAsPrinted": "港子村",
+      "villageId": null,
+      "ballotVotes": [
+        1,
+        69,
+        89
+      ],
+      "electorate": 294,
+      "ballots": 163,
+      "valid": 159,
+      "invalid": 4,
+      "pdfPage": 4
+    },
+    {
+      "station": "0081",
+      "town": "白沙乡",
+      "villageLabelAsPrinted": "岐頭村",
+      "villageId": null,
+      "ballotVotes": [
+        1,
+        61,
+        45
+      ],
+      "electorate": 216,
+      "ballots": 111,
+      "valid": 107,
+      "invalid": 4,
+      "pdfPage": 4
+    },
+    {
+      "station": "0082",
+      "town": "白沙乡",
+      "villageLabelAsPrinted": "小赤村",
+      "villageId": null,
+      "ballotVotes": [
+        3,
+        54,
+        48
+      ],
+      "electorate": 168,
+      "ballots": 105,
+      "valid": 105,
+      "invalid": 0,
+      "pdfPage": 4
+    },
+    {
+      "station": "0083",
+      "town": "白沙乡",
+      "villageLabelAsPrinted": "赤崁村",
+      "villageId": null,
+      "ballotVotes": [
+        7,
+        271,
+        276
+      ],
+      "electorate": 932,
+      "ballots": 562,
+      "valid": 554,
+      "invalid": 8,
+      "pdfPage": 4
+    },
+    {
+      "station": "0084",
+      "town": "白沙乡",
+      "villageLabelAsPrinted": "赤崁村",
+      "villageId": null,
+      "ballotVotes": [
+        1,
+        209,
+        179
+      ],
+      "electorate": 709,
+      "ballots": 396,
+      "valid": 389,
+      "invalid": 7,
+      "pdfPage": 4
+    },
+    {
+      "station": "0085",
+      "town": "白沙乡",
+      "villageLabelAsPrinted": "瓦硐村",
+      "villageId": null,
+      "ballotVotes": [
+        3,
+        80,
+        64
+      ],
+      "electorate": 292,
+      "ballots": 148,
+      "valid": 147,
+      "invalid": 1,
+      "pdfPage": 4
+    },
+    {
+      "station": "0086",
+      "town": "白沙乡",
+      "villageLabelAsPrinted": "後寮村",
+      "villageId": null,
+      "ballotVotes": [
+        5,
+        128,
+        206
+      ],
+      "electorate": 708,
+      "ballots": 345,
+      "valid": 339,
+      "invalid": 6,
+      "pdfPage": 4
+    },
+    {
+      "station": "0087",
+      "town": "白沙乡",
+      "villageLabelAsPrinted": "通梁村",
+      "villageId": null,
+      "ballotVotes": [
+        2,
+        182,
+        196
+      ],
+      "electorate": 748,
+      "ballots": 384,
+      "valid": 380,
+      "invalid": 4,
+      "pdfPage": 4
+    },
+    {
+      "station": "0088",
+      "town": "白沙乡",
+      "villageLabelAsPrinted": "吉貝村",
+      "villageId": null,
+      "ballotVotes": [
+        2,
+        291,
+        261
+      ],
+      "electorate": 1375,
+      "ballots": 565,
+      "valid": 554,
+      "invalid": 11,
+      "pdfPage": 4
+    },
+    {
+      "station": "0089",
+      "town": "白沙乡",
+      "villageLabelAsPrinted": "鳥嶼村",
+      "villageId": null,
+      "ballotVotes": [
+        5,
+        298,
+        119
+      ],
+      "electorate": 1055,
+      "ballots": 426,
+      "valid": 422,
+      "invalid": 4,
+      "pdfPage": 4
+    },
+    {
+      "station": "0090",
+      "town": "白沙乡",
+      "villageLabelAsPrinted": "員貝村",
+      "villageId": null,
+      "ballotVotes": [
+        0,
+        58,
+        57
+      ],
+      "electorate": 239,
+      "ballots": 116,
+      "valid": 115,
+      "invalid": 1,
+      "pdfPage": 4
+    },
+    {
+      "station": "0091",
+      "town": "白沙乡",
+      "villageLabelAsPrinted": "大倉村",
+      "villageId": null,
+      "ballotVotes": [
+        0,
+        44,
+        76
+      ],
+      "electorate": 246,
+      "ballots": 122,
+      "valid": 120,
+      "invalid": 2,
+      "pdfPage": 4
+    },
+    {
+      "station": "0092",
+      "town": "西屿乡",
+      "villageLabelAsPrinted": "橫礁村",
+      "villageId": null,
+      "ballotVotes": [
+        3,
+        56,
+        98
+      ],
+      "electorate": 282,
+      "ballots": 165,
+      "valid": 157,
+      "invalid": 8,
+      "pdfPage": 5
+    },
+    {
+      "station": "0093",
+      "town": "西屿乡",
+      "villageLabelAsPrinted": "合界村",
+      "villageId": null,
+      "ballotVotes": [
+        3,
+        49,
+        166
+      ],
+      "electorate": 400,
+      "ballots": 223,
+      "valid": 218,
+      "invalid": 5,
+      "pdfPage": 5
+    },
+    {
+      "station": "0094",
+      "town": "西屿乡",
+      "villageLabelAsPrinted": "竹灣村",
+      "villageId": null,
+      "ballotVotes": [
+        1,
+        145,
+        257
+      ],
+      "electorate": 799,
+      "ballots": 420,
+      "valid": 403,
+      "invalid": 17,
+      "pdfPage": 5
+    },
+    {
+      "station": "0095",
+      "town": "西屿乡",
+      "villageLabelAsPrinted": "小門村",
+      "villageId": null,
+      "ballotVotes": [
+        1,
+        95,
+        51
+      ],
+      "electorate": 280,
+      "ballots": 152,
+      "valid": 147,
+      "invalid": 5,
+      "pdfPage": 5
+    },
+    {
+      "station": "0096",
+      "town": "西屿乡",
+      "villageLabelAsPrinted": "大池村",
+      "villageId": null,
+      "ballotVotes": [
+        5,
+        102,
+        231
+      ],
+      "electorate": 630,
+      "ballots": 344,
+      "valid": 338,
+      "invalid": 6,
+      "pdfPage": 5
+    },
+    {
+      "station": "0097",
+      "town": "西屿乡",
+      "villageLabelAsPrinted": "二崁村",
+      "villageId": null,
+      "ballotVotes": [
+        5,
+        19,
+        50
+      ],
+      "electorate": 145,
+      "ballots": 75,
+      "valid": 74,
+      "invalid": 1,
+      "pdfPage": 5
+    },
+    {
+      "station": "0098",
+      "town": "西屿乡",
+      "villageLabelAsPrinted": "池東村",
+      "villageId": null,
+      "ballotVotes": [
+        5,
+        118,
+        181
+      ],
+      "electorate": 609,
+      "ballots": 319,
+      "valid": 304,
+      "invalid": 15,
+      "pdfPage": 5
+    },
+    {
+      "station": "0099",
+      "town": "西屿乡",
+      "villageLabelAsPrinted": "池西村",
+      "villageId": null,
+      "ballotVotes": [
+        0,
+        24,
+        77
+      ],
+      "electorate": 211,
+      "ballots": 106,
+      "valid": 101,
+      "invalid": 5,
+      "pdfPage": 5
+    },
+    {
+      "station": "0100",
+      "town": "西屿乡",
+      "villageLabelAsPrinted": "赤馬村",
+      "villageId": null,
+      "ballotVotes": [
+        2,
+        110,
+        160
+      ],
+      "electorate": 557,
+      "ballots": 283,
+      "valid": 272,
+      "invalid": 11,
+      "pdfPage": 5
+    },
+    {
+      "station": "0101",
+      "town": "西屿乡",
+      "villageLabelAsPrinted": "內垵村",
+      "villageId": null,
+      "ballotVotes": [
+        10,
+        266,
+        355
+      ],
+      "electorate": 1209,
+      "ballots": 643,
+      "valid": 631,
+      "invalid": 12,
+      "pdfPage": 5
+    },
+    {
+      "station": "0102",
+      "town": "西屿乡",
+      "villageLabelAsPrinted": "外垵村",
+      "villageId": null,
+      "ballotVotes": [
+        9,
+        281,
+        136
+      ],
+      "electorate": 897,
+      "ballots": 461,
+      "valid": 426,
+      "invalid": 35,
+      "pdfPage": 5
+    },
+    {
+      "station": "0103",
+      "town": "西屿乡",
+      "villageLabelAsPrinted": "外垵村",
+      "villageId": null,
+      "ballotVotes": [
+        15,
+        378,
+        200
+      ],
+      "electorate": 1087,
+      "ballots": 610,
+      "valid": 593,
+      "invalid": 17,
+      "pdfPage": 5
+    },
+    {
+      "station": "0104",
+      "town": "望安乡",
+      "villageLabelAsPrinted": "東安村",
+      "villageId": null,
+      "ballotVotes": [
+        2,
+        144,
+        151
+      ],
+      "electorate": 675,
+      "ballots": 305,
+      "valid": 297,
+      "invalid": 8,
+      "pdfPage": 6
+    },
+    {
+      "station": "0105",
+      "town": "望安乡",
+      "villageLabelAsPrinted": "西安村",
+      "villageId": null,
+      "ballotVotes": [
+        2,
+        95,
+        64
+      ],
+      "electorate": 419,
+      "ballots": 166,
+      "valid": 161,
+      "invalid": 5,
+      "pdfPage": 6
+    },
+    {
+      "station": "0106",
+      "town": "望安乡",
+      "villageLabelAsPrinted": "中社村",
+      "villageId": null,
+      "ballotVotes": [
+        4,
+        50,
+        50
+      ],
+      "electorate": 295,
+      "ballots": 106,
+      "valid": 104,
+      "invalid": 2,
+      "pdfPage": 6
+    },
+    {
+      "station": "0107",
+      "town": "望安乡",
+      "villageLabelAsPrinted": "水垵村",
+      "villageId": null,
+      "ballotVotes": [
+        5,
+        55,
+        94
+      ],
+      "electorate": 458,
+      "ballots": 158,
+      "valid": 154,
+      "invalid": 4,
+      "pdfPage": 6
+    },
+    {
+      "station": "0108",
+      "town": "望安乡",
+      "villageLabelAsPrinted": "將軍村",
+      "villageId": null,
+      "ballotVotes": [
+        3,
+        74,
+        145
+      ],
+      "electorate": 657,
+      "ballots": 226,
+      "valid": 222,
+      "invalid": 4,
+      "pdfPage": 6
+    },
+    {
+      "station": "0109",
+      "town": "望安乡",
+      "villageLabelAsPrinted": "將軍村",
+      "villageId": null,
+      "ballotVotes": [
+        0,
+        75,
+        158
+      ],
+      "electorate": 740,
+      "ballots": 240,
+      "valid": 233,
+      "invalid": 7,
+      "pdfPage": 6
+    },
+    {
+      "station": "0110",
+      "town": "望安乡",
+      "villageLabelAsPrinted": "東吉村",
+      "villageId": null,
+      "ballotVotes": [
+        1,
+        22,
+        29
+      ],
+      "electorate": 272,
+      "ballots": 56,
+      "valid": 52,
+      "invalid": 4,
+      "pdfPage": 6
+    },
+    {
+      "station": "0111",
+      "town": "望安乡",
+      "villageLabelAsPrinted": "東坪村",
+      "villageId": null,
+      "ballotVotes": [
+        1,
+        57,
+        74
+      ],
+      "electorate": 465,
+      "ballots": 136,
+      "valid": 132,
+      "invalid": 4,
+      "pdfPage": 6
+    },
+    {
+      "station": "0112",
+      "town": "望安乡",
+      "villageLabelAsPrinted": "西坪村",
+      "villageId": null,
+      "ballotVotes": [
+        2,
+        14,
+        25
+      ],
+      "electorate": 215,
+      "ballots": 41,
+      "valid": 41,
+      "invalid": 0,
+      "pdfPage": 6
+    },
+    {
+      "station": "0113",
+      "town": "望安乡",
+      "villageLabelAsPrinted": "花嶼村",
+      "villageId": null,
+      "ballotVotes": [
+        0,
+        76,
+        38
+      ],
+      "electorate": 307,
+      "ballots": 121,
+      "valid": 114,
+      "invalid": 7,
+      "pdfPage": 6
+    },
+    {
+      "station": "0114",
+      "town": "七美乡",
+      "villageLabelAsPrinted": "東湖村",
+      "villageId": null,
+      "ballotVotes": [
+        1,
+        37,
+        37
+      ],
+      "electorate": 247,
+      "ballots": 81,
+      "valid": 75,
+      "invalid": 6,
+      "pdfPage": 7
+    },
+    {
+      "station": "0115",
+      "town": "七美乡",
+      "villageLabelAsPrinted": "西湖村",
+      "villageId": null,
+      "ballotVotes": [
+        3,
+        126,
+        67
+      ],
+      "electorate": 555,
+      "ballots": 208,
+      "valid": 196,
+      "invalid": 12,
+      "pdfPage": 7
+    },
+    {
+      "station": "0116",
+      "town": "七美乡",
+      "villageLabelAsPrinted": "中和村",
+      "villageId": null,
+      "ballotVotes": [
+        5,
+        130,
+        86
+      ],
+      "electorate": 617,
+      "ballots": 230,
+      "valid": 221,
+      "invalid": 9,
+      "pdfPage": 7
+    },
+    {
+      "station": "0117",
+      "town": "七美乡",
+      "villageLabelAsPrinted": "平和村",
+      "villageId": null,
+      "ballotVotes": [
+        3,
+        59,
+        87
+      ],
+      "electorate": 357,
+      "ballots": 155,
+      "valid": 149,
+      "invalid": 6,
+      "pdfPage": 7
+    },
+    {
+      "station": "0118",
+      "town": "七美乡",
+      "villageLabelAsPrinted": "海豐村",
+      "villageId": null,
+      "ballotVotes": [
+        6,
+        63,
+        47
+      ],
+      "electorate": 347,
+      "ballots": 118,
+      "valid": 116,
+      "invalid": 2,
+      "pdfPage": 7
+    },
+    {
+      "station": "0119",
+      "town": "七美乡",
+      "villageLabelAsPrinted": "南港村",
+      "villageId": null,
+      "ballotVotes": [
+        9,
+        221,
+        180
+      ],
+      "electorate": 1107,
+      "ballots": 422,
+      "valid": 410,
+      "invalid": 12,
+      "pdfPage": 7
+    }
+  ],
+  "limits": [
+    "县选委会开票参考表；逐所统计已与县、乡镇正式汇总对账。",
+    "原表里名是列示标签，不代表投开票所和当届村里辖区的正式映射。"
+  ]
+}
