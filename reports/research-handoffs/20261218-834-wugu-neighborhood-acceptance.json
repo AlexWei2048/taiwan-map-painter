@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "scope": "source-verified administrative neighborhood crosswalk; not election allocation",
+  "researchPR": 834,
+  "researchHead": "a0f8716ea5df09a87101d7074a95e198656003c8",
+  "baseMain": "aafd664cf2092b8ebb215286216fcbfe648c8f7c",
+  "eventId": "ntpc-2026-07-01-borough-reorganization",
+  "dateEffective": "2026-07-01",
+  "region": {
+    "countyCode": "65000",
+    "town": "五股區",
+    "villages": [
+      "成功里",
+      "成泰里",
+      "芳洲里"
+    ]
+  },
+  "verifiedDependencies": {
+    "assets/village-elections/2024-president-regional/65000.json": "b035d385978d323571cb9586de0cc1a67d529214",
+    "assets/village-elections/2026-mayor-regional/65000.json": "45fd21cc965e239b48511ad46e3f29703641a732",
+    "assets/village-geography.json": "d6eca53ebcf0cd327af6a130592a9a41798f999b"
+  },
+  "source": {
+    "url": "https://www.wugu.ris.ca.ntpc.gov.tw/Content/Upload/file/20261013/6392749814744730597692205.PDF",
+    "sha256": "c4de4f8593a49b74e40fe1bb5e7d032b53bb2c459a64b8bff3d12358d1224c8a",
+    "pages": 346,
+    "extract": "pdftotext -layout, before/after locality headers only, no street addresses retained"
+  },
+  "candidate": {
+    "path": "sources/history-expansion/research/2026-new-taipei-wugu-official-neighborhood-crosswalk/neighborhood-observed-crosswalk.json",
+    "blob": "98108b61d4652ded1dcdaae38af9543633c58247",
+    "relationCount": 110,
+    "oldNeighborhoods": 67,
+    "newNeighborhoods": 84,
+    "splitOrigins": 14,
+    "mergedDestinations": 23
+  },
+  "verification": {
+    "sourceByteHashMatches": true,
+    "relationsCompared": 110,
+    "physicalPageListsCompared": 110,
+    "distinctPages": 346,
+    "missingPages": [],
+    "duplicatePages": [],
+    "rowScope": "listed_part_of_old_neighborhood_only"
+  },
+  "proposed": {
+    "target": "assets/village-geography.json",
+    "eventId": "ntpc-2026-07-01-borough-reorganization",
+    "appendField": "neighborhoodCrosswalkEvidence",
+    "replaceExistingGeometry": false,
+    "voteAllocation": false,
+    "stationMapping": false
+  },
+  "remaining": [
+    "Exact election-date historical boundaries and boundary polygons not verified",
+    "No legal precinct coverage, historical vote allocation or cross-year comparability inferred",
+    "Publish only after unique prior release passes online checks; do not approve whole-PR closure"
+  ]
+}
