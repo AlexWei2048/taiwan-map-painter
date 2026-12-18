@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "sourcePR": 899,
+  "sourceHead": "2d3201bac3811081cc668ef9a824502f8161f135",
+  "intakeHead": "0a021ee7b3e19b80ed6ff6fd5791394f1cafba26",
+  "main": "d373a9645a77b021300f71b71a5e0558d6cbaca6",
+  "officialIntake": "assets/village-precincts/2026-council-intake.json",
+  "actualSite": "https://alexwei2048.github.io/taiwan-map-painter/",
+  "replayInputs": [
+    "intake-csv.tar.gz from sourceHead",
+    "actual Pages assets/village-precincts/2026-council-{regional,plains,mountain}.json"
+  ],
+  "archive_sha256": "a58d230167c538b1de282874cbfecdbf24c92afecf25b103a8623e2d20dc73a7",
+  "ballots": {
+    "regional": {
+      "live_sha256": "a73cb5553bac666fe46b6498600ed73c1a50e1ba37b849088422a9e942cfcb9e",
+      "expected_candidate_cells": 13058,
+      "actual_candidate_cells": 13058,
+      "candidate_disagreements": 0,
+      "expected_stat_rows": 1820,
+      "actual_stat_rows": 1820,
+      "stat_disagreements": 0
+    },
+    "plains": {
+      "live_sha256": "6c06de84723b2dfdbe0f5cf96d6bb34008d7877783da71102759ce5091961617",
+      "expected_candidate_cells": 3960,
+      "actual_candidate_cells": 3960,
+      "candidate_disagreements": 0,
+      "expected_stat_rows": 1980,
+      "actual_stat_rows": 1980,
+      "stat_disagreements": 0
+    },
+    "mountain": {
+      "live_sha256": "5ab47a149f6decce821b3f51e5b78c321ade79006cb49add9f72550bb80143a7",
+      "expected_candidate_cells": 6740,
+      "actual_candidate_cells": 6740,
+      "candidate_disagreements": 0,
+      "expected_stat_rows": 1980,
+      "actual_stat_rows": 1980,
+      "stat_disagreements": 0
+    }
+  },
+  "held": {
+    "candidate_cells": 1440,
+    "stat_rows": 160,
+    "districts": [
+      "council:66000:04"
+    ]
+  },
+  "conclusion": "23,758 existing candidate cells and 5,780 four-stat rows, byte matched and value replayed; no production data delta; 160 district-4 opening rows / 1,440 cells stay isolated. No precinct recount source, no boundary inference, no closure requested."
+}

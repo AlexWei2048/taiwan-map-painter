@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "baselineMain": "d373a9645a77b021300f71b71a5e0558d6cbaca6",
+  "status": "verified_candidate_not_published",
+  "originalHTMLReplay": {
+    "mayor": {
+      "checked_original_files": 460,
+      "checked_original_precincts": 436,
+      "checked_original_subtotals": 12,
+      "checked_candidate_cells": 2180
+    },
+    "township": {
+      "checked_original_files": 460,
+      "checked_original_precincts": 436,
+      "checked_original_subtotals": 12,
+      "checked_candidate_cells": 1128
+    }
+  },
+  "scopedReconciliation": {
+    "pinned_sha256": {
+      "yilan-history.json": "5b0b2f3990133997c73310325722e64e0a32b410b8fba90f5f6949b09c235f60",
+      "yilan-mayor.csv.gz": "ae7fb60bb34f25ee2288c5b45ce780db99a252119073d721b6303e98b9e335cd",
+      "yilan-township.csv.gz": "b46b70739226c785fcd39f11d8b4cf5029034d9c4067e9bdb576f88d9559e6e7",
+      "713.csv.gz": "03d3d3ca4e1a1d27ba130e6aee656e3b244bdf6a8100dc019af1f91030caf47b"
+    },
+    "scope": "candidate precheck only, no precinct-to-village mapping",
+    "result": {
+      "mayor": {
+        "stations": 436,
+        "vote_cells": 2180,
+        "contests": [
+          "mayor:10002"
+        ],
+        "held_station_rows": 0,
+        "held_vote_cells": 0
+      },
+      "township": {
+        "stations": 426,
+        "vote_cells": 1108,
+        "contests": [
+          "township:10002:10002010",
+          "township:10002:10002020",
+          "township:10002:10002030",
+          "township:10002:10002040",
+          "township:10002:10002050",
+          "township:10002:10002060",
+          "township:10002:10002070",
+          "township:10002:10002080",
+          "township:10002:10002090",
+          "township:10002:10002100",
+          "township:10002:10002120"
+        ],
+        "held_station_rows": 10,
+        "held_vote_cells": 20
+      }
+    }
+  },
+  "candidateArtifacts": {
+    "mayor": {
+      "blob": "b6b350a7f1cb01225a8f91f3e09b354df12a52ad",
+      "sha256": "f30ac28e1f17739d9c5aeac50ea3dd67405f339047703d1ce511360cceb30616"
+    },
+    "township": {
+      "blob": "095bfb7bc61304945e5ed0475946ddb87c88bed2",
+      "sha256": "6423ef3737253836f19a25b8ac04ba17c2749cd2446a73bd3aea3479350c3fdc"
+    }
+  },
+  "sources": {
+    "cec": "record",
+    "nccu": "unchecked_station_grain",
+    "taiwanvotes": "unchecked_station_grain"
+  },
+  "limitations": [
+    "862 office-by-station records only; no new village mapping.",
+    "Datong 10/20 opening version retained outside publishable candidate.",
+    "Loader is not yet registered; not production data."
+  ],
+  "existingCounts": {
+    "mayorStations": 436,
+    "townshipStations": 426,
+    "candidateCells": 3288
+  }
+}

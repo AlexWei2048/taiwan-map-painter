@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 2,
+  "batchId": "20261208-penghu1993-electorate",
+  "baseSha": "a9f86c0c174549aed5e415ff2cf17bcf17777d27",
+  "status": "blocked",
+  "owner": "eggroll",
+  "tasks": [
+    {
+      "queue": "by-election",
+      "taskId": "by:mayor:1993-02-27:澎湖县:all#turnout",
+      "scope": "1993-02-27 澎湖县长补选；县分母、六乡市与报载107原始单位",
+      "state": "blocked"
+    },
+    {
+      "queue": "by-election",
+      "taskId": "by:mayor:1993-02-27:澎湖县:all#primary-source",
+      "scope": "1993-02-27 澎湖县长补选；县分母、六乡市与报载107原始单位",
+      "state": "blocked"
+    },
+    {
+      "queue": "by-election",
+      "taskId": "by:mayor:1993-02-27:澎湖县:all#town",
+      "scope": "1993-02-27 澎湖县长补选；县分母、六乡市与报载107原始单位",
+      "state": "blocked"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "press2",
+      "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199302/pb19930228_02.jpg",
+      "locator": "第2版右上新闻正文",
+      "sha256": "7ac5c27d8e4fab46e50fc4efd409bd50793e8ee77a695a452cb2f72e41d78606",
+      "retrieval": "fetched_and_fingerprinted_public_scan; not republished",
+      "primary": {
+        "nccu": "unchecked",
+        "taiwanvotes": "unchecked",
+        "cec": "unavailable"
+      }
+    },
+    {
+      "id": "press3",
+      "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199302/pb19930228_03.jpg",
+      "locator": "第3版上半，三列顺序右→中→左，编号1–107及县/乡小计",
+      "sha256": "99b62eb981528f70071c109fb776258a1b68ad4ecf4fb058dbfbf22904d6799d",
+      "retrieval": "fetched_and_fingerprinted_public_scan; not republished",
+      "primary": {
+        "nccu": "unchecked",
+        "taiwanvotes": "unchecked",
+        "cec": "unavailable"
+      }
+    },
+    {
+      "id": "countyGazette",
+      "url": "https://penghu-info.jp-tyo-1.linodeobjects.com/Book/22/12/0041/0041_094.jpg",
+      "locator": "印刷88页，表2-19「補選（82）」县及六乡市行",
+      "sha256": "e451430e61d1f62df2119f9d287fc3dc408b800604696e83f1c6c85f0dbc9014",
+      "retrieval": "fetched_and_fingerprinted_public_scan; not republished",
+      "primary": {
+        "nccu": "unchecked",
+        "taiwanvotes": "unchecked",
+        "cec": "unavailable"
+      }
+    }
+  ],
+  "checks": [
+    {
+      "id": "reported-county-arithmetic-not-official-adoption",
+      "kind": "turnout",
+      "electorate": 63902,
+      "cast": 41035,
+      "valid": 40384,
+      "invalid": 651
+    },
+    {
+      "id": "each-town-vote-line-sum",
+      "kind": "sum",
+      "parts": [
+        23200,
+        6256,
+        4201,
+        4101,
+        1421,
+        1205
+      ],
+      "total": 40384
+    }
+  ],
+  "candidates": [],
+  "remaining": [
+    "无签章选委会原表；未归档整页原件于仓库，不标 ready。",
+    "原印编号并非已认定投开票所映射，重复标签不拼成村里；未取乡市选民明细及逐所统计。",
+    "县／乡选民相差270，不移填；不覆盖已存复核值。"
+  ],
+  "files": [
+    {
+      "path": "printed-returns-107.csv",
+      "role": "structured",
+      "sha256": "e7972330d7bf8f2ad17ec618a58123de1b348f183271599e8bc4b4a8a2c2ff96"
+    },
+    {
+      "path": "original-replay-20261215.json",
+      "role": "reconciliation",
+      "sha256": "3422e07ce5b76911388d2c9abae13c0f3b40775980e14fbfb0a8d3d161817c8b"
+    },
+    {
+      "path": "verify-printed-returns.py",
+      "role": "replay",
+      "sha256": "caadded0a96ebeda5065c207304a3165078640d54f2273e3f1aa01b34fbb5069"
+    },
+    {
+      "path": "README-20261215.md",
+      "role": "remaining",
+      "sha256": "5543d506243ed451390877192e743f8cdfb4331164e1e64034fe982b3582eccd"
+    },
+    {
+      "path": "evidence.json",
+      "role": "evidence",
+      "sha256": "0ec592661b3853f225b69b693cb839dc54b5c6fc86ced4473db43ea6f1730fd0"
+    }
+  ]
+}

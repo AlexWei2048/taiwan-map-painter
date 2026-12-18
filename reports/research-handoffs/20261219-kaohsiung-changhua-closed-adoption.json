@@ -1,0 +1,202 @@
+{
+  "schemaVersion": 1,
+  "baseMain": "d373a9645a77b021300f71b71a5e0558d6cbaca6",
+  "observedProduction": "https://alexwei2048.github.io/taiwan-map-painter/assets/village-precincts/",
+  "live_sha256": {
+    "regional": "a73cb5553bac666fe46b6498600ed73c1a50e1ba37b849088422a9e942cfcb9e",
+    "plains": "6c06de84723b2dfdbe0f5cf96d6bb34008d7877783da71102759ce5091961617",
+    "mountain": "5ab47a149f6decce821b3f51e5b78c321ade79006cb49add9f72550bb80143a7"
+  },
+  "cases": [
+    {
+      "pr": 819,
+      "code": "64000",
+      "ballot": "regional",
+      "archive_sha256": "a5ae0ea5f6d214992a9e0315f1282187b2dd195bbf22a6f65e1786c0942acee7",
+      "votes": 18794,
+      "rows": 2089,
+      "vote_differences": 0,
+      "stat_differences": 0
+    },
+    {
+      "pr": 821,
+      "code": "10007",
+      "ballot": "regional",
+      "archive_sha256": "366327c5afcb93731cbcf5b05f8b4d06fa56c4d351ec330de481cca580be57c9",
+      "votes": 11358,
+      "rows": 1087,
+      "vote_differences": 0,
+      "stat_differences": 0
+    },
+    {
+      "pr": 819,
+      "code": "64000",
+      "ballot": "plains",
+      "archive_sha256": "f3162e89a014e7c7c1b5fcba5a91f590be4f3aef16ed777e135c213fc4fb1665",
+      "votes": 6267,
+      "rows": 2089,
+      "vote_differences": 0,
+      "stat_differences": 0
+    },
+    {
+      "pr": 821,
+      "code": "10007",
+      "ballot": "plains",
+      "archive_sha256": "820f422e07de0946d2354c640a2abb4f177127db172638eb65d506f8decddb17",
+      "votes": 2174,
+      "rows": 1087,
+      "vote_differences": 0,
+      "stat_differences": 0
+    },
+    {
+      "pr": 819,
+      "code": "64000",
+      "ballot": "mountain",
+      "archive_sha256": "b60b3f39826a4bcf88aeddb037439f0626f7855aa88c4a53fe27b57e32d357de",
+      "votes": 4592,
+      "rows": 2089,
+      "vote_differences": 0,
+      "stat_differences": 0
+    },
+    {
+      "pr": 821,
+      "code": "10007",
+      "ballot": "mountain",
+      "archive_sha256": "ee0c5efefd8a47d996964c2403b61e1be7745e4ca319f89f5b14d079d864eb29",
+      "votes": 8696,
+      "rows": 1087,
+      "vote_differences": 0,
+      "stat_differences": 0
+    }
+  ],
+  "fixedHeads": [
+    {
+      "pr": 819,
+      "closedAt": "2026-12-15T10:50:47Z",
+      "head": "85c3c7c6897ec8f6c6bb39f2ad1787a505cfe0a9",
+      "originalHead": "d787a3aa8aeea8b19962045ebba09b26c3248937",
+      "county": "高雄市",
+      "code": "64000",
+      "ballots": {
+        "regional": {
+          "stationRows": 2089,
+          "voteCells": 18794
+        },
+        "plains": {
+          "stationRows": 2089,
+          "voteCells": 6267
+        },
+        "mountain": {
+          "stationRows": 2089,
+          "voteCells": 4592
+        }
+      },
+      "archives": {
+        "mountain": {
+          "path": "sources/history-expansion/research/2026-five-municipal-council-official-precinct-workbooks/kaohsiung-mountain-intake.tar.gz",
+          "sha": "daee7694c4c061c869b7ce6ed06dd839800323e9",
+          "actual": null,
+          "sha256": "b60b3f39826a4bcf88aeddb037439f0626f7855aa88c4a53fe27b57e32d357de"
+        },
+        "plains": {
+          "path": "sources/history-expansion/research/2026-five-municipal-council-official-precinct-workbooks/kaohsiung-plains-intake.tar.gz",
+          "sha": "6269282379fcbd222236a99c0e24843cc5ec61f7",
+          "actual": null,
+          "sha256": "f3162e89a014e7c7c1b5fcba5a91f590be4f3aef16ed777e135c213fc4fb1665"
+        },
+        "regional": {
+          "path": "sources/history-expansion/research/2026-five-municipal-council-official-precinct-workbooks/kaohsiung-regional-intake.tar.gz",
+          "sha": "b245df46209d3cf556d50cdb3e5929124578cc59",
+          "actual": null,
+          "sha256": "a5ae0ea5f6d214992a9e0315f1282187b2dd195bbf22a6f65e1786c0942acee7"
+        }
+      },
+      "exactFiles": 90,
+      "absentFiles": [
+        {
+          "path": "sources/history-expansion/research/2026-five-municipal-council-official-precinct-workbooks/kaohsiung-mountain-intake.tar.gz",
+          "sha": "daee7694c4c061c869b7ce6ed06dd839800323e9",
+          "actual": null
+        },
+        {
+          "path": "sources/history-expansion/research/2026-five-municipal-council-official-precinct-workbooks/kaohsiung-plains-intake.tar.gz",
+          "sha": "6269282379fcbd222236a99c0e24843cc5ec61f7",
+          "actual": null
+        },
+        {
+          "path": "sources/history-expansion/research/2026-five-municipal-council-official-precinct-workbooks/kaohsiung-regional-intake.tar.gz",
+          "sha": "b245df46209d3cf556d50cdb3e5929124578cc59",
+          "actual": null
+        }
+      ],
+      "differentFiles": []
+    },
+    {
+      "pr": 821,
+      "closedAt": "2026-12-15T10:50:52Z",
+      "head": "1a984c33627e9f479696b9154da9cf87f3b12698",
+      "originalHead": "4793dc3ee0e532d8a664dcc22901e718db3fa3bb",
+      "county": "彰化县",
+      "code": "10007",
+      "ballots": {
+        "regional": {
+          "stationRows": 1087,
+          "voteCells": 11358
+        },
+        "plains": {
+          "stationRows": 1087,
+          "voteCells": 2174
+        },
+        "mountain": {
+          "stationRows": 1087,
+          "voteCells": 8696
+        }
+      },
+      "archives": {
+        "mountain": {
+          "path": "sources/history-expansion/research/2026-changhua-council-official-precinct-workbook/changhua-mountain-intake.tar.gz",
+          "sha": "65f16c18294ec234b37b73d16be27ebb3218d6ea",
+          "actual": null,
+          "sha256": "ee0c5efefd8a47d996964c2403b61e1be7745e4ca319f89f5b14d079d864eb29"
+        },
+        "plains": {
+          "path": "sources/history-expansion/research/2026-changhua-council-official-precinct-workbook/changhua-plains-intake.tar.gz",
+          "sha": "97da5ae3537e20aa381186405cbf4bc0e1190515",
+          "actual": null,
+          "sha256": "820f422e07de0946d2354c640a2abb4f177127db172638eb65d506f8decddb17"
+        },
+        "regional": {
+          "path": "sources/history-expansion/research/2026-changhua-council-official-precinct-workbook/changhua-regional-intake.tar.gz",
+          "sha": "028e201eaaba6c9027db2389c119657f7251cf4d",
+          "actual": null,
+          "sha256": "366327c5afcb93731cbcf5b05f8b4d06fa56c4d351ec330de481cca580be57c9"
+        }
+      },
+      "exactFiles": 24,
+      "absentFiles": [
+        {
+          "path": "sources/history-expansion/research/2026-changhua-council-official-precinct-workbook/changhua-mountain-intake.tar.gz",
+          "sha": "65f16c18294ec234b37b73d16be27ebb3218d6ea",
+          "actual": null
+        },
+        {
+          "path": "sources/history-expansion/research/2026-changhua-council-official-precinct-workbook/changhua-plains-intake.tar.gz",
+          "sha": "97da5ae3537e20aa381186405cbf4bc0e1190515",
+          "actual": null
+        },
+        {
+          "path": "sources/history-expansion/research/2026-changhua-council-official-precinct-workbook/changhua-regional-intake.tar.gz",
+          "sha": "028e201eaaba6c9027db2389c119657f7251cf4d",
+          "actual": null
+        }
+      ],
+      "differentFiles": []
+    }
+  ],
+  "excluded": [
+    "#819四市范围为前批重合，不重复计；台中第4区仍隔离。",
+    "#821 特种票保留原合报，#832 北斗逐所1,087组中争议签章范围不由合计推断。"
+  ],
+  "netNewVoteCells": 0,
+  "netNewStats": 0
+}

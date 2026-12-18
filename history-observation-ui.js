@@ -418,19 +418,21 @@ async function byOverview(c,filters,redraw){
 }
 
 function stationArchiveDownload(parent,c,st,ballot){
- if(![2014,2026].includes(Number(c.year))||!['mayor','council','township'].includes(c.office)||(Number(c.year)===2014&&c.office==='township')||!['all','county'].includes(st.scope)||(st.scope==='county'&&n(st.county)!=='花莲县'))return;
- const wrap=el('div',undefined,'data-help'),b=el('button','花莲县逐所档案（JSON）');b.type='button';wrap.append(b);parent.append(wrap);
+ const yilan=Number(c.year)===2026&&['mayor','township'].includes(c.office)&&st.scope==='county'&&n(st.county)==='宜兰县';
+ if(!yilan&&(![2014,2026].includes(Number(c.year))||!['mayor','council','township'].includes(c.office)||(Number(c.year)===2014&&c.office==='township')||!['all','county'].includes(st.scope)||(st.scope==='county'&&n(st.county)!=='花莲县')))return;
+ const countyLabel=yilan?'宜兰县':'花莲县',countyCode=yilan?'10002':'10015',slug=yilan?'yilan':'hualien';
+ const wrap=el('div',undefined,'data-help'),b=el('button',countyLabel+'逐所档案（JSON）');b.type='button';wrap.append(b);parent.append(wrap);
  b.onclick=async()=>{
   b.disabled=true;const result=el('div');wrap.append(result);
   try{
-   const m=await overviewJson('assets/village-precincts/hualien-intake.json?v=20261215');
-   if(m.schemaVersion!==1||m.countyCode!=='10015'||!Array.isArray(m.files))throw Error('档案索引不正确');
+   const m=await overviewJson('assets/village-precincts/'+(yilan?'yilan-executive-intake.json?v=20261219':'hualien-intake.json?v=20261215'));
+   if(m.schemaVersion!==1||m.countyCode!==countyCode||!Array.isArray(m.files))throw Error('档案索引不正确');
    const files=m.files.filter(f=>Number(f.year)===Number(c.year)&&f.office===c.office&&(ballot==='all'||ballot===f.ballot||c.office!=='council'));
    if(!files.length){result.textContent='该票种暂无已收录逐所档案。';return}
-   result.append(el('p','仅花莲县逐所档案；并非村里边界或完整村里得票。2026年保留初次开票口径。'));
+   result.append(el('p',yilan?(c.office==='township'?'宜兰县逐所档案：11场乡镇市长初次开票，大同乡暂未收录。逐所资料不等于村里得票。':'宜兰县县长逐所档案。逐所资料不等于村里得票。'):'仅花莲县逐所档案；并非村里边界或完整村里得票。2026年保留初次开票口径。'));
    const labels={regional:C.overviewBallotLabel(c.office,'regional',c.year)||'逐所票表',plains:C.overviewBallotLabel(c.office,'plains',c.year)||'逐所票表',mountain:C.overviewBallotLabel(c.office,'mountain',c.year)||'逐所票表'};
    for(const f of files){
-    const expected='assets/village-precincts/'+f.year+'-'+f.office+'-'+f.ballot+'-hualien.json';
+    const expected='assets/village-precincts/'+f.year+'-'+f.office+'-'+f.ballot+'-'+slug+'.json';
     if(f.file!==expected||!Object.hasOwn(labels,f.ballot))throw Error('档案路径不正确');
     const line=el('div'),a=el('a',labels[f.ballot]+' · '+f.stationRows+'所 · '+(f.voteCells?f.voteCells+'票格':'仅投票统计'));
     a.href=f.file;a.download=f.file.split('/').pop();line.append(a);result.append(line)

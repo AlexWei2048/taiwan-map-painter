@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "countyCode": "10002",
+  "baselineMain": "853c9597995a581b4fa2ec95ea6afc612631be09",
+  "files": [
+    {
+      "file": "assets/village-precincts/2026-mayor-regional-yilan.json",
+      "office": "mayor",
+      "year": 2026,
+      "ballot": "regional",
+      "sha256": "5a7f49f3b8dfc61a0ba2a7f164d4c47340b3582afeeb23f4c68d72122b30531c",
+      "stationRows": 436,
+      "voteCells": 2180
+    },
+    {
+      "file": "assets/village-precincts/2026-township-regional-yilan.json",
+      "office": "township",
+      "year": 2026,
+      "ballot": "regional",
+      "sha256": "00f8c3a73358c0e13ae5560c19d5de5a6545c6b828ef149abaeceb4fe7c08412",
+      "stationRows": 426,
+      "voteCells": 1108
+    }
+  ],
+  "held": {
+    "office": "township",
+    "contestId": "township:10002:10002110",
+    "stations": 10,
+    "candidateCells": 20,
+    "reason": "court_recount_without_precinct_returns"
+  }
+}
