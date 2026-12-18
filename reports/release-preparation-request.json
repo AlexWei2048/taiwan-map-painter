@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "20261218-403-closure-413-court-evidence",
-  "release": "release/20261218-403-closure-413-court-evidence",
-  "base": "276c27b0626ef9f3568b77430d2347efcbbdc724",
+  "reviewRevision": "20261218-638-777-evidence-archive",
+  "release": "release/20261218-638-777-evidence-archive",
+  "base": "8ec928ddd85682610eb7f69b2eea5afc93cb7bc9",
   "acceptedCandidates": [
     {
-      "commit": "ae41c8e7318e8622296d190be4ccb8bf632f7a69",
-      "scope": "#403 限定结案凭证：9项现任已上线；3个原件、11个公开文件与运行时通过；22个依赖精确匹配。无正式数据净增。"
+      "commit": "63961973eb2e359a930aeb8b1d63a070d2648c15",
+      "scope": "#638 三件原研究文件及复验回执、脚本归档；已公开16项不重复入库；市志原件访问待核，不发结案批准。"
     },
     {
-      "commit": "34c3b7f90c016ba69c4a801d59bf018893c7b308",
-      "scope": "#413 尖石第283所法院转载文字冲突说明；不导入司法逐所数，不结案。"
+      "commit": "a874c61ab1d74a31d01fe351bf012bf8198e2319",
+      "scope": "#777 已公开逐所与原列统计单元错层分析及可复验脚本，不重复导入票数、统计，不补齐或推断辖域。"
     }
   ],
   "remaining": [
-    "#403 异文曾榮鑑/曾榮斌仍保留在独立范围，不随此结案。",
-    "#413 仍需裁判书原书／原审勘验笔录与县选委会重行公告。"
+    "#638 市志另版入口与候选异文以外的票数问题仍分开。",
+    "#777 无唯一同粒度对照21组，187所辖区仍需官方签署附件；不关闭。"
   ]
 }
