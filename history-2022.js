@@ -977,7 +977,7 @@
   head.append(createHistoryElement('strong','',yearLabel()+' · '+ballotName),
    createHistoryElement('span','',!county?'全部地区（含金门、马祖）':county+(legislativeFocus?' · '+legislativeFocus:'')));
   root.append(head);
-  const archive=HistoryLegislative.regionalPrecinctDownload({year:legislativeYear,office:legislativeOffice,ballot:legislativeBallot,county,town:regionalLegislativeTownView()?legislativeFocus:''});
+  const archive=HistoryLegislative.regionalPrecinctDownload({year:legislativeYear,office:legislativeOffice,ballot:legislativeBallot,county,town:regionalLegislativeTownView()?legislativeFocus:'',scope:regionalLegislativeTownView()?'town':'county'});
   if(archive){
    const note=createHistoryElement('p','data-help',archive.count+' 个投开票所，按原表列示，不是村里票表。 ');
    const link=createHistoryElement('a','',archive.label);

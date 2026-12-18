@@ -139,6 +139,7 @@
  Object.assign(versions,{'history-local.js':'20261218-lienchiang-precinct1','history-2022.js':'20261218-lienchiang-precinct1'});
  versions['history-legislative.js']='20261218-lienchiang-1998-precinct1';
  Object.assign(versions,{'history-assembly-1996.js':'20261218-lienchiang-assembly-precinct1','history-2022.js':'20261218-lienchiang-assembly-precinct1'});
+ Object.assign(versions,{'history-legislative.js':'20261218-lienchiang-1995-precinct1','history-2022.js':'20261218-lienchiang-1995-precinct1'});
  function createHistoryLoader({loadStyle,loadScript,getView,getCandidates=()=>null,preloadScripts=()=>{},getByElectionCore=()=>null,fetchByElection=(url,options)=>globalThis.fetch(url,options)}){
   let pending=null,trendPending=null,candidatePending=null,byPending=null,byCorePending=null,byDataPending=null;
   function load(){

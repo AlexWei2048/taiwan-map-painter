@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "researchPR": 118,
+  "researchHead": "b02211aa6b7b4221ecc127586b5946a18aebf37f",
+  "baseObserved": "e1c4766ce081aa73f74a17baa629fb288bbfd2d9",
+  "election": {
+    "date": "1995-12-02",
+    "office": "legislative",
+    "ballot": "regional",
+    "county": "连江县"
+  },
+  "candidate": {
+    "path": "assets/historical-election-returns/1995-lienchiang-legislative-regional.json",
+    "coverage": {
+      "precincts": 7,
+      "originalVoteCells": 28,
+      "officialVillageRelationships": 22,
+      "coreTurnoutFields": 0
+    },
+    "status": "replayed_candidate_not_published"
+  },
+  "formalComparison": {
+    "voteAsset": "assets/history-legislative-1995.json",
+    "turnoutAsset": "assets/history-legislative-turnout-1995.json",
+    "countyRegionalVotes": [
+      5,
+      33,
+      1743,
+      1332
+    ],
+    "countyRegionalTurnoutUnchanged": [
+      3781,
+      3153,
+      3113,
+      40
+    ],
+    "townVotesMatched": 16,
+    "countyVotesMatched": 4,
+    "formalChangeScope": "no edits to official county/town totals, precinct download candidate only"
+  },
+  "sources": {
+    "returns": {
+      "url": "https://client.matsu.idv.tw/literature/matsunews/1995_12.pdf#page=5",
+      "sha256": "13fec2ee9cc967fac1d8e103a92b82d980c0a17004f2ec598a9a66d59d74b27c",
+      "pdfPage": 5,
+      "printedPage": 2,
+      "locator": "1995-12-03 号「第三屆立法委員選舉連江縣投開票結果統計表」；仅抓取四行区域候选人票，不用区域小计行或合计行。"
+    },
+    "jurisdictions": {
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/02%E7%AB%8B%E6%B3%95%E5%A7%94%E5%93%A1/084%E5%B9%B4%E7%AC%AC3%E5%B1%86/01%E5%8D%80%E5%9F%9F/29%E9%80%A3%E6%B1%9F%E7%B8%A3/%E9%80%A3%E6%B1%9F%E7%B8%A3%E7%AB%8B%E5%A7%94%E9%81%B8%E8%88%89.pdf#page=1",
+      "sha256": "9080f28316a8ec6e2624f56931b1b1a25e020af3b8344b5c5c0ace95d9ee695c",
+      "pdfPage": 1,
+      "locator": "区域四名候选人、投票日期；「連江縣投（開）票所設置地點一覽表」之「配置前往投票村別」。非票数来源。"
+    }
+  },
+  "caveats": [
+    {
+      "zone": "0001",
+      "printedRegionalSubtotal": 1285,
+      "regionalCandidateSum": 1297,
+      "printedMixedSubtotal": 1297,
+      "printedMixedBallots": 1316,
+      "printedMixedInvalid": 18,
+      "printedPlainsVotes": 1,
+      "decision": "未裁定原表小计，逐人行满足四乡及县逐号对账；不将1所或其他所混合统计导入区域票种。"
+    }
+  ],
+  "sourceComparison": {
+    "cec": "现库中选会／TaiwanVotes 镜像县乡票逐号一致；官方当届公报仅确认号次、姓名、辖区。",
+    "taiwanVotes": "与现库镜像同源线索，未作独立逐所来源。",
+    "nccu": "未取得可独立对账的逐所原表。"
+  },
+  "remaining": [
+    "平地唯一一票的归属冲突不裁定；全县区域和全票种统计分开。",
+    "不建立村里分票或当届地理边界；#118 不结案。"
+  ],
+  "reproduction": {
+    "checks": [
+      "对两个来源原件运行 sha256sum",
+      "按精确定位重读四候选人行和配村原表",
+      "node --test tests/history-legislative-1995-lienchiang-precinct-votes.test.cjs"
+    ]
+  }
+}
