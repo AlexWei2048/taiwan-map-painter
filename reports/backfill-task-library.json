@@ -1,25 +1,25 @@
 {
   "schemaVersion": 1,
-  "revision": "f5e072cd259a067764bbe1646d02ecf76e78a18c",
+  "revision": "f5148ebaf8e9903dc4f397b19f333998956415bc",
   "sourceVerification": {
     "version": "2026-12-11",
     "method": "evidence_based",
     "config": "config/election-data-requirements.json#sourceVerification"
   },
-  "taskCount": 6006,
+  "taskCount": 6005,
   "byPriority": {
     "P0": 486,
     "P1": 390,
     "P2": 193,
     "P3": 4104,
-    "P4": 833
+    "P4": 832
   },
   "byYear": {
     "1989": 648,
     "1990": 250,
     "1991": 260,
     "1992": 115,
-    "1994": 1814,
+    "1994": 1813,
     "1995": 78,
     "1996": 220,
     "1998": 281,
@@ -42,7 +42,7 @@
     "2026": 181
   },
   "byOffice": {
-    "council": 1813,
+    "council": 1812,
     "legislative": 1129,
     "provincial-council": 307,
     "township": 906,
@@ -53,7 +53,7 @@
   },
   "byAuditStatus": {
     "conflict": 51,
-    "missing": 1194,
+    "missing": 1193,
     "unverified": 4522,
     "partial": 239
   },
@@ -133773,52 +133773,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "04f4a6e56a4296d31fc14b7e",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "嘉义市",
-      "district": "第1选举区",
-      "recordId": "1994-council-counties:嘉义市:regional:第1选举区:5",
-      "name": "冯日舒",
-      "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": {
-        "checkedAt": "2026-12-11",
-        "state": "unresolved",
-        "researchPRs": [
-          638
-        ],
-        "checkedSources": [
-          {
-            "url": "https://digital.th.gov.tw/app.php?act=getimg&file=021z-03-08/021z-03-08-0601.jpg",
-            "sha256": "bee3f0b50c0343e24ce0f646097c94b448a728e7c5f3b0e77f7086c0b62d1db8",
-            "locator": "印页559，1993-11第八次定期会席次表；原图研究转录，本轮未重取"
-          },
-          {
-            "url": "https://digital.th.gov.tw/app.php?act=getimg&file=021z-03-08/021z-03-08-0653.jpg",
-            "sha256": "2ad178c42f02c80f9f2234ce1441b47ab3d7e91a91f57d409d75a318469988f9",
-            "locator": "印页601，1994-02第十四次临时会席次表；原图研究转录，本轮未重取"
-          },
-          {
-            "url": "https://www.cycc.gov.tw/web/UnitStaff/UnitStaff.aspx?c0=3680&p0=1015",
-            "locator": "第三届1990-03-01至1994-02-28，官网21人名单；主聊天复阅"
-          }
-        ],
-        "decision": "馮日舒／馮百舒未证实同一人，保留现任未知、姓名不变。",
-        "evidenceReport": "sources/history-expansion/research/20261211-1994-chiayi-city-council-bracketing-rolls/evidence.json"
-      },
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "04f7247117457bd79bd757df",
       "year": 1994,
       "office": "council",
@@ -159553,6 +159507,42 @@
             "reviewedAt": "2026-12-11"
           }
         }
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "04f4a6e56a4296d31fc14b7e",
+      "research": {
+        "checkedAt": "2026-12-18",
+        "state": "resolved",
+        "researchPRs": [
+          638
+        ],
+        "checkedSources": [
+          {
+            "url": "https://digital.th.gov.tw/app.php?act=getimg&file=021z-03-08/021z-03-08-0601.jpg",
+            "sha256": "bee3f0b50c0343e24ce0f646097c94b448a728e7c5f3b0e77f7086c0b62d1db8",
+            "locator": "印页559，1993-11第八次定期会席次表；原图研究转录，本轮未重取"
+          },
+          {
+            "url": "https://digital.th.gov.tw/app.php?act=getimg&file=021z-03-08/021z-03-08-0653.jpg",
+            "sha256": "2ad178c42f02c80f9f2234ce1441b47ab3d7e91a91f57d409d75a318469988f9",
+            "locator": "印页601，1994-02第十四次临时会席次表；原图研究转录，本轮未重取"
+          },
+          {
+            "url": "https://www.cycc.gov.tw/web/UnitStaff/UnitStaff.aspx?c0=3680&p0=1015",
+            "locator": "第三届1990-03-01至1994-02-28，官网21人名单；主聊天复阅"
+          },
+          {
+            "url": "https://web.archive.org/web/20220619122447id_/https://icmp-ws.chiayi.gov.tw/001/Upload/399/relfile/8993/325/a8e23ff5-1573-4db6-a88f-8277b544b62c.pdf",
+            "sha256": "20f41b3bb61d8d555e10f81b36adcff6fcd7d387e785a1f8f9cd99a8b7a6a57d",
+            "locator": "表7-6-5 PDF254／印232及表7-6-6 PDF256／印234，原印全名和生日相同；第3届任期跨投票日"
+          }
+        ],
+        "decision": "同号次、票数和前后名册确认馮百舒；原馮日舒保留作异文，现任 true。西区17号票差独立待核，不影响此身份裁定。",
+        "evidenceReport": "reports/research-handoffs/20261218-638-feng-original-name-candidate.json",
+        "previousDecision": "馮日舒／馮百舒未证实同一人，保留现任未知、姓名不变。",
+        "previousEvidenceReport": "sources/history-expansion/research/20261211-1994-chiayi-city-council-bracketing-rolls/evidence.json"
       },
       "state": "not_in_current_audit_needs_acceptance"
     },

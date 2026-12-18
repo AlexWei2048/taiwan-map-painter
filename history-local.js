@@ -19,11 +19,11 @@
   return splitYear?CYCLES[year]+separator+year:String(year);
  }
  const localUrl=year=>'assets/history-local-'+year+'.json?v=20261126-municipal-roster-v'+(year===1993?'20261205-hsinchu-incumbent1':year===1994?'20261209-penghu-electorate1':year===2018?'7':year===2002?'8':year===2006?'6':'5');
- const legacyCouncilUrl='assets/history-local-1994-council.json?v=20261217-nantou-incumbency1',legacyProfileUrl='sources/history-1994-changhua-council-profile.json?v=1',supplementUrl='assets/history-local-council-supplement.json?v=20261207-metro-quota-v7';
+ const legacyCouncilUrl='assets/history-local-1994-council.json?v=20261218-chiayi1994-feng1',legacyProfileUrl='sources/history-1994-changhua-council-profile.json?v=1',supplementUrl='assets/history-local-council-supplement.json?v=20261207-metro-quota-v7';
  // The 1993 Hsinchu incumbent-only correction changes candidate identity metadata, not any cached trend projection. Keep its aggregate input version unchanged; the full regression compares every generated summary.
  // Nantou 1994 adds county-only turnout evidence; no candidate votes, seats, or party trend inputs change. Keep the aggregate projection version stable; regression tests compare actual generated summaries.
  // The v7 supplement updates quota provenance only, not trend inputs; retain v6 trend signature until values change.
- const trendSummarySourceVersion=()=>JSON.stringify([...new Set([...YEARS.mayor,...YEARS.council])].filter(y=>y<2022).sort((a,b)=>a-b).map(y=>y===1993?localUrl(y).replace('20261205-hsinchu-incumbent1','5'):y===1994?localUrl(y).replace('20261209-penghu-electorate1','73'):localUrl(y)).concat([legacyCouncilUrl.replace('20261217-nantou-incumbency1','74'),legacyProfileUrl,'assets/history-local-council-supplement.json?v=20261126-statutory-quota-v6']));
+ const trendSummarySourceVersion=()=>JSON.stringify([...new Set([...YEARS.mayor,...YEARS.council])].filter(y=>y<2022).sort((a,b)=>a-b).map(y=>y===1993?localUrl(y).replace('20261205-hsinchu-incumbent1','5'):y===1994?localUrl(y).replace('20261209-penghu-electorate1','73'):localUrl(y)).concat([legacyCouncilUrl.replace('20261218-chiayi1994-feng1','74'),legacyProfileUrl,'assets/history-local-council-supplement.json?v=20261126-statutory-quota-v6']));
  const pending=(root.HistoryQueryCache||(typeof module!=='undefined'&&module.exports?require('./history-query-cache.js'):null)).createCache(8),supplementYears=new Set([1994,1998,2002,2005,2006,2009,2010,2014,2018]);
  let supplementRequest;
  let legacyCouncilRequest;
@@ -609,7 +609,13 @@
    if(!Array.isArray(a.candidates)||cs.length!==a.candidates.length)throw Error('1994单一乡镇候选人名册不符');
    const rows=a.candidates.map(p=>{
     const c=cs.find(c=>String(c.ballot_number)===String(p.ballot_number));
-    if(!c||c.candidate_name_official!==p.name||c.votes!==p.votes)throw Error('1994单一乡镇候选人未能对账：'+d.contest_id);
+    // The town subtotal is a fixed archival transcription. Only this source-proven ballot keeps its old label.
+    const verifiedFengAlias=c?.candidacy_id==='1994-council-counties:嘉义市:regional:第1选举区:5'&&
+     a.town_official==='東區'&&String(p.ballot_number)==='5'&&p.name==='馮日舒'&&p.votes===1776&&
+     c.candidate_name_official==='馮百舒'&&c.name_source?.variant===p.name&&
+     c.name_source.source_report==='reports/research-handoffs/20261218-638-feng-original-name-candidate.json'&&
+     c.name_source.source_sha256==='20f41b3bb61d8d555e10f81b36adcff6fcd7d387e785a1f8f9cd99a8b7a6a57d';
+    if(!c||(c.candidate_name_official!==p.name&&!verifiedFengAlias)||c.votes!==p.votes)throw Error('1994单一乡镇候选人未能对账：'+d.contest_id);
     return {candidacy_id:c.candidacy_id,ballot_number:c.ballot_number,town:d.scope_names[0],town_official:a.town_official,votes:p.votes};
    });
    const profile=a.town_profile,fs=['valid_votes','invalid_votes','ballots_cast','registered_voters'];

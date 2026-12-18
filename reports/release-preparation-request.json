@@ -1,15 +1,17 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "20261218-637-yu-incumbency",
-  "release": "release/20261218-637-yu-incumbency",
-  "base": "152128769383da17ed8248402c62b6c5d9e79602",
+  "reviewRevision": "20261218-638-chiayi-feng-ledger-and-regression",
+  "release": "release/20261218-638-chiayi-feng",
+  "base": "982a5f51c6a46c2aea1587c722bc31d521364968",
   "acceptedCandidates": [
     {
-      "commit": "7506897f96409bd68da35d0e0360d5dcf34854dd",
-      "scope": "#637仅第8区17号余添棟投票日现任；保留原中选会false，候选票、当选、党籍及边界不变。"
+      "commit": "dae6193d0d20b41679fd122fbf8c066cb9c1e8ef",
+      "scope": "#638 嘉義市東區第5號 馮百舒，姓名及投票日現任；選票、席次與政黨不動。"
     }
   ],
   "remaining": [
-    "郑美琴与新竹下载票表已上线，不重复；#637不结案，历史地理及余下统计不变。"
-  ]
+    "嘉義市西區第17號5,119/5,129及有效票口徑分開保留，缺獨立原件；#638不直接結案。"
+  ],
+  "preflightCorrection": "Fixed failure 50208788188 by reconciling the original East district ballot 5 label only under the exact source fingerprint, candidacy identity, ballot and 1776 votes. 63 contests and 1033 town rows preserved; wrong name, votes and proof rejected.",
+  "regressionCorrection": "Reconcile only the resolved candidate task ledger and historical assertions after CI 50210274971. Preserve all 15 bracketing-roll nonmatches and the Nangtou trend cache signature."
 }
