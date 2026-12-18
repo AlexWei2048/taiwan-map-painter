@@ -1,20 +1,16 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "20261218-638-777-evidence-archive",
-  "release": "release/20261218-638-777-evidence-archive",
-  "base": "8ec928ddd85682610eb7f69b2eea5afc93cb7bc9",
+  "reviewRevision": "20261218-786-taipei-864-original-reporting-units",
+  "release": "release/20261218-786-taipei-864-original-reporting-units",
+  "base": "9aa873ecfe0e0d6c301f58c760bd64fd0262d2f6",
   "acceptedCandidates": [
     {
-      "commit": "63961973eb2e359a930aeb8b1d63a070d2648c15",
-      "scope": "#638 三件原研究文件及复验回执、脚本归档；已公开16项不重复入库；市志原件访问待核，不发结案批准。"
-    },
-    {
-      "commit": "a874c61ab1d74a31d01fe351bf012bf8198e2319",
-      "scope": "#777 已公开逐所与原列统计单元错层分析及可复验脚本，不重复导入票数、统计，不补齐或推断辖域。"
+      "commit": "b21fe53731bb721e5adb739d13339ce50823e176",
+      "scope": "中选会台北第7、8选区工作簿，864组原印统计单位、3,456字段；既有29组保留不重复，工作簿票数仅作控制。新增原印统计，不增加候选票、村里映射或精确边界。"
     }
   ],
   "remaining": [
-    "#638 市志另版入口与候选异文以外的票数问题仍分开。",
-    "#777 无唯一同粒度对照21组，187所辖区仍需官方签署附件；不关闭。"
+    "不批准 #786 结案；精确边界以及未取得对应四项统计的原列标签仍按原档分开。",
+    "统计单元与村里级地图保持分离。"
   ]
 }
