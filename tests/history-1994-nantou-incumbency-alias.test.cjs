@@ -11,7 +11,7 @@ test('1994 Nantou identity crosswalk adds two runtime incumbencies without chang
   reqs.push(url);
   return {ok:true,json:async()=>JSON.parse(await fs.readFile(path.join(__dirname,'..',url.split('?')[0]),'utf8'))};
  });
- assert.ok(reqs.some(x=>x==='assets/history-local-1994-council.json?v=20261217-nantou-incumbency1'));
+ assert.equal(reqs.filter(x=>/^assets\/history-local-1994-council\.json\?v=[^&]+$/.test(x)).length,1);
  assert.match(local.trendSummarySourceVersion(),/history-local-1994-council\.json\?v=74"/);
  const ids=new Set(evidence.rows.map(r=>r.recordId));
  assert.equal(ids.size,2);

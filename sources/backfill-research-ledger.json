@@ -16082,8 +16082,8 @@
       }
     },
     "04f4a6e56a4296d31fc14b7e": {
-      "checkedAt": "2026-12-11",
-      "state": "unresolved",
+      "checkedAt": "2026-12-18",
+      "state": "resolved",
       "researchPRs": [
         638
       ],
@@ -16101,10 +16101,17 @@
         {
           "url": "https://www.cycc.gov.tw/web/UnitStaff/UnitStaff.aspx?c0=3680&p0=1015",
           "locator": "第三届1990-03-01至1994-02-28，官网21人名单；主聊天复阅"
+        },
+        {
+          "url": "https://web.archive.org/web/20220619122447id_/https://icmp-ws.chiayi.gov.tw/001/Upload/399/relfile/8993/325/a8e23ff5-1573-4db6-a88f-8277b544b62c.pdf",
+          "sha256": "20f41b3bb61d8d555e10f81b36adcff6fcd7d387e785a1f8f9cd99a8b7a6a57d",
+          "locator": "表7-6-5 PDF254／印232及表7-6-6 PDF256／印234，原印全名和生日相同；第3届任期跨投票日"
         }
       ],
-      "decision": "馮日舒／馮百舒未证实同一人，保留现任未知、姓名不变。",
-      "evidenceReport": "sources/history-expansion/research/20261211-1994-chiayi-city-council-bracketing-rolls/evidence.json"
+      "decision": "同号次、票数和前后名册确认馮百舒；原馮日舒保留作异文，现任 true。西区17号票差独立待核，不影响此身份裁定。",
+      "evidenceReport": "reports/research-handoffs/20261218-638-feng-original-name-candidate.json",
+      "previousDecision": "馮日舒／馮百舒未证实同一人，保留现任未知、姓名不变。",
+      "previousEvidenceReport": "sources/history-expansion/research/20261211-1994-chiayi-city-council-bracketing-rolls/evidence.json"
     },
     "6fd45570884da6c5772c25d2": {
       "checkedAt": "2026-12-11",
