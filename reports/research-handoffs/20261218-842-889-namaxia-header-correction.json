@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "baseline": "d63dfa4c61a5e007533c4048211c10dbca43d59c",
+  "previousCandidateHead": "fb1b11310457d751daa00cf47800b5018b609774",
+  "sourceHeads": {
+    "842": "e3179f91ab4c30084ecdcc1f757b8102469bfd8b",
+    "889": "05d75c5fcd225ccbc9a9238dbdfda2879ae57f15"
+  },
+  "provenance": {
+    "url": "https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/49/RelFile/9915/528842/02f116fa-1893-4c96-9fef-d63ebfc382aa.pdf",
+    "physicalPages": 11,
+    "sha256": "e7681921b514396ca78b3e9a45070f2a4f0364ba9849c323845803f6257e60d1",
+    "originalReplay": "https://github.com/AlexWei2048/taiwan-map-painter/pull/889#issuecomment-7768366863"
+  },
+  "rawBlob842": "399aa44e49ae12f6e248c031273f098b3e4a5363",
+  "rawBlob889": "86bd47c2407444895cb844016d1b82bb9e1db6ca",
+  "oldValue": {
+    "fromVillage": "達卡努瓦里",
+    "fromNeighbor": "008",
+    "toVillage": "瑪星哈蘭里",
+    "toNeighbor": "005",
+    "pages": [
+      10
+    ]
+  },
+  "correctedValue": {
+    "fromVillage": "達卡努瓦里",
+    "fromNeighbor": "008",
+    "toVillage": "達卡努瓦里",
+    "toNeighbor": "005",
+    "pages": [
+      10,
+      11
+    ]
+  },
+  "reason": "Physical sheets 10 and 11 share the same destination heading; #842's earlier transcription agrees with the original replay. Same original, not two independent sources.",
+  "control": {
+    "unchangedRelations": 6,
+    "physicalPagesCovered": 11,
+    "correctedRelations": 7,
+    "oldNeighborsSplitInSource": [
+      "003"
+    ]
+  },
+  "closureApproved": false,
+  "exactBoundary": false,
+  "legalPrecinctMapping": false,
+  "transferVotes": false
+}
