@@ -5,6 +5,9 @@
  const officeNames={president:'台湾地区领导人',legislative:'立法机构民代',mayor:'县市长',council:'县市议员',township:'乡镇市区长',governor:'台湾省长','provincial-council':'台湾省议员','national-assembly':'“国大代表”'};
  const labels={recorded:'完整收录',core:'核心完整',partial:'部分缺失',missing:'缺档',conflict:'数据冲突',unknown:'待核实',partial_verified:'部分已核实',na:'不适用',error:'读取失败'};
  const valid=v=>Number.isSafeInteger(v)&&v>=0;
+ // Keep ballot-accounting values in source records, not in visitor-facing coverage.
+ const publicCoverageNote=value=>String(value??'').split(/(?<=[。；;！？!?])/u).filter(part=>!/(?:[领領](?:[票取][的之]?)?\s*未投|[领領]票[、，\s]*(?:但|後|后)?未投)/u.test(part)).join('').trim().replace(/^[；;]+|[；;]+$/gu,'');
+ const minorityVotingSummary=p=>({headers:['票种','选举人数','实投','有效票','无效票'],rows:[['平地',...p.plainsCityOnly.slice(0,4)],['山地',...p.mountainCityOnly.slice(0,4)]]});
  // Exact aliases confirmed in the original council town archives. Never infer a missing vote.
  const townArchiveAliases=Object.freeze({"石門区":"石门区","新莊区":"新庄区","蘆洲区":"芦洲区","板橋区":"板桥区","樹林区":"树林区","鶯歌区":"莺歌区","三峽区":"三峡区","烏來区":"乌来区","雙溪区":"双溪区","貢寮区":"贡寮区","萬里区":"万里区"});
  const canonicalTown=v=>{const t=String(v??'').trim().replace(/^[乌烏][丘坵][乡鄉]$/,'乌坵乡').replace(/[鄉鎮區]$/g,c=>({'鄉':'乡','鎮':'镇','區':'区'})[c]);return townArchiveAliases[t]||t;};
@@ -128,7 +131,7 @@ function applyKaohsiungProvincial1994(snapshot,out,archive,normalize=defaultNorm
    if(c.number!==j+1||!ref||normalize(c.name)!==normalize(ref.candidate_name)||!safe(c.countyVotes)||c.countyVotes>ref.votes||sum(g.towns,t=>t.votes[j])!==c.countyVotes||Object.hasOwn(c,'elected'))throw Error('高雄县1994少数民族候选人原表不符');
   }
  }
- const rows=sum(archive.minority,g=>g.towns.length),votes=sum(archive.minority,g=>sum(g.towns,t=>t.votes.length)),note='原高雄县平地少数民族南区、山地各27乡镇计216笔候选人得票及54组投票统计已核入档。实投分别384、4,009；山地桃源乡另1张已领未投不算实投。只涵盖原高雄县，不代表全省或当时高雄市，不重复分配席次。';
+ const rows=sum(archive.minority,g=>g.towns.length),votes=sum(archive.minority,g=>sum(g.towns,t=>t.votes.length)),note='原高雄县平地少数民族南区、山地各27乡镇计216笔候选人得票及54组投票统计已核入档。实投分别384、4,009。只涵盖原高雄县，不代表全省或当时高雄市，不重复分配席次。';
  for(const e of [county,out.all]){
   e.coverageNotes.push(note);e.verificationReports.push(kaohsiungProvincial1994Path);
   e.metrics.push({group:'geography',label:'原高雄县少数民族乡镇候选人票',complete:votes,total:votes},{group:'statistics',label:'原高雄县少数民族乡镇投票统计（按票种）',complete:rows,total:rows});
@@ -228,7 +231,7 @@ function applyKaohsiungMayor1989Coverage(out,proof,normalize){
   e.metrics.find(m=>m.label==='分乡镇票表').complete=e.towns;
   if(e===county)e.metrics.find(m=>m.label==='分乡镇票表').total=e.towns;
   e.metrics.push({group:'core',label:'原高雄县县长原件候选人票与当选',complete:proof.candidates.length,total:proof.candidates.length},{group:'statistics',label:'原高雄县县长乡镇四项投票统计',complete:e.towns,total:e.towns});
-  e.coverageNotes.push('原高雄县县长3名候选人票及当选由原清册核实，补齐27乡镇81笔得票及27组投票统计；蔡明耀、余陈月瑛两条原库姓名异文已裁定。县总计栏原印146,181，27乡合计、有效加无效、发出减已领未投均为546,181实投，保留原印差异。此选务原件不用于核定现任身份；不包含原高雄市。');
+  e.coverageNotes.push('原高雄县县长3名候选人票及当选由原清册核实，补齐27乡镇81笔得票及27组投票统计；蔡明耀、余陈月瑛两条原库姓名异文已裁定。县总计栏原印146,181，27乡合计与有效加无效均为546,181实投，保留原印差异。此选务原件不用于核定现任身份；不包含原高雄市。');
   e.verificationReports.push(kaohsiungMayor1989Path);
  }
  return out;
@@ -313,7 +316,7 @@ function applyTaipeiMayor1989Coverage(out,archive,bulletin,normalize){
   e.towns+=archive.towns.length;e.townRows+=archive.towns.reduce((n,t)=>n+t.votes.length,0);
   const tm=e.metrics.find(x=>x.label==='分乡镇票表');tm.complete=e.towns;if(e===county)tm.total=e.towns;
   e.metrics.push({group:'core',label:'原台北县长逐人原件得票',complete:6,total:6},{group:'statistics',label:'原台北县长分乡镇四项投票统计',complete:29,total:29});
-  e.coverageNotes.push('原台北县原表印454核对既有6人县票并新增29乡镇174笔候选人得票；两个概况页印437–438和乡镇结果表的四项统计一致。全县选民1,771,296、实投1,319,949、有效1,284,441、无效35,508；46张已领未投不混入实投。尤清626,333票当选由省选委会公告印411另证；候选人号次、性别及三项正式推荐按同届公报，现任待核。');
+  e.coverageNotes.push('原台北县原表印454核对既有6人县票并新增29乡镇174笔候选人得票；两个概况页印437–438和乡镇结果表的四项统计一致。全县选民1,771,296、实投1,319,949、有效1,284,441、无效35,508。尤清626,333票当选由省选委会公告印411另证；候选人号次、性别及三项正式推荐按同届公报，现任待核。');
   e.verificationReports.push(taipeiMayor1989OriginalPath);
  }
 }
@@ -400,7 +403,7 @@ function applyPingtungMayor1989Coverage(out,a,normalize){
   row.towns+=33;row.townRows+=66;
   const tm=row.metrics.find(m=>m.label==='分乡镇票表');tm.complete=row.towns;if(row===county)tm.total=33;
   row.metrics.push({group:'statistics',label:'屏东县长分乡镇四项投票统计',complete:33,total:33});
-  row.coverageNotes.push('屏东县官方两页核实既有2人县票及号次，补33乡镇66笔逐人得票与四项概况。全县选民575,413、实投431,078、有效420,961、无效10,117；86张已领未投不入实投。两人性别由官方履历核实，苏贞昌胜选由同届任职的官方记载核实。三地乡按1989名称展示并保留表印三地门乡；不推现任、推荐或当届地图边界。');
+  row.coverageNotes.push('屏东县官方两页核实既有2人县票及号次，补33乡镇66笔逐人得票与四项概况。全县选民575,413、实投431,078、有效420,961、无效10,117。两人性别由官方履历核实，苏贞昌胜选由同届任职的官方记载核实。三地乡按1989名称展示并保留表印三地门乡；不推现任、推荐或当届地图边界。');
   row.verificationReports.push(pingtungMayor1989Path);
  }
 }
@@ -466,7 +469,7 @@ function applyPenghuMayor1989Coverage(out,a,normalize){
   }
   r.towns+=6;r.townRows+=6;const m=r.metrics.find(m=>m.label==='分乡镇票表');m.complete=r.towns;if(r===county)m.total=6;
   r.metrics.push({group:'statistics',label:'澎湖县长分乡镇四项投票统计',complete:6,total:6});
-  r.coverageNotes.push('澎湖县志印87–90载王乾同单独参选并当选，补6乡镇逐人票和投票统计；34,788张县有效票及六乡之和与既有县票相同，不重复录入。表列党籍不作正式推荐。2张已领未投不混入实投；县、马公、湖西公布率分别比实投÷选举人数高0.01个百分点，保留原印。');
+  r.coverageNotes.push('澎湖县志印87–90载王乾同单独参选并当选，补6乡镇逐人票和投票统计；34,788张县有效票及六乡之和与既有县票相同，不重复录入。表列党籍不作正式推荐。县、马公、湖西公布率分别比实投÷选举人数高0.01个百分点，保留原印。');
   r.verificationReports.push(penghuMayorChroniclePath);
  }
 }
@@ -578,7 +581,7 @@ function applyKeelungMayor1989Profile(out,a,normalize){
  row.keelungEarlyProfile=e;
  for(const t of [row,out.all]){
   t.metrics.push({group:'statistics',label:'基隆市长年报四项投票统计',complete:4,total:4});
-  t.coverageNotes.push('基隆市统计要览表3-8（引中选会）：选举人数224,990、实投161,099、有效156,944、无效4,155。已领未投9张另列，候选人旧票合计等于有效票；未填分区细目、性别或身份。');
+  t.coverageNotes.push('基隆市统计要览表3-8（引中选会）：选举人数224,990、实投161,099、有效156,944、无效4,155。候选人旧票合计等于有效票；未填分区细目、性别或身份。');
   t.verificationReports.push(keelungEarlyYearbookPath);
  }
 }
@@ -625,7 +628,7 @@ function appendKeelungCouncil1990Profile(out,a,normalize,winners=null){
  if(out.counties.some(c=>c.county===county&&c.status!=='unknown'))throw Error('1990基隆市议员旧证据须先去重');
  const row={county,status:'partial_verified',dataStatus:'partial',verificationStatus:'partial',sourceState:'archive_checked',rosterVerified:false,contests:0,candidates:0,towns:0,townRows:0,keelungEarlyProfile:e,
   metrics:[{group:'statistics',label:'基隆市议员年报四项投票统计',complete:4,total:4},{group:'coverage',label:'年报列参选人数（非候选人名录）',complete:58,total:null},{group:'identity',label:'年报列当选人数（非姓名或席额）',complete:28,total:null}],
-  verificationReports:[keelungEarlyYearbookPath],coverageNotes:['基隆市统计要览表3-9（引中选会）：选举人数225,324、实投133,107、有效130,475、无效2,632；另2张已领未投。年报载58人参选、28人当选；仅全市统计，不能补列任一人姓名、得票、选区/法定席次或个人性别。']};
+  verificationReports:[keelungEarlyYearbookPath],coverageNotes:['基隆市统计要览表3-9（引中选会）：选举人数225,324、实投133,107、有效130,475、无效2,632。年报载58人参选、28人当选；仅全市统计，不能补列任一人姓名、得票、选区/法定席次或个人性别。']};
  out.all.metrics.push(row.metrics[0]);
  out.all.coverageNotes.push('另收录基隆市议员全市年报四项统计；不是按区结果或完整名录。');
  out.all.verificationReports.push(keelungEarlyYearbookPath);
@@ -669,7 +672,7 @@ function applyTainanMayor1989Profile(out,a,normalize){
  row.tainanEarlyProfile=e;
  for(const t of [row,out.all]){
   t.metrics.push({group:'statistics',label:'原台南市市长年报四项投票统计',complete:4,total:4});
-  t.coverageNotes.push('原台南市统计要览（表3-8，引市选委会）：选举人数417,636、实投313,869、有效302,371、无效11,498；另6张已领未投。四位候选人旧票合计等于有效票，不重复入库，不外推分区或个人属性。');
+  t.coverageNotes.push('原台南市统计要览（表3-8，引市选委会）：选举人数417,636、实投313,869、有效302,371、无效11,498。四位候选人旧票合计等于有效票，不重复入库，不外推分区或个人属性。');
   t.verificationReports.push(tainanEarlyYearbookPath);
  }
 }
@@ -718,7 +721,7 @@ function appendTainanCouncil1990Profile(out,a,normalize,termRoster=null){
  if(county!=='原台南市'||out.counties.some(c=>c.county===county&&c.status!=='unknown'))throw Error('1990原台南市议员地理不符或须先去重');
  const row={county,status:'partial_verified',dataStatus:'partial',verificationStatus:'partial',sourceState:'archive_checked',rosterVerified:false,contests:0,candidates:0,towns:0,townRows:0,tainanEarlyProfile:e,
   metrics:[{group:'statistics',label:'原台南市议员年报四项投票统计',complete:4,total:4},{group:'coverage',label:'年报列参选人数（非候选人名录）',complete:91,total:null},{group:'identity',label:'年报列当选人数（非姓名或席额）',complete:40,total:null}],
-  verificationReports:[tainanEarlyYearbookPath],coverageNotes:['原台南市统计要览（表3-9，引市选委会）：选举人数418,597、实投304,176、有效298,328、无效5,848；另1张已领未投。年报记录91人参选、40人当选，不代表逐人或各区结果。','投票日按市志及中选会同期记录采用1990-01-20，保留年报误印2月20日。采用年报实投和选民数算得72.67%；市志记约73.01%，来源未给可复核分母，不混用。']};
+  verificationReports:[tainanEarlyYearbookPath],coverageNotes:['原台南市统计要览（表3-9，引市选委会）：选举人数418,597、实投304,176、有效298,328、无效5,848。年报记录91人参选、40人当选，不代表逐人或各区结果。','投票日按市志及中选会同期记录采用1990-01-20，保留年报误印2月20日。采用年报实投和选民数算得72.67%；市志记约73.01%，来源未给可复核分母，不混用。']};
  out.all.metrics.push(row.metrics[0]);
  out.all.coverageNotes.push('另收录原台南市议员全市年报四项统计，非分区和候选人结果。');
  out.all.verificationReports.push(tainanEarlyYearbookPath);
@@ -1401,7 +1404,7 @@ function appendTaipei1989Turnout(out,p,t){
  const e=out.counties.find(x=>x.county==='台北市');if(!e)fail();const evidence={actualBallotsCast:r.ballotsCastReported,reportedRegistered:r.registeredReported,otherRegistered:c.registered,otherTurnoutNumerator:c.city_stat_turnout_numerator,registeredConflict:78,numeratorDifference:38,issuedNotCast:null,validVotes:null,invalidVotes:null,originalImageReopenedByReviewer:false,source:taipei1989TurnoutPath};
  // The election commission explicitly reports these city-level quantities; preserve the different municipal series without treating it as the adopted vote denominator.
  e.status='partial';e.verificationStatus='partial';e.sourceState='partial_verified';
- for(const v of [e,out.all]){v.taipei1989TurnoutEvidence={...evidence,adoptedRegistered:r.registeredReported,adoptedBallotsCast:r.ballotsCastReported,adjudicationStatus:'resolved'};addArchiveReview(v,[{group:'statistics',label:'台北市选委会市级统计裁定',complete:2,total:2}],'裁定采用市选委会市级选举人数1,753,983、实际投票1,215,160（后者与五区二手合计一致）。市主计登记人数1,753,905及投票率分子1,215,198原值保留，不推定差额成因，不反推有效无效票或已领未投，也不向选区分摊差额。原图由研究转录，本轮未重新取得原图。',[taipei1989TurnoutPath],{title:'1989台北市议员市级投票统计裁定',headers:['项目','来源原值'],rows:[['采用：选委会实际投票人数',r.ballotsCastReported],['采用：选委会选举人数',r.registeredReported],['保留异文：市主计选举人数',c.registered],['保留异文：市主计投票率分子',c.city_stat_turnout_numerator]],links:[['市选委会原表',p.sources.commission.url]]});}
+ for(const v of [e,out.all]){v.taipei1989TurnoutEvidence={...evidence,adoptedRegistered:r.registeredReported,adoptedBallotsCast:r.ballotsCastReported,adjudicationStatus:'resolved'};addArchiveReview(v,[{group:'statistics',label:'台北市选委会市级统计裁定',complete:2,total:2}],'裁定采用市选委会市级选举人数1,753,983、实际投票1,215,160（后者与五区二手合计一致）。市主计登记人数1,753,905及投票率分子1,215,198原值保留，不推定差额成因，不反推有效票或无效票，也不向选区分摊差额。原图由研究转录，本轮未重新取得原图。',[taipei1989TurnoutPath],{title:'1989台北市议员市级投票统计裁定',headers:['项目','来源原值'],rows:[['采用：选委会实际投票人数',r.ballotsCastReported],['采用：选委会选举人数',r.registeredReported],['保留异文：市主计选举人数',c.registered],['保留异文：市主计投票率分子',c.city_stat_turnout_numerator]],links:[['市选委会原表',p.sources.commission.url]]});}
  return out;
 }
 function council1989Coverage(k,t,proof){
@@ -1530,7 +1533,7 @@ function taipeiCouncil1990Coverage(a,normalize=defaultNorm){
  return {county:countyKey(normalize(a.county),1990),status:'partial_verified',dataStatus:'partial',verificationStatus:'partial',sourceState:'partial_verified',rosterCountVerified:true,contests:12,candidates:0,towns:0,townRows:0,
   metrics:[metric('coverage','官方概况选区',12,12),metric('identity','已录应选和妇女保障名额的选区',12,12),metric('statistics','全县四项投票统计',1,1),metric('statistics','选区四项投票统计',12,12),metric('statistics','按选区与乡镇划分的四项投票统计',townProfiles,townProfiles),metric('core','候选人得票与逐人当选标记',0,total.candidates.total),metric('geography','分乡镇候选人得票',0,townProfiles)],
   verificationReports:[taipeiCouncil1990Path],turnoutArchive:{source:src.url,companion:proof.url,countyTotal:total,groups:ds.map(d=>({...d,towns:d.towns.map(t=>({...t,town:normalize(t.town)}))}))},
-  coverageNotes:['1990-01-20 原台北县第12届议员官方概况（印377–382）。全县选举人数 1,777,087、投票人数 1,156,535、有效票 1,126,306、无效票 30,229，不计40张已领未投。','全县12区：区域第1–10区、平地少数民族第11区、山地少数民族第12区；29个当时乡镇市，各身份选票分开，共87组分乡镇统计。各行及县、区汇总均对账通过，原表明确零值照录。','全县152名参选、65名实际当选只为原表汇总；不代表已有候选人名单、得票或逐人当选。《续修台北县志》印288另证65个应选名额、7个妇女保障名额；第12区表内误作平地，按该志印296正文作山地。此档不启用地图，也不是同日乡镇市长投票。']};
+  coverageNotes:['1990-01-20 原台北县第12届议员官方概况（印377–382）。全县选举人数 1,777,087、投票人数 1,156,535、有效票 1,126,306、无效票 30,229。','全县12区：区域第1–10区、平地少数民族第11区、山地少数民族第12区；29个当时乡镇市，各身份选票分开，共87组分乡镇统计。各行及县、区汇总均对账通过，原表明确零值照录。','全县152名参选、65名实际当选只为原表汇总；不代表已有候选人名单、得票或逐人当选。《续修台北县志》印288另证65个应选名额、7个妇女保障名额；第12区表内误作平地，按该志印296正文作山地。此档不启用地图，也不是同日乡镇市长投票。']};
 }
 const kaohsiungCouncil1990Path='sources/history-expansion/council-kaohsiung-1990-official.json';
 function kaohsiungCouncil1990Coverage(a,normalize=defaultNorm){
@@ -1938,7 +1941,7 @@ function earlyAssemblyTaipei1991Coverage(snapshot,archive,out,normalize=defaultN
  const metric=(group,label,complete,total)=>({group,label,complete,total});
  const candidates=64,townRows=sum(areaTowns,t=>t.votes.length),seats=sum(ds,d=>d.seats),minorTownRows=sum(ms,g=>sum(g.towns,t=>t.votes.length));
  const regionalRecommended=sum(ds,d=>counts(d.candidates,c=>c.recommendedParty!==null)),minorityRecommended=sum(ms,g=>counts(g.candidates,c=>c.recommendedParty!==null));
- const countyNote='1991年台北县已按县选委会原表核实7个区域选区、64位候选人、31席和29个乡镇的225条候选人票。区域有效票1,262,475张，实投1,293,625张，27张已领未投未计入实投。';
+ const countyNote='1991年台北县已按县选委会原表核实7个区域选区、64位候选人、31席和29个乡镇的225条候选人票。区域有效票1,262,475张，实投1,293,625张。';
  const minorNote='两类少数民族另录台北县内各29个乡镇、合计261条候选人票及投票统计；不计作本县法定席次或全区结果。';
  taipei.status='core';taipei.dataStatus='partial';taipei.verificationStatus='partial';taipei.sourceState='archive_checked';taipei.rosterVerified=true;taipei.rosterCountVerified=true;
  taipei.coverageNotes=taipei.coverageNotes.filter(n=>!n.startsWith('1991年席次来自'));
@@ -1984,7 +1987,7 @@ function earlyAssemblyKaohsiung1991Coverage(snapshot,archive,out,normalize=defau
  county.coverageNotes=county.coverageNotes.filter(n=>!n.startsWith('1991年席次来自'));
  for(const e of [county,out.all]){
   e.candidates+=cs.length;e.countyRows+=cs.length;e.townRows+=townRows;e.towns+=seen.size;e.verificationReports.push(kaohsiungAssembly1991Path);
-  e.coverageNotes.push('1991年原高雄县（不含当时高雄市）4个区域选区、25名候选人、12席、27乡镇172条候选人票已与原件对账；有效512,774，实投521,617；26张已领未投不计入。',nominations+'人公报明载正式推荐。两类少数民族另附县内逐人票，不包含分乡、投票统计或全区当选；山地4号在结果清册与选举公报姓名用字不同，保留两原件，不改变区域结果。');
+  e.coverageNotes.push('1991年原高雄县（不含当时高雄市）4个区域选区、25名候选人、12席、27乡镇172条候选人票已与原件对账；有效512,774，实投521,617。',nominations+'人公报明载正式推荐。两类少数民族另附县内逐人票，不包含分乡、投票统计或全区当选；山地4号在结果清册与选举公报姓名用字不同，保留两原件，不改变区域结果。');
   const inc={'区域当选人姓名':12,'区域候选人完整票表':4,'区域选区投票统计':4,'区域乡镇投票数据':seen.size};
   for(const m of e.metrics)if(Object.hasOwn(inc,m.label)){m.complete+=inc[m.label];if(e===county&&m.label==='区域乡镇投票数据')m.total=seen.size;}
   if(e===county)e.metrics.push({group:'identity',label:'正式推荐政党',complete:nominations,total:cs.length},{group:'identity',label:'官方候选人性别',complete:cs.length,total:cs.length},{group:'identity',label:'选举时现任',complete:0,total:cs.length});
@@ -3777,7 +3780,7 @@ function appendAssemblyKaohsiungCityReturns(out,proof,stage,norm=defaultNorm){
   const conflict=proof.conflicts?.[0],c=ds.find(x=>x.number===1).candidates.find(x=>x.number===1);
   if(conflict?.cityElectionHistoryRaw!==35155||conflict.centralNotice!==39155||c.votes!==39155||conflict.districtRawCandidateSum+4000!==conflict.districtPublishedValidVotes||sum(ds,d=>d.candidates.length)!==30||sum(ds,d=>d.candidates.filter(c=>c.elected).length)!==14)fail();
   const note='1991原高雄市两区四项投票统计及11行政区文字范围与选举史原表一致；30候选票中29格一致，黄丁全原印35,155与正式公告39,155异文，保留正式值，14当选标记一致。另补平地、山地少数民族市内四项投票统计，不分配当地席次或推算分区票；文字范围不等于矢量。';
-  for(const x of [city,out.all]){const m=x.metrics.find(m=>m.label==='区域选区投票统计');if(!m||m.complete+2>m.total)fail();m.complete+=2;addArchiveReview(x,[metric('statistics','原高雄市少数民族市级四项投票统计',2,2),metric('geography','原高雄市当届文字选区范围',2,2)],note,[assemblyKaohsiungCityReturnsPath],x===city?{title:'1991原高雄市少数民族市内统计（非独立席次）',headers:['票种','选举人数','实投','有效票','无效票','领票未投'],rows:[['平地',...p.plainsCityOnly],['山地',...p.mountainCityOnly]],links:[['高雄市选举史印刷134页',proof.sources.city_1991.url+'#page=1']]}:null);}
+  for(const x of [city,out.all]){const m=x.metrics.find(m=>m.label==='区域选区投票统计');if(!m||m.complete+2>m.total)fail();m.complete+=2;addArchiveReview(x,[metric('statistics','原高雄市少数民族市级四项投票统计',2,2),metric('geography','原高雄市当届文字选区范围',2,2)],note,[assemblyKaohsiungCityReturnsPath],x===city?{title:'1991原高雄市少数民族市内统计（非独立席次）',...minorityVotingSummary(p),links:[['高雄市选举史印刷134页',proof.sources.city_1991.url+'#page=1']]}:null);}
   city.assemblyKaohsiungCityMinorityStatistics=[{electorate:'plains',...Object.fromEntries(fs.map((f,i)=>[f,p.plainsCityOnly[i]]))},{electorate:'mountain',...Object.fromEntries(fs.map((f,i)=>[f,p.mountainCityOnly[i]]))}];
  }else{
   const q=proof['1996LegalSeats'];if(q?.district1!==8||q.district2!==7||q.cityTotal!==15||q.womenReservedSeats!==1||ds.find(d=>d.code==='02|000|01')?.seats!==8||ds.find(d=>d.code==='02|000|02')?.seats!==7||sum(ds,d=>d.candidates.length)!==29||sum(ds,d=>d.candidates.filter(c=>c.elected).length)!==15)fail();
@@ -4294,7 +4297,7 @@ if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Pr
   return {...entry,status,metrics,scopeOnly:true,dataStatus:conflict?'conflict':gap?'partial':paired?'complete':'unknown',
    verificationStatus:status==='recorded'?'verified':status==='partial_verified'?'partial':conflict?'conflict':'unverified'};
  }
- const api={townCoverage,appendNantou1990TownshipYearbook,appendAssembly96AdditionalRosters,appendPenghu2024FiveBallots,appendAssembly1996RegistrationReview,legislative1989Coverage,loadLegislative1989Coverage,appendAssembly1991Bulletins,appendPenghuLaterReview,appendPenghu1990Period,appendPenghu1990Gender,appendYunlin1990FourTowns,appendEastLocal,eastGazetteChecks,appendHualien1994WinnerEvidence,appendCentralEarly,isEarlyLocalCycle,loadEarlyLocalCoverage,appendTaoyuanEarly,council1989Coverage,loadExpansionCoverage,applyExpansionStandard,provincialTaipei1989OriginalCoverage,assemblyTaipei1996OriginalCoverage,assembly1996KaohsiungOriginalCoverage,assembly1991ListTextCoverage,assembly1996PartyCountCoverage,provincialTermReview,provincialMiaoliTownReview,assembly1996ProfileCoverage,assembly2005NominationCoverage,provincialCouncil1989TaoyuanCoverage,assembly1991AggregateCoverage,assembly1991InventoryCoverage,township1990Coverage,council1990Coverage,kaohsiungCouncil1990Coverage,taipeiCouncil1990Coverage,yilanTownship1990Coverage,yilanCouncil1990Coverage,taipeiTownship1990Coverage,earlyAssemblyTaipei1991Coverage,earlyAssemblyKaohsiung1991Coverage,adjudicateYilanAssembly1996,earlyAssemblyOfficialCoverage,earlyAssemblyListOfficialCoverage,provincialCouncil1989OfficialCoverage,provincialCouncilByElectionCoverage,provincialByElectionAudit,validateYilanProvincialArchive,provincialCouncil1989Coverage,earlyLocalCoverage,assemblyByElectionCoverage,earlyAssemblyCoverage,nationalAssemblyCoverage,provincialCouncilCoverage,governorCoverage,byElectionMatrix,analyze,composeLocalRoster,appendLocal2010Dimensions,appendLocal2009Sources,appendPingtungFive,prepareOptions,cycleEvidence,labels,countyKey,countyLabel,countyRows,applicability,matrixEntry,explicitTownScope,canonicalTown,applyGeographicReport};
+ const api={publicCoverageNote,minorityVotingSummary,townCoverage,appendNantou1990TownshipYearbook,appendAssembly96AdditionalRosters,appendPenghu2024FiveBallots,appendAssembly1996RegistrationReview,legislative1989Coverage,loadLegislative1989Coverage,appendAssembly1991Bulletins,appendPenghuLaterReview,appendPenghu1990Period,appendPenghu1990Gender,appendYunlin1990FourTowns,appendEastLocal,eastGazetteChecks,appendHualien1994WinnerEvidence,appendCentralEarly,isEarlyLocalCycle,loadEarlyLocalCoverage,appendTaoyuanEarly,council1989Coverage,loadExpansionCoverage,applyExpansionStandard,provincialTaipei1989OriginalCoverage,assemblyTaipei1996OriginalCoverage,assembly1996KaohsiungOriginalCoverage,assembly1991ListTextCoverage,assembly1996PartyCountCoverage,provincialTermReview,provincialMiaoliTownReview,assembly1996ProfileCoverage,assembly2005NominationCoverage,provincialCouncil1989TaoyuanCoverage,assembly1991AggregateCoverage,assembly1991InventoryCoverage,township1990Coverage,council1990Coverage,kaohsiungCouncil1990Coverage,taipeiCouncil1990Coverage,yilanTownship1990Coverage,yilanCouncil1990Coverage,taipeiTownship1990Coverage,earlyAssemblyTaipei1991Coverage,earlyAssemblyKaohsiung1991Coverage,adjudicateYilanAssembly1996,earlyAssemblyOfficialCoverage,earlyAssemblyListOfficialCoverage,provincialCouncil1989OfficialCoverage,provincialCouncilByElectionCoverage,provincialByElectionAudit,validateYilanProvincialArchive,provincialCouncil1989Coverage,earlyLocalCoverage,assemblyByElectionCoverage,earlyAssemblyCoverage,nationalAssemblyCoverage,provincialCouncilCoverage,governorCoverage,byElectionMatrix,analyze,composeLocalRoster,appendLocal2010Dimensions,appendLocal2009Sources,appendPingtungFive,prepareOptions,cycleEvidence,labels,countyKey,countyLabel,countyRows,applicability,matrixEntry,explicitTownScope,canonicalTown,applyGeographicReport};
  if(typeof module!=='undefined'&&module.exports){module.exports=api;return}
  root.HistoryCoverage=api;
  const doc=root.document,$=id=>doc.getElementById(id);
@@ -4690,7 +4693,7 @@ if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Pr
    panel.append(element('summary','查看原台南市统计年报投票概况'));
    for(const pg of r.source_pages){const a=link('原年报 PDF 第 '+pg+' 页',s.url+'#page='+pg);a.target='_blank';a.rel='noopener noreferrer';panel.append(a,element('span',' '));}
    panel.append(element('p','选举人数 '+f(p.registered_voters)+' · 实投 '+f(p.ballots_cast)+' · 有效 '+f(p.valid_votes)+' · 无效 '+f(p.invalid_votes)+' · 年报投票率 '+p.published_turnout_percent+'%。','data-help'));
-   panel.append(element('p','另有 '+f(p.received_not_cast)+' 张已领未投，不计入实投。'+(office==='council'?'全市参选91人（男79、女12），当选40人（男35、女5）；此表不列姓名或选区。':'全市有效票与已存4位候选人票数相符；没有分乡镇票表。'),'data-help'));
+   panel.append(element('p',(office==='council'?'全市参选91人（男79、女12），当选40人（男35、女5）；此表不列姓名或选区。':'全市有效票与已存4位候选人票数相符；没有分乡镇票表。'),'data-help'));
    if(r.chronicle){
     const a=link('市志原文',r.chronicle.url),b=link('同届高雄县选举原册',r.cycle_corroboration_url),note=element('p',undefined,'data-help');
     for(const x of [a,b]){x.target='_blank';x.rel='noopener noreferrer';}
@@ -4703,7 +4706,7 @@ if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Pr
    panel.append(element('summary','查看基隆市统计年报投票概况'));
    for(const pg of r.source_pages){const a=link('原年报 PDF 第 '+pg+' 页',s.url+'#page='+pg);a.target='_blank';a.rel='noopener noreferrer';panel.append(a,element('span',' '));}
    panel.append(element('p','选举人数 '+f(p.registered_voters)+' · 实投 '+f(p.ballots_cast)+' · 有效 '+f(p.valid_votes)+' · 无效 '+f(p.invalid_votes)+' · 公布投票率 '+p.published_turnout_percent+'%。','data-help'));
-   panel.append(element('p','另有 '+f(p.received_not_cast)+' 张已领未投，不计入实投。'+(office==='council'?'全市参选58人（男50、女8），当选28人（男25、女3）；此表不列当选姓名或分区结果。':'全市有效票与已存3位候选人票数相符；没有分乡镇票表。'),'data-help'));detail.append(panel);
+   panel.append(element('p',(office==='council'?'全市参选58人（男50、女8），当选28人（男25、女3）；此表不列当选姓名或分区结果。':'全市有效票与已存3位候选人票数相符；没有分乡镇票表。'),'data-help'));detail.append(panel);
   }
   if(entry.taitung1990Chronicle){
    const {evidence:e,office}=entry.taitung1990Chronicle,norm=typeof simplify==='function'?simplify:defaultNorm,panel=element('details',undefined,'region-trend-disclosure'),c=office==='council';
@@ -4798,7 +4801,7 @@ if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Pr
     const cols=Object.keys(fields);
     appendTable(['范围',...Object.values(fields),'原件'],[['全县',countyStats,sources.profile_page1],...towns.map(t=>[t.name,t.statistics,t.profiles_page===437?sources.profile_page1:sources.profile_page2])]
      .map(([name,s,p])=>[name,...cols.map(k=>fmt(s[k])),cite('印 '+p.printed_page+' 页',p.url+'#page='+p.pdf_page)]));
-    panel.append(element('p','已领未投 '+fmt(countyStats.received_not_cast)+' 张，未计入投票人数。','data-help'),cite('查看正式当选公告（印 '+winner.printed_page+' 页）',winner.url+'#page='+winner.pdf_page));
+    panel.append(cite('查看正式当选公告（印 '+winner.printed_page+' 页）',winner.url+'#page='+winner.pdf_page));
    }else if(isPingtung){
     const returns=sources.town_returns,norm=typeof simplify==='function'?simplify:defaultNorm;
     const text=t=>t.name===t.name_as_printed?norm(t.name):norm(t.name)+'（表印 '+norm(t.name_as_printed)+'）';
@@ -4806,8 +4809,7 @@ if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Pr
     const cols=Object.keys(fields);
     appendTable(['范围',...Object.values(fields),'选举人数原件'],[['全县',countyStats],...towns.map(t=>[text(t),t.statistics])]
      .map(([name,s])=>[name,...cols.map(k=>fmt(s[k])),cite('第 2 页',returns.url+'#page=2')]));
-    panel.append(element('p','已领未投 '+fmt(countyStats.received_not_cast)+' 张，未计入投票人数。','data-help'),
-      cite('查看第十一届任职记载',sources.winner_history));
+    panel.append(cite('查看第十一届任职记载',sources.winner_history));
    }else{
    appendTable(['乡镇市',...candidates.map(c=>c.name),'原件'],towns.map(t=>{
     const pages=element('span');
@@ -4909,7 +4911,7 @@ if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Pr
    }wrap.append(panel);
   }detail.append(wrap);
   if(gaps.length){detail.append(element('h5','待补齐数据'));const ul=element('ul',undefined,'coverage-v2-gaps');for(const s of gaps)ul.append(element('li',s));detail.append(ul)}
-  for(const note of entry.coverageNotes||[])detail.append(element('p',note,'data-help'));
+  for(const note of entry.coverageNotes||[]){const visible=publicCoverageNote(note);if(visible)detail.append(element('p',visible,'data-help'));}
   detail.append(element('p',entry.byElection?'字段进度以已存记录为分母；历史补选场次、名录覆盖、边界及来源需独立核实。':'字段进度以已存记录为分母；名录覆盖、历史边界及来源需独立核实。不适用的旧制票种不计缺口。','data-help'));
    if(entry.byElection)appendByElectionDetails(entry);
  }
