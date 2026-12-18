@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "kind": "detached-two-version-preview",
+  "contestId": "township:10002:10002110",
+  "proposal": "Display or ingest only an atomic, versioned court recount; no in-place replacement from this file",
+  "countyAmendment": {
+    "date": "2026-12-14",
+    "documentNumber": "宜選一字第1153150248號",
+    "supersedesFieldFrom": "宜選一字第1153150231號",
+    "courtTransmittalDate": "2026-12-09",
+    "courtTransmittalNumber": "宜院偉民宜115選聲1字第1159008845號",
+    "winner": "賴正蘭",
+    "originalVotes": 1936,
+    "amendedVotes": 1934,
+    "onlyCorrectsWinnerVotes": true
+  },
+  "candidateRows": [
+    {
+      "candidateId": "township:10002:10002110:001",
+      "name": "胡文聰",
+      "ballotNumber": 1,
+      "initialVotes": 1934,
+      "courtRecountVotes": 1932,
+      "electedUnchanged": false,
+      "countyAmendedVotes": null,
+      "courtRecountVoteShare": 49.974133
+    },
+    {
+      "candidateId": "township:10002:10002110:002",
+      "name": "賴正蘭",
+      "ballotNumber": 2,
+      "initialVotes": 1936,
+      "courtRecountVotes": 1934,
+      "electedUnchanged": true,
+      "countyAmendedVotes": 1934,
+      "courtRecountVoteShare": 50.025867
+    }
+  ],
+  "turnoutInitial": {
+    "registered_voters": 4796,
+    "ballots_cast": 3936,
+    "valid_votes": 3870,
+    "invalid_votes": 66
+  },
+  "turnoutCourtRecount": {
+    "registered_voters": 4796,
+    "ballots_cast": 3936,
+    "valid_votes": 3866,
+    "invalid_votes": 70
+  },
+  "stationRecountRows": null
+}

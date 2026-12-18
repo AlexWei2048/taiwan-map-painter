@@ -1,0 +1,18 @@
+{
+  "contestId":"township:10002:10002110",
+  "pollDate":"2026-11-28",
+  "scope":"宜蘭縣第20屆大同鄉鄉長，420–429所",
+  "countyAmendment":{"date":"2026-12-14","documentNumber":"宜選一字第1153150248號","supersedesFieldFrom":"宜選一字第1153150231號","courtTransmittalDate":"2026-12-09","courtTransmittalNumber":"宜院偉民宜115選聲1字第1159008845號","winner":"賴正蘭","originalVotes":1936,"amendedVotes":1934,"onlyCorrectsWinnerVotes":true},
+  "sources":[
+    {"id":"county-amendment","url":"https://web.cec.gov.tw/api/file/45b68c53-821d-41e1-8e43-921e1c436beb.pdf","path":"county-amendment-signed.pdf","sha256":"a911c7ec48e7bed5977f2496f6727b940e54d90969d742d098c7475c797dbc77","locator":"物理第1頁，主旨及公告事項（用印）"},
+    {"id":"court-recount","url":"https://www.judicial.gov.tw/tw/cp-1888-1662615-e4bea-1.html","path":"court-release-20261207.txt","sha256":"b239185096fc4b908b66bd8124f291d073471d20714350747b149cf3a16c4c2f","locator":"12/07重新計票結果（一）至（五）；此次網站HTML指紋，不宣稱與先前快照相同"},
+    {"id":"cec-initial","url":"https://vote.cec.gov.tw/2026-local/zh-TW/TD/10002001100000000.html","path":"initial-cec-table.txt","sha256":"2f213acc9504488a44a5c80fa795d4843308b9eb3b63a62e77a25926cbddf452","locator":"候選人得票數表，第1、2號；目前仍顯示原口徑"}
+  ],
+  "unsignedMirror":{"url":"https://web.cec.gov.tw/api/file/5ada162b-e23d-4105-b219-81f699df2406.pdf","sha256":"86b8647dcce5772a900aff91e47b0bcb64b290d653d32cbf660bd0c90dbc1f1a","sameTextAsSigned":true},
+  "reconciliation":{
+    "order":["registered_voters","ballots_cast","valid_votes","invalid_votes"],
+    "initial":{"votes":[1934,1936],"statistics":[4796,3936,3870,66]},
+    "recount":{"votes":[1932,1934],"statistics":[4796,3936,3866,70]},
+    "basis":"法院明列兩人票數、無效票、用餘860及已領未投0；重計有效和實投為算術。選舉人數4796沿用同場原口徑；不可把全部值歸於縣選委會公告。"
+  }
+}
