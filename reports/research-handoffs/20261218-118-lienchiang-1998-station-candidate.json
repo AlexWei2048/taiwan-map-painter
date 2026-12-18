@@ -1,0 +1,299 @@
+{
+  "schemaVersion": 1,
+  "status": "candidate_pending_independent_original_pdf_retrieval",
+  "repositoryBaseline": "8b307794914b23f8a48bce9a1f46529c3c8202ca",
+  "parentResearch": {
+    "pr": 118,
+    "sha": "b02211aa6b7b4221ecc127586b5946a18aebf37f",
+    "sourceFile": "sources/history-expansion/research/kinmen-lienchiang-1992-1998-original-crosscheck/evidence.json",
+    "blob": "64039fe58586090545a22e8fdde8ec206dae6d51"
+  },
+  "plannedScope": {
+    "date": "1998-12-05",
+    "county": "連江縣",
+    "office": "legislative",
+    "electorate": "regional",
+    "resolution": "polling_station_only",
+    "modernStationCode": null,
+    "villageId": null,
+    "historicalBoundaries": null
+  },
+  "source": {
+    "publisherOnPrintedTable": "連江縣選委會 製表",
+    "url": "https://client.matsu.idv.tw/literature/matsunews/1998_12.pdf#page=11",
+    "pdfPage": 11,
+    "printedPage": 2,
+    "expectedSha256FromArchivedResearch": "b6dc039a8be45f89079763b6420d3155768657dd7dfca4e0ced88115676878d7",
+    "freshOriginalBytes": false,
+    "fetchOutcome": "public search PDF fetch unavailable; direct TLS connection did not complete; existing transcription remains usable for candidate reconciliation"
+  },
+  "crosscheck": {
+    "nccu": {
+      "status": "record",
+      "url": "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=J9AA%40I8888888888iii%28%28",
+      "scope": "original district candidate number/name/2443 votes only; no polling-station inference"
+    },
+    "taiwanVotes": {
+      "status": "unchecked",
+      "scope": "no independent station row obtained"
+    },
+    "cec": {
+      "status": "archived_reprint_transcription",
+      "scope": "8 precinct rows, not a new original replay"
+    },
+    "main": {
+      "path": "assets/history-legislative-turnout-1998.json",
+      "blob": "24734541d60fcfcc98f8d157a0c2d537d4d83c6f",
+      "columns": [
+        "registered_voters",
+        "ballots_cast",
+        "valid_votes",
+        "invalid_votes"
+      ],
+      "county": [
+        4734,
+        2755,
+        2443,
+        312
+      ],
+      "town": {
+        "南竿乡": [
+          2638,
+          1638,
+          1488,
+          150
+        ],
+        "北竿乡": [
+          929,
+          503,
+          399,
+          104
+        ],
+        "莒光乡": [
+          652,
+          281,
+          253,
+          28
+        ],
+        "东引乡": [
+          515,
+          333,
+          303,
+          30
+        ]
+      }
+    },
+    "townTotals": {
+      "南竿乡": [
+        2638,
+        1638,
+        1488,
+        150
+      ],
+      "北竿乡": [
+        929,
+        503,
+        399,
+        104
+      ],
+      "莒光乡": [
+        652,
+        281,
+        253,
+        28
+      ],
+      "东引乡": [
+        515,
+        333,
+        303,
+        30
+      ]
+    },
+    "countySum": [
+      4734,
+      2755,
+      2443,
+      312
+    ],
+    "mappedVillages": 0,
+    "fieldsComparedAtHigherLevels": 20
+  },
+  "rows": [
+    {
+      "originalStationNumber": 1,
+      "town": "南竿乡",
+      "villageId": null,
+      "candidate": {
+        "ballotNumber": 1,
+        "name": "曹爾忠",
+        "votes": 568
+      },
+      "statistics": {
+        "registered_voters": 996,
+        "ballots_cast": 631,
+        "valid_votes": 568,
+        "invalid_votes": 63
+      },
+      "validVotesBasis": "sole regional candidate votes; agrees with cast minus invalid",
+      "ancillaryOriginal": {
+        "unused": 365,
+        "issuedNotCast": 0
+      }
+    },
+    {
+      "originalStationNumber": 2,
+      "town": "南竿乡",
+      "villageId": null,
+      "candidate": {
+        "ballotNumber": 1,
+        "name": "曹爾忠",
+        "votes": 477
+      },
+      "statistics": {
+        "registered_voters": 790,
+        "ballots_cast": 512,
+        "valid_votes": 477,
+        "invalid_votes": 35
+      },
+      "validVotesBasis": "sole regional candidate votes; agrees with cast minus invalid",
+      "ancillaryOriginal": {
+        "unused": 278,
+        "issuedNotCast": 0
+      }
+    },
+    {
+      "originalStationNumber": 3,
+      "town": "南竿乡",
+      "villageId": null,
+      "candidate": {
+        "ballotNumber": 1,
+        "name": "曹爾忠",
+        "votes": 443
+      },
+      "statistics": {
+        "registered_voters": 852,
+        "ballots_cast": 495,
+        "valid_votes": 443,
+        "invalid_votes": 52
+      },
+      "validVotesBasis": "sole regional candidate votes; agrees with cast minus invalid",
+      "ancillaryOriginal": {
+        "unused": 357,
+        "issuedNotCast": 0
+      }
+    },
+    {
+      "originalStationNumber": 4,
+      "town": "北竿乡",
+      "villageId": null,
+      "candidate": {
+        "ballotNumber": 1,
+        "name": "曹爾忠",
+        "votes": 277
+      },
+      "statistics": {
+        "registered_voters": 666,
+        "ballots_cast": 353,
+        "valid_votes": 277,
+        "invalid_votes": 76
+      },
+      "validVotesBasis": "sole regional candidate votes; agrees with cast minus invalid",
+      "ancillaryOriginal": {
+        "unused": 313,
+        "issuedNotCast": 0
+      }
+    },
+    {
+      "originalStationNumber": 5,
+      "town": "北竿乡",
+      "villageId": null,
+      "candidate": {
+        "ballotNumber": 1,
+        "name": "曹爾忠",
+        "votes": 122
+      },
+      "statistics": {
+        "registered_voters": 263,
+        "ballots_cast": 150,
+        "valid_votes": 122,
+        "invalid_votes": 28
+      },
+      "validVotesBasis": "sole regional candidate votes; agrees with cast minus invalid",
+      "ancillaryOriginal": {
+        "unused": 113,
+        "issuedNotCast": 0
+      }
+    },
+    {
+      "originalStationNumber": 6,
+      "town": "莒光乡",
+      "villageId": null,
+      "candidate": {
+        "ballotNumber": 1,
+        "name": "曹爾忠",
+        "votes": 140
+      },
+      "statistics": {
+        "registered_voters": 426,
+        "ballots_cast": 159,
+        "valid_votes": 140,
+        "invalid_votes": 19
+      },
+      "validVotesBasis": "sole regional candidate votes; agrees with cast minus invalid",
+      "ancillaryOriginal": {
+        "unused": 267,
+        "issuedNotCast": 0
+      }
+    },
+    {
+      "originalStationNumber": 7,
+      "town": "莒光乡",
+      "villageId": null,
+      "candidate": {
+        "ballotNumber": 1,
+        "name": "曹爾忠",
+        "votes": 113
+      },
+      "statistics": {
+        "registered_voters": 226,
+        "ballots_cast": 122,
+        "valid_votes": 113,
+        "invalid_votes": 9
+      },
+      "validVotesBasis": "sole regional candidate votes; agrees with cast minus invalid",
+      "ancillaryOriginal": {
+        "unused": 104,
+        "issuedNotCast": 0
+      }
+    },
+    {
+      "originalStationNumber": 8,
+      "town": "东引乡",
+      "villageId": null,
+      "candidate": {
+        "ballotNumber": 1,
+        "name": "曹爾忠",
+        "votes": 303
+      },
+      "statistics": {
+        "registered_voters": 515,
+        "ballots_cast": 333,
+        "valid_votes": 303,
+        "invalid_votes": 30
+      },
+      "validVotesBasis": "sole regional candidate votes; agrees with cast minus invalid",
+      "ancillaryOriginal": {
+        "unused": 182,
+        "issuedNotCast": 0
+      }
+    }
+  ],
+  "notIncluded": [
+    "1995 unique plains vote holder conflict",
+    "1992 33-vote geography conflict",
+    "already present town and county totals",
+    "precinct-to-village or boundary mapping"
+  ],
+  "formalWrites": 0,
+  "closureApproved": false
+}
