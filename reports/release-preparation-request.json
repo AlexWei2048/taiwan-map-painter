@@ -1,15 +1,17 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "20261218-yilan-820-six-original-reporting",
-  "release": "release/20261218-yilan-820-six-original-reporting",
-  "base": "ed4c9d4f1db7ff9960f99a1d94bf652ace05563e",
+  "reviewRevision": "20261218-820-scoped-closure",
+  "release": "release/20261218-820-scoped-closure",
+  "base": "2d5c28f9e627ea38fec461822ffaa1c3186d9f92",
   "acceptedCandidates": [
     {
       "commit": "f5113513a9ceed77a55081fd8029991249862925",
-      "scope": "#820 宜兰原印六组/24四统计，三跨村不拆，七所的18既有控制票不新计。"
+      "scope": "#820 原研究23件精确归档及既有发布证据；不增加数据，受控结案。"
     }
   ],
   "remaining": [
-    "29个其他原印零待裁定，不关闭#820，正式村里、辖区、地图、票数均不更改。"
+    "29个仅所级的零行不是整村真零；固定原件继续保留。",
+    "任何村里ID、票数拆分、法定映射或投票日边界均不在本PR验收范围；剩余地图及地理任务仍在四个村里队列键。",
+    "18有效票仅对账，不重复计；本批只归档、无新增线上统计。"
   ]
 }

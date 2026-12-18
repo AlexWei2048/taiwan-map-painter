@@ -8039,6 +8039,270 @@
         "不填地理ID、边界和当届法定几何、不把整组判给任何单里。",
         "本次无新票数；释放的是经证明的原印统计粒度，不称全台村里地图完整。"
       ]
+    },
+    {
+      "number": 820,
+      "head": "f5113513a9ceed77a55081fd8029991249862925",
+      "scope": "data",
+      "disposition": "verified",
+      "reviewActor": "main-chat",
+      "reviewedBy": "eggroll-sole-release-executor",
+      "reviewId": "20261218-820-original-reporting-delivered",
+      "reviewedAtMain": "2d5c28f9e627ea38fec461822ffaa1c3186d9f92",
+      "remaining": [],
+      "taskKeys": [
+        "village:2026-council-plains:10002",
+        "village:2026-council-mountain:10002",
+        "village:2026-council-plains:10014",
+        "village:2026-council-mountain:10014"
+      ],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "0f6eed30a1c8fa68f9da6d9c4cde258162e55e67"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/2026-taitung-yilan-indigenous-council-official-reported-village-statistics.md",
+          "blob": "2c9fb3f1b8e3dac9249da01a95da505e15093503"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/10002-metrics-and-sources.json",
+          "blob": "d9b3d6475ed07ce83c300696ce89e6aa838e5351"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/10002-new-report-unit-statistics.json.gz",
+          "blob": "827d1f9a93283851a69f5865505d498b22145484"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/10002-retain-coverage-differences.json.gz",
+          "blob": "e9a081f45db6434783e8c281561d104d866456e7"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/10014-metrics-and-sources.json",
+          "blob": "ef224bd27b8e899c3c4e9c9399bca755cb266978"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/10014-new-report-unit-statistics.json.gz",
+          "blob": "794e78a2a1b5e03b3472aa5e3d4f44dca2b69496"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/10014-retain-coverage-differences.json.gz",
+          "blob": "49fa58108743b343dae08e778986dc271370cb15"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/INTAKE.md",
+          "blob": "a49f0d3728c6e49a4308af9a6bbb9b7adc150cf4"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/candidate-10002-mountain-reporting.json.gz",
+          "blob": "a3c0d93f8ef35d243dff4f53ec0db84a508217de"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/candidate-10002-plains-reporting.json.gz",
+          "blob": "e931c8a9ec0570e1a31fe42e42654ebd4cb63a42"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/candidate-10014-mountain-reporting.json.gz",
+          "blob": "19a135025f24dbfea9749c38e752d74b3ac268fd"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/candidate-10014-plains-reporting.json.gz",
+          "blob": "ccaff15c24459bacf640ec575586bf269f3d96c6"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/cec-10002-table-3-2.xls.gz",
+          "blob": "4be7e33e0c682b6f4e0e42d73e911ff369a05b70"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/cec-10014-table-3-2.xls.gz",
+          "blob": "35f1c0a8d2907252a16caa66b96df2045821ae62"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/eastern-intake-reconciliation.json",
+          "blob": "fa77f61ce94428a544b55834a722a6bcf377a1ee"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/eastern-reconcile.py",
+          "blob": "76846adf4c483689acc8559fa4d316f12dbbbe1b"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/fetch-inputs.sh",
+          "blob": "f281ed5d93c5dce7b945d57a2e35a7648e188965"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/prepare-intake.py",
+          "blob": "93c9e637df8d4f4262f7ccfc72fd99b41367dc19"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/reference-inputs.tsv",
+          "blob": "a911d73ab5f467a3bac727dedd3edb8485c7818b"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/replay-yilan-six-original-scope.py",
+          "blob": "89cd5f1b0d1babe2ede672cca8baa18e1a99e13a"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/research-package.json",
+          "blob": "ac33e3c202fd3f136bc47e5375c5b2f8e1072483"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/verify-county-scratch.py",
+          "blob": "214b54ab573c49210c59ce45f3738a88e4f1ed48"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/yilan-six-original-label-scope.json",
+          "blob": "d295009b35602192385e849fcf18a1bb6f259230"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-reporting-10002-plains-820-original-expanded.json",
+          "blob": "33a9b2f773bcb3d198b438632ce1c4aefa68c587"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-reporting-10002-mountain-820-original-expanded.json",
+          "blob": "5ff5b8c6d1592187f30619d2d9961cdc865ea62d"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-reporting-extension-820-yilan.json",
+          "blob": "2014320f7c733e0e37908271de71ca5cb3247b42"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-reporting-10014-plains.json",
+          "blob": "6c275acb13f841dc3b1e57887f4f260ae763aebb"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-reporting-10014-mountain.json",
+          "blob": "c3226cfb96b7e8b47049e93ceeae5a81f4861096"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-reporting-10002-plains.json",
+          "blob": "bbbe436740e26b62d6b92bb21df44c1f866a6764"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-reporting-10002-mountain.json",
+          "blob": "315a1b5bce20a6465b7a4fd3689d36502bf6c531"
+        },
+        {
+          "kind": "runtime",
+          "path": "scripts/council-reporting-multicontest-audit.cjs",
+          "blob": "e9769bbb642d1eb25fc371866e3e25cdd6fb51e1"
+        },
+        {
+          "kind": "runtime",
+          "path": "scripts/council-reporting-yilan-820-audit.cjs",
+          "blob": "f8f9f1d0869056bf51f3c3c7e618aa66e686ca6e"
+        },
+        {
+          "kind": "runtime",
+          "path": "scripts/village-evaluation.cjs",
+          "blob": "add18c20734e861b9d25c9788db47fc544ef0617"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/villages/2026-yilan-original-scope-820/independent-scope-check.json",
+          "blob": "df48232bfc248d813d2252ee2fa2792add2a3519"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/villages/2026-council-reporting-control-919-920.json",
+          "blob": "69253c3db023b7a22ff8eab48407fd689f7dca68"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261218-820-scoped-closure.json",
+          "blob": "13ee70feebe1592972dbb38f460548ce5c57e911"
+        }
+      ],
+      "exclusions": [
+        "29个仅所级的零行不是整村真零；固定原件继续保留。",
+        "任何村里ID、票数拆分、法定映射或投票日边界均不在本PR验收范围；剩余地图及地理任务仍在四个村里队列键。",
+        "18有效票仅对账，不重复计；本批只归档、无新增线上统计。"
+      ],
+      "release": {
+        "releasePR": 1037,
+        "releaseHead": "38d77dc6d2859c224ea4e6a5418e28d449a3b9c3",
+        "mergeSha": "2d5c28f9e627ea38fec461822ffaa1c3186d9f92",
+        "regressionRun": 50198318989,
+        "visualRun": 50198319003,
+        "pagesRun": 50199574020,
+        "verifyLiveRun": 50199576164
+      },
+      "initialRelease": {
+        "releasePR": 921,
+        "releaseHead": "d92dc0fb0cd0437ed8391c54494c0290c9755a70",
+        "mergeSha": "78c81dac032e9ca11d89b8e4930c516eb1d23344",
+        "regressionRun": 49233409662,
+        "visualRun": 49233409609,
+        "pagesRun": 49234906626,
+        "verifyLiveRun": 49234908469
+      },
+      "closureApproved": true,
+      "freezeApproved": true,
+      "review": {
+        "scopeProof": "reports/research-handoffs/20261218-820-scoped-closure.json",
+        "netNew": 0,
+        "closedScope": "533 + 6 原印组已上线；29零标签均有同票种正数合报，明确排除；未声称地图完成。"
+      }
     }
   ],
   "migrationNote": "Batch2 candidate after #982 live verification; two prior scopes refreshed, two partial indigenous station scopes added, preserve remaining tasks.; the two #982 station scopes use the exact new runtime blobs, independently reviewed as reporting-only changes and tested by stage run 49599152892. All four retain remaining work."

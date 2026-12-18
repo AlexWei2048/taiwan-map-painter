@@ -1,0 +1,892 @@
+{
+  "schemaVersion": 1,
+  "number": 820,
+  "fixedHead": "f5113513a9ceed77a55081fd8029991249862925",
+  "reviewedAtMain": "2d5c28f9e627ea38fec461822ffaa1c3186d9f92",
+  "scope": "data",
+  "decision": "原PR承诺发布原印统计，不认证法定辖里；完成原印范围，不以结案代替地理任务。",
+  "originalRelease": {
+    "releasePR": 921,
+    "releaseHead": "d92dc0fb0cd0437ed8391c54494c0290c9755a70",
+    "mergeSha": "78c81dac032e9ca11d89b8e4930c516eb1d23344",
+    "regressionRun": 49233409662,
+    "visualRun": 49233409609,
+    "pagesRun": 49234906626,
+    "verifyLiveRun": 49234908469
+  },
+  "release": {
+    "releasePR": 1037,
+    "releaseHead": "38d77dc6d2859c224ea4e6a5418e28d449a3b9c3",
+    "mergeSha": "2d5c28f9e627ea38fec461822ffaa1c3186d9f92",
+    "regressionRun": 50198318989,
+    "visualRun": 50198319003,
+    "pagesRun": 50199574020,
+    "verifyLiveRun": 50199576164
+  },
+  "originalAdopted": {
+    "taitung": 278,
+    "yilan": 255,
+    "fields": 2132
+  },
+  "supplementAdopted": {
+    "yilan": 6,
+    "fields": 24,
+    "sevenStations": 7,
+    "existingValidControlVotes": 18
+  },
+  "remainingWithinDelivery": [],
+  "outsideScopeQueueKeys": [
+    "village:2026-council-plains:10002",
+    "village:2026-council-mountain:10002",
+    "village:2026-council-plains:10014",
+    "village:2026-council-mountain:10014"
+  ],
+  "exclusions": [
+    "29个仅所级的零行不是整村真零；固定原件继续保留。",
+    "任何村里ID、票数拆分、法定映射或投票日边界均不在本PR验收范围；剩余地图及地理任务仍在四个村里队列键。",
+    "18有效票仅对账，不重复计；本批只归档、无新增线上统计。"
+  ],
+  "isolatedOriginalZeroLabels": [
+    {
+      "contestId": "council:10002:11",
+      "town": "冬山鄉",
+      "label": "中山村",
+      "printedZeroStations": [
+        "0330"
+      ],
+      "sameBallotPositiveScopes": [
+        {
+          "station": "0329",
+          "members": [
+            "丸山村",
+            "中山村"
+          ],
+          "registeredVoters": 6,
+          "sourceRows": [
+            348,
+            349
+          ]
+        }
+      ],
+      "decision": "station zero not a whole-village zero"
+    },
+    {
+      "contestId": "council:10002:11",
+      "town": "壯圍鄉",
+      "label": "復興村",
+      "printedZeroStations": [
+        "0261"
+      ],
+      "sameBallotPositiveScopes": [
+        {
+          "station": "0260",
+          "members": [
+            "東港村",
+            "復興村"
+          ],
+          "registeredVoters": 7,
+          "sourceRows": [
+            276,
+            277
+          ]
+        }
+      ],
+      "decision": "station zero not a whole-village zero"
+    },
+    {
+      "contestId": "council:10002:11",
+      "town": "壯圍鄉",
+      "label": "東港村",
+      "printedZeroStations": [
+        "0259"
+      ],
+      "sameBallotPositiveScopes": [
+        {
+          "station": "0260",
+          "members": [
+            "東港村",
+            "復興村"
+          ],
+          "registeredVoters": 7,
+          "sourceRows": [
+            276,
+            277
+          ]
+        }
+      ],
+      "decision": "station zero not a whole-village zero"
+    },
+    {
+      "contestId": "council:10002:11",
+      "town": "宜蘭市",
+      "label": "孝廉里",
+      "printedZeroStations": [
+        "0057"
+      ],
+      "sameBallotPositiveScopes": [
+        {
+          "station": "0061",
+          "members": [
+            "菜園里",
+            "孝廉里"
+          ],
+          "registeredVoters": 3,
+          "sourceRows": [
+            67,
+            68
+          ]
+        }
+      ],
+      "decision": "station zero not a whole-village zero"
+    },
+    {
+      "contestId": "council:10002:11",
+      "town": "礁溪鄉",
+      "label": "白鵝村",
+      "printedZeroStations": [
+        "0240"
+      ],
+      "sameBallotPositiveScopes": [
+        {
+          "station": "0239",
+          "members": [
+            "林美村",
+            "白鵝村"
+          ],
+          "registeredVoters": 6,
+          "sourceRows": [
+            253,
+            254
+          ]
+        }
+      ],
+      "decision": "station zero not a whole-village zero"
+    },
+    {
+      "contestId": "council:10002:11",
+      "town": "羅東鎮",
+      "label": "仁德里",
+      "printedZeroStations": [
+        "0101"
+      ],
+      "sameBallotPositiveScopes": [
+        {
+          "station": "0102",
+          "members": [
+            "仁德里",
+            "仁和里"
+          ],
+          "registeredVoters": 12,
+          "sourceRows": [
+            110,
+            111
+          ]
+        }
+      ],
+      "decision": "station zero not a whole-village zero"
+    },
+    {
+      "contestId": "council:10002:11",
+      "town": "蘇澳鎮",
+      "label": "東澳里",
+      "printedZeroStations": [
+        "0180"
+      ],
+      "sameBallotPositiveScopes": [
+        {
+          "station": "0181",
+          "members": [
+            "東澳里",
+            "南強里"
+          ],
+          "registeredVoters": 53,
+          "sourceRows": [
+            191,
+            192
+          ]
+        }
+      ],
+      "decision": "station zero not a whole-village zero"
+    },
+    {
+      "contestId": "council:10002:11",
+      "town": "頭城鎮",
+      "label": "福成里",
+      "printedZeroStations": [
+        "0207"
+      ],
+      "sameBallotPositiveScopes": [
+        {
+          "station": "0208",
+          "members": [
+            "福成里",
+            "金面里"
+          ],
+          "registeredVoters": 12,
+          "sourceRows": [
+            220,
+            221
+          ]
+        }
+      ],
+      "decision": "station zero not a whole-village zero"
+    },
+    {
+      "contestId": "council:10002:11",
+      "town": "頭城鎮",
+      "label": "金面里",
+      "printedZeroStations": [
+        "0209"
+      ],
+      "sameBallotPositiveScopes": [
+        {
+          "station": "0208",
+          "members": [
+            "福成里",
+            "金面里"
+          ],
+          "registeredVoters": 12,
+          "sourceRows": [
+            220,
+            221
+          ]
+        }
+      ],
+      "decision": "station zero not a whole-village zero"
+    },
+    {
+      "contestId": "council:10002:12",
+      "town": "三星鄉",
+      "label": "尚武村",
+      "printedZeroStations": [
+        "0415"
+      ],
+      "sameBallotPositiveScopes": [
+        {
+          "station": "0417",
+          "members": [
+            "尚武村",
+            "大洲村"
+          ],
+          "registeredVoters": 5,
+          "sourceRows": [
+            250,
+            251
+          ]
+        }
+      ],
+      "decision": "station zero not a whole-village zero"
+    },
+    {
+      "contestId": "council:10002:12",
+      "town": "員山鄉",
+      "label": "湖西村",
+      "printedZeroStations": [
+        "0308",
+        "0309"
+      ],
+      "sameBallotPositiveScopes": [
+        {
+          "station": "0305",
+          "members": [
+            "湖東村",
+            "湖西村"
+          ],
+          "registeredVoters": 9,
+          "sourceRows": [
+            222,
+            223
+          ]
+        }
+      ],
+      "decision": "station zero not a whole-village zero"
+    },
+    {
+      "contestId": "council:10002:12",
+      "town": "壯圍鄉",
+      "label": "新南村",
+      "printedZeroStations": [
+        "0258"
+      ],
+      "sameBallotPositiveScopes": [
+        {
+          "station": "0255",
+          "members": [
+            "新南村",
+            "古結村"
+          ],
+          "registeredVoters": 15,
+          "sourceRows": [
+            170,
+            171
+          ]
+        }
+      ],
+      "decision": "station zero not a whole-village zero"
+    },
+    {
+      "contestId": "council:10002:12",
+      "town": "宜蘭市",
+      "label": "中山里",
+      "printedZeroStations": [
+        "0079"
+      ],
+      "sameBallotPositiveScopes": [
+        {
+          "station": "0078",
+          "members": [
+            "中山里",
+            "南門里"
+          ],
+          "registeredVoters": 8,
+          "sourceRows": [
+            85,
+            86
+          ]
+        }
+      ],
+      "decision": "station zero not a whole-village zero"
+    },
+    {
+      "contestId": "council:10002:12",
+      "town": "宜蘭市",
+      "label": "南門里",
+      "printedZeroStations": [
+        "0077"
+      ],
+      "sameBallotPositiveScopes": [
+        {
+          "station": "0078",
+          "members": [
+            "中山里",
+            "南門里"
+          ],
+          "registeredVoters": 8,
+          "sourceRows": [
+            85,
+            86
+          ]
+        }
+      ],
+      "decision": "station zero not a whole-village zero"
+    },
+    {
+      "contestId": "council:10002:12",
+      "town": "宜蘭市",
+      "label": "大新里",
+      "printedZeroStations": [
+        "0028"
+      ],
+      "sameBallotPositiveScopes": [
+        {
+          "station": "0030",
+          "members": [
+            "新民里",
+            "大新里"
+          ],
+          "registeredVoters": 5,
+          "sourceRows": [
+            36,
+            37
+          ]
+        }
+      ],
+      "decision": "station zero not a whole-village zero"
+    },
+    {
+      "contestId": "council:10002:12",
+      "town": "宜蘭市",
+      "label": "新民里",
+      "printedZeroStations": [
+        "0029"
+      ],
+      "sameBallotPositiveScopes": [
+        {
+          "station": "0030",
+          "members": [
+            "新民里",
+            "大新里"
+          ],
+          "registeredVoters": 5,
+          "sourceRows": [
+            36,
+            37
+          ]
+        }
+      ],
+      "decision": "station zero not a whole-village zero"
+    },
+    {
+      "contestId": "council:10002:12",
+      "town": "礁溪鄉",
+      "label": "大義村",
+      "printedZeroStations": [
+        "0228"
+      ],
+      "sameBallotPositiveScopes": [
+        {
+          "station": "0227",
+          "members": [
+            "大忠村",
+            "大義村"
+          ],
+          "registeredVoters": 4,
+          "sourceRows": [
+            140,
+            141
+          ]
+        }
+      ],
+      "decision": "station zero not a whole-village zero"
+    },
+    {
+      "contestId": "council:10002:12",
+      "town": "頭城鎮",
+      "label": "中崙里",
+      "printedZeroStations": [
+        "0214"
+      ],
+      "sameBallotPositiveScopes": [
+        {
+          "station": "0213",
+          "members": [
+            "下埔里",
+            "中崙里"
+          ],
+          "registeredVoters": 7,
+          "sourceRows": [
+            124,
+            125
+          ]
+        }
+      ],
+      "decision": "station zero not a whole-village zero"
+    },
+    {
+      "contestId": "council:10002:12",
+      "town": "頭城鎮",
+      "label": "城北里",
+      "printedZeroStations": [
+        "0198"
+      ],
+      "sameBallotPositiveScopes": [
+        {
+          "station": "0197",
+          "members": [
+            "城東里",
+            "城北里"
+          ],
+          "registeredVoters": 3,
+          "sourceRows": [
+            105,
+            106
+          ]
+        }
+      ],
+      "decision": "station zero not a whole-village zero"
+    },
+    {
+      "contestId": "council:10002:12",
+      "town": "頭城鎮",
+      "label": "福成里",
+      "printedZeroStations": [
+        "0207"
+      ],
+      "sameBallotPositiveScopes": [
+        {
+          "station": "0208",
+          "members": [
+            "福成里",
+            "金面里",
+            "金盈里"
+          ],
+          "registeredVoters": 7,
+          "sourceRows": [
+            117,
+            118,
+            119
+          ]
+        }
+      ],
+      "decision": "station zero not a whole-village zero"
+    },
+    {
+      "contestId": "council:10002:12",
+      "town": "頭城鎮",
+      "label": "金盈里",
+      "printedZeroStations": [
+        "0210"
+      ],
+      "sameBallotPositiveScopes": [
+        {
+          "station": "0208",
+          "members": [
+            "福成里",
+            "金面里",
+            "金盈里"
+          ],
+          "registeredVoters": 7,
+          "sourceRows": [
+            117,
+            118,
+            119
+          ]
+        }
+      ],
+      "decision": "station zero not a whole-village zero"
+    },
+    {
+      "contestId": "council:10002:12",
+      "town": "頭城鎮",
+      "label": "金面里",
+      "printedZeroStations": [
+        "0209"
+      ],
+      "sameBallotPositiveScopes": [
+        {
+          "station": "0208",
+          "members": [
+            "福成里",
+            "金面里",
+            "金盈里"
+          ],
+          "registeredVoters": 7,
+          "sourceRows": [
+            117,
+            118,
+            119
+          ]
+        }
+      ],
+      "decision": "station zero not a whole-village zero"
+    },
+    {
+      "contestId": "council:10002:13",
+      "town": "冬山鄉",
+      "label": "大進村",
+      "printedZeroStations": [
+        "0356"
+      ],
+      "sameBallotPositiveScopes": [
+        {
+          "station": "0349",
+          "members": [
+            "得安村",
+            "大進村"
+          ],
+          "registeredVoters": 9,
+          "sourceRows": [
+            154,
+            155
+          ]
+        }
+      ],
+      "decision": "station zero not a whole-village zero"
+    },
+    {
+      "contestId": "council:10002:13",
+      "town": "蘇澳鎮",
+      "label": "南安里",
+      "printedZeroStations": [
+        "0171"
+      ],
+      "sameBallotPositiveScopes": [
+        {
+          "station": "0172",
+          "members": [
+            "南安里",
+            "南正里"
+          ],
+          "registeredVoters": 4,
+          "sourceRows": [
+            99,
+            100
+          ]
+        }
+      ],
+      "decision": "station zero not a whole-village zero"
+    },
+    {
+      "contestId": "council:10002:13",
+      "town": "蘇澳鎮",
+      "label": "南建里",
+      "printedZeroStations": [
+        "0178",
+        "0179"
+      ],
+      "sameBallotPositiveScopes": [
+        {
+          "station": "0177",
+          "members": [
+            "南寧里",
+            "南建里"
+          ],
+          "registeredVoters": 8,
+          "sourceRows": [
+            105,
+            106
+          ]
+        }
+      ],
+      "decision": "station zero not a whole-village zero"
+    },
+    {
+      "contestId": "council:10002:13",
+      "town": "蘇澳鎮",
+      "label": "存仁里",
+      "printedZeroStations": [
+        "0146",
+        "0147"
+      ],
+      "sameBallotPositiveScopes": [
+        {
+          "station": "0148",
+          "members": [
+            "存仁里",
+            "港邊里"
+          ],
+          "registeredVoters": 6,
+          "sourceRows": [
+            73,
+            74
+          ]
+        }
+      ],
+      "decision": "station zero not a whole-village zero"
+    },
+    {
+      "contestId": "council:10002:13",
+      "town": "蘇澳鎮",
+      "label": "東澳里",
+      "printedZeroStations": [
+        "0180"
+      ],
+      "sameBallotPositiveScopes": [
+        {
+          "station": "0181",
+          "members": [
+            "東澳里",
+            "南強里"
+          ],
+          "registeredVoters": 26,
+          "sourceRows": [
+            110,
+            111
+          ]
+        }
+      ],
+      "decision": "station zero not a whole-village zero"
+    },
+    {
+      "contestId": "council:10002:13",
+      "town": "蘇澳鎮",
+      "label": "永光里",
+      "printedZeroStations": [
+        "0168"
+      ],
+      "sameBallotPositiveScopes": [
+        {
+          "station": "0169",
+          "members": [
+            "永光里",
+            "永春里"
+          ],
+          "registeredVoters": 11,
+          "sourceRows": [
+            95,
+            96
+          ]
+        }
+      ],
+      "decision": "station zero not a whole-village zero"
+    },
+    {
+      "contestId": "council:10002:13",
+      "town": "蘇澳鎮",
+      "label": "港邊里",
+      "printedZeroStations": [
+        "0149"
+      ],
+      "sameBallotPositiveScopes": [
+        {
+          "station": "0148",
+          "members": [
+            "存仁里",
+            "港邊里"
+          ],
+          "registeredVoters": 6,
+          "sourceRows": [
+            73,
+            74
+          ]
+        }
+      ],
+      "decision": "station zero not a whole-village zero"
+    }
+  ],
+  "archivedResearchFiles": [
+    {
+      "path": "reports/research-handoffs/2026-taitung-yilan-indigenous-council-official-reported-village-statistics.md",
+      "blob": "2c9fb3f1b8e3dac9249da01a95da505e15093503",
+      "sha256": "3e5c2cbcc819aa33dd148fc4f30d2bfe76ab578bf3e8a8e428483b83643e5391",
+      "verifiedVia": "fixed-research"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/10002-metrics-and-sources.json",
+      "blob": "d9b3d6475ed07ce83c300696ce89e6aa838e5351",
+      "sha256": "b5c03c5e08d003b81236ffb0d996585ebdc652d275e032d4f6cf3890e4665120",
+      "verifiedVia": "fixed-research"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/10002-new-report-unit-statistics.json.gz",
+      "blob": "827d1f9a93283851a69f5865505d498b22145484",
+      "sha256": "52da5060d1307028bd58db08ffb392416e2f74a0aa9bec944b9703fb72fc25d3",
+      "verifiedVia": "fixed-research"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/10002-retain-coverage-differences.json.gz",
+      "blob": "e9a081f45db6434783e8c281561d104d866456e7",
+      "sha256": "0ef4b5f849233ab70c0c9818c06e37a5c9a54af89c642bb94f95e59ddd78ce9a",
+      "verifiedVia": "fixed-research"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/10014-metrics-and-sources.json",
+      "blob": "ef224bd27b8e899c3c4e9c9399bca755cb266978",
+      "sha256": "4015a9fc1218becf731f918ddf65e7a04e959f3059fae5f20cfb6da7155ce7c6",
+      "verifiedVia": "fixed-research"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/10014-new-report-unit-statistics.json.gz",
+      "blob": "794e78a2a1b5e03b3472aa5e3d4f44dca2b69496",
+      "sha256": "69478da9fb27c643fc5bbb36bce7b4d5554ba5e187ef8c2f540041f674f7001c",
+      "verifiedVia": "fixed-research"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/10014-retain-coverage-differences.json.gz",
+      "blob": "49fa58108743b343dae08e778986dc271370cb15",
+      "sha256": "74e59018c97465b32ab0589176c2f190ba9a3a1bf6177be8ddfec6ddfa60a001",
+      "verifiedVia": "fixed-research"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/INTAKE.md",
+      "blob": "a49f0d3728c6e49a4308af9a6bbb9b7adc150cf4",
+      "sha256": "282a6077370f3844b39942cdfbc81130425054efc9cb1cfb47578cac59566ed9",
+      "verifiedVia": "fixed-research"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/candidate-10002-mountain-reporting.json.gz",
+      "blob": "a3c0d93f8ef35d243dff4f53ec0db84a508217de",
+      "sha256": "c02255da7979602147c3a458efe2afcd53eb1ce6c282ab8c078fa08ee37e36c5",
+      "verifiedVia": "fixed-research"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/candidate-10002-plains-reporting.json.gz",
+      "blob": "e931c8a9ec0570e1a31fe42e42654ebd4cb63a42",
+      "sha256": "8e3dc8837d45d93d0b1ced690db657f6bc9474942ec9f43ce8e94228d04b92aa",
+      "verifiedVia": "fixed-research"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/candidate-10014-mountain-reporting.json.gz",
+      "blob": "19a135025f24dbfea9749c38e752d74b3ac268fd",
+      "sha256": "91cfcabb74c86c54d773e33d52eacb11d815f5ad54f3d13ad22075770c9bec6e",
+      "verifiedVia": "fixed-research"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/candidate-10014-plains-reporting.json.gz",
+      "blob": "ccaff15c24459bacf640ec575586bf269f3d96c6",
+      "sha256": "11da5f0eed4739c5be6fa3f0a21c56c45623023ae498da359ea8bfbd631218b0",
+      "verifiedVia": "fixed-research"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/cec-10002-table-3-2.xls.gz",
+      "blob": "4be7e33e0c682b6f4e0e42d73e911ff369a05b70",
+      "sha256": "63492dac886897a7dcf7cef80f4b59bebcc64432feea64eba64a33769366333c",
+      "verifiedVia": "fixed-research"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/cec-10014-table-3-2.xls.gz",
+      "blob": "35f1c0a8d2907252a16caa66b96df2045821ae62",
+      "sha256": "a1a340511d9a0d8ece62b71623908066bd562c426ba75181be31d19e29a428c3",
+      "verifiedVia": "existing-main"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/eastern-intake-reconciliation.json",
+      "blob": "fa77f61ce94428a544b55834a722a6bcf377a1ee",
+      "sha256": "5147f5b2c9e7a8d3a799d7785401208ce39c0858af084ab03cda62e9d45f8a26",
+      "verifiedVia": "fixed-research"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/eastern-reconcile.py",
+      "blob": "76846adf4c483689acc8559fa4d316f12dbbbe1b",
+      "sha256": "e95ef2433ce1c436ba0ad423660088828c028b92868faa521eaa68479236f06b",
+      "verifiedVia": "fixed-research"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/fetch-inputs.sh",
+      "blob": "f281ed5d93c5dce7b945d57a2e35a7648e188965",
+      "sha256": "e9b633aa57e6d4ccda302d93f36246874e814b00e6368aa8381e4dbeb0fbf913",
+      "verifiedVia": "fixed-research"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/prepare-intake.py",
+      "blob": "93c9e637df8d4f4262f7ccfc72fd99b41367dc19",
+      "sha256": "cd476670e9b6bdcbd3be02053b6223412e58d691830757838293e32f4866fe9c",
+      "verifiedVia": "fixed-research"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/reference-inputs.tsv",
+      "blob": "a911d73ab5f467a3bac727dedd3edb8485c7818b",
+      "sha256": "5d891fa558114b09ccec6bf5065135de2bbff7a5df64a073dc18abf8441b1263",
+      "verifiedVia": "fixed-research"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/replay-yilan-six-original-scope.py",
+      "blob": "89cd5f1b0d1babe2ede672cca8baa18e1a99e13a",
+      "sha256": "55170bd246ab72b451ef5b36fb50fc1324b8a0399e764f14e593028183a75ae8",
+      "verifiedVia": "fixed-research"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/research-package.json",
+      "blob": "ac33e3c202fd3f136bc47e5375c5b2f8e1072483",
+      "sha256": "62396b1331979e03e64f614d6ccfcb40cb941525a7d27ec3662cc9f332e1a054",
+      "verifiedVia": "fixed-research"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/verify-county-scratch.py",
+      "blob": "214b54ab573c49210c59ce45f3738a88e4f1ed48",
+      "sha256": "6d27f5429329dd876a4ae443fd7017f2a4c2f3ea2988bf956aefc7e5286c06fc",
+      "verifiedVia": "fixed-research"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics/yilan-six-original-label-scope.json",
+      "blob": "d295009b35602192385e849fcf18a1bb6f259230",
+      "sha256": "7fa7e923003c8c5b79502719db4d365d5a06216463aef01bf951c761ef58d3c8",
+      "verifiedVia": "fixed-research"
+    }
+  ],
+  "actualLiveReceipt": {
+    "workflowExactPublicFiles": "16/16",
+    "directByteMatches": [
+      {
+        "path": "assets/village-precincts/2026-council-reporting-10002-plains-820-original-expanded.json",
+        "sha256": "a7d30e844b8df6d7eb404dd0aedd4d9d6ef523a51a5a7b63643eabcdcf4191ad"
+      },
+      {
+        "path": "assets/village-precincts/2026-council-reporting-10002-mountain-820-original-expanded.json",
+        "sha256": "20e5713ab609c4fa992467d7db65c32a1e3482e7d6b8f736a3bad64205bb19df"
+      },
+      {
+        "path": "assets/village-precincts/2026-council-reporting-extension-820-yilan.json",
+        "sha256": "ed58346d7ae3e5a1c0d952b294b31c5470e2db12dbb09d6ecc1974dc601fce5e"
+      },
+      {
+        "path": "assets/village-precincts/2026-council-reporting-10014-plains.json",
+        "sha256": "b0b9b18434add5ac800b6b27d065c36297a61e4749dc6d809df87d67ff63898f"
+      },
+      {
+        "path": "assets/village-precincts/2026-council-reporting-10014-mountain.json",
+        "sha256": "626616f32947d3a1ce979249cfe44d6179394828acbd203543e727c3dc5d74d0"
+      }
+    ]
+  }
+}
