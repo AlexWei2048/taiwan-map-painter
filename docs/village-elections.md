@@ -274,3 +274,7 @@ TaiwanVotes 四份 CSV 的共同覆盖字段逐格相符。新北第 12、13 选
 ### 2015 年彰化线西乡长重行选举（独立下载）
 
 2015 年 2 月 7 日第 17 届线西乡长重行选举的[官方逐所票表整理（JSON）](../assets/historical-re-elections/2015-xianxi-township.json)及[投开票原表（PDF）](../sources/history-expansion/research/2015-xianxi-township-re-election/604-precincts.pdf)。12 所、3 位候选人；8 个村的表格由原件明列的村名分组加总，未拆票，不代表当届村界已经核实。原 2014 年定期选举与同日立法机构民代补选不变；本场不纳入两者的目录或统计，不用于填色。
+
+### 2006 年花莲寿丰乡长补选（原始逐所档案）
+
+2006 年 11 月 4 日的[逐所数据下载（JSON）](../assets/historical-by-election-returns/2006-shoufeng-township.json)和[寿丰乡公所原表（PDF，印刷第 138 页）](../sources/history-expansion/research/2006-chiayi-shoufeng-precincts/shoufeng-original-page138.pdf)。乡级既有两人票数和四项统计不变；20 所提供逐所票与统计。第 21 所原印实投 56、有效加无效及出票为 54，一并保留在隔离区，不当作勘误或用于逐所汇总。无村里对应、分票或地图图层。
