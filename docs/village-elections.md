@@ -278,3 +278,7 @@ TaiwanVotes 四份 CSV 的共同覆盖字段逐格相符。新北第 12、13 选
 ### 2006 年花莲寿丰乡长补选（原始逐所档案）
 
 2006 年 11 月 4 日的[逐所数据下载（JSON）](../assets/historical-by-election-returns/2006-shoufeng-township.json)和[寿丰乡公所原表（PDF，印刷第 138 页）](../sources/history-expansion/research/2006-chiayi-shoufeng-precincts/shoufeng-original-page138.pdf)。乡级既有两人票数和四项统计不变；20 所提供逐所票与统计。第 21 所原印实投 56、有效加无效及出票为 54，一并保留在隔离区，不当作勘误或用于逐所汇总。无村里对应、分票或地图图层。
+
+### 2026 宜兰县原住民议员：六组原印统计（#820）
+
+[验收清单](../assets/village-precincts/2026-council-reporting-extension-820-yilan.json)及完整[平地](../assets/village-precincts/2026-council-reporting-10002-plains-820-original-expanded.json)、[山地](../assets/village-precincts/2026-council-reporting-10002-mountain-820-original-expanded.json)下载保留已上线的 255 组，另补冬山、三星、礁溪 6 个原印标签组、24 项统计。7 所的 18 张有效票只用于对账，三组跨村合报不拆。县选委会用印设置表物理第 11、15、19 页，与当届网上相同票种的逐所资料相互印证；同属选务来源，不冒充独立三源。其余 29 个原印零独立隔离；不新增村里配票、法定对应或历史边界。
