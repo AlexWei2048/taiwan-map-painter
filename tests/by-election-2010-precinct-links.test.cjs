@@ -39,7 +39,7 @@ for(const summary of archive.summaries){
 test('UI links only from whole-contest view, uses safe static archive and parses',()=>{
  const ui=fs.readFileSync(path.join(root,'history-by-election-ui.js'),'utf8');
  assert.doesNotThrow(()=>new Function(ui));
- assert.ok(ui.includes('const archive=!town&&core.precinctArchiveReference(c);'));
+ assert.ok(ui.includes('const archive=!town&&(core.precinctArchiveReference(c)||core.chiayiPrecinctArchiveReference(c));'));
  assert.ok(ui.includes("link.href=archive.path;link.target='_blank';link.rel='noopener noreferrer';"));
  assert.ok(ui.includes('不代表村里票表或历史边界已完整核实'));
 });
