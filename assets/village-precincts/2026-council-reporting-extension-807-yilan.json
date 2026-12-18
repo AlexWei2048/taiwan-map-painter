@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-28",
+  "base": "2f80c817cf89f79bbe0799aa80989cb80bc7b1e8",
+  "researchPR": 807,
+  "researchHead": "7f5df6a0cc62024431deef97d450a46dfbc3d7c8",
+  "grain": "original_printed_reporting_unit_not_legal_village_mapping",
+  "control": {
+    "file": "sources/villages/2026-council-reporting-control-919-920.json",
+    "sha256": "848b06a10f92789c2383ad5d6f98badb67385e621aa8cf85523f441fc556a4d6"
+  },
+  "signedNotice": {
+    "file": "sources/villages/2026-yilan-original-scope-820/signed-notice.pdf",
+    "sha256": "7b603a8a02ba990ec96e9b2d3ff3f64315e83453fea916a5b7206a6f597c18d7"
+  },
+  "priorOfficialExtension": {
+    "file": "assets/village-precincts/2026-council-reporting-extension-820-yilan.json",
+    "sha256": "ed58346d7ae3e5a1c0d952b294b31c5470e2db12dbb09d6ecc1974dc601fce5e"
+  },
+  "evidence": {
+    "20261218-807-ballot-scope-replay.json": "9e0b8b49beafabc829af2821c2c62234733e93ff28dd5c700bb6f52cb67b4d6b",
+    "20261218-807-ballot-scope-replay.py": "40c3918655d21825410dd0f96e59872f9f77d27c77361742a3b32664afa946f1",
+    "20261218-807-original-reporting-scope-candidate.json": "5df2d3c9e5b786b2ef78c99106ef9b86ad38b4e0faff427498f673e47d04fe79",
+    "20261218-807-original-workbook-control-proof.json": "458e9088d2f06c2a3114441b54aaad265054b9ccb25fa78dad66625c83ced8bc",
+    "20261218-807-original-workbook-control-replay.cjs": "c01e10f037e731e24042593d56c301228d971182517bc4c9e3ca7a9e0db242e7",
+    "scope-mountain.json.gz": "e3333cfc99b9b9dcc1a52a41216a3cdb64b60b6870c13f39601535ad41a5121c",
+    "scope-plains.json.gz": "ad4f2d39e85c1776393992cd0745d718dbf9b68584bd79b07d66209dfa1419ad"
+  },
+  "newVotes": 0,
+  "newVillageMappings": 0,
+  "newBoundaries": 0,
+  "existingValidVotes": 4653,
+  "heldPriorProposals": 45,
+  "files": [
+    {
+      "ballot": "plains",
+      "priorFile": "assets/village-precincts/2026-council-reporting-10002-plains-820-original-expanded.json",
+      "priorSha256": "a7d30e844b8df6d7eb404dd0aedd4d9d6ef523a51a5a7b63643eabcdcf4191ad",
+      "file": "assets/village-precincts/2026-council-reporting-10002-plains-807-original-expanded.json",
+      "sha256": "94432c05277eba3d0ee6e22a173984ebe6906623dcfe6b12f2c807cf46d6f394",
+      "increment": 68,
+      "total": 202,
+      "counts": {
+        "rows": 68,
+        "statisticsFields": 272,
+        "stationRows": 109,
+        "controls": 68,
+        "zero": 0,
+        "combined": 2,
+        "noPriorPartial": 68
+      }
+    },
+    {
+      "ballot": "mountain",
+      "priorFile": "assets/village-precincts/2026-council-reporting-10002-mountain-820-original-expanded.json",
+      "priorSha256": "20e5713ab609c4fa992467d7db65c32a1e3482e7d6b8f736a3bad64205bb19df",
+      "file": "assets/village-precincts/2026-council-reporting-10002-mountain-807-original-expanded.json",
+      "sha256": "c22bf2d3e698a073cfbcfc1d181eed3a073f718c37c2fe378787f3bea53deee6",
+      "increment": 81,
+      "total": 208,
+      "counts": {
+        "rows": 81,
+        "statisticsFields": 324,
+        "stationRows": 145,
+        "controls": 162,
+        "zero": 0,
+        "combined": 6,
+        "noPriorPartial": 81
+      }
+    }
+  ],
+  "totals": {
+    "rows": 149,
+    "statisticsFields": 596,
+    "stationRows": 254,
+    "controls": 230,
+    "zero": 0,
+    "combined": 8,
+    "noPriorPartial": 149
+  }
+}
