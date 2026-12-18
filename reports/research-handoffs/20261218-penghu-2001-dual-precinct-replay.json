@@ -1,0 +1,177 @@
+{
+  "schemaVersion": 1,
+  "electionDate": "2001-12-01",
+  "county": "澎湖县",
+  "verifiedAgainstMain": "ee7e28a169c17d3457148af041282e2a2d896ddb",
+  "dataAndUiRevision": "e575cd9d5f0d9b95d6a8c123cafe01644cd01095",
+  "coverage": {
+    "distinctPollingPlaces": 110,
+    "ballotRows": 220,
+    "originalCandidateCells": 880,
+    "townAndCountyCandidateValuesMatched": 56,
+    "coreTurnoutFieldsAdded": 0,
+    "scopeAssignmentsAdded": 0
+  },
+  "datasets": [
+    {
+      "office": "legislative",
+      "ballot": "regional",
+      "candidate": "assets/historical-election-returns/2001-penghu-legislative-regional.json",
+      "blob": "5dd956180fc8f60f2af157254b1039cb417db63d",
+      "precincts": 110,
+      "originalCandidateCells": 550,
+      "printedSubtotalsReconciled": 110,
+      "sourceRefs": {
+        "returns": {
+          "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb20011215_15.jpg&imgFolder=rb20011215_233",
+          "printedPage": 15,
+          "sha256": "6c7cb351fd9e8bce4c153454e2f8cd7e09abcc6392d937806fd8d060948f93e0",
+          "publication": "路與橋第233期（2001-12-15）",
+          "locator": "印15页：第1–58所及候选人表头。"
+        },
+        "officialScope": {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/090%E5%B9%B4/27%E6%BE%8E%E6%B9%96%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf#page=1",
+          "sha256": "0c3764cbc0c588a60aab851b0ed10dd7ec6f51e1c9ecb1d6587467460779e6c7",
+          "pdfPage": 1,
+          "locator": "左下：第五屆立法委員暨澎湖縣第十四屆縣長選舉投開票所設置地點一覽表；本批未转录村里与邻别。"
+        },
+        "continuation": {
+          "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb20011215_14.jpg&imgFolder=rb20011215_233",
+          "printedPage": 14,
+          "sha256": "9650be3e57e0e7c0e5b2ec7a6c6b264aefc25f0fc44c57b382f5459f6ead5f33",
+          "locator": "印14页：第59–110所。"
+        },
+        "officialBallot": {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/02%E7%AB%8B%E6%B3%95%E5%A7%94%E5%93%A1/090%E5%B9%B4%E7%AC%AC5%E5%B1%86/01%E5%8D%80%E5%9F%9F/27%E6%BE%8E%E6%B9%96%E7%B8%A3/%E6%BE%8E%E6%B9%96%E7%B8%A3%E7%AB%8B%E5%A7%94%E9%81%B8%E8%88%89.pdf#page=1",
+          "sha256": "e3bba2362e9930f801936b2a88fc3812d2dbcca27e80b031c560bc926b48052a",
+          "pdfPage": 1,
+          "locator": "候选人号次、姓名、投票日；左下说明设置地点表参见县长公报。"
+        }
+      },
+      "reconciledToBaseline": {
+        "formalFile": "assets/history-legislative-2001.json",
+        "county": [
+          5519,
+          1022,
+          21534,
+          330,
+          11617
+        ],
+        "towns": {
+          "马公市": [
+            3229,
+            609,
+            13790,
+            196,
+            6107
+          ],
+          "湖西乡": [
+            893,
+            170,
+            2967,
+            88,
+            2174
+          ],
+          "白沙乡": [
+            669,
+            64,
+            2091,
+            25,
+            1085
+          ],
+          "西屿乡": [
+            306,
+            90,
+            1471,
+            11,
+            1790
+          ],
+          "望安乡": [
+            147,
+            66,
+            697,
+            4,
+            375
+          ],
+          "七美乡": [
+            275,
+            23,
+            518,
+            6,
+            86
+          ]
+        }
+      }
+    },
+    {
+      "office": "mayor",
+      "ballot": "regional",
+      "candidate": "assets/historical-election-returns/2001-penghu-mayor.json",
+      "blob": "9f48ac5bfb1ea25c9dd30d27350d540c8b01fbf8",
+      "precincts": 110,
+      "originalCandidateCells": 330,
+      "printedSubtotalsReconciled": 110,
+      "sourceRefs": {
+        "returns": {
+          "url": "https://ens.phlib.nat.gov.tw/rb/ReadImg.asp?imgName=rb20011215_13.jpg&imgFolder=rb20011215_233",
+          "printedPage": 13,
+          "sha256": "83d7e7c3859c59dc222966463994152d92c779ee56cd115657d19455ab09f857",
+          "publication": "路與橋第233期（2001-12-15）",
+          "locator": "印13页：第1–110所，县与六乡市分候选人合计。"
+        },
+        "officialScope": {
+          "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/090%E5%B9%B4/27%E6%BE%8E%E6%B9%96%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf#page=1",
+          "sha256": "0c3764cbc0c588a60aab851b0ed10dd7ec6f51e1c9ecb1d6587467460779e6c7",
+          "pdfPage": 1,
+          "locator": "左下：第五屆立法委員暨澎湖縣第十四屆縣長選舉投開票所設置地點一覽表；本批未转录村里与邻别。"
+        }
+      },
+      "reconciledToBaseline": {
+        "formalFile": "assets/history-local-2001.json",
+        "county": [
+          22094,
+          14477,
+          3364
+        ],
+        "towns": {
+          "马公市": [
+            12998,
+            8605,
+            2237
+          ],
+          "湖西乡": [
+            3144,
+            2885,
+            244
+          ],
+          "白沙乡": [
+            2469,
+            1181,
+            274
+          ],
+          "西屿乡": [
+            2135,
+            1185,
+            366
+          ],
+          "望安乡": [
+            677,
+            485,
+            135
+          ],
+          "七美乡": [
+            671,
+            136,
+            108
+          ]
+        }
+      }
+    }
+  ],
+  "verificationCommand": "node --test tests/history-2001-penghu-precinct-archives.test.cjs tests/history-2001-penghu-precinct-download.test.cjs",
+  "remaining": [
+    "政大及 TaiwanVotes：尚未取得对应逐所原表；中选会当届公报证实候选人和投开票所设置，不是逐所得票的第二独立来源。",
+    "共同公报含村里及邻别原表，尚未转录或逐行核实，不自行推定历史边界。",
+    "原刊逐所小计只用于对账；未取得逐所四项投票统计。"
+  ]
+}
