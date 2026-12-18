@@ -1,0 +1,172 @@
+{
+  "schemaVersion": 1,
+  "status": "candidate-pending-next-release",
+  "taskId": "04f4a6e56a4296d31fc14b7e",
+  "researchPR": 638,
+  "researchHead": "500f5cbc258e12a9de314e6f0ce1f2575fdda52f",
+  "base": "152128769383da17ed8248402c62b6c5d9e79602",
+  "source": {
+    "title": "嘉義市志・卷五 政事志（下）",
+    "publisher": "嘉義市政府；原表編造單位嘉義市選舉委員會",
+    "url": "https://web.archive.org/web/20220619122447id_/https://icmp-ws.chiayi.gov.tw/001/Upload/399/relfile/8993/325/a8e23ff5-1573-4db6-a88f-8277b544b62c.pdf",
+    "sha256": "20f41b3bb61d8d555e10f81b36adcff6fcd7d387e785a1f8f9cd99a8b7a6a57d",
+    "bytes": 26610866,
+    "pages": 280
+  },
+  "identity": {
+    "election": "1994-01-29",
+    "county": "嘉義市",
+    "district": 1,
+    "scope": "東區",
+    "ballot": 5,
+    "officialName": "馮百舒",
+    "priorStagedName": "馮日舒",
+    "votes": 1776,
+    "elected": false,
+    "sex": "男",
+    "dobLink": "两张原表所印出生年月日逐字相同",
+    "currentLocator": "表7-6-6，PDF256／印234首行",
+    "priorLocator": "表7-6-5，PDF254／印232，1990第3届第2区2号，2,278票、当选",
+    "rosterProof": "固定研究头两份跨投票日的议事录各具名馮百舒，出席及席次名册均一致"
+  },
+  "primarySources": {
+    "cec": {
+      "status": "unchecked",
+      "scope": "未取得中央原始当届登记公报；市志表由市选委会编造"
+    },
+    "nccu": {
+      "status": "unchecked"
+    },
+    "taiwanVotes": {
+      "status": "no_record",
+      "scope": "既有专项所核1994政见CSV仅北高、不可类推全部库"
+    }
+  },
+  "candidate": {
+    "file": "assets/history-local-1994-council.json",
+    "originalFileSha256": "0a70d447e36e8f3a077b4a9cacafd4c4466c7cf6ddf2d72206de91925d4e60ad",
+    "selector": {
+      "county": "嘉義市",
+      "district": 1,
+      "ballot": 5,
+      "votes": 1776
+    },
+    "changes": [
+      {
+        "pointer": "/districts/171/candidates/4/1",
+        "expected": "馮日舒",
+        "candidate": "馮百舒",
+        "retainPreviousInEvidence": true
+      },
+      {
+        "pointer": "/districts/171/incumbent_sources/5",
+        "expectedAbsent": true,
+        "candidate": {
+          "value": true,
+          "source_url": "https://web.archive.org/web/20220619122447id_/https://icmp-ws.chiayi.gov.tw/001/Upload/399/relfile/8993/325/a8e23ff5-1573-4db6-a88f-8277b544b62c.pdf",
+          "source_locator": "表7-6-5 PDF254／印232；表7-6-6 PDF256／印234；原议事录跨投票日期同名",
+          "method": "original_roster_and_bracketing_attendance_identity",
+          "election_date": "1994-01-29",
+          "original_name": "馮日舒",
+          "roster_name": "馮百舒",
+          "ballot_number": 5,
+          "votes": 1776,
+          "source_report": "reports/research-handoffs/20261218-638-feng-original-name-candidate.json"
+        }
+      }
+    ]
+  },
+  "reconciliation": {
+    "ballotVoteVectors": [
+      [
+        3417,
+        4603,
+        4769,
+        2081,
+        1776,
+        1282,
+        3601,
+        2772,
+        4720,
+        3635,
+        2210,
+        4189,
+        670,
+        4003,
+        3526,
+        3273,
+        5986,
+        452
+      ],
+      [
+        3229,
+        185,
+        3961,
+        585,
+        3345,
+        5729,
+        6269,
+        4087,
+        4501,
+        134,
+        4142,
+        3681,
+        1825,
+        5321,
+        4095,
+        4811,
+        5119
+      ]
+    ],
+    "winners": [
+      [
+        1,
+        2,
+        3,
+        7,
+        9,
+        10,
+        12,
+        14,
+        15,
+        16,
+        17
+      ],
+      [
+        3,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        14,
+        15,
+        16,
+        17
+      ]
+    ],
+    "exactVoteRows": 34,
+    "electedMatches": 35,
+    "held": [
+      {
+        "district": 2,
+        "ballot": 17,
+        "name": "吳榮安",
+        "officialPublishedCityHistory": 5119,
+        "current": 5129,
+        "validCandidateSumPrinted": 61019,
+        "currentValid": 61029,
+        "reason": "待独立签章原表或上级原统计，不能从候选加总反填正式有效票"
+      }
+    ]
+  },
+  "scope": {
+    "newIncumbency": 1,
+    "displayNameCorrection": 1,
+    "voteChange": 0,
+    "electedChange": 0,
+    "modifiesProduction": false,
+    "alreadyAbsorbedIncumbencies": 15
+  }
+}
