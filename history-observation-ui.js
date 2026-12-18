@@ -425,7 +425,7 @@ function stationArchiveDownload(parent,c,st,ballot){
  b.onclick=async()=>{
   b.disabled=true;const result=el('div');wrap.append(result);
   try{
-   const m=await overviewJson('assets/village-precincts/'+(yilan?'yilan-executive-intake.json?v=20261219':'hualien-intake.json?v=20261215'));
+   const m=await overviewJson(yilan?'assets/village-precincts/yilan-executive-intake.json?v=20261219':'assets/village-precincts/hualien-intake.json?v=20261215');
    if(m.schemaVersion!==1||m.countyCode!==countyCode||!Array.isArray(m.files))throw Error('档案索引不正确');
    const files=m.files.filter(f=>Number(f.year)===Number(c.year)&&f.office===c.office&&(ballot==='all'||ballot===f.ballot||c.office!=='council'));
    if(!files.length){result.textContent='该票种暂无已收录逐所档案。';return}
