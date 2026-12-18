@@ -13,3 +13,17 @@ test('Provincial percentages match the existing 66 cells without reverse calcula
 test('Reject inconsistent ballots and mixed ballot categories',()=>{
  for(const f of [x=>x.yearbook_profiles[0].valid_votes++,x=>x.yearbook_profiles[3].registered++,x=>x.yearbook_profiles[1].scope='town']){const z=structuredClone(e);f(z);a.throws(()=>C.appendTaoyuanEarly(blank('township'),z),/原桃园县早期选举档案核验失败/);}
 });
+test('Guishan adds only four 1990 township statistics, separate from county totals',()=>{
+ const x=C.appendTaoyuanEarly(blank('township'),e).counties[0];
+ a.deepEqual(x.centralEarlySections[0].rows,[['龜山鄉',53100,40258,39058,1200]]);
+ a.deepEqual(x.centralEarlySections[0].headers,['乡镇','选举人数','投票人数','有效票','无效票']);
+ a.equal(x.taoyuanEarlyEvidence.profile.registered,779087);
+ a.equal(x.candidates,0);a.equal(x.contests,0);
+ a.equal(C.appendTaoyuanEarly(blank('council'),e).counties[0].centralEarlySections,undefined);
+});
+test('Reject Guishan statistics with wrong date, geographic level or inconsistent ballots',()=>{
+ for(const mutate of [d=>d.date='1994-01-29',d=>d.scope='county',d=>d.statistics.invalid_votes=1199]){
+  const tampered=structuredClone(e);mutate(tampered.guishan_township_profile);
+  a.throws(()=>C.appendTaoyuanEarly(blank('township'),tampered),/原桃园县早期选举档案核验失败/);
+ }
+});
