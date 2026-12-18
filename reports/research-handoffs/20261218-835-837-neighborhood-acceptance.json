@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "baseMain": "aafd664cf2092b8ebb215286216fcbfe648c8f7c",
+  "event": "ntpc-2026-07-01-borough-reorganization",
+  "effectiveDate": "2026-07-01",
+  "verified": [
+    {
+      "pr": 835,
+      "head": "7ce208e7132b67cd88bebeed953a8f4cfa1ca4b0",
+      "town": "淡水區",
+      "source": {
+        "url": "https://www.tamsui.ris.ca.ntpc.gov.tw/Content/Upload/file/20260630/6391840525713108482029494.ods",
+        "sha256": "d9ff9f3aaa5489114c134c067674cf0438edece0d5e8354331b63c2d03f6a2f3",
+        "sheet": "115年淡水區里鄰編組調整清冊"
+      },
+      "verification": "Independent original ODS hash; standard-library XML parsed first five administrative fields only; original sequential records 1–24016 and physical row ranges compared in all 70 observed relations.",
+      "relationCount": 70
+    },
+    {
+      "pr": 837,
+      "head": "43ad7c4ee1ecc4427ed52206f487a8044775ce48",
+      "towns": [
+        "板橋區",
+        "三重區"
+      ],
+      "sources": [
+        {
+          "url": "https://www.shulin.ris.ca.ntpc.gov.tw/Content/Upload/file/20260630/6391841534730771023119409.pdf",
+          "sha256": "04873b72457e586972285ff67991daade0d54c0bed40dd83c3b47ac493eaec87",
+          "pages": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "observed": [
+            "懷翠里",
+            25,
+            "福翠里",
+            15
+          ],
+          "publishedSerialRows": 177
+        },
+        {
+          "url": "https://www.ca.ntpc.gov.tw/userfiles/1010800/files/%E4%B8%89%E9%87%8D%E5%8D%80-%E6%96%B0%E8%88%8A%E9%87%8C%E9%84%B0%E9%96%80%E7%89%8C%E5%B0%8D%E7%85%A7%E8%A1%A8.pdf",
+          "sha256": "ed5fa386b023364e2dd0eb095ed904c7dc4ce7bb4f756fa7d3500161df5a646a",
+          "pages": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "observed": [
+            "五谷里",
+            6,
+            "德厚里",
+            5
+          ]
+        }
+      ],
+      "verification": "Both original PDF hashes rechecked after independent download. Banqiao five pages and sequential 177 rows rechecked with pdftotext; all 10 Sanchong scanned administrative headers visually reviewed. Only listed portions transfer."
+    }
+  ],
+  "archives": [
+    {
+      "path": "sources/history-expansion/research/2026-new-taipei-tamsui-official-neighborhood-crosswalk/tamsui-observed-neighborhood-crosswalk.json",
+      "blob": "8249995e794915b9bec42d372f9bbfdef12a5d64"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-new-taipei-banqiao-sanchong-official-neighborhood-transfers/documented-partial-neighborhood-transfers.json",
+      "blob": "2828b1bb0ad219e2d93934d40407ca045a80b9db"
+    }
+  ],
+  "mayAffect": "Only source evidence on the existing local reorganization event. Recheck against publication baseline and retain Wugu evidence.",
+  "limitations": [
+    "No address-level data stored.",
+    "No boundary polygons, vote totals, voter assignment, historical redistribution, or genuine cross-year comparability may be inferred.",
+    "#836 Linkou not covered.",
+    "No whole-PR closure."
+  ]
+}
