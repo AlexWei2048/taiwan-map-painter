@@ -66,5 +66,27 @@
   "disposition": "Evidence-only; no current production change, no closure.",
   "remaining": [
     "Does not certify whole-neighborhood transfers, polygon geometry, polling-station assignment or cross-election vote redistribution."
-  ]
+  ],
+  "legalCrosscheck": {
+    "confirmed": true,
+    "old": {
+      "南勢里": 40,
+      "湖南里": 48
+    },
+    "new": {
+      "南勢里": 16,
+      "新林里": 23,
+      "力行里": 25,
+      "湖南里": 22,
+      "頭湖里": 13,
+      "文湖里": 27
+    },
+    "from": 443,
+    "to": 481,
+    "delta": 38,
+    "document": "新北府民行字第1151053490号，第115年夏字第12期第13页",
+    "url": "https://web.law.ntpc.gov.tw/Scripts/FLAWDOC03.aspx?ecase=%E6%96%B0%E5%8C%97%E5%BA%9C%E6%B0%91%E8%A1%8C&ecode=D00200&eno=1151053490&rtype=E",
+    "effectiveDate": "2026-07-01",
+    "finding": "All old neighborhood numbers in the two changing villages and all new neighborhood numbers across six destinations match the order as sets. District count rose by 38. This verifies published labels, not mapped geography or ballot allocation."
+  }
 }
