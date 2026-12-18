@@ -1,0 +1,286 @@
+{
+  "schemaVersion": 1,
+  "status": "archival_candidate_only",
+  "base": "982a5f51c6a46c2aea1587c722bc31d521364968",
+  "researchPR": 873,
+  "researchHead": "0c9079163642b930f1dd3abdb7bdd7629a633afd",
+  "formalRelease": 1035,
+  "formalMerge": "fc8bc8f1173758f804020fca46d9c339a4db1f59",
+  "verifyLiveRun": 50191748339,
+  "publicFiles": [
+    {
+      "path": "assets/village-precincts/2026-council-reporting-10009-plains-873-original.json",
+      "releasedBlob": "a14b93b2975c1f5f4a454ac316a219285c9f56a6",
+      "currentBlob": "a14b93b2975c1f5f4a454ac316a219285c9f56a6"
+    },
+    {
+      "path": "assets/village-precincts/2026-council-reporting-10009-mountain-873-original.json",
+      "releasedBlob": "8ef5c89f21291120294cb5dfe28dbf62b2846f71",
+      "currentBlob": "8ef5c89f21291120294cb5dfe28dbf62b2846f71"
+    },
+    {
+      "path": "assets/village-precincts/2026-council-reporting-extension-873-yunlin.json",
+      "releasedBlob": "180bfa73ccf50c21aa8939de6bd16c9c6da7d85d",
+      "currentBlob": "180bfa73ccf50c21aa8939de6bd16c9c6da7d85d"
+    }
+  ],
+  "verifiedAlreadyPublished": [
+    {
+      "key": "0befdd608a210c38d7a3196a",
+      "ballot": "plains",
+      "station": "0412",
+      "location": "西螺鎮",
+      "stats": {
+        "registered_voters": 2,
+        "ballots_cast": 1,
+        "valid_votes": 1,
+        "invalid_votes": 0
+      },
+      "verified": true
+    },
+    {
+      "key": "c4122fb2bcfaca11e2819fa9",
+      "ballot": "mountain",
+      "station": "0226",
+      "location": "元長鄉",
+      "stats": {
+        "registered_voters": 5,
+        "ballots_cast": 4,
+        "valid_votes": 4,
+        "invalid_votes": 0
+      },
+      "verified": true
+    }
+  ],
+  "formalFieldsAlreadyPublished": 8,
+  "alreadyPublishedValidVotes": 5,
+  "archiveFiles": [
+    {
+      "path": "sources/history-expansion/research/2026-indigenous-cross-village-reporting-rollups/ADDITIONAL-CHECKSUMS.sha256",
+      "blob": "491b4d6bf15cc82748dd879a791eb5124c996275",
+      "existingExact": false
+    },
+    {
+      "path": "sources/history-expansion/research/2026-indigenous-cross-village-reporting-rollups/ADDITIONAL-COUNTIES.md",
+      "blob": "6562d37f4511fba300e9b4def5eb8de5e9b872d1",
+      "existingExact": false
+    },
+    {
+      "path": "sources/history-expansion/research/2026-indigenous-cross-village-reporting-rollups/CHECKSUMS.sha256",
+      "blob": "50c76dbecbb5028f13014944716bae283a18600e",
+      "existingExact": false
+    },
+    {
+      "path": "sources/history-expansion/research/2026-indigenous-cross-village-reporting-rollups/FINAL-COUNTIES-CHECKSUMS.sha256",
+      "blob": "9a9855ebad27a43800cab167f896ae6bfbc4cbf3",
+      "existingExact": false
+    },
+    {
+      "path": "sources/history-expansion/research/2026-indigenous-cross-village-reporting-rollups/FINAL-COUNTIES.md",
+      "blob": "aaf2a76f69e4b819370f3a68ecaa42d33ce0ebd4",
+      "existingExact": false
+    },
+    {
+      "path": "sources/history-expansion/research/2026-indigenous-cross-village-reporting-rollups/FOUR-COUNTY-STATION-HANDOFF.md",
+      "blob": "8a1bb3b86107b8c58f1602a11fe2cb919131ec24",
+      "existingExact": false
+    },
+    {
+      "path": "sources/history-expansion/research/2026-indigenous-cross-village-reporting-rollups/HANDOFF.md",
+      "blob": "fbf7187010e1a2fe95cf36ae11a47d980ed58426",
+      "existingExact": false
+    },
+    {
+      "path": "sources/history-expansion/research/2026-indigenous-cross-village-reporting-rollups/REMAINING-REPORTING-LAYER.md",
+      "blob": "1f4b256ba6029fa9c73b514ba9af79f21f672ea4",
+      "existingExact": false
+    },
+    {
+      "path": "sources/history-expansion/research/2026-indigenous-cross-village-reporting-rollups/ROLLUP-REVIEW-INDEX.md",
+      "blob": "ef78d023e31cd4a81f848cc5bce4116df79b8b5d",
+      "existingExact": false
+    },
+    {
+      "path": "sources/history-expansion/research/2026-indigenous-cross-village-reporting-rollups/SCOPED-VARIANT-CHECKSUMS.sha256",
+      "blob": "34e50d55a25a829ce68e7fdf191cede0f6ec94fa",
+      "existingExact": false
+    },
+    {
+      "path": "sources/history-expansion/research/2026-indigenous-cross-village-reporting-rollups/SCOPED-VARIANTS.md",
+      "blob": "b189286d7940bdd8f09ede71d442d77cccf81bd1",
+      "existingExact": false
+    },
+    {
+      "path": "sources/history-expansion/research/2026-indigenous-cross-village-reporting-rollups/YUNLIN-STATION-HANDOFF.md",
+      "blob": "bf5d5da0d1dbd6f7fa883278765b704ed332bff0",
+      "existingExact": false
+    },
+    {
+      "path": "sources/history-expansion/research/2026-indigenous-cross-village-reporting-rollups/additional-counties.ndjson",
+      "blob": "c298a2638f8c70bad9629c0ba8729b0e4ebe1e83",
+      "existingExact": false
+    },
+    {
+      "path": "sources/history-expansion/research/2026-indigenous-cross-village-reporting-rollups/additional-sources.json",
+      "blob": "58ba5cde66fcb9506c3257ac9df83caa54f20092",
+      "existingExact": false
+    },
+    {
+      "path": "sources/history-expansion/research/2026-indigenous-cross-village-reporting-rollups/build-rollup-review.py",
+      "blob": "3f0c92e714deb095ea7b28a20f47a522968342e7",
+      "existingExact": false
+    },
+    {
+      "path": "sources/history-expansion/research/2026-indigenous-cross-village-reporting-rollups/final-counties-held.ndjson",
+      "blob": "6e8647d2323f8107e50f3392662eb2ce0ea9db57",
+      "existingExact": false
+    },
+    {
+      "path": "sources/history-expansion/research/2026-indigenous-cross-village-reporting-rollups/final-counties-sources.json",
+      "blob": "3a84c8f052e4e819f0733e2bec2ef0902ca75789",
+      "existingExact": false
+    },
+    {
+      "path": "sources/history-expansion/research/2026-indigenous-cross-village-reporting-rollups/final-counties.ndjson",
+      "blob": "060687454957a85b3c72f02ef2ef54a614f78cff",
+      "existingExact": false
+    },
+    {
+      "path": "sources/history-expansion/research/2026-indigenous-cross-village-reporting-rollups/four-county-station-review.json",
+      "blob": "3c1eb273b35cec7bdba4b0c4156c25b14ddab626",
+      "existingExact": false
+    },
+    {
+      "path": "sources/history-expansion/research/2026-indigenous-cross-village-reporting-rollups/grain-review.json",
+      "blob": "01abeee89d174bbd310d6a8569a03702c267ac26",
+      "existingExact": true
+    },
+    {
+      "path": "sources/history-expansion/research/2026-indigenous-cross-village-reporting-rollups/grain-review.py",
+      "blob": "0442fc48eed0a21f3d874e5f63b300fb3166c27f",
+      "existingExact": true
+    },
+    {
+      "path": "sources/history-expansion/research/2026-indigenous-cross-village-reporting-rollups/linbian-report-scope.json",
+      "blob": "448f1e2378b5a44699bcade31485ffd115896841",
+      "existingExact": false
+    },
+    {
+      "path": "sources/history-expansion/research/2026-indigenous-cross-village-reporting-rollups/published-station-subset-receipt.json",
+      "blob": "134b342fc5da2bdf59eb2355e5be8eeee29a17e3",
+      "existingExact": false
+    },
+    {
+      "path": "sources/history-expansion/research/2026-indigenous-cross-village-reporting-rollups/published-yilan-miaoli-subset-receipt.json",
+      "blob": "ffd983f9cddf9064c1ec58bed0bd1222ae1bc05c",
+      "existingExact": false
+    },
+    {
+      "path": "sources/history-expansion/research/2026-indigenous-cross-village-reporting-rollups/reconciliation.ndjson",
+      "blob": "eb0e64be7ac2b7925a9d1eb8ff38f26d12bb74dc",
+      "existingExact": false
+    },
+    {
+      "path": "sources/history-expansion/research/2026-indigenous-cross-village-reporting-rollups/remaining-published-coverage-receipt.json.gz",
+      "blob": "fe7c95adb80fb749d296ce85b10fef7d93fd152e",
+      "existingExact": false
+    },
+    {
+      "path": "sources/history-expansion/research/2026-indigenous-cross-village-reporting-rollups/remaining-reporting-layer-receipt.json.gz",
+      "blob": "92bac52a83d7f1d56cdecd515a653b363494a584",
+      "existingExact": true
+    },
+    {
+      "path": "sources/history-expansion/research/2026-indigenous-cross-village-reporting-rollups/rollup-review-index.json.gz",
+      "blob": "cd94349a067da6bd9848c964782ed87eff484d05",
+      "existingExact": false
+    },
+    {
+      "path": "sources/history-expansion/research/2026-indigenous-cross-village-reporting-rollups/scoped-variant-sources.json",
+      "blob": "60b61b52af24380b8c31219466c3518b357928de",
+      "existingExact": true
+    },
+    {
+      "path": "sources/history-expansion/research/2026-indigenous-cross-village-reporting-rollups/scoped-variants.ndjson",
+      "blob": "74904754d491058ed11cbf3e05e440daad02a04a",
+      "existingExact": true
+    },
+    {
+      "path": "sources/history-expansion/research/2026-indigenous-cross-village-reporting-rollups/sources.json",
+      "blob": "9c58a4d5e72c49fa0d3af4cc191f6ff9c94f64af",
+      "existingExact": false
+    },
+    {
+      "path": "sources/history-expansion/research/2026-indigenous-cross-village-reporting-rollups/stage-four-county-indigenous.py",
+      "blob": "f14d6057ba727d23eb6c782a56204fe2e0aae9ad",
+      "existingExact": false
+    },
+    {
+      "path": "sources/history-expansion/research/2026-indigenous-cross-village-reporting-rollups/stage-yunlin-indigenous.py",
+      "blob": "b1b9629942aafa060d8d3711fa2fc50e9b671d4d",
+      "existingExact": false
+    },
+    {
+      "path": "sources/history-expansion/research/2026-indigenous-cross-village-reporting-rollups/verify-additional-counties.py",
+      "blob": "52eb8b32912587907ceefa380d7f8784b2f95924",
+      "existingExact": false
+    },
+    {
+      "path": "sources/history-expansion/research/2026-indigenous-cross-village-reporting-rollups/verify-final-counties.py",
+      "blob": "8fba7a9c2594bd0cd446b09c65a2cd8d93051a91",
+      "existingExact": false
+    },
+    {
+      "path": "sources/history-expansion/research/2026-indigenous-cross-village-reporting-rollups/verify-linbian-report-scope.py",
+      "blob": "0c7fca379ac8bdfd95ec1cf2650f1d123e2aafe4",
+      "existingExact": false
+    },
+    {
+      "path": "sources/history-expansion/research/2026-indigenous-cross-village-reporting-rollups/verify-published-station-subset.py",
+      "blob": "fce77ec3e60dadad35719b0c78a54b3e765ced84",
+      "existingExact": false
+    },
+    {
+      "path": "sources/history-expansion/research/2026-indigenous-cross-village-reporting-rollups/verify-published-yilan-miaoli-subset.py",
+      "blob": "3b0357dc234cc1a0080b8c7f6ac3b709cb92789c",
+      "existingExact": false
+    },
+    {
+      "path": "sources/history-expansion/research/2026-indigenous-cross-village-reporting-rollups/verify-remaining-published-coverage.py",
+      "blob": "9940a9f66400a9a9a9e5448985824708fe7b506d",
+      "existingExact": false
+    },
+    {
+      "path": "sources/history-expansion/research/2026-indigenous-cross-village-reporting-rollups/verify-remaining-reporting-layer.py",
+      "blob": "b1c241a78716f7e30e4ba80def58f6c57c0a1bb8",
+      "existingExact": false
+    },
+    {
+      "path": "sources/history-expansion/research/2026-indigenous-cross-village-reporting-rollups/verify-scoped-variants.py",
+      "blob": "639573823a5b4f1eaea3c84f2ad1e27702a97d25",
+      "existingExact": false
+    },
+    {
+      "path": "sources/history-expansion/research/2026-indigenous-cross-village-reporting-rollups/verify.py",
+      "blob": "afdc855318afdc900cd8e26830750468d9fb7eef",
+      "existingExact": false
+    },
+    {
+      "path": "sources/history-expansion/research/2026-indigenous-cross-village-reporting-rollups/yunlin-station-review.json",
+      "blob": "b47d9796e8b8470c0faf0d76e795bccb43f7aafe",
+      "existingExact": false
+    },
+    {
+      "path": "sources/history-expansion/research/2026-indigenous-cross-village-reporting-rollups/yunlin-two-original-scope-candidate.json",
+      "blob": "1967fe59d005ea38675cbf4b265e343fab6caacb",
+      "existingExact": true
+    }
+  ],
+  "remaining": [
+    "32 arithmetic combinations are not original printed single groups.",
+    "嘉義東石0346/0349 and 屏東林邊 remain isolated. No boundary or allocation inferred.",
+    "No new values or closure. Restore provenance only."
+  ],
+  "thisRoundNewVotes": 0,
+  "thisRoundNewStatistics": 0
+}

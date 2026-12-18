@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "status": "archival_candidate_only",
+  "base": "982a5f51c6a46c2aea1587c722bc31d521364968",
+  "researchPR": 833,
+  "reviewedResearchHead": "6b9638d73dd9a09df4cc4d497b5f71267cc3037b",
+  "originalCandidateHead": "5e86dcff9758c7c81b2f3499c3416b0a8aec8ea2",
+  "sourceWorkbookSha256": "4c414e649bdab676be6db02239af8981d29e27a28e5cc9999d19571f05632858",
+  "restoration": [
+    {
+      "path": "reports/research-handoffs/2026-miaoli-indigenous-original-village-statistics.md",
+      "blob": "40b2541b0b2db35d0574d1e6615aa2681f2041dc",
+      "action": "restore_missing_at_original_path"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-miaoli-indigenous-original-village-statistics/MIAOLI-INTAKE.md",
+      "blob": "5c23dc3213c289d23ca72fe9e6b3c71cef2b0761",
+      "action": "restore_missing_at_original_path"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-miaoli-indigenous-original-village-statistics/candidate-miaoli-reporting-mountain.json.gz",
+      "blob": "b1bec82559cef2314821b9c5aa0e4a4af2c362b7",
+      "action": "restore_missing_at_original_path"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-miaoli-indigenous-original-village-statistics/candidate-miaoli-reporting-plains.json.gz",
+      "blob": "0d66e3fb2e6ee3bf7fcb942588bee4949ac228f1",
+      "action": "restore_missing_at_original_path"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-miaoli-indigenous-original-village-statistics/cec-miaoli-table-3-2.xls.gz",
+      "blob": "abdb485324df83bddccde015a8362f7bd4c1ab68",
+      "action": "restore_missing_at_original_path"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-miaoli-indigenous-original-village-statistics/fetch-inputs.sh",
+      "blob": "0ce933026e981f572444795f6dbdbcb879f14cec",
+      "action": "link_existing_blob_at_required_relative_path"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-miaoli-indigenous-original-village-statistics/held-report-differences.json.gz",
+      "blob": "f55fc187494b662dffc925ae2541080733e298fb",
+      "action": "restore_missing_at_original_path"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-miaoli-indigenous-original-village-statistics/metrics-and-sources.json",
+      "blob": "e1be4deffbd32818da0d28f2ff1794a8fc64111f",
+      "action": "restore_missing_at_original_path"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-miaoli-indigenous-original-village-statistics/miaoli-intake.py",
+      "blob": "caec3725b8b8783f4fb1bb846358373d0cba1cda",
+      "action": "restore_missing_at_original_path"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-miaoli-indigenous-original-village-statistics/miaoli-scope-disposition.json.gz",
+      "blob": "5a75733f73da6102103c05cda35296bf12b1b37f",
+      "action": "restore_missing_at_original_path"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-miaoli-indigenous-original-village-statistics/new-report-unit-statistics.json.gz",
+      "blob": "afacd2186280e2346db6daadaecc3f2398d7aa7f",
+      "action": "restore_missing_at_original_path"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-miaoli-indigenous-original-village-statistics/reconcile-miaoli.py",
+      "blob": "76f10ec349ad1d849266fdc144ab8c6fa7258fd4",
+      "action": "restore_missing_at_original_path"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-miaoli-indigenous-original-village-statistics/reference-inputs.tsv",
+      "blob": "ff76dc28583ce0d10d026fc2dfc2bc925495a3b0",
+      "action": "restore_missing_at_original_path"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-miaoli-indigenous-original-village-statistics/research-package.json",
+      "blob": "7e207d951c6a86891b768defaa286729ee4e6b6f",
+      "action": "restore_missing_at_original_path"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-miaoli-indigenous-original-village-statistics/verify-county.py",
+      "blob": "20dc64bee876c344eea4dc4a2700c7e511ddbc00",
+      "action": "restore_missing_at_original_path"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-miaoli-indigenous-original-village-statistics/verify-xihu-label-hold.py",
+      "blob": "9855248d3d9c7cd9853323b8b0e796e669a0602c",
+      "action": "retain"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-miaoli-indigenous-original-village-statistics/xihu-label-hold-review.json",
+      "blob": "25c5cfa24bb7ea7c838fca10fcceb4923e15b24f",
+      "action": "retain"
+    }
+  ],
+  "production": {
+    "plainsGroups": 41,
+    "mountainGroups": 46,
+    "acceptedGroupsAlreadyPublished": 87,
+    "acceptedStatisticsAlreadyPublished": 348,
+    "netNewProductionValues": 0,
+    "heldWestLake": {
+      "reportingKey": "5823087abb3181dd595a259e",
+      "station": "0156",
+      "existingCombinedStation": "0159",
+      "reason": "different station and reporting range; shared label is non-additive"
+    },
+    "files": [
+      {
+        "path": "assets/village-precincts/2026-council-reporting-10005-plains.json",
+        "blob": "fd42ce756058a388c0f901dd4a55a16ec261d6e8"
+      },
+      {
+        "path": "assets/village-precincts/2026-council-reporting-10005-mountain.json",
+        "blob": "0042dcaffba39f04ce0632d8dda9305bdcf42bf8"
+      }
+    ],
+    "originalFormalRelease": 918
+  },
+  "unresolved": [
+    "Original-label scope, statutory boundaries and station-to-village mapping remain distinct.",
+    "No closure request. Restore provenance only; no duplicate intake of 87 groups or disaggregation of combined units.",
+    "Git blobs matched fixed branch without re-running untrusted archived scripts. Existing source workbooks and CLI scripts remain evidence, not production inputs."
+  ]
+}
