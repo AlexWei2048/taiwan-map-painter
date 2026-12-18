@@ -8890,6 +8890,223 @@
           }
         ]
       }
+    },
+    {
+      "number": 343,
+      "head": "3a9081028c74eb7e972dcec5f3827f1b0899f979",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex 授权的唯一正式发布执行者）",
+      "reviewId": "20261219-343-final-nine-regional-provincial-rosters-verified",
+      "reviewedAtMain": "f9e3e8d1eac6ce57606a0424610f4203df708fcd",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "regular:e0fccbf1e8075653d1a0097d",
+        "regular:365d1c11eae60aa35fe8f04f",
+        "regular:c162439f215086e9082722dd",
+        "regular:2be79fd152c71ad308d553d0",
+        "regular:12b7eb82252cdd903b0d98c0",
+        "regular:c2c1ad1cb20598b2a5773ce9",
+        "regular:f0f1bcaa05498443cf0ffdac",
+        "regular:2baf227dc3d349caf7fffba5",
+        "regular:efa536de0d35625b9ba7e937"
+      ],
+      "remaining": [],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "0f6eed30a1c8fa68f9da6d9c4cde258162e55e67"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "runtime",
+          "path": "index.html",
+          "blob": "1ef3fd9762c2e8374a8a030b9906b11346d43e30"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "ed404a15d32bf1797f263096383480339310ca4f"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-provincial-council.js",
+          "blob": "57de5c5ec7f2e1dbc803e0b7b396cdb4a5866287"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-provincial-council-1994-adjudications.json",
+          "blob": "ce210532af678d1b51e480d2adcff98bb3cb15e6"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-provincial-council-1994.json",
+          "blob": "ce812580a7159b099febee68f69bae2105071320"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-provincial-final-nine-rosters/atomic-name-intake.json",
+          "blob": "18a39188980ba00b8a2521802208490b4cf0871f"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-provincial-final-nine-rosters/atomic-name-reconciliation.json",
+          "blob": "7913a7f87be96d435483810a7bd67a12193f184d"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-provincial-final-nine-rosters/legacy-two-scalar-audit.json",
+          "blob": "47f0b984ffc92dd967964bf0c98357e94c618083"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-provincial-final-nine-rosters/raw/taipei-registration-name-excerpt.png",
+          "blob": "8de754faff73a4c5fe15dff0b26c2bfc7089a355"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-provincial-final-nine-rosters/registration-proof.json",
+          "blob": "ec1c0bed0fb2c998b2514afe18eebcb5e80d0520"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-provincial-final-nine-rosters/replay-atomic-name-intake.cjs",
+          "blob": "e8859bc46ae5be65b51c303d24e2ab6bc193c7ed"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-provincial-final-nine-rosters/research-package.json",
+          "blob": "59b679dfd787e4f74eb4d7b20bb616b8352f6e87"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-provincial-final-nine-rosters/roster.csv",
+          "blob": "1319c925efa894f33be887b251127ca7d3b6232f"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-provincial-final-nine-rosters/sources.json",
+          "blob": "fd7514836b1174ffdc2c3dc96d7131368984c921"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-provincial-final-nine-rosters/taipei-elected.csv",
+          "blob": "e6dd8f99563fc8f627c83d744da15fa38fb65530"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-provincial-final-nine-rosters/taipei-winners-original.pdf",
+          "blob": "924fb1998aacc74106f2b3e54e24fa634569d367"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-provincial-final-nine-rosters/two-name-candidate.json",
+          "blob": "e7a373e128f192dd45ce3bb53d091f4dd57be0ab"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-provincial-final-nine-rosters/two-name-reconciliation.json",
+          "blob": "e1f78d5cd153d486291eaa638d919d4fd1ea9cd4"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-provincial-final-nine-rosters/two-name-remaining.md",
+          "blob": "2106cf05320bd0d36ddebf8adefde7c1e80ddae1"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-provincial-final-nine-rosters/variants.json",
+          "blob": "9bba0033449ef1a28b9d07facd44ca309ebd001a"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-provincial-final-nine-rosters/verify-name-intake.py",
+          "blob": "2ce033f150517dd81d77e315a44bbe448daa7d36"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-provincial-final-nine-rosters/verify.py",
+          "blob": "58288a4a8af7f047e312901fa88f343a218f7c49"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261207-1994-provincial-final-nine-rosters.md",
+          "blob": "1525961d1552816ec2ea133de514978c12bf169e"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261219-pr343-regional-name-adjudication.json",
+          "blob": "5a4c32be7f0aaff2d9e8b0c9d19c2b71c0ff1ad0"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261219-pr343-scoped-closure.json",
+          "blob": "c080ff7f49bbce83fa0cdea65cab679167a0e0b8"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261219-pr343-scoped-closure-replay.cjs",
+          "blob": "18769dfd25ab1ecc04ac96c394138b399f33696d"
+        }
+      ],
+      "exclusions": [
+        "只结案 #343 的九个区域选区原公报、四名异文及台北当选核验，不关闭共享数据缺口或 #341/#342。",
+        "4 项明印「無」与 26 项空栏只按归档原貌保留，不据空栏裁定党籍。不新增票、统计、地图或逐所覆盖。"
+      ],
+      "release": {
+        "releasePR": 1079,
+        "releaseHead": "90036dcfe79224019a61a5a7cd44efffdb75dd61",
+        "mergeSha": "f9e3e8d1eac6ce57606a0424610f4203df708fcd",
+        "regressionRun": 50383094879,
+        "visualRun": 50383094954,
+        "pagesRun": 50387842069,
+        "verifyLiveRun": 50387844204
+      },
+      "review": {
+        "scopeProof": "reports/pr-backlog/20261219-pr343-scoped-closure.json",
+        "observations": {
+          "districts": 9,
+          "roster": 101,
+          "printedParty": 71,
+          "explicitNone": 4,
+          "blank": 26,
+          "taipeiWinners": 12,
+          "exactArchiveFiles": 18
+        },
+        "netNew": 0
+      }
     }
   ],
   "migrationNote": "Batch2 candidate after #982 live verification; two prior scopes refreshed, two partial indigenous station scopes added, preserve remaining tasks.; the two #982 station scopes use the exact new runtime blobs, independently reviewed as reporting-only changes and tested by stage run 49599152892. All four retain remaining work."
