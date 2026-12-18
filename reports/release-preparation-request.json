@@ -1,16 +1,20 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "20261218-842-889-namaxia-qingxiang-evidence",
-  "release": "release/20261218-842-889-namaxia-qingxiang-evidence",
-  "base": "c76056d3a4beb7723155b0b5826a387e38ffe443",
+  "reviewRevision": "20261218-403-closure-413-court-evidence",
+  "release": "release/20261218-403-closure-413-court-evidence",
+  "base": "276c27b0626ef9f3568b77430d2347efcbbdc724",
   "acceptedCandidates": [
     {
-      "commit": "fec37d300239ef53c6af50c99b70b78b62b752b3",
-      "scope": "#842/#889 那玛夏更正后7条与楠梓清翔里21条局部邻别变化原件定位；仅区划来源证据。"
+      "commit": "ae41c8e7318e8622296d190be4ccb8bf632f7a69",
+      "scope": "#403 限定结案凭证：9项现任已上线；3个原件、11个公开文件与运行时通过；22个依赖精确匹配。无正式数据净增。"
+    },
+    {
+      "commit": "34c3b7f90c016ba69c4a801d59bf018893c7b308",
+      "scope": "#413 尖石第283所法院转载文字冲突说明；不导入司法逐所数，不结案。"
     }
   ],
   "remaining": [
-    "不确认投开票所法定辖区、整邻对应或当届精确边界，不分配票数。",
-    "不关闭 #842 或 #889。"
+    "#403 异文曾榮鑑/曾榮斌仍保留在独立范围，不随此结案。",
+    "#413 仍需裁判书原书／原审勘验笔录与县选委会重行公告。"
   ]
 }

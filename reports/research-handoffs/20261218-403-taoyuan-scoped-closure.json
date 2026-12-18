@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "baselineMain": "c76056d3a4beb7723155b0b5826a387e38ffe443",
+  "researchPR": 403,
+  "researchHead": "96f47cc7f4910d23ba352d9c0c57d6357127fb23",
+  "adoptionPR": 404,
+  "adoptionMerge": "2eab9506ad82c40605062c8bbaf3f0dedfd21684",
+  "release": {
+    "releasePR": 1052,
+    "releaseHead": "a07f11bd5e0429a46e75fdc9a58f938ce745ef27",
+    "mergeSha": "c76056d3a4beb7723155b0b5826a387e38ffe443",
+    "regressionRun": 50254172224,
+    "visualRun": 50254172275,
+    "pagesRun": 50256458911,
+    "verifyLiveRun": 50256461427
+  },
+  "scope": "仅验收原桃园县1994年县议员5区9项现任=true（连续任期证据）；保留异文曾榮鑑/曾榮斌、任免表缺口及其他提名和结果问题；对本研究所交付9键无剩余。",
+  "threeSources": "以同期议会记录证明任期连续；不是投票日任免清册，不把政大、中选会或 TaiwanVotes 的缺项表述为无记录。",
+  "originals": [
+    {
+      "printedPage": 128,
+      "url": "https://tycc.digital.th.gov.tw/application.php?act=getimg&file=013z-12-08/013z-12-08-0132.jpg",
+      "sha256": "90c890ff9f8eb7ea1b7fcaaa3523781cd9e1fadd60b20a32003644cb0576beb3",
+      "expected": "90c890ff9f8eb7ea1b7fcaaa3523781cd9e1fadd60b20a32003644cb0576beb3",
+      "match": true,
+      "bytes": 95215
+    },
+    {
+      "printedPage": 1203,
+      "url": "https://tycc.digital.th.gov.tw/application.php?act=getimg&file=013z-12-08/013z-12-08-1213.jpg",
+      "sha256": "39841ffc211cf31fbfa290fe66ef815492eb222635d0e5e59e7afb68857d9e98",
+      "expected": "39841ffc211cf31fbfa290fe66ef815492eb222635d0e5e59e7afb68857d9e98",
+      "match": true,
+      "bytes": 92776
+    },
+    {
+      "printedPage": 26,
+      "url": "https://tycc.digital.th.gov.tw/application.php?act=getimg&file=013z-13-01/013z-13-01-0030.jpg",
+      "sha256": "bd9fda8d1805d4359dd80c607a65652810a3aa0c4d82747d9f10277f1c367fe3",
+      "expected": "bd9fda8d1805d4359dd80c607a65652810a3aa0c4d82747d9f10277f1c367fe3",
+      "match": true,
+      "bytes": 95442
+    }
+  ],
+  "publicExactFiles": {
+    "index.html": "98cfed744eb8b15184681afde3aea790b85c2bb456c7c544fa77fea1f5e9a14d",
+    "history-local.js": "1aee7fdc97c68a28d7ee55824ee73f89557317f11c536e4118b10a0d4ef0b596",
+    "history-query-cache.js": "1b0a6991f4dc06d59136a1f323cd314dc9ff748fce92d4c6d207fa9e9ab4dbd3",
+    "assets/opencc.js": "dd83e327be1845bf30cae59b5c4a365f2ea883fcf4934080caf340e356243707",
+    "assets/history-local-1994-council.json": "55a22d97775bb6429df1afd380e0b06cbfd3ffab7055f778b51a73c42f6bdadc",
+    "assets/history-local-council-supplement.json": "804c5cd34778b769689616426a11a1833c17f2c61d675fb4df1b602a5970d7ca",
+    "assets/history-local-1993.json": "b4c8e2a909f7ed2b89cc4bf078b500b14ff0e26af69d19feef8cc6096f2e4aca",
+    "sources/history-1994-changhua-council-profile.json": "020fd12dcad9d1dff3b1fdb786e072bb642106d27023c79d963738444607f76a",
+    "assets/history-local-1994.json": "69ad0a65e78375f9e290e92c9d4feb3f6c6f260928ab1f5fac0a313e3eabc774",
+    "assets/history-local-1998.json": "b355cc46b58fb106aeb4d40075918cf000336113e7b4acc91409441b36237072",
+    "assets/history-local-2002.json": "9de684adc7908ce03f26c894003526c2e840a67bdf0dcbabca53604f7eea35d4"
+  },
+  "requests": [
+    "assets/history-local-1994-council.json?v=20261218-chiayi1994-feng1",
+    "assets/history-local-1993.json?v=20261126-municipal-roster-v20261205-hsinchu-incumbent1",
+    "assets/history-local-1994.json?v=20261126-municipal-roster-v20261209-penghu-electorate1",
+    "assets/history-local-council-supplement.json?v=20261207-metro-quota-v7&provenance=20261217-chiayi-2014-quota",
+    "sources/history-1994-changhua-council-profile.json?v=1",
+    "assets/history-local-1998.json?v=20261126-municipal-roster-v5",
+    "assets/history-local-2002.json?v=20261126-municipal-roster-v8"
+  ],
+  "checked": [
+    {
+      "id": "1994-council-counties:桃园县:regional:第1选举区:12",
+      "votes": 6102,
+      "incumbent": true
+    },
+    {
+      "id": "1994-council-counties:桃园县:regional:第3选举区:4",
+      "votes": 4793,
+      "incumbent": true
+    },
+    {
+      "id": "1994-council-counties:桃园县:regional:第3选举区:5",
+      "votes": 7280,
+      "incumbent": true
+    },
+    {
+      "id": "1994-council-counties:桃园县:regional:第3选举区:7",
+      "votes": 5844,
+      "incumbent": true
+    },
+    {
+      "id": "1994-council-counties:桃园县:regional:第3选举区:11",
+      "votes": 7007,
+      "incumbent": true
+    },
+    {
+      "id": "1994-council-counties:桃园县:regional:第6选举区:6",
+      "votes": 5959,
+      "incumbent": true
+    },
+    {
+      "id": "1994-council-counties:桃园县:regional:第6选举区:13",
+      "votes": 6197,
+      "incumbent": true
+    },
+    {
+      "id": "1994-council-counties:桃园县:regional:第7选举区:9",
+      "votes": 5406,
+      "incumbent": true
+    },
+    {
+      "id": "1994-council-counties:桃园县:regional:第9选举区:5",
+      "votes": 6957,
+      "incumbent": true
+    }
+  ],
+  "scopeArchive": [
+    {
+      "path": "reports/research-handoffs/1994-taoyuan-council-prior-incumbency.md",
+      "blob": "cc5c0a861c1adddfd88a4beb02287e95cf0352f0"
+    },
+    {
+      "path": "sources/history-expansion/research/1994-taoyuan-council-prior-incumbency/evidence.json",
+      "blob": "05be5808c3ffa64fc3f02010b99cbae1b02db8df"
+    },
+    {
+      "path": "sources/history-expansion/research/1994-taoyuan-council-prior-incumbency/verify.py",
+      "blob": "4c57a6654d43fce94a22cb75831bc0894c637861"
+    }
+  ],
+  "remainingWithinSubmittedScope": [],
+  "unresolvedOutsideScope": [
+    "曾榮鑑/曾榮斌"
+  ],
+  "netNewFormalFields": 0
+}

@@ -1,0 +1,12 @@
+// Run in an empty work directory with the archived #403 evidence.json copied there. Downloads and checks public assets against baseline, then executes the published loader locally.
+const a=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),cp=require('node:child_process'),crypto=require('node:crypto');
+const B='c76056d3a4beb7723155b0b5826a387e38ffe443',R='AlexWei2048/taiwan-map-painter',base='https://alexwei2048.github.io/taiwan-map-painter/',raw='https://raw.githubusercontent.com/'+R+'/'+B+'/';
+const hashes={},sha=x=>crypto.createHash('sha256').update(x).digest('hex');
+function get(url){return cp.execFileSync('curl',['-fsSL','--retry','1','--max-time','20',url],{maxBuffer:15e6});}
+function verified(p){a.match(p,/^[a-zA-Z0-9._/-]+$/);a.ok(!p.includes('..'));if(hashes[p])return fs.readFileSync(p);const r=get(raw+p),l=get(base+p+'?review='+B);a.ok(r.equals(l),p+' public mismatch');hashes[p]=sha(l);fs.mkdirSync(path.dirname(p),{recursive:true});fs.writeFileSync(p,l);return l;}
+for(const p of ['index.html','history-local.js','history-query-cache.js','assets/opencc.js'])verified(p);
+const L=require(path.resolve('history-local.js')), e=require('./evidence.json');
+(async()=>{const requests=[];const data=await L.loadCycle(1994,'council',async u=>{requests.push(u);const p=u.split('?')[0];return {ok:true,json:async()=>JSON.parse(verified(p))};});
+const checked=e.recommendations.map(row=>{const c=data.candidacies.filter(x=>x.candidacy_id===row.recordId);a.equal(c.length,1,row.recordId);const x=c[0];a.deepEqual([x.candidate_name_official,x.votes,x.elected_official,x.incumbent_at_election,x.incumbent_source.source_url],[row.original_name,row.votes,true,true,e.pages[1].url]);const con=data.contests.find(y=>y.contest_id===x.contest_id);a.equal(con.election_date,e.polling_date);a.equal(con.ballots_cast,con.valid_votes+con.invalid_votes);a.equal(con.valid_votes,data.candidacies.filter(y=>y.contest_id===x.contest_id).reduce((sum,y)=>sum+y.votes,0));return {id:row.recordId,votes:x.votes,incumbent:x.incumbent_at_election};});
+a.equal(checked.length,9);a.ok(requests.some(x=>x.startsWith('assets/history-local-1994-council.json')));
+fs.writeFileSync('result403.json',JSON.stringify({baseline:B,hashes,checked,requests},null,2));console.log(JSON.stringify({checked:checked.length,districts:new Set(e.recommendations.map(x=>x.district)).size,hashes}));})().catch(e=>{console.error(e);process.exit(1)});

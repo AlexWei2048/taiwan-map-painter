@@ -8303,6 +8303,165 @@
         "netNew": 0,
         "closedScope": "533 + 6 原印组已上线；29零标签均有同票种正数合报，明确排除；未声称地图完成。"
       }
+    },
+    {
+      "number": 403,
+      "head": "96f47cc7f4910d23ba352d9c0c57d6357127fb23",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex 授权的唯一发布执行者）",
+      "reviewId": "20261218-403-taoyuan-nine-incumbents-verified",
+      "reviewedAtMain": "c76056d3a4beb7723155b0b5826a387e38ffe443",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "regular:9e8ed6512dc2fd36a6a79050",
+        "regular:944a14f7a1f2ee464ebb33b1",
+        "regular:981465816dc09e166d46288e",
+        "regular:0cef3b00711a75d460872ed3",
+        "regular:5713b328e26d0e29eba42788",
+        "regular:b26d5ebd1c70379d706e403a",
+        "regular:efa5475d506bf891e5430269",
+        "regular:43af24b4e4ca5e3aa8d3a731",
+        "regular:1b5c1b99a528d1f27b9687a4"
+      ],
+      "remaining": [],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "0f6eed30a1c8fa68f9da6d9c4cde258162e55e67"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-local.js",
+          "blob": "525262ba5bf7678524b09b89e25214019bb86536"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-query-cache.js",
+          "blob": "80c55c10c5d16823ceaca25f9c8a6280d8e5e912"
+        },
+        {
+          "kind": "runtime",
+          "path": "assets/opencc.js",
+          "blob": "7ca4093659eac98cdb6e271b46b3112ae9795389"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-1994-council.json",
+          "blob": "23f463973eebba50eb204cd186ee96d1b3d5d2ca"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-council-supplement.json",
+          "blob": "2439fe951552750a1f8863257eb906e431c8e630"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-1993.json",
+          "blob": "7b7bf1c90078d8a67ad05ce1362674d31e9eba18"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-1994-changhua-council-profile.json",
+          "blob": "d07b737646194d1725ddc0567ede9e6e4e1d4f5b"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-1994.json",
+          "blob": "125be3151d0321eabbbfb7b11a04b95b3efaf4ee"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-1998.json",
+          "blob": "c48d770280f510f24869cc3ca72f2f878215abdc"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-2002.json",
+          "blob": "9c25813d230886641d87b3914c833bc3b3d6869b"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261218-403-taoyuan-scoped-closure.json",
+          "blob": "644aa5bb052ade1317328689ab1778ce736fe582"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261218-403-taoyuan-scoped-closure.cjs",
+          "blob": "76c8d0ce5118828241dccafe5176b0976c1d376c"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/1994-taoyuan-council-prior-incumbency.md",
+          "blob": "cc5c0a861c1adddfd88a4beb02287e95cf0352f0"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-taoyuan-council-prior-incumbency/evidence.json",
+          "blob": "05be5808c3ffa64fc3f02010b99cbae1b02db8df"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-taoyuan-council-prior-incumbency/verify.py",
+          "blob": "4c57a6654d43fce94a22cb75831bc0894c637861"
+        }
+      ],
+      "release": {
+        "releasePR": 1052,
+        "releaseHead": "a07f11bd5e0429a46e75fdc9a58f938ce745ef27",
+        "mergeSha": "c76056d3a4beb7723155b0b5826a387e38ffe443",
+        "regressionRun": 50254172224,
+        "visualRun": 50254172275,
+        "pagesRun": 50256458911,
+        "verifyLiveRun": 50256461427
+      },
+      "review": {
+        "adoptionPR": 404,
+        "scopeProof": "reports/research-handoffs/20261218-403-taoyuan-scoped-closure.json",
+        "observations": {
+          "districts": 5,
+          "runtimeRows": 9,
+          "exactOriginalPages": 3,
+          "exactPublicFiles": 11
+        },
+        "netNew": 0
+      },
+      "exclusions": [
+        "仅验收原桃园县1994年县议员5区9项现任=true（连续任期证据）；保留异文曾榮鑑/曾榮斌、任免表缺口及其他提名和结果问题；对本研究所交付9键无剩余。"
+      ]
     }
   ],
   "migrationNote": "Batch2 candidate after #982 live verification; two prior scopes refreshed, two partial indigenous station scopes added, preserve remaining tasks.; the two #982 station scopes use the exact new runtime blobs, independently reviewed as reporting-only changes and tested by stage run 49599152892. All four retain remaining work."
