@@ -2080,6 +2080,34 @@
   "administrativeEvents": [
     {
       "id": "ntpc-2026-07-01-borough-reorganization",
+      "additionalNeighborhoodTransferEvidence": {
+        "scope": "listed_parts_of_neighborhoods_only",
+        "observedRelationCount": 72,
+        "groups": [
+          {
+            "town": "淡水區",
+            "researchPR": 835,
+            "observedRelationCount": 70,
+            "originalLocator": "sources/history-expansion/research/2026-new-taipei-tamsui-official-neighborhood-crosswalk/tamsui-observed-neighborhood-crosswalk.json"
+          },
+          {
+            "town": "板橋區",
+            "researchPR": 837,
+            "observedRelationCount": 1,
+            "originalLocator": "sources/history-expansion/research/2026-new-taipei-banqiao-sanchong-official-neighborhood-transfers/documented-partial-neighborhood-transfers.json"
+          },
+          {
+            "town": "三重區",
+            "researchPR": 837,
+            "observedRelationCount": 1,
+            "originalLocator": "sources/history-expansion/research/2026-new-taipei-banqiao-sanchong-official-neighborhood-transfers/documented-partial-neighborhood-transfers.json"
+          }
+        ],
+        "acceptanceReport": "reports/research-handoffs/20261218-835-837-neighborhood-acceptance.json",
+        "exactGeometry": false,
+        "legalPrecinctMapping": false,
+        "transferVotes": false
+      },
       "neighborhoodCrosswalkEvidence": {
         "scope": "listed_parts_of_neighborhoods_only",
         "town": "五股區",
