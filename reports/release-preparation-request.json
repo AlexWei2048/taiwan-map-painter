@@ -1,15 +1,17 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "20261218-889-gushan-yancheng-evidence",
-  "release": "release/20261218-889-gushan-yancheng-evidence",
-  "base": "c32dc5744c58aaf8fd49d2d0162329a1cc32c8e5",
+  "reviewRevision": "20261218-887-recount-evidence-archive",
+  "release": "release/20261218-887-recount-evidence-archive",
+  "base": "d63dfa4c61a5e007533c4048211c10dbca43d59c",
   "acceptedCandidates": [
     {
-      "commit": "fb7709d1853b19659338ea8162a4ea09646a14c6",
-      "scope": "#889 鼓山52＋盐埕13条原表列示的邻别对应；两个原档480页仅来源关系"
+      "commit": "7c6cb8645f777f1b7142b24fca64e0056464e73a",
+      "scope": "#887 固定研究 head 的 18 份公开证据、复现脚本与待核候选，原路径原 blob 归档；另含独立核验回执。仅档案，不入生产。"
     }
   ],
   "remaining": [
-    "不认证整邻、选民辖区或历史精确边界，不重新分配选票，不关闭 #889。"
+    "台中第4区重计逐所票表未公开；初计与司法合计不混用。",
+    "高雄桃源区 3,377 及来源已在 #999 采纳，不重录。",
+    "不结案 #887，不提交正式数据修正，不自动执行研究档案脚本。"
   ]
 }
