@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "baseMain": "a3c98d4bc26530f6eda06f34801d99e30fb13664",
+  "researchPR": 873,
+  "researchHead": "0c9079163642b930f1dd3abdb7bdd7629a633afd",
+  "relatedPR": 823,
+  "date": "2026-11-28",
+  "contest": "council:10010:07",
+  "town": "東石鄉",
+  "kind": "official_name_history_no_vote_allocation",
+  "sources": {
+    "nameRevision": {
+      "url": "https://www.stat.gov.tw/public/data/dgbas03/bs1/%E8%A1%8C%E6%94%BF%E5%8D%80%E5%9F%9F%E5%8F%8A%E6%9D%91%E9%87%8C%E4%BB%A3%E7%A2%BC/51031048271.pdf#page=1",
+      "locator": "89.8–90.7修訂表；嘉義縣東石鄉；1001009-010；原名及修訂名欄"
+    },
+    "stationNotice": {
+      "url": "https://web.cec.gov.tw/api/file/ff9ee718-06fc-453c-b627-55b47fd60918.pdf#page=18",
+      "locator": "第18頁：0346、0349一般設所欄，非山地選民分村票"
+    },
+    "returns": {
+      "url": "https://vote.cec.gov.tw/home/assets/all.zip",
+      "locator": "10010嘉義縣 縣表3-2，第7選舉區 397、400–401列"
+    }
+  },
+  "nameHistory": {
+    "codeAsPrinted": "1001009-010",
+    "prior": "下楫村",
+    "revised": "下揖村",
+    "scope": "administrative name continuity only; preserve original ballot labels"
+  },
+  "formalInputs": [
+    {
+      "path": "assets/village-precincts/2026-council-mountain-10010.json",
+      "blob": "47021593aa9b37b1794ad3e0df9d887c5b69d9a5"
+    },
+    {
+      "path": "assets/village-precincts/2026-council-reporting-10010-mountain.json",
+      "blob": "a88f4f880603463824b1421e75802a4c4fcda602"
+    }
+  ],
+  "fieldOrder": [
+    "registered_voters",
+    "ballots_cast",
+    "valid_votes",
+    "invalid_votes"
+  ],
+  "existingRows": [
+    {
+      "countyCode": "10010",
+      "contestId": "council:10010:07",
+      "station": "0346",
+      "townOfficial": "東石鄉",
+      "unitId": null,
+      "scopeStatus": "source_scope_only_no_village_assignment",
+      "originalVillageLabel": "下揖村",
+      "originalLabels": [
+        "下揖村"
+      ],
+      "sourceKey": "four",
+      "sourceLocator": {
+        "sheet": "第7選舉區",
+        "row": 397,
+        "continuationRows": []
+      },
+      "statistics": {
+        "valid_votes": 0,
+        "invalid_votes": 0,
+        "ballots_cast": 0,
+        "registered_voters": 0
+      },
+      "votes": [
+        [
+          "council:10010:07:001",
+          1,
+          0,
+          "D"
+        ]
+      ]
+    },
+    {
+      "countyCode": "10010",
+      "contestId": "council:10010:07",
+      "station": "0349",
+      "townOfficial": "東石鄉",
+      "unitId": null,
+      "scopeStatus": "source_multi_village_unsplit",
+      "originalVillageLabel": "下楫村、溪下村",
+      "originalLabels": [
+        "下楫村、",
+        "溪下村"
+      ],
+      "sourceKey": "four",
+      "sourceLocator": {
+        "sheet": "第7選舉區",
+        "row": 400,
+        "continuationRows": [
+          401
+        ]
+      },
+      "statistics": {
+        "valid_votes": 1,
+        "invalid_votes": 0,
+        "ballots_cast": 1,
+        "registered_voters": 7
+      },
+      "votes": [
+        [
+          "council:10010:07:001",
+          1,
+          1,
+          "D"
+        ]
+      ]
+    }
+  ],
+  "existingZeroReportingKey": "6869df6a1178fea1d2f18ddf",
+  "arithmeticControl": [
+    7,
+    1,
+    1,
+    0
+  ],
+  "disposition": "Keep existing 0346 zero and 0349 unsplit. No whole-village zero claim; do not add the two-station aggregate as a separate original unit."
+}
