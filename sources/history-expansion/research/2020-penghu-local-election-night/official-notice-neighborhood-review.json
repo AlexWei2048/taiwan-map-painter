@@ -1,0 +1,1700 @@
+{
+  "schemaVersion": 1,
+  "electionDate": "2020-01-11",
+  "county": "澎湖县",
+  "notice": {
+    "number": "澎選一字第1083150159號",
+    "dated": "2019-11-12",
+    "url": "https://web.cec.gov.tw/api/file/a1bf07b9-7bd0-4646-871c-912277660c04.pdf",
+    "sha256": "48fd41fff9bea8a769bfaf826fc6b146cf0a3092436c70d50662af7e2e1b8af8",
+    "pdfPages": [
+      1,
+      2
+    ],
+    "appliesTo": [
+      "president",
+      "legislative"
+    ],
+    "pageLocator": "实体PDF第2页，左栏第1–60所、右栏第61–119所，取所辖邻别列，不取地址或备注推断。"
+  },
+  "priorReview": {
+    "pr": 379,
+    "head": "c6151a797beab7f0d341decdc6a7891da4cfa1c8",
+    "comment": "https://github.com/AlexWei2048/taiwan-map-painter/pull/379#issuecomment-7786598634",
+    "priorCsvSha256": "febbee185fa130b993ed09549249d5bd63884ee0c8e3cd70ea869080b092c832"
+  },
+  "summary": {
+    "noticeRows": 119,
+    "matchedReturnLabels": 119,
+    "unresolvedReturnLabels": 0,
+    "priorRangeCorrections": 6,
+    "expandedNeighborNumbers": 1402,
+    "expandedUniqueNoticeVillageNeighborKeys": 1402
+  },
+  "remaining": [
+    "0049的里名与1–15邻来自同届公告，票表两票种里名一致；保留此前低清图误读以便追溯。",
+    "只记2019-11-12盖印公告的原列内容，未确认后续改行公告或生产村里代码，不改变现行映射、历史边界或票数。"
+  ],
+  "stations": [
+    {
+      "station": "0001",
+      "town": "马公市",
+      "noticeVillageLabel": "復興里",
+      "returnsVillageLabel": "復興里",
+      "neighborRanges": [
+        [
+          1,
+          12
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0002",
+      "town": "马公市",
+      "noticeVillageLabel": "長安里",
+      "returnsVillageLabel": "長安里",
+      "neighborRanges": [
+        [
+          1,
+          19
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0003",
+      "town": "马公市",
+      "noticeVillageLabel": "中央里",
+      "returnsVillageLabel": "中央里",
+      "neighborRanges": [
+        [
+          1,
+          16
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0004",
+      "town": "马公市",
+      "noticeVillageLabel": "啟明里",
+      "returnsVillageLabel": "啟明里",
+      "neighborRanges": [
+        [
+          1,
+          25
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0005",
+      "town": "马公市",
+      "noticeVillageLabel": "重慶里",
+      "returnsVillageLabel": "重慶里",
+      "neighborRanges": [
+        [
+          1,
+          33
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0006",
+      "town": "马公市",
+      "noticeVillageLabel": "中興里",
+      "returnsVillageLabel": "中興里",
+      "neighborRanges": [
+        [
+          1,
+          19
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0007",
+      "town": "马公市",
+      "noticeVillageLabel": "光復里",
+      "returnsVillageLabel": "光復里",
+      "neighborRanges": [
+        [
+          1,
+          15
+        ],
+        [
+          29,
+          29
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0008",
+      "town": "马公市",
+      "noticeVillageLabel": "光復里",
+      "returnsVillageLabel": "光復里",
+      "neighborRanges": [
+        [
+          16,
+          28
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0009",
+      "town": "马公市",
+      "noticeVillageLabel": "光明里",
+      "returnsVillageLabel": "光明里",
+      "neighborRanges": [
+        [
+          1,
+          33
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0010",
+      "town": "马公市",
+      "noticeVillageLabel": "光榮里",
+      "returnsVillageLabel": "光榮里",
+      "neighborRanges": [
+        [
+          1,
+          8
+        ],
+        [
+          31,
+          33
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0011",
+      "town": "马公市",
+      "noticeVillageLabel": "光榮里",
+      "returnsVillageLabel": "光榮里",
+      "neighborRanges": [
+        [
+          10,
+          19
+        ],
+        [
+          24,
+          24
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0012",
+      "town": "马公市",
+      "noticeVillageLabel": "光榮里",
+      "returnsVillageLabel": "光榮里",
+      "neighborRanges": [
+        [
+          9,
+          9
+        ],
+        [
+          20,
+          23
+        ],
+        [
+          25,
+          30
+        ],
+        [
+          34,
+          34
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0013",
+      "town": "马公市",
+      "noticeVillageLabel": "朝陽里",
+      "returnsVillageLabel": "朝陽里",
+      "neighborRanges": [
+        [
+          1,
+          10
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0014",
+      "town": "马公市",
+      "noticeVillageLabel": "朝陽里",
+      "returnsVillageLabel": "朝陽里",
+      "neighborRanges": [
+        [
+          11,
+          18
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0015",
+      "town": "马公市",
+      "noticeVillageLabel": "朝陽里",
+      "returnsVillageLabel": "朝陽里",
+      "neighborRanges": [
+        [
+          19,
+          28
+        ],
+        [
+          30,
+          30
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0016",
+      "town": "马公市",
+      "noticeVillageLabel": "朝陽里",
+      "returnsVillageLabel": "朝陽里",
+      "neighborRanges": [
+        [
+          29,
+          29
+        ],
+        [
+          31,
+          37
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0017",
+      "town": "马公市",
+      "noticeVillageLabel": "陽明里",
+      "returnsVillageLabel": "陽明里",
+      "neighborRanges": [
+        [
+          1,
+          16
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0018",
+      "town": "马公市",
+      "noticeVillageLabel": "陽明里",
+      "returnsVillageLabel": "陽明里",
+      "neighborRanges": [
+        [
+          17,
+          28
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0019",
+      "town": "马公市",
+      "noticeVillageLabel": "重光里",
+      "returnsVillageLabel": "重光里",
+      "neighborRanges": [
+        [
+          1,
+          13
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0020",
+      "town": "马公市",
+      "noticeVillageLabel": "西衛里",
+      "returnsVillageLabel": "西衛里",
+      "neighborRanges": [
+        [
+          1,
+          9
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0021",
+      "town": "马公市",
+      "noticeVillageLabel": "西衛里",
+      "returnsVillageLabel": "西衛里",
+      "neighborRanges": [
+        [
+          10,
+          18
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0022",
+      "town": "马公市",
+      "noticeVillageLabel": "西衛里",
+      "returnsVillageLabel": "西衛里",
+      "neighborRanges": [
+        [
+          19,
+          26
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0023",
+      "town": "马公市",
+      "noticeVillageLabel": "西衛里",
+      "returnsVillageLabel": "西衛里",
+      "neighborRanges": [
+        [
+          27,
+          30
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0024",
+      "town": "马公市",
+      "noticeVillageLabel": "西文里",
+      "returnsVillageLabel": "西文里",
+      "neighborRanges": [
+        [
+          1,
+          9
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0025",
+      "town": "马公市",
+      "noticeVillageLabel": "西文里",
+      "returnsVillageLabel": "西文里",
+      "neighborRanges": [
+        [
+          10,
+          18
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0026",
+      "town": "马公市",
+      "noticeVillageLabel": "西文里",
+      "returnsVillageLabel": "西文里",
+      "neighborRanges": [
+        [
+          19,
+          24
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0027",
+      "town": "马公市",
+      "noticeVillageLabel": "東文里",
+      "returnsVillageLabel": "東文里",
+      "neighborRanges": [
+        [
+          1,
+          6
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0028",
+      "town": "马公市",
+      "noticeVillageLabel": "東文里",
+      "returnsVillageLabel": "東文里",
+      "neighborRanges": [
+        [
+          7,
+          13
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0029",
+      "town": "马公市",
+      "noticeVillageLabel": "東文里",
+      "returnsVillageLabel": "東文里",
+      "neighborRanges": [
+        [
+          14,
+          18
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0030",
+      "town": "马公市",
+      "noticeVillageLabel": "案山里",
+      "returnsVillageLabel": "案山里",
+      "neighborRanges": [
+        [
+          1,
+          11
+        ],
+        [
+          22,
+          23
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0031",
+      "town": "马公市",
+      "noticeVillageLabel": "案山里",
+      "returnsVillageLabel": "案山里",
+      "neighborRanges": [
+        [
+          12,
+          21
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0032",
+      "town": "马公市",
+      "noticeVillageLabel": "光華里",
+      "returnsVillageLabel": "光華里",
+      "neighborRanges": [
+        [
+          1,
+          15
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0033",
+      "town": "马公市",
+      "noticeVillageLabel": "前寮里",
+      "returnsVillageLabel": "前寮里",
+      "neighborRanges": [
+        [
+          1,
+          8
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0034",
+      "town": "马公市",
+      "noticeVillageLabel": "石泉里",
+      "returnsVillageLabel": "石泉里",
+      "neighborRanges": [
+        [
+          1,
+          9
+        ],
+        [
+          17,
+          17
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0035",
+      "town": "马公市",
+      "noticeVillageLabel": "石泉里",
+      "returnsVillageLabel": "石泉里",
+      "neighborRanges": [
+        [
+          10,
+          16
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0036",
+      "town": "马公市",
+      "noticeVillageLabel": "菜園里",
+      "returnsVillageLabel": "菜園里",
+      "neighborRanges": [
+        [
+          1,
+          8
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0037",
+      "town": "马公市",
+      "noticeVillageLabel": "東衛里",
+      "returnsVillageLabel": "東衛里",
+      "neighborRanges": [
+        [
+          1,
+          12
+        ],
+        [
+          20,
+          20
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0038",
+      "town": "马公市",
+      "noticeVillageLabel": "東衛里",
+      "returnsVillageLabel": "東衛里",
+      "neighborRanges": [
+        [
+          13,
+          19
+        ],
+        [
+          21,
+          21
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0039",
+      "town": "马公市",
+      "noticeVillageLabel": "安宅里",
+      "returnsVillageLabel": "安宅里",
+      "neighborRanges": [
+        [
+          1,
+          11
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0040",
+      "town": "马公市",
+      "noticeVillageLabel": "興仁里",
+      "returnsVillageLabel": "興仁里",
+      "neighborRanges": [
+        [
+          1,
+          14
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0041",
+      "town": "马公市",
+      "noticeVillageLabel": "烏崁里",
+      "returnsVillageLabel": "烏崁里",
+      "neighborRanges": [
+        [
+          1,
+          13
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0042",
+      "town": "马公市",
+      "noticeVillageLabel": "鐵線里",
+      "returnsVillageLabel": "鐵線里",
+      "neighborRanges": [
+        [
+          1,
+          7
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0043",
+      "town": "马公市",
+      "noticeVillageLabel": "鎖港里",
+      "returnsVillageLabel": "鎖港里",
+      "neighborRanges": [
+        [
+          1,
+          13
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0044",
+      "town": "马公市",
+      "noticeVillageLabel": "鎖港里",
+      "returnsVillageLabel": "鎖港里",
+      "neighborRanges": [
+        [
+          14,
+          27
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0045",
+      "town": "马公市",
+      "noticeVillageLabel": "山水里",
+      "returnsVillageLabel": "山水里",
+      "neighborRanges": [
+        [
+          1,
+          12
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0046",
+      "town": "马公市",
+      "noticeVillageLabel": "山水里",
+      "returnsVillageLabel": "山水里",
+      "neighborRanges": [
+        [
+          13,
+          22
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0047",
+      "town": "马公市",
+      "noticeVillageLabel": "五德里",
+      "returnsVillageLabel": "五德里",
+      "neighborRanges": [
+        [
+          1,
+          8
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0048",
+      "town": "马公市",
+      "noticeVillageLabel": "井垵里",
+      "returnsVillageLabel": "井垵里",
+      "neighborRanges": [
+        [
+          1,
+          7
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0049",
+      "town": "马公市",
+      "noticeVillageLabel": "嵵裡里",
+      "returnsVillageLabel": "嵵裡里",
+      "neighborRanges": [
+        [
+          1,
+          15
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree",
+      "noticeLabelEarlierLowResolutionReading": "時裡里",
+      "labelRecovery": {
+        "noticeLocator": "PDF物理第2页左栏第49列，按360dpi放大，第一字上部为山、下部为時，写作嵵（U+5D75）；非時（U+6642），也非草字头的蒔（U+8494）。",
+        "ballotReturns": {
+          "president": {
+            "url": "https://web.cec.gov.tw/api/file/265b69fb-c7f4-484c-b1e0-122e4a123cf4.pdf",
+            "sha256": "77ca4fbad83b28b9cecdd2f5a276c51fa567dc1d1da67a93a83b19a560d673b6",
+            "pdfPage": 2,
+            "station": 49,
+            "label": "嵵裡里"
+          },
+          "regional": {
+            "url": "https://web.cec.gov.tw/api/file/d50b1ff2-547e-4187-a489-f3f3fd05a3da.pdf",
+            "sha256": "098d316172eb5d037ec86355cf94bb3ef76341fa283c61b3875043c935bcce2d",
+            "pdfPage": 2,
+            "station": 49,
+            "label": "嵵裡里"
+          }
+        },
+        "contemporaryRegister": {
+          "url": "https://www.penghu.gov.tw/uploaddowndoc?file=unit01%2F202001061801430.pdf&filedisplay=4-2.108%E5%B9%B412%E6%9C%88-%E6%88%B6%E6%95%B8%E5%8F%8A%E4%BA%BA%E5%8F%A3%E6%95%B8%E7%B5%B1%E8%A8%88%E8%A1%A8.pdf&flag=doc#page=1",
+          "locator": "2019年12月底户数及人口数统计表第1页，马公市第2栏列嵵裡；仅作原时期行政地名旁证，不能证明投开票所辖邻。",
+          "retrieval": "县府原文件直连返回503；可检索页面的可读文本相符，不作为已核文件指纹。"
+        }
+      }
+    },
+    {
+      "station": "0050",
+      "town": "马公市",
+      "noticeVillageLabel": "風櫃里",
+      "returnsVillageLabel": "風櫃里",
+      "neighborRanges": [
+        [
+          1,
+          18
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0051",
+      "town": "马公市",
+      "noticeVillageLabel": "虎井里",
+      "returnsVillageLabel": "虎井里",
+      "neighborRanges": [
+        [
+          1,
+          17
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0052",
+      "town": "马公市",
+      "noticeVillageLabel": "桶盤里",
+      "returnsVillageLabel": "桶盤里",
+      "neighborRanges": [
+        [
+          1,
+          8
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0053",
+      "town": "湖西乡",
+      "noticeVillageLabel": "湖西村",
+      "returnsVillageLabel": "湖西村",
+      "neighborRanges": [
+        [
+          1,
+          16
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0054",
+      "town": "湖西乡",
+      "noticeVillageLabel": "湖東村",
+      "returnsVillageLabel": "湖東村",
+      "neighborRanges": [
+        [
+          1,
+          6
+        ]
+      ],
+      "replacesEarlierTranscription": [
+        [
+          1,
+          8
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0055",
+      "town": "湖西乡",
+      "noticeVillageLabel": "青螺村",
+      "returnsVillageLabel": "青螺村",
+      "neighborRanges": [
+        [
+          1,
+          8
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0056",
+      "town": "湖西乡",
+      "noticeVillageLabel": "白坑村",
+      "returnsVillageLabel": "白坑村",
+      "neighborRanges": [
+        [
+          1,
+          5
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0057",
+      "town": "湖西乡",
+      "noticeVillageLabel": "南寮村",
+      "returnsVillageLabel": "南寮村",
+      "neighborRanges": [
+        [
+          1,
+          19
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0058",
+      "town": "湖西乡",
+      "noticeVillageLabel": "北寮村",
+      "returnsVillageLabel": "北寮村",
+      "neighborRanges": [
+        [
+          1,
+          7
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0059",
+      "town": "湖西乡",
+      "noticeVillageLabel": "紅羅村",
+      "returnsVillageLabel": "紅羅村",
+      "neighborRanges": [
+        [
+          1,
+          12
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0060",
+      "town": "湖西乡",
+      "noticeVillageLabel": "西溪村",
+      "returnsVillageLabel": "西溪村",
+      "neighborRanges": [
+        [
+          1,
+          14
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0061",
+      "town": "湖西乡",
+      "noticeVillageLabel": "成功村",
+      "returnsVillageLabel": "成功村",
+      "neighborRanges": [
+        [
+          1,
+          10
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0062",
+      "town": "湖西乡",
+      "noticeVillageLabel": "東石村",
+      "returnsVillageLabel": "東石村",
+      "neighborRanges": [
+        [
+          1,
+          5
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0063",
+      "town": "湖西乡",
+      "noticeVillageLabel": "沙港村",
+      "returnsVillageLabel": "沙港村",
+      "neighborRanges": [
+        [
+          1,
+          20
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0064",
+      "town": "湖西乡",
+      "noticeVillageLabel": "中西村",
+      "returnsVillageLabel": "中西村",
+      "neighborRanges": [
+        [
+          1,
+          7
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0065",
+      "town": "湖西乡",
+      "noticeVillageLabel": "鼎灣村",
+      "returnsVillageLabel": "鼎灣村",
+      "neighborRanges": [
+        [
+          1,
+          6
+        ]
+      ],
+      "replacesEarlierTranscription": [
+        [
+          1,
+          8
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0066",
+      "town": "湖西乡",
+      "noticeVillageLabel": "潭邊村",
+      "returnsVillageLabel": "潭邊村",
+      "neighborRanges": [
+        [
+          1,
+          6
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0067",
+      "town": "湖西乡",
+      "noticeVillageLabel": "許家村",
+      "returnsVillageLabel": "許家村",
+      "neighborRanges": [
+        [
+          1,
+          6
+        ]
+      ],
+      "replacesEarlierTranscription": [
+        [
+          1,
+          8
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0068",
+      "town": "湖西乡",
+      "noticeVillageLabel": "城北村",
+      "returnsVillageLabel": "城北村",
+      "neighborRanges": [
+        [
+          1,
+          8
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0069",
+      "town": "湖西乡",
+      "noticeVillageLabel": "太武村",
+      "returnsVillageLabel": "太武村",
+      "neighborRanges": [
+        [
+          1,
+          4
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0070",
+      "town": "湖西乡",
+      "noticeVillageLabel": "隘門村",
+      "returnsVillageLabel": "隘門村",
+      "neighborRanges": [
+        [
+          1,
+          18
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0071",
+      "town": "湖西乡",
+      "noticeVillageLabel": "林投村",
+      "returnsVillageLabel": "林投村",
+      "neighborRanges": [
+        [
+          1,
+          13
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0072",
+      "town": "湖西乡",
+      "noticeVillageLabel": "尖山村",
+      "returnsVillageLabel": "尖山村",
+      "neighborRanges": [
+        [
+          1,
+          10
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0073",
+      "town": "湖西乡",
+      "noticeVillageLabel": "龍門村",
+      "returnsVillageLabel": "龍門村",
+      "neighborRanges": [
+        [
+          1,
+          10
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0074",
+      "town": "湖西乡",
+      "noticeVillageLabel": "龍門村",
+      "returnsVillageLabel": "龍門村",
+      "neighborRanges": [
+        [
+          11,
+          20
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0075",
+      "town": "湖西乡",
+      "noticeVillageLabel": "菓葉村",
+      "returnsVillageLabel": "菓葉村",
+      "neighborRanges": [
+        [
+          1,
+          18
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0076",
+      "town": "白沙乡",
+      "noticeVillageLabel": "中屯村",
+      "returnsVillageLabel": "中屯村",
+      "neighborRanges": [
+        [
+          1,
+          11
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0077",
+      "town": "白沙乡",
+      "noticeVillageLabel": "講美村",
+      "returnsVillageLabel": "講美村",
+      "neighborRanges": [
+        [
+          1,
+          15
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0078",
+      "town": "白沙乡",
+      "noticeVillageLabel": "城前村",
+      "returnsVillageLabel": "城前村",
+      "neighborRanges": [
+        [
+          1,
+          6
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0079",
+      "town": "白沙乡",
+      "noticeVillageLabel": "鎮海村",
+      "returnsVillageLabel": "鎮海村",
+      "neighborRanges": [
+        [
+          1,
+          8
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0080",
+      "town": "白沙乡",
+      "noticeVillageLabel": "港子村",
+      "returnsVillageLabel": "港子村",
+      "neighborRanges": [
+        [
+          1,
+          10
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0081",
+      "town": "白沙乡",
+      "noticeVillageLabel": "岐頭村",
+      "returnsVillageLabel": "岐頭村",
+      "neighborRanges": [
+        [
+          1,
+          6
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0082",
+      "town": "白沙乡",
+      "noticeVillageLabel": "小赤村",
+      "returnsVillageLabel": "小赤村",
+      "neighborRanges": [
+        [
+          1,
+          6
+        ]
+      ],
+      "replacesEarlierTranscription": [
+        [
+          1,
+          4
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0083",
+      "town": "白沙乡",
+      "noticeVillageLabel": "赤崁村",
+      "returnsVillageLabel": "赤崁村",
+      "neighborRanges": [
+        [
+          1,
+          10
+        ],
+        [
+          22,
+          22
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0084",
+      "town": "白沙乡",
+      "noticeVillageLabel": "赤崁村",
+      "returnsVillageLabel": "赤崁村",
+      "neighborRanges": [
+        [
+          11,
+          21
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0085",
+      "town": "白沙乡",
+      "noticeVillageLabel": "瓦硐村",
+      "returnsVillageLabel": "瓦硐村",
+      "neighborRanges": [
+        [
+          1,
+          10
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0086",
+      "town": "白沙乡",
+      "noticeVillageLabel": "後寮村",
+      "returnsVillageLabel": "後寮村",
+      "neighborRanges": [
+        [
+          1,
+          23
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0087",
+      "town": "白沙乡",
+      "noticeVillageLabel": "通梁村",
+      "returnsVillageLabel": "通梁村",
+      "neighborRanges": [
+        [
+          1,
+          20
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0088",
+      "town": "白沙乡",
+      "noticeVillageLabel": "吉貝村",
+      "returnsVillageLabel": "吉貝村",
+      "neighborRanges": [
+        [
+          1,
+          20
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0089",
+      "town": "白沙乡",
+      "noticeVillageLabel": "鳥嶼村",
+      "returnsVillageLabel": "鳥嶼村",
+      "neighborRanges": [
+        [
+          1,
+          10
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0090",
+      "town": "白沙乡",
+      "noticeVillageLabel": "員貝村",
+      "returnsVillageLabel": "員貝村",
+      "neighborRanges": [
+        [
+          1,
+          6
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0091",
+      "town": "白沙乡",
+      "noticeVillageLabel": "大倉村",
+      "returnsVillageLabel": "大倉村",
+      "neighborRanges": [
+        [
+          1,
+          6
+        ]
+      ],
+      "replacesEarlierTranscription": [
+        [
+          1,
+          8
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0092",
+      "town": "西屿乡",
+      "noticeVillageLabel": "橫礁村",
+      "returnsVillageLabel": "橫礁村",
+      "neighborRanges": [
+        [
+          1,
+          6
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0093",
+      "town": "西屿乡",
+      "noticeVillageLabel": "合界村",
+      "returnsVillageLabel": "合界村",
+      "neighborRanges": [
+        [
+          1,
+          14
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0094",
+      "town": "西屿乡",
+      "noticeVillageLabel": "竹灣村",
+      "returnsVillageLabel": "竹灣村",
+      "neighborRanges": [
+        [
+          1,
+          27
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0095",
+      "town": "西屿乡",
+      "noticeVillageLabel": "小門村",
+      "returnsVillageLabel": "小門村",
+      "neighborRanges": [
+        [
+          1,
+          6
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0096",
+      "town": "西屿乡",
+      "noticeVillageLabel": "大池村",
+      "returnsVillageLabel": "大池村",
+      "neighborRanges": [
+        [
+          1,
+          13
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0097",
+      "town": "西屿乡",
+      "noticeVillageLabel": "二崁村",
+      "returnsVillageLabel": "二崁村",
+      "neighborRanges": [
+        [
+          1,
+          6
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0098",
+      "town": "西屿乡",
+      "noticeVillageLabel": "池東村",
+      "returnsVillageLabel": "池東村",
+      "neighborRanges": [
+        [
+          1,
+          13
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0099",
+      "town": "西屿乡",
+      "noticeVillageLabel": "池西村",
+      "returnsVillageLabel": "池西村",
+      "neighborRanges": [
+        [
+          1,
+          14
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0100",
+      "town": "西屿乡",
+      "noticeVillageLabel": "赤馬村",
+      "returnsVillageLabel": "赤馬村",
+      "neighborRanges": [
+        [
+          1,
+          15
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0101",
+      "town": "西屿乡",
+      "noticeVillageLabel": "內垵村",
+      "returnsVillageLabel": "內垵村",
+      "neighborRanges": [
+        [
+          1,
+          18
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0102",
+      "town": "西屿乡",
+      "noticeVillageLabel": "外垵村",
+      "returnsVillageLabel": "外垵村",
+      "neighborRanges": [
+        [
+          1,
+          17
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0103",
+      "town": "西屿乡",
+      "noticeVillageLabel": "外垵村",
+      "returnsVillageLabel": "外垵村",
+      "neighborRanges": [
+        [
+          18,
+          35
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0104",
+      "town": "望安乡",
+      "noticeVillageLabel": "東安村",
+      "returnsVillageLabel": "東安村",
+      "neighborRanges": [
+        [
+          1,
+          11
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0105",
+      "town": "望安乡",
+      "noticeVillageLabel": "西安村",
+      "returnsVillageLabel": "西安村",
+      "neighborRanges": [
+        [
+          1,
+          12
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0106",
+      "town": "望安乡",
+      "noticeVillageLabel": "中社村",
+      "returnsVillageLabel": "中社村",
+      "neighborRanges": [
+        [
+          1,
+          20
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0107",
+      "town": "望安乡",
+      "noticeVillageLabel": "水垵村",
+      "returnsVillageLabel": "水垵村",
+      "neighborRanges": [
+        [
+          1,
+          20
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0108",
+      "town": "望安乡",
+      "noticeVillageLabel": "將軍村",
+      "returnsVillageLabel": "將軍村",
+      "neighborRanges": [
+        [
+          1,
+          7
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0109",
+      "town": "望安乡",
+      "noticeVillageLabel": "將軍村",
+      "returnsVillageLabel": "將軍村",
+      "neighborRanges": [
+        [
+          8,
+          21
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0110",
+      "town": "望安乡",
+      "noticeVillageLabel": "東吉村",
+      "returnsVillageLabel": "東吉村",
+      "neighborRanges": [
+        [
+          1,
+          21
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0111",
+      "town": "望安乡",
+      "noticeVillageLabel": "東坪村",
+      "returnsVillageLabel": "東坪村",
+      "neighborRanges": [
+        [
+          1,
+          9
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0112",
+      "town": "望安乡",
+      "noticeVillageLabel": "西坪村",
+      "returnsVillageLabel": "西坪村",
+      "neighborRanges": [
+        [
+          1,
+          6
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0113",
+      "town": "望安乡",
+      "noticeVillageLabel": "花嶼村",
+      "returnsVillageLabel": "花嶼村",
+      "neighborRanges": [
+        [
+          1,
+          8
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0114",
+      "town": "七美乡",
+      "noticeVillageLabel": "東湖村",
+      "returnsVillageLabel": "東湖村",
+      "neighborRanges": [
+        [
+          1,
+          10
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0115",
+      "town": "七美乡",
+      "noticeVillageLabel": "西湖村",
+      "returnsVillageLabel": "西湖村",
+      "neighborRanges": [
+        [
+          1,
+          10
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0116",
+      "town": "七美乡",
+      "noticeVillageLabel": "中和村",
+      "returnsVillageLabel": "中和村",
+      "neighborRanges": [
+        [
+          1,
+          10
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0117",
+      "town": "七美乡",
+      "noticeVillageLabel": "平和村",
+      "returnsVillageLabel": "平和村",
+      "neighborRanges": [
+        [
+          1,
+          10
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0118",
+      "town": "七美乡",
+      "noticeVillageLabel": "海豐村",
+      "returnsVillageLabel": "海豐村",
+      "neighborRanges": [
+        [
+          1,
+          10
+        ]
+      ],
+      "replacesEarlierTranscription": [
+        [
+          1,
+          8
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    },
+    {
+      "station": "0119",
+      "town": "七美乡",
+      "noticeVillageLabel": "南港村",
+      "returnsVillageLabel": "南港村",
+      "neighborRanges": [
+        [
+          1,
+          11
+        ]
+      ],
+      "status": "original-notice-and-return-label-agree"
+    }
+  ]
+}

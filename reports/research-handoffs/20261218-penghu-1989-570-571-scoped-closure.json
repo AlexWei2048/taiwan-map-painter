@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "baselineMain": "df86c90178ce32a422c8543f550b69f5c747c4df",
+  "release": {
+    "releasePR": 1070,
+    "releaseHead": "3ed723c132e2b07446316e3907ea55f08d40f072",
+    "mergeSha": "75635b5a74ef0c2a3a9d094f9500dd737364add3",
+    "regressionRun": 50319421288,
+    "visualRun": 50319421346,
+    "pagesRun": 50321681814,
+    "verifyLiveRun": 50321798583
+  },
+  "original": {
+    "source": "建國日報",
+    "date": "1989-12-03",
+    "printedPage": 7,
+    "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb198912/pb19891203_07.jpg",
+    "sha256": "1a5e21539c97b4c28b3cb90ab602c4dbc5c0c313aeaa83175629cdfc52332c81",
+    "verified": true,
+    "kind": "contemporary press"
+  },
+  "liveCheckedRevision": "df86c90178ce32a422c8543f550b69f5c747c4df",
+  "exactPublicFiles": [
+    {
+      "path": "assets/historical-election-returns/1989-penghu-legislative-regional-partial.json",
+      "gitBlob": "0bace39353d07d637919a8d73349404d80b168bf"
+    },
+    {
+      "path": "assets/historical-election-returns/1989-penghu-provincial-council-regional-partial.json",
+      "gitBlob": "6f04d8ebdfedf9c0fce79fdd4e1b44c32d5f9fff"
+    },
+    {
+      "path": "history-early-workspace.js",
+      "gitBlob": "f1eb4a0faa72d466aabb929708fb4f00bf8ca5d3"
+    },
+    {
+      "path": "history-core.js",
+      "gitBlob": "c0a680f24ea2671391567fa1bf2b314edb418e6e"
+    },
+    {
+      "path": "election-core.js",
+      "gitBlob": "cec2b1d4b01ba81238ee72fb6ea9c3131b779ab5"
+    },
+    {
+      "path": "history-query-cache.js",
+      "gitBlob": "80c55c10c5d16823ceaca25f9c8a6280d8e5e912"
+    }
+  ],
+  "checkedDownloadScope": "Both regional ballots show only the county-level partial five-town download; other map scopes do not return the archive.",
+  "research": [
+    {
+      "number": 570,
+      "head": "5fe4f894a1735f50ee252b25c54efaa35d8e3dcc",
+      "checks": [
+        {
+          "town": "白沙鄉",
+          "scope": "64–78",
+          "stations": 15,
+          "candidateCells": 60,
+          "sums": [
+            1927,
+            632,
+            2392,
+            1999
+          ]
+        },
+        {
+          "town": "西嶼鄉",
+          "scope": "79–90",
+          "stations": 12,
+          "candidateCells": 48,
+          "sums": [
+            1197,
+            399,
+            2902,
+            1060
+          ]
+        }
+      ],
+      "affectedFiles": [
+        {
+          "path": "reports/research-handoffs/20261209-penghu-1989-baisha-xiyu-returns.md",
+          "blob": "8a8c1e543ed3139aaa81393a92dca30b6f835486"
+        },
+        {
+          "path": "sources/history-expansion/research/20261209-penghu-1989-baisha-xiyu-returns/evidence.json",
+          "blob": "420fd465ec046cc868292c44eb577b03b0a09baf"
+        },
+        {
+          "path": "sources/history-expansion/research/20261209-penghu-1989-baisha-xiyu-returns/verify.py",
+          "blob": "ebc7d4eb3556883ccbc1d664cafd464a14f7200a"
+        }
+      ],
+      "taskKeys": [
+        "regular:e5a09525aed150939e1c8066",
+        "regular:ba1c46bd2b02c53f5c2dabfd"
+      ]
+    },
+    {
+      "number": 571,
+      "head": "7741581124062a7e4c92572bad55f1467e5a4a52",
+      "checks": [
+        {
+          "town": "湖西鄉",
+          "scope": "42–63",
+          "stations": 22,
+          "candidateCells": 88,
+          "sums": [
+            3768,
+            574,
+            4748,
+            1369
+          ]
+        }
+      ],
+      "affectedFiles": [
+        {
+          "path": "reports/research-handoffs/20261209-penghu-1989-huxi-returns.md",
+          "blob": "bcd3c01b7c44f342647f8c6abfda75fa1057e948"
+        },
+        {
+          "path": "sources/history-expansion/research/20261209-penghu-1989-huxi-returns/evidence.json",
+          "blob": "28697e0bb756fc746014ec62b3c77a8b031e76ca"
+        },
+        {
+          "path": "sources/history-expansion/research/20261209-penghu-1989-huxi-returns/verify.py",
+          "blob": "4b7af7c589ba43624c21424b712a3036f7ed3c2c"
+        }
+      ],
+      "taskKeys": [
+        "regular:e5a09525aed150939e1c8066",
+        "regular:ba1c46bd2b02c53f5c2dabfd"
+      ]
+    }
+  ],
+  "submittedScopeRemaining": [],
+  "unresolvedOutsideScope": [
+    "马公 #572 的第1–41所与当届历史村里映射不属本两PR交付范围；#569 两乡以外兼含跨届性别线索，另查，不在本批结案。",
+    "县级许素叶 25,647/25,657 异文和正式投票统计缺原表保持未决，也不将控制用县长票、候选票小计当作新增数据。",
+    "原交付范围只到同期报印逐所候选人票，不将纸面所号视作法定辖区，不关闭原任务库共享键。"
+  ],
+  "netNewElectionFields": 0
+}
