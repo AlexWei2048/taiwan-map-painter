@@ -1,0 +1,806 @@
+{
+  "schemaVersion": 1,
+  "status": "candidate_not_production",
+  "baselineMain": "e5075ea29c4636b4f74dba2bddf9b41c517a038c",
+  "date": "2026-11-28",
+  "office": "council",
+  "source": {
+    "url": "https://vote.cec.gov.tw/home/assets/all.zip",
+    "sha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d",
+    "workbooks": {
+      "10004": {
+        "previousResearchPR": 822,
+        "member": "全國投開票所一覽表/計票/10004新竹縣/縣表3-2-10004(新竹縣)-115年新竹縣縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+        "memberSha256": "c0715b52c21cd655aaa937a56f31b6c06c34fe68f372c16c627f23bf986fa8bd"
+      },
+      "10008": {
+        "previousResearchPR": 824,
+        "member": "全國投開票所一覽表/計票/10008南投縣/縣表3-2-10008(南投縣)-115年南投縣縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+        "memberSha256": "66c64f1f3f23817866563ca5498c9b271ece84710772276807a82ba5f0fad42f"
+      },
+      "10010": {
+        "previousResearchPR": 823,
+        "member": "全國投開票所一覽表/計票/10010嘉義縣/縣表3-2-10010(嘉義縣)-115年嘉義縣縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+        "memberSha256": "525171f4c6636334051b5067abd8770bae77013e3e5e77b83a74dcb1dfdd7a8a"
+      },
+      "10017": {
+        "previousResearchPR": 825,
+        "member": "全國投開票所一覽表/計票/10017基隆市/縣表3-2-10017(基隆市)-115年基隆市縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+        "memberSha256": "3501be01e534a674af312f87d65c20806d9d2ca1ecb9fc673da39a245a060a03"
+      }
+    }
+  },
+  "counts": {
+    "10004:12": {
+      "ballot": "plains",
+      "stations": 492,
+      "candidateCells": 984,
+      "statisticsFields": 1968,
+      "printedZeroElectorate": 147,
+      "preservedCompositeRows": 10,
+      "townControls": 13,
+      "countyCode": "10004"
+    },
+    "10004:14": {
+      "ballot": "mountain",
+      "stations": 143,
+      "candidateCells": 429,
+      "statisticsFields": 572,
+      "printedZeroElectorate": 20,
+      "preservedCompositeRows": 4,
+      "townControls": 6,
+      "countyCode": "10004"
+    },
+    "10008:06": {
+      "ballot": "plains",
+      "stations": 496,
+      "candidateCells": 992,
+      "statisticsFields": 1984,
+      "printedZeroElectorate": 288,
+      "preservedCompositeRows": 31,
+      "townControls": 13,
+      "countyCode": "10008"
+    },
+    "10008:07": {
+      "ballot": "mountain",
+      "stations": 252,
+      "candidateCells": 756,
+      "statisticsFields": 1008,
+      "printedZeroElectorate": 129,
+      "preservedCompositeRows": 12,
+      "townControls": 7,
+      "countyCode": "10008"
+    },
+    "10008:08": {
+      "ballot": "mountain",
+      "stations": 244,
+      "candidateCells": 244,
+      "statisticsFields": 976,
+      "printedZeroElectorate": 90,
+      "preservedCompositeRows": 8,
+      "townControls": 6,
+      "countyCode": "10008"
+    },
+    "10010:07": {
+      "ballot": "mountain",
+      "stations": 540,
+      "candidateCells": 540,
+      "statisticsFields": 2160,
+      "printedZeroElectorate": 339,
+      "preservedCompositeRows": 41,
+      "townControls": 18,
+      "countyCode": "10010"
+    },
+    "10017:08": {
+      "ballot": "plains",
+      "stations": 288,
+      "candidateCells": 576,
+      "statisticsFields": 1152,
+      "printedZeroElectorate": 29,
+      "preservedCompositeRows": 12,
+      "townControls": 7,
+      "countyCode": "10017"
+    },
+    "10017:09": {
+      "ballot": "mountain",
+      "stations": 288,
+      "candidateCells": 1152,
+      "statisticsFields": 1152,
+      "printedZeroElectorate": 75,
+      "preservedCompositeRows": 10,
+      "townControls": 7,
+      "countyCode": "10017"
+    }
+  },
+  "districtControls": {
+    "10004:12": {
+      "stats": {
+        "registered_voters": 2512,
+        "ballots_cast": 1317,
+        "valid_votes": 1284,
+        "invalid_votes": 33
+      },
+      "candidateVotes": {
+        "council:10004:12:002": 286,
+        "council:10004:12:001": 998
+      }
+    },
+    "10004:14": {
+      "stats": {
+        "registered_voters": 6037,
+        "ballots_cast": 3869,
+        "valid_votes": 3761,
+        "invalid_votes": 108
+      },
+      "candidateVotes": {
+        "council:10004:14:002": 2092,
+        "council:10004:14:003": 937,
+        "council:10004:14:001": 732
+      }
+    },
+    "10008:06": {
+      "stats": {
+        "registered_voters": 1529,
+        "ballots_cast": 1007,
+        "valid_votes": 958,
+        "invalid_votes": 49
+      },
+      "candidateVotes": {
+        "council:10008:06:002": 458,
+        "council:10008:06:001": 500
+      }
+    },
+    "10008:07": {
+      "stats": {
+        "registered_voters": 8048,
+        "ballots_cast": 5759,
+        "valid_votes": 5584,
+        "invalid_votes": 175
+      },
+      "candidateVotes": {
+        "council:10008:07:001": 2474,
+        "council:10008:07:002": 2017,
+        "council:10008:07:003": 1093
+      }
+    },
+    "10008:08": {
+      "stats": {
+        "registered_voters": 12728,
+        "ballots_cast": 8860,
+        "valid_votes": 8212,
+        "invalid_votes": 648
+      },
+      "candidateVotes": {
+        "council:10008:08:001": 8212
+      }
+    },
+    "10010:07": {
+      "stats": {
+        "registered_voters": 4057,
+        "ballots_cast": 2341,
+        "valid_votes": 2118,
+        "invalid_votes": 223
+      },
+      "candidateVotes": {
+        "council:10010:07:001": 2118
+      }
+    },
+    "10017:08": {
+      "stats": {
+        "registered_voters": 6396,
+        "ballots_cast": 3629,
+        "valid_votes": 3575,
+        "invalid_votes": 54
+      },
+      "candidateVotes": {
+        "council:10017:08:002": 1999,
+        "council:10017:08:001": 1576
+      }
+    },
+    "10017:09": {
+      "stats": {
+        "registered_voters": 1306,
+        "ballots_cast": 736,
+        "valid_votes": 724,
+        "invalid_votes": 12
+      },
+      "candidateVotes": {
+        "council:10017:09:003": 232,
+        "council:10017:09:002": 375,
+        "council:10017:09:001": 71,
+        "council:10017:09:004": 46
+      }
+    }
+  },
+  "groupReviewCount": 22,
+  "groupDistinctStationBallots": 101,
+  "groupControls": [
+    {
+      "group": [
+        "additional-counties.ndjson",
+        4
+      ],
+      "county": "10004",
+      "contestId": "council:10004:12",
+      "town": "竹東鎮",
+      "originalStations": [
+        "0169",
+        "0170",
+        "0172"
+      ],
+      "statistics": {
+        "valid_votes": 4,
+        "invalid_votes": 1,
+        "ballots_cast": 5,
+        "registered_voters": 10
+      },
+      "votes": {
+        "council:10004:12:002": 2,
+        "council:10004:12:001": 2
+      },
+      "mayAllocate": false
+    },
+    {
+      "group": [
+        "additional-counties.ndjson",
+        5
+      ],
+      "county": "10004",
+      "contestId": "council:10004:12",
+      "town": "竹東鎮",
+      "originalStations": [
+        "0209",
+        "0210",
+        "0211",
+        "0212",
+        "0213",
+        "0214",
+        "0215",
+        "0216",
+        "0217",
+        "0218",
+        "0219",
+        "0220",
+        "0227"
+      ],
+      "statistics": {
+        "valid_votes": 25,
+        "invalid_votes": 2,
+        "ballots_cast": 27,
+        "registered_voters": 61
+      },
+      "votes": {
+        "council:10004:12:002": 12,
+        "council:10004:12:001": 13
+      },
+      "mayAllocate": false
+    },
+    {
+      "group": [
+        "additional-counties.ndjson",
+        6
+      ],
+      "county": "10004",
+      "contestId": "council:10004:12",
+      "town": "芎林鄉",
+      "originalStations": [
+        "0403",
+        "0404",
+        "0405"
+      ],
+      "statistics": {
+        "valid_votes": 4,
+        "invalid_votes": 1,
+        "ballots_cast": 5,
+        "registered_voters": 11
+      },
+      "votes": {
+        "council:10004:12:002": 1,
+        "council:10004:12:001": 3
+      },
+      "mayAllocate": false
+    },
+    {
+      "group": [
+        "additional-counties.ndjson",
+        7
+      ],
+      "county": "10004",
+      "contestId": "council:10004:14",
+      "town": "竹東鎮",
+      "originalStations": [
+        "0209",
+        "0210",
+        "0211",
+        "0212",
+        "0213",
+        "0214",
+        "0215",
+        "0216",
+        "0217",
+        "0218",
+        "0219",
+        "0220",
+        "0227"
+      ],
+      "statistics": {
+        "valid_votes": 32,
+        "invalid_votes": 1,
+        "ballots_cast": 33,
+        "registered_voters": 89
+      },
+      "votes": {
+        "council:10004:14:002": 17,
+        "council:10004:14:003": 5,
+        "council:10004:14:001": 10
+      },
+      "mayAllocate": false
+    },
+    {
+      "group": [
+        "additional-counties.ndjson",
+        8
+      ],
+      "county": "10004",
+      "contestId": "council:10004:14",
+      "town": "北埔鄉",
+      "originalStations": [
+        "0440",
+        "0441",
+        "0442",
+        "0444"
+      ],
+      "statistics": {
+        "valid_votes": 13,
+        "invalid_votes": 1,
+        "ballots_cast": 14,
+        "registered_voters": 24
+      },
+      "votes": {
+        "council:10004:14:002": 3,
+        "council:10004:14:003": 8,
+        "council:10004:14:001": 2
+      },
+      "mayAllocate": false
+    },
+    {
+      "group": [
+        "additional-counties.ndjson",
+        9
+      ],
+      "county": "10010",
+      "contestId": "council:10010:07",
+      "town": "民雄鄉",
+      "originalStations": [
+        "0152",
+        "0153",
+        "0165"
+      ],
+      "statistics": {
+        "valid_votes": 5,
+        "invalid_votes": 0,
+        "ballots_cast": 5,
+        "registered_voters": 12
+      },
+      "votes": {
+        "council:10010:07:001": 5
+      },
+      "mayAllocate": false
+    },
+    {
+      "group": [
+        "additional-counties.ndjson",
+        10
+      ],
+      "county": "10010",
+      "contestId": "council:10010:07",
+      "town": "竹崎鄉",
+      "originalStations": [
+        "0473",
+        "0474",
+        "0475",
+        "0476",
+        "0477",
+        "0478"
+      ],
+      "statistics": {
+        "valid_votes": 4,
+        "invalid_votes": 0,
+        "ballots_cast": 4,
+        "registered_voters": 20
+      },
+      "votes": {
+        "council:10010:07:001": 4
+      },
+      "mayAllocate": false
+    },
+    {
+      "group": [
+        "additional-counties.ndjson",
+        11
+      ],
+      "county": "10010",
+      "contestId": "council:10010:07",
+      "town": "竹崎鄉",
+      "originalStations": [
+        "0494",
+        "0495",
+        "0496",
+        "0497"
+      ],
+      "statistics": {
+        "valid_votes": 2,
+        "invalid_votes": 0,
+        "ballots_cast": 2,
+        "registered_voters": 5
+      },
+      "votes": {
+        "council:10010:07:001": 2
+      },
+      "mayAllocate": false
+    },
+    {
+      "group": [
+        "additional-counties.ndjson",
+        12
+      ],
+      "county": "10010",
+      "contestId": "council:10010:07",
+      "town": "番路鄉",
+      "originalStations": [
+        "0504",
+        "0507",
+        "0508",
+        "0509"
+      ],
+      "statistics": {
+        "valid_votes": 6,
+        "invalid_votes": 2,
+        "ballots_cast": 8,
+        "registered_voters": 14
+      },
+      "votes": {
+        "council:10010:07:001": 6
+      },
+      "mayAllocate": false
+    },
+    {
+      "group": [
+        "additional-counties.ndjson",
+        13
+      ],
+      "county": "10010",
+      "contestId": "council:10010:07",
+      "town": "大埔鄉",
+      "originalStations": [
+        "0519",
+        "0520",
+        "0523",
+        "0524"
+      ],
+      "statistics": {
+        "valid_votes": 22,
+        "invalid_votes": 3,
+        "ballots_cast": 25,
+        "registered_voters": 36
+      },
+      "votes": {
+        "council:10010:07:001": 22
+      },
+      "mayAllocate": false
+    },
+    {
+      "group": [
+        "additional-counties.ndjson",
+        14
+      ],
+      "county": "10008",
+      "contestId": "council:10008:06",
+      "town": "埔里鎮",
+      "originalStations": [
+        "0101",
+        "0102",
+        "0103",
+        "0123"
+      ],
+      "statistics": {
+        "valid_votes": 5,
+        "invalid_votes": 0,
+        "ballots_cast": 5,
+        "registered_voters": 8
+      },
+      "votes": {
+        "council:10008:06:002": 5,
+        "council:10008:06:001": 0
+      },
+      "mayAllocate": false
+    },
+    {
+      "group": [
+        "additional-counties.ndjson",
+        15
+      ],
+      "county": "10008",
+      "contestId": "council:10008:06",
+      "town": "仁愛鄉",
+      "originalStations": [
+        "0176",
+        "0184",
+        "0185"
+      ],
+      "statistics": {
+        "valid_votes": 6,
+        "invalid_votes": 0,
+        "ballots_cast": 6,
+        "registered_voters": 14
+      },
+      "votes": {
+        "council:10008:06:002": 5,
+        "council:10008:06:001": 1
+      },
+      "mayAllocate": false
+    },
+    {
+      "group": [
+        "additional-counties.ndjson",
+        16
+      ],
+      "county": "10008",
+      "contestId": "council:10008:07",
+      "town": "水里鄉",
+      "originalStations": [
+        "0454",
+        "0455",
+        "0456"
+      ],
+      "statistics": {
+        "valid_votes": 15,
+        "invalid_votes": 0,
+        "ballots_cast": 15,
+        "registered_voters": 24
+      },
+      "votes": {
+        "council:10008:07:001": 11,
+        "council:10008:07:002": 3,
+        "council:10008:07:003": 1
+      },
+      "mayAllocate": false
+    },
+    {
+      "group": [
+        "additional-counties.ndjson",
+        17
+      ],
+      "county": "10008",
+      "contestId": "council:10008:08",
+      "town": "埔里鎮",
+      "originalStations": [
+        "0157",
+        "0158",
+        "0161"
+      ],
+      "statistics": {
+        "valid_votes": 74,
+        "invalid_votes": 5,
+        "ballots_cast": 79,
+        "registered_voters": 141
+      },
+      "votes": {
+        "council:10008:08:001": 74
+      },
+      "mayAllocate": false
+    },
+    {
+      "group": [
+        "additional-counties.ndjson",
+        18
+      ],
+      "county": "10008",
+      "contestId": "council:10008:08",
+      "town": "中寮鄉",
+      "originalStations": [
+        "0196",
+        "0197",
+        "0198",
+        "0199"
+      ],
+      "statistics": {
+        "valid_votes": 2,
+        "invalid_votes": 0,
+        "ballots_cast": 2,
+        "registered_voters": 4
+      },
+      "votes": {
+        "council:10008:08:001": 2
+      },
+      "mayAllocate": false
+    },
+    {
+      "group": [
+        "additional-counties.ndjson",
+        19
+      ],
+      "county": "10008",
+      "contestId": "council:10008:08",
+      "town": "魚池鄉",
+      "originalStations": [
+        "0230",
+        "0231",
+        "0232",
+        "0233",
+        "0234"
+      ],
+      "statistics": {
+        "valid_votes": 6,
+        "invalid_votes": 0,
+        "ballots_cast": 6,
+        "registered_voters": 12
+      },
+      "votes": {
+        "council:10008:08:001": 6
+      },
+      "mayAllocate": false
+    },
+    {
+      "group": [
+        "additional-counties.ndjson",
+        20
+      ],
+      "county": "10017",
+      "contestId": "council:10017:08",
+      "town": "七堵區",
+      "originalStations": [
+        "0286",
+        "0287",
+        "0288"
+      ],
+      "statistics": {
+        "valid_votes": 6,
+        "invalid_votes": 0,
+        "ballots_cast": 6,
+        "registered_voters": 13
+      },
+      "votes": {
+        "council:10017:08:002": 2,
+        "council:10017:08:001": 4
+      },
+      "mayAllocate": false
+    },
+    {
+      "group": [
+        "additional-counties.ndjson",
+        21
+      ],
+      "county": "10017",
+      "contestId": "council:10017:08",
+      "town": "仁愛區",
+      "originalStations": [
+        "0106",
+        "0107",
+        "0109"
+      ],
+      "statistics": {
+        "valid_votes": 9,
+        "invalid_votes": 0,
+        "ballots_cast": 9,
+        "registered_voters": 19
+      },
+      "votes": {
+        "council:10017:08:002": 8,
+        "council:10017:08:001": 1
+      },
+      "mayAllocate": false
+    },
+    {
+      "group": [
+        "additional-counties.ndjson",
+        22
+      ],
+      "county": "10017",
+      "contestId": "council:10017:08",
+      "town": "安樂區",
+      "originalStations": [
+        "0171",
+        "0172",
+        "0173"
+      ],
+      "statistics": {
+        "valid_votes": 11,
+        "invalid_votes": 2,
+        "ballots_cast": 13,
+        "registered_voters": 18
+      },
+      "votes": {
+        "council:10017:08:002": 5,
+        "council:10017:08:001": 6
+      },
+      "mayAllocate": false
+    },
+    {
+      "group": [
+        "additional-counties.ndjson",
+        23
+      ],
+      "county": "10017",
+      "contestId": "council:10017:09",
+      "town": "七堵區",
+      "originalStations": [
+        "0255",
+        "0256",
+        "0283"
+      ],
+      "statistics": {
+        "valid_votes": 2,
+        "invalid_votes": 0,
+        "ballots_cast": 2,
+        "registered_voters": 5
+      },
+      "votes": {
+        "council:10017:09:003": 1,
+        "council:10017:09:002": 1,
+        "council:10017:09:001": 0,
+        "council:10017:09:004": 0
+      },
+      "mayAllocate": false
+    },
+    {
+      "group": [
+        "additional-counties.ndjson",
+        24
+      ],
+      "county": "10017",
+      "contestId": "council:10017:09",
+      "town": "暖暖區",
+      "originalStations": [
+        "0233",
+        "0234",
+        "0235",
+        "0236",
+        "0237",
+        "0238",
+        "0239",
+        "0240"
+      ],
+      "statistics": {
+        "valid_votes": 31,
+        "invalid_votes": 0,
+        "ballots_cast": 31,
+        "registered_voters": 48
+      },
+      "votes": {
+        "council:10017:09:003": 18,
+        "council:10017:09:002": 7,
+        "council:10017:09:001": 3,
+        "council:10017:09:004": 3
+      },
+      "mayAllocate": false
+    },
+    {
+      "group": [
+        "final-counties.ndjson",
+        1
+      ],
+      "county": "10010",
+      "contestId": "council:10010:07",
+      "town": "東石鄉",
+      "originalStations": [
+        "0346",
+        "0349"
+      ],
+      "statistics": {
+        "valid_votes": 1,
+        "invalid_votes": 0,
+        "ballots_cast": 1,
+        "registered_voters": 7
+      },
+      "votes": {
+        "council:10010:07:001": 1
+      },
+      "mayAllocate": false
+    }
+  ],
+  "newVillageVoteCells": 0,
+  "newVillageMappings": 0,
+  "newExactBoundaries": 0,
+  "existingUpperLevelsNotReimported": true
+}
