@@ -61,7 +61,7 @@ test('Candidate archive dates cover missing single-day snapshots, historical ros
  assert.equal(A.validPollingDate('2022'),null);
 });
 
-test('1991 initial winner overlay is limited to 43 evidence-matched records and preserves every other field',async()=>{
+test('1991 initial winner overlay is limited to 114 evidence-matched records and preserves every other field',async()=>{
  const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');
  const root=path.resolve(__dirname,'..'),read=p=>JSON.parse(fs.readFileSync(path.join(root,p),'utf8'));
  const proof=read('sources/history-expansion/national-assembly-1991-initial-winner-runtime-review.json'),raw=fs.readFileSync(path.join(root,proof.rawPath));
@@ -78,24 +78,27 @@ test('1991 initial winner overlay is limited to 43 evidence-matched records and 
  const old=A.annotateAssembly1991(A.assemble1991(inventory,files),bulletins),next=await A.load1991(fetcher);
  assert.equal(old.length,468);assert.equal(next.length,old.length);
  const key=r=>[r.county,r.district,r.number,r.name,r.votes,r.sourcePath].join('|');
- const entries=new Map(proof.entries.map(x=>[[x.county,'第'+x.district+'选区',x.number,x.name,x.votes,x.sourcePath].join('|'),x]));
- assert.equal(entries.size,43);let changed=0;
+ const supplement=proof.centralSupplement169;assert.equal(supplement.entries.length,71);
+ const entries=new Map([...proof.entries,...supplement.entries].map(x=>[[x.county,x.district===null?x.county:'第'+x.district+'选区',x.number,x.name,x.votes,x.sourcePath].join('|'),x]));
+ assert.equal(entries.size,114);let changed=0;
  for(const [i,r] of old.entries()){
   const n=next[i],x=entries.get(key(r));
   if(!x){assert.deepEqual(n,r);continue}
   const source=read(x.sourcePath),group=source.districts.filter(d=>d.county===x.county&&d.number===x.district);
   assert.equal(group.length,1);assert.equal(group[0].candidates.filter(p=>p.number===x.number&&p.name===x.name&&p.votes===x.votes&&p.elected===x.elected).length,1);
-  const archive=read(x.proofPath);assert.equal(archive.source.sha256,proof.sha256);
-  const match=archive.records.filter(p=>p.county===x.county&&p.district===x.district&&p.referenceBallotNumber===x.number&&(p.candidateName??p.referenceName)===x.name&&p.votes===x.votes&&p.elected===true);
-  assert.equal(match.length,Number(x.elected));if(x.elected)assert.equal(match[0].printedPage,x.printedPage);
+  const archive=read(x.proofPath),has516=x.proofPath.endsWith('/1991-assembly-gazette-winners-page49/evidence.json');
+  if(!has516)assert.equal(archive.source.sha256,proof.sha256);
+  const match=archive.records.filter(p=>p.county===x.county&&p.district===x.district&&(p.referenceBallotNumber??p.ballotNumberInReference)===x.number&&(p.candidateName??p.referenceName??p.name)===x.name&&p.votes===x.votes&&p.elected===true);
+  assert.equal(match.length,Number(x.elected));if(x.elected&&!has516)assert.equal(match[0].printedPage,x.printedPage);
+  else if(has516){const c=group[0].candidates.find(p=>p.number===x.number);assert.equal(c.officialWinnerNotice.printedPage,x.printedPage);assert.equal(c.officialWinnerNotice.pdfPage,x.pdfPage);}
   else{assert.equal(group[0].candidates.find(p=>p.number===x.number).electedVerification,'official-initial-announcement');assert.deepEqual(archive.records.filter(p=>p.county==='臺中縣'&&p.district===3).map(p=>p.referenceBallotNumber).sort((a,b)=>a-b),[1,2,3,5]);}
   assert.equal(r.elected,null);assert.equal(r.reportedElected,x.elected);
   assert.deepEqual(n,{...r,elected:x.elected,initialElectedEvidence:x.proofPath,initialElectedNotice:proof.noticeNumber,sourceStatus:r.sourceStatus.replace('正式当选及推荐待核','首次当选公告逐人核验；正式推荐仍待核')});
   changed++;
  }
- assert.equal(changed,43);
+ assert.equal(changed,114);
  for(const h of proof.held){const match=next.filter(x=>x.county===h.county&&x.district==='第'+h.district+'选区'&&x.number===h.number&&x.name===h.name&&x.votes===h.votes);assert.equal(match.length,1);assert.equal(match[0].elected,null);}
  const bad=structuredClone(proof);bad.entries[0].votes++;
  await assert.rejects(A.load1991(async p=>({ok:true,json:async()=>p==='sources/history-expansion/national-assembly-1991-initial-winner-runtime-review.json'?bad:read(p)})),/核验不符/);
- console.log('Exact runtime delta: 43 elected fields (42 true, 1 false); 425 other records unchanged; raw SHA-256 verified; held variants unchanged');
+ console.log('Exact runtime delta: 114 elected fields (113 true, 1 false); 354 other records unchanged; raw SHA-256 verified; held variants unchanged');
 });
