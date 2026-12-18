@@ -1,16 +1,19 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "20261218-562-fixed-evidence-archive",
-  "release": "release/20261218-562-fixed-evidence-archive",
-  "base": "108be49b710a6d914e9eb7e1eefc7586e0680ee4",
+  "reviewRevision": "20261218-159-taipei-ballot-controls",
+  "release": "release/20261218-159-taipei-ballot-controls",
+  "base": "29e7c1fc2405d1728a0cd6f9518086afb4899055",
   "acceptedCandidates": [
     {
-      "commit": "d1019c9cb67bfacdeed926e4763d6c6128570e39",
-      "scope": "只归档 #562 固定原件字节副本和分字段复核交接；保留正式树上原有 main_verification，不改暂存或正式数据。"
+      "commit": "cab2ec644ef894ed1df366a80fd6bd5c5e7f155d",
+      "scope": "1994原台北县议员12区领票未投；真实零4区，合计31作控制；不改正式得票、四项统计或地图。"
+    },
+    {
+      "commit": "a72615a6426b8468c36b0222fc116c9b2c278984",
+      "scope": "1998新竹补选只更新两项暂存来源核验状态；无票数及公开数据净增。"
     }
   ],
   "remaining": [
-    "金门三项投票统计、正式选区范围，以及台南原始票表和4月2日签署公告尚未补足。",
-    "不批准 #562 结案，不计线上数据增量。"
+    "#159与#114均不批准整案结案；分乡票、正式当选公告及其他原件不冒充已核。"
   ]
 }
