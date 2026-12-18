@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "pr": 836,
+  "head": "c107d99dd050536813d3e066e232322f0bff6a9c",
+  "baseMain": "aaa4fe658d97762d6eb18633faf53322e191d959",
+  "town": "林口區",
+  "event": "ntpc-2026-07-01-borough-reorganization",
+  "effectiveDate": "2026-07-01",
+  "sourceFiles": [
+    {
+      "filename": "linkou-lixing.pdf",
+      "url": "https://www.bali.ntpc.gov.tw/uploaddowndoc?dis=news&file=news/202607061142270.pdf&filedisplay=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9E%97%E5%8F%A3%E5%8D%80%E5%8A%9B%E8%A1%8C%E9%87%8C%E8%BD%84%E9%84%B0%E8%AA%BF%E6%95%B4%E6%98%8E%E7%B4%B0%E8%A1%A8.pdf&flag=doc",
+      "sha256": "d5fa9db8ed848faf6f34e82e8a9b8ba4baa8ec8254d5f23bb1b20b2e1fae8949"
+    },
+    {
+      "filename": "linkou-wenhu.pdf",
+      "url": "https://www.bali.ntpc.gov.tw/uploaddowndoc?dis=news&file=news/202607061142271.pdf&filedisplay=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9E%97%E5%8F%A3%E5%8D%80%E6%96%87%E6%B9%96%E9%87%8C%E8%BD%84%E9%84%B0%E8%AA%BF%E6%95%B4%E6%98%8E%E7%B4%B0%E8%A1%A8.pdf&flag=doc",
+      "sha256": "e0d973fe35c0f3f5f85f2b20a53127d9f91e1502572319b21adfc1d2895bcb4e"
+    },
+    {
+      "filename": "linkou-nanshi.pdf",
+      "url": "https://www.bali.ntpc.gov.tw/uploaddowndoc?dis=news&file=news/202607061142272.pdf&filedisplay=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9E%97%E5%8F%A3%E5%8D%80%E5%8D%97%E5%8B%A2%E9%87%8C%E8%BD%84%E9%84%B0%E8%AA%BF%E6%95%B4%E6%98%8E%E7%B4%B0%E8%A1%A8.pdf&flag=doc",
+      "sha256": "2fd3d6ee84b9433da657724a33b3307ddd2cb334514df4b2c41b10d0d47caefa"
+    },
+    {
+      "filename": "linkou-hunan.pdf",
+      "url": "https://www.bali.ntpc.gov.tw/uploaddowndoc?dis=news&file=news/202607061143100.pdf&filedisplay=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9E%97%E5%8F%A3%E5%8D%80%E6%B9%96%E5%8D%97%E9%87%8C%E8%BD%84%E9%84%B0%E8%AA%BF%E6%95%B4%E6%98%8E%E7%B4%B0%E8%A1%A8.pdf&flag=doc",
+      "sha256": "1850963606840d1f1e9e128abd60116aafedef6bddfcb40b0e0c4731688536ed"
+    },
+    {
+      "filename": "linkou-xinlin.pdf",
+      "url": "https://www.bali.ntpc.gov.tw/uploaddowndoc?dis=news&file=news/202607061143101.pdf&filedisplay=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9E%97%E5%8F%A3%E5%8D%80%E6%96%B0%E6%9E%97%E9%87%8C%E8%BD%84%E9%84%B0%E8%AA%BF%E6%95%B4%E6%98%8E%E7%B4%B0%E8%A1%A8.pdf&flag=doc",
+      "sha256": "a59992759c461585719a70508e1d5e78e56b1ac6f06f6b700a013ee0c69f0034"
+    },
+    {
+      "filename": "linkou-touhu.pdf",
+      "url": "https://www.bali.ntpc.gov.tw/uploaddowndoc?dis=news&file=news/202607061143102.pdf&filedisplay=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9E%97%E5%8F%A3%E5%8D%80%E9%A0%AD%E6%B9%96%E9%87%8C%E8%BD%84%E9%84%B0%E8%AA%BF%E6%95%B4%E6%98%8E%E7%B4%B0%E8%A1%A8.pdf&flag=doc",
+      "sha256": "784f334ed5eea0d26ef974a2e3aa6755282ff52041e111912200f71879dc2e93"
+    }
+  ],
+  "candidate": {
+    "path": "sources/history-expansion/research/2026-new-taipei-linkou-official-neighborhood-crosswalk/linkou-observed-neighborhood-crosswalk.json",
+    "blob": "34f47604a848195c67fb9491cc2bd910f501337e"
+  },
+  "sourceReplay": {
+    "method": "Six official PDF SHA-256 checks, independent PDF grid-cell cropping (first four table columns only) and exact match of relation keys, page, row and anchor row to fixed study candidate.",
+    "script": "reports/research-handoffs/20261218-836-linkou-neighborhood-replay.py",
+    "result": {
+      "originals": 6,
+      "physicalPages": 13,
+      "exactScopedRelationsAndRowAnchors": 155,
+      "nonAllocating": true
+    },
+    "usage": "In a temporary directory containing all six sourceFiles (verify each SHA-256), save the exact candidate blob as fixed-source.json and run the replay script with Python and pdfplumber 0.11.9. It emits only aggregate verification counts."
+  },
+  "unchangedElectionDependencies": [
+    {
+      "path": "assets/village-elections/2024-president-regional/65000.json",
+      "blob": "b035d385978d323571cb9586de0cc1a67d529214"
+    },
+    {
+      "path": "assets/village-elections/2026-mayor-regional/65000.json",
+      "blob": "45fd21cc965e239b48511ad46e3f29703641a732"
+    }
+  ],
+  "disposition": "Evidence-only; no current production change, no closure.",
+  "remaining": [
+    "Does not certify whole-neighborhood transfers, polygon geometry, polling-station assignment or cross-election vote redistribution."
+  ]
+}
