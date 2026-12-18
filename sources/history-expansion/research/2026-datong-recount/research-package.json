@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 2,
+  "batchId": "pr377-datong-formal-amendment",
+  "baseSha": "472d60f9f0ee0511d0cc67e45836276f3a650d93",
+  "owner": "eggroll",
+  "tasks": [
+    {
+      "queue": "regular",
+      "taskId": "court-recount:2026-12-07:township:10002:10002110",
+      "scope": "既有研究鍵；無正式隊列task ID。11/28 大同鄉長原開票／法院重計／12/14選委會更正",
+      "state": "researching"
+    }
+  ],
+  "files": [
+    {
+      "path": "county-amendment-signed.pdf",
+      "role": "raw",
+      "sha256": "a911c7ec48e7bed5977f2496f6727b940e54d90969d742d098c7475c797dbc77"
+    },
+    {
+      "path": "court-release-20261207.txt",
+      "role": "raw",
+      "sha256": "b239185096fc4b908b66bd8124f291d073471d20714350747b149cf3a16c4c2f"
+    },
+    {
+      "path": "initial-cec-table.txt",
+      "role": "raw",
+      "sha256": "2f213acc9504488a44a5c80fa795d4843308b9eb3b63a62e77a25926cbddf452"
+    },
+    {
+      "path": "amendment-evidence.json",
+      "role": "evidence",
+      "sha256": "800f2c2148f859b2f53432032e5a92bd1d8ac79192ed0970148c42eb0bda65af"
+    },
+    {
+      "path": "evidence.json",
+      "role": "structured",
+      "sha256": "410fccdae0c84d44be06e769fc0c1ab6f0d164f8a066d6abe63ee12ef16d95a1"
+    },
+    {
+      "path": "two-version-preview.json",
+      "role": "candidate",
+      "sha256": "522663e3af49cd1424d04ea2dc5e5a373eeccb6285049c0d2f308e34521e08e0"
+    },
+    {
+      "path": "replay-amendment.py",
+      "role": "replay",
+      "sha256": "8a90c7823809a5e8beedfc06c706b6bc9ae546d418967a6c24e8b40c945d7d94"
+    },
+    {
+      "path": "verify.py",
+      "role": "replay",
+      "sha256": "4814d96aa8dc9ec75a5b882a527c634493f70696f419d599db1e49bf8f7bdb6f"
+    },
+    {
+      "path": "amendment-handoff.md",
+      "role": "remaining",
+      "sha256": "f49a4555dd9fdbd75fd99851871866c5b977b84a407cfb035eed3c40b5c297bc"
+    },
+    {
+      "path": "amendment-reconciliation.json",
+      "role": "reconciliation",
+      "sha256": "c0d7e416ff2b0257ad4a4aa1252476529ea43c28525f5c2094718036be7bfc16"
+    },
+    {
+      "path": "preview-release-pair.py",
+      "role": "replay",
+      "sha256": "c12dfe503af3ed0db323a1f2610bb118decb0d026cf7cbd94fd67ecad699e912"
+    },
+    {
+      "path": "release-pair-preview.json",
+      "role": "candidate",
+      "sha256": "acce61e9322fd26b7373b6b2e9cc79fc1a753ccfc1d8cafc72df9e91772ff2e4"
+    },
+    {
+      "path": "RELEASE-PAIR-HANDOFF.md",
+      "role": "remaining",
+      "sha256": "1862ac320ca4b04f00637328dea2c38d6723a4b0b5aa8cedf0b8aac6fa52c812"
+    },
+    {
+      "path": "verify-recount-layer-contract.cjs",
+      "role": "replay",
+      "sha256": "4b7546109df879deca72e57d9bba2500689e2afb65fc3b0ba33ba15154d69f76"
+    },
+    {
+      "path": "recount-layer-receipt.json",
+      "role": "reconciliation",
+      "sha256": "e6afd3ae114bcc82caf1835acd4e74244f90392047278ba60e0d3c07f863b887"
+    },
+    {
+      "path": "RECOUNT-LAYER-HANDOFF.md",
+      "role": "remaining",
+      "sha256": "4ec8c5bd6700ead9749afaec7e2c1859aba9fb6c921590e57114d38552dee1d2"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "county-amendment",
+      "url": "https://web.cec.gov.tw/api/file/45b68c53-821d-41e1-8e43-921e1c436beb.pdf",
+      "locator": "物理第1頁，主旨及公告事項（用印）",
+      "rawPath": "county-amendment-signed.pdf",
+      "primary": {
+        "nccu": "unchecked",
+        "taiwanvotes": "unchecked",
+        "cec": "unchecked"
+      }
+    },
+    {
+      "id": "court-recount",
+      "url": "https://www.judicial.gov.tw/tw/cp-1888-1662615-e4bea-1.html",
+      "locator": "12/07重新計票結果（一）至（五）；此次網站HTML指紋，不宣稱與先前快照相同",
+      "rawPath": "court-release-20261207.txt",
+      "primary": {
+        "nccu": "unchecked",
+        "taiwanvotes": "unchecked",
+        "cec": "unchecked"
+      }
+    },
+    {
+      "id": "cec-initial",
+      "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TD/10002001100000000.html",
+      "locator": "候選人得票數表，第1、2號；目前仍顯示原口徑",
+      "rawPath": "initial-cec-table.txt",
+      "primary": {
+        "nccu": "unchecked",
+        "taiwanvotes": "unchecked",
+        "cec": "record"
+      }
+    }
+  ],
+  "checks": [
+    {
+      "id": "recount-candidate-sum",
+      "kind": "sum",
+      "parts": [
+        1932,
+        1934
+      ],
+      "total": 3866
+    },
+    {
+      "id": "recount-turnout",
+      "kind": "turnout",
+      "electorate": 4796,
+      "cast": 3936,
+      "valid": 3866,
+      "invalid": 70
+    },
+    {
+      "id": "initial-candidate-sum",
+      "kind": "sum",
+      "parts": [
+        1934,
+        1936
+      ],
+      "total": 3870
+    }
+  ],
+  "candidates": [],
+  "remaining": [
+    "所別重計原表未取得，不能調村里或逐所票",
+    "原表及法院口徑不得擅自互覆，正式顯示與原始公告版本保留交主Chat",
+    "本研究鍵未宣稱為正式隊列taskId"
+  ]
+}

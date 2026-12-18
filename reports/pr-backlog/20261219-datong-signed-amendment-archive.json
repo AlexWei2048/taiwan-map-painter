@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "kind": "independent-evidence-archive",
+  "baseSha": "fae177d43765069eb3f36bffb7490bbc8d9122ec",
+  "sourcePR": 377,
+  "sourceHead": "bf72b23e031359d9bac16a5eb35d21d656780c9a",
+  "relatedPR": 392,
+  "releaseOfExistingData": {
+    "pullRequest": 1077,
+    "verifiedMain": "fae177d43765069eb3f36bffb7490bbc8d9122ec",
+    "verifyLiveRun": 50350644934
+  },
+  "sourceReplay": {
+    "exactGitBlobs": 18,
+    "manifestSha256Checks": 16,
+    "openingSnapshotRef": "b72075ae551a0c75baa1a25b2875d3addf3ce69d",
+    "originalToAmendedPreview": "pass"
+  },
+  "signedAmendment": {
+    "date": "2026-12-14",
+    "document": "宜選一字第1153150248號",
+    "supersedes": "宜選一字第1153150231號",
+    "candidateId": "township:10002:10002110:002",
+    "initialVotes": 1936,
+    "amendedVotes": 1934,
+    "scope": "winning_candidate_votes_only",
+    "page": 1,
+    "sha256": "a911c7ec48e7bed5977f2496f6727b940e54d90969d742d098c7475c797dbc77",
+    "url": "https://web.cec.gov.tw/api/file/45b68c53-821d-41e1-8e43-921e1c436beb.pdf"
+  },
+  "productionChanges": [],
+  "archived": [
+    {
+      "path": "reports/research-handoffs/20261207-2026-datong-recount.md",
+      "blob": "407a507175619a91ca1e988c961b9ff2194772eb"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-datong-recount/RECOUNT-LAYER-HANDOFF.md",
+      "blob": "1fef72b667ba89f30152f5f049e49282f6447bd4"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-datong-recount/RELEASE-PAIR-HANDOFF.md",
+      "blob": "e4b21e80385e16e3bf87b6c623b9cadcc7299617"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-datong-recount/amendment-evidence.json",
+      "blob": "e1a0289a684006a37a4fef86459dd8505a4b3e0b"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-datong-recount/amendment-handoff.md",
+      "blob": "afdf43a2cb6cba8100e3309a5b131ca1261ff380"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-datong-recount/amendment-reconciliation.json",
+      "blob": "e71a1627f764ce9134827fedb04d0ed076ebac1a"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-datong-recount/county-amendment-signed.pdf",
+      "blob": "c27ac45721f86bbbd043eb16af94e88552050beb"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-datong-recount/court-release-20261207.txt",
+      "blob": "4022fde412c3a86cef99108bf3a104fdcb95f47a"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-datong-recount/initial-cec-table.txt",
+      "blob": "ea803e4f525c3da59ea848964db251b94ff59ef9"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-datong-recount/preview-release-pair.py",
+      "blob": "c7afa30bdad3dcda15dd3ebfc1749f64dddd5d1d"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-datong-recount/recount-layer-receipt.json",
+      "blob": "95e1cdc428c79ed0bba495da56611e9d03dfa138"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-datong-recount/release-pair-preview.json",
+      "blob": "d85e98e34dcc127adb0b57f29297d08cecd61f8b"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-datong-recount/replay-amendment.py",
+      "blob": "ccda2c16017af1f37156b4fc56ef2ec15a148f37"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-datong-recount/research-package.json",
+      "blob": "937feb84197c7ee46fd4eec25ba0c523c1c4a2a2"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-datong-recount/two-version-preview.json",
+      "blob": "f32b75f3d52c164611e80040fc337413a6f015c2"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-datong-recount/verify-recount-layer-contract.cjs",
+      "blob": "882910e932ef6d3229eb8915ac4e7e52c24b3775"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-datong-recount/verify.py",
+      "blob": "e1c4888ab3919cb96ce62adcd9e436206e2cf200"
+    }
+  ],
+  "remaining": [
+    "Candidate-only amendment is archived, not a replacement of the original signed notice or precinct returns.",
+    "No county commission correction covering other candidate or aggregate statistics evidenced by this notice.",
+    "No court recount village or precinct tables.",
+    "Formal closure remains subject to scope and dispatcher; this receipt is not closure approval."
+  ]
+}

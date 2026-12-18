@@ -1,0 +1,41 @@
+{
+  "order": [
+    "registered_voters",
+    "ballots_cast",
+    "valid_votes",
+    "invalid_votes"
+  ],
+  "initial": {
+    "votes": [
+      1934,
+      1936
+    ],
+    "statistics": [
+      4796,
+      3936,
+      3870,
+      66
+    ]
+  },
+  "recount": {
+    "votes": [
+      1932,
+      1934
+    ],
+    "statistics": [
+      4796,
+      3936,
+      3866,
+      70
+    ]
+  },
+  "basis": "法院明列兩人票數、無效票、用餘860及已領未投0；重計有效和實投為算術。選舉人數4796沿用同場原口徑；不可把全部值歸於縣選委會公告。",
+  "controls": {
+    "initialVotesEqualValid": true,
+    "courtVotesEqualValid": true,
+    "initialBallotsClosure": true,
+    "courtBallotsClosure": true,
+    "marginBothTwo": true,
+    "allStationsCourtAggregateOnly": true
+  }
+}
