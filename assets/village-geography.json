@@ -2080,6 +2080,22 @@
   "administrativeEvents": [
     {
       "id": "ntpc-2026-07-01-borough-reorganization",
+      "neighborhoodCrosswalkEvidence": {
+        "scope": "listed_parts_of_neighborhoods_only",
+        "town": "五股區",
+        "researchPR": 834,
+        "sourceUrl": "https://www.wugu.ris.ca.ntpc.gov.tw/Content/Upload/file/20261013/6392749814744730597692205.PDF",
+        "sourceSha256": "c4de4f8593a49b74e40fe1bb5e7d032b53bb2c459a64b8bff3d12358d1224c8a",
+        "originalPageCount": 346,
+        "observedRelationCount": 110,
+        "observedOldNeighborhoods": 67,
+        "observedNewNeighborhoods": 84,
+        "originalLocator": "sources/history-expansion/research/2026-new-taipei-wugu-official-neighborhood-crosswalk/neighborhood-observed-crosswalk.json",
+        "acceptanceReport": "reports/research-handoffs/20261218-834-wugu-neighborhood-acceptance.json",
+        "exactGeometry": false,
+        "legalPrecinctMapping": false,
+        "transferVotes": false
+      },
       "type": "split_and_boundary_adjustment",
       "county": "新北市",
       "effectiveFrom": "2026-07-01",
