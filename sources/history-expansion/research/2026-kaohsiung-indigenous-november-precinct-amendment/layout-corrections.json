@@ -1,0 +1,238 @@
+{
+  "schemaVersion": 1,
+  "status": "archive_and_scope_review_only",
+  "base": "6aa3721b1a45e7d45d158209da61dbaecfba098b",
+  "supersedesResearchHead": "fb03bb86d268b3ecc69024121e505887b113d41b",
+  "pairedResearchHead": "ff5a4c0419672b2709d57eb95253c0977e906bb7",
+  "electionDate": "2026-11-28",
+  "countyCode": "64000",
+  "office": "council",
+  "taskIds": [
+    "village:2026-council-plains:64000",
+    "village:2026-council-mountain:64000"
+  ],
+  "fieldOrder": [
+    "registered_voters",
+    "ballots_cast",
+    "valid_votes",
+    "invalid_votes"
+  ],
+  "sources": {
+    "nov.pdf": {
+      "url": "https://web.cec.gov.tw/api/file/d94fe10e-91a2-4fce-8fbb-dd6cee3687a4.pdf",
+      "sha256": "1593da8a75139f9a88ec72a28c565685922174682504277252f579363972b252",
+      "locator": "高市選一字第11531503092號，2026-11-13；物理3、6、14–16页。"
+    },
+    "final.ods": {
+      "url": "https://web.cec.gov.tw/api/file/f022cf17-e582-4fa1-9a5b-cc9cd3ce6407.ods",
+      "sha256": "88da18ae2d5d8dc8294f5f7a6a3ba0a78f8dff675d731ea208f97f10e69d55fc",
+      "locator": "11月27日公告，工作表高雄市，平地E列、山地F列，仅检选民数。"
+    }
+  },
+  "production": {
+    "intake": "062c4473059eb8c80631419feb8138b0c29c0e63cef01e8ac070e5d8a907069c",
+    "plains": "6c06de84723b2dfdbe0f5cf96d6bb34008d7877783da71102759ce5091961617",
+    "mountain": "5ab47a149f6decce821b3f51e5b78c321ade79006cb49add9f72550bb80143a7"
+  },
+  "coordinateSystem": "PDF points, top-left origin (PyMuPDF); text y is vertical center; horizontal rules extend to right table edge x≈789.4. Rules starting x≈52.0 separate stations; x≈83.9 separate before/after.",
+  "findings": [
+    {
+      "village": "崇德里",
+      "town": "田寮區",
+      "ballot": "mountain",
+      "priorResearch": {
+        "before": "0269",
+        "after": "0263",
+        "disposition": "unresolved"
+      },
+      "correctedNotice": {
+        "before": "0269",
+        "after": "0269",
+        "pages": [
+          6
+        ],
+        "feature": "p6 y259.3 station boundary: both 崇德里 y286.4 and 440.5 belong to 0269. The y413.4 midrule separates before and after. Both explicitly mountain/all village."
+      },
+      "countedScope": "0269 with 古亭里, 2 valid for whole group; never assign to either village."
+    },
+    {
+      "village": "後金里",
+      "town": "前金區",
+      "ballot": "plains",
+      "priorResearch": {
+        "before": "1270",
+        "after": "1244",
+        "disposition": "unresolved"
+      },
+      "correctedNotice": {
+        "before": "1270",
+        "after": "1270",
+        "pages": [
+          14,
+          15,
+          16
+        ],
+        "feature": "p14 y475.1 full-width station boundary closes 1244 before 後金里 y501.2. The 1270 block continues onto p15/16; p15 y348.4 inner rule then 後金里 y374.4 is first after-row, continued under the explicit 變更後 label on p16, enclosed above 1274."
+      },
+      "countedScope": "1270 with five other villages, 1 valid for whole group; never allocate to 後金 or move to 三民區."
+    },
+    {
+      "village": "內興里",
+      "town": "內門區",
+      "ballot": "plains",
+      "priorResearch": {
+        "before": "unknown",
+        "after": "ambiguous_0053_or_0061",
+        "disposition": "unresolved"
+      },
+      "correctedNotice": {
+        "before": "0060",
+        "after": "0061",
+        "pages": [
+          3
+        ],
+        "feature": "p3 y278.6 full-width rule closes 0053; 內興里 plains y296.3 is in 0060 before, above y354.2. After y459.7 in 0061, 內興里 y507.2 is labelled plains/mountain. Printed after-scope in 0053 lists only 觀亭、瑞山."
+      },
+      "countedScope": "0061 plains is an observed all-zero station row, no new zero, no transfer of 0053's three valid ballots; mountain unaffected."
+    }
+  ],
+  "controls": [
+    {
+      "ballot": "mountain",
+      "station": "0263",
+      "villages": [
+        "南安里",
+        "大同里",
+        "七星里"
+      ],
+      "rows": [
+        95,
+        96,
+        97
+      ],
+      "statistics": [
+        3,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "ballot": "mountain",
+      "station": "0269",
+      "villages": [
+        "崇德里",
+        "古亭里"
+      ],
+      "rows": [
+        103,
+        104
+      ],
+      "statistics": [
+        3,
+        2,
+        2,
+        0
+      ]
+    },
+    {
+      "ballot": "plains",
+      "station": "1244",
+      "villages": [
+        "鳳南里",
+        "力行里"
+      ],
+      "rows": [
+        1334,
+        1335
+      ],
+      "statistics": [
+        2,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "ballot": "plains",
+      "station": "1270",
+      "villages": [
+        "三川里",
+        "後金里",
+        "民生里",
+        "復元里",
+        "國民里",
+        "社東里"
+      ],
+      "rows": [
+        1362,
+        1363,
+        1364,
+        1365,
+        1366,
+        1367
+      ],
+      "statistics": [
+        6,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "ballot": "plains",
+      "station": "0053",
+      "villages": [
+        "觀亭里",
+        "瑞山里"
+      ],
+      "rows": [
+        73,
+        74
+      ],
+      "statistics": [
+        6,
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "ballot": "plains",
+      "station": "0060",
+      "villages": [
+        "木柵里"
+      ],
+      "rows": [
+        81
+      ],
+      "statistics": [
+        2,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "ballot": "plains",
+      "station": "0061",
+      "villages": [
+        "內興里"
+      ],
+      "rows": [
+        82
+      ],
+      "statistics": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "limits": [
+    "仅纠正公告版面和核定对应的原统计单位标签。现行生产unitId均空，不是村里票或矢量候选；不改票、不分摊，也不写映射。",
+    "#862旧总览保留历史原读；这三项按本清单优先复审，不将已纠正的2个假转移再算实质异动。没有重判其余公告行。",
+    "公告、最终人数与开票均同一选务体系，不称政大、TaiwanVotes和中选会三方独立核验。其他来源未核，不把它们标为无记录。"
+  ]
+}
