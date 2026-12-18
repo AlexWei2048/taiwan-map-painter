@@ -124,7 +124,7 @@
  for(const file of ['history-2022.js','history-villages.js','history-by-election-ui.js','history-early-workspace.js'])versions[file]='20261214-home-insets1';
  versions['history-by-election-ui.js']='20261214-district-numbers1';
  versions['history-villages.js']='20261214-inset-caption-band1';
- versions['history-coverage.js']='20261215-lienchiang-tenure-audit2';
+ versions['history-coverage.js']='20261218-hide-uncast-ui1';
  for(const file of ['history-village-core.js','history-villages.js'])versions[file]='20261214-fushan-split1';
  for(const file of ['history-villages.js','history-villages.css','history-2022.js'])versions[file]='20261214-village-shared-rail1';
  Object.assign(versions,{'history-candidate-archive.js':'20261214-candidate-spectrum1','history-observation-ui.js':'20261215-candidate-history2'});
@@ -134,7 +134,7 @@
  Object.assign(versions,{'history-observation-ui.js':'20261215-cross-overview-trends1','history-observation-core.js':'20261215-cross-overview-trends1','history-workspace.js':'20261215-cross-overview-trends1','history-2022.js':'20261215-cross-overview-trends1'});
  Object.assign(versions,{'history-local.js':'20261215-lienchiang-tenure1','history-provincial-council.js':'20261215-provincial-atomic-names1'});
  Object.assign(versions,{'history-local.js':'20261215-shared-quota1','history-2022.js':'20261215-shared-quota1'});
- versions['history-local.js']='20261218-taipei1994-ballot159';
+ versions['history-local.js']='20261218-south-ballot-control80';
  function createHistoryLoader({loadStyle,loadScript,getView,getCandidates=()=>null,preloadScripts=()=>{},getByElectionCore=()=>null,fetchByElection=(url,options)=>globalThis.fetch(url,options)}){
   let pending=null,trendPending=null,candidatePending=null,byPending=null,byCorePending=null,byDataPending=null;
   function load(){

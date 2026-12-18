@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "state": "ready-candidate-not-published",
+  "base": "29e7c1fc2405d1728a0cd6f9518086afb4899055",
+  "evidence": [
+    {
+      "id": "guishan-p16",
+      "researchPR": 161,
+      "fixedHead": "967f83def1c2bf32c722e7015643564c1622031b",
+      "gitBlob": "b684309b633bf447f5519a5ce86bd1188a3bc47e",
+      "url": "https://ws.tycg.gov.tw/Download.ashx?n=5Y%2BD44CB6KGM5pS%2F57WE57mU6IiH5Zyw5pa56YG46IiJLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvOTIvUmVsRmlsZS8xMjE0My83MDI2NDAv5Y%2BD44CB6KGM5pS%2F57WE57mU6IiH5Zyw5pa56YG46IiJLnBkZg%3D%3D",
+      "sha256": "be2c60e501adfa89d44942ecc08a39a29bea41190b6b8338d43d46f6aad6db01",
+      "locator": "《龜山區志》PDF第16页 表3-7，第12届 83/1/29 已領未投票數"
+    },
+    {
+      "id": "yangmei-ods-L8",
+      "researchPR": 162,
+      "fixedHead": "b73f6110c4d1254e4222833812f8138743c9eb61",
+      "gitBlob": "87dad2a144dcfea7ec30ef66cb0669c38a405407",
+      "url": "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvODIvUmVsRmlsZS8xMjY4OS84NzQ5NjcvMTAz6YG46IiJ57Wx6KiI6KGoLm9kcw%3d%3d&n=MTAz6YG46IiJ57Wx6KiI6KGoLm9kcw%3d%3d",
+      "sha256": "d4392dec1d144ace92b3aef081a2249c90e1e635a02bb53003de0b28b2424aaa",
+      "locator": "《103年楊梅區統計年報》市長選舉概況!L8，印26–27，表3-5"
+    }
+  ],
+  "candidates": [
+    {
+      "electionDate": "1994-01-29",
+      "office": "township",
+      "county": "桃園縣",
+      "town": "龜山鄉",
+      "field": "issued_not_cast",
+      "old": "key_absent_in_both_mirrors",
+      "value": 1,
+      "evidenceId": "guishan-p16",
+      "coreControls": {
+        "registered_voters": 53373,
+        "ballots_cast": 38228,
+        "valid_votes": 37261,
+        "invalid_votes": 967
+      },
+      "targets": [
+        {
+          "path": "sources/history-1994-township.json",
+          "baseBlob": "b697db24efa37e03002480c442ee9e1e7fadcc58",
+          "pointer": "/partial_counties/35/profiles/0/issued_not_cast"
+        },
+        {
+          "path": "assets/history-local-1994.json",
+          "baseBlob": "125be3151d0321eabbbfb7b11a04b95b3efaf4ee",
+          "pointer": "/partialTownshipReturns/35/profiles/0/issued_not_cast"
+        }
+      ]
+    },
+    {
+      "electionDate": "1993-11-27",
+      "office": "mayor",
+      "county": "桃園縣",
+      "town": "楊梅鎮",
+      "field": "issued_not_cast",
+      "old": "key_absent",
+      "value": 6,
+      "evidenceId": "yangmei-ods-L8",
+      "coreControls": {
+        "registered_voters": 64298,
+        "ballots_cast": 45706,
+        "valid_votes": 44648,
+        "invalid_votes": 1058
+      },
+      "targets": [
+        {
+          "path": "assets/history-local-1993.json",
+          "baseBlob": "7b7bf1c90078d8a67ad05ce1362674d31e9eba18",
+          "pointer": "/townProfiles/44/issued_not_cast"
+        }
+      ]
+    }
+  ],
+  "reconciliation": {
+    "verifiedSourceSha256": 2,
+    "existingCoreValuesPerElection": 4,
+    "uniqueFields": 2,
+    "mirrorWritesIfAccepted": 3
+  },
+  "hold": [
+    "1990龟山乡4项统计虽闭合但不混入1994，也未并入本候选。",
+    "1990芦竹乡票务差1仍无签章原件；不推改。",
+    "两地方官方年报为后编资料，不冒称当届签章表；正式接入前须复查缓存、加载和差异。"
+  ],
+  "closureApproved": false
+}
