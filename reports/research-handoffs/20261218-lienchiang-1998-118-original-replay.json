@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "phase": "candidate-verified-not-published",
+  "researchPR": 118,
+  "researchHead": "b02211aa6b7b4221ecc127586b5946a18aebf37f",
+  "baseline": "2b51ba033683692bcf08c9c73c52e514bd09aded",
+  "publicCandidatePath": "assets/historical-election-returns/1998-lienchiang-legislative-regional.json",
+  "sources": {
+    "returns": {
+      "kind": "county-commission-table-in-contemporary-newspaper",
+      "url": "https://client.matsu.idv.tw/literature/matsunews/1998_12.pdf#page=11",
+      "sha256": "b6dc039a8be45f89079763b6420d3155768657dd7dfca4e0ced88115676878d7",
+      "pdfPage": 11,
+      "printedPage": 2
+    },
+    "scope": {
+      "kind": "official-contemporary-election-bulletin",
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/02%E7%AB%8B%E6%B3%95%E5%A7%94%E5%93%A1/087%E5%B9%B4%E7%AC%AC4%E5%B1%86/01%E5%8D%80%E5%9F%9F/29%E9%80%A3%E6%B1%9F%E7%B8%A3/%E9%80%A3%E6%B1%9F%E7%B8%A3%E7%AB%8B%E5%A7%94%E9%81%B8%E8%88%89.pdf#page=2",
+      "sha256": "f655df3b988e5b7e27d71c12909f06069d7a82d7742eab4a7f9bca942059b8cb",
+      "pdfPage": 2,
+      "locator": "右上：投（開）票所地點一覽表，配置前往投票村別"
+    },
+    "candidateCheck": {
+      "kind": "central-election-commission-database-aggregate",
+      "url": "https://db.cec.gov.tw/ElecTable/Election/ElecTickets?areaCode=00&cityCode=002&dataLevel=A&dataType=tickets&deptCode=000&legisId=L1&liCode=0000&prvCode=04&subjectId=L0&themeId=b09574a77dbe889722955d9fd9f3cb6b&typeId=ELC",
+      "votes": 2443
+    }
+  },
+  "crosscheck": {
+    "rows": 8,
+    "stationVoteCells": 8,
+    "stationCoreStatistics": 32,
+    "townStats": {
+      "南竿乡": [
+        2638,
+        1638,
+        1488,
+        150
+      ],
+      "北竿乡": [
+        929,
+        503,
+        399,
+        104
+      ],
+      "莒光乡": [
+        652,
+        281,
+        253,
+        28
+      ],
+      "东引乡": [
+        515,
+        333,
+        303,
+        30
+      ]
+    },
+    "countyStats": [
+      4734,
+      2755,
+      2443,
+      312
+    ],
+    "statOrder": [
+      "registered_voters",
+      "ballots_cast",
+      "valid_votes",
+      "invalid_votes"
+    ],
+    "printedVillageLabels": 22,
+    "singleVillageStations": 1,
+    "combinedVillageStations": 7,
+    "originalPaperPublisher": "連江縣選委會 製表",
+    "manualReplay": "逐数目读原报页、独立匹配公报村别，将四乡与全县逐项同正式选举数据对账"
+  },
+  "remaining": [
+    "1995年平地票庄金生/章仁香冲突和第1所原印小计冲突不涉及1998年，不修改",
+    "经泽为公报及报纸当届用字，不以今日福沃覆盖",
+    "未确认准确历史几何，未设置现代村里ID，不补省长、少数民族或台北市票种",
+    "现有县乡合计与逐所原表一致，候选没有覆盖任何上级值；待发布"
+  ]
+}

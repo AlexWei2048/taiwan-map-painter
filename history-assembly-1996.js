@@ -206,7 +206,11 @@ function createAPI(root){
   for(const r of [...rows].sort((a,b)=>key(a).localeCompare(key(b),'zh',{numeric:true})||b.votes-a.votes||Number(a.number)-Number(b.number)))out.push([1996,'区域国大代表',normalize(r.county),normalize(r.district),normalize(r.town),r.number,String(r.name).split('乾').map(normalize).join('乾'),r.gender,r.incumbent===null?'待核':r.incumbent?'现任':'',normalize(r.party),r.votes,(100*r.votes/totals.get(key(r))).toFixed(4)+'%',r.elected?'是':'',[r.source_cell==='omitted'?'原格省略；双向对账确认为0':'',r.incumbent_verification==='source-conflict'?'现任来源冲突；原始标记 '+(r.incumbent_source_variant?'是':'否'):r.incumbent_evidence?'现任已逐人裁定；原始标记否；'+r.incumbent_evidence+'；'+r.incumbent_source+(r.incumbent_additional_source?'；'+r.incumbent_additional_source:''):'',r.bulletin_source?'公报姓名 '+r.bulletin_name+'；公报性别 '+r.bulletin_gender+'；公报推荐 '+(r.bulletin_party??'原印空白')+(r.bulletin_name_variant?'；姓名异文待核':'')+(r.nccu_party_variant?'；政大推荐异文 '+r.nccu_party_variant:'')+'；'+r.bulletin_source:''].filter(Boolean).join('；')]);
   return '\uFEFF'+out.map(r=>r.map(q).join(',')).join('\r\n');
  }
- return {OFFICE,YEAR,validate,incumbentAdjudications,taipeiIncumbencyReview,retrospectiveListReview,bulletinIdentityReview,incumbentEvidencePaths,workspaceSnapshot,geometry,townResult,choices,workspaceResult,exportSelection,load,clearPending:()=>{pending=null}};
+ function regionalPrecinctDownload({year,office,ballot,county,scope}={}){
+  if(year!==YEAR||office!==OFFICE||ballot!=='regional'||county!=='连江县'||scope!=='county')return null;
+  return {count:7,path:'assets/historical-election-returns/1996-lienchiang-national-assembly-regional.json',label:'下载连江县逐所原表数据（JSON）'};
+ }
+ return {OFFICE,YEAR,regionalPrecinctDownload,validate,incumbentAdjudications,taipeiIncumbencyReview,retrospectiveListReview,bulletinIdentityReview,incumbentEvidencePaths,workspaceSnapshot,geometry,townResult,choices,workspaceResult,exportSelection,load,clearPending:()=>{pending=null}};
 }
  const api=createAPI(root);if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.HistoryAssembly1996=api;
 })(typeof globalThis!=='undefined'?globalThis:this);

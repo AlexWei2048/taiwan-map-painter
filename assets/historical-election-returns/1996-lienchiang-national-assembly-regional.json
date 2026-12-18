@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 1,
+  "electionDate": "1996-03-23",
+  "office": "national-assembly",
+  "ballot": "regional",
+  "county": "连江县",
+  "districtSourceCode": "03|023|01",
+  "level": "polling-place",
+  "scopeNote": "同日报纸的区域代表开票表；所旁村名为原印并列，保留整组，不按村分票；不是当届法定边界。",
+  "candidates": [
+    {
+      "number": 1,
+      "nameAsPrinted": "陳元利"
+    },
+    {
+      "number": 2,
+      "nameAsPrinted": "魏耀乾"
+    },
+    {
+      "number": 3,
+      "nameAsPrinted": "陳雪生"
+    },
+    {
+      "number": 4,
+      "nameAsPrinted": "曹原彰"
+    }
+  ],
+  "sources": {
+    "returns": {
+      "url": "https://client.matsu.idv.tw/literature/matsunews/1996_03.pdf#page=47",
+      "sha256": "a8a73eade5715c6b12ebfe2d923f1c83c37cc14e3646ef95eed7db1cb5568a0f",
+      "pdfPage": 47,
+      "printedPage": 2,
+      "locator": "1996-03-24第2版，上中组合原表中「國民大會代表選舉／區域」各栏；右边所名和同排原印村名，不使用总统栏或平地栏"
+    },
+    "ballotIdentity": {
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/29%E9%80%A3%E6%B1%9F%E7%B8%A3/01%E9%80%A3%E6%B1%9F%E7%B8%A3%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf#page=1",
+      "sha256": "0149053a38f7b50100360282f4efad243b20ee83d7215e3cddafb6c4864b7426",
+      "pdfPage": 1,
+      "locator": "右上区域候选人四栏，核实姓名、号次与1996-03-23投票日期；公报不证明逐所数字或村别"
+    }
+  },
+  "precincts": [
+    {
+      "station": "0001",
+      "townAsPrinted": "南竿鄉",
+      "scope": "combined-settlements-as-printed",
+      "villagesAsPrinted": [
+        "介壽",
+        "復興",
+        "經澤"
+      ],
+      "registered_voters": 1507,
+      "ballots_cast": 1133,
+      "valid_votes": 1125,
+      "invalid_votes": 8,
+      "votes": [
+        337,
+        9,
+        247,
+        532
+      ]
+    },
+    {
+      "station": "0002",
+      "townAsPrinted": "南竿鄉",
+      "scope": "combined-settlements-as-printed",
+      "villagesAsPrinted": [
+        "清水",
+        "仁愛",
+        "津沙",
+        "馬祖",
+        "四維",
+        "珠螺"
+      ],
+      "registered_voters": 732,
+      "ballots_cast": 532,
+      "valid_votes": 525,
+      "invalid_votes": 7,
+      "votes": [
+        92,
+        8,
+        221,
+        204
+      ]
+    },
+    {
+      "station": "0003",
+      "townAsPrinted": "北竿鄉",
+      "scope": "combined-settlements-as-printed",
+      "villagesAsPrinted": [
+        "塘岐",
+        "后沃",
+        "橋仔"
+      ],
+      "registered_voters": 517,
+      "ballots_cast": 341,
+      "valid_votes": 336,
+      "invalid_votes": 5,
+      "votes": [
+        86,
+        5,
+        125,
+        120
+      ]
+    },
+    {
+      "station": "0004",
+      "townAsPrinted": "北竿鄉",
+      "scope": "combined-settlements-as-printed",
+      "villagesAsPrinted": [
+        "白沙",
+        "坂里",
+        "芹壁"
+      ],
+      "registered_voters": 238,
+      "ballots_cast": 147,
+      "valid_votes": 143,
+      "invalid_votes": 4,
+      "votes": [
+        20,
+        3,
+        30,
+        90
+      ]
+    },
+    {
+      "station": "0005",
+      "townAsPrinted": "莒光鄉",
+      "scope": "combined-settlements-as-printed",
+      "villagesAsPrinted": [
+        "青帆",
+        "田沃",
+        "西坵"
+      ],
+      "registered_voters": 228,
+      "ballots_cast": 105,
+      "valid_votes": 101,
+      "invalid_votes": 4,
+      "votes": [
+        34,
+        3,
+        38,
+        26
+      ]
+    },
+    {
+      "station": "0006",
+      "townAsPrinted": "莒光鄉",
+      "scope": "combined-settlements-as-printed",
+      "villagesAsPrinted": [
+        "大坪",
+        "福正"
+      ],
+      "registered_voters": 148,
+      "ballots_cast": 64,
+      "valid_votes": 64,
+      "invalid_votes": 0,
+      "votes": [
+        23,
+        0,
+        17,
+        24
+      ]
+    },
+    {
+      "station": "0007",
+      "townAsPrinted": "東引鄉",
+      "scope": "combined-settlements-as-printed",
+      "villagesAsPrinted": [
+        "中柳",
+        "樂華"
+      ],
+      "registered_voters": 424,
+      "ballots_cast": 300,
+      "valid_votes": 295,
+      "invalid_votes": 5,
+      "votes": [
+        77,
+        1,
+        122,
+        95
+      ]
+    }
+  ]
+}

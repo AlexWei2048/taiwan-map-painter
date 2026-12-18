@@ -733,8 +733,10 @@
   return mapLoad;
  }
  function regionalPrecinctDownload({year,office,ballot,county,town}={}){
-  return Number(year)===2020&&office==='legislative'&&ballot==='regional'&&county==='澎湖县'&&!town?
-   {path:'assets/historical-election-returns/2020-penghu-legislative-regional.json',count:119,label:'下载澎湖县逐所票表（JSON）'}:null;
+  if(office!=='legislative'||ballot!=='regional'||town)return null;
+  if(Number(year)===2020&&county==='澎湖县')return {path:'assets/historical-election-returns/2020-penghu-legislative-regional.json',count:119,label:'下载澎湖县逐所票表（JSON）'};
+  if(Number(year)===1998&&county==='连江县')return {path:'assets/historical-election-returns/1998-lienchiang-legislative-regional.json',count:8,label:'下载连江县逐所票表（JSON）'};
+  return null;
  }
  const api={regionalPrecinctDownload,apply1998StatutoryNotice,townRows,apply1992Local,apply2001Corrections:verified2001,YEARS,ballots,levels,multiMember,countyLabelsOnly,seatBadgeComposition,districtKey,winners,composition,renderMode,rows,note,districtNumber,districtGeometry,scopeGeometry,auditPartyTownVotes,singleMemberGeometry,periodSingleMemberGeometry,load,loadMap,loadKaohsiungVillages,kaohsiungSplitFragment};
  if(typeof module!=='undefined'&&module.exports)module.exports=api;

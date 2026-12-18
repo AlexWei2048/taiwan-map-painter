@@ -920,6 +920,12 @@
   root.hidden=!legislativeMode;root.replaceChildren();if(!legislativeMode)return;
   if(assembly1996Mode()){
    const legal=db.legislative.filter(r=>r.level==='district'&&(!county||r.county===county)),head=createHistoryElement('div','history-legislative-head');head.append(createHistoryElement('strong','','1996年“国大代表”区域代表'),createHistoryElement('span','',county||'全部地区（含金门、马祖）'));root.append(head,createHistoryElement('p','data-help',legal.filter(r=>r.elected).length+'席 · '+legal.length+'名区域候选人（县市范围）'));
+   const archive=globalThis.HistoryAssembly1996?.regionalPrecinctDownload({year:legislativeYear,office:legislativeOffice,ballot:legislativeBallot,county,scope:legislativeTownView()?'town':legislativeFocus?'district':'county'});
+   if(archive){
+    const note=createHistoryElement('p','data-help',archive.count+' 个投开票所，按原表列示，不是村里票表。 ');
+    const link=createHistoryElement('a','',archive.label);link.href=archive.path;link.target='_blank';link.rel='noopener noreferrer';
+    note.append(link);root.append(note);
+   }
    if(!county){
     const tableFor=(parent,labels,rows)=>{const table=createHistoryElement('table','history-candidate-table'),thead=document.createElement('thead'),tr=document.createElement('tr'),body=document.createElement('tbody');for(const label of labels)tr.append(createHistoryElement('th','',label));thead.append(tr);table.append(thead,body);for(const row of rows)body.append(row);const wrap=createHistoryElement('div','history-table-wrap');wrap.append(table);parent.append(wrap);return body;};
     const minor=document.createElement('details');minor.append(createHistoryElement('summary','','少数民族代表（2区、6席）'),createHistoryElement('p','data-help','仅全域法定选区票表；分地区得票尚缺，山地性别统计有来源冲突。'));

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "kind": "candidate-original-review-not-production",
+  "main": "2b51ba033683692bcf08c9c73c52e514bd09aded",
+  "researchPR": 119,
+  "researchHead": "f4f270400fdd46316d1da3eb6f1ddd6a215aa4c4",
+  "publicCandidatePath": "assets/historical-election-returns/1996-lienchiang-national-assembly-regional.json",
+  "source": {
+    "returns": {
+      "url": "https://client.matsu.idv.tw/literature/matsunews/1996_03.pdf#page=47",
+      "sha256": "a8a73eade5715c6b12ebfe2d923f1c83c37cc14e3646ef95eed7db1cb5568a0f",
+      "pdfPage": 47,
+      "printedPage": 2,
+      "locator": "1996-03-24第2版，上中组合原表中「國民大會代表選舉／區域」各栏；右边所名和同排原印村名，不使用总统栏或平地栏"
+    },
+    "ballotIdentity": {
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/09%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8/085%E5%B9%B4/01%E5%8D%80%E5%9F%9F/29%E9%80%A3%E6%B1%9F%E7%B8%A3/01%E9%80%A3%E6%B1%9F%E7%B8%A3%E5%9C%8B%E5%A4%A7%E4%BB%A3%E8%A1%A8.pdf#page=1",
+      "sha256": "0149053a38f7b50100360282f4efad243b20ee83d7215e3cddafb6c4864b7426",
+      "pdfPage": 1,
+      "locator": "右上区域候选人四栏，核实姓名、号次与1996-03-23投票日期；公报不证明逐所数字或村别"
+    }
+  },
+  "crosscheck": {
+    "countyStats": [
+      3794,
+      2622,
+      2589,
+      33
+    ],
+    "candidateVotes": [
+      669,
+      29,
+      800,
+      1091
+    ],
+    "stationCount": 7,
+    "stationVoteCells": 28,
+    "stationCoreStatisticCells": 28,
+    "sourcePrintedVillageNames": 22
+  },
+  "limits": [
+    "南竿小计手写字迹与明细不一致，1,133+532及1,650+15都支持既有1,665；正式上级数不变",
+    "只转第四栏等区域类四候选；另栏平地一票及总统票不纳入，空白不能补零",
+    "报载村名只作原印对照；未确认村代码、法定选民范围或精确历史边界",
+    "#119其他地方票和少数民族单项不混入，不结案"
+  ]
+}
