@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "grain": "original_printed_reporting_unit_not_legal_village_mapping",
+  "date": "2026-11-28",
+  "researchHead": "f5113513a9ceed77a55081fd8029991249862925",
+  "researchPR": 820,
+  "baselineMain": "ed4c9d4f1db7ff9960f99a1d94bf652ace05563e",
+  "control": {
+    "file": "sources/villages/2026-council-reporting-control-919-920.json",
+    "sha256": "848b06a10f92789c2383ad5d6f98badb67385e621aa8cf85523f441fc556a4d6"
+  },
+  "files": [
+    {
+      "ballot": "mountain",
+      "file": "assets/village-precincts/2026-council-reporting-10002-mountain-820-original-expanded.json",
+      "sha256": "20e5713ab609c4fa992467d7db65c32a1e3482e7d6b8f736a3bad64205bb19df",
+      "priorFile": "assets/village-precincts/2026-council-reporting-10002-mountain.json",
+      "priorSha256": "137c32cb0d667ec576711afe158d257fbf573e717315b3dedc5866ac7c629ba2",
+      "increment": 4,
+      "total": 127
+    },
+    {
+      "ballot": "plains",
+      "file": "assets/village-precincts/2026-council-reporting-10002-plains-820-original-expanded.json",
+      "sha256": "a7d30e844b8df6d7eb404dd0aedd4d9d6ef523a51a5a7b63643eabcdcf4191ad",
+      "priorFile": "assets/village-precincts/2026-council-reporting-10002-plains.json",
+      "priorSha256": "2e5e5c5444622639c9864b470b16954258dc7d66c3ffb9e75717f709cf2b8fbf",
+      "increment": 2,
+      "total": 134
+    }
+  ],
+  "heldOtherOriginalZeros": 29,
+  "newPrecinctVoteCells": 0,
+  "newVillageVoteCells": 0,
+  "newVillageMappings": 0,
+  "newExactBoundaries": 0,
+  "totals": {
+    "rows": 6,
+    "statisticsFields": 24,
+    "stationRows": 7,
+    "controls": 10,
+    "zero": 0,
+    "combined": 3,
+    "noPriorPartial": 6
+  },
+  "evidence": {
+    "independent-scope-check.json": "cf46ed00f56f92957c9671d16c63dfa94fd9623b005f511a0ab5b497c7b299e6",
+    "official-queries.json.gz": "bbcdbdb2296360b7b8d9aa72962aa72d1760f257726da3f6add9e7c277183619",
+    "signed-notice.pdf": "7b603a8a02ba990ec96e9b2d3ff3f64315e83453fea916a5b7206a6f597c18d7",
+    "fixed-research-replay.json": "7fa7e923003c8c5b79502719db4d365d5a06216463aef01bf951c761ef58d3c8"
+  }
+}
