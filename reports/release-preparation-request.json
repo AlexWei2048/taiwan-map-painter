@@ -1,16 +1,17 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "20261218-penghu-1992-evidence-archive",
-  "release": "release/20261218-penghu-1992-evidence-archive",
-  "base": "59771428fe07da69ddb40dc00d40952984693641",
+  "reviewRevision": "20261219-penghu-614-379-evidence",
+  "release": "release/20261219-penghu-614-379-evidence",
+  "base": "d373a9645a77b021300f71b71a5e0558d6cbaca6",
   "acceptedCandidates": [
     {
-      "commit": "85aa5f02fdfc3f3171d8eb0c20c58458870c54f6",
-      "scope": "Archive 12 byte-identical files from fixed #614/#615/#619 plus receipt and replay for 42 stations (126 already published cells, including corrected station 0066/3); evidence only, no production data delta."
+      "commit": "cf1f8a342c279af6d773a50b9bf13d00633f8b9d",
+      "scope": "#614 scoped closure receipt: 42 stations/126 existing votes from #1072, evidence now archived in verified #1074; archive missing 8 exact research files for #379 and 1992 CEC bulletin ballot identity evidence. Net production data: 0."
     }
   ],
   "remaining": [
-    "#614 归档发布与线上核验后才复查结案；#615/#619 更广范围保持开放。",
-    "县级 19,108/19,114、马公 22 所 258/285 和湖西 3,906/3,907 异文不裁定、不重复导入。"
+    "#615/#619 保留马公湖西和县级异文；共享数据缺口键不关。",
+    "#379 不关闭，不扩大 2020 年辖区或边界，不重复导入既有238逐所票种。",
+    "仅受控调度可实际结案 #614。"
   ]
 }
