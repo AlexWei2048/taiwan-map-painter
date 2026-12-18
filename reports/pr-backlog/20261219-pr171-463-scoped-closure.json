@@ -1,0 +1,115 @@
+{
+  "archives": [
+    {
+      "pr": 463,
+      "path": "reports/research-handoffs/20261208-taichung1993-na-d3-winners.md",
+      "blob": "6a61c4fc23856105619742733fb9c40d7d1d174d"
+    },
+    {
+      "pr": 463,
+      "path": "sources/history-expansion/research/1993-taichung-na-d3-official-winners/evidence.json",
+      "blob": "3b27e2a57e05861c2861e7f272c7387ca0d7f60e"
+    },
+    {
+      "pr": 463,
+      "path": "sources/history-expansion/research/1993-taichung-na-d3-official-winners/verify.py",
+      "blob": "9a5e991b5e197e09c3ea324f19b2a4b772b56fe7"
+    },
+    {
+      "pr": 171,
+      "path": "reports/research-handoffs/1993-assembly-taichung-d3-by-election.md",
+      "blob": "d19d09fb58d33eb8c0a80ac3d5544650fe6b654f"
+    },
+    {
+      "pr": 171,
+      "path": "sources/history-expansion/research/1993-assembly-taichung-d3-by-election/ORIGINAL-REPLAY-HANDOFF.md",
+      "blob": "3f7d77903ccfae0874203a9b6d6e9674f4427422"
+    },
+    {
+      "pr": 171,
+      "path": "sources/history-expansion/research/1993-assembly-taichung-d3-by-election/evidence.json",
+      "blob": "84001052a885862ca9462e22202a69924e9c5f05"
+    },
+    {
+      "pr": 171,
+      "path": "sources/history-expansion/research/1993-assembly-taichung-d3-by-election/official-winners.csv",
+      "blob": "803ae8e0eb988e3d8c8f4784453949d5ec47488c"
+    },
+    {
+      "pr": 171,
+      "path": "sources/history-expansion/research/1993-assembly-taichung-d3-by-election/taichung-1993-archive-replay.json",
+      "blob": "2269c42556de71f17fff10d64ddc7f4ecb8cc593"
+    }
+  ],
+  "heads": {
+    "171": "af2627b2b5d8f8cfdc007193687d729276aaf805",
+    "463": "8f5999b5b305eac0e0f86c03a9c6fbc6856692ae"
+  },
+  "branches": {
+    "171": "research/1993-assembly-taichung-d3-by-election-ccb0dec",
+    "463": "dot/research-1993-taichung-na-d3-official-winners"
+  },
+  "release": {
+    "releasePR": 996,
+    "releaseHead": "715e2125f752f2aeb2dc7d16effa1df63054059d",
+    "mergeSha": "8418219620c8a9c4c5756208f3219392d217c6b0",
+    "regressionRun": 49978424151,
+    "visualRun": 49978424084,
+    "pagesRun": 49979584060,
+    "verifyLiveRun": 49979585391
+  },
+  "reviewedAtMain": "47943fede40580df7bdc66a09fd77098d530590c",
+  "sources": [
+    {
+      "type": "official_initial_winner_notice",
+      "url": "https://www.judicial.gov.tw/tw/communique/dl-48175-ae175dd061a741ff82e7492d591de5f0.html",
+      "sha256": "b5092cb603edbbbf1134a59c993c24b6cd8ac9f13e2a14b5d917e1e2e610662d",
+      "pdf_page": 1,
+      "printed_page": 37
+    },
+    {
+      "type": "official_registration_amendment",
+      "url": "https://www.judicial.gov.tw/tw/communique/dl-48204-e8df484a5cdc472dbf4bc1bc0b0facd9.html",
+      "sha256": "fafb0fa0c1e36804cfafcbffac90131a5f0bbecc47dae47e61ab5e0f54e1df24",
+      "pdf_page": 1,
+      "printed_page": 23
+    },
+    {
+      "type": "official_event_chronology",
+      "url": "https://web.cec.gov.tw/api/file/e1ab8c94-5361-44bf-b117-38ad84ba29d1.pdf#page=6",
+      "sha256": "fcc68b05c414ec379e6b49debeefe487faa97fab38541d10f81a5d495a47671e",
+      "pdf_page": 6
+    },
+    {
+      "type": "same_term_regular_electoral_scope",
+      "url": "https://www.judicial.gov.tw/tw/communique/dl-48719-871d4c5b10fc43f99d9a07a73990e330.html#page=2",
+      "sha256": "d8590f3ea862eff2b47c1384988a64bb3be1d6d8bf337c1845236a2b155e7c94",
+      "pdf_page": 2,
+      "printed_page": 22
+    }
+  ],
+  "gapAudit": "reports/assembly-by-election-staging-audit-20261209.json",
+  "publishedAcceptance": [
+    486,
+    563,
+    996
+  ],
+  "taskKey": "by:national-assembly:1993-10-02:臺中縣:第三選舉區#official-initial-winners",
+  "scope": "固定研究交付只有首次正式當選公告的兩名當選人與可復放原件；原PR不宣稱完整選舉。#463 與 #171 同一公告及同一交付，不作獨立來源。",
+  "gapsRemainInContest": [
+    "完整名錄、號次、未當選者及逐人得票",
+    "四項區級統計及現任",
+    "分鄉票表、當屆投開票所配置與歷史選區幾何",
+    "法定名額及婦保原件"
+  ],
+  "nextOriginal": "中選會《會議議事錄》第八輯第182次會議第五案印85–89頁；尚未取得。不把兩位合計70,844當有效票，不將同屆六鄉鎮文字範圍當幾何。",
+  "netNew": {
+    "votes": 0,
+    "statistics": 0,
+    "mapping": 0
+  },
+  "publicFiles": {
+    "sources/history-expansion/national-assembly-by-elections-staging.json": "29d8cc928319f6e0060e96d11144604a183ff11cf7f189529be5ffbc775e4008",
+    "history-coverage.js": "e1eff2156db6d23db8696c949bed2d2e40eb20eedecf9e5c4259720049095c15"
+  }
+}
