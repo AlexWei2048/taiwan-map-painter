@@ -1,0 +1,759 @@
+{
+  "schemaVersion": 1,
+  "stage": "proposed-not-published",
+  "main": "29e7c1fc2405d1728a0cd6f9518086afb4899055",
+  "researchPR": 184,
+  "fixedResearchHead": "45b1903504d15e2e7cf722c7736df3b1975db03f",
+  "electionDate": "1994-01-29",
+  "historicalCounty": "高雄縣",
+  "office": "township",
+  "source": {
+    "url": "https://web.cec.gov.tw/api/file/d8d09103-4f24-44d2-997e-a35939ccd3d7.pdf",
+    "sha256": "dcee37247dc407b648d378a523c15e493f11525d2d6dc70138fb814faf385bb0",
+    "title": "高雄縣第十二屆鄉鎮市長（鳳山市第七屆）選舉投開票結果統計表",
+    "pdfPages": [
+      1,
+      2
+    ],
+    "printedPages": [
+      3,
+      4
+    ],
+    "repro": "对下载的PDF第1、2页作版面旋转（Pillow Image.rotate(270, expand=True)）后对照印刷栏位。",
+    "gitBlob": "f30f355e96e308a75a6874e490e6c0227cb4c751",
+    "archivedFile": "sources/history-expansion/research/1994-kaohsiung-township-original-accounting/raw/official-accounting.pdf",
+    "independentReplay": "两页旋转后重新逐格键入27组三项数值；固定原件SHA-256重算一致"
+  },
+  "reconciliation": {
+    "countySourceTotals": [
+      32,
+      596321,
+      156889
+    ],
+    "sumOf27PrintedTowns": [
+      32,
+      596321,
+      156888
+    ],
+    "orderedFields": [
+      "issued_not_cast",
+      "issued_ballots",
+      "unused_ballots"
+    ],
+    "uniqueNewFields": 78,
+    "mirroredAdditions": 156,
+    "newOriginalZeros": 14,
+    "matchedExistingCoreFieldsAcrossBothMirrors": 216,
+    "excludedExistingTown": "梓官鄉"
+  },
+  "rows": [
+    {
+      "town": "鳳山市",
+      "contestId": "1994-township:高雄县:regional:凤山市",
+      "sourcePage": 1,
+      "printedPage": 3,
+      "controls": {
+        "registered_voters": 186455,
+        "ballots_cast": 135774,
+        "valid_votes": 132612,
+        "invalid_votes": 3162
+      },
+      "targets": [
+        {
+          "file": "sources/history-1994-township.json",
+          "pointer": "/counties/1/districts/0"
+        },
+        {
+          "file": "assets/history-local-1994.json",
+          "pointer": "/contests/45"
+        }
+      ],
+      "values": {
+        "issued_not_cast": 7,
+        "issued_ballots": 135781,
+        "unused_ballots": 50674
+      }
+    },
+    {
+      "town": "林園鄉",
+      "contestId": "1994-township:高雄县:regional:林园乡",
+      "sourcePage": 1,
+      "printedPage": 3,
+      "controls": {
+        "registered_voters": 40879,
+        "ballots_cast": 33573,
+        "valid_votes": 32888,
+        "invalid_votes": 685
+      },
+      "targets": [
+        {
+          "file": "sources/history-1994-township.json",
+          "pointer": "/counties/1/districts/1"
+        },
+        {
+          "file": "assets/history-local-1994.json",
+          "pointer": "/contests/46"
+        }
+      ],
+      "values": {
+        "issued_not_cast": 5,
+        "issued_ballots": 33578,
+        "unused_ballots": 7301
+      }
+    },
+    {
+      "town": "大寮鄉",
+      "contestId": "1994-township:高雄县:regional:大寮乡",
+      "sourcePage": 1,
+      "printedPage": 3,
+      "controls": {
+        "registered_voters": 67460,
+        "ballots_cast": 53041,
+        "valid_votes": 51495,
+        "invalid_votes": 1546
+      },
+      "targets": [
+        {
+          "file": "sources/history-1994-township.json",
+          "pointer": "/counties/1/districts/2"
+        },
+        {
+          "file": "assets/history-local-1994.json",
+          "pointer": "/contests/47"
+        }
+      ],
+      "values": {
+        "issued_not_cast": 3,
+        "issued_ballots": 53044,
+        "unused_ballots": 14416
+      }
+    },
+    {
+      "town": "大樹鄉",
+      "contestId": "1994-township:高雄县:regional:大树乡",
+      "sourcePage": 1,
+      "printedPage": 3,
+      "controls": {
+        "registered_voters": 30276,
+        "ballots_cast": 25149,
+        "valid_votes": 24743,
+        "invalid_votes": 406
+      },
+      "targets": [
+        {
+          "file": "sources/history-1994-township.json",
+          "pointer": "/counties/1/districts/3"
+        },
+        {
+          "file": "assets/history-local-1994.json",
+          "pointer": "/contests/48"
+        }
+      ],
+      "values": {
+        "issued_not_cast": 0,
+        "issued_ballots": 25149,
+        "unused_ballots": 5127
+      }
+    },
+    {
+      "town": "仁武鄉",
+      "contestId": "1994-township:高雄县:regional:仁武乡",
+      "sourcePage": 1,
+      "printedPage": 3,
+      "controls": {
+        "registered_voters": 24324,
+        "ballots_cast": 20102,
+        "valid_votes": 19699,
+        "invalid_votes": 403
+      },
+      "targets": [
+        {
+          "file": "sources/history-1994-township.json",
+          "pointer": "/counties/1/districts/4"
+        },
+        {
+          "file": "assets/history-local-1994.json",
+          "pointer": "/contests/49"
+        }
+      ],
+      "values": {
+        "issued_not_cast": 0,
+        "issued_ballots": 20102,
+        "unused_ballots": 4222
+      }
+    },
+    {
+      "town": "大社鄉",
+      "contestId": "1994-township:高雄县:regional:大社乡",
+      "sourcePage": 1,
+      "printedPage": 3,
+      "controls": {
+        "registered_voters": 18414,
+        "ballots_cast": 15295,
+        "valid_votes": 14903,
+        "invalid_votes": 392
+      },
+      "targets": [
+        {
+          "file": "sources/history-1994-township.json",
+          "pointer": "/counties/1/districts/5"
+        },
+        {
+          "file": "assets/history-local-1994.json",
+          "pointer": "/contests/50"
+        }
+      ],
+      "values": {
+        "issued_not_cast": 0,
+        "issued_ballots": 15295,
+        "unused_ballots": 3119
+      }
+    },
+    {
+      "town": "鳥松鄉",
+      "contestId": "1994-township:高雄县:regional:鸟松乡",
+      "sourcePage": 1,
+      "printedPage": 3,
+      "controls": {
+        "registered_voters": 20101,
+        "ballots_cast": 16802,
+        "valid_votes": 16376,
+        "invalid_votes": 426
+      },
+      "targets": [
+        {
+          "file": "sources/history-1994-township.json",
+          "pointer": "/counties/1/districts/6"
+        },
+        {
+          "file": "assets/history-local-1994.json",
+          "pointer": "/contests/51"
+        }
+      ],
+      "values": {
+        "issued_not_cast": 0,
+        "issued_ballots": 16802,
+        "unused_ballots": 3299
+      }
+    },
+    {
+      "town": "岡山鎮",
+      "contestId": "1994-township:高雄县:regional:冈山镇",
+      "sourcePage": 1,
+      "printedPage": 3,
+      "controls": {
+        "registered_voters": 56266,
+        "ballots_cast": 43424,
+        "valid_votes": 41575,
+        "invalid_votes": 1849
+      },
+      "targets": [
+        {
+          "file": "sources/history-1994-township.json",
+          "pointer": "/counties/1/districts/7"
+        },
+        {
+          "file": "assets/history-local-1994.json",
+          "pointer": "/contests/52"
+        }
+      ],
+      "values": {
+        "issued_not_cast": 3,
+        "issued_ballots": 43427,
+        "unused_ballots": 12839
+      }
+    },
+    {
+      "town": "橋頭鄉",
+      "contestId": "1994-township:高雄县:regional:桥头乡",
+      "sourcePage": 1,
+      "printedPage": 3,
+      "controls": {
+        "registered_voters": 24304,
+        "ballots_cast": 21030,
+        "valid_votes": 20610,
+        "invalid_votes": 420
+      },
+      "targets": [
+        {
+          "file": "sources/history-1994-township.json",
+          "pointer": "/counties/1/districts/8"
+        },
+        {
+          "file": "assets/history-local-1994.json",
+          "pointer": "/contests/53"
+        }
+      ],
+      "values": {
+        "issued_not_cast": 1,
+        "issued_ballots": 21031,
+        "unused_ballots": 3273
+      }
+    },
+    {
+      "town": "燕巢鄉",
+      "contestId": "1994-township:高雄县:regional:燕巢乡",
+      "sourcePage": 1,
+      "printedPage": 3,
+      "controls": {
+        "registered_voters": 22342,
+        "ballots_cast": 18145,
+        "valid_votes": 17658,
+        "invalid_votes": 487
+      },
+      "targets": [
+        {
+          "file": "sources/history-1994-township.json",
+          "pointer": "/counties/1/districts/9"
+        },
+        {
+          "file": "assets/history-local-1994.json",
+          "pointer": "/contests/54"
+        }
+      ],
+      "values": {
+        "issued_not_cast": 2,
+        "issued_ballots": 18147,
+        "unused_ballots": 4195
+      }
+    },
+    {
+      "town": "田寮鄉",
+      "contestId": "1994-township:高雄县:regional:田寮乡",
+      "sourcePage": 1,
+      "printedPage": 3,
+      "controls": {
+        "registered_voters": 8197,
+        "ballots_cast": 7027,
+        "valid_votes": 6904,
+        "invalid_votes": 123
+      },
+      "targets": [
+        {
+          "file": "sources/history-1994-township.json",
+          "pointer": "/counties/1/districts/10"
+        },
+        {
+          "file": "assets/history-local-1994.json",
+          "pointer": "/contests/55"
+        }
+      ],
+      "values": {
+        "issued_not_cast": 0,
+        "issued_ballots": 7027,
+        "unused_ballots": 1170
+      }
+    },
+    {
+      "town": "阿蓮鄉",
+      "contestId": "1994-township:高雄县:regional:阿莲乡",
+      "sourcePage": 1,
+      "printedPage": 3,
+      "controls": {
+        "registered_voters": 19091,
+        "ballots_cast": 15924,
+        "valid_votes": 15599,
+        "invalid_votes": 325
+      },
+      "targets": [
+        {
+          "file": "sources/history-1994-township.json",
+          "pointer": "/counties/1/districts/11"
+        },
+        {
+          "file": "assets/history-local-1994.json",
+          "pointer": "/contests/56"
+        }
+      ],
+      "values": {
+        "issued_not_cast": 0,
+        "issued_ballots": 15924,
+        "unused_ballots": 3167
+      }
+    },
+    {
+      "town": "路竹鄉",
+      "contestId": "1994-township:高雄县:regional:路竹乡",
+      "sourcePage": 1,
+      "printedPage": 3,
+      "controls": {
+        "registered_voters": 33239,
+        "ballots_cast": 27366,
+        "valid_votes": 26379,
+        "invalid_votes": 987
+      },
+      "targets": [
+        {
+          "file": "sources/history-1994-township.json",
+          "pointer": "/counties/1/districts/12"
+        },
+        {
+          "file": "assets/history-local-1994.json",
+          "pointer": "/contests/57"
+        }
+      ],
+      "values": {
+        "issued_not_cast": 5,
+        "issued_ballots": 27371,
+        "unused_ballots": 5868
+      }
+    },
+    {
+      "town": "湖內鄉",
+      "contestId": "1994-township:高雄县:regional:湖内乡",
+      "sourcePage": 1,
+      "printedPage": 3,
+      "controls": {
+        "registered_voters": 17034,
+        "ballots_cast": 13745,
+        "valid_votes": 13373,
+        "invalid_votes": 372
+      },
+      "targets": [
+        {
+          "file": "sources/history-1994-township.json",
+          "pointer": "/counties/1/districts/13"
+        },
+        {
+          "file": "assets/history-local-1994.json",
+          "pointer": "/contests/58"
+        }
+      ],
+      "values": {
+        "issued_not_cast": 1,
+        "issued_ballots": 13746,
+        "unused_ballots": 3288
+      }
+    },
+    {
+      "town": "茄萣鄉",
+      "contestId": "1994-township:高雄县:regional:茄萣乡",
+      "sourcePage": 2,
+      "printedPage": 4,
+      "controls": {
+        "registered_voters": 21585,
+        "ballots_cast": 17781,
+        "valid_votes": 17415,
+        "invalid_votes": 366
+      },
+      "targets": [
+        {
+          "file": "sources/history-1994-township.json",
+          "pointer": "/counties/1/districts/14"
+        },
+        {
+          "file": "assets/history-local-1994.json",
+          "pointer": "/contests/59"
+        }
+      ],
+      "values": {
+        "issued_not_cast": 0,
+        "issued_ballots": 17781,
+        "unused_ballots": 3804
+      }
+    },
+    {
+      "town": "彌陀鄉",
+      "contestId": "1994-township:高雄县:regional:弥陀乡",
+      "sourcePage": 2,
+      "printedPage": 4,
+      "controls": {
+        "registered_voters": 13965,
+        "ballots_cast": 12080,
+        "valid_votes": 11923,
+        "invalid_votes": 157
+      },
+      "targets": [
+        {
+          "file": "sources/history-1994-township.json",
+          "pointer": "/counties/1/districts/15"
+        },
+        {
+          "file": "assets/history-local-1994.json",
+          "pointer": "/contests/60"
+        }
+      ],
+      "values": {
+        "issued_not_cast": 0,
+        "issued_ballots": 12080,
+        "unused_ballots": 1885
+      }
+    },
+    {
+      "town": "永安鄉",
+      "contestId": "1994-township:高雄县:regional:永安乡",
+      "sourcePage": 2,
+      "printedPage": 4,
+      "controls": {
+        "registered_voters": 7679,
+        "ballots_cast": 7091,
+        "valid_votes": 6998,
+        "invalid_votes": 93
+      },
+      "targets": [
+        {
+          "file": "sources/history-1994-township.json",
+          "pointer": "/counties/1/districts/16"
+        },
+        {
+          "file": "assets/history-local-1994.json",
+          "pointer": "/contests/61"
+        }
+      ],
+      "values": {
+        "issued_not_cast": 1,
+        "issued_ballots": 7092,
+        "unused_ballots": 587
+      }
+    },
+    {
+      "town": "旗山鎮",
+      "contestId": "1994-township:高雄县:regional:旗山镇",
+      "sourcePage": 2,
+      "printedPage": 4,
+      "controls": {
+        "registered_voters": 32864,
+        "ballots_cast": 25243,
+        "valid_votes": 24912,
+        "invalid_votes": 331
+      },
+      "targets": [
+        {
+          "file": "sources/history-1994-township.json",
+          "pointer": "/counties/1/districts/18"
+        },
+        {
+          "file": "assets/history-local-1994.json",
+          "pointer": "/contests/63"
+        }
+      ],
+      "values": {
+        "issued_not_cast": 0,
+        "issued_ballots": 25243,
+        "unused_ballots": 7621
+      }
+    },
+    {
+      "town": "美濃鎮",
+      "contestId": "1994-township:高雄县:regional:美浓镇",
+      "sourcePage": 2,
+      "printedPage": 4,
+      "controls": {
+        "registered_voters": 35676,
+        "ballots_cast": 28038,
+        "valid_votes": 27656,
+        "invalid_votes": 382
+      },
+      "targets": [
+        {
+          "file": "sources/history-1994-township.json",
+          "pointer": "/counties/1/districts/19"
+        },
+        {
+          "file": "assets/history-local-1994.json",
+          "pointer": "/contests/64"
+        }
+      ],
+      "values": {
+        "issued_not_cast": 1,
+        "issued_ballots": 28039,
+        "unused_ballots": 7637
+      }
+    },
+    {
+      "town": "六龜鄉",
+      "contestId": "1994-township:高雄县:regional:六龟乡",
+      "sourcePage": 2,
+      "printedPage": 4,
+      "controls": {
+        "registered_voters": 13109,
+        "ballots_cast": 9755,
+        "valid_votes": 9556,
+        "invalid_votes": 199
+      },
+      "targets": [
+        {
+          "file": "sources/history-1994-township.json",
+          "pointer": "/counties/1/districts/20"
+        },
+        {
+          "file": "assets/history-local-1994.json",
+          "pointer": "/contests/65"
+        }
+      ],
+      "values": {
+        "issued_not_cast": 1,
+        "issued_ballots": 9756,
+        "unused_ballots": 3353
+      }
+    },
+    {
+      "town": "甲仙鄉",
+      "contestId": "1994-township:高雄县:regional:甲仙乡",
+      "sourcePage": 2,
+      "printedPage": 4,
+      "controls": {
+        "registered_voters": 6334,
+        "ballots_cast": 3958,
+        "valid_votes": 3852,
+        "invalid_votes": 106
+      },
+      "targets": [
+        {
+          "file": "sources/history-1994-township.json",
+          "pointer": "/counties/1/districts/21"
+        },
+        {
+          "file": "assets/history-local-1994.json",
+          "pointer": "/contests/66"
+        }
+      ],
+      "values": {
+        "issued_not_cast": 0,
+        "issued_ballots": 3958,
+        "unused_ballots": 2376
+      }
+    },
+    {
+      "town": "杉林鄉",
+      "contestId": "1994-township:高雄县:regional:杉林乡",
+      "sourcePage": 2,
+      "printedPage": 4,
+      "controls": {
+        "registered_voters": 10323,
+        "ballots_cast": 8314,
+        "valid_votes": 8186,
+        "invalid_votes": 128
+      },
+      "targets": [
+        {
+          "file": "sources/history-1994-township.json",
+          "pointer": "/counties/1/districts/22"
+        },
+        {
+          "file": "assets/history-local-1994.json",
+          "pointer": "/contests/67"
+        }
+      ],
+      "values": {
+        "issued_not_cast": 0,
+        "issued_ballots": 8314,
+        "unused_ballots": 2009
+      }
+    },
+    {
+      "town": "內門鄉",
+      "contestId": "1994-township:高雄县:regional:内门乡",
+      "sourcePage": 2,
+      "printedPage": 4,
+      "controls": {
+        "registered_voters": 13136,
+        "ballots_cast": 11433,
+        "valid_votes": 11302,
+        "invalid_votes": 131
+      },
+      "targets": [
+        {
+          "file": "sources/history-1994-township.json",
+          "pointer": "/counties/1/districts/23"
+        },
+        {
+          "file": "assets/history-local-1994.json",
+          "pointer": "/contests/68"
+        }
+      ],
+      "values": {
+        "issued_not_cast": 0,
+        "issued_ballots": 11433,
+        "unused_ballots": 1703
+      }
+    },
+    {
+      "town": "茂林鄉",
+      "contestId": "1994-township:高雄县:regional:茂林乡",
+      "sourcePage": 2,
+      "printedPage": 4,
+      "controls": {
+        "registered_voters": 1131,
+        "ballots_cast": 1026,
+        "valid_votes": 1004,
+        "invalid_votes": 22
+      },
+      "targets": [
+        {
+          "file": "sources/history-1994-township.json",
+          "pointer": "/counties/1/districts/24"
+        },
+        {
+          "file": "assets/history-local-1994.json",
+          "pointer": "/contests/69"
+        }
+      ],
+      "values": {
+        "issued_not_cast": 0,
+        "issued_ballots": 1026,
+        "unused_ballots": 105
+      }
+    },
+    {
+      "town": "桃源鄉",
+      "contestId": "1994-township:高雄县:regional:桃源乡",
+      "sourcePage": 2,
+      "printedPage": 4,
+      "controls": {
+        "registered_voters": 2847,
+        "ballots_cast": 2365,
+        "valid_votes": 2326,
+        "invalid_votes": 39
+      },
+      "targets": [
+        {
+          "file": "sources/history-1994-township.json",
+          "pointer": "/counties/1/districts/25"
+        },
+        {
+          "file": "assets/history-local-1994.json",
+          "pointer": "/contests/70"
+        }
+      ],
+      "values": {
+        "issued_not_cast": 1,
+        "issued_ballots": 2366,
+        "unused_ballots": 481
+      }
+    },
+    {
+      "town": "三民鄉",
+      "contestId": "1994-township:高雄县:regional:三民乡",
+      "sourcePage": 2,
+      "printedPage": 4,
+      "controls": {
+        "registered_voters": 1714,
+        "ballots_cast": 1511,
+        "valid_votes": 1492,
+        "invalid_votes": 19
+      },
+      "targets": [
+        {
+          "file": "sources/history-1994-township.json",
+          "pointer": "/counties/1/districts/26"
+        },
+        {
+          "file": "assets/history-local-1994.json",
+          "pointer": "/contests/71"
+        }
+      ],
+      "values": {
+        "issued_not_cast": 0,
+        "issued_ballots": 1511,
+        "unused_ballots": 203
+      }
+    }
+  ],
+  "holds": [
+    "县级用余票差1不分配",
+    "梓官两镜像已录、三字段不重复",
+    "不改候选人票、实投率或地图"
+  ],
+  "closureApproved": false
+}
