@@ -1,0 +1,172 @@
+{
+  "schemaVersion": 1,
+  "electionDate": "1998-12-05",
+  "county": "连江县",
+  "office": "legislative",
+  "ballot": "regional",
+  "level": "polling-place",
+  "note": "县选委会制表，同期《马祖日报》刊载。村名按当届公报原印，跨村所保留整组，不分摊。",
+  "candidates": [
+    {
+      "number": 1,
+      "nameAsPrinted": "曹爾忠"
+    }
+  ],
+  "sources": {
+    "returns": {
+      "kind": "county-commission-table-in-contemporary-newspaper",
+      "url": "https://client.matsu.idv.tw/literature/matsunews/1998_12.pdf#page=11",
+      "sha256": "b6dc039a8be45f89079763b6420d3155768657dd7dfca4e0ced88115676878d7",
+      "pdfPage": 11,
+      "printedPage": 2
+    },
+    "scope": {
+      "kind": "official-contemporary-election-bulletin",
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/02%E7%AB%8B%E6%B3%95%E5%A7%94%E5%93%A1/087%E5%B9%B4%E7%AC%AC4%E5%B1%86/01%E5%8D%80%E5%9F%9F/29%E9%80%A3%E6%B1%9F%E7%B8%A3/%E9%80%A3%E6%B1%9F%E7%B8%A3%E7%AB%8B%E5%A7%94%E9%81%B8%E8%88%89.pdf#page=2",
+      "sha256": "f655df3b988e5b7e27d71c12909f06069d7a82d7742eab4a7f9bca942059b8cb",
+      "pdfPage": 2,
+      "locator": "右上：投（開）票所地點一覽表，配置前往投票村別"
+    },
+    "candidateCheck": {
+      "kind": "central-election-commission-database-aggregate",
+      "url": "https://db.cec.gov.tw/ElecTable/Election/ElecTickets?areaCode=00&cityCode=002&dataLevel=A&dataType=tickets&deptCode=000&legisId=L1&liCode=0000&prvCode=04&subjectId=L0&themeId=b09574a77dbe889722955d9fd9f3cb6b&typeId=ELC",
+      "votes": 2443
+    }
+  },
+  "precincts": [
+    {
+      "station": "0001",
+      "town": "南竿乡",
+      "scope": "single-village",
+      "villagesAsPrinted": [
+        "介壽村"
+      ],
+      "registered_voters": 996,
+      "ballots_cast": 631,
+      "valid_votes": 568,
+      "invalid_votes": 63,
+      "votes": [
+        568
+      ]
+    },
+    {
+      "station": "0002",
+      "town": "南竿乡",
+      "scope": "combined-villages",
+      "villagesAsPrinted": [
+        "復興村",
+        "經澤村"
+      ],
+      "registered_voters": 790,
+      "ballots_cast": 512,
+      "valid_votes": 477,
+      "invalid_votes": 35,
+      "votes": [
+        477
+      ]
+    },
+    {
+      "station": "0003",
+      "town": "南竿乡",
+      "scope": "combined-villages",
+      "villagesAsPrinted": [
+        "清水村",
+        "仁愛村",
+        "津沙村",
+        "馬祖村",
+        "珠螺村",
+        "四維村"
+      ],
+      "registered_voters": 852,
+      "ballots_cast": 495,
+      "valid_votes": 443,
+      "invalid_votes": 52,
+      "votes": [
+        443
+      ]
+    },
+    {
+      "station": "0004",
+      "town": "北竿乡",
+      "scope": "combined-villages",
+      "villagesAsPrinted": [
+        "塘岐村",
+        "后沃村",
+        "橋仔村"
+      ],
+      "registered_voters": 666,
+      "ballots_cast": 353,
+      "valid_votes": 277,
+      "invalid_votes": 76,
+      "votes": [
+        277
+      ]
+    },
+    {
+      "station": "0005",
+      "town": "北竿乡",
+      "scope": "combined-villages",
+      "villagesAsPrinted": [
+        "坂里村",
+        "白沙村",
+        "芹壁村"
+      ],
+      "registered_voters": 263,
+      "ballots_cast": 150,
+      "valid_votes": 122,
+      "invalid_votes": 28,
+      "votes": [
+        122
+      ]
+    },
+    {
+      "station": "0006",
+      "town": "莒光乡",
+      "scope": "combined-villages",
+      "villagesAsPrinted": [
+        "青帆村",
+        "田沃村",
+        "西坵村"
+      ],
+      "registered_voters": 426,
+      "ballots_cast": 159,
+      "valid_votes": 140,
+      "invalid_votes": 19,
+      "votes": [
+        140
+      ]
+    },
+    {
+      "station": "0007",
+      "town": "莒光乡",
+      "scope": "combined-villages",
+      "villagesAsPrinted": [
+        "大坪村",
+        "福正村"
+      ],
+      "registered_voters": 226,
+      "ballots_cast": 122,
+      "valid_votes": 113,
+      "invalid_votes": 9,
+      "votes": [
+        113
+      ]
+    },
+    {
+      "station": "0008",
+      "town": "东引乡",
+      "scope": "combined-villages",
+      "villagesAsPrinted": [
+        "中柳村",
+        "樂華村"
+      ],
+      "registered_voters": 515,
+      "ballots_cast": 333,
+      "valid_votes": 303,
+      "invalid_votes": 30,
+      "votes": [
+        303
+      ]
+    }
+  ]
+}
