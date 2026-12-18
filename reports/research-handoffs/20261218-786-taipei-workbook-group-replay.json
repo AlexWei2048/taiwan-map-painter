@@ -1,0 +1,71 @@
+{
+  "researchPR": 786,
+  "researchHead": "5abf8d40f1c930caaddbe0190bfefe4bb7407aed",
+  "auditBaseline": "8ec928ddd85682610eb7f69b2eea5afc93cb7bc9",
+  "reviewedCandidateHead": "a1737dc8f5abdcd3c62012a8ca7ee9073e046334",
+  "workbook": "https://vote.cec.gov.tw/home/assets/all.zip",
+  "zipSha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d",
+  "memberSha256": "d65ca9113e6ad4af2e9ac13091ab77d6ace36f7de522c280db08483bd1345612",
+  "stationStatisticsMatch": 3580,
+  "stationFieldsMatch": 14320,
+  "groupClassification": [
+    {
+      "contest": "council:63000:07",
+      "reason": "same_workbook_printed_scope_and_votes",
+      "count": 435
+    },
+    {
+      "contest": "council:63000:08",
+      "reason": "same_workbook_printed_scope_and_votes",
+      "count": 429
+    }
+  ],
+  "districtControls": {
+    "council:63000:07": {
+      "stationRows": 1790,
+      "candidateTotals": {
+        "council:63000:07:002": 1563,
+        "council:63000:07:001": 3382
+      },
+      "statistics": {
+        "registered_voters": 7969,
+        "ballots_cast": 5099,
+        "valid_votes": 4945,
+        "invalid_votes": 154
+      },
+      "districtSubtotals": 12
+    },
+    "council:63000:08": {
+      "stationRows": 1790,
+      "candidateTotals": {
+        "council:63000:08:003": 759,
+        "council:63000:08:002": 913,
+        "council:63000:08:001": 2083
+      },
+      "statistics": {
+        "registered_voters": 5630,
+        "ballots_cast": 3806,
+        "valid_votes": 3755,
+        "invalid_votes": 51
+      },
+      "districtSubtotals": 12
+    }
+  },
+  "matchedGroups": 864,
+  "matchedStatisticsFields": 3456,
+  "unresolvedGroups": 0,
+  "held": [],
+  "acceptedCandidateSha256": "e9d7792b55be10fdb90cf60e80646eb625ab16ee0e3ea43be58b7c53498f9c8c",
+  "productionNet": 0,
+  "noLegalMapping": true,
+  "noBoundaryChange": true,
+  "acceptedForNextIntake": {
+    "path": "sources/history-expansion/research/2026-taipei-special-council-village-returns/workbook-matched-786.json.gz",
+    "groups": 864,
+    "statistics": 3456,
+    "grain": "original printed reporting unit only",
+    "noDuplicateScope": "not present in four current matching reporting assets after exact key compare; run entire manifest preflight before release",
+    "scopeControl": "exact positive station sets, not inferred legal geography",
+    "closureApproved": false
+  }
+}
