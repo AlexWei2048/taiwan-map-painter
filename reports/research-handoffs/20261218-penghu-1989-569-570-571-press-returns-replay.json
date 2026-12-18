@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "base": "e1c4766ce081aa73f74a17baa629fb288bbfd2d9",
+  "studyHeads": {
+    "569": "5f1e9cdfaaf8fcdc7bfff38cbd8369659549e0b8",
+    "570": "5fe4f894a1735f50ee252b25c54efaa35d8e3dcc",
+    "571": "7741581124062a7e4c92572bad55f1467e5a4a52"
+  },
+  "date": "1989-12-02",
+  "county": "澎湖縣",
+  "source": {
+    "title": "建國日報：澎湖縣三項公職人員選舉得票統計表",
+    "publicationDate": "1989-12-03",
+    "printedPage": 7,
+    "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb198912/pb19891203_07.jpg",
+    "sha256": "1a5e21539c97b4c28b3cb90ab602c4dbc5c0c313aeaa83175629cdfc52332c81",
+    "tier": "contemporary-press-scan-not-election-commission"
+  },
+  "publicCandidates": [
+    "assets/historical-election-returns/1989-penghu-legislative-regional-partial.json",
+    "assets/historical-election-returns/1989-penghu-provincial-council-regional-partial.json"
+  ],
+  "validated": {
+    "precinctNumbers": [
+      42,
+      105
+    ],
+    "uniquePrecincts": 64,
+    "officePrecinctRows": 128,
+    "printedVoteCells": 256,
+    "stagingTownCandidateCellsMatched": 20,
+    "fieldsOfTurnoutAdded": 0,
+    "officialVillageScopesAdded": 0
+  },
+  "remaining": [
+    "馬公市第1至41所，先前逐所候选与县级来源未闭合，不纳入",
+    "許素葉的报印全县25,647与当前暂存25,657不裁定、不分配",
+    "正式逐所票表和当届分票种辖区未获；图表不标为村里结果"
+  ],
+  "sourceTier": "同一份报纸为三批共用原件；不能当三份独立来源。现库五乡也是此原件加总，匹配仅表示转录一致，非独立逐所来源。",
+  "reproduction": "原扫描 SHA-256；目视裁切中段与下段；专项 Node 脚本核对 64 个投开票所号次、两类候选人票逐乡和正式暂存、无投票统计和村里分票。"
+}

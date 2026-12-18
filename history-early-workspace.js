@@ -130,7 +130,11 @@ function countyClick1989(currentCounty,targetCounty,{town=false}={}){
  return currentCounty===targetCounty?'detail':'drilldown';
 }
 function representativeSeatLegend(office){return ['council','legislative','national-assembly','provincial-council'].includes(office);}
-const api={contests,overview,representativeSeatLegend,seatPresentation,earlySeatLeaders,selected1989,countyClick1989,earlyVoteLead,earlyVoteRange,earlyVoteTone,earlyGeographicFeatures,earlyMapBounds,earlyMapFrames,earlyOverviewModel,earlyMapStatus,earlyStatusEntries,earlyExportViewBox,earlyRectOverlap,earlyBadgePlacement,earlyExpandedFit};if(typeof module!=='undefined'&&module.exports){module.exports=api;return}
+function historicalPrecinctDownload({year,office,county,ballot,level}={}){
+ if(year!==1989||county!=='澎湖县'||ballot!=='regional'||level!=='county'||!['legislative','provincial-council'].includes(office))return null;
+ return {count:64,path:'assets/historical-election-returns/1989-penghu-'+office+'-regional-partial.json',label:'下载逐所候选人票数（JSON，仅五乡）'};
+}
+const api={historicalPrecinctDownload,contests,overview,representativeSeatLegend,seatPresentation,earlySeatLeaders,selected1989,countyClick1989,earlyVoteLead,earlyVoteRange,earlyVoteTone,earlyGeographicFeatures,earlyMapBounds,earlyMapFrames,earlyOverviewModel,earlyMapStatus,earlyStatusEntries,earlyExportViewBox,earlyRectOverlap,earlyBadgePlacement,earlyExpandedFit};if(typeof module!=='undefined'&&module.exports){module.exports=api;return}
 const doc=root.document,$=id=>doc.getElementById(id),n=v=>typeof simplify==='function'?simplify(String(v??'')):String(v??''),fmt=v=>safe(v)?v.toLocaleString('zh-CN'):'—',pct=v=>finite(v)?v.toFixed(2)+'%':'—';
 const el=(tag,t,cls)=>{const a=doc.createElement(tag);if(t!==undefined)a.textContent=t;if(cls)a.className=cls;return a},svg=(tag,attrs,t)=>{const a=doc.createElementNS('http://www.w3.org/2000/svg',tag);for(const [k,v] of Object.entries(attrs||{}))a.setAttribute(k,String(v));if(t!==undefined)a.textContent=t;return a};
 const partyColorOf=p=>p&&p!=='政党待核'?(typeof partyMatch==='function'?partyMatch(p)?.color:null)||((p==='无党籍'||p==='无')?'#333333':'#87988e'):'#d9dfdc';
@@ -171,7 +175,13 @@ function candidateTable(rs){
  }
  return wrap;
 }
-function drawCandidates(){if(!ctx?.loaded)return;const search=n($('historySearch').value).trim().toLowerCase(),party=$('historyResultParty')?.value||'',rs=sorted(filtered()).filter(r=>(!search||[r.name,r.county,r.district,r.party].join(' ').toLowerCase().includes(search))&&(!party||(r.party||'政党待核')===party));const groupedPages=root.HistoryCore.groupedResultPages(rs,earlyResultGroup,100),pages=Math.max(1,groupedPages.length);page=Math.min(page,pages-1);$('historyResults').replaceChildren(rs.length?candidateTable(groupedPages[page]):el('p','当前范围暂无可核实候选人资料。','data-help'));$('historyPage').textContent=(page+1)+' / '+pages+' · '+rs.length+'条';$('historyPrev').disabled=page===0;$('historyNext').disabled=page>=pages-1;}
+function appendEarlyPrecinctDownload(target){
+ const archive=historicalPrecinctDownload(ctx);if(!archive)return;
+ const note=el('p','同期报纸列有五乡 '+archive.count+' 个投开票所，不含马公市。 ','data-help');
+ const link=el('a',archive.label);link.href=archive.path;link.target='_blank';link.rel='noopener noreferrer';
+ note.append(link);target.append(note);
+}
+function drawCandidates(){if(!ctx?.loaded)return;const search=n($('historySearch').value).trim().toLowerCase(),party=$('historyResultParty')?.value||'',rs=sorted(filtered()).filter(r=>(!search||[r.name,r.county,r.district,r.party].join(' ').toLowerCase().includes(search))&&(!party||(r.party||'政党待核')===party));const groupedPages=root.HistoryCore.groupedResultPages(rs,earlyResultGroup,100),pages=Math.max(1,groupedPages.length);page=Math.min(page,pages-1);$('historyResults').replaceChildren(rs.length?candidateTable(groupedPages[page]):el('p','当前范围暂无可核实候选人资料。','data-help'));appendEarlyPrecinctDownload($('historyResults'));$('historyPage').textContent=(page+1)+' / '+pages+' · '+rs.length+'条';$('historyPrev').disabled=page===0;$('historyNext').disabled=page>=pages-1;}
 function card(label,value,detail,group='participation'){const a=el('article',undefined,'history-overview-card');a.dataset.group=group;a.append(el('span',label),el('strong',value),el('small',detail||''));return a}
 function overviewHeading(){return cycleLabel()+'年 · '+scopeName()+' · '+root.HistoryElectionCatalog.offices[ctx.office]+(ctx.ballot==='all'?'':' · '+(ballots[ctx.ballot]||ctx.ballot))}
 function partyLogo(p){return p!=='政党待核'&&typeof logoFor==='function'?logoFor({name:p}):''}
@@ -305,6 +315,7 @@ function drawOverview(){const rows=filtered(),o=overview(rows),cs=$('historyOver
  if(councilCycle()&&!ctx.county){for(const x of [model,...model.turnoutGroups]){x.turnout=null;x.partial={...x.partial,turnout:'全批资料未齐，不计算全域投票率',validRate:'全批资料未齐，不计算全域有效率'};for(const field of ['registeredVoters','ballotsCast','validVotes','invalidVotes'])if(x[field]!=null)x.partial[field]='已收录选区部分合计；非全域总量';}}
  const cards=W.overviewCards(model);cs.replaceChildren(...cards.map(m=>card(m.label,m.value,m.detail,m.group)));
  W.renderSharedOverviewCharts(ch,model,{office:ctx.office,year:ctx.year});
+ appendEarlyPrecinctDownload(ch);
  ch.append(table(['政党','表列当选席次','已核当选席次'],o.parties.map(p=>[p.party,p.listed,p.confirmed])));
  if(rows.some(r=>r.selectionOnly))ch.append(el('p','侨选为遴选产生，不适用投票统计；席次按表列记录另计。','data-help'));
  $('historyCoverage').textContent='仅汇总当前范围已收录选区；缺值不计为0，未收录地区不代表未举行选举。';

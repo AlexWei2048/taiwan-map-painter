@@ -736,6 +736,7 @@
   if(office!=='legislative'||ballot!=='regional'||town)return null;
   if(Number(year)===2020&&county==='澎湖县')return {path:'assets/historical-election-returns/2020-penghu-legislative-regional.json',count:119,label:'下载澎湖县逐所票表（JSON）'};
   if(Number(year)===1995&&county==='连江县'&&scope==='county')return {path:'assets/historical-election-returns/1995-lienchiang-legislative-regional.json',count:7,label:'下载连江县逐所候选人票数（JSON）'};
+  if(Number(year)===1998&&county==='澎湖县'&&scope==='county')return {path:'assets/historical-election-returns/1998-penghu-legislative-regional.json',count:110,label:'下载澎湖县逐所票表（JSON）'};
   if(Number(year)===1998&&county==='连江县')return {path:'assets/historical-election-returns/1998-lienchiang-legislative-regional.json',count:8,label:'下载连江县逐所票表（JSON）'};
   return null;
  }
