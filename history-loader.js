@@ -134,7 +134,7 @@
  Object.assign(versions,{'history-observation-ui.js':'20261215-cross-overview-trends1','history-observation-core.js':'20261215-cross-overview-trends1','history-workspace.js':'20261215-cross-overview-trends1','history-2022.js':'20261215-cross-overview-trends1'});
  Object.assign(versions,{'history-local.js':'20261215-lienchiang-tenure1','history-provincial-council.js':'20261215-provincial-atomic-names1'});
  Object.assign(versions,{'history-local.js':'20261215-shared-quota1','history-2022.js':'20261215-shared-quota1'});
- versions['history-local.js']='20261218-hsinchu1998-yu-incumbency1';
+ versions['history-local.js']='20261218-chiayi1994-feng1';
  function createHistoryLoader({loadStyle,loadScript,getView,getCandidates=()=>null,preloadScripts=()=>{},getByElectionCore=()=>null,fetchByElection=(url,options)=>globalThis.fetch(url,options)}){
   let pending=null,trendPending=null,candidatePending=null,byPending=null,byCorePending=null,byDataPending=null;
   function load(){
