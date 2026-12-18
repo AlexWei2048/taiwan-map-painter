@@ -3140,7 +3140,8 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
     if(year!==2026||!['mayor','council','township'].includes(office)||county===null)return null;
     const canonical=v=>String(v??'').normalize('NFKC').replace(/\s+/g,'').replace(/[‧．.]/g,'·').replace(/’/g,"'").replace(/啓/g,'啟').replace(/吴/g,'吳');
     const ds=[...contestById.values()].filter(d=>countyKey(norm(d.county_name),year)===county);
-    return ds.flatMap(d=>(members.get(d.contest_id)||[]).filter(c=>c.elected_official===true).map(c=>[d.contest_id,c.candidacy_id,canonical(c.candidate_name_official),norm(c.party_name),c.gender,c.votes,c.elected_official])).sort((a,b)=>a[1]<b[1]?-1:a[1]>b[1]?1:0);
+    const core=root.HistoryCore||(typeof module!=='undefined'&&module.exports?require('./history-core.js'):null);
+    return ds.flatMap(d=>(members.get(d.contest_id)||[]).filter(c=>c.elected_official===true).map(c=>[d.contest_id,c.candidacy_id,canonical(c.candidate_name_official),norm(c.party_name),c.gender,core?.winnerNoticeVotes2026?.(d,c,e.notice,snapshot.provenance)??c.votes,c.elected_official])).sort((a,b)=>a[1]<b[1]?-1:a[1]>b[1]?1:0);
    }
    if(kind==='council_winner_identity'){
     const d=contestById.get(e.contest_id);if(office!=='council'||!d||countyKey(norm(d.county_name),year)!==county)return null;
@@ -3625,7 +3626,8 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
        if(!w.candidateId||!w.contestId||!w.name||!['男','女'].includes(w.gender)||!w.party||!Number.isSafeInteger(w.votes)||w.votes<0||!Number.isInteger(w.page)||w.page<1)throw Error('2026正式当选公告字段错误');
        return [w.contestId,w.candidateId,canonical(w.openingNameAsStored||w.name),w.party,w.gender,w.votes,true];
       }).sort((a,b)=>a[1]<b[1]?-1:a[1]>b[1]?1:0);
-      const c={year:2026,office,county:x.county,kind:'formal_winner_roster',expected,source:x.pdfUrl,report,label:'正式当选公告：全部当选人逐键核对',note:'当选名录非全部候选人票表；姓名原文及原库异文另存，不能替代全量来源、地理或边界核验。'};
+      const c={year:2026,office,county:x.county,kind:'formal_winner_roster',expected,notice:{date:x.date,documentNumber:x.documentNumber,sha256:x.sha256,articleUrl:x.articleUrl},source:x.pdfUrl,report,label:'正式当选公告：全部当选人逐键核对',note:'当选名录非全部候选人票表；姓名原文及原库异文另存，不能替代全量来源、地理或边界核验。'};
+      if(office==='township'&&x.county==='宜兰县'&&x.documentNumber==='宜選一字第1153150231號')c.note+='大同乡签章当选公告使用初开票；法院后续重计同当选者，保留两种版本。';
       if(office==='council'&&x.county==='台北市')c.note+='第2、8区用印原图与文字、当届公报名异文见 sources/history-expansion/research/2026-taipei-council-winner-name-variants/evidence.json；不改现行姓名。';
       const key=JSON.stringify([c.year,c.office,c.county,c.kind]);if(!seen.has(key)){seen.add(key);add.push(c)}
      }
