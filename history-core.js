@@ -445,7 +445,25 @@
   }
   return winnerNoticeName(w.name)===winnerNoticeName(opening);
  }
- function validateWinnerNotices2026(winnerNotices,contests,results,winners,fail){
+ // A signed pre-recount roster preserves its opening vote value; court value remains the current result.
+ function winnerNoticeVotes2026(contest,result,notice,provenance){
+  const current=result?.votes, src=contest?.turnout_source, proof=provenance?.datongCourtRecount20261207;
+  const id='township:10002:10002110', candidate=id+':002';
+  const url='https://www.judicial.gov.tw/tw/cp-1888-1662615-e4bea-1.html';
+  if(contest?.contest_id!==id||result?.candidate_id!==candidate||result.contest_id!==id||
+   result.elected_official!==true||String(result.ballot_number)!=='2'||current!==1934||
+   notice?.documentNumber!=='宜選一字第1153150231號'||notice.date!=='2026-12-04'||notice.sha256!=='d1b0d2ef49feb00eca5341cb0627cedf8c0ceec330c28a90d0b1d9361f198f02'||notice.articleUrl!=='https://web.cec.gov.tw/ilec/article/66498'||
+   src?.kind!=='court_recount_with_prior_cec_overview'||src.url!==url||src.sourceDate!=='2026-12-07'||
+   src.commissionRevisionPending!==true||proof?.researchPR!==377||proof.source?.url!==url||proof.source?.date!=='2026-12-07'||
+   contest.valid_votes!==3866||contest.invalid_votes!==70||contest.ballots_cast!==3936||contest.registered_voters!==4796||
+   src.priorValues?.valid_votes!==3870||src.priorValues?.invalid_votes!==66||
+   src.priorValues?.ballots_cast!==3936||src.priorValues?.registered_voters!==4796||
+   proof.recountTurnout?.valid_votes!==3866||proof.recountTurnout?.invalid_votes!==70)return current;
+  const changes=proof.changes||[],win=changes.find(x=>x.id===candidate),other=changes.find(x=>x.id===id+':001');
+  return changes.length===2&&win?.before===1936&&win.after===1934&&win.elected===true&&
+   other?.before===1934&&other.after===1932&&other.elected===false?win.before:current;
+ }
+ function validateWinnerNotices2026(winnerNotices,contests,results,winners,fail,provenance){
   if(!Array.isArray(winnerNotices))fail('当选公告格式错误');
   const notes=new Set(),documents=new Map(),coveredContests=new Map(),certifiedWinners=new Set();
   for(const n of winnerNotices){
@@ -465,7 +483,7 @@
    for(const w of n.winners){
     const c=contests.get(w?.contestId),r=results.get(w?.candidateId);
     if(!c||c.election_id!=='2026-'+n.office||c.county_name!==n.county||!r?.elected_official||r.contest_id!==c.contest_id||
-      certifiedWinners.has(w.candidateId)||!Number.isSafeInteger(w.page)||w.page<1||r.votes!==w.votes||
+      certifiedWinners.has(w.candidateId)||!Number.isSafeInteger(w.page)||w.page<1||winnerNoticeVotes2026(c,r,n,provenance)!==w.votes||
       !['男','女'].includes(w.gender)||r.gender!==w.gender||r.party_name!==w.party||
       !winnerNoticeMatchesName(w,r))fail('当选公告与候选人、票数或范围不一致');
     certifiedWinners.add(w.candidateId);coveredContests.set(c.contest_id,(coveredContests.get(c.contest_id)||0)+1);
@@ -478,7 +496,7 @@
   if(snapshot?.year!==2026||archive?.schemaVersion!==1||archive.year!==2026)fail('当选公告年份或版本错误');
   const contests=new Map(snapshot.contests.map(c=>[c.contest_id,c])),results=new Map(snapshot.candidacies.map(c=>[c.candidate_id,c])),winners=new Map();
   for(const c of snapshot.candidacies)if(c.elected_official)winners.set(c.contest_id,(winners.get(c.contest_id)||0)+1);
-  validateWinnerNotices2026(archive.winnerNotices,contests,results,winners,fail);
+  validateWinnerNotices2026(archive.winnerNotices,contests,results,winners,fail,snapshot.provenance);
   return {...snapshot,provenance:{...snapshot.provenance,winnerNotices:archive.winnerNotices}};
  }
  function official2026Manifest(manifest,directory){
@@ -518,7 +536,7 @@
    if(c.ballots_cast!=null&&(c.ballots_cast<total||c.registered_voters!=null&&c.ballots_cast>c.registered_voters||c.invalid_votes!=null&&c.ballots_cast!==total+c.invalid_votes))fail('投票统计未对账');
    if(c.registered_voters!=null&&total>c.registered_voters)fail('有效票超过选举人数');
   }
-  if(shard.provenance?.winnerNotices!==undefined)validateWinnerNotices2026(shard.provenance.winnerNotices,contests,results,winners,fail);
+  if(shard.provenance?.winnerNotices!==undefined)validateWinnerNotices2026(shard.provenance.winnerNotices,contests,results,winners,fail,shard.provenance);
   if(shard.countyElectorateProfiles!==undefined){
    if(!Array.isArray(shard.countyElectorateProfiles))fail('县市选举人数格式错误');
    const seen=new Set();
@@ -746,6 +764,7 @@ function allLegislativeSeats(snapshot,listModel,normalize=String){
   if(page.length)pages.push(page);
   return pages;
  }
- const api={candidateLegendOrder,groupedResultPages,councilCategoryStatus,seatCoverage,contestSeatBlock,panelScopeCount,archiveParty,seatLegendGeometry,allLegislativeSeats,LEGISLATIVE_TOTALS,leadingAreaUnit,voteLegendComposition,voteLegendRemainders,parliamentPoints,parliamentOrder,partyChartRank,compareChartParties,seatLegendOrder,seatLegendSummary,resultLegendShare,resultLegendLabel,voteLeaders,historicalVote,historicalParty,historicalBoundaryStatus,historicalMapScopeStatus,townshipScopeStatus,townshipNoElection,partyIdentity,partyElectionLabel,official2026Label,official2026WinnerNoticeSummary,attach2026WinnerNotices,official2026Manifest,validateOfficial2026,decodeOfficial2026,identity,districtNumber,compareResultRows,orderedCountyNames,key,sameScope,councilScope,legislativeScopeIndex,legislativeScope,csv,index,filter,contestSummary,overview,councilBadges,mergePaths};
+ const api={candidateLegendOrder,groupedResultPages,councilCategoryStatus,seatCoverage,contestSeatBlock,panelScopeCount,archiveParty,seatLegendGeometry,allLegislativeSeats,LEGISLATIVE_TOTALS,leadingAreaUnit,voteLegendComposition,voteLegendRemainders,parliamentPoints,parliamentOrder,partyChartRank,compareChartParties,seatLegendOrder,seatLegendSummary,resultLegendShare,resultLegendLabel,voteLeaders,historicalVote,historicalParty,historicalBoundaryStatus,historicalMapScopeStatus,townshipScopeStatus,townshipNoElection,partyIdentity,partyElectionLabel,official2026Label,official2026WinnerNoticeSummary,winnerNoticeVotes2026,attach2026WinnerNotices,official2026Manifest,validateOfficial2026,decodeOfficial2026,identity,districtNumber,compareResultRows,orderedCountyNames,key,sameScope,councilScope,legislativeScopeIndex,legislativeScope,csv,index,filter,contestSummary,overview,councilBadges,mergePaths};
  if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.HistoryCore=api;
 })(typeof window==='undefined'?{}:window);
+

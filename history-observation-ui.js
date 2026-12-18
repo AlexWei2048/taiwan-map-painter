@@ -358,7 +358,8 @@ async function villageOverview(s,c,st,filters,redraw){
   if(!units.length){body.replaceChildren(el('p','没有可核实的统计单元。'));return}
   const results=units.map(({u,shard})=>root.HistoryVillageCore.result(u,shard.candidates)),q=root.HistoryVillageCore.summary(results);
   const region=[st.villageCounty,st.villageTown&&townOptions.find(x=>x[0]===st.villageTown)?.[1],st.villageUnit&&units[0]?.u.name].filter(Boolean).join(' · ')||'所有已收录县市';
-  const msg='仅统计已收录原始单元；'+d.counties.length+'个县市有资料，'+q.total+'个选定统计单元（'+q.villages+'个村里、'+q.combined+'个合并或未解析单元）。不分配地方席次，不宣称全范围完整。';
+  const openingNotice=results.map(r=>root.HistoryVillageCore.courtVersionScope(r.unit)).find(Boolean)?.notice||'';
+  const msg='仅统计已收录原始单元；'+d.counties.length+'个县市有资料，'+q.total+'个选定统计单元（'+q.villages+'个村里、'+q.combined+'个合并或未解析单元）。不分配地方席次，不宣称全范围完整。'+(openingNotice?' '+openingNotice:'');
   body.replaceChildren(el('h3',region),el('p',msg,'data-help'));
   const o={registeredVoters:q.registered_voters,ballotsCast:q.ballots_cast,validVotes:q.valid_votes,invalidVotes:q.invalid_votes,turnout:ovRatio(q.ballots_cast,q.registered_voters),hidePeopleMetrics:true,peopleComparison:false};
   const cards=el('div',undefined,'history-overview-cards');for(const m of root.HistoryWorkspace.overviewCards(o)){const box=el('div',undefined,'observation-card');box.append(el('span',m.label),el('h3',m.value));cards.append(box)}body.append(cards);
@@ -468,7 +469,8 @@ function singleOverviewView(s,c,filterHost=host){
  if(!scoped?.overview){host.append(el('p','该范围暂无可核实资料。'));return}
  const o=scoped.overview,r=scoped.result||{},region=[st.county,st.area&&choices().areas.find(a=>a.value===st.area)?.label].filter(Boolean).join(' · ')||'所有县市';
  const stem=[c.year,c.office,ballot,region].join('-').replace(/[\\/:*?"<>|]/g,'_');
- const note=[s.elections.some(e=>e.office===c.office&&e.coverage==='partial')||s.completeness==='partial'?'当前档案存在缺口，仅代表已收录范围。':'',o.peopleNote,o.notHeld?'当届未举行选举。':'',...W.overviewMissingStats(o)].filter(Boolean).join('；');
+ const courtScope=Number(c.year)===2026&&c.office==='township'&&(r.contests||[]).some(x=>x.contest_id==='township:10002:10002110'&&x.turnout_source?.kind==='court_recount_with_prior_cec_overview');
+ const note=[courtScope?'大同乡乡级总计采用法院重计；村里和逐所资料保留初次开票。':'',s.elections.some(e=>e.office===c.office&&e.coverage==='partial')||s.completeness==='partial'?'当前档案存在缺口，仅代表已收录范围。':'',o.peopleNote,o.notHeld?'当届未举行选举。':'',...W.overviewMissingStats(o)].filter(Boolean).join('；');
  host.append(el('p',region+' · '+(stageLabel(s)||'历史选举资料'),'data-help'));
  if(note)host.append(el('p',note,'data-help'));
  const cards=el('div',undefined,'history-overview-cards');

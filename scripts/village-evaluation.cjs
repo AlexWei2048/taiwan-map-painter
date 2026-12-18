@@ -72,6 +72,7 @@ function evaluate(s,total,tasks,errors,review){
   units:n,combined,unresolved,cells:s.units.reduce((a,u)=>a+u.votes.length,0),missingCodes,
   matched:n-issues.filter(i=>!i.fields.includes('official_village_code')).length,
   stations:stations.length,checks:parent.checks,parentIssues:parent.issues,
+  ...(parent.versions?.length?{parentReconciliationVersions:parent.versions}:{}),
   expectedVillages,exactBoundaries:status.boundary==='recorded'?n:0,comparable:status.comparison==='recorded'?n:0};
 }
 function catalog(matrix,by,recorded){

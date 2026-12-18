@@ -300,9 +300,13 @@ function legendVoteTotals(results,basis,keyFor){
 // Fit to measured glyph bounds, leaving room for the outline and frame margin.
 function fitCaptionFont(font,width,height,availableWidth,availableHeight){return Math.min(font,width>0?font*availableWidth/width:font,height>0?font*availableHeight/height:font);}
 function canvasInsetBox(frame,actual,pad=5){return [Math.min(frame[0],actual[0]-pad),Math.min(frame[1],actual[1]-pad),Math.max(frame[2],actual[2]+pad),Math.max(frame[3],actual[3]+pad)];}
+function courtVersionScope(unit){
+ if(unit?.contestId!=='township:10002:10002110'||!String(unit.id||'').startsWith('2026-11-28:township:10002:10002110:'))return null;
+ return {label:'初次开票',notice:'宜兰县大同乡的村里数据保留初次开票；法院重计只公布全乡汇总，未公布逐所结果。'};
+}
 function overviewMetrics(rs){
  const s=summary(rs),singles=rs.filter(r=>r.unit.unitType==='village'),combined=rs.filter(r=>r.unit.unitType==='combined').length;
  return {...s,singles:singles.length,combined,unresolved:rs.length-singles.length-combined,turnout:s.registered_voters>0?100*s.ballots_cast/s.registered_voters:null,validRate:s.ballots_cast>0?100*s.valid_votes/s.ballots_cast:null};
 }
-return{integer,validate,result,summary,referenceName,referenceMatch,referenceMatches,combinedReferences,geometrySelection,geometryLabel,divisionChanges,comparable,rateParties,parentScope,tieParties,mapMetric,overviewMetrics,electionStatus,trendPoints,legislativeVillageCandidateScope,legendVoteTotals,canvasInsetBox,fitCaptionFont};
+return{integer,validate,result,summary,courtVersionScope,referenceName,referenceMatch,referenceMatches,combinedReferences,geometrySelection,geometryLabel,divisionChanges,comparable,rateParties,parentScope,tieParties,mapMetric,overviewMetrics,electionStatus,trendPoints,legislativeVillageCandidateScope,legendVoteTotals,canvasInsetBox,fitCaptionFont};
 });

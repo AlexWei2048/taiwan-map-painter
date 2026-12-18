@@ -3,7 +3,7 @@
   "date": "2026-11-28",
   "office": "mayor",
   "baselineMain": "45cc1b825c298e40649c4dead1d0473e5d9d07f0",
-  "historySha256": "5b0b2f3990133997c73310325722e64e0a32b410b8fba90f5f6949b09c235f60",
+  "historySha256": "caa808379231829cbf4109900ddf44e88970a24df8b5155e75e31d64c3fcfe0a",
   "file": "assets/village-precincts/2026-mayor-five-city-regional.json",
   "sha256": "d93f29ff69f828bc57cce60a6acdebfee278345ac2ea8de922b360052649e263",
   "sourceArchive": {
@@ -181,5 +181,14 @@
     "changedContestRecords": 5,
     "candidateVotesChanged": false,
     "stationRowsChanged": false
+  },
+  "datongCourtRecountRevalidation": {
+    "priorSharedHistorySha256": "5b0b2f3990133997c73310325722e64e0a32b410b8fba90f5f6949b09c235f60",
+    "contestId": "township:10002:10002110",
+    "affectedThisManifest": false,
+    "preservedContestRecords": 5,
+    "preservedCandidateRecords": 20,
+    "preservedPresentationRows": 543,
+    "scopeProof": "reports/research-handoffs/20261219-datong-shared-history-compatibility.json"
   }
 }
