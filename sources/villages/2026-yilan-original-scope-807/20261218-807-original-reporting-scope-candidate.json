@@ -1,0 +1,6794 @@
+{
+  "schemaVersion": 1,
+  "status": "independent_reconciliation_candidate_not_released",
+  "base": "982a5f51c6a46c2aea1587c722bc31d521364968",
+  "researchPR": 807,
+  "researchHead": "7f5df6a0cc62024431deef97d450a46dfbc3d7c8",
+  "electionDate": "2026-11-28",
+  "countyCode": "10002",
+  "scope": "positive original printed same-member groups, not statutory village boundaries",
+  "dependencies": {
+    "village-original-votes-and-evidence.json.gz": "28d512f1fde9916e1e4bf70646556ac2a08a6157ffd69bc30127633013c60e41",
+    "station-scope-evidence.json.gz": "129b30c2b2c5ba0a461dc2ce5334320e0a3bfbf22026dda68c167f7cb01ace9b",
+    "2026-council-plains.json": "6c06de84723b2dfdbe0f5cf96d6bb34008d7877783da71102759ce5091961617",
+    "2026-council-mountain.json": "5ab47a149f6decce821b3f51e5b78c321ade79006cb49add9f72550bb80143a7",
+    "2026-council-reporting-10002-plains-820-original-expanded.json": "a7d30e844b8df6d7eb404dd0aedd4d9d6ef523a51a5a7b63643eabcdcf4191ad",
+    "2026-council-reporting-10002-mountain-820-original-expanded.json": "20e5713ab609c4fa992467d7db65c32a1e3482e7d6b8f736a3bad64205bb19df"
+  },
+  "precinctRowsVerified": 872,
+  "productionGroupsNotReimported": 261,
+  "analysis": {
+    "counts": {
+      "exact_candidate_grain_positive": 149,
+      "only_subset_of_original_printed_group": 44,
+      "existing_key_different_grain_or_values": 1
+    },
+    "districts": {
+      "council:10002:11": 68,
+      "council:10002:12": 28,
+      "council:10002:13": 53
+    },
+    "groups": 149,
+    "fieldsProposed": 596,
+    "existingValidVotesControl": 4653,
+    "uniqueStationsBallotContest": 254,
+    "multiMemberGroups": 8,
+    "newVotes": 0,
+    "newMappings": 0,
+    "newBoundaries": 0
+  },
+  "candidates": [
+    {
+      "contestId": "council:10002:11",
+      "ballot": "plains",
+      "townOfficial": "三星鄉",
+      "originalMembers": [
+        "人和村"
+      ],
+      "sourceText": "人和村",
+      "statisticsCandidate": {
+        "registered_voters": 17,
+        "ballots_cast": 10,
+        "valid_votes": 6,
+        "invalid_votes": 4
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:11:001": 6
+      },
+      "stationEvidence": [
+        {
+          "station": "0403",
+          "sheet": "第11選舉區",
+          "rows": [
+            425
+          ],
+          "rawPrintedLabels": "人和村",
+          "scopeEvidence": "scope03.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:11",
+      "ballot": "plains",
+      "townOfficial": "三星鄉",
+      "originalMembers": [
+        "大隱村"
+      ],
+      "sourceText": "大隱村",
+      "statisticsCandidate": {
+        "registered_voters": 29,
+        "ballots_cast": 14,
+        "valid_votes": 13,
+        "invalid_votes": 1
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:11:001": 13
+      },
+      "stationEvidence": [
+        {
+          "station": "0409",
+          "sheet": "第11選舉區",
+          "rows": [
+            431
+          ],
+          "rawPrintedLabels": "大隱村",
+          "scopeEvidence": "scope03.json"
+        },
+        {
+          "station": "0410",
+          "sheet": "第11選舉區",
+          "rows": [
+            432
+          ],
+          "rawPrintedLabels": "大隱村",
+          "scopeEvidence": "scope03.json"
+        },
+        {
+          "station": "0411",
+          "sheet": "第11選舉區",
+          "rows": [
+            433
+          ],
+          "rawPrintedLabels": "大隱村",
+          "scopeEvidence": "scope03.json"
+        },
+        {
+          "station": "0412",
+          "sheet": "第11選舉區",
+          "rows": [
+            434
+          ],
+          "rawPrintedLabels": "大隱村",
+          "scopeEvidence": "scope03.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:11",
+      "ballot": "plains",
+      "townOfficial": "三星鄉",
+      "originalMembers": [
+        "天山村"
+      ],
+      "sourceText": "天山村",
+      "statisticsCandidate": {
+        "registered_voters": 3,
+        "ballots_cast": 2,
+        "valid_votes": 2,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:11:001": 2
+      },
+      "stationEvidence": [
+        {
+          "station": "0397",
+          "sheet": "第11選舉區",
+          "rows": [
+            419
+          ],
+          "rawPrintedLabels": "天山村",
+          "scopeEvidence": "scope03.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:11",
+      "ballot": "plains",
+      "townOfficial": "三星鄉",
+      "originalMembers": [
+        "天福村"
+      ],
+      "sourceText": "天福村",
+      "statisticsCandidate": {
+        "registered_voters": 2,
+        "ballots_cast": 1,
+        "valid_votes": 1,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:11:001": 1
+      },
+      "stationEvidence": [
+        {
+          "station": "0398",
+          "sheet": "第11選舉區",
+          "rows": [
+            420
+          ],
+          "rawPrintedLabels": "天福村",
+          "scopeEvidence": "scope03.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:11",
+      "ballot": "plains",
+      "townOfficial": "三星鄉",
+      "originalMembers": [
+        "尚武村"
+      ],
+      "sourceText": "尚武村",
+      "statisticsCandidate": {
+        "registered_voters": 3,
+        "ballots_cast": 1,
+        "valid_votes": 1,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:11:001": 1
+      },
+      "stationEvidence": [
+        {
+          "station": "0415",
+          "sheet": "第11選舉區",
+          "rows": [
+            437
+          ],
+          "rawPrintedLabels": "尚武村",
+          "scopeEvidence": "scope03.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:11",
+      "ballot": "plains",
+      "townOfficial": "三星鄉",
+      "originalMembers": [
+        "拱照村"
+      ],
+      "sourceText": "拱照村",
+      "statisticsCandidate": {
+        "registered_voters": 13,
+        "ballots_cast": 4,
+        "valid_votes": 4,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:11:001": 4
+      },
+      "stationEvidence": [
+        {
+          "station": "0407",
+          "sheet": "第11選舉區",
+          "rows": [
+            429
+          ],
+          "rawPrintedLabels": "拱照村",
+          "scopeEvidence": "scope03.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:11",
+      "ballot": "plains",
+      "townOfficial": "三星鄉",
+      "originalMembers": [
+        "月眉村"
+      ],
+      "sourceText": "月眉村",
+      "statisticsCandidate": {
+        "registered_voters": 5,
+        "ballots_cast": 4,
+        "valid_votes": 4,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:11:001": 4
+      },
+      "stationEvidence": [
+        {
+          "station": "0406",
+          "sheet": "第11選舉區",
+          "rows": [
+            428
+          ],
+          "rawPrintedLabels": "月眉村",
+          "scopeEvidence": "scope03.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:11",
+      "ballot": "plains",
+      "townOfficial": "三星鄉",
+      "originalMembers": [
+        "義德村"
+      ],
+      "sourceText": "義德村",
+      "statisticsCandidate": {
+        "registered_voters": 24,
+        "ballots_cast": 7,
+        "valid_votes": 6,
+        "invalid_votes": 1
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:11:001": 6
+      },
+      "stationEvidence": [
+        {
+          "station": "0404",
+          "sheet": "第11選舉區",
+          "rows": [
+            426
+          ],
+          "rawPrintedLabels": "義德村",
+          "scopeEvidence": "scope03.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:11",
+      "ballot": "plains",
+      "townOfficial": "三星鄉",
+      "originalMembers": [
+        "萬富村"
+      ],
+      "sourceText": "萬富村",
+      "statisticsCandidate": {
+        "registered_voters": 2,
+        "ballots_cast": 1,
+        "valid_votes": 1,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:11:001": 1
+      },
+      "stationEvidence": [
+        {
+          "station": "0401",
+          "sheet": "第11選舉區",
+          "rows": [
+            423
+          ],
+          "rawPrintedLabels": "萬富村",
+          "scopeEvidence": "scope03.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:11",
+      "ballot": "plains",
+      "townOfficial": "三星鄉",
+      "originalMembers": [
+        "萬德村"
+      ],
+      "sourceText": "萬德村",
+      "statisticsCandidate": {
+        "registered_voters": 15,
+        "ballots_cast": 8,
+        "valid_votes": 8,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:11:001": 8
+      },
+      "stationEvidence": [
+        {
+          "station": "0399",
+          "sheet": "第11選舉區",
+          "rows": [
+            421
+          ],
+          "rawPrintedLabels": "萬德村",
+          "scopeEvidence": "scope03.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:11",
+      "ballot": "plains",
+      "townOfficial": "三星鄉",
+      "originalMembers": [
+        "行健村"
+      ],
+      "sourceText": "行健村",
+      "statisticsCandidate": {
+        "registered_voters": 2,
+        "ballots_cast": 2,
+        "valid_votes": 2,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:11:001": 2
+      },
+      "stationEvidence": [
+        {
+          "station": "0408",
+          "sheet": "第11選舉區",
+          "rows": [
+            430
+          ],
+          "rawPrintedLabels": "行健村",
+          "scopeEvidence": "scope03.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:11",
+      "ballot": "plains",
+      "townOfficial": "三星鄉",
+      "originalMembers": [
+        "貴林村"
+      ],
+      "sourceText": "貴林村",
+      "statisticsCandidate": {
+        "registered_voters": 6,
+        "ballots_cast": 5,
+        "valid_votes": 5,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:11:001": 5
+      },
+      "stationEvidence": [
+        {
+          "station": "0400",
+          "sheet": "第11選舉區",
+          "rows": [
+            422
+          ],
+          "rawPrintedLabels": "貴林村",
+          "scopeEvidence": "scope03.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:11",
+      "ballot": "plains",
+      "townOfficial": "三星鄉",
+      "originalMembers": [
+        "集慶村"
+      ],
+      "sourceText": "集慶村",
+      "statisticsCandidate": {
+        "registered_voters": 13,
+        "ballots_cast": 5,
+        "valid_votes": 5,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:11:001": 5
+      },
+      "stationEvidence": [
+        {
+          "station": "0405",
+          "sheet": "第11選舉區",
+          "rows": [
+            427
+          ],
+          "rawPrintedLabels": "集慶村",
+          "scopeEvidence": "scope03.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:11",
+      "ballot": "plains",
+      "townOfficial": "三星鄉",
+      "originalMembers": [
+        "雙賢村"
+      ],
+      "sourceText": "雙賢村",
+      "statisticsCandidate": {
+        "registered_voters": 4,
+        "ballots_cast": 0,
+        "valid_votes": 0,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:11:001": 0
+      },
+      "stationEvidence": [
+        {
+          "station": "0402",
+          "sheet": "第11選舉區",
+          "rows": [
+            424
+          ],
+          "rawPrintedLabels": "雙賢村",
+          "scopeEvidence": "scope03.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:11",
+      "ballot": "plains",
+      "townOfficial": "五結鄉",
+      "originalMembers": [
+        "三興村"
+      ],
+      "sourceText": "三興村",
+      "statisticsCandidate": {
+        "registered_voters": 9,
+        "ballots_cast": 4,
+        "valid_votes": 3,
+        "invalid_votes": 1
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:11:001": 3
+      },
+      "stationEvidence": [
+        {
+          "station": "0357",
+          "sheet": "第11選舉區",
+          "rows": [
+            378
+          ],
+          "rawPrintedLabels": "三興村",
+          "scopeEvidence": "scope03.json"
+        },
+        {
+          "station": "0358",
+          "sheet": "第11選舉區",
+          "rows": [
+            379
+          ],
+          "rawPrintedLabels": "三興村",
+          "scopeEvidence": "scope03.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:11",
+      "ballot": "plains",
+      "townOfficial": "五結鄉",
+      "originalMembers": [
+        "中興村"
+      ],
+      "sourceText": "中興村",
+      "statisticsCandidate": {
+        "registered_voters": 10,
+        "ballots_cast": 5,
+        "valid_votes": 5,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:11:001": 5
+      },
+      "stationEvidence": [
+        {
+          "station": "0366",
+          "sheet": "第11選舉區",
+          "rows": [
+            387
+          ],
+          "rawPrintedLabels": "中興村",
+          "scopeEvidence": "scope03.json"
+        },
+        {
+          "station": "0367",
+          "sheet": "第11選舉區",
+          "rows": [
+            388
+          ],
+          "rawPrintedLabels": "中興村",
+          "scopeEvidence": "scope03.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:11",
+      "ballot": "plains",
+      "townOfficial": "五結鄉",
+      "originalMembers": [
+        "利澤村"
+      ],
+      "sourceText": "利澤村",
+      "statisticsCandidate": {
+        "registered_voters": 21,
+        "ballots_cast": 9,
+        "valid_votes": 8,
+        "invalid_votes": 1
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:11:001": 8
+      },
+      "stationEvidence": [
+        {
+          "station": "0388",
+          "sheet": "第11選舉區",
+          "rows": [
+            409
+          ],
+          "rawPrintedLabels": "利澤村",
+          "scopeEvidence": "scope03.json"
+        },
+        {
+          "station": "0389",
+          "sheet": "第11選舉區",
+          "rows": [
+            410
+          ],
+          "rawPrintedLabels": "利澤村",
+          "scopeEvidence": "scope03.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:11",
+      "ballot": "plains",
+      "townOfficial": "五結鄉",
+      "originalMembers": [
+        "協和村"
+      ],
+      "sourceText": "協和村",
+      "statisticsCandidate": {
+        "registered_voters": 13,
+        "ballots_cast": 7,
+        "valid_votes": 6,
+        "invalid_votes": 1
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:11:001": 6
+      },
+      "stationEvidence": [
+        {
+          "station": "0377",
+          "sheet": "第11選舉區",
+          "rows": [
+            398
+          ],
+          "rawPrintedLabels": "協和村",
+          "scopeEvidence": "scope03.json"
+        },
+        {
+          "station": "0378",
+          "sheet": "第11選舉區",
+          "rows": [
+            399
+          ],
+          "rawPrintedLabels": "協和村",
+          "scopeEvidence": "scope03.json"
+        },
+        {
+          "station": "0379",
+          "sheet": "第11選舉區",
+          "rows": [
+            400
+          ],
+          "rawPrintedLabels": "協和村",
+          "scopeEvidence": "scope03.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:11",
+      "ballot": "plains",
+      "townOfficial": "五結鄉",
+      "originalMembers": [
+        "大吉村"
+      ],
+      "sourceText": "大吉村",
+      "statisticsCandidate": {
+        "registered_voters": 43,
+        "ballots_cast": 19,
+        "valid_votes": 19,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:11:001": 19
+      },
+      "stationEvidence": [
+        {
+          "station": "0380",
+          "sheet": "第11選舉區",
+          "rows": [
+            401
+          ],
+          "rawPrintedLabels": "大吉村",
+          "scopeEvidence": "scope03.json"
+        },
+        {
+          "station": "0381",
+          "sheet": "第11選舉區",
+          "rows": [
+            402
+          ],
+          "rawPrintedLabels": "大吉村",
+          "scopeEvidence": "scope03.json"
+        },
+        {
+          "station": "0382",
+          "sheet": "第11選舉區",
+          "rows": [
+            403
+          ],
+          "rawPrintedLabels": "大吉村",
+          "scopeEvidence": "scope03.json"
+        },
+        {
+          "station": "0383",
+          "sheet": "第11選舉區",
+          "rows": [
+            404
+          ],
+          "rawPrintedLabels": "大吉村",
+          "scopeEvidence": "scope03.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:11",
+      "ballot": "plains",
+      "townOfficial": "五結鄉",
+      "originalMembers": [
+        "成興村"
+      ],
+      "sourceText": "成興村",
+      "statisticsCandidate": {
+        "registered_voters": 32,
+        "ballots_cast": 16,
+        "valid_votes": 15,
+        "invalid_votes": 1
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:11:001": 15
+      },
+      "stationEvidence": [
+        {
+          "station": "0390",
+          "sheet": "第11選舉區",
+          "rows": [
+            411
+          ],
+          "rawPrintedLabels": "成興村",
+          "scopeEvidence": "scope03.json"
+        },
+        {
+          "station": "0391",
+          "sheet": "第11選舉區",
+          "rows": [
+            412
+          ],
+          "rawPrintedLabels": "成興村",
+          "scopeEvidence": "scope03.json"
+        },
+        {
+          "station": "0392",
+          "sheet": "第11選舉區",
+          "rows": [
+            413
+          ],
+          "rawPrintedLabels": "成興村",
+          "scopeEvidence": "scope03.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:11",
+      "ballot": "plains",
+      "townOfficial": "五結鄉",
+      "originalMembers": [
+        "福興村"
+      ],
+      "sourceText": "福興村",
+      "statisticsCandidate": {
+        "registered_voters": 14,
+        "ballots_cast": 10,
+        "valid_votes": 8,
+        "invalid_votes": 2
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:11:001": 8
+      },
+      "stationEvidence": [
+        {
+          "station": "0371",
+          "sheet": "第11選舉區",
+          "rows": [
+            392
+          ],
+          "rawPrintedLabels": "福興村",
+          "scopeEvidence": "scope03.json"
+        },
+        {
+          "station": "0372",
+          "sheet": "第11選舉區",
+          "rows": [
+            393
+          ],
+          "rawPrintedLabels": "福興村",
+          "scopeEvidence": "scope03.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:11",
+      "ballot": "plains",
+      "townOfficial": "五結鄉",
+      "originalMembers": [
+        "錦眾村"
+      ],
+      "sourceText": "錦眾村",
+      "statisticsCandidate": {
+        "registered_voters": 11,
+        "ballots_cast": 7,
+        "valid_votes": 7,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:11:001": 7
+      },
+      "stationEvidence": [
+        {
+          "station": "0386",
+          "sheet": "第11選舉區",
+          "rows": [
+            407
+          ],
+          "rawPrintedLabels": "錦眾村",
+          "scopeEvidence": "scope03.json"
+        },
+        {
+          "station": "0387",
+          "sheet": "第11選舉區",
+          "rows": [
+            408
+          ],
+          "rawPrintedLabels": "錦眾村",
+          "scopeEvidence": "scope03.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:11",
+      "ballot": "plains",
+      "townOfficial": "南澳鄉",
+      "originalMembers": [
+        "南澳村"
+      ],
+      "sourceText": "南澳村",
+      "statisticsCandidate": {
+        "registered_voters": 34,
+        "ballots_cast": 24,
+        "valid_votes": 24,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:11:001": 24
+      },
+      "stationEvidence": [
+        {
+          "station": "0431",
+          "sheet": "第11選舉區",
+          "rows": [
+            455
+          ],
+          "rawPrintedLabels": "南澳村",
+          "scopeEvidence": "scope03.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:11",
+      "ballot": "plains",
+      "townOfficial": "南澳鄉",
+      "originalMembers": [
+        "東岳村"
+      ],
+      "sourceText": "東岳村",
+      "statisticsCandidate": {
+        "registered_voters": 17,
+        "ballots_cast": 17,
+        "valid_votes": 16,
+        "invalid_votes": 1
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:11:001": 16
+      },
+      "stationEvidence": [
+        {
+          "station": "0430",
+          "sheet": "第11選舉區",
+          "rows": [
+            454
+          ],
+          "rawPrintedLabels": "東岳村",
+          "scopeEvidence": "scope03.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:11",
+      "ballot": "plains",
+      "townOfficial": "南澳鄉",
+      "originalMembers": [
+        "武塔村"
+      ],
+      "sourceText": "武塔村",
+      "statisticsCandidate": {
+        "registered_voters": 9,
+        "ballots_cast": 7,
+        "valid_votes": 7,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:11:001": 7
+      },
+      "stationEvidence": [
+        {
+          "station": "0434",
+          "sheet": "第11選舉區",
+          "rows": [
+            458
+          ],
+          "rawPrintedLabels": "武塔村",
+          "scopeEvidence": "scope03.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:11",
+      "ballot": "plains",
+      "townOfficial": "南澳鄉",
+      "originalMembers": [
+        "澳花村"
+      ],
+      "sourceText": "澳花村",
+      "statisticsCandidate": {
+        "registered_voters": 18,
+        "ballots_cast": 14,
+        "valid_votes": 13,
+        "invalid_votes": 1
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:11:001": 13
+      },
+      "stationEvidence": [
+        {
+          "station": "0436",
+          "sheet": "第11選舉區",
+          "rows": [
+            460
+          ],
+          "rawPrintedLabels": "澳花村",
+          "scopeEvidence": "scope03.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:11",
+      "ballot": "plains",
+      "townOfficial": "南澳鄉",
+      "originalMembers": [
+        "碧候村"
+      ],
+      "sourceText": "碧候村",
+      "statisticsCandidate": {
+        "registered_voters": 22,
+        "ballots_cast": 17,
+        "valid_votes": 16,
+        "invalid_votes": 1
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:11:001": 16
+      },
+      "stationEvidence": [
+        {
+          "station": "0432",
+          "sheet": "第11選舉區",
+          "rows": [
+            456
+          ],
+          "rawPrintedLabels": "碧候村",
+          "scopeEvidence": "scope03.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:11",
+      "ballot": "plains",
+      "townOfficial": "南澳鄉",
+      "originalMembers": [
+        "金岳村"
+      ],
+      "sourceText": "金岳村",
+      "statisticsCandidate": {
+        "registered_voters": 8,
+        "ballots_cast": 7,
+        "valid_votes": 7,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:11:001": 7
+      },
+      "stationEvidence": [
+        {
+          "station": "0433",
+          "sheet": "第11選舉區",
+          "rows": [
+            457
+          ],
+          "rawPrintedLabels": "金岳村",
+          "scopeEvidence": "scope03.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:11",
+      "ballot": "plains",
+      "townOfficial": "南澳鄉",
+      "originalMembers": [
+        "金洋村"
+      ],
+      "sourceText": "金洋村",
+      "statisticsCandidate": {
+        "registered_voters": 6,
+        "ballots_cast": 4,
+        "valid_votes": 4,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:11:001": 4
+      },
+      "stationEvidence": [
+        {
+          "station": "0435",
+          "sheet": "第11選舉區",
+          "rows": [
+            459
+          ],
+          "rawPrintedLabels": "金洋村",
+          "scopeEvidence": "scope03.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:11",
+      "ballot": "plains",
+      "townOfficial": "員山鄉",
+      "originalMembers": [
+        "內城村"
+      ],
+      "sourceText": "內城村",
+      "statisticsCandidate": {
+        "registered_voters": 10,
+        "ballots_cast": 2,
+        "valid_votes": 2,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:11:001": 2
+      },
+      "stationEvidence": [
+        {
+          "station": "0291",
+          "sheet": "第11選舉區",
+          "rows": [
+            309
+          ],
+          "rawPrintedLabels": "內城村",
+          "scopeEvidence": "scope03.json"
+        },
+        {
+          "station": "0292",
+          "sheet": "第11選舉區",
+          "rows": [
+            310
+          ],
+          "rawPrintedLabels": "內城村",
+          "scopeEvidence": "scope03.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:11",
+      "ballot": "plains",
+      "townOfficial": "員山鄉",
+      "originalMembers": [
+        "湖北村"
+      ],
+      "sourceText": "湖北村",
+      "statisticsCandidate": {
+        "registered_voters": 8,
+        "ballots_cast": 3,
+        "valid_votes": 3,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:11:001": 3
+      },
+      "stationEvidence": [
+        {
+          "station": "0307",
+          "sheet": "第11選舉區",
+          "rows": [
+            325
+          ],
+          "rawPrintedLabels": "湖北村",
+          "scopeEvidence": "scope03.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:11",
+      "ballot": "plains",
+      "townOfficial": "員山鄉",
+      "originalMembers": [
+        "湖東村"
+      ],
+      "sourceText": "湖東村",
+      "statisticsCandidate": {
+        "registered_voters": 2,
+        "ballots_cast": 1,
+        "valid_votes": 1,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:11:001": 1
+      },
+      "stationEvidence": [
+        {
+          "station": "0305",
+          "sheet": "第11選舉區",
+          "rows": [
+            323
+          ],
+          "rawPrintedLabels": "湖東村",
+          "scopeEvidence": "scope03.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:11",
+      "ballot": "plains",
+      "townOfficial": "員山鄉",
+      "originalMembers": [
+        "蓁巷村"
+      ],
+      "sourceText": "蓁巷村",
+      "statisticsCandidate": {
+        "registered_voters": 4,
+        "ballots_cast": 2,
+        "valid_votes": 2,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:11:001": 2
+      },
+      "stationEvidence": [
+        {
+          "station": "0290",
+          "sheet": "第11選舉區",
+          "rows": [
+            308
+          ],
+          "rawPrintedLabels": "蓁巷村",
+          "scopeEvidence": "scope03.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:11",
+      "ballot": "plains",
+      "townOfficial": "員山鄉",
+      "originalMembers": [
+        "逸仙村"
+      ],
+      "sourceText": "逸仙村",
+      "statisticsCandidate": {
+        "registered_voters": 4,
+        "ballots_cast": 3,
+        "valid_votes": 3,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:11:001": 3
+      },
+      "stationEvidence": [
+        {
+          "station": "0306",
+          "sheet": "第11選舉區",
+          "rows": [
+            324
+          ],
+          "rawPrintedLabels": "逸仙村",
+          "scopeEvidence": "scope03.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:11",
+      "ballot": "plains",
+      "townOfficial": "員山鄉",
+      "originalMembers": [
+        "金古村"
+      ],
+      "sourceText": "金古村",
+      "statisticsCandidate": {
+        "registered_voters": 5,
+        "ballots_cast": 2,
+        "valid_votes": 2,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:11:001": 2
+      },
+      "stationEvidence": [
+        {
+          "station": "0276",
+          "sheet": "第11選舉區",
+          "rows": [
+            294
+          ],
+          "rawPrintedLabels": "金古村",
+          "scopeEvidence": "scope03.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:11",
+      "ballot": "plains",
+      "townOfficial": "員山鄉",
+      "originalMembers": [
+        "金泰村"
+      ],
+      "sourceText": "金泰村",
+      "statisticsCandidate": {
+        "registered_voters": 10,
+        "ballots_cast": 4,
+        "valid_votes": 4,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:11:001": 4
+      },
+      "stationEvidence": [
+        {
+          "station": "0277",
+          "sheet": "第11選舉區",
+          "rows": [
+            295
+          ],
+          "rawPrintedLabels": "金泰村",
+          "scopeEvidence": "scope03.json"
+        },
+        {
+          "station": "0278",
+          "sheet": "第11選舉區",
+          "rows": [
+            296
+          ],
+          "rawPrintedLabels": "金泰村",
+          "scopeEvidence": "scope03.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:11",
+      "ballot": "plains",
+      "townOfficial": "礁溪鄉",
+      "originalMembers": [
+        "二結村"
+      ],
+      "sourceText": "二結村",
+      "statisticsCandidate": {
+        "registered_voters": 4,
+        "ballots_cast": 2,
+        "valid_votes": 2,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:11:001": 2
+      },
+      "stationEvidence": [
+        {
+          "station": "0251",
+          "sheet": "第11選舉區",
+          "rows": [
+            266
+          ],
+          "rawPrintedLabels": "二結村",
+          "scopeEvidence": "scope03.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:11",
+      "ballot": "plains",
+      "townOfficial": "礁溪鄉",
+      "originalMembers": [
+        "二龍村"
+      ],
+      "sourceText": "二龍村",
+      "statisticsCandidate": {
+        "registered_voters": 10,
+        "ballots_cast": 7,
+        "valid_votes": 7,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:11:001": 7
+      },
+      "stationEvidence": [
+        {
+          "station": "0231",
+          "sheet": "第11選舉區",
+          "rows": [
+            245
+          ],
+          "rawPrintedLabels": "二龍村",
+          "scopeEvidence": "scope03.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:11",
+      "ballot": "plains",
+      "townOfficial": "礁溪鄉",
+      "originalMembers": [
+        "光武村"
+      ],
+      "sourceText": "光武村",
+      "statisticsCandidate": {
+        "registered_voters": 8,
+        "ballots_cast": 0,
+        "valid_votes": 0,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:11:001": 0
+      },
+      "stationEvidence": [
+        {
+          "station": "0242",
+          "sheet": "第11選舉區",
+          "rows": [
+            257
+          ],
+          "rawPrintedLabels": "光武村",
+          "scopeEvidence": "scope03.json"
+        },
+        {
+          "station": "0243",
+          "sheet": "第11選舉區",
+          "rows": [
+            258
+          ],
+          "rawPrintedLabels": "光武村",
+          "scopeEvidence": "scope03.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:11",
+      "ballot": "plains",
+      "townOfficial": "礁溪鄉",
+      "originalMembers": [
+        "六結村"
+      ],
+      "sourceText": "六結村",
+      "statisticsCandidate": {
+        "registered_voters": 8,
+        "ballots_cast": 3,
+        "valid_votes": 3,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:11:001": 3
+      },
+      "stationEvidence": [
+        {
+          "station": "0229",
+          "sheet": "第11選舉區",
+          "rows": [
+            243
+          ],
+          "rawPrintedLabels": "六結村",
+          "scopeEvidence": "scope03.json"
+        },
+        {
+          "station": "0230",
+          "sheet": "第11選舉區",
+          "rows": [
+            244
+          ],
+          "rawPrintedLabels": "六結村",
+          "scopeEvidence": "scope03.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:11",
+      "ballot": "plains",
+      "townOfficial": "礁溪鄉",
+      "originalMembers": [
+        "匏崙村"
+      ],
+      "sourceText": "匏崙村",
+      "statisticsCandidate": {
+        "registered_voters": 37,
+        "ballots_cast": 16,
+        "valid_votes": 14,
+        "invalid_votes": 2
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:11:001": 14
+      },
+      "stationEvidence": [
+        {
+          "station": "0250",
+          "sheet": "第11選舉區",
+          "rows": [
+            265
+          ],
+          "rawPrintedLabels": "匏崙村",
+          "scopeEvidence": "scope03.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:11",
+      "ballot": "plains",
+      "townOfficial": "礁溪鄉",
+      "originalMembers": [
+        "大忠村"
+      ],
+      "sourceText": "大忠村",
+      "statisticsCandidate": {
+        "registered_voters": 31,
+        "ballots_cast": 15,
+        "valid_votes": 15,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:11:001": 15
+      },
+      "stationEvidence": [
+        {
+          "station": "0225",
+          "sheet": "第11選舉區",
+          "rows": [
+            239
+          ],
+          "rawPrintedLabels": "大忠村",
+          "scopeEvidence": "scope03.json"
+        },
+        {
+          "station": "0226",
+          "sheet": "第11選舉區",
+          "rows": [
+            240
+          ],
+          "rawPrintedLabels": "大忠村",
+          "scopeEvidence": "scope03.json"
+        },
+        {
+          "station": "0227",
+          "sheet": "第11選舉區",
+          "rows": [
+            241
+          ],
+          "rawPrintedLabels": "大忠村",
+          "scopeEvidence": "scope03.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:11",
+      "ballot": "plains",
+      "townOfficial": "礁溪鄉",
+      "originalMembers": [
+        "大義村"
+      ],
+      "sourceText": "大義村",
+      "statisticsCandidate": {
+        "registered_voters": 3,
+        "ballots_cast": 2,
+        "valid_votes": 2,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:11:001": 2
+      },
+      "stationEvidence": [
+        {
+          "station": "0228",
+          "sheet": "第11選舉區",
+          "rows": [
+            242
+          ],
+          "rawPrintedLabels": "大義村",
+          "scopeEvidence": "scope03.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:11",
+      "ballot": "plains",
+      "townOfficial": "礁溪鄉",
+      "originalMembers": [
+        "林美村",
+        "白鵝村"
+      ],
+      "sourceText": "林美村、白鵝村",
+      "statisticsCandidate": {
+        "registered_voters": 6,
+        "ballots_cast": 2,
+        "valid_votes": 2,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:11:001": 2
+      },
+      "stationEvidence": [
+        {
+          "station": "0239",
+          "sheet": "第11選舉區",
+          "rows": [
+            253,
+            254
+          ],
+          "rawPrintedLabels": "林美村、白鵝村",
+          "scopeEvidence": "scope03.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:11",
+      "ballot": "plains",
+      "townOfficial": "礁溪鄉",
+      "originalMembers": [
+        "玉光村"
+      ],
+      "sourceText": "玉光村",
+      "statisticsCandidate": {
+        "registered_voters": 4,
+        "ballots_cast": 3,
+        "valid_votes": 3,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:11:001": 3
+      },
+      "stationEvidence": [
+        {
+          "station": "0241",
+          "sheet": "第11選舉區",
+          "rows": [
+            256
+          ],
+          "rawPrintedLabels": "玉光村",
+          "scopeEvidence": "scope03.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:11",
+      "ballot": "plains",
+      "townOfficial": "礁溪鄉",
+      "originalMembers": [
+        "玉田村"
+      ],
+      "sourceText": "玉田村",
+      "statisticsCandidate": {
+        "registered_voters": 14,
+        "ballots_cast": 8,
+        "valid_votes": 8,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:11:001": 8
+      },
+      "stationEvidence": [
+        {
+          "station": "0234",
+          "sheet": "第11選舉區",
+          "rows": [
+            248
+          ],
+          "rawPrintedLabels": "玉田村",
+          "scopeEvidence": "scope03.json"
+        },
+        {
+          "station": "0235",
+          "sheet": "第11選舉區",
+          "rows": [
+            249
+          ],
+          "rawPrintedLabels": "玉田村",
+          "scopeEvidence": "scope03.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:11",
+      "ballot": "plains",
+      "townOfficial": "蘇澳鎮",
+      "originalMembers": [
+        "南安里"
+      ],
+      "sourceText": "南安里",
+      "statisticsCandidate": {
+        "registered_voters": 3,
+        "ballots_cast": 3,
+        "valid_votes": 3,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:11:001": 3
+      },
+      "stationEvidence": [
+        {
+          "station": "0171",
+          "sheet": "第11選舉區",
+          "rows": [
+            181
+          ],
+          "rawPrintedLabels": "南安里",
+          "scopeEvidence": "scope03.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:11",
+      "ballot": "plains",
+      "townOfficial": "蘇澳鎮",
+      "originalMembers": [
+        "南寧里"
+      ],
+      "sourceText": "南寧里",
+      "statisticsCandidate": {
+        "registered_voters": 3,
+        "ballots_cast": 1,
+        "valid_votes": 1,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:11:001": 1
+      },
+      "stationEvidence": [
+        {
+          "station": "0177",
+          "sheet": "第11選舉區",
+          "rows": [
+            187
+          ],
+          "rawPrintedLabels": "南寧里",
+          "scopeEvidence": "scope03.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:11",
+      "ballot": "plains",
+      "townOfficial": "蘇澳鎮",
+      "originalMembers": [
+        "南成里"
+      ],
+      "sourceText": "南成里",
+      "statisticsCandidate": {
+        "registered_voters": 28,
+        "ballots_cast": 9,
+        "valid_votes": 8,
+        "invalid_votes": 1
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:11:001": 8
+      },
+      "stationEvidence": [
+        {
+          "station": "0173",
+          "sheet": "第11選舉區",
+          "rows": [
+            183
+          ],
+          "rawPrintedLabels": "南成里",
+          "scopeEvidence": "scope03.json"
+        },
+        {
+          "station": "0174",
+          "sheet": "第11選舉區",
+          "rows": [
+            184
+          ],
+          "rawPrintedLabels": "南成里",
+          "scopeEvidence": "scope03.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:11",
+      "ballot": "plains",
+      "townOfficial": "蘇澳鎮",
+      "originalMembers": [
+        "南正里"
+      ],
+      "sourceText": "南正里",
+      "statisticsCandidate": {
+        "registered_voters": 8,
+        "ballots_cast": 5,
+        "valid_votes": 4,
+        "invalid_votes": 1
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:11:001": 4
+      },
+      "stationEvidence": [
+        {
+          "station": "0172",
+          "sheet": "第11選舉區",
+          "rows": [
+            182
+          ],
+          "rawPrintedLabels": "南正里",
+          "scopeEvidence": "scope03.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:11",
+      "ballot": "plains",
+      "townOfficial": "蘇澳鎮",
+      "originalMembers": [
+        "南興里"
+      ],
+      "sourceText": "南興里",
+      "statisticsCandidate": {
+        "registered_voters": 12,
+        "ballots_cast": 7,
+        "valid_votes": 7,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:11:001": 7
+      },
+      "stationEvidence": [
+        {
+          "station": "0175",
+          "sheet": "第11選舉區",
+          "rows": [
+            185
+          ],
+          "rawPrintedLabels": "南興里",
+          "scopeEvidence": "scope03.json"
+        },
+        {
+          "station": "0176",
+          "sheet": "第11選舉區",
+          "rows": [
+            186
+          ],
+          "rawPrintedLabels": "南興里",
+          "scopeEvidence": "scope03.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:11",
+      "ballot": "plains",
+      "townOfficial": "蘇澳鎮",
+      "originalMembers": [
+        "存仁里"
+      ],
+      "sourceText": "存仁里",
+      "statisticsCandidate": {
+        "registered_voters": 9,
+        "ballots_cast": 9,
+        "valid_votes": 9,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:11:001": 9
+      },
+      "stationEvidence": [
+        {
+          "station": "0146",
+          "sheet": "第11選舉區",
+          "rows": [
+            156
+          ],
+          "rawPrintedLabels": "存仁里",
+          "scopeEvidence": "scope03.json"
+        },
+        {
+          "station": "0147",
+          "sheet": "第11選舉區",
+          "rows": [
+            157
+          ],
+          "rawPrintedLabels": "存仁里",
+          "scopeEvidence": "scope03.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:11",
+      "ballot": "plains",
+      "townOfficial": "蘇澳鎮",
+      "originalMembers": [
+        "新城里"
+      ],
+      "sourceText": "新城里",
+      "statisticsCandidate": {
+        "registered_voters": 13,
+        "ballots_cast": 6,
+        "valid_votes": 6,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:11:001": 6
+      },
+      "stationEvidence": [
+        {
+          "station": "0153",
+          "sheet": "第11選舉區",
+          "rows": [
+            163
+          ],
+          "rawPrintedLabels": "新城里",
+          "scopeEvidence": "scope03.json"
+        },
+        {
+          "station": "0154",
+          "sheet": "第11選舉區",
+          "rows": [
+            164
+          ],
+          "rawPrintedLabels": "新城里",
+          "scopeEvidence": "scope03.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:11",
+      "ballot": "plains",
+      "townOfficial": "蘇澳鎮",
+      "originalMembers": [
+        "東澳里",
+        "南強里"
+      ],
+      "sourceText": "東澳里、南強里",
+      "statisticsCandidate": {
+        "registered_voters": 53,
+        "ballots_cast": 13,
+        "valid_votes": 11,
+        "invalid_votes": 2
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:11:001": 11
+      },
+      "stationEvidence": [
+        {
+          "station": "0181",
+          "sheet": "第11選舉區",
+          "rows": [
+            191,
+            192
+          ],
+          "rawPrintedLabels": "東澳里、南強里",
+          "scopeEvidence": "scope03.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:11",
+      "ballot": "plains",
+      "townOfficial": "蘇澳鎮",
+      "originalMembers": [
+        "永光里"
+      ],
+      "sourceText": "永光里",
+      "statisticsCandidate": {
+        "registered_voters": 6,
+        "ballots_cast": 1,
+        "valid_votes": 1,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:11:001": 1
+      },
+      "stationEvidence": [
+        {
+          "station": "0168",
+          "sheet": "第11選舉區",
+          "rows": [
+            178
+          ],
+          "rawPrintedLabels": "永光里",
+          "scopeEvidence": "scope03.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:11",
+      "ballot": "plains",
+      "townOfficial": "蘇澳鎮",
+      "originalMembers": [
+        "永春里"
+      ],
+      "sourceText": "永春里",
+      "statisticsCandidate": {
+        "registered_voters": 33,
+        "ballots_cast": 19,
+        "valid_votes": 17,
+        "invalid_votes": 2
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:11:001": 17
+      },
+      "stationEvidence": [
+        {
+          "station": "0169",
+          "sheet": "第11選舉區",
+          "rows": [
+            179
+          ],
+          "rawPrintedLabels": "永春里",
+          "scopeEvidence": "scope03.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:11",
+      "ballot": "plains",
+      "townOfficial": "蘇澳鎮",
+      "originalMembers": [
+        "永榮里"
+      ],
+      "sourceText": "永榮里",
+      "statisticsCandidate": {
+        "registered_voters": 43,
+        "ballots_cast": 23,
+        "valid_votes": 22,
+        "invalid_votes": 1
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:11:001": 22
+      },
+      "stationEvidence": [
+        {
+          "station": "0142",
+          "sheet": "第11選舉區",
+          "rows": [
+            152
+          ],
+          "rawPrintedLabels": "永榮里",
+          "scopeEvidence": "scope03.json"
+        },
+        {
+          "station": "0143",
+          "sheet": "第11選舉區",
+          "rows": [
+            153
+          ],
+          "rawPrintedLabels": "永榮里",
+          "scopeEvidence": "scope03.json"
+        },
+        {
+          "station": "0144",
+          "sheet": "第11選舉區",
+          "rows": [
+            154
+          ],
+          "rawPrintedLabels": "永榮里",
+          "scopeEvidence": "scope03.json"
+        },
+        {
+          "station": "0145",
+          "sheet": "第11選舉區",
+          "rows": [
+            155
+          ],
+          "rawPrintedLabels": "永榮里",
+          "scopeEvidence": "scope03.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:11",
+      "ballot": "plains",
+      "townOfficial": "蘇澳鎮",
+      "originalMembers": [
+        "永樂里"
+      ],
+      "sourceText": "永樂里",
+      "statisticsCandidate": {
+        "registered_voters": 16,
+        "ballots_cast": 12,
+        "valid_votes": 9,
+        "invalid_votes": 3
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:11:001": 9
+      },
+      "stationEvidence": [
+        {
+          "station": "0170",
+          "sheet": "第11選舉區",
+          "rows": [
+            180
+          ],
+          "rawPrintedLabels": "永樂里",
+          "scopeEvidence": "scope03.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:11",
+      "ballot": "plains",
+      "townOfficial": "蘇澳鎮",
+      "originalMembers": [
+        "港邊里"
+      ],
+      "sourceText": "港邊里",
+      "statisticsCandidate": {
+        "registered_voters": 32,
+        "ballots_cast": 18,
+        "valid_votes": 17,
+        "invalid_votes": 1
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:11:001": 17
+      },
+      "stationEvidence": [
+        {
+          "station": "0148",
+          "sheet": "第11選舉區",
+          "rows": [
+            158
+          ],
+          "rawPrintedLabels": "港邊里",
+          "scopeEvidence": "scope03.json"
+        },
+        {
+          "station": "0149",
+          "sheet": "第11選舉區",
+          "rows": [
+            159
+          ],
+          "rawPrintedLabels": "港邊里",
+          "scopeEvidence": "scope03.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:11",
+      "ballot": "plains",
+      "townOfficial": "蘇澳鎮",
+      "originalMembers": [
+        "聖愛里"
+      ],
+      "sourceText": "聖愛里",
+      "statisticsCandidate": {
+        "registered_voters": 38,
+        "ballots_cast": 13,
+        "valid_votes": 12,
+        "invalid_votes": 1
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:11:001": 12
+      },
+      "stationEvidence": [
+        {
+          "station": "0155",
+          "sheet": "第11選舉區",
+          "rows": [
+            165
+          ],
+          "rawPrintedLabels": "聖愛里",
+          "scopeEvidence": "scope03.json"
+        },
+        {
+          "station": "0156",
+          "sheet": "第11選舉區",
+          "rows": [
+            166
+          ],
+          "rawPrintedLabels": "聖愛里",
+          "scopeEvidence": "scope03.json"
+        },
+        {
+          "station": "0157",
+          "sheet": "第11選舉區",
+          "rows": [
+            167
+          ],
+          "rawPrintedLabels": "聖愛里",
+          "scopeEvidence": "scope03.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:11",
+      "ballot": "plains",
+      "townOfficial": "蘇澳鎮",
+      "originalMembers": [
+        "聖湖里"
+      ],
+      "sourceText": "聖湖里",
+      "statisticsCandidate": {
+        "registered_voters": 33,
+        "ballots_cast": 9,
+        "valid_votes": 9,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:11:001": 9
+      },
+      "stationEvidence": [
+        {
+          "station": "0158",
+          "sheet": "第11選舉區",
+          "rows": [
+            168
+          ],
+          "rawPrintedLabels": "聖湖里",
+          "scopeEvidence": "scope03.json"
+        },
+        {
+          "station": "0159",
+          "sheet": "第11選舉區",
+          "rows": [
+            169
+          ],
+          "rawPrintedLabels": "聖湖里",
+          "scopeEvidence": "scope03.json"
+        },
+        {
+          "station": "0160",
+          "sheet": "第11選舉區",
+          "rows": [
+            170
+          ],
+          "rawPrintedLabels": "聖湖里",
+          "scopeEvidence": "scope03.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:11",
+      "ballot": "plains",
+      "townOfficial": "蘇澳鎮",
+      "originalMembers": [
+        "蘇北里"
+      ],
+      "sourceText": "蘇北里",
+      "statisticsCandidate": {
+        "registered_voters": 5,
+        "ballots_cast": 3,
+        "valid_votes": 3,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:11:001": 3
+      },
+      "stationEvidence": [
+        {
+          "station": "0164",
+          "sheet": "第11選舉區",
+          "rows": [
+            174
+          ],
+          "rawPrintedLabels": "蘇北里",
+          "scopeEvidence": "scope03.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:11",
+      "ballot": "plains",
+      "townOfficial": "蘇澳鎮",
+      "originalMembers": [
+        "蘇東里"
+      ],
+      "sourceText": "蘇東里",
+      "statisticsCandidate": {
+        "registered_voters": 13,
+        "ballots_cast": 5,
+        "valid_votes": 5,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:11:001": 5
+      },
+      "stationEvidence": [
+        {
+          "station": "0166",
+          "sheet": "第11選舉區",
+          "rows": [
+            176
+          ],
+          "rawPrintedLabels": "蘇東里",
+          "scopeEvidence": "scope03.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:11",
+      "ballot": "plains",
+      "townOfficial": "蘇澳鎮",
+      "originalMembers": [
+        "蘇西里"
+      ],
+      "sourceText": "蘇西里",
+      "statisticsCandidate": {
+        "registered_voters": 22,
+        "ballots_cast": 8,
+        "valid_votes": 8,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:11:001": 8
+      },
+      "stationEvidence": [
+        {
+          "station": "0161",
+          "sheet": "第11選舉區",
+          "rows": [
+            171
+          ],
+          "rawPrintedLabels": "蘇西里",
+          "scopeEvidence": "scope03.json"
+        },
+        {
+          "station": "0162",
+          "sheet": "第11選舉區",
+          "rows": [
+            172
+          ],
+          "rawPrintedLabels": "蘇西里",
+          "scopeEvidence": "scope03.json"
+        },
+        {
+          "station": "0163",
+          "sheet": "第11選舉區",
+          "rows": [
+            173
+          ],
+          "rawPrintedLabels": "蘇西里",
+          "scopeEvidence": "scope03.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:11",
+      "ballot": "plains",
+      "townOfficial": "蘇澳鎮",
+      "originalMembers": [
+        "長安里"
+      ],
+      "sourceText": "長安里",
+      "statisticsCandidate": {
+        "registered_voters": 3,
+        "ballots_cast": 1,
+        "valid_votes": 1,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:11:001": 1
+      },
+      "stationEvidence": [
+        {
+          "station": "0167",
+          "sheet": "第11選舉區",
+          "rows": [
+            177
+          ],
+          "rawPrintedLabels": "長安里",
+          "scopeEvidence": "scope03.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:11",
+      "ballot": "plains",
+      "townOfficial": "蘇澳鎮",
+      "originalMembers": [
+        "隘丁里"
+      ],
+      "sourceText": "隘丁里",
+      "statisticsCandidate": {
+        "registered_voters": 54,
+        "ballots_cast": 12,
+        "valid_votes": 12,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:11:001": 12
+      },
+      "stationEvidence": [
+        {
+          "station": "0150",
+          "sheet": "第11選舉區",
+          "rows": [
+            160
+          ],
+          "rawPrintedLabels": "隘丁里",
+          "scopeEvidence": "scope03.json"
+        },
+        {
+          "station": "0151",
+          "sheet": "第11選舉區",
+          "rows": [
+            161
+          ],
+          "rawPrintedLabels": "隘丁里",
+          "scopeEvidence": "scope03.json"
+        },
+        {
+          "station": "0152",
+          "sheet": "第11選舉區",
+          "rows": [
+            162
+          ],
+          "rawPrintedLabels": "隘丁里",
+          "scopeEvidence": "scope03.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:11",
+      "ballot": "plains",
+      "townOfficial": "蘇澳鎮",
+      "originalMembers": [
+        "頂寮里"
+      ],
+      "sourceText": "頂寮里",
+      "statisticsCandidate": {
+        "registered_voters": 6,
+        "ballots_cast": 3,
+        "valid_votes": 3,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:11:001": 3
+      },
+      "stationEvidence": [
+        {
+          "station": "0141",
+          "sheet": "第11選舉區",
+          "rows": [
+            151
+          ],
+          "rawPrintedLabels": "頂寮里",
+          "scopeEvidence": "scope03.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:11",
+      "ballot": "plains",
+      "townOfficial": "蘇澳鎮",
+      "originalMembers": [
+        "龍德里"
+      ],
+      "sourceText": "龍德里",
+      "statisticsCandidate": {
+        "registered_voters": 35,
+        "ballots_cast": 20,
+        "valid_votes": 19,
+        "invalid_votes": 1
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:11:001": 19
+      },
+      "stationEvidence": [
+        {
+          "station": "0137",
+          "sheet": "第11選舉區",
+          "rows": [
+            147
+          ],
+          "rawPrintedLabels": "龍德里",
+          "scopeEvidence": "scope03.json"
+        },
+        {
+          "station": "0138",
+          "sheet": "第11選舉區",
+          "rows": [
+            148
+          ],
+          "rawPrintedLabels": "龍德里",
+          "scopeEvidence": "scope03.json"
+        },
+        {
+          "station": "0139",
+          "sheet": "第11選舉區",
+          "rows": [
+            149
+          ],
+          "rawPrintedLabels": "龍德里",
+          "scopeEvidence": "scope03.json"
+        },
+        {
+          "station": "0140",
+          "sheet": "第11選舉區",
+          "rows": [
+            150
+          ],
+          "rawPrintedLabels": "龍德里",
+          "scopeEvidence": "scope03.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:12",
+      "ballot": "mountain",
+      "townOfficial": "三星鄉",
+      "originalMembers": [
+        "人和村"
+      ],
+      "sourceText": "人和村",
+      "statisticsCandidate": {
+        "registered_voters": 3,
+        "ballots_cast": 3,
+        "valid_votes": 3,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:12:002": 2,
+        "council:10002:12:001": 1
+      },
+      "stationEvidence": [
+        {
+          "station": "0403",
+          "sheet": "第12選舉區",
+          "rows": [
+            236
+          ],
+          "rawPrintedLabels": "人和村",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:12",
+      "ballot": "mountain",
+      "townOfficial": "三星鄉",
+      "originalMembers": [
+        "員山村"
+      ],
+      "sourceText": "員山村",
+      "statisticsCandidate": {
+        "registered_voters": 6,
+        "ballots_cast": 2,
+        "valid_votes": 2,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:12:002": 1,
+        "council:10002:12:001": 1
+      },
+      "stationEvidence": [
+        {
+          "station": "0396",
+          "sheet": "第12選舉區",
+          "rows": [
+            229
+          ],
+          "rawPrintedLabels": "員山村",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:12",
+      "ballot": "mountain",
+      "townOfficial": "三星鄉",
+      "originalMembers": [
+        "大義村"
+      ],
+      "sourceText": "大義村",
+      "statisticsCandidate": {
+        "registered_voters": 15,
+        "ballots_cast": 12,
+        "valid_votes": 11,
+        "invalid_votes": 1
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:12:002": 5,
+        "council:10002:12:001": 6
+      },
+      "stationEvidence": [
+        {
+          "station": "0413",
+          "sheet": "第12選舉區",
+          "rows": [
+            246
+          ],
+          "rawPrintedLabels": "大義村",
+          "scopeEvidence": "scope02.json"
+        },
+        {
+          "station": "0414",
+          "sheet": "第12選舉區",
+          "rows": [
+            247
+          ],
+          "rawPrintedLabels": "大義村",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:12",
+      "ballot": "mountain",
+      "townOfficial": "三星鄉",
+      "originalMembers": [
+        "大隱村"
+      ],
+      "sourceText": "大隱村",
+      "statisticsCandidate": {
+        "registered_voters": 96,
+        "ballots_cast": 62,
+        "valid_votes": 62,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:12:002": 34,
+        "council:10002:12:001": 28
+      },
+      "stationEvidence": [
+        {
+          "station": "0409",
+          "sheet": "第12選舉區",
+          "rows": [
+            242
+          ],
+          "rawPrintedLabels": "大隱村",
+          "scopeEvidence": "scope02.json"
+        },
+        {
+          "station": "0410",
+          "sheet": "第12選舉區",
+          "rows": [
+            243
+          ],
+          "rawPrintedLabels": "大隱村",
+          "scopeEvidence": "scope02.json"
+        },
+        {
+          "station": "0411",
+          "sheet": "第12選舉區",
+          "rows": [
+            244
+          ],
+          "rawPrintedLabels": "大隱村",
+          "scopeEvidence": "scope02.json"
+        },
+        {
+          "station": "0412",
+          "sheet": "第12選舉區",
+          "rows": [
+            245
+          ],
+          "rawPrintedLabels": "大隱村",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:12",
+      "ballot": "mountain",
+      "townOfficial": "三星鄉",
+      "originalMembers": [
+        "天山村"
+      ],
+      "sourceText": "天山村",
+      "statisticsCandidate": {
+        "registered_voters": 3,
+        "ballots_cast": 2,
+        "valid_votes": 2,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:12:002": 2,
+        "council:10002:12:001": 0
+      },
+      "stationEvidence": [
+        {
+          "station": "0397",
+          "sheet": "第12選舉區",
+          "rows": [
+            230
+          ],
+          "rawPrintedLabels": "天山村",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:12",
+      "ballot": "mountain",
+      "townOfficial": "三星鄉",
+      "originalMembers": [
+        "天福村"
+      ],
+      "sourceText": "天福村",
+      "statisticsCandidate": {
+        "registered_voters": 8,
+        "ballots_cast": 5,
+        "valid_votes": 5,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:12:002": 4,
+        "council:10002:12:001": 1
+      },
+      "stationEvidence": [
+        {
+          "station": "0398",
+          "sheet": "第12選舉區",
+          "rows": [
+            231
+          ],
+          "rawPrintedLabels": "天福村",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:12",
+      "ballot": "mountain",
+      "townOfficial": "三星鄉",
+      "originalMembers": [
+        "拱照村"
+      ],
+      "sourceText": "拱照村",
+      "statisticsCandidate": {
+        "registered_voters": 14,
+        "ballots_cast": 5,
+        "valid_votes": 4,
+        "invalid_votes": 1
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:12:002": 2,
+        "council:10002:12:001": 2
+      },
+      "stationEvidence": [
+        {
+          "station": "0407",
+          "sheet": "第12選舉區",
+          "rows": [
+            240
+          ],
+          "rawPrintedLabels": "拱照村",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:12",
+      "ballot": "mountain",
+      "townOfficial": "三星鄉",
+      "originalMembers": [
+        "月眉村"
+      ],
+      "sourceText": "月眉村",
+      "statisticsCandidate": {
+        "registered_voters": 13,
+        "ballots_cast": 11,
+        "valid_votes": 11,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:12:002": 3,
+        "council:10002:12:001": 8
+      },
+      "stationEvidence": [
+        {
+          "station": "0406",
+          "sheet": "第12選舉區",
+          "rows": [
+            239
+          ],
+          "rawPrintedLabels": "月眉村",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:12",
+      "ballot": "mountain",
+      "townOfficial": "三星鄉",
+      "originalMembers": [
+        "義德村"
+      ],
+      "sourceText": "義德村",
+      "statisticsCandidate": {
+        "registered_voters": 26,
+        "ballots_cast": 11,
+        "valid_votes": 11,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:12:002": 3,
+        "council:10002:12:001": 8
+      },
+      "stationEvidence": [
+        {
+          "station": "0404",
+          "sheet": "第12選舉區",
+          "rows": [
+            237
+          ],
+          "rawPrintedLabels": "義德村",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:12",
+      "ballot": "mountain",
+      "townOfficial": "三星鄉",
+      "originalMembers": [
+        "萬富村"
+      ],
+      "sourceText": "萬富村",
+      "statisticsCandidate": {
+        "registered_voters": 4,
+        "ballots_cast": 3,
+        "valid_votes": 3,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:12:002": 3,
+        "council:10002:12:001": 0
+      },
+      "stationEvidence": [
+        {
+          "station": "0401",
+          "sheet": "第12選舉區",
+          "rows": [
+            234
+          ],
+          "rawPrintedLabels": "萬富村",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:12",
+      "ballot": "mountain",
+      "townOfficial": "三星鄉",
+      "originalMembers": [
+        "萬德村"
+      ],
+      "sourceText": "萬德村",
+      "statisticsCandidate": {
+        "registered_voters": 5,
+        "ballots_cast": 2,
+        "valid_votes": 2,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:12:002": 2,
+        "council:10002:12:001": 0
+      },
+      "stationEvidence": [
+        {
+          "station": "0399",
+          "sheet": "第12選舉區",
+          "rows": [
+            232
+          ],
+          "rawPrintedLabels": "萬德村",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:12",
+      "ballot": "mountain",
+      "townOfficial": "三星鄉",
+      "originalMembers": [
+        "行健村"
+      ],
+      "sourceText": "行健村",
+      "statisticsCandidate": {
+        "registered_voters": 5,
+        "ballots_cast": 4,
+        "valid_votes": 4,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:12:002": 2,
+        "council:10002:12:001": 2
+      },
+      "stationEvidence": [
+        {
+          "station": "0408",
+          "sheet": "第12選舉區",
+          "rows": [
+            241
+          ],
+          "rawPrintedLabels": "行健村",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:12",
+      "ballot": "mountain",
+      "townOfficial": "三星鄉",
+      "originalMembers": [
+        "貴林村"
+      ],
+      "sourceText": "貴林村",
+      "statisticsCandidate": {
+        "registered_voters": 12,
+        "ballots_cast": 8,
+        "valid_votes": 8,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:12:002": 4,
+        "council:10002:12:001": 4
+      },
+      "stationEvidence": [
+        {
+          "station": "0400",
+          "sheet": "第12選舉區",
+          "rows": [
+            233
+          ],
+          "rawPrintedLabels": "貴林村",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:12",
+      "ballot": "mountain",
+      "townOfficial": "三星鄉",
+      "originalMembers": [
+        "集慶村"
+      ],
+      "sourceText": "集慶村",
+      "statisticsCandidate": {
+        "registered_voters": 28,
+        "ballots_cast": 18,
+        "valid_votes": 18,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:12:002": 11,
+        "council:10002:12:001": 7
+      },
+      "stationEvidence": [
+        {
+          "station": "0405",
+          "sheet": "第12選舉區",
+          "rows": [
+            238
+          ],
+          "rawPrintedLabels": "集慶村",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:12",
+      "ballot": "mountain",
+      "townOfficial": "三星鄉",
+      "originalMembers": [
+        "雙賢村"
+      ],
+      "sourceText": "雙賢村",
+      "statisticsCandidate": {
+        "registered_voters": 20,
+        "ballots_cast": 15,
+        "valid_votes": 15,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:12:002": 11,
+        "council:10002:12:001": 4
+      },
+      "stationEvidence": [
+        {
+          "station": "0402",
+          "sheet": "第12選舉區",
+          "rows": [
+            235
+          ],
+          "rawPrintedLabels": "雙賢村",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:12",
+      "ballot": "mountain",
+      "townOfficial": "員山鄉",
+      "originalMembers": [
+        "內城村"
+      ],
+      "sourceText": "內城村",
+      "statisticsCandidate": {
+        "registered_voters": 38,
+        "ballots_cast": 12,
+        "valid_votes": 12,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:12:002": 10,
+        "council:10002:12:001": 2
+      },
+      "stationEvidence": [
+        {
+          "station": "0291",
+          "sheet": "第12選舉區",
+          "rows": [
+            208
+          ],
+          "rawPrintedLabels": "內城村",
+          "scopeEvidence": "scope02.json"
+        },
+        {
+          "station": "0292",
+          "sheet": "第12選舉區",
+          "rows": [
+            209
+          ],
+          "rawPrintedLabels": "內城村",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:12",
+      "ballot": "mountain",
+      "townOfficial": "員山鄉",
+      "originalMembers": [
+        "同樂村"
+      ],
+      "sourceText": "同樂村",
+      "statisticsCandidate": {
+        "registered_voters": 17,
+        "ballots_cast": 10,
+        "valid_votes": 10,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:12:002": 6,
+        "council:10002:12:001": 4
+      },
+      "stationEvidence": [
+        {
+          "station": "0302",
+          "sheet": "第12選舉區",
+          "rows": [
+            219
+          ],
+          "rawPrintedLabels": "同樂村",
+          "scopeEvidence": "scope02.json"
+        },
+        {
+          "station": "0303",
+          "sheet": "第12選舉區",
+          "rows": [
+            220
+          ],
+          "rawPrintedLabels": "同樂村",
+          "scopeEvidence": "scope02.json"
+        },
+        {
+          "station": "0304",
+          "sheet": "第12選舉區",
+          "rows": [
+            221
+          ],
+          "rawPrintedLabels": "同樂村",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:12",
+      "ballot": "mountain",
+      "townOfficial": "員山鄉",
+      "originalMembers": [
+        "員山村"
+      ],
+      "sourceText": "員山村",
+      "statisticsCandidate": {
+        "registered_voters": 55,
+        "ballots_cast": 30,
+        "valid_votes": 30,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:12:002": 13,
+        "council:10002:12:001": 17
+      },
+      "stationEvidence": [
+        {
+          "station": "0279",
+          "sheet": "第12選舉區",
+          "rows": [
+            196
+          ],
+          "rawPrintedLabels": "員山村",
+          "scopeEvidence": "scope02.json"
+        },
+        {
+          "station": "0280",
+          "sheet": "第12選舉區",
+          "rows": [
+            197
+          ],
+          "rawPrintedLabels": "員山村",
+          "scopeEvidence": "scope02.json"
+        },
+        {
+          "station": "0281",
+          "sheet": "第12選舉區",
+          "rows": [
+            198
+          ],
+          "rawPrintedLabels": "員山村",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:12",
+      "ballot": "mountain",
+      "townOfficial": "員山鄉",
+      "originalMembers": [
+        "尚德村"
+      ],
+      "sourceText": "尚德村",
+      "statisticsCandidate": {
+        "registered_voters": 28,
+        "ballots_cast": 16,
+        "valid_votes": 16,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:12:002": 5,
+        "council:10002:12:001": 11
+      },
+      "stationEvidence": [
+        {
+          "station": "0282",
+          "sheet": "第12選舉區",
+          "rows": [
+            199
+          ],
+          "rawPrintedLabels": "尚德村",
+          "scopeEvidence": "scope02.json"
+        },
+        {
+          "station": "0283",
+          "sheet": "第12選舉區",
+          "rows": [
+            200
+          ],
+          "rawPrintedLabels": "尚德村",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:12",
+      "ballot": "mountain",
+      "townOfficial": "員山鄉",
+      "originalMembers": [
+        "惠好村"
+      ],
+      "sourceText": "惠好村",
+      "statisticsCandidate": {
+        "registered_voters": 17,
+        "ballots_cast": 16,
+        "valid_votes": 15,
+        "invalid_votes": 1
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:12:002": 8,
+        "council:10002:12:001": 7
+      },
+      "stationEvidence": [
+        {
+          "station": "0284",
+          "sheet": "第12選舉區",
+          "rows": [
+            201
+          ],
+          "rawPrintedLabels": "惠好村",
+          "scopeEvidence": "scope02.json"
+        },
+        {
+          "station": "0285",
+          "sheet": "第12選舉區",
+          "rows": [
+            202
+          ],
+          "rawPrintedLabels": "惠好村",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:12",
+      "ballot": "mountain",
+      "townOfficial": "員山鄉",
+      "originalMembers": [
+        "永和村"
+      ],
+      "sourceText": "永和村",
+      "statisticsCandidate": {
+        "registered_voters": 25,
+        "ballots_cast": 16,
+        "valid_votes": 16,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:12:002": 7,
+        "council:10002:12:001": 9
+      },
+      "stationEvidence": [
+        {
+          "station": "0295",
+          "sheet": "第12選舉區",
+          "rows": [
+            212
+          ],
+          "rawPrintedLabels": "永和村",
+          "scopeEvidence": "scope02.json"
+        },
+        {
+          "station": "0296",
+          "sheet": "第12選舉區",
+          "rows": [
+            213
+          ],
+          "rawPrintedLabels": "永和村",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:12",
+      "ballot": "mountain",
+      "townOfficial": "員山鄉",
+      "originalMembers": [
+        "湖北村"
+      ],
+      "sourceText": "湖北村",
+      "statisticsCandidate": {
+        "registered_voters": 5,
+        "ballots_cast": 4,
+        "valid_votes": 2,
+        "invalid_votes": 2
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:12:002": 1,
+        "council:10002:12:001": 1
+      },
+      "stationEvidence": [
+        {
+          "station": "0307",
+          "sheet": "第12選舉區",
+          "rows": [
+            225
+          ],
+          "rawPrintedLabels": "湖北村",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:12",
+      "ballot": "mountain",
+      "townOfficial": "員山鄉",
+      "originalMembers": [
+        "湖東村",
+        "湖西村"
+      ],
+      "sourceText": "湖東村、湖西村",
+      "statisticsCandidate": {
+        "registered_voters": 9,
+        "ballots_cast": 5,
+        "valid_votes": 5,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:12:002": 2,
+        "council:10002:12:001": 3
+      },
+      "stationEvidence": [
+        {
+          "station": "0305",
+          "sheet": "第12選舉區",
+          "rows": [
+            222,
+            223
+          ],
+          "rawPrintedLabels": "湖東村、湖西村",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:12",
+      "ballot": "mountain",
+      "townOfficial": "員山鄉",
+      "originalMembers": [
+        "蓁巷村"
+      ],
+      "sourceText": "蓁巷村",
+      "statisticsCandidate": {
+        "registered_voters": 14,
+        "ballots_cast": 9,
+        "valid_votes": 9,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:12:002": 8,
+        "council:10002:12:001": 1
+      },
+      "stationEvidence": [
+        {
+          "station": "0290",
+          "sheet": "第12選舉區",
+          "rows": [
+            207
+          ],
+          "rawPrintedLabels": "蓁巷村",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:12",
+      "ballot": "mountain",
+      "townOfficial": "員山鄉",
+      "originalMembers": [
+        "逸仙村"
+      ],
+      "sourceText": "逸仙村",
+      "statisticsCandidate": {
+        "registered_voters": 2,
+        "ballots_cast": 1,
+        "valid_votes": 1,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:12:002": 0,
+        "council:10002:12:001": 1
+      },
+      "stationEvidence": [
+        {
+          "station": "0306",
+          "sheet": "第12選舉區",
+          "rows": [
+            224
+          ],
+          "rawPrintedLabels": "逸仙村",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:12",
+      "ballot": "mountain",
+      "townOfficial": "員山鄉",
+      "originalMembers": [
+        "金古村"
+      ],
+      "sourceText": "金古村",
+      "statisticsCandidate": {
+        "registered_voters": 12,
+        "ballots_cast": 10,
+        "valid_votes": 9,
+        "invalid_votes": 1
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:12:002": 5,
+        "council:10002:12:001": 4
+      },
+      "stationEvidence": [
+        {
+          "station": "0276",
+          "sheet": "第12選舉區",
+          "rows": [
+            193
+          ],
+          "rawPrintedLabels": "金古村",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:12",
+      "ballot": "mountain",
+      "townOfficial": "員山鄉",
+      "originalMembers": [
+        "金泰村"
+      ],
+      "sourceText": "金泰村",
+      "statisticsCandidate": {
+        "registered_voters": 43,
+        "ballots_cast": 31,
+        "valid_votes": 30,
+        "invalid_votes": 1
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:12:002": 18,
+        "council:10002:12:001": 12
+      },
+      "stationEvidence": [
+        {
+          "station": "0277",
+          "sheet": "第12選舉區",
+          "rows": [
+            194
+          ],
+          "rawPrintedLabels": "金泰村",
+          "scopeEvidence": "scope02.json"
+        },
+        {
+          "station": "0278",
+          "sheet": "第12選舉區",
+          "rows": [
+            195
+          ],
+          "rawPrintedLabels": "金泰村",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:12",
+      "ballot": "mountain",
+      "townOfficial": "員山鄉",
+      "originalMembers": [
+        "頭分村"
+      ],
+      "sourceText": "頭分村",
+      "statisticsCandidate": {
+        "registered_voters": 9,
+        "ballots_cast": 7,
+        "valid_votes": 7,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:12:002": 4,
+        "council:10002:12:001": 3
+      },
+      "stationEvidence": [
+        {
+          "station": "0297",
+          "sheet": "第12選舉區",
+          "rows": [
+            214
+          ],
+          "rawPrintedLabels": "頭分村",
+          "scopeEvidence": "scope02.json"
+        },
+        {
+          "station": "0298",
+          "sheet": "第12選舉區",
+          "rows": [
+            215
+          ],
+          "rawPrintedLabels": "頭分村",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:13",
+      "ballot": "mountain",
+      "townOfficial": "五結鄉",
+      "originalMembers": [
+        "三興村"
+      ],
+      "sourceText": "三興村",
+      "statisticsCandidate": {
+        "registered_voters": 14,
+        "ballots_cast": 6,
+        "valid_votes": 6,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:13:001": 3,
+        "council:10002:13:002": 3
+      },
+      "stationEvidence": [
+        {
+          "station": "0357",
+          "sheet": "第13選舉區",
+          "rows": [
+            164
+          ],
+          "rawPrintedLabels": "三興村",
+          "scopeEvidence": "scope02.json"
+        },
+        {
+          "station": "0358",
+          "sheet": "第13選舉區",
+          "rows": [
+            165
+          ],
+          "rawPrintedLabels": "三興村",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:13",
+      "ballot": "mountain",
+      "townOfficial": "五結鄉",
+      "originalMembers": [
+        "上四村"
+      ],
+      "sourceText": "上四村",
+      "statisticsCandidate": {
+        "registered_voters": 9,
+        "ballots_cast": 4,
+        "valid_votes": 4,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:13:001": 2,
+        "council:10002:13:002": 2
+      },
+      "stationEvidence": [
+        {
+          "station": "0364",
+          "sheet": "第13選舉區",
+          "rows": [
+            171
+          ],
+          "rawPrintedLabels": "上四村",
+          "scopeEvidence": "scope02.json"
+        },
+        {
+          "station": "0365",
+          "sheet": "第13選舉區",
+          "rows": [
+            172
+          ],
+          "rawPrintedLabels": "上四村",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:13",
+      "ballot": "mountain",
+      "townOfficial": "五結鄉",
+      "originalMembers": [
+        "中興村"
+      ],
+      "sourceText": "中興村",
+      "statisticsCandidate": {
+        "registered_voters": 15,
+        "ballots_cast": 9,
+        "valid_votes": 9,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:13:001": 4,
+        "council:10002:13:002": 5
+      },
+      "stationEvidence": [
+        {
+          "station": "0366",
+          "sheet": "第13選舉區",
+          "rows": [
+            173
+          ],
+          "rawPrintedLabels": "中興村",
+          "scopeEvidence": "scope02.json"
+        },
+        {
+          "station": "0367",
+          "sheet": "第13選舉區",
+          "rows": [
+            174
+          ],
+          "rawPrintedLabels": "中興村",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:13",
+      "ballot": "mountain",
+      "townOfficial": "五結鄉",
+      "originalMembers": [
+        "二結村"
+      ],
+      "sourceText": "二結村",
+      "statisticsCandidate": {
+        "registered_voters": 11,
+        "ballots_cast": 5,
+        "valid_votes": 5,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:13:001": 2,
+        "council:10002:13:002": 3
+      },
+      "stationEvidence": [
+        {
+          "station": "0359",
+          "sheet": "第13選舉區",
+          "rows": [
+            166
+          ],
+          "rawPrintedLabels": "二結村",
+          "scopeEvidence": "scope02.json"
+        },
+        {
+          "station": "0360",
+          "sheet": "第13選舉區",
+          "rows": [
+            167
+          ],
+          "rawPrintedLabels": "二結村",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:13",
+      "ballot": "mountain",
+      "townOfficial": "五結鄉",
+      "originalMembers": [
+        "利澤村"
+      ],
+      "sourceText": "利澤村",
+      "statisticsCandidate": {
+        "registered_voters": 17,
+        "ballots_cast": 11,
+        "valid_votes": 11,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:13:001": 7,
+        "council:10002:13:002": 4
+      },
+      "stationEvidence": [
+        {
+          "station": "0388",
+          "sheet": "第13選舉區",
+          "rows": [
+            195
+          ],
+          "rawPrintedLabels": "利澤村",
+          "scopeEvidence": "scope02.json"
+        },
+        {
+          "station": "0389",
+          "sheet": "第13選舉區",
+          "rows": [
+            196
+          ],
+          "rawPrintedLabels": "利澤村",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:13",
+      "ballot": "mountain",
+      "townOfficial": "五結鄉",
+      "originalMembers": [
+        "協和村"
+      ],
+      "sourceText": "協和村",
+      "statisticsCandidate": {
+        "registered_voters": 34,
+        "ballots_cast": 15,
+        "valid_votes": 13,
+        "invalid_votes": 2
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:13:001": 11,
+        "council:10002:13:002": 2
+      },
+      "stationEvidence": [
+        {
+          "station": "0377",
+          "sheet": "第13選舉區",
+          "rows": [
+            184
+          ],
+          "rawPrintedLabels": "協和村",
+          "scopeEvidence": "scope02.json"
+        },
+        {
+          "station": "0378",
+          "sheet": "第13選舉區",
+          "rows": [
+            185
+          ],
+          "rawPrintedLabels": "協和村",
+          "scopeEvidence": "scope02.json"
+        },
+        {
+          "station": "0379",
+          "sheet": "第13選舉區",
+          "rows": [
+            186
+          ],
+          "rawPrintedLabels": "協和村",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:13",
+      "ballot": "mountain",
+      "townOfficial": "五結鄉",
+      "originalMembers": [
+        "四結村"
+      ],
+      "sourceText": "四結村",
+      "statisticsCandidate": {
+        "registered_voters": 14,
+        "ballots_cast": 7,
+        "valid_votes": 7,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:13:001": 6,
+        "council:10002:13:002": 1
+      },
+      "stationEvidence": [
+        {
+          "station": "0368",
+          "sheet": "第13選舉區",
+          "rows": [
+            175
+          ],
+          "rawPrintedLabels": "四結村",
+          "scopeEvidence": "scope02.json"
+        },
+        {
+          "station": "0369",
+          "sheet": "第13選舉區",
+          "rows": [
+            176
+          ],
+          "rawPrintedLabels": "四結村",
+          "scopeEvidence": "scope02.json"
+        },
+        {
+          "station": "0370",
+          "sheet": "第13選舉區",
+          "rows": [
+            177
+          ],
+          "rawPrintedLabels": "四結村",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:13",
+      "ballot": "mountain",
+      "townOfficial": "五結鄉",
+      "originalMembers": [
+        "大吉村"
+      ],
+      "sourceText": "大吉村",
+      "statisticsCandidate": {
+        "registered_voters": 56,
+        "ballots_cast": 30,
+        "valid_votes": 30,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:13:001": 19,
+        "council:10002:13:002": 11
+      },
+      "stationEvidence": [
+        {
+          "station": "0380",
+          "sheet": "第13選舉區",
+          "rows": [
+            187
+          ],
+          "rawPrintedLabels": "大吉村",
+          "scopeEvidence": "scope02.json"
+        },
+        {
+          "station": "0381",
+          "sheet": "第13選舉區",
+          "rows": [
+            188
+          ],
+          "rawPrintedLabels": "大吉村",
+          "scopeEvidence": "scope02.json"
+        },
+        {
+          "station": "0382",
+          "sheet": "第13選舉區",
+          "rows": [
+            189
+          ],
+          "rawPrintedLabels": "大吉村",
+          "scopeEvidence": "scope02.json"
+        },
+        {
+          "station": "0383",
+          "sheet": "第13選舉區",
+          "rows": [
+            190
+          ],
+          "rawPrintedLabels": "大吉村",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:13",
+      "ballot": "mountain",
+      "townOfficial": "五結鄉",
+      "originalMembers": [
+        "孝威村"
+      ],
+      "sourceText": "孝威村",
+      "statisticsCandidate": {
+        "registered_voters": 19,
+        "ballots_cast": 3,
+        "valid_votes": 3,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:13:001": 1,
+        "council:10002:13:002": 2
+      },
+      "stationEvidence": [
+        {
+          "station": "0384",
+          "sheet": "第13選舉區",
+          "rows": [
+            191
+          ],
+          "rawPrintedLabels": "孝威村",
+          "scopeEvidence": "scope02.json"
+        },
+        {
+          "station": "0385",
+          "sheet": "第13選舉區",
+          "rows": [
+            192
+          ],
+          "rawPrintedLabels": "孝威村",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:13",
+      "ballot": "mountain",
+      "townOfficial": "五結鄉",
+      "originalMembers": [
+        "成興村"
+      ],
+      "sourceText": "成興村",
+      "statisticsCandidate": {
+        "registered_voters": 34,
+        "ballots_cast": 18,
+        "valid_votes": 18,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:13:001": 13,
+        "council:10002:13:002": 5
+      },
+      "stationEvidence": [
+        {
+          "station": "0390",
+          "sheet": "第13選舉區",
+          "rows": [
+            197
+          ],
+          "rawPrintedLabels": "成興村",
+          "scopeEvidence": "scope02.json"
+        },
+        {
+          "station": "0391",
+          "sheet": "第13選舉區",
+          "rows": [
+            198
+          ],
+          "rawPrintedLabels": "成興村",
+          "scopeEvidence": "scope02.json"
+        },
+        {
+          "station": "0392",
+          "sheet": "第13選舉區",
+          "rows": [
+            199
+          ],
+          "rawPrintedLabels": "成興村",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:13",
+      "ballot": "mountain",
+      "townOfficial": "五結鄉",
+      "originalMembers": [
+        "錦眾村"
+      ],
+      "sourceText": "錦眾村",
+      "statisticsCandidate": {
+        "registered_voters": 11,
+        "ballots_cast": 8,
+        "valid_votes": 8,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:13:001": 8,
+        "council:10002:13:002": 0
+      },
+      "stationEvidence": [
+        {
+          "station": "0386",
+          "sheet": "第13選舉區",
+          "rows": [
+            193
+          ],
+          "rawPrintedLabels": "錦眾村",
+          "scopeEvidence": "scope02.json"
+        },
+        {
+          "station": "0387",
+          "sheet": "第13選舉區",
+          "rows": [
+            194
+          ],
+          "rawPrintedLabels": "錦眾村",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:13",
+      "ballot": "mountain",
+      "townOfficial": "南澳鄉",
+      "originalMembers": [
+        "南澳村"
+      ],
+      "sourceText": "南澳村",
+      "statisticsCandidate": {
+        "registered_voters": 996,
+        "ballots_cast": 829,
+        "valid_votes": 810,
+        "invalid_votes": 19
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:13:001": 245,
+        "council:10002:13:002": 565
+      },
+      "stationEvidence": [
+        {
+          "station": "0431",
+          "sheet": "第13選舉區",
+          "rows": [
+            205
+          ],
+          "rawPrintedLabels": "南澳村",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:13",
+      "ballot": "mountain",
+      "townOfficial": "南澳鄉",
+      "originalMembers": [
+        "東岳村"
+      ],
+      "sourceText": "東岳村",
+      "statisticsCandidate": {
+        "registered_voters": 459,
+        "ballots_cast": 411,
+        "valid_votes": 406,
+        "invalid_votes": 5
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:13:001": 230,
+        "council:10002:13:002": 176
+      },
+      "stationEvidence": [
+        {
+          "station": "0430",
+          "sheet": "第13選舉區",
+          "rows": [
+            204
+          ],
+          "rawPrintedLabels": "東岳村",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:13",
+      "ballot": "mountain",
+      "townOfficial": "南澳鄉",
+      "originalMembers": [
+        "武塔村"
+      ],
+      "sourceText": "武塔村",
+      "statisticsCandidate": {
+        "registered_voters": 317,
+        "ballots_cast": 262,
+        "valid_votes": 259,
+        "invalid_votes": 3
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:13:001": 123,
+        "council:10002:13:002": 136
+      },
+      "stationEvidence": [
+        {
+          "station": "0434",
+          "sheet": "第13選舉區",
+          "rows": [
+            208
+          ],
+          "rawPrintedLabels": "武塔村",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:13",
+      "ballot": "mountain",
+      "townOfficial": "南澳鄉",
+      "originalMembers": [
+        "澳花村"
+      ],
+      "sourceText": "澳花村",
+      "statisticsCandidate": {
+        "registered_voters": 641,
+        "ballots_cast": 534,
+        "valid_votes": 504,
+        "invalid_votes": 30
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:13:001": 318,
+        "council:10002:13:002": 186
+      },
+      "stationEvidence": [
+        {
+          "station": "0436",
+          "sheet": "第13選舉區",
+          "rows": [
+            210
+          ],
+          "rawPrintedLabels": "澳花村",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:13",
+      "ballot": "mountain",
+      "townOfficial": "南澳鄉",
+      "originalMembers": [
+        "碧候村"
+      ],
+      "sourceText": "碧候村",
+      "statisticsCandidate": {
+        "registered_voters": 873,
+        "ballots_cast": 725,
+        "valid_votes": 696,
+        "invalid_votes": 29
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:13:001": 462,
+        "council:10002:13:002": 234
+      },
+      "stationEvidence": [
+        {
+          "station": "0432",
+          "sheet": "第13選舉區",
+          "rows": [
+            206
+          ],
+          "rawPrintedLabels": "碧候村",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:13",
+      "ballot": "mountain",
+      "townOfficial": "南澳鄉",
+      "originalMembers": [
+        "金岳村"
+      ],
+      "sourceText": "金岳村",
+      "statisticsCandidate": {
+        "registered_voters": 364,
+        "ballots_cast": 311,
+        "valid_votes": 301,
+        "invalid_votes": 10
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:13:001": 186,
+        "council:10002:13:002": 115
+      },
+      "stationEvidence": [
+        {
+          "station": "0433",
+          "sheet": "第13選舉區",
+          "rows": [
+            207
+          ],
+          "rawPrintedLabels": "金岳村",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:13",
+      "ballot": "mountain",
+      "townOfficial": "南澳鄉",
+      "originalMembers": [
+        "金洋村"
+      ],
+      "sourceText": "金洋村",
+      "statisticsCandidate": {
+        "registered_voters": 444,
+        "ballots_cast": 365,
+        "valid_votes": 355,
+        "invalid_votes": 10
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:13:001": 246,
+        "council:10002:13:002": 109
+      },
+      "stationEvidence": [
+        {
+          "station": "0435",
+          "sheet": "第13選舉區",
+          "rows": [
+            209
+          ],
+          "rawPrintedLabels": "金洋村",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:13",
+      "ballot": "mountain",
+      "townOfficial": "羅東鎮",
+      "originalMembers": [
+        "中山里"
+      ],
+      "sourceText": "中山里",
+      "statisticsCandidate": {
+        "registered_voters": 4,
+        "ballots_cast": 3,
+        "valid_votes": 3,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:13:001": 2,
+        "council:10002:13:002": 1
+      },
+      "stationEvidence": [
+        {
+          "station": "0103",
+          "sheet": "第13選舉區",
+          "rows": [
+            27
+          ],
+          "rawPrintedLabels": "中山里",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:13",
+      "ballot": "mountain",
+      "townOfficial": "羅東鎮",
+      "originalMembers": [
+        "仁和里"
+      ],
+      "sourceText": "仁和里",
+      "statisticsCandidate": {
+        "registered_voters": 10,
+        "ballots_cast": 7,
+        "valid_votes": 7,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:13:001": 6,
+        "council:10002:13:002": 1
+      },
+      "stationEvidence": [
+        {
+          "station": "0102",
+          "sheet": "第13選舉區",
+          "rows": [
+            26
+          ],
+          "rawPrintedLabels": "仁和里",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:13",
+      "ballot": "mountain",
+      "townOfficial": "羅東鎮",
+      "originalMembers": [
+        "仁德里"
+      ],
+      "sourceText": "仁德里",
+      "statisticsCandidate": {
+        "registered_voters": 7,
+        "ballots_cast": 1,
+        "valid_votes": 1,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:13:001": 1,
+        "council:10002:13:002": 0
+      },
+      "stationEvidence": [
+        {
+          "station": "0101",
+          "sheet": "第13選舉區",
+          "rows": [
+            25
+          ],
+          "rawPrintedLabels": "仁德里",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:13",
+      "ballot": "mountain",
+      "townOfficial": "羅東鎮",
+      "originalMembers": [
+        "仁愛里"
+      ],
+      "sourceText": "仁愛里",
+      "statisticsCandidate": {
+        "registered_voters": 35,
+        "ballots_cast": 23,
+        "valid_votes": 21,
+        "invalid_votes": 2
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:13:001": 12,
+        "council:10002:13:002": 9
+      },
+      "stationEvidence": [
+        {
+          "station": "0134",
+          "sheet": "第13選舉區",
+          "rows": [
+            58
+          ],
+          "rawPrintedLabels": "仁愛里",
+          "scopeEvidence": "scope02.json"
+        },
+        {
+          "station": "0135",
+          "sheet": "第13選舉區",
+          "rows": [
+            59
+          ],
+          "rawPrintedLabels": "仁愛里",
+          "scopeEvidence": "scope02.json"
+        },
+        {
+          "station": "0136",
+          "sheet": "第13選舉區",
+          "rows": [
+            60
+          ],
+          "rawPrintedLabels": "仁愛里",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:13",
+      "ballot": "mountain",
+      "townOfficial": "羅東鎮",
+      "originalMembers": [
+        "信義里"
+      ],
+      "sourceText": "信義里",
+      "statisticsCandidate": {
+        "registered_voters": 39,
+        "ballots_cast": 13,
+        "valid_votes": 13,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:13:001": 8,
+        "council:10002:13:002": 5
+      },
+      "stationEvidence": [
+        {
+          "station": "0125",
+          "sheet": "第13選舉區",
+          "rows": [
+            49
+          ],
+          "rawPrintedLabels": "信義里",
+          "scopeEvidence": "scope02.json"
+        },
+        {
+          "station": "0126",
+          "sheet": "第13選舉區",
+          "rows": [
+            50
+          ],
+          "rawPrintedLabels": "信義里",
+          "scopeEvidence": "scope02.json"
+        },
+        {
+          "station": "0127",
+          "sheet": "第13選舉區",
+          "rows": [
+            51
+          ],
+          "rawPrintedLabels": "信義里",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:13",
+      "ballot": "mountain",
+      "townOfficial": "羅東鎮",
+      "originalMembers": [
+        "公正里"
+      ],
+      "sourceText": "公正里",
+      "statisticsCandidate": {
+        "registered_voters": 28,
+        "ballots_cast": 7,
+        "valid_votes": 7,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:13:001": 6,
+        "council:10002:13:002": 1
+      },
+      "stationEvidence": [
+        {
+          "station": "0122",
+          "sheet": "第13選舉區",
+          "rows": [
+            46
+          ],
+          "rawPrintedLabels": "公正里",
+          "scopeEvidence": "scope02.json"
+        },
+        {
+          "station": "0123",
+          "sheet": "第13選舉區",
+          "rows": [
+            47
+          ],
+          "rawPrintedLabels": "公正里",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:13",
+      "ballot": "mountain",
+      "townOfficial": "羅東鎮",
+      "originalMembers": [
+        "南昌里"
+      ],
+      "sourceText": "南昌里",
+      "statisticsCandidate": {
+        "registered_voters": 69,
+        "ballots_cast": 33,
+        "valid_votes": 33,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:13:001": 21,
+        "council:10002:13:002": 12
+      },
+      "stationEvidence": [
+        {
+          "station": "0097",
+          "sheet": "第13選舉區",
+          "rows": [
+            21
+          ],
+          "rawPrintedLabels": "南昌里",
+          "scopeEvidence": "scope02.json"
+        },
+        {
+          "station": "0098",
+          "sheet": "第13選舉區",
+          "rows": [
+            22
+          ],
+          "rawPrintedLabels": "南昌里",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:13",
+      "ballot": "mountain",
+      "townOfficial": "羅東鎮",
+      "originalMembers": [
+        "南豪里"
+      ],
+      "sourceText": "南豪里",
+      "statisticsCandidate": {
+        "registered_voters": 5,
+        "ballots_cast": 3,
+        "valid_votes": 3,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:13:001": 0,
+        "council:10002:13:002": 3
+      },
+      "stationEvidence": [
+        {
+          "station": "0099",
+          "sheet": "第13選舉區",
+          "rows": [
+            23
+          ],
+          "rawPrintedLabels": "南豪里",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:13",
+      "ballot": "mountain",
+      "townOfficial": "羅東鎮",
+      "originalMembers": [
+        "大新里"
+      ],
+      "sourceText": "大新里",
+      "statisticsCandidate": {
+        "registered_voters": 30,
+        "ballots_cast": 18,
+        "valid_votes": 18,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:13:001": 13,
+        "council:10002:13:002": 5
+      },
+      "stationEvidence": [
+        {
+          "station": "0085",
+          "sheet": "第13選舉區",
+          "rows": [
+            9
+          ],
+          "rawPrintedLabels": "大新里",
+          "scopeEvidence": "scope02.json"
+        },
+        {
+          "station": "0086",
+          "sheet": "第13選舉區",
+          "rows": [
+            10
+          ],
+          "rawPrintedLabels": "大新里",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:13",
+      "ballot": "mountain",
+      "townOfficial": "羅東鎮",
+      "originalMembers": [
+        "成功里"
+      ],
+      "sourceText": "成功里",
+      "statisticsCandidate": {
+        "registered_voters": 12,
+        "ballots_cast": 8,
+        "valid_votes": 8,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:13:001": 3,
+        "council:10002:13:002": 5
+      },
+      "stationEvidence": [
+        {
+          "station": "0100",
+          "sheet": "第13選舉區",
+          "rows": [
+            24
+          ],
+          "rawPrintedLabels": "成功里",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:13",
+      "ballot": "mountain",
+      "townOfficial": "羅東鎮",
+      "originalMembers": [
+        "新群里"
+      ],
+      "sourceText": "新群里",
+      "statisticsCandidate": {
+        "registered_voters": 33,
+        "ballots_cast": 17,
+        "valid_votes": 16,
+        "invalid_votes": 1
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:13:001": 14,
+        "council:10002:13:002": 2
+      },
+      "stationEvidence": [
+        {
+          "station": "0091",
+          "sheet": "第13選舉區",
+          "rows": [
+            15
+          ],
+          "rawPrintedLabels": "新群里",
+          "scopeEvidence": "scope02.json"
+        },
+        {
+          "station": "0092",
+          "sheet": "第13選舉區",
+          "rows": [
+            16
+          ],
+          "rawPrintedLabels": "新群里",
+          "scopeEvidence": "scope02.json"
+        },
+        {
+          "station": "0093",
+          "sheet": "第13選舉區",
+          "rows": [
+            17
+          ],
+          "rawPrintedLabels": "新群里",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:13",
+      "ballot": "mountain",
+      "townOfficial": "羅東鎮",
+      "originalMembers": [
+        "東安里"
+      ],
+      "sourceText": "東安里",
+      "statisticsCandidate": {
+        "registered_voters": 53,
+        "ballots_cast": 24,
+        "valid_votes": 24,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:13:001": 13,
+        "council:10002:13:002": 11
+      },
+      "stationEvidence": [
+        {
+          "station": "0087",
+          "sheet": "第13選舉區",
+          "rows": [
+            11
+          ],
+          "rawPrintedLabels": "東安里",
+          "scopeEvidence": "scope02.json"
+        },
+        {
+          "station": "0088",
+          "sheet": "第13選舉區",
+          "rows": [
+            12
+          ],
+          "rawPrintedLabels": "東安里",
+          "scopeEvidence": "scope02.json"
+        },
+        {
+          "station": "0089",
+          "sheet": "第13選舉區",
+          "rows": [
+            13
+          ],
+          "rawPrintedLabels": "東安里",
+          "scopeEvidence": "scope02.json"
+        },
+        {
+          "station": "0090",
+          "sheet": "第13選舉區",
+          "rows": [
+            14
+          ],
+          "rawPrintedLabels": "東安里",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:13",
+      "ballot": "mountain",
+      "townOfficial": "羅東鎮",
+      "originalMembers": [
+        "漢民里"
+      ],
+      "sourceText": "漢民里",
+      "statisticsCandidate": {
+        "registered_voters": 42,
+        "ballots_cast": 30,
+        "valid_votes": 30,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:13:001": 20,
+        "council:10002:13:002": 10
+      },
+      "stationEvidence": [
+        {
+          "station": "0104",
+          "sheet": "第13選舉區",
+          "rows": [
+            28
+          ],
+          "rawPrintedLabels": "漢民里",
+          "scopeEvidence": "scope02.json"
+        },
+        {
+          "station": "0105",
+          "sheet": "第13選舉區",
+          "rows": [
+            29
+          ],
+          "rawPrintedLabels": "漢民里",
+          "scopeEvidence": "scope02.json"
+        },
+        {
+          "station": "0106",
+          "sheet": "第13選舉區",
+          "rows": [
+            30
+          ],
+          "rawPrintedLabels": "漢民里",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:13",
+      "ballot": "mountain",
+      "townOfficial": "羅東鎮",
+      "originalMembers": [
+        "維揚里"
+      ],
+      "sourceText": "維揚里",
+      "statisticsCandidate": {
+        "registered_voters": 43,
+        "ballots_cast": 24,
+        "valid_votes": 24,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:13:001": 16,
+        "council:10002:13:002": 8
+      },
+      "stationEvidence": [
+        {
+          "station": "0107",
+          "sheet": "第13選舉區",
+          "rows": [
+            31
+          ],
+          "rawPrintedLabels": "維揚里",
+          "scopeEvidence": "scope02.json"
+        },
+        {
+          "station": "0108",
+          "sheet": "第13選舉區",
+          "rows": [
+            32
+          ],
+          "rawPrintedLabels": "維揚里",
+          "scopeEvidence": "scope02.json"
+        },
+        {
+          "station": "0109",
+          "sheet": "第13選舉區",
+          "rows": [
+            33
+          ],
+          "rawPrintedLabels": "維揚里",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:13",
+      "ballot": "mountain",
+      "townOfficial": "羅東鎮",
+      "originalMembers": [
+        "羅莊里"
+      ],
+      "sourceText": "羅莊里",
+      "statisticsCandidate": {
+        "registered_voters": 64,
+        "ballots_cast": 42,
+        "valid_votes": 41,
+        "invalid_votes": 1
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:13:001": 26,
+        "council:10002:13:002": 15
+      },
+      "stationEvidence": [
+        {
+          "station": "0094",
+          "sheet": "第13選舉區",
+          "rows": [
+            18
+          ],
+          "rawPrintedLabels": "羅莊里",
+          "scopeEvidence": "scope02.json"
+        },
+        {
+          "station": "0095",
+          "sheet": "第13選舉區",
+          "rows": [
+            19
+          ],
+          "rawPrintedLabels": "羅莊里",
+          "scopeEvidence": "scope02.json"
+        },
+        {
+          "station": "0096",
+          "sheet": "第13選舉區",
+          "rows": [
+            20
+          ],
+          "rawPrintedLabels": "羅莊里",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:13",
+      "ballot": "mountain",
+      "townOfficial": "羅東鎮",
+      "originalMembers": [
+        "西安里"
+      ],
+      "sourceText": "西安里",
+      "statisticsCandidate": {
+        "registered_voters": 48,
+        "ballots_cast": 20,
+        "valid_votes": 20,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:13:001": 10,
+        "council:10002:13:002": 10
+      },
+      "stationEvidence": [
+        {
+          "station": "0110",
+          "sheet": "第13選舉區",
+          "rows": [
+            34
+          ],
+          "rawPrintedLabels": "西安里",
+          "scopeEvidence": "scope02.json"
+        },
+        {
+          "station": "0111",
+          "sheet": "第13選舉區",
+          "rows": [
+            35
+          ],
+          "rawPrintedLabels": "西安里",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:13",
+      "ballot": "mountain",
+      "townOfficial": "羅東鎮",
+      "originalMembers": [
+        "開明里"
+      ],
+      "sourceText": "開明里",
+      "statisticsCandidate": {
+        "registered_voters": 7,
+        "ballots_cast": 4,
+        "valid_votes": 4,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:13:001": 1,
+        "council:10002:13:002": 3
+      },
+      "stationEvidence": [
+        {
+          "station": "0083",
+          "sheet": "第13選舉區",
+          "rows": [
+            7
+          ],
+          "rawPrintedLabels": "開明里",
+          "scopeEvidence": "scope02.json"
+        },
+        {
+          "station": "0084",
+          "sheet": "第13選舉區",
+          "rows": [
+            8
+          ],
+          "rawPrintedLabels": "開明里",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:13",
+      "ballot": "mountain",
+      "townOfficial": "羅東鎮",
+      "originalMembers": [
+        "集祥里"
+      ],
+      "sourceText": "集祥里",
+      "statisticsCandidate": {
+        "registered_voters": 15,
+        "ballots_cast": 6,
+        "valid_votes": 6,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:13:001": 5,
+        "council:10002:13:002": 1
+      },
+      "stationEvidence": [
+        {
+          "station": "0124",
+          "sheet": "第13選舉區",
+          "rows": [
+            48
+          ],
+          "rawPrintedLabels": "集祥里",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:13",
+      "ballot": "mountain",
+      "townOfficial": "蘇澳鎮",
+      "originalMembers": [
+        "南安里",
+        "南正里"
+      ],
+      "sourceText": "南安里、南正里",
+      "statisticsCandidate": {
+        "registered_voters": 4,
+        "ballots_cast": 1,
+        "valid_votes": 1,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:13:001": 1,
+        "council:10002:13:002": 0
+      },
+      "stationEvidence": [
+        {
+          "station": "0172",
+          "sheet": "第13選舉區",
+          "rows": [
+            99,
+            100
+          ],
+          "rawPrintedLabels": "南安里、南正里",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:13",
+      "ballot": "mountain",
+      "townOfficial": "蘇澳鎮",
+      "originalMembers": [
+        "南寧里",
+        "南建里"
+      ],
+      "sourceText": "南寧里、南建里",
+      "statisticsCandidate": {
+        "registered_voters": 8,
+        "ballots_cast": 3,
+        "valid_votes": 3,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:13:001": 2,
+        "council:10002:13:002": 1
+      },
+      "stationEvidence": [
+        {
+          "station": "0177",
+          "sheet": "第13選舉區",
+          "rows": [
+            105,
+            106
+          ],
+          "rawPrintedLabels": "南寧里、南建里",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:13",
+      "ballot": "mountain",
+      "townOfficial": "蘇澳鎮",
+      "originalMembers": [
+        "存仁里",
+        "港邊里"
+      ],
+      "sourceText": "存仁里、港邊里",
+      "statisticsCandidate": {
+        "registered_voters": 6,
+        "ballots_cast": 3,
+        "valid_votes": 2,
+        "invalid_votes": 1
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:13:001": 2,
+        "council:10002:13:002": 0
+      },
+      "stationEvidence": [
+        {
+          "station": "0148",
+          "sheet": "第13選舉區",
+          "rows": [
+            73,
+            74
+          ],
+          "rawPrintedLabels": "存仁里、港邊里",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:13",
+      "ballot": "mountain",
+      "townOfficial": "蘇澳鎮",
+      "originalMembers": [
+        "新城里"
+      ],
+      "sourceText": "新城里",
+      "statisticsCandidate": {
+        "registered_voters": 17,
+        "ballots_cast": 7,
+        "valid_votes": 7,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:13:001": 3,
+        "council:10002:13:002": 4
+      },
+      "stationEvidence": [
+        {
+          "station": "0153",
+          "sheet": "第13選舉區",
+          "rows": [
+            79
+          ],
+          "rawPrintedLabels": "新城里",
+          "scopeEvidence": "scope02.json"
+        },
+        {
+          "station": "0154",
+          "sheet": "第13選舉區",
+          "rows": [
+            80
+          ],
+          "rawPrintedLabels": "新城里",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:13",
+      "ballot": "mountain",
+      "townOfficial": "蘇澳鎮",
+      "originalMembers": [
+        "朝陽里"
+      ],
+      "sourceText": "朝陽里",
+      "statisticsCandidate": {
+        "registered_voters": 10,
+        "ballots_cast": 5,
+        "valid_votes": 5,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:13:001": 5,
+        "council:10002:13:002": 0
+      },
+      "stationEvidence": [
+        {
+          "station": "0182",
+          "sheet": "第13選舉區",
+          "rows": [
+            112
+          ],
+          "rawPrintedLabels": "朝陽里",
+          "scopeEvidence": "scope02.json"
+        },
+        {
+          "station": "0183",
+          "sheet": "第13選舉區",
+          "rows": [
+            113
+          ],
+          "rawPrintedLabels": "朝陽里",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:13",
+      "ballot": "mountain",
+      "townOfficial": "蘇澳鎮",
+      "originalMembers": [
+        "東澳里",
+        "南強里"
+      ],
+      "sourceText": "東澳里、南強里",
+      "statisticsCandidate": {
+        "registered_voters": 26,
+        "ballots_cast": 13,
+        "valid_votes": 10,
+        "invalid_votes": 3
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:13:001": 5,
+        "council:10002:13:002": 5
+      },
+      "stationEvidence": [
+        {
+          "station": "0181",
+          "sheet": "第13選舉區",
+          "rows": [
+            110,
+            111
+          ],
+          "rawPrintedLabels": "東澳里、南強里",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:13",
+      "ballot": "mountain",
+      "townOfficial": "蘇澳鎮",
+      "originalMembers": [
+        "永光里",
+        "永春里"
+      ],
+      "sourceText": "永光里、永春里",
+      "statisticsCandidate": {
+        "registered_voters": 11,
+        "ballots_cast": 5,
+        "valid_votes": 5,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:13:001": 1,
+        "council:10002:13:002": 4
+      },
+      "stationEvidence": [
+        {
+          "station": "0169",
+          "sheet": "第13選舉區",
+          "rows": [
+            95,
+            96
+          ],
+          "rawPrintedLabels": "永光里、永春里",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:13",
+      "ballot": "mountain",
+      "townOfficial": "蘇澳鎮",
+      "originalMembers": [
+        "永榮里"
+      ],
+      "sourceText": "永榮里",
+      "statisticsCandidate": {
+        "registered_voters": 24,
+        "ballots_cast": 14,
+        "valid_votes": 14,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:13:001": 11,
+        "council:10002:13:002": 3
+      },
+      "stationEvidence": [
+        {
+          "station": "0142",
+          "sheet": "第13選舉區",
+          "rows": [
+            67
+          ],
+          "rawPrintedLabels": "永榮里",
+          "scopeEvidence": "scope02.json"
+        },
+        {
+          "station": "0143",
+          "sheet": "第13選舉區",
+          "rows": [
+            68
+          ],
+          "rawPrintedLabels": "永榮里",
+          "scopeEvidence": "scope02.json"
+        },
+        {
+          "station": "0144",
+          "sheet": "第13選舉區",
+          "rows": [
+            69
+          ],
+          "rawPrintedLabels": "永榮里",
+          "scopeEvidence": "scope02.json"
+        },
+        {
+          "station": "0145",
+          "sheet": "第13選舉區",
+          "rows": [
+            70
+          ],
+          "rawPrintedLabels": "永榮里",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:13",
+      "ballot": "mountain",
+      "townOfficial": "蘇澳鎮",
+      "originalMembers": [
+        "永樂里"
+      ],
+      "sourceText": "永樂里",
+      "statisticsCandidate": {
+        "registered_voters": 2,
+        "ballots_cast": 2,
+        "valid_votes": 2,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:13:001": 2,
+        "council:10002:13:002": 0
+      },
+      "stationEvidence": [
+        {
+          "station": "0170",
+          "sheet": "第13選舉區",
+          "rows": [
+            97
+          ],
+          "rawPrintedLabels": "永樂里",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:13",
+      "ballot": "mountain",
+      "townOfficial": "蘇澳鎮",
+      "originalMembers": [
+        "聖湖里"
+      ],
+      "sourceText": "聖湖里",
+      "statisticsCandidate": {
+        "registered_voters": 33,
+        "ballots_cast": 19,
+        "valid_votes": 18,
+        "invalid_votes": 1
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:13:001": 13,
+        "council:10002:13:002": 5
+      },
+      "stationEvidence": [
+        {
+          "station": "0158",
+          "sheet": "第13選舉區",
+          "rows": [
+            84
+          ],
+          "rawPrintedLabels": "聖湖里",
+          "scopeEvidence": "scope02.json"
+        },
+        {
+          "station": "0159",
+          "sheet": "第13選舉區",
+          "rows": [
+            85
+          ],
+          "rawPrintedLabels": "聖湖里",
+          "scopeEvidence": "scope02.json"
+        },
+        {
+          "station": "0160",
+          "sheet": "第13選舉區",
+          "rows": [
+            86
+          ],
+          "rawPrintedLabels": "聖湖里",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:13",
+      "ballot": "mountain",
+      "townOfficial": "蘇澳鎮",
+      "originalMembers": [
+        "蘇北里"
+      ],
+      "sourceText": "蘇北里",
+      "statisticsCandidate": {
+        "registered_voters": 7,
+        "ballots_cast": 5,
+        "valid_votes": 5,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:13:001": 4,
+        "council:10002:13:002": 1
+      },
+      "stationEvidence": [
+        {
+          "station": "0164",
+          "sheet": "第13選舉區",
+          "rows": [
+            90
+          ],
+          "rawPrintedLabels": "蘇北里",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:13",
+      "ballot": "mountain",
+      "townOfficial": "蘇澳鎮",
+      "originalMembers": [
+        "蘇南里"
+      ],
+      "sourceText": "蘇南里",
+      "statisticsCandidate": {
+        "registered_voters": 3,
+        "ballots_cast": 1,
+        "valid_votes": 1,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:13:001": 1,
+        "council:10002:13:002": 0
+      },
+      "stationEvidence": [
+        {
+          "station": "0165",
+          "sheet": "第13選舉區",
+          "rows": [
+            91
+          ],
+          "rawPrintedLabels": "蘇南里",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:13",
+      "ballot": "mountain",
+      "townOfficial": "蘇澳鎮",
+      "originalMembers": [
+        "蘇東里"
+      ],
+      "sourceText": "蘇東里",
+      "statisticsCandidate": {
+        "registered_voters": 2,
+        "ballots_cast": 1,
+        "valid_votes": 1,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:13:001": 1,
+        "council:10002:13:002": 0
+      },
+      "stationEvidence": [
+        {
+          "station": "0166",
+          "sheet": "第13選舉區",
+          "rows": [
+            92
+          ],
+          "rawPrintedLabels": "蘇東里",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:13",
+      "ballot": "mountain",
+      "townOfficial": "蘇澳鎮",
+      "originalMembers": [
+        "蘇西里"
+      ],
+      "sourceText": "蘇西里",
+      "statisticsCandidate": {
+        "registered_voters": 18,
+        "ballots_cast": 9,
+        "valid_votes": 9,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:13:001": 4,
+        "council:10002:13:002": 5
+      },
+      "stationEvidence": [
+        {
+          "station": "0161",
+          "sheet": "第13選舉區",
+          "rows": [
+            87
+          ],
+          "rawPrintedLabels": "蘇西里",
+          "scopeEvidence": "scope02.json"
+        },
+        {
+          "station": "0162",
+          "sheet": "第13選舉區",
+          "rows": [
+            88
+          ],
+          "rawPrintedLabels": "蘇西里",
+          "scopeEvidence": "scope02.json"
+        },
+        {
+          "station": "0163",
+          "sheet": "第13選舉區",
+          "rows": [
+            89
+          ],
+          "rawPrintedLabels": "蘇西里",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:13",
+      "ballot": "mountain",
+      "townOfficial": "蘇澳鎮",
+      "originalMembers": [
+        "隘丁里"
+      ],
+      "sourceText": "隘丁里",
+      "statisticsCandidate": {
+        "registered_voters": 29,
+        "ballots_cast": 15,
+        "valid_votes": 14,
+        "invalid_votes": 1
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:13:001": 6,
+        "council:10002:13:002": 8
+      },
+      "stationEvidence": [
+        {
+          "station": "0150",
+          "sheet": "第13選舉區",
+          "rows": [
+            76
+          ],
+          "rawPrintedLabels": "隘丁里",
+          "scopeEvidence": "scope02.json"
+        },
+        {
+          "station": "0151",
+          "sheet": "第13選舉區",
+          "rows": [
+            77
+          ],
+          "rawPrintedLabels": "隘丁里",
+          "scopeEvidence": "scope02.json"
+        },
+        {
+          "station": "0152",
+          "sheet": "第13選舉區",
+          "rows": [
+            78
+          ],
+          "rawPrintedLabels": "隘丁里",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:13",
+      "ballot": "mountain",
+      "townOfficial": "蘇澳鎮",
+      "originalMembers": [
+        "頂寮里"
+      ],
+      "sourceText": "頂寮里",
+      "statisticsCandidate": {
+        "registered_voters": 19,
+        "ballots_cast": 10,
+        "valid_votes": 10,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:13:001": 5,
+        "council:10002:13:002": 5
+      },
+      "stationEvidence": [
+        {
+          "station": "0141",
+          "sheet": "第13選舉區",
+          "rows": [
+            66
+          ],
+          "rawPrintedLabels": "頂寮里",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    },
+    {
+      "contestId": "council:10002:13",
+      "ballot": "mountain",
+      "townOfficial": "蘇澳鎮",
+      "originalMembers": [
+        "龍德里"
+      ],
+      "sourceText": "龍德里",
+      "statisticsCandidate": {
+        "registered_voters": 49,
+        "ballots_cast": 25,
+        "valid_votes": 23,
+        "invalid_votes": 2
+      },
+      "candidateVotesControlOnly": {
+        "council:10002:13:001": 8,
+        "council:10002:13:002": 15
+      },
+      "stationEvidence": [
+        {
+          "station": "0137",
+          "sheet": "第13選舉區",
+          "rows": [
+            62
+          ],
+          "rawPrintedLabels": "龍德里",
+          "scopeEvidence": "scope02.json"
+        },
+        {
+          "station": "0138",
+          "sheet": "第13選舉區",
+          "rows": [
+            63
+          ],
+          "rawPrintedLabels": "龍德里",
+          "scopeEvidence": "scope02.json"
+        },
+        {
+          "station": "0139",
+          "sheet": "第13選舉區",
+          "rows": [
+            64
+          ],
+          "rawPrintedLabels": "龍德里",
+          "scopeEvidence": "scope02.json"
+        },
+        {
+          "station": "0140",
+          "sheet": "第13選舉區",
+          "rows": [
+            65
+          ],
+          "rawPrintedLabels": "龍德里",
+          "scopeEvidence": "scope02.json"
+        }
+      ],
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "allocateToMembers": false,
+      "existingProductionValue": null
+    }
+  ],
+  "held": [
+    {
+      "reason": "only_subset_of_original_printed_group",
+      "contestId": "council:10002:11",
+      "town": "三星鄉",
+      "members": [
+        "大洲村"
+      ],
+      "evidenceMappedStations": [
+        "0416"
+      ],
+      "statistics": {
+        "registered_voters": 5,
+        "ballots_cast": 3,
+        "valid_votes": 3,
+        "invalid_votes": 0
+      }
+    },
+    {
+      "reason": "only_subset_of_original_printed_group",
+      "contestId": "council:10002:11",
+      "town": "三星鄉",
+      "members": [
+        "大義村"
+      ],
+      "evidenceMappedStations": [
+        "0414"
+      ],
+      "statistics": {
+        "registered_voters": 4,
+        "ballots_cast": 3,
+        "valid_votes": 3,
+        "invalid_votes": 0
+      }
+    },
+    {
+      "reason": "only_subset_of_original_printed_group",
+      "contestId": "council:10002:11",
+      "town": "三星鄉",
+      "members": [
+        "尾塹村"
+      ],
+      "evidenceMappedStations": [
+        "0418"
+      ],
+      "statistics": {
+        "registered_voters": 5,
+        "ballots_cast": 4,
+        "valid_votes": 4,
+        "invalid_votes": 0
+      }
+    },
+    {
+      "reason": "only_subset_of_original_printed_group",
+      "contestId": "council:10002:11",
+      "town": "五結鄉",
+      "members": [
+        "上四村"
+      ],
+      "evidenceMappedStations": [
+        "0364"
+      ],
+      "statistics": {
+        "registered_voters": 6,
+        "ballots_cast": 5,
+        "valid_votes": 5,
+        "invalid_votes": 0
+      }
+    },
+    {
+      "reason": "only_subset_of_original_printed_group",
+      "contestId": "council:10002:11",
+      "town": "五結鄉",
+      "members": [
+        "二結村"
+      ],
+      "evidenceMappedStations": [
+        "0359"
+      ],
+      "statistics": {
+        "registered_voters": 3,
+        "ballots_cast": 1,
+        "valid_votes": 1,
+        "invalid_votes": 0
+      }
+    },
+    {
+      "reason": "only_subset_of_original_printed_group",
+      "contestId": "council:10002:11",
+      "town": "五結鄉",
+      "members": [
+        "五結村"
+      ],
+      "evidenceMappedStations": [
+        "0373",
+        "0376"
+      ],
+      "statistics": {
+        "registered_voters": 19,
+        "ballots_cast": 8,
+        "valid_votes": 8,
+        "invalid_votes": 0
+      }
+    },
+    {
+      "reason": "only_subset_of_original_printed_group",
+      "contestId": "council:10002:11",
+      "town": "五結鄉",
+      "members": [
+        "四結村"
+      ],
+      "evidenceMappedStations": [
+        "0369",
+        "0370"
+      ],
+      "statistics": {
+        "registered_voters": 16,
+        "ballots_cast": 7,
+        "valid_votes": 6,
+        "invalid_votes": 1
+      }
+    },
+    {
+      "reason": "only_subset_of_original_printed_group",
+      "contestId": "council:10002:11",
+      "town": "五結鄉",
+      "members": [
+        "孝威村"
+      ],
+      "evidenceMappedStations": [
+        "0384"
+      ],
+      "statistics": {
+        "registered_voters": 7,
+        "ballots_cast": 4,
+        "valid_votes": 3,
+        "invalid_votes": 1
+      }
+    },
+    {
+      "reason": "only_subset_of_original_printed_group",
+      "contestId": "council:10002:11",
+      "town": "五結鄉",
+      "members": [
+        "季新村"
+      ],
+      "evidenceMappedStations": [
+        "0393",
+        "0394"
+      ],
+      "statistics": {
+        "registered_voters": 26,
+        "ballots_cast": 11,
+        "valid_votes": 11,
+        "invalid_votes": 0
+      }
+    },
+    {
+      "reason": "only_subset_of_original_printed_group",
+      "contestId": "council:10002:11",
+      "town": "五結鄉",
+      "members": [
+        "鎮安村"
+      ],
+      "evidenceMappedStations": [
+        "0362",
+        "0363"
+      ],
+      "statistics": {
+        "registered_voters": 14,
+        "ballots_cast": 6,
+        "valid_votes": 6,
+        "invalid_votes": 0
+      }
+    },
+    {
+      "reason": "only_subset_of_original_printed_group",
+      "contestId": "council:10002:11",
+      "town": "員山鄉",
+      "members": [
+        "七賢村"
+      ],
+      "evidenceMappedStations": [
+        "0286"
+      ],
+      "statistics": {
+        "registered_voters": 5,
+        "ballots_cast": 2,
+        "valid_votes": 2,
+        "invalid_votes": 0
+      }
+    },
+    {
+      "reason": "only_subset_of_original_printed_group",
+      "contestId": "council:10002:11",
+      "town": "員山鄉",
+      "members": [
+        "同樂村"
+      ],
+      "evidenceMappedStations": [
+        "0302"
+      ],
+      "statistics": {
+        "registered_voters": 6,
+        "ballots_cast": 4,
+        "valid_votes": 4,
+        "invalid_votes": 0
+      }
+    },
+    {
+      "reason": "only_subset_of_original_printed_group",
+      "contestId": "council:10002:11",
+      "town": "員山鄉",
+      "members": [
+        "員山村"
+      ],
+      "evidenceMappedStations": [
+        "0280",
+        "0281"
+      ],
+      "statistics": {
+        "registered_voters": 19,
+        "ballots_cast": 9,
+        "valid_votes": 9,
+        "invalid_votes": 0
+      }
+    },
+    {
+      "reason": "only_subset_of_original_printed_group",
+      "contestId": "council:10002:11",
+      "town": "員山鄉",
+      "members": [
+        "尚德村"
+      ],
+      "evidenceMappedStations": [
+        "0283"
+      ],
+      "statistics": {
+        "registered_voters": 10,
+        "ballots_cast": 2,
+        "valid_votes": 2,
+        "invalid_votes": 0
+      }
+    },
+    {
+      "reason": "only_subset_of_original_printed_group",
+      "contestId": "council:10002:11",
+      "town": "員山鄉",
+      "members": [
+        "惠好村"
+      ],
+      "evidenceMappedStations": [
+        "0284"
+      ],
+      "statistics": {
+        "registered_voters": 6,
+        "ballots_cast": 2,
+        "valid_votes": 2,
+        "invalid_votes": 0
+      }
+    },
+    {
+      "reason": "only_subset_of_original_printed_group",
+      "contestId": "council:10002:11",
+      "town": "員山鄉",
+      "members": [
+        "枕山村"
+      ],
+      "evidenceMappedStations": [
+        "0300",
+        "0301"
+      ],
+      "statistics": {
+        "registered_voters": 7,
+        "ballots_cast": 3,
+        "valid_votes": 3,
+        "invalid_votes": 0
+      }
+    },
+    {
+      "reason": "only_subset_of_original_printed_group",
+      "contestId": "council:10002:11",
+      "town": "員山鄉",
+      "members": [
+        "永和村"
+      ],
+      "evidenceMappedStations": [
+        "0296"
+      ],
+      "statistics": {
+        "registered_voters": 4,
+        "ballots_cast": 4,
+        "valid_votes": 4,
+        "invalid_votes": 0
+      }
+    },
+    {
+      "reason": "only_subset_of_original_printed_group",
+      "contestId": "council:10002:11",
+      "town": "員山鄉",
+      "members": [
+        "深溝村"
+      ],
+      "evidenceMappedStations": [
+        "0288"
+      ],
+      "statistics": {
+        "registered_voters": 7,
+        "ballots_cast": 4,
+        "valid_votes": 3,
+        "invalid_votes": 1
+      }
+    },
+    {
+      "reason": "only_subset_of_original_printed_group",
+      "contestId": "council:10002:11",
+      "town": "員山鄉",
+      "members": [
+        "湖西村"
+      ],
+      "evidenceMappedStations": [
+        "0308"
+      ],
+      "statistics": {
+        "registered_voters": 3,
+        "ballots_cast": 1,
+        "valid_votes": 1,
+        "invalid_votes": 0
+      }
+    },
+    {
+      "reason": "only_subset_of_original_printed_group",
+      "contestId": "council:10002:11",
+      "town": "員山鄉",
+      "members": [
+        "頭分村"
+      ],
+      "evidenceMappedStations": [
+        "0298"
+      ],
+      "statistics": {
+        "registered_voters": 2,
+        "ballots_cast": 0,
+        "valid_votes": 0,
+        "invalid_votes": 0
+      }
+    },
+    {
+      "reason": "only_subset_of_original_printed_group",
+      "contestId": "council:10002:11",
+      "town": "礁溪鄉",
+      "members": [
+        "三民村"
+      ],
+      "evidenceMappedStations": [
+        "0237",
+        "0238"
+      ],
+      "statistics": {
+        "registered_voters": 12,
+        "ballots_cast": 6,
+        "valid_votes": 5,
+        "invalid_votes": 1
+      }
+    },
+    {
+      "reason": "only_subset_of_original_printed_group",
+      "contestId": "council:10002:11",
+      "town": "礁溪鄉",
+      "members": [
+        "吳沙村"
+      ],
+      "evidenceMappedStations": [
+        "0244",
+        "0245"
+      ],
+      "statistics": {
+        "registered_voters": 12,
+        "ballots_cast": 8,
+        "valid_votes": 6,
+        "invalid_votes": 2
+      }
+    },
+    {
+      "reason": "only_subset_of_original_printed_group",
+      "contestId": "council:10002:11",
+      "town": "礁溪鄉",
+      "members": [
+        "德陽村"
+      ],
+      "evidenceMappedStations": [
+        "0221",
+        "0222"
+      ],
+      "statistics": {
+        "registered_voters": 17,
+        "ballots_cast": 6,
+        "valid_votes": 6,
+        "invalid_votes": 0
+      }
+    },
+    {
+      "reason": "only_subset_of_original_printed_group",
+      "contestId": "council:10002:11",
+      "town": "礁溪鄉",
+      "members": [
+        "時潮村"
+      ],
+      "evidenceMappedStations": [
+        "0232"
+      ],
+      "statistics": {
+        "registered_voters": 11,
+        "ballots_cast": 6,
+        "valid_votes": 6,
+        "invalid_votes": 0
+      }
+    },
+    {
+      "reason": "only_subset_of_original_printed_group",
+      "contestId": "council:10002:11",
+      "town": "礁溪鄉",
+      "members": [
+        "玉石村"
+      ],
+      "evidenceMappedStations": [
+        "0218"
+      ],
+      "statistics": {
+        "registered_voters": 5,
+        "ballots_cast": 4,
+        "valid_votes": 4,
+        "invalid_votes": 0
+      }
+    },
+    {
+      "reason": "only_subset_of_original_printed_group",
+      "contestId": "council:10002:11",
+      "town": "礁溪鄉",
+      "members": [
+        "白雲村"
+      ],
+      "evidenceMappedStations": [
+        "0216"
+      ],
+      "statistics": {
+        "registered_voters": 14,
+        "ballots_cast": 6,
+        "valid_votes": 6,
+        "invalid_votes": 0
+      }
+    },
+    {
+      "reason": "only_subset_of_original_printed_group",
+      "contestId": "council:10002:11",
+      "town": "礁溪鄉",
+      "members": [
+        "龍潭村"
+      ],
+      "evidenceMappedStations": [
+        "0247",
+        "0249"
+      ],
+      "statistics": {
+        "registered_voters": 16,
+        "ballots_cast": 7,
+        "valid_votes": 7,
+        "invalid_votes": 0
+      }
+    },
+    {
+      "reason": "only_subset_of_original_printed_group",
+      "contestId": "council:10002:11",
+      "town": "蘇澳鎮",
+      "members": [
+        "南建里"
+      ],
+      "evidenceMappedStations": [
+        "0178"
+      ],
+      "statistics": {
+        "registered_voters": 9,
+        "ballots_cast": 5,
+        "valid_votes": 5,
+        "invalid_votes": 0
+      }
+    },
+    {
+      "reason": "only_subset_of_original_printed_group",
+      "contestId": "council:10002:11",
+      "town": "蘇澳鎮",
+      "members": [
+        "朝陽里"
+      ],
+      "evidenceMappedStations": [
+        "0183"
+      ],
+      "statistics": {
+        "registered_voters": 4,
+        "ballots_cast": 1,
+        "valid_votes": 1,
+        "invalid_votes": 0
+      }
+    },
+    {
+      "reason": "only_subset_of_original_printed_group",
+      "contestId": "council:10002:12",
+      "town": "三星鄉",
+      "members": [
+        "尾塹村"
+      ],
+      "evidenceMappedStations": [
+        "0418"
+      ],
+      "statistics": {
+        "registered_voters": 10,
+        "ballots_cast": 5,
+        "valid_votes": 4,
+        "invalid_votes": 1
+      }
+    },
+    {
+      "reason": "only_subset_of_original_printed_group",
+      "contestId": "council:10002:12",
+      "town": "員山鄉",
+      "members": [
+        "七賢村"
+      ],
+      "evidenceMappedStations": [
+        "0287"
+      ],
+      "statistics": {
+        "registered_voters": 15,
+        "ballots_cast": 7,
+        "valid_votes": 7,
+        "invalid_votes": 0
+      }
+    },
+    {
+      "reason": "only_subset_of_original_printed_group",
+      "contestId": "council:10002:12",
+      "town": "員山鄉",
+      "members": [
+        "中華村"
+      ],
+      "evidenceMappedStations": [
+        "0294"
+      ],
+      "statistics": {
+        "registered_voters": 6,
+        "ballots_cast": 2,
+        "valid_votes": 2,
+        "invalid_votes": 0
+      }
+    },
+    {
+      "reason": "only_subset_of_original_printed_group",
+      "contestId": "council:10002:12",
+      "town": "員山鄉",
+      "members": [
+        "枕山村"
+      ],
+      "evidenceMappedStations": [
+        "0300"
+      ],
+      "statistics": {
+        "registered_voters": 7,
+        "ballots_cast": 3,
+        "valid_votes": 2,
+        "invalid_votes": 1
+      }
+    },
+    {
+      "reason": "only_subset_of_original_printed_group",
+      "contestId": "council:10002:12",
+      "town": "員山鄉",
+      "members": [
+        "深溝村"
+      ],
+      "evidenceMappedStations": [
+        "0288"
+      ],
+      "statistics": {
+        "registered_voters": 11,
+        "ballots_cast": 6,
+        "valid_votes": 6,
+        "invalid_votes": 0
+      }
+    },
+    {
+      "reason": "only_subset_of_original_printed_group",
+      "contestId": "council:10002:13",
+      "town": "五結鄉",
+      "members": [
+        "五結村"
+      ],
+      "evidenceMappedStations": [
+        "0373",
+        "0375",
+        "0376"
+      ],
+      "statistics": {
+        "registered_voters": 26,
+        "ballots_cast": 11,
+        "valid_votes": 11,
+        "invalid_votes": 0
+      }
+    },
+    {
+      "reason": "only_subset_of_original_printed_group",
+      "contestId": "council:10002:13",
+      "town": "五結鄉",
+      "members": [
+        "季新村"
+      ],
+      "evidenceMappedStations": [
+        "0394",
+        "0395"
+      ],
+      "statistics": {
+        "registered_voters": 23,
+        "ballots_cast": 14,
+        "valid_votes": 14,
+        "invalid_votes": 0
+      }
+    },
+    {
+      "reason": "only_subset_of_original_printed_group",
+      "contestId": "council:10002:13",
+      "town": "五結鄉",
+      "members": [
+        "福興村"
+      ],
+      "evidenceMappedStations": [
+        "0371"
+      ],
+      "statistics": {
+        "registered_voters": 10,
+        "ballots_cast": 7,
+        "valid_votes": 7,
+        "invalid_votes": 0
+      }
+    },
+    {
+      "reason": "only_subset_of_original_printed_group",
+      "contestId": "council:10002:13",
+      "town": "五結鄉",
+      "members": [
+        "鎮安村"
+      ],
+      "evidenceMappedStations": [
+        "0361",
+        "0362"
+      ],
+      "statistics": {
+        "registered_voters": 8,
+        "ballots_cast": 5,
+        "valid_votes": 5,
+        "invalid_votes": 0
+      }
+    },
+    {
+      "reason": "only_subset_of_original_printed_group",
+      "contestId": "council:10002:13",
+      "town": "羅東鎮",
+      "members": [
+        "國華里"
+      ],
+      "evidenceMappedStations": [
+        "0115",
+        "0117",
+        "0118"
+      ],
+      "statistics": {
+        "registered_voters": 46,
+        "ballots_cast": 19,
+        "valid_votes": 18,
+        "invalid_votes": 1
+      }
+    },
+    {
+      "reason": "only_subset_of_original_printed_group",
+      "contestId": "council:10002:13",
+      "town": "羅東鎮",
+      "members": [
+        "樹林里"
+      ],
+      "evidenceMappedStations": [
+        "0128",
+        "0130"
+      ],
+      "statistics": {
+        "registered_voters": 22,
+        "ballots_cast": 14,
+        "valid_votes": 12,
+        "invalid_votes": 2
+      }
+    },
+    {
+      "reason": "only_subset_of_original_printed_group",
+      "contestId": "council:10002:13",
+      "town": "羅東鎮",
+      "members": [
+        "竹林里"
+      ],
+      "evidenceMappedStations": [
+        "0131",
+        "0132"
+      ],
+      "statistics": {
+        "registered_voters": 18,
+        "ballots_cast": 11,
+        "valid_votes": 11,
+        "invalid_votes": 0
+      }
+    },
+    {
+      "reason": "only_subset_of_original_printed_group",
+      "contestId": "council:10002:13",
+      "town": "蘇澳鎮",
+      "members": [
+        "南成里"
+      ],
+      "evidenceMappedStations": [
+        "0174"
+      ],
+      "statistics": {
+        "registered_voters": 5,
+        "ballots_cast": 3,
+        "valid_votes": 2,
+        "invalid_votes": 1
+      }
+    },
+    {
+      "reason": "only_subset_of_original_printed_group",
+      "contestId": "council:10002:13",
+      "town": "蘇澳鎮",
+      "members": [
+        "南興里"
+      ],
+      "evidenceMappedStations": [
+        "0175"
+      ],
+      "statistics": {
+        "registered_voters": 2,
+        "ballots_cast": 1,
+        "valid_votes": 1,
+        "invalid_votes": 0
+      }
+    },
+    {
+      "reason": "only_subset_of_original_printed_group",
+      "contestId": "council:10002:13",
+      "town": "蘇澳鎮",
+      "members": [
+        "聖愛里"
+      ],
+      "evidenceMappedStations": [
+        "0156",
+        "0157"
+      ],
+      "statistics": {
+        "registered_voters": 12,
+        "ballots_cast": 6,
+        "valid_votes": 6,
+        "invalid_votes": 0
+      }
+    },
+    {
+      "reason": "existing_key_different_grain_or_values",
+      "contestId": "council:10002:12",
+      "town": "三星鄉",
+      "members": [
+        "尚武村",
+        "大洲村"
+      ],
+      "evidenceMappedStations": [
+        "0416",
+        "0417"
+      ],
+      "statistics": {
+        "registered_voters": 8,
+        "ballots_cast": 6,
+        "valid_votes": 6,
+        "invalid_votes": 0
+      }
+    }
+  ],
+  "remaining": [
+    "44 candidate scopes are incomplete relative to all original printed positions sharing the member set. Do not use as whole-member statistics.",
+    "The one existing key with different grain in 三星鄉 is not overwritten.",
+    "The 149 groups and existing valid votes are source reporting only. No legal geometry or allocated votes. Check latest main keys and station disjointness before release."
+  ]
+}
