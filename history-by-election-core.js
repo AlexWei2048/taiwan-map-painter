@@ -118,6 +118,16 @@
   ['by:legislative:2010-02-27:桃園县:3',158]
  ]);
  function precinctArchiveReference(c){
+  if(c?.id==='by:legislative:2006-03-11:嘉义市:all'){
+   const e=c.precinctReturnEvidence,t=e?.totals,source='https://web.cec.gov.tw/api/file/02bffdfa-fbb4-4392-b6dc-085049e6b9f7.pdf';
+   const rows=c.candidates?.slice().sort((a,b)=>a.number-b.number);
+   if(c.date!=='2006-03-11'||c.nature!=='by-election'||c.office!=='legislative'||c.county!=='嘉义市'||c.electorate!=='regional'||e?.source!==source||
+      e.sourceSha256!=='0935d451420d602a149af059cee75772b74113b184657fe1547ab3b961ccfad6'||e.precinctCount!==189||e.researchPR!==338||
+      ![['electorate',195641],['ballots',83109],['valid',82720],['invalid',389]].every(([k,v])=>t?.[k]===v&&c.turnout?.[k]===v)||
+      rows?.length!==2||t.candidateVotes?.length!==2||
+      ![['陳麗貞',39841],['江義雄',42879]].every(([name,v],i)=>rows[i].number===i+1&&rows[i].name===name&&rows[i].votes===v&&t.candidateVotes[i]===v))return null;
+   return {path:'assets/historical-by-election-returns/2006-chiayi-city-legislative.json',source,count:189,label:'下载嘉义市补选逐所票表（JSON）'};
+  }
   const count=precinctArchiveCounts2010.get(c?.id),e=c?.precinctReturnEvidence,t=e?.totals;
   if(!count||!e||e.evidenceReport!==precinctArchive2010||e.precinctCount!==count||e.researchPR!==314||
      !/^https:\/\/web\.cec\.gov\.tw\/api\/file\/[0-9a-f-]+\.pdf#page=\d+$/.test(e.source||'')||

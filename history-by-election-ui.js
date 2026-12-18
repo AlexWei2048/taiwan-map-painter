@@ -226,7 +226,7 @@
   const archive=!town&&core.precinctArchiveReference(c);
   if(archive){
    const note=el('p','已归档 '+fmt(archive.count)+' 个投开票所的原始票表；不代表村里票表或历史边界已完整核实。','data-help');
-   const link=el('a','查看2010年三场补选逐所档案（JSON）');
+   const link=el('a',archive.label||'查看2010年三场补选逐所档案（JSON）');
    link.href=archive.path;link.target='_blank';link.rel='noopener noreferrer';
    note.append(' · ',official('官方原表',archive.source),' · ',link);result.append(note);
   }
