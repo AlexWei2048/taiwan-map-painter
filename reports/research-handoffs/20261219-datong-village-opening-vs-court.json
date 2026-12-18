@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "status": "version_isolation_required_before_formal_acceptance",
+  "baselineMain": "853c9597995a581b4fa2ec95ea6afc612631be09",
+  "contestId": "township:10002:10002110",
+  "scopeEvidence": {
+    "file": "assets/village-elections/2026-township-regional/10002.json",
+    "blob": "aea05355d265a2c659fbbce051f359307a734429",
+    "units": [
+      {
+        "vill": "寒溪村",
+        "stationIds": [
+          "0420"
+        ]
+      },
+      {
+        "vill": "仑埤村",
+        "stationIds": [
+          "0421"
+        ]
+      },
+      {
+        "vill": "松罗村",
+        "stationIds": [
+          "0422"
+        ]
+      },
+      {
+        "vill": "复兴村",
+        "stationIds": [
+          "0423"
+        ]
+      },
+      {
+        "vill": "英士村",
+        "stationIds": [
+          "0424"
+        ]
+      },
+      {
+        "vill": "乐水村",
+        "stationIds": [
+          "0425"
+        ]
+      },
+      {
+        "vill": "太平村",
+        "stationIds": [
+          "0426"
+        ]
+      },
+      {
+        "vill": "茂安村",
+        "stationIds": [
+          "0427"
+        ]
+      },
+      {
+        "vill": "四季村",
+        "stationIds": [
+          "0428"
+        ]
+      },
+      {
+        "vill": "南山村",
+        "stationIds": [
+          "0429"
+        ]
+      }
+    ],
+    "existingVersion": "opening",
+    "statistics": {
+      "valid_votes": 3870,
+      "invalid_votes": 66,
+      "ballots_cast": 3936,
+      "registered_voters": 4796
+    },
+    "candidates": {
+      "township:10002:10002110:001": 1934,
+      "township:10002:10002110:002": 1936
+    }
+  },
+  "court": {
+    "sourceURL": "https://www.judicial.gov.tw/tw/cp-1888-1662615-e4bea-1.html",
+    "level": "entire_township_only",
+    "statistics": {
+      "registered_voters": 4796,
+      "ballots_cast": 3936,
+      "valid_votes": 3866,
+      "invalid_votes": 70
+    },
+    "hasStationResults": false,
+    "candidateVotes": [
+      [
+        "1",
+        1932
+      ],
+      [
+        "2",
+        1934
+      ]
+    ]
+  },
+  "decisions": [
+    "Keep all ten original village and station values byte-identical until separate final station returns exist.",
+    "Do not propagate the four-vote valid/invalid shift to village or station.",
+    "Any later #392 publication must label court aggregate and original village data as distinct in observation and downloads, and reconcile each version only against its own control.",
+    "Retain full provenance and do not imply official commission amends record."
+  ],
+  "productionDelta": 0
+}

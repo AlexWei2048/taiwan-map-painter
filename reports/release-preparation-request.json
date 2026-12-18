@@ -1,17 +1,16 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "20261219-yilan-executive-precincts",
-  "release": "release/20261219-yilan-executive-precincts",
-  "base": "853c9597995a581b4fa2ec95ea6afc612631be09",
+  "reviewRevision": "20261219-datong-court-versioned",
+  "release": "release/20261219-datong-court-versioned",
+  "base": "b72075ae551a0c75baa1a25b2875d3addf3ce69d",
   "acceptedCandidates": [
     {
-      "commit": "0590ffdd3ddbafe4581059a2c2323e6228e5ded2",
-      "scope": "Existing merged #713/#715/#717 datasets: independently replayed 920 CEC archived items and verified download runtime; 862 official precinct×office rows / 3288 candidate cells / 3448 core-stat cells, no village remap. Cumulative prior-release audits and missing fixed evidence archives do not add votes."
+      "commit": "d0211c6ef05d708f487e6549dfc8d3983d96021f",
+      "scope": "#377/#392 court recount totals only, one Datong contest and two candidate and presentation rows; township 3866 valid / 70 invalid, same turnout and winner. Preserve opening village rows, label scope in views and exports. Update only required shared history-snapshot pointers after proving all other scope rows unchanged."
     }
   ],
   "remaining": [
-    "宜兰大同乡10所、20个原开票候选值不纳入，不推算重计逐所。",
-    "仅公开逐所档案JSON，不改原有合计或地图；无当届辖里证据则不设置村里ID。",
-    "历史回执与初次开票证据不计新增及自动结案。"
+    "无宜兰县选委会修订公告、无法院逐所重计表；原中选会快照及初次开票 10 所保留，不分配差额。",
+    "此发布纠正乡级总计，不新增逐所或村里数据，不直接关闭 #377/#392。"
   ]
 }

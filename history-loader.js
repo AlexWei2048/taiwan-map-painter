@@ -144,6 +144,7 @@
  versions['history-legislative.js']='20261218-penghu-1998-precinct1';
  Object.assign(versions,{'history-legislative.js':'20261218-penghu-1992-four-towns1','history-local.js':'20261218-penghu-mayor-2001-precinct1'});
  versions['history-observation-ui.js']='20261219-yilan-executive-download1';
+ Object.assign(versions,{'history-village-core.js':'20261219-datong-result-scope1','history-villages.js':'20261219-datong-result-scope1','history-observation-ui.js':'20261219-datong-result-scope1'});
  function createHistoryLoader({loadStyle,loadScript,getView,getCandidates=()=>null,preloadScripts=()=>{},getByElectionCore=()=>null,fetchByElection=(url,options)=>globalThis.fetch(url,options)}){
   let pending=null,trendPending=null,candidatePending=null,byPending=null,byCorePending=null,byDataPending=null;
   function load(){

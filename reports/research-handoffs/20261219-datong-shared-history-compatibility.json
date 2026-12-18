@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "baselineMain": "853c9597995a581b4fa2ec95ea6afc612631be09",
+  "referencePR": 392,
+  "candidateOnly": true,
+  "scopeGuard": {
+    "2026-mayor-five-city-intake.json": {
+      "same_contest_records": 5,
+      "same_candidate_records": 20,
+      "same_presentation_rows": 543,
+      "previous_snapshot": "5b0b2f3990133997c73310325722e64e0a32b410b8fba90f5f6949b09c235f60",
+      "next_snapshot_candidate": "caa808379231829cbf4109900ddf44e88970a24df8b5155e75e31d64c3fcfe0a",
+      "candidate_metadata_only": true
+    },
+    "2026-miaoli-executive-intake.json": {
+      "same_contest_records": 19,
+      "same_candidate_records": 41,
+      "same_presentation_rows": 77,
+      "previous_snapshot": "5b0b2f3990133997c73310325722e64e0a32b410b8fba90f5f6949b09c235f60",
+      "next_snapshot_candidate": "caa808379231829cbf4109900ddf44e88970a24df8b5155e75e31d64c3fcfe0a",
+      "candidate_metadata_only": true
+    },
+    "2026-council-intake.json": {
+      "same_contest_records": 221,
+      "same_candidate_records": 1493,
+      "same_presentation_rows": 6637,
+      "previous_snapshot": "5b0b2f3990133997c73310325722e64e0a32b410b8fba90f5f6949b09c235f60",
+      "next_snapshot_candidate": "caa808379231829cbf4109900ddf44e88970a24df8b5155e75e31d64c3fcfe0a",
+      "candidate_metadata_only": true
+    }
+  },
+  "hardDigestConsumers": [
+    [
+      "scripts/mayor-five-city-precinct-audit.cjs",
+      10,
+      "assert.equal(sha(report.file),report.sha256);assert.equal(sha('assets/history-2026.json'),report.historySha256);"
+    ],
+    [
+      "scripts/miaoli-executive-precinct-audit.cjs",
+      9,
+      "assert.equal(manifest.date,'2026-11-28');assert.equal(sha('assets/history-2026.json'),manifest.historySha256);"
+    ],
+    [
+      "scripts/stage_2026_precinct_batch.py",
+      62,
+      "assert old['sourceArchive']['sha256']==ZIP_SHA and old['historySha256']==sha(history.read_bytes())"
+    ],
+    [
+      "scripts/stage_ntp_council_precinct_batch.py",
+      44,
+      "assert old['sourceArchive']==v['sourceArchive'] and old['historySha256']==sha(history)"
+    ],
+    [
+      "scripts/stage_pingtung_precinct_batch.py",
+      43,
+      "assert old['historySha256']==sha(history)"
+    ],
+    [
+      "scripts/stage_yilan_miaoli_council_precinct_batch.py",
+      33,
+      "assert old['sourceArchive']==v['sourceArchive'] and old['historySha256']==sha((ROOT/'assets/history-2026.json').read_bytes())"
+    ]
+  ],
+  "noChangedVoteFilesInOtherScopes": true,
+  "scopeLimit": "If later accepted, only refresh manifest history fingerprints after rerunning scope checks on latest main; do not rewrite any unrelated precinct returns or alter required CI."
+}
