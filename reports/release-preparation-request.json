@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "20261218-833-873-fixed-evidence-archive",
-  "release": "release/20261218-833-873-evidence-archive",
-  "base": "8b307794914b23f8a48bce9a1f46529c3c8202ca",
+  "reviewRevision": "20261218-889-five-admin-events",
+  "release": "release/20261218-889-kaohsiung-admin-events",
+  "base": "06c9a1db4e9c99284c40abcbdaa514f5181b6e89",
   "acceptedCandidates": [
     {
-      "commit": "d63a2a5d6984349e92685795c99b7d8ff1a27b7a",
-      "scope": "#833/#873 仅归档52份研究材料、3份交接，正式数据零增量；历史档案中的旧候选计数不代表本次新增。"
+      "commit": "38f47b2660d7876c36046603c91489a8e138ede7",
+      "scope": "#889 官方公告五项村里沿革描述；不增加精确历史边界、逐邻投票所映射或选举票数。福山原事件保持不变。"
     }
   ],
   "remaining": [
-    "#833 西湖原印范围冲突、当届边界及票种映射仍待核；#873 32个算术组合不作为原印合报，其他冲突继续隔离。两研究PR不申请结案。"
+    "#889 尚未完整归档和独立验收全部邻级关系；不申请结案。历史精确几何、跨期可比性和选票分配不改变。"
   ]
 }
