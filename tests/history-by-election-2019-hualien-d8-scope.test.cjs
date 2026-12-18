@@ -1,0 +1,34 @@
+'use strict';
+const {readFileSync} = require('node:fs');
+const {createHash} = require('node:crypto');
+const {join} = require('node:path');
+const {test} = require('node:test');
+const assert = require('node:assert/strict');
+const publicReturns = require('../assets/history-by-elections.json');
+const gazetteReturns = require('../sources/history-by-election-gazette-returns.json');
+const ledger = require('../sources/by-election-backfill-research-ledger.json');
+const receipt = require('../reports/research-handoffs/20261218-hualien-365-original-replay.json');
+
+test('Hualien 2019 D8 includes only independently replayed precinct scope', () => {
+  const current = publicReturns.contests.filter(row => row.id === receipt.contestId);
+  assert.equal(current.length, 1);
+  const [contest] = current;
+  const mirror = gazetteReturns[receipt.contestId];
+  assert.deepEqual(contest.precinctScopeEvidence, receipt.candidateScope);
+  assert.deepEqual(mirror.precinctScopeEvidence, contest.precinctScopeEvidence);
+  assert.deepEqual(mirror.candidates, contest.candidates);
+  assert.deepEqual(contest.candidates.map(x => x.votes), [2730, 3308]);
+  assert.deepEqual(contest.turnout, {electorate:15693, ballots:6098, valid:6038, invalid:60});
+  assert.deepEqual(mirror.turnout, contest.turnout);
+  const evidenceBytes = readFileSync(join(__dirname, '..', contest.precinctScopeEvidence.evidenceReport));
+  assert.equal(createHash('sha256').update(evidenceBytes).digest('hex'), receipt.replay.candidateSha256);
+  const geo = JSON.parse(evidenceBytes);
+  assert.equal(geo.rows.length, 28);
+  assert.equal(new Set(geo.rows.map(row => row.station)).size, 28);
+  assert.equal(geo.rows.filter(row => row.scopeType === 'multi-village').length, 10);
+  assert.equal(geo.rows.flatMap(row => row.villagesPrinted).length, 103);
+  assert.equal(geo.rows.some(row => 'votes' in row || 'villageId' in row), false);
+  assert.equal(contest.town_results, undefined);
+  assert.equal(contest.partial_town_results, undefined);
+  assert.equal(ledger.tasks[receipt.contestId+'#town'].state, 'pending');
+});
