@@ -609,7 +609,13 @@
    if(!Array.isArray(a.candidates)||cs.length!==a.candidates.length)throw Error('1994单一乡镇候选人名册不符');
    const rows=a.candidates.map(p=>{
     const c=cs.find(c=>String(c.ballot_number)===String(p.ballot_number));
-    if(!c||c.candidate_name_official!==p.name||c.votes!==p.votes)throw Error('1994单一乡镇候选人未能对账：'+d.contest_id);
+    // The town subtotal is a fixed archival transcription. Only this source-proven ballot keeps its old label.
+    const verifiedFengAlias=c?.candidacy_id==='1994-council-counties:嘉义市:regional:第1选举区:5'&&
+     a.town_official==='東區'&&String(p.ballot_number)==='5'&&p.name==='馮日舒'&&p.votes===1776&&
+     c.candidate_name_official==='馮百舒'&&c.name_source?.variant===p.name&&
+     c.name_source.source_report==='reports/research-handoffs/20261218-638-feng-original-name-candidate.json'&&
+     c.name_source.source_sha256==='20f41b3bb61d8d555e10f81b36adcff6fcd7d387e785a1f8f9cd99a8b7a6a57d';
+    if(!c||(c.candidate_name_official!==p.name&&!verifiedFengAlias)||c.votes!==p.votes)throw Error('1994单一乡镇候选人未能对账：'+d.contest_id);
     return {candidacy_id:c.candidacy_id,ballot_number:c.ballot_number,town:d.scope_names[0],town_official:a.town_official,votes:p.votes};
    });
    const profile=a.town_profile,fs=['valid_votes','invalid_votes','ballots_cast','registered_voters'];

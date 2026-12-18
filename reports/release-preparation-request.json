@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "20261218-638-chiayi-feng",
+  "reviewRevision": "20261218-638-chiayi-feng-town-alias",
   "release": "release/20261218-638-chiayi-feng",
   "base": "982a5f51c6a46c2aea1587c722bc31d521364968",
   "acceptedCandidates": [
@@ -11,5 +11,6 @@
   ],
   "remaining": [
     "嘉義市西區第17號5,119/5,129及有效票口徑分開保留，缺獨立原件；#638不直接結案。"
-  ]
+  ],
+  "preflightCorrection": "Fixed failure 50208788188 by reconciling the original East district ballot 5 label only under the exact source fingerprint, candidacy identity, ballot and 1776 votes. 63 contests and 1033 town rows preserved; wrong name, votes and proof rejected."
 }
