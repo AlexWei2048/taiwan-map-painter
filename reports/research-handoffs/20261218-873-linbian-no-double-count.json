@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "baseMain": "a3c98d4bc26530f6eda06f34801d99e30fb13664",
+  "researchPR": 873,
+  "researchHead": "0c9079163642b930f1dd3abdb7bdd7629a633afd",
+  "taskKey": "village:2026-council-mountain:10013",
+  "date": "2026-11-28",
+  "contest": "council:10013:13",
+  "town": "林邊鄉",
+  "classification": "scope_explanation_not_repeat_intake",
+  "runtimeFile": "assets/village-precincts/2026-council-mountain.json",
+  "runtimeBlob": "dbe70d913b94d3e96cc98af3c53a2599b007a71d",
+  "fieldOrder": [
+    "registered_voters",
+    "ballots_cast",
+    "valid_votes",
+    "invalid_votes"
+  ],
+  "officialReturns": {
+    "url": "https://web.cec.gov.tw/api/file/ac887837-c99c-4d84-be9d-7abcb362bc3b.pdf#page=146",
+    "pages": [
+      146,
+      147
+    ],
+    "printPages": [
+      118,
+      119
+    ]
+  },
+  "officialAssignment": {
+    "url": "https://web.cec.gov.tw/api/file/ca55e649-b85e-49ad-a5a8-5fa470ced522.pdf#page=48",
+    "page": 48
+  },
+  "townControl": {
+    "stationCount": 17,
+    "statistics": [
+      64,
+      47,
+      38,
+      9
+    ]
+  },
+  "stationControls": [
+    {
+      "station": "0604",
+      "printedLabel": "崎峯村",
+      "sourceRow": 89,
+      "continuationRows": [],
+      "statistics": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "votes": [
+        [
+          "council:10013:13:002",
+          1,
+          0,
+          "D"
+        ],
+        [
+          "council:10013:13:001",
+          2,
+          0,
+          "E"
+        ]
+      ],
+      "unitId": null
+    },
+    {
+      "station": "0605",
+      "printedLabel": "水利村、崎峰村",
+      "sourceRow": 90,
+      "continuationRows": [
+        91
+      ],
+      "statistics": [
+        20,
+        15,
+        15,
+        0
+      ],
+      "votes": [
+        [
+          "council:10013:13:002",
+          1,
+          0,
+          "D"
+        ],
+        [
+          "council:10013:13:001",
+          2,
+          15,
+          "E"
+        ]
+      ],
+      "unitId": null
+    },
+    {
+      "station": "0606",
+      "printedLabel": "水利村",
+      "sourceRow": 92,
+      "continuationRows": [],
+      "statistics": [
+        8,
+        7,
+        5,
+        2
+      ],
+      "votes": [
+        [
+          "council:10013:13:002",
+          1,
+          1,
+          "D"
+        ],
+        [
+          "council:10013:13:001",
+          2,
+          4,
+          "E"
+        ]
+      ],
+      "unitId": null
+    }
+  ],
+  "combinedResearchControl": {
+    "stations": [
+      "0605",
+      "0606"
+    ],
+    "statistics": [
+      28,
+      22,
+      20,
+      2
+    ],
+    "status": "arithmetic_only_not_a_single_original_row"
+  },
+  "remaining": [
+    "0605 printed combined labels retained; no splitting.",
+    "0606 is a separate original row and is not a whole-village total.",
+    "No new candidate-vote, statistics, boundary or closure."
+  ]
+}
