@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "reviewedAgainstMain": "08e79ee0aa9a136ea0db17578016df6b0d43fdc0",
+  "formalRelease": {
+    "number": 1072,
+    "head": "d3be9afcc220814fe7e3e04e2bc6ca4e9d052f0b",
+    "mergeSha": "08e79ee0aa9a136ea0db17578016df6b0d43fdc0",
+    "regressionRun": 50325117399,
+    "visualRun": 50325117386,
+    "pagesRun": 50326791774,
+    "verifyLiveRun": 50326794311
+  },
+  "sourcePRs": [
+    {
+      "number": 614,
+      "head": "e86f67a31a955c594555504c3836bfba1ce1046e",
+      "files": [
+        {
+          "path": "reports/research-handoffs/20261211-1992-penghu-legislative-stations-1.md",
+          "sha": "bb7fc68904b21d0c09d9009915dbb0c8225a665a"
+        },
+        {
+          "path": "sources/history-expansion/research/1992-penghu-legislative-stations-first/evidence.json",
+          "sha": "019702ac315a1ffb1fc2c027bafbc2a40f1c4172"
+        },
+        {
+          "path": "sources/history-expansion/research/1992-penghu-legislative-stations-first/verify.py",
+          "sha": "338cdfe92e18e0b419cb49abc13fc784be4c12a5"
+        }
+      ]
+    },
+    {
+      "number": 615,
+      "head": "afd4f785bf7d16efbabc799cf74009af00fd77db",
+      "files": [
+        {
+          "path": "reports/research-handoffs/20261211-1992-penghu-legislative-stations-2.md",
+          "sha": "d59c65cfff25c66bd49578a3e094c8e8e8339336"
+        },
+        {
+          "path": "sources/history-expansion/research/1992-penghu-legislative-stations-second/evidence.json",
+          "sha": "a85bf866f8e34eb1419dae05fde2d43791f181c5"
+        },
+        {
+          "path": "sources/history-expansion/research/1992-penghu-legislative-stations-second/verify.py",
+          "sha": "2b72b784f9e35fe7b7dd3af894f109b1f0ac1f9b"
+        }
+      ]
+    },
+    {
+      "number": 619,
+      "head": "cd65810ffd10dacaa4f178e2fa6824fe84d30646",
+      "files": [
+        {
+          "path": "reports/research-handoffs/20261211-1992-penghu-roads-bridges-audit.md",
+          "sha": "1522652f2d1ce00e4be8e13c4f34e41e9c614d64"
+        },
+        {
+          "path": "sources/history-expansion/research/1992-penghu-legislative-roads-bridges/build-press-scope-review.py",
+          "sha": "f2e3086369614807c0ec2ae506a47b54fdd1bb90"
+        },
+        {
+          "path": "sources/history-expansion/research/1992-penghu-legislative-roads-bridges/evidence.json",
+          "sha": "ecb5847c2dd918416d4889c27740f1464a8812c8"
+        },
+        {
+          "path": "sources/history-expansion/research/1992-penghu-legislative-roads-bridges/press-scope-review.json.gz",
+          "sha": "78070d2e8d9c0a9a070b50ac3b61a204d5d93e3e"
+        },
+        {
+          "path": "sources/history-expansion/research/1992-penghu-legislative-roads-bridges/station-comparison.csv",
+          "sha": "c56c9e8e08ba766f88edb8cdb0e44351f71a7294"
+        },
+        {
+          "path": "sources/history-expansion/research/1992-penghu-legislative-roads-bridges/verify.py",
+          "sha": "da891699b479c6b4abf17ed8993a63e25715e80b"
+        }
+      ]
+    }
+  ],
+  "sourceScope": {
+    "closeCandidate": 614,
+    "precincts": 42,
+    "cells": 126,
+    "unchangedFromPinned614": 125,
+    "correctedTranscriptionCells": 1,
+    "countyControlNotChanged": true,
+    "netNewFromThisArchive": 0,
+    "files": [
+      {
+        "path": "assets/historical-election-returns/1992-penghu-legislative-regional-partial.json",
+        "sha": "1a7bdffbb27fb6763a2a6c473b0c0bbe5952f845"
+      },
+      {
+        "path": "assets/history-legislative-1992-local.json",
+        "sha": "8213099b14b8381f8547a75319a14a5ad727775d"
+      }
+    ]
+  },
+  "correction": {
+    "station": "0066",
+    "town": "白沙乡",
+    "number": 3,
+    "name": "顏明聖",
+    "firstRead": 22,
+    "reRead": 21,
+    "adopted": 21,
+    "source": "固定#615同一报印原件重读；同期《路與橋》印19页确认21，四乡正式乡级对账闭合。"
+  },
+  "knownDiscrepancies": [
+    {
+      "scope": "澎湖县",
+      "name": "林炳坤",
+      "newspaperPrinted": 19114,
+      "magazinePrinted": 19108,
+      "main": 19108,
+      "note": "县级仍保留两来源差异，本PR四乡范围之外。"
+    },
+    {
+      "scope": "马公市第22所",
+      "name": "林炳坤",
+      "newspaper": 258,
+      "magazine": 285,
+      "note": "维持原值，不入库马公。"
+    },
+    {
+      "scope": "湖西乡",
+      "name": "陳癸淼",
+      "precinctSum": 3907,
+      "formal": 3906,
+      "note": "不擅改任何所，不入库湖西。"
+    }
+  ],
+  "closureStatus": "候选：本批归档复核，未批准或执行实际关单；#615/#619保留开放。"
+}

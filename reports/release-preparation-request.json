@@ -1,17 +1,16 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "20261218-penghu-scoped-closure-570-571",
-  "release": "release/20261218-penghu-scoped-closure-570-571",
-  "base": "08e79ee0aa9a136ea0db17578016df6b0d43fdc0",
+  "reviewRevision": "20261218-penghu-1992-evidence-archive",
+  "release": "release/20261218-penghu-1992-evidence-archive",
+  "base": "59771428fe07da69ddb40dc00d40952984693641",
   "acceptedCandidates": [
     {
-      "commit": "04c4aa25ad08fc9a716614639ffd808c73102104",
-      "scope": "#570/#571 exact scope settlement receipts for 196 previously published vote values, and #379 2020 stamped notice 119 station evidence with 6 range transcription corrections and station 0049 glyph verified; archival only, no new production vote values."
+      "commit": "85aa5f02fdfc3f3171d8eb0c20c58458870c54f6",
+      "scope": "Archive 12 byte-identical files from fixed #614/#615/#619 plus receipt and replay for 42 stations (126 already published cells, including corrected station 0066/3); evidence only, no production data delta."
     }
   ],
   "remaining": [
-    "#569当届性别原件、#572马公和许素叶县级异文残留。",
-    "#379只补原公告及字形证据，未确认后续改行，既有生产映射或历史边界不改。",
-    "不重复入库或手工结案；仍由 main 守卫调度复核和实际处理 #570/#571。"
+    "#614 归档发布与线上核验后才复查结案；#615/#619 更广范围保持开放。",
+    "县级 19,108/19,114、马公 22 所 258/285 和湖西 3,906/3,907 异文不裁定、不重复导入。"
   ]
 }
