@@ -1,0 +1,277 @@
+{
+  "schemaVersion": 1,
+  "status": "accepted_geography_descriptions_only",
+  "researchPR": 889,
+  "researchHead": "05d75c5fcd225ccbc9a9238dbdfda2879ae57f15",
+  "baseline": "2f80c817cf89f79bbe0799aa80989cb80bc7b1e8",
+  "target": {
+    "path": "assets/village-geography.json",
+    "baseBlob": "7eac13c86ed53da126811df707306ad830c9b97a",
+    "eventId": "kaohsiung-2026-07-01-reorganization",
+    "field": "changes",
+    "mode": "append_five_only",
+    "oldEventRows": 8,
+    "expectedEventRows": 13
+  },
+  "scope": {
+    "level": "village_reorganization_descriptor",
+    "effectiveDate": "2026-07-01",
+    "electionDate": "2026-11-28",
+    "preserveSeparateFushanEvent": true,
+    "certifiedGeometry": false,
+    "voterAllocation": false,
+    "precinctMapping": false
+  },
+  "evidence": {
+    "noticeNumber": "高市府民區字第11432724800號",
+    "noticeURL": "https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/210/RelFile/15502/510252/850a1135-f9e6-4f8e-b236-85025356994f.pdf",
+    "noticeSha256FromPriorOriginalReplay": "b018594d01cf1d937f8a0d8f746d2402887f9dcab50c73427064320d42e98133",
+    "priorReplay": "https://github.com/AlexWei2048/taiwan-map-painter/pull/889#issuecomment-7769954333",
+    "officialSupportingPages": [
+      "https://rwdo.kcg.gov.tw/News_Content.aspx?n=7642109BDB1F71CD&s=ABE2996F1CD62829&sms=655E58C6D2EA14B5",
+      "https://zuoying-house.kcg.gov.tw/Content_List.aspx?n=AE59A5965698ED00",
+      "https://nanzih.kcg.gov.tw/News_Content.aspx?n=CF328CBDA5857F22&s=D7CD57B03DD0257E&sms=7083E08CA44DB5DD",
+      "https://cishan-house.kcg.gov.tw/News_Content.aspx?n=4EAE6D6C2DD314EA&s=B21346E26F606739&sms=0269B6C93E109CA8"
+    ],
+    "tallySourceReview": "not applicable; no election tally or candidate fields changed"
+  },
+  "validation": {
+    "rowsAbsentFromPinnedMain": 5,
+    "postAdjustmentVillageCodesInPriorReplay": 11,
+    "existingFushanEventAndFormalFileMatchRelease916": true,
+    "newOriginalByteDownloadThisTurn": false
+  },
+  "patch": [
+    {
+      "district": "左營區",
+      "districtCode": "030",
+      "oldVillage": "菜公里",
+      "after": [
+        [
+          "菜公里",
+          "043"
+        ],
+        [
+          "菜福里",
+          "049"
+        ],
+        [
+          "高鐵里",
+          "050"
+        ]
+      ],
+      "pdfPage": 1,
+      "locator": "一（一）2",
+      "expectedExisting": null,
+      "proposedChange": [
+        "左营区",
+        [
+          "菜公里"
+        ],
+        [
+          "菜公里",
+          "菜福里",
+          "高铁里"
+        ]
+      ]
+    },
+    {
+      "district": "左營區",
+      "districtCode": "030",
+      "oldVillage": "新上里",
+      "after": [
+        [
+          "新上里",
+          "040"
+        ],
+        [
+          "新超里",
+          "048"
+        ]
+      ],
+      "pdfPage": 1,
+      "locator": "一（一）3",
+      "expectedExisting": null,
+      "proposedChange": [
+        "左营区",
+        [
+          "新上里"
+        ],
+        [
+          "新上里",
+          "新超里"
+        ]
+      ]
+    },
+    {
+      "district": "楠梓區",
+      "districtCode": "040",
+      "oldVillage": "清豐里",
+      "after": [
+        [
+          "清豐里",
+          "001"
+        ],
+        [
+          "清翔里",
+          "038"
+        ]
+      ],
+      "pdfPage": 1,
+      "locator": "一（二）1",
+      "expectedExisting": null,
+      "proposedChange": [
+        "楠梓区",
+        [
+          "清丰里"
+        ],
+        [
+          "清丰里",
+          "清翔里"
+        ]
+      ]
+    },
+    {
+      "district": "仁武區",
+      "districtCode": "170",
+      "oldVillage": "八卦里",
+      "after": [
+        [
+          "八卦里",
+          "009"
+        ],
+        [
+          "八德里",
+          "017"
+        ]
+      ],
+      "pdfPage": 2,
+      "locator": "一（四）續",
+      "expectedExisting": null,
+      "proposedChange": [
+        "仁武区",
+        [
+          "八卦里"
+        ],
+        [
+          "八卦里",
+          "八德里"
+        ]
+      ]
+    },
+    {
+      "district": "那瑪夏區",
+      "districtCode": "380",
+      "oldVillage": "達卡努瓦里",
+      "after": [
+        [
+          "達卡努瓦里",
+          "001"
+        ],
+        [
+          "瑪星哈蘭里",
+          "004"
+        ]
+      ],
+      "pdfPage": 2,
+      "locator": "一（七）",
+      "expectedExisting": null,
+      "proposedChange": [
+        "那玛夏区",
+        [
+          "达卡努瓦里"
+        ],
+        [
+          "达卡努瓦里",
+          "玛星哈兰里"
+        ]
+      ]
+    }
+  ],
+  "releaseBaseline": "06c9a1db4e9c99284c40abcbdaa514f5181b6e89",
+  "acceptedFieldCount": 5,
+  "oldEventChanges": [
+    [
+      "盐埕区",
+      [
+        "慈爱里",
+        "博爱里"
+      ],
+      [
+        "北端里"
+      ]
+    ],
+    [
+      "鼓山区",
+      [
+        "龙水里"
+      ],
+      [
+        "南美术馆里",
+        "北美术馆里"
+      ]
+    ],
+    [
+      "左营区",
+      [
+        "祥和里",
+        "屏山里"
+      ],
+      [
+        "屏山里"
+      ]
+    ],
+    [
+      "左营区",
+      [
+        "圣西里",
+        "圣南里"
+      ],
+      [
+        "崇圣里"
+      ]
+    ],
+    [
+      "左营区",
+      [
+        "廍北里",
+        "廍南里"
+      ],
+      [
+        "廍后里"
+      ]
+    ],
+    [
+      "左营区",
+      [
+        "中南里",
+        "中北里"
+      ],
+      [
+        "中北里"
+      ]
+    ],
+    [
+      "楠梓区",
+      [
+        "宏毅里",
+        "宏南里"
+      ],
+      [
+        "宏毅里"
+      ]
+    ],
+    [
+      "凤山区",
+      [
+        "县口里",
+        "成功里"
+      ],
+      [
+        "成功里"
+      ]
+    ]
+  ],
+  "unchangedFushan": true,
+  "closureApproved": false
+}
