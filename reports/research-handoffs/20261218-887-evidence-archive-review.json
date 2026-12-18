@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "baseMain": "c32dc5744c58aaf8fd49d2d0162329a1cc32c8e5",
+  "researchPR": 887,
+  "researchHead": "7d7a5c86ae17c80e75f9a9f0e57c304c9015242b",
+  "disposition": "evidence archive only, no closure or data intake",
+  "archived": [
+    {
+      "path": "sources/history-expansion/research/2026-taichung-d4-judicial-recount/D4-SEALED-SCOPE.md",
+      "blob": "388adb11ab4db18cd0513b15da771b20a6eecb4d"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taichung-d4-judicial-recount/HANDOFF.md",
+      "blob": "0c3a9c10ac3e9c7bdb7ece6f1962a0ab564c33e9"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taichung-d4-judicial-recount/INTAKE-RECOUNT.md",
+      "blob": "2ce39ee7bc8148f3b06c38eecb12ddae3742a78c"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taichung-d4-judicial-recount/KAOHSIUNG-HANDOFF.md",
+      "blob": "e24a08563a14780a7cbb1ff0a09b14625ff52cf5"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taichung-d4-judicial-recount/TAOYUAN-DISTRICT-PROVENANCE.md",
+      "blob": "5819c8fdb770d381e88627ac6929072699d2d834"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taichung-d4-judicial-recount/build-recount-candidate.py",
+      "blob": "b76826db49c320ba9aaf52730181b9e44a101334"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taichung-d4-judicial-recount/build-taoyuan-register-evidence.py",
+      "blob": "ff5fb7caa05e10ac9ebf1cd2908811c59055a8d1"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taichung-d4-judicial-recount/court-115-61.pdf",
+      "blob": "1a380bc5ff396d2644b20c52c9d27b7addc1c397"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taichung-d4-judicial-recount/d4-held-import-receipt.json",
+      "blob": "2fab55832f22afefe134fd009c5fcf6670ccdfa3"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taichung-d4-judicial-recount/d4-version-separation-review.json",
+      "blob": "45d1a37e055b890f6f4de9babae81cfa9558ad08"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taichung-d4-judicial-recount/evidence.json",
+      "blob": "3cfc44501eeb1429b968cf25dda6e0ff804c5d62"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taichung-d4-judicial-recount/kaohsiung-source-review.json",
+      "blob": "8c74ca39da59ce842125b68cbd41cd7d8352932f"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taichung-d4-judicial-recount/recount-candidate.json",
+      "blob": "66c3e3fabea2cc800ccfe418af8eee1998cb93f9"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taichung-d4-judicial-recount/taoyuan-district-registered-voters-candidate.json",
+      "blob": "ee17a19dfbc74c74c8f7ef243a6faebc9074d69d"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taichung-d4-judicial-recount/verify-d4-held-import.py",
+      "blob": "243b3aec0760680dd34e9f560476ac5a20882670"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taichung-d4-judicial-recount/verify-d4-version-separation.py",
+      "blob": "2d7ade1b7c41eddeb6d20ac0432f5a0a8f248750"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taichung-d4-judicial-recount/verify-kaohsiung.py",
+      "blob": "90ffcc746a33c47d9eb56c90646810c3c39d0fda"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taichung-d4-judicial-recount/verify.py",
+      "blob": "aabb316da1863bd372e1f2409cbb0b39700b1351"
+    }
+  ],
+  "alreadyAccepted": {
+    "taoyuanOfficialRegisteredVoters": 3377,
+    "registeredVotersSource": {
+      "kind": "official_local_election_commission_table_8",
+      "url": "https://web.cec.gov.tw/api/file/643e3894-b35e-408a-bceb-1b127bcdcdb0.pdf",
+      "sourceDate": "2026-11-28",
+      "page": 3,
+      "pendingDirectTable": false,
+      "locator": "縣表8-3／桃源區／選舉人數（人）",
+      "sourceSha256": "20756234220a7c04848b9054159cd8757dbf037aa566bfb1fe534915495589c3",
+      "corroboration": {
+        "kind": "direct_cec_workbook",
+        "url": "https://vote.cec.gov.tw/home/assets/all.zip",
+        "sheet": "桃源區",
+        "cell": "N6",
+        "member": "全國投開票所一覽表/計票/64000高雄市/縣表3-3-64000(高雄市)-115年高雄市原住民區長選舉候選人各投開票所得票數一覽表.xls",
+        "workbookSha256": "520c83c2b1ba90aab8fa17f4ba009298725d215f7e259d00cf75682946d3e11c"
+      },
+      "supersededEvidence": {
+        "kind": "unique_residual",
+        "url": "https://web.cec.gov.tw/api/file/e03acb04-1ac1-4981-b31d-6933f25b079c.pdf",
+        "sourceDate": "2026-11-24",
+        "countyTotal": 7345,
+        "otherDistrictElectorates": {
+          "township:64000:64000360": 1582,
+          "township:64000:64000380": 2386
+        },
+        "pendingDirectTable": true
+      }
+    },
+    "release": 999
+  },
+  "held": {
+    "taichungContest": "council:66000:04",
+    "initialPollingStations": 160,
+    "initialCandidateVoteCells": 1440,
+    "judicialVersion": "district controls only",
+    "perPrecinctRecountPublished": false,
+    "countyTableDifference": 15,
+    "doNotAllocate": true
+  },
+  "noProductionDataChanges": true
+}

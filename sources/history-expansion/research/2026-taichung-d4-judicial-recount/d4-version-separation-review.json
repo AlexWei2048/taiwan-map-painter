@@ -1,0 +1,45 @@
+{
+  "courtOriginalSha256": "432984f740a4eced0e66adf154da068cd7a58ebdb0471a66d375d88d17711d19",
+  "existing": {
+    "courtVersionNotUsedInLiveOpeningAssets": true,
+    "liveOpeningStats": {
+      "ballots_cast": 118624,
+      "invalid_votes": 1790,
+      "registered_voters": 174472,
+      "valid_votes": 116834
+    },
+    "openingCandidateTotals": {
+      "council:66000:04:001": 18427,
+      "council:66000:04:002": 11368,
+      "council:66000:04:003": 9789,
+      "council:66000:04:004": 24643,
+      "council:66000:04:005": 22826,
+      "council:66000:04:006": 13352,
+      "council:66000:04:007": 5144,
+      "council:66000:04:008": 215,
+      "council:66000:04:009": 11070
+    },
+    "stationCount": 160,
+    "villageCandidateCells": 486,
+    "villageUnits": 54
+  },
+  "formalReview": "sources/villages/2026-taichung-d4-recount-review.json",
+  "formalReviewSha256": "7950902e32821521ce24702fa4a1a71d903292269ae5609cc8c7530f857c17d0",
+  "hold": [
+    "不覆盖初次票和实投；择定有权选务机关更正后另评估。",
+    "法院九人票及无效票作为选区级来源分存。118639为派生合计，不是直接公布的实投。",
+    "160所 × 9候选共1440逐所票仍不得用选区差额改写；未取得当届法院逐所重计表。"
+  ],
+  "liveOpeningAssetSHA256": {
+    "assets/history-2026.json": "22122c3afa097293f7f1a5801449cdd00035d627d48695d1b0183f7d1063e7db",
+    "assets/village-elections/2026-council-regional/66000.json": "865882e9c40291bcc46fd8b2e79eccbd68750da0451a3cd21fb63bde86421a8a"
+  },
+  "main": "ad1ac57caa3a9877a40de9879db285865a65a863",
+  "mode": "evidence_only_separate_court_version_already_in_repository",
+  "newProductionEdits": 0,
+  "replayedAgainstLatestDistrict": {
+    "commit": "ad1ac57caa3a9877a40de9879db285865a65a863",
+    "historySha256": "22122c3afa097293f7f1a5801449cdd00035d627d48695d1b0183f7d1063e7db"
+  },
+  "researchPR": 887
+}
