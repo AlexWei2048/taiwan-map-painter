@@ -1,16 +1,15 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "20261218-184-161-162-ballot-accounting",
-  "release": "release/20261218-184-161-162-ballot-accounting",
-  "base": "73c2a44079757f4d220895366e4a7aef64381e56",
+  "reviewRevision": "20261218-uncast-byelection-notes",
+  "release": "release/20261218-uncast-byelection-notes",
+  "base": "633eb44f9ae46ec707afc8f5502931ee3faf20d8",
   "acceptedCandidates": [
     {
-      "commit": "3a56e118761df953227fa8f065d49f2b79b4c406",
-      "scope": "#184 高雄县26乡镇78个原印票券字段，#161龟山1项，#162杨梅1项。按逻辑字段只计80；双镜像不重复计量。 用户明确不在网站展示「领票未投」，相关票务原值仅保留在数据档及原件，历史公开覆盖只呈现选举人数、实投、有效、无效。"
+      "commit": "2b406dff3cf8f74f9b2738b99e1c86c46a14f0fd",
+      "scope": "复核网站发现三条补选来源文字绕过公开显示过滤；统一使用历史公开过滤，保留实投及原始存档。"
     }
   ],
   "remaining": [
-    "原高雄县县级用余票与乡镇合计差1，原值并列，不分摊。梓官已录不重复。",
-    "不改变已发布候选票、投票四项、投票率、行政边界、不批准 #184/#161/#162 整案结案。"
+    "不改任何票数、统计或研究原件，无新增数据，无研究PR结案。"
   ]
 }
