@@ -142,7 +142,7 @@
  Object.assign(versions,{'history-legislative.js':'20261218-lienchiang-1995-precinct1','history-2022.js':'20261218-lienchiang-1995-precinct1'});
  versions['history-early-workspace.js']='20261218-penghu-1989-precinct1';
  versions['history-legislative.js']='20261218-penghu-1998-precinct1';
- Object.assign(versions,{'history-legislative.js':'20261218-penghu-2001-2004-precinct1','history-local.js':'20261218-penghu-mayor-2001-precinct1'});
+ Object.assign(versions,{'history-legislative.js':'20261218-penghu-1992-four-towns1','history-local.js':'20261218-penghu-mayor-2001-precinct1'});
  function createHistoryLoader({loadStyle,loadScript,getView,getCandidates=()=>null,preloadScripts=()=>{},getByElectionCore=()=>null,fetchByElection=(url,options)=>globalThis.fetch(url,options)}){
   let pending=null,trendPending=null,candidatePending=null,byPending=null,byCorePending=null,byDataPending=null;
   function load(){
