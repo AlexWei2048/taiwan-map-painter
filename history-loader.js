@@ -136,6 +136,7 @@
  Object.assign(versions,{'history-local.js':'20261215-shared-quota1','history-2022.js':'20261215-shared-quota1'});
  versions['history-local.js']='20261218-south-ballot-control80';
  Object.assign(versions,{'history-legislative.js':'20261218-penghu-precinct1','history-2022.js':'20261218-penghu-precinct1'});
+ Object.assign(versions,{'history-local.js':'20261218-lienchiang-precinct1','history-2022.js':'20261218-lienchiang-precinct1'});
  function createHistoryLoader({loadStyle,loadScript,getView,getCandidates=()=>null,preloadScripts=()=>{},getByElectionCore=()=>null,fetchByElection=(url,options)=>globalThis.fetch(url,options)}){
   let pending=null,trendPending=null,candidatePending=null,byPending=null,byCorePending=null,byDataPending=null;
   function load(){

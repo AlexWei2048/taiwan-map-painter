@@ -44,6 +44,13 @@
   snapshotData?.elections?.some(e=>e.office==='township'&&e.coverage==='partial');
  const officeTitle=()=>provinceMode()?'台湾省议员':assemblyOffice()?'“国大代表”':presidentialMode?(governorMode()?'台湾省长':'台湾地区领导人'):titles[kind];
  const wholeScope=()=>governorMode()||provinceMode()?'台湾省':'全台';
+ function appendLocalPrecinctDownload(scope){
+  const archive=HistoryLocal.regularPrecinctDownload(scope);
+  if(!archive)return;
+  const link=document.createElement('a');
+  link.href=archive.path;link.download='';link.textContent=archive.label;
+  el('historyDialogMessage').append(' · '+archive.count+' 个投开票所（跨村合组保留） ',link);
+ }
  function appendContestSource(contest){
   if(!contest?.source_url)return;
   const source=document.createElement('a');
@@ -1973,6 +1980,7 @@
    if(contest?.election_date)el('historyDialogMessage').append(' · 投票日期 '+contest.election_date);
    if(contest?.source_url)appendContestSource(contest);
   }
+  if(!legislativeMode&&!presidentialMode)appendLocalPrecinctDownload({year:actualYear,office:kind,county:f.county,area:f.name});
   renderDialogScope(f,district);
   if(provinceMode()){
    const c=snapshotData.contests.find(c=>c.electorate==='regional'&&c.county_name===f.county),p=scale==='town'?snapshotData.townProfiles.find(p=>p.county===f.county&&p.town===f.name):c,fmt=v=>Number.isSafeInteger(v)?v.toLocaleString('zh-CN'):'—';
@@ -2074,6 +2082,9 @@
   }
   if(contest.reserved_seats_method==='statutory')el('historyDialogMessage').append(' · 妇保按当届规定计算');
   if(contest.source_url)appendContestSource(contest);
+  if(!legislativeMode&&!presidentialMode&&contest.election_id==='1993-mayor'){
+   appendLocalPrecinctDownload({year:contestYear(contest),office:'mayor',county:norm(contest.county_name),area:norm(contest.district_name)});
+  }
   for(const r of [...rows].sort((a,b)=>b.votes-a.votes)){
    appendDialogCandidateRow(body,{number:r.ballot_number,name:normCandidate(r.candidate_name),gender:norm(r.gender),incumbent:r.incumbent_at_election,party:normalizeParty(r.party_name),votes:r.votes,share:Number.isFinite(r.vote_share)?r.vote_share:null,officialWinner:r.elected_official===true});
   }
