@@ -57,11 +57,39 @@ function keelungScopeEvidence(s,u,e,id){
  const d=scope.depts[Number(m[1])],v=d?.lis[Number(m[2])],z=v?.tboxs[Number(m[3])];
  return d?.deptCode===u.cecTownId&&v?.liCode===u.cecVillageId&&v?.liName===u.nameOfficial&&z?.tboxNo===id&&z.ScopeLiName===v.liName&&z.neighbor===e.neighborhoodsOfficial;
 }
+// A village opening return never inherits a later township-only recount.
+function datongVersionParents(s,c,units,roster,parent){
+ const id='township:10002:10002110',authority='https://www.judicial.gov.tw/tw/cp-1888-1662615-e4bea-1.html';
+ if(s.year!==2026||s.electionDate!=='2026-11-28'||s.office!=='township'||s.ballot!=='regional'||s.countyCode!=='10002'||c.contest_id!==id||
+  c.turnout_source?.kind!=='court_recount_with_prior_cec_overview')return null;
+ const meta=c.turnout_source,proof=parent.provenance?.datongCourtRecount20261207;
+ const evidence=read('sources/history-expansion/research/2026-datong-recount/evidence.json',p=>JSON.parse(fs.readFileSync(p)));
+ const previous={valid_votes:3870,invalid_votes:66,ballots_cast:3936,registered_voters:4796};
+ const current={valid_votes:3866,invalid_votes:70,ballots_cast:3936,registered_voters:4796};
+ const legalStations=Array.from({length:10},(_,i)=>String(420+i).padStart(4,'0'));
+ const actual=units.flatMap(x=>x.stationIds||[]).sort();
+ if(evidence.contestId!==id||evidence.source?.url!==authority||evidence.source?.date!=='2026-12-07'||
+  evidence.source.precinctCount!==10||evidence.source.precinctFirst!==420||evidence.source.precinctLast!==429||
+  proof?.researchPR!==377||proof.source?.url!==authority||proof.source?.date!=='2026-12-07'||
+  meta.url!==authority||meta.sourceDate!=='2026-12-07'||meta.commissionRevisionPending!==true||
+  units.length!==10||units.some(x=>x.unitType!=='village'||x.townCode!=='10002110'||x.sourceGrain!=='explicit_station_village_mapping'||x.stationIds?.length!==1)||
+  actual.length!==legalStations.length||legalStations.some((x,i)=>x!==actual[i])||
+  fields.some(k=>c[k]!==current[k]||meta.priorValues?.[k]!==previous[k]||evidence.turnout?.prior?.[k]!==previous[k]||
+   evidence.turnout?.recount?.[k]!==current[k]||proof.priorTurnout?.[k]!==previous[k]||proof.recountTurnout?.[k]!==current[k]))return null;
+ const votes={'1':1934,'2':1936}, now={'1':1932,'2':1934};
+ if(roster.length!==2||new Set(roster.map(r=>String(r.ballot_number))).size!==2||roster.some(r=>{
+  const n=String(r.ballot_number),v=evidence.candidates?.find(x=>String(x.ballotNumber)===n),p=proof.changes?.find(x=>x.id===r.candidate_id);
+  return !Object.hasOwn(votes,n)||r.votes!==now[n]||r.elected_official!==(n==='2')||
+   v?.priorVotes!==votes[n]||v.recountVotes!==now[n]||v.electedUnchangedValue!==r.elected_official||
+   p?.before!==votes[n]||p.after!==now[n]||p.elected!==r.elected_official;
+ }))return null;
+ return {profile:previous,votes,metadata:{scope:id,villageVersion:'opening_count',townshipVersion:'court_recount',source:authority,stationCount:10,precinctRecountAvailable:false}};
+}
 function reconcile(s){
  const localContest=s.year===2026&&['council','township'].includes(s.office)||s.year===2022&&s.office==='township';
  const localMayor=s.office==='mayor'&&(s.year===2026||s.countyCode==='10020'&&s.year===2022||s.countyCode==='10015'&&s.year===2014);
  const candidates=new Map(s.candidates.map(c=>[c.id,String(c.number)]));
- const groups=new Map(),issues=[],seen=new Set();let checks=0;
+ const groups=new Map(),issues=[],versions=[],seen=new Set();let checks=0;
  const record=(scope,rows,profile,votes)=>{
   const result=compare(rows,candidates,profile,votes);checks+=result.checks;
   issues.push(...result.issues.map(i=>({scope,...i})));
@@ -100,7 +128,11 @@ function reconcile(s){
    const official=new Map(roster.map(r=>[r.candidacy_id,r.ballot_number]));
    for(const u of units)if(u.votes.length!==official.size||u.votes.some(([id])=>!official.has(id)||candidates.get(id)!==official.get(id)))
     issues.push({scope:u.id,field:'candidate_roster',state:'conflict'});
-   record(c.contest_id,units,c,Object.fromEntries(roster.map(r=>[r.ballot_number,r.votes])));
+   const splitVersion=datongVersionParents(s,c,units,roster,parent);
+   if(splitVersion){
+    record(c.contest_id,units,splitVersion.profile,splitVersion.votes);
+    versions.push(splitVersion.metadata);
+   }else record(c.contest_id,units,c,Object.fromEntries(roster.map(r=>[r.ballot_number,r.votes])));
    if(s.office!=='council')continue;
    const towns=new Map(units.map(u=>[u.townOfficial,u.town]));
    const split=parent.rows.filter(r=>r.level==='town'&&official.has(r.candidateId)).map(r=>({...r,town:towns.get(r.town)||r.town}));
@@ -143,6 +175,6 @@ function reconcile(s){
   const key=s.countyCode.slice(0,2)+':'+s.countyCode.slice(2)+':00:000';
   record(s.county,s.units,profiles.get(key),s.office==='legislative'&&s.ballot==='regional'?null:votes.get(key));
  }
- return {checks,issues};
+ return {checks,issues,...(versions.length?{versions}:{})};
 }
-module.exports={compare,reconcile};
+module.exports={compare,reconcile,datongVersionParents};

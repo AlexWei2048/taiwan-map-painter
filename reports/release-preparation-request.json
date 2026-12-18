@@ -1,12 +1,16 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "20261219-datong-court-versioned",
+  "reviewRevision": "20261219-datong-court-versioned-reconcile1",
   "release": "release/20261219-datong-court-versioned",
   "base": "b72075ae551a0c75baa1a25b2875d3addf3ce69d",
   "acceptedCandidates": [
     {
       "commit": "d0211c6ef05d708f487e6549dfc8d3983d96021f",
       "scope": "#377/#392 court recount totals only, one Datong contest and two candidate and presentation rows; township 3866 valid / 70 invalid, same turnout and winner. Preserve opening village rows, label scope in views and exports. Update only required shared history-snapshot pointers after proving all other scope rows unchanged."
+    },
+    {
+      "commit": "d0211c6ef05d708f487e6549dfc8d3983d96021f",
+      "scope": "Strict scoped reconciliation separately compares 10 exact opening stations to pinned initial CEC results and verifies exact court totals, scope and winner. Negative tests reject tampering, missing proof and wrong precincts; preserve verification for all other places."
     }
   ],
   "remaining": [
