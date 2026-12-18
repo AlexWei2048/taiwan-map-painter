@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "status": "candidate_pending_release",
+  "taskId": "4e3078c22863a398bb739685",
+  "researchPR": 637,
+  "researchHead": "f43df40beaf0b2603ac7e781c4a3acd14f1998e9",
+  "base": "152128769383da17ed8248402c62b6c5d9e79602",
+  "electionDate": "1998-01-24",
+  "office": "council",
+  "ballot": "regional",
+  "county": "新竹縣",
+  "district": 8,
+  "candidate": {"rawName": "余添棟", "number": 17, "id": "1998-council:新竹县:regional:第8选举区:17", "votes": 3146},
+  "decision": {"field": "incumbent_at_election", "priorRuntime": false, "candidateRuntime": true, "cecRawValueRetained": false, "termStart": "1994-03-01", "termEnd": "1998-03-01", "method": "前届议会正式具名任期跨越投票日，县志正文和同期质询目录旁证；不以当选史倒推"},
+  "evidence": [
+    {"id": "official13", "url": "https://www.hcc.gov.tw/history-member-detail?C=15&program=191", "locator": "第13屆任期及余添棟名册条", "sha256": "e628d6479121e49c929c3f4ca2ce59aa3f415e1419b7fb8cf463ff923d3e7ca2", "format": "HTML capture"},
+    {"id": "countyOriginal", "url": "https://www.hchcc.gov.tw/Tw/common/Downloader?id=60d323ae-0baa-40b7-b020-2a25c29f69b8", "locator": "PDF 77／印76，第13屆任期及余添棟；PDF 245 印244 为选举转录，不作独立任职证据", "sha256": "3d9e9d18d1eed043b659cc211281afdedd9539e59c7f1eaca1ccae6ce1e6e6a3", "format": "PDF"},
+    {"id": "official14", "url": "https://www.hcc.gov.tw/history-member-detail?C=16&program=191", "locator": "第14屆任期及余添棟名册条，身份交叉，不单独用于推定现任", "sha256": "9c189865b4bc824b90ee6b912cb0f3dc3ab5960b4974d14b1440cad9c0d3ec30", "format": "HTML capture"},
+    {"id": "journal", "locator": "014c-13-08-060100-0105 印453 1997-11-06", "status": "prior indexed record only; original image not recovered"}
+  ],
+  "primary": {"cec": {"status": "record", "value": false, "scope": "bytes retained in production source snapshot"}, "nccu": {"status": "record", "value": null, "scope": "竹东三重里逐所票，只核候选身份与票种，不提供现任"}, "taiwanvotes": {"status": "unchecked", "value": null}},
+  "productionRaw": {"file": "assets/history-local-1998.json", "sha256": "b355cc46b58fb106aeb4d40075918cf000336113e7b4acc91409441b36237072", "comparedWithCurrentPages": true, "changes": 0},
+  "scope": {"netCandidateAttributes": 1, "runtimeMirrors": 2, "votes": 0, "pollStatistics": 0, "geography": 0, "zhengAlreadyReleased": 892, "downloadAlreadyReleased": 1031, "closeResearchPR": false},
+  "limitations": ["网页索引 OCR 将余添棟误识为余添榮；以重新取得的原 PDF 与议会名册原文为准", "未取得投票日当天任免异动原件", "县级任务及其余统计、映射不在验收范围"]
+}
