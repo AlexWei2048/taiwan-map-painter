@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "sourcePullRequest": 379,
+  "sourceHead": "c6151a797beab7f0d341decdc6a7891da4cfa1c8",
+  "electionDate": "2020-01-11",
+  "county": "澎湖县",
+  "publishedMainWhenChecked": "75635b5a74ef0c2a3a9d094f9500dd737364add3",
+  "existingPublishedFiles": [
+    {
+      "path": "assets/village-precincts/2020-president-regional.json",
+      "gitBlob": "4464bc0b056477d98c91a91fcc64f50cc2fe034c",
+      "publicMatch": true
+    },
+    {
+      "path": "assets/historical-election-returns/2020-penghu-legislative-regional.json",
+      "gitBlob": "bb30e124fb8938e43434f3d59a97d8c56bcfbd99",
+      "publicMatch": true
+    }
+  ],
+  "evidence": [
+    {
+      "ballot": "president",
+      "file": "sources/history-expansion/research/2020-penghu-local-election-night/original/president.pdf",
+      "pdfSha256": "77ca4fbad83b28b9cecdd2f5a276c51fa567dc1d1da67a93a83b19a560d673b6",
+      "originalUrl": "https://web.cec.gov.tw/api/file/265b69fb-c7f4-484c-b1e0-122e4a123cf4.pdf",
+      "pages": "1县，2–7乡市及逐所"
+    },
+    {
+      "ballot": "regional",
+      "file": "sources/history-expansion/research/2020-penghu-local-election-night/original/regional.pdf",
+      "pdfSha256": "098d316172eb5d037ec86355cf94bb3ef76341fa283c61b3875043c935bcce2d",
+      "originalUrl": "https://web.cec.gov.tw/api/file/d50b1ff2-547e-4187-a489-f3f3fd05a3da.pdf",
+      "pages": "1县，2–7乡市及逐所"
+    }
+  ],
+  "replay": {
+    "ballotRows": 238,
+    "candidateCellsMatched": 714,
+    "coreStatisticsMatched": 952,
+    "newOnlineElectionValues": 0,
+    "nationwideFileCacheKey": "10:016",
+    "test": "python sources/history-expansion/research/2020-penghu-local-election-night/verify-published.py <directory-containing-president-and-regional-pdf> assets/village-precincts/2020-president-regional.json assets/historical-election-returns/2020-penghu-legislative-regional.json"
+  },
+  "disposition": "两票种的逐所候选票与四项统计已经在正式资产并线上匹配；本批只准备补存尚缺县选委会领导人原表与复验脚本。不改变票数、边界、辖邻，不结案整项，待正式归档再复核结案资格。"
+}

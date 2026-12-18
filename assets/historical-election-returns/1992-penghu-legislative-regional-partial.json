@@ -1,0 +1,465 @@
+{
+  "schemaVersion": 1,
+  "electionDate": "1992-12-19",
+  "office": "legislative",
+  "ballot": "regional",
+  "county": "澎湖县",
+  "countyCoverage": "partial",
+  "level": "polling-place",
+  "scopeNote": "仅覆盖白沙、西屿、望安、七美四乡。未导入马公、湖西，不是县级逐所全表；不含村里汇总、所辖范围或逐所投票统计。",
+  "sources": {
+    "newspaper": {
+      "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199212/pb19921220_03.jpg",
+      "printedPage": 3,
+      "sha256": "4f5d15e3acdad033cc55908f2696494cccd5dd4e61687d0f4ac3aad878ee82f6",
+      "locator": "《建國日報》1992-12-20 第3版，澎湖縣第二屆立法委員選舉得票統計表，第66–107所；66所第三栏据#615重读为21。"
+    },
+    "magazine": {
+      "url": "https://ens.phlib.nat.gov.tw/df_ufiles/rb/rb19930115_126/rb19930115_19.jpg",
+      "printedPage": 19,
+      "sha256": "2022740107f33e703eea55882b9b41cc0e554ca7a32dc6fe144beadc7b7fb3a8",
+      "locator": "《路與橋》第126期（1993-01-15），印19页中栏末段及右栏，第66–107所；两同期转载未证明上游独立。"
+    },
+    "townControl": {
+      "url": "https://vote.nccu.edu.tw/cec/vote31.asp?pass1=J9AA%3AI%3E%3A9%3E88888888",
+      "formalFile": "assets/history-legislative-1992-local.json",
+      "locator": "ballots.regional.districts：澎湖县，四乡三候选人票。"
+    }
+  },
+  "candidates": [
+    {
+      "number": 1,
+      "nameAsPrinted": "林炳坤"
+    },
+    {
+      "number": 2,
+      "nameAsPrinted": "陳癸淼"
+    },
+    {
+      "number": 3,
+      "nameAsPrinted": "顏明聖"
+    }
+  ],
+  "precincts": [
+    {
+      "station": "0066",
+      "town": "白沙乡",
+      "scope": "polling-place-only",
+      "votes": [
+        167,
+        120,
+        21
+      ]
+    },
+    {
+      "station": "0067",
+      "town": "白沙乡",
+      "scope": "polling-place-only",
+      "votes": [
+        273,
+        115,
+        16
+      ]
+    },
+    {
+      "station": "0068",
+      "town": "白沙乡",
+      "scope": "polling-place-only",
+      "votes": [
+        39,
+        23,
+        1
+      ]
+    },
+    {
+      "station": "0069",
+      "town": "白沙乡",
+      "scope": "polling-place-only",
+      "votes": [
+        56,
+        25,
+        2
+      ]
+    },
+    {
+      "station": "0070",
+      "town": "白沙乡",
+      "scope": "polling-place-only",
+      "votes": [
+        102,
+        87,
+        8
+      ]
+    },
+    {
+      "station": "0071",
+      "town": "白沙乡",
+      "scope": "polling-place-only",
+      "votes": [
+        63,
+        72,
+        8
+      ]
+    },
+    {
+      "station": "0072",
+      "town": "白沙乡",
+      "scope": "polling-place-only",
+      "votes": [
+        52,
+        60,
+        5
+      ]
+    },
+    {
+      "station": "0073",
+      "town": "白沙乡",
+      "scope": "polling-place-only",
+      "votes": [
+        402,
+        484,
+        88
+      ]
+    },
+    {
+      "station": "0074",
+      "town": "白沙乡",
+      "scope": "polling-place-only",
+      "votes": [
+        82,
+        106,
+        9
+      ]
+    },
+    {
+      "station": "0075",
+      "town": "白沙乡",
+      "scope": "polling-place-only",
+      "votes": [
+        179,
+        229,
+        31
+      ]
+    },
+    {
+      "station": "0076",
+      "town": "白沙乡",
+      "scope": "polling-place-only",
+      "votes": [
+        194,
+        245,
+        55
+      ]
+    },
+    {
+      "station": "0077",
+      "town": "白沙乡",
+      "scope": "polling-place-only",
+      "votes": [
+        362,
+        239,
+        6
+      ]
+    },
+    {
+      "station": "0078",
+      "town": "白沙乡",
+      "scope": "polling-place-only",
+      "votes": [
+        195,
+        259,
+        10
+      ]
+    },
+    {
+      "station": "0079",
+      "town": "白沙乡",
+      "scope": "polling-place-only",
+      "votes": [
+        46,
+        62,
+        2
+      ]
+    },
+    {
+      "station": "0080",
+      "town": "白沙乡",
+      "scope": "polling-place-only",
+      "votes": [
+        55,
+        29,
+        2
+      ]
+    },
+    {
+      "station": "0081",
+      "town": "西屿乡",
+      "scope": "polling-place-only",
+      "votes": [
+        94,
+        47,
+        12
+      ]
+    },
+    {
+      "station": "0082",
+      "town": "西屿乡",
+      "scope": "polling-place-only",
+      "votes": [
+        162,
+        73,
+        27
+      ]
+    },
+    {
+      "station": "0083",
+      "town": "西屿乡",
+      "scope": "polling-place-only",
+      "votes": [
+        172,
+        234,
+        79
+      ]
+    },
+    {
+      "station": "0084",
+      "town": "西屿乡",
+      "scope": "polling-place-only",
+      "votes": [
+        68,
+        111,
+        3
+      ]
+    },
+    {
+      "station": "0085",
+      "town": "西屿乡",
+      "scope": "polling-place-only",
+      "votes": [
+        180,
+        134,
+        63
+      ]
+    },
+    {
+      "station": "0086",
+      "town": "西屿乡",
+      "scope": "polling-place-only",
+      "votes": [
+        30,
+        23,
+        6
+      ]
+    },
+    {
+      "station": "0087",
+      "town": "西屿乡",
+      "scope": "polling-place-only",
+      "votes": [
+        123,
+        169,
+        46
+      ]
+    },
+    {
+      "station": "0088",
+      "town": "西屿乡",
+      "scope": "polling-place-only",
+      "votes": [
+        63,
+        60,
+        17
+      ]
+    },
+    {
+      "station": "0089",
+      "town": "西屿乡",
+      "scope": "polling-place-only",
+      "votes": [
+        168,
+        138,
+        48
+      ]
+    },
+    {
+      "station": "0090",
+      "town": "西屿乡",
+      "scope": "polling-place-only",
+      "votes": [
+        387,
+        303,
+        74
+      ]
+    },
+    {
+      "station": "0091",
+      "town": "西屿乡",
+      "scope": "polling-place-only",
+      "votes": [
+        178,
+        298,
+        17
+      ]
+    },
+    {
+      "station": "0092",
+      "town": "西屿乡",
+      "scope": "polling-place-only",
+      "votes": [
+        295,
+        277,
+        25
+      ]
+    },
+    {
+      "station": "0093",
+      "town": "望安乡",
+      "scope": "polling-place-only",
+      "votes": [
+        53,
+        129,
+        23
+      ]
+    },
+    {
+      "station": "0094",
+      "town": "望安乡",
+      "scope": "polling-place-only",
+      "votes": [
+        29,
+        153,
+        13
+      ]
+    },
+    {
+      "station": "0095",
+      "town": "望安乡",
+      "scope": "polling-place-only",
+      "votes": [
+        23,
+        42,
+        16
+      ]
+    },
+    {
+      "station": "0096",
+      "town": "望安乡",
+      "scope": "polling-place-only",
+      "votes": [
+        46,
+        72,
+        4
+      ]
+    },
+    {
+      "station": "0097",
+      "town": "望安乡",
+      "scope": "polling-place-only",
+      "votes": [
+        276,
+        292,
+        65
+      ]
+    },
+    {
+      "station": "0098",
+      "town": "望安乡",
+      "scope": "polling-place-only",
+      "votes": [
+        4,
+        19,
+        0
+      ]
+    },
+    {
+      "station": "0099",
+      "town": "望安乡",
+      "scope": "polling-place-only",
+      "votes": [
+        61,
+        66,
+        10
+      ]
+    },
+    {
+      "station": "0100",
+      "town": "望安乡",
+      "scope": "polling-place-only",
+      "votes": [
+        21,
+        18,
+        6
+      ]
+    },
+    {
+      "station": "0101",
+      "town": "望安乡",
+      "scope": "polling-place-only",
+      "votes": [
+        114,
+        27,
+        1
+      ]
+    },
+    {
+      "station": "0102",
+      "town": "七美乡",
+      "scope": "polling-place-only",
+      "votes": [
+        74,
+        63,
+        2
+      ]
+    },
+    {
+      "station": "0103",
+      "town": "七美乡",
+      "scope": "polling-place-only",
+      "votes": [
+        134,
+        89,
+        7
+      ]
+    },
+    {
+      "station": "0104",
+      "town": "七美乡",
+      "scope": "polling-place-only",
+      "votes": [
+        73,
+        129,
+        4
+      ]
+    },
+    {
+      "station": "0105",
+      "town": "七美乡",
+      "scope": "polling-place-only",
+      "votes": [
+        59,
+        61,
+        8
+      ]
+    },
+    {
+      "station": "0106",
+      "town": "七美乡",
+      "scope": "polling-place-only",
+      "votes": [
+        63,
+        84,
+        5
+      ]
+    },
+    {
+      "station": "0107",
+      "town": "七美乡",
+      "scope": "polling-place-only",
+      "votes": [
+        220,
+        237,
+        17
+      ]
+    }
+  ]
+}

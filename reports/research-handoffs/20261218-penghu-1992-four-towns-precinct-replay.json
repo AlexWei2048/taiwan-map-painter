@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "electionDate": "1992-12-19",
+  "scope": "仅覆盖白沙、西屿、望安、七美四乡。未导入马公、湖西，不是县级逐所全表；不含村里汇总、所辖范围或逐所投票统计。",
+  "currentBase": "75635b5a74ef0c2a3a9d094f9500dd737364add3",
+  "candidate": "assets/historical-election-returns/1992-penghu-legislative-regional-partial.json",
+  "researchHeads": [
+    {
+      "pr": 614,
+      "head": "e86f67a31a955c594555504c3836bfba1ce1046e"
+    },
+    {
+      "pr": 615,
+      "head": "afd4f785bf7d16efbabc799cf74009af00fd77db"
+    },
+    {
+      "pr": 619,
+      "head": "cd65810ffd10dacaa4f178e2fa6824fe84d30646"
+    }
+  ],
+  "evidenceChecks": {
+    "sameValueStationCells": 126,
+    "precincts": 42,
+    "towns": 4,
+    "formalTownCandidateCells": 12,
+    "independentUpstreamsForPress": false,
+    "newTurnoutFields": 0
+  },
+  "excluded": [
+    {
+      "town": "马公市",
+      "station": "0022",
+      "candidate": 1,
+      "newspaper": 258,
+      "magazine": 285,
+      "reason": "两原件异文，258与政大乡级及县级合计相符，但缺选委会逐所原表；整个马公未纳入本批。"
+    },
+    {
+      "town": "湖西乡",
+      "station": null,
+      "candidate": 2,
+      "formal": 3906,
+      "pressStationSum": 3907,
+      "reason": "差1票无法定位，不分配；整个湖西未纳入本批。"
+    }
+  ]
+}
