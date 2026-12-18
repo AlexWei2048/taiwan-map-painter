@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "status": "candidate_only_use_original_reporting_grain",
+  "researchPR": 873,
+  "parentResearchHead": "284f0e4dad8af4afcd24830d82387af3abb6393e",
+  "baselineMain": "bb9bbd2fff637dba370366492ae85c8073a168aa",
+  "auditFile": "grain-review.json",
+  "auditSha256": "cdb6a62cdbbfde47ae57d6a5531fe3aebcd5d562dd04174275eee7c6d463cbd7",
+  "retainedGroups": 2,
+  "reportingStatsProposed": 8,
+  "alreadyPublishedPrecinctVotes": 5,
+  "newPrecinctVotes": 0,
+  "legalGeometryRequested": false,
+  "otherThirtyTwo": "Mixed print granularity only; no conversion to one original reporting group.",
+  "candidates": [
+    {
+      "researchLocator": [
+        "scoped-variants.ndjson",
+        1
+      ],
+      "ballot": "plains",
+      "contest": "council:10009:07",
+      "town": "西螺鎮",
+      "researchMembers": [
+        "七座里",
+        "公舘里"
+      ],
+      "classification": "potential_standalone_original_reporting_unit",
+      "originalLabels": [
+        {
+          "station": "0412",
+          "label": "七座里、公館里",
+          "source": [
+            {
+              "table": "縣表3-2",
+              "firstPdfPage": 93,
+              "lastPdfPage": 93,
+              "station": "0412"
+            },
+            [
+              "七座里、公館里"
+            ]
+          ]
+        }
+      ],
+      "currentReportingOverlap": [],
+      "positiveStationsOutside": [],
+      "variantScopeEvidence": [
+        {
+          "name": "七座里",
+          "code": "026",
+          "station": "0412",
+          "scope": "七座里",
+          "neighbor": "七座里"
+        },
+        {
+          "name": "公舘里",
+          "code": "027",
+          "station": "0412",
+          "scope": "公舘里平地原住民議員異動至本所",
+          "neighbor": "公舘里平地原住民議員異動至本所"
+        }
+      ],
+      "candidateStatistics": {
+        "registered_voters": 2,
+        "ballots_cast": 1,
+        "valid_votes": 1,
+        "invalid_votes": 0
+      },
+      "candidateVoteControls": {
+        "council:10009:07:002": 0,
+        "council:10009:07:001": 1,
+        "council:10009:07:003": 0
+      },
+      "maySplit": false,
+      "mayTreatAsAdditionalVotes": false
+    },
+    {
+      "researchLocator": [
+        "scoped-variants.ndjson",
+        2
+      ],
+      "ballot": "mountain",
+      "contest": "council:10009:08",
+      "town": "元長鄉",
+      "researchMembers": [
+        "瓦磘村",
+        "鹿北村"
+      ],
+      "classification": "potential_standalone_original_reporting_unit",
+      "originalLabels": [
+        {
+          "station": "0226",
+          "label": "鹿北村、瓦磘村",
+          "source": [
+            {
+              "table": "縣表3-2",
+              "firstPdfPage": 111,
+              "lastPdfPage": 111,
+              "station": "0226"
+            },
+            [
+              "鹿北村、瓦磘村"
+            ]
+          ]
+        }
+      ],
+      "currentReportingOverlap": [],
+      "positiveStationsOutside": [],
+      "variantScopeEvidence": [
+        {
+          "name": "鹿北村",
+          "code": "016",
+          "station": "0226",
+          "scope": "鹿北村",
+          "neighbor": "鹿北村"
+        },
+        {
+          "name": "瓦磘村",
+          "code": "018",
+          "station": "0226",
+          "scope": "瓦磘村山地原住民議員異動至本所",
+          "neighbor": "瓦磘村山地原住民議員異動至本所"
+        }
+      ],
+      "candidateStatistics": {
+        "registered_voters": 5,
+        "ballots_cast": 4,
+        "valid_votes": 4,
+        "invalid_votes": 0
+      },
+      "candidateVoteControls": {
+        "council:10009:08:004": 0,
+        "council:10009:08:002": 3,
+        "council:10009:08:003": 1,
+        "council:10009:08:001": 0
+      },
+      "maySplit": false,
+      "mayTreatAsAdditionalVotes": false
+    }
+  ]
+}

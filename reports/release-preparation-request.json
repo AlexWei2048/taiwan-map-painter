@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "20261218-taipei-indigenous-831-original-statistics",
-  "release": "release/20261218-taipei-indigenous-831-original-statistics",
-  "base": "bb9bbd2fff637dba370366492ae85c8073a168aa",
+  "reviewRevision": "20261218-yunlin-indigenous-873-and-taipei-closure",
+  "release": "release/20261218-yunlin-indigenous-873-and-taipei-closure",
+  "base": "51050429b03840efec8cffebbf26cc850dcbfadb",
   "acceptedCandidates": [
     {
-      "commit": "623c81cd5fd51c0763c0d7873d0c0e97203c5fce",
-      "scope": "#831 新增台北平地第7区、山地第8区原印正值统计单位21组84项，19组跨里保留；逐所145张有效票已上线，不重导，8个旧原印零保留。"
+      "commit": "0c9079163642b930f1dd3abdb7bdd7629a633afd",
+      "scope": "#873 云林西螺平地0412、元长山地0226 两组原印合报8项；已有5有效票不重导，不拆分；32个不同粒度算术汇总保留研究。"
     },
     {
-      "commit": "72b3a5db735842fda9ac050935609de9c435300e",
-      "scope": "#871 已完整归档，七组28项既已发布、两同值证据和两合报口径已核；只提交受控结案回执。"
+      "commit": "623c81cd5fd51c0763c0d7873d0c0e97203c5fce",
+      "scope": "#831 两批已上线29组116项原印统计、12个原研究档均同字节，其余为已覆盖或有证据排除，仅送受控结案。"
     }
   ],
   "remaining": [
-    "历史精确边界、行政码与运行时村里着色不在本次原印统计范围。",
-    "#831 将以固定原始文件与线上复核另行核对受控结案范围。"
+    "#873 未解决的地区、林边口径及历史地图不关闭；不把5张逐所票计新票。",
+    "云林和台北均不新增村里边界或对跨里票拆分。"
   ]
 }

@@ -1,0 +1,3458 @@
+{
+  "schemaVersion": 1,
+  "baselineMain": "bb9bbd2fff637dba370366492ae85c8073a168aa",
+  "fixedResearchHead": "284f0e4dad8af4afcd24830d82387af3abb6393e",
+  "inputSha256": "07011a18e5aad072219218ecc80fb3f3b4913b2ea28c197222d1d9c55ca031c9",
+  "sourceFile": "assets/village-precincts/2026-council-indigenous-11-district-intake.json",
+  "sourceSha256": "efce206f563080321183f757f41839cfb5e1709b5a25ccc978e9787020cdc253",
+  "relevantStationFiles": {
+    "10004:mountain": {
+      "path": "assets/village-precincts/2026-council-mountain-10004.json",
+      "sha256": "b979c2f690b0c8fa47ed870b5aa647fb4c086a65d900040c6995fd49a5545244"
+    },
+    "10004:plains": {
+      "path": "assets/village-precincts/2026-council-plains-10004.json",
+      "sha256": "e24b24d0461efe1cdb570247276699547aebbb312c068f566dbb0b49dfa20e07"
+    },
+    "10008:mountain": {
+      "path": "assets/village-precincts/2026-council-mountain-10008.json",
+      "sha256": "34ed4f80d31f1348f05c1952d01c3c859e5371384cfccb0ba40e9046ef654add"
+    },
+    "10008:plains": {
+      "path": "assets/village-precincts/2026-council-plains-10008.json",
+      "sha256": "2eed4e086a86661b491c659f43a920fb197d51d06ac9ed18a72f73a22d0d5125"
+    },
+    "10009:mountain": {
+      "path": "assets/village-precincts/2026-council-mountain-10009.json",
+      "sha256": "56f104453b4a248b094d72b8105f6319e94c1ef2a26dc1337e0ef5473b1a27ba"
+    },
+    "10009:plains": {
+      "path": "assets/village-precincts/2026-council-plains-10009.json",
+      "sha256": "e78beec8a60a5a38b10bcf6c46e4aa021f822797b728cb30376906e73e26e9bf"
+    },
+    "10010:mountain": {
+      "path": "assets/village-precincts/2026-council-mountain-10010.json",
+      "sha256": "6a4b6e72e7dae80e5ea1932c7984efef3ad55cd19f6e30c684004a350e874a6c"
+    },
+    "10017:mountain": {
+      "path": "assets/village-precincts/2026-council-mountain-10017.json",
+      "sha256": "87220bd660a9029460f69fa2c2bf817410e3c53fa6fe999d90f15808dbeb0a05"
+    },
+    "10017:plains": {
+      "path": "assets/village-precincts/2026-council-plains-10017.json",
+      "sha256": "132f6440c6cb512dbe4689b426be0440b08ba6c92f983cb1f80fc0cc4efb53d6"
+    }
+  },
+  "scopedVariantSha256": "2b00c4fe4207442a321be8b6c0a2e4b1175fad0c124904b338b0a89f669525a9",
+  "groups": 34,
+  "stationControls": 155,
+  "classification": {
+    "arithmetic_rollup_of_different_original_station_scopes": 32,
+    "potential_standalone_original_reporting_unit": 2
+  },
+  "scopeRecords": [
+    {
+      "researchLocator": [
+        "additional-counties.ndjson",
+        4
+      ],
+      "ballot": "plains",
+      "contest": "council:10004:12",
+      "town": "竹東鎮",
+      "researchMembers": [
+        "中山里",
+        "東華里"
+      ],
+      "classification": "arithmetic_rollup_of_different_original_station_scopes",
+      "originalLabels": [
+        {
+          "station": "0169",
+          "label": "東華里、中山里",
+          "source": [
+            {
+              "sheet": "第12選舉區",
+              "row": 177,
+              "continuationRows": [
+                178
+              ]
+            },
+            [
+              "東華里、",
+              "中山里"
+            ]
+          ]
+        },
+        {
+          "station": "0170",
+          "label": "中山里",
+          "source": [
+            {
+              "sheet": "第12選舉區",
+              "row": 179,
+              "continuationRows": []
+            },
+            [
+              "中山里"
+            ]
+          ]
+        },
+        {
+          "station": "0172",
+          "label": "東華里",
+          "source": [
+            {
+              "sheet": "第12選舉區",
+              "row": 181,
+              "continuationRows": []
+            },
+            [
+              "東華里"
+            ]
+          ]
+        }
+      ],
+      "currentReportingOverlap": [],
+      "positiveStationsOutside": [],
+      "variantScopeEvidence": [],
+      "candidateStatistics": {
+        "valid_votes": 4,
+        "invalid_votes": 1,
+        "ballots_cast": 5,
+        "registered_voters": 10
+      },
+      "candidateVoteControls": {
+        "council:10004:12:002": 2,
+        "council:10004:12:001": 2
+      },
+      "maySplit": false,
+      "mayTreatAsAdditionalVotes": false
+    },
+    {
+      "researchLocator": [
+        "additional-counties.ndjson",
+        5
+      ],
+      "ballot": "plains",
+      "contest": "council:10004:12",
+      "town": "竹東鎮",
+      "researchMembers": [
+        "二重里",
+        "柯湖里"
+      ],
+      "classification": "arithmetic_rollup_of_different_original_station_scopes",
+      "originalLabels": [
+        {
+          "station": "0209",
+          "label": "二重里",
+          "source": [
+            {
+              "sheet": "第12選舉區",
+              "row": 220,
+              "continuationRows": []
+            },
+            [
+              "二重里"
+            ]
+          ]
+        },
+        {
+          "station": "0210",
+          "label": "二重里",
+          "source": [
+            {
+              "sheet": "第12選舉區",
+              "row": 221,
+              "continuationRows": []
+            },
+            [
+              "二重里"
+            ]
+          ]
+        },
+        {
+          "station": "0211",
+          "label": "二重里",
+          "source": [
+            {
+              "sheet": "第12選舉區",
+              "row": 222,
+              "continuationRows": []
+            },
+            [
+              "二重里"
+            ]
+          ]
+        },
+        {
+          "station": "0212",
+          "label": "二重里",
+          "source": [
+            {
+              "sheet": "第12選舉區",
+              "row": 223,
+              "continuationRows": []
+            },
+            [
+              "二重里"
+            ]
+          ]
+        },
+        {
+          "station": "0213",
+          "label": "二重里",
+          "source": [
+            {
+              "sheet": "第12選舉區",
+              "row": 224,
+              "continuationRows": []
+            },
+            [
+              "二重里"
+            ]
+          ]
+        },
+        {
+          "station": "0214",
+          "label": "二重里",
+          "source": [
+            {
+              "sheet": "第12選舉區",
+              "row": 225,
+              "continuationRows": []
+            },
+            [
+              "二重里"
+            ]
+          ]
+        },
+        {
+          "station": "0215",
+          "label": "二重里",
+          "source": [
+            {
+              "sheet": "第12選舉區",
+              "row": 226,
+              "continuationRows": []
+            },
+            [
+              "二重里"
+            ]
+          ]
+        },
+        {
+          "station": "0216",
+          "label": "柯湖里、二重里",
+          "source": [
+            {
+              "sheet": "第12選舉區",
+              "row": 218,
+              "continuationRows": [
+                219
+              ]
+            },
+            [
+              "柯湖里、",
+              "二重里"
+            ]
+          ]
+        },
+        {
+          "station": "0217",
+          "label": "二重里",
+          "source": [
+            {
+              "sheet": "第12選舉區",
+              "row": 227,
+              "continuationRows": []
+            },
+            [
+              "二重里"
+            ]
+          ]
+        },
+        {
+          "station": "0218",
+          "label": "二重里",
+          "source": [
+            {
+              "sheet": "第12選舉區",
+              "row": 228,
+              "continuationRows": []
+            },
+            [
+              "二重里"
+            ]
+          ]
+        },
+        {
+          "station": "0219",
+          "label": "二重里",
+          "source": [
+            {
+              "sheet": "第12選舉區",
+              "row": 229,
+              "continuationRows": []
+            },
+            [
+              "二重里"
+            ]
+          ]
+        },
+        {
+          "station": "0220",
+          "label": "二重里",
+          "source": [
+            {
+              "sheet": "第12選舉區",
+              "row": 230,
+              "continuationRows": []
+            },
+            [
+              "二重里"
+            ]
+          ]
+        },
+        {
+          "station": "0227",
+          "label": "柯湖里",
+          "source": [
+            {
+              "sheet": "第12選舉區",
+              "row": 237,
+              "continuationRows": []
+            },
+            [
+              "柯湖里"
+            ]
+          ]
+        }
+      ],
+      "currentReportingOverlap": [],
+      "positiveStationsOutside": [],
+      "variantScopeEvidence": [],
+      "candidateStatistics": {
+        "valid_votes": 25,
+        "invalid_votes": 2,
+        "ballots_cast": 27,
+        "registered_voters": 61
+      },
+      "candidateVoteControls": {
+        "council:10004:12:002": 12,
+        "council:10004:12:001": 13
+      },
+      "maySplit": false,
+      "mayTreatAsAdditionalVotes": false
+    },
+    {
+      "researchLocator": [
+        "additional-counties.ndjson",
+        6
+      ],
+      "ballot": "plains",
+      "contest": "council:10004:12",
+      "town": "芎林鄉",
+      "researchMembers": [
+        "永興村",
+        "石潭村"
+      ],
+      "classification": "arithmetic_rollup_of_different_original_station_scopes",
+      "originalLabels": [
+        {
+          "station": "0403",
+          "label": "永興村",
+          "source": [
+            {
+              "sheet": "第12選舉區",
+              "row": 421,
+              "continuationRows": []
+            },
+            [
+              "永興村"
+            ]
+          ]
+        },
+        {
+          "station": "0404",
+          "label": "永興村、石潭村",
+          "source": [
+            {
+              "sheet": "第12選舉區",
+              "row": 422,
+              "continuationRows": [
+                423
+              ]
+            },
+            [
+              "永興村、",
+              "石潭村"
+            ]
+          ]
+        },
+        {
+          "station": "0405",
+          "label": "石潭村",
+          "source": [
+            {
+              "sheet": "第12選舉區",
+              "row": 424,
+              "continuationRows": []
+            },
+            [
+              "石潭村"
+            ]
+          ]
+        }
+      ],
+      "currentReportingOverlap": [],
+      "positiveStationsOutside": [],
+      "variantScopeEvidence": [],
+      "candidateStatistics": {
+        "valid_votes": 4,
+        "invalid_votes": 1,
+        "ballots_cast": 5,
+        "registered_voters": 11
+      },
+      "candidateVoteControls": {
+        "council:10004:12:002": 1,
+        "council:10004:12:001": 3
+      },
+      "maySplit": false,
+      "mayTreatAsAdditionalVotes": false
+    },
+    {
+      "researchLocator": [
+        "additional-counties.ndjson",
+        7
+      ],
+      "ballot": "mountain",
+      "contest": "council:10004:14",
+      "town": "竹東鎮",
+      "researchMembers": [
+        "二重里",
+        "柯湖里"
+      ],
+      "classification": "arithmetic_rollup_of_different_original_station_scopes",
+      "originalLabels": [
+        {
+          "station": "0209",
+          "label": "二重里",
+          "source": [
+            {
+              "sheet": "第14選舉區",
+              "row": 72,
+              "continuationRows": []
+            },
+            [
+              "二重里"
+            ]
+          ]
+        },
+        {
+          "station": "0210",
+          "label": "二重里",
+          "source": [
+            {
+              "sheet": "第14選舉區",
+              "row": 73,
+              "continuationRows": []
+            },
+            [
+              "二重里"
+            ]
+          ]
+        },
+        {
+          "station": "0211",
+          "label": "二重里",
+          "source": [
+            {
+              "sheet": "第14選舉區",
+              "row": 74,
+              "continuationRows": []
+            },
+            [
+              "二重里"
+            ]
+          ]
+        },
+        {
+          "station": "0212",
+          "label": "二重里",
+          "source": [
+            {
+              "sheet": "第14選舉區",
+              "row": 75,
+              "continuationRows": []
+            },
+            [
+              "二重里"
+            ]
+          ]
+        },
+        {
+          "station": "0213",
+          "label": "二重里",
+          "source": [
+            {
+              "sheet": "第14選舉區",
+              "row": 76,
+              "continuationRows": []
+            },
+            [
+              "二重里"
+            ]
+          ]
+        },
+        {
+          "station": "0214",
+          "label": "二重里",
+          "source": [
+            {
+              "sheet": "第14選舉區",
+              "row": 77,
+              "continuationRows": []
+            },
+            [
+              "二重里"
+            ]
+          ]
+        },
+        {
+          "station": "0215",
+          "label": "二重里",
+          "source": [
+            {
+              "sheet": "第14選舉區",
+              "row": 78,
+              "continuationRows": []
+            },
+            [
+              "二重里"
+            ]
+          ]
+        },
+        {
+          "station": "0216",
+          "label": "柯湖里、二重里",
+          "source": [
+            {
+              "sheet": "第14選舉區",
+              "row": 70,
+              "continuationRows": [
+                71
+              ]
+            },
+            [
+              "柯湖里、",
+              "二重里"
+            ]
+          ]
+        },
+        {
+          "station": "0217",
+          "label": "二重里",
+          "source": [
+            {
+              "sheet": "第14選舉區",
+              "row": 79,
+              "continuationRows": []
+            },
+            [
+              "二重里"
+            ]
+          ]
+        },
+        {
+          "station": "0218",
+          "label": "二重里",
+          "source": [
+            {
+              "sheet": "第14選舉區",
+              "row": 80,
+              "continuationRows": []
+            },
+            [
+              "二重里"
+            ]
+          ]
+        },
+        {
+          "station": "0219",
+          "label": "二重里",
+          "source": [
+            {
+              "sheet": "第14選舉區",
+              "row": 81,
+              "continuationRows": []
+            },
+            [
+              "二重里"
+            ]
+          ]
+        },
+        {
+          "station": "0220",
+          "label": "二重里",
+          "source": [
+            {
+              "sheet": "第14選舉區",
+              "row": 82,
+              "continuationRows": []
+            },
+            [
+              "二重里"
+            ]
+          ]
+        },
+        {
+          "station": "0227",
+          "label": "柯湖里",
+          "source": [
+            {
+              "sheet": "第14選舉區",
+              "row": 89,
+              "continuationRows": []
+            },
+            [
+              "柯湖里"
+            ]
+          ]
+        }
+      ],
+      "currentReportingOverlap": [],
+      "positiveStationsOutside": [],
+      "variantScopeEvidence": [],
+      "candidateStatistics": {
+        "valid_votes": 32,
+        "invalid_votes": 1,
+        "ballots_cast": 33,
+        "registered_voters": 89
+      },
+      "candidateVoteControls": {
+        "council:10004:14:002": 17,
+        "council:10004:14:003": 5,
+        "council:10004:14:001": 10
+      },
+      "maySplit": false,
+      "mayTreatAsAdditionalVotes": false
+    },
+    {
+      "researchLocator": [
+        "additional-counties.ndjson",
+        8
+      ],
+      "ballot": "mountain",
+      "contest": "council:10004:14",
+      "town": "北埔鄉",
+      "researchMembers": [
+        "南埔村",
+        "埔尾村"
+      ],
+      "classification": "arithmetic_rollup_of_different_original_station_scopes",
+      "originalLabels": [
+        {
+          "station": "0440",
+          "label": "埔尾村",
+          "source": [
+            {
+              "sheet": "第14選舉區",
+              "row": 117,
+              "continuationRows": []
+            },
+            [
+              "埔尾村"
+            ]
+          ]
+        },
+        {
+          "station": "0441",
+          "label": "埔尾村、南埔村",
+          "source": [
+            {
+              "sheet": "第14選舉區",
+              "row": 115,
+              "continuationRows": [
+                116
+              ]
+            },
+            [
+              "埔尾村、",
+              "南埔村"
+            ]
+          ]
+        },
+        {
+          "station": "0442",
+          "label": "埔尾村",
+          "source": [
+            {
+              "sheet": "第14選舉區",
+              "row": 118,
+              "continuationRows": []
+            },
+            [
+              "埔尾村"
+            ]
+          ]
+        },
+        {
+          "station": "0444",
+          "label": "南埔村",
+          "source": [
+            {
+              "sheet": "第14選舉區",
+              "row": 120,
+              "continuationRows": []
+            },
+            [
+              "南埔村"
+            ]
+          ]
+        }
+      ],
+      "currentReportingOverlap": [],
+      "positiveStationsOutside": [],
+      "variantScopeEvidence": [],
+      "candidateStatistics": {
+        "valid_votes": 13,
+        "invalid_votes": 1,
+        "ballots_cast": 14,
+        "registered_voters": 24
+      },
+      "candidateVoteControls": {
+        "council:10004:14:002": 3,
+        "council:10004:14:003": 8,
+        "council:10004:14:001": 2
+      },
+      "maySplit": false,
+      "mayTreatAsAdditionalVotes": false
+    },
+    {
+      "researchLocator": [
+        "additional-counties.ndjson",
+        9
+      ],
+      "ballot": "mountain",
+      "contest": "council:10010:07",
+      "town": "民雄鄉",
+      "researchMembers": [
+        "中央村",
+        "興中村"
+      ],
+      "classification": "arithmetic_rollup_of_different_original_station_scopes",
+      "originalLabels": [
+        {
+          "station": "0152",
+          "label": "興中村、中央村",
+          "source": [
+            {
+              "sheet": "第7選舉區",
+              "row": 175,
+              "continuationRows": [
+                176
+              ]
+            },
+            [
+              "興中村、",
+              "中央村"
+            ]
+          ]
+        },
+        {
+          "station": "0153",
+          "label": "興中村",
+          "source": [
+            {
+              "sheet": "第7選舉區",
+              "row": 177,
+              "continuationRows": []
+            },
+            [
+              "興中村"
+            ]
+          ]
+        },
+        {
+          "station": "0165",
+          "label": "中央村",
+          "source": [
+            {
+              "sheet": "第7選舉區",
+              "row": 189,
+              "continuationRows": []
+            },
+            [
+              "中央村"
+            ]
+          ]
+        }
+      ],
+      "currentReportingOverlap": [],
+      "positiveStationsOutside": [],
+      "variantScopeEvidence": [],
+      "candidateStatistics": {
+        "valid_votes": 5,
+        "invalid_votes": 0,
+        "ballots_cast": 5,
+        "registered_voters": 12
+      },
+      "candidateVoteControls": {
+        "council:10010:07:001": 5
+      },
+      "maySplit": false,
+      "mayTreatAsAdditionalVotes": false
+    },
+    {
+      "researchLocator": [
+        "additional-counties.ndjson",
+        10
+      ],
+      "ballot": "mountain",
+      "contest": "council:10010:07",
+      "town": "竹崎鄉",
+      "researchMembers": [
+        "灣橋村",
+        "義仁村"
+      ],
+      "classification": "arithmetic_rollup_of_different_original_station_scopes",
+      "originalLabels": [
+        {
+          "station": "0473",
+          "label": "義仁村",
+          "source": [
+            {
+              "sheet": "第7選舉區",
+              "row": 545,
+              "continuationRows": []
+            },
+            [
+              "義仁村"
+            ]
+          ]
+        },
+        {
+          "station": "0474",
+          "label": "灣橋村",
+          "source": [
+            {
+              "sheet": "第7選舉區",
+              "row": 548,
+              "continuationRows": []
+            },
+            [
+              "灣橋村"
+            ]
+          ]
+        },
+        {
+          "station": "0475",
+          "label": "義仁村、灣橋村",
+          "source": [
+            {
+              "sheet": "第7選舉區",
+              "row": 546,
+              "continuationRows": [
+                547
+              ]
+            },
+            [
+              "義仁村、",
+              "灣橋村"
+            ]
+          ]
+        },
+        {
+          "station": "0476",
+          "label": "灣橋村",
+          "source": [
+            {
+              "sheet": "第7選舉區",
+              "row": 549,
+              "continuationRows": []
+            },
+            [
+              "灣橋村"
+            ]
+          ]
+        },
+        {
+          "station": "0477",
+          "label": "灣橋村",
+          "source": [
+            {
+              "sheet": "第7選舉區",
+              "row": 550,
+              "continuationRows": []
+            },
+            [
+              "灣橋村"
+            ]
+          ]
+        },
+        {
+          "station": "0478",
+          "label": "灣橋村",
+          "source": [
+            {
+              "sheet": "第7選舉區",
+              "row": 551,
+              "continuationRows": []
+            },
+            [
+              "灣橋村"
+            ]
+          ]
+        }
+      ],
+      "currentReportingOverlap": [],
+      "positiveStationsOutside": [],
+      "variantScopeEvidence": [],
+      "candidateStatistics": {
+        "valid_votes": 4,
+        "invalid_votes": 0,
+        "ballots_cast": 4,
+        "registered_voters": 20
+      },
+      "candidateVoteControls": {
+        "council:10010:07:001": 4
+      },
+      "maySplit": false,
+      "mayTreatAsAdditionalVotes": false
+    },
+    {
+      "researchLocator": [
+        "additional-counties.ndjson",
+        11
+      ],
+      "ballot": "mountain",
+      "contest": "council:10010:07",
+      "town": "竹崎鄉",
+      "researchMembers": [
+        "復金村",
+        "緞繻村"
+      ],
+      "classification": "arithmetic_rollup_of_different_original_station_scopes",
+      "originalLabels": [
+        {
+          "station": "0494",
+          "label": "復金村",
+          "source": [
+            {
+              "sheet": "第7選舉區",
+              "row": 568,
+              "continuationRows": []
+            },
+            [
+              "復金村"
+            ]
+          ]
+        },
+        {
+          "station": "0495",
+          "label": "復金村、緞繻村",
+          "source": [
+            {
+              "sheet": "第7選舉區",
+              "row": 569,
+              "continuationRows": [
+                570
+              ]
+            },
+            [
+              "復金村、",
+              "緞繻村"
+            ]
+          ]
+        },
+        {
+          "station": "0496",
+          "label": "緞繻村",
+          "source": [
+            {
+              "sheet": "第7選舉區",
+              "row": 571,
+              "continuationRows": []
+            },
+            [
+              "緞繻村"
+            ]
+          ]
+        },
+        {
+          "station": "0497",
+          "label": "緞繻村",
+          "source": [
+            {
+              "sheet": "第7選舉區",
+              "row": 572,
+              "continuationRows": []
+            },
+            [
+              "緞繻村"
+            ]
+          ]
+        }
+      ],
+      "currentReportingOverlap": [],
+      "positiveStationsOutside": [],
+      "variantScopeEvidence": [],
+      "candidateStatistics": {
+        "valid_votes": 2,
+        "invalid_votes": 0,
+        "ballots_cast": 2,
+        "registered_voters": 5
+      },
+      "candidateVoteControls": {
+        "council:10010:07:001": 2
+      },
+      "maySplit": false,
+      "mayTreatAsAdditionalVotes": false
+    },
+    {
+      "researchLocator": [
+        "additional-counties.ndjson",
+        12
+      ],
+      "ballot": "mountain",
+      "contest": "council:10010:07",
+      "town": "番路鄉",
+      "researchMembers": [
+        "下坑村",
+        "內甕村",
+        "番路村"
+      ],
+      "classification": "arithmetic_rollup_of_different_original_station_scopes",
+      "originalLabels": [
+        {
+          "station": "0504",
+          "label": "內甕村",
+          "source": [
+            {
+              "sheet": "第7選舉區",
+              "row": 581,
+              "continuationRows": []
+            },
+            [
+              "內甕村"
+            ]
+          ]
+        },
+        {
+          "station": "0507",
+          "label": "內甕村、下坑村、番路村",
+          "source": [
+            {
+              "sheet": "第7選舉區",
+              "row": 584,
+              "continuationRows": [
+                585,
+                586
+              ]
+            },
+            [
+              "內甕村、",
+              "下坑村、",
+              "番路村"
+            ]
+          ]
+        },
+        {
+          "station": "0508",
+          "label": "下坑村",
+          "source": [
+            {
+              "sheet": "第7選舉區",
+              "row": 587,
+              "continuationRows": []
+            },
+            [
+              "下坑村"
+            ]
+          ]
+        },
+        {
+          "station": "0509",
+          "label": "番路村",
+          "source": [
+            {
+              "sheet": "第7選舉區",
+              "row": 588,
+              "continuationRows": []
+            },
+            [
+              "番路村"
+            ]
+          ]
+        }
+      ],
+      "currentReportingOverlap": [],
+      "positiveStationsOutside": [],
+      "variantScopeEvidence": [],
+      "candidateStatistics": {
+        "valid_votes": 6,
+        "invalid_votes": 2,
+        "ballots_cast": 8,
+        "registered_voters": 14
+      },
+      "candidateVoteControls": {
+        "council:10010:07:001": 6
+      },
+      "maySplit": false,
+      "mayTreatAsAdditionalVotes": false
+    },
+    {
+      "researchLocator": [
+        "additional-counties.ndjson",
+        13
+      ],
+      "ballot": "mountain",
+      "contest": "council:10010:07",
+      "town": "大埔鄉",
+      "researchMembers": [
+        "大埔村",
+        "永樂村"
+      ],
+      "classification": "arithmetic_rollup_of_different_original_station_scopes",
+      "originalLabels": [
+        {
+          "station": "0519",
+          "label": "大埔村",
+          "source": [
+            {
+              "sheet": "第7選舉區",
+              "row": 599,
+              "continuationRows": []
+            },
+            [
+              "大埔村"
+            ]
+          ]
+        },
+        {
+          "station": "0520",
+          "label": "大埔村、永樂村",
+          "source": [
+            {
+              "sheet": "第7選舉區",
+              "row": 600,
+              "continuationRows": [
+                601
+              ]
+            },
+            [
+              "大埔村、",
+              "永樂村"
+            ]
+          ]
+        },
+        {
+          "station": "0523",
+          "label": "永樂村",
+          "source": [
+            {
+              "sheet": "第7選舉區",
+              "row": 604,
+              "continuationRows": []
+            },
+            [
+              "永樂村"
+            ]
+          ]
+        },
+        {
+          "station": "0524",
+          "label": "永樂村",
+          "source": [
+            {
+              "sheet": "第7選舉區",
+              "row": 605,
+              "continuationRows": []
+            },
+            [
+              "永樂村"
+            ]
+          ]
+        }
+      ],
+      "currentReportingOverlap": [],
+      "positiveStationsOutside": [],
+      "variantScopeEvidence": [],
+      "candidateStatistics": {
+        "valid_votes": 22,
+        "invalid_votes": 3,
+        "ballots_cast": 25,
+        "registered_voters": 36
+      },
+      "candidateVoteControls": {
+        "council:10010:07:001": 22
+      },
+      "maySplit": false,
+      "mayTreatAsAdditionalVotes": false
+    },
+    {
+      "researchLocator": [
+        "additional-counties.ndjson",
+        14
+      ],
+      "ballot": "plains",
+      "contest": "council:10008:06",
+      "town": "埔里鎮",
+      "researchMembers": [
+        "南門里",
+        "東門里"
+      ],
+      "classification": "arithmetic_rollup_of_different_original_station_scopes",
+      "originalLabels": [
+        {
+          "station": "0101",
+          "label": "東門里",
+          "source": [
+            {
+              "sheet": "第6選舉區",
+              "row": 114,
+              "continuationRows": []
+            },
+            [
+              "東門里"
+            ]
+          ]
+        },
+        {
+          "station": "0102",
+          "label": "東門里",
+          "source": [
+            {
+              "sheet": "第6選舉區",
+              "row": 115,
+              "continuationRows": []
+            },
+            [
+              "東門里"
+            ]
+          ]
+        },
+        {
+          "station": "0103",
+          "label": "東門里、南門里",
+          "source": [
+            {
+              "sheet": "第6選舉區",
+              "row": 116,
+              "continuationRows": [
+                117
+              ]
+            },
+            [
+              "東門里、",
+              "南門里"
+            ]
+          ]
+        },
+        {
+          "station": "0123",
+          "label": "南門里",
+          "source": [
+            {
+              "sheet": "第6選舉區",
+              "row": 138,
+              "continuationRows": []
+            },
+            [
+              "南門里"
+            ]
+          ]
+        }
+      ],
+      "currentReportingOverlap": [],
+      "positiveStationsOutside": [],
+      "variantScopeEvidence": [],
+      "candidateStatistics": {
+        "valid_votes": 5,
+        "invalid_votes": 0,
+        "ballots_cast": 5,
+        "registered_voters": 8
+      },
+      "candidateVoteControls": {
+        "council:10008:06:002": 5,
+        "council:10008:06:001": 0
+      },
+      "maySplit": false,
+      "mayTreatAsAdditionalVotes": false
+    },
+    {
+      "researchLocator": [
+        "additional-counties.ndjson",
+        15
+      ],
+      "ballot": "plains",
+      "contest": "council:10008:06",
+      "town": "仁愛鄉",
+      "researchMembers": [
+        "榮興村",
+        "翠華村"
+      ],
+      "classification": "arithmetic_rollup_of_different_original_station_scopes",
+      "originalLabels": [
+        {
+          "station": "0176",
+          "label": "榮興村",
+          "source": [
+            {
+              "sheet": "第6選舉區",
+              "row": 194,
+              "continuationRows": []
+            },
+            [
+              "榮興村"
+            ]
+          ]
+        },
+        {
+          "station": "0184",
+          "label": "翠華村",
+          "source": [
+            {
+              "sheet": "第6選舉區",
+              "row": 203,
+              "continuationRows": []
+            },
+            [
+              "翠華村"
+            ]
+          ]
+        },
+        {
+          "station": "0185",
+          "label": "榮興村、翠華村",
+          "source": [
+            {
+              "sheet": "第6選舉區",
+              "row": 204,
+              "continuationRows": [
+                205
+              ]
+            },
+            [
+              "榮興村、",
+              "翠華村"
+            ]
+          ]
+        }
+      ],
+      "currentReportingOverlap": [],
+      "positiveStationsOutside": [],
+      "variantScopeEvidence": [],
+      "candidateStatistics": {
+        "valid_votes": 6,
+        "invalid_votes": 0,
+        "ballots_cast": 6,
+        "registered_voters": 14
+      },
+      "candidateVoteControls": {
+        "council:10008:06:002": 5,
+        "council:10008:06:001": 1
+      },
+      "maySplit": false,
+      "mayTreatAsAdditionalVotes": false
+    },
+    {
+      "researchLocator": [
+        "additional-counties.ndjson",
+        16
+      ],
+      "ballot": "mountain",
+      "contest": "council:10008:07",
+      "town": "水里鄉",
+      "researchMembers": [
+        "中央村",
+        "新城村"
+      ],
+      "classification": "arithmetic_rollup_of_different_original_station_scopes",
+      "originalLabels": [
+        {
+          "station": "0454",
+          "label": "新城村、中央村",
+          "source": [
+            {
+              "sheet": "第7選舉區",
+              "row": 234,
+              "continuationRows": [
+                235
+              ]
+            },
+            [
+              "新城村、",
+              "中央村"
+            ]
+          ]
+        },
+        {
+          "station": "0455",
+          "label": "新城村",
+          "source": [
+            {
+              "sheet": "第7選舉區",
+              "row": 236,
+              "continuationRows": []
+            },
+            [
+              "新城村"
+            ]
+          ]
+        },
+        {
+          "station": "0456",
+          "label": "中央村",
+          "source": [
+            {
+              "sheet": "第7選舉區",
+              "row": 237,
+              "continuationRows": []
+            },
+            [
+              "中央村"
+            ]
+          ]
+        }
+      ],
+      "currentReportingOverlap": [],
+      "positiveStationsOutside": [],
+      "variantScopeEvidence": [],
+      "candidateStatistics": {
+        "valid_votes": 15,
+        "invalid_votes": 0,
+        "ballots_cast": 15,
+        "registered_voters": 24
+      },
+      "candidateVoteControls": {
+        "council:10008:07:001": 11,
+        "council:10008:07:002": 3,
+        "council:10008:07:003": 1
+      },
+      "maySplit": false,
+      "mayTreatAsAdditionalVotes": false
+    },
+    {
+      "researchLocator": [
+        "additional-counties.ndjson",
+        17
+      ],
+      "ballot": "mountain",
+      "contest": "council:10008:08",
+      "town": "埔里鎮",
+      "researchMembers": [
+        "向善里",
+        "鐵山里"
+      ],
+      "classification": "arithmetic_rollup_of_different_original_station_scopes",
+      "originalLabels": [
+        {
+          "station": "0157",
+          "label": "鐵山里、向善里",
+          "source": [
+            {
+              "sheet": "第8選舉區",
+              "row": 168,
+              "continuationRows": [
+                169
+              ]
+            },
+            [
+              "鐵山里、",
+              "向善里"
+            ]
+          ]
+        },
+        {
+          "station": "0158",
+          "label": "鐵山里",
+          "source": [
+            {
+              "sheet": "第8選舉區",
+              "row": 170,
+              "continuationRows": []
+            },
+            [
+              "鐵山里"
+            ]
+          ]
+        },
+        {
+          "station": "0161",
+          "label": "向善里",
+          "source": [
+            {
+              "sheet": "第8選舉區",
+              "row": 173,
+              "continuationRows": []
+            },
+            [
+              "向善里"
+            ]
+          ]
+        }
+      ],
+      "currentReportingOverlap": [],
+      "positiveStationsOutside": [],
+      "variantScopeEvidence": [],
+      "candidateStatistics": {
+        "valid_votes": 74,
+        "invalid_votes": 5,
+        "ballots_cast": 79,
+        "registered_voters": 141
+      },
+      "candidateVoteControls": {
+        "council:10008:08:001": 74
+      },
+      "maySplit": false,
+      "mayTreatAsAdditionalVotes": false
+    },
+    {
+      "researchLocator": [
+        "additional-counties.ndjson",
+        18
+      ],
+      "ballot": "mountain",
+      "contest": "council:10008:08",
+      "town": "中寮鄉",
+      "researchMembers": [
+        "八仙村",
+        "崁頂村"
+      ],
+      "classification": "arithmetic_rollup_of_different_original_station_scopes",
+      "originalLabels": [
+        {
+          "station": "0196",
+          "label": "崁頂村",
+          "source": [
+            {
+              "sheet": "第8選舉區",
+              "row": 211,
+              "continuationRows": []
+            },
+            [
+              "崁頂村"
+            ]
+          ]
+        },
+        {
+          "station": "0197",
+          "label": "崁頂村",
+          "source": [
+            {
+              "sheet": "第8選舉區",
+              "row": 212,
+              "continuationRows": []
+            },
+            [
+              "崁頂村"
+            ]
+          ]
+        },
+        {
+          "station": "0198",
+          "label": "八仙村",
+          "source": [
+            {
+              "sheet": "第8選舉區",
+              "row": 213,
+              "continuationRows": []
+            },
+            [
+              "八仙村"
+            ]
+          ]
+        },
+        {
+          "station": "0199",
+          "label": "崁頂村、八仙村",
+          "source": [
+            {
+              "sheet": "第8選舉區",
+              "row": 214,
+              "continuationRows": [
+                215
+              ]
+            },
+            [
+              "崁頂村、",
+              "八仙村"
+            ]
+          ]
+        }
+      ],
+      "currentReportingOverlap": [],
+      "positiveStationsOutside": [],
+      "variantScopeEvidence": [],
+      "candidateStatistics": {
+        "valid_votes": 2,
+        "invalid_votes": 0,
+        "ballots_cast": 2,
+        "registered_voters": 4
+      },
+      "candidateVoteControls": {
+        "council:10008:08:001": 2
+      },
+      "maySplit": false,
+      "mayTreatAsAdditionalVotes": false
+    },
+    {
+      "researchLocator": [
+        "additional-counties.ndjson",
+        19
+      ],
+      "ballot": "mountain",
+      "contest": "council:10008:08",
+      "town": "魚池鄉",
+      "researchMembers": [
+        "大雁村",
+        "新城村"
+      ],
+      "classification": "arithmetic_rollup_of_different_original_station_scopes",
+      "originalLabels": [
+        {
+          "station": "0230",
+          "label": "新城村、大雁村",
+          "source": [
+            {
+              "sheet": "第8選舉區",
+              "row": 250,
+              "continuationRows": [
+                251
+              ]
+            },
+            [
+              "新城村、",
+              "大雁村"
+            ]
+          ]
+        },
+        {
+          "station": "0231",
+          "label": "新城村",
+          "source": [
+            {
+              "sheet": "第8選舉區",
+              "row": 252,
+              "continuationRows": []
+            },
+            [
+              "新城村"
+            ]
+          ]
+        },
+        {
+          "station": "0232",
+          "label": "新城村",
+          "source": [
+            {
+              "sheet": "第8選舉區",
+              "row": 253,
+              "continuationRows": []
+            },
+            [
+              "新城村"
+            ]
+          ]
+        },
+        {
+          "station": "0233",
+          "label": "大雁村",
+          "source": [
+            {
+              "sheet": "第8選舉區",
+              "row": 254,
+              "continuationRows": []
+            },
+            [
+              "大雁村"
+            ]
+          ]
+        },
+        {
+          "station": "0234",
+          "label": "大雁村",
+          "source": [
+            {
+              "sheet": "第8選舉區",
+              "row": 255,
+              "continuationRows": []
+            },
+            [
+              "大雁村"
+            ]
+          ]
+        }
+      ],
+      "currentReportingOverlap": [],
+      "positiveStationsOutside": [],
+      "variantScopeEvidence": [],
+      "candidateStatistics": {
+        "valid_votes": 6,
+        "invalid_votes": 0,
+        "ballots_cast": 6,
+        "registered_voters": 12
+      },
+      "candidateVoteControls": {
+        "council:10008:08:001": 6
+      },
+      "maySplit": false,
+      "mayTreatAsAdditionalVotes": false
+    },
+    {
+      "researchLocator": [
+        "additional-counties.ndjson",
+        20
+      ],
+      "ballot": "plains",
+      "contest": "council:10017:08",
+      "town": "七堵區",
+      "researchMembers": [
+        "友一里",
+        "友二里"
+      ],
+      "classification": "arithmetic_rollup_of_different_original_station_scopes",
+      "originalLabels": [
+        {
+          "station": "0286",
+          "label": "友一里",
+          "source": [
+            {
+              "sheet": "第8選舉區",
+              "row": 309,
+              "continuationRows": []
+            },
+            [
+              "友一里"
+            ]
+          ]
+        },
+        {
+          "station": "0287",
+          "label": "友一里、友二里",
+          "source": [
+            {
+              "sheet": "第8選舉區",
+              "row": 310,
+              "continuationRows": [
+                311
+              ]
+            },
+            [
+              "友一里、",
+              "友二里"
+            ]
+          ]
+        },
+        {
+          "station": "0288",
+          "label": "友二里",
+          "source": [
+            {
+              "sheet": "第8選舉區",
+              "row": 312,
+              "continuationRows": []
+            },
+            [
+              "友二里"
+            ]
+          ]
+        }
+      ],
+      "currentReportingOverlap": [],
+      "positiveStationsOutside": [],
+      "variantScopeEvidence": [],
+      "candidateStatistics": {
+        "valid_votes": 6,
+        "invalid_votes": 0,
+        "ballots_cast": 6,
+        "registered_voters": 13
+      },
+      "candidateVoteControls": {
+        "council:10017:08:002": 2,
+        "council:10017:08:001": 4
+      },
+      "maySplit": false,
+      "mayTreatAsAdditionalVotes": false
+    },
+    {
+      "researchLocator": [
+        "additional-counties.ndjson",
+        21
+      ],
+      "ballot": "plains",
+      "contest": "council:10017:08",
+      "town": "仁愛區",
+      "researchMembers": [
+        "崇文里",
+        "德厚里"
+      ],
+      "classification": "arithmetic_rollup_of_different_original_station_scopes",
+      "originalLabels": [
+        {
+          "station": "0106",
+          "label": "德厚里、崇文里",
+          "source": [
+            {
+              "sheet": "第8選舉區",
+              "row": 118,
+              "continuationRows": [
+                119
+              ]
+            },
+            [
+              "德厚里、",
+              "崇文里"
+            ]
+          ]
+        },
+        {
+          "station": "0107",
+          "label": "德厚里",
+          "source": [
+            {
+              "sheet": "第8選舉區",
+              "row": 120,
+              "continuationRows": []
+            },
+            [
+              "德厚里"
+            ]
+          ]
+        },
+        {
+          "station": "0109",
+          "label": "崇文里",
+          "source": [
+            {
+              "sheet": "第8選舉區",
+              "row": 123,
+              "continuationRows": []
+            },
+            [
+              "崇文里"
+            ]
+          ]
+        }
+      ],
+      "currentReportingOverlap": [],
+      "positiveStationsOutside": [],
+      "variantScopeEvidence": [],
+      "candidateStatistics": {
+        "valid_votes": 9,
+        "invalid_votes": 0,
+        "ballots_cast": 9,
+        "registered_voters": 19
+      },
+      "candidateVoteControls": {
+        "council:10017:08:002": 8,
+        "council:10017:08:001": 1
+      },
+      "maySplit": false,
+      "mayTreatAsAdditionalVotes": false
+    },
+    {
+      "researchLocator": [
+        "additional-counties.ndjson",
+        22
+      ],
+      "ballot": "plains",
+      "contest": "council:10017:08",
+      "town": "安樂區",
+      "researchMembers": [
+        "嘉仁里",
+        "樂一里"
+      ],
+      "classification": "arithmetic_rollup_of_different_original_station_scopes",
+      "originalLabels": [
+        {
+          "station": "0171",
+          "label": "樂一里",
+          "source": [
+            {
+              "sheet": "第8選舉區",
+              "row": 190,
+              "continuationRows": []
+            },
+            [
+              "樂一里"
+            ]
+          ]
+        },
+        {
+          "station": "0172",
+          "label": "嘉仁里、樂一里",
+          "source": [
+            {
+              "sheet": "第8選舉區",
+              "row": 191,
+              "continuationRows": [
+                192
+              ]
+            },
+            [
+              "嘉仁里、",
+              "樂一里"
+            ]
+          ]
+        },
+        {
+          "station": "0173",
+          "label": "嘉仁里",
+          "source": [
+            {
+              "sheet": "第8選舉區",
+              "row": 193,
+              "continuationRows": []
+            },
+            [
+              "嘉仁里"
+            ]
+          ]
+        }
+      ],
+      "currentReportingOverlap": [],
+      "positiveStationsOutside": [],
+      "variantScopeEvidence": [],
+      "candidateStatistics": {
+        "valid_votes": 11,
+        "invalid_votes": 2,
+        "ballots_cast": 13,
+        "registered_voters": 18
+      },
+      "candidateVoteControls": {
+        "council:10017:08:002": 5,
+        "council:10017:08:001": 6
+      },
+      "maySplit": false,
+      "mayTreatAsAdditionalVotes": false
+    },
+    {
+      "researchLocator": [
+        "additional-counties.ndjson",
+        23
+      ],
+      "ballot": "mountain",
+      "contest": "council:10017:09",
+      "town": "七堵區",
+      "researchMembers": [
+        "永平里",
+        "瑪南里"
+      ],
+      "classification": "arithmetic_rollup_of_different_original_station_scopes",
+      "originalLabels": [
+        {
+          "station": "0255",
+          "label": "永平里、瑪南里",
+          "source": [
+            {
+              "sheet": "第9選舉區",
+              "row": 278,
+              "continuationRows": [
+                279
+              ]
+            },
+            [
+              "永平里、",
+              "瑪南里"
+            ]
+          ]
+        },
+        {
+          "station": "0256",
+          "label": "永平里",
+          "source": [
+            {
+              "sheet": "第9選舉區",
+              "row": 280,
+              "continuationRows": []
+            },
+            [
+              "永平里"
+            ]
+          ]
+        },
+        {
+          "station": "0283",
+          "label": "瑪南里",
+          "source": [
+            {
+              "sheet": "第9選舉區",
+              "row": 307,
+              "continuationRows": []
+            },
+            [
+              "瑪南里"
+            ]
+          ]
+        }
+      ],
+      "currentReportingOverlap": [],
+      "positiveStationsOutside": [],
+      "variantScopeEvidence": [],
+      "candidateStatistics": {
+        "valid_votes": 2,
+        "invalid_votes": 0,
+        "ballots_cast": 2,
+        "registered_voters": 5
+      },
+      "candidateVoteControls": {
+        "council:10017:09:003": 1,
+        "council:10017:09:002": 1,
+        "council:10017:09:001": 0,
+        "council:10017:09:004": 0
+      },
+      "maySplit": false,
+      "mayTreatAsAdditionalVotes": false
+    },
+    {
+      "researchLocator": [
+        "additional-counties.ndjson",
+        24
+      ],
+      "ballot": "mountain",
+      "contest": "council:10017:09",
+      "town": "暖暖區",
+      "researchMembers": [
+        "碇和里",
+        "碇祥里"
+      ],
+      "classification": "arithmetic_rollup_of_different_original_station_scopes",
+      "originalLabels": [
+        {
+          "station": "0233",
+          "label": "碇和里",
+          "source": [
+            {
+              "sheet": "第9選舉區",
+              "row": 256,
+              "continuationRows": []
+            },
+            [
+              "碇和里"
+            ]
+          ]
+        },
+        {
+          "station": "0234",
+          "label": "碇和里、碇祥里",
+          "source": [
+            {
+              "sheet": "第9選舉區",
+              "row": 254,
+              "continuationRows": [
+                255
+              ]
+            },
+            [
+              "碇和里、",
+              "碇祥里"
+            ]
+          ]
+        },
+        {
+          "station": "0235",
+          "label": "碇和里",
+          "source": [
+            {
+              "sheet": "第9選舉區",
+              "row": 257,
+              "continuationRows": []
+            },
+            [
+              "碇和里"
+            ]
+          ]
+        },
+        {
+          "station": "0236",
+          "label": "碇祥里",
+          "source": [
+            {
+              "sheet": "第9選舉區",
+              "row": 258,
+              "continuationRows": []
+            },
+            [
+              "碇祥里"
+            ]
+          ]
+        },
+        {
+          "station": "0237",
+          "label": "碇祥里",
+          "source": [
+            {
+              "sheet": "第9選舉區",
+              "row": 259,
+              "continuationRows": []
+            },
+            [
+              "碇祥里"
+            ]
+          ]
+        },
+        {
+          "station": "0238",
+          "label": "碇祥里",
+          "source": [
+            {
+              "sheet": "第9選舉區",
+              "row": 260,
+              "continuationRows": []
+            },
+            [
+              "碇祥里"
+            ]
+          ]
+        },
+        {
+          "station": "0239",
+          "label": "碇祥里",
+          "source": [
+            {
+              "sheet": "第9選舉區",
+              "row": 261,
+              "continuationRows": []
+            },
+            [
+              "碇祥里"
+            ]
+          ]
+        },
+        {
+          "station": "0240",
+          "label": "碇祥里",
+          "source": [
+            {
+              "sheet": "第9選舉區",
+              "row": 262,
+              "continuationRows": []
+            },
+            [
+              "碇祥里"
+            ]
+          ]
+        }
+      ],
+      "currentReportingOverlap": [],
+      "positiveStationsOutside": [],
+      "variantScopeEvidence": [],
+      "candidateStatistics": {
+        "valid_votes": 31,
+        "invalid_votes": 0,
+        "ballots_cast": 31,
+        "registered_voters": 48
+      },
+      "candidateVoteControls": {
+        "council:10017:09:003": 18,
+        "council:10017:09:002": 7,
+        "council:10017:09:001": 3,
+        "council:10017:09:004": 3
+      },
+      "maySplit": false,
+      "mayTreatAsAdditionalVotes": false
+    },
+    {
+      "researchLocator": [
+        "final-counties.ndjson",
+        1
+      ],
+      "ballot": "mountain",
+      "contest": "council:10010:07",
+      "town": "東石鄉",
+      "researchMembers": [
+        "下揖村",
+        "溪下村"
+      ],
+      "classification": "arithmetic_rollup_of_different_original_station_scopes",
+      "originalLabels": [
+        {
+          "station": "0346",
+          "label": "下揖村",
+          "source": [
+            {
+              "sheet": "第7選舉區",
+              "row": 397,
+              "continuationRows": []
+            },
+            [
+              "下揖村"
+            ]
+          ]
+        },
+        {
+          "station": "0349",
+          "label": "下楫村、溪下村",
+          "source": [
+            {
+              "sheet": "第7選舉區",
+              "row": 400,
+              "continuationRows": [
+                401
+              ]
+            },
+            [
+              "下楫村、",
+              "溪下村"
+            ]
+          ]
+        }
+      ],
+      "currentReportingOverlap": [
+        [
+          "6869df6a1178fea1d2f18ddf",
+          "2026-council-reporting-10010-mountain.json"
+        ]
+      ],
+      "positiveStationsOutside": [],
+      "variantScopeEvidence": [],
+      "candidateStatistics": {
+        "valid_votes": 1,
+        "invalid_votes": 0,
+        "ballots_cast": 1,
+        "registered_voters": 7
+      },
+      "candidateVoteControls": {
+        "council:10010:07:001": 1
+      },
+      "maySplit": false,
+      "mayTreatAsAdditionalVotes": false
+    },
+    {
+      "researchLocator": [
+        "final-counties.ndjson",
+        2
+      ],
+      "ballot": "plains",
+      "contest": "council:10009:07",
+      "town": "莿桐鄉",
+      "researchMembers": [
+        "甘厝村",
+        "莿桐村"
+      ],
+      "classification": "arithmetic_rollup_of_different_original_station_scopes",
+      "originalLabels": [
+        {
+          "station": "0420",
+          "label": "莿桐村",
+          "source": [
+            {
+              "table": "縣表3-2",
+              "firstPdfPage": 94,
+              "lastPdfPage": 94,
+              "station": "0420"
+            },
+            [
+              "莿桐村"
+            ]
+          ]
+        },
+        {
+          "station": "0421",
+          "label": "莿桐村",
+          "source": [
+            {
+              "table": "縣表3-2",
+              "firstPdfPage": 94,
+              "lastPdfPage": 94,
+              "station": "0421"
+            },
+            [
+              "莿桐村"
+            ]
+          ]
+        },
+        {
+          "station": "0422",
+          "label": "莿桐村",
+          "source": [
+            {
+              "table": "縣表3-2",
+              "firstPdfPage": 94,
+              "lastPdfPage": 94,
+              "station": "0422"
+            },
+            [
+              "莿桐村"
+            ]
+          ]
+        },
+        {
+          "station": "0423",
+          "label": "莿桐村、甘厝村",
+          "source": [
+            {
+              "table": "縣表3-2",
+              "firstPdfPage": 93,
+              "lastPdfPage": 93,
+              "station": "0423"
+            },
+            [
+              "莿桐村、甘厝村"
+            ]
+          ]
+        },
+        {
+          "station": "0424",
+          "label": "莿桐村",
+          "source": [
+            {
+              "table": "縣表3-2",
+              "firstPdfPage": 94,
+              "lastPdfPage": 94,
+              "station": "0424"
+            },
+            [
+              "莿桐村"
+            ]
+          ]
+        },
+        {
+          "station": "0425",
+          "label": "甘厝村",
+          "source": [
+            {
+              "table": "縣表3-2",
+              "firstPdfPage": 94,
+              "lastPdfPage": 94,
+              "station": "0425"
+            },
+            [
+              "甘厝村"
+            ]
+          ]
+        }
+      ],
+      "currentReportingOverlap": [],
+      "positiveStationsOutside": [],
+      "variantScopeEvidence": [],
+      "candidateStatistics": {
+        "registered_voters": 11,
+        "ballots_cast": 7,
+        "valid_votes": 6,
+        "invalid_votes": 1
+      },
+      "candidateVoteControls": {
+        "council:10009:07:002": 3,
+        "council:10009:07:001": 1,
+        "council:10009:07:003": 2
+      },
+      "maySplit": false,
+      "mayTreatAsAdditionalVotes": false
+    },
+    {
+      "researchLocator": [
+        "final-counties.ndjson",
+        3
+      ],
+      "ballot": "plains",
+      "contest": "council:10009:07",
+      "town": "林內鄉",
+      "researchMembers": [
+        "坪頂村",
+        "林北村"
+      ],
+      "classification": "arithmetic_rollup_of_different_original_station_scopes",
+      "originalLabels": [
+        {
+          "station": "0453",
+          "label": "林北村、坪頂村",
+          "source": [
+            {
+              "table": "縣表3-2",
+              "firstPdfPage": 95,
+              "lastPdfPage": 95,
+              "station": "0453"
+            },
+            [
+              "林北村、坪頂村"
+            ]
+          ]
+        },
+        {
+          "station": "0454",
+          "label": "林北村",
+          "source": [
+            {
+              "table": "縣表3-2",
+              "firstPdfPage": 95,
+              "lastPdfPage": 95,
+              "station": "0454"
+            },
+            [
+              "林北村"
+            ]
+          ]
+        },
+        {
+          "station": "0455",
+          "label": "坪頂村",
+          "source": [
+            {
+              "table": "縣表3-2",
+              "firstPdfPage": 95,
+              "lastPdfPage": 95,
+              "station": "0455"
+            },
+            [
+              "坪頂村"
+            ]
+          ]
+        }
+      ],
+      "currentReportingOverlap": [],
+      "positiveStationsOutside": [],
+      "variantScopeEvidence": [],
+      "candidateStatistics": {
+        "registered_voters": 5,
+        "ballots_cast": 2,
+        "valid_votes": 2,
+        "invalid_votes": 0
+      },
+      "candidateVoteControls": {
+        "council:10009:07:002": 0,
+        "council:10009:07:001": 1,
+        "council:10009:07:003": 1
+      },
+      "maySplit": false,
+      "mayTreatAsAdditionalVotes": false
+    },
+    {
+      "researchLocator": [
+        "final-counties.ndjson",
+        4
+      ],
+      "ballot": "plains",
+      "contest": "council:10009:07",
+      "town": "口湖鄉",
+      "researchMembers": [
+        "下崙村",
+        "崙東村"
+      ],
+      "classification": "arithmetic_rollup_of_different_original_station_scopes",
+      "originalLabels": [
+        {
+          "station": "0241",
+          "label": "下崙村、崙東村",
+          "source": [
+            {
+              "table": "縣表3-2",
+              "firstPdfPage": 86,
+              "lastPdfPage": 86,
+              "station": "0241"
+            },
+            [
+              "下崙村、崙東村"
+            ]
+          ]
+        },
+        {
+          "station": "0242",
+          "label": "下崙村",
+          "source": [
+            {
+              "table": "縣表3-2",
+              "firstPdfPage": 86,
+              "lastPdfPage": 86,
+              "station": "0242"
+            },
+            [
+              "下崙村"
+            ]
+          ]
+        },
+        {
+          "station": "0245",
+          "label": "崙東村",
+          "source": [
+            {
+              "table": "縣表3-2",
+              "firstPdfPage": 86,
+              "lastPdfPage": 86,
+              "station": "0245"
+            },
+            [
+              "崙東村"
+            ]
+          ]
+        }
+      ],
+      "currentReportingOverlap": [],
+      "positiveStationsOutside": [],
+      "variantScopeEvidence": [],
+      "candidateStatistics": {
+        "registered_voters": 5,
+        "ballots_cast": 1,
+        "valid_votes": 1,
+        "invalid_votes": 0
+      },
+      "candidateVoteControls": {
+        "council:10009:07:002": 0,
+        "council:10009:07:001": 1,
+        "council:10009:07:003": 0
+      },
+      "maySplit": false,
+      "mayTreatAsAdditionalVotes": false
+    },
+    {
+      "researchLocator": [
+        "final-counties.ndjson",
+        5
+      ],
+      "ballot": "mountain",
+      "contest": "council:10009:08",
+      "town": "斗六市",
+      "researchMembers": [
+        "文化里",
+        "鎮東里"
+      ],
+      "classification": "arithmetic_rollup_of_different_original_station_scopes",
+      "originalLabels": [
+        {
+          "station": "0473",
+          "label": "鎮東里",
+          "source": [
+            {
+              "table": "縣表3-2",
+              "firstPdfPage": 122,
+              "lastPdfPage": 122,
+              "station": "0473"
+            },
+            [
+              "鎮東里"
+            ]
+          ]
+        },
+        {
+          "station": "0474",
+          "label": "鎮東里",
+          "source": [
+            {
+              "table": "縣表3-2",
+              "firstPdfPage": 122,
+              "lastPdfPage": 122,
+              "station": "0474"
+            },
+            [
+              "鎮東里"
+            ]
+          ]
+        },
+        {
+          "station": "0475",
+          "label": "鎮東里、文化里",
+          "source": [
+            {
+              "table": "縣表3-2",
+              "firstPdfPage": 122,
+              "lastPdfPage": 122,
+              "station": "0475"
+            },
+            [
+              "鎮東里、文化里"
+            ]
+          ]
+        },
+        {
+          "station": "0476",
+          "label": "文化里",
+          "source": [
+            {
+              "table": "縣表3-2",
+              "firstPdfPage": 122,
+              "lastPdfPage": 122,
+              "station": "0476"
+            },
+            [
+              "文化里"
+            ]
+          ]
+        }
+      ],
+      "currentReportingOverlap": [],
+      "positiveStationsOutside": [],
+      "variantScopeEvidence": [],
+      "candidateStatistics": {
+        "registered_voters": 10,
+        "ballots_cast": 7,
+        "valid_votes": 7,
+        "invalid_votes": 0
+      },
+      "candidateVoteControls": {
+        "council:10009:08:004": 0,
+        "council:10009:08:002": 4,
+        "council:10009:08:003": 0,
+        "council:10009:08:001": 3
+      },
+      "maySplit": false,
+      "mayTreatAsAdditionalVotes": false
+    },
+    {
+      "researchLocator": [
+        "final-counties.ndjson",
+        6
+      ],
+      "ballot": "mountain",
+      "contest": "council:10009:08",
+      "town": "斗六市",
+      "researchMembers": [
+        "社口里",
+        "鎮南里"
+      ],
+      "classification": "arithmetic_rollup_of_different_original_station_scopes",
+      "originalLabels": [
+        {
+          "station": "0503",
+          "label": "鎮南里",
+          "source": [
+            {
+              "table": "縣表3-2",
+              "firstPdfPage": 123,
+              "lastPdfPage": 123,
+              "station": "0503"
+            },
+            [
+              "鎮南里"
+            ]
+          ]
+        },
+        {
+          "station": "0504",
+          "label": "鎮南里、社口里",
+          "source": [
+            {
+              "table": "縣表3-2",
+              "firstPdfPage": 123,
+              "lastPdfPage": 123,
+              "station": "0504"
+            },
+            [
+              "鎮南里、社口里"
+            ]
+          ]
+        },
+        {
+          "station": "0505",
+          "label": "鎮南里",
+          "source": [
+            {
+              "table": "縣表3-2",
+              "firstPdfPage": 123,
+              "lastPdfPage": 123,
+              "station": "0505"
+            },
+            [
+              "鎮南里"
+            ]
+          ]
+        },
+        {
+          "station": "0506",
+          "label": "社口里",
+          "source": [
+            {
+              "table": "縣表3-2",
+              "firstPdfPage": 123,
+              "lastPdfPage": 123,
+              "station": "0506"
+            },
+            [
+              "社口里"
+            ]
+          ]
+        },
+        {
+          "station": "0507",
+          "label": "社口里",
+          "source": [
+            {
+              "table": "縣表3-2",
+              "firstPdfPage": 123,
+              "lastPdfPage": 123,
+              "station": "0507"
+            },
+            [
+              "社口里"
+            ]
+          ]
+        }
+      ],
+      "currentReportingOverlap": [],
+      "positiveStationsOutside": [],
+      "variantScopeEvidence": [],
+      "candidateStatistics": {
+        "registered_voters": 11,
+        "ballots_cast": 4,
+        "valid_votes": 4,
+        "invalid_votes": 0
+      },
+      "candidateVoteControls": {
+        "council:10009:08:004": 0,
+        "council:10009:08:002": 1,
+        "council:10009:08:003": 2,
+        "council:10009:08:001": 1
+      },
+      "maySplit": false,
+      "mayTreatAsAdditionalVotes": false
+    },
+    {
+      "researchLocator": [
+        "final-counties.ndjson",
+        7
+      ],
+      "ballot": "mountain",
+      "contest": "council:10009:08",
+      "town": "斗六市",
+      "researchMembers": [
+        "崙峯里",
+        "龍潭里"
+      ],
+      "classification": "arithmetic_rollup_of_different_original_station_scopes",
+      "originalLabels": [
+        {
+          "station": "0508",
+          "label": "龍潭里",
+          "source": [
+            {
+              "table": "縣表3-2",
+              "firstPdfPage": 123,
+              "lastPdfPage": 123,
+              "station": "0508"
+            },
+            [
+              "龍潭里"
+            ]
+          ]
+        },
+        {
+          "station": "0509",
+          "label": "龍潭里",
+          "source": [
+            {
+              "table": "縣表3-2",
+              "firstPdfPage": 123,
+              "lastPdfPage": 123,
+              "station": "0509"
+            },
+            [
+              "龍潭里"
+            ]
+          ]
+        },
+        {
+          "station": "0511",
+          "label": "崙峯里",
+          "source": [
+            {
+              "table": "縣表3-2",
+              "firstPdfPage": 123,
+              "lastPdfPage": 123,
+              "station": "0511"
+            },
+            [
+              "崙峯里"
+            ]
+          ]
+        },
+        {
+          "station": "0512",
+          "label": "龍潭里、崙峯里",
+          "source": [
+            {
+              "table": "縣表3-2",
+              "firstPdfPage": 123,
+              "lastPdfPage": 123,
+              "station": "0512"
+            },
+            [
+              "龍潭里、崙峯里"
+            ]
+          ]
+        }
+      ],
+      "currentReportingOverlap": [],
+      "positiveStationsOutside": [],
+      "variantScopeEvidence": [],
+      "candidateStatistics": {
+        "registered_voters": 8,
+        "ballots_cast": 4,
+        "valid_votes": 4,
+        "invalid_votes": 0
+      },
+      "candidateVoteControls": {
+        "council:10009:08:004": 0,
+        "council:10009:08:002": 1,
+        "council:10009:08:003": 2,
+        "council:10009:08:001": 1
+      },
+      "maySplit": false,
+      "mayTreatAsAdditionalVotes": false
+    },
+    {
+      "researchLocator": [
+        "final-counties.ndjson",
+        8
+      ],
+      "ballot": "mountain",
+      "contest": "council:10009:08",
+      "town": "斗六市",
+      "researchMembers": [
+        "榴中里",
+        "榴北里"
+      ],
+      "classification": "arithmetic_rollup_of_different_original_station_scopes",
+      "originalLabels": [
+        {
+          "station": "0530",
+          "label": "榴中里",
+          "source": [
+            {
+              "table": "縣表3-2",
+              "firstPdfPage": 124,
+              "lastPdfPage": 124,
+              "station": "0530"
+            },
+            [
+              "榴中里"
+            ]
+          ]
+        },
+        {
+          "station": "0531",
+          "label": "榴中里、榴北里",
+          "source": [
+            {
+              "table": "縣表3-2",
+              "firstPdfPage": 124,
+              "lastPdfPage": 124,
+              "station": "0531"
+            },
+            [
+              "榴中里、榴北里"
+            ]
+          ]
+        },
+        {
+          "station": "0532",
+          "label": "榴中里",
+          "source": [
+            {
+              "table": "縣表3-2",
+              "firstPdfPage": 124,
+              "lastPdfPage": 124,
+              "station": "0532"
+            },
+            [
+              "榴中里"
+            ]
+          ]
+        },
+        {
+          "station": "0533",
+          "label": "榴中里",
+          "source": [
+            {
+              "table": "縣表3-2",
+              "firstPdfPage": 124,
+              "lastPdfPage": 124,
+              "station": "0533"
+            },
+            [
+              "榴中里"
+            ]
+          ]
+        },
+        {
+          "station": "0534",
+          "label": "榴北里",
+          "source": [
+            {
+              "table": "縣表3-2",
+              "firstPdfPage": 124,
+              "lastPdfPage": 124,
+              "station": "0534"
+            },
+            [
+              "榴北里"
+            ]
+          ]
+        }
+      ],
+      "currentReportingOverlap": [],
+      "positiveStationsOutside": [],
+      "variantScopeEvidence": [],
+      "candidateStatistics": {
+        "registered_voters": 13,
+        "ballots_cast": 5,
+        "valid_votes": 4,
+        "invalid_votes": 1
+      },
+      "candidateVoteControls": {
+        "council:10009:08:004": 1,
+        "council:10009:08:002": 0,
+        "council:10009:08:003": 3,
+        "council:10009:08:001": 0
+      },
+      "maySplit": false,
+      "mayTreatAsAdditionalVotes": false
+    },
+    {
+      "researchLocator": [
+        "final-counties.ndjson",
+        9
+      ],
+      "ballot": "mountain",
+      "contest": "council:10009:08",
+      "town": "虎尾鎮",
+      "researchMembers": [
+        "廉使里",
+        "興中里"
+      ],
+      "classification": "arithmetic_rollup_of_different_original_station_scopes",
+      "originalLabels": [
+        {
+          "station": "0160",
+          "label": "興中里",
+          "source": [
+            {
+              "table": "縣表3-2",
+              "firstPdfPage": 109,
+              "lastPdfPage": 109,
+              "station": "0160"
+            },
+            [
+              "興中里"
+            ]
+          ]
+        },
+        {
+          "station": "0161",
+          "label": "興中里",
+          "source": [
+            {
+              "table": "縣表3-2",
+              "firstPdfPage": 109,
+              "lastPdfPage": 109,
+              "station": "0161"
+            },
+            [
+              "興中里"
+            ]
+          ]
+        },
+        {
+          "station": "0162",
+          "label": "興中里、廉使里",
+          "source": [
+            {
+              "table": "縣表3-2",
+              "firstPdfPage": 109,
+              "lastPdfPage": 109,
+              "station": "0162"
+            },
+            [
+              "興中里、廉使里"
+            ]
+          ]
+        },
+        {
+          "station": "0163",
+          "label": "廉使里",
+          "source": [
+            {
+              "table": "縣表3-2",
+              "firstPdfPage": 109,
+              "lastPdfPage": 109,
+              "station": "0163"
+            },
+            [
+              "廉使里"
+            ]
+          ]
+        },
+        {
+          "station": "0164",
+          "label": "廉使里",
+          "source": [
+            {
+              "table": "縣表3-2",
+              "firstPdfPage": 109,
+              "lastPdfPage": 109,
+              "station": "0164"
+            },
+            [
+              "廉使里"
+            ]
+          ]
+        },
+        {
+          "station": "0165",
+          "label": "廉使里",
+          "source": [
+            {
+              "table": "縣表3-2",
+              "firstPdfPage": 109,
+              "lastPdfPage": 109,
+              "station": "0165"
+            },
+            [
+              "廉使里"
+            ]
+          ]
+        }
+      ],
+      "currentReportingOverlap": [],
+      "positiveStationsOutside": [],
+      "variantScopeEvidence": [],
+      "candidateStatistics": {
+        "registered_voters": 5,
+        "ballots_cast": 4,
+        "valid_votes": 4,
+        "invalid_votes": 0
+      },
+      "candidateVoteControls": {
+        "council:10009:08:004": 0,
+        "council:10009:08:002": 2,
+        "council:10009:08:003": 0,
+        "council:10009:08:001": 2
+      },
+      "maySplit": false,
+      "mayTreatAsAdditionalVotes": false
+    },
+    {
+      "researchLocator": [
+        "final-counties.ndjson",
+        10
+      ],
+      "ballot": "mountain",
+      "contest": "council:10009:08",
+      "town": "北港鎮",
+      "researchMembers": [
+        "新街里",
+        "樹腳里",
+        "草湖里"
+      ],
+      "classification": "arithmetic_rollup_of_different_original_station_scopes",
+      "originalLabels": [
+        {
+          "station": "0309",
+          "label": "新街里",
+          "source": [
+            {
+              "table": "縣表3-2",
+              "firstPdfPage": 115,
+              "lastPdfPage": 115,
+              "station": "0309"
+            },
+            [
+              "新街里"
+            ]
+          ]
+        },
+        {
+          "station": "0310",
+          "label": "新街里、草湖里、樹腳里",
+          "source": [
+            {
+              "table": "縣表3-2",
+              "firstPdfPage": 115,
+              "lastPdfPage": 115,
+              "station": "0310"
+            },
+            [
+              "新街里、草湖里、樹腳里"
+            ]
+          ]
+        },
+        {
+          "station": "0311",
+          "label": "新街里",
+          "source": [
+            {
+              "table": "縣表3-2",
+              "firstPdfPage": 115,
+              "lastPdfPage": 115,
+              "station": "0311"
+            },
+            [
+              "新街里"
+            ]
+          ]
+        },
+        {
+          "station": "0312",
+          "label": "新街里",
+          "source": [
+            {
+              "table": "縣表3-2",
+              "firstPdfPage": 115,
+              "lastPdfPage": 115,
+              "station": "0312"
+            },
+            [
+              "新街里"
+            ]
+          ]
+        },
+        {
+          "station": "0313",
+          "label": "新街里",
+          "source": [
+            {
+              "table": "縣表3-2",
+              "firstPdfPage": 115,
+              "lastPdfPage": 115,
+              "station": "0313"
+            },
+            [
+              "新街里"
+            ]
+          ]
+        },
+        {
+          "station": "0314",
+          "label": "新街里",
+          "source": [
+            {
+              "table": "縣表3-2",
+              "firstPdfPage": 115,
+              "lastPdfPage": 115,
+              "station": "0314"
+            },
+            [
+              "新街里"
+            ]
+          ]
+        },
+        {
+          "station": "0320",
+          "label": "草湖里",
+          "source": [
+            {
+              "table": "縣表3-2",
+              "firstPdfPage": 116,
+              "lastPdfPage": 116,
+              "station": "0320"
+            },
+            [
+              "草湖里"
+            ]
+          ]
+        },
+        {
+          "station": "0321",
+          "label": "草湖里",
+          "source": [
+            {
+              "table": "縣表3-2",
+              "firstPdfPage": 116,
+              "lastPdfPage": 116,
+              "station": "0321"
+            },
+            [
+              "草湖里"
+            ]
+          ]
+        },
+        {
+          "station": "0327",
+          "label": "樹腳里",
+          "source": [
+            {
+              "table": "縣表3-2",
+              "firstPdfPage": 116,
+              "lastPdfPage": 116,
+              "station": "0327"
+            },
+            [
+              "樹腳里"
+            ]
+          ]
+        },
+        {
+          "station": "0328",
+          "label": "樹腳里",
+          "source": [
+            {
+              "table": "縣表3-2",
+              "firstPdfPage": 116,
+              "lastPdfPage": 116,
+              "station": "0328"
+            },
+            [
+              "樹腳里"
+            ]
+          ]
+        },
+        {
+          "station": "0329",
+          "label": "樹腳里",
+          "source": [
+            {
+              "table": "縣表3-2",
+              "firstPdfPage": 116,
+              "lastPdfPage": 116,
+              "station": "0329"
+            },
+            [
+              "樹腳里"
+            ]
+          ]
+        }
+      ],
+      "currentReportingOverlap": [],
+      "positiveStationsOutside": [],
+      "variantScopeEvidence": [],
+      "candidateStatistics": {
+        "registered_voters": 18,
+        "ballots_cast": 11,
+        "valid_votes": 11,
+        "invalid_votes": 0
+      },
+      "candidateVoteControls": {
+        "council:10009:08:004": 1,
+        "council:10009:08:002": 1,
+        "council:10009:08:003": 7,
+        "council:10009:08:001": 2
+      },
+      "maySplit": false,
+      "mayTreatAsAdditionalVotes": false
+    },
+    {
+      "researchLocator": [
+        "final-counties.ndjson",
+        11
+      ],
+      "ballot": "mountain",
+      "contest": "council:10009:08",
+      "town": "林內鄉",
+      "researchMembers": [
+        "林中村",
+        "林南村"
+      ],
+      "classification": "arithmetic_rollup_of_different_original_station_scopes",
+      "originalLabels": [
+        {
+          "station": "0448",
+          "label": "林南村",
+          "source": [
+            {
+              "table": "縣表3-2",
+              "firstPdfPage": 121,
+              "lastPdfPage": 121,
+              "station": "0448"
+            },
+            [
+              "林南村"
+            ]
+          ]
+        },
+        {
+          "station": "0449",
+          "label": "林南村、林中村",
+          "source": [
+            {
+              "table": "縣表3-2",
+              "firstPdfPage": 121,
+              "lastPdfPage": 121,
+              "station": "0449"
+            },
+            [
+              "林南村、林中村"
+            ]
+          ]
+        },
+        {
+          "station": "0450",
+          "label": "林中村",
+          "source": [
+            {
+              "table": "縣表3-2",
+              "firstPdfPage": 121,
+              "lastPdfPage": 121,
+              "station": "0450"
+            },
+            [
+              "林中村"
+            ]
+          ]
+        },
+        {
+          "station": "0451",
+          "label": "林中村",
+          "source": [
+            {
+              "table": "縣表3-2",
+              "firstPdfPage": 121,
+              "lastPdfPage": 121,
+              "station": "0451"
+            },
+            [
+              "林中村"
+            ]
+          ]
+        },
+        {
+          "station": "0452",
+          "label": "林中村",
+          "source": [
+            {
+              "table": "縣表3-2",
+              "firstPdfPage": 121,
+              "lastPdfPage": 121,
+              "station": "0452"
+            },
+            [
+              "林中村"
+            ]
+          ]
+        }
+      ],
+      "currentReportingOverlap": [],
+      "positiveStationsOutside": [],
+      "variantScopeEvidence": [],
+      "candidateStatistics": {
+        "registered_voters": 8,
+        "ballots_cast": 4,
+        "valid_votes": 4,
+        "invalid_votes": 0
+      },
+      "candidateVoteControls": {
+        "council:10009:08:004": 0,
+        "council:10009:08:002": 2,
+        "council:10009:08:003": 0,
+        "council:10009:08:001": 2
+      },
+      "maySplit": false,
+      "mayTreatAsAdditionalVotes": false
+    },
+    {
+      "researchLocator": [
+        "scoped-variants.ndjson",
+        1
+      ],
+      "ballot": "plains",
+      "contest": "council:10009:07",
+      "town": "西螺鎮",
+      "researchMembers": [
+        "七座里",
+        "公舘里"
+      ],
+      "classification": "potential_standalone_original_reporting_unit",
+      "originalLabels": [
+        {
+          "station": "0412",
+          "label": "七座里、公館里",
+          "source": [
+            {
+              "table": "縣表3-2",
+              "firstPdfPage": 93,
+              "lastPdfPage": 93,
+              "station": "0412"
+            },
+            [
+              "七座里、公館里"
+            ]
+          ]
+        }
+      ],
+      "currentReportingOverlap": [],
+      "positiveStationsOutside": [],
+      "variantScopeEvidence": [
+        {
+          "name": "七座里",
+          "code": "026",
+          "station": "0412",
+          "scope": "七座里",
+          "neighbor": "七座里"
+        },
+        {
+          "name": "公舘里",
+          "code": "027",
+          "station": "0412",
+          "scope": "公舘里平地原住民議員異動至本所",
+          "neighbor": "公舘里平地原住民議員異動至本所"
+        }
+      ],
+      "candidateStatistics": {
+        "registered_voters": 2,
+        "ballots_cast": 1,
+        "valid_votes": 1,
+        "invalid_votes": 0
+      },
+      "candidateVoteControls": {
+        "council:10009:07:002": 0,
+        "council:10009:07:001": 1,
+        "council:10009:07:003": 0
+      },
+      "maySplit": false,
+      "mayTreatAsAdditionalVotes": false
+    },
+    {
+      "researchLocator": [
+        "scoped-variants.ndjson",
+        2
+      ],
+      "ballot": "mountain",
+      "contest": "council:10009:08",
+      "town": "元長鄉",
+      "researchMembers": [
+        "瓦磘村",
+        "鹿北村"
+      ],
+      "classification": "potential_standalone_original_reporting_unit",
+      "originalLabels": [
+        {
+          "station": "0226",
+          "label": "鹿北村、瓦磘村",
+          "source": [
+            {
+              "table": "縣表3-2",
+              "firstPdfPage": 111,
+              "lastPdfPage": 111,
+              "station": "0226"
+            },
+            [
+              "鹿北村、瓦磘村"
+            ]
+          ]
+        }
+      ],
+      "currentReportingOverlap": [],
+      "positiveStationsOutside": [],
+      "variantScopeEvidence": [
+        {
+          "name": "鹿北村",
+          "code": "016",
+          "station": "0226",
+          "scope": "鹿北村",
+          "neighbor": "鹿北村"
+        },
+        {
+          "name": "瓦磘村",
+          "code": "018",
+          "station": "0226",
+          "scope": "瓦磘村山地原住民議員異動至本所",
+          "neighbor": "瓦磘村山地原住民議員異動至本所"
+        }
+      ],
+      "candidateStatistics": {
+        "registered_voters": 5,
+        "ballots_cast": 4,
+        "valid_votes": 4,
+        "invalid_votes": 0
+      },
+      "candidateVoteControls": {
+        "council:10009:08:004": 0,
+        "council:10009:08:002": 3,
+        "council:10009:08:003": 1,
+        "council:10009:08:001": 0
+      },
+      "maySplit": false,
+      "mayTreatAsAdditionalVotes": false
+    }
+  ],
+  "netNewVotes": 0,
+  "closureApproved": false
+}

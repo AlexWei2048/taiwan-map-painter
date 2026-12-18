@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "baselineMain": "51050429b03840efec8cffebbf26cc850dcbfadb",
+  "researchPR": 873,
+  "researchHead": "0c9079163642b930f1dd3abdb7bdd7629a633afd",
+  "office": "council",
+  "date": "2026-11-28",
+  "grain": "original_printed_reporting_unit_not_legal_village_mapping",
+  "candidate": {
+    "file": "sources/history-expansion/research/2026-indigenous-cross-village-reporting-rollups/yunlin-two-original-scope-candidate.json",
+    "sha256": "db6931f2e4b65d0f0ef45c70027e10b31a25b77a07d81258d093979b642d6157"
+  },
+  "originalScope": {
+    "file": "sources/history-expansion/research/2026-indigenous-cross-village-reporting-rollups/grain-review.json",
+    "sha256": "cdb6a62cdbbfde47ae57d6a5531fe3aebcd5d562dd04174275eee7c6d463cbd7"
+  },
+  "files": [
+    {
+      "countyCode": "10009",
+      "ballot": "plains",
+      "file": "assets/village-precincts/2026-council-reporting-10009-plains-873-original.json",
+      "sha256": "b56b748d33668f2f65f4ec39fb9c17f1eb4c07d4c7781fba581d720ca2401b9d",
+      "controlFile": "assets/village-precincts/2026-council-plains-10009.json",
+      "controlSha256": "e78beec8a60a5a38b10bcf6c46e4aa021f822797b728cb30376906e73e26e9bf",
+      "counts": {
+        "rows": 1,
+        "statisticsFields": 4,
+        "stationRows": 1,
+        "controls": 3,
+        "zero": 0,
+        "combined": 1,
+        "noPriorPartial": 1
+      }
+    },
+    {
+      "countyCode": "10009",
+      "ballot": "mountain",
+      "file": "assets/village-precincts/2026-council-reporting-10009-mountain-873-original.json",
+      "sha256": "f91c3e629be4e3314174be2fc5c4c4de2133601a77f3bd21b04a08410d0f86e0",
+      "controlFile": "assets/village-precincts/2026-council-mountain-10009.json",
+      "controlSha256": "56f104453b4a248b094d72b8105f6319e94c1ef2a26dc1337e0ef5473b1a27ba",
+      "counts": {
+        "rows": 1,
+        "statisticsFields": 4,
+        "stationRows": 1,
+        "controls": 4,
+        "zero": 0,
+        "combined": 1,
+        "noPriorPartial": 1
+      }
+    }
+  ],
+  "totals": {
+    "rows": 2,
+    "statisticsFields": 8,
+    "stationRows": 2,
+    "controls": 7,
+    "zero": 0,
+    "combined": 2,
+    "noPriorPartial": 2
+  },
+  "newVotes": 0,
+  "newVillageMappings": 0,
+  "newBoundaries": 0,
+  "existingValidVotes": 5
+}

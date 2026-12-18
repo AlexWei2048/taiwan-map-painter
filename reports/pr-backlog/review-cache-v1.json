@@ -7853,6 +7853,192 @@
         "不关闭独立地图边界、未获原件的他处映射和跨里拆分。",
         "两个同值组仍保留既有四项；两个合报差不重复累加，也不拆给成员。"
       ]
+    },
+    {
+      "number": 831,
+      "head": "623c81cd5fd51c0763c0d7873d0c0e97203c5fce",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一发布执行者）",
+      "reviewId": "20261218-831-original-reporting-delivered",
+      "reviewedAtMain": "51050429b03840efec8cffebbf26cc850dcbfadb",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "village:2026-council-plains:63000:original-reporting",
+        "village:2026-council-mountain:63000:original-reporting"
+      ],
+      "remaining": [],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "c7fa67c9f7423598513e6674102add7b40fa1e3b"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/2026-taipei-indigenous-official-report-unit-statistics.md",
+          "blob": "a0a73f0f4759103ae7eae24110c7e97e19b5d6da"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taipei-indigenous-official-report-unit-statistics/fetch-inputs.sh",
+          "blob": "0ce933026e981f572444795f6dbdbcb879f14cec"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taipei-indigenous-official-report-unit-statistics/metrics-and-sources.json",
+          "blob": "0903ddb3f9d888c97ab63233f37820090d4d351d"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taipei-indigenous-official-report-unit-statistics/new-original-report-unit-statistics.json.gz",
+          "blob": "ba135488d5b5d2af998de1a2298365529d5fef94"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taipei-indigenous-official-report-unit-statistics/positive-original-reporting-candidate.json",
+          "blob": "ca7ab7f7f016ba5f4afb674d3612176d68e80ceb"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taipei-indigenous-official-report-unit-statistics/prepare-831-positive-groups.py",
+          "blob": "6ce2b4c11eca4245a37c612f281950887368a41f"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taipei-indigenous-official-report-unit-statistics/reconcile-cities.py",
+          "blob": "919febe93394503de3f884240a3a3c1ed2e0bd70"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taipei-indigenous-official-report-unit-statistics/reference-inputs.tsv",
+          "blob": "9961fd5dd95901d6ed3707bac2011917b345b1d5"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taipei-indigenous-official-report-unit-statistics/scope-and-reporting-differences.json.gz",
+          "blob": "9eb2485dbdd5b6a90a86cc3d994fc5918dc408a8"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taipei-indigenous-official-report-unit-statistics/verified-scope-addendum.json",
+          "blob": "d3c24b31949b9bf0887e08b207cae2347971dc7d"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taipei-indigenous-official-report-unit-statistics/verify-831-scope.py",
+          "blob": "1320274b4cbd3f72773f121b50b5a7a251de7a1b"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taipei-indigenous-official-report-unit-statistics/verify-county.py",
+          "blob": "c46f30a3934cfce7c20310a8a758d355d54b39f2"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-reporting-extension-831-positive.json",
+          "blob": "2b1aa04f930928ab1d713626b487c960e3c43edb"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-reporting-63000-plains-positive-expanded.json",
+          "blob": "502eca36046961f6bb3ad166ecb865599aa2aa86"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-reporting-63000-mountain-positive-expanded.json",
+          "blob": "ef050366484838dadb8f8d452eea4c858938b2ea"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-reporting-63000-plains.json",
+          "blob": "ed3160457f1f5868e1d229cbf13f03e4b583dd53"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-reporting-63000-mountain.json",
+          "blob": "56e9f3637494b688b8e236b8d840188730e70c34"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-reporting-extension-831.json",
+          "blob": "72b1515f9eedd7e37ec2f52a05406db0f472b4de"
+        },
+        {
+          "kind": "runtime",
+          "path": "scripts/council-reporting-taipei-831-audit.cjs",
+          "blob": "00af17b0f2599e39ac260bed058957581d97183b"
+        },
+        {
+          "kind": "runtime",
+          "path": "scripts/council-reporting-taipei-831-positive-audit.cjs",
+          "blob": "a7b1d47940c3de4814e44a6eece2b182abe57eb2"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261218-831-scoped-closure.json",
+          "blob": "5bb6d67ca304e69a955c1c6d527d66a320141069"
+        }
+      ],
+      "initialRelease": {
+        "releasePR": 998,
+        "releaseHead": "0a8391a4510a16e642b887b7014a962666f46d4c",
+        "mergeSha": "b3ee40a1d51cfb732abb640c73458054878e6874",
+        "regressionRun": 49982344604,
+        "visualRun": 49982344512,
+        "pagesRun": 49984117602,
+        "verifyLiveRun": 49984119479
+      },
+      "release": {
+        "releasePR": 1034,
+        "releaseHead": "32e84546b8a02a3ae2d1e4a51cb513f9f573a47d",
+        "mergeSha": "51050429b03840efec8cffebbf26cc850dcbfadb",
+        "regressionRun": 50184410620,
+        "visualRun": 50184410338,
+        "pagesRun": 50186169752,
+        "verifyLiveRun": 50186171340
+      },
+      "review": {
+        "scopeProof": "reports/research-handoffs/20261218-831-scoped-closure.json",
+        "netNew": 0,
+        "closedScope": "旧8组32项及新21组84项已发布，其他已覆盖或不适用仅作对账不入库。"
+      },
+      "exclusions": [
+        "不填地理ID、边界和当届法定几何、不把整组判给任何单里。",
+        "本次无新票数；释放的是经证明的原印统计粒度，不称全台村里地图完整。"
+      ]
     }
   ],
   "migrationNote": "Batch2 candidate after #982 live verification; two prior scopes refreshed, two partial indigenous station scopes added, preserve remaining tasks.; the two #982 station scopes use the exact new runtime blobs, independently reviewed as reporting-only changes and tested by stage run 49599152892. All four retain remaining work."
