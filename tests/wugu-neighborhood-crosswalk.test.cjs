@@ -12,6 +12,12 @@ test('Wugu crosswalk verifies observed neighborhood relationships only',()=>{
  const e=event.neighborhoodCrosswalkEvidence;
  assert.equal(e.sourceSha256,'c4de4f8593a49b74e40fe1bb5e7d032b53bb2c459a64b8bff3d12358d1224c8a');
  verify(raw,e);
+ const fangzhou=raw.filter(r=>r.newVillage==='芳洲里');
+ assert.deepEqual([...new Set(fangzhou.map(r=>r.newNeighborhood))].sort((a,b)=>a-b),Array.from({length:20},(_,i)=>i+1));
+ assert.equal(fangzhou.filter(r=>r.oldVillage==='成功里').length,2);
+ assert.equal(fangzhou.filter(r=>r.oldVillage==='成泰里').length,20);
+ const repeated=structuredClone(raw);repeated[1].physicalPages.push(repeated[0].physicalPages[0]);
+ assert.throws(()=>verify(repeated,e),/invalid page/);
  const copy=structuredClone(raw);copy[0].canTransferHistoricalVotes=true;
  assert.throws(()=>verify(copy,e),/unsafe scope/);
 });
