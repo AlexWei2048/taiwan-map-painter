@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
-  "revision": "d0f181e9073b53b6f5dabe5314cec86292c4acf1",
+  "revision": "29f7d51f32924c37477fe62d1c490d7330138dff",
   "scope": "所有县市",
   "before": {
     "partial": 2,
-    "core": 30,
-    "conflict": 12,
+    "core": 29,
+    "conflict": 13,
     "partial_verified": 12
   },
   "after": {
     "partial": 2,
-    "core": 42,
-    "conflict": 12
+    "core": 41,
+    "conflict": 13
   },
   "conflictScopeCounts": {
-    "core": 11,
+    "core": 12,
     "ancillary": 1,
     "unclassified": 0
   },
@@ -1587,11 +1587,11 @@
       "office": "township",
       "year": 2026,
       "scope": "所有县市",
-      "before": "core",
-      "status": "core",
-      "conflictScope": null,
+      "before": "conflict",
+      "status": "conflict",
+      "conflictScope": "core",
       "conflictBreakdown": {
-        "core": 0,
+        "core": 1,
         "ancillary": 0
       },
       "rosterVerified": true,
@@ -1601,9 +1601,22 @@
       "coverageGaps": [],
       "coreGaps": [],
       "otherGaps": [],
-      "conflicts": [],
+      "conflicts": [
+        {
+          "county": "宜兰县",
+          "kind": "formal_winner_roster",
+          "expected": "12 records",
+          "actual": "12 records",
+          "source": "https://web.cec.gov.tw/api/file/ce512f8c-b815-4334-aa61-dc6541c4fc1b.pdf"
+        }
+      ],
       "geographicConflicts": [],
-      "countyBlockers": []
+      "countyBlockers": [
+        {
+          "county": "宜兰县",
+          "status": "conflict"
+        }
+      ]
     },
     {
       "office": "president",
