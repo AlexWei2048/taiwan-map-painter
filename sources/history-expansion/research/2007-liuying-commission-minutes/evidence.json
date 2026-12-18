@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "baseline": "ce05b41c9fd753224091032fd65236642b3282a5",
+  "checkedOn": "2026-12-10",
+  "contestId": "by:township:2007-12-01:台南县:柳營鄉",
+  "taskId": "by:township:2007-12-01:台南县:柳營鄉#tickets",
+  "office": "township",
+  "nature": "by-election",
+  "historicalCounty": "臺南縣",
+  "district": "柳營鄉",
+  "term": 15,
+  "scope": "核实当届结果审定记录和附件定位；不替代完整开票清册",
+  "changes": [
+    {
+      "field": "occurrenceEvidence",
+      "oldValue": "official_schedule_and_reported_succession",
+      "newValue": "official_post_election_results_adopted",
+      "source": "minutes204",
+      "page": 1,
+      "status": "verified"
+    },
+    {
+      "field": "resultsApprovalDate",
+      "oldValue": null,
+      "newValue": "2007-12-06",
+      "source": "minutes204",
+      "page": 1,
+      "status": "verified",
+      "rawValue": "96年12月6日"
+    },
+    {
+      "field": "campaignSpendingCapTWD",
+      "oldValue": 2131000,
+      "newValue": 2131000,
+      "source": "minutes201",
+      "page": 1,
+      "status": "corroborated_only"
+    }
+  ],
+  "dateRoles": {
+    "scheduledPolling": "2007-12-01",
+    "actualPollingDirectEvidence": null,
+    "resultsApproved": "2007-12-06",
+    "scheduledWinnerNotice": "2007-12-08",
+    "actualWinnerNotice": null
+  },
+  "sources": [
+    {
+      "id": "minutes204",
+      "url": "https://web.cec.gov.tw/api/file/06d13f44-acad-4880-956f-8edb570c62ea.pdf#page=1",
+      "landing": "https://web.cec.gov.tw/tnec/article/18780",
+      "sha256": "5abaa1b52660e7de372f7ecb9a5bce32dfb3f108639686d05f642bffbe2f4755",
+      "pages": 6,
+      "entry": "七、提案討論，案由一",
+      "observed": "柳營鄉第15屆鄉長補選選舉結果等相關資料，議決通過；公開正文沒有候選人或票表附件。"
+    },
+    {
+      "id": "minutes201",
+      "url": "https://web.cec.gov.tw/api/file/b49c087c-d2f9-4ae4-85cc-1f68b3cb5500.pdf#page=1",
+      "landing": "https://web.cec.gov.tw/tnec/article/18785",
+      "sha256": "6aa9c7a24b981aa20f5fb6446fcf1d4a62b87e6a54fa51cc16df4d7856de8f9e",
+      "pages": 2,
+      "entry": "五、主席致詞；七、提案討論",
+      "observed": "讨论柳营乡长补选；登记须知修正后，竞选经费最高限额为2,131,000元，与既有进度表相符。公开第1页部分文字缺损，不补推会议日期或解职缘由。"
+    },
+    {
+      "id": "schedule",
+      "url": "https://web.cec.gov.tw/tnec/article/13439",
+      "entry": "第11、13项",
+      "observed": "已存选务进度，列12月1日投票、12月8日公告；不是实办票表或当选公告。"
+    }
+  ],
+  "candidateUpdates": [],
+  "statisticsUpdates": [],
+  "unresolved": [
+    "投票日的记录性原件",
+    "完整候选人名录及号次、推荐、性别和现任",
+    "正式当选名单及发文日",
+    "逐人票数及选举人数、实投、有效、无效"
+  ],
+  "relatedPRs": [
+    426,
+    461
+  ]
+}
