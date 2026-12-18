@@ -1,0 +1,49 @@
+{
+  "base": "fc8bc8f1173758f804020fca46d9c339a4db1f59",
+  "scope": {
+    "file": "assets/historical-by-election-returns/2006-shoufeng-township.json",
+    "researchPR": 338,
+    "researchHead": "cfd32ff9b6c7af3dedf82f1a6f0d8969106229bc",
+    "source": "https://web.archive.org/web/20240218094317/https://web.cec.gov.tw/old_upload/16/1016/attach/15/20090925153231.pdf",
+    "sourceSha256": "4fd3530863b964bb3b470e92bd907a9af594795c605afcb1723e337fd9f3873a",
+    "printedPage": 138,
+    "precinctCount": 21,
+    "verifiedPrecinctCount": 20,
+    "isolatedPrecincts": [
+      21
+    ],
+    "totals": {
+      "candidateVotes": [
+        3414,
+        4131
+      ],
+      "electorate": 15323,
+      "ballots": 7642,
+      "valid": 7545,
+      "invalid": 97
+    }
+  },
+  "phase": "stop_new",
+  "countyAndContestTotalsUnchanged": true,
+  "acceptedStationRows": 20,
+  "candidateVoteValuesAdded": 40,
+  "fourStatisticValuesAdded": 80,
+  "separateFromVillageMaps": true,
+  "isolatedPrintedCast": 56,
+  "arithmeticControlOnly": 54,
+  "sourceComparison": {
+    "nccu": "not independently confirmed for this by-election",
+    "taiwanvotes": "not independently confirmed at polling station grain",
+    "cec": "archived original compiled by Shoufeng township office",
+    "note": "Archived copy is not independent of the original."
+  },
+  "notClosed": [
+    338
+  ],
+  "remaining": [
+    "21所原印实投56与54的冲突，未得当届勘误",
+    "无同届辖区名单，不作村里对应或边界",
+    "葉鯤璟正式推荐证据仍缺",
+    "嘉义189所及磚标签不涉及此发布"
+  ]
+}

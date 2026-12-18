@@ -96,6 +96,20 @@
    e.partyColumnAsPrinted==='黨籍'&&c.candidates.every((r,i)=>{const x=e.candidateRows[i];return Array.isArray(x)&&x[0]===r.number&&x[1]===r.name&&x[2]===r.gender&&x[3]===r.party_membership_as_printed&&
     (x[3]==='無'?'無黨籍':x[3])===r.party&&x[4]===r.votes&&x[5]===r.elected&&r.party_source_status==='historical-membership-only'});
  }
+ // Exact archived Shoufeng township original; an archive URL alone is never accepted.
+ function verifiedShoufengArchivedReturn(c){
+  const e=c?.precinctReturnEvidence,t=e?.totals,d=c?.dateEvidence;
+  const archive='https://web.archive.org/web/20240218094317/https://web.cec.gov.tw/old_upload/16/1016/attach/15/20090925153231.pdf';
+  const hash='4fd3530863b964bb3b470e92bd907a9af594795c605afcb1723e337fd9f3873a';
+  return c?.id==='by:township:2006-11-04:花莲县:壽豐鄉'&&c.office==='township'&&c.county==='花莲县'&&c.district==='壽豐鄉'&&c.date==='2006-11-04'&&
+   c.result_source_status==='official-archived-shoufeng-return'&&[c.result_source,c.turnout_source,c.winner_source,e?.source,d?.officialReturn].every(v=>v===archive)&&
+   e.sourceSha256===hash&&d.sourceSha256===hash&&d.status==='confirmed-by-archived-official-return'&&d.printedPage===138&&e.printedPage===138&&
+   e.file==='assets/historical-by-election-returns/2006-shoufeng-township.json'&&e.researchPR===338&&e.researchHead==='cfd32ff9b6c7af3dedf82f1a6f0d8969106229bc'&&
+   e.precinctCount===21&&e.verifiedPrecinctCount===20&&Array.isArray(e.isolatedPrecincts)&&e.isolatedPrecincts.length===1&&e.isolatedPrecincts[0]===21&&
+   [['electorate',15323],['ballots',7642],['valid',7545],['invalid',97]].every(([k,v])=>t?.[k]===v&&c.turnout?.[k]===v)&&
+   Array.isArray(t.candidateVotes)&&t.candidateVotes.length===2&&Array.isArray(c.candidates)&&c.candidates.length===2&&
+   [[1,'葉鯤璟',3414,false],[2,'邱美淑',4131,true]].every(([n,name,v,w],i)=>{const x=c.candidates[i];return t.candidateVotes[i]===v&&x?.number===n&&x.name===name&&x.votes===v&&x.elected===w;});
+ }
  // The 2010 archive is an existing public evidence file, not a new village return.
  const precinctArchive2010='reports/research-handoffs/20261207-2010-byelection-505-returns-acceptance.json';
  const precinctArchiveCounts2010=new Map([
@@ -135,6 +149,7 @@
    if(c.status!=="district-results"){issue("未知结果状态");continue}
    if(!Array.isArray(c.candidates)||!c.candidates.length){issue("缺少候选人票表");continue}
    if(c.result_source_status==="official-election-register-reprint"&&!hsinchuRegisterReprint(c))issue("官方票表复刻证据无法对账");
+   if(c.result_source_status==="official-archived-shoufeng-return"&&!verifiedShoufengArchivedReturn(c))issue("寿丰公所原表引用无法对账");
    const nums=new Set(),unnumberedNames=new Set();
    for(const r of c.candidates){
     const missingNumber=r.number===null&&c.catalogSourceType==='supplemental-official-return'&&!c.town_results;
@@ -323,7 +338,7 @@
   const town=c.office==='township'?'na':c.town_results?.length?'verified':'pending';
   return {id:c.id,office:c.office,year:year(c),date:c.date,county:c.county,district:c.district,
    source:c.source_url,catalogSourceType:c.catalogSourceType||'official-index',resultSource:c.result_source||null,turnoutSource:c.turnout_source||null,townSource:c.town_result_source||null,
-   sourceReview:valid&&(c.result_source_status==='secondary-primary-pending'||(!/^https:\/\/(?:[^/]+\.)?gov\.tw\//.test(c.result_source||'')&&!hsinchuRegisterReprint(c)))?'pending':'na',
+   sourceReview:valid&&(c.result_source_status==='secondary-primary-pending'||(!/^https:\/\/(?:[^/]+\.)?gov\.tw\//.test(c.result_source||'')&&!hsinchuRegisterReprint(c)&&!verifiedShoufengArchivedReturn(c)))?'pending':'na',
    status:c.partial_turnout?.status==='electorate-conflict-ballots-verified'?'conflict':tickets==='pending'?'missing':turnout==='pending'?'partial':'core',tickets,turnout,town,
    ...(c.partial_candidate_returns?.rows?.length?{partialRoster:{count:c.partial_candidate_returns.rows.length,expected:c.partial_candidate_returns.expectedCandidates,complete:!!c.partial_candidate_returns.rosterComplete,...(c.winner_roster_evidence?{winnerListVerified:true}:{}),knownWinners:c.partial_candidate_returns.rows.filter(r=>r.elected===true).length,source:c.partial_candidate_returns.rows[0]?.source||null}}:{}),
    ...(c.partial_turnout||c.citywide_summary?.ballots===null?{partialTurnout:true}:{}),

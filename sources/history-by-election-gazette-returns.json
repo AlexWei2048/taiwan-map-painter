@@ -20002,24 +20002,57 @@
       "invalid": 97
     },
     "geometry": null,
-    "result_source": "https://zh.wikipedia.org/wiki/2005年中華民國鄉鎮市長選舉",
-    "result_source_status": "secondary-primary-pending",
+    "result_source": "https://web.archive.org/web/20240218094317/https://web.cec.gov.tw/old_upload/16/1016/attach/15/20090925153231.pdf",
+    "result_source_status": "official-archived-shoufeng-return",
     "candidate_source": "https://www.ly.gov.tw/EngPages/Detail.aspx?nodeid=4876&pid=9880",
-    "turnout_source": "https://zh.wikipedia.org/wiki/2005年中華民國鄉鎮市長選舉",
-    "winner_source": "https://zh.wikipedia.org/wiki/2005年中華民國鄉鎮市長選舉",
-    "source_notes": "第15届寿丰乡长补选：地方选委会选举实录索引第30项确认补选档案存在，但合并列示寿丰乡长与两场村里长补选日期为2007-01-20，和2006-09-28同期报道所载预定2006-11-04投票及二手结果表所载实际2006-11-04日期冲突。暂以同期报道及二手结果表日期入库，同一场不重复收录；投票日待正式公告核验。两名候选人由同期登记报道确认，号次、票数、投票概况及邱美淑当选、推荐政党据二手结果表暂录，叶鲲璟当届推荐政党留缺。所引官方逐投开票所旧档链接及其存档无法打开：https://web.archive.org/web/20240218094317/https://web.cec.gov.tw/old_upload/16/1016/attach/15/20090925153231.pdf；索引PDF文本可读、截图不可访问。两名得票合计7545，有效加无效7642，均对账。不得视为原始票表已核。",
+    "turnout_source": "https://web.archive.org/web/20240218094317/https://web.cec.gov.tw/old_upload/16/1016/attach/15/20090925153231.pdf",
+    "winner_source": "https://web.archive.org/web/20240218094317/https://web.cec.gov.tw/old_upload/16/1016/attach/15/20090925153231.pdf",
+    "source_notes": "花蓮縣壽豐鄉公所原始逐所票表印刷第138頁，標頭確認2006-11-04，總計與現庫候選票、當選標記、四項相符。第21所實投原印56與有效加無效及發出票54不符，逐所版隔離，不視為官方勘誤。無正式推薦政黨或村界證據。",
     "dateEvidence": {
-      "status": "provisional-exact-day-original-return-not-read",
+      "status": "confirmed-by-archived-official-return",
       "retainedDate": "2006-11-04",
       "rejectedAlternative": "2007-01-20",
       "reportedSwornDate": "2006-11-16",
-      "reason": "2006-11-17的同期现场报道明确补选胜者已于报道前一日宣誓就职。2007-01-20不能是这次同一补选的投票日。",
+      "reason": "当届寿丰乡公所原表印刷第138页的投票日期为民国95年11月4日；合列目录2007-01-20不另建同场。",
       "source": "https://web.archive.org/web/20140319145531/http://www.libertytimes.com.tw/2006/new/nov/17/today-north5.htm",
       "scheduledDateSource": "https://www.ly.gov.tw/EngPages/Detail.aspx?nodeid=4876&pid=9880",
       "indexSource": "https://web.cec.gov.tw/api/file/7dd8456e-b621-4179-93f1-d81fc3360717.pdf#page=3",
-      "review": "蛋卷同期报道原文转录；主聊天复查2006-09-28同期报道及现库对账，报纸存档本轮访问失败。保留投票日待原件核实。",
+      "review": "原件字节指纹已复核；旧同期报道、宣誓时间和目录同列证据继续保留。",
       "evidenceReport": "sources/history-expansion/research/2006-shoufeng-byelection-date/evidence.json",
-      "researchPR": 542
+      "researchPR": 542,
+      "officialReturn": "https://web.archive.org/web/20240218094317/https://web.cec.gov.tw/old_upload/16/1016/attach/15/20090925153231.pdf",
+      "sourceSha256": "4fd3530863b964bb3b470e92bd907a9af594795c605afcb1723e337fd9f3873a",
+      "printedPage": 138
+    },
+    "previousResultSources": {
+      "result_source": "https://zh.wikipedia.org/wiki/2005年中華民國鄉鎮市長選舉",
+      "result_source_status": "secondary-primary-pending",
+      "turnout_source": "https://zh.wikipedia.org/wiki/2005年中華民國鄉鎮市長選舉",
+      "winner_source": "https://zh.wikipedia.org/wiki/2005年中華民國鄉鎮市長選舉",
+      "source_notes": "第15届寿丰乡长补选：地方选委会选举实录索引第30项确认补选档案存在，但合并列示寿丰乡长与两场村里长补选日期为2007-01-20，和2006-09-28同期报道所载预定2006-11-04投票及二手结果表所载实际2006-11-04日期冲突。暂以同期报道及二手结果表日期入库，同一场不重复收录；投票日待正式公告核验。两名候选人由同期登记报道确认，号次、票数、投票概况及邱美淑当选、推荐政党据二手结果表暂录，叶鲲璟当届推荐政党留缺。所引官方逐投开票所旧档链接及其存档无法打开：https://web.archive.org/web/20240218094317/https://web.cec.gov.tw/old_upload/16/1016/attach/15/20090925153231.pdf；索引PDF文本可读、截图不可访问。两名得票合计7545，有效加无效7642，均对账。不得视为原始票表已核。"
+    },
+    "precinctReturnEvidence": {
+      "file": "assets/historical-by-election-returns/2006-shoufeng-township.json",
+      "researchPR": 338,
+      "researchHead": "cfd32ff9b6c7af3dedf82f1a6f0d8969106229bc",
+      "source": "https://web.archive.org/web/20240218094317/https://web.cec.gov.tw/old_upload/16/1016/attach/15/20090925153231.pdf",
+      "sourceSha256": "4fd3530863b964bb3b470e92bd907a9af594795c605afcb1723e337fd9f3873a",
+      "printedPage": 138,
+      "precinctCount": 21,
+      "verifiedPrecinctCount": 20,
+      "isolatedPrecincts": [
+        21
+      ],
+      "totals": {
+        "candidateVotes": [
+          3414,
+          4131
+        ],
+        "electorate": 15323,
+        "ballots": 7642,
+        "valid": 7545,
+        "invalid": 97
+      }
     }
   },
   "by:township:2008-01-26:云林县:斗六市": {
