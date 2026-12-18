@@ -11,7 +11,7 @@ test('Fixed #917 accepted groups are disjoint; raw control rows are not new vote
  for(const r of index.regular.filter(r=>r.year===2026&&r.office==='council'&&r.countyCode==='10005'&&['plains','mountain'].includes(r.ballot))){
    assert.ok(r.file);assert.ok(r.reportingUnitsFile);assert.equal(r.state,'partial');assert.equal(r.status.statistics,'partial');
  }
- assert.equal(index.summary.council2026PrintedReportingUnits,2910+8+7+1+10+21+2+6+149);assert.equal(index.summary.council2026PrintedStatisticsFields,11640+32+28+4+40+84+8+24+596);
+ assert.equal(index.summary.council2026PrintedReportingUnits,2910+8+7+1+10+21+2+6+149+864);assert.equal(index.summary.council2026PrintedStatisticsFields,11640+32+28+4+40+84+8+24+596+3456);
 });
 test('Reject changed candidate numbers, missing control rows, or a fabricated mapped assignment',()=>{
  const file='assets/village-precincts/2026-council-reporting-10010-mountain.json';
