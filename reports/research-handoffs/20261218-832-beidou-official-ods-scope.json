@@ -1,0 +1,203 @@
+{
+  "schemaVersion": 1,
+  "baseMain": "a3c98d4bc26530f6eda06f34801d99e30fb13664",
+  "researchPR": 832,
+  "researchHead": "f586d615ae4529f2efe0f2365e72c9bf2465f03d",
+  "date": "2026-11-28",
+  "contest": "council:10007:10",
+  "town": "北斗鎮",
+  "source": {
+    "announcement": "https://web.cec.gov.tw/chec/article/64692",
+    "officialLetter": "1153150116",
+    "date": "2026-08-31",
+    "ods": "https://web.cec.gov.tw/api/file/91dd5ae1-e7c1-4d12-9745-8e8682b110fe.ods",
+    "odsSha256": "4e567864a79e25b04e7861a673e72dc106d3d33bb845298651a7536271f8a8f7",
+    "zip": "https://web.cec.gov.tw/api/file/zip/64692.zip",
+    "zipSha256AtFetch": "9f31e119c9e3a798528744ae87824f59705c744df62eadcb48c57b2e736a4345",
+    "odsMatchesZipEntry": true,
+    "zipPdfMemberSha256": "4b9454fe0eedeae3fa14c6a2534b86031ea3f75ba699230542ef43efe0decaf5",
+    "locator": "content.xml / 19北斗鎮投開票所 / 1-based XML rows 11,12,13 (station, original Indigenous-village and ballot-type columns; carry row 13 forward only to 0876)"
+  },
+  "assignment": [
+    {
+      "station": "0875",
+      "indigenousField": "無",
+      "row": 11
+    },
+    {
+      "station": "0876",
+      "mountainLabels": [
+        "西德里",
+        "重慶里"
+      ],
+      "rows": [
+        12,
+        13
+      ]
+    }
+  ],
+  "productionFiles": [
+    {
+      "path": "assets/village-precincts/2026-council-mountain.json",
+      "blob": "dbe70d913b94d3e96cc98af3c53a2599b007a71d"
+    },
+    {
+      "path": "assets/village-precincts/2026-council-reporting-10007-mountain.json",
+      "blob": "eda0ee9c5cd15bbd981a2daa3b41a9c9885a5028"
+    },
+    {
+      "path": "assets/village-precincts/2026-council-reporting-10007-mountain-expanded.json",
+      "blob": "602656b7880bace4a863e9ff83a09e7f19755ce4"
+    }
+  ],
+  "publishedStations": [
+    {
+      "countyCode": "10007",
+      "contestId": "council:10007:10",
+      "station": "0875",
+      "townOfficial": "北斗鎮",
+      "unitId": null,
+      "scopeStatus": "raw_scope_only_no_village_allocation",
+      "originalVillageLabel": "西德里",
+      "sourceSheet": "第10選舉區",
+      "sourceRow": 955,
+      "continuationRows": [],
+      "statistics": {
+        "valid_votes": 2,
+        "invalid_votes": 0,
+        "ballots_cast": 2,
+        "registered_voters": 2
+      },
+      "votes": [
+        [
+          "council:10007:10:007",
+          1,
+          0,
+          "D"
+        ],
+        [
+          "council:10007:10:003",
+          2,
+          2,
+          "E"
+        ],
+        [
+          "council:10007:10:004",
+          3,
+          0,
+          "F"
+        ],
+        [
+          "council:10007:10:008",
+          4,
+          0,
+          "G"
+        ],
+        [
+          "council:10007:10:006",
+          5,
+          0,
+          "H"
+        ],
+        [
+          "council:10007:10:005",
+          6,
+          0,
+          "I"
+        ],
+        [
+          "council:10007:10:001",
+          7,
+          0,
+          "J"
+        ],
+        [
+          "council:10007:10:002",
+          8,
+          0,
+          "K"
+        ]
+      ]
+    },
+    {
+      "countyCode": "10007",
+      "contestId": "council:10007:10",
+      "station": "0876",
+      "townOfficial": "北斗鎮",
+      "unitId": null,
+      "scopeStatus": "raw_scope_only_no_village_allocation",
+      "originalVillageLabel": "重慶里、西德里",
+      "sourceSheet": "第10選舉區",
+      "sourceRow": 956,
+      "continuationRows": [
+        957
+      ],
+      "statistics": {
+        "valid_votes": 5,
+        "invalid_votes": 0,
+        "ballots_cast": 5,
+        "registered_voters": 11
+      },
+      "votes": [
+        [
+          "council:10007:10:007",
+          1,
+          1,
+          "D"
+        ],
+        [
+          "council:10007:10:003",
+          2,
+          2,
+          "E"
+        ],
+        [
+          "council:10007:10:004",
+          3,
+          0,
+          "F"
+        ],
+        [
+          "council:10007:10:008",
+          4,
+          1,
+          "G"
+        ],
+        [
+          "council:10007:10:006",
+          5,
+          0,
+          "H"
+        ],
+        [
+          "council:10007:10:005",
+          6,
+          0,
+          "I"
+        ],
+        [
+          "council:10007:10:001",
+          7,
+          1,
+          "J"
+        ],
+        [
+          "council:10007:10:002",
+          8,
+          0,
+          "K"
+        ]
+      ]
+    }
+  ],
+  "townTotals": {
+    "stations": 30,
+    "registered_voters": 71,
+    "ballots_cast": 42,
+    "valid_votes": 41,
+    "invalid_votes": 1
+  },
+  "disposition": "Archived original contradicts 0875 mountain turnout row; do not infer village or move the two votes. 0875 and 0876 stay disjoint original station rows. No same-day revised scope was produced.",
+  "newVotes": 0,
+  "closureApproved": false
+}
