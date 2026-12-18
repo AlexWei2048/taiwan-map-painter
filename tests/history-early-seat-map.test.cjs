@@ -14,8 +14,10 @@ test('1989 provincial archived seats distinguish county and cross-county ballots
 test('1991 assembly county map never assigns minority seats or unverified old list positions to counties',async()=>{
  const rows=await C.load1991(fetcher),m=A.model(rows,'national-assembly');
  assert.equal(m.counties.length,25);assert.equal(m.counties.reduce((n,g)=>n+g.districts,0),56);
- assert.equal(m.counties.reduce((n,g)=>n+g.seats,0),219);assert.equal(m.counties.reduce((n,g)=>n+g.confirmed,0),90+71);
- const reviewed=rows.filter(r=>r.initialElectedEvidence);assert.equal(reviewed.length,43+71);assert.equal(reviewed.filter(r=>r.elected===true).length,42+71);assert.equal(reviewed.filter(r=>r.elected===false).length,1);assert(reviewed.every(r=>r.ballot==='regional'));assert.equal(rows.filter(r=>r.ballot==='regional'&&r.elected===true&&!r.initialElectedEvidence).length,48);
+ assert.equal(m.counties.reduce((n,g)=>n+g.seats,0),219);assert.equal(m.counties.reduce((n,g)=>n+g.confirmed,0),90+71+3);
+ const reviewed=rows.filter(r=>r.initialElectedEvidence);assert.equal(reviewed.length,43+71+3);assert.equal(reviewed.filter(r=>r.elected===true).length,42+71+3);assert.equal(reviewed.filter(r=>r.elected===false).length,1);assert(reviewed.every(r=>r.ballot==='regional'));assert.equal(rows.filter(r=>r.ballot==='regional'&&r.elected===true&&!r.initialElectedEvidence).length,48);
+ const chiayi=reviewed.filter(r=>r.initialElectedEvidence==='reports/research-handoffs/20261218-515-chiayi-initial-winners.json');
+ assert.deepEqual(chiayi.map(r=>[r.number,r.name,r.votes,r.elected]).sort((a,b)=>a[0]-b[0]),[[1,'蔡啟芳',20114,true],[2,'江義雄',36733,true],[3,'張炳文',17555,true]]);
  assert.equal(m.special.length,2);assert.equal(m.special.reduce((n,g)=>n+g.seats,0),6);assert(m.special.every(g=>g.confirmed===0));
 });
 test('ties and unknown party remain distinct',()=>{
