@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "contestId": "1993-mayor:连江县:regional:连江县",
+  "electionDate": "1993-11-27",
+  "county": "连江县",
+  "office": "mayor",
+  "ballot": "regional",
+  "level": "polling-place",
+  "note": "同期报载逐所票表。公报以当届配置列村里范围；7所均为多村里合组，未拆分票数。",
+  "candidates": [
+    {
+      "number": 1,
+      "nameAsPrinted": "曹常順"
+    }
+  ],
+  "sources": {
+    "returns": {
+      "kind": "contemporary-published-returns",
+      "url": "https://client.matsu.idv.tw/literature/matsunews/1993_11.pdf#page=55",
+      "sha256": "6a8d71803a10c1cbea6d687f9785360e137200a49aca6790ed18f7699adf6000",
+      "pdfPage": 55,
+      "printedPage": 2
+    },
+    "precinctJurisdiction": {
+      "kind": "official-election-bulletin",
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/082%E5%B9%B4/29%E9%80%A3%E6%B1%9F%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf#page=1",
+      "sha256": "ea1322889810ad3c1299997e610a230154d2fa789907641b137dc01cf8ce7d82",
+      "pdfPage": 1,
+      "locator": "壹、連江縣投（開）票所設置地點一覽表；配置前往投票村別原印列"
+    }
+  },
+  "precincts": [
+    {
+      "station": "0001",
+      "town": "南竿乡",
+      "villagesAsPrinted": [
+        "介壽村",
+        "復興村",
+        "經澤村"
+      ],
+      "scope": "combined-villages",
+      "registered_voters": 1327,
+      "ballots_cast": 878,
+      "valid_votes": 779,
+      "invalid_votes": 99,
+      "votes": [
+        779
+      ]
+    },
+    {
+      "station": "0002",
+      "town": "南竿乡",
+      "villagesAsPrinted": [
+        "清水村",
+        "仁愛村",
+        "津沙村",
+        "馬祖村",
+        "珠螺村",
+        "四維村"
+      ],
+      "scope": "combined-villages",
+      "registered_voters": 670,
+      "ballots_cast": 427,
+      "valid_votes": 387,
+      "invalid_votes": 40,
+      "votes": [
+        387
+      ]
+    },
+    {
+      "station": "0003",
+      "town": "北竿乡",
+      "villagesAsPrinted": [
+        "塘岐村",
+        "后沃村",
+        "橋仔村"
+      ],
+      "scope": "combined-villages",
+      "registered_voters": 491,
+      "ballots_cast": 311,
+      "valid_votes": 244,
+      "invalid_votes": 67,
+      "votes": [
+        244
+      ]
+    },
+    {
+      "station": "0004",
+      "town": "北竿乡",
+      "villagesAsPrinted": [
+        "坂里村",
+        "白沙村",
+        "芹壁村"
+      ],
+      "scope": "combined-villages",
+      "registered_voters": 233,
+      "ballots_cast": 134,
+      "valid_votes": 98,
+      "invalid_votes": 36,
+      "votes": [
+        98
+      ]
+    },
+    {
+      "station": "0005",
+      "town": "莒光乡",
+      "villagesAsPrinted": [
+        "青帆村",
+        "田沃村",
+        "西坵村"
+      ],
+      "scope": "combined-villages",
+      "registered_voters": 207,
+      "ballots_cast": 139,
+      "valid_votes": 120,
+      "invalid_votes": 19,
+      "votes": [
+        120
+      ]
+    },
+    {
+      "station": "0006",
+      "town": "莒光乡",
+      "villagesAsPrinted": [
+        "大坪村",
+        "福正村"
+      ],
+      "scope": "combined-villages",
+      "registered_voters": 162,
+      "ballots_cast": 95,
+      "valid_votes": 88,
+      "invalid_votes": 7,
+      "votes": [
+        88
+      ]
+    },
+    {
+      "station": "0007",
+      "town": "东引乡",
+      "villagesAsPrinted": [
+        "中柳村",
+        "樂華村"
+      ],
+      "scope": "combined-villages",
+      "registered_voters": 425,
+      "ballots_cast": 301,
+      "valid_votes": 285,
+      "invalid_votes": 16,
+      "votes": [
+        285
+      ]
+    }
+  ]
+}

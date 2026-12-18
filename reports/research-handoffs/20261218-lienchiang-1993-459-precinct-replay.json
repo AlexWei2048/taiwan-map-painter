@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "kind": "candidate-original-review-not-production",
+  "base": "152ee6c6057735c8c21617b38f672281eba2cc28",
+  "researchPR": 459,
+  "researchHead": "f8559f1e44ff67b214ce2338f460140202d823d7",
+  "publicCandidatePath": "assets/historical-election-returns/1993-lienchiang-mayor.json",
+  "sources": {
+    "returns": {
+      "kind": "contemporary-published-returns",
+      "url": "https://client.matsu.idv.tw/literature/matsunews/1993_11.pdf#page=55",
+      "sha256": "6a8d71803a10c1cbea6d687f9785360e137200a49aca6790ed18f7699adf6000",
+      "pdfPage": 55,
+      "printedPage": 2
+    },
+    "precinctJurisdiction": {
+      "kind": "official-election-bulletin",
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/082%E5%B9%B4/29%E9%80%A3%E6%B1%9F%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf#page=1",
+      "sha256": "ea1322889810ad3c1299997e610a230154d2fa789907641b137dc01cf8ce7d82",
+      "pdfPage": 1,
+      "locator": "壹、連江縣投（開）票所設置地點一覽表；配置前往投票村別原印列"
+    }
+  },
+  "controls": {
+    "officialWinnerRoster": "https://web.cec.gov.tw/api/file/cb78d8cd-4693-41fb-8c7f-fa6b60dc9e2d.pdf#page=1",
+    "confirmedWinnerVotes": 2001,
+    "county": [
+      3515,
+      2285,
+      2001,
+      284
+    ],
+    "towns": {
+      "南竿乡": [
+        1997,
+        1305,
+        1166,
+        139
+      ],
+      "北竿乡": [
+        724,
+        445,
+        342,
+        103
+      ],
+      "莒光乡": [
+        369,
+        234,
+        208,
+        26
+      ],
+      "东引乡": [
+        425,
+        301,
+        285,
+        16
+      ]
+    },
+    "statOrder": [
+      "registered_voters",
+      "ballots_cast",
+      "valid_votes",
+      "invalid_votes"
+    ],
+    "stationCount": 7,
+    "stationVoteCells": 7,
+    "stationCoreStatistics": 28,
+    "rawVillageAssignments": 22,
+    "multiVillageGroups": 7,
+    "deltaHigherLevel": 0
+  },
+  "discrepancy": {
+    "town": "南竿乡",
+    "printedSubtotalElectorate": 1977,
+    "reconciledElectorate": 1997,
+    "note": "1327+670、1305+692、县内四乡总合均支持现库1997。原报所票不修改。"
+  },
+  "limits": [
+    "县、乡一级数据已经上线；候选只新增逐所资料并保留官方配置原文",
+    "公报名录用于辖村，不作逐所票数的独立来源；县选委会正式当选名册仅核对2001县票",
+    "政大与 TaiwanVotes 未找到同层原始逐所表",
+    "无精确历史几何或现代村里ID，不按地址或后世区划确认，不拆分合组票数",
+    "仍需正式发布分支及网站下载入口"
+  ]
+}
