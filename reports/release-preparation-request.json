@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "20261219-penghu-614-379-evidence",
-  "release": "release/20261219-penghu-614-379-evidence",
-  "base": "d373a9645a77b021300f71b71a5e0558d6cbaca6",
+  "reviewRevision": "20261219-yilan-executive-precincts",
+  "release": "release/20261219-yilan-executive-precincts",
+  "base": "853c9597995a581b4fa2ec95ea6afc612631be09",
   "acceptedCandidates": [
     {
-      "commit": "cf1f8a342c279af6d773a50b9bf13d00633f8b9d",
-      "scope": "#614 scoped closure receipt: 42 stations/126 existing votes from #1072, evidence now archived in verified #1074; archive missing 8 exact research files for #379 and 1992 CEC bulletin ballot identity evidence. Net production data: 0."
+      "commit": "0590ffdd3ddbafe4581059a2c2323e6228e5ded2",
+      "scope": "Existing merged #713/#715/#717 datasets: independently replayed 920 CEC archived items and verified download runtime; 862 official precinct×office rows / 3288 candidate cells / 3448 core-stat cells, no village remap. Cumulative prior-release audits and missing fixed evidence archives do not add votes."
     }
   ],
   "remaining": [
-    "#615/#619 保留马公湖西和县级异文；共享数据缺口键不关。",
-    "#379 不关闭，不扩大 2020 年辖区或边界，不重复导入既有238逐所票种。",
-    "仅受控调度可实际结案 #614。"
+    "宜兰大同乡10所、20个原开票候选值不纳入，不推算重计逐所。",
+    "仅公开逐所档案JSON，不改原有合计或地图；无当届辖里证据则不设置村里ID。",
+    "历史回执与初次开票证据不计新增及自动结案。"
   ]
 }

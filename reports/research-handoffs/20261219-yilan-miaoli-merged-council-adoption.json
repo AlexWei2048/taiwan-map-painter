@@ -1,0 +1,251 @@
+{
+  "schemaVersion": 1,
+  "baseMain": "d373a9645a77b021300f71b71a5e0558d6cbaca6",
+  "scope": "council only plus separate Miaoli mayor/township statistics replay",
+  "sources": [
+    {
+      "n": 713,
+      "code": "10002",
+      "head": "2cbdc35ec57b1a3784cdfc62454568089c75dc30",
+      "ghMerge": "6e4644b8f10aa1cdf02f9ec866648ea700eccc52",
+      "src": {
+        "path": "sources/history-expansion/research/2026-yilan-precinct-turnout/station-voting-statistics.csv.gz",
+        "blob": "cb1792c8c09dddf5b3779aeb80d8f8e574d46ffc",
+        "main": "cb1792c8c09dddf5b3779aeb80d8f8e574d46ffc"
+      },
+      "sha256": "03d3d3ca4e1a1d27ba130e6aee656e3b244bdf6a8100dc019af1f91030caf47b",
+      "exact": 8,
+      "total": 8,
+      "missing": [],
+      "diverged": []
+    },
+    {
+      "n": 719,
+      "code": "10002",
+      "head": "5a3c0f460c4f134dc51af784a9ce1377b35d552b",
+      "ghMerge": "6e4644b8f10aa1cdf02f9ec866648ea700eccc52",
+      "src": {
+        "path": "sources/history-expansion/research/2026-yilan-council-regional-precinct-votes/station-candidate-votes.csv.gz",
+        "blob": "97e676bfbb5d8275ca70d5bcd39a0173271de900",
+        "main": "97e676bfbb5d8275ca70d5bcd39a0173271de900"
+      },
+      "sha256": "ba5d5b8d95b9a3afcdd2fc1adc718007d01d001b84c7bbaf2a5a291c03d14c43",
+      "exact": 11,
+      "total": 11,
+      "missing": [],
+      "diverged": []
+    },
+    {
+      "n": 720,
+      "code": "10002",
+      "head": "60230ad5cfb3308a22ec6d0b080eef5615ad9438",
+      "ghMerge": "6e4644b8f10aa1cdf02f9ec866648ea700eccc52",
+      "src": {
+        "path": "sources/history-expansion/research/2026-yilan-council-indigenous-precinct-votes/station-candidate-votes.csv.gz",
+        "blob": "f59525aabbf7c696b7ac348b03b550ce6012d944",
+        "main": "f59525aabbf7c696b7ac348b03b550ce6012d944"
+      },
+      "sha256": "19380c97face61e9fb95e3fe8c20c3efaae59a5deb8a7ccd05ad85fd79c83a2c",
+      "exact": 15,
+      "total": 15,
+      "missing": [],
+      "diverged": []
+    },
+    {
+      "n": 731,
+      "code": "10005",
+      "head": "ce3efd25bdd4dc8048b3e0e1882500f00dffc3fc",
+      "ghMerge": "6e4644b8f10aa1cdf02f9ec866648ea700eccc52",
+      "src": {
+        "path": "sources/history-expansion/research/2026-miaoli-precinct-turnout/station-voting-statistics.csv.gz",
+        "blob": "d1ddf2c1de8613766a553b2f74f1a61efb1b427f",
+        "main": "d1ddf2c1de8613766a553b2f74f1a61efb1b427f"
+      },
+      "sha256": "6c4ab1e4976e668d4d4007865e08c8956299f4b877d3ca3f293e9edab31a12e4",
+      "exact": 8,
+      "total": 8,
+      "missing": [],
+      "diverged": []
+    },
+    {
+      "n": 735,
+      "code": "10005",
+      "head": "51b19cb2725eb0c2d939163c3d917a4c51e1de37",
+      "ghMerge": "6e4644b8f10aa1cdf02f9ec866648ea700eccc52",
+      "src": {
+        "path": "sources/history-expansion/research/2026-miaoli-regional-council-precinct-votes/station-candidate-votes.csv.gz",
+        "blob": "c3d7c040ac6abd31012c73fdf1e482cf0b3e1112",
+        "main": "c3d7c040ac6abd31012c73fdf1e482cf0b3e1112"
+      },
+      "sha256": "c83a8d62931174245edd5736d73f8fa83863f6ecdeba374cf25452ff39d8b013",
+      "exact": 13,
+      "total": 13,
+      "missing": [],
+      "diverged": []
+    },
+    {
+      "n": 738,
+      "code": "10005",
+      "head": "f19bc6131b42312519685c7cd5a57b59a89ee68e",
+      "ghMerge": "6e4644b8f10aa1cdf02f9ec866648ea700eccc52",
+      "src": {
+        "path": "sources/history-expansion/research/2026-miaoli-indigenous-council-precinct-votes/station-candidate-votes.csv.gz",
+        "blob": "b421ccc31cfea3227b473c4ad30981aae762e98a",
+        "main": "b421ccc31cfea3227b473c4ad30981aae762e98a"
+      },
+      "sha256": "3e6afc40f472b8020eab151e41e1e295aaa23a22e11a10a0387c6feb9d3a5b2f",
+      "exact": 18,
+      "total": 18,
+      "missing": [],
+      "diverged": []
+    }
+  ],
+  "live_sha256": {
+    "regional": "a73cb5553bac666fe46b6498600ed73c1a50e1ba37b849088422a9e942cfcb9e",
+    "plains": "6c06de84723b2dfdbe0f5cf96d6bb34008d7877783da71102759ce5091961617",
+    "mountain": "5ab47a149f6decce821b3f51e5b78c321ade79006cb49add9f72550bb80143a7"
+  },
+  "case_results": [
+    {
+      "pr": 713,
+      "code": "10002",
+      "out_of_council_scope": 872,
+      "ballots": {
+        "mountain": {
+          "kind": "statistic_rows",
+          "source_count": 436,
+          "live_count": 436,
+          "diff_count": 0,
+          "sample_diffs": []
+        },
+        "plains": {
+          "kind": "statistic_rows",
+          "source_count": 436,
+          "live_count": 436,
+          "diff_count": 0,
+          "sample_diffs": []
+        },
+        "regional": {
+          "kind": "statistic_rows",
+          "source_count": 436,
+          "live_count": 436,
+          "diff_count": 0,
+          "sample_diffs": []
+        }
+      }
+    },
+    {
+      "pr": 719,
+      "code": "10002",
+      "out_of_council_scope": 0,
+      "ballots": {
+        "regional": {
+          "kind": "candidate_cells",
+          "source_count": 2812,
+          "live_count": 2812,
+          "diff_count": 0,
+          "sample_diffs": []
+        }
+      }
+    },
+    {
+      "pr": 720,
+      "code": "10002",
+      "out_of_council_scope": 0,
+      "ballots": {
+        "mountain": {
+          "kind": "candidate_cells",
+          "source_count": 872,
+          "live_count": 872,
+          "diff_count": 0,
+          "sample_diffs": []
+        },
+        "plains": {
+          "kind": "candidate_cells",
+          "source_count": 436,
+          "live_count": 436,
+          "diff_count": 0,
+          "sample_diffs": []
+        }
+      }
+    },
+    {
+      "pr": 731,
+      "code": "10005",
+      "out_of_council_scope": 1016,
+      "ballots": {
+        "mountain": {
+          "kind": "statistic_rows",
+          "source_count": 508,
+          "live_count": 508,
+          "diff_count": 0,
+          "sample_diffs": []
+        },
+        "plains": {
+          "kind": "statistic_rows",
+          "source_count": 508,
+          "live_count": 508,
+          "diff_count": 0,
+          "sample_diffs": []
+        },
+        "regional": {
+          "kind": "statistic_rows",
+          "source_count": 508,
+          "live_count": 508,
+          "diff_count": 0,
+          "sample_diffs": []
+        }
+      }
+    },
+    {
+      "pr": 735,
+      "code": "10005",
+      "out_of_council_scope": 0,
+      "ballots": {
+        "regional": {
+          "kind": "candidate_cells",
+          "source_count": 5250,
+          "live_count": 5250,
+          "diff_count": 0,
+          "sample_diffs": []
+        }
+      }
+    },
+    {
+      "pr": 738,
+      "code": "10005",
+      "out_of_council_scope": 0,
+      "ballots": {
+        "mountain": {
+          "kind": "candidate_cells",
+          "source_count": 1016,
+          "live_count": 1016,
+          "diff_count": 0,
+          "sample_diffs": []
+        },
+        "plains": {
+          "kind": "candidate_cells",
+          "source_count": 1016,
+          "live_count": 1016,
+          "diff_count": 0,
+          "sample_diffs": []
+        }
+      }
+    }
+  ],
+  "additionalMiaoliStats": [
+    {
+      "office": "mayor",
+      "gitBlob": "a6cbc9dd43e27c64e9e0f6022253beea33d6f803",
+      "rows": 508,
+      "differences": 0
+    },
+    {
+      "office": "township",
+      "gitBlob": "525d5635e58502380cc786eee9f3cc3d564a5e7a",
+      "rows": 508,
+      "differences": 0
+    }
+  ],
+  "netNew": 0
+}

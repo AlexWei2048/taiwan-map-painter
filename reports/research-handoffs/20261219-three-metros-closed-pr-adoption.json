@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "auditKind": "closed_unmerged_adoption",
+  "baseMain": "d373a9645a77b021300f71b71a5e0558d6cbaca6",
+  "formalIntakePR": 904,
+  "formalIntakeMerge": "595d304863c979d0d446ab2e885d4c3e0b757838",
+  "actualPagesRoot": "https://alexwei2048.github.io/taiwan-map-painter/assets/village-precincts/",
+  "liveSha256ByBallot": {
+    "regional": "a73cb5553bac666fe46b6498600ed73c1a50e1ba37b849088422a9e942cfcb9e",
+    "plains": "6c06de84723b2dfdbe0f5cf96d6bb34008d7877783da71102759ce5091961617",
+    "mountain": "5ab47a149f6decce821b3f51e5b78c321ade79006cb49add9f72550bb80143a7"
+  },
+  "cases": [
+    {
+      "pr": 895,
+      "county": "台北市",
+      "source_head": "629aaa2e3f56f9bd40f31857d3c046d14f84da6e",
+      "archive_sha256": "8bda50e148c3711a4a718a6460d221457282feb06bd73d55e7d0930b186e236c",
+      "exact_research_files": 12,
+      "ballots": {
+        "regional": {
+          "votes": 28177,
+          "rows": 1790,
+          "voteDiff": 0,
+          "statsDiff": 0
+        },
+        "plains": {
+          "votes": 3580,
+          "rows": 1790,
+          "voteDiff": 0,
+          "statsDiff": 0
+        },
+        "mountain": {
+          "votes": 5370,
+          "rows": 1790,
+          "voteDiff": 0,
+          "statsDiff": 0
+        }
+      }
+    },
+    {
+      "pr": 897,
+      "county": "桃园市",
+      "source_head": "0291468627620e486db7f61a6eaa155e02e7f775",
+      "archive_sha256": "8004c9cc49a3e7e904ee2a7a4f47fb1c49eab7e8610624eb7733fcd3bcf93ca3",
+      "exact_research_files": 16,
+      "ballots": {
+        "regional": {
+          "votes": 16008,
+          "rows": 1479,
+          "voteDiff": 0,
+          "statsDiff": 0
+        },
+        "plains": {
+          "votes": 8874,
+          "rows": 1479,
+          "voteDiff": 0,
+          "statsDiff": 0
+        },
+        "mountain": {
+          "votes": 11832,
+          "rows": 1479,
+          "voteDiff": 0,
+          "statsDiff": 0
+        }
+      }
+    },
+    {
+      "pr": 898,
+      "county": "台南市",
+      "source_head": "a188ce762eb68f92888a370581fcfefb06b0692e",
+      "archive_sha256": "b301b546370593ae10e05c6a0490a3477e0f40a6c11b5918870855dc4ce81da5",
+      "exact_research_files": 16,
+      "ballots": {
+        "regional": {
+          "votes": 12557,
+          "rows": 1563,
+          "voteDiff": 0,
+          "statsDiff": 0
+        },
+        "plains": {
+          "votes": 3126,
+          "rows": 1563,
+          "voteDiff": 0,
+          "statsDiff": 0
+        },
+        "mountain": {
+          "votes": 3126,
+          "rows": 1563,
+          "voteDiff": 0,
+          "statsDiff": 0
+        }
+      }
+    }
+  ],
+  "archivalComparisons": [
+    {
+      "pr": 895,
+      "state": "closed",
+      "merged": false,
+      "closedAt": "2026-12-15T08:34:40Z",
+      "archivePath": "sources/history-expansion/research/2026-taipei-indigenous-precinct-candidate-votes/intake-csv.tar.gz",
+      "exactMainFiles": 12,
+      "totalResearchFiles": 12
+    },
+    {
+      "pr": 897,
+      "state": "closed",
+      "merged": false,
+      "closedAt": "2026-12-15T08:34:45Z",
+      "archivePath": "sources/history-expansion/research/2026-taoyuan-council-precinct-votes/intake-csv.tar.gz",
+      "exactMainFiles": 16,
+      "totalResearchFiles": 16
+    },
+    {
+      "pr": 898,
+      "state": "closed",
+      "merged": false,
+      "closedAt": "2026-12-15T08:34:51Z",
+      "archivePath": "sources/history-expansion/research/2026-tainan-council-precinct-votes/intake-csv.tar.gz",
+      "exactMainFiles": 16,
+      "totalResearchFiles": 16
+    }
+  ],
+  "productionScope": "All 92,650 published candidate cells and 14,496 polling-station/ballot statistical rows across these three PRs are matched; actual new data zero, no PR action. Existing split/combined group, original glyphs and geographic evidence remain scoped separately."
+}

@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "main": "d373a9645a77b021300f71b71a5e0558d6cbaca6",
+  "status": "candidate_preflight_no_intake",
+  "sourcePRs": [
+    [
+      715,
+      "研究：2026 宜兰县长 436 所候选人得票",
+      "closed",
+      true,
+      "0743908e17304be301ade968d3ecde4128cb9804"
+    ],
+    [
+      717,
+      "研究：2026 宜兰 12 场乡镇市长 436 所逐所得票",
+      "closed",
+      true,
+      "5fbad6d6b166f9dfc28ef33d3230f815522ef5d0"
+    ]
+  ],
+  "statisticsPR": 713,
+  "pinned_sha256": {
+    "yilan-history.json": "5b0b2f3990133997c73310325722e64e0a32b410b8fba90f5f6949b09c235f60",
+    "yilan-mayor.csv.gz": "ae7fb60bb34f25ee2288c5b45ce780db99a252119073d721b6303e98b9e335cd",
+    "yilan-township.csv.gz": "b46b70739226c785fcd39f11d8b4cf5029034d9c4067e9bdb576f88d9559e6e7",
+    "713.csv.gz": "03d3d3ca4e1a1d27ba130e6aee656e3b244bdf6a8100dc019af1f91030caf47b"
+  },
+  "scope": "candidate precheck only, no precinct-to-village mapping",
+  "result": {
+    "mayor": {
+      "stations": 436,
+      "vote_cells": 2180,
+      "contests": [
+        "mayor:10002"
+      ],
+      "held_station_rows": 0,
+      "held_vote_cells": 0
+    },
+    "township": {
+      "stations": 426,
+      "vote_cells": 1108,
+      "contests": [
+        "township:10002:10002010",
+        "township:10002:10002020",
+        "township:10002:10002030",
+        "township:10002:10002040",
+        "township:10002:10002050",
+        "township:10002:10002060",
+        "township:10002:10002070",
+        "township:10002:10002080",
+        "township:10002:10002090",
+        "township:10002:10002100",
+        "township:10002:10002120"
+      ],
+      "held_station_rows": 10,
+      "held_vote_cells": 20
+    }
+  },
+  "limitations": [
+    "No village or neighborhood allocation asserted",
+    "Datong township recount still lacks precinct rows; 10 polling stations and 20 opening-count cells excluded",
+    "Verify loader coverage and reuse archived official source before release; this is only candidate preflight"
+  ]
+}
