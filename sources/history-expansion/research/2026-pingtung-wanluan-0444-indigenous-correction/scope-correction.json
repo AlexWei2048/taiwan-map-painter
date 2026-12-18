@@ -1,0 +1,20 @@
+{
+  "research_id": "2026-pingtung-wanluan-0444-indigenous-correction",
+  "election_date": "2026-11-28",
+  "notice_date": "2026-11-03",
+  "county": "屏東縣",
+  "county_code": "10013",
+  "town": "萬巒鄉",
+  "precinct": "0444",
+  "coverage_kind": "partial_village_explicit_neighborhoods",
+  "before": {"village":"德榮村","neighborhoods":[11,12,13,14,15,16,17,18]},
+  "after": {"village":"赤山村","neighborhoods":[11,12,13,14,15,16,17,18]},
+  "general_scope_unchanged": {"village":"赤山村","neighborhoods":[11,12,13,14,15,16,17,18]},
+  "checks": [
+    {"contest_id":"council:10013:08","kind":"plains_indigenous","pdf_page":109,"candidate_votes":{"1":7},"valid_votes":7,"invalid_votes":0,"ballots_cast":7,"registered_voters":11},
+    {"contest_id":"council:10013:11","kind":"mountain_indigenous","pdf_page":137,"candidate_votes":{"1":30,"2":21},"valid_votes":51,"invalid_votes":0,"ballots_cast":51,"registered_voters":76}
+  ],
+  "production_votes_change": false,
+  "whole_village_totals_inferred": false,
+  "boundary_verified": false
+}

@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "disposition": "evidence-archive-only",
+  "base": "c702998ff47646aa3dd0e206c621f810779a192b",
+  "sourcePRs": [
+    {
+      "number": 865,
+      "candidate": "94aa4905423a6f4f4b9ee4925ce894232baf42cb"
+    },
+    {
+      "number": 869,
+      "head": "0a8286795a8e26eb5b0ccb5d909eae11d58fe8dc"
+    }
+  ],
+  "effectiveScope": "2026-11-28 Pingtung council indigenous ballots only",
+  "replay869": {
+    "script": "sources/history-expansion/research/2026-pingtung-indigenous-precinct-transfer-annotations/verify-online.py",
+    "inputs": {
+      "roster.odt": {
+        "url": "https://web.cec.gov.tw/api/file/a1307141-1ce8-479b-b658-294dabf85f8c.odt",
+        "sha256": "0c7d879b9a875647ca8adc69d5cef1fd0deef9d246f4d96fbf34bd81d2f515e0"
+      },
+      "02.json": {
+        "url": "https://info.cec.gov.tw/vote2026/static/json/tbox/10013/0210013.json",
+        "sha256": "cc0b37c501131c8e7908d49e87ccf865569d8ecc58952feaad6bb1b8a6c3a6c5"
+      },
+      "03.json": {
+        "url": "https://info.cec.gov.tw/vote2026/static/json/tbox/10013/0310013.json",
+        "sha256": "3788eb0e53f1fe50685d504006ec0924aa0f1866da1d77dfb47fd3a8056f31ce"
+      },
+      "moves.tsv": {
+        "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/6375c8ffb7002dca6936783379fddf9d9a8b0982/sources/history-expansion/research/2026-pingtung-indigenous-precinct-transfer-annotations/moves.tsv",
+        "sha256": "01e6ed0d9a633cc127b65e41385b72bfa26117886eaa6a1371d8eed54eba2d70"
+      }
+    },
+    "outputBlob": "e68b71d452bec5e38fe8ea23d227ce011a4f3134",
+    "total": 150,
+    "ODTExact": 150,
+    "explicitMove": 72,
+    "receivingLabelOnly": 57,
+    "receivingLabelAbsent": 21,
+    "unresolved": [
+      "寶厝0284→0285票种正文与括号异文",
+      "香楊0320→0313末表/网上范围未对应",
+      "崎峯／崎峰同一行政名称的异体与0604／0605所辖异文"
+    ]
+  },
+  "replay865": "sources/history-expansion/research/2026-pingtung-wanluan-0444-indigenous-correction/independent-original-replay.json",
+  "countsChanged": 0,
+  "boundaryChanged": false,
+  "closureApproved": false
+}

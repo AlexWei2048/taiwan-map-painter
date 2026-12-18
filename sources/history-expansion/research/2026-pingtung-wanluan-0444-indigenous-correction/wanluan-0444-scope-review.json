@@ -1,0 +1,177 @@
+{
+  "base": "78c81dac032e9ca11d89b8e4930c516eb1d23344",
+  "comparisonWith869": "The two indigenous source digests equal #869 pinned snapshots; no new cross-station move is implied.",
+  "countyCode": "10013",
+  "decision": "11/3 公告与已核平地、山地末表和专属查询同范围；仅两条同所部分村别证据。不把赤山村整村或常规票作为替代，不分票、不改正式记录。",
+  "electionDate": "2026-11-28",
+  "geographicEvidence": {
+    "editable_duplicate": {
+      "locator": "附件表第2、3行，与PDF同源",
+      "sha256": "6e1cc63ebf97ad54b40ae16668c1ba4e74cd7b05d301960c7175c890734a6dfa",
+      "url": "https://web.cec.gov.tw/api/file/331f57ba-aac6-44ea-8544-0bea5b439d13.odt"
+    },
+    "notice_page": {
+      "url": "https://web.cec.gov.tw/ptec/article/65536"
+    },
+    "official_returns": {
+      "locator": "县表3-2第109、137页，各0444行",
+      "sha256": "f63cd0c990950890141fd4f6ee542fed028212b9e841bc6975934ea91cb1becc",
+      "url": "https://web.cec.gov.tw/api/file/ac887837-c99c-4d84-be9d-7abcb362bc3b.pdf"
+    },
+    "repository_mountain": {
+      "locator": "萬巒鄉0444；#681旧值、同一最终官报",
+      "sha256": "7dc6dd6bfec0f90efd0f8cce68c1fa678e06908f694a8383852453196c2bb56c",
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/bcb19fe664cbdad8468af4c14a695e6aae1710f0/sources/history-expansion/research/2026-pingtung-council-precincts/mountain.csv"
+    },
+    "repository_plains": {
+      "locator": "萬巒鄉0444；#681旧值、同一最终官报",
+      "sha256": "5dd0a910043e10085ce0ecbded0b46a433341a0f16a95e8ee078576cad6e03ab",
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/bcb19fe664cbdad8468af4c14a695e6aae1710f0/sources/history-expansion/research/2026-pingtung-council-precincts/plains.csv"
+    },
+    "signed_attachment_table": {
+      "locator": "物理第1页，0444更正前后；第2页空白",
+      "sha256": "05c6bd935c40ad4282912a66aea673d6aa19fbb73c76395719f0963a11e31e47",
+      "url": "https://web.cec.gov.tw/api/file/9e4184c9-2251-41a5-9148-3674d83bba79.pdf"
+    }
+  },
+  "nature": "scope_review_not_production_import",
+  "onlineSourceURLs": {
+    "mountain": {
+      "sha256": "cc0b37c501131c8e7908d49e87ccf865569d8ecc58952feaad6bb1b8a6c3a6c5",
+      "url": "https://info.cec.gov.tw/vote2026/static/json/tbox/10013/0210013.json"
+    },
+    "ordinary": {
+      "sha256": "8e166e4c89af242297b9fe4b69d41d5d6d6b664f7bd97429035b82cf613ebef0",
+      "url": "https://info.cec.gov.tw/vote2026/static/json/tbox/10013/0110013.json"
+    },
+    "plains": {
+      "sha256": "3788eb0e53f1fe50685d504006ec0924aa0f1866da1d77dfb47fd3a8056f31ce",
+      "url": "https://info.cec.gov.tw/vote2026/static/json/tbox/10013/0310013.json"
+    }
+  },
+  "records": [
+    {
+      "allocationProposed": false,
+      "ballot": "plains",
+      "before": {
+        "neighborhoods": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "village": "德榮村"
+      },
+      "contestId": "council:10013:08",
+      "countControlOnly": {
+        "ballots_cast": 7,
+        "candidate_votes": {
+          "1": 7
+        },
+        "contest_id": "council:10013:08",
+        "invalid_votes": 0,
+        "kind": "plains_indigenous",
+        "pdf_page": 109,
+        "registered_voters": 11,
+        "valid_votes": 7
+      },
+      "coverage": "explicit_partial_village_neighborhoods",
+      "exactBoundaryProposed": false,
+      "newVotes": 0,
+      "officialScopeLocator": {
+        "entry": "更正後",
+        "pdfPhysicalPage": 1,
+        "station": "0444"
+      },
+      "ordinaryScopeUnchanged": true,
+      "publicQuery": {
+        "neighborsPrinted": "11-18",
+        "scope": "赤山村",
+        "townCecCode": "120",
+        "village": "赤山村",
+        "villageCecCode": "010"
+      },
+      "scopeAfter": {
+        "neighborhoods": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "village": "赤山村"
+      },
+      "station": "0444",
+      "taskId": "village:2026-council-plains:10013"
+    },
+    {
+      "allocationProposed": false,
+      "ballot": "mountain",
+      "before": {
+        "neighborhoods": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "village": "德榮村"
+      },
+      "contestId": "council:10013:11",
+      "countControlOnly": {
+        "ballots_cast": 51,
+        "candidate_votes": {
+          "1": 30,
+          "2": 21
+        },
+        "contest_id": "council:10013:11",
+        "invalid_votes": 0,
+        "kind": "mountain_indigenous",
+        "pdf_page": 137,
+        "registered_voters": 76,
+        "valid_votes": 51
+      },
+      "coverage": "explicit_partial_village_neighborhoods",
+      "exactBoundaryProposed": false,
+      "newVotes": 0,
+      "officialScopeLocator": {
+        "entry": "更正後",
+        "pdfPhysicalPage": 1,
+        "station": "0444"
+      },
+      "ordinaryScopeUnchanged": true,
+      "publicQuery": {
+        "neighborsPrinted": "11-18",
+        "scope": "赤山村",
+        "townCecCode": "120",
+        "village": "赤山村",
+        "villageCecCode": "010"
+      },
+      "scopeAfter": {
+        "neighborhoods": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "village": "赤山村"
+      },
+      "station": "0444",
+      "taskId": "village:2026-council-mountain:10013"
+    }
+  ]
+}
