@@ -12,6 +12,7 @@ ROOT = "https://alexwei2048.github.io/taiwan-map-painter/"
 # Explicitly list runtime data kept outside assets/. Do not include research archives.
 PUBLIC_RUNTIME_SOURCE_JSON = {
     "sources/history-expansion/national-assembly-1996-regional-raw-reconciled.json",
+    "sources/history-expansion/national-assembly-1991-initial-winner-runtime-review.json",
 }
 ALWAYS = PUBLIC_RUNTIME_SOURCE_JSON | {"index.html", "app.js", "assets/village-elections/manifest.json",
           "assets/village-geography.json", "reports/village-completeness.json",
