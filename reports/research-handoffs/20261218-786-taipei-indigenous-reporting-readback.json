@@ -1,0 +1,206 @@
+{
+  "schemaVersion": 1,
+  "baselineMain": "8ec928ddd85682610eb7f69b2eea5afc93cb7bc9",
+  "researchPR": 786,
+  "researchHead": "5abf8d40f1c930caaddbe0190bfefe4bb7407aed",
+  "originalPDF": {
+    "url": "https://web.cec.gov.tw/api/file/ce11a7bc-9795-4e72-a299-5ed970f4643b.pdf",
+    "sha256": "ba168a2d79cdb165ade49f8ce2dc153bd1209c110d64cf291674da26073b7f9b"
+  },
+  "fixedProof": {
+    "station-ballot-statistics": {
+      "sha256": "d96a592ec003d96a103996af649ecd507af83f98b2309dbef54cdea5511111f1",
+      "blob": "104eb0bc058d46d9b76164f9c5f086d238efd211"
+    },
+    "original-village-units": {
+      "sha256": "d624c6a15bc4969ecd303ee95d35f1fbc9983dcd69cd0072e74a1e0f5ceebcbf",
+      "blob": "bae622a05f74b052d9435e28eb24a8c9ebb4f658"
+    },
+    "reconciliation": {
+      "sha256": "0913641dbccf047299e4531b3267c96a6d024bf73e9aba58c32b58e4626504c6",
+      "blob": "7d287e3db959af5c13ed3ae7ea9bae0637f31791"
+    }
+  },
+  "formalAssets": {
+    "plains": {
+      "sha256": "95f8a62f3d5dcad7ffd0b62800b9ae7da61dbfa180b9e5dc4a31f9be245203e1",
+      "blob": "ed3160457f1f5868e1d229cbf13f03e4b583dd53"
+    },
+    "plains-positive-expanded": {
+      "sha256": "b908e85390e121c1854246f071e0c3f787bc07b3e37c38a7b48f41549c26f339",
+      "blob": "502eca36046961f6bb3ad166ecb865599aa2aa86"
+    },
+    "mountain": {
+      "sha256": "2ea13d49be57494105772173119751dc00979cbbc7a9e61f9ac38cae04bef23e",
+      "blob": "56e9f3637494b688b8e236b8d840188730e70c34"
+    },
+    "mountain-positive-expanded": {
+      "sha256": "40c8ad2ed2e97fa8148ef6eff8bfcf3291651c42350e08ad1cd87a29b1f66dea",
+      "blob": "ef050366484838dadb8f8d452eea4c858938b2ea"
+    }
+  },
+  "counts": {
+    "stationRecordsInResearch": 3580,
+    "originalGroupsInResearch": 893,
+    "existingComparableStatisticsGroups": 21,
+    "candidateOnlyNotFoundInFourComparablePublishedAssets": 864,
+    "zeroCandidateGroupsWithoutStats": 8
+  },
+  "crossings": {
+    "council:63000:07": [
+      {
+        "town": "士林區",
+        "village": "菁山里",
+        "originalStation": "0357",
+        "destinationStation": "0350",
+        "formalMatchingGroup": true
+      },
+      {
+        "town": "中山區",
+        "village": "埤頭里",
+        "originalStation": "1062",
+        "destinationStation": "1064",
+        "formalMatchingGroup": true
+      },
+      {
+        "town": "中正區",
+        "village": "建國里",
+        "originalStation": "1166",
+        "destinationStation": "1227",
+        "formalMatchingGroup": true
+      },
+      {
+        "town": "中正區",
+        "village": "板溪里",
+        "originalStation": "1274",
+        "destinationStation": "1276",
+        "formalMatchingGroup": true
+      },
+      {
+        "town": "大安區",
+        "village": "昌隆里",
+        "originalStation": "1448",
+        "destinationStation": "1452",
+        "formalMatchingGroup": true
+      },
+      {
+        "town": "大安區",
+        "village": "福住里",
+        "originalStation": "1483",
+        "destinationStation": "1473",
+        "formalMatchingGroup": true
+      },
+      {
+        "town": "大安區",
+        "village": "虎嘯里",
+        "originalStation": "1546",
+        "destinationStation": "1550",
+        "formalMatchingGroup": true
+      },
+      {
+        "town": "北投區",
+        "village": "湖田里",
+        "originalStation": "0173",
+        "destinationStation": "0170",
+        "formalMatchingGroup": true
+      }
+    ],
+    "council:63000:08": [
+      {
+        "town": "士林區",
+        "village": "溪山里",
+        "originalStation": "0360",
+        "destinationStation": "0364",
+        "formalMatchingGroup": true
+      },
+      {
+        "town": "南港區",
+        "village": "鴻福里",
+        "originalStation": "0598",
+        "destinationStation": "0606",
+        "formalMatchingGroup": true
+      },
+      {
+        "town": "松山區",
+        "village": "東昌里",
+        "originalStation": "0660",
+        "destinationStation": "0654",
+        "formalMatchingGroup": true
+      },
+      {
+        "town": "松山區",
+        "village": "松基里",
+        "originalStation": "0680",
+        "destinationStation": "0720",
+        "formalMatchingGroup": true
+      },
+      {
+        "town": "信義區",
+        "village": "五全里",
+        "originalStation": "0794",
+        "destinationStation": "0793",
+        "formalMatchingGroup": true
+      },
+      {
+        "town": "信義區",
+        "village": "嘉興里",
+        "originalStation": "0901",
+        "destinationStation": "0903",
+        "formalMatchingGroup": true
+      },
+      {
+        "town": "大同區",
+        "village": "建明里",
+        "originalStation": "1077",
+        "destinationStation": "1084",
+        "formalMatchingGroup": true
+      },
+      {
+        "town": "大安區",
+        "village": "義村里",
+        "originalStation": "1441",
+        "destinationStation": "1452",
+        "formalMatchingGroup": true
+      },
+      {
+        "town": "大安區",
+        "village": "建安里",
+        "originalStation": "1583",
+        "destinationStation": "1453",
+        "formalMatchingGroup": true
+      },
+      {
+        "town": "大安區",
+        "village": "華聲里",
+        "originalStation": "1599",
+        "destinationStation": "1592",
+        "formalMatchingGroup": true
+      },
+      {
+        "town": "北投區",
+        "village": "湖田里",
+        "originalStation": "0173",
+        "destinationStation": "0170",
+        "formalMatchingGroup": true
+      }
+    ]
+  },
+  "eligibleForFollowup": {
+    "council:63000:07": 435,
+    "council:63000:08": 429
+  },
+  "scope": "Research original printed unit controls only; absence in the four selected public reporting assets is not a final gap determination.",
+  "limits": [
+    "No inferred legal boundaries or vote allocation.",
+    "No automatic import, require current official workbook same-grain independent replay and check other published paths."
+  ],
+  "productionNet": 0,
+  "closureApproved": false,
+  "heldArtifact": {
+    "path": "sources/history-expansion/research/2026-taipei-special-council-village-returns/held-reporting-groups-20261218.json.gz",
+    "sha256": "649b3c66c2ec2cd606e8556312de55bdc11bf62cb92bd04bd3d578c0f4422bb8",
+    "bytes": 18129,
+    "reviewOnly": true,
+    "mandatory": "Validate each original printed group against official workbook and complete coverage/alias preflight before any formal intake."
+  }
+}
