@@ -9241,6 +9241,292 @@
         },
         "netNew": 0
       }
+    },
+    {
+      "number": 171,
+      "head": "af2627b2b5d8f8cfdc007193687d729276aaf805",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex 授權的唯一正式發布執行者）",
+      "reviewId": "20261219-taichung-1993-initial-winners-171",
+      "reviewedAtMain": "47943fede40580df7bdc66a09fd77098d530590c",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "by:national-assembly:1993-10-02:臺中縣:第三選舉區#official-initial-winners"
+      ],
+      "remaining": [],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "0f6eed30a1c8fa68f9da6d9c4cde258162e55e67"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "e2b2f7c22839b8586219ee33c20d6423f2301b6c"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/assembly-by-election-staging-audit-20261209.json",
+          "blob": "a9ded315e8b1497f18741471b81219dd83adee9d"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261219-pr171-463-replay.cjs",
+          "blob": "6fd1a50df7dfe7f09561f2565d020dc8690bf8cf"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261219-pr171-463-scoped-closure.json",
+          "blob": "af71de71977f23eb4ea1d041b0952c7b1acfc7bc"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/1993-assembly-taichung-d3-by-election.md",
+          "blob": "d19d09fb58d33eb8c0a80ac3d5544650fe6b654f"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261208-taichung1993-na-d3-winners.md",
+          "blob": "6a61c4fc23856105619742733fb9c40d7d1d174d"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261217-taichung-1993-assembly-archive-review.json",
+          "blob": "50b93dd7842e9665be6bf0ceb362b813856f73fa"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/national-assembly-by-elections-staging.json",
+          "blob": "650123d471366eb75fa067bfb0ffc64c35e441d1"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1993-assembly-taichung-d3-by-election/ORIGINAL-REPLAY-HANDOFF.md",
+          "blob": "3f7d77903ccfae0874203a9b6d6e9674f4427422"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1993-assembly-taichung-d3-by-election/evidence.json",
+          "blob": "84001052a885862ca9462e22202a69924e9c5f05"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1993-assembly-taichung-d3-by-election/official-winners.csv",
+          "blob": "803ae8e0eb988e3d8c8f4784453949d5ec47488c"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1993-assembly-taichung-d3-by-election/taichung-1993-archive-replay.json",
+          "blob": "2269c42556de71f17fff10d64ddc7f4ecb8cc593"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1993-taichung-na-d3-official-winners/evidence.json",
+          "blob": "3b27e2a57e05861c2861e7f272c7387ca0d7f60e"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1993-taichung-na-d3-official-winners/verify.py",
+          "blob": "9a5e991b5e197e09c3ea324f19b2a4b772b56fe7"
+        }
+      ],
+      "release": {
+        "releasePR": 996,
+        "releaseHead": "715e2125f752f2aeb2dc7d16effa1df63054059d",
+        "mergeSha": "8418219620c8a9c4c5756208f3219392d217c6b0",
+        "regressionRun": 49978424151,
+        "visualRun": 49978424084,
+        "pagesRun": 49979584060,
+        "verifyLiveRun": 49979585391
+      },
+      "exclusions": [
+        "完整名錄、號次、未當選者及逐人得票",
+        "四項區級統計及現任",
+        "分鄉票表、當屆投開票所配置與歷史選區幾何",
+        "法定名額及婦保原件"
+      ],
+      "review": {
+        "scopeProof": "reports/pr-backlog/20261219-pr171-463-scoped-closure.json",
+        "netNew": 0,
+        "duplicateCandidateSource": false
+      }
+    },
+    {
+      "number": 463,
+      "head": "8f5999b5b305eac0e0f86c03a9c6fbc6856692ae",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex 授權的唯一正式發布執行者）",
+      "reviewId": "20261219-taichung-1993-initial-winners-463",
+      "reviewedAtMain": "47943fede40580df7bdc66a09fd77098d530590c",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "by:national-assembly:1993-10-02:臺中縣:第三選舉區#official-initial-winners"
+      ],
+      "remaining": [],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "0f6eed30a1c8fa68f9da6d9c4cde258162e55e67"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "e2b2f7c22839b8586219ee33c20d6423f2301b6c"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/assembly-by-election-staging-audit-20261209.json",
+          "blob": "a9ded315e8b1497f18741471b81219dd83adee9d"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261219-pr171-463-replay.cjs",
+          "blob": "6fd1a50df7dfe7f09561f2565d020dc8690bf8cf"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261219-pr171-463-scoped-closure.json",
+          "blob": "af71de71977f23eb4ea1d041b0952c7b1acfc7bc"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/1993-assembly-taichung-d3-by-election.md",
+          "blob": "d19d09fb58d33eb8c0a80ac3d5544650fe6b654f"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261208-taichung1993-na-d3-winners.md",
+          "blob": "6a61c4fc23856105619742733fb9c40d7d1d174d"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261217-taichung-1993-assembly-archive-review.json",
+          "blob": "50b93dd7842e9665be6bf0ceb362b813856f73fa"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/national-assembly-by-elections-staging.json",
+          "blob": "650123d471366eb75fa067bfb0ffc64c35e441d1"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1993-assembly-taichung-d3-by-election/ORIGINAL-REPLAY-HANDOFF.md",
+          "blob": "3f7d77903ccfae0874203a9b6d6e9674f4427422"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1993-assembly-taichung-d3-by-election/evidence.json",
+          "blob": "84001052a885862ca9462e22202a69924e9c5f05"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1993-assembly-taichung-d3-by-election/official-winners.csv",
+          "blob": "803ae8e0eb988e3d8c8f4784453949d5ec47488c"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1993-assembly-taichung-d3-by-election/taichung-1993-archive-replay.json",
+          "blob": "2269c42556de71f17fff10d64ddc7f4ecb8cc593"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1993-taichung-na-d3-official-winners/evidence.json",
+          "blob": "3b27e2a57e05861c2861e7f272c7387ca0d7f60e"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1993-taichung-na-d3-official-winners/verify.py",
+          "blob": "9a5e991b5e197e09c3ea324f19b2a4b772b56fe7"
+        }
+      ],
+      "release": {
+        "releasePR": 996,
+        "releaseHead": "715e2125f752f2aeb2dc7d16effa1df63054059d",
+        "mergeSha": "8418219620c8a9c4c5756208f3219392d217c6b0",
+        "regressionRun": 49978424151,
+        "visualRun": 49978424084,
+        "pagesRun": 49979584060,
+        "verifyLiveRun": 49979585391
+      },
+      "exclusions": [
+        "完整名錄、號次、未當選者及逐人得票",
+        "四項區級統計及現任",
+        "分鄉票表、當屆投開票所配置與歷史選區幾何",
+        "法定名額及婦保原件"
+      ],
+      "review": {
+        "scopeProof": "reports/pr-backlog/20261219-pr171-463-scoped-closure.json",
+        "netNew": 0,
+        "duplicateCandidateSource": true
+      }
     }
   ],
   "migrationNote": "Batch2 candidate after #982 live verification; two prior scopes refreshed, two partial indigenous station scopes added, preserve remaining tasks.; the two #982 station scopes use the exact new runtime blobs, independently reviewed as reporting-only changes and tested by stage run 49599152892. All four retain remaining work."
