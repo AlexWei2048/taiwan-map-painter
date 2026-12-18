@@ -1,0 +1,112 @@
+{
+  "researchPR": 562,
+  "researchHead": "e958d0c76342c921ca7670794448837ad7a10203",
+  "baseline": "8ec928ddd85682610eb7f69b2eea5afc93cb7bc9",
+  "scope": "fixed research evidence byte archive plus read-only staging comparison; not publicly loaded as complete election result",
+  "fixedEvidence": {
+    "path": "sources/history-expansion/research/1999-assembly-tainan-kinmen-scope/evidence-pr562-fixed-head.json",
+    "blob": "c0080c839b3060614139fe562234fe8d7b9588e0",
+    "originalResearchPath": "sources/history-expansion/research/1999-assembly-tainan-kinmen-scope/evidence.json"
+  },
+  "existingEvidence": {
+    "path": "sources/history-expansion/research/1999-assembly-tainan-kinmen-scope/evidence.json",
+    "blob": "2d56dcd49cecb05399fd081b4140c9598ee7003e",
+    "onlySemanticDifference": "main_verification; preserve the separate formal review notes"
+  },
+  "alreadyArchivedPaths": [
+    "reports/research-handoffs/20261209-assembly-by-election-tainan-kinmen.md",
+    "sources/history-expansion/research/1999-assembly-tainan-kinmen-scope/verify.cjs"
+  ],
+  "records": [
+    {
+      "county": "臺南市",
+      "name": "褚顯明",
+      "votes": 19852,
+      "elected": true,
+      "gender": "男",
+      "incumbent": null
+    },
+    {
+      "county": "臺南市",
+      "name": "錢林慧君",
+      "votes": 11562,
+      "elected": true,
+      "gender": "女",
+      "incumbent": null
+    },
+    {
+      "county": "臺南市",
+      "name": "蔡啟新",
+      "votes": 10408,
+      "elected": false,
+      "gender": "男",
+      "incumbent": null
+    },
+    {
+      "county": "臺南市",
+      "name": "蔣月琴",
+      "votes": 5786,
+      "elected": false,
+      "gender": "女",
+      "incumbent": null
+    },
+    {
+      "county": "金門縣",
+      "name": "王水彰",
+      "votes": 7855,
+      "elected": true,
+      "gender": "男",
+      "incumbent": null
+    },
+    {
+      "county": "金門縣",
+      "name": "李沃士",
+      "votes": 6162,
+      "elected": false,
+      "gender": "男",
+      "incumbent": null
+    }
+  ],
+  "genderMatched": [
+    {
+      "match": true,
+      "name": "褚顯明"
+    },
+    {
+      "match": true,
+      "name": "蔡啟新"
+    },
+    {
+      "match": true,
+      "name": "王水彰"
+    },
+    {
+      "match": true,
+      "name": "李沃士"
+    },
+    {
+      "match": true,
+      "name": "錢林慧君"
+    }
+  ],
+  "tainanScope": [
+    "東區",
+    "南區",
+    "中區",
+    "安平區"
+  ],
+  "kinmenMissing": [
+    "registered_voters",
+    "ballots_cast",
+    "invalid_votes",
+    "verified town scope"
+  ],
+  "sourceLinks": [
+    {
+      "url": "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf#page=3",
+      "scope": "committee decision and scheduled announcement; signed April 2 original not obtained"
+    }
+  ],
+  "closureApproved": false,
+  "netNew": 0
+}
