@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "baselineMain": "059d7990577fa02e4cd20072d674ea5877d04e12",
+  "office": "council",
+  "date": "2026-11-28",
+  "grain": "original_printed_reporting_unit_not_legal_village_mapping",
+  "sourceArchive": {
+    "url": "https://vote.cec.gov.tw/home/assets/all.zip",
+    "sha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d"
+  },
+  "formalScope": "Original printed labels only. Neither statutory assignment nor complete village statistics. No vote allocation.",
+  "researchHeads": {
+    "811": "df17d8b9053a49668a64769126f5ed028f2b51d9"
+  },
+  "files": [
+    {
+      "countyCode": "10004",
+      "ballot": "mountain",
+      "file": "assets/village-precincts/2026-council-reporting-10004-mountain-811-original.json",
+      "sha256": "4cb47156d9ef9c496ddb80c6bb615a5bb31f80336cff4f98aa56857ae68e8ec0",
+      "stationControl": {
+        "file": "assets/village-precincts/2026-council-mountain-10004.json",
+        "gitBlob": "7b553596dd2dc352116d4e3dbda212fbbe096d0f"
+      },
+      "counts": {
+        "rows": 1,
+        "statisticsFields": 4,
+        "stationRows": 1,
+        "combined": 0,
+        "existingValidVotes": 2
+      }
+    },
+    {
+      "countyCode": "10004",
+      "ballot": "plains",
+      "file": "assets/village-precincts/2026-council-reporting-10004-plains-811-original.json",
+      "sha256": "6f23718a3355462b24d44fce8cd3ea7e8e7762e213271615a6ef61080d1cc7b8",
+      "stationControl": {
+        "file": "assets/village-precincts/2026-council-plains-10004.json",
+        "gitBlob": "86d07fc0164b60174bcbbd70d3a39a4292e99e58"
+      },
+      "counts": {
+        "rows": 4,
+        "statisticsFields": 16,
+        "stationRows": 4,
+        "combined": 1,
+        "existingValidVotes": 4
+      }
+    }
+  ],
+  "totals": {
+    "rows": 5,
+    "statisticsFields": 20,
+    "stationRows": 5,
+    "combined": 1,
+    "existingValidVotes": 6
+  },
+  "remaining": {
+    "unreviewedMultiStationGroups": 10,
+    "alreadyPublishedGroups": 8,
+    "signedAmendment": "2026-11-19 attachment unavailable"
+  },
+  "sourceStatus": {
+    "cec": "Direct original archive/workbook independently replayed; all scopes from printed labels only.",
+    "TaiwanVotes": "Research reference for reported candidate grouping; not independent attestation of original four statistics.",
+    "NCCU": "No matching 2026 polling-station ballot-specific original four-statistics source verified."
+  },
+  "newPrecinctVotes": 0,
+  "newVillageVotes": 0,
+  "newVillageMappings": 0,
+  "exactBoundaryIncrement": 0,
+  "closureApproved": false,
+  "replay": {
+    "script": "reports/research-handoffs/20261219-811-original-reporting-replay.py",
+    "command": "python reports/research-handoffs/20261219-811-original-reporting-replay.py all.zip"
+  }
+}
