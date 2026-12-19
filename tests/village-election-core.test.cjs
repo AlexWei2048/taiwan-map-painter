@@ -74,8 +74,14 @@ test('2026 bracketed labels require an exact dated station assignment and preser
 test('Village survey events distinguish namesakes, correction dates and split dates',()=>{
  const registry=require('../assets/village-geography.json');
  const {records,allowVoteAllocation,geometryCertified}=require('../assets/village-history/changes-202511-202604.json');
- assert.equal(records.length,820);
- assert.equal(new Set(records.map(r=>r.release+'/'+r.nlscCode)).size,820);
+ assert.equal(records.length,884);
+ assert.equal(new Set(records.map(r=>r.release+'/'+r.nlscCode+'/'+r.surveyDate)).size,884);
+ const modern=records.filter(r=>['2026-06','2026-08','2026-12'].includes(r.release));
+ assert.equal(modern.length,64);
+ assert.deepEqual(Object.fromEntries(['2026-06','2026-08','2026-12'].map(m=>[m,modern.filter(r=>r.release===m).length])),{'2026-06':60,'2026-08':2,'2026-12':2});
+ assert.ok(modern.every(r=>r.legalEventDate===null));
+ const chang=modern.find(r=>r.nlscCode==='65000010055');
+ assert.deepEqual([chang.name,chang.surveyDate,chang.label2024],['長壽里','2026-11-26','65:000:01:010:0055']);
  assert.equal(allowVoteAllocation||geometryCertified,false);
  const change=records.find(r=>r.nlscCode==='10002070001');
  assert.deepEqual([change.surveyDate,change.legalEventDate],['2026-01-19','2026-03-01']);

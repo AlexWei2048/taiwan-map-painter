@@ -8,6 +8,8 @@ import sys
 import tempfile
 from pathlib import Path
 
+from extend_village_revisions_2026 import extend
+
 ROOT = Path(__file__).resolve().parents[1]
 RAW = ROOT/'sources/villages/raw/2026/boundary-review'
 DEST = ROOT/'assets/village-history/changes-202511-202604.json'
@@ -55,8 +57,8 @@ def rebuild():
                     surveyDate=r['nlsc_revision_date'],legalEventDate=legal,action=r['change_original'],
                     label2024=r.get('cec_2024_president_unit_id') or r.get('cec_2024_unit_id') or None))
     assert len(rows)==820 and sum(bool(r['label2024']) for r in rows)==793
-    return dict(schemaVersion=1,sources=sources,geometryCertified=False,allowVoteAllocation=False,
-                policy='测绘修正日与法定生效日分列。标签仅索引 2024 年领导人选举原表，不证明边界相同。',records=rows)
+    return extend(dict(schemaVersion=1,sources=sources,geometryCertified=False,allowVoteAllocation=False,
+                policy='测绘修正日与法定生效日分列。标签仅索引 2024 年领导人选举原表，不证明边界相同。',records=rows), ROOT)
 
 
 if __name__=='__main__':
