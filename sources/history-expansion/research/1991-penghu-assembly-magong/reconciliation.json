@@ -1,0 +1,205 @@
+{
+  "status": "provisional_research_not_for_direct_import",
+  "electionDate": "1991-12-21",
+  "office": "national-assembly",
+  "electorate": "regional",
+  "county": "澎湖縣",
+  "candidateKeys": [
+    {
+      "number": 1,
+      "name": "許麗音"
+    },
+    {
+      "number": 2,
+      "name": "陳麗玲"
+    },
+    {
+      "number": 3,
+      "name": "鄭光博"
+    },
+    {
+      "number": 4,
+      "name": "吳萬等"
+    },
+    {
+      "number": 5,
+      "name": "薛燈炎"
+    }
+  ],
+  "sources": [
+    {
+      "title": "路與橋第114期",
+      "page": 8,
+      "url": "https://ens.phlib.nat.gov.tw/df_ufiles/rb/rb19920115_114/rb19920115_08.jpg",
+      "sha256": "93218772aa235770a7cf017cb807fdf489c8b0bd04eac742748d69d4571c4a1f"
+    },
+    {
+      "title": "建國日報1991-12-22，同排版，非独立票表",
+      "page": 3,
+      "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb199112/pb19911222_03.jpg",
+      "sha256": "1d96f705196834b46ebf7858c4766cf76553af95d088969c38d4899d6b456ea4"
+    }
+  ],
+  "priorTranscriptions": [
+    {
+      "pr": 194,
+      "commit": "9ee0a7ad7cb86441a7bf6f9368f06d6dea1ed083",
+      "path": "sources/history-expansion/research/1991-penghu-assembly-huxi-baisha/transcription.csv",
+      "sha256": "0dbf7db2feb49af520150d7818aa7fa7ee813d3e4d1df4d334de5cb8bdeb3cfa"
+    },
+    {
+      "pr": 193,
+      "commit": "1e215a3eafa3e26de80639557bf75a8b79847775",
+      "path": "sources/history-expansion/research/1991-penghu-assembly-southern-towns/southern-transcription.csv",
+      "sha256": "df2e50aa67de9b2646b5daaf3633ef248fd4b9f21737240ec64ba3527dc1d6e0"
+    }
+  ],
+  "baselineFile": "sources/history-expansion/national-assembly-1991-five-counties-secondary-staging.json",
+  "baselineCandidateVotes": [
+    4037,
+    5598,
+    15201,
+    14770,
+    596
+  ],
+  "sixTownSubtotalsUnadjusted": {
+    "馬公市": [
+      2549,
+      3767,
+      8982,
+      7348,
+      373
+    ],
+    "湖西鄉": [
+      470,
+      803,
+      2504,
+      2380,
+      75
+    ],
+    "白沙鄉": [
+      528,
+      346,
+      1640,
+      1567,
+      63
+    ],
+    "西嶼鄉": [
+      190,
+      471,
+      1101,
+      2273,
+      54
+    ],
+    "望安鄉": [
+      173,
+      115,
+      580,
+      551,
+      24
+    ],
+    "七美鄉": [
+      105,
+      96,
+      504,
+      461,
+      17
+    ]
+  },
+  "countySumUnadjusted": [
+    4015,
+    5598,
+    15311,
+    14580,
+    606
+  ],
+  "fourTownStatistics": null,
+  "deltaUnadjusted": [
+    -22,
+    0,
+    110,
+    -190,
+    10
+  ],
+  "priorGlyphRereads": [
+    {
+      "precinctPrinted": 51,
+      "candidateNumber": 3,
+      "priorValue": 229,
+      "reread": 219,
+      "printedGlyphs": "二一九",
+      "locator": "中栏西溪村，两横、单横、九"
+    },
+    {
+      "precinctPrinted": 52,
+      "candidateNumber": 3,
+      "priorValue": 227,
+      "reread": 127,
+      "printedGlyphs": "一二七",
+      "locator": "中栏成功村，单横、两横、七"
+    }
+  ],
+  "sixTownSubtotalsWithRereads": {
+    "馬公市": [
+      2549,
+      3767,
+      8982,
+      7348,
+      373
+    ],
+    "湖西鄉": [
+      470,
+      803,
+      2394,
+      2380,
+      75
+    ],
+    "白沙鄉": [
+      528,
+      346,
+      1640,
+      1567,
+      63
+    ],
+    "西嶼鄉": [
+      190,
+      471,
+      1101,
+      2273,
+      54
+    ],
+    "望安鄉": [
+      173,
+      115,
+      580,
+      551,
+      24
+    ],
+    "七美鄉": [
+      105,
+      96,
+      504,
+      461,
+      17
+    ]
+  },
+  "countySumWithRereads": [
+    4015,
+    5598,
+    15201,
+    14580,
+    606
+  ],
+  "deltaWithRereads": [
+    -22,
+    0,
+    0,
+    -190,
+    10
+  ],
+  "controlNotes": [
+    "同一县印刷总计与现有县级基线一致，不用于倒填分所。两版同版式非独立核对。",
+    "马公整组票数仍为研究转录；整县一列对账不等于该列各乡核验，四项投票统计不能由候选人票反推。",
+    "保留未配平差额。待原始选举实录或独立分乡结果裁定，勿改正式记录。"
+  ]
+}
