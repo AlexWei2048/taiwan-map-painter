@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "stage": "candidate-only",
+  "base": "68f9f6611d96f327d655aac660de6309f74dd646",
+  "target": "assets/history-by-elections.json",
+  "targetGitBlob": "81e51c4c087ddcbec456caed448f3bac97acdab1",
+  "approvedClosure": false,
+  "onlineDelta": 0,
+  "inputs": [
+    {
+      "number": 632,
+      "head": "dabbc85707f0d3a8151bcf66c050fb6ce70fdeba",
+      "files": [
+        {
+          "path": "reports/research-handoffs/20261211-1990-chiayi-notice-date.md",
+          "gitBlob": "efe89894eb3cebc3caa85024fb1be41799418085"
+        },
+        {
+          "path": "sources/history-expansion/research/20261211-1990-chiayi-notice-date/evidence.json",
+          "gitBlob": "531745128e2fa405caa94359f3da1871f0de13be"
+        },
+        {
+          "path": "sources/history-expansion/research/20261211-1990-chiayi-notice-date/verify.py",
+          "gitBlob": "a7dbebee03eed9a476db71cbbfe5f2db3584d7fd"
+        }
+      ]
+    },
+    {
+      "number": 655,
+      "head": "b815d115e68b6a86ce658d919abd4eb6835e5d94",
+      "files": [
+        {
+          "path": "reports/research-handoffs/20261211-2007-changhua-d9-election-notice.md",
+          "gitBlob": "27efa29e29197e6e40e1eb1566e2b959ece14daa"
+        },
+        {
+          "path": "sources/history-expansion/research/20261211-2007-changhua-d9-election-notice/INTAKE-REPLAY.md",
+          "gitBlob": "85bf58c3cc342289b97f7016e241d43c7126de94"
+        },
+        {
+          "path": "sources/history-expansion/research/20261211-2007-changhua-d9-election-notice/chronology-intake.json",
+          "gitBlob": "6d6331435c1270e92e564db159a6b04cef500c4b"
+        },
+        {
+          "path": "sources/history-expansion/research/20261211-2007-changhua-d9-election-notice/evidence.json",
+          "gitBlob": "30113e9706d9df40de9a927ad9922c9c09e6470c"
+        },
+        {
+          "path": "sources/history-expansion/research/20261211-2007-changhua-d9-election-notice/replay-chronology.py",
+          "gitBlob": "713563172901b684e655c5b35505d3669aa704a5"
+        }
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "contestId": "by:council:2007-04-15:彰化县:9",
+      "taskId": "by:council:2007-04-15:彰化县:9#tickets",
+      "pollDate": "2007-04-15",
+      "announcementDate": "2007-02-15",
+      "pdfPage": 17,
+      "sourceIds": [
+        "cec-new",
+        "cec-old"
+      ],
+      "kind": "recorded date of election notice issuance in an institutional chronology; not the signed notice or winner announcement"
+    },
+    {
+      "contestId": "by:legislative:1990-08-18:嘉义市:all",
+      "taskId": "by:legislative:1990-08-18:嘉义市:all#tickets",
+      "pollDate": "1990-08-18",
+      "announcementDate": "1990-07-02",
+      "pdfPage": 5,
+      "sourceIds": [
+        "cec-new",
+        "cec-old"
+      ],
+      "kind": "recorded date of election notice issuance in an institutional chronology; not the signed notice or winner announcement"
+    }
+  ],
+  "sourceReceipt": {
+    "path": "reports/research-handoffs/20261219-632-655-by-election-chronology-review.json",
+    "gitBlob": "f1de06d845d6c7e06aed3aa79b707f23a277837d"
+  },
+  "replay": {
+    "unchangedContests": 171,
+    "changedContests": 2,
+    "originalSha256": "ade1903dfa3319ba055de48398442f2ad68cde0fd4f932f84a8edc47255f06c6",
+    "proposedSha256": "2aac0d350a99f5479c0aec5178e199232e21e5ffec201d16fba53908b767140f"
+  },
+  "retainedUnknowns": [
+    "signed election notices, separate winner notices, full returns and original turnout counts",
+    "Do not infer four core counts from 60.79%. No closure."
+  ]
+}
