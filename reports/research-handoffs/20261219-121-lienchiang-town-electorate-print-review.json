@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "reviewPr": 121,
+  "researchHead": "3fb29b7ddfb77d790a70b17f802ddd8feaf7a361",
+  "base": "cc2a4638341f79796673e77b12bf624e9023347b",
+  "taskId": "159c53f3721271d143cb2155",
+  "status": "prepare_three_secondary_documented_statistics_no_formal_upgrade",
+  "source": {
+    "id": "matsu-1991-12-23-p2",
+    "url": "https://client.matsu.idv.tw/literature/matsunews/1991_12.pdf#page=45",
+    "sha256": "f89b332b4a4944d1aef64264a5ee0b2e285c1ce5785d177fb39bf9a9709e9890",
+    "printedPage": 2,
+    "pdfPage": 45,
+    "position": "各鄉村實際投票人數知多少？",
+    "tier": "contemporary secondary report; not signed election return",
+    "primary": {
+      "NCCU": "public election database National Assembly begins in 1996",
+      "TaiwanVotes": "no target 1991 township row located",
+      "CEC": "no signed township denominator located"
+    },
+    "pageRenderSha256": "8a54748aae9f6286ea11a1279e62445f13a86981ad7e143d6ea1fe9078439d05",
+    "juguangCropSha256": "8694dc7363c8777467bac10e751d19ebc82f2ea691d37f2e28f02fd9ed43a3ea",
+    "reobtained": true
+  },
+  "directPrintedCandidates": [
+    {
+      "town": "南竿鄉",
+      "file": "sources/history-expansion/research/1991-lienchiang-assembly-local-returns/evidence.json",
+      "pointer": "/towns/0/registeredVoters",
+      "expected": null,
+      "value": 1727,
+      "evidenceId": "matsu-1991-12-23-p2"
+    },
+    {
+      "town": "北竿鄉",
+      "file": "sources/history-expansion/research/1991-lienchiang-assembly-local-returns/evidence.json",
+      "pointer": "/towns/1/registeredVoters",
+      "expected": null,
+      "value": 670,
+      "evidenceId": "matsu-1991-12-23-p2"
+    },
+    {
+      "town": "東引鄉",
+      "file": "sources/history-expansion/research/1991-lienchiang-assembly-local-returns/evidence.json",
+      "pointer": "/towns/3/registeredVoters",
+      "expected": null,
+      "value": 449,
+      "evidenceId": "matsu-1991-12-23-p2"
+    }
+  ],
+  "hold": {
+    "town": "莒光鄉",
+    "rawColumnBreak": [
+      "三百一十人",
+      "六，"
+    ],
+    "likelyReading": 316,
+    "countyResidual": 316,
+    "notAcceptedAsUnambiguousPrintedNumber": true
+  },
+  "turnout": {
+    "printedTownSum": 2475,
+    "countyFormal": 2445,
+    "difference": 30,
+    "unchanged": true
+  },
+  "notes": [
+    "Retain all values as candidates of the contemporary newspaper, not signed town returns.",
+    "If integrated into the existing archive UI, mark 3/4 secondary and leave the fourth and all turnout and invalid figures null."
+  ],
+  "closureApproved": false,
+  "releaseReview": {
+    "mode": "contemporary_secondary_archive_display",
+    "preparedProvisionalFields": 3,
+    "sourceGradeUnchanged": true,
+    "holdingUnclassifiedJuguang": true,
+    "regressionTestsPassed": 2,
+    "archiveStatus": "secondary-primary-pending",
+    "closureApproved": false
+  }
+}
