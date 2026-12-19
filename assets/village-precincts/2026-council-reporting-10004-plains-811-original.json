@@ -1,0 +1,217 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-28",
+  "office": "council",
+  "countyCode": "10004",
+  "ballot": "plains",
+  "baselineMain": "059d7990577fa02e4cd20072d674ea5877d04e12",
+  "grain": "original_printed_reporting_unit_not_legal_village_mapping",
+  "scopeStatus": "partial_coverage_no_legal_assignment",
+  "sourceArchive": {
+    "url": "https://vote.cec.gov.tw/home/assets/all.zip",
+    "sha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d"
+  },
+  "statisticsFields": [
+    "registered_voters",
+    "ballots_cast",
+    "valid_votes",
+    "invalid_votes"
+  ],
+  "units": [
+    {
+      "reportingKey": "cec-2026-10004-plains-12-0464",
+      "electionDate": "2026-11-28",
+      "countyCode": "10004",
+      "ballot": "plains",
+      "office": "council",
+      "nature": "regular",
+      "contestId": "council:10004:12",
+      "townOfficial": "峨眉鄉",
+      "scopeStatus": "original_printed_reporting_unit_not_legal_village_mapping",
+      "scopeType": "original_combined_village_reporting_unit",
+      "originalMembers": [
+        "中盛村",
+        "峨眉村"
+      ],
+      "unitId": null,
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "mayUseAsWholeVillage": false,
+      "allocateToMemberVillage": false,
+      "statisticsAfter": {
+        "registered_voters": 4,
+        "ballots_cast": 1,
+        "valid_votes": 1,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10004:12:002": 0,
+        "council:10004:12:001": 1
+      },
+      "stationEvidence": [
+        {
+          "station": "0464",
+          "sheet": "第12選舉區",
+          "rows": [
+            490,
+            491
+          ],
+          "originalLabelLines": [
+            "峨眉村、",
+            "中盛村"
+          ],
+          "scopeEvidenceStatus": "official_printed_label_only"
+        }
+      ],
+      "researchPR": 811,
+      "researchHead": "df17d8b9053a49668a64769126f5ed028f2b51d9",
+      "originalWorkbook": "全國投開票所一覽表/計票/10004新竹縣/縣表3-2-10004(新竹縣)-115年新竹縣縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+      "workbookSha256": "c0715b52c21cd655aaa937a56f31b6c06c34fe68f372c16c627f23bf986fa8bd",
+      "sourceArchiveSha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d"
+    },
+    {
+      "reportingKey": "cec-2026-10004-plains-12-0465",
+      "electionDate": "2026-11-28",
+      "countyCode": "10004",
+      "ballot": "plains",
+      "office": "council",
+      "nature": "regular",
+      "contestId": "council:10004:12",
+      "townOfficial": "峨眉鄉",
+      "scopeStatus": "original_printed_reporting_unit_not_legal_village_mapping",
+      "scopeType": "original_single_village_reporting_unit",
+      "originalMembers": [
+        "石井村"
+      ],
+      "unitId": null,
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "mayUseAsWholeVillage": false,
+      "allocateToMemberVillage": false,
+      "statisticsAfter": {
+        "registered_voters": 3,
+        "ballots_cast": 2,
+        "valid_votes": 2,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10004:12:002": 1,
+        "council:10004:12:001": 1
+      },
+      "stationEvidence": [
+        {
+          "station": "0465",
+          "sheet": "第12選舉區",
+          "rows": [
+            492
+          ],
+          "originalLabelLines": [
+            "石井村"
+          ],
+          "scopeEvidenceStatus": "official_printed_label_only"
+        }
+      ],
+      "researchPR": 811,
+      "researchHead": "df17d8b9053a49668a64769126f5ed028f2b51d9",
+      "originalWorkbook": "全國投開票所一覽表/計票/10004新竹縣/縣表3-2-10004(新竹縣)-115年新竹縣縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+      "workbookSha256": "c0715b52c21cd655aaa937a56f31b6c06c34fe68f372c16c627f23bf986fa8bd",
+      "sourceArchiveSha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d"
+    },
+    {
+      "reportingKey": "cec-2026-10004-plains-12-0466",
+      "electionDate": "2026-11-28",
+      "countyCode": "10004",
+      "ballot": "plains",
+      "office": "council",
+      "nature": "regular",
+      "contestId": "council:10004:12",
+      "townOfficial": "峨眉鄉",
+      "scopeStatus": "original_printed_reporting_unit_not_legal_village_mapping",
+      "scopeType": "original_single_village_reporting_unit",
+      "originalMembers": [
+        "七星村"
+      ],
+      "unitId": null,
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "mayUseAsWholeVillage": false,
+      "allocateToMemberVillage": false,
+      "statisticsAfter": {
+        "registered_voters": 2,
+        "ballots_cast": 0,
+        "valid_votes": 0,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10004:12:002": 0,
+        "council:10004:12:001": 0
+      },
+      "stationEvidence": [
+        {
+          "station": "0466",
+          "sheet": "第12選舉區",
+          "rows": [
+            493
+          ],
+          "originalLabelLines": [
+            "七星村"
+          ],
+          "scopeEvidenceStatus": "official_printed_label_only"
+        }
+      ],
+      "researchPR": 811,
+      "researchHead": "df17d8b9053a49668a64769126f5ed028f2b51d9",
+      "originalWorkbook": "全國投開票所一覽表/計票/10004新竹縣/縣表3-2-10004(新竹縣)-115年新竹縣縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+      "workbookSha256": "c0715b52c21cd655aaa937a56f31b6c06c34fe68f372c16c627f23bf986fa8bd",
+      "sourceArchiveSha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d"
+    },
+    {
+      "reportingKey": "cec-2026-10004-plains-12-0468",
+      "electionDate": "2026-11-28",
+      "countyCode": "10004",
+      "ballot": "plains",
+      "office": "council",
+      "nature": "regular",
+      "contestId": "council:10004:12",
+      "townOfficial": "峨眉鄉",
+      "scopeStatus": "original_printed_reporting_unit_not_legal_village_mapping",
+      "scopeType": "original_single_village_reporting_unit",
+      "originalMembers": [
+        "富興村"
+      ],
+      "unitId": null,
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "mayUseAsWholeVillage": false,
+      "allocateToMemberVillage": false,
+      "statisticsAfter": {
+        "registered_voters": 3,
+        "ballots_cast": 1,
+        "valid_votes": 1,
+        "invalid_votes": 0
+      },
+      "candidateVotesControlOnly": {
+        "council:10004:12:002": 0,
+        "council:10004:12:001": 1
+      },
+      "stationEvidence": [
+        {
+          "station": "0468",
+          "sheet": "第12選舉區",
+          "rows": [
+            495
+          ],
+          "originalLabelLines": [
+            "富興村"
+          ],
+          "scopeEvidenceStatus": "official_printed_label_only"
+        }
+      ],
+      "researchPR": 811,
+      "researchHead": "df17d8b9053a49668a64769126f5ed028f2b51d9",
+      "originalWorkbook": "全國投開票所一覽表/計票/10004新竹縣/縣表3-2-10004(新竹縣)-115年新竹縣縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+      "workbookSha256": "c0715b52c21cd655aaa937a56f31b6c06c34fe68f372c16c627f23bf986fa8bd",
+      "sourceArchiveSha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d"
+    }
+  ]
+}
