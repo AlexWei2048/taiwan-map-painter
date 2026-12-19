@@ -1,0 +1,4110 @@
+{
+  "metrics": {
+    "precincts": 540,
+    "positivePrecincts": 201,
+    "observedStatisticsCells": 2160,
+    "scopeStates": {
+      "zero_registered_observed": 339,
+      "official_sources_agree": 151,
+      "two_official_scopes_conflict": 17,
+      "explicit_bulletin_no_online_scope": 31,
+      "online_scope_bulletin_lacks_mountain_entry": 2
+    },
+    "villageUnits": 127,
+    "combinedUnits": 30,
+    "partialUnits": 85,
+    "explicitBulletinOnlyVotes": 54,
+    "unassignedVotes": 40,
+    "sourceRowsTaiwanVotes": 299,
+    "sourceCombinedRowsTaiwanVotes": 41,
+    "taiwanvotesDerivedComparison": {
+      "same_unit_value_agrees": 146,
+      "same_label_different_value_or_coverage": 4,
+      "not_published_same_unit": 7
+    },
+    "scopeTransfers": 54,
+    "districtStatistics": {
+      "registered_voters": 4057,
+      "ballots_cast": 2341,
+      "valid_votes": 2118,
+      "invalid_votes": 223
+    },
+    "mainFieldsMatched": 24
+  },
+  "townChecks": [
+    {
+      "town": "太保市",
+      "townCecId": "010",
+      "statistics": {
+        "registered_voters": 66,
+        "ballots_cast": 33,
+        "valid_votes": 31,
+        "invalid_votes": 2
+      },
+      "officialStatsPage": "ST_10010070100000000.html",
+      "precincts": 44,
+      "unresolvedPositive": 3
+    },
+    {
+      "town": "朴子市",
+      "townCecId": "020",
+      "statistics": {
+        "registered_voters": 55,
+        "ballots_cast": 34,
+        "valid_votes": 34,
+        "invalid_votes": 0
+      },
+      "officialStatsPage": "ST_10010070200000000.html",
+      "precincts": 37,
+      "unresolvedPositive": 0
+    },
+    {
+      "town": "布袋鎮",
+      "townCecId": "030",
+      "statistics": {
+        "registered_voters": 29,
+        "ballots_cast": 10,
+        "valid_votes": 8,
+        "invalid_votes": 2
+      },
+      "officialStatsPage": "ST_10010070300000000.html",
+      "precincts": 29,
+      "unresolvedPositive": 2
+    },
+    {
+      "town": "大林鎮",
+      "townCecId": "040",
+      "statistics": {
+        "registered_voters": 56,
+        "ballots_cast": 33,
+        "valid_votes": 29,
+        "invalid_votes": 4
+      },
+      "officialStatsPage": "ST_10010070400000000.html",
+      "precincts": 28,
+      "unresolvedPositive": 5
+    },
+    {
+      "town": "民雄鄉",
+      "townCecId": "050",
+      "statistics": {
+        "registered_voters": 180,
+        "ballots_cast": 86,
+        "valid_votes": 83,
+        "invalid_votes": 3
+      },
+      "officialStatsPage": "ST_10010070500000000.html",
+      "precincts": 53,
+      "unresolvedPositive": 0
+    },
+    {
+      "town": "溪口鄉",
+      "townCecId": "060",
+      "statistics": {
+        "registered_voters": 12,
+        "ballots_cast": 7,
+        "valid_votes": 6,
+        "invalid_votes": 1
+      },
+      "officialStatsPage": "ST_10010070600000000.html",
+      "precincts": 17,
+      "unresolvedPositive": 2
+    },
+    {
+      "town": "新港鄉",
+      "townCecId": "070",
+      "statistics": {
+        "registered_voters": 43,
+        "ballots_cast": 28,
+        "valid_votes": 27,
+        "invalid_votes": 1
+      },
+      "officialStatsPage": "ST_10010070700000000.html",
+      "precincts": 34,
+      "unresolvedPositive": 0
+    },
+    {
+      "town": "六腳鄉",
+      "townCecId": "080",
+      "statistics": {
+        "registered_voters": 23,
+        "ballots_cast": 17,
+        "valid_votes": 11,
+        "invalid_votes": 6
+      },
+      "officialStatsPage": "ST_10010070800000000.html",
+      "precincts": 30,
+      "unresolvedPositive": 0
+    },
+    {
+      "town": "東石鄉",
+      "townCecId": "090",
+      "statistics": {
+        "registered_voters": 20,
+        "ballots_cast": 5,
+        "valid_votes": 5,
+        "invalid_votes": 0
+      },
+      "officialStatsPage": "ST_10010070900000000.html",
+      "precincts": 28,
+      "unresolvedPositive": 0
+    },
+    {
+      "town": "義竹鄉",
+      "townCecId": "100",
+      "statistics": {
+        "registered_voters": 13,
+        "ballots_cast": 7,
+        "valid_votes": 5,
+        "invalid_votes": 2
+      },
+      "officialStatsPage": "ST_10010071000000000.html",
+      "precincts": 28,
+      "unresolvedPositive": 1
+    },
+    {
+      "town": "鹿草鄉",
+      "townCecId": "110",
+      "statistics": {
+        "registered_voters": 12,
+        "ballots_cast": 6,
+        "valid_votes": 6,
+        "invalid_votes": 0
+      },
+      "officialStatsPage": "ST_10010071100000000.html",
+      "precincts": 20,
+      "unresolvedPositive": 0
+    },
+    {
+      "town": "水上鄉",
+      "townCecId": "120",
+      "statistics": {
+        "registered_voters": 125,
+        "ballots_cast": 69,
+        "valid_votes": 57,
+        "invalid_votes": 12
+      },
+      "officialStatsPage": "ST_10010071200000000.html",
+      "precincts": 48,
+      "unresolvedPositive": 2
+    },
+    {
+      "town": "中埔鄉",
+      "townCecId": "130",
+      "statistics": {
+        "registered_voters": 150,
+        "ballots_cast": 66,
+        "valid_votes": 61,
+        "invalid_votes": 5
+      },
+      "officialStatsPage": "ST_10010071300000000.html",
+      "precincts": 44,
+      "unresolvedPositive": 1
+    },
+    {
+      "town": "竹崎鄉",
+      "townCecId": "140",
+      "statistics": {
+        "registered_voters": 60,
+        "ballots_cast": 19,
+        "valid_votes": 19,
+        "invalid_votes": 0
+      },
+      "officialStatsPage": "ST_10010071400000000.html",
+      "precincts": 38,
+      "unresolvedPositive": 1
+    },
+    {
+      "town": "梅山鄉",
+      "townCecId": "150",
+      "statistics": {
+        "registered_voters": 28,
+        "ballots_cast": 15,
+        "valid_votes": 15,
+        "invalid_votes": 0
+      },
+      "officialStatsPage": "ST_10010071500000000.html",
+      "precincts": 24,
+      "unresolvedPositive": 0
+    },
+    {
+      "town": "番路鄉",
+      "townCecId": "160",
+      "statistics": {
+        "registered_voters": 378,
+        "ballots_cast": 137,
+        "valid_votes": 124,
+        "invalid_votes": 13
+      },
+      "officialStatsPage": "ST_10010071600000000.html",
+      "precincts": 16,
+      "unresolvedPositive": 0
+    },
+    {
+      "town": "大埔鄉",
+      "townCecId": "170",
+      "statistics": {
+        "registered_voters": 49,
+        "ballots_cast": 32,
+        "valid_votes": 29,
+        "invalid_votes": 3
+      },
+      "officialStatsPage": "ST_10010071700000000.html",
+      "precincts": 10,
+      "unresolvedPositive": 0
+    },
+    {
+      "town": "阿里山鄉",
+      "townCecId": "180",
+      "statistics": {
+        "registered_voters": 2758,
+        "ballots_cast": 1737,
+        "valid_votes": 1568,
+        "invalid_votes": 169
+      },
+      "officialStatsPage": "ST_10010071800000000.html",
+      "precincts": 12,
+      "unresolvedPositive": 2
+    }
+  ],
+  "onlineBulletinScopeComparisons": [
+    {
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "electorate": "mountain",
+      "countyCode": "10010",
+      "contestId": "council:10010:07",
+      "town": "太保市",
+      "townCecId": "010",
+      "station": "0008",
+      "scopeState": "two_official_scopes_conflict",
+      "onlineVillages": [
+        "後潭里",
+        "梅埔里"
+      ],
+      "bulletinVillages": [
+        "前潭里",
+        "後潭里",
+        "梅埔里"
+      ],
+      "bulletinLocator": {
+        "page": 2,
+        "tableColumn": 1,
+        "stationY": 284.38,
+        "tableRowTop": 264.45,
+        "tableRowBottom": 299.77,
+        "rows": [
+          {
+            "villageRaw": "前潭里",
+            "neighborRaw": "全里",
+            "electorateRaw": "山地原住民",
+            "baseline": 271.119
+          },
+          {
+            "villageRaw": "後潭里",
+            "neighborRaw": "11-15",
+            "electorateRaw": "平地原住民",
+            "baseline": 279.957
+          },
+          {
+            "villageRaw": "後潭里",
+            "neighborRaw": "",
+            "electorateRaw": "",
+            "baseline": 284.373
+          },
+          {
+            "villageRaw": "後潭里",
+            "neighborRaw": "全里",
+            "electorateRaw": "山地原住民",
+            "baseline": 288.789
+          },
+          {
+            "villageRaw": "梅埔里",
+            "neighborRaw": "全里",
+            "electorateRaw": "山地原住民",
+            "baseline": 297.621
+          }
+        ]
+      },
+      "statistics": {
+        "registered_voters": 4,
+        "ballots_cast": 3,
+        "valid_votes": 2,
+        "invalid_votes": 1
+      }
+    },
+    {
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "electorate": "mountain",
+      "countyCode": "10010",
+      "contestId": "council:10010:07",
+      "town": "太保市",
+      "townCecId": "010",
+      "station": "0022",
+      "scopeState": "two_official_scopes_conflict",
+      "onlineVillages": [
+        "舊埤里"
+      ],
+      "bulletinVillages": [
+        "田尾里",
+        "舊埤里"
+      ],
+      "bulletinLocator": {
+        "page": 2,
+        "tableColumn": 1,
+        "stationY": 465.472,
+        "tableRowTop": 449.94,
+        "tableRowBottom": 476.48,
+        "rows": [
+          {
+            "villageRaw": "舊埤里",
+            "neighborRaw": "14-18",
+            "electorateRaw": "平地原住民",
+            "baseline": 456.647
+          },
+          {
+            "villageRaw": "舊埤里",
+            "neighborRaw": "",
+            "electorateRaw": "",
+            "baseline": 461.063
+          },
+          {
+            "villageRaw": "舊埤里",
+            "neighborRaw": "全里",
+            "electorateRaw": "山地原住民",
+            "baseline": 465.479
+          },
+          {
+            "villageRaw": "田尾里",
+            "neighborRaw": "全里",
+            "electorateRaw": "山地原住民",
+            "baseline": 474.311
+          }
+        ]
+      },
+      "statistics": {
+        "registered_voters": 7,
+        "ballots_cast": 1,
+        "valid_votes": 1,
+        "invalid_votes": 0
+      }
+    },
+    {
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "electorate": "mountain",
+      "countyCode": "10010",
+      "contestId": "council:10010:07",
+      "town": "太保市",
+      "townCecId": "010",
+      "station": "0043",
+      "scopeState": "two_official_scopes_conflict",
+      "onlineVillages": [
+        "北新里"
+      ],
+      "bulletinVillages": [
+        "北新里",
+        "南新里",
+        "埤鄉里"
+      ],
+      "bulletinLocator": {
+        "page": 2,
+        "tableColumn": 1,
+        "stationY": 690.798,
+        "tableRowTop": 670.91,
+        "tableRowBottom": 706.2,
+        "rows": [
+          {
+            "villageRaw": "北新里",
+            "neighborRaw": "22-26",
+            "electorateRaw": "平地原住民",
+            "baseline": 677.496
+          },
+          {
+            "villageRaw": "北新里",
+            "neighborRaw": "",
+            "electorateRaw": "",
+            "baseline": 681.912
+          },
+          {
+            "villageRaw": "北新里",
+            "neighborRaw": "全里",
+            "electorateRaw": "山地原住民",
+            "baseline": 686.328
+          },
+          {
+            "villageRaw": "南新里",
+            "neighborRaw": "全里",
+            "electorateRaw": "山地原住民",
+            "baseline": 695.16
+          },
+          {
+            "villageRaw": "埤鄉里",
+            "neighborRaw": "全里",
+            "electorateRaw": "山地原住民",
+            "baseline": 703.992
+          }
+        ]
+      },
+      "statistics": {
+        "registered_voters": 11,
+        "ballots_cast": 8,
+        "valid_votes": 8,
+        "invalid_votes": 0
+      }
+    },
+    {
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "electorate": "mountain",
+      "countyCode": "10010",
+      "contestId": "council:10010:07",
+      "town": "布袋鎮",
+      "townCecId": "030",
+      "station": "0367",
+      "scopeState": "explicit_bulletin_no_online_scope",
+      "onlineVillages": [],
+      "bulletinVillages": [
+        "岑海里"
+      ],
+      "bulletinLocator": {
+        "page": 2,
+        "tableColumn": 3,
+        "stationY": 279.916,
+        "tableRowTop": 273.24,
+        "tableRowBottom": 282.07,
+        "rows": [
+          {
+            "villageRaw": "岑海里",
+            "neighborRaw": "12-16",
+            "electorateRaw": "平地/山地原住民",
+            "baseline": 279.948
+          }
+        ]
+      },
+      "statistics": {
+        "registered_voters": 3,
+        "ballots_cast": 1,
+        "valid_votes": 1,
+        "invalid_votes": 0
+      }
+    },
+    {
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "electorate": "mountain",
+      "countyCode": "10010",
+      "contestId": "council:10010:07",
+      "town": "布袋鎮",
+      "townCecId": "030",
+      "station": "0376",
+      "scopeState": "two_official_scopes_conflict",
+      "onlineVillages": [
+        "東安里"
+      ],
+      "bulletinVillages": [
+        "中安里",
+        "東安里"
+      ],
+      "bulletinLocator": {
+        "page": 2,
+        "tableColumn": 3,
+        "stationY": 408.083,
+        "tableRowTop": 396.92,
+        "tableRowBottom": 414.69,
+        "rows": [
+          {
+            "villageRaw": "中安里",
+            "neighborRaw": "全里",
+            "electorateRaw": "平地/山地原住民",
+            "baseline": 403.641
+          },
+          {
+            "villageRaw": "東安里",
+            "neighborRaw": "全里",
+            "electorateRaw": "山地原住民",
+            "baseline": 412.486
+          }
+        ]
+      },
+      "statistics": {
+        "registered_voters": 4,
+        "ballots_cast": 3,
+        "valid_votes": 1,
+        "invalid_votes": 2
+      }
+    },
+    {
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "electorate": "mountain",
+      "countyCode": "10010",
+      "contestId": "council:10010:07",
+      "town": "布袋鎮",
+      "townCecId": "030",
+      "station": "0388",
+      "scopeState": "two_official_scopes_conflict",
+      "onlineVillages": [
+        "好美里",
+        "復興里",
+        "新民里",
+        "東港里",
+        "永安里"
+      ],
+      "bulletinVillages": [
+        "好美里",
+        "復興里",
+        "新岑里",
+        "新民里",
+        "東港里",
+        "永安里"
+      ],
+      "bulletinLocator": {
+        "page": 2,
+        "tableColumn": 3,
+        "stationY": 540.581,
+        "tableRowTop": 511.87,
+        "tableRowBottom": 564.78,
+        "rows": [
+          {
+            "villageRaw": "新岑里",
+            "neighborRaw": "全里",
+            "electorateRaw": "平地/山地原住民",
+            "baseline": 518.47
+          },
+          {
+            "villageRaw": "永安里",
+            "neighborRaw": "全里",
+            "electorateRaw": "山地原住民",
+            "baseline": 527.336
+          },
+          {
+            "villageRaw": "好美里",
+            "neighborRaw": "全里",
+            "electorateRaw": "山地原住民",
+            "baseline": 536.168
+          },
+          {
+            "villageRaw": "東港里",
+            "neighborRaw": "11-23",
+            "electorateRaw": "山地原住民",
+            "baseline": 545.0
+          },
+          {
+            "villageRaw": "新民里",
+            "neighborRaw": "全里",
+            "electorateRaw": "山地原住民",
+            "baseline": 553.833
+          },
+          {
+            "villageRaw": "復興里",
+            "neighborRaw": "17-27",
+            "electorateRaw": "山地原住民",
+            "baseline": 562.665
+          }
+        ]
+      },
+      "statistics": {
+        "registered_voters": 7,
+        "ballots_cast": 0,
+        "valid_votes": 0,
+        "invalid_votes": 0
+      }
+    },
+    {
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "electorate": "mountain",
+      "countyCode": "10010",
+      "contestId": "council:10010:07",
+      "town": "大林鎮",
+      "townCecId": "040",
+      "station": "0200",
+      "scopeState": "explicit_bulletin_no_online_scope",
+      "onlineVillages": [],
+      "bulletinVillages": [
+        "東林里"
+      ],
+      "bulletinLocator": {
+        "page": 2,
+        "tableColumn": 2,
+        "stationY": 465.401,
+        "tableRowTop": 458.84,
+        "tableRowBottom": 467.6,
+        "rows": [
+          {
+            "villageRaw": "東林里",
+            "neighborRaw": "1-9",
+            "electorateRaw": "平地/山地原住民",
+            "baseline": 465.484
+          }
+        ]
+      },
+      "statistics": {
+        "registered_voters": 3,
+        "ballots_cast": 3,
+        "valid_votes": 3,
+        "invalid_votes": 0
+      }
+    },
+    {
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "electorate": "mountain",
+      "countyCode": "10010",
+      "contestId": "council:10010:07",
+      "town": "大林鎮",
+      "townCecId": "040",
+      "station": "0201",
+      "scopeState": "explicit_bulletin_no_online_scope",
+      "onlineVillages": [],
+      "bulletinVillages": [
+        "西林里"
+      ],
+      "bulletinLocator": {
+        "page": 2,
+        "tableColumn": 2,
+        "stationY": 474.233,
+        "tableRowTop": 467.6,
+        "tableRowBottom": 476.44,
+        "rows": [
+          {
+            "villageRaw": "西林里",
+            "neighborRaw": "1-14,20",
+            "electorateRaw": "平地/山地原住民",
+            "baseline": 474.329
+          }
+        ]
+      },
+      "statistics": {
+        "registered_voters": 2,
+        "ballots_cast": 2,
+        "valid_votes": 2,
+        "invalid_votes": 0
+      }
+    },
+    {
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "electorate": "mountain",
+      "countyCode": "10010",
+      "contestId": "council:10010:07",
+      "town": "大林鎮",
+      "townCecId": "040",
+      "station": "0203",
+      "scopeState": "explicit_bulletin_no_online_scope",
+      "onlineVillages": [],
+      "bulletinVillages": [
+        "吉林里"
+      ],
+      "bulletinLocator": {
+        "page": 2,
+        "tableColumn": 2,
+        "stationY": 491.897,
+        "tableRowTop": 485.27,
+        "tableRowBottom": 494.1,
+        "rows": [
+          {
+            "villageRaw": "吉林里",
+            "neighborRaw": "1-15",
+            "electorateRaw": "平地/山地原住民",
+            "baseline": 491.995
+          }
+        ]
+      },
+      "statistics": {
+        "registered_voters": 3,
+        "ballots_cast": 1,
+        "valid_votes": 1,
+        "invalid_votes": 0
+      }
+    },
+    {
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "electorate": "mountain",
+      "countyCode": "10010",
+      "contestId": "council:10010:07",
+      "town": "大林鎮",
+      "townCecId": "040",
+      "station": "0204",
+      "scopeState": "explicit_bulletin_no_online_scope",
+      "onlineVillages": [],
+      "bulletinVillages": [
+        "平林里"
+      ],
+      "bulletinLocator": {
+        "page": 2,
+        "tableColumn": 2,
+        "stationY": 500.729,
+        "tableRowTop": 494.1,
+        "tableRowBottom": 502.94,
+        "rows": [
+          {
+            "villageRaw": "平林里",
+            "neighborRaw": "2,14-16,18,19,27-30",
+            "electorateRaw": "平地/山地原住民",
+            "baseline": 500.833
+          }
+        ]
+      },
+      "statistics": {
+        "registered_voters": 2,
+        "ballots_cast": 0,
+        "valid_votes": 0,
+        "invalid_votes": 0
+      }
+    },
+    {
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "electorate": "mountain",
+      "countyCode": "10010",
+      "contestId": "council:10010:07",
+      "town": "大林鎮",
+      "townCecId": "040",
+      "station": "0205",
+      "scopeState": "explicit_bulletin_no_online_scope",
+      "onlineVillages": [],
+      "bulletinVillages": [
+        "平林里"
+      ],
+      "bulletinLocator": {
+        "page": 2,
+        "tableColumn": 2,
+        "stationY": 509.636,
+        "tableRowTop": 502.94,
+        "tableRowBottom": 511.77,
+        "rows": [
+          {
+            "villageRaw": "平林里",
+            "neighborRaw": "1,3-5,11-13,20-22,24-26",
+            "electorateRaw": "平地/山地原住民",
+            "baseline": 509.667
+          }
+        ]
+      },
+      "statistics": {
+        "registered_voters": 2,
+        "ballots_cast": 1,
+        "valid_votes": 1,
+        "invalid_votes": 0
+      }
+    },
+    {
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "electorate": "mountain",
+      "countyCode": "10010",
+      "contestId": "council:10010:07",
+      "town": "大林鎮",
+      "townCecId": "040",
+      "station": "0206",
+      "scopeState": "explicit_bulletin_no_online_scope",
+      "onlineVillages": [],
+      "bulletinVillages": [
+        "平林里"
+      ],
+      "bulletinLocator": {
+        "page": 2,
+        "tableColumn": 2,
+        "stationY": 518.471,
+        "tableRowTop": 511.77,
+        "tableRowBottom": 520.61,
+        "rows": [
+          {
+            "villageRaw": "平林里",
+            "neighborRaw": "6-10,17,31-32",
+            "electorateRaw": "平地/山地原住民",
+            "baseline": 518.502
+          }
+        ]
+      },
+      "statistics": {
+        "registered_voters": 5,
+        "ballots_cast": 3,
+        "valid_votes": 3,
+        "invalid_votes": 0
+      }
+    },
+    {
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "electorate": "mountain",
+      "countyCode": "10010",
+      "contestId": "council:10010:07",
+      "town": "大林鎮",
+      "townCecId": "040",
+      "station": "0207",
+      "scopeState": "explicit_bulletin_no_online_scope",
+      "onlineVillages": [],
+      "bulletinVillages": [
+        "平林里"
+      ],
+      "bulletinLocator": {
+        "page": 2,
+        "tableColumn": 2,
+        "stationY": 527.303,
+        "tableRowTop": 520.61,
+        "tableRowBottom": 529.44,
+        "rows": [
+          {
+            "villageRaw": "平林里",
+            "neighborRaw": "23,33-34",
+            "electorateRaw": "平地/山地原住民",
+            "baseline": 527.336
+          }
+        ]
+      },
+      "statistics": {
+        "registered_voters": 3,
+        "ballots_cast": 3,
+        "valid_votes": 3,
+        "invalid_votes": 0
+      }
+    },
+    {
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "electorate": "mountain",
+      "countyCode": "10010",
+      "contestId": "council:10010:07",
+      "town": "大林鎮",
+      "townCecId": "040",
+      "station": "0210",
+      "scopeState": "two_official_scopes_conflict",
+      "onlineVillages": [
+        "明華里"
+      ],
+      "bulletinVillages": [
+        "明和里",
+        "明華里"
+      ],
+      "bulletinLocator": {
+        "page": 2,
+        "tableColumn": 2,
+        "stationY": 562.649,
+        "tableRowTop": 547.11,
+        "tableRowBottom": 573.64,
+        "rows": [
+          {
+            "villageRaw": "明和里",
+            "neighborRaw": "10-12",
+            "electorateRaw": "平地原住民",
+            "baseline": 553.841
+          },
+          {
+            "villageRaw": "明和里",
+            "neighborRaw": "",
+            "electorateRaw": "",
+            "baseline": 558.257
+          },
+          {
+            "villageRaw": "明和里",
+            "neighborRaw": "全里",
+            "electorateRaw": "山地原住民",
+            "baseline": 562.673
+          },
+          {
+            "villageRaw": "明華里",
+            "neighborRaw": "全里",
+            "electorateRaw": "山地原住民",
+            "baseline": 571.505
+          }
+        ]
+      },
+      "statistics": {
+        "registered_voters": 2,
+        "ballots_cast": 1,
+        "valid_votes": 1,
+        "invalid_votes": 0
+      }
+    },
+    {
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "electorate": "mountain",
+      "countyCode": "10010",
+      "contestId": "council:10010:07",
+      "town": "大林鎮",
+      "townCecId": "040",
+      "station": "0211",
+      "scopeState": "explicit_bulletin_no_online_scope",
+      "onlineVillages": [],
+      "bulletinVillages": [
+        "排路里"
+      ],
+      "bulletinLocator": {
+        "page": 2,
+        "tableColumn": 2,
+        "stationY": 580.331,
+        "tableRowTop": 573.64,
+        "tableRowBottom": 582.47,
+        "rows": [
+          {
+            "villageRaw": "排路里",
+            "neighborRaw": "1-12",
+            "electorateRaw": "平地/山地原住民",
+            "baseline": 580.337
+          }
+        ]
+      },
+      "statistics": {
+        "registered_voters": 2,
+        "ballots_cast": 1,
+        "valid_votes": 1,
+        "invalid_votes": 0
+      }
+    },
+    {
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "electorate": "mountain",
+      "countyCode": "10010",
+      "contestId": "council:10010:07",
+      "town": "大林鎮",
+      "townCecId": "040",
+      "station": "0212",
+      "scopeState": "explicit_bulletin_no_online_scope",
+      "onlineVillages": [],
+      "bulletinVillages": [
+        "西結里"
+      ],
+      "bulletinLocator": {
+        "page": 2,
+        "tableColumn": 2,
+        "stationY": 589.163,
+        "tableRowTop": 582.47,
+        "tableRowBottom": 591.31,
+        "rows": [
+          {
+            "villageRaw": "西結里",
+            "neighborRaw": "1-15",
+            "electorateRaw": "平地/山地原住民",
+            "baseline": 589.179
+          }
+        ]
+      },
+      "statistics": {
+        "registered_voters": 3,
+        "ballots_cast": 1,
+        "valid_votes": 1,
+        "invalid_votes": 0
+      }
+    },
+    {
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "electorate": "mountain",
+      "countyCode": "10010",
+      "contestId": "council:10010:07",
+      "town": "大林鎮",
+      "townCecId": "040",
+      "station": "0214",
+      "scopeState": "two_official_scopes_conflict",
+      "onlineVillages": [
+        "吉林里",
+        "大糖里",
+        "平林里",
+        "排路里",
+        "明和里",
+        "明華里",
+        "東林里",
+        "湖北里",
+        "西林里",
+        "西結里"
+      ],
+      "bulletinVillages": [
+        "大糖里"
+      ],
+      "bulletinLocator": {
+        "page": 2,
+        "tableColumn": 2,
+        "stationY": 606.827,
+        "tableRowTop": 600.14,
+        "tableRowBottom": 608.98,
+        "rows": [
+          {
+            "villageRaw": "大糖里",
+            "neighborRaw": "1-9",
+            "electorateRaw": "平地/山地原住民",
+            "baseline": 606.846
+          }
+        ]
+      },
+      "statistics": {
+        "registered_voters": 3,
+        "ballots_cast": 2,
+        "valid_votes": 2,
+        "invalid_votes": 0
+      }
+    },
+    {
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "electorate": "mountain",
+      "countyCode": "10010",
+      "contestId": "council:10010:07",
+      "town": "大林鎮",
+      "townCecId": "040",
+      "station": "0215",
+      "scopeState": "two_official_scopes_conflict",
+      "onlineVillages": [
+        "過溪里"
+      ],
+      "bulletinVillages": [
+        "中坑里",
+        "大美里",
+        "過溪里"
+      ],
+      "bulletinLocator": {
+        "page": 2,
+        "tableColumn": 2,
+        "stationY": 624.509,
+        "tableRowTop": 608.98,
+        "tableRowBottom": 635.51,
+        "rows": [
+          {
+            "villageRaw": "大美里",
+            "neighborRaw": "全里",
+            "electorateRaw": "平地/山地原住民",
+            "baseline": 615.683
+          },
+          {
+            "villageRaw": "過溪里",
+            "neighborRaw": "全里",
+            "electorateRaw": "山地原住民",
+            "baseline": 624.518
+          },
+          {
+            "villageRaw": "中坑里",
+            "neighborRaw": "全里",
+            "electorateRaw": "山地原住民",
+            "baseline": 633.35
+          }
+        ]
+      },
+      "statistics": {
+        "registered_voters": 6,
+        "ballots_cast": 2,
+        "valid_votes": 1,
+        "invalid_votes": 1
+      }
+    },
+    {
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "electorate": "mountain",
+      "countyCode": "10010",
+      "contestId": "council:10010:07",
+      "town": "大林鎮",
+      "townCecId": "040",
+      "station": "0220",
+      "scopeState": "two_official_scopes_conflict",
+      "onlineVillages": [
+        "上林里"
+      ],
+      "bulletinVillages": [
+        "上林里",
+        "中林里"
+      ],
+      "bulletinLocator": {
+        "page": 2,
+        "tableColumn": 2,
+        "stationY": 681.905,
+        "tableRowTop": 670.84,
+        "tableRowBottom": 688.44,
+        "rows": [
+          {
+            "villageRaw": "中林里",
+            "neighborRaw": "全里",
+            "electorateRaw": "平地/山地原住民",
+            "baseline": 677.518
+          },
+          {
+            "villageRaw": "上林里",
+            "neighborRaw": "全里",
+            "electorateRaw": "山地原住民",
+            "baseline": 686.36
+          }
+        ]
+      },
+      "statistics": {
+        "registered_voters": 4,
+        "ballots_cast": 2,
+        "valid_votes": 2,
+        "invalid_votes": 0
+      }
+    },
+    {
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "electorate": "mountain",
+      "countyCode": "10010",
+      "contestId": "council:10010:07",
+      "town": "大林鎮",
+      "townCecId": "040",
+      "station": "0221",
+      "scopeState": "explicit_bulletin_no_online_scope",
+      "onlineVillages": [],
+      "bulletinVillages": [
+        "三和里"
+      ],
+      "bulletinLocator": {
+        "page": 2,
+        "tableColumn": 2,
+        "stationY": 699.563,
+        "tableRowTop": 688.44,
+        "tableRowBottom": 706.16,
+        "rows": [
+          {
+            "villageRaw": "三和里",
+            "neighborRaw": "7-12",
+            "electorateRaw": "平地原住民",
+            "baseline": 695.198
+          },
+          {
+            "villageRaw": "三和里",
+            "neighborRaw": "",
+            "electorateRaw": "",
+            "baseline": 699.614
+          },
+          {
+            "villageRaw": "三和里",
+            "neighborRaw": "全里",
+            "electorateRaw": "山地原住民",
+            "baseline": 704.03
+          }
+        ]
+      },
+      "statistics": {
+        "registered_voters": 4,
+        "ballots_cast": 1,
+        "valid_votes": 0,
+        "invalid_votes": 1
+      }
+    },
+    {
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "electorate": "mountain",
+      "countyCode": "10010",
+      "contestId": "council:10010:07",
+      "town": "大林鎮",
+      "townCecId": "040",
+      "station": "0223",
+      "scopeState": "explicit_bulletin_no_online_scope",
+      "onlineVillages": [],
+      "bulletinVillages": [
+        "溝背里"
+      ],
+      "bulletinLocator": {
+        "page": 2,
+        "tableColumn": 2,
+        "stationY": 721.673,
+        "tableRowTop": 714.99,
+        "tableRowBottom": 723.83,
+        "rows": [
+          {
+            "villageRaw": "溝背里",
+            "neighborRaw": "1-13",
+            "electorateRaw": "平地/山地原住民",
+            "baseline": 721.694
+          }
+        ]
+      },
+      "statistics": {
+        "registered_voters": 2,
+        "ballots_cast": 2,
+        "valid_votes": 2,
+        "invalid_votes": 0
+      }
+    },
+    {
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "electorate": "mountain",
+      "countyCode": "10010",
+      "contestId": "council:10010:07",
+      "town": "大林鎮",
+      "townCecId": "040",
+      "station": "0225",
+      "scopeState": "two_official_scopes_conflict",
+      "onlineVillages": [
+        "三和里",
+        "三村里",
+        "三角里",
+        "上林里",
+        "中坑里",
+        "中林里",
+        "內林里",
+        "大美里",
+        "溝背里",
+        "義和里",
+        "過溪里"
+      ],
+      "bulletinVillages": [
+        "內林里"
+      ],
+      "bulletinLocator": {
+        "page": 2,
+        "tableColumn": 2,
+        "stationY": 739.337,
+        "tableRowTop": 732.66,
+        "tableRowBottom": 741.5,
+        "rows": [
+          {
+            "villageRaw": "內林里",
+            "neighborRaw": "1-10",
+            "electorateRaw": "平地/山地原住民",
+            "baseline": 739.365
+          }
+        ]
+      },
+      "statistics": {
+        "registered_voters": 2,
+        "ballots_cast": 2,
+        "valid_votes": 1,
+        "invalid_votes": 1
+      }
+    },
+    {
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "electorate": "mountain",
+      "countyCode": "10010",
+      "contestId": "council:10010:07",
+      "town": "大林鎮",
+      "townCecId": "040",
+      "station": "0227",
+      "scopeState": "explicit_bulletin_no_online_scope",
+      "onlineVillages": [],
+      "bulletinVillages": [
+        "三村里"
+      ],
+      "bulletinLocator": {
+        "page": 2,
+        "tableColumn": 2,
+        "stationY": 757.028,
+        "tableRowTop": 750.33,
+        "tableRowBottom": 759.03,
+        "rows": [
+          {
+            "villageRaw": "三村里",
+            "neighborRaw": "1-8",
+            "electorateRaw": "平地/山地原住民",
+            "baseline": 757.035
+          }
+        ]
+      },
+      "statistics": {
+        "registered_voters": 8,
+        "ballots_cast": 6,
+        "valid_votes": 5,
+        "invalid_votes": 1
+      }
+    },
+    {
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "electorate": "mountain",
+      "countyCode": "10010",
+      "contestId": "council:10010:07",
+      "town": "溪口鄉",
+      "townCecId": "060",
+      "station": "0233",
+      "scopeState": "two_official_scopes_conflict",
+      "onlineVillages": [
+        "柳溝村",
+        "疊溪村"
+      ],
+      "bulletinVillages": [
+        "柳溝村"
+      ],
+      "bulletinLocator": {
+        "page": 2,
+        "tableColumn": 2,
+        "stationY": 814.418,
+        "tableRowTop": 803.34,
+        "tableRowBottom": 820.96,
+        "rows": [
+          {
+            "villageRaw": "柳溝村",
+            "neighborRaw": "6-17",
+            "electorateRaw": "平地原住民",
+            "baseline": 810.038
+          },
+          {
+            "villageRaw": "柳溝村",
+            "neighborRaw": "",
+            "electorateRaw": "",
+            "baseline": 814.454
+          },
+          {
+            "villageRaw": "柳溝村",
+            "neighborRaw": "全村",
+            "electorateRaw": "山地原住民",
+            "baseline": 818.87
+          }
+        ]
+      },
+      "statistics": {
+        "registered_voters": 2,
+        "ballots_cast": 2,
+        "valid_votes": 2,
+        "invalid_votes": 0
+      }
+    },
+    {
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "electorate": "mountain",
+      "countyCode": "10010",
+      "contestId": "council:10010:07",
+      "town": "溪口鄉",
+      "townCecId": "060",
+      "station": "0234",
+      "scopeState": "explicit_bulletin_no_online_scope",
+      "onlineVillages": [],
+      "bulletinVillages": [
+        "疊溪村"
+      ],
+      "bulletinLocator": {
+        "page": 2,
+        "tableColumn": 2,
+        "stationY": 827.648,
+        "tableRowTop": 820.96,
+        "tableRowBottom": 829.8,
+        "rows": [
+          {
+            "villageRaw": "疊溪村",
+            "neighborRaw": "1-14",
+            "electorateRaw": "平地/山地原住民",
+            "baseline": 827.702
+          }
+        ]
+      },
+      "statistics": {
+        "registered_voters": 2,
+        "ballots_cast": 1,
+        "valid_votes": 1,
+        "invalid_votes": 0
+      }
+    },
+    {
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "electorate": "mountain",
+      "countyCode": "10010",
+      "contestId": "council:10010:07",
+      "town": "溪口鄉",
+      "townCecId": "060",
+      "station": "0236",
+      "scopeState": "explicit_bulletin_no_online_scope",
+      "onlineVillages": [],
+      "bulletinVillages": [
+        "坪頂村"
+      ],
+      "bulletinLocator": {
+        "page": 2,
+        "tableColumn": 2,
+        "stationY": 845.312,
+        "tableRowTop": 838.63,
+        "tableRowBottom": 847.47,
+        "rows": [
+          {
+            "villageRaw": "坪頂村",
+            "neighborRaw": "1-13",
+            "electorateRaw": "平地/山地原住民",
+            "baseline": 845.381
+          }
+        ]
+      },
+      "statistics": {
+        "registered_voters": 4,
+        "ballots_cast": 2,
+        "valid_votes": 2,
+        "invalid_votes": 0
+      }
+    },
+    {
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "electorate": "mountain",
+      "countyCode": "10010",
+      "contestId": "council:10010:07",
+      "town": "溪口鄉",
+      "townCecId": "060",
+      "station": "0239",
+      "scopeState": "two_official_scopes_conflict",
+      "onlineVillages": [
+        "柴林村"
+      ],
+      "bulletinVillages": [
+        "柴林村",
+        "美南村"
+      ],
+      "bulletinLocator": {
+        "page": 2,
+        "tableColumn": 2,
+        "stationY": 876.242,
+        "tableRowTop": 865.14,
+        "tableRowBottom": 882.83,
+        "rows": [
+          {
+            "villageRaw": "美南村",
+            "neighborRaw": "1-13",
+            "electorateRaw": "平地/山地原住民",
+            "baseline": 871.888
+          },
+          {
+            "villageRaw": "柴林村",
+            "neighborRaw": "1-14",
+            "electorateRaw": "山地原住民",
+            "baseline": 880.722
+          }
+        ]
+      },
+      "statistics": {
+        "registered_voters": 2,
+        "ballots_cast": 1,
+        "valid_votes": 1,
+        "invalid_votes": 0
+      }
+    },
+    {
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "electorate": "mountain",
+      "countyCode": "10010",
+      "contestId": "council:10010:07",
+      "town": "義竹鄉",
+      "townCecId": "100",
+      "station": "0396",
+      "scopeState": "two_official_scopes_conflict",
+      "onlineVillages": [
+        "傳芳村",
+        "岸腳村"
+      ],
+      "bulletinVillages": [
+        "傳芳村",
+        "岸腳村",
+        "義竹村"
+      ],
+      "bulletinLocator": {
+        "page": 2,
+        "tableColumn": 3,
+        "stationY": 642.167,
+        "tableRowTop": 626.62,
+        "tableRowBottom": 653.22,
+        "rows": [
+          {
+            "villageRaw": "義竹村",
+            "neighborRaw": "15-20",
+            "electorateRaw": "平地/山地原住民",
+            "baseline": 633.321
+          },
+          {
+            "villageRaw": "岸腳村",
+            "neighborRaw": "13-15",
+            "electorateRaw": "山地原住民",
+            "baseline": 642.187
+          },
+          {
+            "villageRaw": "傳芳村",
+            "neighborRaw": "全村",
+            "electorateRaw": "山地原住民",
+            "baseline": 651.019
+          }
+        ]
+      },
+      "statistics": {
+        "registered_voters": 3,
+        "ballots_cast": 1,
+        "valid_votes": 1,
+        "invalid_votes": 0
+      }
+    },
+    {
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "electorate": "mountain",
+      "countyCode": "10010",
+      "contestId": "council:10010:07",
+      "town": "水上鄉",
+      "townCecId": "120",
+      "station": "0082",
+      "scopeState": "explicit_bulletin_no_online_scope",
+      "onlineVillages": [],
+      "bulletinVillages": [
+        "大崙村"
+      ],
+      "bulletinLocator": {
+        "page": 2,
+        "tableColumn": 1,
+        "stationY": 1123.608,
+        "tableRowTop": 1112.52,
+        "tableRowBottom": 1130.27,
+        "rows": [
+          {
+            "villageRaw": "大崙村",
+            "neighborRaw": "15-20",
+            "electorateRaw": "平地原住民",
+            "baseline": 1119.209
+          },
+          {
+            "villageRaw": "大崙村",
+            "neighborRaw": "",
+            "electorateRaw": "",
+            "baseline": 1123.625
+          },
+          {
+            "villageRaw": "大崙村",
+            "neighborRaw": "全村",
+            "electorateRaw": "山地原住民",
+            "baseline": 1128.041
+          }
+        ]
+      },
+      "statistics": {
+        "registered_voters": 3,
+        "ballots_cast": 0,
+        "valid_votes": 0,
+        "invalid_votes": 0
+      }
+    },
+    {
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "electorate": "mountain",
+      "countyCode": "10010",
+      "contestId": "council:10010:07",
+      "town": "水上鄉",
+      "townCecId": "120",
+      "station": "0083",
+      "scopeState": "explicit_bulletin_no_online_scope",
+      "onlineVillages": [],
+      "bulletinVillages": [
+        "塗溝村"
+      ],
+      "bulletinLocator": {
+        "page": 2,
+        "tableColumn": 1,
+        "stationY": 1136.898,
+        "tableRowTop": 1130.27,
+        "tableRowBottom": 1139.1,
+        "rows": [
+          {
+            "villageRaw": "塗溝村",
+            "neighborRaw": "全村",
+            "electorateRaw": "平地/山地原住民",
+            "baseline": 1136.873
+          }
+        ]
+      },
+      "statistics": {
+        "registered_voters": 2,
+        "ballots_cast": 1,
+        "valid_votes": 1,
+        "invalid_votes": 0
+      }
+    },
+    {
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "electorate": "mountain",
+      "countyCode": "10010",
+      "contestId": "council:10010:07",
+      "town": "水上鄉",
+      "townCecId": "120",
+      "station": "0084",
+      "scopeState": "two_official_scopes_conflict",
+      "onlineVillages": [
+        "南和村",
+        "大堀村",
+        "靖和村",
+        "龍德村"
+      ],
+      "bulletinVillages": [
+        "大堀村",
+        "靖和村",
+        "龍德村"
+      ],
+      "bulletinLocator": {
+        "page": 2,
+        "tableColumn": 1,
+        "stationY": 1158.978,
+        "tableRowTop": 1139.1,
+        "tableRowBottom": 1174.43,
+        "rows": [
+          {
+            "villageRaw": "龍德村",
+            "neighborRaw": "1-6",
+            "electorateRaw": "平地原住民",
+            "baseline": 1145.763
+          },
+          {
+            "villageRaw": "龍德村",
+            "neighborRaw": "",
+            "electorateRaw": "",
+            "baseline": 1150.179
+          },
+          {
+            "villageRaw": "龍德村",
+            "neighborRaw": "全村",
+            "electorateRaw": "山地原住民",
+            "baseline": 1154.595
+          },
+          {
+            "villageRaw": "大堀村",
+            "neighborRaw": "全村",
+            "electorateRaw": "山地原住民",
+            "baseline": 1163.427
+          },
+          {
+            "villageRaw": "靖和村",
+            "neighborRaw": "全村",
+            "electorateRaw": "山地原住民",
+            "baseline": 1172.259
+          }
+        ]
+      },
+      "statistics": {
+        "registered_voters": 8,
+        "ballots_cast": 4,
+        "valid_votes": 4,
+        "invalid_votes": 0
+      }
+    },
+    {
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "electorate": "mountain",
+      "countyCode": "10010",
+      "contestId": "council:10010:07",
+      "town": "水上鄉",
+      "townCecId": "120",
+      "station": "0089",
+      "scopeState": "explicit_bulletin_no_online_scope",
+      "onlineVillages": [],
+      "bulletinVillages": [
+        "南和村"
+      ],
+      "bulletinLocator": {
+        "page": 2,
+        "tableColumn": 1,
+        "stationY": 1220.808,
+        "tableRowTop": 1209.77,
+        "tableRowBottom": 1227.44,
+        "rows": [
+          {
+            "villageRaw": "南和村",
+            "neighborRaw": "1-8",
+            "electorateRaw": "平地原住民",
+            "baseline": 1216.44
+          },
+          {
+            "villageRaw": "南和村",
+            "neighborRaw": "",
+            "electorateRaw": "",
+            "baseline": 1220.856
+          },
+          {
+            "villageRaw": "南和村",
+            "neighborRaw": "全村",
+            "electorateRaw": "山地原住民",
+            "baseline": 1225.271
+          }
+        ]
+      },
+      "statistics": {
+        "registered_voters": 3,
+        "ballots_cast": 3,
+        "valid_votes": 2,
+        "invalid_votes": 1
+      }
+    },
+    {
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "electorate": "mountain",
+      "countyCode": "10010",
+      "contestId": "council:10010:07",
+      "town": "水上鄉",
+      "townCecId": "120",
+      "station": "0097",
+      "scopeState": "explicit_bulletin_no_online_scope",
+      "onlineVillages": [],
+      "bulletinVillages": [
+        "內溪村"
+      ],
+      "bulletinLocator": {
+        "page": 2,
+        "tableColumn": 1,
+        "stationY": 1322.37,
+        "tableRowTop": 1315.75,
+        "tableRowBottom": 1324.59,
+        "rows": [
+          {
+            "villageRaw": "內溪村",
+            "neighborRaw": "全村",
+            "electorateRaw": "平地/山地原住民",
+            "baseline": 1322.441
+          }
+        ]
+      },
+      "statistics": {
+        "registered_voters": 2,
+        "ballots_cast": 2,
+        "valid_votes": 1,
+        "invalid_votes": 1
+      }
+    },
+    {
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "electorate": "mountain",
+      "countyCode": "10010",
+      "contestId": "council:10010:07",
+      "town": "水上鄉",
+      "townCecId": "120",
+      "station": "0100",
+      "scopeState": "two_official_scopes_conflict",
+      "onlineVillages": [
+        "內溪村",
+        "寬士村"
+      ],
+      "bulletinVillages": [
+        "寬士村"
+      ],
+      "bulletinLocator": {
+        "page": 2,
+        "tableColumn": 1,
+        "stationY": 1353.39,
+        "tableRowTop": 1342.41,
+        "tableRowBottom": 1359.98,
+        "rows": [
+          {
+            "villageRaw": "寬士村",
+            "neighborRaw": "14-18",
+            "electorateRaw": "平地原住民",
+            "baseline": 1348.959
+          },
+          {
+            "villageRaw": "寬士村",
+            "neighborRaw": "",
+            "electorateRaw": "",
+            "baseline": 1353.375
+          },
+          {
+            "villageRaw": "寬士村",
+            "neighborRaw": "全村",
+            "electorateRaw": "山地原住民",
+            "baseline": 1357.791
+          }
+        ]
+      },
+      "statistics": {
+        "registered_voters": 7,
+        "ballots_cast": 5,
+        "valid_votes": 3,
+        "invalid_votes": 2
+      }
+    },
+    {
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "electorate": "mountain",
+      "countyCode": "10010",
+      "contestId": "council:10010:07",
+      "town": "水上鄉",
+      "townCecId": "120",
+      "station": "0109",
+      "scopeState": "explicit_bulletin_no_online_scope",
+      "onlineVillages": [],
+      "bulletinVillages": [
+        "忠和村"
+      ],
+      "bulletinLocator": {
+        "page": 2,
+        "tableColumn": 1,
+        "stationY": 1459.677,
+        "tableRowTop": 1448.52,
+        "tableRowBottom": 1466.28,
+        "rows": [
+          {
+            "villageRaw": "忠和村",
+            "neighborRaw": "10-18",
+            "electorateRaw": "平地原住民",
+            "baseline": 1454.966
+          },
+          {
+            "villageRaw": "忠和村",
+            "neighborRaw": "",
+            "electorateRaw": "",
+            "baseline": 1459.382
+          },
+          {
+            "villageRaw": "忠和村",
+            "neighborRaw": "全村",
+            "electorateRaw": "山地原住民",
+            "baseline": 1463.798
+          }
+        ]
+      },
+      "statistics": {
+        "registered_voters": 8,
+        "ballots_cast": 2,
+        "valid_votes": 2,
+        "invalid_votes": 0
+      }
+    },
+    {
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "electorate": "mountain",
+      "countyCode": "10010",
+      "contestId": "council:10010:07",
+      "town": "中埔鄉",
+      "townCecId": "130",
+      "station": "0422",
+      "scopeState": "explicit_bulletin_no_online_scope",
+      "onlineVillages": [],
+      "bulletinVillages": [
+        "富收村"
+      ],
+      "bulletinLocator": {
+        "page": 2,
+        "tableColumn": 3,
+        "stationY": 889.455,
+        "tableRowTop": 882.78,
+        "tableRowBottom": 891.62,
+        "rows": [
+          {
+            "villageRaw": "富收村",
+            "neighborRaw": "16-18",
+            "electorateRaw": "平地/山地原住民",
+            "baseline": 889.552
+          }
+        ]
+      },
+      "statistics": {
+        "registered_voters": 33,
+        "ballots_cast": 11,
+        "valid_votes": 9,
+        "invalid_votes": 2
+      }
+    },
+    {
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "electorate": "mountain",
+      "countyCode": "10010",
+      "contestId": "council:10010:07",
+      "town": "中埔鄉",
+      "townCecId": "130",
+      "station": "0424",
+      "scopeState": "explicit_bulletin_no_online_scope",
+      "onlineVillages": [],
+      "bulletinVillages": [
+        "和睦村"
+      ],
+      "bulletinLocator": {
+        "page": 2,
+        "tableColumn": 3,
+        "stationY": 907.12,
+        "tableRowTop": 900.45,
+        "tableRowBottom": 909.29,
+        "rows": [
+          {
+            "villageRaw": "和睦村",
+            "neighborRaw": "1-9",
+            "electorateRaw": "平地/山地原住民",
+            "baseline": 907.226
+          }
+        ]
+      },
+      "statistics": {
+        "registered_voters": 2,
+        "ballots_cast": 2,
+        "valid_votes": 2,
+        "invalid_votes": 0
+      }
+    },
+    {
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "electorate": "mountain",
+      "countyCode": "10010",
+      "contestId": "council:10010:07",
+      "town": "中埔鄉",
+      "townCecId": "130",
+      "station": "0425",
+      "scopeState": "explicit_bulletin_no_online_scope",
+      "onlineVillages": [],
+      "bulletinVillages": [
+        "和睦村"
+      ],
+      "bulletinLocator": {
+        "page": 2,
+        "tableColumn": 3,
+        "stationY": 915.952,
+        "tableRowTop": 909.29,
+        "tableRowBottom": 918.12,
+        "rows": [
+          {
+            "villageRaw": "和睦村",
+            "neighborRaw": "10-16",
+            "electorateRaw": "平地/山地原住民",
+            "baseline": 916.061
+          }
+        ]
+      },
+      "statistics": {
+        "registered_voters": 4,
+        "ballots_cast": 1,
+        "valid_votes": 1,
+        "invalid_votes": 0
+      }
+    },
+    {
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "electorate": "mountain",
+      "countyCode": "10010",
+      "contestId": "council:10010:07",
+      "town": "中埔鄉",
+      "townCecId": "130",
+      "station": "0433",
+      "scopeState": "explicit_bulletin_no_online_scope",
+      "onlineVillages": [],
+      "bulletinVillages": [
+        "和興村"
+      ],
+      "bulletinLocator": {
+        "page": 2,
+        "tableColumn": 3,
+        "stationY": 1004.33,
+        "tableRowTop": 997.63,
+        "tableRowBottom": 1006.47,
+        "rows": [
+          {
+            "villageRaw": "和興村",
+            "neighborRaw": "1-12",
+            "electorateRaw": "平地/山地原住民",
+            "baseline": 1004.394
+          }
+        ]
+      },
+      "statistics": {
+        "registered_voters": 4,
+        "ballots_cast": 0,
+        "valid_votes": 0,
+        "invalid_votes": 0
+      }
+    },
+    {
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "electorate": "mountain",
+      "countyCode": "10010",
+      "contestId": "council:10010:07",
+      "town": "中埔鄉",
+      "townCecId": "130",
+      "station": "0435",
+      "scopeState": "explicit_bulletin_no_online_scope",
+      "onlineVillages": [],
+      "bulletinVillages": [
+        "和興村"
+      ],
+      "bulletinLocator": {
+        "page": 2,
+        "tableColumn": 3,
+        "stationY": 1021.994,
+        "tableRowTop": 1015.3,
+        "tableRowBottom": 1024.14,
+        "rows": [
+          {
+            "villageRaw": "和興村",
+            "neighborRaw": "18-25",
+            "electorateRaw": "平地/山地原住民",
+            "baseline": 1022.077
+          }
+        ]
+      },
+      "statistics": {
+        "registered_voters": 5,
+        "ballots_cast": 3,
+        "valid_votes": 3,
+        "invalid_votes": 0
+      }
+    },
+    {
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "electorate": "mountain",
+      "countyCode": "10010",
+      "contestId": "council:10010:07",
+      "town": "中埔鄉",
+      "townCecId": "130",
+      "station": "0442",
+      "scopeState": "explicit_bulletin_no_online_scope",
+      "onlineVillages": [],
+      "bulletinVillages": [
+        "金蘭村"
+      ],
+      "bulletinLocator": {
+        "page": 2,
+        "tableColumn": 3,
+        "stationY": 1092.768,
+        "tableRowTop": 1086.07,
+        "tableRowBottom": 1094.91,
+        "rows": [
+          {
+            "villageRaw": "金蘭村",
+            "neighborRaw": "9-15",
+            "electorateRaw": "平地/山地原住民",
+            "baseline": 1092.754
+          }
+        ]
+      },
+      "statistics": {
+        "registered_voters": 2,
+        "ballots_cast": 2,
+        "valid_votes": 2,
+        "invalid_votes": 0
+      }
+    },
+    {
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "electorate": "mountain",
+      "countyCode": "10010",
+      "contestId": "council:10010:07",
+      "town": "中埔鄉",
+      "townCecId": "130",
+      "station": "0446",
+      "scopeState": "explicit_bulletin_no_online_scope",
+      "onlineVillages": [],
+      "bulletinVillages": [
+        "義仁村"
+      ],
+      "bulletinLocator": {
+        "page": 2,
+        "tableColumn": 3,
+        "stationY": 1136.988,
+        "tableRowTop": 1130.29,
+        "tableRowBottom": 1139.13,
+        "rows": [
+          {
+            "villageRaw": "義仁村",
+            "neighborRaw": "8-15",
+            "electorateRaw": "平地/山地原住民",
+            "baseline": 1136.924
+          }
+        ]
+      },
+      "statistics": {
+        "registered_voters": 5,
+        "ballots_cast": 0,
+        "valid_votes": 0,
+        "invalid_votes": 0
+      }
+    },
+    {
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "electorate": "mountain",
+      "countyCode": "10010",
+      "contestId": "council:10010:07",
+      "town": "中埔鄉",
+      "townCecId": "130",
+      "station": "0449",
+      "scopeState": "explicit_bulletin_no_online_scope",
+      "onlineVillages": [],
+      "bulletinVillages": [
+        "社口村"
+      ],
+      "bulletinLocator": {
+        "page": 2,
+        "tableColumn": 3,
+        "stationY": 1163.484,
+        "tableRowTop": 1156.8,
+        "tableRowBottom": 1165.63,
+        "rows": [
+          {
+            "villageRaw": "社口村",
+            "neighborRaw": "20-25",
+            "electorateRaw": "平地/山地原住民",
+            "baseline": 1163.431
+          }
+        ]
+      },
+      "statistics": {
+        "registered_voters": 4,
+        "ballots_cast": 3,
+        "valid_votes": 3,
+        "invalid_votes": 0
+      }
+    },
+    {
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "electorate": "mountain",
+      "countyCode": "10010",
+      "contestId": "council:10010:07",
+      "town": "中埔鄉",
+      "townCecId": "130",
+      "station": "0464",
+      "scopeState": "online_scope_bulletin_lacks_mountain_entry",
+      "onlineVillages": [
+        "中崙村"
+      ],
+      "bulletinVillages": [],
+      "bulletinLocator": {
+        "page": 2,
+        "tableColumn": 3,
+        "stationY": 1304.797,
+        "tableRowTop": 1298.1,
+        "tableRowBottom": 1306.94,
+        "rows": [
+          {
+            "villageRaw": "中崙村",
+            "neighborRaw": "全村",
+            "electorateRaw": "平地原住民",
+            "baseline": 1304.783
+          }
+        ]
+      },
+      "statistics": {
+        "registered_voters": 2,
+        "ballots_cast": 2,
+        "valid_votes": 2,
+        "invalid_votes": 0
+      }
+    },
+    {
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "electorate": "mountain",
+      "countyCode": "10010",
+      "contestId": "council:10010:07",
+      "town": "竹崎鄉",
+      "townCecId": "140",
+      "station": "0470",
+      "scopeState": "explicit_bulletin_no_online_scope",
+      "onlineVillages": [],
+      "bulletinVillages": [
+        "沙坑村"
+      ],
+      "bulletinLocator": {
+        "page": 2,
+        "tableColumn": 3,
+        "stationY": 1366.489,
+        "tableRowTop": 1359.81,
+        "tableRowBottom": 1368.64,
+        "rows": [
+          {
+            "villageRaw": "沙坑村",
+            "neighborRaw": "1-12",
+            "electorateRaw": "平地/山地原住民",
+            "baseline": 1366.62
+          }
+        ]
+      },
+      "statistics": {
+        "registered_voters": 2,
+        "ballots_cast": 1,
+        "valid_votes": 1,
+        "invalid_votes": 0
+      }
+    },
+    {
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "electorate": "mountain",
+      "countyCode": "10010",
+      "contestId": "council:10010:07",
+      "town": "竹崎鄉",
+      "townCecId": "140",
+      "station": "0484",
+      "scopeState": "explicit_bulletin_no_online_scope",
+      "onlineVillages": [],
+      "bulletinVillages": [
+        "桃源村"
+      ],
+      "bulletinLocator": {
+        "page": 2,
+        "tableColumn": 3,
+        "stationY": 1508.004,
+        "tableRowTop": 1501.35,
+        "tableRowBottom": 1510.18,
+        "rows": [
+          {
+            "villageRaw": "桃源村",
+            "neighborRaw": "14-20",
+            "electorateRaw": "平地/山地原住民",
+            "baseline": 1507.971
+          }
+        ]
+      },
+      "statistics": {
+        "registered_voters": 2,
+        "ballots_cast": 0,
+        "valid_votes": 0,
+        "invalid_votes": 0
+      }
+    },
+    {
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "electorate": "mountain",
+      "countyCode": "10010",
+      "contestId": "council:10010:07",
+      "town": "竹崎鄉",
+      "townCecId": "140",
+      "station": "0494",
+      "scopeState": "explicit_bulletin_no_online_scope",
+      "onlineVillages": [],
+      "bulletinVillages": [
+        "復金村"
+      ],
+      "bulletinLocator": {
+        "page": 2,
+        "tableColumn": 3,
+        "stationY": 1596.324,
+        "tableRowTop": 1589.69,
+        "tableRowBottom": 1598.53,
+        "rows": [
+          {
+            "villageRaw": "復金村",
+            "neighborRaw": "1-13",
+            "electorateRaw": "平地/山地原住民",
+            "baseline": 1596.323
+          }
+        ]
+      },
+      "statistics": {
+        "registered_voters": 2,
+        "ballots_cast": 1,
+        "valid_votes": 1,
+        "invalid_votes": 0
+      }
+    },
+    {
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "electorate": "mountain",
+      "countyCode": "10010",
+      "contestId": "council:10010:07",
+      "town": "竹崎鄉",
+      "townCecId": "140",
+      "station": "0495",
+      "scopeState": "two_official_scopes_conflict",
+      "onlineVillages": [
+        "緞繻村"
+      ],
+      "bulletinVillages": [
+        "復金村",
+        "緞繻村"
+      ],
+      "bulletinLocator": {
+        "page": 2,
+        "tableColumn": 3,
+        "stationY": 1609.482,
+        "tableRowTop": 1598.53,
+        "tableRowBottom": 1616.01,
+        "rows": [
+          {
+            "villageRaw": "復金村",
+            "neighborRaw": "14-24",
+            "electorateRaw": "平地/山地原住民",
+            "baseline": 1605.163
+          },
+          {
+            "villageRaw": "緞繻村",
+            "neighborRaw": "1,6-20",
+            "electorateRaw": "山地原住民",
+            "baseline": 1613.998
+          }
+        ]
+      },
+      "statistics": {
+        "registered_voters": 3,
+        "ballots_cast": 1,
+        "valid_votes": 1,
+        "invalid_votes": 0
+      }
+    },
+    {
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "electorate": "mountain",
+      "countyCode": "10010",
+      "contestId": "council:10010:07",
+      "town": "阿里山鄉",
+      "townCecId": "180",
+      "station": "0529",
+      "scopeState": "online_scope_bulletin_lacks_mountain_entry",
+      "onlineVillages": [
+        "中山村"
+      ],
+      "bulletinVillages": [],
+      "bulletinLocator": {
+        "page": 2,
+        "tableColumn": 3,
+        "stationY": 1967.381,
+        "tableRowTop": 1960.7,
+        "tableRowBottom": 1969.54,
+        "rows": [
+          {
+            "villageRaw": "中山村",
+            "neighborRaw": "全村",
+            "electorateRaw": "平地原住民",
+            "baseline": 1967.384
+          }
+        ]
+      },
+      "statistics": {
+        "registered_voters": 6,
+        "ballots_cast": 2,
+        "valid_votes": 2,
+        "invalid_votes": 0
+      }
+    },
+    {
+      "electionDate": "2026-11-28",
+      "office": "council",
+      "electorate": "mountain",
+      "countyCode": "10010",
+      "contestId": "council:10010:07",
+      "town": "阿里山鄉",
+      "townCecId": "180",
+      "station": "0531",
+      "scopeState": "two_official_scopes_conflict",
+      "onlineVillages": [
+        "中正村",
+        "香林村"
+      ],
+      "bulletinVillages": [
+        "中山村",
+        "中正村",
+        "香林村"
+      ],
+      "bulletinLocator": {
+        "page": 2,
+        "tableColumn": 3,
+        "stationY": 1993.871,
+        "tableRowTop": 1978.37,
+        "tableRowBottom": 2004.85,
+        "rows": [
+          {
+            "villageRaw": "香林村",
+            "neighborRaw": "全村",
+            "electorateRaw": "平地/山地原住民",
+            "baseline": 1985.048
+          },
+          {
+            "villageRaw": "中山村",
+            "neighborRaw": "全村",
+            "electorateRaw": "山地原住民",
+            "baseline": 1993.888
+          },
+          {
+            "villageRaw": "中正村",
+            "neighborRaw": "全村",
+            "electorateRaw": "山地原住民",
+            "baseline": 2002.72
+          }
+        ]
+      },
+      "statistics": {
+        "registered_voters": 12,
+        "ballots_cast": 5,
+        "valid_votes": 5,
+        "invalid_votes": 0
+      }
+    }
+  ],
+  "onlineTransferMetadata": [
+    {
+      "townCecId": "010",
+      "villageCecId": "007",
+      "village": "崙頂里",
+      "from": [
+        {
+          "station": "0012",
+          "townCecId": "010",
+          "villageCecId": "007",
+          "village": "崙頂里",
+          "state": "excluded_original_location",
+          "scopeTextRaw": "崙頂里（不含山地原住民議員）",
+          "neighborRaw": "崙頂里（不含山地原住民議員）"
+        }
+      ],
+      "to": [
+        {
+          "station": "0004",
+          "townCecId": "010",
+          "villageCecId": "007",
+          "village": "崙頂里",
+          "state": "included_transferred",
+          "scopeTextRaw": "<span style=\"color:#E8710A\">太保里、崙頂里山地原住民議員異動至本所</span>",
+          "neighborRaw": "<span style=\"color:#E8710A\">太保里、崙頂里山地原住民議員異動至本所</span>"
+        }
+      ],
+      "role": "scope metadata only, no individually allocated vote"
+    },
+    {
+      "townCecId": "010",
+      "villageCecId": "001",
+      "village": "太保里",
+      "from": [
+        {
+          "station": "0002",
+          "townCecId": "010",
+          "villageCecId": "001",
+          "village": "太保里",
+          "state": "excluded_original_location",
+          "scopeTextRaw": "太保里11鄰（不含山地原住民議員）",
+          "neighborRaw": "太保里11鄰（不含山地原住民議員）"
+        }
+      ],
+      "to": [
+        {
+          "station": "0004",
+          "townCecId": "010",
+          "villageCecId": "001",
+          "village": "太保里",
+          "state": "included_transferred",
+          "scopeTextRaw": "<span style=\"color:#E8710A\">太保里、崙頂里山地原住民議員異動至本所</span>",
+          "neighborRaw": "<span style=\"color:#E8710A\">太保里、崙頂里山地原住民議員異動至本所</span>"
+        }
+      ],
+      "role": "scope metadata only, no individually allocated vote"
+    },
+    {
+      "townCecId": "010",
+      "villageCecId": "005",
+      "village": "梅埔里",
+      "from": [
+        {
+          "station": "0009",
+          "townCecId": "010",
+          "villageCecId": "005",
+          "village": "梅埔里",
+          "state": "excluded_original_location",
+          "scopeTextRaw": "梅埔里（不含山地原住民議員）",
+          "neighborRaw": "梅埔里（不含山地原住民議員）"
+        }
+      ],
+      "to": [
+        {
+          "station": "0008",
+          "townCecId": "010",
+          "villageCecId": "005",
+          "village": "梅埔里",
+          "state": "included_transferred",
+          "scopeTextRaw": "<span style=\"color:#E8710A\">梅埔里山地原住民議員異動至本所</span>",
+          "neighborRaw": "<span style=\"color:#E8710A\">梅埔里山地原住民議員異動至本所</span>"
+        }
+      ],
+      "role": "scope metadata only, no individually allocated vote"
+    },
+    {
+      "townCecId": "010",
+      "villageCecId": "012",
+      "village": "港尾里",
+      "from": [
+        {
+          "station": "0026",
+          "townCecId": "010",
+          "villageCecId": "012",
+          "village": "港尾里",
+          "state": "excluded_original_location",
+          "scopeTextRaw": "港尾里（不含山地原住民議員）",
+          "neighborRaw": "港尾里（不含山地原住民議員）"
+        }
+      ],
+      "to": [
+        {
+          "station": "0020",
+          "townCecId": "010",
+          "villageCecId": "012",
+          "village": "港尾里",
+          "state": "included_transferred",
+          "scopeTextRaw": "<span style=\"color:#E8710A\">港尾里山地原住民議員異動至本所</span>",
+          "neighborRaw": "<span style=\"color:#E8710A\">港尾里山地原住民議員異動至本所</span>"
+        }
+      ],
+      "role": "scope metadata only, no individually allocated vote"
+    },
+    {
+      "townCecId": "110",
+      "villageCecId": "005",
+      "village": "豊稠村",
+      "from": [
+        {
+          "station": "0050",
+          "townCecId": "110",
+          "villageCecId": "005",
+          "village": "豊稠村",
+          "state": "excluded_original_location",
+          "scopeTextRaw": "豊稠村6鄰（不含山地原住民議員）",
+          "neighborRaw": "豊稠村6鄰（不含山地原住民議員）"
+        }
+      ],
+      "to": [
+        {
+          "station": "0045",
+          "townCecId": "110",
+          "villageCecId": "005",
+          "village": "豊稠村",
+          "state": "included_transferred",
+          "scopeTextRaw": "<span style=\"color:#E8710A\">豊稠村山地原住民議員異動至本所</span>",
+          "neighborRaw": "<span style=\"color:#E8710A\">豊稠村山地原住民議員異動至本所</span>"
+        }
+      ],
+      "role": "scope metadata only, no individually allocated vote"
+    },
+    {
+      "townCecId": "110",
+      "villageCecId": "003",
+      "village": "鹿草村",
+      "from": [
+        {
+          "station": "0047",
+          "townCecId": "110",
+          "villageCecId": "003",
+          "village": "鹿草村",
+          "state": "excluded_original_location",
+          "scopeTextRaw": "鹿草村18鄰（不含山地原住民議員）",
+          "neighborRaw": "鹿草村18鄰（不含山地原住民議員）"
+        }
+      ],
+      "to": [
+        {
+          "station": "0048",
+          "townCecId": "110",
+          "villageCecId": "003",
+          "village": "鹿草村",
+          "state": "included_transferred",
+          "scopeTextRaw": "<span style=\"color:#E8710A\">鹿草村山地原住民議員異動至本所</span>",
+          "neighborRaw": "<span style=\"color:#E8710A\">鹿草村山地原住民議員異動至本所</span>"
+        }
+      ],
+      "role": "scope metadata only, no individually allocated vote"
+    },
+    {
+      "townCecId": "110",
+      "villageCecId": "008",
+      "village": "下潭村",
+      "from": [
+        {
+          "station": "0053",
+          "townCecId": "110",
+          "villageCecId": "008",
+          "village": "下潭村",
+          "state": "excluded_original_location",
+          "scopeTextRaw": "下潭村21鄰（不含山地原住民議員）",
+          "neighborRaw": "下潭村21鄰（不含山地原住民議員）"
+        }
+      ],
+      "to": [
+        {
+          "station": "0057",
+          "townCecId": "110",
+          "villageCecId": "008",
+          "village": "下潭村",
+          "state": "included_transferred",
+          "scopeTextRaw": "<span style=\"color:#E8710A\">下潭村山地原住民議員異動至本所</span>",
+          "neighborRaw": "<span style=\"color:#E8710A\">下潭村山地原住民議員異動至本所</span>"
+        }
+      ],
+      "role": "scope metadata only, no individually allocated vote"
+    },
+    {
+      "townCecId": "120",
+      "villageCecId": "006",
+      "village": "粗溪村",
+      "from": [
+        {
+          "station": "0071",
+          "townCecId": "120",
+          "villageCecId": "006",
+          "village": "粗溪村",
+          "state": "excluded_original_location",
+          "scopeTextRaw": "粗溪村（不含山地原住民議員）",
+          "neighborRaw": "粗溪村（不含山地原住民議員）"
+        }
+      ],
+      "to": [
+        {
+          "station": "0066",
+          "townCecId": "120",
+          "villageCecId": "006",
+          "village": "粗溪村",
+          "state": "included_transferred",
+          "scopeTextRaw": "<span style=\"color:#E8710A\">粗溪村山地原住民議員異動至本所</span>",
+          "neighborRaw": "<span style=\"color:#E8710A\">粗溪村山地原住民議員異動至本所</span>"
+        }
+      ],
+      "role": "scope metadata only, no individually allocated vote"
+    },
+    {
+      "townCecId": "120",
+      "villageCecId": "003",
+      "village": "大堀村",
+      "from": [
+        {
+          "station": "0079",
+          "townCecId": "120",
+          "villageCecId": "003",
+          "village": "大堀村",
+          "state": "excluded_original_location",
+          "scopeTextRaw": "大堀村（不含山地原住民議員）",
+          "neighborRaw": "大堀村（不含山地原住民議員）"
+        },
+        {
+          "station": "0080",
+          "townCecId": "120",
+          "villageCecId": "003",
+          "village": "大堀村",
+          "state": "excluded_original_location",
+          "scopeTextRaw": "大堀村（不含山地原住民議員）",
+          "neighborRaw": "大堀村（不含山地原住民議員）"
+        }
+      ],
+      "to": [
+        {
+          "station": "0084",
+          "townCecId": "120",
+          "villageCecId": "003",
+          "village": "大堀村",
+          "state": "included_transferred",
+          "scopeTextRaw": "<span style=\"color:#E8710A\">大堀村、靖和村山地原住民議員異動至本所</span>",
+          "neighborRaw": "<span style=\"color:#E8710A\">大堀村、靖和村山地原住民議員異動至本所</span>"
+        }
+      ],
+      "role": "scope metadata only, no individually allocated vote"
+    },
+    {
+      "townCecId": "120",
+      "villageCecId": "011",
+      "village": "靖和村",
+      "from": [
+        {
+          "station": "0088",
+          "townCecId": "120",
+          "villageCecId": "011",
+          "village": "靖和村",
+          "state": "excluded_original_location",
+          "scopeTextRaw": "靖和村（不含山地原住民議員）",
+          "neighborRaw": "靖和村（不含山地原住民議員）"
+        }
+      ],
+      "to": [
+        {
+          "station": "0084",
+          "townCecId": "120",
+          "villageCecId": "011",
+          "village": "靖和村",
+          "state": "included_transferred",
+          "scopeTextRaw": "<span style=\"color:#E8710A\">大堀村、靖和村山地原住民議員異動至本所</span>",
+          "neighborRaw": "<span style=\"color:#E8710A\">大堀村、靖和村山地原住民議員異動至本所</span>"
+        }
+      ],
+      "role": "scope metadata only, no individually allocated vote"
+    },
+    {
+      "townCecId": "050",
+      "villageCecId": "007",
+      "village": "頂崙村",
+      "from": [
+        {
+          "station": "0123",
+          "townCecId": "050",
+          "villageCecId": "007",
+          "village": "頂崙村",
+          "state": "excluded_original_location",
+          "scopeTextRaw": "頂崙村5鄰（不含山地原住民議員）",
+          "neighborRaw": "頂崙村5鄰（不含山地原住民議員）"
+        }
+      ],
+      "to": [
+        {
+          "station": "0114",
+          "townCecId": "050",
+          "villageCecId": "007",
+          "village": "頂崙村",
+          "state": "included_transferred",
+          "scopeTextRaw": "<span style=\"color:#E8710A\">中樂村、頂崙村山地原住民議員異動至本所</span>",
+          "neighborRaw": "<span style=\"color:#E8710A\">中樂村、頂崙村山地原住民議員異動至本所</span>"
+        }
+      ],
+      "role": "scope metadata only, no individually allocated vote"
+    },
+    {
+      "townCecId": "050",
+      "villageCecId": "002",
+      "village": "中樂村",
+      "from": [
+        {
+          "station": "0115",
+          "townCecId": "050",
+          "villageCecId": "002",
+          "village": "中樂村",
+          "state": "excluded_original_location",
+          "scopeTextRaw": "中樂村21鄰（不含山地原住民議員）",
+          "neighborRaw": "中樂村21鄰（不含山地原住民議員）"
+        }
+      ],
+      "to": [
+        {
+          "station": "0114",
+          "townCecId": "050",
+          "villageCecId": "002",
+          "village": "中樂村",
+          "state": "included_transferred",
+          "scopeTextRaw": "<span style=\"color:#E8710A\">中樂村、頂崙村山地原住民議員異動至本所</span>",
+          "neighborRaw": "<span style=\"color:#E8710A\">中樂村、頂崙村山地原住民議員異動至本所</span>"
+        }
+      ],
+      "role": "scope metadata only, no individually allocated vote"
+    },
+    {
+      "townCecId": "050",
+      "villageCecId": "010",
+      "village": "平和村",
+      "from": [
+        {
+          "station": "0127",
+          "townCecId": "050",
+          "villageCecId": "010",
+          "village": "平和村",
+          "state": "excluded_original_location",
+          "scopeTextRaw": "平和村6鄰（不含山地原住民議員）",
+          "neighborRaw": "平和村6鄰（不含山地原住民議員）"
+        }
+      ],
+      "to": [
+        {
+          "station": "0125",
+          "townCecId": "050",
+          "villageCecId": "010",
+          "village": "平和村",
+          "state": "included_transferred",
+          "scopeTextRaw": "<span style=\"color:#E8710A\">平和村、西昌村山地原住民議員異動至本所</span>",
+          "neighborRaw": "<span style=\"color:#E8710A\">平和村、西昌村山地原住民議員異動至本所</span>"
+        }
+      ],
+      "role": "scope metadata only, no individually allocated vote"
+    },
+    {
+      "townCecId": "050",
+      "villageCecId": "011",
+      "village": "西昌村",
+      "from": [
+        {
+          "station": "0128",
+          "townCecId": "050",
+          "villageCecId": "011",
+          "village": "西昌村",
+          "state": "excluded_original_location",
+          "scopeTextRaw": "西昌村4鄰（不含山地原住民議員）",
+          "neighborRaw": "西昌村4鄰（不含山地原住民議員）"
+        }
+      ],
+      "to": [
+        {
+          "station": "0125",
+          "townCecId": "050",
+          "villageCecId": "011",
+          "village": "西昌村",
+          "state": "included_transferred",
+          "scopeTextRaw": "<span style=\"color:#E8710A\">平和村、西昌村山地原住民議員異動至本所</span>",
+          "neighborRaw": "<span style=\"color:#E8710A\">平和村、西昌村山地原住民議員異動至本所</span>"
+        }
+      ],
+      "role": "scope metadata only, no individually allocated vote"
+    },
+    {
+      "townCecId": "050",
+      "villageCecId": "021",
+      "village": "中央村",
+      "from": [
+        {
+          "station": "0165",
+          "townCecId": "050",
+          "villageCecId": "021",
+          "village": "中央村",
+          "state": "excluded_original_location",
+          "scopeTextRaw": "中央村1-12鄰（不含山地原住民議員）",
+          "neighborRaw": "中央村1-12鄰（不含山地原住民議員）"
+        }
+      ],
+      "to": [
+        {
+          "station": "0152",
+          "townCecId": "050",
+          "villageCecId": "021",
+          "village": "中央村",
+          "state": "included_transferred",
+          "scopeTextRaw": "<span style=\"color:#E8710A\">中央村山地原住民議員異動至本所</span>",
+          "neighborRaw": "<span style=\"color:#E8710A\">中央村山地原住民議員異動至本所</span>"
+        }
+      ],
+      "role": "scope metadata only, no individually allocated vote"
+    },
+    {
+      "townCecId": "070",
+      "villageCecId": "007",
+      "village": "大潭村",
+      "from": [
+        {
+          "station": "0179",
+          "townCecId": "070",
+          "villageCecId": "007",
+          "village": "大潭村",
+          "state": "excluded_original_location",
+          "scopeTextRaw": "大潭村18鄰（不含山地原住民議員）",
+          "neighborRaw": "大潭村18鄰（不含山地原住民議員）"
+        }
+      ],
+      "to": [
+        {
+          "station": "0168",
+          "townCecId": "070",
+          "villageCecId": "007",
+          "village": "大潭村",
+          "state": "included_transferred",
+          "scopeTextRaw": "<span style=\"color:#E8710A\">古民村、大潭村山地原住民議員異動至本所</span>",
+          "neighborRaw": "<span style=\"color:#E8710A\">古民村、大潭村山地原住民議員異動至本所</span>"
+        }
+      ],
+      "role": "scope metadata only, no individually allocated vote"
+    },
+    {
+      "townCecId": "070",
+      "villageCecId": "005",
+      "village": "古民村",
+      "from": [
+        {
+          "station": "0174",
+          "townCecId": "070",
+          "villageCecId": "005",
+          "village": "古民村",
+          "state": "excluded_original_location",
+          "scopeTextRaw": "古民村5鄰（不含山地原住民議員）",
+          "neighborRaw": "古民村5鄰（不含山地原住民議員）"
+        }
+      ],
+      "to": [
+        {
+          "station": "0168",
+          "townCecId": "070",
+          "villageCecId": "005",
+          "village": "古民村",
+          "state": "included_transferred",
+          "scopeTextRaw": "<span style=\"color:#E8710A\">古民村、大潭村山地原住民議員異動至本所</span>",
+          "neighborRaw": "<span style=\"color:#E8710A\">古民村、大潭村山地原住民議員異動至本所</span>"
+        }
+      ],
+      "role": "scope metadata only, no individually allocated vote"
+    },
+    {
+      "townCecId": "070",
+      "villageCecId": "015",
+      "village": "溪北村",
+      "from": [
+        {
+          "station": "0190",
+          "townCecId": "070",
+          "villageCecId": "015",
+          "village": "溪北村",
+          "state": "excluded_original_location",
+          "scopeTextRaw": "溪北村16鄰（不含山地原住民議員）",
+          "neighborRaw": "溪北村16鄰（不含山地原住民議員）"
+        }
+      ],
+      "to": [
+        {
+          "station": "0196",
+          "townCecId": "070",
+          "villageCecId": "015",
+          "village": "溪北村",
+          "state": "included_transferred",
+          "scopeTextRaw": "<span style=\"color:#E8710A\">溪北村山地原住民議員異動至本所</span>",
+          "neighborRaw": "<span style=\"color:#E8710A\">溪北村山地原住民議員異動至本所</span>"
+        }
+      ],
+      "role": "scope metadata only, no individually allocated vote"
+    },
+    {
+      "townCecId": "040",
+      "villageCecId": "005",
+      "village": "明華里",
+      "from": [
+        {
+          "station": "0208",
+          "townCecId": "040",
+          "villageCecId": "005",
+          "village": "明華里",
+          "state": "excluded_original_location",
+          "scopeTextRaw": "明華里（不含山地原住民議員）",
+          "neighborRaw": "明華里（不含山地原住民議員）"
+        }
+      ],
+      "to": [
+        {
+          "station": "0210",
+          "townCecId": "040",
+          "villageCecId": "005",
+          "village": "明華里",
+          "state": "included_transferred",
+          "scopeTextRaw": "<span style=\"color:#E8710A\">明華里山地原住民議員異動至本所</span>",
+          "neighborRaw": "<span style=\"color:#E8710A\">明華里山地原住民議員異動至本所</span>"
+        }
+      ],
+      "role": "scope metadata only, no individually allocated vote"
+    },
+    {
+      "townCecId": "040",
+      "villageCecId": "014",
+      "village": "上林里",
+      "from": [
+        {
+          "station": "0219",
+          "townCecId": "040",
+          "villageCecId": "014",
+          "village": "上林里",
+          "state": "excluded_original_location",
+          "scopeTextRaw": "上林里（不含山地原住民議員）",
+          "neighborRaw": "上林里（不含山地原住民議員）"
+        }
+      ],
+      "to": [
+        {
+          "station": "0220",
+          "townCecId": "040",
+          "villageCecId": "014",
+          "village": "上林里",
+          "state": "included_transferred",
+          "scopeTextRaw": "<span style=\"color:#E8710A\">上林里山地原住民議員異動至本所</span>",
+          "neighborRaw": "<span style=\"color:#E8710A\">上林里山地原住民議員異動至本所</span>"
+        }
+      ],
+      "role": "scope metadata only, no individually allocated vote"
+    },
+    {
+      "townCecId": "040",
+      "villageCecId": "012",
+      "village": "過溪里",
+      "from": [
+        {
+          "station": "0216",
+          "townCecId": "040",
+          "villageCecId": "012",
+          "village": "過溪里",
+          "state": "excluded_original_location",
+          "scopeTextRaw": "過溪里（不含山地原住民議員）",
+          "neighborRaw": "過溪里（不含山地原住民議員）"
+        }
+      ],
+      "to": [
+        {
+          "station": "0215",
+          "townCecId": "040",
+          "villageCecId": "012",
+          "village": "過溪里",
+          "state": "included_transferred",
+          "scopeTextRaw": "<span style=\"color:#E8710A\">過溪里、中坑村山地原住民議員異動至本所</span>",
+          "neighborRaw": "<span style=\"color:#E8710A\">過溪里、中坑村山地原住民議員異動至本所</span>"
+        }
+      ],
+      "role": "scope metadata only, no individually allocated vote"
+    },
+    {
+      "townCecId": "060",
+      "villageCecId": "006",
+      "village": "柴林村",
+      "from": [
+        {
+          "station": "0237",
+          "townCecId": "060",
+          "villageCecId": "006",
+          "village": "柴林村",
+          "state": "excluded_original_location",
+          "scopeTextRaw": "柴林村2,10鄰（不含山地原住民議員）",
+          "neighborRaw": "柴林村2,10鄰（不含山地原住民議員）"
+        }
+      ],
+      "to": [
+        {
+          "station": "0239",
+          "townCecId": "060",
+          "villageCecId": "006",
+          "village": "柴林村",
+          "state": "included_transferred",
+          "scopeTextRaw": "<span style=\"color:#E8710A\">柴林村山地原住民議員異動至本所</span>",
+          "neighborRaw": "<span style=\"color:#E8710A\">柴林村山地原住民議員異動至本所</span>"
+        }
+      ],
+      "role": "scope metadata only, no individually allocated vote"
+    },
+    {
+      "townCecId": "150",
+      "villageCecId": "002",
+      "village": "梅南村",
+      "from": [
+        {
+          "station": "0247",
+          "townCecId": "150",
+          "villageCecId": "002",
+          "village": "梅南村",
+          "state": "excluded_original_location",
+          "scopeTextRaw": "梅南村6鄰（不含山地原住民議員）",
+          "neighborRaw": "梅南村6鄰（不含山地原住民議員）"
+        }
+      ],
+      "to": [
+        {
+          "station": "0245",
+          "townCecId": "150",
+          "villageCecId": "002",
+          "village": "梅南村",
+          "state": "included_transferred",
+          "scopeTextRaw": "<span style=\"color:#E8710A\">梅南村、梅北村山地原住民議員異動至本所</span>",
+          "neighborRaw": "<span style=\"color:#E8710A\">梅南村、梅北村山地原住民議員異動至本所</span>"
+        }
+      ],
+      "role": "scope metadata only, no individually allocated vote"
+    },
+    {
+      "townCecId": "150",
+      "villageCecId": "004",
+      "village": "梅北村",
+      "from": [
+        {
+          "station": "0248",
+          "townCecId": "150",
+          "villageCecId": "004",
+          "village": "梅北村",
+          "state": "excluded_original_location",
+          "scopeTextRaw": "梅北村16鄰（不含山地原住民議員）",
+          "neighborRaw": "梅北村16鄰（不含山地原住民議員）"
+        }
+      ],
+      "to": [
+        {
+          "station": "0245",
+          "townCecId": "150",
+          "villageCecId": "004",
+          "village": "梅北村",
+          "state": "included_transferred",
+          "scopeTextRaw": "<span style=\"color:#E8710A\">梅南村、梅北村山地原住民議員異動至本所</span>",
+          "neighborRaw": "<span style=\"color:#E8710A\">梅南村、梅北村山地原住民議員異動至本所</span>"
+        }
+      ],
+      "role": "scope metadata only, no individually allocated vote"
+    },
+    {
+      "townCecId": "150",
+      "villageCecId": "006",
+      "village": "永興村",
+      "from": [
+        {
+          "station": "0259",
+          "townCecId": "150",
+          "villageCecId": "006",
+          "village": "永興村",
+          "state": "excluded_original_location",
+          "scopeTextRaw": "永興村9鄰（不含山地原住民議員）",
+          "neighborRaw": "永興村9鄰（不含山地原住民議員）"
+        }
+      ],
+      "to": [
+        {
+          "station": "0254",
+          "townCecId": "150",
+          "villageCecId": "006",
+          "village": "永興村",
+          "state": "included_transferred",
+          "scopeTextRaw": "<span style=\"color:#E8710A\">圳南村、永興村山地原住民議員異動至本所</span>",
+          "neighborRaw": "<span style=\"color:#E8710A\">圳南村、永興村山地原住民議員異動至本所</span>"
+        }
+      ],
+      "role": "scope metadata only, no individually allocated vote"
+    },
+    {
+      "townCecId": "150",
+      "villageCecId": "005",
+      "village": "圳南村",
+      "from": [
+        {
+          "station": "0253",
+          "townCecId": "150",
+          "villageCecId": "005",
+          "village": "圳南村",
+          "state": "excluded_original_location",
+          "scopeTextRaw": "圳南村1鄰（不含山地原住民議員）",
+          "neighborRaw": "圳南村1鄰（不含山地原住民議員）"
+        }
+      ],
+      "to": [
+        {
+          "station": "0254",
+          "townCecId": "150",
+          "villageCecId": "005",
+          "village": "圳南村",
+          "state": "included_transferred",
+          "scopeTextRaw": "<span style=\"color:#E8710A\">圳南村、永興村山地原住民議員異動至本所</span>",
+          "neighborRaw": "<span style=\"color:#E8710A\">圳南村、永興村山地原住民議員異動至本所</span>"
+        }
+      ],
+      "role": "scope metadata only, no individually allocated vote"
+    },
+    {
+      "townCecId": "020",
+      "villageCecId": "002",
+      "village": "平和里",
+      "from": [
+        {
+          "station": "0272",
+          "townCecId": "020",
+          "villageCecId": "002",
+          "village": "平和里",
+          "state": "excluded_original_location",
+          "scopeTextRaw": "平和里（不含山地原住民議員）",
+          "neighborRaw": "平和里（不含山地原住民議員）"
+        }
+      ],
+      "to": [
+        {
+          "station": "0269",
+          "townCecId": "020",
+          "villageCecId": "002",
+          "village": "平和里",
+          "state": "included_transferred",
+          "scopeTextRaw": "<span style=\"color:#E8710A\">平和里山地原住民議員異動至本所</span>",
+          "neighborRaw": "<span style=\"color:#E8710A\">平和里山地原住民議員異動至本所</span>"
+        }
+      ],
+      "role": "scope metadata only, no individually allocated vote"
+    },
+    {
+      "townCecId": "020",
+      "villageCecId": "020",
+      "village": "崁前里",
+      "from": [
+        {
+          "station": "0298",
+          "townCecId": "020",
+          "villageCecId": "020",
+          "village": "崁前里",
+          "state": "excluded_original_location",
+          "scopeTextRaw": "崁前里（不含山地原住民議員）",
+          "neighborRaw": "崁前里（不含山地原住民議員）"
+        }
+      ],
+      "to": [
+        {
+          "station": "0299",
+          "townCecId": "020",
+          "villageCecId": "020",
+          "village": "崁前里",
+          "state": "included_transferred",
+          "scopeTextRaw": "<span style=\"color:#E8710A\">崁前里山地原住民議員異動至本所</span>",
+          "neighborRaw": "<span style=\"color:#E8710A\">崁前里山地原住民議員異動至本所</span>"
+        }
+      ],
+      "role": "scope metadata only, no individually allocated vote"
+    },
+    {
+      "townCecId": "090",
+      "villageCecId": "020",
+      "village": "網寮村",
+      "from": [
+        {
+          "station": "0361",
+          "townCecId": "090",
+          "villageCecId": "020",
+          "village": "網寮村",
+          "state": "excluded_original_location",
+          "scopeTextRaw": "網寮村（不含山地原住民議員）",
+          "neighborRaw": "網寮村（不含山地原住民議員）"
+        }
+      ],
+      "to": [
+        {
+          "station": "0360",
+          "townCecId": "090",
+          "villageCecId": "020",
+          "village": "網寮村",
+          "state": "included_transferred",
+          "scopeTextRaw": "<span style=\"color:#E8710A\">網寮村山地原住民議員異動至本所</span>",
+          "neighborRaw": "<span style=\"color:#E8710A\">網寮村山地原住民議員異動至本所</span>"
+        }
+      ],
+      "role": "scope metadata only, no individually allocated vote"
+    },
+    {
+      "townCecId": "090",
+      "villageCecId": "003",
+      "village": "型厝村",
+      "from": [
+        {
+          "station": "0339",
+          "townCecId": "090",
+          "villageCecId": "003",
+          "village": "型厝村",
+          "state": "excluded_original_location",
+          "scopeTextRaw": "型厝村（不含山地原住民議員）",
+          "neighborRaw": "型厝村（不含山地原住民議員）"
+        }
+      ],
+      "to": [
+        {
+          "station": "0337",
+          "townCecId": "090",
+          "villageCecId": "003",
+          "village": "型厝村",
+          "state": "included_transferred",
+          "scopeTextRaw": "<span style=\"color:#E8710A\">猿樹村、型厝村、溫港村山地原住民議員異動至本所</span>",
+          "neighborRaw": "<span style=\"color:#E8710A\">猿樹村、型厝村、溫港村山地原住民議員異動至本所</span>"
+        }
+      ],
+      "role": "scope metadata only, no individually allocated vote"
+    },
+    {
+      "townCecId": "090",
+      "villageCecId": "002",
+      "village": "猿樹村",
+      "from": [
+        {
+          "station": "0338",
+          "townCecId": "090",
+          "villageCecId": "002",
+          "village": "猿樹村",
+          "state": "excluded_original_location",
+          "scopeTextRaw": "猿樹村（不含山地原住民議員）",
+          "neighborRaw": "猿樹村（不含山地原住民議員）"
+        }
+      ],
+      "to": [
+        {
+          "station": "0337",
+          "townCecId": "090",
+          "villageCecId": "002",
+          "village": "猿樹村",
+          "state": "included_transferred",
+          "scopeTextRaw": "<span style=\"color:#E8710A\">猿樹村、型厝村、溫港村山地原住民議員異動至本所</span>",
+          "neighborRaw": "<span style=\"color:#E8710A\">猿樹村、型厝村、溫港村山地原住民議員異動至本所</span>"
+        }
+      ],
+      "role": "scope metadata only, no individually allocated vote"
+    },
+    {
+      "townCecId": "030",
+      "villageCecId": "018",
+      "village": "振寮里",
+      "from": [
+        {
+          "station": "0374",
+          "townCecId": "030",
+          "villageCecId": "018",
+          "village": "振寮里",
+          "state": "excluded_original_location",
+          "scopeTextRaw": "振寮里3鄰（不含山地原住民議員）",
+          "neighborRaw": "振寮里3鄰（不含山地原住民議員）"
+        }
+      ],
+      "to": [
+        {
+          "station": "0370",
+          "townCecId": "030",
+          "villageCecId": "018",
+          "village": "振寮里",
+          "state": "included_transferred",
+          "scopeTextRaw": "<span style=\"color:#E8710A\">興中里、新厝里、龍江里、振寮里山地原住民議員異動至本所</span>",
+          "neighborRaw": "<span style=\"color:#E8710A\">興中里、新厝里、龍江里、振寮里山地原住民議員異動至本所</span>"
+        }
+      ],
+      "role": "scope metadata only, no individually allocated vote"
+    },
+    {
+      "townCecId": "030",
+      "villageCecId": "014",
+      "village": "東港里",
+      "from": [
+        {
+          "station": "0383",
+          "townCecId": "030",
+          "villageCecId": "014",
+          "village": "東港里",
+          "state": "excluded_original_location",
+          "scopeTextRaw": "東港里23鄰（不含山地原住民議員）",
+          "neighborRaw": "東港里23鄰（不含山地原住民議員）"
+        }
+      ],
+      "to": [
+        {
+          "station": "0388",
+          "townCecId": "030",
+          "villageCecId": "014",
+          "village": "東港里",
+          "state": "included_transferred",
+          "scopeTextRaw": "<span style=\"color:#E8710A\">永安里、好美里、東港里、新民里、復興里山地原住民議員異動至本所</span>",
+          "neighborRaw": "<span style=\"color:#E8710A\">永安里、好美里、東港里、新民里、復興里山地原住民議員異動至本所</span>"
+        }
+      ],
+      "role": "scope metadata only, no individually allocated vote"
+    },
+    {
+      "townCecId": "030",
+      "villageCecId": "007",
+      "village": "新厝里",
+      "from": [
+        {
+          "station": "0372",
+          "townCecId": "030",
+          "villageCecId": "007",
+          "village": "新厝里",
+          "state": "excluded_original_location",
+          "scopeTextRaw": "新厝里3,14鄰（不含山地原住民議員）",
+          "neighborRaw": "新厝里3,14鄰（不含山地原住民議員）"
+        }
+      ],
+      "to": [
+        {
+          "station": "0370",
+          "townCecId": "030",
+          "villageCecId": "007",
+          "village": "新厝里",
+          "state": "included_transferred",
+          "scopeTextRaw": "<span style=\"color:#E8710A\">興中里、新厝里、龍江里、振寮里山地原住民議員異動至本所</span>",
+          "neighborRaw": "<span style=\"color:#E8710A\">興中里、新厝里、龍江里、振寮里山地原住民議員異動至本所</span>"
+        }
+      ],
+      "role": "scope metadata only, no individually allocated vote"
+    },
+    {
+      "townCecId": "030",
+      "villageCecId": "011",
+      "village": "復興里",
+      "from": [
+        {
+          "station": "0391",
+          "townCecId": "030",
+          "villageCecId": "011",
+          "village": "復興里",
+          "state": "excluded_original_location",
+          "scopeTextRaw": "復興里（不含山地原住民議員）",
+          "neighborRaw": "復興里（不含山地原住民議員）"
+        }
+      ],
+      "to": [
+        {
+          "station": "0388",
+          "townCecId": "030",
+          "villageCecId": "011",
+          "village": "復興里",
+          "state": "included_transferred",
+          "scopeTextRaw": "<span style=\"color:#E8710A\">永安里、好美里、東港里、新民里、復興里山地原住民議員異動至本所</span>",
+          "neighborRaw": "<span style=\"color:#E8710A\">永安里、好美里、東港里、新民里、復興里山地原住民議員異動至本所</span>"
+        }
+      ],
+      "role": "scope metadata only, no individually allocated vote"
+    },
+    {
+      "townCecId": "030",
+      "villageCecId": "012",
+      "village": "好美里",
+      "from": [
+        {
+          "station": "0392",
+          "townCecId": "030",
+          "villageCecId": "012",
+          "village": "好美里",
+          "state": "excluded_original_location",
+          "scopeTextRaw": "好美里7,10,12鄰（不含山地原住民議員）",
+          "neighborRaw": "好美里7,10,12鄰（不含山地原住民議員）"
+        }
+      ],
+      "to": [
+        {
+          "station": "0388",
+          "townCecId": "030",
+          "villageCecId": "012",
+          "village": "好美里",
+          "state": "included_transferred",
+          "scopeTextRaw": "<span style=\"color:#E8710A\">永安里、好美里、東港里、新民里、復興里山地原住民議員異動至本所</span>",
+          "neighborRaw": "<span style=\"color:#E8710A\">永安里、好美里、東港里、新民里、復興里山地原住民議員異動至本所</span>"
+        }
+      ],
+      "role": "scope metadata only, no individually allocated vote"
+    },
+    {
+      "townCecId": "030",
+      "villageCecId": "004",
+      "village": "興中里",
+      "from": [
+        {
+          "station": "0368",
+          "townCecId": "030",
+          "villageCecId": "004",
+          "village": "興中里",
+          "state": "excluded_original_location",
+          "scopeTextRaw": "興中里（不含山地原住民議員）",
+          "neighborRaw": "興中里（不含山地原住民議員）"
+        }
+      ],
+      "to": [
+        {
+          "station": "0370",
+          "townCecId": "030",
+          "villageCecId": "004",
+          "village": "興中里",
+          "state": "included_transferred",
+          "scopeTextRaw": "<span style=\"color:#E8710A\">興中里、新厝里、龍江里、振寮里山地原住民議員異動至本所</span>",
+          "neighborRaw": "<span style=\"color:#E8710A\">興中里、新厝里、龍江里、振寮里山地原住民議員異動至本所</span>"
+        }
+      ],
+      "role": "scope metadata only, no individually allocated vote"
+    },
+    {
+      "townCecId": "030",
+      "villageCecId": "008",
+      "village": "龍江里",
+      "from": [
+        {
+          "station": "0373",
+          "townCecId": "030",
+          "villageCecId": "008",
+          "village": "龍江里",
+          "state": "excluded_original_location",
+          "scopeTextRaw": "龍江里（不含山地原住民議員）",
+          "neighborRaw": "龍江里（不含山地原住民議員）"
+        }
+      ],
+      "to": [
+        {
+          "station": "0370",
+          "townCecId": "030",
+          "villageCecId": "008",
+          "village": "龍江里",
+          "state": "included_transferred",
+          "scopeTextRaw": "<span style=\"color:#E8710A\">興中里、新厝里、龍江里、振寮里山地原住民議員異動至本所</span>",
+          "neighborRaw": "<span style=\"color:#E8710A\">興中里、新厝里、龍江里、振寮里山地原住民議員異動至本所</span>"
+        }
+      ],
+      "role": "scope metadata only, no individually allocated vote"
+    },
+    {
+      "townCecId": "030",
+      "villageCecId": "020",
+      "village": "東安里",
+      "from": [
+        {
+          "station": "0377",
+          "townCecId": "030",
+          "villageCecId": "020",
+          "village": "東安里",
+          "state": "excluded_original_location",
+          "scopeTextRaw": "東安里（不含山地原住民議員）",
+          "neighborRaw": "東安里（不含山地原住民議員）"
+        }
+      ],
+      "to": [
+        {
+          "station": "0376",
+          "townCecId": "030",
+          "villageCecId": "020",
+          "village": "東安里",
+          "state": "included_transferred",
+          "scopeTextRaw": "<span style=\"color:#E8710A\">東安里山地原住民議員異動至本所</span>",
+          "neighborRaw": "<span style=\"color:#E8710A\">東安里山地原住民議員異動至本所</span>"
+        }
+      ],
+      "role": "scope metadata only, no individually allocated vote"
+    },
+    {
+      "townCecId": "030",
+      "villageCecId": "013",
+      "village": "永安里",
+      "from": [
+        {
+          "station": "0381",
+          "townCecId": "030",
+          "villageCecId": "013",
+          "village": "永安里",
+          "state": "excluded_original_location",
+          "scopeTextRaw": "永安里（不含山地原住民議員）",
+          "neighborRaw": "永安里（不含山地原住民議員）"
+        }
+      ],
+      "to": [
+        {
+          "station": "0388",
+          "townCecId": "030",
+          "villageCecId": "013",
+          "village": "永安里",
+          "state": "included_transferred",
+          "scopeTextRaw": "<span style=\"color:#E8710A\">永安里、好美里、東港里、新民里、復興里山地原住民議員異動至本所</span>",
+          "neighborRaw": "<span style=\"color:#E8710A\">永安里、好美里、東港里、新民里、復興里山地原住民議員異動至本所</span>"
+        }
+      ],
+      "role": "scope metadata only, no individually allocated vote"
+    },
+    {
+      "townCecId": "030",
+      "villageCecId": "010",
+      "village": "新民里",
+      "from": [
+        {
+          "station": "0389",
+          "townCecId": "030",
+          "villageCecId": "010",
+          "village": "新民里",
+          "state": "excluded_original_location",
+          "scopeTextRaw": "新民里（不含山地原住民議員）",
+          "neighborRaw": "新民里（不含山地原住民議員）"
+        }
+      ],
+      "to": [
+        {
+          "station": "0388",
+          "townCecId": "030",
+          "villageCecId": "010",
+          "village": "新民里",
+          "state": "included_transferred",
+          "scopeTextRaw": "<span style=\"color:#E8710A\">永安里、好美里、東港里、新民里、復興里山地原住民議員異動至本所</span>",
+          "neighborRaw": "<span style=\"color:#E8710A\">永安里、好美里、東港里、新民里、復興里山地原住民議員異動至本所</span>"
+        }
+      ],
+      "role": "scope metadata only, no individually allocated vote"
+    },
+    {
+      "townCecId": "100",
+      "villageCecId": "001",
+      "village": "岸腳村",
+      "from": [
+        {
+          "station": "0394",
+          "townCecId": "100",
+          "villageCecId": "001",
+          "village": "岸腳村",
+          "state": "excluded_original_location",
+          "scopeTextRaw": "岸腳村13-15鄰（不含山地原住民議員）",
+          "neighborRaw": "岸腳村13-15鄰（不含山地原住民議員）"
+        }
+      ],
+      "to": [
+        {
+          "station": "0396",
+          "townCecId": "100",
+          "villageCecId": "001",
+          "village": "岸腳村",
+          "state": "included_transferred",
+          "scopeTextRaw": "<span style=\"color:#E8710A\">岸腳村、傳芳村山地原住民議員異動至本所</span>",
+          "neighborRaw": "<span style=\"color:#E8710A\">岸腳村、傳芳村山地原住民議員異動至本所</span>"
+        }
+      ],
+      "role": "scope metadata only, no individually allocated vote"
+    },
+    {
+      "townCecId": "100",
+      "villageCecId": "005",
+      "village": "傳芳村",
+      "from": [
+        {
+          "station": "0399",
+          "townCecId": "100",
+          "villageCecId": "005",
+          "village": "傳芳村",
+          "state": "excluded_original_location",
+          "scopeTextRaw": "傳芳村（不含山地原住民議員）",
+          "neighborRaw": "傳芳村（不含山地原住民議員）"
+        }
+      ],
+      "to": [
+        {
+          "station": "0396",
+          "townCecId": "100",
+          "villageCecId": "005",
+          "village": "傳芳村",
+          "state": "included_transferred",
+          "scopeTextRaw": "<span style=\"color:#E8710A\">岸腳村、傳芳村山地原住民議員異動至本所</span>",
+          "neighborRaw": "<span style=\"color:#E8710A\">岸腳村、傳芳村山地原住民議員異動至本所</span>"
+        }
+      ],
+      "role": "scope metadata only, no individually allocated vote"
+    },
+    {
+      "townCecId": "100",
+      "villageCecId": "016",
+      "village": "官和村",
+      "from": [
+        {
+          "station": "0412",
+          "townCecId": "100",
+          "villageCecId": "016",
+          "village": "官和村",
+          "state": "excluded_original_location",
+          "scopeTextRaw": "官和村（不含山地原住民議員）",
+          "neighborRaw": "官和村（不含山地原住民議員）"
+        }
+      ],
+      "to": [
+        {
+          "station": "0410",
+          "townCecId": "100",
+          "villageCecId": "016",
+          "village": "官和村",
+          "state": "included_transferred",
+          "scopeTextRaw": "<span style=\"color:#E8710A\">官和村山地原住民議員異動至本所</span>",
+          "neighborRaw": "<span style=\"color:#E8710A\">官和村山地原住民議員異動至本所</span>"
+        }
+      ],
+      "role": "scope metadata only, no individually allocated vote"
+    },
+    {
+      "townCecId": "130",
+      "villageCecId": "010",
+      "village": "隆興村",
+      "from": [
+        {
+          "station": "0444",
+          "townCecId": "130",
+          "villageCecId": "010",
+          "village": "隆興村",
+          "state": "excluded_original_location",
+          "scopeTextRaw": "隆興村12鄰（不含山地原住民議員）",
+          "neighborRaw": "隆興村12鄰（不含山地原住民議員）"
+        }
+      ],
+      "to": [
+        {
+          "station": "0445",
+          "townCecId": "130",
+          "villageCecId": "010",
+          "village": "隆興村",
+          "state": "included_transferred",
+          "scopeTextRaw": "<span style=\"color:#E8710A\">隆興村山地原住民議員異動至本所</span>",
+          "neighborRaw": "<span style=\"color:#E8710A\">隆興村山地原住民議員異動至本所</span>"
+        }
+      ],
+      "role": "scope metadata only, no individually allocated vote"
+    },
+    {
+      "townCecId": "140",
+      "villageCecId": "002",
+      "village": "和平村",
+      "from": [
+        {
+          "station": "0468",
+          "townCecId": "140",
+          "villageCecId": "002",
+          "village": "和平村",
+          "state": "excluded_original_location",
+          "scopeTextRaw": "和平村9鄰（不含山地原住民議員）",
+          "neighborRaw": "和平村9鄰（不含山地原住民議員）"
+        }
+      ],
+      "to": [
+        {
+          "station": "0465",
+          "townCecId": "140",
+          "villageCecId": "002",
+          "village": "和平村",
+          "state": "included_transferred",
+          "scopeTextRaw": "<span style=\"color:#E8710A\">和平村山地原住民議員異動至本所</span>",
+          "neighborRaw": "<span style=\"color:#E8710A\">和平村山地原住民議員異動至本所</span>"
+        }
+      ],
+      "role": "scope metadata only, no individually allocated vote"
+    },
+    {
+      "townCecId": "140",
+      "villageCecId": "007",
+      "village": "義仁村",
+      "from": [
+        {
+          "station": "0473",
+          "townCecId": "140",
+          "villageCecId": "007",
+          "village": "義仁村",
+          "state": "excluded_original_location",
+          "scopeTextRaw": "義仁村3鄰（不含山地原住民議員）",
+          "neighborRaw": "義仁村3鄰（不含山地原住民議員）"
+        }
+      ],
+      "to": [
+        {
+          "station": "0475",
+          "townCecId": "140",
+          "villageCecId": "007",
+          "village": "義仁村",
+          "state": "included_transferred",
+          "scopeTextRaw": "<span style=\"color:#E8710A\">義仁村山地原住民議員異動至本所</span>",
+          "neighborRaw": "<span style=\"color:#E8710A\">義仁村山地原住民議員異動至本所</span>"
+        }
+      ],
+      "role": "scope metadata only, no individually allocated vote"
+    },
+    {
+      "townCecId": "140",
+      "villageCecId": "015",
+      "village": "塘興村",
+      "from": [
+        {
+          "station": "0488",
+          "townCecId": "140",
+          "villageCecId": "015",
+          "village": "塘興村",
+          "state": "excluded_original_location",
+          "scopeTextRaw": "塘興村11鄰（不含山地原住民議員）",
+          "neighborRaw": "塘興村11鄰（不含山地原住民議員）"
+        }
+      ],
+      "to": [
+        {
+          "station": "0480",
+          "townCecId": "140",
+          "villageCecId": "015",
+          "village": "塘興村",
+          "state": "included_transferred",
+          "scopeTextRaw": "<span style=\"color:#E8710A\">塘興村山地原住民議員異動至本所</span>",
+          "neighborRaw": "<span style=\"color:#E8710A\">塘興村山地原住民議員異動至本所</span>"
+        }
+      ],
+      "role": "scope metadata only, no individually allocated vote"
+    },
+    {
+      "townCecId": "140",
+      "villageCecId": "021",
+      "village": "緞繻村",
+      "from": [
+        {
+          "station": "0496",
+          "townCecId": "140",
+          "villageCecId": "021",
+          "village": "緞繻村",
+          "state": "excluded_original_location",
+          "scopeTextRaw": "緞繻村20鄰（不含山地原住民議員）",
+          "neighborRaw": "緞繻村20鄰（不含山地原住民議員）"
+        }
+      ],
+      "to": [
+        {
+          "station": "0495",
+          "townCecId": "140",
+          "villageCecId": "021",
+          "village": "緞繻村",
+          "state": "included_transferred",
+          "scopeTextRaw": "<span style=\"color:#E8710A\">緞繻村山地原住民議員異動至本所</span>",
+          "neighborRaw": "<span style=\"color:#E8710A\">緞繻村山地原住民議員異動至本所</span>"
+        }
+      ],
+      "role": "scope metadata only, no individually allocated vote"
+    },
+    {
+      "townCecId": "140",
+      "villageCecId": "023",
+      "village": "中和村",
+      "from": [
+        {
+          "station": "0499",
+          "townCecId": "140",
+          "villageCecId": "023",
+          "village": "中和村",
+          "state": "excluded_original_location",
+          "scopeTextRaw": "中和村17鄰（不含山地原住民議員）",
+          "neighborRaw": "中和村17鄰（不含山地原住民議員）"
+        }
+      ],
+      "to": [
+        {
+          "station": "0502",
+          "townCecId": "140",
+          "villageCecId": "023",
+          "village": "中和村",
+          "state": "included_transferred",
+          "scopeTextRaw": "<span style=\"color:#E8710A\">中和村山地原住民議員異動至本所</span>",
+          "neighborRaw": "<span style=\"color:#E8710A\">中和村山地原住民議員異動至本所</span>"
+        }
+      ],
+      "role": "scope metadata only, no individually allocated vote"
+    },
+    {
+      "townCecId": "160",
+      "villageCecId": "002",
+      "village": "內甕村",
+      "from": [
+        {
+          "station": "0504",
+          "townCecId": "160",
+          "villageCecId": "002",
+          "village": "內甕村",
+          "state": "excluded_original_location",
+          "scopeTextRaw": "內甕村（不含山地原住民議員）",
+          "neighborRaw": "內甕村（不含山地原住民議員）"
+        }
+      ],
+      "to": [
+        {
+          "station": "0507",
+          "townCecId": "160",
+          "villageCecId": "002",
+          "village": "內甕村",
+          "state": "included_transferred",
+          "scopeTextRaw": "<span style=\"color:#E8710A\">內甕村、番路村山地原住民議員異動至本所</span>",
+          "neighborRaw": "<span style=\"color:#E8710A\">內甕村、番路村山地原住民議員異動至本所</span>"
+        }
+      ],
+      "role": "scope metadata only, no individually allocated vote"
+    },
+    {
+      "townCecId": "160",
+      "villageCecId": "005",
+      "village": "番路村",
+      "from": [
+        {
+          "station": "0509",
+          "townCecId": "160",
+          "villageCecId": "005",
+          "village": "番路村",
+          "state": "excluded_original_location",
+          "scopeTextRaw": "番路村（不含山地原住民議員）",
+          "neighborRaw": "番路村（不含山地原住民議員）"
+        }
+      ],
+      "to": [
+        {
+          "station": "0507",
+          "townCecId": "160",
+          "villageCecId": "005",
+          "village": "番路村",
+          "state": "included_transferred",
+          "scopeTextRaw": "<span style=\"color:#E8710A\">內甕村、番路村山地原住民議員異動至本所</span>",
+          "neighborRaw": "<span style=\"color:#E8710A\">內甕村、番路村山地原住民議員異動至本所</span>"
+        }
+      ],
+      "role": "scope metadata only, no individually allocated vote"
+    },
+    {
+      "townCecId": "170",
+      "villageCecId": "003",
+      "village": "永樂村",
+      "from": [
+        {
+          "station": "0523",
+          "townCecId": "170",
+          "villageCecId": "003",
+          "village": "永樂村",
+          "state": "excluded_original_location",
+          "scopeTextRaw": "永樂村1-7鄰（不含山地原住民議員）",
+          "neighborRaw": "永樂村1-7鄰（不含山地原住民議員）"
+        }
+      ],
+      "to": [
+        {
+          "station": "0520",
+          "townCecId": "170",
+          "villageCecId": "003",
+          "village": "永樂村",
+          "state": "included_transferred",
+          "scopeTextRaw": "<span style=\"color:#E8710A\">永樂村山地原住民議員異動至本所</span>",
+          "neighborRaw": "<span style=\"color:#E8710A\">永樂村山地原住民議員異動至本所</span>"
+        }
+      ],
+      "role": "scope metadata only, no individually allocated vote"
+    },
+    {
+      "townCecId": "180",
+      "villageCecId": "002",
+      "village": "中正村",
+      "from": [
+        {
+          "station": "0530",
+          "townCecId": "180",
+          "villageCecId": "002",
+          "village": "中正村",
+          "state": "excluded_original_location",
+          "scopeTextRaw": "中正村1-2鄰（不含山地原住民議員）",
+          "neighborRaw": "中正村1-2鄰（不含山地原住民議員）"
+        }
+      ],
+      "to": [
+        {
+          "station": "0531",
+          "townCecId": "180",
+          "villageCecId": "002",
+          "village": "中正村",
+          "state": "included_transferred",
+          "scopeTextRaw": "<span style=\"color:#E8710A\">中正村山地原住民議員異動至本所</span>",
+          "neighborRaw": "<span style=\"color:#E8710A\">中正村山地原住民議員異動至本所</span>"
+        }
+      ],
+      "role": "scope metadata only, no individually allocated vote"
+    }
+  ],
+  "taiwanvotesSameLabelDifferences": [
+    {
+      "town": "民雄鄉",
+      "members": [
+        "中央村",
+        "興中村"
+      ],
+      "derivedVotes": 3,
+      "publishedVotes": 5,
+      "state": "same_label_different_value_or_coverage",
+      "precincts": [
+        "0152"
+      ]
+    },
+    {
+      "town": "民雄鄉",
+      "members": [
+        "興中村"
+      ],
+      "derivedVotes": 2,
+      "publishedVotes": null,
+      "state": "not_published_same_unit",
+      "precincts": [
+        "0153"
+      ]
+    },
+    {
+      "town": "中埔鄉",
+      "members": [
+        "義仁村"
+      ],
+      "derivedVotes": 0,
+      "publishedVotes": null,
+      "state": "not_published_same_unit",
+      "precincts": [
+        "0446"
+      ]
+    },
+    {
+      "town": "竹崎鄉",
+      "members": [
+        "復金村"
+      ],
+      "derivedVotes": 1,
+      "publishedVotes": null,
+      "state": "not_published_same_unit",
+      "precincts": [
+        "0494"
+      ]
+    },
+    {
+      "town": "竹崎鄉",
+      "members": [
+        "灣橋村"
+      ],
+      "derivedVotes": 3,
+      "publishedVotes": null,
+      "state": "not_published_same_unit",
+      "precincts": [
+        "0474",
+        "0476",
+        "0477"
+      ]
+    },
+    {
+      "town": "竹崎鄉",
+      "members": [
+        "灣橋村",
+        "義仁村"
+      ],
+      "derivedVotes": 1,
+      "publishedVotes": 4,
+      "state": "same_label_different_value_or_coverage",
+      "precincts": [
+        "0475"
+      ]
+    },
+    {
+      "town": "竹崎鄉",
+      "members": [
+        "竹崎村"
+      ],
+      "derivedVotes": 0,
+      "publishedVotes": null,
+      "state": "not_published_same_unit",
+      "precincts": [
+        "0466"
+      ]
+    },
+    {
+      "town": "番路鄉",
+      "members": [
+        "下坑村"
+      ],
+      "derivedVotes": 2,
+      "publishedVotes": null,
+      "state": "not_published_same_unit",
+      "precincts": [
+        "0508"
+      ]
+    },
+    {
+      "town": "番路鄉",
+      "members": [
+        "下坑村",
+        "內甕村",
+        "番路村"
+      ],
+      "derivedVotes": 4,
+      "publishedVotes": 6,
+      "state": "same_label_different_value_or_coverage",
+      "precincts": [
+        "0507"
+      ]
+    },
+    {
+      "town": "大埔鄉",
+      "members": [
+        "大埔村"
+      ],
+      "derivedVotes": 8,
+      "publishedVotes": null,
+      "state": "not_published_same_unit",
+      "precincts": [
+        "0519"
+      ]
+    },
+    {
+      "town": "大埔鄉",
+      "members": [
+        "大埔村",
+        "永樂村"
+      ],
+      "derivedVotes": 14,
+      "publishedVotes": 22,
+      "state": "same_label_different_value_or_coverage",
+      "precincts": [
+        "0520"
+      ]
+    }
+  ],
+  "legalSeatEvidence": {
+    "seats": 1,
+    "womenReserved": 0,
+    "scopePrinted": "嘉義縣之山地原住民",
+    "page": 10
+  },
+  "winnerEvidence": {
+    "name": "武清山",
+    "gender": "男",
+    "partyRaw": "無",
+    "votes": 2118,
+    "page": 25
+  },
+  "scopePolicy": "Original official bulletin scope is direct positive evidence when dedicated app has no scope; conflicting official scopes remain pending; no vote split. General scope is used only to verify physical station-to-town membership.",
+  "publishedUnitPolicy": "TaiwanVotes is CEC-derived and has different original statistical units. Keep their own labels, never resolve a station map solely by vote equality.",
+  "boundaryPolicy": "Reference IDs only. No exact historical boundaries."
+}
