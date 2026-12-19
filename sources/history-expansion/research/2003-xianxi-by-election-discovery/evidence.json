@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "taskId": "discovery:by:township:2003:彰化县:線西鄉",
+  "checkedMain": "4910ca28a88a6af2ccb47873d739fa8af77e89c7",
+  "office": "township",
+  "nature": "by-election",
+  "county": "彰化县",
+  "district": "線西鄉",
+  "term": 14,
+  "previousValue": null,
+  "status": "occurrence_corroborated_exact_date_and_returns_pending",
+  "pollingDate": null,
+  "pollingDateLead": {
+    "value": "2003-02-16",
+    "status": "unverified",
+    "source": "secondary"
+  },
+  "officeAssumptionMonth": "2003-03",
+  "candidate": {
+    "name": null,
+    "nameVariants": [
+      {
+        "value": "黃虹耀",
+        "source": "township-list"
+      },
+      {
+        "value": "黃弘耀",
+        "source": "county-magazine"
+      }
+    ],
+    "candidateNumber": null,
+    "recommendedParty": null,
+    "gender": null,
+    "votes": null,
+    "elected": null
+  },
+  "statistics": {
+    "eligible": null,
+    "cast": null,
+    "valid": null,
+    "invalid": null
+  },
+  "sources": [
+    {
+      "id": "cec316",
+      "url": "https://web.cec.gov.tw/api/file/2d3cd323-44fa-43a8-97bc-acac9232654c.pdf",
+      "loc": "PDF p23, 第一組報告案1",
+      "local": "cec316.pdf",
+      "sha256": "7200a8368acef6bdf88d71f037c5e1a17954a4be5efdb6bfcbee31d9e1caeec9",
+      "observation": "92年上半年臺灣省各縣市補選鄉長1人；福建省金門縣另補選鎮長1人。未具名或提供日期。"
+    },
+    {
+      "id": "township-list",
+      "url": "https://www.mingtong.com.tw/hsienhsi/27.htm",
+      "loc": "歷屆鄉長表第十四屆，2004/03/31頁尾",
+      "local": "township.html",
+      "sha256": "0e54fbecb6115716fd495da65b80649fc643666541cb4441c8a269ff31a9ac45",
+      "observation": "标示线西乡公所民政课供稿；黃虹耀，92年3月至94年3月，補選上任。终期原样保留，不用于推定任期。"
+    },
+    {
+      "id": "county-magazine",
+      "url": "https://ctrl.chcg.gov.tw/book/no01/1-11.html",
+      "loc": "陽光彰化第一期，線西下犁社區一節",
+      "local": "county.html",
+      "sha256": "4916beb2f34804efcf17ba3a67a69348b1e8119624f4de40a736f6a2d42b8766",
+      "observation": "称现任乡长黃弘耀；不是当选公告。"
+    },
+    {
+      "id": "news",
+      "url": "https://a2015.pori.hk/chinese/tw04/private/newsclips/20040329_180_TW.htm",
+      "loc": "2004-03-29 电子剪报，线西乡长海报与广播报道",
+      "local": "news.html",
+      "sha256": "ba7a016809b8b42af935ee9151b4cf584efa0e1a7d8b192dda84d210689549d1",
+      "observation": "称黃弘耀当时是线西乡长；不能单独确定投票日期、推荐或票数。"
+    },
+    {
+      "id": "secondary",
+      "url": "https://wikis.tw/%E7%B7%9A%E8%A5%BF%E9%84%89",
+      "loc": "第14届历届乡长表",
+      "observation": "声称2003-02-16, 一人参选；所引2003-02-17县政府消息存档只显示404。"
+    }
+  ],
+  "threeSources": {
+    "NCCU": "未取得这场补选逐笔原表",
+    "TaiwanVotes": "未取得这场补选逐笔原表",
+    "CEC": "第316次会议的半年汇总提供独立旁证，但公开PDF没有具名统计附件及正式票表"
+  },
+  "disposition": "以乡公所供稿的第14届补选上任及中选会同期半年汇总为场次证据。县刊与同期新闻支持常用名黃弘耀，但保留黃虹耀异文，等当届公告核定。按未知日期留在研究台账，不作为正式补选入库。"
+}
