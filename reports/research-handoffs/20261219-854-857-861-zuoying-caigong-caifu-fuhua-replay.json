@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "formalBase": "e1dce7f54050b5cdd47cad722f06cea37fa70c2b",
+  "eventId": "kaohsiung-2026-07-01-reorganization",
+  "effectiveDate": "2026-07-01",
+  "electionDate": "2026-11-28",
+  "formalFile": "assets/village-geography.json",
+  "formalField": "zuoyingCaigongCaifuFuhuaNeighborhoodTransferEvidence",
+  "scope": "Only the neighborhood parts listed in the official headings. Not whole-neighborhood transfers, legal boundaries, polling districts or ballots.",
+  "counts": {
+    "officialPDFs": 3,
+    "physicalPages": 314,
+    "dataPages": 310,
+    "newlyArchivedUniqueRelations": 59,
+    "publishedOverlap": 0,
+    "priorUniqueRelations": 91,
+    "newVoteFields": 0
+  },
+  "inputs": {
+    "854": {
+      "head": "772f9a2b4590479f4e78841984084d19cf7184f4",
+      "headings": "sources/history-expansion/research/2026-kaohsiung-zuoying-caifu-neighborhood-crosswalk/transcribed-headings.json",
+      "crosswalk": "sources/history-expansion/research/2026-kaohsiung-zuoying-caifu-neighborhood-crosswalk/crosswalk.json",
+      "file": "caifu.pdf",
+      "sourcePDF": "https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/223/RelFile/80553/528886/66a591de-fbc2-4ff0-9869-a818ebb9a481.pdf",
+      "officialIndex": "https://zuoying-house.kcg.gov.tw/News_Content.aspx?n=ED2666FB876F4E37&sms=326D6EFD8D6DDF84&s=6B5730507C8D7E83",
+      "sourceSha256": "f22e44c6e9977f4850b63e1fb910cfeac14dfff201c91a2e02fdcad507507c87",
+      "physicalPages": 121,
+      "dataPages": 119,
+      "separatorPages": [
+        107,
+        113
+      ],
+      "relations": 24
+    },
+    "857": {
+      "head": "1dbdc65e2dfccc91b57527068d4434597fc0c021",
+      "headings": "sources/history-expansion/research/2026-kaohsiung-zuoying-fuhua-neighborhood-crosswalk/transcribed-headings.json",
+      "crosswalk": "sources/history-expansion/research/2026-kaohsiung-zuoying-fuhua-neighborhood-crosswalk/crosswalk.json",
+      "file": "fuhua.pdf",
+      "sourcePDF": "https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/223/RelFile/80553/528889/c064db43-ac85-4faa-a643-a477be85b617.pdf",
+      "officialIndex": "https://zuoying-house.kcg.gov.tw/News_Content.aspx?n=ED2666FB876F4E37&s=1D80A2658B17679C&sms=326D6EFD8D6DDF84",
+      "sourceSha256": "f27a52e425464f8ac1bbcbf85a2781ccef137bc525591b75aa1c0af0d0cb46d1",
+      "physicalPages": 56,
+      "dataPages": 55,
+      "separatorPages": [
+        51
+      ],
+      "relations": 10
+    },
+    "861": {
+      "head": "c2f1079c4a7784d519bed3b30f30793ad40f535f",
+      "headings": "sources/history-expansion/research/2026-kaohsiung-zuoying-caigong-retained-neighborhood-crosswalk/transcribed-headings.json",
+      "crosswalk": "sources/history-expansion/research/2026-kaohsiung-zuoying-caigong-retained-neighborhood-crosswalk/crosswalk.json",
+      "file": "caigong.pdf",
+      "sourcePDF": "https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/223/RelFile/80553/528887/d82e1b70-b460-43d7-a954-01b67df9441e.pdf",
+      "officialIndex": "https://zuoying-house.kcg.gov.tw/News_Content.aspx?n=ED2666FB876F4E37&sms=326D6EFD8D6DDF84&s=E353B2151F9F8DF0",
+      "sourceSha256": "6e6ca56f8f0ed605bca2a8b8bd8097a29574790a34c31e188aa4e5f1768f513c",
+      "physicalPages": 137,
+      "dataPages": 136,
+      "separatorPages": [
+        55
+      ],
+      "relations": 25
+    }
+  },
+  "priorAcceptedPaths": [
+    "sources/history-expansion/research/2026-kaohsiung-zuoying-gaotie-neighborhood-crosswalk/crosswalk.json",
+    "reports/research-handoffs/20261219-848-852-xinchao-neighborhood-acceptance.json",
+    "sources/history-expansion/research/2026-kaohsiung-zuoying-chongsheng-zhongbei-neighborhood-crosswalk/crosswalk.json",
+    "sources/history-expansion/research/2026-kaohsiung-zuoying-zizhu-pidong-neighborhood-crosswalk/crosswalk.json",
+    "sources/history-expansion/research/2026-kaohsiung-zuoying-xinshang-retained-neighborhood-crosswalk/crosswalk.json"
+  ],
+  "replay": {
+    "script": "reports/research-handoffs/20261219-854-857-861-zuoying-caigong-caifu-fuhua-replay.py",
+    "inputs": "Download each sourcePDF under file, with SHA-256 above; get the pinned transcription and crosswalk as <PR>-transcribed-headings.json and <PR>-crosswalk.json; read the files listed in priorAcceptedPaths from formalBase into a JSON array named prior.json, preserving path order. Run python3 20261219-854-857-861-zuoying-caigong-caifu-fuhua-replay.py with pdfinfo installed.",
+    "comparison": "Visually read the two neighborhood codes on all data page headings and the village labels for each distinct page block; independently rebuild ranges, compare all page locators and discard four non-data separator pages. No address columns included."
+  },
+  "limits": [
+    {
+      "oldVillage": "菜公里",
+      "oldNeighborhood": 4,
+      "printedDestinations": [
+        [
+          "菜福里",
+          8
+        ],
+        [
+          "菜福里",
+          12
+        ],
+        [
+          "菜公里",
+          15
+        ]
+      ],
+      "scope": "at least three observed destinations, never whole-neighborhood assignment"
+    },
+    {
+      "oldVillage": "菜公里",
+      "oldNeighborhood": 29,
+      "printedDestinations": [
+        [
+          "高鐵里",
+          14
+        ],
+        [
+          "高鐵里",
+          19
+        ],
+        [
+          "福華里",
+          5
+        ]
+      ],
+      "scope": "at least three observed destinations; #857 p28 is the Fu-hua evidence and the other two are already in #847"
+    }
+  ],
+  "geometryCertified": false,
+  "legalPrecinctMapping": false,
+  "allowVoteAllocation": false,
+  "closureApproved": false
+}
