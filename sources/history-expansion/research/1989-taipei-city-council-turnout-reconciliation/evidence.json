@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "status": "research_only",
+  "jurisdiction": "臺北市",
+  "office": "council",
+  "nature": "regular",
+  "source": {
+    "publisher": "臺北市選舉委員會",
+    "title": "台北市市議員選舉概況統計表",
+    "url": "https://web.cec.gov.tw/api/file/0bd135b0-3804-4b6a-8c6f-baddd330bc07.pdf",
+    "pdf_page": 1,
+    "sha256": "24db1c925111f2310cd87c3f3ef94333e65caf7c0aab4cbda98b87ad533a61b6",
+    "limitation": "屆別欄誤標為立委；表題、歷屆投票日期和議員席次均明示市議員。對照中選會直轄市議員沿革，不歸入立法機構民代。"
+  },
+  "reference_sources": {
+    "election_scope": "https://web.cec.gov.tw/central/article/18801",
+    "city_open_data": "https://data.taipei/dataset/detail?id=56b8fc82-d1c1-4ac7-8dd9-90b179b941be",
+    "city_2010_statistical_abstract": "https://www-ws.gov.taipei/Download.ashx?icon=.pdf&n=MjAxMCBUYWlwZWkgQ2l0eSBTdGF0aXN0aWNhbCBBYnN0cmFjdC5wZGY%3D&u=LzAwMS9VcGxvYWQvMzY3L3JlbGZpbGUvNDU2NjkvNzg4OTY5MS9iYzNhZjNlMi01ZDJhLTQ5ZGUtOGQyMS03M2MxNDg0ZDIwY2MucGRm#page=79"
+  },
+  "1989": {
+    "date": "1989-12-02",
+    "municipal_election_commission_ballots_cast": 1215160,
+    "municipal_open_data_turnout_numerator": 1215198,
+    "numerator_difference": 38,
+    "issued_not_cast_city": null,
+    "registered_voters_election_commission": 1753983,
+    "registered_voters_city_open_data": 1753905,
+    "registered_voters_difference": 78,
+    "registered_voters_adjudicated": null,
+    "valid_votes_officially_verified": null,
+    "invalid_votes_officially_verified": null,
+    "valid_votes_secondary_as_reported": 1179883,
+    "invalid_votes_secondary_as_reported": 35277,
+    "reasoning": "選委會原表的投票人數對上5區暫存的實投合計，但該表不列有效／無效分項，也未實證38張差額全是已領未投。保留兩版選舉人數，待當屆選務實錄。"
+  }
+}
