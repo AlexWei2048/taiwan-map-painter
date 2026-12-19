@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "office": "legislative",
+  "year": 1992,
+  "electionDate": "1992-12-19",
+  "checkedAt": "2026-12-05",
+  "baseMain": "f6f35bdc8cb9783841bf09ce0eaff78664c4a496",
+  "status": "independent_original_source_crosscheck_no_production_patch",
+  "kaohsiungSource": {
+    "publisher": "高雄市選舉委員會（網站典藏）",
+    "title": "第二屆立法委員選舉臺灣省選務實錄（原高雄市時期檔案，3頁節錄）",
+    "index": "https://web.cec.gov.tw/khec/article/37760",
+    "url": "https://web.cec.gov.tw/api/file/76da0087-8fd9-4052-8924-aba139ae8b97.pdf",
+    "sha256": "c06e575ef08e76496f591909827819467d795fe2c8ca58ccdfc7c13f967383ca",
+    "method": "逐行目读；候选名录为 PDF 第1页（印刷650页），当选表为 PDF 第2、3页（印刷712、713页）。第2页右栏为上一节延续，不计入高雄市。",
+    "nomineeColumns": ["ballot_number", "candidate_name_raw", "candidate_name_repo"],
+    "winnerColumns": ["ballot_number", "gender_raw", "party_label_raw_黨籍（推薦之政黨）", "votes_raw"],
+    "partyCaveat": "仅保留胜选名录的印刷栏义，不用来推定未列候选人正式推荐。",
+    "geographyCaveat": "按1992年原高雄市；不含另立选区的原高雄县。证明行政区隶属，不证明现行图形边界等于当年边界。",
+    "counts": {"candidate_identities_verified": 27, "elected_rows_verified": 12, "town_memberships_verified": 11, "new_votes": 0, "new_town_statistics": 0},
+    "taskIds": ["20a687c2085857dab696c326"],
+    "stillMissing": ["11个行政区的投票人数、无效票原表", "当届法定妇女保障条款或公告原表", "落选者原始得票和推荐/性别的独立核验"]
+  },
+  "districts": [
+    {
+      "id": "legislative:1992:regional:高雄市:高雄市第一选区",
+      "adminAreas": [["鹽埕區","盐埕区"],["鼓山區","鼓山区"],["旗津區","旗津区"],["左營區","左营区"],["楠梓區","楠梓区"],["三民區","三民区"]],
+      "nominees": [[1,"張智惠","张智惠"],[2,"黃昭順","黄昭顺"],[3,"涂奇祥","涂奇祥"],[4,"楊坤立","杨坤立"],[5,"李必賢","李必贤"],[6,"李慶雄","李庆雄"],[7,"謝大清","谢大清"],[8,"鄭竹軒","郑竹轩"],[9,"黃天生","黄天生"],[10,"朱星羽","朱星羽"],[11,"鄭德耀","郑德耀"],[12,"林壽山","林寿山"],[13,"蕭楚喬","萧楚乔"],[14,"陳哲男","陈哲男"]],
+      "winners": [[6,"男","民主進步黨",94323],[12,"男","中國國民黨",51231],[2,"女","中國國民黨",43111],[5,"男","中國國民黨",41529],[10,"男","民主進步黨",41421],[14,"男","中國國民黨",33027]]
+    },
+    {
+      "id": "legislative:1992:regional:高雄市:高雄市第二选区",
+      "adminAreas": [["新興區","新兴区"],["前金區","前金区"],["苓雅區","苓雅区"],["前鎮區","前镇区"],["小港區","小港区"]],
+      "nominees": [[1,"王天競","王天竞"],[2,"吳德美","吴德美"],[3,"王貴雄","王贵雄"],[4,"陳建平","陈建平"],[5,"陳光復","陈光复"],[6,"王德貴","王德贵"],[7,"蘇秋鎮","苏秋镇"],[8,"郭金生","郭金生"],[9,"林宏宗","林宏宗"],[10,"王娟萍","王娟萍"],[11,"黃昭輝","黄昭辉"],[12,"許曉丹","许晓丹"],[13,"常金海","常金海"]],
+      "winners": [[11,"男","民主進步黨",58094],[8,"男","中國國民黨",40809],[5,"男","民主進步黨",38234],[4,"男","中國國民黨",37844],[1,"男","中國國民黨",33060],[2,"女","中國國民黨",32456]]
+    }
+  ],
+  "hualien": {
+    "contestId": "legislative:1992:regional:花莲县:花莲县",
+    "districtRaw": "臺灣省第十五選舉區花蓮縣",
+    "seatsAsDocumented": 2,
+    "initialNoticeDate": "1992-12-26",
+    "initialDeclaredSeats": 1,
+    "initialWinnerRawRedacted": "謝○○",
+    "initialWinnerLinkedName": "谢深山",
+    "initialSource": "https://mojlaw.moj.gov.tw/LawContentExShow.aspx?etype=etype5&id=FE076840",
+    "initialLocator": "（82）法律字第01980號（1993-01-30），說明二；法務部公報153期97頁，援引中選會來函",
+    "secondWinner": "黄信介",
+    "secondAnnouncementDateCrosscheck": "1993-03-18",
+    "secondAnnouncementDateSource": "https://twstudy.iis.sinica.edu.tw/Twht/General/MPeopleTwht.php?People=%E9%BB%83%E4%BF%A1%E4%BB%8B",
+    "confirmationSource": "https://www.hlc.moj.gov.tw/media/69464/69191792460.pdf#page=1",
+    "status": "same_regular_election_delayed_announcement_not_a_by_election; original_March_announcement_and_certified_amended_tallies_not_obtained",
+    "voteChange": null
+  }
+}
