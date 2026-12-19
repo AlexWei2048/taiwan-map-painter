@@ -1,0 +1,324 @@
+{
+  "schemaVersion": 1,
+  "baseline": "47ae62b08f412048885e16f7fa0962b9307cf404",
+  "researchPR": 852,
+  "researchHead": "ab3fb672e1dabafab67d927f6657249b0c2f8d3e",
+  "scope": "listed_parts_only_no_complete_neighborhood_or_voter_assignment",
+  "eventId": "kaohsiung-2026-07-01-reorganization",
+  "effectiveDate": "2026-07-01",
+  "electionDate": "2026-11-28",
+  "original": {
+    "url": "https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/223/RelFile/80553/528870/1f0f6613-33ff-4964-b33a-5f567d2c8aac.pdf",
+    "sha256": "509ac7dc7db2f755a664eb5a76b96758a51d8bdf95a2c7691e398ab214a0c5c4",
+    "physicalPages": 15
+  },
+  "sameSourceStudy": {
+    "number": 889,
+    "head": "05d75c5fcd225ccbc9a9238dbdfda2879ae57f15",
+    "path": "sources/history-expansion/research/2026-namasia-neighborhood-split/zuoying-relations.json",
+    "blob": "cf20e4178e58adb13d9d24b4d845907ebbe45f75",
+    "exactRepeatedKeysAndPageRanges": 3
+  },
+  "researchLocator": {
+    "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-xinchao-1-13-pingshan-neighborhood-crosswalk/crosswalk.json",
+    "blob": "26f9cec4851b6217ed3b3973085bb11f288af5d6"
+  },
+  "formalFile": "assets/village-geography.json",
+  "formalField": "zuoyingPingshanNeighborhoodTransferEvidence",
+  "relations": [
+    {
+      "canTransferHistoricalVotes": false,
+      "documents": [
+        {
+          "file": "pingshan.pdf",
+          "physicalPages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "newNeighborhood": 1,
+      "newTown": "左營區",
+      "newVillage": "屏山里",
+      "observedNewNeighborhoodOriginCount": 1,
+      "observedOldNeighborhoodDestinationCount": 1,
+      "oldNeighborhood": 1,
+      "oldTown": "左營區",
+      "oldVillage": "祥和里",
+      "scope": "listed_parts_only_no_complete_neighborhood_or_voter_assignment"
+    },
+    {
+      "canTransferHistoricalVotes": false,
+      "documents": [
+        {
+          "file": "pingshan.pdf",
+          "physicalPages": [
+            3,
+            4
+          ]
+        }
+      ],
+      "newNeighborhood": 2,
+      "newTown": "左營區",
+      "newVillage": "屏山里",
+      "observedNewNeighborhoodOriginCount": 1,
+      "observedOldNeighborhoodDestinationCount": 1,
+      "oldNeighborhood": 2,
+      "oldTown": "左營區",
+      "oldVillage": "祥和里",
+      "scope": "listed_parts_only_no_complete_neighborhood_or_voter_assignment"
+    },
+    {
+      "canTransferHistoricalVotes": false,
+      "documents": [
+        {
+          "file": "pingshan.pdf",
+          "physicalPages": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ]
+        }
+      ],
+      "newNeighborhood": 21,
+      "newTown": "左營區",
+      "newVillage": "屏山里",
+      "observedNewNeighborhoodOriginCount": 1,
+      "observedOldNeighborhoodDestinationCount": 1,
+      "oldNeighborhood": 3,
+      "oldTown": "左營區",
+      "oldVillage": "祥和里",
+      "scope": "listed_parts_only_no_complete_neighborhood_or_voter_assignment"
+    }
+  ],
+  "exactGeometry": false,
+  "legalPrecinctMapping": false,
+  "transferVotes": false,
+  "addedBallotValues": 0,
+  "verification": {
+    "checksumMatch": true,
+    "pages": 15,
+    "independentOcrHeaderPairs": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        2,
+        1,
+        1
+      ],
+      [
+        3,
+        2,
+        2
+      ],
+      [
+        4,
+        2,
+        2
+      ],
+      [
+        5,
+        3,
+        21
+      ],
+      [
+        6,
+        3,
+        21
+      ],
+      [
+        7,
+        3,
+        21
+      ],
+      [
+        8,
+        3,
+        21
+      ],
+      [
+        9,
+        3,
+        21
+      ],
+      [
+        10,
+        3,
+        21
+      ],
+      [
+        11,
+        3,
+        21
+      ],
+      [
+        12,
+        3,
+        21
+      ],
+      [
+        13,
+        3,
+        21
+      ],
+      [
+        14,
+        3,
+        21
+      ],
+      [
+        15,
+        3,
+        21
+      ]
+    ],
+    "sourceScope": "only cropped original village/neighborhood headers"
+  },
+  "dataSourceTriangulation": {
+    "CEC": "Election listings are not independent evidence of household neighborhood changes.",
+    "NCCU": "Election database does not supply these neighborhood transition pages.",
+    "TaiwanVotes": "Election database does not supply these neighborhood transition pages.",
+    "accepted": "2026-07-01 Zuoying household registration office original; original page headers and SHA-256 independently verified.",
+    "sameSourceDuplicate": "852 and 889 refer to the same 15-page official attachment, not independent corroboration."
+  },
+  "candidateReview": {
+    "reviewedAtMain": "47ae62b08f412048885e16f7fa0962b9307cf404",
+    "existingNamedOfficialLocatorFilesChecked": 12,
+    "acceptedUniqueOriginalListedRelations": 3,
+    "researchScopes": [
+      {
+        "number": 855,
+        "head": "30df6a8c54f1d6785e1a06b976f7086ee763e963",
+        "archived": [
+          {
+            "path": "sources/history-expansion/research/2026-kaohsiung-nanzih-qingfeng-book1-neighborhood-crosswalk/CHECKSUMS.sha256",
+            "blob": "0a583d9c414af6e902d5e335cb42699f00e6ba42"
+          },
+          {
+            "path": "sources/history-expansion/research/2026-kaohsiung-nanzih-qingfeng-book1-neighborhood-crosswalk/HANDOFF.md",
+            "blob": "ab1d19c3d463abaf8ba5b6bf6e0713b132783ef4"
+          },
+          {
+            "path": "sources/history-expansion/research/2026-kaohsiung-nanzih-qingfeng-book1-neighborhood-crosswalk/crosswalk.json",
+            "blob": "6b860cd4aed7f5e20a25414b7ded89ac9193f7ac"
+          },
+          {
+            "path": "sources/history-expansion/research/2026-kaohsiung-nanzih-qingfeng-book1-neighborhood-crosswalk/fetch-inputs.sh",
+            "blob": "8db5c13c916790b1f65e364f95abdedc26b0132f"
+          },
+          {
+            "path": "sources/history-expansion/research/2026-kaohsiung-nanzih-qingfeng-book1-neighborhood-crosswalk/metrics.json",
+            "blob": "061020d30a70be68b54fff98c54ad4f98ce639ac"
+          },
+          {
+            "path": "sources/history-expansion/research/2026-kaohsiung-nanzih-qingfeng-book1-neighborhood-crosswalk/reference-inputs.tsv",
+            "blob": "de84638b37ca6e9a8fa47db14f8358107ce7b8a8"
+          },
+          {
+            "path": "sources/history-expansion/research/2026-kaohsiung-nanzih-qingfeng-book1-neighborhood-crosswalk/transcribed-headings.json",
+            "blob": "34d37999f87024d844fb18fc82c7e7e2433617d5"
+          },
+          {
+            "path": "sources/history-expansion/research/2026-kaohsiung-nanzih-qingfeng-book1-neighborhood-crosswalk/verify.py",
+            "blob": "05fd4d3224316d15c452672eb4dae2ef2c7c4e4c"
+          }
+        ],
+        "historicReport": "reports/research-handoffs/20261219-855-889-nanzih-qingfeng-replay.json",
+        "priorPublication": 1107,
+        "alreadyPublished": 8,
+        "missingBefore": 0,
+        "inProposed": 8
+      },
+      {
+        "number": 848,
+        "head": "b8fc0bc308f172cb39ef4f097ef8f3d22299a7ac",
+        "archived": [
+          {
+            "path": "reports/research-handoffs/2026-kaohsiung-zuoying-xinchao-14-27-neighborhood-crosswalk.md",
+            "blob": "d165acbf201a848f1c29a32f9458652b453b69d0"
+          },
+          {
+            "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-xinchao-14-27-neighborhood-crosswalk/crosswalk.json",
+            "blob": "b00e44924357512c799f7bda802da2914452a8f1"
+          },
+          {
+            "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-xinchao-14-27-neighborhood-crosswalk/fetch-inputs.sh",
+            "blob": "f44e132b702ffa4cc4f6916cb99117ae3a639fb0"
+          },
+          {
+            "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-xinchao-14-27-neighborhood-crosswalk/metrics.json",
+            "blob": "40062eddb1f84866268ffa12f8b58378b0638acb"
+          },
+          {
+            "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-xinchao-14-27-neighborhood-crosswalk/reference-inputs.tsv",
+            "blob": "9bf117835f2d5e088ee3ecdc937824a1af95b2c4"
+          },
+          {
+            "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-xinchao-14-27-neighborhood-crosswalk/verify.py",
+            "blob": "0134144bfb87cdf6984f8b9ec8d0df8315947b93"
+          }
+        ],
+        "historicReport": "reports/research-handoffs/20261219-848-852-xinchao-neighborhood-acceptance.json",
+        "priorPublication": 1092,
+        "alreadyPublished": 14,
+        "missingBefore": 0,
+        "inProposed": 14
+      },
+      {
+        "number": 852,
+        "head": "ab3fb672e1dabafab67d927f6657249b0c2f8d3e",
+        "archived": [
+          {
+            "path": "reports/research-handoffs/2026-kaohsiung-zuoying-xinchao-1-13-pingshan-neighborhood-crosswalk.md",
+            "blob": "52fc6047b99a001a8c7aff1f35d8a92f0390f2ac"
+          },
+          {
+            "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-xinchao-1-13-pingshan-neighborhood-crosswalk/crosswalk.json",
+            "blob": "26f9cec4851b6217ed3b3973085bb11f288af5d6"
+          },
+          {
+            "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-xinchao-1-13-pingshan-neighborhood-crosswalk/fetch-inputs.sh",
+            "blob": "8db5c13c916790b1f65e364f95abdedc26b0132f"
+          },
+          {
+            "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-xinchao-1-13-pingshan-neighborhood-crosswalk/metrics.json",
+            "blob": "8ba02170cf672d8d03eda5a64ecf3e4511e816bc"
+          },
+          {
+            "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-xinchao-1-13-pingshan-neighborhood-crosswalk/reference-inputs.tsv",
+            "blob": "b4203f0acbebf48fcea177d90fd8f74fd95ca3cb"
+          },
+          {
+            "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-xinchao-1-13-pingshan-neighborhood-crosswalk/transcribed-headings.json",
+            "blob": "355f2a4e8e50205c5ffa14d847a84d19d90fa5c3"
+          },
+          {
+            "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-xinchao-1-13-pingshan-neighborhood-crosswalk/verify.py",
+            "blob": "3c2ec502423ca508e6e2aec56a4e538024a30cea"
+          }
+        ],
+        "historicReport": "reports/research-handoffs/20261219-848-852-xinchao-neighborhood-acceptance.json",
+        "priorPublication": 1092,
+        "alreadyPublished": 14,
+        "missingBefore": 3,
+        "inProposed": 17,
+        "condition": "Pingshan's three rows must be formally deployed and independently verified online before scoped closure."
+      }
+    ],
+    "residuals": [
+      "No exact historical geometry, legal precinct assignment, or vote allocation claims.",
+      "#889 broader unrelated scope remains open."
+    ]
+  }
+}
