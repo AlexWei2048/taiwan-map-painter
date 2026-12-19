@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "followup_to_pull_request": 99,
+  "checked_against_main": "f0dd7ff7dbb77ef2ee3ff509370852c8b528c211",
+  "previous_research_head": "1c37040c2fce769a94c5762bd944cf12fb26f96c",
+  "election_date": "1991-12-21",
+  "office": "national-assembly",
+  "county": "新竹市",
+  "task_ids": {
+    "candidate_results": "fd01285c781a63f1c07d9ad3",
+    "turnout": "a498eb7bd81311db8a3d8bb0",
+    "town_returns": "9c43e022004b6ad99dc6bd03"
+  },
+  "source": {
+    "url": "https://tcmb.culture.tw/zh-tw/detail?id=167263&indexCode=Culture_Object",
+    "title": "續修新竹市志中冊，卷四選舉志，國民大會代表選舉",
+    "tier": "official_local_gazetteer_transcription_of_contemporaneous_election_records_not_the_original_returns",
+    "scans": [
+      {
+        "printed_page": 843,
+        "url": "https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/2d506fec-9942-4244-808f-2713099e8788/24992215-26df-448d-b610-298c4ba70458.jpg",
+        "sha256": "1a4b44c53ba261280e66b3646cf01421994cb2f6ffb4ff28a73cf5d200b17380",
+        "locator": "表4-3、4-4；選務實錄第290頁"
+      },
+      {
+        "printed_page": 844,
+        "url": "https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/42ca0da2-ac37-498f-be4a-91bbae2133dd/37e069fe-3247-4748-bc6d-3cd8abe31e7c.jpg",
+        "sha256": "12144969de75ba4ef2b2b4239f9aaf5ad2bd23c55dcdb2324d9fce96c223e452",
+        "locator": "區別敘述"
+      },
+      {
+        "printed_page": 845,
+        "url": "https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/3987de01-9222-4d80-98e5-589eed1f2f8c/adf56d38-13b0-4be8-9369-c6c36b6d4a76.jpg",
+        "sha256": "594f19e1c6cd1fa65e870ce236307e3274c7caf279b0f9fdd5c6a60853dcc4e5",
+        "locator": "表4-5、4-6；後表引選務實錄第292頁"
+      }
+    ]
+  },
+  "disposition": "仅补此前PR未转录的第844页正文异文及裁定；不重复入库东区、两类少数民族、1996选举或市级总计。",
+  "candidate_corrections": [
+    {
+      "town": "北區",
+      "candidate_number": 1,
+      "candidate_name": "郭方修",
+      "p845_table": 6835,
+      "p844_prose": 6839
+    },
+    {
+      "town": "香山區",
+      "candidate_number": 1,
+      "candidate_name": "郭方修",
+      "p845_table": 3265,
+      "p844_prose": 3269
+    }
+  ],
+  "newly_reconciled_regional_rows": [
+    {
+      "town": "北區",
+      "printed_votes_by_number": [
+        6835,
+        4031,
+        16328,
+        14035,
+        6999,
+        1336
+      ],
+      "proposed_votes_by_number": [
+        6839,
+        4031,
+        16328,
+        14035,
+        6999,
+        1336
+      ],
+      "registered_voters": 76477,
+      "ballots_cast": 50487,
+      "valid_votes_as_printed": 49568,
+      "valid_votes_supported_for_import": 49568,
+      "invalid_votes": 919,
+      "turnout_printed_percent": 66.02,
+      "valid_votes_arithmetic_only": null
+    },
+    {
+      "town": "香山區",
+      "printed_votes_by_number": [
+        3265,
+        1525,
+        6844,
+        2730,
+        5792,
+        474
+      ],
+      "proposed_votes_by_number": [
+        3269,
+        1525,
+        6844,
+        2730,
+        5792,
+        474
+      ],
+      "registered_voters": 31281,
+      "ballots_cast": 21037,
+      "valid_votes_as_printed": 20643,
+      "valid_votes_supported_for_import": null,
+      "invalid_votes": 403,
+      "turnout_printed_percent": 67.25,
+      "valid_votes_arithmetic_only": 20634
+    }
+  ],
+  "city_candidate_control": [
+    16233,
+    18395,
+    40309,
+    36275,
+    20138,
+    4143
+  ],
+  "prior_east_district_control": [
+    6125,
+    12839,
+    17137,
+    19510,
+    7347,
+    2333
+  ],
+  "comparison": [
+    "匯總六名候選人各區票與市志表4-3及現有二手市級整數逐項相符。",
+    "香山有效票20,634僅是候選票合計和實投減無效雙重算術結果，表4-5明印20,643；不以推算值覆蓋正式原印。",
+    "北區候選票合計49,568與原印一致；香山區五名候選人兩頁印值相同，郭方修3,269以正文兼合市級全數及票數關係，擬收錄六筆候選票並保留香山有效票欄未裁定。",
+    "市志正文與表格同一出版物，不稱兩個獨立來源；保留原始實錄待核。"
+  ]
+}
