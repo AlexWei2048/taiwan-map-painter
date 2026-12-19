@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "main": "7fe44eee2aae236d5f41f56e6ebb4d9f054dfadd",
+  "asset": "assets/historical-by-election-returns/2023-taipei-d3-village-tabulation.json",
+  "taskId": "village:by:legislative:2023-01-08:台北市:3",
+  "researchHead": "fddee6d444c1add79beaf273820bffd693db03d1",
+  "source": {
+    "url": "https://web.cec.gov.tw/api/file/18f5a2a2-8cda-4785-8606-699b4f9bf117.pdf",
+    "pinnedResearchSha256": "e468f7f015d4d1f9d0e96d163683709df4d6b91ad62a59c170e3e931527b8686",
+    "document": "表8",
+    "researchPR": 335,
+    "researchHead": "fddee6d444c1add79beaf273820bffd693db03d1"
+  },
+  "replay": "Independent binary download; observed SHA-256 matched the pinned primary PDF. Poppler pdftotext replay checked all 62 rows and 434 selected cells against the release asset, exact match.",
+  "scope": {
+    "rows": 62,
+    "candidateVoteValues": 186,
+    "fourStatisticsValues": 248,
+    "stationRosterNotVoteTable": 233,
+    "townRollups": 2,
+    "contestRollup": 1
+  },
+  "limits": [
+    "No public issued-not-cast fields, no legal village-code assignment, no geometry, no extrapolated stations.",
+    "Kaohsiung 2011 scope is a different case; leave the one-vote disagreement unresolved."
+  ],
+  "closureApproved": false,
+  "priorCandidate": "44091ba5257e15f2163f634d3151dc5432a49033",
+  "observedSha256": "e468f7f015d4d1f9d0e96d163683709df4d6b91ad62a59c170e3e931527b8686",
+  "verification": {
+    "binaryPages": 3,
+    "exactRows": 62,
+    "exactValues": 434,
+    "focusedTests": {
+      "pass": 2,
+      "fail": 0
+    },
+    "formalDistrictAndConstituencyRollup": true
+  },
+  "candidateStatus": "ready download only; not deployed"
+}
