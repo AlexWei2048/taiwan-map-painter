@@ -1,0 +1,229 @@
+{
+  "ballot": "regional",
+  "baseline": "595d304863c979d0d446ab2e885d4c3e0b757838",
+  "cities": {
+    "63000": {
+      "controls": {
+        "path": "63000-station-controls.csv.gz",
+        "rows": 1790,
+        "sha256": "7f1db72bb6e81029a33103f1e23e1fdca65b2903e3f419a8684f89e45b22cab3"
+      },
+      "officialArchivedHtmlStations": 158,
+      "originalWorkbook": {
+        "member": "全國投開票所一覽表/計票/63000臺北市/縣表3-1-63000(臺北市)-115年臺北市縣市長選舉候選人在各投開票所得票數一覽表.xls",
+        "sha256": "9e0d92e2b049d592ca8c2b5e44e2f3a9a904507ecaae3c3f8f07fb925141d1c7",
+        "sheet": "臺北市"
+      },
+      "researchPackages": [
+        {
+          "controls": "taipei-station-controls.csv.gz",
+          "controlsSha256": "bc3b7e163cfaea6c35d0dd530ada9edcf62f411eb9f042e39ab0130a4fe5efb2",
+          "pr": 814,
+          "stations": 1632,
+          "votes": "taipei-candidate-votes.csv.gz",
+          "votesSha256": "9558deea1fa98ffd1fa7946779093468325eb40ec1921822fbe2895676105e73"
+        }
+      ],
+      "stations": 1790,
+      "townsReconciled": 12,
+      "villageBaselineSha256": "b2a43ea0535078a65fad40b6097c8e3c0d481e22f3c5714e46e9d6c5e8f73a72",
+      "villagesReconciled": 456,
+      "votes": {
+        "path": "63000-candidate.csv.gz",
+        "rows": 10740,
+        "sha256": "c4f47e45975a0c328920e117c44aa190726aa16b6414d2279e2d3c75f45c6038"
+      }
+    },
+    "64000": {
+      "controls": {
+        "path": "64000-station-controls.csv.gz",
+        "rows": 2089,
+        "sha256": "8cf68c00ce0c41b8e04f3294252cbcc5adfcad3d1fea474dfd312f3505119d4f"
+      },
+      "officialArchivedHtmlStations": 0,
+      "originalWorkbook": {
+        "member": "全國投開票所一覽表/計票/64000高雄市/縣表3-1-64000(高雄市)-115年高雄市縣市長選舉候選人在各投開票所得票數一覽表.xls",
+        "sha256": "71a9dda6dfbb2df64728ae2f61faa9c460240d34e1fdbcca377eb5e7307f2bc7",
+        "sheet": "高雄市"
+      },
+      "researchPackages": [
+        {
+          "controls": "seven-district-station-controls.csv.gz",
+          "controlsSha256": "63bbd40260588c68826e7fd427c2654d444a14e4d7feca2da7b81646577aae18",
+          "pr": 816,
+          "stations": 682,
+          "votes": "seven-district-candidate-votes.csv.gz",
+          "votesSha256": "12e18768309f0d63b16f15e7215d42ac33e3288f16f6e30d59f016f32f58aee6"
+        },
+        {
+          "controls": "64000-station-controls.csv.gz",
+          "controlsSha256": "774c57d1beee9855cf30cc94abdef02617f8f3acbd94512d3c7eea003cb367b8",
+          "pr": 817,
+          "stations": 1407,
+          "votes": "64000-candidate-votes.csv.gz",
+          "votesSha256": "baed6ab658c1703179c5dc4f6c25aaacad70486d3a38a6b294ff21a3e73d0e5d"
+        }
+      ],
+      "stations": 2089,
+      "townsReconciled": 38,
+      "villageBaselineSha256": "cfc4149d0691c56ec32b25c9ac1972bce319202981b3236471d4eeab40410721",
+      "villagesReconciled": 893,
+      "votes": {
+        "path": "64000-candidate.csv.gz",
+        "rows": 10445,
+        "sha256": "053549b122189bed2d89e2f5ae90c9a503479a70637a9fc518341bf0e7227cac"
+      }
+    },
+    "66000": {
+      "controls": {
+        "path": "66000-station-controls.csv.gz",
+        "rows": 1980,
+        "sha256": "102446121d411f6055937478f209655f6f755a28f6953747928006ff9aedff22"
+      },
+      "officialArchivedHtmlStations": 0,
+      "originalWorkbook": {
+        "member": "全國投開票所一覽表/計票/66000臺中市/縣表3-1-66000(臺中市)-115年臺中市縣市長選舉候選人在各投開票所得票數一覽表.xls",
+        "sha256": "da5b1626dfa608d2ed46d38d5cfd13daf538cc3b1783e0246c70cd047997c7fc",
+        "sheet": "臺中市"
+      },
+      "researchPackages": [
+        {
+          "controls": "66000-station-controls.csv.gz",
+          "controlsSha256": "102446121d411f6055937478f209655f6f755a28f6953747928006ff9aedff22",
+          "pr": 817,
+          "stations": 1980,
+          "votes": "66000-candidate-votes.csv.gz",
+          "votesSha256": "c9ca5ac50e41013ae9d74d51fab3d619b2a06246ea81ac8907c4d492169aab6a"
+        }
+      ],
+      "stations": 1980,
+      "townsReconciled": 29,
+      "villageBaselineSha256": "1978dacdb58fa71f2daa6f88b29e11746dbce3436877e2f7f65bf452aeaec802",
+      "villagesReconciled": 625,
+      "votes": {
+        "path": "66000-candidate.csv.gz",
+        "rows": 5940,
+        "sha256": "9b10b10d7ccb035f3131b497892a89a634fadcf623e46f78d7e7c894811da218"
+      }
+    },
+    "67000": {
+      "controls": {
+        "path": "67000-station-controls.csv.gz",
+        "rows": 1563,
+        "sha256": "945bb26477b7b24bcb7552cf5cd654b77b43b8ef9d8303f73facbb45fb756c8a"
+      },
+      "officialArchivedHtmlStations": 0,
+      "originalWorkbook": {
+        "member": "全國投開票所一覽表/計票/67000臺南市/縣表3-1-67000(臺南市)-115年臺南市縣市長選舉候選人在各投開票所得票數一覽表.xls",
+        "sha256": "c7d96766e8d0f749e206d05dde4a51e04767eaa1e7c85065fc4d25366802be76",
+        "sheet": "臺南市"
+      },
+      "researchPackages": [
+        {
+          "controls": "67000-station-controls.csv.gz",
+          "controlsSha256": "945bb26477b7b24bcb7552cf5cd654b77b43b8ef9d8303f73facbb45fb756c8a",
+          "pr": 817,
+          "stations": 1563,
+          "votes": "67000-candidate-votes.csv.gz",
+          "votesSha256": "85b3744b5d9c3212e685e8f91e23737833f1071356a2b30a9da7683db7aa5ee9"
+        }
+      ],
+      "stations": 1563,
+      "townsReconciled": 37,
+      "villageBaselineSha256": "109e459ab04215ff1a795f52fa90bcd07fa91594d9428d5768bde472007ebb9c",
+      "villagesReconciled": 650,
+      "votes": {
+        "path": "67000-candidate.csv.gz",
+        "rows": 6252,
+        "sha256": "c1071f96ab9f8f79f034c679500cd113c68c360963b284478d5be2dec6f50717"
+      }
+    },
+    "68000": {
+      "controls": {
+        "path": "68000-station-controls.csv.gz",
+        "rows": 1479,
+        "sha256": "3db9586228de4d4d223e91bad82833e82aa0b149a22905ab99f0d489e68d92bd"
+      },
+      "officialArchivedHtmlStations": 0,
+      "originalWorkbook": {
+        "member": "全國投開票所一覽表/計票/68000桃園市/縣表3-1-68000(桃園市)-115年桃園市縣市長選舉候選人在各投開票所得票數一覽表.xls",
+        "sha256": "f3a06344226c6b43eb98c8e7a6d7b3ee8abe10f0f3eb40f2629073533aef0363",
+        "sheet": "桃園市"
+      },
+      "researchPackages": [
+        {
+          "controls": "taoyuan-station-controls.csv.gz",
+          "controlsSha256": "b90c967d018771352c7ef54b24dc60cb132b0c4783b1a8426fb40f51600d6350",
+          "pr": 815,
+          "stations": 1479,
+          "votes": "taoyuan-candidate-votes.csv.gz",
+          "votesSha256": "6d8b3b28321d1b0eaadfc410609bf8db9572289d28b541e28fdb88121283e2e4"
+        }
+      ],
+      "stations": 1479,
+      "townsReconciled": 13,
+      "villageBaselineSha256": "22441b201bea31dcbc8ffb787c54ad6f8150457337580aeee45598f5229529e6",
+      "villagesReconciled": 529,
+      "votes": {
+        "path": "68000-candidate.csv.gz",
+        "rows": 2958,
+        "sha256": "cef920f2617f1e790b9ed7ed3aac2ce031a00ab4ba86140bd6c936dd33a51e58"
+      }
+    }
+  },
+  "electionDate": "2026-11-28",
+  "exception": {
+    "adjudicatedVotes": {
+      "1": 1,
+      "2": 0,
+      "3": 325,
+      "4": 0,
+      "5": 353,
+      "6": 0
+    },
+    "officialPage": {
+      "archive": "bundle-01.tar.gz",
+      "member": "raw/TC_63000000400000929.html",
+      "sha256": "ed79d6097f93a72e6a41160a0e66a8769b3fcc560a6b457b69efec848f8f59ee",
+      "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/63000000400000929.html"
+    },
+    "originalRow": 941,
+    "originalVotes": {
+      "1": 1,
+      "2": 0,
+      "3": 325,
+      "4": 353,
+      "5": 0,
+      "6": 0
+    },
+    "station": "0929"
+  },
+  "office": "mayor",
+  "officialZip": {
+    "sha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d",
+    "url": "https://vote.cec.gov.tw/home/assets/all.zip"
+  },
+  "priorResearchHeads": {
+    "814": "fcd3fc796f68d2488b2242ca25a8dddad26a0750",
+    "815": "0dca3ae49e05860f2f36a09c82200b0387932592",
+    "816": "cc13ec82e02e1991545fad6c49ad6484501c48c7",
+    "817": "6ffda6fc44ad721522a0dcec6bbd4dbdbedfd082"
+  },
+  "remaining": [
+    "主 Chat 独立验收和正式逐所导入",
+    "不更新村里或上级正式数据",
+    "不认定准确历史边界、独立三源或任务结案"
+  ],
+  "status": "candidate_only",
+  "taipeiSupplemental": {
+    "path": "taipei-zhongshan-canonical.csv.gz",
+    "rows": 948,
+    "sha256": "b4bddc2eb0ccddfdd31615c77d14852fee648b6a70374ab7b8c95021b12301af"
+  },
+  "totals": {
+    "candidateCells": 36335,
+    "stations": 8901,
+    "townsReconciled": 129,
+    "villagesReconciled": 3153
+  }
+}

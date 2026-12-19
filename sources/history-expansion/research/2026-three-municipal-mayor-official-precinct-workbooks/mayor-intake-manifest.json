@@ -1,0 +1,277 @@
+{
+  "archive": {
+    "sha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d",
+    "url": "https://vote.cec.gov.tw/home/assets/all.zip"
+  },
+  "baselineHashes": {
+    "current-history.json": "22122c3afa097293f7f1a5801449cdd00035d627d48695d1b0183f7d1063e7db",
+    "queue.json": "10feaf7a39b60f2fe771389bbb63efad06b5827cb423c7a66c2ac537340a7cf4",
+    "village-2026-precincts.json": "3ed9d6c052aed4faf735abdfbe159443994fb6eeb5a23ba89b1f1b57cb98099e",
+    "village-precinct-intake.json": "8ddc708d6e4e0bd253b31ccea6cd68753c6fff091cc5f65840ead7338d087d4d"
+  },
+  "cities": {
+    "64000": {
+      "baselineVillagePath": "assets/village-elections/2026-mayor-regional/64000.json",
+      "baselineVillageSha256": "cfc4149d0691c56ec32b25c9ac1972bce319202981b3236471d4eeab40410721",
+      "member": "全國投開票所一覽表/計票/64000高雄市/縣表3-1-64000(高雄市)-115年高雄市縣市長選舉候選人在各投開票所得票數一覽表.xls",
+      "memberSha256": "71a9dda6dfbb2df64728ae2f61faa9c460240d34e1fdbcca377eb5e7307f2bc7",
+      "originalCandidateColumns": {
+        "1": {
+          "ballotNumber": "1",
+          "candidateId": "mayor:64000:003",
+          "nameOriginal": "張靜",
+          "partyOriginal": "司法改革黨"
+        },
+        "2": {
+          "ballotNumber": "2",
+          "candidateId": "mayor:64000:004",
+          "nameOriginal": "王肇民",
+          "partyOriginal": "無"
+        },
+        "3": {
+          "ballotNumber": "3",
+          "candidateId": "mayor:64000:001",
+          "nameOriginal": "柯志恩",
+          "partyOriginal": "中國國民黨"
+        },
+        "4": {
+          "ballotNumber": "4",
+          "candidateId": "mayor:64000:005",
+          "nameOriginal": "洪方隆",
+          "partyOriginal": "無"
+        },
+        "5": {
+          "ballotNumber": "5",
+          "candidateId": "mayor:64000:002",
+          "nameOriginal": "賴瑞隆",
+          "partyOriginal": "民主進步黨"
+        }
+      },
+      "priorStationsExcluded": 682,
+      "relatedVillageTasksNoClosure": [
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:三民區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:仁武區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:內門區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:六龜區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:前金區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:前鎮區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:大寮區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:大樹區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:大社區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:小港區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:岡山區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:左營區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:彌陀區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:新興區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:旗山區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:旗津區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:杉林區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:林園區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:桃源區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:梓官區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:楠梓區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:橋頭區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:永安區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:湖內區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:燕巢區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:田寮區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:甲仙區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:美濃區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:苓雅區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:茂林區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:茄萣區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:路竹區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:那瑪夏區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:阿蓮區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:鳥松區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:鳳山區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:鹽埕區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:鼓山區"
+      ],
+      "sheet": "高雄市",
+      "stationTotalsReconciled": 2089,
+      "supportOnly": {
+        "path": "64000-station-controls.csv.gz",
+        "rows": 1407,
+        "sha256": "774c57d1beee9855cf30cc94abdef02617f8f3acbd94512d3c7eea003cb367b8"
+      },
+      "townsReconciled": 38,
+      "villageTotalsReconciled": 893,
+      "votes": {
+        "path": "64000-candidate-votes.csv.gz",
+        "rows": 7035,
+        "sha256": "baed6ab658c1703179c5dc4f6c25aaacad70486d3a38a6b294ff21a3e73d0e5d"
+      }
+    },
+    "66000": {
+      "baselineVillagePath": "assets/village-elections/2026-mayor-regional/66000.json",
+      "baselineVillageSha256": "1978dacdb58fa71f2daa6f88b29e11746dbce3436877e2f7f65bf452aeaec802",
+      "member": "全國投開票所一覽表/計票/66000臺中市/縣表3-1-66000(臺中市)-115年臺中市縣市長選舉候選人在各投開票所得票數一覽表.xls",
+      "memberSha256": "da5b1626dfa608d2ed46d38d5cfd13daf538cc3b1783e0246c70cd047997c7fc",
+      "originalCandidateColumns": {
+        "1": {
+          "ballotNumber": "1",
+          "candidateId": "mayor:66000:002",
+          "nameOriginal": "何欣純",
+          "partyOriginal": "民主進步黨"
+        },
+        "2": {
+          "ballotNumber": "2",
+          "candidateId": "mayor:66000:003",
+          "nameOriginal": "洪麗華",
+          "partyOriginal": "司法正義黨"
+        },
+        "3": {
+          "ballotNumber": "3",
+          "candidateId": "mayor:66000:001",
+          "nameOriginal": "江啟臣",
+          "partyOriginal": "中國國民黨"
+        }
+      },
+      "priorStationsExcluded": 0,
+      "relatedVillageTasksNoClosure": [
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:中區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:北區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:北屯區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:南區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:南屯區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:后里區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:和平區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:外埔區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:大安區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:大甲區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:大肚區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:大里區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:大雅區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:太平區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:新社區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:東勢區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:東區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:梧棲區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:沙鹿區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:清水區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:潭子區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:烏日區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:石岡區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:神岡區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:西區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:西屯區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:豐原區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:霧峰區",
+        "village:2026-mayor-regional:66000:source:2026-mayor:66000:龍井區"
+      ],
+      "sheet": "臺中市",
+      "stationTotalsReconciled": 1980,
+      "supportOnly": {
+        "path": "66000-station-controls.csv.gz",
+        "rows": 1980,
+        "sha256": "102446121d411f6055937478f209655f6f755a28f6953747928006ff9aedff22"
+      },
+      "townsReconciled": 29,
+      "villageTotalsReconciled": 625,
+      "votes": {
+        "path": "66000-candidate-votes.csv.gz",
+        "rows": 5940,
+        "sha256": "c9ca5ac50e41013ae9d74d51fab3d619b2a06246ea81ac8907c4d492169aab6a"
+      }
+    },
+    "67000": {
+      "baselineVillagePath": "assets/village-elections/2026-mayor-regional/67000.json",
+      "baselineVillageSha256": "109e459ab04215ff1a795f52fa90bcd07fa91594d9428d5768bde472007ebb9c",
+      "member": "全國投開票所一覽表/計票/67000臺南市/縣表3-1-67000(臺南市)-115年臺南市縣市長選舉候選人在各投開票所得票數一覽表.xls",
+      "memberSha256": "c7d96766e8d0f749e206d05dde4a51e04767eaa1e7c85065fc4d25366802be76",
+      "originalCandidateColumns": {
+        "1": {
+          "ballotNumber": "1",
+          "candidateId": "mayor:67000:003",
+          "nameOriginal": "蕭燐洪",
+          "partyOriginal": "臺灣SoR無法黨"
+        },
+        "2": {
+          "ballotNumber": "2",
+          "candidateId": "mayor:67000:001",
+          "nameOriginal": "謝龍介",
+          "partyOriginal": "中國國民黨"
+        },
+        "3": {
+          "ballotNumber": "3",
+          "candidateId": "mayor:67000:002",
+          "nameOriginal": "陳亭妃",
+          "partyOriginal": "民主進步黨"
+        },
+        "4": {
+          "ballotNumber": "4",
+          "candidateId": "mayor:67000:004",
+          "nameOriginal": "葉人文",
+          "partyOriginal": "無"
+        }
+      },
+      "priorStationsExcluded": 0,
+      "relatedVillageTasksNoClosure": [
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:七股區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:下營區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:中西區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:仁德區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:佳里區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:六甲區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:北區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:北門區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:南化區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:南區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:善化區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:大內區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:學甲區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:安南區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:安定區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:安平區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:官田區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:將軍區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:山上區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:左鎮區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:後壁區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:新化區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:新市區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:新營區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:東區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:東山區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:柳營區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:楠西區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:歸仁區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:永康區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:玉井區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:白河區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:西港區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:關廟區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:鹽水區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:麻豆區",
+        "village:2026-mayor-regional:67000:source:2026-mayor:67000:龍崎區"
+      ],
+      "sheet": "臺南市",
+      "stationTotalsReconciled": 1563,
+      "supportOnly": {
+        "path": "67000-station-controls.csv.gz",
+        "rows": 1563,
+        "sha256": "945bb26477b7b24bcb7552cf5cd654b77b43b8ef9d8303f73facbb45fb756c8a"
+      },
+      "townsReconciled": 37,
+      "villageTotalsReconciled": 650,
+      "votes": {
+        "path": "67000-candidate-votes.csv.gz",
+        "rows": 6252,
+        "sha256": "85b3744b5d9c3212e685e8f91e23737833f1071356a2b30a9da7683db7aa5ee9"
+      }
+    }
+  },
+  "electionDate": "2026-11-28",
+  "nature": "regular",
+  "parentResearchPR": 817,
+  "priorResearchPR": 816,
+  "remaining": [
+    "主 Chat 独立复验、正式逐所接入及统一发布。",
+    "无当届精确村里边界声明；只用生产既有村里所号成员关系。",
+    "682所既有 #816 范围参加对账但不重复输出。",
+    "CEC原件重放与上级同源对账不等于三源独立验证。"
+  ],
+  "status": "candidate_only",
+  "verifiedMain": "85cd1448b198c6e72cd2ccea4ca6fb607c28b547"
+}
