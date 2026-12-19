@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "baseline": "b7e0be3afbff75d1de4978380f3077dfa78ede0b",
+  "researchPR": 817,
+  "researchHead": "6fc005663915447cf2fb42a8bf4a3e9e56ba2881",
+  "verifiedFormalRelease": {
+    "pr": 907,
+    "merge": "43d2de0f4c3e6714f76fb08f20e9268967f8c26d",
+    "liveVerifyRun": 49208949290
+  },
+  "fixedOfficialZipReplay": {
+    "summary": {
+      "63000": {
+        "stations": 1790,
+        "candidateCells": 10740,
+        "statisticsFields": 7160,
+        "sourceWorkbookSha256": "9e0d92e2b049d592ca8c2b5e44e2f3a9a904507ecaae3c3f8f07fb925141d1c7"
+      },
+      "64000": {
+        "stations": 2089,
+        "candidateCells": 10445,
+        "statisticsFields": 8356,
+        "sourceWorkbookSha256": "71a9dda6dfbb2df64728ae2f61faa9c460240d34e1fdbcca377eb5e7307f2bc7"
+      },
+      "66000": {
+        "stations": 1980,
+        "candidateCells": 5940,
+        "statisticsFields": 7920,
+        "sourceWorkbookSha256": "da5b1626dfa608d2ed46d38d5cfd13daf538cc3b1783e0246c70cd047997c7fc"
+      },
+      "67000": {
+        "stations": 1563,
+        "candidateCells": 6252,
+        "statisticsFields": 6252,
+        "sourceWorkbookSha256": "c7d96766e8d0f749e206d05dde4a51e04767eaa1e7c85065fc4d25366802be76"
+      },
+      "68000": {
+        "stations": 1479,
+        "candidateCells": 2958,
+        "statisticsFields": 5916,
+        "sourceWorkbookSha256": "f3a06344226c6b43eb98c8e7a6d7b3ee8abe10f0f3eb40f2629073533aef0363"
+      }
+    },
+    "legacy817": {
+      "64000": {
+        "candidateCells": 7035,
+        "stations": 1407,
+        "statisticsFields": 5628
+      },
+      "66000": {
+        "candidateCells": 5940,
+        "stations": 1980,
+        "statisticsFields": 7920
+      },
+      "67000": {
+        "candidateCells": 6252,
+        "stations": 1563,
+        "statisticsFields": 6252
+      }
+    },
+    "stationAssetSha256": "d93f29ff69f828bc57cce60a6acdebfee278345ac2ea8de922b360052649e263",
+    "candidateControlsSha256": "381e03053a9619d17c0fdfce134642dea906b1673228374bd3c2547144cc645c",
+    "officialArchiveSha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d",
+    "exceptionPageSha256": "ed79d6097f93a72e6a41160a0e66a8769b3fcc560a6b457b69efec848f8f59ee"
+  },
+  "scope": "Already published; no reimport. Three-city legacy and five-city comparison verified. ZIP and official station webpage are two CEC distribution channels, not two independent ballot sources.",
+  "archiveFiles": [
+    {
+      "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/64000-candidate-votes.csv.gz",
+      "blob": "c7965772d22fb31a501a7e6040472ed3c1cde20c"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/64000-station-controls.csv.gz",
+      "blob": "2c5c76740506bc8578ace07a0d47590e9e80772a"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/66000-candidate-votes.csv.gz",
+      "blob": "5e682f053bbbaa9738cabbc6f33585672352facd"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/66000-station-controls.csv.gz",
+      "blob": "beb2ac478b9750bee5036648b61cd799bad6603b"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/67000-candidate-votes.csv.gz",
+      "blob": "7d414423ea66b376d6736cd38066bcb930e368fa"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/67000-station-controls.csv.gz",
+      "blob": "33899bbf9a7a76924fda5943bbd5b88dd36fd925"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/PUBLISHED-SCOPE.md",
+      "blob": "055bc66783f27953757f0b3bb66ad23ec0be7604"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/current-uptake.json",
+      "blob": "706ace2e9786eb645aec230293b51ad2d48949c9"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/five-mayor-replay.json",
+      "blob": "975e61268f99f307a5c174c38bc0c0d3cc7afa83"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/sources.json",
+      "blob": "9fcad7eecbd04c70f8c8f37fd384c0e8dcae2429"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/taipei-zhongshan-canonical.csv.gz",
+      "blob": "d64659f02af6789190b43d4bd3c9087dad6c24ca"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/verify-published.py",
+      "blob": "9eb7607f2918bd46aea1bbf9b2b0e19caabbea92"
+    }
+  ],
+  "currentPublishedFilesByteMatches": 2,
+  "relatedException": "Taipei Zhongshan 0929 original discrepancy retained; existing web adjudication (ballot 4=0, ballot 5=353) verified by official page and kept.",
+  "manifestChange": "Shared history digest and Datong court recount revalidation only; mayor dataset file and row-level published results unchanged.",
+  "newVoteCells": 0,
+  "newStatisticsCells": 0,
+  "closureApproved": false
+}

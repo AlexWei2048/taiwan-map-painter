@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "baseMain": "d273d1b9c3e2fbe203d3f3acc6a895c9e175c0c2",
+  "formalFile": "assets/village-precincts/2026-mayor-five-city-regional.json",
+  "formalBlob": "d3cd8c218c59c5591b47b00cef4e4ede6fa86f73",
+  "fixedHead": [
+    [
+      816,
+      "cc13ec82e02e1991545fad6c49ad6484501c48c7"
+    ],
+    [
+      815,
+      "0dca3ae49e05860f2f36a09c82200b0387932592"
+    ],
+    [
+      814,
+      "fcd3fc796f68d2488b2242ca25a8dddad26a0750"
+    ]
+  ],
+  "results": [
+    {
+      "pr": 814,
+      "candidates": 9792,
+      "stations": 1632,
+      "statistics": 6528,
+      "differenceCount": 0,
+      "differences": [],
+      "outOfScopeTaipei0929": true
+    },
+    {
+      "pr": 815,
+      "candidates": 2958,
+      "stations": 1479,
+      "statistics": 5916,
+      "differenceCount": 0,
+      "differences": [],
+      "outOfScopeTaipei0929": null
+    },
+    {
+      "pr": 816,
+      "candidates": 3410,
+      "stations": 682,
+      "statistics": 2728,
+      "differenceCount": 0,
+      "differences": [],
+      "outOfScopeTaipei0929": null
+    }
+  ],
+  "controls": [
+    "Each of six gzip CSVs validated against its fixed Git blob.",
+    "Each row's candidate ID, number, votes, Excel source row, four statistics and published village reporting key matched the formal five-city precinct asset.",
+    "Taipei 0929 is outside #814's 11-district scope; no inference on its conflicting XLS value.",
+    "#816's 141 additional stored pages are not among the 682 verified stations."
+  ],
+  "archive": [
+    {
+      "path": "sources/history-expansion/research/2026-kaohsiung-mayor-precinct-candidate-returns-seven-districts/SEVEN-DISTRICT-INTAKE.md",
+      "blob": "8a7e18a6bc3b8e45a62ddca617995dd43e1e2ab0"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-kaohsiung-mayor-precinct-candidate-returns-seven-districts/build-seven-district-intake.py",
+      "blob": "a54fe80130ddbd5072d2f05b53680820bfe64d96"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-kaohsiung-mayor-precinct-candidate-returns-seven-districts/seven-district-candidate-votes.csv.gz",
+      "blob": "c3313170a9f8adb74ac0b2923acba9bd3bef9313"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-kaohsiung-mayor-precinct-candidate-returns-seven-districts/seven-district-intake.json",
+      "blob": "8991e1d601682fa9af92c942707586dc4a997b53"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-kaohsiung-mayor-precinct-candidate-returns-seven-districts/seven-district-station-controls.csv.gz",
+      "blob": "8162f286af702b7ced3d67815633074a85009d9d"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/TAOYUAN-INTAKE.md",
+      "blob": "da5036d080cda8fffd04eb52eda516f253acfeb5"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/build-taoyuan-intake.py",
+      "blob": "7ef29bdbf1a9a794e0d29e98087f2d68c8d815f9"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/taoyuan-candidate-votes.csv.gz",
+      "blob": "2a9598d7f03ed695648da0937766a393ad54a60a"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/taoyuan-intake-manifest.json",
+      "blob": "6fbc72f0b8b829e3135fe57797d9d0f6fcdda818"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/taoyuan-station-controls.csv.gz",
+      "blob": "535a70226100c4d4cfd09f6ac9a5d429292cb5ed"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/TAIPEI-INTAKE.md",
+      "blob": "ff35d6c25fb83550ca91ea3fb36533f430b3bdab"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/build-taipei-intake.py",
+      "blob": "a9b1d49a597137bafbb5ec1ee5d3f8ecd25cd2cc"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/taipei-candidate-votes.csv.gz",
+      "blob": "67ec97ebe31d42f1c5e88da3cb5169891975ee10"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/taipei-intake-manifest.json",
+      "blob": "414cea94151dfdc2f8b27429b1f06921dc839088"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/taipei-station-controls.csv.gz",
+      "blob": "79622e68236a4bff64921eb867c813c37353f3bc"
+    }
+  ],
+  "productionChange": false,
+  "closureApproved": false
+}

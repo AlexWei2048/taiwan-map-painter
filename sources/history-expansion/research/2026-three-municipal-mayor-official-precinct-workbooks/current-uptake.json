@@ -1,0 +1,100 @@
+{
+  "summary": {
+    "63000": {
+      "stations": 1790,
+      "candidateCells": 10740,
+      "statisticsFields": 7160,
+      "sourceWorkbookSha256": "9e0d92e2b049d592ca8c2b5e44e2f3a9a904507ecaae3c3f8f07fb925141d1c7"
+    },
+    "64000": {
+      "stations": 2089,
+      "candidateCells": 10445,
+      "statisticsFields": 8356,
+      "sourceWorkbookSha256": "71a9dda6dfbb2df64728ae2f61faa9c460240d34e1fdbcca377eb5e7307f2bc7"
+    },
+    "66000": {
+      "stations": 1980,
+      "candidateCells": 5940,
+      "statisticsFields": 7920,
+      "sourceWorkbookSha256": "da5b1626dfa608d2ed46d38d5cfd13daf538cc3b1783e0246c70cd047997c7fc"
+    },
+    "67000": {
+      "stations": 1563,
+      "candidateCells": 6252,
+      "statisticsFields": 6252,
+      "sourceWorkbookSha256": "c7d96766e8d0f749e206d05dde4a51e04767eaa1e7c85065fc4d25366802be76"
+    },
+    "68000": {
+      "stations": 1479,
+      "candidateCells": 2958,
+      "statisticsFields": 5916,
+      "sourceWorkbookSha256": "f3a06344226c6b43eb98c8e7a6d7b3ee8abe10f0f3eb40f2629073533aef0363"
+    }
+  },
+  "legacy817": {
+    "64000": {
+      "candidateCells": 7035,
+      "stations": 1407,
+      "statisticsFields": 5628
+    },
+    "66000": {
+      "candidateCells": 5940,
+      "stations": 1980,
+      "statisticsFields": 7920
+    },
+    "67000": {
+      "candidateCells": 6252,
+      "stations": 1563,
+      "statisticsFields": 6252
+    }
+  },
+  "stationAssetSha256": "d93f29ff69f828bc57cce60a6acdebfee278345ac2ea8de922b360052649e263",
+  "candidateControlsSha256": "dc9c7204d40c20a35ddcf4950bbdb43b46baff97106bce26dfebeafbc4861052",
+  "officialArchiveSha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d",
+  "exceptionPageSha256": "ed79d6097f93a72e6a41160a0e66a8769b3fcc560a6b457b69efec848f8f59ee",
+  "status": "published_values_verified_archive_only_candidate",
+  "baseline": "a1045b2e2fdfc67e080d4f26afc8848acc300b04",
+  "originalResearchHead": "6b381dcf1897e5ab4a163411275b1beb94b99140",
+  "releaseVerifyRun": 49208949290,
+  "originalResearchFiles": 33,
+  "exactOriginalBlobsInCurrentMain": 0,
+  "productionWrites": 0,
+  "suggestedArchive": [
+    {
+      "path": "64000-candidate-votes.csv.gz",
+      "sha256": "baed6ab658c1703179c5dc4f6c25aaacad70486d3a38a6b294ff21a3e73d0e5d"
+    },
+    {
+      "path": "64000-station-controls.csv.gz",
+      "sha256": "774c57d1beee9855cf30cc94abdef02617f8f3acbd94512d3c7eea003cb367b8"
+    },
+    {
+      "path": "66000-candidate-votes.csv.gz",
+      "sha256": "c9ca5ac50e41013ae9d74d51fab3d619b2a06246ea81ac8907c4d492169aab6a"
+    },
+    {
+      "path": "66000-station-controls.csv.gz",
+      "sha256": "102446121d411f6055937478f209655f6f755a28f6953747928006ff9aedff22"
+    },
+    {
+      "path": "67000-candidate-votes.csv.gz",
+      "sha256": "85b3744b5d9c3212e685e8f91e23737833f1071356a2b30a9da7683db7aa5ee9"
+    },
+    {
+      "path": "67000-station-controls.csv.gz",
+      "sha256": "945bb26477b7b24bcb7552cf5cd654b77b43b8ef9d8303f73facbb45fb756c8a"
+    },
+    {
+      "path": "five-mayor-replay.json",
+      "sha256": "9ede06521e2b8a3a7e3eb944b2e05df197c6ac39fde8034f373d0e131c6c0d27"
+    },
+    {
+      "path": "sources.json",
+      "sha256": "20efe81b33f3485457b2cbdea034b1eaad2d7a2182bad0c2fb020c3baff791ec"
+    },
+    {
+      "path": "taipei-zhongshan-canonical.csv.gz",
+      "sha256": "b4bddc2eb0ccddfdd31615c77d14852fee648b6a70374ab7b8c95021b12301af"
+    }
+  ]
+}
