@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "kind": "court-county-aggregate-evidence-only",
+  "contestId": "mayor:10015",
+  "pollDate": "2026-11-28",
+  "researchKey": "court-recount:2026-12-14:mayor:10015",
+  "sources": [
+    {
+      "url": "https://www.judicial.gov.tw/tw/dl-280376-468691bb5de447a885ec000a67ac4b61.html",
+      "sha256": "bc9e8902afaa22607045e1c1cccf1b3c82eda7617a94da99cfa63def7f4d6bd5",
+      "locator": "物理第1頁，第1–2段；第2頁僅續載通知"
+    },
+    {
+      "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/10015000000000000.html",
+      "sha256": "7dc4569470439c31c1711835dda47782a7eae138238f6320f79040f0b2dba31d",
+      "locator": "初次開票，縣級投開票概況"
+    }
+  ],
+  "original": {
+    "registered_voters": 264472,
+    "ballots_cast": 169944,
+    "valid_votes": 167302,
+    "invalid_votes": 2642
+  },
+  "candidates": [
+    {
+      "ballotNumber": 1,
+      "candidacyId": "mayor:10015:004",
+      "name": "魏嘉賢",
+      "initialVotes": 41013,
+      "courtVotes": 41006,
+      "delta": -7
+    },
+    {
+      "ballotNumber": 2,
+      "candidacyId": "mayor:10015:003",
+      "name": "張峻",
+      "initialVotes": 62656,
+      "courtVotes": 62548,
+      "delta": -108
+    },
+    {
+      "ballotNumber": 3,
+      "candidacyId": "mayor:10015:001",
+      "name": "游淑貞",
+      "initialVotes": 63013,
+      "courtVotes": 62786,
+      "delta": -227
+    },
+    {
+      "ballotNumber": 4,
+      "candidacyId": "mayor:10015:002",
+      "name": "羅佩秦",
+      "initialVotes": 620,
+      "courtVotes": 621,
+      "delta": 1
+    }
+  ],
+  "courtPublished": {
+    "stationsReviewed": 344,
+    "unclaimedBallots": 94498,
+    "invalidVotes": 2993,
+    "precinctReturns": null,
+    "actualTurnoutField": null,
+    "issuedNotCast": null
+  },
+  "arithmetic": {
+    "courtValidSum": 166961,
+    "courtCountedSum": 169954,
+    "countedDelta": 10,
+    "registeredMinusCountedAndUnclaimed": 20,
+    "initialTopTwoMargin": 357,
+    "courtTopTwoMargin": 238,
+    "priorTownRowsChecked": 52
+  },
+  "reviewedOriginalPrecinctScope": "0001–0344; original jurisdiction references only, not a recount extraction",
+  "status": "no separate election-commission amendment located; no production targets nominated",
+  "remaining": [
+    "No station, village or township recount numbers published in the court release.",
+    "Do not label either arithmetic total or the unclassified 20-ballot residual as a separately reported count.",
+    "Preserve official initial version and original station/village ties until separately adjudicated."
+  ]
+}
