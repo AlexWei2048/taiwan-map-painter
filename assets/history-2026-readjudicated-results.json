@@ -1,0 +1,181 @@
+{
+  "schemaVersion": 1,
+  "electionDate": "2026-11-28",
+  "decisionDate": "2026-12-18",
+  "sourceUrl": "https://web.cec.gov.tw/central/article/66717",
+  "originalSnapshotSha256": "9ac37179a387a52deccdb828dd44c2e3190c48cd731173a5cdbf83c0b844793a",
+  "scopeOrder": [
+    "county",
+    "county",
+    "district"
+  ],
+  "contests": {
+    "mayor:10009": {
+      "granularity": "county",
+      "initialLabel": "初次开票",
+      "recountLabel": "重计后中选会审定",
+      "rows": [
+        {
+          "candidateId": "mayor:10009:003",
+          "name": "吳炳輝",
+          "ballotNumber": 1,
+          "initialVotes": 3103,
+          "readjudicatedVotes": 3110,
+          "elected": false
+        },
+        {
+          "candidateId": "mayor:10009:001",
+          "name": "張嘉郡",
+          "ballotNumber": 2,
+          "initialVotes": 178184,
+          "readjudicatedVotes": 178188,
+          "elected": false
+        },
+        {
+          "candidateId": "mayor:10009:002",
+          "name": "劉建國",
+          "ballotNumber": 3,
+          "initialVotes": 178357,
+          "readjudicatedVotes": 178338,
+          "elected": true
+        },
+        {
+          "candidateId": "mayor:10009:004",
+          "name": "林佳瑜",
+          "ballotNumber": 4,
+          "initialVotes": 2829,
+          "readjudicatedVotes": 2814,
+          "elected": false
+        }
+      ],
+      "jurisdictionTurnout": null,
+      "lowerLevelReturns": null,
+      "label": "云林县县长选举"
+    },
+    "mayor:10015": {
+      "granularity": "county",
+      "initialLabel": "初次开票",
+      "recountLabel": "重计后中选会审定",
+      "rows": [
+        {
+          "candidateId": "mayor:10015:004",
+          "name": "魏嘉賢",
+          "ballotNumber": 1,
+          "initialVotes": 41013,
+          "readjudicatedVotes": 41006,
+          "elected": false
+        },
+        {
+          "candidateId": "mayor:10015:003",
+          "name": "張峻",
+          "ballotNumber": 2,
+          "initialVotes": 62656,
+          "readjudicatedVotes": 62548,
+          "elected": false
+        },
+        {
+          "candidateId": "mayor:10015:001",
+          "name": "游淑貞",
+          "ballotNumber": 3,
+          "initialVotes": 63013,
+          "readjudicatedVotes": 62786,
+          "elected": true
+        },
+        {
+          "candidateId": "mayor:10015:002",
+          "name": "羅佩秦",
+          "ballotNumber": 4,
+          "initialVotes": 620,
+          "readjudicatedVotes": 621,
+          "elected": false
+        }
+      ],
+      "jurisdictionTurnout": null,
+      "lowerLevelReturns": null,
+      "label": "花莲县县长选举"
+    },
+    "council:66000:04": {
+      "granularity": "district",
+      "initialLabel": "初次开票",
+      "recountLabel": "重计后中选会审定",
+      "rows": [
+        {
+          "candidateId": "council:66000:04:007",
+          "name": "黃朝淵",
+          "ballotNumber": 1,
+          "initialVotes": 5144,
+          "readjudicatedVotes": 5139,
+          "elected": false
+        },
+        {
+          "candidateId": "council:66000:04:003",
+          "name": "連佳振",
+          "ballotNumber": 2,
+          "initialVotes": 9789,
+          "readjudicatedVotes": 9791,
+          "elected": false
+        },
+        {
+          "candidateId": "council:66000:04:005",
+          "name": "蔡怡萱",
+          "ballotNumber": 3,
+          "initialVotes": 22826,
+          "readjudicatedVotes": 22816,
+          "elected": true
+        },
+        {
+          "candidateId": "council:66000:04:001",
+          "name": "邱愛珊",
+          "ballotNumber": 4,
+          "initialVotes": 18427,
+          "readjudicatedVotes": 18428,
+          "elected": true
+        },
+        {
+          "candidateId": "council:66000:04:008",
+          "name": "劉和豐",
+          "ballotNumber": 5,
+          "initialVotes": 215,
+          "readjudicatedVotes": 216,
+          "elected": false
+        },
+        {
+          "candidateId": "council:66000:04:006",
+          "name": "連小華",
+          "ballotNumber": 6,
+          "initialVotes": 13352,
+          "readjudicatedVotes": 13348,
+          "elected": true
+        },
+        {
+          "candidateId": "council:66000:04:004",
+          "name": "謝志忠",
+          "ballotNumber": 7,
+          "initialVotes": 24643,
+          "readjudicatedVotes": 24644,
+          "elected": true
+        },
+        {
+          "candidateId": "council:66000:04:009",
+          "name": "王朝坤",
+          "ballotNumber": 8,
+          "initialVotes": 11070,
+          "readjudicatedVotes": 11068,
+          "elected": false
+        },
+        {
+          "candidateId": "council:66000:04:002",
+          "name": "陳本添",
+          "ballotNumber": 9,
+          "initialVotes": 11368,
+          "readjudicatedVotes": 11383,
+          "elected": true
+        }
+      ],
+      "jurisdictionTurnout": null,
+      "lowerLevelReturns": null,
+      "label": "台中市议员第4选区"
+    }
+  },
+  "scopeNote": "只列中选会重行审定的县级或选区级候选人票数。逐所、村里及乡镇保留初次开票版。本资料不提供重计实投或下级分票。"
+}

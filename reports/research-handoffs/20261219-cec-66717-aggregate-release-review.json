@@ -1,0 +1,38 @@
+{
+  "baseline": "ff3e3f72e3498f741b21f8bc86f24aab9ea9351b",
+  "productionSnapshotChanged": false,
+  "previousCandidate": "b65cb9845245d9be8ed00a282decc0f74edb6f36",
+  "source": "https://web.cec.gov.tw/central/article/66717",
+  "courtMatches": {
+    "hualien": 4,
+    "taichung": 9,
+    "yunlin": "CEC publishes court-transmitted result; separate final court totals not found"
+  },
+  "assessment": {
+    "scopes": 3,
+    "candidateRows": 17,
+    "electedUnchanged": 7,
+    "lowerLevelRows": 0,
+    "turnoutFieldsUpdated": 0
+  },
+  "limitations": [
+    "only separate public download files; historical viewer and map runtime stay unchanged",
+    "source is the CEC public re-adjudication text; no independently captured signed winner correction attachment",
+    "no lower-level recount returns, no substitute for official turnout",
+    "not approved for research closure"
+  ],
+  "targetPaths": [
+    "assets/history-2026-readjudicated-results.json",
+    "assets/history-2026-readjudicated-results.csv",
+    "tests/history-2026-readjudicated-results.test.cjs"
+  ],
+  "validatedNodeTests": {
+    "pass": 4,
+    "fail": 0
+  },
+  "researchHeads": {
+    "883": "e3dae281e87b31b8e69bb6e4733c61bbc16a3884",
+    "887": "7d7a5c86ae17c80e75f9a9f0e57c304c9015242b",
+    "899": "2d3201bac3811081cc668ef9a824502f8161f135"
+  }
+}
