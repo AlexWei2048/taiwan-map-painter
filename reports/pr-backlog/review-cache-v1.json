@@ -9956,6 +9956,192 @@
         "scopeProof": "reports/pr-backlog/20261219-pr865-scope-closure.json",
         "netNew": 0
       }
+    },
+    {
+      "number": 184,
+      "head": "45b1903504d15e2e7cf722c7736df3b1975db03f",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex 授权的唯一正式发布执行者）",
+      "reviewId": "20261219-kaohsiung-184-optional-controls-scope",
+      "reviewedAtMain": "e532ff1255a2c45684da533960e21bab74e6518c",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "regular:b8a6840b2c9ce5f7b1674723"
+      ],
+      "remaining": [],
+      "exclusions": [
+        "县用余票原印156889与逐地156888差1是保留的原始差异，不分摊；同时保留原印率与实投率不同分母。",
+        "湖内、杉林的两处姓名异文已随证据归档，不改正式姓名。1990原件、现任、正式推荐、历史边界不属本PR票券交付。",
+        "不得在网站展示已领未投；不变更票数、四项核心统计或地图。"
+      ],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "0f6eed30a1c8fa68f9da6d9c4cde258162e55e67"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-1994-township.json",
+          "blob": "fc2cc587ee7e947db0ca09b5801b1dbe020e737b"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-1994.json",
+          "blob": "0f389348f65579ca95c3fa3c67c1a58e25f140c5"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "ed404a15d32bf1797f263096383480339310ca4f"
+        },
+        {
+          "kind": "runtime",
+          "path": "tests/history-kaohsiung1994-original-ballot-accounting.test.cjs",
+          "blob": "6c70379f72d95650168439cb9e1d1346658d8acd"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-kaohsiung-township-original-accounting/OPTIONAL-INTAKE.md",
+          "blob": "8e717bbba91f850e3a5472e860c9f18552c1fe30"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-kaohsiung-township-original-accounting/candidate-image-crosscheck.csv",
+          "blob": "468d2f89b63cbe86c9fd6fcdd76130d19253b55f"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-kaohsiung-township-original-accounting/evidence.json",
+          "blob": "e975f3e6c2baad2f84a090c6b567c409bf4e2f27"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-kaohsiung-township-original-accounting/intake-reconciliation.json",
+          "blob": "47ed5cf5e2b68cbee1af4d4ee4336764a210dd7f"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-kaohsiung-township-original-accounting/intake-remaining.json",
+          "blob": "c6a140a2c928dd74e33fcd6f5912ad1a5f1c8ce5"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-kaohsiung-township-original-accounting/intake-source-control.json",
+          "blob": "1c7df3fdbe8a8e171a7391bfaf6210c3bd0cfc5d"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-kaohsiung-township-original-accounting/optional-accounting-intake.json",
+          "blob": "840dc45ca9818ed193d0e3835e8e636f61a449a5"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-kaohsiung-township-original-accounting/raw/official-accounting.pdf",
+          "blob": "f30f355e96e308a75a6874e490e6c0227cb4c751"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-kaohsiung-township-original-accounting/replay-accounting-intake.py",
+          "blob": "143f39e433ed193f2b654ddbe0dd4a5562963dfc"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-kaohsiung-township-original-accounting/research-package.json",
+          "blob": "676e6333d0e001286e323087caf8d39d60192449"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-kaohsiung-township-original-accounting/scan-transcription.txt",
+          "blob": "98af5c9058b03c70795b5264f6ec761d3d770704"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-kaohsiung-township-original-accounting/town-accounting.csv",
+          "blob": "5e700666a4a08ce33982c94488d49dcb41ec9fef"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-kaohsiung-township-original-accounting/verify.py",
+          "blob": "68a71ffc67e56c28e6a2074b13011d3964898751"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261219-pr184-scoped-closure.json",
+          "blob": "68d5a4c52e6888cc963e363d80482a081047b4b5"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261219-pr184-scoped-closure.py",
+          "blob": "07e3da34454beb68ad333ebf1fda5646968c5ddb"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/1994-kaohsiung-township-original-accounting.md",
+          "blob": "9adef76524c81d3a162b735ebe00d1413e88e0ec"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261218-184-kaohsiung-original-ballot-accounting.json",
+          "blob": "96ecd0093eb481d1a02f3969f3c205b3c595c2e0"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261219-159-184-controls-archive-review.json",
+          "blob": "92196e7779c6810458d7a066e53e79e5fdbbfa08"
+        }
+      ],
+      "release": {
+        "releasePR": 1059,
+        "releaseHead": "a132ee63dab81fdde0a7322189e1c8ad63535e83",
+        "mergeSha": "633eb44f9ae46ec707afc8f5502931ee3faf20d8",
+        "regressionRun": 50275500972,
+        "visualRun": 50275500939,
+        "pagesRun": 50277194724,
+        "verifyLiveRun": 50277196891
+      },
+      "archiveRelease": {
+        "releasePR": 1093,
+        "mergeSha": "45a5e2cbe855a92114dca629cb3769c340626330",
+        "verifyLiveRun": 50443451906
+      },
+      "review": {
+        "scopeProof": "reports/pr-backlog/20261219-pr184-scoped-closure.json",
+        "netNew": 0
+      }
     }
   ],
   "migrationNote": "Batch2 candidate after #982 live verification; two prior scopes refreshed, two partial indigenous station scopes added, preserve remaining tasks.; the two #982 station scopes use the exact new runtime blobs, independently reviewed as reporting-only changes and tested by stage run 49599152892. All four retain remaining work."
