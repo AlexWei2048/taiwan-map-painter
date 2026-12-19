@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "status": "research-only",
+  "contestId": "1999-03-27-national-assembly-yilan-01-by-election",
+  "office": "national-assembly",
+  "nature": "by-election",
+  "date": "1999-03-27",
+  "county": "宜蘭縣",
+  "district": "第一選舉區",
+  "seats": 1,
+  "baseline": {
+    "commit": "2c65ad3a028788e64fc9a8c10e8300072dfe898c",
+    "path": "sources/history-expansion/national-assembly-by-elections-staging.json",
+    "officialExisting": [
+      "candidate_name",
+      "votes",
+      "elected_official",
+      "seats"
+    ],
+    "notes": "不重复加入已有选区票；号次、推荐政党由二手升级为官方，新增性别及乡镇候选票。"
+  },
+  "sources": {
+    "countyRegister": {
+      "url": "https://web.cec.gov.tw/api/file/a477c7a4-6af1-4fbb-93bd-da7a6a0577d7.pdf",
+      "pdfPage": 1,
+      "sha256": "471cff82df796effa15e2e9527d6e049cf978e59bd65b13081831ac3532184b7",
+      "title": "第3屆國民大會代表宜蘭縣第一選舉區補選結果清冊／補選候選人在各鄉鎮市得票一覽表",
+      "publisher": "宜蘭縣選舉委員會",
+      "accessed": "2026-12-05"
+    },
+    "centralApproval": {
+      "url": "https://web.cec.gov.tw/api/file/9ce77980-f74f-444b-b2a1-b87a5f6938cf.pdf",
+      "pdfPages": [
+        2,
+        3
+      ],
+      "printedPages": [
+        32,
+        33
+      ],
+      "sha256": "5b709184258e9f05e2b380dc5c907eb2da04e9878525a110242ce03a45000f64"
+    },
+    "pollChronology": {
+      "url": "https://web.cec.gov.tw/api/file/e1ab8c94-5361-44bf-b117-38ad84ba29d1.pdf",
+      "pdfPage": 11,
+      "sha256": "fcc68b05c414ec379e6b49debeefe487faa97fab38541d10f81a5d495a47671e"
+    }
+  },
+  "candidateEvidence": [
+    {
+      "ballot_number": 1,
+      "candidate_name": "尤松雄",
+      "gender": "男",
+      "party_name": "中國國民黨",
+      "votes": 21924,
+      "elected_official": true,
+      "incumbent_at_election": null,
+      "vote_share_pct": 55.33
+    },
+    {
+      "ballot_number": 2,
+      "candidate_name": "黃玲娜",
+      "gender": "女",
+      "party_name": "民主進步黨",
+      "votes": 17697,
+      "elected_official": false,
+      "incumbent_at_election": null,
+      "vote_share_pct": 44.67
+    }
+  ],
+  "townVotes": [
+    {
+      "town": "宜蘭市",
+      "candidateVotes": {
+        "1": 7308,
+        "2": 7455
+      },
+      "candidateVotesSum": 14763
+    },
+    {
+      "town": "頭城鎮",
+      "candidateVotes": {
+        "1": 5838,
+        "2": 1764
+      },
+      "candidateVotesSum": 7602
+    },
+    {
+      "town": "礁溪鄉",
+      "candidateVotes": {
+        "1": 3859,
+        "2": 3079
+      },
+      "candidateVotesSum": 6938
+    },
+    {
+      "town": "壯圍鄉",
+      "candidateVotes": {
+        "1": 2544,
+        "2": 2126
+      },
+      "candidateVotesSum": 4670
+    },
+    {
+      "town": "員山鄉",
+      "candidateVotes": {
+        "1": 2238,
+        "2": 3171
+      },
+      "candidateVotesSum": 5409
+    },
+    {
+      "town": "大同鄉",
+      "candidateVotes": {
+        "1": 137,
+        "2": 102
+      },
+      "candidateVotesSum": 239
+    }
+  ],
+  "verification": {
+    "directlyReportedDistrictFields": [
+      "ballot_number",
+      "candidate_name",
+      "gender",
+      "party_name",
+      "votes",
+      "elected_official",
+      "polling_date"
+    ],
+    "vote_share_pct": "derived from complete candidate votes; percentage, 2 decimals",
+    "districtValidVotesDerivedFromCandidates": 39621,
+    "townCandidateVotes": 12,
+    "townCandidateTotalsReconciled": true,
+    "independentTownSource": null
+  },
+  "stillUnresolved": {
+    "district": [
+      "registered_voters",
+      "ballots_cast",
+      "invalid_votes",
+      "legal_electoral_boundary_notice",
+      "women_reserved_seats",
+      "incumbent_at_election"
+    ],
+    "town": [
+      "registered_voters",
+      "ballots_cast",
+      "reported_valid_votes",
+      "invalid_votes"
+    ],
+    "notes": "候选人票和，非另一份原表独立报告的有效票。清册所列六乡镇市是已核实的票表覆盖；单独保留法定边界公告任务。选区已有二手统计保留，不提升核验等级。"
+  }
+}
