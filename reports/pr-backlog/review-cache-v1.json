@@ -10142,6 +10142,286 @@
         "scopeProof": "reports/pr-backlog/20261219-pr184-scoped-closure.json",
         "netNew": 0
       }
+    },
+    {
+      "number": 834,
+      "head": "a0f8716ea5df09a87101d7074a95e198656003c8",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex 授权的唯一正式发布执行者）",
+      "reviewId": "20261219-834-geography-scope-closure",
+      "reviewedAtMain": "c85d3e98ca5856fb3b6b2da6174484fd87357713",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "ntpc-wugu-2026-07-01-borough-neighborhood-realignment-crosswalk"
+      ],
+      "remaining": [],
+      "exclusions": [
+        "只涵盖固定研究头实际交付的局部邻级关系。",
+        "历史精确边界、法定投开票所与票数分配不属于本PR交付，未关闭对应任务。"
+      ],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "0f6eed30a1c8fa68f9da6d9c4cde258162e55e67"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/2026-new-taipei-wugu-official-neighborhood-crosswalk.md",
+          "blob": "7fa38c6ddc5b251d8d45e24c1d526a1ce9de87b7"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-new-taipei-wugu-official-neighborhood-crosswalk/fetch-inputs.sh",
+          "blob": "f44e132b702ffa4cc4f6916cb99117ae3a639fb0"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-new-taipei-wugu-official-neighborhood-crosswalk/metrics.json",
+          "blob": "98070397d2a2f15fd95bdeca105cdddc16aa9a0b"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-new-taipei-wugu-official-neighborhood-crosswalk/neighborhood-observed-crosswalk.json",
+          "blob": "98108b61d4652ded1dcdaae38af9543633c58247"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-new-taipei-wugu-official-neighborhood-crosswalk/reference-inputs.tsv",
+          "blob": "a98241a1beaf3f54e5f8edb8deed3fe86505a1c1"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-new-taipei-wugu-official-neighborhood-crosswalk/verify-wugu.py",
+          "blob": "87ad9db8837fa875fe7cb94365c2521753b1a278"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-new-taipei-wugu-official-neighborhood-crosswalk/village-comparability-evidence.json",
+          "blob": "0fdd2b5bdb2cf567dbea79f914a9f0b6556706bc"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-geography.json",
+          "blob": "edb62805f2d9fe157934552902986c06d6058c44"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-elections/2024-president-regional/65000.json",
+          "blob": "b035d385978d323571cb9586de0cc1a67d529214"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-elections/2026-mayor-regional/65000.json",
+          "blob": "45fd21cc965e239b48511ad46e3f29703641a732"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-villages.js",
+          "blob": "fef6d176072167e439664dbcd4e79d94c42a711a"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261219-pr834-pr856-geography-scope.json",
+          "blob": "e5ee16d0ee3d5788a08fa9d0cf05037bb42b4105"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261219-pr834-pr856-geography-scope.py",
+          "blob": "d8b7f3165e910a079560e99ae0e2f6ae3a1ff42a"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261218-834-wugu-neighborhood-acceptance.json",
+          "blob": "153ed91d48c17db9d50b59adf87f33c772b0638e"
+        }
+      ],
+      "release": {
+        "releasePR": 1047,
+        "releaseHead": "215d09967c0ade655de061fd483a5a9d60fa6af8",
+        "mergeSha": "aaa4fe658d97762d6eb18633faf53322e191d959",
+        "regressionRun": 50228533887,
+        "visualRun": 50228533847,
+        "pagesRun": 50231002112,
+        "verifyLiveRun": 50231003980
+      },
+      "review": {
+        "scopeProof": "reports/pr-backlog/20261219-pr834-pr856-geography-scope.json",
+        "netNew": 0
+      }
+    },
+    {
+      "number": 856,
+      "head": "820d83d355cd75fda3fbb5e841f34e1f61c373f1",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex 授权的唯一正式发布执行者）",
+      "reviewId": "20261219-856-geography-scope-closure",
+      "reviewedAtMain": "c85d3e98ca5856fb3b6b2da6174484fd87357713",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "village-scope:2026:64000:nanzih-qingxiang-21:listed-neighborhood-only"
+      ],
+      "remaining": [],
+      "exclusions": [
+        "只涵盖固定研究头实际交付的局部邻级关系。",
+        "历史精确边界、法定投开票所与票数分配不属于本PR交付，未关闭对应任务。"
+      ],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "0f6eed30a1c8fa68f9da6d9c4cde258162e55e67"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-kaohsiung-nanzih-qingxiang-neighborhood-crosswalk/CHECKSUMS.sha256",
+          "blob": "e574b0087b9814dea80e906c35742644170a88a3"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-kaohsiung-nanzih-qingxiang-neighborhood-crosswalk/HANDOFF.md",
+          "blob": "9d3318a2c2053d30d9a58140f7bdfba09def4bcd"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-kaohsiung-nanzih-qingxiang-neighborhood-crosswalk/crosswalk.json",
+          "blob": "c097af748f1b73c0d97929a209326f264d38ff88"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-kaohsiung-nanzih-qingxiang-neighborhood-crosswalk/fetch-inputs.sh",
+          "blob": "8db5c13c916790b1f65e364f95abdedc26b0132f"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-kaohsiung-nanzih-qingxiang-neighborhood-crosswalk/metrics.json",
+          "blob": "8736ceef6b71ce7c6308d79b9dda2c293420558a"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-kaohsiung-nanzih-qingxiang-neighborhood-crosswalk/reference-inputs.tsv",
+          "blob": "1d3d8b06c977548e60778b5a0d8025dc07155128"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-kaohsiung-nanzih-qingxiang-neighborhood-crosswalk/transcribed-headings.json",
+          "blob": "ef08629f1974802b0a1ba663537424b39f83e790"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-kaohsiung-nanzih-qingxiang-neighborhood-crosswalk/verify.py",
+          "blob": "05fd4d3224316d15c452672eb4dae2ef2c7c4e4c"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-namasia-neighborhood-split/qingxiang-neighborhood-locators.json",
+          "blob": "ad0105d803f5d44281cd45b5918184e06e9d3b6c"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-geography.json",
+          "blob": "edb62805f2d9fe157934552902986c06d6058c44"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-villages.js",
+          "blob": "fef6d176072167e439664dbcd4e79d94c42a711a"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261219-pr834-pr856-geography-scope.json",
+          "blob": "e5ee16d0ee3d5788a08fa9d0cf05037bb42b4105"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261219-pr834-pr856-geography-scope.py",
+          "blob": "d8b7f3165e910a079560e99ae0e2f6ae3a1ff42a"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261218-889-qingxiang-release-readiness.json",
+          "blob": "5ad111a1765f97fb4e30759fab8cabb9137d5fa7"
+        }
+      ],
+      "release": {
+        "releasePR": 1053,
+        "releaseHead": "272170600f8f8b7fb119d0e8839ba6d9bcecd6cb",
+        "mergeSha": "276c27b0626ef9f3568b77430d2347efcbbdc724",
+        "regressionRun": 50257048326,
+        "visualRun": 50257048344,
+        "pagesRun": 50258376305,
+        "verifyLiveRun": 50258378232
+      },
+      "review": {
+        "scopeProof": "reports/pr-backlog/20261219-pr834-pr856-geography-scope.json",
+        "netNew": 0
+      }
     }
   ],
   "migrationNote": "Batch2 candidate after #982 live verification; two prior scopes refreshed, two partial indigenous station scopes added, preserve remaining tasks.; the two #982 station scopes use the exact new runtime blobs, independently reviewed as reporting-only changes and tested by stage run 49599152892. All four retain remaining work."
