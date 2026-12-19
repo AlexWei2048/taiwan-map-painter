@@ -3627,7 +3627,13 @@ function nationalAssemblyCoverage(snapshot,normalize=defaultNorm,options={}){
        return [w.contestId,w.candidateId,canonical(w.openingNameAsStored||w.name),w.party,w.gender,w.votes,true];
       }).sort((a,b)=>a[1]<b[1]?-1:a[1]>b[1]?1:0);
       const c={year:2026,office,county:x.county,kind:'formal_winner_roster',expected,notice:{date:x.date,documentNumber:x.documentNumber,sha256:x.sha256,articleUrl:x.articleUrl},source:x.pdfUrl,report,label:'正式当选公告：全部当选人逐键核对',note:'当选名录非全部候选人票表；姓名原文及原库异文另存，不能替代全量来源、地理或边界核验。'};
-      if(office==='township'&&x.county==='宜兰县'&&x.documentNumber==='宜選一字第1153150231號')c.note+='大同乡签章当选公告使用初开票；法院后续重计同当选者，保留两种版本。';
+      if(office==='township'&&x.county==='宜兰县'&&x.documentNumber==='宜選一字第1153150231號'){
+       c.note+='大同乡原当选公告使用初开票；法院重计后当选人不变。';
+       const amendment=snapshot.provenance?.datongCourtRecount20261207?.countyAmendment;
+       if(amendment?.status==='winner-votes-corrected-only'&&amendment.replacesDocumentField===x.documentNumber){
+        c.note+='县选委会12月14日仅更正赖正兰得票为1,934票；完整修订票表尚未取得。';
+       }
+      }
       if(office==='council'&&x.county==='台北市')c.note+='第2、8区用印原图与文字、当届公报名异文见 sources/history-expansion/research/2026-taipei-council-winner-name-variants/evidence.json；不改现行姓名。';
       const key=JSON.stringify([c.year,c.office,c.county,c.kind]);if(!seen.has(key)){seen.add(key);add.push(c)}
      }
