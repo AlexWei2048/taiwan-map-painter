@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "baseline": "34ceb74dca41409d255fe4306c119ff4fe60f720",
+  "taskIds": [
+    "e6c3dc77f9e355dc7d707993",
+    "a0e5a4a728220f95a39cfbf1"
+  ],
+  "assetSha256": "c0938eb292277df3f7800f8e85c3ca61bc8f7f4128def305673c35da8e8983a1",
+  "sources": [
+    {
+      "file": "kh-county.pdf",
+      "url": "https://web.cec.gov.tw/api/file/fe5b4aa2-5a85-44d1-9a1e-f3382ab85388.pdf",
+      "sha256": "56ed42641c2a5432cf092526b37d02d463b0a39a0b6b7a792d5bde151fb7a6c8",
+      "locator": "原高雄縣選委會：PDF2/5、印269/272，按當屆第1–9號與四項統計；不是原高雄市。"
+    },
+    {
+      "file": "kh-city.pdf",
+      "url": "https://web.cec.gov.tw/api/file/76da0087-8fd9-4052-8924-aba139ae8b97.pdf",
+      "sha256": "c06e575ef08e76496f591909827819467d795fe2c8ca58ccdfc7c13f967383ca",
+      "locator": "原高雄市網站3頁摘錄（印650、712、723）：選區及候選人名單、當選名單，不含原高雄市山胞投票四項。"
+    },
+    {
+      "file": "tp-overview.pdf",
+      "url": "https://web.cec.gov.tw/api/file/47a47940-d500-46cc-b4ab-da89d1398c81.pdf",
+      "sha256": "891ce8acc7421b32cfcb0d01cc970fae72ef84ced24aa94cec470e076797479b",
+      "locator": "原臺北縣1頁概況表（印309）：票種明示區域，不能判臺北縣山地選舉人差2。"
+    },
+    {
+      "file": "tp-results.pdf",
+      "url": "https://web.cec.gov.tw/api/file/2189f13b-6d8f-468b-a54b-d0e222c3be69.pdf",
+      "sha256": "8eaf03530ae4777867f4183ba70a75b906440637a8d1697649d69d6883e4d0ac",
+      "locator": "原臺北縣6頁選舉結果清冊（印311–316），區域第1–48號，無山地統計。"
+    }
+  ],
+  "kaohsiungCounty": {
+    "plains": {
+      "profile": [
+        659,
+        252,
+        241,
+        11
+      ],
+      "votesByBallotNumber": [
+        14,
+        32,
+        36,
+        27,
+        5,
+        44,
+        14,
+        63,
+        6
+      ]
+    },
+    "mountain": {
+      "profile": [
+        5792,
+        3240,
+        3153,
+        87
+      ],
+      "votesByBallotNumber": [
+        184,
+        639,
+        175,
+        61,
+        109,
+        1638,
+        99,
+        131,
+        117
+      ]
+    }
+  },
+  "taipeiCountyRegionalOnly": [
+    1956460,
+    1419520,
+    1390498,
+    29022
+  ],
+  "result": "Independent original corroboration for old Kaohsiung County only. Four electorate discrepancies and old Kaohsiung City are still unresolved; do not change any values.",
+  "nccuThesisRetrieval": "Repository record opens; both chapter and appendix endpoints returned 503 in local retrieval. Retain the prior transcript and do not claim original thesis replay."
+}
