@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "status": "research-only",
+  "office": "legislative",
+  "date": "1989-12-02",
+  "nature": "regular",
+  "baselineCommit": "a04250c7c17edb46c64ff17104a068816d9a5170",
+  "baselinePaths": [
+    "sources/history-expansion/legislative-1989-secondary-staging.json",
+    "sources/history-expansion/legislative-1989-yilan-official-text.json"
+  ],
+  "sources": [
+    {
+      "article": "https://web.cec.gov.tw/tpcec/article/6725",
+      "pdfUrl": "https://web.cec.gov.tw/api/file/e7294a1a-04a0-470c-87db-435138d9abae.pdf",
+      "pdfPage": 1,
+      "sha256": "e423414c65e2e8ab183d10829da7ad071d83bfc3fd41bfbd8f8b1eb2528136a2"
+    },
+    {
+      "article": "https://web.cec.gov.tw/tpcec/article/6726",
+      "pdfUrl": "https://web.cec.gov.tw/api/file/88e03215-1d7c-4a0e-adbe-1b20481d5b3c.pdf",
+      "pdfPage": 1,
+      "sha256": "03f31eecac791e7893968b33b4a37ce2d782f4a08dbe791f196743cfaead4ebd"
+    }
+  ],
+  "verification": {
+    "checkedOn": "2026-12-05",
+    "rowsChecked": 71,
+    "uniqueElectorates": 7,
+    "explicitRecommendations": 25,
+    "candidateGenderCrosscheckedAgainstYilan": 65,
+    "candidateGenderNewComparedWithYilan": {
+      "農民團體": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    "nameDifferences": [
+      {
+        "electorate": "商業團體",
+        "ballot_number": 2,
+        "name_printed": "陳憲博",
+        "name_staged": "練憲博"
+      }
+    ]
+  },
+  "notes": [
+    "只提取姓名、号次、性别与黨籍栏；原表标「推薦」的字样单列正式推荐证据。无显式标记者维持待核，不能由党籍或单位推论。",
+    "商業 2 号原公报「陳憲博」与宜兰原清册同，现暂存「練憲博」；同一届同票种同号，不覆盖其他条目。",
+    "台北县公报副刊覆盖七个全域票种，不能当台北县地方议席或县级结果；工业团体不在两份扫描。未摘录住址、年龄、籍贯或肖像。",
+    "另找到 12 月 9 日当选公告的国图馆藏号 D8904193，但在线网页及存档未交付完整扫描，未标票数、现任或当选结果为官方确认。"
+  ]
+}

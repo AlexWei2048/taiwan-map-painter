@@ -1,0 +1,314 @@
+{
+  "schemaVersion": 2,
+  "batchId": "1994-former-kaohsiung-township-ballot-accounting",
+  "baseSha": "147b9a75922138f9891cc6a733819fcd0ddc7886",
+  "owner": "eggroll",
+  "status": "ready",
+  "tasks": [
+    {
+      "queue": "regular",
+      "taskId": "b8a6840b2c9ce5f7b1674723",
+      "scope": "1994-01-29 原高雄县乡镇市长；原表票券证据／26地78项缺键补充字段",
+      "state": "ready"
+    }
+  ],
+  "files": [
+    {
+      "path": "raw/official-accounting.pdf",
+      "role": "raw",
+      "sha256": "dcee37247dc407b648d378a523c15e493f11525d2d6dc70138fb814faf385bb0"
+    },
+    {
+      "path": "town-accounting.csv",
+      "role": "structured",
+      "sha256": "8d9f684ef6a84f058393fdc39f5ca6f62af42e50cc82f8ae657e6c550d501ce3"
+    },
+    {
+      "path": "candidate-image-crosscheck.csv",
+      "role": "structured",
+      "sha256": "7bbf7fde61a06bcca0a5c1d1e6f5f89e704ee205a96eba7026ba15a686d0b4c9"
+    },
+    {
+      "path": "intake-source-control.json",
+      "role": "evidence",
+      "sha256": "125f362e8ce88f7c01e110b2676819219253b6ce6f160b63bf7975ca3a8549ad"
+    },
+    {
+      "path": "optional-accounting-intake.json",
+      "role": "candidate",
+      "sha256": "f509a7d1b465fb2956e49bd2241ad10787e1e6a49cbf347846a77e288f6c39ee"
+    },
+    {
+      "path": "replay-accounting-intake.py",
+      "role": "replay",
+      "sha256": "12d3da3a57f1f7b6450da558b878c6cb07d1b2991832c4417f4547d185431236"
+    },
+    {
+      "path": "intake-reconciliation.json",
+      "role": "reconciliation",
+      "sha256": "935c24be1c5c31073e8173850118f9e386e5baa4c51f569ece40c3c92c791c51"
+    },
+    {
+      "path": "intake-remaining.json",
+      "role": "remaining",
+      "sha256": "f47b912247fb9ab045019186e2d36f0cc301d7727c386f832397530d36e93902"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "accounting-p1",
+      "url": "https://web.cec.gov.tw/api/file/d8d09103-4f24-44d2-997e-a35939ccd3d7.pdf#page=1",
+      "locator": "PDF1，印3页，已领未投、发出票及用余票原栏",
+      "rawPath": "raw/official-accounting.pdf",
+      "primary": {
+        "cec": "record",
+        "nccu": "unchecked",
+        "taiwanvotes": "unchecked"
+      }
+    },
+    {
+      "id": "accounting-p2",
+      "url": "https://web.cec.gov.tw/api/file/d8d09103-4f24-44d2-997e-a35939ccd3d7.pdf#page=2",
+      "locator": "PDF2，印4页，已领未投、发出票及用余票原栏",
+      "rawPath": "raw/official-accounting.pdf",
+      "primary": {
+        "cec": "record",
+        "nccu": "unchecked",
+        "taiwanvotes": "unchecked"
+      }
+    }
+  ],
+  "checks": [
+    {
+      "id": "鳳山市",
+      "kind": "turnout",
+      "electorate": 186455,
+      "cast": 135774,
+      "valid": 132612,
+      "invalid": 3162
+    },
+    {
+      "id": "林園鄉",
+      "kind": "turnout",
+      "electorate": 40879,
+      "cast": 33573,
+      "valid": 32888,
+      "invalid": 685
+    },
+    {
+      "id": "大寮鄉",
+      "kind": "turnout",
+      "electorate": 67460,
+      "cast": 53041,
+      "valid": 51495,
+      "invalid": 1546
+    },
+    {
+      "id": "大樹鄉",
+      "kind": "turnout",
+      "electorate": 30276,
+      "cast": 25149,
+      "valid": 24743,
+      "invalid": 406
+    },
+    {
+      "id": "仁武鄉",
+      "kind": "turnout",
+      "electorate": 24324,
+      "cast": 20102,
+      "valid": 19699,
+      "invalid": 403
+    },
+    {
+      "id": "大社鄉",
+      "kind": "turnout",
+      "electorate": 18414,
+      "cast": 15295,
+      "valid": 14903,
+      "invalid": 392
+    },
+    {
+      "id": "鳥松鄉",
+      "kind": "turnout",
+      "electorate": 20101,
+      "cast": 16802,
+      "valid": 16376,
+      "invalid": 426
+    },
+    {
+      "id": "岡山鎮",
+      "kind": "turnout",
+      "electorate": 56266,
+      "cast": 43424,
+      "valid": 41575,
+      "invalid": 1849
+    },
+    {
+      "id": "橋頭鄉",
+      "kind": "turnout",
+      "electorate": 24304,
+      "cast": 21030,
+      "valid": 20610,
+      "invalid": 420
+    },
+    {
+      "id": "燕巢鄉",
+      "kind": "turnout",
+      "electorate": 22342,
+      "cast": 18145,
+      "valid": 17658,
+      "invalid": 487
+    },
+    {
+      "id": "田寮鄉",
+      "kind": "turnout",
+      "electorate": 8197,
+      "cast": 7027,
+      "valid": 6904,
+      "invalid": 123
+    },
+    {
+      "id": "阿蓮鄉",
+      "kind": "turnout",
+      "electorate": 19091,
+      "cast": 15924,
+      "valid": 15599,
+      "invalid": 325
+    },
+    {
+      "id": "路竹鄉",
+      "kind": "turnout",
+      "electorate": 33239,
+      "cast": 27366,
+      "valid": 26379,
+      "invalid": 987
+    },
+    {
+      "id": "湖內鄉",
+      "kind": "turnout",
+      "electorate": 17034,
+      "cast": 13745,
+      "valid": 13373,
+      "invalid": 372
+    },
+    {
+      "id": "茄萣鄉",
+      "kind": "turnout",
+      "electorate": 21585,
+      "cast": 17781,
+      "valid": 17415,
+      "invalid": 366
+    },
+    {
+      "id": "彌陀鄉",
+      "kind": "turnout",
+      "electorate": 13965,
+      "cast": 12080,
+      "valid": 11923,
+      "invalid": 157
+    },
+    {
+      "id": "永安鄉",
+      "kind": "turnout",
+      "electorate": 7679,
+      "cast": 7091,
+      "valid": 6998,
+      "invalid": 93
+    },
+    {
+      "id": "梓官鄉",
+      "kind": "turnout",
+      "electorate": 24464,
+      "cast": 21297,
+      "valid": 20866,
+      "invalid": 431
+    },
+    {
+      "id": "旗山鎮",
+      "kind": "turnout",
+      "electorate": 32864,
+      "cast": 25243,
+      "valid": 24912,
+      "invalid": 331
+    },
+    {
+      "id": "美濃鎮",
+      "kind": "turnout",
+      "electorate": 35676,
+      "cast": 28038,
+      "valid": 27656,
+      "invalid": 382
+    },
+    {
+      "id": "六龜鄉",
+      "kind": "turnout",
+      "electorate": 13109,
+      "cast": 9755,
+      "valid": 9556,
+      "invalid": 199
+    },
+    {
+      "id": "甲仙鄉",
+      "kind": "turnout",
+      "electorate": 6334,
+      "cast": 3958,
+      "valid": 3852,
+      "invalid": 106
+    },
+    {
+      "id": "杉林鄉",
+      "kind": "turnout",
+      "electorate": 10323,
+      "cast": 8314,
+      "valid": 8186,
+      "invalid": 128
+    },
+    {
+      "id": "內門鄉",
+      "kind": "turnout",
+      "electorate": 13136,
+      "cast": 11433,
+      "valid": 11302,
+      "invalid": 131
+    },
+    {
+      "id": "茂林鄉",
+      "kind": "turnout",
+      "electorate": 1131,
+      "cast": 1026,
+      "valid": 1004,
+      "invalid": 22
+    },
+    {
+      "id": "桃源鄉",
+      "kind": "turnout",
+      "electorate": 2847,
+      "cast": 2365,
+      "valid": 2326,
+      "invalid": 39
+    },
+    {
+      "id": "三民鄉",
+      "kind": "turnout",
+      "electorate": 1714,
+      "cast": 1511,
+      "valid": 1492,
+      "invalid": 19
+    }
+  ],
+  "candidates": [],
+  "specializedCandidate": {
+    "path": "optional-accounting-intake.json",
+    "targets": [
+      "sources/history-1994-township.json",
+      "assets/history-local-1994.json"
+    ],
+    "manualReviewRequired": true,
+    "reason": "new keys and source+asset mirrors require dedicated intake"
+  },
+  "remaining": [
+    "县用余票原印156889，逐地156888，留原差、不补入任何乡镇。",
+    "湖内／杉林姓名原件异文只存档，不改姓名；正式推荐、现任和边界不裁定。",
+    "正式库与运行资产双路径需同一批审核；独立验收仅可选票券，不提高核心审计。"
+  ]
+}

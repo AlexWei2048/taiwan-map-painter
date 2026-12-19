@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 2,
+  "baseSha": "05dd6d44d3366d6b9b81def6955eb3e045bd5e37",
+  "batchId": "pr159-1994-taipei-county-council-missing-issued-not-cast",
+  "owner": "蛋卷",
+  "tasks": [
+    {
+      "queue": "regular",
+      "taskId": "supplemental:1994-01-29:council:原台北县:issued_not_cast",
+      "scope": "PR #159 当届12个议员选区已领未投；项目四队列未另设此可选字段的任务，不替代任何核心或地理任务"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "TPCEC-16569",
+      "rawPath": "raw/16569.pdf",
+      "url": "https://web.cec.gov.tw/api/file/aace42d6-ad12-4cb7-b01d-16b5b36f400d.pdf",
+      "locator": "物理第1页上表，投票日期1994-01-29，第十三届县议员，已領未投票數列，总计与第一至第十二选举区",
+      "primary": {
+        "cec": "record",
+        "nccu": "unchecked",
+        "taiwanvotes": "unchecked"
+      }
+    }
+  ],
+  "files": [
+    {
+      "path": "raw/16569.pdf",
+      "role": "raw",
+      "sha256": "14ab0ba47ba612470a6f145f0de154f4db29168ae2d7f74ba82007da8775c9e8"
+    },
+    {
+      "path": "official-overview.csv",
+      "role": "structured",
+      "sha256": "02d73ffa9e9bdf25db1973b3f442ecd33c132224b15fd45b9261bd00ff78cc2d"
+    },
+    {
+      "path": "official-scopes.csv",
+      "role": "structured",
+      "sha256": "a21117e6138c18841cd8a2876b53073ebf21129513ed1f01336f6c87e533ee5f"
+    },
+    {
+      "path": "issued-not-cast-candidate.json",
+      "role": "candidate",
+      "sha256": "33a662cba2f66d38fa0eb9111f1392a33df9c854c9054894b57f4c64132bd8ea"
+    },
+    {
+      "path": "intake-evidence.json",
+      "role": "evidence",
+      "sha256": "19c2bce1530e1ca3a2ef0a65b4dc8ab71e90866cbb506ec620dd07d348a53b9b"
+    },
+    {
+      "path": "source-manifest.json",
+      "role": "evidence",
+      "sha256": "341e7916548dc037504343ad284f8d0aa62e00e3ac6e2f6ea42886b76a20822a"
+    },
+    {
+      "path": "intake-reconciliation.json",
+      "role": "reconciliation",
+      "sha256": "97235a3f07bcc7d527bfa14f79ff5e9ed54e2a7a6423a561506ef5658e307d80"
+    },
+    {
+      "path": "replay-overview-intake.py",
+      "role": "replay",
+      "sha256": "9d189708ee9120839458cd989c78176d80d01ae0860c84dd47a9a4d5f503ab45"
+    },
+    {
+      "path": "verify.py",
+      "role": "replay",
+      "sha256": "8fb9947d713e5e69ecc15bb6c63b63dbd34b6922e14994271df7c91857b603ca"
+    },
+    {
+      "path": "intake-remaining.json",
+      "role": "remaining",
+      "sha256": "beb41f9f87d6a0029f969554781efbbc290ff53dbedb4ec8d50b6820185e1b68"
+    }
+  ],
+  "specializedCandidate": "issued-not-cast-candidate.json",
+  "specializedReplay": "replay-overview-intake.py",
+  "candidates": [],
+  "checks": [
+    {
+      "id": "overview-issued-not-cast-districts-to-county",
+      "kind": "sum",
+      "parts": [
+        1,
+        16,
+        0,
+        4,
+        0,
+        3,
+        1,
+        3,
+        1,
+        2,
+        0,
+        0
+      ],
+      "total": 31
+    }
+  ],
+  "remaining": [
+    "适用范围限12区可选附属票券统计。分乡候选票、经核实的当届法定妇保、历史精确边界及逐名现任证据不由本包结案。",
+    "第4/5/8区原印地名与现行查询别名严格分开。七份选区公报仅旁证范围，经重取核验指纹，不随本包复制；不以原印地名推定现行边界。"
+  ]
+}

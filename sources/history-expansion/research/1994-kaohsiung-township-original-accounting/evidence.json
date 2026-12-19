@@ -1,0 +1,86 @@
+{
+  "electionDate": "1994-01-29",
+  "office": "township",
+  "county": "高雄縣",
+  "status": "official-images-checked-research-only",
+  "baselineMain": "6c2ddd427a41cee1bc2b8126f1e983d2dc93a849",
+  "auditRevision": "27a06aba7690278dfdcf80942632d1bc61fec5ff",
+  "source": {
+    "url": "https://web.cec.gov.tw/api/file/d8d09103-4f24-44d2-997e-a35939ccd3d7.pdf",
+    "sha256": "dcee37247dc407b648d378a523c15e493f11525d2d6dc70138fb814faf385bb0",
+    "title": "高雄縣第十二屆鄉鎮市長（鳳山市第七屆）選舉投開票結果統計表",
+    "pdfPages": [
+      1,
+      2
+    ],
+    "printedPages": [
+      3,
+      4
+    ],
+    "repro": "对下载的PDF第1、2页作版面旋转（Pillow Image.rotate(270, expand=True)）后对照印刷栏位。"
+  },
+  "candidateRegister": {
+    "url": "https://web.cec.gov.tw/api/file/76759c27-9c79-446a-9cd1-f8f50e658e06.pdf",
+    "record": "sources/history-1994-township-reviewed-registers-20261202.json",
+    "sha256": "4205b6f4fb54dd1537eb08ca40c58dce7a7a87a3aaf42c4f3fa7448f9de39f30"
+  },
+  "checks": {
+    "candidateVoteAndElectedRowsMatched": 66,
+    "towns": 27,
+    "requiredProfileCellsMatched": 108,
+    "priorTextNameDisagreements": 19,
+    "disagreementsThatMatchMainOnImage": 18,
+    "retainedResultImageVariants": [
+      {
+        "town": "湖內鄉",
+        "name": "蘇宗麟",
+        "resultImageReading": "蘇宗隣",
+        "priorTextReading": "",
+        "ballotNumber": 2
+      },
+      {
+        "town": "杉林鄉",
+        "name": "張壬水",
+        "resultImageReading": "張王水",
+        "priorTextReading": "張玉水",
+        "ballotNumber": 2
+      }
+    ],
+    "newOptionalCells": 78,
+    "existingOptionalCells": 3,
+    "rateMatchingIssuedDenominator": 27,
+    "rateDifferingFromCastDenominator": 8
+  },
+  "countyAccounting": {
+    "fields": [
+      "valid_votes",
+      "invalid_votes",
+      "ballots_cast",
+      "issued_not_cast",
+      "issued_ballots",
+      "unused_ballots",
+      "registered_voters"
+    ],
+    "printed": [
+      582302,
+      13987,
+      596289,
+      32,
+      596321,
+      156889,
+      753209
+    ],
+    "summedRows": [
+      582302,
+      13987,
+      596289,
+      32,
+      596321,
+      156888,
+      753209
+    ],
+    "printedTurnout": "79.17",
+    "resolvedStatus": "印刷用餘票 156,889 与27地和及登记减发出 156,888 差1。不建议改县级主库或把差额放入乡镇；县级32票已领未投与596,321发出为原印且加总一致。"
+  },
+  "limits": "正式四项和逐人结果已存，只增可选票券核算资料与影像核验；不因光学转录更改姓名，不核定推荐或现任，不把本册当成1990。"
+}

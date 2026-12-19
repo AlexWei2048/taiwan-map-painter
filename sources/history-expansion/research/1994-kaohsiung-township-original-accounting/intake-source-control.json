@@ -1,0 +1,28 @@
+{
+  "originalPdfSha256": "dcee37247dc407b648d378a523c15e493f11525d2d6dc70138fb814faf385bb0",
+  "targetSha256": {
+    "sources/history-1994-township.json": "643341e3d9235e26bd23a5a28c96d837b127ab1f29651ae09e67429fcffc6416",
+    "assets/history-local-1994.json": "13ab51359d307f4aef214e09958d07d2b2bed292d5e60bf9ba2fc5308b299749"
+  },
+  "source": {
+    "url": "https://web.cec.gov.tw/api/file/d8d09103-4f24-44d2-997e-a35939ccd3d7.pdf",
+    "sha256": "dcee37247dc407b648d378a523c15e493f11525d2d6dc70138fb814faf385bb0",
+    "title": "高雄縣第十二屆鄉鎮市長（鳳山市第七屆）選舉投開票結果統計表",
+    "pdfPages": [
+      1,
+      2
+    ],
+    "printedPages": [
+      3,
+      4
+    ],
+    "repro": "对下载的PDF第1、2页作版面旋转（Pillow Image.rotate(270, expand=True)）后对照印刷栏位。"
+  },
+  "candidateRegister": {
+    "url": "https://web.cec.gov.tw/api/file/76759c27-9c79-446a-9cd1-f8f50e658e06.pdf",
+    "record": "sources/history-1994-township-reviewed-registers-20261202.json",
+    "sha256": "4205b6f4fb54dd1537eb08ca40c58dce7a7a87a3aaf42c4f3fa7448f9de39f30"
+  },
+  "visual": "物理1、2页原图顺时针90度查看、只登记票券原值；县用余票1票原印差不分配",
+  "fixedOldResearchHead": "c5ddc713b516194d8af794767c4f582fb939d9de"
+}

@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "reviewedAtMain": "fb73cdcfbbbe37dfe2a56bdef854b345e0d1ea45",
+  "researchPR": 176,
+  "researchHead": "62f75db416c1af5d9c95cb56f47ae2fa4d73cbbf",
+  "taskId": "d50a66b86e867d00fff10e36",
+  "electionDate": "1989-12-02",
+  "status": "archive-candidate-not-published",
+  "scope": "two pre-election official bulletins, seven covered ballots; only printed nominations and roster",
+  "sources": [
+    {
+      "url": "https://web.cec.gov.tw/api/file/e7294a1a-04a0-470c-87db-435138d9abae.pdf",
+      "sha256": "e423414c65e2e8ab183d10829da7ad071d83bfc3fd41bfbd8f8b1eb2528136a2",
+      "page": 1
+    },
+    {
+      "url": "https://web.cec.gov.tw/api/file/88e03215-1d7c-4a0e-adbe-1b20481d5b3c.pdf",
+      "sha256": "03f31eecac791e7893968b33b4a37ce2d782f4a08dbe791f196743cfaead4ebd",
+      "page": 1
+    }
+  ],
+  "formalPath": "sources/history-expansion/legislative-1989-secondary-staging.json",
+  "publicBlob": "f674b8ea6c64bb85ed0934ac6d2857ac51ad2603",
+  "formalRelease": {
+    "pr": 971,
+    "merge": "b6f85a200602748bc543e336b237ea15d20b8684",
+    "verifyLive": 49537696668
+  },
+  "observation": {
+    "rosterIdentityAndGender": 71,
+    "explicitNomination": 25,
+    "notExplicit": 46,
+    "formalDelta": 0
+  },
+  "filings": [
+    {
+      "path": "reports/research-handoffs/1989-legislative-taipei-county-bulletins.md",
+      "blob": "2e3b90c7c38a2ad7b5ce0262f68b495e10184354",
+      "previouslyPresent": false
+    },
+    {
+      "path": "sources/history-expansion/research/1989-legislative-taipei-county-bulletins/ballot-roster.csv",
+      "blob": "3427e9d7d50a968d4668b0d0029d521432bda1a3",
+      "previouslyPresent": false
+    },
+    {
+      "path": "sources/history-expansion/research/1989-legislative-taipei-county-bulletins/evidence.json",
+      "blob": "e2ccac0a1739e65023ca175aaf6e9dc1272357f6",
+      "previouslyPresent": false
+    },
+    {
+      "path": "sources/history-expansion/research/1989-legislative-taipei-county-bulletins/nomination-intake.json",
+      "blob": "e4fc5e7c5929de7926be6929264bad0e1f589642",
+      "previouslyPresent": true
+    },
+    {
+      "path": "sources/history-expansion/research/1989-legislative-taipei-county-bulletins/nomination-source.json",
+      "blob": "d9cf64d8d5014ac98d96b8695e7900063c83b6e8",
+      "previouslyPresent": true
+    },
+    {
+      "path": "sources/history-expansion/research/1989-legislative-taipei-county-bulletins/remaining.json",
+      "blob": "81740929527bed52f9a8bb85ecaaa22bc7ddc36d",
+      "previouslyPresent": false
+    },
+    {
+      "path": "sources/history-expansion/research/1989-legislative-taipei-county-bulletins/research-package.json",
+      "blob": "09a2050d7f79eb100c133833cb51ea2eab7a0aa4",
+      "previouslyPresent": false
+    },
+    {
+      "path": "sources/history-expansion/research/1989-legislative-taipei-county-bulletins/verify-intake.py",
+      "blob": "0ebd3494e00e2a87eebf0c1982f6a9e88209c31b",
+      "previouslyPresent": false
+    },
+    {
+      "path": "sources/history-expansion/research/1989-legislative-taipei-county-bulletins/zheng-party-cell.png",
+      "blob": "9e32cfed81df1a2c66a1064320ad4ba6d66863c0",
+      "previouslyPresent": false
+    }
+  ],
+  "replay": "sources/history-expansion/research/1989-legislative-taipei-county-bulletins/verify-adopted.py",
+  "exclusions": [
+    "No extrapolation from party labels or blanks.",
+    "No turnout, vote, elected list, incumbency or industrial ballot inferred from a pre-election bulletin.",
+    "Later named declaration is a separate source gap; no closure until the full archive is verified after release."
+  ],
+  "closureApproved": false
+}
