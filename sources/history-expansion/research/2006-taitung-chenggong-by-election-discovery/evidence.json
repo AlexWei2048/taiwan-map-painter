@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "baselineMain": "ce05b41c9fd753224091032fd65236642b3282a5",
+  "researchKey": "discovery:township:2006:台东县:成功鎮",
+  "taskId": null,
+  "office": "township",
+  "nature": "by-election",
+  "term": 15,
+  "year": 2006,
+  "date": null,
+  "county": "台东县",
+  "historicalCounty": "臺東縣",
+  "district": "成功鎮",
+  "disposition": "confirmed-contest-not-import-ready",
+  "rosterComplete": false,
+  "candidateEvidence": [
+    {
+      "name": "侯武成",
+      "field": "elected_official",
+      "oldValue": null,
+      "newValue": true,
+      "status": "contemporaneous-administrative-identification-and-retrospective-report-not-original-notice",
+      "number": null,
+      "votes": null,
+      "party": null,
+      "sources": [
+        "annals",
+        "cna"
+      ]
+    }
+  ],
+  "turnout": null,
+  "sources": [
+    {
+      "id": "annals",
+      "url": "https://www.cy.gov.tw/AP_Home/Op_Upload/eDoc/%E5%87%BA%E7%89%88%E5%93%81/97/0970000141009701309b.pdf#page=252",
+      "pdfPage": 252,
+      "locator": "12月26日条；96年前出版记录记95年第15届镇长出缺补选，列侯武成一份申报",
+      "rawElectionYearROC": 95,
+      "access": "公共PDF索引全文；直取403，未得指纹"
+    },
+    {
+      "id": "stats",
+      "url": "https://www.cy.gov.tw/AP_Home/Op_Upload/eDoc/%E5%87%BA%E7%89%88%E5%93%81/96/0960000101009602059p.pdf#page=119",
+      "pdfPage": 119,
+      "locator": "第15届台东县成功镇镇长出缺补选统计行",
+      "access": "公共表格索引；直取403，未得指纹"
+    },
+    {
+      "id": "cna",
+      "url": "https://n.yam.com/Article/20120318311267",
+      "locator": "中央社2012-03-18，第四、五段",
+      "access": "公开正文；记侯武成辞职后重新参选当选"
+    }
+  ],
+  "yearConflict": {
+    "secondaryClaim": "2007-04-22",
+    "secondarySource": "https://zh.wikipedia.org/wiki/2005年中華民國鄉鎮市長選舉",
+    "decision": "民国95年即2006；其政治献金结算已在2006-12-26出版，不能是同一场2007-04-22。不得凭此改填2006-04-22；日月仍缺。申报件数不等于登记人数。"
+  },
+  "missing": [
+    "准确投票日期",
+    "正式候选名册、当选公告",
+    "逐人得票及四项投票统计",
+    "正式推荐、号次及当届现任"
+  ]
+}
