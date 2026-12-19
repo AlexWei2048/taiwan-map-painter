@@ -1,5 +1,6 @@
 """Main-only, read-only acceptance queue. Never run code from PRs."""
 import json
+from concurrent.futures import ThreadPoolExecutor
 import os
 from pathlib import Path
 import subprocess
@@ -8,7 +9,7 @@ import time
 from urllib.error import HTTPError, URLError
 from pr_backlog_audit import api
 from pr_lifecycle_scan import collect, plan
-from pr_review_cache import build_plan, LEDGER, git, git_blob
+from pr_review_cache import build_plan, LEDGER, git, safe_path, sha, RULES
 from pr_release_proof import LIVE, verify_run, same_repo
 
 REPO = 'AlexWei2048/taiwan-map-painter'
@@ -80,6 +81,81 @@ def inspect_pr(p, tree, archives=None, evidence=None):
     return status, missing
 
 
+def regular_blobs(raw):
+    """Index the fixed checkout once, with the same file modes as git_blob."""
+    tree = {}
+    for record in raw.split(b'\0'):
+        if not record:
+            continue
+        meta, path = record.split(b'\t', 1)
+        mode, kind, oid = meta.decode('ascii').split()
+        if mode in ('100644', '100755') and kind == 'blob' and sha(oid):
+            tree[path.decode('utf-8', 'surrogateescape')] = oid
+    return tree
+
+
+def compare_window(window, tree, archives):
+    """Overlap independent GETs only. Preserve order, retries and head checks."""
+    def one(p):
+        evidence = []
+        try:
+            state, missing = inspect_pr(p, tree, archives, evidence)
+        except HTTPError as exc:
+            if exc.code not in (404, 422):
+                raise
+            state, missing = 'unavailable', []
+        return dict(number=p['number'], head=p['head']['sha'],
+                    status=state, unmatched=missing, files=evidence,
+                    evidenceComplete=bool(evidence) and all(f['matchedPath'] for f in evidence))
+
+    with ThreadPoolExecutor(max_workers=3) as pool:
+        return list(pool.map(one, window))
+
+
+def draft_packets(head, comparisons, research, receipts, tree):
+    """Pre-pin evidence and rules, never supply scope, proof or authorization."""
+    pending = {p['number']:p for p in research if not p.get('draft')}
+    rules = [dict(kind='rule', path=p, blob=tree[p]) for p in sorted(RULES)]
+    groups = {}
+    for item in comparisons:
+        n = item['number']
+        p = pending.get(n)
+        if (not p or n in receipts or not sha(item['head']) or
+                p['head']['sha'] != item['head'] or not item['evidenceComplete'] or
+                item['status'] != 'all_blobs_match_review_required' or not item['files']):
+            continue
+        pins = {}
+        for f in item['files']:
+            path = f['path']
+            if (not safe_path(path) or f['change'] not in ('added','modified')
+                    or f['matchedPath'] != path or not sha(f['blob'])
+                    or tree.get(path) != f['blob'] or path in pins):
+                break
+            if path.startswith('sources/'):
+                kind = 'evidence'
+            elif path.startswith('reports/research-handoffs/'):
+                kind = 'audit'
+            else:
+                break
+            pins[path] = dict(kind=kind, path=path, blob=f['blob'])
+        else:
+            sources = sorted(k for k,v in pins.items() if v['kind']=='evidence')
+            if not sources:
+                continue
+            # Group related source packages for the reviewer. This key cannot
+            # authorize a close, assign task IDs, or certify field coverage.
+            folder = sources[0].rsplit('/', 1)[0]
+            prefix = '-'.join(folder.split('-')[:4])
+            draft = dict(number=n, head=item['head'], reviewedAtMain=head,
+                         dependencies=rules + [pins[k] for k in sorted(pins)],
+                         remaining=['Independent review of complete delivery, production, runtime, release and live proof pending'],
+                         closureApproved=False, freezeApproved=False)
+            groups.setdefault(prefix, []).append(draft)
+    ordered = [d for k in sorted(groups) for d in groups[k]]
+    return dict(schemaVersion=1, main=head, safeForMutation=False,
+                batches=[ordered[i:i+5] for i in range(0,len(ordered),5)])
+
+
 def main():
     OUT.mkdir(exist_ok=True)
     head = git('.', 'rev-parse', 'HEAD').decode().strip()
@@ -98,7 +174,8 @@ def main():
             raise
         protection = 'main_unprotected_or_unavailable'
     ledger = json.loads(Path(LEDGER).read_text())['receipts']
-    review = build_plan(snap, ledger, head, lambda path: git_blob('.', head, path))
+    tree = regular_blobs(git('.', 'ls-tree', '-rz', head))
+    review = build_plan(snap, ledger, head, tree.get)
     save('review.json', review)
     receipts = {r['number']: r for r in ledger}
     approved = [n for n in review['closurePreflight'] if receipts[n].get('closureApproved') is True]
@@ -109,26 +186,9 @@ def main():
     slot = int(os.environ.get('GITHUB_RUN_NUMBER', '1')) - 1
     size = 40
     start = (slot % max(1, (len(research)+size-1)//size))*size
-    tree = {}
-    for line in git('.', 'ls-tree', '-rz', head).split(b'\0'):
-        if line:
-            meta, path = line.split(b'\t', 1)
-            if meta.startswith(b'100'):
-                tree[path.decode('utf-8','surrogateescape')] = meta.split()[2].decode()
     archives = {blob: path for path, blob in tree.items()
                 if path.startswith('sources/pr-archive/')}
-    comparisons = []
-    for p in research[start:start+size]:
-        evidence = []
-        try:
-            state, missing = inspect_pr(p, tree, archives, evidence)
-        except HTTPError as exc:
-            if exc.code not in (404, 422):
-                raise
-            state, missing = 'unavailable', []
-        comparisons.append(dict(number=p['number'], head=p['head']['sha'],
-                                status=state, unmatched=missing, files=evidence,
-                                evidenceComplete=bool(evidence) and all(f["matchedPath"] for f in evidence)))
+    comparisons = compare_window(research[start:start+size], tree, archives)
     save('file-review.json', comparisons)
     # Expose a bounded worklist in logs even when artifact download is unavailable.
     queue = [dict(number=c['number'], head=c['head'], status=c['status'],
@@ -144,6 +204,9 @@ def main():
         batch = batches(research, receipts, review, queue, approved, slot)
         batch['main'] = head
         save('backfill-screen.json', batch)
+        drafts = draft_packets(head, comparisons, research, receipts, tree)
+        save('receipt-drafts.json', drafts)
+        print('RECEIPT_DRAFTS_ONLY', [[d['number'] for d in group] for group in drafts['batches']])
         numbers = [x['number'] for x in batch['firstReview']]
         print('REVIEW_ONLY', numbers, batch['counts'])
         with open(os.environ.get('GITHUB_STEP_SUMMARY',os.devnull),'a') as out:
