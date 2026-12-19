@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "baseMain": "c85d3e98ca5856fb3b6b2da6174484fd87357713",
+  "scope": "Only the neighborhood relationships proposed by the original PRs; no whole-neighborhood, legal precinct, exact geometry, or vote allocation approvals.",
+  "formal": "assets/village-geography.json",
+  "runtime": "history-villages.js",
+  "sources": {
+    "834": {
+      "head": "a0f8716ea5df09a87101d7074a95e198656003c8",
+      "path": "sources/history-expansion/research/2026-new-taipei-wugu-official-neighborhood-crosswalk/neighborhood-observed-crosswalk.json",
+      "readiness": "reports/research-handoffs/20261218-834-wugu-neighborhood-acceptance.json",
+      "formalField": "neighborhoodCrosswalkEvidence",
+      "count": 110,
+      "documentPages": 346,
+      "release": 1047
+    },
+    "856": {
+      "head": "820d83d355cd75fda3fbb5e841f34e1f61c373f1",
+      "path": "sources/history-expansion/research/2026-kaohsiung-nanzih-qingxiang-neighborhood-crosswalk/crosswalk.json",
+      "canonical": "sources/history-expansion/research/2026-namasia-neighborhood-split/qingxiang-neighborhood-locators.json",
+      "readiness": "reports/research-handoffs/20261218-889-qingxiang-release-readiness.json",
+      "formalField": "nanzihQingxiangNeighborhoodTransferEvidence",
+      "count": 21,
+      "documentPages": 113,
+      "detailPages": 111,
+      "excludedPages": [
+        77,
+        97
+      ],
+      "release": 1053
+    }
+  },
+  "verifiedTotals": {
+    "pinnedPRs": 2,
+    "allProposedRelationKeysMatched": 131,
+    "physicalPages": 459,
+    "newElectionData": 0
+  },
+  "review": "Wugu uses the same 110 keyed records, unchanged source blob and 346 original-page references with historical non-comparability set. Qingxiang exactly reconciles every printed page array with already-online independent replay #889, based on the same 113-page official PDF; the later report also cites the official consolidation sheet without using it as an independent issuer."
+}
