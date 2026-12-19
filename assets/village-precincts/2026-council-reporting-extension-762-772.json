@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "baselineMain": "d5d9f7256087434a542a88146d131bf84e5af0b1",
+  "office": "council",
+  "date": "2026-11-28",
+  "grain": "original_printed_reporting_unit_not_legal_village_mapping",
+  "sourceArchive": {
+    "url": "https://vote.cec.gov.tw/home/assets/all.zip",
+    "sha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d"
+  },
+  "formalScope": "Single original workbook polling-station row, verified against explicit ballot-specific scope. Never presented as whole village. Candidate votes remain control values.",
+  "researchHeads": {
+    "762": "016fbc0a315bfd18a35b18cfde44288d57087d35",
+    "772": "837dec817c4afcef8958ad6adcda6f5097ac3f2b"
+  },
+  "files": [
+    {
+      "countyCode": "10010",
+      "ballot": "mountain",
+      "file": "assets/village-precincts/2026-council-reporting-10010-mountain-762-772-original.json",
+      "sha256": "2b2441e84ff318094476b1b07d840697719ae2c2d4a72eae9455e7c620100480",
+      "stationControl": {
+        "file": "assets/village-precincts/2026-council-mountain-10010.json",
+        "gitBlob": "47021593aa9b37b1794ad3e0df9d887c5b69d9a5"
+      },
+      "counts": {
+        "rows": 92,
+        "statisticsFields": 368,
+        "stationRows": 92,
+        "combined": 28,
+        "existingValidVotes": 1751
+      }
+    },
+    {
+      "countyCode": "10017",
+      "ballot": "mountain",
+      "file": "assets/village-precincts/2026-council-reporting-10017-mountain-762-772-original.json",
+      "sha256": "c3cadc13bc633cb6bf6eb7f160225f119b3e95d639ff98d4a5fe31ad3ea43d3b",
+      "stationControl": {
+        "file": "assets/village-precincts/2026-council-mountain-10017.json",
+        "gitBlob": "37625481eb617445d1fafaf0bdc53c0a9f77daf3"
+      },
+      "counts": {
+        "rows": 37,
+        "statisticsFields": 148,
+        "stationRows": 37,
+        "combined": 7,
+        "existingValidVotes": 86
+      }
+    },
+    {
+      "countyCode": "10017",
+      "ballot": "plains",
+      "file": "assets/village-precincts/2026-council-reporting-10017-plains-762-772-original.json",
+      "sha256": "8224c7af5798247244a7b089e3c803578d8704ab4bd1d887afef027d000bb6b6",
+      "stationControl": {
+        "file": "assets/village-precincts/2026-council-plains-10017.json",
+        "gitBlob": "1aedada8e0dc14c11a5c6cdaf6495d65cd0fc634"
+      },
+      "counts": {
+        "rows": 47,
+        "statisticsFields": 188,
+        "stationRows": 47,
+        "combined": 4,
+        "existingValidVotes": 625
+      }
+    }
+  ],
+  "totals": {
+    "rows": 176,
+    "statisticsFields": 704,
+    "stationRows": 176,
+    "combined": 39,
+    "existingValidVotes": 2462
+  },
+  "remaining": {
+    "otherCandidateSameLabelMultiStationGroups": 140,
+    "keelungHeldScopes": 11,
+    "chiayiHeldScopes": 19
+  },
+  "newPrecinctVotes": 0,
+  "newVillageVotes": 0,
+  "newVillageMappings": 0,
+  "exactBoundaryIncrement": 0,
+  "closureApproved": false,
+  "replay": {
+    "stage1": "reports/research-handoffs/20261219-762-772-single-printed-reporting-classify.py",
+    "stage2": "reports/research-handoffs/20261219-762-772-single-printed-reporting-replay.py",
+    "inputs": "Use baselineMain station shards and existing reports for 10017/10010 with their names. Download fixed #762 station-scope-review.json.gz as k.json.gz and fixed #772 station-returns.json.gz as c.json.gz. Put all.zip at its immutable source hash above. Stage 1 empirically screens grouped scopes while stage 2 only exports single workbook rows using xlrd; this is not a legal mapping or whole village."
+  }
+}
