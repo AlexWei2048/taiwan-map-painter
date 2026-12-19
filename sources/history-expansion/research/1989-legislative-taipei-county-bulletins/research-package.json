@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 2,
+  "baseSha": "be4315cd4097d9183b57b0d6af0ab0f1e3f6a853",
+  "batchId": "1989-commerce5-original-nomination",
+  "owner": "eggroll",
+  "status": "needs_revision",
+  "tasks": [
+    {
+      "queue": "regular",
+      "taskId": "d50a66b86e867d00fff10e36",
+      "scope": "1989-12-02全国增额民代商业团体第5号推荐字段；其他不变",
+      "state": "reviewing"
+    }
+  ],
+  "files": [
+    {
+      "path": "zheng-party-cell.png",
+      "role": "raw",
+      "sha256": "f429dc815626c815a76be86a5aeb6151ab82faef56977006a6f5ff9eddf5d947"
+    },
+    {
+      "path": "ballot-roster.csv",
+      "role": "structured",
+      "sha256": "8497339680bdf9bb63690afe6f22502ae32b610e73bd493f608f1ef4a585ab51"
+    },
+    {
+      "path": "nomination-intake.json",
+      "role": "candidate",
+      "sha256": "51d913508b5af67e4e27b6e861407c861bb5034ee49a189c35cd5fc143f0104d"
+    },
+    {
+      "path": "nomination-source.json",
+      "role": "evidence",
+      "sha256": "54956b4159d2139f7ccea57d1f0e440e056fee2bf5be8b70535ad58d4040dc95"
+    },
+    {
+      "path": "evidence.json",
+      "role": "reconciliation",
+      "sha256": "40baab05c709c4ecb8c501de827cdcd0f11cea0de7b08c8eb5c7c36d226ece66"
+    },
+    {
+      "path": "verify-intake.py",
+      "role": "replay",
+      "sha256": "3df8a3811b90bd839207dddf13e47d87a907f79d742203f12b5f77fd76d0e506"
+    },
+    {
+      "path": "remaining.json",
+      "role": "remaining",
+      "sha256": "38b86e4f9e06dbac8bb7301fc55e21db76c344718eef76af7ad29590d668ffdd"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "tp-county-sheet1-commerce5",
+      "url": "https://web.cec.gov.tw/api/file/e7294a1a-04a0-470c-87db-435138d9abae.pdf",
+      "locator": "县选委会汇编第贰张／物理1页，下半部商业团体第5列；姓名与党籍两格右读。",
+      "rawPath": "zheng-party-cell.png",
+      "primary": {
+        "cec": "record",
+        "nccu": "unchecked",
+        "taiwanvotes": "unchecked"
+      },
+      "originalExternallyHeld": true
+    }
+  ],
+  "checks": [
+    {
+      "id": "original-explicit-nomination-count",
+      "kind": "sum",
+      "parts": [
+        24,
+        1
+      ],
+      "total": 25
+    }
+  ],
+  "candidates": [],
+  "specializedCandidate": {
+    "path": "nomination-intake.json",
+    "formalFieldCount": 1,
+    "manualReviewRequired": true
+  },
+  "remaining": [
+    "同公报其余24个明印推荐及71个姓名/性别已一致，不重入库；不把其余党名或留白转成推荐。",
+    "不以宜兰地方票或其零票覆盖全国商业票300，不补现任、当选或工业团体。",
+    "整件扫描保留选委会链接；包仅附第5号党籍格，不将格式通过当成主Chat验收。"
+  ]
+}
