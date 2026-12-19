@@ -1,0 +1,91 @@
+{
+  "baseline": {
+    "68000.json": "22441b201bea31dcbc8ffb787c54ad6f8150457337580aeee45598f5229529e6",
+    "history-2026.json": "22122c3afa097293f7f1a5801449cdd00035d627d48695d1b0183f7d1063e7db",
+    "village-2026-precincts.json": "3ed9d6c052aed4faf735abdfbe159443994fb6eeb5a23ba89b1f1b57cb98099e",
+    "village-backfill-queue.json": "10feaf7a39b60f2fe771389bbb63efad06b5827cb423c7a66c2ac537340a7cf4",
+    "village-precinct-intake.json": "8ddc708d6e4e0bd253b31ccea6cd68753c6fff091cc5f65840ead7338d087d4d"
+  },
+  "candidates": {
+    "path": "taoyuan-candidate-votes.csv.gz",
+    "rows": 2958,
+    "sha256": "6d8b3b28321d1b0eaadfc410609bf8db9572289d28b541e28fdb88121283e2e4"
+  },
+  "checked": {
+    "knownVillages": 529,
+    "stationStatisticsCells": 5916,
+    "stations": 1479,
+    "towns": 13,
+    "voteCells": 2958
+  },
+  "comparisonOnly": {
+    "precinct-votes-01.json.gz": "16d83d59c0426670c1d504f353b570ab75639c2a0865f1cda5e046a73b8f05b3",
+    "precinct-votes-02.json.gz": "4a60fd07ecdffee37a8d076cba46bbd0e0644e3a6327c1103ef868419dac34b6",
+    "precinct-votes-03.json.gz": "d527d2ad3b4ac60ecd86cfa2be216983935ffb52e106cb329a63d5d7fe5c5dab",
+    "precinct-votes-04.json.gz": "771d2bb520191640dbb88c37b76c9321d47d7cdbdc562e75e8bea26c360a9cb8",
+    "precinct-votes-05.json.gz": "cf7816f5d42b295263543c44be0f436e9f76876b2f2e917901eb35c3a2b0d2a4",
+    "precinct-votes-06.json.gz": "227a13c17e1b3ad4952ce5a25167dcf872c98c7f2e02943764a407e2ab6a72ff",
+    "precinct-votes-07.json.gz": "c722289ea2893d349bce70dc38032508220ca20f7ff9fde56efa8b034d0a9dab",
+    "precinct-votes-08.json.gz": "13f4964642ae5004518426fba15b0019693ce566a26d7ad32dc2604bc49d2af3",
+    "precinct-votes-09.json.gz": "3569cffae0d2e127befe69407a1110870e97315683b869a8b9e0ae8074646c2d",
+    "precinct-votes-10.json.gz": "2fa1be99ed020b1883c3e072e4ad84bb780761c89b7165f5d766eb56ac4ad066",
+    "precinct-votes-11.json.gz": "21c198038d04ba23f4dd8394dc3ed183956ee1995c85128fb8edc0b7be3f7a8b",
+    "precinct-votes-12.json.gz": "cdc291f4c403d61858c129b9598c6db5ee903b91f67f91165106d73b388105f8",
+    "precinct-votes-13.json.gz": "b6c6a8e90817f65539b2e298bc1d8cea9bf35ebf7f7668f442dffda1bb4f6a20"
+  },
+  "countyCode": "68000",
+  "electionDate": "2026-11-28",
+  "existingMappingPR": 787,
+  "nature": "regular",
+  "origin": {
+    "candidateColumnsById": {
+      "mayor:68000:001": {
+        "ballotNumber": 2,
+        "nameOriginal": "張善政",
+        "partyOriginal": "中國國民黨",
+        "sourceExcelColumn": 5
+      },
+      "mayor:68000:002": {
+        "ballotNumber": 1,
+        "nameOriginal": "黃世杰",
+        "partyOriginal": "民主進步黨",
+        "sourceExcelColumn": 4
+      }
+    },
+    "candidateHeaderExcelRow": 3,
+    "member": "全國投開票所一覽表/計票/68000桃園市/縣表3-1-68000(桃園市)-115年桃園市縣市長選舉候選人在各投開票所得票數一覽表.xls",
+    "memberSha256": "f3a06344226c6b43eb98c8e7a6d7b3ee8abe10f0f3eb40f2629073533aef0363",
+    "sheet": "桃園市",
+    "url": "https://vote.cec.gov.tw/home/assets/all.zip",
+    "variantVillageLabels": [],
+    "zipSha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d"
+  },
+  "relatedVillageTasksNoClosure": [
+    "village:2026-mayor-regional:68000:source:2026-mayor:68000:中壢區",
+    "village:2026-mayor-regional:68000:source:2026-mayor:68000:八德區",
+    "village:2026-mayor-regional:68000:source:2026-mayor:68000:大園區",
+    "village:2026-mayor-regional:68000:source:2026-mayor:68000:大溪區",
+    "village:2026-mayor-regional:68000:source:2026-mayor:68000:平鎮區",
+    "village:2026-mayor-regional:68000:source:2026-mayor:68000:復興區",
+    "village:2026-mayor-regional:68000:source:2026-mayor:68000:新屋區",
+    "village:2026-mayor-regional:68000:source:2026-mayor:68000:桃園區",
+    "village:2026-mayor-regional:68000:source:2026-mayor:68000:楊梅區",
+    "village:2026-mayor-regional:68000:source:2026-mayor:68000:蘆竹區",
+    "village:2026-mayor-regional:68000:source:2026-mayor:68000:觀音區",
+    "village:2026-mayor-regional:68000:source:2026-mayor:68000:龍潭區",
+    "village:2026-mayor-regional:68000:source:2026-mayor:68000:龜山區"
+  ],
+  "remaining": [
+    "主 Chat 独立复验及审核；正式逐所清单未接入。",
+    "CEC 的 XLS 与网页同属同一计票体系；不计为独立三源核验。",
+    "不补写村里边界、辖邻或其他票种。"
+  ],
+  "sourceResearchPR": 815,
+  "status": "candidate_only",
+  "supportOnly": {
+    "path": "taoyuan-station-controls.csv.gz",
+    "rows": 1479,
+    "sha256": "b90c967d018771352c7ef54b24dc60cb132b0c4783b1a8426fb40f51600d6350"
+  },
+  "verifiedMain": "85cd1448b198c6e72cd2ccea4ca6fb607c28b547"
+}

@@ -1,0 +1,39 @@
+{
+  "taskId": "village:2026:mayor:68000:official-precinct-candidate-return-completion",
+  "electionDate": "2026-11-28",
+  "countyCode": "68000",
+  "office": "mayor",
+  "electorate": "regional",
+  "scope": [
+    "中壢區",
+    "八德區",
+    "大園區",
+    "大溪區",
+    "平鎮區",
+    "復興區",
+    "新屋區",
+    "桃園區",
+    "楊梅區",
+    "蘆竹區",
+    "觀音區",
+    "龍潭區",
+    "龜山區"
+  ],
+  "fields": [
+    "official_precinct_candidate_votes",
+    "official_precinct_vote_percentage_check",
+    "village_candidate_votes_crosscheck"
+  ],
+  "researchOwner": "蛋卷",
+  "claimedAt": "2026-12-13T05:55:00Z",
+  "baselineMain": "6ed5ae4e350cc8154a275ffd0fd78c9d148b1b0a",
+  "branch": "research/2026-taoyuan-mayor-precinct-candidate-returns",
+  "dependsOnResearchPR": [
+    787
+  ],
+  "status": "ready_for_project_review",
+  "limitations": [
+    "same official reporting chain",
+    "no exact election-day geometry claim"
+  ]
+}
