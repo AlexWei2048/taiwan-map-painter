@@ -1,0 +1,74 @@
+{
+  "archive": {
+    "members": {
+      "elbase.csv": {
+        "archiveMember": "votedata/votedata/voteData/1998縣市議員/區域/elbase.csv",
+        "sha256": "0eca1daad6edd47d40004532c1cbeb439502957f3add17b78cba75603a2b1ba4",
+        "url": "https://data.cec.gov.tw/%E9%81%B8%E8%88%89%E8%B3%87%E6%96%99%E5%BA%AB/votedata.zip"
+      },
+      "elcand.csv": {
+        "archiveMember": "votedata/votedata/voteData/1998縣市議員/區域/elcand.csv",
+        "sha256": "9ba72a0618c2d97f1099294931ef70d1da4c21da57358cbf11aea89a2bea094e",
+        "url": "https://data.cec.gov.tw/%E9%81%B8%E8%88%89%E8%B3%87%E6%96%99%E5%BA%AB/votedata.zip"
+      },
+      "elctks.csv": {
+        "archiveMember": "votedata/votedata/voteData/1998縣市議員/區域/elctks.csv",
+        "sha256": "317030a89b36b359d22ac37b70e5220ce8c4ca9a00309e5ea8fb711e25a99e88",
+        "url": "https://data.cec.gov.tw/%E9%81%B8%E8%88%89%E8%B3%87%E6%96%99%E5%BA%AB/votedata.zip"
+      },
+      "elpaty.csv": {
+        "archiveMember": "votedata/votedata/voteData/1998縣市議員/區域/elpaty.csv",
+        "sha256": "31a46b8519c5dac29e0d8e22967ce71c2cfa0a96c7e9e3e66fa917587413850a",
+        "url": "https://data.cec.gov.tw/%E9%81%B8%E8%88%89%E8%B3%87%E6%96%99%E5%BA%AB/votedata.zip"
+      },
+      "elprof.csv": {
+        "archiveMember": "votedata/votedata/voteData/1998縣市議員/區域/elprof.csv",
+        "sha256": "f0f5de0ca63d0962c9fe31c8d5bd07964c84f77570408047b74d91796e24cefb",
+        "url": "https://data.cec.gov.tw/%E9%81%B8%E8%88%89%E8%B3%87%E6%96%99%E5%BA%AB/votedata.zip"
+      }
+    },
+    "sha256": "84740535b1f4a9a8fec8ebfe8f7577889837b7639cd7f5e40ef8826c6ab2f69a",
+    "url": "https://data.gov.tw/dataset/13119"
+  },
+  "cityGenderReport": {
+    "candidates": {
+      "female": 6,
+      "male": 32,
+      "total": 38
+    },
+    "elected": {
+      "female": 2,
+      "male": 21,
+      "total": 23
+    },
+    "interpretation": "actual elected totals, not quota declaration",
+    "physicalPage": 6,
+    "sha256": "2d5aa67d5893dd7ec816a1f234b8b688546caea0b14f67c951186ef6f59baf99",
+    "url": "https://web.cec.gov.tw/api/file/b1668db6-42b5-4733-ba35-b515a1495c72.pdf"
+  },
+  "formalAsset": "assets/history-local-1998.json",
+  "main": "78c81dac032e9ca11d89b8e4930c516eb1d23344",
+  "matches": {
+    "candidateKeys": 38,
+    "districtToTown": 2,
+    "statisticsCells": 20
+  },
+  "matchingMainAndLiveSha256": "b355cc46b58fb106aeb4d40075918cf000336113e7b4acc91409441b36237072",
+  "outstanding": [
+    "妇保法定席次仍等当届公告，不能用2名实际当选妇女代替。",
+    "区—乡镇一致并非当届逐里法定边界。",
+    "中选会乡镇票末栏标记不能作当选；异常人口/候选人数不导入。"
+  ],
+  "priorCompare": "verify.py independently replayed all retained observations, with only two explicit observed HTML digests in a temporary copy; evidence.json unchanged",
+  "productionPatch": null,
+  "refreshedHTMLBytes": {
+    "cycc5": {
+      "observedSha256": "cd8f194f6ea589de2b7b1a6d4829923dee80cb63b12d0ff1ea6f0433bab3422e",
+      "oldSha256": "111e33906f6edb59122b3eb66a89a4715a5cb8a3ad61c56cf012b774a7ae1230"
+    },
+    "n98": {
+      "observedSha256": "c44576229d93e583a7567e4158a38d32db395175c62f6c657815ae1288850459",
+      "oldSha256": "ec18194c76c40b01b932d53ec6e75f89781af3ad346fb8f43506c69c46988ce1"
+    }
+  }
+}
