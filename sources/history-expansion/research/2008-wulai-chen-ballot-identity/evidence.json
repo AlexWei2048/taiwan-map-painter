@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "scope": "research-only; not for import",
+  "baselineMain": "09200754c2484f4e91abeae33d303229ef0c04bb",
+  "taskIds": [
+    "by:township:2008-05-11:台北县:烏來鄉#tickets"
+  ],
+  "contestId": "by:township:2008-05-11:台北县:烏來鄉",
+  "target": {
+    "name": "陳金明",
+    "field": "gender",
+    "baseline": null,
+    "suggestedValue": null,
+    "verification": "identity_unresolved"
+  },
+  "sources": [
+    {
+      "event": "2008 乌来乡长补选",
+      "kind": "县选委会会议原件",
+      "url": "https://web.cec.gov.tw/api/file/5a5a2412-46b1-44f1-a937-a123ca3c1f3b.pdf",
+      "pdfPages": [
+        2,
+        3
+      ],
+      "sha256": "b5c3c056e10b5882901915afa714a5a2490fb0814eb9afc412069c0a9f3063ba",
+      "transcription": {
+        "name": "陳金明",
+        "approvedCandidates": 4,
+        "explicitGender": null,
+        "disambiguatingIdentity": null
+      },
+      "importable": false
+    },
+    {
+      "event": "2005 台北县第16届议员定期选举，第12选区（山地原住民）",
+      "kind": "县选委会选举公报原件，人工复阅扫描",
+      "url": "https://web.cec.gov.tw/api/file/e9e7466e-d654-4a81-9d0c-68e252ac3b22.pdf",
+      "pdfPages": [
+        1
+      ],
+      "sha256": "0da8d1e3228d8eca5e0e67aa7409ecd01d0d39ce41dd6a7e0a483841e2f26bd6",
+      "transcription": {
+        "number": 1,
+        "name": "陳金明",
+        "gender": "男",
+        "occupationAsPrinted": "公",
+        "biographicalLink": "烏來鄉公所現任秘書"
+      },
+      "importable": false
+    },
+    {
+      "event": "1986 台北县第10届乡镇市长定期选举，乌来乡",
+      "kind": "县选委会结果清册原件，人工复阅扫描；超出补齐范围，仅供排查同名",
+      "url": "https://web.cec.gov.tw/api/file/3cbdb816-c4f3-4807-88f3-d911d88bba6f.pdf",
+      "pdfPages": [
+        5
+      ],
+      "printedPage": 451,
+      "sha256": "790a4ab9bda123ec0dcd08ba177395804acf4ac801e683a091d1637eb9e32da1",
+      "transcription": {
+        "number": 2,
+        "name": "陳金明",
+        "gender": "男"
+      },
+      "importable": false
+    }
+  ],
+  "remaining": [
+    "跨届原件记录的年龄口径未明，不作为身份匹配依据。",
+    "需要 2008 补选候选人公告或公报，取得性别或能唯一串接的履历。",
+    "缺两位姓名、三位落选者得票及全乡四项投票统计。"
+  ]
+}
