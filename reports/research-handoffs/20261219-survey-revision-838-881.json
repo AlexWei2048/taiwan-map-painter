@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "baseMain": "4e27b97291d463f656354af8464131dd88e98e60",
+  "sourcePRs": [
+    {
+      "pr": 838,
+      "head": "3a010f50a593d26e5b0588dd3ef69e74a35f6062",
+      "archivedResearchFiles": 6,
+      "acceptedCatalogRows": 60
+    },
+    {
+      "pr": 881,
+      "head": "81c49de3d8385e2494ce8f0d5dfe52583d4d9333",
+      "archivedResearchFiles": 12,
+      "acceptedCatalogRows": 4
+    }
+  ],
+  "scope": "NLSC surveying catalogue only; these releases neither certify voting-day boundaries nor change election returns",
+  "baselineCatalog": {
+    "path": "assets/village-history/changes-202511-202604.json",
+    "rows": 820,
+    "sameBytesOnMainAndPages": true,
+    "sha256": "13438b679c74ed19cabfd5df6f3d5c13a39cf5b6a7505843ea65571b892f74a1"
+  },
+  "accepted": {
+    "catalogRows": 64,
+    "resultingRows": 884,
+    "byPublicationMonth": {
+      "2026-06": 60,
+      "2026-08": 2,
+      "2026-12": 2
+    },
+    "byCounty": {
+      "高雄市": 35,
+      "新北市": 29
+    },
+    "nameOnly2024IndexRows": 43,
+    "legalEventDatesAdded": 0,
+    "newBoundaries": 0,
+    "pollingPlaceReassignments": 0,
+    "votesAdded": 0
+  },
+  "officialOriginals": [
+    {
+      "release": "2026-06",
+      "surveyDate": "2026-06-24",
+      "publishedDate": "2026-06-30",
+      "sha256": "be6fbcad6fb1106d57bc0cd19ae03a93e9f622d3c29bab01715521eac7c0b89b"
+    },
+    {
+      "release": "2026-08",
+      "surveyDate": "2026-08-17",
+      "publishedDate": "2026-08-26",
+      "sha256": "a9b75bc1a619e6c4902356fff9b94dacfa11bf95c30e373d7cd6d57c20c59bd7"
+    },
+    {
+      "release": "2026-12",
+      "surveyDate": "2026-11-26",
+      "publishedDate": "2026-12-01",
+      "sha256": "b7b5a45910de97de8a51801d1497d8c1d03e81737a1a362c2ca43fe57f8a7bf8"
+    }
+  ],
+  "rawNameVariants": [
+    [
+      "2026-06",
+      1,
+      5,
+      "65000020062",
+      "⾧江里",
+      "長江里"
+    ],
+    [
+      "2026-12",
+      1,
+      1,
+      "65000010055",
+      "⾧壽里",
+      "長壽里"
+    ]
+  ],
+  "replay": [
+    "python3 scripts/build_village_revisions.py --check",
+    "node --test tests/village-election-core.test.cjs"
+  ],
+  "remaining": [
+    "Do not treat any surveying date or release date as a legal effective date.",
+    "New Taipei four voting-day legal boundaries still pending; no verified dated geometries accepted.",
+    "Do not apply neighborhood/legal event entries from #889 to row-level surveying dates."
+  ],
+  "closureApproved": false
+}
