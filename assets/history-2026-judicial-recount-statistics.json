@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "electionDate": "2026-11-28",
+  "version": "court-recount-aggregate-statistics",
+  "companionAsset": "assets/history-2026-readjudicated-results.json",
+  "evidenceCandidate": "eb2360ea39462c3d99118f71d25c70aeae88c940",
+  "records": [
+    {
+      "contestId": "council:66000:04",
+      "scope": "district",
+      "authority": "司法机关",
+      "statistics": {
+        "invalidVotes": 1806
+      },
+      "source": {
+        "url": "https://www.judicial.gov.tw/tw/dl-280296-d2f4bc81eb57409a81a5ba14933cbb98.html#page=2",
+        "locator": "physical page 2, item 10"
+      },
+      "ballotsCast": null,
+      "lowerLevelReturns": null
+    },
+    {
+      "contestId": "mayor:10015",
+      "scope": "county",
+      "authority": "司法机关",
+      "statistics": {
+        "invalidVotes": 2993
+      },
+      "source": {
+        "url": "https://www.judicial.gov.tw/tw/cp-1888-1667962-d4251-1.html",
+        "locator": "section 2, items 1 and 6"
+      },
+      "ballotsCast": null,
+      "lowerLevelReturns": null
+    }
+  ],
+  "limits": [
+    "只列法院明示的统计，不作为中选会重行审定票数。",
+    "不把候选人票数与无效票相加当成重计实投；不补乡镇、村里或逐所数值。",
+    "2026-11-28 初次开票资料维持原样。"
+  ]
+}

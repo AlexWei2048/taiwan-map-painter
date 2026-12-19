@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "main": "a83edaddbd2cb2bfaf13c78a5f20a12f1431d65f",
+  "referenceAsset": "assets/history-2026-readjudicated-results.json",
+  "status": "candidate only, court statistics separated from CEC published candidate decisions",
+  "candidates": [
+    {
+      "researchPR": 887,
+      "researchHead": "7d7a5c86ae17c80e75f9a9f0e57c304c9015242b",
+      "key": "council:66000:04",
+      "rows": 9,
+      "initialValidControl": 116834,
+      "recountCandidateSumControl": 116833,
+      "cecReadjudicatedVotesAlreadyPublished": true,
+      "cecPublishedTurnout": null,
+      "scope": "district",
+      "court": {
+        "url": "https://www.judicial.gov.tw/tw/dl-280296-d2f4bc81eb57409a81a5ba14933cbb98.html#page=2",
+        "locator": "physical page 2, item 10",
+        "priorResearchHash": "432984f740a4eced0e66adf154da068cd7a58ebdb0471a66d375d88d17711d19",
+        "recheckedText": true,
+        "invalidVotes": 1806,
+        "ballotsCast": null,
+        "precinctRows": null
+      },
+      "arithmeticOnlyDifferenceFromInitialCast": 15
+    },
+    {
+      "researchPR": 883,
+      "researchHead": "e3dae281e87b31b8e69bb6e4733c61bbc16a3884",
+      "key": "mayor:10015",
+      "rows": 4,
+      "initialValidControl": 167302,
+      "recountCandidateSumControl": 166961,
+      "cecReadjudicatedVotesAlreadyPublished": true,
+      "cecPublishedTurnout": null,
+      "scope": "county",
+      "court": {
+        "url": "https://www.judicial.gov.tw/tw/cp-1888-1667962-d4251-1.html",
+        "locator": "section 2, items 1 and 6",
+        "recheckedText": true,
+        "invalidVotes": 2993,
+        "unclaimedBallots": 94498,
+        "stationsReviewed": 344,
+        "ballotsCast": null,
+        "precinctRows": null
+      },
+      "arithmeticOnlyUnclassifiedRemainder": 20
+    }
+  ],
+  "douliu": {
+    "scope": "city",
+    "officialInitialSource": "https://vote.cec.gov.tw/2026-local/zh-TW/TD/10009000100000000.html",
+    "openingVotes": [
+      21952,
+      14745,
+      21979
+    ],
+    "openingMargin": 27,
+    "recountCompletedReported": "2026-12-16",
+    "courtProcedureSource": "https://www.judicial.gov.tw/tw/cp-1888-1658716-5fe41-1.html",
+    "recountProcessCorroboration": "https://news.pts.org.tw/article/840357",
+    "officialRecountVotes": null,
+    "conditions": "wait for signed or published official court or county election commission results; candidate self-tally not a substitute"
+  },
+  "limits": "Only the two court-published invalid-ballot counts are proposed as separately labelled jurisdiction facts. No new candidate votes or derived turnout, lower-level assignment, correction to opening tables or closure.",
+  "closureApproved": false
+}
