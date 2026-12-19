@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "scope": "election notice issue dates only",
+  "base": "3d79b2305e41689e5ecccac28a366079d7091e3a",
+  "researchHeads": [
+    {
+      "pr": 440,
+      "head": "9128ea69dbd01c1e58d05417fd60905bb246d369"
+    },
+    {
+      "pr": 446,
+      "head": "6b6b3c80fff5006e8a855af67b643b916b8286be"
+    }
+  ],
+  "claims": [
+    {
+      "id": "by:council:2000-04-08:台东县:10",
+      "pollDate": "2000-04-08",
+      "announcementDate": "2000-02-20"
+    },
+    {
+      "id": "by:council:1999-09-26:屏东县:9",
+      "pollDate": "1999-09-26",
+      "announcementDate": "1999-08-20"
+    },
+    {
+      "id": "by:council:1999-09-26:屏东县:8",
+      "pollDate": "1999-09-26",
+      "announcementDate": "1999-08-20"
+    },
+    {
+      "id": "by:council:1999-09-26:屏东县:7",
+      "pollDate": "1999-09-26",
+      "announcementDate": "1999-08-20"
+    },
+    {
+      "id": "by:council:1999-09-26:屏东县:5",
+      "pollDate": "1999-09-26",
+      "announcementDate": "1999-08-20"
+    },
+    {
+      "id": "by:council:1999-06-26:台东县:2",
+      "pollDate": "1999-06-26",
+      "announcementDate": "1999-05-10"
+    }
+  ],
+  "evidence": {
+    "url": "https://web.cec.gov.tw/api/file/e1ab8c94-5361-44bf-b117-38ad84ba29d1.pdf#page=11",
+    "sha256": "fcc68b05c414ec379e6b49debeefe487faa97fab38541d10f81a5d495a47671e",
+    "pdfPage": 11,
+    "kind": "Central Election Commission official chronology; known original fingerprint from #1090 and previous replay. It is not the signed notices or elected-names attachments.",
+    "issuer": "臺灣省選舉委員會",
+    "chronologyProof": "https://github.com/AlexWei2048/taiwan-map-painter/pull/1090"
+  },
+  "scopeCheck": {
+    "unchanged": 167,
+    "changed": 6,
+    "distinctNoticeActs": 3,
+    "scope": "only additions to source_notes and catalogVerification.electionNotice",
+    "resultChanged": false,
+    "closed": false
+  },
+  "directReplay": {
+    "url": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=11",
+    "sha256": "c22cc82f0875d83306c447569aae12cc9336f31f581175dcc1013d395749b81e",
+    "pdfPage": 11,
+    "matches": "Three issue dates and three poll dates exact; Pingtung is one combined notice for four districts.",
+    "sameInstitutionEdition": true,
+    "previousEditionThisRun": "reading web page worked; direct file timed out; known fingerprint from prior verification"
+  }
+}
