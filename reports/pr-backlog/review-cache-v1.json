@@ -9768,6 +9768,129 @@
       }
     },
     {
+      "number": 835,
+      "head": "7ce208e7132b67cd88bebeed953a8f4cfa1ca4b0",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex 授权的唯一正式发布执行者）",
+      "reviewId": "20261219-835-published-neighborhood-parts",
+      "reviewedAtMain": "b7e0be3afbff75d1de4978380f3077dfa78ede0b",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "village-scope:2026:65000:pr835:original-listed-parts-only"
+      ],
+      "remaining": [],
+      "exclusions": [
+        "仅批准固定研究头原件列明的邻级局部关系。法定所辖、精确地界、跨年可比性、历史配票均不在研究交付范围。"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "0f6eed30a1c8fa68f9da6d9c4cde258162e55e67",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "reports/research-handoffs/2026-new-taipei-tamsui-official-neighborhood-crosswalk.md",
+          "blob": "463c8541a7775918dcb09282b741548bd47aa791",
+          "kind": "audit"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-new-taipei-tamsui-official-neighborhood-crosswalk/election-comparability-evidence.json",
+          "blob": "e7aac7a39ecd0643a540c6bc3d3af07aadbaf842",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-new-taipei-tamsui-official-neighborhood-crosswalk/fetch-inputs.sh",
+          "blob": "f44e132b702ffa4cc4f6916cb99117ae3a639fb0",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-new-taipei-tamsui-official-neighborhood-crosswalk/metrics.json",
+          "blob": "a0f06c767ac9241b86770bea2bd3cfc8ac561293",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-new-taipei-tamsui-official-neighborhood-crosswalk/reference-inputs.tsv",
+          "blob": "e0a7c3ba9ad9b3312e53b968f3792bc28eaff219",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-new-taipei-tamsui-official-neighborhood-crosswalk/tamsui-observed-neighborhood-crosswalk.json",
+          "blob": "8249995e794915b9bec42d372f9bbfdef12a5d64",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-new-taipei-tamsui-official-neighborhood-crosswalk/verify-tamsui.py",
+          "blob": "0d26f4ebeb5583fd06d7f77ece3dbe559eb2a628",
+          "kind": "evidence"
+        },
+        {
+          "path": "assets/village-geography.json",
+          "blob": "60f68f69b0eafc8e94fc0bb3bd5a6e1d50327d81",
+          "kind": "production"
+        },
+        {
+          "path": "reports/research-handoffs/20261218-835-837-neighborhood-acceptance.json",
+          "blob": "c2ca4856baf780a12c23315d7527980564573532",
+          "kind": "audit"
+        },
+        {
+          "path": "history-villages.js",
+          "blob": "fef6d176072167e439664dbcd4e79d94c42a711a",
+          "kind": "runtime"
+        }
+      ],
+      "release": {
+        "releasePR": 1048,
+        "releaseHead": "756fe52e328bafa420d510682f361935b1cf5ef5",
+        "mergeSha": "5a280897e064896c8b6e1b631aa995c6a030e021",
+        "regressionRun": 50231396488,
+        "visualRun": 50231396417,
+        "pagesRun": 50232566558,
+        "verifyLiveRun": 50232567932
+      },
+      "review": {
+        "scopeProof": "reports/research-handoffs/20261218-835-837-neighborhood-acceptance.json",
+        "netNew": 0,
+        "previouslyPublishedRelations": 70,
+        "archiveFilesExact": 7,
+        "currentPagesVerifyLiveRun": 50488939794,
+        "currentByteMatchCount": 4
+      }
+    },
+    {
       "number": 836,
       "head": "c107d99dd050536813d3e066e232322f0bff6a9c",
       "reviewActor": "main-chat",
@@ -9895,6 +10018,124 @@
         "scopeProof": "reports/pr-backlog/20261219-pr847-pr850-pr853-pr842-pr836-scope.json",
         "netNew": 0,
         "previouslyPublishedRelations": 155
+      }
+    },
+    {
+      "number": 837,
+      "head": "43ad7c4ee1ecc4427ed52206f487a8044775ce48",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex 授权的唯一正式发布执行者）",
+      "reviewId": "20261219-837-published-neighborhood-parts",
+      "reviewedAtMain": "b7e0be3afbff75d1de4978380f3077dfa78ede0b",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "village-scope:2026:65000:pr837:original-listed-parts-only"
+      ],
+      "remaining": [],
+      "exclusions": [
+        "仅批准固定研究头原件列明的邻级局部关系。法定所辖、精确地界、跨年可比性、历史配票均不在研究交付范围。"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "0f6eed30a1c8fa68f9da6d9c4cde258162e55e67",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "reports/research-handoffs/2026-new-taipei-banqiao-sanchong-official-neighborhood-transfers.md",
+          "blob": "25f502c632e507edd4f570b33d671592cb63160f",
+          "kind": "audit"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-new-taipei-banqiao-sanchong-official-neighborhood-transfers/documented-partial-neighborhood-transfers.json",
+          "blob": "2828b1bb0ad219e2d93934d40407ca045a80b9db",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-new-taipei-banqiao-sanchong-official-neighborhood-transfers/fetch-inputs.sh",
+          "blob": "f44e132b702ffa4cc4f6916cb99117ae3a639fb0",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-new-taipei-banqiao-sanchong-official-neighborhood-transfers/metrics.json",
+          "blob": "072ec16d2f10ad6bf1da0b490a6e07c4a48b281a",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-new-taipei-banqiao-sanchong-official-neighborhood-transfers/reference-inputs.tsv",
+          "blob": "f1631963743bfae329971178c4c6be0583532fa3",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-new-taipei-banqiao-sanchong-official-neighborhood-transfers/verify-boundary.py",
+          "blob": "5ccec310bf57c2806689c520821f9c2d89083326",
+          "kind": "evidence"
+        },
+        {
+          "path": "assets/village-geography.json",
+          "blob": "60f68f69b0eafc8e94fc0bb3bd5a6e1d50327d81",
+          "kind": "production"
+        },
+        {
+          "path": "reports/research-handoffs/20261218-835-837-neighborhood-acceptance.json",
+          "blob": "c2ca4856baf780a12c23315d7527980564573532",
+          "kind": "audit"
+        },
+        {
+          "path": "history-villages.js",
+          "blob": "fef6d176072167e439664dbcd4e79d94c42a711a",
+          "kind": "runtime"
+        }
+      ],
+      "release": {
+        "releasePR": 1048,
+        "releaseHead": "756fe52e328bafa420d510682f361935b1cf5ef5",
+        "mergeSha": "5a280897e064896c8b6e1b631aa995c6a030e021",
+        "regressionRun": 50231396488,
+        "visualRun": 50231396417,
+        "pagesRun": 50232566558,
+        "verifyLiveRun": 50232567932
+      },
+      "review": {
+        "scopeProof": "reports/research-handoffs/20261218-835-837-neighborhood-acceptance.json",
+        "netNew": 0,
+        "previouslyPublishedRelations": 2,
+        "archiveFilesExact": 6,
+        "currentPagesVerifyLiveRun": 50488939794,
+        "currentByteMatchCount": 4
       }
     },
     {
