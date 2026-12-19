@@ -11550,6 +11550,656 @@
         "scopeProof": "reports/pr-backlog/20261219-pr851-pr860-pr854-pr857-pr861-scope.json",
         "netNew": 0
       }
+    },
+    {
+      "number": 847,
+      "head": "17dbd3956f73fe53f19a8af15c6352ff23a99ad4",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex 授权的唯一正式发布执行者）",
+      "reviewId": "20261219-847-published-local-neighbor-evidence",
+      "reviewedAtMain": "47ae62b08f412048885e16f7fa0962b9307cf404",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "village-scope:2026:64000:pr847:original-listed-parts-only"
+      ],
+      "remaining": [],
+      "exclusions": [
+        "只涵盖研究 PR 明确交付且已在线核验的原件列示范围。准确历史边界、法定投开票所辖区和票数分配独立追踪，不属于本回执。"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "kind": "rule",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "kind": "rule",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "kind": "rule",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "kind": "rule",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "path": "docs/release-process.md",
+          "kind": "rule",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "kind": "rule",
+          "blob": "0f6eed30a1c8fa68f9da6d9c4cde258162e55e67"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "kind": "rule",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "path": "reports/research-handoffs/2026-kaohsiung-zuoying-gaotie-neighborhood-crosswalk.md",
+          "kind": "audit",
+          "blob": "23056aac9ec9dece04c10d2fa76d366eabd94012"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-gaotie-neighborhood-crosswalk/crosswalk.json",
+          "kind": "evidence",
+          "blob": "2dfe8ebd3bf8fef8ebd99f439191084f07dd52d5"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-gaotie-neighborhood-crosswalk/fetch-inputs.sh",
+          "kind": "evidence",
+          "blob": "f44e132b702ffa4cc4f6916cb99117ae3a639fb0"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-gaotie-neighborhood-crosswalk/metrics.json",
+          "kind": "evidence",
+          "blob": "3574d3cd749a95c445c131bfa9d39b280241023e"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-gaotie-neighborhood-crosswalk/reference-inputs.tsv",
+          "kind": "evidence",
+          "blob": "4edcba2ecf7d2a2f2fc05629f1b0b4e5897a5ab5"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-gaotie-neighborhood-crosswalk/verify.py",
+          "kind": "evidence",
+          "blob": "cb637ca02ba16ce0ac0ac4dc858a8c3357158941"
+        },
+        {
+          "path": "reports/research-handoffs/20261219-847-gaotie-neighborhood-acceptance.json",
+          "kind": "audit",
+          "blob": "d7bb4d081610c7ed8d9485ccda6f529f8e4f1c93"
+        },
+        {
+          "path": "assets/village-geography.json",
+          "kind": "production",
+          "blob": "f0d4e684f63601ae7296c9adc36c17e9d5db2926"
+        },
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "blob": "fef6d176072167e439664dbcd4e79d94c42a711a"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261219-pr847-pr850-pr853-pr842-pr836-scope.json",
+          "blob": "6e4dbc135f4328e82b94b95ae80fb29b3f9790ae"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261219-pr847-pr850-pr853-pr842-pr836-scope.py",
+          "blob": "df131bf24b6ef3f418d9f3b6582e711a10dc42b7"
+        }
+      ],
+      "release": {
+        "releasePR": 1091,
+        "releaseHead": "ec881c9d3a466a2df84273472973929aa9527e73",
+        "mergeSha": "fb73cdcfbbbe37dfe2a56bdef854b345e0d1ea45",
+        "regressionRun": 50438605638,
+        "visualRun": 50438605651,
+        "pagesRun": 50440764839,
+        "verifyLiveRun": 50440765409
+      },
+      "review": {
+        "scopeProof": "reports/pr-backlog/20261219-pr847-pr850-pr853-pr842-pr836-scope.json",
+        "netNew": 0,
+        "previouslyPublishedRelations": 21
+      }
+    },
+    {
+      "number": 850,
+      "head": "06d183f7d691e69ca3aa4d7c1f73b130fe1df259",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex 授权的唯一正式发布执行者）",
+      "reviewId": "20261219-850-published-local-neighbor-evidence",
+      "reviewedAtMain": "47ae62b08f412048885e16f7fa0962b9307cf404",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "village-scope:2026:64000:pr850:original-listed-parts-only"
+      ],
+      "remaining": [],
+      "exclusions": [
+        "只涵盖研究 PR 明确交付且已在线核验的原件列示范围。准确历史边界、法定投开票所辖区和票数分配独立追踪，不属于本回执。"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "kind": "rule",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "kind": "rule",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "kind": "rule",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "kind": "rule",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "path": "docs/release-process.md",
+          "kind": "rule",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "kind": "rule",
+          "blob": "0f6eed30a1c8fa68f9da6d9c4cde258162e55e67"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "kind": "rule",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "path": "reports/research-handoffs/2026-kaohsiung-zuoying-chongsheng-zhongbei-neighborhood-crosswalk.md",
+          "kind": "audit",
+          "blob": "4ad519974559112eaf83e79105773e256557f874"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-chongsheng-zhongbei-neighborhood-crosswalk/crosswalk.json",
+          "kind": "evidence",
+          "blob": "b08da70488f0f403ffbac4e2e3b541666c47879a"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-chongsheng-zhongbei-neighborhood-crosswalk/fetch-inputs.sh",
+          "kind": "evidence",
+          "blob": "8db5c13c916790b1f65e364f95abdedc26b0132f"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-chongsheng-zhongbei-neighborhood-crosswalk/metrics.json",
+          "kind": "evidence",
+          "blob": "d9167225c4445dd1ac2dd2f984104977c79d6dec"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-chongsheng-zhongbei-neighborhood-crosswalk/reference-inputs.tsv",
+          "kind": "evidence",
+          "blob": "14c69a69f373ebd12b0c03827e0cb631094428b7"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-chongsheng-zhongbei-neighborhood-crosswalk/transcribed-headings.json",
+          "kind": "evidence",
+          "blob": "5ac6c78353ea49929c1dabaa47daedef48a9b6ec"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-chongsheng-zhongbei-neighborhood-crosswalk/verify.py",
+          "kind": "evidence",
+          "blob": "3c2ec502423ca508e6e2aec56a4e538024a30cea"
+        },
+        {
+          "path": "reports/research-handoffs/20261219-850-zuoying-original-header-replay.json",
+          "kind": "audit",
+          "blob": "aa9d2f158295b3a7b08785ca19a62e5d225ddc1f"
+        },
+        {
+          "path": "assets/village-geography.json",
+          "kind": "production",
+          "blob": "f0d4e684f63601ae7296c9adc36c17e9d5db2926"
+        },
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "blob": "fef6d176072167e439664dbcd4e79d94c42a711a"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261219-pr847-pr850-pr853-pr842-pr836-scope.json",
+          "blob": "6e4dbc135f4328e82b94b95ae80fb29b3f9790ae"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261219-pr847-pr850-pr853-pr842-pr836-scope.py",
+          "blob": "df131bf24b6ef3f418d9f3b6582e711a10dc42b7"
+        }
+      ],
+      "release": {
+        "releasePR": 1096,
+        "releaseHead": "23bfda0d8f000c2e1c6fb9609689a131c5d34954",
+        "mergeSha": "e532ff1255a2c45684da533960e21bab74e6518c",
+        "regressionRun": 50451484179,
+        "visualRun": 50451484185,
+        "pagesRun": 50452767255,
+        "verifyLiveRun": 50452768672
+      },
+      "review": {
+        "scopeProof": "reports/pr-backlog/20261219-pr847-pr850-pr853-pr842-pr836-scope.json",
+        "netNew": 0,
+        "previouslyPublishedRelations": 28
+      }
+    },
+    {
+      "number": 853,
+      "head": "0c7d7a20b4322c063eaa3211f1a238e33e6c2f35",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex 授权的唯一正式发布执行者）",
+      "reviewId": "20261219-853-published-local-neighbor-evidence",
+      "reviewedAtMain": "47ae62b08f412048885e16f7fa0962b9307cf404",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "village-scope:2026:64000:pr853:original-listed-parts-only"
+      ],
+      "remaining": [],
+      "exclusions": [
+        "只涵盖研究 PR 明确交付且已在线核验的原件列示范围。准确历史边界、法定投开票所辖区和票数分配独立追踪，不属于本回执。"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "kind": "rule",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "kind": "rule",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "kind": "rule",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "kind": "rule",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "path": "docs/release-process.md",
+          "kind": "rule",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "kind": "rule",
+          "blob": "0f6eed30a1c8fa68f9da6d9c4cde258162e55e67"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "kind": "rule",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-furong-neighborhood-crosswalk/CHECKSUMS.sha256",
+          "kind": "evidence",
+          "blob": "1bc5aaa34ca1afa332b0ac67ad602783619ca984"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-furong-neighborhood-crosswalk/HANDOFF.md",
+          "kind": "evidence",
+          "blob": "f18cd8d5a7af495b77db5d12b141c92a015f0448"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-furong-neighborhood-crosswalk/crosswalk.json",
+          "kind": "evidence",
+          "blob": "9258d91957d052b37267043d2d090339820f63ce"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-furong-neighborhood-crosswalk/fetch-inputs.sh",
+          "kind": "evidence",
+          "blob": "8db5c13c916790b1f65e364f95abdedc26b0132f"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-furong-neighborhood-crosswalk/metrics.json",
+          "kind": "evidence",
+          "blob": "d59dde29624f1daced9dea73f5adb25d4840ea78"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-furong-neighborhood-crosswalk/reference-inputs.tsv",
+          "kind": "evidence",
+          "blob": "643c9d0dc0a92f23554ad3cdf68dbfc6b07c8711"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-furong-neighborhood-crosswalk/transcribed-headings.json",
+          "kind": "evidence",
+          "blob": "94921b77bbf10e251032e1be994a999fce0c3af9"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-furong-neighborhood-crosswalk/verify.py",
+          "kind": "evidence",
+          "blob": "3c2ec502423ca508e6e2aec56a4e538024a30cea"
+        },
+        {
+          "path": "reports/research-handoffs/20261219-853-zuoying-furong-replay.json",
+          "kind": "audit",
+          "blob": "acd9807be77a9dc628499004836ab2baa59da67c"
+        },
+        {
+          "path": "assets/village-geography.json",
+          "kind": "production",
+          "blob": "f0d4e684f63601ae7296c9adc36c17e9d5db2926"
+        },
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "blob": "fef6d176072167e439664dbcd4e79d94c42a711a"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261219-pr847-pr850-pr853-pr842-pr836-scope.json",
+          "blob": "6e4dbc135f4328e82b94b95ae80fb29b3f9790ae"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261219-pr847-pr850-pr853-pr842-pr836-scope.py",
+          "blob": "df131bf24b6ef3f418d9f3b6582e711a10dc42b7"
+        }
+      ],
+      "release": {
+        "releasePR": 1106,
+        "releaseHead": "52cb6b23a4abffa468f91bec12d7f09b688e7bf1",
+        "mergeSha": "93d801aa15af5302e6406ce9bb8232b00037272d",
+        "regressionRun": 50479787879,
+        "visualRun": 50479787851,
+        "pagesRun": 50480658101,
+        "verifyLiveRun": 50480659396
+      },
+      "review": {
+        "scopeProof": "reports/pr-backlog/20261219-pr847-pr850-pr853-pr842-pr836-scope.json",
+        "netNew": 0,
+        "previouslyPublishedRelations": 25
+      }
+    },
+    {
+      "number": 842,
+      "head": "e3179f91ab4c30084ecdcc1f757b8102469bfd8b",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex 授权的唯一正式发布执行者）",
+      "reviewId": "20261219-842-published-local-neighbor-evidence",
+      "reviewedAtMain": "47ae62b08f412048885e16f7fa0962b9307cf404",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "village-scope:2026:64000:pr842:original-listed-parts-only"
+      ],
+      "remaining": [],
+      "exclusions": [
+        "只涵盖研究 PR 明确交付且已在线核验的原件列示范围。准确历史边界、法定投开票所辖区和票数分配独立追踪，不属于本回执。"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "kind": "rule",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "kind": "rule",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "kind": "rule",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "kind": "rule",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "path": "docs/release-process.md",
+          "kind": "rule",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "kind": "rule",
+          "blob": "0f6eed30a1c8fa68f9da6d9c4cde258162e55e67"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "kind": "rule",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "path": "reports/research-handoffs/2026-kaohsiung-namaxia-official-neighborhood-crosswalk.md",
+          "kind": "audit",
+          "blob": "c78c5bc29f6cf3addc9151e78406a13c48430615"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-namaxia-official-neighborhood-crosswalk/fetch-inputs.sh",
+          "kind": "evidence",
+          "blob": "f44e132b702ffa4cc4f6916cb99117ae3a639fb0"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-namaxia-official-neighborhood-crosswalk/metrics.json",
+          "kind": "evidence",
+          "blob": "8d7e8a92ae1b13a0958f9920c73c7fc6ac5d6bce"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-namaxia-official-neighborhood-crosswalk/neighborhood-observed-crosswalk.json",
+          "kind": "evidence",
+          "blob": "399aa44e49ae12f6e248c031273f098b3e4a5363"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-namaxia-official-neighborhood-crosswalk/reference-inputs.tsv",
+          "kind": "evidence",
+          "blob": "5ec515484a571fd38fb25ae57dbe932022fef610"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-namaxia-official-neighborhood-crosswalk/verify-namaxia.py",
+          "kind": "evidence",
+          "blob": "7d2343920e343054d593755885d57e527567f665"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-namasia-neighborhood-split/namaxia-corrected-neighborhood-locators.json",
+          "kind": "evidence",
+          "blob": "7d2b79d94586d7af5d304248a9ae576733a7fa1e"
+        },
+        {
+          "path": "reports/research-handoffs/20261218-842-889-namaxia-header-correction.json",
+          "kind": "audit",
+          "blob": "f6472f7518a93783b8ce0ec23ea5e055dfa45b70"
+        },
+        {
+          "path": "assets/village-geography.json",
+          "kind": "production",
+          "blob": "f0d4e684f63601ae7296c9adc36c17e9d5db2926"
+        },
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "blob": "fef6d176072167e439664dbcd4e79d94c42a711a"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261219-pr847-pr850-pr853-pr842-pr836-scope.json",
+          "blob": "6e4dbc135f4328e82b94b95ae80fb29b3f9790ae"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261219-pr847-pr850-pr853-pr842-pr836-scope.py",
+          "blob": "df131bf24b6ef3f418d9f3b6582e711a10dc42b7"
+        }
+      ],
+      "release": {
+        "releasePR": 1053,
+        "releaseHead": "272170600f8f8b7fb119d0e8839ba6d9bcecd6cb",
+        "mergeSha": "276c27b0626ef9f3568b77430d2347efcbbdc724",
+        "regressionRun": 50257048326,
+        "visualRun": 50257048344,
+        "pagesRun": 50258376305,
+        "verifyLiveRun": 50258378232
+      },
+      "review": {
+        "scopeProof": "reports/pr-backlog/20261219-pr847-pr850-pr853-pr842-pr836-scope.json",
+        "netNew": 0,
+        "previouslyPublishedRelations": 7
+      }
+    },
+    {
+      "number": 836,
+      "head": "c107d99dd050536813d3e066e232322f0bff6a9c",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex 授权的唯一正式发布执行者）",
+      "reviewId": "20261219-836-published-local-neighbor-evidence",
+      "reviewedAtMain": "47ae62b08f412048885e16f7fa0962b9307cf404",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "village-scope:2026:65000:pr836:original-listed-parts-only"
+      ],
+      "remaining": [],
+      "exclusions": [
+        "只涵盖研究 PR 明确交付且已在线核验的原件列示范围。准确历史边界、法定投开票所辖区和票数分配独立追踪，不属于本回执。"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "kind": "rule",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "kind": "rule",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "kind": "rule",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "kind": "rule",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "path": "docs/release-process.md",
+          "kind": "rule",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "kind": "rule",
+          "blob": "0f6eed30a1c8fa68f9da6d9c4cde258162e55e67"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "kind": "rule",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "path": "reports/research-handoffs/2026-new-taipei-linkou-official-neighborhood-crosswalk.md",
+          "kind": "audit",
+          "blob": "79339f467c1230593279a27ab482c4e95a27205a"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-new-taipei-linkou-official-neighborhood-crosswalk/election-comparability-evidence.json",
+          "kind": "evidence",
+          "blob": "643f26fe0fe5c2e61fda79e09fda6e3285e961d7"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-new-taipei-linkou-official-neighborhood-crosswalk/fetch-inputs.sh",
+          "kind": "evidence",
+          "blob": "f44e132b702ffa4cc4f6916cb99117ae3a639fb0"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-new-taipei-linkou-official-neighborhood-crosswalk/linkou-observed-neighborhood-crosswalk.json",
+          "kind": "evidence",
+          "blob": "34f47604a848195c67fb9491cc2bd910f501337e"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-new-taipei-linkou-official-neighborhood-crosswalk/metrics.json",
+          "kind": "evidence",
+          "blob": "241f5e2c661d234a9bdfd1824545716a7e8438ec"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-new-taipei-linkou-official-neighborhood-crosswalk/reference-inputs.tsv",
+          "kind": "evidence",
+          "blob": "c8723691adf779aae727b778fe55129919dca6f3"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-new-taipei-linkou-official-neighborhood-crosswalk/verify-linkou.py",
+          "kind": "evidence",
+          "blob": "a1cd9e4b9db8c78d611a5ed63cf717c7ce671796"
+        },
+        {
+          "path": "reports/research-handoffs/20261218-836-linkou-neighborhood-replay.json",
+          "kind": "audit",
+          "blob": "eeca35fef2de95a0ac7c51e4c057fb0e3c0b90b1"
+        },
+        {
+          "path": "assets/village-geography.json",
+          "kind": "production",
+          "blob": "f0d4e684f63601ae7296c9adc36c17e9d5db2926"
+        },
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "blob": "fef6d176072167e439664dbcd4e79d94c42a711a"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261219-pr847-pr850-pr853-pr842-pr836-scope.json",
+          "blob": "6e4dbc135f4328e82b94b95ae80fb29b3f9790ae"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261219-pr847-pr850-pr853-pr842-pr836-scope.py",
+          "blob": "df131bf24b6ef3f418d9f3b6582e711a10dc42b7"
+        }
+      ],
+      "release": {
+        "releasePR": 1049,
+        "releaseHead": "79db6b0286043175ee10e7256bb0717ae0a62dc0",
+        "mergeSha": "a3c98d4bc26530f6eda06f34801d99e30fb13664",
+        "regressionRun": 50236093049,
+        "visualRun": 50236093000,
+        "pagesRun": 50240395746,
+        "verifyLiveRun": 50240397460
+      },
+      "review": {
+        "scopeProof": "reports/pr-backlog/20261219-pr847-pr850-pr853-pr842-pr836-scope.json",
+        "netNew": 0,
+        "previouslyPublishedRelations": 155
+      }
     }
   ],
   "migrationNote": "Batch2 candidate after #982 live verification; two prior scopes refreshed, two partial indigenous station scopes added, preserve remaining tasks.; the two #982 station scopes use the exact new runtime blobs, independently reviewed as reporting-only changes and tested by stage run 49599152892. All four retain remaining work."

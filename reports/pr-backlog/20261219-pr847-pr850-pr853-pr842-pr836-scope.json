@@ -1,0 +1,1990 @@
+{
+  "schemaVersion": 1,
+  "verifiedAtMain": "47ae62b08f412048885e16f7fa0962b9307cf404",
+  "newBallotValues": 0,
+  "newGeography": 0,
+  "totalPublishedRelations": 236,
+  "scopes": [
+    {
+      "number": 847,
+      "scopeRows": 21,
+      "distinctEvidencePages": 112,
+      "archives": 6,
+      "locator": "sources/history-expansion/research/2026-kaohsiung-zuoying-gaotie-neighborhood-crosswalk/crosswalk.json",
+      "locatorBlob": "2dfe8ebd3bf8fef8ebd99f439191084f07dd52d5",
+      "audit": "reports/research-handoffs/20261219-847-gaotie-neighborhood-acceptance.json",
+      "head": "17dbd3956f73fe53f19a8af15c6352ff23a99ad4",
+      "release": {
+        "releasePR": 1091,
+        "releaseHead": "ec881c9d3a466a2df84273472973929aa9527e73",
+        "mergeSha": "fb73cdcfbbbe37dfe2a56bdef854b345e0d1ea45",
+        "regressionRun": 50438605638,
+        "visualRun": 50438605651,
+        "pagesRun": 50440764839,
+        "verifyLiveRun": 50440765409
+      },
+      "scope": "only listed neighborhood portions",
+      "voteAllocation": false,
+      "exactGeometry": false,
+      "legalPrecinctMapping": false,
+      "formalField": "zuoyingGaotieNeighborhoodTransferEvidence",
+      "relationKeys": [
+        [
+          "菜公里",
+          21,
+          "高鐵里",
+          1
+        ],
+        [
+          "菜公里",
+          22,
+          "高鐵里",
+          3
+        ],
+        [
+          "菜公里",
+          23,
+          "高鐵里",
+          4
+        ],
+        [
+          "菜公里",
+          23,
+          "高鐵里",
+          9
+        ],
+        [
+          "菜公里",
+          24,
+          "高鐵里",
+          7
+        ],
+        [
+          "菜公里",
+          25,
+          "高鐵里",
+          6
+        ],
+        [
+          "菜公里",
+          26,
+          "高鐵里",
+          12
+        ],
+        [
+          "菜公里",
+          27,
+          "高鐵里",
+          10
+        ],
+        [
+          "菜公里",
+          28,
+          "高鐵里",
+          13
+        ],
+        [
+          "菜公里",
+          29,
+          "高鐵里",
+          14
+        ],
+        [
+          "菜公里",
+          29,
+          "高鐵里",
+          19
+        ],
+        [
+          "菜公里",
+          30,
+          "高鐵里",
+          19
+        ],
+        [
+          "菜公里",
+          31,
+          "高鐵里",
+          17
+        ],
+        [
+          "菜公里",
+          33,
+          "高鐵里",
+          15
+        ],
+        [
+          "菜公里",
+          34,
+          "高鐵里",
+          16
+        ],
+        [
+          "菜公里",
+          35,
+          "高鐵里",
+          11
+        ],
+        [
+          "菜公里",
+          36,
+          "高鐵里",
+          5
+        ],
+        [
+          "菜公里",
+          37,
+          "高鐵里",
+          8
+        ],
+        [
+          "菜公里",
+          37,
+          "高鐵里",
+          9
+        ],
+        [
+          "菜公里",
+          38,
+          "高鐵里",
+          2
+        ],
+        [
+          "菜公里",
+          62,
+          "高鐵里",
+          18
+        ]
+      ],
+      "boundDependencies": [
+        {
+          "path": "AGENTS.md",
+          "kind": "rule",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "kind": "rule",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "kind": "rule",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "kind": "rule",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "path": "docs/release-process.md",
+          "kind": "rule",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "kind": "rule",
+          "blob": "0f6eed30a1c8fa68f9da6d9c4cde258162e55e67"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "kind": "rule",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "path": "reports/research-handoffs/2026-kaohsiung-zuoying-gaotie-neighborhood-crosswalk.md",
+          "kind": "audit",
+          "blob": "23056aac9ec9dece04c10d2fa76d366eabd94012"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-gaotie-neighborhood-crosswalk/crosswalk.json",
+          "kind": "evidence",
+          "blob": "2dfe8ebd3bf8fef8ebd99f439191084f07dd52d5"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-gaotie-neighborhood-crosswalk/fetch-inputs.sh",
+          "kind": "evidence",
+          "blob": "f44e132b702ffa4cc4f6916cb99117ae3a639fb0"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-gaotie-neighborhood-crosswalk/metrics.json",
+          "kind": "evidence",
+          "blob": "3574d3cd749a95c445c131bfa9d39b280241023e"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-gaotie-neighborhood-crosswalk/reference-inputs.tsv",
+          "kind": "evidence",
+          "blob": "4edcba2ecf7d2a2f2fc05629f1b0b4e5897a5ab5"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-gaotie-neighborhood-crosswalk/verify.py",
+          "kind": "evidence",
+          "blob": "cb637ca02ba16ce0ac0ac4dc858a8c3357158941"
+        },
+        {
+          "path": "reports/research-handoffs/20261219-847-gaotie-neighborhood-acceptance.json",
+          "kind": "audit",
+          "blob": "d7bb4d081610c7ed8d9485ccda6f529f8e4f1c93"
+        },
+        {
+          "path": "assets/village-geography.json",
+          "kind": "production",
+          "blob": "f0d4e684f63601ae7296c9adc36c17e9d5db2926"
+        },
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "blob": "fef6d176072167e439664dbcd4e79d94c42a711a"
+        }
+      ]
+    },
+    {
+      "number": 850,
+      "scopeRows": 28,
+      "distinctEvidencePages": 35,
+      "archives": 7,
+      "locator": "sources/history-expansion/research/2026-kaohsiung-zuoying-chongsheng-zhongbei-neighborhood-crosswalk/crosswalk.json",
+      "locatorBlob": "b08da70488f0f403ffbac4e2e3b541666c47879a",
+      "audit": "reports/research-handoffs/20261219-850-zuoying-original-header-replay.json",
+      "head": "06d183f7d691e69ca3aa4d7c1f73b130fe1df259",
+      "release": {
+        "releasePR": 1096,
+        "releaseHead": "23bfda0d8f000c2e1c6fb9609689a131c5d34954",
+        "mergeSha": "e532ff1255a2c45684da533960e21bab74e6518c",
+        "regressionRun": 50451484179,
+        "visualRun": 50451484185,
+        "pagesRun": 50452767255,
+        "verifyLiveRun": 50452768672
+      },
+      "scope": "only listed neighborhood portions",
+      "voteAllocation": false,
+      "exactGeometry": false,
+      "legalPrecinctMapping": false,
+      "formalField": "zuoyingChongshengZhongbeiNeighborhoodTransferEvidence",
+      "relationKeys": [
+        [
+          "中北里",
+          10,
+          "中北里",
+          4
+        ],
+        [
+          "中北里",
+          11,
+          "中北里",
+          5
+        ],
+        [
+          "中北里",
+          12,
+          "中北里",
+          6
+        ],
+        [
+          "中北里",
+          13,
+          "中北里",
+          7
+        ],
+        [
+          "中北里",
+          3,
+          "中北里",
+          1
+        ],
+        [
+          "中北里",
+          6,
+          "中北里",
+          2
+        ],
+        [
+          "中北里",
+          7,
+          "中北里",
+          3
+        ],
+        [
+          "中南里",
+          1,
+          "中北里",
+          12
+        ],
+        [
+          "中南里",
+          10,
+          "中北里",
+          8
+        ],
+        [
+          "中南里",
+          2,
+          "中北里",
+          10
+        ],
+        [
+          "中南里",
+          3,
+          "中北里",
+          11
+        ],
+        [
+          "中南里",
+          6,
+          "中北里",
+          13
+        ],
+        [
+          "中南里",
+          8,
+          "中北里",
+          14
+        ],
+        [
+          "中南里",
+          9,
+          "中北里",
+          9
+        ],
+        [
+          "尾南里",
+          9,
+          "尾南里",
+          13
+        ],
+        [
+          "聖南里",
+          10,
+          "崇聖里",
+          6
+        ],
+        [
+          "聖南里",
+          2,
+          "崇聖里",
+          1
+        ],
+        [
+          "聖南里",
+          3,
+          "崇聖里",
+          2
+        ],
+        [
+          "聖南里",
+          4,
+          "崇聖里",
+          3
+        ],
+        [
+          "聖南里",
+          5,
+          "崇聖里",
+          4
+        ],
+        [
+          "聖南里",
+          9,
+          "崇聖里",
+          5
+        ],
+        [
+          "聖后里",
+          13,
+          "聖后里",
+          3
+        ],
+        [
+          "聖后里",
+          6,
+          "聖后里",
+          3
+        ],
+        [
+          "聖西里",
+          1,
+          "崇聖里",
+          7
+        ],
+        [
+          "聖西里",
+          10,
+          "崇聖里",
+          11
+        ],
+        [
+          "聖西里",
+          3,
+          "崇聖里",
+          8
+        ],
+        [
+          "聖西里",
+          6,
+          "崇聖里",
+          9
+        ],
+        [
+          "聖西里",
+          7,
+          "崇聖里",
+          10
+        ]
+      ],
+      "boundDependencies": [
+        {
+          "path": "AGENTS.md",
+          "kind": "rule",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "kind": "rule",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "kind": "rule",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "kind": "rule",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "path": "docs/release-process.md",
+          "kind": "rule",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "kind": "rule",
+          "blob": "0f6eed30a1c8fa68f9da6d9c4cde258162e55e67"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "kind": "rule",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "path": "reports/research-handoffs/2026-kaohsiung-zuoying-chongsheng-zhongbei-neighborhood-crosswalk.md",
+          "kind": "audit",
+          "blob": "4ad519974559112eaf83e79105773e256557f874"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-chongsheng-zhongbei-neighborhood-crosswalk/crosswalk.json",
+          "kind": "evidence",
+          "blob": "b08da70488f0f403ffbac4e2e3b541666c47879a"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-chongsheng-zhongbei-neighborhood-crosswalk/fetch-inputs.sh",
+          "kind": "evidence",
+          "blob": "8db5c13c916790b1f65e364f95abdedc26b0132f"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-chongsheng-zhongbei-neighborhood-crosswalk/metrics.json",
+          "kind": "evidence",
+          "blob": "d9167225c4445dd1ac2dd2f984104977c79d6dec"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-chongsheng-zhongbei-neighborhood-crosswalk/reference-inputs.tsv",
+          "kind": "evidence",
+          "blob": "14c69a69f373ebd12b0c03827e0cb631094428b7"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-chongsheng-zhongbei-neighborhood-crosswalk/transcribed-headings.json",
+          "kind": "evidence",
+          "blob": "5ac6c78353ea49929c1dabaa47daedef48a9b6ec"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-chongsheng-zhongbei-neighborhood-crosswalk/verify.py",
+          "kind": "evidence",
+          "blob": "3c2ec502423ca508e6e2aec56a4e538024a30cea"
+        },
+        {
+          "path": "reports/research-handoffs/20261219-850-zuoying-original-header-replay.json",
+          "kind": "audit",
+          "blob": "aa9d2f158295b3a7b08785ca19a62e5d225ddc1f"
+        },
+        {
+          "path": "assets/village-geography.json",
+          "kind": "production",
+          "blob": "f0d4e684f63601ae7296c9adc36c17e9d5db2926"
+        },
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "blob": "fef6d176072167e439664dbcd4e79d94c42a711a"
+        }
+      ]
+    },
+    {
+      "number": 853,
+      "scopeRows": 25,
+      "distinctEvidencePages": 132,
+      "archives": 8,
+      "locator": "reports/research-handoffs/20261219-853-zuoying-furong-replay.json",
+      "locatorBlob": "acd9807be77a9dc628499004836ab2baa59da67c",
+      "audit": "reports/research-handoffs/20261219-853-zuoying-furong-replay.json",
+      "head": "0c7d7a20b4322c063eaa3211f1a238e33e6c2f35",
+      "release": {
+        "releasePR": 1106,
+        "releaseHead": "52cb6b23a4abffa468f91bec12d7f09b688e7bf1",
+        "mergeSha": "93d801aa15af5302e6406ce9bb8232b00037272d",
+        "regressionRun": 50479787879,
+        "visualRun": 50479787851,
+        "pagesRun": 50480658101,
+        "verifyLiveRun": 50480659396
+      },
+      "scope": "only listed neighborhood portions",
+      "voteAllocation": false,
+      "exactGeometry": false,
+      "legalPrecinctMapping": false,
+      "formalField": "zuoyingFurongNeighborhoodTransferEvidence",
+      "relationKeys": [
+        [
+          "福山里",
+          16,
+          "福榮里",
+          16
+        ],
+        [
+          "福山里",
+          17,
+          "福榮里",
+          17
+        ],
+        [
+          "福山里",
+          18,
+          "福榮里",
+          18
+        ],
+        [
+          "福山里",
+          19,
+          "福榮里",
+          19
+        ],
+        [
+          "福山里",
+          20,
+          "福榮里",
+          12
+        ],
+        [
+          "福山里",
+          21,
+          "福榮里",
+          21
+        ],
+        [
+          "福山里",
+          22,
+          "福榮里",
+          22
+        ],
+        [
+          "福山里",
+          23,
+          "福榮里",
+          13
+        ],
+        [
+          "福山里",
+          24,
+          "福榮里",
+          9
+        ],
+        [
+          "福山里",
+          38,
+          "福榮里",
+          10
+        ],
+        [
+          "福山里",
+          39,
+          "福榮里",
+          7
+        ],
+        [
+          "福山里",
+          40,
+          "福榮里",
+          6
+        ],
+        [
+          "福山里",
+          41,
+          "福榮里",
+          1
+        ],
+        [
+          "福山里",
+          42,
+          "福榮里",
+          2
+        ],
+        [
+          "福山里",
+          43,
+          "福榮里",
+          3
+        ],
+        [
+          "福山里",
+          43,
+          "福榮里",
+          4
+        ],
+        [
+          "福山里",
+          50,
+          "福榮里",
+          5
+        ],
+        [
+          "福山里",
+          51,
+          "福榮里",
+          15
+        ],
+        [
+          "福山里",
+          52,
+          "福榮里",
+          20
+        ],
+        [
+          "福山里",
+          53,
+          "福榮里",
+          24
+        ],
+        [
+          "福山里",
+          63,
+          "福榮里",
+          11
+        ],
+        [
+          "福山里",
+          67,
+          "福榮里",
+          14
+        ],
+        [
+          "福山里",
+          70,
+          "福榮里",
+          4
+        ],
+        [
+          "福山里",
+          72,
+          "福榮里",
+          23
+        ],
+        [
+          "福山里",
+          75,
+          "福榮里",
+          8
+        ]
+      ],
+      "boundDependencies": [
+        {
+          "path": "AGENTS.md",
+          "kind": "rule",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "kind": "rule",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "kind": "rule",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "kind": "rule",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "path": "docs/release-process.md",
+          "kind": "rule",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "kind": "rule",
+          "blob": "0f6eed30a1c8fa68f9da6d9c4cde258162e55e67"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "kind": "rule",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-furong-neighborhood-crosswalk/CHECKSUMS.sha256",
+          "kind": "evidence",
+          "blob": "1bc5aaa34ca1afa332b0ac67ad602783619ca984"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-furong-neighborhood-crosswalk/HANDOFF.md",
+          "kind": "evidence",
+          "blob": "f18cd8d5a7af495b77db5d12b141c92a015f0448"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-furong-neighborhood-crosswalk/crosswalk.json",
+          "kind": "evidence",
+          "blob": "9258d91957d052b37267043d2d090339820f63ce"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-furong-neighborhood-crosswalk/fetch-inputs.sh",
+          "kind": "evidence",
+          "blob": "8db5c13c916790b1f65e364f95abdedc26b0132f"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-furong-neighborhood-crosswalk/metrics.json",
+          "kind": "evidence",
+          "blob": "d59dde29624f1daced9dea73f5adb25d4840ea78"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-furong-neighborhood-crosswalk/reference-inputs.tsv",
+          "kind": "evidence",
+          "blob": "643c9d0dc0a92f23554ad3cdf68dbfc6b07c8711"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-furong-neighborhood-crosswalk/transcribed-headings.json",
+          "kind": "evidence",
+          "blob": "94921b77bbf10e251032e1be994a999fce0c3af9"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-furong-neighborhood-crosswalk/verify.py",
+          "kind": "evidence",
+          "blob": "3c2ec502423ca508e6e2aec56a4e538024a30cea"
+        },
+        {
+          "path": "reports/research-handoffs/20261219-853-zuoying-furong-replay.json",
+          "kind": "audit",
+          "blob": "acd9807be77a9dc628499004836ab2baa59da67c"
+        },
+        {
+          "path": "assets/village-geography.json",
+          "kind": "production",
+          "blob": "f0d4e684f63601ae7296c9adc36c17e9d5db2926"
+        },
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "blob": "fef6d176072167e439664dbcd4e79d94c42a711a"
+        }
+      ]
+    },
+    {
+      "number": 842,
+      "scopeRows": 7,
+      "distinctEvidencePages": 11,
+      "archives": 6,
+      "locator": "sources/history-expansion/research/2026-namasia-neighborhood-split/namaxia-corrected-neighborhood-locators.json",
+      "locatorBlob": "7d2b79d94586d7af5d304248a9ae576733a7fa1e",
+      "audit": "reports/research-handoffs/20261218-842-889-namaxia-header-correction.json",
+      "head": "e3179f91ab4c30084ecdcc1f757b8102469bfd8b",
+      "release": {
+        "releasePR": 1053,
+        "releaseHead": "272170600f8f8b7fb119d0e8839ba6d9bcecd6cb",
+        "mergeSha": "276c27b0626ef9f3568b77430d2347efcbbdc724",
+        "regressionRun": 50257048326,
+        "visualRun": 50257048344,
+        "pagesRun": 50258376305,
+        "verifyLiveRun": 50258378232
+      },
+      "scope": "only listed neighborhood portions",
+      "voteAllocation": false,
+      "exactGeometry": false,
+      "legalPrecinctMapping": false,
+      "formalField": "namaxiaNeighborhoodTransferEvidence",
+      "relationKeys": [
+        [
+          "達卡努瓦里",
+          3,
+          "瑪星哈蘭里",
+          4
+        ],
+        [
+          "達卡努瓦里",
+          3,
+          "達卡努瓦里",
+          4
+        ],
+        [
+          "達卡努瓦里",
+          4,
+          "瑪星哈蘭里",
+          1
+        ],
+        [
+          "達卡努瓦里",
+          5,
+          "瑪星哈蘭里",
+          2
+        ],
+        [
+          "達卡努瓦里",
+          6,
+          "瑪星哈蘭里",
+          3
+        ],
+        [
+          "達卡努瓦里",
+          7,
+          "瑪星哈蘭里",
+          4
+        ],
+        [
+          "達卡努瓦里",
+          8,
+          "達卡努瓦里",
+          5
+        ]
+      ],
+      "boundDependencies": [
+        {
+          "path": "AGENTS.md",
+          "kind": "rule",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "kind": "rule",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "kind": "rule",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "kind": "rule",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "path": "docs/release-process.md",
+          "kind": "rule",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "kind": "rule",
+          "blob": "0f6eed30a1c8fa68f9da6d9c4cde258162e55e67"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "kind": "rule",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "path": "reports/research-handoffs/2026-kaohsiung-namaxia-official-neighborhood-crosswalk.md",
+          "kind": "audit",
+          "blob": "c78c5bc29f6cf3addc9151e78406a13c48430615"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-namaxia-official-neighborhood-crosswalk/fetch-inputs.sh",
+          "kind": "evidence",
+          "blob": "f44e132b702ffa4cc4f6916cb99117ae3a639fb0"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-namaxia-official-neighborhood-crosswalk/metrics.json",
+          "kind": "evidence",
+          "blob": "8d7e8a92ae1b13a0958f9920c73c7fc6ac5d6bce"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-namaxia-official-neighborhood-crosswalk/neighborhood-observed-crosswalk.json",
+          "kind": "evidence",
+          "blob": "399aa44e49ae12f6e248c031273f098b3e4a5363"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-namaxia-official-neighborhood-crosswalk/reference-inputs.tsv",
+          "kind": "evidence",
+          "blob": "5ec515484a571fd38fb25ae57dbe932022fef610"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-namaxia-official-neighborhood-crosswalk/verify-namaxia.py",
+          "kind": "evidence",
+          "blob": "7d2343920e343054d593755885d57e527567f665"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-namasia-neighborhood-split/namaxia-corrected-neighborhood-locators.json",
+          "kind": "evidence",
+          "blob": "7d2b79d94586d7af5d304248a9ae576733a7fa1e"
+        },
+        {
+          "path": "reports/research-handoffs/20261218-842-889-namaxia-header-correction.json",
+          "kind": "audit",
+          "blob": "f6472f7518a93783b8ce0ec23ea5e055dfa45b70"
+        },
+        {
+          "path": "assets/village-geography.json",
+          "kind": "production",
+          "blob": "f0d4e684f63601ae7296c9adc36c17e9d5db2926"
+        },
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "blob": "fef6d176072167e439664dbcd4e79d94c42a711a"
+        }
+      ]
+    },
+    {
+      "number": 836,
+      "scopeRows": 155,
+      "distinctEvidencePages": 13,
+      "archives": 7,
+      "locator": "sources/history-expansion/research/2026-new-taipei-linkou-official-neighborhood-crosswalk/linkou-observed-neighborhood-crosswalk.json",
+      "locatorBlob": "34f47604a848195c67fb9491cc2bd910f501337e",
+      "audit": "reports/research-handoffs/20261218-836-linkou-neighborhood-replay.json",
+      "head": "c107d99dd050536813d3e066e232322f0bff6a9c",
+      "release": {
+        "releasePR": 1049,
+        "releaseHead": "79db6b0286043175ee10e7256bb0717ae0a62dc0",
+        "mergeSha": "a3c98d4bc26530f6eda06f34801d99e30fb13664",
+        "regressionRun": 50236093049,
+        "visualRun": 50236093000,
+        "pagesRun": 50240395746,
+        "verifyLiveRun": 50240397460
+      },
+      "scope": "only listed neighborhood portions",
+      "voteAllocation": false,
+      "exactGeometry": false,
+      "legalPrecinctMapping": false,
+      "formalField": "linkouNeighborhoodTransferEvidence",
+      "relationKeys": [
+        [
+          "南勢里",
+          1,
+          "南勢里",
+          1
+        ],
+        [
+          "南勢里",
+          1,
+          "南勢里",
+          3
+        ],
+        [
+          "南勢里",
+          10,
+          "南勢里",
+          6
+        ],
+        [
+          "南勢里",
+          10,
+          "南勢里",
+          7
+        ],
+        [
+          "南勢里",
+          11,
+          "南勢里",
+          4
+        ],
+        [
+          "南勢里",
+          11,
+          "南勢里",
+          5
+        ],
+        [
+          "南勢里",
+          11,
+          "南勢里",
+          7
+        ],
+        [
+          "南勢里",
+          12,
+          "南勢里",
+          10
+        ],
+        [
+          "南勢里",
+          12,
+          "南勢里",
+          8
+        ],
+        [
+          "南勢里",
+          12,
+          "南勢里",
+          9
+        ],
+        [
+          "南勢里",
+          13,
+          "新林里",
+          1
+        ],
+        [
+          "南勢里",
+          14,
+          "新林里",
+          2
+        ],
+        [
+          "南勢里",
+          14,
+          "新林里",
+          3
+        ],
+        [
+          "南勢里",
+          15,
+          "新林里",
+          4
+        ],
+        [
+          "南勢里",
+          16,
+          "新林里",
+          5
+        ],
+        [
+          "南勢里",
+          16,
+          "新林里",
+          6
+        ],
+        [
+          "南勢里",
+          16,
+          "新林里",
+          7
+        ],
+        [
+          "南勢里",
+          16,
+          "新林里",
+          8
+        ],
+        [
+          "南勢里",
+          17,
+          "新林里",
+          8
+        ],
+        [
+          "南勢里",
+          18,
+          "新林里",
+          9
+        ],
+        [
+          "南勢里",
+          19,
+          "新林里",
+          10
+        ],
+        [
+          "南勢里",
+          19,
+          "新林里",
+          11
+        ],
+        [
+          "南勢里",
+          2,
+          "南勢里",
+          2
+        ],
+        [
+          "南勢里",
+          2,
+          "南勢里",
+          4
+        ],
+        [
+          "南勢里",
+          20,
+          "新林里",
+          12
+        ],
+        [
+          "南勢里",
+          20,
+          "新林里",
+          13
+        ],
+        [
+          "南勢里",
+          20,
+          "新林里",
+          15
+        ],
+        [
+          "南勢里",
+          20,
+          "新林里",
+          16
+        ],
+        [
+          "南勢里",
+          21,
+          "新林里",
+          14
+        ],
+        [
+          "南勢里",
+          22,
+          "新林里",
+          17
+        ],
+        [
+          "南勢里",
+          22,
+          "新林里",
+          18
+        ],
+        [
+          "南勢里",
+          23,
+          "新林里",
+          18
+        ],
+        [
+          "南勢里",
+          23,
+          "新林里",
+          19
+        ],
+        [
+          "南勢里",
+          24,
+          "新林里",
+          19
+        ],
+        [
+          "南勢里",
+          24,
+          "新林里",
+          20
+        ],
+        [
+          "南勢里",
+          25,
+          "新林里",
+          20
+        ],
+        [
+          "南勢里",
+          25,
+          "新林里",
+          21
+        ],
+        [
+          "南勢里",
+          26,
+          "新林里",
+          22
+        ],
+        [
+          "南勢里",
+          27,
+          "新林里",
+          23
+        ],
+        [
+          "南勢里",
+          28,
+          "力行里",
+          7
+        ],
+        [
+          "南勢里",
+          28,
+          "力行里",
+          8
+        ],
+        [
+          "南勢里",
+          29,
+          "力行里",
+          4
+        ],
+        [
+          "南勢里",
+          29,
+          "力行里",
+          5
+        ],
+        [
+          "南勢里",
+          29,
+          "力行里",
+          6
+        ],
+        [
+          "南勢里",
+          3,
+          "南勢里",
+          3
+        ],
+        [
+          "南勢里",
+          30,
+          "力行里",
+          1
+        ],
+        [
+          "南勢里",
+          30,
+          "力行里",
+          2
+        ],
+        [
+          "南勢里",
+          31,
+          "力行里",
+          2
+        ],
+        [
+          "南勢里",
+          31,
+          "力行里",
+          3
+        ],
+        [
+          "南勢里",
+          32,
+          "力行里",
+          16
+        ],
+        [
+          "南勢里",
+          32,
+          "力行里",
+          17
+        ],
+        [
+          "南勢里",
+          32,
+          "力行里",
+          18
+        ],
+        [
+          "南勢里",
+          32,
+          "力行里",
+          19
+        ],
+        [
+          "南勢里",
+          32,
+          "力行里",
+          20
+        ],
+        [
+          "南勢里",
+          32,
+          "力行里",
+          21
+        ],
+        [
+          "南勢里",
+          32,
+          "力行里",
+          23
+        ],
+        [
+          "南勢里",
+          33,
+          "力行里",
+          14
+        ],
+        [
+          "南勢里",
+          33,
+          "力行里",
+          15
+        ],
+        [
+          "南勢里",
+          34,
+          "力行里",
+          12
+        ],
+        [
+          "南勢里",
+          34,
+          "力行里",
+          13
+        ],
+        [
+          "南勢里",
+          34,
+          "力行里",
+          14
+        ],
+        [
+          "南勢里",
+          35,
+          "力行里",
+          23
+        ],
+        [
+          "南勢里",
+          36,
+          "力行里",
+          22
+        ],
+        [
+          "南勢里",
+          37,
+          "力行里",
+          22
+        ],
+        [
+          "南勢里",
+          38,
+          "力行里",
+          24
+        ],
+        [
+          "南勢里",
+          38,
+          "力行里",
+          25
+        ],
+        [
+          "南勢里",
+          39,
+          "力行里",
+          11
+        ],
+        [
+          "南勢里",
+          39,
+          "力行里",
+          9
+        ],
+        [
+          "南勢里",
+          4,
+          "南勢里",
+          12
+        ],
+        [
+          "南勢里",
+          4,
+          "南勢里",
+          2
+        ],
+        [
+          "南勢里",
+          4,
+          "南勢里",
+          4
+        ],
+        [
+          "南勢里",
+          40,
+          "力行里",
+          10
+        ],
+        [
+          "南勢里",
+          5,
+          "南勢里",
+          12
+        ],
+        [
+          "南勢里",
+          5,
+          "南勢里",
+          13
+        ],
+        [
+          "南勢里",
+          6,
+          "南勢里",
+          15
+        ],
+        [
+          "南勢里",
+          6,
+          "南勢里",
+          16
+        ],
+        [
+          "南勢里",
+          7,
+          "南勢里",
+          11
+        ],
+        [
+          "南勢里",
+          7,
+          "南勢里",
+          13
+        ],
+        [
+          "南勢里",
+          7,
+          "南勢里",
+          14
+        ],
+        [
+          "南勢里",
+          8,
+          "南勢里",
+          10
+        ],
+        [
+          "南勢里",
+          8,
+          "南勢里",
+          8
+        ],
+        [
+          "南勢里",
+          9,
+          "南勢里",
+          6
+        ],
+        [
+          "湖南里",
+          1,
+          "湖南里",
+          1
+        ],
+        [
+          "湖南里",
+          10,
+          "文湖里",
+          10
+        ],
+        [
+          "湖南里",
+          10,
+          "文湖里",
+          11
+        ],
+        [
+          "湖南里",
+          10,
+          "文湖里",
+          12
+        ],
+        [
+          "湖南里",
+          10,
+          "文湖里",
+          9
+        ],
+        [
+          "湖南里",
+          11,
+          "文湖里",
+          7
+        ],
+        [
+          "湖南里",
+          12,
+          "文湖里",
+          8
+        ],
+        [
+          "湖南里",
+          13,
+          "文湖里",
+          3
+        ],
+        [
+          "湖南里",
+          14,
+          "文湖里",
+          4
+        ],
+        [
+          "湖南里",
+          15,
+          "文湖里",
+          1
+        ],
+        [
+          "湖南里",
+          16,
+          "文湖里",
+          2
+        ],
+        [
+          "湖南里",
+          17,
+          "文湖里",
+          5
+        ],
+        [
+          "湖南里",
+          18,
+          "文湖里",
+          6
+        ],
+        [
+          "湖南里",
+          19,
+          "頭湖里",
+          1
+        ],
+        [
+          "湖南里",
+          19,
+          "頭湖里",
+          2
+        ],
+        [
+          "湖南里",
+          2,
+          "湖南里",
+          2
+        ],
+        [
+          "湖南里",
+          2,
+          "湖南里",
+          9
+        ],
+        [
+          "湖南里",
+          20,
+          "頭湖里",
+          3
+        ],
+        [
+          "湖南里",
+          21,
+          "頭湖里",
+          4
+        ],
+        [
+          "湖南里",
+          21,
+          "頭湖里",
+          5
+        ],
+        [
+          "湖南里",
+          22,
+          "頭湖里",
+          6
+        ],
+        [
+          "湖南里",
+          22,
+          "頭湖里",
+          7
+        ],
+        [
+          "湖南里",
+          23,
+          "頭湖里",
+          8
+        ],
+        [
+          "湖南里",
+          24,
+          "湖南里",
+          16
+        ],
+        [
+          "湖南里",
+          24,
+          "湖南里",
+          17
+        ],
+        [
+          "湖南里",
+          25,
+          "湖南里",
+          16
+        ],
+        [
+          "湖南里",
+          25,
+          "湖南里",
+          17
+        ],
+        [
+          "湖南里",
+          26,
+          "湖南里",
+          15
+        ],
+        [
+          "湖南里",
+          27,
+          "湖南里",
+          14
+        ],
+        [
+          "湖南里",
+          28,
+          "湖南里",
+          11
+        ],
+        [
+          "湖南里",
+          28,
+          "湖南里",
+          12
+        ],
+        [
+          "湖南里",
+          28,
+          "湖南里",
+          13
+        ],
+        [
+          "湖南里",
+          29,
+          "湖南里",
+          11
+        ],
+        [
+          "湖南里",
+          29,
+          "頭湖里",
+          12
+        ],
+        [
+          "湖南里",
+          29,
+          "頭湖里",
+          13
+        ],
+        [
+          "湖南里",
+          3,
+          "湖南里",
+          3
+        ],
+        [
+          "湖南里",
+          3,
+          "湖南里",
+          5
+        ],
+        [
+          "湖南里",
+          30,
+          "頭湖里",
+          11
+        ],
+        [
+          "湖南里",
+          31,
+          "頭湖里",
+          10
+        ],
+        [
+          "湖南里",
+          31,
+          "頭湖里",
+          9
+        ],
+        [
+          "湖南里",
+          32,
+          "文湖里",
+          20
+        ],
+        [
+          "湖南里",
+          33,
+          "文湖里",
+          19
+        ],
+        [
+          "湖南里",
+          33,
+          "文湖里",
+          24
+        ],
+        [
+          "湖南里",
+          33,
+          "文湖里",
+          25
+        ],
+        [
+          "湖南里",
+          34,
+          "文湖里",
+          24
+        ],
+        [
+          "湖南里",
+          34,
+          "文湖里",
+          25
+        ],
+        [
+          "湖南里",
+          34,
+          "文湖里",
+          26
+        ],
+        [
+          "湖南里",
+          35,
+          "文湖里",
+          26
+        ],
+        [
+          "湖南里",
+          36,
+          "文湖里",
+          26
+        ],
+        [
+          "湖南里",
+          36,
+          "文湖里",
+          27
+        ],
+        [
+          "湖南里",
+          37,
+          "文湖里",
+          13
+        ],
+        [
+          "湖南里",
+          38,
+          "文湖里",
+          14
+        ],
+        [
+          "湖南里",
+          39,
+          "文湖里",
+          15
+        ],
+        [
+          "湖南里",
+          4,
+          "湖南里",
+          4
+        ],
+        [
+          "湖南里",
+          40,
+          "文湖里",
+          16
+        ],
+        [
+          "湖南里",
+          41,
+          "文湖里",
+          17
+        ],
+        [
+          "湖南里",
+          42,
+          "文湖里",
+          18
+        ],
+        [
+          "湖南里",
+          43,
+          "文湖里",
+          21
+        ],
+        [
+          "湖南里",
+          44,
+          "文湖里",
+          22
+        ],
+        [
+          "湖南里",
+          45,
+          "文湖里",
+          22
+        ],
+        [
+          "湖南里",
+          46,
+          "文湖里",
+          22
+        ],
+        [
+          "湖南里",
+          47,
+          "文湖里",
+          23
+        ],
+        [
+          "湖南里",
+          48,
+          "文湖里",
+          23
+        ],
+        [
+          "湖南里",
+          5,
+          "湖南里",
+          5
+        ],
+        [
+          "湖南里",
+          6,
+          "湖南里",
+          6
+        ],
+        [
+          "湖南里",
+          7,
+          "湖南里",
+          7
+        ],
+        [
+          "湖南里",
+          8,
+          "湖南里",
+          10
+        ],
+        [
+          "湖南里",
+          8,
+          "湖南里",
+          8
+        ],
+        [
+          "湖南里",
+          9,
+          "湖南里",
+          18
+        ],
+        [
+          "湖南里",
+          9,
+          "湖南里",
+          19
+        ],
+        [
+          "湖南里",
+          9,
+          "湖南里",
+          20
+        ],
+        [
+          "湖南里",
+          9,
+          "湖南里",
+          21
+        ],
+        [
+          "湖南里",
+          9,
+          "湖南里",
+          22
+        ]
+      ],
+      "boundDependencies": [
+        {
+          "path": "AGENTS.md",
+          "kind": "rule",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "kind": "rule",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "kind": "rule",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "kind": "rule",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "path": "docs/release-process.md",
+          "kind": "rule",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "kind": "rule",
+          "blob": "0f6eed30a1c8fa68f9da6d9c4cde258162e55e67"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "kind": "rule",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "path": "reports/research-handoffs/2026-new-taipei-linkou-official-neighborhood-crosswalk.md",
+          "kind": "audit",
+          "blob": "79339f467c1230593279a27ab482c4e95a27205a"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-new-taipei-linkou-official-neighborhood-crosswalk/election-comparability-evidence.json",
+          "kind": "evidence",
+          "blob": "643f26fe0fe5c2e61fda79e09fda6e3285e961d7"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-new-taipei-linkou-official-neighborhood-crosswalk/fetch-inputs.sh",
+          "kind": "evidence",
+          "blob": "f44e132b702ffa4cc4f6916cb99117ae3a639fb0"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-new-taipei-linkou-official-neighborhood-crosswalk/linkou-observed-neighborhood-crosswalk.json",
+          "kind": "evidence",
+          "blob": "34f47604a848195c67fb9491cc2bd910f501337e"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-new-taipei-linkou-official-neighborhood-crosswalk/metrics.json",
+          "kind": "evidence",
+          "blob": "241f5e2c661d234a9bdfd1824545716a7e8438ec"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-new-taipei-linkou-official-neighborhood-crosswalk/reference-inputs.tsv",
+          "kind": "evidence",
+          "blob": "c8723691adf779aae727b778fe55129919dca6f3"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-new-taipei-linkou-official-neighborhood-crosswalk/verify-linkou.py",
+          "kind": "evidence",
+          "blob": "a1cd9e4b9db8c78d611a5ed63cf717c7ce671796"
+        },
+        {
+          "path": "reports/research-handoffs/20261218-836-linkou-neighborhood-replay.json",
+          "kind": "audit",
+          "blob": "eeca35fef2de95a0ac7c51e4c057fb0e3c0b90b1"
+        },
+        {
+          "path": "assets/village-geography.json",
+          "kind": "production",
+          "blob": "f0d4e684f63601ae7296c9adc36c17e9d5db2926"
+        },
+        {
+          "path": "history-villages.js",
+          "kind": "runtime",
+          "blob": "fef6d176072167e439664dbcd4e79d94c42a711a"
+        }
+      ]
+    }
+  ]
+}
