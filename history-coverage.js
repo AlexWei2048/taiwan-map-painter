@@ -944,6 +944,15 @@ function appendTaoyuanEarly(out,a,reference=null,normalize=defaultNorm){
   row.centralEarlySections=[...(row.centralEarlySections||[]),{title:'1990年龟山乡长选举投票统计（区志表3-7）',headers:['乡镇','选举人数','投票人数','有效票','无效票'],rows:[[normalize(g.town),...fields.map(f=>s[f])]],links:[['龟山区志第16页',p.url+'#page='+p.pdf_page]]}];
   for(const e of [row,out.all])e.metrics.push(m('statistics','龟山乡区志四项投票统计',4,4));
  }
+ if(out.office==='township'&&a.luzhu_township_electorate){
+  const l=a.luzhu_township_electorate,p=l.source,v=l.statistics;
+  if(l.date!=='1990-01-20'||l.county!==a.historical_county||l.town!=='蘆竹鄉'||l.office!==out.office||l.nature!=='regular'||l.scope!=='town'||
+     p?.pdf_page!==5||p.table!=='4-2'||p.sha256!=='7a05de4b9dd18c4c416c774e93c815dc0c532f58bdbe42c4c3d4b183b2bdc166'||
+     typeof p.url!=='string'||!p.url.startsWith('https://ws.tycg.gov.tw/Download.ashx?')||
+     Object.keys(v||{}).join(',')!=='registered_voters'||v.registered_voters!==32083)bad();
+  row.centralEarlySections=[...(row.centralEarlySections||[]),{title:'1990年芦竹乡长选举：已核选举人数',headers:['乡镇','选举人数','资料口径'],rows:[[normalize(l.town),v.registered_voters,'其余票务三项原印有1票差异，暂不填入']],links:[['芦竹乡统计要览表4-2',p.url+'#page='+p.pdf_page]]}];
+  for(const e of [row,out.all])e.metrics.push(m('statistics','芦竹乡投票统计（仅选举人数已核）',1,4));
+ }
  for(const e of [row,out.all]){e.metrics.push(metric);e.coverageNotes.push(note);e.verificationReports.push(taoyuanEarlyPath);}
  return {...out,counties:[...out.counties.filter(x=>x.county!==county),row]};
 }
