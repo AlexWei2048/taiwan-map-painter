@@ -1,0 +1,237 @@
+{
+  "taskId": "village-geography:2026:64000:380:2026-07-01",
+  "countyCode": "64000",
+  "townOfficial": "那瑪夏區",
+  "effectiveDate": "2026-07-01",
+  "sources": {
+    "localAuthority": "https://cishan-house.kcg.gov.tw/News_Content.aspx?n=4EAE6D6C2DD314EA&s=B21346E26F606739&sms=0269B6C93E109CA8",
+    "neighborhoodPdf": "https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/49/RelFile/9915/528842/02f116fa-1893-4c96-9fef-d63ebfc382aa.pdf",
+    "neighborhoodPdfSha256": "e7681921b514396ca78b3e9a45070f2a4f0364ba9849c323845803f6257e60d1",
+    "cecArchive": "https://vote.cec.gov.tw/home/assets/all.zip",
+    "archiveSha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d",
+    "cecDirectory": "https://info.cec.gov.tw/vote2026/static/json/dist/64000_deptLi.json",
+    "cecDirectorySha256": "1ac5b3f00ed6d0b2e872cfe4b138b4b067c77032557e26b40972fcb89d76de9c",
+    "repoBaseline": "c3cf04b3cd67ba14bf21cceaafc710b6b0b611e4"
+  },
+  "neighborhoodRelations": [
+    {
+      "fromVillage": "達卡努瓦里",
+      "fromNeighbor": "003",
+      "toVillage": "瑪星哈蘭里",
+      "toNeighbor": "004",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "fromVillage": "達卡努瓦里",
+      "fromNeighbor": "003",
+      "toVillage": "達卡努瓦里",
+      "toNeighbor": "004",
+      "pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "fromVillage": "達卡努瓦里",
+      "fromNeighbor": "004",
+      "toVillage": "瑪星哈蘭里",
+      "toNeighbor": "001",
+      "pages": [
+        4
+      ]
+    },
+    {
+      "fromVillage": "達卡努瓦里",
+      "fromNeighbor": "005",
+      "toVillage": "瑪星哈蘭里",
+      "toNeighbor": "002",
+      "pages": [
+        5,
+        6
+      ]
+    },
+    {
+      "fromVillage": "達卡努瓦里",
+      "fromNeighbor": "006",
+      "toVillage": "瑪星哈蘭里",
+      "toNeighbor": "003",
+      "pages": [
+        7,
+        8
+      ]
+    },
+    {
+      "fromVillage": "達卡努瓦里",
+      "fromNeighbor": "007",
+      "toVillage": "瑪星哈蘭里",
+      "toNeighbor": "004",
+      "pages": [
+        9
+      ]
+    },
+    {
+      "fromVillage": "達卡努瓦里",
+      "fromNeighbor": "008",
+      "toVillage": "瑪星哈蘭里",
+      "toNeighbor": "005",
+      "pages": [
+        10
+      ]
+    },
+    {
+      "fromVillage": "達卡努瓦里",
+      "fromNeighbor": "008",
+      "toVillage": "達卡努瓦里",
+      "toNeighbor": "005",
+      "pages": [
+        11
+      ]
+    }
+  ],
+  "oldNeighborOutgoingToMultiple": [
+    "003",
+    "008"
+  ],
+  "relationsApplyOnlyToListedAddresses": true,
+  "preSplitExistingUnit": {
+    "office": "president",
+    "electionDate": "2024-01-13",
+    "id": "64:000:01:380:0001",
+    "name": "達卡努瓦里",
+    "sourceId": "640003800001",
+    "statistics": {
+      "valid_votes": 726,
+      "invalid_votes": 4,
+      "ballots_cast": 730,
+      "registered_voters": 1328
+    },
+    "baselineSha256": "44a0bb2b94ef585547379b1e71887d4be0658065a38efce10b89bac513e3eea1"
+  },
+  "postSplitExistingUnits": [
+    {
+      "office": "mayor",
+      "contestId": "mayor:64000",
+      "existingUnitId": "2026-11-28:mayor:64000:那瑪夏區:瑪星哈蘭里",
+      "villageOfficial": "瑪星哈蘭里",
+      "cecVillageId": "004",
+      "existingReferenceMapId": "64000380004",
+      "station": "0010",
+      "statistics": {
+        "valid_votes": 417,
+        "invalid_votes": 5,
+        "ballots_cast": 422,
+        "registered_voters": 490
+      },
+      "workbookMember": "全國投開票所一覽表/計票/64000高雄市/縣表3-1-64000(高雄市)-115年高雄市縣市長選舉候選人在各投開票所得票數一覽表.xls",
+      "workbookSha256": "71a9dda6dfbb2df64728ae2f61faa9c460240d34e1fdbcca377eb5e7307f2bc7",
+      "workbookSheet": "高雄市",
+      "workbookRow": 17,
+      "baselineSha256": "cfc4149d0691c56ec32b25c9ac1972bce319202981b3236471d4eeab40410721"
+    },
+    {
+      "office": "mayor",
+      "contestId": "mayor:64000",
+      "existingUnitId": "2026-11-28:mayor:64000:那瑪夏區:達卡努瓦里",
+      "villageOfficial": "達卡努瓦里",
+      "cecVillageId": "001",
+      "existingReferenceMapId": "64000380001",
+      "station": "0009",
+      "statistics": {
+        "valid_votes": 639,
+        "invalid_votes": 15,
+        "ballots_cast": 654,
+        "registered_voters": 830
+      },
+      "workbookMember": "全國投開票所一覽表/計票/64000高雄市/縣表3-1-64000(高雄市)-115年高雄市縣市長選舉候選人在各投開票所得票數一覽表.xls",
+      "workbookSha256": "71a9dda6dfbb2df64728ae2f61faa9c460240d34e1fdbcca377eb5e7307f2bc7",
+      "workbookSheet": "高雄市",
+      "workbookRow": 16,
+      "baselineSha256": "cfc4149d0691c56ec32b25c9ac1972bce319202981b3236471d4eeab40410721"
+    },
+    {
+      "office": "council",
+      "contestId": "council:64000:01",
+      "existingUnitId": "2026-11-28:council:64000:01:那瑪夏區:瑪星哈蘭里",
+      "villageOfficial": "瑪星哈蘭里",
+      "cecVillageId": "004",
+      "existingReferenceMapId": "64000380004",
+      "station": "0010",
+      "statistics": {
+        "valid_votes": 21,
+        "invalid_votes": 0,
+        "ballots_cast": 21,
+        "registered_voters": 27
+      },
+      "workbookMember": "全國投開票所一覽表/計票/64000高雄市/縣表3-2-64000(高雄市)-115年高雄市縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+      "workbookSha256": "8470e1739da64e77b00e308355d1f55ac88cfa09e67e8e2da9275e17bc70c350",
+      "workbookSheet": "第1選舉區",
+      "workbookRow": 17,
+      "baselineSha256": "8cd835257536892df4d4c31c219ffc80b85b6b588f4ac17314b7a7f59592a6ab"
+    },
+    {
+      "office": "council",
+      "contestId": "council:64000:01",
+      "existingUnitId": "2026-11-28:council:64000:01:那瑪夏區:達卡努瓦里",
+      "villageOfficial": "達卡努瓦里",
+      "cecVillageId": "001",
+      "existingReferenceMapId": "64000380001",
+      "station": "0009",
+      "statistics": {
+        "valid_votes": 60,
+        "invalid_votes": 2,
+        "ballots_cast": 62,
+        "registered_voters": 87
+      },
+      "workbookMember": "全國投開票所一覽表/計票/64000高雄市/縣表3-2-64000(高雄市)-115年高雄市縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+      "workbookSha256": "8470e1739da64e77b00e308355d1f55ac88cfa09e67e8e2da9275e17bc70c350",
+      "workbookSheet": "第1選舉區",
+      "workbookRow": 16,
+      "baselineSha256": "8cd835257536892df4d4c31c219ffc80b85b6b588f4ac17314b7a7f59592a6ab"
+    },
+    {
+      "office": "township",
+      "contestId": "township:64000:64000380",
+      "existingUnitId": "2026-11-28:township:64000:64000380:那瑪夏區:瑪星哈蘭里",
+      "villageOfficial": "瑪星哈蘭里",
+      "cecVillageId": "004",
+      "existingReferenceMapId": "64000380004",
+      "station": "0010",
+      "statistics": {
+        "valid_votes": 391,
+        "invalid_votes": 31,
+        "ballots_cast": 422,
+        "registered_voters": 490
+      },
+      "workbookMember": "全國投開票所一覽表/計票/64000高雄市/縣表3-3-64000(高雄市)-115年高雄市原住民區長選舉候選人各投開票所得票數一覽表.xls",
+      "workbookSha256": "520c83c2b1ba90aab8fa17f4ba009298725d215f7e259d00cf75682946d3e11c",
+      "workbookSheet": "那瑪夏區",
+      "workbookRow": 8,
+      "baselineSha256": "5f3595106a2b7d48c0e5856d72349ca47fad6eb522a42ba911ec46007e4362b6"
+    },
+    {
+      "office": "township",
+      "contestId": "township:64000:64000380",
+      "existingUnitId": "2026-11-28:township:64000:64000380:那瑪夏區:達卡努瓦里",
+      "villageOfficial": "達卡努瓦里",
+      "cecVillageId": "001",
+      "existingReferenceMapId": "64000380001",
+      "station": "0009",
+      "statistics": {
+        "valid_votes": 605,
+        "invalid_votes": 49,
+        "ballots_cast": 654,
+        "registered_voters": 830
+      },
+      "workbookMember": "全國投開票所一覽表/計票/64000高雄市/縣表3-3-64000(高雄市)-115年高雄市原住民區長選舉候選人各投開票所得票數一覽表.xls",
+      "workbookSha256": "520c83c2b1ba90aab8fa17f4ba009298725d215f7e259d00cf75682946d3e11c",
+      "workbookSheet": "那瑪夏區",
+      "workbookRow": 7,
+      "baselineSha256": "5f3595106a2b7d48c0e5856d72349ca47fad6eb522a42ba911ec46007e4362b6"
+    }
+  ],
+  "geometryVerified": false,
+  "comparableByDirectVillageMatch": false,
+  "doNotRedistributeHistoricVotes": true
+}
