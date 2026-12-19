@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "scope": "three observed election-notice dates only; next compatible release after #1124",
+  "base": "f1e3328d1b3925d30495918cfdd54b3f0a287321",
+  "research480Head": "19541db2dd168be9ce71388fd9a6c297ed01ce5d",
+  "asset": "assets/history-by-elections.json",
+  "source": {
+    "url": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf",
+    "sha256": "c22cc82f0875d83306c447569aae12cc9336f31f581175dcc1013d395749b81e",
+    "kind": "official chronology, not signed notices or elected list"
+  },
+  "claims": [
+    {
+      "contestId": "by:legislative:1995-03-12:花莲县:all",
+      "date": "1995-01-20",
+      "pdfPage": 8,
+      "issuer": null,
+      "expected": "absent",
+      "path": "catalogVerification.electionNotice"
+    },
+    {
+      "contestId": "by:council:1995-09-23:台东县:13",
+      "date": "1995-08-10",
+      "pdfPage": 8,
+      "issuer": "臺灣省選舉委員會",
+      "expected": "absent",
+      "path": "catalogVerification.electionNotice"
+    },
+    {
+      "contestId": "by:council:1999-04-17:台南县:8",
+      "date": "1999-03-07",
+      "pdfPage": 11,
+      "issuer": "臺灣省選舉委員會",
+      "expected": "absent",
+      "path": "catalogVerification.electionNotice"
+    }
+  ],
+  "rejectedForNow": [
+    "Do not change Huang Qinqun gender: no reliable identity-matched explicit source.",
+    "Legislative open-data API returned HTTP 403 for both predecessor and successor; historic official website redirects to homepage; two archived copies unreachable in current lookup. Do not promote membership evidence or official winner records.",
+    "County volume index item 14 exists; original indexed election volume not obtained, and direct index download timed out this run."
+  ],
+  "scopeFieldsUnchanged": [
+    "votes",
+    "turnout",
+    "elected",
+    "winnerNotice",
+    "boundaries"
+  ],
+  "approvedClosure": false,
+  "priorCandidate": "703089c676b09417fca453e3854e813cd04b8206",
+  "unchangedContests": 170,
+  "closureApproved": false
+}
