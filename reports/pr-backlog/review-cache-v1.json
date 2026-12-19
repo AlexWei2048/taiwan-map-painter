@@ -6464,6 +6464,114 @@
       }
     },
     {
+      "number": 632,
+      "head": "dabbc85707f0d3a8151bcf66c050fb6ce70fdeba",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex 授权的正式发布执行者）",
+      "reviewId": "20261220-632-notice-metadata-only",
+      "reviewedAtMain": "d99a0b2a9d8372ae133f3c49c79fa0bdfd576360",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "by:legislative:1990-08-18:嘉义市:all#election-notice-chronology"
+      ],
+      "remaining": [],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "0f6eed30a1c8fa68f9da6d9c4cde258162e55e67"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261211-1990-chiayi-notice-date.md",
+          "blob": "efe89894eb3cebc3caa85024fb1be41799418085"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/20261211-1990-chiayi-notice-date/evidence.json",
+          "blob": "531745128e2fa405caa94359f3da1871f0de13be"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/20261211-1990-chiayi-notice-date/verify.py",
+          "blob": "a7dbebee03eed9a476db71cbbfe5f2db3584d7fd"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261219-632-655-by-election-chronology-review.json",
+          "blob": "f1de06d845d6c7e06aed3aa79b707f23a277837d"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-by-elections.json",
+          "blob": "fa010624ab18107448cd49fe86f65c33b2938ed2"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-by-election-core.js",
+          "blob": "e27aef03446a7042639d7d44cf36b2e6622fff2a"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261220-pr632-655-scoped-closure.json",
+          "blob": "34cd51b1f241d6e84b205c1195c3f59d0b6af1c9"
+        }
+      ],
+      "release": {
+        "releasePR": 1090,
+        "releaseHead": "ff1649359f9279d5a1763ceadfc4b91b3b66db2f",
+        "mergeSha": "816c3400e2bc1d5a3eccdd1cb7e5e862c07a2159",
+        "regressionRun": 50432326375,
+        "visualRun": 50432326248,
+        "pagesRun": 50434736543,
+        "verifyLiveRun": 50434737717
+      },
+      "review": {
+        "scopeProof": "reports/pr-backlog/20261220-pr632-655-scoped-closure.json",
+        "netNew": 0,
+        "retainedTask": "by:legislative:1990-08-18:嘉义市:all#tickets"
+      },
+      "exclusions": [
+        "正式公告全文及文号",
+        "候选人完整名册、号次、正式推荐、投票日现任与票表",
+        "选举人数、投票人数、有效票、无效票",
+        "正式当选公告"
+      ]
+    },
+    {
       "number": 637,
       "head": "f43df40beaf0b2603ac7e781c4a3acd14f1998e9",
       "reviewActor": "main-chat",
@@ -6596,6 +6704,124 @@
         },
         "netNew": 0
       }
+    },
+    {
+      "number": 655,
+      "head": "b815d115e68b6a86ce658d919abd4eb6835e5d94",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex 授权的正式发布执行者）",
+      "reviewId": "20261220-655-notice-metadata-only",
+      "reviewedAtMain": "d99a0b2a9d8372ae133f3c49c79fa0bdfd576360",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "by:council:2007-04-15:彰化县:9#election-notice-chronology"
+      ],
+      "remaining": [],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "0f6eed30a1c8fa68f9da6d9c4cde258162e55e67"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261211-2007-changhua-d9-election-notice.md",
+          "blob": "27efa29e29197e6e40e1eb1566e2b959ece14daa"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/20261211-2007-changhua-d9-election-notice/INTAKE-REPLAY.md",
+          "blob": "85bf58c3cc342289b97f7016e241d43c7126de94"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/20261211-2007-changhua-d9-election-notice/chronology-intake.json",
+          "blob": "6d6331435c1270e92e564db159a6b04cef500c4b"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/20261211-2007-changhua-d9-election-notice/evidence.json",
+          "blob": "30113e9706d9df40de9a927ad9922c9c09e6470c"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/20261211-2007-changhua-d9-election-notice/replay-chronology.py",
+          "blob": "713563172901b684e655c5b35505d3669aa704a5"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261219-632-655-by-election-chronology-review.json",
+          "blob": "f1de06d845d6c7e06aed3aa79b707f23a277837d"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-by-elections.json",
+          "blob": "fa010624ab18107448cd49fe86f65c33b2938ed2"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-by-election-core.js",
+          "blob": "e27aef03446a7042639d7d44cf36b2e6622fff2a"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261220-pr632-655-scoped-closure.json",
+          "blob": "34cd51b1f241d6e84b205c1195c3f59d0b6af1c9"
+        }
+      ],
+      "release": {
+        "releasePR": 1090,
+        "releaseHead": "ff1649359f9279d5a1763ceadfc4b91b3b66db2f",
+        "mergeSha": "816c3400e2bc1d5a3eccdd1cb7e5e862c07a2159",
+        "regressionRun": 50432326375,
+        "visualRun": 50432326248,
+        "pagesRun": 50434736543,
+        "verifyLiveRun": 50434737717
+      },
+      "review": {
+        "scopeProof": "reports/pr-backlog/20261220-pr632-655-scoped-closure.json",
+        "netNew": 0,
+        "retainedTask": "by:council:2007-04-15:彰化县:9#tickets"
+      },
+      "exclusions": [
+        "省選委會原始選舉公告及文號",
+        "當選公告日期及文號",
+        "4名落選人得票、5人號次與當屆正式推薦",
+        "4項投票統計"
+      ]
     },
     {
       "number": 761,
