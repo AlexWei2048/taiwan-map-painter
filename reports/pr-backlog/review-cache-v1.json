@@ -6519,6 +6519,541 @@
       }
     },
     {
+      "number": 814,
+      "head": "fcd3fc796f68d2488b2242ca25a8dddad26a0750",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex 授权的唯一正式发布执行者）",
+      "reviewId": "20261219-814-published-mayor-precinct-scope",
+      "reviewedAtMain": "a768d42e3a7814535202da90c5228d7b26ba3111",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "mayor:2026:precinct:pr814:already-published-original-returns"
+      ],
+      "remaining": [],
+      "exclusions": [
+        "仅核固定交付的正式逐所票表；不确认精确边界、历史范围或独立三源。未验证暂存网页不计成果。保留台北中山0929既有裁定，不算入#814交付。"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "0f6eed30a1c8fa68f9da6d9c4cde258162e55e67",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/TAIPEI-INTAKE.md",
+          "blob": "ff35d6c25fb83550ca91ea3fb36533f430b3bdab",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/build-taipei-intake.py",
+          "blob": "a9b1d49a597137bafbb5ec1ee5d3f8ecd25cd2cc",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/taipei-candidate-votes.csv.gz",
+          "blob": "67ec97ebe31d42f1c5e88da3cb5169891975ee10",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/taipei-intake-manifest.json",
+          "blob": "414cea94151dfdc2f8b27429b1f06921dc839088",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taipei-mayor-remaining-precinct-candidate-returns/taipei-station-controls.csv.gz",
+          "blob": "79622e68236a4bff64921eb867c813c37353f3bc",
+          "kind": "evidence"
+        },
+        {
+          "path": "assets/village-precincts/2026-mayor-five-city-regional.json",
+          "blob": "d3cd8c218c59c5591b47b00cef4e4ede6fa86f73",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-precincts/2026-mayor-five-city-intake.json",
+          "blob": "bea8ab3d2d0c098028ce2c59da2e107dbbcbdeb8",
+          "kind": "production"
+        },
+        {
+          "path": "reports/research-handoffs/20261219-814-815-816-mayor-published-scope-replay.json",
+          "blob": "bc1be2932b102386c029a50cdd14f79a5d64b6d0",
+          "kind": "audit"
+        },
+        {
+          "path": "history-villages.js",
+          "blob": "fef6d176072167e439664dbcd4e79d94c42a711a",
+          "kind": "runtime"
+        }
+      ],
+      "release": {
+        "releasePR": 907,
+        "releaseHead": "24090fbe71cb0e0bf154d276bcef5c68f92cfbc9",
+        "mergeSha": "43d2de0f4c3e6714f76fb08f20e9268967f8c26d",
+        "regressionRun": 49207501136,
+        "visualRun": 49207501186,
+        "pagesRun": 49208947478,
+        "verifyLiveRun": 49208949290
+      },
+      "review": {
+        "netNew": 0,
+        "stations": 1632,
+        "voteValues": 9792,
+        "statisticsValues": 6528,
+        "scopeProof": "reports/research-handoffs/20261219-814-815-816-mayor-published-scope-replay.json",
+        "selectedArchiveFiles": 5,
+        "archiveRelease": {
+          "releasePR": 1114,
+          "mergeSha": "a768d42e3a7814535202da90c5228d7b26ba3111",
+          "pagesRun": 50493019503,
+          "verifyLiveRun": 50493020655
+        },
+        "allFiveCityReplayScopeNotCountedTwice": true
+      }
+    },
+    {
+      "number": 815,
+      "head": "0dca3ae49e05860f2f36a09c82200b0387932592",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex 授权的唯一正式发布执行者）",
+      "reviewId": "20261219-815-published-mayor-precinct-scope",
+      "reviewedAtMain": "a768d42e3a7814535202da90c5228d7b26ba3111",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "mayor:2026:precinct:pr815:already-published-original-returns"
+      ],
+      "remaining": [],
+      "exclusions": [
+        "仅核固定交付的正式逐所票表；不确认精确边界、历史范围或独立三源。未验证暂存网页不计成果。保留台北中山0929既有裁定，不算入#814交付。"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "0f6eed30a1c8fa68f9da6d9c4cde258162e55e67",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/TAOYUAN-INTAKE.md",
+          "blob": "da5036d080cda8fffd04eb52eda516f253acfeb5",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/build-taoyuan-intake.py",
+          "blob": "7ef29bdbf1a9a794e0d29e98087f2d68c8d815f9",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/taoyuan-candidate-votes.csv.gz",
+          "blob": "2a9598d7f03ed695648da0937766a393ad54a60a",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/taoyuan-intake-manifest.json",
+          "blob": "6fbc72f0b8b829e3135fe57797d9d0f6fcdda818",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-taoyuan-mayor-precinct-candidate-returns/taoyuan-station-controls.csv.gz",
+          "blob": "535a70226100c4d4cfd09f6ac9a5d429292cb5ed",
+          "kind": "evidence"
+        },
+        {
+          "path": "assets/village-precincts/2026-mayor-five-city-regional.json",
+          "blob": "d3cd8c218c59c5591b47b00cef4e4ede6fa86f73",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-precincts/2026-mayor-five-city-intake.json",
+          "blob": "bea8ab3d2d0c098028ce2c59da2e107dbbcbdeb8",
+          "kind": "production"
+        },
+        {
+          "path": "reports/research-handoffs/20261219-814-815-816-mayor-published-scope-replay.json",
+          "blob": "bc1be2932b102386c029a50cdd14f79a5d64b6d0",
+          "kind": "audit"
+        },
+        {
+          "path": "history-villages.js",
+          "blob": "fef6d176072167e439664dbcd4e79d94c42a711a",
+          "kind": "runtime"
+        }
+      ],
+      "release": {
+        "releasePR": 907,
+        "releaseHead": "24090fbe71cb0e0bf154d276bcef5c68f92cfbc9",
+        "mergeSha": "43d2de0f4c3e6714f76fb08f20e9268967f8c26d",
+        "regressionRun": 49207501136,
+        "visualRun": 49207501186,
+        "pagesRun": 49208947478,
+        "verifyLiveRun": 49208949290
+      },
+      "review": {
+        "netNew": 0,
+        "stations": 1479,
+        "voteValues": 2958,
+        "statisticsValues": 5916,
+        "scopeProof": "reports/research-handoffs/20261219-814-815-816-mayor-published-scope-replay.json",
+        "selectedArchiveFiles": 5,
+        "archiveRelease": {
+          "releasePR": 1114,
+          "mergeSha": "a768d42e3a7814535202da90c5228d7b26ba3111",
+          "pagesRun": 50493019503,
+          "verifyLiveRun": 50493020655
+        },
+        "allFiveCityReplayScopeNotCountedTwice": true
+      }
+    },
+    {
+      "number": 816,
+      "head": "cc13ec82e02e1991545fad6c49ad6484501c48c7",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex 授权的唯一正式发布执行者）",
+      "reviewId": "20261219-816-published-mayor-precinct-scope",
+      "reviewedAtMain": "a768d42e3a7814535202da90c5228d7b26ba3111",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "mayor:2026:precinct:pr816:already-published-original-returns"
+      ],
+      "remaining": [],
+      "exclusions": [
+        "仅核固定交付的正式逐所票表；不确认精确边界、历史范围或独立三源。未验证暂存网页不计成果。保留台北中山0929既有裁定，不算入#814交付。"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "0f6eed30a1c8fa68f9da6d9c4cde258162e55e67",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-mayor-precinct-candidate-returns-seven-districts/SEVEN-DISTRICT-INTAKE.md",
+          "blob": "8a7e18a6bc3b8e45a62ddca617995dd43e1e2ab0",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-mayor-precinct-candidate-returns-seven-districts/build-seven-district-intake.py",
+          "blob": "a54fe80130ddbd5072d2f05b53680820bfe64d96",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-mayor-precinct-candidate-returns-seven-districts/seven-district-candidate-votes.csv.gz",
+          "blob": "c3313170a9f8adb74ac0b2923acba9bd3bef9313",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-mayor-precinct-candidate-returns-seven-districts/seven-district-intake.json",
+          "blob": "8991e1d601682fa9af92c942707586dc4a997b53",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-mayor-precinct-candidate-returns-seven-districts/seven-district-station-controls.csv.gz",
+          "blob": "8162f286af702b7ced3d67815633074a85009d9d",
+          "kind": "evidence"
+        },
+        {
+          "path": "assets/village-precincts/2026-mayor-five-city-regional.json",
+          "blob": "d3cd8c218c59c5591b47b00cef4e4ede6fa86f73",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-precincts/2026-mayor-five-city-intake.json",
+          "blob": "bea8ab3d2d0c098028ce2c59da2e107dbbcbdeb8",
+          "kind": "production"
+        },
+        {
+          "path": "reports/research-handoffs/20261219-814-815-816-mayor-published-scope-replay.json",
+          "blob": "bc1be2932b102386c029a50cdd14f79a5d64b6d0",
+          "kind": "audit"
+        },
+        {
+          "path": "history-villages.js",
+          "blob": "fef6d176072167e439664dbcd4e79d94c42a711a",
+          "kind": "runtime"
+        }
+      ],
+      "release": {
+        "releasePR": 907,
+        "releaseHead": "24090fbe71cb0e0bf154d276bcef5c68f92cfbc9",
+        "mergeSha": "43d2de0f4c3e6714f76fb08f20e9268967f8c26d",
+        "regressionRun": 49207501136,
+        "visualRun": 49207501186,
+        "pagesRun": 49208947478,
+        "verifyLiveRun": 49208949290
+      },
+      "review": {
+        "netNew": 0,
+        "stations": 682,
+        "voteValues": 3410,
+        "statisticsValues": 2728,
+        "scopeProof": "reports/research-handoffs/20261219-814-815-816-mayor-published-scope-replay.json",
+        "selectedArchiveFiles": 5,
+        "archiveRelease": {
+          "releasePR": 1114,
+          "mergeSha": "a768d42e3a7814535202da90c5228d7b26ba3111",
+          "pagesRun": 50493019503,
+          "verifyLiveRun": 50493020655
+        },
+        "allFiveCityReplayScopeNotCountedTwice": true
+      }
+    },
+    {
+      "number": 817,
+      "head": "6fc005663915447cf2fb42a8bf4a3e9e56ba2881",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex 授权的唯一正式发布执行者）",
+      "reviewId": "20261219-817-published-mayor-precinct-scope",
+      "reviewedAtMain": "a768d42e3a7814535202da90c5228d7b26ba3111",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "mayor:2026:precinct:pr817:already-published-original-returns"
+      ],
+      "remaining": [],
+      "exclusions": [
+        "仅核固定交付的正式逐所票表；不确认精确边界、历史范围或独立三源。未验证暂存网页不计成果。保留台北中山0929既有裁定，不算入#814交付。"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "0f6eed30a1c8fa68f9da6d9c4cde258162e55e67",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/64000-candidate-votes.csv.gz",
+          "blob": "c7965772d22fb31a501a7e6040472ed3c1cde20c",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/64000-station-controls.csv.gz",
+          "blob": "2c5c76740506bc8578ace07a0d47590e9e80772a",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/66000-candidate-votes.csv.gz",
+          "blob": "5e682f053bbbaa9738cabbc6f33585672352facd",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/66000-station-controls.csv.gz",
+          "blob": "beb2ac478b9750bee5036648b61cd799bad6603b",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/67000-candidate-votes.csv.gz",
+          "blob": "7d414423ea66b376d6736cd38066bcb930e368fa",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/67000-station-controls.csv.gz",
+          "blob": "33899bbf9a7a76924fda5943bbd5b88dd36fd925",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/PUBLISHED-SCOPE.md",
+          "blob": "055bc66783f27953757f0b3bb66ad23ec0be7604",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/current-uptake.json",
+          "blob": "706ace2e9786eb645aec230293b51ad2d48949c9",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/five-mayor-replay.json",
+          "blob": "975e61268f99f307a5c174c38bc0c0d3cc7afa83",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/sources.json",
+          "blob": "9fcad7eecbd04c70f8c8f37fd384c0e8dcae2429",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/taipei-zhongshan-canonical.csv.gz",
+          "blob": "d64659f02af6789190b43d4bd3c9087dad6c24ca",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-three-municipal-mayor-official-precinct-workbooks/verify-published.py",
+          "blob": "9eb7607f2918bd46aea1bbf9b2b0e19caabbea92",
+          "kind": "evidence"
+        },
+        {
+          "path": "assets/village-precincts/2026-mayor-five-city-regional.json",
+          "blob": "d3cd8c218c59c5591b47b00cef4e4ede6fa86f73",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-precincts/2026-mayor-five-city-intake.json",
+          "blob": "bea8ab3d2d0c098028ce2c59da2e107dbbcbdeb8",
+          "kind": "production"
+        },
+        {
+          "path": "reports/research-handoffs/20261219-817-five-mayor-live-independent-replay.json",
+          "blob": "50d1979e46fd74ddb7e841242aa49f38a778e95f",
+          "kind": "audit"
+        },
+        {
+          "path": "history-villages.js",
+          "blob": "fef6d176072167e439664dbcd4e79d94c42a711a",
+          "kind": "runtime"
+        }
+      ],
+      "release": {
+        "releasePR": 907,
+        "releaseHead": "24090fbe71cb0e0bf154d276bcef5c68f92cfbc9",
+        "mergeSha": "43d2de0f4c3e6714f76fb08f20e9268967f8c26d",
+        "regressionRun": 49207501136,
+        "visualRun": 49207501186,
+        "pagesRun": 49208947478,
+        "verifyLiveRun": 49208949290
+      },
+      "review": {
+        "netNew": 0,
+        "stations": 4950,
+        "voteValues": 19227,
+        "statisticsValues": 19800,
+        "scopeProof": "reports/research-handoffs/20261219-817-five-mayor-live-independent-replay.json",
+        "selectedArchiveFiles": 12,
+        "archiveRelease": {
+          "releasePR": 1114,
+          "mergeSha": "a768d42e3a7814535202da90c5228d7b26ba3111",
+          "pagesRun": 50493019503,
+          "verifyLiveRun": 50493020655
+        },
+        "allFiveCityReplayScopeNotCountedTwice": true
+      }
+    },
+    {
       "number": 820,
       "head": "f5113513a9ceed77a55081fd8029991249862925",
       "scope": "data",
