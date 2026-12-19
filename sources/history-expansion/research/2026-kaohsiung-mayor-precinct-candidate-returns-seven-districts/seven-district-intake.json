@@ -1,0 +1,85 @@
+{
+  "allCitySubtotalsChecked": 38,
+  "ballot": "regional",
+  "baselineHashes": {
+    "assets/history-2026.json": "22122c3afa097293f7f1a5801449cdd00035d627d48695d1b0183f7d1063e7db",
+    "assets/village-elections/2026-mayor-regional/64000.json": "cfc4149d0691c56ec32b25c9ac1972bce319202981b3236471d4eeab40410721",
+    "reports/village-2026-precincts.json": "3ed9d6c052aed4faf735abdfbe159443994fb6eeb5a23ba89b1f1b57cb98099e",
+    "reports/village-backfill-queue.json": "10feaf7a39b60f2fe771389bbb63efad06b5827cb423c7a66c2ac537340a7cf4",
+    "reports/village-precinct-intake.json": "8ddc708d6e4e0bd253b31ccea6cd68753c6fff091cc5f65840ead7338d087d4d"
+  },
+  "candidates": {
+    "1": {
+      "candidateId": "mayor:64000:003",
+      "nameOriginal": "張靜",
+      "partyOriginal": "司法改革黨"
+    },
+    "2": {
+      "candidateId": "mayor:64000:004",
+      "nameOriginal": "王肇民",
+      "partyOriginal": "無"
+    },
+    "3": {
+      "candidateId": "mayor:64000:001",
+      "nameOriginal": "柯志恩",
+      "partyOriginal": "中國國民黨"
+    },
+    "4": {
+      "candidateId": "mayor:64000:005",
+      "nameOriginal": "洪方隆",
+      "partyOriginal": "無"
+    },
+    "5": {
+      "candidateId": "mayor:64000:002",
+      "nameOriginal": "賴瑞隆",
+      "partyOriginal": "民主進步黨"
+    }
+  },
+  "complementaryPR": 817,
+  "controlOnly": {
+    "path": "seven-district-station-controls.csv.gz",
+    "rows": 682,
+    "sha256": "63bbd40260588c68826e7fd427c2654d444a14e4d7feca2da7b81646577aae18"
+  },
+  "countyCode": "64000",
+  "districtCode": "00",
+  "electionDate": "2026-11-28",
+  "office": "mayor",
+  "productionWrites": 0,
+  "relatedVillageTasksNotClosed": [
+    "village:2026-mayor-regional:64000:source:2026-mayor:64000:三民區",
+    "village:2026-mayor-regional:64000:source:2026-mayor:64000:前金區",
+    "village:2026-mayor-regional:64000:source:2026-mayor:64000:左營區",
+    "village:2026-mayor-regional:64000:source:2026-mayor:64000:新興區",
+    "village:2026-mayor-regional:64000:source:2026-mayor:64000:楠梓區",
+    "village:2026-mayor-regional:64000:source:2026-mayor:64000:鹽埕區",
+    "village:2026-mayor-regional:64000:source:2026-mayor:64000:鼓山區"
+  ],
+  "researchPR": 816,
+  "sevenDistricts": [
+    "三民區",
+    "前金區",
+    "左營區",
+    "新興區",
+    "楠梓區",
+    "鹽埕區",
+    "鼓山區"
+  ],
+  "source": {
+    "archiveSha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d",
+    "member": "全國投開票所一覽表/計票/64000高雄市/縣表3-1-64000(高雄市)-115年高雄市縣市長選舉候選人在各投開票所得票數一覽表.xls",
+    "memberSha256": "71a9dda6dfbb2df64728ae2f61faa9c460240d34e1fdbcca377eb5e7307f2bc7",
+    "sameOriginComparison": "CEC archived station HTML; not an independent origin",
+    "sheet": "高雄市",
+    "url": "https://vote.cec.gov.tw/home/assets/all.zip"
+  },
+  "status": "candidate_only",
+  "unvalidatedStagedPagesExcluded": 141,
+  "validatedVillageUnits": 275,
+  "verifiedMain": "85cd1448b198c6e72cd2ccea4ca6fb607c28b547",
+  "votes": {
+    "path": "seven-district-candidate-votes.csv.gz",
+    "rows": 3410,
+    "sha256": "12e18768309f0d63b16f15e7215d42ac33e3288f16f6e30d59f016f32f58aee6"
+  }
+}

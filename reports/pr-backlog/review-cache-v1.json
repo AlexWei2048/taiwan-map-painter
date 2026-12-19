@@ -10139,6 +10139,185 @@
       }
     },
     {
+      "number": 841,
+      "head": "895d8ea477d87f292a84a3f86cd30d09ce88d52f",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex 授权的唯一正式发布执行者）",
+      "reviewId": "20261219-841-three-town-published-neighborhood-parts",
+      "reviewedAtMain": "d273d1b9c3e2fbe203d3f3acc6a895c9e175c0c2",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "village-scope:2026:64000:pr841:original-listed-parts-only"
+      ],
+      "remaining": [],
+      "exclusions": [
+        "固定研究头仅交付827页中明确列明的邻级局部关系。精确地图、法定所辖、按历史票分派不属交付；不关闭#889。"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b",
+          "kind": "rule"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
+          "kind": "rule"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "blob": "0f6eed30a1c8fa68f9da6d9c4cde258162e55e67",
+          "kind": "rule"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb",
+          "kind": "rule"
+        },
+        {
+          "path": "reports/research-handoffs/2026-kaohsiung-renwu-gushan-yancheng-official-neighborhood-crosswalk.md",
+          "blob": "edc909cae7b2fe9c83b39f675098e12e97e06ad7",
+          "kind": "audit"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-renwu-gushan-yancheng-official-neighborhood-crosswalk/fetch-inputs.sh",
+          "blob": "f44e132b702ffa4cc4f6916cb99117ae3a639fb0",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-renwu-gushan-yancheng-official-neighborhood-crosswalk/gushan-metrics.json",
+          "blob": "2209fd712dedaf7a443b5c9e05158b281f939dc2",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-renwu-gushan-yancheng-official-neighborhood-crosswalk/gushan-observed-neighborhood-crosswalk.json",
+          "blob": "dbd531083f905ec39e6f6dd1d3ddf0eb239e8131",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-renwu-gushan-yancheng-official-neighborhood-crosswalk/gushan-village-comparability-evidence.json",
+          "blob": "3533fbd654e2bde6214256f0c01af91008ff7a00",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-renwu-gushan-yancheng-official-neighborhood-crosswalk/reference-inputs.tsv",
+          "blob": "e1479807240f8c13dfdf86f39f26e2bce00e8b64",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-renwu-gushan-yancheng-official-neighborhood-crosswalk/renwu-metrics.json",
+          "blob": "8c669f75f095c29e8b84304710db8589b0d0e94c",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-renwu-gushan-yancheng-official-neighborhood-crosswalk/renwu-observed-neighborhood-crosswalk.json",
+          "blob": "6b107905110c617a6c470a8d7fe34e11b06b3531",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-renwu-gushan-yancheng-official-neighborhood-crosswalk/renwu-village-comparability-evidence.json",
+          "blob": "863bd40db18a10e384b4fc0f8b150aaf3f6207bd",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-renwu-gushan-yancheng-official-neighborhood-crosswalk/verify-kh.py",
+          "blob": "25fad260caf17b902a3b811a47c05922eee63549",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-renwu-gushan-yancheng-official-neighborhood-crosswalk/yancheng-metrics.json",
+          "blob": "cf958db96e20e7348854a2253dbd52897ce565c6",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-renwu-gushan-yancheng-official-neighborhood-crosswalk/yancheng-observed-neighborhood-crosswalk.json",
+          "blob": "b2e5fce5a612bc966285429297817a9628c917e0",
+          "kind": "evidence"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-kaohsiung-renwu-gushan-yancheng-official-neighborhood-crosswalk/yancheng-village-comparability-evidence.json",
+          "blob": "b0e6cab3800752637ea67491913f1b59d1ee1def",
+          "kind": "evidence"
+        },
+        {
+          "path": "reports/research-handoffs/20261218-889-gushan-yancheng-evidence-review.json",
+          "blob": "e2358d97a6a18d21ded06598efb8091b5ee32138",
+          "kind": "audit"
+        },
+        {
+          "path": "reports/research-handoffs/20261219-841-renwu-neighborhood-acceptance.json",
+          "blob": "d41c79f56a03ed0de237de11e0a21dc3140ca8c0",
+          "kind": "audit"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-namasia-neighborhood-split/gushan-yancheng-relations.json",
+          "blob": "4230bec57575c1b90c1198bed33829f64b675947",
+          "kind": "evidence"
+        },
+        {
+          "path": "assets/village-geography.json",
+          "blob": "60f68f69b0eafc8e94fc0bb3bd5a6e1d50327d81",
+          "kind": "production"
+        },
+        {
+          "path": "history-villages.js",
+          "blob": "fef6d176072167e439664dbcd4e79d94c42a711a",
+          "kind": "runtime"
+        }
+      ],
+      "release": {
+        "releasePR": 1089,
+        "releaseHead": "8a5a32fd9809782bcf2d6f7b619eec549ca17e3d",
+        "mergeSha": "fb4646d243cc21f60142cde2adc4607a92eefa89",
+        "regressionRun": 50426015904,
+        "visualRun": 50426015930,
+        "pagesRun": 50429373441,
+        "verifyLiveRun": 50429375205
+      },
+      "review": {
+        "netNew": 0,
+        "previouslyPublishedRelations": 172,
+        "exactArchiveFiles": 13,
+        "priorSourceRelease": {
+          "releasePR": 1051,
+          "releaseHead": "0e7ad65ff875c91a585ec7ee8feda916c595ef18",
+          "mergeSha": "d63dfa4c61a5e007533c4048211c10dbca43d59c",
+          "pagesRun": 50253396032,
+          "verifyLiveRun": 50253399060
+        },
+        "archiveRelease": {
+          "releasePR": 1112,
+          "mergeSha": "d273d1b9c3e2fbe203d3f3acc6a895c9e175c0c2",
+          "pagesRun": 50491376399,
+          "verifyLiveRun": 50491377504
+        },
+        "counts": {
+          "gushan": 52,
+          "yancheng": 13,
+          "renwu": 107
+        },
+        "scopeProof": "reports/research-handoffs/20261219-841-renwu-neighborhood-acceptance.json"
+      }
+    },
+    {
       "number": 842,
       "head": "e3179f91ab4c30084ecdcc1f757b8102469bfd8b",
       "reviewActor": "main-chat",

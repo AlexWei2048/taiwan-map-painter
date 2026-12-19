@@ -1,0 +1,186 @@
+{
+  "baseline": {
+    "63000.json": "b2a43ea0535078a65fad40b6097c8e3c0d481e22f3c5714e46e9d6c5e8f73a72",
+    "history-2026.json": "22122c3afa097293f7f1a5801449cdd00035d627d48695d1b0183f7d1063e7db",
+    "village-2026-precincts.json": "3ed9d6c052aed4faf735abdfbe159443994fb6eeb5a23ba89b1f1b57cb98099e",
+    "village-backfill-queue.json": "10feaf7a39b60f2fe771389bbb63efad06b5827cb423c7a66c2ac537340a7cf4",
+    "village-precinct-intake.json": "8ddc708d6e4e0bd253b31ccea6cd68753c6fff091cc5f65840ead7338d087d4d"
+  },
+  "candidates": {
+    "path": "taipei-candidate-votes.csv.gz",
+    "rows": 9792,
+    "sha256": "9558deea1fa98ffd1fa7946779093468325eb40ec1921822fbe2895676105e73"
+  },
+  "checked": {
+    "comparedVoteCells": 10740,
+    "knownVillages": 456,
+    "stationStatisticsCells": 7160,
+    "stations": 1790,
+    "towns": 12,
+    "voteCells": 9792,
+    "workbookVsPageDifferingVoteCells": 2
+  },
+  "comparisonOnly": {
+    "precinct-votes-01.json.gz": "87886f2e00eb75d217e29268dfab76955d156d8fd55939f9864e3425721901e0",
+    "precinct-votes-02.json.gz": "69aa57f58df25da33b52922d992a38ecf11db93d567982fb60663ebd9b0e8bb5",
+    "precinct-votes-03.json.gz": "271f7466f1d0e05359e951eea5c76eada449cf19ef236df6bc8dc6ea16aa2441",
+    "precinct-votes-04.json.gz": "d43c82efb6f582d2f2ce37118706c5494b3999b343e8e5caaf0dee8d121f3ead",
+    "precinct-votes-05.json.gz": "8febdd3cab00523a4c97b5d50dd7edd227fe92c7d05ce0b20260aa97a8b95db5",
+    "precinct-votes-06.json.gz": "05aeed7fb1bfd20be1600b73216ebaadd9d4bedda0d2674876dbdc3e6b8a6052",
+    "precinct-votes-07.json.gz": "cc5d58ede121b2ae84dacbddb3499e3ed37f920c04a253473d1dad9db256bbfb",
+    "precinct-votes-08.json.gz": "600ef00e0c153ceeb02e21927d4b645b18c5fc17f05217c639ea917e16f2d032",
+    "precinct-votes-09.json.gz": "e92f6ee2284f08fa66b2c1f62506012eb695027f3eebd22760553c4d4d443a91",
+    "precinct-votes-10.json.gz": "d0e2c0f05c714501e234f76df90f9c69933625b6883826c7254e18ff04d65116",
+    "precinct-votes-11.json.gz": "a3395fb6109251bfc47f8ac0cb5b5d8a9d82c79ca82cb58033dce1151b3ea75b"
+  },
+  "countyCode": "63000",
+  "electionDate": "2026-11-28",
+  "excludedPreviouslyArchived": {
+    "PR": 784,
+    "formalReleasePR": 870,
+    "stations": 158,
+    "town": "中山區",
+    "voteCells": 948
+  },
+  "existingMappingPR": 784,
+  "nature": "regular",
+  "origin": {
+    "candidateColumnsById": {
+      "mayor:63000:001": {
+        "ballotNumber": 5,
+        "nameOriginal": "蔣萬安",
+        "partyOriginal": "中國國民黨",
+        "sourceExcelColumn": 8
+      },
+      "mayor:63000:002": {
+        "ballotNumber": 3,
+        "nameOriginal": "沈伯洋",
+        "partyOriginal": "民主進步黨",
+        "sourceExcelColumn": 6
+      },
+      "mayor:63000:003": {
+        "ballotNumber": 1,
+        "nameOriginal": "郭璽",
+        "partyOriginal": "台灣麻將最大黨",
+        "sourceExcelColumn": 4
+      },
+      "mayor:63000:004": {
+        "ballotNumber": 4,
+        "nameOriginal": "蕭文乾",
+        "partyOriginal": "臺灣SoR無法黨",
+        "sourceExcelColumn": 7
+      },
+      "mayor:63000:005": {
+        "ballotNumber": 6,
+        "nameOriginal": "唐新民",
+        "partyOriginal": "三勢團結促進聯盟",
+        "sourceExcelColumn": 9
+      },
+      "mayor:63000:006": {
+        "ballotNumber": 2,
+        "nameOriginal": "林志成",
+        "partyOriginal": "無",
+        "sourceExcelColumn": 5
+      }
+    },
+    "candidateHeaderExcelRow": 3,
+    "member": "全國投開票所一覽表/計票/63000臺北市/縣表3-1-63000(臺北市)-115年臺北市縣市長選舉候選人在各投開票所得票數一覽表.xls",
+    "memberSha256": "9e0d92e2b049d592ca8c2b5e44e2f3a9a904507ecaae3c3f8f07fb925141d1c7",
+    "sheet": "臺北市",
+    "url": "https://vote.cec.gov.tw/home/assets/all.zip",
+    "variantVillageLabels": [
+      {
+        "legacy": "糖廍里",
+        "row": 1345,
+        "station": "1330",
+        "workbook": "糖里"
+      },
+      {
+        "legacy": "糖廍里",
+        "row": 1346,
+        "station": "1331",
+        "workbook": "糖里"
+      },
+      {
+        "legacy": "糖廍里",
+        "row": 1347,
+        "station": "1332",
+        "workbook": "糖里"
+      },
+      {
+        "legacy": "糖廍里",
+        "row": 1348,
+        "station": "1333",
+        "workbook": "糖里"
+      }
+    ],
+    "zipSha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d"
+  },
+  "reference784Hashes": {
+    "bundle-00.tar.gz": "ec84f2c37166427790702e90cdab9a0fba27bd02e023dc57602b2a172f4a6b68",
+    "bundle-01.tar.gz": "28d0e562b16112633933e3be380f483d454a2c18dcb66f63b4bae1db54dcee36",
+    "bundle-02.tar.gz": "a0d394b9756f457bd54dea44d7f1b229fcfa0fce0e5bf37ebddcee5362961647",
+    "bundle-03.tar.gz": "9d1e17c089aa2813656cdba33609d93a8511403a22cdecd7620cf4c20c23ebb0",
+    "bundle-04.tar.gz": "bcdf77d6652849ed7f78b3b23e20931df8d325e89c69a98ba51e736a5ef1211c",
+    "bundle-05.tar.gz": "2f8ed93925455888cb56c09bbd7cd79fee617e0fa818915064cdd90b7dff2787",
+    "bundle-06.tar.gz": "a8875f99e99fec73bd160e4c69c2901d35235c317970e7b3e4a027ee23ee8036",
+    "bundle-07.tar.gz": "ba07fb2b876b8a9b3c605c6dc5172dcc69e2b5e80ff94685fc9ecf47899be885",
+    "official-page-index.json.gz": "478d359ecee113b6d51ff914c423b35f425efa4ebbcd3ff470449128fdda4255",
+    "station-statistics.json.gz": "a98aac28bfa388066ec7bb975d8bcb2e1338e5867d09244673862234681af4ca"
+  },
+  "relatedVillageTasksNoClosure": [
+    "village:2026-mayor-regional:63000:source:2026-mayor:63000:中山區",
+    "village:2026-mayor-regional:63000:source:2026-mayor:63000:中正區",
+    "village:2026-mayor-regional:63000:source:2026-mayor:63000:信義區",
+    "village:2026-mayor-regional:63000:source:2026-mayor:63000:內湖區",
+    "village:2026-mayor-regional:63000:source:2026-mayor:63000:北投區",
+    "village:2026-mayor-regional:63000:source:2026-mayor:63000:南港區",
+    "village:2026-mayor-regional:63000:source:2026-mayor:63000:士林區",
+    "village:2026-mayor-regional:63000:source:2026-mayor:63000:大同區",
+    "village:2026-mayor-regional:63000:source:2026-mayor:63000:大安區",
+    "village:2026-mayor-regional:63000:source:2026-mayor:63000:文山區",
+    "village:2026-mayor-regional:63000:source:2026-mayor:63000:松山區",
+    "village:2026-mayor-regional:63000:source:2026-mayor:63000:萬華區"
+  ],
+  "remaining": [
+    "主 Chat 独立复验及审核；正式逐所清单未接入。",
+    "CEC 的 XLS 与网页同属同一计票体系；不计为独立三源核验。",
+    "不补写村里边界、辖邻或其他票种。"
+  ],
+  "sourceResearchPR": 814,
+  "status": "candidate_only",
+  "supportOnly": {
+    "path": "taipei-station-controls.csv.gz",
+    "rows": 1632,
+    "sha256": "bc3b7e163cfaea6c35d0dd530ada9edcf62f411eb9f042e39ab0130a4fe5efb2"
+  },
+  "verifiedMain": "85cd1448b198c6e72cd2ccea4ca6fb607c28b547",
+  "versionDifferences": [
+    {
+      "archivedPage": {
+        "sha256": "ed79d6097f93a72e6a41160a0e66a8769b3fcc560a6b457b69efec848f8f59ee",
+        "table": "臺北市 直轄市長選舉 中山區 候選人得票數",
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/63000000400000929.html"
+      },
+      "decision": "excluded_legacy_784_already_accepted_page_values_never_emitted_as_candidate",
+      "excelRow": 941,
+      "station": "0929",
+      "town": "中山區",
+      "values": [
+        {
+          "archivedOfficialPageVotes": 353,
+          "ballotNumber": 5,
+          "candidateId": "mayor:63000:001",
+          "workbookVotes": 0
+        },
+        {
+          "archivedOfficialPageVotes": 0,
+          "ballotNumber": 4,
+          "candidateId": "mayor:63000:004",
+          "workbookVotes": 353
+        }
+      ],
+      "village": "康樂里"
+    }
+  ]
+}
