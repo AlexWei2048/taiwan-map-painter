@@ -10422,6 +10422,469 @@
         "scopeProof": "reports/pr-backlog/20261219-pr834-pr856-geography-scope.json",
         "netNew": 0
       }
+    },
+    {
+      "number": 159,
+      "head": "46d01b08ce061b6c0f74145e2de326e3e5bfadf1",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（唯一正式发布执行者）",
+      "reviewId": "20261219-159-verified-scope-closure",
+      "reviewedAtMain": "55321ddefab1432bc2a931e8b5ed84996a628636",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "regular:supplemental:1994-01-29:council:原台北县:issued_not_cast"
+      ],
+      "remaining": [],
+      "exclusions": [
+        "No visitor display of this supplementary statistic; no change to the 48 already matched core figures.",
+        "The population ratio discrepancy and any other election field, district legal boundaries, and official designation issues are not part of this PR scope."
+      ],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "0f6eed30a1c8fa68f9da6d9c4cde258162e55e67"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/1994-taipei-county-council-ballot-accounting.md",
+          "blob": "7c8e65192c127bf3dcc6861ddb31d670d16ec084"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-taipei-county-council-ballot-accounting/ACCEPTANCE-INTAKE.md",
+          "blob": "98d0f8ce5fb44cddf709126648ab55d6a5bb77e3"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-taipei-county-council-ballot-accounting/ORIGINAL-SOURCE-INTAKE.md",
+          "blob": "e572dfcb41348e8619094e48fe6bbdf663b8b977"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-taipei-county-council-ballot-accounting/intake-evidence.json",
+          "blob": "eaff3c1b1775546d5d78ffb89aa2aa762efe15d1"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-taipei-county-council-ballot-accounting/intake-reconciliation.json",
+          "blob": "6e2fa328186bb515cf69d1a62ff0a5234fa3adfc"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-taipei-county-council-ballot-accounting/intake-remaining.json",
+          "blob": "e6146f2100ec6ce6617773ad1fbe0c82046e5f10"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-taipei-county-council-ballot-accounting/issued-not-cast-candidate.json",
+          "blob": "9d714bb74f063cb4f1b48d7070149a313f7f595d"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-taipei-county-council-ballot-accounting/official-overview.csv",
+          "blob": "a28157b7fb0d61bad496954b805005fb8ef2072d"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-taipei-county-council-ballot-accounting/official-scopes.csv",
+          "blob": "294e0af14af9f277826c738e199e90877147e051"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-taipei-county-council-ballot-accounting/raw/16569.pdf",
+          "blob": "38b2427ef037427317fa6930a71d39521fc70898"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-taipei-county-council-ballot-accounting/replay-overview-intake.py",
+          "blob": "3817632630b862c7a07b81bbb2f8c5c874bf9cd0"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-taipei-county-council-ballot-accounting/research-package.json",
+          "blob": "ef13fe5f9abf014f00ec060b444f04e0e0be9b2d"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-taipei-county-council-ballot-accounting/source-manifest.json",
+          "blob": "e183df26a28d8b4a7ca0d199b9d1c578e34b6e4c"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-taipei-county-council-ballot-accounting/verify-original-proposals.py",
+          "blob": "a2796e565e370ea38e3288de9107ebfa8e30178c"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1994-taipei-county-council-ballot-accounting/verify.py",
+          "blob": "ecbb9c68970a67600e9f61f7ef2268f120a5731b"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-1994-council.json",
+          "blob": "375bfc108768623311cc14695886ea66ba752e4e"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-local.js",
+          "blob": "cf5410c2f305f008130acef2124fad756662b110"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "ed404a15d32bf1797f263096383480339310ca4f"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261218-159-taipei-county-ballot-controls.json",
+          "blob": "e1bcd9cef89ff2d7a99b77002a873e67640bdd3e"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261219-159-184-controls-archive-review.json",
+          "blob": "92196e7779c6810458d7a066e53e79e5fdbbfa08"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261219-pr159-pr858-pr859-scope.json",
+          "blob": "02ba922b97d19b8345117418854292fa9a17fdab"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261219-pr159-pr858-pr859-scope.py",
+          "blob": "b17186e494d14618194ef0af507729495a009dfe"
+        }
+      ],
+      "release": {
+        "releasePR": 1058,
+        "releaseHead": "6165f5103a4dfa35299a39779328b6f84dadc5fd",
+        "mergeSha": "73c2a44079757f4d220895366e4a7aef64381e56",
+        "regressionRun": 50272142347,
+        "visualRun": 50272140970,
+        "pagesRun": 50273746508,
+        "verifyLiveRun": 50273748917
+      },
+      "review": {
+        "scopeProof": "reports/pr-backlog/20261219-pr159-pr858-pr859-scope.json",
+        "netNew": 0
+      }
+    },
+    {
+      "number": 858,
+      "head": "3f2dbfc714c5bb042a4c1187e8782be26db6e5c4",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（唯一正式发布执行者）",
+      "reviewId": "20261219-858-verified-scope-closure",
+      "reviewedAtMain": "55321ddefab1432bc2a931e8b5ed84996a628636",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "village-scope:2026:64000:zuoying-fuai#19-listed-parts-only"
+      ],
+      "remaining": [],
+      "exclusions": [
+        "No exact boundary, legal precinct assignment, vote transfer, or entire-neighborhood interpretation."
+      ],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "0f6eed30a1c8fa68f9da6d9c4cde258162e55e67"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-fuai-neighborhood-crosswalk/CHECKSUMS.sha256",
+          "blob": "fa510810631da389080c671b07194bfcb632bb60"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-fuai-neighborhood-crosswalk/HANDOFF.md",
+          "blob": "c3984682fa9a99116628251a4000f39f46669b47"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-fuai-neighborhood-crosswalk/crosswalk.json",
+          "blob": "a30da6136eab7e4a40b66c920fd0456acac87fb0"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-fuai-neighborhood-crosswalk/fetch-inputs.sh",
+          "blob": "8db5c13c916790b1f65e364f95abdedc26b0132f"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-fuai-neighborhood-crosswalk/metrics.json",
+          "blob": "84f725a8eef72128061ae3a057ff6e6cedceb731"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-fuai-neighborhood-crosswalk/reference-inputs.tsv",
+          "blob": "b4b3adfa5c43e4ec6457682fc3664c1f6688f4b1"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-fuai-neighborhood-crosswalk/transcribed-headings.json",
+          "blob": "4787616fe27bd46e8af670bc266accc0de8117c4"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-fuai-neighborhood-crosswalk/verify.py",
+          "blob": "3c2ec502423ca508e6e2aec56a4e538024a30cea"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-geography.json",
+          "blob": "8f092d4a610f5b4ee79070fd4da35942b2d300bb"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-villages.js",
+          "blob": "fef6d176072167e439664dbcd4e79d94c42a711a"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261219-858-859-zuoying-fuai-fushan-replay.json",
+          "blob": "b48fbc99129a62890d02e732099e238b69b055a2"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261219-pr159-pr858-pr859-scope.json",
+          "blob": "02ba922b97d19b8345117418854292fa9a17fdab"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261219-pr159-pr858-pr859-scope.py",
+          "blob": "b17186e494d14618194ef0af507729495a009dfe"
+        }
+      ],
+      "release": {
+        "releasePR": 1104,
+        "releaseHead": "90b9ba6f2824930b4e0e435e73ff6d5f0258d26d",
+        "mergeSha": "c85d3e98ca5856fb3b6b2da6174484fd87357713",
+        "regressionRun": 50476132351,
+        "visualRun": 50476132357,
+        "pagesRun": 50477090021,
+        "verifyLiveRun": 50477091180
+      },
+      "review": {
+        "scopeProof": "reports/pr-backlog/20261219-pr159-pr858-pr859-scope.json",
+        "netNew": 0
+      }
+    },
+    {
+      "number": 859,
+      "head": "6d20bbe7e596b873566a993cf732cc7723dc7fdd",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（唯一正式发布执行者）",
+      "reviewId": "20261219-859-verified-scope-closure",
+      "reviewedAtMain": "55321ddefab1432bc2a931e8b5ed84996a628636",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "village-scope:2026:64000:zuoying-fushan-retained#28-listed-parts-only"
+      ],
+      "remaining": [],
+      "exclusions": [
+        "Other three books are context only. No exact boundary, legal precinct assignment, vote transfer, or whole-neighborhood interpretation."
+      ],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "0f6eed30a1c8fa68f9da6d9c4cde258162e55e67"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-fushan-retained-neighborhood-crosswalk/CHECKSUMS.sha256",
+          "blob": "7384db0dc20a03b53a4e4a69f0c46484ce84e20a"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-fushan-retained-neighborhood-crosswalk/HANDOFF.md",
+          "blob": "bcd643839bac2bad19a6f1f6d78885cfc708a85c"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-fushan-retained-neighborhood-crosswalk/crosswalk.json",
+          "blob": "f058a3315032c7c8c3acc9556fce0ffa394bfaf1"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-fushan-retained-neighborhood-crosswalk/fetch-inputs.sh",
+          "blob": "8db5c13c916790b1f65e364f95abdedc26b0132f"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-fushan-retained-neighborhood-crosswalk/metrics.json",
+          "blob": "feb46565bbec70192b50cd9ab3cc308d1807ec15"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-fushan-retained-neighborhood-crosswalk/reference-inputs.tsv",
+          "blob": "4220990a269bd7a9a8ba6e3b9328af8a333f5d8f"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-fushan-retained-neighborhood-crosswalk/related-checksums.tsv",
+          "blob": "b932daa6e5edd37f4502b7e2e3f3ca63f2033373"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-fushan-retained-neighborhood-crosswalk/related-sources.tsv",
+          "blob": "fe9a50579b1dd2241818340738556b504aea838a"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-fushan-retained-neighborhood-crosswalk/transcribed-headings.json",
+          "blob": "c780c382d1227197b5434ff2127967b497c201fe"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-fushan-retained-neighborhood-crosswalk/verify-related.py",
+          "blob": "63a341aba297cb6c7c5b83eb3c6974a4d73eeeb8"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-fushan-retained-neighborhood-crosswalk/verify.py",
+          "blob": "3c2ec502423ca508e6e2aec56a4e538024a30cea"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-geography.json",
+          "blob": "8f092d4a610f5b4ee79070fd4da35942b2d300bb"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-villages.js",
+          "blob": "fef6d176072167e439664dbcd4e79d94c42a711a"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261219-858-859-zuoying-fuai-fushan-replay.json",
+          "blob": "b48fbc99129a62890d02e732099e238b69b055a2"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261219-pr159-pr858-pr859-scope.json",
+          "blob": "02ba922b97d19b8345117418854292fa9a17fdab"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261219-pr159-pr858-pr859-scope.py",
+          "blob": "b17186e494d14618194ef0af507729495a009dfe"
+        }
+      ],
+      "release": {
+        "releasePR": 1104,
+        "releaseHead": "90b9ba6f2824930b4e0e435e73ff6d5f0258d26d",
+        "mergeSha": "c85d3e98ca5856fb3b6b2da6174484fd87357713",
+        "regressionRun": 50476132351,
+        "visualRun": 50476132357,
+        "pagesRun": 50477090021,
+        "verifyLiveRun": 50477091180
+      },
+      "review": {
+        "scopeProof": "reports/pr-backlog/20261219-pr159-pr858-pr859-scope.json",
+        "netNew": 0
+      }
     }
   ],
   "migrationNote": "Batch2 candidate after #982 live verification; two prior scopes refreshed, two partial indigenous station scopes added, preserve remaining tasks.; the two #982 station scopes use the exact new runtime blobs, independently reviewed as reporting-only changes and tested by stage run 49599152892. All four retain remaining work."
