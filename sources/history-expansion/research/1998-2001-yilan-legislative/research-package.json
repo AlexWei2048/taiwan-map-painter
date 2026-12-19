@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 2,
+  "baseSha": "4b7d8aaa212d3e40be660adb95e8a93f0833afe3",
+  "batchId": "1998-2001-yilan-legislative-current-proof",
+  "owner": "eggroll",
+  "status": "needs_revision",
+  "tasks": [
+    {
+      "queue": "regular",
+      "taskId": "7df5962bbf344c3b524419f1",
+      "scope": "宜兰1998县级票与候选人性别/原名，仅审存量及三处异文中的两处",
+      "state": "reviewing"
+    },
+    {
+      "queue": "regular",
+      "taskId": "f79f1c5618433ee3390deaec",
+      "scope": "宜兰2001县级票与候选人性别；原始异文保留",
+      "state": "reviewing"
+    }
+  ],
+  "files": [
+    {
+      "path": "reconcile.py",
+      "role": "replay",
+      "sha256": "2dda9677c5f47159f37b6eacebf5ead0bcd1c51040a125934861e9f4ed2cf8ef"
+    },
+    {
+      "path": "replay-current.py",
+      "role": "replay",
+      "sha256": "c510f71cb0f67ea97b2b26dab1c0bf0be4dee3624832dfbe62454c25108ee93a"
+    },
+    {
+      "path": "candidate-county-crosscheck.csv",
+      "role": "structured",
+      "sha256": "7237fc08ed4fd50e93ed05c661d56f4358e73ed485a0b7cb21ea55346261623b"
+    },
+    {
+      "path": "town-regional-crosscheck.csv",
+      "role": "structured",
+      "sha256": "dc714abaa3b12f8a6a6dd5baa315db019685c9db5d370473245470fcf9f6d0f4"
+    },
+    {
+      "path": "source-controls.json",
+      "role": "evidence",
+      "sha256": "56763a82785ae803ac5bc3b6a94f87df869fa8aa09d63fd2eb8f60778b272bf7"
+    },
+    {
+      "path": "reconciliation-current.json",
+      "role": "reconciliation",
+      "sha256": "f0b85e05382f996017d26f7a349d07a6b101144a52cc80564f6bfb6152d8e649"
+    },
+    {
+      "path": "remaining.json",
+      "role": "remaining",
+      "sha256": "300d31b3d9b30c2283d1cb87dcf6fd9602b608f1ecdf3e64f3744a7e6b7e36e2"
+    },
+    {
+      "path": "retention-candidate.json",
+      "role": "candidate",
+      "sha256": "e560cdadba5750e45c59e61942afb31e13668946db1ddc49f73037389f7a2b71"
+    },
+    {
+      "path": "raw/aa6de778-c883-497c-8cc9-49be8fa7f3a9.pdf",
+      "role": "raw",
+      "sha256": "020ad47c667329f4e9044acf7fae0f4712411684e648b403a79c004176f69e03"
+    },
+    {
+      "path": "raw/8c14ab03-3b23-469a-b9c4-94e67bd65960.pdf",
+      "role": "raw",
+      "sha256": "72c18cb78cfc640dc8dd9aa601e253eb54d0f715e2fe6d19e641ad9010b58dd9"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "yilan98",
+      "url": "https://web.cec.gov.tw/api/file/aa6de778-c883-497c-8cc9-49be8fa7f3a9.pdf",
+      "locator": "1998宜兰县选委会，实投日1998-12-05，物理1–4页",
+      "rawPath": "raw/aa6de778-c883-497c-8cc9-49be8fa7f3a9.pdf",
+      "primary": {
+        "cec": "record",
+        "nccu": "unchecked",
+        "taiwanvotes": "unchecked"
+      }
+    },
+    {
+      "id": "yilan01",
+      "url": "https://web.cec.gov.tw/api/file/8c14ab03-3b23-469a-b9c4-94e67bd65960.pdf",
+      "locator": "2001宜兰县选委会，实投日2001-12-01，物理1–6页",
+      "rawPath": "raw/8c14ab03-3b23-469a-b9c4-94e67bd65960.pdf",
+      "primary": {
+        "cec": "record",
+        "nccu": "unchecked",
+        "taiwanvotes": "unchecked"
+      }
+    }
+  ],
+  "checks": [
+    {
+      "id": "existing-1998-yilan-plains-county-totals",
+      "kind": "turnout",
+      "electorate": 695,
+      "cast": 273,
+      "valid": 265,
+      "invalid": 8
+    }
+  ],
+  "candidates": [],
+  "specializedCandidate": {
+    "path": "retention-candidate.json",
+    "role": "evidence_only",
+    "manualReviewRequired": true
+  },
+  "remaining": [
+    "retain_existing_with_new_primary_corroboration gender",
+    "retain_existing_nomination_spelling_preserve_local_variant candidate_name",
+    "hold_no_same_grain_independent_original_count county_votes"
+  ]
+}
