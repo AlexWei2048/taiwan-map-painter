@@ -1,0 +1,503 @@
+{
+  "schemaVersion": 1,
+  "formalBase": "69e6a8065c684013f0d5eb3a7afa9b4c36a0cc46",
+  "electionDate": "2026-11-28",
+  "effectiveDate": "2026-07-01",
+  "eventId": "kaohsiung-2026-07-01-reorganization",
+  "formalFile": "assets/village-geography.json",
+  "formalField": "zuoyingZizhuPidongXinshangNeighborhoodTransferEvidence",
+  "scope": "Only partial relationships printed in the official neighborhood heading rows; not whole neighborhoods or polling districts.",
+  "counts": {
+    "officialPDFs": 3,
+    "physicalPages": 80,
+    "dataPages": 79,
+    "newlyArchivedUniqueRelations": 14,
+    "publishedOverlap": 0,
+    "newVoteFields": 0
+  },
+  "inputs": {
+    "851": {
+      "head": "1ed26b33b52945f074f55f8192b5f1c7bde25c9c",
+      "headings": "sources/history-expansion/research/2026-kaohsiung-zuoying-zizhu-pidong-neighborhood-crosswalk/transcribed-headings.json",
+      "crosswalk": "sources/history-expansion/research/2026-kaohsiung-zuoying-zizhu-pidong-neighborhood-crosswalk/crosswalk.json",
+      "sources": {
+        "zizhu.pdf": "https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/223/RelFile/80553/528876/62f07c19-eefd-428f-88b3-11bd33b630dc.pdf",
+        "pidong.pdf": "https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/223/RelFile/80553/528869/0c7bc720-5d99-4197-aa64-e3dbe9ddd5ab.pdf"
+      }
+    },
+    "860": {
+      "head": "1436b14ff3d79d9c296e7f67d3e34c58bae69081",
+      "headings": "sources/history-expansion/research/2026-kaohsiung-zuoying-xinshang-retained-neighborhood-crosswalk/transcribed-headings.json",
+      "crosswalk": "sources/history-expansion/research/2026-kaohsiung-zuoying-xinshang-retained-neighborhood-crosswalk/crosswalk.json",
+      "sources": {
+        "xinshang.pdf": "https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/223/RelFile/80553/528884/3e9dc635-1230-4192-878d-74265c77281c.pdf"
+      }
+    }
+  },
+  "fingerprints": {
+    "zizhu.pdf": "1f67660d7b96e1d81af1f0dea118f3022959cd318e3331251a8dc1d3d8804392",
+    "pidong.pdf": "a3cce2ed4886935e24d40ff976bd706657b9cded8362539ad052e1f613905178",
+    "xinshang.pdf": "4f740bee72f449f92617df38ef411813de0d3e239c88f454db89f48fc267b7c6"
+  },
+  "priorAcceptedPaths": [
+    "sources/history-expansion/research/2026-kaohsiung-zuoying-gaotie-neighborhood-crosswalk/crosswalk.json",
+    "reports/research-handoffs/20261219-848-852-xinchao-neighborhood-acceptance.json",
+    "sources/history-expansion/research/2026-kaohsiung-zuoying-chongsheng-zhongbei-neighborhood-crosswalk/crosswalk.json"
+  ],
+  "replay": {
+    "script": "reports/research-handoffs/20261219-851-860-zuoying-retained-neighborhood-replay.py",
+    "workingDirectoryInputs": "Download three PDF files under the given names; use research heads and paths indicated in inputs to save 851/860-headings.json and 851/860-crosswalk.json; save priorAcceptedPaths under prior0.json, prior1.json and prior2.json in order from formalBase."
+  },
+  "recorded": {
+    "851": {
+      "physicalPages": 10,
+      "dataPages": 10,
+      "separatorPages": [],
+      "relations": 3,
+      "rows": [
+        {
+          "fromVillage": "埤東里",
+          "fromNeighbor": 10,
+          "toVillage": "埤東里",
+          "toNeighbor": 12,
+          "pages": [
+            [
+              "pidong.pdf",
+              1
+            ]
+          ]
+        },
+        {
+          "fromVillage": "埤東里",
+          "fromNeighbor": 16,
+          "toVillage": "埤東里",
+          "toNeighbor": 12,
+          "pages": [
+            [
+              "pidong.pdf",
+              2
+            ]
+          ]
+        },
+        {
+          "fromVillage": "自助里",
+          "fromNeighbor": 22,
+          "toVillage": "自助里",
+          "toNeighbor": 24,
+          "pages": [
+            [
+              "zizhu.pdf",
+              1
+            ],
+            [
+              "zizhu.pdf",
+              2
+            ],
+            [
+              "zizhu.pdf",
+              3
+            ],
+            [
+              "zizhu.pdf",
+              4
+            ],
+            [
+              "zizhu.pdf",
+              5
+            ],
+            [
+              "zizhu.pdf",
+              6
+            ],
+            [
+              "zizhu.pdf",
+              7
+            ],
+            [
+              "zizhu.pdf",
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    "860": {
+      "physicalPages": 70,
+      "dataPages": 69,
+      "separatorPages": [
+        70
+      ],
+      "relations": 11,
+      "rows": [
+        {
+          "fromVillage": "新上里",
+          "fromNeighbor": 34,
+          "toVillage": "新上里",
+          "toNeighbor": 23,
+          "pages": [
+            [
+              "xinshang.pdf",
+              1
+            ],
+            [
+              "xinshang.pdf",
+              2
+            ],
+            [
+              "xinshang.pdf",
+              3
+            ],
+            [
+              "xinshang.pdf",
+              4
+            ],
+            [
+              "xinshang.pdf",
+              5
+            ],
+            [
+              "xinshang.pdf",
+              6
+            ],
+            [
+              "xinshang.pdf",
+              7
+            ],
+            [
+              "xinshang.pdf",
+              8
+            ],
+            [
+              "xinshang.pdf",
+              9
+            ],
+            [
+              "xinshang.pdf",
+              10
+            ]
+          ]
+        },
+        {
+          "fromVillage": "新上里",
+          "fromNeighbor": 37,
+          "toVillage": "新上里",
+          "toNeighbor": 25,
+          "pages": [
+            [
+              "xinshang.pdf",
+              15
+            ],
+            [
+              "xinshang.pdf",
+              16
+            ],
+            [
+              "xinshang.pdf",
+              17
+            ],
+            [
+              "xinshang.pdf",
+              18
+            ],
+            [
+              "xinshang.pdf",
+              19
+            ]
+          ]
+        },
+        {
+          "fromVillage": "新上里",
+          "fromNeighbor": 40,
+          "toVillage": "新上里",
+          "toNeighbor": 30,
+          "pages": [
+            [
+              "xinshang.pdf",
+              46
+            ],
+            [
+              "xinshang.pdf",
+              47
+            ],
+            [
+              "xinshang.pdf",
+              48
+            ],
+            [
+              "xinshang.pdf",
+              49
+            ],
+            [
+              "xinshang.pdf",
+              50
+            ],
+            [
+              "xinshang.pdf",
+              51
+            ]
+          ]
+        },
+        {
+          "fromVillage": "新上里",
+          "fromNeighbor": 43,
+          "toVillage": "新上里",
+          "toNeighbor": 31,
+          "pages": [
+            [
+              "xinshang.pdf",
+              52
+            ],
+            [
+              "xinshang.pdf",
+              53
+            ],
+            [
+              "xinshang.pdf",
+              54
+            ],
+            [
+              "xinshang.pdf",
+              55
+            ],
+            [
+              "xinshang.pdf",
+              56
+            ],
+            [
+              "xinshang.pdf",
+              57
+            ],
+            [
+              "xinshang.pdf",
+              58
+            ]
+          ]
+        },
+        {
+          "fromVillage": "新上里",
+          "fromNeighbor": 44,
+          "toVillage": "新上里",
+          "toNeighbor": 27,
+          "pages": [
+            [
+              "xinshang.pdf",
+              24
+            ],
+            [
+              "xinshang.pdf",
+              25
+            ],
+            [
+              "xinshang.pdf",
+              26
+            ],
+            [
+              "xinshang.pdf",
+              27
+            ],
+            [
+              "xinshang.pdf",
+              28
+            ],
+            [
+              "xinshang.pdf",
+              29
+            ],
+            [
+              "xinshang.pdf",
+              30
+            ],
+            [
+              "xinshang.pdf",
+              31
+            ]
+          ]
+        },
+        {
+          "fromVillage": "新上里",
+          "fromNeighbor": 45,
+          "toVillage": "新上里",
+          "toNeighbor": 28,
+          "pages": [
+            [
+              "xinshang.pdf",
+              32
+            ],
+            [
+              "xinshang.pdf",
+              33
+            ],
+            [
+              "xinshang.pdf",
+              34
+            ],
+            [
+              "xinshang.pdf",
+              35
+            ],
+            [
+              "xinshang.pdf",
+              36
+            ],
+            [
+              "xinshang.pdf",
+              37
+            ]
+          ]
+        },
+        {
+          "fromVillage": "新上里",
+          "fromNeighbor": 50,
+          "toVillage": "新上里",
+          "toNeighbor": 33,
+          "pages": [
+            [
+              "xinshang.pdf",
+              65
+            ],
+            [
+              "xinshang.pdf",
+              66
+            ],
+            [
+              "xinshang.pdf",
+              67
+            ],
+            [
+              "xinshang.pdf",
+              68
+            ],
+            [
+              "xinshang.pdf",
+              69
+            ]
+          ]
+        },
+        {
+          "fromVillage": "新上里",
+          "fromNeighbor": 51,
+          "toVillage": "新上里",
+          "toNeighbor": 24,
+          "pages": [
+            [
+              "xinshang.pdf",
+              11
+            ],
+            [
+              "xinshang.pdf",
+              12
+            ],
+            [
+              "xinshang.pdf",
+              13
+            ],
+            [
+              "xinshang.pdf",
+              14
+            ]
+          ]
+        },
+        {
+          "fromVillage": "新上里",
+          "fromNeighbor": 54,
+          "toVillage": "新上里",
+          "toNeighbor": 29,
+          "pages": [
+            [
+              "xinshang.pdf",
+              38
+            ],
+            [
+              "xinshang.pdf",
+              39
+            ],
+            [
+              "xinshang.pdf",
+              40
+            ],
+            [
+              "xinshang.pdf",
+              41
+            ],
+            [
+              "xinshang.pdf",
+              42
+            ],
+            [
+              "xinshang.pdf",
+              43
+            ],
+            [
+              "xinshang.pdf",
+              44
+            ],
+            [
+              "xinshang.pdf",
+              45
+            ]
+          ]
+        },
+        {
+          "fromVillage": "新上里",
+          "fromNeighbor": 57,
+          "toVillage": "新上里",
+          "toNeighbor": 26,
+          "pages": [
+            [
+              "xinshang.pdf",
+              20
+            ],
+            [
+              "xinshang.pdf",
+              21
+            ],
+            [
+              "xinshang.pdf",
+              22
+            ],
+            [
+              "xinshang.pdf",
+              23
+            ]
+          ]
+        },
+        {
+          "fromVillage": "新上里",
+          "fromNeighbor": 58,
+          "toVillage": "新上里",
+          "toNeighbor": 32,
+          "pages": [
+            [
+              "xinshang.pdf",
+              59
+            ],
+            [
+              "xinshang.pdf",
+              60
+            ],
+            [
+              "xinshang.pdf",
+              61
+            ],
+            [
+              "xinshang.pdf",
+              62
+            ],
+            [
+              "xinshang.pdf",
+              63
+            ],
+            [
+              "xinshang.pdf",
+              64
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "geometryCertified": false,
+  "legalPrecinctMapping": false,
+  "allowVoteAllocation": false,
+  "closureApproved": false
+}
