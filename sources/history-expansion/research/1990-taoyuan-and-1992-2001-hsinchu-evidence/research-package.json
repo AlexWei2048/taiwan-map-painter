@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 2,
+  "baseSha": "ac439afbc57e48e61079cd35eed1ddc3e48176a9",
+  "batchId": "1993-yangmei-original-unreturned-ballots",
+  "owner": "eggroll",
+  "status": "ready",
+  "tasks": [
+    {
+      "queue": "regular",
+      "taskId": "f01a13d7a761a99a7c2f0119",
+      "scope": "1994地方届次任务下实际1993桃园县长杨梅镇已领未投，附属字段，不改四项",
+      "state": "ready"
+    }
+  ],
+  "files": [
+    {
+      "path": "raw/yangmei.ods",
+      "role": "raw",
+      "sha256": "d4392dec1d144ace92b3aef081a2249c90e1e635a02bb53003de0b28b2424aaa"
+    },
+    {
+      "path": "hsinchu-regional.csv",
+      "role": "structured",
+      "sha256": "fed3a266da9ce8890537830ed461f883779adbe583d02f9afaa45a22099ce0fb"
+    },
+    {
+      "path": "yangmei-intake.json",
+      "role": "candidate",
+      "sha256": "243a8516ef3b88cf4e624d2f243263e6341e1999318e6e175a03595c7b7bd1e3"
+    },
+    {
+      "path": "source-current.json",
+      "role": "evidence",
+      "sha256": "6ec254e53cd2f178be3f1eca89c0fc741dc1c632d5685d3be0b1d55ba3bebb25"
+    },
+    {
+      "path": "evidence.json",
+      "role": "reconciliation",
+      "sha256": "3b8db3fbf0d22be7ffa0936efd6d398fb3be94cc9816c1586a5e44101f685e0f"
+    },
+    {
+      "path": "replay-yangmei-intake.py",
+      "role": "replay",
+      "sha256": "33a935230dd23ae7ae752ad34eb85c43d64da2821cafd4f05511bc2b32979b1c"
+    },
+    {
+      "path": "remaining.json",
+      "role": "remaining",
+      "sha256": "3dbcec095089007f9830fed0818ec51eca9a896e5a64eec60c4881206ee11326"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "yangmei-yearbook-3-5-r8-l8",
+      "url": "https://ws.tycg.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvODIvUmVsRmlsZS8xMjY4OS84NzQ5NjcvMTAz6YG46IiJ57Wx6KiI6KGoLm9kcw%3d%3d&n=MTAz6YG46IiJ57Wx6KiI6KGoLm9kcw%3d%3d",
+      "locator": "《103年楊梅區統計年報》表3-5，印26–27页，市長選舉概況!L8",
+      "rawPath": "raw/yangmei.ods",
+      "primary": {
+        "cec": "unchecked",
+        "nccu": "unchecked",
+        "taiwanvotes": "unchecked"
+      }
+    }
+  ],
+  "checks": [
+    {
+      "id": "yangmei-1993-core-unchanged",
+      "kind": "turnout",
+      "electorate": 64298,
+      "cast": 45706,
+      "valid": 44648,
+      "invalid": 1058
+    }
+  ],
+  "candidates": [],
+  "specializedCandidate": {
+    "path": "yangmei-intake.json",
+    "optionalFieldCount": 1,
+    "manualReviewRequired": true
+  },
+  "remaining": [
+    "1990龍潭鄉游日正与大溪鎮林熺達仅登记为当选报道旁证；两地个人票数、号次、推荐及法定公告继续未知，不做正式当选标记。",
+    "1993杨梅镇6票仅是已领未投，不能计入投票人数、无效票或1997补选。1997补选及五届定期镇级四项在本轮正式库已存在。",
+    "新竹县志1992表未载现任；其余三届17项与正式元数据一致，不再改任何已有性别、现任或票数。"
+  ]
+}
