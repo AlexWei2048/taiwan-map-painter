@@ -158,6 +158,45 @@ def backlog(rows):
             "resume_eligible" if n<10 and ready<5 else "hold",
             "duplicateClaims":{k:sorted(v) for k,v in claims.items() if len(v)>1}}
 
+def work_phase(snapshot):
+    """Read-only gate for a fresh, complete GitHub snapshot and backlog handoff."""
+    main, observed = snapshot.get("main"), snapshot.get("observedMain")
+    n, ready = snapshot.get("openResearch"), snapshot.get("ready")
+    previous = snapshot.get("previousMode")
+    checks = snapshot.get("resumeChecks")
+    reasons = []
+    mode = "stop_new"
+    if not isinstance(main, str) or not re.fullmatch(r"[0-9a-f]{40}", main) or observed != main:
+        reasons.append("unstable_main")
+    if snapshot.get("paginationComplete") is not True:
+        reasons.append("incomplete_open_pr_snapshot")
+    if type(n) is not int or n < 0:
+        reasons.append("unknown_open_research")
+    if previous not in ("stop_new", "replenish", "drain"):
+        reasons.append("unknown_previous_mode")
+    if not reasons:
+        if n >= 50:
+            reasons.append("research_at_stop_threshold")
+        elif type(ready) is not int or not 0 <= ready <= n:
+            reasons.append("unknown_ready")
+        elif previous == "stop_new":
+            if n >= 10 or ready >= 5:
+                reasons.append("resume_threshold_not_met")
+            if not isinstance(checks, dict):
+                checks = {}
+            reasons.extend(key for key in ("readyIntakeClear", "feedbackClear", "residualsTracked", "policyAllows")
+                           if checks.get(key) is not True)
+            if not reasons:
+                mode = "replenish"
+        elif not isinstance(checks, dict) or checks.get("policyAllows") is not True:
+            reasons.append("policyAllows")
+        else:
+            mode = "drain" if n >= 20 or ready >= 10 else "replenish"
+    return {"main":main, "openResearch":n, "ready":ready, "previousMode":previous,
+            "mode":mode, "routineResearchEligible":mode != "stop_new",
+            "acceptanceContinues":True, "reasons":reasons, "safeForMutation":False}
+
+
 def stage(m, package, repo, approval, out):
     """Prepare isolated files; never write to the production checkout."""
     a = load(approval)
@@ -395,7 +434,7 @@ def selftest():
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)
-    p.add_argument("command",choices=["validate","plan","stage","replay","branch-check","evidence-presence","backlog","ledger","metrics","selftest"])
+    p.add_argument("command",choices=["validate","plan","stage","replay","branch-check","evidence-presence","backlog","phase","ledger","metrics","selftest"])
     p.add_argument("path",nargs="?")
     p.add_argument("--repo",default=".")
     p.add_argument("--approval")
@@ -408,6 +447,8 @@ def main():
         result=selftest()
     elif a.command=="backlog":
         result=backlog(load(a.path))
+    elif a.command=="phase":
+        result=work_phase(load(a.path))
     elif a.command=="ledger":
         result=ledger(load(a.path))
     elif a.command=="metrics":
