@@ -1,0 +1,110 @@
+{
+  "researchPR": 865,
+  "researchHead": "8a3a951c003f6b748c9a1246be6ff414ae614378",
+  "archives": [
+    {
+      "path": "sources/history-expansion/research/2026-pingtung-wanluan-0444-indigenous-correction/CHECKSUMS.sha256",
+      "blob": "bd08217eed1037d08763f6d5da0f0ac9e81737dd"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-pingtung-wanluan-0444-indigenous-correction/HANDOFF.md",
+      "blob": "79d8825359b7eaf585f1476a16809dca3cdb6edf"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-pingtung-wanluan-0444-indigenous-correction/build-0444-scope-review.py",
+      "blob": "506528c765142c1ec5eeb16ea2ffcdc6a75de36a"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-pingtung-wanluan-0444-indigenous-correction/scope-correction.json",
+      "blob": "0208a70cab64c73a6499b6412fd19204e1db890a"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-pingtung-wanluan-0444-indigenous-correction/sources.json",
+      "blob": "009ca50334bcc8622c7c0a436713e5051ca1af58"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-pingtung-wanluan-0444-indigenous-correction/verify.py",
+      "blob": "778d661102ba88f33f4fe40ebe972bd18afb5520"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-pingtung-wanluan-0444-indigenous-correction/wanluan-0444-scope-review.json",
+      "blob": "62caeeb89c5e2102d081ea36dc0c7e128bc866d8"
+    }
+  ],
+  "initialRelease": {
+    "releasePR": 1065,
+    "releaseHead": "8d2b111081fdbcca775b0c5c551ca1c046fdec3e",
+    "mergeSha": "152ee6c6057735c8c21617b38f672281eba2cc28",
+    "regressionRun": 50306619128,
+    "visualRun": 50306619137,
+    "pagesRun": 50308078429,
+    "verifyLiveRun": 50308080440
+  },
+  "release": {
+    "releasePR": 1085,
+    "releaseHead": "0f2bf13deb28325ef6d8bfb938909ab3ba9a48ab",
+    "mergeSha": "6a34a55d27caf11b0e3bf205cd290c6e5b1f45ae",
+    "regressionRun": 50419795768,
+    "visualRun": 50419795522,
+    "pagesRun": 50421054973,
+    "verifyLiveRun": 50421056923
+  },
+  "noticeAsset": "assets/village-precincts/2026-pingtung-wanluan-0444-notice.json",
+  "scope": "Only the signed November 3 correction of the two council indigenous ballot scopes of polling station 0444. #1065 archived the findings and #1085 publishes the official nominal neighborhood correction. No allocation to an entire village.",
+  "recordKeys": [
+    "council:10013:08/0444",
+    "council:10013:11/0444"
+  ],
+  "exclusions": [
+    "Ordinary electorate unchanged",
+    "No whole-village integration; no village ID or geographic boundary",
+    "No candidate vote or statistic changes; #869 and other station issues remain separate"
+  ],
+  "observations": {
+    "officialScopeRecords": 2,
+    "netNewVotes": 0,
+    "netNewStatistics": 0
+  },
+  "originalEvidence": {
+    "signed_attachment_table": {
+      "url": "https://web.cec.gov.tw/api/file/9e4184c9-2251-41a5-9148-3674d83bba79.pdf",
+      "sha256": "05c6bd935c40ad4282912a66aea673d6aa19fbb73c76395719f0963a11e31e47",
+      "locator": "物理第1页，0444更正前后；第2页空白"
+    },
+    "editable_duplicate": {
+      "url": "https://web.cec.gov.tw/api/file/331f57ba-aac6-44ea-8544-0bea5b439d13.odt",
+      "sha256": "6e1cc63ebf97ad54b40ae16668c1ba4e74cd7b05d301960c7175c890734a6dfa",
+      "locator": "附件表第2、3行，与PDF同源"
+    },
+    "official_returns": {
+      "url": "https://web.cec.gov.tw/api/file/ac887837-c99c-4d84-be9d-7abcb362bc3b.pdf",
+      "sha256": "f63cd0c990950890141fd4f6ee542fed028212b9e841bc6975934ea91cb1becc",
+      "locator": "县表3-2第109、137页，各0444行"
+    },
+    "notice_page": {
+      "url": "https://web.cec.gov.tw/ptec/article/65536"
+    },
+    "repository_plains": {
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/bcb19fe664cbdad8468af4c14a695e6aae1710f0/sources/history-expansion/research/2026-pingtung-council-precincts/plains.csv",
+      "sha256": "5dd0a910043e10085ce0ecbded0b46a433341a0f16a95e8ee078576cad6e03ab",
+      "locator": "萬巒鄉0444；#681旧值、同一最终官报"
+    },
+    "repository_mountain": {
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/bcb19fe664cbdad8468af4c14a695e6aae1710f0/sources/history-expansion/research/2026-pingtung-council-precincts/mountain.csv",
+      "sha256": "7dc6dd6bfec0f90efd0f8cce68c1fa678e06908f694a8383852453196c2bb56c",
+      "locator": "萬巒鄉0444；#681旧值、同一最终官报"
+    }
+  },
+  "reviewedAtMain": "6a34a55d27caf11b0e3bf205cd290c6e5b1f45ae",
+  "publicFiles": {
+    "assets/village-precincts/2026-pingtung-wanluan-0444-notice.json": "8ad913127ac235e621663434620ebdf5ec6a1e31f5df00c87cbbe942af080eb7",
+    "assets/village-precincts/2026-council-intake.json": "7da885a64e16da2afbe17b3cc2a4b2b83276850d6fe80e4e3bff00adda1ea06e",
+    "assets/village-precincts/2026-council-plains.json": "6c06de84723b2dfdbe0f5cf96d6bb34008d7877783da71102759ce5091961617",
+    "assets/village-precincts/2026-council-mountain.json": "5ab47a149f6decce821b3f51e5b78c321ade79006cb49add9f72550bb80143a7"
+  },
+  "runtimeNoChange": [
+    "history-villages.js",
+    "history-village-core.js"
+  ],
+  "review": "Downloaded the two official ballot corrections and existing unchanged precinct files from actual Pages; original archived notice and regression test verify scope, ballots and values without importing votes."
+}

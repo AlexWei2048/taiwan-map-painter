@@ -1,0 +1,103 @@
+{
+  "researchHead": "0ace89855686ac411863ab224dc357b7ae514f20",
+  "researchBranch": "research/2026-hsinchu-city-indigenous-paper-precinct-scope",
+  "archives": [
+    {
+      "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-paper-precinct-scope/CHECKSUMS.sha256",
+      "blob": "fc54c8b7f510d1d607079c68ea09ee2bde4bd73a"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-paper-precinct-scope/HANDOFF.md",
+      "blob": "6d526f3350dc287d35b0a59771ff39b077da1c98"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-paper-precinct-scope/build-scope-evidence.py",
+      "blob": "430bfa8dd60cab1bd0d3a27f1c5db2317ab2ac1b"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-paper-precinct-scope/notice-rows.tsv",
+      "blob": "d93c87c0ffdde69deea2646670354ea1fc48a8ba"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-paper-precinct-scope/scope-evidence-crosswalk.json",
+      "blob": "be895849e5f5be21ef2a8893421efa2b285995f0"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-paper-precinct-scope/sources.json",
+      "blob": "b64a9e55086ae021cc1cf769b5a569a6bb1f52cb"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-paper-precinct-scope/verify.py",
+      "blob": "e59511415066eb09bf34cb97cf75fef74554ba2d"
+    }
+  ],
+  "initialRelease": {
+    "releasePR": 995,
+    "releaseHead": "467c58a8b82110db6d78312df7d959e8c10aef76",
+    "mergeSha": "72a0ceeb599ab463f55f0421cda9798b504832d8",
+    "regressionRun": 49976688658,
+    "visualRun": 49976688641,
+    "pagesRun": 49977893557,
+    "verifyLiveRun": 49977895378
+  },
+  "release": {
+    "releasePR": 1002,
+    "releaseHead": "5ac8bcd858d7b4558db70b4867b892e8be42d214",
+    "mergeSha": "8fd2638feb04d4eb87e6debdf45cb0c22238e74d",
+    "regressionRun": 50002215376,
+    "visualRun": 50002215443,
+    "pagesRun": 50006474431,
+    "verifyLiveRun": 50006476311
+  },
+  "researchPR": 868,
+  "reviewedAtMain": "6a34a55d27caf11b0e3bf205cd290c6e5b1f45ae",
+  "scope": "既有122列紙本範圍與分票種官方原件、十條改所及八組未拆票之固定交付；已於#995列入歸檔、#1002正式資料保存同範圍。",
+  "observations": {
+    "printedRows": 122,
+    "ballotSpecificTransfers": {
+      "plains": 6,
+      "mountain": 4
+    },
+    "unsplitGroups": 8,
+    "retainedValidVotes": 47,
+    "netNew": 0
+  },
+  "originalSources": {
+    "notice": {
+      "url": "https://web.cec.gov.tw/api/file/0f5a4ff9-df41-416b-8b4a-acf5493bd1fa.pdf",
+      "sha256": "7733e3964cdbcc7bab2270776b0a3aed3ef433ea0ae189a5b0020578b0edd7a4",
+      "locator": "p1公告；p3–11附件，四个原住民范围列；p2、12无表格"
+    },
+    "plain": {
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/797e496f28c0ea7091e2712840775d86d4a92f92/sources/history-expansion/research/2026-hsinchu-city-indigenous-council-villages/0310018.json",
+      "sha256": "f70c1caeb74f376bb8892c47ba6f9bb3c3123816c837f36ac4023714b83ab812",
+      "locator": "平地选民范围"
+    },
+    "mountain": {
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/797e496f28c0ea7091e2712840775d86d4a92f92/sources/history-expansion/research/2026-hsinchu-city-indigenous-council-villages/0210018.json",
+      "sha256": "c58658f0a64cb216c94b21ff56b4654f9d462cc58eb2935c730138c296185dac",
+      "locator": "山地选民范围"
+    },
+    "prior_review": {
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/797e496f28c0ea7091e2712840775d86d4a92f92/sources/history-expansion/research/2026-hsinchu-city-indigenous-council-villages/crosscheck.json",
+      "sha256": "bae68779c22c4fe2aec301ba84374035c102afdfb41323f63fc31813053361f9",
+      "locator": "#761 transfers"
+    },
+    "prior_returns": {
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/797e496f28c0ea7091e2712840775d86d4a92f92/sources/history-expansion/research/2026-hsinchu-city-indigenous-council-villages/station-returns.json.gz",
+      "sha256": "b83679b137f7868b7b9fdea4ab772d4f9a4c389cf410f22a6d093668defc6771",
+      "locator": "#761 逐所辖区与计票"
+    }
+  },
+  "publicFiles": {
+    "assets/village-elections/2026-council-plains/10018.json": "b0bdb491b6a1d0a42872e43c58105d02a471295d75788cdacf5ee42021d1a3cd",
+    "assets/village-elections/2026-council-mountain/10018.json": "ef4522606bb4137e6ba345b02b8827254a92940b8c03d66e828a916d6a95ad34",
+    "history-village-core.js": "c79fa8bd8f820acebec14b17620a17de81b6088c62218d3bb22e452e5e9033cc",
+    "history-villages.js": "92a22113faff00f56205d5029d3e990da0017f0bdcf9ce1c7bae85c89255150e"
+  },
+  "exclusions": [
+    "無當屆準確地界、跨年對照或額外選民轉移；不拆八組合報。",
+    "紙本與分票種網站屬同一選務來源，非獨立三源。",
+    "不重新發布載有門牌等欄位的原紙本；保留原URL和指紋。"
+  ]
+}

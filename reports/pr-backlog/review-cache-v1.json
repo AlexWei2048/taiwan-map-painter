@@ -9644,6 +9644,318 @@
         "scopeProof": "reports/pr-backlog/20261219-pr605-scoped-approval.json",
         "netNew": 0
       }
+    },
+    {
+      "number": 868,
+      "head": "0ace89855686ac411863ab224dc357b7ae514f20",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex 授權的唯一正式發布執行者）",
+      "reviewId": "20261219-868-fixed-paper-scope",
+      "reviewedAtMain": "6a34a55d27caf11b0e3bf205cd290c6e5b1f45ae",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "village:2026-council-plains:10018#paper-scope",
+        "village:2026-council-mountain:10018#paper-scope"
+      ],
+      "remaining": [],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-elections/2026-council-mountain/10018.json",
+          "blob": "f4cf125febe139b1196888a5b25ab38503a6b48a"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-elections/2026-council-plains/10018.json",
+          "blob": "0b5a3a0d64a2214edeffb1c87973fb8bfedb4af0"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "0f6eed30a1c8fa68f9da6d9c4cde258162e55e67"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-village-core.js",
+          "blob": "ecc7a4e7e134407cde72192af130a759578048bc"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-villages.js",
+          "blob": "fef6d176072167e439664dbcd4e79d94c42a711a"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261219-pr868-scope-closure.json",
+          "blob": "ecebbb4b73f503c8664509d29a2944c5c6a4a81e"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261219-pr868-scope-replay.cjs",
+          "blob": "832809b763ebae987996be370da0fd300e78a9ad"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-paper-precinct-scope/CHECKSUMS.sha256",
+          "blob": "fc54c8b7f510d1d607079c68ea09ee2bde4bd73a"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-paper-precinct-scope/HANDOFF.md",
+          "blob": "6d526f3350dc287d35b0a59771ff39b077da1c98"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-paper-precinct-scope/build-scope-evidence.py",
+          "blob": "430bfa8dd60cab1bd0d3a27f1c5db2317ab2ac1b"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-paper-precinct-scope/notice-rows.tsv",
+          "blob": "d93c87c0ffdde69deea2646670354ea1fc48a8ba"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-paper-precinct-scope/scope-evidence-crosswalk.json",
+          "blob": "be895849e5f5be21ef2a8893421efa2b285995f0"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-paper-precinct-scope/sources.json",
+          "blob": "b64a9e55086ae021cc1cf769b5a569a6bb1f52cb"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-city-indigenous-paper-precinct-scope/verify.py",
+          "blob": "e59511415066eb09bf34cb97cf75fef74554ba2d"
+        }
+      ],
+      "initialRelease": {
+        "releasePR": 995,
+        "releaseHead": "467c58a8b82110db6d78312df7d959e8c10aef76",
+        "mergeSha": "72a0ceeb599ab463f55f0421cda9798b504832d8",
+        "regressionRun": 49976688658,
+        "visualRun": 49976688641,
+        "pagesRun": 49977893557,
+        "verifyLiveRun": 49977895378
+      },
+      "release": {
+        "releasePR": 1002,
+        "releaseHead": "5ac8bcd858d7b4558db70b4867b892e8be42d214",
+        "mergeSha": "8fd2638feb04d4eb87e6debdf45cb0c22238e74d",
+        "regressionRun": 50002215376,
+        "visualRun": 50002215443,
+        "pagesRun": 50006474431,
+        "verifyLiveRun": 50006476311
+      },
+      "exclusions": [
+        "無當屆準確地界、跨年對照或額外選民轉移；不拆八組合報。",
+        "紙本與分票種網站屬同一選務來源，非獨立三源。",
+        "不重新發布載有門牌等欄位的原紙本；保留原URL和指紋。"
+      ],
+      "review": {
+        "scopeProof": "reports/pr-backlog/20261219-pr868-scope-closure.json",
+        "netNew": 0
+      }
+    },
+    {
+      "number": 865,
+      "head": "8a3a951c003f6b748c9a1246be6ff414ae614378",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex 授權的唯一正式發布執行者）",
+      "reviewId": "20261219-wanluan-865-nominal-scope",
+      "reviewedAtMain": "6a34a55d27caf11b0e3bf205cd290c6e5b1f45ae",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "village:2026-council-plains:10013#0444-signed-scope",
+        "village:2026-council-mountain:10013#0444-signed-scope"
+      ],
+      "remaining": [],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-intake.json",
+          "blob": "f5d2b7a0b9fa3ec8d4dc04c1e6a5ba09c21c7b8c"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-mountain.json",
+          "blob": "dbe70d913b94d3e96cc98af3c53a2599b007a71d"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-plains.json",
+          "blob": "f7af696e4f17acad8227fcef6578ca215ecb9f8f"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-pingtung-wanluan-0444-notice.json",
+          "blob": "5923d3084969a43e4238481ff2fadd42eb3ba65e"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "0f6eed30a1c8fa68f9da6d9c4cde258162e55e67"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-village-core.js",
+          "blob": "ecc7a4e7e134407cde72192af130a759578048bc"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-villages.js",
+          "blob": "fef6d176072167e439664dbcd4e79d94c42a711a"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261219-pr865-scope-closure.json",
+          "blob": "adc14a178190248d2e643b45f011372db9dff262"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261218-pingtung-865-869-scope-replay.json",
+          "blob": "5c95d2543de0e640360dd3a7591ad098abc1fab0"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-pingtung-wanluan-0444-indigenous-correction/CHECKSUMS.sha256",
+          "blob": "bd08217eed1037d08763f6d5da0f0ac9e81737dd"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-pingtung-wanluan-0444-indigenous-correction/HANDOFF.md",
+          "blob": "79d8825359b7eaf585f1476a16809dca3cdb6edf"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-pingtung-wanluan-0444-indigenous-correction/build-0444-scope-review.py",
+          "blob": "506528c765142c1ec5eeb16ea2ffcdc6a75de36a"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-pingtung-wanluan-0444-indigenous-correction/original/wanluan-0444-correction.pdf",
+          "blob": "87b6baf76f6959bdfbb6da389332be47d94276cb"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-pingtung-wanluan-0444-indigenous-correction/scope-correction.json",
+          "blob": "0208a70cab64c73a6499b6412fd19204e1db890a"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-pingtung-wanluan-0444-indigenous-correction/sources.json",
+          "blob": "009ca50334bcc8622c7c0a436713e5051ca1af58"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-pingtung-wanluan-0444-indigenous-correction/verify.py",
+          "blob": "778d661102ba88f33f4fe40ebe972bd18afb5520"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-pingtung-wanluan-0444-indigenous-correction/wanluan-0444-scope-review.json",
+          "blob": "62caeeb89c5e2102d081ea36dc0c7e128bc866d8"
+        },
+        {
+          "kind": "runtime",
+          "path": "tests/pingtung-wanluan-0444-scope-notice.test.cjs",
+          "blob": "67a6571811ca9315292afcd736ce81379f48b881"
+        }
+      ],
+      "initialRelease": {
+        "releasePR": 1065,
+        "releaseHead": "8d2b111081fdbcca775b0c5c551ca1c046fdec3e",
+        "mergeSha": "152ee6c6057735c8c21617b38f672281eba2cc28",
+        "regressionRun": 50306619128,
+        "visualRun": 50306619137,
+        "pagesRun": 50308078429,
+        "verifyLiveRun": 50308080440
+      },
+      "release": {
+        "releasePR": 1085,
+        "releaseHead": "0f2bf13deb28325ef6d8bfb938909ab3ba9a48ab",
+        "mergeSha": "6a34a55d27caf11b0e3bf205cd290c6e5b1f45ae",
+        "regressionRun": 50419795768,
+        "visualRun": 50419795522,
+        "pagesRun": 50421054973,
+        "verifyLiveRun": 50421056923
+      },
+      "exclusions": [
+        "Ordinary electorate unchanged",
+        "No whole-village integration; no village ID or geographic boundary",
+        "No candidate vote or statistic changes; #869 and other station issues remain separate"
+      ],
+      "review": {
+        "scopeProof": "reports/pr-backlog/20261219-pr865-scope-closure.json",
+        "netNew": 0
+      }
     }
   ],
   "migrationNote": "Batch2 candidate after #982 live verification; two prior scopes refreshed, two partial indigenous station scopes added, preserve remaining tasks.; the two #982 station scopes use the exact new runtime blobs, independently reviewed as reporting-only changes and tested by stage run 49599152892. All four retain remaining work."
