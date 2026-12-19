@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "base": "99cd3bbb1fcdadb6d097584ce16925e571a68633",
+  "articles": [
+    "https://web.cec.gov.tw/central/article/14459"
+  ],
+  "archivedResearch": [
+    {
+      "pr": 326,
+      "head": "a5b9ae2e7475b8c93fa4f540c9b32fb679d31fb8",
+      "scope": "Pingtung D3 only; Nantou D2 already live, 2013 Taichung D2 not part of this release",
+      "action": "closed-unmerged remains closed"
+    },
+    {
+      "pr": 327,
+      "head": "2e825edeb1788009e85b809da0a6b4e4a0f9a1d4",
+      "scope": "Taichung D6, Changhua D4, Miaoli D2 station downloads only",
+      "action": "closed-unmerged remains closed"
+    }
+  ],
+  "result": {
+    "stations": 919,
+    "candidateVoteValues": 3066,
+    "votingStatistics": 3676,
+    "formalTownChecks": 38,
+    "formalContestChecks": 4,
+    "groupedStations": 7,
+    "changedFormalTownOrContestTotals": false,
+    "changedLegalBoundary": false
+  },
+  "verification": "Four independently downloaded Form 8 PDFs replayed with Poppler. Unique consecutive station IDs, candidate order, candidate sum, valid+invalid, ballot flow, archive field-by-field numbers, 38 existing town totals and four formal contest totals match. Seven combined stations remain unsplit. For replay, copy current formal assets/history-by-elections.json to formal.json, download each Form 8 as tc/ch/mi/pt.pdf per script, and copy archived station JSON as tm/m3/tc2/p3-archive.json from the two research packages.",
+  "limitations": "Independent public downloads only, not a runtime village layer. No core-data audit promotion or research closure."
+}
