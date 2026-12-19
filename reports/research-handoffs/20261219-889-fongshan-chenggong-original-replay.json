@@ -1,0 +1,382 @@
+{
+  "schemaVersion": 1,
+  "baseline": "8ca1e62bd7a95b9ede822aa01778a450564b5fce",
+  "researchPR": 889,
+  "fixedHead": "05d75c5fcd225ccbc9a9238dbdfda2879ae57f15",
+  "formalFile": "assets/village-geography.json",
+  "formalField": "fongshanChenggongNeighborhoodTransferEvidence",
+  "effectiveDate": "2026-07-01",
+  "electionDate": "2026-11-28",
+  "scope": "Original listed neighborhood portions only, not a new change event or a precinct assignment.",
+  "original": {
+    "url": "https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/236/RelFile/15471/528718/28d07b0e-5fe5-4a39-8801-cea5dc1085bf.pdf",
+    "sha256": "fe4634cc3f404fc1c88041af66d82632820bef74f2855feee9631a80f8212af6",
+    "physicalPages": 19
+  },
+  "verification": {
+    "independentTextHeadingPages": 19,
+    "matchedKeysAndPageArrays": 17,
+    "priorOldCountyMouthVillage": 10,
+    "priorOldChenggongVillage": 7,
+    "totalNewElectoralVoteValues": 0
+  },
+  "cecScope": {
+    "record": "ordinary station 1526",
+    "coverage": "Chenggong whole-village label, no per-neighborhood allocation",
+    "disposition": "No station assigned to any row."
+  },
+  "triangulation": {
+    "official": "Fongshan household registration office original, bytes verified and 19 old/new page headers re-extracted.",
+    "CEC": "CEC station notice checks scope only; no independent subdivision evidence.",
+    "NCCU": "Election data no neighborhood register.",
+    "TaiwanVotes": "Election data no neighborhood register."
+  },
+  "relations": [
+    {
+      "oldTown": "鳳山區",
+      "oldVillage": "成功里",
+      "oldNeighborhood": 7,
+      "newTown": "鳳山區",
+      "newVillage": "成功里",
+      "newNeighborhood": 6,
+      "documents": [
+        {
+          "file": "fs.pdf",
+          "physicalPages": [
+            12
+          ]
+        }
+      ],
+      "scope": "listed_parts_only_no_complete_neighborhood_or_voter_assignment",
+      "canTransferHistoricalVotes": false,
+      "precinctScope": "village_label_only",
+      "precinct": null
+    },
+    {
+      "oldTown": "鳳山區",
+      "oldVillage": "成功里",
+      "oldNeighborhood": 9,
+      "newTown": "鳳山區",
+      "newVillage": "成功里",
+      "newNeighborhood": 7,
+      "documents": [
+        {
+          "file": "fs.pdf",
+          "physicalPages": [
+            13
+          ]
+        }
+      ],
+      "scope": "listed_parts_only_no_complete_neighborhood_or_voter_assignment",
+      "canTransferHistoricalVotes": false,
+      "precinctScope": "village_label_only",
+      "precinct": null
+    },
+    {
+      "oldTown": "鳳山區",
+      "oldVillage": "成功里",
+      "oldNeighborhood": 13,
+      "newTown": "鳳山區",
+      "newVillage": "成功里",
+      "newNeighborhood": 12,
+      "documents": [
+        {
+          "file": "fs.pdf",
+          "physicalPages": [
+            14
+          ]
+        }
+      ],
+      "scope": "listed_parts_only_no_complete_neighborhood_or_voter_assignment",
+      "canTransferHistoricalVotes": false,
+      "precinctScope": "village_label_only",
+      "precinct": null
+    },
+    {
+      "oldTown": "鳳山區",
+      "oldVillage": "成功里",
+      "oldNeighborhood": 14,
+      "newTown": "鳳山區",
+      "newVillage": "成功里",
+      "newNeighborhood": 13,
+      "documents": [
+        {
+          "file": "fs.pdf",
+          "physicalPages": [
+            15,
+            16
+          ]
+        }
+      ],
+      "scope": "listed_parts_only_no_complete_neighborhood_or_voter_assignment",
+      "canTransferHistoricalVotes": false,
+      "precinctScope": "village_label_only",
+      "precinct": null
+    },
+    {
+      "oldTown": "鳳山區",
+      "oldVillage": "成功里",
+      "oldNeighborhood": 15,
+      "newTown": "鳳山區",
+      "newVillage": "成功里",
+      "newNeighborhood": 10,
+      "documents": [
+        {
+          "file": "fs.pdf",
+          "physicalPages": [
+            17
+          ]
+        }
+      ],
+      "scope": "listed_parts_only_no_complete_neighborhood_or_voter_assignment",
+      "canTransferHistoricalVotes": false,
+      "precinctScope": "village_label_only",
+      "precinct": null
+    },
+    {
+      "oldTown": "鳳山區",
+      "oldVillage": "成功里",
+      "oldNeighborhood": 16,
+      "newTown": "鳳山區",
+      "newVillage": "成功里",
+      "newNeighborhood": 8,
+      "documents": [
+        {
+          "file": "fs.pdf",
+          "physicalPages": [
+            18
+          ]
+        }
+      ],
+      "scope": "listed_parts_only_no_complete_neighborhood_or_voter_assignment",
+      "canTransferHistoricalVotes": false,
+      "precinctScope": "village_label_only",
+      "precinct": null
+    },
+    {
+      "oldTown": "鳳山區",
+      "oldVillage": "成功里",
+      "oldNeighborhood": 17,
+      "newTown": "鳳山區",
+      "newVillage": "成功里",
+      "newNeighborhood": 9,
+      "documents": [
+        {
+          "file": "fs.pdf",
+          "physicalPages": [
+            19
+          ]
+        }
+      ],
+      "scope": "listed_parts_only_no_complete_neighborhood_or_voter_assignment",
+      "canTransferHistoricalVotes": false,
+      "precinctScope": "village_label_only",
+      "precinct": null
+    },
+    {
+      "oldTown": "鳳山區",
+      "oldVillage": "縣口里",
+      "oldNeighborhood": 1,
+      "newTown": "鳳山區",
+      "newVillage": "成功里",
+      "newNeighborhood": 14,
+      "documents": [
+        {
+          "file": "fs.pdf",
+          "physicalPages": [
+            1
+          ]
+        }
+      ],
+      "scope": "listed_parts_only_no_complete_neighborhood_or_voter_assignment",
+      "canTransferHistoricalVotes": false,
+      "precinctScope": "village_label_only",
+      "precinct": null
+    },
+    {
+      "oldTown": "鳳山區",
+      "oldVillage": "縣口里",
+      "oldNeighborhood": 2,
+      "newTown": "鳳山區",
+      "newVillage": "成功里",
+      "newNeighborhood": 19,
+      "documents": [
+        {
+          "file": "fs.pdf",
+          "physicalPages": [
+            2
+          ]
+        }
+      ],
+      "scope": "listed_parts_only_no_complete_neighborhood_or_voter_assignment",
+      "canTransferHistoricalVotes": false,
+      "precinctScope": "village_label_only",
+      "precinct": null
+    },
+    {
+      "oldTown": "鳳山區",
+      "oldVillage": "縣口里",
+      "oldNeighborhood": 3,
+      "newTown": "鳳山區",
+      "newVillage": "成功里",
+      "newNeighborhood": 15,
+      "documents": [
+        {
+          "file": "fs.pdf",
+          "physicalPages": [
+            3
+          ]
+        }
+      ],
+      "scope": "listed_parts_only_no_complete_neighborhood_or_voter_assignment",
+      "canTransferHistoricalVotes": false,
+      "precinctScope": "village_label_only",
+      "precinct": null
+    },
+    {
+      "oldTown": "鳳山區",
+      "oldVillage": "縣口里",
+      "oldNeighborhood": 4,
+      "newTown": "鳳山區",
+      "newVillage": "成功里",
+      "newNeighborhood": 16,
+      "documents": [
+        {
+          "file": "fs.pdf",
+          "physicalPages": [
+            4
+          ]
+        }
+      ],
+      "scope": "listed_parts_only_no_complete_neighborhood_or_voter_assignment",
+      "canTransferHistoricalVotes": false,
+      "precinctScope": "village_label_only",
+      "precinct": null
+    },
+    {
+      "oldTown": "鳳山區",
+      "oldVillage": "縣口里",
+      "oldNeighborhood": 5,
+      "newTown": "鳳山區",
+      "newVillage": "成功里",
+      "newNeighborhood": 17,
+      "documents": [
+        {
+          "file": "fs.pdf",
+          "physicalPages": [
+            5
+          ]
+        }
+      ],
+      "scope": "listed_parts_only_no_complete_neighborhood_or_voter_assignment",
+      "canTransferHistoricalVotes": false,
+      "precinctScope": "village_label_only",
+      "precinct": null
+    },
+    {
+      "oldTown": "鳳山區",
+      "oldVillage": "縣口里",
+      "oldNeighborhood": 6,
+      "newTown": "鳳山區",
+      "newVillage": "成功里",
+      "newNeighborhood": 20,
+      "documents": [
+        {
+          "file": "fs.pdf",
+          "physicalPages": [
+            6
+          ]
+        }
+      ],
+      "scope": "listed_parts_only_no_complete_neighborhood_or_voter_assignment",
+      "canTransferHistoricalVotes": false,
+      "precinctScope": "village_label_only",
+      "precinct": null
+    },
+    {
+      "oldTown": "鳳山區",
+      "oldVillage": "縣口里",
+      "oldNeighborhood": 8,
+      "newTown": "鳳山區",
+      "newVillage": "成功里",
+      "newNeighborhood": 18,
+      "documents": [
+        {
+          "file": "fs.pdf",
+          "physicalPages": [
+            7
+          ]
+        }
+      ],
+      "scope": "listed_parts_only_no_complete_neighborhood_or_voter_assignment",
+      "canTransferHistoricalVotes": false,
+      "precinctScope": "village_label_only",
+      "precinct": null
+    },
+    {
+      "oldTown": "鳳山區",
+      "oldVillage": "縣口里",
+      "oldNeighborhood": 11,
+      "newTown": "鳳山區",
+      "newVillage": "成功里",
+      "newNeighborhood": 22,
+      "documents": [
+        {
+          "file": "fs.pdf",
+          "physicalPages": [
+            8
+          ]
+        }
+      ],
+      "scope": "listed_parts_only_no_complete_neighborhood_or_voter_assignment",
+      "canTransferHistoricalVotes": false,
+      "precinctScope": "village_label_only",
+      "precinct": null
+    },
+    {
+      "oldTown": "鳳山區",
+      "oldVillage": "縣口里",
+      "oldNeighborhood": 12,
+      "newTown": "鳳山區",
+      "newVillage": "成功里",
+      "newNeighborhood": 21,
+      "documents": [
+        {
+          "file": "fs.pdf",
+          "physicalPages": [
+            9,
+            10
+          ]
+        }
+      ],
+      "scope": "listed_parts_only_no_complete_neighborhood_or_voter_assignment",
+      "canTransferHistoricalVotes": false,
+      "precinctScope": "village_label_only",
+      "precinct": null
+    },
+    {
+      "oldTown": "鳳山區",
+      "oldVillage": "縣口里",
+      "oldNeighborhood": 15,
+      "newTown": "鳳山區",
+      "newVillage": "成功里",
+      "newNeighborhood": 23,
+      "documents": [
+        {
+          "file": "fs.pdf",
+          "physicalPages": [
+            11
+          ]
+        }
+      ],
+      "scope": "listed_parts_only_no_complete_neighborhood_or_voter_assignment",
+      "canTransferHistoricalVotes": false,
+      "precinctScope": "village_label_only",
+      "precinct": null
+    }
+  ],
+  "exactGeometry": false,
+  "legalPrecinctMapping": false,
+  "transferVotes": false,
+  "closureApproved": false
+}
