@@ -1,0 +1,321 @@
+{
+  "schemaVersion": 1,
+  "status": "catalog-evidence-only",
+  "nature": "by-election",
+  "cutoff": "1987-07-15",
+  "checkedOn": "2026-12-05",
+  "mainRevision": "4fcf5d8e52c4efafacbef4fb8e429a73e34363ec",
+  "sourceUnits": {
+    "cec225": "补选当选人数",
+    "cec226": "补选当选人数",
+    "cec2015_2016": "补选件数"
+  },
+  "sources": {
+    "cec225": {
+      "url": "https://web.cec.gov.tw/api/file/b60db394-4dc3-4631-b96f-9308612f87f9.pdf",
+      "sha256": "acb41d5d52fe0ab2d0dc5dd68b7f166c342b0d7d4a013c243e776be755539a03",
+      "pdfPages": [
+        1,
+        2
+      ],
+      "printedPages": [
+        11,
+        12
+      ]
+    },
+    "cec226": {
+      "url": "https://web.cec.gov.tw/api/file/8ff4646c-970c-43ea-aa4a-324fdf6df2ee.pdf",
+      "sha256": "2510f2ffa12f028a3d5d4dee5805b38797f6ae2f7831c55eab9c2e54f5a8707e",
+      "pdfPages": [
+        2,
+        3
+      ],
+      "printedPages": [
+        30,
+        31
+      ]
+    },
+    "cec229": {
+      "url": "https://web.cec.gov.tw/api/file/b33f1b06-4b9f-4116-ae33-b66189ebccb4.pdf",
+      "sha256": "646d27143429629d2903f773e3994b947b6345aa53070aab0465f4f88f77425c",
+      "pdfPages": [
+        1
+      ],
+      "printedPages": [
+        49
+      ]
+    },
+    "cec239": {
+      "url": "https://web.cec.gov.tw/api/file/c7758d63-8790-4ed3-abaa-52b10394df6f.pdf",
+      "sha256": "43434fce49c5b40e18a7ac340555b92fcbef15db266d2d5169b247d68100f196",
+      "pdfPages": [
+        1,
+        2
+      ],
+      "printedPages": [
+        17,
+        18
+      ]
+    },
+    "cec260": {
+      "url": "https://web.cec.gov.tw/api/file/850e25f8-98ac-43a9-bc0b-206ba0b2ff89.pdf",
+      "sha256": "9e7084714930a208141f0825568164a7369663a8840b0373628e8516878d1dd6",
+      "pdfPages": [
+        1
+      ],
+      "printedPages": [
+        61
+      ]
+    },
+    "cec2015_2016": {
+      "url": "https://web.cec.gov.tw/api/file/2d3e23ce-3e83-488f-9a50-d2c5df38e321.pdf",
+      "sha256": "3915ad5a579989d249d448bffeb0c185fe5f9c479441f9705015558e3f446eff",
+      "pdfPages": [
+        1,
+        2
+      ],
+      "index": "https://web.cec.gov.tw/central/article/21890"
+    }
+  },
+  "historicalPeriods": [
+    {
+      "period": [
+        "1996-01-01",
+        "1996-06-30"
+      ],
+      "sourceKey": "cec225",
+      "scope": "当时台湾省各县市",
+      "rows": [
+        {
+          "office": "provincial-council",
+          "sourceElectedPersons": 1,
+          "knownMainContestIds": [],
+          "linkedUnmergedResearch": [
+            {
+              "pr": 107,
+              "contestId": "by:provincial-council:1996-05-12:plains-south",
+              "persons": 1
+            }
+          ],
+          "unlinkedPersons": 0
+        },
+        {
+          "office": "council",
+          "sourceElectedPersons": 1,
+          "knownMainContestIds": [],
+          "linkedUnmergedResearch": [],
+          "unlinkedPersons": 1
+        },
+        {
+          "office": "township",
+          "sourceElectedPersons": 4,
+          "knownMainContestIds": [],
+          "linkedUnmergedResearch": [],
+          "unlinkedPersons": 4
+        }
+      ],
+      "nonProjectOffices": {
+        "town-representative": 8,
+        "village-chief": 27
+      },
+      "jurisdictionsWithNoLocalByElection": [
+        "福建省",
+        "台北市",
+        "高雄市"
+      ]
+    },
+    {
+      "period": [
+        "1996-07-01",
+        "1996-12-31"
+      ],
+      "sourceKey": "cec226",
+      "scope": "当时台湾省各县市",
+      "rows": [
+        {
+          "office": "township",
+          "sourceElectedPersons": 2,
+          "knownMainContestIds": [
+            "by:township:1996-09-22:嘉义县:水上鄉",
+            "by:township:1996-09-22:嘉义县:溪口鄉"
+          ],
+          "linkedUnmergedResearch": [],
+          "unlinkedPersons": 0
+        }
+      ],
+      "nonProjectOffices": {
+        "town-representative": 2,
+        "village-chief": 40
+      },
+      "nonProvinceVillageChiefOnly": {
+        "台北市": 3,
+        "高雄市": 4
+      },
+      "jurisdictionsWithNoLocalByElection": [
+        "福建省"
+      ]
+    }
+  ],
+  "periodsWithTableStillMissing": [
+    {
+      "period": [
+        "1997-01-01",
+        "1997-06-30"
+      ],
+      "sourceKey": "cec229"
+    },
+    {
+      "period": [
+        "1997-07-01",
+        "1997-12-31"
+      ],
+      "sourceKey": "cec239"
+    },
+    {
+      "period": [
+        "1999-01-01",
+        "1999-06-30"
+      ],
+      "sourceKey": "cec260"
+    }
+  ],
+  "modernCalibration": [
+    {
+      "period": [
+        "2015-01-01",
+        "2015-12-31"
+      ],
+      "sourceKey": "cec2015_2016",
+      "pdfPage": 1,
+      "sourceTotals": {
+        "council": 2,
+        "township": 5
+      },
+      "matches": [
+        {
+          "county": "桃園市",
+          "office": "council",
+          "sourceCaseCount": 1,
+          "matchedContestIds": [
+            "by:council:2015-11-14:桃園市:12"
+          ]
+        },
+        {
+          "county": "宜兰县",
+          "office": "council",
+          "sourceCaseCount": 1,
+          "matchedContestIds": [
+            "by:council:2015-09-05:宜兰县:2"
+          ]
+        },
+        {
+          "county": "桃園市",
+          "office": "township",
+          "sourceCaseCount": 1,
+          "matchedContestIds": [
+            "by:township:2015-07-11:桃園市:復興區"
+          ]
+        },
+        {
+          "county": "彰化县",
+          "office": "township",
+          "sourceCaseCount": 1,
+          "matchedContestIds": [
+            "by:township:2015-03-28:彰化县:永靖鄉"
+          ]
+        },
+        {
+          "county": "屏东县",
+          "office": "township",
+          "sourceCaseCount": 2,
+          "matchedContestIds": [
+            "by:township:2015-12-27:屏东县:鹽埔鄉",
+            "by:township:2015-09-19:屏东县:琉球鄉"
+          ]
+        },
+        {
+          "county": "花莲县",
+          "office": "township",
+          "sourceCaseCount": 1,
+          "matchedContestIds": [
+            "by:township:2015-11-14:花莲县:秀林鄉"
+          ]
+        }
+      ],
+      "coverageCaution": "按县市、职位、期间对上件数；该官方表不列逐场名称、日期、票数，不能代替正式名录。"
+    },
+    {
+      "period": [
+        "2016-01-01",
+        "2016-06-30"
+      ],
+      "sourceKey": "cec2015_2016",
+      "pdfPage": 2,
+      "sourceTotals": {
+        "council": 2,
+        "township": 3
+      },
+      "matches": [
+        {
+          "county": "屏东县",
+          "office": "council",
+          "sourceCaseCount": 1,
+          "matchedContestIds": [
+            "by:council:2016-06-25:屏东县:9"
+          ]
+        },
+        {
+          "county": "台东县",
+          "office": "council",
+          "sourceCaseCount": 1,
+          "matchedContestIds": [
+            "by:council:2016-01-16:台东县:12"
+          ]
+        },
+        {
+          "county": "苗栗县",
+          "office": "township",
+          "sourceCaseCount": 1,
+          "matchedContestIds": [
+            "by:township:2016-03-05:苗栗县:獅潭鄉"
+          ]
+        },
+        {
+          "county": "屏东县",
+          "office": "township",
+          "sourceCaseCount": 2,
+          "matchedContestIds": [
+            "by:township:2016-05-28:屏东县:里港鄉",
+            "by:township:2016-04-09:屏东县:三地門鄉"
+          ]
+        }
+      ],
+      "coverageCaution": "按县市、职位、期间对上件数；该官方表不列逐场名称、日期、票数，不能代替正式名录。"
+    }
+  ],
+  "unlinkedDocumentaryLeads": [
+    {
+      "office": "township",
+      "county": "南投县",
+      "district": "信義鄉",
+      "term": 12,
+      "date": null,
+      "source": "https://twlld.nmth.gov.tw/literal-detail/235/11/1",
+      "publisher": "南投縣文獻委員會",
+      "publicationDate": "1996-12-01",
+      "printedPages": [
+        101,
+        102,
+        103,
+        104
+      ],
+      "status": "catalog-entry-only",
+      "notes": "著录题名明确为补选；馆站当前未呈现扫描页。出版日不是投票日，不能将此案分配至1996任一半年或用来抵减上述五个未匹配席次。"
+    }
+  ],
+  "limits": [
+    "不把当选人数直接当成场次数：4个乡镇市长当选名额按各乡镇首长一席可定位为4场；县议员只确知1位当选人，仍未识别选区和投票日。",
+    "未收录于当前资料的场次不新增空壳，不改变全时期目录分母或网页完整度。",
+    "1996下半年两场嘉义乡长已有目录及部分当选人证据，但无本轮新增逐人票表。"
+  ]
+}
