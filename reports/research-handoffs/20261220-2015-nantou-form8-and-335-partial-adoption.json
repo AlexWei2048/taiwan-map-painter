@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "base": "f16d4ec7791e938c6d90ae49c2f5440b4a4a9882",
+  "scope": "original 2015 Nantou precinct returns and scoped prior adoption",
+  "nantou": {
+    "asset": "assets/historical-by-election-returns/2015-nantou-d2-legislative.json",
+    "source": {
+      "url": "https://web.cec.gov.tw/api/file/24fb58d7-b527-47ad-ba89-77aa051729d0.pdf",
+      "sha256": "50831295e1a7f03218856562701ab78d39030f3e23a68947b69550a3b118f19d",
+      "document": "表8",
+      "physicalPages": [
+        4,
+        12
+      ]
+    },
+    "stations": 247,
+    "candidateVoteValues": 741,
+    "coreStatistics": 988,
+    "townRollupsMatched": 7,
+    "contestRollupMatched": true,
+    "extraction": "Poppler pdftotext -layout; read physical pp. 4–12 by unique station key 001–247; checked candidate sum, valid+invalid, and source accounting in internal replay. Match all 7 towns and contest against main; only four public statistics emitted."
+  },
+  "prior": {
+    "pr": 335,
+    "head": "fddee6d444c1add79beaf273820bffd693db03d1",
+    "publishedRelease": 1128,
+    "pagesRun": 50521135075,
+    "verifyLiveRun": 50521136033,
+    "asset": "assets/historical-by-election-returns/2023-taipei-d3-village-tabulation.json",
+    "gitBlob": "fa166a294952c420f7bd60335377ff62927033b2",
+    "url": "https://alexwei2048.github.io/taiwan-map-painter/assets/historical-by-election-returns/2023-taipei-d3-village-tabulation.json",
+    "exactLiveGitBlobMatch": true,
+    "taipei": {
+      "villageRows": 62,
+      "voteValues": 186,
+      "statistics": 248,
+      "precinctVotes": null,
+      "legalGeometryVerified": false
+    },
+    "remaining": {
+      "kaohsiung": "2011 D4 actual-voter gender subtotals 77,731 versus the formally published 77,730. Registry electorate 228,805 is a separate value; no correction and no precinct inference."
+    }
+  },
+  "closureApproved": false
+}
