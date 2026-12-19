@@ -138,6 +138,21 @@ def main():
     queue.sort(key=lambda q: (not q['evidenceComplete'], q['status']!='all_blobs_match_review_required',
                               q['status']!='partial_file_match', q['number']))
     save('next-review.json', queue)
+    # Advisory output only. Retain the original authoritative queue and all gates.
+    try:
+        from pr_backfill_monitor import batches
+        batch = batches(research, receipts, review, queue, approved, slot)
+        batch['main'] = head
+        save('backfill-screen.json', batch)
+        numbers = [x['number'] for x in batch['firstReview']]
+        print('REVIEW_ONLY', numbers, batch['counts'])
+        with open(os.environ.get('GITHUB_STEP_SUMMARY',os.devnull),'a') as out:
+            print('### 研究 PR 复核建议（不批准、不结案）', file=out)
+            print('\n首轮复核', numbers, '\n\n回执状态', batch['counts'], file=out)
+        if research and not approved:
+            print('::warning::No approved receipt. Verify remaining work and pinned evidence in backfill-screen.json.')
+    except (OSError, KeyError, TypeError, ValueError, ImportError) as exc:
+        print('::warning::Advisory screen unavailable:', type(exc).__name__)
     print('EVIDENCE_MATCH_REVIEW_ONLY', [q['number'] for q in queue if q['evidenceComplete']])
     print('NEXT_REVIEW', json.dumps([q['number'] for q in queue]))
     print('INVENTORY', json.dumps([p['number'] for p in opened]))

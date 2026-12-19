@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Read-only full PR inventory and incremental work plan; never accepts or closes PRs."""
 import argparse
+import os
 import datetime as dt
 import json
 from pathlib import Path
@@ -75,12 +76,20 @@ def main():
     parser.add_argument('--out', type=Path, required=True)
     args = parser.parse_args()
     base, rows = collect(args.repo)
-    result = plan(base, rows, json.loads(args.previous.read_text(encoding='utf-8')) if args.previous else {})
+    previous = json.loads(args.previous.read_text(encoding='utf-8')) if args.previous else {}
+    result = plan(base, rows, previous)
+    # Only attach metrics to the exact main checkout examined in Actions.
+    if os.environ.get('GITHUB_SHA') == base and os.environ.get('GITHUB_REF') == 'refs/heads/main':
+        try:
+            from pr_backfill_monitor import append_inventory
+            append_inventory(result, previous, rows, 'reports', os.getenv('GITHUB_STEP_SUMMARY'))
+        except (OSError, ValueError, TypeError, KeyError, ImportError) as exc:
+            print('::warning::Backfill metrics unavailable:',type(exc).__name__)
     args.out.parent.mkdir(parents=True, exist_ok=True)
     with args.out.open('x', encoding='utf-8') as f:
         json.dump(result, f, ensure_ascii=False, indent=2)
         f.write('\n')
-    print(json.dumps({k: len(v) if isinstance(v, list) else v for k,v in result.items()}, ensure_ascii=False))
+    print(json.dumps({k: len(v) if isinstance(v, list) else v for k,v in result.items() if k!='backfillMonitor'}, ensure_ascii=False))
 
 if __name__ == '__main__':
     main()
