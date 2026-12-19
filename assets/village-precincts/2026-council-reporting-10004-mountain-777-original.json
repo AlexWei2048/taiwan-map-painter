@@ -1,0 +1,471 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-28",
+  "office": "council",
+  "countyCode": "10004",
+  "ballot": "mountain",
+  "baselineMain": "805b2b448dc29963b02a403bcdc0b731e23f72cb",
+  "grain": "original_printed_reporting_unit_not_legal_village_mapping",
+  "scopeStatus": "partial_coverage_no_legal_assignment",
+  "sourceArchive": {
+    "url": "https://vote.cec.gov.tw/home/assets/all.zip",
+    "sha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d"
+  },
+  "statisticsFields": [
+    "registered_voters",
+    "ballots_cast",
+    "valid_votes",
+    "invalid_votes"
+  ],
+  "units": [
+    {
+      "reportingKey": "cec-2026-10004-mountain-13-0480",
+      "electionDate": "2026-11-28",
+      "countyCode": "10004",
+      "ballot": "mountain",
+      "office": "council",
+      "nature": "regular",
+      "contestId": "council:10004:13",
+      "townOfficial": "尖石鄉",
+      "scopeStatus": "original_printed_reporting_unit_not_legal_village_mapping",
+      "scopeType": "original_single_village_reporting_unit",
+      "originalMembers": [
+        "梅花村"
+      ],
+      "unitId": null,
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "mayUseAsWholeVillage": false,
+      "allocateToMemberVillage": false,
+      "statisticsAfter": {
+        "registered_voters": 577,
+        "ballots_cast": 445,
+        "valid_votes": 437,
+        "invalid_votes": 8
+      },
+      "candidateVotesControlOnly": {
+        "council:10004:13:001": 126,
+        "council:10004:13:004": 63,
+        "council:10004:13:003": 28,
+        "council:10004:13:002": 35,
+        "council:10004:13:005": 185
+      },
+      "stationEvidence": [
+        {
+          "station": "0480",
+          "sheet": "第13選舉區",
+          "rows": [
+            358
+          ],
+          "originalLabelLines": [
+            "梅花村"
+          ],
+          "scopeEvidenceStatus": "official_printed_label_only"
+        }
+      ],
+      "researchPR": 777,
+      "researchHead": "6afd299f2729b83686d532fa6356cc22db15bd2c",
+      "originalWorkbook": "全國投開票所一覽表/計票/10004新竹縣/縣表3-2-10004(新竹縣)-115年新竹縣縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+      "workbookSha256": "c0715b52c21cd655aaa937a56f31b6c06c34fe68f372c16c627f23bf986fa8bd",
+      "sourceArchiveSha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d"
+    },
+    {
+      "reportingKey": "cec-2026-10004-mountain-14-0441",
+      "electionDate": "2026-11-28",
+      "countyCode": "10004",
+      "ballot": "mountain",
+      "office": "council",
+      "nature": "regular",
+      "contestId": "council:10004:14",
+      "townOfficial": "北埔鄉",
+      "scopeStatus": "original_printed_reporting_unit_not_legal_village_mapping",
+      "scopeType": "original_combined_village_reporting_unit",
+      "originalMembers": [
+        "埔尾村",
+        "南埔村"
+      ],
+      "unitId": null,
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "mayUseAsWholeVillage": false,
+      "allocateToMemberVillage": false,
+      "statisticsAfter": {
+        "valid_votes": 2,
+        "invalid_votes": 1,
+        "ballots_cast": 3,
+        "registered_voters": 5
+      },
+      "candidateVotesControlOnly": {
+        "council:10004:14:002": 2,
+        "council:10004:14:003": 0,
+        "council:10004:14:001": 0
+      },
+      "stationEvidence": [
+        {
+          "station": "0441",
+          "sheet": "第14選舉區",
+          "rows": [
+            115,
+            116
+          ],
+          "originalLabelLines": [
+            "埔尾村、",
+            "南埔村"
+          ],
+          "scopeEvidenceStatus": "official_printed_label_only"
+        }
+      ],
+      "researchPR": 777,
+      "researchHead": "6afd299f2729b83686d532fa6356cc22db15bd2c",
+      "originalWorkbook": "全國投開票所一覽表/計票/10004新竹縣/縣表3-2-10004(新竹縣)-115年新竹縣縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+      "workbookSha256": "c0715b52c21cd655aaa937a56f31b6c06c34fe68f372c16c627f23bf986fa8bd",
+      "sourceArchiveSha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d"
+    },
+    {
+      "reportingKey": "cec-2026-10004-mountain-14-0456",
+      "electionDate": "2026-11-28",
+      "countyCode": "10004",
+      "ballot": "mountain",
+      "office": "council",
+      "nature": "regular",
+      "contestId": "council:10004:14",
+      "townOfficial": "寶山鄉",
+      "scopeStatus": "original_printed_reporting_unit_not_legal_village_mapping",
+      "scopeType": "original_combined_village_reporting_unit",
+      "originalMembers": [
+        "三峰村",
+        "新城村"
+      ],
+      "unitId": null,
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "mayUseAsWholeVillage": false,
+      "allocateToMemberVillage": false,
+      "statisticsAfter": {
+        "valid_votes": 6,
+        "invalid_votes": 0,
+        "ballots_cast": 6,
+        "registered_voters": 11
+      },
+      "candidateVotesControlOnly": {
+        "council:10004:14:002": 5,
+        "council:10004:14:003": 0,
+        "council:10004:14:001": 1
+      },
+      "stationEvidence": [
+        {
+          "station": "0456",
+          "sheet": "第14選舉區",
+          "rows": [
+            133,
+            134
+          ],
+          "originalLabelLines": [
+            "三峰村、",
+            "新城村"
+          ],
+          "scopeEvidenceStatus": "official_printed_label_only"
+        }
+      ],
+      "researchPR": 777,
+      "researchHead": "6afd299f2729b83686d532fa6356cc22db15bd2c",
+      "originalWorkbook": "全國投開票所一覽表/計票/10004新竹縣/縣表3-2-10004(新竹縣)-115年新竹縣縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+      "workbookSha256": "c0715b52c21cd655aaa937a56f31b6c06c34fe68f372c16c627f23bf986fa8bd",
+      "sourceArchiveSha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d"
+    },
+    {
+      "reportingKey": "cec-2026-10004-mountain-14-0460",
+      "electionDate": "2026-11-28",
+      "countyCode": "10004",
+      "ballot": "mountain",
+      "office": "council",
+      "nature": "regular",
+      "contestId": "council:10004:14",
+      "townOfficial": "寶山鄉",
+      "scopeStatus": "original_printed_reporting_unit_not_legal_village_mapping",
+      "scopeType": "original_single_village_reporting_unit",
+      "originalMembers": [
+        "寶山村"
+      ],
+      "unitId": null,
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "mayUseAsWholeVillage": false,
+      "allocateToMemberVillage": false,
+      "statisticsAfter": {
+        "valid_votes": 0,
+        "invalid_votes": 1,
+        "ballots_cast": 1,
+        "registered_voters": 3
+      },
+      "candidateVotesControlOnly": {
+        "council:10004:14:002": 0,
+        "council:10004:14:003": 0,
+        "council:10004:14:001": 0
+      },
+      "stationEvidence": [
+        {
+          "station": "0460",
+          "sheet": "第14選舉區",
+          "rows": [
+            138
+          ],
+          "originalLabelLines": [
+            "寶山村"
+          ],
+          "scopeEvidenceStatus": "official_printed_label_only"
+        }
+      ],
+      "researchPR": 777,
+      "researchHead": "6afd299f2729b83686d532fa6356cc22db15bd2c",
+      "originalWorkbook": "全國投開票所一覽表/計票/10004新竹縣/縣表3-2-10004(新竹縣)-115年新竹縣縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+      "workbookSha256": "c0715b52c21cd655aaa937a56f31b6c06c34fe68f372c16c627f23bf986fa8bd",
+      "sourceArchiveSha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d"
+    },
+    {
+      "reportingKey": "cec-2026-10004-mountain-14-0458",
+      "electionDate": "2026-11-28",
+      "countyCode": "10004",
+      "ballot": "mountain",
+      "office": "council",
+      "nature": "regular",
+      "contestId": "council:10004:14",
+      "townOfficial": "寶山鄉",
+      "scopeStatus": "original_printed_reporting_unit_not_legal_village_mapping",
+      "scopeType": "original_single_village_reporting_unit",
+      "originalMembers": [
+        "寶斗村"
+      ],
+      "unitId": null,
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "mayUseAsWholeVillage": false,
+      "allocateToMemberVillage": false,
+      "statisticsAfter": {
+        "valid_votes": 0,
+        "invalid_votes": 1,
+        "ballots_cast": 1,
+        "registered_voters": 3
+      },
+      "candidateVotesControlOnly": {
+        "council:10004:14:002": 0,
+        "council:10004:14:003": 0,
+        "council:10004:14:001": 0
+      },
+      "stationEvidence": [
+        {
+          "station": "0458",
+          "sheet": "第14選舉區",
+          "rows": [
+            136
+          ],
+          "originalLabelLines": [
+            "寶斗村"
+          ],
+          "scopeEvidenceStatus": "official_printed_label_only"
+        }
+      ],
+      "researchPR": 777,
+      "researchHead": "6afd299f2729b83686d532fa6356cc22db15bd2c",
+      "originalWorkbook": "全國投開票所一覽表/計票/10004新竹縣/縣表3-2-10004(新竹縣)-115年新竹縣縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+      "workbookSha256": "c0715b52c21cd655aaa937a56f31b6c06c34fe68f372c16c627f23bf986fa8bd",
+      "sourceArchiveSha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d"
+    },
+    {
+      "reportingKey": "cec-2026-10004-mountain-14-0462",
+      "electionDate": "2026-11-28",
+      "countyCode": "10004",
+      "ballot": "mountain",
+      "office": "council",
+      "nature": "regular",
+      "contestId": "council:10004:14",
+      "townOfficial": "寶山鄉",
+      "scopeStatus": "original_printed_reporting_unit_not_legal_village_mapping",
+      "scopeType": "original_single_village_reporting_unit",
+      "originalMembers": [
+        "山湖村"
+      ],
+      "unitId": null,
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "mayUseAsWholeVillage": false,
+      "allocateToMemberVillage": false,
+      "statisticsAfter": {
+        "valid_votes": 0,
+        "invalid_votes": 0,
+        "ballots_cast": 0,
+        "registered_voters": 3
+      },
+      "candidateVotesControlOnly": {
+        "council:10004:14:002": 0,
+        "council:10004:14:003": 0,
+        "council:10004:14:001": 0
+      },
+      "stationEvidence": [
+        {
+          "station": "0462",
+          "sheet": "第14選舉區",
+          "rows": [
+            140
+          ],
+          "originalLabelLines": [
+            "山湖村"
+          ],
+          "scopeEvidenceStatus": "official_printed_label_only"
+        }
+      ],
+      "researchPR": 777,
+      "researchHead": "6afd299f2729b83686d532fa6356cc22db15bd2c",
+      "originalWorkbook": "全國投開票所一覽表/計票/10004新竹縣/縣表3-2-10004(新竹縣)-115年新竹縣縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+      "workbookSha256": "c0715b52c21cd655aaa937a56f31b6c06c34fe68f372c16c627f23bf986fa8bd",
+      "sourceArchiveSha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d"
+    },
+    {
+      "reportingKey": "cec-2026-10004-mountain-14-0461",
+      "electionDate": "2026-11-28",
+      "countyCode": "10004",
+      "ballot": "mountain",
+      "office": "council",
+      "nature": "regular",
+      "contestId": "council:10004:14",
+      "townOfficial": "寶山鄉",
+      "scopeStatus": "original_printed_reporting_unit_not_legal_village_mapping",
+      "scopeType": "original_single_village_reporting_unit",
+      "originalMembers": [
+        "油田村"
+      ],
+      "unitId": null,
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "mayUseAsWholeVillage": false,
+      "allocateToMemberVillage": false,
+      "statisticsAfter": {
+        "valid_votes": 0,
+        "invalid_votes": 0,
+        "ballots_cast": 0,
+        "registered_voters": 4
+      },
+      "candidateVotesControlOnly": {
+        "council:10004:14:002": 0,
+        "council:10004:14:003": 0,
+        "council:10004:14:001": 0
+      },
+      "stationEvidence": [
+        {
+          "station": "0461",
+          "sheet": "第14選舉區",
+          "rows": [
+            139
+          ],
+          "originalLabelLines": [
+            "油田村"
+          ],
+          "scopeEvidenceStatus": "official_printed_label_only"
+        }
+      ],
+      "researchPR": 777,
+      "researchHead": "6afd299f2729b83686d532fa6356cc22db15bd2c",
+      "originalWorkbook": "全國投開票所一覽表/計票/10004新竹縣/縣表3-2-10004(新竹縣)-115年新竹縣縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+      "workbookSha256": "c0715b52c21cd655aaa937a56f31b6c06c34fe68f372c16c627f23bf986fa8bd",
+      "sourceArchiveSha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d"
+    },
+    {
+      "reportingKey": "cec-2026-10004-mountain-14-0492",
+      "electionDate": "2026-11-28",
+      "countyCode": "10004",
+      "ballot": "mountain",
+      "office": "council",
+      "nature": "regular",
+      "contestId": "council:10004:14",
+      "townOfficial": "五峰鄉",
+      "scopeStatus": "original_printed_reporting_unit_not_legal_village_mapping",
+      "scopeType": "original_single_village_reporting_unit",
+      "originalMembers": [
+        "竹林村"
+      ],
+      "unitId": null,
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "mayUseAsWholeVillage": false,
+      "allocateToMemberVillage": false,
+      "statisticsAfter": {
+        "valid_votes": 240,
+        "invalid_votes": 12,
+        "ballots_cast": 252,
+        "registered_voters": 313
+      },
+      "candidateVotesControlOnly": {
+        "council:10004:14:002": 143,
+        "council:10004:14:003": 77,
+        "council:10004:14:001": 20
+      },
+      "stationEvidence": [
+        {
+          "station": "0492",
+          "sheet": "第14選舉區",
+          "rows": [
+            158
+          ],
+          "originalLabelLines": [
+            "竹林村"
+          ],
+          "scopeEvidenceStatus": "official_printed_label_only"
+        }
+      ],
+      "researchPR": 777,
+      "researchHead": "6afd299f2729b83686d532fa6356cc22db15bd2c",
+      "originalWorkbook": "全國投開票所一覽表/計票/10004新竹縣/縣表3-2-10004(新竹縣)-115年新竹縣縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+      "workbookSha256": "c0715b52c21cd655aaa937a56f31b6c06c34fe68f372c16c627f23bf986fa8bd",
+      "sourceArchiveSha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d"
+    },
+    {
+      "reportingKey": "cec-2026-10004-mountain-14-0491",
+      "electionDate": "2026-11-28",
+      "countyCode": "10004",
+      "ballot": "mountain",
+      "office": "council",
+      "nature": "regular",
+      "contestId": "council:10004:14",
+      "townOfficial": "五峰鄉",
+      "scopeStatus": "original_printed_reporting_unit_not_legal_village_mapping",
+      "scopeType": "original_single_village_reporting_unit",
+      "originalMembers": [
+        "花園村"
+      ],
+      "unitId": null,
+      "mappingNotProposed": true,
+      "boundaryNotProposed": true,
+      "mayUseAsWholeVillage": false,
+      "allocateToMemberVillage": false,
+      "statisticsAfter": {
+        "valid_votes": 468,
+        "invalid_votes": 14,
+        "ballots_cast": 482,
+        "registered_voters": 620
+      },
+      "candidateVotesControlOnly": {
+        "council:10004:14:002": 284,
+        "council:10004:14:003": 108,
+        "council:10004:14:001": 76
+      },
+      "stationEvidence": [
+        {
+          "station": "0491",
+          "sheet": "第14選舉區",
+          "rows": [
+            157
+          ],
+          "originalLabelLines": [
+            "花園村"
+          ],
+          "scopeEvidenceStatus": "official_printed_label_only"
+        }
+      ],
+      "researchPR": 777,
+      "researchHead": "6afd299f2729b83686d532fa6356cc22db15bd2c",
+      "originalWorkbook": "全國投開票所一覽表/計票/10004新竹縣/縣表3-2-10004(新竹縣)-115年新竹縣縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+      "workbookSha256": "c0715b52c21cd655aaa937a56f31b6c06c34fe68f372c16c627f23bf986fa8bd",
+      "sourceArchiveSha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d"
+    }
+  ]
+}
