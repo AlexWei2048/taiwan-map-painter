@@ -1,0 +1,41 @@
+{
+  "scope": "source catalog only, not a boundary import",
+  "electionDay": "2026-11-28",
+  "baselineMain": "a84d19e52a11e3861acff7596496718d47790411",
+  "sources": [
+    {
+      "url": "https://maps.nlsc.gov.tw/pro/get_map_message.jsp",
+      "sha256": "1c17af69feb03daa892029427ac6caf9ae5b556aeed219abdbea304fc558b146"
+    },
+    {
+      "url": "https://maps.nlsc.gov.tw/pro/013_42_layer.html",
+      "sha256": "8e2b98dfccd4779dfefa5e34b7fc1f0f3202b94d1884afba26a3c84c548997a0"
+    },
+    {
+      "url": "https://wmts.nlsc.gov.tw/wmts?SERVICE=WMTS&REQUEST=GetCapabilities",
+      "sha256": "a067d53736df547ed2bbedc668d99fc09eceac5d0da3d1802af23615213c2e88"
+    }
+  ],
+  "historicalLayers": [
+    {
+      "layerId": "Village202608",
+      "scope": "新北市淡水區坪頂里及民生里",
+      "archivedVersion": "pre-adjustment",
+      "catalogDate": "2026-09-01",
+      "advertisedByGenericPublicWmts": false,
+      "legalEffectiveDate": null,
+      "electionDayExactGeometryCertified": false
+    },
+    {
+      "layerId": "Village202611",
+      "scope": "新北市板橋區長壽里及富貴里",
+      "archivedVersion": "pre-adjustment",
+      "catalogDate": "2026-12-14",
+      "advertisedByGenericPublicWmts": false,
+      "legalEffectiveDate": null,
+      "electionDayExactGeometryCertified": false
+    }
+  ],
+  "newVoteCells": 0,
+  "newExactBoundaries": 0
+}
