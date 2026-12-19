@@ -1002,6 +1002,155 @@
       }
     },
     {
+      "number": 176,
+      "head": "62f75db416c1af5d9c95cb56f47ae2fa4d73cbbf",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex 授权的唯一正式发布执行者）",
+      "reviewId": "20261219-176-verified-online-bulletin-scope",
+      "reviewedAtMain": "af411d251e54ee6c5e8f760992a7953ebc59b40e",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "d50a66b86e867d00fff10e36"
+      ],
+      "remaining": [],
+      "exclusions": [
+        "仅两张选前原公报固定交付的七票种71人身份、25项明印推荐，不填46项空白。后续具名公告、工业团体、候选人票及当选/现任不在此封闭范围；未宣布1989民代全域任务完成。"
+      ],
+      "dependencies": [
+        {
+          "path": "AGENTS.md",
+          "kind": "rule",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "path": "docs/election-data-standard.md",
+          "kind": "rule",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "path": "config/election-data-requirements.json",
+          "kind": "rule",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "path": "docs/collaboration-v2.md",
+          "kind": "rule",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "path": "docs/release-process.md",
+          "kind": "rule",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "path": "docs/village-elections.md",
+          "kind": "rule",
+          "blob": "0f6eed30a1c8fa68f9da6d9c4cde258162e55e67"
+        },
+        {
+          "path": "scripts/pr_review_cache.py",
+          "kind": "rule",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "path": "reports/research-handoffs/1989-legislative-taipei-county-bulletins.md",
+          "kind": "audit",
+          "blob": "2e3b90c7c38a2ad7b5ce0262f68b495e10184354"
+        },
+        {
+          "path": "sources/history-expansion/research/1989-legislative-taipei-county-bulletins/ballot-roster.csv",
+          "kind": "evidence",
+          "blob": "3427e9d7d50a968d4668b0d0029d521432bda1a3"
+        },
+        {
+          "path": "sources/history-expansion/research/1989-legislative-taipei-county-bulletins/evidence.json",
+          "kind": "evidence",
+          "blob": "e2ccac0a1739e65023ca175aaf6e9dc1272357f6"
+        },
+        {
+          "path": "sources/history-expansion/research/1989-legislative-taipei-county-bulletins/nomination-intake.json",
+          "kind": "evidence",
+          "blob": "e4fc5e7c5929de7926be6929264bad0e1f589642"
+        },
+        {
+          "path": "sources/history-expansion/research/1989-legislative-taipei-county-bulletins/nomination-source.json",
+          "kind": "evidence",
+          "blob": "d9cf64d8d5014ac98d96b8695e7900063c83b6e8"
+        },
+        {
+          "path": "sources/history-expansion/research/1989-legislative-taipei-county-bulletins/remaining.json",
+          "kind": "evidence",
+          "blob": "81740929527bed52f9a8bb85ecaaa22bc7ddc36d"
+        },
+        {
+          "path": "sources/history-expansion/research/1989-legislative-taipei-county-bulletins/research-package.json",
+          "kind": "evidence",
+          "blob": "09a2050d7f79eb100c133833cb51ea2eab7a0aa4"
+        },
+        {
+          "path": "sources/history-expansion/research/1989-legislative-taipei-county-bulletins/verify-intake.py",
+          "kind": "evidence",
+          "blob": "0ebd3494e00e2a87eebf0c1982f6a9e88209c31b"
+        },
+        {
+          "path": "sources/history-expansion/research/1989-legislative-taipei-county-bulletins/zheng-party-cell.png",
+          "kind": "evidence",
+          "blob": "9e32cfed81df1a2c66a1064320ad4ba6d66863c0"
+        },
+        {
+          "path": "reports/research-handoffs/20261219-176-printed-nominations-archive-review.json",
+          "kind": "audit",
+          "blob": "697331d4c17540062d654dd29fafa51294b65775"
+        },
+        {
+          "path": "assets/legislative-1989-bulletin-metadata-176.json",
+          "kind": "production",
+          "blob": "92db7ac63b978d27d5ee15d53da92600c8adb2c2"
+        },
+        {
+          "path": "sources/history-expansion/legislative-1989-secondary-staging.json",
+          "kind": "production",
+          "blob": "f674b8ea6c64bb85ed0934ac6d2857ac51ad2603"
+        },
+        {
+          "path": "history-candidate-archive.js",
+          "kind": "runtime",
+          "blob": "c5634a89f8a1e85ff727f77bc847a212ec98ebde"
+        },
+        {
+          "path": "history-early-workspace.js",
+          "kind": "runtime",
+          "blob": "a41d98f09cc928fc9b0782e3afd6570e24e57885"
+        },
+        {
+          "path": "history-export-core.js",
+          "kind": "runtime",
+          "blob": "13510e66867487ca87bef3826bb263bd1efbab45"
+        }
+      ],
+      "release": {
+        "releasePR": 1117,
+        "releaseHead": "084f1e4ca661aa9c9227218c1bbb164b614ef300",
+        "mergeSha": "af411d251e54ee6c5e8f760992a7953ebc59b40e",
+        "regressionRun": 50499379288,
+        "visualRun": 50499379381,
+        "pagesRun": 50500573047,
+        "verifyLiveRun": 50500574299
+      },
+      "review": {
+        "archiveFiles": 9,
+        "rosterAndGenderVerified": 71,
+        "explicitNominationsVerified": 25,
+        "neverPromotedVotesWinnersIncumbency": true,
+        "heldBlankNominations": 46,
+        "actualOnlineRuntimeRows": 302,
+        "newCandidateVotes": 0
+      }
+    },
+    {
       "number": 184,
       "head": "45b1903504d15e2e7cf722c7736df3b1975db03f",
       "reviewActor": "main-chat",

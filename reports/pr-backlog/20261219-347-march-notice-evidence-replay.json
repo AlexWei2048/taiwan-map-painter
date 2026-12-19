@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "reviewedAtMain": "6f5f906d7dc5385f814b7a0ae6fe7807cbac725c",
+  "researchPR": 347,
+  "researchHead": "2e44eae6a95cf14bc72ea5411f7254030b9f9d55",
+  "source": {
+    "agency": "中央選舉委員會",
+    "issueDate": "1989-03-06",
+    "noticeNumber": "七十八中選一字第二三七九六號",
+    "printedIn": "司法院公報第31卷第4期",
+    "publishedIssue": "1989-04",
+    "pages": [
+      32,
+      33
+    ],
+    "url": "https://www.judicial.gov.tw/tw/communique/dl-29794-87c82802f1ff433fbda4871882b598cd.html",
+    "indexUrl": "https://www.judicial.gov.tw/tw/lp-1386-1-397-40.html",
+    "sha256": "23f5896b5bda629b1431dd0d4131cf0d3fdd11d26831f22686228fd2dfd18b48"
+  },
+  "comparison": {
+    "date": "1989-09-20",
+    "noticeNumber": "七十八中選一字第二五九九〇號",
+    "url": "https://www.judicial.gov.tw/tw/communique/dl-30689-9fd6fc4d12e24f9aa73ea032f476cac9.html#page=2",
+    "printedPageForOverlap": 29,
+    "existingPR": 175,
+    "fixedComparisonCsv": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/d482facdc2b1730af2dc9f38a626b5519f0b8973/sources/history-expansion/research/1989-september-original-seat-announcement/district-seats-and-reservations.csv",
+    "comparisonSha256": "c1a78fc6abe9f28361d8a838cb7819af62be04f087638c8df3d3603aea735340"
+  },
+  "checks": {
+    "officialOriginalRedownloadAndHash": true,
+    "physicallyReviewedPages": [
+      1,
+      2
+    ],
+    "officialPrintedPages": [
+      32,
+      33
+    ],
+    "distinctDistricts": 25,
+    "historicalCitySubdivisions": 27,
+    "currentTaskKeysVerified": 23,
+    "earlierVersusLaterJurisdictionDifferences": 0
+  },
+  "admissionScope": "archive confirmed March wording and keep existing September side by side",
+  "excluded": [
+    "Fujian joint constituency is not explicitly listed in March",
+    "No boundary geometry, ballots, seats or quotas modified",
+    "No completeness or closure inferred"
+  ],
+  "closureApproved": false
+}

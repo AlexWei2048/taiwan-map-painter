@@ -27,3 +27,19 @@ test('Reject Guishan statistics with wrong date, geographic level or inconsisten
   a.throws(()=>C.appendTaoyuanEarly(blank('township'),tampered),/原桃园县早期选举档案核验失败/);
  }
 });
+
+test('Luzhu admits only the 1990 electorate and preserves Guishan and county denominators',()=>{
+ const x=C.appendTaoyuanEarly(blank('township'),e).counties[0];
+ a.deepEqual(x.centralEarlySections[0].rows,[['龜山鄉',53100,40258,39058,1200]]);
+ a.deepEqual(x.centralEarlySections[1].rows,[['蘆竹鄉',32083,'其余票务三项原印有1票差异，暂不填入']]);
+ a.equal(x.taoyuanEarlyEvidence.profile.registered,779087);
+ a.equal(x.taoyuanEarlyEvidence.profile.ballots_cast,588471);
+ const metric=x.metrics.find(m=>m.label.startsWith('芦竹乡'));
+ a.equal(metric.complete,1);a.equal(metric.total,4);
+});
+test('Luzhu rejects any attempted fill of the three held vote cells',()=>{
+ for(const f of [l=>l.statistics.ballots_cast=27680,l=>l.scope='county',l=>l.date='1994-01-29',l=>l.statistics.registered_voters=32082]){
+  const x=structuredClone(e);f(x.luzhu_township_electorate);
+  a.throws(()=>C.appendTaoyuanEarly(blank('township'),x),/原桃园县早期选举档案核验失败/);
+ }
+});
