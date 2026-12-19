@@ -212846,7 +212846,20 @@
       "previousRecordDigest": "c55fe02c215a63bd86f473bb4de56328301363ac20013565daea2b405c14c82e",
       "previousSnapshotSha256": "5b0b2f3990133997c73310325722e64e0a32b410b8fba90f5f6949b09c235f60",
       "commissionRevisionPending": true,
-      "notes": "法院2026-12-07重新计票结果；尚未取得选委会修订公告。保留初次计票，不修改正式当选人标记。"
+      "countyAmendment": {
+        "status": "winner-votes-corrected-only",
+        "documentNumber": "宜選一字第1153150248號",
+        "date": "2026-12-14",
+        "url": "https://web.cec.gov.tw/api/file/45b68c53-821d-41e1-8e43-921e1c436beb.pdf",
+        "sha256": "a911c7ec48e7bed5977f2496f6727b940e54d90969d742d098c7475c797dbc77",
+        "page": 1,
+        "candidateId": "township:10002:10002110:002",
+        "priorVotes": 1936,
+        "correctedVotes": 1934,
+        "replacesDocumentField": "宜選一字第1153150231號",
+        "fullRevisedReturnAvailable": false
+      },
+      "notes": "法院于2026年12月7日重新计票。宜兰县选委会12月14日的更正公告仅将当选人赖正兰得票从1,936票更正为1,934票；完整修订票表尚未取得。原当选公告与村里、投开票所初开票数据保留。"
     }
   },
   "countyElectorateProfiles": [
