@@ -1,0 +1,159 @@
+{
+  "reviewedAtMain": "d99a0b2a9d8372ae133f3c49c79fa0bdfd576360",
+  "scope": "仅研究 PR 交付的中选会大事纪选举公告日；正式签发公文、当选公告、票表和四项统计任务保留",
+  "release": {
+    "releasePR": 1090,
+    "releaseHead": "ff1649359f9279d5a1763ceadfc4b91b3b66db2f",
+    "mergeSha": "816c3400e2bc1d5a3eccdd1cb7e5e862c07a2159",
+    "regressionRun": 50432326375,
+    "visualRun": 50432326248,
+    "pagesRun": 50434736543,
+    "verifyLiveRun": 50434737717
+  },
+  "formal": {
+    "path": "assets/history-by-elections.json",
+    "blob": "fa010624ab18107448cd49fe86f65c33b2938ed2",
+    "publicAndMainSha256": "8dab03f892a5a051abc7ba6d6132002fe5e2ffcfa9f5a82db197139b78a8d27f",
+    "publicMatchesMain": true
+  },
+  "originals": [
+    {
+      "id": "cec-new",
+      "file": "new.pdf",
+      "url": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf",
+      "sha256": "c22cc82f0875d83306c447569aae12cc9336f31f581175dcc1013d395749b81e",
+      "locator": "PDF印刷5、17页，选举大事纪",
+      "primary": {
+        "nccu": "unchecked",
+        "taiwanvotes": "unchecked",
+        "cec": "record"
+      }
+    },
+    {
+      "id": "cec-old",
+      "file": "old.pdf",
+      "url": "https://web.cec.gov.tw/api/file/e1ab8c94-5361-44bf-b117-38ad84ba29d1.pdf",
+      "sha256": "fcc68b05c414ec379e6b49debeefe487faa97fab38541d10f81a5d495a47671e",
+      "locator": "PDF印刷5、17页，选举大事纪同机关另一版",
+      "primary": {
+        "nccu": "unchecked",
+        "taiwanvotes": "unchecked",
+        "cec": "record"
+      }
+    }
+  ],
+  "freshReplay": {
+    "matchingPdfHashes": 2,
+    "matchingNoticePassages": 4,
+    "pages": [
+      5,
+      17
+    ],
+    "sameInstitution": true
+  },
+  "rows": [
+    {
+      "number": 632,
+      "head": "dabbc85707f0d3a8151bcf66c050fb6ce70fdeba",
+      "files": [
+        {
+          "path": "reports/research-handoffs/20261211-1990-chiayi-notice-date.md",
+          "gitBlob": "efe89894eb3cebc3caa85024fb1be41799418085"
+        },
+        {
+          "path": "sources/history-expansion/research/20261211-1990-chiayi-notice-date/evidence.json",
+          "gitBlob": "531745128e2fa405caa94359f3da1871f0de13be"
+        },
+        {
+          "path": "sources/history-expansion/research/20261211-1990-chiayi-notice-date/verify.py",
+          "gitBlob": "a7dbebee03eed9a476db71cbbfe5f2db3584d7fd"
+        }
+      ],
+      "contestId": "by:legislative:1990-08-18:嘉义市:all",
+      "scopeTask": "by:legislative:1990-08-18:嘉义市:all#election-notice-chronology",
+      "retainedTask": "by:legislative:1990-08-18:嘉义市:all#tickets",
+      "formalMetadata": {
+        "date": "1990-07-02",
+        "status": "recorded-in-official-chronology",
+        "issuingAuthority": null,
+        "noticeDocumentLocated": false,
+        "actualWinnerNoticeDate": null,
+        "evidenceReport": "reports/research-handoffs/20261219-632-655-by-election-chronology-review.json",
+        "sources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=5",
+            "sha256": "c22cc82f0875d83306c447569aae12cc9336f31f581175dcc1013d395749b81e",
+            "pdfPage": 5
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/e1ab8c94-5361-44bf-b117-38ad84ba29d1.pdf#page=5",
+            "sha256": "fcc68b05c414ec379e6b49debeefe487faa97fab38541d10f81a5d495a47671e",
+            "pdfPage": 5
+          }
+        ]
+      },
+      "exclusions": [
+        "正式公告全文及文号",
+        "候选人完整名册、号次、正式推荐、投票日现任与票表",
+        "选举人数、投票人数、有效票、无效票",
+        "正式当选公告"
+      ]
+    },
+    {
+      "number": 655,
+      "head": "b815d115e68b6a86ce658d919abd4eb6835e5d94",
+      "files": [
+        {
+          "path": "reports/research-handoffs/20261211-2007-changhua-d9-election-notice.md",
+          "gitBlob": "27efa29e29197e6e40e1eb1566e2b959ece14daa"
+        },
+        {
+          "path": "sources/history-expansion/research/20261211-2007-changhua-d9-election-notice/INTAKE-REPLAY.md",
+          "gitBlob": "85bf58c3cc342289b97f7016e241d43c7126de94"
+        },
+        {
+          "path": "sources/history-expansion/research/20261211-2007-changhua-d9-election-notice/chronology-intake.json",
+          "gitBlob": "6d6331435c1270e92e564db159a6b04cef500c4b"
+        },
+        {
+          "path": "sources/history-expansion/research/20261211-2007-changhua-d9-election-notice/evidence.json",
+          "gitBlob": "30113e9706d9df40de9a927ad9922c9c09e6470c"
+        },
+        {
+          "path": "sources/history-expansion/research/20261211-2007-changhua-d9-election-notice/replay-chronology.py",
+          "gitBlob": "713563172901b684e655c5b35505d3669aa704a5"
+        }
+      ],
+      "contestId": "by:council:2007-04-15:彰化县:9",
+      "scopeTask": "by:council:2007-04-15:彰化县:9#election-notice-chronology",
+      "retainedTask": "by:council:2007-04-15:彰化县:9#tickets",
+      "formalMetadata": {
+        "date": "2007-02-15",
+        "status": "recorded-in-official-chronology",
+        "issuingAuthority": "臺灣省選舉委員會",
+        "noticeDocumentLocated": false,
+        "actualWinnerNoticeDate": null,
+        "evidenceReport": "reports/research-handoffs/20261219-632-655-by-election-chronology-review.json",
+        "sources": [
+          {
+            "url": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf#page=17",
+            "sha256": "c22cc82f0875d83306c447569aae12cc9336f31f581175dcc1013d395749b81e",
+            "pdfPage": 17
+          },
+          {
+            "url": "https://web.cec.gov.tw/api/file/e1ab8c94-5361-44bf-b117-38ad84ba29d1.pdf#page=17",
+            "sha256": "fcc68b05c414ec379e6b49debeefe487faa97fab38541d10f81a5d495a47671e",
+            "pdfPage": 17
+          }
+        ]
+      },
+      "exclusions": [
+        "省選委會原始選舉公告及文號",
+        "當選公告日期及文號",
+        "4名落選人得票、5人號次與當屆正式推薦",
+        "4項投票統計"
+      ]
+    }
+  ],
+  "netNew": 0
+}
