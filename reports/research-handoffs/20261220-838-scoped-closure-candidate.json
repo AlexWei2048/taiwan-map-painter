@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "stage": "closure-review-candidate-not-dispatched",
+  "number": 838,
+  "head": "3a010f50a593d26e5b0588dd3ef69e74a35f6062",
+  "reviewedAtMain": "68f9f6611d96f327d655aac660de6309f74dd646",
+  "scope": "Full fixed #838 surveying catalogue delivery only; it does not include election-day legal geometry, legal effective dates, or precinct allocation.",
+  "scopedDisposition": "complete-existing-release",
+  "netNewData": 0,
+  "closed": false,
+  "taskKeys": [
+    "scope:2026-06:nlsc-village-survey-register:new-taipei-kaohsiung"
+  ],
+  "remainingInResearchDelivery": [],
+  "separateOpenWork": [
+    {
+      "pr": 881,
+      "task": "Exact election-day village geometry remains open and is excluded from this closure candidate."
+    },
+    {
+      "pr": 889,
+      "task": "Legal neighborhood scope stays separate and unchanged."
+    }
+  ],
+  "originalSource": {
+    "url": "https://www.nlsc.gov.tw/NLSC_Content.aspx?n=11987&s=339395",
+    "pageCounts": [
+      33,
+      27
+    ],
+    "sha256": "be6fbcad6fb1106d57bc0cd19ae03a93e9f622d3c29bab01715521eac7c0b89b"
+  },
+  "release": {
+    "releasePR": 1095,
+    "releaseHead": "3ecb96cee77f796cfbb650af4593f09361104672",
+    "mergeSha": "7e785557ecb933d2a3fab4345b6454147bebbaf8",
+    "regressionRun": 50448840885,
+    "visualRun": 50448840838,
+    "pagesRun": 50449775803,
+    "verifyLiveRun": 50449776886
+  },
+  "replay": {
+    "total": 884,
+    "checked": 60,
+    "fieldComparisons": 540,
+    "county": {
+      "新北市": 25,
+      "高雄市": 35
+    },
+    "publicSha256": "edd8977fe827b45f11bc9e0863e7275dce8cd73513d9f2b4f4c9e24f650a8350",
+    "archiveSha256": "be6fbcad6fb1106d57bc0cd19ae03a93e9f622d3c29bab01715521eac7c0b89b",
+    "legalEventDateAdded": 0
+  },
+  "exactResearchFiles": 6,
+  "dependencies": [
+    {
+      "kind": "rule",
+      "path": "AGENTS.md",
+      "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+    },
+    {
+      "kind": "rule",
+      "path": "docs/election-data-standard.md",
+      "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+    },
+    {
+      "kind": "rule",
+      "path": "docs/collaboration-v2.md",
+      "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+    },
+    {
+      "kind": "rule",
+      "path": "docs/release-process.md",
+      "blob": "5c25a32088775c46af8451c880e0115337442b66"
+    },
+    {
+      "kind": "rule",
+      "path": "docs/village-elections.md",
+      "blob": "0f6eed30a1c8fa68f9da6d9c4cde258162e55e67"
+    },
+    {
+      "kind": "rule",
+      "path": "config/election-data-requirements.json",
+      "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+    },
+    {
+      "kind": "rule",
+      "path": "scripts/pr_review_cache.py",
+      "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+    },
+    {
+      "kind": "production",
+      "path": "assets/village-history/changes-202511-202604.json",
+      "blob": "c23e857d6f6cfb5f203584eb4b65f3d764d859cc"
+    },
+    {
+      "kind": "production",
+      "path": "assets/village-geography.json",
+      "blob": "60f68f69b0eafc8e94fc0bb3bd5a6e1d50327d81"
+    },
+    {
+      "kind": "evidence",
+      "path": "sources/villages/raw/2026/boundary-review/nlsc-2026-06.pdf.gz",
+      "blob": "0f1aa7c1dc7ca66604e1b012a836b511344ad197"
+    },
+    {
+      "kind": "evidence",
+      "path": "reports/research-handoffs/20261219-survey-revision-838-881.json",
+      "blob": "cddb3097402626b6436c67106db3287bc717c1ac"
+    },
+    {
+      "kind": "evidence",
+      "path": "reports/research-handoffs/2026-june-nlsc-new-taipei-kaohsiung-village-boundary-revisions.md",
+      "blob": "32f87dbb9eaeb2f94b6fcc1a2e5fd4dec993dd9c"
+    },
+    {
+      "kind": "evidence",
+      "path": "sources/history-expansion/research/2026-june-nlsc-new-taipei-kaohsiung-village-boundary-revisions/fetch-inputs.sh",
+      "blob": "f44e132b702ffa4cc4f6916cb99117ae3a639fb0"
+    },
+    {
+      "kind": "evidence",
+      "path": "sources/history-expansion/research/2026-june-nlsc-new-taipei-kaohsiung-village-boundary-revisions/metrics.json",
+      "blob": "c180096a9ab6d017ee29d8c140e4bc35b1280f54"
+    },
+    {
+      "kind": "evidence",
+      "path": "sources/history-expansion/research/2026-june-nlsc-new-taipei-kaohsiung-village-boundary-revisions/official-survey-revision-register.json",
+      "blob": "29309dafe44276e42394863aa08f8934aad3c19f"
+    },
+    {
+      "kind": "evidence",
+      "path": "sources/history-expansion/research/2026-june-nlsc-new-taipei-kaohsiung-village-boundary-revisions/reference-inputs.tsv",
+      "blob": "e649fefe13b6b0ee8dcdc316c684c068532852f2"
+    },
+    {
+      "kind": "evidence",
+      "path": "sources/history-expansion/research/2026-june-nlsc-new-taipei-kaohsiung-village-boundary-revisions/verify-june.py",
+      "blob": "a626fbe26bb5d4daf38deb214843f0f6c35c8e5a"
+    }
+  ]
+}

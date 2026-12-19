@@ -1,0 +1,129 @@
+{
+  "base": "ff3e3f72e3498f741b21f8bc86f24aab9ea9351b",
+  "source": {
+    "url": "https://vote.cec.gov.tw/home/assets/all.zip",
+    "sha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d"
+  },
+  "workbooks": {
+    "10017:plains": {
+      "member": "全國投開票所一覽表/計票/10017基隆市/縣表3-2-10017(基隆市)-115年基隆市縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+      "sha256": "3501be01e534a674af312f87d65c20806d9d2ca1ecb9fc673da39a245a060a03"
+    },
+    "10017:mountain": {
+      "member": "全國投開票所一覽表/計票/10017基隆市/縣表3-2-10017(基隆市)-115年基隆市縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+      "sha256": "3501be01e534a674af312f87d65c20806d9d2ca1ecb9fc673da39a245a060a03"
+    },
+    "10010:mountain": {
+      "member": "全國投開票所一覽表/計票/10010嘉義縣/縣表3-2-10010(嘉義縣)-115年嘉義縣縣市議員選舉候選人在各投開票所得票數一覽表.xls",
+      "sha256": "525171f4c6636334051b5067abd8770bae77013e3e5e77b83a74dcb1dfdd7a8a"
+    }
+  },
+  "inputs": [
+    {
+      "file": "assets/village-precincts/2026-council-mountain-10010.json",
+      "blob": "47021593aa9b37b1794ad3e0df9d887c5b69d9a5"
+    },
+    {
+      "file": "assets/village-precincts/2026-council-mountain-10017.json",
+      "blob": "37625481eb617445d1fafaf0bdc53c0a9f77daf3"
+    },
+    {
+      "file": "assets/village-precincts/2026-council-plains-10017.json",
+      "blob": "1aedada8e0dc14c11a5c6cdaf6495d65cd0fc634"
+    },
+    {
+      "file": "assets/village-precincts/2026-council-reporting-10010-mountain-762-772-original.json",
+      "blob": "d22a939113b864b581f3520d08f6f18e1190191c"
+    },
+    {
+      "file": "assets/village-precincts/2026-council-reporting-10010-mountain.json",
+      "blob": "a88f4f880603463824b1421e75802a4c4fcda602"
+    },
+    {
+      "file": "assets/village-precincts/2026-council-reporting-10017-mountain-762-772-original.json",
+      "blob": "7af315a31c115f53322c17a2e406a55d117e46fa"
+    },
+    {
+      "file": "assets/village-precincts/2026-council-reporting-10017-mountain-expanded.json",
+      "blob": "78f4a080b0bd165b387a090253ac2851fb0b99e7"
+    },
+    {
+      "file": "assets/village-precincts/2026-council-reporting-10017-mountain.json",
+      "blob": "f3a25c6722b3ee859de3001208d909b50caf29be"
+    },
+    {
+      "file": "assets/village-precincts/2026-council-reporting-10017-plains-762-772-original.json",
+      "blob": "a895276b079fc4e0ec5fd489308ab491e88a5480"
+    },
+    {
+      "file": "assets/village-precincts/2026-council-reporting-10017-plains-expanded.json",
+      "blob": "70bd726dfc008687e4278b04df285dfffab91ea1"
+    },
+    {
+      "file": "assets/village-precincts/2026-council-reporting-10017-plains.json",
+      "blob": "bae6b0e74dc47dc858e2491b254b6223cf54d735"
+    }
+  ],
+  "researchHeads": {
+    "762": "016fbc0a315bfd18a35b18cfde44288d57087d35",
+    "772": "837dec817c4afcef8958ad6adcda6f5097ac3f2b"
+  },
+  "counts": {
+    "10017:plains": {
+      "groups": 42,
+      "stations": 124,
+      "existingValidVotesControl": 2073
+    },
+    "10017:mountain": {
+      "groups": 35,
+      "stations": 102,
+      "existingValidVotesControl": 354
+    },
+    "10010:mountain": {
+      "groups": 63,
+      "stations": 157,
+      "existingValidVotesControl": 326
+    }
+  },
+  "directPrinted": {
+    "direct_stat_cells": 1532,
+    "direct_candidate_cells": 813
+  },
+  "classification": {
+    "10017:plains": {
+      "zero_group_not_reopened": 12,
+      "published_key": 102,
+      "eligible_candidate_groups": 42,
+      "candidate_station_rows": 124,
+      "candidate_positive_rows": 123,
+      "candidate_used_valid_votes": 2073,
+      "combined": 0,
+      "held_scope_name_discrepancy": 2,
+      "held_missing_or_conflict": 2
+    },
+    "10017:mountain": {
+      "published_key": 112,
+      "eligible_candidate_groups": 35,
+      "candidate_station_rows": 102,
+      "candidate_positive_rows": 82,
+      "candidate_used_valid_votes": 354,
+      "combined": 0,
+      "zero_group_not_reopened": 15
+    },
+    "10010:mountain": {
+      "zero_group_not_reopened": 75,
+      "published_key": 240,
+      "eligible_candidate_groups": 63,
+      "candidate_station_rows": 157,
+      "candidate_positive_rows": 88,
+      "candidate_used_valid_votes": 326,
+      "combined": 0,
+      "held_scope_name_discrepancy": 2,
+      "held_missing_or_conflict": 1
+    }
+  },
+  "netNewCounts": 0,
+  "zeroFilled": 0,
+  "closureApproved": false,
+  "reason": "No printed multi-station subtotals; preserve 383 original rows as already published station records, not grouped official village totals."
+}
