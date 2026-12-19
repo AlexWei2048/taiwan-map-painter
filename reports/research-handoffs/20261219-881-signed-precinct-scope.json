@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "researchPR": 881,
+  "researchHead": "81c49de3d8385e2494ce8f0d5dfe52583d4d9333",
+  "releaseBase": "6e550c86c8fce640d451ff779f78fa201191ee14",
+  "electionDate": "2026-11-28",
+  "source": {
+    "url": "https://web.cec.gov.tw/api/file/ec83ce89-3a33-49f7-8162-d9cc9e113af4.pdf",
+    "sha256": "c06c4189d101d6374e290af7f6032ceea0127bdfc6ca7b6f217d58f719d7637a",
+    "pdfPages": 139,
+    "extraction": "pdftotext -f PAGE -l PAGE -layout ORIGINAL -; transcribe neighbor column, never polling venue address"
+  },
+  "scopes": [
+    {
+      "town": "淡水區",
+      "village": "坪頂里",
+      "station": "0044",
+      "printedNeighborScope": "whole_village",
+      "pdfPhysicalPage": 5
+    },
+    {
+      "town": "淡水區",
+      "village": "民生里",
+      "station": "0057",
+      "printedNeighborScope": "1,5,14-19,29",
+      "pdfPhysicalPage": 5
+    },
+    {
+      "town": "淡水區",
+      "village": "民生里",
+      "station": "0058",
+      "printedNeighborScope": "30-32",
+      "pdfPhysicalPage": 5
+    },
+    {
+      "town": "淡水區",
+      "village": "民生里",
+      "station": "0059",
+      "printedNeighborScope": "2-4,8-13",
+      "pdfPhysicalPage": 5
+    },
+    {
+      "town": "淡水區",
+      "village": "民生里",
+      "station": "0060",
+      "printedNeighborScope": "6,7,20-28",
+      "pdfPhysicalPage": 5
+    },
+    {
+      "town": "板橋區",
+      "village": "富貴里",
+      "station": "1223",
+      "printedNeighborScope": "1-5",
+      "pdfPhysicalPage": 64
+    },
+    {
+      "town": "板橋區",
+      "village": "富貴里",
+      "station": "1224",
+      "printedNeighborScope": "6-10",
+      "pdfPhysicalPage": 64
+    },
+    {
+      "town": "板橋區",
+      "village": "長壽里",
+      "station": "1225",
+      "printedNeighborScope": "1-5",
+      "pdfPhysicalPage": 64
+    },
+    {
+      "town": "板橋區",
+      "village": "長壽里",
+      "station": "1226",
+      "printedNeighborScope": "6-11",
+      "pdfPhysicalPage": 64
+    }
+  ],
+  "disposition": "Precinct-named coverage reference from the same election authority. No original vote evidence, exact legal geometry, cross-election allocation or closure."
+}

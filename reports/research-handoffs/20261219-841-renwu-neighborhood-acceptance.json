@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "researchPR": 841,
+  "head": "895d8ea477d87f292a84a3f86cd30d09ce88d52f",
+  "baseMain": "6e550c86c8fce640d451ff779f78fa201191ee14",
+  "town": "仁武區",
+  "scope": "listed neighborhood portions only",
+  "source": {
+    "url": "https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/37/RelFile/9823/528693/dd94fe05-5f44-4d8c-b388-e7afa780d0b1.pdf",
+    "sha256": "0e1c5fb8eaec96a2ee6a6508199b60a4778ea6ea189fefa790a7fbf2b5885d79",
+    "pages": 347,
+    "rawAddressDocumentNotRepublished": true
+  },
+  "replay": {
+    "command": "python verify-kh.py renwu",
+    "inputsMatching": 4,
+    "outputsMatching": 3,
+    "records": 107,
+    "pairs": [
+      {
+        "neighborRelations": 1,
+        "newTown": "仁武區",
+        "newVillage": "八德里",
+        "oldTown": "仁武區",
+        "oldVillage": "五和里"
+      },
+      {
+        "neighborRelations": 27,
+        "newTown": "仁武區",
+        "newVillage": "八卦里",
+        "oldTown": "仁武區",
+        "oldVillage": "八卦里"
+      },
+      {
+        "neighborRelations": 75,
+        "newTown": "仁武區",
+        "newVillage": "八德里",
+        "oldTown": "仁武區",
+        "oldVillage": "八卦里"
+      },
+      {
+        "neighborRelations": 3,
+        "newTown": "仁武區",
+        "newVillage": "八德里",
+        "oldTown": "仁武區",
+        "oldVillage": "大灣里"
+      },
+      {
+        "neighborRelations": 1,
+        "newTown": "仁武區",
+        "newVillage": "八卦里",
+        "oldTown": "仁武區",
+        "oldVillage": "赤山里"
+      }
+    ]
+  },
+  "currentReportingDependencies": [
+    {
+      "path": "assets/village-elections/2024-president-regional/64000.json",
+      "blob": "3d158524bc2d0835b0bc9d27eea45cde36f479c8"
+    },
+    {
+      "path": "assets/village-elections/2026-mayor-regional/64000.json",
+      "blob": "62752ab9e9422121ede337a69136b93d58145505"
+    },
+    {
+      "path": "assets/village-elections/2026-council-regional/64000.json",
+      "blob": "9b6bc282018ae3e4429880b8e333db88580dcd63"
+    }
+  ],
+  "matchedContemporaryReferences": [
+    "五和里",
+    "八卦里",
+    "八德里",
+    "大灣里",
+    "赤山里"
+  ],
+  "duplicateScope": {
+    "gushan": 52,
+    "yancheng": 13,
+    "existingResearch": 889,
+    "action": "not imported"
+  },
+  "dataChanges": {
+    "votes": 0,
+    "electorate": 0,
+    "geometry": 0,
+    "precinctAssignments": 0
+  },
+  "closureApproved": false,
+  "reviewBaseMain": "6fabde6c9c7ce69fd8685fe125f733d4e36ab256"
+}
