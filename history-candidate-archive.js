@@ -57,6 +57,33 @@ function annotateLegislative1989(rows,proof){
  }
  return rows.map(r=>{const c=matches.get(r);return c?{...r,sourceStatus:'宜兰县选委会PDF文字与表列姓名、票数及当选一致；原页图像待核，未提升正式状态',officialTextCorroborated:true,recommendationText:c.recommended_party,genderText:c.gender}:r});
 }
+// Overlay only the independently reviewed original-bulletin fields. Never promote vote, winner or incumbency status.
+function annotateLegislative1989Bulletins(rows,proof,raw){
+ if(proof?.schemaVersion!==1||proof.office!=='legislative'||proof.date!=='1989-12-02'||proof.researchPR!==176||
+    proof.researchHead!=='62f75db416c1af5d9c95cb56f47ae2fa4d73cbbf'||raw?.office!==proof.office||raw.date!==proof.date||
+    proof.rows?.length!==71||proof.rows.filter(x=>x.nomination!==null).length!==25||proof.sources?.length!==2)
+  throw Error('1989民代公报元数据不符');
+ const sources=new Map(proof.sources.map(x=>[x.id,x]));
+ if(sources.size!==2||![1,2].every(i=>{const x=sources.get(i);return x?.page===1&&/^https:\/\/web\.cec\.gov\.tw\/api\/file\/[0-9a-f-]+\.pdf$/.test(x.url)&&/^[0-9a-f]{64}$/.test(x.sha256)}))
+  throw Error('1989民代公报来源不符');
+ const key=(district,ballot,number)=>JSON.stringify([district,ballot,number]);
+ const official=new Map(raw.contests.flatMap(c=>c.candidates.map(p=>[key(c.district,c.electorate,p.number),p])));
+ const byKey=new Map(rows.map(r=>[key(r.district,r.ballot,r.number),r]));
+ const reviews=new Map();
+ for(const x of proof.rows){
+  const k=key(x.district,x.ballot,x.number),p=official.get(k),r=byKey.get(k);
+  if(!r||!p||r.name!==x.name||p.name!==x.name||!['男','女'].includes(x.gender)||p.gender!==x.gender||
+     !(x.nomination===null||typeof x.nomination==='string'&&x.nomination.trim()&&p.nomination===x.nomination)||
+     !sources.has(x.source)||reviews.has(k))throw Error('1989民代公报候选范围或字段不符');
+  reviews.set(k,x);
+ }
+ return rows.map(r=>{
+  const x=reviews.get(key(r.district,r.ballot,r.number));
+  if(!x)return r;
+  return {...r,gender:x.gender,bulletinName:x.name,bulletinGender:x.gender,bulletinRecommendation:x.nomination,
+    bulletinSource:sources.get(x.source).url,sourceStatus:r.sourceStatus+'；性别与明印推荐已核公报，票数及当选口径不变'};
+ });
+}
 function assemblyLists(s){
  if(s.year===2005){
   const stats=g=>({national:true,partyVotes:valid(g.votes)?g.votes:null,partyShare:valid(g.votes)&&valid(s.national?.valid_votes)&&s.national.valid_votes>0?g.votes/s.national.valid_votes*100:null,partySeats:valid(g.seats)?g.seats:null,partyNominations:s.nominationRosterStatus==='final-gazette-transcribed-and-certified-winners-reconciled'&&Array.isArray(g.nominees)?g.nominees.length:null,partyVoteBasis:'party'});
@@ -200,7 +227,7 @@ async function undatedRecords(office,year){
  if(office==='national-assembly'&&year===1991)return load1991();
  if(office==='provincial-council'&&year===1989)return root.HistoryEarlySeatMap.loadProvincial();
  if(office==='mayor'&&year===1989){const c=await root.HistoryCoverage.loadEarlyLocalCoverage(office,year,typeof simplify==='function'?simplify:String);return root.HistoryEarlyMayorMap.records(c.all.earlyMayor1989,typeof simplify==='function'?simplify:String)}
- const source=stagePaths[office+'|'+year];if(source){const res=await root.fetch(source,{cache:'no-cache'});if(!res.ok)throw Error('历史档案读取失败');const rows=stagedRecords(await res.json(),office,year);if(office==='legislative'&&year===1989){const p=await root.fetch('sources/history-expansion/legislative-1989-yilan-official-text.json',{cache:'no-cache'});if(!p.ok)throw Error('宜兰民代文字档案读取失败');return annotateLegislative1989(rows,await p.json())}return rows}
+ const source=stagePaths[office+'|'+year];if(source){const res=await root.fetch(source,{cache:'no-cache'});if(!res.ok)throw Error('历史档案读取失败');const raw=await res.json();const rows=stagedRecords(raw,office,year);if(office==='legislative'&&year===1989){const p=await root.fetch('sources/history-expansion/legislative-1989-yilan-official-text.json',{cache:'no-cache'});if(!p.ok)throw Error('宜兰民代文字档案读取失败');const contextual=annotateLegislative1989(rows,await p.json());try{const e=await root.fetch('assets/legislative-1989-bulletin-metadata-176.json',{cache:'no-cache'});return e.ok?annotateLegislative1989Bulletins(contextual,await e.json(),raw):contextual}catch{return contextual}}return rows}
  const s=await snapshot(office,year),core=root.HistoryObservationCore;
  let rows=core.candidateRecords(s,office);
  if(office==='president')return withPollingDates(nationalCandidateRecords(withPollingDates(rows,office,year,s),root.HistoryDiscovery.presidentSearchRecords(s)),office,year,s);
@@ -214,6 +241,6 @@ async function undatedRecords(office,year){
  return withPollingDates(rows,office,year,s);
 }
 async function records(office,year){return withPollingDates(await undatedRecords(office,year),office,year)}
-const api={years,withPollingDates,validPollingDate,candidateDateLabel,nationalCandidateRecords,stagedRecords,annotateLegislative1989,assemblyLists,assemble1991,annotateAssembly1991,load1991,records,offices:catalog.offices};
+const api={years,withPollingDates,validPollingDate,candidateDateLabel,nationalCandidateRecords,stagedRecords,annotateLegislative1989,annotateLegislative1989Bulletins,assemblyLists,assemble1991,annotateAssembly1991,load1991,records,offices:catalog.offices};
 if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.HistoryCandidateArchive=api;
 })(typeof globalThis!=='undefined'?globalThis:this);
