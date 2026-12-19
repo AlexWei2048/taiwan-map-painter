@@ -1,0 +1,139 @@
+{
+  "baseline": "eedcf705011a8bc816870ab063e4c80ac7a07c84",
+  "archiveAcceptancePR": 331,
+  "results": [
+    {
+      "contestId": "by:legislative:2009-09-26:云林县:2",
+      "researchPR": 325,
+      "researchHead": "7642067a722c49dd4ed3ca7339bb459cd825b769",
+      "path": "assets/historical-by-election-returns/2009-yunlin-d2-legislative.json",
+      "stations": 258,
+      "candidateValues": 774,
+      "coreStatistics": 1032,
+      "townUnits": 9
+    },
+    {
+      "contestId": "by:legislative:2009-12-05:南投县:1",
+      "researchPR": 325,
+      "researchHead": "7642067a722c49dd4ed3ca7339bb459cd825b769",
+      "path": "assets/historical-by-election-returns/2009-nantou-d1-legislative.json",
+      "stations": 212,
+      "candidateValues": 424,
+      "coreStatistics": 848,
+      "townUnits": 6
+    },
+    {
+      "contestId": "by:legislative:2013-01-26:台中市:2",
+      "researchPR": 326,
+      "researchHead": "a5b9ae2e7475b8c93fa4f540c9b32fb679d31fb8",
+      "path": "assets/historical-by-election-returns/2013-taichung-d2-legislative.json",
+      "stations": 203,
+      "candidateValues": 609,
+      "coreStatistics": 812,
+      "townUnits": 6
+    }
+  ],
+  "replay": {
+    "verifiedOriginalPdfFingerprints": 7,
+    "exactStationArrays": 3,
+    "archivedExtractors": [
+      "sources/history-expansion/research/2009-yunlin-nantou-precincts/extract.py",
+      "sources/history-expansion/research/2013-2015-three-legislative-precincts/extract.py"
+    ],
+    "originalSources": [
+      {
+        "url": "https://web.cec.gov.tw/api/file/4c7e8830-90b2-4559-82dc-99bf2f8ec3ff.pdf",
+        "pdf_pages": [
+          1,
+          11
+        ],
+        "sha256": "855801457ace51b6edfe2be6b4543d40dbffe13e1183a2e0bbe359a2434f21c5"
+      },
+      {
+        "url": "https://web.cec.gov.tw/api/file/a1722429-0ff2-46d3-ac5e-352df199f886.pdf",
+        "pdf_pages": [
+          1,
+          10
+        ],
+        "sha256": "7da93354f4e0fb2c640f85b0fc9f1adc9195c5a8ed0b2f2a039e143382ac0cfc"
+      },
+      {
+        "url": "https://web.cec.gov.tw/api/file/260ffc89-32c0-4d45-b905-f2bfcddcfbd2.pdf",
+        "pdf_pages": [
+          1,
+          10
+        ],
+        "sha256": "f4ce203254ae7f35a4e27a3d6e30debf5cf96771b6b374384f94a2f475fdd393"
+      },
+      {
+        "url": "https://web.cec.gov.tw/api/file/798cdeb8-7f69-4d66-a590-cdbd8dbe0e19.pdf",
+        "sha256": "1807f14c2c64323ae83ab3392608f1d90fd7078a8f780b6992e0c719fbf38ee3",
+        "pdf_page": 1,
+        "printed_page": 14,
+        "number": "0983100204",
+        "seats": 1,
+        "poll_date": "2009-09-26",
+        "towns_as_printed": [
+          "崙背鄉",
+          "二崙鄉",
+          "西螺鎮",
+          "莿桐鄉",
+          "林內鄉",
+          "斗六市",
+          "大埤鄉",
+          "斗南鎮",
+          "古坑鄉"
+        ]
+      },
+      {
+        "url": "https://web.cec.gov.tw/api/file/61a0c74b-4d4d-4b16-aa8d-662a7857f5ab.pdf",
+        "sha256": "cc850dade6a0682ddc58f7351fa4c00f07c9cfa1646306281971fd421a807313",
+        "pdf_page": 1,
+        "printed_page": 19,
+        "number": "0983100274",
+        "published_date": "2009-10-02",
+        "name": "劉建國",
+        "gender": "男",
+        "party": "民主進步黨",
+        "votes": 74272
+      },
+      {
+        "url": "https://web.cec.gov.tw/api/file/0550502d-d5c8-4371-89db-d5f44b8e6b80.pdf",
+        "pdf_page": 1,
+        "sha256": "7c10dd02bf3bd6c58fc7711932d9d96042ddb243e20d6a848367ee1cb224ce8a",
+        "document_number": "1013150225",
+        "seats": 1,
+        "subdistricts": {
+          "full": [
+            "沙鹿區",
+            "龍井區",
+            "大肚區",
+            "烏日區",
+            "霧峰區"
+          ],
+          "partial": {
+            "大里區": [
+              "東湖里",
+              "西湖里"
+            ]
+          }
+        }
+      },
+      {
+        "url": "https://web.cec.gov.tw/api/file/3fb63622-827c-4f27-ac14-2492c64b4e21.pdf",
+        "pdf_page": 1,
+        "sha256": "f42e3c324626bc75298f910fb80e3525c623452d3fb485465c5aec02f79c50bf",
+        "document_number": "1023150014",
+        "date": "2013-02-01",
+        "name": "顏寬恒",
+        "gender": "男",
+        "party": "中國國民黨",
+        "votes": 66457
+      }
+    ]
+  },
+  "limitations": [
+    "独立逐所下载，无地图几何、村里映射、正式汇总变动。",
+    "选区所号保留印刷号；南投326所合报不得拆分。"
+  ]
+}
