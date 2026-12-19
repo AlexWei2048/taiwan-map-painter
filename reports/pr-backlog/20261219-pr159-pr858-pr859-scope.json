@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "baseline": "55321ddefab1432bc2a931e8b5ed84996a628636",
+  "netElectionVoteOrMapChange": 0,
+  "scopes": [
+    {
+      "pr": 159,
+      "head": "46d01b08ce061b6c0f74145e2de326e3e5bfadf1",
+      "release": {
+        "releasePR": 1058,
+        "releaseHead": "6165f5103a4dfa35299a39779328b6f84dadc5fd",
+        "mergeSha": "73c2a44079757f4d220895366e4a7aef64381e56",
+        "regressionRun": 50272142347,
+        "visualRun": 50272140970,
+        "pagesRun": 50273746508,
+        "verifyLiveRun": 50273748917
+      },
+      "scope": "1994 Taipei County supplementary original accounting, without exposure in the visitor UI",
+      "publishedFields": 12,
+      "trueZeros": 4,
+      "unchangedCoreFields": 48,
+      "archivedResearchPaths": 15,
+      "excluded": [
+        "Printed electorate/population ratio discrepancy",
+        "exact boundaries, sub-town tallies, reserved-seat or incumbent evidence"
+      ]
+    },
+    {
+      "pr": 858,
+      "head": "3f2dbfc714c5bb042a4c1187e8782be26db6e5c4",
+      "release": {
+        "releasePR": 1104,
+        "releaseHead": "90b9ba6f2824930b4e0e435e73ff6d5f0258d26d",
+        "mergeSha": "c85d3e98ca5856fb3b6b2da6174484fd87357713",
+        "regressionRun": 50476132351,
+        "visualRun": 50476132357,
+        "pagesRun": 50477090021,
+        "verifyLiveRun": 50477091180
+      },
+      "scope": "19 listed-part historical neighborhood associations of 福愛里",
+      "publishedRelations": 19,
+      "originalPages": 150,
+      "excluded": [
+        "Full geometry, jurisdiction, cross-year votes"
+      ]
+    },
+    {
+      "pr": 859,
+      "head": "6d20bbe7e596b873566a993cf732cc7723dc7fdd",
+      "release": {
+        "releasePR": 1104,
+        "releaseHead": "90b9ba6f2824930b4e0e435e73ff6d5f0258d26d",
+        "mergeSha": "c85d3e98ca5856fb3b6b2da6174484fd87357713",
+        "regressionRun": 50476132351,
+        "visualRun": 50476132357,
+        "pagesRun": 50477090021,
+        "verifyLiveRun": 50477091180
+      },
+      "scope": "28 listed-part retained-neighborhood associations of 福山里",
+      "publishedRelations": 28,
+      "originalPages": 153,
+      "excluded": [
+        "Cross-book context retained as evidence only; no entire-neighborhood transfer, current legal jurisdiction, or historical vote allocation"
+      ]
+    }
+  ],
+  "flags": {
+    "geometry": false,
+    "legalPrecinctMapping": false,
+    "voteTransfer": false
+  },
+  "staging": "Approved only for the three actual historical deliverable scopes; protected closure after this release is live and verified.",
+  "newSupplementalGeographyEvidence": {
+    "PR": 853,
+    "path": "reports/research-handoffs/20261219-853-zuoying-furong-replay.json",
+    "relations": 25,
+    "scope": "listed_parts_of_neighborhoods_only",
+    "closureApproved": false
+  }
+}
