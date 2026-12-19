@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "baselineMain": "805b2b448dc29963b02a403bcdc0b731e23f72cb",
+  "office": "council",
+  "date": "2026-11-28",
+  "grain": "original_printed_reporting_unit_not_legal_village_mapping",
+  "sourceArchive": {
+    "url": "https://vote.cec.gov.tw/home/assets/all.zip",
+    "sha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d"
+  },
+  "formalScope": "Original printed workbook polling-station labels only. No statutory precinct assignment or village totals. No vote allocation.",
+  "researchHeads": {
+    "777": "6afd299f2729b83686d532fa6356cc22db15bd2c"
+  },
+  "files": [
+    {
+      "countyCode": "10004",
+      "ballot": "mountain",
+      "file": "assets/village-precincts/2026-council-reporting-10004-mountain-777-original.json",
+      "sha256": "10d93b95b982ca8293dde48ec2c47a4acdb17861750b0585daa7df641a55706a",
+      "stationControl": {
+        "file": "assets/village-precincts/2026-council-mountain-10004.json",
+        "gitBlob": "7b553596dd2dc352116d4e3dbda212fbbe096d0f"
+      },
+      "counts": {
+        "rows": 9,
+        "statisticsFields": 36,
+        "stationRows": 9,
+        "combined": 2,
+        "existingValidVotes": 1153
+      }
+    }
+  ],
+  "totals": {
+    "rows": 9,
+    "statisticsFields": 36,
+    "stationRows": 9,
+    "combined": 2,
+    "existingValidVotes": 1153
+  },
+  "remaining": {
+    "sameLabelMultiStationGroups": 10,
+    "incompleteSameLabelGroups": 3
+  },
+  "newPrecinctVotes": 0,
+  "newVillageVotes": 0,
+  "newVillageMappings": 0,
+  "exactBoundaryIncrement": 0,
+  "closureApproved": false,
+  "replay": {
+    "script": "reports/research-handoffs/20261219-777-single-printed-reporting-replay.py",
+    "command": "python reports/research-handoffs/20261219-777-single-printed-reporting-replay.py all.zip"
+  }
+}
