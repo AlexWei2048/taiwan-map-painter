@@ -1,0 +1,238 @@
+{
+  "schemaVersion": 1,
+  "status": "review-only-metadata-not-core-data",
+  "baseSha": "aba4597258b41f7e153744809f057254d8208435",
+  "sourcePrHeads": {
+    "655": "cbcb4ebe0472109d1f4429aa5a2395efb08086d5",
+    "632": "dabbc85707f0d3a8151bcf66c050fb6ce70fdeba",
+    "438": "76c5bdd70bba857c5652708947544a236ddb63eb",
+    "429": "4c9488280530ca187c69abd80596b00419400b70",
+    "461": "c83f38382b2d6a70880156688618b9b21b5c6b81"
+  },
+  "targetFile": "assets/history-by-elections.json",
+  "formalAndPagesSha256": "0fb96157557d81fa8d028fea730fff65ac8c2b1799e5a90bf18ba818a9abafe2",
+  "evidence": [
+    {
+      "id": "cec-new",
+      "file": "new.pdf",
+      "url": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf",
+      "sha256": "c22cc82f0875d83306c447569aae12cc9336f31f581175dcc1013d395749b81e",
+      "locator": "PDF印刷5、17页，选举大事纪",
+      "primary": {
+        "nccu": "unchecked",
+        "taiwanvotes": "unchecked",
+        "cec": "record"
+      }
+    },
+    {
+      "id": "cec-old",
+      "file": "old.pdf",
+      "url": "https://web.cec.gov.tw/api/file/e1ab8c94-5361-44bf-b117-38ad84ba29d1.pdf",
+      "sha256": "fcc68b05c414ec379e6b49debeefe487faa97fab38541d10f81a5d495a47671e",
+      "locator": "PDF印刷5、17页，选举大事纪同机关另一版",
+      "primary": {
+        "nccu": "unchecked",
+        "taiwanvotes": "unchecked",
+        "cec": "record"
+      }
+    },
+    {
+      "id": "county244",
+      "file": "m244.html",
+      "url": "https://web.cec.gov.tw/api/file/162d149a-2238-47fd-a20d-39a734ec5a7a.html",
+      "sha256": "d708ffc4496e1a0f2a7cafe38f7b06137967fd792a166d684fd75267745f510e",
+      "locator": "彰化县选委会第244次会议，伍、报告事项，总干事报告相关条目／第（二）项",
+      "primary": {
+        "nccu": "unchecked",
+        "taiwanvotes": "unchecked",
+        "cec": "record"
+      }
+    }
+  ],
+  "candidateMetadata": [
+    {
+      "contestId": "by:council:2007-04-15:彰化县:9",
+      "taskId": "by:council:2007-04-15:彰化县:9#tickets",
+      "queue": "by-election",
+      "pr": 655,
+      "pollDate": "2007-04-15",
+      "office": "council",
+      "field": "election_notice_issued_on",
+      "expected": {
+        "kind": "absent"
+      },
+      "proposed": "2007-02-15",
+      "sourceIds": [
+        "cec-new",
+        "cec-old"
+      ],
+      "rawControls": [
+        "96.02.15 發布彰化縣議會第 16 屆議員第 9 選舉區補選公告",
+        "96.04.15 彰化縣議會第 16 屆議員第 9 選舉區補選投票"
+      ],
+      "pdfPage": 17,
+      "issuingAuthority": "臺灣省選舉委員會"
+    },
+    {
+      "contestId": "by:legislative:1990-08-18:嘉义市:all",
+      "taskId": "by:legislative:1990-08-18:嘉义市:all#tickets",
+      "queue": "by-election",
+      "pr": 632,
+      "pollDate": "1990-08-18",
+      "office": "legislative",
+      "field": "election_notice_issued_on",
+      "expected": {
+        "kind": "absent"
+      },
+      "proposed": "1990-07-02",
+      "sourceIds": [
+        "cec-new",
+        "cec-old"
+      ],
+      "rawControls": [
+        "79.07.02 發布增額立法委員嘉義市選舉區補選公告",
+        "79.08.18 增額立法委員嘉義市選舉區補選投票"
+      ],
+      "pdfPage": 5
+    },
+    {
+      "contestId": "by:council:2007-04-15:彰化县:9",
+      "taskId": "by:council:2007-04-15:彰化县:9#tickets",
+      "queue": "by-election",
+      "pr": 655,
+      "pollDate": "2007-04-15",
+      "office": "council",
+      "field": "reported_turnout_percent",
+      "expected": {
+        "kind": "absent"
+      },
+      "proposed": 60.79,
+      "sourceIds": [
+        "county244"
+      ],
+      "rawControls": [
+        "縣議員補選投票率為 60.79 ％",
+        "陳榮妹女士得票 283 票當選"
+      ],
+      "existingNarrativeValue": "60.79%",
+      "unit": "percent",
+      "notCoreFour": true
+    }
+  ],
+  "alreadyAdopted": [
+    {
+      "pr": 438,
+      "contestId": "by:council:2007-04-15:彰化县:9",
+      "name": "陳榮妹",
+      "fields": {
+        "incumbent": false
+      }
+    },
+    {
+      "pr": 438,
+      "contestId": "by:council:2007-04-15:彰化县:9",
+      "name": "林清和",
+      "fields": {
+        "incumbent": false
+      }
+    },
+    {
+      "pr": 438,
+      "contestId": "by:council:2007-04-15:彰化县:9",
+      "name": "卡照‧撒都",
+      "fields": {
+        "incumbent": false,
+        "gender": "男"
+      }
+    },
+    {
+      "pr": 438,
+      "contestId": "by:council:2007-04-15:彰化县:9",
+      "name": "林信美",
+      "fields": {
+        "incumbent": false
+      }
+    },
+    {
+      "pr": 438,
+      "contestId": "by:council:2007-04-15:彰化县:9",
+      "name": "高明亮",
+      "fields": {
+        "incumbent": false
+      }
+    },
+    {
+      "pr": 429,
+      "contestId": "by:township:2007-04-15:彰化县:線西鄉",
+      "name": "蔡麗娟",
+      "fields": {
+        "party": "中國國民黨",
+        "votes": 4520,
+        "elected": true
+      }
+    },
+    {
+      "pr": 429,
+      "contestId": "by:township:2007-04-15:彰化县:線西鄉",
+      "name": "黃寶川",
+      "fields": {
+        "gender": "男"
+      }
+    },
+    {
+      "pr": 429,
+      "contestId": "by:township:2000-03-18:彰化县:線西鄉",
+      "name": "黃漢鉛",
+      "fields": {
+        "gender": "男"
+      }
+    },
+    {
+      "pr": 461,
+      "contestId": "by:township:2000-03-18:彰化县:線西鄉",
+      "name": "黃漢鉛",
+      "fields": {
+        "incumbent": false
+      }
+    },
+    {
+      "pr": 461,
+      "contestId": "by:township:2008-01-26:云林县:斗六市",
+      "name": "高孟定",
+      "fields": {
+        "incumbent": false
+      }
+    },
+    {
+      "pr": 461,
+      "contestId": "by:township:2008-01-26:云林县:斗六市",
+      "name": "周秀月",
+      "fields": {
+        "incumbent": false
+      }
+    },
+    {
+      "pr": 461,
+      "contestId": "by:township:2008-01-26:云林县:斗六市",
+      "name": "陳慶興",
+      "fields": {
+        "incumbent": false
+      }
+    }
+  ],
+  "remaining": {
+    "655": [
+      "两版大事纪同源，不是独立三源，也不是盖章原公告；原公告文号、当选公告及完整票表仍缺",
+      "4项统计原值不从60.79%反推"
+    ],
+    "632": [
+      "原始盖章选举公告、当选公告、完整候选票数及四项统计"
+    ],
+    "461": [
+      "2007柳营已存吴金松暂定线索，正式结果和票数仍缺；归#605独立范围，不动台账"
+    ],
+    "623": [
+      "2003线西只证半年汇总和补选上任；县旧公告及正文取不到，日期、候选人数、名单与票数均未升级"
+    ]
+  }
+}

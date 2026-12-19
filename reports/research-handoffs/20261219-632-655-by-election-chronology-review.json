@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "reviewedAtMain": "fb4646d243cc21f60142cde2adc4607a92eefa89",
+  "scope": "evidence-only",
+  "closureApproved": false,
+  "inputs": [
+    {
+      "number": 632,
+      "head": "dabbc85707f0d3a8151bcf66c050fb6ce70fdeba",
+      "files": [
+        {
+          "path": "reports/research-handoffs/20261211-1990-chiayi-notice-date.md",
+          "gitBlob": "efe89894eb3cebc3caa85024fb1be41799418085"
+        },
+        {
+          "path": "sources/history-expansion/research/20261211-1990-chiayi-notice-date/evidence.json",
+          "gitBlob": "531745128e2fa405caa94359f3da1871f0de13be"
+        },
+        {
+          "path": "sources/history-expansion/research/20261211-1990-chiayi-notice-date/verify.py",
+          "gitBlob": "a7dbebee03eed9a476db71cbbfe5f2db3584d7fd"
+        }
+      ]
+    },
+    {
+      "number": 655,
+      "head": "b815d115e68b6a86ce658d919abd4eb6835e5d94",
+      "files": [
+        {
+          "path": "reports/research-handoffs/20261211-2007-changhua-d9-election-notice.md",
+          "gitBlob": "27efa29e29197e6e40e1eb1566e2b959ece14daa"
+        },
+        {
+          "path": "sources/history-expansion/research/20261211-2007-changhua-d9-election-notice/INTAKE-REPLAY.md",
+          "gitBlob": "85bf58c3cc342289b97f7016e241d43c7126de94"
+        },
+        {
+          "path": "sources/history-expansion/research/20261211-2007-changhua-d9-election-notice/chronology-intake.json",
+          "gitBlob": "6d6331435c1270e92e564db159a6b04cef500c4b"
+        },
+        {
+          "path": "sources/history-expansion/research/20261211-2007-changhua-d9-election-notice/evidence.json",
+          "gitBlob": "30113e9706d9df40de9a927ad9922c9c09e6470c"
+        },
+        {
+          "path": "sources/history-expansion/research/20261211-2007-changhua-d9-election-notice/replay-chronology.py",
+          "gitBlob": "713563172901b684e655c5b35505d3669aa704a5"
+        }
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "cec-new",
+      "file": "new.pdf",
+      "url": "https://web.cec.gov.tw/api/file/7a815b45-72a5-4f5a-a2e3-d1d2f9e3f43e.pdf",
+      "sha256": "c22cc82f0875d83306c447569aae12cc9336f31f581175dcc1013d395749b81e",
+      "locator": "PDF印刷5、17页，选举大事纪",
+      "primary": {
+        "nccu": "unchecked",
+        "taiwanvotes": "unchecked",
+        "cec": "record"
+      }
+    },
+    {
+      "id": "cec-old",
+      "file": "old.pdf",
+      "url": "https://web.cec.gov.tw/api/file/e1ab8c94-5361-44bf-b117-38ad84ba29d1.pdf",
+      "sha256": "fcc68b05c414ec379e6b49debeefe487faa97fab38541d10f81a5d495a47671e",
+      "locator": "PDF印刷5、17页，选举大事纪同机关另一版",
+      "primary": {
+        "nccu": "unchecked",
+        "taiwanvotes": "unchecked",
+        "cec": "record"
+      }
+    },
+    {
+      "id": "county244",
+      "file": "m244.html",
+      "url": "https://web.cec.gov.tw/api/file/162d149a-2238-47fd-a20d-39a734ec5a7a.html",
+      "sha256": "d708ffc4496e1a0f2a7cafe38f7b06137967fd792a166d684fd75267745f510e",
+      "locator": "捌、報告事項／一、總幹事工作報告（一）283票、（二）60.79%；玖第2案为审查",
+      "primary": {
+        "nccu": "unchecked",
+        "taiwanvotes": "unchecked",
+        "cec": "record"
+      }
+    }
+  ],
+  "evidenceIndependence": "Two CEC editions are one source family, not independent corroboration. County minutes corroborate reported turnout only. NCCU and TaiwanVotes unchecked for notice dates.",
+  "claims": [
+    {
+      "contestId": "by:council:2007-04-15:彰化县:9",
+      "taskId": "by:council:2007-04-15:彰化县:9#tickets",
+      "pollDate": "2007-04-15",
+      "announcementDate": "2007-02-15",
+      "pdfPage": 17,
+      "sourceIds": [
+        "cec-new",
+        "cec-old"
+      ],
+      "kind": "recorded date of election notice issuance in an institutional chronology; not the signed notice or winner announcement"
+    },
+    {
+      "contestId": "by:legislative:1990-08-18:嘉义市:all",
+      "taskId": "by:legislative:1990-08-18:嘉义市:all#tickets",
+      "pollDate": "1990-08-18",
+      "announcementDate": "1990-07-02",
+      "pdfPage": 5,
+      "sourceIds": [
+        "cec-new",
+        "cec-old"
+      ],
+      "kind": "recorded date of election notice issuance in an institutional chronology; not the signed notice or winner announcement"
+    }
+  ],
+  "reportedTurnout": {
+    "contestId": "by:council:2007-04-15:彰化县:9",
+    "value": 60.79,
+    "alreadyFormalPath": "partial_candidate_returns.verifiedWinnerVoteEvidence.recordedTurnoutPercent",
+    "reimport": false
+  },
+  "replay": {
+    "fileHashesMatched": 3,
+    "pdfDateAndEventChecks": 8,
+    "countyEncoding": "cp950",
+    "officialElectionDataChanged": false
+  },
+  "remaining": [
+    "signed election notices, separate winner notices, full returns and original turnout counts",
+    "Do not infer four core counts from 60.79%. No closure."
+  ]
+}
