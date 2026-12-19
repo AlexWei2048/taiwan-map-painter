@@ -1,0 +1,35 @@
+{
+  "taskId": "village:2026:mayor:64000:official-precinct-candidate-return-completion",
+  "electionDate": "2026-11-28",
+  "countyCode": "64000",
+  "office": "mayor",
+  "electorate": "regional",
+  "scope": [
+    "三民區",
+    "前金區",
+    "左營區",
+    "新興區",
+    "楠梓區",
+    "鹽埕區",
+    "鼓山區"
+  ],
+  "fields": [
+    "official_precinct_candidate_votes",
+    "official_precinct_vote_percentage_check",
+    "village_candidate_votes_crosscheck"
+  ],
+  "researchOwner": "蛋卷",
+  "claimedAt": "2026-12-13T05:55:00Z",
+  "baselineMain": "6ed5ae4e350cc8154a275ffd0fd78c9d148b1b0a",
+  "branch": "research/2026-kaohsiung-mayor-precinct-candidate-returns-seven-districts",
+  "dependsOnResearchPR": [
+    801
+  ],
+  "status": "ready_for_project_review",
+  "limitations": [
+    "same official reporting chain",
+    "no exact election-day geometry claim",
+    "HTTP 429 ended retrieval; only seven fully reconciled districts are included",
+    "staged remaining pages validated for recognizable HTML structure only, not included in results"
+  ]
+}
