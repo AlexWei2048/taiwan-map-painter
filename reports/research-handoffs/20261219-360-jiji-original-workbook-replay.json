@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "baselineMain": "af411d251e54ee6c5e8f760992a7953ebc59b40e",
+  "researchPR": 360,
+  "sourceAcceptancePR": 478,
+  "fieldScope": "original workbook replay and independent evidence archiving only",
+  "contestId": "by:township:2011-09-17:南投县:集集鎮",
+  "source": {
+    "url": "https://www.nantou.gov.tw/upload/100570_1.rar",
+    "catalog": "https://www.nantou.gov.tw/big5/bureau/download_detail.php?cid=1375&dptid=376480000au230000&id=100570",
+    "archiveSha256": "7f86147182dc0ccfb719dd668aae5aad76d46456813b78d084323b3d44606160",
+    "entry": "100年/3行政組織/3-11.xls",
+    "workbookSha256": "792710a2363a540bbb9f914a56a8b91d63bf1c5d39b29cd76a68c3c88da29784",
+    "sheet": "3-11",
+    "row": 36
+  },
+  "compared": {
+    "electorate": 9473,
+    "ballots": 5619,
+    "valid": 5512,
+    "invalid": 107
+  },
+  "matchedMainAndPages": true,
+  "netNewFields": 0,
+  "remaining": "Loser-level signed returns not recovered. County yearbook aggregate is not original individual ballot table.",
+  "closureApproved": false,
+  "releaseReview": {
+    "base": "07982de30d48fd9f0dc89d8bfbd4ceed1bd76b0a",
+    "status": "workbook_archive_only_no_numeric_change",
+    "researchHead": "55cc5054cb1b4318570f24ab94b2ac04b95ff102",
+    "workbookBlob": "5841d27a68073bd9e44c5a5c4ad64323044d3aca",
+    "closureApproved": false
+  }
+}
