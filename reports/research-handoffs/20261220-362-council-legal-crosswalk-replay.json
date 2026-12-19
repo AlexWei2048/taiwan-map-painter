@@ -1,0 +1,604 @@
+{
+  "schemaVersion": 1,
+  "main": "a83edaddbd2cb2bfaf13c78a5f20a12f1431d65f",
+  "researchPR": 362,
+  "researchHead": "d286d67482148e6c216e9a062c49686f250452e1",
+  "nature": "reference text, not map geometry or result data",
+  "sources": [
+    {
+      "filename": "2022.pdf",
+      "url": "https://web.cec.gov.tw/api/file/72529fa8-25c6-4260-bcbc-7de268017766.pdf",
+      "documentNumber": "1113150255",
+      "sha256": "becab69e962574306eb572633e72a820d9f1bbf58b33d66fdc03c0d40aaa3bfb"
+    },
+    {
+      "filename": "2025.pdf",
+      "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg031185/ch02/type3/gov15/num2/Eg.pdf",
+      "documentNumber": "1143150729",
+      "sha256": "2cb3caf5372190e13b38ee7137c76b2004a47c1bedad37dcfc13f01bd1d87ca6"
+    },
+    {
+      "filename": "2026.pdf",
+      "url": "https://web.cec.gov.tw/api/file/45d8e965-f63a-46d5-b636-7d81e47cf4d1.pdf",
+      "documentNumber": "1153150253",
+      "sha256": "827bd5169868721cd45186c88ddc4206e17d6f202be07d02ebba80797b144629"
+    }
+  ],
+  "independentReplay": {
+    "comparisons": 48,
+    "amendmentSource": "https://web.law.ntpc.gov.tw/Scripts/PrintFLAWDOC03.aspx?ecase=%E4%B8%AD%E9%81%B8%E5%8B%99&ecode=D00200&eno=1143150729&rtype=E",
+    "signedOriginalIndex": "https://web.cec.gov.tw/central/article/61550",
+    "sameActNotIndependentAgency": true,
+    "amendmentBinaryReplayed": false,
+    "amendmentThresholdPeople": 1500,
+    "amendmentIssued": "2025-09-26",
+    "gazettePublished": "2025-09-30",
+    "finalNoticePhysicalPage": 7,
+    "observedFinalHashes": {
+      "2022": "becab69e962574306eb572633e72a820d9f1bbf58b33d66fdc03c0d40aaa3bfb",
+      "2026": "827bd5169868721cd45186c88ddc4206e17d6f202be07d02ebba80797b144629"
+    },
+    "zhubei": [
+      {
+        "district": 1,
+        "members": [
+          "尚義里",
+          "崇義里",
+          "新港里",
+          "大義里",
+          "白地里",
+          "大眉里",
+          "麻園里",
+          "溪州里",
+          "新庄里",
+          "聯興里",
+          "泰和里",
+          "新社里",
+          "新國里",
+          "竹義里",
+          "新崙里"
+        ],
+        "seats": 4,
+        "quota": 1
+      },
+      {
+        "district": 2,
+        "members": [
+          "竹北里",
+          "竹仁里",
+          "福德里",
+          "北崙里",
+          "中崙里",
+          "文化里",
+          "興安里",
+          "斗崙里",
+          "北興里",
+          "十興里",
+          "鹿場里",
+          "東興里",
+          "中興里",
+          "東平里",
+          "東海里",
+          "隘口里"
+        ],
+        "seats": 9,
+        "quota": 2
+      }
+    ]
+  },
+  "counties": [
+    {
+      "county": "新竹縣",
+      "countyCode": "10004",
+      "taskIds": {
+        "2022": "2def6c1b69cbb9929dec4bff",
+        "2026": "f9fcee0c84929657f5bdc1ae"
+      },
+      "oldDistrictCount": 13,
+      "newDistrictCount": 14,
+      "oldSeats": 37,
+      "newSeats": 37,
+      "relations": [
+        {
+          "oldDistrict": 1,
+          "newDistrict": 1,
+          "relation": "split",
+          "electorate": "regional",
+          "announcedScope": "竹北市尚義里、崇義里、新港里、大義里、白地里、大眉里、麻園里、溪州里、新庄里、聯興里、泰和里、新社里、新國里、竹義里、新崙里等15個里",
+          "provisionalPopulationCondition": false,
+          "finalSeats": 4
+        },
+        {
+          "oldDistrict": 1,
+          "newDistrict": 2,
+          "relation": "split",
+          "electorate": "regional",
+          "announcedScope": "竹北市竹北里、竹仁里、福德里、北崙里、中崙里、文化里、興安里、斗崙里、北興里、十興里、鹿場里、東興里、中興里、東平里、東海里、隘口里等16里",
+          "provisionalPopulationCondition": false,
+          "finalSeats": 9
+        },
+        {
+          "oldDistrict": 2,
+          "newDistrict": 3,
+          "relation": "same_scope_renumbered",
+          "electorate": "regional",
+          "announcedScope": "湖口鄉",
+          "provisionalPopulationCondition": false,
+          "finalSeats": 5
+        },
+        {
+          "oldDistrict": 3,
+          "newDistrict": 4,
+          "relation": "same_scope_renumbered",
+          "electorate": "regional",
+          "announcedScope": "新豐鄉",
+          "provisionalPopulationCondition": false,
+          "finalSeats": 3
+        },
+        {
+          "oldDistrict": 4,
+          "newDistrict": 5,
+          "relation": "same_scope_renumbered",
+          "electorate": "regional",
+          "announcedScope": "關西鎮",
+          "provisionalPopulationCondition": false,
+          "finalSeats": 2
+        },
+        {
+          "oldDistrict": 5,
+          "newDistrict": 6,
+          "relation": "same_scope_renumbered",
+          "electorate": "regional",
+          "announcedScope": "新埔鎮",
+          "provisionalPopulationCondition": false,
+          "finalSeats": 2
+        },
+        {
+          "oldDistrict": 6,
+          "newDistrict": 7,
+          "relation": "same_scope_renumbered",
+          "electorate": "regional",
+          "announcedScope": "橫山鄉、尖石鄉",
+          "provisionalPopulationCondition": false,
+          "finalSeats": 1
+        },
+        {
+          "oldDistrict": 7,
+          "newDistrict": 8,
+          "relation": "same_scope_renumbered",
+          "electorate": "regional",
+          "announcedScope": "芎林鄉",
+          "provisionalPopulationCondition": false,
+          "finalSeats": 1
+        },
+        {
+          "oldDistrict": 8,
+          "newDistrict": 9,
+          "relation": "same_scope_renumbered",
+          "electorate": "regional",
+          "announcedScope": "竹東鎮、五峰鄉",
+          "provisionalPopulationCondition": false,
+          "finalSeats": 5
+        },
+        {
+          "oldDistrict": 9,
+          "newDistrict": 10,
+          "relation": "same_scope_renumbered",
+          "electorate": "regional",
+          "announcedScope": "寶山鄉",
+          "provisionalPopulationCondition": false,
+          "finalSeats": 1
+        },
+        {
+          "oldDistrict": 10,
+          "newDistrict": 11,
+          "relation": "same_scope_renumbered",
+          "electorate": "regional",
+          "announcedScope": "北埔鄉、峨眉鄉",
+          "provisionalPopulationCondition": false,
+          "finalSeats": 1
+        },
+        {
+          "oldDistrict": 11,
+          "newDistrict": 12,
+          "relation": "same_scope_renumbered",
+          "electorate": "plains",
+          "announcedScope": "新竹縣之平地原住民",
+          "provisionalPopulationCondition": false,
+          "finalSeats": 1
+        },
+        {
+          "oldDistrict": 12,
+          "newDistrict": 13,
+          "relation": "same_scope_renumbered",
+          "electorate": "mountain",
+          "announcedScope": "尖石鄉及竹北市、湖口鄉、新豐鄉、關西鎮、新埔鎮、橫山鄉之山地原住民",
+          "provisionalPopulationCondition": false,
+          "finalSeats": 1
+        },
+        {
+          "oldDistrict": 13,
+          "newDistrict": 14,
+          "relation": "same_scope_renumbered",
+          "electorate": "mountain",
+          "announcedScope": "五峰鄉及芎林鄉、竹東鎮、寶山鄉、北埔鄉、峨眉鄉之山地原住民",
+          "provisionalPopulationCondition": false,
+          "finalSeats": 1
+        }
+      ]
+    },
+    {
+      "county": "彰化縣",
+      "countyCode": "10007",
+      "taskIds": {
+        "2022": "9134eef8d6fbfded41716a12",
+        "2026": "cc9343927456b379cd2c9535"
+      },
+      "oldDistrictCount": 9,
+      "newDistrictCount": 10,
+      "oldSeats": 54,
+      "newSeats": 55,
+      "relations": [
+        {
+          "oldDistrict": 1,
+          "newDistrict": 1,
+          "relation": "same_scope",
+          "electorate": "regional",
+          "announcedScope": "彰化市、花壇鄉、芬園鄉",
+          "provisionalPopulationCondition": false,
+          "finalSeats": 12
+        },
+        {
+          "oldDistrict": 2,
+          "newDistrict": 2,
+          "relation": "same_scope",
+          "electorate": "regional",
+          "announcedScope": "鹿港鎮、福興鄉、秀水鄉",
+          "provisionalPopulationCondition": false,
+          "finalSeats": 7
+        },
+        {
+          "oldDistrict": 3,
+          "newDistrict": 3,
+          "relation": "same_scope",
+          "electorate": "regional",
+          "announcedScope": "和美鎮、伸港鄉、線西鄉",
+          "provisionalPopulationCondition": false,
+          "finalSeats": 6
+        },
+        {
+          "oldDistrict": 4,
+          "newDistrict": 4,
+          "relation": "same_scope",
+          "electorate": "regional",
+          "announcedScope": "員林市、大村鄉、永靖鄉",
+          "provisionalPopulationCondition": false,
+          "finalSeats": 9
+        },
+        {
+          "oldDistrict": 5,
+          "newDistrict": 5,
+          "relation": "same_scope",
+          "electorate": "regional",
+          "announcedScope": "溪湖鎮、埔鹽鄉、埔心鄉",
+          "provisionalPopulationCondition": false,
+          "finalSeats": 5
+        },
+        {
+          "oldDistrict": 6,
+          "newDistrict": 6,
+          "relation": "same_scope",
+          "electorate": "regional",
+          "announcedScope": "田中鎮、社頭鄉、二水鄉",
+          "provisionalPopulationCondition": false,
+          "finalSeats": 4
+        },
+        {
+          "oldDistrict": 7,
+          "newDistrict": 7,
+          "relation": "same_scope",
+          "electorate": "regional",
+          "announcedScope": "北斗鎮、田尾鄉、埤頭鄉、溪州鄉",
+          "provisionalPopulationCondition": false,
+          "finalSeats": 5
+        },
+        {
+          "oldDistrict": 8,
+          "newDistrict": 8,
+          "relation": "same_scope",
+          "electorate": "regional",
+          "announcedScope": "二林鎮、大城鄉、芳苑鄉、竹塘鄉",
+          "provisionalPopulationCondition": false,
+          "finalSeats": 5
+        },
+        {
+          "oldDistrict": 9,
+          "newDistrict": 9,
+          "relation": "same_scope",
+          "electorate": "plains",
+          "announcedScope": "彰化縣之平地原住民",
+          "provisionalPopulationCondition": false,
+          "finalSeats": 1
+        },
+        {
+          "oldDistrict": null,
+          "newDistrict": 10,
+          "relation": "new_electorate",
+          "electorate": "mountain",
+          "announcedScope": "彰化縣之山地原住民",
+          "provisionalPopulationCondition": true,
+          "finalSeats": 1,
+          "oldVotesWhenNewDistrict": null
+        }
+      ]
+    },
+    {
+      "county": "雲林縣",
+      "countyCode": "10009",
+      "taskIds": {
+        "2022": "d78295bba5a63da94f1c4f8c",
+        "2026": "0b06f997b83a7a6c2d7705ca"
+      },
+      "oldDistrictCount": 6,
+      "newDistrictCount": 8,
+      "oldSeats": 43,
+      "newSeats": 45,
+      "relations": [
+        {
+          "oldDistrict": 1,
+          "newDistrict": 1,
+          "relation": "same_scope",
+          "electorate": "regional",
+          "announcedScope": "斗六市、莿桐鄉、林內鄉",
+          "provisionalPopulationCondition": false,
+          "finalSeats": 10
+        },
+        {
+          "oldDistrict": 2,
+          "newDistrict": 2,
+          "relation": "same_scope",
+          "electorate": "regional",
+          "announcedScope": "斗南鎮、古坑鄉、大埤鄉",
+          "provisionalPopulationCondition": false,
+          "finalSeats": 6
+        },
+        {
+          "oldDistrict": 3,
+          "newDistrict": 3,
+          "relation": "same_scope",
+          "electorate": "regional",
+          "announcedScope": "虎尾鎮、土庫鎮、褒忠鄉、元長鄉",
+          "provisionalPopulationCondition": false,
+          "finalSeats": 9
+        },
+        {
+          "oldDistrict": 4,
+          "newDistrict": 4,
+          "relation": "same_scope",
+          "electorate": "regional",
+          "announcedScope": "西螺鎮、二崙鄉、崙背鄉",
+          "provisionalPopulationCondition": false,
+          "finalSeats": 6
+        },
+        {
+          "oldDistrict": 5,
+          "newDistrict": 5,
+          "relation": "same_scope",
+          "electorate": "regional",
+          "announcedScope": "臺西鄉、麥寮鄉、東勢鄉、四湖鄉",
+          "provisionalPopulationCondition": false,
+          "finalSeats": 7
+        },
+        {
+          "oldDistrict": 6,
+          "newDistrict": 6,
+          "relation": "same_scope",
+          "electorate": "regional",
+          "announcedScope": "北港鎮、口湖鄉、水林鄉",
+          "provisionalPopulationCondition": false,
+          "finalSeats": 5
+        },
+        {
+          "oldDistrict": null,
+          "newDistrict": 7,
+          "relation": "new_electorate",
+          "electorate": "plains",
+          "announcedScope": "雲林縣之平地原住民",
+          "provisionalPopulationCondition": true,
+          "finalSeats": 1,
+          "oldVotesWhenNewDistrict": null
+        },
+        {
+          "oldDistrict": null,
+          "newDistrict": 8,
+          "relation": "new_electorate",
+          "electorate": "mountain",
+          "announcedScope": "雲林縣之山地原住民",
+          "provisionalPopulationCondition": true,
+          "finalSeats": 1,
+          "oldVotesWhenNewDistrict": null
+        }
+      ]
+    },
+    {
+      "county": "基隆市",
+      "countyCode": "10017",
+      "taskIds": {
+        "2022": "5e13e3dde33584673a35dbd0",
+        "2026": "b2f39f19a2a4d0200a30ef4d"
+      },
+      "oldDistrictCount": 8,
+      "newDistrictCount": 9,
+      "oldSeats": 31,
+      "newSeats": 32,
+      "relations": [
+        {
+          "oldDistrict": 1,
+          "newDistrict": 1,
+          "relation": "same_scope",
+          "electorate": "regional",
+          "announcedScope": "中正區",
+          "provisionalPopulationCondition": false,
+          "finalSeats": 4
+        },
+        {
+          "oldDistrict": 2,
+          "newDistrict": 2,
+          "relation": "same_scope",
+          "electorate": "regional",
+          "announcedScope": "信義區",
+          "provisionalPopulationCondition": false,
+          "finalSeats": 5
+        },
+        {
+          "oldDistrict": 3,
+          "newDistrict": 3,
+          "relation": "same_scope",
+          "electorate": "regional",
+          "announcedScope": "仁愛區",
+          "provisionalPopulationCondition": false,
+          "finalSeats": 3
+        },
+        {
+          "oldDistrict": 4,
+          "newDistrict": 4,
+          "relation": "same_scope",
+          "electorate": "regional",
+          "announcedScope": "中山區",
+          "provisionalPopulationCondition": false,
+          "finalSeats": 4
+        },
+        {
+          "oldDistrict": 5,
+          "newDistrict": 5,
+          "relation": "same_scope",
+          "electorate": "regional",
+          "announcedScope": "安樂區",
+          "provisionalPopulationCondition": false,
+          "finalSeats": 7
+        },
+        {
+          "oldDistrict": 6,
+          "newDistrict": 6,
+          "relation": "same_scope",
+          "electorate": "regional",
+          "announcedScope": "暖暖區",
+          "provisionalPopulationCondition": false,
+          "finalSeats": 3
+        },
+        {
+          "oldDistrict": 7,
+          "newDistrict": 7,
+          "relation": "same_scope",
+          "electorate": "regional",
+          "announcedScope": "七堵區",
+          "provisionalPopulationCondition": false,
+          "finalSeats": 4
+        },
+        {
+          "oldDistrict": 8,
+          "newDistrict": 8,
+          "relation": "same_scope",
+          "electorate": "plains",
+          "announcedScope": "基隆市之平地原住民",
+          "provisionalPopulationCondition": false,
+          "finalSeats": 1
+        },
+        {
+          "oldDistrict": null,
+          "newDistrict": 9,
+          "relation": "new_electorate",
+          "electorate": "mountain",
+          "announcedScope": "基隆市之山地原住民",
+          "provisionalPopulationCondition": true,
+          "finalSeats": 1,
+          "oldVotesWhenNewDistrict": null
+        }
+      ]
+    },
+    {
+      "county": "新竹市",
+      "countyCode": "10018",
+      "taskIds": {
+        "2022": "23d729815209d95e167abfe2",
+        "2026": "252141dca1ae848c49090b66"
+      },
+      "oldDistrictCount": 6,
+      "newDistrictCount": 7,
+      "oldSeats": 34,
+      "newSeats": 35,
+      "relations": [
+        {
+          "oldDistrict": 1,
+          "newDistrict": 1,
+          "relation": "same_scope",
+          "electorate": "regional",
+          "announcedScope": "東門里、榮光里、成功里、育賢里、中正里、親仁里、文華里、復中里、三民里、公園里、東園里、東山里、東勢里、光復里、前溪里、水源里、千甲里、綠水里、埔頂里、仙宮里、龍山里、新莊里、關新里、仙水里、金山里、建功里、光明里、立功里、軍功里、武功里、豐功里、科園里、關東里、建華里、錦華里、復興里",
+          "provisionalPopulationCondition": false,
+          "finalSeats": 12
+        },
+        {
+          "oldDistrict": 2,
+          "newDistrict": 2,
+          "relation": "same_scope",
+          "electorate": "regional",
+          "announcedScope": "南門里、關帝里、南市里、福德里、振興里、新興里、竹蓮里、南大里、寺前里、下竹里、頂竹里、光鎮里、高峰里、柴橋里、新光里、湖濱里、明湖里",
+          "provisionalPopulationCondition": false,
+          "finalSeats": 4
+        },
+        {
+          "oldDistrict": 3,
+          "newDistrict": 3,
+          "relation": "same_scope",
+          "electorate": "regional",
+          "announcedScope": "客雅里、中雅里、育英里、曲溪里、西雅里、南勢里、大鵬里、西門里、仁德里、潛園里、中央里、崇禮里、石坊里、興南里、台溪里",
+          "provisionalPopulationCondition": false,
+          "finalSeats": 2
+        },
+        {
+          "oldDistrict": 4,
+          "newDistrict": 4,
+          "relation": "same_scope",
+          "electorate": "regional",
+          "announcedScope": "北門里、中興里、大同里、中山里、長和里、新民里、民富里、水田里、文雅里、光田里、士林里、福林里、古賢里、湳雅里、舊社里、武陵里、南寮里、舊港里、康樂里、港北里、中寮里、海濱里、磐石里、新雅里、光華里、金華里、境福里、金竹里、湳中里、金雅里",
+          "provisionalPopulationCondition": false,
+          "finalSeats": 9
+        },
+        {
+          "oldDistrict": 5,
+          "newDistrict": 5,
+          "relation": "same_scope",
+          "electorate": "regional",
+          "announcedScope": "頂埔里、中埔里、埔前里、牛埔里、樹下里、浸水里、虎林里、虎山里、港南里、大庄里、美山里、朝山里、東香里、香山里、香村里、海山里、鹽水里、內湖里、南港里、中隘里、南隘里、大湖里、茄苳里、頂福里",
+          "provisionalPopulationCondition": false,
+          "finalSeats": 6
+        },
+        {
+          "oldDistrict": 6,
+          "newDistrict": 6,
+          "relation": "same_scope",
+          "electorate": "plains",
+          "announcedScope": "新竹市之平地原住民",
+          "provisionalPopulationCondition": false,
+          "finalSeats": 1
+        },
+        {
+          "oldDistrict": null,
+          "newDistrict": 7,
+          "relation": "new_electorate",
+          "electorate": "mountain",
+          "announcedScope": "新竹市之山地原住民",
+          "provisionalPopulationCondition": true,
+          "finalSeats": 1,
+          "oldVotesWhenNewDistrict": null
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "Use for cross-year comparability reference only; no vote allocation, legal village geometry, or new candidate data.",
+    "For Zhubei compare aggregated municipality; seats went from 12 to 13, women reserved seats remained three.",
+    "No prior-year votes for the population-conditioned districts that did not exist in 2022."
+  ],
+  "closureApproved": false
+}
