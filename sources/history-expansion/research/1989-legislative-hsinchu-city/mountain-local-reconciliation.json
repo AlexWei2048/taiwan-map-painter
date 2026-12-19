@@ -1,0 +1,32 @@
+{
+  "checks": [
+    {
+      "id": "published-hsinchu-mountain-turnout",
+      "kind": "turnout",
+      "electorate": 165,
+      "cast": 93,
+      "valid": 88,
+      "invalid": 5
+    },
+    {
+      "id": "six-mountain-votes",
+      "kind": "sum",
+      "parts": [
+        2,
+        68,
+        1,
+        7,
+        7,
+        3
+      ],
+      "total": 88
+    }
+  ],
+  "plains": {
+    "candidatePrintedSubtotal": 48,
+    "existingCityValidVotes": 57,
+    "unallocated": 9,
+    "status": "conflict_hold_no_distribution"
+  },
+  "formalNationalVotesUnchanged": true
+}
