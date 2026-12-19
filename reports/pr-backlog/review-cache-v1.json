@@ -9527,6 +9527,123 @@
         "netNew": 0,
         "duplicateCandidateSource": true
       }
+    },
+    {
+      "number": 605,
+      "head": "cfbfa897d9d112454c47802ee02746458ce1f3d8",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex 授權的唯一正式發布執行者）",
+      "reviewId": "20261219-liuying-results-approval-scope-605",
+      "reviewedAtMain": "e057601b044599aec08973eb8ee8d4d643dde32a",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "by:township:2007-12-01:台南县:柳營鄉#results-approval-evidence"
+      ],
+      "remaining": [],
+      "exclusions": [
+        "投票日的记录性原件",
+        "完整候选人名录及号次、推荐、性别和现任",
+        "正式当选名单及发文日",
+        "逐人票数及选举人数、实投、有效、无效"
+      ],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-by-elections.json",
+          "blob": "d23cd9f7f33a9f6390e1974bbad9c45fc3b0e74a"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "0f6eed30a1c8fa68f9da6d9c4cde258162e55e67"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-by-election-core.js",
+          "blob": "e27aef03446a7042639d7d44cf36b2e6622fff2a"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261219-pr605-scoped-approval.json",
+          "blob": "ef667ee5467edffd95bc94f3e2acf57b07f475ad"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261210-2007-liuying-result-approval.md",
+          "blob": "22e1fa71eaf0e9b2f119a2139ca771f67044ba89"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/village-by-election-queue.json",
+          "blob": "beacc3a7adedbeb11d8e5be9587c03fedebe485e"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/by-election-backfill-research-ledger.json",
+          "blob": "4f183b0796ffc7f9c13e76a61cbf2991c9f2cd9e"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2007-liuying-commission-minutes/evidence.json",
+          "blob": "24cb21fb115a91061cd0f4752ad035d9c793b312"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2007-liuying-commission-minutes/verify.py",
+          "blob": "86e0cef08f09b835f7c2e860784db80c96d6cbfa"
+        },
+        {
+          "kind": "runtime",
+          "path": "tests/history-by-election-liuying-approval-605.test.cjs",
+          "blob": "e2480d0332f7854be844a35cabe86109ef257763"
+        }
+      ],
+      "release": {
+        "releasePR": 1045,
+        "releaseHead": "d15e616605dcce3c4ef6728067164be93ba9accf",
+        "mergeSha": "af57397bab9f16dd09f2112654afe578f0dc4bff",
+        "regressionRun": 50220598945,
+        "visualRun": 50220598297,
+        "pagesRun": 50225262576,
+        "verifyLiveRun": 50225264042
+      },
+      "review": {
+        "scopeProof": "reports/pr-backlog/20261219-pr605-scoped-approval.json",
+        "netNew": 0
+      }
     }
   ],
   "migrationNote": "Batch2 candidate after #982 live verification; two prior scopes refreshed, two partial indigenous station scopes added, preserve remaining tasks.; the two #982 station scopes use the exact new runtime blobs, independently reviewed as reporting-only changes and tested by stage run 49599152892. All four retain remaining work."

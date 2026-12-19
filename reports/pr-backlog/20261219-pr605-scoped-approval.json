@@ -1,0 +1,70 @@
+{
+  "researchHead": "cfbfa897d9d112454c47802ee02746458ce1f3d8",
+  "researchBranch": "research/2007-liuying-commission-result-approval",
+  "base": "e057601b044599aec08973eb8ee8d4d643dde32a",
+  "archives": [
+    {
+      "path": "reports/research-handoffs/20261210-2007-liuying-result-approval.md",
+      "blob": "22e1fa71eaf0e9b2f119a2139ca771f67044ba89"
+    },
+    {
+      "path": "sources/history-expansion/research/2007-liuying-commission-minutes/evidence.json",
+      "blob": "24cb21fb115a91061cd0f4752ad035d9c793b312"
+    },
+    {
+      "path": "sources/history-expansion/research/2007-liuying-commission-minutes/verify.py",
+      "blob": "86e0cef08f09b835f7c2e860784db80c96d6cbfa"
+    }
+  ],
+  "release": {
+    "releasePR": 1045,
+    "releaseHead": "d15e616605dcce3c4ef6728067164be93ba9accf",
+    "mergeSha": "af57397bab9f16dd09f2112654afe578f0dc4bff",
+    "regressionRun": 50220598945,
+    "visualRun": 50220598297,
+    "pagesRun": 50225262576,
+    "verifyLiveRun": 50225264042
+  },
+  "researchPR": 605,
+  "scope": "第204次選委會紀要的結果審定日及辦竣證據；第201次經費限額僅為旁證。原PR不交付票表或當選公告。",
+  "contestId": "by:township:2007-12-01:台南县:柳營鄉",
+  "taskKey": "by:township:2007-12-01:台南县:柳營鄉#results-approval-evidence",
+  "openTask": "by:township:2007-12-01:台南县:柳營鄉#tickets",
+  "originals": [
+    {
+      "id": "minutes204",
+      "url": "https://web.cec.gov.tw/api/file/06d13f44-acad-4880-956f-8edb570c62ea.pdf#page=1",
+      "landing": "https://web.cec.gov.tw/tnec/article/18780",
+      "sha256": "5abaa1b52660e7de372f7ecb9a5bce32dfb3f108639686d05f642bffbe2f4755",
+      "pages": 6,
+      "entry": "七、提案討論，案由一",
+      "observed": "柳營鄉第15屆鄉長補選選舉結果等相關資料，議決通過；公開正文沒有候選人或票表附件。"
+    },
+    {
+      "id": "minutes201",
+      "url": "https://web.cec.gov.tw/api/file/b49c087c-d2f9-4ae4-85cc-1f68b3cb5500.pdf#page=1",
+      "landing": "https://web.cec.gov.tw/tnec/article/18785",
+      "sha256": "6aa9c7a24b981aa20f5fb6446fcf1d4a62b87e6a54fa51cc16df4d7856de8f9e",
+      "pages": 2,
+      "entry": "五、主席致詞；七、提案討論",
+      "observed": "讨论柳营乡长补选；登记须知修正后，竞选经费最高限额为2,131,000元，与既有进度表相符。公开第1页部分文字缺损，不补推会议日期或解职缘由。"
+    }
+  ],
+  "exclusions": [
+    "投票日的记录性原件",
+    "完整候选人名录及号次、推荐、性别和现任",
+    "正式当选名单及发文日",
+    "逐人票数及选举人数、实投、有效、无效"
+  ],
+  "publicFiles": {
+    "assets/history-by-elections.json": "a6eece6bb33230737638656ebe688bafe4243f40d4485da7b705b2d3390fb3a0",
+    "history-by-election-core.js": "0b3ef70e16ea0ae6bd99e8956d38d7b9c57e1936fc9cc00cad38cb0f9f21e813"
+  },
+  "observations": {
+    "resultsApprovalDate": "2007-12-06",
+    "actualWinnerNoticeDate": null,
+    "resultAttachmentLocated": false,
+    "status": "catalog-only",
+    "netNew": 0
+  }
+}
