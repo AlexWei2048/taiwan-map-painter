@@ -101,6 +101,13 @@ if python3 -c 'import json,os,sys; r=json.load(open("reports/release-preparation
   test "${#pr871_paths[@]}" -eq 6
   git add -- "${pr871_paths[@]}"
 fi
+# Record the pinned, winner-only Datong correction only in the reviewed release.
+if python3 -c 'import json,os,sys; r=json.load(open("reports/release-preparation-request.json")); sys.exit(0 if r.get("applyDatongSignedNotice") is True and r.get("release")==os.environ.get("GITHUB_REF_NAME") else 1)'; then
+  python3 scripts/apply_2026_datong_signed_amendment.py --write
+  python3 scripts/apply_2026_datong_signed_amendment.py
+  node --test tests/history-2026-datong-recount.test.cjs tests/history-datong-notice-version.test.cjs tests/history-datong-village-reconciliation.test.cjs tests/history-datong-village-version.test.cjs
+  git add assets/history-2026.json assets/history-2026-availability.json assets/village-precincts/2026-{council,mayor-five-city,miaoli-executive}-intake.json
+fi
 node scripts/audit_data_completeness.cjs
 python3 - "$before" <<'PY'
 import json,pathlib,sys

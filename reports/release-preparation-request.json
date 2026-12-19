@@ -1,20 +1,16 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "20261219-datong-court-versioned-reconcile1",
-  "release": "release/20261219-datong-court-versioned",
-  "base": "b72075ae551a0c75baa1a25b2875d3addf3ce69d",
+  "reviewRevision": "20261219-datong-signed-winner-only",
+  "release": "release/20261219-datong-signed-winner-only",
+  "base": "45a5e2cbe855a92114dca629cb3769c340626330",
+  "applyDatongSignedNotice": true,
   "acceptedCandidates": [
     {
-      "commit": "d0211c6ef05d708f487e6549dfc8d3983d96021f",
-      "scope": "#377/#392 court recount totals only, one Datong contest and two candidate and presentation rows; township 3866 valid / 70 invalid, same turnout and winner. Preserve opening village rows, label scope in views and exports. Update only required shared history-snapshot pointers after proving all other scope rows unchanged."
-    },
-    {
-      "commit": "d0211c6ef05d708f487e6549dfc8d3983d96021f",
-      "scope": "Strict scoped reconciliation separately compares 10 exact opening stations to pinned initial CEC results and verifies exact court totals, scope and winner. Negative tests reject tampering, missing proof and wrong precincts; preserve verification for all other places."
+      "commit": "bf72b23e031359d9bac16a5eb35d21d656780c9a",
+      "scope": "#377: link the signed county winner-only amendment to the formally adopted recounted totals, preserving all election values and full-table pending flag."
     }
   ],
   "remaining": [
-    "无宜兰县选委会修订公告、无法院逐所重计表；原中选会快照及初次开票 10 所保留，不分配差额。",
-    "此发布纠正乡级总计，不新增逐所或村里数据，不直接关闭 #377/#392。"
+    "Court precinct/village revised tables not established. Preserve all opening precinct/village results. No closure approval."
   ]
 }
