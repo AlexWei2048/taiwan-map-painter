@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "researchPR": 842,
+  "researchHead": "e3179f91ab4c30084ecdcc1f757b8102469bfd8b",
+  "archiveBaseMain": "6fabde6c9c7ce69fd8685fe125f733d4e36ab256",
+  "existingEvidence": {
+    "locator": "sources/history-expansion/research/2026-namasia-neighborhood-split/namaxia-corrected-neighborhood-locators.json",
+    "replayReport": "reports/research-handoffs/20261218-842-889-namaxia-header-correction.json",
+    "source": {
+      "url": "https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/49/RelFile/9915/528842/02f116fa-1893-4c96-9fef-d63ebfc382aa.pdf",
+      "physicalPages": 11,
+      "sha256": "e7681921b514396ca78b3e9a45070f2a4f0364ba9849c323845803f6257e60d1",
+      "originalReplay": "https://github.com/AlexWei2048/taiwan-map-painter/pull/889#issuecomment-7768366863"
+    },
+    "exactRelationAndPageMatches": 7,
+    "physicalPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "ordinaryScopeOnly": false,
+    "notes": "No ballot-specific precinct scope asserted."
+  },
+  "conflictDisposition": {
+    "pr": 889,
+    "oldPacketPage10Contradicted": true,
+    "currentMatchesOriginalPriorReplay": true,
+    "currentPages10And11": "達卡努瓦里005",
+    "reuse": "Do not import historical #889 candidate over this evidence."
+  },
+  "files": [
+    {
+      "path": "reports/research-handoffs/2026-kaohsiung-namaxia-official-neighborhood-crosswalk.md",
+      "blob": "c78c5bc29f6cf3addc9151e78406a13c48430615"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-kaohsiung-namaxia-official-neighborhood-crosswalk/fetch-inputs.sh",
+      "blob": "f44e132b702ffa4cc4f6916cb99117ae3a639fb0"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-kaohsiung-namaxia-official-neighborhood-crosswalk/metrics.json",
+      "blob": "8d7e8a92ae1b13a0958f9920c73c7fc6ac5d6bce"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-kaohsiung-namaxia-official-neighborhood-crosswalk/neighborhood-observed-crosswalk.json",
+      "blob": "399aa44e49ae12f6e248c031273f098b3e4a5363"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-kaohsiung-namaxia-official-neighborhood-crosswalk/reference-inputs.tsv",
+      "blob": "5ec515484a571fd38fb25ae57dbe932022fef610"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-kaohsiung-namaxia-official-neighborhood-crosswalk/verify-namaxia.py",
+      "blob": "7d2343920e343054d593755885d57e527567f665"
+    }
+  ],
+  "firstHandSourceReplayThisRound": false,
+  "formalDataChanges": 0,
+  "closureApproved": false,
+  "replayOrReviewBaseMain": "3348e47b9051a2b688ebc9bc97b2737f7cfc78f6",
+  "previousCandidate": "f13078f90fde3f92ba3ef440cc0124c21f96c892"
+}

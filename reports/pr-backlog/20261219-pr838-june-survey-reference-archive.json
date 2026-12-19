@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "researchPR": 838,
+  "fixedHead": "3a010f50a593d26e5b0588dd3ef69e74a35f6062",
+  "archiveBaseMain": "6fabde6c9c7ce69fd8685fe125f733d4e36ab256",
+  "scope": "Survey revision register for reference; not legal or election-date geometry.",
+  "source": "https://www.nlsc.gov.tw/NLSC_Content.aspx?n=11987&s=339395",
+  "originalFingerprintChecks": {
+    "2024-president-regional-64000.json": "44a0bb2b94ef585547379b1e71887d4be0658065a38efce10b89bac513e3eea1",
+    "2024-president-regional-65000.json": "cd2dbfef2aa7c01e4f78b6ccfc3d4635ee9f967ff7d18238e7ea4ed922538f26",
+    "2026-mayor-regional-65000.json": "d1065a95bd2d262d754cee51b0529948b39f011b5a8e106b74f407b7d9c4b8ea",
+    "2026-mayor-research-64000.json.gz": "378dc09f9e034d726000dd9a581c82806c304bdca7986b109b32a2a5b6167b0a",
+    "assets_village-geography.json": "e288f1ece486486de98a60228097c8444f98f924fd5a2ed6e9b492ba9e46fd30",
+    "nlsc-june-changes.pdf": "be6fbcad6fb1106d57bc0cd19ae03a93e9f622d3c29bab01715521eac7c0b89b"
+  },
+  "replay": {
+    "verifiedInputs": 6,
+    "byteIdenticalOutputs": 2,
+    "printedRows": 60,
+    "countyCounts": {
+      "新北市": 25,
+      "高雄市": 35
+    },
+    "officialSurveyRevisionDate": "2026-06-24",
+    "publishedDate": "2026-06-30",
+    "legalEffectiveDatesVerified": 0
+  },
+  "currentElectionReadOnlyChecks": {
+    "out": {
+      "新北市": {
+        "old": 18,
+        "now": 25,
+        "nowNoReference": 25,
+        "nowConflict": 0,
+        "source": 25,
+        "oldIdDiff": 0
+      },
+      "高雄市": {
+        "old": 21,
+        "now": 24,
+        "nowNoReference": 0,
+        "nowConflict": 0,
+        "source": 35,
+        "oldIdDiff": 0
+      }
+    },
+    "diff": [
+      [
+        "高雄市",
+        "鹽埕區",
+        "慈愛里",
+        "村里界調整"
+      ],
+      [
+        "高雄市",
+        "鹽埕區",
+        "博愛里",
+        "村里界調整"
+      ],
+      [
+        "高雄市",
+        "鼓山區",
+        "龍水里",
+        "村里界調整"
+      ],
+      [
+        "高雄市",
+        "左營區",
+        "中南里",
+        "村里界調整"
+      ],
+      [
+        "高雄市",
+        "左營區",
+        "祥和里",
+        "村里界調整"
+      ],
+      [
+        "高雄市",
+        "左營區",
+        "聖西里",
+        "村里界調整"
+      ],
+      [
+        "高雄市",
+        "左營區",
+        "聖南里",
+        "村里界調整"
+      ],
+      [
+        "高雄市",
+        "左營區",
+        "廍北里",
+        "村里界調整"
+      ],
+      [
+        "高雄市",
+        "左營區",
+        "廍南里",
+        "村里界調整"
+      ],
+      [
+        "高雄市",
+        "楠梓區",
+        "宏南里",
+        "村里界調整"
+      ],
+      [
+        "高雄市",
+        "鳳山區",
+        "縣口里",
+        "村里界調整"
+      ]
+    ]
+  },
+  "newVoteCells": 0,
+  "newLegalBoundaries": 0,
+  "closureApproved": false,
+  "nonmatchesMeaning": "11 Kaohsiung printed names have no exact city/district/name match in the formal 2026 mayor shard. This is not evidence for deletion or assignment to a successor. New Taipei matching names do not by themselves certify geometry.",
+  "replayOrReviewBaseMain": "3348e47b9051a2b688ebc9bc97b2737f7cfc78f6",
+  "previousCandidate": "f13078f90fde3f92ba3ef440cc0124c21f96c892"
+}
