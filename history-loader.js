@@ -129,7 +129,7 @@
  for(const file of ['history-villages.js','history-villages.css','history-2022.js'])versions[file]='20261214-village-shared-rail1';
  Object.assign(versions,{'history-candidate-archive.js':'20261214-candidate-spectrum1','history-observation-ui.js':'20261215-candidate-history2'});
  Object.assign(versions,{'history-observation-ui.js':'20261215-spectrum-scope2','history-compare.js':'20261215-spectrum-inline1','history-2022.js':'20261215-spectrum-inline1'});
- Object.assign(versions,{'history-candidate-archive.js':'20261215-initial-winners1','history-observation-core.js':'20261215-polling-date1','history-observation-ui.js':'20261215-polling-date1'});
+ Object.assign(versions,{'history-candidate-archive.js':'20261219-1989-bulletins1','history-early-workspace.js':'20261219-1989-bulletins1','history-observation-core.js':'20261215-polling-date1','history-observation-ui.js':'20261215-polling-date1'});
  Object.assign(versions,{'history-core.js':'20261215-exact-candidate-order1','history-2022.js':'20261215-exact-candidate-order1'});
  Object.assign(versions,{'history-observation-ui.js':'20261215-cross-overview-trends1','history-observation-core.js':'20261215-cross-overview-trends1','history-workspace.js':'20261215-cross-overview-trends1','history-2022.js':'20261215-cross-overview-trends1'});
  Object.assign(versions,{'history-local.js':'20261215-lienchiang-tenure1','history-provincial-council.js':'20261219-provincial-regional-names1'});
@@ -140,7 +140,7 @@
  versions['history-legislative.js']='20261218-lienchiang-1998-precinct1';
  Object.assign(versions,{'history-assembly-1996.js':'20261218-lienchiang-assembly-precinct1','history-2022.js':'20261218-lienchiang-assembly-precinct1'});
  Object.assign(versions,{'history-legislative.js':'20261218-lienchiang-1995-precinct1','history-2022.js':'20261218-lienchiang-1995-precinct1'});
- versions['history-early-workspace.js']='20261218-penghu-1989-precinct1';
+ versions['history-early-workspace.js']='20261219-1989-bulletins1';
  versions['history-legislative.js']='20261218-penghu-1998-precinct1';
  Object.assign(versions,{'history-legislative.js':'20261218-penghu-1992-four-towns1','history-local.js':'20261218-penghu-mayor-2001-precinct1'});
  versions['history-observation-ui.js']='20261219-yilan-executive-download1';
