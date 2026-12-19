@@ -1,0 +1,31 @@
+{
+  "base": "4cb23026d03e0bc07b7501cee453e4da8e430508",
+  "provenance": [
+    {
+      "pr": 329,
+      "head": "baf6f51e15bc5cad7376b7093c9ac47cf3c4632a",
+      "replay": "sources/history-expansion/research/2019-march-four-legislative-precincts/extract.py",
+      "files": "result.zip + reg.pdf"
+    },
+    {
+      "pr": 330,
+      "head": "6124c3458e43dea1c5cd4b7322ef3a08e1e22f4f",
+      "replay": "sources/history-expansion/research/2019-january-taipei-precincts-taichung-scope/extract.py",
+      "files": "tp.pdf + scope.pdf + f3.pdf",
+      "excluded": "Taichung D5 has only Form 2"
+    }
+  ],
+  "checks": {
+    "freshOfficialFiles": 5,
+    "allFingerprintsMatch": true,
+    "allArchivedStationArraysEqual": true,
+    "stations": 1013,
+    "formalTownUnits": 29,
+    "formalContestTotals": 5,
+    "candidateVotes": 4582,
+    "coreStatistics": 4052,
+    "kinmenRegistrationBySex": 164
+  },
+  "reproduce": "Run archived extractors with official files into march and jan subdirs from repo root (or use the fixed formal file in assets and point each archived extractor root there), then run adjacent prepare script from same root.",
+  "publicScope": "Standalone downloads only; no geometry or mapping; no repeated formal totals or research closure."
+}
