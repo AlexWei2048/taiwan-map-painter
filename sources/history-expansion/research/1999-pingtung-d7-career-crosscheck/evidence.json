@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "checkedMain": "5497b85d375f7f176426bc604d15c15615ce11c3",
+  "taskId": "by:council:1999-09-26:屏东县:7#tickets",
+  "contestId": "by:council:1999-09-26:屏东县:7",
+  "pollingDate": "1999-09-26",
+  "office": "council",
+  "historicalCounty": "屏東縣",
+  "district": 7,
+  "locality": "琉球鄉",
+  "candidate": {
+    "name": "陳惠琴",
+    "candidateNumber": null,
+    "existingReportedElected": true,
+    "officialElectedOld": null,
+    "officialElectedProposed": null
+  },
+  "newEvidence": [
+    {
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/06%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1/098%E5%B9%B4/23%E5%B1%8F%E6%9D%B1%E7%B8%A3/%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AC%AC7%E9%81%B8%E8%89%89%E5%8D%80%E8%AD%B0%E5%93%A1.pdf#page=1",
+      "locator": "2009-12-05第17届选举公报第1页，第7选区2号经历栏",
+      "observation": "候选人自报曾任第14、16届县议员；仅补任职旁证，不跨填号次、推荐、出生年或得票。",
+      "sourceType": "县选委会刊发，个人履历自填"
+    },
+    {
+      "url": "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=O%3A88%3A8%3E%3A9%3B888888iii%28%28",
+      "locator": "2002-01-26第15届第7选区，02号",
+      "observation": "当选标记N，现任标记N；后届标记不否定曾在第14届中途任职，与第14届任职具体起讫的关系待核。",
+      "sourceType": "政大数据"
+    },
+    {
+      "url": "https://web.cec.gov.tw/api/file/2afc2918-ecba-4996-91ec-e86f54f2959d.pdf#page=8",
+      "locator": "第376次会议第8页，拟递补原因及票次",
+      "observation": "第16届席次来自依法递补，非1999补选。"
+    },
+    {
+      "url": "https://web.cec.gov.tw/api/file/52ec8164-5fcc-4c2f-9790-a409c25c9523.pdf#page=3",
+      "locator": "第321次会议议程第3页，执行事项",
+      "observation": "2008-02-19已公告第16届递补；该日期不是1999公告日期。"
+    }
+  ],
+  "regular1998Crosscheck": {
+    "path": "assets/history-local-1998.json",
+    "sameDistrictCandidateCount": 3,
+    "winner": "王新展",
+    "matchedNamePresent": false
+  },
+  "links": {
+    "priorResearch": "#446 与 #561，前者是议会资料，后者补证第5、8、9区"
+  },
+  "decision": "给第7区新增一份独立来源的第14届任职旁证；与现有议会资料方向相同。该证据不是1999当选公告，也不足以证明补选日期的投票日现任、完整名录或票数。正式字段继续留空。"
+}
