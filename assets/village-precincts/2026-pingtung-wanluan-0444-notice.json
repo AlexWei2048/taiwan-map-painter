@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-28",
+  "noticeDate": "2026-11-03",
+  "nature": "regular",
+  "office": "council",
+  "countyCode": "10013",
+  "county": "屏東縣",
+  "scope": "nominal_only_no_ballot_allocation",
+  "source": {
+    "url": "https://web.cec.gov.tw/api/file/9e4184c9-2251-41a5-9148-3674d83bba79.pdf",
+    "sha256": "05c6bd935c40ad4282912a66aea673d6aa19fbb73c76395719f0963a11e31e47",
+    "locator": "物理第1页，0444更正前后；第2页空白",
+    "path": "sources/history-expansion/research/2026-pingtung-wanluan-0444-indigenous-correction/original/wanluan-0444-correction.pdf",
+    "bytes": 48201,
+    "gitBlob": "87b6baf76f6959bdfbb6da389332be47d94276cb"
+  },
+  "ordinaryScopeUnchanged": true,
+  "rows": [
+    {
+      "ballot": "plains",
+      "contestId": "council:10013:08",
+      "station": "0444",
+      "town": "萬巒鄉",
+      "before": {
+        "village": "德榮村",
+        "neighborhoods": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ]
+      },
+      "after": {
+        "village": "赤山村",
+        "neighborhoods": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ]
+      },
+      "wholeVillage": false,
+      "exactBoundary": false,
+      "sourcePage": 1,
+      "stationResultsFile": "assets/village-precincts/2026-council-plains.json"
+    },
+    {
+      "ballot": "mountain",
+      "contestId": "council:10013:11",
+      "station": "0444",
+      "town": "萬巒鄉",
+      "before": {
+        "village": "德榮村",
+        "neighborhoods": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ]
+      },
+      "after": {
+        "village": "赤山村",
+        "neighborhoods": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ]
+      },
+      "wholeVillage": false,
+      "exactBoundary": false,
+      "sourcePage": 1,
+      "stationResultsFile": "assets/village-precincts/2026-council-mountain.json"
+    }
+  ]
+}
