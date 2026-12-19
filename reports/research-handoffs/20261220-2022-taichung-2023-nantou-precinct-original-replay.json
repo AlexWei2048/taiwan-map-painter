@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "main": "7fe44eee2aae236d5f41f56e6ebb4d9f054dfadd",
+  "priorResearch": "sources/history-expansion/research/2022-2023-taichung-nantou-precincts/research.json",
+  "scope": "independent direct binary replay and full per-row comparison",
+  "entries": [
+    {
+      "asset": "assets/historical-by-election-returns/2022-taichung-d2-legislative.json",
+      "id": "by:legislative:2022-01-09:台中市:2",
+      "stations": 258,
+      "voteValues": 1290,
+      "coreStatistics": 1032,
+      "source": {
+        "url": "https://web.cec.gov.tw/api/file/6c58cafe-9622-4d33-a1c6-793a61bc19d2.pdf",
+        "sha256": "9bec95a0967e437d5ea4556c83d0bd1850b3dbe67981cc843d8e4446e78dfdfe",
+        "physicalPages": [
+          1,
+          10
+        ],
+        "document": "表8",
+        "originalRowsReplayed": 258
+      }
+    },
+    {
+      "asset": "assets/historical-by-election-returns/2023-nantou-d2-legislative.json",
+      "id": "by:legislative:2023-03-04:南投县:2",
+      "stations": 253,
+      "voteValues": 1012,
+      "coreStatistics": 1012,
+      "source": {
+        "url": "https://web.cec.gov.tw/api/file/90ad464c-121c-4827-8ebc-7df3cc055135.pdf",
+        "sha256": "794925729414f0a9df72b7012a084f86cb309307006f4e4768e9e4cca988a19f",
+        "physicalPages": [
+          1,
+          11
+        ],
+        "document": "表8",
+        "originalRowsReplayed": 253
+      }
+    }
+  ],
+  "withoutChanges": [
+    "already-adopted 張烱春 name",
+    "aggregate or ballot values in formal main",
+    "resident geography",
+    "court versions"
+  ],
+  "closureApproved": false
+}
