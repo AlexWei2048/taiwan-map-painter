@@ -1,0 +1,38 @@
+{
+  "taskId": "village:2026:mayor:63000:official-precinct-candidate-return-completion",
+  "electionDate": "2026-11-28",
+  "countyCode": "63000",
+  "office": "mayor",
+  "electorate": "regional",
+  "scope": [
+    "中正區",
+    "信義區",
+    "內湖區",
+    "北投區",
+    "南港區",
+    "士林區",
+    "大同區",
+    "大安區",
+    "文山區",
+    "松山區",
+    "萬華區"
+  ],
+  "fields": [
+    "official_precinct_candidate_votes",
+    "official_precinct_vote_percentage_check",
+    "village_candidate_votes_crosscheck"
+  ],
+  "researchOwner": "蛋卷",
+  "claimedAt": "2026-12-13T05:52:09Z",
+  "baselineMain": "6ed5ae4e350cc8154a275ffd0fd78c9d148b1b0a",
+  "branch": "research/2026-taipei-mayor-remaining-precinct-candidate-returns",
+  "dependsOnResearchPR": [
+    784
+  ],
+  "status": "ready_for_project_review",
+  "limitations": [
+    "no non-official vote assignment",
+    "same official reporting chain",
+    "no exact election day GIS boundaries claim"
+  ]
+}
