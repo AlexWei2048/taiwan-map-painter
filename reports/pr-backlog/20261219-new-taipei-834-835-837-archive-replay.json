@@ -1,0 +1,204 @@
+{
+  "schemaVersion": 1,
+  "stage": "archive_only",
+  "baselineMain": "43bb937a13a527e3cd1b6b8dfe944d166333aae0",
+  "scope": "Already published observed New Taipei neighborhood administrative relationships; no geometry, legal mapping, addresses, votes or cross-year comparability.",
+  "sourceAcceptances": [
+    1047,
+    1048
+  ],
+  "releasedRelationships": {
+    "834": 110,
+    "835": 70,
+    "837": 2
+  },
+  "originals": [
+    {
+      "url": "https://www.wugu.ris.ca.ntpc.gov.tw/Content/Upload/file/20261013/6392749814744730597692205.PDF",
+      "sha256": "c4de4f8593a49b74e40fe1bb5e7d032b53bb2c459a64b8bff3d12358d1224c8a"
+    },
+    {
+      "url": "https://www.tamsui.ris.ca.ntpc.gov.tw/Content/Upload/file/20260630/6391840525713108482029494.ods",
+      "sha256": "d9ff9f3aaa5489114c134c067674cf0438edece0d5e8354331b63c2d03f6a2f3"
+    },
+    {
+      "url": "https://www.shulin.ris.ca.ntpc.gov.tw/Content/Upload/file/20260630/6391841534730771023119409.pdf",
+      "sha256": "04873b72457e586972285ff67991daade0d54c0bed40dd83c3b47ac493eaec87"
+    },
+    {
+      "url": "https://www.ca.ntpc.gov.tw/userfiles/1010800/files/%E4%B8%89%E9%87%8D%E5%8D%80-%E6%96%B0%E8%88%8A%E9%87%8C%E9%84%B0%E9%96%80%E7%89%8C%E5%B0%8D%E7%85%A7%E8%A1%A8.pdf",
+      "sha256": "ed5fa386b023364e2dd0eb095ed904c7dc4ce7bb4f756fa7d3500161df5a646a"
+    }
+  ],
+  "verification": {
+    "sourceFilesRehashed": 4,
+    "liveAndMainExactFiles": 6,
+    "focusedTestsPassed": 3,
+    "archivePathsAlreadyIdentical": 3,
+    "archivePathsRestored": 17
+  },
+  "researchFiles": [
+    {
+      "pr": 834,
+      "path": "reports/research-handoffs/2026-new-taipei-wugu-official-neighborhood-crosswalk.md",
+      "sha": "7fa38c6ddc5b251d8d45e24c1d526a1ce9de87b7",
+      "mode": "100644",
+      "head": "a0f8716ea5df09a87101d7074a95e198656003c8",
+      "previous": null
+    },
+    {
+      "pr": 834,
+      "path": "sources/history-expansion/research/2026-new-taipei-wugu-official-neighborhood-crosswalk/fetch-inputs.sh",
+      "sha": "f44e132b702ffa4cc4f6916cb99117ae3a639fb0",
+      "mode": "100644",
+      "head": "a0f8716ea5df09a87101d7074a95e198656003c8",
+      "previous": null
+    },
+    {
+      "pr": 834,
+      "path": "sources/history-expansion/research/2026-new-taipei-wugu-official-neighborhood-crosswalk/metrics.json",
+      "sha": "98070397d2a2f15fd95bdeca105cdddc16aa9a0b",
+      "mode": "100644",
+      "head": "a0f8716ea5df09a87101d7074a95e198656003c8",
+      "previous": null
+    },
+    {
+      "pr": 834,
+      "path": "sources/history-expansion/research/2026-new-taipei-wugu-official-neighborhood-crosswalk/neighborhood-observed-crosswalk.json",
+      "sha": "98108b61d4652ded1dcdaae38af9543633c58247",
+      "mode": "100644",
+      "head": "a0f8716ea5df09a87101d7074a95e198656003c8",
+      "previous": "98108b61d4652ded1dcdaae38af9543633c58247"
+    },
+    {
+      "pr": 834,
+      "path": "sources/history-expansion/research/2026-new-taipei-wugu-official-neighborhood-crosswalk/reference-inputs.tsv",
+      "sha": "a98241a1beaf3f54e5f8edb8deed3fe86505a1c1",
+      "mode": "100644",
+      "head": "a0f8716ea5df09a87101d7074a95e198656003c8",
+      "previous": null
+    },
+    {
+      "pr": 834,
+      "path": "sources/history-expansion/research/2026-new-taipei-wugu-official-neighborhood-crosswalk/verify-wugu.py",
+      "sha": "87ad9db8837fa875fe7cb94365c2521753b1a278",
+      "mode": "100644",
+      "head": "a0f8716ea5df09a87101d7074a95e198656003c8",
+      "previous": null
+    },
+    {
+      "pr": 834,
+      "path": "sources/history-expansion/research/2026-new-taipei-wugu-official-neighborhood-crosswalk/village-comparability-evidence.json",
+      "sha": "0fdd2b5bdb2cf567dbea79f914a9f0b6556706bc",
+      "mode": "100644",
+      "head": "a0f8716ea5df09a87101d7074a95e198656003c8",
+      "previous": null
+    },
+    {
+      "pr": 835,
+      "path": "reports/research-handoffs/2026-new-taipei-tamsui-official-neighborhood-crosswalk.md",
+      "sha": "463c8541a7775918dcb09282b741548bd47aa791",
+      "mode": "100644",
+      "head": "7ce208e7132b67cd88bebeed953a8f4cfa1ca4b0",
+      "previous": null
+    },
+    {
+      "pr": 835,
+      "path": "sources/history-expansion/research/2026-new-taipei-tamsui-official-neighborhood-crosswalk/election-comparability-evidence.json",
+      "sha": "e7aac7a39ecd0643a540c6bc3d3af07aadbaf842",
+      "mode": "100644",
+      "head": "7ce208e7132b67cd88bebeed953a8f4cfa1ca4b0",
+      "previous": null
+    },
+    {
+      "pr": 835,
+      "path": "sources/history-expansion/research/2026-new-taipei-tamsui-official-neighborhood-crosswalk/fetch-inputs.sh",
+      "sha": "f44e132b702ffa4cc4f6916cb99117ae3a639fb0",
+      "mode": "100644",
+      "head": "7ce208e7132b67cd88bebeed953a8f4cfa1ca4b0",
+      "previous": null
+    },
+    {
+      "pr": 835,
+      "path": "sources/history-expansion/research/2026-new-taipei-tamsui-official-neighborhood-crosswalk/metrics.json",
+      "sha": "a0f06c767ac9241b86770bea2bd3cfc8ac561293",
+      "mode": "100644",
+      "head": "7ce208e7132b67cd88bebeed953a8f4cfa1ca4b0",
+      "previous": null
+    },
+    {
+      "pr": 835,
+      "path": "sources/history-expansion/research/2026-new-taipei-tamsui-official-neighborhood-crosswalk/reference-inputs.tsv",
+      "sha": "e0a7c3ba9ad9b3312e53b968f3792bc28eaff219",
+      "mode": "100644",
+      "head": "7ce208e7132b67cd88bebeed953a8f4cfa1ca4b0",
+      "previous": null
+    },
+    {
+      "pr": 835,
+      "path": "sources/history-expansion/research/2026-new-taipei-tamsui-official-neighborhood-crosswalk/tamsui-observed-neighborhood-crosswalk.json",
+      "sha": "8249995e794915b9bec42d372f9bbfdef12a5d64",
+      "mode": "100644",
+      "head": "7ce208e7132b67cd88bebeed953a8f4cfa1ca4b0",
+      "previous": "8249995e794915b9bec42d372f9bbfdef12a5d64"
+    },
+    {
+      "pr": 835,
+      "path": "sources/history-expansion/research/2026-new-taipei-tamsui-official-neighborhood-crosswalk/verify-tamsui.py",
+      "sha": "0d26f4ebeb5583fd06d7f77ece3dbe559eb2a628",
+      "mode": "100644",
+      "head": "7ce208e7132b67cd88bebeed953a8f4cfa1ca4b0",
+      "previous": null
+    },
+    {
+      "pr": 837,
+      "path": "reports/research-handoffs/2026-new-taipei-banqiao-sanchong-official-neighborhood-transfers.md",
+      "sha": "25f502c632e507edd4f570b33d671592cb63160f",
+      "mode": "100644",
+      "head": "43ad7c4ee1ecc4427ed52206f487a8044775ce48",
+      "previous": null
+    },
+    {
+      "pr": 837,
+      "path": "sources/history-expansion/research/2026-new-taipei-banqiao-sanchong-official-neighborhood-transfers/documented-partial-neighborhood-transfers.json",
+      "sha": "2828b1bb0ad219e2d93934d40407ca045a80b9db",
+      "mode": "100644",
+      "head": "43ad7c4ee1ecc4427ed52206f487a8044775ce48",
+      "previous": "2828b1bb0ad219e2d93934d40407ca045a80b9db"
+    },
+    {
+      "pr": 837,
+      "path": "sources/history-expansion/research/2026-new-taipei-banqiao-sanchong-official-neighborhood-transfers/fetch-inputs.sh",
+      "sha": "f44e132b702ffa4cc4f6916cb99117ae3a639fb0",
+      "mode": "100644",
+      "head": "43ad7c4ee1ecc4427ed52206f487a8044775ce48",
+      "previous": null
+    },
+    {
+      "pr": 837,
+      "path": "sources/history-expansion/research/2026-new-taipei-banqiao-sanchong-official-neighborhood-transfers/metrics.json",
+      "sha": "072ec16d2f10ad6bf1da0b490a6e07c4a48b281a",
+      "mode": "100644",
+      "head": "43ad7c4ee1ecc4427ed52206f487a8044775ce48",
+      "previous": null
+    },
+    {
+      "pr": 837,
+      "path": "sources/history-expansion/research/2026-new-taipei-banqiao-sanchong-official-neighborhood-transfers/reference-inputs.tsv",
+      "sha": "f1631963743bfae329971178c4c6be0583532fa3",
+      "mode": "100644",
+      "head": "43ad7c4ee1ecc4427ed52206f487a8044775ce48",
+      "previous": null
+    },
+    {
+      "pr": 837,
+      "path": "sources/history-expansion/research/2026-new-taipei-banqiao-sanchong-official-neighborhood-transfers/verify-boundary.py",
+      "sha": "5ccec310bf57c2806689c520821f9c2d89083326",
+      "mode": "100644",
+      "head": "43ad7c4ee1ecc4427ed52206f487a8044775ce48",
+      "previous": null
+    }
+  ],
+  "closureApproved": false,
+  "productionDataNet": 0
+}
