@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "researchPR": 847,
+  "head": "17dbd3956f73fe53f19a8af15c6352ff23a99ad4",
+  "reviewedAtMain": "816c3400e2bc1d5a3eccdd1cb7e5e862c07a2159",
+  "scope": "listed parts of neighborhoods only",
+  "source": {
+    "url": "https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/223/RelFile/80553/528885/75aaecda-75c8-4dd4-902e-0018c2b6a5e0.pdf",
+    "sha256": "d40730b7259b3cd2362295e4c7b40d3a985c2b4411483199e2c8e901122fb47e",
+    "pages": 115,
+    "rawAddressDocumentNotRepublished": true
+  },
+  "replay": {
+    "command": "python verify.py gaotie ref",
+    "outputFilesByteMatched": [
+      "crosswalk.json",
+      "metrics.json"
+    ],
+    "blankSeparatorPages": [
+      42,
+      66,
+      100
+    ],
+    "explicitRelations": 21,
+    "distinctOldNeighborhoods": 18,
+    "distinctNewNeighborhoods": 19,
+    "samplePages": [
+      1,
+      113
+    ]
+  },
+  "catalogCrosscheck": {
+    "2024-president-regional": [
+      {
+        "name": "菜公里",
+        "sourceCode": "640000300043",
+        "reportingId": "64:000:01:030:0043"
+      }
+    ],
+    "2026-mayor-regional": [
+      {
+        "name": "菜公里",
+        "sourceCode": null,
+        "cecTownId": "030",
+        "cecVillageId": "043",
+        "reportingId": "2026-11-28:mayor:64000:左營區:菜公里"
+      },
+      {
+        "name": "高鐵里",
+        "sourceCode": null,
+        "cecTownId": "030",
+        "cecVillageId": "050",
+        "reportingId": "2026-11-28:mayor:64000:左營區:高鐵里"
+      }
+    ],
+    "2026-council-regional": [
+      {
+        "name": "菜公里",
+        "sourceCode": null,
+        "cecTownId": "030",
+        "cecVillageId": "043",
+        "reportingId": "2026-11-28:council:64000:04:左營區:菜公里"
+      },
+      {
+        "name": "高鐵里",
+        "sourceCode": null,
+        "cecTownId": "030",
+        "cecVillageId": "050",
+        "reportingId": "2026-11-28:council:64000:04:左營區:高鐵里"
+      }
+    ]
+  },
+  "comparedResearch": {
+    "number": 889,
+    "head": "05d75c5fcd225ccbc9a9238dbdfda2879ae57f15",
+    "zuoyingScopeExactDuplicateKeys": 0
+  },
+  "remaining": [
+    "No evidence of whole-neighborhood transfer, exact geometry or mapping for a specific ballot.",
+    "Other Zuoying volumes reviewed separately."
+  ],
+  "closureApproved": false
+}
