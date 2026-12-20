@@ -706,12 +706,23 @@ test('Tainan plains formal village table preserves independent and combined repo
  assert.match(await p.locator('#villageWorkspace').textContent(),/当届边界待核|没有可靠的参考地图匹配|不生成地图/);
 });
 
-test('Kaohsiung 2026 mountain-only checked tables do not color or overstate coverage',{timeout:90000},async t=>{
+test('Kaohsiung 2026 mountain reference maps paint only checked single villages',{timeout:90000},async t=>{
  const p=await page(t,route('council',2026,'高雄市','mountain'));
  await p.locator('#villageKhMountain803Scope').waitFor();
  assert.match(await p.locator('#villageKhMountain803Scope').textContent(),/520.*294.*不着色/);
  const counts=await p.evaluate(()=>{const d=HistoryVillages.getData();return [d.d.ballot,d.units.length,[...new Set(d.units.map(x=>x.districtCode))].sort(),d.features.size]});
- assert.deepEqual(counts,['mountain',520,['13','14','15'],0]);
+ assert.deepEqual(counts,['mountain',520,['13','14','15'],480]);
+ const picked=await p.evaluate(()=>{const d=HistoryVillages.getData();return d.units.find(u=>u.townOfficial==='桃源區'&&u.unitType==='village'&&d.features.has(u.id));});
+ assert.ok(picked);
+ await p.selectOption('#villageTownFilter',picked.townCode);
+ const selector='#villageMap path[data-unit="'+picked.id+'"]';
+ const shape=p.locator(selector);await shape.waitFor();
+ const shapes=await p.locator('#villageMap path[data-unit]').evaluateAll(nodes=>nodes.map(x=>x.dataset.unit));
+ const combinedInTown=await p.evaluate(t=>HistoryVillages.getData().units.filter(u=>u.townCode===t&&u.unitType==='combined').map(u=>u.id),picked.townCode);
+ assert.ok(combinedInTown.every(id=>!shapes.includes(id)));
+ await shape.focus();await p.keyboard.press('Enter');
+ const work=p.locator('#villageWorkspace');assert.match(await work.innerText(),/2026-11-26.*非投票日法定边界/);
+
  const results=p.locator('#villageResultsSection');
  await results.locator('tbody tr').first().waitFor();
  await p.selectOption('#villageBallot','all');

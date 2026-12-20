@@ -253,7 +253,38 @@ function geometrySelection(registry,date,countyCode,scope=null,scopedOnly=false)
  if(scopedOnly)return {status:'boundary_pending',version:null,date:null,files:[]};
  const v=registry.reference||{};return {version:v.version||'unknown',date:v.date||'',status:'current_reference',files:(v.countyParts?.[countyCode]||[]).filter(n=>Number.isInteger(n)&&n>0).map(n=>'assets/map-villages-current-'+n+'.json'),source:v.source||''};
 }
-function shardGeometrySelection(registry,s){return geometrySelection(registry,s.electionDate,s.countyCode,s,s.mapRenderable===false)}
+function kaohsiungMountainReferenceScope(s){
+ return s?.year===2026&&s.electionDate==='2026-11-28'&&s.office==='council'&&s.ballot==='mountain'&&s.countyCode==='64000'&&s.coverageScope==='kh803_mountain_disjoint_from_original_reporting';
+}
+function kaohsiungMountainReference(s){
+ const p=s?.scopedReference;
+ return kaohsiungMountainReferenceScope(s)&&s.mapRenderable===false&&p?.kind==='kh803-mountain-nlsc-single-village'&&p.version==='nlsc-2026-11-26'&&p.date==='2026-11-26'&&
+  p.sha256==='892e12fb56b081fb5463f5c13a6b67ee48d658250b9b877250a5f809bcd9023d'&&p.electionDayLegalBoundary===false&&p.unitCodes&&Object.keys(p.unitCodes).length===480;
+}
+function shardGeometrySelection(registry,s){
+ if(!kaohsiungMountainReferenceScope(s))return geometrySelection(registry,s.electionDate,s.countyCode,s,s.mapRenderable===false);
+ const v=registry.reference,p=s.scopedReference, parts=v?.countyParts?.[s.countyCode];
+ if(!kaohsiungMountainReference(s)||v?.version!==p.version||v.date!==p.date||!Array.isArray(parts)||!parts.length||parts.some(n=>!Number.isInteger(n)||n<=0))return {status:'boundary_pending',version:null,date:null,files:[]};
+ return {status:'current_reference',version:p.version,date:p.date,files:parts.map(n=>'assets/map-villages-current-'+n+'.json'),source:v.source,sha256:p.sha256,exactElectionDayBoundary:false};
+}
+function shardReferenceMatches(s,features){
+ if(!kaohsiungMountainReferenceScope(s))return referenceMatches(s.units,features);
+ const matches=new Map(),byCode=new Map(),claims=new Map();
+ if(!kaohsiungMountainReference(s))return matches;
+ for(const f of features)byCode.set(f.id,byCode.has(f.id)?null:f);
+ for(const u of s.units){
+  const m=s.scopedReference.unitCodes[u.id];
+  if(u.unitType!=='village'||typeof u.id!=='string'||!/^2026-11-28:council:64000:(13|14|15):/.test(u.id)||u.sourceCode!==null||
+     !Array.isArray(m)||m.length!==2||typeof m[0]!=='string'||!/^64000[0-9]{6}$/.test(m[0]))continue;
+  const [code,label]=m,g=byCode.get(code);
+  if(!g||g.county!==u.county||g.town!==u.town||g.name!==label||typeof g.d!=='string'||!g.d)continue;
+  matches.set(u.id,g);claims.set(code,(claims.get(code)||0)+1);
+ }
+ for(const [id,g] of matches)if(claims.get(g.id)>1)matches.delete(id);
+ return matches;
+}
+function shardCombinedReferences(s,features){return kaohsiungMountainReferenceScope(s)?new Map():combinedReferences(s.units,features)}
+
 function geometryLabel(g){return !g||g.status==='boundary_pending'?'当届边界待核':g.status==='read_failure'?'图资读取失败（'+g.date+'）':g.status==='historical_reference'?'历史参考边界 '+(g.displayDate||g.date):'现行参考边界 '+g.date}
 function divisionChanges(registry,u){
  if(u.unitType!=='village')return [];
@@ -313,5 +344,5 @@ function overviewMetrics(rs){
  const s=summary(rs),singles=rs.filter(r=>r.unit.unitType==='village'),combined=rs.filter(r=>r.unit.unitType==='combined').length;
  return {...s,singles:singles.length,combined,unresolved:rs.length-singles.length-combined,turnout:s.registered_voters>0?100*s.ballots_cast/s.registered_voters:null,validRate:s.ballots_cast>0?100*s.valid_votes/s.ballots_cast:null};
 }
-return{integer,validate,result,summary,courtVersionScope,referenceName,referenceMatch,referenceMatches,combinedReferences,geometrySelection,shardGeometrySelection,geometryLabel,divisionChanges,comparable,rateParties,parentScope,tieParties,mapMetric,overviewMetrics,electionStatus,trendPoints,legislativeVillageCandidateScope,legendVoteTotals,canvasInsetBox,fitCaptionFont};
+return{integer,validate,result,summary,courtVersionScope,referenceName,referenceMatch,referenceMatches,combinedReferences,shardCombinedReferences,shardReferenceMatches,geometrySelection,shardGeometrySelection,geometryLabel,divisionChanges,comparable,rateParties,parentScope,tieParties,mapMetric,overviewMetrics,electionStatus,trendPoints,legislativeVillageCandidateScope,legendVoteTotals,canvasInsetBox,fitCaptionFont};
 });

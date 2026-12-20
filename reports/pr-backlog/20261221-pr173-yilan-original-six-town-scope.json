@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "researchPR": 173,
+  "head": "10e6231075dc969b2af975ea167ce09ac14e156f",
+  "reviewedAtMain": "7305fd3ee7957bdbeb89329b1af33594bfd76d6d",
+  "scope": "Original State Assembly 1999-03-27 Yilan first constituency register: 2 complete candidate record witnesses and 12 candidate-town vote cells across the six named towns.",
+  "alreadyAbsorbedThrough": 148,
+  "release": {
+    "releasePR": 1186,
+    "releaseHead": "f7f8fd00ab0de8deca6de3256337b13c267dc3a1",
+    "mergeSha": "79ca0c1e11663a7b736d21c328e175c3335a48ba",
+    "regressionRun": 50672589037,
+    "visualRun": 50672588990,
+    "pagesRun": 50673507305,
+    "verifyLiveRun": 50673509206
+  },
+  "source": {
+    "url": "https://web.cec.gov.tw/api/file/a477c7a4-6af1-4fbb-93bd-da7a6a0577d7.pdf",
+    "sha256": "471cff82df796effa15e2e9527d6e049cf978e59bd65b13081831ac3532184b7",
+    "page": 1,
+    "status": "redownloaded and text checked; original image visually checked during #1186 acceptance"
+  },
+  "candidateRows": [
+    [
+      "1",
+      "尤松雄",
+      "男",
+      "中國國民黨",
+      21924,
+      true
+    ],
+    [
+      "2",
+      "黃玲娜",
+      "女",
+      "民主進步黨",
+      17697,
+      false
+    ]
+  ],
+  "townVotes": [
+    [
+      "宜蘭市",
+      7308,
+      7455
+    ],
+    [
+      "頭城鎮",
+      5838,
+      1764
+    ],
+    [
+      "礁溪鄉",
+      3859,
+      3079
+    ],
+    [
+      "壯圍鄉",
+      2544,
+      2126
+    ],
+    [
+      "員山鄉",
+      2238,
+      3171
+    ],
+    [
+      "大同鄉",
+      137,
+      102
+    ]
+  ],
+  "validSum": 39621,
+  "liveRows": 12,
+  "liveReferenceShapes": 6,
+  "newDataFields": 0,
+  "exclusions": [
+    "投票四项原件未载，现任、妇保、完整地界证据均另追；不把推导有效票当作原表独立报告。",
+    "研究PR自述是与#148相同清册、相同数据范围的比对，不重复录入、也不关剩余统计及地图法定界线缺口。"
+  ]
+}

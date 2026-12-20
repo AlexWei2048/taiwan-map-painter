@@ -21,3 +21,17 @@ test('requires full published witness, exact scope and workbook row; never reall
  const d=structuredClone(p);d.contests.find(c=>c.contest_id==='council:64000:14').valid_votes++;
  a.throws(()=>spec.audit(read,s,d));
 });
+
+test('only 480 individually proven units can use the dated NLSC reference; combined or ambiguous never paint',()=>{
+ const registry=read('assets/village-geography.json'),plan=core.shardGeometrySelection(registry,s),features=plan.files.flatMap(read).filter(x=>x.county==='高雄市');
+ a.deepEqual([plan.status,plan.date,plan.exactElectionDayBoundary],['current_reference','2026-11-26',false]);
+ const map=core.shardReferenceMatches(s,features),one=s.units.find(u=>u.unitType==='village'),group=s.units.find(u=>u.unitType==='combined');
+ a.equal(map.size,480);a.ok(map.has(one.id));a.ok(!map.has(group.id));a.equal(core.shardCombinedReferences(s,features).size,0);
+ a.equal(core.shardReferenceMatches(s,[...features,map.get(one.id)]).has(one.id),false);
+ const d=structuredClone(s);d.scopedReference.unitCodes[one.id][1]='错误测试用名';
+ a.equal(core.shardReferenceMatches(d,features).has(one.id),false);a.throws(()=>spec.audit(read,d,p));
+ const bad=structuredClone(s);bad.scopedReference.date='2026-11-27';
+ a.equal(core.shardGeometrySelection(registry,bad).status,'boundary_pending');a.equal(core.shardReferenceMatches(bad,features).size,0);
+ const future=structuredClone(registry);future.reference.date='2026-12-21';
+ a.equal(core.shardGeometrySelection(future,s).status,'boundary_pending');
+});
