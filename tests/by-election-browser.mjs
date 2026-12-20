@@ -871,10 +871,11 @@ test('Three by-election village reference maps agree with the printed tables and
  assert.deepEqual(errors,[]);
 });
 
-test('Official 2009 Miaoli village returns are visible only in the correct by-election scope',{timeout:45000},async t=>{
+test('Official 2009 Miaoli village calls show 130 results, 107 reference shapes, and no Zhunan shapes',{timeout:85000},async t=>{
  const executablePath=process.env.ISLAND_TEST_CHROMIUM||undefined;
  const browser=await chromium.launch({headless:true,executablePath,args:executablePath?['--no-sandbox']:[]});t.after(()=>browser.close());
- const page=await browser.newPage({viewport:{width:390,height:860}});
+ const page=await browser.newPage({viewport:{width:390,height:860}}),errors=[];
+ page.on('pageerror',e=>errors.push(e.message));
  const id='by:legislative:2009-03-14:苗栗县:1';
  await page.goto(base+'#/history/legislative/2009?level=district&nature=by-election&byContest='+encodeURIComponent(id));
  await page.reload();
@@ -883,6 +884,22 @@ test('Official 2009 Miaoli village returns are visible only in the correct by-el
  await block.locator('tbody tr').nth(129).waitFor();
  assert.equal(await block.locator('tbody tr').count(),130);
  assert.match(await block.textContent(),/竹南里/);
- assert.match(await block.textContent(),/当届准确边界待核/);
- assert.equal(await block.locator('[data-reference-village]').count(),0);
+ const shapes=block.locator('[data-reference-village]');
+ await shapes.nth(106).waitFor();assert.equal(await shapes.count(),107);
+ assert.match(await block.textContent(),/仅为 107 个村里着色/);
+ assert.match(await block.textContent(),/非投票日法定界线/);
+ assert.equal(await block.locator('[data-reference-village][aria-label*="竹南"]').count(),0);
+ await shapes.first().focus();await page.keyboard.press('Enter');
+ assert.match(await block.locator('[data-by-village-detail]').textContent(),/选举人数.*有效票/);
+ await page.locator('#byElectionLevel').selectOption('town');
+ await page.locator('#byElectionTown').selectOption('竹南鎮');
+ if(!await block.evaluate(n=>n.open))await block.locator('summary').click();
+ await block.locator('tbody tr').nth(22).waitFor();assert.equal(await block.locator('tbody tr').count(),23);
+ assert.match(await block.textContent(),/竹南镇仅列票表/);
+ assert.equal(await shapes.count(),0);
+ await page.locator('#byElectionTown').selectOption('通霄鎮');
+ if(!await block.evaluate(n=>n.open))await block.locator('summary').click();
+ await shapes.nth(23).waitFor();assert.equal(await shapes.count(),24);
+ assert.equal(await block.locator('tbody tr').count(),24);
+ assert.deepEqual(errors,[]);
 });

@@ -153,8 +153,10 @@
       if(!block.isConnected)return;
       if(visual.length){
        const panel=drawVillageReference(visual,contest.candidates,reference,contest.id);
-       note.firstChild.textContent='官方原表村里统计。当前范围 '+fmt(rows.length)+' 个村里；下图为历史参考，不是投票日法定边界。';
+       note.firstChild.textContent='官方原表村里统计。当前范围 '+fmt(rows.length)+' 个村里；下图为历史参考，不是投票日法定边界。'+(reference.withheldTown&&!town?' 仅为 '+fmt(visual.length)+' 个村里着色；'+n(reference.withheldTown)+'的票表在下方保留，历史范围待核，不着色。':'');
        content.insertBefore(panel,view);
+      }else if(reference.withheldTown&&town&&n(town.name)===n(reference.withheldTown)){
+       note.firstChild.textContent='官方原表村里统计。当前范围 '+fmt(rows.length)+' 个村里；历史范围待核，'+n(reference.withheldTown)+'仅列票表，暂不着色。';
       }
      }catch{if(block.isConnected)note.append(' 历史参考图暂不可用；下方票表不受影响。')}
     }

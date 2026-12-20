@@ -1,0 +1,20 @@
+const fs=require('node:fs'),path=require('node:path'),test=require('node:test'),a=require('node:assert/strict'),crypto=require('node:crypto'),C=require('../history-by-election-core.js');
+const root=path.join(__dirname,'..'),read=p=>JSON.parse(fs.readFileSync(path.join(root,p),'utf8'));
+const id='by:legislative:2009-03-14:苗栗县:1', returns='assets/historical-by-election-returns/2009-miaoli-d1-village-results.json', geography='assets/by-election-village-reference/2011-10012/10005.json';
+test('Miaoli reference geometry stays partial without pruning the 130 original table rows',()=>{
+ const d=read(returns),g=read(geography),m=C.villageReference(id);
+ a.ok(m,'a verified seven-township reference map is registered');
+ a.deepEqual([m.count,m.returnCount,m.withheldTown],[107,130,'竹南鎮']);
+ a.equal(m.sha256,crypto.createHash('sha256').update(fs.readFileSync(path.join(root,geography))).digest('hex'));
+ const found=C.villageReferenceRows(d,g);
+ a.equal(found.length,107);a.equal(d.units.length,130);a.equal(d.units.filter(r=>r.townNameAsPrinted==='竹南鎮').length,23);
+ a.equal(found.reduce((s,r)=>s+r.unit.turnout.valid,0),56016);
+ a.equal(found.filter(r=>r.unit.townNameAsPrinted==='竹南鎮').length,0);
+ a.equal(new Set(found.map(r=>r.unit.townNameAsPrinted)).size,7);
+ for(const bad of [g.slice(1),[{...g[0],town:'竹南鎮',nameOfficial:'竹南里'},...g.slice(1)],[...g.slice(1),g[1]]])a.equal(C.villageReferenceRows(d,bad),null);
+ const held=d.units.find(r=>r.townNameAsPrinted==='竹南鎮');
+ const broken={...d,units:d.units.map(r=>r===held?{...r,ballotVotes:[99,200]}:r)};
+ const wrongTown={...d,units:d.units.map(u=>u===held?{...u,townNameAsPrinted:'不存在鄉'}:u)};
+ a.equal(C.villageReferenceRows(broken,g),null);a.equal(C.villageReferenceRows(wrongTown,g),null);
+ a.equal(C.villageReferenceRows({...d,units:[...d.units.filter(r=>r!==held),d.units.find(r=>r.townNameAsPrinted==='竹南鎮'&&r!==held)]},g),null);
+});

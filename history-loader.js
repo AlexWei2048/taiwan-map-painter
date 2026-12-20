@@ -148,7 +148,7 @@
  Object.assign(versions,{'history-village-core.js':'20261219-datong-result-scope1','history-villages.js':'20261219-datong-result-scope1','history-observation-ui.js':'20261219-datong-result-scope1'});
  Object.assign(versions,{'history-core.js':'20261219-datong-notice-snapshot1','history-coverage.js':'20261220-election-levels2'});
  Object.assign(versions,{'history-village-core.js':'20261220-east-reference1','history-villages.js':'20261220-east-reference1'});
- Object.assign(versions,{'history-by-election-core.js':'20261220-oldtaichung-reference','history-by-election-ui.js':'20261220-oldtaichung-reference','history-by-election.css':'20261220-oldtaichung-reference'});
+ Object.assign(versions,{'history-by-election-core.js':'20261221-miaoli-2009-partial','history-by-election-ui.js':'20261221-miaoli-2009-partial','history-by-election.css':'20261220-oldtaichung-reference'});
  versions['history-coverage.js']='20261220-quota-original-positive1';
  function createHistoryLoader({loadStyle,loadScript,getView,getCandidates=()=>null,preloadScripts=()=>{},getByElectionCore=()=>null,fetchByElection=(url,options)=>globalThis.fetch(url,options)}){
   let pending=null,trendPending=null,candidatePending=null,byPending=null,byCorePending=null,byDataPending=null;
