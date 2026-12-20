@@ -392,5 +392,35 @@
   const records=scope.filter(r=>!status||status==='gaps'&&(r.status!=='core'||r.town==='pending'||r.sourceReview==='pending'||['number','gender','incumbent','party'].some(k=>r[k].checked<r[k].expected))||r.status===status);
   return {catalogStatus:scope.length?'recorded':'unverified',stats:coverageStats(scope),records};
  }
- return {scopeStart,inScope,activeManifest,offices,validate,precinctArchiveReference,chiayiPrecinctArchiveReference,years,contestsFor,latestForMap,candidateRows,overviewData,coverage,mapStatus,completeness,coverageSelection};
+ // Election and source version are explicit; no name-only reuse across contests.
+ const villageReferenceCases=Object.freeze({
+  'by:legislative:2023-01-08:台北市:3': Object.freeze({county:'63000',date:'2023-01-08',version:'2022-11-18',count:62,returns:'assets/historical-by-election-returns/2023-taipei-d3-village-tabulation.json',file:'assets/by-election-village-reference/63000.json',sha256:'72ba85a501f8406c3d69863e771cf3582dbc7db0dfa0c9515ebb44c455ad1bed'}),
+  'by:legislative:2023-03-04:南投县:2': Object.freeze({county:'10008',date:'2023-03-04',version:'2022-11-18',count:143,returns:'assets/historical-by-election-returns/2023-nantou-d2-village-results.json',file:'assets/by-election-village-reference/10008.json',sha256:'fd5dcbe75a67f3b03abf8485bb1b0c6756414af6c185870b2001e821fcf6d23f'}),
+  'by:legislative:2022-01-09:台中市:2': Object.freeze({county:'66000',date:'2022-01-09',version:'2021 年版',count:90,returns:'assets/historical-by-election-returns/2022-taichung-d2-village-results.json',file:'assets/by-election-village-reference/66000.json',sha256:'b8d061a12e1f7b85ea1caa9b165a0e8966c44bbda15311351f731226772ba5b8'})
+ });
+ function villageReferenceIds(){return Object.keys(villageReferenceCases)}
+ function villageReference(id){return Object.hasOwn(villageReferenceCases,id)?villageReferenceCases[id]:null}
+ function villageReferenceRows(data,features){
+  const m=villageReference(data?.contestId);
+  if(!m||data.date!==m.date||data.office!=='legislative'||data.nature!=='by-election'||data.ballot!=='regional'||data.mapRenderable!==false||
+   !Array.isArray(data.units)||data.units.length!==m.count||!Array.isArray(features)||features.length!==m.count||!Array.isArray(data.ballotOrder)||!data.ballotOrder.length)return null;
+  const key=(town,village)=>typeof town==='string'&&town&&typeof village==='string'&&village?town.replaceAll('臺','台')+'|'+village.replaceAll('臺','台'):null;
+  const byKey=new Map(),ids=new Set();
+  for(const f of features){
+   const k=key(f?.town,f?.nameOfficial);
+   if(!k||byKey.has(k)||typeof f.id!=='string'||!f.id.startsWith(m.county)||!/^[0-9]{11}$/.test(f.id)||ids.has(f.id)||f.townId!==f.id.slice(0,8)||
+    !Array.isArray(f.box)||f.box.length!==4||!f.box.every(Number.isFinite)||f.box[2]<=f.box[0]||f.box[3]<=f.box[1]||typeof f.d!=='string'||!/^M[MLZ0-9.,\-]+Z$/.test(f.d))return null;
+   byKey.set(k,f);ids.add(f.id);
+  }
+  const result=[];
+  for(const unit of data.units){
+   const k=key(unit?.townNameAsPrinted,unit?.villageNameAsPrinted),shape=byKey.get(k),vv=unit?.ballotVotes,tt=unit?.turnout;
+   if(!shape||!Array.isArray(vv)||vv.length!==data.ballotOrder.length||!vv.every(isCount)||!tt||![tt.electorate,tt.ballots,tt.valid,tt.invalid].every(isCount)||vv.reduce((x,y)=>x+y,0)!==tt.valid||tt.valid+tt.invalid!==tt.ballots||tt.ballots>tt.electorate)return null;
+   byKey.delete(k);
+   const max=Math.max(...vv);
+   result.push({unit,shape,leaders:max>0?vv.flatMap((v,i)=>v===max?[i]:[]):[]});
+  }
+  return byKey.size?null:result;
+ }
+ return {scopeStart,inScope,activeManifest,offices,validate,precinctArchiveReference,chiayiPrecinctArchiveReference,years,contestsFor,latestForMap,candidateRows,overviewData,coverage,mapStatus,completeness,coverageSelection,villageReferenceIds,villageReference,villageReferenceRows};
 });

@@ -325,13 +325,22 @@ function publish(read,save,report,tasks,recorded,summary){
  summary.push('','## 2026十县市议员逐所原始票表','',
   '逐所候选票格 '+stationIntake.voteCells+'，分票种所别记录 '+stationIntake.stationRows+'；不重复计为村里票格或新增映射。台中第4区 '+stationIntake.heldVoteCells+' 格、'+stationIntake.heldStationRows+' 所因重计版本差异暂隔离，少数民族票不分配村里。','',
   '[逐所验收清单](../'+stationIntake.file+')');
+ const CByReference=require('../history-by-election-core.js');
+ const byElectionReferenceMaps=CByReference.villageReferenceIds().map(id=>{
+  const m=CByReference.villageReference(id),c=by.contests.find(x=>x.id===id),data=read(m.returns),mapped=CByReference.villageReferenceRows(data,read(m.file));
+  if(!c||c.date!==m.date||!mapped||mapped.length!==m.count)throw Error('补选历史参考图与场次或票表不符 '+id);
+  return {contestId:id,date:m.date,file:m.file,dataFile:m.returns,version:m.version,referenceUnits:mapped.length,exactElectionDayBoundary:false};
+ });
+ const byElectionReferenceUnits=byElectionReferenceMaps.reduce((n,x)=>n+x.referenceUnits,0);
  const index={schemaVersion:2,dimensions,labels,policy:'evidence_based',parentCoreUnchanged:true,
-  summary:{regular:counts(regular),byElection:counts(special),parentChecks:sum('checks'),mappedStations:sum('stations'),
+  summary:{regular:counts(regular),byElection:counts(special),byElectionReferenceMaps:byElectionReferenceMaps.length,byElectionReferenceUnits,parentChecks:sum('checks'),mappedStations:sum('stations'),
    referenceMatches:sum('matched'),combinedReferences:sum('combinedReferences'),officialCodesMissing:sum('missingCodes'),combined:sum('combined'),unresolved:sum('unresolved'),
    noticeStations:notices.reduce((a,r)=>a+r[3],0),storedScopes:recorded.length,errors:report.errors.length,council2026PrecinctVoteCells:stationIntake.voteCells,council2026PrecinctStationRows:stationIntake.stationRows,indigenous2026PrecinctVoteCells:indigenousIntake.voteCells,indigenous2026PrecinctStationRows:indigenousIntake.stationRows,indigenous2026PrecinctStatisticsFields:indigenousIntake.statisticsFields,mayor2026PrecinctVoteCells:mayorIntake.voteCells,mayor2026PrecinctStationRows:mayorIntake.stationRows,miaoli2026ExecutivePrecinctVoteCells:miaoliExecutive.voteCells,miaoli2026ExecutivePrecinctStationRows:miaoliExecutive.stationRows,miaoli2026ExecutiveStatisticsFields:miaoliExecutive.statisticsFields,kinmen2026LocalPrecinctVoteCells:kinmen.voteCells,kinmen2026LocalPrecinctStationRows:kinmen.stationRows,kinmen2026LocalStatisticsFields:kinmen.statisticsFields,changhua2026ExecutivePrecinctVoteCells:changhua.voteCells,changhua2026ExecutivePrecinctStationRows:changhua.stationRows,changhua2026ExecutiveStatisticsFields:changhua.statisticsFields,yunlin2026RegionalPrecinctVoteCells:yunlinRegional.voteCells,yunlin2026RegionalPrecinctStationRows:yunlinRegional.stationRows,yunlin2026RegionalStatisticsFields:yunlinRegional.statisticsFields,council2026PrintedReportingUnits:printed.rows,council2026PrintedStatisticsFields:printed.statisticsFields,council2026PrintedNoPriorPartialGroups:printed.noPriorPartial,council2026PrintedSamePriorPartialGroups:printed.samePriorPartial,council2026PrintedHeldGroups:printed.heldRows,council2026PrintedScopeResolvedGroups:originalPrinted.scopeResolvedRows},
-  regular,byElection:special};
+  regular,byElection:special,byElectionReferenceMaps};
  const link='reports/village-evaluation.json';
  report.evaluation=link;report.summary=index.summary;
+ report.byElectionReferenceMaps=byElectionReferenceMaps;
+ summary.push('','补选参考地图 '+byElectionReferenceMaps.length+' 场、'+byElectionReferenceUnits+' 个村里；不计当届准确边界和新增票数。');
  report.byElectionCoverage='partial_catalog';
  save(link,index,true);
  save('reports/village-backfill-queue.json',{schemaVersion:2,scope:report.scope,nature:'regular',evaluation:link,taskCount:tasks.length,discoveryCount:discovery.length,tasks,discovery},true);

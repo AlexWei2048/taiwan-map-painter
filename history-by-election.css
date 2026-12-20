@@ -107,3 +107,11 @@
 
 /* Keep split-ballot result cards separate in the shared right data rail. */
 #byElectionDataRail .map-rail-legend:not(:empty){display:grid;gap:12px;min-width:0}
+
+.by-village-reference{margin:1rem 0}
+.by-village-reference svg{display:block;width:100%;height:clamp(215px,44vw,440px);background:var(--panel,#f4f7f3);border:1px solid #d7e0d7;border-radius:.55rem}
+.by-village-reference path{cursor:pointer}
+.by-village-reference path.is-active,.by-village-reference path:focus-visible{stroke:#233f37;stroke-width:2}
+.by-village-reference-key{display:flex;flex-wrap:wrap;gap:.4rem .9rem;list-style:none;padding:0;margin:.65rem 0}
+.by-village-reference-key li{display:inline-flex;align-items:center;gap:.35rem}
+.by-village-reference-key li>span:first-child{width:.8rem;height:.8rem;border-radius:.13rem;box-shadow:inset 0 0 0 1px #0002}

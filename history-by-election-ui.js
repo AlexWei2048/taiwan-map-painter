@@ -50,6 +50,34 @@
   for(const rr of records){const tr=el('tr');for(const x of rr){const td=el('td');if(x instanceof Node)td.append(x);else td.textContent=x??'—';tr.append(td)}tb.append(tr)}
   t.append(thead,tb);box.append(t);return box;
  }
+ function drawVillageReference(rows,candidates,version){
+  const wrap=el('section','','by-village-reference'),detail=el('p','选择村里可查看各候选人得票与投票统计。','data-help');
+  const bounds=[Math.min(...rows.map(r=>r.shape.box[0])),Math.min(...rows.map(r=>r.shape.box[1])),Math.max(...rows.map(r=>r.shape.box[2])),Math.max(...rows.map(r=>r.shape.box[3]))],w=bounds[2]-bounds[0],h=bounds[3]-bounds[1],pad=Math.max(w,h)*.045;
+  const map=svg('svg',{viewBox:[bounds[0]-pad,bounds[1]-pad,w+2*pad,h+2*pad].join(' '),role:'group','aria-label':'补选村里领先候选人历史参考地图','data-by-village-reference':''});
+  const legend=el('ul','','by-village-reference-key'),tallies=new Map(),paths=[];
+  detail.dataset.byVillageDetail='';detail.setAttribute('role','status');
+  let current=0;
+  const colorFor=k=>k==='tie'?'#a9a0af':k==='zero'?'#e3e7e4':party(candidates[k].party).color;
+  const labelFor=k=>k==='tie'?'并列领先':k==='zero'?'无有效票':n(candidates[k].name)+'（'+partyName(candidates[k].party)+'）';
+  const activate=(i,focus=false)=>{
+   if(i<0||i>=rows.length)return;
+   paths[current].setAttribute('tabindex','-1');paths[current].classList.remove('is-active');current=i;paths[i].setAttribute('tabindex','0');paths[i].classList.add('is-active');if(focus)paths[i].focus();
+   const r=rows[i].unit,v=r.turnout;
+   detail.textContent=n(r.townNameAsPrinted)+' · '+n(r.villageNameAsPrinted)+'：'+r.ballotVotes.map((x,j)=>n(candidates[j].name)+' '+fmt(x)+' 票（'+rate(v.valid?100*x/v.valid:null)+'）').join('；')+'。选举人数 '+fmt(v.electorate)+'，实投 '+fmt(v.ballots)+'，有效票 '+fmt(v.valid)+'，无效票 '+fmt(v.invalid)+'。';
+  };
+  rows.forEach((r,i)=>{
+   const k=r.leaders.length===1?r.leaders[0]:r.leaders.length?'tie':'zero',text=n(r.unit.townNameAsPrinted)+' · '+n(r.unit.villageNameAsPrinted)+'：'+labelFor(k);
+   tallies.set(k,(tallies.get(k)||0)+1);
+   const p=svg('path',{d:r.shape.d,fill:colorFor(k),'fill-rule':'evenodd',stroke:'#f8faf7','stroke-width':'.8','vector-effect':'non-scaling-stroke',role:'button',tabindex:i===0?0:-1,'aria-label':text,'data-reference-village':r.shape.id});
+   p.append(svg('title',{},text));p.onclick=()=>activate(i,true);p.onfocus=()=>{if(current!==i||!p.classList.contains('is-active'))activate(i)};
+   p.onkeydown=e=>{const k=e.key;if(['Enter',' ','ArrowRight','ArrowDown','ArrowLeft','ArrowUp','Home','End'].includes(k)){e.preventDefault();activate(k==='Home'?0:k==='End'?rows.length-1:k.startsWith('Arrow')?(i+(k==='ArrowRight'||k==='ArrowDown'?1:rows.length-1))%rows.length:i,true)}};
+   paths.push(p);map.append(p);
+  });
+  for(const [k,count] of tallies){const li=el('li'),swatch=el('span');swatch.style.backgroundColor=colorFor(k);swatch.setAttribute('aria-hidden','true');li.append(swatch,el('span',labelFor(k)+'：'+fmt(count)+' 里'));legend.append(li)}
+  const source=el('p','历史参考边界 '+version+'。仅供定位，非投票日法定界线。色彩表示村里领先，不代表正式当选。','data-help');
+  source.append(' 图资：',official('内政部地政司','https://data.gov.tw/dataset/130549'),'；Kaz9487/tw-election-atlas 简化转制，',official('政府资料开放授权条款第1版','https://data.gov.tw/license'),'。');
+  wrap.append(el('h3','村里得票参考地图'),source,map,legend,detail);return wrap;
+ }
  function printedVillageTable(contest,town){
   const options={"by:legislative:2013-01-26:台中市:2":{"file":"assets/historical-by-election-returns/2013-taichung-d2-village-results.json","count":92},"by:legislative:2010-02-27:嘉義县:2":{"file":"assets/historical-by-election-returns/2010-chiayi-d2-village-results.json","count":178},"by:legislative:2023-01-08:台北市:3":{"file":"assets/historical-by-election-returns/2023-taipei-d3-village-tabulation.json","count":62},"by:legislative:2015-02-07:南投县:2":{"file":"assets/historical-by-election-returns/2015-nantou-d2-village-results.json","count":142},"by:legislative:2015-02-07:台中市:6":{"file":"assets/historical-by-election-returns/2015-taichung-d6-village-results.json","count":72},"by:legislative:2015-02-07:彰化县:4":{"file":"assets/historical-by-election-returns/2015-changhua-d4-village-results.json","count":164},"by:legislative:2019-03-16:新北市:3":{"file":"assets/historical-by-election-returns/2019-new-taipei-d3-village-results.json","count":103},"by:legislative:2019-03-16:彰化县:1":{"file":"assets/historical-by-election-returns/2019-changhua-d1-village-results.json","count":119},"by:legislative:2019-03-16:台南市:2":{"file":"assets/historical-by-election-returns/2019-tainan-d2-village-results.json","count":179},"by:legislative:2019-03-16:金门县:all":{"file":"assets/historical-by-election-returns/2019-kinmen-village-results.json","count":37},"by:legislative:2019-01-27:台北市:2":{"file":"assets/historical-by-election-returns/2019-taipei-d2-village-results.json","count":63},"by:legislative:2011-03-05:台南市:4":{"file":"assets/historical-by-election-returns/2011-tainan-d4-village-results.json","count":99},"by:legislative:2011-03-05:高雄市:4":{"file":"assets/historical-by-election-returns/2011-kaohsiung-d4-village-results.json","count":72},"by:legislative:2009-09-26:云林县:2":{"file":"assets/historical-by-election-returns/2009-yunlin-d2-village-results.json","count":178},"by:legislative:2022-01-09:台中市:2":{"file":"assets/historical-by-election-returns/2022-taichung-d2-village-results.json","count":90},"by:legislative:2023-03-04:南投县:2":{"file":"assets/historical-by-election-returns/2023-nantou-d2-village-results.json","count":143}};
   Object.assign(options,{"by:legislative:2009-12-05:南投县:1":{"file":"assets/historical-by-election-returns/2009-nantou-d1-village-results.json","count":117,"partial":true},"by:legislative:2010-02-27:花蓮县:all":{"file":"assets/historical-by-election-returns/2010-hualien-village-results.json","count":171,"partial":true}});
@@ -63,8 +91,8 @@
   const proof=options[contest?.id];if(!proof)return null;
   const block=el('details','','region-trend-disclosure');
   block.id='byElectionPrintedVillageReturns';
-  const content=el('div'),sourceUrl=proof.file;
-  block.append(el('summary','查看村里得票与统计'+(town?' · '+townLabel(town):'')),content);
+  const content=el('div'),sourceUrl=proof.file,reference=core.villageReference(contest.id);
+  block.append(el('summary',(reference?'查看村里地图、得票与统计':'查看村里得票与统计')+(town?' · '+townLabel(town):'')),content);
   let busy=false,loaded=false;
   async function load(){
    if(busy||loaded)return;
@@ -90,6 +118,21 @@
     }));
     view.setAttribute('aria-label','村里得票与投票统计');
     content.replaceChildren(note,view);loaded=true;
+    if(reference&&reference.returns===sourceUrl){
+     try{
+      const shapeResponse=await fetch(reference.file+'?v='+reference.sha256.slice(0,12));
+      if(!shapeResponse.ok)throw Error('图资读取失败');
+      const joined=core.villageReferenceRows(data,await shapeResponse.json());
+      if(!joined)throw Error('图资与原票表对应失败');
+      const visual=town?joined.filter(r=>n(r.unit.townNameAsPrinted)===n(town.name)):joined;
+      if(!block.isConnected)return;
+      if(visual.length){
+       const panel=drawVillageReference(visual,contest.candidates,reference.version);
+       note.firstChild.textContent='官方原表村里统计。当前范围 '+fmt(rows.length)+' 个村里；下图为历史参考，不是投票日法定边界。';
+       content.insertBefore(panel,view);
+      }
+     }catch{if(block.isConnected)note.append(' 历史参考图暂不可用；下方票表不受影响。')}
+    }
    }catch{
     content.replaceChildren(el('p','村里票表暂时无法载入，选区及乡镇结果仍可查看。','data-help'),button('重试村里票表',load));
    }finally{busy=false;content.removeAttribute('aria-busy')}
