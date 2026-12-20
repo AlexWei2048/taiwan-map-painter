@@ -329,7 +329,7 @@ function publish(read,save,report,tasks,recorded,summary){
  const byElectionReferenceMaps=CByReference.villageReferenceIds().map(id=>{
   const m=CByReference.villageReference(id),c=by.contests.find(x=>x.id===id),data=read(m.returns),mapped=CByReference.villageReferenceRows(data,read(m.file));
   if(!c||c.date!==m.date||!mapped||mapped.length!==m.count)throw Error('补选历史参考图与场次或票表不符 '+id);
-  return {contestId:id,date:m.date,file:m.file,dataFile:m.returns,version:m.version,referenceUnits:mapped.length,exactElectionDayBoundary:false,...(m.withheldTown?{coverage:'partial',formalReturnUnits:data.units.length,withheldTown:m.withheldTown,withheldUnits:data.units.length-mapped.length}:m.combinedOnlyTown?{coverage:'partial',formalReturnUnits:data.units.length,combinedOnlyTown:m.combinedOnlyTown,combinedOnlyVillages:m.combinedOnlyVillages,uncoloredVillageCount:m.combinedOnlyVillages.length}:{})};
+  return {contestId:id,date:m.date,file:m.file,dataFile:m.returns,version:m.version,referenceUnits:mapped.length,exactElectionDayBoundary:false,...(m.uncoloredTowns?{coverage:'partial',formalReturnUnits:data.units.length,uncoloredTowns:m.uncoloredTowns,uncoloredVillageCount:m.uncoloredVillageCount}:m.withheldTown?{coverage:'partial',formalReturnUnits:data.units.length,withheldTown:m.withheldTown,withheldUnits:data.units.length-mapped.length}:m.combinedOnlyTown?{coverage:'partial',formalReturnUnits:data.units.length,combinedOnlyTown:m.combinedOnlyTown,combinedOnlyVillages:m.combinedOnlyVillages,uncoloredVillageCount:m.combinedOnlyVillages.length}:{})};
  });
  const byElectionReferenceUnits=byElectionReferenceMaps.reduce((n,x)=>n+x.referenceUnits,0);
  const byElectionCombinedVillageReturns=require('./by-election-combined-village-audit.cjs').audit(read,by);

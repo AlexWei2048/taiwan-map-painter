@@ -14771,6 +14771,108 @@
       "exclusions": [
         "清丰14条户政原表明确不变；那玛夏1个旧列项已按页10–11勘误。邻段不升级为完整边界、合法辖区或历史票数重分。"
       ]
+    },
+    {
+      "number": 379,
+      "head": "c6151a797beab7f0d341decdc6a7891da4cfa1c8",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex 授权的正式发布执行者）",
+      "reviewId": "20261221-379-penghu-pinned-original-public-replay",
+      "reviewedAtMain": "c68c02d4c97705b4c587a99677cd89ac9bd4ac9c",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "9698aaae5864c78c488ff8bd",
+        "c91b0976bcd7afd57efc1bb3",
+        "99eb4970517f914831ebb490",
+        "34136763f3d5c24863505df2"
+      ],
+      "remaining": [
+        "四个源验证及地理任务仍待核；地方选委会与官方中央表为同一官方来源体系，不能记作政大、TaiwanVotes互证。",
+        "未核定本批投开票所选举当届的全部辖邻和村里法定边界；不另发布逐所数据，不改任何村里票、地图或别的票种。"
+      ],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "0f6eed30a1c8fa68f9da6d9c4cde258162e55e67"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2020-president-regional.json",
+          "blob": "4464bc0b056477d98c91a91fcc64f50cc2fe034c"
+        },
+        {
+          "kind": "production",
+          "path": "assets/historical-election-returns/2020-penghu-legislative-regional.json",
+          "blob": "bb30e124fb8938e43434f3d59a97d8c56bcfbd99"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2020-penghu-local-election-night/original/president.pdf",
+          "blob": "1cc3f7c886126019536620a61c6fd77c228b4a34"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2020-penghu-local-election-night/original/regional.pdf",
+          "blob": "9459203043e0216eef8fdd81d6da5e471e6337aa"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2020-penghu-local-election-night/verify-published.py",
+          "blob": "89adc9123e895f3b8611443db1270aaba2769e34"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2020-penghu-local-election-night/research-package.json",
+          "blob": "bcfd07f45647d4531169701430ba66a50fcda28f"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-legislative.js",
+          "blob": "c10d042f480f738be74a78211390c04540a4ab55"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261221-379-formal-scope-replay.json",
+          "blob": "4e4955627a894d15bd7f0f536cea1066c8cc8490"
+        }
+      ],
+      "exclusions": [
+        "不以同一官方源称三源独立。不重录714票格、952统计，不改变原统计层级、当届边界、地图或阶段进度。"
+      ]
     }
   ],
   "migrationNote": "Batch2 candidate after #982 live verification; two prior scopes refreshed, two partial indigenous station scopes added, preserve remaining tasks.; the two #982 station scopes use the exact new runtime blobs, independently reviewed as reporting-only changes and tested by stage run 49599152892. All four retain remaining work."

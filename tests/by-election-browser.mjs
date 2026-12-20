@@ -687,7 +687,7 @@ test('Daan and Zhongli by-election reference shapes honor both historical legal 
  assert.deepEqual(err,[]);
 });
 
-test('Partial official village results do not claim all villages or map coverage',{timeout:90000},async t=>{
+test('Partial official village results never claim complete village or map coverage',{timeout:90000},async t=>{
  const browser=await chromium.launch({headless:true});t.after(()=>browser.close());
  const page=await browser.newPage(),errors=[];
  page.on('pageerror',e=>errors.push(e.message));
@@ -720,6 +720,10 @@ test('Partial official village results do not claim all villages or map coverage
    assert.equal(await panel.locator('[data-reference-village="10005070011"],[data-reference-village="10005070005"]').count(),0);
    assert.match(await panel.textContent(),/坪林里、西坪里.*不着色/);
    assert.match(await combined.textContent(),/259/);
+  }else if(id==='by:legislative:2015-02-07:屏东县:3'){
+   await refs.nth(147).waitFor();assert.equal(await refs.count(),148);
+   assert.match(await panel.textContent(),/来义乡、春日乡、狮子乡、牡丹乡.*不着色/);
+   assert.match(await panel.textContent(),/下图为历史参考，不是投票日法定边界/);
   }else{
    assert.equal(await refs.count(),0);
    assert.match(await panel.textContent(),/不为村里地图着色/);
@@ -926,4 +930,22 @@ test('Official Miaoli 2015 Zhuolan renders only its nine verifiable village shap
  const g=b.getByRole('region',{name:'跨村里合报得票与投票统计'});assert.equal(await g.locator('tbody tr').count(),1);assert.match(await g.textContent(),/259/);
  assert.match(await b.textContent(),/坪林里、西坪里.*不着色/);assert.match(await b.textContent(),/非投票日法定界线/);
  assert.deepEqual(errors,[]);
+});
+
+test('Official Pingtung 2015 colors only supported villages and shows held township returns without a map',{timeout:85000},async t=>{
+ const browser=await chromium.launch({headless:true});t.after(()=>browser.close());
+ const page=await browser.newPage({viewport:{width:390,height:860}}),errors=[];page.on('pageerror',e=>errors.push(e.message));
+ const id='by:legislative:2015-02-07:屏东县:3';
+ await page.goto(base+'#/history/legislative/2015?level=district&nature=by-election&byContest='+encodeURIComponent(id));
+ const b=page.locator('#byElectionPrintedVillageReturns'),s=b.locator('[data-reference-village]');
+ const open=async()=>{await b.waitFor();if(!await b.evaluate(n=>n.open))await b.locator('summary').click();};
+ await open();await s.nth(147).waitFor();assert.equal(await s.count(),148);
+ assert.match(await b.textContent(),/来义乡、春日乡、狮子乡、牡丹乡.*不着色/);
+ const g=b.getByRole('region',{name:'跨村里合报得票与投票统计'});assert.equal(await g.locator('tbody tr').count(),6);
+ await page.locator('#byElectionLevel').selectOption('town');await page.locator('#byElectionTown').selectOption('來義鄉');await open();
+ await g.locator('tbody tr').first().waitFor();assert.match(await b.textContent(),/来义乡缺完整的独立村里票表/);assert.equal(await s.count(),0);
+ await page.locator('#byElectionTown').selectOption('新園鄉');await open();
+ await s.nth(14).waitFor();assert.equal(await s.count(),15);
+ assert.equal(await b.getByRole('region',{name:'村里得票与投票统计'}).locator('tbody tr').count(),15);
+ assert.match(await b.textContent(),/瓦磘村/);assert.deepEqual(errors,[]);
 });
