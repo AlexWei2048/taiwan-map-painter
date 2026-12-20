@@ -117,7 +117,22 @@ function reconcile(s){
    }
   }
  }
- if(localContest){
+ if(s.year===2020&&s.office==='legislative'&&s.ballot==='regional'&&s.countyCode==='10016'){
+  const p=read('assets/history-legislative-2020.json',p=>JSON.parse(fs.readFileSync(p)));
+  const q=read('assets/history-legislative-turnout-2020.json',p=>JSON.parse(fs.readFileSync(p))).ballots.regional;
+  const id='legislative:2020:regional:澎湖县:澎湖县第01选区';
+  const roster=p.candidacies.filter(x=>x.contest_id===id);
+  const expected=new Map(roster.map(x=>[x.candidacy_id,x.ballot_number]));
+  const stats=a=>a&&Object.fromEntries(['registered_voters','ballots_cast','valid_votes','invalid_votes'].map((k,i)=>[k,a[i]]));
+  const stationWitness=new Set(s.units.flatMap(u=>u.sourceStationWitness||[]));
+  if(s.mapRenderable!==false||s.units.length!==96||stationWitness.size!==119||s.candidates.length!==expected.size||s.candidates.some(c=>expected.get(c.candidacyRef)!==c.number))issues.push({scope:s.county,field:'stable_scope_or_roster',state:'conflict'});
+  for(const [town,profile] of Object.entries(q.town[s.county])){
+   const returns=p.rows.filter(x=>x.type==='legislative'&&x.level==='town'&&x.electorate==='regional'&&x.county===s.county&&x.town===town&&x.district==='澎湖县第01选区');
+   record(town,s.units.filter(u=>u.town===town),stats(profile),Object.fromEntries(returns.map(x=>[x.number,x.votes])));
+  }
+  if(s.units.some(u=>!Object.hasOwn(q.town[s.county],u.town)))issues.push({scope:s.county,field:'town_scope',state:'conflict'});
+  record(s.county,s.units,stats(q.county[s.county]),Object.fromEntries(roster.map(x=>[x.ballot_number,x.votes])));
+ }else if(localContest){
   const parent=read('assets/history-'+s.year+'.json',p=>JSON.parse(fs.readFileSync(p)));
   const contests=parent.contests.filter(r=>r.election_id===s.year+'-'+s.office&&r.county_name===s.county&&(s.year===2022&&s.office==='township'||r.electorate===s.ballot));
   const expected=new Set(contests.map(c=>c.contest_id));

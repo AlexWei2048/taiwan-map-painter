@@ -249,7 +249,7 @@ function geometrySelection(registry,date,countyCode){
  if(candidates.length){const v=candidates[0];return {version:v.version,date:v.date,status:'historical_reference',files:[v.countyFiles[countyCode]],source:v.source,sha256:v.sha256}}
  const v=registry.reference||{};return {version:v.version||'unknown',date:v.date||'',status:'current_reference',files:(v.countyParts?.[countyCode]||[]).filter(n=>Number.isInteger(n)&&n>0).map(n=>'assets/map-villages-current-'+n+'.json'),source:v.source||''};
 }
-function geometryLabel(g){return !g?'边界未取得':g.status==='read_failure'?'图资读取失败（'+g.date+'）':g.status==='historical_reference'?'历史参考边界 '+g.date:'现行参考边界 '+g.date}
+function geometryLabel(g){return !g||g.status==='boundary_pending'?'当届边界待核':g.status==='read_failure'?'图资读取失败（'+g.date+'）':g.status==='historical_reference'?'历史参考边界 '+g.date:'现行参考边界 '+g.date}
 function divisionChanges(registry,u){
  if(u.unitType!=='village')return [];
  return (registry.administrativeEvents||[]).filter(e=>(e.townCode===u.townCode||(Array.isArray(e.townCodes)&&e.townCodes.includes(u.townCode)))&&e.county===u.county&&
