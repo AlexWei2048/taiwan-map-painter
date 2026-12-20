@@ -1,0 +1,27 @@
+{
+  "base": "9029af507acfb727d9a0a96669b19d07f7aac1f4",
+  "stagingStatus": "source-staging-not-public",
+  "pr173": {
+    "head": "10e6231075dc969b2af975ea167ce09ac14e156f",
+    "existingTownVoteCells": 12,
+    "existingGenders": [
+      [
+        "尤松雄",
+        "男"
+      ],
+      [
+        "黃玲娜",
+        "女"
+      ]
+    ],
+    "verifiedExistingMerit": "strict comparison to #148 staging, not online results",
+    "doNotImportDuplicate": true
+  },
+  "pr174": {
+    "head": "dbd0f3d5cc74d62c321cfd52c43c18aa0c8f3cc3",
+    "genderAlreadyStaged": "男",
+    "womenReservedSeatsKeyPresent": false,
+    "classification": "rule-derived zero is distinct from unknown and must be an independently checked staging change, not public or a closure"
+  },
+  "next": "Expose verified National Assembly by-election staging in an auditable public result path before claiming uptake or closing; leave incomplete fields unchanged"
+}

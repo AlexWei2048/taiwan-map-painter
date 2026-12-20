@@ -80,7 +80,7 @@ async function boundaryOverlay({office,year,ballot,county='',town=''}){
  const registry=await json('assets/village-geography.json?v=20261214-fushan-split1'),features=[],notes=new Set(),missing=[];
  for(const entry of entries.values()){
   try{
-   const source=await shard(entry),plan=C.geometrySelection(registry,source.electionDate,source.countyCode);
+   const source=await shard(entry);if(source.mapRenderable===false){missing.push(entry.name);continue}const plan=C.geometrySelection(registry,source.electionDate,source.countyCode);
    const contemporary=Number(year)===2026&&plan.status==='current_reference'&&plan.date&&plan.date<=source.electionDate&&(Date.parse(source.electionDate)-Date.parse(plan.date))/86400000<=31;
    if(plan.status!=='historical_reference'&&!contemporary||!plan.files.length){missing.push(entry.name);continue}
    const rows=(await geometry(plan.files)).filter(f=>f.county===entry.name&&(!town||f.town===town));
@@ -95,7 +95,7 @@ async function loadDataset(d,run,registry,geometryRunCache){
  const candidates=new Map(shards.flatMap(s=>s.candidates.map(c=>[c.id,c]))),units=shards.flatMap(s=>s.units),matches=new Map(),geometryByCounty=new Map(),countyGeometry=new Map();
  // Dates come from the original county shard, not the election-year dropdown.
  // Group identical file lists to avoid repeatedly fetching national reference shards.
- const groups=new Map();for(const s of shards){const plan=C.geometrySelection(registry,s.electionDate,s.countyCode),key=JSON.stringify(plan.files);geometryByCounty.set(s.countyCode,plan);if(!groups.has(key))groups.set(key,[]);groups.get(key).push(s)}
+ const groups=new Map();for(const s of shards){if(s.mapRenderable===false){geometryByCounty.set(s.countyCode,{status:'boundary_pending',version:null,date:null,files:[]});continue}const plan=C.geometrySelection(registry,s.electionDate,s.countyCode),key=JSON.stringify(plan.files);geometryByCounty.set(s.countyCode,plan);if(!groups.has(key))groups.set(key,[]);groups.get(key).push(s)}
  for(const [key,group] of groups){if(run!==request)return;try{const files=JSON.parse(key);if(!files.length)throw Error('无地图分片');if(!geometryRunCache.has(key))geometryRunCache.set(key,geometry(files));const features=await geometryRunCache.get(key);for(const s of group){const countyFeatures=features.filter(f=>f.county===s.county);if(!countyFeatures.length)throw Error('地图县市范围缺失：'+s.county);countyGeometry.set(s.countyCode,countyFeatures);for(const [id,f] of C.referenceMatches(s.units,countyFeatures))matches.set(id,f)}}catch(e){for(const s of group){const p=geometryByCounty.get(s.countyCode);geometryByCounty.set(s.countyCode,{...p,status:'read_failure',error:e.message});for(const u of s.units)matches.delete(u.id)}}}
  if(run!==request)return;
  const combined=new Map();

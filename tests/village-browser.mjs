@@ -658,3 +658,13 @@ test('Village all council maps preserve missing minority ballot coverage without
  await p.selectOption('#historyCounty','苗栗县');await p.waitForFunction(()=>HistoryVillages.getData()?.d.ballot==='all'&&document.querySelectorAll('[data-village-ballot-map]').length===3);
  assert.equal(await p.locator('#villageBallot').inputValue(),'all');
 });
+
+test('Penghu 2020 official village rows stay selectable with historical coloring withheld',{timeout:90000},async t=>{
+ const p=await page(t,route('legislative',2020,'澎湖县','regional'));
+ await p.waitForFunction(()=>HistoryVillages.getData()?.units?.length===96);
+ const proof=await p.evaluate(()=>{const d=HistoryVillages.getData();return {ballot:d.d.ballot,county:d.shards[0].county,rows:d.units.length,shapeCount:d.features.size,mode:d.geometryByCounty.get('10016').status,valid:d.units.reduce((t,x)=>t+x.statistics.valid_votes,0)}});
+ assert.deepEqual(proof,{ballot:'regional',county:'澎湖县',rows:96,shapeCount:0,mode:'boundary_pending',valid:49722});
+ assert.equal(await p.locator('#villageMap path[data-unit]').count(),0);
+ await p.locator('#villageView-results').click();
+ assert.ok(await p.locator('#villageResultsSection .village-grouped-table tbody tr').count()>0);
+});
