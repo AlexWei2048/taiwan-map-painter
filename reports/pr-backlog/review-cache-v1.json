@@ -14554,6 +14554,223 @@
           }
         ]
       }
+    },
+    {
+      "number": 889,
+      "head": "05d75c5fcd225ccbc9a9238dbdfda2879ae57f15",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（正式发布执行者）",
+      "reviewId": "20261220-889-neighborhood-scope",
+      "reviewedAtMain": "5c50902761b82bfe68efb1bb4fe0826fbc751f52",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "village:2026-council-regional:64000:source:2026-mayor:64000:仁武區",
+        "village:2026-council-regional:64000:source:2026-mayor:64000:左營區",
+        "village:2026-council-regional:64000:source:2026-mayor:64000:楠梓區",
+        "village:2026-council-regional:64000:source:2026-mayor:64000:那瑪夏區",
+        "village:2026-council-regional:64000:source:2026-mayor:64000:鳳山區",
+        "village:2026-council-regional:64000:source:2026-mayor:64000:鹽埕區",
+        "village:2026-council-regional:64000:source:2026-mayor:64000:鼓山區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:仁武區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:左營區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:楠梓區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:那瑪夏區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:鳳山區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:鹽埕區",
+        "village:2026-mayor-regional:64000:source:2026-mayor:64000:鼓山區",
+        "village:2026-township-regional:64000:source:2026-mayor:64000:那瑪夏區"
+      ],
+      "remaining": [
+        "未核完一般投开票所逐邻归属、精确界线及原研究最终交付范围；本回执仅覆盖479条归一邻段，并非七区全任务的结案批准。"
+      ],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "0f6eed30a1c8fa68f9da6d9c4cde258162e55e67"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-namasia-neighborhood-split/gushan-yancheng-relations.json",
+          "blob": "4230bec57575c1b90c1198bed33829f64b675947"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261218-889-gushan-yancheng-evidence-review.json",
+          "blob": "e2358d97a6a18d21ded06598efb8091b5ee32138"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261219-855-889-nanzih-qingfeng-replay.json",
+          "blob": "8eed9ecdff80eed2bf825b3026f7ff58aa02352a"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-namasia-neighborhood-split/qingxiang-neighborhood-locators.json",
+          "blob": "ad0105d803f5d44281cd45b5918184e06e9d3b6c"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261218-889-qingxiang-release-readiness.json",
+          "blob": "5ad111a1765f97fb4e30759fab8cabb9137d5fa7"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-namasia-neighborhood-split/namaxia-corrected-neighborhood-locators.json",
+          "blob": "7d2b79d94586d7af5d304248a9ae576733a7fa1e"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261218-842-889-namaxia-header-correction.json",
+          "blob": "f6472f7518a93783b8ce0ec23ea5e055dfa45b70"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-kaohsiung-renwu-gushan-yancheng-official-neighborhood-crosswalk/renwu-observed-neighborhood-crosswalk.json",
+          "blob": "6b107905110c617a6c470a8d7fe34e11b06b3531"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261219-841-renwu-neighborhood-acceptance.json",
+          "blob": "d41c79f56a03ed0de237de11e0a21dc3140ca8c0"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-gaotie-neighborhood-crosswalk/crosswalk.json",
+          "blob": "2dfe8ebd3bf8fef8ebd99f439191084f07dd52d5"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261219-847-gaotie-neighborhood-acceptance.json",
+          "blob": "d7bb4d081610c7ed8d9485ccda6f529f8e4f1c93"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261219-848-852-xinchao-neighborhood-acceptance.json",
+          "blob": "88ccb2e89501760a73591dce909e33bc2e7cafc3"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-chongsheng-zhongbei-neighborhood-crosswalk/crosswalk.json",
+          "blob": "b08da70488f0f403ffbac4e2e3b541666c47879a"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261219-850-zuoying-original-header-replay.json",
+          "blob": "aa9d2f158295b3a7b08785ca19a62e5d225ddc1f"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261219-851-860-zuoying-retained-neighborhood-replay.json",
+          "blob": "22c2217ec281c64504562a49e01cc4aec3eb264b"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261219-853-zuoying-furong-replay.json",
+          "blob": "acd9807be77a9dc628499004836ab2baa59da67c"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261219-858-859-zuoying-fuai-fushan-replay.json",
+          "blob": "b48fbc99129a62890d02e732099e238b69b055a2"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261219-854-857-861-zuoying-caigong-caifu-fuhua-replay.json",
+          "blob": "2be647376ca9a2fbbc8a17a3070b2533f4d891e3"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261219-852-pingshan-listed-neighbors-replay.json",
+          "blob": "14521f5bf243da9a7ab0ea9c19e9d2acc45633b9"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261219-889-fongshan-chenggong-original-replay.json",
+          "blob": "7063452376cb67fdaa7418c1f8a90a1b893b44ce"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261219-889-hongyi-listed-neighbors-replay.json",
+          "blob": "733320e9ed73412e9a3fbf4e5e78960da66bc946"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261218-889-nz4-original-reacquisition.json",
+          "blob": "46de1f58d52a56b76a86fbeafbdcc4b8756c3c5e"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261214-fushan-geography-acceptance.json",
+          "blob": "3ecae9b85457e9581fe7cb4158ace3a16dbd3d72"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-caifu-neighborhood-crosswalk/crosswalk.json",
+          "blob": "46b971bd69e8ae10ebd24bf48867e036a03216c8"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-fuhua-neighborhood-crosswalk/crosswalk.json",
+          "blob": "0acb840467f6879087043a14485f5db71b6c589c"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-kaohsiung-zuoying-caigong-retained-neighborhood-crosswalk/crosswalk.json",
+          "blob": "75705a74604f4024278a1c267468c6a210191ef4"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-geography.json",
+          "blob": "60f68f69b0eafc8e94fc0bb3bd5a6e1d50327d81"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-villages.js",
+          "blob": "fef6d176072167e439664dbcd4e79d94c42a711a"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261220-889-neighborhood-scope-review.json",
+          "blob": "f10f9403a0f8d6838ceeb96b7a8a729b90754c4b"
+        }
+      ],
+      "exclusions": [
+        "清丰14条户政原表明确不变；那玛夏1个旧列项已按页10–11勘误。邻段不升级为完整边界、合法辖区或历史票数重分。"
+      ]
     }
   ],
   "migrationNote": "Batch2 candidate after #982 live verification; two prior scopes refreshed, two partial indigenous station scopes added, preserve remaining tasks.; the two #982 station scopes use the exact new runtime blobs, independently reviewed as reporting-only changes and tested by stage run 49599152892. All four retain remaining work."
