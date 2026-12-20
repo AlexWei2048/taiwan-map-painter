@@ -31,8 +31,11 @@ test('publish only seven original-print units without changing prior accepted st
    assert.equal(extension.baseFile,f.file);assert.equal(extension.baseSha256,f.sha256);
    assert.equal(extension.counts.rows,330);
    assert.deepEqual(read(extension.file).units.slice(0,extension.oldRows),read(f.file).units);
-   assert.equal(entry.reportingUnitsFile,extension.file);assert.equal(entry.reportingUnitRows,f.oldRows+f.counts.rows+330);
-   assert.equal(entry.reportingStatisticsFields,4*(f.oldRows+f.counts.rows+330));
+   const next=read('assets/village-precincts/2026-council-reporting-extension-783-glyphs.json').files.find(x=>x.ballot==='mountain');
+   assert.equal(next.baseFile,extension.file);assert.equal(next.baseSha256,extension.sha256);
+   assert.deepEqual(read(next.file).units.slice(0,next.oldRows),read(extension.file).units);
+   assert.equal(entry.reportingUnitsFile,next.file);assert.equal(entry.reportingUnitRows,f.oldRows+f.counts.rows+330+5);
+   assert.equal(entry.reportingStatisticsFields,4*(f.oldRows+f.counts.rows+330+5));
   }else{
    assert.equal(entry.reportingUnitsFile,f.file);assert.equal(entry.reportingUnitRows,f.oldRows+f.counts.rows);
   }
@@ -45,3 +48,4 @@ test('refuse removed precinct evidence, changed old records, or fabricated mappe
  assert.throws(()=>audit(alter('67000-plains-expanded.json',x=>x.units[0].statisticsAfter.registered_voters++),prior));
  assert.throws(()=>audit(alter('2026-council-plains.json',x=>{x.stations.find(s=>s.countyCode==='66000'&&s.station==='0066').unitId='unsupported';}),prior));
 });
+

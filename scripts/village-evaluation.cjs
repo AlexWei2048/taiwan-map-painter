@@ -270,6 +270,10 @@ function publish(read,save,report,tasks,recorded,summary){
  Object.assign(printed.groups,changhua783.groups);
  for(const k of ['rows','statisticsFields','stationRows','controls','zero','combined','noPriorPartial'])printed[k]+=changhua783[k];
  printed.changhua783File=changhua783.file;
+ const changhuaGlyphs=require('./council-reporting-changhua-783-glyph-audit.cjs').audit(read,printed);
+ Object.assign(printed.groups,changhuaGlyphs.groups);
+ for(const k of ['rows','statisticsFields','stationRows','controls','zero','combined','noPriorPartial'])printed[k]+=changhuaGlyphs[k];
+ printed.changhuaGlyphFile=changhuaGlyphs.file;
  const xigang=require('./council-reporting-xigang-828-audit.cjs').audit(read,printed);
  Object.assign(printed.groups,xigang.groups);
  for(const k of ['rows','statisticsFields','stationRows','controls','zero','combined','noPriorPartial'])printed[k]+=xigang[k];
