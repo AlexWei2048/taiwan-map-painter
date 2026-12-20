@@ -50,6 +50,44 @@
   for(const rr of records){const tr=el('tr');for(const x of rr){const td=el('td');if(x instanceof Node)td.append(x);else td.textContent=x??'—';tr.append(td)}tb.append(tr)}
   t.append(thead,tb);box.append(t);return box;
  }
+ function printedVillageTable(contest,town){
+  if(contest?.id!=='by:legislative:2023-01-08:台北市:3')return null;
+  const block=el('details','','region-trend-disclosure');
+  block.id='byElectionPrintedVillageReturns';
+  const content=el('div'),sourceUrl='assets/historical-by-election-returns/2023-taipei-d3-village-tabulation.json';
+  block.append(el('summary','查看村里得票与统计'+(town?' · '+townLabel(town):'')),content);
+  let busy=false,loaded=false;
+  async function load(){
+   if(busy||loaded)return;
+   busy=true;content.setAttribute('aria-busy','true');content.replaceChildren(el('p','正在载入官方村里票表…','data-help'));
+   try {
+    const res=await fetch(sourceUrl);if(!res.ok)throw Error('票表载入失败');
+    const data=await res.json();
+    if(data.contestId!==contest.id||data.date!==contest.date||data.mapRenderable!==false||
+       data.publicationStatus!=='official-printed-village-download-only'||!Array.isArray(data.units)||data.units.length!==62||
+       !Array.isArray(data.ballotOrder)||data.ballotOrder.length!==3||
+       !data.ballotOrder.every((b,i)=>b.number===contest.candidates[i]?.number&&n(b.name)===n(contest.candidates[i]?.name)))throw Error('村里票表与场次不符');
+    if(!block.isConnected)return;
+    const rows=data.units.filter(u=>!town||n(u.townNameAsPrinted)===n(town.name));
+    const headers=['乡镇市区','村里',...data.ballotOrder.map(b=>n(b.name)+'（得票／得票率）'),'领先候选人','选举人数','实投人数','有效票','无效票','投票率'];
+    const note=el('p','官方原表列明的村里统计，共 '+fmt(rows.length)+' 里。当届准确边界待核，仅提供票表，不为村里地图着色。','data-help');
+    note.append(' · ',official('官方原表',data.source.url));
+    const view=table(headers,rows.map(u=>{
+     const v=u.turnout,votes=u.ballotVotes,top=Math.max(...votes);
+     const leading=top>0?data.ballotOrder.filter((_,i)=>votes[i]===top).map(x=>n(x.name)).join('、'):'—';
+     return [n(u.townNameAsPrinted),n(u.villageNameAsPrinted),
+      ...votes.map(x=>fmt(x)+'／'+rate(v.valid>0?100*x/v.valid:null)),leading,
+      fmt(v.electorate),fmt(v.ballots),fmt(v.valid),fmt(v.invalid),rate(v.electorate>0?100*v.ballots/v.electorate:null)];
+    }));
+    view.setAttribute('aria-label','村里得票与投票统计');
+    content.replaceChildren(note,view);loaded=true;
+   }catch{
+    content.replaceChildren(el('p','村里票表暂时无法载入，选区及乡镇结果仍可查看。','data-help'),button('重试村里票表',load));
+   }finally{busy=false;content.removeAttribute('aria-busy')}
+  }
+  block.addEventListener('toggle',()=>{if(block.open)void load()});
+  return block;
+ }
  // An explicit archive year is never silently replaced by the latest known year.
  function requestedYear(value,availableYears){
   const y=Number(value);return Number.isInteger(y)&&y>=1000&&y<=9999?y:(availableYears[0]||null);
@@ -742,7 +780,7 @@ result.append(el('p',c.status==='catalog-only'?'已确认场次，候选人票�
   };
   void renderMap();
   const results=el('section','','history-result-section by-election-results'),head=el('div','','history-result-heading'),switcher=el('div','','history-view-switch');head.append(el('h2','结果与统计'),switcher,button('↑ 返回地图',()=>window.IslandMapLayout?.backToMap()));results.append(head,coverage);pane.append(results);
-  const panel=el('div','','history-view-panel');results.append(panel);const scope=selected?[selected]:batch;
+  const panel=el('div','','history-view-panel');results.append(panel);const villageTable=printedVillageTable(selected,town);if(villageTable)results.append(villageTable);const scope=selected?[selected]:batch;
   const renderPanel=()=>{panel.replaceChildren();for(const b of switcher.querySelectorAll('[data-view]')){const active=b.dataset.view===resultView;b.classList.toggle('active',active);b.setAttribute('aria-pressed',String(active))}if(resultView==='overview'){panel.append(buildOverview(scope,town));dockCards();return}dockCards();
    const tools=el('div','','history-search-tools'),search=el('input');search.type='search';search.placeholder='搜索候选人、地区或政党';search.value=searchText;search.setAttribute('aria-label',search.placeholder);search.id='byElectionSearch';
    const partyFilter=el('select');partyFilter.id='byElectionResultParty';partyFilter.setAttribute('aria-label','筛选政党');const parties=[...new Set(scope.flatMap(c=>(candidateRows(c,town)||[]).map(r=>partyName(r.party))))];partyFilter.replaceChildren(new Option('全部政党',''),...parties.map(p=>new Option(p,p)));if(!parties.includes(resultParty))resultParty='';partyFilter.value=resultParty;tools.append(search,partyFilter);
