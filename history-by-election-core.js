@@ -394,6 +394,8 @@
  }
  // Election and source version are explicit; no name-only reuse across contests.
  const villageReferenceCases=Object.freeze({
+  'by:legislative:2015-02-07:苗栗县:2': Object.freeze({county:'10005',date:'2015-02-07',version:'2014 年 9 月版',count:140,combinedOnlyTown:'卓蘭鎮',combinedOnlyVillages:Object.freeze(['坪林里','西坪里']),combinedOnlyIds:Object.freeze(['10005070011','10005070005']),returns:'assets/historical-by-election-returns/2015-miaoli-d2-village-results.json',file:'assets/by-election-village-reference/2015-10309/10005.json',sha256:'8aaea5a407f77a6679b816a22cc74f504c1c9f4fd9ed436cb301aa1c429812ec'}),
+
   'by:legislative:2009-03-14:苗栗县:1': Object.freeze({county:'10005',date:'2009-03-14',version:'2011 年 12 月版',count:107,returnCount:130,withheldTown:'竹南鎮',returns:'assets/historical-by-election-returns/2009-miaoli-d1-village-results.json',file:'assets/by-election-village-reference/2011-10012/10005.json',sha256:'ad5bba8d8aae9c2fa299644f2ca6d81e00f134f5c680eaa04d5308945c10dcf7'}),
 
   "by:legislative:2010-01-09:台中县:3": Object.freeze({"county":"10006","date":"2010-01-09","version":"2011 年 12 月版","count":64,"returns":"assets/historical-by-election-returns/2010-01-09-taichung-county-d3-village-results.json","file":"assets/by-election-village-reference/2011-10012/10006.json","sha256":"a0218e55929083a5c44fe48ce9f0f1b7c5f58f0453dc91a3f56105d75ee109ad","sourceLabel":"内政部统计地理资讯平台","sourceUrl":"https://segis.moi.gov.tw/STATCloud/ViewDetail?messageid=4482"}),
@@ -428,19 +430,20 @@
  function villageReferenceRows(data,features){
   const m=villageReference(data?.contestId);
   if(!m||data.date!==m.date||data.office!=='legislative'||data.nature!=='by-election'||data.ballot!=='regional'||data.mapRenderable!==false||
+   (m.combinedOnlyTown&&data.publicationStatus!=='official-form8-partial-village-results')||
    !Array.isArray(data.units)||data.units.length!==(m.returnCount??m.count)||!Array.isArray(features)||features.length!==m.count||!Array.isArray(data.ballotOrder)||!data.ballotOrder.length)return null;
   const key=(town,village)=>typeof town==='string'&&town&&typeof village==='string'&&village?town.replaceAll('臺','台')+'|'+village.replaceAll('臺','台'):null;
-  const byKey=new Map(),ids=new Set();
+  const byKey=new Map(),ids=new Set(),combinedOnlyKeys=new Set((m.combinedOnlyVillages||[]).map(n=>key(m.combinedOnlyTown,n)));
   for(const f of features){
    const k=key(f?.town,f?.nameOfficial);
-   if(!k||byKey.has(k)||typeof f.id!=='string'||!f.id.startsWith(m.county)||!/^[0-9]{11}$/.test(f.id)||ids.has(f.id)||f.townId!==f.id.slice(0,8)||
+   if(!k||byKey.has(k)||combinedOnlyKeys.has(k)||m.combinedOnlyIds?.includes(f?.id)||typeof f.id!=='string'||!f.id.startsWith(m.county)||!/^[0-9]{11}$/.test(f.id)||ids.has(f.id)||f.townId!==f.id.slice(0,8)||
     !Array.isArray(f.box)||f.box.length!==4||!f.box.every(Number.isFinite)||f.box[2]<=f.box[0]||f.box[3]<=f.box[1]||typeof f.d!=='string'||!/^M[MLZ0-9.,\-]+Z$/.test(f.d))return null;
    byKey.set(k,f);ids.add(f.id);
   }
   const result=[],unitsSeen=new Set();let withheld=0;
   for(const unit of data.units){
    const k=key(unit?.townNameAsPrinted,unit?.villageNameAsPrinted),shape=byKey.get(k),vv=unit?.ballotVotes,tt=unit?.turnout;
-   if(!k||unitsSeen.has(k)||!Array.isArray(vv)||vv.length!==data.ballotOrder.length||!vv.every(isCount)||!tt||![tt.electorate,tt.ballots,tt.valid,tt.invalid].every(isCount)||vv.reduce((x,y)=>x+y,0)!==tt.valid||tt.valid+tt.invalid!==tt.ballots||tt.ballots>tt.electorate)return null;
+   if(!k||unitsSeen.has(k)||combinedOnlyKeys.has(k)||!Array.isArray(vv)||vv.length!==data.ballotOrder.length||!vv.every(isCount)||!tt||![tt.electorate,tt.ballots,tt.valid,tt.invalid].every(isCount)||vv.reduce((x,y)=>x+y,0)!==tt.valid||tt.valid+tt.invalid!==tt.ballots||tt.ballots>tt.electorate)return null;
    unitsSeen.add(k);
    if(m.withheldTown&&unit.townNameAsPrinted===m.withheldTown){if(shape)return null;withheld++;continue;}
    if(!shape)return null;
