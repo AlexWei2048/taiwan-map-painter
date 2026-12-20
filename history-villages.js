@@ -222,6 +222,11 @@ function drawContent(){if(!host||!context||!document.body.classList.contains('vi
   const scope=note('嘉义县山地少数民族议员：这里只列31个已核实的村里，不是全乡或全选区合计。着色仅用 2026-11-26 参考图资，非投票日法定边界；口径不明与合报不分配给单里。');
   scope.id='villageChiayi772Scope';host.append(scope);
  }
+ const keelungDatedScopes=[...(loaded.shards||[]),...(loaded.panels||[]).flatMap(p=>p.data?.shards||[])].some(s=>/^kl762_(plains|mountain)_verified_disjoint_whole_villages$/.test(s.coverageScope||''));
+ if(keelungDatedScopes){
+  const scope=note('基隆市少数民族议员：仅显示已核实的平地22里和山地6里，不代表全市或选区总票。着色仅用 2026-11-26 参考图资，非投票日法定边界；合报及未核范围不分摊。');
+  scope.id='villageKeelung762Scope';host.append(scope);
+ }
  if(d.ballot!=='all'&&d.coverage?.status==='partial'){const status=note((d.office==='council'?officeLabel(d)+'。':'')+'本数据集仅收录 '+d.counties.map(c=>c.name).join('、')+'（'+d.coverage.includedCounties+'/'+d.coverage.expectedCounties+' 县市）；其余县市待核。全部地区表示已收录范围，不代表全台完整结果。');status.id='villagePartialCoverage';host.append(status)}
 
  const eligible=units.filter(u=>!state.district||u.districtCode===state.district);

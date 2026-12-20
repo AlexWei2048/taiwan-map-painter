@@ -7666,8 +7666,8 @@
       "head": "6afd299f2729b83686d532fa6356cc22db15bd2c",
       "reviewActor": "main-chat",
       "reviewedBy": "蛋卷（正式发布执行者）",
-      "reviewedAtMain": "cad8c9c9b444d8eedff3374d9f37990b3f2a2b94",
-      "reviewId": "20261221-777-live-partial-0600",
+      "reviewedAtMain": "d4f93301740c4e6c19abcc1b146c086972b834ef",
+      "reviewId": "20261221-keelung-scope-equivalence-777",
       "scope": "data",
       "disposition": "verified",
       "closureApproved": false,
@@ -7725,17 +7725,17 @@
         {
           "kind": "runtime",
           "path": "history-village-core.js",
-          "blob": "70c68114c39448720820a7eba27403fd787c6a70"
+          "blob": "77a71691b10e2ffdfa98dac8e30bb166cc2e5fb8"
         },
         {
           "kind": "runtime",
           "path": "history-villages.js",
-          "blob": "216f1fbc8bb455e0aa367d1ed9477e7784f2b227"
+          "blob": "738067c093b3a61887d2982e7d39f92982737f3b"
         },
         {
           "kind": "runtime",
           "path": "scripts/village-reconciliation.cjs",
-          "blob": "585357c79692a512c01da07662ff99bd93d6654a"
+          "blob": "21c221b62ac418d44ea23c36518cbbb61991df0d"
         },
         {
           "kind": "audit",
@@ -7746,6 +7746,11 @@
           "kind": "evidence",
           "path": "sources/villages/hsinchu-county-2026-mountain/workbook-scope-proof.json",
           "blob": "41e5dc6156862f059da47bf029abe54df4e61f1f"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261221-keelung-shared-runtime-scope-proof-0600.json",
+          "blob": "4387acbe92bb35dcc5a80336c5d0dffeb458c4e0"
         }
       ],
       "release": {
@@ -7758,7 +7763,7 @@
         "verifyLiveRun": 50686490613
       },
       "review": {
-        "latestScopeEquivalenceProof": "reports/pr-backlog/20261221-chiayi-hsinchu-shared-live-revalidation-0600.json",
+        "latestScopeEquivalenceProof": "reports/pr-backlog/20261221-keelung-shared-runtime-scope-proof-0600.json",
         "netNew": 0,
         "precedingSeparateReceipt": {
           "release": {
@@ -7783,8 +7788,8 @@
       "head": "8e4fd2c9492234c616ea66a7ebbeb5b1f9bc1492",
       "reviewActor": "main-chat",
       "reviewedBy": "蛋卷（Alex 授权的正式发布执行者）",
-      "reviewId": "20261221-798-after1194-scope-0600",
-      "reviewedAtMain": "cad8c9c9b444d8eedff3374d9f37990b3f2a2b94",
+      "reviewId": "20261221-keelung-scope-equivalence-798",
+      "reviewedAtMain": "d4f93301740c4e6c19abcc1b146c086972b834ef",
       "scope": "data",
       "disposition": "verified",
       "closureApproved": false,
@@ -7907,7 +7912,7 @@
         {
           "kind": "production",
           "path": "assets/village-elections/manifest.json",
-          "blob": "349c18df4abf393602879f95481819158599bf06"
+          "blob": "2d7f9ba3698501be601a5413aa7fd1677f3533b4"
         },
         {
           "kind": "production",
@@ -7927,12 +7932,12 @@
         {
           "kind": "runtime",
           "path": "history-villages.js",
-          "blob": "216f1fbc8bb455e0aa367d1ed9477e7784f2b227"
+          "blob": "738067c093b3a61887d2982e7d39f92982737f3b"
         },
         {
           "kind": "runtime",
           "path": "history-village-core.js",
-          "blob": "70c68114c39448720820a7eba27403fd787c6a70"
+          "blob": "77a71691b10e2ffdfa98dac8e30bb166cc2e5fb8"
         },
         {
           "kind": "runtime",
@@ -8018,6 +8023,11 @@
           "kind": "audit",
           "path": "reports/pr-backlog/20261221-chiayi-hsinchu-shared-live-revalidation-0600.json",
           "blob": "9b88f831f97f9308530c25b186d1e9211d9f9f75"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261221-keelung-shared-runtime-scope-proof-0600.json",
+          "blob": "4387acbe92bb35dcc5a80336c5d0dffeb458c4e0"
         }
       ],
       "release": {
@@ -8032,7 +8042,7 @@
       "review": {
         "scopeRevalidation": "reports/pr-backlog/20261221-kaohsiung-plains-shared-receipt-revalidation.json",
         "netNew": 0,
-        "latestScopeEquivalenceProof": "reports/pr-backlog/20261221-chiayi-hsinchu-shared-live-revalidation-0600.json",
+        "latestScopeEquivalenceProof": "reports/pr-backlog/20261221-keelung-shared-runtime-scope-proof-0600.json",
         "precedingPlainsRelease": {
           "releasePR": 1184,
           "releaseHead": "7dc688ace0dab0a5ebc43d99b09b0907abe3d3b9",
@@ -8047,14 +8057,14 @@
     {
       "reviewActor": "main-chat",
       "reviewedBy": "蛋卷（Alex 授权的正式发布执行者）",
-      "reviewedAtMain": "cad8c9c9b444d8eedff3374d9f37990b3f2a2b94",
+      "reviewedAtMain": "d4f93301740c4e6c19abcc1b146c086972b834ef",
       "scope": "data",
       "disposition": "verified",
       "closureApproved": false,
       "freezeApproved": false,
       "number": 803,
       "head": "facf1fb060fdb848ecea84e56e612ff4a3b379ca",
-      "reviewId": "20261221-803-after1194-scope-0600",
+      "reviewId": "20261221-keelung-scope-equivalence-803",
       "taskKeys": [
         "village:2026-council-mountain:64000:source:2026-mayor:64000:內門區",
         "village:2026-council-mountain:64000:source:2026-mayor:64000:彌陀區",
@@ -8196,12 +8206,12 @@
         {
           "kind": "runtime",
           "path": "history-village-core.js",
-          "blob": "70c68114c39448720820a7eba27403fd787c6a70"
+          "blob": "77a71691b10e2ffdfa98dac8e30bb166cc2e5fb8"
         },
         {
           "kind": "runtime",
           "path": "history-villages.js",
-          "blob": "216f1fbc8bb455e0aa367d1ed9477e7784f2b227"
+          "blob": "738067c093b3a61887d2982e7d39f92982737f3b"
         },
         {
           "kind": "runtime",
@@ -8232,6 +8242,11 @@
           "kind": "audit",
           "path": "reports/pr-backlog/20261221-chiayi-hsinchu-shared-live-revalidation-0600.json",
           "blob": "9b88f831f97f9308530c25b186d1e9211d9f9f75"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261221-keelung-shared-runtime-scope-proof-0600.json",
+          "blob": "4387acbe92bb35dcc5a80336c5d0dffeb458c4e0"
         }
       ],
       "release": {
@@ -8256,7 +8271,7 @@
         "totalCanonicalStatistics": 4152,
         "plainsExistingPrintedOnly": 296,
         "mountainExistingPrintedOnly": 294,
-        "latestScopeEquivalenceProof": "reports/pr-backlog/20261221-chiayi-hsinchu-shared-live-revalidation-0600.json",
+        "latestScopeEquivalenceProof": "reports/pr-backlog/20261221-keelung-shared-runtime-scope-proof-0600.json",
         "netNew": 0
       }
     },
@@ -15450,8 +15465,8 @@
       "head": "05d75c5fcd225ccbc9a9238dbdfda2879ae57f15",
       "reviewActor": "main-chat",
       "reviewedBy": "蛋卷（正式发布执行者）",
-      "reviewId": "20261221-889-after1194-scope-0600",
-      "reviewedAtMain": "cad8c9c9b444d8eedff3374d9f37990b3f2a2b94",
+      "reviewId": "20261221-keelung-scope-equivalence-889",
+      "reviewedAtMain": "d4f93301740c4e6c19abcc1b146c086972b834ef",
       "scope": "data",
       "disposition": "verified",
       "closureApproved": false,
@@ -15650,7 +15665,7 @@
         {
           "kind": "runtime",
           "path": "history-villages.js",
-          "blob": "216f1fbc8bb455e0aa367d1ed9477e7784f2b227"
+          "blob": "738067c093b3a61887d2982e7d39f92982737f3b"
         },
         {
           "kind": "audit",
@@ -15660,7 +15675,7 @@
         {
           "kind": "runtime",
           "path": "history-village-core.js",
-          "blob": "70c68114c39448720820a7eba27403fd787c6a70"
+          "blob": "77a71691b10e2ffdfa98dac8e30bb166cc2e5fb8"
         },
         {
           "kind": "audit",
@@ -15681,6 +15696,11 @@
           "kind": "audit",
           "path": "reports/pr-backlog/20261221-chiayi-hsinchu-shared-live-revalidation-0600.json",
           "blob": "9b88f831f97f9308530c25b186d1e9211d9f9f75"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261221-keelung-shared-runtime-scope-proof-0600.json",
+          "blob": "4387acbe92bb35dcc5a80336c5d0dffeb458c4e0"
         }
       ],
       "exclusions": [
@@ -15690,7 +15710,7 @@
       "review": {
         "scopeRevalidation": "reports/pr-backlog/20261221-kaohsiung-plains-shared-receipt-revalidation.json",
         "netNew": 0,
-        "latestScopeEquivalenceProof": "reports/pr-backlog/20261221-chiayi-hsinchu-shared-live-revalidation-0600.json"
+        "latestScopeEquivalenceProof": "reports/pr-backlog/20261221-keelung-shared-runtime-scope-proof-0600.json"
       }
     },
     {
@@ -16086,8 +16106,8 @@
       "head": "5abf8d40f1c930caaddbe0190bfefe4bb7407aed",
       "reviewActor": "main-chat",
       "reviewedBy": "蛋卷（正式发布执行者）",
-      "reviewedAtMain": "cad8c9c9b444d8eedff3374d9f37990b3f2a2b94",
-      "reviewId": "20261221-786-live-partial-0600",
+      "reviewedAtMain": "d4f93301740c4e6c19abcc1b146c086972b834ef",
+      "reviewId": "20261221-keelung-scope-equivalence-786",
       "scope": "data",
       "disposition": "verified",
       "closureApproved": false,
@@ -16171,17 +16191,17 @@
         {
           "kind": "runtime",
           "path": "history-village-core.js",
-          "blob": "70c68114c39448720820a7eba27403fd787c6a70"
+          "blob": "77a71691b10e2ffdfa98dac8e30bb166cc2e5fb8"
         },
         {
           "kind": "runtime",
           "path": "history-villages.js",
-          "blob": "216f1fbc8bb455e0aa367d1ed9477e7784f2b227"
+          "blob": "738067c093b3a61887d2982e7d39f92982737f3b"
         },
         {
           "kind": "runtime",
           "path": "scripts/village-reconciliation.cjs",
-          "blob": "585357c79692a512c01da07662ff99bd93d6654a"
+          "blob": "21c221b62ac418d44ea23c36518cbbb61991df0d"
         },
         {
           "kind": "audit",
@@ -16192,6 +16212,11 @@
           "kind": "evidence",
           "path": "sources/villages/taipei-2026-indigenous/nlsc-reference-proof.json",
           "blob": "f8aab15d425280a69a50a277d0bef2ed17116494"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261221-keelung-shared-runtime-scope-proof-0600.json",
+          "blob": "4387acbe92bb35dcc5a80336c5d0dffeb458c4e0"
         }
       ],
       "release": {
@@ -16204,7 +16229,7 @@
         "verifyLiveRun": 50685085843
       },
       "review": {
-        "latestScopeEquivalenceProof": "reports/pr-backlog/20261221-chiayi-hsinchu-shared-live-revalidation-0600.json",
+        "latestScopeEquivalenceProof": "reports/pr-backlog/20261221-keelung-shared-runtime-scope-proof-0600.json",
         "netNew": 0
       }
     },
@@ -16213,8 +16238,8 @@
       "head": "817587cd010fc0dd8bd6bdb1496db3de432896e8",
       "reviewActor": "main-chat",
       "reviewedBy": "蛋卷（正式发布执行者）",
-      "reviewedAtMain": "cad8c9c9b444d8eedff3374d9f37990b3f2a2b94",
-      "reviewId": "20261221-790-live-partial-0600",
+      "reviewedAtMain": "d4f93301740c4e6c19abcc1b146c086972b834ef",
+      "reviewId": "20261221-keelung-scope-equivalence-790",
       "scope": "data",
       "disposition": "verified",
       "closureApproved": false,
@@ -16294,17 +16319,17 @@
         {
           "kind": "runtime",
           "path": "history-village-core.js",
-          "blob": "70c68114c39448720820a7eba27403fd787c6a70"
+          "blob": "77a71691b10e2ffdfa98dac8e30bb166cc2e5fb8"
         },
         {
           "kind": "runtime",
           "path": "history-villages.js",
-          "blob": "216f1fbc8bb455e0aa367d1ed9477e7784f2b227"
+          "blob": "738067c093b3a61887d2982e7d39f92982737f3b"
         },
         {
           "kind": "runtime",
           "path": "scripts/village-reconciliation.cjs",
-          "blob": "585357c79692a512c01da07662ff99bd93d6654a"
+          "blob": "21c221b62ac418d44ea23c36518cbbb61991df0d"
         },
         {
           "kind": "audit",
@@ -16320,6 +16345,11 @@
           "kind": "evidence",
           "path": "sources/villages/taoyuan-2026-indigenous/nlsc-reference-proof.json",
           "blob": "d81a8d10e680d4dccb66f55a8bb18269191dc295"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261221-keelung-shared-runtime-scope-proof-0600.json",
+          "blob": "4387acbe92bb35dcc5a80336c5d0dffeb458c4e0"
         }
       ],
       "release": {
@@ -16332,7 +16362,100 @@
         "verifyLiveRun": 50686490613
       },
       "review": {
-        "latestScopeEquivalenceProof": "reports/pr-backlog/20261221-chiayi-hsinchu-shared-live-revalidation-0600.json",
+        "latestScopeEquivalenceProof": "reports/pr-backlog/20261221-keelung-shared-runtime-scope-proof-0600.json",
+        "netNew": 0
+      }
+    },
+    {
+      "number": 869,
+      "head": "0a8286795a8e26eb5b0ccb5d909eae11d58fe8dc",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（正式发布执行者）",
+      "reviewedAtMain": "cad8c9c9b444d8eedff3374d9f37990b3f2a2b94",
+      "reviewId": "20261221-pr869-pingtung-published-transfer-controls-0600",
+      "scope": "research_archive",
+      "disposition": "verified",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "village:2026-council-plains:10013",
+        "village:2026-council-mountain:10013"
+      ],
+      "remaining": [
+        "150条原注已入资料档；只核72条可作为明确转所文字证据，其余78条不可推定为分票种转所。宝厝票种差异、香杨终表缺标签和崎峯异字不强行归类。",
+        "283个控制所别仍是官方分票种逐所口径，未上升为法定村里归属、选举日边界或新入库票格，不批准结案或冻结。"
+      ],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "0f6eed30a1c8fa68f9da6d9c4cde258162e55e67"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-pingtung-indigenous-precinct-transfer-annotations/transfer-evidence-review.json.gz",
+          "blob": "20cd165d9fdba0cf5d344495a5660349b4e52c62"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-pingtung-indigenous-precinct-transfer-annotations/sources.json",
+          "blob": "174f671f1566835d2b8c89bdaf5824348475cf1f"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-pingtung-indigenous-precinct-transfer-annotations/moves.tsv",
+          "blob": "13dc0b001ac5aede8754167a729f84953d1c543d"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261221-pr869-transfer-controls-partial-0600.json",
+          "blob": "0404ea343bcfd0bc9cc55698575f5c06866b1ace"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-plains.json",
+          "blob": "f7af696e4f17acad8227fcef6578ca215ecb9f8f"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-mountain.json",
+          "blob": "dbe70d913b94d3e96cc98af3c53a2599b007a71d"
+        }
+      ],
+      "review": {
+        "latestScopeEquivalenceProof": "reports/pr-backlog/20261221-pr869-transfer-controls-partial-0600.json",
+        "publishedTransferAnnotations": 150,
+        "supportedExplicitTransferAnnotations": 72,
         "netNew": 0
       }
     }

@@ -808,3 +808,15 @@ test('Chiayi County 2026 mountain map is explicitly limited to 31 verified singl
  await p.selectOption('#villageTownFilter',first.townCode);
  await p.locator('#villageMap path[data-unit="'+first.id+'"]').waitFor();
 });
+
+test('Keelung mountain and plains show only the validated partial village maps',{timeout:90000},async t=>{
+ const p=await page(t,route('council',2026,'基隆市','plains'));
+ for(const [ballot,count,valid] of [['plains',22,974],['mountain',6,24]]){
+   if(ballot==='mountain')await p.selectOption('#villageBallot',ballot);
+   await p.waitForFunction(b=>HistoryVillages.getData()?.d?.ballot===b,ballot);
+   const note=p.locator('#villageKeelung762Scope');await note.waitFor();
+   assert.match(await note.innerText(),/平地22里和山地6里.*不代表全市或选区总票.*2026-11-26.*非投票日法定边界/);
+   assert.deepEqual(await p.evaluate(()=>{const d=HistoryVillages.getData();return [d.units.length,d.matches.size,d.units.reduce((n,u)=>n+u.statistics.valid_votes,0)]}),[count,count,valid]);
+   await p.locator('#villageMap path[data-unit]').first().waitFor();
+ }
+});

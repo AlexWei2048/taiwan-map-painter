@@ -354,6 +354,13 @@ function publish(read,save,report,tasks,recorded,summary){
     r.reportingArchiveOnlyRows=g.rows;
     r.reportingArchiveStatisticsAlreadyPublished=0;
    }
+   else if(r.countyCode==='10017'&&['plains','mountain'].includes(r.ballot)){
+    const spec=require('./council-reporting-keelung-762-intake-audit.cjs');
+    if(r.file!==spec.dataFile(r.ballot))throw Error('基隆原住民议员分片不符');
+    r.reportingArchiveRowsIncludedInFormal=0;
+    r.reportingArchiveOnlyRows=g.rows;
+    r.reportingArchiveStatisticsAlreadyPublished=0;
+   }
    else if(!(isExtension&&r.countyCode==='10005')&&!(isMulti&&r.countyCode==='10008')&&!(Object.hasOwn(glyph.groups,k)&&r.countyCode==='66000'))throw Error('复核原印统计与正式村里分片重叠 '+r.id);
    for(const t of tasks.filter(t=>t.dataFile===r.file))t.supplementalReportingUnitsFile=g.file;
   }else{

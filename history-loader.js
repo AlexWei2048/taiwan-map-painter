@@ -147,7 +147,7 @@
  versions['history-observation-ui.js']='20261219-yilan-executive-download1';
  Object.assign(versions,{'history-village-core.js':'20261219-datong-result-scope1','history-villages.js':'20261219-datong-result-scope1','history-observation-ui.js':'20261219-datong-result-scope1'});
  Object.assign(versions,{'history-core.js':'20261219-datong-notice-snapshot1','history-coverage.js':'20261220-election-levels2'});
- Object.assign(versions,{'history-village-core.js':'20261221-chiayi-hsinchu-references1','history-villages.js':'20261221-chiayi-hsinchu-references1'});
+ Object.assign(versions,{'history-village-core.js':'20261221-keelung-762-references1','history-villages.js':'20261221-keelung-762-references1'});
  Object.assign(versions,{'history-by-election-core.js':'20261221-taitung-2010-reference','history-by-election-ui.js':'20261221-taitung-2010-reference','history-by-election.css':'20261220-oldtaichung-reference'});
  versions['history-coverage.js']='20261221-as91-initial-announcement-name';
  versions['history-early-seat-map.js']='20261221-yilan-assembly-1999-reference';
