@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "researchPR": 154,
+  "researchHead": "5d81fc27578523c56977e1e16e55fdbfea5575ee",
+  "baseline": "aecfbab1f85f342d4f39304af0471fc62e854146",
+  "source": {
+    "id": "中選務字第1033150145號",
+    "date": "2014-08-21",
+    "pdf": "https://web.cec.gov.tw/api/file/8a1b2ec1-a867-4b3a-abf5-08d73375f63b.pdf#page=14",
+    "physicalPage": 14,
+    "sha256": "0cc91b59c22fcadf8f937327cf7fdd1b88d8e5d28169cfe4fffe329b8d8215a5",
+    "independentSignedReprintURL": "https://web.cec.gov.tw/api/file/b537f0f3-907f-4d01-bf0c-803147b34cbe.pdf#page=54",
+    "reprintAnchoredIn": "#154 archived evidence: Chiayi City election report"
+  },
+  "formalPath": "assets/history-local-2014.json",
+  "byteDiff": "Only two contested null fields become source-printed integers; no votes, winners, extra seats, other contests, boundaries or maps changed.",
+  "fields": [
+    {
+      "contestId": "2014-council:嘉义市:regional:第1选举区",
+      "current": null,
+      "value": 2,
+      "seats": 11,
+      "scope": "東區"
+    },
+    {
+      "contestId": "2014-council:嘉义市:regional:第2选举区",
+      "current": null,
+      "value": 3,
+      "seats": 13,
+      "scope": "西區"
+    }
+  ],
+  "remaining": "1989 nomination has corroboration but no current official registration; not updated or closure approved.",
+  "closureApproved": false
+}
