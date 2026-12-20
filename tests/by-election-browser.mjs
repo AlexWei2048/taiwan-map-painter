@@ -707,3 +707,20 @@ test('January 2010 distinguishes the partial Taoyuan village table and complete 
  }
  assert.deepEqual(errors,[]);
 });
+
+test('Taitung January 2010 shows 110 safe village rows without allocating mixed precincts',{timeout:90000},async t=>{
+ const executablePath=process.env.ISLAND_TEST_CHROMIUM||undefined;
+ const browser=await chromium.launch({headless:true,executablePath,args:executablePath?['--no-sandbox']:[]});t.after(()=>browser.close());
+ const page=await browser.newPage({viewport:{width:390,height:860}}),errors=[];
+ page.on('pageerror',e=>errors.push(e.message));
+ const id="by:legislative:2010-01-09:台东县:all";
+ await page.goto(base+'#/history/legislative/2010?level=district&nature=by-election&byContest='+encodeURIComponent(id));
+ const block=page.locator('#byElectionPrintedVillageReturns');
+ await block.locator('summary').click();
+ await block.locator('tbody tr').nth(109).waitFor();
+ assert.equal(await block.locator('tbody tr').count(),110);
+ assert.match(await block.textContent(),/公[舘館馆]村/);
+ assert.doesNotMatch(await block.textContent(),/忠仁里|领票未投/);
+ assert.equal(await page.locator('#byElectionLevel option[value="village"]').count(),0);
+ assert.deepEqual(errors,[]);
+});
