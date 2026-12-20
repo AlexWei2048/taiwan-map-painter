@@ -430103,8 +430103,8 @@
       "missing": 147,
       "partial": 28
     },
-    "byElectionReferenceMaps": 24,
-    "byElectionReferenceUnits": 2679,
+    "byElectionReferenceMaps": 25,
+    "byElectionReferenceUnits": 2850,
     "byElectionCombinedVillageUnits": 11,
     "byElectionCombinedVillageVoteCells": 38,
     "byElectionCombinedVillageStatisticsFields": 44,
@@ -430145,6 +430145,50 @@
     "council2026PrintedScopeResolvedGroups": 8
   },
   "byElectionReferenceMaps": [
+    {
+      "contestId": "by:legislative:2010-02-27:花蓮县:all",
+      "date": "2010-02-27",
+      "file": "assets/by-election-village-reference/2011-10012/10015.json",
+      "dataFile": "assets/historical-by-election-returns/2010-hualien-village-results.json",
+      "version": "2011 年 12 月版",
+      "referenceUnits": 171,
+      "exactElectionDayBoundary": false,
+      "coverage": "partial",
+      "formalReturnUnits": 171,
+      "withheldVillages": [
+        [
+          "花蓮市",
+          "民族里",
+          "10015010003"
+        ],
+        [
+          "花蓮市",
+          "主睦里",
+          "10015010005"
+        ],
+        [
+          "花蓮市",
+          "民治里",
+          "10015010011"
+        ],
+        [
+          "花蓮市",
+          "主義里",
+          "10015010012"
+        ],
+        [
+          "花蓮市",
+          "民主里",
+          "10015010027"
+        ],
+        [
+          "花蓮市",
+          "民權里",
+          "10015010035"
+        ]
+      ],
+      "uncoloredVillageCount": 6
+    },
     {
       "contestId": "by:legislative:2010-02-27:新竹县:all",
       "date": "2010-02-27",
