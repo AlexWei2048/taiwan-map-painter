@@ -17,6 +17,14 @@ test('2006 Chiayi precinct evidence preserves original grain and both runtime mi
  assert.deepEqual(parents.map(([n,t,r])=>r.length),[189,90,99]);
  for(const [name,t,rr] of parents){const sum=k=>rr.reduce((a,r)=>a+r[k],0);for(const k of ['electorate','ballots','valid','invalid'])assert.equal(sum(k),t.turnout[k],name+k);for(const v of t.candidates)assert.equal(sum('votes'+v.number),v.votes);}
  assert.equal(proposal.geometryOrVillageMappingProposed,false);assert.equal(proposal.shoufengIncluded,false);
- const q=read('reports/village-by-election-queue.json').tasks.find(t=>t.id==='village:'+id);assert.equal(q.state,'missing');
+ const q=read('reports/village-by-election-queue.json').tasks.find(t=>t.id==='village:'+id);
+ assert.equal(q.state,'partial');assert.deepEqual(q.fields,['actual_scope','boundary','mapping']);
+ assert.equal(q.verifiedVillageReturns?.units,108);
+ assert.equal(q.verifiedVillageReturns?.grain,'official_workbook_historical_village_rollup');
+ assert.equal(q.verifiedVillageReturns?.mapRenderable,false);
+ assert.deepEqual(q.verifiedVillageReturns?.fields,['original_returns','statistics']);
+ assert.equal(q.verifiedElectionRoster?.administrativeUnits,108);
+ assert.deepEqual(q.verifiedElectionRoster?.fields,['election_date_roster']);
+ assert.notEqual(q.verifiedVillageReturns?.file,contest.precinctReturnEvidence.evidenceReport);
  assert(!read('assets/village-elections/manifest.json').datasets.some(x=>JSON.stringify(x).includes(id)));
 });
