@@ -214,6 +214,12 @@
   if(c.office==='mayor')return county;
   if(c.office==='township')return findTown(await areasFor(c.date),c.county,c.district);
   if(c.office==='legislative')return regional(c,county);
+  // This dated official result names the entire single-town constituency.
+  // Its outline is intentionally a labelled reference, not election-day survey geometry.
+  if(c.id==='by:council:2004-02-21:宜兰县:2'&&c.electorate==='regional'&&c.scope_evidence?.townsOriginal?.length===1&&n(c.scope_evidence.townsOriginal[0])==='头城镇'&&c.town_scope_source==='https://web.cec.gov.tw/api/file/2c85cafd-a98a-4faa-98ad-b0a528c12717.pdf#page=1'){
+   const outline=scopeShape(c,await areasFor(c.date),c.scope_evidence.townsOriginal);
+   return outline?{...outline,publishedScopeReference:'头城镇'}:null;
+  }
   const historic=councilScopes[c.id];
   if(historic)return scopeShape(c,await areasFor(c.date),historic.towns,historic.electorate!=='regional');
   if(c.geometry?.type==='council-town-coverage'&&c.geometry.year===2022){
@@ -662,6 +668,7 @@ result.append(el('p',c.status==='catalog-only'?'已确认场次，候选人票�
    if(local==='council'&&metric==='party'&&latest.some(c=>c.seats>1))description.append(' 多席补选每枚党徽代表一席。');
    if(shown<latest.length)description.append(' '+(latest.length-shown)+' 场选区范围待核实，点位仅为位置示意，不表示票表缺失。');
    if(shapes.some(z=>z.f&&z.boundary==='approximate')||showTown.length)description.append(' 行政区轮廓为近似重建，并非当届精确测绘边界。');
+   if(shapes.some(z=>z.f?.publishedScopeReference==='头城镇'))description.append(' 2004年宜兰县第2选区法定范围为头城镇；图形仅为行政区轮廓示意，并非当届确切界线。');
    if(badges.querySelector('[data-by-contest-marker]'))description.append(' 圆环仅用于标示较小的补选选区位置，不代表选区范围。');
    const mapCaption=el('p',insets.length?'金门、马祖及澎湖采用移位示意，非实际相对位置':shiftedInFocus?'离岛地图单独显示':'','by-election-map-caption');
    if(selected&&townShapes.length&&townShapes.length<townRows(selected).length)description.append(' 有些乡镇市区仅有票表，尚未匹配边界。');
