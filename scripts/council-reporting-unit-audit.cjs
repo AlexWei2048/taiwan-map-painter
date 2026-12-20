@@ -43,6 +43,12 @@ function audit(read){
     spec.audit(read,read(c.file),read('assets/history-2026.json'));
     continue;
    }
+   if(c.code==='68000'){
+    const spec=require('./council-reporting-taoyuan-790-audit.cjs');
+    assert.equal(c.file,spec.dataFile(b));
+    spec.audit(read,read(c.file),read('assets/history-2026.json'));
+    continue;
+   }
    assert.equal(b,'plains','formal village shard added; review overlaps first');
    assert.equal(c.code,'67000','formal village shard added; review overlaps first');
    require('./council-reporting-tainan-plains-table-intake-audit.cjs').audit(read,'assets/village-precincts/2026-council-reporting-67000-plains.json',false);

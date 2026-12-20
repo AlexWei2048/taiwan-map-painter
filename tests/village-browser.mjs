@@ -761,3 +761,28 @@ test('Tainan mountain draws 420 reviewed village references and leaves Madou sta
  await shape.focus();await p.keyboard.press('Enter');assert.match(await p.locator('#villageWorkspace').innerText(),/2026-11-26.*非投票日法定边界/);
 
 });
+
+test('Taipei 2026 Indigenous village maps keep both ballots and do not color combined groups',{timeout:90000},async t=>{
+ const p=await page(t,route('council',2026,'台北市','plains'));
+ for(const [ballot,total,shapes,combined] of [['plains',444,436,8],['mountain',441,430,11]]){
+  if(ballot==='mountain')await p.selectOption('#villageBallot',ballot);
+  await p.waitForFunction(b=>HistoryVillages.getData()?.d?.ballot===b,ballot);
+  const scope=p.locator('#villageTaipei786ReferenceScope');await scope.waitFor();
+  assert.match(await scope.innerText(),/2026-11-26.*非投票日法定边界.*不拆分票数、不着色/);
+  const info=await p.evaluate(()=>{const z=HistoryVillages.getData();return [z.units.length,z.matches.size,z.units.filter(x=>x.unitType==='combined').length,z.units.filter(x=>x.unitType==='combined'&&z.matches.has(x.id)).length]});
+  assert.deepEqual(info,[total,shapes,combined,0]);
+  await p.locator('#villageMap path[data-unit]').first().waitFor();
+ }
+});
+
+test('Taoyuan 2026 Indigenous village tables keep the original Ta-yuan joint result and both ballots isolated',{timeout:90000},async t=>{
+ const p=await page(t,route('council',2026,'桃园市','plains'));
+ for(const [ballot,total,combined] of [['plains',430,0],['mountain',358,1]]){
+  if(ballot==='mountain')await p.selectOption('#villageBallot',ballot);
+  await p.waitForFunction(b=>HistoryVillages.getData()?.d?.ballot===b,ballot);
+  await p.locator('#villageTaoyuan790Scope').waitFor();
+  await p.locator('#villageResultsSection tbody tr').first().waitFor();
+  const actual=await p.evaluate(()=>{const x=HistoryVillages.getData(),u=x.units.find(q=>q.unitType==='combined');return [x.units.length,x.matches.size,x.units.filter(y=>y.unitType==='combined').length,u?.statistics.valid_votes??null,u?.stationIds??null]});
+  assert.deepEqual(actual,[total,0,combined,combined?10:null,combined?['0673']:null]);
+ }
+});

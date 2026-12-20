@@ -258,7 +258,12 @@ const kaohsiungDatedReferenceScopes=Object.freeze({
  mountain:Object.freeze({kind:'kh803-mountain-nlsc-single-village',units:480,idPattern:/^64000[0-9]{6}$/,unitPrefix:/^2026-11-28:council:64000:(13|14|15):/}),
  plains:Object.freeze({kind:'kh803-plains-nlsc-single-village',units:484,idPattern:/^64000[0-9]{6}$/,unitPrefix:/^2026-11-28:council:64000:12:/})
 });
+const taipeiDatedReferenceScopes=Object.freeze({
+ plains:Object.freeze({kind:'tp786-plains-nlsc-single-village',units:436,unitPrefix:/^council:63000:07:/,idPattern:/^63000[0-9]{6}$/}),
+ mountain:Object.freeze({kind:'tp786-mountain-nlsc-single-village',units:430,unitPrefix:/^council:63000:08:/,idPattern:/^63000[0-9]{6}$/})
+});
 function datedReferenceScope(s){
+ if(s?.year===2026&&s.electionDate==='2026-11-28'&&s.office==='council'&&s.countyCode==='63000'&&Object.hasOwn(taipeiDatedReferenceScopes,s.ballot))return taipeiDatedReferenceScopes[s.ballot];
  if(s?.year===2026&&s.electionDate==='2026-11-28'&&s.office==='council'&&s.countyCode==='67000'&&s.ballot==='mountain'&&s.coverageScope==='tn798_mountain_disjoint_from_original_reporting')return tainanMountainDatedReference;
  const scope=Object.hasOwn(kaohsiungDatedReferenceScopes,s?.ballot)?kaohsiungDatedReferenceScopes[s.ballot]:null;
  if(!scope||s.year!==2026||s.electionDate!=='2026-11-28'||s.office!=='council'||s.countyCode!=='64000'||s.coverageScope!=='kh803_'+s.ballot+'_disjoint_from_original_reporting')return null;
