@@ -1,0 +1,764 @@
+{
+  "schemaVersion": 1,
+  "contestId": "by:legislative:2010-02-27:桃園县:3",
+  "electionDate": "2010-02-27",
+  "legalScope": {
+    "path": "sources/history-expansion/research/2010-taoyuan-taichung-legislative-byelection-returns/zhongli-legal-scope.json",
+    "publishedSource": "https://web.cec.gov.tw/api/file/bf2ad3fb-c7b3-4f00-bba5-6d6019a6910b.pdf",
+    "originalNotice": {
+      "notice": "0983100401",
+      "date": "2009-12-25",
+      "pdf_pages": [
+        154,
+        155
+      ],
+      "printed_pages": [
+        139,
+        140
+      ],
+      "seats": 1
+    },
+    "supplement": {
+      "notice": "0990000003",
+      "date": "2010-01-08",
+      "pdf_page": 158,
+      "printed_page": 143,
+      "administrative_effective_date": "2010-01-01",
+      "changes_electoral_extent": false
+    }
+  },
+  "codebooks": [
+    {
+      "version": "200912",
+      "url": "https://www.ris.gov.tw/documents/data/5/1/96de188f-8da4-4390-a402-fc0a70f1e047.zip",
+      "sha256": "492facf39fae0e4f9ce4705b59ef6a96d3926a21babe99ab5c2f3e5233f4bb88",
+      "encoding": "Big5"
+    },
+    {
+      "version": "201003",
+      "url": "https://www.ris.gov.tw/documents/data/5/1/22d950e3-a002-4c9e-8d1d-3105d69b8397.zip",
+      "sha256": "949d7b91de0c96846348b3dd2739723f84d33cf95970c6ab06651e7f3b032dd5",
+      "encoding": "Big5"
+    }
+  ],
+  "sourceTownCode": "10003020",
+  "legalCounts": {
+    "included": 73,
+    "outside": 12
+  },
+  "included": [
+    {
+      "name": "三民里",
+      "code": "10003020048",
+      "orderInTownSubset": [
+        48,
+        48
+      ],
+      "createdFrom": null
+    },
+    {
+      "name": "中原里",
+      "code": "10003020026",
+      "orderInTownSubset": [
+        26,
+        26
+      ],
+      "createdFrom": null
+    },
+    {
+      "name": "中壢里",
+      "code": "10003020028",
+      "orderInTownSubset": [
+        28,
+        28
+      ],
+      "createdFrom": null
+    },
+    {
+      "name": "中央里",
+      "code": "10003020015",
+      "orderInTownSubset": [
+        15,
+        15
+      ],
+      "createdFrom": null
+    },
+    {
+      "name": "中建里",
+      "code": "10003020040",
+      "orderInTownSubset": [
+        40,
+        40
+      ],
+      "createdFrom": null
+    },
+    {
+      "name": "中榮里",
+      "code": "10003020050",
+      "orderInTownSubset": [
+        50,
+        50
+      ],
+      "createdFrom": null
+    },
+    {
+      "name": "中興里",
+      "code": "10003020081",
+      "orderInTownSubset": [
+        81,
+        81
+      ],
+      "createdFrom": null
+    },
+    {
+      "name": "五權里",
+      "code": "10003020044",
+      "orderInTownSubset": [
+        44,
+        44
+      ],
+      "createdFrom": null
+    },
+    {
+      "name": "五福里",
+      "code": "10003020064",
+      "orderInTownSubset": [
+        64,
+        64
+      ],
+      "createdFrom": null
+    },
+    {
+      "name": "仁福里",
+      "code": "10003020072",
+      "orderInTownSubset": [
+        72,
+        72
+      ],
+      "createdFrom": null
+    },
+    {
+      "name": "仁美里",
+      "code": "10003020012",
+      "orderInTownSubset": [
+        12,
+        12
+      ],
+      "createdFrom": null
+    },
+    {
+      "name": "仁義里",
+      "code": "10003020070",
+      "orderInTownSubset": [
+        70,
+        70
+      ],
+      "createdFrom": null
+    },
+    {
+      "name": "信義里",
+      "code": "10003020037",
+      "orderInTownSubset": [
+        37,
+        37
+      ],
+      "createdFrom": null
+    },
+    {
+      "name": "健行里",
+      "code": "10003020079",
+      "orderInTownSubset": [
+        79,
+        79
+      ],
+      "createdFrom": null
+    },
+    {
+      "name": "光明里",
+      "code": "10003020007",
+      "orderInTownSubset": [
+        7,
+        7
+      ],
+      "createdFrom": null
+    },
+    {
+      "name": "內厝里",
+      "code": "10003020051",
+      "orderInTownSubset": [
+        51,
+        51
+      ],
+      "createdFrom": null
+    },
+    {
+      "name": "內壢里",
+      "code": "10003020005",
+      "orderInTownSubset": [
+        5,
+        5
+      ],
+      "createdFrom": null
+    },
+    {
+      "name": "內定里",
+      "code": "10003020027",
+      "orderInTownSubset": [
+        27,
+        27
+      ],
+      "createdFrom": null
+    },
+    {
+      "name": "和平里",
+      "code": "10003020059",
+      "orderInTownSubset": [
+        59,
+        59
+      ],
+      "createdFrom": null
+    },
+    {
+      "name": "山東里",
+      "code": "10003020049",
+      "orderInTownSubset": [
+        49,
+        49
+      ],
+      "createdFrom": null
+    },
+    {
+      "name": "幸福里",
+      "code": "10003020073",
+      "orderInTownSubset": [
+        73,
+        73
+      ],
+      "createdFrom": null
+    },
+    {
+      "name": "後寮里",
+      "code": "10003020042",
+      "orderInTownSubset": [
+        42,
+        42
+      ],
+      "createdFrom": null
+    },
+    {
+      "name": "復興里",
+      "code": "10003020033",
+      "orderInTownSubset": [
+        33,
+        33
+      ],
+      "createdFrom": null
+    },
+    {
+      "name": "復華里",
+      "code": "10003020056",
+      "orderInTownSubset": [
+        56,
+        56
+      ],
+      "createdFrom": null
+    },
+    {
+      "name": "德義里",
+      "code": "10003020069",
+      "orderInTownSubset": [
+        69,
+        69
+      ],
+      "createdFrom": null
+    },
+    {
+      "name": "忠孝里",
+      "code": "10003020057",
+      "orderInTownSubset": [
+        57,
+        57
+      ],
+      "createdFrom": null
+    },
+    {
+      "name": "忠福里",
+      "code": "10003020036",
+      "orderInTownSubset": [
+        36,
+        36
+      ],
+      "createdFrom": null
+    },
+    {
+      "name": "忠義里",
+      "code": "10003020018",
+      "orderInTownSubset": [
+        18,
+        18
+      ],
+      "createdFrom": null
+    },
+    {
+      "name": "成功里",
+      "code": "10003020006",
+      "orderInTownSubset": [
+        6,
+        6
+      ],
+      "createdFrom": null
+    },
+    {
+      "name": "振興里",
+      "code": "10003020052",
+      "orderInTownSubset": [
+        52,
+        52
+      ],
+      "createdFrom": null
+    },
+    {
+      "name": "文化里",
+      "code": "10003020034",
+      "orderInTownSubset": [
+        34,
+        34
+      ],
+      "createdFrom": null
+    },
+    {
+      "name": "新明里",
+      "code": "10003020024",
+      "orderInTownSubset": [
+        24,
+        24
+      ],
+      "createdFrom": null
+    },
+    {
+      "name": "新興里",
+      "code": "10003020025",
+      "orderInTownSubset": [
+        25,
+        25
+      ],
+      "createdFrom": null
+    },
+    {
+      "name": "新街里",
+      "code": "10003020014",
+      "orderInTownSubset": [
+        14,
+        14
+      ],
+      "createdFrom": null
+    },
+    {
+      "name": "明德里",
+      "code": "10003020062",
+      "orderInTownSubset": [
+        62,
+        62
+      ],
+      "createdFrom": null
+    },
+    {
+      "name": "普仁里",
+      "code": "10003020016",
+      "orderInTownSubset": [
+        16,
+        16
+      ],
+      "createdFrom": null
+    },
+    {
+      "name": "普強里",
+      "code": "10003020061",
+      "orderInTownSubset": [
+        61,
+        61
+      ],
+      "createdFrom": null
+    },
+    {
+      "name": "普忠里",
+      "code": "10003020060",
+      "orderInTownSubset": [
+        60,
+        60
+      ],
+      "createdFrom": null
+    },
+    {
+      "name": "普慶里",
+      "code": "10003020053",
+      "orderInTownSubset": [
+        53,
+        53
+      ],
+      "createdFrom": null
+    },
+    {
+      "name": "普義里",
+      "code": "10003020017",
+      "orderInTownSubset": [
+        17,
+        17
+      ],
+      "createdFrom": null
+    },
+    {
+      "name": "月眉里",
+      "code": "10003020047",
+      "orderInTownSubset": [
+        47,
+        47
+      ],
+      "createdFrom": null
+    },
+    {
+      "name": "東興里",
+      "code": "10003020021",
+      "orderInTownSubset": [
+        21,
+        21
+      ],
+      "createdFrom": null
+    },
+    {
+      "name": "林森里",
+      "code": "10003020084",
+      "orderInTownSubset": [
+        84,
+        84
+      ],
+      "createdFrom": "新興里"
+    },
+    {
+      "name": "正義里",
+      "code": "10003020066",
+      "orderInTownSubset": [
+        66,
+        66
+      ],
+      "createdFrom": null
+    },
+    {
+      "name": "水尾里",
+      "code": "10003020031",
+      "orderInTownSubset": [
+        31,
+        31
+      ],
+      "createdFrom": null
+    },
+    {
+      "name": "永光里",
+      "code": "10003020055",
+      "orderInTownSubset": [
+        55,
+        55
+      ],
+      "createdFrom": null
+    },
+    {
+      "name": "永福里",
+      "code": "10003020074",
+      "orderInTownSubset": [
+        74,
+        74
+      ],
+      "createdFrom": null
+    },
+    {
+      "name": "永興里",
+      "code": "10003020004",
+      "orderInTownSubset": [
+        4,
+        4
+      ],
+      "createdFrom": null
+    },
+    {
+      "name": "洽溪里",
+      "code": "10003020022",
+      "orderInTownSubset": [
+        22,
+        22
+      ],
+      "createdFrom": null
+    },
+    {
+      "name": "石頭里",
+      "code": "10003020038",
+      "orderInTownSubset": [
+        38,
+        38
+      ],
+      "createdFrom": null
+    },
+    {
+      "name": "福德里",
+      "code": "10003020058",
+      "orderInTownSubset": [
+        58,
+        58
+      ],
+      "createdFrom": null
+    },
+    {
+      "name": "自信里",
+      "code": "10003020083",
+      "orderInTownSubset": [
+        83,
+        83
+      ],
+      "createdFrom": "自立里"
+    },
+    {
+      "name": "自治里",
+      "code": "10003020078",
+      "orderInTownSubset": [
+        78,
+        78
+      ],
+      "createdFrom": null
+    },
+    {
+      "name": "自立里",
+      "code": "10003020008",
+      "orderInTownSubset": [
+        8,
+        8
+      ],
+      "createdFrom": null
+    },
+    {
+      "name": "至善里",
+      "code": "10003020063",
+      "orderInTownSubset": [
+        63,
+        63
+      ],
+      "createdFrom": null
+    },
+    {
+      "name": "興南里",
+      "code": "10003020041",
+      "orderInTownSubset": [
+        41,
+        41
+      ],
+      "createdFrom": null
+    },
+    {
+      "name": "興和里",
+      "code": "10003020054",
+      "orderInTownSubset": [
+        54,
+        54
+      ],
+      "createdFrom": null
+    },
+    {
+      "name": "興國里",
+      "code": "10003020035",
+      "orderInTownSubset": [
+        35,
+        35
+      ],
+      "createdFrom": null
+    },
+    {
+      "name": "興平里",
+      "code": "10003020080",
+      "orderInTownSubset": [
+        80,
+        80
+      ],
+      "createdFrom": null
+    },
+    {
+      "name": "舊明里",
+      "code": "10003020045",
+      "orderInTownSubset": [
+        45,
+        45
+      ],
+      "createdFrom": null
+    },
+    {
+      "name": "芝芭里",
+      "code": "10003020046",
+      "orderInTownSubset": [
+        46,
+        46
+      ],
+      "createdFrom": null
+    },
+    {
+      "name": "莊敬里",
+      "code": "10003020077",
+      "orderInTownSubset": [
+        77,
+        77
+      ],
+      "createdFrom": null
+    },
+    {
+      "name": "華愛里",
+      "code": "10003020076",
+      "orderInTownSubset": [
+        76,
+        76
+      ],
+      "createdFrom": null
+    },
+    {
+      "name": "過嶺里",
+      "code": "10003020043",
+      "orderInTownSubset": [
+        43,
+        43
+      ],
+      "createdFrom": null
+    },
+    {
+      "name": "金華里",
+      "code": "10003020085",
+      "orderInTownSubset": [
+        85,
+        85
+      ],
+      "createdFrom": "水尾里"
+    },
+    {
+      "name": "青埔里",
+      "code": "10003020032",
+      "orderInTownSubset": [
+        32,
+        32
+      ],
+      "createdFrom": null
+    },
+    {
+      "name": "龍岡里",
+      "code": "10003020029",
+      "orderInTownSubset": [
+        29,
+        29
+      ],
+      "createdFrom": null
+    },
+    {
+      "name": "龍平里",
+      "code": "10003020001",
+      "orderInTownSubset": [
+        1,
+        1
+      ],
+      "createdFrom": null
+    },
+    {
+      "name": "龍德里",
+      "code": "10003020065",
+      "orderInTownSubset": [
+        65,
+        65
+      ],
+      "createdFrom": null
+    },
+    {
+      "name": "龍慈里",
+      "code": "10003020082",
+      "orderInTownSubset": [
+        82,
+        82
+      ],
+      "createdFrom": "至善里"
+    },
+    {
+      "name": "龍昌里",
+      "code": "10003020002",
+      "orderInTownSubset": [
+        2,
+        2
+      ],
+      "createdFrom": null
+    },
+    {
+      "name": "龍東里",
+      "code": "10003020039",
+      "orderInTownSubset": [
+        39,
+        39
+      ],
+      "createdFrom": null
+    },
+    {
+      "name": "龍興里",
+      "code": "10003020011",
+      "orderInTownSubset": [
+        11,
+        11
+      ],
+      "createdFrom": null
+    }
+  ],
+  "outside": [
+    {
+      "name": "中堅里",
+      "code": "10003020010"
+    },
+    {
+      "name": "中山里",
+      "code": "10003020068"
+    },
+    {
+      "name": "中正里",
+      "code": "10003020019"
+    },
+    {
+      "name": "仁和里",
+      "code": "10003020075"
+    },
+    {
+      "name": "仁德里",
+      "code": "10003020003"
+    },
+    {
+      "name": "仁愛里",
+      "code": "10003020013"
+    },
+    {
+      "name": "仁祥里",
+      "code": "10003020030"
+    },
+    {
+      "name": "篤行里",
+      "code": "10003020023"
+    },
+    {
+      "name": "自強里",
+      "code": "10003020009"
+    },
+    {
+      "name": "興仁里",
+      "code": "10003020020"
+    },
+    {
+      "name": "華勛里",
+      "code": "10003020071"
+    },
+    {
+      "name": "龍安里",
+      "code": "10003020067"
+    }
+  ],
+  "caveats": [
+    "2009年12月册已预列四个新里代码，不当作提前生效；按当届补充公告2010-01-01生效。",
+    "两个名录准确不证明几何、投票所范围或区界无变化。"
+  ],
+  "geometryCertified": false,
+  "mapRenderable": false
+}
