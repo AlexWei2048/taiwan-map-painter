@@ -677,7 +677,7 @@ test('Village east coast dated references color the actual map and keep the Hual
  assert.match(await group.getAttribute('aria-label'),/民治里、民主里.*不拆票/);
  const notice=p.locator('[data-village-reference-notice="true"]');
  assert.match(await notice.innerText(),/历史参考边界 2015-12.*非已核实当届准确边界.*SEGIS/);
- await group.focus();await p.keyboard.press('Enter');
+ await p.selectOption('#villageTownFilter','10015010');\n await p.waitForFunction(()=>document.querySelector('#villageMap')?.dataset.labelTier==='village');\n await group.focus();await p.keyboard.press('Enter');
  const modal=p.locator('#historyResultDialog[open]');
  if(await modal.count())await p.locator('#closeHistoryResult').click();
  assert.match(await p.locator('#villageDetail').innerText(),/民治里、民主里/);
