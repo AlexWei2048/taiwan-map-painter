@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "base": "42952e06498ff14cdcd45c6cb22c6d75ecfe3298",
+  "scope": [
+    {
+      "year": 2020,
+      "ballot": "regional",
+      "countyCode": "10002",
+      "data": "assets/village-elections/2020-legislative-regional/10002.json",
+      "units": 233,
+      "combined": 0,
+      "zeroElectorate": 0,
+      "votes": 1398,
+      "statistics": 932,
+      "stationWitnesses": 421,
+      "formalParentChecks": 136,
+      "mapRenderable": false,
+      "townCount": 12
+    },
+    {
+      "year": 2020,
+      "ballot": "regional",
+      "countyCode": "10015",
+      "data": "assets/village-elections/2020-legislative-regional/10015.json",
+      "units": 176,
+      "combined": 0,
+      "zeroElectorate": 0,
+      "votes": 1056,
+      "statistics": 704,
+      "stationWitnesses": 324,
+      "formalParentChecks": 146,
+      "mapRenderable": false,
+      "townCount": 13
+    },
+    {
+      "year": 2020,
+      "ballot": "plains",
+      "countyCode": "10002",
+      "data": "assets/village-elections/2020-legislative-plains/10002.json",
+      "units": 233,
+      "combined": 0,
+      "zeroElectorate": 21,
+      "votes": 2330,
+      "statistics": 932,
+      "stationWitnesses": 421,
+      "formalParentChecks": 182,
+      "mapRenderable": false,
+      "townCount": 12
+    },
+    {
+      "year": 2020,
+      "ballot": "plains",
+      "countyCode": "10015",
+      "data": "assets/village-elections/2020-legislative-plains/10015.json",
+      "units": 176,
+      "combined": 0,
+      "zeroElectorate": 0,
+      "votes": 1760,
+      "statistics": 704,
+      "stationWitnesses": 324,
+      "formalParentChecks": 196,
+      "mapRenderable": false,
+      "townCount": 13
+    },
+    {
+      "year": 2020,
+      "ballot": "mountain",
+      "countyCode": "10002",
+      "data": "assets/village-elections/2020-legislative-mountain/10002.json",
+      "units": 233,
+      "combined": 0,
+      "zeroElectorate": 17,
+      "votes": 2563,
+      "statistics": 932,
+      "stationWitnesses": 421,
+      "formalParentChecks": 195,
+      "mapRenderable": false,
+      "townCount": 12
+    },
+    {
+      "year": 2020,
+      "ballot": "mountain",
+      "countyCode": "10015",
+      "data": "assets/village-elections/2020-legislative-mountain/10015.json",
+      "units": 176,
+      "combined": 0,
+      "zeroElectorate": 1,
+      "votes": 1936,
+      "statistics": 704,
+      "stationWitnesses": 324,
+      "formalParentChecks": 210,
+      "mapRenderable": false,
+      "townCount": 13
+    }
+  ],
+  "sourceStatus": "CEC electronic original, verified station-to-stated-village statistical keys and county/town already formal results; no independent village printed tables applied",
+  "studyNotes": [
+    "总统票表仅核同届官方代码及原名，一切候选人票格及辖区来自各独立民代票种；未按总统票数转填。",
+    "三票种两县没有原表合报组；39项零选举人数为真零。",
+    "宜兰县选委会有同届选务会议资料；花莲县选委会选务实录见https://web.cec.gov.tw/hlec/article/32957，未复放近392MB原印分册。",
+    "未验投票日矢量，新增分片不着色。"
+  ],
+  "supplementaryUpperReconciliation": {
+    "plains": {
+      "physicalPage": 82,
+      "checks": 126,
+      "scope": "county and 13 townships: valid, six named-party aggregates, party subtotal and independent totals",
+      "url": "https://vote.nccu.edu.tw/cec/B2020005.PDF#page=82",
+      "sha256": "517fdaa0e52414e3e5e79128d968d0bb1fb1ffc021eb5b76290a878bd3025841"
+    },
+    "yilanOfficialMinutes": {
+      "physicalPage": 4,
+      "checkedPct": {
+        "regional": "73.96",
+        "plains": "62.16",
+        "mountain": "72.95"
+      },
+      "url": "https://web.cec.gov.tw/api/file/9b3ec22b-99cf-456c-bb44-ad94e7b90c88.pdf#page=4",
+      "sha256": "62ab4ab3d3ce7bedfa72856b4ad1ee6a90c6e1ab2f98b1382f741ec630b6dd49"
+    },
+    "mountain": {
+      "physicalPage": 83,
+      "checks": 126,
+      "scope": "county and 13 townships: valid, six named-party aggregates, party subtotal and independent totals",
+      "url": "https://vote.nccu.edu.tw/cec/B2020005.PDF#page=83",
+      "sha256": "517fdaa0e52414e3e5e79128d968d0bb1fb1ffc021eb5b76290a878bd3025841"
+    }
+  }
+}
