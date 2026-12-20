@@ -57,6 +57,81 @@ const additionalSpecs={
     "fingerprint": "164911d4a103555b6463dd407fe76334499b08bb966f1ecd05a363ce7ff2474f",
     "minPage": 1,
     "maxPage": 11
+  },
+  "by:legislative:2015-02-07:南投县:2": {
+    "file": "assets/historical-by-election-returns/2015-nantou-d2-village-results.json",
+    "official": [
+      "湯火聖",
+      "石晉方",
+      "許淑華"
+    ],
+    "formal": [
+      "湯火聖",
+      "石晉方",
+      "許淑華"
+    ],
+    "counts": {
+      "南投市": 34,
+      "竹山鎮": 28,
+      "集集鎮": 11,
+      "名間鄉": 23,
+      "鹿谷鄉": 13,
+      "水里鄉": 19,
+      "信義鄉": 14
+    },
+    "sourceUrl": "https://web.cec.gov.tw/api/file/24fb58d7-b527-47ad-ba89-77aa051729d0.pdf",
+    "fingerprint": "50831295e1a7f03218856562701ab78d39030f3e23a68947b69550a3b118f19d",
+    "minPage": 4,
+    "maxPage": 12
+  },
+  "by:legislative:2015-02-07:台中市:6": {
+    "file": "assets/historical-by-election-returns/2015-taichung-d6-village-results.json",
+    "official": [
+      "黃國書",
+      "蕭家淇"
+    ],
+    "formal": [
+      "黃國書",
+      "蕭家淇"
+    ],
+    "counts": {
+      "西區": 25,
+      "中區": 8,
+      "東區": 17,
+      "南區": 22
+    },
+    "sourceUrl": "https://web.cec.gov.tw/api/file/7002c994-c9d7-439c-b9bd-d62577510d5e.pdf",
+    "fingerprint": "11b116c91fe34f0daec57117f89b14acb0ac49bad5255f7606a1ff48f5081045",
+    "minPage": 4,
+    "maxPage": 10
+  },
+  "by:legislative:2015-02-07:彰化县:4": {
+    "file": "assets/historical-by-election-returns/2015-changhua-d4-village-results.json",
+    "official": [
+      "陳素月",
+      "洪麗娜",
+      "卓伯源",
+      "張春男"
+    ],
+    "formal": [
+      "陳素月",
+      "洪麗娜",
+      "卓伯源",
+      "張春男"
+    ],
+    "counts": {
+      "員林鎮": 41,
+      "大村鄉": 16,
+      "永靖鄉": 24,
+      "田中鎮": 22,
+      "社頭鄉": 24,
+      "二水鄉": 17,
+      "田尾鄉": 20
+    },
+    "sourceUrl": "https://web.cec.gov.tw/api/file/0f640e7c-8668-4ab0-b43a-dd78d460bf93.pdf",
+    "fingerprint": "17f9625e1a249d10304f103f3a44e8be7d278596cbdceb8692c1591ba4ece1a3",
+    "minPage": 4,
+    "maxPage": 14
   }
 };
 const fieldKeys=['electorate','ballots','valid','invalid'],acceptedFields=['original_returns','statistics'];

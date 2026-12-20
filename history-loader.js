@@ -123,7 +123,7 @@
  for(const file of ['history-2022.js','history-villages.js','history-by-election-ui.js','history-early-workspace.js'])versions[file]='20261214-map-appearance2';
  for(const file of ['history-2022.js','history-villages.js','history-by-election-ui.js','history-early-workspace.js'])versions[file]='20261214-home-insets1';
  Object.assign(versions,{'history-by-election-core.js':'20261218-chiayi-precinct1','history-by-election-ui.js':'20261218-chiayi-precinct1'});
- versions['history-by-election-ui.js']='20261220-multi-village-table1';
+ versions['history-by-election-ui.js']='20261220-2015-village-table1';
  versions['history-villages.js']='20261214-inset-caption-band1';
  versions['history-coverage.js']='20261218-guishan1990-core1';
  for(const file of ['history-village-core.js','history-villages.js'])versions[file]='20261214-fushan-split1';

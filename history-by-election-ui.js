@@ -51,7 +51,7 @@
   t.append(thead,tb);box.append(t);return box;
  }
  function printedVillageTable(contest,town){
-  const options={"by:legislative:2013-01-26:台中市:2":{"file":"assets/historical-by-election-returns/2013-taichung-d2-village-results.json","count":92},"by:legislative:2010-02-27:嘉義县:2":{"file":"assets/historical-by-election-returns/2010-chiayi-d2-village-results.json","count":178},"by:legislative:2023-01-08:台北市:3":{"file":"assets/historical-by-election-returns/2023-taipei-d3-village-tabulation.json","count":62}};
+  const options={"by:legislative:2013-01-26:台中市:2":{"file":"assets/historical-by-election-returns/2013-taichung-d2-village-results.json","count":92},"by:legislative:2010-02-27:嘉義县:2":{"file":"assets/historical-by-election-returns/2010-chiayi-d2-village-results.json","count":178},"by:legislative:2023-01-08:台北市:3":{"file":"assets/historical-by-election-returns/2023-taipei-d3-village-tabulation.json","count":62},"by:legislative:2015-02-07:南投县:2":{"file":"assets/historical-by-election-returns/2015-nantou-d2-village-results.json","count":142},"by:legislative:2015-02-07:台中市:6":{"file":"assets/historical-by-election-returns/2015-taichung-d6-village-results.json","count":72},"by:legislative:2015-02-07:彰化县:4":{"file":"assets/historical-by-election-returns/2015-changhua-d4-village-results.json","count":164}};
   const proof=options[contest?.id];if(!proof)return null;
   const block=el('details','','region-trend-disclosure');
   block.id='byElectionPrintedVillageReturns';
