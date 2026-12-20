@@ -1,0 +1,70 @@
+{
+  "contestId": "by:legislative:2010-02-27:新竹县:all",
+  "historicalReference": "2011-12",
+  "officialSource": {
+    "url": "https://web.cec.gov.tw/api/file/23dce3e8-bf89-446c-b96d-637d40d3d44f.pdf",
+    "sha256": "40754d78a777425adea5f245594260dd2030aa9c0dc1348dbcb1cd518d6abbe9",
+    "pdf_page_count": 16,
+    "document": "表8"
+  },
+  "geometrySource": "https://github.com/Kaz9487/tw-election-atlas/blob/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012/villages/10004.json",
+  "exactElectionDayBoundary": false,
+  "formalVotesSha256": "88ab7d8079563aec3fcbf600c55e906d1c03e602e3ae43265370195b6bc9accd",
+  "referenceSha256": "66fa32feef5f7307b724c82bc971eccc5e02b82f22b947b171475f54b7b3e607",
+  "outputSha256": "a1df1f286da4488792c09a18fb8bb0ff94073d3b942fd4ac9546bd333635f3f2",
+  "referenceUnits": 184,
+  "heldUnits": {
+    "10004020006": [
+      "竹東鎮",
+      "上舘里"
+    ],
+    "10004020012": [
+      "竹東鎮",
+      "鷄林里"
+    ],
+    "10004090004": [
+      "北埔鄉",
+      "水磜村"
+    ]
+  },
+  "heldStations": [
+    "083",
+    "084",
+    "085",
+    "086",
+    "087",
+    "088",
+    "103",
+    "104",
+    "105",
+    "310"
+  ],
+  "townReconciliation": "matched existing formal upper results with all ten unallocated original rows only for arithmetic proof",
+  "mappedTotals": [
+    69676,
+    54474,
+    124150,
+    1178,
+    125328,
+    347458
+  ],
+  "heldTotals": [
+    1949,
+    1868,
+    3817,
+    32,
+    3849,
+    11396
+  ],
+  "officialDistrict": [
+    71625,
+    56342,
+    127967,
+    1210,
+    129177,
+    358854
+  ],
+  "geometryRepairs": [],
+  "roundedRepairs": [],
+  "partsDropped": []
+}

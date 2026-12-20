@@ -728,6 +728,10 @@ test('Partial official village results never claim complete village or map cover
    await refs.nth(147).waitFor();assert.equal(await refs.count(),148);
    assert.match(await panel.textContent(),/来义乡、春日乡、狮子乡、牡丹乡.*不着色/);
    assert.match(await panel.textContent(),/下图为历史参考，不是投票日法定边界/);
+  }else if(id==='by:legislative:2010-02-27:新竹县:all'){
+   await refs.nth(183).waitFor();assert.equal(await refs.count(),184);
+   assert.equal(await panel.locator('[data-reference-village="10004020006"],[data-reference-village="10004020012"],[data-reference-village="10004090004"]').count(),0);
+   assert.match(await panel.textContent(),/尚无可核对的独立票表，不着色/);
   }else{
    assert.equal(await refs.count(),0);
    assert.match(await panel.textContent(),/不为村里地图着色/);

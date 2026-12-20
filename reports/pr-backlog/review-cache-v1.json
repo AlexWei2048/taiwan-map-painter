@@ -14556,12 +14556,114 @@
       }
     },
     {
+      "number": 379,
+      "head": "c6151a797beab7f0d341decdc6a7891da4cfa1c8",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex 授权的正式发布执行者）",
+      "reviewId": "20261221-379-penghu-pinned-original-public-replay",
+      "reviewedAtMain": "c68c02d4c97705b4c587a99677cd89ac9bd4ac9c",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "9698aaae5864c78c488ff8bd",
+        "c91b0976bcd7afd57efc1bb3",
+        "99eb4970517f914831ebb490",
+        "34136763f3d5c24863505df2"
+      ],
+      "remaining": [
+        "四个源验证及地理任务仍待核；地方选委会与官方中央表为同一官方来源体系，不能记作政大、TaiwanVotes互证。",
+        "未核定本批投开票所选举当届的全部辖邻和村里法定边界；不另发布逐所数据，不改任何村里票、地图或别的票种。"
+      ],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "0f6eed30a1c8fa68f9da6d9c4cde258162e55e67"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2020-president-regional.json",
+          "blob": "4464bc0b056477d98c91a91fcc64f50cc2fe034c"
+        },
+        {
+          "kind": "production",
+          "path": "assets/historical-election-returns/2020-penghu-legislative-regional.json",
+          "blob": "bb30e124fb8938e43434f3d59a97d8c56bcfbd99"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2020-penghu-local-election-night/original/president.pdf",
+          "blob": "1cc3f7c886126019536620a61c6fd77c228b4a34"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2020-penghu-local-election-night/original/regional.pdf",
+          "blob": "9459203043e0216eef8fdd81d6da5e471e6337aa"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2020-penghu-local-election-night/verify-published.py",
+          "blob": "89adc9123e895f3b8611443db1270aaba2769e34"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2020-penghu-local-election-night/research-package.json",
+          "blob": "bcfd07f45647d4531169701430ba66a50fcda28f"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-legislative.js",
+          "blob": "c10d042f480f738be74a78211390c04540a4ab55"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261221-379-formal-scope-replay.json",
+          "blob": "4e4955627a894d15bd7f0f536cea1066c8cc8490"
+        }
+      ],
+      "exclusions": [
+        "不以同一官方源称三源独立。不重录714票格、952统计，不改变原统计层级、当届边界、地图或阶段进度。"
+      ]
+    },
+    {
       "number": 889,
       "head": "05d75c5fcd225ccbc9a9238dbdfda2879ae57f15",
       "reviewActor": "main-chat",
       "reviewedBy": "蛋卷（正式发布执行者）",
-      "reviewId": "20261220-889-neighborhood-scope",
-      "reviewedAtMain": "5c50902761b82bfe68efb1bb4fe0826fbc751f52",
+      "reviewId": "20261221-889-scoped-runtime-readback",
+      "reviewedAtMain": "d16e4449bc6145b891036b4c17dcb5cdfc0a532e",
       "scope": "data",
       "disposition": "verified",
       "closureApproved": false,
@@ -14755,43 +14857,132 @@
         {
           "kind": "production",
           "path": "assets/village-geography.json",
-          "blob": "60f68f69b0eafc8e94fc0bb3bd5a6e1d50327d81"
+          "blob": "ed473aca9c9212f406c688d45599144d2406844f"
         },
         {
           "kind": "runtime",
           "path": "history-villages.js",
-          "blob": "fef6d176072167e439664dbcd4e79d94c42a711a"
+          "blob": "99d8dcc1c5c42aa994a62eeae662b35d738a301b"
         },
         {
           "kind": "audit",
           "path": "reports/research-handoffs/20261220-889-neighborhood-scope-review.json",
           "blob": "f10f9403a0f8d6838ceeb96b7a8a729b90754c4b"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-village-core.js",
+          "blob": "8235eb50cd6ee39a14cee35a4ccee68fbab04104"
         }
       ],
       "exclusions": [
-        "清丰14条户政原表明确不变；那玛夏1个旧列项已按页10–11勘误。邻段不升级为完整边界、合法辖区或历史票数重分。"
+        "清丰14条户政原表明确不变；那玛夏1个旧列项已按页10–11勘误。邻段不升级为完整边界、合法辖区或历史票数重分。",
+        "实测 2026 高雄市长、区域议员、乡镇区长仍选同一 2026-11-26 参考图；2015/2019 宜花参考图与加载器变更不扩大发布范围。"
       ]
     },
     {
-      "number": 379,
-      "head": "c6151a797beab7f0d341decdc6a7891da4cfa1c8",
+      "number": 899,
+      "head": "2d3201bac3811081cc668ef9a824502f8161f135",
       "reviewActor": "main-chat",
       "reviewedBy": "蛋卷（Alex 授权的正式发布执行者）",
-      "reviewId": "20261221-379-penghu-pinned-original-public-replay",
-      "reviewedAtMain": "c68c02d4c97705b4c587a99677cd89ac9bd4ac9c",
+      "reviewId": "20261221-899-taichung-original-public-replay",
+      "reviewedAtMain": "d16e4449bc6145b891036b4c17dcb5cdfc0a532e",
       "scope": "data",
       "disposition": "verified",
       "closureApproved": false,
       "freezeApproved": false,
       "taskKeys": [
-        "9698aaae5864c78c488ff8bd",
-        "c91b0976bcd7afd57efc1bb3",
-        "99eb4970517f914831ebb490",
-        "34136763f3d5c24863505df2"
+        "village:2026-council-mountain:66000:source:2026-mayor:66000:后里區",
+        "village:2026-council-mountain:66000:source:2026-mayor:66000:和平區",
+        "village:2026-council-mountain:66000:source:2026-mayor:66000:外埔區",
+        "village:2026-council-mountain:66000:source:2026-mayor:66000:大安區",
+        "village:2026-council-mountain:66000:source:2026-mayor:66000:大甲區",
+        "village:2026-council-mountain:66000:source:2026-mayor:66000:大雅區",
+        "village:2026-council-mountain:66000:source:2026-mayor:66000:新社區",
+        "village:2026-council-mountain:66000:source:2026-mayor:66000:東勢區",
+        "village:2026-council-mountain:66000:source:2026-mayor:66000:清水區",
+        "village:2026-council-mountain:66000:source:2026-mayor:66000:潭子區",
+        "village:2026-council-mountain:66000:source:2026-mayor:66000:石岡區",
+        "village:2026-council-mountain:66000:source:2026-mayor:66000:神岡區",
+        "village:2026-council-mountain:66000:source:2026-mayor:66000:豐原區",
+        "village:2026-council-mountain:66000:source:2026-mayor:66000:中區",
+        "village:2026-council-mountain:66000:source:2026-mayor:66000:北區",
+        "village:2026-council-mountain:66000:source:2026-mayor:66000:北屯區",
+        "village:2026-council-mountain:66000:source:2026-mayor:66000:南區",
+        "village:2026-council-mountain:66000:source:2026-mayor:66000:南屯區",
+        "village:2026-council-mountain:66000:source:2026-mayor:66000:大肚區",
+        "village:2026-council-mountain:66000:source:2026-mayor:66000:大里區",
+        "village:2026-council-mountain:66000:source:2026-mayor:66000:太平區",
+        "village:2026-council-mountain:66000:source:2026-mayor:66000:東區",
+        "village:2026-council-mountain:66000:source:2026-mayor:66000:梧棲區",
+        "village:2026-council-mountain:66000:source:2026-mayor:66000:沙鹿區",
+        "village:2026-council-mountain:66000:source:2026-mayor:66000:烏日區",
+        "village:2026-council-mountain:66000:source:2026-mayor:66000:西區",
+        "village:2026-council-mountain:66000:source:2026-mayor:66000:西屯區",
+        "village:2026-council-mountain:66000:source:2026-mayor:66000:霧峰區",
+        "village:2026-council-mountain:66000:source:2026-mayor:66000:龍井區",
+        "village:2026-council-plains:66000:source:2026-mayor:66000:中區",
+        "village:2026-council-plains:66000:source:2026-mayor:66000:北區",
+        "village:2026-council-plains:66000:source:2026-mayor:66000:北屯區",
+        "village:2026-council-plains:66000:source:2026-mayor:66000:南區",
+        "village:2026-council-plains:66000:source:2026-mayor:66000:南屯區",
+        "village:2026-council-plains:66000:source:2026-mayor:66000:后里區",
+        "village:2026-council-plains:66000:source:2026-mayor:66000:和平區",
+        "village:2026-council-plains:66000:source:2026-mayor:66000:外埔區",
+        "village:2026-council-plains:66000:source:2026-mayor:66000:大安區",
+        "village:2026-council-plains:66000:source:2026-mayor:66000:大甲區",
+        "village:2026-council-plains:66000:source:2026-mayor:66000:大肚區",
+        "village:2026-council-plains:66000:source:2026-mayor:66000:大里區",
+        "village:2026-council-plains:66000:source:2026-mayor:66000:大雅區",
+        "village:2026-council-plains:66000:source:2026-mayor:66000:太平區",
+        "village:2026-council-plains:66000:source:2026-mayor:66000:新社區",
+        "village:2026-council-plains:66000:source:2026-mayor:66000:東勢區",
+        "village:2026-council-plains:66000:source:2026-mayor:66000:東區",
+        "village:2026-council-plains:66000:source:2026-mayor:66000:梧棲區",
+        "village:2026-council-plains:66000:source:2026-mayor:66000:沙鹿區",
+        "village:2026-council-plains:66000:source:2026-mayor:66000:清水區",
+        "village:2026-council-plains:66000:source:2026-mayor:66000:潭子區",
+        "village:2026-council-plains:66000:source:2026-mayor:66000:烏日區",
+        "village:2026-council-plains:66000:source:2026-mayor:66000:石岡區",
+        "village:2026-council-plains:66000:source:2026-mayor:66000:神岡區",
+        "village:2026-council-plains:66000:source:2026-mayor:66000:西區",
+        "village:2026-council-plains:66000:source:2026-mayor:66000:西屯區",
+        "village:2026-council-plains:66000:source:2026-mayor:66000:豐原區",
+        "village:2026-council-plains:66000:source:2026-mayor:66000:霧峰區",
+        "village:2026-council-plains:66000:source:2026-mayor:66000:龍井區",
+        "village:2026-council-regional:66000:source:2026-mayor:66000:大甲區",
+        "village:2026-council-regional:66000:source:2026-mayor:66000:大安區",
+        "village:2026-council-regional:66000:source:2026-mayor:66000:外埔區",
+        "village:2026-council-regional:66000:source:2026-mayor:66000:清水區",
+        "village:2026-council-regional:66000:source:2026-mayor:66000:沙鹿區",
+        "village:2026-council-regional:66000:source:2026-mayor:66000:梧棲區",
+        "village:2026-council-regional:66000:source:2026-mayor:66000:龍井區",
+        "village:2026-council-regional:66000:source:2026-mayor:66000:大肚區",
+        "village:2026-council-regional:66000:source:2026-mayor:66000:烏日區",
+        "village:2026-council-regional:66000:source:2026-mayor:66000:后里區",
+        "village:2026-council-regional:66000:source:2026-mayor:66000:豐原區",
+        "village:2026-council-regional:66000:source:2026-mayor:66000:神岡區",
+        "village:2026-council-regional:66000:source:2026-mayor:66000:大雅區",
+        "village:2026-council-regional:66000:source:2026-mayor:66000:潭子區",
+        "village:2026-council-regional:66000:source:2026-mayor:66000:西屯區",
+        "village:2026-council-regional:66000:source:2026-mayor:66000:南屯區",
+        "village:2026-council-regional:66000:source:2026-mayor:66000:北屯區",
+        "village:2026-council-regional:66000:source:2026-mayor:66000:北區",
+        "village:2026-council-regional:66000:source:2026-mayor:66000:中區",
+        "village:2026-council-regional:66000:source:2026-mayor:66000:西區",
+        "village:2026-council-regional:66000:source:2026-mayor:66000:東區",
+        "village:2026-council-regional:66000:source:2026-mayor:66000:南區",
+        "village:2026-council-regional:66000:source:2026-mayor:66000:太平區",
+        "village:2026-council-regional:66000:source:2026-mayor:66000:大里區",
+        "village:2026-council-regional:66000:source:2026-mayor:66000:霧峰區",
+        "village:2026-council-regional:66000:source:2026-mayor:66000:東勢區",
+        "village:2026-council-regional:66000:source:2026-mayor:66000:石岡區",
+        "village:2026-council-regional:66000:source:2026-mayor:66000:新社區",
+        "village:2026-council-regional:66000:source:2026-mayor:66000:和平區"
       ],
       "remaining": [
-        "四个源验证及地理任务仍待核；地方选委会与官方中央表为同一官方来源体系，不能记作政大、TaiwanVotes互证。",
-        "未核定本批投开票所选举当届的全部辖邻和村里法定边界；不另发布逐所数据，不改任何村里票、地图或别的票种。"
+        "台中第4区法院重计逐所原件未取得：原开票160所、1,440票格分开保留，不写入重计数据，也不反推逐所差额。",
+        "此次只验收已上线的23,758逐所票格、5,780所×票种及四项统计；不认定其为独立三源、当届辖里或法定村里边界已经完成。"
       ],
       "dependencies": [
         {
@@ -14831,47 +15022,62 @@
         },
         {
           "kind": "production",
-          "path": "assets/village-precincts/2020-president-regional.json",
-          "blob": "4464bc0b056477d98c91a91fcc64f50cc2fe034c"
+          "path": "assets/village-precincts/2026-council-intake.json",
+          "blob": "c2850316479f62853c54be388db521aa444692da"
         },
         {
           "kind": "production",
-          "path": "assets/historical-election-returns/2020-penghu-legislative-regional.json",
-          "blob": "bb30e124fb8938e43434f3d59a97d8c56bcfbd99"
+          "path": "assets/village-precincts/2026-council-regional.json",
+          "blob": "ac382753f05456a66bb72f3042b8022c8368d5dd"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-plains.json",
+          "blob": "f7af696e4f17acad8227fcef6578ca215ecb9f8f"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-mountain.json",
+          "blob": "dbe70d913b94d3e96cc98af3c53a2599b007a71d"
         },
         {
           "kind": "evidence",
-          "path": "sources/history-expansion/research/2020-penghu-local-election-night/original/president.pdf",
-          "blob": "1cc3f7c886126019536620a61c6fd77c228b4a34"
+          "path": "sources/history-expansion/research/2026-taichung-council-precinct-votes/intake-csv.tar.gz",
+          "blob": "0f96e85be40a91862e41fb896305d31f7ad88192"
         },
         {
           "kind": "evidence",
-          "path": "sources/history-expansion/research/2020-penghu-local-election-night/original/regional.pdf",
-          "blob": "9459203043e0216eef8fdd81d6da5e471e6337aa"
+          "path": "sources/history-expansion/research/2026-taichung-council-precinct-votes/cec-66000-council.xls.gz",
+          "blob": "2c9f7dff35fe5042e48815b9a3622a756d11fcae"
         },
         {
           "kind": "evidence",
-          "path": "sources/history-expansion/research/2020-penghu-local-election-night/verify-published.py",
-          "blob": "89adc9123e895f3b8611443db1270aaba2769e34"
+          "path": "sources/history-expansion/research/2026-taichung-council-precinct-votes/intake-manifest.json",
+          "blob": "597ea0c1388e691503932641ed31a5d3f7c40354"
         },
         {
           "kind": "evidence",
-          "path": "sources/history-expansion/research/2020-penghu-local-election-night/research-package.json",
-          "blob": "bcfd07f45647d4531169701430ba66a50fcda28f"
-        },
-        {
-          "kind": "runtime",
-          "path": "history-legislative.js",
-          "blob": "c10d042f480f738be74a78211390c04540a4ab55"
+          "path": "sources/history-expansion/research/2026-taichung-council-precinct-votes/research-package.json",
+          "blob": "ace1ca8ffd8411c2c77b9441277ea7ace11c215f"
         },
         {
           "kind": "audit",
-          "path": "reports/pr-backlog/20261221-379-formal-scope-replay.json",
-          "blob": "4e4955627a894d15bd7f0f536cea1066c8cc8490"
+          "path": "reports/pr-backlog/20261221-899-replay/verify_899.py",
+          "blob": "dced2ba250a9a97af4541ff43c0eefff3ac2cbe2"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261221-899-replay/proof.json",
+          "blob": "9b9ee644df9ba5f08b38d458d9f9a6469c7ba5db"
+        },
+        {
+          "kind": "runtime",
+          "path": "scripts/build_village_2026_precincts.py",
+          "blob": "ea99e323d86f353b58fe672fb65622d24efbff78"
         }
       ],
       "exclusions": [
-        "不以同一官方源称三源独立。不重录714票格、952统计，不改变原统计层级、当届边界、地图或阶段进度。"
+        "无新增正式票数、统计或地图；不拆合报，不冻结或关闭PR，不改任务库状态。"
       ]
     }
   ],
