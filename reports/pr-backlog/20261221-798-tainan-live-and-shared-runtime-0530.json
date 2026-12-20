@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "main": "ee5e5a8699bc67eb493d709fe433a0199f6a4a65",
+  "scope": "partial; no research closure or freeze",
+  "taiwanCECRevision": {
+    "releasePR": 1192,
+    "releaseHead": "72b786241660f538992a568cac4743d10a4e9021",
+    "mergeSha": "ee5e5a8699bc67eb493d709fe433a0199f6a4a65",
+    "regressionRun": 50682236016,
+    "visualRun": 50682235974,
+    "pagesRun": 50683417620,
+    "verifyLiveRun": 50683419329
+  },
+  "independentPublicExactFiles": 13,
+  "verifyLiveExactFiles": 19,
+  "independentLiveBrowser": "Tainan mountain: 420 reviewed shapes, no 0423 assignment, keyboard interaction",
+  "criteria": "台北地图及桃园候选仅以精确县市、选举、票种入场，不改变既有高雄两个票种、一般选区或台南山地统计与几何归属",
+  "unaffectedTests": [
+    "council-reporting-tainan-798-mountain.test.cjs",
+    "council-reporting-kaohsiung-803-mountain.test.cjs",
+    "council-reporting-kaohsiung-803-plains.test.cjs",
+    "kaohsiung-2026-admin-event-addendum.test.cjs",
+    "Tainan/Kaohsiung two ballots actual Chromium"
+  ],
+  "issues": [
+    {
+      "n": 798,
+      "head": "8e4fd2c9492234c616ea66a7ebbeb5b1f9bc1492",
+      "affected": [
+        {
+          "path": "assets/village-elections/manifest.json",
+          "before": "04fb50cf4cffc6f0e7e190e2d84cca38706387a7",
+          "after": "c42da3fca14e6b4de6c6741c417a88db14592a3f"
+        },
+        {
+          "path": "history-villages.js",
+          "before": "9ff4037225853d849309f3bed6f50087649e9bcf",
+          "after": "6dba318472ed70c01b682c8855dc39ec04657365"
+        },
+        {
+          "path": "history-village-core.js",
+          "before": "ef3fafa4207f1ad394198a45ab0e5cfbbe5f95be",
+          "after": "82815db5df695631457300a33c2370a5b91525b9"
+        },
+        {
+          "path": "scripts/council-reporting-unit-audit.cjs",
+          "before": "ac71822f467ebfaac80eb71f1570ee5c57769c1d",
+          "after": "dee66251ff6ab41b92fe0ce8b1029f7146f8ab15"
+        },
+        {
+          "path": "scripts/council-reporting-tainan-828-positive-audit.cjs",
+          "before": "76340dc0b8398c9f38e0ce9c93627f55ddd21c93",
+          "after": "b7691ec67f4b36ddfb11cc417e9a38fe2f587792"
+        }
+      ]
+    },
+    {
+      "n": 803,
+      "head": "facf1fb060fdb848ecea84e56e612ff4a3b379ca",
+      "affected": [
+        {
+          "path": "history-village-core.js",
+          "before": "ef3fafa4207f1ad394198a45ab0e5cfbbe5f95be",
+          "after": "82815db5df695631457300a33c2370a5b91525b9"
+        },
+        {
+          "path": "history-villages.js",
+          "before": "9ff4037225853d849309f3bed6f50087649e9bcf",
+          "after": "6dba318472ed70c01b682c8855dc39ec04657365"
+        }
+      ]
+    },
+    {
+      "n": 889,
+      "head": "05d75c5fcd225ccbc9a9238dbdfda2879ae57f15",
+      "affected": [
+        {
+          "path": "history-villages.js",
+          "before": "9ff4037225853d849309f3bed6f50087649e9bcf",
+          "after": "6dba318472ed70c01b682c8855dc39ec04657365"
+        },
+        {
+          "path": "history-village-core.js",
+          "before": "ef3fafa4207f1ad394198a45ab0e5cfbbe5f95be",
+          "after": "82815db5df695631457300a33c2370a5b91525b9"
+        }
+      ]
+    }
+  ],
+  "taipeiReferenceOnly": {
+    "plains": 436,
+    "mountain": 430,
+    "combined": 19
+  },
+  "taoyuanCandidateOnly": {
+    "units": 788,
+    "counts": [
+      5444,
+      3152
+    ],
+    "archiveRetained": 269
+  },
+  "tainanAccepted": {
+    "units": 463,
+    "candidateCells": 926,
+    "statistics": 1852,
+    "referenceShapes": 420,
+    "archiveOnlyRows": 125,
+    "legalScopeUnresolvedValidVotes": 37,
+    "station0423NotAdopted": 3,
+    "oldPlainsScopePreserved": true
+  },
+  "productionEvidence": {
+    "assets/village-elections/2026-council-mountain/67000.json": "40b788d50347c31861431689912b5a08b684280d",
+    "assets/village-precincts/2026-council-reporting-67000-mountain-positive-originals.json": "760e6ac527a1829ebba83a03a2e59a24ba0f0057",
+    "assets/village-precincts/2026-council-mountain.json": "dbe70d913b94d3e96cc98af3c53a2599b007a71d",
+    "sources/villages/tainan-2026-indigenous-mountain/witness.json": "baed2b30cf73e7e7d5acd342312614676da7c0c4",
+    "sources/villages/tainan-2026-indigenous-mountain/nlsc-reference-proof.json": "107bd65cd43e12f137ec578a88c06feaf26203a6"
+  }
+}

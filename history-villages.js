@@ -200,6 +200,17 @@ function drawContent(){if(!host||!context||!document.body.classList.contains('vi
   const scope=note('台南山地原住民议员：下表仅含已逐项核对的 463 个原列单位。另有 125 组原印统计保留在数据完整度，不与下表重复计数。麻豆区 0423 所保留原印口径，不将 3 张有效票分给中兴里或兴农里。仅 420 个独立单位可用 2026-11-26 图资参考着色，非投票日法定边界；43 组合报仍只列票表。');
   scope.id='villageTainanMountain798Scope';host.append(scope);
  }
+ const scopedTaipei=[...(loaded.shards||[]),...(loaded.panels||[]).flatMap(p=>p.data?.shards||[])].some(s=>s.countyCode==='63000'&&s.year===2026&&s.office==='council'&&/^tp786-(plains|mountain)-nlsc-single-village$/.test(s.scopedReference?.kind||''));
+ if(scopedTaipei){
+  const scope=note('台北平地与山地少数民族议员的单里地图分别使用 2026-11-26 参考图资，非投票日法定边界。原表合报只列票表，不拆分票数、不着色。');
+  scope.id='villageTaipei786ReferenceScope';host.append(scope);
+ }
+ const scopesTaoyuan=[...(loaded.shards||[]),...(loaded.panels||[]).flatMap(p=>p.data?.shards||[])].filter(s=>s.countyCode==='68000'&&s.year===2026&&s.office==='council'&&/^ty790_(plains|mountain)_disjoint_from_original_reporting$/.test(s.coverageScope||''));
+ if(scopesTaoyuan.length){
+  const breakdown=[...new Set(scopesTaoyuan.map(s=>s.ballot==='plains'?'平地430组；另有99组留存原印档案':'山地358组；另有170组留存原印档案'))].join('；');
+  const scope=note('桃园少数民族议员：'+breakdown+'。这里只列本批可核的村里资料，不是全选区合计；合报不拆，待核辖里不分配，不生成村里地图。');
+  scope.id='villageTaoyuan790Scope';host.append(scope);
+ }
  if(d.ballot!=='all'&&d.coverage?.status==='partial'){const status=note((d.office==='council'?officeLabel(d)+'。':'')+'本数据集仅收录 '+d.counties.map(c=>c.name).join('、')+'（'+d.coverage.includedCounties+'/'+d.coverage.expectedCounties+' 县市）；其余县市待核。全部地区表示已收录范围，不代表全台完整结果。');status.id='villagePartialCoverage';host.append(status)}
 
  const eligible=units.filter(u=>!state.district||u.districtCode===state.district);
