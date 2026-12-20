@@ -1,0 +1,5 @@
+# 大安／中坜历史参考地图，及新竹两乡镇部分村里原表
+
+- 2009 大安第 6 区 53 个几何与当届表9记录的历史里码和原名逐一相同。已正式票表不改。2010 桃园第 3 区中坜市只展示当届范围内的73里：[初始公告](https://web.cec.gov.tw/api/file/bf2ad3fb-c7b3-4f00-bba5-6d6019a6910b.pdf#page=154) 69里、[补充公告](https://web.cec.gov.tw/api/file/bf2ad3fb-c7b3-4f00-bba5-6d6019a6910b.pdf#page=158) 四个拆分里，法定外围不变。中坜官码对照逐里通过，[户政司原件页](https://www.ris.gov.tw/documents/data/8/4/10617adb-a896-482a-abd9-7a428884f4b6.pdf#page=3)；以当届旧码显示，不把其余12里加进。两个参考图层均非投票日法定界线；票数与正式选区对账但不改变任何得票。
+- 2010 新竹补选竹东和北埔原先整体隔离。逐所复验当届中选会[表8](https://web.cec.gov.tw/api/file/23dce3e8-bf89-446c-b96d-637d40d3d44f.pdf)345条与中选会[结构化档案](https://data.gov.tw/dataset/13119)的当届票数、投票统计及所属行政区，对照原印分组和小计。现新增竹东23里、北埔8村的确切票值（62格、124项统计）；原先153行不变，不宣称已补全、地理可用或已无缺失。083–088、103–105、310保留原标签和整组对账，不修写未证实造字。原件确为「上捷里」，与同所编号在数字档及相邻届次所登记之户政字形不一致，等当届名册；另两处模糊字样也保持隔离。此处不把2009定期选举用来推票或替代当届分组。
+- 在含原始参考图（63000.json、68000.json、towns.json）、两个当届公报、户政码表及其 pdftotext -layout 文本的输入目录运行 `/usr/bin/python3 replay-city-previews.py REPO`，对照 maps proof；再用 `python hsinchu-check.py REPO CEC_ZIP PRIOR_PUBLIC_HSINCHU_153_JSON OUTPUT` 重放结构化档，对照 hsinchu-proof 的来源指纹和完整单位，保留三处争议。

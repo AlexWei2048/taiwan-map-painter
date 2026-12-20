@@ -8,11 +8,19 @@ const js=path=>require('../'+path);
 test('2010 Hsinchu only exposes independently replayed villages, not held town totals as villages',()=>{
  const id='by:legislative:2010-02-27:新竹县:all';
  const c=get(id),spec=printed.additionalSpecs[id];
- a.ok(spec?.excluded?.length===74);
+ a.deepEqual(spec?.excluded,['083','084','085','086','087','088','103','104','105','310']);
  const d=js(spec.file), archive=js(spec.archive), out=printed.verify(c,d,archive);
- a.equal(out.units,153);a.equal(out.voteCells,306);a.equal(out.statisticsFields,612);
+ a.equal(out.units,184);a.equal(out.voteCells,368);a.equal(out.statisticsFields,736);
  a.equal(out.mapRenderable,false);a.equal(out.partialCoverage,true);a.deepEqual(out.fields,[]);
- a.ok(d.units.every(x=>!['竹東鎮','北埔鄉'].includes(x.townNameAsPrinted)));
+ const held=new Set(spec.excluded);
+ a.ok(d.units.every(x=>x.originalRowReferences.every(r=>!held.has(r.id))));
+ for(const [town,n] of [['竹東鎮',23],['北埔鄉',8]]){
+  const rows=d.units.filter(x=>x.townNameAsPrinted===town);
+  const subtotal=c.town_results.find(x=>x.name===town);
+  a.equal(rows.length,n);
+  a.ok(rows.every(x=>x.villageNameAsPrinted!==town&&x.turnout.valid<subtotal.turnout.valid));
+  a.ok(rows.reduce((sum,r)=>sum+r.turnout.valid,0)<subtotal.turnout.valid);
+ }
  const broken=structuredClone(d);
  broken.units[0].originalRowReferences.push({id:'083',pdfPage:4});
  a.throws(()=>printed.verify(c,broken,archive),/唯一引用/);

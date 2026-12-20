@@ -1,0 +1,415 @@
+{
+  "scope": "All village rows must match the original data and full legal contest scope from each original CEC notice; historical reference geometries are not certified electoral boundaries.",
+  "geography": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012",
+  "geometryVersion": "10012（2011年12月参考版）",
+  "electionDayLegalBoundary": false,
+  "townsSHA256": "47401a0d6a2c9e3a9de62328950ebeefd0f3e762cdb94031ba51dd875a1e52a4",
+  "risOfficialTransitionTableSha256": "65ba2bd7826e724423771b52278f52b99c289dc9a5aaedc38723957eb7cd990a",
+  "zhongliScopeSHA256": "e725ac9d5ef4520398c171d0a822a206c4d07443e0750c09c2c114d0271a75f7",
+  "contests": {
+    "63000": {
+      "contestId": "by:legislative:2009-03-28:台北市:6",
+      "legalScope": "https://web.cec.gov.tw/api/file/34676d00-ee15-451a-ac37-3793ad1345ac.pdf#page=1",
+      "scopePDFSha256": "5cb36c247c1ca59f4ad9d6d1f3ea0705ca6c064d67c885950a02345d48509e5f",
+      "notice": "第7屆臺北市第6選區選舉公報",
+      "townships": [
+        "大安區"
+      ],
+      "officialReturns": "2009-03-28-taipei-d6-village-results.json",
+      "returnsSHA256": "9e79806a24e4d5282c37114d06d497f3f2e31f5b0c0714d33353384f0779f14e",
+      "geometrySHA256": "942dc4a53a446b95fe411a43b2b17a4334b2421961584e20789c8c4ed91e1205",
+      "renderSHA256": "f3b9b945177f35df4f1c886c9393decc85b61b823b82a4358ef8719ab7181620",
+      "rows": 53,
+      "valid": 94186,
+      "sourceNameCorrections": [],
+      "sourceGeometryRepairs": [],
+      "roundedGeometryRepairs": [],
+      "subpixelParts": []
+    },
+    "10003": {
+      "contestId": "by:legislative:2010-02-27:桃園县:3",
+      "legalScope": "https://web.cec.gov.tw/api/file/bf2ad3fb-c7b3-4f00-bba5-6d6019a6910b.pdf#page=158",
+      "scopePDFSha256": "c5e1550eb18d6682a5ebfc2bbab2aece42719d075f31744b33069e6e16d0661e",
+      "notice": "0983100401 and 0990000003",
+      "townships": [
+        "中壢市"
+      ],
+      "officialReturns": "2010-taoyuan-d3-village-results.json",
+      "returnsSHA256": "10a5aaaa5a40c2886e72ddbf10b1137cbe9aaff764d07d1c3b1bb18a33dc49c2",
+      "geometrySHA256": "c652a60688c4a31959966678bbd4f637d97d2b583248eccb255724a77ff928c7",
+      "renderSHA256": "a4c2fa20434916c7de476c47ab9fdbeddc2826de3658a665518788dcf2adeece",
+      "rows": 73,
+      "valid": 96004,
+      "sourceNameCorrections": [
+        {
+          "reference": "68000020072",
+          "historical": "10003020072",
+          "name": "仁福里"
+        },
+        {
+          "reference": "68000020025",
+          "historical": "10003020025",
+          "name": "新興里"
+        },
+        {
+          "reference": "68000020014",
+          "historical": "10003020014",
+          "name": "新街里"
+        },
+        {
+          "reference": "68000020062",
+          "historical": "10003020062",
+          "name": "明德里"
+        },
+        {
+          "reference": "68000020016",
+          "historical": "10003020016",
+          "name": "普仁里"
+        },
+        {
+          "reference": "68000020061",
+          "historical": "10003020061",
+          "name": "普強里"
+        },
+        {
+          "reference": "68000020080",
+          "historical": "10003020080",
+          "name": "興平里"
+        },
+        {
+          "reference": "68000020045",
+          "historical": "10003020045",
+          "name": "舊明里"
+        },
+        {
+          "reference": "68000020046",
+          "historical": "10003020046",
+          "name": "芝芭里"
+        },
+        {
+          "reference": "68000020077",
+          "historical": "10003020077",
+          "name": "莊敬里"
+        },
+        {
+          "reference": "68000020033",
+          "historical": "10003020033",
+          "name": "復興里"
+        },
+        {
+          "reference": "68000020060",
+          "historical": "10003020060",
+          "name": "普忠里"
+        },
+        {
+          "reference": "68000020056",
+          "historical": "10003020056",
+          "name": "復華里"
+        },
+        {
+          "reference": "68000020069",
+          "historical": "10003020069",
+          "name": "德義里"
+        },
+        {
+          "reference": "68000020053",
+          "historical": "10003020053",
+          "name": "普慶里"
+        },
+        {
+          "reference": "68000020017",
+          "historical": "10003020017",
+          "name": "普義里"
+        },
+        {
+          "reference": "68000020047",
+          "historical": "10003020047",
+          "name": "月眉里"
+        },
+        {
+          "reference": "68000020040",
+          "historical": "10003020040",
+          "name": "中建里"
+        },
+        {
+          "reference": "68000020048",
+          "historical": "10003020048",
+          "name": "三民里"
+        },
+        {
+          "reference": "68000020021",
+          "historical": "10003020021",
+          "name": "東興里"
+        },
+        {
+          "reference": "68000020084",
+          "historical": "10003020084",
+          "name": "林森里"
+        },
+        {
+          "reference": "68000020026",
+          "historical": "10003020026",
+          "name": "中原里"
+        },
+        {
+          "reference": "68000020028",
+          "historical": "10003020028",
+          "name": "中壢里"
+        },
+        {
+          "reference": "68000020015",
+          "historical": "10003020015",
+          "name": "中央里"
+        },
+        {
+          "reference": "68000020066",
+          "historical": "10003020066",
+          "name": "正義里"
+        },
+        {
+          "reference": "68000020031",
+          "historical": "10003020031",
+          "name": "水尾里"
+        },
+        {
+          "reference": "68000020041",
+          "historical": "10003020041",
+          "name": "興南里"
+        },
+        {
+          "reference": "68000020054",
+          "historical": "10003020054",
+          "name": "興和里"
+        },
+        {
+          "reference": "68000020035",
+          "historical": "10003020035",
+          "name": "興國里"
+        },
+        {
+          "reference": "68000020004",
+          "historical": "10003020004",
+          "name": "永興里"
+        },
+        {
+          "reference": "68000020022",
+          "historical": "10003020022",
+          "name": "洽溪里"
+        },
+        {
+          "reference": "68000020038",
+          "historical": "10003020038",
+          "name": "石頭里"
+        },
+        {
+          "reference": "68000020055",
+          "historical": "10003020055",
+          "name": "永光里"
+        },
+        {
+          "reference": "68000020074",
+          "historical": "10003020074",
+          "name": "永福里"
+        },
+        {
+          "reference": "68000020076",
+          "historical": "10003020076",
+          "name": "華愛里"
+        },
+        {
+          "reference": "68000020043",
+          "historical": "10003020043",
+          "name": "過嶺里"
+        },
+        {
+          "reference": "68000020085",
+          "historical": "10003020085",
+          "name": "金華里"
+        },
+        {
+          "reference": "68000020032",
+          "historical": "10003020032",
+          "name": "青埔里"
+        },
+        {
+          "reference": "68000020008",
+          "historical": "10003020008",
+          "name": "自立里"
+        },
+        {
+          "reference": "68000020058",
+          "historical": "10003020058",
+          "name": "福德里"
+        },
+        {
+          "reference": "68000020083",
+          "historical": "10003020083",
+          "name": "自信里"
+        },
+        {
+          "reference": "68000020078",
+          "historical": "10003020078",
+          "name": "自治里"
+        },
+        {
+          "reference": "68000020063",
+          "historical": "10003020063",
+          "name": "至善里"
+        },
+        {
+          "reference": "68000020042",
+          "historical": "10003020042",
+          "name": "後寮里"
+        },
+        {
+          "reference": "68000020029",
+          "historical": "10003020029",
+          "name": "龍岡里"
+        },
+        {
+          "reference": "68000020001",
+          "historical": "10003020001",
+          "name": "龍平里"
+        },
+        {
+          "reference": "68000020057",
+          "historical": "10003020057",
+          "name": "忠孝里"
+        },
+        {
+          "reference": "68000020036",
+          "historical": "10003020036",
+          "name": "忠福里"
+        },
+        {
+          "reference": "68000020050",
+          "historical": "10003020050",
+          "name": "中榮里"
+        },
+        {
+          "reference": "68000020012",
+          "historical": "10003020012",
+          "name": "仁美里"
+        },
+        {
+          "reference": "68000020070",
+          "historical": "10003020070",
+          "name": "仁義里"
+        },
+        {
+          "reference": "68000020065",
+          "historical": "10003020065",
+          "name": "龍德里"
+        },
+        {
+          "reference": "68000020082",
+          "historical": "10003020082",
+          "name": "龍慈里"
+        },
+        {
+          "reference": "68000020002",
+          "historical": "10003020002",
+          "name": "龍昌里"
+        },
+        {
+          "reference": "68000020081",
+          "historical": "10003020081",
+          "name": "中興里"
+        },
+        {
+          "reference": "68000020044",
+          "historical": "10003020044",
+          "name": "五權里"
+        },
+        {
+          "reference": "68000020064",
+          "historical": "10003020064",
+          "name": "五福里"
+        },
+        {
+          "reference": "68000020018",
+          "historical": "10003020018",
+          "name": "忠義里"
+        },
+        {
+          "reference": "68000020006",
+          "historical": "10003020006",
+          "name": "成功里"
+        },
+        {
+          "reference": "68000020037",
+          "historical": "10003020037",
+          "name": "信義里"
+        },
+        {
+          "reference": "68000020039",
+          "historical": "10003020039",
+          "name": "龍東里"
+        },
+        {
+          "reference": "68000020079",
+          "historical": "10003020079",
+          "name": "健行里"
+        },
+        {
+          "reference": "68000020007",
+          "historical": "10003020007",
+          "name": "光明里"
+        },
+        {
+          "reference": "68000020051",
+          "historical": "10003020051",
+          "name": "內厝里"
+        },
+        {
+          "reference": "68000020011",
+          "historical": "10003020011",
+          "name": "龍興里"
+        },
+        {
+          "reference": "68000020052",
+          "historical": "10003020052",
+          "name": "振興里"
+        },
+        {
+          "reference": "68000020059",
+          "historical": "10003020059",
+          "name": "和平里"
+        },
+        {
+          "reference": "68000020049",
+          "historical": "10003020049",
+          "name": "山東里"
+        },
+        {
+          "reference": "68000020005",
+          "historical": "10003020005",
+          "name": "內壢里"
+        },
+        {
+          "reference": "68000020034",
+          "historical": "10003020034",
+          "name": "文化里"
+        },
+        {
+          "reference": "68000020024",
+          "historical": "10003020024",
+          "name": "新明里"
+        },
+        {
+          "reference": "68000020027",
+          "historical": "10003020027",
+          "name": "內定里"
+        },
+        {
+          "reference": "68000020073",
+          "historical": "10003020073",
+          "name": "幸福里"
+        }
+      ],
+      "sourceGeometryRepairs": [],
+      "roundedGeometryRepairs": [],
+      "subpixelParts": []
+    }
+  }
+}
