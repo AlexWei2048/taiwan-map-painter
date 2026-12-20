@@ -1,0 +1,1800 @@
+{
+  "schemaVersion": 1,
+  "nature": "by-election",
+  "ballot": "regional",
+  "office": "legislative",
+  "publicationStatus": "official-cec-database-village-results",
+  "contestId": "by:legislative:2011-03-05:高雄市:4",
+  "date": "2011-03-05",
+  "scope": "official-cec-database-village-results",
+  "mapRenderable": false,
+  "source": {
+    "url": "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
+    "sha256": "84740535b1f4a9a8fec8ebfe8f7577889837b7639cd7f5e40ef8826c6ab2f69a",
+    "license": "https://data.gov.tw/license",
+    "name": "中央選舉委員會 選舉資料庫（含選舉區資料）",
+    "members": [
+      {
+        "file": "elbase.csv",
+        "member": "votedata/votedata/voteData/立委補選/高雄市4/elbase.csv",
+        "sha256": "b356507fd97bed6dfb98cf134183841d083febfa8ae7a4ce6c10a6bef933260b"
+      },
+      {
+        "file": "elctks.csv",
+        "member": "votedata/votedata/voteData/立委補選/高雄市4/elctks.csv",
+        "sha256": "8e4ee3207ca9a9caf8c68cd6b9e8eeb8b4e7fee25b80802b5047ed492e82bdcc"
+      },
+      {
+        "file": "elprof.csv",
+        "member": "votedata/votedata/voteData/立委補選/高雄市4/elprof.csv",
+        "sha256": "9025707e4b1e06643df353f8d3e054145e582637bf08ca9688aa0ef054d09fda"
+      },
+      {
+        "file": "elcand.csv",
+        "member": "votedata/votedata/voteData/立委補選/高雄市4/elcand.csv",
+        "sha256": "4339be63297f0c70eea687fcb2b9121e4938629d6eeb2939887892a487005935"
+      }
+    ],
+    "catalog": "https://data.gov.tw/dataset/13119"
+  },
+  "correctionEvidence": {
+    "source": "https://web.cec.gov.tw/api/file/441811e8-6284-4bc9-9280-5f8d6b95be42.pdf",
+    "sha256": "f677ed538f7828f4e8c31e981f3fb39866da8fbb4581329e35171bab03724b9d",
+    "proofPhysicalPage": 5,
+    "glyphResolution": {
+      "town": "鳥松區",
+      "raw": "埔里",
+      "resolved": "坔埔里",
+      "stations": [
+        61,
+        62,
+        63
+      ],
+      "rule": "original notice jurisdiction column, not address"
+    },
+    "checkedTownRows": {
+      "仁武區": 16,
+      "鳥松區": 7,
+      "大寮區": 25,
+      "林園區": 24
+    },
+    "registrationProof": [
+      {
+        "town": "仁武區",
+        "reported": [
+          55694,
+          44,
+          1,
+          44
+        ],
+        "observed": [
+          55694,
+          44,
+          1,
+          44
+        ],
+        "contiguous": true
+      },
+      {
+        "town": "鳥松區",
+        "reported": [
+          34556,
+          28,
+          45,
+          72
+        ],
+        "observed": [
+          34556,
+          28,
+          45,
+          72
+        ],
+        "contiguous": true
+      },
+      {
+        "town": "大寮區",
+        "reported": [
+          85034,
+          81,
+          73,
+          153
+        ],
+        "observed": [
+          85034,
+          81,
+          73,
+          153
+        ],
+        "contiguous": true
+      },
+      {
+        "town": "林園區",
+        "reported": [
+          53521,
+          51,
+          154,
+          204
+        ],
+        "observed": [
+          53521,
+          51,
+          154,
+          204
+        ],
+        "contiguous": true
+      }
+    ]
+  },
+  "ballotOrder": [
+    {
+      "number": 1,
+      "name": "徐慶煌"
+    },
+    {
+      "number": 2,
+      "name": "林岱樺"
+    }
+  ],
+  "units": [
+    {
+      "townNameAsPrinted": "仁武區",
+      "villageNameAsPrinted": "大灣里",
+      "rawTownName": "仁武區",
+      "rawVillageName": "大灣里",
+      "sourceKey": [
+        "05",
+        "000",
+        "04",
+        "001",
+        "0001"
+      ],
+      "ballotVotes": [
+        154,
+        658
+      ],
+      "turnout": {
+        "valid": 812,
+        "invalid": 6,
+        "ballots": 818,
+        "electorate": 2749
+      }
+    },
+    {
+      "townNameAsPrinted": "仁武區",
+      "villageNameAsPrinted": "灣內里",
+      "rawTownName": "仁武區",
+      "rawVillageName": "灣內里",
+      "sourceKey": [
+        "05",
+        "000",
+        "04",
+        "001",
+        "0002"
+      ],
+      "ballotVotes": [
+        262,
+        1108
+      ],
+      "turnout": {
+        "valid": 1370,
+        "invalid": 7,
+        "ballots": 1377,
+        "electorate": 4508
+      }
+    },
+    {
+      "townNameAsPrinted": "仁武區",
+      "villageNameAsPrinted": "考潭里",
+      "rawTownName": "仁武區",
+      "rawVillageName": "考潭里",
+      "sourceKey": [
+        "05",
+        "000",
+        "04",
+        "001",
+        "0003"
+      ],
+      "ballotVotes": [
+        300,
+        598
+      ],
+      "turnout": {
+        "valid": 898,
+        "invalid": 2,
+        "ballots": 900,
+        "electorate": 2380
+      }
+    },
+    {
+      "townNameAsPrinted": "仁武區",
+      "villageNameAsPrinted": "烏林里",
+      "rawTownName": "仁武區",
+      "rawVillageName": "烏林里",
+      "sourceKey": [
+        "05",
+        "000",
+        "04",
+        "001",
+        "0004"
+      ],
+      "ballotVotes": [
+        378,
+        720
+      ],
+      "turnout": {
+        "valid": 1098,
+        "invalid": 7,
+        "ballots": 1105,
+        "electorate": 3393
+      }
+    },
+    {
+      "townNameAsPrinted": "仁武區",
+      "villageNameAsPrinted": "仁福里",
+      "rawTownName": "仁武區",
+      "rawVillageName": "仁福里",
+      "sourceKey": [
+        "05",
+        "000",
+        "04",
+        "001",
+        "0005"
+      ],
+      "ballotVotes": [
+        43,
+        196
+      ],
+      "turnout": {
+        "valid": 239,
+        "invalid": 1,
+        "ballots": 240,
+        "electorate": 750
+      }
+    },
+    {
+      "townNameAsPrinted": "仁武區",
+      "villageNameAsPrinted": "仁武里",
+      "rawTownName": "仁武區",
+      "rawVillageName": "仁武里",
+      "sourceKey": [
+        "05",
+        "000",
+        "04",
+        "001",
+        "0006"
+      ],
+      "ballotVotes": [
+        311,
+        1256
+      ],
+      "turnout": {
+        "valid": 1567,
+        "invalid": 10,
+        "ballots": 1577,
+        "electorate": 4675
+      }
+    },
+    {
+      "townNameAsPrinted": "仁武區",
+      "villageNameAsPrinted": "文武里",
+      "rawTownName": "仁武區",
+      "rawVillageName": "文武里",
+      "sourceKey": [
+        "05",
+        "000",
+        "04",
+        "001",
+        "0007"
+      ],
+      "ballotVotes": [
+        445,
+        1695
+      ],
+      "turnout": {
+        "valid": 2140,
+        "invalid": 20,
+        "ballots": 2160,
+        "electorate": 7157
+      }
+    },
+    {
+      "townNameAsPrinted": "仁武區",
+      "villageNameAsPrinted": "竹後里",
+      "rawTownName": "仁武區",
+      "rawVillageName": "竹後里",
+      "sourceKey": [
+        "05",
+        "000",
+        "04",
+        "001",
+        "0008"
+      ],
+      "ballotVotes": [
+        147,
+        749
+      ],
+      "turnout": {
+        "valid": 896,
+        "invalid": 4,
+        "ballots": 900,
+        "electorate": 2065
+      }
+    },
+    {
+      "townNameAsPrinted": "仁武區",
+      "villageNameAsPrinted": "八卦里",
+      "rawTownName": "仁武區",
+      "rawVillageName": "八卦里",
+      "sourceKey": [
+        "05",
+        "000",
+        "04",
+        "001",
+        "0009"
+      ],
+      "ballotVotes": [
+        804,
+        2044
+      ],
+      "turnout": {
+        "valid": 2848,
+        "invalid": 7,
+        "ballots": 2855,
+        "electorate": 11049
+      }
+    },
+    {
+      "townNameAsPrinted": "仁武區",
+      "villageNameAsPrinted": "高楠里",
+      "rawTownName": "仁武區",
+      "rawVillageName": "高楠里",
+      "sourceKey": [
+        "05",
+        "000",
+        "04",
+        "001",
+        "0010"
+      ],
+      "ballotVotes": [
+        159,
+        459
+      ],
+      "turnout": {
+        "valid": 618,
+        "invalid": 5,
+        "ballots": 623,
+        "electorate": 1619
+      }
+    },
+    {
+      "townNameAsPrinted": "仁武區",
+      "villageNameAsPrinted": "後安里",
+      "rawTownName": "仁武區",
+      "rawVillageName": "後安里",
+      "sourceKey": [
+        "05",
+        "000",
+        "04",
+        "001",
+        "0011"
+      ],
+      "ballotVotes": [
+        154,
+        625
+      ],
+      "turnout": {
+        "valid": 779,
+        "invalid": 3,
+        "ballots": 782,
+        "electorate": 2248
+      }
+    },
+    {
+      "townNameAsPrinted": "仁武區",
+      "villageNameAsPrinted": "中華里",
+      "rawTownName": "仁武區",
+      "rawVillageName": "中華里",
+      "sourceKey": [
+        "05",
+        "000",
+        "04",
+        "001",
+        "0012"
+      ],
+      "ballotVotes": [
+        186,
+        348
+      ],
+      "turnout": {
+        "valid": 534,
+        "invalid": 9,
+        "ballots": 543,
+        "electorate": 1396
+      }
+    },
+    {
+      "townNameAsPrinted": "仁武區",
+      "villageNameAsPrinted": "五和里",
+      "rawTownName": "仁武區",
+      "rawVillageName": "五和里",
+      "sourceKey": [
+        "05",
+        "000",
+        "04",
+        "001",
+        "0013"
+      ],
+      "ballotVotes": [
+        219,
+        634
+      ],
+      "turnout": {
+        "valid": 853,
+        "invalid": 7,
+        "ballots": 860,
+        "electorate": 3067
+      }
+    },
+    {
+      "townNameAsPrinted": "仁武區",
+      "villageNameAsPrinted": "仁和里",
+      "rawTownName": "仁武區",
+      "rawVillageName": "仁和里",
+      "sourceKey": [
+        "05",
+        "000",
+        "04",
+        "001",
+        "0014"
+      ],
+      "ballotVotes": [
+        195,
+        683
+      ],
+      "turnout": {
+        "valid": 878,
+        "invalid": 0,
+        "ballots": 878,
+        "electorate": 2950
+      }
+    },
+    {
+      "townNameAsPrinted": "仁武區",
+      "villageNameAsPrinted": "赤山里",
+      "rawTownName": "仁武區",
+      "rawVillageName": "赤山里",
+      "sourceKey": [
+        "05",
+        "000",
+        "04",
+        "001",
+        "0015"
+      ],
+      "ballotVotes": [
+        269,
+        903
+      ],
+      "turnout": {
+        "valid": 1172,
+        "invalid": 2,
+        "ballots": 1174,
+        "electorate": 4025
+      }
+    },
+    {
+      "townNameAsPrinted": "仁武區",
+      "villageNameAsPrinted": "仁慈里",
+      "rawTownName": "仁武區",
+      "rawVillageName": "仁慈里",
+      "sourceKey": [
+        "05",
+        "000",
+        "04",
+        "001",
+        "0016"
+      ],
+      "ballotVotes": [
+        160,
+        408
+      ],
+      "turnout": {
+        "valid": 568,
+        "invalid": 4,
+        "ballots": 572,
+        "electorate": 1663
+      }
+    },
+    {
+      "townNameAsPrinted": "鳥松區",
+      "villageNameAsPrinted": "鳥松里",
+      "rawTownName": "鳥松區",
+      "rawVillageName": "鳥松里",
+      "sourceKey": [
+        "05",
+        "000",
+        "04",
+        "002",
+        "0017"
+      ],
+      "ballotVotes": [
+        813,
+        1798
+      ],
+      "turnout": {
+        "valid": 2611,
+        "invalid": 17,
+        "ballots": 2628,
+        "electorate": 8923
+      }
+    },
+    {
+      "townNameAsPrinted": "鳥松區",
+      "villageNameAsPrinted": "夢裡里",
+      "rawTownName": "鳥松區",
+      "rawVillageName": "夢裡里",
+      "sourceKey": [
+        "05",
+        "000",
+        "04",
+        "002",
+        "0018"
+      ],
+      "ballotVotes": [
+        354,
+        843
+      ],
+      "turnout": {
+        "valid": 1197,
+        "invalid": 13,
+        "ballots": 1210,
+        "electorate": 3843
+      }
+    },
+    {
+      "townNameAsPrinted": "鳥松區",
+      "villageNameAsPrinted": "大華里",
+      "rawTownName": "鳥松區",
+      "rawVillageName": "大華里",
+      "sourceKey": [
+        "05",
+        "000",
+        "04",
+        "002",
+        "0019"
+      ],
+      "ballotVotes": [
+        845,
+        1816
+      ],
+      "turnout": {
+        "valid": 2661,
+        "invalid": 16,
+        "ballots": 2677,
+        "electorate": 8513
+      }
+    },
+    {
+      "townNameAsPrinted": "鳥松區",
+      "villageNameAsPrinted": "坔埔里",
+      "rawTownName": "鳥松區",
+      "rawVillageName": "埔里",
+      "sourceKey": [
+        "05",
+        "000",
+        "04",
+        "002",
+        "0020"
+      ],
+      "ballotVotes": [
+        268,
+        898
+      ],
+      "turnout": {
+        "valid": 1166,
+        "invalid": 9,
+        "ballots": 1175,
+        "electorate": 3238
+      }
+    },
+    {
+      "townNameAsPrinted": "鳥松區",
+      "villageNameAsPrinted": "仁美里",
+      "rawTownName": "鳥松區",
+      "rawVillageName": "仁美里",
+      "sourceKey": [
+        "05",
+        "000",
+        "04",
+        "002",
+        "0021"
+      ],
+      "ballotVotes": [
+        514,
+        1581
+      ],
+      "turnout": {
+        "valid": 2095,
+        "invalid": 11,
+        "ballots": 2106,
+        "electorate": 5871
+      }
+    },
+    {
+      "townNameAsPrinted": "鳥松區",
+      "villageNameAsPrinted": "大竹里",
+      "rawTownName": "鳥松區",
+      "rawVillageName": "大竹里",
+      "sourceKey": [
+        "05",
+        "000",
+        "04",
+        "002",
+        "0022"
+      ],
+      "ballotVotes": [
+        79,
+        221
+      ],
+      "turnout": {
+        "valid": 300,
+        "invalid": 5,
+        "ballots": 305,
+        "electorate": 642
+      }
+    },
+    {
+      "townNameAsPrinted": "鳥松區",
+      "villageNameAsPrinted": "華美里",
+      "rawTownName": "鳥松區",
+      "rawVillageName": "華美里",
+      "sourceKey": [
+        "05",
+        "000",
+        "04",
+        "002",
+        "0023"
+      ],
+      "ballotVotes": [
+        415,
+        882
+      ],
+      "turnout": {
+        "valid": 1297,
+        "invalid": 4,
+        "ballots": 1301,
+        "electorate": 3526
+      }
+    },
+    {
+      "townNameAsPrinted": "大寮區",
+      "villageNameAsPrinted": "拷潭里",
+      "rawTownName": "大寮區",
+      "rawVillageName": "拷潭里",
+      "sourceKey": [
+        "05",
+        "000",
+        "04",
+        "003",
+        "0024"
+      ],
+      "ballotVotes": [
+        82,
+        463
+      ],
+      "turnout": {
+        "valid": 545,
+        "invalid": 4,
+        "ballots": 549,
+        "electorate": 1363
+      }
+    },
+    {
+      "townNameAsPrinted": "大寮區",
+      "villageNameAsPrinted": "內坑里",
+      "rawTownName": "大寮區",
+      "rawVillageName": "內坑里",
+      "sourceKey": [
+        "05",
+        "000",
+        "04",
+        "003",
+        "0025"
+      ],
+      "ballotVotes": [
+        432,
+        989
+      ],
+      "turnout": {
+        "valid": 1421,
+        "invalid": 8,
+        "ballots": 1429,
+        "electorate": 4594
+      }
+    },
+    {
+      "townNameAsPrinted": "大寮區",
+      "villageNameAsPrinted": "大寮里",
+      "rawTownName": "大寮區",
+      "rawVillageName": "大寮里",
+      "sourceKey": [
+        "05",
+        "000",
+        "04",
+        "003",
+        "0026"
+      ],
+      "ballotVotes": [
+        798,
+        1276
+      ],
+      "turnout": {
+        "valid": 2074,
+        "invalid": 14,
+        "ballots": 2088,
+        "electorate": 5878
+      }
+    },
+    {
+      "townNameAsPrinted": "大寮區",
+      "villageNameAsPrinted": "上寮里",
+      "rawTownName": "大寮區",
+      "rawVillageName": "上寮里",
+      "sourceKey": [
+        "05",
+        "000",
+        "04",
+        "003",
+        "0027"
+      ],
+      "ballotVotes": [
+        214,
+        630
+      ],
+      "turnout": {
+        "valid": 844,
+        "invalid": 3,
+        "ballots": 847,
+        "electorate": 2056
+      }
+    },
+    {
+      "townNameAsPrinted": "大寮區",
+      "villageNameAsPrinted": "三隆里",
+      "rawTownName": "大寮區",
+      "rawVillageName": "三隆里",
+      "sourceKey": [
+        "05",
+        "000",
+        "04",
+        "003",
+        "0028"
+      ],
+      "ballotVotes": [
+        396,
+        1194
+      ],
+      "turnout": {
+        "valid": 1590,
+        "invalid": 12,
+        "ballots": 1602,
+        "electorate": 4167
+      }
+    },
+    {
+      "townNameAsPrinted": "大寮區",
+      "villageNameAsPrinted": "琉球里",
+      "rawTownName": "大寮區",
+      "rawVillageName": "琉球里",
+      "sourceKey": [
+        "05",
+        "000",
+        "04",
+        "003",
+        "0029"
+      ],
+      "ballotVotes": [
+        346,
+        1063
+      ],
+      "turnout": {
+        "valid": 1409,
+        "invalid": 10,
+        "ballots": 1419,
+        "electorate": 3794
+      }
+    },
+    {
+      "townNameAsPrinted": "大寮區",
+      "villageNameAsPrinted": "翁園里",
+      "rawTownName": "大寮區",
+      "rawVillageName": "翁園里",
+      "sourceKey": [
+        "05",
+        "000",
+        "04",
+        "003",
+        "0030"
+      ],
+      "ballotVotes": [
+        192,
+        1067
+      ],
+      "turnout": {
+        "valid": 1259,
+        "invalid": 6,
+        "ballots": 1265,
+        "electorate": 3241
+      }
+    },
+    {
+      "townNameAsPrinted": "大寮區",
+      "villageNameAsPrinted": "前庄里",
+      "rawTownName": "大寮區",
+      "rawVillageName": "前庄里",
+      "sourceKey": [
+        "05",
+        "000",
+        "04",
+        "003",
+        "0031"
+      ],
+      "ballotVotes": [
+        228,
+        549
+      ],
+      "turnout": {
+        "valid": 777,
+        "invalid": 2,
+        "ballots": 779,
+        "electorate": 2091
+      }
+    },
+    {
+      "townNameAsPrinted": "大寮區",
+      "villageNameAsPrinted": "中庄里",
+      "rawTownName": "大寮區",
+      "rawVillageName": "中庄里",
+      "sourceKey": [
+        "05",
+        "000",
+        "04",
+        "003",
+        "0032"
+      ],
+      "ballotVotes": [
+        700,
+        2125
+      ],
+      "turnout": {
+        "valid": 2825,
+        "invalid": 20,
+        "ballots": 2845,
+        "electorate": 9115
+      }
+    },
+    {
+      "townNameAsPrinted": "大寮區",
+      "villageNameAsPrinted": "後庄里",
+      "rawTownName": "大寮區",
+      "rawVillageName": "後庄里",
+      "sourceKey": [
+        "05",
+        "000",
+        "04",
+        "003",
+        "0033"
+      ],
+      "ballotVotes": [
+        578,
+        1351
+      ],
+      "turnout": {
+        "valid": 1929,
+        "invalid": 14,
+        "ballots": 1943,
+        "electorate": 6389
+      }
+    },
+    {
+      "townNameAsPrinted": "大寮區",
+      "villageNameAsPrinted": "義仁里",
+      "rawTownName": "大寮區",
+      "rawVillageName": "義仁里",
+      "sourceKey": [
+        "05",
+        "000",
+        "04",
+        "003",
+        "0034"
+      ],
+      "ballotVotes": [
+        227,
+        437
+      ],
+      "turnout": {
+        "valid": 664,
+        "invalid": 9,
+        "ballots": 673,
+        "electorate": 1784
+      }
+    },
+    {
+      "townNameAsPrinted": "大寮區",
+      "villageNameAsPrinted": "新厝里",
+      "rawTownName": "大寮區",
+      "rawVillageName": "新厝里",
+      "sourceKey": [
+        "05",
+        "000",
+        "04",
+        "003",
+        "0035"
+      ],
+      "ballotVotes": [
+        139,
+        339
+      ],
+      "turnout": {
+        "valid": 478,
+        "invalid": 1,
+        "ballots": 479,
+        "electorate": 1448
+      }
+    },
+    {
+      "townNameAsPrinted": "大寮區",
+      "villageNameAsPrinted": "過溪里",
+      "rawTownName": "大寮區",
+      "rawVillageName": "過溪里",
+      "sourceKey": [
+        "05",
+        "000",
+        "04",
+        "003",
+        "0036"
+      ],
+      "ballotVotes": [
+        256,
+        500
+      ],
+      "turnout": {
+        "valid": 756,
+        "invalid": 11,
+        "ballots": 767,
+        "electorate": 2086
+      }
+    },
+    {
+      "townNameAsPrinted": "大寮區",
+      "villageNameAsPrinted": "潮寮里",
+      "rawTownName": "大寮區",
+      "rawVillageName": "潮寮里",
+      "sourceKey": [
+        "05",
+        "000",
+        "04",
+        "003",
+        "0037"
+      ],
+      "ballotVotes": [
+        212,
+        870
+      ],
+      "turnout": {
+        "valid": 1082,
+        "invalid": 5,
+        "ballots": 1087,
+        "electorate": 2817
+      }
+    },
+    {
+      "townNameAsPrinted": "大寮區",
+      "villageNameAsPrinted": "會結里",
+      "rawTownName": "大寮區",
+      "rawVillageName": "會結里",
+      "sourceKey": [
+        "05",
+        "000",
+        "04",
+        "003",
+        "0038"
+      ],
+      "ballotVotes": [
+        142,
+        348
+      ],
+      "turnout": {
+        "valid": 490,
+        "invalid": 2,
+        "ballots": 492,
+        "electorate": 1333
+      }
+    },
+    {
+      "townNameAsPrinted": "大寮區",
+      "villageNameAsPrinted": "會社里",
+      "rawTownName": "大寮區",
+      "rawVillageName": "會社里",
+      "sourceKey": [
+        "05",
+        "000",
+        "04",
+        "003",
+        "0039"
+      ],
+      "ballotVotes": [
+        722,
+        1095
+      ],
+      "turnout": {
+        "valid": 1817,
+        "invalid": 16,
+        "ballots": 1833,
+        "electorate": 5185
+      }
+    },
+    {
+      "townNameAsPrinted": "大寮區",
+      "villageNameAsPrinted": "山頂里",
+      "rawTownName": "大寮區",
+      "rawVillageName": "山頂里",
+      "sourceKey": [
+        "05",
+        "000",
+        "04",
+        "003",
+        "0040"
+      ],
+      "ballotVotes": [
+        1000,
+        1235
+      ],
+      "turnout": {
+        "valid": 2235,
+        "invalid": 18,
+        "ballots": 2253,
+        "electorate": 6267
+      }
+    },
+    {
+      "townNameAsPrinted": "大寮區",
+      "villageNameAsPrinted": "忠義里",
+      "rawTownName": "大寮區",
+      "rawVillageName": "忠義里",
+      "sourceKey": [
+        "05",
+        "000",
+        "04",
+        "003",
+        "0041"
+      ],
+      "ballotVotes": [
+        182,
+        83
+      ],
+      "turnout": {
+        "valid": 265,
+        "invalid": 3,
+        "ballots": 268,
+        "electorate": 642
+      }
+    },
+    {
+      "townNameAsPrinted": "大寮區",
+      "villageNameAsPrinted": "永芳里",
+      "rawTownName": "大寮區",
+      "rawVillageName": "永芳里",
+      "sourceKey": [
+        "05",
+        "000",
+        "04",
+        "003",
+        "0042"
+      ],
+      "ballotVotes": [
+        633,
+        1447
+      ],
+      "turnout": {
+        "valid": 2080,
+        "invalid": 12,
+        "ballots": 2092,
+        "electorate": 6089
+      }
+    },
+    {
+      "townNameAsPrinted": "大寮區",
+      "villageNameAsPrinted": "義和里",
+      "rawTownName": "大寮區",
+      "rawVillageName": "義和里",
+      "sourceKey": [
+        "05",
+        "000",
+        "04",
+        "003",
+        "0043"
+      ],
+      "ballotVotes": [
+        151,
+        656
+      ],
+      "turnout": {
+        "valid": 807,
+        "invalid": 2,
+        "ballots": 809,
+        "electorate": 1963
+      }
+    },
+    {
+      "townNameAsPrinted": "大寮區",
+      "villageNameAsPrinted": "溪寮里",
+      "rawTownName": "大寮區",
+      "rawVillageName": "溪寮里",
+      "sourceKey": [
+        "05",
+        "000",
+        "04",
+        "003",
+        "0044"
+      ],
+      "ballotVotes": [
+        112,
+        420
+      ],
+      "turnout": {
+        "valid": 532,
+        "invalid": 5,
+        "ballots": 537,
+        "electorate": 1425
+      }
+    },
+    {
+      "townNameAsPrinted": "大寮區",
+      "villageNameAsPrinted": "江山里",
+      "rawTownName": "大寮區",
+      "rawVillageName": "江山里",
+      "sourceKey": [
+        "05",
+        "000",
+        "04",
+        "003",
+        "0045"
+      ],
+      "ballotVotes": [
+        121,
+        474
+      ],
+      "turnout": {
+        "valid": 595,
+        "invalid": 1,
+        "ballots": 596,
+        "electorate": 1638
+      }
+    },
+    {
+      "townNameAsPrinted": "大寮區",
+      "villageNameAsPrinted": "昭明里",
+      "rawTownName": "大寮區",
+      "rawVillageName": "昭明里",
+      "sourceKey": [
+        "05",
+        "000",
+        "04",
+        "003",
+        "0046"
+      ],
+      "ballotVotes": [
+        252,
+        902
+      ],
+      "turnout": {
+        "valid": 1154,
+        "invalid": 6,
+        "ballots": 1160,
+        "electorate": 3322
+      }
+    },
+    {
+      "townNameAsPrinted": "大寮區",
+      "villageNameAsPrinted": "光武里",
+      "rawTownName": "大寮區",
+      "rawVillageName": "光武里",
+      "sourceKey": [
+        "05",
+        "000",
+        "04",
+        "003",
+        "0047"
+      ],
+      "ballotVotes": [
+        107,
+        24
+      ],
+      "turnout": {
+        "valid": 131,
+        "invalid": 0,
+        "ballots": 131,
+        "electorate": 325
+      }
+    },
+    {
+      "townNameAsPrinted": "大寮區",
+      "villageNameAsPrinted": "中興里",
+      "rawTownName": "大寮區",
+      "rawVillageName": "中興里",
+      "sourceKey": [
+        "05",
+        "000",
+        "04",
+        "003",
+        "0048"
+      ],
+      "ballotVotes": [
+        1386,
+        903
+      ],
+      "turnout": {
+        "valid": 2289,
+        "invalid": 19,
+        "ballots": 2308,
+        "electorate": 6022
+      }
+    },
+    {
+      "townNameAsPrinted": "林園區",
+      "villageNameAsPrinted": "東林里",
+      "rawTownName": "林園區",
+      "rawVillageName": "東林里",
+      "sourceKey": [
+        "05",
+        "000",
+        "04",
+        "004",
+        "0049"
+      ],
+      "ballotVotes": [
+        278,
+        524
+      ],
+      "turnout": {
+        "valid": 802,
+        "invalid": 6,
+        "ballots": 808,
+        "electorate": 2640
+      }
+    },
+    {
+      "townNameAsPrinted": "林園區",
+      "villageNameAsPrinted": "林園里",
+      "rawTownName": "林園區",
+      "rawVillageName": "林園里",
+      "sourceKey": [
+        "05",
+        "000",
+        "04",
+        "004",
+        "0050"
+      ],
+      "ballotVotes": [
+        362,
+        666
+      ],
+      "turnout": {
+        "valid": 1028,
+        "invalid": 4,
+        "ballots": 1032,
+        "electorate": 3034
+      }
+    },
+    {
+      "townNameAsPrinted": "林園區",
+      "villageNameAsPrinted": "溪州里",
+      "rawTownName": "林園區",
+      "rawVillageName": "溪州里",
+      "sourceKey": [
+        "05",
+        "000",
+        "04",
+        "004",
+        "0051"
+      ],
+      "ballotVotes": [
+        416,
+        856
+      ],
+      "turnout": {
+        "valid": 1272,
+        "invalid": 7,
+        "ballots": 1279,
+        "electorate": 3511
+      }
+    },
+    {
+      "townNameAsPrinted": "林園區",
+      "villageNameAsPrinted": "潭頭里",
+      "rawTownName": "林園區",
+      "rawVillageName": "潭頭里",
+      "sourceKey": [
+        "05",
+        "000",
+        "04",
+        "004",
+        "0052"
+      ],
+      "ballotVotes": [
+        345,
+        488
+      ],
+      "turnout": {
+        "valid": 833,
+        "invalid": 3,
+        "ballots": 836,
+        "electorate": 2448
+      }
+    },
+    {
+      "townNameAsPrinted": "林園區",
+      "villageNameAsPrinted": "中厝里",
+      "rawTownName": "林園區",
+      "rawVillageName": "中厝里",
+      "sourceKey": [
+        "05",
+        "000",
+        "04",
+        "004",
+        "0053"
+      ],
+      "ballotVotes": [
+        399,
+        593
+      ],
+      "turnout": {
+        "valid": 992,
+        "invalid": 9,
+        "ballots": 1001,
+        "electorate": 2609
+      }
+    },
+    {
+      "townNameAsPrinted": "林園區",
+      "villageNameAsPrinted": "中門里",
+      "rawTownName": "林園區",
+      "rawVillageName": "中門里",
+      "sourceKey": [
+        "05",
+        "000",
+        "04",
+        "004",
+        "0054"
+      ],
+      "ballotVotes": [
+        230,
+        531
+      ],
+      "turnout": {
+        "valid": 761,
+        "invalid": 8,
+        "ballots": 769,
+        "electorate": 2223
+      }
+    },
+    {
+      "townNameAsPrinted": "林園區",
+      "villageNameAsPrinted": "頂厝里",
+      "rawTownName": "林園區",
+      "rawVillageName": "頂厝里",
+      "sourceKey": [
+        "05",
+        "000",
+        "04",
+        "004",
+        "0055"
+      ],
+      "ballotVotes": [
+        444,
+        920
+      ],
+      "turnout": {
+        "valid": 1364,
+        "invalid": 12,
+        "ballots": 1376,
+        "electorate": 3763
+      }
+    },
+    {
+      "townNameAsPrinted": "林園區",
+      "villageNameAsPrinted": "港埔里",
+      "rawTownName": "林園區",
+      "rawVillageName": "港埔里",
+      "sourceKey": [
+        "05",
+        "000",
+        "04",
+        "004",
+        "0056"
+      ],
+      "ballotVotes": [
+        167,
+        443
+      ],
+      "turnout": {
+        "valid": 610,
+        "invalid": 1,
+        "ballots": 611,
+        "electorate": 1653
+      }
+    },
+    {
+      "townNameAsPrinted": "林園區",
+      "villageNameAsPrinted": "西溪里",
+      "rawTownName": "林園區",
+      "rawVillageName": "西溪里",
+      "sourceKey": [
+        "05",
+        "000",
+        "04",
+        "004",
+        "0057"
+      ],
+      "ballotVotes": [
+        272,
+        775
+      ],
+      "turnout": {
+        "valid": 1047,
+        "invalid": 7,
+        "ballots": 1054,
+        "electorate": 3047
+      }
+    },
+    {
+      "townNameAsPrinted": "林園區",
+      "villageNameAsPrinted": "港嘴里",
+      "rawTownName": "林園區",
+      "rawVillageName": "港嘴里",
+      "sourceKey": [
+        "05",
+        "000",
+        "04",
+        "004",
+        "0058"
+      ],
+      "ballotVotes": [
+        163,
+        419
+      ],
+      "turnout": {
+        "valid": 582,
+        "invalid": 1,
+        "ballots": 583,
+        "electorate": 1483
+      }
+    },
+    {
+      "townNameAsPrinted": "林園區",
+      "villageNameAsPrinted": "北汕里",
+      "rawTownName": "林園區",
+      "rawVillageName": "北汕里",
+      "sourceKey": [
+        "05",
+        "000",
+        "04",
+        "004",
+        "0059"
+      ],
+      "ballotVotes": [
+        258,
+        227
+      ],
+      "turnout": {
+        "valid": 485,
+        "invalid": 5,
+        "ballots": 490,
+        "electorate": 1582
+      }
+    },
+    {
+      "townNameAsPrinted": "林園區",
+      "villageNameAsPrinted": "林內里",
+      "rawTownName": "林園區",
+      "rawVillageName": "林內里",
+      "sourceKey": [
+        "05",
+        "000",
+        "04",
+        "004",
+        "0060"
+      ],
+      "ballotVotes": [
+        348,
+        273
+      ],
+      "turnout": {
+        "valid": 621,
+        "invalid": 4,
+        "ballots": 625,
+        "electorate": 1698
+      }
+    },
+    {
+      "townNameAsPrinted": "林園區",
+      "villageNameAsPrinted": "王公里",
+      "rawTownName": "林園區",
+      "rawVillageName": "王公里",
+      "sourceKey": [
+        "05",
+        "000",
+        "04",
+        "004",
+        "0061"
+      ],
+      "ballotVotes": [
+        361,
+        695
+      ],
+      "turnout": {
+        "valid": 1056,
+        "invalid": 5,
+        "ballots": 1061,
+        "electorate": 3370
+      }
+    },
+    {
+      "townNameAsPrinted": "林園區",
+      "villageNameAsPrinted": "林家里",
+      "rawTownName": "林園區",
+      "rawVillageName": "林家里",
+      "sourceKey": [
+        "05",
+        "000",
+        "04",
+        "004",
+        "0062"
+      ],
+      "ballotVotes": [
+        157,
+        310
+      ],
+      "turnout": {
+        "valid": 467,
+        "invalid": 4,
+        "ballots": 471,
+        "electorate": 1207
+      }
+    },
+    {
+      "townNameAsPrinted": "林園區",
+      "villageNameAsPrinted": "龔厝里",
+      "rawTownName": "林園區",
+      "rawVillageName": "龔厝里",
+      "sourceKey": [
+        "05",
+        "000",
+        "04",
+        "004",
+        "0063"
+      ],
+      "ballotVotes": [
+        193,
+        464
+      ],
+      "turnout": {
+        "valid": 657,
+        "invalid": 4,
+        "ballots": 661,
+        "electorate": 1669
+      }
+    },
+    {
+      "townNameAsPrinted": "林園區",
+      "villageNameAsPrinted": "鳳芸里",
+      "rawTownName": "林園區",
+      "rawVillageName": "鳳芸里",
+      "sourceKey": [
+        "05",
+        "000",
+        "04",
+        "004",
+        "0064"
+      ],
+      "ballotVotes": [
+        211,
+        441
+      ],
+      "turnout": {
+        "valid": 652,
+        "invalid": 3,
+        "ballots": 655,
+        "electorate": 1790
+      }
+    },
+    {
+      "townNameAsPrinted": "林園區",
+      "villageNameAsPrinted": "中芸里",
+      "rawTownName": "林園區",
+      "rawVillageName": "中芸里",
+      "sourceKey": [
+        "05",
+        "000",
+        "04",
+        "004",
+        "0065"
+      ],
+      "ballotVotes": [
+        198,
+        461
+      ],
+      "turnout": {
+        "valid": 659,
+        "invalid": 4,
+        "ballots": 663,
+        "electorate": 1788
+      }
+    },
+    {
+      "townNameAsPrinted": "林園區",
+      "villageNameAsPrinted": "東汕里",
+      "rawTownName": "林園區",
+      "rawVillageName": "東汕里",
+      "sourceKey": [
+        "05",
+        "000",
+        "04",
+        "004",
+        "0066"
+      ],
+      "ballotVotes": [
+        119,
+        191
+      ],
+      "turnout": {
+        "valid": 310,
+        "invalid": 1,
+        "ballots": 311,
+        "electorate": 894
+      }
+    },
+    {
+      "townNameAsPrinted": "林園區",
+      "villageNameAsPrinted": "西汕里",
+      "rawTownName": "林園區",
+      "rawVillageName": "西汕里",
+      "sourceKey": [
+        "05",
+        "000",
+        "04",
+        "004",
+        "0067"
+      ],
+      "ballotVotes": [
+        67,
+        169
+      ],
+      "turnout": {
+        "valid": 236,
+        "invalid": 2,
+        "ballots": 238,
+        "electorate": 720
+      }
+    },
+    {
+      "townNameAsPrinted": "林園區",
+      "villageNameAsPrinted": "仁愛里",
+      "rawTownName": "林園區",
+      "rawVillageName": "仁愛里",
+      "sourceKey": [
+        "05",
+        "000",
+        "04",
+        "004",
+        "0068"
+      ],
+      "ballotVotes": [
+        307,
+        627
+      ],
+      "turnout": {
+        "valid": 934,
+        "invalid": 3,
+        "ballots": 937,
+        "electorate": 2740
+      }
+    },
+    {
+      "townNameAsPrinted": "林園區",
+      "villageNameAsPrinted": "文賢里",
+      "rawTownName": "林園區",
+      "rawVillageName": "文賢里",
+      "sourceKey": [
+        "05",
+        "000",
+        "04",
+        "004",
+        "0069"
+      ],
+      "ballotVotes": [
+        265,
+        473
+      ],
+      "turnout": {
+        "valid": 738,
+        "invalid": 3,
+        "ballots": 741,
+        "electorate": 2167
+      }
+    },
+    {
+      "townNameAsPrinted": "林園區",
+      "villageNameAsPrinted": "廣應里",
+      "rawTownName": "林園區",
+      "rawVillageName": "廣應里",
+      "sourceKey": [
+        "05",
+        "000",
+        "04",
+        "004",
+        "0070"
+      ],
+      "ballotVotes": [
+        330,
+        778
+      ],
+      "turnout": {
+        "valid": 1108,
+        "invalid": 7,
+        "ballots": 1115,
+        "electorate": 3121
+      }
+    },
+    {
+      "townNameAsPrinted": "林園區",
+      "villageNameAsPrinted": "五福里",
+      "rawTownName": "林園區",
+      "rawVillageName": "五福里",
+      "sourceKey": [
+        "05",
+        "000",
+        "04",
+        "004",
+        "0071"
+      ],
+      "ballotVotes": [
+        241,
+        435
+      ],
+      "turnout": {
+        "valid": 676,
+        "invalid": 9,
+        "ballots": 685,
+        "electorate": 2149
+      }
+    },
+    {
+      "townNameAsPrinted": "林園區",
+      "villageNameAsPrinted": "中汕里",
+      "rawTownName": "林園區",
+      "rawVillageName": "中汕里",
+      "sourceKey": [
+        "05",
+        "000",
+        "04",
+        "004",
+        "0072"
+      ],
+      "ballotVotes": [
+        196,
+        511
+      ],
+      "turnout": {
+        "valid": 707,
+        "invalid": 4,
+        "ballots": 711,
+        "electorate": 2215
+      }
+    }
+  ],
+  "limits": [
+    "保留原始乡镇与里别字段，公布值经同届原件确认。",
+    "乡镇只显示该次选举范围；不表示当届村里地图或法定几何。"
+  ]
+}

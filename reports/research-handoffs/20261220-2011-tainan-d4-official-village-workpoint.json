@@ -1,0 +1,2900 @@
+{
+  "schemaVersion": 1,
+  "publicationStatus": "candidate-primary-confirmed-not-released",
+  "contestId": "by:legislative:2011-03-05:台南市:4",
+  "date": "2011-03-05",
+  "mapRenderable": false,
+  "original": {
+    "dataCatalog": "https://data.gov.tw/dataset/13119",
+    "zipUrl": "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
+    "zipSHA256": "84740535b1f4a9a8fec8ebfe8f7577889837b7639cd7f5e40ef8826c6ab2f69a",
+    "members": [
+      {
+        "file": "elbase.csv",
+        "member": "votedata/votedata/voteData/立委補選/台南市4/elbase.csv",
+        "sha256": "aca98dc2721923de73a8f0a7e3536c07b476ae9e4737d76cd83c2460adc588ab"
+      },
+      {
+        "file": "elctks.csv",
+        "member": "votedata/votedata/voteData/立委補選/台南市4/elctks.csv",
+        "sha256": "cfd4d04d550209add59baaec3173fb50c0c338ce671941e931623e6f24b84512"
+      },
+      {
+        "file": "elprof.csv",
+        "member": "votedata/votedata/voteData/立委補選/台南市4/elprof.csv",
+        "sha256": "424f5c65cc9d5e08f5f6b8a8383c872d3567890376da1f6473c52b7c618391d9"
+      },
+      {
+        "file": "elcand.csv",
+        "member": "votedata/votedata/voteData/立委補選/台南市4/elcand.csv",
+        "sha256": "d8b62b2aded021fd138fcb31ae649087fdb0af31a65df5a17985e1731273adf9"
+      }
+    ]
+  },
+  "ballotOrder": [
+    {
+      "number": 1,
+      "name": "陳源奇"
+    },
+    {
+      "number": 2,
+      "name": "許添財"
+    },
+    {
+      "number": 3,
+      "name": "陳淑慧"
+    }
+  ],
+  "scopeAndCorrections": {
+    "source": "https://web.cec.gov.tw/api/file/9abfc179-270c-4c95-9b9c-7445ddf8c81e.pdf",
+    "sha256": "38946cc8e8f7f21006c0b9af8813522185a7e15c84ba49bbabfa99ba26291473",
+    "proofPhysicalPage": 228,
+    "preservedStationValueChecks": 198,
+    "typedRawTownCorrections": [
+      {
+        "village": "港仔里",
+        "from": "南區",
+        "to": "安平區",
+        "stations": [
+          [
+            "023",
+            228
+          ]
+        ]
+      },
+      {
+        "village": "華平里",
+        "from": "南區",
+        "to": "安平區",
+        "stations": [
+          [
+            "024",
+            228
+          ],
+          [
+            "025",
+            228
+          ]
+        ]
+      },
+      {
+        "village": "漁光里",
+        "from": "南區",
+        "to": "安平區",
+        "stations": [
+          [
+            "026",
+            228
+          ]
+        ]
+      },
+      {
+        "village": "億載里",
+        "from": "南區",
+        "to": "安平區",
+        "stations": [
+          [
+            "027",
+            228
+          ]
+        ]
+      }
+    ],
+    "checkedTownRows": [
+      [
+        "安平區",
+        15,
+        true
+      ],
+      [
+        "南區",
+        39,
+        true
+      ],
+      [
+        "東區",
+        45,
+        true
+      ]
+    ]
+  },
+  "units": [
+    {
+      "townNameAsPublishedCSV": "安平區",
+      "villageNameAsPublishedCSV": "文平里",
+      "verifiedTown": "安平區",
+      "verifiedVillage": "文平里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "001",
+        "0001"
+      ],
+      "ballotVotes": [
+        9,
+        685,
+        359
+      ],
+      "turnout": {
+        "valid": 1053,
+        "invalid": 5,
+        "ballots": 1058,
+        "electorate": 4098
+      },
+      "sourceStationRefs": [
+        1,
+        2
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "安平區",
+      "villageNameAsPublishedCSV": "平安里",
+      "verifiedTown": "安平區",
+      "verifiedVillage": "平安里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "001",
+        "0002"
+      ],
+      "ballotVotes": [
+        7,
+        664,
+        239
+      ],
+      "turnout": {
+        "valid": 910,
+        "invalid": 3,
+        "ballots": 913,
+        "electorate": 3206
+      },
+      "sourceStationRefs": [
+        3,
+        4
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "安平區",
+      "villageNameAsPublishedCSV": "平通里",
+      "verifiedTown": "安平區",
+      "verifiedVillage": "平通里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "001",
+        "0003"
+      ],
+      "ballotVotes": [
+        9,
+        767,
+        381
+      ],
+      "turnout": {
+        "valid": 1157,
+        "invalid": 6,
+        "ballots": 1163,
+        "electorate": 5835
+      },
+      "sourceStationRefs": [
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "安平區",
+      "villageNameAsPublishedCSV": "石門里",
+      "verifiedTown": "安平區",
+      "verifiedVillage": "石門里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "001",
+        "0004"
+      ],
+      "ballotVotes": [
+        4,
+        392,
+        159
+      ],
+      "turnout": {
+        "valid": 555,
+        "invalid": 2,
+        "ballots": 557,
+        "electorate": 1996
+      },
+      "sourceStationRefs": [
+        8
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "安平區",
+      "villageNameAsPublishedCSV": "西門里",
+      "verifiedTown": "安平區",
+      "verifiedVillage": "西門里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "001",
+        "0005"
+      ],
+      "ballotVotes": [
+        9,
+        203,
+        171
+      ],
+      "turnout": {
+        "valid": 383,
+        "invalid": 1,
+        "ballots": 384,
+        "electorate": 1354
+      },
+      "sourceStationRefs": [
+        9
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "安平區",
+      "villageNameAsPublishedCSV": "育平里",
+      "verifiedTown": "安平區",
+      "verifiedVillage": "育平里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "001",
+        "0006"
+      ],
+      "ballotVotes": [
+        5,
+        766,
+        461
+      ],
+      "turnout": {
+        "valid": 1232,
+        "invalid": 1,
+        "ballots": 1233,
+        "electorate": 6126
+      },
+      "sourceStationRefs": [
+        10,
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "安平區",
+      "villageNameAsPublishedCSV": "怡平里",
+      "verifiedTown": "安平區",
+      "verifiedVillage": "怡平里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "001",
+        "0007"
+      ],
+      "ballotVotes": [
+        5,
+        413,
+        228
+      ],
+      "turnout": {
+        "valid": 646,
+        "invalid": 2,
+        "ballots": 648,
+        "electorate": 3333
+      },
+      "sourceStationRefs": [
+        14,
+        15
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "安平區",
+      "villageNameAsPublishedCSV": "金城里",
+      "verifiedTown": "安平區",
+      "verifiedVillage": "金城里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "001",
+        "0008"
+      ],
+      "ballotVotes": [
+        6,
+        232,
+        238
+      ],
+      "turnout": {
+        "valid": 476,
+        "invalid": 4,
+        "ballots": 480,
+        "electorate": 1737
+      },
+      "sourceStationRefs": [
+        16
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "安平區",
+      "villageNameAsPublishedCSV": "建平里",
+      "verifiedTown": "安平區",
+      "verifiedVillage": "建平里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "001",
+        "0009"
+      ],
+      "ballotVotes": [
+        5,
+        538,
+        253
+      ],
+      "turnout": {
+        "valid": 796,
+        "invalid": 6,
+        "ballots": 802,
+        "electorate": 3737
+      },
+      "sourceStationRefs": [
+        17,
+        18
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "安平區",
+      "villageNameAsPublishedCSV": "海頭里",
+      "verifiedTown": "安平區",
+      "verifiedVillage": "海頭里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "001",
+        "0010"
+      ],
+      "ballotVotes": [
+        7,
+        284,
+        136
+      ],
+      "turnout": {
+        "valid": 427,
+        "invalid": 2,
+        "ballots": 429,
+        "electorate": 1468
+      },
+      "sourceStationRefs": [
+        19
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "安平區",
+      "villageNameAsPublishedCSV": "國平里",
+      "verifiedTown": "安平區",
+      "verifiedVillage": "國平里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "001",
+        "0011"
+      ],
+      "ballotVotes": [
+        7,
+        702,
+        407
+      ],
+      "turnout": {
+        "valid": 1116,
+        "invalid": 3,
+        "ballots": 1119,
+        "electorate": 5277
+      },
+      "sourceStationRefs": [
+        20,
+        21,
+        22
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "南區",
+      "villageNameAsPublishedCSV": "港仔里",
+      "verifiedTown": "安平區",
+      "verifiedVillage": "港仔里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "002",
+        "0012"
+      ],
+      "ballotVotes": [
+        3,
+        249,
+        105
+      ],
+      "turnout": {
+        "valid": 357,
+        "invalid": 4,
+        "ballots": 361,
+        "electorate": 1298
+      },
+      "sourceStationRefs": [
+        23
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "南區",
+      "villageNameAsPublishedCSV": "華平里",
+      "verifiedTown": "安平區",
+      "verifiedVillage": "華平里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "002",
+        "0013"
+      ],
+      "ballotVotes": [
+        2,
+        630,
+        323
+      ],
+      "turnout": {
+        "valid": 955,
+        "invalid": 4,
+        "ballots": 959,
+        "electorate": 4145
+      },
+      "sourceStationRefs": [
+        24,
+        25
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "南區",
+      "villageNameAsPublishedCSV": "漁光里",
+      "verifiedTown": "安平區",
+      "verifiedVillage": "漁光里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "002",
+        "0014"
+      ],
+      "ballotVotes": [
+        2,
+        79,
+        54
+      ],
+      "turnout": {
+        "valid": 135,
+        "invalid": 1,
+        "ballots": 136,
+        "electorate": 482
+      },
+      "sourceStationRefs": [
+        26
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "南區",
+      "villageNameAsPublishedCSV": "億載里",
+      "verifiedTown": "安平區",
+      "verifiedVillage": "億載里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "002",
+        "0015"
+      ],
+      "ballotVotes": [
+        7,
+        345,
+        182
+      ],
+      "turnout": {
+        "valid": 534,
+        "invalid": 0,
+        "ballots": 534,
+        "electorate": 2094
+      },
+      "sourceStationRefs": [
+        27
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "南區",
+      "villageNameAsPublishedCSV": "大恩里",
+      "verifiedTown": "南區",
+      "verifiedVillage": "大恩里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "002",
+        "0016"
+      ],
+      "ballotVotes": [
+        9,
+        529,
+        495
+      ],
+      "turnout": {
+        "valid": 1033,
+        "invalid": 3,
+        "ballots": 1036,
+        "electorate": 3267
+      },
+      "sourceStationRefs": [
+        28,
+        29
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "南區",
+      "villageNameAsPublishedCSV": "大林里",
+      "verifiedTown": "南區",
+      "verifiedVillage": "大林里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "002",
+        "0017"
+      ],
+      "ballotVotes": [
+        6,
+        300,
+        323
+      ],
+      "turnout": {
+        "valid": 629,
+        "invalid": 1,
+        "ballots": 630,
+        "electorate": 2025
+      },
+      "sourceStationRefs": [
+        30,
+        31
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "南區",
+      "villageNameAsPublishedCSV": "大忠里",
+      "verifiedTown": "南區",
+      "verifiedVillage": "大忠里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "002",
+        "0018"
+      ],
+      "ballotVotes": [
+        11,
+        796,
+        603
+      ],
+      "turnout": {
+        "valid": 1410,
+        "invalid": 6,
+        "ballots": 1416,
+        "electorate": 4404
+      },
+      "sourceStationRefs": [
+        32,
+        33,
+        34
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "南區",
+      "villageNameAsPublishedCSV": "新生里",
+      "verifiedTown": "南區",
+      "verifiedVillage": "新生里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "002",
+        "0019"
+      ],
+      "ballotVotes": [
+        3,
+        142,
+        989
+      ],
+      "turnout": {
+        "valid": 1134,
+        "invalid": 16,
+        "ballots": 1150,
+        "electorate": 2839
+      },
+      "sourceStationRefs": [
+        35,
+        36
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "南區",
+      "villageNameAsPublishedCSV": "竹溪里",
+      "verifiedTown": "南區",
+      "verifiedVillage": "竹溪里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "002",
+        "0020"
+      ],
+      "ballotVotes": [
+        7,
+        232,
+        232
+      ],
+      "turnout": {
+        "valid": 471,
+        "invalid": 4,
+        "ballots": 475,
+        "electorate": 1590
+      },
+      "sourceStationRefs": [
+        37
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "南區",
+      "villageNameAsPublishedCSV": "明德里",
+      "verifiedTown": "南區",
+      "verifiedVillage": "明德里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "002",
+        "0021"
+      ],
+      "ballotVotes": [
+        0,
+        37,
+        118
+      ],
+      "turnout": {
+        "valid": 155,
+        "invalid": 0,
+        "ballots": 155,
+        "electorate": 472
+      },
+      "sourceStationRefs": [
+        38
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "南區",
+      "villageNameAsPublishedCSV": "荔宅里",
+      "verifiedTown": "南區",
+      "verifiedVillage": "荔宅里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "002",
+        "0022"
+      ],
+      "ballotVotes": [
+        2,
+        1,
+        106
+      ],
+      "turnout": {
+        "valid": 109,
+        "invalid": 2,
+        "ballots": 111,
+        "electorate": 210
+      },
+      "sourceStationRefs": [
+        39
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "南區",
+      "villageNameAsPublishedCSV": "大成里",
+      "verifiedTown": "南區",
+      "verifiedVillage": "大成里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "002",
+        "0023"
+      ],
+      "ballotVotes": [
+        7,
+        139,
+        113
+      ],
+      "turnout": {
+        "valid": 259,
+        "invalid": 2,
+        "ballots": 261,
+        "electorate": 844
+      },
+      "sourceStationRefs": [
+        40
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "南區",
+      "villageNameAsPublishedCSV": "田寮里",
+      "verifiedTown": "南區",
+      "verifiedVillage": "田寮里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "002",
+        "0024"
+      ],
+      "ballotVotes": [
+        9,
+        646,
+        398
+      ],
+      "turnout": {
+        "valid": 1053,
+        "invalid": 3,
+        "ballots": 1056,
+        "electorate": 3242
+      },
+      "sourceStationRefs": [
+        41,
+        42,
+        43
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "南區",
+      "villageNameAsPublishedCSV": "新興里",
+      "verifiedTown": "南區",
+      "verifiedVillage": "新興里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "002",
+        "0025"
+      ],
+      "ballotVotes": [
+        3,
+        479,
+        302
+      ],
+      "turnout": {
+        "valid": 784,
+        "invalid": 9,
+        "ballots": 793,
+        "electorate": 2643
+      },
+      "sourceStationRefs": [
+        44,
+        45
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "南區",
+      "villageNameAsPublishedCSV": "再興里",
+      "verifiedTown": "南區",
+      "verifiedVillage": "再興里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "002",
+        "0026"
+      ],
+      "ballotVotes": [
+        4,
+        422,
+        227
+      ],
+      "turnout": {
+        "valid": 653,
+        "invalid": 2,
+        "ballots": 655,
+        "electorate": 2236
+      },
+      "sourceStationRefs": [
+        46,
+        47
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "南區",
+      "villageNameAsPublishedCSV": "廣州里",
+      "verifiedTown": "南區",
+      "verifiedVillage": "廣州里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "002",
+        "0027"
+      ],
+      "ballotVotes": [
+        3,
+        555,
+        252
+      ],
+      "turnout": {
+        "valid": 810,
+        "invalid": 4,
+        "ballots": 814,
+        "electorate": 2300
+      },
+      "sourceStationRefs": [
+        48,
+        49
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "南區",
+      "villageNameAsPublishedCSV": "新昌里",
+      "verifiedTown": "南區",
+      "verifiedVillage": "新昌里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "002",
+        "0028"
+      ],
+      "ballotVotes": [
+        2,
+        467,
+        249
+      ],
+      "turnout": {
+        "valid": 718,
+        "invalid": 2,
+        "ballots": 720,
+        "electorate": 2282
+      },
+      "sourceStationRefs": [
+        50,
+        51
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "南區",
+      "villageNameAsPublishedCSV": "文華里",
+      "verifiedTown": "南區",
+      "verifiedVillage": "文華里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "002",
+        "0029"
+      ],
+      "ballotVotes": [
+        5,
+        644,
+        338
+      ],
+      "turnout": {
+        "valid": 987,
+        "invalid": 2,
+        "ballots": 989,
+        "electorate": 3202
+      },
+      "sourceStationRefs": [
+        52,
+        53
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "南區",
+      "villageNameAsPublishedCSV": "文南里",
+      "verifiedTown": "南區",
+      "verifiedVillage": "文南里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "002",
+        "0030"
+      ],
+      "ballotVotes": [
+        12,
+        826,
+        424
+      ],
+      "turnout": {
+        "valid": 1262,
+        "invalid": 8,
+        "ballots": 1270,
+        "electorate": 4516
+      },
+      "sourceStationRefs": [
+        54,
+        55,
+        56
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "南區",
+      "villageNameAsPublishedCSV": "金華里",
+      "verifiedTown": "南區",
+      "verifiedVillage": "金華里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "002",
+        "0031"
+      ],
+      "ballotVotes": [
+        10,
+        900,
+        429
+      ],
+      "turnout": {
+        "valid": 1339,
+        "invalid": 7,
+        "ballots": 1346,
+        "electorate": 4813
+      },
+      "sourceStationRefs": [
+        57,
+        58,
+        59
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "南區",
+      "villageNameAsPublishedCSV": "國宅里",
+      "verifiedTown": "南區",
+      "verifiedVillage": "國宅里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "002",
+        "0032"
+      ],
+      "ballotVotes": [
+        2,
+        592,
+        308
+      ],
+      "turnout": {
+        "valid": 902,
+        "invalid": 1,
+        "ballots": 903,
+        "electorate": 2906
+      },
+      "sourceStationRefs": [
+        60,
+        61
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "南區",
+      "villageNameAsPublishedCSV": "日新里",
+      "verifiedTown": "南區",
+      "verifiedVillage": "日新里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "002",
+        "0033"
+      ],
+      "ballotVotes": [
+        5,
+        435,
+        200
+      ],
+      "turnout": {
+        "valid": 640,
+        "invalid": 2,
+        "ballots": 642,
+        "electorate": 1967
+      },
+      "sourceStationRefs": [
+        62,
+        63
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "南區",
+      "villageNameAsPublishedCSV": "光明里",
+      "verifiedTown": "南區",
+      "verifiedVillage": "光明里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "002",
+        "0034"
+      ],
+      "ballotVotes": [
+        7,
+        900,
+        338
+      ],
+      "turnout": {
+        "valid": 1245,
+        "invalid": 8,
+        "ballots": 1253,
+        "electorate": 4114
+      },
+      "sourceStationRefs": [
+        64,
+        65,
+        66
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "南區",
+      "villageNameAsPublishedCSV": "白雪里",
+      "verifiedTown": "南區",
+      "verifiedVillage": "白雪里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "002",
+        "0035"
+      ],
+      "ballotVotes": [
+        5,
+        387,
+        232
+      ],
+      "turnout": {
+        "valid": 624,
+        "invalid": 5,
+        "ballots": 629,
+        "electorate": 1789
+      },
+      "sourceStationRefs": [
+        67
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "南區",
+      "villageNameAsPublishedCSV": "明亮里",
+      "verifiedTown": "南區",
+      "verifiedVillage": "明亮里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "002",
+        "0036"
+      ],
+      "ballotVotes": [
+        6,
+        767,
+        311
+      ],
+      "turnout": {
+        "valid": 1084,
+        "invalid": 7,
+        "ballots": 1091,
+        "electorate": 3474
+      },
+      "sourceStationRefs": [
+        68,
+        69,
+        70
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "南區",
+      "villageNameAsPublishedCSV": "府南里",
+      "verifiedTown": "南區",
+      "verifiedVillage": "府南里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "002",
+        "0037"
+      ],
+      "ballotVotes": [
+        8,
+        790,
+        507
+      ],
+      "turnout": {
+        "valid": 1305,
+        "invalid": 10,
+        "ballots": 1315,
+        "electorate": 4421
+      },
+      "sourceStationRefs": [
+        71,
+        72,
+        73
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "南區",
+      "villageNameAsPublishedCSV": "明興里",
+      "verifiedTown": "南區",
+      "verifiedVillage": "明興里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "002",
+        "0038"
+      ],
+      "ballotVotes": [
+        5,
+        644,
+        301
+      ],
+      "turnout": {
+        "valid": 950,
+        "invalid": 4,
+        "ballots": 954,
+        "electorate": 3213
+      },
+      "sourceStationRefs": [
+        74,
+        75
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "南區",
+      "villageNameAsPublishedCSV": "郡南里",
+      "verifiedTown": "南區",
+      "verifiedVillage": "郡南里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "002",
+        "0039"
+      ],
+      "ballotVotes": [
+        3,
+        605,
+        294
+      ],
+      "turnout": {
+        "valid": 902,
+        "invalid": 4,
+        "ballots": 906,
+        "electorate": 3353
+      },
+      "sourceStationRefs": [
+        76,
+        77
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "南區",
+      "villageNameAsPublishedCSV": "建南里",
+      "verifiedTown": "南區",
+      "verifiedVillage": "建南里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "002",
+        "0040"
+      ],
+      "ballotVotes": [
+        13,
+        880,
+        418
+      ],
+      "turnout": {
+        "valid": 1311,
+        "invalid": 8,
+        "ballots": 1319,
+        "electorate": 4458
+      },
+      "sourceStationRefs": [
+        78,
+        79,
+        80
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "南區",
+      "villageNameAsPublishedCSV": "南都里",
+      "verifiedTown": "南區",
+      "verifiedVillage": "南都里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "002",
+        "0041"
+      ],
+      "ballotVotes": [
+        4,
+        364,
+        278
+      ],
+      "turnout": {
+        "valid": 646,
+        "invalid": 4,
+        "ballots": 650,
+        "electorate": 2472
+      },
+      "sourceStationRefs": [
+        81,
+        82
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "南區",
+      "villageNameAsPublishedCSV": "南華里",
+      "verifiedTown": "南區",
+      "verifiedVillage": "南華里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "002",
+        "0042"
+      ],
+      "ballotVotes": [
+        5,
+        380,
+        228
+      ],
+      "turnout": {
+        "valid": 613,
+        "invalid": 1,
+        "ballots": 614,
+        "electorate": 2453
+      },
+      "sourceStationRefs": [
+        83,
+        84
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "南區",
+      "villageNameAsPublishedCSV": "開南里",
+      "verifiedTown": "南區",
+      "verifiedVillage": "開南里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "002",
+        "0043"
+      ],
+      "ballotVotes": [
+        8,
+        860,
+        455
+      ],
+      "turnout": {
+        "valid": 1323,
+        "invalid": 7,
+        "ballots": 1330,
+        "electorate": 5356
+      },
+      "sourceStationRefs": [
+        85,
+        86,
+        87
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "南區",
+      "villageNameAsPublishedCSV": "彰南里",
+      "verifiedTown": "南區",
+      "verifiedVillage": "彰南里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "002",
+        "0044"
+      ],
+      "ballotVotes": [
+        3,
+        310,
+        178
+      ],
+      "turnout": {
+        "valid": 491,
+        "invalid": 4,
+        "ballots": 495,
+        "electorate": 1746
+      },
+      "sourceStationRefs": [
+        88,
+        89
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "南區",
+      "villageNameAsPublishedCSV": "鯤鯓里",
+      "verifiedTown": "南區",
+      "verifiedVillage": "鯤鯓里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "002",
+        "0045"
+      ],
+      "ballotVotes": [
+        2,
+        314,
+        232
+      ],
+      "turnout": {
+        "valid": 548,
+        "invalid": 4,
+        "ballots": 552,
+        "electorate": 1780
+      },
+      "sourceStationRefs": [
+        90,
+        91
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "南區",
+      "villageNameAsPublishedCSV": "喜北里",
+      "verifiedTown": "南區",
+      "verifiedVillage": "喜北里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "002",
+        "0046"
+      ],
+      "ballotVotes": [
+        3,
+        553,
+        97
+      ],
+      "turnout": {
+        "valid": 653,
+        "invalid": 3,
+        "ballots": 656,
+        "electorate": 2133
+      },
+      "sourceStationRefs": [
+        92,
+        93
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "南區",
+      "villageNameAsPublishedCSV": "喜南里",
+      "verifiedTown": "南區",
+      "verifiedVillage": "喜南里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "002",
+        "0047"
+      ],
+      "ballotVotes": [
+        3,
+        350,
+        78
+      ],
+      "turnout": {
+        "valid": 431,
+        "invalid": 0,
+        "ballots": 431,
+        "electorate": 1306
+      },
+      "sourceStationRefs": [
+        94
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "南區",
+      "villageNameAsPublishedCSV": "喜東里",
+      "verifiedTown": "南區",
+      "verifiedVillage": "喜東里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "002",
+        "0048"
+      ],
+      "ballotVotes": [
+        0,
+        393,
+        82
+      ],
+      "turnout": {
+        "valid": 475,
+        "invalid": 1,
+        "ballots": 476,
+        "electorate": 1884
+      },
+      "sourceStationRefs": [
+        95
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "南區",
+      "villageNameAsPublishedCSV": "省躬里",
+      "verifiedTown": "南區",
+      "verifiedVillage": "省躬里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "002",
+        "0049"
+      ],
+      "ballotVotes": [
+        2,
+        491,
+        174
+      ],
+      "turnout": {
+        "valid": 667,
+        "invalid": 2,
+        "ballots": 669,
+        "electorate": 2682
+      },
+      "sourceStationRefs": [
+        96,
+        97
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "南區",
+      "villageNameAsPublishedCSV": "永寧里",
+      "verifiedTown": "南區",
+      "verifiedVillage": "永寧里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "002",
+        "0050"
+      ],
+      "ballotVotes": [
+        11,
+        363,
+        150
+      ],
+      "turnout": {
+        "valid": 524,
+        "invalid": 0,
+        "ballots": 524,
+        "electorate": 1831
+      },
+      "sourceStationRefs": [
+        98,
+        99
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "南區",
+      "villageNameAsPublishedCSV": "松安里",
+      "verifiedTown": "南區",
+      "verifiedVillage": "松安里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "002",
+        "0051"
+      ],
+      "ballotVotes": [
+        5,
+        362,
+        99
+      ],
+      "turnout": {
+        "valid": 466,
+        "invalid": 1,
+        "ballots": 467,
+        "electorate": 1773
+      },
+      "sourceStationRefs": [
+        100,
+        101
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "南區",
+      "villageNameAsPublishedCSV": "佛壇里",
+      "verifiedTown": "南區",
+      "verifiedVillage": "佛壇里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "002",
+        "0052"
+      ],
+      "ballotVotes": [
+        1,
+        482,
+        112
+      ],
+      "turnout": {
+        "valid": 595,
+        "invalid": 3,
+        "ballots": 598,
+        "electorate": 2182
+      },
+      "sourceStationRefs": [
+        102,
+        103
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "南區",
+      "villageNameAsPublishedCSV": "同安里",
+      "verifiedTown": "南區",
+      "verifiedVillage": "同安里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "002",
+        "0053"
+      ],
+      "ballotVotes": [
+        3,
+        434,
+        114
+      ],
+      "turnout": {
+        "valid": 551,
+        "invalid": 2,
+        "ballots": 553,
+        "electorate": 2091
+      },
+      "sourceStationRefs": [
+        104,
+        105
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "南區",
+      "villageNameAsPublishedCSV": "興農里",
+      "verifiedTown": "南區",
+      "verifiedVillage": "興農里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "002",
+        "0054"
+      ],
+      "ballotVotes": [
+        0,
+        402,
+        124
+      ],
+      "turnout": {
+        "valid": 526,
+        "invalid": 3,
+        "ballots": 529,
+        "electorate": 1952
+      },
+      "sourceStationRefs": [
+        106,
+        107
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "東區",
+      "villageNameAsPublishedCSV": "崇信里",
+      "verifiedTown": "東區",
+      "verifiedVillage": "崇信里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "003",
+        "0055"
+      ],
+      "ballotVotes": [
+        3,
+        595,
+        309
+      ],
+      "turnout": {
+        "valid": 907,
+        "invalid": 3,
+        "ballots": 910,
+        "electorate": 4188
+      },
+      "sourceStationRefs": [
+        108,
+        109
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "東區",
+      "villageNameAsPublishedCSV": "崇學里",
+      "verifiedTown": "東區",
+      "verifiedVillage": "崇學里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "003",
+        "0056"
+      ],
+      "ballotVotes": [
+        2,
+        480,
+        283
+      ],
+      "turnout": {
+        "valid": 765,
+        "invalid": 4,
+        "ballots": 769,
+        "electorate": 2762
+      },
+      "sourceStationRefs": [
+        110,
+        111
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "東區",
+      "villageNameAsPublishedCSV": "崇德里",
+      "verifiedTown": "東區",
+      "verifiedVillage": "崇德里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "003",
+        "0057"
+      ],
+      "ballotVotes": [
+        5,
+        700,
+        468
+      ],
+      "turnout": {
+        "valid": 1173,
+        "invalid": 2,
+        "ballots": 1175,
+        "electorate": 4258
+      },
+      "sourceStationRefs": [
+        112,
+        113,
+        114
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "東區",
+      "villageNameAsPublishedCSV": "崇善里",
+      "verifiedTown": "東區",
+      "verifiedVillage": "崇善里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "003",
+        "0058"
+      ],
+      "ballotVotes": [
+        7,
+        683,
+        397
+      ],
+      "turnout": {
+        "valid": 1087,
+        "invalid": 4,
+        "ballots": 1091,
+        "electorate": 4368
+      },
+      "sourceStationRefs": [
+        115,
+        116
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "東區",
+      "villageNameAsPublishedCSV": "崇成里",
+      "verifiedTown": "東區",
+      "verifiedVillage": "崇成里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "003",
+        "0059"
+      ],
+      "ballotVotes": [
+        9,
+        394,
+        266
+      ],
+      "turnout": {
+        "valid": 669,
+        "invalid": 3,
+        "ballots": 672,
+        "electorate": 2608
+      },
+      "sourceStationRefs": [
+        117,
+        118
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "東區",
+      "villageNameAsPublishedCSV": "崇文里",
+      "verifiedTown": "東區",
+      "verifiedVillage": "崇文里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "003",
+        "0060"
+      ],
+      "ballotVotes": [
+        6,
+        766,
+        548
+      ],
+      "turnout": {
+        "valid": 1320,
+        "invalid": 4,
+        "ballots": 1324,
+        "electorate": 5457
+      },
+      "sourceStationRefs": [
+        119,
+        120,
+        121,
+        122
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "東區",
+      "villageNameAsPublishedCSV": "東智里",
+      "verifiedTown": "東區",
+      "verifiedVillage": "東智里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "003",
+        "0061"
+      ],
+      "ballotVotes": [
+        3,
+        349,
+        371
+      ],
+      "turnout": {
+        "valid": 723,
+        "invalid": 5,
+        "ballots": 728,
+        "electorate": 2231
+      },
+      "sourceStationRefs": [
+        123,
+        124
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "東區",
+      "villageNameAsPublishedCSV": "大智里",
+      "verifiedTown": "東區",
+      "verifiedVillage": "大智里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "003",
+        "0062"
+      ],
+      "ballotVotes": [
+        16,
+        804,
+        661
+      ],
+      "turnout": {
+        "valid": 1481,
+        "invalid": 5,
+        "ballots": 1486,
+        "electorate": 5529
+      },
+      "sourceStationRefs": [
+        125,
+        126,
+        127
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "東區",
+      "villageNameAsPublishedCSV": "德高里",
+      "verifiedTown": "東區",
+      "verifiedVillage": "德高里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "003",
+        "0063"
+      ],
+      "ballotVotes": [
+        3,
+        506,
+        277
+      ],
+      "turnout": {
+        "valid": 786,
+        "invalid": 0,
+        "ballots": 786,
+        "electorate": 2742
+      },
+      "sourceStationRefs": [
+        128,
+        129
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "東區",
+      "villageNameAsPublishedCSV": "仁和里",
+      "verifiedTown": "東區",
+      "verifiedVillage": "仁和里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "003",
+        "0064"
+      ],
+      "ballotVotes": [
+        3,
+        630,
+        388
+      ],
+      "turnout": {
+        "valid": 1021,
+        "invalid": 6,
+        "ballots": 1027,
+        "electorate": 4050
+      },
+      "sourceStationRefs": [
+        130,
+        131
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "東區",
+      "villageNameAsPublishedCSV": "和平里",
+      "verifiedTown": "東區",
+      "verifiedVillage": "和平里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "003",
+        "0065"
+      ],
+      "ballotVotes": [
+        10,
+        598,
+        352
+      ],
+      "turnout": {
+        "valid": 960,
+        "invalid": 3,
+        "ballots": 963,
+        "electorate": 3684
+      },
+      "sourceStationRefs": [
+        132,
+        133
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "東區",
+      "villageNameAsPublishedCSV": "虎尾里",
+      "verifiedTown": "東區",
+      "verifiedVillage": "虎尾里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "003",
+        "0066"
+      ],
+      "ballotVotes": [
+        4,
+        767,
+        390
+      ],
+      "turnout": {
+        "valid": 1161,
+        "invalid": 3,
+        "ballots": 1164,
+        "electorate": 4529
+      },
+      "sourceStationRefs": [
+        134,
+        135,
+        136
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "東區",
+      "villageNameAsPublishedCSV": "裕聖里",
+      "verifiedTown": "東區",
+      "verifiedVillage": "裕聖里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "003",
+        "0067"
+      ],
+      "ballotVotes": [
+        5,
+        465,
+        334
+      ],
+      "turnout": {
+        "valid": 804,
+        "invalid": 1,
+        "ballots": 805,
+        "electorate": 3295
+      },
+      "sourceStationRefs": [
+        137,
+        138
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "東區",
+      "villageNameAsPublishedCSV": "復興里",
+      "verifiedTown": "東區",
+      "verifiedVillage": "復興里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "003",
+        "0068"
+      ],
+      "ballotVotes": [
+        2,
+        584,
+        289
+      ],
+      "turnout": {
+        "valid": 875,
+        "invalid": 7,
+        "ballots": 882,
+        "electorate": 3190
+      },
+      "sourceStationRefs": [
+        139,
+        140
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "東區",
+      "villageNameAsPublishedCSV": "自強里",
+      "verifiedTown": "東區",
+      "verifiedVillage": "自強里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "003",
+        "0069"
+      ],
+      "ballotVotes": [
+        6,
+        744,
+        383
+      ],
+      "turnout": {
+        "valid": 1133,
+        "invalid": 9,
+        "ballots": 1142,
+        "electorate": 4554
+      },
+      "sourceStationRefs": [
+        141,
+        142,
+        143
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "東區",
+      "villageNameAsPublishedCSV": "東聖里",
+      "verifiedTown": "東區",
+      "verifiedVillage": "東聖里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "003",
+        "0070"
+      ],
+      "ballotVotes": [
+        4,
+        369,
+        221
+      ],
+      "turnout": {
+        "valid": 594,
+        "invalid": 5,
+        "ballots": 599,
+        "electorate": 2214
+      },
+      "sourceStationRefs": [
+        144
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "東區",
+      "villageNameAsPublishedCSV": "關聖里",
+      "verifiedTown": "東區",
+      "verifiedVillage": "關聖里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "003",
+        "0071"
+      ],
+      "ballotVotes": [
+        3,
+        509,
+        412
+      ],
+      "turnout": {
+        "valid": 924,
+        "invalid": 3,
+        "ballots": 927,
+        "electorate": 3542
+      },
+      "sourceStationRefs": [
+        145,
+        146
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "東區",
+      "villageNameAsPublishedCSV": "南聖里",
+      "verifiedTown": "東區",
+      "verifiedVillage": "南聖里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "003",
+        "0072"
+      ],
+      "ballotVotes": [
+        3,
+        340,
+        202
+      ],
+      "turnout": {
+        "valid": 545,
+        "invalid": 2,
+        "ballots": 547,
+        "electorate": 2144
+      },
+      "sourceStationRefs": [
+        147
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "東區",
+      "villageNameAsPublishedCSV": "文聖里",
+      "verifiedTown": "東區",
+      "verifiedVillage": "文聖里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "003",
+        "0073"
+      ],
+      "ballotVotes": [
+        9,
+        472,
+        346
+      ],
+      "turnout": {
+        "valid": 827,
+        "invalid": 4,
+        "ballots": 831,
+        "electorate": 3349
+      },
+      "sourceStationRefs": [
+        148,
+        149
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "東區",
+      "villageNameAsPublishedCSV": "後甲里",
+      "verifiedTown": "東區",
+      "verifiedVillage": "後甲里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "003",
+        "0074"
+      ],
+      "ballotVotes": [
+        4,
+        552,
+        335
+      ],
+      "turnout": {
+        "valid": 891,
+        "invalid": 0,
+        "ballots": 891,
+        "electorate": 2955
+      },
+      "sourceStationRefs": [
+        150,
+        151
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "東區",
+      "villageNameAsPublishedCSV": "東光里",
+      "verifiedTown": "東區",
+      "verifiedVillage": "東光里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "003",
+        "0075"
+      ],
+      "ballotVotes": [
+        0,
+        650,
+        579
+      ],
+      "turnout": {
+        "valid": 1229,
+        "invalid": 3,
+        "ballots": 1232,
+        "electorate": 4769
+      },
+      "sourceStationRefs": [
+        152,
+        153,
+        154
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "東區",
+      "villageNameAsPublishedCSV": "東明里",
+      "verifiedTown": "東區",
+      "verifiedVillage": "東明里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "003",
+        "0076"
+      ],
+      "ballotVotes": [
+        3,
+        498,
+        363
+      ],
+      "turnout": {
+        "valid": 864,
+        "invalid": 5,
+        "ballots": 869,
+        "electorate": 3220
+      },
+      "sourceStationRefs": [
+        155,
+        156
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "東區",
+      "villageNameAsPublishedCSV": "莊敬里",
+      "verifiedTown": "東區",
+      "verifiedVillage": "莊敬里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "003",
+        "0077"
+      ],
+      "ballotVotes": [
+        4,
+        562,
+        480
+      ],
+      "turnout": {
+        "valid": 1046,
+        "invalid": 9,
+        "ballots": 1055,
+        "electorate": 3682
+      },
+      "sourceStationRefs": [
+        157,
+        158
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "東區",
+      "villageNameAsPublishedCSV": "小東里",
+      "verifiedTown": "東區",
+      "verifiedVillage": "小東里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "003",
+        "0078"
+      ],
+      "ballotVotes": [
+        9,
+        565,
+        507
+      ],
+      "turnout": {
+        "valid": 1081,
+        "invalid": 6,
+        "ballots": 1087,
+        "electorate": 4251
+      },
+      "sourceStationRefs": [
+        159,
+        160,
+        161
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "東區",
+      "villageNameAsPublishedCSV": "大學里",
+      "verifiedTown": "東區",
+      "verifiedVillage": "大學里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "003",
+        "0079"
+      ],
+      "ballotVotes": [
+        2,
+        243,
+        137
+      ],
+      "turnout": {
+        "valid": 382,
+        "invalid": 3,
+        "ballots": 385,
+        "electorate": 1294
+      },
+      "sourceStationRefs": [
+        162
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "東區",
+      "villageNameAsPublishedCSV": "成大里",
+      "verifiedTown": "東區",
+      "verifiedVillage": "成大里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "003",
+        "0080"
+      ],
+      "ballotVotes": [
+        6,
+        307,
+        349
+      ],
+      "turnout": {
+        "valid": 662,
+        "invalid": 1,
+        "ballots": 663,
+        "electorate": 2194
+      },
+      "sourceStationRefs": [
+        163,
+        164
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "東區",
+      "villageNameAsPublishedCSV": "東門里",
+      "verifiedTown": "東區",
+      "verifiedVillage": "東門里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "003",
+        "0081"
+      ],
+      "ballotVotes": [
+        0,
+        389,
+        191
+      ],
+      "turnout": {
+        "valid": 580,
+        "invalid": 3,
+        "ballots": 583,
+        "electorate": 1959
+      },
+      "sourceStationRefs": [
+        165,
+        166
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "東區",
+      "villageNameAsPublishedCSV": "圍下里",
+      "verifiedTown": "東區",
+      "verifiedVillage": "圍下里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "003",
+        "0082"
+      ],
+      "ballotVotes": [
+        3,
+        359,
+        273
+      ],
+      "turnout": {
+        "valid": 635,
+        "invalid": 4,
+        "ballots": 639,
+        "electorate": 2015
+      },
+      "sourceStationRefs": [
+        167,
+        168
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "東區",
+      "villageNameAsPublishedCSV": "中西里",
+      "verifiedTown": "東區",
+      "verifiedVillage": "中西里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "003",
+        "0083"
+      ],
+      "ballotVotes": [
+        3,
+        522,
+        326
+      ],
+      "turnout": {
+        "valid": 851,
+        "invalid": 3,
+        "ballots": 854,
+        "electorate": 3096
+      },
+      "sourceStationRefs": [
+        169,
+        170
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "東區",
+      "villageNameAsPublishedCSV": "東安里",
+      "verifiedTown": "東區",
+      "verifiedVillage": "東安里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "003",
+        "0084"
+      ],
+      "ballotVotes": [
+        0,
+        281,
+        154
+      ],
+      "turnout": {
+        "valid": 435,
+        "invalid": 8,
+        "ballots": 443,
+        "electorate": 1503
+      },
+      "sourceStationRefs": [
+        171
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "東區",
+      "villageNameAsPublishedCSV": "新東里",
+      "verifiedTown": "東區",
+      "verifiedVillage": "新東里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "003",
+        "0085"
+      ],
+      "ballotVotes": [
+        6,
+        469,
+        321
+      ],
+      "turnout": {
+        "valid": 796,
+        "invalid": 1,
+        "ballots": 797,
+        "electorate": 2464
+      },
+      "sourceStationRefs": [
+        172,
+        173
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "東區",
+      "villageNameAsPublishedCSV": "崇誨里",
+      "verifiedTown": "東區",
+      "verifiedVillage": "崇誨里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "003",
+        "0086"
+      ],
+      "ballotVotes": [
+        3,
+        371,
+        500
+      ],
+      "turnout": {
+        "valid": 874,
+        "invalid": 5,
+        "ballots": 879,
+        "electorate": 2627
+      },
+      "sourceStationRefs": [
+        174,
+        175
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "東區",
+      "villageNameAsPublishedCSV": "衛國里",
+      "verifiedTown": "東區",
+      "verifiedVillage": "衛國里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "003",
+        "0087"
+      ],
+      "ballotVotes": [
+        3,
+        278,
+        185
+      ],
+      "turnout": {
+        "valid": 466,
+        "invalid": 5,
+        "ballots": 471,
+        "electorate": 1559
+      },
+      "sourceStationRefs": [
+        176
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "東區",
+      "villageNameAsPublishedCSV": "裕農里",
+      "verifiedTown": "東區",
+      "verifiedVillage": "裕農里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "003",
+        "0088"
+      ],
+      "ballotVotes": [
+        2,
+        544,
+        358
+      ],
+      "turnout": {
+        "valid": 904,
+        "invalid": 5,
+        "ballots": 909,
+        "electorate": 2926
+      },
+      "sourceStationRefs": [
+        177,
+        178
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "東區",
+      "villageNameAsPublishedCSV": "富強里",
+      "verifiedTown": "東區",
+      "verifiedVillage": "富強里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "003",
+        "0089"
+      ],
+      "ballotVotes": [
+        14,
+        768,
+        368
+      ],
+      "turnout": {
+        "valid": 1150,
+        "invalid": 10,
+        "ballots": 1160,
+        "electorate": 4058
+      },
+      "sourceStationRefs": [
+        179,
+        180
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "東區",
+      "villageNameAsPublishedCSV": "富裕里",
+      "verifiedTown": "東區",
+      "verifiedVillage": "富裕里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "003",
+        "0090"
+      ],
+      "ballotVotes": [
+        1,
+        375,
+        206
+      ],
+      "turnout": {
+        "valid": 582,
+        "invalid": 4,
+        "ballots": 586,
+        "electorate": 2155
+      },
+      "sourceStationRefs": [
+        181
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "東區",
+      "villageNameAsPublishedCSV": "忠孝里",
+      "verifiedTown": "東區",
+      "verifiedVillage": "忠孝里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "003",
+        "0091"
+      ],
+      "ballotVotes": [
+        8,
+        522,
+        662
+      ],
+      "turnout": {
+        "valid": 1192,
+        "invalid": 5,
+        "ballots": 1197,
+        "electorate": 4217
+      },
+      "sourceStationRefs": [
+        182,
+        183,
+        184
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "東區",
+      "villageNameAsPublishedCSV": "崇明里",
+      "verifiedTown": "東區",
+      "verifiedVillage": "崇明里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "003",
+        "0092"
+      ],
+      "ballotVotes": [
+        5,
+        501,
+        412
+      ],
+      "turnout": {
+        "valid": 918,
+        "invalid": 3,
+        "ballots": 921,
+        "electorate": 3729
+      },
+      "sourceStationRefs": [
+        185,
+        186
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "東區",
+      "villageNameAsPublishedCSV": "大福里",
+      "verifiedTown": "東區",
+      "verifiedVillage": "大福里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "003",
+        "0093"
+      ],
+      "ballotVotes": [
+        6,
+        385,
+        263
+      ],
+      "turnout": {
+        "valid": 654,
+        "invalid": 6,
+        "ballots": 660,
+        "electorate": 2062
+      },
+      "sourceStationRefs": [
+        187
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "東區",
+      "villageNameAsPublishedCSV": "大德里",
+      "verifiedTown": "東區",
+      "verifiedVillage": "大德里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "003",
+        "0094"
+      ],
+      "ballotVotes": [
+        4,
+        290,
+        198
+      ],
+      "turnout": {
+        "valid": 492,
+        "invalid": 3,
+        "ballots": 495,
+        "electorate": 1605
+      },
+      "sourceStationRefs": [
+        188
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "東區",
+      "villageNameAsPublishedCSV": "路東里",
+      "verifiedTown": "東區",
+      "verifiedVillage": "路東里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "003",
+        "0095"
+      ],
+      "ballotVotes": [
+        3,
+        219,
+        188
+      ],
+      "turnout": {
+        "valid": 410,
+        "invalid": 1,
+        "ballots": 411,
+        "electorate": 1443
+      },
+      "sourceStationRefs": [
+        189
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "東區",
+      "villageNameAsPublishedCSV": "大同里",
+      "verifiedTown": "東區",
+      "verifiedVillage": "大同里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "003",
+        "0096"
+      ],
+      "ballotVotes": [
+        6,
+        531,
+        315
+      ],
+      "turnout": {
+        "valid": 852,
+        "invalid": 1,
+        "ballots": 853,
+        "electorate": 2924
+      },
+      "sourceStationRefs": [
+        190,
+        191
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "東區",
+      "villageNameAsPublishedCSV": "泉南里",
+      "verifiedTown": "東區",
+      "verifiedVillage": "泉南里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "003",
+        "0097"
+      ],
+      "ballotVotes": [
+        9,
+        770,
+        497
+      ],
+      "turnout": {
+        "valid": 1276,
+        "invalid": 6,
+        "ballots": 1282,
+        "electorate": 4381
+      },
+      "sourceStationRefs": [
+        192,
+        193,
+        194
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "東區",
+      "villageNameAsPublishedCSV": "龍山里",
+      "verifiedTown": "東區",
+      "verifiedVillage": "龍山里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "003",
+        "0098"
+      ],
+      "ballotVotes": [
+        6,
+        610,
+        380
+      ],
+      "turnout": {
+        "valid": 996,
+        "invalid": 0,
+        "ballots": 996,
+        "electorate": 3653
+      },
+      "sourceStationRefs": [
+        195,
+        196
+      ]
+    },
+    {
+      "townNameAsPublishedCSV": "東區",
+      "villageNameAsPublishedCSV": "德光里",
+      "verifiedTown": "東區",
+      "verifiedVillage": "德光里",
+      "sourceKey": [
+        "04",
+        "000",
+        "04",
+        "003",
+        "0099"
+      ],
+      "ballotVotes": [
+        6,
+        564,
+        456
+      ],
+      "turnout": {
+        "valid": 1026,
+        "invalid": 3,
+        "ballots": 1029,
+        "electorate": 3746
+      },
+      "sourceStationRefs": [
+        197,
+        198
+      ]
+    }
+  ],
+  "limits": [
+    "Official raw and adjudicated labels coexist; no vote changes or extrapolation.",
+    "No election-day exact geometry. Not a coverage attestation of modern boundaries.",
+    "Only four core tally stats, no issued/not-cast distinction in website view."
+  ]
+}

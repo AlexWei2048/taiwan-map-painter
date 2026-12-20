@@ -1,0 +1,1473 @@
+{
+  "schemaVersion": 1,
+  "stage": "retained proof for actual_scope only",
+  "taskId": "village:by:legislative:2023-01-08:台北市:3",
+  "contestId": "by:legislative:2023-01-08:台北市:3",
+  "date": "2023-01-08",
+  "historicalResearchPR": 335,
+  "scope": {
+    "allOf": "中山區",
+    "partialOf": "松山區",
+    "announcedSongshanVillages": [
+      "精忠里",
+      "東光里",
+      "龍田里",
+      "東昌里",
+      "東勢里",
+      "中華里",
+      "民有里",
+      "民福里",
+      "松基里",
+      "莊敬里",
+      "東榮里",
+      "新益里",
+      "新東里",
+      "介壽里",
+      "三民里",
+      "富錦里",
+      "富泰里",
+      "自強里",
+      "鵬程里",
+      "安平里"
+    ],
+    "expectedNamedUnitsFromContemporaryForm8AndAssignments": 62,
+    "flavour": "regional",
+    "seats": 1
+  },
+  "sourceFiles": [
+    {
+      "url": "https://web.cec.gov.tw/api/file/2f0c90e8-9e2f-42e6-9023-bdb3ae4438a7.pdf",
+      "sha256": "8627f1f7a0ee0f0bd2ad5434668e5e042624801e8a253c751ead260db72d304a",
+      "page": 3,
+      "kind": "official candidate registration instructions, statutory scope"
+    },
+    {
+      "url": "https://web.cec.gov.tw/api/file/c0e474d8-bf28-4894-8af3-3cbd56f6773f.pdf",
+      "sha256": "6e8d6aa5177f5d68bb78608a08b9bfade2d0dd2bb0b589bf0304188d1302310f",
+      "page": 1,
+      "kind": "contemporaneous CEC release, same agency, independent document but not independent family"
+    },
+    {
+      "url": "https://web.cec.gov.tw/api/file/ef3d577e-7cf5-497f-afa4-d88488c1524b.pdf",
+      "sha256": "14de0b886c8aa208ec1efe87823fca831d748690bb2f5e70889b5b4d032557f9"
+    }
+  ],
+  "checks": {
+    "assignedUniqueStationIds": 233,
+    "stationAssignmentUniqueTownVillageKeys": 62,
+    "namedVillageForm8Keys": 62,
+    "songshanAnnouncedNamesExact": 20,
+    "formalElectorateUnchanged": 267965
+  },
+  "held": [
+    "election_date_roster (official village codes and date version still unresolved)",
+    "boundary",
+    "mapping"
+  ],
+  "limits": [
+    "The station-scope list verifies place coverage; not station vote returns or legal polygons.",
+    "Candidate data may not close #335: the Kaohsiung scope in the same PR is separate and unresolved."
+  ],
+  "fixedResearchHead": "fddee6d444c1add79beaf273820bffd693db03d1",
+  "officialAssignmentIndex": [
+    {
+      "station": "001",
+      "town": "中山區",
+      "village": "正守里",
+      "page": 2
+    },
+    {
+      "station": "002",
+      "town": "中山區",
+      "village": "正守里",
+      "page": 2
+    },
+    {
+      "station": "003",
+      "town": "中山區",
+      "village": "正義里",
+      "page": 2
+    },
+    {
+      "station": "004",
+      "town": "中山區",
+      "village": "正義里",
+      "page": 2
+    },
+    {
+      "station": "005",
+      "town": "中山區",
+      "village": "正義里",
+      "page": 2
+    },
+    {
+      "station": "006",
+      "town": "中山區",
+      "village": "正得里",
+      "page": 2
+    },
+    {
+      "station": "007",
+      "town": "中山區",
+      "village": "正得里",
+      "page": 2
+    },
+    {
+      "station": "008",
+      "town": "中山區",
+      "village": "民安里",
+      "page": 2
+    },
+    {
+      "station": "009",
+      "town": "中山區",
+      "village": "民安里",
+      "page": 2
+    },
+    {
+      "station": "010",
+      "town": "中山區",
+      "village": "民安里",
+      "page": 2
+    },
+    {
+      "station": "011",
+      "town": "中山區",
+      "village": "康樂里",
+      "page": 2
+    },
+    {
+      "station": "012",
+      "town": "中山區",
+      "village": "康樂里",
+      "page": 2
+    },
+    {
+      "station": "013",
+      "town": "中山區",
+      "village": "中山里",
+      "page": 2
+    },
+    {
+      "station": "014",
+      "town": "中山區",
+      "village": "中山里",
+      "page": 2
+    },
+    {
+      "station": "015",
+      "town": "中山區",
+      "village": "中山里",
+      "page": 2
+    },
+    {
+      "station": "016",
+      "town": "中山區",
+      "village": "中山里",
+      "page": 2
+    },
+    {
+      "station": "017",
+      "town": "中山區",
+      "village": "中山里",
+      "page": 2
+    },
+    {
+      "station": "018",
+      "town": "中山區",
+      "village": "聚盛里",
+      "page": 2
+    },
+    {
+      "station": "019",
+      "town": "中山區",
+      "village": "聚盛里",
+      "page": 2
+    },
+    {
+      "station": "020",
+      "town": "中山區",
+      "village": "聚盛里",
+      "page": 2
+    },
+    {
+      "station": "021",
+      "town": "中山區",
+      "village": "集英里",
+      "page": 2
+    },
+    {
+      "station": "022",
+      "town": "中山區",
+      "village": "集英里",
+      "page": 2
+    },
+    {
+      "station": "023",
+      "town": "中山區",
+      "village": "集英里",
+      "page": 2
+    },
+    {
+      "station": "024",
+      "town": "中山區",
+      "village": "集英里",
+      "page": 2
+    },
+    {
+      "station": "025",
+      "town": "中山區",
+      "village": "集英里",
+      "page": 2
+    },
+    {
+      "station": "026",
+      "town": "中山區",
+      "village": "聚葉里",
+      "page": 2
+    },
+    {
+      "station": "027",
+      "town": "中山區",
+      "village": "聚葉里",
+      "page": 2
+    },
+    {
+      "station": "028",
+      "town": "中山區",
+      "village": "聚葉里",
+      "page": 2
+    },
+    {
+      "station": "029",
+      "town": "中山區",
+      "village": "恆安里",
+      "page": 2
+    },
+    {
+      "station": "030",
+      "town": "中山區",
+      "village": "恆安里",
+      "page": 2
+    },
+    {
+      "station": "031",
+      "town": "中山區",
+      "village": "恆安里",
+      "page": 2
+    },
+    {
+      "station": "032",
+      "town": "中山區",
+      "village": "恆安里",
+      "page": 2
+    },
+    {
+      "station": "033",
+      "town": "中山區",
+      "village": "晴光里",
+      "page": 2
+    },
+    {
+      "station": "034",
+      "town": "中山區",
+      "village": "晴光里",
+      "page": 2
+    },
+    {
+      "station": "035",
+      "town": "中山區",
+      "village": "晴光里",
+      "page": 2
+    },
+    {
+      "station": "036",
+      "town": "中山區",
+      "village": "晴光里",
+      "page": 2
+    },
+    {
+      "station": "037",
+      "town": "中山區",
+      "village": "圓山里",
+      "page": 2
+    },
+    {
+      "station": "038",
+      "town": "中山區",
+      "village": "圓山里",
+      "page": 2
+    },
+    {
+      "station": "039",
+      "town": "中山區",
+      "village": "圓山里",
+      "page": 2
+    },
+    {
+      "station": "040",
+      "town": "中山區",
+      "village": "新庄里",
+      "page": 2
+    },
+    {
+      "station": "041",
+      "town": "中山區",
+      "village": "新庄里",
+      "page": 2
+    },
+    {
+      "station": "042",
+      "town": "中山區",
+      "village": "新庄里",
+      "page": 2
+    },
+    {
+      "station": "043",
+      "town": "中山區",
+      "village": "劍潭里",
+      "page": 2
+    },
+    {
+      "station": "044",
+      "town": "中山區",
+      "village": "劍潭里",
+      "page": 2
+    },
+    {
+      "station": "045",
+      "town": "中山區",
+      "village": "劍潭里",
+      "page": 2
+    },
+    {
+      "station": "046",
+      "town": "中山區",
+      "village": "大直里",
+      "page": 2
+    },
+    {
+      "station": "047",
+      "town": "中山區",
+      "village": "大直里",
+      "page": 2
+    },
+    {
+      "station": "048",
+      "town": "中山區",
+      "village": "大直里",
+      "page": 2
+    },
+    {
+      "station": "049",
+      "town": "中山區",
+      "village": "大直里",
+      "page": 2
+    },
+    {
+      "station": "050",
+      "town": "中山區",
+      "village": "大直里",
+      "page": 2
+    },
+    {
+      "station": "051",
+      "town": "中山區",
+      "village": "大直里",
+      "page": 2
+    },
+    {
+      "station": "052",
+      "town": "中山區",
+      "village": "成功里",
+      "page": 2
+    },
+    {
+      "station": "053",
+      "town": "中山區",
+      "village": "成功里",
+      "page": 2
+    },
+    {
+      "station": "054",
+      "town": "中山區",
+      "village": "成功里",
+      "page": 2
+    },
+    {
+      "station": "055",
+      "town": "中山區",
+      "village": "成功里",
+      "page": 2
+    },
+    {
+      "station": "056",
+      "town": "中山區",
+      "village": "永安里",
+      "page": 2
+    },
+    {
+      "station": "057",
+      "town": "中山區",
+      "village": "永安里",
+      "page": 2
+    },
+    {
+      "station": "058",
+      "town": "中山區",
+      "village": "永安里",
+      "page": 2
+    },
+    {
+      "station": "059",
+      "town": "中山區",
+      "village": "永安里",
+      "page": 2
+    },
+    {
+      "station": "060",
+      "town": "中山區",
+      "village": "永安里",
+      "page": 2
+    },
+    {
+      "station": "061",
+      "town": "中山區",
+      "village": "永安里",
+      "page": 2
+    },
+    {
+      "station": "062",
+      "town": "中山區",
+      "village": "金泰里",
+      "page": 2
+    },
+    {
+      "station": "063",
+      "town": "中山區",
+      "village": "金泰里",
+      "page": 2
+    },
+    {
+      "station": "064",
+      "town": "中山區",
+      "village": "金泰里",
+      "page": 2
+    },
+    {
+      "station": "065",
+      "town": "中山區",
+      "village": "金泰里",
+      "page": 2
+    },
+    {
+      "station": "066",
+      "town": "中山區",
+      "village": "金泰里",
+      "page": 2
+    },
+    {
+      "station": "067",
+      "town": "中山區",
+      "village": "北安里",
+      "page": 2
+    },
+    {
+      "station": "068",
+      "town": "中山區",
+      "village": "北安里",
+      "page": 2
+    },
+    {
+      "station": "069",
+      "town": "中山區",
+      "village": "新喜里",
+      "page": 2
+    },
+    {
+      "station": "070",
+      "town": "中山區",
+      "village": "新喜里",
+      "page": 2
+    },
+    {
+      "station": "071",
+      "town": "中山區",
+      "village": "新喜里",
+      "page": 2
+    },
+    {
+      "station": "072",
+      "town": "中山區",
+      "village": "新福里",
+      "page": 2
+    },
+    {
+      "station": "073",
+      "town": "中山區",
+      "village": "新福里",
+      "page": 2
+    },
+    {
+      "station": "074",
+      "town": "中山區",
+      "village": "新福里",
+      "page": 2
+    },
+    {
+      "station": "075",
+      "town": "中山區",
+      "village": "松江里",
+      "page": 2
+    },
+    {
+      "station": "076",
+      "town": "中山區",
+      "village": "松江里",
+      "page": 2
+    },
+    {
+      "station": "077",
+      "town": "中山區",
+      "village": "松江里",
+      "page": 2
+    },
+    {
+      "station": "078",
+      "town": "中山區",
+      "village": "松江里",
+      "page": 2
+    },
+    {
+      "station": "079",
+      "town": "中山區",
+      "village": "新生里",
+      "page": 2
+    },
+    {
+      "station": "080",
+      "town": "中山區",
+      "village": "新生里",
+      "page": 2
+    },
+    {
+      "station": "081",
+      "town": "中山區",
+      "village": "新生里",
+      "page": 2
+    },
+    {
+      "station": "082",
+      "town": "中山區",
+      "village": "中庄里",
+      "page": 2
+    },
+    {
+      "station": "083",
+      "town": "中山區",
+      "village": "中庄里",
+      "page": 2
+    },
+    {
+      "station": "084",
+      "town": "中山區",
+      "village": "中庄里",
+      "page": 2
+    },
+    {
+      "station": "085",
+      "town": "中山區",
+      "village": "大佳里",
+      "page": 2
+    },
+    {
+      "station": "086",
+      "town": "中山區",
+      "village": "行政里",
+      "page": 2
+    },
+    {
+      "station": "087",
+      "town": "中山區",
+      "village": "行政里",
+      "page": 2
+    },
+    {
+      "station": "088",
+      "town": "中山區",
+      "village": "行政里",
+      "page": 2
+    },
+    {
+      "station": "089",
+      "town": "中山區",
+      "village": "行政里",
+      "page": 2
+    },
+    {
+      "station": "090",
+      "town": "中山區",
+      "village": "行仁里",
+      "page": 2
+    },
+    {
+      "station": "091",
+      "town": "中山區",
+      "village": "行仁里",
+      "page": 2
+    },
+    {
+      "station": "092",
+      "town": "中山區",
+      "village": "行仁里",
+      "page": 2
+    },
+    {
+      "station": "093",
+      "town": "中山區",
+      "village": "行仁里",
+      "page": 2
+    },
+    {
+      "station": "094",
+      "town": "中山區",
+      "village": "行仁里",
+      "page": 2
+    },
+    {
+      "station": "095",
+      "town": "中山區",
+      "village": "行孝里",
+      "page": 2
+    },
+    {
+      "station": "096",
+      "town": "中山區",
+      "village": "行孝里",
+      "page": 2
+    },
+    {
+      "station": "097",
+      "town": "中山區",
+      "village": "行孝里",
+      "page": 2
+    },
+    {
+      "station": "098",
+      "town": "中山區",
+      "village": "下埤里",
+      "page": 2
+    },
+    {
+      "station": "099",
+      "town": "中山區",
+      "village": "下埤里",
+      "page": 2
+    },
+    {
+      "station": "100",
+      "town": "中山區",
+      "village": "下埤里",
+      "page": 2
+    },
+    {
+      "station": "101",
+      "town": "中山區",
+      "village": "下埤里",
+      "page": 2
+    },
+    {
+      "station": "102",
+      "town": "中山區",
+      "village": "下埤里",
+      "page": 2
+    },
+    {
+      "station": "103",
+      "town": "中山區",
+      "village": "江寧里",
+      "page": 2
+    },
+    {
+      "station": "104",
+      "town": "中山區",
+      "village": "江寧里",
+      "page": 2
+    },
+    {
+      "station": "105",
+      "town": "中山區",
+      "village": "江寧里",
+      "page": 2
+    },
+    {
+      "station": "106",
+      "town": "中山區",
+      "village": "江寧里",
+      "page": 2
+    },
+    {
+      "station": "107",
+      "town": "中山區",
+      "village": "江山里",
+      "page": 2
+    },
+    {
+      "station": "108",
+      "town": "中山區",
+      "village": "江山里",
+      "page": 2
+    },
+    {
+      "station": "109",
+      "town": "中山區",
+      "village": "江山里",
+      "page": 2
+    },
+    {
+      "station": "110",
+      "town": "中山區",
+      "village": "江山里",
+      "page": 2
+    },
+    {
+      "station": "111",
+      "town": "中山區",
+      "village": "江山里",
+      "page": 2
+    },
+    {
+      "station": "112",
+      "town": "中山區",
+      "village": "中吉里",
+      "page": 2
+    },
+    {
+      "station": "113",
+      "town": "中山區",
+      "village": "中吉里",
+      "page": 2
+    },
+    {
+      "station": "114",
+      "town": "中山區",
+      "village": "中吉里",
+      "page": 2
+    },
+    {
+      "station": "115",
+      "town": "中山區",
+      "village": "中吉里",
+      "page": 2
+    },
+    {
+      "station": "116",
+      "town": "中山區",
+      "village": "中原里",
+      "page": 2
+    },
+    {
+      "station": "117",
+      "town": "中山區",
+      "village": "中原里",
+      "page": 2
+    },
+    {
+      "station": "118",
+      "town": "中山區",
+      "village": "中原里",
+      "page": 2
+    },
+    {
+      "station": "119",
+      "town": "中山區",
+      "village": "中原里",
+      "page": 2
+    },
+    {
+      "station": "120",
+      "town": "中山區",
+      "village": "興亞里",
+      "page": 2
+    },
+    {
+      "station": "121",
+      "town": "中山區",
+      "village": "興亞里",
+      "page": 2
+    },
+    {
+      "station": "122",
+      "town": "中山區",
+      "village": "興亞里",
+      "page": 2
+    },
+    {
+      "station": "123",
+      "town": "中山區",
+      "village": "興亞里",
+      "page": 2
+    },
+    {
+      "station": "124",
+      "town": "中山區",
+      "village": "中央里",
+      "page": 2
+    },
+    {
+      "station": "125",
+      "town": "中山區",
+      "village": "中央里",
+      "page": 2
+    },
+    {
+      "station": "126",
+      "town": "中山區",
+      "village": "中央里",
+      "page": 2
+    },
+    {
+      "station": "127",
+      "town": "中山區",
+      "village": "朱馥里",
+      "page": 2
+    },
+    {
+      "station": "128",
+      "town": "中山區",
+      "village": "朱馥里",
+      "page": 2
+    },
+    {
+      "station": "129",
+      "town": "中山區",
+      "village": "朱馥里",
+      "page": 2
+    },
+    {
+      "station": "130",
+      "town": "中山區",
+      "village": "朱馥里",
+      "page": 2
+    },
+    {
+      "station": "131",
+      "town": "中山區",
+      "village": "龍洲里",
+      "page": 2
+    },
+    {
+      "station": "132",
+      "town": "中山區",
+      "village": "龍洲里",
+      "page": 2
+    },
+    {
+      "station": "133",
+      "town": "中山區",
+      "village": "龍洲里",
+      "page": 2
+    },
+    {
+      "station": "134",
+      "town": "中山區",
+      "village": "龍洲里",
+      "page": 2
+    },
+    {
+      "station": "135",
+      "town": "中山區",
+      "village": "朱園里",
+      "page": 2
+    },
+    {
+      "station": "136",
+      "town": "中山區",
+      "village": "朱園里",
+      "page": 2
+    },
+    {
+      "station": "137",
+      "town": "中山區",
+      "village": "朱園里",
+      "page": 2
+    },
+    {
+      "station": "138",
+      "town": "中山區",
+      "village": "埤頭里",
+      "page": 2
+    },
+    {
+      "station": "139",
+      "town": "中山區",
+      "village": "埤頭里",
+      "page": 2
+    },
+    {
+      "station": "140",
+      "town": "中山區",
+      "village": "埤頭里",
+      "page": 2
+    },
+    {
+      "station": "141",
+      "town": "中山區",
+      "village": "朱崙里",
+      "page": 2
+    },
+    {
+      "station": "142",
+      "town": "中山區",
+      "village": "朱崙里",
+      "page": 2
+    },
+    {
+      "station": "143",
+      "town": "中山區",
+      "village": "力行里",
+      "page": 2
+    },
+    {
+      "station": "144",
+      "town": "中山區",
+      "village": "力行里",
+      "page": 2
+    },
+    {
+      "station": "145",
+      "town": "中山區",
+      "village": "力行里",
+      "page": 2
+    },
+    {
+      "station": "146",
+      "town": "中山區",
+      "village": "力行里",
+      "page": 2
+    },
+    {
+      "station": "147",
+      "town": "中山區",
+      "village": "復華里",
+      "page": 2
+    },
+    {
+      "station": "148",
+      "town": "中山區",
+      "village": "復華里",
+      "page": 2
+    },
+    {
+      "station": "149",
+      "town": "中山區",
+      "village": "復華里",
+      "page": 2
+    },
+    {
+      "station": "150",
+      "town": "松山區",
+      "village": "莊敬里",
+      "page": 2
+    },
+    {
+      "station": "151",
+      "town": "松山區",
+      "village": "莊敬里",
+      "page": 2
+    },
+    {
+      "station": "152",
+      "town": "松山區",
+      "village": "莊敬里",
+      "page": 2
+    },
+    {
+      "station": "153",
+      "town": "松山區",
+      "village": "莊敬里",
+      "page": 2
+    },
+    {
+      "station": "154",
+      "town": "松山區",
+      "village": "東榮里",
+      "page": 2
+    },
+    {
+      "station": "155",
+      "town": "松山區",
+      "village": "東榮里",
+      "page": 2
+    },
+    {
+      "station": "156",
+      "town": "松山區",
+      "village": "東榮里",
+      "page": 2
+    },
+    {
+      "station": "157",
+      "town": "松山區",
+      "village": "東榮里",
+      "page": 2
+    },
+    {
+      "station": "158",
+      "town": "松山區",
+      "village": "東榮里",
+      "page": 2
+    },
+    {
+      "station": "159",
+      "town": "松山區",
+      "village": "三民里",
+      "page": 2
+    },
+    {
+      "station": "160",
+      "town": "松山區",
+      "village": "三民里",
+      "page": 2
+    },
+    {
+      "station": "161",
+      "town": "松山區",
+      "village": "三民里",
+      "page": 2
+    },
+    {
+      "station": "162",
+      "town": "松山區",
+      "village": "三民里",
+      "page": 2
+    },
+    {
+      "station": "163",
+      "town": "松山區",
+      "village": "三民里",
+      "page": 2
+    },
+    {
+      "station": "164",
+      "town": "松山區",
+      "village": "新益里",
+      "page": 2
+    },
+    {
+      "station": "165",
+      "town": "松山區",
+      "village": "新益里",
+      "page": 2
+    },
+    {
+      "station": "166",
+      "town": "松山區",
+      "village": "新益里",
+      "page": 2
+    },
+    {
+      "station": "167",
+      "town": "松山區",
+      "village": "富錦里",
+      "page": 2
+    },
+    {
+      "station": "168",
+      "town": "松山區",
+      "village": "富錦里",
+      "page": 2
+    },
+    {
+      "station": "169",
+      "town": "松山區",
+      "village": "富錦里",
+      "page": 2
+    },
+    {
+      "station": "170",
+      "town": "松山區",
+      "village": "富錦里",
+      "page": 2
+    },
+    {
+      "station": "171",
+      "town": "松山區",
+      "village": "新東里",
+      "page": 2
+    },
+    {
+      "station": "172",
+      "town": "松山區",
+      "village": "新東里",
+      "page": 2
+    },
+    {
+      "station": "173",
+      "town": "松山區",
+      "village": "新東里",
+      "page": 2
+    },
+    {
+      "station": "174",
+      "town": "松山區",
+      "village": "新東里",
+      "page": 2
+    },
+    {
+      "station": "175",
+      "town": "松山區",
+      "village": "富泰里",
+      "page": 2
+    },
+    {
+      "station": "176",
+      "town": "松山區",
+      "village": "富泰里",
+      "page": 2
+    },
+    {
+      "station": "177",
+      "town": "松山區",
+      "village": "富泰里",
+      "page": 2
+    },
+    {
+      "station": "178",
+      "town": "松山區",
+      "village": "介壽里",
+      "page": 2
+    },
+    {
+      "station": "179",
+      "town": "松山區",
+      "village": "介壽里",
+      "page": 2
+    },
+    {
+      "station": "180",
+      "town": "松山區",
+      "village": "介壽里",
+      "page": 2
+    },
+    {
+      "station": "181",
+      "town": "松山區",
+      "village": "精忠里",
+      "page": 2
+    },
+    {
+      "station": "182",
+      "town": "松山區",
+      "village": "精忠里",
+      "page": 2
+    },
+    {
+      "station": "183",
+      "town": "松山區",
+      "village": "精忠里",
+      "page": 2
+    },
+    {
+      "station": "184",
+      "town": "松山區",
+      "village": "東光里",
+      "page": 2
+    },
+    {
+      "station": "185",
+      "town": "松山區",
+      "village": "東光里",
+      "page": 2
+    },
+    {
+      "station": "186",
+      "town": "松山區",
+      "village": "東光里",
+      "page": 2
+    },
+    {
+      "station": "187",
+      "town": "松山區",
+      "village": "東光里",
+      "page": 2
+    },
+    {
+      "station": "188",
+      "town": "松山區",
+      "village": "東光里",
+      "page": 2
+    },
+    {
+      "station": "189",
+      "town": "松山區",
+      "village": "東光里",
+      "page": 2
+    },
+    {
+      "station": "190",
+      "town": "松山區",
+      "village": "龍田里",
+      "page": 2
+    },
+    {
+      "station": "191",
+      "town": "松山區",
+      "village": "龍田里",
+      "page": 2
+    },
+    {
+      "station": "192",
+      "town": "松山區",
+      "village": "龍田里",
+      "page": 2
+    },
+    {
+      "station": "193",
+      "town": "松山區",
+      "village": "龍田里",
+      "page": 2
+    },
+    {
+      "station": "194",
+      "town": "松山區",
+      "village": "龍田里",
+      "page": 2
+    },
+    {
+      "station": "195",
+      "town": "松山區",
+      "village": "龍田里",
+      "page": 2
+    },
+    {
+      "station": "196",
+      "town": "松山區",
+      "village": "龍田里",
+      "page": 2
+    },
+    {
+      "station": "197",
+      "town": "松山區",
+      "village": "東昌里",
+      "page": 2
+    },
+    {
+      "station": "198",
+      "town": "松山區",
+      "village": "東昌里",
+      "page": 2
+    },
+    {
+      "station": "199",
+      "town": "松山區",
+      "village": "東勢里",
+      "page": 2
+    },
+    {
+      "station": "200",
+      "town": "松山區",
+      "village": "東勢里",
+      "page": 2
+    },
+    {
+      "station": "201",
+      "town": "松山區",
+      "village": "東勢里",
+      "page": 2
+    },
+    {
+      "station": "202",
+      "town": "松山區",
+      "village": "中華里",
+      "page": 2
+    },
+    {
+      "station": "203",
+      "town": "松山區",
+      "village": "中華里",
+      "page": 2
+    },
+    {
+      "station": "204",
+      "town": "松山區",
+      "village": "中華里",
+      "page": 2
+    },
+    {
+      "station": "205",
+      "town": "松山區",
+      "village": "中華里",
+      "page": 2
+    },
+    {
+      "station": "206",
+      "town": "松山區",
+      "village": "民有里",
+      "page": 2
+    },
+    {
+      "station": "207",
+      "town": "松山區",
+      "village": "民有里",
+      "page": 2
+    },
+    {
+      "station": "208",
+      "town": "松山區",
+      "village": "民有里",
+      "page": 2
+    },
+    {
+      "station": "209",
+      "town": "松山區",
+      "village": "民有里",
+      "page": 2
+    },
+    {
+      "station": "210",
+      "town": "松山區",
+      "village": "民有里",
+      "page": 2
+    },
+    {
+      "station": "211",
+      "town": "松山區",
+      "village": "民有里",
+      "page": 2
+    },
+    {
+      "station": "212",
+      "town": "松山區",
+      "village": "民福里",
+      "page": 2
+    },
+    {
+      "station": "213",
+      "town": "松山區",
+      "village": "民福里",
+      "page": 2
+    },
+    {
+      "station": "214",
+      "town": "松山區",
+      "village": "民福里",
+      "page": 2
+    },
+    {
+      "station": "215",
+      "town": "松山區",
+      "village": "民福里",
+      "page": 2
+    },
+    {
+      "station": "216",
+      "town": "松山區",
+      "village": "松基里",
+      "page": 2
+    },
+    {
+      "station": "217",
+      "town": "松山區",
+      "village": "松基里",
+      "page": 2
+    },
+    {
+      "station": "218",
+      "town": "松山區",
+      "village": "松基里",
+      "page": 2
+    },
+    {
+      "station": "219",
+      "town": "松山區",
+      "village": "安平里",
+      "page": 2
+    },
+    {
+      "station": "220",
+      "town": "松山區",
+      "village": "安平里",
+      "page": 2
+    },
+    {
+      "station": "221",
+      "town": "松山區",
+      "village": "安平里",
+      "page": 2
+    },
+    {
+      "station": "222",
+      "town": "松山區",
+      "village": "安平里",
+      "page": 2
+    },
+    {
+      "station": "223",
+      "town": "松山區",
+      "village": "安平里",
+      "page": 2
+    },
+    {
+      "station": "224",
+      "town": "松山區",
+      "village": "鵬程里",
+      "page": 2
+    },
+    {
+      "station": "225",
+      "town": "松山區",
+      "village": "鵬程里",
+      "page": 2
+    },
+    {
+      "station": "226",
+      "town": "松山區",
+      "village": "鵬程里",
+      "page": 2
+    },
+    {
+      "station": "227",
+      "town": "松山區",
+      "village": "鵬程里",
+      "page": 2
+    },
+    {
+      "station": "228",
+      "town": "松山區",
+      "village": "自強里",
+      "page": 2
+    },
+    {
+      "station": "229",
+      "town": "松山區",
+      "village": "自強里",
+      "page": 2
+    },
+    {
+      "station": "230",
+      "town": "松山區",
+      "village": "自強里",
+      "page": 2
+    },
+    {
+      "station": "231",
+      "town": "松山區",
+      "village": "自強里",
+      "page": 2
+    },
+    {
+      "station": "232",
+      "town": "松山區",
+      "village": "自強里",
+      "page": 2
+    },
+    {
+      "station": "233",
+      "town": "松山區",
+      "village": "自強里",
+      "page": 2
+    }
+  ],
+  "recordedField": "actual_scope"
+}

@@ -581,3 +581,27 @@ test('2019 Form 8 villages render from published rows without implying geometry'
   assert((await block.textContent()).includes(label)||'東門里'===label&&(await block.textContent()).includes('东门里'));
  }
 });
+
+test('2011 official database village results retain historical labels and town scopes',{timeout:85000},async t=>{
+ const executablePath=process.env.ISLAND_TEST_CHROMIUM||undefined;
+ const browser=await chromium.launch({headless:true,executablePath,args:executablePath?['--no-sandbox']:[]});t.after(()=>browser.close());
+ const page=await browser.newPage({viewport:{width:390,height:860}});
+ for(const [contest,count,town,townCount,label] of [
+  ['by:legislative:2011-03-05:台南市:4',99,'安平區',15,'港仔里'],
+  ['by:legislative:2011-03-05:高雄市:4',72,'鳥松區',7,'坔埔里'],
+ ]){
+  await page.goto(base+'#/history/legislative/2011?level=district&nature=by-election&byContest='+encodeURIComponent(contest));
+  await page.reload();
+  const block=page.locator('#byElectionPrintedVillageReturns');
+  await block.locator('summary').click();
+  await block.locator('tbody tr').nth(count-1).waitFor();
+  assert.equal(await block.locator('tbody tr').count(),count);
+  assert.equal(await page.locator('#byElectionLevel option[value="village"]').count(),0);
+  await page.locator('#byElectionLevel').selectOption('town');
+  await page.locator('#byElectionTown').selectOption(town);
+  await block.locator('summary').click();
+  await block.locator('tbody tr').nth(townCount-1).waitFor();
+  assert.equal(await block.locator('tbody tr').count(),townCount);
+  assert((await block.textContent()).includes(label));
+ }
+});
