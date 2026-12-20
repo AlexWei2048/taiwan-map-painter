@@ -40,7 +40,7 @@ function backActions(){
  back.id='villageReturnParent';all.id='villageReturnAll';bar.append(back);if(parent.county)bar.append(all);return bar;
 }
 async function json(url){const ctrl=new AbortController(),t=setTimeout(()=>ctrl.abort(),30000);try{const r=await fetch(url,{signal:ctrl.signal});if(!r.ok)throw Error('资料读取失败 HTTP '+r.status);return await r.json()}finally{clearTimeout(t)}}
-async function getManifest(){if(manifest)return manifest;if(!manifestPromise)manifestPromise=json('assets/village-elections/manifest.json?v=20261221-tainan-plains-798').then(m=>{if(m.schemaVersion!==1||!Array.isArray(m.datasets))throw Error('村里目录版本错误');return manifest=m}).catch(e=>{manifestPromise=null;throw e});return manifestPromise}
+async function getManifest(){if(manifest)return manifest;if(!manifestPromise)manifestPromise=json('assets/village-elections/manifest.json?v=20261221-kaohsiung-803-mountain1').then(m=>{if(m.schemaVersion!==1||!Array.isArray(m.datasets))throw Error('村里目录版本错误');return manifest=m}).catch(e=>{manifestPromise=null;throw e});return manifestPromise}
 function ballotOptions(office=context.office){if(office==='council'){const present=root.History2022View?.combinedIdentities?.()||[],pooled=present.includes('indigenous')&&!present.includes('plains')&&!present.includes('mountain');return [['all','所有议员'],['regional','区域议员'],...(!pooled?[['plains','平地少数民族议员'],['mountain','山地少数民族议员']]:[]),...(present.includes('indigenous')?[['indigenous','少数民族（合设）议员']]:[])]}return office==='legislative'?[['all','所有民代'],['regional','区域民代'],...(context.year>=2008?[['party','不分区政党票']]:[]),['plains','平地少数民族民代'],['mountain','山地少数民族民代']]:[]}
 function effectiveBallot(){const ids=ballotOptions().map(([id])=>id);return ids.includes(state.ballot)?state.ballot:ids.includes('all')?'all':'regional'}
 function datasetFor(ballot){return manifest?.datasets.find(d=>d.year===context.year&&d.office===context.office&&d.ballot===ballot)}
@@ -184,6 +184,12 @@ function drawContent(){if(!host||!context||!document.body.classList.contains('vi
  if(error){host.append(note(error+'；读取失败不代表缺档。'),button('重试',()=>load()));return}
  if(!loaded){host.append(note('该年份／选举类别的村里资料尚未收录或核实。'+(context.county?'当前县市：'+context.county+'。':'')+'县市、乡镇及选区结果仍可在上级层级查询；这里不生成地图。'),note('当前可用：'+(manifest?.datasets.map(d=>d.year+' '+officeLabel(d)+(d.coverage?.status==='partial'?'（仅'+d.counties.map(c=>c.name).join('、')+'）':'')).join('；')||'目录待载入')));return}
  const {units,matches,d}=loaded;
+ const hasKhReportingSplit=[...(loaded.shards||[]),...(loaded.panels||[]).flatMap(p=>p.data?.shards||[])].some(s=>s.coverageScope==='kh803_mountain_disjoint_from_original_reporting');
+ if(hasKhReportingSplit){
+  const scope=note('高雄山地原住民议员：这里仅显示可独立核对的 520 个统计单元，不是选区总票表。另有 294 组既有原印统计保留在数据完整度；当届边界待核，不着色。');
+  scope.id='villageKhMountain803Scope';host.append(scope);
+ }
+
  if(d.ballot!=='all'&&d.coverage?.status==='partial'){const status=note((d.office==='council'?officeLabel(d)+'。':'')+'本数据集仅收录 '+d.counties.map(c=>c.name).join('、')+'（'+d.coverage.includedCounties+'/'+d.coverage.expectedCounties+' 县市）；其余县市待核。全部地区表示已收录范围，不代表全台完整结果。');status.id='villagePartialCoverage';host.append(status)}
 
  const eligible=units.filter(u=>!state.district||u.districtCode===state.district);
