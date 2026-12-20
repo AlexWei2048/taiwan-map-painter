@@ -668,3 +668,29 @@ test('Penghu 2020 official village rows stay selectable with historical coloring
  await p.locator('#villageView-results').click();
  assert.ok(await p.locator('#villageResultsSection .village-grouped-table tbody tr').count()>0);
 });
+
+test('Village east coast dated references color the actual map and keep the Hualien combined return once',{timeout:90000},async t=>{
+ const p=await page(t,route('legislative',2016,'花莲县','party'));
+ await p.locator('#villageMap path[data-unit]').first().waitFor();
+ assert.equal(await p.locator('#villageMap path[data-unit]').count(),176);
+ const group=p.locator('#villageMap path[data-combined-members="2"]');assert.equal(await group.count(),1);
+ assert.match(await group.getAttribute('aria-label'),/民治里、民主里.*不拆票/);
+ const notice=p.locator('[data-village-reference-notice="true"]');
+ assert.match(await notice.innerText(),/历史参考边界 2015-12.*非已核实当届准确边界.*SEGIS/);
+ await p.selectOption('#villageTownFilter','10015010');
+ await p.waitForFunction(()=>document.querySelector('#villageMap')?.dataset.labelTier==='village');
+ await group.focus();await p.keyboard.press('Enter');
+ const modal=p.locator('#historyResultDialog[open]');
+ if(await modal.count())await p.locator('#closeHistoryResult').click();
+ assert.match(await p.locator('#villageDetail').innerText(),/民治里、民主里/);
+ const stat=await p.evaluate(()=>{const d=HistoryVillages.getData();const unit=d.units.find(u=>d.combined.has(u.id));return [d.units.filter(u=>u.id===unit.id).length,unit.statistics.valid_votes]});
+ assert.deepEqual(stat,[1,332]);
+ await p.goto(base+route('legislative',2020,'宜兰县','party'));
+ await p.waitForFunction(()=>HistoryVillages.getData()?.d.year===2020&&HistoryVillages.getData()?.d.ballot==='party');
+ await p.locator('#villageResultsSection').waitFor({timeout:30000});
+ assert.equal(await p.locator('#villageMap path[data-unit]').count(),233);
+ assert.match(await notice.innerText(),/2019-11-21.*政府资料开放授权条款/);
+ assert.equal(await p.locator('#villageMap [data-combined-members]').count(),0);
+ await p.setViewportSize({width:390,height:844});
+ assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+});

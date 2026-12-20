@@ -1939,6 +1939,69 @@
         "source": "https://data.gov.tw/dataset/130549",
         "verification": "official dataset metadata plus per-record coordinate bounds; no embedded PRJ"
       }
+    },
+    {
+      "version": "2015-12-01-east-reference",
+      "date": "2015-12-01",
+      "datePrecision": "month",
+      "displayDate": "2015-12",
+      "available": true,
+      "status": "historical_reference",
+      "electionScope": {
+        "2016-01-16": {
+          "legislative": [
+            "party"
+          ]
+        }
+      },
+      "countyFiles": {
+        "10002": "assets/village-history/2015-12-01/10002.json",
+        "10015": "assets/village-history/2015-12-01/10015.json"
+      },
+      "sha256": "2e947d46f31a7cba9ccbaed36759083c9660236f38ee103ed808351135af549d",
+      "sha256Basis": "sha256(concatenated lowercase SHA-256 of packaged render files in ascending county code order); not an official raw archive hash",
+      "renderSHA256ByCounty": {
+        "10002": "886ca8be14f514e5c86ca25f3d88442b7afff7323f4e43d33ea206d4a3256b2d",
+        "10015": "1711c69f6829c97439004c78c5ad12f7c5104aef4d25c80062adaa8e3249ff5a"
+      },
+      "source": "https://segis.moi.gov.tw/STATCloud/ViewDetail?messageid=4482",
+      "evidence": "https://github.com/AlexWei2048/taiwan-map-painter/commit/439b5dc489e1ade09b705c3388c2decdfca50992",
+      "attribution": "内政部统计地理资讯服务平台 SEGIS（2015 年 12 月目录版）；Kaz9487/tw-election-atlas 简化转制；政府资料开放授权条款第1版",
+      "license": "https://data.gov.tw/license",
+      "exactElectionDayBoundary": false
+    },
+    {
+      "version": "2019-11-21-east-reference",
+      "date": "2019-11-21",
+      "datePrecision": "day",
+      "displayDate": "2019-11-21",
+      "available": true,
+      "status": "historical_reference",
+      "electionScope": {
+        "2020-01-11": {
+          "legislative": [
+            "regional",
+            "party",
+            "plains",
+            "mountain"
+          ]
+        }
+      },
+      "countyFiles": {
+        "10002": "assets/village-history/2019-11-21/10002.json",
+        "10015": "assets/village-history/2019-11-21/10015.json"
+      },
+      "sha256": "52c9a968ab291c1c5d2d9f2b54368915d5fd88bb0d610ec2d68c350c9f13d680",
+      "sha256Basis": "sha256(concatenated lowercase SHA-256 of packaged render files in ascending county code order); not an official raw archive hash",
+      "renderSHA256ByCounty": {
+        "10002": "ef16df7859bc71370f8797b3b44c13d96ca4abe724d98df5dc7e23fdacca2b4b",
+        "10015": "41801e2f27756af5b9416a707deee8df0285bce0e2b426306e07a3a647c00975"
+      },
+      "source": "https://data.gov.tw/dataset/130549",
+      "evidence": "https://github.com/AlexWei2048/taiwan-map-painter/commit/167e68bc3ea33097898e4c63c75f984522ecbd65",
+      "attribution": "内政部地政司（2019-11-21 目录版）；Kaz9487/tw-election-atlas 简化转制；政府资料开放授权条款第1版",
+      "license": "https://data.gov.tw/license",
+      "exactElectionDayBoundary": false
     }
   ],
   "relations": [],
