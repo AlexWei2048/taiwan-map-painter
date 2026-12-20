@@ -10,6 +10,37 @@ const counts={12:[518,296]};
 const normalized=x=>x.normalize('NFC');
 const id=(c,t,m)=>JSON.stringify([c,t,[...m].map(normalized).sort()]);
 const same=(x,y)=>assert.deepEqual(x,y);
+function auditScopedReference(read,s){
+ if(!s.scopedReference)return;
+ const f='sources/villages/kaohsiung-2026-indigenous-plains/nlsc-reference-proof.json';
+ const r=read(f),p=s.scopedReference,registry=read('assets/village-geography.json'),core=require('../history-village-core.js');
+ const convert=require('../assets/opencc.js').Converter({from:'tw',to:'cn'});
+ same([r.schemaVersion,r.sourceDate,r.electionDate,r.sourceSha256,r.electionDayLegalBoundary,r.countyOfficialFeatures,r.exceptions.length],
+  [1,'2026-11-26','2026-11-28','892e12fb56b081fb5463f5c13a6b67ee48d658250b9b877250a5f809bcd9023d',false,904,0]);
+ same([p.version,p.date,p.sha256,p.electionDayLegalBoundary],['nlsc-2026-11-26',r.sourceDate,r.sourceSha256,false]);
+ const plan=core.shardGeometrySelection(registry,s);same([plan.status,plan.date,plan.exactElectionDayBoundary],['current_reference',r.sourceDate,false]);
+ const list=plan.files.flatMap(read).filter(x=>x.county===s.county),features=new Map(list.map(x=>[x.id,x]));
+ assert.equal(features.size,893);
+ const proof=new Map(r.checkedUnits.map(x=>[id(x.contestId,x.town,[x.unitLabel]),x.members]));
+ same([proof.size,s.units.length,Object.keys(p.unitCodes).length],[518,518,484]);
+ const checked=new Set(),map=core.shardReferenceMatches(s,list);
+ for(const u of s.units){
+  const leg=proof.get(id(u.contestId,u.townOfficial,[u.nameOfficial]));
+  const members=u.printedVillageLabels??[u.nameOfficial];
+  assert.ok(leg);same(leg.map(x=>x.villageRaw.normalize('NFC')),members.map(x=>x.normalize('NFC')));
+  for(const ref of leg){
+   assert.equal(ref.townRaw,u.townOfficial);
+   assert.ok(Number.isInteger(ref.fid)&&ref.fid>=0);
+   assert.match(ref.sha256GeometryWkb,/^[0-9a-f]{64}$/);
+  }
+  if(u.unitType==='combined'){assert.ok(!Object.hasOwn(p.unitCodes,u.id)&&!map.has(u.id));continue;}
+  assert.equal(leg.length,1);const [v]=leg;const geom=features.get(v.code);
+  assert.ok(geom&&!checked.has(v.code));checked.add(v.code);
+  same([geom.county,geom.town,geom.name.normalize('NFC')],[u.county,u.town,convert(v.villageRaw).normalize('NFC')]);
+  same(p.unitCodes[u.id],[v.code,geom.name]);same(map.get(u.id),geom);
+ }
+ same([checked.size,map.size,core.shardCombinedReferences(s,list).size],[484,484,0]);
+}
 function audit(read,s,parent){
  assert.equal(s.year,2026);same([s.electionDate,s.office,s.ballot,s.countyCode,s.mapRenderable,s.coverageScope],['2026-11-28','council','plains','64000',false,'kh803_plains_disjoint_from_original_reporting']);
  same([s.acceptance?.researchPR,s.acceptance?.sourceCommit,s.acceptance?.sourceEvidence],[803,'facf1fb060fdb848ecea84e56e612ff4a3b379ca',witnessFile]);
@@ -104,6 +135,7 @@ function audit(read,s,parent){
    assert.ok(k&&k.contestId===cid&&k.candidacyRef===c.candidacy_id&&k.number===c.ballot_number&&k.name===c.candidate_name&&k.gender===c.gender&&k.party===c.party_name&&k.officialElected===c.elected_official&&k.incumbent===c.incumbent_at_election);
   }
  }
+ auditScopedReference(read,s);
  return {checks,issues:[],newGroups:518,archiveOnlyGroups:296,allParentRowsReconciled:true};
 }
 module.exports={audit,dataFile,oldFile,witnessFile};
