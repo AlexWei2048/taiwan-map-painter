@@ -36,7 +36,7 @@
     },
     "women": 8,
     "comparedAgainst": "sources/history-expansion/national-assembly-1991-list-text-review.json",
-    "exactNameMatchesAgainstUnverifiedCandidateText": 73,
+    "exactNameMatchesAgainstUnverifiedCandidateText": 72,
     "nameTextDifferences": [
       {
         "announcement": "郎裕憲",
@@ -79,6 +79,12 @@
         "priorUnverifiedText": "劉裕敬",
         "priorTextPosition": 44,
         "review": "当届登记公报与首次当选公告原图独立复阅，姓名为劉裕獻；原未核文字和旧公告转录劉裕敬保留于裁定回执。"
+      },
+      {
+        "announcement": "林恒生",
+        "priorUnverifiedText": "林恆生",
+        "priorTextPosition": 45,
+        "review": "当届登记公报第1页与首次当选公告物理11／印57原印均为林恒生；旧公告转录沿用旧未核文字，旧值保留。"
       }
     ],
     "matchingNameWithDifferentPublishedWinnerPosition": [
@@ -628,7 +634,7 @@
       "votes": null
     },
     {
-      "name": "林恆生",
+      "name": "林恒生",
       "recommendedParty": "中國國民黨",
       "gender": "男",
       "elected": true,
@@ -637,7 +643,7 @@
       "announcementPositionInParty": 45,
       "nominationRank": null,
       "votes": null,
-      "sameNameInUnverifiedCandidateTextRank": 45
+      "sameNameInUnverifiedCandidateTextRank": null
     },
     {
       "name": "張麗堂",
