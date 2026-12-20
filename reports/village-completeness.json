@@ -430103,8 +430103,8 @@
       "missing": 148,
       "partial": 27
     },
-    "byElectionReferenceMaps": 5,
-    "byElectionReferenceUnits": 511,
+    "byElectionReferenceMaps": 8,
+    "byElectionReferenceUnits": 796,
     "parentChecks": 48935,
     "mappedStations": 196307,
     "referenceMatches": 88496,
@@ -430142,6 +430142,33 @@
     "council2026PrintedScopeResolvedGroups": 8
   },
   "byElectionReferenceMaps": [
+    {
+      "contestId": "by:legislative:2019-03-16:新北市:3",
+      "date": "2019-03-16",
+      "file": "assets/by-election-village-reference/2019-107/65000.json",
+      "dataFile": "assets/historical-by-election-returns/2019-new-taipei-d3-village-results.json",
+      "version": "2018 年版",
+      "referenceUnits": 103,
+      "exactElectionDayBoundary": false
+    },
+    {
+      "contestId": "by:legislative:2019-03-16:彰化县:1",
+      "date": "2019-03-16",
+      "file": "assets/by-election-village-reference/2019-107/10007.json",
+      "dataFile": "assets/historical-by-election-returns/2019-changhua-d1-village-results.json",
+      "version": "2018 年版",
+      "referenceUnits": 119,
+      "exactElectionDayBoundary": false
+    },
+    {
+      "contestId": "by:legislative:2019-01-27:台北市:2",
+      "date": "2019-01-27",
+      "file": "assets/by-election-village-reference/2019-107/63000.json",
+      "dataFile": "assets/historical-by-election-returns/2019-taipei-d2-village-results.json",
+      "version": "2018 年版",
+      "referenceUnits": 63,
+      "exactElectionDayBoundary": false
+    },
     {
       "contestId": "by:legislative:2019-03-16:金门县:all",
       "date": "2019-03-16",
