@@ -17,7 +17,14 @@ function audit(read,prior){
  for(const f of m.files){
   const b=f.ballot,k='67000:'+b,cid=b==='plains'?'council:67000:12':'council:67000:13',d=r.districts.find(x=>x.ballot===b),previous=prior.groups[k];
   assert.equal(f.countyCode,'67000');assert.equal(d.contestId,cid);assert.equal(d.officialStationRows,1563);
-  assert.ok(!villages.find(x=>x.id==='2026-council-'+b).counties.some(x=>x.code==='67000'));
+  const formalEntries=villages.find(x=>x.id==='2026-council-'+b).counties.filter(x=>x.code==='67000');
+  if(formalEntries.length){
+   assert.equal(b,'plains','formal village shard added; review overlaps first');
+   assert.equal(formalEntries.length,1);assert.equal(formalEntries[0].file,'assets/village-elections/2026-council-plains/67000.json');
+   const handoff=require('./council-reporting-tainan-plains-table-intake-audit.cjs');
+   handoff.audit(read,f.file,true);
+   handoff.audit(read,'assets/village-precincts/2026-council-reporting-67000-plains-expanded.json',false);
+  }
   assert.equal(f.baseFile,previous.file);assert.equal(f.oldRows,previous.rows);
   for(const [p,s] of [[f.baseFile,f.baseSha256],[f.file,f.sha256],[f.controlFile,f.controlSha256]])assert.equal(hash(p),s);
   const old=read(f.baseFile),now=read(f.file);
