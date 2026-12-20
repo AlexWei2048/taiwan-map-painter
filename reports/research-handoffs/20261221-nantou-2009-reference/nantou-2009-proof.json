@@ -1,0 +1,58 @@
+{
+  "contestId": "by:legislative:2009-12-05:南投县:1",
+  "historicalReference": "2011-12",
+  "officialSource": {
+    "url": "https://web.cec.gov.tw/api/file/a1722429-0ff2-46d3-ac5e-352df199f886.pdf",
+    "sha256": "7da93354f4e0fb2c640f85b0fc9f1adc9195c5a8ed0b2f2a039e143382ac0cfc",
+    "document": "表8"
+  },
+  "geometrySource": "https://github.com/Kaz9487/tw-election-atlas/blob/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012/villages/10008.json",
+  "exactElectionDayBoundary": false,
+  "formalVotesSha256": "2e8ebb84dd8ccc65f7d5929f36ddd382f5fc2e4850a500cf242de2d56e2cbecd",
+  "referenceSha256": "2fc600636e7cf0dee7859b2634fce182328a413408d9471ef2cd1d81e9130d4f",
+  "outputSha256": "c8e73b88b4e7be99de65870f63d2eca5f5466e5a1877e92473fe8db184898f24",
+  "referenceUnits": 117,
+  "heldUnits": {
+    "10008090007": "共和村",
+    "10008090004": "新城村"
+  },
+  "heldStations": [
+    "325",
+    "326",
+    "327",
+    "328",
+    "329",
+    "330"
+  ],
+  "combinedPublishedStation": "326",
+  "sixTownReconciliation": "matched existing formal upper results with all six unallocated original rows only for arithmetic proof",
+  "mappedTotals": [
+    65075,
+    52726,
+    117801,
+    3908,
+    121709,
+    183491
+  ],
+  "heldTotals": [
+    847,
+    636,
+    1483,
+    48,
+    1531,
+    2327
+  ],
+  "officialDistrict": [
+    65922,
+    53362,
+    119284,
+    3956,
+    123240,
+    185818
+  ],
+  "geometryRepairs": [
+    "10008100006"
+  ],
+  "roundedRepairs": [],
+  "partsDropped": []
+}
