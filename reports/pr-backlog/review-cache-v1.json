@@ -2729,13 +2729,13 @@
     {
       "reviewActor": "main-chat",
       "reviewedBy": "蛋卷（Alex 授权的正式发布执行者）",
-      "reviewedAtMain": "fee4045fdf9a5a1c854349a9a28c01a246a955d7",
+      "reviewedAtMain": "95c7c6627f861b3c7cbdd3566fb7ccb0ea475d1f",
       "disposition": "verified",
       "closureApproved": false,
       "freezeApproved": false,
       "number": 347,
       "head": "2e44eae6a95cf14bc72ea5411f7254030b9f9d55",
-      "reviewId": "20261220-347-march-text-only",
+      "reviewId": "20261221-pr347-live-archive-proof-0600",
       "scope": "research_archive",
       "taskKeys": [
         "regular:17d4ab40f7a7b4e62a36c0f8",
@@ -2843,6 +2843,11 @@
           "kind": "evidence",
           "path": "sources/history-expansion/research/1989-legislative-march-scope-notice/verify.py",
           "blob": "07de3a945f6947306d5896c8c5596614bd31d72b"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261221-pr347-archive-provenance-0600.json",
+          "blob": "98052d0867ba1212cf71dffa83b1729e43d27b7c"
         }
       ],
       "review": {
@@ -2872,11 +2877,21 @@
         "exactArchiveFiles": 9,
         "districtScopesMatched": 25,
         "citySubdivisions": 27,
-        "netNew": 0
+        "netNew": 0,
+        "latestScopeEquivalenceProof": "reports/pr-backlog/20261221-pr347-archive-provenance-0600.json"
       },
       "exclusions": [
         "三月公告不逐列福建、少数民族及职业团体；法定文字证据不构成几何边界，23项任务不结案。"
-      ]
+      ],
+      "release": {
+        "releasePR": 1118,
+        "releaseHead": "ec072aad2865b5fd9e1f96ff2516d146f92ac3cc",
+        "mergeSha": "07982de30d48fd9f0dc89d8bfbd4ceed1bd76b0a",
+        "regressionRun": 50500798112,
+        "visualRun": 50500798086,
+        "pagesRun": 50502192531,
+        "verifyLiveRun": 50502194329
+      }
     },
     {
       "number": 377,
@@ -7649,43 +7664,28 @@
     {
       "number": 777,
       "head": "6afd299f2729b83686d532fa6356cc22db15bd2c",
-      "reviewId": "https://github.com/AlexWei2048/taiwan-map-painter/pull/777#issuecomment-7741271286",
-      "taskKeys": [
-        "scope:2026-council-mountain:10004:d13-station-archive"
-      ],
-      "acceptedFields": {
-        "stationRows": 349,
-        "voteCells": 1745,
-        "statisticsFields": 1396
-      },
-      "remaining": [
-        "Three D13 composite scopes retained; no village assignment",
-        "Other #777 source and precinct-specific legal scope (including historic 187 pending stations) not adjudicated by this receipt",
-        "Exact historical boundary and same-grain independent NCCU/TaiwanVotes verification"
-      ],
-      "acceptedCandidateHead": "26d1287a2658ac0e1f391d866c6a9b986bbf53a0",
       "reviewActor": "main-chat",
-      "reviewedAtMain": "48e10aaff908aae708ac0407ecc4c5e669e784fc",
+      "reviewedBy": "蛋卷（正式发布执行者）",
+      "reviewedAtMain": "cad8c9c9b444d8eedff3374d9f37990b3f2a2b94",
+      "reviewId": "20261221-777-live-partial-0600",
       "scope": "data",
-      "taskKeyNote": "Explicit scoped review identifiers; not claimed to match existing taskId.",
       "disposition": "verified",
       "closureApproved": false,
-      "independentReplay": 49582010278,
-      "formalCandidateTests": 49583425182,
-      "release": {
-        "releasePR": 982,
-        "releaseHead": "eb506c0b62db194dd3967c97b04aff6ad5b5983e",
-        "mergeSha": "48e10aaff908aae708ac0407ecc4c5e669e784fc",
-        "regressionRun": 49590576676,
-        "visualRun": 49590576880,
-        "pagesRun": 49592799629,
-        "verifyLiveRun": 49592801941
-      },
+      "freezeApproved": false,
+      "taskKeys": [
+        "village:2026-council-mountain:10004:source:2026-mayor:10004:尖石鄉",
+        "village:2026-council-mountain:10004:source:2026-mayor:10004:寶山鄉",
+        "village:2026-council-mountain:10004:source:2026-mayor:10004:五峰鄉"
+      ],
+      "remaining": [
+        "只核全县山地两区已正式入库的尖石、宝山、五峰10里；原档合报、其他辖里、当届法定界与跨年身份仍不裁定。",
+        "不得用正式区总票或现代边界推补村里。此次数据回执不计候选参考图上线。"
+      ],
       "dependencies": [
         {
           "kind": "rule",
           "path": "AGENTS.md",
-          "blob": "d58d7cefcee058a0dcefc11e175e2a85a6ca00de"
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
         },
         {
           "kind": "rule",
@@ -7700,17 +7700,17 @@
         {
           "kind": "rule",
           "path": "docs/collaboration-v2.md",
-          "blob": "8f4a0e415a2937ece5be2288ecada1e218966367"
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
         },
         {
           "kind": "rule",
           "path": "docs/release-process.md",
-          "blob": "2ee118c996fcfb28e7f2395aedb907fbe11413e8"
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
         },
         {
           "kind": "rule",
           "path": "docs/village-elections.md",
-          "blob": "647434bc5c39e312330fd4333d16e4f4c76922e4"
+          "blob": "0f6eed30a1c8fa68f9da6d9c4cde258162e55e67"
         },
         {
           "kind": "rule",
@@ -7718,122 +7718,64 @@
           "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
         },
         {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/2026-indigenous-11-district-intake/four.json.gz",
-          "blob": "9ca9e5b430754eb7e64e271f008d275388510c04"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/2026-indigenous-11-district-intake/yunlin.json.gz",
-          "blob": "91087a664c5c09f0cc8027e849b2b65887097cf0"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/2026-indigenous-11-district-intake/d13.json.gz",
-          "blob": "89a6e813b7bbfb63f063e63fa117f36a710067b6"
-        },
-        {
           "kind": "production",
-          "path": "assets/village-precincts/2026-council-indigenous-11-district-intake.json",
-          "blob": "8496b0cbb50e92008e25fd4531a5e899de5bad07"
-        },
-        {
-          "kind": "production",
-          "path": "assets/history-2026.json",
-          "blob": "c344b7d6bafaf01405bccb5013e8aaacf993b6f4"
-        },
-        {
-          "kind": "production",
-          "path": "assets/village-precincts/2026-council-mountain-10004.json",
-          "blob": "7b553596dd2dc352116d4e3dbda212fbbe096d0f"
-        },
-        {
-          "kind": "production",
-          "path": "assets/village-precincts/2026-council-plains-10004.json",
-          "blob": "86d07fc0164b60174bcbbd70d3a39a4292e99e58"
-        },
-        {
-          "kind": "production",
-          "path": "assets/village-precincts/2026-council-mountain-10008.json",
-          "blob": "ced343f5b7dabcc8c6f6d2c363b8a0995ee34dae"
-        },
-        {
-          "kind": "production",
-          "path": "assets/village-precincts/2026-council-plains-10008.json",
-          "blob": "ace144a9a825f7575f7ef2004db5508a83777a3f"
-        },
-        {
-          "kind": "production",
-          "path": "assets/village-precincts/2026-council-mountain-10009.json",
-          "blob": "4b004900af71b4f719433a977918f524ed47be81"
-        },
-        {
-          "kind": "production",
-          "path": "assets/village-precincts/2026-council-plains-10009.json",
-          "blob": "4e76e7fd53a0b7333cb7affeeb47cd06858dcc5e"
-        },
-        {
-          "kind": "production",
-          "path": "assets/village-precincts/2026-council-mountain-10010.json",
-          "blob": "47021593aa9b37b1794ad3e0df9d887c5b69d9a5"
-        },
-        {
-          "kind": "production",
-          "path": "assets/village-precincts/2026-council-mountain-10017.json",
-          "blob": "37625481eb617445d1fafaf0bdc53c0a9f77daf3"
-        },
-        {
-          "kind": "production",
-          "path": "assets/village-precincts/2026-council-plains-10017.json",
-          "blob": "1aedada8e0dc14c11a5c6cdaf6495d65cd0fc634"
+          "path": "assets/village-elections/2026-council-mountain/10004.json",
+          "blob": "a528e58f8258e86136e0e8fb122fbaffdc3b73b6"
         },
         {
           "kind": "runtime",
-          "path": "scripts/indigenous-station-intake.cjs",
-          "blob": "4cbef0adb8dc2b63f1255e1e26f1135460e1705e"
-        },
-        {
-          "kind": "runtime",
-          "path": "scripts/village-evaluation.cjs",
-          "blob": "ba92524e61bcbbbe99b8b0881b652051569ca8d9"
-        },
-        {
-          "kind": "runtime",
-          "path": "history-coverage.js",
-          "blob": "ebd9b3011ff8d6a23afe16209e200c739ccb0b53"
+          "path": "history-village-core.js",
+          "blob": "70c68114c39448720820a7eba27403fd787c6a70"
         },
         {
           "kind": "runtime",
           "path": "history-villages.js",
-          "blob": "594e147b24d13a079808b8ce883aba148e514cd7"
+          "blob": "216f1fbc8bb455e0aa367d1ed9477e7784f2b227"
         },
         {
           "kind": "runtime",
-          "path": "history-loader.js",
-          "blob": "fef34fa967435eb7d74c7d302dcad930ddaed3f2"
+          "path": "scripts/village-reconciliation.cjs",
+          "blob": "585357c79692a512c01da07662ff99bd93d6654a"
         },
         {
           "kind": "audit",
-          "path": "reports/pr-backlog/20261216-post982-review-scope-audit.json",
-          "blob": "78cc29a815d164e68627764ca8703b6e50413242"
+          "path": "reports/pr-backlog/20261221-chiayi-hsinchu-shared-live-revalidation-0600.json",
+          "blob": "9b88f831f97f9308530c25b186d1e9211d9f9f75"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/villages/hsinchu-county-2026-mountain/workbook-scope-proof.json",
+          "blob": "41e5dc6156862f059da47bf029abe54df4e61f1f"
         }
       ],
-      "compatibilityRevalidation": {
-        "candidateHead": "c04bca55ae36c43f6baed2c4c6f38df700f3dd3c",
-        "stageRun": 49599152892,
-        "reason": "Only additional original-reporting download pattern and independent reporting-layer audit were added. Existing station archives and control data unchanged; targeted station and village regression passed, no scope enlargement.",
-        "previousRuntime": [
-          {
-            "kind": "runtime",
-            "path": "scripts/village-evaluation.cjs",
-            "blob": "dc60ffd793f85ade93cf29303ebdc720b9802e3d"
+      "release": {
+        "releasePR": 1194,
+        "releaseHead": "5ea447d66341d10517cb3494708f554d486b4476",
+        "mergeSha": "cad8c9c9b444d8eedff3374d9f37990b3f2a2b94",
+        "regressionRun": 50685480557,
+        "visualRun": 50685480565,
+        "pagesRun": 50686489234,
+        "verifyLiveRun": 50686490613
+      },
+      "review": {
+        "latestScopeEquivalenceProof": "reports/pr-backlog/20261221-chiayi-hsinchu-shared-live-revalidation-0600.json",
+        "netNew": 0,
+        "precedingSeparateReceipt": {
+          "release": {
+            "releasePR": 982,
+            "releaseHead": "eb506c0b62db194dd3967c97b04aff6ad5b5983e",
+            "mergeSha": "48e10aaff908aae708ac0407ecc4c5e669e784fc",
+            "regressionRun": 49590576676,
+            "visualRun": 49590576880,
+            "pagesRun": 49592799629,
+            "verifyLiveRun": 49592801941
           },
-          {
-            "kind": "runtime",
-            "path": "history-coverage.js",
-            "blob": "a82465b37849c829896242ee09a2325a08f53a3b"
-          }
-        ]
+          "remaining": [
+            "Three D13 composite scopes retained; no village assignment",
+            "Other #777 source and precinct-specific legal scope (including historic 187 pending stations) not adjudicated by this receipt",
+            "Exact historical boundary and same-grain independent NCCU/TaiwanVotes verification"
+          ]
+        }
       }
     },
     {
@@ -7841,8 +7783,8 @@
       "head": "8e4fd2c9492234c616ea66a7ebbeb5b1f9bc1492",
       "reviewActor": "main-chat",
       "reviewedBy": "蛋卷（Alex 授权的正式发布执行者）",
-      "reviewId": "20261221-798-latest-live-and-equivalence-0530",
-      "reviewedAtMain": "ee5e5a8699bc67eb493d709fe433a0199f6a4a65",
+      "reviewId": "20261221-798-after1194-scope-0600",
+      "reviewedAtMain": "cad8c9c9b444d8eedff3374d9f37990b3f2a2b94",
       "scope": "data",
       "disposition": "verified",
       "closureApproved": false,
@@ -7965,7 +7907,7 @@
         {
           "kind": "production",
           "path": "assets/village-elections/manifest.json",
-          "blob": "c42da3fca14e6b4de6c6741c417a88db14592a3f"
+          "blob": "349c18df4abf393602879f95481819158599bf06"
         },
         {
           "kind": "production",
@@ -7985,12 +7927,12 @@
         {
           "kind": "runtime",
           "path": "history-villages.js",
-          "blob": "6dba318472ed70c01b682c8855dc39ec04657365"
+          "blob": "216f1fbc8bb455e0aa367d1ed9477e7784f2b227"
         },
         {
           "kind": "runtime",
           "path": "history-village-core.js",
-          "blob": "82815db5df695631457300a33c2370a5b91525b9"
+          "blob": "70c68114c39448720820a7eba27403fd787c6a70"
         },
         {
           "kind": "runtime",
@@ -8071,6 +8013,11 @@
           "kind": "runtime",
           "path": "scripts/council-reporting-tainan-798-mountain-audit.cjs",
           "blob": "5d29e86089f2f64e678db5e53a24459597f42094"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261221-chiayi-hsinchu-shared-live-revalidation-0600.json",
+          "blob": "9b88f831f97f9308530c25b186d1e9211d9f9f75"
         }
       ],
       "release": {
@@ -8084,8 +8031,8 @@
       },
       "review": {
         "scopeRevalidation": "reports/pr-backlog/20261221-kaohsiung-plains-shared-receipt-revalidation.json",
-        "netNew": 926,
-        "latestScopeEquivalenceProof": "reports/pr-backlog/20261221-798-tainan-live-and-shared-runtime-0530.json",
+        "netNew": 0,
+        "latestScopeEquivalenceProof": "reports/pr-backlog/20261221-chiayi-hsinchu-shared-live-revalidation-0600.json",
         "precedingPlainsRelease": {
           "releasePR": 1184,
           "releaseHead": "7dc688ace0dab0a5ebc43d99b09b0907abe3d3b9",
@@ -8100,14 +8047,14 @@
     {
       "reviewActor": "main-chat",
       "reviewedBy": "蛋卷（Alex 授权的正式发布执行者）",
-      "reviewedAtMain": "ee5e5a8699bc67eb493d709fe433a0199f6a4a65",
+      "reviewedAtMain": "cad8c9c9b444d8eedff3374d9f37990b3f2a2b94",
       "scope": "data",
       "disposition": "verified",
       "closureApproved": false,
       "freezeApproved": false,
       "number": 803,
       "head": "facf1fb060fdb848ecea84e56e612ff4a3b379ca",
-      "reviewId": "20261221-803-latest-live-and-equivalence-0530",
+      "reviewId": "20261221-803-after1194-scope-0600",
       "taskKeys": [
         "village:2026-council-mountain:64000:source:2026-mayor:64000:內門區",
         "village:2026-council-mountain:64000:source:2026-mayor:64000:彌陀區",
@@ -8249,12 +8196,12 @@
         {
           "kind": "runtime",
           "path": "history-village-core.js",
-          "blob": "82815db5df695631457300a33c2370a5b91525b9"
+          "blob": "70c68114c39448720820a7eba27403fd787c6a70"
         },
         {
           "kind": "runtime",
           "path": "history-villages.js",
-          "blob": "6dba318472ed70c01b682c8855dc39ec04657365"
+          "blob": "216f1fbc8bb455e0aa367d1ed9477e7784f2b227"
         },
         {
           "kind": "runtime",
@@ -8280,6 +8227,11 @@
           "kind": "audit",
           "path": "reports/pr-backlog/20261221-798-tainan-live-and-shared-runtime-0530.json",
           "blob": "ba613bec3e60c8c5df57445753453ec82b4e5582"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261221-chiayi-hsinchu-shared-live-revalidation-0600.json",
+          "blob": "9b88f831f97f9308530c25b186d1e9211d9f9f75"
         }
       ],
       "release": {
@@ -8304,7 +8256,7 @@
         "totalCanonicalStatistics": 4152,
         "plainsExistingPrintedOnly": 296,
         "mountainExistingPrintedOnly": 294,
-        "latestScopeEquivalenceProof": "reports/pr-backlog/20261221-798-tainan-live-and-shared-runtime-0530.json",
+        "latestScopeEquivalenceProof": "reports/pr-backlog/20261221-chiayi-hsinchu-shared-live-revalidation-0600.json",
         "netNew": 0
       }
     },
@@ -15498,8 +15450,8 @@
       "head": "05d75c5fcd225ccbc9a9238dbdfda2879ae57f15",
       "reviewActor": "main-chat",
       "reviewedBy": "蛋卷（正式发布执行者）",
-      "reviewId": "20261221-889-latest-live-and-equivalence-0530",
-      "reviewedAtMain": "ee5e5a8699bc67eb493d709fe433a0199f6a4a65",
+      "reviewId": "20261221-889-after1194-scope-0600",
+      "reviewedAtMain": "cad8c9c9b444d8eedff3374d9f37990b3f2a2b94",
       "scope": "data",
       "disposition": "verified",
       "closureApproved": false,
@@ -15698,7 +15650,7 @@
         {
           "kind": "runtime",
           "path": "history-villages.js",
-          "blob": "6dba318472ed70c01b682c8855dc39ec04657365"
+          "blob": "216f1fbc8bb455e0aa367d1ed9477e7784f2b227"
         },
         {
           "kind": "audit",
@@ -15708,7 +15660,7 @@
         {
           "kind": "runtime",
           "path": "history-village-core.js",
-          "blob": "82815db5df695631457300a33c2370a5b91525b9"
+          "blob": "70c68114c39448720820a7eba27403fd787c6a70"
         },
         {
           "kind": "audit",
@@ -15724,6 +15676,11 @@
           "kind": "audit",
           "path": "reports/pr-backlog/20261221-798-tainan-live-and-shared-runtime-0530.json",
           "blob": "ba613bec3e60c8c5df57445753453ec82b4e5582"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261221-chiayi-hsinchu-shared-live-revalidation-0600.json",
+          "blob": "9b88f831f97f9308530c25b186d1e9211d9f9f75"
         }
       ],
       "exclusions": [
@@ -15733,7 +15690,7 @@
       "review": {
         "scopeRevalidation": "reports/pr-backlog/20261221-kaohsiung-plains-shared-receipt-revalidation.json",
         "netNew": 0,
-        "latestScopeEquivalenceProof": "reports/pr-backlog/20261221-798-tainan-live-and-shared-runtime-0530.json"
+        "latestScopeEquivalenceProof": "reports/pr-backlog/20261221-chiayi-hsinchu-shared-live-revalidation-0600.json"
       }
     },
     {
@@ -16038,6 +15995,344 @@
         "onlineIndependentFiles": 7,
         "alreadyPublished": 45,
         "remainingDifferingCandidateFields": 17,
+        "netNew": 0
+      }
+    },
+    {
+      "number": 461,
+      "head": "c83f38382b2d6a70880156688618b9b21b5c6b81",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（正式发布执行者）",
+      "reviewedAtMain": "95c7c6627f861b3c7cbdd3566fb7ccb0ea475d1f",
+      "reviewId": "20261221-pr461-live-tenure-partial-0600",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "by:township:2008-01-26:云林县:斗六市#tickets",
+        "by:township:2007-12-01:台南县:柳營鄉#tickets",
+        "by:township:2000-03-18:彰化县:線西鄉#tickets"
+      ],
+      "remaining": [
+        "四项现任已正式采用，柳营仍只存补选接任线索；未获正式当选结果附件，不补票数、号次、推荐或完整统计。",
+        "线西与斗六两场正式票表和统计未由本回执补齐。不批准关闭或冻结。"
+      ],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "0f6eed30a1c8fa68f9da6d9c4cde258162e55e67"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-by-elections.json",
+          "blob": "11950cade350eb6daa31c17dae04d8596111297e"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-by-election-core.js",
+          "blob": "56290de1128f82eacb1a0ff8c2085ab36760a6fd"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/local-by-election-tenure-2000-2008/evidence.json",
+          "blob": "0440f4f9d4ff1c7d029f72c54adbf57397902948"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261221-pr461-tenure-live-partial-0600.json",
+          "blob": "630885e9db134fc67372f54368cadd13e678c125"
+        }
+      ],
+      "review": {
+        "latestScopeEquivalenceProof": "reports/pr-backlog/20261221-pr461-tenure-live-partial-0600.json",
+        "alreadyPublished": 4,
+        "netNew": 0
+      }
+    },
+    {
+      "number": 786,
+      "head": "5abf8d40f1c930caaddbe0190bfefe4bb7407aed",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（正式发布执行者）",
+      "reviewedAtMain": "cad8c9c9b444d8eedff3374d9f37990b3f2a2b94",
+      "reviewId": "20261221-786-live-partial-0600",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "village:2026-council-mountain:63000:source:2026-council:63000:中山區",
+        "village:2026-council-mountain:63000:source:2026-council:63000:中正區",
+        "village:2026-council-mountain:63000:source:2026-council:63000:信義區",
+        "village:2026-council-mountain:63000:source:2026-council:63000:內湖區",
+        "village:2026-council-mountain:63000:source:2026-council:63000:北投區",
+        "village:2026-council-mountain:63000:source:2026-council:63000:南港區",
+        "village:2026-council-mountain:63000:source:2026-council:63000:士林區",
+        "village:2026-council-mountain:63000:source:2026-council:63000:大同區",
+        "village:2026-council-mountain:63000:source:2026-council:63000:大安區",
+        "village:2026-council-mountain:63000:source:2026-council:63000:文山區",
+        "village:2026-council-mountain:63000:source:2026-council:63000:松山區",
+        "village:2026-council-mountain:63000:source:2026-council:63000:萬華區",
+        "village:2026-council-plains:63000:source:2026-council:63000:中山區",
+        "village:2026-council-plains:63000:source:2026-council:63000:中正區",
+        "village:2026-council-plains:63000:source:2026-council:63000:信義區",
+        "village:2026-council-plains:63000:source:2026-council:63000:內湖區",
+        "village:2026-council-plains:63000:source:2026-council:63000:北投區",
+        "village:2026-council-plains:63000:source:2026-council:63000:南港區",
+        "village:2026-council-plains:63000:source:2026-council:63000:士林區",
+        "village:2026-council-plains:63000:source:2026-council:63000:大同區",
+        "village:2026-council-plains:63000:source:2026-council:63000:大安區",
+        "village:2026-council-plains:63000:source:2026-council:63000:文山區",
+        "village:2026-council-plains:63000:source:2026-council:63000:松山區",
+        "village:2026-council-plains:63000:source:2026-council:63000:萬華區"
+      ],
+      "remaining": [
+        "覆盖已正式上线的885组和436＋430票种×单里参考图；19组合报不着色，8组仅旧原档留存。",
+        "当届确切法定边界、村里代码及跨年可比性不按参考图认证；不结案。"
+      ],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "0f6eed30a1c8fa68f9da6d9c4cde258162e55e67"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-elections/2026-council-plains/63000.json",
+          "blob": "b7b3a316731f6a6ab2945d1f7ce63383e901b8e3"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-elections/2026-council-mountain/63000.json",
+          "blob": "f5e5ca34e2ccaf1addb05bb332ce23881bf3d21c"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-village-core.js",
+          "blob": "70c68114c39448720820a7eba27403fd787c6a70"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-villages.js",
+          "blob": "216f1fbc8bb455e0aa367d1ed9477e7784f2b227"
+        },
+        {
+          "kind": "runtime",
+          "path": "scripts/village-reconciliation.cjs",
+          "blob": "585357c79692a512c01da07662ff99bd93d6654a"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261221-chiayi-hsinchu-shared-live-revalidation-0600.json",
+          "blob": "9b88f831f97f9308530c25b186d1e9211d9f9f75"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/villages/taipei-2026-indigenous/nlsc-reference-proof.json",
+          "blob": "f8aab15d425280a69a50a277d0bef2ed17116494"
+        }
+      ],
+      "release": {
+        "releasePR": 1193,
+        "releaseHead": "8011f2d21d29e93fe5cc996a1053966e6cfeaeb7",
+        "mergeSha": "95c7c6627f861b3c7cbdd3566fb7ccb0ea475d1f",
+        "regressionRun": 50684023430,
+        "visualRun": 50684023499,
+        "pagesRun": 50685084715,
+        "verifyLiveRun": 50685085843
+      },
+      "review": {
+        "latestScopeEquivalenceProof": "reports/pr-backlog/20261221-chiayi-hsinchu-shared-live-revalidation-0600.json",
+        "netNew": 0
+      }
+    },
+    {
+      "number": 790,
+      "head": "817587cd010fc0dd8bd6bdb1496db3de432896e8",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（正式发布执行者）",
+      "reviewedAtMain": "cad8c9c9b444d8eedff3374d9f37990b3f2a2b94",
+      "reviewId": "20261221-790-live-partial-0600",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "village:2026-council-mountain:68000:source:2026-mayor:68000:中壢區",
+        "village:2026-council-mountain:68000:source:2026-mayor:68000:大園區",
+        "village:2026-council-mountain:68000:source:2026-mayor:68000:大溪區",
+        "village:2026-council-mountain:68000:source:2026-mayor:68000:復興區",
+        "village:2026-council-mountain:68000:source:2026-mayor:68000:桃園區",
+        "village:2026-council-mountain:68000:source:2026-mayor:68000:蘆竹區",
+        "village:2026-council-mountain:68000:source:2026-mayor:68000:觀音區",
+        "village:2026-council-mountain:68000:source:2026-mayor:68000:龍潭區",
+        "village:2026-council-mountain:68000:source:2026-mayor:68000:龜山區",
+        "village:2026-council-plains:68000:source:2026-mayor:68000:中壢區",
+        "village:2026-council-plains:68000:source:2026-mayor:68000:大園區",
+        "village:2026-council-plains:68000:source:2026-mayor:68000:大溪區",
+        "village:2026-council-plains:68000:source:2026-mayor:68000:復興區",
+        "village:2026-council-plains:68000:source:2026-mayor:68000:新屋區",
+        "village:2026-council-plains:68000:source:2026-mayor:68000:桃園區",
+        "village:2026-council-plains:68000:source:2026-mayor:68000:楊梅區",
+        "village:2026-council-plains:68000:source:2026-mayor:68000:蘆竹區",
+        "village:2026-council-plains:68000:source:2026-mayor:68000:觀音區",
+        "village:2026-council-plains:68000:source:2026-mayor:68000:龍潭區",
+        "village:2026-council-plains:68000:source:2026-mayor:68000:龜山區"
+      ],
+      "remaining": [
+        "只覆盖788个正式村里统计单位与787个单里参考图；原印269组合未重入，大园0673原合报10票未拆，六个票种所别的120票法律辖里未裁定。",
+        "参考边界不是投票日法定界线，跨年可比性仍待核。"
+      ],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "0f6eed30a1c8fa68f9da6d9c4cde258162e55e67"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-elections/2026-council-plains/68000.json",
+          "blob": "25fe335cacfb64fb9a1feb3dc562d4ffdda7d277"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-elections/2026-council-mountain/68000.json",
+          "blob": "0c26fddaaad2a84b569a4137d5feecf48cee8f1d"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-village-core.js",
+          "blob": "70c68114c39448720820a7eba27403fd787c6a70"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-villages.js",
+          "blob": "216f1fbc8bb455e0aa367d1ed9477e7784f2b227"
+        },
+        {
+          "kind": "runtime",
+          "path": "scripts/village-reconciliation.cjs",
+          "blob": "585357c79692a512c01da07662ff99bd93d6654a"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261221-chiayi-hsinchu-shared-live-revalidation-0600.json",
+          "blob": "9b88f831f97f9308530c25b186d1e9211d9f9f75"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/villages/taoyuan-2026-indigenous/taoyuan-790-workbook-preflight.json",
+          "blob": "80e4b22e224c2fb52c1329c25f0298f7042a2d5a"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/villages/taoyuan-2026-indigenous/nlsc-reference-proof.json",
+          "blob": "d81a8d10e680d4dccb66f55a8bb18269191dc295"
+        }
+      ],
+      "release": {
+        "releasePR": 1194,
+        "releaseHead": "5ea447d66341d10517cb3494708f554d486b4476",
+        "mergeSha": "cad8c9c9b444d8eedff3374d9f37990b3f2a2b94",
+        "regressionRun": 50685480557,
+        "visualRun": 50685480565,
+        "pagesRun": 50686489234,
+        "verifyLiveRun": 50686490613
+      },
+      "review": {
+        "latestScopeEquivalenceProof": "reports/pr-backlog/20261221-chiayi-hsinchu-shared-live-revalidation-0600.json",
         "netNew": 0
       }
     }

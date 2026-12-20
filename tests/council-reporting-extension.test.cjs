@@ -11,6 +11,8 @@ test('Fixed #917 accepted groups are disjoint; raw control rows are not new vote
  for(const r of index.regular.filter(r=>r.year===2026&&r.office==='council'&&r.countyCode==='10005'&&['plains','mountain'].includes(r.ballot))){
    assert.ok(r.file);assert.ok(r.reportingUnitsFile);assert.equal(r.state,'partial');assert.equal(r.status.statistics,'partial');
  }
+ const chiayi=index.regular.find(r=>r.year===2026&&r.office==='council'&&r.countyCode==='10010'&&r.ballot==='mountain');
+ assert.deepEqual([chiayi.units,chiayi.cells,chiayi.matched,chiayi.exactBoundaries,chiayi.reportingArchiveRowsIncludedInFormal,chiayi.status.statistics],[31,31,31,0,0,'partial_verified']);
  assert.equal(index.summary.council2026PrintedReportingUnits,2910+8+7+1+10+21+2+6+149+864+573+8);assert.equal(index.summary.council2026PrintedStatisticsFields,11640+32+28+4+40+84+8+24+596+3456+2292+32);
 });
 test('Reject changed candidate numbers, missing control rows, or a fabricated mapped assignment',()=>{

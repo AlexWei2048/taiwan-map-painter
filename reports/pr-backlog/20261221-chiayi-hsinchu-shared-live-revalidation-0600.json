@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "main": "cad8c9c9b444d8eedff3374d9f37990b3f2a2b94",
+  "official": [
+    {
+      "releasePR": 1193,
+      "releaseHead": "8011f2d21d29e93fe5cc996a1053966e6cfeaeb7",
+      "mergeSha": "95c7c6627f861b3c7cbdd3566fb7ccb0ea475d1f",
+      "regressionRun": 50684023430,
+      "visualRun": 50684023499,
+      "pagesRun": 50685084715,
+      "verifyLiveRun": 50685085843
+    },
+    {
+      "releasePR": 1194,
+      "releaseHead": "5ea447d66341d10517cb3494708f554d486b4476",
+      "mergeSha": "cad8c9c9b444d8eedff3374d9f37990b3f2a2b94",
+      "regressionRun": 50685480557,
+      "visualRun": 50685480565,
+      "pagesRun": 50686489234,
+      "verifyLiveRun": 50686490613
+    }
+  ],
+  "scope": "fixed live partial review; closure and freeze not approved",
+  "runtimeChecks": {
+    "publicExact1194": 17,
+    "verifyLive1194": 21,
+    "independentPublicBrowser": [
+      "新竹县部分10里不着色",
+      "桃园平地430、山地357、原0673合报10票不拆"
+    ],
+    "nextCandidateBrowser": [
+      "高雄两票种、台南山地、台北两票种、桃园两票种、新竹山地、嘉义山地"
+    ],
+    "changes": [
+      {
+        "number": 798,
+        "head": "8e4fd2c9492234c616ea66a7ebbeb5b1f9bc1492",
+        "changed": [
+          {
+            "path": "assets/village-elections/manifest.json",
+            "from": "c42da3fca14e6b4de6c6741c417a88db14592a3f",
+            "to": "349c18df4abf393602879f95481819158599bf06"
+          },
+          {
+            "path": "history-villages.js",
+            "from": "6dba318472ed70c01b682c8855dc39ec04657365",
+            "to": "216f1fbc8bb455e0aa367d1ed9477e7784f2b227"
+          },
+          {
+            "path": "history-village-core.js",
+            "from": "82815db5df695631457300a33c2370a5b91525b9",
+            "to": "70c68114c39448720820a7eba27403fd787c6a70"
+          }
+        ]
+      },
+      {
+        "number": 803,
+        "head": "facf1fb060fdb848ecea84e56e612ff4a3b379ca",
+        "changed": [
+          {
+            "path": "history-village-core.js",
+            "from": "82815db5df695631457300a33c2370a5b91525b9",
+            "to": "70c68114c39448720820a7eba27403fd787c6a70"
+          },
+          {
+            "path": "history-villages.js",
+            "from": "6dba318472ed70c01b682c8855dc39ec04657365",
+            "to": "216f1fbc8bb455e0aa367d1ed9477e7784f2b227"
+          }
+        ]
+      },
+      {
+        "number": 889,
+        "head": "05d75c5fcd225ccbc9a9238dbdfda2879ae57f15",
+        "changed": [
+          {
+            "path": "history-villages.js",
+            "from": "6dba318472ed70c01b682c8855dc39ec04657365",
+            "to": "216f1fbc8bb455e0aa367d1ed9477e7784f2b227"
+          },
+          {
+            "path": "history-village-core.js",
+            "from": "82815db5df695631457300a33c2370a5b91525b9",
+            "to": "70c68114c39448720820a7eba27403fd787c6a70"
+          }
+        ]
+      }
+    ]
+  },
+  "accepted": {
+    "777": {
+      "villageRowsAlreadyOnline": 10,
+      "candidateCells": 42,
+      "fourStatistics": 40,
+      "votes": 5933,
+      "referenceShapesOnline": 0
+    },
+    "786": {
+      "voteCellsChanged": 0,
+      "referenceShapesOnline": 866,
+      "combinedTableOnly": 19
+    },
+    "790": {
+      "rowsAlreadyOnline": 788,
+      "candidateCells": 5444,
+      "fourStatistics": 3152,
+      "referenceShapesOnline": 787,
+      "originalArchiveRows": 269,
+      "unresolvedStationScopes": 6,
+      "unresolvedVotes": 120
+    }
+  },
+  "nextCandidate": {
+    "chiayi772": 31,
+    "hsinchu777ReferenceShapes": 10,
+    "exactElectionDayBoundaries": 0
+  }
+}

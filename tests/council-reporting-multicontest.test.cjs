@@ -15,7 +15,7 @@ test('Multi-contest reporting groups preserve original grain, dependencies and o
  assert.equal(added.length,8);assert.ok(added.every(x=>x.reportingUnitsFile&&x.state==='partial'));
  assert.ok(added.filter(x=>x.countyCode==='10008').every(x=>x.file&&x.status.statistics==='partial'));
  const hsinchu=added.find(x=>x.countyCode==='10004'&&x.ballot==='mountain');
- assert.deepEqual([hsinchu.file,hsinchu.units,hsinchu.cells,hsinchu.status.statistics,hsinchu.reportingArchiveRowsIncludedInFormal,hsinchu.matched,hsinchu.exactBoundaries],['assets/village-elections/2026-council-mountain/10004.json',10,42,'partial_verified',0,0,0]);
+ assert.deepEqual([hsinchu.file,hsinchu.units,hsinchu.cells,hsinchu.status.statistics,hsinchu.reportingArchiveRowsIncludedInFormal,hsinchu.matched,hsinchu.exactBoundaries],['assets/village-elections/2026-council-mountain/10004.json',10,42,'partial_verified',0,10,0]);
  assert.ok(added.filter(x=>x.countyCode!=='10008'&&x!==hsinchu).every(x=>!x.file&&x.status.statistics==='partial_verified'));
 });
 test('Reject incomplete printed groups, false legal assignment, duplicated contest and changed count',()=>{
