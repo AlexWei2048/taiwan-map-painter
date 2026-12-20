@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "base": "91e532627ddc984942adac9ce4d1078c9fd1e26e",
+  "scope": "historical reference candidate only, not activated, not a legal boundary certificate",
+  "sourceDateFromCatalog": "2019-11-21",
+  "sourceDateRawArchiveObserved": false,
+  "officialCatalog": "https://data.gov.tw/dataset/130549",
+  "officialGovArchive": "https://www.land.moi.gov.tw/chhtml/DownloadGovDoc?gsno=7DD6BC&gdid=527",
+  "officialGovArchiveAccessible": false,
+  "license": "https://data.gov.tw/license",
+  "attribution": "内政部地政司，村里界历史图资（TWD97经纬度），2019-11-21目录版；政府资料开放授权条款第1版；Kaz9487/tw-election-atlas 预简化转制，岛屿调色盘投影与显示复核。仅供历史参考。",
+  "upstream": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/108/villages",
+  "upstreamPinned": "a97be58c2256a15334bcc0c9357bba76489f880e",
+  "proofDateChain": {
+    "yilanOfficial": "https://www.nlsc.gov.tw/NLSC_Content.aspx?n=11987&s=184626",
+    "hualienPostElection": "https://www.nlsc.gov.tw/NLSC_Content.aspx?n=11987&s=184687&sms=11699",
+    "yilan2018to2019SqM": {
+      "10002100012": [
+        1881712,
+        2390361
+      ],
+      "10002100013": [
+        8220018,
+        7555279
+      ],
+      "10002100016": [
+        4048528,
+        4207088
+      ]
+    },
+    "hualien2019to2021SqM": {
+      "10015130001": [
+        92894572,
+        99810887
+      ],
+      "10015130002": [
+        146741056,
+        139825007
+      ]
+    }
+  },
+  "currentChecks": {
+    "10002": {
+      "count": 233,
+      "codeAndNameMatches": 233,
+      "inputSHA256": "851c573b4a1ea4e8e46a20cb3e3465a0f8c0fad7969f96a948f5cd122f1dc756",
+      "repairIds": [],
+      "roundedRepairIds": [
+        "10002020022",
+        "10002090005"
+      ],
+      "distantParts": [
+        [
+          "10002040003",
+          [
+            680.08,
+            -74.77,
+            681.85,
+            -73.81
+          ]
+        ],
+        [
+          "10002040003",
+          [
+            679.07,
+            -76.24,
+            680.22,
+            -74.69
+          ]
+        ],
+        [
+          "10002040003",
+          [
+            666.37,
+            -79.12,
+            672.07,
+            -76.09
+          ]
+        ],
+        [
+          "10002040003",
+          [
+            679.71,
+            -84.56,
+            679.92,
+            -84.34
+          ]
+        ],
+        [
+          "10002040003",
+          [
+            838.4,
+            -112.69,
+            839.09,
+            -112.36
+          ]
+        ],
+        [
+          "10002040003",
+          [
+            700.13,
+            -110.62,
+            702.07,
+            -108.95
+          ]
+        ]
+      ],
+      "subpixelDropped": [],
+      "renderSHA256": "ef16df7859bc71370f8797b3b44c13d96ca4abe724d98df5dc7e23fdacca2b4b"
+    },
+    "10015": {
+      "count": 176,
+      "codeAndNameMatches": 176,
+      "inputSHA256": "bef1456cbefbe9ce57360f795b14251a95c13e396ac536b0e3cbec28c27a1517",
+      "repairIds": [],
+      "roundedRepairIds": [],
+      "distantParts": [],
+      "subpixelDropped": [],
+      "renderSHA256": "41801e2f27756af5b9416a707deee8df0285bce0e2b426306e07a3a647c00975"
+    }
+  },
+  "checkedAll2020BallotCodeAndOriginalNames": 1636,
+  "limits": [
+    "原始ZIP未读回，来源为版本固定的二次图资。不得写入原始档哈希或宣告当届法定界精确。",
+    "大溪里远海部分仍在来源完整多边形；本候选沿用显示范围，仅不参与默认取景，不据此删票或修改来源。",
+    "2016改并前花莲不共享2020显示成果。",
+    "下批使用正式GIS转换和带来源警示的浏览器回归后再接入。"
+  ]
+}

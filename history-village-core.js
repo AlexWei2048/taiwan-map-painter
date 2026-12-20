@@ -240,16 +240,21 @@ function combinedReferences(units,features){
  return result;
 }
 // Select only an ingested, checksummed snapshot, per actual polling date and county.
-function geometrySelection(registry,date,countyCode){
+function geometrySelection(registry,date,countyCode,scope=null,scopedOnly=false){
  const iso=s=>typeof s==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(s)&&Number.isFinite(Date.parse(s+'T00:00:00Z'))&&new Date(s+'T00:00:00Z').toISOString().slice(0,10)===s;
  const validFile=p=>typeof p==='string'&&/^assets\/village-history\/[0-9-]+\/[0-9]{5}\.json$/.test(p);
- const candidates=(registry.versions||[]).filter(v=>v.available===true&&v.status==='historical_reference'&&iso(v.date)&&iso(date)&&v.date<=date&&
+ const inScope=v=>Object.prototype.hasOwnProperty.call(v,'electionScope')
+  ? Array.isArray(v.electionScope?.[date]?.[scope?.office])&&v.electionScope[date][scope.office].includes(scope.ballot)
+  : !scopedOnly;
+ const candidates=(registry.versions||[]).filter(v=>v.available===true&&v.status==='historical_reference'&&inScope(v)&&iso(v.date)&&iso(date)&&v.date<=date&&
   (Date.parse(date)-Date.parse(v.date))/86400000<=366&&/^[a-f0-9]{64}$/.test(v.sha256||'')&&v.source&&validFile(v.countyFiles?.[countyCode]));
  candidates.sort((a,b)=>b.date.localeCompare(a.date)||String(a.version).localeCompare(String(b.version)));
- if(candidates.length){const v=candidates[0];return {version:v.version,date:v.date,status:'historical_reference',files:[v.countyFiles[countyCode]],source:v.source,sha256:v.sha256}}
+ if(candidates.length){const v=candidates[0];return {version:v.version,date:v.date,status:'historical_reference',files:[v.countyFiles[countyCode]],source:v.source,sha256:v.sha256,...(v.displayDate?{displayDate:v.displayDate}:{}),...(v.attribution?{attribution:v.attribution}:{})}}
+ if(scopedOnly)return {status:'boundary_pending',version:null,date:null,files:[]};
  const v=registry.reference||{};return {version:v.version||'unknown',date:v.date||'',status:'current_reference',files:(v.countyParts?.[countyCode]||[]).filter(n=>Number.isInteger(n)&&n>0).map(n=>'assets/map-villages-current-'+n+'.json'),source:v.source||''};
 }
-function geometryLabel(g){return !g||g.status==='boundary_pending'?'当届边界待核':g.status==='read_failure'?'图资读取失败（'+g.date+'）':g.status==='historical_reference'?'历史参考边界 '+g.date:'现行参考边界 '+g.date}
+function shardGeometrySelection(registry,s){return geometrySelection(registry,s.electionDate,s.countyCode,s,s.mapRenderable===false)}
+function geometryLabel(g){return !g||g.status==='boundary_pending'?'当届边界待核':g.status==='read_failure'?'图资读取失败（'+g.date+'）':g.status==='historical_reference'?'历史参考边界 '+(g.displayDate||g.date):'现行参考边界 '+g.date}
 function divisionChanges(registry,u){
  if(u.unitType!=='village')return [];
  return (registry.administrativeEvents||[]).filter(e=>(e.townCode===u.townCode||(Array.isArray(e.townCodes)&&e.townCodes.includes(u.townCode)))&&e.county===u.county&&
@@ -308,5 +313,5 @@ function overviewMetrics(rs){
  const s=summary(rs),singles=rs.filter(r=>r.unit.unitType==='village'),combined=rs.filter(r=>r.unit.unitType==='combined').length;
  return {...s,singles:singles.length,combined,unresolved:rs.length-singles.length-combined,turnout:s.registered_voters>0?100*s.ballots_cast/s.registered_voters:null,validRate:s.ballots_cast>0?100*s.valid_votes/s.ballots_cast:null};
 }
-return{integer,validate,result,summary,courtVersionScope,referenceName,referenceMatch,referenceMatches,combinedReferences,geometrySelection,geometryLabel,divisionChanges,comparable,rateParties,parentScope,tieParties,mapMetric,overviewMetrics,electionStatus,trendPoints,legislativeVillageCandidateScope,legendVoteTotals,canvasInsetBox,fitCaptionFont};
+return{integer,validate,result,summary,courtVersionScope,referenceName,referenceMatch,referenceMatches,combinedReferences,geometrySelection,shardGeometrySelection,geometryLabel,divisionChanges,comparable,rateParties,parentScope,tieParties,mapMetric,overviewMetrics,electionStatus,trendPoints,legislativeVillageCandidateScope,legendVoteTotals,canvasInsetBox,fitCaptionFont};
 });

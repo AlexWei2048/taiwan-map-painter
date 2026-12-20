@@ -77,15 +77,16 @@ async function boundaryOverlay({office,year,ballot,county='',town=''}){
  const preferred=[...datasets].sort((a,b)=>Number(b.ballot===ballot)-Number(a.ballot===ballot));
  const entries=new Map();for(const d of preferred)for(const entry of d.counties)if((!county||entry.name===county)&&!entries.has(entry.code))entries.set(entry.code,entry);
  if(!entries.size)return {features:[],status:'unavailable',notes:[]};
- const registry=await json('assets/village-geography.json?v=20261214-fushan-split1'),features=[],notes=new Set(),missing=[];
+ const registry=await json('assets/village-geography.json?v=20261220-east-reference1'),features=[],notes=new Set(),missing=[];
  for(const entry of entries.values()){
   try{
-   const source=await shard(entry);if(source.mapRenderable===false){missing.push(entry.name);continue}const plan=C.geometrySelection(registry,source.electionDate,source.countyCode);
+   const source=await shard(entry),plan=C.shardGeometrySelection(registry,source);
+   if(plan.attribution&&ballot&&ballot!=='all'&&source.ballot!==ballot){missing.push(entry.name);continue}
    const contemporary=Number(year)===2026&&plan.status==='current_reference'&&plan.date&&plan.date<=source.electionDate&&(Date.parse(source.electionDate)-Date.parse(plan.date))/86400000<=31;
    if(plan.status!=='historical_reference'&&!contemporary||!plan.files.length){missing.push(entry.name);continue}
    const rows=(await geometry(plan.files)).filter(f=>f.county===entry.name&&(!town||f.town===town));
    if(!rows.length){missing.push(entry.name);continue}
-   features.push(...rows);notes.add(C.geometryLabel(plan));
+   features.push(...rows);notes.add(C.geometryLabel(plan));if(plan.attribution)notes.add(plan.attribution);
   }catch(e){missing.push(entry.name)}
  }
  return {features,status:features.length?(missing.length||!county&&entries.size<22?'partial':'ready'):'unavailable',notes:[...notes],missing};
@@ -95,7 +96,7 @@ async function loadDataset(d,run,registry,geometryRunCache){
  const candidates=new Map(shards.flatMap(s=>s.candidates.map(c=>[c.id,c]))),units=shards.flatMap(s=>s.units),matches=new Map(),geometryByCounty=new Map(),countyGeometry=new Map();
  // Dates come from the original county shard, not the election-year dropdown.
  // Group identical file lists to avoid repeatedly fetching national reference shards.
- const groups=new Map();for(const s of shards){if(s.mapRenderable===false){geometryByCounty.set(s.countyCode,{status:'boundary_pending',version:null,date:null,files:[]});continue}const plan=C.geometrySelection(registry,s.electionDate,s.countyCode),key=JSON.stringify(plan.files);geometryByCounty.set(s.countyCode,plan);if(!groups.has(key))groups.set(key,[]);groups.get(key).push(s)}
+ const groups=new Map();for(const s of shards){const plan=C.shardGeometrySelection(registry,s);geometryByCounty.set(s.countyCode,plan);if(plan.status==='boundary_pending')continue;const key=JSON.stringify(plan.files);if(!groups.has(key))groups.set(key,[]);groups.get(key).push(s)}
  for(const [key,group] of groups){if(run!==request)return;try{const files=JSON.parse(key);if(!files.length)throw Error('无地图分片');if(!geometryRunCache.has(key))geometryRunCache.set(key,geometry(files));const features=await geometryRunCache.get(key);for(const s of group){const countyFeatures=features.filter(f=>f.county===s.county);if(!countyFeatures.length)throw Error('地图县市范围缺失：'+s.county);countyGeometry.set(s.countyCode,countyFeatures);for(const [id,f] of C.referenceMatches(s.units,countyFeatures))matches.set(id,f)}}catch(e){for(const s of group){const p=geometryByCounty.get(s.countyCode);geometryByCounty.set(s.countyCode,{...p,status:'read_failure',error:e.message});for(const u of s.units)matches.delete(u.id)}}}
  if(run!==request)return;
  const combined=new Map();
@@ -106,7 +107,7 @@ async function loadDataset(d,run,registry,geometryRunCache){
 async function load(){const run=++request;pending=true;error='';allData=null;ballotPages.clear();draw();try{
  await getManifest();if(run!==request)return;const all=effectiveBallot()==='all',d=dataset();if(all)state.ballot='all';
  if(!d){loaded=null;pending=false;draw();return}
- const registry=await json('assets/village-geography.json?v=20261214-fushan-split1'),geometryRunCache=new Map();
+ const registry=await json('assets/village-geography.json?v=20261220-east-reference1'),geometryRunCache=new Map();
  if(run!==request)return;
  if(all){
   const panels=[];for(const [ballot,label] of ballotOptions().slice(1)){if(run!==request)return;const ds=datasetFor(ballot);let data=null,readError='';try{if(ds)data=await loadDataset(ds,run,registry,geometryRunCache)}catch(e){readError=e.message}panels.push({ballot,label,dataset:ds,data,readError})}
@@ -139,7 +140,8 @@ function boundaryFor(u){
  return [boundaryDescription(u),...notes].join(' · ');
 }
 function boundaryDescription(u){const g=loaded?.geometryByCounty.get(u.countyCode);return g?.status==='read_failure'?C.geometryLabel(g):loaded?.combined.has(u.id)?'合并统计单元，整组显示、不拆票（'+C.geometryLabel(g)+'）':loaded?.matches.has(u.id)?C.geometryLabel(g):'边界缺失或未匹配（'+C.geometryLabel(g)+'）'}
-function boundaryNote(){const labels=[...new Set([...loaded.geometryByCounty.values()].map(C.geometryLabel))],c=loaded.registry.historicalSourceDiscovery?.intervalCaveat,p=loaded.geometryByCounty.get(c?.countyCode),affected=p?.status==='historical_reference'&&p.date<c.date&&loaded.shards.some(s=>s.countyCode===c.countyCode&&s.electionDate>=c.date);return labels.join('；')+'。仅供参考定位，非已核实当届准确边界；不证明跨年同一性。'+(affected?'该历史图资之后有美浓区、那玛夏区部分里界釐整公告，相关范围仍待逐项核实。':'')}
+function boundaryAttribution(){return [...new Set([...loaded.geometryByCounty.values()].map(g=>g.status==='historical_reference'?g.attribution:null).filter(Boolean))].join('；')}
+function boundaryNote(){const labels=[...new Set([...loaded.geometryByCounty.values()].map(C.geometryLabel))],c=loaded.registry.historicalSourceDiscovery?.intervalCaveat,p=loaded.geometryByCounty.get(c?.countyCode),affected=p?.status==='historical_reference'&&p.date<c.date&&loaded.shards.some(s=>s.countyCode===c.countyCode&&s.electionDate>=c.date);return labels.join('；')+'。仅供参考定位，非已核实当届准确边界；不证明跨年同一性。'+(affected?'该历史图资之后有美浓区、那玛夏区部分里界釐整公告，相关范围仍待逐项核实。':'')+(boundaryAttribution()?' 图资：'+boundaryAttribution()+'。':'')}
 function sourceInfo(u){const shard=loaded?.shards.find(s=>s.countyCode===u.countyCode);if(!shard)return null;const files=shard.provenance||[];if(u.sourceId)return files.find(p=>p.id===u.sourceId)||null;if(u.sourceGrain==='explicit_station_village_mapping')return files.find(p=>p.file.includes('/chiayi/prof.csv'))||null;return files.find(p=>p.file.includes('elctks')&&(!u.sourceGroup||p.file.includes('/'+u.sourceGroup+'/')))||null}
 function sourceFor(u){return sourceInfo(u)?.url||''}
 function officeLabel(d){if(d.ballot==='all')return d.office==='legislative'?'所有民代':'所有议员';return d.office==='legislative'?({regional:'区域民代',party:'不分区政党票',plains:'平地少数民族民代',mountain:'山地少数民族民代'}[d.ballot]||'立法机构民代'):({president:'台湾地区领导人',mayor:'县市长',council:'县市议员（'+({plains:'平地少数民族',mountain:'山地少数民族',indigenous:'少数民族（合设）'}[d.ballot]||'区域')+'）',township:'乡镇市区长'}[d.office]||d.office)}
@@ -464,7 +466,7 @@ function villageOverview(rs){
 }
 function villageMapFrame(rs,panel=null){
  const layout=el('div',undefined,'village-map-layout'),main=el('div',undefined,'village-map-main'),frame=el('div',undefined,'village-map-frame'),toolbar=el('div',undefined,'village-map-toolbar'),back=panel?null:backActions(),rail=villageOverview(rs);
- if(back)toolbar.append(back);frame.append(toolbar);main.append(frame);layout.append(main);if(panel)panel.rail=rail;else layout.append(rail);host.append(layout);return{layout,main,frame,toolbar,rail};
+ if(back)toolbar.append(back);frame.append(toolbar);main.append(frame);if(boundaryAttribution()){const notice=note(boundaryNote());notice.dataset.villageReferenceNotice="true";main.append(notice)}layout.append(main);if(panel)panel.rail=rail;else layout.append(rail);host.append(layout);return{layout,main,frame,toolbar,rail};
 }
 const VILLAGE_STATUS={
  ineligible:{label:'无该票种选举人',color:'#c7cdd5'},

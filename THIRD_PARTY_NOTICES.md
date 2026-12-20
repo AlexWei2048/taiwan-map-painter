@@ -25,3 +25,7 @@
 ## 地图几何运算
 
 选区与乡镇市区图形求交使用 polygon-clipping v0.15.7（https://github.com/mfogel/polygon-clipping），MIT 许可；发行版自带依赖声明，完整许可见 `assets/LICENSE-polygon-clipping.txt`。不改变选区原始地理资料。
+
+### 宜兰、花莲 2015／2019 历史村里参考图
+
+数据提供：台湾内政部统计地理资讯服务平台 SEGIS（[2015 年版本表](https://segis.moi.gov.tw/STATCloud/ViewDetail?messageid=4482)）、台湾内政部地政司（[2019-11-21 村里界目录](https://data.gov.tw/dataset/130549)）。依据[政府资料开放授权条款第 1 版](https://data.gov.tw/license)使用。通过 [Kaz9487/tw-election-atlas 固定版本](https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo)的简化边界转制，岛屿调色盘重新投影并与原始选举票表逐单元核对。未直接取得官方原始压缩包，不作为投票日法定界线；未引用该项目的得票数据。配对、文件指纹和显示限制见 `reports/research-handoffs/20261220-east-coast-reference-replay/`。

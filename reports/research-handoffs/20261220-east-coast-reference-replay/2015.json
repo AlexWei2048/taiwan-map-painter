@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "base": "91e532627ddc984942adac9ce4d1078c9fd1e26e",
+  "partyCandidateRelease": 1166,
+  "ballotCandidateHead": "7ef988c62d2daf93c318e475978a4e1a87513c09",
+  "scope": "2016-01-16 Yilan and Hualien party lists only",
+  "sourceEpoch": "SEGIS 10412 publication; metadata used code G97_TW_U01VI_2015M10 per upstream",
+  "officialVersionTable": "https://segis.moi.gov.tw/STATCloud/ViewDetail?messageid=4482",
+  "officialProductReport": "https://ws.moi.gov.tw/001/Upload/OldFile/site_node_file/7469/SEGIS%E5%B0%88%E9%A1%8C%E5%A0%B1%E5%91%8A.pdf#page=16",
+  "originalArchiveObserved": false,
+  "license": "https://data.gov.tw/license",
+  "upstream": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10412/villages",
+  "publishedBasis": "Only partially simplified historical reference, disjoint from 2019-11-21. Original legal geometry not certified.",
+  "sourceGitBlobs": {
+    "10002": "1788255b63a822a7f6905864e6398c8525f0833d",
+    "10015": "20994aac37efe9d95ada0a7a4a5552b59f1e87af"
+  },
+  "checks": {
+    "10002": {
+      "count": 233,
+      "codeAndNameMatches": 233,
+      "inputSHA256": "1d239984ce24e40bd8621f405ddde1cd4a125bc41267cabdae484382c1704c7c",
+      "repairIds": [],
+      "roundedRepairIds": [],
+      "distantParts": [],
+      "subpixelDropped": [],
+      "renderSHA256": "886ca8be14f514e5c86ca25f3d88442b7afff7323f4e43d33ea206d4a3256b2d"
+    },
+    "10015": {
+      "count": 177,
+      "codeAndNameMatches": 177,
+      "inputSHA256": "975ac50fd4c199b515f5d559cd17b785b382f167d098f7af97acfd4bf30dedf3",
+      "repairIds": [],
+      "roundedRepairIds": [],
+      "distantParts": [],
+      "subpixelDropped": [],
+      "renderSHA256": "1711c69f6829c97439004c78c5ad12f7c5104aef4d25c80062adaa8e3249ff5a"
+    }
+  },
+  "localRuntimeTest": {
+    "singleMatches": 408,
+    "combinedMatches": 1,
+    "group": "民治里、民主里",
+    "memberIds": [
+      "10015010011",
+      "10015010027"
+    ],
+    "sharedTopologyArc": 258,
+    "memberUsedAsSingle": false,
+    "registered": 535,
+    "cast": 339,
+    "valid": 332,
+    "invalid": 7
+  },
+  "limits": [
+    "Group can only display once; do not allocate votes to two villages or substitute 2018 merged geometry.",
+    "No production change in this evidence candidate.",
+    "Upstream votes/allocations not used; only published boundary reference transformed under its government license attribution."
+  ]
+}
