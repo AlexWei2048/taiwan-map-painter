@@ -1,0 +1,109 @@
+'use strict';
+const assert=require('node:assert/strict');
+const {createHash}=require('node:crypto');
+const path=require('node:path'),fs=require('node:fs');
+const witnessFile='sources/villages/kaohsiung-2026-indigenous-plains/witness.json';
+const dataFile='assets/village-elections/2026-council-plains/64000.json';
+const oldFile='assets/village-precincts/2026-council-reporting-64000-plains.json';
+const fields=['registered_voters','ballots_cast','valid_votes','invalid_votes'];
+const counts={12:[518,296]};
+const normalized=x=>x.normalize('NFC');
+const id=(c,t,m)=>JSON.stringify([c,t,[...m].map(normalized).sort()]);
+const same=(x,y)=>assert.deepEqual(x,y);
+function audit(read,s,parent){
+ assert.equal(s.year,2026);same([s.electionDate,s.office,s.ballot,s.countyCode,s.mapRenderable,s.coverageScope],['2026-11-28','council','plains','64000',false,'kh803_plains_disjoint_from_original_reporting']);
+ same([s.acceptance?.researchPR,s.acceptance?.sourceCommit,s.acceptance?.sourceEvidence],[803,'facf1fb060fdb848ecea84e56e612ff4a3b379ca',witnessFile]);
+ const p=read(witnessFile),o=read(oldFile);
+ const glyphFile='sources/villages/kaohsiung-2026-indigenous-plains/zuoying0635-proof.json';
+ assert.equal(createHash('sha256').update(fs.readFileSync(path.resolve(__dirname,'..',glyphFile))).digest('hex'),'7bb0ec6f13b1a07d890eee04409c2c547199d07058646ee45921973b48ca662b');
+ const glyph=read(glyphFile),[plain,mountain]=glyph.evidence;
+ same([glyph.scope.electionDate,glyph.scope.ballot,glyph.scope.contestId,glyph.scope.townOfficial,glyph.scope.station,glyph.scope.scopeLabelOfficial,glyph.scope.wholeVillage],
+ ['2026-11-28','plains','council:64000:12','左營區','0635','廍後里',true]);
+ same([plain.contestId,plain.excelRow,plain.rawLabel,plain.cecScope.ScopeLiName,mountain.contestId,mountain.excelRow,mountain.cecScope.ScopeLiName],
+ ['council:64000:12',701,'\ue02d後里','廍後里','council:64000:13',444,'廍後里']);
+ same(Object.values(mountain.statistics),[0,0,0,0]);
+ same(glyph.officialAnnouncement.explicitBallotTag,'平地/山地原住民');
+ same(glyph.officialAnnouncement.neighborhoods,'全里');
+ let isolatedGlyphCount=0;
+
+ const rawFile='assets/village-precincts/2026-council-plains.json';
+ const rawMeta=read('assets/village-precincts/2026-council-intake.json').files.find(f=>f.ballot==='plains');
+ same([rawMeta.file,rawMeta.sha256],[rawFile,'6c06de84723b2dfdbe0f5cf96d6bb34008d7877783da71102759ce5091961617']);
+ assert.equal(createHash('sha256').update(fs.readFileSync(path.resolve(__dirname,'..',rawFile))).digest('hex'),rawMeta.sha256);
+ const rawRows=read(rawFile).stations.filter(x=>x.countyCode==='64000');
+ const ballotRows=new Map(rawRows.map(x=>[x.contestId+'|'+x.station,x]));same([ballotRows.size,rawRows.length],[2089,2089]);
+ const townKeys=new Map(read('assets/village-elections/2026-council-regional/64000.json').units.map(x=>[x.townOfficial,[x.town,x.townCode,x.cecTownId]]));
+ assert.equal(townKeys.size,38);
+ const oldDigest=createHash('sha256').update(fs.readFileSync(path.resolve(__dirname,'..',oldFile))).digest('hex');
+ assert.equal(oldDigest,'e89527da4f42fcf03be79564b5f01e6ff0db23ae5341b5b51ddb9c169e21216d');
+ same([p.schemaVersion,p.sourceCommit,p.existingReportingFile,p.existingReportingSha256,p.workbookSha256,p.archiveSha256],[1,s.acceptance.sourceCommit,oldFile,oldDigest,'8470e1739da64e77b00e308355d1f55ac88cfa09e67e8e2da9275e17bc70c350','29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d']);
+ same([o.countyCode,o.ballot,o.date,o.units.length],['64000','plains','2026-11-28',296]);
+ same([s.units.length,p.candidateUnits.length,p.consistency.length],[518,518,1]);
+ const aliases=new Map(p.candidateUnits.map(w=>[id(w.contestId,w.town,w.members),w]));assert.equal(aliases.size,518);
+ const records=new Map(), members=new Set(), stations=new Set(), ids=new Set(), newK=new Set();
+ function add(cid,town,names,st,votes,stats,src){
+  const scope=id(cid,town,names); assert.ok(!records.has(scope)&&names.length&&st.length&&Object.hasOwn(counts,cid.slice(-2)));
+  const k=(i)=>JSON.stringify([cid,i]);
+  for(const x of names){const a=k([town,normalized(x)]);assert.ok(!members.has(a));members.add(a);}
+  for(const x of st){const a=k(x);assert.match(x,/^\d{4}$/);assert.ok(!stations.has(a));stations.add(a);}
+  const cs=parent.candidacies.filter(x=>x.contest_id===cid);
+  same(Object.keys(votes).sort(),cs.map(x=>x.candidacy_id).sort());
+  assert.ok([...Object.values(votes),...fields.map(x=>stats[x])].every(n=>Number.isSafeInteger(n)&&n>=0));
+  assert.equal(Object.values(votes).reduce((x,y)=>x+y,0),stats.valid_votes);
+  assert.equal(stats.valid_votes+stats.invalid_votes,stats.ballots_cast);
+  assert.ok(stats.ballots_cast<=stats.registered_voters);
+  records.set(scope,{cid,town,votes,stats,src});
+ }
+ for(const u of s.units){
+  const names=u.printedVillageLabels??[u.nameOfficial],k=id(u.contestId,u.townOfficial,names),w=aliases.get(k);
+  assert.ok(w&&!newK.has(k)&&!ids.has(u.id));newK.add(k);ids.add(u.id);
+  same(u.unitType,names.length===1?'village':'combined');
+  same(u.sourceGrain,'explicit_station_village_mapping');
+  same([u.sourceCode,u.boundaryStatus], [null,'missing']);
+  same([u.town,u.townCode,u.cecTownId],townKeys.get(u.townOfficial));
+  same(u.stationIds.slice().sort(),Object.keys(w.stations).sort());
+  same(u.sourceRows,u.stationIds.map(st=>w.stations[st][0]));
+  same(u.stationEvidence.map(e=>[e.id,e.sourcePR,e.originalWorkbookSha256,e.workbookRows]),u.stationIds.map(st=>[st,803,p.workbookSha256,w.stations[st]]));
+  const evidence=u.stationIds.map(x=>ballotRows.get(u.contestId+'|'+x));
+  assert.ok(evidence.every(x=>x&&x.unitId===null&&x.townOfficial===u.townOfficial));
+  const proofNames=evidence.flatMap(x=>x.originalVillageLabel.split(/[、，,]/)).filter(Boolean).map(normalized);
+  if(w.scopedGlyphProof===glyphFile){
+   same([u.id,u.unitType,u.contestId,u.townOfficial,u.cecTownId,u.nameOfficial],['2026-11-28:council:64000:12:左營區:廍後里','village','council:64000:12','左營區','030','廍後里']);
+   same([u.stationIds,u.sourceRows,proofNames], [['0635'],[701],['\ue02d後里']]);
+   same([w.candidateVotes,w.statistics,w.candidateSource.rows],[glyph.linkedVoteAndStats.candidateVotes,glyph.linkedVoteAndStats.statistics,glyph.linkedVoteAndStats.sourceRows]);
+   isolatedGlyphCount++;
+  }else{
+   assert.ok(!w.scopedGlyphProof);
+   same([...new Set(proofNames)].sort(),names.map(normalized).sort());
+  }
+  for(const x of evidence)same([x.sourceRow,...x.continuationRows],w.stations[x.station]);
+  for(const [c,v] of Object.entries(w.candidateVotes))assert.equal(evidence.reduce((n,x)=>n+x.votes.find(z=>z[0]===c)?.[2],0),v);
+  for(const f of fields)assert.equal(evidence.reduce((n,x)=>n+x.statistics[f],0),w.statistics[f]);
+  same(Object.fromEntries(u.votes),w.candidateVotes);same(u.statistics,w.statistics);same(u.candidateSource,w.candidateSource);
+  add(u.contestId,u.townOfficial,names,u.stationIds,w.candidateVotes,w.statistics,'new');
+ }
+ assert.equal(isolatedGlyphCount,1);
+ for(const x of o.units)add(x.contestId,x.townOfficial,x.originalMembers,x.stationEvidence.map(e=>e.station),x.candidateVotesControlOnly,x.statisticsAfter,'archive');
+ let checks=0;
+ const verify=(rows,stats,votes)=>{
+  assert.ok(rows.length);
+  for(const k of fields){assert.equal(rows.reduce((n,v)=>n+v.stats[k],0),stats[k]);checks++;}
+  for(const [k,v] of Object.entries(votes)){assert.equal(rows.reduce((n,x)=>n+x.votes[k],0),v);checks++;}
+ };
+ for(const [district,size] of Object.entries(counts)){
+  const cid='council:64000:'+district,cont=parent.contests.find(x=>x.contest_id===cid);
+  assert.ok(cont&&cont.electorate==='plains');
+  const rec=[...records.values()].filter(x=>x.cid===cid),towns=p.consistency.find(x=>x.contestId===cid).townSubtotals;
+  const cs=parent.candidacies.filter(x=>x.contest_id===cid);
+  same([rec.filter(x=>x.src==='new').length,rec.filter(x=>x.src==='archive').length],size);
+  same([...new Set(rec.map(x=>x.town))].sort(),towns.map(t=>t.town).sort());
+  verify(rec,cont,Object.fromEntries(cs.map(c=>[c.candidacy_id,c.votes])));
+  for(const row of towns)verify(rec.filter(x=>x.town===row.town),row.stats,row.candidateVotes);
+  for(const c of cs){
+   const k=s.candidates.find(x=>x.id===c.candidacy_id);
+   assert.ok(k&&k.contestId===cid&&k.candidacyRef===c.candidacy_id&&k.number===c.ballot_number&&k.name===c.candidate_name&&k.gender===c.gender&&k.party===c.party_name&&k.officialElected===c.elected_official&&k.incumbent===c.incumbent_at_election);
+  }
+ }
+ return {checks,issues:[],newGroups:518,archiveOnlyGroups:296,allParentRowsReconciled:true};
+}
+module.exports={audit,dataFile,oldFile,witnessFile};

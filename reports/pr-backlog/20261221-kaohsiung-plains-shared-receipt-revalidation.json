@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "reviewedAtMain": "4009969585ae0c759f012fe8e80f793cb613bc5a",
+  "scope": "Independent equivalence reverification of Tainan #798 and Kaohsiung regional administrative proof #889 across mountain-map and Plains-scoped change.",
+  "records": [
+    {
+      "number": 798,
+      "head": "8e4fd2c9492234c616ea66a7ebbeb5b1f9bc1492",
+      "differences": [
+        {
+          "path": "assets/village-elections/manifest.json",
+          "before": "5696be56f5f15032f6e5808dcc1829d5764422f0",
+          "after": "04fb50cf4cffc6f0e7e190e2d84cca38706387a7"
+        },
+        {
+          "path": "history-villages.js",
+          "before": "1bd6579a3593d483ae15b7a7e497019b7656cd50",
+          "after": "76fe455cd8c2a9b6519155756985e3da82d66c49"
+        },
+        {
+          "path": "history-village-core.js",
+          "before": "8235eb50cd6ee39a14cee35a4ccee68fbab04104",
+          "after": "1fde81e4c3ec61a8a5b25cbfb95dac83e612d24d"
+        },
+        {
+          "path": "scripts/council-reporting-unit-audit.cjs",
+          "before": "b62a3166bef417122ebd95e7f9f8fafb2d06d108",
+          "after": "ac71822f467ebfaac80eb71f1570ee5c57769c1d"
+        }
+      ],
+      "existingRelease": {
+        "releasePR": 1184,
+        "releaseHead": "7dc688ace0dab0a5ebc43d99b09b0907abe3d3b9",
+        "mergeSha": "768813e99c9034739855d3e07dee88fc957a56cb",
+        "regressionRun": 50668790896,
+        "visualRun": 50668790857,
+        "pagesRun": 50670385006,
+        "verifyLiveRun": 50670386417
+      },
+      "unchangedRemaining": [
+        "只验收已经正式上线的平地第12区421独立村里和47原印合报；山地第13区没有本批入库，麻豆0423原组、其他十三组未完成辖里核验部分必须保留。",
+        "平地龙崎和110行只确认原印候选零票、未确认全部村里四项；准确选举日边界、代码与跨年可比性未在本批验收。",
+        "24项既有原印统计是同一组重复索引，不当作数值新增。"
+      ]
+    },
+    {
+      "number": 889,
+      "head": "05d75c5fcd225ccbc9a9238dbdfda2879ae57f15",
+      "differences": [
+        {
+          "path": "history-villages.js",
+          "before": "1bd6579a3593d483ae15b7a7e497019b7656cd50",
+          "after": "76fe455cd8c2a9b6519155756985e3da82d66c49"
+        },
+        {
+          "path": "history-village-core.js",
+          "before": "8235eb50cd6ee39a14cee35a4ccee68fbab04104",
+          "after": "1fde81e4c3ec61a8a5b25cbfb95dac83e612d24d"
+        }
+      ],
+      "unchangedRemaining": [
+        "未核完一般投开票所逐邻归属、精确界线及原研究最终交付范围；本回执仅覆盖479条归一邻段，并非七区全任务的结案批准。"
+      ]
+    }
+  ],
+  "officialPublishedIdentity": [
+    "assets/village-elections/2026-council-plains/67000.json",
+    "assets/village-elections/2026-council-regional/64000.json",
+    "assets/village-geography.json",
+    "assets/village-precincts/2026-council-reporting-67000-plains.json"
+  ],
+  "tests": [
+    "Tainan six reused printed units / 24 fields; vote and statistics topology 421 single +47 combined",
+    "Kaohsiung #889 independent addendum 479 previously accepted normalized relations; no regional geometry/assignment changes",
+    "Actual referenceMatches and combinedReferences results identical to shard-specific wrappers for Tainan plains and Kaohsiung regional",
+    "1701 node tests and full village audit, no merges/closure approved for either existing partial scope"
+  ],
+  "notes": [
+    "Only narrowly coded Kaohsiung mountain reference and Kaohsiung plains read-only table additions; Tainan manifest row and production inputs identical.",
+    "Prior release targets and residual scopes kept; no datapoints credited again."
+  ]
+}

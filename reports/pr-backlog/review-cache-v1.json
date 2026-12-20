@@ -7737,8 +7737,8 @@
       "head": "8e4fd2c9492234c616ea66a7ebbeb5b1f9bc1492",
       "reviewActor": "main-chat",
       "reviewedBy": "蛋卷（Alex 授权的正式发布执行者）",
-      "reviewId": "20261221-798-tainan-plains-421-single-live",
-      "reviewedAtMain": "768813e99c9034739855d3e07dee88fc957a56cb",
+      "reviewId": "20261221-798-scope-preserved-plains-803",
+      "reviewedAtMain": "4009969585ae0c759f012fe8e80f793cb613bc5a",
       "scope": "data",
       "disposition": "verified",
       "closureApproved": false,
@@ -7825,7 +7825,7 @@
         {
           "kind": "production",
           "path": "assets/village-elections/manifest.json",
-          "blob": "5696be56f5f15032f6e5808dcc1829d5764422f0"
+          "blob": "04fb50cf4cffc6f0e7e190e2d84cca38706387a7"
         },
         {
           "kind": "production",
@@ -7845,17 +7845,17 @@
         {
           "kind": "runtime",
           "path": "history-villages.js",
-          "blob": "1bd6579a3593d483ae15b7a7e497019b7656cd50"
+          "blob": "76fe455cd8c2a9b6519155756985e3da82d66c49"
         },
         {
           "kind": "runtime",
           "path": "history-village-core.js",
-          "blob": "8235eb50cd6ee39a14cee35a4ccee68fbab04104"
+          "blob": "1fde81e4c3ec61a8a5b25cbfb95dac83e612d24d"
         },
         {
           "kind": "runtime",
           "path": "scripts/council-reporting-unit-audit.cjs",
-          "blob": "b62a3166bef417122ebd95e7f9f8fafb2d06d108"
+          "blob": "ac71822f467ebfaac80eb71f1570ee5c57769c1d"
         },
         {
           "kind": "runtime",
@@ -7886,6 +7886,11 @@
           "kind": "evidence",
           "path": "sources/history-expansion/research/2026-tainan-indigenous-council-village-returns/accepted-plains-source-index.json",
           "blob": "cb03e928a4240dd0e45caadf934676544f2b9218"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261221-kaohsiung-plains-shared-receipt-revalidation.json",
+          "blob": "0a0dc4acbbc623c1863c8198dc86db0086cadd5a"
         }
       ],
       "release": {
@@ -7896,6 +7901,10 @@
         "visualRun": 50668790857,
         "pagesRun": 50670385006,
         "verifyLiveRun": 50670386417
+      },
+      "review": {
+        "scopeRevalidation": "reports/pr-backlog/20261221-kaohsiung-plains-shared-receipt-revalidation.json",
+        "netNew": 0
       }
     },
     {
@@ -15249,8 +15258,8 @@
       "head": "05d75c5fcd225ccbc9a9238dbdfda2879ae57f15",
       "reviewActor": "main-chat",
       "reviewedBy": "蛋卷（正式发布执行者）",
-      "reviewId": "20261221-889-tainan-cache-key-isolated-revalidation",
-      "reviewedAtMain": "768813e99c9034739855d3e07dee88fc957a56cb",
+      "reviewId": "20261221-889-scope-preserved-plains-803",
+      "reviewedAtMain": "4009969585ae0c759f012fe8e80f793cb613bc5a",
       "scope": "data",
       "disposition": "verified",
       "closureApproved": false,
@@ -15449,7 +15458,7 @@
         {
           "kind": "runtime",
           "path": "history-villages.js",
-          "blob": "1bd6579a3593d483ae15b7a7e497019b7656cd50"
+          "blob": "76fe455cd8c2a9b6519155756985e3da82d66c49"
         },
         {
           "kind": "audit",
@@ -15459,13 +15468,22 @@
         {
           "kind": "runtime",
           "path": "history-village-core.js",
-          "blob": "8235eb50cd6ee39a14cee35a4ccee68fbab04104"
+          "blob": "1fde81e4c3ec61a8a5b25cbfb95dac83e612d24d"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261221-kaohsiung-plains-shared-receipt-revalidation.json",
+          "blob": "0a0dc4acbbc623c1863c8198dc86db0086cadd5a"
         }
       ],
       "exclusions": [
         "清丰14条户政原表明确不变；那玛夏1个旧列项已按页10–11勘误。邻段不升级为完整边界、合法辖区或历史票数重分。",
         "实测 2026 高雄市长、区域议员、乡镇区长仍选同一 2026-11-26 参考图；2015/2019 宜花参考图与加载器变更不扩大发布范围。"
-      ]
+      ],
+      "review": {
+        "scopeRevalidation": "reports/pr-backlog/20261221-kaohsiung-plains-shared-receipt-revalidation.json",
+        "netNew": 0
+      }
     },
     {
       "number": 899,

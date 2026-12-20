@@ -141,6 +141,11 @@ function reconcile(s){
    const result=require('./council-reporting-kaohsiung-803-mountain-audit.cjs').audit(readJSON,s,parent);
    return {checks:checks+result.checks,issues:[...issues,...result.issues]};
   }
+  if(s.year===2026&&s.office==='council'&&s.ballot==='plains'&&s.countyCode==='64000'){
+   const readJSON=file=>read(file,p=>JSON.parse(fs.readFileSync(p)));
+   const result=require('./council-reporting-kaohsiung-803-plains-audit.cjs').audit(readJSON,s,parent);
+   return {checks:checks+result.checks,issues:[...issues,...result.issues]};
+  }
   const contests=parent.contests.filter(r=>r.election_id===s.year+'-'+s.office&&r.county_name===s.county&&(s.year===2022&&s.office==='township'||r.electorate===s.ballot));
   const expected=new Set(contests.map(c=>c.contest_id));
   for(const key of groups.keys())if(!expected.has(key))issues.push({scope:key,field:'contest',state:'conflict'});
