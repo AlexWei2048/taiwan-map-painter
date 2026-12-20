@@ -1,14 +1,13 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "20261220-taipei-indigenous-village-tables",
+  "reviewRevision": "20261220-taipei-indigenous-village-tables-provenance-contract",
   "release": "release/20261220-taipei-indigenous-village-tables",
   "base": "26d91276138c7e53eaea32696f17b01d80b47171",
   "acceptedCandidates": [
     "7baaf2946eee02320df08e51fb4908d240c2acbd"
   ],
   "remaining": [
-    "Taipei plains (444, 888, 1776) and mountain (441, 1323, 1764) are table-only; leave date-effective geometry, codes and comparability open.",
-    "19 merged reporting units remain unsplit; 8 original printed zero labels missing turnout are preserved outside validated shards.",
-    "Formal project audit and Pages/verify-live required; no PR closure approval. Changhua original-unit turnout residuals excluded."
+    "Only normalizes the provenance list expected by existing audits; formal votes and statistics byte-level values unchanged.",
+    "Table only; does not approve map geometry or #786 closure. 19 groups remain unsplit and eight original-zero rows with unknown stats preserved."
   ]
 }

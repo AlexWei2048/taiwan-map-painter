@@ -5,6 +5,7 @@ for (const [ballot,count,votes,combined,checks] of [['plains',444,888,8,30],['mo
  const s=require('../assets/village-elections/2026-council-'+ballot+'/63000.json');
  assert.deepEqual(C.validate(s),[]);assert.deepEqual(V.reconcile(s),{checks,issues:[]});
  assert.equal(s.mapRenderable,false);
+ assert.ok(Array.isArray(s.provenance) && s.provenance[0]?.researchPR===786);
  assert.equal(s.units.length,count);
  assert.equal(s.units.filter(x=>x.unitType==='combined').length,combined);
  assert.equal(s.units.reduce((a,u)=>a+u.votes.length,0),votes);

@@ -27,6 +27,9 @@ for ballot,num,expected in [('plains','07',444),('mountain','08',441)]:
  assert all(sum(u['statistics'][k] for u in units)==parent[k] for k in keys)
  assert all(sum(dict(u['votes'])[c] for u in units)==x['votes'] for c,x in cs.items())
  gj=dict(schemaVersion=1,year=2026,electionDate='2026-11-28',nature='regular',office='council',ballot=ballot,countyCode='63000',county='台北市',mapRenderable=False,verification='source_and_parent_reconciled',provenance={'researchPR':786,'researchHead':'5abf8d40f1c930caaddbe0190bfefe4bb7407aed','assetsVerifiedAgainst':'26d91276138c7e53eaea32696f17b01d80b47171','zeroRowsAppendix':'taipei-printed-zero-missing-statistics.json','referenceIdsAreNotLegalGeometry':True},candidates=candidates,units=units)
+ gj['sourceReview']=gj['provenance']
+ src='sources/history-expansion/research/2026-taipei-special-council-village-returns/original-village-units.json.gz'
+ gj['provenance']=[dict(file=src,url='https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/5abf8d40f1c930caaddbe0190bfefe4bb7407aed/'+src,sha256='d624c6a15bc4969ecd303ee95d35f1fbc9983dcd69cd0072e74a1e0f5ceebcbf',access='record',locator='Original report units, checked against pinned parent and town totals',delivery='official_source_reconciliation',researchPR=786)]
  write('taipei-'+ballot+'.json',gj)
 assert len(rows)==8
 write('taipei-printed-zero-missing-statistics.json',dict(schemaVersion=1,meaning='Printed candidate zeros retained as evidence; lack of voting statistics is not zero.',rows=rows))
