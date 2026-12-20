@@ -1002,6 +1002,116 @@
       }
     },
     {
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex 授权的正式发布执行者）",
+      "reviewedAtMain": "7305fd3ee7957bdbeb89329b1af33594bfd76d6d",
+      "scope": "data",
+      "disposition": "verified",
+      "number": 173,
+      "head": "10e6231075dc969b2af975ea167ce09ac14e156f",
+      "reviewId": "20261221-pr173-yilan-six-town-original-complete-scope",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "by-election:1999-03-27:national-assembly:宜蘭縣:第一選舉區:original-town-register"
+      ],
+      "remaining": [],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "0f6eed30a1c8fa68f9da6d9c4cde258162e55e67"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/national-assembly-1999-yilan-original-source-proof.json",
+          "blob": "70a0fc51835fdd2238c966e55242c6fb1f13bd60"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/national-assembly-by-elections-staging.json",
+          "blob": "c98fe029fb449812b10db144a9838583653669ae"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-early-seat-map.js",
+          "blob": "0c5cdf2ceffc500952c78d88e4efbe19749804f3"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-early-local-archive.js",
+          "blob": "33134baeefb2fbaf2526fc39b20f678378cfe6fc"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "39e328d36da9ab4ef64b13fc6e9b1d9da53b5b7f"
+        },
+        {
+          "kind": "runtime",
+          "path": "assets/history-by-elections.json",
+          "blob": "11950cade350eb6daa31c17dae04d8596111297e"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261221-yilan-assembly-1999-reference/proof.json",
+          "blob": "84a2bd45c86c91661b64e7df24e0edb6c6a4f04d"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261221-pr173-yilan-original-six-town-scope.json",
+          "blob": "9e458e106d816cba52a4ddafd5e43d98d3cf52bb"
+        }
+      ],
+      "release": {
+        "releasePR": 1186,
+        "releaseHead": "f7f8fd00ab0de8deca6de3256337b13c267dc3a1",
+        "mergeSha": "79ca0c1e11663a7b736d21c328e175c3335a48ba",
+        "regressionRun": 50672589037,
+        "visualRun": 50672588990,
+        "pagesRun": 50673507305,
+        "verifyLiveRun": 50673509206
+      },
+      "exclusions": [
+        "投票四项原件未载，现任、妇保、完整地界证据均另追；不把推导有效票当作原表独立报告。",
+        "研究PR自述是与#148相同清册、相同数据范围的比对，不重复录入、也不关剩余统计及地图法定界线缺口。"
+      ],
+      "review": {
+        "scopeProof": "reports/pr-backlog/20261221-pr173-yilan-original-six-town-scope.json",
+        "netNew": 0
+      }
+    },
+    {
       "number": 176,
       "head": "62f75db416c1af5d9c95cb56f47ae2fa4d73cbbf",
       "reviewActor": "main-chat",
@@ -7786,6 +7896,167 @@
         "visualRun": 50668790857,
         "pagesRun": 50670385006,
         "verifyLiveRun": 50670386417
+      }
+    },
+    {
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex 授权的正式发布执行者）",
+      "reviewedAtMain": "7305fd3ee7957bdbeb89329b1af33594bfd76d6d",
+      "scope": "data",
+      "disposition": "verified",
+      "number": 803,
+      "head": "facf1fb060fdb848ecea84e56e612ff4a3b379ca",
+      "reviewId": "20261221-pr803-mountain-520-live-partial",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "village:2026-council-mountain:64000:source:2026-mayor:64000:內門區",
+        "village:2026-council-mountain:64000:source:2026-mayor:64000:彌陀區",
+        "village:2026-council-mountain:64000:source:2026-mayor:64000:旗山區",
+        "village:2026-council-mountain:64000:source:2026-mayor:64000:梓官區",
+        "village:2026-council-mountain:64000:source:2026-mayor:64000:楠梓區",
+        "village:2026-council-mountain:64000:source:2026-mayor:64000:永安區",
+        "village:2026-council-mountain:64000:source:2026-mayor:64000:湖內區",
+        "village:2026-council-mountain:64000:source:2026-mayor:64000:甲仙區",
+        "village:2026-council-mountain:64000:source:2026-mayor:64000:茄萣區",
+        "village:2026-council-mountain:64000:source:2026-mayor:64000:路竹區",
+        "village:2026-council-mountain:64000:source:2026-mayor:64000:那瑪夏區",
+        "village:2026-council-mountain:64000:source:2026-mayor:64000:六龜區",
+        "village:2026-council-mountain:64000:source:2026-mayor:64000:前金區",
+        "village:2026-council-mountain:64000:source:2026-mayor:64000:岡山區",
+        "village:2026-council-mountain:64000:source:2026-mayor:64000:新興區",
+        "village:2026-council-mountain:64000:source:2026-mayor:64000:桃源區",
+        "village:2026-council-mountain:64000:source:2026-mayor:64000:橋頭區",
+        "village:2026-council-mountain:64000:source:2026-mayor:64000:燕巢區",
+        "village:2026-council-mountain:64000:source:2026-mayor:64000:美濃區",
+        "village:2026-council-mountain:64000:source:2026-mayor:64000:阿蓮區",
+        "village:2026-council-mountain:64000:source:2026-mayor:64000:鹽埕區",
+        "village:2026-council-mountain:64000:source:2026-mayor:64000:仁武區",
+        "village:2026-council-mountain:64000:source:2026-mayor:64000:前鎮區",
+        "village:2026-council-mountain:64000:source:2026-mayor:64000:大寮區",
+        "village:2026-council-mountain:64000:source:2026-mayor:64000:大樹區",
+        "village:2026-council-mountain:64000:source:2026-mayor:64000:大社區",
+        "village:2026-council-mountain:64000:source:2026-mayor:64000:小港區",
+        "village:2026-council-mountain:64000:source:2026-mayor:64000:旗津區",
+        "village:2026-council-mountain:64000:source:2026-mayor:64000:林園區",
+        "village:2026-council-mountain:64000:source:2026-mayor:64000:苓雅區",
+        "village:2026-council-mountain:64000:source:2026-mayor:64000:茂林區",
+        "village:2026-council-mountain:64000:source:2026-mayor:64000:鳥松區"
+      ],
+      "remaining": [
+        "第12区平地未入库；尤其左營區廍後里0635原印私用字，只按同场次同票种原证确认，不从山地零票移植。",
+        "无投票日准确地界，40合报不拆。下一发布的480参考形状只是展示，不升级法定线或跨年可比性。"
+      ],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "0f6eed30a1c8fa68f9da6d9c4cde258162e55e67"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/villages/kaohsiung-2026-indigenous-mountain/witness.json",
+          "blob": "5c12dcb27a3ade2925f3a9ea205c5d22176c6aec"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/villages/kaohsiung-2026-indigenous-mountain/workbook-check-summary.json",
+          "blob": "007967a3ca1a97875ca9d101d30b40db08cd6a13"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-elections/2026-council-mountain/64000.json",
+          "blob": "7f9b5fdd26ad4e91ef3c1b4bc8d18dddf998095f"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-elections/manifest.json",
+          "blob": "d1f7dfd9541ff8ab4e1426f22d1acfcdad16f33d"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-reporting-64000-mountain-expanded.json",
+          "blob": "e212191bde9480a9c5ea5ae95c37e21e98dedc76"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-mountain.json",
+          "blob": "dbe70d913b94d3e96cc98af3c53a2599b007a71d"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-villages.js",
+          "blob": "e18e64e94bfcb31f87484161c061e6056499c816"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-village-core.js",
+          "blob": "1fde81e4c3ec61a8a5b25cbfb95dac83e612d24d"
+        },
+        {
+          "kind": "runtime",
+          "path": "scripts/council-reporting-kaohsiung-803-mountain-audit.cjs",
+          "blob": "b96959b5ee579044672f24eb0837628ba35e6ab4"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261221-pr803-kaohsiung-mountain-live-scope.json",
+          "blob": "802856deeb963e318546e923d44e17fe4ee777c3"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261221-kaohsiung-indigenous-replay/proof.json",
+          "blob": "6476a0ebb493b5f935db2f6c8f06fc8a15a8cfc6"
+        }
+      ],
+      "release": {
+        "releasePR": 1188,
+        "releaseHead": "5ad55c084cceb9d85f3ea87ae1c0710e73229d67",
+        "mergeSha": "7305fd3ee7957bdbeb89329b1af33594bfd76d6d",
+        "regressionRun": 50675768667,
+        "visualRun": 50675768641,
+        "pagesRun": 50676803471,
+        "verifyLiveRun": 50676804912
+      },
+      "review": {
+        "scopeProof": "reports/pr-backlog/20261221-pr803-kaohsiung-mountain-live-scope.json",
+        "sourceUnits": 520,
+        "individualVillages": 480,
+        "combinedReportingUnits": 40,
+        "candidateVoteCells": 1182,
+        "statisticsFields": 2080,
+        "referenceMapCoverageAtThisRelease": 0,
+        "existingReportingUnitsNotRepeated": 294
       }
     },
     {
