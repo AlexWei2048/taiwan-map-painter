@@ -1,0 +1,26 @@
+{
+  "base": "84f03b1c68d0e9fe33881fe2fb19aaac863a6ceb",
+  "priorEvidenceCandidate": "e0e7bd23aeaf884b358fb0cde926e62aae6df094",
+  "scope": "candidate only; regenerate completeness and queue, run browser tests before release",
+  "taiChung": [
+    92,
+    276,
+    368
+  ],
+  "chiayi": [
+    178,
+    356,
+    712
+  ],
+  "mapRenderable": false,
+  "withheldFields": [
+    "actual_scope",
+    "election_date_roster",
+    "boundary",
+    "mapping"
+  ],
+  "notes": [
+    "Exact keyed sums already validated; public UI and regenerated reports are still pending verification. No claim of publication.",
+    "Staged read-only official geographic clue: NLSC Village202301 exists as pre-adjustment for Chiayi Zhuchi 3 villages; downloadable 130549 catalogue returned 200 but linked MOI resource page 503, public WFS does not list that historical layer."
+  ]
+}

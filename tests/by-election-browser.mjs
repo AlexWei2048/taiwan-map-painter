@@ -531,3 +531,26 @@ test('2023 Taipei district 3 displays official village tabulations without a vil
  await block.locator('tbody tr').nth(19).waitFor();
  assert.equal(await block.locator('tbody tr').count(),20);
 });
+
+test('Official Form 8 grouped village results preserve Taichung and Chiayi district scopes',{timeout:65000},async t=>{
+ const executablePath=process.env.ISLAND_TEST_CHROMIUM||undefined;
+ const browser=await chromium.launch({headless:true,executablePath,args:executablePath?['--no-sandbox']:[]});t.after(()=>browser.close());
+ const page=await browser.newPage({viewport:{width:390,height:860}});
+ for(const [year,contest,count,town,townCount] of [
+  [2013,'by:legislative:2013-01-26:台中市:2',92,'大里區',2],
+  [2010,'by:legislative:2010-02-27:嘉義县:2',178,'大埔鄉',5],
+ ]){
+  await page.goto(base+'#/history/legislative/'+year+'?level=district&nature=by-election&byContest='+encodeURIComponent(contest));
+  const block=page.locator('#byElectionPrintedVillageReturns');
+  await block.locator('summary').click();
+  await block.locator('tbody tr').nth(count-1).waitFor();
+  assert.equal(await block.locator('tbody tr').count(),count);
+  assert.match(await block.textContent(),/当届准确边界待核/);
+  assert.equal(await page.locator('#byElectionLevel option[value="village"]').count(),0);
+  await page.locator('#byElectionLevel').selectOption('town');
+  await page.locator('#byElectionTown').selectOption(town);
+  await block.locator('summary').click();
+  await block.locator('tbody tr').nth(townCount-1).waitFor();
+  assert.equal(await block.locator('tbody tr').count(),townCount);
+ }
+});
