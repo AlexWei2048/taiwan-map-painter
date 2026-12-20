@@ -44,10 +44,29 @@ function verify(c,d,p){
  check(c.turnout?.electorate===267965&&d.units.reduce((s,r)=>s+r.turnout.electorate,0)===267965,'上级不变');
  return {file,fields:['actual_scope'],administrativeUnits:62,scope:'election_day_legal_coverage',mapRenderable:false};
 }
+const rosterFile="reports/research-handoffs/20261220-taipei-d3-verified-roster.json";
+function verifyRoster(d,p){
+ check(d?.contestId===contestId&&d.date===pollingDate&&d.mapRenderable===false&&d.units?.length===62,'版别分离');
+ check(p?.schemaVersion===1&&p.contestId===contestId&&p.electionDate===pollingDate&&p.recordedField==='election_date_roster'&&p.geometryCertified===false&&p.mapRenderable===false,'仅验当届名录');
+ check(p.codebook?.url==='https://www.ris.gov.tw/documents/data/5/1/11109VillageUTF8.txt'&&p.codebook.version==='2022-09'&&p.codebook.sha256==='78a53459ac359e2e1c79e29ea32751b5fd46e8241fa068dcd7f6fd41108e9242','选前户政名录');
+ check(p.sources?.actualScope===file&&p.sources?.returns===returnsFile&&p.rows?.length===62,'来源及范围');
+ const codes=new Set(), keys=new Set(), lines=new Set(), prefixes={'中山區':'63000040','松山區':'63000010'};
+ const key=r=>JSON.stringify([r.townNameAsPrinted,r.villageNameAsPrinted]);
+ for(const r of p.rows){
+  check(Object.hasOwn(prefixes,r.townNameAsPrinted)&&r.townCode===prefixes[r.townNameAsPrinted]&&/^\d{11}$/.test(r.villageCode)&&r.villageCode.slice(0,8)===r.townCode&&!codes.has(r.villageCode)&&!keys.has(key(r)),'真实代码及唯一性');
+  check(Number.isSafeInteger(r.sourceLine)&&r.sourceLine>0&&!lines.has(r.sourceLine),'户政名录定位');
+  codes.add(r.villageCode);keys.add(key(r));lines.add(r.sourceLine);
+ }
+ check(eq([...keys].sort(),d.units.map(key).sort()),'代码与公告/结果逐里同范围');
+ return {file:rosterFile,fields:['election_date_roster'],administrativeUnits:keys.size,scope:'election_day_code_roster',mapRenderable:false};
+}
 function apply(read,by,special){
  const c=by.contests.find(x=>x.id===contestId),row=special.find(x=>x.id===taskId);
  check(row?.verifiedVillageReturns?.units===62,'须先验收原印村里范围');
- row.verifiedActualScope=verify(c,read(returnsFile),read(file));
+ const returns=read(returnsFile);
+ row.verifiedActualScope=verify(c,returns,read(file));
+ row.verifiedElectionRoster=verifyRoster(returns,read(rosterFile));
+ row.status.roster='recorded';
  return row.verifiedActualScope;
 }
-module.exports={verify,apply,file,returnsFile,contestId};
+module.exports={verify,verifyRoster,apply,file,returnsFile,contestId};

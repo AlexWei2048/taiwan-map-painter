@@ -1,16 +1,19 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "20261219-datong-signed-winner-only",
-  "release": "release/20261219-datong-signed-winner-only",
-  "base": "45a5e2cbe855a92114dca629cb3769c340626330",
-  "applyDatongSignedNotice": true,
+  "reviewRevision": "20261220-taipei-roster-hualien-provenance",
+  "release": "release/20261220-taipei-roster-hualien-provenance",
+  "base": "45bb3c1a271aa63b81af2bde19fee59358daf070",
   "acceptedCandidates": [
     {
-      "commit": "bf72b23e031359d9bac16a5eb35d21d656780c9a",
-      "scope": "#377: link the signed county winner-only amendment to the formally adopted recounted totals, preserving all election values and full-table pending flag."
+      "commit": "336f7feb09606955e107d659f371485e3d71f616",
+      "scope": "Taipei D3 election-day roster: 62 fixed official village identifiers from pre-election RIS codebook, name and town exact against already accepted assignment and returns; no boundary approval."
+    },
+    {
+      "commit": "6fe878195869bc89b2f547e6f035361ee60d037b",
+      "scope": "Correct source roles for the Hualien 2010 original returns and electorate register; 277 vote rows and all statistics unchanged."
     }
   ],
   "remaining": [
-    "Court precinct/village revised tables not established. Preserve all opening precinct/village results. No closure approval."
+    "Exact election-day geometry and precinct-to-village reconciliation remain open. No closure approval."
   ]
 }
