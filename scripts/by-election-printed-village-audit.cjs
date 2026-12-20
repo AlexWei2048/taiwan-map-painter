@@ -387,16 +387,89 @@ Object.assign(additionalSpecs,{
     }
   }
 });
+Object.assign(additionalSpecs,{
+  "by:legislative:2009-12-05:南投县:1": {
+    "file": "assets/historical-by-election-returns/2009-nantou-d1-village-results.json",
+    "counts": {
+      "埔里鎮": 33,
+      "草屯鎮": 27,
+      "中寮鄉": 18,
+      "魚池鄉": 11,
+      "國姓鄉": 13,
+      "仁愛鄉": 15
+    },
+    "sourceUrl": "https://web.cec.gov.tw/api/file/a1722429-0ff2-46d3-ac5e-352df199f886.pdf",
+    "fingerprint": "7da93354f4e0fb2c640f85b0fc9f1adc9195c5a8ed0b2f2a039e143382ac0cfc",
+    "official": [
+      "馬文君",
+      "林耘生"
+    ],
+    "formal": [
+      "馬文君",
+      "林耘生"
+    ],
+    "archive": "assets/historical-by-election-returns/2009-nantou-d1-legislative.json",
+    "stationCount": 212,
+    "referenceKind": "pdfPage",
+    "excluded": [
+      "325",
+      "326",
+      "327",
+      "328",
+      "329",
+      "330"
+    ]
+  },
+  "by:legislative:2010-02-27:花蓮县:all": {
+    "file": "assets/historical-by-election-returns/2010-hualien-village-results.json",
+    "counts": {
+      "花蓮市": 39,
+      "新城鄉": 8,
+      "秀林鄉": 9,
+      "吉安鄉": 18,
+      "壽豐鄉": 15,
+      "鳳林鎮": 12,
+      "光復鄉": 14,
+      "豐濱鄉": 5,
+      "萬榮鄉": 6,
+      "瑞穗鄉": 11,
+      "玉里鎮": 15,
+      "富里鄉": 13,
+      "卓溪鄉": 6
+    },
+    "sourceUrl": "https://web.cec.gov.tw/api/file/e18f85ef-6b25-44c9-9939-b5a36d54dd51.pdf",
+    "fingerprint": "d84ad029c3413bc114735e918aa9aa7845f75aa735fe584d176925ce27f6938f",
+    "official": [
+      "施勝郎",
+      "蕭美琴",
+      "王廷升"
+    ],
+    "formal": [
+      "施勝郎",
+      "蕭美琴",
+      "王廷升"
+    ],
+    "archive": "assets/historical-by-election-returns/2010-hualien-legislative.json",
+    "stationCount": 277,
+    "referenceKind": "pdfPage",
+    "excluded": [
+      "022",
+      "023",
+      "029"
+    ]
+  }
+});
 const fieldKeys=['electorate','ballots','valid','invalid'],acceptedFields=['original_returns','statistics'];
 const check=(ok,msg)=>{if(!ok)throw Error('补选村里验收: '+msg)};
 const eq=(a,b)=>JSON.stringify(a)===JSON.stringify(b), nn=n=>Number.isSafeInteger(n)&&n>=0;
 function verify(c,d,archive){
  const id=c?.id, legacy=id===contestId, s=legacy?legacySpec:additionalSpecs[id];
  check(s&&c.office==='legislative'&&c.nature==='by-election'&&c.electorate==='regional','正式场次');
+ const partial=!!s.excluded;
  const num=s.official.length, count=Object.values(s.counts).reduce((a,b)=>a+b,0);
  check(d?.schemaVersion===1&&d.contestId===id&&d.date===c.date&&d.office===c.office&&d.nature===c.nature&&d.ballot===c.electorate&&d.mapRenderable===false,'当届原表层级');
  check(d.source?.url===s.sourceUrl&&(legacy?d.source.replayedBinarySha256===s.fingerprint&&d.source.pinnedResearchSha256===s.fingerprint:d.source.sha256===s.fingerprint),'原件指纹');
- check(legacy?d.publicationStatus==='official-printed-village-download-only'&&d.precinctVotes===null:d.publicationStatus==='official-form8-village-results'&&d.scope==='official-form8-village-reporting-unit-sum','统计口径');
+ check(legacy?d.publicationStatus==='official-printed-village-download-only'&&d.precinctVotes===null:d.publicationStatus===(partial?'official-form8-partial-village-results':'official-form8-village-results')&&d.scope===(partial?'official-form8-partial-single-village-reporting-unit-sum':'official-form8-village-reporting-unit-sum'),'统计口径');
  check(eq(d.ballotOrder?.map(x=>[x.number,x.name]),s.official.map((n,i)=>[i+1,n]))&&eq(c.candidates.map(x=>[x.number,x.name]),s.formal.map((n,i)=>[i+1,n])),'候选次序');
  check(Array.isArray(d.units)&&d.units.length===count,'村里行数');
  const seen=new Set(), seenRefs=new Set();
@@ -404,6 +477,14 @@ function verify(c,d,archive){
  if(s.archive)check(archive?.contestId===id&&archive.source?.sha256===s.fingerprint&&archive.source?.url===s.sourceUrl&&(!s.referenceFingerprint||archive.source?.workbookSha256===s.referenceFingerprint)&&archive.rows.length===s.stationCount&&stationRows.size===s.stationCount,'逐所原件覆盖');
  if(s.confirmedException)check(eq(d.confirmedException,s.confirmedException),'当届新增村生效证据');
  if(s.printedBookSha256)check(d.printedBook?.sha256===s.printedBookSha256,'造字及所属里别公告指纹');
+ const heldKeys=new Set(), heldRows=[];
+ if(partial){
+  const split=r=>r.villageLabelAsPrinted.split('／');
+  const rowKey=(r,label)=>JSON.stringify([r.townAsPrinted,label]);
+  for(const r of archive.rows)if(split(r).length>1)for(const name of split(r))heldKeys.add(rowKey(r,name));
+  heldRows.push(...archive.rows.filter(r=>split(r).some(name=>heldKeys.has(rowKey(r,name)))));
+  check(eq(heldRows.map(r=>r.station),s.excluded),'跨村里及受影响的单村里行完整隔离');
+ }
  for(const r of d.units){
   const key=JSON.stringify([r.townNameAsPrinted,r.villageNameAsPrinted]), pages=legacy?[r.pdfPage]:r.pdfPages;
   check(Object.hasOwn(s.counts,r.townNameAsPrinted)&&typeof r.villageNameAsPrinted==='string'&&/[村里]$/.test(r.villageNameAsPrinted.trim())&&!/[、／□]/.test(r.villageNameAsPrinted)&&!seen.has(key),'村里原表主键');
@@ -416,13 +497,14 @@ function verify(c,d,archive){
    check(/^\p{Script=Han}+[村里]$/u.test(r.villageNameAsPrinted)&&Array.isArray(r.originalRowReferences)&&r.originalRowReferences.length>0,'当届原印单里');
    const selected=r.originalRowReferences.map(ref=>{
     const source=stationRows.get(ref.id);
-    check(source&&!seenRefs.has(ref.id)&&Number.isSafeInteger(ref[s.referenceKind])&&ref[s.referenceKind]===source[s.referenceKind]&&source.townAsPrinted===r.townNameAsPrinted&&(s.normalization?.[ref.id]??source.villageLabelAsPrinted)===r.villageNameAsPrinted,'固定原表行、所属里及唯一引用');
+    check(source&&(!partial||!s.excluded.includes(ref.id))&&!seenRefs.has(ref.id)&&Number.isSafeInteger(ref[s.referenceKind])&&ref[s.referenceKind]===source[s.referenceKind]&&source.townAsPrinted===r.townNameAsPrinted&&(s.normalization?.[ref.id]??source.villageLabelAsPrinted)===r.villageNameAsPrinted,'固定原表行、所属里及唯一引用');
     seenRefs.add(ref.id);return source;
    });
    check(eq(r.ballotVotes,Array.from({length:num},(_,i)=>selected.reduce((n,v)=>n+v.ballotVotes[i],0)))&&fieldKeys.every(k=>selected.reduce((n,v)=>n+v[k],0)===t[k]),'逐所重算村里各字段');
   }
  }
- if(stationRows)check(seenRefs.size===stationRows.size,'覆盖全部固定原表行');
+ if(stationRows)check(seenRefs.size+heldRows.length===stationRows.size,'覆盖全部固定原表行');
+ const heldForParent=heldRows.map(r=>({townNameAsPrinted:r.townAsPrinted,ballotVotes:r.ballotVotes,turnout:Object.fromEntries(fieldKeys.map(k=>[k,r[k]]))}));
  function compare(rows,parent){
   check(eq(Array.from({length:num},(_,i)=>rows.reduce((n,r)=>n+r.ballotVotes[i],0)),parent.candidates.map(v=>v.votes)),'上级候选票闭合');
   check(fieldKeys.every(k=>rows.reduce((n,r)=>n+r.turnout[k],0)===parent.turnout[k]),'上级统计闭合');
@@ -430,18 +512,18 @@ function verify(c,d,archive){
  check(c.town_results?.length===Object.keys(s.counts).length,'正式行政区小计');
  for(const [town,n] of Object.entries(s.counts)){
   const rows=d.units.filter(x=>x.townNameAsPrinted===town), parent=c.town_results.find(x=>x.name===town);
-  check(rows.length===n&&parent,'正式行政区覆盖');compare(rows,parent);
+  check(rows.length===n&&parent,'正式行政区覆盖');compare([...rows,...heldForParent.filter(r=>r.townNameAsPrinted===town)],parent);
  }
  if(id==='by:legislative:2013-01-26:台中市:2')check(eq(d.units.filter(x=>x.townNameAsPrinted==='大里區').map(x=>x.villageNameAsPrinted).sort(),['東湖里','西湖里'].sort()),'大里两里正式范围');
- compare(d.units,c);
- return {file:s.file,units:count,voteCells:count*num,statisticsFields:count*4,fields:acceptedFields.slice(),grain:legacy?'official_printed_village':'official_form8_village_scope',mapRenderable:false};
+ compare([...d.units,...heldForParent],c);
+ return {file:s.file,units:count,voteCells:count*num,statisticsFields:count*4,fields:partial?[]:acceptedFields.slice(),...(partial?{partialCoverage:true}:{}),grain:legacy?'official_printed_village':'official_form8_village_scope',mapRenderable:false};
 }
 function applyOne(read,by,special,id,path){
  const c=by.contests.find(c=>c.id===id), row=special.find(r=>r.id==='village:'+id);
  check(c&&row,'现有稳定任务键');
  const result=verify(c,read(path),additionalSpecs[id]?.archive?read(additionalSpecs[id].archive):undefined);
  Object.assign(row,{state:'partial',verifiedVillageReturns:result});
- row.status.votes=row.status.statistics='recorded';
+ if(!result.partialCoverage)row.status.votes=row.status.statistics='recorded';
  return result;
 }
 function apply(read,by,special){return applyOne(read,by,special,contestId,file)}
