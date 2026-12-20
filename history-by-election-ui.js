@@ -94,6 +94,7 @@
   Object.assign(options,{"by:legislative:2010-01-09:桃園县:2":{"file":"assets/historical-by-election-returns/2010-01-09-taoyuan-d2-village-results.json","count":93,"partial":true},"by:legislative:2010-01-09:台中县:3":{"file":"assets/historical-by-election-returns/2010-01-09-taichung-county-d3-village-results.json","count":64}});
   Object.assign(options,{"by:legislative:2010-01-09:台东县:all":{"file":"assets/historical-by-election-returns/2010-01-09-taitung-village-results.json","count":110,"partial":true}});
   Object.assign(options,{"by:legislative:2009-03-28:台北市:6":{"file":"assets/historical-by-election-returns/2009-03-28-taipei-d6-village-results.json","count":53}});
+  Object.assign(options,{"by:legislative:2009-03-14:苗栗县:1":{file:"assets/historical-by-election-returns/2009-miaoli-d1-village-results.json",count:130}});
   const proof=options[contest?.id];if(!proof)return null;
   const block=el('details','','region-trend-disclosure');
   block.id='byElectionPrintedVillageReturns';

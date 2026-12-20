@@ -1,0 +1,71 @@
+{
+  "status": "candidate_not_deployed",
+  "contestId": "by:legislative:2009-03-14:苗栗县:1",
+  "releaseDependencies": [
+    "#1170 other map batch, do not revise its head"
+  ],
+  "officialDatabase": {
+    "url": "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
+    "sha256": "84740535b1f4a9a8fec8ebfe8f7577889837b7639cd7f5e40ef8826c6ab2f69a",
+    "license": "https://data.gov.tw/license",
+    "name": "中央選舉委員會 選舉資料庫（含選舉區資料）",
+    "members": [
+      {
+        "file": "elbase.csv",
+        "member": "votedata/votedata/voteData/立委補選/2009苗栗縣1/elbase.csv",
+        "sha256": "1654515c69ed72d34a1acc04ff2fd59d4687b8c4b8462df68ee306cadbfaeeb0"
+      },
+      {
+        "file": "elctks.csv",
+        "member": "votedata/votedata/voteData/立委補選/2009苗栗縣1/elctks.csv",
+        "sha256": "7b9113b67d8ef75581b3b7908494d10c6823dcabff6a562a8ab48977f506bf02"
+      },
+      {
+        "file": "elprof.csv",
+        "member": "votedata/votedata/voteData/立委補選/2009苗栗縣1/elprof.csv",
+        "sha256": "568fa21894c1f92f157ed07f1f148c3e170af67c1f2a9d29270dbc377f3a7fcc"
+      },
+      {
+        "file": "elcand.csv",
+        "member": "votedata/votedata/voteData/立委補選/2009苗栗縣1/elcand.csv",
+        "sha256": "23a5616421e3c7f747b0f14b3364f246e711bd602c15bf935da5dc9299110cd0"
+      }
+    ],
+    "catalog": "https://data.gov.tw/dataset/13119"
+  },
+  "independentDistrictCorroboration": {
+    "source": "https://web.cec.gov.tw/api/file/275ab17f-0ddd-4112-9214-09d623d37bb9.pdf#page=4",
+    "sha256": "2bcb4c7e52131f461120ceea9477fc652a7b02c6c668b72f1c2fd295d26bb8b6",
+    "page": 4,
+    "districtVotes": [
+      41696,
+      40096
+    ],
+    "turnoutRateAsPrinted": 42.11,
+    "scope": "Independently published election-commission meeting minutes support district vote totals and turnout, not village boundaries."
+  },
+  "townCounts": {
+    "竹南鎮": 23,
+    "造橋鄉": 9,
+    "後龍鎮": 23,
+    "西湖鄉": 9,
+    "通霄鎮": 24,
+    "銅鑼鄉": 10,
+    "苑裡鎮": 25,
+    "三義鄉": 7
+  },
+  "verifiedVillageUnits": 130,
+  "voteCells": 260,
+  "statisticsFields": 520,
+  "fieldKeys": [
+    "original_returns",
+    "statistics"
+  ],
+  "dataUsesDistrictAndTownTotalsForReconciliation": true,
+  "noPollingStationAssignment": true,
+  "mapRenderable": false,
+  "blockedForExactBoundary": [
+    "2009 source geometry",
+    "election-date village identity/geometric matching"
+  ]
+}

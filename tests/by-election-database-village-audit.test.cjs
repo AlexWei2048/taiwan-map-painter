@@ -1,8 +1,8 @@
 'use strict';
 const assert=require('node:assert/strict'),test=require('node:test');
 const a=require('../scripts/by-election-database-village-audit.cjs'), by=require('../assets/history-by-elections.json');
-const expected={"by:legislative:2011-03-05:台南市:4":[99,297,396],"by:legislative:2011-03-05:高雄市:4":[72,144,288]};
-test('2011 official historical database cases reconcile without claiming geometry',()=>{
+const expected={"by:legislative:2009-03-14:苗栗县:1":[130,260,520],"by:legislative:2011-03-05:台南市:4":[99,297,396],"by:legislative:2011-03-05:高雄市:4":[72,144,288]};
+test('Official historical database cases reconcile without claiming geometry',()=>{
  for(const [id,s] of Object.entries(a.specs)){
   const c=by.contests.find(x=>x.id===id),d=require('../'+s.file),r=a.verify(c,d);
   assert.deepEqual([r.units,r.voteCells,r.statisticsFields],expected[id]);

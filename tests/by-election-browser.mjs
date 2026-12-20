@@ -812,3 +812,19 @@ test('Three by-election village reference maps agree with the printed tables and
  assert.equal(await block.locator('tbody tr').count(),90);
  assert.deepEqual(errors,[]);
 });
+
+test('Official 2009 Miaoli village returns are visible only in the correct by-election scope',{timeout:45000},async t=>{
+ const executablePath=process.env.ISLAND_TEST_CHROMIUM||undefined;
+ const browser=await chromium.launch({headless:true,executablePath,args:executablePath?['--no-sandbox']:[]});t.after(()=>browser.close());
+ const page=await browser.newPage({viewport:{width:390,height:860}});
+ const id='by:legislative:2009-03-14:苗栗县:1';
+ await page.goto(base+'#/history/legislative/2009?level=district&nature=by-election&byContest='+encodeURIComponent(id));
+ await page.reload();
+ const block=page.locator('#byElectionPrintedVillageReturns');
+ await block.locator('summary').click();
+ await block.locator('tbody tr').nth(129).waitFor();
+ assert.equal(await block.locator('tbody tr').count(),130);
+ assert.match(await block.textContent(),/竹南里/);
+ assert.match(await block.textContent(),/当届准确边界待核/);
+ assert.equal(await block.locator('[data-reference-village]').count(),0);
+});
