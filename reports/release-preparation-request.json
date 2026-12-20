@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "20261220-march-2011-byelection-legal-scope",
-  "release": "release/20261220-march-2011-byelection-legal-scope",
-  "base": "9029af507acfb727d9a0a96669b19d07f7aac1f4",
+  "reviewRevision": "20261220-penghu-2020-tainan-2011-roster",
+  "release": "release/20261220-penghu-2020-tainan-2011-roster",
+  "base": "6a7f36b9fb1447c9aace9d93a9543962877f578f",
   "acceptedCandidates": [
-    "0e125c74818f06bb13ce795cf7ec53dec2cff6b0"
+    "b55e8ccbb9c4e3fb747d78f9d93f6bb304eec35c"
   ],
   "remaining": [
-    "仅验收2011-03-05台南与高雄两个第4选区实际法定范围；不改正式票数。",
-    "高雄设所辖里索引不等于当届矢量或统计分配。保留名录、边界和映射待查；不批准结案。",
-    "澎湖官方书复放工具只作为下一批证据，本次不导入澎湖票值。"
+    "澎湖 96 村里接入结果表；原件站点仅复验辅助，GIS 保持禁用直到取得当届矢量。",
+    "台南 99 里改制后代码只清除当届名录一项，正式票值不变；保留边界、映射。",
+    "保留未取得的控制字段；不关闭 #335/#379。"
   ]
 }
