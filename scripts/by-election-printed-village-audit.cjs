@@ -580,6 +580,140 @@ Object.assign(additionalSpecs,{
     }
   }
 });
+Object.assign(additionalSpecs,{
+  "by:legislative:2010-02-27:新竹县:all": {
+    "file": "assets/historical-by-election-returns/2010-hsinchu-county-village-results.json",
+    "counts": {
+      "竹北市": 26,
+      "竹東鎮": 0,
+      "新埔鎮": 19,
+      "關西鎮": 21,
+      "湖口鄉": 20,
+      "新豐鄉": 17,
+      "芎林鄉": 12,
+      "橫山鄉": 11,
+      "北埔鄉": 0,
+      "寶山鄉": 10,
+      "峨眉鄉": 6,
+      "尖石鄉": 7,
+      "五峰鄉": 4
+    },
+    "sourceUrl": "https://web.cec.gov.tw/api/file/23dce3e8-bf89-446c-b96d-637d40d3d44f.pdf",
+    "fingerprint": "40754d78a777425adea5f245594260dd2030aa9c0dc1348dbcb1cd518d6abbe9",
+    "formal": [
+      "彭紹瑾",
+      "鄭永堂"
+    ],
+    "official": [
+      "彭紹瑾",
+      "鄭永堂"
+    ],
+    "archive": "assets/historical-by-election-returns/2010-hsinchu-county-legislative.json",
+    "stationCount": 345,
+    "referenceKind": "pdfPage",
+    "excluded": [
+      "078",
+      "079",
+      "080",
+      "081",
+      "082",
+      "083",
+      "084",
+      "085",
+      "086",
+      "087",
+      "088",
+      "089",
+      "090",
+      "091",
+      "092",
+      "093",
+      "094",
+      "095",
+      "096",
+      "097",
+      "098",
+      "099",
+      "100",
+      "101",
+      "102",
+      "103",
+      "104",
+      "105",
+      "106",
+      "107",
+      "108",
+      "109",
+      "110",
+      "111",
+      "112",
+      "113",
+      "114",
+      "115",
+      "116",
+      "117",
+      "118",
+      "119",
+      "120",
+      "121",
+      "122",
+      "123",
+      "124",
+      "125",
+      "126",
+      "127",
+      "128",
+      "129",
+      "130",
+      "131",
+      "132",
+      "133",
+      "134",
+      "135",
+      "136",
+      "137",
+      "138",
+      "139",
+      "140",
+      "141",
+      "305",
+      "306",
+      "307",
+      "308",
+      "309",
+      "310",
+      "311",
+      "312",
+      "313",
+      "314"
+    ],
+    "groupEvidence": {
+      "classification": "unresolved_original_village_labels",
+      "url": "https://web.cec.gov.tw/api/file/23dce3e8-bf89-446c-b96d-637d40d3d44f.pdf",
+      "pages": [
+        4,
+        5,
+        14
+      ],
+      "stationIds": [
+        "083",
+        "084",
+        "085",
+        "086",
+        "087",
+        "088",
+        "103",
+        "104",
+        "105",
+        "310"
+      ],
+      "heldTowns": [
+        "竹東鎮",
+        "北埔鄉"
+      ]
+    }
+  }
+});
 const fieldKeys=['electorate','ballots','valid','invalid'],acceptedFields=['original_returns','statistics'];
 const check=(ok,msg)=>{if(!ok)throw Error('补选村里验收: '+msg)};
 const eq=(a,b)=>JSON.stringify(a)===JSON.stringify(b), nn=n=>Number.isSafeInteger(n)&&n>=0;

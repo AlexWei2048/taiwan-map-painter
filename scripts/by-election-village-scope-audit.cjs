@@ -60,6 +60,27 @@ function verifyRoster(d,p){
  check(eq([...keys].sort(),d.units.map(key).sort()),'代码与公告/结果逐里同范围');
  return {file:rosterFile,fields:['election_date_roster'],administrativeUnits:keys.size,scope:'election_day_code_roster',mapRenderable:false};
 }
+const taipei2019File='reports/research-handoffs/20261220-2019-taipei-d2-bracketed-map-join.json';
+const taipei2019Id='by:legislative:2019-01-27:台北市:2';
+const taipei2019Returns="assets/historical-by-election-returns/2019-taipei-d2-village-results.json";
+const taipei2019Date='2019-01-27';
+function verifyTaipei2019Roster(c,d,p){
+ check(c?.id===taipei2019Id&&c.date===taipei2019Date&&c.electorate==='regional'&&c.nature==='by-election','台北2019场次与票种');
+ check(p?.schemaVersion===1&&p.contestId===taipei2019Id&&p.electionDate===taipei2019Date&&p.scopeIsVerified===true&&p.geometryCertified===false&&p.mapRenderable===false&&p.referencePathsOnly===true,'仅验名录，不准着色');
+ const stamp=p=>require('node:crypto').createHash('sha256').update(JSON.stringify(p)).digest('hex');
+ check(stamp(p.legalScopeEvidence)==='7f119a9716aa815bd0b798127ad9fb1598719e5345304bb22ee7086294709c49'&&stamp(p.codebookBrackets)==='a63bdc9b09463cf8468963b9bf480e9e66c30b418894acf18aec0bc4190c2838', '公报及选日前后户政原件固定指纹');
+ check(p.returns?.path===taipei2019Returns&&p.returns.blob==='18417e12d31b4b2c7095d70ad842c0c70986ec7d'&&d?.contestId===c.id&&d.date===c.date&&d.mapRenderable===false&&d.units?.length===63,'已验63里票表');
+ const key=r=>JSON.stringify([r.townNameAsPrinted,r.villageNameAsPrinted]);
+ const rows=p.candidateJoin;
+ check(rows?.length===63&&stamp(rows)==='ccfecd0fc666677612f139bae96c10ee9932490d01c720e242da64281157acb4', '冻结名录与稳定代码关联');
+ const prefixes={'大同區':'63000060','士林區':'63000110'},codes=new Set();
+ for(const x of rows){
+  check(Object.hasOwn(prefixes,x.townNameAsPrinted)&&x.townCode===prefixes[x.townNameAsPrinted]&&/^\d{11}$/.test(x.villageCode)&&x.villageCode.startsWith(x.townCode)&&!codes.has(x.villageCode),'行政区代码唯一');
+  codes.add(x.villageCode);
+ }
+ check(rows.filter(x=>x.townNameAsPrinted==='大同區').length===25&&eq(rows.map(key).sort(),d.units.map(key).sort()),'大同25里及士林公告38里确切匹配');
+ return {file:taipei2019File,fields:['election_date_roster'],administrativeUnits:63,scope:'legal_election_roster_with_bracketed_codes',mapRenderable:false};
+}
 function apply(read,by,special){
  const c=by.contests.find(x=>x.id===contestId),row=special.find(x=>x.id===taskId);
  check(row?.verifiedVillageReturns?.units===62,'须先验收原印村里范围');
@@ -69,4 +90,11 @@ function apply(read,by,special){
  row.status.roster='recorded';
  return row.verifiedActualScope;
 }
-module.exports={verify,verifyRoster,apply,file,returnsFile,contestId};
+function applyTaipei2019(read,by,special){
+ const roster19=special.find(r=>r.id==='village:'+taipei2019Id);
+ check(roster19?.verifiedVillageReturns?.units===63,'先验台北2019正式票表');
+ roster19.verifiedElectionRoster=verifyTaipei2019Roster(by.contests.find(x=>x.id===taipei2019Id),read(taipei2019Returns),read(taipei2019File));
+ roster19.status.roster='recorded';
+ return roster19.verifiedElectionRoster;
+}
+module.exports={verify,verifyRoster,verifyTaipei2019Roster,apply,applyTaipei2019,file,returnsFile,contestId};
