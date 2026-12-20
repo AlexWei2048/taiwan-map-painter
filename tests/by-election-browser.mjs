@@ -557,3 +557,27 @@ test('Official Form 8 grouped village results preserve five district scopes',{ti
   assert.equal(await block.locator('tbody tr').count(),townCount);
  }
 });
+
+test('2019 Form 8 villages render from published rows without implying geometry',{timeout:100000},async t=>{
+ const executablePath=process.env.ISLAND_TEST_CHROMIUM||undefined;
+ const browser=await chromium.launch({headless:true,executablePath,args:executablePath?['--no-sandbox']:[]});t.after(()=>browser.close());
+ const page=await browser.newPage({viewport:{width:390,height:860}});
+ for(const [contest,count,label] of [
+  ['by:legislative:2019-03-16:新北市:3',103,'大有里'],
+  ['by:legislative:2019-03-16:彰化县:1',119,'大同村'],
+  ['by:legislative:2019-03-16:台南市:2',179,'檨林里'],
+  ['by:legislative:2019-03-16:金门县:all',37,'東門里'],
+  ['by:legislative:2019-01-27:台北市:2',63,'玉泉里'],
+ ]){
+  // The year is shared across all five contests; reload to isolate each initial route.
+  await page.goto(base+'#/history/legislative/2019?level=district&nature=by-election&byContest='+encodeURIComponent(contest));
+  await page.reload();
+  const block=page.locator('#byElectionPrintedVillageReturns');
+  await block.locator('summary').click();
+  await block.locator('tbody tr').nth(count-1).waitFor();
+  assert.equal(await block.locator('tbody tr').count(),count);
+  assert.match(await block.textContent(),/当届准确边界待核/);
+  assert.equal(await page.locator('#byElectionLevel option[value="village"]').count(),0);
+  assert((await block.textContent()).includes(label)||'東門里'===label&&(await block.textContent()).includes('东门里'));
+ }
+});
