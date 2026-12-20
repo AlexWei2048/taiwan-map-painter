@@ -45,3 +45,19 @@ test('2015 Form 8 intake accepts the three complete official village batches wit
   const misplaced=structuredClone(data);misplaced.units[0].pdfPages=[99];assert.throws(()=>audit.verify(contest,misplaced),/村里验收/);
  }
 });
+
+test('2019 five official Form 8 village tables reconcile each original row; no geometry implied',()=>{
+ const expected={"by:legislative:2019-03-16:新北市:3":[103,309,412],"by:legislative:2019-03-16:彰化县:1":[119,357,476],"by:legislative:2019-03-16:台南市:2":[179,1074,716],"by:legislative:2019-03-16:金门县:all":[37,222,148],"by:legislative:2019-01-27:台北市:2":[63,315,252]};
+ for (const [id,counts] of Object.entries(expected)) {
+  const s=audit.additionalSpecs[id], data=require('../'+s.file), archive=require('../'+s.archive);
+  const contest=require('../assets/history-by-elections.json').contests.find(c=>c.id===id);
+  const verified=audit.verify(contest,data,archive);
+  assert.deepEqual([verified.units,verified.voteCells,verified.statisticsFields],counts);
+  assert.equal(verified.mapRenderable,false);
+  const duplicate=structuredClone(data);duplicate.units[1].originalRowReferences=duplicate.units[0].originalRowReferences.slice();
+  assert.throws(()=>audit.verify(contest,duplicate,archive),/固定原表行/);
+  const swapped=structuredClone(data),v=swapped.units[0],w=swapped.units.find((u,i)=>i>0&&u.townNameAsPrinted===v.townNameAsPrinted);
+  [v.ballotVotes,w.ballotVotes]=[w.ballotVotes,v.ballotVotes];[v.turnout,w.turnout]=[w.turnout,v.turnout];
+  assert.throws(()=>audit.verify(contest,swapped,archive),/逐所重算/);
+ }
+});

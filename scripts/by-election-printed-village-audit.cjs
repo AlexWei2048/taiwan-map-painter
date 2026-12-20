@@ -134,10 +134,167 @@ const additionalSpecs={
     "maxPage": 14
   }
 };
+Object.assign(additionalSpecs,{
+  "by:legislative:2019-03-16:新北市:3": {
+    "file": "assets/historical-by-election-returns/2019-new-taipei-d3-village-results.json",
+    "counts": {
+      "三重區": 103
+    },
+    "sourceUrl": "https://web.cec.gov.tw/api/file/efccc6d5-b5c6-4a54-a86c-601a73ed9fcd.zip",
+    "fingerprint": "3094ec27f609c8b49b6128b5913abfe29299897cbdf5ace500a460cd0312b496",
+    "official": [
+      "蘇卿彥",
+      "鄭世維",
+      "余天"
+    ],
+    "formal": [
+      "蘇卿彥",
+      "鄭世維",
+      "余天"
+    ],
+    "archive": "assets/historical-by-election-returns/2019-new-taipei-d3-legislative.json",
+    "stationCount": 195,
+    "referenceKind": "workbookRow",
+    "referenceFingerprint": "86350cb0e8a919058cd85aba43477ddf394b395b5158ec4e3b66dd928e35975c"
+  },
+  "by:legislative:2019-03-16:彰化县:1": {
+    "file": "assets/historical-by-election-returns/2019-changhua-d1-village-results.json",
+    "counts": {
+      "伸港鄉": 14,
+      "線西鄉": 8,
+      "和美鎮": 32,
+      "鹿港鎮": 29,
+      "福興鄉": 22,
+      "秀水鄉": 14
+    },
+    "sourceUrl": "https://web.cec.gov.tw/api/file/efccc6d5-b5c6-4a54-a86c-601a73ed9fcd.zip",
+    "fingerprint": "3094ec27f609c8b49b6128b5913abfe29299897cbdf5ace500a460cd0312b496",
+    "official": [
+      "柯呈枋",
+      "紀慶堂",
+      "黃振彥"
+    ],
+    "formal": [
+      "柯呈枋",
+      "紀慶堂",
+      "黃振彥"
+    ],
+    "archive": "assets/historical-by-election-returns/2019-changhua-d1-legislative.json",
+    "stationCount": 238,
+    "referenceKind": "workbookRow",
+    "referenceFingerprint": "6b520d7f6b63173bf8a330887f6d5e21171a16dc06f2b3cf3afb28247a42812a"
+  },
+  "by:legislative:2019-03-16:台南市:2": {
+    "file": "assets/historical-by-election-returns/2019-tainan-d2-village-results.json",
+    "counts": {
+      "七股區": 18,
+      "佳里區": 16,
+      "麻豆區": 20,
+      "善化區": 20,
+      "大內區": 10,
+      "玉井區": 10,
+      "楠西區": 7,
+      "西港區": 12,
+      "安定區": 13,
+      "新市區": 11,
+      "山上區": 7,
+      "新化區": 16,
+      "左鎮區": 10,
+      "南化區": 9
+    },
+    "sourceUrl": "https://web.cec.gov.tw/api/file/efccc6d5-b5c6-4a54-a86c-601a73ed9fcd.zip",
+    "fingerprint": "3094ec27f609c8b49b6128b5913abfe29299897cbdf5ace500a460cd0312b496",
+    "official": [
+      "楊筱如",
+      "郭國文",
+      "吳炳輝",
+      "謝龍介",
+      "陳筱諭",
+      "徐國棟"
+    ],
+    "formal": [
+      "楊筱如",
+      "郭國文",
+      "吳炳輝",
+      "謝龍介",
+      "陳筱諭",
+      "徐國棟"
+    ],
+    "archive": "assets/historical-by-election-returns/2019-tainan-d2-legislative.json",
+    "stationCount": 301,
+    "referenceKind": "workbookRow",
+    "referenceFingerprint": "b82738050f2f5457d91bff64555f9896354b11f04d551f58e942e7040ead437e",
+    "printedBookSha256": "5ac5b7196da0f5ee13e2f7c23e2faa1056b7580c35a742c00db9233c3c523971",
+    "normalization": {
+      "0176": "檨林里",
+      "0177": "檨林里"
+    }
+  },
+  "by:legislative:2019-03-16:金门县:all": {
+    "file": "assets/historical-by-election-returns/2019-kinmen-village-results.json",
+    "counts": {
+      "金城鎮": 8,
+      "金寧鄉": 6,
+      "烈嶼鄉": 5,
+      "烏坵鄉": 2,
+      "金湖鎮": 8,
+      "金沙鎮": 8
+    },
+    "sourceUrl": "https://web.cec.gov.tw/api/file/efccc6d5-b5c6-4a54-a86c-601a73ed9fcd.zip",
+    "fingerprint": "3094ec27f609c8b49b6128b5913abfe29299897cbdf5ace500a460cd0312b496",
+    "official": [
+      "洪麗萍",
+      "陳滄江",
+      "蔡西湖",
+      "盧冠宇",
+      "洪志恒",
+      "陳玉珍"
+    ],
+    "formal": [
+      "洪麗萍",
+      "陳滄江",
+      "蔡西湖",
+      "盧冠宇",
+      "洪志恒",
+      "陳玉珍"
+    ],
+    "archive": "assets/historical-by-election-returns/2019-kinmen-legislative.json",
+    "stationCount": 82,
+    "referenceKind": "workbookRow",
+    "referenceFingerprint": "56ba64a94574ca5da8c7f6bf4389d25f207571ac8a64c3222270af3a6367b897"
+  },
+  "by:legislative:2019-01-27:台北市:2": {
+    "file": "assets/historical-by-election-returns/2019-taipei-d2-village-results.json",
+    "counts": {
+      "大同區": 25,
+      "士林區": 38
+    },
+    "sourceUrl": "https://web.cec.gov.tw/api/file/3bc24a52-0d29-49d3-bf87-959f5437c222.pdf",
+    "fingerprint": "6ead00b8213798ff8012c4be7f1c59f409234dd88624bd2f23d651d0bd51954a",
+    "official": [
+      "陳源奇",
+      "何志偉",
+      "王奕凱",
+      "陳炳甫",
+      "陳思宇"
+    ],
+    "formal": [
+      "陳源奇",
+      "何志偉",
+      "王奕凱",
+      "陳炳甫",
+      "陳思宇"
+    ],
+    "archive": "assets/historical-by-election-returns/2019-taipei-d2-legislative.json",
+    "stationCount": 197,
+    "referenceKind": "pdfPage",
+    "referenceFingerprint": null
+  }
+});
 const fieldKeys=['electorate','ballots','valid','invalid'],acceptedFields=['original_returns','statistics'];
 const check=(ok,msg)=>{if(!ok)throw Error('补选村里验收: '+msg)};
 const eq=(a,b)=>JSON.stringify(a)===JSON.stringify(b), nn=n=>Number.isSafeInteger(n)&&n>=0;
-function verify(c,d){
+function verify(c,d,archive){
  const id=c?.id, legacy=id===contestId, s=legacy?legacySpec:additionalSpecs[id];
  check(s&&c.office==='legislative'&&c.nature==='by-election'&&c.electorate==='regional','正式场次');
  const num=s.official.length, count=Object.values(s.counts).reduce((a,b)=>a+b,0);
@@ -146,16 +303,29 @@ function verify(c,d){
  check(legacy?d.publicationStatus==='official-printed-village-download-only'&&d.precinctVotes===null:d.publicationStatus==='official-form8-village-results'&&d.scope==='official-form8-village-reporting-unit-sum','统计口径');
  check(eq(d.ballotOrder?.map(x=>[x.number,x.name]),s.official.map((n,i)=>[i+1,n]))&&eq(c.candidates.map(x=>[x.number,x.name]),s.formal.map((n,i)=>[i+1,n])),'候选次序');
  check(Array.isArray(d.units)&&d.units.length===count,'村里行数');
- const seen=new Set();
+ const seen=new Set(), seenRefs=new Set();
+ const stationRows=s.archive?new Map(archive?.rows?.map(r=>[r.station,r])):null;
+ if(s.archive)check(archive?.contestId===id&&archive.source?.sha256===s.fingerprint&&archive.source?.url===s.sourceUrl&&(!s.referenceFingerprint||archive.source?.workbookSha256===s.referenceFingerprint)&&archive.rows.length===s.stationCount&&stationRows.size===s.stationCount,'逐所原件覆盖');
+ if(s.printedBookSha256)check(d.printedBook?.sha256===s.printedBookSha256,'造字及所属里别公告指纹');
  for(const r of d.units){
   const key=JSON.stringify([r.townNameAsPrinted,r.villageNameAsPrinted]), pages=legacy?[r.pdfPage]:r.pdfPages;
   check(Object.hasOwn(s.counts,r.townNameAsPrinted)&&typeof r.villageNameAsPrinted==='string'&&/[村里]$/.test(r.villageNameAsPrinted.trim())&&!/[、／□]/.test(r.villageNameAsPrinted)&&!seen.has(key),'村里原表主键');
   seen.add(key);
-  check(r.station===undefined&&r.villageOfficialCode===undefined&&Array.isArray(pages)&&pages.length&&pages.every(p=>Number.isInteger(p)&&p>=s.minPage&&p<=s.maxPage)&&(!legacy||(Number.isInteger(r.sourceTextLine)&&r.sourceTextLine>0)),'原表页及独立村里口径');
+  check(r.station===undefined&&r.villageOfficialCode===undefined&&(s.archive||Array.isArray(pages)&&pages.length&&pages.every(p=>Number.isInteger(p)&&p>=s.minPage&&p<=s.maxPage)&&(!legacy||(Number.isInteger(r.sourceTextLine)&&r.sourceTextLine>0))),'原表页及独立村里口径');
   const t=r.turnout;
   check(Array.isArray(r.ballotVotes)&&r.ballotVotes.length===num&&r.ballotVotes.every(nn)&&t&&Object.keys(t).length===4&&fieldKeys.every(k=>nn(t[k])),'票格与四项统计');
   check(r.ballotVotes.reduce((a,b)=>a+b)===t.valid&&t.valid+t.invalid===t.ballots&&t.ballots<=t.electorate,'逐行闭合');
+  if(stationRows){
+   check(/^\p{Script=Han}+[村里]$/u.test(r.villageNameAsPrinted)&&Array.isArray(r.originalRowReferences)&&r.originalRowReferences.length>0,'当届原印单里');
+   const selected=r.originalRowReferences.map(ref=>{
+    const source=stationRows.get(ref.id);
+    check(source&&!seenRefs.has(ref.id)&&Number.isSafeInteger(ref[s.referenceKind])&&ref[s.referenceKind]===source[s.referenceKind]&&source.townAsPrinted===r.townNameAsPrinted&&(s.normalization?.[ref.id]??source.villageLabelAsPrinted)===r.villageNameAsPrinted,'固定原表行、所属里及唯一引用');
+    seenRefs.add(ref.id);return source;
+   });
+   check(eq(r.ballotVotes,Array.from({length:num},(_,i)=>selected.reduce((n,v)=>n+v.ballotVotes[i],0)))&&fieldKeys.every(k=>selected.reduce((n,v)=>n+v[k],0)===t[k]),'逐所重算村里各字段');
+  }
  }
+ if(stationRows)check(seenRefs.size===stationRows.size,'覆盖全部固定原表行');
  function compare(rows,parent){
   check(eq(Array.from({length:num},(_,i)=>rows.reduce((n,r)=>n+r.ballotVotes[i],0)),parent.candidates.map(v=>v.votes)),'上级候选票闭合');
   check(fieldKeys.every(k=>rows.reduce((n,r)=>n+r.turnout[k],0)===parent.turnout[k]),'上级统计闭合');
@@ -172,7 +342,7 @@ function verify(c,d){
 function applyOne(read,by,special,id,path){
  const c=by.contests.find(c=>c.id===id), row=special.find(r=>r.id==='village:'+id);
  check(c&&row,'现有稳定任务键');
- const result=verify(c,read(path));
+ const result=verify(c,read(path),additionalSpecs[id]?.archive?read(additionalSpecs[id].archive):undefined);
  Object.assign(row,{state:'partial',verifiedVillageReturns:result});
  row.status.votes=row.status.statistics='recorded';
  return result;
