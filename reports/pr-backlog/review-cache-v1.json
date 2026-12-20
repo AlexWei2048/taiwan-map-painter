@@ -15935,6 +15935,111 @@
       "exclusions": [
         "无新增正式票数、统计或地图；不拆合报，不冻结或关闭PR，不改任务库状态。"
       ]
+    },
+    {
+      "number": 87,
+      "head": "1cc178c0e9cb30bdab6681faa562e106d3c6d6bd",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（正式发布执行者）",
+      "reviewedAtMain": "ee5e5a8699bc67eb493d709fe433a0199f6a4a65",
+      "reviewId": "20261221-87-assembly-1996-live-partial",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "3994bda15b3100fd2b2be9c4",
+        "da8d9f96f6fa0081330ebc61",
+        "e31936a0a4e8ec6e84d2f471"
+      ],
+      "remaining": [
+        "62项政大逐人现任差异中，45项已由公开运行时按独立复核采纳；17项仍需当届任期原证，吴国重不以上届当选或仅第三届文件补认。",
+        "徐志仁旧政党差异不在本部分回执内；不据此批准结案或冻结。"
+      ],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "0f6eed30a1c8fa68f9da6d9c4cde258162e55e67"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/national-assembly-1996-regional-raw-reconciled.json",
+          "blob": "8b8c7b6c6a05056132edad20770b255ebe8c39ba"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-assembly-1996.js",
+          "blob": "9bd3ce1f0156a2a4b0e15ac273dc548cdecf4ccb"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-nccu-incumbency-crosscheck/evidence.json",
+          "blob": "dc90fed38cc2bf3d0875519f6629f091e7c7c77d"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-changhua-incumbency/candidate-evidence.json",
+          "blob": "e46a160e803661d1d39f954083906623351bb852"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1996-assembly-tainan-regional-evidence/candidate-evidence.json",
+          "blob": "f2b8a9bc7a1ca2ada369f1979baaf4ec220748a4"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261207-assembly96-incumbency-34.json",
+          "blob": "2c4813a6ba58be10afb8d4c440cee9d08a517a97"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261218-assembly96-kaohsiung-city-incumbency-88.json",
+          "blob": "8614a6bc4e97943aea501330161512c6db4a2f90"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261221-pr87-assembly96-live-partial-0530.json",
+          "blob": "1cf5d8855915fb7c33ac0cfa8e258bb8fb071467"
+        }
+      ],
+      "review": {
+        "latestScopeEquivalenceProof": "reports/pr-backlog/20261221-pr87-assembly96-live-partial-0530.json",
+        "onlineIndependentFiles": 7,
+        "alreadyPublished": 45,
+        "remainingDifferingCandidateFields": 17,
+        "netNew": 0
+      }
     }
   ],
   "migrationNote": "Batch2 candidate after #982 live verification; two prior scopes refreshed, two partial indigenous station scopes added, preserve remaining tasks.; the two #982 station scopes use the exact new runtime blobs, independently reviewed as reporting-only changes and tested by stage run 49599152892. All four retain remaining work."

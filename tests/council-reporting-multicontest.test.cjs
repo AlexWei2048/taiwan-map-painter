@@ -14,7 +14,9 @@ test('Multi-contest reporting groups preserve original grain, dependencies and o
  const added=index.regular.filter(x=>x.year===2026&&x.office==='council'&&['10008','10004','10002','10014'].includes(x.countyCode)&&['plains','mountain'].includes(x.ballot));
  assert.equal(added.length,8);assert.ok(added.every(x=>x.reportingUnitsFile&&x.state==='partial'));
  assert.ok(added.filter(x=>x.countyCode==='10008').every(x=>x.file&&x.status.statistics==='partial'));
- assert.ok(added.filter(x=>x.countyCode!=='10008').every(x=>!x.file&&x.status.statistics==='partial_verified'));
+ const hsinchu=added.find(x=>x.countyCode==='10004'&&x.ballot==='mountain');
+ assert.deepEqual([hsinchu.file,hsinchu.units,hsinchu.cells,hsinchu.status.statistics,hsinchu.reportingArchiveRowsIncludedInFormal,hsinchu.matched,hsinchu.exactBoundaries],['assets/village-elections/2026-council-mountain/10004.json',10,42,'partial_verified',0,0,0]);
+ assert.ok(added.filter(x=>x.countyCode!=='10008'&&x!==hsinchu).every(x=>!x.file&&x.status.statistics==='partial_verified'));
 });
 test('Reject incomplete printed groups, false legal assignment, duplicated contest and changed count',()=>{
  const file='assets/village-precincts/2026-council-reporting-10002-plains.json',control='sources/villages/2026-council-reporting-control-919-920.json';

@@ -52,7 +52,10 @@ function audit(read,old){
   assert.deepEqual(Object.fromEntries(vt),Object.fromEntries(candidates.map(p=>[p.candidate_id,p.votes])));
   assert.deepEqual(c.parent.statistics,Object.fromEntries(st));assert.deepEqual(c.parent.candidateVotes,Object.fromEntries(vt));assert.equal(c.parent.stations,c.rows.length);assert.equal(c.parent.towns,towns.size);assert.deepEqual(c.parent,receipts.receipts[c.countyCode].parentChecks[c.contestId]);
   const ds=base.datasets.find(d=>d.id==='2026-council-'+c.ballot);assert.ok(ds);
-  const county=ds.counties.filter(x=>x.code===c.countyCode);assert.equal(county.length,Number(c.countyCode==='10008'));
+  const county=ds.counties.filter(x=>x.code===c.countyCode);
+  const candidateHsinchu=c.countyCode==='10004'&&c.ballot==='mountain';
+  assert.equal(county.length,Number(c.countyCode==='10008'||candidateHsinchu));
+  if(candidateHsinchu){const intake=require('./council-reporting-hsinchu-777-intake-audit.cjs');assert.equal(county[0].file,intake.dataFile);intake.audit(read,read(county[0].file),history);}
   mapped.set(k,county.length?read(county[0].file).units:[]);
  }
  assert.equal(nrows,3320);assert.equal(m.control.stationRows,nrows);

@@ -777,12 +777,22 @@ test('Taipei 2026 Indigenous village maps keep both ballots and do not color com
 
 test('Taoyuan 2026 Indigenous village tables keep the original Ta-yuan joint result and both ballots isolated',{timeout:90000},async t=>{
  const p=await page(t,route('council',2026,'桃园市','plains'));
- for(const [ballot,total,combined] of [['plains',430,0],['mountain',358,1]]){
+ for(const [ballot,total,combined,shapes] of [['plains',430,0,430],['mountain',358,1,357]]){
   if(ballot==='mountain')await p.selectOption('#villageBallot',ballot);
   await p.waitForFunction(b=>HistoryVillages.getData()?.d?.ballot===b,ballot);
-  await p.locator('#villageTaoyuan790Scope').waitFor();
+  const scope=p.locator('#villageTaoyuan790Scope');await scope.waitFor();
+  assert.match(await scope.innerText(),/2026-11-26.*非投票日法定边界；合报只列票表/);
   await p.locator('#villageResultsSection tbody tr').first().waitFor();
   const actual=await p.evaluate(()=>{const x=HistoryVillages.getData(),u=x.units.find(q=>q.unitType==='combined');return [x.units.length,x.matches.size,x.units.filter(y=>y.unitType==='combined').length,u?.statistics.valid_votes??null,u?.stationIds??null]});
-  assert.deepEqual(actual,[total,0,combined,combined?10:null,combined?['0673']:null]);
+  assert.deepEqual(actual,[total,shapes,combined,combined?10:null,combined?['0673']:null]);
  }
+});
+
+test('Hsinchu County 2026 mountain village tables identify the reviewed partial scope',{timeout:90000},async t=>{
+ const p=await page(t,route('council',2026,'新竹县','mountain'));
+ const scope=p.locator('#villageHsinchu777Scope');await scope.waitFor();
+ assert.match(await scope.innerText(),/尖石、宝山、五峰共10个.*不是全乡或全选区合计/);
+ await p.locator('#villageResultsSection tbody tr').first().waitFor();
+ const x=await p.evaluate(()=>{const d=HistoryVillages.getData();return [d.d.ballot,d.units.length,d.matches.size,d.units.reduce((n,u)=>n+u.statistics.valid_votes,0)]});
+ assert.deepEqual(x,['mountain',10,0,5933]);
 });
