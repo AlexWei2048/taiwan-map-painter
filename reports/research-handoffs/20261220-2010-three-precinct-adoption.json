@@ -1,0 +1,90 @@
+{
+  "baseline": "d479805abdbe10fda6e6238a08acc12cc581e271",
+  "records": [
+    {
+      "contest": "by:legislative:2010-02-27:新竹县:all",
+      "rows": 345,
+      "candidateVotes": 690,
+      "core": 1380,
+      "registered": 0,
+      "towns": 13,
+      "path": "assets/historical-by-election-returns/2010-hsinchu-county-legislative.json",
+      "head": "98792c0789962b0ae017668387364a11c204ab91",
+      "researchPR": 320
+    },
+    {
+      "contest": "by:legislative:2010-02-27:嘉義县:2",
+      "rows": 240,
+      "candidateVotes": 480,
+      "core": 960,
+      "registered": 0,
+      "towns": 10,
+      "path": "assets/historical-by-election-returns/2010-chiayi-d2-legislative.json",
+      "head": "98792c0789962b0ae017668387364a11c204ab91",
+      "researchPR": 320
+    },
+    {
+      "contest": "by:legislative:2010-02-27:花蓮县:all",
+      "rows": 277,
+      "candidateVotes": 831,
+      "core": 1108,
+      "registered": 554,
+      "towns": 13,
+      "path": "assets/historical-by-election-returns/2010-hualien-legislative.json",
+      "head": "3c9085fa6ad2fe94ae7184a22415ebea02580b66",
+      "researchPR": 319
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://web.cec.gov.tw/api/file/23dce3e8-bf89-446c-b96d-637d40d3d44f.pdf",
+      "sha256": "40754d78a777425adea5f245594260dd2030aa9c0dc1348dbcb1cd518d6abbe9",
+      "pdf_page_count": 16
+    },
+    {
+      "url": "https://web.cec.gov.tw/api/file/f226f535-3dff-42c7-a035-41303e38c7aa.pdf",
+      "sha256": "164911d4a103555b6463dd407fe76334499b08bb966f1ecd05a363ce7ff2474f",
+      "pdf_page_count": 11
+    },
+    {
+      "source_url": "https://web.cec.gov.tw/api/file/fcf2a702-5456-45ab-b772-c439ec837734.pdf",
+      "sha256": "82e32c7fbf42c6db2b17416f9154de0c6922c53610caf5062d4cef2ca4b98312",
+      "source_page_by_station": {
+        "161": 5,
+        "173": 5,
+        "193": 6,
+        "194": 6
+      },
+      "note": "Official poll-station assignment list resolves the village names for these four station IDs. Do not conflate venue or address with the assignment."
+    },
+    {
+      "url": "https://web.cec.gov.tw/api/file/e18f85ef-6b25-44c9-9939-b5a36d54dd51.pdf",
+      "sha256": "d84ad029c3413bc114735e918aa9aa7845f75aa735fe584d176925ce27f6938f"
+    },
+    {
+      "url": "https://web.cec.gov.tw/api/file/0c9e6c9b-bcc1-4c37-8095-49e57bf509e0.pdf",
+      "sha256": "e4ab55805261556aaf7e2d1dac75f44bfcb9a4ced63e8a19f17908857eca85d3"
+    },
+    {
+      "url": "https://web.cec.gov.tw/api/file/248a890d-c34b-4aa9-9567-35c0c2491c46.pdf",
+      "sha256": "e1d652944399241a2e4ecfa6ac3bd839cd82812134333d35ec920527a132185f"
+    },
+    {
+      "url": "https://web.cec.gov.tw/api/file/8e225cb3-4362-4797-a70f-9a94f362e62d.pdf",
+      "sha256": "477e82b07eaf71712de1cb1c9fefb99f544442abb912b9e5f03a960b28a4fb83"
+    }
+  ],
+  "replay": {
+    "officialFingerprintsMatched": 7,
+    "archivedStationShardsMatched": 5,
+    "townUnits": 36,
+    "extraction": [
+      "sources/history-expansion/research/2010-hsinchu-chiayi-precincts/extract.py",
+      "sources/history-expansion/research/2010-hualien-precincts-sex-turnout/extract.py"
+    ]
+  },
+  "excluded": [
+    "不将新竹、桃园其他性别统计重复入库",
+    "不增加地图对应，不改变既有正式层级合计"
+  ]
+}
