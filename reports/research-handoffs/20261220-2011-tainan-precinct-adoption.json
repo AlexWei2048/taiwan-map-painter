@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "scope": "standalone-download-from-existing-archived-research",
+  "research": {
+    "number": 232,
+    "head": "2d77238a2765eae282e70950e6dbf1c1b437a335",
+    "adoptedEvidenceCommit": "07d0d67592e8cc7651540a677b8f81135bc2191a",
+    "status": "closed-unmerged; evidence separately absorbed"
+  },
+  "base": "a472e99d5cfafa9e80167e909fc55765bc269a29",
+  "source": {
+    "url": "https://web.cec.gov.tw/api/file/9abfc179-270c-4c95-9b9c-7445ddf8c81e.pdf",
+    "sha256": "38946cc8e8f7f21006c0b9af8813522185a7e15c84ba49bbabfa99ba26291473",
+    "document": "表8",
+    "pdfPages": [
+      227,
+      238
+    ],
+    "scopeNotice": {
+      "url": "https://web.cec.gov.tw/api/file/40ef86f0-2ee0-4c53-ac7d-75642705b533.pdf",
+      "sha256": "f81e502b20e1eed97e1f66a7fbbc0b04b80e67eb7c1ae876e3c0fde0a72c3f32",
+      "notice": "1003150007"
+    }
+  },
+  "verification": {
+    "freshOfficialPdfHashes": 2,
+    "archivedJsonAndCsvExact": true,
+    "formalTownSubtotals": 3,
+    "formalDistrictSubtotals": 1,
+    "stationCount": 198,
+    "candidateCells": 594,
+    "coreStatistics": 792
+  },
+  "path": "assets/historical-by-election-returns/2011-tainan-d4-legislative.json",
+  "notes": [
+    "Archive CSV already existed; this stages a normalized standalone JSON for the public site, not a new historical discovery.",
+    "No formal aggregate, village mapping, geometry or task queue changes."
+  ]
+}
