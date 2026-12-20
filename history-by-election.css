@@ -115,3 +115,7 @@
 .by-village-reference-key{display:flex;flex-wrap:wrap;gap:.4rem .9rem;list-style:none;padding:0;margin:.65rem 0}
 .by-village-reference-key li{display:inline-flex;align-items:center;gap:.35rem}
 .by-village-reference-key li>span:first-child{width:.8rem;height:.8rem;border-radius:.13rem;box-shadow:inset 0 0 0 1px #0002}
+
+.by-village-reference-panes.is-split{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:.8rem}
+.by-village-reference-panes h4{margin:.15rem 0 .4rem}
+@media(max-width:560px){.by-village-reference-panes.is-split{grid-template-columns:minmax(0,1fr)}.by-village-reference-panes.is-split [data-reference-pane=wuqiu]{height:175px}}

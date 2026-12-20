@@ -5,8 +5,8 @@ test('historical reference lookup never falls back to nearby contests or regular
  assert.equal(C.villageReference(key).count,62);
  for(const id of [key.replace('2023','2019'),key.replace(':3',':2'),key.replace('by:','regular:'),'constructor',null])assert.equal(C.villageReference(id),null);
 });
-test('all three maps join the exact official return, never an out-of-scope or duplicate unit',()=>{
- const contests=[[key,62,115800],[key.replace('2023-01-08:台北市:3','2023-03-04:南投县:2'),143,91460],['by:legislative:2022-01-09:台中市:2',90,171251]];
+test('all five maps join the exact official return, never an out-of-scope or duplicate unit',()=>{
+ const contests=[[key,62,115800],[key.replace('2023-01-08:台北市:3','2023-03-04:南投县:2'),143,91460],['by:legislative:2022-01-09:台中市:2',90,171251],['by:legislative:2019-03-16:金门县:all',37,24803],['by:legislative:2019-03-16:台南市:2',179,133587]];
  for(const [id,count,valid] of contests){
   const m=C.villageReference(id),d=read(m.returns),g=read(m.file);
   assert.equal(crypto.createHash('sha256').update(fs.readFileSync(path.join(__dirname,'..',m.file))).digest('hex'),m.sha256);
@@ -16,4 +16,14 @@ test('all three maps join the exact official return, never an out-of-scope or du
   for(const bad of [[...g.slice(1),g[1]],g.slice(1),[{...g[0],nameOfficial:'不存在里'},...g.slice(1)]])assert.equal(C.villageReferenceRows(d,bad),null);
   assert.equal(C.villageReferenceRows({...d,contestId:id+'x'},g),null);
  }
+});
+
+test('Kinmen and Wuqiu have separate viewports but retain a single result scope',()=>{
+ const id='by:legislative:2019-03-16:金门县:all',m=C.villageReference(id),rows=C.villageReferenceRows(read(m.returns),read(m.file));
+ const panels=C.villageReferencePanels(id,rows);
+ assert.deepEqual(panels.map(p=>p.rows.length),[35,2]);
+ assert.deepEqual(panels[1].rows.map(r=>r.shape.id).sort(),['09020060001','09020060002']);
+ assert.equal(new Set(panels.flatMap(p=>p.rows).map(x=>x.shape.id)).size,37);
+ assert.deepEqual(C.villageReferencePanels(id,panels[1].rows).map(x=>x.rows.length),[2]);
+ assert.deepEqual(C.villageReferencePanels(id,panels[0].rows.slice(0,8)).map(x=>x.rows.length),[8]);
 });

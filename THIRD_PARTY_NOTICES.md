@@ -33,3 +33,7 @@
 ### 台北、南投、台中补选村里历史参考图
 
 资料来源为地政司[村里界历史图资](https://data.gov.tw/dataset/130549)，采用 [Kaz9487/tw-election-atlas 固定版本](https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo)的 111 年版（用于两场 2023 补选）与 110 年版（用于 2022 台中补选）简化转制。按[政府资料开放授权条款第 1 版](https://data.gov.tw/license)使用。按当届法定选区和原印票表逐村核对、投影并裁限显示范围；不把衍生边界作为投票日法定图，也不采用上游票数。核对和证据见 [逐村配对候选](https://github.com/AlexWei2048/taiwan-map-painter/commit/cc83583665c856ac9fbd955212262534eb67eff5)。
+
+### 金门、台南 2019 补选村里历史参考图
+
+数据同属内政部地政司[村里界历史图资](https://data.gov.tw/dataset/130549)，使用 [Kaz9487/tw-election-atlas 2018 年简化版](https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/107)，依据[政府资料开放授权条款第 1 版](https://data.gov.tw/license)。逐村配对与投影指纹见 [验收前证据](https://github.com/AlexWei2048/taiwan-map-painter/commit/0b9733e335f4995d55037527a717fd1ee40b2bdd)；仅供参考，非法定界线。乌坵分图不改变统计范围和原始坐标，独立比例尺只用于查看。
