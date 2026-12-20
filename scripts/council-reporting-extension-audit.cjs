@@ -52,6 +52,11 @@ function audit(read,old){
    assert.equal(county.length,1);
    assert.equal(county[0].file,'assets/village-elections/2026-council-'+c.ballot+'/10018.json');
    assert.equal(county[0].units,c.ballot==='plains'?108:112);
+  }else if(c.countyCode==='10010'){
+   assert.equal(county.length,1);
+   const spec=require('./council-reporting-chiayi-772-intake-audit.cjs');
+   assert.deepEqual([county[0].file,county[0].units],[spec.dataFile,31]);
+   spec.audit(read,read(county[0].file),history);
   }else assert.equal(county.length,Number(c.countyCode==='10005'));
   mapped.set(k,county.length?read(county[0].file).units:[]);
  }

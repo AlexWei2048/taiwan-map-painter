@@ -11,24 +11,24 @@
       "office": "council",
       "ballot": "mountain",
       "expectedVillageCount": null,
-      "sourceUnits": 4188,
-      "individualVillages": 3810,
+      "sourceUnits": 4219,
+      "individualVillages": 3841,
       "combinedUnits": 194,
       "unresolvedUnits": 184,
-      "candidateVoteCells": 16615,
-      "referenceMatched": 3800,
+      "candidateVoteCells": 16646,
+      "referenceMatched": 3841,
       "exactBoundaryCount": 0,
       "independentVerified": 0,
       "crossYearComparable": 0,
-      "officialVillageCodeMissing": 4188,
-      "explicitStationMappings": 6162,
+      "officialVillageCodeMissing": 4219,
+      "explicitStationMappings": 6203,
       "counties": [
         {
           "county": "新竹县",
           "countyCode": "10004",
-          "geometryVersion": null,
-          "geometryDate": null,
-          "geometryStatus": "boundary_pending",
+          "geometryVersion": "nlsc-2026-11-26",
+          "geometryDate": "2026-11-26",
+          "geometryStatus": "current_reference",
           "towns": [
             {
               "townCode": "source:2026-mayor:10004:尖石鄉",
@@ -37,7 +37,7 @@
               "individualVillages": 6,
               "combinedUnits": 0,
               "unresolvedUnits": 0,
-              "referenceMatched": 0,
+              "referenceMatched": 6,
               "officialVillageCodeMissing": 6,
               "explicitStationMappings": 14,
               "candidateVoteCells": 30,
@@ -53,7 +53,7 @@
               "individualVillages": 2,
               "combinedUnits": 0,
               "unresolvedUnits": 0,
-              "referenceMatched": 0,
+              "referenceMatched": 2,
               "officialVillageCodeMissing": 2,
               "explicitStationMappings": 6,
               "candidateVoteCells": 6,
@@ -69,7 +69,7 @@
               "individualVillages": 2,
               "combinedUnits": 0,
               "unresolvedUnits": 0,
-              "referenceMatched": 0,
+              "referenceMatched": 2,
               "officialVillageCodeMissing": 2,
               "explicitStationMappings": 4,
               "candidateVoteCells": 6,
@@ -623,6 +623,111 @@
               "officialVillageCodeMissing": 16,
               "explicitStationMappings": 24,
               "candidateVoteCells": 16,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            }
+          ]
+        },
+        {
+          "county": "嘉义县",
+          "countyCode": "10010",
+          "geometryVersion": "nlsc-2026-11-26",
+          "geometryDate": "2026-11-26",
+          "geometryStatus": "current_reference",
+          "towns": [
+            {
+              "townCode": "source:2026-mayor:10010:朴子市",
+              "town": "朴子市",
+              "sourceUnits": 6,
+              "individualVillages": 6,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 6,
+              "officialVillageCodeMissing": 6,
+              "explicitStationMappings": 6,
+              "candidateVoteCells": 6,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "source:2026-mayor:10010:民雄鄉",
+              "town": "民雄乡",
+              "sourceUnits": 14,
+              "individualVillages": 14,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 14,
+              "officialVillageCodeMissing": 14,
+              "explicitStationMappings": 22,
+              "candidateVoteCells": 14,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "source:2026-mayor:10010:新港鄉",
+              "town": "新港乡",
+              "sourceUnits": 4,
+              "individualVillages": 4,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 4,
+              "officialVillageCodeMissing": 4,
+              "explicitStationMappings": 4,
+              "candidateVoteCells": 4,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "source:2026-mayor:10010:梅山鄉",
+              "town": "梅山乡",
+              "sourceUnits": 1,
+              "individualVillages": 1,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 1,
+              "officialVillageCodeMissing": 1,
+              "explicitStationMappings": 1,
+              "candidateVoteCells": 1,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "source:2026-mayor:10010:番路鄉",
+              "town": "番路乡",
+              "sourceUnits": 4,
+              "individualVillages": 4,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 4,
+              "officialVillageCodeMissing": 4,
+              "explicitStationMappings": 5,
+              "candidateVoteCells": 4,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "source:2026-mayor:10010:大埔鄉",
+              "town": "大埔乡",
+              "sourceUnits": 2,
+              "individualVillages": 2,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 2,
+              "officialVillageCodeMissing": 2,
+              "explicitStationMappings": 3,
+              "candidateVoteCells": 2,
               "expectedVillageCount": null,
               "exactBoundaryCount": 0,
               "independentVerification": "pending",
@@ -3345,18 +3450,6 @@
         {
           "county": "新竹县",
           "town": "尖石乡",
-          "unitId": "2026-11-28:council:10004:13:尖石鄉:嘉樂村",
-          "name": "嘉乐村",
-          "sourceCode": null,
-          "unitType": "village",
-          "fields": [
-            "reference_geometry_match"
-          ],
-          "reason": "reference matching absent or ambiguous"
-        },
-        {
-          "county": "新竹县",
-          "town": "尖石乡",
           "unitId": "2026-11-28:council:10004:13:尖石鄉:新樂村",
           "name": "新乐村",
           "sourceCode": null,
@@ -3365,18 +3458,6 @@
             "official_village_code"
           ],
           "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
-        },
-        {
-          "county": "新竹县",
-          "town": "尖石乡",
-          "unitId": "2026-11-28:council:10004:13:尖石鄉:新樂村",
-          "name": "新乐村",
-          "sourceCode": null,
-          "unitType": "village",
-          "fields": [
-            "reference_geometry_match"
-          ],
-          "reason": "reference matching absent or ambiguous"
         },
         {
           "county": "新竹县",
@@ -3393,18 +3474,6 @@
         {
           "county": "新竹县",
           "town": "尖石乡",
-          "unitId": "2026-11-28:council:10004:13:尖石鄉:玉峰村",
-          "name": "玉峰村",
-          "sourceCode": null,
-          "unitType": "village",
-          "fields": [
-            "reference_geometry_match"
-          ],
-          "reason": "reference matching absent or ambiguous"
-        },
-        {
-          "county": "新竹县",
-          "town": "尖石乡",
           "unitId": "2026-11-28:council:10004:13:尖石鄉:秀巒村",
           "name": "秀峦村",
           "sourceCode": null,
@@ -3413,18 +3482,6 @@
             "official_village_code"
           ],
           "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
-        },
-        {
-          "county": "新竹县",
-          "town": "尖石乡",
-          "unitId": "2026-11-28:council:10004:13:尖石鄉:秀巒村",
-          "name": "秀峦村",
-          "sourceCode": null,
-          "unitType": "village",
-          "fields": [
-            "reference_geometry_match"
-          ],
-          "reason": "reference matching absent or ambiguous"
         },
         {
           "county": "新竹县",
@@ -3441,18 +3498,6 @@
         {
           "county": "新竹县",
           "town": "尖石乡",
-          "unitId": "2026-11-28:council:10004:13:尖石鄉:義興村",
-          "name": "义兴村",
-          "sourceCode": null,
-          "unitType": "village",
-          "fields": [
-            "reference_geometry_match"
-          ],
-          "reason": "reference matching absent or ambiguous"
-        },
-        {
-          "county": "新竹县",
-          "town": "尖石乡",
           "unitId": "2026-11-28:council:10004:13:尖石鄉:錦屏村",
           "name": "锦屏村",
           "sourceCode": null,
@@ -3461,18 +3506,6 @@
             "official_village_code"
           ],
           "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
-        },
-        {
-          "county": "新竹县",
-          "town": "尖石乡",
-          "unitId": "2026-11-28:council:10004:13:尖石鄉:錦屏村",
-          "name": "锦屏村",
-          "sourceCode": null,
-          "unitType": "village",
-          "fields": [
-            "reference_geometry_match"
-          ],
-          "reason": "reference matching absent or ambiguous"
         },
         {
           "county": "新竹县",
@@ -3489,18 +3522,6 @@
         {
           "county": "新竹县",
           "town": "宝山乡",
-          "unitId": "2026-11-28:council:10004:14:寶山鄉:雙新村",
-          "name": "双新村",
-          "sourceCode": null,
-          "unitType": "village",
-          "fields": [
-            "reference_geometry_match"
-          ],
-          "reason": "reference matching absent or ambiguous"
-        },
-        {
-          "county": "新竹县",
-          "town": "宝山乡",
           "unitId": "2026-11-28:council:10004:14:寶山鄉:雙溪村",
           "name": "双溪村",
           "sourceCode": null,
@@ -3509,18 +3530,6 @@
             "official_village_code"
           ],
           "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
-        },
-        {
-          "county": "新竹县",
-          "town": "宝山乡",
-          "unitId": "2026-11-28:council:10004:14:寶山鄉:雙溪村",
-          "name": "双溪村",
-          "sourceCode": null,
-          "unitType": "village",
-          "fields": [
-            "reference_geometry_match"
-          ],
-          "reason": "reference matching absent or ambiguous"
         },
         {
           "county": "新竹县",
@@ -3537,18 +3546,6 @@
         {
           "county": "新竹县",
           "town": "五峰乡",
-          "unitId": "2026-11-28:council:10004:14:五峰鄉:大隘村",
-          "name": "大隘村",
-          "sourceCode": null,
-          "unitType": "village",
-          "fields": [
-            "reference_geometry_match"
-          ],
-          "reason": "reference matching absent or ambiguous"
-        },
-        {
-          "county": "新竹县",
-          "town": "五峰乡",
           "unitId": "2026-11-28:council:10004:14:五峰鄉:桃山村",
           "name": "桃山村",
           "sourceCode": null,
@@ -3557,18 +3554,6 @@
             "official_village_code"
           ],
           "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
-        },
-        {
-          "county": "新竹县",
-          "town": "五峰乡",
-          "unitId": "2026-11-28:council:10004:14:五峰鄉:桃山村",
-          "name": "桃山村",
-          "sourceCode": null,
-          "unitType": "village",
-          "fields": [
-            "reference_geometry_match"
-          ],
-          "reason": "reference matching absent or ambiguous"
         },
         {
           "county": "苗栗县",
@@ -10464,6 +10449,378 @@
           "town": "仁爱乡",
           "unitId": "2026-11-28:council:10008:08:仁愛鄉:德鹿谷村",
           "name": "德鹿谷村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "嘉义县",
+          "town": "朴子市",
+          "unitId": "2026-11-28:council:10010:07:朴子市:仁和里",
+          "name": "仁和里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "嘉义县",
+          "town": "朴子市",
+          "unitId": "2026-11-28:council:10010:07:朴子市:大葛里",
+          "name": "大葛里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "嘉义县",
+          "town": "朴子市",
+          "unitId": "2026-11-28:council:10010:07:朴子市:大鄉里",
+          "name": "大乡里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "嘉义县",
+          "town": "朴子市",
+          "unitId": "2026-11-28:council:10010:07:朴子市:文化里",
+          "name": "文化里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "嘉义县",
+          "town": "朴子市",
+          "unitId": "2026-11-28:council:10010:07:朴子市:永和里",
+          "name": "永和里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "嘉义县",
+          "town": "朴子市",
+          "unitId": "2026-11-28:council:10010:07:朴子市:竹圍里",
+          "name": "竹围里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "嘉义县",
+          "town": "民雄乡",
+          "unitId": "2026-11-28:council:10010:07:民雄鄉:北斗村",
+          "name": "北斗村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "嘉义县",
+          "town": "民雄乡",
+          "unitId": "2026-11-28:council:10010:07:民雄鄉:双福村",
+          "name": "双福村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "嘉义县",
+          "town": "民雄乡",
+          "unitId": "2026-11-28:council:10010:07:民雄鄉:大崎村",
+          "name": "大崎村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "嘉义县",
+          "town": "民雄乡",
+          "unitId": "2026-11-28:council:10010:07:民雄鄉:寮頂村",
+          "name": "寮顶村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "嘉义县",
+          "town": "民雄乡",
+          "unitId": "2026-11-28:council:10010:07:民雄鄉:山中村",
+          "name": "山中村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "嘉义县",
+          "town": "民雄乡",
+          "unitId": "2026-11-28:council:10010:07:民雄鄉:文隆村",
+          "name": "文隆村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "嘉义县",
+          "town": "民雄乡",
+          "unitId": "2026-11-28:council:10010:07:民雄鄉:東湖村",
+          "name": "东湖村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "嘉义县",
+          "town": "民雄乡",
+          "unitId": "2026-11-28:council:10010:07:民雄鄉:松山村",
+          "name": "松山村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "嘉义县",
+          "town": "民雄乡",
+          "unitId": "2026-11-28:council:10010:07:民雄鄉:福樂村",
+          "name": "福乐村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "嘉义县",
+          "town": "民雄乡",
+          "unitId": "2026-11-28:council:10010:07:民雄鄉:福興村",
+          "name": "福兴村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "嘉义县",
+          "town": "民雄乡",
+          "unitId": "2026-11-28:council:10010:07:民雄鄉:秀林村",
+          "name": "秀林村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "嘉义县",
+          "town": "民雄乡",
+          "unitId": "2026-11-28:council:10010:07:民雄鄉:興南村",
+          "name": "兴南村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "嘉义县",
+          "town": "民雄乡",
+          "unitId": "2026-11-28:council:10010:07:民雄鄉:西安村",
+          "name": "西安村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "嘉义县",
+          "town": "民雄乡",
+          "unitId": "2026-11-28:council:10010:07:民雄鄉:金興村",
+          "name": "金兴村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "嘉义县",
+          "town": "新港乡",
+          "unitId": "2026-11-28:council:10010:07:新港鄉:三間村",
+          "name": "三间村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "嘉义县",
+          "town": "新港乡",
+          "unitId": "2026-11-28:council:10010:07:新港鄉:中庄村",
+          "name": "中庄村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "嘉义县",
+          "town": "新港乡",
+          "unitId": "2026-11-28:council:10010:07:新港鄉:大興村",
+          "name": "大兴村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "嘉义县",
+          "town": "新港乡",
+          "unitId": "2026-11-28:council:10010:07:新港鄉:宮前村",
+          "name": "宫前村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "嘉义县",
+          "town": "梅山乡",
+          "unitId": "2026-11-28:council:10010:07:梅山鄉:太和村",
+          "name": "太和村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "嘉义县",
+          "town": "番路乡",
+          "unitId": "2026-11-28:council:10010:07:番路鄉:公田村",
+          "name": "公田村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "嘉义县",
+          "town": "番路乡",
+          "unitId": "2026-11-28:council:10010:07:番路鄉:新福村",
+          "name": "新福村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "嘉义县",
+          "town": "番路乡",
+          "unitId": "2026-11-28:council:10010:07:番路鄉:草山村",
+          "name": "草山村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "嘉义县",
+          "town": "番路乡",
+          "unitId": "2026-11-28:council:10010:07:番路鄉:觸口村",
+          "name": "触口村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "嘉义县",
+          "town": "大埔乡",
+          "unitId": "2026-11-28:council:10010:07:大埔鄉:和平村",
+          "name": "和平村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "嘉义县",
+          "town": "大埔乡",
+          "unitId": "2026-11-28:council:10010:07:大埔鄉:茄苳村",
+          "name": "茄苳村",
           "sourceCode": null,
           "unitType": "village",
           "fields": [
@@ -58621,7 +58978,7 @@
           "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
         }
       ],
-      "referenceMatchRate": 0.9073543457497613,
+      "referenceMatchRate": 0.9104053093150035,
       "boundaryCompleteness": null,
       "dataCompleteness": null,
       "independentStatus": "source_and_parent_reconciled; independent review pending"
@@ -462796,15 +463153,15 @@
     "byElectionCombinedVillageUnits": 11,
     "byElectionCombinedVillageVoteCells": 38,
     "byElectionCombinedVillageStatisticsFields": 44,
-    "parentChecks": 50099,
-    "mappedStations": 199124,
-    "referenceMatches": 91533,
+    "parentChecks": 50104,
+    "mappedStations": 199165,
+    "referenceMatches": 91574,
     "combinedReferences": 129,
-    "officialCodesMissing": 27490,
+    "officialCodesMissing": 27521,
     "combined": 825,
     "unresolved": 1724,
     "noticeStations": 233,
-    "storedScopes": 306,
+    "storedScopes": 307,
     "errors": 0,
     "council2026PrecinctVoteCells": 254834,
     "council2026PrecinctStationRows": 43040,
