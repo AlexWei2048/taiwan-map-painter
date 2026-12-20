@@ -630,3 +630,27 @@ test('Three archival Form 8 cases render exact tables and township filters',{tim
   if(year===2023)assert.match(await block.textContent(),/卡里布安村/);
  }
 });
+
+test('Partial official village results do not claim all villages or map coverage',{timeout:90000},async t=>{
+ const browser=await chromium.launch({headless:true});t.after(()=>browser.close());
+ const page=await browser.newPage(),errors=[];
+ page.on('pageerror',e=>errors.push(e.message));
+ await page.goto(base+'#/free/county');
+ await page.locator('#categoryHistory').click();
+ await page.waitForFunction(()=>window.History2022View?.routeReady({office:'mayor',year:2026})&&!document.querySelector('#categoryHistory').hasAttribute('aria-busy'));
+ await page.locator('#historyNature').selectOption('by-election');
+ await page.locator('#byElectionTitle').filter({hasText:'县市长补选'}).waitFor();
+ await page.locator('#historyOffice').selectOption('legislative');
+ await page.locator('#byElectionTitle').filter({hasText:'立法机构民代补选'}).waitFor();
+ for(const [year,id,count] of [['2009','by:legislative:2009-12-05:南投县:1',117],['2010','by:legislative:2010-02-27:花蓮县:all',171]]){
+  await page.locator('#byElectionYear').selectOption(year);
+  await page.locator('#byElectionContest').selectOption(id);
+  const panel=page.locator('#byElectionPrintedVillageReturns');
+  await panel.locator('summary').click();
+  await panel.locator('tbody tr').last().waitFor();
+  assert.equal(await panel.locator('tbody tr').count(),count);
+  const msg=await panel.textContent();
+  assert.match(msg,/部分村里结果/);assert.match(msg,/不为村里地图着色/);assert.doesNotMatch(msg,/领票未投/);
+ }
+ assert.deepEqual(errors,[]);
+});
