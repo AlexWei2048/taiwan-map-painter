@@ -1,13 +1,14 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "20261221-datong-scope-kaohsiung-replay",
-  "release": "release/20261221-datong-scope-kaohsiung-replay",
-  "base": "79ca0c1e11663a7b736d21c328e175c3335a48ba",
+  "reviewRevision": "20261221-kaohsiung-mountain-803",
+  "release": "release/20261221-kaohsiung-mountain-803",
+  "base": "19fb7a1ed0ef205b839001fa9758aa27df0d16ec",
   "acceptedCandidates": [
-    "569d01f94e78f0c3c3009afb99dc22b2f1ce2c15"
+    "e043463cac6bde9a6821737a3967ad8911e3e754"
   ],
   "remaining": [
-    "Datong #377 did not provide a precinct recount; the release changes the receipt only, not any court, village or station data.",
-    "Kaohsiung #803 reproduces official and CSV sources, not formal intake; implement strict partial scope reconciliation, verify audit and map boundaries separately."
+    "Exact election-day legal geometry remains unverified. 294 existing printed groups remain existing, not duplicate new records.",
+    "Plains D12 withheld one Zuoying unit (three votes) separately pending narrow official glyph adjudication and fixed-source intake.",
+    "After network verification prepare actual #803 partial receipt and recheck shared-scope review cache dependencies previously holding #798 and #889; no unguarded PR closure."
   ]
 }

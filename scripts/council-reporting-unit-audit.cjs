@@ -25,6 +25,12 @@ function audit(read){
   const ds=base.datasets.find(d=>d.id==='2026-council-'+b);assert.ok(ds);
   const overlaps=ds.counties.filter(c=>CODES.includes(c.code));
   for(const c of overlaps){
+   if(b==='mountain'&&c.code==='64000'){
+    const spec=require('./council-reporting-kaohsiung-803-mountain-audit.cjs');
+    assert.equal(c.file,spec.dataFile);
+    spec.audit(read,read(c.file),read('assets/history-2026.json'));
+    continue;
+   }
    assert.equal(b,'plains','formal village shard added; review overlaps first');
    assert.equal(c.code,'67000','formal village shard added; review overlaps first');
    require('./council-reporting-tainan-plains-table-intake-audit.cjs').audit(read,'assets/village-precincts/2026-council-reporting-67000-plains.json',false);

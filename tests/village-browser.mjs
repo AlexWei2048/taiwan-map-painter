@@ -705,3 +705,16 @@ test('Tainan plains formal village table preserves independent and combined repo
  assert.deepEqual(got,[421,47,1898,0,false,false]);
  assert.match(await p.locator('#villageWorkspace').textContent(),/当届边界待核|没有可靠的参考地图匹配|不生成地图/);
 });
+
+test('Kaohsiung 2026 mountain-only checked tables do not color or overstate coverage',{timeout:90000},async t=>{
+ const p=await page(t,route('council',2026,'高雄市','mountain'));
+ await p.locator('#villageKhMountain803Scope').waitFor();
+ assert.match(await p.locator('#villageKhMountain803Scope').textContent(),/520.*294.*不着色/);
+ const counts=await p.evaluate(()=>{const d=HistoryVillages.getData();return [d.d.ballot,d.units.length,[...new Set(d.units.map(x=>x.districtCode))].sort(),d.features.size]});
+ assert.deepEqual(counts,['mountain',520,['13','14','15'],0]);
+ const results=p.locator('#villageResultsSection');
+ await results.locator('tbody tr').first().waitFor();
+ await p.selectOption('#villageBallot','all');
+ await p.locator('#villageKhMountain803Scope').waitFor();
+ assert.match(await p.locator('#villageKhMountain803Scope').textContent(),/不是选区总票表/);
+});

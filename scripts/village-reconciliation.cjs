@@ -134,6 +134,13 @@ function reconcile(s){
   record(s.county,s.units,stats(q.county[s.county]),Object.fromEntries(roster.map(x=>[x.ballot_number,x.votes])));
  }else if(localContest){
   const parent=read('assets/history-'+s.year+'.json',p=>JSON.parse(fs.readFileSync(p)));
+  // This one exact non-overlapping two-layer return never turns archived groups
+  // into new canonical rows. All town and district parents must still close.
+  if(s.year===2026&&s.office==='council'&&s.ballot==='mountain'&&s.countyCode==='64000'){
+   const readJSON=file=>read(file,p=>JSON.parse(fs.readFileSync(p)));
+   const result=require('./council-reporting-kaohsiung-803-mountain-audit.cjs').audit(readJSON,s,parent);
+   return {checks:checks+result.checks,issues:[...issues,...result.issues]};
+  }
   const contests=parent.contests.filter(r=>r.election_id===s.year+'-'+s.office&&r.county_name===s.county&&(s.year===2022&&s.office==='township'||r.electorate===s.ballot));
   const expected=new Set(contests.map(c=>c.contest_id));
   for(const key of groups.keys())if(!expected.has(key))issues.push({scope:key,field:'contest',state:'conflict'});

@@ -1,0 +1,23 @@
+const {test}=require('node:test'),a=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
+const spec=require('../scripts/council-reporting-kaohsiung-803-mountain-audit.cjs');
+const core=require('../history-village-core.js'),v=require('../scripts/village-reconciliation.cjs');
+const read=f=>JSON.parse(fs.readFileSync(path.join(__dirname,'..',f))),s=read(spec.dataFile),p=read('assets/history-2026.json');
+test('official station return, 520 disjoint villages and the 294 prior groups close all parents',()=>{
+ a.deepEqual(core.validate(s),[]);a.equal(s.units.filter(x=>x.unitType==='combined').length,40);
+ a.equal(s.units.reduce((n,x)=>n+x.votes.length,0),1182);
+ a.equal(s.units.reduce((n,x)=>n+x.statistics.valid_votes,0),9428);
+ a.equal(s.mapRenderable,false);
+ a.deepEqual(v.reconcile(s),{checks:259,issues:[]});
+});
+test('requires full published witness, exact scope and workbook row; never reallocates old units',()=>{
+ for(const fn of [
+  d=>d.units.pop(),
+  d=>d.units[0].stationIds[0]='0635',
+  d=>d.units[0].sourceRows[0]++,
+  d=>d.units[0].votes[0][1]++,
+  d=>d.units[0].townCode='source:2026-mayor:64000:杜撰區',
+  d=>d.mapRenderable=true
+ ]){const d=structuredClone(s);fn(d);a.throws(()=>spec.audit(read,d,p));}
+ const d=structuredClone(p);d.contests.find(c=>c.contest_id==='council:64000:14').valid_votes++;
+ a.throws(()=>spec.audit(read,s,d));
+});
