@@ -672,3 +672,20 @@ test('Chiayi 2006 official workbook reports 108 villages and preserves the rare 
  assert.equal(await page.locator('#byElectionLevel option[value="village"]').count(),0);
  assert.deepEqual(errors,[]);
 });
+
+test('Zhongli 2010 district publishes the legal 73-village table, not modern geometry',{timeout:90000},async t=>{
+ const executablePath=process.env.ISLAND_TEST_CHROMIUM||undefined;
+ const browser=await chromium.launch({headless:true,executablePath,args:executablePath?['--no-sandbox']:[]});t.after(()=>browser.close());
+ const page=await browser.newPage({viewport:{width:390,height:860}}),errors=[];
+ page.on('pageerror',e=>errors.push(e.message));
+ const id="by:legislative:2010-02-27:桃園县:3";
+ await page.goto(base+'#/history/legislative/2010?level=district&nature=by-election&byContest='+encodeURIComponent(id));
+ const block=page.locator('#byElectionPrintedVillageReturns');
+ await block.locator('summary').click();
+ await block.locator('tbody tr').nth(72).waitFor();
+ assert.equal(await block.locator('tbody tr').count(),73);
+ assert.match(await block.textContent(),/[龍龙]慈里/);
+ assert.doesNotMatch(await block.textContent(),/领票未投/);
+ assert.equal(await page.locator('#byElectionLevel option[value="village"]').count(),0);
+ assert.deepEqual(errors,[]);
+});

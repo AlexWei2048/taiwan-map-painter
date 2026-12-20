@@ -56,6 +56,7 @@
   Object.assign(options,{"by:legislative:2015-02-07:苗栗县:2":{"file":"assets/historical-by-election-returns/2015-miaoli-d2-village-results.json","count":140,"partial":true},"by:legislative:2015-02-07:屏东县:3":{"file":"assets/historical-by-election-returns/2015-pingtung-d3-village-results.json","count":148,"partial":true}});
   Object.assign(options,{"by:legislative:2010-02-27:新竹县:all":{"file":"assets/historical-by-election-returns/2010-hsinchu-county-village-results.json","count":153,"partial":true}});
   Object.assign(options,{"by:legislative:2006-03-11:嘉义市:all":{"file":"assets/historical-by-election-returns/2006-chiayi-city-village-results.json","count":108,"workbook":true}});
+  Object.assign(options,{"by:legislative:2010-02-27:桃園县:3":{"file":"assets/historical-by-election-returns/2010-taoyuan-d3-village-results.json","count":73}});
   const proof=options[contest?.id];if(!proof)return null;
   const block=el('details','','region-trend-disclosure');
   block.id='byElectionPrintedVillageReturns';
