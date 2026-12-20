@@ -654,3 +654,21 @@ test('Partial official village results do not claim all villages or map coverage
  }
  assert.deepEqual(errors,[]);
 });
+
+test('Chiayi 2006 official workbook reports 108 villages and preserves the rare official glyph',{timeout:90000},async t=>{
+ const executablePath=process.env.ISLAND_TEST_CHROMIUM||undefined;
+ const browser=await chromium.launch({headless:true,executablePath,args:executablePath?['--no-sandbox']:[]});t.after(()=>browser.close());
+ const page=await browser.newPage({viewport:{width:390,height:860}}),errors=[];
+ page.on('pageerror',e=>errors.push(e.message));
+ const id='by:legislative:2006-03-11:嘉义市:all';
+ await page.goto(base+'#/history/legislative/2006?level=district&nature=by-election&byContest='+encodeURIComponent(id));
+ const block=page.locator('#byElectionPrintedVillageReturns');
+ await block.locator('summary').click();
+ await block.locator('tbody tr').nth(107).waitFor();
+ assert.equal(await block.locator('tbody tr').count(),108);
+ assert.match(await block.textContent(),/[磚砖]磘里/);
+ assert.match(await block.textContent(),/当届官方工作簿/);
+ assert.doesNotMatch(await block.textContent(),/领票未投|\ue19d/);
+ assert.equal(await page.locator('#byElectionLevel option[value="village"]').count(),0);
+ assert.deepEqual(errors,[]);
+});

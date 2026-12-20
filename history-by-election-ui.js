@@ -55,6 +55,7 @@
   Object.assign(options,{"by:legislative:2009-12-05:南投县:1":{"file":"assets/historical-by-election-returns/2009-nantou-d1-village-results.json","count":117,"partial":true},"by:legislative:2010-02-27:花蓮县:all":{"file":"assets/historical-by-election-returns/2010-hualien-village-results.json","count":171,"partial":true}});
   Object.assign(options,{"by:legislative:2015-02-07:苗栗县:2":{"file":"assets/historical-by-election-returns/2015-miaoli-d2-village-results.json","count":140,"partial":true},"by:legislative:2015-02-07:屏东县:3":{"file":"assets/historical-by-election-returns/2015-pingtung-d3-village-results.json","count":148,"partial":true}});
   Object.assign(options,{"by:legislative:2010-02-27:新竹县:all":{"file":"assets/historical-by-election-returns/2010-hsinchu-county-village-results.json","count":153,"partial":true}});
+  Object.assign(options,{"by:legislative:2006-03-11:嘉义市:all":{"file":"assets/historical-by-election-returns/2006-chiayi-city-village-results.json","count":108,"workbook":true}});
   const proof=options[contest?.id];if(!proof)return null;
   const block=el('details','','region-trend-disclosure');
   block.id='byElectionPrintedVillageReturns';
@@ -68,13 +69,13 @@
     const res=await fetch(sourceUrl);if(!res.ok)throw Error('票表载入失败');
     const data=await res.json();
     if(data.contestId!==contest.id||data.date!==contest.date||data.mapRenderable!==false||
-       !(proof.partial?['official-form8-partial-village-results']:['official-printed-village-download-only','official-form8-village-results','official-cec-database-village-results']).includes(data.publicationStatus)||!Array.isArray(data.units)||data.units.length!==proof.count||
+       !(proof.partial?['official-form8-partial-village-results']:['official-printed-village-download-only','official-form8-village-results', 'official-cec-database-village-results','official-cec-workbook-village-results']).includes(data.publicationStatus)||!Array.isArray(data.units)||data.units.length!==proof.count||
        !Array.isArray(data.ballotOrder)||data.ballotOrder.length!==contest.candidates.length||
        !data.ballotOrder.every((b,i)=>b.number===contest.candidates[i]?.number&&n(b.name)===n(contest.candidates[i]?.name)))throw Error('村里票表与场次不符');
     if(!block.isConnected)return;
     const rows=data.units.filter(u=>!town||n(u.townNameAsPrinted)===n(town.name));
     const headers=['乡镇市区','村里',...data.ballotOrder.map(b=>n(b.name)+'（得票／得票率）'),'领先候选人','选举人数','实投人数','有效票','无效票','投票率'];
-    const note=el('p',(proof.partial?'部分村里结果，仅列可独立核实的村里，不列跨村里合报及受影响的村里。':'官方原表村里统计。')+' 当前范围 '+fmt(rows.length)+' 个村里。当届准确边界待核，仅提供票表，不为村里地图着色。','data-help');
+    const note=el('p',(proof.partial?'部分村里结果，仅列可独立核实的村里，不列跨村里合报及受影响的村里。':(proof.workbook?'按当届官方工作簿及村里名录汇总。':'官方原表村里统计。'))+' 当前范围 '+fmt(rows.length)+' 个村里。当届准确边界待核，仅提供票表，不为村里地图着色。','data-help');
     note.append(' · ',official('官方原表',data.source.catalog||data.source.url));
     const view=table(headers,rows.map(u=>{
      const v=u.turnout,votes=u.ballotVotes,top=Math.max(...votes);
