@@ -1,0 +1,46 @@
+{
+  "contestId": "by:legislative:2009-03-28:台北市:6",
+  "scope": "大安區; all 53 named original village rows",
+  "counts": {
+    "villages": 53,
+    "pollingStationRowsForReplay": 163,
+    "voteCells": 371,
+    "statisticsFields": 212
+  },
+  "sources": {
+    "form9": {
+      "url": "https://web.cec.gov.tw/api/file/489b612c-abf6-4935-a1be-5cf987007d70.pdf",
+      "sha256": "70d4c1c44b7c0fe4b70ac46b77fd9e4186ef77ee52758044d56966a720e80bd9",
+      "pages": 3
+    },
+    "form8": {
+      "url": "https://web.cec.gov.tw/api/file/962244a3-a5e8-4c6d-88a8-a5ff29bd8857.pdf",
+      "sha256": "91b4ecfaefe760ac2767c8fc3ac2a744bc0c6dc8a98c164c0d3089afd180cff5",
+      "pages": 8
+    },
+    "bulletin": {
+      "url": "https://web.cec.gov.tw/api/file/34676d00-ee15-451a-ac37-3793ad1345ac.pdf#page=1",
+      "sha256": "5cb36c247c1ca59f4ad9d6d1f3ea0705ca6c064d67c885950a02345d48509e5f"
+    },
+    "codebooks": [
+      [
+        "2008-12",
+        "https://www.ris.gov.tw/documents/data/5/1/ec0f6883-c6a0-4777-a092-88c0af672537.zip",
+        "eb1cb6e031d8666b64fd2e7d68542e47ffe9d8ca8afd120c20b679f6683c515c"
+      ],
+      [
+        "2009-06",
+        "https://www.ris.gov.tw/documents/data/5/1/433161de-9ff1-4f0a-9b47-e329ddef8c90.zip",
+        "4b6e4d8dba87ee315f2211583a93341b5b9566b1eea367832da1db0fd7abf7c2"
+      ]
+    ],
+    "districtChronicle": "https://www-ws.gov.taipei/001/Upload/public/Attachment/067109887.pdf#page=7"
+  },
+  "notes": [
+    "53 printed villages are identical by code in both dated RIS registers. The preceding RIS register additionally contains 龍飛里, which does not occur in either official election table or the following register. Retain that discrepancy; no assumption on effective merger date, label or polygon.",
+    "All 163 original stations replay to the 53 directly printed totals, and all district votes and four turnout statistics match the formal file. This is not an independent third-party vote count.",
+    "SEGIs G97_TW_U01VI_2009M02 is the catalog version for February–April 2009; original geometry bytes unavailable. Do not infer historical polygons."
+  ],
+  "mapRenderable": false,
+  "geometryCertified": false
+}

@@ -724,3 +724,20 @@ test('Taitung January 2010 shows 110 safe village rows without allocating mixed 
  assert.equal(await page.locator('#byElectionLevel option[value="village"]').count(),0);
  assert.deepEqual(errors,[]);
 });
+
+test('Daan 2009 shows 53 direct official village rows without historic polygons',{timeout:90000},async t=>{
+ const executablePath=process.env.ISLAND_TEST_CHROMIUM||undefined;
+ const browser=await chromium.launch({headless:true,executablePath,args:executablePath?['--no-sandbox']:[]});t.after(()=>browser.close());
+ const page=await browser.newPage({viewport:{width:390,height:860}}),errors=[];
+ page.on('pageerror',e=>errors.push(e.message));
+ const id="by:legislative:2009-03-28:台北市:6";
+ await page.goto(base+'#/history/legislative/2009?level=district&nature=by-election&byContest='+encodeURIComponent(id));
+ const block=page.locator('#byElectionPrintedVillageReturns');
+ await block.locator('summary').click();
+ await block.locator('tbody tr').nth(52).waitFor();
+ assert.equal(await block.locator('tbody tr').count(),53);
+ assert.match(await block.textContent(),/德安里/);
+ assert.doesNotMatch(await block.textContent(),/[龍龙][飛飞]里|领票未投/);
+ assert.equal(await page.locator('#byElectionLevel option[value="village"]').count(),0);
+ assert.deepEqual(errors,[]);
+});

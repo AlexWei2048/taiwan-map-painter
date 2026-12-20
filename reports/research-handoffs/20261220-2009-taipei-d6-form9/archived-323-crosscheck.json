@@ -1,0 +1,15 @@
+{
+  "priorPR": 323,
+  "head": "1f5e88383b549d0120a8f66e1eea6471b3fcf5b2",
+  "state": "merged",
+  "archive": "sources/history-expansion/research/2009-daan-precincts-2009-2011-sex-turnout/daan-villages.json",
+  "archiveBlob": "8b6893a8e82e1215506ef016874e30a6ed0a8c5c",
+  "comparison": {
+    "units": 53,
+    "voteCells": 371,
+    "statisticsFields": 212,
+    "precinctReferences": 163,
+    "mismatches": []
+  },
+  "scope": "No new precinct file or duplicated historical research. Official Form 9, both time-bracketed RIS code snapshots, and city-yearbook scope corroborate ingesting target village fields not yet in runtime. Retain the extra pre-election archived 龍飛里 code as excluded; do not infer geometry or attach personal fields."
+}
