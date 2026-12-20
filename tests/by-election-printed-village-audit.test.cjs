@@ -61,3 +61,19 @@ test('2019 five official Form 8 village tables reconcile each original row; no g
   assert.throws(()=>audit.verify(contest,swapped,archive),/逐所重算/);
  }
 });
+
+test('2009 Yunlin, 2022 Taichung and 2023 Nantou archival Form 8 produce exact named villages',()=>{
+ const map={"by:legislative:2009-09-26:云林县:2":[178,534,712],"by:legislative:2022-01-09:台中市:2":[90,450,360],"by:legislative:2023-03-04:南投县:2":[143,572,572]};
+ for(const [id,want] of Object.entries(map)){
+  const s=audit.additionalSpecs[id],d=require('../'+s.file),a=require('../'+s.archive);
+  const contest=require('../assets/history-by-elections.json').contests.find(c=>c.id===id);
+  const v=audit.verify(contest,d,a); assert.deepEqual([v.units,v.voteCells,v.statisticsFields],want);
+  const wrong=structuredClone(d);wrong.units[0].originalRowReferences[0].pdfPage=998;
+  assert.throws(()=>audit.verify(contest,wrong,a),/固定原表行/);
+  if(s.confirmedException){
+   const row=d.units.find(x=>x.villageNameAsPrinted==='卡里布安村');
+   assert.equal(row.townNameAsPrinted,'信義鄉');assert.deepEqual(row.originalRowReferences.map(x=>x.id),['0243']);
+   assert.throws(()=>audit.verify(contest,{...d,confirmedException:{...d.confirmedException,established:'2024-01-01'}},a),/当届新增村/);
+  }
+ }
+});
