@@ -1,0 +1,82 @@
+{
+  "researchPRs": [
+    148,
+    173
+  ],
+  "researchHead173": "10e6231075dc969b2af975ea167ce09ac14e156f",
+  "scope": {
+    "date": "1999-03-27",
+    "county": "宜蘭縣",
+    "district": "第一選舉區",
+    "seats": 1
+  },
+  "original": {
+    "url": "https://web.cec.gov.tw/api/file/a477c7a4-6af1-4fbb-93bd-da7a6a0577d7.pdf",
+    "sha256": "471cff82df796effa15e2e9527d6e049cf978e59bd65b13081831ac3532184b7",
+    "page": 1,
+    "method": "independently downloaded, visually reviewed 1050-pixel render and re-parsed original table, 2026-12-21"
+  },
+  "candidateRows": [
+    [
+      1,
+      "尤松雄",
+      "男",
+      "中國國民黨",
+      21924,
+      true
+    ],
+    [
+      2,
+      "黃玲娜",
+      "女",
+      "民主進步黨",
+      17697,
+      false
+    ]
+  ],
+  "townVoteRows": [
+    [
+      "宜蘭市",
+      7308,
+      7455
+    ],
+    [
+      "頭城鎮",
+      5838,
+      1764
+    ],
+    [
+      "礁溪鄉",
+      3859,
+      3079
+    ],
+    [
+      "壯圍鄉",
+      2544,
+      2126
+    ],
+    [
+      "員山鄉",
+      2238,
+      3171
+    ],
+    [
+      "大同鄉",
+      137,
+      102
+    ]
+  ],
+  "townVoteCells": 12,
+  "validVotes": 39621,
+  "candidateTotals": [
+    21924,
+    17697
+  ],
+  "mapFeatureScope": "only six printed jurisdictions, reference geometry reconstructed from site history; not election-day legal boundaries",
+  "unverified": [
+    "four district turnout statistics marked secondary except sum of candidate votes verifies valid votes",
+    "no original township turnout statistics",
+    "village data and geometry",
+    "election-day incumbency"
+  ]
+}
