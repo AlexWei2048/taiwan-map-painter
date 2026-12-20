@@ -19,11 +19,18 @@ function audit(read,prior){
   assert.equal(f.countyCode,'67000');assert.equal(d.contestId,cid);assert.equal(d.officialStationRows,1563);
   const formalEntries=villages.find(x=>x.id==='2026-council-'+b).counties.filter(x=>x.code==='67000');
   if(formalEntries.length){
-   assert.equal(b,'plains','formal village shard added; review overlaps first');
-   assert.equal(formalEntries.length,1);assert.equal(formalEntries[0].file,'assets/village-elections/2026-council-plains/67000.json');
-   const handoff=require('./council-reporting-tainan-plains-table-intake-audit.cjs');
-   handoff.audit(read,f.file,true);
-   handoff.audit(read,'assets/village-precincts/2026-council-reporting-67000-plains-expanded.json',false);
+   assert.equal(formalEntries.length,1);
+   if(b==='mountain'){
+    const scoped=require('./council-reporting-tainan-798-mountain-audit.cjs');
+    assert.equal(formalEntries[0].file,scoped.dataFile);assert.equal(f.file,scoped.oldFile);
+    scoped.audit(read,read(scoped.dataFile),read('assets/history-2026.json'));
+   }else{
+    assert.equal(b,'plains','formal village shard added; review overlaps first');
+    assert.equal(formalEntries[0].file,'assets/village-elections/2026-council-plains/67000.json');
+    const handoff=require('./council-reporting-tainan-plains-table-intake-audit.cjs');
+    handoff.audit(read,f.file,true);
+    handoff.audit(read,'assets/village-precincts/2026-council-reporting-67000-plains-expanded.json',false);
+   }
   }
   assert.equal(f.baseFile,previous.file);assert.equal(f.oldRows,previous.rows);
   for(const [p,s] of [[f.baseFile,f.baseSha256],[f.file,f.sha256],[f.controlFile,f.controlSha256]])assert.equal(hash(p),s);

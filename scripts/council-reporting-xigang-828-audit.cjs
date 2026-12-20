@@ -40,7 +40,15 @@ function audit(read,prior){
  assert.equal(Object.values(u.candidateVotesControlOnly).reduce((a,b)=>a+b,0),f.valid_votes);
  assert.equal(f.valid_votes+f.invalid_votes,f.ballots_cast);assert.ok(f.ballots_cast<=f.registered_voters);
  const ds=read('assets/village-elections/manifest.json').datasets.find(d=>d.id==='2026-council-mountain');
- assert.ok(ds&&!ds.counties.some(c=>c.code==='67000'));
+ assert.ok(ds);
+ const entries=ds.counties.filter(c=>c.code==='67000');
+ assert.ok(entries.length<=1,'duplicate formal village county');const [formal]=entries;
+ if(formal){
+  const scoped=require('./council-reporting-tainan-798-mountain-audit.cjs');
+  assert.equal(formal.file,scoped.dataFile);
+  const result=scoped.audit(read,read(formal.file),read('assets/history-2026.json'));
+  assert.equal(result.archiveOnlyGroups,125);
+ }
  const delta={rows:1,statisticsFields:4,stationRows:1,controls:2,zero:0,combined:1,noPriorPartial:1};
  return {file:FILE,...delta,groups:{[KEY]:{...oldGroup,file:m.file,...Object.fromEntries(Object.entries(delta).map(([k,n])=>[k,(oldGroup[k]||0)+n]))}}};
 }

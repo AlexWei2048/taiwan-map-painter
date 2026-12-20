@@ -326,6 +326,13 @@ function publish(read,save,report,tasks,recorded,summary){
     r.reportingArchiveOnlyRows=296;
     r.reportingArchiveStatisticsAlreadyPublished=0;
    }
+   else if(r.countyCode==='67000'&&r.ballot==='mountain'){
+    const spec=require('./council-reporting-tainan-798-mountain-audit.cjs');
+    if(g.file!==spec.oldFile)throw Error('台南山地既有原印分片变化');
+    r.reportingArchiveRowsIncludedInFormal=0;
+    r.reportingArchiveOnlyRows=125;
+    r.reportingArchiveStatisticsAlreadyPublished=0;
+   }
    else if(!(isExtension&&r.countyCode==='10005')&&!(isMulti&&r.countyCode==='10008')&&!(Object.hasOwn(glyph.groups,k)&&r.countyCode==='66000'))throw Error('复核原印统计与正式村里分片重叠 '+r.id);
    for(const t of tasks.filter(t=>t.dataFile===r.file))t.supplementalReportingUnitsFile=g.file;
   }else{
