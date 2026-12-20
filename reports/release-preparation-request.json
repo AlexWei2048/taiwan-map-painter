@@ -1,15 +1,13 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "20261220-penghu-2020-tainan-2011-roster",
-  "release": "release/20261220-penghu-2020-tainan-2011-roster",
-  "base": "6a7f36b9fb1447c9aace9d93a9543962877f578f",
+  "reviewRevision": "20261220-taipei-indigenous-village-tables-deduplicated-reporting",
+  "release": "release/20261220-taipei-indigenous-village-tables",
+  "base": "26d91276138c7e53eaea32696f17b01d80b47171",
   "acceptedCandidates": [
-    "b55e8ccbb9c4e3fb747d78f9d93f6bb304eec35c"
+    "7baaf2946eee02320df08e51fb4908d240c2acbd"
   ],
   "remaining": [
-    "澎湖 96 村里接入结果表；原件站点仅复验辅助，GIS 保持禁用直到取得当届矢量。",
-    "台南 99 里改制后代码只清除当届名录一项，正式票值不变；保留边界、映射。",
-    "保留未取得的控制字段；不关闭 #335/#379。",
-    "全量预检报告目录缺少计数；已按实际 96 村里及 288 个候选人得票补回，重跑原检查，不改测试。"
+    "Same archived original reports verified against all 885 formal rows with exact votes, statistics and positive-station sets. 8 verified-zero rows remain archive-only; never re-count 3,540 existing stats.",
+    "Taipei protected table-only route; add no historical boundary or closure claim. Changhua original statistics remain independent."
   ]
 }
