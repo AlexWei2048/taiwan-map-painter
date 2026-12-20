@@ -689,3 +689,21 @@ test('Zhongli 2010 district publishes the legal 73-village table, not modern geo
  assert.equal(await page.locator('#byElectionLevel option[value="village"]').count(),0);
  assert.deepEqual(errors,[]);
 });
+
+test('January 2010 distinguishes the partial Taoyuan village table and complete Taichung official rows without enabling geometry',{timeout:90000},async t=>{
+ const executablePath=process.env.ISLAND_TEST_CHROMIUM||undefined;
+ const browser=await chromium.launch({headless:true,executablePath,args:executablePath?['--no-sandbox']:[]});t.after(()=>browser.close());
+ const page=await browser.newPage({viewport:{width:390,height:860}}),errors=[];
+ page.on('pageerror',e=>errors.push(e.message));
+ for(const [id,count,partial] of [["by:legislative:2010-01-09:桃園县:2",93,true],["by:legislative:2010-01-09:台中县:3",64,false]]){
+  await page.goto(base+'#/history/legislative/2010?level=district&nature=by-election&byContest='+encodeURIComponent(id));
+  const block=page.locator('#byElectionPrintedVillageReturns');
+  await block.locator('summary').click();
+  await block.locator('tbody tr').nth(count-1).waitFor();
+  assert.equal(await block.locator('tbody tr').count(),count);
+  if(partial){assert.match(await block.textContent(),/部分村里結果|部分村里结果/);assert.doesNotMatch(await block.textContent(),/裕成里|瑞溪里/);}
+  assert.doesNotMatch(await block.textContent(),/领票未投/);
+  assert.equal(await page.locator('#byElectionLevel option[value="village"]').count(),0);
+ }
+ assert.deepEqual(errors,[]);
+});

@@ -1,0 +1,3095 @@
+{
+  "schemaVersion": 1,
+  "contestId": "by:legislative:2010-01-09:桃園县:2",
+  "date": "2010-01-09",
+  "scope": "partial; six Yangmei pre-split parent labels held",
+  "mapRenderable": false,
+  "source": {
+    "path": "reports/research-handoffs/20261207-2010-byelection-505-returns-acceptance.json",
+    "blob": "bd1ec0b85a14774352f3c1bc98ab7292415c7d4c",
+    "fixedSourceHead": "b36a3e6d47f6bb49211faf6bb27e397c24fd85aa"
+  },
+  "originalNotice": {
+    "number": "0983100318",
+    "date": "2009-11-06",
+    "signedPage37": "https://web.cec.gov.tw/api/file/bf2ad3fb-c7b3-4f00-bba5-6d6019a6910b.pdf#page=37",
+    "sha256": "c5e1550eb18d6682a5ebfc2bbab2aece42719d075f31744b33069e6e16d0661e",
+    "whole": [
+      "大園鄉",
+      "觀音鄉",
+      "新屋鄉",
+      "楊梅鎮"
+    ]
+  },
+  "municipalSplit": {
+    "url": "https://www.yangmei.tycg.gov.tw/cp.aspx?n=6741",
+    "effective": "2010-01-01",
+    "parentsToChildren": {
+      "富岡里": "富豐里",
+      "裕成里": "裕新里",
+      "金溪里": "三民里",
+      "三湖里": "頭湖里",
+      "高山里": "高上里",
+      "梅溪里": "瑞溪里"
+    }
+  },
+  "risCodebooks": [
+    [
+      "200912",
+      "https://www.ris.gov.tw/documents/data/5/1/96de188f-8da4-4390-a402-fc0a70f1e047.zip",
+      "492facf39fae0e4f9ce4705b59ef6a96d3926a21babe99ab5c2f3e5233f4bb88"
+    ],
+    [
+      "201003",
+      "https://www.ris.gov.tw/documents/data/5/1/22d950e3-a002-4c9e-8d1d-3105d69b8397.zip",
+      "949d7b91de0c96846348b3dd2739723f84d33cf95970c6ab06651e7f3b032dd5"
+    ]
+  ],
+  "ballotOrder": [
+    {
+      "number": 1,
+      "name": "陳麗玲"
+    },
+    {
+      "number": 2,
+      "name": "彭添富"
+    },
+    {
+      "number": 3,
+      "name": "郭榮宗"
+    }
+  ],
+  "checks": {
+    "total": {
+      "count": 99,
+      "stations": 177,
+      "ballotVotes": [
+        36989,
+        1760,
+        53633
+      ],
+      "turnout": {
+        "electorate": 241609,
+        "ballots": 92836,
+        "valid": 92382,
+        "invalid": 454
+      }
+    },
+    "included": {
+      "count": 93,
+      "stations": 161,
+      "ballotVotes": [
+        32915,
+        1652,
+        49696
+      ],
+      "turnout": {
+        "electorate": 215593,
+        "ballots": 84691,
+        "valid": 84263,
+        "invalid": 428
+      }
+    },
+    "remaining": {
+      "count": 6,
+      "stations": 16,
+      "ballotVotes": [
+        4074,
+        108,
+        3937
+      ],
+      "turnout": {
+        "electorate": 26016,
+        "ballots": 8145,
+        "valid": 8119,
+        "invalid": 26
+      }
+    },
+    "townAudit": [
+      {
+        "town": "大園鄉",
+        "count": 18,
+        "stations": 39,
+        "ballotVotes": [
+          7836,
+          264,
+          13844
+        ],
+        "turnout": {
+          "electorate": 56957,
+          "ballots": 22039,
+          "valid": 21944,
+          "invalid": 95
+        }
+      },
+      {
+        "town": "觀音鄉",
+        "count": 23,
+        "stations": 37,
+        "ballotVotes": [
+          5626,
+          508,
+          11040
+        ],
+        "turnout": {
+          "electorate": 43474,
+          "ballots": 17292,
+          "valid": 17174,
+          "invalid": 118
+        }
+      },
+      {
+        "town": "新屋鄉",
+        "count": 23,
+        "stations": 29,
+        "ballotVotes": [
+          5699,
+          431,
+          9759
+        ],
+        "turnout": {
+          "electorate": 36798,
+          "ballots": 15965,
+          "valid": 15889,
+          "invalid": 76
+        }
+      },
+      {
+        "town": "楊梅鎮",
+        "count": 35,
+        "stations": 72,
+        "ballotVotes": [
+          17828,
+          557,
+          18990
+        ],
+        "turnout": {
+          "electorate": 104380,
+          "ballots": 37540,
+          "valid": 37375,
+          "invalid": 165
+        }
+      }
+    ]
+  },
+  "units": [
+    {
+      "historicalVillageCode": "10003060001",
+      "sourceCodebookLines": [
+        1579,
+        1582
+      ],
+      "townNameAsPrinted": "大園鄉",
+      "villageNameAsPrinted": "大園村",
+      "ballotVotes": [
+        908,
+        18,
+        1392
+      ],
+      "turnout": {
+        "electorate": 5315,
+        "ballots": 2330,
+        "valid": 2318,
+        "invalid": 12
+      },
+      "originalRowReferences": [
+        {
+          "id": 1,
+          "pdfPage": 77
+        },
+        {
+          "id": 2,
+          "pdfPage": 77
+        },
+        {
+          "id": 3,
+          "pdfPage": 77
+        },
+        {
+          "id": 4,
+          "pdfPage": 77
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003060002",
+      "sourceCodebookLines": [
+        1580,
+        1583
+      ],
+      "townNameAsPrinted": "大園鄉",
+      "villageNameAsPrinted": "田心村",
+      "ballotVotes": [
+        668,
+        30,
+        1125
+      ],
+      "turnout": {
+        "electorate": 4910,
+        "ballots": 1831,
+        "valid": 1823,
+        "invalid": 8
+      },
+      "originalRowReferences": [
+        {
+          "id": 5,
+          "pdfPage": 77
+        },
+        {
+          "id": 6,
+          "pdfPage": 77
+        },
+        {
+          "id": 7,
+          "pdfPage": 77
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003060003",
+      "sourceCodebookLines": [
+        1581,
+        1584
+      ],
+      "townNameAsPrinted": "大園鄉",
+      "villageNameAsPrinted": "溪海村",
+      "ballotVotes": [
+        368,
+        21,
+        773
+      ],
+      "turnout": {
+        "electorate": 3566,
+        "ballots": 1165,
+        "valid": 1162,
+        "invalid": 3
+      },
+      "originalRowReferences": [
+        {
+          "id": 8,
+          "pdfPage": 77
+        },
+        {
+          "id": 9,
+          "pdfPage": 77
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003060004",
+      "sourceCodebookLines": [
+        1582,
+        1585
+      ],
+      "townNameAsPrinted": "大園鄉",
+      "villageNameAsPrinted": "和平村",
+      "ballotVotes": [
+        156,
+        6,
+        474
+      ],
+      "turnout": {
+        "electorate": 1498,
+        "ballots": 636,
+        "valid": 636,
+        "invalid": 0
+      },
+      "originalRowReferences": [
+        {
+          "id": 10,
+          "pdfPage": 77
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003060005",
+      "sourceCodebookLines": [
+        1583,
+        1586
+      ],
+      "townNameAsPrinted": "大園鄉",
+      "villageNameAsPrinted": "橫峰村",
+      "ballotVotes": [
+        730,
+        39,
+        1283
+      ],
+      "turnout": {
+        "electorate": 5776,
+        "ballots": 2057,
+        "valid": 2052,
+        "invalid": 5
+      },
+      "originalRowReferences": [
+        {
+          "id": 11,
+          "pdfPage": 77
+        },
+        {
+          "id": 12,
+          "pdfPage": 77
+        },
+        {
+          "id": 13,
+          "pdfPage": 77
+        },
+        {
+          "id": 14,
+          "pdfPage": 77
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003060006",
+      "sourceCodebookLines": [
+        1584,
+        1587
+      ],
+      "townNameAsPrinted": "大園鄉",
+      "villageNameAsPrinted": "五權村",
+      "ballotVotes": [
+        403,
+        13,
+        1207
+      ],
+      "turnout": {
+        "electorate": 3868,
+        "ballots": 1632,
+        "valid": 1623,
+        "invalid": 9
+      },
+      "originalRowReferences": [
+        {
+          "id": 15,
+          "pdfPage": 77
+        },
+        {
+          "id": 16,
+          "pdfPage": 77
+        },
+        {
+          "id": 17,
+          "pdfPage": 77
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003060007",
+      "sourceCodebookLines": [
+        1585,
+        1588
+      ],
+      "townNameAsPrinted": "大園鄉",
+      "villageNameAsPrinted": "埔心村",
+      "ballotVotes": [
+        604,
+        16,
+        1291
+      ],
+      "turnout": {
+        "electorate": 4925,
+        "ballots": 1923,
+        "valid": 1911,
+        "invalid": 12
+      },
+      "originalRowReferences": [
+        {
+          "id": 18,
+          "pdfPage": 77
+        },
+        {
+          "id": 19,
+          "pdfPage": 77
+        },
+        {
+          "id": 20,
+          "pdfPage": 77
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003060008",
+      "sourceCodebookLines": [
+        1586,
+        1589
+      ],
+      "townNameAsPrinted": "大園鄉",
+      "villageNameAsPrinted": "大海村",
+      "ballotVotes": [
+        292,
+        8,
+        381
+      ],
+      "turnout": {
+        "electorate": 1515,
+        "ballots": 684,
+        "valid": 681,
+        "invalid": 3
+      },
+      "originalRowReferences": [
+        {
+          "id": 21,
+          "pdfPage": 77
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003060010",
+      "sourceCodebookLines": [
+        1587,
+        1590
+      ],
+      "townNameAsPrinted": "大園鄉",
+      "villageNameAsPrinted": "三石村",
+      "ballotVotes": [
+        387,
+        19,
+        751
+      ],
+      "turnout": {
+        "electorate": 2526,
+        "ballots": 1166,
+        "valid": 1157,
+        "invalid": 9
+      },
+      "originalRowReferences": [
+        {
+          "id": 22,
+          "pdfPage": 77
+        },
+        {
+          "id": 23,
+          "pdfPage": 77
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003060012",
+      "sourceCodebookLines": [
+        1589,
+        1592
+      ],
+      "townNameAsPrinted": "大園鄉",
+      "villageNameAsPrinted": "竹圍村",
+      "ballotVotes": [
+        513,
+        9,
+        537
+      ],
+      "turnout": {
+        "electorate": 2601,
+        "ballots": 1064,
+        "valid": 1059,
+        "invalid": 5
+      },
+      "originalRowReferences": [
+        {
+          "id": 27,
+          "pdfPage": 78
+        },
+        {
+          "id": 28,
+          "pdfPage": 78
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003060013",
+      "sourceCodebookLines": [
+        1590,
+        1593
+      ],
+      "townNameAsPrinted": "大園鄉",
+      "villageNameAsPrinted": "海口村",
+      "ballotVotes": [
+        295,
+        4,
+        299
+      ],
+      "turnout": {
+        "electorate": 1508,
+        "ballots": 599,
+        "valid": 598,
+        "invalid": 1
+      },
+      "originalRowReferences": [
+        {
+          "id": 29,
+          "pdfPage": 78
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003060014",
+      "sourceCodebookLines": [
+        1591,
+        1594
+      ],
+      "townNameAsPrinted": "大園鄉",
+      "villageNameAsPrinted": "沙崙村",
+      "ballotVotes": [
+        409,
+        7,
+        531
+      ],
+      "turnout": {
+        "electorate": 2465,
+        "ballots": 950,
+        "valid": 947,
+        "invalid": 3
+      },
+      "originalRowReferences": [
+        {
+          "id": 30,
+          "pdfPage": 78
+        },
+        {
+          "id": 31,
+          "pdfPage": 78
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003060015",
+      "sourceCodebookLines": [
+        1592,
+        1595
+      ],
+      "townNameAsPrinted": "大園鄉",
+      "villageNameAsPrinted": "後厝村",
+      "ballotVotes": [
+        317,
+        13,
+        492
+      ],
+      "turnout": {
+        "electorate": 1954,
+        "ballots": 823,
+        "valid": 822,
+        "invalid": 1
+      },
+      "originalRowReferences": [
+        {
+          "id": 32,
+          "pdfPage": 78
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003060016",
+      "sourceCodebookLines": [
+        1593,
+        1596
+      ],
+      "townNameAsPrinted": "大園鄉",
+      "villageNameAsPrinted": "圳頭村",
+      "ballotVotes": [
+        308,
+        16,
+        557
+      ],
+      "turnout": {
+        "electorate": 2160,
+        "ballots": 884,
+        "valid": 881,
+        "invalid": 3
+      },
+      "originalRowReferences": [
+        {
+          "id": 33,
+          "pdfPage": 78
+        },
+        {
+          "id": 34,
+          "pdfPage": 78
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003060017",
+      "sourceCodebookLines": [
+        1594,
+        1597
+      ],
+      "townNameAsPrinted": "大園鄉",
+      "villageNameAsPrinted": "內海村",
+      "ballotVotes": [
+        233,
+        12,
+        509
+      ],
+      "turnout": {
+        "electorate": 1807,
+        "ballots": 756,
+        "valid": 754,
+        "invalid": 2
+      },
+      "originalRowReferences": [
+        {
+          "id": 35,
+          "pdfPage": 78
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003060018",
+      "sourceCodebookLines": [
+        1595,
+        1598
+      ],
+      "townNameAsPrinted": "大園鄉",
+      "villageNameAsPrinted": "北港村",
+      "ballotVotes": [
+        267,
+        14,
+        573
+      ],
+      "turnout": {
+        "electorate": 2380,
+        "ballots": 858,
+        "valid": 854,
+        "invalid": 4
+      },
+      "originalRowReferences": [
+        {
+          "id": 36,
+          "pdfPage": 78
+        },
+        {
+          "id": 37,
+          "pdfPage": 78
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003060019",
+      "sourceCodebookLines": [
+        1596,
+        1599
+      ],
+      "townNameAsPrinted": "大園鄉",
+      "villageNameAsPrinted": "南港村",
+      "ballotVotes": [
+        328,
+        8,
+        525
+      ],
+      "turnout": {
+        "electorate": 2948,
+        "ballots": 865,
+        "valid": 861,
+        "invalid": 4
+      },
+      "originalRowReferences": [
+        {
+          "id": 38,
+          "pdfPage": 78
+        },
+        {
+          "id": 39,
+          "pdfPage": 78
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003120001",
+      "sourceCodebookLines": [
+        1775,
+        1777
+      ],
+      "townNameAsPrinted": "觀音鄉",
+      "villageNameAsPrinted": "觀音村",
+      "ballotVotes": [
+        457,
+        36,
+        489
+      ],
+      "turnout": {
+        "electorate": 2358,
+        "ballots": 993,
+        "valid": 982,
+        "invalid": 11
+      },
+      "originalRowReferences": [
+        {
+          "id": 40,
+          "pdfPage": 78
+        },
+        {
+          "id": 41,
+          "pdfPage": 78
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003120002",
+      "sourceCodebookLines": [
+        1776,
+        1778
+      ],
+      "townNameAsPrinted": "觀音鄉",
+      "villageNameAsPrinted": "白玉村",
+      "ballotVotes": [
+        236,
+        15,
+        277
+      ],
+      "turnout": {
+        "electorate": 1066,
+        "ballots": 534,
+        "valid": 528,
+        "invalid": 6
+      },
+      "originalRowReferences": [
+        {
+          "id": 42,
+          "pdfPage": 78
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003120003",
+      "sourceCodebookLines": [
+        1777,
+        1779
+      ],
+      "townNameAsPrinted": "觀音鄉",
+      "villageNameAsPrinted": "廣興村",
+      "ballotVotes": [
+        199,
+        9,
+        356
+      ],
+      "turnout": {
+        "electorate": 1241,
+        "ballots": 567,
+        "valid": 564,
+        "invalid": 3
+      },
+      "originalRowReferences": [
+        {
+          "id": 43,
+          "pdfPage": 78
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003120004",
+      "sourceCodebookLines": [
+        1778,
+        1780
+      ],
+      "townNameAsPrinted": "觀音鄉",
+      "villageNameAsPrinted": "大潭村",
+      "ballotVotes": [
+        201,
+        21,
+        250
+      ],
+      "turnout": {
+        "electorate": 1338,
+        "ballots": 472,
+        "valid": 472,
+        "invalid": 0
+      },
+      "originalRowReferences": [
+        {
+          "id": 44,
+          "pdfPage": 78
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003120006",
+      "sourceCodebookLines": [
+        1780,
+        1782
+      ],
+      "townNameAsPrinted": "觀音鄉",
+      "villageNameAsPrinted": "保生村",
+      "ballotVotes": [
+        217,
+        33,
+        378
+      ],
+      "turnout": {
+        "electorate": 1771,
+        "ballots": 632,
+        "valid": 628,
+        "invalid": 4
+      },
+      "originalRowReferences": [
+        {
+          "id": 45,
+          "pdfPage": 78
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003120005",
+      "sourceCodebookLines": [
+        1779,
+        1781
+      ],
+      "townNameAsPrinted": "觀音鄉",
+      "villageNameAsPrinted": "武威村",
+      "ballotVotes": [
+        165,
+        11,
+        193
+      ],
+      "turnout": {
+        "electorate": 801,
+        "ballots": 369,
+        "valid": 369,
+        "invalid": 0
+      },
+      "originalRowReferences": [
+        {
+          "id": 46,
+          "pdfPage": 78
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003120007",
+      "sourceCodebookLines": [
+        1781,
+        1783
+      ],
+      "townNameAsPrinted": "觀音鄉",
+      "villageNameAsPrinted": "三和村",
+      "ballotVotes": [
+        120,
+        7,
+        235
+      ],
+      "turnout": {
+        "electorate": 787,
+        "ballots": 366,
+        "valid": 362,
+        "invalid": 4
+      },
+      "originalRowReferences": [
+        {
+          "id": 47,
+          "pdfPage": 78
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003120008",
+      "sourceCodebookLines": [
+        1782,
+        1784
+      ],
+      "townNameAsPrinted": "觀音鄉",
+      "villageNameAsPrinted": "新興村",
+      "ballotVotes": [
+        81,
+        17,
+        218
+      ],
+      "turnout": {
+        "electorate": 662,
+        "ballots": 319,
+        "valid": 316,
+        "invalid": 3
+      },
+      "originalRowReferences": [
+        {
+          "id": 48,
+          "pdfPage": 78
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003120009",
+      "sourceCodebookLines": [
+        1783,
+        1785
+      ],
+      "townNameAsPrinted": "觀音鄉",
+      "villageNameAsPrinted": "坑尾村",
+      "ballotVotes": [
+        199,
+        15,
+        280
+      ],
+      "turnout": {
+        "electorate": 1334,
+        "ballots": 503,
+        "valid": 494,
+        "invalid": 9
+      },
+      "originalRowReferences": [
+        {
+          "id": 49,
+          "pdfPage": 78
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003120010",
+      "sourceCodebookLines": [
+        1784,
+        1786
+      ],
+      "townNameAsPrinted": "觀音鄉",
+      "villageNameAsPrinted": "金湖村",
+      "ballotVotes": [
+        294,
+        25,
+        446
+      ],
+      "turnout": {
+        "electorate": 2121,
+        "ballots": 771,
+        "valid": 765,
+        "invalid": 6
+      },
+      "originalRowReferences": [
+        {
+          "id": 50,
+          "pdfPage": 78
+        },
+        {
+          "id": 51,
+          "pdfPage": 78
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003120011",
+      "sourceCodebookLines": [
+        1785,
+        1787
+      ],
+      "townNameAsPrinted": "觀音鄉",
+      "villageNameAsPrinted": "藍埔村",
+      "ballotVotes": [
+        289,
+        43,
+        538
+      ],
+      "turnout": {
+        "electorate": 2021,
+        "ballots": 877,
+        "valid": 870,
+        "invalid": 7
+      },
+      "originalRowReferences": [
+        {
+          "id": 52,
+          "pdfPage": 78
+        },
+        {
+          "id": 53,
+          "pdfPage": 78
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003120012",
+      "sourceCodebookLines": [
+        1786,
+        1788
+      ],
+      "townNameAsPrinted": "觀音鄉",
+      "villageNameAsPrinted": "大同村",
+      "ballotVotes": [
+        278,
+        34,
+        514
+      ],
+      "turnout": {
+        "electorate": 2463,
+        "ballots": 836,
+        "valid": 826,
+        "invalid": 10
+      },
+      "originalRowReferences": [
+        {
+          "id": 54,
+          "pdfPage": 78
+        },
+        {
+          "id": 55,
+          "pdfPage": 78
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003120013",
+      "sourceCodebookLines": [
+        1787,
+        1789
+      ],
+      "townNameAsPrinted": "觀音鄉",
+      "villageNameAsPrinted": "大堀村",
+      "ballotVotes": [
+        125,
+        30,
+        323
+      ],
+      "turnout": {
+        "electorate": 1172,
+        "ballots": 478,
+        "valid": 478,
+        "invalid": 0
+      },
+      "originalRowReferences": [
+        {
+          "id": 56,
+          "pdfPage": 78
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003120014",
+      "sourceCodebookLines": [
+        1788,
+        1790
+      ],
+      "townNameAsPrinted": "觀音鄉",
+      "villageNameAsPrinted": "崙坪村",
+      "ballotVotes": [
+        440,
+        42,
+        913
+      ],
+      "turnout": {
+        "electorate": 3872,
+        "ballots": 1403,
+        "valid": 1395,
+        "invalid": 8
+      },
+      "originalRowReferences": [
+        {
+          "id": 57,
+          "pdfPage": 78
+        },
+        {
+          "id": 58,
+          "pdfPage": 78
+        },
+        {
+          "id": 59,
+          "pdfPage": 78
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003120015",
+      "sourceCodebookLines": [
+        1789,
+        1791
+      ],
+      "townNameAsPrinted": "觀音鄉",
+      "villageNameAsPrinted": "富源村",
+      "ballotVotes": [
+        274,
+        26,
+        602
+      ],
+      "turnout": {
+        "electorate": 2388,
+        "ballots": 907,
+        "valid": 902,
+        "invalid": 5
+      },
+      "originalRowReferences": [
+        {
+          "id": 60,
+          "pdfPage": 78
+        },
+        {
+          "id": 61,
+          "pdfPage": 78
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003120016",
+      "sourceCodebookLines": [
+        1790,
+        1792
+      ],
+      "townNameAsPrinted": "觀音鄉",
+      "villageNameAsPrinted": "上大村",
+      "ballotVotes": [
+        210,
+        20,
+        492
+      ],
+      "turnout": {
+        "electorate": 1873,
+        "ballots": 724,
+        "valid": 722,
+        "invalid": 2
+      },
+      "originalRowReferences": [
+        {
+          "id": 62,
+          "pdfPage": 79
+        },
+        {
+          "id": 63,
+          "pdfPage": 79
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003120017",
+      "sourceCodebookLines": [
+        1791,
+        1793
+      ],
+      "townNameAsPrinted": "觀音鄉",
+      "villageNameAsPrinted": "新坡村",
+      "ballotVotes": [
+        281,
+        24,
+        729
+      ],
+      "turnout": {
+        "electorate": 2615,
+        "ballots": 1037,
+        "valid": 1034,
+        "invalid": 3
+      },
+      "originalRowReferences": [
+        {
+          "id": 64,
+          "pdfPage": 79
+        },
+        {
+          "id": 65,
+          "pdfPage": 79
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003120018",
+      "sourceCodebookLines": [
+        1792,
+        1794
+      ],
+      "townNameAsPrinted": "觀音鄉",
+      "villageNameAsPrinted": "廣福村",
+      "ballotVotes": [
+        203,
+        20,
+        597
+      ],
+      "turnout": {
+        "electorate": 1950,
+        "ballots": 823,
+        "valid": 820,
+        "invalid": 3
+      },
+      "originalRowReferences": [
+        {
+          "id": 66,
+          "pdfPage": 79
+        },
+        {
+          "id": 67,
+          "pdfPage": 79
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003120019",
+      "sourceCodebookLines": [
+        1793,
+        1795
+      ],
+      "townNameAsPrinted": "觀音鄉",
+      "villageNameAsPrinted": "塔腳村",
+      "ballotVotes": [
+        143,
+        4,
+        284
+      ],
+      "turnout": {
+        "electorate": 980,
+        "ballots": 432,
+        "valid": 431,
+        "invalid": 1
+      },
+      "originalRowReferences": [
+        {
+          "id": 68,
+          "pdfPage": 79
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003120020",
+      "sourceCodebookLines": [
+        1794,
+        1796
+      ],
+      "townNameAsPrinted": "觀音鄉",
+      "villageNameAsPrinted": "保障村",
+      "ballotVotes": [
+        199,
+        5,
+        584
+      ],
+      "turnout": {
+        "electorate": 1887,
+        "ballots": 795,
+        "valid": 788,
+        "invalid": 7
+      },
+      "originalRowReferences": [
+        {
+          "id": 69,
+          "pdfPage": 79
+        },
+        {
+          "id": 70,
+          "pdfPage": 79
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003120021",
+      "sourceCodebookLines": [
+        1795,
+        1797
+      ],
+      "townNameAsPrinted": "觀音鄉",
+      "villageNameAsPrinted": "草漯村",
+      "ballotVotes": [
+        523,
+        27,
+        1274
+      ],
+      "turnout": {
+        "electorate": 4940,
+        "ballots": 1838,
+        "valid": 1824,
+        "invalid": 14
+      },
+      "originalRowReferences": [
+        {
+          "id": 71,
+          "pdfPage": 79
+        },
+        {
+          "id": 72,
+          "pdfPage": 79
+        },
+        {
+          "id": 73,
+          "pdfPage": 79
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003120022",
+      "sourceCodebookLines": [
+        1796,
+        1798
+      ],
+      "townNameAsPrinted": "觀音鄉",
+      "villageNameAsPrinted": "樹林村",
+      "ballotVotes": [
+        282,
+        22,
+        578
+      ],
+      "turnout": {
+        "electorate": 2238,
+        "ballots": 884,
+        "valid": 882,
+        "invalid": 2
+      },
+      "originalRowReferences": [
+        {
+          "id": 74,
+          "pdfPage": 79
+        },
+        {
+          "id": 75,
+          "pdfPage": 79
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003120023",
+      "sourceCodebookLines": [
+        1797,
+        1799
+      ],
+      "townNameAsPrinted": "觀音鄉",
+      "villageNameAsPrinted": "富林村",
+      "ballotVotes": [
+        210,
+        22,
+        490
+      ],
+      "turnout": {
+        "electorate": 1596,
+        "ballots": 732,
+        "valid": 722,
+        "invalid": 10
+      },
+      "originalRowReferences": [
+        {
+          "id": 76,
+          "pdfPage": 79
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003110001",
+      "sourceCodebookLines": [
+        1752,
+        1754
+      ],
+      "townNameAsPrinted": "新屋鄉",
+      "villageNameAsPrinted": "新屋村",
+      "ballotVotes": [
+        510,
+        24,
+        597
+      ],
+      "turnout": {
+        "electorate": 2567,
+        "ballots": 1137,
+        "valid": 1131,
+        "invalid": 6
+      },
+      "originalRowReferences": [
+        {
+          "id": 77,
+          "pdfPage": 79
+        },
+        {
+          "id": 78,
+          "pdfPage": 79
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003110002",
+      "sourceCodebookLines": [
+        1753,
+        1755
+      ],
+      "townNameAsPrinted": "新屋鄉",
+      "villageNameAsPrinted": "新生村",
+      "ballotVotes": [
+        652,
+        52,
+        694
+      ],
+      "turnout": {
+        "electorate": 3316,
+        "ballots": 1404,
+        "valid": 1398,
+        "invalid": 6
+      },
+      "originalRowReferences": [
+        {
+          "id": 79,
+          "pdfPage": 79
+        },
+        {
+          "id": 80,
+          "pdfPage": 79
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003110003",
+      "sourceCodebookLines": [
+        1754,
+        1756
+      ],
+      "townNameAsPrinted": "新屋鄉",
+      "villageNameAsPrinted": "後湖村",
+      "ballotVotes": [
+        224,
+        19,
+        320
+      ],
+      "turnout": {
+        "electorate": 1345,
+        "ballots": 564,
+        "valid": 563,
+        "invalid": 1
+      },
+      "originalRowReferences": [
+        {
+          "id": 81,
+          "pdfPage": 79
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003110004",
+      "sourceCodebookLines": [
+        1755,
+        1757
+      ],
+      "townNameAsPrinted": "新屋鄉",
+      "villageNameAsPrinted": "清華村",
+      "ballotVotes": [
+        453,
+        29,
+        761
+      ],
+      "turnout": {
+        "electorate": 3248,
+        "ballots": 1252,
+        "valid": 1243,
+        "invalid": 9
+      },
+      "originalRowReferences": [
+        {
+          "id": 82,
+          "pdfPage": 79
+        },
+        {
+          "id": 83,
+          "pdfPage": 79
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003110010",
+      "sourceCodebookLines": [
+        1761,
+        1763
+      ],
+      "townNameAsPrinted": "新屋鄉",
+      "villageNameAsPrinted": "石磊村",
+      "ballotVotes": [
+        233,
+        30,
+        492
+      ],
+      "turnout": {
+        "electorate": 1834,
+        "ballots": 760,
+        "valid": 755,
+        "invalid": 5
+      },
+      "originalRowReferences": [
+        {
+          "id": 84,
+          "pdfPage": 79
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003110009",
+      "sourceCodebookLines": [
+        1760,
+        1762
+      ],
+      "townNameAsPrinted": "新屋鄉",
+      "villageNameAsPrinted": "東明村",
+      "ballotVotes": [
+        233,
+        23,
+        298
+      ],
+      "turnout": {
+        "electorate": 1221,
+        "ballots": 557,
+        "valid": 554,
+        "invalid": 3
+      },
+      "originalRowReferences": [
+        {
+          "id": 85,
+          "pdfPage": 79
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003110008",
+      "sourceCodebookLines": [
+        1759,
+        1761
+      ],
+      "townNameAsPrinted": "新屋鄉",
+      "villageNameAsPrinted": "社子村",
+      "ballotVotes": [
+        192,
+        13,
+        397
+      ],
+      "turnout": {
+        "electorate": 1308,
+        "ballots": 602,
+        "valid": 602,
+        "invalid": 0
+      },
+      "originalRowReferences": [
+        {
+          "id": 86,
+          "pdfPage": 79
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003110006",
+      "sourceCodebookLines": [
+        1757,
+        1759
+      ],
+      "townNameAsPrinted": "新屋鄉",
+      "villageNameAsPrinted": "埔頂村",
+      "ballotVotes": [
+        368,
+        14,
+        577
+      ],
+      "turnout": {
+        "electorate": 2280,
+        "ballots": 967,
+        "valid": 959,
+        "invalid": 8
+      },
+      "originalRowReferences": [
+        {
+          "id": 87,
+          "pdfPage": 79
+        },
+        {
+          "id": 88,
+          "pdfPage": 79
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003110007",
+      "sourceCodebookLines": [
+        1758,
+        1760
+      ],
+      "townNameAsPrinted": "新屋鄉",
+      "villageNameAsPrinted": "九斗村",
+      "ballotVotes": [
+        310,
+        27,
+        508
+      ],
+      "turnout": {
+        "electorate": 2035,
+        "ballots": 849,
+        "valid": 845,
+        "invalid": 4
+      },
+      "originalRowReferences": [
+        {
+          "id": 89,
+          "pdfPage": 79
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003110005",
+      "sourceCodebookLines": [
+        1756,
+        1758
+      ],
+      "townNameAsPrinted": "新屋鄉",
+      "villageNameAsPrinted": "頭洲村",
+      "ballotVotes": [
+        397,
+        16,
+        843
+      ],
+      "turnout": {
+        "electorate": 2979,
+        "ballots": 1259,
+        "valid": 1256,
+        "invalid": 3
+      },
+      "originalRowReferences": [
+        {
+          "id": 90,
+          "pdfPage": 79
+        },
+        {
+          "id": 91,
+          "pdfPage": 79
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003110022",
+      "sourceCodebookLines": [
+        1773,
+        1775
+      ],
+      "townNameAsPrinted": "新屋鄉",
+      "villageNameAsPrinted": "大坡村",
+      "ballotVotes": [
+        158,
+        32,
+        381
+      ],
+      "turnout": {
+        "electorate": 1285,
+        "ballots": 572,
+        "valid": 571,
+        "invalid": 1
+      },
+      "originalRowReferences": [
+        {
+          "id": 92,
+          "pdfPage": 79
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003110023",
+      "sourceCodebookLines": [
+        1774,
+        1776
+      ],
+      "townNameAsPrinted": "新屋鄉",
+      "villageNameAsPrinted": "望間村",
+      "ballotVotes": [
+        221,
+        32,
+        448
+      ],
+      "turnout": {
+        "electorate": 1478,
+        "ballots": 705,
+        "valid": 701,
+        "invalid": 4
+      },
+      "originalRowReferences": [
+        {
+          "id": 93,
+          "pdfPage": 79
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003110021",
+      "sourceCodebookLines": [
+        1772,
+        1774
+      ],
+      "townNameAsPrinted": "新屋鄉",
+      "villageNameAsPrinted": "後庄村",
+      "ballotVotes": [
+        174,
+        16,
+        241
+      ],
+      "turnout": {
+        "electorate": 1048,
+        "ballots": 432,
+        "valid": 431,
+        "invalid": 1
+      },
+      "originalRowReferences": [
+        {
+          "id": 94,
+          "pdfPage": 79
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003110019",
+      "sourceCodebookLines": [
+        1770,
+        1772
+      ],
+      "townNameAsPrinted": "新屋鄉",
+      "villageNameAsPrinted": "蚵間村",
+      "ballotVotes": [
+        90,
+        5,
+        228
+      ],
+      "turnout": {
+        "electorate": 851,
+        "ballots": 323,
+        "valid": 323,
+        "invalid": 0
+      },
+      "originalRowReferences": [
+        {
+          "id": 95,
+          "pdfPage": 79
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003110018",
+      "sourceCodebookLines": [
+        1769,
+        1771
+      ],
+      "townNameAsPrinted": "新屋鄉",
+      "villageNameAsPrinted": "深圳村",
+      "ballotVotes": [
+        96,
+        3,
+        163
+      ],
+      "turnout": {
+        "electorate": 631,
+        "ballots": 262,
+        "valid": 262,
+        "invalid": 0
+      },
+      "originalRowReferences": [
+        {
+          "id": 96,
+          "pdfPage": 79
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003110017",
+      "sourceCodebookLines": [
+        1768,
+        1770
+      ],
+      "townNameAsPrinted": "新屋鄉",
+      "villageNameAsPrinted": "笨港村",
+      "ballotVotes": [
+        163,
+        12,
+        288
+      ],
+      "turnout": {
+        "electorate": 1005,
+        "ballots": 467,
+        "valid": 463,
+        "invalid": 4
+      },
+      "originalRowReferences": [
+        {
+          "id": 98,
+          "pdfPage": 80
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003110016",
+      "sourceCodebookLines": [
+        1767,
+        1769
+      ],
+      "townNameAsPrinted": "新屋鄉",
+      "villageNameAsPrinted": "永安村",
+      "ballotVotes": [
+        361,
+        23,
+        722
+      ],
+      "turnout": {
+        "electorate": 2189,
+        "ballots": 1114,
+        "valid": 1106,
+        "invalid": 8
+      },
+      "originalRowReferences": [
+        {
+          "id": 99,
+          "pdfPage": 80
+        },
+        {
+          "id": 100,
+          "pdfPage": 80
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003110015",
+      "sourceCodebookLines": [
+        1766,
+        1768
+      ],
+      "townNameAsPrinted": "新屋鄉",
+      "villageNameAsPrinted": "永興村",
+      "ballotVotes": [
+        96,
+        11,
+        298
+      ],
+      "turnout": {
+        "electorate": 919,
+        "ballots": 406,
+        "valid": 405,
+        "invalid": 1
+      },
+      "originalRowReferences": [
+        {
+          "id": 101,
+          "pdfPage": 80
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003110011",
+      "sourceCodebookLines": [
+        1762,
+        1764
+      ],
+      "townNameAsPrinted": "新屋鄉",
+      "villageNameAsPrinted": "下埔村",
+      "ballotVotes": [
+        95,
+        4,
+        211
+      ],
+      "turnout": {
+        "electorate": 672,
+        "ballots": 312,
+        "valid": 310,
+        "invalid": 2
+      },
+      "originalRowReferences": [
+        {
+          "id": 102,
+          "pdfPage": 80
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003110013",
+      "sourceCodebookLines": [
+        1764,
+        1766
+      ],
+      "townNameAsPrinted": "新屋鄉",
+      "villageNameAsPrinted": "石牌村",
+      "ballotVotes": [
+        136,
+        9,
+        252
+      ],
+      "turnout": {
+        "electorate": 811,
+        "ballots": 399,
+        "valid": 397,
+        "invalid": 2
+      },
+      "originalRowReferences": [
+        {
+          "id": 103,
+          "pdfPage": 80
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003110012",
+      "sourceCodebookLines": [
+        1763,
+        1765
+      ],
+      "townNameAsPrinted": "新屋鄉",
+      "villageNameAsPrinted": "下田村",
+      "ballotVotes": [
+        196,
+        15,
+        495
+      ],
+      "turnout": {
+        "electorate": 1613,
+        "ballots": 711,
+        "valid": 706,
+        "invalid": 5
+      },
+      "originalRowReferences": [
+        {
+          "id": 104,
+          "pdfPage": 80
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003110014",
+      "sourceCodebookLines": [
+        1765,
+        1767
+      ],
+      "townNameAsPrinted": "新屋鄉",
+      "villageNameAsPrinted": "赤欄村",
+      "ballotVotes": [
+        207,
+        9,
+        251
+      ],
+      "turnout": {
+        "electorate": 1124,
+        "ballots": 469,
+        "valid": 467,
+        "invalid": 2
+      },
+      "originalRowReferences": [
+        {
+          "id": 105,
+          "pdfPage": 80
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003040018",
+      "sourceCodebookLines": [
+        1529,
+        1532
+      ],
+      "townNameAsPrinted": "楊梅鎮",
+      "villageNameAsPrinted": "仁美里",
+      "ballotVotes": [
+        727,
+        23,
+        739
+      ],
+      "turnout": {
+        "electorate": 3721,
+        "ballots": 1495,
+        "valid": 1489,
+        "invalid": 6
+      },
+      "originalRowReferences": [
+        {
+          "id": 106,
+          "pdfPage": 80
+        },
+        {
+          "id": 107,
+          "pdfPage": 80
+        },
+        {
+          "id": 108,
+          "pdfPage": 80
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003040011",
+      "sourceCodebookLines": [
+        1522,
+        1525
+      ],
+      "townNameAsPrinted": "楊梅鎮",
+      "villageNameAsPrinted": "埔心里",
+      "ballotVotes": [
+        257,
+        3,
+        443
+      ],
+      "turnout": {
+        "electorate": 1441,
+        "ballots": 704,
+        "valid": 703,
+        "invalid": 1
+      },
+      "originalRowReferences": [
+        {
+          "id": 109,
+          "pdfPage": 80
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003040019",
+      "sourceCodebookLines": [
+        1530,
+        1533
+      ],
+      "townNameAsPrinted": "楊梅鎮",
+      "villageNameAsPrinted": "光華里",
+      "ballotVotes": [
+        765,
+        7,
+        527
+      ],
+      "turnout": {
+        "electorate": 2934,
+        "ballots": 1305,
+        "valid": 1299,
+        "invalid": 6
+      },
+      "originalRowReferences": [
+        {
+          "id": 110,
+          "pdfPage": 80
+        },
+        {
+          "id": 111,
+          "pdfPage": 80
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003040012",
+      "sourceCodebookLines": [
+        1523,
+        1526
+      ],
+      "townNameAsPrinted": "楊梅鎮",
+      "villageNameAsPrinted": "金龍里",
+      "ballotVotes": [
+        262,
+        2,
+        24
+      ],
+      "turnout": {
+        "electorate": 587,
+        "ballots": 288,
+        "valid": 288,
+        "invalid": 0
+      },
+      "originalRowReferences": [
+        {
+          "id": 112,
+          "pdfPage": 80
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003040014",
+      "sourceCodebookLines": [
+        1525,
+        1528
+      ],
+      "townNameAsPrinted": "楊梅鎮",
+      "villageNameAsPrinted": "四維里",
+      "ballotVotes": [
+        503,
+        12,
+        395
+      ],
+      "turnout": {
+        "electorate": 2962,
+        "ballots": 912,
+        "valid": 910,
+        "invalid": 2
+      },
+      "originalRowReferences": [
+        {
+          "id": 113,
+          "pdfPage": 80
+        },
+        {
+          "id": 114,
+          "pdfPage": 80
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003040035",
+      "sourceCodebookLines": [
+        1546,
+        1549
+      ],
+      "townNameAsPrinted": "楊梅鎮",
+      "villageNameAsPrinted": "永平里",
+      "ballotVotes": [
+        225,
+        5,
+        245
+      ],
+      "turnout": {
+        "electorate": 1463,
+        "ballots": 476,
+        "valid": 475,
+        "invalid": 1
+      },
+      "originalRowReferences": [
+        {
+          "id": 115,
+          "pdfPage": 80
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003040013",
+      "sourceCodebookLines": [
+        1524,
+        1527
+      ],
+      "townNameAsPrinted": "楊梅鎮",
+      "villageNameAsPrinted": "瑞塘里",
+      "ballotVotes": [
+        702,
+        15,
+        858
+      ],
+      "turnout": {
+        "electorate": 4297,
+        "ballots": 1581,
+        "valid": 1575,
+        "invalid": 6
+      },
+      "originalRowReferences": [
+        {
+          "id": 116,
+          "pdfPage": 80
+        },
+        {
+          "id": 117,
+          "pdfPage": 80
+        },
+        {
+          "id": 118,
+          "pdfPage": 80
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003040034",
+      "sourceCodebookLines": [
+        1545,
+        1548
+      ],
+      "townNameAsPrinted": "楊梅鎮",
+      "villageNameAsPrinted": "瑞坪里",
+      "ballotVotes": [
+        602,
+        11,
+        417
+      ],
+      "turnout": {
+        "electorate": 3364,
+        "ballots": 1037,
+        "valid": 1030,
+        "invalid": 7
+      },
+      "originalRowReferences": [
+        {
+          "id": 119,
+          "pdfPage": 80
+        },
+        {
+          "id": 120,
+          "pdfPage": 80
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003040027",
+      "sourceCodebookLines": [
+        1538,
+        1541
+      ],
+      "townNameAsPrinted": "楊梅鎮",
+      "villageNameAsPrinted": "楊明里",
+      "ballotVotes": [
+        566,
+        14,
+        494
+      ],
+      "turnout": {
+        "electorate": 3207,
+        "ballots": 1080,
+        "valid": 1074,
+        "invalid": 6
+      },
+      "originalRowReferences": [
+        {
+          "id": 126,
+          "pdfPage": 80
+        },
+        {
+          "id": 127,
+          "pdfPage": 80
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003040010",
+      "sourceCodebookLines": [
+        1521,
+        1524
+      ],
+      "townNameAsPrinted": "楊梅鎮",
+      "villageNameAsPrinted": "大同里",
+      "ballotVotes": [
+        628,
+        4,
+        534
+      ],
+      "turnout": {
+        "electorate": 2919,
+        "ballots": 1171,
+        "valid": 1166,
+        "invalid": 5
+      },
+      "originalRowReferences": [
+        {
+          "id": 131,
+          "pdfPage": 80
+        },
+        {
+          "id": 132,
+          "pdfPage": 80
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003040026",
+      "sourceCodebookLines": [
+        1537,
+        1540
+      ],
+      "townNameAsPrinted": "楊梅鎮",
+      "villageNameAsPrinted": "中山里",
+      "ballotVotes": [
+        450,
+        6,
+        369
+      ],
+      "turnout": {
+        "electorate": 2352,
+        "ballots": 827,
+        "valid": 825,
+        "invalid": 2
+      },
+      "originalRowReferences": [
+        {
+          "id": 133,
+          "pdfPage": 80
+        },
+        {
+          "id": 134,
+          "pdfPage": 81
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003040001",
+      "sourceCodebookLines": [
+        1512,
+        1515
+      ],
+      "townNameAsPrinted": "楊梅鎮",
+      "villageNameAsPrinted": "楊梅里",
+      "ballotVotes": [
+        757,
+        16,
+        662
+      ],
+      "turnout": {
+        "electorate": 3167,
+        "ballots": 1439,
+        "valid": 1435,
+        "invalid": 4
+      },
+      "originalRowReferences": [
+        {
+          "id": 135,
+          "pdfPage": 81
+        },
+        {
+          "id": 136,
+          "pdfPage": 81
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003040002",
+      "sourceCodebookLines": [
+        1513,
+        1516
+      ],
+      "townNameAsPrinted": "楊梅鎮",
+      "villageNameAsPrinted": "楊江里",
+      "ballotVotes": [
+        262,
+        3,
+        266
+      ],
+      "turnout": {
+        "electorate": 1126,
+        "ballots": 532,
+        "valid": 531,
+        "invalid": 1
+      },
+      "originalRowReferences": [
+        {
+          "id": 137,
+          "pdfPage": 81
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003040009",
+      "sourceCodebookLines": [
+        1520,
+        1523
+      ],
+      "townNameAsPrinted": "楊梅鎮",
+      "villageNameAsPrinted": "梅新里",
+      "ballotVotes": [
+        321,
+        8,
+        301
+      ],
+      "turnout": {
+        "electorate": 1553,
+        "ballots": 633,
+        "valid": 630,
+        "invalid": 3
+      },
+      "originalRowReferences": [
+        {
+          "id": 138,
+          "pdfPage": 81
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003040003",
+      "sourceCodebookLines": [
+        1514,
+        1517
+      ],
+      "townNameAsPrinted": "楊梅鎮",
+      "villageNameAsPrinted": "紅梅里",
+      "ballotVotes": [
+        429,
+        18,
+        453
+      ],
+      "turnout": {
+        "electorate": 2031,
+        "ballots": 906,
+        "valid": 900,
+        "invalid": 6
+      },
+      "originalRowReferences": [
+        {
+          "id": 139,
+          "pdfPage": 81
+        },
+        {
+          "id": 140,
+          "pdfPage": 81
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003040004",
+      "sourceCodebookLines": [
+        1515,
+        1518
+      ],
+      "townNameAsPrinted": "楊梅鎮",
+      "villageNameAsPrinted": "永寧里",
+      "ballotVotes": [
+        810,
+        21,
+        884
+      ],
+      "turnout": {
+        "electorate": 4742,
+        "ballots": 1728,
+        "valid": 1715,
+        "invalid": 13
+      },
+      "originalRowReferences": [
+        {
+          "id": 141,
+          "pdfPage": 81
+        },
+        {
+          "id": 142,
+          "pdfPage": 81
+        },
+        {
+          "id": 143,
+          "pdfPage": 81
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003040005",
+      "sourceCodebookLines": [
+        1516,
+        1519
+      ],
+      "townNameAsPrinted": "楊梅鎮",
+      "villageNameAsPrinted": "大平里",
+      "ballotVotes": [
+        622,
+        14,
+        600
+      ],
+      "turnout": {
+        "electorate": 2981,
+        "ballots": 1244,
+        "valid": 1236,
+        "invalid": 8
+      },
+      "originalRowReferences": [
+        {
+          "id": 144,
+          "pdfPage": 81
+        },
+        {
+          "id": 145,
+          "pdfPage": 81
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003040030",
+      "sourceCodebookLines": [
+        1541,
+        1544
+      ],
+      "townNameAsPrinted": "楊梅鎮",
+      "villageNameAsPrinted": "秀才里",
+      "ballotVotes": [
+        550,
+        18,
+        630
+      ],
+      "turnout": {
+        "electorate": 2972,
+        "ballots": 1209,
+        "valid": 1198,
+        "invalid": 11
+      },
+      "originalRowReferences": [
+        {
+          "id": 146,
+          "pdfPage": 81
+        },
+        {
+          "id": 147,
+          "pdfPage": 81
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003040006",
+      "sourceCodebookLines": [
+        1517,
+        1520
+      ],
+      "townNameAsPrinted": "楊梅鎮",
+      "villageNameAsPrinted": "東流里",
+      "ballotVotes": [
+        332,
+        17,
+        559
+      ],
+      "turnout": {
+        "electorate": 2436,
+        "ballots": 912,
+        "valid": 908,
+        "invalid": 4
+      },
+      "originalRowReferences": [
+        {
+          "id": 148,
+          "pdfPage": 81
+        },
+        {
+          "id": 149,
+          "pdfPage": 81
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003040021",
+      "sourceCodebookLines": [
+        1532,
+        1535
+      ],
+      "townNameAsPrinted": "楊梅鎮",
+      "villageNameAsPrinted": "豐野里",
+      "ballotVotes": [
+        553,
+        47,
+        675
+      ],
+      "turnout": {
+        "electorate": 3208,
+        "ballots": 1278,
+        "valid": 1275,
+        "invalid": 3
+      },
+      "originalRowReferences": [
+        {
+          "id": 150,
+          "pdfPage": 81
+        },
+        {
+          "id": 151,
+          "pdfPage": 81
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003040022",
+      "sourceCodebookLines": [
+        1533,
+        1536
+      ],
+      "townNameAsPrinted": "楊梅鎮",
+      "villageNameAsPrinted": "員本里",
+      "ballotVotes": [
+        254,
+        21,
+        505
+      ],
+      "turnout": {
+        "electorate": 2014,
+        "ballots": 789,
+        "valid": 780,
+        "invalid": 9
+      },
+      "originalRowReferences": [
+        {
+          "id": 155,
+          "pdfPage": 81
+        },
+        {
+          "id": 156,
+          "pdfPage": 81
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003040025",
+      "sourceCodebookLines": [
+        1536,
+        1539
+      ],
+      "townNameAsPrinted": "楊梅鎮",
+      "villageNameAsPrinted": "上湖里",
+      "ballotVotes": [
+        416,
+        19,
+        662
+      ],
+      "turnout": {
+        "electorate": 3708,
+        "ballots": 1106,
+        "valid": 1097,
+        "invalid": 9
+      },
+      "originalRowReferences": [
+        {
+          "id": 159,
+          "pdfPage": 81
+        },
+        {
+          "id": 160,
+          "pdfPage": 81
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003040008",
+      "sourceCodebookLines": [
+        1519,
+        1522
+      ],
+      "townNameAsPrinted": "楊梅鎮",
+      "villageNameAsPrinted": "上田里",
+      "ballotVotes": [
+        290,
+        15,
+        569
+      ],
+      "turnout": {
+        "electorate": 2258,
+        "ballots": 879,
+        "valid": 874,
+        "invalid": 5
+      },
+      "originalRowReferences": [
+        {
+          "id": 161,
+          "pdfPage": 81
+        },
+        {
+          "id": 162,
+          "pdfPage": 81
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003040031",
+      "sourceCodebookLines": [
+        1542,
+        1545
+      ],
+      "townNameAsPrinted": "楊梅鎮",
+      "villageNameAsPrinted": "青山里",
+      "ballotVotes": [
+        293,
+        11,
+        252
+      ],
+      "turnout": {
+        "electorate": 2309,
+        "ballots": 560,
+        "valid": 556,
+        "invalid": 4
+      },
+      "originalRowReferences": [
+        {
+          "id": 166,
+          "pdfPage": 81
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003040017",
+      "sourceCodebookLines": [
+        1528,
+        1531
+      ],
+      "townNameAsPrinted": "楊梅鎮",
+      "villageNameAsPrinted": "高榮里",
+      "ballotVotes": [
+        316,
+        12,
+        603
+      ],
+      "turnout": {
+        "electorate": 2393,
+        "ballots": 932,
+        "valid": 931,
+        "invalid": 1
+      },
+      "originalRowReferences": [
+        {
+          "id": 167,
+          "pdfPage": 81
+        },
+        {
+          "id": 168,
+          "pdfPage": 81
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003040033",
+      "sourceCodebookLines": [
+        1544,
+        1547
+      ],
+      "townNameAsPrinted": "楊梅鎮",
+      "villageNameAsPrinted": "雙榮里",
+      "ballotVotes": [
+        388,
+        15,
+        469
+      ],
+      "turnout": {
+        "electorate": 2492,
+        "ballots": 877,
+        "valid": 872,
+        "invalid": 5
+      },
+      "originalRowReferences": [
+        {
+          "id": 169,
+          "pdfPage": 81
+        },
+        {
+          "id": 170,
+          "pdfPage": 81
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003040032",
+      "sourceCodebookLines": [
+        1543,
+        1546
+      ],
+      "townNameAsPrinted": "楊梅鎮",
+      "villageNameAsPrinted": "新榮里",
+      "ballotVotes": [
+        358,
+        24,
+        588
+      ],
+      "turnout": {
+        "electorate": 2756,
+        "ballots": 972,
+        "valid": 970,
+        "invalid": 2
+      },
+      "originalRowReferences": [
+        {
+          "id": 171,
+          "pdfPage": 81
+        },
+        {
+          "id": 172,
+          "pdfPage": 81
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003040007",
+      "sourceCodebookLines": [
+        1518,
+        1521
+      ],
+      "townNameAsPrinted": "楊梅鎮",
+      "villageNameAsPrinted": "水美里",
+      "ballotVotes": [
+        615,
+        31,
+        751
+      ],
+      "turnout": {
+        "electorate": 3568,
+        "ballots": 1402,
+        "valid": 1397,
+        "invalid": 5
+      },
+      "originalRowReferences": [
+        {
+          "id": 173,
+          "pdfPage": 82
+        },
+        {
+          "id": 174,
+          "pdfPage": 82
+        },
+        {
+          "id": 175,
+          "pdfPage": 82
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003040023",
+      "sourceCodebookLines": [
+        1534,
+        1537
+      ],
+      "townNameAsPrinted": "楊梅鎮",
+      "villageNameAsPrinted": "瑞原里",
+      "ballotVotes": [
+        501,
+        37,
+        579
+      ],
+      "turnout": {
+        "electorate": 3403,
+        "ballots": 1121,
+        "valid": 1117,
+        "invalid": 4
+      },
+      "originalRowReferences": [
+        {
+          "id": 176,
+          "pdfPage": 82
+        },
+        {
+          "id": 177,
+          "pdfPage": 82
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003060011",
+      "sourceCodebookLines": [
+        1588,
+        1591
+      ],
+      "codeCrosswalkPage": 7,
+      "townNameAsPrinted": "大園鄉",
+      "villageNameAsPrinted": "菓林村",
+      "ballotVotes": [
+        650,
+        11,
+        1144
+      ],
+      "turnout": {
+        "electorate": 5235,
+        "ballots": 1816,
+        "valid": 1805,
+        "invalid": 11
+      },
+      "originalRowReferences": [
+        {
+          "id": 24,
+          "pdfPage": 77
+        },
+        {
+          "id": 25,
+          "pdfPage": 77
+        },
+        {
+          "id": 26,
+          "pdfPage": 78
+        }
+      ]
+    },
+    {
+      "historicalVillageCode": "10003110020",
+      "sourceCodebookLines": [
+        1771,
+        1773
+      ],
+      "codeCrosswalkPage": 12,
+      "townNameAsPrinted": "新屋鄉",
+      "villageNameAsPrinted": "槺榔村",
+      "ballotVotes": [
+        134,
+        13,
+        294
+      ],
+      "turnout": {
+        "electorate": 1039,
+        "ballots": 442,
+        "valid": 441,
+        "invalid": 1
+      },
+      "originalRowReferences": [
+        {
+          "id": 97,
+          "pdfPage": 79
+        }
+      ]
+    }
+  ],
+  "held": [
+    {
+      "townNameAsPrinted": "楊梅鎮",
+      "villageNameAsPrinted": "梅溪里",
+      "ballotVotes": [
+        567,
+        21,
+        571
+      ],
+      "turnout": {
+        "electorate": 4173,
+        "ballots": 1164,
+        "valid": 1159,
+        "invalid": 5
+      },
+      "originalRowReferences": [
+        {
+          "id": 121,
+          "pdfPage": 80
+        },
+        {
+          "id": 122,
+          "pdfPage": 80
+        }
+      ],
+      "reason": "The old label alone does not establish allocation after the effective split"
+    },
+    {
+      "townNameAsPrinted": "楊梅鎮",
+      "villageNameAsPrinted": "金溪里",
+      "ballotVotes": [
+        734,
+        7,
+        543
+      ],
+      "turnout": {
+        "electorate": 4720,
+        "ballots": 1286,
+        "valid": 1284,
+        "invalid": 2
+      },
+      "originalRowReferences": [
+        {
+          "id": 123,
+          "pdfPage": 80
+        },
+        {
+          "id": 124,
+          "pdfPage": 80
+        },
+        {
+          "id": 125,
+          "pdfPage": 80
+        }
+      ],
+      "reason": "The old label alone does not establish allocation after the effective split"
+    },
+    {
+      "townNameAsPrinted": "楊梅鎮",
+      "villageNameAsPrinted": "裕成里",
+      "ballotVotes": [
+        802,
+        12,
+        441
+      ],
+      "turnout": {
+        "electorate": 4051,
+        "ballots": 1260,
+        "valid": 1255,
+        "invalid": 5
+      },
+      "originalRowReferences": [
+        {
+          "id": 128,
+          "pdfPage": 80
+        },
+        {
+          "id": 129,
+          "pdfPage": 80
+        },
+        {
+          "id": 130,
+          "pdfPage": 80
+        }
+      ],
+      "reason": "The old label alone does not establish allocation after the effective split"
+    },
+    {
+      "townNameAsPrinted": "楊梅鎮",
+      "villageNameAsPrinted": "富岡里",
+      "ballotVotes": [
+        693,
+        34,
+        830
+      ],
+      "turnout": {
+        "electorate": 4180,
+        "ballots": 1562,
+        "valid": 1557,
+        "invalid": 5
+      },
+      "originalRowReferences": [
+        {
+          "id": 152,
+          "pdfPage": 81
+        },
+        {
+          "id": 153,
+          "pdfPage": 81
+        },
+        {
+          "id": 154,
+          "pdfPage": 81
+        }
+      ],
+      "reason": "The old label alone does not establish allocation after the effective split"
+    },
+    {
+      "townNameAsPrinted": "楊梅鎮",
+      "villageNameAsPrinted": "三湖里",
+      "ballotVotes": [
+        523,
+        18,
+        685
+      ],
+      "turnout": {
+        "electorate": 3885,
+        "ballots": 1229,
+        "valid": 1226,
+        "invalid": 3
+      },
+      "originalRowReferences": [
+        {
+          "id": 157,
+          "pdfPage": 81
+        },
+        {
+          "id": 158,
+          "pdfPage": 81
+        }
+      ],
+      "reason": "The old label alone does not establish allocation after the effective split"
+    },
+    {
+      "townNameAsPrinted": "楊梅鎮",
+      "villageNameAsPrinted": "高山里",
+      "ballotVotes": [
+        755,
+        16,
+        867
+      ],
+      "turnout": {
+        "electorate": 5007,
+        "ballots": 1644,
+        "valid": 1638,
+        "invalid": 6
+      },
+      "originalRowReferences": [
+        {
+          "id": 163,
+          "pdfPage": 81
+        },
+        {
+          "id": 164,
+          "pdfPage": 81
+        },
+        {
+          "id": 165,
+          "pdfPage": 81
+        }
+      ],
+      "reason": "The old label alone does not establish allocation after the effective split"
+    }
+  ],
+  "glyphEvidence": [
+    {
+      "observedPrinted": "菓林村",
+      "codeCandidate": "10003060011",
+      "decoding": "historical label verified against official pre/post municipality code crosswalk and two original encoded rosters",
+      "originalNameHex": "99d9aa4ca7f8",
+      "lines": [
+        1588,
+        1591
+      ],
+      "officialCrosswalkPage": 7,
+      "modernCode": "68000060011"
+    },
+    {
+      "observedPrinted": "槺榔村",
+      "codeCandidate": "10003110020",
+      "decoding": "historical label verified against official pre/post municipality code crosswalk and two original encoded rosters",
+      "originalNameHex": "9ef5b77da7f8",
+      "lines": [
+        1771,
+        1773
+      ],
+      "officialCrosswalkPage": 12,
+      "modernCode": "68000110020"
+    }
+  ],
+  "independentOfficialReplay": {
+    "exactRows": 177,
+    "pages": [
+      77,
+      78,
+      79,
+      80,
+      81,
+      82
+    ],
+    "fields": "station label, all candidate votes and printed statistical controls",
+    "mismatches": 0,
+    "script": "scripts/replay_taoyuan_2010_d2_official_form8.py"
+  },
+  "glyphAuthority": {
+    "agency": "內政部",
+    "title": "改制後桃園市－區里名稱及代碼之改制前後對照表",
+    "url": "https://ws.moi.gov.tw/Download.ashx?icon=.pdf&n=KDEwNTA3MTLmm7TmlrAp5qGD5ZyS5biCLeWNgOmHjOWQjeeoseS7o%2BeivOaUueWItuWJjeW%2BjOWwjeeFp%2BihqC5wZGY%3D&u=LzAwMS9VcGxvYWQvT2xkRmlsZS9zaXRlX25vZGVfZmlsZS80NDYyLygxMDUwNzEy5pu05pawKeahg%2BWckuW4gi3ljYDph4zlkI3nqLHku6PnorzmlLnliLbliY3lvozlsI3nhafooagucGRm",
+    "sha256": "8d6462b2349bd50e8e69125b6dc697010e5f9c4e9208fd27bdd52ee660cedcc1",
+    "usage": "Printed names paired to administrative codes only; not evidence of unchanged historical geometry."
+  },
+  "candidateCounts": {
+    "villages": 93,
+    "voteCells": 279,
+    "statisticsFields": 372
+  }
+}
