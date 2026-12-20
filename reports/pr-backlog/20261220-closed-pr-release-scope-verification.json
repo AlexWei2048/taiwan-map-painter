@@ -1,0 +1,1268 @@
+{
+  "base": "d4ee98044f8e0d49bbc70fd807a4bbbfdf90b2a4",
+  "receiptScope": "closureApproved and verified data receipts with closed unmerged exact research head",
+  "candidateCount": 82,
+  "prRead": 82,
+  "closedExact": 82,
+  "confirmedReleaseScopes": 82,
+  "checkedRunCount": 55,
+  "confirmed": [
+    {
+      "id": 86,
+      "head": "e5fe8a82bddbad9b2489a2cb63e18052e4bfb85c",
+      "branch": "research/1996-assembly-keelung-hsinchu-bulletins-e5fe8a8",
+      "closedAt": "2026-12-17T19:55:35Z",
+      "release": 1026,
+      "verify": 50136029445,
+      "merge": "98549263a7d287a3e6a77dfb4a8bb82680db68e2",
+      "productionDependencies": [
+        "sources/history-expansion/national-assembly-1996-regional-raw-reconciled.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": 0
+    },
+    {
+      "id": 125,
+      "head": "9bd5e8318afba43c0a54e9a2a44850caecf58724",
+      "branch": "research/kinmen-1990-1992-township-9bd5e83",
+      "closedAt": "2026-12-17T09:49:09Z",
+      "release": 958,
+      "verify": 49498803315,
+      "merge": "2c396d394eab4ea375094b10cec26cb37dc7d641",
+      "productionDependencies": [
+        "assets/history-by-elections.json",
+        "sources/history-expansion/research/1990-1992-kinmen-township-returns/evidence.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": null
+    },
+    {
+      "id": 127,
+      "head": "db536eed398b3e13e0a8b1af096b9a2c5ee4ee0f",
+      "branch": "research/lienchiang-1990-township-returns-db536ee",
+      "closedAt": "2026-12-17T09:49:21Z",
+      "release": 958,
+      "verify": 49498803315,
+      "merge": "2c396d394eab4ea375094b10cec26cb37dc7d641",
+      "productionDependencies": [
+        "sources/history-expansion/research/1990-lienchiang-township-returns/evidence.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": null
+    },
+    {
+      "id": 131,
+      "head": "7968bcef4890b22649278130668b78331ce25d54",
+      "branch": "research/2005-lienchiang-list-and-pfp-7968bce",
+      "closedAt": "2026-12-17T09:23:21Z",
+      "release": 958,
+      "verify": 49498803315,
+      "merge": "2c396d394eab4ea375094b10cec26cb37dc7d641",
+      "productionDependencies": [
+        "assets/history-national-assembly-2005.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": null
+    },
+    {
+      "id": 159,
+      "head": "46d01b08ce061b6c0f74145e2de326e3e5bfadf1",
+      "branch": "research/1994-taipei-council-ballot-accounting-5bf117f",
+      "closedAt": "2026-12-19T11:21:27Z",
+      "release": 1058,
+      "verify": 50273748917,
+      "merge": "73c2a44079757f4d220895366e4a7aef64381e56",
+      "productionDependencies": [
+        "assets/history-local-1994-council.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": 0
+    },
+    {
+      "id": 165,
+      "head": "ed2f85fd23d07810e424039c4c60a67ae85cf1c6",
+      "branch": "research/1991-assembly-original-slate-ed2f85f",
+      "closedAt": "2026-12-17T20:19:37Z",
+      "release": 1027,
+      "verify": 50141513785,
+      "merge": "47aa5505c5402479362ed50165beff8a96f97165",
+      "productionDependencies": [
+        "sources/history-expansion/national-assembly-1991-list-text-review.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": 0
+    },
+    {
+      "id": 166,
+      "head": "06f8b1fd3bba35d3087d5daff427d25c6b845399",
+      "branch": "research/1991-assembly-national-slate-completion-06f8b1f",
+      "closedAt": "2026-12-17T20:19:49Z",
+      "release": 1027,
+      "verify": 50141513785,
+      "merge": "47aa5505c5402479362ed50165beff8a96f97165",
+      "productionDependencies": [
+        "sources/history-expansion/national-assembly-1991-list-text-review.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": 0
+    },
+    {
+      "id": 171,
+      "head": "af2627b2b5d8f8cfdc007193687d729276aaf805",
+      "branch": "research/1993-assembly-taichung-d3-by-election-ccb0dec",
+      "closedAt": "2026-12-19T00:04:19Z",
+      "release": 996,
+      "verify": 49979585391,
+      "merge": "8418219620c8a9c4c5756208f3219392d217c6b0",
+      "productionDependencies": [
+        "sources/history-expansion/national-assembly-by-elections-staging.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": 0
+    },
+    {
+      "id": 176,
+      "head": "62f75db416c1af5d9c95cb56f47ae2fa4d73cbbf",
+      "branch": "research/1989-legislative-bulletins-2885d2b",
+      "closedAt": "2026-12-19T15:05:12Z",
+      "release": 1117,
+      "verify": 50500574299,
+      "merge": "af411d251e54ee6c5e8f760992a7953ebc59b40e",
+      "productionDependencies": [
+        "assets/legislative-1989-bulletin-metadata-176.json",
+        "sources/history-expansion/legislative-1989-secondary-staging.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": null
+    },
+    {
+      "id": 184,
+      "head": "45b1903504d15e2e7cf722c7736df3b1975db03f",
+      "branch": "research/1994-kaohsiung-town-accounting-c5ddc71",
+      "closedAt": "2026-12-19T06:29:08Z",
+      "release": 1059,
+      "verify": 50277196891,
+      "merge": "633eb44f9ae46ec707afc8f5502931ee3faf20d8",
+      "productionDependencies": [
+        "sources/history-1994-township.json",
+        "assets/history-local-1994.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": 0
+    },
+    {
+      "id": 189,
+      "head": "b98b0bcba0ab49fee3e0d1b8e8b548106ee0a543",
+      "branch": "research/1996-assembly-list-bulletin-p2-92c485c",
+      "closedAt": "2026-12-17T11:18:21Z",
+      "release": 1008,
+      "verify": 50036531126,
+      "merge": "ec318000260a770b83f40e97db39dbb2769dbfb3",
+      "productionDependencies": [
+        "sources/history-expansion/national-assembly-1996-list-roster-staging.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": null
+    },
+    {
+      "id": 190,
+      "head": "13c01821f64b147e2101f4830b2facc1438aacc9",
+      "branch": "research/1996-assembly-list-bulletin-p1-13c0182",
+      "closedAt": "2026-12-17T11:18:31Z",
+      "release": 1008,
+      "verify": 50036531126,
+      "merge": "ec318000260a770b83f40e97db39dbb2769dbfb3",
+      "productionDependencies": [
+        "sources/history-expansion/national-assembly-1996-list-roster-staging.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": null
+    },
+    {
+      "id": 286,
+      "head": "14544c78b6029f5923baf875cb969fe1ce8afe51",
+      "branch": "research/1996-assembly-taichung-roster-scope-5618941",
+      "closedAt": "2026-12-17T17:14:56Z",
+      "release": 1010,
+      "verify": 50042630689,
+      "merge": "c1a443171cb19f8717f1c1c6d11966c0617f1ff7",
+      "productionDependencies": [
+        "sources/history-expansion/national-assembly-1996-regional-raw-reconciled.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": 0
+    },
+    {
+      "id": 301,
+      "head": "f948b4184c420e69810c624fcdf40c05824dc0b4",
+      "branch": "research/1989-kaohsiung-legislative-returns-f948b41",
+      "closedAt": "2026-12-17T15:20:47Z",
+      "release": 968,
+      "verify": 49530346948,
+      "merge": "ac439afbc57e48e61079cd35eed1ddc3e48176a9",
+      "productionDependencies": [
+        "sources/history-expansion/legislative-1989-secondary-staging.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": null
+    },
+    {
+      "id": 314,
+      "head": "9fbd0adfba5c6a5c70ceaeeb9a01b014ba34a0ad",
+      "branch": "research/2010-taoyuan-taichung-precinct-returns-b36a3e6",
+      "closedAt": "2026-12-17T15:21:00Z",
+      "release": 967,
+      "verify": 49526117677,
+      "merge": "be4315cd4097d9183b57b0d6af0ab0f1e3f6a853",
+      "productionDependencies": [
+        "assets/history-by-elections.json",
+        "sources/history-by-election-gazette-returns.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": null
+    },
+    {
+      "id": 343,
+      "head": "3a9081028c74eb7e972dcec5f3827f1b0899f979",
+      "branch": "research/1994-provincial-final-nine-rosters",
+      "closedAt": "2026-12-18T22:04:41Z",
+      "release": 1079,
+      "verify": 50387844204,
+      "merge": "f9e3e8d1eac6ce57606a0424610f4203df708fcd",
+      "productionDependencies": [
+        "assets/history-provincial-council-1994-adjudications.json",
+        "assets/history-provincial-council-1994.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": 0
+    },
+    {
+      "id": 345,
+      "head": "a0b5e6354e5de0809aceff72165acd83a21b5981",
+      "branch": "research/1996-assembly-taipei-county-original-towns",
+      "closedAt": "2026-12-17T17:15:08Z",
+      "release": 1011,
+      "verify": 50045221868,
+      "merge": "63c7474244bde99b80b71ca4bc3cd49e8a5ef81f",
+      "productionDependencies": [
+        "sources/history-expansion/national-assembly-1996-regional-raw-reconciled.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": 0
+    },
+    {
+      "id": 383,
+      "head": "52fd04104223afdf100407c2308f8c6551d1ad79",
+      "branch": "research/2020-taichung-four-ballots-20261207",
+      "closedAt": "2026-12-17T15:20:36Z",
+      "release": 968,
+      "verify": 49530346948,
+      "merge": "ac439afbc57e48e61079cd35eed1ddc3e48176a9",
+      "productionDependencies": [
+        "assets/history-legislative-2020.json",
+        "assets/history-legislative-turnout-2020.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": null
+    },
+    {
+      "id": 396,
+      "head": "e82d30ac62682fd8825cc421f6de516abe91e32c",
+      "branch": "research/1994-lienchiang-council-d1-incumbency-identity",
+      "closedAt": "2026-12-17T16:56:34Z",
+      "release": 973,
+      "verify": 49542225756,
+      "merge": "5492ebcde86dfecbeb898411b95123b6ca2f3de1",
+      "productionDependencies": [
+        "assets/history-local-1994-council.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": 0
+    },
+    {
+      "id": 400,
+      "head": "0dc778c7da03eb566722fbee4830edcd49f6449e",
+      "branch": "research/1994-hualien-late-term-incumbency-roll",
+      "closedAt": "2026-12-17T12:49:15Z",
+      "release": 1006,
+      "verify": 50030025079,
+      "merge": "3061694b8acb29ef48299add83a08fce18fb9c2d",
+      "productionDependencies": [
+        "assets/history-local-1994-council.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": null
+    },
+    {
+      "id": 403,
+      "head": "96f47cc7f4910d23ba352d9c0c57d6357127fb23",
+      "branch": "research/1994-taoyuan-council-prior-incumbency",
+      "closedAt": "2026-12-18T08:54:54Z",
+      "release": 1052,
+      "verify": 50256461427,
+      "merge": "c76056d3a4beb7723155b0b5826a387e38ffe443",
+      "productionDependencies": [
+        "assets/history-local-1994-council.json",
+        "assets/history-local-council-supplement.json",
+        "assets/history-local-1993.json",
+        "sources/history-1994-changhua-council-profile.json",
+        "assets/history-local-1994.json",
+        "assets/history-local-1998.json",
+        "assets/history-local-2002.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": 0
+    },
+    {
+      "id": 409,
+      "head": "cbc99b41c9926b359f0f7e5dcadf1c21816f4509",
+      "branch": "research/1994-nantou-council-incumbency",
+      "closedAt": "2026-12-17T10:59:05Z",
+      "release": 1006,
+      "verify": 50030025079,
+      "merge": "3061694b8acb29ef48299add83a08fce18fb9c2d",
+      "productionDependencies": [
+        "assets/history-local-1994-council.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": null
+    },
+    {
+      "id": 410,
+      "head": "8e44343fb3352de214746019e904f8a09782b7db",
+      "branch": "research/1994-keelung-council-incumbency",
+      "closedAt": "2026-12-17T10:59:15Z",
+      "release": 1006,
+      "verify": 50030025079,
+      "merge": "3061694b8acb29ef48299add83a08fce18fb9c2d",
+      "productionDependencies": [
+        "assets/history-local-1994-council.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": null
+    },
+    {
+      "id": 411,
+      "head": "f6b3d5e220e22b13e20c7587b49fbcfdb4b09de0",
+      "branch": "research/1994-tainan-city-incumbency",
+      "closedAt": "2026-12-17T10:59:25Z",
+      "release": 1006,
+      "verify": 50030025079,
+      "merge": "3061694b8acb29ef48299add83a08fce18fb9c2d",
+      "productionDependencies": [
+        "assets/history-local-1994-council.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": null
+    },
+    {
+      "id": 418,
+      "head": "8443859f7bc23ce9de52c76026f0c4c4a8f9c5af",
+      "branch": "research/1994-nantou-council-town-turnout",
+      "closedAt": "2026-12-17T16:56:45Z",
+      "release": 966,
+      "verify": 49523014872,
+      "merge": "4b7d8aaa212d3e40be660adb95e8a93f0833afe3",
+      "productionDependencies": [
+        "assets/history-local-1994-council.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": 0
+    },
+    {
+      "id": 454,
+      "head": "af6630faeb243536d19502c4839f54bd94b01fff",
+      "branch": "research/lienchiang-1990-township-returns",
+      "closedAt": "2026-12-17T09:49:33Z",
+      "release": 966,
+      "verify": 49523014872,
+      "merge": "4b7d8aaa212d3e40be660adb95e8a93f0833afe3",
+      "productionDependencies": [
+        "sources/history-expansion/research/1990-lienchiang-township-returns/evidence.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": null
+    },
+    {
+      "id": 456,
+      "head": "c609247a5c4c1dfc6a47cfcd7f462390c62e8555",
+      "branch": "research/lienchiang-1991-assembly-local-returns",
+      "closedAt": "2026-12-17T18:12:36Z",
+      "release": 1001,
+      "verify": 50000159594,
+      "merge": "58f01da938d47c9369473612746312c45a3c7f87",
+      "productionDependencies": [
+        "sources/history-expansion/research/1991-lienchiang-assembly-local-returns/newspaper-replay.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": 0
+    },
+    {
+      "id": 474,
+      "head": "36c05f1ce9aac21e64f45173231d5f378184a001",
+      "branch": "research/1990-nantou-township-yearbook",
+      "closedAt": "2026-12-17T17:34:35Z",
+      "release": 1023,
+      "verify": 50110149078,
+      "merge": "0f40cae16630699f0c043225907d06a425341014",
+      "productionDependencies": [
+        "sources/history-expansion/research/1990-nantou-township-yearbook/evidence.json",
+        "sources/history-1994-township.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": 0
+    },
+    {
+      "id": 476,
+      "head": "6571665c9626647dc6e54c2440f148dfd425b010",
+      "branch": "research/1994-nantou-township-yearbook-turnout",
+      "closedAt": "2026-12-17T17:34:44Z",
+      "release": 1023,
+      "verify": 50110149078,
+      "merge": "0f40cae16630699f0c043225907d06a425341014",
+      "productionDependencies": [
+        "assets/history-local-1994.json",
+        "sources/history-1994-township.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": 0
+    },
+    {
+      "id": 483,
+      "head": "a87501831d18af3d90e3be04f7cd75df04442173",
+      "branch": "research/20261208-yunlin-kouhu-tuku-returns",
+      "closedAt": "2026-12-17T13:24:47Z",
+      "release": 1013,
+      "verify": 50055063433,
+      "merge": "b2cd3e6a5687da1b4abf55ca37a53c815f10cd89",
+      "productionDependencies": [
+        "assets/history-local-1994.json",
+        "sources/history-1994-township.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": null
+    },
+    {
+      "id": 484,
+      "head": "dda9008ed0273b5d72739b9b16f552a5a4c54da6",
+      "branch": "research/1990-1994-yunlin-gukeng-beigang",
+      "closedAt": "2026-12-17T13:24:58Z",
+      "release": 1013,
+      "verify": 50055063433,
+      "merge": "b2cd3e6a5687da1b4abf55ca37a53c815f10cd89",
+      "productionDependencies": [
+        "assets/history-local-1994.json",
+        "sources/history-1994-township.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": null
+    },
+    {
+      "id": 490,
+      "head": "c8927db1e1bd42b0a80d65acba2fe2677e6f1546",
+      "branch": "research/1990-1994-yunlin-lunbei",
+      "closedAt": "2026-12-17T13:25:09Z",
+      "release": 1013,
+      "verify": 50055063433,
+      "merge": "b2cd3e6a5687da1b4abf55ca37a53c815f10cd89",
+      "productionDependencies": [
+        "assets/history-local-1994.json",
+        "sources/history-1994-township.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": null
+    },
+    {
+      "id": 497,
+      "head": "c9525f5459335efa43f4833b34f2d9416beca84f",
+      "branch": "research/1990-1994-taitung-daren-yearbook",
+      "closedAt": "2026-12-17T18:12:46Z",
+      "release": 1024,
+      "verify": 50114040329,
+      "merge": "b40a49fc94ea98b9bb5f72aebff5e7fb7503a0a7",
+      "productionDependencies": [
+        "assets/history-local-1994.json",
+        "assets/history-local-1998.json",
+        "assets/history-by-elections.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": 0
+    },
+    {
+      "id": 557,
+      "head": "8fef776dcf374ad5d49819f74b46c5cb0dcdcf92",
+      "branch": "research/20261209-kinmen1990-incumbency",
+      "closedAt": "2026-12-17T23:19:58Z",
+      "release": 1032,
+      "verify": 50177234091,
+      "merge": "be027a82e13564e24e824f3537cfe2604a34b5c4",
+      "productionDependencies": [
+        "sources/history-expansion/research/1990-1992-kinmen-township-returns/evidence.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": 0
+    },
+    {
+      "id": 570,
+      "head": "5fe4f894a1735f50ee252b25c54efaa35d8e3dcc",
+      "branch": "research/20261209-penghu-1989-baisha-xiyu-returns",
+      "closedAt": "2026-12-18T15:52:02Z",
+      "release": 1070,
+      "verify": 50321798583,
+      "merge": "75635b5a74ef0c2a3a9d094f9500dd737364add3",
+      "productionDependencies": [
+        "assets/historical-election-returns/1989-penghu-legislative-regional-partial.json",
+        "assets/historical-election-returns/1989-penghu-provincial-council-regional-partial.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": 0
+    },
+    {
+      "id": 571,
+      "head": "7741581124062a7e4c92572bad55f1467e5a4a52",
+      "branch": "research/20261209-penghu-1989-huxi-returns",
+      "closedAt": "2026-12-18T15:52:15Z",
+      "release": 1070,
+      "verify": 50321798583,
+      "merge": "75635b5a74ef0c2a3a9d094f9500dd737364add3",
+      "productionDependencies": [
+        "assets/historical-election-returns/1989-penghu-legislative-regional-partial.json",
+        "assets/historical-election-returns/1989-penghu-provincial-council-regional-partial.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": 0
+    },
+    {
+      "id": 576,
+      "head": "7ad4a0159bf4a6cf3e0e73609cb819aef31e15f5",
+      "branch": "research/20261210-taipei-county-zhonghe-yonghe-bulletin",
+      "closedAt": "2026-12-17T04:03:33Z",
+      "release": 992,
+      "verify": 49970540635,
+      "merge": "d07fc62a6feec286bc4ec9f98228cc70f3b0513f",
+      "productionDependencies": [
+        "assets/history-local-1994-council.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": null
+    },
+    {
+      "id": 604,
+      "head": "d6845ed90a7d33c5893bff7c108a042f772dc90d",
+      "branch": "research/2015-xianxi-township-re-election",
+      "closedAt": "2026-12-17T23:20:12Z",
+      "release": 1032,
+      "verify": 50177234091,
+      "merge": "be027a82e13564e24e824f3537cfe2604a34b5c4",
+      "productionDependencies": [
+        "assets/historical-re-elections/2015-xianxi-township.json",
+        "assets/history-local-2014.json",
+        "assets/history-by-elections.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": 0
+    },
+    {
+      "id": 605,
+      "head": "cfbfa897d9d112454c47802ee02746458ce1f3d8",
+      "branch": "research/2007-liuying-commission-result-approval",
+      "closedAt": "2026-12-19T00:25:44Z",
+      "release": 1045,
+      "verify": 50225264042,
+      "merge": "af57397bab9f16dd09f2112654afe578f0dc4bff",
+      "productionDependencies": [
+        "assets/history-by-elections.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": 0
+    },
+    {
+      "id": 606,
+      "head": "6f16ba56e96504a1770a80e4b7e9e6c4f51130ac",
+      "branch": "research/1990-jinning-incumbency-20261210",
+      "closedAt": "2026-12-17T16:56:56Z",
+      "release": 993,
+      "verify": 49972227326,
+      "merge": "6efe440679cff9a0f416ae70e2c01da4e2355ba7",
+      "productionDependencies": [
+        "sources/history-expansion/research/1990-1992-kinmen-township-returns/evidence.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": 0
+    },
+    {
+      "id": 614,
+      "head": "e86f67a31a955c594555504c3836bfba1ce1046e",
+      "branch": "research/1992-penghu-legislative-stations-first",
+      "closedAt": "2026-12-18T16:42:38Z",
+      "release": 1072,
+      "verify": 50326794311,
+      "merge": "08e79ee0aa9a136ea0db17578016df6b0d43fdc0",
+      "productionDependencies": [
+        "assets/historical-election-returns/1992-penghu-legislative-regional-partial.json",
+        "assets/history-legislative-1992-local.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": 0
+    },
+    {
+      "id": 632,
+      "head": "dabbc85707f0d3a8151bcf66c050fb6ce70fdeba",
+      "branch": "research/20261211-1990-chiayi-notice-date",
+      "closedAt": "2026-12-19T23:08:28Z",
+      "release": 1090,
+      "verify": 50434737717,
+      "merge": "816c3400e2bc1d5a3eccdd1cb7e5e862c07a2159",
+      "productionDependencies": [
+        "assets/history-by-elections.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": 0
+    },
+    {
+      "id": 637,
+      "head": "f43df40beaf0b2603ac7e781c4a3acd14f1998e9",
+      "branch": "research/20261211-1998-hsinchu-council-incumbency",
+      "closedAt": "2026-12-18T23:04:27Z",
+      "release": 1040,
+      "verify": 50208354351,
+      "merge": "982a5f51c6a46c2aea1587c722bc31d521364968",
+      "productionDependencies": [
+        "assets/history-local-1998.json",
+        "assets/history-local-council-supplement.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": 0
+    },
+    {
+      "id": 655,
+      "head": "b815d115e68b6a86ce658d919abd4eb6835e5d94",
+      "branch": "research/20261211-2007-changhua-d9-election-notice",
+      "closedAt": "2026-12-19T23:08:38Z",
+      "release": 1090,
+      "verify": 50434737717,
+      "merge": "816c3400e2bc1d5a3eccdd1cb7e5e862c07a2159",
+      "productionDependencies": [
+        "assets/history-by-elections.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": 0
+    },
+    {
+      "id": 761,
+      "head": "797e496f28c0ea7091e2712840775d86d4a92f92",
+      "branch": "research/2026-hsinchu-city-indigenous-council-villages",
+      "closedAt": "2026-12-17T14:06:28Z",
+      "release": 1002,
+      "verify": 50006476311,
+      "merge": "8fd2638feb04d4eb87e6debdf45cb0c22238e74d",
+      "productionDependencies": [
+        "assets/village-precincts/2026-council-plains-10018.json",
+        "assets/village-precincts/2026-council-mountain-10018.json",
+        "assets/village-precincts/2026-council-reporting-10018-plains.json",
+        "assets/village-precincts/2026-council-reporting-10018-mountain.json",
+        "assets/village-elections/2026-council-plains/10018.json",
+        "assets/village-elections/2026-council-mountain/10018.json",
+        "assets/village-precincts/2026-council-indigenous-10018-intake.json",
+        "assets/village-elections/manifest.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": null
+    },
+    {
+      "id": 814,
+      "head": "fcd3fc796f68d2488b2242ca25a8dddad26a0750",
+      "branch": "research/2026-taipei-mayor-remaining-precinct-candidate-returns",
+      "closedAt": "2026-12-19T13:58:36Z",
+      "release": 907,
+      "verify": 49208949290,
+      "merge": "43d2de0f4c3e6714f76fb08f20e9268967f8c26d",
+      "productionDependencies": [
+        "assets/village-precincts/2026-mayor-five-city-regional.json",
+        "assets/village-precincts/2026-mayor-five-city-intake.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": 0
+    },
+    {
+      "id": 815,
+      "head": "0dca3ae49e05860f2f36a09c82200b0387932592",
+      "branch": "research/2026-taoyuan-mayor-precinct-candidate-returns",
+      "closedAt": "2026-12-19T13:58:46Z",
+      "release": 907,
+      "verify": 49208949290,
+      "merge": "43d2de0f4c3e6714f76fb08f20e9268967f8c26d",
+      "productionDependencies": [
+        "assets/village-precincts/2026-mayor-five-city-regional.json",
+        "assets/village-precincts/2026-mayor-five-city-intake.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": 0
+    },
+    {
+      "id": 816,
+      "head": "cc13ec82e02e1991545fad6c49ad6484501c48c7",
+      "branch": "research/2026-kaohsiung-mayor-precinct-candidate-returns-seven-districts",
+      "closedAt": "2026-12-19T13:58:57Z",
+      "release": 907,
+      "verify": 49208949290,
+      "merge": "43d2de0f4c3e6714f76fb08f20e9268967f8c26d",
+      "productionDependencies": [
+        "assets/village-precincts/2026-mayor-five-city-regional.json",
+        "assets/village-precincts/2026-mayor-five-city-intake.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": 0
+    },
+    {
+      "id": 817,
+      "head": "6fc005663915447cf2fb42a8bf4a3e9e56ba2881",
+      "branch": "research/2026-three-municipal-mayor-official-precinct-workbooks",
+      "closedAt": "2026-12-19T13:59:08Z",
+      "release": 907,
+      "verify": 49208949290,
+      "merge": "43d2de0f4c3e6714f76fb08f20e9268967f8c26d",
+      "productionDependencies": [
+        "assets/village-precincts/2026-mayor-five-city-regional.json",
+        "assets/village-precincts/2026-mayor-five-city-intake.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": 0
+    },
+    {
+      "id": 820,
+      "head": "f5113513a9ceed77a55081fd8029991249862925",
+      "branch": "research/2026-taitung-yilan-indigenous-council-official-reported-village-statistics",
+      "closedAt": "2026-12-18T01:34:26Z",
+      "release": 1037,
+      "verify": 50199576164,
+      "merge": "2d5c28f9e627ea38fec461822ffaa1c3186d9f92",
+      "productionDependencies": [
+        "assets/village-precincts/2026-council-reporting-10002-plains-820-original-expanded.json",
+        "assets/village-precincts/2026-council-reporting-10002-mountain-820-original-expanded.json",
+        "assets/village-precincts/2026-council-reporting-extension-820-yilan.json",
+        "assets/village-precincts/2026-council-reporting-10014-plains.json",
+        "assets/village-precincts/2026-council-reporting-10014-mountain.json",
+        "assets/village-precincts/2026-council-reporting-10002-plains.json",
+        "assets/village-precincts/2026-council-reporting-10002-mountain.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": 0
+    },
+    {
+      "id": 822,
+      "head": "19587213c18d345f0facec892ecb34bec49c5a3d",
+      "branch": "research/2026-hsinchu-county-indigenous-official-report-unit-statistics",
+      "closedAt": "2026-12-16T13:31:50Z",
+      "release": 983,
+      "verify": 49698664245,
+      "merge": "ba019726f1c9038cee6c6f894f5badfb5177f224",
+      "productionDependencies": [
+        "assets/village-precincts/2026-council-reporting-supplement-20261216.json",
+        "assets/village-precincts/2026-council-reporting-10004-plains-expanded.json",
+        "assets/village-precincts/2026-council-reporting-10004-plains.json",
+        "assets/village-precincts/2026-council-reporting-10004-mountain-expanded.json",
+        "assets/village-precincts/2026-council-reporting-10004-mountain.json",
+        "assets/village-precincts/2026-council-plains-10004.json",
+        "assets/village-precincts/2026-council-mountain-10004.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": null
+    },
+    {
+      "id": 824,
+      "head": "1ba18f9161c1d79fe415b3804a513593e1bc8fe4",
+      "branch": "research/2026-nantou-indigenous-official-report-unit-statistics",
+      "closedAt": "2026-12-17T02:24:42Z",
+      "release": 983,
+      "verify": 49698664245,
+      "merge": "ba019726f1c9038cee6c6f894f5badfb5177f224",
+      "productionDependencies": [
+        "assets/village-precincts/2026-council-reporting-supplement-20261216.json",
+        "assets/village-precincts/2026-council-reporting-10008-plains-expanded.json",
+        "assets/village-precincts/2026-council-reporting-10008-plains.json",
+        "assets/village-precincts/2026-council-reporting-10008-mountain-expanded.json",
+        "assets/village-precincts/2026-council-reporting-10008-mountain.json",
+        "assets/village-precincts/2026-council-plains-10008.json",
+        "assets/village-precincts/2026-council-mountain-10008.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": null
+    },
+    {
+      "id": 825,
+      "head": "3fe0759223a18fc639f700c7ea6c5619941a24de",
+      "branch": "research/2026-keelung-indigenous-official-report-unit-statistics",
+      "closedAt": "2026-12-16T13:32:04Z",
+      "release": 983,
+      "verify": 49698664245,
+      "merge": "ba019726f1c9038cee6c6f894f5badfb5177f224",
+      "productionDependencies": [
+        "assets/village-precincts/2026-council-reporting-supplement-20261216.json",
+        "assets/village-precincts/2026-council-reporting-10017-plains-expanded.json",
+        "assets/village-precincts/2026-council-reporting-10017-plains.json",
+        "assets/village-precincts/2026-council-reporting-10017-mountain-expanded.json",
+        "assets/village-precincts/2026-council-reporting-10017-mountain.json",
+        "assets/village-precincts/2026-council-plains-10017.json",
+        "assets/village-precincts/2026-council-mountain-10017.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": null
+    },
+    {
+      "id": 826,
+      "head": "bebabcaafeefd4b86f9ee2035fa03e76c598e9b7",
+      "branch": "research/2026-hsinchu-city-indigenous-explicit-zero-reporting-units",
+      "closedAt": "2026-12-17T14:06:43Z",
+      "release": 918,
+      "verify": 49232450549,
+      "merge": "ad1ac57caa3a9877a40de9879db285865a65a863",
+      "productionDependencies": [
+        "assets/village-precincts/2026-council-plains-10018.json",
+        "assets/village-precincts/2026-council-mountain-10018.json",
+        "assets/village-precincts/2026-council-reporting-10018-plains.json",
+        "assets/village-precincts/2026-council-reporting-10018-mountain.json",
+        "assets/village-elections/2026-council-plains/10018.json",
+        "assets/village-elections/2026-council-mountain/10018.json",
+        "assets/village-precincts/2026-council-indigenous-10018-intake.json",
+        "assets/village-elections/manifest.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": null
+    },
+    {
+      "id": 828,
+      "head": "25b7ae503cfc557424194bf046707fe936aa8cfe",
+      "branch": "research/2026-tainan-indigenous-official-report-unit-statistics",
+      "closedAt": "2026-12-17T16:26:25Z",
+      "release": 1019,
+      "verify": 50091120136,
+      "merge": "ea835139ec74680772609291e88a9c19685d161b",
+      "productionDependencies": [
+        "assets/village-precincts/2026-council-reporting-67000-plains-positive-originals.json",
+        "assets/village-precincts/2026-council-reporting-67000-mountain-positive-originals.json",
+        "assets/village-precincts/2026-council-reporting-68000-plains.json",
+        "assets/village-precincts/2026-council-reporting-68000-mountain.json",
+        "assets/village-precincts/2026-council-reporting-10007-plains.json",
+        "assets/village-precincts/2026-council-reporting-10007-mountain.json",
+        "assets/village-elections/manifest.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": null
+    },
+    {
+      "id": 829,
+      "head": "f3ef685abb3c72871ddab92e37b7813d2dd9f5a5",
+      "branch": "research/2026-kaohsiung-indigenous-official-report-unit-statistics",
+      "closedAt": "2026-12-17T14:28:21Z",
+      "release": 916,
+      "verify": 49228316782,
+      "merge": "0d95edd83047a4998d5fd401f8c6cf4339037c4e",
+      "productionDependencies": [
+        "assets/village-precincts/2026-council-reporting-64000-plains.json",
+        "assets/village-precincts/2026-council-plains.json",
+        "assets/village-precincts/2026-council-reporting-64000-mountain.json",
+        "assets/village-precincts/2026-council-mountain.json",
+        "assets/village-precincts/2026-council-reporting-64000-mountain-expanded.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": null
+    },
+    {
+      "id": 830,
+      "head": "2f55d0e357e59ee14527bb44f00189d031a30bb2",
+      "branch": "research/2026-taoyuan-indigenous-official-report-unit-statistics",
+      "closedAt": "2026-12-16T02:59:53Z",
+      "release": 923,
+      "verify": 49239346556,
+      "merge": "87abf89d08ac0bba36cbe8f391cce70b84b8e581",
+      "productionDependencies": [
+        "assets/village-precincts/2026-council-reporting-67000-plains.json",
+        "assets/village-precincts/2026-council-reporting-67000-mountain.json",
+        "assets/village-precincts/2026-council-reporting-68000-plains.json",
+        "assets/village-precincts/2026-council-reporting-68000-mountain.json",
+        "assets/village-precincts/2026-council-reporting-10007-plains.json",
+        "assets/village-precincts/2026-council-reporting-10007-mountain.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": null
+    },
+    {
+      "id": 831,
+      "head": "623c81cd5fd51c0763c0d7873d0c0e97203c5fce",
+      "branch": "research/2026-taipei-indigenous-official-report-unit-statistics",
+      "closedAt": "2026-12-18T00:27:46Z",
+      "release": 1034,
+      "verify": 50186171340,
+      "merge": "51050429b03840efec8cffebbf26cc850dcbfadb",
+      "productionDependencies": [
+        "assets/village-precincts/2026-council-reporting-extension-831-positive.json",
+        "assets/village-precincts/2026-council-reporting-63000-plains-positive-expanded.json",
+        "assets/village-precincts/2026-council-reporting-63000-mountain-positive-expanded.json",
+        "assets/village-precincts/2026-council-reporting-63000-plains.json",
+        "assets/village-precincts/2026-council-reporting-63000-mountain.json",
+        "assets/village-precincts/2026-council-reporting-extension-831.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": 0
+    },
+    {
+      "id": 834,
+      "head": "a0f8716ea5df09a87101d7074a95e198656003c8",
+      "branch": "research/2026-new-taipei-wugu-official-neighborhood-crosswalk",
+      "closedAt": "2026-12-19T11:02:08Z",
+      "release": 1047,
+      "verify": 50231003980,
+      "merge": "aaa4fe658d97762d6eb18633faf53322e191d959",
+      "productionDependencies": [
+        "assets/village-geography.json",
+        "assets/village-elections/2024-president-regional/65000.json",
+        "assets/village-elections/2026-mayor-regional/65000.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": 0
+    },
+    {
+      "id": 835,
+      "head": "7ce208e7132b67cd88bebeed953a8f4cfa1ca4b0",
+      "branch": "research/2026-new-taipei-tamsui-official-neighborhood-crosswalk",
+      "closedAt": "2026-12-19T13:14:18Z",
+      "release": 1048,
+      "verify": 50232567932,
+      "merge": "5a280897e064896c8b6e1b631aa995c6a030e021",
+      "productionDependencies": [
+        "assets/village-geography.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": 0
+    },
+    {
+      "id": 836,
+      "head": "c107d99dd050536813d3e066e232322f0bff6a9c",
+      "branch": "research/2026-new-taipei-linkou-official-neighborhood-crosswalk",
+      "closedAt": "2026-12-19T11:53:50Z",
+      "release": 1049,
+      "verify": 50240397460,
+      "merge": "a3c98d4bc26530f6eda06f34801d99e30fb13664",
+      "productionDependencies": [
+        "assets/village-geography.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": 0
+    },
+    {
+      "id": 837,
+      "head": "43ad7c4ee1ecc4427ed52206f487a8044775ce48",
+      "branch": "research/2026-new-taipei-banqiao-sanchong-official-neighborhood-transfers",
+      "closedAt": "2026-12-19T13:14:28Z",
+      "release": 1048,
+      "verify": 50232567932,
+      "merge": "5a280897e064896c8b6e1b631aa995c6a030e021",
+      "productionDependencies": [
+        "assets/village-geography.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": 0
+    },
+    {
+      "id": 838,
+      "head": "3a010f50a593d26e5b0588dd3ef69e74a35f6062",
+      "branch": "research/2026-june-nlsc-new-taipei-kaohsiung-village-boundary-revisions",
+      "closedAt": "2026-12-19T16:30:32Z",
+      "release": 1095,
+      "verify": 50449776886,
+      "merge": "7e785557ecb933d2a3fab4345b6454147bebbaf8",
+      "productionDependencies": [
+        "assets/village-history/changes-202511-202604.json",
+        "assets/village-geography.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": null
+    },
+    {
+      "id": 841,
+      "head": "895d8ea477d87f292a84a3f86cd30d09ce88d52f",
+      "branch": "research/2026-kaohsiung-renwu-gushan-yancheng-official-neighborhood-crosswalk",
+      "closedAt": "2026-12-19T13:30:44Z",
+      "release": 1089,
+      "verify": 50429375205,
+      "merge": "fb4646d243cc21f60142cde2adc4607a92eefa89",
+      "productionDependencies": [
+        "assets/village-geography.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": 0
+    },
+    {
+      "id": 842,
+      "head": "e3179f91ab4c30084ecdcc1f757b8102469bfd8b",
+      "branch": "research/2026-kaohsiung-namaxia-official-neighborhood-crosswalk",
+      "closedAt": "2026-12-19T11:53:59Z",
+      "release": 1053,
+      "verify": 50258378232,
+      "merge": "276c27b0626ef9f3568b77430d2347efcbbdc724",
+      "productionDependencies": [
+        "assets/village-geography.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": 0
+    },
+    {
+      "id": 847,
+      "head": "17dbd3956f73fe53f19a8af15c6352ff23a99ad4",
+      "branch": "research/2026-kaohsiung-zuoying-gaotie-neighborhood-crosswalk",
+      "closedAt": "2026-12-19T11:54:09Z",
+      "release": 1091,
+      "verify": 50440765409,
+      "merge": "fb73cdcfbbbe37dfe2a56bdef854b345e0d1ea45",
+      "productionDependencies": [
+        "assets/village-geography.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": 0
+    },
+    {
+      "id": 848,
+      "head": "b8fc0bc308f172cb39ef4f097ef8f3d22299a7ac",
+      "branch": "research/2026-kaohsiung-zuoying-xinchao-14-27-neighborhood-crosswalk",
+      "closedAt": "2026-12-19T12:16:52Z",
+      "release": 1092,
+      "verify": 50442063526,
+      "merge": "f2a70088cc4325127e7a0dc2b3ca1b7a350aa39c",
+      "productionDependencies": [
+        "assets/village-geography.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": 0
+    },
+    {
+      "id": 850,
+      "head": "06d183f7d691e69ca3aa4d7c1f73b130fe1df259",
+      "branch": "research/2026-kaohsiung-zuoying-chongsheng-zhongbei-neighborhood-crosswalk",
+      "closedAt": "2026-12-19T11:54:20Z",
+      "release": 1096,
+      "verify": 50452768672,
+      "merge": "e532ff1255a2c45684da533960e21bab74e6518c",
+      "productionDependencies": [
+        "assets/village-geography.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": 0
+    },
+    {
+      "id": 851,
+      "head": "1ed26b33b52945f074f55f8192b5f1c7bde25c9c",
+      "branch": "research/2026-kaohsiung-zuoying-zizhu-pidong-neighborhood-crosswalk",
+      "closedAt": "2026-12-19T11:38:16Z",
+      "release": 1098,
+      "verify": 50457013651,
+      "merge": "e1dce7f54050b5cdd47cad722f06cea37fa70c2b",
+      "productionDependencies": [
+        "assets/village-geography.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": 0
+    },
+    {
+      "id": 852,
+      "head": "ab3fb672e1dabafab67d927f6657249b0c2f8d3e",
+      "branch": "research/2026-kaohsiung-zuoying-xinchao-1-13-pingshan-neighborhood-crosswalk",
+      "closedAt": "2026-12-19T12:33:13Z",
+      "release": 1109,
+      "verify": 50485839442,
+      "merge": "76fe0df5c1d8b8de89fb828d2c8d0504bf71fa8d",
+      "productionDependencies": [
+        "assets/village-geography.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": 0
+    },
+    {
+      "id": 853,
+      "head": "0c7d7a20b4322c063eaa3211f1a238e33e6c2f35",
+      "branch": "research/2026-kaohsiung-zuoying-furong-neighborhood-crosswalk",
+      "closedAt": "2026-12-19T11:54:29Z",
+      "release": 1106,
+      "verify": 50480659396,
+      "merge": "93d801aa15af5302e6406ce9bb8232b00037272d",
+      "productionDependencies": [
+        "assets/village-geography.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": 0
+    },
+    {
+      "id": 854,
+      "head": "772f9a2b4590479f4e78841984084d19cf7184f4",
+      "branch": "research/2026-kaohsiung-zuoying-caifu-neighborhood-crosswalk",
+      "closedAt": "2026-12-19T11:38:29Z",
+      "release": 1099,
+      "verify": 50459767590,
+      "merge": "b0c87d2c38de25e4800956b1767a14e0a701c94c",
+      "productionDependencies": [
+        "assets/village-geography.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": 0
+    },
+    {
+      "id": 855,
+      "head": "30df6a8c54f1d6785e1a06b976f7086ee763e963",
+      "branch": "research/2026-kaohsiung-nanzih-qingfeng-book1-neighborhood-crosswalk",
+      "closedAt": "2026-12-19T12:17:01Z",
+      "release": 1107,
+      "verify": 50482067152,
+      "merge": "47ae62b08f412048885e16f7fa0962b9307cf404",
+      "productionDependencies": [
+        "assets/village-geography.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": 0
+    },
+    {
+      "id": 856,
+      "head": "820d83d355cd75fda3fbb5e841f34e1f61c373f1",
+      "branch": "research/2026-kaohsiung-nanzih-qingxiang-neighborhood-crosswalk",
+      "closedAt": "2026-12-19T11:02:19Z",
+      "release": 1053,
+      "verify": 50258378232,
+      "merge": "276c27b0626ef9f3568b77430d2347efcbbdc724",
+      "productionDependencies": [
+        "assets/village-geography.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": 0
+    },
+    {
+      "id": 857,
+      "head": "1dbdc65e2dfccc91b57527068d4434597fc0c021",
+      "branch": "research/2026-kaohsiung-zuoying-fuhua-neighborhood-crosswalk",
+      "closedAt": "2026-12-19T11:38:42Z",
+      "release": 1099,
+      "verify": 50459767590,
+      "merge": "b0c87d2c38de25e4800956b1767a14e0a701c94c",
+      "productionDependencies": [
+        "assets/village-geography.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": 0
+    },
+    {
+      "id": 858,
+      "head": "3f2dbfc714c5bb042a4c1187e8782be26db6e5c4",
+      "branch": "research/2026-kaohsiung-zuoying-fuai-neighborhood-crosswalk",
+      "closedAt": "2026-12-19T11:21:37Z",
+      "release": 1104,
+      "verify": 50477091180,
+      "merge": "c85d3e98ca5856fb3b6b2da6174484fd87357713",
+      "productionDependencies": [
+        "assets/village-geography.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": 0
+    },
+    {
+      "id": 859,
+      "head": "6d20bbe7e596b873566a993cf732cc7723dc7fdd",
+      "branch": "research/2026-kaohsiung-zuoying-fushan-retained-neighborhood-crosswalk",
+      "closedAt": "2026-12-19T11:21:17Z",
+      "release": 1104,
+      "verify": 50477091180,
+      "merge": "c85d3e98ca5856fb3b6b2da6174484fd87357713",
+      "productionDependencies": [
+        "assets/village-geography.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": 0
+    },
+    {
+      "id": 860,
+      "head": "1436b14ff3d79d9c296e7f67d3e34c58bae69081",
+      "branch": "research/2026-kaohsiung-zuoying-xinshang-retained-neighborhood-crosswalk",
+      "closedAt": "2026-12-19T11:38:56Z",
+      "release": 1098,
+      "verify": 50457013651,
+      "merge": "e1dce7f54050b5cdd47cad722f06cea37fa70c2b",
+      "productionDependencies": [
+        "assets/village-geography.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": 0
+    },
+    {
+      "id": 861,
+      "head": "c2f1079c4a7784d519bed3b30f30793ad40f535f",
+      "branch": "research/2026-kaohsiung-zuoying-caigong-retained-neighborhood-crosswalk",
+      "closedAt": "2026-12-19T11:39:09Z",
+      "release": 1099,
+      "verify": 50459767590,
+      "merge": "b0c87d2c38de25e4800956b1767a14e0a701c94c",
+      "productionDependencies": [
+        "assets/village-geography.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": 0
+    },
+    {
+      "id": 865,
+      "head": "8a3a951c003f6b748c9a1246be6ff414ae614378",
+      "branch": "research/2026-pingtung-wanluan-0444-indigenous-correction",
+      "closedAt": "2026-12-19T01:07:54Z",
+      "release": 1085,
+      "verify": 50421056923,
+      "merge": "6a34a55d27caf11b0e3bf205cd290c6e5b1f45ae",
+      "productionDependencies": [
+        "assets/village-precincts/2026-council-intake.json",
+        "assets/village-precincts/2026-council-mountain.json",
+        "assets/village-precincts/2026-council-plains.json",
+        "assets/village-precincts/2026-pingtung-wanluan-0444-notice.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": 0
+    },
+    {
+      "id": 868,
+      "head": "0ace89855686ac411863ab224dc357b7ae514f20",
+      "branch": "research/2026-hsinchu-city-indigenous-paper-precinct-scope",
+      "closedAt": "2026-12-19T01:08:09Z",
+      "release": 1002,
+      "verify": 50006476311,
+      "merge": "8fd2638feb04d4eb87e6debdf45cb0c22238e74d",
+      "productionDependencies": [
+        "assets/village-elections/2026-council-mountain/10018.json",
+        "assets/village-elections/2026-council-plains/10018.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": 0
+    },
+    {
+      "id": 871,
+      "head": "72b3a5db735842fda9ac050935609de9c435300e",
+      "branch": "research/2026-five-county-indigenous-workbook-glyph-reconciliation",
+      "closedAt": "2026-12-17T23:51:33Z",
+      "release": 1033,
+      "verify": 50180995397,
+      "merge": "bb9bbd2fff637dba370366492ae85c8073a168aa",
+      "productionDependencies": [
+        "assets/village-precincts/2026-council-reporting-extension-871.json",
+        "assets/village-precincts/2026-council-reporting-66000-plains.json",
+        "assets/village-precincts/2026-council-reporting-66000-mountain.json",
+        "assets/village-precincts/2026-council-reporting-67000-plains-expanded.json",
+        "assets/village-precincts/2026-council-reporting-67000-mountain-expanded.json",
+        "assets/village-precincts/2026-council-reporting-64000-mountain-expanded.json",
+        "assets/village-precincts/2026-council-reporting-10007-mountain-expanded.json",
+        "assets/village-precincts/2026-council-plains.json"
+      ],
+      "explicitMapField": false,
+      "reviewNetNew": 0
+    }
+  ],
+  "notClaimed": "This locates release verification for the recorded scope; not the count of all historics, formal data adoption or map display.",
+  "caption": "已结案 PR 中，经固定头和当时线上验收工作流复核的回执范围",
+  "limitations": [
+    "只统计正式回执明确批准结案、GitHub确为已关闭未合并、head仍等于回执，且验证工作流在回执合并SHA上成功的PR。",
+    "回执可能是已吸收旧成果、纯档案/复核、或实际网站内容的部分交付；不以发布通过作唯一数据增量依据。",
+    "历史数据接入和地图实际显示须另有逐场/票种/层级与浏览器渲染证据。未关联不表示未上线，缺证为未知。",
+    "不等于全库已关闭研究PR总数，非本轮新结案数，不作为结案批准。"
+  ]
+}
