@@ -1,0 +1,785 @@
+{
+  "status": "release_candidate",
+  "scope": "county, constituency and township data used solely to cross-check original village and combined aggregates; no official historic map from modern reference",
+  "base": "d4ee98044f8e0d49bbc70fd807a4bbbfdf90b2a4",
+  "results": [
+    {
+      "year": 2016,
+      "countyCode": "09020",
+      "county": "金门县",
+      "ballot": "regional",
+      "sourceFiles": {
+        "elbase": "563f0ba4e2e1e9dc99de9c6b0a4af7d00fd4309f1d0c07c43c0915f356c63164",
+        "elprof": "b8b5d13f931f0c2b25ff6179ada98f5fb3358fb1b1471e7b95ffbccbf834a5ce",
+        "elcand": "855afcfafc4c25d75f41067b1466f2d7f32f99974b34eafa889bc17c6ab9b121",
+        "elctks": "6788c284256c6e3ba8703be248a5d948e8928472a849f52f46bd3bfd840574af"
+      },
+      "scope": {
+        "units": 37,
+        "singleVillages": 37,
+        "combined": 0,
+        "candidateCells": 296,
+        "statistics": 148,
+        "stationCount": 68,
+        "parentChecks": 92
+      },
+      "originalUnits": [
+        {
+          "town": "010",
+          "cecVillage": "0001",
+          "printedName": "東門里",
+          "mode": "village",
+          "stationCount": 2
+        },
+        {
+          "town": "010",
+          "cecVillage": "0002",
+          "printedName": "西門里",
+          "mode": "village",
+          "stationCount": 5
+        },
+        {
+          "town": "010",
+          "cecVillage": "0003",
+          "printedName": "南門里",
+          "mode": "village",
+          "stationCount": 3
+        },
+        {
+          "town": "010",
+          "cecVillage": "0004",
+          "printedName": "北門里",
+          "mode": "village",
+          "stationCount": 2
+        },
+        {
+          "town": "010",
+          "cecVillage": "0005",
+          "printedName": "古城里",
+          "mode": "village",
+          "stationCount": 2
+        },
+        {
+          "town": "010",
+          "cecVillage": "0006",
+          "printedName": "金水里",
+          "mode": "village",
+          "stationCount": 1
+        },
+        {
+          "town": "010",
+          "cecVillage": "0007",
+          "printedName": "珠沙里",
+          "mode": "village",
+          "stationCount": 2
+        },
+        {
+          "town": "010",
+          "cecVillage": "0008",
+          "printedName": "賢庵里",
+          "mode": "village",
+          "stationCount": 2
+        },
+        {
+          "town": "020",
+          "cecVillage": "0001",
+          "printedName": "汶沙里",
+          "mode": "village",
+          "stationCount": 3
+        },
+        {
+          "town": "020",
+          "cecVillage": "0002",
+          "printedName": "三山里",
+          "mode": "village",
+          "stationCount": 1
+        },
+        {
+          "town": "020",
+          "cecVillage": "0003",
+          "printedName": "大洋里",
+          "mode": "village",
+          "stationCount": 1
+        },
+        {
+          "town": "020",
+          "cecVillage": "0004",
+          "printedName": "光前里",
+          "mode": "village",
+          "stationCount": 2
+        },
+        {
+          "town": "020",
+          "cecVillage": "0005",
+          "printedName": "何斗里",
+          "mode": "village",
+          "stationCount": 1
+        },
+        {
+          "town": "020",
+          "cecVillage": "0006",
+          "printedName": "西園里",
+          "mode": "village",
+          "stationCount": 1
+        },
+        {
+          "town": "020",
+          "cecVillage": "0007",
+          "printedName": "官嶼里",
+          "mode": "village",
+          "stationCount": 1
+        },
+        {
+          "town": "020",
+          "cecVillage": "0008",
+          "printedName": "浦山里",
+          "mode": "village",
+          "stationCount": 2
+        },
+        {
+          "town": "030",
+          "cecVillage": "0001",
+          "printedName": "新市里",
+          "mode": "village",
+          "stationCount": 2
+        },
+        {
+          "town": "030",
+          "cecVillage": "0002",
+          "printedName": "山外里",
+          "mode": "village",
+          "stationCount": 2
+        },
+        {
+          "town": "030",
+          "cecVillage": "0003",
+          "printedName": "正義里",
+          "mode": "village",
+          "stationCount": 1
+        },
+        {
+          "town": "030",
+          "cecVillage": "0004",
+          "printedName": "料羅里",
+          "mode": "village",
+          "stationCount": 1
+        },
+        {
+          "town": "030",
+          "cecVillage": "0005",
+          "printedName": "瓊林里",
+          "mode": "village",
+          "stationCount": 2
+        },
+        {
+          "town": "030",
+          "cecVillage": "0006",
+          "printedName": "新湖里",
+          "mode": "village",
+          "stationCount": 3
+        },
+        {
+          "town": "030",
+          "cecVillage": "0007",
+          "printedName": "溪湖里",
+          "mode": "village",
+          "stationCount": 1
+        },
+        {
+          "town": "030",
+          "cecVillage": "0008",
+          "printedName": "蓮庵里",
+          "mode": "village",
+          "stationCount": 1
+        },
+        {
+          "town": "040",
+          "cecVillage": "0001",
+          "printedName": "古寧村",
+          "mode": "village",
+          "stationCount": 2
+        },
+        {
+          "town": "040",
+          "cecVillage": "0002",
+          "printedName": "安美村",
+          "mode": "village",
+          "stationCount": 3
+        },
+        {
+          "town": "040",
+          "cecVillage": "0003",
+          "printedName": "后盤村",
+          "mode": "village",
+          "stationCount": 1
+        },
+        {
+          "town": "040",
+          "cecVillage": "0004",
+          "printedName": "湖埔村",
+          "mode": "village",
+          "stationCount": 3
+        },
+        {
+          "town": "040",
+          "cecVillage": "0005",
+          "printedName": "榜林村",
+          "mode": "village",
+          "stationCount": 3
+        },
+        {
+          "town": "040",
+          "cecVillage": "0006",
+          "printedName": "盤山村",
+          "mode": "village",
+          "stationCount": 4
+        },
+        {
+          "town": "050",
+          "cecVillage": "0001",
+          "printedName": "上岐村",
+          "mode": "village",
+          "stationCount": 1
+        },
+        {
+          "town": "050",
+          "cecVillage": "0002",
+          "printedName": "上林村",
+          "mode": "village",
+          "stationCount": 1
+        },
+        {
+          "town": "050",
+          "cecVillage": "0003",
+          "printedName": "西口村",
+          "mode": "village",
+          "stationCount": 1
+        },
+        {
+          "town": "050",
+          "cecVillage": "0004",
+          "printedName": "林湖村",
+          "mode": "village",
+          "stationCount": 2
+        },
+        {
+          "town": "050",
+          "cecVillage": "0005",
+          "printedName": "黃埔村",
+          "mode": "village",
+          "stationCount": 1
+        },
+        {
+          "town": "060",
+          "cecVillage": "0001",
+          "printedName": "大坵村",
+          "mode": "village",
+          "stationCount": 1
+        },
+        {
+          "town": "060",
+          "cecVillage": "0002",
+          "printedName": "小坵村",
+          "mode": "village",
+          "stationCount": 1
+        }
+      ]
+    },
+    {
+      "year": 2016,
+      "countyCode": "09007",
+      "county": "连江县",
+      "ballot": "regional",
+      "sourceFiles": {
+        "elbase": "563f0ba4e2e1e9dc99de9c6b0a4af7d00fd4309f1d0c07c43c0915f356c63164",
+        "elprof": "b8b5d13f931f0c2b25ff6179ada98f5fb3358fb1b1471e7b95ffbccbf834a5ce",
+        "elcand": "855afcfafc4c25d75f41067b1466f2d7f32f99974b34eafa889bc17c6ab9b121",
+        "elctks": "6788c284256c6e3ba8703be248a5d948e8928472a849f52f46bd3bfd840574af"
+      },
+      "scope": {
+        "units": 8,
+        "singleVillages": 1,
+        "combined": 7,
+        "candidateCells": 32,
+        "statistics": 32,
+        "stationCount": 8,
+        "parentChecks": 44
+      },
+      "originalUnits": [
+        {
+          "town": "010",
+          "cecVillage": "0001",
+          "printedName": "介壽村",
+          "mode": "village",
+          "stationCount": 1
+        },
+        {
+          "town": "010",
+          "cecVillage": "A002",
+          "printedName": "復興村、福沃村",
+          "mode": "combined",
+          "stationCount": 1
+        },
+        {
+          "town": "010",
+          "cecVillage": "A004",
+          "printedName": "清水村、仁愛村、津沙村、馬祖村、珠螺村、四維村",
+          "mode": "combined",
+          "stationCount": 1
+        },
+        {
+          "town": "020",
+          "cecVillage": "A001",
+          "printedName": "塘岐村、后沃村、橋仔村",
+          "mode": "combined",
+          "stationCount": 1
+        },
+        {
+          "town": "020",
+          "cecVillage": "A004",
+          "printedName": "芹壁村、坂里村、白沙村",
+          "mode": "combined",
+          "stationCount": 1
+        },
+        {
+          "town": "030",
+          "cecVillage": "A001",
+          "printedName": "青帆村、田沃村、西坵村",
+          "mode": "combined",
+          "stationCount": 1
+        },
+        {
+          "town": "030",
+          "cecVillage": "A004",
+          "printedName": "福正村、大坪村",
+          "mode": "combined",
+          "stationCount": 1
+        },
+        {
+          "town": "040",
+          "cecVillage": "A001",
+          "printedName": "中柳村、樂華村",
+          "mode": "combined",
+          "stationCount": 1
+        }
+      ]
+    },
+    {
+      "year": 2020,
+      "countyCode": "09020",
+      "county": "金门县",
+      "ballot": "regional",
+      "sourceFiles": {
+        "elbase": "1f8328742fe68c2cd5ddb53dedc4c3a21ce9a8722cc2a99eff9c8c46e6481429",
+        "elprof": "5d72eb27a652a51dfb9e8692d26c7fa161bc4cd0ff611bb6f4a97c7e9a5686cd",
+        "elcand": "2106bc9400f7d64784595799d2404496186cffaa56d82b14554d172d781f1b60",
+        "elctks": "6317d69400df61d19f206e7edb0032c567caada077a1bed83f5aa6fd3331bf90"
+      },
+      "scope": {
+        "units": 37,
+        "singleVillages": 37,
+        "combined": 0,
+        "candidateCells": 370,
+        "statistics": 148,
+        "stationCount": 84,
+        "parentChecks": 108
+      },
+      "originalUnits": [
+        {
+          "town": "010",
+          "cecVillage": "0001",
+          "printedName": "東門里",
+          "mode": "village",
+          "stationCount": 3
+        },
+        {
+          "town": "010",
+          "cecVillage": "0002",
+          "printedName": "西門里",
+          "mode": "village",
+          "stationCount": 6
+        },
+        {
+          "town": "010",
+          "cecVillage": "0003",
+          "printedName": "南門里",
+          "mode": "village",
+          "stationCount": 3
+        },
+        {
+          "town": "010",
+          "cecVillage": "0004",
+          "printedName": "北門里",
+          "mode": "village",
+          "stationCount": 3
+        },
+        {
+          "town": "010",
+          "cecVillage": "0005",
+          "printedName": "古城里",
+          "mode": "village",
+          "stationCount": 3
+        },
+        {
+          "town": "010",
+          "cecVillage": "0006",
+          "printedName": "金水里",
+          "mode": "village",
+          "stationCount": 1
+        },
+        {
+          "town": "010",
+          "cecVillage": "0007",
+          "printedName": "珠沙里",
+          "mode": "village",
+          "stationCount": 2
+        },
+        {
+          "town": "010",
+          "cecVillage": "0008",
+          "printedName": "賢庵里",
+          "mode": "village",
+          "stationCount": 3
+        },
+        {
+          "town": "020",
+          "cecVillage": "0001",
+          "printedName": "汶沙里",
+          "mode": "village",
+          "stationCount": 4
+        },
+        {
+          "town": "020",
+          "cecVillage": "0002",
+          "printedName": "三山里",
+          "mode": "village",
+          "stationCount": 2
+        },
+        {
+          "town": "020",
+          "cecVillage": "0003",
+          "printedName": "大洋里",
+          "mode": "village",
+          "stationCount": 1
+        },
+        {
+          "town": "020",
+          "cecVillage": "0004",
+          "printedName": "光前里",
+          "mode": "village",
+          "stationCount": 2
+        },
+        {
+          "town": "020",
+          "cecVillage": "0005",
+          "printedName": "何斗里",
+          "mode": "village",
+          "stationCount": 2
+        },
+        {
+          "town": "020",
+          "cecVillage": "0006",
+          "printedName": "西園里",
+          "mode": "village",
+          "stationCount": 1
+        },
+        {
+          "town": "020",
+          "cecVillage": "0007",
+          "printedName": "官嶼里",
+          "mode": "village",
+          "stationCount": 2
+        },
+        {
+          "town": "020",
+          "cecVillage": "0008",
+          "printedName": "浦山里",
+          "mode": "village",
+          "stationCount": 2
+        },
+        {
+          "town": "030",
+          "cecVillage": "0001",
+          "printedName": "新市里",
+          "mode": "village",
+          "stationCount": 3
+        },
+        {
+          "town": "030",
+          "cecVillage": "0002",
+          "printedName": "山外里",
+          "mode": "village",
+          "stationCount": 2
+        },
+        {
+          "town": "030",
+          "cecVillage": "0003",
+          "printedName": "正義里",
+          "mode": "village",
+          "stationCount": 2
+        },
+        {
+          "town": "030",
+          "cecVillage": "0004",
+          "printedName": "料羅里",
+          "mode": "village",
+          "stationCount": 1
+        },
+        {
+          "town": "030",
+          "cecVillage": "0005",
+          "printedName": "瓊林里",
+          "mode": "village",
+          "stationCount": 2
+        },
+        {
+          "town": "030",
+          "cecVillage": "0006",
+          "printedName": "新湖里",
+          "mode": "village",
+          "stationCount": 5
+        },
+        {
+          "town": "030",
+          "cecVillage": "0007",
+          "printedName": "溪湖里",
+          "mode": "village",
+          "stationCount": 1
+        },
+        {
+          "town": "030",
+          "cecVillage": "0008",
+          "printedName": "蓮庵里",
+          "mode": "village",
+          "stationCount": 1
+        },
+        {
+          "town": "040",
+          "cecVillage": "0001",
+          "printedName": "古寧村",
+          "mode": "village",
+          "stationCount": 2
+        },
+        {
+          "town": "040",
+          "cecVillage": "0002",
+          "printedName": "安美村",
+          "mode": "village",
+          "stationCount": 3
+        },
+        {
+          "town": "040",
+          "cecVillage": "0003",
+          "printedName": "后盤村",
+          "mode": "village",
+          "stationCount": 1
+        },
+        {
+          "town": "040",
+          "cecVillage": "0004",
+          "printedName": "湖埔村",
+          "mode": "village",
+          "stationCount": 4
+        },
+        {
+          "town": "040",
+          "cecVillage": "0005",
+          "printedName": "榜林村",
+          "mode": "village",
+          "stationCount": 3
+        },
+        {
+          "town": "040",
+          "cecVillage": "0006",
+          "printedName": "盤山村",
+          "mode": "village",
+          "stationCount": 4
+        },
+        {
+          "town": "050",
+          "cecVillage": "0001",
+          "printedName": "上岐村",
+          "mode": "village",
+          "stationCount": 2
+        },
+        {
+          "town": "050",
+          "cecVillage": "0002",
+          "printedName": "上林村",
+          "mode": "village",
+          "stationCount": 1
+        },
+        {
+          "town": "050",
+          "cecVillage": "0003",
+          "printedName": "西口村",
+          "mode": "village",
+          "stationCount": 2
+        },
+        {
+          "town": "050",
+          "cecVillage": "0004",
+          "printedName": "林湖村",
+          "mode": "village",
+          "stationCount": 2
+        },
+        {
+          "town": "050",
+          "cecVillage": "0005",
+          "printedName": "黃埔村",
+          "mode": "village",
+          "stationCount": 1
+        },
+        {
+          "town": "060",
+          "cecVillage": "0001",
+          "printedName": "大坵村",
+          "mode": "village",
+          "stationCount": 1
+        },
+        {
+          "town": "060",
+          "cecVillage": "0002",
+          "printedName": "小坵村",
+          "mode": "village",
+          "stationCount": 1
+        }
+      ]
+    },
+    {
+      "year": 2020,
+      "countyCode": "09007",
+      "county": "连江县",
+      "ballot": "regional",
+      "sourceFiles": {
+        "elbase": "1f8328742fe68c2cd5ddb53dedc4c3a21ce9a8722cc2a99eff9c8c46e6481429",
+        "elprof": "5d72eb27a652a51dfb9e8692d26c7fa161bc4cd0ff611bb6f4a97c7e9a5686cd",
+        "elcand": "2106bc9400f7d64784595799d2404496186cffaa56d82b14554d172d781f1b60",
+        "elctks": "6317d69400df61d19f206e7edb0032c567caada077a1bed83f5aa6fd3331bf90"
+      },
+      "scope": {
+        "units": 9,
+        "singleVillages": 1,
+        "combined": 8,
+        "candidateCells": 45,
+        "statistics": 36,
+        "stationCount": 10,
+        "parentChecks": 50
+      },
+      "originalUnits": [
+        {
+          "town": "010",
+          "cecVillage": "0001",
+          "printedName": "介壽村",
+          "mode": "village",
+          "stationCount": 2
+        },
+        {
+          "town": "010",
+          "cecVillage": "A002",
+          "printedName": "復興村、福沃村",
+          "mode": "combined",
+          "stationCount": 1
+        },
+        {
+          "town": "010",
+          "cecVillage": "A004",
+          "printedName": "清水村、珠螺村",
+          "mode": "combined",
+          "stationCount": 1
+        },
+        {
+          "town": "010",
+          "cecVillage": "A005",
+          "printedName": "仁愛村、津沙村、馬祖村、四維村",
+          "mode": "combined",
+          "stationCount": 1
+        },
+        {
+          "town": "020",
+          "cecVillage": "A001",
+          "printedName": "塘岐村、后沃村",
+          "mode": "combined",
+          "stationCount": 1
+        },
+        {
+          "town": "020",
+          "cecVillage": "A003",
+          "printedName": "橋仔村、芹壁村、坂里村、白沙村",
+          "mode": "combined",
+          "stationCount": 1
+        },
+        {
+          "town": "030",
+          "cecVillage": "A001",
+          "printedName": "青帆村、田沃村、西坵村",
+          "mode": "combined",
+          "stationCount": 1
+        },
+        {
+          "town": "030",
+          "cecVillage": "A004",
+          "printedName": "福正村、大坪村",
+          "mode": "combined",
+          "stationCount": 1
+        },
+        {
+          "town": "040",
+          "cecVillage": "A001",
+          "printedName": "中柳村、樂華村",
+          "mode": "combined",
+          "stationCount": 1
+        }
+      ]
+    }
+  ],
+  "mapPreflight": [
+    {
+      "year": 2016,
+      "county": "09020",
+      "sameElectionPartyAndRegionalScopeMatches": 37,
+      "lateReferenceCodeAndNameCount": 37,
+      "combinedUnits": 0,
+      "mapRenderable": false,
+      "geometryEdition": "2023-09-28",
+      "geometryNotUsedReason": "later than respective election day; official history catalog starts in 2017, 2019-11-21 candidate vector official link unavailable"
+    },
+    {
+      "year": 2016,
+      "county": "09007",
+      "sameElectionPartyAndRegionalScopeMatches": 8,
+      "lateReferenceCodeAndNameCount": 1,
+      "combinedUnits": 7,
+      "mapRenderable": false,
+      "geometryEdition": "2023-09-28",
+      "geometryNotUsedReason": "later than respective election day; official history catalog starts in 2017, 2019-11-21 candidate vector official link unavailable"
+    },
+    {
+      "year": 2020,
+      "county": "09020",
+      "sameElectionPartyAndRegionalScopeMatches": 37,
+      "lateReferenceCodeAndNameCount": 37,
+      "combinedUnits": 0,
+      "mapRenderable": false,
+      "geometryEdition": "2023-09-28",
+      "geometryNotUsedReason": "later than respective election day; official history catalog starts in 2017, 2019-11-21 candidate vector official link unavailable"
+    },
+    {
+      "year": 2020,
+      "county": "09007",
+      "sameElectionPartyAndRegionalScopeMatches": 9,
+      "lateReferenceCodeAndNameCount": 1,
+      "combinedUnits": 8,
+      "mapRenderable": false,
+      "geometryEdition": "2023-09-28",
+      "geometryNotUsedReason": "later than respective election day; official history catalog starts in 2017, 2019-11-21 candidate vector official link unavailable"
+    }
+  ],
+  "scopeLimits": [
+    "只采用有当届中选会电子原统计名/码的原单元",
+    "异年连江合报不可直接比较；选务所址不可推定选区范围",
+    "本次只补区域候选结果及四项统计；党票、县乡既有结果不重导",
+    "未取得独立逐村纸本或当届界线，不声称三源独立一致或地图新增"
+  ],
+  "sourceScopeExtra": "https://github.com/AlexWei2048/taiwan-map-painter/commit/aaf1b797ed8d211b1e48d8e0a95800ca5bb81d85"
+}
