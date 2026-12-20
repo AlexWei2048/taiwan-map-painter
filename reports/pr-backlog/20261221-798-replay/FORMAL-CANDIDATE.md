@@ -1,0 +1,6 @@
+# 台南平地候选正式接入复现（不等于已发布）
+本候选锁定 #1183 头 082f502d1e41c681a859f161e05ec9c42f99f6a8，未改生产、未开第二发布通道。
+1. 依源档案清单重放 `independent.py`、`official_replay.py`；用 `intake_plains.py <工作树> scratch` 生成 67000.json 和附录。预期 SHA-256 依次为 c5e73c3733e71ba0052a95f28d53eb78e39c18f4503879931ff7aadadb2285d3、ce501680af30c09707716851507996764132b194a1519d2b579e8e697d081858。
+2. 仅当实际 main 已含 #1183 且版本无冲突，在独立候选树应用 `patches/reviewed.patch`；`new/` 中审计与负向测试分别复制到 scripts 和 tests。将 67000.json 放到 assets/village-elections/2026-council-plains，附录放此目录，加入 manifest 县市项 {code:"67000", name:"台南市", file:"assets/village-elections/2026-council-plains/67000.json", units:468, villages:421, combined:47, unresolved:0, towns:36, sourceDeclaredVillageCount:null, expectedVillageCount:null}，将 coverage.includedCounties 对齐实际长度，unitCount 2763→3231，candidateVoteCells 原值加936；完整 manifest SHA-256 e3e8b78a084267711d154539594b1c6b209986b4277385da934c003b536a66e6。不可宣称 37 区的独立四项齐全。
+3. 审计把六组已发布原报重叠逐一绑定到现有 2026 正式逐所资料：同值票和四项；附带零所确实四项全零且全部候选票零。西港 0359 原印“檨林里／檨林里”是同一 NFC 字符，加当届正式票种所号、统计与候选票作双验证。不因上一份记录存在而丢弃，不重复计24项已发布原报统计。
+4. 本地审计检查 0 错误；33 项相关单元通过（包含拒绝重复 manifest、改变已对账票、或凭异文替代）；实际浏览器看到 421 单列、47 合报、1,898 有效票、不替代着色。常规村里队列预期 4,585→4,620，因为台南整场待补拆为36条按乡镇追踪，+35 不是数据倒退；剩余乡镇四项、边界、代码及山地 0423 保留。正式冻结／合并／上线仍需本项目门禁。

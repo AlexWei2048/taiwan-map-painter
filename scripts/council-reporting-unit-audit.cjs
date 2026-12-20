@@ -23,7 +23,12 @@ function audit(read){
  const raw=new Map(),scopes=new Map(),seenGroups=new Set(),seenStations=new Set(),output={};
  for(const b of BALLOTS){
   const ds=base.datasets.find(d=>d.id==='2026-council-'+b);assert.ok(ds);
-  assert.ok(!ds.counties.some(c=>CODES.includes(c.code)),'formal village shard added; review overlaps first');
+  const overlaps=ds.counties.filter(c=>CODES.includes(c.code));
+  for(const c of overlaps){
+   assert.equal(b,'plains','formal village shard added; review overlaps first');
+   assert.equal(c.code,'67000','formal village shard added; review overlaps first');
+   require('./council-reporting-tainan-plains-table-intake-audit.cjs').audit(read,'assets/village-precincts/2026-council-reporting-67000-plains.json',false);
+  }
   const info=precinct.files.find(f=>f.ballot===b),layer=read(info.file);
   assert.equal(sha(info.file),info.sha256);
   for(const row of layer.stations.filter(r=>CODES.includes(r.countyCode))){

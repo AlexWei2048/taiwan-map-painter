@@ -694,3 +694,14 @@ test('Village east coast dated references color the actual map and keep the Hual
  await p.setViewportSize({width:390,height:844});
  assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
 });
+
+test('Tainan plains formal village table preserves independent and combined reporting without substitute geometry',{timeout:90000},async t=>{
+ const p=await page(t,route('council',2026,'台南市','plains'));
+ await p.waitForFunction(()=>HistoryVillages.getData()?.d.ballot==='plains'&&HistoryVillages.getData()?.units.length===468);
+ const got=await p.evaluate(()=>{
+  const {units,features,shards}=HistoryVillages.getData();
+  return [units.filter(u=>u.unitType==='village').length,units.filter(u=>u.unitType==='combined').length,units.reduce((s,u)=>s+u.statistics.valid_votes,0),features.size,shards[0].mapRenderable,units.some(u=>u.nameOfficial==='三股里')];
+ });
+ assert.deepEqual(got,[421,47,1898,0,false,false]);
+ assert.match(await p.locator('#villageWorkspace').textContent(),/当届边界待核|没有可靠的参考地图匹配|不生成地图/);
+});

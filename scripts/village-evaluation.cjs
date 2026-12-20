@@ -306,6 +306,12 @@ function publish(read,save,report,tasks,recorded,summary){
     r.reportingArchiveOnlyRows=overlap.archiveOnly;
     r.reportingArchiveStatisticsAlreadyPublished=overlap.statisticsAlreadyPublished;
    }
+   else if(r.countyCode==='67000'&&r.ballot==='plains'){
+    const overlap=require('./council-reporting-tainan-plains-table-intake-audit.cjs').audit(read,g.file,true);
+    r.reportingArchiveRowsIncludedInFormal=overlap.linked;
+    r.reportingArchiveOnlyRows=overlap.allGroups-overlap.linked;
+    r.reportingArchiveStatisticsAlreadyPublished=overlap.statisticsAlreadyPublished;
+   }
    else if(!(isExtension&&r.countyCode==='10005')&&!(isMulti&&r.countyCode==='10008')&&!(Object.hasOwn(glyph.groups,k)&&r.countyCode==='66000'))throw Error('复核原印统计与正式村里分片重叠 '+r.id);
    for(const t of tasks.filter(t=>t.dataFile===r.file))t.supplementalReportingUnitsFile=g.file;
   }else{
