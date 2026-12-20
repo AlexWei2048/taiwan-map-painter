@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "status": "station_scope_rechecked_not_production",
+  "researchPR": 803,
+  "researchHead": "facf1fb060fdb848ecea84e56e612ff4a3b379ca",
+  "scope": {
+    "electionDate": "2026-11-28",
+    "office": "council",
+    "ballot": "plains",
+    "contestId": "council:64000:12",
+    "countyCode": "64000",
+    "townOfficial": "左營區",
+    "townCecId": "030",
+    "station": "0635",
+    "scopeLabelOfficial": "廍後里",
+    "wholeVillage": true
+  },
+  "sources": {
+    "kh-official-stations.xls": "8470e1739da64e77b00e308355d1f55ac88cfa09e67e8e2da9275e17bc70c350",
+    "notice.ods": "cfad23cd734b34a4b90d694f26ac288548521a546c447ce37e47c28a99fbc469",
+    "scope03.json": "3cbec86ba6ed0bab22ecc0edc2ddc2e75ab743c569a40efe0d13ebe095cd862e",
+    "scope02.json": "9491dd0ee9422109aaf7856ba6c7725675357cf0f1aef665999b3c0b39bcc000",
+    "plains-twv.csv": "630a84a36449c2c803d190344f09f605ab495e7d81e1f6a780ff3b3fbfd9cd91",
+    "original-village-units.json.gz": "ac0298a3f01e76843d806616de15bf109da8730e320aa1f0493c52cf04d2eb7c"
+  },
+  "officialAnnouncement": {
+    "url": "https://web.cec.gov.tw/api/file/f32a6a13-5c30-4943-84b6-e88a99ea9047.ods",
+    "expandedRow": 701,
+    "explicitBallotTag": "平地/山地原住民",
+    "village": "廍後里",
+    "neighborhoods": "全里"
+  },
+  "evidence": [
+    {
+      "contestId": "council:64000:12",
+      "sheet": "第12選舉區",
+      "excelRow": 701,
+      "rawLabel": "後里",
+      "candidateVotesByBallotNumber": {
+        "1": 3,
+        "2": 0,
+        "3": 0
+      },
+      "statistics": {
+        "registered_voters": 4,
+        "ballots_cast": 3,
+        "valid_votes": 3,
+        "invalid_votes": 0
+      },
+      "cecScope": {
+        "tboxNo": "0635",
+        "ScopeLiName": "廍後里"
+      }
+    },
+    {
+      "contestId": "council:64000:13",
+      "sheet": "第13選舉區",
+      "excelRow": 444,
+      "rawLabel": "後里",
+      "candidateVotesByBallotNumber": {
+        "1": 0,
+        "2": 0
+      },
+      "statistics": {
+        "registered_voters": 0,
+        "ballots_cast": 0,
+        "valid_votes": 0,
+        "invalid_votes": 0
+      },
+      "cecScope": {
+        "tboxNo": "0635",
+        "ScopeLiName": "廍後里"
+      }
+    }
+  ],
+  "linkedVoteAndStats": {
+    "candidateVotes": {
+      "council:64000:12:003": 3,
+      "council:64000:12:002": 0,
+      "council:64000:12:001": 0
+    },
+    "statistics": {
+      "registered_voters": 4,
+      "ballots_cast": 3,
+      "valid_votes": 3,
+      "invalid_votes": 0
+    },
+    "sourceRows": {
+      "council:64000:12:003": 269,
+      "council:64000:12:002": 270,
+      "council:64000:12:001": 271
+    }
+  },
+  "rule": "Only this exact contest, ballot, station, worksheet row and official same-ballot scope. No general glyph substitution, no cross-ballot borrowing, no exact boundary."
+}

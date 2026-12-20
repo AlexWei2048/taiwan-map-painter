@@ -729,3 +729,15 @@ test('Kaohsiung 2026 mountain reference maps paint only checked single villages'
  await p.locator('#villageKhMountain803Scope').waitFor();
  assert.match(await p.locator('#villageKhMountain803Scope').textContent(),/不是选区总票表/);
 });
+
+test('Kaohsiung plains tables display Zuoying 0635 without pooling mountain votes or drawing geometry',{timeout:90000},async t=>{
+ const p=await page(t,route('council',2026,'高雄市','plains'));
+ await p.locator('#villageKhPlains803Scope').waitFor();
+ assert.match(await p.locator('#villageKhPlains803Scope').textContent(),/518.*296.*不着色/);
+ const id='2026-11-28:council:64000:12:左營區:廍後里';
+ const proof=await p.evaluate(i=>{const d=HistoryVillages.getData(),x=d.units.find(u=>u.id===i);return [d.d.ballot,d.units.length,d.features.size,x.votes,x.statistics]},id);
+ assert.deepEqual(proof,['plains',518,0,[['council:64000:12:001',0],['council:64000:12:002',0],['council:64000:12:003',3]],{registered_voters:4,ballots_cast:3,valid_votes:3,invalid_votes:0}]);
+ await p.selectOption('#villageTownFilter','source:2026-mayor:64000:左營區');
+ await p.selectOption('#villageFilter',id);
+ assert.match(await p.locator('#villageResultsSection').textContent(),/廍后里|廍後里/);
+});
