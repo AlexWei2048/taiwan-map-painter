@@ -332,14 +332,21 @@ function publish(read,save,report,tasks,recorded,summary){
   return {contestId:id,date:m.date,file:m.file,dataFile:m.returns,version:m.version,referenceUnits:mapped.length,exactElectionDayBoundary:false};
  });
  const byElectionReferenceUnits=byElectionReferenceMaps.reduce((n,x)=>n+x.referenceUnits,0);
+ const byElectionCombinedVillageReturns=require('./by-election-combined-village-audit.cjs').audit(read,by);
+ const combinedVoteTotal=byElectionCombinedVillageReturns.reduce((n,x)=>n+x.voteCells,0);
+ const combinedStatsTotal=byElectionCombinedVillageReturns.reduce((n,x)=>n+x.statisticsFields,0);
+ const combinedUnitTotal=byElectionCombinedVillageReturns.reduce((n,x)=>n+x.units,0);
+
  const index={schemaVersion:2,dimensions,labels,policy:'evidence_based',parentCoreUnchanged:true,
-  summary:{regular:counts(regular),byElection:counts(special),byElectionReferenceMaps:byElectionReferenceMaps.length,byElectionReferenceUnits,parentChecks:sum('checks'),mappedStations:sum('stations'),
+  summary:{regular:counts(regular),byElection:counts(special),byElectionReferenceMaps:byElectionReferenceMaps.length,byElectionReferenceUnits,byElectionCombinedVillageUnits:combinedUnitTotal,byElectionCombinedVillageVoteCells:combinedVoteTotal,byElectionCombinedVillageStatisticsFields:combinedStatsTotal,parentChecks:sum('checks'),mappedStations:sum('stations'),
    referenceMatches:sum('matched'),combinedReferences:sum('combinedReferences'),officialCodesMissing:sum('missingCodes'),combined:sum('combined'),unresolved:sum('unresolved'),
    noticeStations:notices.reduce((a,r)=>a+r[3],0),storedScopes:recorded.length,errors:report.errors.length,council2026PrecinctVoteCells:stationIntake.voteCells,council2026PrecinctStationRows:stationIntake.stationRows,indigenous2026PrecinctVoteCells:indigenousIntake.voteCells,indigenous2026PrecinctStationRows:indigenousIntake.stationRows,indigenous2026PrecinctStatisticsFields:indigenousIntake.statisticsFields,mayor2026PrecinctVoteCells:mayorIntake.voteCells,mayor2026PrecinctStationRows:mayorIntake.stationRows,miaoli2026ExecutivePrecinctVoteCells:miaoliExecutive.voteCells,miaoli2026ExecutivePrecinctStationRows:miaoliExecutive.stationRows,miaoli2026ExecutiveStatisticsFields:miaoliExecutive.statisticsFields,kinmen2026LocalPrecinctVoteCells:kinmen.voteCells,kinmen2026LocalPrecinctStationRows:kinmen.stationRows,kinmen2026LocalStatisticsFields:kinmen.statisticsFields,changhua2026ExecutivePrecinctVoteCells:changhua.voteCells,changhua2026ExecutivePrecinctStationRows:changhua.stationRows,changhua2026ExecutiveStatisticsFields:changhua.statisticsFields,yunlin2026RegionalPrecinctVoteCells:yunlinRegional.voteCells,yunlin2026RegionalPrecinctStationRows:yunlinRegional.stationRows,yunlin2026RegionalStatisticsFields:yunlinRegional.statisticsFields,council2026PrintedReportingUnits:printed.rows,council2026PrintedStatisticsFields:printed.statisticsFields,council2026PrintedNoPriorPartialGroups:printed.noPriorPartial,council2026PrintedSamePriorPartialGroups:printed.samePriorPartial,council2026PrintedHeldGroups:printed.heldRows,council2026PrintedScopeResolvedGroups:originalPrinted.scopeResolvedRows},
-  regular,byElection:special,byElectionReferenceMaps};
+  regular,byElection:special,byElectionReferenceMaps,byElectionCombinedVillageReturns};
  const link='reports/village-evaluation.json';
  report.evaluation=link;report.summary=index.summary;
  report.byElectionReferenceMaps=byElectionReferenceMaps;
+ report.byElectionCombinedVillageReturns=byElectionCombinedVillageReturns;
+ summary.push('','补选原表跨村里合报 '+combinedUnitTotal+' 组、得票 '+combinedVoteTotal+' 项、四项统计 '+combinedStatsTotal+' 项，单列、不拆票、不计作单村里或清除其缺口。');
  summary.push('','补选参考地图 '+byElectionReferenceMaps.length+' 场、'+byElectionReferenceUnits+' 个村里；不计当届准确边界和新增票数。');
  report.byElectionCoverage='partial_catalog';
  save(link,index,true);

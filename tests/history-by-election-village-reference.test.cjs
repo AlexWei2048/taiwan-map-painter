@@ -6,8 +6,8 @@ test('historical reference lookup never falls back to nearby contests or regular
  assert.notEqual(C.villageReference('by:legislative:2019-01-27:台北市:2')?.file,C.villageReference(key).file);
  for(const id of [key.replace('2023','2019'),key.replace(':3',':2'),key.replace('by:','regular:'),'constructor',null])assert.equal(C.villageReference(id),null);
 });
-test('all eleven maps join the exact official return, never an out-of-scope or duplicate unit',()=>{
- const contests=[[key,62,115800],[key.replace('2023-01-08:台北市:3','2023-03-04:南投县:2'),143,91460],['by:legislative:2022-01-09:台中市:2',90,171251],['by:legislative:2019-03-16:金门县:all',37,24803],['by:legislative:2019-03-16:台南市:2',179,133587],['by:legislative:2019-03-16:新北市:3',103,109318],['by:legislative:2019-03-16:彰化县:1',119,91803],['by:legislative:2019-01-27:台北市:2',63,80798],['by:legislative:2015-02-07:彰化县:4',164,96831],['by:legislative:2015-02-07:台中市:6',72,78060],['by:legislative:2015-02-07:南投县:2',142,75692]];
+test('all fourteen maps join the exact official return, never an out-of-scope or duplicate unit',()=>{
+ const contests=[[key,62,115800],[key.replace('2023-01-08:台北市:3','2023-03-04:南投县:2'),143,91460],['by:legislative:2022-01-09:台中市:2',90,171251],['by:legislative:2019-03-16:金门县:all',37,24803],['by:legislative:2019-03-16:台南市:2',179,133587],['by:legislative:2019-03-16:新北市:3',103,109318],['by:legislative:2019-03-16:彰化县:1',119,91803],['by:legislative:2019-01-27:台北市:2',63,80798],['by:legislative:2015-02-07:彰化县:4',164,96831],['by:legislative:2015-02-07:台中市:6',72,78060],['by:legislative:2015-02-07:南投县:2',142,75692],['by:legislative:2013-01-26:台中市:2',92,133059],['by:legislative:2011-03-05:台南市:4',99,80009],['by:legislative:2011-03-05:高雄市:4',72,77242]];
  for(const [id,count,valid] of contests){
   const m=C.villageReference(id),d=read(m.returns),g=read(m.file);
   assert.equal(crypto.createHash('sha256').update(fs.readFileSync(path.join(__dirname,'..',m.file))).digest('hex'),m.sha256);
@@ -37,4 +37,10 @@ test('2015 reference maps do not overwrite geometries for 2019–2023 contests',
  }
  const refs=read('assets/by-election-village-reference/2015-10309/10008.json');
  assert.equal(refs.find(x=>x.id==='10008040005').nameOfficial,'硘磘里');
+});
+
+test('2013 Taichung D2 reference limits Dali to Donghu and Xihu',()=>{
+ const m=C.villageReference('by:legislative:2013-01-26:台中市:2'),g=read(m.file);
+ assert.deepEqual(g.filter(x=>x.town==='大里區').map(x=>x.nameOfficial).sort(),['東湖里','西湖里'].sort());
+ assert.notEqual(m.file,C.villageReference('by:legislative:2022-01-09:台中市:2').file);
 });

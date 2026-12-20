@@ -550,7 +550,7 @@ test('Official Form 8 grouped village results preserve five district scopes',{ti
   await block.locator('summary').click();
   await block.locator('tbody tr').nth(count-1).waitFor();
   assert.equal(await block.locator('tbody tr').count(),count);
-  if(year===2015){
+  if(year===2015||year===2013){
    await block.locator('[data-reference-village]').nth(count-1).waitFor();
    assert.equal(await block.locator('[data-reference-village]').count(),count);
    assert.match(await block.textContent(),/非投票日法定界线/);
@@ -565,7 +565,7 @@ test('Official Form 8 grouped village results preserve five district scopes',{ti
   await block.locator('summary').click();
   await block.locator('tbody tr').nth(townCount-1).waitFor();
   assert.equal(await block.locator('tbody tr').count(),townCount);
-  if(year===2015){
+  if(year===2015||year===2013){
    await block.locator('[data-reference-village]').nth(townCount-1).waitFor();
    assert.equal(await block.locator('[data-reference-village]').count(),townCount);
   }
@@ -628,12 +628,17 @@ test('2011 official database village results retain historical labels and town s
   await block.locator('summary').click();
   await block.locator('tbody tr').nth(count-1).waitFor();
   assert.equal(await block.locator('tbody tr').count(),count);
+  await block.locator('[data-reference-village]').nth(count-1).waitFor();
+  assert.equal(await block.locator('[data-reference-village]').count(),count);
+  assert.match(await block.textContent(),/非投票日法定界线/);
   assert.equal(await page.locator('#byElectionLevel option[value="village"]').count(),0);
   await page.locator('#byElectionLevel').selectOption('town');
   await page.locator('#byElectionTown').selectOption(town);
   await block.locator('summary').click();
   await block.locator('tbody tr').nth(townCount-1).waitFor();
   assert.equal(await block.locator('tbody tr').count(),townCount);
+  await block.locator('[data-reference-village]').nth(townCount-1).waitFor();
+  assert.equal(await block.locator('[data-reference-village]').count(),townCount);
   assert((await block.textContent()).includes(label));
  }
 });
@@ -679,8 +684,17 @@ test('Partial official village results do not claim all villages or map coverage
   await page.locator('#byElectionContest').selectOption(id);
   const panel=page.locator('#byElectionPrintedVillageReturns');
   await panel.locator('summary').click();
-  await panel.locator('tbody tr').last().waitFor();
-  assert.equal(await panel.locator('tbody tr').count(),count);
+  const single=panel.getByRole('region',{name:'村里得票与投票统计'});
+  await single.locator('tbody tr').nth(count-1).waitFor();
+  assert.equal(await single.locator('tbody tr').count(),count);
+  const expected={'by:legislative:2010-02-27:花蓮县:all':3,'by:legislative:2015-02-07:苗栗县:2':1,'by:legislative:2015-02-07:屏东县:3':6}[id]||0;
+  const combined=panel.getByRole('region',{name:'跨村里合报得票与投票统计'});
+  if(expected){
+   await combined.locator('tbody tr').nth(expected-1).waitFor();
+   assert.equal(await combined.locator('tbody tr').count(),expected);
+   assert.match(await panel.textContent(),/票数与统计不拆分/);
+  }else assert.equal(await combined.count(),0);
+  assert.equal(await panel.locator('[data-reference-village]').count(),0);
   const msg=await panel.textContent();
   assert.match(msg,/部分村里结果/);assert.match(msg,/不为村里地图着色/);assert.doesNotMatch(msg,/领票未投/);
  }
