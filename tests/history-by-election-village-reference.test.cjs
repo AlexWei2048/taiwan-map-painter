@@ -1,0 +1,19 @@
+const assert=require('node:assert/strict'),test=require('node:test'),fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),C=require('../history-by-election-core.js');
+const read=p=>JSON.parse(fs.readFileSync(path.join(__dirname,'..',p),'utf8'));
+const key='by:legislative:2023-01-08:台北市:3';
+test('historical reference lookup never falls back to nearby contests or regular elections',()=>{
+ assert.equal(C.villageReference(key).count,62);
+ for(const id of [key.replace('2023','2019'),key.replace(':3',':2'),key.replace('by:','regular:'),'constructor',null])assert.equal(C.villageReference(id),null);
+});
+test('all three maps join the exact official return, never an out-of-scope or duplicate unit',()=>{
+ const contests=[[key,62,115800],[key.replace('2023-01-08:台北市:3','2023-03-04:南投县:2'),143,91460],['by:legislative:2022-01-09:台中市:2',90,171251]];
+ for(const [id,count,valid] of contests){
+  const m=C.villageReference(id),d=read(m.returns),g=read(m.file);
+  assert.equal(crypto.createHash('sha256').update(fs.readFileSync(path.join(__dirname,'..',m.file))).digest('hex'),m.sha256);
+  const all=C.villageReferenceRows(d,g);
+  assert.equal(all?.length,count);assert.equal(all.reduce((n,v)=>n+v.unit.turnout.valid,0),valid);
+  assert.equal(new Set(all.map(r=>r.shape.id)).size,count);assert.equal(d.mapRenderable,false);
+  for(const bad of [[...g.slice(1),g[1]],g.slice(1),[{...g[0],nameOfficial:'不存在里'},...g.slice(1)]])assert.equal(C.villageReferenceRows(d,bad),null);
+  assert.equal(C.villageReferenceRows({...d,contestId:id+'x'},g),null);
+ }
+});

@@ -512,7 +512,7 @@ test('Single-seat by-election legend uses the elected mark and split ballots doc
  assert(marked.some(s=>s.includes('吴建德')));assert(marked.some(s=>s.includes('董昌华')));
 });
 
-test('2023 Taipei district 3 displays official village tabulations without a village map claim',{timeout:35000},async t=>{
+test('2023 Taipei district 3 displays official village tabulations with labeled historical reference geometry',{timeout:35000},async t=>{
  const executablePath=process.env.ISLAND_TEST_CHROMIUM||undefined;
  const browser=await chromium.launch({headless:true,executablePath,args:executablePath?['--no-sandbox']:[]});t.after(()=>browser.close());
  const page=await browser.newPage({viewport:{width:390,height:860}});
@@ -523,7 +523,9 @@ test('2023 Taipei district 3 displays official village tabulations without a vil
  await block.locator('tbody tr').nth(61).waitFor({timeout:9000});
  assert.equal(await block.locator('tbody tr').count(),62);
  assert.match(await block.textContent(),/正守里/);
- assert.match(await block.textContent(),/当届准确边界待核/);
+ await block.locator('[data-by-village-reference]').waitFor({timeout:9000});
+ assert.match(await block.textContent(),/非投票日法定界线/);
+ assert.equal(await block.locator('[data-reference-village]').count(),62);
  assert.equal(await page.locator('#byElectionLevel option[value="village"]').count(),0);
  await page.locator('#byElectionLevel').selectOption('town');
  await page.locator('#byElectionTown').selectOption('松山區');
@@ -756,4 +758,39 @@ test('2004 Yilan council D2 shows the documented whole-town scope as a reference
  await region.press('Enter');
  await page.locator('#historyResultDialog').waitFor();
  assert.match(await page.locator('#historyDialogRows').textContent(),/4,620/);
+});
+
+test('Three by-election village reference maps agree with the printed tables and keep fallbacks',{timeout:90000},async t=>{
+ const executablePath=process.env.ISLAND_TEST_CHROMIUM||undefined;
+ const browser=await chromium.launch({headless:true,executablePath,args:executablePath?['--no-sandbox']:[]});t.after(()=>browser.close());
+ const page=await browser.newPage({viewport:{width:390,height:860}}),errors=[];
+ page.on('pageerror',e=>errors.push(e.message));
+ for(const [year,id,count] of [
+  [2023,'by:legislative:2023-01-08:台北市:3',62],
+  [2023,'by:legislative:2023-03-04:南投县:2',143],
+  [2022,'by:legislative:2022-01-09:台中市:2',90],
+ ]){
+  await page.goto(base+'#/history/legislative/'+year+'?level=district&nature=by-election&byContest='+encodeURIComponent(id));
+  await page.reload();
+  const block=page.locator('#byElectionPrintedVillageReturns');
+  await block.locator('summary').click();
+  const shapes=block.locator('path[data-reference-village]');
+  await shapes.last().waitFor();
+  assert.equal(await shapes.count(),count);assert.equal(await block.locator('tbody tr').count(),count);
+  assert.match(await block.textContent(),/非投票日法定界线/);
+  const firstRow=await block.locator('tbody tr').first().locator('td').nth(1).textContent();
+  await shapes.first().focus();await page.keyboard.press('Enter');
+  assert.ok((await block.locator('[data-by-village-detail]').textContent()).includes(firstRow));
+  await page.keyboard.press('ArrowRight');
+  assert.equal(await shapes.nth(1).getAttribute('tabindex'),'0');
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+ }
+ await page.route('**/assets/by-election-village-reference/66000.json?*',route=>route.fulfill({status:503,body:''}));
+ await page.reload();
+ const block=page.locator('#byElectionPrintedVillageReturns');
+ await block.locator('summary').click();
+ await block.getByText('历史参考图暂不可用',{exact:false}).waitFor();
+ assert.equal(await block.locator('path[data-reference-village]').count(),0);
+ assert.equal(await block.locator('tbody tr').count(),90);
+ assert.deepEqual(errors,[]);
 });

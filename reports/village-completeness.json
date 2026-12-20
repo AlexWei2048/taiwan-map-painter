@@ -430103,6 +430103,8 @@
       "missing": 148,
       "partial": 27
     },
+    "byElectionReferenceMaps": 3,
+    "byElectionReferenceUnits": 295,
     "parentChecks": 48935,
     "mappedStations": 196307,
     "referenceMatches": 88496,
@@ -430138,5 +430140,34 @@
     "council2026PrintedSamePriorPartialGroups": 806,
     "council2026PrintedHeldGroups": 1,
     "council2026PrintedScopeResolvedGroups": 8
-  }
+  },
+  "byElectionReferenceMaps": [
+    {
+      "contestId": "by:legislative:2023-01-08:台北市:3",
+      "date": "2023-01-08",
+      "file": "assets/by-election-village-reference/63000.json",
+      "dataFile": "assets/historical-by-election-returns/2023-taipei-d3-village-tabulation.json",
+      "version": "2022-11-18",
+      "referenceUnits": 62,
+      "exactElectionDayBoundary": false
+    },
+    {
+      "contestId": "by:legislative:2023-03-04:南投县:2",
+      "date": "2023-03-04",
+      "file": "assets/by-election-village-reference/10008.json",
+      "dataFile": "assets/historical-by-election-returns/2023-nantou-d2-village-results.json",
+      "version": "2022-11-18",
+      "referenceUnits": 143,
+      "exactElectionDayBoundary": false
+    },
+    {
+      "contestId": "by:legislative:2022-01-09:台中市:2",
+      "date": "2022-01-09",
+      "file": "assets/by-election-village-reference/66000.json",
+      "dataFile": "assets/historical-by-election-returns/2022-taichung-d2-village-results.json",
+      "version": "2021 年版",
+      "referenceUnits": 90,
+      "exactElectionDayBoundary": false
+    }
+  ]
 }
