@@ -825,6 +825,10 @@ test('Taitung January 2010 shows 110 safe village rows without allocating mixed 
  assert.match(await block.textContent(),/公[舘館馆]村/);
  assert.doesNotMatch(await block.textContent(),/忠仁里|领票未投/);
  assert.equal(await page.locator('#byElectionLevel option[value="village"]').count(),0);
+ const refs=block.locator('[data-reference-village]');
+ await refs.nth(109).waitFor();assert.equal(await refs.count(),110);
+ assert.equal(await block.locator('[data-reference-village="10014020005"],[data-reference-village="10014020006"],[data-reference-village="10014020007"]').count(),0);
+ assert.match(await block.textContent(),/不是投票日法定边界/);
  assert.deepEqual(errors,[]);
 });
 

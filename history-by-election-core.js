@@ -394,6 +394,7 @@
  }
  // Election and source version are explicit; no name-only reuse across contests.
  const villageReferenceCases=Object.freeze({
+  'by:legislative:2010-01-09:台东县:all': Object.freeze({county:'10014',date:'2010-01-09',version:'2011 年 12 月版',count:110,scopeTowns:Object.freeze({"卑南鄉":["10014040",13],"大武鄉":["10014100",3],"太麻里鄉":["10014090",9],"成功鎮":["10014020",5],"東河鄉":["10014070",7],"池上鄉":["10014060",6],"綠島鄉":["10014110",3],"臺東市":["10014010",46],"長濱鄉":["10014080",4],"關山鎮":["10014030",7],"鹿野鄉":["10014050",7]}),unmappedReferenceCount:37,withheldSourceRows:Object.freeze([69,70,71,72,122,125,143,144,159,164,165,166,167,168]),returns:'assets/historical-by-election-returns/2010-01-09-taitung-village-results.json',file:'assets/by-election-village-reference/2011-10012/10014.json',sha256:'5af474584952377b8d015bbc15740a1c112eb10491836bf2911103dcc870d381'}),
   'by:legislative:2010-02-27:花蓮县:all': Object.freeze({county:'10015',date:'2010-02-27',version:'2011 年 12 月版',count:171,scopeTowns:Object.freeze({"光復鄉":["10015070",14],"卓溪鄉":["10015130",6],"吉安鄉":["10015050",18],"壽豐鄉":["10015060",15],"富里鄉":["10015100",13],"新城鄉":["10015040",8],"玉里鎮":["10015030",15],"瑞穗鄉":["10015090",11],"秀林鄉":["10015110",9],"花蓮市":["10015010",39],"萬榮鄉":["10015120",6],"豐濱鄉":["10015080",5],"鳳林鎮":["10015020",12]}),withheldVillages:Object.freeze([["花蓮市","民族里","10015010003"],["花蓮市","主睦里","10015010005"],["花蓮市","民治里","10015010011"],["花蓮市","主義里","10015010012"],["花蓮市","民主里","10015010027"],["花蓮市","民權里","10015010035"]].map(Object.freeze)),combinedStations:Object.freeze(['022','023','029']),returns:'assets/historical-by-election-returns/2010-hualien-village-results.json',file:'assets/by-election-village-reference/2011-10012/10015.json',sha256:'f2365a824324184f77975587d366eccf0fca5c3758519e220475bed9c0957dc1'}),
   'by:legislative:2010-02-27:新竹县:all': Object.freeze({county:'10004',date:'2010-02-27',version:'2011 年 12 月版',count:184,scopeTowns:Object.freeze({"竹北市":["10004010",26],"竹東鎮":["10004020",23],"新埔鎮":["10004030",19],"關西鎮":["10004040",21],"湖口鄉":["10004050",20],"新豐鄉":["10004060",17],"芎林鄉":["10004070",12],"橫山鄉":["10004080",11],"北埔鄉":["10004090",8],"寶山鄉":["10004100",10],"峨眉鄉":["10004110",6],"尖石鄉":["10004120",7],"五峰鄉":["10004130",4]}), withheldVillages:Object.freeze([['竹東鎮','上舘里','10004020006'],['竹東鎮','鷄林里','10004020012'],['北埔鄉','水磜村','10004090004']].map(Object.freeze)),heldStations:Object.freeze(['083','084','085','086','087','088','103','104','105','310']),returns:'assets/historical-by-election-returns/2010-hsinchu-county-village-results.json',file:'assets/by-election-village-reference/2011-10012/10004.json',sha256:'a1df1f286da4488792c09a18fb8bb0ff94073d3b942fd4ac9546bd333635f3f2'}),
   'by:legislative:2009-12-05:南投县:1': Object.freeze({county:'10008',date:'2009-12-05',version:'2011 年 12 月版',count:117,combinedOnlyTown:'魚池鄉',combinedOnlyVillages:Object.freeze(['共和村','新城村']),combinedOnlyIds:Object.freeze(['10008090007','10008090004']),returns:'assets/historical-by-election-returns/2009-nantou-d1-village-results.json',file:'assets/by-election-village-reference/2011-10012/10008.json',sha256:'c8e73b88b4e7be99de65870f63d2eca5f5466e5a1877e92473fe8db184898f24'}),
@@ -434,11 +435,11 @@
  function villageReferenceRows(data,features){
   const m=villageReference(data?.contestId);
   if(!m||data.date!==m.date||data.office!=='legislative'||data.nature!=='by-election'||data.ballot!=='regional'||data.mapRenderable!==false||
-   ((m.combinedOnlyTown||m.uncoloredTowns||m.withheldVillages)&&data.publicationStatus!=='official-form8-partial-village-results')||
+   ((m.combinedOnlyTown||m.uncoloredTowns||m.withheldVillages||m.withheldSourceRows)&&data.publicationStatus!=='official-form8-partial-village-results')||
    !Array.isArray(data.units)||data.units.length!==(m.returnCount??m.count)||!Array.isArray(features)||features.length!==m.count||!Array.isArray(data.ballotOrder)||!data.ballotOrder.length)return null;
   const key=(town,village)=>typeof town==='string'&&town&&typeof village==='string'&&village?town.replaceAll('臺','台')+'|'+village.replaceAll('臺','台'):null;
   if(m.uncoloredTowns&&(!Array.isArray(data.groupEvidence?.heldTowns)||data.groupEvidence.heldTowns.length!==m.uncoloredTowns.length||new Set(data.groupEvidence.heldTowns).size!==m.uncoloredTowns.length||m.uncoloredTowns.some(t=>!data.groupEvidence.heldTowns.includes(t))))return null;
-  const excludedStations=m.heldStations||m.combinedStations;
+  const excludedStations=m.heldStations||m.combinedStations||m.withheldSourceRows;
   if(m.heldStations){
    const g=data.groupEvidence,s=g?.stationIds;
    if(g?.classification!=='unresolved_original_village_labels'||!Array.isArray(s)||s.length!==m.heldStations.length||new Set(s).size!==s.length||!m.heldStations.every(x=>s.includes(x)))return null;
@@ -459,7 +460,7 @@
    if(!k||unitsSeen.has(k)||combinedOnlyKeys.has(k)||withheldKeys.has(k)||(excludedStations&&(!Array.isArray(unit.originalRowReferences)||unit.originalRowReferences.some(r=>excludedStations.includes(r?.id))))||!Array.isArray(vv)||vv.length!==data.ballotOrder.length||!vv.every(isCount)||!tt||![tt.electorate,tt.ballots,tt.valid,tt.invalid].every(isCount)||vv.reduce((x,y)=>x+y,0)!==tt.valid||tt.valid+tt.invalid!==tt.ballots||tt.ballots>tt.electorate)return null;
    unitsSeen.add(k);
    if(m.withheldTown&&unit.townNameAsPrinted===m.withheldTown){if(shape)return null;withheld++;continue;}
-   if(!shape)return null;
+   if(!shape||(m.withheldSourceRows&&unit.villageOfficialCode!==shape.id))return null;
    byKey.delete(k);
    const max=Math.max(...vv);
    result.push({unit,shape,leaders:max>0?vv.flatMap((v,i)=>v===max?[i]:[]):[]});
