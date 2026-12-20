@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "number": 377,
+  "researchHead": "bf72b23e031359d9bac16a5eb35d21d656780c9a",
+  "reviewedAtMain": "79ca0c1e11663a7b736d21c328e175c3335a48ba",
+  "date": "2026-12-21",
+  "initialIntakePR": 1077,
+  "release": {
+    "releasePR": 1094,
+    "releaseHead": "93e2326e786c98f04eac90dc1071f89e9b338da7",
+    "mergeSha": "4e27b97291d463f656354af8464131dd88e98e60",
+    "regressionRun": 50446537690,
+    "visualRun": 50446537682,
+    "pagesRun": 50447344160,
+    "verifyLiveRun": 50447345652
+  },
+  "scope": "2026-12-07 court recount for Datong township chief; 2026-12-14 winner-only amendment; keeping opening returns at village and station grain",
+  "original": {
+    "courtSource": "https://www.judicial.gov.tw/tw/cp-1888-1662615-e4bea-1.html",
+    "courtLiveSha256": "64a290e5ce3841638938025a542b0e7d63a928f959a867c8bb2757c946610d23",
+    "courtArchivedSnapshotSha256": "b239185096fc4b908b66bd8124f291d073471d20714350747b149cf3a16c4c2f",
+    "courtByteDifference": "Court shell bytes changed; recount paragraphs for each candidate and invalid ballots equal on independent source reread.",
+    "openingSource": "https://vote.cec.gov.tw/2026-local/zh-TW/TD/10002001100000000.html",
+    "openingSha256": "2f213acc9504488a44a5c80fa795d4843308b9eb3b63a62e77a25926cbddf452",
+    "signedSource": "https://web.cec.gov.tw/api/file/45b68c53-821d-41e1-8e43-921e1c436beb.pdf",
+    "signedSha256": "a911c7ec48e7bed5977f2496f6727b940e54d90969d742d098c7475c797dbc77",
+    "page": 1,
+    "documentNumber": "宜選一字第1153150248號",
+    "corrects": "宜選一字第1153150231號"
+  },
+  "observed": {
+    "openingCandidateVotes": [
+      1934,
+      1936
+    ],
+    "openingStatistics": [
+      4796,
+      3936,
+      3870,
+      66
+    ],
+    "openingVillageRecords": 10,
+    "openingStations": "0420–0429",
+    "courtCandidateVotes": [
+      1932,
+      1934
+    ],
+    "courtStatistics": [
+      4796,
+      3936,
+      3866,
+      70
+    ],
+    "signedCandidateNumber": 2,
+    "winnerChanged": false
+  },
+  "restrictions": [
+    "签章仅更改赖正兰一栏；另一候选与有效、无效属法院版本。",
+    "只审定同场全乡重计／用印公告、以及保留村里初开实现。未获重计逐所明细属于独立尚未核实范围，不作分配或计新增；不结其他PR或其他选举。"
+  ],
+  "localTestsPassed": 8,
+  "dataIncrement": 0
+}

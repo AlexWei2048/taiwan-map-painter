@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "researchPR": 803,
+  "researchHead": "facf1fb060fdb848ecea84e56e612ff4a3b379ca",
+  "reviewedAtMain": "79ca0c1e11663a7b736d21c328e175c3335a48ba",
+  "retrievedAt": "2026-12-20T20:05:00Z",
+  "status": "source_replayed_not_formally_ingested",
+  "exactFreshMatches": {
+    "cecCandidateAndStatisticsTables": 160,
+    "cecIndependentScopeJson": 2,
+    "cecLegalAndWinnersPdf": 2,
+    "countyElectionCommissionNoticeOds": 1,
+    "taiwanVotesCsv": 2
+  },
+  "rows": [
+    {
+      "contest": "council:64000:12",
+      "official_total": [
+        11579,
+        6077,
+        5916,
+        161
+      ],
+      "station_rows": 2089,
+      "village_source_rows": 814,
+      "tsv_vote_values": 2442,
+      "accepted_units": 517,
+      "combined": 34,
+      "statistics_fields": 2068,
+      "accepted_four": [
+        9303,
+        4885,
+        4750,
+        135
+      ],
+      "excluded_valid": 1166
+    },
+    {
+      "contest": "council:64000:13",
+      "official_total": [
+        6229,
+        3923,
+        3848,
+        75
+      ],
+      "station_rows": 736,
+      "village_source_rows": 276,
+      "tsv_vote_values": 552,
+      "accepted_units": 128,
+      "combined": 16,
+      "statistics_fields": 512,
+      "accepted_four": [
+        3827,
+        2642,
+        2598,
+        44
+      ],
+      "excluded_valid": 1250
+    },
+    {
+      "contest": "council:64000:14",
+      "official_total": [
+        4966,
+        3571,
+        3484,
+        87
+      ],
+      "station_rows": 414,
+      "village_source_rows": 206,
+      "tsv_vote_values": 618,
+      "accepted_units": 142,
+      "combined": 8,
+      "statistics_fields": 568,
+      "accepted_four": [
+        4602,
+        3368,
+        3288,
+        80
+      ],
+      "excluded_valid": 196
+    },
+    {
+      "contest": "council:64000:15",
+      "official_total": [
+        7014,
+        4450,
+        4350,
+        100
+      ],
+      "station_rows": 939,
+      "village_source_rows": 332,
+      "tsv_vote_values": 664,
+      "accepted_units": 250,
+      "combined": 16,
+      "statistics_fields": 1000,
+      "accepted_four": [
+        5617,
+        3626,
+        3542,
+        84
+      ],
+      "excluded_valid": 808
+    }
+  ],
+  "archivedOutputsReplayedExactly": [
+    "original-village-units.json.gz",
+    "station-ballot-statistics.json.gz",
+    "reconciliation.json.gz",
+    "official-page-index.json.gz",
+    "metrics.json"
+  ],
+  "limitations": [
+    "Candidate vote cells are sourced from the TaiwanVotes village CSV and recomputed against CEC township and contest totals; not independent CEC village-by-candidate originals. Scope confirmation uses the CEC legal/online documents and city signed notice. Do not split original combined units, publish uncaptured statistics, or show exact election-day geometry.",
+    "517 plains and 520 mountain candidate units are eligible for further canonical intake design, not formally accepted or deployed here. Preserve exact excluded valid totals 1166/1250/196/808 and mark incomplete."
+  ]
+}
