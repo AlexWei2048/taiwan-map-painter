@@ -4347,7 +4347,7 @@ if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Pr
   return {...entry,status,metrics,scopeOnly:true,dataStatus:conflict?'conflict':gap?'partial':paired?'complete':'unknown',
    verificationStatus:status==='recorded'?'verified':status==='partial_verified'?'partial':conflict?'conflict':'unverified'};
  }
- const api={publicCoverageNote,minorityVotingSummary,townCoverage,appendNantou1990TownshipYearbook,appendAssembly96AdditionalRosters,appendPenghu2024FiveBallots,appendAssembly1996RegistrationReview,legislative1989Coverage,loadLegislative1989Coverage,appendAssembly1991Bulletins,appendPenghuLaterReview,appendPenghu1990Period,appendPenghu1990Gender,appendYunlin1990FourTowns,appendEastLocal,eastGazetteChecks,appendHualien1994WinnerEvidence,appendCentralEarly,isEarlyLocalCycle,loadEarlyLocalCoverage,appendTaoyuanEarly,council1989Coverage,loadExpansionCoverage,applyExpansionStandard,provincialTaipei1989OriginalCoverage,assemblyTaipei1996OriginalCoverage,assembly1996KaohsiungOriginalCoverage,assembly1991ListTextCoverage,assembly1996PartyCountCoverage,provincialTermReview,provincialMiaoliTownReview,assembly1996ProfileCoverage,assembly2005NominationCoverage,provincialCouncil1989TaoyuanCoverage,assembly1991AggregateCoverage,assembly1991InventoryCoverage,township1990Coverage,council1990Coverage,kaohsiungCouncil1990Coverage,taipeiCouncil1990Coverage,yilanTownship1990Coverage,yilanCouncil1990Coverage,taipeiTownship1990Coverage,earlyAssemblyTaipei1991Coverage,earlyAssemblyKaohsiung1991Coverage,adjudicateYilanAssembly1996,earlyAssemblyOfficialCoverage,earlyAssemblyListOfficialCoverage,provincialCouncil1989OfficialCoverage,provincialCouncilByElectionCoverage,provincialByElectionAudit,validateYilanProvincialArchive,provincialCouncil1989Coverage,earlyLocalCoverage,assemblyByElectionCoverage,earlyAssemblyCoverage,nationalAssemblyCoverage,provincialCouncilCoverage,governorCoverage,byElectionMatrix,analyze,composeLocalRoster,appendLocal2010Dimensions,appendLocal2009Sources,appendPingtungFive,prepareOptions,cycleEvidence,labels,countyKey,countyLabel,countyRows,applicability,matrixEntry,explicitTownScope,canonicalTown,applyGeographicReport};
+ const api={levelRows,publicCoverageNote,minorityVotingSummary,townCoverage,appendNantou1990TownshipYearbook,appendAssembly96AdditionalRosters,appendPenghu2024FiveBallots,appendAssembly1996RegistrationReview,legislative1989Coverage,loadLegislative1989Coverage,appendAssembly1991Bulletins,appendPenghuLaterReview,appendPenghu1990Period,appendPenghu1990Gender,appendYunlin1990FourTowns,appendEastLocal,eastGazetteChecks,appendHualien1994WinnerEvidence,appendCentralEarly,isEarlyLocalCycle,loadEarlyLocalCoverage,appendTaoyuanEarly,council1989Coverage,loadExpansionCoverage,applyExpansionStandard,provincialTaipei1989OriginalCoverage,assemblyTaipei1996OriginalCoverage,assembly1996KaohsiungOriginalCoverage,assembly1991ListTextCoverage,assembly1996PartyCountCoverage,provincialTermReview,provincialMiaoliTownReview,assembly1996ProfileCoverage,assembly2005NominationCoverage,provincialCouncil1989TaoyuanCoverage,assembly1991AggregateCoverage,assembly1991InventoryCoverage,township1990Coverage,council1990Coverage,kaohsiungCouncil1990Coverage,taipeiCouncil1990Coverage,yilanTownship1990Coverage,yilanCouncil1990Coverage,taipeiTownship1990Coverage,earlyAssemblyTaipei1991Coverage,earlyAssemblyKaohsiung1991Coverage,adjudicateYilanAssembly1996,earlyAssemblyOfficialCoverage,earlyAssemblyListOfficialCoverage,provincialCouncil1989OfficialCoverage,provincialCouncilByElectionCoverage,provincialByElectionAudit,validateYilanProvincialArchive,provincialCouncil1989Coverage,earlyLocalCoverage,assemblyByElectionCoverage,earlyAssemblyCoverage,nationalAssemblyCoverage,provincialCouncilCoverage,governorCoverage,byElectionMatrix,analyze,composeLocalRoster,appendLocal2010Dimensions,appendLocal2009Sources,appendPingtungFive,prepareOptions,cycleEvidence,labels,countyKey,countyLabel,countyRows,applicability,matrixEntry,explicitTownScope,canonicalTown,applyGeographicReport};
  if(typeof module!=='undefined'&&module.exports){module.exports=api;return}
  root.HistoryCoverage=api;
  const doc=root.document,$=id=>doc.getElementById(id);
@@ -4988,6 +4988,12 @@ if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Pr
   }catch{if(token===request)villageReport=null}
  }
  // A geography is a view of the same election. Never infer lower-level results from totals.
+ function voteScopeState(r,k){
+  const raw=r.status?.[k]||r.state||'unknown',v=r.verifiedVillageReturns;
+  if(v?.partialCoverage&&['missing','unknown','partial','recorded','partial_verified'].includes(raw)&&
+     (k==='votes'&&v.voteCells>0||k==='statistics'&&v.statisticsFields>0))return 'partial';
+  return raw;
+ }
  function levelRows(office,entry,scopes,reportReady=true){
   const ms=[...(entry.metrics||[])],by=entry.byRecords||[],out=[];
   if(entry.regionView)for(const key of ['votes','stats'])ms.push({key:'regional_district_'+key,complete:entry.regionView[key],total:entry.regionView.total});
@@ -4998,7 +5004,10 @@ if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Pr
    if(!known.length)return 'unknown';
    return known.every(m=>m.complete===m.total)?'recorded':known.some(m=>m.complete>0)?'partial':'missing';
   };
-  const measure=(key,source)=>by.length?by.map(r=>({complete:r[key]==='verified'?1:0,total:['verified','pending'].includes(r[key])?1:null})):source;
+  const measure=(key,source)=>by.length?by.map(r=>{
+   if(key==='turnout'&&r.statistics)return {complete:['registered_voters','ballots_cast','valid_votes','invalid_votes'].filter(f=>Number.isSafeInteger(r.statistics[f])&&r.statistics[f]>=0).length,total:4};
+   return {complete:r[key]==='verified'?1:0,total:['verified','pending'].includes(r[key])?1:null};
+  }):source;
   const main=measure('tickets',countMetric(['votes','party_ballot_votes'],/^(候选人得票|政党得票|选区候选人票表|完整候选人票表|官方候选人票表|官方候选人得票|官方候选人票数|候选人得票与逐人当选标记)$/));
   const profile=measure('turnout',countMetric(['registered_voters','ballots_cast','valid_votes','invalid_votes'],/^(选举人数|投票人数|有效票|无效票|投票概况|选区投票概况|选区四项投票统计|完整投票统计)$/));
   const add=(key,name,votes,stats,note)=>{
@@ -5010,6 +5019,7 @@ if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Pr
   const countyVotes=countMetric(['county_returns','county_split'],/分县市.*得票|^县市(得票资料|名单票)$/);
   if(entry.countyVoteView)countyVotes.push(entry.countyVoteView);
   const countyStats=countMetric(['legislative_county_profile','county_statistics'],/分县市.*统计|^县市(完整)?投票(统计|概况)$/);
+  if(office==='president'&&entry.countyVoteView&&!countyStats.length)countyStats.push(...profile);
   const grouped=local||office==='council';
   const same=office==='mayor'||by.length>0;
   if(grouped&&!by.length){
@@ -5022,7 +5032,7 @@ if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Pr
    add('district','选区',direct?countMetric(['regional_district_votes']):main,direct?countMetric(['regional_district_stats']):profile,office==='legislative'?'仅区域民代，按当届选区':'各选区分别计算席次');
   }
   add('town','乡镇市区',local?main:measure('town',countMetric(['town_split'],/分乡.*(票表|得票|明细)|^乡镇市区(名单票|得票资料)$|^乡镇候选人得票$|^区域乡镇市区得票及投票统计$/)),local?profile:countMetric(['town_statistics','legislative_town_profile'],/分乡.*统计|^乡镇市区投票(统计|概况)$|^区域乡镇市区得票及投票统计$/),local?'本级选举结果':'选区内按乡镇市区分列');
-  const status=k=>entry.status==='na'?'na':!reportReady?'error':scopes.length?scopeStatus(scopes.map(r=>({state:r.status?.[k]||'unknown'}))):entry.status==='na'?'na':'unknown';
+  const status=k=>entry.status==='na'?'na':!reportReady?'error':scopes.length?scopeStatus(scopes.map(r=>({state:voteScopeState(r,k)}))):entry.status==='na'?'na':'unknown';
   const n=scopes.reduce((s,r)=>s+(r.verifiedVillageReturns?.units||r.units||0),0);
   out.push({key:'village',name:'村里',votes:status('votes'),stats:status('statistics'),note:n?n.toLocaleString('zh-CN')+' 条原表记录，合报不拆分':'按当届村里和票种核对'});
   return out;
@@ -5102,7 +5112,7 @@ if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Pr
   if(!villageReport)panel.append(element('p','村里审计读取失败，可重新检查。未计为资料缺失。','data-help'));
   else if(scopes.length){
    const sum=k=>scopes.reduce((a,r)=>a+(r[k]||0),0).toLocaleString('zh-CN');
-   const state=scopeStatus(scopes);
+   const state=scopeStatus(scopes.map(r=>r.verifiedVillageReturns?.partialCoverage&&r.state==='missing'?{state:'partial'}:r));
    panel.append(element('p','村里原始记录'+' · '+villageReport.labels[state]+
     (scopes.some(r=>r.file)?' · 原始单元 '+sum('units')+' · 票格 '+sum('cells')+' · 合并单元 '+sum('combined')+(sum('unresolved')?' · 范围待核 '+sum('unresolved'):''):''),'audit-overview'));
    const choices=element('div',undefined,'audit-choices'),body=element('div');
@@ -5174,7 +5184,7 @@ if(year===1989&&office==='mayor'){const [r,t,k,y,p,o,g,i,h,l,f,b,n,c,m]=await Pr
   const token=++detailRequest,{labels,dimensions}=villageReport;
   detail.replaceChildren(element('h5',scopeTitle(r)));
   const badges=element('div',undefined,'audit-badges');
-  for(const [k,name] of Object.entries(dimensions))badges.append(element('span',name+' · '+labels[r.status[k]||r.state]));
+  for(const [k,name] of Object.entries(dimensions))badges.append(element('span',name+' · '+labels[voteScopeState(r,k)]));
   detail.append(badges);
   if(r.noticeFile&&/^assets\/village-precincts\/\d{4}-(kinmen|lienchiang|penghu)-notice\.json$/.test(r.noticeFile)){
    const link=element('a','设所公告与辖区明细 · '+r.noticeStations+' 所（JSON）');
