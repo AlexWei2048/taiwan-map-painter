@@ -45,3 +45,7 @@
 ### 2015 南投、彰化、台中补选村里历史参考图
 
 采用 [Kaz9487/tw-election-atlas 固定版本 10309](https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10309) 的 2014 年 9 月简化参考图资；[内政部统计地理资讯平台](https://segis.moi.gov.tw/STATCloud/ViewDetail?messageid=4482) 列有各版图资时序。政府地理资料依据[开放授权条款第 1 版](https://data.gov.tw/license)使用。依据 2014 年两份中选会公告确定 2015-02-07 补选范围，将简化参考图与三场已上线官方原表逐村核对、重新投影。南投竹山一处原图编码无法显示的硘磘里，仅凭当届公报及其 10008040005 官方代码复原图面名称；不改原票表、无村里归属推定。参考图不作为投票日法定界线，原始图资、匹配及再现说明见 `reports/research-handoffs/20261220-2015-three-by-election-reference/`。
+
+### 2011 台南、高雄及 2013 台中补选村里历史参考图
+
+参考几何取自 [Kaz9487/tw-election-atlas 的 10012 固定版本](https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012)，依[政府资料开放授权条款第 1 版](https://data.gov.tw/license)。以三场正式票表及选区原公告限定对应范围，2013 台中大里区仅东湖里与西湖里；2011 台南采用原开票表已裁定的安平/南区归属。简化参考图有版本日期，不作为投票日法定界线；复现及校验记录见 `reports/research-handoffs/20261220-2011-2013-reference-and-combined/`。

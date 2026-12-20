@@ -1,0 +1,73 @@
+{
+  "scope": "All village rows must match the original data and exact current contest scope named by the official notice, restricting Dali to Donghu and Xihu; historical reference geometries are not certified electoral boundaries.",
+  "geography": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012",
+  "geometryVersion": "10012（2011年12月参考版）",
+  "electionDayLegalBoundary": false,
+  "townsSHA256": "47401a0d6a2c9e3a9de62328950ebeefd0f3e762cdb94031ba51dd875a1e52a4",
+  "contests": {
+    "66000": {
+      "contestId": "by:legislative:2013-01-26:台中市:2",
+      "legalScope": "https://web.cec.gov.tw/api/file/02c5a28f-f5ed-4d62-8659-ac970d1877c1.pdf#page=1",
+      "scopePDFSha256": "d02752403c312eb0dc65c2526f1fd0971c5310a312eeeac71fa16afae06874d2",
+      "townships": [
+        "大肚區",
+        "大里區",
+        "沙鹿區",
+        "烏日區",
+        "霧峰區",
+        "龍井區"
+      ],
+      "officialReturns": "2013-taichung-d2-village-results.json",
+      "returnsSHA256": "3dac79aaa3c6d3063ee7b61b3b9e84786d14b6ed6e24c54f478112b055255f36",
+      "geometrySHA256": "d50c8175633da6ff772eef7632a83854ed6a00f0ea189b517694ba7a65de4bdb",
+      "renderSHA256": "245f249580007514ae4040a9e4e03fc14cd0602091fe53b42b49628ca563ed6c",
+      "rows": 92,
+      "valid": 133059,
+      "sourceNameCorrections": [],
+      "sourceGeometryRepairs": [],
+      "roundedGeometryRepairs": [],
+      "subpixelParts": []
+    },
+    "67000": {
+      "contestId": "by:legislative:2011-03-05:台南市:4",
+      "legalScope": "https://web.cec.gov.tw/api/file/40ef86f0-2ee0-4c53-ac7d-75642705b533.pdf#page=1",
+      "scopePDFSha256": "f81e502b20e1eed97e1f66a7fbbc0b04b80e67eb7c1ae876e3c0fde0a72c3f32",
+      "townships": [
+        "南區",
+        "安平區",
+        "東區"
+      ],
+      "officialReturns": "2011-tainan-d4-village-results.json",
+      "returnsSHA256": "8976dd32ea01e156792137eb91884ea04f7586004b4ad6f50cd0339bb4f24c1e",
+      "geometrySHA256": "94f48fc9aef9d73db0a96c6aa9a2e0541a693f4697fd103b38a5ab6600c22782",
+      "renderSHA256": "6f1292e78daffc900fe773fba6a8fd2701f30ff54fa4f28269c4b1d421b4faa4",
+      "rows": 99,
+      "valid": 80009,
+      "sourceNameCorrections": [],
+      "sourceGeometryRepairs": [],
+      "roundedGeometryRepairs": [],
+      "subpixelParts": []
+    },
+    "64000": {
+      "contestId": "by:legislative:2011-03-05:高雄市:4",
+      "legalScope": "https://web.cec.gov.tw/api/file/40ef86f0-2ee0-4c53-ac7d-75642705b533.pdf#page=1",
+      "scopePDFSha256": "f81e502b20e1eed97e1f66a7fbbc0b04b80e67eb7c1ae876e3c0fde0a72c3f32",
+      "townships": [
+        "仁武區",
+        "大寮區",
+        "林園區",
+        "鳥松區"
+      ],
+      "officialReturns": "2011-kaohsiung-d4-village-results.json",
+      "returnsSHA256": "d2a5f74fdacc8a38aa40e678ab2a26af636e54c1fa2f8c3a507f95fededba37e",
+      "geometrySHA256": "d2870865b34a18cf0a5108c95ace73ca72c27b381c532b79035156c69e4c6595",
+      "renderSHA256": "286ebf90ced047ab3420304ebd0da067cae91f218abc8152a88e78547bc541f3",
+      "rows": 72,
+      "valid": 77242,
+      "sourceNameCorrections": [],
+      "sourceGeometryRepairs": [],
+      "roundedGeometryRepairs": [],
+      "subpixelParts": []
+    }
+  }
+}

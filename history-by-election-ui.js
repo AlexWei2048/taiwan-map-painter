@@ -125,6 +125,24 @@
     }));
     view.setAttribute('aria-label','村里得票与投票统计');
     content.replaceChildren(note,view);loaded=true;
+    if(core.combinedVillageCount(contest.id)){
+     try{
+      const response=await fetch('assets/by-election-combined-village-returns.json?v=20261220-initial');
+      if(!response.ok)throw Error('合报资料读取失败');
+      const grouped=core.combinedVillageCase(await response.json(),contest);
+      if(!grouped)throw Error('合报资料与场次不符');
+      const selected=grouped.groups.filter(r=>!town||n(r.town)===n(town.name));
+      if(!block.isConnected)return;
+      if(selected.length){
+       const heading=el('h3','原表跨村里合报');
+       const info=el('p','以下是原表合报，票数与统计不拆分。不计入上方单村里行数，不用于地图着色。','data-help');
+       info.append(' · ',official('当届开票原表',grouped.form8),' · ',official('官方选举资料库','https://data.gov.tw/dataset/13119'));
+       const result=table(['乡镇市区','原表合报范围',...grouped.ballotOrder.map(b=>n(b.name)+'（票）'),'选举人数','实投人数','有效票','无效票'],selected.map(r=>[n(r.town),n(r.printedGroup),...r.ballotVotes.map(v=>fmt(v)),...[r.turnout.electorate,r.turnout.ballots,r.turnout.valid,r.turnout.invalid].map(v=>fmt(v))]));
+       result.setAttribute('aria-label','跨村里合报得票与投票统计');
+       content.append(heading,info,result);
+      }
+     }catch{if(block.isConnected)content.append(el('p','跨村里合报暂未载入；单村里票表不受影响。','data-help'))}
+    }
     if(reference&&reference.returns===sourceUrl){
      try{
       const shapeResponse=await fetch(reference.file+'?v='+reference.sha256.slice(0,12));

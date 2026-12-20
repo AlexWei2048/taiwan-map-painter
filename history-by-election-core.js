@@ -394,6 +394,9 @@
  }
  // Election and source version are explicit; no name-only reuse across contests.
  const villageReferenceCases=Object.freeze({
+  "by:legislative:2013-01-26:台中市:2": Object.freeze({"county":"66000","date":"2013-01-26","version":"2011 年 12 月版","count":92,"returns":"assets/historical-by-election-returns/2013-taichung-d2-village-results.json","file":"assets/by-election-village-reference/2011-10012/66000.json","sha256":"245f249580007514ae4040a9e4e03fc14cd0602091fe53b42b49628ca563ed6c","sourceLabel":"内政部统计地理资讯平台","sourceUrl":"https://segis.moi.gov.tw/STATCloud/ViewDetail?messageid=4482"}),
+  "by:legislative:2011-03-05:台南市:4": Object.freeze({"county":"67000","date":"2011-03-05","version":"2011 年 12 月版","count":99,"returns":"assets/historical-by-election-returns/2011-tainan-d4-village-results.json","file":"assets/by-election-village-reference/2011-10012/67000.json","sha256":"6f1292e78daffc900fe773fba6a8fd2701f30ff54fa4f28269c4b1d421b4faa4","sourceLabel":"内政部统计地理资讯平台","sourceUrl":"https://segis.moi.gov.tw/STATCloud/ViewDetail?messageid=4482"}),
+  "by:legislative:2011-03-05:高雄市:4": Object.freeze({"county":"64000","date":"2011-03-05","version":"2011 年 12 月版","count":72,"returns":"assets/historical-by-election-returns/2011-kaohsiung-d4-village-results.json","file":"assets/by-election-village-reference/2011-10012/64000.json","sha256":"286ebf90ced047ab3420304ebd0da067cae91f218abc8152a88e78547bc541f3","sourceLabel":"内政部统计地理资讯平台","sourceUrl":"https://segis.moi.gov.tw/STATCloud/ViewDetail?messageid=4482"}),
   "by:legislative:2015-02-07:彰化县:4": Object.freeze({"county":"10007","date":"2015-02-07","version":"2014 年 9 月版","count":164,"returns":"assets/historical-by-election-returns/2015-changhua-d4-village-results.json","file":"assets/by-election-village-reference/2015-10309/10007.json","sha256":"0ef2d4a968a98202e20ffe61a283417214ef5708d8519766292d592479d8193e","sourceLabel":"内政部统计地理资讯平台","sourceUrl":"https://segis.moi.gov.tw/STATCloud/ViewDetail?messageid=4482"}),
   "by:legislative:2015-02-07:台中市:6": Object.freeze({"county":"66000","date":"2015-02-07","version":"2014 年 9 月版","count":72,"returns":"assets/historical-by-election-returns/2015-taichung-d6-village-results.json","file":"assets/by-election-village-reference/2015-10309/66000.json","sha256":"3ef79a2f76d6d8d71c3b97a7bc5a616b0ac0619394096908ec7b79e49c96e7dc","sourceLabel":"内政部统计地理资讯平台","sourceUrl":"https://segis.moi.gov.tw/STATCloud/ViewDetail?messageid=4482"}),
   "by:legislative:2015-02-07:南投县:2": Object.freeze({"county":"10008","date":"2015-02-07","version":"2014 年 9 月版","count":142,"returns":"assets/historical-by-election-returns/2015-nantou-d2-village-results.json","file":"assets/by-election-village-reference/2015-10309/10008.json","sha256":"c8b0a986c11c617131148fbe80fbdb67277e8c5fe1947e54fce5dea357e473f8","sourceLabel":"内政部统计地理资讯平台","sourceUrl":"https://segis.moi.gov.tw/STATCloud/ViewDetail?messageid=4482"}),
@@ -437,5 +440,29 @@
   }
   return byKey.size?null:result;
  }
- return {scopeStart,inScope,activeManifest,offices,validate,precinctArchiveReference,chiayiPrecinctArchiveReference,years,contestsFor,latestForMap,candidateRows,overviewData,coverage,mapStatus,completeness,coverageSelection,villageReferenceIds,villageReference,villageReferenceRows,villageReferencePanels};
+ const combinedVillageCounts=Object.freeze({'by:legislative:2010-02-27:花蓮县:all':3,'by:legislative:2015-02-07:苗栗县:2':1,'by:legislative:2015-02-07:屏东县:3':6});
+ function combinedVillageCount(id){return Object.hasOwn(combinedVillageCounts,id)?combinedVillageCounts[id]:0}
+ function combinedVillageCase(pack,c){
+  const count=combinedVillageCount(c?.id),d=pack?.cases?.[c?.id];
+  if(!count||!d||pack.schemaVersion!==1||c.office!=='legislative'||c.nature!=='by-election'||c.electorate!=='regional'||
+   d.nature!==c.nature||d.office!==c.office||d.ballot!==c.electorate||d.date!==c.date||d.date!==c.id.split(':')[2]||
+   d.scope!=='official-combined-villages-no-allocation'||!Array.isArray(d.groups)||d.groups.length!==count||
+   !Array.isArray(d.ballotOrder)||d.ballotOrder.length!==c.candidates?.length||
+   !d.ballotOrder.every((b,i)=>b.name===c.candidates[i]?.name&&b.number===c.candidates[i]?.number))return null;
+  if(typeof d.form8!=='string'||!/^https:\/\/web\.cec\.gov\.tw\/api\/file\/[a-f0-9-]+\.pdf$/.test(d.form8))return null;
+  const fields=['electorate','ballots','valid','invalid'],towns=new Set((c.town_results||[]).map(x=>x.name));
+  const stations=new Set(),keys=new Set(),names=new Set();
+  for(const r of d.groups){
+   const b=r?.turnout,st=r?.stations,k=r?.sourceKey,n=r?.printedGroup;
+   if(!towns.has(r?.town)||typeof n!=='string'||n.length>100||!/\s|、|各[里村]/.test(n)||names.has(r.town+'|'+n)||
+    !Array.isArray(k)||k.length!==5||k.some(x=>typeof x!=='string'||!/^\d+$/.test(x))||keys.has(k.join(':'))||
+    !Array.isArray(st)||!st.length||!st.every(x=>typeof x==='string'&&/^\d{3,4}$/.test(x)&&!stations.has(x)&&stations.add(x))||
+    !Array.isArray(r.ballotVotes)||r.ballotVotes.length!==d.ballotOrder.length||!r.ballotVotes.every(isCount)||!b||
+    Object.keys(b).length!==4||!fields.every(x=>isCount(b[x]))||r.ballotVotes.reduce((a,b)=>a+b,0)!==b.valid||
+    b.valid+b.invalid!==b.ballots||b.ballots>b.electorate)return null;
+   names.add(r.town+'|'+n);keys.add(k.join(':'));
+  }
+  return d;
+ }
+ return {scopeStart,inScope,activeManifest,offices,validate,precinctArchiveReference,chiayiPrecinctArchiveReference,years,contestsFor,latestForMap,candidateRows,overviewData,coverage,mapStatus,completeness,coverageSelection,villageReferenceIds,villageReference,villageReferenceRows,villageReferencePanels,combinedVillageCount,combinedVillageCase};
 });
