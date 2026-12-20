@@ -6826,6 +6826,110 @@
       }
     },
     {
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex 授权的正式发布执行者）",
+      "reviewedAtMain": "f2ef1e0a7b354851435c0f42526fb9a54f3ca7c6",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "number": 622,
+      "head": "8afb4cfce79811a074eb01417434edd66dfe96db",
+      "reviewId": "20261221-pr622-xianxi-signed-winner-partial-live",
+      "taskKeys": [
+        "by:township:2007-04-15:彰化县:線西鄉#certified-winner-notice"
+      ],
+      "remaining": [
+        "黄宝川票数及当届推荐、两人号次和四项投票统计原表未取得，目录和已证实当选行不能代替完整票表。",
+        "公告同页两个村里长事项不在本项目范围。"
+      ],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "0f6eed30a1c8fa68f9da6d9c4cde258162e55e67"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/xianxi-2007-signed-winner-source-proof.json",
+          "blob": "68b2fd54c33edea42d41e294e9d4c485105c83ac"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-by-election-gazette-returns.json",
+          "blob": "e70d6217bb181e323182e61f2d9bda894119212c"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-by-elections.json",
+          "blob": "11950cade350eb6daa31c17dae04d8596111297e"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-by-election-core.js",
+          "blob": "56290de1128f82eacb1a0ff8c2085ab36760a6fd"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-by-election-ui.js",
+          "blob": "98dbf71ad82d363afad8cad395cd400c74a1b4d6"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261221-pr622-xianxi-stamped-scope-0500.json",
+          "blob": "aca9c089ac748032a2a463106f336c10730668cd"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261220-622-xianxi-stamped-notice-independent.json",
+          "blob": "02e3380ea111d80ddd686eb777dc472a8ffe411d"
+        }
+      ],
+      "release": {
+        "releasePR": 1172,
+        "releaseHead": "16f81775ed94e0bd05e17b8b0985f06f7e3a02b6",
+        "mergeSha": "1b0b6699f6ede09fadeacfb598dcf9003b87ed26",
+        "regressionRun": 50639243208,
+        "visualRun": 50639243213,
+        "pagesRun": 50640195561,
+        "verifyLiveRun": 50640197349
+      },
+      "review": {
+        "scopeProof": "reports/pr-backlog/20261221-pr622-xianxi-stamped-scope-0500.json",
+        "netNew": 0
+      }
+    },
+    {
       "number": 632,
       "head": "dabbc85707f0d3a8151bcf66c050fb6ce70fdeba",
       "reviewActor": "main-chat",
@@ -7737,8 +7841,8 @@
       "head": "8e4fd2c9492234c616ea66a7ebbeb5b1f9bc1492",
       "reviewActor": "main-chat",
       "reviewedBy": "蛋卷（Alex 授权的正式发布执行者）",
-      "reviewId": "20261221-798-scope-preserved-plains-803",
-      "reviewedAtMain": "4009969585ae0c759f012fe8e80f793cb613bc5a",
+      "reviewId": "20261221-798-scope-preserved-plains-reference-0500",
+      "reviewedAtMain": "f2ef1e0a7b354851435c0f42526fb9a54f3ca7c6",
       "scope": "data",
       "disposition": "verified",
       "closureApproved": false,
@@ -7845,12 +7949,12 @@
         {
           "kind": "runtime",
           "path": "history-villages.js",
-          "blob": "76fe455cd8c2a9b6519155756985e3da82d66c49"
+          "blob": "9ff4037225853d849309f3bed6f50087649e9bcf"
         },
         {
           "kind": "runtime",
           "path": "history-village-core.js",
-          "blob": "1fde81e4c3ec61a8a5b25cbfb95dac83e612d24d"
+          "blob": "ef3fafa4207f1ad394198a45ab0e5cfbbe5f95be"
         },
         {
           "kind": "runtime",
@@ -7891,6 +7995,11 @@
           "kind": "audit",
           "path": "reports/pr-backlog/20261221-kaohsiung-plains-shared-receipt-revalidation.json",
           "blob": "0a0dc4acbbc623c1863c8198dc86db0086cadd5a"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261221-kaohsiung-plains-reference-shared-scope-0500.json",
+          "blob": "5f7e30c33ca03912d88f6d7cfc791a3097084e60"
         }
       ],
       "release": {
@@ -7904,20 +8013,21 @@
       },
       "review": {
         "scopeRevalidation": "reports/pr-backlog/20261221-kaohsiung-plains-shared-receipt-revalidation.json",
-        "netNew": 0
+        "netNew": 0,
+        "latestScopeEquivalenceProof": "reports/pr-backlog/20261221-kaohsiung-plains-reference-shared-scope-0500.json"
       }
     },
     {
       "reviewActor": "main-chat",
       "reviewedBy": "蛋卷（Alex 授权的正式发布执行者）",
-      "reviewedAtMain": "7305fd3ee7957bdbeb89329b1af33594bfd76d6d",
+      "reviewedAtMain": "f2ef1e0a7b354851435c0f42526fb9a54f3ca7c6",
       "scope": "data",
       "disposition": "verified",
-      "number": 803,
-      "head": "facf1fb060fdb848ecea84e56e612ff4a3b379ca",
-      "reviewId": "20261221-pr803-mountain-520-live-partial",
       "closureApproved": false,
       "freezeApproved": false,
+      "number": 803,
+      "head": "facf1fb060fdb848ecea84e56e612ff4a3b379ca",
+      "reviewId": "20261221-pr803-both-ballots-canonical-intake-partial",
       "taskKeys": [
         "village:2026-council-mountain:64000:source:2026-mayor:64000:內門區",
         "village:2026-council-mountain:64000:source:2026-mayor:64000:彌陀區",
@@ -7950,11 +8060,40 @@
         "village:2026-council-mountain:64000:source:2026-mayor:64000:林園區",
         "village:2026-council-mountain:64000:source:2026-mayor:64000:苓雅區",
         "village:2026-council-mountain:64000:source:2026-mayor:64000:茂林區",
-        "village:2026-council-mountain:64000:source:2026-mayor:64000:鳥松區"
+        "village:2026-council-mountain:64000:source:2026-mayor:64000:鳥松區",
+        "village:2026-council-plains:64000:source:2026-mayor:64000:仁武區",
+        "village:2026-council-plains:64000:source:2026-mayor:64000:前鎮區",
+        "village:2026-council-plains:64000:source:2026-mayor:64000:大寮區",
+        "village:2026-council-plains:64000:source:2026-mayor:64000:大樹區",
+        "village:2026-council-plains:64000:source:2026-mayor:64000:大社區",
+        "village:2026-council-plains:64000:source:2026-mayor:64000:小港區",
+        "village:2026-council-plains:64000:source:2026-mayor:64000:岡山區",
+        "village:2026-council-plains:64000:source:2026-mayor:64000:左營區",
+        "village:2026-council-plains:64000:source:2026-mayor:64000:彌陀區",
+        "village:2026-council-plains:64000:source:2026-mayor:64000:旗山區",
+        "village:2026-council-plains:64000:source:2026-mayor:64000:旗津區",
+        "village:2026-council-plains:64000:source:2026-mayor:64000:杉林區",
+        "village:2026-council-plains:64000:source:2026-mayor:64000:林園區",
+        "village:2026-council-plains:64000:source:2026-mayor:64000:桃源區",
+        "village:2026-council-plains:64000:source:2026-mayor:64000:梓官區",
+        "village:2026-council-plains:64000:source:2026-mayor:64000:楠梓區",
+        "village:2026-council-plains:64000:source:2026-mayor:64000:橋頭區",
+        "village:2026-council-plains:64000:source:2026-mayor:64000:永安區",
+        "village:2026-council-plains:64000:source:2026-mayor:64000:湖內區",
+        "village:2026-council-plains:64000:source:2026-mayor:64000:燕巢區",
+        "village:2026-council-plains:64000:source:2026-mayor:64000:甲仙區",
+        "village:2026-council-plains:64000:source:2026-mayor:64000:美濃區",
+        "village:2026-council-plains:64000:source:2026-mayor:64000:苓雅區",
+        "village:2026-council-plains:64000:source:2026-mayor:64000:茂林區",
+        "village:2026-council-plains:64000:source:2026-mayor:64000:路竹區",
+        "village:2026-council-plains:64000:source:2026-mayor:64000:那瑪夏區",
+        "village:2026-council-plains:64000:source:2026-mayor:64000:阿蓮區",
+        "village:2026-council-plains:64000:source:2026-mayor:64000:鳥松區",
+        "village:2026-council-plains:64000:source:2026-mayor:64000:鳳山區"
       ],
       "remaining": [
-        "第12区平地未入库；尤其左營區廍後里0635原印私用字，只按同场次同票种原证确认，不从山地零票移植。",
-        "无投票日准确地界，40合报不拆。下一发布的480参考形状只是展示，不升级法定线或跨年可比性。"
+        "旧原印档案590组仍按其原始口径保留，不能当作新正式单村；合报不拆。原研究中两来源相异22处的法律辖里范围、原单元参与跨年比较资格未全部独立核实。",
+        "未确认当届法律边界；本批只准备484个有依据的参考形状，相关地图状态需以本发布后线上验收为准。"
       ],
       "dependencies": [
         {
@@ -7994,13 +8133,23 @@
         },
         {
           "kind": "evidence",
+          "path": "sources/villages/kaohsiung-2026-indigenous-plains/zuoying0635-proof.json",
+          "blob": "746099316a8b37579efad3a143ee759d54b965ee"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/villages/kaohsiung-2026-indigenous-plains/witness.json",
+          "blob": "fa90b24715489fba704ed1b0e1559c45817f155e"
+        },
+        {
+          "kind": "evidence",
           "path": "sources/villages/kaohsiung-2026-indigenous-mountain/witness.json",
           "blob": "5c12dcb27a3ade2925f3a9ea205c5d22176c6aec"
         },
         {
-          "kind": "evidence",
-          "path": "sources/villages/kaohsiung-2026-indigenous-mountain/workbook-check-summary.json",
-          "blob": "007967a3ca1a97875ca9d101d30b40db08cd6a13"
+          "kind": "production",
+          "path": "assets/village-elections/2026-council-plains/64000.json",
+          "blob": "01faa28fe50939c8b0d722ba532dc656a78558c5"
         },
         {
           "kind": "production",
@@ -8009,8 +8158,8 @@
         },
         {
           "kind": "production",
-          "path": "assets/village-elections/manifest.json",
-          "blob": "d1f7dfd9541ff8ab4e1426f22d1acfcdad16f33d"
+          "path": "assets/village-precincts/2026-council-reporting-64000-plains.json",
+          "blob": "d673ad1adf1e4b4bee0117f29f5111bdb67922cd"
         },
         {
           "kind": "production",
@@ -8018,19 +8167,19 @@
           "blob": "e212191bde9480a9c5ea5ae95c37e21e98dedc76"
         },
         {
-          "kind": "production",
-          "path": "assets/village-precincts/2026-council-mountain.json",
-          "blob": "dbe70d913b94d3e96cc98af3c53a2599b007a71d"
+          "kind": "runtime",
+          "path": "history-village-core.js",
+          "blob": "ef3fafa4207f1ad394198a45ab0e5cfbbe5f95be"
         },
         {
           "kind": "runtime",
           "path": "history-villages.js",
-          "blob": "e18e64e94bfcb31f87484161c061e6056499c816"
+          "blob": "9ff4037225853d849309f3bed6f50087649e9bcf"
         },
         {
           "kind": "runtime",
-          "path": "history-village-core.js",
-          "blob": "1fde81e4c3ec61a8a5b25cbfb95dac83e612d24d"
+          "path": "scripts/council-reporting-kaohsiung-803-plains-audit.cjs",
+          "blob": "4fe870f12d1e4635b8a97e481dbc2e86123ee672"
         },
         {
           "kind": "runtime",
@@ -8039,33 +8188,37 @@
         },
         {
           "kind": "audit",
-          "path": "reports/pr-backlog/20261221-pr803-kaohsiung-mountain-live-scope.json",
-          "blob": "802856deeb963e318546e923d44e17fe4ee777c3"
+          "path": "reports/pr-backlog/20261221-pr803-both-ballots-live-scope-0500.json",
+          "blob": "18e6831efdf7cc72730d79fbe493eb4b417b1e41"
         },
         {
           "kind": "audit",
-          "path": "reports/research-handoffs/20261221-kaohsiung-indigenous-replay/proof.json",
-          "blob": "6476a0ebb493b5f935db2f6c8f06fc8a15a8cfc6"
+          "path": "reports/pr-backlog/20261221-pr803-kaohsiung-mountain-live-scope.json",
+          "blob": "802856deeb963e318546e923d44e17fe4ee777c3"
         }
       ],
       "release": {
-        "releasePR": 1188,
-        "releaseHead": "5ad55c084cceb9d85f3ea87ae1c0710e73229d67",
-        "mergeSha": "7305fd3ee7957bdbeb89329b1af33594bfd76d6d",
-        "regressionRun": 50675768667,
-        "visualRun": 50675768641,
-        "pagesRun": 50676803471,
-        "verifyLiveRun": 50676804912
+        "releasePR": 1190,
+        "releaseHead": "47dc245f15cf4aef0c195382ce644ffde93584c7",
+        "mergeSha": "f2ef1e0a7b354851435c0f42526fb9a54f3ca7c6",
+        "regressionRun": 50679178171,
+        "visualRun": 50679178044,
+        "pagesRun": 50680236107,
+        "verifyLiveRun": 50680237781
       },
       "review": {
-        "scopeProof": "reports/pr-backlog/20261221-pr803-kaohsiung-mountain-live-scope.json",
-        "sourceUnits": 520,
-        "individualVillages": 480,
-        "combinedReportingUnits": 40,
-        "candidateVoteCells": 1182,
-        "statisticsFields": 2080,
-        "referenceMapCoverageAtThisRelease": 0,
-        "existingReportingUnitsNotRepeated": 294
+        "scopeProof": "reports/pr-backlog/20261221-pr803-both-ballots-live-scope-0500.json",
+        "plainsCanonicalUnits": 518,
+        "mountainCanonicalUnits": 520,
+        "newTotalCanonicalUnits": 1038,
+        "plainsCandidateCells": 1554,
+        "mountainCandidateCells": 1182,
+        "totalCanonicalCandidateCells": 2736,
+        "plainsStatistics": 2072,
+        "mountainStatistics": 2080,
+        "totalCanonicalStatistics": 4152,
+        "plainsExistingPrintedOnly": 296,
+        "mountainExistingPrintedOnly": 294
       }
     },
     {
@@ -15258,8 +15411,8 @@
       "head": "05d75c5fcd225ccbc9a9238dbdfda2879ae57f15",
       "reviewActor": "main-chat",
       "reviewedBy": "蛋卷（正式发布执行者）",
-      "reviewId": "20261221-889-scope-preserved-plains-803",
-      "reviewedAtMain": "4009969585ae0c759f012fe8e80f793cb613bc5a",
+      "reviewId": "20261221-889-scope-preserved-plains-reference-0500",
+      "reviewedAtMain": "f2ef1e0a7b354851435c0f42526fb9a54f3ca7c6",
       "scope": "data",
       "disposition": "verified",
       "closureApproved": false,
@@ -15458,7 +15611,7 @@
         {
           "kind": "runtime",
           "path": "history-villages.js",
-          "blob": "76fe455cd8c2a9b6519155756985e3da82d66c49"
+          "blob": "9ff4037225853d849309f3bed6f50087649e9bcf"
         },
         {
           "kind": "audit",
@@ -15468,12 +15621,17 @@
         {
           "kind": "runtime",
           "path": "history-village-core.js",
-          "blob": "1fde81e4c3ec61a8a5b25cbfb95dac83e612d24d"
+          "blob": "ef3fafa4207f1ad394198a45ab0e5cfbbe5f95be"
         },
         {
           "kind": "audit",
           "path": "reports/pr-backlog/20261221-kaohsiung-plains-shared-receipt-revalidation.json",
           "blob": "0a0dc4acbbc623c1863c8198dc86db0086cadd5a"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261221-kaohsiung-plains-reference-shared-scope-0500.json",
+          "blob": "5f7e30c33ca03912d88f6d7cfc791a3097084e60"
         }
       ],
       "exclusions": [
@@ -15482,7 +15640,8 @@
       ],
       "review": {
         "scopeRevalidation": "reports/pr-backlog/20261221-kaohsiung-plains-shared-receipt-revalidation.json",
-        "netNew": 0
+        "netNew": 0,
+        "latestScopeEquivalenceProof": "reports/pr-backlog/20261221-kaohsiung-plains-reference-shared-scope-0500.json"
       }
     },
     {

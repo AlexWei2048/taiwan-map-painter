@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "reviewedAtMain": "f2ef1e0a7b354851435c0f42526fb9a54f3ca7c6",
+  "scope": "Only equivalent live Tainan 2026 plains and Kaohsiung regional referencing behavior across a Kaohsiung Plains-only selector change.",
+  "records": [
+    {
+      "number": 798,
+      "head": "8e4fd2c9492234c616ea66a7ebbeb5b1f9bc1492",
+      "changes": [
+        {
+          "path": "history-villages.js",
+          "before": "76fe455cd8c2a9b6519155756985e3da82d66c49",
+          "after": "9ff4037225853d849309f3bed6f50087649e9bcf"
+        },
+        {
+          "path": "history-village-core.js",
+          "before": "1fde81e4c3ec61a8a5b25cbfb95dac83e612d24d",
+          "after": "ef3fafa4207f1ad394198a45ab0e5cfbbe5f95be"
+        }
+      ],
+      "remaining": [
+        "只验收已经正式上线的平地第12区421独立村里和47原印合报；山地第13区没有本批入库，麻豆0423原组、其他十三组未完成辖里核验部分必须保留。",
+        "平地龙崎和110行只确认原印候选零票、未确认全部村里四项；准确选举日边界、代码与跨年可比性未在本批验收。",
+        "24项既有原印统计是同一组重复索引，不当作数值新增。"
+      ]
+    },
+    {
+      "number": 889,
+      "head": "05d75c5fcd225ccbc9a9238dbdfda2879ae57f15",
+      "changes": [
+        {
+          "path": "history-villages.js",
+          "before": "76fe455cd8c2a9b6519155756985e3da82d66c49",
+          "after": "9ff4037225853d849309f3bed6f50087649e9bcf"
+        },
+        {
+          "path": "history-village-core.js",
+          "before": "1fde81e4c3ec61a8a5b25cbfb95dac83e612d24d",
+          "after": "ef3fafa4207f1ad394198a45ab0e5cfbbe5f95be"
+        }
+      ],
+      "remaining": [
+        "未核完一般投开票所逐邻归属、精确界线及原研究最终交付范围；本回执仅覆盖479条归一邻段，并非七区全任务的结案批准。"
+      ]
+    }
+  ],
+  "sourceDoNotCountAgain": [
+    "Tainan six existing overlap links and 24 already published values unchanged.",
+    "Kaohsiung regional five scope/legal addenda and 479 prior reviewed neighboring relations unchanged."
+  ],
+  "publicAssetComparisons": 5,
+  "targetedTests": 2,
+  "mapDispatchEquivalence": true,
+  "netNew": 0
+}
