@@ -512,7 +512,7 @@ test('Single-seat by-election legend uses the elected mark and split ballots doc
  assert(marked.some(s=>s.includes('吴建德')));assert(marked.some(s=>s.includes('董昌华')));
 });
 
-test('2023 Taipei district 3 displays official village tabulations without a village map claim',{timeout:35000},async t=>{
+test('2023 Taipei district 3 displays official village tabulations with labeled historical reference geometry',{timeout:35000},async t=>{
  const executablePath=process.env.ISLAND_TEST_CHROMIUM||undefined;
  const browser=await chromium.launch({headless:true,executablePath,args:executablePath?['--no-sandbox']:[]});t.after(()=>browser.close());
  const page=await browser.newPage({viewport:{width:390,height:860}});
@@ -523,7 +523,9 @@ test('2023 Taipei district 3 displays official village tabulations without a vil
  await block.locator('tbody tr').nth(61).waitFor({timeout:9000});
  assert.equal(await block.locator('tbody tr').count(),62);
  assert.match(await block.textContent(),/正守里/);
- assert.match(await block.textContent(),/当届准确边界待核/);
+ await block.locator('[data-by-village-reference]').waitFor({timeout:9000});
+ assert.match(await block.textContent(),/非投票日法定界线/);
+ assert.equal(await block.locator('[data-reference-village]').count(),62);
  assert.equal(await page.locator('#byElectionLevel option[value="village"]').count(),0);
  await page.locator('#byElectionLevel').selectOption('town');
  await page.locator('#byElectionTown').selectOption('松山區');
