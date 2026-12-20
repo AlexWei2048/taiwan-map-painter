@@ -38,3 +38,14 @@ test('1998 Yilan provincial by-election town returns close without inventing loc
  const a=require('../sources/history-expansion/national-assembly-by-elections-staging.json').records[0],m=A.specialByElectionModel({...a,office:'national-assembly'});assert(m.locatable);assert.equal(m.towns.length,0);assert.equal(m.records.length,0);
  const p=A.specialByElectionModel({office:'provincial-council',date:'1996-05-12',county:null,candidates:[],statistics:{}});assert.equal(p.locatable,false);
 });
+
+test('1999 Yilan National Assembly by-election maps only six original-image-verified towns',()=>{
+ const r=require('../sources/history-expansion/national-assembly-by-elections-staging.json').records.find(x=>x.date==='1999-03-27'&&x.county==='宜蘭縣'),v=A.specialByElectionModel({...r,office:'national-assembly',town:'verified'});
+ assert.equal(v.towns.length,6);assert.equal(v.towns.reduce((s,r)=>s+r.valid,0),39621);assert.equal(v.towns.filter(t=>t.leaders[0].number===1).length,4);
+ const rest=['羅東鎮','蘇澳鎮','冬山鄉','三星鄉','五結鄉','南澳鄉'],geo=[...r.towns,...rest].map(name=>({name,county:'宜蘭縣',d:'M0,0Z',box:[0,0,1,1]}));
+ assert.deepEqual(A.matchArchiveTownShapes(geo,v).map(x=>x.name),r.towns);
+ assert.throws(()=>A.matchArchiveTownShapes(geo.slice(1),v));
+ assert.throws(()=>A.matchArchiveTownShapes([...geo,geo[0]],v));
+ assert.throws(()=>A.specialByElectionModel({...r,townVotes:r.townVotes.slice(1),office:'national-assembly',town:'verified'}));
+ assert.equal(A.specialByElectionModel({...r,officialReturnEvidence:{},office:'national-assembly',town:'verified'}).towns.length,0);
+});

@@ -965,3 +965,23 @@ test('Official Pingtung 2015 colors only supported villages and shows held towns
  assert.equal(await b.getByRole('region',{name:'村里得票与投票统计'}).locator('tbody tr').count(),15);
  assert.match(await b.textContent(),/瓦磘村/);assert.deepEqual(errors,[]);
 });
+
+test('1999 Yilan Assembly by-election uses six selectable historical township results', {timeout:90000},async t=>{
+ const b=await chromium.launch({headless:true});t.after(()=>b.close());
+ const p=await b.newPage({viewport:{width:1280,height:900}}),errors=[];
+ p.on('pageerror',e=>errors.push(e.message));
+ await p.goto(base+'#/history/legislative/2026');
+ await p.locator('#historyCoverageOpen').click();
+ await p.selectOption('#historyCoverageOffice','national-assembly');
+ await p.selectOption('#historyCoverageNature','by-election');
+ const btn=p.locator('#historyCoverageMatrix button[aria-label^="宜兰县 1999"]');await btn.click();
+ const graph=p.locator('#historyCoverageDetail svg[aria-label*="乡镇得票地图"]');
+ await graph.locator('path').nth(5).waitFor();
+ assert.equal(await graph.locator('path').count(),6);
+ assert.equal(await graph.getByRole('button',{name:/罗东|冬山/}).count(),0);
+ await graph.getByRole('button',{name:/宜兰市/}).focus();
+ await p.keyboard.press('Enter');
+ await p.getByRole('heading',{name:/宜兰市.*14,763/}).waitFor();
+ assert.match(await p.locator('#historyCoverageDetail').innerText(),/几何为历史行政区重建参考/);
+ assert.deepEqual(errors,[]);
+});

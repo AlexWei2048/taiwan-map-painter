@@ -150,6 +150,7 @@
  Object.assign(versions,{'history-village-core.js':'20261220-east-reference1','history-villages.js':'20261221-tainan-plains-798'});
  Object.assign(versions,{'history-by-election-core.js':'20261221-taitung-2010-reference','history-by-election-ui.js':'20261221-taitung-2010-reference','history-by-election.css':'20261220-oldtaichung-reference'});
  versions['history-coverage.js']='20261221-as91-initial-announcement-name';
+ versions['history-early-seat-map.js']='20261221-yilan-assembly-1999-reference';
  function createHistoryLoader({loadStyle,loadScript,getView,getCandidates=()=>null,preloadScripts=()=>{},getByElectionCore=()=>null,fetchByElection=(url,options)=>globalThis.fetch(url,options)}){
   let pending=null,trendPending=null,candidatePending=null,byPending=null,byCorePending=null,byDataPending=null;
   function load(){
