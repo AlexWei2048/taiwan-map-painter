@@ -166,6 +166,11 @@ function reconcile(s){
    const result=require('./council-reporting-chiayi-772-intake-audit.cjs').audit(readJSON,s,parent);
    return {checks:checks+result.checks,issues:[...issues,...result.issues]};
   }
+  if(s.year===2026&&s.office==='council'&&s.countyCode==='10007'&&['plains','mountain'].includes(s.ballot)){
+   const readJSON=file=>read(file,p=>JSON.parse(fs.readFileSync(p)));
+   const result=require('./council-reporting-changhua-783-intake-audit.cjs').audit(readJSON,s,parent);
+   return {checks:checks+result.checks,issues:[...issues,...result.issues]};
+  }
   if(s.year===2026&&s.office==='council'&&s.countyCode==='10017'&&['plains','mountain'].includes(s.ballot)){
    const readJSON=file=>read(file,p=>JSON.parse(fs.readFileSync(p)));
    const result=require('./council-reporting-keelung-762-intake-audit.cjs').audit(readJSON,s,parent);

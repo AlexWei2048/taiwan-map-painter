@@ -354,6 +354,14 @@ function publish(read,save,report,tasks,recorded,summary){
     r.reportingArchiveOnlyRows=g.rows;
     r.reportingArchiveStatisticsAlreadyPublished=0;
    }
+   else if(r.countyCode==='10007'&&['plains','mountain'].includes(r.ballot)){
+    const spec=require('./council-reporting-changhua-783-intake-audit.cjs');
+    if(r.file!==spec.dataFile(r.ballot))throw Error('彰化正式村里分片不符');
+    const overlap=spec.archiveOverlap(read,read(r.file),g.file);
+    r.reportingArchiveRowsIncludedInFormal=overlap.linked;
+    r.reportingArchiveOnlyRows=overlap.archiveOnly;
+    r.reportingArchiveStatisticsAlreadyPublished=overlap.statisticsAlreadyPublished;
+   }
    else if(r.countyCode==='10017'&&['plains','mountain'].includes(r.ballot)){
     const spec=require('./council-reporting-keelung-762-intake-audit.cjs');
     if(r.file!==spec.dataFile(r.ballot))throw Error('基隆原住民议员分片不符');

@@ -820,3 +820,19 @@ test('Keelung mountain and plains show only the validated partial village maps',
    await p.locator('#villageMap path[data-unit]').first().waitFor();
  }
 });
+
+test('Changhua verified plains and mountain villages appear on the reference map and in results',{timeout:90000},async t=>{
+ const p=await page(t,route('council',2026,'彰化县','plains'));
+ for(const [ballot,count,valid] of [['plains',189,673],['mountain',264,1087]]){
+   if(ballot==='mountain')await p.selectOption('#villageBallot',ballot);
+   await p.waitForFunction(b=>HistoryVillages.getData()?.d?.ballot===b,ballot);
+   const note=p.locator('#villageChanghua783Scope');await note.waitFor();
+   assert.match(await note.innerText(),/平地189里和山地264里.*不代表全县或选区总票.*2026-11-26.*非投票日法定边界/);
+   assert.deepEqual(await p.evaluate(()=>{const d=HistoryVillages.getData();return [d.units.length,d.matches.size,d.units.reduce((a,u)=>a+u.statistics.valid_votes,0)]}),[count,count,valid]);
+   const town=await p.evaluate(()=>HistoryVillages.getData().units[0].townCode);
+   await p.selectOption('#villageTownFilter',town);
+   const first=p.locator('#villageMap path[data-unit][tabindex="0"]').first();await first.waitFor();await first.focus();await p.keyboard.press('Enter');
+   if(await p.locator('#historyResultDialog').evaluate(d=>d.open))await p.locator('#closeHistoryResult').click();
+   await p.locator('#villageDetail table').first().waitFor();
+ }
+});

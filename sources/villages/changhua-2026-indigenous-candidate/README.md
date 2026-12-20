@@ -1,0 +1,7 @@
+# 彰化 2026 縣議員第9／10區：正式村里資料與參考圖候選
+- 狀態：僅候選，未變更網站、審計、現有發布分支、任務狀態或 PR；前一正式 main be8813b24410b40b0cf02d0153d707000e814181。#783 研究固定頭 edef440e629fae524a5ecfd80d02a526f4b1b07e；#1158/#1159 是已發的原列證據，不是正式村里票表。
+- 中選會 https://vote.cec.gov.tw/home/assets/all.zip SHA256 29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d；解出縣表3-2(彰化縣)為 changhua.xls。逐候選人對主庫，兩票種各1087所、26鄉鎮逐鍵對帳。
+- 當屆設所原件 https://web.cec.gov.tw/api/file/91dd5ae1-e7c1-4d12-9745-8e8682b110fe.ods SHA256 4e567864a79e25b04e7861a673e72dc106d3d33bb845298651a7536271f8a8f7 存為 notice.ods。範圍公告 https://info.cec.gov.tw/vote2026/static/file/2074fdd683844689b5bbdfe0e3ac48b3.pdf SHA256 827bd5169868721cd45186c88ddc4206e17d6f202be07d02ebba80797b144629。
+- 從固定研究頭取 original-village-units.json.gz (Git blob 1964abb9c2b0af7ce47fa4dd70ad55e9adc6f1dd) 及 station-ballot-statistics.json.gz (585c9282469439def7b206e91d3af55e072d439b)，參考台票源及已存檔。行政區圖自 NLSC 原版（data.gov.tw/dataset/7438），SHA256 892e12fb56b081fb5463f5c13a6b67ee48d658250b9b877250a5f809bcd9023d，2026-11-26；OGR 取 COUNTYCODE=10007 轉 EPSG:4326 為 changhua.geojson；原始縣圖形 ST_IsValid 無失敗。原始幾何只供參考，不是法定界線。用 main runtime 現圖按正式代碼、原名及必要簡繁轉換核對。
+- 以 ISLAND_REPO 指定固定 main 檢出路徑，從上述原件所在目錄執行 python3 screen.py、python3 validate.py（需 xlrd、Node 及 GitHub 既有 OpenCC）。受控原表／研究/少數民族所轄三重複核後，453 票種×單村里候選，平地189 (673有效票)、山地264 (1087有效票)，合計2490候選票格、1812四統計；原列證據已有重疊，不新增或重報原列統計；尚無對應正式資產 10007.json。對 4 個逐站公告不能逐里律證的候選另隔離，不拆合報、不由地址推村里；典型芬園0247原交接衝突維持隔離。
+- 尚須：確認跨欄公告合併列、標準正式格式與 manifest、原列證據與正式層去重、地圖/表交互測試、四庫及完整度重算、受控發布及線上核驗。不得以候選推全縣覆蓋或關閉 #783。
