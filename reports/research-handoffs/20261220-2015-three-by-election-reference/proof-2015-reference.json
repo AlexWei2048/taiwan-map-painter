@@ -1,0 +1,88 @@
+{
+  "scope": "All village rows must match the original data and full district named in the election-day official notice; historical reference geometries are not certified electoral boundaries.",
+  "geography": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10309",
+  "geometryVersion": "10309（2014年9月版本）",
+  "electionDayLegalBoundary": false,
+  "townsSHA256": "8a2bdc18bf0a177c7d017becdf1bd91b97ead702aae00675a5bc9fae4f933c25",
+  "contests": {
+    "10007": {
+      "contestId": "by:legislative:2015-02-07:彰化县:4",
+      "legalScope": "https://web.cec.gov.tw/api/file/350a9101-69b1-4574-b6e5-afd76c542a6e.pdf#page=1",
+      "scopePDFSha256": "de0024739042110eb098f57156a06877fb83513710788432679348891a8fbb75",
+      "townships": [
+        "二水鄉",
+        "員林鎮",
+        "大村鄉",
+        "永靖鄉",
+        "田中鎮",
+        "田尾鄉",
+        "社頭鄉"
+      ],
+      "officialReturns": "2015-changhua-d4-village-results.json",
+      "returnsSHA256": "1320abc4f1bccb1e224f760e9bcb50a6c3e7d14d8d5a76ead62a78ed0e98c4c2",
+      "geometrySHA256": "bda3e51da38bd99cc43128ef01e2baafc35c598635c37588b7eb651058b70df9",
+      "renderSHA256": "0ef2d4a968a98202e20ffe61a283417214ef5708d8519766292d592479d8193e",
+      "rows": 164,
+      "valid": 96831,
+      "sourceNameCorrections": [],
+      "sourceGeometryRepairs": [],
+      "roundedGeometryRepairs": [],
+      "subpixelParts": []
+    },
+    "66000": {
+      "contestId": "by:legislative:2015-02-07:台中市:6",
+      "legalScope": "https://web.cec.gov.tw/api/file/350a9101-69b1-4574-b6e5-afd76c542a6e.pdf#page=1",
+      "scopePDFSha256": "de0024739042110eb098f57156a06877fb83513710788432679348891a8fbb75",
+      "townships": [
+        "中區",
+        "南區",
+        "東區",
+        "西區"
+      ],
+      "officialReturns": "2015-taichung-d6-village-results.json",
+      "returnsSHA256": "1cdf32d24b0c5358dba55f741cec946baaf79b64b31a46671feba9a5d0b1d2b8",
+      "geometrySHA256": "d5846625f31651249aaca1ed3197a39822fb551d6336324d79b9fa19c76a4ab9",
+      "renderSHA256": "3ef79a2f76d6d8d71c3b97a7bc5a616b0ac0619394096908ec7b79e49c96e7dc",
+      "rows": 72,
+      "valid": 78060,
+      "sourceNameCorrections": [],
+      "sourceGeometryRepairs": [],
+      "roundedGeometryRepairs": [],
+      "subpixelParts": []
+    },
+    "10008": {
+      "contestId": "by:legislative:2015-02-07:南投县:2",
+      "legalScope": "https://web.cec.gov.tw/api/file/6f3cb7f9-28fd-4f3f-889c-bb587c46f0da.pdf#page=16",
+      "scopePDFSha256": "945a4bda5865ef59253b8d349ecb47453a3a469cf5a51f4dcf1c9e4fb4a0079c",
+      "townships": [
+        "信義鄉",
+        "南投市",
+        "名間鄉",
+        "水里鄉",
+        "竹山鎮",
+        "集集鎮",
+        "鹿谷鄉"
+      ],
+      "officialReturns": "2015-nantou-d2-village-results.json",
+      "returnsSHA256": "54ff750ed52f58732f432ad6ba250a9b510d38c0923692aad13b8b018e7af7c1",
+      "geometrySHA256": "1fe0fc50c53f5062fe894112f8d74b10aca6f9fdba72649c8845bc4c584a8d0c",
+      "renderSHA256": "c8b0a986c11c617131148fbe80fbdb67277e8c5fe1947e54fce5dea357e473f8",
+      "rows": 142,
+      "valid": 75692,
+      "sourceNameCorrections": [
+        {
+          "id": "10008040005",
+          "raw": "??里",
+          "nameOfficial": "硘磘里",
+          "evidence": [
+            "https://web.cec.gov.tw/api/file/bbdc8e39-7b34-465f-b857-b50167423cc2.pdf#page=2",
+            "https://build.fhir.org/ig/fhir-nidrs/nidrs/CodeSystem-cdc-village-code.html"
+          ]
+        }
+      ],
+      "sourceGeometryRepairs": [],
+      "roundedGeometryRepairs": [],
+      "subpixelParts": []
+    }
+  }
+}

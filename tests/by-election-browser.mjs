@@ -550,13 +550,25 @@ test('Official Form 8 grouped village results preserve five district scopes',{ti
   await block.locator('summary').click();
   await block.locator('tbody tr').nth(count-1).waitFor();
   assert.equal(await block.locator('tbody tr').count(),count);
-  assert.match(await block.textContent(),/当届准确边界待核/);
+  if(year===2015){
+   await block.locator('[data-reference-village]').nth(count-1).waitFor();
+   assert.equal(await block.locator('[data-reference-village]').count(),count);
+   assert.match(await block.textContent(),/非投票日法定界线/);
+   assert.equal(await block.getByRole('link',{name:'内政部统计地理资讯平台'}).getAttribute('href'),'https://segis.moi.gov.tw/STATCloud/ViewDetail?messageid=4482');
+  }else{
+   assert.match(await block.textContent(),/当届准确边界待核/);
+   assert.equal(await block.locator('[data-reference-village]').count(),0);
+  }
   assert.equal(await page.locator('#byElectionLevel option[value="village"]').count(),0);
   await page.locator('#byElectionLevel').selectOption('town');
   await page.locator('#byElectionTown').selectOption(town);
   await block.locator('summary').click();
   await block.locator('tbody tr').nth(townCount-1).waitFor();
   assert.equal(await block.locator('tbody tr').count(),townCount);
+  if(year===2015){
+   await block.locator('[data-reference-village]').nth(townCount-1).waitFor();
+   assert.equal(await block.locator('[data-reference-village]').count(),townCount);
+  }
  }
 });
 
