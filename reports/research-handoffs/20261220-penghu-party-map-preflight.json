@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "main": "7f2291e49ef2a573d89012c6f261392f44c1a56f",
+  "branchPurpose": "2016/2020 party-village county pilot",
+  "rules": "Later reference matches do not establish election-day boundaries; no polygon activation, no inferred membership.",
+  "mapRecords": [
+    {
+      "year": 2016,
+      "electionDate": "2016-01-16",
+      "countyCode": "10016",
+      "reference": "2023-09-28",
+      "referenceShapeCount": 96,
+      "referenceDisplayMatches": 96,
+      "missingReferenceMatches": [],
+      "withoutGateGeometryStatus": "current_reference",
+      "withoutGateGeometryDate": "2026-11-26",
+      "legalGeometryEnabled": false
+    },
+    {
+      "year": 2020,
+      "electionDate": "2020-01-11",
+      "countyCode": "10016",
+      "reference": "2023-09-28",
+      "referenceShapeCount": 96,
+      "referenceDisplayMatches": 96,
+      "missingReferenceMatches": [],
+      "withoutGateGeometryStatus": "current_reference",
+      "withoutGateGeometryDate": "2026-11-26",
+      "legalGeometryEnabled": false
+    }
+  ]
+}
