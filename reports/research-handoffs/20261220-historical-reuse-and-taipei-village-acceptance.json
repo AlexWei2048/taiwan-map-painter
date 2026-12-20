@@ -1,0 +1,376 @@
+{
+  "schemaVersion": 1,
+  "baseline": "70d51e280939153f6e26dc43ce1b68cecec1e878",
+  "scope": "target-grain historical reuse; not polling-station presentation",
+  "historicalInventory": {
+    "batchReviewUniquePrs": 8,
+    "results": [
+      {
+        "number": 1134,
+        "state": "closed",
+        "merged": true,
+        "head": "c4c97af65d6470c688ba3d0e3bea0549385aaf30",
+        "title": "发布 2009 云林、南投与 2013 台中三场补选逐所票表"
+      },
+      {
+        "number": 1135,
+        "state": "closed",
+        "merged": true,
+        "head": "a4f0164f0c497ca7e6846dfb12da1ecc1bad2c43",
+        "title": "发布 2010 年新竹县、嘉义县及花莲县补选逐所票表"
+      },
+      {
+        "number": 1136,
+        "state": "closed",
+        "merged": true,
+        "head": "aaca8ab2c6f8a7de19abb6186caa3d1d367738e5",
+        "title": "发布 2011 年台南第 4 选区补选逐所票表"
+      },
+      {
+        "number": 232,
+        "state": "closed",
+        "merged": false,
+        "head": "2d77238a2765eae282e70950e6dbf1c1b437a335",
+        "title": "研究交接：2011 台南、高雄第4区补选公告及台南198所原始票表"
+      },
+      {
+        "number": 319,
+        "state": "closed",
+        "merged": true,
+        "head": "3c9085fa6ad2fe94ae7184a22415ebea02580b66",
+        "title": "研究交接：2010 花莲补选 277 所原表及新竹、桃园性别投票统计"
+      },
+      {
+        "number": 320,
+        "state": "closed",
+        "merged": true,
+        "head": "98792c0789962b0ae017668387364a11c204ab91",
+        "title": "研究交接：2010 新竹县、嘉义县第2区补选 585 所原表"
+      },
+      {
+        "number": 325,
+        "state": "closed",
+        "merged": false,
+        "head": "7642067a722c49dd4ed3ca7339bb459cd825b769",
+        "title": "研究交接：2009 云林第2区、南投第1区补选 470 所原表"
+      },
+      {
+        "number": 326,
+        "state": "closed",
+        "merged": false,
+        "head": "a5b9ae2e7475b8c93fa4f540c9b32fb679d31fb8",
+        "title": "研究交接：2013 台中与 2015 南投、屏东补选 667 所原表"
+      }
+    ],
+    "matches": [
+      {
+        "contestId": "by:legislative:2009-09-26:云林县:2",
+        "path": "assets/historical-by-election-returns/2009-yunlin-d2-legislative.json",
+        "researchPR": 325,
+        "releasePR": 1134,
+        "verifiedFormalParent": {
+          "towns": 9,
+          "hasCandidateVotes": true,
+          "hasStatistics": true
+        },
+        "pendingFields": [
+          "actual_scope",
+          "election_date_roster",
+          "original_returns",
+          "statistics",
+          "boundary",
+          "mapping"
+        ],
+        "evidenceStart": {
+          "url": "https://web.cec.gov.tw/api/file/4c7e8830-90b2-4559-82dc-99bf2f8ec3ff.pdf",
+          "pdf_pages": [
+            1,
+            11
+          ],
+          "sha256": "855801457ace51b6edfe2be6b4543d40dbffe13e1183a2e0bbe359a2434f21c5",
+          "pdfPages": [
+            1,
+            11
+          ],
+          "document": "表8"
+        },
+        "classification": [
+          "C",
+          "D"
+        ],
+        "remaining": [
+          "原印村里标签不作法定边界，不拆跨里票。",
+          "崙峯里源档保留原表和目读说明。"
+        ],
+        "disposition": "Require evidence that official printed villages define reporting jurisdictions covering all stations; do not infer by names or venue."
+      },
+      {
+        "contestId": "by:legislative:2009-12-05:南投县:1",
+        "path": "assets/historical-by-election-returns/2009-nantou-d1-legislative.json",
+        "researchPR": 325,
+        "releasePR": 1134,
+        "verifiedFormalParent": {
+          "towns": 6,
+          "hasCandidateVotes": true,
+          "hasStatistics": true
+        },
+        "pendingFields": [
+          "actual_scope",
+          "election_date_roster",
+          "original_returns",
+          "statistics",
+          "boundary",
+          "mapping"
+        ],
+        "evidenceStart": {
+          "url": "https://web.cec.gov.tw/api/file/a1722429-0ff2-46d3-ac5e-352df199f886.pdf",
+          "pdf_pages": [
+            1,
+            10
+          ],
+          "sha256": "7da93354f4e0fb2c640f85b0fc9f1adc9195c5a8ed0b2f2a039e143382ac0cfc",
+          "pdfPages": [
+            1,
+            10
+          ],
+          "document": "表8"
+        },
+        "classification": [
+          "C",
+          "D"
+        ],
+        "remaining": [
+          "原印村里标签不作法定边界，不拆跨里票。",
+          "鱼池乡326所共和村／新城村合报。选区所号非连续，保留原号。"
+        ],
+        "disposition": "Require evidence that official printed villages define reporting jurisdictions covering all stations; do not infer by names or venue."
+      },
+      {
+        "contestId": "by:legislative:2013-01-26:台中市:2",
+        "path": "assets/historical-by-election-returns/2013-taichung-d2-legislative.json",
+        "researchPR": 326,
+        "releasePR": 1134,
+        "verifiedFormalParent": {
+          "towns": 6,
+          "hasCandidateVotes": true,
+          "hasStatistics": true
+        },
+        "pendingFields": [
+          "actual_scope",
+          "election_date_roster",
+          "original_returns",
+          "statistics",
+          "boundary",
+          "mapping"
+        ],
+        "evidenceStart": {
+          "url": "https://web.cec.gov.tw/api/file/260ffc89-32c0-4d45-b905-f2bfcddcfbd2.pdf",
+          "pdf_pages": [
+            1,
+            10
+          ],
+          "sha256": "f4ce203254ae7f35a4e27a3d6e30debf5cf96771b6b374384f94a2f475fdd393",
+          "pdfPages": [
+            1,
+            10
+          ],
+          "document": "表8"
+        },
+        "classification": [
+          "C",
+          "D"
+        ],
+        "remaining": [
+          "原印村里标签不作法定边界，不拆跨里票。",
+          "大里区只含東湖里、西湖里。"
+        ],
+        "disposition": "Require evidence that official printed villages define reporting jurisdictions covering all stations; do not infer by names or venue."
+      },
+      {
+        "contestId": "by:legislative:2010-02-27:新竹县:all",
+        "path": "assets/historical-by-election-returns/2010-hsinchu-county-legislative.json",
+        "researchPR": 320,
+        "releasePR": 1135,
+        "verifiedFormalParent": {
+          "towns": 13,
+          "hasCandidateVotes": true,
+          "hasStatistics": true
+        },
+        "pendingFields": [
+          "actual_scope",
+          "election_date_roster",
+          "original_returns",
+          "statistics",
+          "boundary",
+          "mapping"
+        ],
+        "evidenceStart": {
+          "url": "https://web.cec.gov.tw/api/file/23dce3e8-bf89-446c-b96d-637d40d3d44f.pdf",
+          "sha256": "40754d78a777425adea5f245594260dd2030aa9c0dc1348dbcb1cd518d6abbe9",
+          "pdf_page_count": 16,
+          "document": "表8"
+        },
+        "classification": [
+          "C",
+          "D"
+        ],
+        "remaining": [
+          "仅投开票所原数，不推定当届村里法定边界或分票。",
+          "上捷里、□林里、水□村为原印或待核字样，不推定规范村名。"
+        ],
+        "disposition": "Require evidence that official printed villages define reporting jurisdictions covering all stations; do not infer by names or venue."
+      },
+      {
+        "contestId": "by:legislative:2010-02-27:嘉義县:2",
+        "path": "assets/historical-by-election-returns/2010-chiayi-d2-legislative.json",
+        "researchPR": 320,
+        "releasePR": 1135,
+        "verifiedFormalParent": {
+          "towns": 10,
+          "hasCandidateVotes": true,
+          "hasStatistics": true
+        },
+        "pendingFields": [
+          "actual_scope",
+          "election_date_roster",
+          "original_returns",
+          "statistics",
+          "boundary",
+          "mapping"
+        ],
+        "evidenceStart": {
+          "url": "https://web.cec.gov.tw/api/file/f226f535-3dff-42c7-a035-41303e38c7aa.pdf",
+          "sha256": "164911d4a103555b6463dd407fe76334499b08bb966f1ecd05a363ce7ff2474f",
+          "pdf_page_count": 11,
+          "document": "表8"
+        },
+        "classification": [
+          "C",
+          "D"
+        ],
+        "remaining": [
+          "仅投开票所原数，不推定当届村里法定边界或分票。",
+          "2010年前后同名村不作跨年对应；四处缺字使用当届官方所别分配清册作证。"
+        ],
+        "disposition": "Require evidence that official printed villages define reporting jurisdictions covering all stations; do not infer by names or venue."
+      },
+      {
+        "contestId": "by:legislative:2010-02-27:花蓮县:all",
+        "path": "assets/historical-by-election-returns/2010-hualien-legislative.json",
+        "researchPR": 319,
+        "releasePR": 1135,
+        "verifiedFormalParent": {
+          "towns": 13,
+          "hasCandidateVotes": true,
+          "hasStatistics": true
+        },
+        "pendingFields": [
+          "actual_scope",
+          "election_date_roster",
+          "original_returns",
+          "statistics",
+          "boundary",
+          "mapping"
+        ],
+        "evidenceStart": {
+          "url": "https://web.cec.gov.tw/api/file/0c9e6c9b-bcc1-4c37-8095-49e57bf509e0.pdf",
+          "sha256": "e4ab55805261556aaf7e2d1dac75f44bfcb9a4ced63e8a19f17908857eca85d3",
+          "document": "表8",
+          "registeredBySexSource": {
+            "url": "https://web.cec.gov.tw/api/file/e18f85ef-6b25-44c9-9939-b5a36d54dd51.pdf",
+            "sha256": "d84ad029c3413bc114735e918aa9aa7845f75aa735fe584d176925ce27f6938f"
+          }
+        },
+        "classification": [
+          "C",
+          "D"
+        ],
+        "remaining": [
+          "仅投开票所原数，不推定当届村里法定边界或分票。",
+          "022、023、029 三所跨里不拆分。按性别仅登记选举人数，不是实投。"
+        ],
+        "disposition": "Separate single-scope and merged station assignments; retain 022/023/029 intact."
+      },
+      {
+        "contestId": "by:legislative:2011-03-05:台南市:4",
+        "path": "assets/historical-by-election-returns/2011-tainan-d4-legislative.json",
+        "researchPR": 232,
+        "releasePR": 1136,
+        "verifiedFormalParent": {
+          "towns": 3,
+          "hasCandidateVotes": true,
+          "hasStatistics": true
+        },
+        "pendingFields": [
+          "actual_scope",
+          "election_date_roster",
+          "original_returns",
+          "statistics",
+          "boundary",
+          "mapping"
+        ],
+        "evidenceStart": {
+          "url": "https://web.cec.gov.tw/api/file/9abfc179-270c-4c95-9b9c-7445ddf8c81e.pdf",
+          "sha256": "38946cc8e8f7f21006c0b9af8813522185a7e15c84ba49bbabfa99ba26291473",
+          "document": "表8",
+          "pdfPages": [
+            227,
+            238
+          ],
+          "scopeNotice": {
+            "url": "https://web.cec.gov.tw/api/file/40ef86f0-2ee0-4c53-ac7d-75642705b533.pdf",
+            "sha256": "f81e502b20e1eed97e1f66a7fbbc0b04b80e67eb7c1ae876e3c0fde0a72c3f32",
+            "notice": "1003150007"
+          }
+        },
+        "classification": [
+          "C",
+          "D"
+        ],
+        "remaining": [
+          "逐所票表无里别，不建立村里映射；不修改现有正式行政区汇总或地图。",
+          "原表与逐所复算投票率为 27.57%；同册会议记录第107页所载 71.01% 未采。",
+          "不涉及同日高雄第四选区的逐所结果。"
+        ],
+        "disposition": "Need contemporary assignment or direct official village returns; no village labels in source table."
+      }
+    ]
+  },
+  "formalCandidate": {
+    "task": "village:by:legislative:2023-01-08:台北市:3",
+    "sourceAsset": "assets/historical-by-election-returns/2023-taipei-d3-village-tabulation.json",
+    "existingDownloadPreviouslyVerified": true,
+    "proofResearchPR": 335,
+    "scope": "Official printed village totals, no station aggregation or map",
+    "fieldsProposedComplete": [
+      "original_returns",
+      "statistics"
+    ],
+    "fieldsRemain": [
+      "actual_scope",
+      "election_date_roster",
+      "boundary",
+      "mapping"
+    ],
+    "units": 62,
+    "candidateVoteCells": 186,
+    "turnoutFields": 248,
+    "countyOrDistrictOrTownNewValues": 0,
+    "independentlyNewVotes": 0,
+    "targetView": "by-election Results and statistics > official village tabulation",
+    "tests": {
+      "fullVillageAudit": {
+        "datasets": 15,
+        "units": 89063,
+        "errors": 0
+      },
+      "focusedNodePassed": 15,
+      "focusedChromiumPassed": 1
+    },
+    "queueCountBeforeAfter": [
+      175,
+      175
+    ],
+    "newMapCoverage": 0
+  }
+}

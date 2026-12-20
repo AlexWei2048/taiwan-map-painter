@@ -135,7 +135,11 @@ function publish(read,save,report,tasks,recorded,summary){
   }
   for(const task of tasks)if(task.county===county&&task.year===year&&['president','legislative'].includes(task.office))task.noticeFile=file;
  }
- const byTasks=special.map(({status,...s})=>({...s,fields:['actual_scope','election_date_roster','original_returns','statistics','boundary','mapping']}));
+ require('./by-election-printed-village-audit.cjs').apply(read,by,special);
+ const byTasks=special.map(({status,...s})=>{
+  const satisfied=s.verifiedVillageReturns?.fields||[];
+  return {...s,fields:['actual_scope','election_date_roster','original_returns','statistics','boundary','mapping'].filter(f=>!satisfied.includes(f))};
+ });
  const sum=k=>recorded.reduce((n,r)=>n+(r[k]??0),0);
  // A regional council shard cannot cover either reserved electorate.
  const council=read('assets/history-2026.json').contests.filter(c=>c.election_id==='2026-council');
