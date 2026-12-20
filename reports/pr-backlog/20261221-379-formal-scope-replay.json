@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "sourcePR": 379,
+  "sourceHead": "c6151a797beab7f0d341decdc6a7891da4cfa1c8",
+  "replayedAgainstMain": "c68c02d4c97705b4c587a99677cd89ac9bd4ac9c",
+  "scope": "2020-01-11 澎湖县领导人及区域立委两票种，原始逐所只作为县、乡镇实值核对",
+  "officialOriginals": [
+    {
+      "path": "sources/history-expansion/research/2020-penghu-local-election-night/original/president.pdf",
+      "sha256": "77ca4fbad83b28b9cecdd2f5a276c51fa567dc1d1da67a93a83b19a560d673b6"
+    },
+    {
+      "path": "sources/history-expansion/research/2020-penghu-local-election-night/original/regional.pdf",
+      "sha256": "098d316172eb5d037ec86355cf94bb3ef76341fa283c61b3875043c935bcce2d"
+    }
+  ],
+  "formalAndPublicExact": [
+    {
+      "path": "assets/village-precincts/2020-president-regional.json",
+      "sha256": "99ee1ab0efedd43c3f54433db77cc88bc373366fa8456500b867e3c68d3a92f7"
+    },
+    {
+      "path": "assets/historical-election-returns/2020-penghu-legislative-regional.json",
+      "sha256": "94025dc49c1b29482ab11534ec3d5a8c12721ba671ad7b718027e9c05f795fee"
+    }
+  ],
+  "replayScript": "sources/history-expansion/research/2020-penghu-local-election-night/verify-published.py",
+  "countyAndTownSubtotalsMatched": true,
+  "matched": {
+    "voteCells": 714,
+    "statisticsFields": 952,
+    "townshipsPerBallot": 6
+  },
+  "newFormalDataValues": 0,
+  "missingFieldsNetReduction": 0,
+  "closureApproved": false,
+  "remaining": [
+    "四个源验证及地理任务仍待核；地方选委会与官方中央表为同一官方来源体系，不能记作政大、TaiwanVotes互证。",
+    "未核定本批投开票所选举当届的全部辖邻和村里法定边界；不另发布逐所数据，不改任何村里票、地图或别的票种。"
+  ]
+}

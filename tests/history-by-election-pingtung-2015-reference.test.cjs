@@ -1,0 +1,21 @@
+const a=require('node:assert/strict'),test=require('node:test'),{readFileSync}=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),C=require('../history-by-election-core.js');
+const raw=p=>readFileSync(path.join(__dirname,'..',p)),read=p=>JSON.parse(raw(p)),sha=b=>crypto.createHash('sha256').update(b).digest('hex');
+const id='by:legislative:2015-02-07:屏东县:3';
+test('2015 Pingtung historical reference joins only 148 supported villages and leaves four townships uncolored',()=>{
+ const m=C.villageReference(id);a.ok(m);
+ const d=read(m.returns),s=read(m.file),r=C.villageReferenceRows(d,s);
+ a.equal(sha(raw(m.returns)),'f1bd8dfd4fd2608141189aa459688d47381d297bcc6dafb46c958412caf11061');
+ a.equal(sha(raw(m.file)),m.sha256);
+ a.deepEqual(m.uncoloredTowns,['來義鄉','春日鄉','獅子鄉','牡丹鄉']);a.equal(m.uncoloredVillageCount,27);
+ a.equal(r?.length,148);a.equal(new Set(r.map(x=>x.shape.townId)).size,13);
+ a.deepEqual(r.filter(x=>x.shape.id==='10013170001').map(x=>[x.shape.nameOfficial,x.unit.villageNameAsPrinted]),[['瓦磘村','瓦磘村']]);
+ a.equal(r.reduce((n,x)=>n+x.unit.turnout.valid,0),65109);
+ a.ok(r.every(x=>!m.uncoloredTowns.includes(x.shape.town)));
+ const combined=read('assets/by-election-combined-village-returns.json').cases[id].groups;
+ a.equal(combined.length,6);a.deepEqual(combined.map(r=>r.stations).flat().sort(),['063','064','153','160','161','162']);
+ a.equal(C.villageReferenceRows({...d,publicationStatus:'official-form8-village-results'},s),null);
+ a.equal(C.villageReferenceRows({...d,groupEvidence:{...d.groupEvidence,heldTowns:['來義鄉']}},s),null);
+ a.equal(C.villageReferenceRows(d,[{...s[0],id:'10013300001',townId:'10013300'},...s.slice(1)]),null);
+ a.equal(C.villageReferenceRows(d,[{...s[0],town:'來義鄉'},...s.slice(1)]),null);
+ a.equal(C.villageReferenceRows(d,[...s.slice(1),s[1]]),null);
+});

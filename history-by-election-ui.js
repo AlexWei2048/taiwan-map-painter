@@ -158,7 +158,12 @@
         const limited=!town||n(town.name)===n(reference.combinedOnlyTown);
         note.firstChild.textContent='部分村里结果。当前范围 '+fmt(rows.length)+' 个村里；下图为历史参考，不是投票日法定边界。'+(limited?' '+n(reference.combinedOnlyTown)+'的'+reference.combinedOnlyVillages.map(n).join('、')+'有原表合报，分别的完整票数未核实，不着色。':'');
        }
+       if(reference.uncoloredTowns){
+        note.firstChild.textContent='部分村里结果。当前范围 '+fmt(rows.length)+' 个村里；下图为历史参考，不是投票日法定边界。'+(!town?' '+reference.uncoloredTowns.map(n).join('、')+'缺完整的独立村里票表，不着色；原表合报另列。':'');
+       }
        content.insertBefore(panel,view);
+      }else if(town&&reference.uncoloredTowns?.some(x=>n(x)===n(town.name))){
+       note.firstChild.textContent=n(town.name)+'缺完整的独立村里票表，不绘制村里着色；可查看乡镇总计及下方原表合报。';
       }else if(reference.withheldTown&&town&&n(town.name)===n(reference.withheldTown)){
        note.firstChild.textContent='官方原表村里统计。当前范围 '+fmt(rows.length)+' 个村里；历史范围待核，'+n(reference.withheldTown)+'仅列票表，暂不着色。';
       }
