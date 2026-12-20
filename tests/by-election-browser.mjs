@@ -687,7 +687,7 @@ test('Daan and Zhongli by-election reference shapes honor both historical legal 
  assert.deepEqual(err,[]);
 });
 
-test('Partial official village results do not claim all villages or map coverage',{timeout:90000},async t=>{
+test('Partial official village results never claim complete village or map coverage',{timeout:90000},async t=>{
  const browser=await chromium.launch({headless:true});t.after(()=>browser.close());
  const page=await browser.newPage(),errors=[];
  page.on('pageerror',e=>errors.push(e.message));
@@ -720,6 +720,10 @@ test('Partial official village results do not claim all villages or map coverage
    assert.equal(await panel.locator('[data-reference-village="10005070011"],[data-reference-village="10005070005"]').count(),0);
    assert.match(await panel.textContent(),/坪林里、西坪里.*不着色/);
    assert.match(await combined.textContent(),/259/);
+  }else if(id==='by:legislative:2015-02-07:屏东县:3'){
+   await refs.nth(147).waitFor();assert.equal(await refs.count(),148);
+   assert.match(await panel.textContent(),/来义乡、春日乡、狮子乡、牡丹乡.*不着色/);
+   assert.match(await panel.textContent(),/下图为历史参考，不是投票日法定边界/);
   }else{
    assert.equal(await refs.count(),0);
    assert.match(await panel.textContent(),/不为村里地图着色/);
