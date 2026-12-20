@@ -3,10 +3,11 @@ const read=p=>JSON.parse(fs.readFileSync(path.join(__dirname,'..',p),'utf8'));
 const key='by:legislative:2023-01-08:台北市:3';
 test('historical reference lookup never falls back to nearby contests or regular elections',()=>{
  assert.equal(C.villageReference(key).count,62);
+ assert.notEqual(C.villageReference('by:legislative:2019-01-27:台北市:2')?.file,C.villageReference(key).file);
  for(const id of [key.replace('2023','2019'),key.replace(':3',':2'),key.replace('by:','regular:'),'constructor',null])assert.equal(C.villageReference(id),null);
 });
-test('all five maps join the exact official return, never an out-of-scope or duplicate unit',()=>{
- const contests=[[key,62,115800],[key.replace('2023-01-08:台北市:3','2023-03-04:南投县:2'),143,91460],['by:legislative:2022-01-09:台中市:2',90,171251],['by:legislative:2019-03-16:金门县:all',37,24803],['by:legislative:2019-03-16:台南市:2',179,133587]];
+test('all eight maps join the exact official return, never an out-of-scope or duplicate unit',()=>{
+ const contests=[[key,62,115800],[key.replace('2023-01-08:台北市:3','2023-03-04:南投县:2'),143,91460],['by:legislative:2022-01-09:台中市:2',90,171251],['by:legislative:2019-03-16:金门县:all',37,24803],['by:legislative:2019-03-16:台南市:2',179,133587],['by:legislative:2019-03-16:新北市:3',103,109318],['by:legislative:2019-03-16:彰化县:1',119,91803],['by:legislative:2019-01-27:台北市:2',63,80798]];
  for(const [id,count,valid] of contests){
   const m=C.villageReference(id),d=read(m.returns),g=read(m.file);
   assert.equal(crypto.createHash('sha256').update(fs.readFileSync(path.join(__dirname,'..',m.file))).digest('hex'),m.sha256);

@@ -37,3 +37,7 @@
 ### 金门、台南 2019 补选村里历史参考图
 
 数据同属内政部地政司[村里界历史图资](https://data.gov.tw/dataset/130549)，使用 [Kaz9487/tw-election-atlas 2018 年简化版](https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/107)，依据[政府资料开放授权条款第 1 版](https://data.gov.tw/license)。逐村配对与投影指纹见 [验收前证据](https://github.com/AlexWei2048/taiwan-map-painter/commit/0b9733e335f4995d55037527a717fd1ee40b2bdd)；仅供参考，非法定界线。乌坵分图不改变统计范围和原始坐标，独立比例尺只用于查看。
+
+### 新北、彰化、台北 2019 补选村里历史参考图
+
+参考几何沿用台湾内政部村里界开放资料，经 [Kaz9487/tw-election-atlas 固定版本](https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo)的 107 年简化版转制，适用[政府资料开放授权条款第 1 版](https://data.gov.tw/license)。本项目按当届官方公报逐村匹配中选会既有正式票表，并重新投影；未重用第三方票数，也未取得该版官方原始压缩包。参考图不是当届法定界线。新北第 3 区 103 个、彰化第 1 区 119 个、台北第 2 区 63 个村里，按场次绑定，不与台北 2023 年补选共用几何文件。出处、文件指纹和验证记录随候选保存。
