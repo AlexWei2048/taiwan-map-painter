@@ -714,9 +714,18 @@ test('Partial official village results do not claim all villages or map coverage
    assert.match(await panel.textContent(),/票数与统计不拆分/);
    if(id==='by:legislative:2009-12-05:南投县:1'){assert.match(await combined.textContent(),/共和村、新城村/);assert.match(await combined.textContent(),/354/);}
   }else assert.equal(await combined.count(),0);
-  assert.equal(await panel.locator('[data-reference-village]').count(),0);
+  const refs=panel.locator('[data-reference-village]');
+  if(id==='by:legislative:2015-02-07:苗栗县:2'){
+   await refs.nth(139).waitFor();assert.equal(await refs.count(),140);
+   assert.equal(await panel.locator('[data-reference-village="10005070011"],[data-reference-village="10005070005"]').count(),0);
+   assert.match(await panel.textContent(),/坪林里、西坪里.*不着色/);
+   assert.match(await combined.textContent(),/259/);
+  }else{
+   assert.equal(await refs.count(),0);
+   assert.match(await panel.textContent(),/不为村里地图着色/);
+  }
   const msg=await panel.textContent();
-  assert.match(msg,/部分村里结果/);assert.match(msg,/不为村里地图着色/);assert.doesNotMatch(msg,/领票未投/);
+  assert.match(msg,/部分村里结果/);assert.doesNotMatch(msg,/领票未投/);
  }
  assert.deepEqual(errors,[]);
 });
@@ -901,5 +910,20 @@ test('Official 2009 Miaoli village calls show 130 results, 107 reference shapes,
  if(!await block.evaluate(n=>n.open))await block.locator('summary').click();
  await shapes.nth(23).waitFor();assert.equal(await shapes.count(),24);
  assert.equal(await block.locator('tbody tr').count(),24);
+ assert.deepEqual(errors,[]);
+});
+
+test('Official Miaoli 2015 Zhuolan renders only its nine verifiable village shapes beside the combined result',{timeout:85000},async t=>{
+ const browser=await chromium.launch({headless:true});t.after(()=>browser.close());
+ const page=await browser.newPage({viewport:{width:390,height:860}}),errors=[];page.on('pageerror',e=>errors.push(e.message));
+ const id='by:legislative:2015-02-07:苗栗县:2';
+ await page.goto(base+'#/history/legislative/2015?level=district&nature=by-election&byContest='+encodeURIComponent(id));
+ await page.locator('#byElectionLevel').selectOption('town');await page.locator('#byElectionTown').selectOption('卓蘭鎮');
+ const b=page.locator('#byElectionPrintedVillageReturns');
+ if(!await b.evaluate(n=>n.open))await b.locator('summary').click();
+ const s=b.locator('[data-reference-village]');await s.nth(8).waitFor();assert.equal(await s.count(),9);
+ assert.equal(await b.getByRole('region',{name:'村里得票与投票统计'}).locator('tbody tr').count(),9);
+ const g=b.getByRole('region',{name:'跨村里合报得票与投票统计'});assert.equal(await g.locator('tbody tr').count(),1);assert.match(await g.textContent(),/259/);
+ assert.match(await b.textContent(),/坪林里、西坪里.*不着色/);assert.match(await b.textContent(),/非投票日法定界线/);
  assert.deepEqual(errors,[]);
 });
