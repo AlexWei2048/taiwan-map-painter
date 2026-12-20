@@ -419803,11 +419803,11 @@
       "office": "legislative",
       "ballot": "regional",
       "expectedVillageCount": null,
-      "sourceUnits": 45,
-      "individualVillages": 38,
+      "sourceUnits": 141,
+      "individualVillages": 134,
       "combinedUnits": 7,
       "unresolvedUnits": 0,
-      "candidateVoteCells": 328,
+      "candidateVoteCells": 712,
       "referenceMatched": 0,
       "exactBoundaryCount": 0,
       "independentVerified": 0,
@@ -419986,6 +419986,111 @@
               "officialVillageCodeMissing": 1,
               "explicitStationMappings": 0,
               "candidateVoteCells": 4,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            }
+          ]
+        },
+        {
+          "county": "澎湖县",
+          "countyCode": "10016",
+          "geometryVersion": null,
+          "geometryDate": null,
+          "geometryStatus": "boundary_pending",
+          "towns": [
+            {
+              "townCode": "10016010",
+              "town": "马公市",
+              "sourceUnits": 33,
+              "individualVillages": 33,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 0,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 132,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10016020",
+              "town": "湖西乡",
+              "sourceUnits": 22,
+              "individualVillages": 22,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 0,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 88,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10016030",
+              "town": "白沙乡",
+              "sourceUnits": 15,
+              "individualVillages": 15,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 0,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 60,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10016040",
+              "town": "西屿乡",
+              "sourceUnits": 11,
+              "individualVillages": 11,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 0,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 44,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10016050",
+              "town": "望安乡",
+              "sourceUnits": 9,
+              "individualVillages": 9,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 0,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 36,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10016060",
+              "town": "七美乡",
+              "sourceUnits": 6,
+              "individualVillages": 6,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 0,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 24,
               "expectedVillageCount": null,
               "exactBoundaryCount": 0,
               "independentVerification": "pending",
@@ -420625,6 +420730,3724 @@
             "historical_geometry"
           ],
           "reason": "original combined statistics preserved without allocation"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0002",
+          "name": "复兴里",
+          "sourceCode": "100160100002",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0003",
+          "name": "长安里",
+          "sourceCode": "100160100003",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0004",
+          "name": "中央里",
+          "sourceCode": "100160100004",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0005",
+          "name": "启明里",
+          "sourceCode": "100160100005",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0006",
+          "name": "重庆里",
+          "sourceCode": "100160100006",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0007",
+          "name": "中兴里",
+          "sourceCode": "100160100007",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0008",
+          "name": "光复里",
+          "sourceCode": "100160100008",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0009",
+          "name": "光荣里",
+          "sourceCode": "100160100009",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0010",
+          "name": "光明里",
+          "sourceCode": "100160100010",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0011",
+          "name": "朝阳里",
+          "sourceCode": "100160100011",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0012",
+          "name": "阳明里",
+          "sourceCode": "100160100012",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0013",
+          "name": "重光里",
+          "sourceCode": "100160100013",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0014",
+          "name": "西卫里",
+          "sourceCode": "100160100014",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0015",
+          "name": "西文里",
+          "sourceCode": "100160100015",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0016",
+          "name": "东文里",
+          "sourceCode": "100160100016",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0017",
+          "name": "案山里",
+          "sourceCode": "100160100017",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0018",
+          "name": "光华里",
+          "sourceCode": "100160100018",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0019",
+          "name": "前寮里",
+          "sourceCode": "100160100019",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0020",
+          "name": "石泉里",
+          "sourceCode": "100160100020",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0021",
+          "name": "菜园里",
+          "sourceCode": "100160100021",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0022",
+          "name": "东卫里",
+          "sourceCode": "100160100022",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0023",
+          "name": "安宅里",
+          "sourceCode": "100160100023",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0024",
+          "name": "乌崁里",
+          "sourceCode": "100160100024",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0025",
+          "name": "兴仁里",
+          "sourceCode": "100160100025",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0026",
+          "name": "铁线里",
+          "sourceCode": "100160100026",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0027",
+          "name": "山水里",
+          "sourceCode": "100160100027",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0028",
+          "name": "锁港里",
+          "sourceCode": "100160100028",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0029",
+          "name": "五德里",
+          "sourceCode": "100160100029",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0030",
+          "name": "井垵里",
+          "sourceCode": "100160100030",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0031",
+          "name": "[嵵]里里",
+          "sourceCode": "100160100031",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0032",
+          "name": "风柜里",
+          "sourceCode": "100160100032",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0033",
+          "name": "虎井里",
+          "sourceCode": "100160100033",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0034",
+          "name": "桶盘里",
+          "sourceCode": "100160100034",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "湖西乡",
+          "unitId": "10:016:01:020:0001",
+          "name": "湖西村",
+          "sourceCode": "100160200001",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "湖西乡",
+          "unitId": "10:016:01:020:0002",
+          "name": "湖东村",
+          "sourceCode": "100160200002",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "湖西乡",
+          "unitId": "10:016:01:020:0003",
+          "name": "青螺村",
+          "sourceCode": "100160200003",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "湖西乡",
+          "unitId": "10:016:01:020:0004",
+          "name": "白坑村",
+          "sourceCode": "100160200004",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "湖西乡",
+          "unitId": "10:016:01:020:0005",
+          "name": "南寮村",
+          "sourceCode": "100160200005",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "湖西乡",
+          "unitId": "10:016:01:020:0006",
+          "name": "北寮村",
+          "sourceCode": "100160200006",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "湖西乡",
+          "unitId": "10:016:01:020:0007",
+          "name": "红罗村",
+          "sourceCode": "100160200007",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "湖西乡",
+          "unitId": "10:016:01:020:0008",
+          "name": "西溪村",
+          "sourceCode": "100160200008",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "湖西乡",
+          "unitId": "10:016:01:020:0009",
+          "name": "成功村",
+          "sourceCode": "100160200009",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "湖西乡",
+          "unitId": "10:016:01:020:0010",
+          "name": "东石村",
+          "sourceCode": "100160200010",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "湖西乡",
+          "unitId": "10:016:01:020:0011",
+          "name": "中西村",
+          "sourceCode": "100160200011",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "湖西乡",
+          "unitId": "10:016:01:020:0012",
+          "name": "潭边村",
+          "sourceCode": "100160200012",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "湖西乡",
+          "unitId": "10:016:01:020:0013",
+          "name": "鼎湾村",
+          "sourceCode": "100160200013",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "湖西乡",
+          "unitId": "10:016:01:020:0014",
+          "name": "许家村",
+          "sourceCode": "100160200014",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "湖西乡",
+          "unitId": "10:016:01:020:0015",
+          "name": "沙港村",
+          "sourceCode": "100160200015",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "湖西乡",
+          "unitId": "10:016:01:020:0016",
+          "name": "城北村",
+          "sourceCode": "100160200016",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "湖西乡",
+          "unitId": "10:016:01:020:0017",
+          "name": "太武村",
+          "sourceCode": "100160200017",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "湖西乡",
+          "unitId": "10:016:01:020:0018",
+          "name": "隘门村",
+          "sourceCode": "100160200018",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "湖西乡",
+          "unitId": "10:016:01:020:0019",
+          "name": "林投村",
+          "sourceCode": "100160200019",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "湖西乡",
+          "unitId": "10:016:01:020:0020",
+          "name": "尖山村",
+          "sourceCode": "100160200020",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "湖西乡",
+          "unitId": "10:016:01:020:0021",
+          "name": "龙门村",
+          "sourceCode": "100160200021",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "湖西乡",
+          "unitId": "10:016:01:020:0022",
+          "name": "菓叶村",
+          "sourceCode": "100160200022",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "白沙乡",
+          "unitId": "10:016:01:030:0001",
+          "name": "中屯村",
+          "sourceCode": "100160300001",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "白沙乡",
+          "unitId": "10:016:01:030:0002",
+          "name": "讲美村",
+          "sourceCode": "100160300002",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "白沙乡",
+          "unitId": "10:016:01:030:0003",
+          "name": "城前村",
+          "sourceCode": "100160300003",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "白沙乡",
+          "unitId": "10:016:01:030:0004",
+          "name": "镇海村",
+          "sourceCode": "100160300004",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "白沙乡",
+          "unitId": "10:016:01:030:0005",
+          "name": "港子村",
+          "sourceCode": "100160300005",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "白沙乡",
+          "unitId": "10:016:01:030:0006",
+          "name": "岐头村",
+          "sourceCode": "100160300006",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "白沙乡",
+          "unitId": "10:016:01:030:0007",
+          "name": "小赤村",
+          "sourceCode": "100160300007",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "白沙乡",
+          "unitId": "10:016:01:030:0008",
+          "name": "赤崁村",
+          "sourceCode": "100160300008",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "白沙乡",
+          "unitId": "10:016:01:030:0009",
+          "name": "瓦硐村",
+          "sourceCode": "100160300009",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "白沙乡",
+          "unitId": "10:016:01:030:0010",
+          "name": "后寮村",
+          "sourceCode": "100160300010",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "白沙乡",
+          "unitId": "10:016:01:030:0011",
+          "name": "通梁村",
+          "sourceCode": "100160300011",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "白沙乡",
+          "unitId": "10:016:01:030:0012",
+          "name": "吉贝村",
+          "sourceCode": "100160300012",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "白沙乡",
+          "unitId": "10:016:01:030:0013",
+          "name": "鸟屿村",
+          "sourceCode": "100160300013",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "白沙乡",
+          "unitId": "10:016:01:030:0014",
+          "name": "员贝村",
+          "sourceCode": "100160300014",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "白沙乡",
+          "unitId": "10:016:01:030:0015",
+          "name": "大仓村",
+          "sourceCode": "100160300015",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "西屿乡",
+          "unitId": "10:016:01:040:0001",
+          "name": "横礁村",
+          "sourceCode": "100160400001",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "西屿乡",
+          "unitId": "10:016:01:040:0002",
+          "name": "合界村",
+          "sourceCode": "100160400002",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "西屿乡",
+          "unitId": "10:016:01:040:0003",
+          "name": "小门村",
+          "sourceCode": "100160400003",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "西屿乡",
+          "unitId": "10:016:01:040:0004",
+          "name": "竹湾村",
+          "sourceCode": "100160400004",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "西屿乡",
+          "unitId": "10:016:01:040:0005",
+          "name": "大池村",
+          "sourceCode": "100160400005",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "西屿乡",
+          "unitId": "10:016:01:040:0006",
+          "name": "二崁村",
+          "sourceCode": "100160400006",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "西屿乡",
+          "unitId": "10:016:01:040:0007",
+          "name": "池东村",
+          "sourceCode": "100160400007",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "西屿乡",
+          "unitId": "10:016:01:040:0008",
+          "name": "池西村",
+          "sourceCode": "100160400008",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "西屿乡",
+          "unitId": "10:016:01:040:0009",
+          "name": "赤马村",
+          "sourceCode": "100160400009",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "西屿乡",
+          "unitId": "10:016:01:040:0010",
+          "name": "内垵村",
+          "sourceCode": "100160400010",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "西屿乡",
+          "unitId": "10:016:01:040:0011",
+          "name": "外垵村",
+          "sourceCode": "100160400011",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "望安乡",
+          "unitId": "10:016:01:050:0001",
+          "name": "东安村",
+          "sourceCode": "100160500001",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "望安乡",
+          "unitId": "10:016:01:050:0002",
+          "name": "西安村",
+          "sourceCode": "100160500002",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "望安乡",
+          "unitId": "10:016:01:050:0003",
+          "name": "中社村",
+          "sourceCode": "100160500003",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "望安乡",
+          "unitId": "10:016:01:050:0004",
+          "name": "水垵村",
+          "sourceCode": "100160500004",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "望安乡",
+          "unitId": "10:016:01:050:0005",
+          "name": "将军村",
+          "sourceCode": "100160500005",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "望安乡",
+          "unitId": "10:016:01:050:0006",
+          "name": "东坪村",
+          "sourceCode": "100160500006",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "望安乡",
+          "unitId": "10:016:01:050:0007",
+          "name": "西坪村",
+          "sourceCode": "100160500007",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "望安乡",
+          "unitId": "10:016:01:050:0008",
+          "name": "东吉村",
+          "sourceCode": "100160500008",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "望安乡",
+          "unitId": "10:016:01:050:0009",
+          "name": "花屿村",
+          "sourceCode": "100160500009",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "七美乡",
+          "unitId": "10:016:01:060:0001",
+          "name": "东湖村",
+          "sourceCode": "100160600001",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "七美乡",
+          "unitId": "10:016:01:060:0002",
+          "name": "西湖村",
+          "sourceCode": "100160600002",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "七美乡",
+          "unitId": "10:016:01:060:0003",
+          "name": "中和村",
+          "sourceCode": "100160600003",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "七美乡",
+          "unitId": "10:016:01:060:0004",
+          "name": "平和村",
+          "sourceCode": "100160600004",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "七美乡",
+          "unitId": "10:016:01:060:0005",
+          "name": "海丰村",
+          "sourceCode": "100160600005",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "七美乡",
+          "unitId": "10:016:01:060:0006",
+          "name": "南港村",
+          "sourceCode": "100160600006",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        }
+      ],
+      "referenceMatchRate": 0,
+      "boundaryCompleteness": null,
+      "dataCompleteness": null,
+      "independentStatus": "source_and_parent_reconciled; independent review pending"
+    },
+    {
+      "dataset": "2020-legislative-plains",
+      "year": 2020,
+      "office": "legislative",
+      "ballot": "plains",
+      "expectedVillageCount": null,
+      "sourceUnits": 96,
+      "individualVillages": 96,
+      "combinedUnits": 0,
+      "unresolvedUnits": 0,
+      "candidateVoteCells": 960,
+      "referenceMatched": 0,
+      "exactBoundaryCount": 0,
+      "independentVerified": 0,
+      "crossYearComparable": 0,
+      "officialVillageCodeMissing": 0,
+      "explicitStationMappings": 0,
+      "counties": [
+        {
+          "county": "澎湖县",
+          "countyCode": "10016",
+          "geometryVersion": null,
+          "geometryDate": null,
+          "geometryStatus": "boundary_pending",
+          "towns": [
+            {
+              "townCode": "10016010",
+              "town": "马公市",
+              "sourceUnits": 33,
+              "individualVillages": 33,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 0,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 330,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10016020",
+              "town": "湖西乡",
+              "sourceUnits": 22,
+              "individualVillages": 22,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 0,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 220,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10016030",
+              "town": "白沙乡",
+              "sourceUnits": 15,
+              "individualVillages": 15,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 0,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 150,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10016040",
+              "town": "西屿乡",
+              "sourceUnits": 11,
+              "individualVillages": 11,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 0,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 110,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10016050",
+              "town": "望安乡",
+              "sourceUnits": 9,
+              "individualVillages": 9,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 0,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 90,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10016060",
+              "town": "七美乡",
+              "sourceUnits": 6,
+              "individualVillages": 6,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 0,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 60,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            }
+          ]
+        }
+      ],
+      "issues": [
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0002",
+          "name": "复兴里",
+          "sourceCode": "100160100002",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0003",
+          "name": "长安里",
+          "sourceCode": "100160100003",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0004",
+          "name": "中央里",
+          "sourceCode": "100160100004",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0005",
+          "name": "启明里",
+          "sourceCode": "100160100005",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0006",
+          "name": "重庆里",
+          "sourceCode": "100160100006",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0007",
+          "name": "中兴里",
+          "sourceCode": "100160100007",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0008",
+          "name": "光复里",
+          "sourceCode": "100160100008",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0009",
+          "name": "光荣里",
+          "sourceCode": "100160100009",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0010",
+          "name": "光明里",
+          "sourceCode": "100160100010",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0011",
+          "name": "朝阳里",
+          "sourceCode": "100160100011",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0012",
+          "name": "阳明里",
+          "sourceCode": "100160100012",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0013",
+          "name": "重光里",
+          "sourceCode": "100160100013",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0014",
+          "name": "西卫里",
+          "sourceCode": "100160100014",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0015",
+          "name": "西文里",
+          "sourceCode": "100160100015",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0016",
+          "name": "东文里",
+          "sourceCode": "100160100016",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0017",
+          "name": "案山里",
+          "sourceCode": "100160100017",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0018",
+          "name": "光华里",
+          "sourceCode": "100160100018",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0019",
+          "name": "前寮里",
+          "sourceCode": "100160100019",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0020",
+          "name": "石泉里",
+          "sourceCode": "100160100020",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0021",
+          "name": "菜园里",
+          "sourceCode": "100160100021",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0022",
+          "name": "东卫里",
+          "sourceCode": "100160100022",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0023",
+          "name": "安宅里",
+          "sourceCode": "100160100023",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0024",
+          "name": "乌崁里",
+          "sourceCode": "100160100024",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0025",
+          "name": "兴仁里",
+          "sourceCode": "100160100025",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0026",
+          "name": "铁线里",
+          "sourceCode": "100160100026",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0027",
+          "name": "山水里",
+          "sourceCode": "100160100027",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0028",
+          "name": "锁港里",
+          "sourceCode": "100160100028",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0029",
+          "name": "五德里",
+          "sourceCode": "100160100029",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0030",
+          "name": "井垵里",
+          "sourceCode": "100160100030",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0031",
+          "name": "[嵵]里里",
+          "sourceCode": "100160100031",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0032",
+          "name": "风柜里",
+          "sourceCode": "100160100032",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0033",
+          "name": "虎井里",
+          "sourceCode": "100160100033",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0034",
+          "name": "桶盘里",
+          "sourceCode": "100160100034",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "湖西乡",
+          "unitId": "10:016:01:020:0001",
+          "name": "湖西村",
+          "sourceCode": "100160200001",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "湖西乡",
+          "unitId": "10:016:01:020:0002",
+          "name": "湖东村",
+          "sourceCode": "100160200002",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "湖西乡",
+          "unitId": "10:016:01:020:0003",
+          "name": "青螺村",
+          "sourceCode": "100160200003",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "湖西乡",
+          "unitId": "10:016:01:020:0004",
+          "name": "白坑村",
+          "sourceCode": "100160200004",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "湖西乡",
+          "unitId": "10:016:01:020:0005",
+          "name": "南寮村",
+          "sourceCode": "100160200005",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "湖西乡",
+          "unitId": "10:016:01:020:0006",
+          "name": "北寮村",
+          "sourceCode": "100160200006",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "湖西乡",
+          "unitId": "10:016:01:020:0007",
+          "name": "红罗村",
+          "sourceCode": "100160200007",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "湖西乡",
+          "unitId": "10:016:01:020:0008",
+          "name": "西溪村",
+          "sourceCode": "100160200008",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "湖西乡",
+          "unitId": "10:016:01:020:0009",
+          "name": "成功村",
+          "sourceCode": "100160200009",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "湖西乡",
+          "unitId": "10:016:01:020:0010",
+          "name": "东石村",
+          "sourceCode": "100160200010",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "湖西乡",
+          "unitId": "10:016:01:020:0011",
+          "name": "中西村",
+          "sourceCode": "100160200011",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "湖西乡",
+          "unitId": "10:016:01:020:0012",
+          "name": "潭边村",
+          "sourceCode": "100160200012",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "湖西乡",
+          "unitId": "10:016:01:020:0013",
+          "name": "鼎湾村",
+          "sourceCode": "100160200013",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "湖西乡",
+          "unitId": "10:016:01:020:0014",
+          "name": "许家村",
+          "sourceCode": "100160200014",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "湖西乡",
+          "unitId": "10:016:01:020:0015",
+          "name": "沙港村",
+          "sourceCode": "100160200015",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "湖西乡",
+          "unitId": "10:016:01:020:0016",
+          "name": "城北村",
+          "sourceCode": "100160200016",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "湖西乡",
+          "unitId": "10:016:01:020:0017",
+          "name": "太武村",
+          "sourceCode": "100160200017",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "湖西乡",
+          "unitId": "10:016:01:020:0018",
+          "name": "隘门村",
+          "sourceCode": "100160200018",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "湖西乡",
+          "unitId": "10:016:01:020:0019",
+          "name": "林投村",
+          "sourceCode": "100160200019",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "湖西乡",
+          "unitId": "10:016:01:020:0020",
+          "name": "尖山村",
+          "sourceCode": "100160200020",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "湖西乡",
+          "unitId": "10:016:01:020:0021",
+          "name": "龙门村",
+          "sourceCode": "100160200021",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "湖西乡",
+          "unitId": "10:016:01:020:0022",
+          "name": "菓叶村",
+          "sourceCode": "100160200022",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "白沙乡",
+          "unitId": "10:016:01:030:0001",
+          "name": "中屯村",
+          "sourceCode": "100160300001",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "白沙乡",
+          "unitId": "10:016:01:030:0002",
+          "name": "讲美村",
+          "sourceCode": "100160300002",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "白沙乡",
+          "unitId": "10:016:01:030:0003",
+          "name": "城前村",
+          "sourceCode": "100160300003",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "白沙乡",
+          "unitId": "10:016:01:030:0004",
+          "name": "镇海村",
+          "sourceCode": "100160300004",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "白沙乡",
+          "unitId": "10:016:01:030:0005",
+          "name": "港子村",
+          "sourceCode": "100160300005",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "白沙乡",
+          "unitId": "10:016:01:030:0006",
+          "name": "岐头村",
+          "sourceCode": "100160300006",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "白沙乡",
+          "unitId": "10:016:01:030:0007",
+          "name": "小赤村",
+          "sourceCode": "100160300007",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "白沙乡",
+          "unitId": "10:016:01:030:0008",
+          "name": "赤崁村",
+          "sourceCode": "100160300008",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "白沙乡",
+          "unitId": "10:016:01:030:0009",
+          "name": "瓦硐村",
+          "sourceCode": "100160300009",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "白沙乡",
+          "unitId": "10:016:01:030:0010",
+          "name": "后寮村",
+          "sourceCode": "100160300010",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "白沙乡",
+          "unitId": "10:016:01:030:0011",
+          "name": "通梁村",
+          "sourceCode": "100160300011",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "白沙乡",
+          "unitId": "10:016:01:030:0012",
+          "name": "吉贝村",
+          "sourceCode": "100160300012",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "白沙乡",
+          "unitId": "10:016:01:030:0013",
+          "name": "鸟屿村",
+          "sourceCode": "100160300013",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "白沙乡",
+          "unitId": "10:016:01:030:0014",
+          "name": "员贝村",
+          "sourceCode": "100160300014",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "白沙乡",
+          "unitId": "10:016:01:030:0015",
+          "name": "大仓村",
+          "sourceCode": "100160300015",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "西屿乡",
+          "unitId": "10:016:01:040:0001",
+          "name": "横礁村",
+          "sourceCode": "100160400001",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "西屿乡",
+          "unitId": "10:016:01:040:0002",
+          "name": "合界村",
+          "sourceCode": "100160400002",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "西屿乡",
+          "unitId": "10:016:01:040:0003",
+          "name": "小门村",
+          "sourceCode": "100160400003",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "西屿乡",
+          "unitId": "10:016:01:040:0004",
+          "name": "竹湾村",
+          "sourceCode": "100160400004",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "西屿乡",
+          "unitId": "10:016:01:040:0005",
+          "name": "大池村",
+          "sourceCode": "100160400005",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "西屿乡",
+          "unitId": "10:016:01:040:0006",
+          "name": "二崁村",
+          "sourceCode": "100160400006",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "西屿乡",
+          "unitId": "10:016:01:040:0007",
+          "name": "池东村",
+          "sourceCode": "100160400007",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "西屿乡",
+          "unitId": "10:016:01:040:0008",
+          "name": "池西村",
+          "sourceCode": "100160400008",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "西屿乡",
+          "unitId": "10:016:01:040:0009",
+          "name": "赤马村",
+          "sourceCode": "100160400009",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "西屿乡",
+          "unitId": "10:016:01:040:0010",
+          "name": "内垵村",
+          "sourceCode": "100160400010",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "西屿乡",
+          "unitId": "10:016:01:040:0011",
+          "name": "外垵村",
+          "sourceCode": "100160400011",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "望安乡",
+          "unitId": "10:016:01:050:0001",
+          "name": "东安村",
+          "sourceCode": "100160500001",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "望安乡",
+          "unitId": "10:016:01:050:0002",
+          "name": "西安村",
+          "sourceCode": "100160500002",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "望安乡",
+          "unitId": "10:016:01:050:0003",
+          "name": "中社村",
+          "sourceCode": "100160500003",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "望安乡",
+          "unitId": "10:016:01:050:0004",
+          "name": "水垵村",
+          "sourceCode": "100160500004",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "望安乡",
+          "unitId": "10:016:01:050:0005",
+          "name": "将军村",
+          "sourceCode": "100160500005",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "望安乡",
+          "unitId": "10:016:01:050:0006",
+          "name": "东坪村",
+          "sourceCode": "100160500006",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "望安乡",
+          "unitId": "10:016:01:050:0007",
+          "name": "西坪村",
+          "sourceCode": "100160500007",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "望安乡",
+          "unitId": "10:016:01:050:0008",
+          "name": "东吉村",
+          "sourceCode": "100160500008",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "望安乡",
+          "unitId": "10:016:01:050:0009",
+          "name": "花屿村",
+          "sourceCode": "100160500009",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "七美乡",
+          "unitId": "10:016:01:060:0001",
+          "name": "东湖村",
+          "sourceCode": "100160600001",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "七美乡",
+          "unitId": "10:016:01:060:0002",
+          "name": "西湖村",
+          "sourceCode": "100160600002",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "七美乡",
+          "unitId": "10:016:01:060:0003",
+          "name": "中和村",
+          "sourceCode": "100160600003",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "七美乡",
+          "unitId": "10:016:01:060:0004",
+          "name": "平和村",
+          "sourceCode": "100160600004",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "七美乡",
+          "unitId": "10:016:01:060:0005",
+          "name": "海丰村",
+          "sourceCode": "100160600005",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "七美乡",
+          "unitId": "10:016:01:060:0006",
+          "name": "南港村",
+          "sourceCode": "100160600006",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        }
+      ],
+      "referenceMatchRate": 0,
+      "boundaryCompleteness": null,
+      "dataCompleteness": null,
+      "independentStatus": "source_and_parent_reconciled; independent review pending"
+    },
+    {
+      "dataset": "2020-legislative-mountain",
+      "year": 2020,
+      "office": "legislative",
+      "ballot": "mountain",
+      "expectedVillageCount": null,
+      "sourceUnits": 96,
+      "individualVillages": 96,
+      "combinedUnits": 0,
+      "unresolvedUnits": 0,
+      "candidateVoteCells": 1056,
+      "referenceMatched": 0,
+      "exactBoundaryCount": 0,
+      "independentVerified": 0,
+      "crossYearComparable": 0,
+      "officialVillageCodeMissing": 0,
+      "explicitStationMappings": 0,
+      "counties": [
+        {
+          "county": "澎湖县",
+          "countyCode": "10016",
+          "geometryVersion": null,
+          "geometryDate": null,
+          "geometryStatus": "boundary_pending",
+          "towns": [
+            {
+              "townCode": "10016010",
+              "town": "马公市",
+              "sourceUnits": 33,
+              "individualVillages": 33,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 0,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 363,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10016020",
+              "town": "湖西乡",
+              "sourceUnits": 22,
+              "individualVillages": 22,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 0,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 242,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10016030",
+              "town": "白沙乡",
+              "sourceUnits": 15,
+              "individualVillages": 15,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 0,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 165,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10016040",
+              "town": "西屿乡",
+              "sourceUnits": 11,
+              "individualVillages": 11,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 0,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 121,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10016050",
+              "town": "望安乡",
+              "sourceUnits": 9,
+              "individualVillages": 9,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 0,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 99,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10016060",
+              "town": "七美乡",
+              "sourceUnits": 6,
+              "individualVillages": 6,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 0,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 66,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            }
+          ]
+        }
+      ],
+      "issues": [
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0002",
+          "name": "复兴里",
+          "sourceCode": "100160100002",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0003",
+          "name": "长安里",
+          "sourceCode": "100160100003",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0004",
+          "name": "中央里",
+          "sourceCode": "100160100004",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0005",
+          "name": "启明里",
+          "sourceCode": "100160100005",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0006",
+          "name": "重庆里",
+          "sourceCode": "100160100006",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0007",
+          "name": "中兴里",
+          "sourceCode": "100160100007",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0008",
+          "name": "光复里",
+          "sourceCode": "100160100008",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0009",
+          "name": "光荣里",
+          "sourceCode": "100160100009",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0010",
+          "name": "光明里",
+          "sourceCode": "100160100010",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0011",
+          "name": "朝阳里",
+          "sourceCode": "100160100011",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0012",
+          "name": "阳明里",
+          "sourceCode": "100160100012",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0013",
+          "name": "重光里",
+          "sourceCode": "100160100013",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0014",
+          "name": "西卫里",
+          "sourceCode": "100160100014",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0015",
+          "name": "西文里",
+          "sourceCode": "100160100015",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0016",
+          "name": "东文里",
+          "sourceCode": "100160100016",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0017",
+          "name": "案山里",
+          "sourceCode": "100160100017",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0018",
+          "name": "光华里",
+          "sourceCode": "100160100018",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0019",
+          "name": "前寮里",
+          "sourceCode": "100160100019",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0020",
+          "name": "石泉里",
+          "sourceCode": "100160100020",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0021",
+          "name": "菜园里",
+          "sourceCode": "100160100021",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0022",
+          "name": "东卫里",
+          "sourceCode": "100160100022",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0023",
+          "name": "安宅里",
+          "sourceCode": "100160100023",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0024",
+          "name": "乌崁里",
+          "sourceCode": "100160100024",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0025",
+          "name": "兴仁里",
+          "sourceCode": "100160100025",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0026",
+          "name": "铁线里",
+          "sourceCode": "100160100026",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0027",
+          "name": "山水里",
+          "sourceCode": "100160100027",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0028",
+          "name": "锁港里",
+          "sourceCode": "100160100028",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0029",
+          "name": "五德里",
+          "sourceCode": "100160100029",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0030",
+          "name": "井垵里",
+          "sourceCode": "100160100030",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0031",
+          "name": "[嵵]里里",
+          "sourceCode": "100160100031",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0032",
+          "name": "风柜里",
+          "sourceCode": "100160100032",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0033",
+          "name": "虎井里",
+          "sourceCode": "100160100033",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "马公市",
+          "unitId": "10:016:01:010:0034",
+          "name": "桶盘里",
+          "sourceCode": "100160100034",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "湖西乡",
+          "unitId": "10:016:01:020:0001",
+          "name": "湖西村",
+          "sourceCode": "100160200001",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "湖西乡",
+          "unitId": "10:016:01:020:0002",
+          "name": "湖东村",
+          "sourceCode": "100160200002",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "湖西乡",
+          "unitId": "10:016:01:020:0003",
+          "name": "青螺村",
+          "sourceCode": "100160200003",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "湖西乡",
+          "unitId": "10:016:01:020:0004",
+          "name": "白坑村",
+          "sourceCode": "100160200004",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "湖西乡",
+          "unitId": "10:016:01:020:0005",
+          "name": "南寮村",
+          "sourceCode": "100160200005",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "湖西乡",
+          "unitId": "10:016:01:020:0006",
+          "name": "北寮村",
+          "sourceCode": "100160200006",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "湖西乡",
+          "unitId": "10:016:01:020:0007",
+          "name": "红罗村",
+          "sourceCode": "100160200007",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "湖西乡",
+          "unitId": "10:016:01:020:0008",
+          "name": "西溪村",
+          "sourceCode": "100160200008",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "湖西乡",
+          "unitId": "10:016:01:020:0009",
+          "name": "成功村",
+          "sourceCode": "100160200009",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "湖西乡",
+          "unitId": "10:016:01:020:0010",
+          "name": "东石村",
+          "sourceCode": "100160200010",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "湖西乡",
+          "unitId": "10:016:01:020:0011",
+          "name": "中西村",
+          "sourceCode": "100160200011",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "湖西乡",
+          "unitId": "10:016:01:020:0012",
+          "name": "潭边村",
+          "sourceCode": "100160200012",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "湖西乡",
+          "unitId": "10:016:01:020:0013",
+          "name": "鼎湾村",
+          "sourceCode": "100160200013",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "湖西乡",
+          "unitId": "10:016:01:020:0014",
+          "name": "许家村",
+          "sourceCode": "100160200014",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "湖西乡",
+          "unitId": "10:016:01:020:0015",
+          "name": "沙港村",
+          "sourceCode": "100160200015",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "湖西乡",
+          "unitId": "10:016:01:020:0016",
+          "name": "城北村",
+          "sourceCode": "100160200016",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "湖西乡",
+          "unitId": "10:016:01:020:0017",
+          "name": "太武村",
+          "sourceCode": "100160200017",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "湖西乡",
+          "unitId": "10:016:01:020:0018",
+          "name": "隘门村",
+          "sourceCode": "100160200018",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "湖西乡",
+          "unitId": "10:016:01:020:0019",
+          "name": "林投村",
+          "sourceCode": "100160200019",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "湖西乡",
+          "unitId": "10:016:01:020:0020",
+          "name": "尖山村",
+          "sourceCode": "100160200020",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "湖西乡",
+          "unitId": "10:016:01:020:0021",
+          "name": "龙门村",
+          "sourceCode": "100160200021",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "湖西乡",
+          "unitId": "10:016:01:020:0022",
+          "name": "菓叶村",
+          "sourceCode": "100160200022",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "白沙乡",
+          "unitId": "10:016:01:030:0001",
+          "name": "中屯村",
+          "sourceCode": "100160300001",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "白沙乡",
+          "unitId": "10:016:01:030:0002",
+          "name": "讲美村",
+          "sourceCode": "100160300002",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "白沙乡",
+          "unitId": "10:016:01:030:0003",
+          "name": "城前村",
+          "sourceCode": "100160300003",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "白沙乡",
+          "unitId": "10:016:01:030:0004",
+          "name": "镇海村",
+          "sourceCode": "100160300004",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "白沙乡",
+          "unitId": "10:016:01:030:0005",
+          "name": "港子村",
+          "sourceCode": "100160300005",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "白沙乡",
+          "unitId": "10:016:01:030:0006",
+          "name": "岐头村",
+          "sourceCode": "100160300006",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "白沙乡",
+          "unitId": "10:016:01:030:0007",
+          "name": "小赤村",
+          "sourceCode": "100160300007",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "白沙乡",
+          "unitId": "10:016:01:030:0008",
+          "name": "赤崁村",
+          "sourceCode": "100160300008",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "白沙乡",
+          "unitId": "10:016:01:030:0009",
+          "name": "瓦硐村",
+          "sourceCode": "100160300009",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "白沙乡",
+          "unitId": "10:016:01:030:0010",
+          "name": "后寮村",
+          "sourceCode": "100160300010",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "白沙乡",
+          "unitId": "10:016:01:030:0011",
+          "name": "通梁村",
+          "sourceCode": "100160300011",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "白沙乡",
+          "unitId": "10:016:01:030:0012",
+          "name": "吉贝村",
+          "sourceCode": "100160300012",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "白沙乡",
+          "unitId": "10:016:01:030:0013",
+          "name": "鸟屿村",
+          "sourceCode": "100160300013",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "白沙乡",
+          "unitId": "10:016:01:030:0014",
+          "name": "员贝村",
+          "sourceCode": "100160300014",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "白沙乡",
+          "unitId": "10:016:01:030:0015",
+          "name": "大仓村",
+          "sourceCode": "100160300015",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "西屿乡",
+          "unitId": "10:016:01:040:0001",
+          "name": "横礁村",
+          "sourceCode": "100160400001",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "西屿乡",
+          "unitId": "10:016:01:040:0002",
+          "name": "合界村",
+          "sourceCode": "100160400002",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "西屿乡",
+          "unitId": "10:016:01:040:0003",
+          "name": "小门村",
+          "sourceCode": "100160400003",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "西屿乡",
+          "unitId": "10:016:01:040:0004",
+          "name": "竹湾村",
+          "sourceCode": "100160400004",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "西屿乡",
+          "unitId": "10:016:01:040:0005",
+          "name": "大池村",
+          "sourceCode": "100160400005",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "西屿乡",
+          "unitId": "10:016:01:040:0006",
+          "name": "二崁村",
+          "sourceCode": "100160400006",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "西屿乡",
+          "unitId": "10:016:01:040:0007",
+          "name": "池东村",
+          "sourceCode": "100160400007",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "西屿乡",
+          "unitId": "10:016:01:040:0008",
+          "name": "池西村",
+          "sourceCode": "100160400008",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "西屿乡",
+          "unitId": "10:016:01:040:0009",
+          "name": "赤马村",
+          "sourceCode": "100160400009",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "西屿乡",
+          "unitId": "10:016:01:040:0010",
+          "name": "内垵村",
+          "sourceCode": "100160400010",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "西屿乡",
+          "unitId": "10:016:01:040:0011",
+          "name": "外垵村",
+          "sourceCode": "100160400011",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "望安乡",
+          "unitId": "10:016:01:050:0001",
+          "name": "东安村",
+          "sourceCode": "100160500001",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "望安乡",
+          "unitId": "10:016:01:050:0002",
+          "name": "西安村",
+          "sourceCode": "100160500002",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "望安乡",
+          "unitId": "10:016:01:050:0003",
+          "name": "中社村",
+          "sourceCode": "100160500003",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "望安乡",
+          "unitId": "10:016:01:050:0004",
+          "name": "水垵村",
+          "sourceCode": "100160500004",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "望安乡",
+          "unitId": "10:016:01:050:0005",
+          "name": "将军村",
+          "sourceCode": "100160500005",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "望安乡",
+          "unitId": "10:016:01:050:0006",
+          "name": "东坪村",
+          "sourceCode": "100160500006",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "望安乡",
+          "unitId": "10:016:01:050:0007",
+          "name": "西坪村",
+          "sourceCode": "100160500007",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "望安乡",
+          "unitId": "10:016:01:050:0008",
+          "name": "东吉村",
+          "sourceCode": "100160500008",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "望安乡",
+          "unitId": "10:016:01:050:0009",
+          "name": "花屿村",
+          "sourceCode": "100160500009",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "七美乡",
+          "unitId": "10:016:01:060:0001",
+          "name": "东湖村",
+          "sourceCode": "100160600001",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "七美乡",
+          "unitId": "10:016:01:060:0002",
+          "name": "西湖村",
+          "sourceCode": "100160600002",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "七美乡",
+          "unitId": "10:016:01:060:0003",
+          "name": "中和村",
+          "sourceCode": "100160600003",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "七美乡",
+          "unitId": "10:016:01:060:0004",
+          "name": "平和村",
+          "sourceCode": "100160600004",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "七美乡",
+          "unitId": "10:016:01:060:0005",
+          "name": "海丰村",
+          "sourceCode": "100160600005",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "澎湖县",
+          "town": "七美乡",
+          "unitId": "10:016:01:060:0006",
+          "name": "南港村",
+          "sourceCode": "100160600006",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
         }
       ],
       "referenceMatchRate": 0,
@@ -421684,7 +425507,7 @@
     "regular": {
       "na": 355,
       "missing": 1020,
-      "partial_verified": 151,
+      "partial_verified": 154,
       "partial": 150,
       "unknown": 9
     },
@@ -421692,7 +425515,7 @@
       "missing": 148,
       "partial": 27
     },
-    "parentChecks": 45921,
+    "parentChecks": 46176,
     "mappedStations": 196307,
     "referenceMatches": 86452,
     "combinedReferences": 128,
@@ -421700,7 +425523,7 @@
     "combined": 629,
     "unresolved": 1724,
     "noticeStations": 233,
-    "storedScopes": 280,
+    "storedScopes": 283,
     "errors": 0,
     "council2026PrecinctVoteCells": 254834,
     "council2026PrecinctStationRows": 43040,
