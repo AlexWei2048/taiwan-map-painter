@@ -430103,8 +430103,8 @@
       "missing": 147,
       "partial": 28
     },
-    "byElectionReferenceMaps": 22,
-    "byElectionReferenceUnits": 2378,
+    "byElectionReferenceMaps": 23,
+    "byElectionReferenceUnits": 2495,
     "byElectionCombinedVillageUnits": 11,
     "byElectionCombinedVillageVoteCells": 38,
     "byElectionCombinedVillageStatisticsFields": 44,
@@ -430145,6 +430145,23 @@
     "council2026PrintedScopeResolvedGroups": 8
   },
   "byElectionReferenceMaps": [
+    {
+      "contestId": "by:legislative:2009-12-05:南投县:1",
+      "date": "2009-12-05",
+      "file": "assets/by-election-village-reference/2011-10012/10008.json",
+      "dataFile": "assets/historical-by-election-returns/2009-nantou-d1-village-results.json",
+      "version": "2011 年 12 月版",
+      "referenceUnits": 117,
+      "exactElectionDayBoundary": false,
+      "coverage": "partial",
+      "formalReturnUnits": 117,
+      "combinedOnlyTown": "魚池鄉",
+      "combinedOnlyVillages": [
+        "共和村",
+        "新城村"
+      ],
+      "uncoloredVillageCount": 2
+    },
     {
       "contestId": "by:legislative:2015-02-07:屏东县:3",
       "date": "2015-02-07",
