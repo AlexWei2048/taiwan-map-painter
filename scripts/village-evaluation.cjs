@@ -340,6 +340,13 @@ function publish(read,save,report,tasks,recorded,summary){
     r.reportingArchiveOnlyRows=g.rows;
     r.reportingArchiveStatisticsAlreadyPublished=0;
    }
+   else if(r.countyCode==='10004'&&r.ballot==='mountain'){
+    const spec=require('./council-reporting-hsinchu-777-intake-audit.cjs');
+    if(r.file!==spec.dataFile)throw Error('新竹县山地正式分片不符');
+    r.reportingArchiveRowsIncludedInFormal=0;
+    r.reportingArchiveOnlyRows=g.rows;
+    r.reportingArchiveStatisticsAlreadyPublished=0;
+   }
    else if(!(isExtension&&r.countyCode==='10005')&&!(isMulti&&r.countyCode==='10008')&&!(Object.hasOwn(glyph.groups,k)&&r.countyCode==='66000'))throw Error('复核原印统计与正式村里分片重叠 '+r.id);
    for(const t of tasks.filter(t=>t.dataFile===r.file))t.supplementalReportingUnitsFile=g.file;
   }else{

@@ -208,8 +208,14 @@ function drawContent(){if(!host||!context||!document.body.classList.contains('vi
  const scopesTaoyuan=[...(loaded.shards||[]),...(loaded.panels||[]).flatMap(p=>p.data?.shards||[])].filter(s=>s.countyCode==='68000'&&s.year===2026&&s.office==='council'&&/^ty790_(plains|mountain)_disjoint_from_original_reporting$/.test(s.coverageScope||''));
  if(scopesTaoyuan.length){
   const breakdown=[...new Set(scopesTaoyuan.map(s=>s.ballot==='plains'?'平地430组；另有99组留存原印档案':'山地358组；另有170组留存原印档案'))].join('；');
-  const scope=note('桃园少数民族议员：'+breakdown+'。这里只列本批可核的村里资料，不是全选区合计；合报不拆，待核辖里不分配，不生成村里地图。');
+  const dated=scopesTaoyuan.some(s=>s.scopedReference?.date==='2026-11-26');
+  const scope=note('桃园少数民族议员：'+breakdown+'。这里只列本批可核的村里资料，不是全选区合计；合报不拆，待核辖里不分配。'+(dated?'仅单里使用 2026-11-26 参考图资着色，非投票日法定边界；合报只列票表。':'本批未接村里地图。'));
   scope.id='villageTaoyuan790Scope';host.append(scope);
+ }
+ const hsinchuMountainScope=[...(loaded.shards||[]),...(loaded.panels||[]).flatMap(p=>p.data?.shards||[])].some(s=>s.coverageScope==='hc777_ten_disjoint_source_villages');
+ if(hsinchuMountainScope){
+  const scope=note('新竹县山地少数民族议员：这里只列尖石、宝山、五峰共10个已核实的村里，不是全乡或全选区合计；不把原印合报分给单里，剩余范围与精确边界待核。');
+  scope.id='villageHsinchu777Scope';host.append(scope);
  }
  if(d.ballot!=='all'&&d.coverage?.status==='partial'){const status=note((d.office==='council'?officeLabel(d)+'。':'')+'本数据集仅收录 '+d.counties.map(c=>c.name).join('、')+'（'+d.coverage.includedCounties+'/'+d.coverage.expectedCounties+' 县市）；其余县市待核。全部地区表示已收录范围，不代表全台完整结果。');status.id='villagePartialCoverage';host.append(status)}
 

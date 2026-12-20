@@ -8,6 +8,12 @@
       "ballot": "mountain",
       "counties": [
         {
+          "code": "10004",
+          "name": "新竹县",
+          "file": "assets/village-elections/2026-council-mountain/10004.json",
+          "units": 10
+        },
+        {
           "code": "10005",
           "name": "苗栗县",
           "file": "assets/village-elections/2026-council-mountain/10005.json",
@@ -115,13 +121,13 @@
       "independentVerification": "pending",
       "expectedVillageCount": null,
       "comparability": "unverified",
-      "unitCount": 4178,
-      "candidateVoteCells": 16573,
-      "parentChecks": 863,
+      "unitCount": 4188,
+      "candidateVoteCells": 16615,
+      "parentChecks": 879,
       "coverage": {
         "status": "partial",
         "expectedCounties": 18,
-        "includedCounties": 10
+        "includedCounties": 11
       },
       "sourceFiles": [
         {
