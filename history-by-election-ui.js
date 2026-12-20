@@ -81,7 +81,7 @@
   });
   for(const [k,count] of tallies){const li=el('li'),swatch=el('span');swatch.style.backgroundColor=colorFor(k);swatch.setAttribute('aria-hidden','true');li.append(swatch,el('span',labelFor(k)+'：'+fmt(count)+' 里'));legend.append(li)}
   const source=el('p','历史参考边界 '+reference.version+'。仅供定位，非投票日法定界线。色彩表示村里领先，不代表正式当选。','data-help');
-  source.append(' 图资：',official('内政部地政司','https://data.gov.tw/dataset/130549'),'；Kaz9487/tw-election-atlas 简化转制，',official('政府资料开放授权条款第1版','https://data.gov.tw/license'),'。');
+  source.append(' 图资：',official(reference.sourceLabel||'内政部地政司',reference.sourceUrl||'https://data.gov.tw/dataset/130549'),'；Kaz9487/tw-election-atlas 简化转制，',official('政府资料开放授权条款第1版','https://data.gov.tw/license'),'。');
   wrap.append(el('h3','村里得票参考地图'),source,mapGroup,legend,detail);return wrap;
  }
  function printedVillageTable(contest,town){

@@ -41,3 +41,7 @@
 ### 新北、彰化、台北 2019 补选村里历史参考图
 
 参考几何沿用台湾内政部村里界开放资料，经 [Kaz9487/tw-election-atlas 固定版本](https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo)的 107 年简化版转制，适用[政府资料开放授权条款第 1 版](https://data.gov.tw/license)。本项目按当届官方公报逐村匹配中选会既有正式票表，并重新投影；未重用第三方票数，也未取得该版官方原始压缩包。参考图不是当届法定界线。新北第 3 区 103 个、彰化第 1 区 119 个、台北第 2 区 63 个村里，按场次绑定，不与台北 2023 年补选共用几何文件。出处、文件指纹和验证记录随候选保存。
+
+### 2015 南投、彰化、台中补选村里历史参考图
+
+采用 [Kaz9487/tw-election-atlas 固定版本 10309](https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10309) 的 2014 年 9 月简化参考图资；[内政部统计地理资讯平台](https://segis.moi.gov.tw/STATCloud/ViewDetail?messageid=4482) 列有各版图资时序。政府地理资料依据[开放授权条款第 1 版](https://data.gov.tw/license)使用。依据 2014 年两份中选会公告确定 2015-02-07 补选范围，将简化参考图与三场已上线官方原表逐村核对、重新投影。南投竹山一处原图编码无法显示的硘磘里，仅凭当届公报及其 10008040005 官方代码复原图面名称；不改原票表、无村里归属推定。参考图不作为投票日法定界线，原始图资、匹配及再现说明见 `reports/research-handoffs/20261220-2015-three-by-election-reference/`。
