@@ -430103,8 +430103,11 @@
       "missing": 147,
       "partial": 28
     },
-    "byElectionReferenceMaps": 11,
-    "byElectionReferenceUnits": 1174,
+    "byElectionReferenceMaps": 14,
+    "byElectionReferenceUnits": 1437,
+    "byElectionCombinedVillageUnits": 10,
+    "byElectionCombinedVillageVoteCells": 36,
+    "byElectionCombinedVillageStatisticsFields": 40,
     "parentChecks": 48935,
     "mappedStations": 196307,
     "referenceMatches": 88496,
@@ -430142,6 +430145,33 @@
     "council2026PrintedScopeResolvedGroups": 8
   },
   "byElectionReferenceMaps": [
+    {
+      "contestId": "by:legislative:2013-01-26:台中市:2",
+      "date": "2013-01-26",
+      "file": "assets/by-election-village-reference/2011-10012/66000.json",
+      "dataFile": "assets/historical-by-election-returns/2013-taichung-d2-village-results.json",
+      "version": "2011 年 12 月版",
+      "referenceUnits": 92,
+      "exactElectionDayBoundary": false
+    },
+    {
+      "contestId": "by:legislative:2011-03-05:台南市:4",
+      "date": "2011-03-05",
+      "file": "assets/by-election-village-reference/2011-10012/67000.json",
+      "dataFile": "assets/historical-by-election-returns/2011-tainan-d4-village-results.json",
+      "version": "2011 年 12 月版",
+      "referenceUnits": 99,
+      "exactElectionDayBoundary": false
+    },
+    {
+      "contestId": "by:legislative:2011-03-05:高雄市:4",
+      "date": "2011-03-05",
+      "file": "assets/by-election-village-reference/2011-10012/64000.json",
+      "dataFile": "assets/historical-by-election-returns/2011-kaohsiung-d4-village-results.json",
+      "version": "2011 年 12 月版",
+      "referenceUnits": 72,
+      "exactElectionDayBoundary": false
+    },
     {
       "contestId": "by:legislative:2015-02-07:彰化县:4",
       "date": "2015-02-07",
@@ -430240,6 +430270,38 @@
       "version": "2021 年版",
       "referenceUnits": 90,
       "exactElectionDayBoundary": false
+    }
+  ],
+  "byElectionCombinedVillageReturns": [
+    {
+      "contestId": "by:legislative:2010-02-27:花蓮县:all",
+      "date": "2010-02-27",
+      "file": "assets/by-election-combined-village-returns.json",
+      "units": 3,
+      "voteCells": 9,
+      "statisticsFields": 12,
+      "grain": "original_combined_village_units_not_individual",
+      "mapRenderable": false
+    },
+    {
+      "contestId": "by:legislative:2015-02-07:苗栗县:2",
+      "date": "2015-02-07",
+      "file": "assets/by-election-combined-village-returns.json",
+      "units": 1,
+      "voteCells": 3,
+      "statisticsFields": 4,
+      "grain": "original_combined_village_units_not_individual",
+      "mapRenderable": false
+    },
+    {
+      "contestId": "by:legislative:2015-02-07:屏东县:3",
+      "date": "2015-02-07",
+      "file": "assets/by-election-combined-village-returns.json",
+      "units": 6,
+      "voteCells": 24,
+      "statisticsFields": 24,
+      "grain": "original_combined_village_units_not_individual",
+      "mapRenderable": false
     }
   ]
 }
