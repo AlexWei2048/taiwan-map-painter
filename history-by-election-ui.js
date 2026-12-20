@@ -52,6 +52,7 @@
  }
  function printedVillageTable(contest,town){
   const options={"by:legislative:2013-01-26:台中市:2":{"file":"assets/historical-by-election-returns/2013-taichung-d2-village-results.json","count":92},"by:legislative:2010-02-27:嘉義县:2":{"file":"assets/historical-by-election-returns/2010-chiayi-d2-village-results.json","count":178},"by:legislative:2023-01-08:台北市:3":{"file":"assets/historical-by-election-returns/2023-taipei-d3-village-tabulation.json","count":62},"by:legislative:2015-02-07:南投县:2":{"file":"assets/historical-by-election-returns/2015-nantou-d2-village-results.json","count":142},"by:legislative:2015-02-07:台中市:6":{"file":"assets/historical-by-election-returns/2015-taichung-d6-village-results.json","count":72},"by:legislative:2015-02-07:彰化县:4":{"file":"assets/historical-by-election-returns/2015-changhua-d4-village-results.json","count":164},"by:legislative:2019-03-16:新北市:3":{"file":"assets/historical-by-election-returns/2019-new-taipei-d3-village-results.json","count":103},"by:legislative:2019-03-16:彰化县:1":{"file":"assets/historical-by-election-returns/2019-changhua-d1-village-results.json","count":119},"by:legislative:2019-03-16:台南市:2":{"file":"assets/historical-by-election-returns/2019-tainan-d2-village-results.json","count":179},"by:legislative:2019-03-16:金门县:all":{"file":"assets/historical-by-election-returns/2019-kinmen-village-results.json","count":37},"by:legislative:2019-01-27:台北市:2":{"file":"assets/historical-by-election-returns/2019-taipei-d2-village-results.json","count":63},"by:legislative:2011-03-05:台南市:4":{"file":"assets/historical-by-election-returns/2011-tainan-d4-village-results.json","count":99},"by:legislative:2011-03-05:高雄市:4":{"file":"assets/historical-by-election-returns/2011-kaohsiung-d4-village-results.json","count":72},"by:legislative:2009-09-26:云林县:2":{"file":"assets/historical-by-election-returns/2009-yunlin-d2-village-results.json","count":178},"by:legislative:2022-01-09:台中市:2":{"file":"assets/historical-by-election-returns/2022-taichung-d2-village-results.json","count":90},"by:legislative:2023-03-04:南投县:2":{"file":"assets/historical-by-election-returns/2023-nantou-d2-village-results.json","count":143}};
+  Object.assign(options,{"by:legislative:2009-12-05:南投县:1":{"file":"assets/historical-by-election-returns/2009-nantou-d1-village-results.json","count":117,"partial":true},"by:legislative:2010-02-27:花蓮县:all":{"file":"assets/historical-by-election-returns/2010-hualien-village-results.json","count":171,"partial":true}});
   const proof=options[contest?.id];if(!proof)return null;
   const block=el('details','','region-trend-disclosure');
   block.id='byElectionPrintedVillageReturns';
@@ -65,13 +66,13 @@
     const res=await fetch(sourceUrl);if(!res.ok)throw Error('票表载入失败');
     const data=await res.json();
     if(data.contestId!==contest.id||data.date!==contest.date||data.mapRenderable!==false||
-       !['official-printed-village-download-only','official-form8-village-results','official-cec-database-village-results'].includes(data.publicationStatus)||!Array.isArray(data.units)||data.units.length!==proof.count||
+       !(proof.partial?['official-form8-partial-village-results']:['official-printed-village-download-only','official-form8-village-results','official-cec-database-village-results']).includes(data.publicationStatus)||!Array.isArray(data.units)||data.units.length!==proof.count||
        !Array.isArray(data.ballotOrder)||data.ballotOrder.length!==contest.candidates.length||
        !data.ballotOrder.every((b,i)=>b.number===contest.candidates[i]?.number&&n(b.name)===n(contest.candidates[i]?.name)))throw Error('村里票表与场次不符');
     if(!block.isConnected)return;
     const rows=data.units.filter(u=>!town||n(u.townNameAsPrinted)===n(town.name));
     const headers=['乡镇市区','村里',...data.ballotOrder.map(b=>n(b.name)+'（得票／得票率）'),'领先候选人','选举人数','实投人数','有效票','无效票','投票率'];
-    const note=el('p','官方原表村里统计，共 '+fmt(rows.length)+' 里。当届准确边界待核，仅提供票表，不为村里地图着色。','data-help');
+    const note=el('p',(proof.partial?'部分村里结果，仅列可独立核实的村里，不列跨村里合报及受影响的村里。':'官方原表村里统计。')+' 当前范围 '+fmt(rows.length)+' 个村里。当届准确边界待核，仅提供票表，不为村里地图着色。','data-help');
     note.append(' · ',official('官方原表',data.source.catalog||data.source.url));
     const view=table(headers,rows.map(u=>{
      const v=u.turnout,votes=u.ballotVotes,top=Math.max(...votes);
