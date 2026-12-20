@@ -560,7 +560,7 @@ test('Official Form 8 grouped village results preserve five district scopes',{ti
  }
 });
 
-test('2019 Form 8 villages render from published rows with reference maps only for audited contests',{timeout:100000},async t=>{
+test('All five audited 2019 Form 8 contests show villages and matching reference maps',{timeout:100000},async t=>{
  const executablePath=process.env.ISLAND_TEST_CHROMIUM||undefined;
  const browser=await chromium.launch({headless:true,executablePath,args:executablePath?['--no-sandbox']:[]});t.after(()=>browser.close());
  const page=await browser.newPage({viewport:{width:390,height:860}});
@@ -578,20 +578,15 @@ test('2019 Form 8 villages render from published rows with reference maps only f
   await block.locator('summary').click();
   await block.locator('tbody tr').nth(count-1).waitFor();
   assert.equal(await block.locator('tbody tr').count(),count);
-  const kinmen=contest.includes(':金门县:'),matched=kinmen||contest.includes(':台南市:');
-  if(matched){
-   await block.locator('[data-reference-village]').last().waitFor();
-   assert.equal(await block.locator('[data-reference-village]').count(),count);
-   assert.match(await block.textContent(),/非投票日法定界线/);
-   if(kinmen){
-    assert.equal(await block.locator('[data-reference-pane="main"] path').count(),35);
-    assert.equal(await block.locator('[data-reference-pane="wuqiu"] path').count(),2);
-    assert.match(await block.textContent(),/乌坵乡（独立比例尺）/);
-   }else assert.equal(await block.locator('[data-reference-pane="wuqiu"]').count(),0);
-  }else{
-   assert.match(await block.textContent(),/当届准确边界待核/);
-   assert.equal(await block.locator('[data-reference-village]').count(),0);
-  }
+  const kinmen=contest.includes(':金门县:');
+  await block.locator('[data-reference-village]').last().waitFor();
+  assert.equal(await block.locator('[data-reference-village]').count(),count);
+  assert.match(await block.textContent(),/非投票日法定界线/);
+  if(kinmen){
+   assert.equal(await block.locator('[data-reference-pane="main"] path').count(),35);
+   assert.equal(await block.locator('[data-reference-pane="wuqiu"] path').count(),2);
+   assert.match(await block.textContent(),/乌坵乡（独立比例尺）/);
+  }else assert.equal(await block.locator('[data-reference-pane="wuqiu"]').count(),0);
   assert.equal(await page.locator('#byElectionLevel option[value="village"]').count(),0);
   assert((await block.textContent()).includes(label)||'東門里'===label&&(await block.textContent()).includes('东门里'));
   if(kinmen){
