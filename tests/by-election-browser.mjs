@@ -720,6 +720,10 @@ test('Partial official village results never claim complete village or map cover
    assert.equal(await panel.locator('[data-reference-village="10005070011"],[data-reference-village="10005070005"]').count(),0);
    assert.match(await panel.textContent(),/坪林里、西坪里.*不着色/);
    assert.match(await combined.textContent(),/259/);
+  }else if(id==='by:legislative:2009-12-05:南投县:1'){
+   await refs.nth(116).waitFor();assert.equal(await refs.count(),117);
+   assert.equal(await panel.locator('[data-reference-village="10008090007"],[data-reference-village="10008090004"]').count(),0);
+   assert.match(await panel.textContent(),/共和村、新城村.*不着色/);
   }else if(id==='by:legislative:2015-02-07:屏东县:3'){
    await refs.nth(147).waitFor();assert.equal(await refs.count(),148);
    assert.match(await panel.textContent(),/来义乡、春日乡、狮子乡、牡丹乡.*不着色/);
