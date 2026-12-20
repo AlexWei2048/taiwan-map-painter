@@ -1,0 +1,16 @@
+'use strict';
+const A=require('node:assert/strict'),{test}=require('node:test');
+const r=require('../reports/village-evaluation.json'),q=require('../assets/village-precincts/2026-council-reporting-extension-783-positive.json');
+for(const [b,n,s] of [['plains',486,1944],['mountain',496,1984]])test('Changhua '+b+' generated audit keeps the full original-grain annex separate',()=>{
+ const f=q.files.find(x=>x.ballot===b),x=r.regular.find(x=>x.id==='2026-council-'+b+':10007');
+ A.deepEqual([x.reportingUnitsFile,x.reportingUnitRows,x.reportingStatisticsFields,x.reportingGrain],[f.file,n,s,q.grain]);
+ A.equal(x.status.statistics,'partial_verified');
+ A.equal(x.status.boundary,'unknown');
+ A.equal(x.file,undefined);
+ A.equal(r.summary.errors,0);
+});
+test('Fen Yuan 0247 discrepancy cannot migrate into the annex',()=>{
+ const f=q.files.find(x=>x.ballot==='mountain'),all=require('../'+f.file).units.slice(f.oldRows);
+ A.equal(q.heldNoticeScope.length,1);
+ A.ok(all.every(x=>x.stationEvidence.every(y=>y.station!=='0247')));
+});
