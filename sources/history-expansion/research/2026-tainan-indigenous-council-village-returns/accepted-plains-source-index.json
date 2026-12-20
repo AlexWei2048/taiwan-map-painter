@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "sourcePR": 798,
+  "sourceHead": "8e4fd2c9492234c616ea66a7ebbeb5b1f9bc1492",
+  "electionDate": "2026-11-28",
+  "contestId": "council:67000:12",
+  "scope": "plains_only_partial_village_acceptance",
+  "archivedSourceFiles": [
+    {
+      "path": "sources/history-expansion/research/2026-tainan-indigenous-council-village-returns/official-page-index.json.gz",
+      "blob": "33fdf4cb23dd9bdcc026f414a82d63cac01a1c76",
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/8e4fd2c9492234c616ea66a7ebbeb5b1f9bc1492/sources/history-expansion/research/2026-tainan-indigenous-council-village-returns/official-page-index.json.gz",
+      "sha256": "d7caafc96f9241c27585adf8048fd10ded5bd5c6148aa09dede62d3918167287"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-tainan-indigenous-council-village-returns/original-village-tables-and-scopes.tar.gz",
+      "blob": "0a8aaf3740605f4599e8cde7eb20ef7e52b2630d",
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/8e4fd2c9492234c616ea66a7ebbeb5b1f9bc1492/sources/history-expansion/research/2026-tainan-indigenous-council-village-returns/original-village-tables-and-scopes.tar.gz",
+      "sha256": "f12c994e1472bcdb2b4b93969674b78673e4ad391ef26e06aa0850f7a9004640"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-tainan-indigenous-council-village-returns/original-village-units.json.gz",
+      "blob": "f6e96a0322c0ede2ffead08bef847b6f2671b096",
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/8e4fd2c9492234c616ea66a7ebbeb5b1f9bc1492/sources/history-expansion/research/2026-tainan-indigenous-council-village-returns/original-village-units.json.gz",
+      "sha256": "baedb005ec778380c8e0deddd739fabf89e81a4c1ddec69b0b4a54585a201968"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-tainan-indigenous-council-village-returns/sources-special.json",
+      "blob": "1fe2117af309182996cd912ab2f46e580d869418",
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/8e4fd2c9492234c616ea66a7ebbeb5b1f9bc1492/sources/history-expansion/research/2026-tainan-indigenous-council-village-returns/sources-special.json"
+    },
+    {
+      "path": "sources/history-expansion/research/2026-tainan-indigenous-council-village-returns/station-ballot-statistics.json.gz",
+      "blob": "746044a870e2d1b429e95c1563c652560be396bd",
+      "url": "https://raw.githubusercontent.com/AlexWei2048/taiwan-map-painter/8e4fd2c9492234c616ea66a7ebbeb5b1f9bc1492/sources/history-expansion/research/2026-tainan-indigenous-council-village-returns/station-ballot-statistics.json.gz",
+      "sha256": "6cef67eb3548d86375417672f68250b82893fec355892992329294ec8c071d01"
+    }
+  ],
+  "reviewScripts": [
+    "reports/pr-backlog/20261221-798-replay/official_replay.py",
+    "reports/pr-backlog/20261221-798-replay/independent.py"
+  ],
+  "publishedShard": "assets/village-elections/2026-council-plains/67000.json",
+  "mapRenderable": false,
+  "statisticsAlreadyPublishedInReporting": 24,
+  "heldIndependentZeros": 110
+}
