@@ -741,3 +741,19 @@ test('Daan 2009 shows 53 direct official village rows without historic polygons'
  assert.equal(await page.locator('#byElectionLevel option[value="village"]').count(),0);
  assert.deepEqual(errors,[]);
 });
+
+test('2004 Yilan council D2 shows the documented whole-town scope as a reference outline',{timeout:60000},async t=>{
+ const browser=await chromium.launch({headless:true});t.after(()=>browser.close());
+ const page=await browser.newPage({viewport:{width:1280,height:900}});
+ const id='by:council:2004-02-21:宜兰县:2';
+ await page.goto(base+'#/history/council/2004?nature=by-election&byContest='+encodeURIComponent(id));
+ const pane=page.locator('#byElectionPane'), region=pane.locator('path[role="button"][data-by-region="'+id+'"]');
+ await region.waitFor({state:'visible'});
+ assert.match(await region.getAttribute('d'),/^M/);
+ assert.match(await region.locator('title').textContent(),/头城镇/);
+ assert.equal(await pane.locator('circle[data-by-region="'+id+'"]').count(),0);
+ assert.match(await pane.textContent(),/轮廓示意，并非当届确切界线/);
+ await region.press('Enter');
+ await page.locator('#historyResultDialog').waitFor();
+ assert.match(await page.locator('#historyDialogRows').textContent(),/4,620/);
+});

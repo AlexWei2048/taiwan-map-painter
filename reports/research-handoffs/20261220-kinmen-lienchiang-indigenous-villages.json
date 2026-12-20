@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "base": "cd1926b373aa781db43c826673f227c7a8fe5a30",
+  "sourceStatus": "CEC electronic original plus existing formal county/town; no independent turnout table at village level",
+  "scope": [
+    {
+      "year": 2016,
+      "ballot": "plains",
+      "countyCode": "09007",
+      "data": "assets/village-elections/2016-legislative-plains/09007.json",
+      "units": 8,
+      "combined": 7,
+      "zeroElectorate": 1,
+      "votes": 104,
+      "statistics": 32,
+      "stationWitnesses": 8,
+      "formalParentChecks": 85,
+      "mapRenderable": false,
+      "townCount": 4
+    },
+    {
+      "year": 2016,
+      "ballot": "mountain",
+      "countyCode": "09007",
+      "data": "assets/village-elections/2016-legislative-mountain/09007.json",
+      "units": 8,
+      "combined": 7,
+      "zeroElectorate": 0,
+      "votes": 80,
+      "statistics": 32,
+      "stationWitnesses": 8,
+      "formalParentChecks": 70,
+      "mapRenderable": false,
+      "townCount": 4
+    },
+    {
+      "year": 2020,
+      "ballot": "plains",
+      "countyCode": "09007",
+      "data": "assets/village-elections/2020-legislative-plains/09007.json",
+      "units": 9,
+      "combined": 8,
+      "zeroElectorate": 0,
+      "votes": 90,
+      "statistics": 36,
+      "stationWitnesses": 10,
+      "formalParentChecks": 70,
+      "mapRenderable": false,
+      "townCount": 4
+    },
+    {
+      "year": 2020,
+      "ballot": "plains",
+      "countyCode": "09020",
+      "data": "assets/village-elections/2020-legislative-plains/09020.json",
+      "units": 37,
+      "combined": 0,
+      "zeroElectorate": 31,
+      "votes": 370,
+      "statistics": 148,
+      "stationWitnesses": 84,
+      "formalParentChecks": 98,
+      "mapRenderable": false,
+      "townCount": 6
+    },
+    {
+      "year": 2020,
+      "ballot": "mountain",
+      "countyCode": "09007",
+      "data": "assets/village-elections/2020-legislative-mountain/09007.json",
+      "units": 9,
+      "combined": 8,
+      "zeroElectorate": 0,
+      "votes": 99,
+      "statistics": 36,
+      "stationWitnesses": 10,
+      "formalParentChecks": 75,
+      "mapRenderable": false,
+      "townCount": 4
+    },
+    {
+      "year": 2020,
+      "ballot": "mountain",
+      "countyCode": "09020",
+      "data": "assets/village-elections/2020-legislative-mountain/09020.json",
+      "units": 37,
+      "combined": 0,
+      "zeroElectorate": 31,
+      "votes": 407,
+      "statistics": 148,
+      "stationWitnesses": 84,
+      "formalParentChecks": 105,
+      "mapRenderable": false,
+      "townCount": 6
+    }
+  ],
+  "firstReport": "2016-01-16",
+  "interpretation": [
+    "县、市、乡正式既有结果不重新导入；新单位及候选票必须分别按票种",
+    "连江保留原报合组，不以所在地、参考边界或其他票种独立分票",
+    "2016澎湖/金门电子名录与逐所归组不一致，不跨票种移植代码，排除四个不可靠分片。当前没有当届历史边界，不启用新着色。"
+  ],
+  "priorReviewCorrection": {
+    "researchPR": 154,
+    "dataFile": "assets/history-local-council-supplement.json",
+    "numericChange": 0,
+    "reason": "原有正式补充配置已把2、3及来源应用到网站，基础文件空值不是实际缺口。"
+  },
+  "addendumMap": {
+    "id": "by:council:2004-02-21:宜兰县:2",
+    "scope": "头城镇",
+    "originalReport": "https://web.cec.gov.tw/api/file/2c85cafd-a98a-4faa-98ad-b0a528c12717.pdf#page=1",
+    "evidenceSourceInFormalData": "scope_evidence.townsOriginal",
+    "referenceOutlinePath": "assets/map-base.json",
+    "referenceTown": "10002040",
+    "certifiedHistoricalPolygon": false,
+    "method": "Allowlisted election-day single-town coverage; same existing reference outline with explicit warning; no new or altered vote data and no village geometry.",
+    "references": [
+      "https://toucheng.e-land.gov.tw/cp.aspx?n=6835",
+      "https://toucheng.e-land.gov.tw/cp.aspx?n=6834"
+    ]
+  }
+}
