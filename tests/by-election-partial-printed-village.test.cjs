@@ -7,7 +7,7 @@ for(const [id,s] of Object.entries(additionalSpecs).filter(([,s])=>s.excluded)){
  test(id+' valid partial series does not clear a full-contest field',()=>{
   const result=verify(c,d,archive);
   a.equal(result.partialCoverage,true);a.deepEqual(result.fields,[]);
-  a.equal(result.units,id.includes('2009')?117:171);
+  a.equal(result.units,Object.values(s.counts).reduce((sum,n)=>sum+n,0));
   a.equal(result.mapRenderable,false);
   const refs=d.units.flatMap(x=>x.originalRowReferences.map(r=>r.id));
   a.equal(refs.length+s.excluded.length,archive.rows.length);

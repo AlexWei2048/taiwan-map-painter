@@ -459,6 +459,127 @@ Object.assign(additionalSpecs,{
     ]
   }
 });
+Object.assign(additionalSpecs,{
+  "by:legislative:2015-02-07:苗栗县:2": {
+    "file": "assets/historical-by-election-returns/2015-miaoli-d2-village-results.json",
+    "counts": {
+      "頭份鎮": 32,
+      "三灣鄉": 8,
+      "南庄鄉": 9,
+      "苗栗市": 28,
+      "頭屋鄉": 8,
+      "獅潭鄉": 7,
+      "公館鄉": 19,
+      "大湖鄉": 12,
+      "泰安鄉": 8,
+      "卓蘭鎮": 9
+    },
+    "sourceUrl": "https://web.cec.gov.tw/api/file/cd85decd-4598-42de-ac2c-9807501aee27.pdf",
+    "fingerprint": "f8bb1f99f6a8bf8f6ca089cd32cd067d93b12dfcae0b838e76863bd328f95a62",
+    "official": [
+      "吳宜臻",
+      "徐志榮",
+      "陳淑芬"
+    ],
+    "formal": [
+      "吳宜臻",
+      "徐志榮",
+      "陳淑芬"
+    ],
+    "archive": "assets/historical-by-election-returns/2015-miaoli-d2-legislative.json",
+    "stationCount": 244,
+    "referenceKind": "pdfPage",
+    "excluded": [
+      "234",
+      "242",
+      "243"
+    ],
+    "groupEvidence": {
+      "url": "https://web.cec.gov.tw/api/file/d9414eb6-ecea-4ff9-b618-8f0ddf8f8b9f.pdf",
+      "pages": [
+        2
+      ],
+      "stationIds": [
+        "243"
+      ],
+      "heldVillagesByTown": {
+        "卓蘭鎮": [
+          "坪林里",
+          "西坪里"
+        ]
+      }
+    }
+  },
+  "by:legislative:2015-02-07:屏东县:3": {
+    "file": "assets/historical-by-election-returns/2015-pingtung-d3-village-results.json",
+    "counts": {
+      "新園鄉": 15,
+      "崁頂鄉": 8,
+      "南州鄉": 10,
+      "新埤鄉": 7,
+      "來義鄉": 0,
+      "東港鎮": 23,
+      "林邊鄉": 10,
+      "佳冬鄉": 12,
+      "枋寮鄉": 15,
+      "春日鄉": 0,
+      "枋山鄉": 4,
+      "獅子鄉": 0,
+      "牡丹鄉": 0,
+      "車城鄉": 11,
+      "滿州鄉": 8,
+      "恆春鎮": 17,
+      "琉球鄉": 8
+    },
+    "sourceUrl": "https://web.cec.gov.tw/api/file/3d94dbea-2f42-42f6-8b7b-2692c07d3d55.pdf",
+    "fingerprint": "933a25e7924895c185770c1f5c59d68ff7bee4be40a4cc9688e5da00fd22a0ee",
+    "official": [
+      "蔡宗融",
+      "吳甲第",
+      "廖婉汝",
+      "莊瑞雄"
+    ],
+    "formal": [
+      "蔡宗融",
+      "吳甲第",
+      "廖婉汝",
+      "莊瑞雄"
+    ],
+    "archive": "assets/historical-by-election-returns/2015-pingtung-d3-legislative.json",
+    "stationCount": 217,
+    "referenceKind": "pdfPage",
+    "excluded": [
+      "063",
+      "064",
+      "153",
+      "160",
+      "161",
+      "162"
+    ],
+    "groupEvidence": {
+      "url": "https://web.cec.gov.tw/api/file/6f3cb7f9-28fd-4f3f-889c-bb587c46f0da.pdf",
+      "pages": [
+        23,
+        27,
+        28
+      ],
+      "stationIds": [
+        "063",
+        "064",
+        "153",
+        "160",
+        "161",
+        "162"
+      ],
+      "heldTowns": [
+        "來義鄉",
+        "春日鄉",
+        "獅子鄉",
+        "牡丹鄉"
+      ]
+    }
+  }
+});
 const fieldKeys=['electorate','ballots','valid','invalid'],acceptedFields=['original_returns','statistics'];
 const check=(ok,msg)=>{if(!ok)throw Error('补选村里验收: '+msg)};
 const eq=(a,b)=>JSON.stringify(a)===JSON.stringify(b), nn=n=>Number.isSafeInteger(n)&&n>=0;
@@ -481,8 +602,14 @@ function verify(c,d,archive){
  if(partial){
   const split=r=>r.villageLabelAsPrinted.split('／');
   const rowKey=(r,label)=>JSON.stringify([r.townAsPrinted,label]);
+  const g=s.groupEvidence;
+  if(g){
+   check(eq(d.groupEvidence,g),'当届合报证据');
+   for(const [town,names] of Object.entries(g.heldVillagesByTown||{}))for(const name of names)heldKeys.add(JSON.stringify([town,name]));
+  }
   for(const r of archive.rows)if(split(r).length>1)for(const name of split(r))heldKeys.add(rowKey(r,name));
-  heldRows.push(...archive.rows.filter(r=>split(r).some(name=>heldKeys.has(rowKey(r,name)))));
+  heldRows.push(...archive.rows.filter(r=>g?.heldTowns?.includes(r.townAsPrinted)||split(r).some(name=>heldKeys.has(rowKey(r,name)))));
+  if(g)check(g.stationIds.every(id=>heldRows.some(r=>r.station===id)),'公报中的合报投开票所隔离');
   check(eq(heldRows.map(r=>r.station),s.excluded),'跨村里及受影响的单村里行完整隔离');
  }
  for(const r of d.units){
