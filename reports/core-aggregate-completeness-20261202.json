@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "3024d2160dcefc2ea560de9cee03e42bc56117db",
+  "revision": "a99dbf51915337e76d08a48cf8b88ea3f33feb32",
   "scope": "所有县市",
   "before": {
     "partial": 2,
@@ -419,10 +419,10 @@
         {
           "key": "reserved_seats_original_notice",
           "auditField": "reserved_seats_original_notice",
-          "auditState": "unverified",
+          "auditState": "partial",
           "group": "statistics",
-          "label": "原高雄市妇保原公告独立核验",
-          "complete": 0,
+          "label": "原高雄市妇保：初次公告原印数复核",
+          "complete": 5,
           "total": 6
         }
       ],
@@ -2408,10 +2408,10 @@
         {
           "key": "reserved_seats_original_notice",
           "auditField": "reserved_seats_original_notice",
-          "auditState": "unverified",
+          "auditState": "partial",
           "group": "statistics",
-          "label": "区域妇保原公告独立核验",
-          "complete": 0,
+          "label": "区域妇保：初次公告原印数复核",
+          "complete": 9,
           "total": 21
         }
       ],
