@@ -136,8 +136,10 @@ function publish(read,save,report,tasks,recorded,summary){
   for(const task of tasks)if(task.county===county&&task.year===year&&['president','legislative'].includes(task.office))task.noticeFile=file;
  }
  require('./by-election-printed-village-audit.cjs').applyAll(read,by,special);
+ require('./by-election-database-village-audit.cjs').applyAll(read,by,special);
+ require('./by-election-village-scope-audit.cjs').apply(read,by,special);
  const byTasks=special.map(({status,...s})=>{
-  const satisfied=s.verifiedVillageReturns?.fields||[];
+  const satisfied=[...(s.verifiedVillageReturns?.fields||[]),...(s.verifiedActualScope?.fields||[])];
   return {...s,fields:['actual_scope','election_date_roster','original_returns','statistics','boundary','mapping'].filter(f=>!satisfied.includes(f))};
  });
  const sum=k=>recorded.reduce((n,r)=>n+(r[k]??0),0);
