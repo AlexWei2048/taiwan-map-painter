@@ -122,13 +122,14 @@ test('Village coverage links the actual date, archived units and separate by-ele
  await p.click('#villageCoverageOpen');await p.locator('#historyCoverageMatrix tbody button').first().waitFor();
  assert.equal(await p.inputValue('#villageAuditYear'),'2026');
  await p.fill('#coverageCountyFilter','金门');
- assert.deepEqual(await p.locator('#villageAuditDimension option').allTextContents(),['综合状态','村里专项']);
+ assert.deepEqual(await p.locator('#villageAuditDimension option').allTextContents(),['整场概览','县市','乡镇市区','村里']);
  await p.selectOption('#villageAuditDimension','village');
- await p.selectOption('#coverageStatusFilter','partial');
+ await p.selectOption('#coverageStatusFilter','partial_verified');
  const cell=p.locator('#historyCoverageMatrix tbody button');
- assert.equal(await cell.count(),1);assert.equal(await cell.innerText(),'部分缺失');assert.match(await cell.getAttribute('title'),/村里专项 · 部分缺失/);
+ assert.equal(await cell.count(),1);assert.equal(await cell.innerText(),'部分已核实');assert.match(await cell.getAttribute('title'),/村里 · 部分已核实/);
  await cell.click();
- assert.match(await p.locator('.audit-integrated .audit-overview').innerText(),/村里专项 · 部分缺失/);
+ await p.locator('.audit-integrated > summary').click();
+ assert.match(await p.locator('.audit-integrated .audit-overview').innerText(),/村里原始记录 · 部分缺失/);
  assert.match(await p.locator('.audit-integrated .audit-badges').first().innerText(),/投开票所映射 · 部分已核实/);
  await p.fill('#villageAuditSearch','东门里');await p.locator('.audit-unit-list summary').click();
  await p.locator('.audit-unit-list details[open] p').first().waitFor();
@@ -137,7 +138,7 @@ test('Village coverage links the actual date, archived units and separate by-ele
  await p.fill('#coverageCountyFilter','');
  await p.selectOption('#historyCoverageOffice','township');
  await p.waitForFunction(()=>document.querySelectorAll('#historyCoverageMatrix tbody button').length>0);
- assert.deepEqual(await p.locator('#villageAuditDimension option').allTextContents(),['综合状态','村里专项']);
+ assert.deepEqual(await p.locator('#villageAuditDimension option').allTextContents(),['整场概览','县市','乡镇市区','村里']);
  assert.equal(await p.inputValue('#villageAuditDimension'),'village');
  await p.selectOption('#villageAuditDimension','');
  await p.selectOption('#historyCoverageOffice','provincial-council');
@@ -468,6 +469,7 @@ test('Village coverage uses one shared matrix with core findings, town checks an
  await p.fill('#coverageCountyFilter','马祖');
  assert.equal(await matrix.locator('tbody tr').count(),1);
  await matrix.locator('button').last().click();
+ await detail.locator('.audit-integrated > summary').click();
  await p.locator('#villageAuditSearch').waitFor();
  const text=await detail.innerText();
  assert.match(text,/单村里参考匹配 1，整组显示 8，已核当届边界 0/);
@@ -476,6 +478,8 @@ test('Village coverage uses one shared matrix with core findings, town checks an
  await p.selectOption('#historyCoverageOffice','legislative');
  await matrix.locator('button').first().waitFor({timeout:60000});await p.selectOption('#villageAuditYear','2024');
  await matrix.locator('button').first().click();
+ assert.deepEqual(await p.locator('#villageAuditDimension option').allTextContents(),['整场概览','县市','选区','乡镇市区','村里']);
+ await detail.locator('.audit-integrated > summary').click();
  const choices=detail.locator('.audit-choices select');
  assert.equal(await choices.locator('option[value^="2024-legislative-"]').count(),4);
  await choices.selectOption('2024-legislative-party:09007');
