@@ -26,6 +26,13 @@ test('publish only seven original-print units without changing prior accepted st
    assert.equal(final.baseFile,f.file);assert.equal(final.baseSha256,f.sha256);
    assert.equal(entry.reportingUnitsFile,final.file);assert.equal(entry.reportingUnitRows,f.oldRows+f.counts.rows+6);
    assert.equal(entry.reportingStatisticsFields,4*(f.oldRows+f.counts.rows+6));
+  }else if(f.countyCode==='10007'&&f.ballot==='mountain'){
+   const extension=read('assets/village-precincts/2026-council-reporting-extension-783-positive.json').files.find(x=>x.ballot==='mountain');
+   assert.equal(extension.baseFile,f.file);assert.equal(extension.baseSha256,f.sha256);
+   assert.equal(extension.counts.rows,330);
+   assert.deepEqual(read(extension.file).units.slice(0,extension.oldRows),read(f.file).units);
+   assert.equal(entry.reportingUnitsFile,extension.file);assert.equal(entry.reportingUnitRows,f.oldRows+f.counts.rows+330);
+   assert.equal(entry.reportingStatisticsFields,4*(f.oldRows+f.counts.rows+330));
   }else{
    assert.equal(entry.reportingUnitsFile,f.file);assert.equal(entry.reportingUnitRows,f.oldRows+f.counts.rows);
   }

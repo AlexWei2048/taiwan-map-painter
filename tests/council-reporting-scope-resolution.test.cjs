@@ -13,8 +13,8 @@ test('Eight original printed scopes are accepted exactly once and old values are
  const report=read('reports/village-evaluation.json');
  // Preserve the original 2809 groups / 11236 fields; the independently audited
  // 20261216 supplement contributes exactly 101 groups / 404 fields.
- assert.equal(report.summary.council2026PrintedReportingUnits,2809+101+8+7+1+10+21+2+6+149+864);
- assert.equal(report.summary.council2026PrintedStatisticsFields,11236+404+32+28+4+40+84+8+24+596+3456);
+ assert.equal(report.summary.council2026PrintedReportingUnits,2809+101+8+7+1+10+21+2+6+149+864+573);
+ assert.equal(report.summary.council2026PrintedStatisticsFields,11236+404+32+28+4+40+84+8+24+596+3456+2292);
  assert.equal(report.summary.council2026PrintedScopeResolvedGroups,8);
  assert.equal(report.summary.council2026PrintedHeldGroups,1);
  assert.equal(report.summary.errors,0);
