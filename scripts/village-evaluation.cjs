@@ -138,6 +138,7 @@ function publish(read,save,report,tasks,recorded,summary){
  require('./by-election-printed-village-audit.cjs').applyAll(read,by,special);
  require('./by-election-database-village-audit.cjs').applyAll(read,by,special);
  require('./by-election-village-scope-audit.cjs').apply(read,by,special);
+ require('./by-election-village-scope-audit.cjs').applyTaipei2019(read,by,special);
  const byTasks=special.map(({status,...s})=>{
   const satisfied=[...(s.verifiedVillageReturns?.fields||[]),...(s.verifiedActualScope?.fields||[]),...(s.verifiedElectionRoster?.fields||[])];
   return {...s,fields:['actual_scope','election_date_roster','original_returns','statistics','boundary','mapping'].filter(f=>!satisfied.includes(f))};

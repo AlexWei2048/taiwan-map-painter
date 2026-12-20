@@ -1,0 +1,744 @@
+{
+  "schemaVersion": 1,
+  "electionDate": "2019-01-27",
+  "contestId": "by:legislative:2019-01-27:台北市:2",
+  "ballot": "regional",
+  "legalScopeEvidence": {
+    "url": "https://web.cec.gov.tw/api/file/3bc24a52-0d29-49d3-bf87-959f5437c222.pdf",
+    "pdfPage": 256,
+    "sha256": "6ead00b8213798ff8012c4be7f1c59f409234dd88624bd2f23d651d0bd51954a",
+    "datongAll": true,
+    "shilinNamedCount": 38
+  },
+  "returns": {
+    "path": "assets/historical-by-election-returns/2019-taipei-d2-village-results.json",
+    "blob": "18417e12d31b4b2c7095d70ad842c0c70986ec7d"
+  },
+  "codebookBrackets": [
+    {
+      "version": "201806",
+      "url": "https://www.ris.gov.tw/documents/data/5/1/d42f0138-0cce-44bb-a1ae-7dd5bf6c05ba.txt",
+      "sha256": "83907ab984d341b5a651c7b36784100897bfb85583fdf6c836172371ecca7f71"
+    },
+    {
+      "version": "202003",
+      "url": "https://www.ris.gov.tw/documents/data/5/1/10903VillageUTF8.txt",
+      "sha256": "223d18a0aa3fcf2a6c91da7caac8fa944da471a43d4ca6020270ef65ca49059f"
+    }
+  ],
+  "candidateJoin": [
+    {
+      "townNameAsPrinted": "大同區",
+      "villageNameAsPrinted": "玉泉里",
+      "townCode": "63000060",
+      "villageCode": "63000060001",
+      "sourceLines": [
+        3805,
+        3804
+      ],
+      "referenceGeometryAsset": "assets/map-villages-5.json"
+    },
+    {
+      "townNameAsPrinted": "大同區",
+      "villageNameAsPrinted": "建明里",
+      "townCode": "63000060",
+      "villageCode": "63000060002",
+      "sourceLines": [
+        3806,
+        3805
+      ],
+      "referenceGeometryAsset": "assets/map-villages-5.json"
+    },
+    {
+      "townNameAsPrinted": "大同區",
+      "villageNameAsPrinted": "建功里",
+      "townCode": "63000060",
+      "villageCode": "63000060003",
+      "sourceLines": [
+        3807,
+        3806
+      ],
+      "referenceGeometryAsset": "assets/map-villages-5.json"
+    },
+    {
+      "townNameAsPrinted": "大同區",
+      "villageNameAsPrinted": "建泰里",
+      "townCode": "63000060",
+      "villageCode": "63000060004",
+      "sourceLines": [
+        3808,
+        3807
+      ],
+      "referenceGeometryAsset": "assets/map-villages-5.json"
+    },
+    {
+      "townNameAsPrinted": "大同區",
+      "villageNameAsPrinted": "永樂里",
+      "townCode": "63000060",
+      "villageCode": "63000060005",
+      "sourceLines": [
+        3809,
+        3808
+      ],
+      "referenceGeometryAsset": "assets/map-villages-5.json"
+    },
+    {
+      "townNameAsPrinted": "大同區",
+      "villageNameAsPrinted": "朝陽里",
+      "townCode": "63000060",
+      "villageCode": "63000060006",
+      "sourceLines": [
+        3810,
+        3809
+      ],
+      "referenceGeometryAsset": "assets/map-villages-5.json"
+    },
+    {
+      "townNameAsPrinted": "大同區",
+      "villageNameAsPrinted": "星明里",
+      "townCode": "63000060",
+      "villageCode": "63000060007",
+      "sourceLines": [
+        3811,
+        3810
+      ],
+      "referenceGeometryAsset": "assets/map-villages-5.json"
+    },
+    {
+      "townNameAsPrinted": "大同區",
+      "villageNameAsPrinted": "光能里",
+      "townCode": "63000060",
+      "villageCode": "63000060008",
+      "sourceLines": [
+        3812,
+        3811
+      ],
+      "referenceGeometryAsset": "assets/map-villages-5.json"
+    },
+    {
+      "townNameAsPrinted": "大同區",
+      "villageNameAsPrinted": "大有里",
+      "townCode": "63000060",
+      "villageCode": "63000060009",
+      "sourceLines": [
+        3813,
+        3812
+      ],
+      "referenceGeometryAsset": "assets/map-villages-5.json"
+    },
+    {
+      "townNameAsPrinted": "大同區",
+      "villageNameAsPrinted": "延平里",
+      "townCode": "63000060",
+      "villageCode": "63000060010",
+      "sourceLines": [
+        3814,
+        3813
+      ],
+      "referenceGeometryAsset": "assets/map-villages-5.json"
+    },
+    {
+      "townNameAsPrinted": "大同區",
+      "villageNameAsPrinted": "雙連里",
+      "townCode": "63000060",
+      "villageCode": "63000060011",
+      "sourceLines": [
+        3815,
+        3814
+      ],
+      "referenceGeometryAsset": "assets/map-villages-5.json"
+    },
+    {
+      "townNameAsPrinted": "大同區",
+      "villageNameAsPrinted": "南芳里",
+      "townCode": "63000060",
+      "villageCode": "63000060012",
+      "sourceLines": [
+        3816,
+        3815
+      ],
+      "referenceGeometryAsset": "assets/map-villages-5.json"
+    },
+    {
+      "townNameAsPrinted": "大同區",
+      "villageNameAsPrinted": "民權里",
+      "townCode": "63000060",
+      "villageCode": "63000060013",
+      "sourceLines": [
+        3817,
+        3816
+      ],
+      "referenceGeometryAsset": "assets/map-villages-5.json"
+    },
+    {
+      "townNameAsPrinted": "大同區",
+      "villageNameAsPrinted": "景星里",
+      "townCode": "63000060",
+      "villageCode": "63000060014",
+      "sourceLines": [
+        3818,
+        3817
+      ],
+      "referenceGeometryAsset": "assets/map-villages-5.json"
+    },
+    {
+      "townNameAsPrinted": "大同區",
+      "villageNameAsPrinted": "隆和里",
+      "townCode": "63000060",
+      "villageCode": "63000060015",
+      "sourceLines": [
+        3819,
+        3818
+      ],
+      "referenceGeometryAsset": "assets/map-villages-5.json"
+    },
+    {
+      "townNameAsPrinted": "大同區",
+      "villageNameAsPrinted": "蓬萊里",
+      "townCode": "63000060",
+      "villageCode": "63000060016",
+      "sourceLines": [
+        3820,
+        3819
+      ],
+      "referenceGeometryAsset": "assets/map-villages-5.json"
+    },
+    {
+      "townNameAsPrinted": "大同區",
+      "villageNameAsPrinted": "國順里",
+      "townCode": "63000060",
+      "villageCode": "63000060017",
+      "sourceLines": [
+        3821,
+        3820
+      ],
+      "referenceGeometryAsset": "assets/map-villages-5.json"
+    },
+    {
+      "townNameAsPrinted": "大同區",
+      "villageNameAsPrinted": "國慶里",
+      "townCode": "63000060",
+      "villageCode": "63000060018",
+      "sourceLines": [
+        3822,
+        3821
+      ],
+      "referenceGeometryAsset": "assets/map-villages-5.json"
+    },
+    {
+      "townNameAsPrinted": "大同區",
+      "villageNameAsPrinted": "揚雅里",
+      "townCode": "63000060",
+      "villageCode": "63000060019",
+      "sourceLines": [
+        3823,
+        3822
+      ],
+      "referenceGeometryAsset": "assets/map-villages-5.json"
+    },
+    {
+      "townNameAsPrinted": "大同區",
+      "villageNameAsPrinted": "斯文里",
+      "townCode": "63000060",
+      "villageCode": "63000060020",
+      "sourceLines": [
+        3824,
+        3823
+      ],
+      "referenceGeometryAsset": "assets/map-villages-5.json"
+    },
+    {
+      "townNameAsPrinted": "大同區",
+      "villageNameAsPrinted": "鄰江里",
+      "townCode": "63000060",
+      "villageCode": "63000060021",
+      "sourceLines": [
+        3825,
+        3824
+      ],
+      "referenceGeometryAsset": "assets/map-villages-5.json"
+    },
+    {
+      "townNameAsPrinted": "大同區",
+      "villageNameAsPrinted": "至聖里",
+      "townCode": "63000060",
+      "villageCode": "63000060022",
+      "sourceLines": [
+        3826,
+        3825
+      ],
+      "referenceGeometryAsset": "assets/map-villages-5.json"
+    },
+    {
+      "townNameAsPrinted": "大同區",
+      "villageNameAsPrinted": "老師里",
+      "townCode": "63000060",
+      "villageCode": "63000060024",
+      "sourceLines": [
+        3827,
+        3826
+      ],
+      "referenceGeometryAsset": "assets/map-villages-5.json"
+    },
+    {
+      "townNameAsPrinted": "大同區",
+      "villageNameAsPrinted": "重慶里",
+      "townCode": "63000060",
+      "villageCode": "63000060025",
+      "sourceLines": [
+        3828,
+        3827
+      ],
+      "referenceGeometryAsset": "assets/map-villages-5.json"
+    },
+    {
+      "townNameAsPrinted": "大同區",
+      "villageNameAsPrinted": "保安里",
+      "townCode": "63000060",
+      "villageCode": "63000060026",
+      "sourceLines": [
+        3829,
+        3828
+      ],
+      "referenceGeometryAsset": "assets/map-villages-5.json"
+    },
+    {
+      "townNameAsPrinted": "士林區",
+      "villageNameAsPrinted": "仁勇里",
+      "townCode": "63000110",
+      "villageCode": "63000110001",
+      "sourceLines": [
+        3968,
+        3967
+      ],
+      "referenceGeometryAsset": "assets/map-villages-5.json"
+    },
+    {
+      "townNameAsPrinted": "士林區",
+      "villageNameAsPrinted": "義信里",
+      "townCode": "63000110",
+      "villageCode": "63000110002",
+      "sourceLines": [
+        3969,
+        3968
+      ],
+      "referenceGeometryAsset": "assets/map-villages-5.json"
+    },
+    {
+      "townNameAsPrinted": "士林區",
+      "villageNameAsPrinted": "福林里",
+      "townCode": "63000110",
+      "villageCode": "63000110003",
+      "sourceLines": [
+        3970,
+        3969
+      ],
+      "referenceGeometryAsset": "assets/map-villages-5.json"
+    },
+    {
+      "townNameAsPrinted": "士林區",
+      "villageNameAsPrinted": "福德里",
+      "townCode": "63000110",
+      "villageCode": "63000110004",
+      "sourceLines": [
+        3971,
+        3970
+      ],
+      "referenceGeometryAsset": "assets/map-villages-5.json"
+    },
+    {
+      "townNameAsPrinted": "士林區",
+      "villageNameAsPrinted": "福志里",
+      "townCode": "63000110",
+      "villageCode": "63000110005",
+      "sourceLines": [
+        3972,
+        3971
+      ],
+      "referenceGeometryAsset": "assets/map-villages-5.json"
+    },
+    {
+      "townNameAsPrinted": "士林區",
+      "villageNameAsPrinted": "舊佳里",
+      "townCode": "63000110",
+      "villageCode": "63000110006",
+      "sourceLines": [
+        3973,
+        3972
+      ],
+      "referenceGeometryAsset": "assets/map-villages-5.json"
+    },
+    {
+      "townNameAsPrinted": "士林區",
+      "villageNameAsPrinted": "福佳里",
+      "townCode": "63000110",
+      "villageCode": "63000110007",
+      "sourceLines": [
+        3974,
+        3973
+      ],
+      "referenceGeometryAsset": "assets/map-villages-5.json"
+    },
+    {
+      "townNameAsPrinted": "士林區",
+      "villageNameAsPrinted": "後港里",
+      "townCode": "63000110",
+      "villageCode": "63000110008",
+      "sourceLines": [
+        3975,
+        3974
+      ],
+      "referenceGeometryAsset": "assets/map-villages-5.json"
+    },
+    {
+      "townNameAsPrinted": "士林區",
+      "villageNameAsPrinted": "福中里",
+      "townCode": "63000110",
+      "villageCode": "63000110009",
+      "sourceLines": [
+        3976,
+        3975
+      ],
+      "referenceGeometryAsset": "assets/map-villages-5.json"
+    },
+    {
+      "townNameAsPrinted": "士林區",
+      "villageNameAsPrinted": "前港里",
+      "townCode": "63000110",
+      "villageCode": "63000110010",
+      "sourceLines": [
+        3977,
+        3976
+      ],
+      "referenceGeometryAsset": "assets/map-villages-5.json"
+    },
+    {
+      "townNameAsPrinted": "士林區",
+      "villageNameAsPrinted": "百齡里",
+      "townCode": "63000110",
+      "villageCode": "63000110011",
+      "sourceLines": [
+        3978,
+        3977
+      ],
+      "referenceGeometryAsset": "assets/map-villages-5.json"
+    },
+    {
+      "townNameAsPrinted": "士林區",
+      "villageNameAsPrinted": "承德里",
+      "townCode": "63000110",
+      "villageCode": "63000110012",
+      "sourceLines": [
+        3979,
+        3978
+      ],
+      "referenceGeometryAsset": "assets/map-villages-5.json"
+    },
+    {
+      "townNameAsPrinted": "士林區",
+      "villageNameAsPrinted": "福華里",
+      "townCode": "63000110",
+      "villageCode": "63000110013",
+      "sourceLines": [
+        3980,
+        3979
+      ],
+      "referenceGeometryAsset": "assets/map-villages-5.json"
+    },
+    {
+      "townNameAsPrinted": "士林區",
+      "villageNameAsPrinted": "明勝里",
+      "townCode": "63000110",
+      "villageCode": "63000110014",
+      "sourceLines": [
+        3981,
+        3980
+      ],
+      "referenceGeometryAsset": "assets/map-villages-5.json"
+    },
+    {
+      "townNameAsPrinted": "士林區",
+      "villageNameAsPrinted": "福順里",
+      "townCode": "63000110",
+      "villageCode": "63000110015",
+      "sourceLines": [
+        3982,
+        3981
+      ],
+      "referenceGeometryAsset": "assets/map-villages-5.json"
+    },
+    {
+      "townNameAsPrinted": "士林區",
+      "villageNameAsPrinted": "富光里",
+      "townCode": "63000110",
+      "villageCode": "63000110016",
+      "sourceLines": [
+        3983,
+        3982
+      ],
+      "referenceGeometryAsset": "assets/map-villages-5.json"
+    },
+    {
+      "townNameAsPrinted": "士林區",
+      "villageNameAsPrinted": "葫蘆里",
+      "townCode": "63000110",
+      "villageCode": "63000110017",
+      "sourceLines": [
+        3984,
+        3983
+      ],
+      "referenceGeometryAsset": "assets/map-villages-5.json"
+    },
+    {
+      "townNameAsPrinted": "士林區",
+      "villageNameAsPrinted": "葫東里",
+      "townCode": "63000110",
+      "villageCode": "63000110018",
+      "sourceLines": [
+        3985,
+        3984
+      ],
+      "referenceGeometryAsset": "assets/map-villages-5.json"
+    },
+    {
+      "townNameAsPrinted": "士林區",
+      "villageNameAsPrinted": "社子里",
+      "townCode": "63000110",
+      "villageCode": "63000110019",
+      "sourceLines": [
+        3986,
+        3985
+      ],
+      "referenceGeometryAsset": "assets/map-villages-5.json"
+    },
+    {
+      "townNameAsPrinted": "士林區",
+      "villageNameAsPrinted": "社新里",
+      "townCode": "63000110",
+      "villageCode": "63000110020",
+      "sourceLines": [
+        3987,
+        3986
+      ],
+      "referenceGeometryAsset": "assets/map-villages-5.json"
+    },
+    {
+      "townNameAsPrinted": "士林區",
+      "villageNameAsPrinted": "社園里",
+      "townCode": "63000110",
+      "villageCode": "63000110021",
+      "sourceLines": [
+        3988,
+        3987
+      ],
+      "referenceGeometryAsset": "assets/map-villages-5.json"
+    },
+    {
+      "townNameAsPrinted": "士林區",
+      "villageNameAsPrinted": "永倫里",
+      "townCode": "63000110",
+      "villageCode": "63000110022",
+      "sourceLines": [
+        3989,
+        3988
+      ],
+      "referenceGeometryAsset": "assets/map-villages-5.json"
+    },
+    {
+      "townNameAsPrinted": "士林區",
+      "villageNameAsPrinted": "福安里",
+      "townCode": "63000110",
+      "villageCode": "63000110023",
+      "sourceLines": [
+        3990,
+        3989
+      ],
+      "referenceGeometryAsset": "assets/map-villages-5.json"
+    },
+    {
+      "townNameAsPrinted": "士林區",
+      "villageNameAsPrinted": "富洲里",
+      "townCode": "63000110",
+      "villageCode": "63000110024",
+      "sourceLines": [
+        3991,
+        3990
+      ],
+      "referenceGeometryAsset": "assets/map-villages-5.json"
+    },
+    {
+      "townNameAsPrinted": "士林區",
+      "villageNameAsPrinted": "岩山里",
+      "townCode": "63000110",
+      "villageCode": "63000110025",
+      "sourceLines": [
+        3992,
+        3991
+      ],
+      "referenceGeometryAsset": "assets/map-villages-5.json"
+    },
+    {
+      "townNameAsPrinted": "士林區",
+      "villageNameAsPrinted": "名山里",
+      "townCode": "63000110",
+      "villageCode": "63000110026",
+      "sourceLines": [
+        3993,
+        3992
+      ],
+      "referenceGeometryAsset": "assets/map-villages-5.json"
+    },
+    {
+      "townNameAsPrinted": "士林區",
+      "villageNameAsPrinted": "聖山里",
+      "townCode": "63000110",
+      "villageCode": "63000110029",
+      "sourceLines": [
+        3996,
+        3995
+      ],
+      "referenceGeometryAsset": "assets/map-villages-5.json"
+    },
+    {
+      "townNameAsPrinted": "士林區",
+      "villageNameAsPrinted": "芝山里",
+      "townCode": "63000110",
+      "villageCode": "63000110031",
+      "sourceLines": [
+        3998,
+        3997
+      ],
+      "referenceGeometryAsset": "assets/map-villages-5.json"
+    },
+    {
+      "townNameAsPrinted": "士林區",
+      "villageNameAsPrinted": "東山里",
+      "townCode": "63000110",
+      "villageCode": "63000110032",
+      "sourceLines": [
+        3999,
+        3998
+      ],
+      "referenceGeometryAsset": "assets/map-villages-5.json"
+    },
+    {
+      "townNameAsPrinted": "士林區",
+      "villageNameAsPrinted": "永福里",
+      "townCode": "63000110",
+      "villageCode": "63000110043",
+      "sourceLines": [
+        4010,
+        4009
+      ],
+      "referenceGeometryAsset": "assets/map-villages-5.json"
+    },
+    {
+      "townNameAsPrinted": "士林區",
+      "villageNameAsPrinted": "公館里",
+      "townCode": "63000110",
+      "villageCode": "63000110044",
+      "sourceLines": [
+        4011,
+        4010
+      ],
+      "referenceGeometryAsset": "assets/map-villages-5.json"
+    },
+    {
+      "townNameAsPrinted": "士林區",
+      "villageNameAsPrinted": "新安里",
+      "townCode": "63000110",
+      "villageCode": "63000110045",
+      "sourceLines": [
+        4012,
+        4011
+      ],
+      "referenceGeometryAsset": "assets/map-villages-5.json"
+    },
+    {
+      "townNameAsPrinted": "士林區",
+      "villageNameAsPrinted": "陽明里",
+      "townCode": "63000110",
+      "villageCode": "63000110046",
+      "sourceLines": [
+        4013,
+        4012
+      ],
+      "referenceGeometryAsset": "assets/map-villages-5.json"
+    },
+    {
+      "townNameAsPrinted": "士林區",
+      "villageNameAsPrinted": "菁山里",
+      "townCode": "63000110",
+      "villageCode": "63000110047",
+      "sourceLines": [
+        4014,
+        4013
+      ],
+      "referenceGeometryAsset": "assets/map-villages-5.json"
+    },
+    {
+      "townNameAsPrinted": "士林區",
+      "villageNameAsPrinted": "平等里",
+      "townCode": "63000110",
+      "villageCode": "63000110048",
+      "sourceLines": [
+        4015,
+        4014
+      ],
+      "referenceGeometryAsset": "assets/map-villages-5.json"
+    },
+    {
+      "townNameAsPrinted": "士林區",
+      "villageNameAsPrinted": "溪山里",
+      "townCode": "63000110",
+      "villageCode": "63000110049",
+      "sourceLines": [
+        4016,
+        4015
+      ],
+      "referenceGeometryAsset": "assets/map-villages-5.json"
+    },
+    {
+      "townNameAsPrinted": "士林區",
+      "villageNameAsPrinted": "翠山里",
+      "townCode": "63000110",
+      "villageCode": "63000110050",
+      "sourceLines": [
+        4017,
+        4016
+      ],
+      "referenceGeometryAsset": "assets/map-villages-5.json"
+    },
+    {
+      "townNameAsPrinted": "士林區",
+      "villageNameAsPrinted": "臨溪里",
+      "townCode": "63000110",
+      "villageCode": "63000110051",
+      "sourceLines": [
+        4018,
+        4017
+      ],
+      "referenceGeometryAsset": "assets/map-villages-5.json"
+    }
+  ],
+  "scopeIsVerified": true,
+  "matchingCodeCount": 63,
+  "referencePathsOnly": true,
+  "geometryCertified": false,
+  "mapRenderable": false,
+  "geometryCandidate": {
+    "catalog": "https://data.gov.tw/dataset/130549",
+    "vectorVersion": "2018-11-30",
+    "currentLink": "https://www.land.moi.gov.tw/chhtml/content/68?mcid=3224&qitem=1",
+    "note": "选前目录版；须取得真实矢量、复核2018-11-30至选举日内变更记录、验证几何、再用于着色；已有参考图形不得替代。",
+    "nlscHistoricalBrowser": {
+      "url": "https://maps.nlsc.gov.tw/pro/013_42_layer.html",
+      "sha256": "8e2b98dfccd4779dfefa5e34b7fc1f0f3202b94d1884afba26a3c84c548997a0",
+      "datedLayerIds": [
+        "Village201810",
+        "Village201907"
+      ],
+      "note": "两版夹住选举日，其公开变动摘要未列台北；摘要不等于完整的两区边界变更记录，也未取得可核验矢量。"
+    }
+  }
+}

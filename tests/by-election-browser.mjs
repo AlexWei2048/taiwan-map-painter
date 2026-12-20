@@ -642,7 +642,7 @@ test('Partial official village results do not claim all villages or map coverage
  await page.locator('#byElectionTitle').filter({hasText:'县市长补选'}).waitFor();
  await page.locator('#historyOffice').selectOption('legislative');
  await page.locator('#byElectionTitle').filter({hasText:'立法机构民代补选'}).waitFor();
- for(const [year,id,count] of [['2009','by:legislative:2009-12-05:南投县:1',117],['2010','by:legislative:2010-02-27:花蓮县:all',171],['2015','by:legislative:2015-02-07:苗栗县:2',140],['2015','by:legislative:2015-02-07:屏东县:3',148]]){
+ for(const [year,id,count] of [['2009','by:legislative:2009-12-05:南投县:1',117],['2010','by:legislative:2010-02-27:花蓮县:all',171],['2015','by:legislative:2015-02-07:苗栗县:2',140],['2015','by:legislative:2015-02-07:屏东县:3',148],['2010','by:legislative:2010-02-27:新竹县:all',153]]){
   await page.locator('#byElectionYear').selectOption(year);
   await page.locator('#byElectionContest').selectOption(id);
   const panel=page.locator('#byElectionPrintedVillageReturns');
