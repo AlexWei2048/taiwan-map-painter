@@ -394,12 +394,21 @@
  }
  // Election and source version are explicit; no name-only reuse across contests.
  const villageReferenceCases=Object.freeze({
+  'by:legislative:2019-03-16:金门县:all': Object.freeze({county:'09020',date:'2019-03-16',version:'2018 年版',count:37,insetTown:'09020060',returns:'assets/historical-by-election-returns/2019-kinmen-village-results.json',file:'assets/by-election-village-reference/09020.json',sha256:'f1ff27370103833a3268bdbb9e5047804b6ab999099a54fe3aeb8e6a52cc7c9e'}),
+  'by:legislative:2019-03-16:台南市:2': Object.freeze({county:'67000',date:'2019-03-16',version:'2018 年版',count:179,returns:'assets/historical-by-election-returns/2019-tainan-d2-village-results.json',file:'assets/by-election-village-reference/67000.json',sha256:'6b39b0cdb1d1d9f587854b7f287a4feaa522db843528aa30f3a570612e5f593e'}),
   'by:legislative:2023-01-08:台北市:3': Object.freeze({county:'63000',date:'2023-01-08',version:'2022-11-18',count:62,returns:'assets/historical-by-election-returns/2023-taipei-d3-village-tabulation.json',file:'assets/by-election-village-reference/63000.json',sha256:'72ba85a501f8406c3d69863e771cf3582dbc7db0dfa0c9515ebb44c455ad1bed'}),
   'by:legislative:2023-03-04:南投县:2': Object.freeze({county:'10008',date:'2023-03-04',version:'2022-11-18',count:143,returns:'assets/historical-by-election-returns/2023-nantou-d2-village-results.json',file:'assets/by-election-village-reference/10008.json',sha256:'fd5dcbe75a67f3b03abf8485bb1b0c6756414af6c185870b2001e821fcf6d23f'}),
   'by:legislative:2022-01-09:台中市:2': Object.freeze({county:'66000',date:'2022-01-09',version:'2021 年版',count:90,returns:'assets/historical-by-election-returns/2022-taichung-d2-village-results.json',file:'assets/by-election-village-reference/66000.json',sha256:'b8d061a12e1f7b85ea1caa9b165a0e8966c44bbda15311351f731226772ba5b8'})
  });
  function villageReferenceIds(){return Object.keys(villageReferenceCases)}
  function villageReference(id){return Object.hasOwn(villageReferenceCases,id)?villageReferenceCases[id]:null}
+ // Wuqiu has its own scale only when both groups are visible; votes stay pooled once.
+ function villageReferencePanels(contestId,rows){
+  const town=villageReference(contestId)?.insetTown;
+  if(!town)return [{id:'main',rows}];
+  const island=rows.filter(r=>r.shape.townId===town),main=rows.filter(r=>r.shape.townId!==town);
+  return main.length&&island.length?[{id:'main',title:'金门其余乡镇',rows:main},{id:'wuqiu',title:'乌坵乡（独立比例尺）',rows:island}]:[{id:'main',rows}];
+ }
  function villageReferenceRows(data,features){
   const m=villageReference(data?.contestId);
   if(!m||data.date!==m.date||data.office!=='legislative'||data.nature!=='by-election'||data.ballot!=='regional'||data.mapRenderable!==false||
@@ -422,5 +431,5 @@
   }
   return byKey.size?null:result;
  }
- return {scopeStart,inScope,activeManifest,offices,validate,precinctArchiveReference,chiayiPrecinctArchiveReference,years,contestsFor,latestForMap,candidateRows,overviewData,coverage,mapStatus,completeness,coverageSelection,villageReferenceIds,villageReference,villageReferenceRows};
+ return {scopeStart,inScope,activeManifest,offices,validate,precinctArchiveReference,chiayiPrecinctArchiveReference,years,contestsFor,latestForMap,candidateRows,overviewData,coverage,mapStatus,completeness,coverageSelection,villageReferenceIds,villageReference,villageReferenceRows,villageReferencePanels};
 });

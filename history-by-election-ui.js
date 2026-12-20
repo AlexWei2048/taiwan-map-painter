@@ -50,10 +50,16 @@
   for(const rr of records){const tr=el('tr');for(const x of rr){const td=el('td');if(x instanceof Node)td.append(x);else td.textContent=x??'—';tr.append(td)}tb.append(tr)}
   t.append(thead,tb);box.append(t);return box;
  }
- function drawVillageReference(rows,candidates,version){
+ function drawVillageReference(rows,candidates,reference,contestId){
   const wrap=el('section','','by-village-reference'),detail=el('p','选择村里可查看各候选人得票与投票统计。','data-help');
-  const bounds=[Math.min(...rows.map(r=>r.shape.box[0])),Math.min(...rows.map(r=>r.shape.box[1])),Math.max(...rows.map(r=>r.shape.box[2])),Math.max(...rows.map(r=>r.shape.box[3]))],w=bounds[2]-bounds[0],h=bounds[3]-bounds[1],pad=Math.max(w,h)*.045;
-  const map=svg('svg',{viewBox:[bounds[0]-pad,bounds[1]-pad,w+2*pad,h+2*pad].join(' '),role:'group','aria-label':'补选村里领先候选人历史参考地图','data-by-village-reference':''});
+  const panels=core.villageReferencePanels(contestId,rows),mapGroup=el('div','','by-village-reference-panes'),mapById=new Map();
+  mapGroup.classList.toggle('is-split',panels.length>1);
+  for(const panel of panels){
+   const bounds=[Math.min(...panel.rows.map(r=>r.shape.box[0])),Math.min(...panel.rows.map(r=>r.shape.box[1])),Math.max(...panel.rows.map(r=>r.shape.box[2])),Math.max(...panel.rows.map(r=>r.shape.box[3]))],w=bounds[2]-bounds[0],h=bounds[3]-bounds[1],pad=Math.max(w,h)*.045;
+   const map=svg('svg',{viewBox:[bounds[0]-pad,bounds[1]-pad,w+2*pad,h+2*pad].join(' '),role:'group','aria-label':(panel.title?panel.title+' · ':'')+'补选村里领先候选人历史参考地图','data-by-village-reference':'','data-reference-pane':panel.id});
+   const pane=el('section');if(panel.title)pane.append(el('h4',panel.title));pane.append(map);mapGroup.append(pane);
+   for(const row of panel.rows)mapById.set(row.shape.id,map);
+  }
   const legend=el('ul','','by-village-reference-key'),tallies=new Map(),paths=[];
   detail.dataset.byVillageDetail='';detail.setAttribute('role','status');
   let current=0;
@@ -71,12 +77,12 @@
    const p=svg('path',{d:r.shape.d,fill:colorFor(k),'fill-rule':'evenodd',stroke:'#f8faf7','stroke-width':'.8','vector-effect':'non-scaling-stroke',role:'button',tabindex:i===0?0:-1,'aria-label':text,'data-reference-village':r.shape.id});
    p.append(svg('title',{},text));p.onclick=()=>activate(i,true);p.onfocus=()=>{if(current!==i||!p.classList.contains('is-active'))activate(i)};
    p.onkeydown=e=>{const k=e.key;if(['Enter',' ','ArrowRight','ArrowDown','ArrowLeft','ArrowUp','Home','End'].includes(k)){e.preventDefault();activate(k==='Home'?0:k==='End'?rows.length-1:k.startsWith('Arrow')?(i+(k==='ArrowRight'||k==='ArrowDown'?1:rows.length-1))%rows.length:i,true)}};
-   paths.push(p);map.append(p);
+   paths.push(p);mapById.get(r.shape.id).append(p);
   });
   for(const [k,count] of tallies){const li=el('li'),swatch=el('span');swatch.style.backgroundColor=colorFor(k);swatch.setAttribute('aria-hidden','true');li.append(swatch,el('span',labelFor(k)+'：'+fmt(count)+' 里'));legend.append(li)}
-  const source=el('p','历史参考边界 '+version+'。仅供定位，非投票日法定界线。色彩表示村里领先，不代表正式当选。','data-help');
+  const source=el('p','历史参考边界 '+reference.version+'。仅供定位，非投票日法定界线。色彩表示村里领先，不代表正式当选。','data-help');
   source.append(' 图资：',official('内政部地政司','https://data.gov.tw/dataset/130549'),'；Kaz9487/tw-election-atlas 简化转制，',official('政府资料开放授权条款第1版','https://data.gov.tw/license'),'。');
-  wrap.append(el('h3','村里得票参考地图'),source,map,legend,detail);return wrap;
+  wrap.append(el('h3','村里得票参考地图'),source,mapGroup,legend,detail);return wrap;
  }
  function printedVillageTable(contest,town){
   const options={"by:legislative:2013-01-26:台中市:2":{"file":"assets/historical-by-election-returns/2013-taichung-d2-village-results.json","count":92},"by:legislative:2010-02-27:嘉義县:2":{"file":"assets/historical-by-election-returns/2010-chiayi-d2-village-results.json","count":178},"by:legislative:2023-01-08:台北市:3":{"file":"assets/historical-by-election-returns/2023-taipei-d3-village-tabulation.json","count":62},"by:legislative:2015-02-07:南投县:2":{"file":"assets/historical-by-election-returns/2015-nantou-d2-village-results.json","count":142},"by:legislative:2015-02-07:台中市:6":{"file":"assets/historical-by-election-returns/2015-taichung-d6-village-results.json","count":72},"by:legislative:2015-02-07:彰化县:4":{"file":"assets/historical-by-election-returns/2015-changhua-d4-village-results.json","count":164},"by:legislative:2019-03-16:新北市:3":{"file":"assets/historical-by-election-returns/2019-new-taipei-d3-village-results.json","count":103},"by:legislative:2019-03-16:彰化县:1":{"file":"assets/historical-by-election-returns/2019-changhua-d1-village-results.json","count":119},"by:legislative:2019-03-16:台南市:2":{"file":"assets/historical-by-election-returns/2019-tainan-d2-village-results.json","count":179},"by:legislative:2019-03-16:金门县:all":{"file":"assets/historical-by-election-returns/2019-kinmen-village-results.json","count":37},"by:legislative:2019-01-27:台北市:2":{"file":"assets/historical-by-election-returns/2019-taipei-d2-village-results.json","count":63},"by:legislative:2011-03-05:台南市:4":{"file":"assets/historical-by-election-returns/2011-tainan-d4-village-results.json","count":99},"by:legislative:2011-03-05:高雄市:4":{"file":"assets/historical-by-election-returns/2011-kaohsiung-d4-village-results.json","count":72},"by:legislative:2009-09-26:云林县:2":{"file":"assets/historical-by-election-returns/2009-yunlin-d2-village-results.json","count":178},"by:legislative:2022-01-09:台中市:2":{"file":"assets/historical-by-election-returns/2022-taichung-d2-village-results.json","count":90},"by:legislative:2023-03-04:南投县:2":{"file":"assets/historical-by-election-returns/2023-nantou-d2-village-results.json","count":143}};
@@ -127,7 +133,7 @@
       const visual=town?joined.filter(r=>n(r.unit.townNameAsPrinted)===n(town.name)):joined;
       if(!block.isConnected)return;
       if(visual.length){
-       const panel=drawVillageReference(visual,contest.candidates,reference.version);
+       const panel=drawVillageReference(visual,contest.candidates,reference,contest.id);
        note.firstChild.textContent='官方原表村里统计。当前范围 '+fmt(rows.length)+' 个村里；下图为历史参考，不是投票日法定边界。';
        content.insertBefore(panel,view);
       }
