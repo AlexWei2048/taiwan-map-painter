@@ -605,3 +605,28 @@ test('2011 official database village results retain historical labels and town s
   assert((await block.textContent()).includes(label));
  }
 });
+
+test('Three archival Form 8 cases render exact tables and township filters',{timeout:90000},async t=>{
+ const executablePath=process.env.ISLAND_TEST_CHROMIUM||undefined;
+ const browser=await chromium.launch({headless:true,executablePath,args:executablePath?['--no-sandbox']:[]});t.after(()=>browser.close());
+ const page=await browser.newPage({viewport:{width:390,height:860}});
+ for(const [year,id,n,town,nt] of [
+  [2009,'by:legislative:2009-09-26:云林县:2',178,'斗六市',38],
+  [2022,'by:legislative:2022-01-09:台中市:2',90,'沙鹿區',21],
+  [2023,'by:legislative:2023-03-04:南投县:2',143,'信義鄉',15],
+ ]){
+  await page.goto(base+'#/history/legislative/'+year+'?level=district&nature=by-election&byContest='+encodeURIComponent(id));
+  await page.reload();
+  const block=page.locator('#byElectionPrintedVillageReturns');
+  await block.locator('summary').click();
+  await block.locator('tbody tr').nth(n-1).waitFor();
+  assert.equal(await block.locator('tbody tr').count(),n);
+  assert.equal(await page.locator('#byElectionLevel option[value="village"]').count(),0);
+  await page.locator('#byElectionLevel').selectOption('town');
+  await page.locator('#byElectionTown').selectOption(town);
+  await block.locator('summary').click();
+  await block.locator('tbody tr').nth(nt-1).waitFor();
+  assert.equal(await block.locator('tbody tr').count(),nt);
+  if(year===2023)assert.match(await block.textContent(),/卡里布安村/);
+ }
+});

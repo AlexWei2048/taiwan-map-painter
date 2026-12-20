@@ -291,6 +291,102 @@ Object.assign(additionalSpecs,{
     "referenceFingerprint": null
   }
 });
+Object.assign(additionalSpecs,{
+  "by:legislative:2009-09-26:云林县:2": {
+    "file": "assets/historical-by-election-returns/2009-yunlin-d2-village-results.json",
+    "counts": {
+      "崙背鄉": 14,
+      "二崙鄉": 18,
+      "西螺鎮": 27,
+      "莿桐鄉": 14,
+      "林內鄉": 10,
+      "斗六市": 38,
+      "大埤鄉": 15,
+      "斗南鎮": 22,
+      "古坑鄉": 20
+    },
+    "sourceUrl": "https://web.cec.gov.tw/api/file/4c7e8830-90b2-4559-82dc-99bf2f8ec3ff.pdf",
+    "fingerprint": "855801457ace51b6edfe2be6b4543d40dbffe13e1183a2e0bbe359a2434f21c5",
+    "official": [
+      "張輝元",
+      "張艮輝",
+      "劉建國"
+    ],
+    "formal": [
+      "張輝元",
+      "張艮輝",
+      "劉建國"
+    ],
+    "archive": "assets/historical-by-election-returns/2009-yunlin-d2-legislative.json",
+    "stationCount": 258,
+    "referenceKind": "pdfPage"
+  },
+  "by:legislative:2022-01-09:台中市:2": {
+    "file": "assets/historical-by-election-returns/2022-taichung-d2-village-results.json",
+    "counts": {
+      "沙鹿區": 21,
+      "龍井區": 16,
+      "大肚區": 17,
+      "烏日區": 16,
+      "霧峰區": 20
+    },
+    "sourceUrl": "https://web.cec.gov.tw/api/file/6c58cafe-9622-4d33-a1c6-793a61bc19d2.pdf",
+    "fingerprint": "9bec95a0967e437d5ea4556c83d0bd1850b3dbe67981cc843d8e4446e78dfdfe",
+    "official": [
+      "張烱春",
+      "林金連",
+      "李昇翰",
+      "林靜儀",
+      "顏寬恒"
+    ],
+    "formal": [
+      "張烱春",
+      "林金連",
+      "李昇翰",
+      "林靜儀",
+      "顏寬恒"
+    ],
+    "archive": "assets/historical-by-election-returns/2022-taichung-d2-legislative.json",
+    "stationCount": 258,
+    "referenceKind": "pdfPage"
+  },
+  "by:legislative:2023-03-04:南投县:2": {
+    "file": "assets/historical-by-election-returns/2023-nantou-d2-village-results.json",
+    "counts": {
+      "南投市": 34,
+      "竹山鎮": 28,
+      "集集鎮": 11,
+      "名間鄉": 23,
+      "鹿谷鄉": 13,
+      "水里鄉": 19,
+      "信義鄉": 15
+    },
+    "sourceUrl": "https://web.cec.gov.tw/api/file/90ad464c-121c-4827-8ebc-7df3cc055135.pdf",
+    "fingerprint": "794925729414f0a9df72b7012a084f86cb309307006f4e4768e9e4cca988a19f",
+    "official": [
+      "蔡培慧",
+      "林明溱",
+      "魯昱君",
+      "陳聰鑑"
+    ],
+    "formal": [
+      "蔡培慧",
+      "林明溱",
+      "鲁昱君",
+      "陈聪鉴"
+    ],
+    "archive": "assets/historical-by-election-returns/2023-nantou-d2-legislative.json",
+    "stationCount": 253,
+    "referenceKind": "pdfPage",
+    "confirmedException": {
+      "town": "信義鄉",
+      "village": "卡里布安村",
+      "established": "2022-07-01",
+      "from": "望美村",
+      "notAGeometryVerification": true
+    }
+  }
+});
 const fieldKeys=['electorate','ballots','valid','invalid'],acceptedFields=['original_returns','statistics'];
 const check=(ok,msg)=>{if(!ok)throw Error('补选村里验收: '+msg)};
 const eq=(a,b)=>JSON.stringify(a)===JSON.stringify(b), nn=n=>Number.isSafeInteger(n)&&n>=0;
@@ -306,6 +402,7 @@ function verify(c,d,archive){
  const seen=new Set(), seenRefs=new Set();
  const stationRows=s.archive?new Map(archive?.rows?.map(r=>[r.station,r])):null;
  if(s.archive)check(archive?.contestId===id&&archive.source?.sha256===s.fingerprint&&archive.source?.url===s.sourceUrl&&(!s.referenceFingerprint||archive.source?.workbookSha256===s.referenceFingerprint)&&archive.rows.length===s.stationCount&&stationRows.size===s.stationCount,'逐所原件覆盖');
+ if(s.confirmedException)check(eq(d.confirmedException,s.confirmedException),'当届新增村生效证据');
  if(s.printedBookSha256)check(d.printedBook?.sha256===s.printedBookSha256,'造字及所属里别公告指纹');
  for(const r of d.units){
   const key=JSON.stringify([r.townNameAsPrinted,r.villageNameAsPrinted]), pages=legacy?[r.pdfPage]:r.pdfPages;
