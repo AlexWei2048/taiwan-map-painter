@@ -643,12 +643,13 @@ test('2011 official database village results retain historical labels and town s
  }
 });
 
-test('Three archival Form 8 cases render exact tables and township filters',{timeout:90000},async t=>{
+test('Four archival Form 8 cases render exact tables and township filters',{timeout:90000},async t=>{
  const executablePath=process.env.ISLAND_TEST_CHROMIUM||undefined;
  const browser=await chromium.launch({headless:true,executablePath,args:executablePath?['--no-sandbox']:[]});t.after(()=>browser.close());
  const page=await browser.newPage({viewport:{width:390,height:860}});
  for(const [year,id,n,town,nt] of [
   [2009,'by:legislative:2009-09-26:云林县:2',178,'斗六市',38],
+  [2010,'by:legislative:2010-02-27:嘉義县:2',178,'梅山鄉',18],
   [2022,'by:legislative:2022-01-09:台中市:2',90,'沙鹿區',21],
   [2023,'by:legislative:2023-03-04:南投县:2',143,'信義鄉',15],
  ]){
@@ -664,6 +665,10 @@ test('Three archival Form 8 cases render exact tables and township filters',{tim
   await block.locator('summary').click();
   await block.locator('tbody tr').nth(nt-1).waitFor();
   assert.equal(await block.locator('tbody tr').count(),nt);
+  if(year===2009||year===2010){
+   const paths=block.locator('[data-reference-village]');await paths.nth(nt-1).waitFor();assert.equal(await paths.count(),nt);assert.match(await block.textContent(),/非投票日法定界线/);
+   assert.ok((await block.textContent()).includes(year===2009?'斗六市':'瑞峰村'));
+  }
   if(year===2023)assert.match(await block.textContent(),/卡里布安村/);
  }
 });
@@ -687,12 +692,13 @@ test('Partial official village results do not claim all villages or map coverage
   const single=panel.getByRole('region',{name:'村里得票与投票统计'});
   await single.locator('tbody tr').nth(count-1).waitFor();
   assert.equal(await single.locator('tbody tr').count(),count);
-  const expected={'by:legislative:2010-02-27:花蓮县:all':3,'by:legislative:2015-02-07:苗栗县:2':1,'by:legislative:2015-02-07:屏东县:3':6}[id]||0;
+  const expected={'by:legislative:2010-02-27:花蓮县:all':3,'by:legislative:2015-02-07:苗栗县:2':1,'by:legislative:2015-02-07:屏东县:3':6,'by:legislative:2009-12-05:南投县:1':1}[id]||0;
   const combined=panel.getByRole('region',{name:'跨村里合报得票与投票统计'});
   if(expected){
    await combined.locator('tbody tr').nth(expected-1).waitFor();
    assert.equal(await combined.locator('tbody tr').count(),expected);
    assert.match(await panel.textContent(),/票数与统计不拆分/);
+   if(id==='by:legislative:2009-12-05:南投县:1'){assert.match(await combined.textContent(),/共和村、新城村/);assert.match(await combined.textContent(),/354/);}
   }else assert.equal(await combined.count(),0);
   assert.equal(await panel.locator('[data-reference-village]').count(),0);
   const msg=await panel.textContent();

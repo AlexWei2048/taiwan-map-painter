@@ -1,0 +1,138 @@
+{
+  "scope": "All village rows must match the original data and full legal contest scope from each original CEC notice; historical reference geometries are not certified electoral boundaries.",
+  "geography": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012",
+  "geometryVersion": "10012（2011年12月参考版）",
+  "electionDayLegalBoundary": false,
+  "townsSHA256": "47401a0d6a2c9e3a9de62328950ebeefd0f3e762cdb94031ba51dd875a1e52a4",
+  "cecDec2009ElbaseSha256": "0a308e713ff14625a50d57b4792aa5e4004c0eaaf8e91747adcdca0535950dcb",
+  "ris2026CivilCodeBookSha256": "c7241fd8f93bc7d330e4fc52b89365a8fa7a8f695bb09012dce01c5dfbfa24b6",
+  "contests": {
+    "10009": {
+      "contestId": "by:legislative:2009-09-26:云林县:2",
+      "legalScope": "https://web.cec.gov.tw/api/file/798cdeb8-7f69-4d66-a590-cdbd8dbe0e19.pdf#page=1",
+      "scopePDFSha256": "1807f14c2c64323ae83ab3392608f1d90fd7078a8f780b6992e0c719fbf38ee3",
+      "notice": "0983100204",
+      "townships": [
+        "二崙鄉",
+        "古坑鄉",
+        "大埤鄉",
+        "崙背鄉",
+        "斗六市",
+        "斗南鎮",
+        "林內鄉",
+        "莿桐鄉",
+        "西螺鎮"
+      ],
+      "officialReturns": "2009-yunlin-d2-village-results.json",
+      "returnsSHA256": "c28e52841ff6eeed032e8d2191f1b5ebe4f4e4c96e0db4a10d3beef87f11588f",
+      "geometrySHA256": "913346c79044a84658c0fde0be47b3ae396d3951c2fa519e3d0fa62e5103d746",
+      "renderSHA256": "c38e3010c14bca5347ce2964b057e6f92b4a77d6aa0718105efc335b51f9501c",
+      "rows": 178,
+      "valid": 126297,
+      "sourceNameCorrections": [
+        {
+          "town": "西螺鎮",
+          "reference": "公舘里",
+          "original": "公館里",
+          "officialCivilCode": "10009040027",
+          "cecArchiveId": [
+            "03",
+            "009",
+            "00",
+            "014",
+            "0264"
+          ],
+          "cecArchiveName": "公舘里"
+        }
+      ],
+      "sourceGeometryRepairs": [],
+      "roundedGeometryRepairs": [],
+      "subpixelParts": []
+    },
+    "10010": {
+      "contestId": "by:legislative:2010-02-27:嘉義县:2",
+      "legalScope": "https://web.cec.gov.tw/api/file/32c54c92-2207-4097-91b0-9f4eebdb8bdd.pdf#page=1",
+      "scopePDFSha256": "9b35a96babb142bd8f9505e4f6a4fa0ab64851e0c76e3b7f28226481ca83af54",
+      "notice": "0983100381",
+      "townships": [
+        "中埔鄉",
+        "大埔鄉",
+        "大林鎮",
+        "新港鄉",
+        "梅山鄉",
+        "民雄鄉",
+        "溪口鄉",
+        "番路鄉",
+        "竹崎鄉",
+        "阿里山鄉"
+      ],
+      "officialReturns": "2010-chiayi-d2-village-results.json",
+      "returnsSHA256": "e9a8abfcfa8cb70a50f57855aa3841fa3a7ca144b5f5ed1ba34228f9ee1a49c2",
+      "geometrySHA256": "0cd8adebbf5a8bbd90d178181368bd82d80cedaa1fd728e7d256d7c13ab4cebd",
+      "renderSHA256": "d4e9abf2252c824d6a4c4fb813d623bb94e21888926a4472e8f7a8f45b4c2792",
+      "rows": 178,
+      "valid": 84589,
+      "sourceNameCorrections": [
+        {
+          "town": "梅山鄉",
+          "reference": "瑞峯村",
+          "original": "瑞峰村",
+          "officialCivilCode": "10010150015",
+          "cecArchiveId": [
+            "03",
+            "010",
+            "00",
+            "008",
+            "0161"
+          ],
+          "cecArchiveName": "瑞峰村"
+        },
+        {
+          "town": "梅山鄉",
+          "reference": "双溪村",
+          "original": "雙溪村",
+          "officialCivilCode": "10010150010",
+          "cecArchiveId": [
+            "03",
+            "010",
+            "00",
+            "008",
+            "0152"
+          ],
+          "cecArchiveName": "雙溪村"
+        },
+        {
+          "town": "竹崎鄉",
+          "reference": "文峯村",
+          "original": "文峰村",
+          "officialCivilCode": "10010140018",
+          "cecArchiveId": [
+            "03",
+            "010",
+            "00",
+            "015",
+            "0323"
+          ],
+          "cecArchiveName": "文峯村"
+        },
+        {
+          "town": "民雄鄉",
+          "reference": "双福村",
+          "original": "雙福村",
+          "officialCivilCode": "10010050023",
+          "cecArchiveId": [
+            "03",
+            "010",
+            "00",
+            "004",
+            "0076"
+          ],
+          "cecArchiveName": "雙福村"
+        }
+      ],
+      "sourceGeometryRepairs": [],
+      "roundedGeometryRepairs": [],
+      "subpixelParts": []
+    }
+  }
+}

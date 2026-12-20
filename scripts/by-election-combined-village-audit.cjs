@@ -3,8 +3,8 @@ const C=require('../history-by-election-core.js');
 const crypto=require('node:crypto');
 const file='assets/by-election-combined-village-returns.json';
 const F='by:legislative:2010-02-27:花蓮县:all',M='by:legislative:2015-02-07:苗栗县:2',P='by:legislative:2015-02-07:屏东县:3';
-const slugs={[F]:'2010-hualien',[M]:'2015-miaoli-d2',[P]:'2015-pingtung-d3'};
-const fingerprint='72c6a97b91a57c2d9cfd80d7a891c1fcd2d5c08891dd2101af258083cefcd128';
+const slugs={[F]:'2010-hualien',[M]:'2015-miaoli-d2',[P]:'2015-pingtung-d3','by:legislative:2009-12-05:南投县:1':'2009-nantou-d1'};
+const fingerprint='43ce4d99eb3ea478f02f6f2344daa014146cbf10749f07628e0dd9055244a33f';
 const same=(a,b)=>JSON.stringify(a)===JSON.stringify(b), check=(v,why)=>{if(!v)throw new Error('补选原表合报：'+why)};
 function audit(read, by){
  const pack=read(file);
