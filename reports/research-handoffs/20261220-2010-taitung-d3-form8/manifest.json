@@ -1,0 +1,44 @@
+{
+  "contestId": "by:legislative:2010-01-09:台东县:all",
+  "source": {
+    "agency": "CEC",
+    "url": "https://web.cec.gov.tw/api/file/8270c140-dd66-44df-a019-94a2ac25b1bc.pdf",
+    "sha256": "e76a6670cbc4b8cc57b6a3f0c1888db4158592ecc6c2fc7c689e09c177f86711",
+    "form": 8,
+    "pages": 9
+  },
+  "rosters": [
+    [
+      "200912",
+      "https://www.ris.gov.tw/documents/data/5/1/96de188f-8da4-4390-a402-fc0a70f1e047.zip",
+      "492facf39fae0e4f9ce4705b59ef6a96d3926a21babe99ab5c2f3e5233f4bb88"
+    ],
+    [
+      "201003",
+      "https://www.ris.gov.tw/documents/data/5/1/22d950e3-a002-4c9e-8d1d-3105d69b8397.zip",
+      "949d7b91de0c96846348b3dd2739723f84d33cf95970c6ab06651e7f3b032dd5"
+    ]
+  ],
+  "count": {
+    "candidateVillages": 108,
+    "voteCells": 324,
+    "turnoutFields": 432,
+    "acceptedSourceRows": 150,
+    "heldSourceRows": 18
+  },
+  "notes": [
+    "168 station ids, county and 16 official town totals and three ballot positions match exactly.",
+    "Candidate #3 surname is 鄺 in PDF image and text, despite search OCR showing 廖. Do not alter the formal name.",
+    "Six combined stations are not apportioned; if one listed village has individual stations too, those rows are also not used as its full village results. Five township-only entries remain township data.",
+    "Hold Li-Long and Gong-Guan spellings until evidence ties printed variant to the contemporaneous code without inference.",
+    "No geometry or change to production; not a statement of external independent cross-source coverage."
+  ],
+  "mapRenderable": false,
+  "glyphCorroboratedCandidate": {
+    "file": "reports/research-handoffs/20261220-2010-taitung-d3-form8/partial-candidate-glyph-corroborated.json",
+    "baseReplayCount": 108,
+    "candidateVillages": 110,
+    "heldSourceRows": 14,
+    "note": "parse-form8.py and roster.py independently reproduce the 108 strict initial matches. The glyph-corroborated record adds two authenticated codebook names, without altering source labels or votes."
+  }
+}
