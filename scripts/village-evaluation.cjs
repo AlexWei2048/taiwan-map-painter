@@ -135,7 +135,7 @@ function publish(read,save,report,tasks,recorded,summary){
   }
   for(const task of tasks)if(task.county===county&&task.year===year&&['president','legislative'].includes(task.office))task.noticeFile=file;
  }
- require('./by-election-printed-village-audit.cjs').apply(read,by,special);
+ require('./by-election-printed-village-audit.cjs').applyAll(read,by,special);
  const byTasks=special.map(({status,...s})=>{
   const satisfied=s.verifiedVillageReturns?.fields||[];
   return {...s,fields:['actual_scope','election_date_roster','original_returns','statistics','boundary','mapping'].filter(f=>!satisfied.includes(f))};

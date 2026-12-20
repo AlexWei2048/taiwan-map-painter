@@ -51,10 +51,11 @@
   t.append(thead,tb);box.append(t);return box;
  }
  function printedVillageTable(contest,town){
-  if(contest?.id!=='by:legislative:2023-01-08:台北市:3')return null;
+  const options={"by:legislative:2013-01-26:台中市:2":{"file":"assets/historical-by-election-returns/2013-taichung-d2-village-results.json","count":92},"by:legislative:2010-02-27:嘉義县:2":{"file":"assets/historical-by-election-returns/2010-chiayi-d2-village-results.json","count":178},"by:legislative:2023-01-08:台北市:3":{"file":"assets/historical-by-election-returns/2023-taipei-d3-village-tabulation.json","count":62}};
+  const proof=options[contest?.id];if(!proof)return null;
   const block=el('details','','region-trend-disclosure');
   block.id='byElectionPrintedVillageReturns';
-  const content=el('div'),sourceUrl='assets/historical-by-election-returns/2023-taipei-d3-village-tabulation.json';
+  const content=el('div'),sourceUrl=proof.file;
   block.append(el('summary','查看村里得票与统计'+(town?' · '+townLabel(town):'')),content);
   let busy=false,loaded=false;
   async function load(){
@@ -64,13 +65,13 @@
     const res=await fetch(sourceUrl);if(!res.ok)throw Error('票表载入失败');
     const data=await res.json();
     if(data.contestId!==contest.id||data.date!==contest.date||data.mapRenderable!==false||
-       data.publicationStatus!=='official-printed-village-download-only'||!Array.isArray(data.units)||data.units.length!==62||
-       !Array.isArray(data.ballotOrder)||data.ballotOrder.length!==3||
+       !['official-printed-village-download-only','official-form8-village-results'].includes(data.publicationStatus)||!Array.isArray(data.units)||data.units.length!==proof.count||
+       !Array.isArray(data.ballotOrder)||data.ballotOrder.length!==contest.candidates.length||
        !data.ballotOrder.every((b,i)=>b.number===contest.candidates[i]?.number&&n(b.name)===n(contest.candidates[i]?.name)))throw Error('村里票表与场次不符');
     if(!block.isConnected)return;
     const rows=data.units.filter(u=>!town||n(u.townNameAsPrinted)===n(town.name));
     const headers=['乡镇市区','村里',...data.ballotOrder.map(b=>n(b.name)+'（得票／得票率）'),'领先候选人','选举人数','实投人数','有效票','无效票','投票率'];
-    const note=el('p','官方原表列明的村里统计，共 '+fmt(rows.length)+' 里。当届准确边界待核，仅提供票表，不为村里地图着色。','data-help');
+    const note=el('p','官方原表村里统计，共 '+fmt(rows.length)+' 里。当届准确边界待核，仅提供票表，不为村里地图着色。','data-help');
     note.append(' · ',official('官方原表',data.source.url));
     const view=table(headers,rows.map(u=>{
      const v=u.turnout,votes=u.ballotVotes,top=Math.max(...votes);
