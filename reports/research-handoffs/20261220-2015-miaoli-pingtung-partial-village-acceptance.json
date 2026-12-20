@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "independentReview": true,
+  "baseline": "598e4bf1e6407d0050aa0e30f30e46236ad7574a",
+  "reviewedCandidate": "67edaa20827a630e06c04545f7825924efe9180c",
+  "previousSourceRelease": 1130,
+  "stage": "accepted_for_protected_release",
+  "dataStatus": "partial",
+  "mapRenderable": false,
+  "tests": [
+    "node --test tests/by-election-legal-partial-village.test.cjs tests/by-election-partial-printed-village.test.cjs tests/by-election-printed-village-audit.test.cjs: 16/16",
+    "node scripts/audit_village_elections.cjs: errors 0"
+  ],
+  "replay": {
+    "script": "scripts/replay_2015_partial_village_originals.py",
+    "pdfRows": 461,
+    "voteCells": 1600,
+    "statisticsFields": 1844,
+    "mismatches": 0
+  },
+  "entries": [
+    {
+      "contest": "by:legislative:2015-02-07:苗栗县:2",
+      "scope": "village",
+      "file": "assets/historical-by-election-returns/2015-miaoli-d2-village-results.json",
+      "units": 140,
+      "heldOriginalRows": [
+        "234",
+        "242",
+        "243"
+      ],
+      "form8": {
+        "url": "https://web.cec.gov.tw/api/file/cd85decd-4598-42de-ac2c-9807501aee27.pdf",
+        "sha256": "f8bb1f99f6a8bf8f6ca089cd32cd067d93b12dfcae0b838e76863bd328f95a62",
+        "transcriptionBlob": "bbc2c6ad64c0b6aa80d4cd814babed8bd4cd1fa9"
+      },
+      "jointScope": {
+        "url": "https://web.cec.gov.tw/api/file/d9414eb6-ecea-4ff9-b618-8f0ddf8f8b9f.pdf",
+        "pages": [
+          2
+        ],
+        "stationIds": [
+          "243"
+        ],
+        "heldVillagesByTown": {
+          "卓蘭鎮": [
+            "坪林里",
+            "西坪里"
+          ]
+        },
+        "sha256": "063183d326abbb671a1a8294d59b356fca224645fc43792fbd54bb50b34698d2"
+      },
+      "parentTownRows": 10,
+      "parentReconciliation": "exact_including_held_groups",
+      "wholeContestFieldClearance": []
+    },
+    {
+      "contest": "by:legislative:2015-02-07:屏东县:3",
+      "scope": "village",
+      "file": "assets/historical-by-election-returns/2015-pingtung-d3-village-results.json",
+      "units": 148,
+      "heldOriginalRows": [
+        "063",
+        "064",
+        "153",
+        "160",
+        "161",
+        "162"
+      ],
+      "form8": {
+        "url": "https://web.cec.gov.tw/api/file/3d94dbea-2f42-42f6-8b7b-2692c07d3d55.pdf",
+        "sha256": "933a25e7924895c185770c1f5c59d68ff7bee4be40a4cc9688e5da00fd22a0ee",
+        "transcriptionBlob": "c2b63aaad252caaa6b11ba9639384cb29333f394"
+      },
+      "jointScope": {
+        "url": "https://web.cec.gov.tw/api/file/6f3cb7f9-28fd-4f3f-889c-bb587c46f0da.pdf",
+        "pages": [
+          23,
+          27,
+          28
+        ],
+        "stationIds": [
+          "063",
+          "064",
+          "153",
+          "160",
+          "161",
+          "162"
+        ],
+        "heldTowns": [
+          "來義鄉",
+          "春日鄉",
+          "獅子鄉",
+          "牡丹鄉"
+        ],
+        "sha256": "945a4bda5865ef59253b8d349ecb47453a3a469cf5a51f4dcf1c9e4fb4a0079c"
+      },
+      "parentTownRows": 17,
+      "parentReconciliation": "exact_including_held_groups",
+      "wholeContestFieldClearance": []
+    }
+  ]
+}
