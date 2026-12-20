@@ -1,0 +1,496 @@
+{
+  "schemaVersion": 1,
+  "base": "2c7e5cf1b87a04943d0595e4848dc415aefee2e0",
+  "data": [
+    {
+      "year": 2016,
+      "county": "09020",
+      "scope": "金门县",
+      "sourceUnitCount": 37,
+      "individualVillages": 37,
+      "combinedUnits": 0,
+      "candidateVoteCells": 666,
+      "statistics": 148,
+      "parentChecks": 154,
+      "stationCount": 68
+    },
+    {
+      "year": 2016,
+      "county": "09007",
+      "scope": "连江县",
+      "sourceUnitCount": 8,
+      "individualVillages": 1,
+      "combinedUnits": 7,
+      "candidateVoteCells": 144,
+      "statistics": 32,
+      "parentChecks": 110,
+      "stationCount": 8
+    },
+    {
+      "year": 2020,
+      "county": "09020",
+      "scope": "金门县",
+      "sourceUnitCount": 37,
+      "individualVillages": 37,
+      "combinedUnits": 0,
+      "candidateVoteCells": 703,
+      "statistics": 148,
+      "parentChecks": 161,
+      "stationCount": 84
+    },
+    {
+      "year": 2020,
+      "county": "09007",
+      "scope": "连江县",
+      "sourceUnitCount": 9,
+      "individualVillages": 1,
+      "combinedUnits": 8,
+      "candidateVoteCells": 171,
+      "statistics": 36,
+      "parentChecks": 115,
+      "stationCount": 10
+    }
+  ],
+  "nccu": [
+    {
+      "year": 2016,
+      "county": "09020",
+      "source": "https://vote.nccu.edu.tw/cec/B2016005.PDF",
+      "physicalPages": [
+        7,
+        8,
+        9
+      ],
+      "sha256": "14093465c9346c018edf7ddb8b96b36b6de7efd7f1f2167f682069737a439b18",
+      "scope": [
+        "金門縣"
+      ],
+      "partyCellsMatched": 18,
+      "limits": "县乡上级党票，不宣称逐村独立来源"
+    },
+    {
+      "year": 2016,
+      "county": "09007",
+      "source": "https://vote.nccu.edu.tw/cec/B2016005.PDF",
+      "physicalPages": [
+        7,
+        8,
+        9
+      ],
+      "sha256": "14093465c9346c018edf7ddb8b96b36b6de7efd7f1f2167f682069737a439b18",
+      "scope": [
+        "連江縣"
+      ],
+      "partyCellsMatched": 18,
+      "limits": "县乡上级党票，不宣称逐村独立来源"
+    },
+    {
+      "year": 2020,
+      "county": "09020",
+      "source": "https://vote.nccu.edu.tw/cec/B2020005.PDF",
+      "physicalPages": [
+        181,
+        182,
+        183
+      ],
+      "sha256": "517fdaa0e52414e3e5e79128d968d0bb1fb1ffc021eb5b76290a878bd3025841",
+      "scope": [
+        "金門縣",
+        "金門縣烈嶼鄉",
+        "金門縣烏坵鄉",
+        "金門縣金城鎮",
+        "金門縣金寧鄉",
+        "金門縣金沙鎮",
+        "金門縣金湖鎮"
+      ],
+      "partyCellsMatched": 133,
+      "limits": "县乡上级党票，不宣称逐村独立来源"
+    },
+    {
+      "year": 2020,
+      "county": "09007",
+      "source": "https://vote.nccu.edu.tw/cec/B2020005.PDF",
+      "physicalPages": [
+        187,
+        188,
+        189
+      ],
+      "sha256": "517fdaa0e52414e3e5e79128d968d0bb1fb1ffc021eb5b76290a878bd3025841",
+      "scope": [
+        "連江縣",
+        "連江縣北竿鄉",
+        "連江縣南竿鄉",
+        "連江縣東引鄉",
+        "連江縣莒光鄉"
+      ],
+      "partyCellsMatched": 95,
+      "limits": "县乡上级党票，不宣称逐村独立来源"
+    }
+  ],
+  "map": [
+    {
+      "year": 2016,
+      "county": "09020",
+      "electionDate": "2016-01-16",
+      "reference": "2023-09-28",
+      "referenceGeometryCount": 37,
+      "exactCodeAndName": 37,
+      "exact": [
+        [
+          "東門里",
+          "09020010001"
+        ],
+        [
+          "西門里",
+          "09020010002"
+        ],
+        [
+          "南門里",
+          "09020010003"
+        ],
+        [
+          "北門里",
+          "09020010004"
+        ],
+        [
+          "古城里",
+          "09020010005"
+        ],
+        [
+          "金水里",
+          "09020010006"
+        ],
+        [
+          "珠沙里",
+          "09020010007"
+        ],
+        [
+          "賢庵里",
+          "09020010008"
+        ],
+        [
+          "汶沙里",
+          "09020020001"
+        ],
+        [
+          "三山里",
+          "09020020002"
+        ],
+        [
+          "大洋里",
+          "09020020003"
+        ],
+        [
+          "光前里",
+          "09020020004"
+        ],
+        [
+          "何斗里",
+          "09020020005"
+        ],
+        [
+          "西園里",
+          "09020020006"
+        ],
+        [
+          "官嶼里",
+          "09020020007"
+        ],
+        [
+          "浦山里",
+          "09020020008"
+        ],
+        [
+          "新市里",
+          "09020030001"
+        ],
+        [
+          "山外里",
+          "09020030002"
+        ],
+        [
+          "正義里",
+          "09020030003"
+        ],
+        [
+          "料羅里",
+          "09020030004"
+        ],
+        [
+          "瓊林里",
+          "09020030005"
+        ],
+        [
+          "新湖里",
+          "09020030006"
+        ],
+        [
+          "溪湖里",
+          "09020030007"
+        ],
+        [
+          "蓮庵里",
+          "09020030008"
+        ],
+        [
+          "古寧村",
+          "09020040001"
+        ],
+        [
+          "安美村",
+          "09020040002"
+        ],
+        [
+          "后盤村",
+          "09020040003"
+        ],
+        [
+          "湖埔村",
+          "09020040004"
+        ],
+        [
+          "榜林村",
+          "09020040005"
+        ],
+        [
+          "盤山村",
+          "09020040006"
+        ],
+        [
+          "上岐村",
+          "09020050001"
+        ],
+        [
+          "上林村",
+          "09020050002"
+        ],
+        [
+          "西口村",
+          "09020050003"
+        ],
+        [
+          "林湖村",
+          "09020050004"
+        ],
+        [
+          "黃埔村",
+          "09020050005"
+        ],
+        [
+          "大坵村",
+          "09020060001"
+        ],
+        [
+          "小坵村",
+          "09020060002"
+        ]
+      ],
+      "unmatched": [],
+      "mismatch": [],
+      "combinedUnitCount": 0,
+      "renderable": false,
+      "limitations": "2023 is later than both elections; no authoritative election-day geometry was obtained; predecessor IDs are not multipolygons for changed reporting groups"
+    },
+    {
+      "year": 2016,
+      "county": "09007",
+      "electionDate": "2016-01-16",
+      "reference": "2023-09-28",
+      "referenceGeometryCount": 22,
+      "exactCodeAndName": 1,
+      "exact": [
+        [
+          "介壽村",
+          "09007010001"
+        ]
+      ],
+      "unmatched": [],
+      "mismatch": [],
+      "combinedUnitCount": 7,
+      "renderable": false,
+      "limitations": "2023 is later than both elections; no authoritative election-day geometry was obtained; predecessor IDs are not multipolygons for changed reporting groups"
+    },
+    {
+      "year": 2020,
+      "county": "09020",
+      "electionDate": "2020-01-11",
+      "reference": "2023-09-28",
+      "referenceGeometryCount": 37,
+      "exactCodeAndName": 37,
+      "exact": [
+        [
+          "東門里",
+          "09020010001"
+        ],
+        [
+          "西門里",
+          "09020010002"
+        ],
+        [
+          "南門里",
+          "09020010003"
+        ],
+        [
+          "北門里",
+          "09020010004"
+        ],
+        [
+          "古城里",
+          "09020010005"
+        ],
+        [
+          "金水里",
+          "09020010006"
+        ],
+        [
+          "珠沙里",
+          "09020010007"
+        ],
+        [
+          "賢庵里",
+          "09020010008"
+        ],
+        [
+          "汶沙里",
+          "09020020001"
+        ],
+        [
+          "三山里",
+          "09020020002"
+        ],
+        [
+          "大洋里",
+          "09020020003"
+        ],
+        [
+          "光前里",
+          "09020020004"
+        ],
+        [
+          "何斗里",
+          "09020020005"
+        ],
+        [
+          "西園里",
+          "09020020006"
+        ],
+        [
+          "官嶼里",
+          "09020020007"
+        ],
+        [
+          "浦山里",
+          "09020020008"
+        ],
+        [
+          "新市里",
+          "09020030001"
+        ],
+        [
+          "山外里",
+          "09020030002"
+        ],
+        [
+          "正義里",
+          "09020030003"
+        ],
+        [
+          "料羅里",
+          "09020030004"
+        ],
+        [
+          "瓊林里",
+          "09020030005"
+        ],
+        [
+          "新湖里",
+          "09020030006"
+        ],
+        [
+          "溪湖里",
+          "09020030007"
+        ],
+        [
+          "蓮庵里",
+          "09020030008"
+        ],
+        [
+          "古寧村",
+          "09020040001"
+        ],
+        [
+          "安美村",
+          "09020040002"
+        ],
+        [
+          "后盤村",
+          "09020040003"
+        ],
+        [
+          "湖埔村",
+          "09020040004"
+        ],
+        [
+          "榜林村",
+          "09020040005"
+        ],
+        [
+          "盤山村",
+          "09020040006"
+        ],
+        [
+          "上岐村",
+          "09020050001"
+        ],
+        [
+          "上林村",
+          "09020050002"
+        ],
+        [
+          "西口村",
+          "09020050003"
+        ],
+        [
+          "林湖村",
+          "09020050004"
+        ],
+        [
+          "黃埔村",
+          "09020050005"
+        ],
+        [
+          "大坵村",
+          "09020060001"
+        ],
+        [
+          "小坵村",
+          "09020060002"
+        ]
+      ],
+      "unmatched": [],
+      "mismatch": [],
+      "combinedUnitCount": 0,
+      "renderable": false,
+      "limitations": "2023 is later than both elections; no authoritative election-day geometry was obtained; predecessor IDs are not multipolygons for changed reporting groups"
+    },
+    {
+      "year": 2020,
+      "county": "09007",
+      "electionDate": "2020-01-11",
+      "reference": "2023-09-28",
+      "referenceGeometryCount": 22,
+      "exactCodeAndName": 1,
+      "exact": [
+        [
+          "介壽村",
+          "09007010001"
+        ]
+      ],
+      "unmatched": [],
+      "mismatch": [],
+      "combinedUnitCount": 8,
+      "renderable": false,
+      "limitations": "2023 is later than both elections; no authoritative election-day geometry was obtained; predecessor IDs are not multipolygons for changed reporting groups"
+    }
+  ]
+}
