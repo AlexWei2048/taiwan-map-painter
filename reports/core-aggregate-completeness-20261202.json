@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "3e8c826c931298b4a1bfd4f992d5dff7e6435eff",
+  "revision": "c7dc5057eeeca650369ff69f2353aa165312e9d9",
   "scope": "所有县市",
   "before": {
     "partial": 2,
@@ -1078,6 +1078,12 @@
           "group": "statistics",
           "label": "苗栗乡镇市长县级投票统计",
           "complete": 2,
+          "total": 4
+        },
+        {
+          "group": "statistics",
+          "label": "芦竹乡投票统计（仅选举人数已核）",
+          "complete": 1,
           "total": 4
         },
         {
@@ -2697,9 +2703,15 @@
         },
         {
           "group": "statistics",
-          "label": "连江分乡其余三项投票统计",
+          "label": "连江分乡选举人数（同期报道）",
+          "complete": 3,
+          "total": 4
+        },
+        {
+          "group": "statistics",
+          "label": "连江分乡实投及无效票",
           "complete": 0,
-          "total": 12
+          "total": 8
         },
         {
           "group": "identity",
