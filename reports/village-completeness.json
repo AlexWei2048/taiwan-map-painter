@@ -11,17 +11,17 @@
       "office": "council",
       "ballot": "mountain",
       "expectedVillageCount": null,
-      "sourceUnits": 4219,
-      "individualVillages": 3841,
+      "sourceUnits": 4225,
+      "individualVillages": 3847,
       "combinedUnits": 194,
       "unresolvedUnits": 184,
-      "candidateVoteCells": 16646,
-      "referenceMatched": 3841,
+      "candidateVoteCells": 16670,
+      "referenceMatched": 3847,
       "exactBoundaryCount": 0,
       "independentVerified": 0,
       "crossYearComparable": 0,
-      "officialVillageCodeMissing": 4219,
-      "explicitStationMappings": 6203,
+      "officialVillageCodeMissing": 4225,
+      "explicitStationMappings": 6215,
       "counties": [
         {
           "county": "新竹县",
@@ -963,6 +963,31 @@
               "officialVillageCodeMissing": 15,
               "explicitStationMappings": 27,
               "candidateVoteCells": 30,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            }
+          ]
+        },
+        {
+          "county": "基隆市",
+          "countyCode": "10017",
+          "geometryVersion": "nlsc-2026-11-26",
+          "geometryDate": "2026-11-26",
+          "geometryStatus": "current_reference",
+          "towns": [
+            {
+              "townCode": "source:2026-mayor:10017:暖暖區",
+              "town": "暖暖区",
+              "sourceUnits": 6,
+              "individualVillages": 6,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 6,
+              "officialVillageCodeMissing": 6,
+              "explicitStationMappings": 12,
+              "candidateVoteCells": 24,
               "expectedVillageCount": null,
               "exactBoundaryCount": 0,
               "independentVerification": "pending",
@@ -12959,6 +12984,78 @@
           "town": "玉里镇",
           "unitId": "2026-11-28:council:10015:10:玉里鎮:長良里",
           "name": "长良里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "基隆市",
+          "town": "暖暖区",
+          "unitId": "2026-11-28:council:10017:09:暖暖區:過港里",
+          "name": "过港里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "基隆市",
+          "town": "暖暖区",
+          "unitId": "2026-11-28:council:10017:09:暖暖區:碇內里",
+          "name": "碇内里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "基隆市",
+          "town": "暖暖区",
+          "unitId": "2026-11-28:council:10017:09:暖暖區:暖同里",
+          "name": "暖同里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "基隆市",
+          "town": "暖暖区",
+          "unitId": "2026-11-28:council:10017:09:暖暖區:暖暖里",
+          "name": "暖暖里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "基隆市",
+          "town": "暖暖区",
+          "unitId": "2026-11-28:council:10017:09:暖暖區:暖西里",
+          "name": "暖西里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "基隆市",
+          "town": "暖暖区",
+          "unitId": "2026-11-28:council:10017:09:暖暖區:碇安里",
+          "name": "碇安里",
           "sourceCode": null,
           "unitType": "village",
           "fields": [
@@ -58978,7 +59075,7 @@
           "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
         }
       ],
-      "referenceMatchRate": 0.9104053093150035,
+      "referenceMatchRate": 0.9105325443786982,
       "boundaryCompleteness": null,
       "dataCompleteness": null,
       "independentStatus": "source_and_parent_reconciled; independent review pending"
@@ -58989,17 +59086,17 @@
       "office": "council",
       "ballot": "plains",
       "expectedVillageCount": null,
-      "sourceUnits": 4179,
-      "individualVillages": 3874,
+      "sourceUnits": 4201,
+      "individualVillages": 3896,
       "combinedUnits": 200,
       "unresolvedUnits": 105,
-      "candidateVoteCells": 16238,
-      "referenceMatched": 3453,
+      "candidateVoteCells": 16282,
+      "referenceMatched": 3475,
       "exactBoundaryCount": 0,
       "independentVerified": 0,
       "crossYearComparable": 0,
-      "officialVillageCodeMissing": 4179,
-      "explicitStationMappings": 6173,
+      "officialVillageCodeMissing": 4201,
+      "explicitStationMappings": 6234,
       "counties": [
         {
           "county": "苗栗县",
@@ -59776,6 +59873,47 @@
               "officialVillageCodeMissing": 11,
               "explicitStationMappings": 13,
               "candidateVoteCells": 33,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            }
+          ]
+        },
+        {
+          "county": "基隆市",
+          "countyCode": "10017",
+          "geometryVersion": "nlsc-2026-11-26",
+          "geometryDate": "2026-11-26",
+          "geometryStatus": "current_reference",
+          "towns": [
+            {
+              "townCode": "source:2026-mayor:10017:七堵區",
+              "town": "七堵区",
+              "sourceUnits": 14,
+              "individualVillages": 14,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 14,
+              "officialVillageCodeMissing": 14,
+              "explicitStationMappings": 36,
+              "candidateVoteCells": 28,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "source:2026-mayor:10017:暖暖區",
+              "town": "暖暖区",
+              "sourceUnits": 8,
+              "individualVillages": 8,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 8,
+              "officialVillageCodeMissing": 8,
+              "explicitStationMappings": 25,
+              "candidateVoteCells": 16,
               "expectedVillageCount": null,
               "exactBoundaryCount": 0,
               "independentVerification": "pending",
@@ -70459,6 +70597,270 @@
           "town": "瑞穗乡",
           "unitId": "2026-11-28:council:10015:07:瑞穗鄉:鶴岡村",
           "name": "鹤冈村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "基隆市",
+          "town": "七堵区",
+          "unitId": "2026-11-28:council:10017:08:七堵區:長興里",
+          "name": "长兴里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "基隆市",
+          "town": "七堵区",
+          "unitId": "2026-11-28:council:10017:08:七堵區:正光里",
+          "name": "正光里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "基隆市",
+          "town": "七堵区",
+          "unitId": "2026-11-28:council:10017:08:七堵區:富民里",
+          "name": "富民里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "基隆市",
+          "town": "七堵区",
+          "unitId": "2026-11-28:council:10017:08:七堵區:永平里",
+          "name": "永平里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "基隆市",
+          "town": "七堵区",
+          "unitId": "2026-11-28:council:10017:08:七堵區:永安里",
+          "name": "永安里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "基隆市",
+          "town": "七堵区",
+          "unitId": "2026-11-28:council:10017:08:七堵區:八德里",
+          "name": "八德里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "基隆市",
+          "town": "七堵区",
+          "unitId": "2026-11-28:council:10017:08:七堵區:六堵里",
+          "name": "六堵里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "基隆市",
+          "town": "七堵区",
+          "unitId": "2026-11-28:council:10017:08:七堵區:泰安里",
+          "name": "泰安里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "基隆市",
+          "town": "七堵区",
+          "unitId": "2026-11-28:council:10017:08:七堵區:堵北里",
+          "name": "堵北里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "基隆市",
+          "town": "七堵区",
+          "unitId": "2026-11-28:council:10017:08:七堵區:堵南里",
+          "name": "堵南里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "基隆市",
+          "town": "七堵区",
+          "unitId": "2026-11-28:council:10017:08:七堵區:正明里",
+          "name": "正明里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "基隆市",
+          "town": "七堵区",
+          "unitId": "2026-11-28:council:10017:08:七堵區:百福里",
+          "name": "百福里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "基隆市",
+          "town": "七堵区",
+          "unitId": "2026-11-28:council:10017:08:七堵區:實踐里",
+          "name": "实践里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "基隆市",
+          "town": "七堵区",
+          "unitId": "2026-11-28:council:10017:08:七堵區:長安里",
+          "name": "长安里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "基隆市",
+          "town": "暖暖区",
+          "unitId": "2026-11-28:council:10017:08:暖暖區:過港里",
+          "name": "过港里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "基隆市",
+          "town": "暖暖区",
+          "unitId": "2026-11-28:council:10017:08:暖暖區:碇內里",
+          "name": "碇内里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "基隆市",
+          "town": "暖暖区",
+          "unitId": "2026-11-28:council:10017:08:暖暖區:碇和里",
+          "name": "碇和里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "基隆市",
+          "town": "暖暖区",
+          "unitId": "2026-11-28:council:10017:08:暖暖區:暖同里",
+          "name": "暖同里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "基隆市",
+          "town": "暖暖区",
+          "unitId": "2026-11-28:council:10017:08:暖暖區:暖暖里",
+          "name": "暖暖里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "基隆市",
+          "town": "暖暖区",
+          "unitId": "2026-11-28:council:10017:08:暖暖區:暖西里",
+          "name": "暖西里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "基隆市",
+          "town": "暖暖区",
+          "unitId": "2026-11-28:council:10017:08:暖暖區:碇安里",
+          "name": "碇安里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "基隆市",
+          "town": "暖暖区",
+          "unitId": "2026-11-28:council:10017:08:暖暖區:碇祥里",
+          "name": "碇祥里",
           "sourceCode": null,
           "unitType": "village",
           "fields": [
@@ -121398,7 +121800,7 @@
           "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
         }
       ],
-      "referenceMatchRate": 0.8262742282842785,
+      "referenceMatchRate": 0.827184003808617,
       "boundaryCompleteness": null,
       "dataCompleteness": null,
       "independentStatus": "source_and_parent_reconciled; independent review pending"
@@ -463153,15 +463555,15 @@
     "byElectionCombinedVillageUnits": 11,
     "byElectionCombinedVillageVoteCells": 38,
     "byElectionCombinedVillageStatisticsFields": 44,
-    "parentChecks": 50104,
-    "mappedStations": 199165,
-    "referenceMatches": 91574,
+    "parentChecks": 50118,
+    "mappedStations": 199238,
+    "referenceMatches": 91602,
     "combinedReferences": 129,
-    "officialCodesMissing": 27521,
+    "officialCodesMissing": 27549,
     "combined": 825,
     "unresolved": 1724,
     "noticeStations": 233,
-    "storedScopes": 307,
+    "storedScopes": 309,
     "errors": 0,
     "council2026PrecinctVoteCells": 254834,
     "council2026PrecinctStationRows": 43040,
