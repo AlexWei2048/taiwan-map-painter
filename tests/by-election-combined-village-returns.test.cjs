@@ -29,8 +29,14 @@ t('combined results replay against formal Form 8 archives, without overlapping a
 t('Nantou station 326 stays one official multi-village group separate from 117 partial village returns',()=>{
  const g=C.combinedVillageCase(pack,get(N))?.groups[0];
  a.deepEqual([g?.printedGroup,g?.stations,g?.ballotVotes,g?.turnout],['共和村、新城村',['326'],[194,160],{valid:354,invalid:15,ballots:369,electorate:536}]);
- a.equal(C.villageReference(N),null);
+ const ref=C.villageReference(N);
+ a.deepEqual([ref.count,ref.combinedOnlyTown,ref.combinedOnlyVillages,ref.combinedOnlyIds],[117,'魚池鄉',['共和村','新城村'],['10008090007','10008090004']]);
  const d=require('../assets/historical-by-election-returns/2009-nantou-d1-village-results.json');
  a.equal(d.units.length,117);
+ const shapes=require('../'+ref.file), visual=C.villageReferenceRows(d,shapes);
+ a.equal(visual.length,117);
+ a.equal(visual.filter(v=>v.shape.town==='魚池鄉').length,11);
+ a.ok(visual.every(v=>!ref.combinedOnlyIds.includes(v.shape.id)));
+ a.equal(visual.reduce((s,v)=>s+v.unit.turnout.valid,0),117801);
  a.ok(d.units.every(r=>r.originalRowReferences.every(s=>s.id!=='326')));
 });
