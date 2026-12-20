@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "base": "91e532627ddc984942adac9ce4d1078c9fd1e26e",
+  "initialEvidence": "f728331155cb4f4765a0b8d5bd0bc4203d2dcc4b",
+  "records": [
+    {
+      "year": 2016,
+      "countyCode": "10002",
+      "unitCount": 233,
+      "combined": 0,
+      "zeroElectorate": 0,
+      "votes": 4194,
+      "turnout": 932,
+      "parentChecks": 286
+    },
+    {
+      "year": 2016,
+      "countyCode": "10015",
+      "unitCount": 176,
+      "combined": 1,
+      "zeroElectorate": 0,
+      "votes": 3168,
+      "turnout": 704,
+      "parentChecks": 308
+    },
+    {
+      "year": 2020,
+      "countyCode": "10002",
+      "unitCount": 233,
+      "combined": 0,
+      "zeroElectorate": 0,
+      "votes": 4427,
+      "turnout": 932,
+      "parentChecks": 299
+    },
+    {
+      "year": 2020,
+      "countyCode": "10015",
+      "unitCount": 176,
+      "combined": 0,
+      "zeroElectorate": 0,
+      "votes": 3344,
+      "turnout": 704,
+      "parentChecks": 322
+    }
+  ],
+  "sourceScope": "中选会电子原表4个县票种年分片；按票种保留源单位及官方候选人票不重录；名录与既有领导人票表独立对齐仅作名码旁证。",
+  "map": "当届区划仍未获取矢量，2016花莲合报完整保留，不逐村着色。2020当届前后变动见 f7002a11b570301f227ecd46251c14a08466534d。",
+  "nccuCompiledUpperCorroboration": {
+    "results": {
+      "宜兰县": {
+        "2016": {
+          "pages": [
+            7,
+            8,
+            9
+          ],
+          "voteAndValidChecks": 19
+        },
+        "2020": {
+          "pages": [
+            13,
+            14,
+            15
+          ],
+          "voteAndValidChecks": 286
+        }
+      },
+      "花莲县": {
+        "2016": {
+          "pages": [
+            7,
+            8,
+            9
+          ],
+          "voteAndValidChecks": 19
+        },
+        "2020": {
+          "pages": [
+            79,
+            80,
+            81
+          ],
+          "voteAndValidChecks": 308
+        }
+      }
+    },
+    "source2016": "https://vote.nccu.edu.tw/cec/B2016005.PDF#page=7",
+    "sha2016": "14093465c9346c018edf7ddb8b96b36b6de7efd7f1f2167f682069737a439b18",
+    "source2020": "https://vote.nccu.edu.tw/cec/B2020005.PDF",
+    "sha2020": "517fdaa0e52414e3e5e79128d968d0bb1fb1ffc021eb5b76290a878bd3025841",
+    "scope": "counties in 2016; two counties and 25 township aggregates in 2020 only; not independent evidence of village geometry"
+  }
+}
