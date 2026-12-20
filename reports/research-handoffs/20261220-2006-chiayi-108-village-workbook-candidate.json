@@ -1,0 +1,3372 @@
+{
+  "schemaVersion": 1,
+  "candidateStatus": "pending-same-head-formal-review",
+  "sourcePR": 338,
+  "contestId": "by:legislative:2006-03-11:嘉义市:all",
+  "date": "2006-03-11",
+  "mapRenderable": false,
+  "originalStationCount": 189,
+  "districtCounts": {
+    "東區": 53,
+    "西區": 55
+  },
+  "dataCounts": {
+    "villageUnits": 108,
+    "voteCells": 216,
+    "statisticsFields": 432
+  },
+  "sources": {
+    "archivePath": "assets/historical-by-election-returns/2006-chiayi-city-legislative.json",
+    "cecWorkbookZip": {
+      "url": "https://web.cec.gov.tw/api/file/85077165-534d-4997-afcd-860017aee63b.zip",
+      "sha256": "d9e6067434013c192633fa660df1e76aed830e6763a3a172918160950fe96300",
+      "memberSha256": "aa25f6af3e82d42aac8d37cbbec6b035bd45ae9034dda7607b493b14f28c7430"
+    },
+    "risOfficialCodebooks": [
+      {
+        "version": "200603",
+        "url": "https://www.ris.gov.tw/documents/data/5/1/f9af5800-d44f-4670-92fe-91e97e2c0636.zip",
+        "sha256": "3c24806a5bd0a078a98db49f8e75a1908ec0a7a00d79953d142724dad19d7889"
+      },
+      {
+        "version": "200606",
+        "url": "https://www.ris.gov.tw/documents/data/5/1/90b79029-c4de-4eba-9949-1ae8ef7c560c.zip",
+        "sha256": "a24a22638525e1bdb9e142fffb39b81c78e6e728b518b6735490386d3efc7274"
+      }
+    ],
+    "officialDistrictName": {
+      "originalEucTW": "8eafd0e7",
+      "villageCode": "10020020018",
+      "district": "西區",
+      "normalizedName": "磚磘里",
+      "source": "https://build.fhir.org/ig/fhir-nidrs/nidrs/CodeSystem-cdc-village-code.html"
+    },
+    "administrativeChangeNotice": "https://www.dgbas.gov.tw/public/data/dgbas03/bs1/%E8%A1%8C%E6%94%BF%E5%8D%80%E5%9F%9F%E5%8F%8A%E6%9D%91%E9%87%8C%E4%BB%A3%E7%A2%BC/66301462271.pdf#page=7"
+  },
+  "unresolved": [
+    "未验当届边界；未从地址或距离认定辖区；西区造字保留原字符及原源值。"
+  ],
+  "units": [
+    {
+      "townNameAsPrinted": "東區",
+      "villageName": "短竹里",
+      "rawWorkbookVillageLabel": "短竹",
+      "villageOfficialCode": "10020010044",
+      "ballotVotes": [
+        693,
+        952
+      ],
+      "turnout": {
+        "electorate": 4119,
+        "ballots": 1655,
+        "valid": 1645,
+        "invalid": 10
+      },
+      "originalRowReferences": [
+        {
+          "station": 1,
+          "workbookRow": 7,
+          "pdfPage": 1
+        },
+        {
+          "station": 2,
+          "workbookRow": 8,
+          "pdfPage": 1
+        },
+        {
+          "station": 3,
+          "workbookRow": 9,
+          "pdfPage": 1
+        }
+      ],
+      "codebookLines": [
+        6625,
+        6624
+      ]
+    },
+    {
+      "townNameAsPrinted": "東區",
+      "villageName": "東川里",
+      "rawWorkbookVillageLabel": "東川",
+      "villageOfficialCode": "10020010038",
+      "ballotVotes": [
+        254,
+        457
+      ],
+      "turnout": {
+        "electorate": 1484,
+        "ballots": 714,
+        "valid": 711,
+        "invalid": 3
+      },
+      "originalRowReferences": [
+        {
+          "station": 4,
+          "workbookRow": 10,
+          "pdfPage": 1
+        },
+        {
+          "station": 5,
+          "workbookRow": 11,
+          "pdfPage": 1
+        }
+      ],
+      "codebookLines": [
+        6619,
+        6618
+      ]
+    },
+    {
+      "townNameAsPrinted": "東區",
+      "villageName": "鹿寮里",
+      "rawWorkbookVillageLabel": "鹿寮",
+      "villageOfficialCode": "10020010042",
+      "ballotVotes": [
+        157,
+        77
+      ],
+      "turnout": {
+        "electorate": 609,
+        "ballots": 235,
+        "valid": 234,
+        "invalid": 1
+      },
+      "originalRowReferences": [
+        {
+          "station": 6,
+          "workbookRow": 12,
+          "pdfPage": 1
+        }
+      ],
+      "codebookLines": [
+        6623,
+        6622
+      ]
+    },
+    {
+      "townNameAsPrinted": "東區",
+      "villageName": "盧厝里",
+      "rawWorkbookVillageLabel": "盧厝",
+      "villageOfficialCode": "10020010041",
+      "ballotVotes": [
+        603,
+        943
+      ],
+      "turnout": {
+        "electorate": 3682,
+        "ballots": 1553,
+        "valid": 1546,
+        "invalid": 7
+      },
+      "originalRowReferences": [
+        {
+          "station": 7,
+          "workbookRow": 13,
+          "pdfPage": 1
+        },
+        {
+          "station": 8,
+          "workbookRow": 14,
+          "pdfPage": 1
+        },
+        {
+          "station": 9,
+          "workbookRow": 15,
+          "pdfPage": 1
+        }
+      ],
+      "codebookLines": [
+        6622,
+        6621
+      ]
+    },
+    {
+      "townNameAsPrinted": "東區",
+      "villageName": "東平里",
+      "rawWorkbookVillageLabel": "東平",
+      "villageOfficialCode": "10020010040",
+      "ballotVotes": [
+        171,
+        288
+      ],
+      "turnout": {
+        "electorate": 926,
+        "ballots": 459,
+        "valid": 459,
+        "invalid": 0
+      },
+      "originalRowReferences": [
+        {
+          "station": 10,
+          "workbookRow": 16,
+          "pdfPage": 1
+        }
+      ],
+      "codebookLines": [
+        6621,
+        6620
+      ]
+    },
+    {
+      "townNameAsPrinted": "東區",
+      "villageName": "太平里",
+      "rawWorkbookVillageLabel": "太平",
+      "villageOfficialCode": "10020010039",
+      "ballotVotes": [
+        660,
+        1107
+      ],
+      "turnout": {
+        "electorate": 3975,
+        "ballots": 1779,
+        "valid": 1767,
+        "invalid": 12
+      },
+      "originalRowReferences": [
+        {
+          "station": 11,
+          "workbookRow": 17,
+          "pdfPage": 1
+        },
+        {
+          "station": 12,
+          "workbookRow": 18,
+          "pdfPage": 1
+        },
+        {
+          "station": 13,
+          "workbookRow": 19,
+          "pdfPage": 1
+        },
+        {
+          "station": 14,
+          "workbookRow": 20,
+          "pdfPage": 1
+        }
+      ],
+      "codebookLines": [
+        6620,
+        6619
+      ]
+    },
+    {
+      "townNameAsPrinted": "東區",
+      "villageName": "王田里",
+      "rawWorkbookVillageLabel": "王田",
+      "villageOfficialCode": "10020010037",
+      "ballotVotes": [
+        358,
+        666
+      ],
+      "turnout": {
+        "electorate": 2254,
+        "ballots": 1027,
+        "valid": 1024,
+        "invalid": 3
+      },
+      "originalRowReferences": [
+        {
+          "station": 15,
+          "workbookRow": 21,
+          "pdfPage": 1
+        },
+        {
+          "station": 16,
+          "workbookRow": 22,
+          "pdfPage": 1
+        }
+      ],
+      "codebookLines": [
+        6618,
+        6617
+      ]
+    },
+    {
+      "townNameAsPrinted": "東區",
+      "villageName": "長竹里",
+      "rawWorkbookVillageLabel": "長竹",
+      "villageOfficialCode": "10020010043",
+      "ballotVotes": [
+        391,
+        628
+      ],
+      "turnout": {
+        "electorate": 2375,
+        "ballots": 1024,
+        "valid": 1019,
+        "invalid": 5
+      },
+      "originalRowReferences": [
+        {
+          "station": 17,
+          "workbookRow": 23,
+          "pdfPage": 1
+        },
+        {
+          "station": 18,
+          "workbookRow": 24,
+          "pdfPage": 1
+        }
+      ],
+      "codebookLines": [
+        6624,
+        6623
+      ]
+    },
+    {
+      "townNameAsPrinted": "東區",
+      "villageName": "後庄里",
+      "rawWorkbookVillageLabel": "後庄",
+      "villageOfficialCode": "10020010036",
+      "ballotVotes": [
+        605,
+        972
+      ],
+      "turnout": {
+        "electorate": 3614,
+        "ballots": 1577,
+        "valid": 1577,
+        "invalid": 0
+      },
+      "originalRowReferences": [
+        {
+          "station": 19,
+          "workbookRow": 25,
+          "pdfPage": 1
+        },
+        {
+          "station": 20,
+          "workbookRow": 26,
+          "pdfPage": 1
+        },
+        {
+          "station": 21,
+          "workbookRow": 27,
+          "pdfPage": 1
+        }
+      ],
+      "codebookLines": [
+        6617,
+        6616
+      ]
+    },
+    {
+      "townNameAsPrinted": "東區",
+      "villageName": "新店里",
+      "rawWorkbookVillageLabel": "新店",
+      "villageOfficialCode": "10020010035",
+      "ballotVotes": [
+        521,
+        912
+      ],
+      "turnout": {
+        "electorate": 3335,
+        "ballots": 1440,
+        "valid": 1433,
+        "invalid": 7
+      },
+      "originalRowReferences": [
+        {
+          "station": 22,
+          "workbookRow": 28,
+          "pdfPage": 1
+        },
+        {
+          "station": 23,
+          "workbookRow": 29,
+          "pdfPage": 1
+        },
+        {
+          "station": 24,
+          "workbookRow": 30,
+          "pdfPage": 1
+        }
+      ],
+      "codebookLines": [
+        6616,
+        6615
+      ]
+    },
+    {
+      "townNameAsPrinted": "東區",
+      "villageName": "圳頭里",
+      "rawWorkbookVillageLabel": "圳頭",
+      "villageOfficialCode": "10020010034",
+      "ballotVotes": [
+        535,
+        1214
+      ],
+      "turnout": {
+        "electorate": 3928,
+        "ballots": 1757,
+        "valid": 1749,
+        "invalid": 8
+      },
+      "originalRowReferences": [
+        {
+          "station": 25,
+          "workbookRow": 31,
+          "pdfPage": 1
+        },
+        {
+          "station": 26,
+          "workbookRow": 32,
+          "pdfPage": 1
+        },
+        {
+          "station": 27,
+          "workbookRow": 33,
+          "pdfPage": 1
+        }
+      ],
+      "codebookLines": [
+        6615,
+        6614
+      ]
+    },
+    {
+      "townNameAsPrinted": "東區",
+      "villageName": "東噴里",
+      "rawWorkbookVillageLabel": "東噴",
+      "villageOfficialCode": "10020010024",
+      "ballotVotes": [
+        209,
+        332
+      ],
+      "turnout": {
+        "electorate": 1123,
+        "ballots": 545,
+        "valid": 541,
+        "invalid": 4
+      },
+      "originalRowReferences": [
+        {
+          "station": 28,
+          "workbookRow": 34,
+          "pdfPage": 1
+        }
+      ],
+      "codebookLines": [
+        6606,
+        6605
+      ]
+    },
+    {
+      "townNameAsPrinted": "東區",
+      "villageName": "東山里",
+      "rawWorkbookVillageLabel": "東山",
+      "villageOfficialCode": "10020010022",
+      "ballotVotes": [
+        104,
+        150
+      ],
+      "turnout": {
+        "electorate": 494,
+        "ballots": 255,
+        "valid": 254,
+        "invalid": 1
+      },
+      "originalRowReferences": [
+        {
+          "station": 29,
+          "workbookRow": 35,
+          "pdfPage": 1
+        }
+      ],
+      "codebookLines": [
+        6605,
+        6604
+      ]
+    },
+    {
+      "townNameAsPrinted": "東區",
+      "villageName": "東安里",
+      "rawWorkbookVillageLabel": "東安",
+      "villageOfficialCode": "10020010021",
+      "ballotVotes": [
+        158,
+        109
+      ],
+      "turnout": {
+        "electorate": 529,
+        "ballots": 269,
+        "valid": 267,
+        "invalid": 2
+      },
+      "originalRowReferences": [
+        {
+          "station": 30,
+          "workbookRow": 36,
+          "pdfPage": 1
+        }
+      ],
+      "codebookLines": [
+        6604,
+        6603
+      ]
+    },
+    {
+      "townNameAsPrinted": "東區",
+      "villageName": "大街里",
+      "rawWorkbookVillageLabel": "大街",
+      "villageOfficialCode": "10020010020",
+      "ballotVotes": [
+        171,
+        83
+      ],
+      "turnout": {
+        "electorate": 498,
+        "ballots": 254,
+        "valid": 254,
+        "invalid": 0
+      },
+      "originalRowReferences": [
+        {
+          "station": 31,
+          "workbookRow": 37,
+          "pdfPage": 1
+        }
+      ],
+      "codebookLines": [
+        6603,
+        6602
+      ]
+    },
+    {
+      "townNameAsPrinted": "東區",
+      "villageName": "祐民里",
+      "rawWorkbookVillageLabel": "祐民",
+      "villageOfficialCode": "10020010019",
+      "ballotVotes": [
+        175,
+        95
+      ],
+      "turnout": {
+        "electorate": 692,
+        "ballots": 270,
+        "valid": 270,
+        "invalid": 0
+      },
+      "originalRowReferences": [
+        {
+          "station": 32,
+          "workbookRow": 38,
+          "pdfPage": 1
+        }
+      ],
+      "codebookLines": [
+        6602,
+        6601
+      ]
+    },
+    {
+      "townNameAsPrinted": "東區",
+      "villageName": "東仁里",
+      "rawWorkbookVillageLabel": "東仁",
+      "villageOfficialCode": "10020010018",
+      "ballotVotes": [
+        139,
+        114
+      ],
+      "turnout": {
+        "electorate": 477,
+        "ballots": 254,
+        "valid": 253,
+        "invalid": 1
+      },
+      "originalRowReferences": [
+        {
+          "station": 33,
+          "workbookRow": 39,
+          "pdfPage": 1
+        }
+      ],
+      "codebookLines": [
+        6601,
+        6600
+      ]
+    },
+    {
+      "townNameAsPrinted": "東區",
+      "villageName": "內安里",
+      "rawWorkbookVillageLabel": "內安",
+      "villageOfficialCode": "10020010017",
+      "ballotVotes": [
+        95,
+        108
+      ],
+      "turnout": {
+        "electorate": 422,
+        "ballots": 205,
+        "valid": 203,
+        "invalid": 2
+      },
+      "originalRowReferences": [
+        {
+          "station": 34,
+          "workbookRow": 40,
+          "pdfPage": 1
+        }
+      ],
+      "codebookLines": [
+        6600,
+        6599
+      ]
+    },
+    {
+      "townNameAsPrinted": "東區",
+      "villageName": "雲霄里",
+      "rawWorkbookVillageLabel": "雲霄",
+      "villageOfficialCode": "10020010016",
+      "ballotVotes": [
+        304,
+        287
+      ],
+      "turnout": {
+        "electorate": 1282,
+        "ballots": 593,
+        "valid": 591,
+        "invalid": 2
+      },
+      "originalRowReferences": [
+        {
+          "station": 35,
+          "workbookRow": 41,
+          "pdfPage": 1
+        }
+      ],
+      "codebookLines": [
+        6599,
+        6598
+      ]
+    },
+    {
+      "townNameAsPrinted": "東區",
+      "villageName": "建國里",
+      "rawWorkbookVillageLabel": "建國",
+      "villageOfficialCode": "10020010012",
+      "ballotVotes": [
+        169,
+        111
+      ],
+      "turnout": {
+        "electorate": 593,
+        "ballots": 282,
+        "valid": 280,
+        "invalid": 2
+      },
+      "originalRowReferences": [
+        {
+          "station": 36,
+          "workbookRow": 42,
+          "pdfPage": 1
+        }
+      ],
+      "codebookLines": [
+        6595,
+        6594
+      ]
+    },
+    {
+      "townNameAsPrinted": "東區",
+      "villageName": "府路里",
+      "rawWorkbookVillageLabel": "府路",
+      "villageOfficialCode": "10020010015",
+      "ballotVotes": [
+        235,
+        216
+      ],
+      "turnout": {
+        "electorate": 967,
+        "ballots": 454,
+        "valid": 451,
+        "invalid": 3
+      },
+      "originalRowReferences": [
+        {
+          "station": 37,
+          "workbookRow": 43,
+          "pdfPage": 2
+        }
+      ],
+      "codebookLines": [
+        6598,
+        6597
+      ]
+    },
+    {
+      "townNameAsPrinted": "東區",
+      "villageName": "鎮南里",
+      "rawWorkbookVillageLabel": "鎮南",
+      "villageOfficialCode": "10020010033",
+      "ballotVotes": [
+        82,
+        110
+      ],
+      "turnout": {
+        "electorate": 385,
+        "ballots": 193,
+        "valid": 192,
+        "invalid": 1
+      },
+      "originalRowReferences": [
+        {
+          "station": 38,
+          "workbookRow": 44,
+          "pdfPage": 2
+        }
+      ],
+      "codebookLines": [
+        6614,
+        6613
+      ]
+    },
+    {
+      "townNameAsPrinted": "東區",
+      "villageName": "神農里",
+      "rawWorkbookVillageLabel": "神農",
+      "villageOfficialCode": "10020010032",
+      "ballotVotes": [
+        233,
+        253
+      ],
+      "turnout": {
+        "electorate": 1085,
+        "ballots": 488,
+        "valid": 486,
+        "invalid": 2
+      },
+      "originalRowReferences": [
+        {
+          "station": 39,
+          "workbookRow": 45,
+          "pdfPage": 2
+        }
+      ],
+      "codebookLines": [
+        6613,
+        6612
+      ]
+    },
+    {
+      "townNameAsPrinted": "東區",
+      "villageName": "崇文里",
+      "rawWorkbookVillageLabel": "崇文",
+      "villageOfficialCode": "10020010031",
+      "ballotVotes": [
+        157,
+        149
+      ],
+      "turnout": {
+        "electorate": 612,
+        "ballots": 307,
+        "valid": 306,
+        "invalid": 1
+      },
+      "originalRowReferences": [
+        {
+          "station": 40,
+          "workbookRow": 46,
+          "pdfPage": 2
+        }
+      ],
+      "codebookLines": [
+        6612,
+        6611
+      ]
+    },
+    {
+      "townNameAsPrinted": "東區",
+      "villageName": "龍山里",
+      "rawWorkbookVillageLabel": "龍山",
+      "villageOfficialCode": "10020010030",
+      "ballotVotes": [
+        165,
+        188
+      ],
+      "turnout": {
+        "electorate": 797,
+        "ballots": 354,
+        "valid": 353,
+        "invalid": 1
+      },
+      "originalRowReferences": [
+        {
+          "station": 41,
+          "workbookRow": 47,
+          "pdfPage": 2
+        }
+      ],
+      "codebookLines": [
+        6611,
+        6610
+      ]
+    },
+    {
+      "townNameAsPrinted": "東區",
+      "villageName": "安平里",
+      "rawWorkbookVillageLabel": "安平",
+      "villageOfficialCode": "10020010029",
+      "ballotVotes": [
+        145,
+        174
+      ],
+      "turnout": {
+        "electorate": 688,
+        "ballots": 320,
+        "valid": 319,
+        "invalid": 1
+      },
+      "originalRowReferences": [
+        {
+          "station": 42,
+          "workbookRow": 48,
+          "pdfPage": 2
+        }
+      ],
+      "codebookLines": [
+        6610,
+        6609
+      ]
+    },
+    {
+      "townNameAsPrinted": "東區",
+      "villageName": "文昌里",
+      "rawWorkbookVillageLabel": "文昌",
+      "villageOfficialCode": "10020010028",
+      "ballotVotes": [
+        130,
+        171
+      ],
+      "turnout": {
+        "electorate": 629,
+        "ballots": 301,
+        "valid": 301,
+        "invalid": 0
+      },
+      "originalRowReferences": [
+        {
+          "station": 43,
+          "workbookRow": 49,
+          "pdfPage": 2
+        }
+      ],
+      "codebookLines": [
+        6609,
+        6608
+      ]
+    },
+    {
+      "townNameAsPrinted": "東區",
+      "villageName": "蘭井里",
+      "rawWorkbookVillageLabel": "蘭井",
+      "villageOfficialCode": "10020010026",
+      "ballotVotes": [
+        147,
+        163
+      ],
+      "turnout": {
+        "electorate": 617,
+        "ballots": 312,
+        "valid": 310,
+        "invalid": 2
+      },
+      "originalRowReferences": [
+        {
+          "station": 44,
+          "workbookRow": 50,
+          "pdfPage": 2
+        }
+      ],
+      "codebookLines": [
+        6608,
+        6607
+      ]
+    },
+    {
+      "townNameAsPrinted": "東區",
+      "villageName": "光復里",
+      "rawWorkbookVillageLabel": "光復",
+      "villageOfficialCode": "10020010025",
+      "ballotVotes": [
+        272,
+        180
+      ],
+      "turnout": {
+        "electorate": 1012,
+        "ballots": 454,
+        "valid": 452,
+        "invalid": 2
+      },
+      "originalRowReferences": [
+        {
+          "station": 45,
+          "workbookRow": 51,
+          "pdfPage": 2
+        }
+      ],
+      "codebookLines": [
+        6607,
+        6606
+      ]
+    },
+    {
+      "townNameAsPrinted": "東區",
+      "villageName": "初陽里",
+      "rawWorkbookVillageLabel": "初陽",
+      "villageOfficialCode": "10020010013",
+      "ballotVotes": [
+        312,
+        252
+      ],
+      "turnout": {
+        "electorate": 1247,
+        "ballots": 568,
+        "valid": 564,
+        "invalid": 4
+      },
+      "originalRowReferences": [
+        {
+          "station": 46,
+          "workbookRow": 52,
+          "pdfPage": 2
+        }
+      ],
+      "codebookLines": [
+        6596,
+        6595
+      ]
+    },
+    {
+      "townNameAsPrinted": "東區",
+      "villageName": "震安里",
+      "rawWorkbookVillageLabel": "震安",
+      "villageOfficialCode": "10020010014",
+      "ballotVotes": [
+        124,
+        177
+      ],
+      "turnout": {
+        "electorate": 689,
+        "ballots": 302,
+        "valid": 301,
+        "invalid": 1
+      },
+      "originalRowReferences": [
+        {
+          "station": 47,
+          "workbookRow": 53,
+          "pdfPage": 2
+        }
+      ],
+      "codebookLines": [
+        6597,
+        6596
+      ]
+    },
+    {
+      "townNameAsPrinted": "東區",
+      "villageName": "新開里",
+      "rawWorkbookVillageLabel": "新開",
+      "villageOfficialCode": "10020010045",
+      "ballotVotes": [
+        259,
+        340
+      ],
+      "turnout": {
+        "electorate": 1350,
+        "ballots": 603,
+        "valid": 599,
+        "invalid": 4
+      },
+      "originalRowReferences": [
+        {
+          "station": 48,
+          "workbookRow": 54,
+          "pdfPage": 2
+        }
+      ],
+      "codebookLines": [
+        6626,
+        6625
+      ]
+    },
+    {
+      "townNameAsPrinted": "東區",
+      "villageName": "宣信里",
+      "rawWorkbookVillageLabel": "宣信",
+      "villageOfficialCode": "10020010046",
+      "ballotVotes": [
+        363,
+        335
+      ],
+      "turnout": {
+        "electorate": 1747,
+        "ballots": 705,
+        "valid": 698,
+        "invalid": 7
+      },
+      "originalRowReferences": [
+        {
+          "station": 49,
+          "workbookRow": 55,
+          "pdfPage": 2
+        },
+        {
+          "station": 50,
+          "workbookRow": 56,
+          "pdfPage": 2
+        }
+      ],
+      "codebookLines": [
+        6627,
+        6626
+      ]
+    },
+    {
+      "townNameAsPrinted": "東區",
+      "villageName": "興南里",
+      "rawWorkbookVillageLabel": "興南",
+      "villageOfficialCode": "10020010047",
+      "ballotVotes": [
+        336,
+        269
+      ],
+      "turnout": {
+        "electorate": 1274,
+        "ballots": 607,
+        "valid": 605,
+        "invalid": 2
+      },
+      "originalRowReferences": [
+        {
+          "station": 51,
+          "workbookRow": 57,
+          "pdfPage": 2
+        }
+      ],
+      "codebookLines": [
+        6628,
+        6627
+      ]
+    },
+    {
+      "townNameAsPrinted": "東區",
+      "villageName": "豐年里",
+      "rawWorkbookVillageLabel": "豐年",
+      "villageOfficialCode": "10020010048",
+      "ballotVotes": [
+        271,
+        202
+      ],
+      "turnout": {
+        "electorate": 1278,
+        "ballots": 474,
+        "valid": 473,
+        "invalid": 1
+      },
+      "originalRowReferences": [
+        {
+          "station": 52,
+          "workbookRow": 58,
+          "pdfPage": 2
+        }
+      ],
+      "codebookLines": [
+        6629,
+        6628
+      ]
+    },
+    {
+      "townNameAsPrinted": "東區",
+      "villageName": "芳草里",
+      "rawWorkbookVillageLabel": "芳草",
+      "villageOfficialCode": "10020010049",
+      "ballotVotes": [
+        611,
+        744
+      ],
+      "turnout": {
+        "electorate": 3507,
+        "ballots": 1363,
+        "valid": 1355,
+        "invalid": 8
+      },
+      "originalRowReferences": [
+        {
+          "station": 53,
+          "workbookRow": 59,
+          "pdfPage": 2
+        },
+        {
+          "station": 54,
+          "workbookRow": 60,
+          "pdfPage": 2
+        },
+        {
+          "station": 55,
+          "workbookRow": 61,
+          "pdfPage": 2
+        }
+      ],
+      "codebookLines": [
+        6630,
+        6629
+      ]
+    },
+    {
+      "townNameAsPrinted": "東區",
+      "villageName": "芳安里",
+      "rawWorkbookVillageLabel": "芳安",
+      "villageOfficialCode": "10020010050",
+      "ballotVotes": [
+        487,
+        478
+      ],
+      "turnout": {
+        "electorate": 1998,
+        "ballots": 966,
+        "valid": 965,
+        "invalid": 1
+      },
+      "originalRowReferences": [
+        {
+          "station": 56,
+          "workbookRow": 62,
+          "pdfPage": 2
+        },
+        {
+          "station": 57,
+          "workbookRow": 63,
+          "pdfPage": 2
+        }
+      ],
+      "codebookLines": [
+        6631,
+        6630
+      ]
+    },
+    {
+      "townNameAsPrinted": "東區",
+      "villageName": "頂寮里",
+      "rawWorkbookVillageLabel": "頂寮",
+      "villageOfficialCode": "10020010051",
+      "ballotVotes": [
+        472,
+        442
+      ],
+      "turnout": {
+        "electorate": 2056,
+        "ballots": 921,
+        "valid": 914,
+        "invalid": 7
+      },
+      "originalRowReferences": [
+        {
+          "station": 58,
+          "workbookRow": 64,
+          "pdfPage": 2
+        },
+        {
+          "station": 59,
+          "workbookRow": 65,
+          "pdfPage": 2
+        }
+      ],
+      "codebookLines": [
+        6632,
+        6631
+      ]
+    },
+    {
+      "townNameAsPrinted": "東區",
+      "villageName": "安寮里",
+      "rawWorkbookVillageLabel": "安寮",
+      "villageOfficialCode": "10020010052",
+      "ballotVotes": [
+        906,
+        1000
+      ],
+      "turnout": {
+        "electorate": 4658,
+        "ballots": 1914,
+        "valid": 1906,
+        "invalid": 8
+      },
+      "originalRowReferences": [
+        {
+          "station": 60,
+          "workbookRow": 66,
+          "pdfPage": 2
+        },
+        {
+          "station": 61,
+          "workbookRow": 67,
+          "pdfPage": 2
+        },
+        {
+          "station": 62,
+          "workbookRow": 68,
+          "pdfPage": 2
+        },
+        {
+          "station": 63,
+          "workbookRow": 69,
+          "pdfPage": 2
+        }
+      ],
+      "codebookLines": [
+        6633,
+        6632
+      ]
+    },
+    {
+      "townNameAsPrinted": "東區",
+      "villageName": "興村里",
+      "rawWorkbookVillageLabel": "興村",
+      "villageOfficialCode": "10020010054",
+      "ballotVotes": [
+        490,
+        661
+      ],
+      "turnout": {
+        "electorate": 3187,
+        "ballots": 1158,
+        "valid": 1151,
+        "invalid": 7
+      },
+      "originalRowReferences": [
+        {
+          "station": 64,
+          "workbookRow": 70,
+          "pdfPage": 2
+        },
+        {
+          "station": 65,
+          "workbookRow": 71,
+          "pdfPage": 2
+        }
+      ],
+      "codebookLines": [
+        6635,
+        6634
+      ]
+    },
+    {
+      "townNameAsPrinted": "東區",
+      "villageName": "興安里",
+      "rawWorkbookVillageLabel": "興安",
+      "villageOfficialCode": "10020010053",
+      "ballotVotes": [
+        369,
+        454
+      ],
+      "turnout": {
+        "electorate": 2230,
+        "ballots": 829,
+        "valid": 823,
+        "invalid": 6
+      },
+      "originalRowReferences": [
+        {
+          "station": 66,
+          "workbookRow": 72,
+          "pdfPage": 2
+        },
+        {
+          "station": 67,
+          "workbookRow": 73,
+          "pdfPage": 2
+        }
+      ],
+      "codebookLines": [
+        6634,
+        6633
+      ]
+    },
+    {
+      "townNameAsPrinted": "東區",
+      "villageName": "興仁里",
+      "rawWorkbookVillageLabel": "興仁",
+      "villageOfficialCode": "10020010055",
+      "ballotVotes": [
+        559,
+        687
+      ],
+      "turnout": {
+        "electorate": 3242,
+        "ballots": 1255,
+        "valid": 1246,
+        "invalid": 9
+      },
+      "originalRowReferences": [
+        {
+          "station": 68,
+          "workbookRow": 74,
+          "pdfPage": 2
+        },
+        {
+          "station": 69,
+          "workbookRow": 75,
+          "pdfPage": 2
+        },
+        {
+          "station": 70,
+          "workbookRow": 76,
+          "pdfPage": 2
+        }
+      ],
+      "codebookLines": [
+        6636,
+        6635
+      ]
+    },
+    {
+      "townNameAsPrinted": "東區",
+      "villageName": "北城里",
+      "rawWorkbookVillageLabel": "北城",
+      "villageOfficialCode": "10020010011",
+      "ballotVotes": [
+        201,
+        150
+      ],
+      "turnout": {
+        "electorate": 819,
+        "ballots": 353,
+        "valid": 351,
+        "invalid": 2
+      },
+      "originalRowReferences": [
+        {
+          "station": 71,
+          "workbookRow": 77,
+          "pdfPage": 2
+        }
+      ],
+      "codebookLines": [
+        6594,
+        6593
+      ]
+    },
+    {
+      "townNameAsPrinted": "東區",
+      "villageName": "仁武里",
+      "rawWorkbookVillageLabel": "仁武",
+      "villageOfficialCode": "10020010010",
+      "ballotVotes": [
+        147,
+        172
+      ],
+      "turnout": {
+        "electorate": 657,
+        "ballots": 321,
+        "valid": 319,
+        "invalid": 2
+      },
+      "originalRowReferences": [
+        {
+          "station": 72,
+          "workbookRow": 78,
+          "pdfPage": 2
+        }
+      ],
+      "codebookLines": [
+        6593,
+        6592
+      ]
+    },
+    {
+      "townNameAsPrinted": "東區",
+      "villageName": "泰安里",
+      "rawWorkbookVillageLabel": "泰安",
+      "villageOfficialCode": "10020010009",
+      "ballotVotes": [
+        199,
+        260
+      ],
+      "turnout": {
+        "electorate": 979,
+        "ballots": 460,
+        "valid": 459,
+        "invalid": 1
+      },
+      "originalRowReferences": [
+        {
+          "station": 73,
+          "workbookRow": 79,
+          "pdfPage": 2
+        }
+      ],
+      "codebookLines": [
+        6592,
+        6591
+      ]
+    },
+    {
+      "townNameAsPrinted": "東區",
+      "villageName": "檜村里",
+      "rawWorkbookVillageLabel": "檜村",
+      "villageOfficialCode": "10020010008",
+      "ballotVotes": [
+        263,
+        347
+      ],
+      "turnout": {
+        "electorate": 1374,
+        "ballots": 612,
+        "valid": 610,
+        "invalid": 2
+      },
+      "originalRowReferences": [
+        {
+          "station": 74,
+          "workbookRow": 80,
+          "pdfPage": 2
+        },
+        {
+          "station": 75,
+          "workbookRow": 81,
+          "pdfPage": 2
+        }
+      ],
+      "codebookLines": [
+        6591,
+        6590
+      ]
+    },
+    {
+      "townNameAsPrinted": "東區",
+      "villageName": "社口里",
+      "rawWorkbookVillageLabel": "社口",
+      "villageOfficialCode": "10020010007",
+      "ballotVotes": [
+        275,
+        137
+      ],
+      "turnout": {
+        "electorate": 851,
+        "ballots": 413,
+        "valid": 412,
+        "invalid": 1
+      },
+      "originalRowReferences": [
+        {
+          "station": 76,
+          "workbookRow": 82,
+          "pdfPage": 2
+        }
+      ],
+      "codebookLines": [
+        6590,
+        6589
+      ]
+    },
+    {
+      "townNameAsPrinted": "東區",
+      "villageName": "仁和里",
+      "rawWorkbookVillageLabel": "仁和",
+      "villageOfficialCode": "10020010006",
+      "ballotVotes": [
+        139,
+        86
+      ],
+      "turnout": {
+        "electorate": 465,
+        "ballots": 226,
+        "valid": 225,
+        "invalid": 1
+      },
+      "originalRowReferences": [
+        {
+          "station": 77,
+          "workbookRow": 83,
+          "pdfPage": 3
+        }
+      ],
+      "codebookLines": [
+        6589,
+        6588
+      ]
+    },
+    {
+      "townNameAsPrinted": "東區",
+      "villageName": "中庄里",
+      "rawWorkbookVillageLabel": "中庄",
+      "villageOfficialCode": "10020010004",
+      "ballotVotes": [
+        496,
+        663
+      ],
+      "turnout": {
+        "electorate": 2814,
+        "ballots": 1170,
+        "valid": 1159,
+        "invalid": 11
+      },
+      "originalRowReferences": [
+        {
+          "station": 78,
+          "workbookRow": 84,
+          "pdfPage": 3
+        },
+        {
+          "station": 79,
+          "workbookRow": 85,
+          "pdfPage": 3
+        }
+      ],
+      "codebookLines": [
+        6587,
+        6586
+      ]
+    },
+    {
+      "townNameAsPrinted": "東區",
+      "villageName": "仁義里",
+      "rawWorkbookVillageLabel": "仁義",
+      "villageOfficialCode": "10020010003",
+      "ballotVotes": [
+        438,
+        504
+      ],
+      "turnout": {
+        "electorate": 2156,
+        "ballots": 948,
+        "valid": 942,
+        "invalid": 6
+      },
+      "originalRowReferences": [
+        {
+          "station": 80,
+          "workbookRow": 86,
+          "pdfPage": 3
+        },
+        {
+          "station": 81,
+          "workbookRow": 87,
+          "pdfPage": 3
+        }
+      ],
+      "codebookLines": [
+        6586,
+        6585
+      ]
+    },
+    {
+      "townNameAsPrinted": "東區",
+      "villageName": "後湖里",
+      "rawWorkbookVillageLabel": "後湖",
+      "villageOfficialCode": "10020010002",
+      "ballotVotes": [
+        570,
+        642
+      ],
+      "turnout": {
+        "electorate": 3057,
+        "ballots": 1217,
+        "valid": 1212,
+        "invalid": 5
+      },
+      "originalRowReferences": [
+        {
+          "station": 82,
+          "workbookRow": 88,
+          "pdfPage": 3
+        },
+        {
+          "station": 83,
+          "workbookRow": 89,
+          "pdfPage": 3
+        }
+      ],
+      "codebookLines": [
+        6585,
+        6584
+      ]
+    },
+    {
+      "townNameAsPrinted": "東區",
+      "villageName": "荖藤里",
+      "rawWorkbookVillageLabel": "荖藤",
+      "villageOfficialCode": "10020010001",
+      "ballotVotes": [
+        566,
+        497
+      ],
+      "turnout": {
+        "electorate": 2917,
+        "ballots": 1064,
+        "valid": 1063,
+        "invalid": 1
+      },
+      "originalRowReferences": [
+        {
+          "station": 84,
+          "workbookRow": 90,
+          "pdfPage": 3
+        },
+        {
+          "station": 85,
+          "workbookRow": 91,
+          "pdfPage": 3
+        },
+        {
+          "station": 86,
+          "workbookRow": 92,
+          "pdfPage": 3
+        }
+      ],
+      "codebookLines": [
+        6584,
+        6583
+      ]
+    },
+    {
+      "townNameAsPrinted": "東區",
+      "villageName": "頂庄里",
+      "rawWorkbookVillageLabel": "頂庄",
+      "villageOfficialCode": "10020010005",
+      "ballotVotes": [
+        891,
+        1045
+      ],
+      "turnout": {
+        "electorate": 4969,
+        "ballots": 1942,
+        "valid": 1936,
+        "invalid": 6
+      },
+      "originalRowReferences": [
+        {
+          "station": 87,
+          "workbookRow": 93,
+          "pdfPage": 3
+        },
+        {
+          "station": 88,
+          "workbookRow": 94,
+          "pdfPage": 3
+        },
+        {
+          "station": 89,
+          "workbookRow": 95,
+          "pdfPage": 3
+        },
+        {
+          "station": 90,
+          "workbookRow": 96,
+          "pdfPage": 3
+        }
+      ],
+      "codebookLines": [
+        6588,
+        6587
+      ]
+    },
+    {
+      "townNameAsPrinted": "西區",
+      "villageName": "書院里",
+      "rawWorkbookVillageLabel": "書院",
+      "villageOfficialCode": "10020020031",
+      "ballotVotes": [
+        252,
+        210
+      ],
+      "turnout": {
+        "electorate": 1005,
+        "ballots": 463,
+        "valid": 462,
+        "invalid": 1
+      },
+      "originalRowReferences": [
+        {
+          "station": 91,
+          "workbookRow": 97,
+          "pdfPage": 3
+        }
+      ],
+      "codebookLines": [
+        6667,
+        6666
+      ]
+    },
+    {
+      "townNameAsPrinted": "西區",
+      "villageName": "驛站里",
+      "rawWorkbookVillageLabel": "驛站",
+      "villageOfficialCode": "10020020026",
+      "ballotVotes": [
+        117,
+        149
+      ],
+      "turnout": {
+        "electorate": 588,
+        "ballots": 266,
+        "valid": 266,
+        "invalid": 0
+      },
+      "originalRowReferences": [
+        {
+          "station": 92,
+          "workbookRow": 98,
+          "pdfPage": 3
+        }
+      ],
+      "codebookLines": [
+        6662,
+        6661
+      ]
+    },
+    {
+      "townNameAsPrinted": "西區",
+      "villageName": "民安里",
+      "rawWorkbookVillageLabel": "民安",
+      "villageOfficialCode": "10020020030",
+      "ballotVotes": [
+        128,
+        77
+      ],
+      "turnout": {
+        "electorate": 463,
+        "ballots": 207,
+        "valid": 205,
+        "invalid": 2
+      },
+      "originalRowReferences": [
+        {
+          "station": 93,
+          "workbookRow": 99,
+          "pdfPage": 3
+        }
+      ],
+      "codebookLines": [
+        6666,
+        6665
+      ]
+    },
+    {
+      "townNameAsPrinted": "西區",
+      "villageName": "菜園里",
+      "rawWorkbookVillageLabel": "菜園",
+      "villageOfficialCode": "10020020024",
+      "ballotVotes": [
+        141,
+        141
+      ],
+      "turnout": {
+        "electorate": 627,
+        "ballots": 285,
+        "valid": 282,
+        "invalid": 3
+      },
+      "originalRowReferences": [
+        {
+          "station": 94,
+          "workbookRow": 100,
+          "pdfPage": 3
+        }
+      ],
+      "codebookLines": [
+        6660,
+        6659
+      ]
+    },
+    {
+      "townNameAsPrinted": "西區",
+      "villageName": "集英里",
+      "rawWorkbookVillageLabel": "集英",
+      "villageOfficialCode": "10020020025",
+      "ballotVotes": [
+        178,
+        102
+      ],
+      "turnout": {
+        "electorate": 590,
+        "ballots": 282,
+        "valid": 280,
+        "invalid": 2
+      },
+      "originalRowReferences": [
+        {
+          "station": 95,
+          "workbookRow": 101,
+          "pdfPage": 3
+        }
+      ],
+      "codebookLines": [
+        6661,
+        6660
+      ]
+    },
+    {
+      "townNameAsPrinted": "西區",
+      "villageName": "福松里",
+      "rawWorkbookVillageLabel": "福松",
+      "villageOfficialCode": "10020020029",
+      "ballotVotes": [
+        247,
+        149
+      ],
+      "turnout": {
+        "electorate": 756,
+        "ballots": 397,
+        "valid": 396,
+        "invalid": 1
+      },
+      "originalRowReferences": [
+        {
+          "station": 96,
+          "workbookRow": 102,
+          "pdfPage": 3
+        }
+      ],
+      "codebookLines": [
+        6665,
+        6664
+      ]
+    },
+    {
+      "townNameAsPrinted": "西區",
+      "villageName": "義昌里",
+      "rawWorkbookVillageLabel": "義昌",
+      "villageOfficialCode": "10020020027",
+      "ballotVotes": [
+        151,
+        97
+      ],
+      "turnout": {
+        "electorate": 547,
+        "ballots": 252,
+        "valid": 248,
+        "invalid": 4
+      },
+      "originalRowReferences": [
+        {
+          "station": 97,
+          "workbookRow": 103,
+          "pdfPage": 3
+        }
+      ],
+      "codebookLines": [
+        6663,
+        6662
+      ]
+    },
+    {
+      "townNameAsPrinted": "西區",
+      "villageName": "自治里",
+      "rawWorkbookVillageLabel": "自治",
+      "villageOfficialCode": "10020020028",
+      "ballotVotes": [
+        319,
+        237
+      ],
+      "turnout": {
+        "electorate": 1113,
+        "ballots": 559,
+        "valid": 556,
+        "invalid": 3
+      },
+      "originalRowReferences": [
+        {
+          "station": 98,
+          "workbookRow": 104,
+          "pdfPage": 3
+        }
+      ],
+      "codebookLines": [
+        6664,
+        6663
+      ]
+    },
+    {
+      "townNameAsPrinted": "西區",
+      "villageName": "大業里",
+      "rawWorkbookVillageLabel": "大業",
+      "villageOfficialCode": "10020020033",
+      "ballotVotes": [
+        275,
+        167
+      ],
+      "turnout": {
+        "electorate": 833,
+        "ballots": 448,
+        "valid": 442,
+        "invalid": 6
+      },
+      "originalRowReferences": [
+        {
+          "station": 99,
+          "workbookRow": 105,
+          "pdfPage": 3
+        }
+      ],
+      "codebookLines": [
+        6669,
+        6668
+      ]
+    },
+    {
+      "townNameAsPrinted": "西區",
+      "villageName": "中庸里",
+      "rawWorkbookVillageLabel": "中庸",
+      "villageOfficialCode": "10020020034",
+      "ballotVotes": [
+        204,
+        198
+      ],
+      "turnout": {
+        "electorate": 820,
+        "ballots": 402,
+        "valid": 402,
+        "invalid": 0
+      },
+      "originalRowReferences": [
+        {
+          "station": 100,
+          "workbookRow": 106,
+          "pdfPage": 3
+        }
+      ],
+      "codebookLines": [
+        6670,
+        6669
+      ]
+    },
+    {
+      "townNameAsPrinted": "西區",
+      "villageName": "學圃里",
+      "rawWorkbookVillageLabel": "學圃",
+      "villageOfficialCode": "10020020032",
+      "ballotVotes": [
+        153,
+        97
+      ],
+      "turnout": {
+        "electorate": 525,
+        "ballots": 252,
+        "valid": 250,
+        "invalid": 2
+      },
+      "originalRowReferences": [
+        {
+          "station": 101,
+          "workbookRow": 107,
+          "pdfPage": 3
+        }
+      ],
+      "codebookLines": [
+        6668,
+        6667
+      ]
+    },
+    {
+      "townNameAsPrinted": "西區",
+      "villageName": "北杏里",
+      "rawWorkbookVillageLabel": "北杏",
+      "villageOfficialCode": "10020020042",
+      "ballotVotes": [
+        200,
+        183
+      ],
+      "turnout": {
+        "electorate": 800,
+        "ballots": 384,
+        "valid": 383,
+        "invalid": 1
+      },
+      "originalRowReferences": [
+        {
+          "station": 102,
+          "workbookRow": 108,
+          "pdfPage": 3
+        }
+      ],
+      "codebookLines": [
+        6678,
+        6677
+      ]
+    },
+    {
+      "townNameAsPrinted": "西區",
+      "villageName": "社內里",
+      "rawWorkbookVillageLabel": "社內",
+      "villageOfficialCode": "10020020041",
+      "ballotVotes": [
+        157,
+        109
+      ],
+      "turnout": {
+        "electorate": 543,
+        "ballots": 270,
+        "valid": 266,
+        "invalid": 4
+      },
+      "originalRowReferences": [
+        {
+          "station": 103,
+          "workbookRow": 109,
+          "pdfPage": 3
+        }
+      ],
+      "codebookLines": [
+        6677,
+        6676
+      ]
+    },
+    {
+      "townNameAsPrinted": "西區",
+      "villageName": "民生里",
+      "rawWorkbookVillageLabel": "民生",
+      "villageOfficialCode": "10020020040",
+      "ballotVotes": [
+        157,
+        136
+      ],
+      "turnout": {
+        "electorate": 540,
+        "ballots": 296,
+        "valid": 293,
+        "invalid": 3
+      },
+      "originalRowReferences": [
+        {
+          "station": 104,
+          "workbookRow": 110,
+          "pdfPage": 3
+        }
+      ],
+      "codebookLines": [
+        6676,
+        6675
+      ]
+    },
+    {
+      "townNameAsPrinted": "西區",
+      "villageName": "慶昇里",
+      "rawWorkbookVillageLabel": "慶昇",
+      "villageOfficialCode": "10020020039",
+      "ballotVotes": [
+        107,
+        88
+      ],
+      "turnout": {
+        "electorate": 422,
+        "ballots": 195,
+        "valid": 195,
+        "invalid": 0
+      },
+      "originalRowReferences": [
+        {
+          "station": 105,
+          "workbookRow": 111,
+          "pdfPage": 3
+        }
+      ],
+      "codebookLines": [
+        6675,
+        6674
+      ]
+    },
+    {
+      "townNameAsPrinted": "西區",
+      "villageName": "通運里",
+      "rawWorkbookVillageLabel": "通運",
+      "villageOfficialCode": "10020020038",
+      "ballotVotes": [
+        95,
+        41
+      ],
+      "turnout": {
+        "electorate": 339,
+        "ballots": 137,
+        "valid": 136,
+        "invalid": 1
+      },
+      "originalRowReferences": [
+        {
+          "station": 106,
+          "workbookRow": 112,
+          "pdfPage": 3
+        }
+      ],
+      "codebookLines": [
+        6674,
+        6673
+      ]
+    },
+    {
+      "townNameAsPrinted": "西區",
+      "villageName": "榮檜里",
+      "rawWorkbookVillageLabel": "榮檜",
+      "villageOfficialCode": "10020020037",
+      "ballotVotes": [
+        148,
+        103
+      ],
+      "turnout": {
+        "electorate": 611,
+        "ballots": 256,
+        "valid": 251,
+        "invalid": 5
+      },
+      "originalRowReferences": [
+        {
+          "station": 107,
+          "workbookRow": 113,
+          "pdfPage": 3
+        }
+      ],
+      "codebookLines": [
+        6673,
+        6672
+      ]
+    },
+    {
+      "townNameAsPrinted": "西區",
+      "villageName": "功科里",
+      "rawWorkbookVillageLabel": "功科",
+      "villageOfficialCode": "10020020036",
+      "ballotVotes": [
+        209,
+        159
+      ],
+      "turnout": {
+        "electorate": 703,
+        "ballots": 371,
+        "valid": 368,
+        "invalid": 3
+      },
+      "originalRowReferences": [
+        {
+          "station": 108,
+          "workbookRow": 114,
+          "pdfPage": 3
+        }
+      ],
+      "codebookLines": [
+        6672,
+        6671
+      ]
+    },
+    {
+      "townNameAsPrinted": "西區",
+      "villageName": "康莊里",
+      "rawWorkbookVillageLabel": "康莊",
+      "villageOfficialCode": "10020020035",
+      "ballotVotes": [
+        198,
+        121
+      ],
+      "turnout": {
+        "electorate": 595,
+        "ballots": 320,
+        "valid": 319,
+        "invalid": 1
+      },
+      "originalRowReferences": [
+        {
+          "station": 109,
+          "workbookRow": 115,
+          "pdfPage": 3
+        }
+      ],
+      "codebookLines": [
+        6671,
+        6670
+      ]
+    },
+    {
+      "townNameAsPrinted": "西區",
+      "villageName": "福全里",
+      "rawWorkbookVillageLabel": "福全",
+      "villageOfficialCode": "10020020016",
+      "ballotVotes": [
+        1242,
+        1166
+      ],
+      "turnout": {
+        "electorate": 6099,
+        "ballots": 2414,
+        "valid": 2408,
+        "invalid": 6
+      },
+      "originalRowReferences": [
+        {
+          "station": 110,
+          "workbookRow": 116,
+          "pdfPage": 3
+        },
+        {
+          "station": 111,
+          "workbookRow": 117,
+          "pdfPage": 3
+        },
+        {
+          "station": 112,
+          "workbookRow": 118,
+          "pdfPage": 3
+        },
+        {
+          "station": 113,
+          "workbookRow": 119,
+          "pdfPage": 3
+        },
+        {
+          "station": 114,
+          "workbookRow": 120,
+          "pdfPage": 3
+        }
+      ],
+      "codebookLines": [
+        6652,
+        6651
+      ]
+    },
+    {
+      "townNameAsPrinted": "西區",
+      "villageName": "力行里",
+      "rawWorkbookVillageLabel": "力行",
+      "villageOfficialCode": "10020020023",
+      "ballotVotes": [
+        221,
+        194
+      ],
+      "turnout": {
+        "electorate": 879,
+        "ballots": 418,
+        "valid": 415,
+        "invalid": 3
+      },
+      "originalRowReferences": [
+        {
+          "station": 115,
+          "workbookRow": 121,
+          "pdfPage": 3
+        }
+      ],
+      "codebookLines": [
+        6659,
+        6658
+      ]
+    },
+    {
+      "townNameAsPrinted": "西區",
+      "villageName": "劉厝里",
+      "rawWorkbookVillageLabel": "劉厝",
+      "villageOfficialCode": "10020020021",
+      "ballotVotes": [
+        852,
+        832
+      ],
+      "turnout": {
+        "electorate": 4220,
+        "ballots": 1685,
+        "valid": 1684,
+        "invalid": 1
+      },
+      "originalRowReferences": [
+        {
+          "station": 116,
+          "workbookRow": 122,
+          "pdfPage": 3
+        },
+        {
+          "station": 117,
+          "workbookRow": 123,
+          "pdfPage": 4
+        },
+        {
+          "station": 118,
+          "workbookRow": 124,
+          "pdfPage": 4
+        },
+        {
+          "station": 119,
+          "workbookRow": 125,
+          "pdfPage": 4
+        }
+      ],
+      "codebookLines": [
+        6657,
+        6656
+      ]
+    },
+    {
+      "townNameAsPrinted": "西區",
+      "villageName": "港坪里",
+      "rawWorkbookVillageLabel": "港坪",
+      "villageOfficialCode": "10020020019",
+      "ballotVotes": [
+        398,
+        454
+      ],
+      "turnout": {
+        "electorate": 2147,
+        "ballots": 858,
+        "valid": 852,
+        "invalid": 6
+      },
+      "originalRowReferences": [
+        {
+          "station": 120,
+          "workbookRow": 126,
+          "pdfPage": 4
+        },
+        {
+          "station": 121,
+          "workbookRow": 127,
+          "pdfPage": 4
+        }
+      ],
+      "codebookLines": [
+        6655,
+        6654
+      ]
+    },
+    {
+      "townNameAsPrinted": "西區",
+      "villageName": "頭港里",
+      "rawWorkbookVillageLabel": "頭港",
+      "villageOfficialCode": "10020020020",
+      "ballotVotes": [
+        255,
+        268
+      ],
+      "turnout": {
+        "electorate": 1291,
+        "ballots": 525,
+        "valid": 523,
+        "invalid": 2
+      },
+      "originalRowReferences": [
+        {
+          "station": 122,
+          "workbookRow": 128,
+          "pdfPage": 4
+        }
+      ],
+      "codebookLines": [
+        6656,
+        6655
+      ]
+    },
+    {
+      "townNameAsPrinted": "西區",
+      "villageName": "西平里",
+      "rawWorkbookVillageLabel": "西平",
+      "villageOfficialCode": "10020020017",
+      "ballotVotes": [
+        359,
+        219
+      ],
+      "turnout": {
+        "electorate": 1336,
+        "ballots": 580,
+        "valid": 578,
+        "invalid": 2
+      },
+      "originalRowReferences": [
+        {
+          "station": 123,
+          "workbookRow": 129,
+          "pdfPage": 4
+        }
+      ],
+      "codebookLines": [
+        6653,
+        6652
+      ]
+    },
+    {
+      "townNameAsPrinted": "西區",
+      "villageName": "大溪里",
+      "rawWorkbookVillageLabel": "大溪",
+      "villageOfficialCode": "10020020015",
+      "ballotVotes": [
+        461,
+        231
+      ],
+      "turnout": {
+        "electorate": 1803,
+        "ballots": 697,
+        "valid": 692,
+        "invalid": 5
+      },
+      "originalRowReferences": [
+        {
+          "station": 124,
+          "workbookRow": 130,
+          "pdfPage": 4
+        },
+        {
+          "station": 125,
+          "workbookRow": 131,
+          "pdfPage": 4
+        }
+      ],
+      "codebookLines": [
+        6651,
+        6650
+      ]
+    },
+    {
+      "townNameAsPrinted": "西區",
+      "villageName": "磚磘里",
+      "rawWorkbookVillageLabel": "磚",
+      "villageOfficialCode": "10020020018",
+      "ballotVotes": [
+        684,
+        553
+      ],
+      "turnout": {
+        "electorate": 3154,
+        "ballots": 1248,
+        "valid": 1237,
+        "invalid": 11
+      },
+      "originalRowReferences": [
+        {
+          "station": 126,
+          "workbookRow": 132,
+          "pdfPage": 4
+        },
+        {
+          "station": 127,
+          "workbookRow": 133,
+          "pdfPage": 4
+        },
+        {
+          "station": 128,
+          "workbookRow": 134,
+          "pdfPage": 4
+        }
+      ],
+      "codebookLines": [
+        6654,
+        6653
+      ]
+    },
+    {
+      "townNameAsPrinted": "西區",
+      "villageName": "新西里",
+      "rawWorkbookVillageLabel": "新西",
+      "villageOfficialCode": "10020020022",
+      "ballotVotes": [
+        472,
+        435
+      ],
+      "turnout": {
+        "electorate": 2052,
+        "ballots": 911,
+        "valid": 907,
+        "invalid": 4
+      },
+      "originalRowReferences": [
+        {
+          "station": 129,
+          "workbookRow": 135,
+          "pdfPage": 4
+        },
+        {
+          "station": 130,
+          "workbookRow": 136,
+          "pdfPage": 4
+        }
+      ],
+      "codebookLines": [
+        6658,
+        6657
+      ]
+    },
+    {
+      "townNameAsPrinted": "西區",
+      "villageName": "華明里",
+      "rawWorkbookVillageLabel": "華明",
+      "villageOfficialCode": "10020020043",
+      "ballotVotes": [
+        127,
+        202
+      ],
+      "turnout": {
+        "electorate": 685,
+        "ballots": 330,
+        "valid": 329,
+        "invalid": 1
+      },
+      "originalRowReferences": [
+        {
+          "station": 131,
+          "workbookRow": 137,
+          "pdfPage": 4
+        }
+      ],
+      "codebookLines": [
+        6679,
+        6678
+      ]
+    },
+    {
+      "townNameAsPrinted": "西區",
+      "villageName": "致遠里",
+      "rawWorkbookVillageLabel": "致遠",
+      "villageOfficialCode": "10020020052",
+      "ballotVotes": [
+        42,
+        794
+      ],
+      "turnout": {
+        "electorate": 1443,
+        "ballots": 843,
+        "valid": 836,
+        "invalid": 7
+      },
+      "originalRowReferences": [
+        {
+          "station": 132,
+          "workbookRow": 138,
+          "pdfPage": 4
+        }
+      ],
+      "codebookLines": [
+        6688,
+        6687
+      ]
+    },
+    {
+      "townNameAsPrinted": "西區",
+      "villageName": "翠岱里",
+      "rawWorkbookVillageLabel": "翠岱",
+      "villageOfficialCode": "10020020054",
+      "ballotVotes": [
+        13,
+        489
+      ],
+      "turnout": {
+        "electorate": 765,
+        "ballots": 508,
+        "valid": 502,
+        "invalid": 6
+      },
+      "originalRowReferences": [
+        {
+          "station": 133,
+          "workbookRow": 139,
+          "pdfPage": 4
+        }
+      ],
+      "codebookLines": [
+        6690,
+        6689
+      ]
+    },
+    {
+      "townNameAsPrinted": "西區",
+      "villageName": "自強里",
+      "rawWorkbookVillageLabel": "自強",
+      "villageOfficialCode": "10020020055",
+      "ballotVotes": [
+        317,
+        735
+      ],
+      "turnout": {
+        "electorate": 2084,
+        "ballots": 1056,
+        "valid": 1052,
+        "invalid": 4
+      },
+      "originalRowReferences": [
+        {
+          "station": 134,
+          "workbookRow": 140,
+          "pdfPage": 4
+        },
+        {
+          "station": 135,
+          "workbookRow": 141,
+          "pdfPage": 4
+        }
+      ],
+      "codebookLines": [
+        6691,
+        6690
+      ]
+    },
+    {
+      "townNameAsPrinted": "西區",
+      "villageName": "導民里",
+      "rawWorkbookVillageLabel": "導民",
+      "villageOfficialCode": "10020020044",
+      "ballotVotes": [
+        331,
+        232
+      ],
+      "turnout": {
+        "electorate": 1239,
+        "ballots": 564,
+        "valid": 563,
+        "invalid": 1
+      },
+      "originalRowReferences": [
+        {
+          "station": 136,
+          "workbookRow": 142,
+          "pdfPage": 4
+        },
+        {
+          "station": 137,
+          "workbookRow": 143,
+          "pdfPage": 4
+        }
+      ],
+      "codebookLines": [
+        6680,
+        6679
+      ]
+    },
+    {
+      "townNameAsPrinted": "西區",
+      "villageName": "垂楊里",
+      "rawWorkbookVillageLabel": "垂楊",
+      "villageOfficialCode": "10020020046",
+      "ballotVotes": [
+        383,
+        380
+      ],
+      "turnout": {
+        "electorate": 1904,
+        "ballots": 766,
+        "valid": 763,
+        "invalid": 3
+      },
+      "originalRowReferences": [
+        {
+          "station": 138,
+          "workbookRow": 144,
+          "pdfPage": 4
+        },
+        {
+          "station": 139,
+          "workbookRow": 145,
+          "pdfPage": 4
+        }
+      ],
+      "codebookLines": [
+        6682,
+        6681
+      ]
+    },
+    {
+      "townNameAsPrinted": "西區",
+      "villageName": "車店里",
+      "rawWorkbookVillageLabel": "車店",
+      "villageOfficialCode": "10020020047",
+      "ballotVotes": [
+        828,
+        998
+      ],
+      "turnout": {
+        "electorate": 4612,
+        "ballots": 1832,
+        "valid": 1826,
+        "invalid": 6
+      },
+      "originalRowReferences": [
+        {
+          "station": 140,
+          "workbookRow": 146,
+          "pdfPage": 4
+        },
+        {
+          "station": 141,
+          "workbookRow": 147,
+          "pdfPage": 4
+        },
+        {
+          "station": 142,
+          "workbookRow": 148,
+          "pdfPage": 4
+        }
+      ],
+      "codebookLines": [
+        6683,
+        6682
+      ]
+    },
+    {
+      "townNameAsPrinted": "西區",
+      "villageName": "福民里",
+      "rawWorkbookVillageLabel": "福民",
+      "villageOfficialCode": "10020020048",
+      "ballotVotes": [
+        842,
+        980
+      ],
+      "turnout": {
+        "electorate": 4409,
+        "ballots": 1829,
+        "valid": 1822,
+        "invalid": 7
+      },
+      "originalRowReferences": [
+        {
+          "station": 143,
+          "workbookRow": 149,
+          "pdfPage": 4
+        },
+        {
+          "station": 144,
+          "workbookRow": 150,
+          "pdfPage": 4
+        },
+        {
+          "station": 145,
+          "workbookRow": 151,
+          "pdfPage": 4
+        }
+      ],
+      "codebookLines": [
+        6684,
+        6683
+      ]
+    },
+    {
+      "townNameAsPrinted": "西區",
+      "villageName": "湖內里",
+      "rawWorkbookVillageLabel": "湖內",
+      "villageOfficialCode": "10020020049",
+      "ballotVotes": [
+        1350,
+        1417
+      ],
+      "turnout": {
+        "electorate": 7110,
+        "ballots": 2777,
+        "valid": 2767,
+        "invalid": 10
+      },
+      "originalRowReferences": [
+        {
+          "station": 146,
+          "workbookRow": 152,
+          "pdfPage": 4
+        },
+        {
+          "station": 147,
+          "workbookRow": 153,
+          "pdfPage": 4
+        },
+        {
+          "station": 148,
+          "workbookRow": 154,
+          "pdfPage": 4
+        },
+        {
+          "station": 149,
+          "workbookRow": 155,
+          "pdfPage": 4
+        },
+        {
+          "station": 150,
+          "workbookRow": 156,
+          "pdfPage": 4
+        },
+        {
+          "station": 151,
+          "workbookRow": 157,
+          "pdfPage": 4
+        }
+      ],
+      "codebookLines": [
+        6685,
+        6684
+      ]
+    },
+    {
+      "townNameAsPrinted": "西區",
+      "villageName": "美源里",
+      "rawWorkbookVillageLabel": "美源",
+      "villageOfficialCode": "10020020050",
+      "ballotVotes": [
+        744,
+        674
+      ],
+      "turnout": {
+        "electorate": 3438,
+        "ballots": 1421,
+        "valid": 1418,
+        "invalid": 3
+      },
+      "originalRowReferences": [
+        {
+          "station": 152,
+          "workbookRow": 158,
+          "pdfPage": 4
+        },
+        {
+          "station": 153,
+          "workbookRow": 159,
+          "pdfPage": 4
+        },
+        {
+          "station": 154,
+          "workbookRow": 160,
+          "pdfPage": 4
+        }
+      ],
+      "codebookLines": [
+        6686,
+        6685
+      ]
+    },
+    {
+      "townNameAsPrinted": "西區",
+      "villageName": "光路里",
+      "rawWorkbookVillageLabel": "光路",
+      "villageOfficialCode": "10020020053",
+      "ballotVotes": [
+        764,
+        961
+      ],
+      "turnout": {
+        "electorate": 4430,
+        "ballots": 1730,
+        "valid": 1725,
+        "invalid": 5
+      },
+      "originalRowReferences": [
+        {
+          "station": 155,
+          "workbookRow": 161,
+          "pdfPage": 4
+        },
+        {
+          "station": 156,
+          "workbookRow": 162,
+          "pdfPage": 4
+        },
+        {
+          "station": 157,
+          "workbookRow": 163,
+          "pdfPage": 5
+        }
+      ],
+      "codebookLines": [
+        6689,
+        6688
+      ]
+    },
+    {
+      "townNameAsPrinted": "西區",
+      "villageName": "育英里",
+      "rawWorkbookVillageLabel": "育英",
+      "villageOfficialCode": "10020020051",
+      "ballotVotes": [
+        480,
+        469
+      ],
+      "turnout": {
+        "electorate": 2176,
+        "ballots": 952,
+        "valid": 949,
+        "invalid": 3
+      },
+      "originalRowReferences": [
+        {
+          "station": 158,
+          "workbookRow": 164,
+          "pdfPage": 5
+        },
+        {
+          "station": 159,
+          "workbookRow": 165,
+          "pdfPage": 5
+        }
+      ],
+      "codebookLines": [
+        6687,
+        6686
+      ]
+    },
+    {
+      "townNameAsPrinted": "西區",
+      "villageName": "培元里",
+      "rawWorkbookVillageLabel": "培元",
+      "villageOfficialCode": "10020020045",
+      "ballotVotes": [
+        232,
+        195
+      ],
+      "turnout": {
+        "electorate": 957,
+        "ballots": 432,
+        "valid": 427,
+        "invalid": 5
+      },
+      "originalRowReferences": [
+        {
+          "station": 160,
+          "workbookRow": 166,
+          "pdfPage": 5
+        }
+      ],
+      "codebookLines": [
+        6681,
+        6680
+      ]
+    },
+    {
+      "townNameAsPrinted": "西區",
+      "villageName": "長安里",
+      "rawWorkbookVillageLabel": "長安",
+      "villageOfficialCode": "10020020004",
+      "ballotVotes": [
+        312,
+        208
+      ],
+      "turnout": {
+        "electorate": 1280,
+        "ballots": 520,
+        "valid": 520,
+        "invalid": 0
+      },
+      "originalRowReferences": [
+        {
+          "station": 161,
+          "workbookRow": 167,
+          "pdfPage": 5
+        }
+      ],
+      "codebookLines": [
+        6640,
+        6639
+      ]
+    },
+    {
+      "townNameAsPrinted": "西區",
+      "villageName": "北榮里",
+      "rawWorkbookVillageLabel": "北榮",
+      "villageOfficialCode": "10020020003",
+      "ballotVotes": [
+        517,
+        346
+      ],
+      "turnout": {
+        "electorate": 2055,
+        "ballots": 868,
+        "valid": 863,
+        "invalid": 5
+      },
+      "originalRowReferences": [
+        {
+          "station": 162,
+          "workbookRow": 168,
+          "pdfPage": 5
+        },
+        {
+          "station": 163,
+          "workbookRow": 169,
+          "pdfPage": 5
+        }
+      ],
+      "codebookLines": [
+        6639,
+        6638
+      ]
+    },
+    {
+      "townNameAsPrinted": "西區",
+      "villageName": "重興里",
+      "rawWorkbookVillageLabel": "重興",
+      "villageOfficialCode": "10020020005",
+      "ballotVotes": [
+        476,
+        322
+      ],
+      "turnout": {
+        "electorate": 2009,
+        "ballots": 807,
+        "valid": 798,
+        "invalid": 9
+      },
+      "originalRowReferences": [
+        {
+          "station": 164,
+          "workbookRow": 170,
+          "pdfPage": 5
+        },
+        {
+          "station": 165,
+          "workbookRow": 171,
+          "pdfPage": 5
+        }
+      ],
+      "codebookLines": [
+        6641,
+        6640
+      ]
+    },
+    {
+      "townNameAsPrinted": "西區",
+      "villageName": "慶昌里",
+      "rawWorkbookVillageLabel": "慶昌",
+      "villageOfficialCode": "10020020007",
+      "ballotVotes": [
+        119,
+        105
+      ],
+      "turnout": {
+        "electorate": 459,
+        "ballots": 227,
+        "valid": 224,
+        "invalid": 3
+      },
+      "originalRowReferences": [
+        {
+          "station": 166,
+          "workbookRow": 172,
+          "pdfPage": 5
+        }
+      ],
+      "codebookLines": [
+        6643,
+        6642
+      ]
+    },
+    {
+      "townNameAsPrinted": "西區",
+      "villageName": "小湖里",
+      "rawWorkbookVillageLabel": "小湖",
+      "villageOfficialCode": "10020020008",
+      "ballotVotes": [
+        186,
+        80
+      ],
+      "turnout": {
+        "electorate": 635,
+        "ballots": 268,
+        "valid": 266,
+        "invalid": 2
+      },
+      "originalRowReferences": [
+        {
+          "station": 167,
+          "workbookRow": 173,
+          "pdfPage": 5
+        }
+      ],
+      "codebookLines": [
+        6644,
+        6643
+      ]
+    },
+    {
+      "townNameAsPrinted": "西區",
+      "villageName": "竹文里",
+      "rawWorkbookVillageLabel": "竹文",
+      "villageOfficialCode": "10020020006",
+      "ballotVotes": [
+        358,
+        259
+      ],
+      "turnout": {
+        "electorate": 1464,
+        "ballots": 622,
+        "valid": 617,
+        "invalid": 5
+      },
+      "originalRowReferences": [
+        {
+          "station": 168,
+          "workbookRow": 174,
+          "pdfPage": 5
+        },
+        {
+          "station": 169,
+          "workbookRow": 175,
+          "pdfPage": 5
+        }
+      ],
+      "codebookLines": [
+        6642,
+        6641
+      ]
+    },
+    {
+      "townNameAsPrinted": "西區",
+      "villageName": "香湖里",
+      "rawWorkbookVillageLabel": "香湖",
+      "villageOfficialCode": "10020020001",
+      "ballotVotes": [
+        303,
+        229
+      ],
+      "turnout": {
+        "electorate": 1350,
+        "ballots": 532,
+        "valid": 532,
+        "invalid": 0
+      },
+      "originalRowReferences": [
+        {
+          "station": 170,
+          "workbookRow": 176,
+          "pdfPage": 5
+        }
+      ],
+      "codebookLines": [
+        6637,
+        6636
+      ]
+    },
+    {
+      "townNameAsPrinted": "西區",
+      "villageName": "湖邊里",
+      "rawWorkbookVillageLabel": "湖邊",
+      "villageOfficialCode": "10020020002",
+      "ballotVotes": [
+        417,
+        329
+      ],
+      "turnout": {
+        "electorate": 1860,
+        "ballots": 747,
+        "valid": 746,
+        "invalid": 1
+      },
+      "originalRowReferences": [
+        {
+          "station": 171,
+          "workbookRow": 177,
+          "pdfPage": 5
+        },
+        {
+          "station": 172,
+          "workbookRow": 178,
+          "pdfPage": 5
+        }
+      ],
+      "codebookLines": [
+        6638,
+        6637
+      ]
+    },
+    {
+      "townNameAsPrinted": "西區",
+      "villageName": "竹圍里",
+      "rawWorkbookVillageLabel": "竹圍",
+      "villageOfficialCode": "10020020009",
+      "ballotVotes": [
+        884,
+        751
+      ],
+      "turnout": {
+        "electorate": 4062,
+        "ballots": 1642,
+        "valid": 1635,
+        "invalid": 7
+      },
+      "originalRowReferences": [
+        {
+          "station": 173,
+          "workbookRow": 179,
+          "pdfPage": 5
+        },
+        {
+          "station": 174,
+          "workbookRow": 180,
+          "pdfPage": 5
+        },
+        {
+          "station": 175,
+          "workbookRow": 181,
+          "pdfPage": 5
+        },
+        {
+          "station": 176,
+          "workbookRow": 182,
+          "pdfPage": 5
+        }
+      ],
+      "codebookLines": [
+        6645,
+        6644
+      ]
+    },
+    {
+      "townNameAsPrinted": "西區",
+      "villageName": "保安里",
+      "rawWorkbookVillageLabel": "保安",
+      "villageOfficialCode": "10020020011",
+      "ballotVotes": [
+        1834,
+        1682
+      ],
+      "turnout": {
+        "electorate": 9029,
+        "ballots": 3530,
+        "valid": 3516,
+        "invalid": 14
+      },
+      "originalRowReferences": [
+        {
+          "station": 177,
+          "workbookRow": 183,
+          "pdfPage": 5
+        },
+        {
+          "station": 178,
+          "workbookRow": 184,
+          "pdfPage": 5
+        },
+        {
+          "station": 179,
+          "workbookRow": 185,
+          "pdfPage": 5
+        },
+        {
+          "station": 180,
+          "workbookRow": 186,
+          "pdfPage": 5
+        },
+        {
+          "station": 181,
+          "workbookRow": 187,
+          "pdfPage": 5
+        },
+        {
+          "station": 182,
+          "workbookRow": 188,
+          "pdfPage": 5
+        }
+      ],
+      "codebookLines": [
+        6647,
+        6646
+      ]
+    },
+    {
+      "townNameAsPrinted": "西區",
+      "villageName": "新厝里",
+      "rawWorkbookVillageLabel": "新厝",
+      "villageOfficialCode": "10020020010",
+      "ballotVotes": [
+        866,
+        556
+      ],
+      "turnout": {
+        "electorate": 3476,
+        "ballots": 1430,
+        "valid": 1422,
+        "invalid": 8
+      },
+      "originalRowReferences": [
+        {
+          "station": 183,
+          "workbookRow": 189,
+          "pdfPage": 5
+        },
+        {
+          "station": 184,
+          "workbookRow": 190,
+          "pdfPage": 5
+        },
+        {
+          "station": 185,
+          "workbookRow": 191,
+          "pdfPage": 5
+        }
+      ],
+      "codebookLines": [
+        6646,
+        6645
+      ]
+    },
+    {
+      "townNameAsPrinted": "西區",
+      "villageName": "北湖里",
+      "rawWorkbookVillageLabel": "北湖",
+      "villageOfficialCode": "10020020012",
+      "ballotVotes": [
+        482,
+        456
+      ],
+      "turnout": {
+        "electorate": 2413,
+        "ballots": 940,
+        "valid": 938,
+        "invalid": 2
+      },
+      "originalRowReferences": [
+        {
+          "station": 186,
+          "workbookRow": 192,
+          "pdfPage": 5
+        },
+        {
+          "station": 187,
+          "workbookRow": 193,
+          "pdfPage": 5
+        }
+      ],
+      "codebookLines": [
+        6648,
+        6647
+      ]
+    },
+    {
+      "townNameAsPrinted": "西區",
+      "villageName": "下埤里",
+      "rawWorkbookVillageLabel": "下埤",
+      "villageOfficialCode": "10020020013",
+      "ballotVotes": [
+        254,
+        202
+      ],
+      "turnout": {
+        "electorate": 1274,
+        "ballots": 459,
+        "valid": 456,
+        "invalid": 3
+      },
+      "originalRowReferences": [
+        {
+          "station": 188,
+          "workbookRow": 194,
+          "pdfPage": 5
+        }
+      ],
+      "codebookLines": [
+        6649,
+        6648
+      ]
+    },
+    {
+      "townNameAsPrinted": "西區",
+      "villageName": "竹村里",
+      "rawWorkbookVillageLabel": "竹村",
+      "villageOfficialCode": "10020020014",
+      "ballotVotes": [
+        218,
+        159
+      ],
+      "turnout": {
+        "electorate": 898,
+        "ballots": 378,
+        "valid": 377,
+        "invalid": 1
+      },
+      "originalRowReferences": [
+        {
+          "station": 189,
+          "workbookRow": 195,
+          "pdfPage": 5
+        }
+      ],
+      "codebookLines": [
+        6650,
+        6649
+      ]
+    }
+  ]
+}
