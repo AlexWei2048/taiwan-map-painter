@@ -532,13 +532,16 @@ test('2023 Taipei district 3 displays official village tabulations without a vil
  assert.equal(await block.locator('tbody tr').count(),20);
 });
 
-test('Official Form 8 grouped village results preserve Taichung and Chiayi district scopes',{timeout:65000},async t=>{
+test('Official Form 8 grouped village results preserve five district scopes',{timeout:100000},async t=>{
  const executablePath=process.env.ISLAND_TEST_CHROMIUM||undefined;
  const browser=await chromium.launch({headless:true,executablePath,args:executablePath?['--no-sandbox']:[]});t.after(()=>browser.close());
  const page=await browser.newPage({viewport:{width:390,height:860}});
  for(const [year,contest,count,town,townCount] of [
   [2013,'by:legislative:2013-01-26:台中市:2',92,'大里區',2],
   [2010,'by:legislative:2010-02-27:嘉義县:2',178,'大埔鄉',5],
+  [2015,'by:legislative:2015-02-07:南投县:2',142,'南投市',34],
+  [2015,'by:legislative:2015-02-07:台中市:6',72,'中區',8],
+  [2015,'by:legislative:2015-02-07:彰化县:4',164,'二水鄉',17],
  ]){
   await page.goto(base+'#/history/legislative/'+year+'?level=district&nature=by-election&byContest='+encodeURIComponent(contest));
   const block=page.locator('#byElectionPrintedVillageReturns');
