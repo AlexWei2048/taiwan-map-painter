@@ -394,6 +394,8 @@
  }
  // Election and source version are explicit; no name-only reuse across contests.
  const villageReferenceCases=Object.freeze({
+  "by:legislative:2009-09-26:云林县:2": Object.freeze({"county":"10009","date":"2009-09-26","version":"2011 年 12 月版","count":178,"returns":"assets/historical-by-election-returns/2009-yunlin-d2-village-results.json","file":"assets/by-election-village-reference/2011-10012/10009.json","sha256":"c38e3010c14bca5347ce2964b057e6f92b4a77d6aa0718105efc335b51f9501c","sourceLabel":"内政部统计地理资讯平台","sourceUrl":"https://segis.moi.gov.tw/STATCloud/ViewDetail?messageid=4482"}),
+  "by:legislative:2010-02-27:嘉義县:2": Object.freeze({"county":"10010","date":"2010-02-27","version":"2011 年 12 月版","count":178,"returns":"assets/historical-by-election-returns/2010-chiayi-d2-village-results.json","file":"assets/by-election-village-reference/2011-10012/10010.json","sha256":"d4e9abf2252c824d6a4c4fb813d623bb94e21888926a4472e8f7a8f45b4c2792","sourceLabel":"内政部统计地理资讯平台","sourceUrl":"https://segis.moi.gov.tw/STATCloud/ViewDetail?messageid=4482"}),
   "by:legislative:2013-01-26:台中市:2": Object.freeze({"county":"66000","date":"2013-01-26","version":"2011 年 12 月版","count":92,"returns":"assets/historical-by-election-returns/2013-taichung-d2-village-results.json","file":"assets/by-election-village-reference/2011-10012/66000.json","sha256":"245f249580007514ae4040a9e4e03fc14cd0602091fe53b42b49628ca563ed6c","sourceLabel":"内政部统计地理资讯平台","sourceUrl":"https://segis.moi.gov.tw/STATCloud/ViewDetail?messageid=4482"}),
   "by:legislative:2011-03-05:台南市:4": Object.freeze({"county":"67000","date":"2011-03-05","version":"2011 年 12 月版","count":99,"returns":"assets/historical-by-election-returns/2011-tainan-d4-village-results.json","file":"assets/by-election-village-reference/2011-10012/67000.json","sha256":"6f1292e78daffc900fe773fba6a8fd2701f30ff54fa4f28269c4b1d421b4faa4","sourceLabel":"内政部统计地理资讯平台","sourceUrl":"https://segis.moi.gov.tw/STATCloud/ViewDetail?messageid=4482"}),
   "by:legislative:2011-03-05:高雄市:4": Object.freeze({"county":"64000","date":"2011-03-05","version":"2011 年 12 月版","count":72,"returns":"assets/historical-by-election-returns/2011-kaohsiung-d4-village-results.json","file":"assets/by-election-village-reference/2011-10012/64000.json","sha256":"286ebf90ced047ab3420304ebd0da067cae91f218abc8152a88e78547bc541f3","sourceLabel":"内政部统计地理资讯平台","sourceUrl":"https://segis.moi.gov.tw/STATCloud/ViewDetail?messageid=4482"}),
@@ -440,7 +442,7 @@
   }
   return byKey.size?null:result;
  }
- const combinedVillageCounts=Object.freeze({'by:legislative:2010-02-27:花蓮县:all':3,'by:legislative:2015-02-07:苗栗县:2':1,'by:legislative:2015-02-07:屏东县:3':6});
+ const combinedVillageCounts=Object.freeze({'by:legislative:2010-02-27:花蓮县:all':3,'by:legislative:2015-02-07:苗栗县:2':1,'by:legislative:2015-02-07:屏东县:3':6,'by:legislative:2009-12-05:南投县:1':1});
  function combinedVillageCount(id){return Object.hasOwn(combinedVillageCounts,id)?combinedVillageCounts[id]:0}
  function combinedVillageCase(pack,c){
   const count=combinedVillageCount(c?.id),d=pack?.cases?.[c?.id];

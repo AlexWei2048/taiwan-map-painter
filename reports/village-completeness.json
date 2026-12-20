@@ -430103,11 +430103,11 @@
       "missing": 147,
       "partial": 28
     },
-    "byElectionReferenceMaps": 14,
-    "byElectionReferenceUnits": 1437,
-    "byElectionCombinedVillageUnits": 10,
-    "byElectionCombinedVillageVoteCells": 36,
-    "byElectionCombinedVillageStatisticsFields": 40,
+    "byElectionReferenceMaps": 16,
+    "byElectionReferenceUnits": 1793,
+    "byElectionCombinedVillageUnits": 11,
+    "byElectionCombinedVillageVoteCells": 38,
+    "byElectionCombinedVillageStatisticsFields": 44,
     "parentChecks": 48935,
     "mappedStations": 196307,
     "referenceMatches": 88496,
@@ -430145,6 +430145,24 @@
     "council2026PrintedScopeResolvedGroups": 8
   },
   "byElectionReferenceMaps": [
+    {
+      "contestId": "by:legislative:2009-09-26:云林县:2",
+      "date": "2009-09-26",
+      "file": "assets/by-election-village-reference/2011-10012/10009.json",
+      "dataFile": "assets/historical-by-election-returns/2009-yunlin-d2-village-results.json",
+      "version": "2011 年 12 月版",
+      "referenceUnits": 178,
+      "exactElectionDayBoundary": false
+    },
+    {
+      "contestId": "by:legislative:2010-02-27:嘉義县:2",
+      "date": "2010-02-27",
+      "file": "assets/by-election-village-reference/2011-10012/10010.json",
+      "dataFile": "assets/historical-by-election-returns/2010-chiayi-d2-village-results.json",
+      "version": "2011 年 12 月版",
+      "referenceUnits": 178,
+      "exactElectionDayBoundary": false
+    },
     {
       "contestId": "by:legislative:2013-01-26:台中市:2",
       "date": "2013-01-26",
@@ -430300,6 +430318,16 @@
       "units": 6,
       "voteCells": 24,
       "statisticsFields": 24,
+      "grain": "original_combined_village_units_not_individual",
+      "mapRenderable": false
+    },
+    {
+      "contestId": "by:legislative:2009-12-05:南投县:1",
+      "date": "2009-12-05",
+      "file": "assets/by-election-combined-village-returns.json",
+      "units": 1,
+      "voteCells": 2,
+      "statisticsFields": 4,
       "grain": "original_combined_village_units_not_individual",
       "mapRenderable": false
     }

@@ -1,12 +1,13 @@
 const t=require('node:test'),a=require('node:assert/strict');
 const C=require('../history-by-election-core.js'),pack=require('../assets/by-election-combined-village-returns.json'),manifest=require('../assets/history-by-elections.json');
 const F='by:legislative:2010-02-27:花蓮县:all',M='by:legislative:2015-02-07:苗栗县:2',P='by:legislative:2015-02-07:屏东县:3';
+const N='by:legislative:2009-12-05:南投县:1';
 const get=id=>manifest.contests.find(x=>x.id===id);
-t('only the three audited elections get separately labelled original combined returns',()=>{
- const v=[F,M,P].map(id=>C.combinedVillageCase(pack,get(id)));
- a.deepEqual(v.map(c=>c.groups.length),[3,1,6]);
- a.equal(v.flatMap(c=>c.groups).reduce((n,g)=>n+g.ballotVotes.length,0),36);
- a.equal(v.flatMap(c=>c.groups).reduce((n,g)=>n+Object.keys(g.turnout).length,0),40);
+t('only the four audited elections get separately labelled original combined returns',()=>{
+ const v=[F,M,P,N].map(id=>C.combinedVillageCase(pack,get(id)));
+ a.deepEqual(v.map(c=>c.groups.length),[3,1,6,1]);
+ a.equal(v.flatMap(c=>c.groups).reduce((n,g)=>n+g.ballotVotes.length,0),38);
+ a.equal(v.flatMap(c=>c.groups).reduce((n,g)=>n+Object.keys(g.turnout).length,0),44);
  a.equal(v[0].groups[0].printedGroup,'民主里、民治里');
  a.equal(C.combinedVillageCase(pack,get('by:legislative:2015-02-07:彰化县:4')),null);
  a.equal(C.combinedVillageCase(pack,{...get(M),date:'2015-02-08'}),null);
@@ -22,5 +23,14 @@ t('combined results replay against formal Form 8 archives, without overlapping a
  const {audit}=require('../scripts/by-election-combined-village-audit.cjs');
  const read=f=>require('../'+f);
  const rows=audit(read,manifest);
- a.deepEqual(rows.map(x=>[x.units,x.voteCells,x.statisticsFields,x.mapRenderable]),[[3,9,12,false],[1,3,4,false],[6,24,24,false]]);
+ a.deepEqual(rows.map(x=>[x.units,x.voteCells,x.statisticsFields,x.mapRenderable]),[[3,9,12,false],[1,3,4,false],[6,24,24,false],[1,2,4,false]]);
+});
+
+t('Nantou station 326 stays one official multi-village group separate from 117 partial village returns',()=>{
+ const g=C.combinedVillageCase(pack,get(N))?.groups[0];
+ a.deepEqual([g?.printedGroup,g?.stations,g?.ballotVotes,g?.turnout],['共和村、新城村',['326'],[194,160],{valid:354,invalid:15,ballots:369,electorate:536}]);
+ a.equal(C.villageReference(N),null);
+ const d=require('../assets/historical-by-election-returns/2009-nantou-d1-village-results.json');
+ a.equal(d.units.length,117);
+ a.ok(d.units.every(r=>r.originalRowReferences.every(s=>s.id!=='326')));
 });

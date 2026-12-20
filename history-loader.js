@@ -148,7 +148,7 @@
  Object.assign(versions,{'history-village-core.js':'20261219-datong-result-scope1','history-villages.js':'20261219-datong-result-scope1','history-observation-ui.js':'20261219-datong-result-scope1'});
  Object.assign(versions,{'history-core.js':'20261219-datong-notice-snapshot1','history-coverage.js':'20261220-election-levels2'});
  Object.assign(versions,{'history-village-core.js':'20261220-east-reference1','history-villages.js':'20261220-east-reference1'});
- Object.assign(versions,{'history-by-election-core.js':'20261220-reference-combined','history-by-election-ui.js':'20261220-reference-combined','history-by-election.css':'20261220-reference-combined'});
+ Object.assign(versions,{'history-by-election-core.js':'20261220-reference-2009-2010','history-by-election-ui.js':'20261220-reference-2009-2010','history-by-election.css':'20261220-reference-2009-2010'});
  function createHistoryLoader({loadStyle,loadScript,getView,getCandidates=()=>null,preloadScripts=()=>{},getByElectionCore=()=>null,fetchByElection=(url,options)=>globalThis.fetch(url,options)}){
   let pending=null,trendPending=null,candidatePending=null,byPending=null,byCorePending=null,byDataPending=null;
   function load(){
