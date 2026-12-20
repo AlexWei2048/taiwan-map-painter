@@ -666,6 +666,27 @@ test('Four archival Form 8 cases render exact tables and township filters',{time
  }
 });
 
+test('Daan and Zhongli by-election reference shapes honor both historical legal scopes',{timeout:85000},async t=>{
+ const browser=await chromium.launch({headless:true});t.after(()=>browser.close());
+ const page=await browser.newPage({viewport:{width:390,height:860}}),err=[];
+ page.on('pageerror',e=>err.push(e.message));
+ for(const [year,id,count,name] of [
+  [2009,'by:legislative:2009-03-28:台北市:6',53,/德安里/],
+  [2010,'by:legislative:2010-02-27:桃園县:3',73,/石[頭头]里/]
+ ]){
+  await page.goto(base+'#/history/legislative/'+year+'?level=district&nature=by-election&byContest='+encodeURIComponent(id));
+  await page.reload();
+  const b=page.locator('#byElectionPrintedVillageReturns');
+  await b.locator('summary').click();
+  await b.locator('[data-reference-village]').nth(count-1).waitFor();
+  assert.equal(await b.locator('[data-reference-village]').count(),count);
+  assert.equal(await b.locator('tbody tr').count(),count);
+  assert.match(await b.textContent(),name,id);
+  assert.match(await b.textContent(),/非投票日法定界线/);
+ }
+ assert.deepEqual(err,[]);
+});
+
 test('Partial official village results do not claim all villages or map coverage',{timeout:90000},async t=>{
  const browser=await chromium.launch({headless:true});t.after(()=>browser.close());
  const page=await browser.newPage(),errors=[];
@@ -677,7 +698,7 @@ test('Partial official village results do not claim all villages or map coverage
  await page.locator('#byElectionTitle').filter({hasText:'县市长补选'}).waitFor();
  await page.locator('#historyOffice').selectOption('legislative');
  await page.locator('#byElectionTitle').filter({hasText:'立法机构民代补选'}).waitFor();
- for(const [year,id,count] of [['2009','by:legislative:2009-12-05:南投县:1',117],['2010','by:legislative:2010-02-27:花蓮县:all',171],['2015','by:legislative:2015-02-07:苗栗县:2',140],['2015','by:legislative:2015-02-07:屏东县:3',148],['2010','by:legislative:2010-02-27:新竹县:all',153]]){
+ for(const [year,id,count] of [['2009','by:legislative:2009-12-05:南投县:1',117],['2010','by:legislative:2010-02-27:花蓮县:all',171],['2015','by:legislative:2015-02-07:苗栗县:2',140],['2015','by:legislative:2015-02-07:屏东县:3',148],['2010','by:legislative:2010-02-27:新竹县:all',184]]){
   await page.locator('#byElectionYear').selectOption(year);
   await page.locator('#byElectionContest').selectOption(id);
   const panel=page.locator('#byElectionPrintedVillageReturns');
