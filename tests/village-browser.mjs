@@ -941,13 +941,15 @@ test('Majia historical dispute retains returns without coloring either disputed 
  }
 });
 
-test('Taitung 2026 Indigenous council village results are table-only in both ballot types',{timeout:70000},async t=>{
+test('Taitung 2026 Indigenous council village results color screened reference polygons only',{timeout:70000},async t=>{
  await Promise.all(['plains','mountain'].map(async(ballot,i)=>{
   const p=await page(t,route('council',2026,'台东县',ballot),i?{width:412,height:915}:{width:1440,height:950});
   const found=p.locator('#villageResultsSection tbody tr');
-  await found.first().waitFor();assert.ok(await found.count()>0);
+  await found.first().waitFor(); assert.ok(await found.count()>0);
   assert.equal(await p.locator('#villageBallot').inputValue(),ballot);
-  assert.equal(await p.locator('#villageMap path[data-unit]').count(),0);
-  assert.match(await p.locator('#villageResultsSection').innerText(),/台东县/);
+  await p.waitForFunction(()=>document.querySelectorAll('#villageMap path[data-unit]').length===119);
+  const paths=await p.locator('#villageMap path[data-unit]').evaluateAll(xs=>xs.map(x=>x.dataset.unit));
+  assert.ok(!paths.some(x=>/美農村|北源村|華源村/.test(x)));
+  assert.match(await p.locator('#villageMap').getAttribute('aria-label'),/参考地图/);
  }));
 });
