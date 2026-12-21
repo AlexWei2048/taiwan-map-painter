@@ -1,0 +1,52 @@
+{
+  "state": "boundary_evidence_hold_not_rendered",
+  "electionDate": "2018-11-24",
+  "earlierSnapshot": "SEGIS 10709",
+  "laterSnapshot": "2018-11-30",
+  "authoritativeReleaseDate": "2018-12-25",
+  "notice": "https://www.nlsc.gov.tw/NLSC_Content.aspx?n=11987&s=184486&sms=11699",
+  "knownLaterEditionChanges": [
+    "新屋區",
+    "觀音區",
+    "頭洲里",
+    "富源里"
+  ],
+  "timing": "Attachment filename denotes snapshot date; body does not state legal effective date.",
+  "idMatch": 504,
+  "exactNames": 502,
+  "nameHolds": [
+    {
+      "id": "68000110-020",
+      "official": "槺榔里",
+      "archived": "?榔里"
+    },
+    {
+      "id": "68000060-011",
+      "official": "菓林里",
+      "archived": "?林里"
+    }
+  ],
+  "sampleComparison": {
+    "crs": "EPSG:3826",
+    "fingerprintMethod": "same area/intersection",
+    "samples": [
+      {
+        "id": "68000110005",
+        "name": "頭洲里",
+        "earlierSqM": 4345524.224,
+        "laterSqM": 4335007.883,
+        "overlapSqM": 4310900.292,
+        "iou": 0.98655916
+      },
+      {
+        "id": "68000120015",
+        "name": "富源里",
+        "earlierSqM": 3505605.738,
+        "laterSqM": 3570244.952,
+        "overlapSqM": 3452324.794,
+        "iou": 0.9527529
+      }
+    ]
+  },
+  "limitation": "Simplification may cause some displacement. No licensed exact pre-election vector and no election-date legal equivalence proven. Do not backdate later edition."
+}
