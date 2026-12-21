@@ -118,6 +118,42 @@ function reconcile(s){
    }
   }
  }
+ if(s.year===2016&&s.electionDate==='2016-01-16'&&s.office==='legislative'&&s.ballot==='regional'&&s.historicalReferenceScope?.version==='atlas-10412-local-2016'){
+  const p=read('assets/history-legislative-2016.json',x=>JSON.parse(fs.readFileSync(x)));
+  const q=read('assets/history-legislative-turnout-2016.json',x=>JSON.parse(fs.readFileSync(x))).ballots.regional;
+  const c=s.county,formal=p.candidacies.filter(a=>a.contest_id.startsWith('legislative:2016:regional:'+c+':'));
+  const towns=q.town[c],districts=q.district[c],byId=new Map(s.candidates.map(a=>[a.id,a]));
+  const st=['registered_voters','ballots_cast','valid_votes','invalid_votes'];
+  if(!towns||!districts||byId.size!==formal.length||formal.some(a=>!byId.has(a.candidacy_id)))
+   return {checks,issues:[...issues,{scope:c,field:'cec2016_regional_roster',state:'conflict'}]};
+  const all=p.rows.filter(r=>r.type==='legislative'&&r.electorate==='regional'&&r.county===c);
+  for(const u of s.units){
+   const expected=s.candidates.filter(a=>a.districtCode===u.districtCode);
+   if(!Object.hasOwn(towns,u.town)||!expected.length||u.votes.length!==expected.length||u.votes.some(([id])=>byId.get(id)?.districtCode!==u.districtCode))
+    issues.push({scope:u.id,field:'cec2016_regional_ballot_scope',state:'conflict'});
+  }
+  for(const [d,profile] of Object.entries(districts)){
+   const code=d.padStart(2,'0'),name=c+'第'+code+'选区',units=s.units.filter(u=>u.districtCode===code),rows=all.filter(r=>r.level==='district'&&r.district===name);
+   if(!units.length||rows.length!==s.candidates.filter(a=>a.districtCode===code).length)
+    issues.push({scope:name,field:'cec2016_regional_district_scope',state:'conflict'});
+   record(name,units,Object.fromEntries(st.map((k,i)=>[k,profile[i]])),Object.fromEntries(rows.map(r=>[r.number,r.votes])));
+  }
+  for(const [town,profile] of Object.entries(towns)){
+   const units=s.units.filter(u=>u.town===town);
+   if(!units.length)issues.push({scope:town,field:'cec2016_regional_town_scope',state:'conflict'});
+   record(town,units,Object.fromEntries(st.map((k,i)=>[k,profile[i]])),null);
+   for(const [d,dus] of Object.entries(Object.groupBy(units,u=>u.districtCode))){
+    const name=c+'第'+d+'选区',rows=all.filter(r=>r.level==='town'&&r.town===town&&r.district===name);
+    const tally=new Map();
+    for(const u of dus)for(const [id,votes] of u.votes)tally.set(candidates.get(id),(tally.get(candidates.get(id))??0)+votes);
+    if(rows.length!==s.candidates.filter(a=>a.districtCode===d).length||new Set(rows.map(x=>x.number)).size!==rows.length)
+     issues.push({scope:town+':'+d,field:'cec2016_regional_town_district_roster',state:'conflict'});
+    for(const r of rows)if(tally.get(r.number)!==r.votes)issues.push({scope:town+':'+d,field:'votes:'+r.number,state:'conflict',actual:tally.get(r.number)??null,expected:r.votes});else checks++;
+   }
+  }
+  record(c,s.units,Object.fromEntries(st.map((k,i)=>[k,q.county[c][i]])),null);
+  return {checks,issues};
+ }
  if(s.year===2016&&s.electionDate==='2016-01-16'&&s.office==='legislative'&&s.ballot==='party'&&s.provenance?.some(x=>x.delivery==='official_structured_village_as_published'&&x.sha256==='147cf3cec1180a307ade3c13e5e1ff5af76f658ad59c64a15e30e98938eac51f')){
   const p=read('assets/history-legislative-2016.json',x=>JSON.parse(fs.readFileSync(x)));
   const q=read('assets/history-legislative-turnout-2016.json',x=>JSON.parse(fs.readFileSync(x))).ballots.party;
