@@ -1,0 +1,24 @@
+const test=require('node:test'),a=require('node:assert/strict');
+const C=require('../history-village-core.js'),R=require('../scripts/village-reconciliation.cjs');
+const m=require('../assets/village-elections/manifest.json'),g=require('../assets/village-geography.json');
+const get=p=>require('../'+p);
+for(const [b,n] of [['plains',10],['mountain',11]])test('2020 '+b+' retains source reporting scope and never colors Chiayi cross-village totals',()=>{
+ const d=m.datasets.find(x=>x.id==='2020-legislative-'+b);
+ a.equal(d.counties.length,22,'county table availability across all 22 counties');
+ a.equal(d.unitCount,7653);
+ const city=get(d.counties.find(e=>e.code==='10020').file);
+ a.deepEqual(city.units.map(u=>[u.unitType,u.sourceCode,u.votes.length]),[['unresolved',null,n],['unresolved',null,n]]);
+ a.equal(C.shardGeometrySelection(g,city).status,'boundary_pending');
+ a.equal(C.shardReferenceMatches(city,[]).size,0);
+ a.deepEqual(C.validate(city),[]);
+ a.deepEqual(R.reconcile(city).issues,[]);
+ const t=get(d.counties.find(e=>e.code==='10014').file),plan=C.shardGeometrySelection(g,t),matches=C.shardReferenceMatches(t,plan.files.flatMap(get));
+ a.equal(plan.exactElectionDayBoundary,false);
+ a.equal(matches.size,132);
+ a.equal(t.units.filter(u=>matches.has(u.id)&&u.statistics.valid_votes===0).length,b==='plains'?0:4);
+ const taipei=get(d.counties.find(e=>e.code==='63000').file), taipeiPlan=C.shardGeometrySelection(g,taipei);
+ const taipeiMatches=C.shardReferenceMatches(taipei,taipeiPlan.files.flatMap(get));
+ a.equal(taipeiMatches.size,454);
+ a.equal(taipei.units.filter(u=>taipeiMatches.has(u.id)&&u.statistics.valid_votes===0).length,b==='plains'?11:21);
+ a.ok(t.units.filter(u=>u.unitType==='combined').every(u=>!matches.has(u.id)));
+});
