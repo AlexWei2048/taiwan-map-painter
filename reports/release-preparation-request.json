@@ -1,15 +1,13 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "20261221-yunlin-indigenous-village-intake",
-  "release": "release/20261221-yunlin-indigenous-village-intake",
-  "base": "0747fbaac1439c9279d2696a975ba0b0f42fc279",
+  "reviewRevision": "20261221-yunlin-live-village-cache",
+  "release": "release/20261221-yunlin-live-village-cache",
+  "base": "cc6af4719531f9b630c8aa4a1e090e3f39aa226c",
   "acceptedCandidates": [
-    "b76be222e8f037fb1be1d999ca4ecf37de9f3903"
+    "268b5005b6861c2aa8e383c8d9ad50044a91a29a"
   ],
   "remaining": [
-    "复用#873候选与正式逐所表。已核验平地162、山地139互斥完整单村，1042票格、1204核心统计字段，县级保留134/164票未分配。不得删除剩余村里任务或记录完整。",
-    "301个乡镇/村里代码核对通过，用2026-11-26参考图资，不认定投票日法定边界。富里暂不接入。",
-    "仅此发布分支；验收与线上核验通过后才计实际入库，无研究PR结案。",
-    "#873 两个原印合报组按原编号与成员逐一排除于正式村里分片，拟纳入看板仅为候选。"
+    "Cache-only correction after #1220; no election values or geometry changed. Verify actual live browser both ballot map paths after exact gates and Pages.",
+    "Regenerate standard audits in the unique release branch; no research PR closures requested."
   ]
 }
