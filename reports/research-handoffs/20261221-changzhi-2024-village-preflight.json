@@ -383,7 +383,7 @@
         "valid": 978,
         "invalid": 9
       },
-      "referenceCodeCandidate": null
+      "referenceCodeCandidate": "10013060001"
     },
     {
       "name": "新潭村",
@@ -404,7 +404,7 @@
         "valid": 1351,
         "invalid": 8
       },
-      "referenceCodeCandidate": null
+      "referenceCodeCandidate": "10013060002"
     },
     {
       "name": "潭頭村",
@@ -424,7 +424,7 @@
         "valid": 768,
         "invalid": 8
       },
-      "referenceCodeCandidate": null
+      "referenceCodeCandidate": "10013060003"
     },
     {
       "name": "香楊村",
@@ -445,7 +445,7 @@
         "valid": 775,
         "invalid": 1
       },
-      "referenceCodeCandidate": null
+      "referenceCodeCandidate": "10013060004"
     },
     {
       "name": "長興村",
@@ -464,7 +464,7 @@
         "valid": 391,
         "invalid": 1
       },
-      "referenceCodeCandidate": null
+      "referenceCodeCandidate": "10013060005"
     },
     {
       "name": "崙上村",
@@ -483,7 +483,7 @@
         "valid": 634,
         "invalid": 9
       },
-      "referenceCodeCandidate": null
+      "referenceCodeCandidate": "10013060009"
     },
     {
       "name": "德榮村",
@@ -502,7 +502,7 @@
         "valid": 469,
         "invalid": 5
       },
-      "referenceCodeCandidate": null
+      "referenceCodeCandidate": "10013060010"
     },
     {
       "name": "德和村",
@@ -521,7 +521,7 @@
         "valid": 186,
         "invalid": 5
       },
-      "referenceCodeCandidate": null
+      "referenceCodeCandidate": "10013060011"
     },
     {
       "name": "復興村",
@@ -540,7 +540,7 @@
         "valid": 590,
         "invalid": 6
       },
-      "referenceCodeCandidate": null
+      "referenceCodeCandidate": "10013060008"
     },
     {
       "name": "德成村",
@@ -559,7 +559,7 @@
         "valid": 376,
         "invalid": 2
       },
-      "referenceCodeCandidate": null
+      "referenceCodeCandidate": "10013060006"
     },
     {
       "name": "德協村",
@@ -578,7 +578,7 @@
         "valid": 446,
         "invalid": 4
       },
-      "referenceCodeCandidate": null
+      "referenceCodeCandidate": "10013060007"
     },
     {
       "name": "繁昌村",
@@ -598,7 +598,7 @@
         "valid": 856,
         "invalid": 8
       },
-      "referenceCodeCandidate": null
+      "referenceCodeCandidate": "10013060013"
     },
     {
       "name": "繁榮村",
@@ -617,7 +617,7 @@
         "valid": 574,
         "invalid": 3
       },
-      "referenceCodeCandidate": null
+      "referenceCodeCandidate": "10013060014"
     },
     {
       "name": "繁隆村",
@@ -636,7 +636,7 @@
         "valid": 501,
         "invalid": 2
       },
-      "referenceCodeCandidate": null
+      "referenceCodeCandidate": "10013060015"
     },
     {
       "name": "繁華村",
@@ -656,7 +656,7 @@
         "valid": 1035,
         "invalid": 8
       },
-      "referenceCodeCandidate": null
+      "referenceCodeCandidate": "10013060012"
     },
     {
       "name": "榮華村",
@@ -675,7 +675,7 @@
         "valid": 276,
         "invalid": 0
       },
-      "referenceCodeCandidate": null
+      "referenceCodeCandidate": "10013060016"
     }
   ],
   "townshipControl": {
@@ -684,5 +684,14 @@
     "valid": 10206,
     "invalid": 79
   },
-  "completion": "verification candidate only; fetch exact bytes, check printed rows independently, validate dated map topology and election-day scope before publication"
+  "completion": "verification candidate only; fetch exact bytes, check printed rows independently, validate dated map topology and election-day scope before publication",
+  "referenceGeometry": {
+    "source": "assets/village-history/2022-11-18/10013.json",
+    "versionDate": "2022-11-18",
+    "matching": "同乡镇码10013060：当届原印繁体村名对照正式村里名称双字段，再按唯一简体名称连至历史参考层",
+    "renderMatches": 16,
+    "geosValid": 16,
+    "positiveAreaPairs": 0,
+    "exactElectionDayBoundary": false
+  }
 }
