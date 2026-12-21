@@ -59,7 +59,7 @@ function evaluate(s,total,tasks,errors,review){
  if(Object.values(status).includes('conflict'))state='conflict';
  else if(expectedVillages&&Object.values(status).every(v=>v==='recorded'||v==='na'))state='recorded';
  else if(expectedVillages&&expectedVillages!==n)state='partial';
- if(s.coverage?.status==='partial'&&/^yl873_(plains|mountain)_verified_partial_villages$/.test(s.coverageScope||'')&&state!=='conflict'){
+ if(s.coverage?.status==='partial'&&/^(?:yl873|hc811)_(plains|mountain)_verified_partial_villages$/.test(s.coverageScope||'')&&state!=='conflict'){
   state='partial';
   status.votes=status.statistics='partial_verified';
   status.roster='partial';
@@ -373,6 +373,17 @@ function publish(read,save,report,tasks,recorded,summary){
     r.reportingArchiveRowsIncludedInFormal=0;
     r.reportingArchiveOnlyRows=g.rows;
     r.reportingArchiveStatisticsAlreadyPublished=0;
+   }
+   else if(r.countyCode==='10004'&&['plains','mountain'].includes(r.ballot)&&read(r.file).coverageScope==='hc811_'+r.ballot+'_verified_partial_villages'){
+    const spec=require('./council-reporting-hsinchu-811-amendment-intake.cjs');
+    const checked=spec.activeArchive(read,read(r.file),g.file);
+    r.reportingArchiveRowsIncludedInFormal=checked.linked;
+    r.reportingArchiveOnlyRows=checked.archiveOnly;
+    r.reportingArchiveStatisticsAlreadyPublished=checked.linked*4;
+    r.archivedStandaloneRowsPromoted=r.ballot==='plains'?5:10;
+    r.state='partial';r.status.votes=r.status.statistics='partial_verified';
+    tasks.push({id:'village:'+r.id+':remaining-print-scope',year:r.year,office:r.office,ballot:r.ballot,county:r.county,state:'pending',
+      fields:['remaining_village_returns','remaining_village_statistics','combined_units','ballot_specific_station_mapping'],dataFile:r.file});
    }
    else if(r.countyCode==='10004'&&r.ballot==='mountain'){
     const spec=require('./council-reporting-hsinchu-777-intake-audit.cjs');

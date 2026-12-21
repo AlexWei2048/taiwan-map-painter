@@ -11,17 +11,17 @@
       "office": "council",
       "ballot": "mountain",
       "expectedVillageCount": null,
-      "sourceUnits": 4877,
-      "individualVillages": 4499,
+      "sourceUnits": 4887,
+      "individualVillages": 4509,
       "combinedUnits": 194,
       "unresolvedUnits": 184,
-      "candidateVoteCells": 19906,
-      "referenceMatched": 4465,
+      "candidateVoteCells": 19942,
+      "referenceMatched": 4475,
       "exactBoundaryCount": 0,
       "independentVerified": 0,
       "crossYearComparable": 0,
-      "officialVillageCodeMissing": 4877,
-      "explicitStationMappings": 6783,
+      "officialVillageCodeMissing": 4887,
+      "explicitStationMappings": 6798,
       "counties": [
         {
           "county": "宜兰县",
@@ -236,6 +236,70 @@
               "officialVillageCodeMissing": 2,
               "explicitStationMappings": 4,
               "candidateVoteCells": 6,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10004120",
+              "town": "尖石乡",
+              "sourceUnits": 1,
+              "individualVillages": 1,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 1,
+              "officialVillageCodeMissing": 1,
+              "explicitStationMappings": 1,
+              "candidateVoteCells": 5,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10004130",
+              "town": "五峰乡",
+              "sourceUnits": 2,
+              "individualVillages": 2,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 2,
+              "officialVillageCodeMissing": 2,
+              "explicitStationMappings": 2,
+              "candidateVoteCells": 6,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10004100",
+              "town": "宝山乡",
+              "sourceUnits": 5,
+              "individualVillages": 5,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 5,
+              "officialVillageCodeMissing": 5,
+              "explicitStationMappings": 5,
+              "candidateVoteCells": 15,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10004030",
+              "town": "新埔镇",
+              "sourceUnits": 2,
+              "individualVillages": 2,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 2,
+              "officialVillageCodeMissing": 2,
+              "explicitStationMappings": 7,
+              "candidateVoteCells": 10,
               "expectedVillageCount": null,
               "exactBoundaryCount": 0,
               "independentVerification": "pending",
@@ -6306,6 +6370,126 @@
           "town": "五峰乡",
           "unitId": "2026-11-28:council:10004:14:五峰鄉:桃山村",
           "name": "桃山村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "新竹县",
+          "town": "尖石乡",
+          "unitId": "2026-11-28:council:10004:13:尖石鄉:梅花村",
+          "name": "梅花村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "新竹县",
+          "town": "五峰乡",
+          "unitId": "2026-11-28:council:10004:14:五峰鄉:竹林村",
+          "name": "竹林村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "新竹县",
+          "town": "五峰乡",
+          "unitId": "2026-11-28:council:10004:14:五峰鄉:花園村",
+          "name": "花园村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "新竹县",
+          "town": "宝山乡",
+          "unitId": "2026-11-28:council:10004:14:寶山鄉:大崎村",
+          "name": "大崎村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "新竹县",
+          "town": "宝山乡",
+          "unitId": "2026-11-28:council:10004:14:寶山鄉:寶山村",
+          "name": "宝山村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "新竹县",
+          "town": "宝山乡",
+          "unitId": "2026-11-28:council:10004:14:寶山鄉:寶斗村",
+          "name": "宝斗村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "新竹县",
+          "town": "宝山乡",
+          "unitId": "2026-11-28:council:10004:14:寶山鄉:山湖村",
+          "name": "山湖村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "新竹县",
+          "town": "宝山乡",
+          "unitId": "2026-11-28:council:10004:14:寶山鄉:油田村",
+          "name": "油田村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "新竹县",
+          "town": "新埔镇",
+          "unitId": "2026-11-28:council:10004:13:新埔鎮:文山里",
+          "name": "文山里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "新竹县",
+          "town": "新埔镇",
+          "unitId": "2026-11-28:council:10004:13:新埔鎮:下寮里",
+          "name": "下寮里",
           "sourceCode": null,
           "unitType": "village",
           "fields": [
@@ -68564,7 +68748,7 @@
           "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
         }
       ],
-      "referenceMatchRate": 0.9155218371949969,
+      "referenceMatchRate": 0.9156947002250869,
       "boundaryCompleteness": null,
       "dataCompleteness": null,
       "independentStatus": "source_and_parent_reconciled; independent review pending"
@@ -68575,17 +68759,17 @@
       "office": "council",
       "ballot": "plains",
       "expectedVillageCount": null,
-      "sourceUnits": 4817,
-      "individualVillages": 4512,
+      "sourceUnits": 4822,
+      "individualVillages": 4517,
       "combinedUnits": 200,
       "unresolvedUnits": 105,
-      "candidateVoteCells": 17732,
-      "referenceMatched": 4480,
+      "candidateVoteCells": 17742,
+      "referenceMatched": 4485,
       "exactBoundaryCount": 0,
       "independentVerified": 0,
       "crossYearComparable": 0,
-      "officialVillageCodeMissing": 4817,
-      "explicitStationMappings": 6731,
+      "officialVillageCodeMissing": 4822,
+      "explicitStationMappings": 6741,
       "counties": [
         {
           "county": "宜兰县",
@@ -68770,6 +68954,47 @@
               "officialVillageCodeMissing": 22,
               "explicitStationMappings": 0,
               "candidateVoteCells": 22,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            }
+          ]
+        },
+        {
+          "county": "新竹县",
+          "countyCode": "10004",
+          "geometryVersion": "nlsc-2026-11-26",
+          "geometryDate": "2026-11-26",
+          "geometryStatus": "current_reference",
+          "towns": [
+            {
+              "townCode": "10004110",
+              "town": "峨眉乡",
+              "sourceUnits": 3,
+              "individualVillages": 3,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 3,
+              "officialVillageCodeMissing": 3,
+              "explicitStationMappings": 3,
+              "candidateVoteCells": 6,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10004030",
+              "town": "新埔镇",
+              "sourceUnits": 2,
+              "individualVillages": 2,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 2,
+              "officialVillageCodeMissing": 2,
+              "explicitStationMappings": 7,
+              "candidateVoteCells": 4,
               "expectedVillageCount": null,
               "exactBoundaryCount": 0,
               "independentVerification": "pending",
@@ -74718,6 +74943,66 @@
           "town": "头城镇",
           "unitId": "2026-11-28:council:10002:11:頭城鎮:龜山里",
           "name": "龟山里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "新竹县",
+          "town": "峨眉乡",
+          "unitId": "2026-11-28:council:10004:12:峨眉鄉:七星村",
+          "name": "七星村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "新竹县",
+          "town": "峨眉乡",
+          "unitId": "2026-11-28:council:10004:12:峨眉鄉:富興村",
+          "name": "富兴村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "新竹县",
+          "town": "峨眉乡",
+          "unitId": "2026-11-28:council:10004:12:峨眉鄉:石井村",
+          "name": "石井村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "新竹县",
+          "town": "新埔镇",
+          "unitId": "2026-11-28:council:10004:12:新埔鎮:文山里",
+          "name": "文山里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "新竹县",
+          "town": "新埔镇",
+          "unitId": "2026-11-28:council:10004:12:新埔鎮:下寮里",
+          "name": "下寮里",
           "sourceCode": null,
           "unitType": "village",
           "fields": [
@@ -135259,7 +135544,7 @@
           "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
         }
       ],
-      "referenceMatchRate": 0.9300394436371185,
+      "referenceMatchRate": 0.930111986727499,
       "boundaryCompleteness": null,
       "dataCompleteness": null,
       "independentStatus": "source_and_parent_reconciled; independent review pending"
@@ -465220,15 +465505,15 @@
     "byElectionCombinedVillageUnits": 11,
     "byElectionCombinedVillageVoteCells": 38,
     "byElectionCombinedVillageStatisticsFields": 44,
-    "parentChecks": 51714,
-    "mappedStations": 200303,
-    "referenceMatches": 94298,
+    "parentChecks": 51720,
+    "mappedStations": 200328,
+    "referenceMatches": 94313,
     "combinedReferences": 212,
-    "officialCodesMissing": 28817,
+    "officialCodesMissing": 28832,
     "combined": 825,
     "unresolved": 1724,
     "noticeStations": 233,
-    "storedScopes": 317,
+    "storedScopes": 318,
     "errors": 0,
     "council2026PrecinctVoteCells": 254834,
     "council2026PrecinctStationRows": 43040,

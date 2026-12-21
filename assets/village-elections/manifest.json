@@ -23,7 +23,8 @@
           "code": "10004",
           "name": "新竹县",
           "file": "assets/village-elections/2026-council-mountain/10004.json",
-          "units": 10
+          "units": 20,
+          "coverage": "partial"
         },
         {
           "code": "10005",
@@ -176,8 +177,8 @@
       "independentVerification": "pending",
       "expectedVillageCount": null,
       "comparability": "unverified",
-      "unitCount": 4877,
-      "candidateVoteCells": 19906,
+      "unitCount": 4887,
+      "candidateVoteCells": 19942,
       "parentChecks": 1724,
       "coverage": {
         "status": "partial",
@@ -324,6 +325,15 @@
           "delivery": "secondary_transcription",
           "access": "record",
           "locator": "同县同镇同名村与全部候选人票数；源自公开选举结果，不作独立第三方证据"
+        },
+        {
+          "id": "hc811-amendment",
+          "url": "https://web.cec.gov.tw/api/file/907f1421-0d02-4d66-95e4-21ca17903c4b.pdf",
+          "file": "sources/villages/2026-hsinchu-indigenous-amendment-811/official-amendment-original.pdf",
+          "sha256": "58e106edcabbdc937ccab5bb60cc96c42b36c7a4112a18943ab080f4ca966f1d",
+          "locator": "PDF 第1页，新埔镇文山里与下寮里 5 个更正所号；不涉及本次验收的四乡",
+          "delivery": "official_original",
+          "access": "record"
         }
       ]
     },
@@ -344,6 +354,19 @@
           "towns": 9,
           "sourceDeclaredVillageCount": null,
           "expectedVillageCount": null
+        },
+        {
+          "code": "10004",
+          "name": "新竹县",
+          "file": "assets/village-elections/2026-council-plains/10004.json",
+          "units": 5,
+          "villages": 5,
+          "combined": 0,
+          "unresolved": 0,
+          "towns": 2,
+          "sourceDeclaredVillageCount": null,
+          "expectedVillageCount": null,
+          "coverage": "partial"
         },
         {
           "code": "10005",
@@ -496,13 +519,13 @@
       "independentVerification": "pending",
       "expectedVillageCount": null,
       "comparability": "unverified",
-      "unitCount": 4817,
-      "candidateVoteCells": 17732,
-      "parentChecks": 1598,
+      "unitCount": 4822,
+      "candidateVoteCells": 17742,
+      "parentChecks": 1604,
       "coverage": {
         "status": "partial",
         "expectedCounties": 17,
-        "includedCounties": 15
+        "includedCounties": 16
       },
       "sourceFiles": [
         {
@@ -644,6 +667,15 @@
           "delivery": "secondary_transcription",
           "access": "record",
           "locator": "同县同镇同名村与全部候选人票数；源自公开选举结果，不作独立第三方证据"
+        },
+        {
+          "id": "hc811-amendment",
+          "url": "https://web.cec.gov.tw/api/file/907f1421-0d02-4d66-95e4-21ca17903c4b.pdf",
+          "file": "sources/villages/2026-hsinchu-indigenous-amendment-811/official-amendment-original.pdf",
+          "sha256": "58e106edcabbdc937ccab5bb60cc96c42b36c7a4112a18943ab080f4ca966f1d",
+          "locator": "PDF 第1页，新埔镇文山里与下寮里 5 个更正所号；不涉及本次验收的四乡",
+          "delivery": "official_original",
+          "access": "record"
         }
       ]
     },
