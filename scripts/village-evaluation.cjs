@@ -306,6 +306,20 @@ function publish(read,save,report,tasks,recorded,summary){
     r.reportingArchiveOnlyRows=overlap.archiveOnly;
     r.reportingArchiveStatisticsAlreadyPublished=overlap.statisticsAlreadyPublished;
    }
+   else if(r.countyCode==='10002'&&['plains','mountain'].includes(r.ballot)){
+    const spec=require('./council-reporting-yilan-807-intake-audit.cjs');
+    if(r.file!==spec.dataFile(r.ballot))throw Error('宜兰正式村里分片不符');
+    const formal=read(r.file),archive=read(g.file);
+    const keys=new Set(archive.units.map(u=>u.reportingKey));
+    const linked=formal.units.filter(u=>keys.has(u.sourceReportingKey)).length;
+    if(linked!==formal.units.length||keys.size!==g.rows||formal.acceptance.partialCoverage!==true)throw Error('宜兰原印统计链不符 '+r.id);
+    r.reportingArchiveRowsIncludedInFormal=linked;
+    r.reportingArchiveOnlyRows=g.rows-linked;
+    r.reportingArchiveStatisticsAlreadyPublished=linked*4;
+    r.state='partial';r.status.votes=r.status.statistics='partial_verified';
+    tasks.push({id:'village:'+r.id+':remaining-print-scope',year:r.year,office:r.office,ballot:r.ballot,county:r.county,state:'pending',
+      fields:['remaining_village_returns','remaining_village_statistics','combined_units','ballot_specific_station_mapping'],dataFile:r.file});
+   }
    else if(isMulti&&r.countyCode==='10014'&&['plains','mountain'].includes(r.ballot)){
     if(g.adoptedIntoVillage!==139||g.rows!==139||r.file!=='assets/village-elections/2026-council-'+r.ballot+'/10014.json')throw Error('台东逐村里已接入的原印统计链不符 '+r.id);
     r.reportingArchiveRowsIncludedInFormal=g.adoptedIntoVillage;

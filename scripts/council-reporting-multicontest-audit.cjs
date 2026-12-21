@@ -62,8 +62,10 @@ function audit(read,old){
    assert.equal(shard.acceptance?.pairedReportingPR,820);
    assert.equal(shard.units.length,139);
   }
+  const yilan=c.countyCode==='10002'&&county.length===1;
+  if(yilan){const intake=require('./council-reporting-yilan-807-intake-audit.cjs');assert.equal(county[0].file,intake.dataFile(c.ballot));intake.audit(read,read(county[0].file),history);}
   const candidateHsinchu=c.countyCode==='10004'&&c.ballot==='mountain';
-  assert.equal(county.length,Number(c.countyCode==='10008'||candidateHsinchu||candidateTaitung));
+  assert.equal(county.length,Number(c.countyCode==='10008'||candidateHsinchu||candidateTaitung||yilan));
   if(candidateHsinchu){const intake=require('./council-reporting-hsinchu-777-intake-audit.cjs');assert.equal(county[0].file,intake.dataFile);intake.audit(read,read(county[0].file),history);}
   mapped.set(k,county.length?read(county[0].file).units:[]);
  }
@@ -95,6 +97,13 @@ function audit(read,old){
    assert.equal(v.countyCode,'10014');assert.equal(v.sourceCode,null);assert.equal(v.boundaryStatus,'missing');
    assert.deepEqual(v.statistics,u.statisticsAfter);
    assert.deepEqual(Object.fromEntries(v.votes),u.candidateVotesControlOnly);
+  }else if(code==='10002'&&mapped.get(k).length){
+   // The accepted Yilan set uses original reporting keys, never names alone.
+   // Residual printed groups remain archival and cannot add another mapped scope.
+   const v=overlaps.filter(x=>x.sourceReportingKey===u.reportingKey);
+   assert.ok(v.length<=1&&!held);
+   if(v.length){assert.deepEqual(u.originalMembers,[v[0].nameOfficial]);assert.deepEqual(v[0].statistics,u.statisticsAfter);assert.deepEqual(Object.fromEntries(v[0].votes),u.candidateVotesControlOnly);}
+   for(const row of overlaps)assert.ok(!(row.stationIds||[]).some(id=>stationIds.has(String(id).padStart(4,'0'))),'Yilan cannot infer poll mapping');
   }else assert.equal(overlaps.length>0,held,'mapped scope overlap');
   return {counts:{rows:1,statisticsFields:4,stationRows:selected.size,controls:vt.size,zero:+(u.statisticsAfter.registered_voters===0),combined:+(u.originalMembers.length>1),noPriorPartial:1,samePriorPartial:0},adopted};
  }
