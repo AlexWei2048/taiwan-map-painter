@@ -371,9 +371,14 @@
   const norm=v=>normalize(String(v||''));
   const modern=singleMemberGeometry(snapshot,modernMap,normalize,modernCounty);
   if(snapshot.year===2020)return modern.map(feature=>{
-   const scope=['桃园市','桃園市'].includes(norm(feature.county))?TAOYUAN_2020_SCOPE[feature.number]:null;
-   return scope?{...feature,scope,scopeEvidence:TAOYUAN_2020_SCOPE_EVIDENCE,
-    historicalBoundaryNote:'范围文字按2020年公告；采用现有选区轮廓示意，不作投票日精确法定界线。'}:feature;
+   if(!['桃园市','桃園市'].includes(norm(feature.county)))return feature;
+   const scope=TAOYUAN_2020_SCOPE[feature.number];
+   const ref=modernMap?.taoyuan2020?.find(x=>x.number===feature.number);
+   if(!scope&&!ref)return feature;
+   const historicalBoundaryNote=ref?'依据2020年选区公告及2019年11月村里图重建参考轮廓，仅作示意，不作投票日精确法定界线。':'范围文字按2020年公告；采用现有选区轮廓示意，不作投票日精确法定界线。';
+   return {...feature,...(scope?{scope,scopeEvidence:TAOYUAN_2020_SCOPE_EVIDENCE}:{}),
+    ...(ref?{d:ref.d,box:ref.box,center:ref.center,labelAnchor:ref.labelAnchor,geometryPeriod:'2019-11-21',geometryQuality:'historical-reference',geometryReferenceSourceCount:ref.sourceCount}:{}),
+    historicalBoundaryNote};
   });
   if(snapshot.year>=2020)return modern;
   const historical=districtGeometry(snapshot,snapshot,historicalMap,normalize,mergePaths,modernCounty,baseTown);
@@ -741,9 +746,25 @@
     year===2001?apply2001TownReturns(verified2001(shard),local):year===1998?apply1998StatutoryNotice(shard):shard);
   });
  }
- async function loadMap(fetcher=root.fetch){
+ const TAOYUAN_2020_REFERENCE_COUNTS=[84,106,73,66,77,98];
+ const finitePair=p=>Array.isArray(p)&&p.length===2&&p.every(Number.isFinite);
+ function taoyuan2020ReferenceRows(doc){
+  if(doc?.schemaVersion!==1||doc.kind!=='historical-reference'||doc.electionDate!=='2020-01-11'||doc.referenceDate!=='2019-11-21'||doc.verifiedElectionDayLegalGeometry!==false||doc.scopeEvidence!=='CEC 1083150480'||!Array.isArray(doc.districts)||doc.districts.length!==6)throw Error('桃园历史参考图资版本不符');
+  const geometry=doc.districts;
+  if(!geometry.every((x,i)=>x.county==='桃园市'&&x.number===i+1&&x.sourceCount===TAOYUAN_2020_REFERENCE_COUNTS[i]&&typeof x.d==='string'&&/^M[MLZ0-9.,-]+Z$/.test(x.d)&&Array.isArray(x.box)&&x.box.length===4&&x.box.every(Number.isFinite)&&x.box[0]<x.box[2]&&x.box[1]<x.box[3]&&finitePair(x.center)&&finitePair(x.labelAnchor)&&x.labelAnchor[0]>x.box[0]&&x.labelAnchor[0]<x.box[2]&&x.labelAnchor[1]>x.box[1]&&x.labelAnchor[1]<x.box[3]))throw Error('桃园历史参考图资范围不完整');
+  return geometry;
+ }
+ let taoyuanReferenceLoad;
+ async function loadMap(fetcher=root.fetch,year){
   if(!mapLoad)mapLoad=(async()=>{const response=await fetcher('assets/map-legislative.json?v=20261031-split-v25',{cache:'default'});if(!response.ok)throw Error('立法机构民代选区地图 HTTP '+response.status);const map=await response.json();if(!Array.isArray(map.legislative)||map.legislative.length!==73)throw Error('立法机构民代选区地图校验未通过');return map})().catch(error=>{mapLoad=null;throw error});
-  return mapLoad;
+  if(year!==2020)return mapLoad;
+  if(!taoyuanReferenceLoad)taoyuanReferenceLoad=(async()=>{
+   const response=await fetcher('assets/history-legislative-2020-taoyuan-reference.json?v=20261221-reference1',{cache:'default'});
+   if(!response.ok)throw Error('桃园历史参考图 HTTP '+response.status);
+   return taoyuan2020ReferenceRows(await response.json());
+  })().catch(error=>{taoyuanReferenceLoad=null;console.warn('桃园历史参考图未载入，保留原示意轮廓',error.message);return null});
+  const [map,taoyuan2020]=await Promise.all([mapLoad,taoyuanReferenceLoad]);
+  return taoyuan2020?{...map,taoyuan2020}:map;
  }
  function regionalPrecinctDownload({year,office,ballot,county,town,scope}={}){
   if(office!=='legislative'||ballot!=='regional'||town)return null;

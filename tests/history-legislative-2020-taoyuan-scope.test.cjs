@@ -19,3 +19,18 @@ test('2020 Taoyuan split districts show election-year legal village labels witho
  A.ok(later.find(x=>x.county==='桃园市'&&x.number===3).scope.includes('青溪里'));
  A.equal(out.find(x=>x.county==='苗栗县').scope,later.find(x=>x.county==='苗栗县').scope);
 });
+
+test('dated geometry applies only to 2020 Taoyuan and never claims election-day precision',async()=>{
+ const ref=require('../assets/history-legislative-2020-taoyuan-reference.json');
+ const fetcher=async path=>({ok:true,json:async()=>path.includes('taoyuan-reference')?ref:m});
+ const dated=await L.loadMap(fetcher,2020);
+ const out=L.periodSingleMemberGeometry(sh(2020),dated,null);
+ const six=out.filter(x=>x.county==='桃园市').sort((a,b)=>a.number-b.number);
+ A.deepEqual(six.map(x=>x.d),ref.districts.map(x=>x.d));
+ A.deepEqual(six.map(x=>x.geometryReferenceSourceCount),[84,106,73,66,77,98]);
+ A.ok(six.every(x=>x.geometryQuality==='historical-reference'&&/2019年11月.*不作投票日精确法定界线/.test(x.historicalBoundaryNote)));
+ A.equal(out.find(x=>x.county==='苗栗县').d,m.legislative.find(x=>x.county==='苗栗县'&&x.number===1).d);
+ const later=L.periodSingleMemberGeometry(sh(2024),dated,null);
+ A.deepEqual(later.filter(x=>x.county==='桃园市').map(x=>x.d),m.legislative.filter(x=>x.county==='桃园市').map(x=>x.d));
+ A.equal((await L.loadMap(fetcher,2024)).taoyuan2020,undefined);
+});
