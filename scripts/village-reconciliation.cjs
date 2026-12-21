@@ -134,7 +134,7 @@ function reconcile(s){
   }
   return {checks,issues};
  }
- if(s.year===2020&&s.electionDate==='2020-01-11'&&s.office==='legislative'&&['plains','mountain'].includes(s.ballot)&&['10004','10005','10007','10008','10009'].includes(s.countyCode)){
+ if(s.year===2020&&s.electionDate==='2020-01-11'&&s.office==='legislative'&&['plains','mountain'].includes(s.ballot)&&["10004","10005","10007","10008","10009","10010","10013","10014","10017","10018","10020","63000","64000","65000","66000","67000","68000"].includes(s.countyCode)){
   const parent=read('assets/history-legislative-2020.json',x=>JSON.parse(fs.readFileSync(x)));
   const profiles=read('assets/history-legislative-turnout-2020.json',x=>JSON.parse(fs.readFileSync(x))).ballots[s.ballot];
   const n=s.ballot==='plains'?10:11,c=s.county,byNumber=new Map(s.candidates.map(a=>[a.number,a]));
