@@ -95,6 +95,7 @@
   Object.assign(options,{"by:legislative:2010-01-09:台东县:all":{"file":"assets/historical-by-election-returns/2010-01-09-taitung-village-results.json","count":110,"partial":true}});
   Object.assign(options,{"by:legislative:2009-03-28:台北市:6":{"file":"assets/historical-by-election-returns/2009-03-28-taipei-d6-village-results.json","count":53}});
   Object.assign(options,{"by:legislative:2009-03-14:苗栗县:1":{file:"assets/historical-by-election-returns/2009-miaoli-d1-village-results.json",count:130}});
+  Object.assign(options,{"by:township:2025-02-15:台东县:兰嶼鄉":{"file":"assets/historical-by-election-returns/2025-02-15-lanyu-village-results.json","count":4,"office":"township","ballot":"regional"},"by:council:2024-06-01:台东县:16":{"file":"assets/historical-by-election-returns/2024-06-01-lanyu-village-results.json","count":4,"office":"council","ballot":"mountain"}});
   const proof=options[contest?.id];if(!proof)return null;
   const block=el('details','','region-trend-disclosure');
   block.id='byElectionPrintedVillageReturns';
@@ -108,6 +109,7 @@
     const res=await fetch(sourceUrl);if(!res.ok)throw Error('票表载入失败');
     const data=await res.json();
     if(data.contestId!==contest.id||data.date!==contest.date||data.mapRenderable!==false||
+       (proof.office&&(contest.office!==proof.office||contest.electorate!==proof.ballot||data.office!==proof.office||data.ballot!==proof.ballot))||
        !(proof.partial?['official-form8-partial-village-results']:['official-printed-village-download-only','official-form8-village-results', 'official-cec-database-village-results','official-cec-workbook-village-results']).includes(data.publicationStatus)||!Array.isArray(data.units)||data.units.length!==proof.count||
        !Array.isArray(data.ballotOrder)||data.ballotOrder.length!==contest.candidates.length||
        !data.ballotOrder.every((b,i)=>b.number===contest.candidates[i]?.number&&n(b.name)===n(contest.candidates[i]?.name)))throw Error('村里票表与场次不符');

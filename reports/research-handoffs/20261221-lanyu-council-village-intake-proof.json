@@ -1,0 +1,120 @@
+{
+  "base": "654858d00d93f6b7fe06498cecc7eca52ca89e2e",
+  "contest": "by:council:2024-06-01:台东县:16",
+  "stableTaskId": "village:by:council:2024-06-01:台东县:16",
+  "candidateOrder": [
+    {
+      "number": 1,
+      "name": "林詩嵐"
+    },
+    {
+      "number": 2,
+      "name": "江鴻亞"
+    },
+    {
+      "number": 3,
+      "name": "希婻・瑪飛淋 Sinan.Mavivo"
+    },
+    {
+      "number": 4,
+      "name": "董昌華"
+    }
+  ],
+  "source": {
+    "url": "https://web.cec.gov.tw/api/file/edd66d8e-47ac-47e5-ab5e-e4f5a43eb191.pdf#page=1",
+    "sha256": "bd98a86e370a1cf706edf152915d6ed349ac444aec7ca64a382b20be247e043d",
+    "scope": "县表8直接刊列村别，原文件物理1页（版面页码11），四单村候选票及四项统计；不与乡长补选混票种"
+  },
+  "rows": [
+    {
+      "village": "椰油村",
+      "station": "0001",
+      "referenceCode": "10014160004",
+      "votes": [
+        21,
+        43,
+        141,
+        74
+      ],
+      "statistics": {
+        "electorate": 647,
+        "ballots": 280,
+        "valid": 279,
+        "invalid": 1
+      }
+    },
+    {
+      "village": "紅頭村",
+      "station": "0002",
+      "referenceCode": "10014160003",
+      "votes": [
+        64,
+        66,
+        81,
+        139
+      ],
+      "statistics": {
+        "electorate": 890,
+        "ballots": 357,
+        "valid": 350,
+        "invalid": 7
+      }
+    },
+    {
+      "village": "東清村",
+      "station": "0003",
+      "referenceCode": "10014160001",
+      "votes": [
+        167,
+        174,
+        70,
+        82
+      ],
+      "statistics": {
+        "electorate": 1097,
+        "ballots": 501,
+        "valid": 493,
+        "invalid": 8
+      }
+    },
+    {
+      "village": "朗島村",
+      "station": "0004",
+      "referenceCode": "10014160002",
+      "votes": [
+        66,
+        42,
+        60,
+        79
+      ],
+      "statistics": {
+        "electorate": 679,
+        "ballots": 253,
+        "valid": 247,
+        "invalid": 6
+      }
+    }
+  ],
+  "districtControl": {
+    "electorate": 3313,
+    "ballots": 1391,
+    "valid": 1369,
+    "invalid": 22
+  },
+  "referenceGeometry": {
+    "status": "potential_dated_reference_only",
+    "version": "atlas-111-local-2022",
+    "date": "2022-11-18",
+    "path": "assets/village-history/2022-11-18/10014.json",
+    "sha256": "679644e509e2472fbe3c92c8d6bac0d1d699cf9c5fd04613800752d15297d332",
+    "exactElectionDayBoundary": false,
+    "uniqueVillageMatches": 4
+  },
+  "verification": {
+    "directOfficialPDFRead": true,
+    "formalDistrictTotalsMatch": true,
+    "releaseStatus": "candidate_only",
+    "nccuVillageSource": "unchecked",
+    "taiwanVotesVillageSource": "unchecked"
+  }
+}

@@ -1018,3 +1018,25 @@ test('Official Taoyuan 2010 D2 colors 93 coded historical references without cha
  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
  assert.deepEqual(errors,[]);
 });
+
+test('Lanyu by-elections keep four coded villages and separate ballot types', {timeout:85000}, async t=>{
+ const browser=await chromium.launch({headless:true});t.after(()=>browser.close());
+ const page=await browser.newPage({viewport:{width:1300,height:850}}), errors=[];page.on('pageerror',e=>errors.push(e.message));
+ for(const [office,year,id,expected] of [
+  ['council',2024,'by:council:2024-06-01:台东县:16',/21 票.*43 票.*141 票.*74 票/],
+  ['township',2025,'by:township:2025-02-15:台东县:兰嶼鄉',/37 票.*33 票.*212 票.*131 票/]
+ ]){
+  await page.goto(base+'#/history/'+office+'/'+year+'?nature=by-election&byContest='+encodeURIComponent(id));
+  const block=page.locator('#byElectionPrintedVillageReturns'); await block.locator('summary').click();
+  const shape=block.locator('[data-reference-village="10014160004"]');await shape.waitFor();
+  assert.equal(await block.locator('[data-reference-village]').count(),4);
+  assert.equal(await block.getByRole('region',{name:'村里得票与投票统计',exact:true}).locator('tbody tr').count(),4);
+  assert.match(await block.textContent(),/非投票日法定界线/);
+  await shape.focus();await page.keyboard.press('Enter');
+  assert.match(await block.locator('[data-by-village-detail]').textContent(),expected);
+  await page.setViewportSize({width:390,height:850});
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+  await page.setViewportSize({width:1300,height:850});
+ }
+ assert.deepEqual(errors,[]);
+});
