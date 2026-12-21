@@ -1082,3 +1082,26 @@ test('Baisha and three 2024 local by-elections use the exact original village ro
  }
  assert.deepEqual(errors,[]);
 });
+
+test('Yilan and Hsinchu council by-elections match their official residential village returns', {timeout:105000}, async t=>{
+ const browser=await chromium.launch({headless:true});t.after(()=>browser.close());
+ const page=await browser.newPage({viewport:{width:1300,height:850}}),errors=[];page.on('pageerror',e=>errors.push(e.message));
+ for(const [office,year,id,count,code,score] of [
+  ['council',2024,'by:council:2024-04-13:宜兰县:4',16,'10002070004',/50 票.*272 票.*172 票.*2 票/],
+  ['council',2024,'by:council:2024-06-01:新竹县:7',12,'10004070011',/809 票.*897 票/],
+ ]){
+  await page.goto(base+'#/history/'+office+'/'+year+'?nature=by-election&byContest='+encodeURIComponent(id));
+  const b=page.locator('#byElectionPrintedVillageReturns');await b.locator('summary').click();
+  const all=b.locator('[data-reference-village]'),shape=code?b.locator('[data-reference-village="'+code+'"]'):all.first();
+  await shape.waitFor();
+  assert.equal(await all.count(),count);
+  assert.equal(await b.getByRole('region',{name:'村里得票与投票统计',exact:true}).locator('tbody tr').count(),count);
+  assert.match(await b.textContent(),/非投票日法定界线/);
+  await shape.focus();await page.keyboard.press('Enter');
+  assert.match(await b.locator('[data-by-village-detail]').textContent(),score);
+  await page.setViewportSize({width:390,height:850});
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+  await page.setViewportSize({width:1300,height:850});
+ }
+ assert.deepEqual(errors,[]);
+});
