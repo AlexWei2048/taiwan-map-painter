@@ -1,0 +1,3 @@
+# 2018 嘉義市長原表候选，尚未入库
+固定基线 bd4a4f5631eb29e82a0baf46d1b529fc2930f757。嘉义市选委会原表4-1第1–3页（84里）、表3-1第1–7页（177所），与中选会结构化县市市长四个档逐项比较。全部名称无异同；村里336张数值、336项投票统计，逐所1,416个整数完全同值。项目两区及市的24个正式父项同值。候选公开字段只包含候选得票与四个核心投票统计，不显示领后未投。原件链接和校验指纹见 verified.json。全国原 ZIP 指纹 84740535b1f4a9a8fec8ebfe8f7577889837b7639cd7f5e40ef8826c6ab2f69a，CSV 目录为 2018–107年地方公職人員選舉/縣市市長。
+复验：对两PDF使用 `pdftotext -layout -f 1 -l 3 village.pdf village.txt` 与 `pdftotext -layout -f 1 -l 7 stations.pdf stations.txt`，将四CSV放在目录下并运行 `python replay.py /repo`。地图：国土测绘中心[107年公告](https://www.nlsc.gov.tw/NLSC_Content.aspx?n=11987&s=184452&sms=11699)明确嘉义部分行政区界修改；不能凭编号同一或2019年图代替投票日边界。未注册正式发布，不开竞争 release。
