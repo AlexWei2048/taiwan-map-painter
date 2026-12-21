@@ -908,7 +908,7 @@ test('Three by-election village reference maps agree with the printed tables and
  assert.deepEqual(errors,[]);
 });
 
-test('Official 2009 Miaoli village calls show 130 results, 107 reference shapes, and no Zhunan shapes',{timeout:85000},async t=>{
+test('Official 2009 Miaoli village calls show 130 results, 130 reference shapes, with old Zhunan in its own panel',{timeout:85000},async t=>{
  const executablePath=process.env.ISLAND_TEST_CHROMIUM||undefined;
  const browser=await chromium.launch({headless:true,executablePath,args:executablePath?['--no-sandbox']:[]});t.after(()=>browser.close());
  const page=await browser.newPage({viewport:{width:390,height:860}}),errors=[];
@@ -922,18 +922,18 @@ test('Official 2009 Miaoli village calls show 130 results, 107 reference shapes,
  assert.equal(await block.locator('tbody tr').count(),130);
  assert.match(await block.textContent(),/竹南里/);
  const shapes=block.locator('[data-reference-village]');
- await shapes.nth(106).waitFor();assert.equal(await shapes.count(),107);
- assert.match(await block.textContent(),/仅为 107 个村里着色/);
+ await shapes.nth(129).waitFor();assert.equal(await shapes.count(),130);
+ assert.match(await block.textContent(),/竹南镇 · 2010 年分里前/);
  assert.match(await block.textContent(),/非投票日法定界线/);
- assert.equal(await block.locator('[data-reference-village][aria-label*="竹南"]').count(),0);
+ assert.equal(await block.locator('[data-reference-pane="zhunan-historical"] [data-reference-village]').count(),23);
  await shapes.first().focus();await page.keyboard.press('Enter');
  assert.match(await block.locator('[data-by-village-detail]').textContent(),/选举人数.*有效票/);
  await page.locator('#byElectionLevel').selectOption('town');
  await page.locator('#byElectionTown').selectOption('竹南鎮');
  if(!await block.evaluate(n=>n.open))await block.locator('summary').click();
  await block.locator('tbody tr').nth(22).waitFor();assert.equal(await block.locator('tbody tr').count(),23);
- assert.match(await block.textContent(),/竹南镇仅列票表/);
- assert.equal(await shapes.count(),0);
+ assert.match(await block.textContent(),/2010 年分里前/);
+ await shapes.nth(22).waitFor(); assert.equal(await shapes.count(),23);
  await page.locator('#byElectionTown').selectOption('通霄鎮');
  if(!await block.evaluate(n=>n.open))await block.locator('summary').click();
  await shapes.nth(23).waitFor();assert.equal(await shapes.count(),24);
