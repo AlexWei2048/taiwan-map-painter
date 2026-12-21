@@ -46,8 +46,17 @@
   },
   "officialAlternative": "https://maps.nlsc.gov.tw/pro/013_42_layer.html (107年10月 historical map public viewing layer, downloadable redistributable vector not yet obtained)",
   "pending": [
-    "full topology in Pingtung historical version",
     "compare names/variants to original printed roster",
     "confirm official producer/license for exact SEGIS vector or find independent licensed official 107 October vector"
-  ]
+  ],
+  "pingtungActualFetched": 463,
+  "pingtungInvalid": 0,
+  "pingtungOverlapPairsAbove0_01m2": 0,
+  "sameCodeComparedAgainstLater": 463,
+  "below95PercentOverlap": 87,
+  "lowestOverlap": {
+    "code": "10013060014",
+    "iou": 0.459129516662939
+  },
+  "finding": "GDAL 3.10.3 / GEOS EPSG:3826: 463 actual spatial objects, no invalid objects or overlaps greater than 0.01 m². 87 shared IDs have intersection-over-union below 95% relative to late snapshot; not explained as change dates without official archive because the formats and simplification may differ. Entire county remains publication-held due to exact vector license and date/producer verification."
 }
