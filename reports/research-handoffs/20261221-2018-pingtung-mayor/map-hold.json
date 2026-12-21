@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "contest": {
+    "electionDate": "2018-11-24",
+    "office": "mayor",
+    "countyCode": "10013"
+  },
+  "status": "held_candidate_not_rendered",
+  "candidate": "https://raw.githubusercontent.com/Kaz9487/tw-election-atlas/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/107/villages/10013.json",
+  "inputSha256": "b35f0c3e7cc1b0f65b8e004a65dbc6a77702db71ea417dea7a5bacb5abc4d5bc",
+  "matchedCodeAndOfficialName": 463,
+  "invalidPolygons": 0,
+  "existing2019ReferenceMissing": [
+    "10013280006 瑪家鄉三和村",
+    "10013280005 瑪家鄉排灣村"
+  ],
+  "governmentIndex": "https://data.gov.tw/dataset/130549",
+  "novemberRevisionNotice": "https://www.nlsc.gov.tw/NLSC_Content.aspx?n=11987&sms=11699&s=184452",
+  "decemberRevisionNotice": "https://www.nlsc.gov.tw/NLSC_Content.aspx?n=11987&s=184486&sms=11699",
+  "notes": "107 derivative matches roster, not an election-day source; purported November 30 snapshot later than vote and requires a source-level date confirmation. November update names Kaohsiung/Chiayi City and December update names Taoyuan/Chiayi City/Penghu; these notices are useful cross-checks but do not alone establish identity to an admissible Pingtung election-day vector. Do not loosen the existing date gate or use later polygons to assert exact boundaries. Retrieve matching official pre-election geometry."
+}

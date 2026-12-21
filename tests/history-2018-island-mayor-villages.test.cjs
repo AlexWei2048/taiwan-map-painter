@@ -5,7 +5,7 @@ const manifest=require('../assets/village-elections/manifest.json');
 const registry=require('../assets/village-geography.json');
 test('2018 island mayor villages preserve original subtotals and reconcile to county and township',()=>{
  const e=manifest.datasets.find(d=>d.id==='2018-mayor-regional');
- assert.deepEqual(e.counties.map(x=>[x.code,x.units]),[['10016',96],['09020',37],['09007',9],['10004',192],['10002',233]]);
+ assert.deepEqual(e.counties.map(x=>[x.code,x.units]),[['10016',96],['09020',37],['09007',9],['10004',192],['10002',233],['10013',463]]);
  for(const [code,checks,targets] of [['10016',77,[86603,54456,52915,1541]],['09020',70,[117913,50419,49229,1190]]]){
   const s=require('../'+e.counties.find(x=>x.code===code).file);
   assert.deepEqual(C.validate(s),[]);
