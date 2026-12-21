@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "revision": "ca973f02a17cc0d250bab995ceab13f3a99553e6",
+  "revision": "122971c27eba66cc604163d82cad1e1826ed3cab",
   "sourceVerification": {
     "version": "2026-12-11",
     "method": "evidence_based",
     "config": "config/election-data-requirements.json#sourceVerification"
   },
-  "taskCount": 5996,
+  "taskCount": 5994,
   "byPriority": {
     "P0": 486,
     "P1": 390,
     "P2": 193,
-    "P3": 4095,
+    "P3": 4093,
     "P4": 832
   },
   "byYear": {
@@ -36,25 +36,25 @@
     "2014": 183,
     "2016": 135,
     "2018": 183,
-    "2020": 135,
+    "2020": 133,
     "2022": 183,
     "2024": 133,
     "2026": 181
   },
   "byOffice": {
     "council": 1812,
-    "legislative": 1129,
+    "legislative": 1128,
     "provincial-council": 298,
     "township": 906,
     "national-assembly": 509,
     "mayor": 688,
     "governor": 89,
-    "president": 565
+    "president": 564
   },
   "byAuditStatus": {
     "conflict": 51,
     "missing": 1189,
-    "unverified": 4516,
+    "unverified": 4514,
     "partial": 240
   },
   "conflictBreakdown": {
@@ -116089,30 +116089,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "72cb1420009064c6f56c7aa3",
-      "year": 2020,
-      "office": "legislative",
-      "electorate": "",
-      "level": "county",
-      "county": "台中市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "geography_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "8b6af015e8ed036d24d88b71",
       "year": 2020,
       "office": "legislative",
@@ -117751,30 +117727,6 @@
       "electorate": "",
       "level": "county",
       "county": "台东县",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "geography_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "9698aaae5864c78c488ff8bd",
-      "year": 2020,
-      "office": "president",
-      "electorate": "",
-      "level": "county",
-      "county": "澎湖县",
       "district": "",
       "recordId": "",
       "name": "",
