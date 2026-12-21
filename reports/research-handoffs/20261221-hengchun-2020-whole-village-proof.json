@@ -1,0 +1,353 @@
+{
+  "status": "review-only-not-deployed",
+  "contest": "by:township:2020-08-22:屏东县:恆春鎮",
+  "base": "9f118934b481a46bde3993eb3bd83f22d89f9540",
+  "sourcePdf": "https://web.cec.gov.tw/api/file/e8740083-904d-40ea-a50b-2548f6d1a173.pdf",
+  "stationScopeNotice": "https://web.cec.gov.tw/api/file/a735d4d1-7103-480c-9c00-de9aef849da3.pdf",
+  "noticeId": "10931502041",
+  "noticeDate": "2020-07-17",
+  "referenceMap": {
+    "path": "assets/village-history/2019-11-21/10013.json",
+    "blob": "014e27c63b01ab37e9fae17be8a1bab86fdc0a76",
+    "sameOfficialNameAndTownMatches": 17,
+    "exactElectionDayBoundary": false
+  },
+  "checks": {
+    "everyStationExactlyOnce": 29,
+    "coveredNeighborhoodRangesDisjointContiguous": true,
+    "explicitVillageFieldNotAddress": true
+  },
+  "sourcesSha256": {
+    "returns": "309a02a6ec419a87130f31974cd599cf66d6ad446a15421edd04908941af457f",
+    "roster": "847fcaeb12ba27dc3dd24054292171c92c0377397734678cea7b61c95547b0fa"
+  },
+  "registered": 24724,
+  "cast": 11772,
+  "valid": 11682,
+  "invalid": 90,
+  "villages": [
+    {
+      "village": "城南里",
+      "stations": [
+        1
+      ],
+      "votes": [
+        6,
+        163,
+        6,
+        156,
+        83
+      ],
+      "valid": 414,
+      "invalid": 2,
+      "cast": 416,
+      "eligible": 907,
+      "historicalReferenceId": "10013040001"
+    },
+    {
+      "village": "城北里",
+      "stations": [
+        2,
+        3,
+        4
+      ],
+      "votes": [
+        21,
+        378,
+        13,
+        316,
+        232
+      ],
+      "valid": 960,
+      "invalid": 7,
+      "cast": 967,
+      "eligible": 2165,
+      "historicalReferenceId": "10013040002"
+    },
+    {
+      "village": "城西里",
+      "stations": [
+        5
+      ],
+      "votes": [
+        8,
+        184,
+        3,
+        189,
+        105
+      ],
+      "valid": 489,
+      "invalid": 5,
+      "cast": 494,
+      "eligible": 1095,
+      "historicalReferenceId": "10013040003"
+    },
+    {
+      "village": "網紗里",
+      "stations": [
+        6,
+        7,
+        8
+      ],
+      "votes": [
+        15,
+        604,
+        7,
+        362,
+        321
+      ],
+      "valid": 1309,
+      "invalid": 8,
+      "cast": 1317,
+      "eligible": 2967,
+      "historicalReferenceId": "10013040005"
+    },
+    {
+      "village": "仁壽里",
+      "stations": [
+        9
+      ],
+      "votes": [
+        1,
+        159,
+        1,
+        108,
+        123
+      ],
+      "valid": 392,
+      "invalid": 3,
+      "cast": 395,
+      "eligible": 836,
+      "historicalReferenceId": "10013040006"
+    },
+    {
+      "village": "茄湖里",
+      "stations": [
+        10
+      ],
+      "votes": [
+        0,
+        79,
+        0,
+        63,
+        129
+      ],
+      "valid": 271,
+      "invalid": 1,
+      "cast": 272,
+      "eligible": 494,
+      "historicalReferenceId": "10013040007"
+    },
+    {
+      "village": "頭溝里",
+      "stations": [
+        11
+      ],
+      "votes": [
+        1,
+        58,
+        3,
+        61,
+        173
+      ],
+      "valid": 296,
+      "invalid": 2,
+      "cast": 298,
+      "eligible": 458,
+      "historicalReferenceId": "10013040008"
+    },
+    {
+      "village": "四溝里",
+      "stations": [
+        12
+      ],
+      "votes": [
+        2,
+        160,
+        2,
+        57,
+        341
+      ],
+      "valid": 562,
+      "invalid": 6,
+      "cast": 568,
+      "eligible": 991,
+      "historicalReferenceId": "10013040009"
+    },
+    {
+      "village": "德和里",
+      "stations": [
+        13
+      ],
+      "votes": [
+        4,
+        172,
+        2,
+        133,
+        173
+      ],
+      "valid": 484,
+      "invalid": 1,
+      "cast": 485,
+      "eligible": 884,
+      "historicalReferenceId": "10013040010"
+    },
+    {
+      "village": "龍水里",
+      "stations": [
+        14
+      ],
+      "votes": [
+        6,
+        181,
+        1,
+        277,
+        95
+      ],
+      "valid": 560,
+      "invalid": 3,
+      "cast": 563,
+      "eligible": 1042,
+      "historicalReferenceId": "10013040011"
+    },
+    {
+      "village": "山海里",
+      "stations": [
+        15,
+        16
+      ],
+      "votes": [
+        2,
+        292,
+        3,
+        389,
+        131
+      ],
+      "valid": 817,
+      "invalid": 7,
+      "cast": 824,
+      "eligible": 1514,
+      "historicalReferenceId": "10013040012"
+    },
+    {
+      "village": "大光里",
+      "stations": [
+        17,
+        18
+      ],
+      "votes": [
+        6,
+        389,
+        6,
+        351,
+        217
+      ],
+      "valid": 969,
+      "invalid": 13,
+      "cast": 982,
+      "eligible": 2135,
+      "historicalReferenceId": "10013040013"
+    },
+    {
+      "village": "水泉里",
+      "stations": [
+        19,
+        20
+      ],
+      "votes": [
+        7,
+        336,
+        2,
+        209,
+        113
+      ],
+      "valid": 667,
+      "invalid": 7,
+      "cast": 674,
+      "eligible": 1337,
+      "historicalReferenceId": "10013040014"
+    },
+    {
+      "village": "山腳里",
+      "stations": [
+        21,
+        22,
+        23,
+        24
+      ],
+      "votes": [
+        20,
+        797,
+        12,
+        523,
+        330
+      ],
+      "valid": 1682,
+      "invalid": 14,
+      "cast": 1696,
+      "eligible": 4056,
+      "historicalReferenceId": "10013040004"
+    },
+    {
+      "village": "南灣里",
+      "stations": [
+        25,
+        26
+      ],
+      "votes": [
+        6,
+        382,
+        2,
+        179,
+        119
+      ],
+      "valid": 688,
+      "invalid": 5,
+      "cast": 693,
+      "eligible": 1612,
+      "historicalReferenceId": "10013040015"
+    },
+    {
+      "village": "墾丁里",
+      "stations": [
+        27,
+        28
+      ],
+      "votes": [
+        5,
+        264,
+        2,
+        163,
+        149
+      ],
+      "valid": 583,
+      "invalid": 3,
+      "cast": 586,
+      "eligible": 1181,
+      "historicalReferenceId": "10013040016"
+    },
+    {
+      "village": "鵝鑾里",
+      "stations": [
+        29
+      ],
+      "votes": [
+        2,
+        218,
+        5,
+        188,
+        126
+      ],
+      "valid": 539,
+      "invalid": 3,
+      "cast": 542,
+      "eligible": 1050,
+      "historicalReferenceId": "10013040017"
+    }
+  ],
+  "remaining": [
+    "Cross-check town base result / official turnout and national catalogs; research_only until independently accepted.",
+    "Publish 2019 shapes as reference only; keep election-day legal boundaries unresolved.",
+    "Kanding returns are at counting-station level; wait for same-election scope notice."
+  ]
+}
