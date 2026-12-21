@@ -408,7 +408,7 @@ test('Village historical snapshot is selected by actual polling date and used fo
  assert.match(await readFile('artifacts/village-browser/kaohsiung-historical.csv','utf8'),/历史参考边界 2023-09-28/);
  await p.screenshot({path:'artifacts/village-browser/kaohsiung-2024-historical.png',fullPage:true});
  await p.selectOption('#historyYear','2020');await p.waitForFunction(()=>HistoryVillages.getData()?.d.year===2020);
- assert.match(await p.locator('#villageBoundaryVersion').textContent(),/现行参考边界 2026-11-26/);
+ assert.match(await p.locator('#villageBoundaryVersion').textContent(),/历史参考边界 2019-11-21/);
 });
 
 test('Village map stays above default candidate results and drills county then town then opens shared result dialog',{timeout:90000},async t=>{
@@ -906,4 +906,17 @@ test('Jianshi judicial comparison is scoped to the 1998 township total', {timeou
  await p.evaluate(i=>HistoryWorkspace.openContestOverview(i),id);
  const overview=p.locator('#historyJianshiOverview');await overview.waitFor();
  assert.match(await overview.innerText(),/1,423/);
+});
+
+test('Dated village layers stay tied to election, county and displayed result on mobile and desktop',{timeout:120000},async t=>{
+ for(const [office,year,county,date,width] of [['mayor',2014,'花莲县','2014-07',390],['president',2016,'台南市','2015-10',1440],['president',2020,'云林县','2019-11-21',390],['township',2022,'南投县','2022-11-18',1440]]){
+  const p=await page(t,route(office,year,county),{width,height:930});
+  const shape=p.locator('#villageMap path[data-unit]').first();await shape.waitFor();
+  assert.ok((await p.locator('#villageBoundaryVersion').textContent()).includes(date));
+  const id=await shape.getAttribute('data-unit');
+  const u=await p.evaluate(id=>{const a=HistoryVillages.getData();return [a.units.find(x=>x.id===id).name,a.matches.get(id)?.name,a.geometryByCounty.values().next().value.status]},id);
+  assert.equal(u[2],'historical_reference');assert.ok(u[1]);await shape.focus();await p.keyboard.press('Enter');
+  const selected=p.locator('#villageMap path[data-unit="'+id+'"]');await selected.focus();await p.keyboard.press("Enter");await p.locator("#historyResultDialog[open]").waitFor({timeout:6000});assert.ok((await p.locator("#historyDialogTitle").innerText()).includes(u[0]));assert.ok(await p.locator("#historyDialogRows tr").count()>0);
+  await p.screenshot({path:'artifacts/village-browser/dated-'+year+'.png'});await p.close()
+ }
 });

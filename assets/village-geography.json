@@ -2002,6 +2002,339 @@
       "attribution": "内政部地政司（2019-11-21 目录版）；Kaz9487/tw-election-atlas 简化转制；政府资料开放授权条款第1版",
       "license": "https://data.gov.tw/license",
       "exactElectionDayBoundary": false
+    },
+    {
+      "version": "atlas-10309-local-2014",
+      "date": "2014-07-01",
+      "datePrecision": "month",
+      "displayDate": "2014-07",
+      "available": true,
+      "status": "historical_reference",
+      "electionScope": {
+        "2014-11-29": {
+          "mayor": [
+            "regional"
+          ]
+        }
+      },
+      "countyFiles": {
+        "10015": "assets/village-history/2014-07-01/10015.json"
+      },
+      "sha256": "38c76552925d9c66f0818d59e89cfaad798fee5a38d73efd8d23d4a7e4ad21b0",
+      "sha256Basis": "sha256(concatenated lowercase SHA-256 of render files sorted by county code)",
+      "renderSHA256ByCounty": {
+        "10015": "a4fc10491e9e86ddaedb4fe64e1467681e27255051fcbd52b200b87923d1ae6a"
+      },
+      "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10309",
+      "sourceHashes": {
+        "10015": "975ac50fd4c199b515f5d559cd17b785b382f167d098f7af97acfd4bf30dedf3"
+      },
+      "excluded": [],
+      "offmapParts": [],
+      "attribution": "内政部 SEGIS 2014-07，Kaz9487/tw-election-atlas 简化转制，政府资料开放授权条款第1版",
+      "license": "https://data.gov.tw/license",
+      "exactElectionDayBoundary": false
+    },
+    {
+      "version": "atlas-10412-local-2016",
+      "date": "2015-10-01",
+      "datePrecision": "month",
+      "displayDate": "2015-10",
+      "available": true,
+      "status": "historical_reference",
+      "electionScope": {
+        "2016-01-16": {
+          "president": [
+            "regional"
+          ]
+        }
+      },
+      "countyFiles": {
+        "09007": "assets/village-history/2015-10-01/09007.json",
+        "09020": "assets/village-history/2015-10-01/09020.json",
+        "10002": "assets/village-history/2015-10-01/10002.json",
+        "10004": "assets/village-history/2015-10-01/10004.json",
+        "10005": "assets/village-history/2015-10-01/10005.json",
+        "10007": "assets/village-history/2015-10-01/10007.json",
+        "10008": "assets/village-history/2015-10-01/10008.json",
+        "10009": "assets/village-history/2015-10-01/10009.json",
+        "10010": "assets/village-history/2015-10-01/10010.json",
+        "10013": "assets/village-history/2015-10-01/10013.json",
+        "10014": "assets/village-history/2015-10-01/10014.json",
+        "10015": "assets/village-history/2015-10-01/10015.json",
+        "10016": "assets/village-history/2015-10-01/10016.json",
+        "10017": "assets/village-history/2015-10-01/10017.json",
+        "10018": "assets/village-history/2015-10-01/10018.json",
+        "10020": "assets/village-history/2015-10-01/10020.json",
+        "63000": "assets/village-history/2015-10-01/63000.json",
+        "64000": "assets/village-history/2015-10-01/64000.json",
+        "65000": "assets/village-history/2015-10-01/65000.json",
+        "66000": "assets/village-history/2015-10-01/66000.json",
+        "67000": "assets/village-history/2015-10-01/67000.json",
+        "68000": "assets/village-history/2015-10-01/68000.json"
+      },
+      "sha256": "6ae38861bd740bfe8b20086c919d08b18e5ef9b527dd21fa693141f76602a98c",
+      "sha256Basis": "sha256(concatenated lowercase SHA-256 of render files sorted by county code)",
+      "renderSHA256ByCounty": {
+        "09007": "611ff04e0a8b4cc5eed22311debf8c0c554cbe90a55893a3e9edfdc75bfd34a4",
+        "09020": "f55c71fe14c2522884d06607a4522b7e5cf1ffd0da958f4c6912301ed8933ecf",
+        "10002": "6cb21c1dcdd5eb2ad263d042124a8abc3065b9c8d598f230b7c719c010f99cf4",
+        "10004": "c227a7bd93305c5867ca72a684f89fe8b174d68a08b157fc2d43565f54eb4b31",
+        "10005": "602be592949153e9b1583e58a9c917d7b75e4cc86d78af62bd077ba9284906c0",
+        "10007": "bc00fdc31c726279e3c63c85e007be45146e37769118e19f4b7fbde23242f9b9",
+        "10008": "18186f6cb5c97255ac1289850f4f693162b1822cb17a37398d1d9757a857b27d",
+        "10009": "51ea0f107c51708822eb6189e9d1dbb8b16a0cc90aeaebd2888565270fe6f4b0",
+        "10010": "ff16ba81a72bb7737a35ed44c7b78be79204d83e03c55d8d47f3624e3c7fb9f0",
+        "10013": "073ba7c37b83ca0cccfbc899d83db3f51cc37c09d0cc84c5ec4668fe29f50898",
+        "10014": "e3c02215dc7b5f3a5326fdab797de9a11290bf8bb50f45f49e8ea428114bb42e",
+        "10015": "a4fc10491e9e86ddaedb4fe64e1467681e27255051fcbd52b200b87923d1ae6a",
+        "10016": "c7cbe112d304af81c737f0e4edb3a3584bc3e519ffa5d3fef54b82965610203b",
+        "10017": "773ed1c891fc270d614ef9691d39b8fd2eea36980dd732277b52239970c09572",
+        "10018": "aec2688737ae8a35ee73c58f37259a4b2c1a17a04788be4c5cd4dc20a0480be6",
+        "10020": "173f80f61fa791fdfb3b54916ad9889db102b7f5117dca3038d94e2be53b6f36",
+        "63000": "4a9838ea1731ca0328e87cea136f7d12554e627c235849a7d3980acbd10435ed",
+        "64000": "2d4089684790b8d91ecee8be3ed47124d7be9e578f5b80643c11f801c82e5383",
+        "65000": "ab83d5ea12abbbd31b651e18620ec46d498483b3d57f69a496d7875907a48aa4",
+        "66000": "c77fb4818e6d10c3d0ad3b475575a752dbf2b0904b14acfb93ff0167839a8ad9",
+        "67000": "4c9550d23d53ccde7adc8cc63cdaaccb42a0455188a6848fd3f37b6d5d04486b",
+        "68000": "4dba966d47adc557eb75cbafaafdc43bf6ad54f09fc026847b88f2e91225b0f7"
+      },
+      "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10412",
+      "sourceHashes": {
+        "09007": "235f4e6e181de3d602b3ecdb25181efd6473bb4407221f3dc522e25d82bf453e",
+        "09020": "f5163a1473164cbc0223da66c67942639167c89013c242cd4332efc9768193e0",
+        "10002": "1d239984ce24e40bd8621f405ddde1cd4a125bc41267cabdae484382c1704c7c",
+        "10004": "e31f52c7e3047b8d84cbc25a1f0f99c385eed352c3894a7aea2e44bb31ec025b",
+        "10005": "d5761bf552d34f23c279da82e72b54d2c0a156ed89cd87369dc1f769e6844cfc",
+        "10007": "bda3e51da38bd99cc43128ef01e2baafc35c598635c37588b7eb651058b70df9",
+        "10008": "1fe0fc50c53f5062fe894112f8d74b10aca6f9fdba72649c8845bc4c584a8d0c",
+        "10009": "aa3111585cacf5ba93a54667c6c49b669b478a82a7f3c337d2c48b71a214897b",
+        "10010": "872b22e9b964b27ac85f71370f71766b5993e6a7bc2a3a2dbd3dcc335e4cd850",
+        "10013": "62266be4bb4f8af9a77a8779ec671d4683605ae9613fdd1a938b741f19fe2b63",
+        "10014": "44822a303be31a2aaab484dd416692e1601d3ba306bfa83729aefeb1d8aef453",
+        "10015": "975ac50fd4c199b515f5d559cd17b785b382f167d098f7af97acfd4bf30dedf3",
+        "10016": "65bc0dbdb2c77b5479c8347a2b1b80a02b7746f8c98c8073e22152cef8a53789",
+        "10017": "252d50af32ad2f33eefaa76d2c80ea8b97501af291223a4864f7e6ec62b4c746",
+        "10018": "1b1aa4f8bdf536ec45832ce5e2342647ecb5fda2834a96287305f392e6507862",
+        "10020": "e9be1ee3fab700b8077a7f28431fad4525da629e677f9dc03c094af8c68f8c25",
+        "63000": "d2cfbad240c113862054540588dba86eb8b85ba4a2d4e9c87206c0c1be131a4a",
+        "64000": "bb971ec9e19cac1e71997dde6d2c66a9baea91a15a903f83f42430e552a43dad",
+        "65000": "2916e2270ccb5f2474e38e6dabee438ffa1adf1e0a236a1fc9421db51cc65f5c",
+        "66000": "d5846625f31651249aaca1ed3197a39822fb551d6336324d79b9fa19c76a4ab9",
+        "67000": "b39da6c761908e10c3297f4966fae7a4f1da6901c5ddb73420c28bcf69f0dbd1",
+        "68000": "76986104e4d1141d900e1ab1d2b9773d007a6e122940015d206637ddf053ed17"
+      },
+      "excluded": [
+        "10013280006"
+      ],
+      "offmapParts": [],
+      "attribution": "内政部 SEGIS 2015-10，Kaz9487/tw-election-atlas 简化转制，政府资料开放授权条款第1版",
+      "license": "https://data.gov.tw/license",
+      "exactElectionDayBoundary": false
+    },
+    {
+      "version": "atlas-108-local-2020",
+      "date": "2019-11-21",
+      "datePrecision": "day",
+      "displayDate": "2019-11-21",
+      "available": true,
+      "status": "historical_reference",
+      "electionScope": {
+        "2020-01-11": {
+          "president": [
+            "regional"
+          ]
+        }
+      },
+      "countyFiles": {
+        "09007": "assets/village-history/2019-11-21/09007.json",
+        "09020": "assets/village-history/2019-11-21/09020.json",
+        "10002": "assets/village-history/2019-11-21/10002.json",
+        "10004": "assets/village-history/2019-11-21/10004.json",
+        "10005": "assets/village-history/2019-11-21/10005.json",
+        "10007": "assets/village-history/2019-11-21/10007.json",
+        "10008": "assets/village-history/2019-11-21/10008.json",
+        "10009": "assets/village-history/2019-11-21/10009.json",
+        "10010": "assets/village-history/2019-11-21/10010.json",
+        "10013": "assets/village-history/2019-11-21/10013.json",
+        "10014": "assets/village-history/2019-11-21/10014.json",
+        "10015": "assets/village-history/2019-11-21/10015.json",
+        "10016": "assets/village-history/2019-11-21/10016.json",
+        "10017": "assets/village-history/2019-11-21/10017.json",
+        "10018": "assets/village-history/2019-11-21/10018.json",
+        "10020": "assets/village-history/2019-11-21/10020.json",
+        "63000": "assets/village-history/2019-11-21/63000.json",
+        "64000": "assets/village-history/2019-11-21/64000.json",
+        "65000": "assets/village-history/2019-11-21/65000.json",
+        "66000": "assets/village-history/2019-11-21/66000.json",
+        "67000": "assets/village-history/2019-11-21/67000.json",
+        "68000": "assets/village-history/2019-11-21/68000.json"
+      },
+      "sha256": "68af056e8e6379aa27b4de61a3345023b075b52f5bd0aa11a06ebcd3ddb13a08",
+      "sha256Basis": "sha256(concatenated lowercase SHA-256 of render files sorted by county code)",
+      "renderSHA256ByCounty": {
+        "09007": "c107e88a2ccb9e59d7484d482e61a356dd8aa985eb529274cf357caabc25a214",
+        "09020": "81f8a3ded2d9e911adb5a150b84cf7c8e9b0c2289b50e2d34b6e01ef675b3100",
+        "10002": "ef16df7859bc71370f8797b3b44c13d96ca4abe724d98df5dc7e23fdacca2b4b",
+        "10004": "80aa3916b1c144609ef2aca112e117e685e86786b0f47383d1586eac16e5d08b",
+        "10005": "0a70287b12cc8e215667b10cc61c8100a23661d9cd1340299c219181e3e6f602",
+        "10007": "16ab07dc0be189ee7f1e0e04aff52c1abaae57acea1c7fb53f73e09cebb1e57c",
+        "10008": "15f0ba60145b019d0320f34f59893887b78d68606b21b79c91eddab396a74660",
+        "10009": "2f3f1e609e3ed41ffa917e341b8b7a8b66f43f6b7b929882545e22326f083fb4",
+        "10010": "cdf478f1486a5263de5798a6d20afac34ac095779fcab22c6554b146736ec55c",
+        "10013": "3a9f6b9daf7174cc168fc376279c1fee3d360cb6ea17df09eaf3613c06110493",
+        "10014": "92651426b65cde45244826498c0d703b2d3dc7d2ee6bedc382d8bf9d0944dd3d",
+        "10015": "41801e2f27756af5b9416a707deee8df0285bce0e2b426306e07a3a647c00975",
+        "10016": "9408d3cdff5525e07f2625e18cf0fc5bf07d7eba790615c7284983362fe6fc1f",
+        "10017": "1dd216ade4ab1efaff01ea2c9ee4d0dcaf04578e466b053e73615d5d2cbb90b5",
+        "10018": "98c4e29da27f2db0a0047d9c99cea4c69cfcd5f06fa6925f182caddca905397f",
+        "10020": "dcc8d81e1494a24b671e1cd4cb69899583dd3ee3bcade7747abc60e603779fd6",
+        "63000": "bcedf399ffb75a1d7794c50f5f8ea5726454820627a9fe9eed1c484b73c7f6e2",
+        "64000": "de9768caac3e68c64e76c8145d87a9c78368fa14b043140e359cd90271f040f0",
+        "65000": "1dc68d028969a12e49d71f3973e4072def5280ff55d522c525b6b12c71b2de04",
+        "66000": "64cceecd4ac64a7c65ff367ddab61eed65ea1fca2368fe59a2490026110d06a1",
+        "67000": "ebce95a5d41036caea404cae0024087ba79844d0f54374b46aca08f561730a82",
+        "68000": "5f56c0488de5b4d1a3bf1dd44771fef7a7b1cc22621653628acb3e3a56abca9d"
+      },
+      "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/108",
+      "sourceHashes": {
+        "09007": "8f9113d61c6e80e5c2439edc4322755ca940de7a987e069e25a382203cf2d4c2",
+        "09020": "5cf7e1be376793cc81483d0386b891db37ecaac1dc1b76a328d80764c99801c9",
+        "10002": "851c573b4a1ea4e8e46a20cb3e3465a0f8c0fad7969f96a948f5cd122f1dc756",
+        "10004": "834329c34ec95d7ff2fc77c31e9df63c9f7a4c8064886bd84848d4891ea09513",
+        "10005": "1a909b247ac2cd9caf3018e2fdbc2e650ef48403849b4de7822d6d56e250325d",
+        "10007": "e267443196a1282035446091155cf72ec2820b978ef61f2028c2447381e40fc6",
+        "10008": "e71320b13bb5203f32a7f739fed392a33b9d7ff35ee0ad6183f54905a51ac270",
+        "10009": "9ad7505ec615c569bededdd1417bc2eac15e31fd276c7920e91f261f6564d0d5",
+        "10010": "68fbef753892444f83cea52ab1e05d867f8cb71385aee86133eec912b360211e",
+        "10013": "fae4c4602e90a361c10e94612d4d00c889d1c42f5e50d69878cf94a169231bb3",
+        "10014": "34efc6bc8e76205a08c551069e39bd9bae2fca05f5136989ccf58c04d79b36e2",
+        "10015": "bef1456cbefbe9ce57360f795b14251a95c13e396ac536b0e3cbec28c27a1517",
+        "10016": "a1f3e89698bde695c377eb399fd7c2a441fe652ceafad454abfcf6a93cb59e6c",
+        "10017": "2886497760b6f9e92056652c7cebc4846422e79f77841eba222445d97cf71447",
+        "10018": "c3dad6b46fbab26475436f096325cdb769be8b03905654b69e106da0a9f80d62",
+        "10020": "29d1d3751cd7dc6dcf90e8a43266de4b013ca63e97bafedbbbcff36a24f81b7e",
+        "63000": "18f1427bef8f3ba465ae568196d5027eeec161444f1c43875497053f358a9cee",
+        "64000": "cc7e99ad01b3d1377d34c8e8ee89dafaabb4f3def2cb5ac1451125d737dd0ffd",
+        "65000": "9836d59752d01bef8dc42a7a1a88432daf8bd50d532134cbd5892e7d50d49b78",
+        "66000": "1e5f0c47f01f2f829c1d422dce7fa58b131b16fd0dddd23c5f9f5cd6763449fa",
+        "67000": "3aa5a81e4fcf5db81e8ffa47c82174bd6f78f020561e581192216cdadde07264",
+        "68000": "d0181a357b8aaff5daae04d2947409b2e50c25de132734f5e26c140d7176e13a"
+      },
+      "excluded": [
+        "10013280006"
+      ],
+      "offmapParts": [],
+      "attribution": "内政部地政司 2019-11-21，Kaz9487/tw-election-atlas 简化转制，政府资料开放授权条款第1版",
+      "license": "https://data.gov.tw/license",
+      "exactElectionDayBoundary": false
+    },
+    {
+      "version": "atlas-111-local-2022",
+      "date": "2022-11-18",
+      "datePrecision": "day",
+      "displayDate": "2022-11-18",
+      "available": true,
+      "status": "historical_reference",
+      "electionScope": {
+        "2022-11-26": {
+          "mayor": [
+            "regional"
+          ],
+          "township": [
+            "regional"
+          ]
+        },
+        "2022-12-18": {
+          "mayor": [
+            "regional"
+          ]
+        }
+      },
+      "countyFiles": {
+        "09007": "assets/village-history/2022-11-18/09007.json",
+        "09020": "assets/village-history/2022-11-18/09020.json",
+        "10002": "assets/village-history/2022-11-18/10002.json",
+        "10004": "assets/village-history/2022-11-18/10004.json",
+        "10005": "assets/village-history/2022-11-18/10005.json",
+        "10007": "assets/village-history/2022-11-18/10007.json",
+        "10008": "assets/village-history/2022-11-18/10008.json",
+        "10009": "assets/village-history/2022-11-18/10009.json",
+        "10010": "assets/village-history/2022-11-18/10010.json",
+        "10013": "assets/village-history/2022-11-18/10013.json",
+        "10014": "assets/village-history/2022-11-18/10014.json",
+        "10015": "assets/village-history/2022-11-18/10015.json",
+        "10016": "assets/village-history/2022-11-18/10016.json",
+        "10017": "assets/village-history/2022-11-18/10017.json",
+        "10018": "assets/village-history/2022-11-18/10018.json",
+        "10020": "assets/village-history/2022-11-18/10020.json",
+        "63000": "assets/village-history/2022-11-18/63000.json",
+        "64000": "assets/village-history/2022-11-18/64000.json",
+        "65000": "assets/village-history/2022-11-18/65000.json",
+        "66000": "assets/village-history/2022-11-18/66000.json",
+        "67000": "assets/village-history/2022-11-18/67000.json",
+        "68000": "assets/village-history/2022-11-18/68000.json"
+      },
+      "sha256": "8d56188e62c77076356c77e7a1c3cc5aed20b19521ffed7ebc4a94468f916d02",
+      "sha256Basis": "sha256(concatenated lowercase SHA-256 of render files sorted by county code)",
+      "renderSHA256ByCounty": {
+        "09007": "55c2c830ede9751a998d5d3d6d48e3bd83f4ea2000e720b6e85cb9fd09f61519",
+        "09020": "338846302a690b10678bd5fa17ea2d487092045adb71d64e11d01cf044f64e51",
+        "10002": "bd7ad75c0b2237f02e2577bc3966d428edc178ea69366bd518ae156e286d14d4",
+        "10004": "fb181d9fc7e3760f19a435563a11b515cc78b8f8f30e03da8517332667030bf2",
+        "10005": "b6a7950080d247c0d8f03974b0fc0e6a5fee4de2fbbb041d3e353d0ea55ff02c",
+        "10007": "900f844d9ac81dd9616ae7f6fdb4b2abf90a2665ade2f912844f96f710fca9df",
+        "10008": "d477f9f6e25a361eacda50dd2c31a9ed9074023948a8c57611e8d2d207e92727",
+        "10009": "fb3557ede135673a0bb89f9ff1e2cb1b658f3c355a8d2741fc57c79985f92177",
+        "10010": "47d4cf0b614f3baa3ef4d6875b2ea59674887781409c1a63e47d3a550b889b76",
+        "10013": "56aaecf42cbc9f84e5033a53394025f1f8aad6f9d97e432cdc2e9f87ad512f78",
+        "10014": "679644e509e2472fbe3c92c8d6bac0d1d699cf9c5fd04613800752d15297d332",
+        "10015": "6b0adbb053cd91b553058c02dcd872f19f8dc6fdec1e435f75c15ddc8c7bbf13",
+        "10016": "7f3ed2b22e604f052163408ece7853dfc22cf33bda02024cb940834fd1aad7a3",
+        "10017": "b7e4692b0ef43fa67e3e6e859329521db327bbc389e8db6a1f42ef0af96f4f64",
+        "10018": "ac399996bdf1a0d53a44006aad3c5f31b677bf0f16a03b2a15100486927fd119",
+        "10020": "05a8ba624193deff89e3c34b99682b027d50cc6e28af012ad11388174c4cc32d",
+        "63000": "4f9c232eaa758a867de6be168ff2a033aee52ce2762669071ce81ef6436fdb42",
+        "64000": "1b9600c28b1a38e840d83126f6e019dca7c646e159f6b73df62acc18f7b609ac",
+        "65000": "60d6f8932a0f3052b1d0352a7ff2655f9f1edaa9bd2e699b78b1a3d9c8c89811",
+        "66000": "919b178eb25a5883bf8c7c0287b09e73668c748b09da4661f0a37437b7862325",
+        "67000": "b4d0cc8cd69c7a86452b2f56e2720fa1c01a4ef4356aef3b064488eb4ade804b",
+        "68000": "04b64e10a129e42818760e5a76e5baee649c0ccb884cf23328c685e1889332c6"
+      },
+      "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/111",
+      "sourceHashes": {
+        "09007": "c27610b788528d73925ba6f1e1b0674bbd6ed65eaf09e3f5b7ff40cd3d5852ce",
+        "09020": "8b643de9de6596456468bf046a245571d1642044a261173bf494fe79759dc140",
+        "10002": "676c4eeb6407115f9533bad267e22eaf94d734c778f7c0ba83d0245482141bb6",
+        "10004": "fec8c7cd274af1aa94c70f896d2d3200e33ab2fd21f7c20e18c905d494255f80",
+        "10005": "39b408729b472a5ef0989310602d8cd7ddee0387d28ce8942d6902debf4c07c6",
+        "10007": "a3e9787842e84cd208967aa849d73f50e9fb1c90695d33743a2cf270a5d4bffe",
+        "10008": "8788fe49efd995503f8474d6a6f81386095dcb554bedfd27cd8fad62c9a5a933",
+        "10009": "73464af63c25eed983caee48f7ffa77350529681c2f1e00c97b9e17ecff41c5e",
+        "10010": "9751d89acbfe312a355d5b8e13d9a7a5ba7285189785962a13a3a4a5605be29a",
+        "10013": "474410e708de8c36982a6d63c2fff75e41c5f93867ad73c79811090ed36eb859",
+        "10014": "93886e3dba9afdbb9207f6c34bc32906d8b688730cc336c79a74c4f75b05c8b6",
+        "10015": "0594826a50830b61748dfd38f22354120a7d8ebc89c2f216272612608752dc90",
+        "10016": "99df786ccae4f9566ec4aa98d1a6d31823f0b966cac309c8c711aab56f562b06",
+        "10017": "3f5e9daefb01b73b23a2766b6c21554e89d377d295c4113313a701506f0145aa",
+        "10018": "f74644d73037c647f8219a630067e2807b8f418bd0339298907c0ff00d2492f7",
+        "10020": "8cd0ae78c4b6eaed12126b32e21e5fce43bb5580138ae72b3572929ca17d53ad",
+        "63000": "f81a542657484d338118b6293598020d1f5fe89f88e4d00e4b7aa0c046650aa4",
+        "64000": "b4867769de4acd4cb34fca994e9bcdc3b91dba3f4062ad049635f407e47c6788",
+        "65000": "c32275fb57835a0832abb693fb9f983ce5d0f0a2d6a00442e19dc1b8e36eaf75",
+        "66000": "0a87de6f8ffe6a1866dd07b5a4d3abd565c40aa3b69f59e0fee79d1422728d30",
+        "67000": "419f992e98ea4d16da684d2ebda94f72977df09ff38ab06d7aa4ae8882965998",
+        "68000": "2572259b4c29d6ef4a50c7888a6cf60745c098631c6165df454f76bb0dbc3ace"
+      },
+      "excluded": [
+        "10013280006"
+      ],
+      "offmapParts": [
+        "10002040003"
+      ],
+      "attribution": "内政部地政司 2022-11-18，Kaz9487/tw-election-atlas 简化转制，政府资料开放授权条款第1版",
+      "license": "https://data.gov.tw/license",
+      "exactElectionDayBoundary": false
     }
   ],
   "relations": [],

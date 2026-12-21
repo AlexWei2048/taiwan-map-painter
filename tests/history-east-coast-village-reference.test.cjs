@@ -23,7 +23,7 @@ test('two dated packages bind only ten published legislative shards and preserve
  const read=p=>JSON.parse(bytes(p));
  const sha256=b=>crypto.createHash('sha256').update(b).digest('hex');
  const m=read('assets/village-elections/manifest.json'),registry=read('assets/village-geography.json');
- const v=registry.versions.filter(k=>k.electionScope);a.equal(v.length,2);
+ const v=registry.versions.filter(k=>k.electionScope);a.equal(v.length,6);
  for(const t of v){
   const hashes=Object.entries(t.countyFiles).sort().map(([code,f])=>{const h=sha256(bytes(f));a.equal(h,t.renderSHA256ByCounty[code]);return h});
   a.equal(sha256(hashes.join('')),t.sha256);a.equal(t.exactElectionDayBoundary,false);
@@ -32,7 +32,7 @@ test('two dated packages bind only ten published legislative shards and preserve
  for(const d of m.datasets)for(const county of d.counties.filter(x=>['10002','10015'].includes(x.code))){
   const s=read(county.file),plan=C.shardGeometrySelection(registry,s);
   const target=d.office==='legislative'&&(d.year===2016&&d.ballot==='party'||d.year===2020&&['regional','party','plains','mountain'].includes(d.ballot));
-  if(!target){a.equal(plan.attribution,undefined,county.file);continue}
+  if(!target){a.ok(!v.some(k=>k.version.endsWith('-east-reference')&&k.version===plan.version),county.file);continue}
   count++;a.equal(plan.status,'historical_reference');a.equal(s.mapRenderable,false);a.deepEqual(C.validate(s),[]);
   const features=read(plan.files[0]);const match=C.referenceMatches(s.units,features),combined=C.combinedReferences(s.units,features);
   a.equal(match.size+combined.size,s.units.length,county.file);
