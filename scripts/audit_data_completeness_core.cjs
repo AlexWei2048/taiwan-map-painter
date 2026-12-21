@@ -8,7 +8,12 @@ function scan(s,year,kind,source,ctx={}){
  const em=new Map(s.elections.map(e=>[e.election_id,e])),dm=new Map(s.contests.map(d=>[d.contest_id,d])),byD=group(s.candidacies,x=>x.contest_id),dids=new Set(),cids=new Set();
  for(const d of s.contests){const e=em.get(d.election_id),office=e?.office||kind,el=d.electorate||e?.electorate||"regional",c={office,electorate:el,level:"contest",county:d.county_name,district:d.district_name,id:d.contest_id},cs=byD.get(d.contest_id)||[],party=kind==="legislative"&&el==="party";
  if(dids.has(d.contest_id))add(c,"conflict","duplicate_contest_id");dids.add(d.contest_id);if(!e)add(c,"conflict","orphan_election");if(!cs.length)add(c,"missing","candidate_records");
- if(!party&&!num(d.seats))add(c,"missing","seats");if(office==="council"&&!num(d.reserved_seats)){const g=d.reserved_seats_group;const valid=g&&num(g.reserved)&&g.reserved>0&&g.source&&Array.isArray(g.contestIds)&&g.contestIds.includes(d.contest_id)&&g.contestIds.length>1;if(!valid)add(c,"unverified","reserved_seats","须区分未知与不适用");else if(g.verification_status==="pending_original_notice"&&d.contest_id===g.contestIds[0])add({...c,level:"shared_group",id:g.id,district:g.districts.join("、")},"unverified","reserved_seats",g.verification_note);}if(office==="council"&&el==="regional"&&!d.scope_names?.length&&!s.councilDistrictGeometry?.[d.contest_id])add(c,"missing","district_scope");
+ if(!party&&!num(d.seats))add(c,"missing","seats");if(office==="council"&&!num(d.reserved_seats)){const g=d.reserved_seats_group;const valid=g&&num(g.reserved)&&g.reserved>0&&g.source&&Array.isArray(g.contestIds)&&g.contestIds.includes(d.contest_id)&&g.contestIds.length>1;if(!valid)add(c,"unverified","reserved_seats","须区分未知与不适用");else if(g.verification_status==="pending_original_notice"&&d.contest_id===g.contestIds[0])add({...c,level:"shared_group",id:g.id,district:g.districts.join("、")},"unverified","reserved_seats",g.verification_note);}if(office==="council"&&el==="regional"&&!d.scope_names?.length&&!s.councilDistrictGeometry?.[d.contest_id]){
+  const ev=d.scope_evidence,names=d.printed_villages;
+  const written=year===1994&&c.county==='新竹市'&&ev?.kind==='verified-historical-legal-text'&&ev.source&&ev.printed_page===895&&ev.scope_treatment==='part_of_administrative_district'&&Array.isArray(names)&&names.length===ev.unit_count&&new Set(names).size===names.length&&names.every(n=>n.endsWith('里'));
+  if(written)add(c,"unverified","historical_boundary","市志第895页表5-6列明"+ev.unit_count+"里，尚缺同届里界。");
+  else add(c,"missing","district_scope");
+ }
  if(!party&&num(d.seats)&&cs.length&&cs.every(x=>typeof x.elected_official==="boolean")&&cs.filter(x=>x.elected_official).length!==d.seats)add(c,"conflict","elected_count_vs_seats",`当选 ${cs.filter(x=>x.elected_official).length}; 名额 ${d.seats}`);
  const v=cs.length&&cs.every(x=>num(x.votes))?sum(cs.map(x=>x.votes)):null;
  if(kind!=="legislative")profile(c,d,v);else if(num(d.valid_votes)&&num(v)&&v!==d.valid_votes)add(c,"conflict","valid_votes",`统计 ${d.valid_votes}; 候选人合计 ${v}`);
@@ -163,7 +168,7 @@ function extra(archive,kinmen,availability,queue){
  add(1992,"legislative","连江县","","unverified","regional_town_candidate_transposition","assets/history-legislative-1992-local.json","原报塘岐、后沃两名候选人票数对调为唯一单组对账修复，待原始票表复核","county");
  add(1992,"legislative","","","partial","local_turnout_residual","assets/history-legislative-1992-local.json","山地地方与全区有效票已一致，选举人数差27、投票人数及无效票差15；平地统计差额仍待定位","national");
  for(const y of [1996,2000])add(y,"president","台南市","中区、西区","unverified","historical_boundary","history-presidential.js","采用合并后轮廓","town");
- add(1992,"legislative","","","unverified","historical_boundary","history-legislative.js","金门和马祖仍采用参考年份归属，其他选区采用政大当届乡镇归属及现行近似轮廓","map");
+ add(1992,"legislative","","","unverified","historical_boundary","history-legislative.js","金门和连江有当届范围依据，27区所用几何仍为近似轮廓","map");
  if(availability.status!=="published")add(2026,"local","","",availability.status==="awaiting_results"?"not_yet_available":"unscanned","official_results","assets/history-2026-availability.json","选举结果未发布或须另行扫描","year");
  const precise=queue?scan1994TownshipQueue(archive,queue):{issues:[],coverage:[]};
  return {issues:[...issues,...precise.issues],coverage:precise.coverage};
