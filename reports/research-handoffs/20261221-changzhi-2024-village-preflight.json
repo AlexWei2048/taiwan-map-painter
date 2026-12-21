@@ -5,8 +5,10 @@
   "source": {
     "url": "https://web.cec.gov.tw/api/file/53bf9518-9490-4b3f-80d0-5cdc7a9de977.pdf#page=1",
     "landing": "https://web.cec.gov.tw/ptec/article/43299",
-    "access": "official PDF indexed page; direct original bytes access timed out",
-    "sha256": null
+    "access": "Official county PDF rendered page visually inspected with printed labels, 24 sequential station rows and control totals; two attempts to download exact PDF bytes timed out",
+    "sha256": null,
+    "originalPageVisuallyInspected": true,
+    "byteDownloadStatus": "2 connection timeouts; no digest claimed"
   },
   "candidateOrder": [
     {
@@ -684,7 +686,7 @@
     "valid": 10206,
     "invalid": 79
   },
-  "completion": "verification candidate only; fetch exact bytes, check printed rows independently, validate dated map topology and election-day scope before publication",
+  "completion": "candidate only; fix raw PDF byte digest and complete independent replay before release",
   "referenceGeometry": {
     "source": "assets/village-history/2022-11-18/10013.json",
     "versionDate": "2022-11-18",
