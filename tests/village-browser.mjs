@@ -1002,3 +1002,27 @@ test('Yilan 2026 Indigenous partial original returns use only screened dated ref
   assert.match(await p.locator('#villageMap').getAttribute('aria-label'),/参考地图/);
  }));
 });
+
+test('Fuli election local browser shows all 13 historical reference villages and exact village detail', {timeout:65000}, async t=>{
+ const p=await browser.newPage({viewport:{width:1440,height:930}});
+ t.after(()=>p.close());
+ await p.route('https://static.cloudflareinsights.com/**',r=>r.fulfill({body:''}));
+ const errs=[];p.on('pageerror',x=>errs.push(x.message));
+ const id='by:township:2023-06-18:花蓮县:富里鄉';
+ await p.goto(base+'#/history/township/2023/'+encodeURIComponent('花莲县')+'?nature=by-election&byContest='+encodeURIComponent(id),{waitUntil:'domcontentloaded'});
+ const scope=p.locator('#byElectionPrintedVillageReturns');
+ const sum=scope.locator('summary');await sum.waitFor();assert.match(await sum.innerText(),/查看村里地图、得票与统计/);
+ await sum.click();const marks=scope.locator('svg[data-by-village-reference] [data-reference-village]');
+ await marks.first().waitFor();assert.equal(await marks.count(),13);
+ assert.match(await scope.locator('.by-village-reference').innerText(),/非投票日法定界线/);
+ const row=scope.locator('[aria-label="村里得票与投票统计"] table tbody tr');assert.equal(await row.count(),13);
+ await marks.first().focus();await p.keyboard.press('End');
+ let detail=scope.locator('[data-by-village-detail]');
+ assert.match(await detail.innerText(),/学田村.*江东成 157 票.*有效票 253/);
+ await marks.first().focus();await p.keyboard.press('Home');
+ assert.match(await detail.innerText(),/吴江村.*刘文祥 83 票.*有效票 178/);
+ await p.setViewportSize({width:390,height:844});
+ assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),true);
+ assert.equal(await marks.count(),13);
+ assert.deepEqual(errs,[]);
+});
