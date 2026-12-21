@@ -198,15 +198,15 @@ function referenceAlias(u){
 function referenceMatch(u,features){
  if(u.unitType!=='village')return null;
  const a=referenceAlias(u);
- const found=features.filter(f=>f.county===u.county&&f.town===u.town&&(referenceName(f.name)===u.name||
+ const found=features.filter(f=>f.county===u.county&&f.town===u.town&&(referenceName(f.name)===referenceName(u.name||'')||
   (a&&u.name===a[2]&&u.county===a[4]&&u.town===a[5]&&f.id===a[1]&&f.name===a[3])));
  return found.length===1?{feature:found[0],status:'reference',comparable:false}:null;
 }
 function referenceMatches(units,features){
  const key=(c,t,n)=>[c,t,n].join('|'),index=new Map(),ids=new Map(),counts=new Map(),matched=new Map(),used=new Map();
  for(const f of features){const k=key(f.county,f.town,referenceName(f.name));if(!index.has(k))index.set(k,[]);index.get(k).push(f);if(!ids.has(f.id))ids.set(f.id,[]);ids.get(f.id).push(f)}
- for(const u of units){const k=key(u.county,u.town,u.name);counts.set(k,(counts.get(k)||0)+1)}
- for(const u of units){const k=key(u.county,u.town,u.name);if(counts.get(k)!==1)continue;const a=referenceAlias(u);
+ for(const u of units){const k=key(u.county,u.town,referenceName(u.name||''));counts.set(k,(counts.get(k)||0)+1)}
+ for(const u of units){const k=key(u.county,u.town,referenceName(u.name||''));if(counts.get(k)!==1)continue;const a=referenceAlias(u);
   const choices=[...new Set([...(index.get(k)||[]),...(a?ids.get(a[1])||[]:[])])],m=referenceMatch(u,choices);
   if(m){matched.set(u.id,m.feature);used.set(m.feature.id,(used.get(m.feature.id)||0)+1)}
  }
@@ -305,9 +305,46 @@ function shardGeometrySelection(registry,s){
  if(!checkedDatedReference(s,scope)||v?.version!==p.version||v.date!==p.date||!Array.isArray(parts)||!parts.length||parts.some(n=>!Number.isInteger(n)||n<=0))return {status:'boundary_pending',version:null,date:null,files:[]};
  return {status:'current_reference',version:p.version,date:p.date,files:parts.map(n=>'assets/map-villages-current-'+n+'.json'),source:v.source,sha256:p.sha256,exactElectionDayBoundary:false};
 }
+// Only the reviewed source names, codes and dates can use these label pairs.
+const datedGlyphs=[
+ ['2016-01-16','650000300054','灰瑶里','65000030054','灰?里'],
+ ['2016-01-16','670000700004','晉江里','67000070004','晋江里'],
+ ['2020-01-11','100090100015','沟坝里','10009010015','沟埧里'],
+ ...['2016-01-16','2020-01-11','2022-11-26'].flatMap(day=>[
+  [day,'660002200004','龟壳里','66000220004','龟売里'],
+  [day,'670001400004','檨林里','67000140004','檨林里']
+ ])
+];
+function datedDisplayUnits(s,features){
+ if(s.office==='legislative'&&['2016-01-16','2020-01-11'].includes(s.electionDate)){
+  if(s.countyCode==='10016')return s.units.map(u=>u.sourceCode==='100160100031'&&u.town==='马公市'&&u.name==='[嵵]里里'?{...u,name:'嵵里里'}:u);
+  if(s.countyCode==='09007')return s.units.map(u=>{
+   if(u.unitType!=='combined'||!u.nameOfficial)return u;
+   const name=u.name.replace('复興村','复兴村').replace('橋仔村','桥仔村');
+   const original=u.nameOfficial.split('、'),parts=name.split('、');
+   if(parts.length!==original.length||!parts.every((n,i)=>features.some(f=>f.name===n&&f.nameOfficial===original[i]&&f.townId===u.townCode)))return u;
+   return {...u,name};
+  });
+ }
+ if(s.ballot!=='regional'||!['president','mayor'].includes(s.office))return s.units;
+ const pairs=datedGlyphs.filter(([day,code])=>day===s.electionDate&&code.startsWith(s.countyCode));
+ if(!pairs.length)return s.units;
+ return s.units.map(u=>{
+  const pair=pairs.find(([,code,label,id,name])=>u.unitType==='village'&&u.name===label&&u.sourceCode===code&&features.some(f=>f.id===id&&f.townId===u.townCode&&f.town===u.town&&f.county===u.county&&f.name===name));
+  return pair?{...u,name:pair[4]}:u;
+ });
+}
+// Same-name/code geometries with <10% intersection over union across
+// the 2016 and 2018 reference layers. Do not transfer the newer shape to older returns.
+const disputedLegacyIds=new Set(["10008040002", "10008050003", "10008050007", "10008050009", "10008050010", "10015020012", "10016040001", "10016040003", "10017060017", "63000100029", "63000100039", "65000090027", "65000090028", "65000110012", "65000110050", "66000180009", "66000180014", "67000150007", "67000160018", "68000090027"]);
+function usableVillageFeatures(s,features){
+ if(!['2014-11-29','2016-01-16'].includes(s.electionDate))return features;
+ return features.filter(f=>!disputedLegacyIds.has(f.id));
+}
 function shardReferenceMatches(s,features){
+ features=usableVillageFeatures(s,features);
  const scope=datedReferenceScope(s);
- if(!scope)return referenceMatches(s.units,features);
+ if(!scope)return referenceMatches(datedDisplayUnits(s,features),features);
  const matches=new Map(),byCode=new Map(),claims=new Map();
  if(!checkedDatedReference(s,scope))return matches;
  for(const f of features)byCode.set(f.id,byCode.has(f.id)?null:f);
@@ -322,7 +359,7 @@ function shardReferenceMatches(s,features){
  for(const [id,g] of matches)if(claims.get(g.id)>1)matches.delete(id);
  return matches;
 }
-function shardCombinedReferences(s,features){return datedReferenceScope(s)?new Map():combinedReferences(s.units,features)}
+function shardCombinedReferences(s,features){features=usableVillageFeatures(s,features);return datedReferenceScope(s)?new Map():combinedReferences(datedDisplayUnits(s,features),features)}
 
 function geometryLabel(g){return !g||g.status==='boundary_pending'?'当届边界待核':g.status==='read_failure'?'图资读取失败（'+g.date+'）':g.status==='historical_reference'?'历史参考边界 '+(g.displayDate||g.date):'现行参考边界 '+g.date}
 function divisionChanges(registry,u){
@@ -383,5 +420,5 @@ function overviewMetrics(rs){
  const s=summary(rs),singles=rs.filter(r=>r.unit.unitType==='village'),combined=rs.filter(r=>r.unit.unitType==='combined').length;
  return {...s,singles:singles.length,combined,unresolved:rs.length-singles.length-combined,turnout:s.registered_voters>0?100*s.ballots_cast/s.registered_voters:null,validRate:s.ballots_cast>0?100*s.valid_votes/s.ballots_cast:null};
 }
-return{integer,validate,result,summary,courtVersionScope,referenceName,referenceMatch,referenceMatches,combinedReferences,shardCombinedReferences,shardReferenceMatches,geometrySelection,shardGeometrySelection,geometryLabel,divisionChanges,comparable,rateParties,parentScope,tieParties,mapMetric,overviewMetrics,electionStatus,trendPoints,legislativeVillageCandidateScope,legendVoteTotals,canvasInsetBox,fitCaptionFont};
+return{usableVillageFeatures,integer,validate,result,summary,courtVersionScope,referenceName,referenceMatch,referenceMatches,combinedReferences,shardCombinedReferences,shardReferenceMatches,geometrySelection,shardGeometrySelection,geometryLabel,divisionChanges,comparable,rateParties,parentScope,tieParties,mapMetric,overviewMetrics,electionStatus,trendPoints,legislativeVillageCandidateScope,legendVoteTotals,canvasInsetBox,fitCaptionFont};
 });

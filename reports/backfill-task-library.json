@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "d46fa38aea1066e6afdfcb0ca822796c9419b6f1",
+  "revision": "5ee723ea8245cf32e6478e64512a2437d8d4bbc6",
   "sourceVerification": {
     "version": "2026-12-11",
     "method": "evidence_based",
@@ -53,8 +53,8 @@
   },
   "byAuditStatus": {
     "conflict": 51,
-    "missing": 1193,
-    "unverified": 4512,
+    "missing": 1189,
+    "unverified": 4516,
     "partial": 240
   },
   "conflictBreakdown": {
@@ -2273,6 +2273,30 @@
       ],
       "notes": [
         "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P0",
+      "research": null,
+      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "26d00d3801ceb2c7c9a8adbe",
+      "year": 1994,
+      "office": "council",
+      "electorate": "regional",
+      "level": "contest",
+      "county": "新竹市",
+      "district": "第4选举区",
+      "recordId": "1994-council-counties:新竹市:regional:第4选举区",
+      "name": "",
+      "field": "historical_boundary",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "assets/history-local-1994.json"
+      ],
+      "notes": [
+        "市志第895页表5-6列明27里，尚缺同届里界。"
       ],
       "priority": "P0",
       "research": null,
@@ -6728,28 +6752,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "8eb3801590bcf446ce9ebf37",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "新竹市",
-      "district": "第3选举区",
-      "recordId": "1994-council-counties:新竹市:regional:第3选举区",
-      "name": "",
-      "field": "district_scope",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P0",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "901bcfd8d545558c355ec562",
       "year": 1994,
       "office": "council",
@@ -7142,6 +7144,30 @@
       "priority": "P0",
       "research": null,
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
+    },
+    {
+      "taskId": "9a301095f67834624d30ba6d",
+      "year": 1994,
+      "office": "council",
+      "electorate": "regional",
+      "level": "contest",
+      "county": "新竹市",
+      "district": "第3选举区",
+      "recordId": "1994-council-counties:新竹市:regional:第3选举区",
+      "name": "",
+      "field": "historical_boundary",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "assets/history-local-1994.json"
+      ],
+      "notes": [
+        "市志第895页表5-6列明12里，尚缺同届里界。"
+      ],
+      "priority": "P0",
+      "research": null,
+      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
       "taskId": "9b27fb4d402f81986c64f6d8",
@@ -7562,6 +7588,30 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
+      "taskId": "a68dc8ad5414b5677bb10fa2",
+      "year": 1994,
+      "office": "council",
+      "electorate": "regional",
+      "level": "contest",
+      "county": "新竹市",
+      "district": "第2选举区",
+      "recordId": "1994-council-counties:新竹市:regional:第2选举区",
+      "name": "",
+      "field": "historical_boundary",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "assets/history-local-1994.json"
+      ],
+      "notes": [
+        "市志第895页表5-6列明14里，尚缺同届里界。"
+      ],
+      "priority": "P0",
+      "research": null,
+      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+    },
+    {
       "taskId": "a790bd19a78db5a0cdc25500",
       "year": 1994,
       "office": "council",
@@ -7788,28 +7838,6 @@
         "decision": "北竿鄉议员选举人数711与正式现值一致；实投和无效票仍缺，不挪用乡长统计。",
         "acceptance": "仅增加列明字段的证据；其余缺项及独立核验继续开放。"
       },
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "ab74f4cc33fbf8ba739979f1",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "新竹市",
-      "district": "第2选举区",
-      "recordId": "1994-council-counties:新竹市:regional:第2选举区",
-      "name": "",
-      "field": "district_scope",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P0",
-      "research": null,
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
@@ -8149,6 +8177,30 @@
       ],
       "notes": [
         "独立证据尚未通过；不等于原始票表缺失"
+      ],
+      "priority": "P0",
+      "research": null,
+      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
+    },
+    {
+      "taskId": "ae7974f647d1c8f95a0b8ef7",
+      "year": 1994,
+      "office": "council",
+      "electorate": "regional",
+      "level": "contest",
+      "county": "新竹市",
+      "district": "第1选举区",
+      "recordId": "1994-council-counties:新竹市:regional:第1选举区",
+      "name": "",
+      "field": "historical_boundary",
+      "auditStatus": "unverified",
+      "collectionState": "not_determined",
+      "verificationState": "pending",
+      "sources": [
+        "assets/history-local-1994.json"
+      ],
+      "notes": [
+        "市志第895页表5-6列明33里，尚缺同届里界。"
       ],
       "priority": "P0",
       "research": null,
@@ -9471,28 +9523,6 @@
       "priority": "P0",
       "research": null,
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "d11a4d570460f9854d447933",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "新竹市",
-      "district": "第1选举区",
-      "recordId": "1994-council-counties:新竹市:regional:第1选举区",
-      "name": "",
-      "field": "district_scope",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P0",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
       "taskId": "d1d5d8cfe5bbb26abc32a0ce",
@@ -11130,28 +11160,6 @@
       "recordId": "1994-council-counties:嘉义县:regional:第6选举区",
       "name": "",
       "field": "ballots_cast",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P0",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "fc1293f6a797f6347d7f43e0",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "contest",
-      "county": "新竹市",
-      "district": "第4选举区",
-      "recordId": "1994-council-counties:新竹市:regional:第4选举区",
-      "name": "",
-      "field": "district_scope",
       "auditStatus": "missing",
       "collectionState": "gap",
       "verificationState": "pending",
@@ -49740,7 +49748,7 @@
         "history-legislative.js"
       ],
       "notes": [
-        "金门和马祖仍采用参考年份归属，其他选区采用政大当届乡镇归属及现行近似轮廓"
+        "金门和连江有当届范围依据，27区所用几何仍为近似轮廓"
       ],
       "priority": "P3",
       "research": null,
