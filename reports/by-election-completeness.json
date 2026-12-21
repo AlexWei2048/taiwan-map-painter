@@ -56,7 +56,7 @@
       "expected": 167
     },
     "town": {
-      "checked": 45,
+      "checked": 46,
       "expected": 78
     },
     "sourceReviewPending": 11,
@@ -73,7 +73,7 @@
       "complete": 0,
       "partial": 0
     },
-    "townRecords": 298,
+    "townRecords": 327,
     "number": {
       "checked": 424,
       "expected": 433
@@ -90,7 +90,7 @@
       "checked": 393,
       "expected": 433
     },
-    "pendingTasks": 102
+    "pendingTasks": 101
   },
   "offices": {
     "legislative": {
@@ -196,7 +196,7 @@
         "expected": 37
       },
       "town": {
-        "checked": 11,
+        "checked": 12,
         "expected": 37
       },
       "sourceReviewPending": 2,
@@ -211,7 +211,7 @@
         "complete": 0,
         "partial": 0
       },
-      "townRecords": 23,
+      "townRecords": 52,
       "number": {
         "checked": 57,
         "expected": 59
@@ -228,7 +228,7 @@
         "checked": 52,
         "expected": 59
       },
-      "pendingTasks": 39
+      "pendingTasks": 38
     },
     "township": {
       "known": 89,
@@ -498,13 +498,13 @@
       "catalogSourceType": "official-index",
       "resultSource": "https://web.cec.gov.tw/api/file/7d8dc6f7-1889-46b9-b473-d413b209cb91.pdf",
       "turnoutSource": "https://web.cec.gov.tw/api/file/7d8dc6f7-1889-46b9-b473-d413b209cb91.pdf",
-      "townSource": null,
+      "townSource": "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
       "sourceReview": "na",
       "status": "core",
       "tickets": "verified",
       "turnout": "verified",
-      "town": "pending",
-      "towns": 0,
+      "town": "verified",
+      "towns": 29,
       "number": {
         "checked": 5,
         "expected": 5
@@ -6972,16 +6972,6 @@
       "field": "turnout",
       "priority": 2,
       "source": "https://jestw.nccu.edu.tw/uploads/paper/tw/11-2%E8%94%A1%E6%98%8E%E6%83%A0.pdf#page=13"
-    },
-    {
-      "id": "by:council:2024-04-13:台中市:15",
-      "office": "council",
-      "date": "2024-04-13",
-      "county": "台中市",
-      "district": "第15选区",
-      "field": "town",
-      "priority": 3,
-      "source": "https://web.cec.gov.tw/api/file/7d8dc6f7-1889-46b9-b473-d413b209cb91.pdf"
     },
     {
       "id": "by:council:2019-10-26:花莲县:8",
