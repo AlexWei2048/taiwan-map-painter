@@ -1934,6 +1934,7 @@
  }
  function openHistoryRegion(f){
   window.HistoryCEC2026Recount?.clear(document,'historyRecountDialog');
+  window.HistoryJianshiRecount?.clear(document,'historyJianshiDialog');
   if(assembly1996Mode()&&f.unresolvedHistorical){toast('原中区、西区分属不同法定选区；请在台南市乡镇范围选择原区查表。');return}
   if((councilTownView()||regionalLegislativeTownView()||allLegislative()&&legislativeTownView()&&f.electorate==='regional')&&!districtFocus()&&!f.voteDistrict){
    const matches=recordsInView().filter(r=>r.county===f.county&&r.town===f.name&&(!f.electorate||r.electorate===f.electorate));
@@ -2027,7 +2028,8 @@
   else if(rows.some(r=>r.tally_basis==='certified_recount'))el('historyDialogMessage').append(' · 重计票结果；当选标记依据全市正式结果');
   const recountLevel=!presidentialMode&&!legislativeMode&&kind==='mayor'&&!mayorTownView()&&f.name===f.county?'county':!presidentialMode&&!legislativeMode&&kind==='council'&&scale==='district'&&!councilTownView()?'district':'';
   const recount=window.HistoryCEC2026Recount?.render(document,{id:'historyRecountDialog',anchor:el('historyDialogMessage'),snapshot:snapshotData,scope:{year:localYear,level:recountLevel,contestId:contest?.contest_id}});
-  if(recount)el('historyDialogMessage').append(' · 以下原结果表为投票日初次开票；重计见独立对照。');
+  const court=window.HistoryJianshiRecount?.render(document,{id:'historyJianshiDialog',anchor:el('historyDialogMessage'),snapshot:snapshotData,scope:{year:actualYear,level:!presidentialMode&&!legislativeMode&&kind==='township'&&contest?.district_name===f.name?'town':'',contestId:contest?.contest_id}});
+  if(recount||court)el('historyDialogMessage').append(' · 以下原结果表为投票日初次开票；重计见独立对照。');
   if(!presidentialMode&&kind==='mayor'&&localYear===2022&&f.county==='嘉义市')el('historyDialogMessage').append(' · 2022年12月18日重行投票');
   const dialog=el('historyResultDialog'),hint=el('historyDialogScroll');
   const overviewButton=el('historyDialogOverview');
@@ -2053,6 +2055,7 @@
  let externalDialogActions=null;
  function openByElectionResult({title,message,rows,sourceNode,overview,drilldown,back,archive,townGroups}){
   window.HistoryCEC2026Recount?.clear(document,'historyRecountDialog');
+  window.HistoryJianshiRecount?.clear(document,'historyJianshiDialog');
   const dialog=el('historyResultDialog'),body=el('historyDialogRows'),table=body.closest('table'),wrap=body.closest('.history-table-wrap');
   villageDrilldownScope=null;externalDialogActions={drilldown,back};el('historyDialogDrilldown').textContent='查看乡镇市区得票分布';el('historyDialogDrilldown').disabled=false;dialog.classList.remove('history-party-vote-dialog');
   [...table.tHead.rows[0].cells].forEach(cell=>cell.hidden=false);table.tHead.rows[0].cells[1].textContent='候选人';table.tHead.rows[0].cells[2].textContent='性别';
@@ -2083,6 +2086,7 @@
   lastOpenedFeature=null;const contest=summary.contest,rows=summary.candidacies,body=el('historyDialogRows');el('historyDialogTitle').textContent=(contest.county_name===contest.district_name?contest.county_name:contest.county_name+' · '+contest.district_name)+' · '+contestYear(contest)+'年 '+officeTitle()+'选举结果';el('historyDialogMessage').textContent=(contest.seats!=null?'应选 '+contest.seats+' 席 · 妇保 '+(sharedWomenText(contest.reserved_seats_group)||(contest.reserved_seats==null?'暂无资料':contest.reserved_seats+' 席'))+' · ':'')+'有效票 '+summary.validVotes.toLocaleString('zh-CN')+' · '+rows.length+' 位候选人 · 按得票数排序';body.replaceChildren();
   if(contest.election_date)el('historyDialogMessage').append(' · 投票日期 '+contest.election_date);
   const level=contestId.startsWith('mayor:')?'county':contestId.startsWith('council:')?'district':'';
+  if(window.HistoryJianshiRecount?.render(document,{id:'historyJianshiDialog',anchor:el('historyDialogMessage'),snapshot:snapshotData,scope:{year:contestYear(contest),level:kind==='township'?'town':'',contestId}}))el('historyDialogMessage').append(' · 以下原结果表为投票日初次开票；重计见独立对照。');
   if(window.HistoryCEC2026Recount?.render(document,{id:'historyRecountDialog',anchor:el('historyDialogMessage'),snapshot:snapshotData,scope:{year:contestYear(contest),level,contestId}}))el('historyDialogMessage').append(' · 以下原结果表为投票日初次开票；重计见独立对照。');
 
   const detailDistrict=kind==='council'?districtMetadata.find(d=>d.id===contestId||d.county===norm(contest.county_name)&&d.electorate===HistoryCore.identity(contest.electorate)&&String(d.number)===districtNumber(contest.district_name)):null;

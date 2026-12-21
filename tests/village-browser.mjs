@@ -883,3 +883,27 @@ test('Tainan plains retains combined tables and colors only the documented singl
  if(await p.locator('#historyResultDialog').evaluate(d=>d.open))await p.locator('#closeHistoryResult').click();
  await p.locator('#villageDetail table').first().waitFor();
 });
+
+test('Jianshi judicial comparison is scoped to the 1998 township total', {timeout:90000}, async t=>{
+ const p=await browser.newPage({viewport:{width:1280,height:900}});t.after(()=>p.close());
+ await p.route('https://static.cloudflareinsights.com/**',r=>r.fulfill({body:''}));
+ await p.goto(base+'#/history/township/1998/'+encodeURIComponent('新竹县')+'?level=town');
+ const id='1998-township:新竹县:regional:尖石乡';
+ await p.waitForFunction(i=>window.History2022View?.snapshot()?.contests?.some(x=>x.contest_id===i),id);
+ const show=i=>p.evaluate(i=>{
+  const s=History2022View.snapshot(),c=s.contests.find(x=>x.contest_id===i);
+  History2022View.openContest(i,HistoryCore.contestSummary(c,s.candidacies.filter(x=>x.contest_id===i)));
+ },i);
+ await show(id);
+ const box=p.locator('#historyJianshiDialog');await box.waitFor();
+ assert.match(await box.innerText(),/江瑞乾\s+1,422\s+1,423/);
+ assert.match(await box.innerText(),/未核到重行公告.*不据此标记当选/);
+ assert.match(await box.innerText(),/有效票 3,776.*无效票 103/);
+ await p.locator('#closeHistoryResult').click();
+ await p.evaluate(()=>History2022View.openByElectionResult({title:'其他场次',message:'其他场次',rows:[]}));
+ assert.equal(await box.count(),0);
+ await p.locator('#closeHistoryResult').click();
+ await p.evaluate(i=>HistoryWorkspace.openContestOverview(i),id);
+ const overview=p.locator('#historyJianshiOverview');await overview.waitFor();
+ assert.match(await overview.innerText(),/1,423/);
+});
