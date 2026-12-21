@@ -465497,11 +465497,11 @@
       "unknown": 9
     },
     "byElection": {
-      "partial": 44,
-      "missing": 131
+      "partial": 47,
+      "missing": 128
     },
-    "byElectionReferenceMaps": 43,
-    "byElectionReferenceUnits": 3337,
+    "byElectionReferenceMaps": 44,
+    "byElectionReferenceUnits": 3347,
     "byElectionCombinedVillageUnits": 11,
     "byElectionCombinedVillageVoteCells": 38,
     "byElectionCombinedVillageStatisticsFields": 44,
@@ -465549,6 +465549,15 @@
       "dataFile": "assets/historical-by-election-returns/2019-01-27-taichung-d5-verified-village-results.json",
       "version": "2019 年 11 月 21 日版",
       "referenceUnits": 78,
+      "exactElectionDayBoundary": false
+    },
+    {
+      "contestId": "by:township:2023-10-21:桃園市:復興區",
+      "date": "2023-10-21",
+      "file": "assets/by-election-village-reference/2023-09-28/68000-fuxing-local.json",
+      "dataFile": "assets/historical-by-election-returns/2023-10-21-fuxing-village-results.json",
+      "version": "2023 年 9 月 28 日版",
+      "referenceUnits": 10,
       "exactElectionDayBoundary": false
     },
     {

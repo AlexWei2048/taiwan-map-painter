@@ -1,0 +1,349 @@
+{
+  "schemaVersion": 1,
+  "scope": "candidate-evidence-not-production",
+  "contest": "by:township:2023-10-21:桃園市:復興區",
+  "baseline": "acbe8fbfc7963da8e56d2612fe906d861c4d6454",
+  "ballotOrder": [
+    "蘇佐璽",
+    "陳瑛",
+    "曾志湘"
+  ],
+  "layout": [
+    "votes1",
+    "votes2",
+    "votes3",
+    "valid",
+    "invalid",
+    "ballots",
+    "electorate"
+  ],
+  "sources": {
+    "returns": {
+      "url": "https://web.cec.gov.tw/api/file/fcd6f27d-020d-4c11-87ac-d0eb8df37471.pdf#page=1",
+      "sha256": "40e854e107a4ed8a1265efc465409dd376fd03c1488a680a85b4e725bb3c24f7"
+    },
+    "scope": {
+      "url": "https://web.cec.gov.tw/api/file/f55a9bab-0bb1-4553-848d-dc060ebf8cc5.pdf",
+      "pageRange": [
+        1,
+        2
+      ],
+      "officialDocNumber": "桃選一字第11231501981號",
+      "sha256": "643ab71b86698eb328a31882303fb76e626b1e1ebb5f12412e27d16ef2709b87"
+    },
+    "map": {
+      "file": "assets/village-history/2023-09-28/68000.json",
+      "blob": "3ef6a2b2d4c14754d1706ecfa901efda06e05c3f",
+      "townId": "68000130",
+      "role": "dated historical map reference only; not certified election-day legal boundaries",
+      "ringsWithNonadjacentCrossings": 0
+    }
+  },
+  "stations": [
+    {
+      "number": "0001",
+      "village": "三民里",
+      "neighborhoods": "1-10",
+      "row": [
+        315,
+        125,
+        120,
+        560,
+        5,
+        565,
+        1027
+      ]
+    },
+    {
+      "number": "0002",
+      "village": "三民里",
+      "neighborhoods": "11-19",
+      "row": [
+        276,
+        148,
+        145,
+        569,
+        6,
+        575,
+        1057
+      ]
+    },
+    {
+      "number": "0003",
+      "village": "澤仁里",
+      "neighborhoods": "全里",
+      "row": [
+        358,
+        184,
+        181,
+        723,
+        6,
+        729,
+        1428
+      ]
+    },
+    {
+      "number": "0004",
+      "village": "霞雲里",
+      "neighborhoods": "全里",
+      "row": [
+        172,
+        113,
+        78,
+        363,
+        2,
+        365,
+        684
+      ]
+    },
+    {
+      "number": "0005",
+      "village": "義盛里",
+      "neighborhoods": "全里",
+      "row": [
+        139,
+        140,
+        94,
+        373,
+        2,
+        375,
+        744
+      ]
+    },
+    {
+      "number": "0006",
+      "village": "羅浮里",
+      "neighborhoods": "全里",
+      "row": [
+        208,
+        185,
+        158,
+        551,
+        5,
+        556,
+        1101
+      ]
+    },
+    {
+      "number": "0007",
+      "village": "長興里",
+      "neighborhoods": "全里",
+      "row": [
+        192,
+        63,
+        63,
+        318,
+        1,
+        319,
+        650
+      ]
+    },
+    {
+      "number": "0008",
+      "village": "奎輝里",
+      "neighborhoods": "全里",
+      "row": [
+        208,
+        97,
+        43,
+        348,
+        8,
+        356,
+        730
+      ]
+    },
+    {
+      "number": "0009",
+      "village": "高義里",
+      "neighborhoods": "全里",
+      "row": [
+        135,
+        143,
+        81,
+        359,
+        2,
+        361,
+        793
+      ]
+    },
+    {
+      "number": "0010",
+      "village": "三光里",
+      "neighborhoods": "全里",
+      "row": [
+        109,
+        137,
+        61,
+        307,
+        0,
+        307,
+        707
+      ]
+    },
+    {
+      "number": "0011",
+      "village": "華陵里",
+      "neighborhoods": "全里",
+      "row": [
+        260,
+        299,
+        79,
+        638,
+        3,
+        641,
+        1274
+      ]
+    }
+  ],
+  "villageReturns": [
+    {
+      "name": "三民里",
+      "villageCode": "68000130001",
+      "row": [
+        591,
+        273,
+        265,
+        1129,
+        11,
+        1140,
+        2084
+      ]
+    },
+    {
+      "name": "澤仁里",
+      "villageCode": "68000130002",
+      "row": [
+        358,
+        184,
+        181,
+        723,
+        6,
+        729,
+        1428
+      ]
+    },
+    {
+      "name": "霞雲里",
+      "villageCode": "68000130004",
+      "row": [
+        172,
+        113,
+        78,
+        363,
+        2,
+        365,
+        684
+      ]
+    },
+    {
+      "name": "義盛里",
+      "villageCode": "68000130003",
+      "row": [
+        139,
+        140,
+        94,
+        373,
+        2,
+        375,
+        744
+      ]
+    },
+    {
+      "name": "羅浮里",
+      "villageCode": "68000130009",
+      "row": [
+        208,
+        185,
+        158,
+        551,
+        5,
+        556,
+        1101
+      ]
+    },
+    {
+      "name": "長興里",
+      "villageCode": "68000130005",
+      "row": [
+        192,
+        63,
+        63,
+        318,
+        1,
+        319,
+        650
+      ]
+    },
+    {
+      "name": "奎輝里",
+      "villageCode": "68000130007",
+      "row": [
+        208,
+        97,
+        43,
+        348,
+        8,
+        356,
+        730
+      ]
+    },
+    {
+      "name": "高義里",
+      "villageCode": "68000130010",
+      "row": [
+        135,
+        143,
+        81,
+        359,
+        2,
+        361,
+        793
+      ]
+    },
+    {
+      "name": "三光里",
+      "villageCode": "68000130006",
+      "row": [
+        109,
+        137,
+        61,
+        307,
+        0,
+        307,
+        707
+      ]
+    },
+    {
+      "name": "華陵里",
+      "villageCode": "68000130008",
+      "row": [
+        260,
+        299,
+        79,
+        638,
+        3,
+        641,
+        1274
+      ]
+    }
+  ],
+  "officialDistrictControl": [
+    2372,
+    1634,
+    1103,
+    5109,
+    40,
+    5149,
+    10195
+  ],
+  "verified": {
+    "villageVotes": 30,
+    "statistics": 40,
+    "crossVillageGroups": 0,
+    "villagesWithReferencePaths": 10
+  },
+  "remaining": [
+    "Recheck for any post-notice assignment amendment and against official central archived export; do not require or publish unrelated station downloads.",
+    "Test production loader, village legend, cards and exports before formal release."
+  ]
+}
