@@ -1309,6 +1309,66 @@
  function appendIncumbentTag(cell,value){if(value==='现任')cell.append(createHistoryElement('span','incumbent-tag','现任'));else if(value==='待核')cell.textContent='待核';}
  let resultPage=0;
  function candidateKey(r){return presidentialMode?[presidentialOffice,presidentialYear,r.number,r.name].join('|'):legislativeMode?(r.electorate==='party'?[legislativeOffice,legislativeYear,'party',r.party].join('|'):['legislative',legislativeYear,r.electorate,r.county,r.district,r.number,r.name].join('|')):[r.county,r.electorate,r.district,kind==='township'?r.town:'',r.number,r.name].join('|')}
+ // Use the same dated village arcs for local district fills, town clips
+ // and township overlays. The national base and other years remain immutable.
+ const localRefs=new Map();
+ function referenceYear(){
+  if(presidentialMode)return presidentialOffice==='president'&&presidentialYear===2024?2024:null;
+  if(legislativeMode)return legislativeOffice==='legislative'&&legislativeYear===2024?2024:null;
+  return !localGeometry&&[2022,2026].includes(localYear)?localYear:null;
+ }
+ const joinedLayers=new WeakMap();
+ function datedArea(rows,isDistrict=false){
+  if(!rows||!activeRef||activeRef.year!==2024||referenceYear()!==2024||activeRef.county!==county)return rows;
+  const cached=joinedLayers.get(rows);
+  if(cached?.ref===activeRef)return cached.features;
+  const features=rows.map(f=>{
+   if(f.county!==county)return f;
+   const layer=isDistrict?activeRef.districts[Number(f.number)]:activeRef.towns[f.sourceId||f.id];
+   return layer?{...f,...layer,fillRule:'evenodd'}:f;
+  });
+  joinedLayers.set(rows,{ref:activeRef,features});return features;
+ }
+ let activeRef=null,requestedRef='';
+ function syncLocalReference(){
+  const year=referenceYear(),c=year&&county&&data.counties.find(f=>f.name===county);
+  const key=c?year+'-'+c.id:'';
+  if(key===requestedRef){if(key&&!activeRef&&localRefs.get(key)?.allTowns){activeRef=localRefs.get(key);historicalFeatures=[]}return}
+  requestedRef=key;
+  if(!localGeometry&&!legislativeMode&&!presidentialMode)historicalFeatures=[];
+  activeRef=null;
+  if(!key)return;
+  const name=county;
+  if(!localRefs.has(key)){
+   const pending=fetch('assets/local-boundary-references/'+key+'.json?v=20261221-1').then(async response=>{
+    if(!response.ok)throw Error('HTTP '+response.status);
+    const ref=await response.json();
+    const expected=year===2024?'2023-09-28':year===2022?'2022-11-18':'2026-11-26';
+    const towns=data.towns.filter(f=>f.county===name);
+    if(ref.year!==year||ref.county!==name||ref.code!==c.id||ref.date!==expected||
+       towns.length!==Object.keys(ref.towns).length||!towns.every(t=>ref.towns[t.id])||
+       !Object.keys(ref.districts).length||![...Object.values(ref.towns),...Object.values(ref.districts)].every(f=>
+         f.d&&f.box?.length===4&&f.referenceDate===expected&&f.boundaryApproximate&&f.memberIds?.length))
+      throw Error('县市图层校验失败');
+    ref.allTowns=data.towns.map(t=>ref.towns[t.id]?{...t,...ref.towns[t.id]}:t);
+    localRefs.set(key,ref);return ref;
+   }).catch(()=>{localRefs.delete(key);if(requestedRef===key&&active)toast('未能读取当届参考图，当前为基础轮廓');return null});
+   localRefs.set(key,pending);
+  }
+  const ref=localRefs.get(key);
+  if(!ref.then){activeRef=ref;historicalFeatures=[];return}
+  ref.then(value=>{
+   if(!value||!active||villageLayerRequested||requestedRef!==key||county!==name||referenceYear()!==year||activeRef===value)return;
+   activeRef=value;historicalFeatures=[];render();
+  });
+ }
+ function datedLocalTowns(){
+  return !legislativeMode&&!presidentialMode&&!localGeometry&&activeRef?.county===county&&activeRef.year===localYear?activeRef.allTowns:null;
+ }
+ function datedRegionalShape(f){
+  if(!county||f.county!==county||HistoryCore.identity(f.electorate)!=='regional')return null;
+  return datedLocalTowns()&&activeRef.districts[Number(f.number)]||{boundaryApproximate:true};
+ }
  function ensureHistoryGeometry(){
   // Council geometry belongs exclusively to the active local council view.
   // A previous local-election selection may retain unrelated district metadata.
@@ -1319,7 +1379,7 @@
    historicalFeatures=[...data.council,...data.councilIndigenous].map(f=>{
     const id=[norm(f.county),HistoryCore.identity(f.electorate),districtNumber(f.number??f.name)].join('|');
     const district=meta.get(id);
-    return {...f,historyId:district?.id||'',seats:district?.seats||f.seats||0,townClipVerified:true};
+    return {...f,...datedRegionalShape(f),historyId:district?.id||'',seats:district?.seats||f.seats||0,townClipVerified:true};
    });return;
   }
   if(historicalFeatures.length||!data?.towns?.length||!districtMetadata.length||!hsinchuGeometry)return;
@@ -1329,7 +1389,7 @@
    const towns=data.towns.filter(t=>norm(t.county)===norm(h.county)&&scope.has(norm(t.name)));
    if(!towns.length)throw Error('2022选区缺少地图范围：'+h.id);
    const box=split?.box||bounds(towns),center=split?.center||[(box[0]+box[2])/2,(box[1]+box[3])/2];
-   return{id:'history-'+h.id,historyId:h.id,county:h.county,name:h.name,number:h.number,electorate:h.electorate,scope:h.scope,seats:h.seats,townClipVerified:!!split?.d,d:split?.d||HistoryCore.mergePaths(towns.map(t=>t.d)),box,center};
+   return{id:'history-'+h.id,historyId:h.id,county:h.county,name:h.name,number:h.number,electorate:h.electorate,scope:h.scope,seats:h.seats,townClipVerified:!!split?.d,d:split?.d||HistoryCore.mergePaths(towns.map(t=>t.d)),box,center,...datedRegionalShape(h)};
   });
  }
  // Retain both the town's identity and original constituency. In a shared
@@ -1339,7 +1399,7 @@
   if(!isLegislative&&id==='')return [];
   if(isLegislative&&id!=='regional')return towns;
   if(!isLegislative)ensureHistoryGeometry();
-  const source=isLegislative?db.legislative:councilTownRows(),features=isLegislative?legislativeGeometry:historicalFeatures;
+  const source=isLegislative?db.legislative:councilTownRows(),features=isLegislative?datedArea(legislativeGeometry,true):historicalFeatures;
   if(!fragmentIndex||fragmentIndex.snapshot!==snapshotData||fragmentIndex.source!==source||fragmentIndex.features!==features){
    const byTown=new Map(),rawMembership=new Map(),byDistrict=new Map(),meta=new Map();
    const key=(c,i,t)=>[norm(c),HistoryCore.identity(i),norm(t)].join('|');
@@ -1382,23 +1442,23 @@
    return [...legislativeAreaGeometry.towns,...legislativeAreaGeometry.unresolved].filter(f=>inCounty(f)&&(f.unresolvedHistorical?f.sourceContestIds.some(inDistrict):inDistrict(f.contestId))&&(!townFocus||f.name===townFocus||f.unresolvedHistorical&&f.sourceTowns.includes(townFocus)));
   }
   if(provinceMode())return (scale==='town'?legislativeAreaGeometry.towns:regionalCountySummary()?legislativeAreaGeometry.counties:legislativeGeometry).filter(f=>(!county||f.county===county)&&(scale!=='town'||!townFocus||f.name===townFocus));
-  if(presidentialMode&&presidentialGeometry)return(scale==='town'?presidentialGeometry.towns:presidentialGeometry.counties).filter(f=>(!county||f.county===county)&&(scale!=='town'||!townFocus||f.name===townFocus));
+  if(presidentialMode&&presidentialGeometry)return(scale==='town'?datedArea(presidentialGeometry.towns):presidentialGeometry.counties).filter(f=>(!county||f.county===county)&&(scale!=='town'||!townFocus||f.name===townFocus));
   if(legislativeMode){
-   if(allLegislative())return combinedIdentities().flatMap(id=>{const level=id==='regional'&&regionalCountySummary()?'county':localLegislativeLevel(id),source=level==='town'?(legislativeAreaGeometry?.towns||[]):id==='regional'?(regionalCountySummary()?(legislativeAreaGeometry?.counties||data.counties):legislativeGeometry):level==='town'?(legislativeAreaGeometry?.towns||[]):(legislativeAreaGeometry?.counties||data.counties);const filtered=source.filter(f=>(!county||f.county===county)&&(level!=='town'||!townFocus||f.name===townFocus));return (level==='town'&&id==='regional'?constituencyTownItems(filtered,id,true):filtered).map(f=>({...f,id:id+':'+f.id,electorate:id,combinedLevel:level,legislativeTown:level==='town'||id!=='regional',fillRule:f.fillRule||(id==='regional'?'nonzero':'evenodd')}))});
+   if(allLegislative())return combinedIdentities().flatMap(id=>{const level=id==='regional'&&regionalCountySummary()?'county':localLegislativeLevel(id),source=level==='town'?(datedArea(legislativeAreaGeometry?.towns)||[]):id==='regional'?(regionalCountySummary()?(legislativeAreaGeometry?.counties||data.counties):datedArea(legislativeGeometry,true)):level==='town'?(datedArea(legislativeAreaGeometry?.towns)||[]):(legislativeAreaGeometry?.counties||data.counties);const filtered=source.filter(f=>(!county||f.county===county)&&(level!=='town'||!townFocus||f.name===townFocus));return (level==='town'&&id==='regional'?constituencyTownItems(filtered,id,true):filtered).map(f=>({...f,id:id+':'+f.id,electorate:id,combinedLevel:level,legislativeTown:level==='town'||id!=='regional',fillRule:f.fillRule||(id==='regional'?'nonzero':'evenodd')}))});
    if(legislativeBallot==='regional'&&!regionalLegislativeTownView()){
     // 1992–2004 nationwide is a county seat-plurality map, not a pile of
     // constituency fills/badges. The county geometry also allows true county
     // interaction and matches the labels shown on the map.
     if(regionalCountySummary())
      return legislativeAreaGeometry?.counties||data.counties;
-    return legislativeGeometry.filter(f=>(!county||f.county===county)&&!(scale==='district'&&legislativeFocus&&HistoryLegislative.districtNumber(f.number??f.name)!==HistoryLegislative.districtNumber(legislativeFocus)));
+    return datedArea(legislativeGeometry,true).filter(f=>(!county||f.county===county)&&!(scale==='district'&&legislativeFocus&&HistoryLegislative.districtNumber(f.number??f.name)!==HistoryLegislative.districtNumber(legislativeFocus)));
    }
-   const areas=scale==='town'?(legislativeAreaGeometry?.towns||data.towns):(legislativeAreaGeometry?.counties||data.counties);
+   const areas=scale==='town'?(datedArea(legislativeAreaGeometry?.towns)||data.towns):(legislativeAreaGeometry?.counties||data.counties);
    const filtered=areas.filter(f=>(!county||f.county===county)&&!(scale==='town'&&legislativeFocus&&!districtFocus()&&f.name!==legislativeFocus));
    return regionalLegislativeTownView()?constituencyTownItems(filtered,'regional',true):filtered;
   }
   if(councilTownView()){
-   const towns=(localGeometry?.towns||data.towns).filter(f=>!county||f.county===county);
+   const towns=(localGeometry?.towns||datedLocalTowns()||data.towns).filter(f=>!county||f.county===county);
    return (districtFocus()?[districtFocus().split('|')[0]]:allCouncil()?combinedIdentities():[electorate]).flatMap(id=>constituencyTownItems(towns,id).map(f=>({...f,id:id+':'+f.id,electorate:id,combinedLevel:'town'})));
   }
   if(townshipCountySummary())return localGeometry?.counties||data.counties;
@@ -1411,7 +1471,7 @@
   }
   if(historyOverview())return kind==='township'?data.towns:data.counties;
   if(kind==='council'){ensureHistoryGeometry();return historicalFeatures.filter(f=>(!county||f.county===county)&&(councilAccept(f.electorate))&&(!districtFocus()||districtFocus().split('|')[0]===f.electorate&&districtNumber(districtFocus().split('|')[1])===districtNumber(f.number??f.name)))}
-  const items=kind==='mayor'&&!mayorTownView()?data.counties:data.towns;
+  const items=kind==='mayor'&&!mayorTownView()?data.counties:(datedLocalTowns()||data.towns);
   return items.filter(f=>(!county||f.county===county)&&(!localTownFocus()||!townFocus||f.name===townFocus));
  }
  function noElection(f){return active&&!legislativeMode&&!presidentialMode&&kind==='township'&&HistoryCore.townshipNoElection({snapshot:snapshotData,county:f.county||f.name,town:f.name,hasVotes:db.township.some(r=>r.county===(f.county||f.name)&&(townshipCountySummary()||r.town===f.name)),normalize:norm})}
@@ -2362,7 +2422,7 @@
  return {name:names.length===1?names[0]:c.name,gender:genders.length===1?genders[0]:'',incumbent:incumbents.length===1?incumbents[0]:null};
  }
  window.History2022View={villageCandidateInfo,villageActive:()=>active&&villageLayerRequested,villageContext,setVillageRange,refreshVillages:renderVillageLayer,openByElectionResult,check2026Availability,publicationCheckStatus:()=>history2026CheckStatus,routeSelection,restoreRoute,routeReady,yearLabel,metricLabel,publicationLabel,exportRows,comparisonRows,exportMetadata,featurePresentation,copyPaintSource,active:()=>active,activate,deactivate,syncOverviewMap,
-  seatLegendDockMode:historySeatLegendDockMode,refreshLegend:()=>{if(window.HistoryEarlyWorkspace?.active())return window.HistoryEarlyWorkspace.drawLegend();if(active&&currentResult)drawLegend(currentResult)},isConstituencyTownMap:()=>councilTownView()||legislativeTownView()&&['regional','all'].includes(legislativeBallot),combinedMap,combinedIdentities,panelScopeInfo,allLegislative,allCouncil,countySeatLeader,kind:()=>kind,office:()=>window.HistoryEarlyWorkspace?.active()?window.HistoryEarlyWorkspace.route().office:presidentialMode?presidentialOffice:legislativeMode?legislativeOffice:kind,year:()=>window.HistoryEarlyWorkspace?.active()?window.HistoryEarlyWorkspace.route().year:presidentialMode?presidentialYear:legislativeMode?legislativeYear:localYear,overview:historyOverview,seatMode:historyCouncilSeats,items:historyItems,noElection,districtFor:historicalDistrictFor,seatRows:historicalSeatRows,historicTownFeatures:()=>presidentialMode?presidentialGeometry?.towns||[]:legislativeMode?legislativeAreaGeometry?.towns||[]:localGeometry?.towns||null,allTowns:()=>presidentialMode?presidentialGeometry?.towns||[]:legislativeMode?legislativeAreaGeometry?.towns||[]:localGeometry?.towns||data?.towns||[],openRegion:openHistoryRegion,openContest:openContestById,features:()=>historicalFeatures,legislativeFeatures:()=>legislativeMode?legislativeGeometry:[],legislativeNationwide:legislativeNationalView,legislativeBadgesMode:legislativeMultiView,legislativeCountyFeatures:()=>legislativeMode?legislativeAreaGeometry?.counties||[]:[],historicalCountyFeatures:()=>presidentialMode?presidentialGeometry?.counties||[]:legislativeMode?legislativeAreaGeometry?.counties||[]:localGeometry?.counties||data.counties,legislativeSeatRows:f=>legislativeMode&&(!allLegislative()||f.electorate==='regional')?HistoryLegislative.winners(snapshotData,{county:f.county,district:f.electorate==='regional'?f.name:''}):[],legislativeBallot:()=>legislativeBallot,legislativeScale:()=>scale,snapshot:()=>snapshotData,trendFilters:()=>({focus:legislativeMode?legislativeFocus:'',candidateScope,party:selectedParty,candidate:candidateScope==='candidate'&&voteMetric()?(()=>{const r=recordsInView().find(r=>candidateKey(r)===selectedCandidate);return r?{name:r.name,party:r.party,county:r.county,district:r.district,town:r.town}:null})():null}),trendCounties:()=>data?.counties||[],trendSnapshot:async year=>{if(year===2022){if(!await snapshot())throw Error('2022年资料未载入');return history2022Snapshot}if(year!==2026)throw Error('该届正式资料尚未发布');return loadOfficial2026()}};
+  seatLegendDockMode:historySeatLegendDockMode,refreshLegend:()=>{if(window.HistoryEarlyWorkspace?.active())return window.HistoryEarlyWorkspace.drawLegend();if(active&&currentResult)drawLegend(currentResult)},isConstituencyTownMap:()=>councilTownView()||legislativeTownView()&&['regional','all'].includes(legislativeBallot),combinedMap,combinedIdentities,panelScopeInfo,allLegislative,allCouncil,countySeatLeader,kind:()=>kind,office:()=>window.HistoryEarlyWorkspace?.active()?window.HistoryEarlyWorkspace.route().office:presidentialMode?presidentialOffice:legislativeMode?legislativeOffice:kind,year:()=>window.HistoryEarlyWorkspace?.active()?window.HistoryEarlyWorkspace.route().year:presidentialMode?presidentialYear:legislativeMode?legislativeYear:localYear,overview:historyOverview,seatMode:historyCouncilSeats,items:historyItems,noElection,districtFor:historicalDistrictFor,seatRows:historicalSeatRows,historicTownFeatures:()=>presidentialMode?datedArea(presidentialGeometry?.towns)||[]:legislativeMode?datedArea(legislativeAreaGeometry?.towns)||[]:localGeometry?.towns||datedLocalTowns(),allTowns:()=>presidentialMode?datedArea(presidentialGeometry?.towns)||[]:legislativeMode?datedArea(legislativeAreaGeometry?.towns)||[]:localGeometry?.towns||datedLocalTowns()||data?.towns||[],openRegion:openHistoryRegion,openContest:openContestById,features:()=>historicalFeatures,legislativeFeatures:()=>legislativeMode?datedArea(legislativeGeometry,true):[],legislativeNationwide:legislativeNationalView,legislativeBadgesMode:legislativeMultiView,legislativeCountyFeatures:()=>legislativeMode?legislativeAreaGeometry?.counties||[]:[],historicalCountyFeatures:()=>presidentialMode?presidentialGeometry?.counties||[]:legislativeMode?legislativeAreaGeometry?.counties||[]:localGeometry?.counties||data.counties,legislativeSeatRows:f=>legislativeMode&&(!allLegislative()||f.electorate==='regional')?HistoryLegislative.winners(snapshotData,{county:f.county,district:f.electorate==='regional'?f.name:''}):[],legislativeBallot:()=>legislativeBallot,legislativeScale:()=>scale,snapshot:()=>snapshotData,trendFilters:()=>({focus:legislativeMode?legislativeFocus:'',candidateScope,party:selectedParty,candidate:candidateScope==='candidate'&&voteMetric()?(()=>{const r=recordsInView().find(r=>candidateKey(r)===selectedCandidate);return r?{name:r.name,party:r.party,county:r.county,district:r.district,town:r.town}:null})():null}),trendCounties:()=>data?.counties||[],trendSnapshot:async year=>{if(year===2022){if(!await snapshot())throw Error('2022年资料未载入');return history2022Snapshot}if(year!==2026)throw Error('该届正式资料尚未发布');return loadOfficial2026()}};
  const resultSection=el('historyResultSection')||(()=>{const section=document.createElement('section');section.id='historyResultSection';section.hidden=true;section.className='history-result-section';const heading=document.createElement('h3');heading.textContent='2022 选举结果';section.append(heading,el('historySummary'),el('historySearchTools'),el('historyResults'),el('historyPager'));el('districtReference').before(section);return section})();
  if(!el('historyResultParty')){const partyLabel=document.createElement('label');partyLabel.className='label';partyLabel.htmlFor='historyResultParty';partyLabel.textContent='筛选政党';const partySelect=document.createElement('select');partySelect.id='historyResultParty';partySelect.append(new Option('全部政党',''));el('historySearchTools').append(partyLabel,partySelect)}
  const dialogNav=document.createElement('div');dialogNav.className='history-dialog-navigation';const dialogBack=document.createElement('button');dialogBack.type='button';dialogBack.id='historyDialogBack';dialogBack.className='button quiet';dialogBack.textContent='返回上一级';const dialogDrilldown=document.createElement('button');dialogDrilldown.type='button';dialogDrilldown.id='historyDialogDrilldown';dialogDrilldown.className='button primary';dialogDrilldown.textContent='查看乡镇市区得票分布';dialogNav.append(dialogBack,dialogDrilldown);const resultDialog=el('historyResultDialog');(resultDialog.querySelector('.floating-dialog-scroll')||resultDialog).append(dialogNav);
@@ -2476,7 +2536,7 @@
    const r=mapResultRegion(feature),v=metric==='votes'?(r?.top?.votes??r?.voteLeaders?.[0]?.votes):r?.share;
    if(Number.isFinite(v)&&!feature.unresolvedHistorical&&detail.includes('票'))detail+=' · '+ElectionCore.band('#147d68',v,currentResult.range.min,currentResult.range.max,metric).label;
   }
-  if(!active||HistoryCore.historicalBoundaryStatus(feature)!=='approximate')return detail;const note=feature.historicalBoundaryNote||'历史行政区轮廓为近似重建';return detail.includes(note)?detail:detail+' · '+note;};
+  if(!active||HistoryCore.historicalBoundaryStatus(feature)!=='approximate')return detail;const note=feature.historicalBoundaryNote||(feature.referenceDate?'按 '+feature.referenceDate+' 村里参考图合并':'历史行政区轮廓为近似重建');return detail.includes(note)?detail:detail+' · '+note;};
  const defaultPushHistory=pushHistory;pushHistory=function(){if(!active)return defaultPushHistory()};
  const defaultPaint=paint;paint=function(feature){if(!active)return defaultPaint(feature);if(scale==='town'&&!county){county=feature.county||feature.name;legislativeFocus='';townFocus='';el('historyCounty').value=county;switchMode();render();return}if(allLegislative()){if(legislativeTownView()){openHistoryRegion(feature);return}if(!county){county=feature.county;el('historyCounty').value=county;switchMode();render();return}openHistoryRegion(feature);return}if(legislativeMode){
    if(legislativeTownView()&&!county){county=feature.county;legislativeFocus='';townFocus='';el('historyCounty').value=county;switchMode();render();openHistoryRegion(feature);return}
@@ -2490,7 +2550,7 @@
    county=nextCounty;if(kind==='township')scale='town';if(kind==='council')scale='district';el('historyCounty').value=county;switchMode();render()
   }else openHistoryRegion(feature)};
  const defaultSaveState=projectStateForSave;projectStateForSave=function(){return active&&savedMapScope?copyMapAppearance(clone(savedMapScope),state):defaultSaveState()};
- const defaultRender=render;render=function(){if(active&&villageLayerRequested&&data){renderVillageLayer();return}if(!villageLayerRequested)window.HistoryVillages?.deactivate();if(active&&window.HistoryEarlyWorkspace?.active())return window.HistoryEarlyWorkspace.refreshAppearance();if(active&&data){delete el('legend').dataset.historyBox;syncHistoryControls();syncVillageLevel();syncTownFocusControl();currentResult=analyze()}defaultRender();if(active){update();syncVillageLevel();for(const id of ['workspacePrediction','workspaceFree']){el(id).classList.remove('active');el(id).setAttribute('aria-pressed','false')}}};
+ const defaultRender=render;render=function(){if(active&&villageLayerRequested&&data){renderVillageLayer();return}if(!villageLayerRequested)window.HistoryVillages?.deactivate();if(active&&window.HistoryEarlyWorkspace?.active())return window.HistoryEarlyWorkspace.refreshAppearance();if(active&&data){syncLocalReference();delete el('legend').dataset.historyBox;syncHistoryControls();syncVillageLevel();syncTownFocusControl();currentResult=analyze()}defaultRender();if(active){update();syncVillageLevel();for(const id of ['workspacePrediction','workspaceFree']){el(id).classList.remove('active');el(id).setAttribute('aria-pressed','false')}}};
  const defaultLegendBox=legendBox;legendBox=function(spec){
   const historyBox=active&&el('legend')?.dataset.historyBox;
   if(historyBox&&state.legend.show){const [x,y,width,height]=historyBox.split(',').map(Number);return{x,y,width,height}}
