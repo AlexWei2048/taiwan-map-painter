@@ -1040,3 +1040,20 @@ test('Lanyu by-elections keep four coded villages and separate ballot types', {t
  }
  assert.deepEqual(errors,[]);
 });
+
+test('Dawu reference map preserves five whole villages and the exact combined Dazhu count', {timeout:85000}, async t=>{
+ const browser=await chromium.launch({headless:true});t.after(()=>browser.close());
+ const page=await browser.newPage({viewport:{width:1300,height:850}}),errors=[];page.on('pageerror',e=>errors.push(e.message));
+ const id='by:township:2024-04-13:台东县:大武鄉';
+ await page.goto(base+'#/history/township/2024?nature=by-election&byContest='+encodeURIComponent(id));
+ const b=page.locator('#byElectionPrintedVillageReturns');await b.locator('summary').click();
+ const shape=b.locator('[data-reference-village="10014100001"]');await shape.waitFor();
+ assert.equal(await b.locator('[data-reference-village]').count(),5);
+ assert.equal(await b.getByRole('region',{name:'村里得票与投票统计',exact:true}).locator('tbody tr').count(),5);
+ assert.match(await b.textContent(),/非投票日法定界线/);
+ await shape.focus();await page.keyboard.press('Enter');
+ assert.match(await b.locator('[data-by-village-detail]').textContent(),/138 票.*284 票.*11 票.*707.*435.*433/);
+ await page.setViewportSize({width:390,height:850});
+ assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+ assert.deepEqual(errors,[]);
+});
