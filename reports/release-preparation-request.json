@@ -1,13 +1,12 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "20261221-taoyuan-d2-reference",
-  "release": "release/20261221-taoyuan-d2-reference",
-  "base": "f48515b413c12e39f53a468b3af8bc7fa72f6341",
+  "reviewRevision": "20261221-yangmei-legacy-labels",
+  "release": "release/20261221-yangmei-legacy-labels",
+  "base": "c8b3a3a1eeb92958e9680efc085e941f352c25ec",
   "acceptedCandidates": [
-    "cc1dff0ed0599e55405d593790a6bc8a1dcbb51b"
+    "50880eab8d887e2c456ca2efda3eebbc3a92cc87"
   ],
   "remaining": [
-    "2010-01-09 former Taoyuan D2 93 existing independent village vote rows receive historical 2011-12 reference polygons only. No election-day geometry claim, no raw result changes, no inference for villages without independent returns.",
-    "Retain election-day Yangmei township label while validating 29 post-redesignation identities through formal code crosswalk. Keep D3 unchanged."
+    "2010-01-09 former Taoyuan D2, six Yangmei legacy printed-label groups (16 original rows, 8,119 valid ballots) displayed separately without geographic allocation. Maintain the 93 village reference geometries unchanged. No identification of voting-day legal boundaries, no transfer to renamed or split villages, no changed certified contest totals, no newly mapped villages, no new research closures."
   ]
 }
