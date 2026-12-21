@@ -118,7 +118,7 @@ function reconcile(s){
    }
   }
  }
- if(s.year===2020&&s.electionDate==='2020-01-11'&&s.office==='legislative'&&s.ballot==='party'&&['10004','10005','10007','10008','10009'].includes(s.countyCode)){
+ if(s.year===2020&&s.electionDate==='2020-01-11'&&s.office==='legislative'&&s.ballot==='party'&&['10004','10005','10007','10008','10009','10010','10013','10014','10017','10018','10020','63000','64000','65000','66000','67000','68000'].includes(s.countyCode)){
   const p=read('assets/history-legislative-2020.json',x=>JSON.parse(fs.readFileSync(x)));
   const q=read('assets/history-legislative-turnout-2020.json',x=>JSON.parse(fs.readFileSync(x))).ballots.party;
   const c=s.county, towns=q.town[c], names=s.candidates, num=new Map(names.map(k=>[k.party,k.number]));
@@ -137,6 +137,32 @@ function reconcile(s){
   const rows=p.rows.filter(z=>z.type==='legislative'&&z.electorate==='party'&&z.county===c);
   for(const [n,profile] of Object.entries(towns))compareScope(n,s.units.filter(u=>u.town===n),profile,rows.filter(z=>z.level==='town'&&z.town===n));
   compareScope(c,s.units,q.county[c],rows.filter(z=>z.level==='county'));
+  return {checks,issues};
+ }
+ if(s.year===2018&&s.electionDate==='2018-11-24'&&s.countyCode==='10002'&&
+    (s.office==='council'&&['regional','plains','mountain'].includes(s.ballot)||s.office==='township'&&s.ballot==='regional')){
+  const e=read('reports/research-handoffs/20261222-yilan-2018-four-ballots/scope-index.json',p=>JSON.parse(fs.readFileSync(p)))[s.office+'-'+s.ballot];
+  const d=read('assets/history-local-2018.json',p=>JSON.parse(fs.readFileSync(p)));
+  if(!e||s.units.length!==233||Object.keys(e).length!==233)
+    return {checks,issues:[...issues,{scope:s.county,field:'cec_2018_yilan_original_scope',state:'conflict'}]};
+  const cs=d.contests.filter(x=>x.election_id==='2018-'+s.office&&x.county_name===s.county&&x.electorate===s.ballot);
+  const batch=new Map(cs.map(x=>[x.contest_id,[]]));
+  for(const u of s.units){
+   const want=e[u.id],id='2018-'+s.office+':'+s.county+':'+s.ballot+':'+(s.office==='council'?'第'+Number(u.districtCode)+'选举区':u.town);
+   if(!want||want[0]!==u.nameOfficial||want[1]!==u.townCode||want[2]!==u.districtCode||
+      u.contestId!==id||!batch.has(id)||u.unitType!=='village'){
+     issues.push({scope:u.id,field:'cec_2018_yilan_original_scope',state:'conflict'});continue;
+   }
+   batch.get(id).push(u);
+  }
+  for(const contest of cs){
+   const roster=d.candidacies.filter(c=>c.contest_id===contest.contest_id);
+   const ids=new Set(roster.map(c=>c.candidacy_id));
+   const group=batch.get(contest.contest_id);
+   if(!roster.length||group.some(u=>u.votes.length!==ids.size||u.votes.some(([id])=>!ids.has(id))))
+    issues.push({scope:contest.contest_id,field:'cec_2018_yilan_candidate_scope',state:'conflict'});
+   record(contest.contest_id,group,contest,Object.fromEntries(roster.map(c=>[c.ballot_number,c.votes])));
+  }
   return {checks,issues};
  }
  if(s.year===2020&&s.electionDate==='2020-01-11'&&s.office==='legislative'&&s.ballot==='regional'&&['10005','10008','10014','10017','10018','10020','10007','10009','10010','10013','66000','10004','64000','67000','63000','68000','65000'].includes(s.countyCode)){
