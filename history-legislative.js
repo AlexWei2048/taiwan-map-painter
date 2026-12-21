@@ -358,10 +358,28 @@
  // The 2020 redistricting altered five counties; never assign their 2024
  // polygons to 2008–2016 constituency numbers.
  const REDISTRICTED_2020_COUNTIES=new Set(['台中市','台南市','高雄市','新竹县','屏东县']);
+ // CEC 1083150480, pp. 7–8. These are the 2020 legal membership labels,
+ // NOT separate election-day polygons. The existing outlines remain references.
+ const TAOYUAN_2020_SCOPE=Object.freeze({"1":"芦竹区、龟山区、桃园区－汴洲里、春日里、会稽里、大有里、宝山里、大兴里、大业里、忠义里、福元里、三元里、青溪里、三民里、万寿里等13里","3":"中坜区－石头里、青埔里、华爱里、龙昌里、三民里、光明里、信义里、新明里、龙东里、山东里、仁义里、成功里、后寮里、新街里、龙德里、仁福里、自立里、洽溪里、新兴里、龙兴里、中央里、自治里、振兴里、过岭里、旧明里、内定里、健行里、福德里、中建里、内厝里、至善里、庄敬里、德义里、中原里、内坜里、和平里、复华里、文化里、幸福里、复兴里、中荣里、月眉里、忠孝里、普仁里、兴和里、中坜里、水尾里、忠义里、普忠里、兴南里、五福里、正义里、忠福里、普强里、兴国里、五权里、永光里、明德里、普义里、龙平里、永福里、东兴里、普庆里、仁美里、永兴里、芝芭里、龙冈里、中兴里、兴平里、龙慈里、自信里、林森里、金华里等73里","4":"桃园区－中路里、同安里、福安里、中宁里、成功里、信光里、福林里、中德里、自强里、南门里、龙山里、大林里、大树里、中兴里、西门里、南埔里、龙安里、文中里、西埔里、南华里、龙冈里、大丰里、文化里、西湖里、建国里、龙祥里、中山里、文昌里、龙凤里、中平里、文明里、泰山里、丰林里、中正里、北门里、东山里、庄敬里、中成里、北埔里、东门里、朝阳里、宝庆里、中和里、民生里、东埔里、云林里、中信里、永安里、武陵里、慈文里、中原里、永兴里、长安里、新埔里、中埔里、玉山里、长美里、中泰里、光兴里、长德里、同德里、明德里、瑞庆里、宝安里、中圣里、龙寿里等66里"});
+ const TAOYUAN_2020_SCOPE_EVIDENCE=Object.freeze({
+  kind:'verified-historical-legal-text',documentNumber:'1083150480',pages:'7–8',
+  source:'https://web.cec.gov.tw/api/file/7cd04cb7-f961-48b3-a62d-44241fec9b38.pdf',
+  sha256:'64ca7a6aeef4887d23385009a45285dbaa7a9f24b8b1b9a6442c07a95a0c888f',geometryVerified:false
+ });
  function periodSingleMemberGeometry(snapshot,modernMap,historicalMap,
   normalize=s=>s,mergePaths=parts=>parts.join(' '),modernCounty=s=>s,baseTown=s=>s){
   const norm=v=>normalize(String(v||''));
   const modern=singleMemberGeometry(snapshot,modernMap,normalize,modernCounty);
+  if(snapshot.year===2020)return modern.map(feature=>{
+   if(!['桃园市','桃園市'].includes(norm(feature.county)))return feature;
+   const scope=TAOYUAN_2020_SCOPE[feature.number];
+   const ref=modernMap?.taoyuan2020?.find(x=>x.number===feature.number);
+   if(!scope&&!ref)return feature;
+   const historicalBoundaryNote=ref?'依据2020年选区公告及2019年11月村里图重建参考轮廓，仅作示意，不作投票日精确法定界线。':'范围文字按2020年公告；采用现有选区轮廓示意，不作投票日精确法定界线。';
+   return {...feature,...(scope?{scope,scopeEvidence:TAOYUAN_2020_SCOPE_EVIDENCE}:{}),
+    ...(ref?{d:ref.d,box:ref.box,center:ref.center,labelAnchor:ref.labelAnchor,geometryPeriod:'2019-11-21',geometryQuality:'historical-reference',geometryReferenceSourceCount:ref.sourceCount}:{}),
+    historicalBoundaryNote};
+  });
   if(snapshot.year>=2020)return modern;
   const historical=districtGeometry(snapshot,snapshot,historicalMap,normalize,mergePaths,modernCounty,baseTown);
   const a=new Map(modern.map(f=>[norm(f.county)+'|'+f.number,f]));
@@ -728,9 +746,25 @@
     year===2001?apply2001TownReturns(verified2001(shard),local):year===1998?apply1998StatutoryNotice(shard):shard);
   });
  }
- async function loadMap(fetcher=root.fetch){
+ const TAOYUAN_2020_REFERENCE_COUNTS=[84,106,73,66,77,98];
+ const finitePair=p=>Array.isArray(p)&&p.length===2&&p.every(Number.isFinite);
+ function taoyuan2020ReferenceRows(doc){
+  if(doc?.schemaVersion!==1||doc.kind!=='historical-reference'||doc.electionDate!=='2020-01-11'||doc.referenceDate!=='2019-11-21'||doc.verifiedElectionDayLegalGeometry!==false||doc.scopeEvidence!=='CEC 1083150480'||!Array.isArray(doc.districts)||doc.districts.length!==6)throw Error('桃园历史参考图资版本不符');
+  const geometry=doc.districts;
+  if(!geometry.every((x,i)=>x.county==='桃园市'&&x.number===i+1&&x.sourceCount===TAOYUAN_2020_REFERENCE_COUNTS[i]&&typeof x.d==='string'&&/^M[MLZ0-9.,-]+Z$/.test(x.d)&&Array.isArray(x.box)&&x.box.length===4&&x.box.every(Number.isFinite)&&x.box[0]<x.box[2]&&x.box[1]<x.box[3]&&finitePair(x.center)&&finitePair(x.labelAnchor)&&x.labelAnchor[0]>x.box[0]&&x.labelAnchor[0]<x.box[2]&&x.labelAnchor[1]>x.box[1]&&x.labelAnchor[1]<x.box[3]))throw Error('桃园历史参考图资范围不完整');
+  return geometry;
+ }
+ let taoyuanReferenceLoad;
+ async function loadMap(fetcher=root.fetch,year){
   if(!mapLoad)mapLoad=(async()=>{const response=await fetcher('assets/map-legislative.json?v=20261031-split-v25',{cache:'default'});if(!response.ok)throw Error('立法机构民代选区地图 HTTP '+response.status);const map=await response.json();if(!Array.isArray(map.legislative)||map.legislative.length!==73)throw Error('立法机构民代选区地图校验未通过');return map})().catch(error=>{mapLoad=null;throw error});
-  return mapLoad;
+  if(year!==2020)return mapLoad;
+  if(!taoyuanReferenceLoad)taoyuanReferenceLoad=(async()=>{
+   const response=await fetcher('assets/history-legislative-2020-taoyuan-reference.json?v=20261221-reference1',{cache:'default'});
+   if(!response.ok)throw Error('桃园历史参考图 HTTP '+response.status);
+   return taoyuan2020ReferenceRows(await response.json());
+  })().catch(error=>{taoyuanReferenceLoad=null;console.warn('桃园历史参考图未载入，保留原示意轮廓',error.message);return null});
+  const [map,taoyuan2020]=await Promise.all([mapLoad,taoyuanReferenceLoad]);
+  return taoyuan2020?{...map,taoyuan2020}:map;
  }
  function regionalPrecinctDownload({year,office,ballot,county,town,scope}={}){
   if(office!=='legislative'||ballot!=='regional'||town)return null;
