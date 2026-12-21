@@ -118,7 +118,7 @@ function reconcile(s){
    }
   }
  }
- if(s.year===2020&&s.electionDate==='2020-01-11'&&s.office==='legislative'&&s.ballot==='regional'&&['10005','10008','10014','10017','10018','10020','10007','10009','10010','10013','66000'].includes(s.countyCode)){
+ if(s.year===2020&&s.electionDate==='2020-01-11'&&s.office==='legislative'&&s.ballot==='regional'&&['10005','10008','10014','10017','10018','10020','10007','10009','10010','10013','66000','10004','64000','67000','63000','68000','65000'].includes(s.countyCode)){
   const parent=read('assets/history-legislative-2020.json',p=>JSON.parse(fs.readFileSync(p)));
   const q=read('assets/history-legislative-turnout-2020.json',p=>JSON.parse(fs.readFileSync(p))).ballots.regional;
   const x=s.county;
@@ -127,7 +127,7 @@ function reconcile(s){
   if(!towns||!districts)return {checks,issues:[...issues,{scope:x,field:'historical_data_parent',state:'unknown'}]};
   const rosterByDistrict=new Map();
   for(const [scope,summary] of Object.entries(districts)){
-   const n='0'+scope,k=x+'第'+n+'选区',id='legislative:2020:regional:'+x+':'+k;
+   const n=String(scope).padStart(2,'0'),k=x+'第'+n+'选区',id='legislative:2020:regional:'+x+':'+k;
    const roster=parent.candidacies.filter(c=>c.contest_id===id);
    if(!roster.length)issues.push({scope:k,field:'district_candidate_coverage',state:'unknown'});
    const expected=new Map(roster.map(r=>[r.candidacy_id,r.votes]));
@@ -138,6 +138,34 @@ function reconcile(s){
    const returns=parent.rows.filter(r=>r.electorate==='regional'&&r.type==='legislative'&&r.level==='town'&&r.county===x&&r.town===town);
    const modes=new Set(returns.map(u=>u.district));
    const group=s.units.filter(u=>u.town===town);
+   const signedCounty=['10004','64000','67000','63000','68000','65000'].includes(s.countyCode)&&
+      read('reports/research-handoffs/20261222-2020-zhubei-lingya-regional/exact-split-scope.json',p=>JSON.parse(fs.readFileSync(p))).counties[s.countyCode];
+   const splitEvidence=signedCounty?.towns?Object.values(signedCounty.towns).find(x=>x.town===town):signedCounty;
+   if(splitEvidence&&splitEvidence.town===town){
+    const keys=Object.keys(splitEvidence.districts);
+    const all=Array.from(new Set(group.map(u=>u.districtCode))).sort();
+    if(all.join()!==keys.join()||keys.length!==2||modes.size!==keys.length||keys.some(n=>!modes.has(x+'第'+n+'选区'))||
+       group.some(u=>u.townCode!==splitEvidence.code||u.unitType!=='village')){
+     issues.push({scope:town,field:'signed_split_town_scope',state:'conflict'});continue;
+    }
+    for(const n of keys){
+     const expected=splitEvidence.districts[n],part=group.filter(u=>u.districtCode===n);
+     const actualCodes=new Set();
+     for(const u of part){
+      const exact=u.townCode+u.originalReportingCode.slice(1);
+      if(actualCodes.has(exact)||expected.originalNamesByVillageCode[exact]!==u.nameOfficial)
+       issues.push({scope:u.id,field:'signed_split_village_scope',state:'conflict'});
+      actualCodes.add(exact);
+     }
+     if(actualCodes.size!==Object.keys(expected.originalNamesByVillageCode).length)
+       issues.push({scope:town+'#'+n,field:'signed_split_village_coverage',state:'conflict'});
+     const partScope=x+'第'+n+'选区';
+     record(town+'#'+n,part,stats(expected.sourceStats),Object.fromEntries(returns.filter(r=>r.district===partScope).map(r=>[r.number,r.votes])));
+    }
+    // Four administrative statistics may combine; candidate numbers cannot cross ballot scopes.
+    record(town,group,stats(summary),null);
+    continue;
+   }
    if(modes.size!==1||new Set(group.map(u=>u.districtCode)).size!==1||!group.every(u=>modes.has(x+'第'+u.districtCode+'选区'))){
     issues.push({scope:town,field:'district_town_relation',state:'conflict'});continue;
    }
