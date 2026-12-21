@@ -1105,3 +1105,27 @@ test('Yilan and Hsinchu council by-elections match their official residential vi
  }
  assert.deepEqual(errors,[]);
 });
+
+test('Taichung two independent villages and Mailiao Caotun full villages match official results', {timeout:105000}, async t=>{
+ const browser=await chromium.launch({headless:true});t.after(()=>browser.close());
+ const page=await browser.newPage({viewport:{width:1300,height:850}}),errors=[];page.on('pageerror',e=>errors.push(e.message));
+ for(const [office,year,id,count,code,score] of [
+  ['council',2024,'by:council:2024-04-13:台中市:15',2,'66000240012',/1 票.*2 票/],
+  ['township',2024,'by:township:2024-04-13:云林县:麥寮鄉',13,'10009130002',/528 票.*86 票/],
+  ['township',2025,'by:township:2025-01-18:南投县:草屯鎮',27,'10008030001',/381 票.*688 票/],
+ ]){
+  await page.goto(base+'#/history/'+office+'/'+year+'?nature=by-election&byContest='+encodeURIComponent(id));
+  const b=page.locator('#byElectionPrintedVillageReturns');await b.locator('summary').click();
+  const all=b.locator('[data-reference-village]'),shape=code?b.locator('[data-reference-village="'+code+'"]'):all.first();
+  await shape.waitFor();
+  assert.equal(await all.count(),count);
+  assert.equal(await b.getByRole('region',{name:'村里得票与投票统计',exact:true}).locator('tbody tr').count(),count);
+  assert.match(await b.textContent(),/非投票日法定界线/);
+  await shape.focus();await page.keyboard.press('Enter');
+  assert.match(await b.locator('[data-by-village-detail]').textContent(),score);
+  await page.setViewportSize({width:390,height:850});
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+  await page.setViewportSize({width:1300,height:850});
+ }
+ assert.deepEqual(errors,[]);
+});

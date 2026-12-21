@@ -8,11 +8,11 @@
   },
   "source": "assets/history-by-elections.json",
   "sourceUpdated": "2026-12-10",
-  "taskCount": 102,
-  "affectedContests": 65,
+  "taskCount": 101,
+  "affectedContests": 64,
   "byOffice": {
     "township": 46,
-    "council": 39,
+    "council": 38,
     "legislative": 13,
     "mayor": 4
   },
@@ -36,14 +36,13 @@
     "2011": 3,
     "2016": 1,
     "2019": 1,
-    "2020": 3,
-    "2024": 1
+    "2020": 3
   },
   "byField": {
     "tickets": 34,
     "primary-source": 11,
     "turnout": 14,
-    "town": 15,
+    "town": 14,
     "gender": 7,
     "party": 17,
     "number": 4
@@ -51,7 +50,7 @@
   "byPriority": {
     "1": 34,
     "2": 25,
-    "3": 15,
+    "3": 14,
     "4": 28
   },
   "catalog": {
@@ -107,7 +106,7 @@
       "expected": 167
     },
     "town": {
-      "checked": 45,
+      "checked": 46,
       "expected": 78
     },
     "sourceReviewPending": 11,
@@ -124,7 +123,7 @@
       "complete": 0,
       "partial": 0
     },
-    "townRecords": 298,
+    "townRecords": 327,
     "number": {
       "checked": 424,
       "expected": 433
@@ -141,7 +140,7 @@
       "checked": 393,
       "expected": 433
     },
-    "pendingTasks": 102
+    "pendingTasks": 101
   },
   "offices": {
     "legislative": {
@@ -247,7 +246,7 @@
         "expected": 37
       },
       "town": {
-        "checked": 11,
+        "checked": 12,
         "expected": 37
       },
       "sourceReviewPending": 2,
@@ -262,7 +261,7 @@
         "complete": 0,
         "partial": 0
       },
-      "townRecords": 23,
+      "townRecords": 52,
       "number": {
         "checked": 57,
         "expected": 59
@@ -279,7 +278,7 @@
         "checked": 52,
         "expected": 59
       },
-      "pendingTasks": 39
+      "pendingTasks": 38
     },
     "township": {
       "known": 89,
@@ -1974,38 +1973,6 @@
       "acceptance": "选举人数、投票人数、有效票、无效票与候选人得票核对；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
     },
     {
-      "taskId": "by:council:2024-04-13:台中市:15#town",
-      "nature": "by-election",
-      "contestId": "by:council:2024-04-13:台中市:15",
-      "year": 2024,
-      "date": "2024-04-13",
-      "office": "council",
-      "county": "台中市",
-      "district": "第15选区",
-      "field": "town",
-      "priority": 3,
-      "missingCount": null,
-      "source": "https://web.cec.gov.tw/api/file/7d8dc6f7-1889-46b9-b473-d413b209cb91.pdf",
-      "research": {
-        "date": "2026-12-10",
-        "state": "pending",
-        "findings": "官方投开票所设置表印刷第2页确认第0021所为北区全区；镜像误标北屯的一组所含36里与北区公所名册完全相同。更正归属，北区补52张有效票（0、0、11、11、30），北屯191→139；29区逐人合计与原清册五人相同。分区实际投票人数、无效票及正式票表未得，不闭案。；29区58个拟补字段复算均为唯一整数解，合计10851/2312/2300/12；低清画面尚不能独立复核，正式分区实投、无效保持null；新定位国家书店实录印179页及官方AI语料库数据集，暂未能下载。",
-        "sources": [
-          "https://web.cec.gov.tw/api/file/1bb4e72d-7cb6-461d-8122-64cf88a180c4.pdf#page=3",
-          "https://www.north.taichung.gov.tw/834169/834180/834184/834192/946607/post",
-          "https://web.cec.gov.tw/api/file/d00d20c1-de98-4d1f-98bc-a99e802d4224.pdf",
-          "https://web.cec.gov.tw/api/file/7d8dc6f7-1889-46b9-b473-d413b209cb91.pdf",
-          "https://www.govbooks.com.tw/books/144177",
-          "https://web.cec.gov.tw/tcec/article/42237",
-          "https://web.cec.gov.tw/api/file/7d8dc6f7-1889-46b9-b473-d413b209cb91.pdf#page=1",
-          "https://taic.moda.gov.tw/datasets/11943314-bcc1-44c5-b053-fd263bba6df6"
-        ],
-        "acceptance": "取得逐投票所或分区官方票数及投票统计，对账后关闭。",
-        "evidenceReport": "sources/history-expansion/research/2024-taichung-d15-byelection-turnout/evidence.json"
-      },
-      "acceptance": "适用乡镇市区候选人得票和投票统计通过对账；三源无固定排序，部分缺失或冲突按证据裁定，均无记录主动外查，证据不足不关闭任务"
-    },
-    {
       "taskId": "by:council:2019-10-26:花莲县:8#town",
       "nature": "by-election",
       "contestId": "by:council:2019-10-26:花莲县:8",
@@ -2881,6 +2848,27 @@
           "https://web.cec.gov.tw/api/file/e0f9aea3-909f-494b-8246-52962297d9ab.pdf#page=239"
         ],
         "acceptance": "直接读取正式原表与当届公报，字段一致性已核验。"
+      },
+      "state": "not_in_current_audit_needs_acceptance"
+    },
+    {
+      "taskId": "by:council:2024-04-13:台中市:15#town",
+      "research": {
+        "date": "2026-12-10",
+        "state": "pending",
+        "findings": "官方投开票所设置表印刷第2页确认第0021所为北区全区；镜像误标北屯的一组所含36里与北区公所名册完全相同。更正归属，北区补52张有效票（0、0、11、11、30），北屯191→139；29区逐人合计与原清册五人相同。分区实际投票人数、无效票及正式票表未得，不闭案。；29区58个拟补字段复算均为唯一整数解，合计10851/2312/2300/12；低清画面尚不能独立复核，正式分区实投、无效保持null；新定位国家书店实录印179页及官方AI语料库数据集，暂未能下载。",
+        "sources": [
+          "https://web.cec.gov.tw/api/file/1bb4e72d-7cb6-461d-8122-64cf88a180c4.pdf#page=3",
+          "https://www.north.taichung.gov.tw/834169/834180/834184/834192/946607/post",
+          "https://web.cec.gov.tw/api/file/d00d20c1-de98-4d1f-98bc-a99e802d4224.pdf",
+          "https://web.cec.gov.tw/api/file/7d8dc6f7-1889-46b9-b473-d413b209cb91.pdf",
+          "https://www.govbooks.com.tw/books/144177",
+          "https://web.cec.gov.tw/tcec/article/42237",
+          "https://web.cec.gov.tw/api/file/7d8dc6f7-1889-46b9-b473-d413b209cb91.pdf#page=1",
+          "https://taic.moda.gov.tw/datasets/11943314-bcc1-44c5-b053-fd263bba6df6"
+        ],
+        "acceptance": "取得逐投票所或分区官方票数及投票统计，对账后关闭。",
+        "evidenceReport": "sources/history-expansion/research/2024-taichung-d15-byelection-turnout/evidence.json"
       },
       "state": "not_in_current_audit_needs_acceptance"
     },

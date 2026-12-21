@@ -460958,11 +460958,11 @@
       "unknown": 9
     },
     "byElection": {
-      "partial": 37,
-      "missing": 138
+      "partial": 40,
+      "missing": 135
     },
-    "byElectionReferenceMaps": 36,
-    "byElectionReferenceUnits": 3182,
+    "byElectionReferenceMaps": 39,
+    "byElectionReferenceUnits": 3224,
     "byElectionCombinedVillageUnits": 11,
     "byElectionCombinedVillageVoteCells": 38,
     "byElectionCombinedVillageStatisticsFields": 44,
@@ -461003,6 +461003,33 @@
     "council2026PrintedScopeResolvedGroups": 8
   },
   "byElectionReferenceMaps": [
+    {
+      "contestId": "by:council:2024-04-13:台中市:15",
+      "date": "2024-04-13",
+      "file": "assets/by-election-village-reference/2022-11-18/66000-taichung-2024-25.json",
+      "dataFile": "assets/historical-by-election-returns/2024-04-13-taichung-verified-village-results.json",
+      "version": "2022 年 11 月 18 日版",
+      "referenceUnits": 2,
+      "exactElectionDayBoundary": false
+    },
+    {
+      "contestId": "by:township:2024-04-13:云林县:麥寮鄉",
+      "date": "2024-04-13",
+      "file": "assets/by-election-village-reference/2022-11-18/10009-mailiao-2024-25.json",
+      "dataFile": "assets/historical-by-election-returns/2024-04-13-mailiao-verified-village-results.json",
+      "version": "2022 年 11 月 18 日版",
+      "referenceUnits": 13,
+      "exactElectionDayBoundary": false
+    },
+    {
+      "contestId": "by:township:2025-01-18:南投县:草屯鎮",
+      "date": "2025-01-18",
+      "file": "assets/by-election-village-reference/2022-11-18/10008-caotun-2024-25.json",
+      "dataFile": "assets/historical-by-election-returns/2025-01-18-caotun-verified-village-results.json",
+      "version": "2022 年 11 月 18 日版",
+      "referenceUnits": 27,
+      "exactElectionDayBoundary": false
+    },
     {
       "contestId": "by:council:2024-04-13:宜兰县:4",
       "date": "2024-04-13",
