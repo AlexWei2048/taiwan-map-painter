@@ -35,4 +35,17 @@ function audit(read,s,parent){
  for(const k of fields){const n=contest[k]??cand.find(i=>i.candidacy_id===k).votes;assert.equal(subset[k]+remaining[k],n);assert.deepEqual(s.coverage.checks[k],{adopted:subset[k],withheld:remaining[k],county:n});assert.deepEqual(p.coverage.checks[k],s.coverage.checks[k]);}
  return {checks:fields.length,issues:[]};
 }
-module.exports={audit};
+function auditArchive(read,s,file){
+ const expectedFile='assets/village-precincts/2026-council-reporting-10009-'+s.ballot+'-873-original.json';
+ assert.equal(file,expectedFile);assert.equal(s.coverage.status,'partial');
+ const a=read(file);assert.equal(a.units.length,1);
+ const [u]=a.units,station=s.ballot==='plains'?'0412':'0226';
+ assert.equal(u.researchPR,873);assert.equal(u.scopeType,'combined_original_village_labels');
+ assert.equal(u.allocateToMemberVillage,false);assert.equal(u.unitId,null);
+ assert.deepEqual(u.stationEvidence.map(e=>e.station),[station]);
+ const members=s.ballot==='plains'?['七座里','公舘里','公館里']:['瓦磘村','鹿北村'];
+ assert.ok(u.originalMembers.length>1&&u.originalMembers.every(m=>members.includes(m)));
+ assert.ok(s.units.every(x=>!x.stationIds.includes(station)&&!(x.townOfficial===u.townOfficial&&members.includes(x.nameOfficial))));
+ return {linked:0,archiveOnly:a.units.length};
+}
+module.exports={audit,auditArchive};

@@ -403,6 +403,17 @@ function publish(read,save,report,tasks,recorded,summary){
     r.reportingArchiveOnlyRows=g.rows;
     r.reportingArchiveStatisticsAlreadyPublished=0;
    }
+   else if(r.countyCode==='10009'&&['plains','mountain'].includes(r.ballot)){
+    const spec=require('./council-reporting-yunlin-873-village-intake.cjs');
+    if(r.file!=='assets/village-elections/2026-council-'+r.ballot+'/10009.json')throw Error('云林原住民议员分片不符 '+r.id);
+    const checked=spec.auditArchive(read,read(r.file),g.file);
+    r.reportingArchiveRowsIncludedInFormal=checked.linked;
+    r.reportingArchiveOnlyRows=checked.archiveOnly;
+    r.reportingArchiveStatisticsAlreadyPublished=0;
+    r.state='partial';r.status.votes=r.status.statistics='partial_verified';
+    tasks.push({id:'village:'+r.id+':remaining-print-scope',year:r.year,office:r.office,ballot:r.ballot,county:r.county,state:'pending',
+      fields:['remaining_village_returns','remaining_village_statistics','combined_units','ballot_specific_station_mapping'],dataFile:r.file});
+   }
    else if(!(isExtension&&r.countyCode==='10005')&&!(isMulti&&r.countyCode==='10008')&&!(Object.hasOwn(glyph.groups,k)&&r.countyCode==='66000'))throw Error('复核原印统计与正式村里分片重叠 '+r.id);
    for(const t of tasks.filter(t=>t.dataFile===r.file))t.supplementalReportingUnitsFile=g.file;
   }else{
