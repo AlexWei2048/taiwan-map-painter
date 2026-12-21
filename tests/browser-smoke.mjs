@@ -5662,3 +5662,21 @@ test('Cross-cycle overview removes website status column and shows ballot-colore
  const years=await trend.locator('circle[data-trend-year]').evaluateAll(ns=>[...new Set(ns.map(n=>n.getAttribute('data-trend-year')))]);
  assert.ok(years.includes('2020')&&years.includes('2024'),JSON.stringify(years));
 });
+
+test('Official 2020 Taoyuan district panel uses the election-year village scope', {timeout:65000}, async t=>{
+ const context=await browser.newContext({viewport:{width:1440,height:950}});t.after(()=>context.close());
+ const p=await context.newPage();const errors=[];p.on('pageerror',e=>errors.push(e.message));
+ await p.goto(base+'#/history/legislative/2020');
+ await p.waitForFunction(()=>window.History2022View?.year()===2020&&History2022View.snapshot()?.year===2020);
+ await p.selectOption('#historyElectorate','regional');await p.selectOption('#historyCounty','桃园市');
+ await p.selectOption('#historyScale','district');
+ await p.waitForFunction(()=>History2022View.items().some(f=>f.county==='桃园市'&&Number(f.number)===3));
+ const id=await p.evaluate(()=>History2022View.items().find(f=>f.county==='桃园市'&&Number(f.number)===3).id);
+ await p.locator('#regions [data-region]').first().waitFor();
+ await p.evaluate(id=>document.querySelector('#regions [data-region="'+CSS.escape(id)+'"]')?.dispatchEvent(new MouseEvent('click',{bubbles:true})),id);
+ const scope=p.locator('#historyDialogScope');await scope.waitFor();
+ const label=await scope.innerText();assert.match(label,/中坜区.*73里/);assert.doesNotMatch(label,/青溪里|兴华里|兴福里/);
+ assert.match(await p.locator('#historyDialogMessage').innerText(),/不作投票日精确法定界线/);
+ assert.equal(await scope.getByRole('link',{name:'2020年当届选区公告'}).getAttribute('href'),'https://web.cec.gov.tw/api/file/7cd04cb7-f961-48b3-a62d-44241fec9b38.pdf#page=7');
+ assert.deepEqual(errors,[]);
+});
