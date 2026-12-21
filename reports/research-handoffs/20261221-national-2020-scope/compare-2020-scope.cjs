@@ -1,0 +1,17 @@
+'use strict';
+const fs=require('node:fs'),A=require('node:assert/strict');
+const [source,site,openCC,out]=process.argv.slice(2);
+if(!out)throw Error('usage: compare-2020-scope.cjs NOTICE_JSON MAP_JSON ABSOLUTE_OPENCC_JS OUTPUT');
+const data=JSON.parse(fs.readFileSync(source)), map=JSON.parse(fs.readFileSync(site)), toSimplified=require(openCC).Converter({from:'t',to:'cn'});
+const normal=s=>toSimplified(String(s??'')).replace(/[\s。；;，、等()（）\d－]/g,'');
+const candidates=new Map(map.legislative.map(x=>[x.id,x]));
+const compared=data.districts.map(n=>{const f=candidates.get(n.siteDistrictId);A.ok(f&&f.county===n.countySite&&Number(f.number)===n.district);
+ const matchesOfficialText=normal(n.printedText)===normal(f.scope);
+ return {siteDistrictId:n.siteDistrictId,county:n.countySite,district:n.district,splitVillageCount:n.splitMunicipality?.countAsPrinted??null,matchesOfficialText,...(!matchesOfficialText?{official:n.printedText,unqualifiedSiteScope:f.scope}:{} )};
+});
+A.equal(compared.length,73);A.equal(new Set(compared.map(x=>x.siteDistrictId)).size,73);
+const splitDifferences=compared.filter(x=>x.splitVillageCount&&!x.matchesOfficialText);
+A.deepEqual(splitDifferences.map(x=>x.siteDistrictId),['68000-01','68000-03','68000-04']);
+const result={source:data.sourceURL,sourceSha256:data.sourceSha256,scopeReferenceOnly:true,summary:{...data.metrics,matchingText:compared.filter(x=>x.matchesOfficialText).length,splitDifferences:splitDifferences.length},compared};
+fs.writeFileSync(out,JSON.stringify(result,null,2)+'\n');
+console.log(result.summary,compared.filter(x=>!x.matchesOfficialText).map(x=>[x.siteDistrictId,x.official.slice(0,50),x.unqualifiedSiteScope.slice(0,50)]));
