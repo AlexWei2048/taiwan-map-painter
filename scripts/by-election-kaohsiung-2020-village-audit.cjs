@@ -17,8 +17,18 @@ function verify(read,c){
  const stations=[...p.acceptedScope.stations,...e.scope,...q.scopeVerifiedRows,...k.scopeVerifiedRows];
  A.deepEqual(stations.map(x=>x.station).sort((a,b)=>a-b),[...Array.from({length:129},(_,i)=>i+1),...Array.from({length:45},(_,i)=>i+216)]);
  const sourceShapes=new Map(read('assets/village-history/2019-11-21/64000.json').map(x=>[x.id,x]));
- A.equal(C.villageReferenceRows(d,shapes)?.length,126);
- for(const s of shapes)A.deepEqual(s,{...sourceShapes.get(s.id),town:s.town});
+ A.equal(C.villageReferenceRows(d,shapes)?.length,127);
+ const repair=read(pre+'yuemei-reference-repair.json');
+ A.equal(repair.sourceSHA256,'cc7e99ad01b3d1377d34c8e8ee89dafaabb4f3def2cb5ac1451125d737dd0ffd');
+ A.equal(repair.datedReference,'2019-11-21'); A.equal(repair.electionDayExact,false);
+ A.equal(repair.neighborPairsNoAreaOverlap,12); A.equal(repair.moon.code,'64000340006');
+ A.equal(repair.candidateMapSHA256,m.sha256); A.equal(repair.reprojectedCodes.length,7);
+ for(const s of shapes){
+   const prior=sourceShapes.get(s.id); A.ok(prior);
+   if(!repair.reprojectedCodes.includes(s.id)){A.deepEqual(s,{...prior,town:s.town});continue;}
+   A.equal(s.nameOfficial,prior.nameOfficial); A.equal(s.townId,prior.townId);
+   A.ok(s.box.every((v,i)=>Math.abs(v-prior.box[i])<=0.012));
+ }
  const seen=new Set(), by=new Set();
  for(const u of d.units){
   const s=stations.filter(x=>x.code===u.villageOfficialCode);
@@ -37,7 +47,7 @@ function verify(read,c){
  A.equal(seen.size,174); A.equal(by.size,12); A.equal(d.units.length,127);
  c.candidates.forEach((x,i)=>A.ok(d.units.reduce((a,u)=>a+u.ballotVotes[i],0)<x.votes));
  for(const k of fields)A.ok(d.units.reduce((a,u)=>a+u.turnout[k],0)<c.turnout[k]);
- return {file:m.returns,units:127,verifiedDistricts:12,expectedDistricts:38,voteCells:381,statisticsFields:508,referenceMapUnits:126,tableOnlyVillageCodes:['64000340006'],grain:'official_whole_village_partial_city',mapRenderable:false,fields:[]};
+ return {file:m.returns,units:127,verifiedDistricts:12,expectedDistricts:38,voteCells:381,statisticsFields:508,referenceMapUnits:127,grain:'official_whole_village_partial_city',mapRenderable:false,fields:[]};
 }
 function apply(read,by,special){
  const row=special.find(x=>x.id==='village:'+id),c=by.contests.find(x=>x.id===id);

@@ -1209,7 +1209,7 @@ test('Fuxing 2023 by-election maps ten official village rolls', {timeout:70000},
 });
 
 
-test('Kaohsiung 2020 by-election shows partial village results and keeps the invalid reference geometry uncolored',{timeout:70000},async t=>{
+test('Kaohsiung 2020 by-election shows partial village results and colors the verified Yue Mei reference',{timeout:70000},async t=>{
  const browser=await chromium.launch({headless:true});t.after(()=>browser.close());
  const page=await browser.newPage({viewport:{width:1280,height:850}}), errors=[];
  page.on('pageerror',e=>errors.push(e.message));
@@ -1217,12 +1217,13 @@ test('Kaohsiung 2020 by-election shows partial village results and keeps the inv
  await page.goto(base+'#/history/mayor/2020?nature=by-election&byContest='+encodeURIComponent(id));
  const box=page.locator('#byElectionPrintedVillageReturns'); await box.locator('summary').click();
  const shapes=box.locator('[data-reference-village]'); await shapes.first().waitFor();
- assert.equal(await shapes.count(),126);
+ assert.equal(await shapes.count(),127);
  assert.equal(await box.getByRole('region',{name:'村里得票与投票统计',exact:true}).locator('tbody tr').count(),127);
- assert.equal(await box.locator('[data-reference-village="64000340006"]').count(),0);
- assert.match(await box.textContent(),/部分村里结果.*不是投票日法定边界.*月眉里.*仅列票表/s);
- await shapes.first().focus();await page.keyboard.press('Enter');
- assert.match(await box.locator('[data-by-village-detail]').textContent(),/票/);
+ const moon=box.locator('[data-reference-village="64000340006"]');
+ assert.equal(await moon.count(),1);
+ assert.match(await box.textContent(),/部分村里结果.*不是投票日法定边界/s);
+ await moon.focus();await page.keyboard.press('Enter');
+ assert.match(await box.locator('[data-by-village-detail]').textContent(),/月眉里.*331 票.*14 票.*237 票/s);
  await page.setViewportSize({width:390,height:844});
  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
  assert.deepEqual(errors,[]);
