@@ -1026,3 +1026,17 @@ test('Fuli election local browser shows all 13 historical reference villages and
  assert.equal(await marks.count(),13);
  assert.deepEqual(errs,[]);
 });
+
+test('Reprojected historical geometry uses the same village code and renders its existing votes',{timeout:75000},async t=>{
+ const p=await page(t,route('legislative',2020,'宜兰县','party'),{width:390,height:844});
+ const unit=await p.evaluate(()=>Array.from(HistoryVillages.getData().matches).find(([i,g])=>g.id==='10002020022')?.[0]);
+ assert.ok(unit);
+ await p.selectOption('#villageTownFilter','10002020');
+ const match=p.locator('#villageMap path[data-unit="'+unit+'"]');
+ await match.waitFor();
+ assert.match(await p.locator('#villageBoundaryVersion').textContent(),/2019-11-21/);
+ assert.match(await match.getAttribute('d'),/\d+\.\d{4,5}/);
+ assert.notEqual(await match.getAttribute('fill'),'#f3f5f1');
+ await match.focus();await p.keyboard.press('Enter');
+ assert.match(await p.locator('#villageDetail').textContent(),/信义里/);
+});

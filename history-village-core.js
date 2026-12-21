@@ -440,5 +440,21 @@ function overviewMetrics(rs){
  const s=summary(rs),singles=rs.filter(r=>r.unit.unitType==='village'),combined=rs.filter(r=>r.unit.unitType==='combined').length;
  return {...s,singles:singles.length,combined,unresolved:rs.length-singles.length-combined,turnout:s.registered_voters>0?100*s.ballots_cast/s.registered_voters:null,validRate:s.ballots_cast>0?100*s.valid_votes/s.ballots_cast:null};
 }
-return{usableVillageFeatures,integer,validate,result,summary,courtVersionScope,referenceName,referenceMatch,referenceMatches,combinedReferences,shardCombinedReferences,shardReferenceMatches,geometrySelection,shardGeometrySelection,geometryLabel,divisionChanges,comparable,rateParties,parentScope,tieParties,mapMetric,overviewMetrics,electionStatus,trendPoints,legislativeVillageCandidateScope,legendVoteTotals,canvasInsetBox,fitCaptionFont};
+function applyDatedGeometryRepair(path,rows,pack){
+ if(pack?.schemaVersion!==1||!pack.files||!Array.isArray(rows))return null;
+ if(!Object.hasOwn(pack.files,path))return rows;
+ if(!/^assets\/village-history\/\d{4}-\d{2}-\d{2}\/\d{5}\.json$/.test(path))return null;
+ const set=pack.files[path], by=new Map(rows.map(x=>[x.id,x])), replace=new Map();
+ const signature=s=>{let h=2166136261;for(let i=0;i<s.length;i++)h=Math.imul(h^s.charCodeAt(i),16777619);return (h>>>0).toString(16).padStart(8,'0')};
+ if(!Array.isArray(set)||by.size!==rows.length)return null;
+ for(const x of set){
+  const p=by.get(x?.id), vector=(v,n)=>Array.isArray(v)&&v.length===n&&v.every(Number.isFinite);
+  if(!p||replace.has(p.id)||p.townId!==x.townId||p.nameOfficial!==x.nameOfficial||typeof p.d!=='string'||signature(p.d)!==x.signature||
+   typeof x.d!=='string'||!/^M[MLZ0-9.,-]+Z$/.test(x.d)||!vector(x.box,4)||!vector(x.center,2)||!vector(x.labelAnchor,2)||
+   !vector(p.box,4)||x.box[2]<=x.box[0]||x.box[3]<=x.box[1]||x.box.some((v,i)=>Math.abs(v-p.box[i])>.012))return null;
+  replace.set(p.id,{...p,d:x.d,box:x.box,center:x.center,labelAnchor:x.labelAnchor});
+ }
+ return rows.map(x=>replace.get(x.id)||x);
+}
+return{applyDatedGeometryRepair,usableVillageFeatures,integer,validate,result,summary,courtVersionScope,referenceName,referenceMatch,referenceMatches,combinedReferences,shardCombinedReferences,shardReferenceMatches,geometrySelection,shardGeometrySelection,geometryLabel,divisionChanges,comparable,rateParties,parentScope,tieParties,mapMetric,overviewMetrics,electionStatus,trendPoints,legislativeVillageCandidateScope,legendVoteTotals,canvasInsetBox,fitCaptionFont};
 });

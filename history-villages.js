@@ -68,7 +68,13 @@ async function resolveTownScope({office,year,ballot='regional',county,town,distr
  return {villageTown:codes[0],villageDistrict:districtCode,villageBallot:ballot};
 }
 async function shard(entry){if(shardCache.has(entry.file))return shardCache.get(entry.file);const x=await json(entry.file),errors=C.validate(x);if(errors.length)throw Error(errors.join('；'));shardCache.set(entry.file,x);while(shardCache.size>6)shardCache.delete(shardCache.keys().next().value);return x}
-async function geometry(files){const out=[];for(const path of files){if(!geometryCache.has(path)){const rows=await json(path+'?v=20261212-historical1');if(!Array.isArray(rows)||!rows.length)throw Error('地图分片无效：'+path);geometryCache.set(path,rows);while(geometryCache.size>5)geometryCache.delete(geometryCache.keys().next().value)}out.push(...geometryCache.get(path))}return out}
+let datedRepairPromise;
+async function datedRepairs(path){
+ if(!/^assets\/village-history\/(2015-10-01|2019-11-21|2022-11-18)\//.test(path))return null;
+ if(!datedRepairPromise)datedRepairPromise=json('assets/village-dated-geometry-repairs.json?v=20261221-geometry-precision1').catch(()=>{datedRepairPromise=null;return null});
+ return datedRepairPromise;
+}
+async function geometry(files){const out=[];for(const path of files){if(!geometryCache.has(path)){const [rows,pack]=await Promise.all([json(path+'?v=20261212-historical1'),datedRepairs(path)]);if(!Array.isArray(rows)||!rows.length)throw Error('地图分片无效：'+path);const repaired=pack?C.applyDatedGeometryRepair(path,rows,pack):null;geometryCache.set(path,repaired||rows);while(geometryCache.size>5)geometryCache.delete(geometryCache.keys().next().value)}out.push(...geometryCache.get(path))}return out}
 // Optional historical overlays use the registered election-date reference
 // geometry. Current geometry is allowed only for the contemporaneous 2026
 // reference, explicitly identified as a reference and never as an exact line.
