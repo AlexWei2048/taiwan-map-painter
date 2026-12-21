@@ -31,6 +31,10 @@ def main():
     contests={c['district_id']:c for c in parent['contests'] if c['election_id']=='2022-township'}
     require(len(contests)==204,'canonical township count')
     canonical={t:roster_for(parent,c['contest_id']) for t,c in contests.items()}
+    review=json.loads((ROOT/'sources/villages/2022-township-glyph-map-acceptance.json').read_text())
+    glyph_rows={x['unitId']:x for x in review['claims']}
+    require(review.get('electionDate')==DATE and len(glyph_rows)==13,'exact private-use label reviews')
+    used_glyphs=set()
     units=defaultdict(list);provenance={};checks=Counter();rosters={};glyphs=[];station_checks=0;source_counts={}
     for kind,ballot in [('D1','regional'),('D2','mountain')]:
         data={};evidence=[]
@@ -117,6 +121,17 @@ def main():
             for no,n in votes[k].items():
                 require(sum(station_votes[(k,sid)][no][0] for sid in ids)==n,k,no,'station to village');station_checks+=1
             unit.update(stationIds=ids,sourceRows=[row for sid,row,sp in stations],sourceGrain='explicit_station_village_mapping',stationSourceGrain='cec_original_village_code_in_station_row')
+            glyph=glyph_rows.get(unit['id'])
+            if glyph:
+                require(kind=='D1' and kindunit=='unresolved' and reason=='source_private_use_glyph_pending'
+                        and len(members)==1 and claims[(k[:4],label)]==1
+                        and claims.get((k[:4],glyph['officialLabel']),0)==0
+                        and glyph['originalLabel']==label and glyph['sourceCode']==sourcecode
+                        and glyph['countyCode']==a+b and glyph['townCode']==tid and glyph['stationIds']==ids,
+                        k,'reviewed glyph scope changed')
+                unit.update(sourceNameAsPrinted=label,name=glyph['displayLabel'],nameOfficial=glyph['officialLabel'],unitType='village')
+                del unit['scopeReason']
+                used_glyphs.add(unit['id'])
             units[a+b].append(unit)
         expected={t for t,c in contests.items() if c['electorate']==ballot}
         require(seen_towns==expected,kind,'town coverage')
@@ -128,6 +143,7 @@ def main():
         for cid,p in canonical[tid].items():
             expected=next(x['votes'] for x in parent['candidacies'] if x['candidacy_id']==cid)
             require(sum(dict(u['votes'])[cid] for u in local)==expected,tid,cid,'village to canonical')
+    require(used_glyphs==set(glyph_rows),'all reviewed labels applied')
     entries=[];report=[]
     for code,us in sorted(units.items()):
         ids={cid for u in us for cid,n in u['votes']};kinds=Counter(u['unitType'] for u in us)

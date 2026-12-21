@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "base": "50a86a9e58f66248787fd06dd3bfaf725eee5bcc",
+  "scope": "327 regular village-return county/ballot slices and separate validated by-election village-map cases; not other map tiers.",
+  "screenBefore": {
+    "entries": 327,
+    "zero": 9,
+    "partial": 29,
+    "fully": 287,
+    "all": 97105,
+    "returned": 94313
+  },
+  "zeroMaps": [
+    {
+      "dataset": "2018-mayor-regional",
+      "county": "澎湖县",
+      "singleVillageReturns": 96,
+      "geometryEvidence": "boundary_pending"
+    },
+    {
+      "dataset": "2018-mayor-regional",
+      "county": "金门县",
+      "singleVillageReturns": 37,
+      "geometryEvidence": "boundary_pending"
+    },
+    {
+      "dataset": "2018-mayor-regional",
+      "county": "连江县",
+      "singleVillageReturns": 1,
+      "geometryEvidence": "boundary_pending"
+    },
+    {
+      "dataset": "2018-mayor-regional",
+      "county": "新竹县",
+      "singleVillageReturns": 192,
+      "geometryEvidence": "boundary_pending"
+    },
+    {
+      "dataset": "2018-mayor-regional",
+      "county": "宜兰县",
+      "singleVillageReturns": 233,
+      "geometryEvidence": "boundary_pending"
+    },
+    {
+      "dataset": "2018-mayor-regional",
+      "county": "屏东县",
+      "singleVillageReturns": 463,
+      "geometryEvidence": "boundary_pending"
+    },
+    {
+      "dataset": "2018-mayor-regional",
+      "county": "新北市",
+      "singleVillageReturns": 1032,
+      "geometryEvidence": "boundary_pending"
+    },
+    {
+      "dataset": "2018-mayor-regional",
+      "county": "台北市",
+      "singleVillageReturns": 456,
+      "geometryEvidence": "boundary_pending"
+    },
+    {
+      "dataset": "2018-mayor-regional",
+      "county": "花莲县",
+      "singleVillageReturns": 176,
+      "geometryEvidence": "boundary_pending"
+    }
+  ],
+  "referenceJoinIncrease": 13,
+  "originalVoteFieldChanges": 0,
+  "byElectionMappedCases": 49,
+  "byElectionReferenceUnits": 3643,
+  "byElectionStillHeld": [
+    "2015 Pingtung D3 four towns: 27 held, original reporting groups must not be split",
+    "2010 Taoyuan D2 old Yangmei six labels: exact election geography/ballot scope pending"
+  ],
+  "mapDateHold": "2018 historic nine county slices need authoritative source version and redistribution. November 30 edition cannot be backdated; archive mirror is not sufficient ownership/permission evidence.",
+  "changeProof": [
+    [
+      "assets/village-elections/2022-township-regional/10007.json",
+      "1139f0dcf1d655a4e6bda0e1bb63ed4516357b24",
+      [
+        "10:007:00:010:0002",
+        "10:007:00:010:0030",
+        "10:007:00:010:0059",
+        "10:007:00:140:0003",
+        "10:007:00:140:0010",
+        "10:007:00:230:0013"
+      ]
+    ],
+    [
+      "assets/village-elections/2022-township-regional/10008.json",
+      "b77c721b5cf5b487d20655cf704434ba5b33d03b",
+      [
+        "10:008:00:040:0005",
+        "10:008:00:060:0012"
+      ]
+    ],
+    [
+      "assets/village-elections/2022-township-regional/10009.json",
+      "06c7722059411fa322c878fff26e54a3d00642e9",
+      [
+        "10:009:00:130:0003",
+        "10:009:00:170:0018"
+      ]
+    ],
+    [
+      "assets/village-elections/2022-township-regional/10013.json",
+      "352377485d34bd77fdd9da2b1ffdee88cd416d0a",
+      [
+        "10:013:00:030:0017",
+        "10:013:00:090:0012",
+        "10:013:00:170:0001"
+      ]
+    ]
+  ]
+}

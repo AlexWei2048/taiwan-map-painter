@@ -163,7 +163,7 @@
  Object.assign(versions,{'history-village-core.js':'20261221-hsinchu-811-villages1','history-villages.js':'20261221-hsinchu-811-villages1'});
  Object.assign(versions,{'history-coverage.js':'20261221-2020-local-originals'});
  Object.assign(versions,{'history-coverage.js':'20261221-chiayi639-v1','history-2022.js':'20261221-legacy-recount-chiayi1','history-workspace.js':'20261221-legacy-recount-chiayi1'});
- Object.assign(versions,{'history-village-core.js':'20261221-hsinchu-811-villages1','history-villages.js':'20261221-taipei-hualien-2018-mayor1'});
+ Object.assign(versions,{'history-village-core.js':'20261221-hsinchu-811-villages1','history-villages.js':'20261222-township-2022-glyph-maps1'});
  function createHistoryLoader({loadStyle,loadScript,getView,getCandidates=()=>null,preloadScripts=()=>{},getByElectionCore=()=>null,fetchByElection=(url,options)=>globalThis.fetch(url,options)}){
   let pending=null,trendPending=null,candidatePending=null,byPending=null,byCorePending=null,byDataPending=null;
   function load(){
