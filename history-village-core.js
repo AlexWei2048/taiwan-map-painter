@@ -321,7 +321,12 @@ function checkedDatedReference(s,scope){
 
 const central2020Reference = Object.freeze({'10005':264,'10008':237,'10014':132,'10017':157,'10018':114,'10020':84,'10007':589,'10009':386,'10010':351,'10013':434,'66000':619,'10004':189,'64000':890,'67000':646,'63000':454,'68000':501,'65000':1027});
 // Fixed archive variants used for identity only. Do not rewrite original names or codes.
+const party2020Reference=Object.freeze({"10004":189,"10005":264,"10007":589,"10008":237,"10009":386});
+function historical2020Reference(s){return s?.ballot==='regional'?central2020Reference:s?.ballot==='party'?party2020Reference:{}}
 const central2020Aliases=Object.freeze({
+ "10:007:01:240:0011": ["10007", "10007240011", "台西村", "臺西村"],
+ "10:009:01:010:0015": ["10009", "10009010015", "溝垻里", "溝埧里"],
+ "10:009:01:200:0021": ["10009", "10009200021", "瓊埔村", "𣐤埔村"],
  '01:10009200:0021': ['10009','10009200021','瓊埔村','𣐤埔村'],
  '02:10009010:0015': ['10009','10009010015','溝垻里','溝埧里'],
  '03:10007240:0011': ['10007','10007240011','台西村','臺西村'],
@@ -337,9 +342,9 @@ function central2020SameName(s,u,f,code){
 function central2020Plan(registry,s){
  const a=s.historicalReferenceScope;
  const pending={status:'boundary_pending',version:null,date:null,files:[]};
- if(!a||s.year!==2020||s.electionDate!=='2020-01-11'||s.office!=='legislative'||s.ballot!=='regional'||!Object.hasOwn(central2020Reference,s.countyCode)||
+ if(!a||s.year!==2020||s.electionDate!=='2020-01-11'||s.office!=='legislative'||!Object.hasOwn(historical2020Reference(s),s.countyCode)||
     s.mapRenderable!==false||a.version!=='atlas-108-local-2020'||a.date!=='2019-11-21'||!a.unitCodes||Array.isArray(a.unitCodes)||
-    Object.keys(a.unitCodes).length!==central2020Reference[s.countyCode])return pending;
+    Object.keys(a.unitCodes).length!==historical2020Reference(s)[s.countyCode])return pending;
  const v=registry.versions?.find(q=>q.version===a.version&&q.date===a.date&&q.status==='historical_reference'&&q.available===true&&q.exactElectionDayBoundary===false);
  const expected='assets/village-history/2019-11-21/'+s.countyCode+'.json';
  if(!v||v.countyFiles?.[s.countyCode]!==expected||!/^[0-9a-f]{64}$/.test(v.renderSHA256ByCounty?.[s.countyCode]||''))return pending;
@@ -347,9 +352,9 @@ function central2020Plan(registry,s){
 }
 function central2020Matches(s,features){
  const out=new Map(),index=new Map(),counts=new Map(),a=s.historicalReferenceScope;
- if(s.year!==2020||s.electionDate!=='2020-01-11'||s.office!=='legislative'||s.ballot!=='regional'||s.mapRenderable!==false||
-    !Object.hasOwn(central2020Reference,s.countyCode)||a.version!=='atlas-108-local-2020'||a.date!=='2019-11-21'||
-    !a.unitCodes||Array.isArray(a.unitCodes)||Object.keys(a.unitCodes).length!==central2020Reference[s.countyCode])return out;
+ if(s.year!==2020||s.electionDate!=='2020-01-11'||s.office!=='legislative'||s.mapRenderable!==false||
+    !Object.hasOwn(historical2020Reference(s),s.countyCode)||a.version!=='atlas-108-local-2020'||a.date!=='2019-11-21'||
+    !a.unitCodes||Array.isArray(a.unitCodes)||Object.keys(a.unitCodes).length!==historical2020Reference(s)[s.countyCode])return out;
  for(const f of features)index.set(f.id,index.has(f.id)?null:f);
  for(const u of s.units){
    if(u.unitType!=='village'||!Object.hasOwn(a.unitCodes,u.id))continue;

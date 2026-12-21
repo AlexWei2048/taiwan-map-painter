@@ -118,6 +118,27 @@ function reconcile(s){
    }
   }
  }
+ if(s.year===2020&&s.electionDate==='2020-01-11'&&s.office==='legislative'&&s.ballot==='party'&&['10004','10005','10007','10008','10009'].includes(s.countyCode)){
+  const p=read('assets/history-legislative-2020.json',x=>JSON.parse(fs.readFileSync(x)));
+  const q=read('assets/history-legislative-turnout-2020.json',x=>JSON.parse(fs.readFileSync(x))).ballots.party;
+  const c=s.county, towns=q.town[c], names=s.candidates, num=new Map(names.map(k=>[k.party,k.number]));
+  if(!towns||!q.county[c]||num.size!==19||new Set(names.map(k=>k.id)).size!==19||
+     names.some(x=>x.id!=='00:000:01:'+x.number||!x.listBallot||x.officialElected!==null))
+   return {checks,issues:[...issues,{scope:c,field:'party_national_ballot_scope',state:'conflict'}]};
+  const compareScope=(scope,units,profile,rows)=>{
+   if(rows.length!==19||new Set(rows.map(b=>b.party)).size!==19||rows.some(b=>!num.has(b.party)))
+    issues.push({scope,field:'party_candidate_identity',state:'conflict'});
+   const vals=Object.fromEntries(rows.map(b=>[num.get(b.party),b.votes]));
+   record(scope,units,Object.fromEntries(['registered_voters','ballots_cast','valid_votes','invalid_votes'].map((k,i)=>[k,profile[i]])),vals);
+  };
+  for(const u of s.units)if(u.districtCode!=='01'||!Object.hasOwn(towns,u.town)||!u.townCode?.startsWith(s.countyCode)||
+     u.votes.length!==19||new Set(u.votes.map(x=>x[0])).size!==19||u.votes.some(([id])=>!names.some(z=>z.id===id)))
+   issues.push({scope:u.id,field:'party_historical_exact_ballot',state:'conflict'});
+  const rows=p.rows.filter(z=>z.type==='legislative'&&z.electorate==='party'&&z.county===c);
+  for(const [n,profile] of Object.entries(towns))compareScope(n,s.units.filter(u=>u.town===n),profile,rows.filter(z=>z.level==='town'&&z.town===n));
+  compareScope(c,s.units,q.county[c],rows.filter(z=>z.level==='county'));
+  return {checks,issues};
+ }
  if(s.year===2020&&s.electionDate==='2020-01-11'&&s.office==='legislative'&&s.ballot==='regional'&&['10005','10008','10014','10017','10018','10020','10007','10009','10010','10013','66000','10004','64000','67000','63000','68000','65000'].includes(s.countyCode)){
   const parent=read('assets/history-legislative-2020.json',p=>JSON.parse(fs.readFileSync(p)));
   const q=read('assets/history-legislative-turnout-2020.json',p=>JSON.parse(fs.readFileSync(p))).ballots.regional;
