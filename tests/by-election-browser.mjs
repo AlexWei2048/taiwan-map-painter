@@ -1129,3 +1129,34 @@ test('Taichung two independent villages and Mailiao Caotun full villages match o
  }
  assert.deepEqual(errors,[]);
 });
+
+test('Beidou and Xinpi maps and Fuli table observe separate geography evidence', {timeout:105000}, async t=>{
+ const browser=await chromium.launch({headless:true});t.after(()=>browser.close());
+ const page=await browser.newPage({viewport:{width:1300,height:850}}),errors=[];page.on('pageerror',e=>errors.push(e.message));
+ for(const [office,year,id,count,code,score] of [
+  ['township',2023,'by:township:2023-08-05:彰化县:北斗鎮',15,'10007190012',/13 票.*241 票/],
+  ['township',2025,'by:township:2025-01-11:屏东县:新埤鄉',7,'10013150001',/364 票.*403 票/],
+ ]){
+  await page.goto(base+'#/history/'+office+'/'+year+'?nature=by-election&byContest='+encodeURIComponent(id));
+  const b=page.locator('#byElectionPrintedVillageReturns');await b.locator('summary').click();
+  const all=b.locator('[data-reference-village]'),shape=code?b.locator('[data-reference-village="'+code+'"]'):all.first();
+  await shape.waitFor();
+  assert.equal(await all.count(),count);
+  assert.equal(await b.getByRole('region',{name:'村里得票与投票统计',exact:true}).locator('tbody tr').count(),count);
+  assert.match(await b.textContent(),/非投票日法定界线/);
+  await shape.focus();await page.keyboard.press('Enter');
+  assert.match(await b.locator('[data-by-village-detail]').textContent(),score);
+  await page.setViewportSize({width:390,height:850});
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+  await page.setViewportSize({width:1300,height:850});
+ }
+ const id='by:township:2023-06-18:花蓮县:富里鄉';
+ await page.goto(base+'#/history/township/2023?nature=by-election&byContest='+encodeURIComponent(id));
+ const fuli=page.locator('#byElectionPrintedVillageReturns');
+ await fuli.locator('summary').click();
+ const t0=fuli.getByRole('region',{name:'村里得票与投票统计',exact:true});
+ await t0.locator('tbody tr').first().waitFor();
+ assert.equal(await t0.locator('tbody tr').count(),13);
+ assert.equal(await fuli.locator('[data-reference-village]').count(),0);
+ assert.deepEqual(errors,[]);
+});
