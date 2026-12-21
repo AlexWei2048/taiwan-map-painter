@@ -51,7 +51,7 @@ function backActions(){
  back.id='villageReturnParent';all.id='villageReturnAll';bar.append(back);if(parent.county)bar.append(all);return bar;
 }
 async function json(url){const ctrl=new AbortController(),t=setTimeout(()=>ctrl.abort(),30000);try{const r=await fetch(url,{signal:ctrl.signal});if(!r.ok)throw Error('资料读取失败 HTTP '+r.status);return await r.json()}finally{clearTimeout(t)}}
-async function getManifest(){if(manifest)return manifest;if(!manifestPromise)manifestPromise=json('assets/village-elections/manifest.json?v=20261222-regional-2016-complete-v1').then(m=>{if(m.schemaVersion!==1||!Array.isArray(m.datasets))throw Error('村里目录版本错误');return manifest=m}).catch(e=>{manifestPromise=null;throw e});return manifestPromise}
+async function getManifest(){if(manifest)return manifest;if(!manifestPromise)manifestPromise=json('assets/village-elections/manifest.json?v=20261222-regional-2016-source-v2').then(m=>{if(m.schemaVersion!==1||!Array.isArray(m.datasets))throw Error('村里目录版本错误');return manifest=m}).catch(e=>{manifestPromise=null;throw e});return manifestPromise}
 function ballotOptions(office=context.office){if(office==='council'){const present=root.History2022View?.combinedIdentities?.()||[],pooled=present.includes('indigenous')&&!present.includes('plains')&&!present.includes('mountain');return [['all','所有议员'],['regional','区域议员'],...(!pooled?[['plains','平地少数民族议员'],['mountain','山地少数民族议员']]:[]),...(present.includes('indigenous')?[['indigenous','少数民族（合设）议员']]:[])]}return office==='legislative'?[['all','所有民代'],['regional','区域民代'],...(context.year>=2008?[['party','不分区政党票']]:[]),['plains','平地少数民族民代'],['mountain','山地少数民族民代']]:[]}
 function effectiveBallot(){const ids=ballotOptions().map(([id])=>id);return ids.includes(state.ballot)?state.ballot:ids.includes('all')?'all':'regional'}
 function datasetFor(ballot){return manifest?.datasets.find(d=>d.year===context.year&&d.office===context.office&&d.ballot===ballot)}
@@ -165,6 +165,15 @@ function sourceInfo(u){
  if(u.sourceGrain==='explicit_station_village_mapping')return files.find(p=>p.file?.includes('/chiayi/prof.csv'))||null;
  const byFile=files.find(p=>p.file?.includes('elctks')&&(!u.sourceGroup||p.file.includes('/'+u.sourceGroup+'/')));
  if(byFile)return byFile;
+ // These dated 2016 legislative shards preserve the verified official
+ // electronic mirror as per-member evidence rather than local archive files.
+ if(shard.year===2016&&shard.electionDate==='2016-01-16'&&shard.office==='legislative'&&
+    ['regional','plains','mountain'].includes(shard.ballot)&&shard.historicalReferenceScope?.version==='atlas-10412-local-2016'){
+  return files.find(p=>p.archiveMember==='elctks.csv'&&p.delivery==='official_electronic_source_mirror_hash_pinned'&&
+    /^[0-9a-f]{64}$/.test(p.sha256||'')&&typeof p.url==='string'&&
+    p.url.startsWith('https://raw.githubusercontent.com/kiang/db.cec.gov.tw/e1ddf82858b64ab41572e7dece0119d528d0c858/')&&
+    /elctks_T[123]\.csv$/.test(p.url))||null;
+ }
  // A village archive may describe its members without a per-file provenance row.
  return u.sourceGrain==='official_aggregate_village_record'&&!u.sourceGroup
   ?files.find(p=>p.delivery==='official_structured_village_as_published'&&p.members?.some(m=>/\/elctks(?:_T4)?\.csv$/.test(m.path||'')))||null

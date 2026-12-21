@@ -1,10 +1,11 @@
 import assert from 'node:assert/strict';
 import {before,after,test} from 'node:test';
 import {chromium} from 'playwright';
+import {readFile} from 'node:fs/promises';
 const base=process.env.MAP_TEST_URL||'http://127.0.0.1:8825/';
 let b;before(async()=>b=await chromium.launch({headless:true,executablePath:process.env.CHROMIUM_EXECUTABLE_PATH}));after(async()=>b?.close());
 for(const [county,units] of [['宜兰县',233],['新北市',1032],['台东县',148]])test('2016 regional '+county+' keeps official constituency identities and reference geography',{timeout:55000},async t=>{
- const p=await b.newPage({viewport:{width:1180,height:900}});t.after(()=>p.close());
+ const p=await b.newPage({viewport:{width:1180,height:900},acceptDownloads:true});t.after(()=>p.close());
  const errors=[];p.on('pageerror',e=>errors.push(e.message));
  await p.goto(base+'#/history/legislative/2016/'+encodeURIComponent(county)+'?level=village&villageBallot=regional');
  await p.locator('#villageResultsSection').waitFor();
@@ -16,6 +17,12 @@ for(const [county,units] of [['宜兰县',233],['新北市',1032],['台东县',1
   await p.waitForFunction(v=>document.querySelectorAll('#villageMap path[data-unit]').length<v,m.m);
   const districtIds=await p.evaluate(()=>[...document.querySelectorAll('#villageMap path[data-unit]')].map(e=>HistoryVillages.getData().units.find(u=>u.id===e.dataset.unit).districtCode));
   assert.ok(districtIds.length);assert.ok(districtIds.every(d=>d==='01'));
+ }
+ if(county==='宜兰县'){
+  const waiting=p.waitForEvent('download'); await p.getByRole('button',{name:'导出当前范围 CSV'}).click();
+  const csv=await readFile(await (await waiting).path(),'utf8');
+  assert.ok(csv.includes('https://raw.githubusercontent.com/kiang/db.cec.gov.tw/'),'Pinned vote provenance missing');
+  assert.doesNotMatch(csv,/领票未投|issued_not_cast/);
  }
  assert.deepEqual(errors,[]);
 });
