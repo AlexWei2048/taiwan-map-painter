@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "contestId": "by:township:2025-02-15:台东县:兰嶼鄉",
+  "date": "2025-02-15",
+  "office": "township",
+  "nature": "by-election",
+  "ballot": "regional",
+  "publicationStatus": "official-printed-village-download-only",
+  "scope": "official-village-name-or-explicit-whole-village-station",
+  "mapRenderable": false,
+  "source": {
+    "url": "https://web.cec.gov.tw/api/file/1fa3612c-e551-4b25-baa7-34148fcc0e22.pdf#page=1",
+    "sha256": "96a5c57821130c2afac77379b9a2370cd09f1455b59a89351cdec48e9b33ae8d",
+    "scopeNotice": {
+      "source": "https://web.cec.gov.tw/api/file/6fc32156-8b83-4dbe-b276-7006da7ff5f2.pdf#page=2",
+      "sourceSha256": "631274a4b453ad97c77d711f8ddd19446cf0bd47184165176cbe7f97744ff9a1",
+      "documentNumber": "東選一字第1133150238號",
+      "page": 2,
+      "scope": "原印四所各明确标为全村，不依地址推断"
+    }
+  },
+  "ballotOrder": [
+    {
+      "number": 1,
+      "name": "周孋珠 Sinan Rapongan"
+    },
+    {
+      "number": 2,
+      "name": "黃天德"
+    },
+    {
+      "number": 3,
+      "name": "吳清美"
+    },
+    {
+      "number": 4,
+      "name": "夏曼威廉斯 Syamen Womzas"
+    }
+  ],
+  "units": [
+    {
+      "townNameAsPrinted": "蘭嶼鄉",
+      "villageNameAsPrinted": "椰油村",
+      "villageOfficialCode": "10014160004",
+      "ballotVotes": [
+        37,
+        33,
+        212,
+        131
+      ],
+      "turnout": {
+        "electorate": 955,
+        "ballots": 418,
+        "valid": 413,
+        "invalid": 5
+      },
+      "originalRowReferences": [
+        {
+          "id": 1,
+          "pdfPage": 1
+        }
+      ]
+    },
+    {
+      "townNameAsPrinted": "蘭嶼鄉",
+      "villageNameAsPrinted": "紅頭村",
+      "villageOfficialCode": "10014160003",
+      "ballotVotes": [
+        126,
+        63,
+        132,
+        95
+      ],
+      "turnout": {
+        "electorate": 1247,
+        "ballots": 425,
+        "valid": 416,
+        "invalid": 9
+      },
+      "originalRowReferences": [
+        {
+          "id": 2,
+          "pdfPage": 1
+        }
+      ]
+    },
+    {
+      "townNameAsPrinted": "蘭嶼鄉",
+      "villageNameAsPrinted": "東清村",
+      "villageOfficialCode": "10014160001",
+      "ballotVotes": [
+        60,
+        155,
+        139,
+        99
+      ],
+      "turnout": {
+        "electorate": 1302,
+        "ballots": 461,
+        "valid": 453,
+        "invalid": 8
+      },
+      "originalRowReferences": [
+        {
+          "id": 3,
+          "pdfPage": 1
+        }
+      ]
+    },
+    {
+      "townNameAsPrinted": "蘭嶼鄉",
+      "villageNameAsPrinted": "朗島村",
+      "villageOfficialCode": "10014160002",
+      "ballotVotes": [
+        26,
+        35,
+        140,
+        74
+      ],
+      "turnout": {
+        "electorate": 779,
+        "ballots": 283,
+        "valid": 275,
+        "invalid": 8
+      },
+      "originalRowReferences": [
+        {
+          "id": 4,
+          "pdfPage": 1
+        }
+      ]
+    }
+  ]
+}

@@ -138,6 +138,7 @@ function publish(read,save,report,tasks,recorded,summary){
  require('./by-election-printed-village-audit.cjs').applyAll(read,by,special);
  require('./by-election-database-village-audit.cjs').applyAll(read,by,special);
  require('./by-election-chiayi-2006-workbook-audit.cjs').apply(read,by,special);
+ require("./by-election-lanyu-village-audit.cjs").apply(read,by,special);
  require('./by-election-zhongli-2010-village-audit.cjs').apply(read,by,special);
  require('./by-election-jan2010-village-audit.cjs').apply(read,by,special);
  require('./by-election-taitung-2010-village-audit.cjs').apply(read,by,special);
