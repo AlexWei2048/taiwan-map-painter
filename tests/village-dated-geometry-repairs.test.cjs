@@ -1,12 +1,12 @@
 'use strict';
-const {test}=require('node:test'), A=require('node:assert/strict'), fs=require('node:fs'), C=require('../history-village-core.js');
+const {test}=require('node:test'), A=require('node:assert/strict'), fs=require('node:fs'), C=require('../village-geometry-repair.js');
 const read=p=>JSON.parse(fs.readFileSync(p));
 test('same-vintage display repairs verify their old outline and never change village identity',()=>{
  const p=read('assets/village-dated-geometry-repairs.json');
- A.equal(Object.keys(p.files).length,21);
+ A.equal(Object.keys(p.files).length,39);
  let count=0;
  for(const [path,set] of Object.entries(p.files)){
-  const rows=read(path), next=C.applyDatedGeometryRepair(path,rows,p);
+  const rows=read(path), next=C.apply(path,rows,p);
   A.ok(next); A.deepEqual(next.map(x=>x.id),rows.map(x=>x.id));
   for(const patch of set){
    const i=rows.findIndex(x=>x.id===patch.id); A.notEqual(i,-1);
@@ -14,7 +14,7 @@ test('same-vintage display repairs verify their old outline and never change vil
   }
   count+=set.length;
   const first=set[0], i=rows.findIndex(x=>x.id===first.id),bad=rows.slice();bad[i]={...bad[i],d:bad[i].d+'Z'};
-  A.equal(C.applyDatedGeometryRepair(path,bad,p),null);
+  A.equal(C.apply(path,bad,p),null);
  }
- A.equal(count,218);
+ A.equal(count,530);
 });

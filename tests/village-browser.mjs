@@ -1040,3 +1040,17 @@ test('Reprojected historical geometry uses the same village code and renders its
  await match.focus();await p.keyboard.press('Enter');
  assert.match(await p.locator('#villageDetail').textContent(),/信义里/);
 });
+
+test('Official precision repair works on the 2024 result map and current canvas',{timeout:75000},async t=>{
+ const p=await page(t,route('president',2024,'台北市'),{width:1280,height:900});
+ await p.selectOption('#villageTownFilter','63000120');
+ const unit=await p.evaluate(()=>Array.from(HistoryVillages.getData().matches).find(([i,g])=>g.id==='63000120038')?.[0]);
+ assert.ok(unit);
+ const history=p.locator('#villageMap path[data-unit="'+unit+'"]');await history.waitFor();
+ assert.match(await history.getAttribute('d'),/\d+\.\d{4,5}/);
+ await history.focus();await p.keyboard.press('Enter');assert.match(await p.locator('#villageDetail').textContent(),/关渡里/);
+ await p.goto(base+'#/free/county');await p.locator('#villageLevel').click();
+ await p.locator('#county').selectOption('台北市');
+ const canvas=p.locator('#regions path[data-region="63000120038"]');await canvas.waitFor();
+ assert.match(await canvas.getAttribute('d'),/\d+\.\d{4,5}/);
+});
