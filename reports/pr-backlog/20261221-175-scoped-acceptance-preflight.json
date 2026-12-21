@@ -39,7 +39,59 @@
       "verifyLiveRun": 50297883377,
       "actualExactFiles": 12
     },
-    "netNewFormalData": 0
+    "netNewFormalData": 0,
+    "publishedArchiveAndFormalDependenciesUnchanged": [
+      {
+        "path": "reports/research-handoffs/1989-september-original-seat-announcement.md",
+        "published": "8c3e7a3e0f2756ecce857643a08bd8d1bab6da5f",
+        "current": "8c3e7a3e0f2756ecce857643a08bd8d1bab6da5f"
+      },
+      {
+        "path": "sources/history-expansion/research/1989-september-original-seat-announcement/ORIGINAL-SOURCE-INTAKE.md",
+        "published": "daa2b3061264cab2b6283068bef230b7ba77a0b4",
+        "current": "daa2b3061264cab2b6283068bef230b7ba77a0b4"
+      },
+      {
+        "path": "sources/history-expansion/research/1989-september-original-seat-announcement/district-seats-and-reservations.csv",
+        "published": "a8373e5e1fef076530bf30a120dab037729da567",
+        "current": "a8373e5e1fef076530bf30a120dab037729da567"
+      },
+      {
+        "path": "sources/history-expansion/research/1989-september-original-seat-announcement/evidence.json",
+        "published": "01845751aa26e50a3971e33cb3c64a70c73c6873",
+        "current": "01845751aa26e50a3971e33cb3c64a70c73c6873"
+      },
+      {
+        "path": "sources/history-expansion/research/1989-september-original-seat-announcement/original-quota-source-intake.json",
+        "published": "a25aa38336ba71bff9859784b5ea1191bc5cf4de",
+        "current": "a25aa38336ba71bff9859784b5ea1191bc5cf4de"
+      },
+      {
+        "path": "sources/history-expansion/research/1989-september-original-seat-announcement/independent-replay.json",
+        "published": "b3353885627ca562ee1dadb18fc2cb735971bdb2",
+        "current": "b3353885627ca562ee1dadb18fc2cb735971bdb2"
+      },
+      {
+        "path": "sources/history-expansion/research/1989-september-original-seat-announcement/raw/official-gazette.pdf",
+        "published": "902ddb4c15a8b89eda5b75a9ea13c665571bce28",
+        "current": "902ddb4c15a8b89eda5b75a9ea13c665571bce28"
+      },
+      {
+        "path": "sources/history-expansion/research/1989-september-original-seat-announcement/verify_independent_replay.py",
+        "published": "1b0ace562596b806577fcb1ff4c65ec43d79eec6",
+        "current": "1b0ace562596b806577fcb1ff4c65ec43d79eec6"
+      },
+      {
+        "path": "sources/history-expansion/research/1989-1994-provincial-council-women-quotas/evidence.json",
+        "published": "608729707d5082508361881690826094b25cfd4c",
+        "current": "608729707d5082508361881690826094b25cfd4c"
+      },
+      {
+        "path": "sources/history-expansion/research/1989-taipei-city-council/evidence.json",
+        "published": "678693e3b74012e4e136923d9d402946f632d8a1",
+        "current": "678693e3b74012e4e136923d9d402946f632d8a1"
+      }
+    ]
   },
   "remainingOutsideArchiveScope": [
     "Do not assign group-level 5/1/1 to districts; original correction or later signed final allocation remains distinct",
@@ -47,5 +99,5 @@
   ],
   "closureApproved": false,
   "freezeApproved": false,
-  "note": "Independent preflight and evidence checkpoint only. For controlled closure, confirm current online dependency views and scope against latest review-cache and apply routine receipt via a subsequent protected release; no manual research closure."
+  "note": "Archive-scope evidence checkpoint. #1062 deployment was byte-verified and all pinned dependencies stay byte-identical in current production main. Rebind in review-cache under a subsequent protected release and use the routine dispatcher; no current manual research closure."
 }
