@@ -1,0 +1,139 @@
+{
+  "base": "654858d00d93f6b7fe06498cecc7eca52ca89e2e",
+  "stableTaskId": "village:by:township:2025-02-15:台东县:兰嶼鄉",
+  "contest": "by:township:2025-02-15:台东县:兰嶼鄉",
+  "historyPRs": [
+    592,
+    597
+  ],
+  "provenance": [
+    {
+      "source": "https://web.cec.gov.tw/api/file/1fa3612c-e551-4b25-baa7-34148fcc0e22.pdf#page=1",
+      "sourceSha256": "96a5c57821130c2afac77379b9a2370cd09f1455b59a89351cdec48e9b33ae8d",
+      "page": 1
+    },
+    {
+      "source": "https://web.cec.gov.tw/api/file/6fc32156-8b83-4dbe-b276-7006da7ff5f2.pdf#page=2",
+      "sourceSha256": "631274a4b453ad97c77d711f8ddd19446cf0bd47184165176cbe7f97744ff9a1",
+      "documentNumber": "東選一字第1133150238號",
+      "page": 2,
+      "scope": "原印四所各明确标为全村，不依地址推断"
+    }
+  ],
+  "candidateOrder": [
+    {
+      "number": 1,
+      "name": "周孋珠 Sinan Rapongan"
+    },
+    {
+      "number": 2,
+      "name": "黃天德"
+    },
+    {
+      "number": 3,
+      "name": "吳清美"
+    },
+    {
+      "number": 4,
+      "name": "夏曼威廉斯 Syamen Womzas"
+    }
+  ],
+  "rows": [
+    {
+      "station": 1,
+      "village": "椰油村",
+      "referenceCode": "10014160004",
+      "votes": [
+        37,
+        33,
+        212,
+        131
+      ],
+      "statistics": {
+        "electorate": 955,
+        "ballots": 418,
+        "valid": 413,
+        "invalid": 5
+      }
+    },
+    {
+      "station": 2,
+      "village": "紅頭村",
+      "referenceCode": "10014160003",
+      "votes": [
+        126,
+        63,
+        132,
+        95
+      ],
+      "statistics": {
+        "electorate": 1247,
+        "ballots": 425,
+        "valid": 416,
+        "invalid": 9
+      }
+    },
+    {
+      "station": 3,
+      "village": "東清村",
+      "referenceCode": "10014160001",
+      "votes": [
+        60,
+        155,
+        139,
+        99
+      ],
+      "statistics": {
+        "electorate": 1302,
+        "ballots": 461,
+        "valid": 453,
+        "invalid": 8
+      }
+    },
+    {
+      "station": 4,
+      "village": "朗島村",
+      "referenceCode": "10014160002",
+      "votes": [
+        26,
+        35,
+        140,
+        74
+      ],
+      "statistics": {
+        "electorate": 779,
+        "ballots": 283,
+        "valid": 275,
+        "invalid": 8
+      }
+    }
+  ],
+  "townshipControl": {
+    "electorate": 4283,
+    "ballots": 1587,
+    "valid": 1557,
+    "invalid": 30
+  },
+  "referenceGeometry": {
+    "status": "potential_dated_reference_only",
+    "version": "atlas-111-local-2022",
+    "date": "2022-11-18",
+    "path": "assets/village-history/2022-11-18/10014.json",
+    "sha256": "679644e509e2472fbe3c92c8d6bac0d1d699cf9c5fd04613800752d15297d332",
+    "exactElectionDayBoundary": false,
+    "uniqueVillageMatches": 4
+  },
+  "sourceChecks": {
+    "pdfBytesMatchArchivedHashes": true,
+    "officialTablePagesReplayed": true,
+    "formalTownshipTotalsMatch": true,
+    "taiwanVotesIndependentVillageTable": "unchecked",
+    "nccuIndependentVillageTable": "unchecked",
+    "releaseStatus": "candidate_only"
+  },
+  "remaining": [
+    "接入正式补选分片、独立测试图表／地图与线上核验；投票日法律边界另列",
+    "第1号结果表印名与报名表异体不同，沿用正式候选记录按号次连接，不覆写姓名",
+    "核对候选研究所列之外是否有新原件；不因证据本身宣称数据已上线"
+  ]
+}
