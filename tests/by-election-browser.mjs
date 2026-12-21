@@ -790,14 +790,14 @@ test('January 2010 shows scope-locked reference geometry for partial Taoyuan and
   await page.goto(base+'#/history/legislative/2010?level=district&nature=by-election&byContest='+encodeURIComponent(id));
   const block=page.locator('#byElectionPrintedVillageReturns');
   await block.locator('summary').click();
-  await block.locator('tbody tr').nth(count-1).waitFor();
-  assert.equal(await block.locator('tbody tr').count(),count);
+  await block.getByRole('region',{name:'村里得票与投票统计',exact:true}).locator('tbody tr').nth(count-1).waitFor();
+  assert.equal(await block.getByRole('region',{name:'村里得票与投票统计',exact:true}).locator('tbody tr').count(),count);
   if(partial){
    const geom=block.locator('[data-reference-village]');await geom.nth(92).waitFor();
    assert.equal(await geom.count(),93);
    assert.match(await block.textContent(),/部分村里結果|部分村里结果/);
    assert.match(await block.textContent(),/非投票日法定界线/);
-   assert.doesNotMatch(await block.textContent(),/裕成里|瑞溪里/);
+   assert.doesNotMatch(await block.getByRole('region',{name:'村里得票与投票统计',exact:true}).textContent(),/裕成里|瑞溪里/);
    const titles=await geom.evaluateAll(nodes=>nodes.map(x=>x.getAttribute('aria-label')));
    assert.ok(titles.every(x=>x&&!/富冈里|富丰里|裕成里|裕新里|金溪里|三民里|三湖里|头湖里|高山里|高上里|梅溪里|瑞溪里/.test(x)));
   }
@@ -810,7 +810,7 @@ test('January 2010 shows scope-locked reference geometry for partial Taoyuan and
    await block.locator('summary').click();
    await geom.nth(24).waitFor();
    assert.equal(await geom.count(),25);
-   assert.equal(await block.locator('tbody tr').count(),25);
+   assert.equal(await block.getByRole('region',{name:'村里得票与投票统计',exact:true}).locator('tbody tr').count(),25);
    assert.doesNotMatch(await block.textContent(),/東湖里|东湖里|西湖里/);
   }
   assert.doesNotMatch(await block.textContent(),/领票未投/);
@@ -1004,7 +1004,11 @@ test('Official Taoyuan 2010 D2 colors 93 coded historical references without cha
  const shapes=block.locator('[data-reference-village]');
  await shapes.nth(92).waitFor();
  assert.equal(await shapes.count(),93);
- assert.equal(await block.locator('tbody tr').count(),93);
+ const old=block.getByRole('region',{name:'原印旧里名范围得票与投票统计'});
+ await old.locator('tbody tr').nth(5).waitFor();
+ assert.equal(await old.locator('tbody tr').count(),6);
+ assert.match(await old.textContent(),/裕成里/);
+ assert.equal(await block.getByRole('region',{name:'村里得票与投票统计',exact:true}).locator('tbody tr').count(),93);
  assert.match(await block.textContent(),/部分村里结果.*93.*不是投票日法定边界/);
  assert.match(await block.textContent(),/2011 年 12 月版.*非投票日法定界线/);
  await shapes.first().focus();await page.keyboard.press('Enter');

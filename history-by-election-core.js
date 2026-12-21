@@ -468,6 +468,29 @@
   }
   return byKey.size||result.length!==m.count||withheld!==((m.returnCount??m.count)-m.count)?null:result;
  }
+ const legacyLabelId='by:legislative:2010-01-09:桃園县:2';
+ const legacyNameRows=Object.freeze({梅溪里:[121,122],金溪里:[123,124,125],裕成里:[128,129,130],富岡里:[152,153,154],三湖里:[157,158],高山里:[163,164,165]});
+ function legacyVillageReportReference(id){return id===legacyLabelId?'assets/historical-by-election-returns/2010-01-09-taoyuan-d2-legacy-label-groups.json':null;}
+ function legacyVillageReport(x,contest,independent){
+  const id=contest?.id,keys=['electorate','ballots','valid','invalid'];
+  if(id!==legacyLabelId||x?.schemaVersion!==1||x.contestId!==id||x.date!==contest.date||x.date!=='2010-01-09'||x.office!=='legislative'||x.scope!=='official-printed-legacy-label-only'||x.townAsPrinted!=='楊梅鎮'||x.unallocated!==true||x.mapRenderable!==false||independent?.contestId!==id||independent.units?.length!==93||
+   x.source!=='https://web.cec.gov.tw/api/file/bf2ad3fb-c7b3-4f00-bba5-6d6019a6910b.pdf'||x.sourceSHA256!=='c5e1550eb18d6682a5ebfc2bbab2aece42719d075f31744b33069e6e16d0661e'||
+   !Array.isArray(x.rows)||x.rows.length!==6||!Array.isArray(x.ballotOrder)||x.ballotOrder.length!==3||!x.ballotOrder.every((b,i)=>b.number===contest.candidates?.[i]?.number&&b.name===contest.candidates?.[i]?.name))return null;
+  const seen=new Set(),original=new Set(),names=new Set();
+  for(const r of independent.units){if(!Array.isArray(r?.originalRowReferences))return null;for(const a of r.originalRowReferences){if(!Number.isInteger(a?.id)||seen.has(a.id))return null;seen.add(a.id);}if(r.townNameAsPrinted==='楊梅鎮')names.add(r.villageNameAsPrinted);}
+  if(seen.size!==161)return null;
+  for(const r of x.rows){
+   const n=r?.labelAsPrinted,v=r?.turnout,i=legacyNameRows[n],rs=r?.officialReferences;
+   if(!Object.hasOwn(legacyNameRows,n)||names.has(n)||!Array.isArray(rs)||rs.length!==i.length||
+    !rs.every((z,k)=>z?.sourceRow===i[k]&&[80,81].includes(z.returnPage)&&[58,59,60].includes(z.assignmentPage)&&!seen.has(z.sourceRow)&&seen.add(z.sourceRow))||
+    original.has(n)||!v||Object.keys(v).length!==4||!keys.every(k=>isCount(v[k]))||!Array.isArray(r.ballotVotes)||r.ballotVotes.length!==3||!r.ballotVotes.every(isCount)||r.ballotVotes.reduce((a,b)=>a+b,0)!==v.valid||v.valid+v.invalid!==v.ballots||v.ballots>v.electorate)return null;
+   original.add(n);
+  }
+  if(seen.size!==177)return null;
+  const all=[...x.rows,...independent.units];
+  if(!contest.candidates.every((c,i)=>all.reduce((n,r)=>n+r.ballotVotes[i],0)===c.votes)||!keys.every(k=>all.reduce((n,r)=>n+r.turnout[k],0)===contest.turnout?.[k]))return null;
+  return x;
+ }
  const combinedVillageCounts=Object.freeze({'by:legislative:2010-02-27:花蓮县:all':3,'by:legislative:2015-02-07:苗栗县:2':1,'by:legislative:2015-02-07:屏东县:3':6,'by:legislative:2009-12-05:南投县:1':1});
  function combinedVillageCount(id){return Object.hasOwn(combinedVillageCounts,id)?combinedVillageCounts[id]:0}
  function combinedVillageCase(pack,c){
@@ -492,5 +515,5 @@
   }
   return d;
  }
- return {scopeStart,inScope,activeManifest,offices,validate,precinctArchiveReference,chiayiPrecinctArchiveReference,years,contestsFor,latestForMap,candidateRows,overviewData,coverage,mapStatus,completeness,coverageSelection,villageReferenceIds,villageReference,villageReferenceRows,villageReferencePanels,combinedVillageCount,combinedVillageCase};
+ return {scopeStart,inScope,activeManifest,offices,validate,precinctArchiveReference,chiayiPrecinctArchiveReference,years,contestsFor,latestForMap,candidateRows,overviewData,coverage,mapStatus,completeness,coverageSelection,villageReferenceIds,villageReference,villageReferenceRows,villageReferencePanels,combinedVillageCount,combinedVillageCase,legacyVillageReportReference,legacyVillageReport};
 });

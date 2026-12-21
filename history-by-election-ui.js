@@ -125,6 +125,20 @@
     }));
     view.setAttribute('aria-label','村里得票与投票统计');
     content.replaceChildren(note,view);loaded=true;
+    const legacy=core.legacyVillageReportReference(contest.id);
+    if(legacy&&(!town||n(town.name)===n('楊梅鎮'))){
+     try{
+      const response=await fetch(legacy+'?v=b61529c12ef2');if(!response.ok)throw Error('旧里名表读取失败');
+      const extra=core.legacyVillageReport(await response.json(),contest,data);
+      if(!extra)throw Error('旧里名票表与场次不符');
+      if(!block.isConnected)return;
+      const heading=el('h3','分里后范围未核：原印旧里名票表');
+      const info=el('p','设所公告与开票表仍使用分设前旧里名。以下数字只按原印范围列出，不计入独立村里，不拆票、不着色。','data-help');
+      info.append(' · ',official('当届原表与设所公告',extra.source));
+      const t=table(['原印旧里名',...extra.ballotOrder.map(b=>n(b.name)+'（票）'),'选举人数','实投人数','有效票','无效票'],extra.rows.map(r=>[n(r.labelAsPrinted),...r.ballotVotes.map(v=>fmt(v)),...[r.turnout.electorate,r.turnout.ballots,r.turnout.valid,r.turnout.invalid].map(v=>fmt(v))]));
+      t.setAttribute('aria-label','原印旧里名范围得票与投票统计');content.append(heading,info,t);
+     }catch{if(block.isConnected)content.append(el('p','原印旧里名票表暂时无法载入；独立村里票表不受影响。','data-help'))}
+    }
     if(core.combinedVillageCount(contest.id)){
      try{
       const response=await fetch('assets/by-election-combined-village-returns.json?v=20261220-initial');
