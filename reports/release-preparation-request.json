@@ -1,15 +1,14 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "20261221-dated-county-and-constituency-references",
-  "release": "release/20261221-dated-county-and-constituency-references",
-  "base": "e0bdcb0bd3ebf8d1b31d0621286a2038314dbeba",
+  "reviewRevision": "20261221-rendered-dated-map-and-export",
+  "release": "release/20261221-rendered-dated-map-and-export",
+  "base": "1776db4b5d113239682d28c30853cac3680302e1",
   "acceptedCandidates": [
-    "7af979c4ac035698494b8a6f2d09d24ee6309eff",
-    "2a10303c44544fd8a8e9ca2b271055e97bf68e3a"
+    "cb09e7e53abdd2889459bdd4084c9b6d7022acc3"
   ],
   "remaining": [
-    "66 dynamically loaded county map shards, 1104 township and 394 regional constituency references. Preserve the already deployed 2019 Taichung D5 by-election routes and asset cache keys.",
-    "Do not treat dated renderable boundaries as verified election-day legal linework; retain voting results, scope exceptions and all true data gaps.",
-    "Require exact release head CI and protected merge. After deployment verify all publicly changed layers and real browser interaction."
+    "Fixed #1217 candidate; keep the already-published date-specific shapes and vote/seat data unchanged. Independent actual visible SVG replay: 394 district and 1104 township paths match, export waits for a delayed Hsinchu file, new Taipei 2022 0/11 on #1218 snapshot vs 11/11 candidate.",
+    "Only cache, current scope validation and export readiness change. No legal-boundary status upgrade and no research closure requested.",
+    "Build from current main, require all exact release PR checks, use protected merge and verify Pages assets and visible paths."
   ]
 }

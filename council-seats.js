@@ -85,7 +85,14 @@ function councilSeatBoundaryTouchesRect(f,r){
 const councilSeatPanelCache=new Map();
 function prepareCouncilSeatPanel(panel){
  const key=[state.county,panel.identity,panel.t.scale,panel.t.tx,panel.t.ty,panel.area.bottom,panel.items.map(f=>f.id+':'+councilSeatDisplayCount(councilSeatDistrictFor(f))).join(',')].join('/');
- if(councilSeatPanelCache.has(key))return councilSeatPanelCache.get(key);
+ // The date-specific polygons can arrive after a base-map render.
+ // Identical IDs, seat counts and camera bounds do not imply identical paths.
+ const prior=councilSeatPanelCache.get(key);
+ if(prior&&prior.items.length===panel.items.length&&prior.items.every((f,i)=>{
+  const next=panel.items[i];
+  return f===next||(f.d===next.d&&f.referenceDate===next.referenceDate&&
+   ['box','center','labelAnchor'].every(k=>String(f[k])===String(next[k])));
+ }))return {...prior,items:panel.items};
  const initial={...panel.t},cx=(panel.area.left+panel.area.right)/2,cy=(panel.area.top+panel.area.bottom)/2;
  for(let attempt=0;attempt<10;attempt++){
   const factor=Math.pow(.88,attempt);panel.t={...initial,scale:initial.scale*factor,tx:cx+(initial.tx-cx)*factor,ty:cy+(initial.ty-cy)*factor};

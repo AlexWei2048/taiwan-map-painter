@@ -1,4 +1,15 @@
 import test from 'node:test';
+import {readFile} from 'node:fs/promises';
+const base=JSON.parse(await readFile(new URL('../assets/map-base.json',import.meta.url)));
+async function verifyRenderedPaths(p,year,county,layer='districts'){
+ const code=base.counties.find(f=>f.name===county).id;
+ const ref=JSON.parse(await readFile(new URL('../assets/local-boundary-references/'+year+'-'+code+'.json',import.meta.url)));
+ const missing=await p.evaluate(({date,paths})=>{
+  const nodes=[...document.querySelectorAll('#regions path[data-region]')].filter(n=>n.dataset.boundaryDate===date&&n.getBoundingClientRect().width>0&&getComputedStyle(n).visibility!=='hidden');
+  return paths.filter(d=>!nodes.some(n=>n.getAttribute('d')===d)).length;
+ },{date:ref.date,paths:Object.values(ref[layer]).map(f=>f.d)});
+ assert.equal(missing,0,year+' '+county+' '+layer+' rendered path mismatch');
+}
 import assert from 'node:assert/strict';
 import {chromium} from 'playwright';
 test('All local county maps use the selected year and Hsinchu districts follow dated villages',{timeout:240000},async t=>{
@@ -23,6 +34,7 @@ test('All local county maps use the selected year and Hsinchu districts follow d
     if([...a,...b].some(f=>f.county!==c))throw Error('wrong county');
     return [a.length,b.length];
    },[county,date]);
+   await verifyRenderedPaths(p,year,county);
    districts+=counts[0];towns+=counts[1];
   }
   assert.deepEqual([districts,towns],[year===2022?160:161,368]);
@@ -42,6 +54,7 @@ test('2024 regional districts retain county and town identities through a year s
   await p.locator('#historyCounty').selectOption(name);
   await p.waitForFunction(c=>History2022View.legislativeFeatures().some(f=>f.referenceDate==='2023-09-28'&&f.county===c),name,{timeout:10000});
   const counts=await p.evaluate(()=>[History2022View.legislativeFeatures(),History2022View.allTowns()].map(a=>a.filter(f=>f.referenceDate==='2023-09-28').length));
+  await verifyRenderedPaths(p,2024,name);
   districts+=counts[0];towns+=counts[1];
  }
  assert.deepEqual([districts,towns],[73,368]);
@@ -49,4 +62,25 @@ test('2024 regional districts retain county and town identities through a year s
  await p.waitForFunction(()=>History2022View.year()===2020);
  assert.equal(await p.evaluate(()=>History2022View.legislativeFeatures().some(f=>f.referenceDate==='2023-09-28')),false);
  assert.deepEqual(errors,[]);
+});
+test('Rendered mayoral and presidential town paths match each county file and export waits for a slow layer',{timeout:300000},async t=>{
+ const b=await chromium.launch({headless:true,...(process.env.CHROMIUM_EXECUTABLE_PATH?{executablePath:process.env.CHROMIUM_EXECUTABLE_PATH}:{})});t.after(()=>b.close());
+ for(const year of [2022,2024,2026]){
+  const office=year===2024?'president':'mayor';
+  const p=await b.newPage({viewport:{width:1280,height:900}});
+  const errors=[];p.on('pageerror',e=>errors.push(e.message));
+  await p.goto((process.env.MAP_TEST_URL||'http://127.0.0.1:8765/')+'#/history/'+office+'/'+year);
+  await p.waitForFunction(y=>window.History2022View?.year()===y&&History2022View.active()&&document.querySelector('#historyScale option[value=town]'),year);
+  await p.locator('#historyScale').selectOption('town');
+  let total=0;
+  for(const {name,id} of base.counties){
+   if(id==='10018')await p.route('**/local-boundary-references/'+year+'-'+id+'.json*',async route=>{await new Promise(r=>setTimeout(r,450));await route.continue()});
+   await p.locator('#historyCounty').selectOption(name);
+   if(id==='10018')await p.evaluate(()=>ensureExportMapReady());
+   await p.waitForFunction(c=>currentItems().some(f=>f.county===c&&f.referenceDate),name,{timeout:12000});
+   await verifyRenderedPaths(p,year,name,'towns');
+   total+=await p.evaluate(()=>currentItems().filter(f=>f.referenceDate).length);
+  }
+  assert.equal(total,368);assert.deepEqual(errors,[]);await p.close();
+ }
 });
