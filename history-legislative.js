@@ -366,11 +366,22 @@
   source:'https://web.cec.gov.tw/api/file/7cd04cb7-f961-48b3-a62d-44241fec9b38.pdf',
   sha256:'64ca7a6aeef4887d23385009a45285dbaa7a9f24b8b1b9a6442c07a95a0c888f',geometryVerified:false
  });
+ const TAICHUNG_2020_SCOPE=Object.freeze({4:'西屯区、南屯区',5:'北屯区、北区',6:'西区、中区、东区、南区'});
+ const TAICHUNG_2020_SCOPE_EVIDENCE=Object.freeze({documentNumber:'1083150480',source:'https://web.cec.gov.tw/api/file/7cd04cb7-f961-48b3-a62d-44241fec9b38.pdf',
+  sha256:'64ca7a6aeef4887d23385009a45285dbaa7a9f24b8b1b9a6442c07a95a0c888f',geometryVerified:false});
  function periodSingleMemberGeometry(snapshot,modernMap,historicalMap,
   normalize=s=>s,mergePaths=parts=>parts.join(' '),modernCounty=s=>s,baseTown=s=>s){
   const norm=v=>normalize(String(v||''));
   const modern=singleMemberGeometry(snapshot,modernMap,normalize,modernCounty);
   if(snapshot.year===2020)return modern.map(feature=>{
+   if(['台中市','臺中市'].includes(norm(feature.county))){
+    const scope=TAICHUNG_2020_SCOPE[feature.number], ref=modernMap?.taichungCentral2020?.find(x=>x.number===feature.number);
+    if(!scope||!ref)return {...feature,...(scope?{scope,scopeEvidence:{...TAICHUNG_2020_SCOPE_EVIDENCE,pdfPage:feature.number===4?8:9}}:{}),
+     historicalBoundaryNote:scope?'2020年公告范围已核，参考图未载入，现有轮廓仅作示意。':'此区尚未通过历史图资交叠核验，现有轮廓仅作示意，不是当届精确边界。'};
+    return {...feature,d:ref.d,box:ref.box,center:ref.center,labelAnchor:ref.labelAnchor,scope,scopeEvidence:{...TAICHUNG_2020_SCOPE_EVIDENCE,pdfPage:feature.number===4?8:9},
+     geometryPeriod:'2019-11-21',geometryQuality:'historical-reference',geometryReferenceSourceCount:ref.sourceCount,
+     historicalBoundaryNote:'按2020年公告和2019年11月村里图重建，只在第4、5、6区启用历史参考；非投票日法定界线。'};
+   }
    if(!['桃园市','桃園市'].includes(norm(feature.county))){
     const island=modernMap?.islands2020?.find(x=>norm(x.county)===norm(feature.county)&&x.number===feature.number);
     return island?{...feature,d:island.d,box:island.box,center:island.center,labelAnchor:island.labelAnchor,
@@ -765,7 +776,13 @@
   if(!doc.districts.every((x,i)=>x.id===ISLAND_2020_REFERENCE[i][0]&&x.county===ISLAND_2020_REFERENCE[i][1]&&x.number===1&&x.sourceCount===ISLAND_2020_REFERENCE[i][2]&&typeof x.d==='string'&&/^M[MLZ0-9.,-]+Z$/.test(x.d)&&Array.isArray(x.box)&&x.box.length===4&&x.box.every(Number.isFinite)&&x.box[0]<x.box[2]&&x.box[1]<x.box[3]&&finitePair(x.center)&&finitePair(x.labelAnchor)&&x.labelAnchor[0]>x.box[0]&&x.labelAnchor[0]<x.box[2]&&x.labelAnchor[1]>x.box[1]&&x.labelAnchor[1]<x.box[3]))throw Error('离岛历史参考图资范围不完整');
   return doc.districts;
  }
- let taoyuanReferenceLoad,islandReferenceLoad;
+ const TAICHUNG_2020_CENTRAL_REFERENCE=[[4,64,2],[5,78,2],[6,72,4]];
+ function taichungCentral2020ReferenceRows(doc){
+  if(doc?.schemaVersion!==1||doc.kind!=='historical-reference-partial'||doc.electionDate!=='2020-01-11'||doc.referenceDate!=='2019-11-21'||doc.verifiedElectionDayLegalGeometry!==false||doc.scopeEvidence!=='CEC 1083150480'||JSON.stringify(doc.excludedDistrictNumbers)!=='[1,2,3,7,8]'||!Array.isArray(doc.districts)||doc.districts.length!==3)throw Error('台中部分历史参考图版本不符');
+  if(!doc.districts.every((x,i)=>{const [n,v,t]=TAICHUNG_2020_CENTRAL_REFERENCE[i];return x.id==='66000-0'+n&&x.county==='台中市'&&x.number===n&&x.sourceCount===v&&x.townCount===t&&typeof x.d==='string'&&/^M[MLZ0-9.,-]+Z$/.test(x.d)&&Array.isArray(x.box)&&x.box.length===4&&x.box.every(Number.isFinite)&&x.box[0]<x.box[2]&&x.box[1]<x.box[3]&&finitePair(x.center)&&finitePair(x.labelAnchor)&&x.labelAnchor[0]>x.box[0]&&x.labelAnchor[0]<x.box[2]&&x.labelAnchor[1]>x.box[1]&&x.labelAnchor[1]<x.box[3]}))throw Error('台中历史参考图未通过范围校验');
+  return doc.districts;
+ }
+ let taoyuanReferenceLoad,islandReferenceLoad,taichungCentralReferenceLoad;
  async function loadMap(fetcher=root.fetch,year){
   if(!mapLoad)mapLoad=(async()=>{const response=await fetcher('assets/map-legislative.json?v=20261031-split-v25',{cache:'default'});if(!response.ok)throw Error('立法机构民代选区地图 HTTP '+response.status);const map=await response.json();if(!Array.isArray(map.legislative)||map.legislative.length!==73)throw Error('立法机构民代选区地图校验未通过');return map})().catch(error=>{mapLoad=null;throw error});
   if(year!==2020)return mapLoad;
@@ -779,8 +796,13 @@
    if(!response.ok)throw Error('离岛历史参考图 HTTP '+response.status);
    return island2020ReferenceRows(await response.json());
   })().catch(error=>{islandReferenceLoad=null;console.warn('离岛历史参考图未载入，保留原示意轮廓',error.message);return null});
-  const [map,taoyuan2020,islands2020]=await Promise.all([mapLoad,taoyuanReferenceLoad,islandReferenceLoad]);
-  return taoyuan2020||islands2020?{...map,...(taoyuan2020?{taoyuan2020}:{}),...(islands2020?{islands2020}:{})}:map;
+  if(!taichungCentralReferenceLoad)taichungCentralReferenceLoad=(async()=>{
+   const response=await fetcher('assets/history-legislative-2020-taichung-central-reference.json?v=20261221-taichung-reference1',{cache:'default'});
+   if(!response.ok)throw Error('台中部分历史参考图 HTTP '+response.status);
+   return taichungCentral2020ReferenceRows(await response.json());
+  })().catch(error=>{taichungCentralReferenceLoad=null;console.warn('台中历史参考图未载入，保留原示意轮廓',error.message);return null});
+  const [map,taoyuan2020,islands2020,taichungCentral2020]=await Promise.all([mapLoad,taoyuanReferenceLoad,islandReferenceLoad,taichungCentralReferenceLoad]);
+  return taoyuan2020||islands2020||taichungCentral2020?{...map,...(taoyuan2020?{taoyuan2020}:{}),...(islands2020?{islands2020}:{}),...(taichungCentral2020?{taichungCentral2020}:{})}:map;
  }
  function regionalPrecinctDownload({year,office,ballot,county,town,scope}={}){
   if(office!=='legislative'||ballot!=='regional'||town)return null;

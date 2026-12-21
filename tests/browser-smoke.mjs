@@ -5702,3 +5702,21 @@ test('2020 offshore district shapes and results are reachable on desktop and mob
  assert.deepEqual(e,[]);await p.close();
  }));
 });
+
+test('2020 Taichung three screened districts use historical outlines and correct notice pages',{timeout:70000},async t=>{
+ await Promise.all([{width:1440,height:950},{width:412,height:915}].map(async viewport=>{
+  const c=await browser.newContext({viewport});t.after(()=>c.close());const p=await c.newPage(),errors=[];
+  p.on('pageerror',e=>errors.push(e.message));await p.goto(base+'#/history/legislative/2020');
+  await p.waitForFunction(()=>window.History2022View?.snapshot()?.year===2020);
+  await p.selectOption('#historyElectorate','regional');await p.selectOption('#historyCounty','台中市');await p.selectOption('#historyScale','district');
+  await p.waitForFunction(()=>History2022View.items().filter(f=>f.county==='台中市'&&f.geometryQuality==='historical-reference').length===3);
+  const info=await p.evaluate(()=>History2022View.items().filter(f=>f.county==='台中市').map(f=>[f.number,f.geometryReferenceSourceCount??null]).sort((a,b)=>a[0]-b[0]));
+  assert.deepEqual(info,[[1,null],[2,null],[3,null],[4,64],[5,78],[6,72],[7,null],[8,null]]);
+  const num=viewport.width>500?4:6,id=await p.evaluate(n=>History2022View.items().find(f=>f.county==='台中市'&&f.number===n).id,num);
+  const path=p.locator('#regions [data-region="'+id+'"]');await path.waitFor();await path.dispatchEvent('click');
+  const scope=p.locator('#historyDialogScope');await scope.waitFor();assert.match(await scope.textContent(),num===4?/西屯区、南屯区/:/西区、中区、东区、南区/);
+  assert.match(await p.locator('#historyDialogMessage').innerText(),/非投票日法定界线/);
+  assert.match(await scope.getByRole('link',{name:'2020年当届选区公告'}).getAttribute('href'),num===4?/#page=8$/:/#page=9$/);
+  assert.ok(await p.locator('#historyDialogRows tr').count()>0);assert.deepEqual(errors,[]);
+ }));
+});
