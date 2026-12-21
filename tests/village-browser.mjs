@@ -1124,3 +1124,17 @@ test('Village 2018 New Taipei mayor displays original returns without substituti
  assert.equal(await p.locator('#villageNextPage').isEnabled(),true);
  assert.equal(await p.locator('#villageMap path[data-unit]').count(),0);
 });
+
+for(const [county,code,units,votes] of [['台北市','63000',456,2280],['花莲县','10015',176,528]]){
+ test('Village 2018 '+(code==='63000'?'Taipei recount mayor':'Hualien county mayor')+' uses original sourced village results',{timeout:90000},async t=>{
+  const p=await page(t,route('mayor',2018,county));
+  await p.waitForFunction(c=>HistoryVillages.getData()?.shards[0]?.countyCode===c,code);
+  const got=await p.evaluate(c=>{const d=HistoryVillages.getData();return [d.units.length,d.units.reduce((n,x)=>n+x.votes.length,0),d.matches.size,d.geometryByCounty.get(c).status]},code);
+  assert.deepEqual(got,[units,votes,0,'boundary_pending']);
+  await p.click('#villageView-results');
+  assert.ok(await p.locator('#villageResultsSection tbody tr').count()>0);
+  assert.equal(await p.locator('#villageCertifiedRecount').count(),code==='63000'?1:0);
+  if(code==='63000')assert.match(await p.locator('#villageCertifiedRecount').innerText(),/验票后结果/);
+  assert.equal(await p.locator('#villageMap path[data-unit]').count(),0);
+ });
+}

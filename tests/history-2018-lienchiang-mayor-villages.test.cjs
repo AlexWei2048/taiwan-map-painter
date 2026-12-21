@@ -7,7 +7,7 @@ test('2018 Lienchiang one village and eight joint reporting units reconcile with
  const p=e.counties.find(x=>x.code==='09007');
  assert.ok(p,'Lianjiang must be explicitly scoped in the manifest');
  assert.deepEqual([p.units,p.villages,p.combined],[9,1,8]);
- assert.deepEqual([e.unitCount,e.candidateVoteCells],[2062,6316]);
+ assert.deepEqual([e.unitCount,e.candidateVoteCells],[2694,9124]);
  const s=require('../'+p.file);
  assert.deepEqual(C.validate(s),[]);
  assert.deepEqual(R.reconcile(s),{checks:40,issues:[]});
