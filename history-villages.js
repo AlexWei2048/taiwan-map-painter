@@ -40,7 +40,7 @@ function backActions(){
  back.id='villageReturnParent';all.id='villageReturnAll';bar.append(back);if(parent.county)bar.append(all);return bar;
 }
 async function json(url){const ctrl=new AbortController(),t=setTimeout(()=>ctrl.abort(),30000);try{const r=await fetch(url,{signal:ctrl.signal});if(!r.ok)throw Error('资料读取失败 HTTP '+r.status);return await r.json()}finally{clearTimeout(t)}}
-async function getManifest(){if(manifest)return manifest;if(!manifestPromise)manifestPromise=json('assets/village-elections/manifest.json?v=20261221-taitung-806-820-reference1').then(m=>{if(m.schemaVersion!==1||!Array.isArray(m.datasets))throw Error('村里目录版本错误');return manifest=m}).catch(e=>{manifestPromise=null;throw e});return manifestPromise}
+async function getManifest(){if(manifest)return manifest;if(!manifestPromise)manifestPromise=json('assets/village-elections/manifest.json?v=20261221-yilan-807-reference1').then(m=>{if(m.schemaVersion!==1||!Array.isArray(m.datasets))throw Error('村里目录版本错误');return manifest=m}).catch(e=>{manifestPromise=null;throw e});return manifestPromise}
 function ballotOptions(office=context.office){if(office==='council'){const present=root.History2022View?.combinedIdentities?.()||[],pooled=present.includes('indigenous')&&!present.includes('plains')&&!present.includes('mountain');return [['all','所有议员'],['regional','区域议员'],...(!pooled?[['plains','平地少数民族议员'],['mountain','山地少数民族议员']]:[]),...(present.includes('indigenous')?[['indigenous','少数民族（合设）议员']]:[])]}return office==='legislative'?[['all','所有民代'],['regional','区域民代'],...(context.year>=2008?[['party','不分区政党票']]:[]),['plains','平地少数民族民代'],['mountain','山地少数民族民代']]:[]}
 function effectiveBallot(){const ids=ballotOptions().map(([id])=>id);return ids.includes(state.ballot)?state.ballot:ids.includes('all')?'all':'regional'}
 function datasetFor(ballot){return manifest?.datasets.find(d=>d.year===context.year&&d.office===context.office&&d.ballot===ballot)}
@@ -237,6 +237,11 @@ function drawContent(){if(!host||!context||!document.body.classList.contains('vi
  if(changhuaScopes){
   const scope=note('彰化县少数民族议员：村里结果仅显示已核实的平地192里和山地265里，不代表全县或选区总票。着色仅用 2026-11-26 参考图资，非投票日法定边界；合报及未核范围不分摊。');
   scope.id='villageChanghua783Scope';host.append(scope);
+ }
+ const yilan807=[...(loaded.shards||[]),...(loaded.panels||[]).flatMap(p=>p.data?.shards||[])].some(s=>s.coverageScope==='yl807_'+s.ballot+'_verified_partial_villages');
+ if(yilan807){
+  const scope=note('宜兰县少数民族议员：仅显示已核实的平地 123 个、山地 109 个单村统计单元，并非县或选区总票。地图用 2026-11-26 参考图资，不是投票日法定边界；合报及待核范围不分摊。');
+  scope.id='villageYilan807Scope';host.append(scope);
  }
  if(d.ballot!=='all'&&d.coverage?.status==='partial'){const status=note((d.office==='council'?officeLabel(d)+'。':'')+'本数据集仅收录 '+d.counties.map(c=>c.name).join('、')+'（'+d.coverage.includedCounties+'/'+d.coverage.expectedCounties+' 县市）；其余县市待核。全部地区表示已收录范围，不代表全台完整结果。');status.id='villagePartialCoverage';host.append(status)}
 

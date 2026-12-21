@@ -953,3 +953,17 @@ test('Taitung 2026 Indigenous council village results color screened reference p
   assert.match(await p.locator('#villageMap').getAttribute('aria-label'),/参考地图/);
  }));
 });
+
+test('Yilan 2026 Indigenous partial original returns use only screened dated reference',{timeout:70000},async t=>{
+ await Promise.all(['plains','mountain'].map(async(ballot,i)=>{
+  const p=await page(t,route('council',2026,'宜兰县',ballot),i?{width:412,height:915}:{width:1440,height:950});
+  await p.locator('#villageResultsSection tbody tr').first().waitFor();
+  assert.equal(await p.locator('#villageBallot').inputValue(),ballot);
+  const expected=i?95:111;
+  await p.waitForFunction(n=>document.querySelectorAll('#villageMap path[data-unit]').length===n,expected);
+  const paths=await p.locator('#villageMap path[data-unit]').evaluateAll(xs=>xs.map(x=>x.dataset.unit));
+  assert.ok(!paths.some(x=>/文化里|梅洲里|北成里/.test(x)));
+  assert.match(await p.locator('#villageYilan807Scope').textContent(),/并非县或选区总票/);
+  assert.match(await p.locator('#villageMap').getAttribute('aria-label'),/参考地图/);
+ }));
+});
