@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "20261222-miaoli-nantou-mayor",
-  "release": "release/20261222-miaoli-nantou-mayor",
-  "base": "41eca24e75f76bd2c9f392d8ed5095795a147179",
+  "reviewRevision": "20261222-hsinchu-changhua-taitung",
+  "release": "release/20261222-hsinchu-changhua-taitung",
+  "base": "91a143d57478ccca0b9e4e1c8025df0a68005270",
   "acceptedCandidates": [
-    "88c5a8c73528dbd663a5cb812b3026993299ee04"
+    "081e33c1a53e698b9a2ef73bc83e8ca277b14037"
   ],
   "remaining": [
-    "2018 Miaoli and Nantou mayors: 537 official village rows, 1,624 candidate vote cells and 2,148 core statistics; paper station-scope replays cover 958 station numbers, with one separately recorded graphic variant. Present only vote tables, do not color with later geometry. County, town, candidate and statistical totals reconcile.",
-    "Fixed candidate: 4 local data regressions, village audit 0 errors, 5 local browser probes (both counties, source included in CSV, Chiayi regression). Preserve present-day reference maps, main shapes, existing overlays and all unrelated data."
+    "2018 Hsinchu City and Changhua mayors: 711 official village rows, 3,677 candidate vote cells and 2,844 core statistics; report boundary gaps and color no unverified historical geometries. Official station jurisdiction replays cover 1,348 station numbers with one visually confirmed graphical spelling variant. Checks do not infer election boundaries from polling addresses.",
+    "2026 Taitung Meilong/Beiyuan: four ballot-village reference matches, both official scope and final results replayed, official 2026-11-26 valid non-overlapping polygons. Main geometry files and all vote rows unchanged. Labels retain reference-only caveat. Geometry, data and both web loader cache keys reviewed. 1,803 local calculation/contract checks, audit 0 errors, 6 local browser tests."
   ]
 }
