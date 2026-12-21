@@ -18,7 +18,7 @@ test('Multi-contest reporting groups preserve original grain, dependencies and o
   const h=added.find(x=>x.countyCode==='10004'&&x.ballot===ballot);
   assert.deepEqual([h.file,h.units,h.cells,h.status.statistics,h.reportingArchiveRowsIncludedInFormal,h.reportingArchiveOnlyRows,h.matched,h.exactBoundaries],['assets/village-elections/2026-council-'+ballot+'/10004.json',units,cells,'partial_verified',2,archiveOnly,units,0]);
  }
- for(const [b,units,cells,matches,left] of [['plains',123,123,111,79],['mountain',109,218,95,99]]){
+ for(const [b,units,cells,matches,left] of [['plains',123,123,123,79],['mountain',109,218,109,99]]){
   const y=added.find(x=>x.countyCode==='10002'&&x.ballot===b);
   assert.deepEqual([y.file,y.units,y.cells,y.matched,y.exactBoundaries,y.status.statistics,y.reportingArchiveOnlyRows,y.reportingArchiveRowsIncludedInFormal,y.reportingArchiveStatisticsAlreadyPublished],['assets/village-elections/2026-council-'+b+'/10002.json',units,cells,matches,0,'partial_verified',left,units,4*units]);
  }
@@ -28,7 +28,7 @@ test('Multi-contest reporting groups preserve original grain, dependencies and o
   assert.equal(result.adoptedIntoVillage,139);
   const t=added.find(x=>x.countyCode==='10014'&&x.ballot===ballot);
   assert.equal(t.file,'assets/village-elections/2026-council-'+ballot+'/10014.json');
-  assert.deepEqual([t.units,t.cells,t.matched,t.exactBoundaries,t.reportingArchiveOnlyRows,t.reportingArchiveRowsIncludedInFormal,t.reportingArchiveStatisticsAlreadyPublished],[139,ballot==='plains'?457:342,119,0,0,139,556]);
+  assert.deepEqual([t.units,t.cells,t.matched,t.exactBoundaries,t.reportingArchiveOnlyRows,t.reportingArchiveRowsIncludedInFormal,t.reportingArchiveStatisticsAlreadyPublished],[139,ballot==='plains'?457:342,137,0,0,139,556]);
  }
 });
 test('Reject incomplete printed groups, false legal assignment, duplicated contest and changed count',()=>{

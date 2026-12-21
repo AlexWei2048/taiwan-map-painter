@@ -280,12 +280,12 @@ const changhuaDatedReferenceScopes=Object.freeze({
 });
 const tainanPlainsDatedReference=Object.freeze({kind:'tn798-plains-nlsc-single-village',units:421,unitPrefix:/^2026-11-28:council:67000:12:/,idPattern:/^67000[0-9]{6}$/});
 const taitungDatedReferenceScopes=Object.freeze({
- plains:Object.freeze({kind:'tt806-plains-nlsc-single-village',units:119,unitPrefix:/^2026-11-28:council:10014:(07|08|09|10|11):/,idPattern:/^10014[0-9]{6}$/}),
- mountain:Object.freeze({kind:'tt806-mountain-nlsc-single-village',units:119,unitPrefix:/^2026-11-28:council:10014:(12|13|14|15|16):/,idPattern:/^10014[0-9]{6}$/})
+ plains:Object.freeze({kind:'tt806-plains-nlsc-single-village',units:119,canonicalCountyGeometry:true,unitPrefix:/^2026-11-28:council:10014:(07|08|09|10|11):/,idPattern:/^10014[0-9]{6}$/}),
+ mountain:Object.freeze({kind:'tt806-mountain-nlsc-single-village',units:119,canonicalCountyGeometry:true,unitPrefix:/^2026-11-28:council:10014:(12|13|14|15|16):/,idPattern:/^10014[0-9]{6}$/})
 });
 const yilanDatedReferenceScopes=Object.freeze({
- plains:Object.freeze({kind:'yl807-plains-nlsc-single-village',units:111,unitPrefix:/^2026-11-28:council:10002:11:/,idPattern:/^10002[0-9]{6}$/}),
- mountain:Object.freeze({kind:'yl807-mountain-nlsc-single-village',units:95,unitPrefix:/^2026-11-28:council:10002:(12|13):/,idPattern:/^10002[0-9]{6}$/})
+ plains:Object.freeze({kind:'yl807-plains-nlsc-single-village',units:111,canonicalCountyGeometry:true,unitPrefix:/^2026-11-28:council:10002:11:/,idPattern:/^10002[0-9]{6}$/}),
+ mountain:Object.freeze({kind:'yl807-mountain-nlsc-single-village',units:95,canonicalCountyGeometry:true,unitPrefix:/^2026-11-28:council:10002:(12|13):/,idPattern:/^10002[0-9]{6}$/})
 });
 const yunlinDatedReferenceScopes=Object.freeze({
  plains:Object.freeze({kind:'yl873-plains-nlsc-single-village',units:162,unitPrefix:/^2026-11-28:council:10009:07:/,idPattern:/^10009[0-9]{6}$/}),
@@ -323,7 +323,8 @@ function shardGeometrySelection(registry,s){
  if(!scope)return geometrySelection(registry,s.electionDate,s.countyCode,s,s.mapRenderable===false);
  const v=registry.reference,p=s.scopedReference, parts=v?.countyParts?.[s.countyCode];
  if(!checkedDatedReference(s,scope)||v?.version!==p.version||v.date!==p.date||!Array.isArray(parts)||!parts.length||parts.some(n=>!Number.isInteger(n)||n<=0))return {status:'boundary_pending',version:null,date:null,files:[]};
- return {status:'current_reference',version:p.version,date:p.date,files:parts.map(n=>'assets/map-villages-current-'+n+'.json'),source:v.source,sha256:p.sha256,exactElectionDayBoundary:false};
+ const files=scope.canonicalCountyGeometry?['assets/village-history/2026-11-26-council-canonical/'+s.countyCode+'.json']:parts.map(n=>'assets/map-villages-current-'+n+'.json');
+ return {status:'current_reference',version:p.version,date:p.date,files,source:v.source,sha256:p.sha256,exactElectionDayBoundary:false};
 }
 // Only the reviewed source names, codes and dates can use these label pairs.
 const datedGlyphs=[
@@ -361,6 +362,7 @@ function usableVillageFeatures(s,features){
  if(!['2014-11-29','2016-01-16'].includes(s.electionDate))return features;
  return features.filter(f=>!disputedLegacyIds.has(f.id));
 }
+const canonicalCouncilReferenceAdds=Object.freeze({"10002-plains":{"2026-11-28:council:10002:11:大同鄉:南山村":["10002110009","南山村"],"2026-11-28:council:10002:11:大同鄉:太平村":["10002110007","太平村"],"2026-11-28:council:10002:11:大同鄉:崙埤村":["10002110002","仑埤村"],"2026-11-28:council:10002:11:大同鄉:松羅村":["10002110003","松罗村"],"2026-11-28:council:10002:11:大同鄉:英士村":["10002110005","英士村"],"2026-11-28:council:10002:11:大同鄉:茂安村":["10002110010","茂安村"],"2026-11-28:council:10002:11:頭城鎮:二城里":["10002040023","二城里"],"2026-11-28:council:10002:11:頭城鎮:外澳里":["10002040006","外澳里"],"2026-11-28:council:10002:11:頭城鎮:大溪里":["10002040003","大溪里"],"2026-11-28:council:10002:11:頭城鎮:大里里":["10002040002","大里里"],"2026-11-28:council:10002:11:頭城鎮:更新里":["10002040005","更新里"],"2026-11-28:council:10002:11:員山鄉:中華村":["10002070008","中华村"]},"10002-mountain":{"2026-11-28:council:10002:12:大同鄉:南山村":["10002110009","南山村"],"2026-11-28:council:10002:12:大同鄉:太平村":["10002110007","太平村"],"2026-11-28:council:10002:12:大同鄉:崙埤村":["10002110002","仑埤村"],"2026-11-28:council:10002:12:大同鄉:松羅村":["10002110003","松罗村"],"2026-11-28:council:10002:12:大同鄉:英士村":["10002110005","英士村"],"2026-11-28:council:10002:12:大同鄉:茂安村":["10002110010","茂安村"],"2026-11-28:council:10002:12:礁溪鄉:二結村":["10002050018","二结村"],"2026-11-28:council:10002:12:礁溪鄉:匏崙村":["10002050017","匏仑村"],"2026-11-28:council:10002:12:礁溪鄉:林美村":["10002050011","林美村"],"2026-11-28:council:10002:12:頭城鎮:二城里":["10002040023","二城里"],"2026-11-28:council:10002:12:頭城鎮:外澳里":["10002040006","外澳里"],"2026-11-28:council:10002:12:頭城鎮:大溪里":["10002040003","大溪里"],"2026-11-28:council:10002:12:頭城鎮:大里里":["10002040002","大里里"],"2026-11-28:council:10002:12:頭城鎮:更新里":["10002040005","更新里"]},"10014-plains":{"2026-11-28:council:10014:10:延平鄉:紅葉村":["10014130003","红叶村"],"2026-11-28:council:10014:11:成功鎮:三仙里":["10014020003","三仙里"],"2026-11-28:council:10014:11:成功鎮:三民里":["10014020004","三民里"],"2026-11-28:council:10014:11:成功鎮:博愛里":["10014020001","博爱里"],"2026-11-28:council:10014:11:成功鎮:忠孝里":["10014020002","忠孝里"],"2026-11-28:council:10014:11:長濱鄉:三間村":["10014080002","三间村"],"2026-11-28:council:10014:11:長濱鄉:樟原村":["10014080001","樟原村"],"2026-11-28:council:10014:11:長濱鄉:竹湖村":["10014080005","竹湖村"],"2026-11-28:council:10014:10:池上鄉:大坡村":["10014060003","大坡村"],"2026-11-28:council:10014:10:池上鄉:慶豐村":["10014060002","庆丰村"],"2026-11-28:council:10014:10:海端鄉:利稻村":["10014120003","利稻村"],"2026-11-28:council:10014:10:海端鄉:加拿村":["10014120006","加拿村"],"2026-11-28:council:10014:10:海端鄉:霧鹿村":["10014120002","雾鹿村"],"2026-11-28:council:10014:09:太麻里鄉:三和村":["10014090002","三和村"],"2026-11-28:council:10014:09:太麻里鄉:北里村":["10014090004","北里村"],"2026-11-28:council:10014:09:太麻里鄉:華源村":["10014090003","华源村"],"2026-11-28:council:10014:09:金峰鄉:嘉蘭村":["10014140003","嘉兰村"],"2026-11-28:council:10014:09:金峰鄉:新興村":["10014140001","新兴村"]},"10014-mountain":{"2026-11-28:council:10014:12:延平鄉:紅葉村":["10014130003","红叶村"],"2026-11-28:council:10014:12:成功鎮:三仙里":["10014020003","三仙里"],"2026-11-28:council:10014:12:成功鎮:三民里":["10014020004","三民里"],"2026-11-28:council:10014:12:成功鎮:博愛里":["10014020001","博爱里"],"2026-11-28:council:10014:12:成功鎮:忠孝里":["10014020002","忠孝里"],"2026-11-28:council:10014:12:長濱鄉:三間村":["10014080002","三间村"],"2026-11-28:council:10014:12:長濱鄉:樟原村":["10014080001","樟原村"],"2026-11-28:council:10014:12:長濱鄉:竹湖村":["10014080005","竹湖村"],"2026-11-28:council:10014:13:池上鄉:大坡村":["10014060003","大坡村"],"2026-11-28:council:10014:13:池上鄉:慶豐村":["10014060002","庆丰村"],"2026-11-28:council:10014:13:海端鄉:利稻村":["10014120003","利稻村"],"2026-11-28:council:10014:13:海端鄉:加拿村":["10014120006","加拿村"],"2026-11-28:council:10014:13:海端鄉:霧鹿村":["10014120002","雾鹿村"],"2026-11-28:council:10014:14:太麻里鄉:三和村":["10014090002","三和村"],"2026-11-28:council:10014:14:太麻里鄉:北里村":["10014090004","北里村"],"2026-11-28:council:10014:14:太麻里鄉:華源村":["10014090003","华源村"],"2026-11-28:council:10014:14:金峰鄉:嘉蘭村":["10014140003","嘉兰村"],"2026-11-28:council:10014:14:金峰鄉:新興村":["10014140001","新兴村"]}});
 function shardReferenceMatches(s,features){
  features=usableVillageFeatures(s,features);
  const scope=datedReferenceScope(s);
@@ -368,8 +370,10 @@ function shardReferenceMatches(s,features){
  const matches=new Map(),byCode=new Map(),claims=new Map();
  if(!checkedDatedReference(s,scope))return matches;
  for(const f of features)byCode.set(f.id,byCode.has(f.id)?null:f);
+ const adds=scope.canonicalCountyGeometry?canonicalCouncilReferenceAdds[s.countyCode+'-'+s.ballot]:null;
  for(const u of s.units){
-  const m=s.scopedReference.unitCodes[u.id];
+  const add=adds&&Object.hasOwn(adds,u.id)?adds[u.id]:null;
+  const m=s.scopedReference.unitCodes[u.id]??(add&&byCode.get(add[0])?.canonicalSource==='nlsc-2026-11-26-unsimplified'?add:null);
   if(u.unitType!=='village'||typeof u.id!=='string'||!scope.unitPrefix.test(u.id)||u.sourceCode!==null||
      !Array.isArray(m)||m.length!==2||typeof m[0]!=='string'||!scope.idPattern.test(m[0]))continue;
   const [code,label]=m,g=byCode.get(code);
