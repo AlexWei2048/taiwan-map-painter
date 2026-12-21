@@ -16,7 +16,7 @@
 | 2024-president-regional | 7738 | 7727 | 11 | 0 | 23214 | 7726 | 0 |
 | 2022-mayor-regional | 7735 | 7727 | 8 | 0 | 31216 | 7726 | 0 |
 | 2022-township-regional | 3241 | 3233 | 8 | 0 | 8432 | 3232 | 0 |
-| 2020-legislative-regional | 4011 | 3986 | 25 | 0 | 20847 | 3912 | 0 |
+| 2020-legislative-regional | 4011 | 3986 | 25 | 0 | 20847 | 3910 | 0 |
 | 2020-president-regional | 7737 | 7710 | 27 | 0 | 23211 | 7708 | 0 |
 | 2016-president-regional | 7825 | 7799 | 26 | 0 | 23475 | 7777 | 0 |
 | 2014-mayor-regional | 177 | 177 | 0 | 0 | 1062 | 176 | 0 |

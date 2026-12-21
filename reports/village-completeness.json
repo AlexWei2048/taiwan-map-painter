@@ -441473,7 +441473,7 @@
       "combinedUnits": 25,
       "unresolvedUnits": 0,
       "candidateVoteCells": 20847,
-      "referenceMatched": 3912,
+      "referenceMatched": 3910,
       "exactBoundaryCount": 0,
       "independentVerified": 0,
       "crossYearComparable": 0,
@@ -445147,7 +445147,7 @@
               "individualVillages": 17,
               "combinedUnits": 0,
               "unresolvedUnits": 0,
-              "referenceMatched": 17,
+              "referenceMatched": 16,
               "officialVillageCodeMissing": 0,
               "explicitStationMappings": 0,
               "candidateVoteCells": 85,
@@ -445195,7 +445195,7 @@
               "individualVillages": 39,
               "combinedUnits": 0,
               "unresolvedUnits": 0,
-              "referenceMatched": 39,
+              "referenceMatched": 38,
               "officialVillageCodeMissing": 0,
               "explicitStationMappings": 0,
               "candidateVoteCells": 195,
@@ -446783,6 +446783,18 @@
         },
         {
           "county": "台中市",
+          "town": "东区",
+          "unitId": "06:66000020:0017",
+          "name": "东英里",
+          "sourceCode": "660000200017",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "台中市",
           "town": "西区",
           "unitId": "06:66000040:0020",
           "name": "公益里",
@@ -446807,6 +446819,18 @@
         },
         {
           "county": "台中市",
+          "town": "太平区",
+          "unitId": "07:66000270:0031",
+          "name": "宜佳里",
+          "sourceCode": "660002700031",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "台中市",
           "town": "大里区",
           "unitId": "07:66000280:0005",
           "name": "祥兴里",
@@ -446818,7 +446842,7 @@
           "reason": "reference matching absent or ambiguous"
         }
       ],
-      "referenceMatchRate": 0.975317875841436,
+      "referenceMatchRate": 0.974819247070556,
       "boundaryCompleteness": null,
       "dataCompleteness": null,
       "independentStatus": "source_and_parent_reconciled; independent review pending"
@@ -568238,7 +568262,7 @@
     "byElectionCombinedVillageStatisticsFields": 44,
     "parentChecks": 56841,
     "mappedStations": 200328,
-    "referenceMatches": 97761,
+    "referenceMatches": 97759,
     "combinedReferences": 212,
     "officialCodesMissing": 28857,
     "combined": 850,
