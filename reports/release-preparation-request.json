@@ -1,14 +1,15 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "20261221-rendered-dated-map-and-export",
-  "release": "release/20261221-rendered-dated-map-and-export",
-  "base": "1776db4b5d113239682d28c30853cac3680302e1",
+  "reviewRevision": "20261221-yunlin-indigenous-village-intake",
+  "release": "release/20261221-yunlin-indigenous-village-intake",
+  "base": "0747fbaac1439c9279d2696a975ba0b0f42fc279",
   "acceptedCandidates": [
-    "cb09e7e53abdd2889459bdd4084c9b6d7022acc3"
+    "b76be222e8f037fb1be1d999ca4ecf37de9f3903"
   ],
   "remaining": [
-    "Fixed #1217 candidate; keep the already-published date-specific shapes and vote/seat data unchanged. Independent actual visible SVG replay: 394 district and 1104 township paths match, export waits for a delayed Hsinchu file, new Taipei 2022 0/11 on #1218 snapshot vs 11/11 candidate.",
-    "Only cache, current scope validation and export readiness change. No legal-boundary status upgrade and no research closure requested.",
-    "Build from current main, require all exact release PR checks, use protected merge and verify Pages assets and visible paths."
+    "复用#873候选与正式逐所表。已核验平地162、山地139互斥完整单村，1042票格、1204核心统计字段，县级保留134/164票未分配。不得删除剩余村里任务或记录完整。",
+    "301个乡镇/村里代码核对通过，用2026-11-26参考图资，不认定投票日法定边界。富里暂不接入。",
+    "仅此发布分支；验收与线上核验通过后才计实际入库，无研究PR结案。",
+    "#873 两个原印合报组按原编号与成员逐一排除于正式村里分片，拟纳入看板仅为候选。"
   ]
 }

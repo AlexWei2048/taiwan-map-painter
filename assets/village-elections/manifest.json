@@ -56,6 +56,19 @@
           "expectedVillageCount": null
         },
         {
+          "code": "10009",
+          "name": "云林县",
+          "file": "assets/village-elections/2026-council-mountain/10009.json",
+          "units": 139,
+          "villages": 139,
+          "combined": 0,
+          "unresolved": 0,
+          "towns": 19,
+          "sourceDeclaredVillageCount": null,
+          "expectedVillageCount": null,
+          "coverage": "partial"
+        },
+        {
           "code": "10010",
           "name": "嘉义县",
           "file": "assets/village-elections/2026-council-mountain/10010.json",
@@ -163,13 +176,13 @@
       "independentVerification": "pending",
       "expectedVillageCount": null,
       "comparability": "unverified",
-      "unitCount": 4738,
-      "candidateVoteCells": 19350,
-      "parentChecks": 1716,
+      "unitCount": 4877,
+      "candidateVoteCells": 19906,
+      "parentChecks": 1724,
       "coverage": {
         "status": "partial",
         "expectedCounties": 18,
-        "includedCounties": 16
+        "includedCounties": 17
       },
       "sourceFiles": [
         {
@@ -287,6 +300,30 @@
           "sha256": "7b790bb491a37f311194859b2d7d086ef4481ee53dc2eada73af707d2b09fbc7",
           "delivery": "official_original_transcription",
           "access": "record"
+        },
+        {
+          "id": "cec-directory",
+          "url": "https://info.cec.gov.tw/vote2026/static/json/dist/10009_deptLi.json",
+          "sha256": "9271cf24ae68a410c6c30b90346dcd0c37fd28e3edb1408c2a94a7ecd80f853f",
+          "delivery": "official_original",
+          "access": "record",
+          "locator": "2026 云林各乡镇村里代码与原印名称"
+        },
+        {
+          "id": "cec-scope",
+          "url": "https://info.cec.gov.tw/vote2026/static/json/tbox/10009/0210009.json",
+          "sha256": "5abac6c9c0c04b0c64db2a3e988dc735ea350ff4fd984138ceaad422b6298cf3",
+          "delivery": "official_original",
+          "access": "record",
+          "locator": "按票种查询之选民所属村里；不使用投票地点地址"
+        },
+        {
+          "id": "taiwanvotes",
+          "url": "https://taiwanvotes.tw/data/csv/%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E9%9B%B2%E6%9E%97%E7%B8%A3.csv",
+          "sha256": "28ec5f03329d0fefdf0dde0212f080f2c948e75b4fcea15724c4fbc9c35ac6be",
+          "delivery": "secondary_transcription",
+          "access": "record",
+          "locator": "同县同镇同名村与全部候选人票数；源自公开选举结果，不作独立第三方证据"
         }
       ]
     },
@@ -337,6 +374,19 @@
           "towns": 13,
           "sourceDeclaredVillageCount": null,
           "expectedVillageCount": null
+        },
+        {
+          "code": "10009",
+          "name": "云林县",
+          "file": "assets/village-elections/2026-council-plains/10009.json",
+          "units": 162,
+          "villages": 162,
+          "combined": 0,
+          "unresolved": 0,
+          "towns": 20,
+          "sourceDeclaredVillageCount": null,
+          "expectedVillageCount": null,
+          "coverage": "partial"
         },
         {
           "code": "10014",
@@ -446,13 +496,13 @@
       "independentVerification": "pending",
       "expectedVillageCount": null,
       "comparability": "unverified",
-      "unitCount": 4655,
-      "candidateVoteCells": 17246,
-      "parentChecks": 1591,
+      "unitCount": 4817,
+      "candidateVoteCells": 17732,
+      "parentChecks": 1598,
       "coverage": {
         "status": "partial",
         "expectedCounties": 17,
-        "includedCounties": 14
+        "includedCounties": 15
       },
       "sourceFiles": [
         {
@@ -570,6 +620,30 @@
           "sha256": "677f37da2ff55868e72c36256f34d32580a9fd99c48ef81409dfb1d6a34f6673",
           "delivery": "official_original_transcription",
           "access": "record"
+        },
+        {
+          "id": "cec-directory",
+          "url": "https://info.cec.gov.tw/vote2026/static/json/dist/10009_deptLi.json",
+          "sha256": "9271cf24ae68a410c6c30b90346dcd0c37fd28e3edb1408c2a94a7ecd80f853f",
+          "delivery": "official_original",
+          "access": "record",
+          "locator": "2026 云林各乡镇村里代码与原印名称"
+        },
+        {
+          "id": "cec-scope",
+          "url": "https://info.cec.gov.tw/vote2026/static/json/tbox/10009/0310009.json",
+          "sha256": "9920602ee2371ffe5ce3767b8966243c6f7c792ce66c575d8f620c11798ad973",
+          "delivery": "official_original",
+          "access": "record",
+          "locator": "按票种查询之选民所属村里；不使用投票地点地址"
+        },
+        {
+          "id": "taiwanvotes",
+          "url": "https://taiwanvotes.tw/data/csv/%E5%B9%B3%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%AD%B0%E5%93%A1_2026_%E9%9B%B2%E6%9E%97%E7%B8%A3.csv",
+          "sha256": "9ab8d4133112157a108a0b7090a04d53e6977dbdef58a2d6860bfdea78361fe0",
+          "delivery": "secondary_transcription",
+          "access": "record",
+          "locator": "同县同镇同名村与全部候选人票数；源自公开选举结果，不作独立第三方证据"
         }
       ]
     },
