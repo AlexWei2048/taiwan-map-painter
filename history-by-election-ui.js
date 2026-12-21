@@ -96,6 +96,7 @@
   Object.assign(options,{"by:legislative:2009-03-28:台北市:6":{"file":"assets/historical-by-election-returns/2009-03-28-taipei-d6-village-results.json","count":53}});
   Object.assign(options,{"by:legislative:2009-03-14:苗栗县:1":{file:"assets/historical-by-election-returns/2009-miaoli-d1-village-results.json",count:130}});
   Object.assign(options,{"by:township:2025-02-15:台东县:兰嶼鄉":{"file":"assets/historical-by-election-returns/2025-02-15-lanyu-village-results.json","count":4,"office":"township","ballot":"regional"},"by:council:2024-06-01:台东县:16":{"file":"assets/historical-by-election-returns/2024-06-01-lanyu-village-results.json","count":4,"office":"council","ballot":"mountain"}});
+  Object.assign(options,{"by:township:2024-04-13:台东县:大武鄉":{"file":"assets/historical-by-election-returns/2024-04-13-dawu-village-results.json","count":5,"office":"township","ballot":"regional"}});
   const proof=options[contest?.id];if(!proof)return null;
   const block=el('details','','region-trend-disclosure');
   block.id='byElectionPrintedVillageReturns';
