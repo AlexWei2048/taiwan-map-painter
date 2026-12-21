@@ -59,6 +59,13 @@ function evaluate(s,total,tasks,errors,review){
  if(Object.values(status).includes('conflict'))state='conflict';
  else if(expectedVillages&&Object.values(status).every(v=>v==='recorded'||v==='na'))state='recorded';
  else if(expectedVillages&&expectedVillages!==n)state='partial';
+ if(s.coverage?.status==='partial'&&/^yl873_(plains|mountain)_verified_partial_villages$/.test(s.coverageScope||'')&&state!=='conflict'){
+  state='partial';
+  status.votes=status.statistics='partial_verified';
+  status.roster='partial';
+  status.mapping='partial_verified';
+  for(const t of tasks)if(!t.fields.includes('remaining_village_scope'))t.fields.push('remaining_village_scope');
+ }
  if(validation||conflict)errors.push({file:s.file,issues:parent.issues,reason:'data conflict'});
  for(const t of tasks){
   if(!t.fields.includes('election_date_roster'))t.fields.push('election_date_roster','historical_divisions','station_mapping_review');

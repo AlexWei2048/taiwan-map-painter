@@ -156,6 +156,12 @@ function reconcile(s){
    const result=require('./council-reporting-taoyuan-790-audit.cjs').audit(readJSON,s,parent);
    return {checks:checks+result.checks,issues:[...issues,...result.issues]};
   }
+  if(s.year===2026&&s.office==='council'&&s.countyCode==='10009'&&s.coverageScope==='yl873_'+s.ballot+'_verified_partial_villages'){
+   const readJSON=file=>read(file,p=>JSON.parse(fs.readFileSync(p)));
+   const result=require('./council-reporting-yunlin-873-village-intake.cjs').audit(readJSON,s,parent);
+   const checkedIssues=issues.filter(i=>i.field!=='station_mapping_evidence'||!s.units.some(u=>u.id===i.scope));
+   return {checks:checks+result.checks,issues:[...checkedIssues,...result.issues]};
+  }
   if(s.year===2026&&s.office==='council'&&s.countyCode==='10002'&&['plains','mountain'].includes(s.ballot)){
    const readJSON=file=>read(file,p=>JSON.parse(fs.readFileSync(p)));
    const result=require('./council-reporting-yilan-807-intake-audit.cjs').audit(readJSON,s,parent);
