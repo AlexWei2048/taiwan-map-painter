@@ -1483,8 +1483,10 @@
     "date": "2022-11-18",
     "source": "assets/village-history/2022-11-18/10005.json",
     "initialMatches": 28,
-    "topologyVerified": false,
-    "exactElectionDayBoundary": false
+    "topologyVerified": true,
+    "exactElectionDayBoundary": false,
+    "validShapes": 28,
+    "positiveAreaOverlaps": 0
   },
   "completion": "candidate only; fetch pinned PDF bytes, independently reread, and screen historical reference topology before approval"
 }
