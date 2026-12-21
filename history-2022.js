@@ -319,12 +319,14 @@
    switchMode();render();
   }catch(error){if(requestId!==loadingPresidentialId)return;indicator.hidden=false;indicator.textContent=year+' 年立法机构民代结果载入失败：'+error.message;toast(indicator.textContent)}
  }
+ let provinceOriginal1994=null;
  async function activateProvince(){
   const requestId=++loadingPresidentialId,indicator=el('historyLoadStatus');indicator.hidden=false;indicator.textContent='正在载入1994年台湾省议员选举…';
   try{
    const [source,ready]=await Promise.all([HistoryProvincialCouncil.load(1994),snapshot()]);if(!ready)throw Error('历史工作台暂时不可用');
    if(requestId!==loadingPresidentialId||!active||el('historyOffice').value!=='provincial-council')return;
    const g=HistoryProvincialCouncil.geometry(source,data,norm,HistoryCore.mergePaths),shard=HistoryProvincialCouncil.workspaceSnapshot(source,norm);
+   provinceOriginal1994=source;
    db.legislative.length=0;dbIds.clear();addRows(shard.rows.filter(r=>r.electorate==='regional').map(r=>({...r,type:'legislative'})));
    legislativeMode=true;legislativeOffice='provincial-council';presidentialMode=false;legislativeYear=1994;kind='legislative';snapshotData=shard;
    legislativeGeometry=g.districts;legislativeAreaGeometry=g;legislativeBallot='regional';electorate='regional';scale=county?'district':'county';legislativeFocus='';townFocus='';candidateScope='top';selectedCandidate='';resultPage=0;metric='party';
@@ -1256,6 +1258,7 @@
  }
  function syncAssemblyExportLabels(forceRegular=false){const list=!forceRegular&&assemblyMode(),check=el('exportWinnerTable'),scope=el('exportCandidateScope');if(check?.nextSibling?.nodeType===3)check.nextSibling.textContent=list?'添加名单票表格':'添加候选人表格';if(scope){const label=scope.parentNode.firstChild;if(label?.nodeType===3)label.textContent=list?'名单票表格范围':'候选人范围';scope.options[0].textContent=list?'显示当前范围汇总':'仅显示当选人';scope.options[1].textContent=list?'显示全部地区明细':'显示全部候选人';}}
  function deactivate(){
+  el('historyKh94Minority')?.remove();
   villageLayerRequested=false;window.HistoryVillages?.deactivate();
   window.HistoryEarlyWorkspace?.close();
   syncAssemblyExportLabels(true);
@@ -1754,6 +1757,7 @@
   syncHistoryOptions(el('historyTownFocus'),[['所有乡镇市区',''],...options]);el('historyTownFocus').value=townFocus;
  }
  function syncHistoryControls(){
+  if(active&&el('historyNature')?.value==='regular'&&provinceMode()&&county==='高雄县'&&provinceOriginal1994)HistoryProvincialCouncil.mountKaohsiung1994LocalReporting(el('historyResultSection'),provinceOriginal1994,norm);else el('historyKh94Minority')?.remove();
   syncAssemblyExportLabels();
   if(el('historyWorkspaceTitle'))el('historyWorkspaceTitle').textContent='结果与统计';
   if(el('historyBoundaryNote')){
