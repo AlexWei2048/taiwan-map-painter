@@ -1160,3 +1160,20 @@ test('Beidou and Xinpi maps and Fuli table observe separate geography evidence',
  assert.equal(await fuli.locator('[data-reference-village]').count(),0);
  assert.deepEqual(errors,[]);
 });
+
+test('Taichung D5 2019 verified village map and turnout retain dated reference label', {timeout:105000}, async t=>{
+ const browser=await chromium.launch({headless:true});t.after(()=>browser.close());
+ const page=await browser.newPage({viewport:{width:1300,height:850}}),errors=[];page.on('pageerror',e=>errors.push(e.message));
+ await page.goto(base+'#/history/legislative/2019?nature=by-election&byContest='+encodeURIComponent('by:legislative:2019-01-27:台中市:5'));
+ const b=page.locator('#byElectionPrintedVillageReturns');await b.locator('summary').click();
+ const shape=b.locator('[data-reference-village="66000080013"]');await shape.waitFor();
+ assert.equal(await b.locator('[data-reference-village]').count(),78);
+ assert.equal(await b.getByRole('region',{name:'村里得票与投票统计',exact:true}).locator('tbody tr').count(),78);
+ assert.match(await b.textContent(),/2019 年 11 月 21 日版.*非投票日法定界线/s);
+ await shape.focus();await page.keyboard.press('Enter');
+ const detail=await b.locator('[data-by-village-detail]').textContent();
+ assert.match(detail,/廍子里/);assert.match(detail,/73 票.*697 票.*1,018 票/s);
+ await page.setViewportSize({width:390,height:850});
+ assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+ assert.deepEqual(errors,[]);
+});
