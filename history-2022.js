@@ -2109,7 +2109,13 @@
   if(rows.some(r=>r.tally_basis==='original_opening'))el('historyDialogMessage').append(' · 本层级沿用初次开票；当选标记依据正式选区结果');
   else if(rows.some(r=>r.tally_basis==='certified_recount'))el('historyDialogMessage').append(' · 重计票结果；当选标记依据正式选区结果');
   const recountLevel=!presidentialMode&&!legislativeMode&&kind==='mayor'&&!mayorTownView()&&f.name===f.county?'county':!presidentialMode&&!legislativeMode&&kind==='council'&&scale==='district'&&!councilTownView()?'district':'';
-  const recount=window.HistoryCEC2026Recount?.render(document,{id:'historyRecountDialog',anchor:el('historyDialogMessage'),snapshot:snapshotData,scope:{year:localYear,level:recountLevel,contestId:contest?.contest_id}});
+  // Modern county views have no local cycle contest. Match the same certified
+  // county/district from the displayed geometry without borrowing subarea results.
+  const recountContest=recountLevel&&(contest||snapshotData?.contests.find(c=>c.tally_basis==='certified_recount'&&c.county_name===f.county&&(
+   recountLevel==='county'?c.election_id==='2026-mayor':
+   c.election_id==='2026-council'&&HistoryCore.identity(c.electorate)===HistoryCore.identity(f.electorate)&&
+    (c.contest_id===district?.id||HistoryCore.districtNumber(c.district_name)===HistoryCore.districtNumber(f.name)))));
+  const recount=window.HistoryCEC2026Recount?.render(document,{id:'historyRecountDialog',anchor:el('historyDialogMessage'),snapshot:snapshotData,scope:{year:localYear,level:recountLevel,contestId:recountContest?.contest_id}});
   const court=window.HistoryJianshiRecount?.render(document,{id:'historyJianshiDialog',anchor:el('historyDialogMessage'),snapshot:snapshotData,scope:{year:actualYear,level:!presidentialMode&&!legislativeMode&&kind==='township'&&contest?.district_name===f.name?'town':'',contestId:contest?.contest_id}});
   if(recount&&rows.some(r=>r.tally_basis==='certified_recount'))el('historyDialogMessage').append(' · 主表采用中选会重行审定票数。');
    else if(recount||court)el('historyDialogMessage').append(' · 以下原结果表为投票日初次开票；重计见独立对照。');
