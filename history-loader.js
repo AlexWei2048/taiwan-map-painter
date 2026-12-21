@@ -152,8 +152,9 @@
  Object.assign(versions,{'history-by-election-core.js':'20261221-taoyuan-d2-legacy-labels1','history-by-election-ui.js':'20261221-taoyuan-d2-legacy-labels1','history-by-election.css':'20261220-oldtaichung-reference'});
  versions['history-coverage.js']='20261221-as91-initial-announcement-name';
  versions['history-early-seat-map.js']='20261221-yilan-assembly-1999-reference';
- Object.assign(versions,{'history-legislative.js':'20261221-island-2020-reference1','history-2022.js':'20261221-taoyuan-2020-reference2'});
+ Object.assign(versions,{'history-legislative.js':'20261221-taichung-central-reference1','history-2022.js':'20261221-taichung-central-reference1'});
  Object.assign(versions,{'history-villages.js':'20261221-yilan-807-reference1','history-village-core.js':'20261221-yilan-807-reference1'});
+ versions['history-coverage.js']='20261221-juguang-electorate-source1';
  function createHistoryLoader({loadStyle,loadScript,getView,getCandidates=()=>null,preloadScripts=()=>{},getByElectionCore=()=>null,fetchByElection=(url,options)=>globalThis.fetch(url,options)}){
   let pending=null,trendPending=null,candidatePending=null,byPending=null,byCorePending=null,byDataPending=null;
   function load(){

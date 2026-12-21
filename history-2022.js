@@ -1447,7 +1447,7 @@
   node.replaceChildren();node.hidden=!value;if(!value)return;
   const label=document.createElement('strong');label.textContent='选区范围：';node.append(label,mainlandTerms(value));
   if(legislativeMode&&legislativeYear===2020&&legislativeBallot==='regional'&&f.scopeEvidence?.documentNumber==='1083150480'&&value===f.scope){
-   const source=document.createElement('a');source.href=f.scopeEvidence.source+'#page=7';source.target='_blank';source.rel='noopener';
+   const source=document.createElement('a');source.href=f.scopeEvidence.source+'#page='+(Number.isInteger(f.scopeEvidence.pdfPage)?f.scopeEvidence.pdfPage:7);source.target='_blank';source.rel='noopener';
    source.textContent='2020年当届选区公告';node.append(' · ',source);
   }
   if(d?.scopeSource){

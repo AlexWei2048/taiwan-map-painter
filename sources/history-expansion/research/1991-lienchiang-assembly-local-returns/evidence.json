@@ -314,6 +314,13 @@
     "taskId": "159c53f3721271d143cb2155",
     "researchPR": 121,
     "heldTown": "莒光鄉",
-    "heldReason": "原页跨栏排字有歧义；不以316的县级差额填值。"
+    "heldReason": "原页跨栏排字有歧义；不以316的县级差额填值。",
+    "derivedArchiveJuguang": {
+      "method": "sum_of_two_as_printed_subarea_electorates",
+      "sourcePages": [45, 43],
+      "componentRows": [["西莒", 178], ["東莒", 138]],
+      "total": 316,
+      "officialTownTotalVerified": false
+    }
   }
 }
