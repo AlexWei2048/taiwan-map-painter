@@ -1,0 +1,284 @@
+{
+  "date": "2026-11-28",
+  "stationNotice": {
+    "article": "https://web.cec.gov.tw/ttec/article/63966",
+    "attachment": "https://web.cec.gov.tw/api/file/3b6c9596-ff9a-4d9f-8167-39b17f5b2e8d.pdf",
+    "sha256": "bb039cbd624cb4ae108eda7adde0fb4c7a13378860c85b5aaadb345fc25bf610"
+  },
+  "lateVoterNotice": {
+    "source": "https://web.cec.gov.tw/ttec/article/66217",
+    "sha256": "f11a38d59d551b48e9b0a148c51c7f7465f0b75a7c8c5ba1ea9605e0a4346a9a",
+    "grain": "county and township, not village; not used to infer village counts"
+  },
+  "resultWorkbook": {
+    "sha256": "6c13e69e43e10e5134ffd435e9a6ca612c752c8ff1c827fd6b03d07feb23d22c",
+    "archiveSha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d",
+    "archive": "https://vote.cec.gov.tw/home/assets/all.zip"
+  },
+  "scopeOnlyMap": true,
+  "ballots": {
+    "plains": [
+      {
+        "unitId": "2026-11-28:council:10014:08:卑南鄉:美農村",
+        "code": "10014040007",
+        "displayName": "美农村",
+        "noticePage": 6,
+        "onlyOneVillage": true,
+        "generalNeighborhoods": [
+          "1-6",
+          "7-17",
+          "18-26"
+        ],
+        "mountainStationNoteByVillageOnly": "7-26",
+        "district": 8,
+        "rows": [
+          {
+            "row": 9,
+            "station": "0120",
+            "votes": [
+              0,
+              1
+            ],
+            "stats": {
+              "registered_voters": 4,
+              "ballots_cast": 1,
+              "valid_votes": 1,
+              "invalid_votes": 0
+            }
+          },
+          {
+            "row": 10,
+            "station": "0121",
+            "votes": [
+              21,
+              11
+            ],
+            "stats": {
+              "registered_voters": 58,
+              "ballots_cast": 32,
+              "valid_votes": 32,
+              "invalid_votes": 0
+            }
+          },
+          {
+            "row": 11,
+            "station": "0122",
+            "votes": [
+              14,
+              2
+            ],
+            "stats": {
+              "registered_voters": 28,
+              "ballots_cast": 19,
+              "valid_votes": 16,
+              "invalid_votes": 3
+            }
+          }
+        ]
+      },
+      {
+        "unitId": "2026-11-28:council:10014:11:東河鄉:北源村",
+        "code": "10014070001",
+        "displayName": "北源村",
+        "noticePage": 8,
+        "onlyOneVillage": true,
+        "generalNeighborhoods": [
+          "1-16",
+          "17-27,29",
+          "28,30-47"
+        ],
+        "mountainStationNoteByVillageOnly": "17-47",
+        "district": 11,
+        "rows": [
+          {
+            "row": 32,
+            "station": "0169",
+            "votes": [
+              39,
+              91,
+              32
+            ],
+            "stats": {
+              "registered_voters": 302,
+              "ballots_cast": 167,
+              "valid_votes": 162,
+              "invalid_votes": 5
+            }
+          },
+          {
+            "row": 33,
+            "station": "0170",
+            "votes": [
+              7,
+              47,
+              19
+            ],
+            "stats": {
+              "registered_voters": 163,
+              "ballots_cast": 79,
+              "valid_votes": 73,
+              "invalid_votes": 6
+            }
+          },
+          {
+            "row": 34,
+            "station": "0171",
+            "votes": [
+              3,
+              39,
+              16
+            ],
+            "stats": {
+              "registered_voters": 146,
+              "ballots_cast": 60,
+              "valid_votes": 58,
+              "invalid_votes": 2
+            }
+          }
+        ]
+      }
+    ],
+    "mountain": [
+      {
+        "unitId": "2026-11-28:council:10014:12:卑南鄉:美農村",
+        "code": "10014040007",
+        "displayName": "美农村",
+        "noticePage": 6,
+        "onlyOneVillage": true,
+        "generalNeighborhoods": [
+          "1-6",
+          "7-17",
+          "18-26"
+        ],
+        "mountainStationNoteByVillageOnly": "7-26",
+        "district": 12,
+        "rows": [
+          {
+            "row": 27,
+            "station": "0120",
+            "votes": [
+              1,
+              1
+            ],
+            "stats": {
+              "registered_voters": 4,
+              "ballots_cast": 2,
+              "valid_votes": 2,
+              "invalid_votes": 0
+            }
+          },
+          {
+            "row": 28,
+            "station": "0121",
+            "votes": [
+              0,
+              0
+            ],
+            "stats": {
+              "registered_voters": 0,
+              "ballots_cast": 0,
+              "valid_votes": 0,
+              "invalid_votes": 0
+            }
+          },
+          {
+            "row": 29,
+            "station": "0122",
+            "votes": [
+              0,
+              0
+            ],
+            "stats": {
+              "registered_voters": 0,
+              "ballots_cast": 0,
+              "valid_votes": 0,
+              "invalid_votes": 0
+            }
+          }
+        ]
+      },
+      {
+        "unitId": "2026-11-28:council:10014:12:東河鄉:北源村",
+        "code": "10014070001",
+        "displayName": "北源村",
+        "noticePage": 8,
+        "onlyOneVillage": true,
+        "generalNeighborhoods": [
+          "1-16",
+          "17-27,29",
+          "28,30-47"
+        ],
+        "mountainStationNoteByVillageOnly": "17-47",
+        "district": 12,
+        "rows": [
+          {
+            "row": 55,
+            "station": "0169",
+            "votes": [
+              0,
+              1
+            ],
+            "stats": {
+              "registered_voters": 2,
+              "ballots_cast": 1,
+              "valid_votes": 1,
+              "invalid_votes": 0
+            }
+          },
+          {
+            "row": 56,
+            "station": "0170",
+            "votes": [
+              3,
+              1
+            ],
+            "stats": {
+              "registered_voters": 4,
+              "ballots_cast": 4,
+              "valid_votes": 4,
+              "invalid_votes": 0
+            }
+          },
+          {
+            "row": 57,
+            "station": "0171",
+            "votes": [
+              0,
+              0
+            ],
+            "stats": {
+              "registered_voters": 0,
+              "ballots_cast": 0,
+              "valid_votes": 0,
+              "invalid_votes": 0
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "geometry": {
+    "sourceSha256": "892e12fb56b081fb5463f5c13a6b67ee48d658250b9b877250a5f809bcd9023d",
+    "shapeFileSha256": "370de560cd9d43e8f3b9c199104d7ee8d12bb3b39cc4e40ecd879f48113602eb",
+    "version": "2026-11-26",
+    "exactElectionDayBoundary": false,
+    "geometries": {
+      "10014040007": {
+        "name": "美農村",
+        "townCode": "10014040",
+        "sourceValid": true,
+        "renderValid": true,
+        "rawPositiveAreaNeighbors": [],
+        "sameCountyPixelPositiveAreaNeighbors": []
+      },
+      "10014070001": {
+        "name": "北源村",
+        "townCode": "10014070",
+        "sourceValid": true,
+        "renderValid": true,
+        "rawPositiveAreaNeighbors": [],
+        "sameCountyPixelPositiveAreaNeighbors": []
+      }
+    }
+  }
+}
