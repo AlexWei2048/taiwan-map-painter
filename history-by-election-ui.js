@@ -154,6 +154,7 @@
       if(visual.length){
        const panel=drawVillageReference(visual,contest.candidates,reference,contest.id);
        note.firstChild.textContent='官方原表村里统计。当前范围 '+fmt(rows.length)+' 个村里；下图为历史参考，不是投票日法定边界。'+(reference.withheldTown&&!town?' 仅为 '+fmt(visual.length)+' 个村里着色；'+n(reference.withheldTown)+'的票表在下方保留，历史范围待核，不着色。':'');
+       if(reference.partialCoverage)note.firstChild.textContent='部分村里结果。当前范围 '+fmt(rows.length)+' 个已核独立村里；下图为历史参考，不是投票日法定边界。没有独立票表的范围不着色，不推算票数。';
        if(reference.combinedOnlyTown){
         const limited=!town||n(town.name)===n(reference.combinedOnlyTown);
         note.firstChild.textContent='部分村里结果。当前范围 '+fmt(rows.length)+' 个村里；下图为历史参考，不是投票日法定边界。'+(limited?' '+n(reference.combinedOnlyTown)+'的'+reference.combinedOnlyVillages.map(n).join('、')+'有原表合报，分别的完整票数未核实，不着色。':'');

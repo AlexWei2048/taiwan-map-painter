@@ -985,3 +985,24 @@ test('1999 Yilan Assembly by-election uses six selectable historical township re
  assert.match(await p.locator('#historyCoverageDetail').innerText(),/几何为历史行政区重建参考/);
  assert.deepEqual(errors,[]);
 });
+
+test('Official Taoyuan 2010 D2 colors 93 coded historical references without changing results', {timeout:85000}, async t=>{
+ const browser=await chromium.launch({headless:true});t.after(()=>browser.close());
+ const page=await browser.newPage({viewport:{width:1300,height:850}}), errors=[];page.on('pageerror',e=>errors.push(e.message));
+ const id='by:legislative:2010-01-09:桃園县:2';
+ await page.goto(base+'#/history/legislative/2010?level=district&nature=by-election&byContest='+encodeURIComponent(id));
+ const block=page.locator('#byElectionPrintedVillageReturns');
+ await block.locator('summary').click();
+ const shapes=block.locator('[data-reference-village]');
+ await shapes.nth(92).waitFor();
+ assert.equal(await shapes.count(),93);
+ assert.equal(await block.locator('tbody tr').count(),93);
+ assert.match(await block.textContent(),/部分村里结果.*93.*不是投票日法定边界/);
+ assert.match(await block.textContent(),/2011 年 12 月版.*非投票日法定界线/);
+ await shapes.first().focus();await page.keyboard.press('Enter');
+ assert.match(await block.locator('[data-by-village-detail]').textContent(),/选举人数.*有效票/);
+ await page.setViewportSize({width:390,height:850});
+ assert.equal(await shapes.count(),93);
+ assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+ assert.deepEqual(errors,[]);
+});
