@@ -81,7 +81,9 @@
   });
   for(const [k,count] of tallies){const li=el('li'),swatch=el('span');swatch.style.backgroundColor=colorFor(k);swatch.setAttribute('aria-hidden','true');li.append(swatch,el('span',labelFor(k)+'：'+fmt(count)+' 里'));legend.append(li)}
   const source=el('p','历史参考边界 '+reference.version+'。仅供定位，非投票日法定界线。色彩表示村里领先，不代表正式当选。','data-help');
-  source.append(' 图资：',official(reference.sourceLabel||'内政部地政司',reference.sourceUrl||'https://data.gov.tw/dataset/130549'),'；Kaz9487/tw-election-atlas 简化转制，',official('政府资料开放授权条款第1版','https://data.gov.tw/license'),'。');
+  if(reference.sourceUrl==='https://github.com/g0v/twgeojson/blob/85212c5cff73b706730e624024120b134c15f861/json/twVillage1982.topo.json'){
+   source.append(' 图资：',link('运研所旧制村里图（g0v 开放镜像）',reference.sourceUrl),'。');
+  }else source.append(' 图资：',official(reference.sourceLabel||'内政部地政司',reference.sourceUrl||'https://data.gov.tw/dataset/130549'),'；Kaz9487/tw-election-atlas 简化转制，',official('政府资料开放授权条款第1版','https://data.gov.tw/license'),'。');
   wrap.append(el('h3','村里得票参考地图'),source,mapGroup,legend,detail);return wrap;
  }
  function printedVillageTable(contest,town){
@@ -177,7 +179,7 @@
       if(!block.isConnected)return;
       if(visual.length){
        const panel=drawVillageReference(visual,contest.candidates,reference,contest.id);
-       note.firstChild.textContent='官方原表村里统计。当前范围 '+fmt(rows.length)+' 个村里；下图为历史参考，不是投票日法定边界。'+(reference.withheldTown&&!town?' 仅为 '+fmt(visual.length)+' 个村里着色；'+n(reference.withheldTown)+'的票表在下方保留，历史范围待核，不着色。':'');
+       note.firstChild.textContent=(proof.workbook?'按当届官方工作簿及村里名录汇总。':'官方原表村里统计。')+'当前范围 '+fmt(rows.length)+' 个村里；下图为历史参考，不是投票日法定边界。'+(reference.withheldTown&&!town?' 仅为 '+fmt(visual.length)+' 个村里着色；'+n(reference.withheldTown)+'的票表在下方保留，历史范围待核，不着色。':'');
        if(reference.partialCoverage)note.firstChild.textContent='部分村里结果。当前范围 '+fmt(rows.length)+' 个已核独立村里；下图为历史参考，不是投票日法定边界。没有独立票表的范围不着色，不推算票数。';
        if(reference.combinedOnlyTown){
         const limited=!town||n(town.name)===n(reference.combinedOnlyTown);
