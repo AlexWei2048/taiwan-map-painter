@@ -1,0 +1,22 @@
+{
+  "contest": "2018-11-24 Pingtung county mayor",
+  "source": "https://web.cec.gov.tw/api/file/1a8a40a5-7a5a-41aa-ae91-07353fb95d93.pdf#page=1",
+  "pages": [
+    1,
+    25
+  ],
+  "sourceSha256": "094bd18e20482eeb8a017b98952efa69e2cd88ebe109866981bc79dbdb19b46d",
+  "rows": 463,
+  "originalStationScopeWitnesses": 689,
+  "voteCells": 1389,
+  "turnoutFields": 1852,
+  "formalCountyTownComparisons": 238,
+  "allComparedExact": true,
+  "method": "Read explicit printed villages from Form 3-1, not polling place addresses. No allocations. CEC electronic village subtotals match independently of the printed-row extraction.",
+  "historicalBoundary": {
+    "scope": "No map claim. 2019 reference map covers 461/463 identities, excluding 瑪家鄉 三和村、排灣村",
+    "officialSubsequentCorrection": "https://www.nlsc.gov.tw/NLSC_Content.aspx?n=1742&s=214388",
+    "scopeLimit": "三和村飛地/重疊 noted by official data provider https://data.gov.tw/dataset/7441. No use of later corrected boundaries as election-day data."
+  },
+  "release": "candidate only; not in current Yilan release"
+}
