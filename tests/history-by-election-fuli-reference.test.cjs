@@ -1,0 +1,23 @@
+'use strict';
+const test=require('node:test'),a=require('node:assert/strict'),fs=require('node:fs'),crypto=require('node:crypto'),C=require('../history-by-election-core.js');
+const read=p=>JSON.parse(fs.readFileSync(p,'utf8'));
+const id='by:township:2023-06-18:花蓮县:富里鄉';
+const official='assets/historical-by-election-returns/2023-06-18-fuli-verified-village-results.json';
+const proof='reports/research-handoffs/20261221-fuli-village-reference.json';
+const sha=p=>crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');
+test('Fuli 2023 permits 13 exact-code matches only against the dated reference',()=>{
+ const d=read(official),m=C.villageReference(id),p=read(proof);
+ a.ok(m);a.equal(d.mapRenderable,false);a.equal(p.reference.exactElectionDayBoundary,false);
+ a.equal(m.version,'2022 年 11 月 18 日版');a.equal(m.sha256,sha(m.file));a.equal(p.reference.returnsSha256,sha(official));
+ const shape=read(m.file),original=read(p.reference.source).filter(r=>r.townId==='10015100').sort((a,b)=>a.id.localeCompare(b.id));
+ a.deepEqual(shape,original.map(x=>({...x,town:'富里鄉'})));
+ const rows=C.villageReferenceRows(d,shape);
+ a.equal(rows.length,13);a.ok(rows.every(x=>x.shape.id===x.unit.villageOfficialCode));
+ a.deepEqual(d.ballotOrder.map((_,i)=>rows.reduce((s,x)=>s+x.unit.ballotVotes[i],0)),[139,1174,1962,464]);
+ a.deepEqual(['electorate','ballots','valid','invalid'].map(k=>rows.reduce((s,x)=>s+x.unit.turnout[k],0)),[8431,3790,3739,51]);
+ const wrong=structuredClone(d);wrong.units[0].villageOfficialCode=wrong.units[1].villageOfficialCode;
+ a.equal(C.villageReferenceRows(wrong,shape),null);
+ a.equal(C.villageReferenceRows({...d,date:'2023-06-19'},shape),null);
+ a.equal(C.villageReferenceRows(d,[...shape.slice(1),shape[1]]),null);
+ a.equal(C.villageReferenceRows({...d,mapRenderable:true},shape),null);
+});
