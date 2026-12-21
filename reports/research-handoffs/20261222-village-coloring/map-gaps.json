@@ -1,0 +1,1510 @@
+{
+  "schemaVersion": 1,
+  "scope": "published regular village-return shards plus by-election reference report; not all map tiers",
+  "proposalDeltas": "13 reviewed 2022 labels included in local totals; do not treat as online before CI/deploy",
+  "regular": {
+    "totals": {
+      "entries": 327,
+      "zero": 9,
+      "partial": 29,
+      "fully": 287,
+      "all": 97118,
+      "returned": 94326
+    },
+    "entireMissing": [
+      {
+        "dataset": "2018-mayor-regional",
+        "county": "澎湖县",
+        "date": "2018-11-24",
+        "units": 96,
+        "matched": 0,
+        "remaining": 96,
+        "selectedGeometry": "boundary_pending"
+      },
+      {
+        "dataset": "2018-mayor-regional",
+        "county": "金门县",
+        "date": "2018-11-24",
+        "units": 37,
+        "matched": 0,
+        "remaining": 37,
+        "selectedGeometry": "boundary_pending"
+      },
+      {
+        "dataset": "2018-mayor-regional",
+        "county": "连江县",
+        "date": "2018-11-24",
+        "units": 1,
+        "matched": 0,
+        "remaining": 1,
+        "selectedGeometry": "boundary_pending"
+      },
+      {
+        "dataset": "2018-mayor-regional",
+        "county": "新竹县",
+        "date": "2018-11-24",
+        "units": 192,
+        "matched": 0,
+        "remaining": 192,
+        "selectedGeometry": "boundary_pending"
+      },
+      {
+        "dataset": "2018-mayor-regional",
+        "county": "宜兰县",
+        "date": "2018-11-24",
+        "units": 233,
+        "matched": 0,
+        "remaining": 233,
+        "selectedGeometry": "boundary_pending"
+      },
+      {
+        "dataset": "2018-mayor-regional",
+        "county": "屏东县",
+        "date": "2018-11-24",
+        "units": 463,
+        "matched": 0,
+        "remaining": 463,
+        "selectedGeometry": "boundary_pending"
+      },
+      {
+        "dataset": "2018-mayor-regional",
+        "county": "新北市",
+        "date": "2018-11-24",
+        "units": 1032,
+        "matched": 0,
+        "remaining": 1032,
+        "selectedGeometry": "boundary_pending"
+      },
+      {
+        "dataset": "2018-mayor-regional",
+        "county": "台北市",
+        "date": "2018-11-24",
+        "units": 456,
+        "matched": 0,
+        "remaining": 456,
+        "selectedGeometry": "boundary_pending"
+      },
+      {
+        "dataset": "2018-mayor-regional",
+        "county": "花莲县",
+        "date": "2018-11-24",
+        "units": 176,
+        "matched": 0,
+        "remaining": 176,
+        "selectedGeometry": "boundary_pending"
+      }
+    ],
+    "partiallyMissing": [
+      {
+        "dataset": "2026-council-mountain",
+        "county": "宜兰县",
+        "date": "2026-11-28",
+        "units": 109,
+        "matched": 95,
+        "remaining": 14,
+        "selectedGeometry": "current_reference"
+      },
+      {
+        "dataset": "2026-council-mountain",
+        "county": "台东县",
+        "date": "2026-11-28",
+        "units": 139,
+        "matched": 119,
+        "remaining": 20,
+        "selectedGeometry": "current_reference"
+      },
+      {
+        "dataset": "2026-council-plains",
+        "county": "宜兰县",
+        "date": "2026-11-28",
+        "units": 123,
+        "matched": 111,
+        "remaining": 12,
+        "selectedGeometry": "current_reference"
+      },
+      {
+        "dataset": "2026-council-plains",
+        "county": "台东县",
+        "date": "2026-11-28",
+        "units": 139,
+        "matched": 119,
+        "remaining": 20,
+        "selectedGeometry": "current_reference"
+      },
+      {
+        "dataset": "2026-council-regional",
+        "county": "屏东县",
+        "date": "2026-11-28",
+        "units": 443,
+        "matched": 442,
+        "remaining": 1,
+        "selectedGeometry": "current_reference"
+      },
+      {
+        "dataset": "2026-mayor-regional",
+        "county": "屏东县",
+        "date": "2026-11-28",
+        "units": 443,
+        "matched": 442,
+        "remaining": 1,
+        "selectedGeometry": "current_reference"
+      },
+      {
+        "dataset": "2026-township-regional",
+        "county": "屏东县",
+        "date": "2026-11-28",
+        "units": 443,
+        "matched": 442,
+        "remaining": 1,
+        "selectedGeometry": "current_reference"
+      },
+      {
+        "dataset": "2024-legislative-mountain",
+        "county": "屏东县",
+        "date": "2024-01-13",
+        "units": 443,
+        "matched": 442,
+        "remaining": 1,
+        "selectedGeometry": "historical_reference"
+      },
+      {
+        "dataset": "2024-legislative-party",
+        "county": "屏东县",
+        "date": "2024-01-13",
+        "units": 443,
+        "matched": 442,
+        "remaining": 1,
+        "selectedGeometry": "historical_reference"
+      },
+      {
+        "dataset": "2024-legislative-plains",
+        "county": "屏东县",
+        "date": "2024-01-13",
+        "units": 443,
+        "matched": 442,
+        "remaining": 1,
+        "selectedGeometry": "historical_reference"
+      },
+      {
+        "dataset": "2024-legislative-regional",
+        "county": "屏东县",
+        "date": "2024-01-13",
+        "units": 443,
+        "matched": 442,
+        "remaining": 1,
+        "selectedGeometry": "historical_reference"
+      },
+      {
+        "dataset": "2024-president-regional",
+        "county": "屏东县",
+        "date": "2024-01-13",
+        "units": 443,
+        "matched": 442,
+        "remaining": 1,
+        "selectedGeometry": "historical_reference"
+      },
+      {
+        "dataset": "2022-mayor-regional",
+        "county": "屏东县",
+        "date": "2022-11-26",
+        "units": 443,
+        "matched": 442,
+        "remaining": 1,
+        "selectedGeometry": "historical_reference"
+      },
+      {
+        "dataset": "2022-township-regional",
+        "county": "屏东县",
+        "date": "2022-11-26",
+        "units": 443,
+        "matched": 442,
+        "remaining": 1,
+        "selectedGeometry": "historical_reference"
+      },
+      {
+        "dataset": "2020-president-regional",
+        "county": "屏东县",
+        "date": "2020-01-11",
+        "units": 441,
+        "matched": 439,
+        "remaining": 2,
+        "selectedGeometry": "historical_reference"
+      },
+      {
+        "dataset": "2016-president-regional",
+        "county": "南投县",
+        "date": "2016-01-16",
+        "units": 262,
+        "matched": 257,
+        "remaining": 5,
+        "selectedGeometry": "historical_reference"
+      },
+      {
+        "dataset": "2016-president-regional",
+        "county": "屏东县",
+        "date": "2016-01-16",
+        "units": 440,
+        "matched": 438,
+        "remaining": 2,
+        "selectedGeometry": "historical_reference"
+      },
+      {
+        "dataset": "2016-president-regional",
+        "county": "花莲县",
+        "date": "2016-01-16",
+        "units": 175,
+        "matched": 174,
+        "remaining": 1,
+        "selectedGeometry": "historical_reference"
+      },
+      {
+        "dataset": "2016-president-regional",
+        "county": "澎湖县",
+        "date": "2016-01-16",
+        "units": 96,
+        "matched": 94,
+        "remaining": 2,
+        "selectedGeometry": "historical_reference"
+      },
+      {
+        "dataset": "2016-president-regional",
+        "county": "基隆市",
+        "date": "2016-01-16",
+        "units": 157,
+        "matched": 156,
+        "remaining": 1,
+        "selectedGeometry": "historical_reference"
+      },
+      {
+        "dataset": "2016-president-regional",
+        "county": "台北市",
+        "date": "2016-01-16",
+        "units": 456,
+        "matched": 454,
+        "remaining": 2,
+        "selectedGeometry": "historical_reference"
+      },
+      {
+        "dataset": "2016-president-regional",
+        "county": "新北市",
+        "date": "2016-01-16",
+        "units": 1032,
+        "matched": 1028,
+        "remaining": 4,
+        "selectedGeometry": "historical_reference"
+      },
+      {
+        "dataset": "2016-president-regional",
+        "county": "台中市",
+        "date": "2016-01-16",
+        "units": 625,
+        "matched": 623,
+        "remaining": 2,
+        "selectedGeometry": "historical_reference"
+      },
+      {
+        "dataset": "2016-president-regional",
+        "county": "台南市",
+        "date": "2016-01-16",
+        "units": 750,
+        "matched": 748,
+        "remaining": 2,
+        "selectedGeometry": "historical_reference"
+      },
+      {
+        "dataset": "2016-president-regional",
+        "county": "桃园市",
+        "date": "2016-01-16",
+        "units": 495,
+        "matched": 494,
+        "remaining": 1,
+        "selectedGeometry": "historical_reference"
+      },
+      {
+        "dataset": "2014-mayor-regional",
+        "county": "花莲县",
+        "date": "2014-11-29",
+        "units": 177,
+        "matched": 176,
+        "remaining": 1,
+        "selectedGeometry": "historical_reference"
+      },
+      {
+        "dataset": "2016-legislative-party",
+        "county": "澎湖县",
+        "date": "2016-01-16",
+        "units": 96,
+        "matched": 94,
+        "remaining": 2,
+        "selectedGeometry": "historical_reference"
+      },
+      {
+        "dataset": "2016-legislative-party",
+        "county": "花莲县",
+        "date": "2016-01-16",
+        "units": 175,
+        "matched": 174,
+        "remaining": 1,
+        "selectedGeometry": "historical_reference"
+      },
+      {
+        "dataset": "2016-legislative-regional",
+        "county": "澎湖县",
+        "date": "2016-01-16",
+        "units": 96,
+        "matched": 94,
+        "remaining": 2,
+        "selectedGeometry": "historical_reference"
+      }
+    ],
+    "wholeVillageUnmatchedUnitsInPartialScopes": [
+      {
+        "dataset": "2026-council-mountain",
+        "county": "宜兰县",
+        "id": "2026-11-28:council:10002:12:大同鄉:南山村",
+        "town": "大同乡",
+        "officialName": "南山村",
+        "sourceCode": null,
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2026-council-mountain",
+        "county": "宜兰县",
+        "id": "2026-11-28:council:10002:12:大同鄉:太平村",
+        "town": "大同乡",
+        "officialName": "太平村",
+        "sourceCode": null,
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2026-council-mountain",
+        "county": "宜兰县",
+        "id": "2026-11-28:council:10002:12:大同鄉:崙埤村",
+        "town": "大同乡",
+        "officialName": "崙埤村",
+        "sourceCode": null,
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2026-council-mountain",
+        "county": "宜兰县",
+        "id": "2026-11-28:council:10002:12:大同鄉:松羅村",
+        "town": "大同乡",
+        "officialName": "松羅村",
+        "sourceCode": null,
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2026-council-mountain",
+        "county": "宜兰县",
+        "id": "2026-11-28:council:10002:12:大同鄉:英士村",
+        "town": "大同乡",
+        "officialName": "英士村",
+        "sourceCode": null,
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2026-council-mountain",
+        "county": "宜兰县",
+        "id": "2026-11-28:council:10002:12:大同鄉:茂安村",
+        "town": "大同乡",
+        "officialName": "茂安村",
+        "sourceCode": null,
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2026-council-mountain",
+        "county": "宜兰县",
+        "id": "2026-11-28:council:10002:12:礁溪鄉:二結村",
+        "town": "礁溪乡",
+        "officialName": "二結村",
+        "sourceCode": null,
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2026-council-mountain",
+        "county": "宜兰县",
+        "id": "2026-11-28:council:10002:12:礁溪鄉:匏崙村",
+        "town": "礁溪乡",
+        "officialName": "匏崙村",
+        "sourceCode": null,
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2026-council-mountain",
+        "county": "宜兰县",
+        "id": "2026-11-28:council:10002:12:礁溪鄉:林美村",
+        "town": "礁溪乡",
+        "officialName": "林美村",
+        "sourceCode": null,
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2026-council-mountain",
+        "county": "宜兰县",
+        "id": "2026-11-28:council:10002:12:頭城鎮:二城里",
+        "town": "头城镇",
+        "officialName": "二城里",
+        "sourceCode": null,
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2026-council-mountain",
+        "county": "宜兰县",
+        "id": "2026-11-28:council:10002:12:頭城鎮:外澳里",
+        "town": "头城镇",
+        "officialName": "外澳里",
+        "sourceCode": null,
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2026-council-mountain",
+        "county": "宜兰县",
+        "id": "2026-11-28:council:10002:12:頭城鎮:大溪里",
+        "town": "头城镇",
+        "officialName": "大溪里",
+        "sourceCode": null,
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2026-council-mountain",
+        "county": "宜兰县",
+        "id": "2026-11-28:council:10002:12:頭城鎮:大里里",
+        "town": "头城镇",
+        "officialName": "大里里",
+        "sourceCode": null,
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2026-council-mountain",
+        "county": "宜兰县",
+        "id": "2026-11-28:council:10002:12:頭城鎮:更新里",
+        "town": "头城镇",
+        "officialName": "更新里",
+        "sourceCode": null,
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2026-council-mountain",
+        "county": "台东县",
+        "id": "2026-11-28:council:10014:12:卑南鄉:美農村",
+        "town": "卑南乡",
+        "officialName": "美農村",
+        "sourceCode": null,
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2026-council-mountain",
+        "county": "台东县",
+        "id": "2026-11-28:council:10014:12:延平鄉:紅葉村",
+        "town": "延平乡",
+        "officialName": "紅葉村",
+        "sourceCode": null,
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2026-council-mountain",
+        "county": "台东县",
+        "id": "2026-11-28:council:10014:12:成功鎮:三仙里",
+        "town": "成功镇",
+        "officialName": "三仙里",
+        "sourceCode": null,
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2026-council-mountain",
+        "county": "台东县",
+        "id": "2026-11-28:council:10014:12:成功鎮:三民里",
+        "town": "成功镇",
+        "officialName": "三民里",
+        "sourceCode": null,
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2026-council-mountain",
+        "county": "台东县",
+        "id": "2026-11-28:council:10014:12:成功鎮:博愛里",
+        "town": "成功镇",
+        "officialName": "博愛里",
+        "sourceCode": null,
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2026-council-mountain",
+        "county": "台东县",
+        "id": "2026-11-28:council:10014:12:成功鎮:忠孝里",
+        "town": "成功镇",
+        "officialName": "忠孝里",
+        "sourceCode": null,
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2026-council-mountain",
+        "county": "台东县",
+        "id": "2026-11-28:council:10014:12:東河鄉:北源村",
+        "town": "东河乡",
+        "officialName": "北源村",
+        "sourceCode": null,
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2026-council-mountain",
+        "county": "台东县",
+        "id": "2026-11-28:council:10014:12:長濱鄉:三間村",
+        "town": "长滨乡",
+        "officialName": "三間村",
+        "sourceCode": null,
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2026-council-mountain",
+        "county": "台东县",
+        "id": "2026-11-28:council:10014:12:長濱鄉:樟原村",
+        "town": "长滨乡",
+        "officialName": "樟原村",
+        "sourceCode": null,
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2026-council-mountain",
+        "county": "台东县",
+        "id": "2026-11-28:council:10014:12:長濱鄉:竹湖村",
+        "town": "长滨乡",
+        "officialName": "竹湖村",
+        "sourceCode": null,
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2026-council-mountain",
+        "county": "台东县",
+        "id": "2026-11-28:council:10014:13:池上鄉:大坡村",
+        "town": "池上乡",
+        "officialName": "大坡村",
+        "sourceCode": null,
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2026-council-mountain",
+        "county": "台东县",
+        "id": "2026-11-28:council:10014:13:池上鄉:慶豐村",
+        "town": "池上乡",
+        "officialName": "慶豐村",
+        "sourceCode": null,
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2026-council-mountain",
+        "county": "台东县",
+        "id": "2026-11-28:council:10014:13:海端鄉:利稻村",
+        "town": "海端乡",
+        "officialName": "利稻村",
+        "sourceCode": null,
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2026-council-mountain",
+        "county": "台东县",
+        "id": "2026-11-28:council:10014:13:海端鄉:加拿村",
+        "town": "海端乡",
+        "officialName": "加拿村",
+        "sourceCode": null,
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2026-council-mountain",
+        "county": "台东县",
+        "id": "2026-11-28:council:10014:13:海端鄉:霧鹿村",
+        "town": "海端乡",
+        "officialName": "霧鹿村",
+        "sourceCode": null,
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2026-council-mountain",
+        "county": "台东县",
+        "id": "2026-11-28:council:10014:14:太麻里鄉:三和村",
+        "town": "太麻里乡",
+        "officialName": "三和村",
+        "sourceCode": null,
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2026-council-mountain",
+        "county": "台东县",
+        "id": "2026-11-28:council:10014:14:太麻里鄉:北里村",
+        "town": "太麻里乡",
+        "officialName": "北里村",
+        "sourceCode": null,
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2026-council-mountain",
+        "county": "台东县",
+        "id": "2026-11-28:council:10014:14:太麻里鄉:華源村",
+        "town": "太麻里乡",
+        "officialName": "華源村",
+        "sourceCode": null,
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2026-council-mountain",
+        "county": "台东县",
+        "id": "2026-11-28:council:10014:14:金峰鄉:嘉蘭村",
+        "town": "金峰乡",
+        "officialName": "嘉蘭村",
+        "sourceCode": null,
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2026-council-mountain",
+        "county": "台东县",
+        "id": "2026-11-28:council:10014:14:金峰鄉:新興村",
+        "town": "金峰乡",
+        "officialName": "新興村",
+        "sourceCode": null,
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2026-council-plains",
+        "county": "宜兰县",
+        "id": "2026-11-28:council:10002:11:員山鄉:中華村",
+        "town": "员山乡",
+        "officialName": "中華村",
+        "sourceCode": null,
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2026-council-plains",
+        "county": "宜兰县",
+        "id": "2026-11-28:council:10002:11:大同鄉:南山村",
+        "town": "大同乡",
+        "officialName": "南山村",
+        "sourceCode": null,
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2026-council-plains",
+        "county": "宜兰县",
+        "id": "2026-11-28:council:10002:11:大同鄉:太平村",
+        "town": "大同乡",
+        "officialName": "太平村",
+        "sourceCode": null,
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2026-council-plains",
+        "county": "宜兰县",
+        "id": "2026-11-28:council:10002:11:大同鄉:崙埤村",
+        "town": "大同乡",
+        "officialName": "崙埤村",
+        "sourceCode": null,
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2026-council-plains",
+        "county": "宜兰县",
+        "id": "2026-11-28:council:10002:11:大同鄉:松羅村",
+        "town": "大同乡",
+        "officialName": "松羅村",
+        "sourceCode": null,
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2026-council-plains",
+        "county": "宜兰县",
+        "id": "2026-11-28:council:10002:11:大同鄉:英士村",
+        "town": "大同乡",
+        "officialName": "英士村",
+        "sourceCode": null,
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2026-council-plains",
+        "county": "宜兰县",
+        "id": "2026-11-28:council:10002:11:大同鄉:茂安村",
+        "town": "大同乡",
+        "officialName": "茂安村",
+        "sourceCode": null,
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2026-council-plains",
+        "county": "宜兰县",
+        "id": "2026-11-28:council:10002:11:頭城鎮:二城里",
+        "town": "头城镇",
+        "officialName": "二城里",
+        "sourceCode": null,
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2026-council-plains",
+        "county": "宜兰县",
+        "id": "2026-11-28:council:10002:11:頭城鎮:外澳里",
+        "town": "头城镇",
+        "officialName": "外澳里",
+        "sourceCode": null,
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2026-council-plains",
+        "county": "宜兰县",
+        "id": "2026-11-28:council:10002:11:頭城鎮:大溪里",
+        "town": "头城镇",
+        "officialName": "大溪里",
+        "sourceCode": null,
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2026-council-plains",
+        "county": "宜兰县",
+        "id": "2026-11-28:council:10002:11:頭城鎮:大里里",
+        "town": "头城镇",
+        "officialName": "大里里",
+        "sourceCode": null,
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2026-council-plains",
+        "county": "宜兰县",
+        "id": "2026-11-28:council:10002:11:頭城鎮:更新里",
+        "town": "头城镇",
+        "officialName": "更新里",
+        "sourceCode": null,
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2026-council-plains",
+        "county": "台东县",
+        "id": "2026-11-28:council:10014:08:卑南鄉:美農村",
+        "town": "卑南乡",
+        "officialName": "美農村",
+        "sourceCode": null,
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2026-council-plains",
+        "county": "台东县",
+        "id": "2026-11-28:council:10014:09:太麻里鄉:三和村",
+        "town": "太麻里乡",
+        "officialName": "三和村",
+        "sourceCode": null,
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2026-council-plains",
+        "county": "台东县",
+        "id": "2026-11-28:council:10014:09:太麻里鄉:北里村",
+        "town": "太麻里乡",
+        "officialName": "北里村",
+        "sourceCode": null,
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2026-council-plains",
+        "county": "台东县",
+        "id": "2026-11-28:council:10014:09:太麻里鄉:華源村",
+        "town": "太麻里乡",
+        "officialName": "華源村",
+        "sourceCode": null,
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2026-council-plains",
+        "county": "台东县",
+        "id": "2026-11-28:council:10014:09:金峰鄉:嘉蘭村",
+        "town": "金峰乡",
+        "officialName": "嘉蘭村",
+        "sourceCode": null,
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2026-council-plains",
+        "county": "台东县",
+        "id": "2026-11-28:council:10014:09:金峰鄉:新興村",
+        "town": "金峰乡",
+        "officialName": "新興村",
+        "sourceCode": null,
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2026-council-plains",
+        "county": "台东县",
+        "id": "2026-11-28:council:10014:10:延平鄉:紅葉村",
+        "town": "延平乡",
+        "officialName": "紅葉村",
+        "sourceCode": null,
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2026-council-plains",
+        "county": "台东县",
+        "id": "2026-11-28:council:10014:10:池上鄉:大坡村",
+        "town": "池上乡",
+        "officialName": "大坡村",
+        "sourceCode": null,
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2026-council-plains",
+        "county": "台东县",
+        "id": "2026-11-28:council:10014:10:池上鄉:慶豐村",
+        "town": "池上乡",
+        "officialName": "慶豐村",
+        "sourceCode": null,
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2026-council-plains",
+        "county": "台东县",
+        "id": "2026-11-28:council:10014:10:海端鄉:利稻村",
+        "town": "海端乡",
+        "officialName": "利稻村",
+        "sourceCode": null,
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2026-council-plains",
+        "county": "台东县",
+        "id": "2026-11-28:council:10014:10:海端鄉:加拿村",
+        "town": "海端乡",
+        "officialName": "加拿村",
+        "sourceCode": null,
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2026-council-plains",
+        "county": "台东县",
+        "id": "2026-11-28:council:10014:10:海端鄉:霧鹿村",
+        "town": "海端乡",
+        "officialName": "霧鹿村",
+        "sourceCode": null,
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2026-council-plains",
+        "county": "台东县",
+        "id": "2026-11-28:council:10014:11:成功鎮:三仙里",
+        "town": "成功镇",
+        "officialName": "三仙里",
+        "sourceCode": null,
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2026-council-plains",
+        "county": "台东县",
+        "id": "2026-11-28:council:10014:11:成功鎮:三民里",
+        "town": "成功镇",
+        "officialName": "三民里",
+        "sourceCode": null,
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2026-council-plains",
+        "county": "台东县",
+        "id": "2026-11-28:council:10014:11:成功鎮:博愛里",
+        "town": "成功镇",
+        "officialName": "博愛里",
+        "sourceCode": null,
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2026-council-plains",
+        "county": "台东县",
+        "id": "2026-11-28:council:10014:11:成功鎮:忠孝里",
+        "town": "成功镇",
+        "officialName": "忠孝里",
+        "sourceCode": null,
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2026-council-plains",
+        "county": "台东县",
+        "id": "2026-11-28:council:10014:11:東河鄉:北源村",
+        "town": "东河乡",
+        "officialName": "北源村",
+        "sourceCode": null,
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2026-council-plains",
+        "county": "台东县",
+        "id": "2026-11-28:council:10014:11:長濱鄉:三間村",
+        "town": "长滨乡",
+        "officialName": "三間村",
+        "sourceCode": null,
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2026-council-plains",
+        "county": "台东县",
+        "id": "2026-11-28:council:10014:11:長濱鄉:樟原村",
+        "town": "长滨乡",
+        "officialName": "樟原村",
+        "sourceCode": null,
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2026-council-plains",
+        "county": "台东县",
+        "id": "2026-11-28:council:10014:11:長濱鄉:竹湖村",
+        "town": "长滨乡",
+        "officialName": "竹湖村",
+        "sourceCode": null,
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2026-council-regional",
+        "county": "屏东县",
+        "id": "2026-11-28:council:10013:02:瑪家鄉:三和村",
+        "town": "玛家乡",
+        "officialName": "三和村",
+        "sourceCode": null,
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2026-mayor-regional",
+        "county": "屏东县",
+        "id": "2026-11-28:mayor:10013:瑪家鄉:三和村",
+        "town": "玛家乡",
+        "officialName": "三和村",
+        "sourceCode": null,
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2026-township-regional",
+        "county": "屏东县",
+        "id": "2026-11-28:township:10013:10013280:瑪家鄉:三和村",
+        "town": "玛家乡",
+        "officialName": "三和村",
+        "sourceCode": null,
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2024-legislative-mountain",
+        "county": "屏东县",
+        "id": "10:013:01:280:0006",
+        "town": "玛家乡",
+        "officialName": "三和村",
+        "sourceCode": "100132800006",
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2024-legislative-party",
+        "county": "屏东县",
+        "id": "10:013:01:280:0006",
+        "town": "玛家乡",
+        "officialName": "三和村",
+        "sourceCode": "100132800006",
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2024-legislative-plains",
+        "county": "屏东县",
+        "id": "10:013:01:280:0006",
+        "town": "玛家乡",
+        "officialName": "三和村",
+        "sourceCode": "100132800006",
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2024-legislative-regional",
+        "county": "屏东县",
+        "id": "10:013:01:280:0006",
+        "town": "玛家乡",
+        "officialName": "三和村",
+        "sourceCode": "100132800006",
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2024-president-regional",
+        "county": "屏东县",
+        "id": "10:013:01:280:0006",
+        "town": "玛家乡",
+        "officialName": "三和村",
+        "sourceCode": "100132800006",
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2022-mayor-regional",
+        "county": "屏东县",
+        "id": "10:013:00:280:0006",
+        "town": "玛家乡",
+        "officialName": "三和村",
+        "sourceCode": "100132800006",
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2022-township-regional",
+        "county": "屏东县",
+        "id": "10:013:00:280:0006",
+        "town": "玛家乡",
+        "officialName": "三和村",
+        "sourceCode": "100132800006",
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2020-president-regional",
+        "county": "屏东县",
+        "id": "10:013:01:280:0005",
+        "town": "玛家乡",
+        "officialName": "排灣村",
+        "sourceCode": "100132800005",
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2020-president-regional",
+        "county": "屏东县",
+        "id": "10:013:01:280:0006",
+        "town": "玛家乡",
+        "officialName": "三和村",
+        "sourceCode": "100132800006",
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2016-president-regional",
+        "county": "南投县",
+        "id": "10:008:01:040:0002",
+        "town": "竹山镇",
+        "officialName": "中正里",
+        "sourceCode": "100080400002",
+        "existingSameCodeShapeExcluded": true
+      },
+      {
+        "dataset": "2016-president-regional",
+        "county": "南投县",
+        "id": "10:008:01:050:0003",
+        "town": "集集镇",
+        "officialName": "林尾里",
+        "sourceCode": "100080500003",
+        "existingSameCodeShapeExcluded": true
+      },
+      {
+        "dataset": "2016-president-regional",
+        "county": "南投县",
+        "id": "10:008:01:050:0007",
+        "town": "集集镇",
+        "officialName": "吳厝里",
+        "sourceCode": "100080500007",
+        "existingSameCodeShapeExcluded": true
+      },
+      {
+        "dataset": "2016-president-regional",
+        "county": "南投县",
+        "id": "10:008:01:050:0009",
+        "town": "集集镇",
+        "officialName": "永昌里",
+        "sourceCode": "100080500009",
+        "existingSameCodeShapeExcluded": true
+      },
+      {
+        "dataset": "2016-president-regional",
+        "county": "南投县",
+        "id": "10:008:01:050:0010",
+        "town": "集集镇",
+        "officialName": "富山里",
+        "sourceCode": "100080500010",
+        "existingSameCodeShapeExcluded": true
+      },
+      {
+        "dataset": "2016-president-regional",
+        "county": "屏东县",
+        "id": "10:013:01:280:0005",
+        "town": "玛家乡",
+        "officialName": "排灣村",
+        "sourceCode": "100132800005",
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2016-president-regional",
+        "county": "屏东县",
+        "id": "10:013:01:280:0006",
+        "town": "玛家乡",
+        "officialName": "三和村",
+        "sourceCode": "100132800006",
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2016-president-regional",
+        "county": "花莲县",
+        "id": "10:015:01:020:0012",
+        "town": "凤林镇",
+        "officialName": "森榮里",
+        "sourceCode": "100150200012",
+        "existingSameCodeShapeExcluded": true
+      },
+      {
+        "dataset": "2016-president-regional",
+        "county": "澎湖县",
+        "id": "10:016:01:040:0001",
+        "town": "西屿乡",
+        "officialName": "橫礁村",
+        "sourceCode": "100160400001",
+        "existingSameCodeShapeExcluded": true
+      },
+      {
+        "dataset": "2016-president-regional",
+        "county": "澎湖县",
+        "id": "10:016:01:040:0003",
+        "town": "西屿乡",
+        "officialName": "小門村",
+        "sourceCode": "100160400003",
+        "existingSameCodeShapeExcluded": true
+      },
+      {
+        "dataset": "2016-president-regional",
+        "county": "基隆市",
+        "id": "10:017:01:060:0017",
+        "town": "安乐区",
+        "officialName": "五福里",
+        "sourceCode": "100170600017",
+        "existingSameCodeShapeExcluded": true
+      },
+      {
+        "dataset": "2016-president-regional",
+        "county": "台北市",
+        "id": "63:000:01:100:0029",
+        "town": "内湖区",
+        "officialName": "湖興里",
+        "sourceCode": "630001000029",
+        "existingSameCodeShapeExcluded": true
+      },
+      {
+        "dataset": "2016-president-regional",
+        "county": "台北市",
+        "id": "63:000:01:100:0039",
+        "town": "内湖区",
+        "officialName": "寶湖里",
+        "sourceCode": "630001000039",
+        "existingSameCodeShapeExcluded": true
+      },
+      {
+        "dataset": "2016-president-regional",
+        "county": "新北市",
+        "id": "65:000:01:090:0027",
+        "town": "三峡区",
+        "officialName": "龍學里",
+        "sourceCode": "650000900027",
+        "existingSameCodeShapeExcluded": true
+      },
+      {
+        "dataset": "2016-president-regional",
+        "county": "新北市",
+        "id": "65:000:01:090:0028",
+        "town": "三峡区",
+        "officialName": "龍恩里",
+        "sourceCode": "650000900028",
+        "existingSameCodeShapeExcluded": true
+      },
+      {
+        "dataset": "2016-president-regional",
+        "county": "新北市",
+        "id": "65:000:01:110:0012",
+        "town": "汐止区",
+        "officialName": "保長里",
+        "sourceCode": "650001100012",
+        "existingSameCodeShapeExcluded": true
+      },
+      {
+        "dataset": "2016-president-regional",
+        "county": "新北市",
+        "id": "65:000:01:110:0050",
+        "town": "汐止区",
+        "officialName": "保新里",
+        "sourceCode": "650001100050",
+        "existingSameCodeShapeExcluded": true
+      },
+      {
+        "dataset": "2016-president-regional",
+        "county": "台中市",
+        "id": "66:000:01:180:0009",
+        "town": "大雅区",
+        "officialName": "上楓里",
+        "sourceCode": "660001800009",
+        "existingSameCodeShapeExcluded": true
+      },
+      {
+        "dataset": "2016-president-regional",
+        "county": "台中市",
+        "id": "66:000:01:180:0014",
+        "town": "大雅区",
+        "officialName": "大楓里",
+        "sourceCode": "660001800014",
+        "existingSameCodeShapeExcluded": true
+      },
+      {
+        "dataset": "2016-president-regional",
+        "county": "台南市",
+        "id": "67:000:01:150:0007",
+        "town": "七股区",
+        "officialName": "塩埕里",
+        "sourceCode": "670001500007",
+        "existingSameCodeShapeExcluded": true
+      },
+      {
+        "dataset": "2016-president-regional",
+        "county": "台南市",
+        "id": "67:000:01:160:0018",
+        "town": "将军区",
+        "officialName": "鯤溟里",
+        "sourceCode": "670001600018",
+        "existingSameCodeShapeExcluded": true
+      },
+      {
+        "dataset": "2016-president-regional",
+        "county": "桃园市",
+        "id": "68:000:01:090:0027",
+        "town": "龙潭区",
+        "officialName": "武漢里",
+        "sourceCode": "680000900027",
+        "existingSameCodeShapeExcluded": true
+      },
+      {
+        "dataset": "2014-mayor-regional",
+        "county": "花莲县",
+        "id": "2014-11-29:2014-mayor:花莲县:regional:花莲县:鳳林鎮:森榮里",
+        "town": "凤林镇",
+        "officialName": "森榮里",
+        "sourceCode": null,
+        "existingSameCodeShapeExcluded": false
+      },
+      {
+        "dataset": "2016-legislative-party",
+        "county": "澎湖县",
+        "id": "10:016:01:040:0001",
+        "town": "西屿乡",
+        "officialName": "橫礁村",
+        "sourceCode": "100160400001",
+        "existingSameCodeShapeExcluded": true
+      },
+      {
+        "dataset": "2016-legislative-party",
+        "county": "澎湖县",
+        "id": "10:016:01:040:0003",
+        "town": "西屿乡",
+        "officialName": "小門村",
+        "sourceCode": "100160400003",
+        "existingSameCodeShapeExcluded": true
+      },
+      {
+        "dataset": "2016-legislative-party",
+        "county": "花莲县",
+        "id": "10:015:01:020:0012",
+        "town": "凤林镇",
+        "officialName": "森榮里",
+        "sourceCode": "100150200012",
+        "existingSameCodeShapeExcluded": true
+      },
+      {
+        "dataset": "2016-legislative-regional",
+        "county": "澎湖县",
+        "id": "10:016:01:040:0001",
+        "town": "西屿乡",
+        "officialName": "橫礁村",
+        "sourceCode": "100160400001",
+        "existingSameCodeShapeExcluded": true
+      },
+      {
+        "dataset": "2016-legislative-regional",
+        "county": "澎湖县",
+        "id": "10:016:01:040:0003",
+        "town": "西屿乡",
+        "officialName": "小門村",
+        "sourceCode": "100160400003",
+        "existingSameCodeShapeExcluded": true
+      }
+    ]
+  },
+  "byElections": {
+    "cases": 49,
+    "partial": [
+      {
+        "contestId": "by:legislative:2006-03-11:嘉义市:all",
+        "date": "2006-03-11",
+        "file": "assets/by-election-village-reference/chiayi-pre201002/10020.json",
+        "dataFile": "assets/historical-by-election-returns/2006-chiayi-city-village-results.json",
+        "version": "2010 年 2 月里界调整前图资",
+        "referenceUnits": 106,
+        "exactElectionDayBoundary": false,
+        "coverage": "partial",
+        "formalReturnUnits": 108,
+        "tableOnlyVillages": [
+          [
+            "東區",
+            "建國里",
+            "10020010012"
+          ],
+          [
+            "西區",
+            "大業里",
+            "10020020033"
+          ]
+        ],
+        "uncoloredVillageCount": 2
+      },
+      {
+        "contestId": "by:mayor:2020-08-15:高雄市:all",
+        "date": "2020-08-15",
+        "file": "assets/by-election-village-reference/2019-11-21/64000-kaohsiung-2020-mayor.json",
+        "dataFile": "assets/historical-by-election-returns/2020-08-15-kaohsiung-village-partial.json",
+        "version": "2019 年 11 月 21 日版",
+        "referenceUnits": 127,
+        "exactElectionDayBoundary": false,
+        "coverage": "partial",
+        "formalReturnUnits": 127
+      },
+      {
+        "contestId": "by:legislative:2010-01-09:台东县:all",
+        "date": "2010-01-09",
+        "file": "assets/by-election-village-reference/2011-10012/10014.json",
+        "dataFile": "assets/historical-by-election-returns/2010-01-09-taitung-village-results.json",
+        "version": "2011 年 12 月版",
+        "referenceUnits": 110,
+        "exactElectionDayBoundary": false,
+        "coverage": "partial",
+        "formalReturnUnits": 110,
+        "uncoloredVillageCount": 37,
+        "withheldSourceRows": [
+          69,
+          70,
+          71,
+          72,
+          122,
+          125,
+          143,
+          144,
+          159,
+          164,
+          165,
+          166,
+          167,
+          168
+        ]
+      },
+      {
+        "contestId": "by:legislative:2010-02-27:花蓮县:all",
+        "date": "2010-02-27",
+        "file": "assets/by-election-village-reference/2011-10012/10015.json",
+        "dataFile": "assets/historical-by-election-returns/2010-hualien-village-results.json",
+        "version": "2011 年 12 月版",
+        "referenceUnits": 171,
+        "exactElectionDayBoundary": false,
+        "coverage": "partial",
+        "formalReturnUnits": 171,
+        "withheldVillages": [
+          [
+            "花蓮市",
+            "民族里",
+            "10015010003"
+          ],
+          [
+            "花蓮市",
+            "主睦里",
+            "10015010005"
+          ],
+          [
+            "花蓮市",
+            "民治里",
+            "10015010011"
+          ],
+          [
+            "花蓮市",
+            "主義里",
+            "10015010012"
+          ],
+          [
+            "花蓮市",
+            "民主里",
+            "10015010027"
+          ],
+          [
+            "花蓮市",
+            "民權里",
+            "10015010035"
+          ]
+        ],
+        "uncoloredVillageCount": 6
+      },
+      {
+        "contestId": "by:legislative:2010-02-27:新竹县:all",
+        "date": "2010-02-27",
+        "file": "assets/by-election-village-reference/2011-10012/10004.json",
+        "dataFile": "assets/historical-by-election-returns/2010-hsinchu-county-village-results.json",
+        "version": "2011 年 12 月版",
+        "referenceUnits": 184,
+        "exactElectionDayBoundary": false,
+        "coverage": "partial",
+        "formalReturnUnits": 184,
+        "withheldVillages": [
+          [
+            "竹東鎮",
+            "上舘里",
+            "10004020006"
+          ],
+          [
+            "竹東鎮",
+            "鷄林里",
+            "10004020012"
+          ],
+          [
+            "北埔鄉",
+            "水磜村",
+            "10004090004"
+          ]
+        ],
+        "uncoloredVillageCount": 3
+      },
+      {
+        "contestId": "by:legislative:2009-12-05:南投县:1",
+        "date": "2009-12-05",
+        "file": "assets/by-election-village-reference/2011-10012/10008.json",
+        "dataFile": "assets/historical-by-election-returns/2009-nantou-d1-village-results.json",
+        "version": "2011 年 12 月版",
+        "referenceUnits": 117,
+        "exactElectionDayBoundary": false,
+        "coverage": "partial",
+        "formalReturnUnits": 117,
+        "combinedOnlyTown": "魚池鄉",
+        "combinedOnlyVillages": [
+          "共和村",
+          "新城村"
+        ],
+        "uncoloredVillageCount": 2
+      },
+      {
+        "contestId": "by:legislative:2015-02-07:屏东县:3",
+        "date": "2015-02-07",
+        "file": "assets/by-election-village-reference/2015-10309/10013.json",
+        "dataFile": "assets/historical-by-election-returns/2015-pingtung-d3-village-results.json",
+        "version": "2014 年 9 月版",
+        "referenceUnits": 148,
+        "exactElectionDayBoundary": false,
+        "coverage": "partial",
+        "formalReturnUnits": 148,
+        "uncoloredTowns": [
+          "來義鄉",
+          "春日鄉",
+          "獅子鄉",
+          "牡丹鄉"
+        ],
+        "uncoloredVillageCount": 27
+      },
+      {
+        "contestId": "by:legislative:2015-02-07:苗栗县:2",
+        "date": "2015-02-07",
+        "file": "assets/by-election-village-reference/2015-10309/10005.json",
+        "dataFile": "assets/historical-by-election-returns/2015-miaoli-d2-village-results.json",
+        "version": "2014 年 9 月版",
+        "referenceUnits": 140,
+        "exactElectionDayBoundary": false,
+        "coverage": "partial",
+        "formalReturnUnits": 140,
+        "combinedOnlyTown": "卓蘭鎮",
+        "combinedOnlyVillages": [
+          "坪林里",
+          "西坪里"
+        ],
+        "uncoloredVillageCount": 2
+      }
+    ]
+  }
+}
