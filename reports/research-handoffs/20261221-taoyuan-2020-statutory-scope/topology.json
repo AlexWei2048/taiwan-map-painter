@@ -1,0 +1,70 @@
+{
+  "type": "SVG reference-only audit",
+  "voteDate": "2020-01-11",
+  "referenceDate": "2019-11-21",
+  "units": "projected SVG units; areas not metric",
+  "inputs": {
+    "village.json": "5f56c0488de5b4d1a3bf1dd44771fef7a7b1cc22621653628acb3e3a56abca9d",
+    "membership.csv": "2dc3cce8a0268f0d33d8e69895256a17124a7de329b6e2d8cdf285af2a8d49e5",
+    "modern.json": "b77815d7d1d12dfd8406e2e42cc7ce539236dae0711b4cc4cc36dcb55a4fb7f1"
+  },
+  "invalidReferenceShapes": [],
+  "referenceDistricts": [
+    {
+      "district": 1,
+      "parsed": 84,
+      "area": 381.53125,
+      "parts": 1,
+      "withinDistrictSourceOverlap": 0.0,
+      "modernSymmetricDifference": 0.911416466,
+      "modernRelativeDifference": 0.002386
+    },
+    {
+      "district": 2,
+      "parsed": 106,
+      "area": 902.4486,
+      "parts": 1,
+      "withinDistrictSourceOverlap": 0.0,
+      "modernSymmetricDifference": 1.05351505,
+      "modernRelativeDifference": 0.001167
+    },
+    {
+      "district": 3,
+      "parsed": 73,
+      "area": 178.5747,
+      "parts": 1,
+      "withinDistrictSourceOverlap": 0.0,
+      "modernSymmetricDifference": 0.494593209,
+      "modernRelativeDifference": 0.002765
+    },
+    {
+      "district": 4,
+      "parsed": 66,
+      "area": 64.7038,
+      "parts": 1,
+      "withinDistrictSourceOverlap": 0.0,
+      "modernSymmetricDifference": 0.346581298,
+      "modernRelativeDifference": 0.005341
+    },
+    {
+      "district": 5,
+      "parsed": 77,
+      "area": 295.035969968,
+      "parts": 1,
+      "withinDistrictSourceOverlap": 8.0032e-05,
+      "modernSymmetricDifference": 3.093418384,
+      "modernRelativeDifference": 0.010464
+    },
+    {
+      "district": 6,
+      "parsed": 98,
+      "area": 1184.9439,
+      "parts": 1,
+      "withinDistrictSourceOverlap": 0.0,
+      "modernSymmetricDifference": 3.085971023,
+      "modernRelativeDifference": 0.002601
+    }
+  ],
+  "referencePairOverlaps": [],
+  "comparisonLimit": "Difference from the published version may reflect shape precision, vintage or actual boundaries. This is not evidence of election-day legal geometry."
+}
