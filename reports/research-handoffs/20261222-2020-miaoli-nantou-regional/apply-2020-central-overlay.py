@@ -11,7 +11,7 @@ m=json.loads(read(mfile))
 d=next(v for v in m['datasets'] if v['id']=='2020-legislative-regional')
 assert d['unitCount']==551 and d['candidateVoteCells']==3157 and len(d['counties'])==5, '2020 base drift; restage'
 pending={}
-pins={'10005':'c8618a676e6fd99b8bcf8ca38ebc03fffc14c3083c86a5da31f667f52bfe577c','10008':'4b8439e21df0b456dbef6dfbe98ec7d0fb1e8b35d663db7eac9e562e97e8b353'}
+pins={'10005':'151d81d6ffe0da22b42e4557b1dd96c1adbdca78ae448a84ad5eef06d15a982d','10008':'84292cf53037249c7cb00267339e6fee70c9ba9903c378159ecd7f843c8a944d'}
 for code,fp in pins.items():
  p=src/(code+'.proposed.json');file='assets/village-elections/2020-legislative-regional/'+code+'.json'
  assert digest(p)==fp and not (root/file).exists()
@@ -38,7 +38,12 @@ for p in ['index.html','map-v60.html']:
  new,count=re.subn(r'(?<=history-loader[.]js[?]v=)20\d{6}-[a-z0-9-]+',versions,v)
  assert count>=1,p
  pending[p]=new
-p='tests/central-2020-legislative-village-map-browser.mjs';pending[p]=read(folder/Path(p).name)
+p='scripts/village-reconciliation.cjs'
+r=read(root/p);a=" if(s.year===2020&&s.office==='legislative'&&s.ballot==='regional'&&s.countyCode==='10016'){"
+assert r.count(a)==1 and "field:'historical_exact_ballot_scope'" not in r
+pending[p]=r.replace(a,read(folder/'parent-reconciliation.js.txt')+a)
+for p in ['tests/central-2020-legislative-village-map-browser.mjs','tests/history-2020-central-legislative-villages.test.cjs']:
+ pending[p]=read(folder/Path(p).name)
 pending[str(mfile.relative_to(root))]=json.dumps(m,ensure_ascii=False,separators=(',',':'))+'\n'
 for p,v in pending.items():(root/p).write_text(v)
 print('Candidate only:',sorted(pending))

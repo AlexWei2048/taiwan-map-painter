@@ -36,6 +36,7 @@ for cid,q in proof.items():
  ids={}
  for d,value in names.items():
   ids[d]=sorted(value,key=lambda x:int(x['number']));assert len(ids[d])==sum(k[0]==d for k in scoped)
+ town_archive={(r[2],r[3]):r[5] for r in csv.reader((raw/'elbase.csv').open(encoding='utf-8-sig')) if r[:2]==['10',cid] and r[2] in ('01','02') and r[3]!='000' and r[4]=='0000'}
  units=[]
  for district,town,a,raw_code,row,stations in q['strictRows']:
   paired=ids[district]
@@ -45,7 +46,7 @@ for cid,q in proof.items():
   nameDisplay='、'.join(display.get((town,x),x) for x in a.split('、'))
   units.append(dict(
    id=':'.join([district,town,raw_code]),county=name,countyOfficial=official,countyCode=county,
-   town=towns[town],townCode=town,name=nameDisplay,nameOfficial=a,sourceCode=None if joined else town+raw_code,
+   town=towns[town],townOfficial=town_archive[district,town[-3:]],townCode=town,name=nameDisplay,nameOfficial=a,sourceCode=None if joined else town+raw_code,
    originalReportingCode=raw_code,districtCode=district,unitType='combined' if joined else 'village',
    statistics=dict(zip(['registered_voters','ballots_cast','valid_votes','invalid_votes'],row[-4:])),
    votes=[[x['id'],v] for x,v in zip(paired,row[:-4])],
