@@ -1,0 +1,209 @@
+{
+  "base": "9f118934b481a46bde3993eb3bd83f22d89f9540",
+  "contest": "by:township:2020-07-11:屏东县:崁頂鄉",
+  "source": {
+    "url": "https://web.cec.gov.tw/api/file/c5a21ac6-0516-4521-aba1-592858c39f33.pdf",
+    "sha256": "53cab10d0c430695e2229dbd6ee82ff478c339bedd70502f75968dd69aada5e5",
+    "scopeNotice": {
+      "url": "https://web.cec.gov.tw/api/file/c67a9841-e40c-4b06-9b7a-e82eeeb714ae.pdf",
+      "sha256": "d6aba3df8ed952f861cd2d69bf4619593b025e5e258a32368ce495fa514cb54c",
+      "documentNumber": "10931501661",
+      "date": "2020-05-29",
+      "scope": "第1–12所；第13为屏东市另场里长补选，不计。第4投票所在南州乡，投票辖区为崁顶乡园寮村；不按投票地址分配"
+    }
+  },
+  "referenceGeometry": {
+    "path": "assets/village-history/2019-11-21/10013.json",
+    "blob": "014e27c63b01ab37e9fae17be8a1bab86fdc0a76",
+    "date": "2019-11-21",
+    "exactElectionDayBoundary": false,
+    "wholeUnits": 8
+  },
+  "votesAndFourStatsByStation": {
+    "1": [
+      162,
+      118,
+      339,
+      619,
+      2,
+      621,
+      1143
+    ],
+    "2": [
+      176,
+      85,
+      234,
+      495,
+      3,
+      498,
+      1004
+    ],
+    "3": [
+      80,
+      117,
+      150,
+      347,
+      2,
+      349,
+      764
+    ],
+    "4": [
+      160,
+      141,
+      166,
+      467,
+      7,
+      474,
+      1176
+    ],
+    "5": [
+      118,
+      248,
+      275,
+      641,
+      7,
+      648,
+      1264
+    ],
+    "6": [
+      153,
+      168,
+      307,
+      628,
+      7,
+      635,
+      1180
+    ],
+    "7": [
+      134,
+      124,
+      210,
+      468,
+      3,
+      471,
+      1007
+    ],
+    "8": [
+      86,
+      207,
+      148,
+      441,
+      2,
+      443,
+      768
+    ],
+    "9": [
+      80,
+      128,
+      149,
+      357,
+      2,
+      359,
+      695
+    ],
+    "10": [
+      117,
+      190,
+      178,
+      485,
+      4,
+      489,
+      899
+    ],
+    "11": [
+      72,
+      133,
+      279,
+      484,
+      4,
+      488,
+      856
+    ],
+    "12": [
+      79,
+      111,
+      403,
+      593,
+      6,
+      599,
+      952
+    ]
+  },
+  "scopeByVillage": {
+    "崁頂村": [
+      [
+        1,
+        "1-8"
+      ],
+      [
+        2,
+        "9-16"
+      ]
+    ],
+    "園寮村": [
+      [
+        3,
+        "1-9"
+      ],
+      [
+        4,
+        "10-19"
+      ]
+    ],
+    "力社村": [
+      [
+        5,
+        "全村"
+      ]
+    ],
+    "圍內村": [
+      [
+        6,
+        "全村"
+      ]
+    ],
+    "洲子村": [
+      [
+        7,
+        "全村"
+      ]
+    ],
+    "北勢村": [
+      [
+        8,
+        "1-10"
+      ],
+      [
+        9,
+        "11-17"
+      ]
+    ],
+    "越溪村": [
+      [
+        10,
+        "全村"
+      ]
+    ],
+    "港東村": [
+      [
+        11,
+        "1-10"
+      ],
+      [
+        12,
+        "11-19"
+      ]
+    ]
+  },
+  "sourceVerification": {
+    "cec": "primary station returns and scope notice match formal town totals",
+    "nccu": "no corresponding village table located via public search",
+    "taiwanvotes": "no corresponding village table located via public search",
+    "legalBoundary": "unverified"
+  },
+  "reusedResearch": {
+    "number": 595,
+    "head": "0abc9f8ea227311e08566d7415e6d73f9e80a92f",
+    "unchangedRows": 12
+  }
+}

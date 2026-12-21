@@ -1,14 +1,13 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "20261221-dated-geometry-zhunan",
-  "release": "release/20261221-dated-geometry-zhunan",
-  "base": "ad65b9fb23f48568827c63a9825c086ea9676195",
+  "reviewRevision": "20261221-pingtung-two-village-returns",
+  "release": "release/20261221-pingtung-two-village-returns",
+  "base": "9f118934b481a46bde3993eb3bd83f22d89f9540",
   "acceptedCandidates": [
-    "dcb2bc2a5e1ab197f12bfe0054dccf30a2e5cd3e"
+    "cdea7a4f3cda3bf37c7e643384ef0ccf1f39303b"
   ],
   "remaining": [
-    "Historical references are not certified election-day boundaries; retain all outstanding legal-boundary work.",
-    "2006 Chiayi Jianguo and Daye historical vectors still missing; table only.",
-    "No changes to votes or candidate fields in the geometry batch; do not add separate turnout or coverage claims."
+    "Exact election-day borders are not proven; all 25 shapes use validated 2019 historical references.",
+    "Kanding station 13 is another contest, never included; maintain present town totals and no cross-scope substitutions."
   ]
 }
