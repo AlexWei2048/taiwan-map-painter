@@ -118,7 +118,7 @@ function reconcile(s){
    }
   }
  }
- if(s.year===2020&&s.electionDate==='2020-01-11'&&s.office==='legislative'&&s.ballot==='regional'&&['10005','10008','10014','10017','10018','10020','10007','10009','10010','10013','66000','10004','64000','67000','63000'].includes(s.countyCode)){
+ if(s.year===2020&&s.electionDate==='2020-01-11'&&s.office==='legislative'&&s.ballot==='regional'&&['10005','10008','10014','10017','10018','10020','10007','10009','10010','10013','66000','10004','64000','67000','63000','68000'].includes(s.countyCode)){
   const parent=read('assets/history-legislative-2020.json',p=>JSON.parse(fs.readFileSync(p)));
   const q=read('assets/history-legislative-turnout-2020.json',p=>JSON.parse(fs.readFileSync(p))).ballots.regional;
   const x=s.county;
@@ -138,7 +138,7 @@ function reconcile(s){
    const returns=parent.rows.filter(r=>r.electorate==='regional'&&r.type==='legislative'&&r.level==='town'&&r.county===x&&r.town===town);
    const modes=new Set(returns.map(u=>u.district));
    const group=s.units.filter(u=>u.town===town);
-   const signedCounty=['10004','64000','67000','63000'].includes(s.countyCode)&&
+   const signedCounty=['10004','64000','67000','63000','68000'].includes(s.countyCode)&&
       read('reports/research-handoffs/20261222-2020-zhubei-lingya-regional/exact-split-scope.json',p=>JSON.parse(fs.readFileSync(p))).counties[s.countyCode];
    const splitEvidence=signedCounty?.towns?Object.values(signedCounty.towns).find(x=>x.town===town):signedCounty;
    if(splitEvidence&&splitEvidence.town===town){

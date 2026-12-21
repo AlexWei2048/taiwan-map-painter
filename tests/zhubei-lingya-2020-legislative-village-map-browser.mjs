@@ -12,6 +12,8 @@ for(const [name,code,town,units,shapes,split] of [
  ['台北市','63000','63000110',456,454,{'01':13,'02':38}],
  ['台北市','63000','63000010',456,454,{'03':20,'07':13}],
  ['台北市','63000','63000050',456,454,{'05':21,'08':10}],
+ ['桃园市','68000','68000010',504,501,{'01':13,'04':66}],
+ ['桃园市','68000','68000020',504,501,{'03':73,'06':12}],
  ['高雄市','64000','64000080',891,890,{'05':8,'06':61}],
 ]) test(name+' preserves separate candidate ballots in map, popup and CSV', {timeout:45000},async t=>{
  const p=await browser.newPage({acceptDownloads:true}); t.after(()=>p.close());
