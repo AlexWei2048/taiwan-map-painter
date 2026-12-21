@@ -147,6 +147,7 @@ function publish(read,save,report,tasks,recorded,summary){
  require('./by-election-chiayi-2006-workbook-audit.cjs').apply(read,by,special);
  require("./by-election-lanyu-village-audit.cjs").apply(read,by,special);
  require('./by-election-fuxing-2023-village-audit.cjs').apply(read,by,special);
+ require('./by-election-wuqiu-heping-scope.cjs').apply(read,by,special);
  require("./by-election-dawu-village-audit.cjs").apply(read,by,special);
  require("./by-election-four-village-audit.cjs").apply(read,by,special);
  require("./by-election-yilan-hsinchu-village-audit.cjs").apply(read,by,special);

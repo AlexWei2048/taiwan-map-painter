@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "purpose": "official voting-day scope and specific village assignments only; not votes or legal map geometry",
+  "wuqiu": {
+    "contestId": "by:township:2023-09-16:金门县:烏坵鄉",
+    "noticeDate": "2023-07-10",
+    "document": "金選一字第1123150106號",
+    "scannedNotice": "https://web.cec.gov.tw/api/file/0386885b-4d37-4599-9063-bee88a208c3a.pdf#page=1",
+    "scannedNoticeSha256": "5ad6774d2abeaef3230b78d3eeb3b509a5430aa006c75f907d22aff661b2fd28",
+    "textNotice": "https://web.cec.gov.tw/api/file/1c01dbc7-7c4b-4a94-984b-2633ac13ecc3.odt",
+    "textNoticeSha256": "e11ed6de55ab049465581759ed50736e653cc86ad018eb82d7a07e1932e619ee",
+    "returnsGrain": "township-only",
+    "townControl": [61, 6, 566, 69, 67, 2],
+    "resultSource": "https://web.cec.gov.tw/api/file/16cd5fc5-81d2-40d6-90b8-bcfec4834407.pdf#page=1",
+    "resultSha256": "5bd389aee2ae0e53ee0403717ec293e61c93d8b43defa9a3e7d7a695722edf7f",
+    "stations": [["0001", "大坵村", "全村"], ["0002", "小坵村", "全村"]]
+  },
+  "heping": {
+    "contestId": "by:township:2020-08-22:台中市:和平區",
+    "evidencePR": 596,
+    "source": "sources/history-expansion/research/2020-08-22-taichung-heping-precinct-assignments.json",
+    "resolution": "Official notice annex independently retrieved and matched station, village and neighborhood columns 17/17.",
+    "originalSha256": "03fd476fcfe1f6cfa397ae564c3aa4ca608851622a705502c7fb8a05bfe02a39",
+    "returnsGrain": "township-only",
+    "stations": [["0001","南勢里","1-3，10-14"],["0002","南勢里","4-9"],["0003","天輪里","全里"],["0004","博愛里","5-16"],["0005","博愛里","1-4"],["0006","自由里","10-11"],["0007","自由里","4-9"],["0008","自由里","1-3"],["0009","達觀里","3-8"],["0010","達觀里","1-2"],["0011","中坑里","全里"],["0012","梨山里","1-6"],["0013","梨山里","7-18"],["0014","梨山里","19-30"],["0015","梨山里","31-34"],["0016","平等里","1-8"],["0017","平等里","9-15"]]
+  },
+  "remaining": ["village returns", "village turnout statistics", "original election-day roster", "legal boundaries"]
+}
