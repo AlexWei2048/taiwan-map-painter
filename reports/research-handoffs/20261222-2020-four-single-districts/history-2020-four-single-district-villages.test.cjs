@@ -1,0 +1,19 @@
+'use strict';
+const test=require('node:test'),A=require('node:assert/strict'),C=require('../history-village-core.js'),R=require('../scripts/village-reconciliation.cjs');
+const G=require('../assets/village-geography.json'),M=require('../assets/village-elections/manifest.json');
+for(const [code,n,unitCount,candidateVotes,checks,matched,combined] of [['10014','台东县',147,588,140,132,0],['10017','基隆市',157,628,68,157,0],['10018','新竹市',120,720,44,114,5],['10020','嘉义市',84,672,40,84,0]])test(n+' 2020 one-district official records, reference maps and remaining holds agree',()=>{
+ const e=M.datasets.find(x=>x.id==='2020-legislative-regional').counties.find(x=>x.code===code);
+ A.ok(e,'four single district tables available');
+ const s=require('../'+e.file),g=C.shardGeometrySelection(G,s);
+ A.deepEqual(C.validate(s),[]);
+ A.deepEqual(R.reconcile(s),{checks,issues:[]});
+ A.deepEqual([s.units.length,s.units.reduce((n,r)=>n+r.votes.length,0),s.units.filter(u=>u.unitType==='combined').length],[unitCount,candidateVotes,combined]);
+ A.deepEqual([g.status,g.date,g.exactElectionDayBoundary],['historical_reference','2019-11-21',false]);
+ const shape=require('../'+g.files[0]),m=C.shardReferenceMatches(s,shape);
+ A.equal(m.size,matched);A.equal(C.shardCombinedReferences(s,shape).size,0);
+ for(const u of s.units){
+  if(u.unitType==='combined'||u.townCode==='10014090'||u.townCode==='10014140'||u.sourceCode==='100141500003'||u.sourceCode==='100180100036') A.ok(!m.has(u.id));
+ }
+ const rejected={...s,historicalReferenceScope:{...s.historicalReferenceScope,date:'2018-11-30'}};
+ A.equal(C.shardGeometrySelection(G,rejected).status,'boundary_pending');
+});
