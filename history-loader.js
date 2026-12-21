@@ -163,7 +163,7 @@
  Object.assign(versions,{'history-village-core.js':'20261222-east-coast-canonical1','history-villages.js':'20261222-east-coast-canonical1'});
  Object.assign(versions,{'history-coverage.js':'20261221-2020-local-originals'});
  Object.assign(versions,{'history-coverage.js':'20261221-chiayi639-v1','history-2022.js':'20261221-legacy-recount-chiayi1','history-workspace.js':'20261221-legacy-recount-chiayi1'});
- Object.assign(versions,{'history-village-core.js':'20261222-indigenous-2020-central-ref-v1','history-villages.js':'20261222-indigenous-2020-central-ref-v1'});
+ Object.assign(versions,{'history-village-core.js':'20261222-party-2016-all-v1','history-villages.js':'20261222-party-2016-all-v1'});
  function createHistoryLoader({loadStyle,loadScript,getView,getCandidates=()=>null,preloadScripts=()=>{},getByElectionCore=()=>null,fetchByElection=(url,options)=>globalThis.fetch(url,options)}){
   let pending=null,trendPending=null,candidatePending=null,byPending=null,byCorePending=null,byDataPending=null;
   function load(){

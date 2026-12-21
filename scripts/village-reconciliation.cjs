@@ -118,6 +118,22 @@ function reconcile(s){
    }
   }
  }
+ if(s.year===2016&&s.electionDate==='2016-01-16'&&s.office==='legislative'&&s.ballot==='party'&&s.provenance?.some(x=>x.delivery==='official_structured_village_as_published'&&x.sha256==='147cf3cec1180a307ade3c13e5e1ff5af76f658ad59c64a15e30e98938eac51f')){
+  const p=read('assets/history-legislative-2016.json',x=>JSON.parse(fs.readFileSync(x)));
+  const q=read('assets/history-legislative-turnout-2016.json',x=>JSON.parse(fs.readFileSync(x))).ballots.party;
+  const c=s.county,n=new Map(s.candidates.map(a=>[a.party,a.number])),towns=q.town[c],fields=['registered_voters','ballots_cast','valid_votes','invalid_votes'];
+  if(n.size!==18||!towns||!q.county[c])return {checks,issues:[...issues,{scope:c,field:'cec2016_party_election_scope',state:'conflict'}]};
+  for(const u of s.units)if(!Object.hasOwn(towns,u.town)||u.votes.length!==18||u.districtCode!=='01'||!u.townCode.startsWith(s.countyCode))
+   issues.push({scope:u.id,field:'cec2016_party_source_scope',state:'conflict'});
+  const all=p.rows.filter(r=>r.type==='legislative'&&r.electorate==='party'&&r.county===c);
+  for(const [town,profile] of [...Object.entries(towns),['',q.county[c]]]){
+   const rows=all.filter(a=>town?a.level==='town'&&a.town===town:a.level==='county');
+   if(rows.length!==18||new Set(rows.map(a=>a.party)).size!==18||rows.some(a=>!n.has(a.party)))
+    issues.push({scope:town||c,field:'cec2016_party_identity',state:'conflict'});
+   record(town||c,town?s.units.filter(u=>u.town===town):s.units,Object.fromEntries(fields.map((k,i)=>[k,profile[i]])),Object.fromEntries(rows.map(a=>[n.get(a.party),a.votes])));
+  }
+  return {checks,issues};
+ }
  if(s.year===2020&&s.electionDate==='2020-01-11'&&s.office==='legislative'&&['plains','mountain'].includes(s.ballot)&&['10004','10005','10007','10008','10009'].includes(s.countyCode)){
   const parent=read('assets/history-legislative-2020.json',x=>JSON.parse(fs.readFileSync(x)));
   const profiles=read('assets/history-legislative-turnout-2020.json',x=>JSON.parse(fs.readFileSync(x))).ballots[s.ballot];
