@@ -118,6 +118,40 @@ function reconcile(s){
    }
   }
  }
+ if(s.year===2020&&s.electionDate==='2020-01-11'&&s.office==='legislative'&&s.ballot==='regional'&&['10005','10008'].includes(s.countyCode)){
+  const parent=read('assets/history-legislative-2020.json',p=>JSON.parse(fs.readFileSync(p)));
+  const q=read('assets/history-legislative-turnout-2020.json',p=>JSON.parse(fs.readFileSync(p))).ballots.regional;
+  const x=s.county;
+  const towns=q.town[x],districts=q.district[x],stats=a=>a&&Object.fromEntries(['registered_voters','ballots_cast','valid_votes','invalid_votes'].map((k,i)=>[k,a[i]]));
+  const safe=(u,scope)=>u.districtCode===scope&&u.townCode?.startsWith(s.countyCode);
+  if(!towns||!districts)return {checks,issues:[...issues,{scope:x,field:'historical_data_parent',state:'unknown'}]};
+  const rosterByDistrict=new Map();
+  for(const [scope,summary] of Object.entries(districts)){
+   const n='0'+scope,k=x+'第'+n+'选区',id='legislative:2020:regional:'+x+':'+k;
+   const roster=parent.candidacies.filter(c=>c.contest_id===id);
+   if(!roster.length)issues.push({scope:k,field:'district_candidate_coverage',state:'unknown'});
+   const expected=new Map(roster.map(r=>[r.candidacy_id,r.votes]));
+   rosterByDistrict.set(n,expected);
+   record(k,s.units.filter(u=>safe(u,n)),stats(summary),Object.fromEntries(roster.map(r=>[r.ballot_number,r.votes])));
+  }
+  for(const [town,summary] of Object.entries(towns)){
+   const returns=parent.rows.filter(r=>r.electorate==='regional'&&r.type==='legislative'&&r.level==='town'&&r.county===x&&r.town===town);
+   const modes=new Set(returns.map(u=>u.district));
+   const group=s.units.filter(u=>u.town===town);
+   if(modes.size!==1||new Set(group.map(u=>u.districtCode)).size!==1||!group.every(u=>modes.has(x+'第'+u.districtCode+'选区'))){
+    issues.push({scope:town,field:'district_town_relation',state:'conflict'});continue;
+   }
+   record(town,group,stats(summary),Object.fromEntries(returns.map(r=>[r.number,r.votes])));
+  }
+  for(const u of s.units){
+   const expected=rosterByDistrict.get(u.districtCode);
+   if(!expected||!Object.hasOwn(towns,u.town)||!u.townCode?.startsWith(s.countyCode)||
+      u.votes.length!==expected.size||u.votes.some(([k])=>!expected.has(k)))
+    issues.push({scope:u.id,field:'historical_exact_ballot_scope',state:'conflict'});
+  }
+  record(x,s.units,stats(q.county[x]),null);
+  return {checks,issues};
+ }
  if(s.year===2020&&s.office==='legislative'&&s.ballot==='regional'&&s.countyCode==='10016'){
   const p=read('assets/history-legislative-2020.json',p=>JSON.parse(fs.readFileSync(p)));
   const q=read('assets/history-legislative-turnout-2020.json',p=>JSON.parse(fs.readFileSync(p))).ballots.regional;
