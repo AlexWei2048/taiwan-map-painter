@@ -1138,3 +1138,18 @@ for(const [county,code,units,votes] of [['台北市','63000',456,2280],['花莲�
   assert.equal(await p.locator('#villageMap path[data-unit]').count(),0);
  });
 }
+test('Village 2022 township restored glyph labels color all 13 exact dated villages',{timeout:120000},async t=>{
+ const cases=JSON.parse(await readFile('sources/villages/2022-township-glyph-map-acceptance.json','utf8')).claims;
+ for(const [code,county] of [['10007','彰化县'],['10008','南投县'],['10009','云林县'],['10013','屏东县']]){
+  const p=await page(t,route('township',2022,county));
+  await p.waitForFunction(c=>HistoryVillages.getData()?.shards[0]?.countyCode===c,code);
+  for(const x of cases.filter(k=>k.countyCode===code)){
+   await p.selectOption('#villageTownFilter',x.townCode);
+   const path=p.locator('#villageMap path[data-unit="'+x.unitId+'"]');await path.waitFor();
+   const attr=await path.evaluate(el=>[el.getAttribute('fill'),el.getAttribute('aria-label')]);
+   assert.ok(attr[0]&&attr[0]!=='none'&&attr[0]!=='transparent'&&attr[1].includes(x.displayLabel),JSON.stringify(attr));
+   const state=await p.evaluate(id=>{const d=HistoryVillages.getData();return [d.matches.get(id)?.id,d.geometryByCounty.values().next().value?.date,d.units.find(u=>u.id===id)?.statistics.valid_votes]},x.unitId);
+   assert.equal(state[0],x.geometryId);assert.equal(state[1],'2022-11-18');assert.ok(state[2]>0);
+  }
+ }
+});
