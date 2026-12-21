@@ -99,6 +99,7 @@
   Object.assign(options,{"by:township:2024-04-13:台东县:大武鄉":{"file":"assets/historical-by-election-returns/2024-04-13-dawu-village-results.json","count":5,"office":"township","ballot":"regional"}});
   Object.assign(options,{"by:council:2008-04-12:澎湖县:3":{"file":"assets/historical-by-election-returns/2008-04-12-baisha-verified-village-results.json","count":15,"office":"council","ballot":"regional"},"by:township:2024-07-27:屏东县:長治鄉":{"file":"assets/historical-by-election-returns/2024-07-27-changzhi-verified-village-results.json","count":16,"office":"township","ballot":"regional"},"by:township:2024-04-13:苗栗县:苗栗市":{"file":"assets/historical-by-election-returns/2024-04-13-miaoli-verified-village-results.json","count":28,"office":"township","ballot":"regional"},"by:township:2024-04-13:云林县:虎尾鎮":{"file":"assets/historical-by-election-returns/2024-04-13-huwei-verified-village-results.json","count":29,"office":"township","ballot":"regional"}});
   Object.assign(options,{"by:council:2024-04-13:宜兰县:4":{"file":"assets/historical-by-election-returns/2024-04-13-yilan-council-verified-village-results.json","count":16,"office":"council","ballot":"regional"},"by:council:2024-06-01:新竹县:7":{"file":"assets/historical-by-election-returns/2024-06-01-hsinchu-council-verified-village-results.json","count":12,"office":"council","ballot":"regional"}});
+  Object.assign(options,{"by:council:2024-04-13:台中市:15":{"file":"assets/historical-by-election-returns/2024-04-13-taichung-verified-village-results.json","count":2,"office":"council","ballot":"plains","partial":true},"by:township:2024-04-13:云林县:麥寮鄉":{"file":"assets/historical-by-election-returns/2024-04-13-mailiao-verified-village-results.json","count":13,"office":"township","ballot":"regional"},"by:township:2025-01-18:南投县:草屯鎮":{"file":"assets/historical-by-election-returns/2025-01-18-caotun-verified-village-results.json","count":27,"office":"township","ballot":"regional"}});
   const proof=options[contest?.id];if(!proof)return null;
   const block=el('details','','region-trend-disclosure');
   block.id='byElectionPrintedVillageReturns';
@@ -113,7 +114,7 @@
     const data=await res.json();
     if(data.contestId!==contest.id||data.date!==contest.date||data.mapRenderable!==false||
        (proof.office&&(contest.office!==proof.office||contest.electorate!==proof.ballot||data.office!==proof.office||data.ballot!==proof.ballot))||
-       !(proof.partial?['official-form8-partial-village-results']:['official-printed-village-download-only','official-form8-village-results', 'official-cec-database-village-results','official-cec-workbook-village-results']).includes(data.publicationStatus)||!Array.isArray(data.units)||data.units.length!==proof.count||
+       !(proof.partial?['official-form8-partial-village-results','official-cec-database-partial-village-results']:['official-printed-village-download-only','official-form8-village-results', 'official-cec-database-village-results','official-cec-workbook-village-results']).includes(data.publicationStatus)||!Array.isArray(data.units)||data.units.length!==proof.count||
        !Array.isArray(data.ballotOrder)||data.ballotOrder.length!==contest.candidates.length||
        !data.ballotOrder.every((b,i)=>b.number===contest.candidates[i]?.number&&n(b.name)===n(contest.candidates[i]?.name)))throw Error('村里票表与场次不符');
     if(!block.isConnected)return;
