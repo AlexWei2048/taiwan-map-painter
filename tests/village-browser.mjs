@@ -1065,3 +1065,14 @@ test('Village 2018 island mayor results show verified tables without an unverifi
   assert.equal(await p.locator('#villageMap path[data-unit]').count(),0);
  }
 });
+test('Village 2018 Lienchiang mayor shows one village and eight joint returns without splitting',{timeout:90000},async t=>{
+ const p=await page(t,route('mayor',2018,'连江县'));
+ await p.waitForFunction(()=>HistoryVillages.getData()?.shards[0]?.countyCode==='09007');
+ assert.deepEqual(await p.evaluate(()=>{
+  const d=HistoryVillages.getData();
+  return [d.units.length,d.units.filter(u=>u.unitType==='village').length,d.units.filter(u=>u.unitType==='combined').length,d.matches.size,d.geometryByCounty.get('09007').status];
+ }),[9,1,8,0,'boundary_pending']);
+ await p.click('#villageView-results');
+ assert.ok(await p.locator('#villageResultsSection table tbody tr').count()>0);
+ assert.equal(await p.locator('#villageMap path[data-unit]').count(),0);
+});
