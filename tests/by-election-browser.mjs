@@ -781,7 +781,7 @@ test('Zhongli 2010 district publishes the legal 73-village table, not modern geo
  assert.deepEqual(errors,[]);
 });
 
-test('January 2010 distinguishes the partial Taoyuan village table and complete Taichung official rows with scope-locked Taichung reference geometry',{timeout:90000},async t=>{
+test('January 2010 shows scope-locked reference geometry for partial Taoyuan and complete Taichung official rows',{timeout:90000},async t=>{
  const executablePath=process.env.ISLAND_TEST_CHROMIUM||undefined;
  const browser=await chromium.launch({headless:true,executablePath,args:executablePath?['--no-sandbox']:[]});t.after(()=>browser.close());
  const page=await browser.newPage({viewport:{width:390,height:860}}),errors=[];
@@ -792,7 +792,15 @@ test('January 2010 distinguishes the partial Taoyuan village table and complete 
   await block.locator('summary').click();
   await block.locator('tbody tr').nth(count-1).waitFor();
   assert.equal(await block.locator('tbody tr').count(),count);
-  if(partial){assert.match(await block.textContent(),/部分村里結果|部分村里结果/);assert.doesNotMatch(await block.textContent(),/裕成里|瑞溪里/);assert.equal(await block.locator('[data-reference-village]').count(),0);}
+  if(partial){
+   const geom=block.locator('[data-reference-village]');await geom.nth(92).waitFor();
+   assert.equal(await geom.count(),93);
+   assert.match(await block.textContent(),/部分村里結果|部分村里结果/);
+   assert.match(await block.textContent(),/非投票日法定界线/);
+   assert.doesNotMatch(await block.textContent(),/裕成里|瑞溪里/);
+   const titles=await geom.evaluateAll(nodes=>nodes.map(x=>x.getAttribute('aria-label')));
+   assert.ok(titles.every(x=>x&&!/富冈里|富丰里|裕成里|裕新里|金溪里|三民里|三湖里|头湖里|高山里|高上里|梅溪里|瑞溪里/.test(x)));
+  }
   else {
    const geom=block.locator('[data-reference-village]');await geom.nth(63).waitFor();
    assert.equal(await geom.count(),64);
