@@ -1,0 +1,66 @@
+{
+  "018": {
+    "notice": "https://web.cec.gov.tw/hcec/article/25206",
+    "pdf": "https://web.cec.gov.tw/api/file/07d0932c-309f-44df-a865-32aee803efe2.pdf",
+    "fileSha256": "11c0cc54e0261d478e1dff1ad540f2e7b9503fb01341fcf394c318134ae95d9a",
+    "officialScopeColumn": "所轄里、鄰範圍",
+    "expectedStations": 299,
+    "parsedStations": 299,
+    "matchingStations": 299,
+    "distinctExactVillages": 122,
+    "missingStationNumbers": [],
+    "additionalStationNumbers": [],
+    "differentLabels": {},
+    "exactTownAndVillageStations": 299,
+    "differences": {},
+    "source": "https://web.cec.gov.tw/hcec/article/25206",
+    "pdfSha256": "11c0cc54e0261d478e1dff1ad540f2e7b9503fb01341fcf394c318134ae95d9a",
+    "missingParsedStations": [],
+    "additionalParsedStations": []
+  },
+  "007": {
+    "notice": "https://bulletin.cec.gov.tw/index2.php?dir=01選舉公報/04縣市長/107年/09彰化縣",
+    "pdf": "https://bulletin.cec.gov.tw/01選舉公報/04縣市長/107年/09彰化縣/彰化縣縣長.PDF",
+    "fileSha256": "827d4b1ce1bea61c8f6ad1a1973d4095744a19498d1dbc5696eba028284e3805",
+    "officialScopeColumn": "所轄村里或鄰名稱",
+    "expectedStations": 1049,
+    "parsedStations": 1049,
+    "matchingStations": 1048,
+    "distinctExactVillages": 588,
+    "missingStationNumbers": [],
+    "additionalStationNumbers": [],
+    "differentLabels": {
+      "741": {
+        "page": 2,
+        "printedTown": "埔心鄉",
+        "printedLabels": [],
+        "scopeAsPrinted": "埤",
+        "structuredScope": [
+          "埔心鄉",
+          "埤脚村"
+        ],
+        "visuallyConfirmedPrintedScope": "埤腳村",
+        "review": "PDF p2 row 741, region x=885..1188, y=1166..1215 at ×3; extraction lost 腳村; compare explicit scope only, retain two exact spellings."
+      }
+    },
+    "exactTownAndVillageStations": 1048,
+    "differences": {
+      "741": {
+        "page": 2,
+        "printedTown": "埔心鄉",
+        "printedLabels": [],
+        "scopeAsPrinted": "埤",
+        "structuredScope": [
+          "埔心鄉",
+          "埤脚村"
+        ],
+        "visuallyConfirmedPrintedScope": "埤腳村",
+        "review": "PDF p2 row 741, region x=885..1188, y=1166..1215 at ×3; extraction lost 腳村; compare explicit scope only, retain two exact spellings."
+      }
+    },
+    "source": "https://bulletin.cec.gov.tw/index2.php?dir=01選舉公報/04縣市長/107年/09彰化縣",
+    "pdfSha256": "827d4b1ce1bea61c8f6ad1a1973d4095744a19498d1dbc5696eba028284e3805",
+    "missingParsedStations": [],
+    "additionalParsedStations": []
+  }
+}

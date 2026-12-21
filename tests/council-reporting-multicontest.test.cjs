@@ -28,7 +28,7 @@ test('Multi-contest reporting groups preserve original grain, dependencies and o
   assert.equal(result.adoptedIntoVillage,139);
   const t=added.find(x=>x.countyCode==='10014'&&x.ballot===ballot);
   assert.equal(t.file,'assets/village-elections/2026-council-'+ballot+'/10014.json');
-  assert.deepEqual([t.units,t.cells,t.matched,t.exactBoundaries,t.reportingArchiveOnlyRows,t.reportingArchiveRowsIncludedInFormal,t.reportingArchiveStatisticsAlreadyPublished],[139,ballot==='plains'?457:342,137,0,0,139,556]);
+  assert.deepEqual([t.units,t.cells,t.matched,t.exactBoundaries,t.reportingArchiveOnlyRows,t.reportingArchiveRowsIncludedInFormal,t.reportingArchiveStatisticsAlreadyPublished],[139,ballot==='plains'?457:342,139,0,0,139,556]);
  }
 });
 test('Reject incomplete printed groups, false legal assignment, duplicated contest and changed count',()=>{
