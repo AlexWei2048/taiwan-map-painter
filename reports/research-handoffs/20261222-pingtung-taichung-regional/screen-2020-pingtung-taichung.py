@@ -9,7 +9,7 @@ v=next(x for x in reg['versions'] if x['version']=='atlas-108-local-2020')
 assert (v['date'],v['exactElectionDayBoundary'])==('2019-11-21',False)
 aliases={'66000220004': ('龜壳里','龜売里')}
 expected_invalid={'66000160002','66000280005'}
-dated_holds={**{k:'NLSC-110-04-19-Jiuru-change-effective-date-unverified' for k in ('10013080001','10013080002','10013080003','10013080005','10013080006')}, **{k:'NLSC-110-08-West-District-change-effective-date-unverified' for k in ('66000040020','66000040023')}}
+dated_holds={**{k:'NLSC-110-04-19-Jiuru-change-effective-date-unverified' for k in ('10013080001','10013080002','10013080003','10013080005','10013080006')}, **{k:'NLSC-110-08-West-District-change-effective-date-unverified' for k in ('66000040020','66000040023')},**{k:'official-cadastral-correction-109_0024-effective-date-unverified' for k in ('66000020017','66000270031')}}
 out={}; observed_invalid=set();used_aliases=set()
 for cid,q in roster.items():
  c=cid; path=p/f'shape{c}.json'; render=base/v['countyFiles'][c]

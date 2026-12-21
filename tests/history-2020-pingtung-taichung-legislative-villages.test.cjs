@@ -3,7 +3,7 @@ const test=require('node:test'), A=require('node:assert/strict'), C=require('../
 const G=require('../assets/village-geography.json'), M=require('../assets/village-elections/manifest.json');
 const manifest=M.datasets.find(x=>x.id==='2020-legislative-regional');
 const proof=require('../reports/research-handoffs/20261222-pingtung-taichung-regional/map-proof.json');
-for(const [code,unitCount,voteCount,checks,mapCount] of [['10013',451,3486,423,434],['66000',625,3136,327,621]])test(code+' official 2020 CEC village rows, historical references, held and exact aliases',()=>{
+for(const [code,unitCount,voteCount,checks,mapCount] of [['10013',451,3486,423,434],['66000',625,3136,327,619]])test(code+' official 2020 CEC village rows, historical references, held and exact aliases',()=>{
  const e=manifest.counties.find(k=>k.code===code);
  const s=require('../'+e.file);
  A.deepEqual(C.validate(s),[]);

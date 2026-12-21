@@ -23,7 +23,7 @@ def replace(file,old,new):
  f=root/file; s=f.read_text(); assert s.count(old)==1,(file,old,s.count(old))
  f.unlink();f.write_text(s.replace(old,new))
 line="const central2020Reference = Object.freeze({'10005':264,'10008':237,'10014':132,'10017':157,'10018':114,'10020':84,'10007':589,'10009':386,'10010':351});"
-replace('history-village-core.js',line,line.replace("'10010':351","'10010':351,'10013':434,'66000':621"))
+replace('history-village-core.js',line,line.replace("'10010':351","'10010':351,'10013':434,'66000':619"))
 replace('history-village-core.js'," '03:10007240:0011': ['10007','10007240011','台西村','臺西村'],"," '03:10007240:0011': ['10007','10007240011','台西村','臺西村'],\n '01:66000220:0004': ['66000','66000220004','龜壳里','龜売里'],")
 replace('scripts/village-reconciliation.cjs',"['10005','10008','10014','10017','10018','10020','10007','10009','10010'].includes(s.countyCode)","['10005','10008','10014','10017','10018','10020','10007','10009','10010','10013','66000'].includes(s.countyCode)")
 for file in ('index.html','map-v60.html','history-loader.js','history-villages.js','tests/yunlin-village-assets-version.test.cjs'):
