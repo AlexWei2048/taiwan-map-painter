@@ -481,7 +481,7 @@
     },
     {
       "station": "0154",
-      "village": "埔頭里",
+      "village": "堀頭里",
       "votes": [
         130,
         238,
@@ -491,7 +491,8 @@
       "valid": 396,
       "invalid": 5,
       "ballots": 401,
-      "electorate": 821
+      "electorate": 821,
+      "indexedOCRLabel": "埔頭里"
     },
     {
       "station": "0155",
@@ -1031,7 +1032,8 @@
         "valid": 724,
         "invalid": 3
       },
-      "referenceCodeCandidate": null
+      "referenceCodeCandidate": "10009030011",
+      "formalName": "穎川里"
     },
     {
       "name": "延平里",
@@ -1092,7 +1094,7 @@
       "referenceCodeCandidate": "10009030018"
     },
     {
-      "name": "埔頭里",
+      "name": "堀頭里",
       "stations": [
         "0154"
       ],
@@ -1108,7 +1110,8 @@
         "valid": 396,
         "invalid": 5
       },
-      "referenceCodeCandidate": null
+      "referenceCodeCandidate": "10009030019",
+      "formalName": "堀頭里"
     },
     {
       "name": "安溪里",
@@ -1375,9 +1378,19 @@
   "referenceGeometry": {
     "date": "2022-11-18",
     "source": "assets/village-history/2022-11-18/10009.json",
-    "initialMatches": 27,
-    "topologyVerified": false,
-    "exactElectionDayBoundary": false
+    "initialMatches": 29,
+    "topologyVerified": true,
+    "exactElectionDayBoundary": false,
+    "validGeometries": 29,
+    "positiveAreaOverlaps": 0
   },
-  "completion": "candidate only; fix PDF digest and independently replay; screen dated geometry before approval"
+  "completion": "candidate only; fix PDF digest and independently replay; screen dated geometry before approval",
+  "officialLabelDisambiguation": {
+    "printedSourcePage": 2,
+    "observations": [
+      "0154 原印堀頭里，网页文字识别误作埔頭里",
+      "0148–0149 原印异体頴川里；虎尾镇公所列穎川里。保留原印，再关联同一稳定代码。"
+    ],
+    "officialCurrentRoster": "https://huwei.yunlin.gov.tw/cp.aspx?n=20400"
+  }
 }
