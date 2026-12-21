@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "20261222-hsinchu-changhua-taitung",
-  "release": "release/20261222-hsinchu-changhua-taitung",
-  "base": "91a143d57478ccca0b9e4e1c8025df0a68005270",
+  "reviewRevision": "20261222-last-four-2018-mayors",
+  "release": "release/20261222-last-four-2018-mayors",
+  "base": "776ced5b5150f3291d19b378a4bdd5ef2f8879d2",
   "acceptedCandidates": [
-    "081e33c1a53e698b9a2ef73bc83e8ca277b14037"
+    "21daf1c921662b91cfd14d5ea9c2cf0dc7372d71"
   ],
   "remaining": [
-    "2018 Hsinchu City and Changhua mayors: 711 official village rows, 3,677 candidate vote cells and 2,844 core statistics; report boundary gaps and color no unverified historical geometries. Official station jurisdiction replays cover 1,348 station numbers with one visually confirmed graphical spelling variant. Checks do not infer election boundaries from polling addresses.",
-    "2026 Taitung Meilong/Beiyuan: four ballot-village reference matches, both official scope and final results replayed, official 2026-11-26 valid non-overlapping polygons. Main geometry files and all vote rows unchanged. Labels retain reference-only caveat. Geometry, data and both web loader cache keys reviewed. 1,803 local calculation/contract checks, audit 0 errors, 6 local browser tests."
+    "CEC replays all 1,052 new official village rows, 4,041 candidate vote cells, 4,208 core statistics; 521 official parent checks and 520 NCCU checks, no differences. All 22 jurisdictions now have results tables after merge. Not 22 precise village-map layers.",
+    "Historic village boundary not certified in this batch. 2019 Fengbin/Changbin coastal correction rules out wholesale substitution. Preserve map pending state and exact previous data. Local 1,709 logic tests, 8 target browser results/CSV tests, and village evaluation 0 errors."
   ]
 }
