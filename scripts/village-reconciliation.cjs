@@ -87,7 +87,7 @@ function datongVersionParents(s,c,units,roster,parent){
 }
 function reconcile(s){
  const localContest=s.year===2026&&['council','township'].includes(s.office)||s.year===2022&&s.office==='township';
- const island2018=s.year===2018&&s.electionDate==='2018-11-24'&&s.ballot==='regional'&&['10016','09020','09007','10004','10002','10013','65000','63000','10015','68000','64000'].includes(s.countyCode);
+ const island2018=s.year===2018&&s.electionDate==='2018-11-24'&&s.ballot==='regional'&&['10016','09020','09007','10004','10002','10013','65000','63000','10015','68000','64000','67000'].includes(s.countyCode);
  const localMayor=s.office==='mayor'&&(s.year===2026||island2018||s.countyCode==='10020'&&s.year===2022||s.countyCode==='10015'&&s.year===2014);
  const candidates=new Map(s.candidates.map(c=>[c.id,String(c.number)]));
  const groups=new Map(),issues=[],versions=[],seen=new Set();let checks=0;
