@@ -1228,3 +1228,21 @@ test('Kaohsiung 2020 by-election shows partial village results and colors the ve
  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
  assert.deepEqual(errors,[]);
 });
+
+test('Chiayi 2006 by-election colors 106 old-boundary villages without borrowing modern geography',{timeout:70000},async t=>{
+ const browser=await chromium.launch({headless:true});t.after(()=>browser.close());
+ const page=await browser.newPage({viewport:{width:1280,height:850}}), errors=[];
+ page.on('pageerror',e=>errors.push(e.message));
+ const id='by:legislative:2006-03-11:嘉义市:all';
+ await page.goto(base+'#/history/legislative/2006?nature=by-election&byContest='+encodeURIComponent(id));
+ const box=page.locator('#byElectionPrintedVillageReturns');await box.locator('summary').click();
+ const shape=box.locator('[data-reference-village="10020020018"]');await shape.waitFor();
+ assert.equal(await box.locator('[data-reference-village]').count(),106);
+ assert.equal(await box.getByRole('region',{name:'村里得票与投票统计',exact:true}).locator('tbody tr').count(),108);
+ assert.match(await box.textContent(),/建国里.*大业里.*仅列票表/s);
+ await shape.focus();await page.keyboard.press('Enter');
+ assert.match(await box.locator('[data-by-village-detail]').textContent(),/684 票.*553 票/s);
+ await page.setViewportSize({width:390,height:844});
+ assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+ assert.deepEqual(errors,[]);
+});

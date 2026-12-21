@@ -193,6 +193,8 @@
        if(reference.withheldSourceRows){
         note.firstChild.textContent='部分村里结果。当前范围 '+fmt(rows.length)+' 个村里；下图为历史参考，不是投票日法定边界。仅显示已经按原表名称及代码核实的独立票表，原表合报或范围未确定部分不着色、不拆票。';
        }
+       const tableOnly=reference.tableOnlyVillages?.filter(([t])=>!town||n(t)===n(town.name));
+       if(tableOnly?.length)note.append(' '+tableOnly.map(([t,v])=>n(t)+n(v)).join('、')+'尚无可对应的旧界，仅列票表，不着色。');
        content.insertBefore(panel,view);
       }else if(town&&reference.uncoloredTowns?.some(x=>n(x)===n(town.name))){
        note.firstChild.textContent=n(town.name)+'缺完整的独立村里票表，不绘制村里着色；可查看乡镇总计及下方原表合报。';
