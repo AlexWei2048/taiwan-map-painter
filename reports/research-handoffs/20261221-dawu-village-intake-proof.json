@@ -1,0 +1,164 @@
+{
+  "base": "654858d00d93f6b7fe06498cecc7eca52ca89e2e",
+  "contest": "by:township:2024-04-13:台东县:大武鄉",
+  "stableTaskId": "village:by:township:2024-04-13:台东县:大武鄉",
+  "source": {
+    "returns": {
+      "url": "https://web.cec.gov.tw/api/file/9019919f-aa14-4240-a37e-a50a6caf6c6b.pdf#page=1",
+      "sha256": "0ad99bf3d2b8e70b9c78ea6aceb2c0fadcdb9ace5996baccc5bed99e4804d7c4"
+    },
+    "roster": {
+      "url": "https://web.cec.gov.tw/api/file/3db748c1-1139-4847-b935-d5bdfaf2269e.pdf#page=1",
+      "sha256": "965171b07ecee827db06dffc60d90ae2908de82cee8f9f34d2b87897c678a214",
+      "scope": "公报左栏（一）表；独立清阅图像，原PDF文字层第5所误读10-11，图像清楚为10-17"
+    }
+  },
+  "candidateOrder": [
+    {
+      "number": 1,
+      "name": "王景昌"
+    },
+    {
+      "number": 2,
+      "name": "高春花"
+    },
+    {
+      "number": 3,
+      "name": "蕭國書"
+    }
+  ],
+  "rows": [
+    {
+      "village": "南興村",
+      "referenceCode": "10014100005",
+      "stations": [
+        {
+          "id": 1,
+          "geographicScopeAsPrinted": "全村"
+        }
+      ],
+      "votes": [
+        209,
+        97,
+        3
+      ],
+      "statistics": {
+        "electorate": 535,
+        "ballots": 312,
+        "valid": 309,
+        "invalid": 3
+      }
+    },
+    {
+      "village": "尚武村",
+      "referenceCode": "10014100004",
+      "stations": [
+        {
+          "id": 2,
+          "geographicScopeAsPrinted": "全村"
+        }
+      ],
+      "votes": [
+        396,
+        157,
+        20
+      ],
+      "statistics": {
+        "electorate": 1263,
+        "ballots": 579,
+        "valid": 573,
+        "invalid": 6
+      }
+    },
+    {
+      "village": "大武村",
+      "referenceCode": "10014100003",
+      "stations": [
+        {
+          "id": 3,
+          "geographicScopeAsPrinted": "全村"
+        }
+      ],
+      "votes": [
+        365,
+        155,
+        33
+      ],
+      "statistics": {
+        "electorate": 1192,
+        "ballots": 557,
+        "valid": 553,
+        "invalid": 4
+      }
+    },
+    {
+      "village": "大鳥村",
+      "referenceCode": "10014100002",
+      "stations": [
+        {
+          "id": 4,
+          "geographicScopeAsPrinted": "全村"
+        }
+      ],
+      "votes": [
+        256,
+        262,
+        6
+      ],
+      "statistics": {
+        "electorate": 1024,
+        "ballots": 526,
+        "valid": 524,
+        "invalid": 2
+      }
+    },
+    {
+      "village": "大竹村",
+      "referenceCode": "10014100001",
+      "stations": [
+        {
+          "id": 5,
+          "geographicScopeAsPrinted": "10–17鄰"
+        },
+        {
+          "id": 6,
+          "geographicScopeAsPrinted": "1–9鄰"
+        }
+      ],
+      "votes": [
+        138,
+        284,
+        11
+      ],
+      "statistics": {
+        "electorate": 707,
+        "ballots": 435,
+        "valid": 433,
+        "invalid": 2
+      }
+    }
+  ],
+  "townshipTotals": {
+    "electorate": 4721,
+    "ballots": 2409,
+    "valid": 2392,
+    "invalid": 17
+  },
+  "referenceGeometry": {
+    "status": "potential_dated_reference_only",
+    "version": "atlas-111-local-2022",
+    "date": "2022-11-18",
+    "path": "assets/village-history/2022-11-18/10014.json",
+    "sha256": "679644e509e2472fbe3c92c8d6bac0d1d699cf9c5fd04613800752d15297d332",
+    "exactElectionDayBoundary": false,
+    "uniqueVillageMatches": 5
+  },
+  "verification": {
+    "allStationsDisjoint": true,
+    "totalsMatchFormal": true,
+    "mapLegalBoundary": false,
+    "status": "candidate_only",
+    "nccuVillageSource": "unchecked",
+    "taiwanVotesVillageSource": "unchecked"
+  }
+}
