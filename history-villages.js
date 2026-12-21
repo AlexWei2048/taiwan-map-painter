@@ -51,7 +51,7 @@ function backActions(){
  back.id='villageReturnParent';all.id='villageReturnAll';bar.append(back);if(parent.county)bar.append(all);return bar;
 }
 async function json(url){const ctrl=new AbortController(),t=setTimeout(()=>ctrl.abort(),30000);try{const r=await fetch(url,{signal:ctrl.signal});if(!r.ok)throw Error('资料读取失败 HTTP '+r.status);return await r.json()}finally{clearTimeout(t)}}
-async function getManifest(){if(manifest)return manifest;if(!manifestPromise)manifestPromise=json('assets/village-elections/manifest.json?v=20261222-indigenous-2020-central-ref-v1').then(m=>{if(m.schemaVersion!==1||!Array.isArray(m.datasets))throw Error('村里目录版本错误');return manifest=m}).catch(e=>{manifestPromise=null;throw e});return manifestPromise}
+async function getManifest(){if(manifest)return manifest;if(!manifestPromise)manifestPromise=json('assets/village-elections/manifest.json?v=20261222-party-2016-all-v1').then(m=>{if(m.schemaVersion!==1||!Array.isArray(m.datasets))throw Error('村里目录版本错误');return manifest=m}).catch(e=>{manifestPromise=null;throw e});return manifestPromise}
 function ballotOptions(office=context.office){if(office==='council'){const present=root.History2022View?.combinedIdentities?.()||[],pooled=present.includes('indigenous')&&!present.includes('plains')&&!present.includes('mountain');return [['all','所有议员'],['regional','区域议员'],...(!pooled?[['plains','平地少数民族议员'],['mountain','山地少数民族议员']]:[]),...(present.includes('indigenous')?[['indigenous','少数民族（合设）议员']]:[])]}return office==='legislative'?[['all','所有民代'],['regional','区域民代'],...(context.year>=2008?[['party','不分区政党票']]:[]),['plains','平地少数民族民代'],['mountain','山地少数民族民代']]:[]}
 function effectiveBallot(){const ids=ballotOptions().map(([id])=>id);return ids.includes(state.ballot)?state.ballot:ids.includes('all')?'all':'regional'}
 function datasetFor(ballot){return manifest?.datasets.find(d=>d.year===context.year&&d.office===context.office&&d.ballot===ballot)}
@@ -167,7 +167,7 @@ function sourceInfo(u){
  if(byFile)return byFile;
  // A village archive may describe its members without a per-file provenance row.
  return u.sourceGrain==='official_aggregate_village_record'&&!u.sourceGroup
-  ?files.find(p=>p.delivery==='official_structured_village_as_published'&&p.members?.some(m=>m.path?.endsWith('/elctks.csv')))||null
+  ?files.find(p=>p.delivery==='official_structured_village_as_published'&&p.members?.some(m=>/\/elctks(?:_T4)?\.csv$/.test(m.path||'')))||null
   :null;
 }
 function sourceFor(u){return sourceInfo(u)?.url||''}

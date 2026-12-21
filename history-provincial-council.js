@@ -189,7 +189,96 @@ function exportSelection(d,selection={},normalize=x=>x){
  for(const r of [...rows].sort((a,b)=>group(a).localeCompare(group(b),'zh')||b.votes-a.votes||Number(a.number)-Number(b.number)))out.push([1994,'台湾省议员',normalize(r.county),normalize(r.town),'区域',r.number,normalize(r.name),r.gender,r.incumbent===null||termConflict(d,r,normalize)?'待核':r.incumbent===true?'现任':'',normalize(r.party),r.votes,(100*r.votes/totals.get(group(r))).toFixed(4)+'%',r.elected?'是':'']);
  return '\uFEFF'+out.map(r=>r.map(q).join(',')).join('\r\n');
 }
- return {OFFICE,YEARS,validate,adjudicate,load,levels,geometry,townResult,coverage,workspaceSnapshot,choices,workspaceResult,exportSelection,clearPending:()=>{pending=null}};
+ const KH94Path='reports/history-expansion-provincial-council-1994-kaohsiung-minority-original.json';
+ const KH94Source='https://web.cec.gov.tw/api/file/246c4ebe-120f-4c39-a43d-4ce7c8b563b4.pdf';
+ const KH94Overview='https://web.cec.gov.tw/api/file/e9d962fc-e772-41c8-840e-6516005ecacd.pdf';
+ function kaohsiung1994LocalReporting(d,archive,normalize=x=>x){
+  const fail=()=>{throw Error('1994年原高雄县少数民族原表范围或汇总不符')};
+  const src=archive?.sources?.countyOriginal;
+  if(validate(d).length||archive.office!==OFFICE||archive.electionDate!=='1994-12-03'||archive.county!=='高雄縣'||
+    src?.url!==KH94Source||src.sha256!=='cb767999939ff1a051a9feb3ea1d6072ee1360ef09c13418374d9cca0bb40633'||
+    archive.minority?.length!==2)fail();
+  const reg=d.contests.find(c=>c.electorate==='regional'&&normalize(c.county_name)===normalize('高雄縣'));
+  const scope=new Set(d.townProfiles.filter(t=>t.contest_id===reg?.contest_id).map(r=>normalize(r.town)));
+  if(scope.size!==27)fail();
+  const stats=x=>Object.fromEntries(fields.map(k=>[k,x[k]]));
+  const valid=x=>x&&fields.every(f=>safe(x[f]))&&x.valid_votes+x.invalid_votes===x.ballots_cast&&x.ballots_cast<=x.registered_voters;
+  const groups=archive.minority.map((x,i)=>{
+   const districtCode=i?'mountain':'plains-south',name=i?'山地少数民族':'平地少数民族南区',p=9+2*i;
+   const contest=d.contests.find(r=>r.contest_id==='provincial-council:1994:'+(i?'mountain':'plains')+':'+districtCode);
+   const official=d.candidacies.filter(r=>r.contest_id===contest?.contest_id);
+   const n=i?5:3, expected=i?[22,39,209,1295,2331]:[139,40,181];
+   if(!contest||x.scope!=='kaohsiung-county-only'||x.districtCode!==districtCode||x.pdfPages.join()!==[p,p+1].join()||
+     official.length!==n||x.candidates.length!==n||x.towns.length!==27||!valid(x.countyStatistics)||
+     fields.some(f=>x.countyStatistics[f]>contest[f]))fail();
+   const candidates=x.candidates.map((c,j)=>{
+    const o=official.find(r=>r.ballot_number===String(c.number));
+    if(c.number!==j+1||!o||normalize(o.candidate_name)!==normalize(c.name)||c.countyVotes!==expected[j]||c.countyVotes>o.votes)fail();
+    return {number:c.number,name:normalize(c.name)};
+   });
+   const used=new Set();
+   const towns=x.towns.map((u,j)=>{
+    const town=normalize(u.town);if(!scope.has(town)||used.has(town)||u.sourcePage!==p+Number(j>=13)||!valid(u.statistics)||
+      u.votes?.length!==n||!u.votes.every(safe)||sum(u.votes,v=>v)!==u.statistics.valid_votes)fail();
+    used.add(town);return {town,votes:u.votes.slice(),statistics:stats(u.statistics),source:KH94Source+'#page='+u.sourcePage};
+   });
+   if(fields.some(f=>sum(towns,t=>t.statistics[f])!==x.countyStatistics[f])||
+     expected.some((v,j)=>sum(towns,t=>t.votes[j])!==v))fail();
+   return {districtCode,name,candidates,towns,statistics:stats(x.countyStatistics),
+     held:i?[[21,22],[40,39]].map(([countyPrint,townAggregate],k)=>({...candidates[k],countyPrint,townAggregate,source:KH94Overview+'#page=1'})):[]};
+  });
+  return {county:normalize('高雄縣'),date:'1994-12-03',groups};
+ }
+ function mountKaohsiung1994LocalReporting(anchor,raw,normalize=x=>x,fetcher=root.fetch){
+  if(!anchor||!raw||anchor.parentElement?.querySelector('#historyKh94Minority'))return;
+  const d=anchor.ownerDocument,E=(tag,t)=>{const n=d.createElement(tag);if(t!==undefined)n.textContent=t;return n};
+  const section=E('details');section.id='historyKh94Minority';section.className='scope-explanation';
+  const title=E('summary','原高雄县少数民族省议员分乡镇票表');
+  const body=E('div');section.append(title,body);anchor.after(section);
+  let loaded=false;
+  section.addEventListener('toggle',async()=>{
+   if(!section.open||loaded)return;
+   loaded=true;body.textContent='正在读取已核对的乡镇原表…';
+   try{
+    const res=await fetcher(KH94Path,{cache:'default'});if(!res.ok)throw Error('HTTP '+res.status);
+    if(!section.isConnected)return;
+    const a=kaohsiung1994LocalReporting(raw,await res.json(),normalize);
+    const intro=E('p','1994 年 12 月 3 日 · 原高雄县 27 乡镇。这里只显示县内报告范围，不是法定少数民族选区。历史边界未核实，不着色。');
+    const ballot=E('select'),town=E('select');ballot.id='kh94Ballot';town.id='kh94Town';
+    const opt=(value,text)=>{const el=E('option',text);el.value=value;return el};
+    ballot.append(...a.groups.map(g=>opt(g.districtCode,g.name)));
+    const lb=E('label','票种');lb.htmlFor=ballot.id;const lt=E('label','乡镇市区');lt.htmlFor=town.id;
+    const toolbar=E('div');toolbar.className='history-overview-controls';toolbar.append(lb,ballot,lt,town);
+    const summary=E('p'),warning=E('p'),source=E('a','分乡镇中选会原表');source.href=KH94Source;source.target='_blank';source.rel='noopener noreferrer';
+    const table=E('table'),head=E('thead'),rows=E('tbody');table.className='history-table';table.append(head,rows);
+    const wrap=E('div');wrap.style.overflowX='auto';wrap.append(table);
+    const dl=E('button','下载当前范围 CSV');dl.type='button';dl.className='button quiet';
+    toolbar.append(dl);
+    const fmt=n=>n.toLocaleString('zh-CN'), labels=['选举人数','投票人数','有效票','无效票'];
+    const selection=()=>{const g=a.groups.find(x=>x.districtCode===ballot.value)??a.groups[0];return {g,results:town.value?g.towns.filter(x=>x.town===town.value):g.towns}};
+    const redraw=()=>{
+     const {g,results}=selection();
+     summary.textContent='原高雄县投票统计：';
+     fields.forEach((f,i)=>summary.append(E('span',(i?' · ':'')+labels[i]+' '),E('strong',fmt(g.statistics[f]))));
+     warning.replaceChildren();
+     if(g.held.length){warning.append('山地票种的县汇总与分乡镇合计不同，不裁定县候选人票数：'+g.held.map(z=>z.name+' 县汇总 '+z.countyPrint+'／分乡镇 '+z.townAggregate).join('；')+'。');const s=E('a','县汇总原表');s.href=KH94Overview+'#page=1';s.target='_blank';s.rel='noopener noreferrer';warning.append(' ',s);}
+     const h=E('tr');
+     for(const lbl of ['乡镇市区',...g.candidates.map(c=>c.number+' '+c.name),...labels]){const x=E('th',lbl);x.scope='col';h.append(x)}
+     head.replaceChildren(h);
+     rows.replaceChildren(...results.map(x=>{const tr=E('tr'),name=E('th',x.town);name.scope='row';tr.append(name,...[...x.votes,...fields.map(f=>x.statistics[f])].map(v=>E('td',fmt(v))));return tr;}));
+    };
+    const selectGroup=()=>{const g=a.groups.find(x=>x.districtCode===ballot.value)??a.groups[0];town.replaceChildren(opt('','全部 27 乡镇'),...g.towns.map(t=>opt(t.town,t.town)));redraw()};
+    ballot.addEventListener('change',selectGroup);town.addEventListener('change',redraw);
+    dl.addEventListener('click',()=>{const {g,results}=selection(),
+      out=[['日期','县市','乡镇市区','票种','号次','候选人','得票数',...labels,'原表']];for(const t of results)g.candidates.forEach((c,i)=>out.push([a.date,a.county,t.town,g.name,c.number,c.name,t.votes[i],...fields.map(k=>t.statistics[k]),t.source]));
+      const csv='\uFEFF'+out.map(r=>r.map(v=>'"'+String(v).replaceAll('"','""')+'"').join(',')).join('\r\n'),uri=root.URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'})),aTag=E('a');
+      aTag.href=uri;aTag.download='1994-原高雄县少数民族省议员-'+g.districtCode+'.csv';aTag.click();root.setTimeout(()=>root.URL.revokeObjectURL(uri),2000);
+    });
+    body.replaceChildren(intro,toolbar,summary,warning,wrap,source);selectGroup();
+   }catch(err){loaded=false;if(section.isConnected)body.textContent='乡镇原表读取失败，未显示未经核实的统计。关闭后可重试。';}
+  });
+ }
+ return {OFFICE,YEARS,validate,adjudicate,load,levels,geometry,townResult,coverage,workspaceSnapshot,choices,workspaceResult,exportSelection,kaohsiung1994LocalReporting,mountKaohsiung1994LocalReporting,clearPending:()=>{pending=null}};
 })(root);
 if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.HistoryProvincialCouncil=api;
 })(typeof globalThis!=='undefined'?globalThis:this);
