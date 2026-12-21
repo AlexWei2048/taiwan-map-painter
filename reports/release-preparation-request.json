@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "20261221-2018-hsinchu-mayor-tables",
-  "release": "release/20261221-2018-hsinchu-mayor-tables",
-  "base": "64d4e9965c89175fda8676e2621507ac4361504e",
+  "reviewRevision": "20261221-2018-yilan-mayor-tables",
+  "release": "release/20261221-2018-yilan-mayor-tables",
+  "base": "9bdd6d0a3b013e9ed5de5964c20e9e1f87e70c92",
   "acceptedCandidates": [
-    "0dfec0368aff9967f3de5c8a30da082ec1ac70cd"
+    "15eb2a79a4ecae026b9e915c283fbb720c427d81"
   ],
   "remaining": [
-    "192 complete original reported single-village returns for Hsinchu county mayor; no verified historical geometry yet, preserve table-only and boundary pending.",
-    "Earlier island mayor data and existing county/town results unchanged."
+    "233 original Yilan village rows are tables only. Official Sept 2018 map shows a boundary change in Toucheng and Suao; do not render a substituted geometry.",
+    "County and town formal totals and the four earlier county shards unchanged."
   ]
 }
