@@ -2,7 +2,7 @@
 const A=require('node:assert/strict'),{test}=require('node:test');
 const r=require('../reports/village-evaluation.json'),q=require('../assets/village-precincts/2026-council-reporting-extension-783-positive.json');
 const supplement=require('../assets/village-precincts/2026-council-reporting-extension-783-glyphs.json');
-for(const [b,n,s,linked] of [['plains',489,1956,189],['mountain',501,2004,264]])test('Changhua '+b+' generated audit keeps the full original-grain annex separate',()=>{
+for(const [b,n,s,linked] of [['plains',489,1956,192],['mountain',501,2004,265]])test('Changhua '+b+' generated audit keeps the full original-grain annex separate',()=>{
  const f=supplement.files.find(x=>x.ballot===b),x=r.regular.find(x=>x.id==='2026-council-'+b+':10007');
  A.deepEqual([x.reportingUnitsFile,x.reportingUnitRows,x.reportingStatisticsFields,x.reportingGrain],[f.file,n,s,q.grain]);
  A.equal(x.status.statistics,'partial_verified');

@@ -1,9 +1,9 @@
 'use strict';
 const {test}=require('node:test'),a=require('node:assert/strict'),fs=require('node:fs');
 const v=require('../history-village-core.js'),r=f=>JSON.parse(fs.readFileSync(f)),g=r('assets/village-geography.json');
-test('Changhua 783 formal results match only 453 verified single-village ballot units',()=>{
+test('Changhua 783 formal results match only 457 verified single-village ballot units',()=>{
  const audit=require('../scripts/council-reporting-changhua-783-intake-audit.cjs');
- for(const [b,n,votes,valid] of [['plains',189,378,673],['mountain',264,2112,1087]]){
+ for(const [b,n,votes,valid] of [['plains',192,384,695],['mountain',265,2120,1120]]){
   const s=r(audit.dataFile(b));assertShape(s);
   const x=audit.audit(r,s,r('assets/history-2026.json'));
   a.equal(x.issues.length,0);a.equal(s.units.length,n);a.equal(s.units.flatMap(u=>u.votes).length,votes);

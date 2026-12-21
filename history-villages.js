@@ -229,7 +229,7 @@ function drawContent(){if(!host||!context||!document.body.classList.contains('vi
  }
  const changhuaScopes=[...(loaded.shards||[]),...(loaded.panels||[]).flatMap(p=>p.data?.shards||[])].some(s=>/^ch783_(plains|mountain)_verified_whole_villages_from_archive$/.test(s.coverageScope||''));
  if(changhuaScopes){
-  const scope=note('彰化县少数民族议员：村里结果仅显示已核实的平地189里和山地264里，不代表全县或选区总票。着色仅用 2026-11-26 参考图资，非投票日法定边界；合报及未核范围不分摊。');
+  const scope=note('彰化县少数民族议员：村里结果仅显示已核实的平地192里和山地265里，不代表全县或选区总票。着色仅用 2026-11-26 参考图资，非投票日法定边界；合报及未核范围不分摊。');
   scope.id='villageChanghua783Scope';host.append(scope);
  }
  if(d.ballot!=='all'&&d.coverage?.status==='partial'){const status=note((d.office==='council'?officeLabel(d)+'。':'')+'本数据集仅收录 '+d.counties.map(c=>c.name).join('、')+'（'+d.coverage.includedCounties+'/'+d.coverage.expectedCounties+' 县市）；其余县市待核。全部地区表示已收录范围，不代表全台完整结果。');status.id='villagePartialCoverage';host.append(status)}

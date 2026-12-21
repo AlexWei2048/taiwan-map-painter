@@ -823,11 +823,11 @@ test('Keelung mountain and plains show only the validated partial village maps',
 
 test('Changhua verified plains and mountain villages appear on the reference map and in results',{timeout:90000},async t=>{
  const p=await page(t,route('council',2026,'彰化县','plains'));
- for(const [ballot,count,valid] of [['plains',189,673],['mountain',264,1087]]){
+ for(const [ballot,count,valid] of [['plains',192,695],['mountain',265,1120]]){
    if(ballot==='mountain')await p.selectOption('#villageBallot',ballot);
    await p.waitForFunction(b=>HistoryVillages.getData()?.d?.ballot===b,ballot);
    const note=p.locator('#villageChanghua783Scope');await note.waitFor();
-   assert.match(await note.innerText(),/平地189里和山地264里.*不代表全县或选区总票.*2026-11-26.*非投票日法定边界/);
+   assert.match(await note.innerText(),/平地192里和山地265里.*不代表全县或选区总票.*2026-11-26.*非投票日法定边界/);
    assert.deepEqual(await p.evaluate(()=>{const d=HistoryVillages.getData();return [d.units.length,d.matches.size,d.units.reduce((a,u)=>a+u.statistics.valid_votes,0)]}),[count,count,valid]);
    const town=await p.evaluate(()=>HistoryVillages.getData().units[0].townCode);
    await p.selectOption('#villageTownFilter',town);
@@ -835,4 +835,35 @@ test('Changhua verified plains and mountain villages appear on the reference map
    if(await p.locator('#historyResultDialog').evaluate(d=>d.open))await p.locator('#closeHistoryResult').click();
    await p.locator('#villageDetail table').first().waitFor();
  }
+});
+
+test('Scoped recount comparison shows announced county totals, does not leak into villages', {timeout:90000}, async t=>{
+ const page=await browser.newPage({viewport:{width:1440,height:930}});t.after(()=>page.close());
+ await page.route('https://static.cloudflareinsights.com/**',r=>r.fulfill({body:''}));
+ await page.goto(base+'#/history/mayor/2026/'+encodeURIComponent('花莲县')+'?level=county');
+ await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2026);
+ const open=async id=>page.evaluate(id=>{
+  const data=History2022View.snapshot(), c=data.contests.find(x=>x.contest_id===id);
+  History2022View.openContest(id,HistoryCore.contestSummary(c,data.candidacies.filter(x=>x.contest_id===id)));
+ },id);
+ await open('mayor:10015');
+ const recount=page.locator('#historyRecountDialog');
+ await recount.waitFor();assert.equal(await recount.locator('tbody tr').count(),4);
+ const winner=recount.locator('tbody tr').filter({hasText:'游淑贞'});assert.match(await winner.innerText(),/63,013\s+62,786/);
+ assert.match(await recount.innerText(),/地图及原有结果.*初次开票/);
+ await page.locator('#closeHistoryResult').click();
+ await open('mayor:10007');assert.equal(await recount.count(),0);
+ await page.locator('#closeHistoryResult').click();
+ await open('mayor:10009');await recount.waitFor();assert.match(await recount.innerText(),/178,338/);
+ await page.evaluate(()=>History2022View.openByElectionResult({title:'原始村里表',message:'村里结果，初次开票',rows:[]}));
+ assert.equal(await recount.count(),0);
+ await page.locator('#closeHistoryResult').click();
+ await page.evaluate(()=>HistoryWorkspace.openContestOverview('mayor:10015'));
+ const overview=page.locator('#historyRecountOverview');await overview.waitFor();
+ assert.match(await overview.innerText(),/62,786/);
+ await page.goto(base+'#/history/council/2026/'+encodeURIComponent('台中市')+'?level=district');
+ await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2026);
+ await open('council:66000:04');await recount.waitFor();
+ assert.equal(await recount.locator('tbody tr').count(),9);
+ assert.match(await recount.innerText(),/24,644/);
 });
