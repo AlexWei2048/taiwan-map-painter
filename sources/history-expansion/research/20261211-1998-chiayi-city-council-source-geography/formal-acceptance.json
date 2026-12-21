@@ -1,0 +1,863 @@
+{
+  "schemaVersion": 1,
+  "sourcePR": 639,
+  "fixedHead": "933be4867fb3a3e4f1f16ad37284126a19243287",
+  "replay": {
+    "archive": {
+      "members": {
+        "elbase.csv": {
+          "archiveMember": "votedata/votedata/voteData/1998縣市議員/區域/elbase.csv",
+          "sha256": "0eca1daad6edd47d40004532c1cbeb439502957f3add17b78cba75603a2b1ba4",
+          "url": "https://data.cec.gov.tw/%E9%81%B8%E8%88%89%E8%B3%87%E6%96%99%E5%BA%AB/votedata.zip"
+        },
+        "elcand.csv": {
+          "archiveMember": "votedata/votedata/voteData/1998縣市議員/區域/elcand.csv",
+          "sha256": "9ba72a0618c2d97f1099294931ef70d1da4c21da57358cbf11aea89a2bea094e",
+          "url": "https://data.cec.gov.tw/%E9%81%B8%E8%88%89%E8%B3%87%E6%96%99%E5%BA%AB/votedata.zip"
+        },
+        "elctks.csv": {
+          "archiveMember": "votedata/votedata/voteData/1998縣市議員/區域/elctks.csv",
+          "sha256": "317030a89b36b359d22ac37b70e5220ce8c4ca9a00309e5ea8fb711e25a99e88",
+          "url": "https://data.cec.gov.tw/%E9%81%B8%E8%88%89%E8%B3%87%E6%96%99%E5%BA%AB/votedata.zip"
+        },
+        "elpaty.csv": {
+          "archiveMember": "votedata/votedata/voteData/1998縣市議員/區域/elpaty.csv",
+          "sha256": "31a46b8519c5dac29e0d8e22967ce71c2cfa0a96c7e9e3e66fa917587413850a",
+          "url": "https://data.cec.gov.tw/%E9%81%B8%E8%88%89%E8%B3%87%E6%96%99%E5%BA%AB/votedata.zip"
+        },
+        "elprof.csv": {
+          "archiveMember": "votedata/votedata/voteData/1998縣市議員/區域/elprof.csv",
+          "sha256": "f0f5de0ca63d0962c9fe31c8d5bd07964c84f77570408047b74d91796e24cefb",
+          "url": "https://data.cec.gov.tw/%E9%81%B8%E8%88%89%E8%B3%87%E6%96%99%E5%BA%AB/votedata.zip"
+        }
+      },
+      "sha256": "84740535b1f4a9a8fec8ebfe8f7577889837b7639cd7f5e40ef8826c6ab2f69a",
+      "url": "https://data.gov.tw/dataset/13119"
+    },
+    "cityGenderReport": {
+      "candidates": {
+        "female": 6,
+        "male": 32,
+        "total": 38
+      },
+      "elected": {
+        "female": 2,
+        "male": 21,
+        "total": 23
+      },
+      "interpretation": "actual elected totals, not quota declaration",
+      "physicalPage": 6,
+      "sha256": "2d5aa67d5893dd7ec816a1f234b8b688546caea0b14f67c951186ef6f59baf99",
+      "url": "https://web.cec.gov.tw/api/file/b1668db6-42b5-4733-ba35-b515a1495c72.pdf"
+    },
+    "formalAsset": "assets/history-local-1998.json",
+    "main": "78c81dac032e9ca11d89b8e4930c516eb1d23344",
+    "matches": {
+      "candidateKeys": 38,
+      "districtToTown": 2,
+      "statisticsCells": 20
+    },
+    "matchingMainAndLiveSha256": "b355cc46b58fb106aeb4d40075918cf000336113e7b4acc91409441b36237072",
+    "outstanding": [
+      "妇保法定席次仍等当届公告，不能用2名实际当选妇女代替。",
+      "区—乡镇一致并非当届逐里法定边界。",
+      "中选会乡镇票末栏标记不能作当选；异常人口/候选人数不导入。"
+    ],
+    "priorCompare": "verify.py independently replayed all retained observations, with only two explicit observed HTML digests in a temporary copy; evidence.json unchanged",
+    "productionPatch": null,
+    "refreshedHTMLBytes": {
+      "cycc5": {
+        "observedSha256": "cd8f194f6ea589de2b7b1a6d4829923dee80cb63b12d0ff1ea6f0433bab3422e",
+        "oldSha256": "111e33906f6edb59122b3eb66a89a4715a5cb8a3ad61c56cf012b774a7ae1230"
+      },
+      "n98": {
+        "observedSha256": "c44576229d93e583a7567e4158a38d32db395175c62f6c657815ae1288850459",
+        "oldSha256": "ec18194c76c40b01b932d53ec6e75f89781af3ad346fb8f43506c69c46988ce1"
+      }
+    }
+  },
+  "evidence": {
+    "election": {
+      "date": "1998-01-24",
+      "term": 5,
+      "county": "嘉義市",
+      "office": "council",
+      "electorate": "regional"
+    },
+    "tasks": {
+      "1e38d8dd194480c9aba2fbce": {
+        "field": "geography_verification",
+        "proposal": "review_for_verification"
+      },
+      "8753b366adeaf25cddf0ef29": {
+        "field": "boundary_verification",
+        "proposal": "partial_only_no_statutory_map"
+      },
+      "97074f99e7e813236938c56f": {
+        "field": "source_verification",
+        "proposal": "review_for_verification"
+      }
+    },
+    "candidates": [
+      {
+        "id": "1998-council:嘉义市:regional:第1选举区:1",
+        "district": 1,
+        "ballotNumber": 1,
+        "name": "黃國村",
+        "party": "中國國民黨",
+        "mainPartyRaw": "中國國民黨",
+        "gender": "男",
+        "incumbent": true,
+        "elected": true,
+        "votes": 4063,
+        "CECMarkRaw": "*",
+        "NCCUMarkRaw": "Y",
+        "TaiwanVotesMarkRaw": "*"
+      },
+      {
+        "id": "1998-council:嘉义市:regional:第1选举区:2",
+        "district": 1,
+        "ballotNumber": 2,
+        "name": "陳文齡",
+        "party": "中國國民黨",
+        "mainPartyRaw": "中國國民黨",
+        "gender": "男",
+        "incumbent": false,
+        "elected": true,
+        "votes": 2444,
+        "CECMarkRaw": "*",
+        "NCCUMarkRaw": "Y",
+        "TaiwanVotesMarkRaw": "*"
+      },
+      {
+        "id": "1998-council:嘉义市:regional:第1选举区:3",
+        "district": 1,
+        "ballotNumber": 3,
+        "name": "洪有仁",
+        "party": "無黨籍及未經政黨推薦",
+        "mainPartyRaw": "無",
+        "gender": "男",
+        "incumbent": true,
+        "elected": true,
+        "votes": 3687,
+        "CECMarkRaw": "*",
+        "NCCUMarkRaw": "Y",
+        "TaiwanVotesMarkRaw": "*"
+      },
+      {
+        "id": "1998-council:嘉义市:regional:第1选举区:4",
+        "district": 1,
+        "ballotNumber": 4,
+        "name": "曾麗蓉",
+        "party": "建國黨",
+        "mainPartyRaw": "建國黨",
+        "gender": "女",
+        "incumbent": false,
+        "elected": false,
+        "votes": 1325,
+        "CECMarkRaw": " ",
+        "NCCUMarkRaw": "N",
+        "TaiwanVotesMarkRaw": ""
+      },
+      {
+        "id": "1998-council:嘉义市:regional:第1选举区:5",
+        "district": 1,
+        "ballotNumber": 5,
+        "name": "林瑞霞",
+        "party": "無黨籍及未經政黨推薦",
+        "mainPartyRaw": "無",
+        "gender": "女",
+        "incumbent": false,
+        "elected": false,
+        "votes": 1792,
+        "CECMarkRaw": " ",
+        "NCCUMarkRaw": "N",
+        "TaiwanVotesMarkRaw": ""
+      },
+      {
+        "id": "1998-council:嘉义市:regional:第1选举区:6",
+        "district": 1,
+        "ballotNumber": 6,
+        "name": "江熙哲",
+        "party": "無黨籍及未經政黨推薦",
+        "mainPartyRaw": "無",
+        "gender": "男",
+        "incumbent": false,
+        "elected": false,
+        "votes": 2170,
+        "CECMarkRaw": " ",
+        "NCCUMarkRaw": "N",
+        "TaiwanVotesMarkRaw": ""
+      },
+      {
+        "id": "1998-council:嘉义市:regional:第1选举区:7",
+        "district": 1,
+        "ballotNumber": 7,
+        "name": "歐金城",
+        "party": "中國國民黨",
+        "mainPartyRaw": "中國國民黨",
+        "gender": "男",
+        "incumbent": true,
+        "elected": true,
+        "votes": 2698,
+        "CECMarkRaw": "*",
+        "NCCUMarkRaw": "Y",
+        "TaiwanVotesMarkRaw": "*"
+      },
+      {
+        "id": "1998-council:嘉义市:regional:第1选举区:8",
+        "district": 1,
+        "ballotNumber": 8,
+        "name": "侯金良",
+        "party": "中國國民黨",
+        "mainPartyRaw": "中國國民黨",
+        "gender": "男",
+        "incumbent": false,
+        "elected": true,
+        "votes": 4341,
+        "CECMarkRaw": "*",
+        "NCCUMarkRaw": "Y",
+        "TaiwanVotesMarkRaw": "*"
+      },
+      {
+        "id": "1998-council:嘉义市:regional:第1选举区:9",
+        "district": 1,
+        "ballotNumber": 9,
+        "name": "戴建三",
+        "party": "無黨籍及未經政黨推薦",
+        "mainPartyRaw": "無",
+        "gender": "男",
+        "incumbent": true,
+        "elected": true,
+        "votes": 4036,
+        "CECMarkRaw": "*",
+        "NCCUMarkRaw": "Y",
+        "TaiwanVotesMarkRaw": "*"
+      },
+      {
+        "id": "1998-council:嘉义市:regional:第1选举区:10",
+        "district": 1,
+        "ballotNumber": 10,
+        "name": "黃乙常",
+        "party": "民主進步黨",
+        "mainPartyRaw": "民主進步黨",
+        "gender": "男",
+        "incumbent": false,
+        "elected": false,
+        "votes": 2349,
+        "CECMarkRaw": " ",
+        "NCCUMarkRaw": "N",
+        "TaiwanVotesMarkRaw": ""
+      },
+      {
+        "id": "1998-council:嘉义市:regional:第1选举区:11",
+        "district": 1,
+        "ballotNumber": 11,
+        "name": "江永德",
+        "party": "無黨籍及未經政黨推薦",
+        "mainPartyRaw": "無",
+        "gender": "男",
+        "incumbent": false,
+        "elected": false,
+        "votes": 138,
+        "CECMarkRaw": " ",
+        "NCCUMarkRaw": "N",
+        "TaiwanVotesMarkRaw": ""
+      },
+      {
+        "id": "1998-council:嘉义市:regional:第1选举区:12",
+        "district": 1,
+        "ballotNumber": 12,
+        "name": "林山生",
+        "party": "無黨籍及未經政黨推薦",
+        "mainPartyRaw": "無",
+        "gender": "男",
+        "incumbent": true,
+        "elected": true,
+        "votes": 4001,
+        "CECMarkRaw": "*",
+        "NCCUMarkRaw": "Y",
+        "TaiwanVotesMarkRaw": "*"
+      },
+      {
+        "id": "1998-council:嘉义市:regional:第1选举区:13",
+        "district": 1,
+        "ballotNumber": 13,
+        "name": "吳聰鄰",
+        "party": "無黨籍及未經政黨推薦",
+        "mainPartyRaw": "無",
+        "gender": "男",
+        "incumbent": false,
+        "elected": false,
+        "votes": 1605,
+        "CECMarkRaw": " ",
+        "NCCUMarkRaw": "N",
+        "TaiwanVotesMarkRaw": ""
+      },
+      {
+        "id": "1998-council:嘉义市:regional:第1选举区:14",
+        "district": 1,
+        "ballotNumber": 14,
+        "name": "朱亞太",
+        "party": "新黨",
+        "mainPartyRaw": "新黨",
+        "gender": "男",
+        "incumbent": false,
+        "elected": false,
+        "votes": 1421,
+        "CECMarkRaw": " ",
+        "NCCUMarkRaw": "N",
+        "TaiwanVotesMarkRaw": ""
+      },
+      {
+        "id": "1998-council:嘉义市:regional:第1选举区:15",
+        "district": 1,
+        "ballotNumber": 15,
+        "name": "郭明賓",
+        "party": "中國國民黨",
+        "mainPartyRaw": "中國國民黨",
+        "gender": "男",
+        "incumbent": false,
+        "elected": true,
+        "votes": 4090,
+        "CECMarkRaw": "*",
+        "NCCUMarkRaw": "Y",
+        "TaiwanVotesMarkRaw": "*"
+      },
+      {
+        "id": "1998-council:嘉义市:regional:第1选举区:16",
+        "district": 1,
+        "ballotNumber": 16,
+        "name": "蔡嘉文",
+        "party": "無黨籍及未經政黨推薦",
+        "mainPartyRaw": "無",
+        "gender": "男",
+        "incumbent": true,
+        "elected": true,
+        "votes": 3517,
+        "CECMarkRaw": "*",
+        "NCCUMarkRaw": "Y",
+        "TaiwanVotesMarkRaw": "*"
+      },
+      {
+        "id": "1998-council:嘉义市:regional:第1选举区:17",
+        "district": 1,
+        "ballotNumber": 17,
+        "name": "鍾明村",
+        "party": "中國國民黨",
+        "mainPartyRaw": "中國國民黨",
+        "gender": "男",
+        "incumbent": true,
+        "elected": false,
+        "votes": 880,
+        "CECMarkRaw": " ",
+        "NCCUMarkRaw": "N",
+        "TaiwanVotesMarkRaw": ""
+      },
+      {
+        "id": "1998-council:嘉义市:regional:第1选举区:18",
+        "district": 1,
+        "ballotNumber": 18,
+        "name": "郭美玲",
+        "party": "中國國民黨",
+        "mainPartyRaw": "中國國民黨",
+        "gender": "女",
+        "incumbent": true,
+        "elected": true,
+        "votes": 2029,
+        "CECMarkRaw": "*",
+        "NCCUMarkRaw": "Y",
+        "TaiwanVotesMarkRaw": "*"
+      },
+      {
+        "id": "1998-council:嘉义市:regional:第1选举区:19",
+        "district": 1,
+        "ballotNumber": 19,
+        "name": "黃義助",
+        "party": "無黨籍及未經政黨推薦",
+        "mainPartyRaw": "無",
+        "gender": "男",
+        "incumbent": false,
+        "elected": false,
+        "votes": 492,
+        "CECMarkRaw": " ",
+        "NCCUMarkRaw": "N",
+        "TaiwanVotesMarkRaw": ""
+      },
+      {
+        "id": "1998-council:嘉义市:regional:第1选举区:20",
+        "district": 1,
+        "ballotNumber": 20,
+        "name": "張榮藏",
+        "party": "無黨籍及未經政黨推薦",
+        "mainPartyRaw": "無",
+        "gender": "男",
+        "incumbent": true,
+        "elected": true,
+        "votes": 3621,
+        "CECMarkRaw": "*",
+        "NCCUMarkRaw": "Y",
+        "TaiwanVotesMarkRaw": "*"
+      },
+      {
+        "id": "1998-council:嘉义市:regional:第2选举区:1",
+        "district": 2,
+        "ballotNumber": 1,
+        "name": "羅長欣",
+        "party": "無黨籍及未經政黨推薦",
+        "mainPartyRaw": "無",
+        "gender": "男",
+        "incumbent": false,
+        "elected": false,
+        "votes": 552,
+        "CECMarkRaw": " ",
+        "NCCUMarkRaw": "N",
+        "TaiwanVotesMarkRaw": ""
+      },
+      {
+        "id": "1998-council:嘉义市:regional:第2选举区:2",
+        "district": 2,
+        "ballotNumber": 2,
+        "name": "陳盛龍",
+        "party": "無黨籍及未經政黨推薦",
+        "mainPartyRaw": "無",
+        "gender": "男",
+        "incumbent": true,
+        "elected": true,
+        "votes": 3559,
+        "CECMarkRaw": "*",
+        "NCCUMarkRaw": "Y",
+        "TaiwanVotesMarkRaw": "*"
+      },
+      {
+        "id": "1998-council:嘉义市:regional:第2选举区:3",
+        "district": 2,
+        "ballotNumber": 3,
+        "name": "張說",
+        "party": "無黨籍及未經政黨推薦",
+        "mainPartyRaw": "無",
+        "gender": "女",
+        "incumbent": true,
+        "elected": false,
+        "votes": 2190,
+        "CECMarkRaw": " ",
+        "NCCUMarkRaw": "N",
+        "TaiwanVotesMarkRaw": ""
+      },
+      {
+        "id": "1998-council:嘉义市:regional:第2选举区:4",
+        "district": 2,
+        "ballotNumber": 4,
+        "name": "蕭登旺",
+        "party": "中國國民黨",
+        "mainPartyRaw": "中國國民黨",
+        "gender": "男",
+        "incumbent": true,
+        "elected": true,
+        "votes": 5773,
+        "CECMarkRaw": "*",
+        "NCCUMarkRaw": "Y",
+        "TaiwanVotesMarkRaw": "*"
+      },
+      {
+        "id": "1998-council:嘉义市:regional:第2选举区:5",
+        "district": 2,
+        "ballotNumber": 5,
+        "name": "張東坤",
+        "party": "中國國民黨",
+        "mainPartyRaw": "中國國民黨",
+        "gender": "男",
+        "incumbent": true,
+        "elected": true,
+        "votes": 3776,
+        "CECMarkRaw": "*",
+        "NCCUMarkRaw": "Y",
+        "TaiwanVotesMarkRaw": "*"
+      },
+      {
+        "id": "1998-council:嘉义市:regional:第2选举区:6",
+        "district": 2,
+        "ballotNumber": 6,
+        "name": "張志成",
+        "party": "中國國民黨",
+        "mainPartyRaw": "中國國民黨",
+        "gender": "男",
+        "incumbent": false,
+        "elected": true,
+        "votes": 6273,
+        "CECMarkRaw": "*",
+        "NCCUMarkRaw": "Y",
+        "TaiwanVotesMarkRaw": "*"
+      },
+      {
+        "id": "1998-council:嘉义市:regional:第2选举区:7",
+        "district": 2,
+        "ballotNumber": 7,
+        "name": "林欽河",
+        "party": "無黨籍及未經政黨推薦",
+        "mainPartyRaw": "無",
+        "gender": "男",
+        "incumbent": false,
+        "elected": false,
+        "votes": 353,
+        "CECMarkRaw": " ",
+        "NCCUMarkRaw": "N",
+        "TaiwanVotesMarkRaw": ""
+      },
+      {
+        "id": "1998-council:嘉义市:regional:第2选举区:8",
+        "district": 2,
+        "ballotNumber": 8,
+        "name": "陳幸枝",
+        "party": "民主進步黨",
+        "mainPartyRaw": "民主進步黨",
+        "gender": "女",
+        "incumbent": false,
+        "elected": true,
+        "votes": 2478,
+        "CECMarkRaw": "!",
+        "NCCUMarkRaw": "Y",
+        "TaiwanVotesMarkRaw": "!"
+      },
+      {
+        "id": "1998-council:嘉义市:regional:第2选举区:9",
+        "district": 2,
+        "ballotNumber": 9,
+        "name": "蔡文旭",
+        "party": "民主進步黨",
+        "mainPartyRaw": "民主進步黨",
+        "gender": "男",
+        "incumbent": false,
+        "elected": true,
+        "votes": 3567,
+        "CECMarkRaw": "*",
+        "NCCUMarkRaw": "Y",
+        "TaiwanVotesMarkRaw": "*"
+      },
+      {
+        "id": "1998-council:嘉义市:regional:第2选举区:10",
+        "district": 2,
+        "ballotNumber": 10,
+        "name": "李田郎",
+        "party": "中國國民黨",
+        "mainPartyRaw": "中國國民黨",
+        "gender": "男",
+        "incumbent": true,
+        "elected": true,
+        "votes": 4003,
+        "CECMarkRaw": "*",
+        "NCCUMarkRaw": "Y",
+        "TaiwanVotesMarkRaw": "*"
+      },
+      {
+        "id": "1998-council:嘉义市:regional:第2选举区:11",
+        "district": 2,
+        "ballotNumber": 11,
+        "name": "陳茂松",
+        "party": "無黨籍及未經政黨推薦",
+        "mainPartyRaw": "無",
+        "gender": "男",
+        "incumbent": false,
+        "elected": true,
+        "votes": 2949,
+        "CECMarkRaw": "*",
+        "NCCUMarkRaw": "Y",
+        "TaiwanVotesMarkRaw": "*"
+      },
+      {
+        "id": "1998-council:嘉义市:regional:第2选举区:12",
+        "district": 2,
+        "ballotNumber": 12,
+        "name": "吳上明",
+        "party": "無黨籍及未經政黨推薦",
+        "mainPartyRaw": "無",
+        "gender": "男",
+        "incumbent": false,
+        "elected": true,
+        "votes": 3721,
+        "CECMarkRaw": "*",
+        "NCCUMarkRaw": "Y",
+        "TaiwanVotesMarkRaw": "*"
+      },
+      {
+        "id": "1998-council:嘉义市:regional:第2选举区:13",
+        "district": 2,
+        "ballotNumber": 13,
+        "name": "蔡榮豐",
+        "party": "無黨籍及未經政黨推薦",
+        "mainPartyRaw": "無",
+        "gender": "男",
+        "incumbent": true,
+        "elected": true,
+        "votes": 2989,
+        "CECMarkRaw": "*",
+        "NCCUMarkRaw": "Y",
+        "TaiwanVotesMarkRaw": "*"
+      },
+      {
+        "id": "1998-council:嘉义市:regional:第2选举区:14",
+        "district": 2,
+        "ballotNumber": 14,
+        "name": "黃正男",
+        "party": "民主進步黨",
+        "mainPartyRaw": "民主進步黨",
+        "gender": "男",
+        "incumbent": true,
+        "elected": true,
+        "votes": 3221,
+        "CECMarkRaw": "*",
+        "NCCUMarkRaw": "Y",
+        "TaiwanVotesMarkRaw": "*"
+      },
+      {
+        "id": "1998-council:嘉义市:regional:第2选举区:15",
+        "district": 2,
+        "ballotNumber": 15,
+        "name": "陳志昌",
+        "party": "建國黨",
+        "mainPartyRaw": "建國黨",
+        "gender": "男",
+        "incumbent": false,
+        "elected": false,
+        "votes": 1827,
+        "CECMarkRaw": " ",
+        "NCCUMarkRaw": "N",
+        "TaiwanVotesMarkRaw": ""
+      },
+      {
+        "id": "1998-council:嘉义市:regional:第2选举区:16",
+        "district": 2,
+        "ballotNumber": 16,
+        "name": "楊雅淳",
+        "party": "中國國民黨",
+        "mainPartyRaw": "中國國民黨",
+        "gender": "女",
+        "incumbent": false,
+        "elected": false,
+        "votes": 582,
+        "CECMarkRaw": " ",
+        "NCCUMarkRaw": "N",
+        "TaiwanVotesMarkRaw": ""
+      },
+      {
+        "id": "1998-council:嘉义市:regional:第2选举区:17",
+        "district": 2,
+        "ballotNumber": 17,
+        "name": "鄭俊亨",
+        "party": "中國國民黨",
+        "mainPartyRaw": "中國國民黨",
+        "gender": "男",
+        "incumbent": false,
+        "elected": true,
+        "votes": 3864,
+        "CECMarkRaw": "*",
+        "NCCUMarkRaw": "Y",
+        "TaiwanVotesMarkRaw": "*"
+      },
+      {
+        "id": "1998-council:嘉义市:regional:第2选举区:18",
+        "district": 2,
+        "ballotNumber": 18,
+        "name": "張錦捷",
+        "party": "無黨籍及未經政黨推薦",
+        "mainPartyRaw": "無",
+        "gender": "男",
+        "incumbent": true,
+        "elected": false,
+        "votes": 2524,
+        "CECMarkRaw": "0",
+        "NCCUMarkRaw": "N",
+        "TaiwanVotesMarkRaw": ""
+      }
+    ],
+    "summaries": [
+      {
+        "district": 0,
+        "scope": null,
+        "profile": {
+          "registered_voters": 185454,
+          "ballots_cast": 106409,
+          "valid_votes": 104900,
+          "invalid_votes": 1509
+        },
+        "candidateCount": 38,
+        "electedCount": 23,
+        "townMetadataWarning": null
+      },
+      {
+        "district": 1,
+        "scope": "東區",
+        "profile": {
+          "registered_voters": 96062,
+          "ballots_cast": 51401,
+          "valid_votes": 50699,
+          "invalid_votes": 702
+        },
+        "candidateCount": 20,
+        "electedCount": 11,
+        "townMetadataWarning": {
+          "CECtown_raw": [
+            "1888 ",
+            "6",
+            "1",
+            "6",
+            "0",
+            "1"
+          ],
+          "CECcontest_raw": [
+            "130115",
+            "20",
+            "11",
+            "17",
+            "3",
+            "10"
+          ],
+          "reason": "Town records match on the four vote statistics only; population/candidate/elected metadata differs from contest despite single-town scope; do not import those town metadata."
+        }
+      },
+      {
+        "district": 2,
+        "scope": "西區",
+        "profile": {
+          "registered_voters": 89392,
+          "ballots_cast": 55008,
+          "valid_votes": 54201,
+          "invalid_votes": 807
+        },
+        "candidateCount": 18,
+        "electedCount": 12,
+        "townMetadataWarning": {
+          "CECtown_raw": [
+            "1888 ",
+            "6",
+            "1",
+            "6",
+            "0",
+            "1"
+          ],
+          "CECcontest_raw": [
+            "132970",
+            "18",
+            "12",
+            "15",
+            "3",
+            "11"
+          ],
+          "reason": "Town records match on the four vote statistics only; population/candidate/elected metadata differs from contest despite single-town scope; do not import those town metadata."
+        }
+      }
+    ],
+    "sourceReview": {
+      "candidate_name/ballot_number/party_name/votes/elected_official": {
+        "nccu": "record",
+        "cec": "record",
+        "taiwanvotes": "record",
+        "decision": "agree_same_scope",
+        "locator": [
+          "n98-city",
+          "elcand.csv",
+          "elctks.csv",
+          "chiayi98.csv"
+        ]
+      },
+      "gender/incumbent_at_election": {
+        "nccu": "record",
+        "cec": "record",
+        "taiwanvotes": "no_record",
+        "decision": "two_match_taiwanvotes_csv_does_not_supply_these_fields",
+        "locator": [
+          "n98-city",
+          "elcand.csv",
+          "chiayi98.csv"
+        ]
+      },
+      "registered_voters/ballots_cast/valid_votes/invalid_votes": {
+        "nccu": "record",
+        "cec": "record",
+        "taiwanvotes": "no_record",
+        "decision": "two_match_taiwanvotes_candidate_csv_only",
+        "locator": [
+          "n98",
+          "n98-district",
+          "n98-geo9",
+          "n98-geo:",
+          "elprof.csv",
+          "chiayi98.csv"
+        ]
+      },
+      "district_town_mapping": {
+        "nccu": "record",
+        "cec": "record",
+        "taiwanvotes": "record",
+        "decision": "agree_for_district_to_town_mapping_only",
+        "external": [
+          "cycc5"
+        ]
+      }
+    }
+  },
+  "sources": {
+    "retrieved": "2026-12-11",
+    "baseCommit": "584131627ab9e46a945b8766cdb4e7282dec7c7b",
+    "officialDataset": "https://data.gov.tw/dataset/13119",
+    "officialArchive": {
+      "etag": "dcba1ac908edc1:0",
+      "compressedSize": 110316470
+    },
+    "files": {
+      "n98": {
+        "url": "https://vote.nccu.edu.tw/cec/vote421.asp?pass1=O9AA%4088888888888iii%28%28",
+        "sha256": "ec18194c76c40b01b932d53ec6e75f89781af3ad346fb8f43506c69c46988ce1"
+      },
+      "n98-city": {
+        "url": "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=O9AA%408%3E%3A%3A8888888iii%28%28",
+        "sha256": "33967d1e25da45bc27d3b656e761384af6363ce3ea0cf2bb18e4c96cb6b882fd"
+      },
+      "n98-district": {
+        "url": "https://vote.nccu.edu.tw/cec/vote4211.asp?pass1=O9AA%408%3E%3A%3A888888",
+        "sha256": "49f2ac262fef79b9b2986c91b7110a5702508443d62ba44b372694593699d605"
+      },
+      "n98-geo9": {
+        "url": "https://vote.nccu.edu.tw/cec/vote21.asp?pass1=O9AA%40I%3E%3A%3A8898888",
+        "sha256": "55c0fac7ae85d966aa62b0a13301c65b502d2c85d8820c479bc7ef0f916e1bd2"
+      },
+      "n98-geo:": {
+        "url": "https://vote.nccu.edu.tw/cec/vote21.asp?pass1=O9AA%40I%3E%3A%3A88%3A8888",
+        "sha256": "bcdedad65a936dd089ecfad6022e3b7f4adade8c5aef2e5518917a2b194174b9"
+      },
+      "chiayi98.csv": {
+        "url": "https://www.taiwanvotes.tw/data/csv/%E7%B8%A3%E5%B8%82%E8%AD%B0%E5%93%A1_1997-98_%E5%98%89%E7%BE%A9%E5%B8%82.csv?v=20261204022701",
+        "sha256": "6467907234b8e494371f870634acc53c121f118660b8085e4901266200519f69"
+      },
+      "cycc5": {
+        "url": "https://www.cycc.gov.tw/web/UnitStaff/UnitStaff.aspx?c0=3680&p0=1017&print=1",
+        "sha256": "111e33906f6edb59122b3eb66a89a4715a5cb8a3ad61c56cf012b774a7ae1230"
+      },
+      "elcand.csv": {
+        "url": "https://data.cec.gov.tw/%E9%81%B8%E8%88%89%E8%B3%87%E6%96%99%E5%BA%AB/votedata.zip",
+        "archiveMember": "votedata/votedata/voteData/1998縣市議員/區域/elcand.csv",
+        "sha256": "9ba72a0618c2d97f1099294931ef70d1da4c21da57358cbf11aea89a2bea094e"
+      },
+      "elctks.csv": {
+        "url": "https://data.cec.gov.tw/%E9%81%B8%E8%88%89%E8%B3%87%E6%96%99%E5%BA%AB/votedata.zip",
+        "archiveMember": "votedata/votedata/voteData/1998縣市議員/區域/elctks.csv",
+        "sha256": "317030a89b36b359d22ac37b70e5220ce8c4ca9a00309e5ea8fb711e25a99e88"
+      },
+      "elbase.csv": {
+        "url": "https://data.cec.gov.tw/%E9%81%B8%E8%88%89%E8%B3%87%E6%96%99%E5%BA%AB/votedata.zip",
+        "archiveMember": "votedata/votedata/voteData/1998縣市議員/區域/elbase.csv",
+        "sha256": "0eca1daad6edd47d40004532c1cbeb439502957f3add17b78cba75603a2b1ba4"
+      },
+      "elprof.csv": {
+        "url": "https://data.cec.gov.tw/%E9%81%B8%E8%88%89%E8%B3%87%E6%96%99%E5%BA%AB/votedata.zip",
+        "archiveMember": "votedata/votedata/voteData/1998縣市議員/區域/elprof.csv",
+        "sha256": "f0f5de0ca63d0962c9fe31c8d5bd07964c84f77570408047b74d91796e24cefb"
+      },
+      "elpaty.csv": {
+        "url": "https://data.cec.gov.tw/%E9%81%B8%E8%88%89%E8%B3%87%E6%96%99%E5%BA%AB/votedata.zip",
+        "archiveMember": "votedata/votedata/voteData/1998縣市議員/區域/elpaty.csv",
+        "sha256": "31a46b8519c5dac29e0d8e22967ce71c2cfa0a96c7e9e3e66fa917587413850a"
+      }
+    }
+  }
+}
