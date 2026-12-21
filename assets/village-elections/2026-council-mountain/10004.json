@@ -126,6 +126,14 @@
       "locator": "两种当届公开辖区证据与正式逐所表逐站复放；合报不列正式单村",
       "delivery": "official_source_reconciliation",
       "access": "record"
+    },
+    {
+      "id": "hc811-xinpu-verified-scope",
+      "url": "https://web.cec.gov.tw/api/file/c5a7f6ba-2d08-4b58-9ea4-7fe941286b3f.pdf",
+      "file": "sources/villages/2026-hsinchu-indigenous-amendment-811/xinpu-replayed-villages.json",
+      "locator": "县选委会同届设所公告 PDF 第23、24页及11月19日更正第1页，对正式逐所与村票二次分发结果",
+      "delivery": "official_source_reconciliation",
+      "access": "record"
     }
   ],
   "units": [
@@ -1362,6 +1370,151 @@
       "verification": "source_and_parent_reconciled",
       "boundaryStatus": "missing",
       "comparability": "unverified"
+    },
+    {
+      "id": "2026-11-28:council:10004:13:新埔鎮:文山里",
+      "county": "新竹县",
+      "countyOfficial": "新竹縣",
+      "countyCode": "10004",
+      "town": "新埔镇",
+      "townOfficial": "新埔鎮",
+      "townCode": "10004030",
+      "townCodeStatus": "same_election_cec_directory",
+      "name": "文山里",
+      "nameOfficial": "文山里",
+      "sourceCode": null,
+      "sourceCodeStatus": "same_election_cec_code_attached_as_scoped_reference",
+      "cecTownId": "030",
+      "districtCode": "13",
+      "contestId": "council:10004:13",
+      "unitType": "village",
+      "statistics": {
+        "registered_voters": 29,
+        "ballots_cast": 9,
+        "valid_votes": 8,
+        "invalid_votes": 1
+      },
+      "votes": [
+        [
+          "council:10004:13:001",
+          4
+        ],
+        [
+          "council:10004:13:002",
+          1
+        ],
+        [
+          "council:10004:13:003",
+          1
+        ],
+        [
+          "council:10004:13:004",
+          0
+        ],
+        [
+          "council:10004:13:005",
+          2
+        ]
+      ],
+      "stationIds": [
+        "0250",
+        "0251",
+        "0252",
+        "0253",
+        "0254"
+      ],
+      "stationEvidence": [
+        {
+          "id": "0250",
+          "sourceFile": "sources/villages/2026-hsinchu-indigenous-amendment-811/xinpu-replayed-villages.json"
+        },
+        {
+          "id": "0251",
+          "sourceFile": "sources/villages/2026-hsinchu-indigenous-amendment-811/xinpu-replayed-villages.json"
+        },
+        {
+          "id": "0252",
+          "sourceFile": "sources/villages/2026-hsinchu-indigenous-amendment-811/xinpu-replayed-villages.json"
+        },
+        {
+          "id": "0253",
+          "sourceFile": "sources/villages/2026-hsinchu-indigenous-amendment-811/xinpu-replayed-villages.json"
+        },
+        {
+          "id": "0254",
+          "sourceFile": "sources/villages/2026-hsinchu-indigenous-amendment-811/xinpu-replayed-villages.json"
+        }
+      ],
+      "sourceId": "hc811-xinpu-verified-scope",
+      "sourceGrain": "explicit_station_village_mapping",
+      "verification": "source_and_parent_reconciled",
+      "boundaryStatus": "missing",
+      "comparability": "unverified"
+    },
+    {
+      "id": "2026-11-28:council:10004:13:新埔鎮:下寮里",
+      "county": "新竹县",
+      "countyOfficial": "新竹縣",
+      "countyCode": "10004",
+      "town": "新埔镇",
+      "townOfficial": "新埔鎮",
+      "townCode": "10004030",
+      "townCodeStatus": "same_election_cec_directory",
+      "name": "下寮里",
+      "nameOfficial": "下寮里",
+      "sourceCode": null,
+      "sourceCodeStatus": "same_election_cec_code_attached_as_scoped_reference",
+      "cecTownId": "030",
+      "districtCode": "13",
+      "contestId": "council:10004:13",
+      "unitType": "village",
+      "statistics": {
+        "registered_voters": 19,
+        "ballots_cast": 13,
+        "valid_votes": 13,
+        "invalid_votes": 0
+      },
+      "votes": [
+        [
+          "council:10004:13:001",
+          6
+        ],
+        [
+          "council:10004:13:002",
+          2
+        ],
+        [
+          "council:10004:13:003",
+          0
+        ],
+        [
+          "council:10004:13:004",
+          2
+        ],
+        [
+          "council:10004:13:005",
+          3
+        ]
+      ],
+      "stationIds": [
+        "0258",
+        "0259"
+      ],
+      "stationEvidence": [
+        {
+          "id": "0258",
+          "sourceFile": "sources/villages/2026-hsinchu-indigenous-amendment-811/xinpu-replayed-villages.json"
+        },
+        {
+          "id": "0259",
+          "sourceFile": "sources/villages/2026-hsinchu-indigenous-amendment-811/xinpu-replayed-villages.json"
+        }
+      ],
+      "sourceId": "hc811-xinpu-verified-scope",
+      "sourceGrain": "explicit_station_village_mapping",
+      "verification": "source_and_parent_reconciled",
+      "boundaryStatus": "missing",
+      "comparability": "unverified"
     }
   ],
   "verification": {
@@ -1393,7 +1546,8 @@
       "2026-11-28:council:10004:14:寶山鄉:雙溪村",
       "2026-11-28:council:10004:14:五峰鄉:大隘村",
       "2026-11-28:council:10004:14:五峰鄉:桃山村"
-    ]
+    ],
+    "additionalXinpuEvidence": "sources/villages/2026-hsinchu-indigenous-amendment-811/xinpu-replayed-villages.json"
   },
   "scopedReference": {
     "kind": "hc811-mountain-nlsc-single-village",
@@ -1473,12 +1627,20 @@
       "2026-11-28:council:10004:14:寶山鄉:油田村": [
         "10004100009",
         "油田村"
+      ],
+      "2026-11-28:council:10004:13:新埔鎮:文山里": [
+        "10004030003",
+        "文山里"
+      ],
+      "2026-11-28:council:10004:13:新埔鎮:下寮里": [
+        "10004030012",
+        "下寮里"
       ]
     }
   },
   "coverage": {
     "status": "partial",
     "previousFormal": 10,
-    "newVillageRows": 8
+    "newVillageRows": 10
   }
 }

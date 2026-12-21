@@ -11,7 +11,7 @@ function audit(read,s,parent){
  A.deepEqual([P.date,P.countyCode,P.amendment.scopeCountyTown,P.amendment.sha256,P.amendment.amendedStations],['2026-11-28','10004','新竹縣新埔鎮',SHA,amended]);
  A.equal(s.coverageScope,'hc811_'+b+'_verified_partial_villages');A.equal(s.coverage.status,'partial');A.equal(s.mapRenderable,false);
  const rows=P.rows.filter(x=>x.electorate===b),adopt=rows.filter(x=>x.state==='candidate_formal_village'),preserved=rows.filter(x=>x.state==='already_formal'),held=rows.filter(x=>x.state==='preserve_archive_combined');
- A.deepEqual([adopt.length,preserved.length,held.length,s.units.length],pl?[3,0,1,3]:[8,10,1,18]);
+ A.deepEqual([adopt.length,preserved.length,held.length,s.units.length],pl?[3,0,1,5]:[8,10,1,20]);
  const raw=read('assets/village-precincts/2026-council-'+b+'-10004.json').stations;
  const stations=new Map(raw.map(x=>[key(x.contestId,[x.station]),x]));A.equal(stations.size,492);
  const used=new Set(),eligible=new Set(adopt.map(name)),oldIds=new Set(preserved.map(name));
@@ -42,7 +42,8 @@ function audit(read,s,parent){
   replay+=u.statistics.valid_votes;cells+=u.votes.length;
  }
  A.deepEqual([replay,cells,used.size],pl?[3,6,4]:[1147,26,33]);
- A.deepEqual(s.units.map(u=>u.id).sort(),[...eligible,...oldIds].sort());
+ const xinpu=checkXinpu(read,s,raw);
+ A.deepEqual(s.units.map(u=>u.id).sort(),[...eligible,...oldIds,...xinpu].sort());
  for(const [contest,town] of [...new Set(rows.map(u=>JSON.stringify([u.contestId,u.town])))].map(x=>JSON.parse(x))){
   for(const st of raw.filter(z=>z.contestId===contest&&z.townOfficial===town&&z.statistics.registered_voters>0))A.ok(used.has(key(st.contestId,[st.station])));
  }
@@ -58,9 +59,43 @@ function audit(read,s,parent){
  }
  return {checks:6,issues:[]};
 }
+const xinpuPath='sources/villages/2026-hsinchu-indigenous-amendment-811/xinpu-replayed-villages.json';
+const expanded=b=>'assets/village-precincts/2026-council-reporting-10004-'+b+'-expanded.json';
+function checkXinpu(read,s,raw){
+ const q=read(xinpuPath),b=s.ballot;
+ A.deepEqual([q.countyCode,q.electionDate,q.sources.correctionSha256,q.sources.initialPhysicalPages],['10004','2026-11-28',SHA,[23,24]]);
+ const r=q.rows.filter(x=>x.ballot===b), archive=read(expanded(b)).units;
+ A.equal(r.length,2);const out=[];
+ const spec=b==='plains'?{'文山里':['10004030003',40,8,['0251','0252','0253','0254'],'0250','0252'],'下寮里':['10004030012',20,8,['0257','0258','0259'],null,null]}:{'文山里':['10004030003',40,8,['0250','0251','0252','0253','0254'],null,null],'下寮里':['10004030012',20,13,['0258','0259'],'0257','0258']};
+ for(const x of r){
+  const want=spec[x.village],st=Object.keys(x.stationNeighborhoods).sort(),to=x.sameVillageTransfer?.to??null,from=x.sameVillageTransfer?.from??null;
+  A.equal(x.town,'新埔鎮');A.equal(x.contestId,b==='plains'?'council:10004:12':'council:10004:13');
+  A.deepEqual([x.code,x.participatingNeighborhoodCount,x.statistics.valid_votes,st,from,to],want);
+  A.deepEqual(Object.values(x.stationNeighborhoods).flat().sort((a,b)=>a-b),Array.from({length:want[1]},(_,i)=>i+1));
+  const all=raw.filter(z=>z.townOfficial===x.town&&z.originalVillageLabel===x.village);
+  const valid=all.filter(z=>st.includes(z.station)),outgoing=all.filter(z=>!st.includes(z.station));
+  A.equal(valid.length,st.length);A.ok(valid.every(z=>z.contestId===x.contestId));
+  A.deepEqual(outgoing.map(z=>z.station),from?[from]:[]);A.ok(outgoing.every(z=>F.every(k=>z.statistics[k]===0)));
+  for(const k of F)A.equal(valid.reduce((n,z)=>n+z.statistics[k],0),x.statistics[k]);
+  for(const [id,n] of Object.entries(x.votes))A.equal(valid.reduce((v,z)=>v+z.votes.find(c=>c[0]===id)[2],0),n);
+  A.equal(Object.values(x.votes).reduce((n,v)=>n+v,0),x.statistics.valid_votes);
+  const earlier=archive.filter(z=>z.townOfficial===x.town&&z.originalMembers.includes(x.village));A.equal(earlier.length,1);
+  A.deepEqual([earlier[0].reportingKey,earlier[0].originalMembers,earlier[0].statisticsAfter,earlier[0].candidateVotesControlOnly],[x.archiveKey,[x.village],x.statistics,x.votes]);
+  A.deepEqual(earlier[0].stationEvidence.map(e=>e.station).sort(),[...st,...(from?[from]:[])].sort());
+  const id='2026-11-28:'+x.contestId+':'+x.town+':'+x.village,u=s.units.find(z=>z.id===id);A.ok(u);
+  A.deepEqual([u.statistics,Object.fromEntries(u.votes),u.stationIds.slice().sort(),s.scopedReference.unitCodes[id][0]],[x.statistics,x.votes,st,x.code]);out.push(id);
+ }
+ return out;
+}
 function activeArchive(read,s,p){
- A.equal(p,'assets/village-precincts/2026-council-reporting-10004-'+s.ballot+'-expanded.json');
- const a=read(p);for(const row of a.units)A.ok(!s.units.some(u=>row.contestId===u.contestId&&(row.stationEvidence?.some(e=>u.stationIds.includes(e.station))||row.townOfficial===u.townOfficial&&row.originalMembers.includes(u.nameOfficial))));
- return a.units.length;
+ A.equal(p,expanded(s.ballot));
+ const a=read(p),expected=new Set(read(xinpuPath).rows.filter(x=>x.ballot===s.ballot).map(x=>x.archiveKey));let linked=0;
+ for(const row of a.units){
+  const hits=s.units.filter(u=>row.contestId===u.contestId&&(row.stationEvidence?.some(e=>u.stationIds.includes(e.station))||row.townOfficial===u.townOfficial&&row.originalMembers.includes(u.nameOfficial)));
+  if(!hits.length){A.ok(!expected.has(row.reportingKey));continue}
+  A.equal(hits.length,1);A.ok(expected.has(row.reportingKey));A.deepEqual(row.originalMembers,[hits[0].nameOfficial]);
+  A.deepEqual([row.statisticsAfter,row.candidateVotesControlOnly],[hits[0].statistics,Object.fromEntries(hits[0].votes)]);linked++;
+ }
+ A.equal(linked,2);return {linked,archiveOnly:a.units.length-linked};
 }
 module.exports={audit,activeArchive};

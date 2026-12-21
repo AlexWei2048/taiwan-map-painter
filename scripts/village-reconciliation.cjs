@@ -171,7 +171,7 @@ function reconcile(s){
    const readJSON=file=>read(file,p=>JSON.parse(fs.readFileSync(p)));
    const audit=require('./council-reporting-hsinchu-811-amendment-intake.cjs');
    const result=audit.audit(readJSON,s,parent);
-   const checkedIssues=issues.filter(i=>i.field!=='station_mapping_evidence'||!s.units.some(u=>u.id===i.scope&&u.sourceId==='hc811-verified-scope'));
+   const checkedIssues=issues.filter(i=>i.field!=='station_mapping_evidence'||!s.units.some(u=>u.id===i.scope&&/^hc811-(?:xinpu-)?verified-scope$/.test(u.sourceId||'')));
    return {checks:checks+result.checks,issues:[...checkedIssues,...result.issues]};
   }
   if(s.year===2026&&s.office==='council'&&s.countyCode==='10004'&&s.ballot==='mountain'){

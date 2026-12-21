@@ -377,10 +377,10 @@ function publish(read,save,report,tasks,recorded,summary){
    else if(r.countyCode==='10004'&&['plains','mountain'].includes(r.ballot)&&read(r.file).coverageScope==='hc811_'+r.ballot+'_verified_partial_villages'){
     const spec=require('./council-reporting-hsinchu-811-amendment-intake.cjs');
     const checked=spec.activeArchive(read,read(r.file),g.file);
-    r.reportingArchiveRowsIncludedInFormal=0;
-    r.reportingArchiveOnlyRows=checked;
-    r.reportingArchiveStatisticsAlreadyPublished=0;
-    r.archivedStandaloneRowsPromoted=r.ballot==='plains'?3:8;
+    r.reportingArchiveRowsIncludedInFormal=checked.linked;
+    r.reportingArchiveOnlyRows=checked.archiveOnly;
+    r.reportingArchiveStatisticsAlreadyPublished=checked.linked*4;
+    r.archivedStandaloneRowsPromoted=r.ballot==='plains'?5:10;
     r.state='partial';r.status.votes=r.status.statistics='partial_verified';
     tasks.push({id:'village:'+r.id+':remaining-print-scope',year:r.year,office:r.office,ballot:r.ballot,county:r.county,state:'pending',
       fields:['remaining_village_returns','remaining_village_statistics','combined_units','ballot_specific_station_mapping'],dataFile:r.file});

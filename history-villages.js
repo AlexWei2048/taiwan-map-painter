@@ -215,7 +215,7 @@ function drawContent(){if(!host||!context||!document.body.classList.contains('vi
  }
  const hc811=[...(loaded.shards||[]),...(loaded.panels||[]).flatMap(p=>p.data?.shards||[])].some(s=>/^hc811_(plains|mountain)_verified_partial_villages$/.test(s.coverageScope||''));
  if(hc811){
-  const scope=note('新竹县少数民族议员：平地仅收录峨眉乡3个单村；山地仅收录尖石、宝山、五峰18个单村，不是全乡或全选区合计。着色采用2026-11-26参考图资，非投票日法定边界；合报不拆。');
+  const scope=note('新竹县少数民族议员：平地仅收录峨眉、新埔5个单村；山地仅收录尖石、宝山、五峰、新埔20个单村，不是全乡或全选区合计。着色采用2026-11-26参考图资，非投票日法定边界；合报不拆。');
   scope.id='villageHsinchu811Scope';host.append(scope);
  }
  const hsinchuMountainScope=[...(loaded.shards||[]),...(loaded.panels||[]).flatMap(p=>p.data?.shards||[])].some(s=>s.coverageScope==='hc777_ten_disjoint_source_villages');
