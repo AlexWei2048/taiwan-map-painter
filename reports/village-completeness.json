@@ -460958,11 +460958,11 @@
       "unknown": 9
     },
     "byElection": {
-      "partial": 35,
-      "missing": 140
+      "partial": 37,
+      "missing": 138
     },
-    "byElectionReferenceMaps": 34,
-    "byElectionReferenceUnits": 3154,
+    "byElectionReferenceMaps": 36,
+    "byElectionReferenceUnits": 3182,
     "byElectionCombinedVillageUnits": 11,
     "byElectionCombinedVillageVoteCells": 38,
     "byElectionCombinedVillageStatisticsFields": 44,
@@ -461003,6 +461003,24 @@
     "council2026PrintedScopeResolvedGroups": 8
   },
   "byElectionReferenceMaps": [
+    {
+      "contestId": "by:council:2024-04-13:宜兰县:4",
+      "date": "2024-04-13",
+      "file": "assets/by-election-village-reference/2022-11-18/10002070-yilan.json",
+      "dataFile": "assets/historical-by-election-returns/2024-04-13-yilan-council-verified-village-results.json",
+      "version": "2022 年 11 月 18 日版",
+      "referenceUnits": 16,
+      "exactElectionDayBoundary": false
+    },
+    {
+      "contestId": "by:council:2024-06-01:新竹县:7",
+      "date": "2024-06-01",
+      "file": "assets/by-election-village-reference/2022-11-18/10004070-hsinchu.json",
+      "dataFile": "assets/historical-by-election-returns/2024-06-01-hsinchu-council-verified-village-results.json",
+      "version": "2022 年 11 月 18 日版",
+      "referenceUnits": 12,
+      "exactElectionDayBoundary": false
+    },
     {
       "contestId": "by:council:2008-04-12:澎湖县:3",
       "date": "2008-04-12",
