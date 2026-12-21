@@ -979,7 +979,8 @@ test('Majia historical dispute retains returns without coloring either disputed 
 async function assertEastCoastFreshColors(p,county,ballot){
  const receipt=JSON.parse(await readFile('reports/research-handoffs/20261222-yilan-taitung-polygon-replay.json','utf8'));
  const actual=await p.locator('#villageMap path[data-unit]').evaluateAll(xs=>Object.fromEntries(xs.map(path=>[path.dataset.unit,[path.getAttribute('fill'),path.getAttribute('d')]])));
- for(const id of receipt.scopes[county+'-'+ballot].newUnitIds){
+ const additional=county==='10014'?JSON.parse(await readFile('reports/research-handoffs/20261222-taitung-pair-map/scope-receipt.json','utf8')).ballots[ballot].map(r=>r.unitId):[];
+ for(const id of [...receipt.scopes[county+'-'+ballot].newUnitIds,...additional]){
   assert.ok(actual[id]&&actual[id][0]&&actual[id][0]!=='none'&&actual[id][1]?.startsWith('M'),id);
  }
 }
@@ -989,9 +990,9 @@ test('Taitung 2026 Indigenous council village results color screened reference p
   const found=p.locator('#villageResultsSection tbody tr');
   await found.first().waitFor(); assert.ok(await found.count()>0);
   assert.equal(await p.locator('#villageBallot').inputValue(),ballot);
-  await p.waitForFunction(()=>document.querySelectorAll('#villageMap path[data-unit]').length===137);
+  await p.waitForFunction(()=>document.querySelectorAll('#villageMap path[data-unit]').length===139);
   const paths=await p.locator('#villageMap path[data-unit]').evaluateAll(xs=>xs.map(x=>x.dataset.unit));
-  assert.ok(!paths.some(x=>/美農村|北源村/.test(x)));
+  assert.equal(paths.filter(x=>/美農村|北源村/.test(x)).length,2);
   await assertEastCoastFreshColors(p,'10014',ballot);
   assert.match(await p.locator('#villageMap').getAttribute('aria-label'),/参考地图/);
  }));
