@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "20261222-last-four-2018-mayors",
-  "release": "release/20261222-last-four-2018-mayors",
-  "base": "776ced5b5150f3291d19b378a4bdd5ef2f8879d2",
+  "reviewRevision": "20261222-2020-miaoli-nantou-regional",
+  "release": "release/20261222-2020-miaoli-nantou-regional",
+  "base": "1eaa6b0e718130210a6dc8a2a16e90d4a5bed4ed",
   "acceptedCandidates": [
-    "21daf1c921662b91cfd14d5ea9c2cf0dc7372d71"
+    "278d6145286aa7aa585472e67af5d670683ff6a9"
   ],
   "remaining": [
-    "CEC replays all 1,052 new official village rows, 4,041 candidate vote cells, 4,208 core statistics; 521 official parent checks and 520 NCCU checks, no differences. All 22 jurisdictions now have results tables after merge. Not 22 precise village-map layers.",
-    "Historic village boundary not certified in this batch. 2019 Fengbin/Changbin coastal correction rules out wholesale substitution. Preserve map pending state and exact previous data. Local 1,709 logic tests, 8 target browser results/CSV tests, and village evaluation 0 errors."
+    "539 original village-grain units including two original grouped returns (never split), 2608 candidate vote cells and 2156 core statistics; all 322 stored parents and CEC original hierarchy reconciliation pass. Latest main replay reproduced exact candidate bytes.",
+    "501 label-and-code checked reference map matches from 2019-11-21 only (Miaoli 264 and Nantou 237); hold 36 named/disputed village geometries; not election-day legal map certification. Original two combined returns remain table only. Local 1713/1713, 2 browser routes incl. keyboard details and source CSV, audit zero errors."
   ]
 }

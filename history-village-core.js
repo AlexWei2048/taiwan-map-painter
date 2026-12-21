@@ -318,7 +318,37 @@ function checkedDatedReference(s,scope){
   p.sha256==='892e12fb56b081fb5463f5c13a6b67ee48d658250b9b877250a5f809bcd9023d'&&p.electionDayLegalBoundary===false&&p.unitCodes&&
   !Array.isArray(p.unitCodes)&&Object.keys(p.unitCodes).length===scope.units);
 }
+
+const central2020Reference = Object.freeze({'10005':264,'10008':237});
+function central2020Plan(registry,s){
+ const a=s.historicalReferenceScope;
+ const pending={status:'boundary_pending',version:null,date:null,files:[]};
+ if(!a||s.year!==2020||s.electionDate!=='2020-01-11'||s.office!=='legislative'||s.ballot!=='regional'||!Object.hasOwn(central2020Reference,s.countyCode)||
+    s.mapRenderable!==false||a.version!=='atlas-108-local-2020'||a.date!=='2019-11-21'||!a.unitCodes||Array.isArray(a.unitCodes)||
+    Object.keys(a.unitCodes).length!==central2020Reference[s.countyCode])return pending;
+ const v=registry.versions?.find(q=>q.version===a.version&&q.date===a.date&&q.status==='historical_reference'&&q.available===true&&q.exactElectionDayBoundary===false);
+ const expected='assets/village-history/2019-11-21/'+s.countyCode+'.json';
+ if(!v||v.countyFiles?.[s.countyCode]!==expected||!/^[0-9a-f]{64}$/.test(v.renderSHA256ByCounty?.[s.countyCode]||''))return pending;
+ return {status:'historical_reference',version:v.version,date:v.date,displayDate:v.displayDate,files:[expected],source:v.source,sha256:v.renderSHA256ByCounty[s.countyCode],attribution:v.attribution,exactElectionDayBoundary:false};
+}
+function central2020Matches(s,features){
+ const out=new Map(),index=new Map(),counts=new Map(),a=s.historicalReferenceScope;
+ if(s.year!==2020||s.electionDate!=='2020-01-11'||s.office!=='legislative'||s.ballot!=='regional'||s.mapRenderable!==false||
+    !Object.hasOwn(central2020Reference,s.countyCode)||a.version!=='atlas-108-local-2020'||a.date!=='2019-11-21'||
+    !a.unitCodes||Array.isArray(a.unitCodes)||Object.keys(a.unitCodes).length!==central2020Reference[s.countyCode])return out;
+ for(const f of features)index.set(f.id,index.has(f.id)?null:f);
+ for(const u of s.units){
+   if(u.unitType!=='village'||!Object.hasOwn(a.unitCodes,u.id))continue;
+   const code=a.unitCodes[u.id],f=index.get(code);
+   if(!f||!(typeof code==='string'&&/^\d{11}$/.test(code)&&code.startsWith(u.townCode))||
+     u.county!==s.county||f.county!==u.county||f.townId!==u.townCode||f.nameOfficial!==u.nameOfficial||!f.d)continue;
+   out.set(u.id,f);counts.set(code,(counts.get(code)||0)+1);
+ }
+ for(const [unit,f] of out)if(counts.get(f.id)!==1)out.delete(unit);
+ return out;
+}
 function shardGeometrySelection(registry,s){
+ if(s?.historicalReferenceScope)return central2020Plan(registry,s);
  const scope=datedReferenceScope(s);
  if(!scope)return geometrySelection(registry,s.electionDate,s.countyCode,s,s.mapRenderable===false);
  const v=registry.reference,p=s.scopedReference, parts=v?.countyParts?.[s.countyCode];
@@ -366,6 +396,7 @@ const canonicalCouncilReferenceAdds=Object.freeze({"10002-plains":{"2026-11-28:c
 // Both villages are documented in the same final vote and station-scope originals; map reference only.
 const taitungVillageScopeAdds=Object.freeze({"10014-plains":{"2026-11-28:council:10014:08:卑南鄉:美農村":["10014040007","美农村"],"2026-11-28:council:10014:11:東河鄉:北源村":["10014070001","北源村"]},"10014-mountain":{"2026-11-28:council:10014:12:卑南鄉:美農村":["10014040007","美农村"],"2026-11-28:council:10014:12:東河鄉:北源村":["10014070001","北源村"]}});
 function shardReferenceMatches(s,features){
+ if(s?.historicalReferenceScope)return central2020Matches(s,features);
  features=usableVillageFeatures(s,features);
  const scope=datedReferenceScope(s);
  if(!scope)return referenceMatches(datedDisplayUnits(s,features),features);
@@ -386,7 +417,7 @@ function shardReferenceMatches(s,features){
  for(const [id,g] of matches)if(claims.get(g.id)>1)matches.delete(id);
  return matches;
 }
-function shardCombinedReferences(s,features){features=usableVillageFeatures(s,features);return datedReferenceScope(s)?new Map():combinedReferences(datedDisplayUnits(s,features),features)}
+function shardCombinedReferences(s,features){if(s?.historicalReferenceScope)return new Map();features=usableVillageFeatures(s,features);return datedReferenceScope(s)?new Map():combinedReferences(datedDisplayUnits(s,features),features)}
 
 function geometryLabel(g){return !g||g.status==='boundary_pending'?'当届边界待核':g.status==='read_failure'?'图资读取失败（'+g.date+'）':g.status==='historical_reference'?'历史参考边界 '+(g.displayDate||g.date):'现行参考边界 '+g.date}
 function divisionChanges(registry,u){
