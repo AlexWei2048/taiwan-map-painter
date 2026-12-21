@@ -322,7 +322,14 @@ function checkedDatedReference(s,scope){
 const central2020Reference = Object.freeze({'10005':264,'10008':237,'10014':132,'10017':157,'10018':114,'10020':84,'10007':589,'10009':386,'10010':351,'10013':434,'66000':619,'10004':189,'64000':890,'67000':646,'63000':454,'68000':501,'65000':1027});
 // Fixed archive variants used for identity only. Do not rewrite original names or codes.
 const party2020Reference=Object.freeze({"10004":189,"10005":264,"10007":589,"10008":237,"10009":386,"10010":351,"10013":434,"10014":132,"10017":157,"10018":114,"10020":84,"63000":454,"64000":890,"65000":1027,"66000":619,"67000":646,"68000":501});
-function historical2020Reference(s){return s?.ballot==='regional'?central2020Reference:s?.ballot==='party'?party2020Reference:{}}
+const indigenous2020Central=Object.freeze({"10004":189,"10005":264,"10007":589,"10008":237,"10009":386});
+function historical2020Reference(s){
+ if(s?.ballot==='regional')return central2020Reference;
+ if(s?.ballot==='party')return party2020Reference;
+ if(s?.ballot!=='plains'&&s?.ballot!=='mountain')return {};
+ const count=s.ballot==='plains'?10:11,id='legislative:2020:'+s.ballot+':';
+ return s.candidates?.length===count&&new Set(s.candidates.map(c=>c.id)).size===count&&s.candidates.every(c=>typeof c.id==='string'&&c.id.startsWith(id)&&c.listBallot!==true)?indigenous2020Central:{};
+}
 const central2020Aliases=Object.freeze({
  "66:000:01:220:0004": ["66000", "66000220004", "龜壳里", "龜売里"],
  "67:000:01:140:0004": ["67000", "67000140004", "檨林里", "檨林里"],
