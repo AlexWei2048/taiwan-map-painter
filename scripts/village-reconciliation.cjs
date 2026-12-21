@@ -87,7 +87,8 @@ function datongVersionParents(s,c,units,roster,parent){
 }
 function reconcile(s){
  const localContest=s.year===2026&&['council','township'].includes(s.office)||s.year===2022&&s.office==='township';
- const localMayor=s.office==='mayor'&&(s.year===2026||s.countyCode==='10020'&&s.year===2022||s.countyCode==='10015'&&s.year===2014);
+ const island2018=s.year===2018&&s.electionDate==='2018-11-24'&&s.ballot==='regional'&&['10016','09020'].includes(s.countyCode);
+ const localMayor=s.office==='mayor'&&(s.year===2026||island2018||s.countyCode==='10020'&&s.year===2022||s.countyCode==='10015'&&s.year===2014);
  const candidates=new Map(s.candidates.map(c=>[c.id,String(c.number)]));
  const groups=new Map(),issues=[],versions=[],seen=new Set();let checks=0;
  const record=(scope,rows,profile,votes)=>{
@@ -95,7 +96,7 @@ function reconcile(s){
   issues.push(...result.issues.map(i=>({scope,...i})));
  };
  for(const u of s.units){
-  const key=localContest?u.contestId:localMayor?u.town:u.id.split(':').slice(0,4).join(':');
+  const key=localContest?u.contestId:localMayor?(island2018&&u.townOfficial==='烏坵鄉'?'乌丘乡':u.town):u.id.split(':').slice(0,4).join(':');
   if(!groups.has(key))groups.set(key,[]);
   groups.get(key).push(u);
   if(u.sourceGrain==='explicit_station_village_mapping'||u.stationMappingPRs){
@@ -230,12 +231,12 @@ function reconcile(s){
    }
   }
  }else if(localMayor){
-  const parent=read(s.year===2014?'assets/history-local-2014.json':'assets/history-'+s.year+'.json',p=>JSON.parse(fs.readFileSync(p)));
+  const parent=read((s.year===2014||island2018)?'assets/history-local-'+s.year+'.json':'assets/history-'+s.year+'.json',p=>JSON.parse(fs.readFileSync(p)));
   const rows=parent.rows.filter(r=>r.type==='mayor'&&r.county===s.county);
   const voteTable=town=>Object.fromEntries(rows.filter(r=>r.town===town&&r.level===(town?'town':'county')).map(r=>[r.number,r.votes]));
   for(const [town,units] of groups){
    const stats=parent.townProfiles.find(r=>r.office==='mayor'&&r.county===s.county&&r.town===town);
-   record(town,units,stats,(s.year===2026||s.year===2014)?voteTable(town):null);
+   record(town,units,stats,(s.year===2026||s.year===2014||island2018)?voteTable(town):null);
   }
   const contest=parent.contests.find(r=>r.election_id===s.year+'-mayor'&&r.county_name===s.county);
   const official=s.year===2022?Object.fromEntries(parent.candidacies.filter(r=>r.contest_id===contest.contest_id).map(r=>[r.ballot_number,r.votes])):voteTable('');
