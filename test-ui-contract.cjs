@@ -1256,7 +1256,26 @@ test('Council export scope describes only actual displayed council panels',()=>{
 
 test('historical legislative export titles never show an undefined office',()=>{assert.match(app,/president:'台湾地区领导人',legislative:'立法机构民代'/);});
 
-test('historical legislative overlays use period-specific district and county boundaries',()=>{assert.match(app,/historic-legislative:/);assert.match(app,/historicOffice\?History2022View\.historicTownFeatures\(\)/);const history=fs.readFileSync('history-2022.js','utf8');assert.match(history,/legislativeFeatures:\(\)=>legislativeMode\?legislativeGeometry:\[\]/);});
+test('historical legislative overlays use period-specific district and county boundaries',()=>{
+ assert.match(app,/historic-legislative:/);
+ assert.match(app,/historicOffice\?History2022View\.historicTownFeatures\(\)/);
+ const history=read('history-2022.js');
+ assert.match(history,/legislativeFeatures:\(\)=>legislativeMode\?datedArea\(legislativeGeometry,true\):\[\]/);
+ const from=history.indexOf(' const joinedLayers=new WeakMap();'),to=history.indexOf(' let activeRef=null',from);
+ assert.ok(from>=0&&to>from);
+ const build=new Function('activeRef','county','referenceYear',history.slice(from,to)+';return datedArea;');
+ const old={county:'台中市',number:5,d:'old'},outside={county:'台北市',number:5,d:'other'};
+ const rows=[old,outside],ref={year:2024,county:'台中市',districts:{5:{d:'dated',referenceDate:'2023-09-28',boundaryApproximate:true}},towns:{}};
+ const matched=build(ref,'台中市',()=>2024)(rows,true);
+ assert.equal(matched[0].d,'dated');
+ assert.equal(matched[0].referenceDate,'2023-09-28');
+ assert.equal(matched[0].boundaryApproximate,true);
+ assert.equal(matched[1],outside);
+ assert.equal(old.d,'old'); // Never mutate the base or another county.
+ assert.equal(build(ref,'台中市',()=>2020)(rows,true),rows);
+ assert.equal(build(ref,'台北市',()=>2024)(rows,true),rows);
+ assert.equal(build(null,'台中市',()=>2024)(rows,true),rows);
+});
 
 
 test('Historical vote-map browser modules are syntactically valid before deployment',()=>{
