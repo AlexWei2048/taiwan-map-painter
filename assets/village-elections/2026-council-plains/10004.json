@@ -1,0 +1,385 @@
+{
+  "schemaVersion": 1,
+  "year": 2026,
+  "electionDate": "2026-11-28",
+  "nature": "regular",
+  "office": "council",
+  "ballot": "plains",
+  "countyCode": "10004",
+  "county": "新竹县",
+  "mapRenderable": false,
+  "candidates": [
+    {
+      "id": "council:10004:12:001",
+      "candidacyRef": "council:10004:12:001",
+      "contestId": "council:10004:12",
+      "number": "2",
+      "name": "林秉君 kaying．kuying．kalang",
+      "party": "无党籍",
+      "gender": "女",
+      "incumbent": true,
+      "officialElected": true
+    },
+    {
+      "id": "council:10004:12:002",
+      "candidacyRef": "council:10004:12:002",
+      "contestId": "council:10004:12",
+      "number": "1",
+      "name": "法隆伊佑",
+      "party": "无党籍",
+      "gender": "男",
+      "incumbent": false,
+      "officialElected": false
+    }
+  ],
+  "provenance": [
+    {
+      "id": "hc811-amendment",
+      "url": "https://web.cec.gov.tw/api/file/907f1421-0d02-4d66-95e4-21ca17903c4b.pdf",
+      "file": "sources/villages/2026-hsinchu-indigenous-amendment-811/official-amendment-original.pdf",
+      "sha256": "58e106edcabbdc937ccab5bb60cc96c42b36c7a4112a18943ab080f4ca966f1d",
+      "locator": "PDF 第1页，新埔镇文山里与下寮里 5 个更正所号；不涉及本次验收的四乡",
+      "delivery": "official_original",
+      "access": "record"
+    },
+    {
+      "id": "hc811-verified-scope",
+      "url": "https://github.com/AlexWei2048/taiwan-map-painter/pull/811",
+      "file": "sources/villages/2026-hsinchu-indigenous-amendment-811/replayed-villages.json",
+      "sha256": null,
+      "locator": "两种当届公开辖区证据与正式逐所表逐站复放；合报不列正式单村",
+      "delivery": "official_source_reconciliation",
+      "access": "record"
+    },
+    {
+      "id": "hc811-xinpu-verified-scope",
+      "url": "https://web.cec.gov.tw/api/file/c5a7f6ba-2d08-4b58-9ea4-7fe941286b3f.pdf",
+      "file": "sources/villages/2026-hsinchu-indigenous-amendment-811/xinpu-replayed-villages.json",
+      "locator": "县选委会同届设所公告 PDF 第23、24页及11月19日更正第1页，对正式逐所与村票二次分发结果",
+      "delivery": "official_source_reconciliation",
+      "access": "record"
+    }
+  ],
+  "units": [
+    {
+      "id": "2026-11-28:council:10004:12:峨眉鄉:七星村",
+      "county": "新竹县",
+      "countyOfficial": "新竹縣",
+      "countyCode": "10004",
+      "town": "峨眉乡",
+      "townOfficial": "峨眉鄉",
+      "townCode": "10004110",
+      "townCodeStatus": "same_election_cec_directory",
+      "name": "七星村",
+      "nameOfficial": "七星村",
+      "sourceCode": null,
+      "sourceCodeStatus": "same_election_cec_code_attached_as_scoped_reference",
+      "cecTownId": "110",
+      "districtCode": "12",
+      "contestId": "council:10004:12",
+      "unitType": "village",
+      "statistics": {
+        "registered_voters": 2,
+        "ballots_cast": 0,
+        "valid_votes": 0,
+        "invalid_votes": 0
+      },
+      "votes": [
+        [
+          "council:10004:12:002",
+          0
+        ],
+        [
+          "council:10004:12:001",
+          0
+        ]
+      ],
+      "stationIds": [
+        "0466"
+      ],
+      "stationEvidence": [
+        {
+          "id": "0466",
+          "sourceFile": "sources/villages/2026-hsinchu-indigenous-amendment-811/replayed-villages.json",
+          "initialNoticePage": 42
+        }
+      ],
+      "sourceId": "hc811-verified-scope",
+      "sourceGrain": "explicit_station_village_mapping",
+      "verification": "source_and_parent_reconciled",
+      "boundaryStatus": "missing",
+      "comparability": "unverified"
+    },
+    {
+      "id": "2026-11-28:council:10004:12:峨眉鄉:富興村",
+      "county": "新竹县",
+      "countyOfficial": "新竹縣",
+      "countyCode": "10004",
+      "town": "峨眉乡",
+      "townOfficial": "峨眉鄉",
+      "townCode": "10004110",
+      "townCodeStatus": "same_election_cec_directory",
+      "name": "富兴村",
+      "nameOfficial": "富興村",
+      "sourceCode": null,
+      "sourceCodeStatus": "same_election_cec_code_attached_as_scoped_reference",
+      "cecTownId": "110",
+      "districtCode": "12",
+      "contestId": "council:10004:12",
+      "unitType": "village",
+      "statistics": {
+        "registered_voters": 3,
+        "ballots_cast": 1,
+        "valid_votes": 1,
+        "invalid_votes": 0
+      },
+      "votes": [
+        [
+          "council:10004:12:002",
+          0
+        ],
+        [
+          "council:10004:12:001",
+          1
+        ]
+      ],
+      "stationIds": [
+        "0468"
+      ],
+      "stationEvidence": [
+        {
+          "id": "0468",
+          "sourceFile": "sources/villages/2026-hsinchu-indigenous-amendment-811/replayed-villages.json",
+          "initialNoticePage": 42
+        }
+      ],
+      "sourceId": "hc811-verified-scope",
+      "sourceGrain": "explicit_station_village_mapping",
+      "verification": "source_and_parent_reconciled",
+      "boundaryStatus": "missing",
+      "comparability": "unverified"
+    },
+    {
+      "id": "2026-11-28:council:10004:12:峨眉鄉:石井村",
+      "county": "新竹县",
+      "countyOfficial": "新竹縣",
+      "countyCode": "10004",
+      "town": "峨眉乡",
+      "townOfficial": "峨眉鄉",
+      "townCode": "10004110",
+      "townCodeStatus": "same_election_cec_directory",
+      "name": "石井村",
+      "nameOfficial": "石井村",
+      "sourceCode": null,
+      "sourceCodeStatus": "same_election_cec_code_attached_as_scoped_reference",
+      "cecTownId": "110",
+      "districtCode": "12",
+      "contestId": "council:10004:12",
+      "unitType": "village",
+      "statistics": {
+        "registered_voters": 3,
+        "ballots_cast": 2,
+        "valid_votes": 2,
+        "invalid_votes": 0
+      },
+      "votes": [
+        [
+          "council:10004:12:002",
+          1
+        ],
+        [
+          "council:10004:12:001",
+          1
+        ]
+      ],
+      "stationIds": [
+        "0465"
+      ],
+      "stationEvidence": [
+        {
+          "id": "0465",
+          "sourceFile": "sources/villages/2026-hsinchu-indigenous-amendment-811/replayed-villages.json",
+          "initialNoticePage": 42
+        }
+      ],
+      "sourceId": "hc811-verified-scope",
+      "sourceGrain": "explicit_station_village_mapping",
+      "verification": "source_and_parent_reconciled",
+      "boundaryStatus": "missing",
+      "comparability": "unverified"
+    },
+    {
+      "id": "2026-11-28:council:10004:12:新埔鎮:文山里",
+      "county": "新竹县",
+      "countyOfficial": "新竹縣",
+      "countyCode": "10004",
+      "town": "新埔镇",
+      "townOfficial": "新埔鎮",
+      "townCode": "10004030",
+      "townCodeStatus": "same_election_cec_directory",
+      "name": "文山里",
+      "nameOfficial": "文山里",
+      "sourceCode": null,
+      "sourceCodeStatus": "same_election_cec_code_attached_as_scoped_reference",
+      "cecTownId": "030",
+      "districtCode": "12",
+      "contestId": "council:10004:12",
+      "unitType": "village",
+      "statistics": {
+        "registered_voters": 19,
+        "ballots_cast": 9,
+        "valid_votes": 8,
+        "invalid_votes": 1
+      },
+      "votes": [
+        [
+          "council:10004:12:001",
+          6
+        ],
+        [
+          "council:10004:12:002",
+          2
+        ]
+      ],
+      "stationIds": [
+        "0251",
+        "0252",
+        "0253",
+        "0254"
+      ],
+      "stationEvidence": [
+        {
+          "id": "0251",
+          "sourceFile": "sources/villages/2026-hsinchu-indigenous-amendment-811/xinpu-replayed-villages.json"
+        },
+        {
+          "id": "0252",
+          "sourceFile": "sources/villages/2026-hsinchu-indigenous-amendment-811/xinpu-replayed-villages.json"
+        },
+        {
+          "id": "0253",
+          "sourceFile": "sources/villages/2026-hsinchu-indigenous-amendment-811/xinpu-replayed-villages.json"
+        },
+        {
+          "id": "0254",
+          "sourceFile": "sources/villages/2026-hsinchu-indigenous-amendment-811/xinpu-replayed-villages.json"
+        }
+      ],
+      "sourceId": "hc811-xinpu-verified-scope",
+      "sourceGrain": "explicit_station_village_mapping",
+      "verification": "source_and_parent_reconciled",
+      "boundaryStatus": "missing",
+      "comparability": "unverified"
+    },
+    {
+      "id": "2026-11-28:council:10004:12:新埔鎮:下寮里",
+      "county": "新竹县",
+      "countyOfficial": "新竹縣",
+      "countyCode": "10004",
+      "town": "新埔镇",
+      "townOfficial": "新埔鎮",
+      "townCode": "10004030",
+      "townCodeStatus": "same_election_cec_directory",
+      "name": "下寮里",
+      "nameOfficial": "下寮里",
+      "sourceCode": null,
+      "sourceCodeStatus": "same_election_cec_code_attached_as_scoped_reference",
+      "cecTownId": "030",
+      "districtCode": "12",
+      "contestId": "council:10004:12",
+      "unitType": "village",
+      "statistics": {
+        "registered_voters": 10,
+        "ballots_cast": 8,
+        "valid_votes": 8,
+        "invalid_votes": 0
+      },
+      "votes": [
+        [
+          "council:10004:12:001",
+          8
+        ],
+        [
+          "council:10004:12:002",
+          0
+        ]
+      ],
+      "stationIds": [
+        "0257",
+        "0258",
+        "0259"
+      ],
+      "stationEvidence": [
+        {
+          "id": "0257",
+          "sourceFile": "sources/villages/2026-hsinchu-indigenous-amendment-811/xinpu-replayed-villages.json"
+        },
+        {
+          "id": "0258",
+          "sourceFile": "sources/villages/2026-hsinchu-indigenous-amendment-811/xinpu-replayed-villages.json"
+        },
+        {
+          "id": "0259",
+          "sourceFile": "sources/villages/2026-hsinchu-indigenous-amendment-811/xinpu-replayed-villages.json"
+        }
+      ],
+      "sourceId": "hc811-xinpu-verified-scope",
+      "sourceGrain": "explicit_station_village_mapping",
+      "verification": "source_and_parent_reconciled",
+      "boundaryStatus": "missing",
+      "comparability": "unverified"
+    }
+  ],
+  "verification": {
+    "cec": {
+      "status": "record"
+    },
+    "taiwanvotes": {
+      "status": "record"
+    },
+    "nccu": {
+      "status": "unchecked"
+    }
+  },
+  "coverageScope": "hc811_plains_verified_partial_villages",
+  "coverage": {
+    "status": "partial",
+    "previousFormal": 0,
+    "newVillageRows": 5
+  },
+  "acceptance": {
+    "amendmentEvidence": "sources/villages/2026-hsinchu-indigenous-amendment-811/replayed-villages.json",
+    "partialCoverage": true,
+    "retainedPriorFormalIds": [],
+    "additionalXinpuEvidence": "sources/villages/2026-hsinchu-indigenous-amendment-811/xinpu-replayed-villages.json"
+  },
+  "scopedReference": {
+    "kind": "hc811-plains-nlsc-single-village",
+    "version": "nlsc-2026-11-26",
+    "date": "2026-11-26",
+    "sha256": "892e12fb56b081fb5463f5c13a6b67ee48d658250b9b877250a5f809bcd9023d",
+    "electionDayLegalBoundary": false,
+    "unitCodes": {
+      "2026-11-28:council:10004:12:峨眉鄉:七星村": [
+        "10004110005",
+        "七星村"
+      ],
+      "2026-11-28:council:10004:12:峨眉鄉:富興村": [
+        "10004110004",
+        "富兴村"
+      ],
+      "2026-11-28:council:10004:12:峨眉鄉:石井村": [
+        "10004110003",
+        "石井村"
+      ],
+      "2026-11-28:council:10004:12:新埔鎮:文山里": [
+        "10004030003",
+        "文山里"
+      ],
+      "2026-11-28:council:10004:12:新埔鎮:下寮里": [
+        "10004030012",
+        "下寮里"
+      ]
+    }
+  }
+}

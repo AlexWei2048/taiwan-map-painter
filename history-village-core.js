@@ -291,7 +291,12 @@ const yunlinDatedReferenceScopes=Object.freeze({
  plains:Object.freeze({kind:'yl873-plains-nlsc-single-village',units:162,unitPrefix:/^2026-11-28:council:10009:07:/,idPattern:/^10009[0-9]{6}$/}),
  mountain:Object.freeze({kind:'yl873-mountain-nlsc-single-village',units:139,unitPrefix:/^2026-11-28:council:10009:08:/,idPattern:/^10009[0-9]{6}$/})
 });
+const hsinchu811DatedReferenceScopes=Object.freeze({
+ plains:Object.freeze({kind:'hc811-plains-nlsc-single-village',units:5,idPattern:/^10004[0-9]{6}$/,unitPrefix:/^2026-11-28:council:10004:12:/}),
+ mountain:Object.freeze({kind:'hc811-mountain-nlsc-single-village',units:20,idPattern:/^10004[0-9]{6}$/,unitPrefix:/^2026-11-28:council:10004:(13|14):/})
+});
 function datedReferenceScope(s){
+ if(s?.year===2026&&s.electionDate==='2026-11-28'&&s.office==='council'&&s.countyCode==='10004'&&Object.hasOwn(hsinchu811DatedReferenceScopes,s.ballot)&&s.coverageScope==='hc811_'+s.ballot+'_verified_partial_villages')return hsinchu811DatedReferenceScopes[s.ballot];
  if(s?.year===2026&&s.electionDate==='2026-11-28'&&s.office==='council'&&s.countyCode==='10009'&&Object.hasOwn(yunlinDatedReferenceScopes,s.ballot)&&s.coverageScope==='yl873_'+s.ballot+'_verified_partial_villages')return yunlinDatedReferenceScopes[s.ballot];
  if(s?.year===2026&&s.electionDate==='2026-11-28'&&s.office==='council'&&s.countyCode==='10002'&&Object.hasOwn(yilanDatedReferenceScopes,s.ballot)&&s.coverageScope==='yl807_'+s.ballot+'_verified_partial_villages')return yilanDatedReferenceScopes[s.ballot];
  if(s?.year===2026&&s.electionDate==='2026-11-28'&&s.office==='council'&&s.countyCode==='10014'&&Object.hasOwn(taitungDatedReferenceScopes,s.ballot)&&s.coverageScope==='tt806_'+s.ballot+'_119_screened_reference')return taitungDatedReferenceScopes[s.ballot];

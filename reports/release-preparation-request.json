@@ -1,13 +1,14 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "20261221-yunlin-live-village-cache",
-  "release": "release/20261221-yunlin-live-village-cache",
-  "base": "cc6af4719531f9b630c8aa4a1e090e3f39aa226c",
+  "reviewRevision": "20261221-hsinchu-811-and-2020-coverage",
+  "release": "release/20261221-hsinchu-811-and-2020-coverage",
+  "base": "191a7124e382fbe96b07351d489090f52a0e5447",
   "acceptedCandidates": [
-    "268b5005b6861c2aa8e383c8d9ad50044a91a29a"
+    "42ba85b35a0fbba9f45ad0276fd1dcc9d91b320b"
   ],
   "remaining": [
-    "Cache-only correction after #1220; no election values or geometry changed. Verify actual live browser both ballot map paths after exact gates and Pages.",
-    "Regenerate standard audits in the unique release branch; no research PR closures requested."
+    "Hsinchu #811: preserve old 10 formal mountain, add audited 5 plains and 10 mountain units (15 new; two original merged scopes out). Do not count previously archived source returns as new ballots.",
+    "#401 verified geography including Taichung four ballot types and Penghu presidential; Penghu legislative only regional scope evidence, no nationwide, legal boundary or evidence overclaim.",
+    "Pins real cache preload and script-loader URLs at last production override. Yunlin previous release verified 162 and 139 rendered, no data changes here. Verify Pages actual for both new and previous minimum."
   ]
 }
