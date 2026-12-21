@@ -1,0 +1,181 @@
+{
+  "schemaVersion": 1,
+  "researchPR": 99,
+  "researchHead": "2b54bb49df6763bf5c8f3d570f27c982facb9039",
+  "checkedMain": "6563056b4b5ce70f7af252bc9a60ab6af9584340",
+  "status": "candidate-not-formal",
+  "county": "新竹市",
+  "office": "national-assembly",
+  "ballot": "regional",
+  "electionDate": "1991-12-21",
+  "printedScans": [
+    {
+      "printed_page": 843,
+      "url": "https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/2d506fec-9942-4244-808f-2713099e8788/24992215-26df-448d-b610-298c4ba70458.jpg",
+      "sha256": "1a4b44c53ba261280e66b3646cf01421994cb2f6ffb4ff28a73cf5d200b17380",
+      "locator": "表4-3、4-4；選務實錄第290頁"
+    },
+    {
+      "printed_page": 844,
+      "url": "https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/42ca0da2-ac37-498f-be4a-91bbae2133dd/37e069fe-3247-4748-bc6d-3cd8abe31e7c.jpg",
+      "sha256": "12144969de75ba4ef2b2b4239f9aaf5ad2bd23c55dcdb2324d9fce96c223e452",
+      "locator": "區別敘述"
+    },
+    {
+      "printed_page": 845,
+      "url": "https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/3987de01-9222-4d80-98e5-589eed1f2f8c/adf56d38-13b0-4be8-9369-c6c36b6d4a76.jpg",
+      "sha256": "594f19e1c6cd1fa65e870ce236307e3274c7caf279b0f9fdd5c6a60853dcc4e5",
+      "locator": "表4-5、4-6；後表引選務實錄第292頁"
+    }
+  ],
+  "publishedCityControl": [
+    16233,
+    18395,
+    40309,
+    36275,
+    20138,
+    4143
+  ],
+  "towns": [
+    {
+      "town": "東區",
+      "candidateVotes": [
+        {
+          "number": 1,
+          "votes": 6125,
+          "tabulatedAlternative": null
+        },
+        {
+          "number": 2,
+          "votes": 12839,
+          "tabulatedAlternative": null
+        },
+        {
+          "number": 3,
+          "votes": 17137,
+          "tabulatedAlternative": null
+        },
+        {
+          "number": 4,
+          "votes": 19510,
+          "tabulatedAlternative": null
+        },
+        {
+          "number": 5,
+          "votes": 7347,
+          "tabulatedAlternative": null
+        },
+        {
+          "number": 6,
+          "votes": 2333,
+          "tabulatedAlternative": null
+        }
+      ],
+      "statistics": {
+        "registered_voters": 100028,
+        "ballots_cast": 66440,
+        "valid_votes": 65291,
+        "invalid_votes": 1149
+      },
+      "printed_valid_alternative": null,
+      "valid_arithmetic_only": null
+    },
+    {
+      "town": "北區",
+      "candidateVotes": [
+        {
+          "number": 1,
+          "votes": 6839,
+          "tabulatedAlternative": 6835
+        },
+        {
+          "number": 2,
+          "votes": 4031,
+          "tabulatedAlternative": null
+        },
+        {
+          "number": 3,
+          "votes": 16328,
+          "tabulatedAlternative": null
+        },
+        {
+          "number": 4,
+          "votes": 14035,
+          "tabulatedAlternative": null
+        },
+        {
+          "number": 5,
+          "votes": 6999,
+          "tabulatedAlternative": null
+        },
+        {
+          "number": 6,
+          "votes": 1336,
+          "tabulatedAlternative": null
+        }
+      ],
+      "statistics": {
+        "registered_voters": 76477,
+        "ballots_cast": 50487,
+        "valid_votes": 49568,
+        "invalid_votes": 919
+      },
+      "printed_valid_alternative": null,
+      "valid_arithmetic_only": null
+    },
+    {
+      "town": "香山區",
+      "candidateVotes": [
+        {
+          "number": 1,
+          "votes": 3269,
+          "tabulatedAlternative": 3265
+        },
+        {
+          "number": 2,
+          "votes": 1525,
+          "tabulatedAlternative": null
+        },
+        {
+          "number": 3,
+          "votes": 6844,
+          "tabulatedAlternative": null
+        },
+        {
+          "number": 4,
+          "votes": 2730,
+          "tabulatedAlternative": null
+        },
+        {
+          "number": 5,
+          "votes": 5792,
+          "tabulatedAlternative": null
+        },
+        {
+          "number": 6,
+          "votes": 474,
+          "tabulatedAlternative": null
+        }
+      ],
+      "statistics": {
+        "registered_voters": 31281,
+        "ballots_cast": 21037,
+        "valid_votes": null,
+        "invalid_votes": 403
+      },
+      "printed_valid_alternative": 20643,
+      "valid_arithmetic_only": 20634
+    }
+  ],
+  "metrics": {
+    "candidateVoteCells": 18,
+    "unchallengedCandidateVoteCells": 16,
+    "directTurnoutCells": 11
+  },
+  "limitations": [
+    "北区、香山区郭方修数保留正文和表格异文，正文值与市计和分区等式吻合，等独立验收，不当当届原表。",
+    "香山区有效票原印 20643 与算术 20634 相冲，正式候选留空。",
+    "第845页山地正文 180 选民与表185是另一票种冲突，不计入任何区域票范围。",
+    "三区为行政汇报单元，非三个法定选区，未验证法定边界或村里分票。"
+  ]
+}
