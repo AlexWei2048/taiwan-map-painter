@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "20261221-keelung-762-indigenous",
-  "release": "release/20261221-keelung-762-indigenous",
-  "base": "d4f93301740c4e6c19abcc1b146c086972b834ef",
+  "reviewRevision": "20261221-changhua-783-indigenous",
+  "release": "release/20261221-changhua-783-indigenous",
+  "base": "be8813b24410b40b0cf02d0153d707000e814181",
   "acceptedCandidates": [
-    "cc96825b376579821155c7d627c90a8a188327a7"
+    "344c6813f1c086174770689a7d61a990a287d67b"
   ],
   "remaining": [
-    "Keelung #762: 22 plains and 6 mountain disjoint single villages, 68 vote cells and 112 turnout fields; only exact official-date reference maps. 148 uncertain stations’ 717 ballots remain unallocated.",
-    "Pingtung #869: 150 paper notes verified, 72 explicit transfer not vote allocation, 78 held. No formal data from archive receipt, no freeze or closure.",
-    "Only county-scoped new runtime branches. Six previously reviewed PRs retain partial boundaries and prior no-closure restrictions."
+    "Changhua 189 plains / 264 mountain single village units: 2490 formal vote cells, 1812 turnout fields; match published archive fields without double-counting.",
+    "Four uncertain single-village scopes and all jointly reported or unconfirmed scopes remain unallocated; Fen Yuan station 0247 discrepancy excluded.",
+    "NLSC 2026-11-26 current reference only; no legal election-day geometry or full county claim. Neither #783 nor #832 ready for closure."
   ]
 }
