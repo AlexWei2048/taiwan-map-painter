@@ -1,0 +1,1819 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-28",
+  "countyCode": "10004",
+  "scope": "hccec-811-reviewed-amendment-do-not-split",
+  "researchPRs": [
+    776,
+    777,
+    811
+  ],
+  "amendment": {
+    "officialIndex": "https://web.cec.gov.tw/hccec/article/66076",
+    "officialPdf": "https://web.cec.gov.tw/api/file/907f1421-0d02-4d66-95e4-21ca17903c4b.pdf",
+    "page": 1,
+    "sha256": "58e106edcabbdc937ccab5bb60cc96c42b36c7a4112a18943ab080f4ca966f1d",
+    "scopeCountyTown": "新竹縣新埔鎮",
+    "amendedStations": [
+      "0250",
+      "0251",
+      "0252",
+      "0257",
+      "0258"
+    ],
+    "transfers": [
+      {
+        "ballot": "plains",
+        "village": "文山里",
+        "from": "0250",
+        "to": "0252"
+      },
+      {
+        "ballot": "mountain",
+        "village": "下寮里",
+        "from": "0257",
+        "to": "0258"
+      }
+    ],
+    "reconciliationLimit": "Applicable to listed amendment; no election-day legal boundary certification"
+  },
+  "replayInputs": {
+    "hc811.json.gz": "464537f212dfd8ed1834cd70452520901ef0b9ddc50d6b766b7b79603990332a",
+    "official-plains.json": "e24b24d0461efe1cdb570247276699547aebbb312c068f566dbb0b49dfa20e07",
+    "official-mountain.json": "b979c2f690b0c8fa47ed870b5aa647fb4c086a65d900040c6995fd49a5545244",
+    "archive-plains.json": "6f23718a3355462b24d44fce8cd3ea7e8e7762e213271615a6ef61080d1cc7b8",
+    "archive-mountain.json": "4cb47156d9ef9c496ddb80c6bb615a5bb31f80336cff4f98aa56857ae68e8ec0",
+    "archive-mountain777.json": "10d93b95b982ca8293dde48ec2c47a4acdb17861750b0585daa7df641a55706a",
+    "formal-mountain.json": "7424a2cfec84cd6f25678969659419b7d283e447996a882e3f17c7413601d56f",
+    "reference.json": "d7795d93b77dd8e69c72e87a1a01ce6e9446c5699a2304d3825b98e074e956eb"
+  },
+  "summary": {
+    "already_formal": {
+      "rows": 10,
+      "validVotes": 5933,
+      "voteCells": 42
+    },
+    "candidate_formal_village": {
+      "rows": 11,
+      "validVotes": 1150,
+      "voteCells": 32
+    },
+    "preserve_archive_combined": {
+      "rows": 2,
+      "validVotes": 7,
+      "voteCells": 5
+    }
+  },
+  "rows": [
+    {
+      "contestId": "council:10004:12",
+      "electionDate": "2026-11-28",
+      "countyCode": "10004",
+      "office": "council",
+      "electorate": "plains",
+      "town": "峨眉鄉",
+      "townCode": "110",
+      "unit": "village",
+      "originalLabel": "七星村",
+      "members": [
+        "七星村"
+      ],
+      "referenceMapIds": [
+        "10004110005"
+      ],
+      "statistics": {
+        "registered_voters": 2,
+        "ballots_cast": 0,
+        "valid_votes": 0,
+        "invalid_votes": 0
+      },
+      "candidateVotes": {
+        "council:10004:12:002": 0,
+        "council:10004:12:001": 0
+      },
+      "stations": [
+        {
+          "station": "0466",
+          "statistics": {
+            "registered_voters": 2,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0
+          },
+          "candidateVotes": {
+            "council:10004:12:002": 0,
+            "council:10004:12:001": 0
+          },
+          "initialNoticePage": 42,
+          "officialPublishedVillageScopes": [
+            {
+              "liCode": "005",
+              "liName": "七星村",
+              "scope": "七星村",
+              "neighbor": "1-7,9"
+            }
+          ]
+        }
+      ],
+      "scopeStatus": "proposed_dual_scope_and_complete_town_reconciliation_amendment_attachment_not_verified",
+      "state": "candidate_formal_village",
+      "existing": "archive-plains.json",
+      "officialAmendmentAltersScope": false,
+      "mapReferenceOnly": [
+        "10004110005"
+      ]
+    },
+    {
+      "contestId": "council:10004:12",
+      "electionDate": "2026-11-28",
+      "countyCode": "10004",
+      "office": "council",
+      "electorate": "plains",
+      "town": "峨眉鄉",
+      "townCode": "110",
+      "unit": "village",
+      "originalLabel": "富興村",
+      "members": [
+        "富興村"
+      ],
+      "referenceMapIds": [
+        "10004110004"
+      ],
+      "statistics": {
+        "registered_voters": 3,
+        "ballots_cast": 1,
+        "valid_votes": 1,
+        "invalid_votes": 0
+      },
+      "candidateVotes": {
+        "council:10004:12:002": 0,
+        "council:10004:12:001": 1
+      },
+      "stations": [
+        {
+          "station": "0468",
+          "statistics": {
+            "registered_voters": 3,
+            "ballots_cast": 1,
+            "valid_votes": 1,
+            "invalid_votes": 0
+          },
+          "candidateVotes": {
+            "council:10004:12:002": 0,
+            "council:10004:12:001": 1
+          },
+          "initialNoticePage": 42,
+          "officialPublishedVillageScopes": [
+            {
+              "liCode": "004",
+              "liName": "富興村",
+              "scope": "富興村",
+              "neighbor": "1-6"
+            }
+          ]
+        }
+      ],
+      "scopeStatus": "proposed_dual_scope_and_complete_town_reconciliation_amendment_attachment_not_verified",
+      "state": "candidate_formal_village",
+      "existing": "archive-plains.json",
+      "officialAmendmentAltersScope": false,
+      "mapReferenceOnly": [
+        "10004110004"
+      ]
+    },
+    {
+      "contestId": "council:10004:12",
+      "electionDate": "2026-11-28",
+      "countyCode": "10004",
+      "office": "council",
+      "electorate": "plains",
+      "town": "峨眉鄉",
+      "townCode": "110",
+      "unit": "combined_villages",
+      "originalLabel": "峨眉村、中盛村",
+      "members": [
+        "中盛村",
+        "峨眉村"
+      ],
+      "referenceMapIds": [
+        "10004110002",
+        "10004110001"
+      ],
+      "statistics": {
+        "registered_voters": 4,
+        "ballots_cast": 1,
+        "valid_votes": 1,
+        "invalid_votes": 0
+      },
+      "candidateVotes": {
+        "council:10004:12:002": 0,
+        "council:10004:12:001": 1
+      },
+      "stations": [
+        {
+          "station": "0464",
+          "statistics": {
+            "registered_voters": 4,
+            "ballots_cast": 1,
+            "valid_votes": 1,
+            "invalid_votes": 0
+          },
+          "candidateVotes": {
+            "council:10004:12:002": 0,
+            "council:10004:12:001": 1
+          },
+          "initialNoticePage": 42,
+          "officialPublishedVillageScopes": [
+            {
+              "liCode": "001",
+              "liName": "峨眉村",
+              "scope": "<span style=\"color:#E8710A\">峨眉村平地原住民議員異動至本所</span>",
+              "neighbor": "<span style=\"color:#E8710A\">峨眉村平地原住民議員異動至本所</span>"
+            },
+            {
+              "liCode": "002",
+              "liName": "中盛村",
+              "scope": "中盛村",
+              "neighbor": "中盛村"
+            }
+          ]
+        }
+      ],
+      "scopeStatus": "proposed_dual_scope_and_complete_town_reconciliation_amendment_attachment_not_verified",
+      "state": "preserve_archive_combined",
+      "existing": "archive-plains.json",
+      "officialAmendmentAltersScope": false,
+      "mapReferenceOnly": []
+    },
+    {
+      "contestId": "council:10004:12",
+      "electionDate": "2026-11-28",
+      "countyCode": "10004",
+      "office": "council",
+      "electorate": "plains",
+      "town": "峨眉鄉",
+      "townCode": "110",
+      "unit": "village",
+      "originalLabel": "石井村",
+      "members": [
+        "石井村"
+      ],
+      "referenceMapIds": [
+        "10004110003"
+      ],
+      "statistics": {
+        "registered_voters": 3,
+        "ballots_cast": 2,
+        "valid_votes": 2,
+        "invalid_votes": 0
+      },
+      "candidateVotes": {
+        "council:10004:12:002": 1,
+        "council:10004:12:001": 1
+      },
+      "stations": [
+        {
+          "station": "0465",
+          "statistics": {
+            "registered_voters": 3,
+            "ballots_cast": 2,
+            "valid_votes": 2,
+            "invalid_votes": 0
+          },
+          "candidateVotes": {
+            "council:10004:12:002": 1,
+            "council:10004:12:001": 1
+          },
+          "initialNoticePage": 42,
+          "officialPublishedVillageScopes": [
+            {
+              "liCode": "003",
+              "liName": "石井村",
+              "scope": "石井村",
+              "neighbor": "石井村"
+            }
+          ]
+        }
+      ],
+      "scopeStatus": "proposed_dual_scope_and_complete_town_reconciliation_amendment_attachment_not_verified",
+      "state": "candidate_formal_village",
+      "existing": "archive-plains.json",
+      "officialAmendmentAltersScope": false,
+      "mapReferenceOnly": [
+        "10004110003"
+      ]
+    },
+    {
+      "contestId": "council:10004:13",
+      "electionDate": "2026-11-28",
+      "countyCode": "10004",
+      "office": "council",
+      "electorate": "mountain",
+      "town": "尖石鄉",
+      "townCode": "120",
+      "unit": "village",
+      "originalLabel": "嘉樂村",
+      "members": [
+        "嘉樂村"
+      ],
+      "referenceMapIds": [
+        "10004120002"
+      ],
+      "statistics": {
+        "registered_voters": 462,
+        "ballots_cast": 372,
+        "valid_votes": 364,
+        "invalid_votes": 8
+      },
+      "candidateVotes": {
+        "council:10004:13:001": 149,
+        "council:10004:13:004": 6,
+        "council:10004:13:003": 13,
+        "council:10004:13:002": 25,
+        "council:10004:13:005": 171
+      },
+      "stations": [
+        {
+          "station": "0472",
+          "statistics": {
+            "registered_voters": 239,
+            "ballots_cast": 198,
+            "valid_votes": 196,
+            "invalid_votes": 2
+          },
+          "candidateVotes": {
+            "council:10004:13:001": 89,
+            "council:10004:13:004": 4,
+            "council:10004:13:003": 7,
+            "council:10004:13:002": 10,
+            "council:10004:13:005": 86
+          },
+          "initialNoticePage": 43,
+          "officialPublishedVillageScopes": [
+            {
+              "liCode": "002",
+              "liName": "嘉樂村",
+              "scope": "嘉樂村",
+              "neighbor": "1-4"
+            }
+          ]
+        },
+        {
+          "station": "0473",
+          "statistics": {
+            "registered_voters": 223,
+            "ballots_cast": 174,
+            "valid_votes": 168,
+            "invalid_votes": 6
+          },
+          "candidateVotes": {
+            "council:10004:13:001": 60,
+            "council:10004:13:004": 2,
+            "council:10004:13:003": 6,
+            "council:10004:13:002": 15,
+            "council:10004:13:005": 85
+          },
+          "initialNoticePage": 43,
+          "officialPublishedVillageScopes": [
+            {
+              "liCode": "002",
+              "liName": "嘉樂村",
+              "scope": "嘉樂村",
+              "neighbor": "5-14"
+            }
+          ]
+        }
+      ],
+      "scopeStatus": "proposed_dual_scope_and_complete_town_reconciliation_amendment_attachment_not_verified",
+      "state": "already_formal",
+      "existing": "formal-mountain.json",
+      "officialAmendmentAltersScope": false,
+      "mapReferenceOnly": [
+        "10004120002"
+      ]
+    },
+    {
+      "contestId": "council:10004:13",
+      "electionDate": "2026-11-28",
+      "countyCode": "10004",
+      "office": "council",
+      "electorate": "mountain",
+      "town": "尖石鄉",
+      "townCode": "120",
+      "unit": "village",
+      "originalLabel": "新樂村",
+      "members": [
+        "新樂村"
+      ],
+      "referenceMapIds": [
+        "10004120003"
+      ],
+      "statistics": {
+        "registered_voters": 986,
+        "ballots_cast": 751,
+        "valid_votes": 738,
+        "invalid_votes": 13
+      },
+      "candidateVotes": {
+        "council:10004:13:001": 236,
+        "council:10004:13:004": 86,
+        "council:10004:13:003": 58,
+        "council:10004:13:002": 75,
+        "council:10004:13:005": 283
+      },
+      "stations": [
+        {
+          "station": "0476",
+          "statistics": {
+            "registered_voters": 574,
+            "ballots_cast": 444,
+            "valid_votes": 438,
+            "invalid_votes": 6
+          },
+          "candidateVotes": {
+            "council:10004:13:001": 147,
+            "council:10004:13:004": 47,
+            "council:10004:13:003": 42,
+            "council:10004:13:002": 48,
+            "council:10004:13:005": 154
+          },
+          "initialNoticePage": 43,
+          "officialPublishedVillageScopes": [
+            {
+              "liCode": "003",
+              "liName": "新樂村",
+              "scope": "新樂村",
+              "neighbor": "1-7,11-13"
+            }
+          ]
+        },
+        {
+          "station": "0477",
+          "statistics": {
+            "registered_voters": 412,
+            "ballots_cast": 307,
+            "valid_votes": 300,
+            "invalid_votes": 7
+          },
+          "candidateVotes": {
+            "council:10004:13:001": 89,
+            "council:10004:13:004": 39,
+            "council:10004:13:003": 16,
+            "council:10004:13:002": 27,
+            "council:10004:13:005": 129
+          },
+          "initialNoticePage": 43,
+          "officialPublishedVillageScopes": [
+            {
+              "liCode": "003",
+              "liName": "新樂村",
+              "scope": "新樂村",
+              "neighbor": "8-10"
+            }
+          ]
+        }
+      ],
+      "scopeStatus": "proposed_dual_scope_and_complete_town_reconciliation_amendment_attachment_not_verified",
+      "state": "already_formal",
+      "existing": "formal-mountain.json",
+      "officialAmendmentAltersScope": false,
+      "mapReferenceOnly": [
+        "10004120003"
+      ]
+    },
+    {
+      "contestId": "council:10004:13",
+      "electionDate": "2026-11-28",
+      "countyCode": "10004",
+      "office": "council",
+      "electorate": "mountain",
+      "town": "尖石鄉",
+      "townCode": "120",
+      "unit": "village",
+      "originalLabel": "梅花村",
+      "members": [
+        "梅花村"
+      ],
+      "referenceMapIds": [
+        "10004120004"
+      ],
+      "statistics": {
+        "registered_voters": 577,
+        "ballots_cast": 445,
+        "valid_votes": 437,
+        "invalid_votes": 8
+      },
+      "candidateVotes": {
+        "council:10004:13:001": 126,
+        "council:10004:13:004": 63,
+        "council:10004:13:003": 28,
+        "council:10004:13:002": 35,
+        "council:10004:13:005": 185
+      },
+      "stations": [
+        {
+          "station": "0480",
+          "statistics": {
+            "registered_voters": 577,
+            "ballots_cast": 445,
+            "valid_votes": 437,
+            "invalid_votes": 8
+          },
+          "candidateVotes": {
+            "council:10004:13:001": 126,
+            "council:10004:13:004": 63,
+            "council:10004:13:003": 28,
+            "council:10004:13:002": 35,
+            "council:10004:13:005": 185
+          },
+          "initialNoticePage": 43,
+          "officialPublishedVillageScopes": [
+            {
+              "liCode": "004",
+              "liName": "梅花村",
+              "scope": "梅花村",
+              "neighbor": "梅花村"
+            }
+          ]
+        }
+      ],
+      "scopeStatus": "proposed_dual_scope_and_complete_town_reconciliation_amendment_attachment_not_verified",
+      "state": "candidate_formal_village",
+      "existing": "archive-mountain777.json",
+      "officialAmendmentAltersScope": false,
+      "mapReferenceOnly": [
+        "10004120004"
+      ]
+    },
+    {
+      "contestId": "council:10004:13",
+      "electionDate": "2026-11-28",
+      "countyCode": "10004",
+      "office": "council",
+      "electorate": "mountain",
+      "town": "尖石鄉",
+      "townCode": "120",
+      "unit": "village",
+      "originalLabel": "玉峰村",
+      "members": [
+        "玉峰村"
+      ],
+      "referenceMapIds": [
+        "10004120006"
+      ],
+      "statistics": {
+        "registered_voters": 1242,
+        "ballots_cast": 883,
+        "valid_votes": 865,
+        "invalid_votes": 18
+      },
+      "candidateVotes": {
+        "council:10004:13:001": 189,
+        "council:10004:13:004": 66,
+        "council:10004:13:003": 37,
+        "council:10004:13:002": 353,
+        "council:10004:13:005": 220
+      },
+      "stations": [
+        {
+          "station": "0481",
+          "statistics": {
+            "registered_voters": 553,
+            "ballots_cast": 383,
+            "valid_votes": 376,
+            "invalid_votes": 7
+          },
+          "candidateVotes": {
+            "council:10004:13:001": 103,
+            "council:10004:13:004": 24,
+            "council:10004:13:003": 17,
+            "council:10004:13:002": 133,
+            "council:10004:13:005": 99
+          },
+          "initialNoticePage": 43,
+          "officialPublishedVillageScopes": [
+            {
+              "liCode": "006",
+              "liName": "玉峰村",
+              "scope": "玉峰村",
+              "neighbor": "1-8"
+            }
+          ]
+        },
+        {
+          "station": "0482",
+          "statistics": {
+            "registered_voters": 561,
+            "ballots_cast": 407,
+            "valid_votes": 396,
+            "invalid_votes": 11
+          },
+          "candidateVotes": {
+            "council:10004:13:001": 71,
+            "council:10004:13:004": 36,
+            "council:10004:13:003": 17,
+            "council:10004:13:002": 188,
+            "council:10004:13:005": 84
+          },
+          "initialNoticePage": 43,
+          "officialPublishedVillageScopes": [
+            {
+              "liCode": "006",
+              "liName": "玉峰村",
+              "scope": "玉峰村",
+              "neighbor": "9-13"
+            }
+          ]
+        },
+        {
+          "station": "0483",
+          "statistics": {
+            "registered_voters": 128,
+            "ballots_cast": 93,
+            "valid_votes": 93,
+            "invalid_votes": 0
+          },
+          "candidateVotes": {
+            "council:10004:13:001": 15,
+            "council:10004:13:004": 6,
+            "council:10004:13:003": 3,
+            "council:10004:13:002": 32,
+            "council:10004:13:005": 37
+          },
+          "initialNoticePage": 43,
+          "officialPublishedVillageScopes": [
+            {
+              "liCode": "006",
+              "liName": "玉峰村",
+              "scope": "玉峰村",
+              "neighbor": "14"
+            }
+          ]
+        }
+      ],
+      "scopeStatus": "proposed_dual_scope_and_complete_town_reconciliation_amendment_attachment_not_verified",
+      "state": "already_formal",
+      "existing": "formal-mountain.json",
+      "officialAmendmentAltersScope": false,
+      "mapReferenceOnly": [
+        "10004120006"
+      ]
+    },
+    {
+      "contestId": "council:10004:13",
+      "electionDate": "2026-11-28",
+      "countyCode": "10004",
+      "office": "council",
+      "electorate": "mountain",
+      "town": "尖石鄉",
+      "townCode": "120",
+      "unit": "village",
+      "originalLabel": "秀巒村",
+      "members": [
+        "秀巒村"
+      ],
+      "referenceMapIds": [
+        "10004120007"
+      ],
+      "statistics": {
+        "registered_voters": 1539,
+        "ballots_cast": 1129,
+        "valid_votes": 1111,
+        "invalid_votes": 18
+      },
+      "candidateVotes": {
+        "council:10004:13:001": 428,
+        "council:10004:13:004": 168,
+        "council:10004:13:003": 48,
+        "council:10004:13:002": 202,
+        "council:10004:13:005": 265
+      },
+      "stations": [
+        {
+          "station": "0484",
+          "statistics": {
+            "registered_voters": 468,
+            "ballots_cast": 351,
+            "valid_votes": 346,
+            "invalid_votes": 5
+          },
+          "candidateVotes": {
+            "council:10004:13:001": 166,
+            "council:10004:13:004": 54,
+            "council:10004:13:003": 13,
+            "council:10004:13:002": 60,
+            "council:10004:13:005": 53
+          },
+          "initialNoticePage": 44,
+          "officialPublishedVillageScopes": [
+            {
+              "liCode": "007",
+              "liName": "秀巒村",
+              "scope": "秀巒村",
+              "neighbor": "1-3"
+            }
+          ]
+        },
+        {
+          "station": "0485",
+          "statistics": {
+            "registered_voters": 763,
+            "ballots_cast": 551,
+            "valid_votes": 539,
+            "invalid_votes": 12
+          },
+          "candidateVotes": {
+            "council:10004:13:001": 157,
+            "council:10004:13:004": 92,
+            "council:10004:13:003": 32,
+            "council:10004:13:002": 97,
+            "council:10004:13:005": 161
+          },
+          "initialNoticePage": 44,
+          "officialPublishedVillageScopes": [
+            {
+              "liCode": "007",
+              "liName": "秀巒村",
+              "scope": "秀巒村",
+              "neighbor": "4-7,10-13"
+            }
+          ]
+        },
+        {
+          "station": "0486",
+          "statistics": {
+            "registered_voters": 308,
+            "ballots_cast": 227,
+            "valid_votes": 226,
+            "invalid_votes": 1
+          },
+          "candidateVotes": {
+            "council:10004:13:001": 105,
+            "council:10004:13:004": 22,
+            "council:10004:13:003": 3,
+            "council:10004:13:002": 45,
+            "council:10004:13:005": 51
+          },
+          "initialNoticePage": 44,
+          "officialPublishedVillageScopes": [
+            {
+              "liCode": "007",
+              "liName": "秀巒村",
+              "scope": "秀巒村",
+              "neighbor": "8-9"
+            }
+          ]
+        }
+      ],
+      "scopeStatus": "proposed_dual_scope_and_complete_town_reconciliation_amendment_attachment_not_verified",
+      "state": "already_formal",
+      "existing": "formal-mountain.json",
+      "officialAmendmentAltersScope": false,
+      "mapReferenceOnly": [
+        "10004120007"
+      ]
+    },
+    {
+      "contestId": "council:10004:13",
+      "electionDate": "2026-11-28",
+      "countyCode": "10004",
+      "office": "council",
+      "electorate": "mountain",
+      "town": "尖石鄉",
+      "townCode": "120",
+      "unit": "village",
+      "originalLabel": "義興村",
+      "members": [
+        "義興村"
+      ],
+      "referenceMapIds": [
+        "10004120001"
+      ],
+      "statistics": {
+        "registered_voters": 369,
+        "ballots_cast": 294,
+        "valid_votes": 288,
+        "invalid_votes": 6
+      },
+      "candidateVotes": {
+        "council:10004:13:001": 109,
+        "council:10004:13:004": 31,
+        "council:10004:13:003": 15,
+        "council:10004:13:002": 27,
+        "council:10004:13:005": 106
+      },
+      "stations": [
+        {
+          "station": "0474",
+          "statistics": {
+            "registered_voters": 78,
+            "ballots_cast": 56,
+            "valid_votes": 56,
+            "invalid_votes": 0
+          },
+          "candidateVotes": {
+            "council:10004:13:001": 21,
+            "council:10004:13:004": 0,
+            "council:10004:13:003": 1,
+            "council:10004:13:002": 5,
+            "council:10004:13:005": 29
+          },
+          "initialNoticePage": 43,
+          "officialPublishedVillageScopes": [
+            {
+              "liCode": "001",
+              "liName": "義興村",
+              "scope": "義興村",
+              "neighbor": "1-5"
+            }
+          ]
+        },
+        {
+          "station": "0475",
+          "statistics": {
+            "registered_voters": 291,
+            "ballots_cast": 238,
+            "valid_votes": 232,
+            "invalid_votes": 6
+          },
+          "candidateVotes": {
+            "council:10004:13:001": 88,
+            "council:10004:13:004": 31,
+            "council:10004:13:003": 14,
+            "council:10004:13:002": 22,
+            "council:10004:13:005": 77
+          },
+          "initialNoticePage": 43,
+          "officialPublishedVillageScopes": [
+            {
+              "liCode": "001",
+              "liName": "義興村",
+              "scope": "義興村",
+              "neighbor": "6-9"
+            }
+          ]
+        }
+      ],
+      "scopeStatus": "proposed_dual_scope_and_complete_town_reconciliation_amendment_attachment_not_verified",
+      "state": "already_formal",
+      "existing": "formal-mountain.json",
+      "officialAmendmentAltersScope": false,
+      "mapReferenceOnly": [
+        "10004120001"
+      ]
+    },
+    {
+      "contestId": "council:10004:13",
+      "electionDate": "2026-11-28",
+      "countyCode": "10004",
+      "office": "council",
+      "electorate": "mountain",
+      "town": "尖石鄉",
+      "townCode": "120",
+      "unit": "village",
+      "originalLabel": "錦屏村",
+      "members": [
+        "錦屏村"
+      ],
+      "referenceMapIds": [
+        "10004120005"
+      ],
+      "statistics": {
+        "registered_voters": 1017,
+        "ballots_cast": 805,
+        "valid_votes": 794,
+        "invalid_votes": 11
+      },
+      "candidateVotes": {
+        "council:10004:13:001": 185,
+        "council:10004:13:004": 247,
+        "council:10004:13:003": 26,
+        "council:10004:13:002": 77,
+        "council:10004:13:005": 259
+      },
+      "stations": [
+        {
+          "station": "0478",
+          "statistics": {
+            "registered_voters": 480,
+            "ballots_cast": 375,
+            "valid_votes": 370,
+            "invalid_votes": 5
+          },
+          "candidateVotes": {
+            "council:10004:13:001": 59,
+            "council:10004:13:004": 137,
+            "council:10004:13:003": 12,
+            "council:10004:13:002": 36,
+            "council:10004:13:005": 126
+          },
+          "initialNoticePage": 43,
+          "officialPublishedVillageScopes": [
+            {
+              "liCode": "005",
+              "liName": "錦屏村",
+              "scope": "錦屏村",
+              "neighbor": "1-6"
+            }
+          ]
+        },
+        {
+          "station": "0479",
+          "statistics": {
+            "registered_voters": 537,
+            "ballots_cast": 430,
+            "valid_votes": 424,
+            "invalid_votes": 6
+          },
+          "candidateVotes": {
+            "council:10004:13:001": 126,
+            "council:10004:13:004": 110,
+            "council:10004:13:003": 14,
+            "council:10004:13:002": 41,
+            "council:10004:13:005": 133
+          },
+          "initialNoticePage": 43,
+          "officialPublishedVillageScopes": [
+            {
+              "liCode": "005",
+              "liName": "錦屏村",
+              "scope": "錦屏村",
+              "neighbor": "7-13"
+            }
+          ]
+        }
+      ],
+      "scopeStatus": "proposed_dual_scope_and_complete_town_reconciliation_amendment_attachment_not_verified",
+      "state": "already_formal",
+      "existing": "formal-mountain.json",
+      "officialAmendmentAltersScope": false,
+      "mapReferenceOnly": [
+        "10004120005"
+      ]
+    },
+    {
+      "contestId": "council:10004:14",
+      "electionDate": "2026-11-28",
+      "countyCode": "10004",
+      "office": "council",
+      "electorate": "mountain",
+      "town": "五峰鄉",
+      "townCode": "130",
+      "unit": "village",
+      "originalLabel": "大隘村",
+      "members": [
+        "大隘村"
+      ],
+      "referenceMapIds": [
+        "10004130001"
+      ],
+      "statistics": {
+        "registered_voters": 1134,
+        "ballots_cast": 897,
+        "valid_votes": 879,
+        "invalid_votes": 18
+      },
+      "candidateVotes": {
+        "council:10004:14:002": 510,
+        "council:10004:14:003": 256,
+        "council:10004:14:001": 113
+      },
+      "stations": [
+        {
+          "station": "0487",
+          "statistics": {
+            "registered_voters": 561,
+            "ballots_cast": 444,
+            "valid_votes": 435,
+            "invalid_votes": 9
+          },
+          "candidateVotes": {
+            "council:10004:14:002": 236,
+            "council:10004:14:003": 142,
+            "council:10004:14:001": 57
+          },
+          "initialNoticePage": 44,
+          "officialPublishedVillageScopes": [
+            {
+              "liCode": "001",
+              "liName": "大隘村",
+              "scope": "大隘村",
+              "neighbor": "1-13"
+            }
+          ]
+        },
+        {
+          "station": "0488",
+          "statistics": {
+            "registered_voters": 573,
+            "ballots_cast": 453,
+            "valid_votes": 444,
+            "invalid_votes": 9
+          },
+          "candidateVotes": {
+            "council:10004:14:002": 274,
+            "council:10004:14:003": 114,
+            "council:10004:14:001": 56
+          },
+          "initialNoticePage": 44,
+          "officialPublishedVillageScopes": [
+            {
+              "liCode": "001",
+              "liName": "大隘村",
+              "scope": "大隘村",
+              "neighbor": "14-23"
+            }
+          ]
+        }
+      ],
+      "scopeStatus": "proposed_dual_scope_and_complete_town_reconciliation_amendment_attachment_not_verified",
+      "state": "already_formal",
+      "existing": "formal-mountain.json",
+      "officialAmendmentAltersScope": false,
+      "mapReferenceOnly": [
+        "10004130001"
+      ]
+    },
+    {
+      "contestId": "council:10004:14",
+      "electionDate": "2026-11-28",
+      "countyCode": "10004",
+      "office": "council",
+      "electorate": "mountain",
+      "town": "五峰鄉",
+      "townCode": "130",
+      "unit": "village",
+      "originalLabel": "桃山村",
+      "members": [
+        "桃山村"
+      ],
+      "referenceMapIds": [
+        "10004130004"
+      ],
+      "statistics": {
+        "registered_voters": 1202,
+        "ballots_cast": 902,
+        "valid_votes": 881,
+        "invalid_votes": 21
+      },
+      "candidateVotes": {
+        "council:10004:14:002": 455,
+        "council:10004:14:003": 134,
+        "council:10004:14:001": 292
+      },
+      "stations": [
+        {
+          "station": "0489",
+          "statistics": {
+            "registered_voters": 477,
+            "ballots_cast": 360,
+            "valid_votes": 353,
+            "invalid_votes": 7
+          },
+          "candidateVotes": {
+            "council:10004:14:002": 183,
+            "council:10004:14:003": 54,
+            "council:10004:14:001": 116
+          },
+          "initialNoticePage": 44,
+          "officialPublishedVillageScopes": [
+            {
+              "liCode": "004",
+              "liName": "桃山村",
+              "scope": "桃山村",
+              "neighbor": "1-7,11-12"
+            }
+          ]
+        },
+        {
+          "station": "0490",
+          "statistics": {
+            "registered_voters": 725,
+            "ballots_cast": 542,
+            "valid_votes": 528,
+            "invalid_votes": 14
+          },
+          "candidateVotes": {
+            "council:10004:14:002": 272,
+            "council:10004:14:003": 80,
+            "council:10004:14:001": 176
+          },
+          "initialNoticePage": 44,
+          "officialPublishedVillageScopes": [
+            {
+              "liCode": "004",
+              "liName": "桃山村",
+              "scope": "桃山村",
+              "neighbor": "8-10,13-20"
+            }
+          ]
+        }
+      ],
+      "scopeStatus": "proposed_dual_scope_and_complete_town_reconciliation_amendment_attachment_not_verified",
+      "state": "already_formal",
+      "existing": "formal-mountain.json",
+      "officialAmendmentAltersScope": false,
+      "mapReferenceOnly": [
+        "10004130004"
+      ]
+    },
+    {
+      "contestId": "council:10004:14",
+      "electionDate": "2026-11-28",
+      "countyCode": "10004",
+      "office": "council",
+      "electorate": "mountain",
+      "town": "五峰鄉",
+      "townCode": "130",
+      "unit": "village",
+      "originalLabel": "竹林村",
+      "members": [
+        "竹林村"
+      ],
+      "referenceMapIds": [
+        "10004130003"
+      ],
+      "statistics": {
+        "registered_voters": 313,
+        "ballots_cast": 252,
+        "valid_votes": 240,
+        "invalid_votes": 12
+      },
+      "candidateVotes": {
+        "council:10004:14:002": 143,
+        "council:10004:14:003": 77,
+        "council:10004:14:001": 20
+      },
+      "stations": [
+        {
+          "station": "0492",
+          "statistics": {
+            "registered_voters": 313,
+            "ballots_cast": 252,
+            "valid_votes": 240,
+            "invalid_votes": 12
+          },
+          "candidateVotes": {
+            "council:10004:14:002": 143,
+            "council:10004:14:003": 77,
+            "council:10004:14:001": 20
+          },
+          "initialNoticePage": 44,
+          "officialPublishedVillageScopes": [
+            {
+              "liCode": "003",
+              "liName": "竹林村",
+              "scope": "竹林村",
+              "neighbor": "竹林村"
+            }
+          ]
+        }
+      ],
+      "scopeStatus": "proposed_dual_scope_and_complete_town_reconciliation_amendment_attachment_not_verified",
+      "state": "candidate_formal_village",
+      "existing": "archive-mountain777.json",
+      "officialAmendmentAltersScope": false,
+      "mapReferenceOnly": [
+        "10004130003"
+      ]
+    },
+    {
+      "contestId": "council:10004:14",
+      "electionDate": "2026-11-28",
+      "countyCode": "10004",
+      "office": "council",
+      "electorate": "mountain",
+      "town": "五峰鄉",
+      "townCode": "130",
+      "unit": "village",
+      "originalLabel": "花園村",
+      "members": [
+        "花園村"
+      ],
+      "referenceMapIds": [
+        "10004130002"
+      ],
+      "statistics": {
+        "registered_voters": 620,
+        "ballots_cast": 482,
+        "valid_votes": 468,
+        "invalid_votes": 14
+      },
+      "candidateVotes": {
+        "council:10004:14:002": 284,
+        "council:10004:14:003": 108,
+        "council:10004:14:001": 76
+      },
+      "stations": [
+        {
+          "station": "0491",
+          "statistics": {
+            "registered_voters": 620,
+            "ballots_cast": 482,
+            "valid_votes": 468,
+            "invalid_votes": 14
+          },
+          "candidateVotes": {
+            "council:10004:14:002": 284,
+            "council:10004:14:003": 108,
+            "council:10004:14:001": 76
+          },
+          "initialNoticePage": 44,
+          "officialPublishedVillageScopes": [
+            {
+              "liCode": "002",
+              "liName": "花園村",
+              "scope": "花園村",
+              "neighbor": "1-10"
+            }
+          ]
+        }
+      ],
+      "scopeStatus": "proposed_dual_scope_and_complete_town_reconciliation_amendment_attachment_not_verified",
+      "state": "candidate_formal_village",
+      "existing": "archive-mountain777.json",
+      "officialAmendmentAltersScope": false,
+      "mapReferenceOnly": [
+        "10004130002"
+      ]
+    },
+    {
+      "contestId": "council:10004:14",
+      "electionDate": "2026-11-28",
+      "countyCode": "10004",
+      "office": "council",
+      "electorate": "mountain",
+      "town": "寶山鄉",
+      "townCode": "100",
+      "unit": "combined_villages",
+      "originalLabel": "三峰村、新城村",
+      "members": [
+        "三峰村",
+        "新城村"
+      ],
+      "referenceMapIds": [
+        "10004100003",
+        "10004100004"
+      ],
+      "statistics": {
+        "registered_voters": 11,
+        "ballots_cast": 6,
+        "valid_votes": 6,
+        "invalid_votes": 0
+      },
+      "candidateVotes": {
+        "council:10004:14:002": 5,
+        "council:10004:14:003": 0,
+        "council:10004:14:001": 1
+      },
+      "stations": [
+        {
+          "station": "0456",
+          "statistics": {
+            "registered_voters": 11,
+            "ballots_cast": 6,
+            "valid_votes": 6,
+            "invalid_votes": 0
+          },
+          "candidateVotes": {
+            "council:10004:14:002": 5,
+            "council:10004:14:003": 0,
+            "council:10004:14:001": 1
+          },
+          "initialNoticePage": 41,
+          "officialPublishedVillageScopes": [
+            {
+              "liCode": "003",
+              "liName": "三峰村",
+              "scope": "三峰村",
+              "neighbor": "三峰村"
+            },
+            {
+              "liCode": "004",
+              "liName": "新城村",
+              "scope": "<span style=\"color:#E8710A\">新城村山地原住民議員異動至本所</span>",
+              "neighbor": "<span style=\"color:#E8710A\">新城村山地原住民議員異動至本所</span>"
+            }
+          ]
+        }
+      ],
+      "scopeStatus": "proposed_dual_scope_and_complete_town_reconciliation_amendment_attachment_not_verified",
+      "state": "preserve_archive_combined",
+      "existing": "archive-mountain777.json",
+      "officialAmendmentAltersScope": false,
+      "mapReferenceOnly": []
+    },
+    {
+      "contestId": "council:10004:14",
+      "electionDate": "2026-11-28",
+      "countyCode": "10004",
+      "office": "council",
+      "electorate": "mountain",
+      "town": "寶山鄉",
+      "townCode": "100",
+      "unit": "village",
+      "originalLabel": "大崎村",
+      "members": [
+        "大崎村"
+      ],
+      "referenceMapIds": [
+        "10004100002"
+      ],
+      "statistics": {
+        "registered_voters": 2,
+        "ballots_cast": 2,
+        "valid_votes": 2,
+        "invalid_votes": 0
+      },
+      "candidateVotes": {
+        "council:10004:14:002": 0,
+        "council:10004:14:003": 0,
+        "council:10004:14:001": 2
+      },
+      "stations": [
+        {
+          "station": "0455",
+          "statistics": {
+            "registered_voters": 2,
+            "ballots_cast": 2,
+            "valid_votes": 2,
+            "invalid_votes": 0
+          },
+          "candidateVotes": {
+            "council:10004:14:002": 0,
+            "council:10004:14:003": 0,
+            "council:10004:14:001": 2
+          },
+          "initialNoticePage": 41,
+          "officialPublishedVillageScopes": [
+            {
+              "liCode": "002",
+              "liName": "大崎村",
+              "scope": "大崎村",
+              "neighbor": "大崎村"
+            }
+          ]
+        }
+      ],
+      "scopeStatus": "proposed_dual_scope_and_complete_town_reconciliation_amendment_attachment_not_verified",
+      "state": "candidate_formal_village",
+      "existing": "archive-mountain.json",
+      "officialAmendmentAltersScope": false,
+      "mapReferenceOnly": [
+        "10004100002"
+      ]
+    },
+    {
+      "contestId": "council:10004:14",
+      "electionDate": "2026-11-28",
+      "countyCode": "10004",
+      "office": "council",
+      "electorate": "mountain",
+      "town": "寶山鄉",
+      "townCode": "100",
+      "unit": "village",
+      "originalLabel": "寶山村",
+      "members": [
+        "寶山村"
+      ],
+      "referenceMapIds": [
+        "10004100008"
+      ],
+      "statistics": {
+        "registered_voters": 3,
+        "ballots_cast": 1,
+        "valid_votes": 0,
+        "invalid_votes": 1
+      },
+      "candidateVotes": {
+        "council:10004:14:002": 0,
+        "council:10004:14:003": 0,
+        "council:10004:14:001": 0
+      },
+      "stations": [
+        {
+          "station": "0460",
+          "statistics": {
+            "registered_voters": 3,
+            "ballots_cast": 1,
+            "valid_votes": 0,
+            "invalid_votes": 1
+          },
+          "candidateVotes": {
+            "council:10004:14:002": 0,
+            "council:10004:14:003": 0,
+            "council:10004:14:001": 0
+          },
+          "initialNoticePage": 41,
+          "officialPublishedVillageScopes": [
+            {
+              "liCode": "008",
+              "liName": "寶山村",
+              "scope": "寶山村",
+              "neighbor": "寶山村"
+            }
+          ]
+        }
+      ],
+      "scopeStatus": "proposed_dual_scope_and_complete_town_reconciliation_amendment_attachment_not_verified",
+      "state": "candidate_formal_village",
+      "existing": "archive-mountain777.json",
+      "officialAmendmentAltersScope": false,
+      "mapReferenceOnly": [
+        "10004100008"
+      ]
+    },
+    {
+      "contestId": "council:10004:14",
+      "electionDate": "2026-11-28",
+      "countyCode": "10004",
+      "office": "council",
+      "electorate": "mountain",
+      "town": "寶山鄉",
+      "townCode": "100",
+      "unit": "village",
+      "originalLabel": "寶斗村",
+      "members": [
+        "寶斗村"
+      ],
+      "referenceMapIds": [
+        "10004100006"
+      ],
+      "statistics": {
+        "registered_voters": 3,
+        "ballots_cast": 1,
+        "valid_votes": 0,
+        "invalid_votes": 1
+      },
+      "candidateVotes": {
+        "council:10004:14:002": 0,
+        "council:10004:14:003": 0,
+        "council:10004:14:001": 0
+      },
+      "stations": [
+        {
+          "station": "0458",
+          "statistics": {
+            "registered_voters": 3,
+            "ballots_cast": 1,
+            "valid_votes": 0,
+            "invalid_votes": 1
+          },
+          "candidateVotes": {
+            "council:10004:14:002": 0,
+            "council:10004:14:003": 0,
+            "council:10004:14:001": 0
+          },
+          "initialNoticePage": 41,
+          "officialPublishedVillageScopes": [
+            {
+              "liCode": "006",
+              "liName": "寶斗村",
+              "scope": "寶斗村",
+              "neighbor": "寶斗村"
+            }
+          ]
+        }
+      ],
+      "scopeStatus": "proposed_dual_scope_and_complete_town_reconciliation_amendment_attachment_not_verified",
+      "state": "candidate_formal_village",
+      "existing": "archive-mountain777.json",
+      "officialAmendmentAltersScope": false,
+      "mapReferenceOnly": [
+        "10004100006"
+      ]
+    },
+    {
+      "contestId": "council:10004:14",
+      "electionDate": "2026-11-28",
+      "countyCode": "10004",
+      "office": "council",
+      "electorate": "mountain",
+      "town": "寶山鄉",
+      "townCode": "100",
+      "unit": "village",
+      "originalLabel": "山湖村",
+      "members": [
+        "山湖村"
+      ],
+      "referenceMapIds": [
+        "10004100007"
+      ],
+      "statistics": {
+        "registered_voters": 3,
+        "ballots_cast": 0,
+        "valid_votes": 0,
+        "invalid_votes": 0
+      },
+      "candidateVotes": {
+        "council:10004:14:002": 0,
+        "council:10004:14:003": 0,
+        "council:10004:14:001": 0
+      },
+      "stations": [
+        {
+          "station": "0462",
+          "statistics": {
+            "registered_voters": 3,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0
+          },
+          "candidateVotes": {
+            "council:10004:14:002": 0,
+            "council:10004:14:003": 0,
+            "council:10004:14:001": 0
+          },
+          "initialNoticePage": 42,
+          "officialPublishedVillageScopes": [
+            {
+              "liCode": "007",
+              "liName": "山湖村",
+              "scope": "山湖村",
+              "neighbor": "山湖村"
+            }
+          ]
+        }
+      ],
+      "scopeStatus": "proposed_dual_scope_and_complete_town_reconciliation_amendment_attachment_not_verified",
+      "state": "candidate_formal_village",
+      "existing": "archive-mountain777.json",
+      "officialAmendmentAltersScope": false,
+      "mapReferenceOnly": [
+        "10004100007"
+      ]
+    },
+    {
+      "contestId": "council:10004:14",
+      "electionDate": "2026-11-28",
+      "countyCode": "10004",
+      "office": "council",
+      "electorate": "mountain",
+      "town": "寶山鄉",
+      "townCode": "100",
+      "unit": "village",
+      "originalLabel": "油田村",
+      "members": [
+        "油田村"
+      ],
+      "referenceMapIds": [
+        "10004100009"
+      ],
+      "statistics": {
+        "registered_voters": 4,
+        "ballots_cast": 0,
+        "valid_votes": 0,
+        "invalid_votes": 0
+      },
+      "candidateVotes": {
+        "council:10004:14:002": 0,
+        "council:10004:14:003": 0,
+        "council:10004:14:001": 0
+      },
+      "stations": [
+        {
+          "station": "0461",
+          "statistics": {
+            "registered_voters": 4,
+            "ballots_cast": 0,
+            "valid_votes": 0,
+            "invalid_votes": 0
+          },
+          "candidateVotes": {
+            "council:10004:14:002": 0,
+            "council:10004:14:003": 0,
+            "council:10004:14:001": 0
+          },
+          "initialNoticePage": 42,
+          "officialPublishedVillageScopes": [
+            {
+              "liCode": "009",
+              "liName": "油田村",
+              "scope": "油田村",
+              "neighbor": "油田村"
+            }
+          ]
+        }
+      ],
+      "scopeStatus": "proposed_dual_scope_and_complete_town_reconciliation_amendment_attachment_not_verified",
+      "state": "candidate_formal_village",
+      "existing": "archive-mountain777.json",
+      "officialAmendmentAltersScope": false,
+      "mapReferenceOnly": [
+        "10004100009"
+      ]
+    },
+    {
+      "contestId": "council:10004:14",
+      "electionDate": "2026-11-28",
+      "countyCode": "10004",
+      "office": "council",
+      "electorate": "mountain",
+      "town": "寶山鄉",
+      "townCode": "100",
+      "unit": "village",
+      "originalLabel": "雙新村",
+      "members": [
+        "雙新村"
+      ],
+      "referenceMapIds": [
+        "10004100010"
+      ],
+      "statistics": {
+        "registered_voters": 15,
+        "ballots_cast": 5,
+        "valid_votes": 4,
+        "invalid_votes": 1
+      },
+      "candidateVotes": {
+        "council:10004:14:002": 2,
+        "council:10004:14:003": 2,
+        "council:10004:14:001": 0
+      },
+      "stations": [
+        {
+          "station": "0448",
+          "statistics": {
+            "registered_voters": 7,
+            "ballots_cast": 3,
+            "valid_votes": 2,
+            "invalid_votes": 1
+          },
+          "candidateVotes": {
+            "council:10004:14:002": 1,
+            "council:10004:14:003": 1,
+            "council:10004:14:001": 0
+          },
+          "initialNoticePage": 40,
+          "officialPublishedVillageScopes": [
+            {
+              "liCode": "010",
+              "liName": "雙新村",
+              "scope": "雙新村",
+              "neighbor": "1-5"
+            }
+          ]
+        },
+        {
+          "station": "0449",
+          "statistics": {
+            "registered_voters": 3,
+            "ballots_cast": 1,
+            "valid_votes": 1,
+            "invalid_votes": 0
+          },
+          "candidateVotes": {
+            "council:10004:14:002": 1,
+            "council:10004:14:003": 0,
+            "council:10004:14:001": 0
+          },
+          "initialNoticePage": 41,
+          "officialPublishedVillageScopes": [
+            {
+              "liCode": "010",
+              "liName": "雙新村",
+              "scope": "雙新村",
+              "neighbor": "6-11"
+            }
+          ]
+        },
+        {
+          "station": "0450",
+          "statistics": {
+            "registered_voters": 5,
+            "ballots_cast": 1,
+            "valid_votes": 1,
+            "invalid_votes": 0
+          },
+          "candidateVotes": {
+            "council:10004:14:002": 0,
+            "council:10004:14:003": 1,
+            "council:10004:14:001": 0
+          },
+          "initialNoticePage": 41,
+          "officialPublishedVillageScopes": [
+            {
+              "liCode": "010",
+              "liName": "雙新村",
+              "scope": "雙新村",
+              "neighbor": "12-19"
+            }
+          ]
+        }
+      ],
+      "scopeStatus": "proposed_dual_scope_and_complete_town_reconciliation_amendment_attachment_not_verified",
+      "state": "already_formal",
+      "existing": "formal-mountain.json",
+      "officialAmendmentAltersScope": false,
+      "mapReferenceOnly": [
+        "10004100010"
+      ]
+    },
+    {
+      "contestId": "council:10004:14",
+      "electionDate": "2026-11-28",
+      "countyCode": "10004",
+      "office": "council",
+      "electorate": "mountain",
+      "town": "寶山鄉",
+      "townCode": "100",
+      "unit": "village",
+      "originalLabel": "雙溪村",
+      "members": [
+        "雙溪村"
+      ],
+      "referenceMapIds": [
+        "10004100001"
+      ],
+      "statistics": {
+        "registered_voters": 23,
+        "ballots_cast": 9,
+        "valid_votes": 9,
+        "invalid_votes": 0
+      },
+      "candidateVotes": {
+        "council:10004:14:002": 5,
+        "council:10004:14:003": 2,
+        "council:10004:14:001": 2
+      },
+      "stations": [
+        {
+          "station": "0451",
+          "statistics": {
+            "registered_voters": 9,
+            "ballots_cast": 5,
+            "valid_votes": 5,
+            "invalid_votes": 0
+          },
+          "candidateVotes": {
+            "council:10004:14:002": 3,
+            "council:10004:14:003": 0,
+            "council:10004:14:001": 2
+          },
+          "initialNoticePage": 41,
+          "officialPublishedVillageScopes": [
+            {
+              "liCode": "001",
+              "liName": "雙溪村",
+              "scope": "雙溪村",
+              "neighbor": "1-5"
+            }
+          ]
+        },
+        {
+          "station": "0452",
+          "statistics": {
+            "registered_voters": 6,
+            "ballots_cast": 1,
+            "valid_votes": 1,
+            "invalid_votes": 0
+          },
+          "candidateVotes": {
+            "council:10004:14:002": 0,
+            "council:10004:14:003": 1,
+            "council:10004:14:001": 0
+          },
+          "initialNoticePage": 41,
+          "officialPublishedVillageScopes": [
+            {
+              "liCode": "001",
+              "liName": "雙溪村",
+              "scope": "雙溪村",
+              "neighbor": "6-11"
+            }
+          ]
+        },
+        {
+          "station": "0453",
+          "statistics": {
+            "registered_voters": 8,
+            "ballots_cast": 3,
+            "valid_votes": 3,
+            "invalid_votes": 0
+          },
+          "candidateVotes": {
+            "council:10004:14:002": 2,
+            "council:10004:14:003": 1,
+            "council:10004:14:001": 0
+          },
+          "initialNoticePage": 41,
+          "officialPublishedVillageScopes": [
+            {
+              "liCode": "001",
+              "liName": "雙溪村",
+              "scope": "雙溪村",
+              "neighbor": "12-15"
+            }
+          ]
+        }
+      ],
+      "scopeStatus": "proposed_dual_scope_and_complete_town_reconciliation_amendment_attachment_not_verified",
+      "state": "already_formal",
+      "existing": "formal-mountain.json",
+      "officialAmendmentAltersScope": false,
+      "mapReferenceOnly": [
+        "10004100001"
+      ]
+    }
+  ]
+}
