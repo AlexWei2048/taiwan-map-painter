@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "revision": "212f392e86f6f2d772220f997686a392e6811915",
+  "revision": "69806907a479233785f553a7a5251c6380ed0e99",
   "sourceVerification": {
     "version": "2026-12-11",
     "method": "evidence_based",
     "config": "config/election-data-requirements.json#sourceVerification"
   },
-  "taskCount": 5994,
+  "taskCount": 5992,
   "byPriority": {
     "P0": 486,
     "P1": 390,
     "P2": 193,
-    "P3": 4093,
+    "P3": 4091,
     "P4": 832
   },
   "byYear": {
@@ -22,7 +22,7 @@
     "1994": 1813,
     "1995": 78,
     "1996": 220,
-    "1998": 281,
+    "1998": 279,
     "2000": 76,
     "2001": 78,
     "2002": 198,
@@ -42,7 +42,7 @@
     "2026": 181
   },
   "byOffice": {
-    "council": 1812,
+    "council": 1810,
     "legislative": 1128,
     "provincial-council": 298,
     "township": 906,
@@ -54,7 +54,7 @@
   "byAuditStatus": {
     "conflict": 51,
     "missing": 1189,
-    "unverified": 4514,
+    "unverified": 4512,
     "partial": 240
   },
   "conflictBreakdown": {
@@ -64226,30 +64226,6 @@
       "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
     },
     {
-      "taskId": "1e38d8dd194480c9aba2fbce",
-      "year": 1998,
-      "office": "council",
-      "electorate": "",
-      "level": "county",
-      "county": "嘉义市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "geography_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
       "taskId": "2227602ec40d47abbdf3c4c1",
       "year": 1998,
       "office": "council",
@@ -65255,30 +65231,6 @@
       "recordId": "",
       "name": "",
       "field": "boundary_verification",
-      "auditStatus": "unverified",
-      "collectionState": "not_determined",
-      "verificationState": "pending",
-      "sources": [
-        "reports/coverage-evidence-v2.json"
-      ],
-      "notes": [
-        "独立证据尚未通过；不等于原始票表缺失"
-      ],
-      "priority": "P3",
-      "research": null,
-      "acceptance": "按新版核验规范查三源，必要时外查，证据与现行记录匹配并通过审计"
-    },
-    {
-      "taskId": "97074f99e7e813236938c56f",
-      "year": 1998,
-      "office": "council",
-      "electorate": "",
-      "level": "county",
-      "county": "嘉义市",
-      "district": "",
-      "recordId": "",
-      "name": "",
-      "field": "source_verification",
       "auditStatus": "unverified",
       "collectionState": "not_determined",
       "verificationState": "pending",
