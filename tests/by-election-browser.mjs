@@ -1186,3 +1186,24 @@ test('Taichung D5 2019 verified village map and turnout retain dated reference l
  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
  assert.deepEqual(errors,[]);
 });
+
+test('Fuxing 2023 by-election maps ten official village rolls', {timeout:70000}, async t=>{
+ const browser=await chromium.launch({headless:true}); t.after(()=>browser.close());
+ const page=await browser.newPage({viewport:{width:1280,height:850}}), errors=[];
+ page.on('pageerror', e=>errors.push(e.message));
+ const id='by:township:2023-10-21:桃園市:復興區';
+ await page.goto(base+'#/history/township/2023?nature=by-election&byContest='+encodeURIComponent(id));
+ const p=page.locator('#byElectionPrintedVillageReturns');
+ await p.locator('summary').click({timeout:9000});
+ const shape=p.locator('[data-reference-village="68000130001"]');
+ await shape.waitFor();
+ assert.equal(await p.locator('[data-reference-village]').count(),10);
+ assert.equal(await p.getByRole('region',{name:'村里得票与投票统计',exact:true}).locator('tbody tr').count(),10);
+ assert.match(await p.textContent(),/2023 年 9 月 28 日版.*非投票日法定界线/s);
+ await shape.focus(); await page.keyboard.press('Enter');
+ const detail=await p.locator('[data-by-village-detail]').textContent();
+ assert.match(detail,/三民里/);assert.match(detail,/591 票.*273 票.*265 票/s);
+ await page.setViewportSize({width:390,height:844});
+ assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+ assert.deepEqual(errors,[]);
+});
