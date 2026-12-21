@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "20261221-recount-as-default",
-  "release": "release/20261221-recount-as-default",
-  "base": "5f1a65b55e6e37046c471cc47b3d2d3222915184",
+  "reviewRevision": "20261221-legacy-recount-and-chiayi",
+  "release": "release/20261221-legacy-recount-and-chiayi",
+  "base": "0dd507cb26158c3ddc4879c8b42a8d8977aaaffb",
   "acceptedCandidates": [
-    "b8f99fcbbcb7b9bd0e77f245f8db3dd2f7bf2805"
+    "1e2cc5e2d4a8b45e63cc63f370fd8ef45f0f3028"
   ],
   "remaining": [
-    "Three exact CEC Dec 18 certified 2026 scopes only. UI default; statistics and lower-level opening evidence not mixed. No edits in immutable original snapshot.",
-    "Site delivery: primary candidate rows, summaries and map at reported jurisdiction; test geographic conservation, cache keys and download after merge. No uncertified changes to 1994 Yunlin, 1998 Jianshi/Taitung, 2006 Kaohsiung, 2026 Xinpu or Douliu."
+    "1994 Yunlin council district 6 only: show the final tied votes and officially redrawn last seat. Keep other candidate opening votes separate and do not infer a full recount denominator, turnout, or lower-level votes.",
+    "1998 Chiayi City council: corroborated source and geography only, with remaining election-day boundary verification explicit. Do not change counts, winners, quotas or unverified geography."
   ]
 }
