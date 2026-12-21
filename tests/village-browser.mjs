@@ -1163,3 +1163,19 @@ test('Village 2022 township restored glyph labels color all 13 exact dated villa
   }
  }
 });
+test('Village scope distinguishes complete county coverage from remaining row and boundary checks',{timeout:50000},async t=>{
+ const p=await page(t,route('legislative',2020,'宜兰县','party')), scope=p.locator('#villagePartialCoverage');
+ await scope.waitFor();const msg=await scope.innerText();
+ assert.match(msg,/22\/22 县市/);assert.doesNotMatch(msg,/其余县市待核|其他县市待核/);
+ assert.match(msg,/合报|历史边界/);
+ assert.equal(await p.locator('#historyCounty option').first().innerText(),'所有县市');
+});
+test('Village scope in combined mode reports coverage for each ballot independently',{timeout:50000},async t=>{
+ const p=await page(t,route('legislative',2020,'宜兰县','all'),{width:390,height:844});
+ const party=p.locator('.village-ballot-panel[data-village-ballot="party"]');
+ const plains=p.locator('.village-ballot-panel[data-village-ballot="plains"]');
+ await party.waitFor();await plains.waitFor();
+ const msg=await party.innerText();
+ assert.match(msg,/22\/22 县市/);assert.doesNotMatch(msg,/其余县市待核|其他县市待核/);
+ assert.match(await plains.innerText(),/5\/22 县市，其他县市待核/);
+});

@@ -22,6 +22,17 @@ function setRange(town='',unit='',county=''){
  state.town=town;state.unit=unit;selected=unit||null;if(!town)state.district='';state.query='';state.page=0;
 }
 function chooseRange(county='',town='',unit=''){if(root.History2022View.setVillageRange({county,town,unit}))root.dispatchEvent(new Event('site-route-commit'))}
+function fullCountyCoverage(d){
+ const n=d?.coverage?.expectedCounties;
+ return Number.isInteger(n)&&n>0&&d.coverage.includedCounties===n&&new Set(d.counties.map(c=>c.code)).size===n;
+}
+function coverageNotice(d,detail=false){
+ if(d.coverage?.status!=='partial')return '';
+ const {includedCounties,expectedCounties}=d.coverage, scope=includedCounties+'/'+expectedCounties+' 县市';
+ if(fullCountyCoverage(d))return '已收录 '+scope+' 的村里资料；部分合报、历史边界或个别字段仍待核。';
+ if(!detail)return '仅已收录 '+scope+'，其他县市待核。';
+ return (d.office==='council'?officeLabel(d)+'。':'')+'本数据集仅收录 '+d.counties.map(c=>c.name).join('、')+'（'+scope+'）；其余县市待核。全部地区表示已收录范围，不代表全台完整结果。';
+}
 function syncRangeChoices(){
  const s=$('historyCounty'),scope=dataset();
  s.value=context.county;
@@ -31,7 +42,7 @@ function syncRangeChoices(){
   const caption=option.value+(partial&&!included.has(option.value)?'（村里待核）':'');
   if(option.textContent!==caption)option.textContent=caption;
  }
- s.options[0].textContent=partial?'所有县市（仅已收录范围）':'所有县市';s.dataset.villageScope='true'}
+ s.options[0].textContent=partial&&!fullCountyCoverage(scope)?'所有县市（仅已收录范围）':'所有县市';s.dataset.villageScope='true'}
 function backActions(){
  const parent=C.parentScope({county:context.county,town:state.town,unit:state.unit});
  if(!parent)return null;
@@ -268,7 +279,7 @@ function drawContent(){if(!host||!context||!document.body.classList.contains('vi
   const scope=note('宜兰县少数民族议员：仅显示已核实的平地 123 个、山地 109 个单村统计单元，并非县或选区总票。地图用 2026-11-26 参考图资，不是投票日法定边界；合报及待核范围不分摊。');
   scope.id='villageYilan807Scope';host.append(scope);
  }
- if(d.ballot!=='all'&&d.coverage?.status==='partial'){const status=note((d.office==='council'?officeLabel(d)+'。':'')+'本数据集仅收录 '+d.counties.map(c=>c.name).join('、')+'（'+d.coverage.includedCounties+'/'+d.coverage.expectedCounties+' 县市）；其余县市待核。全部地区表示已收录范围，不代表全台完整结果。');status.id='villagePartialCoverage';host.append(status)}
+ const scopeNotice=coverageNotice(d,true);if(d.ballot!=='all'&&scopeNotice){const status=note(scopeNotice);status.id='villagePartialCoverage';host.append(status)}
 
  const eligible=units.filter(u=>!state.district||u.districtCode===state.district);
  const towns=new Map(eligible.map(u=>[u.townCode,u]));
@@ -353,7 +364,7 @@ function drawAllBallots(display,audit){
  // Match the township overview's shared geographic framing without filling missing ballot data.
  for(const p of allData){if(!p.data)continue;const panel=combinedPanel(p,grid);withPanel(panel,()=>{for(const u of filtered()){const f=loaded.features.get(u.id);if(f)extent.push(f)}if(!state.town&&!state.unit)for(const fs of loaded.countyGeometry.values())extent.push(...fs)})}
  let first=true;for(const p of allData){const panelHost=el('section',undefined,'village-ballot-panel');panelHost.dataset.villageBallot=p.ballot;panelHost.append(el('h3',p.label,'village-ballot-heading'));grid.append(panelHost);if(!p.data){panelHost.append(note(p.readError?'资料读取失败：'+p.readError:'当前范围的该票种村里资料尚未收录或核实。'));panels.push(p);continue}
-  if(p.dataset.coverage?.status==='partial')panelHost.append(note('仅已收录 '+p.dataset.coverage.includedCounties+'/'+p.dataset.coverage.expectedCounties+' 县市，其他县市待核。'));
+  const scopeNotice=coverageNotice(p.dataset);if(scopeNotice)panelHost.append(note(scopeNotice));
   const panel=combinedPanel(p,panelHost,first);panel.extent=extent;withPanel(panel,()=>{panel.rs=results();panel.singleRegionalContest=singleRegionalContest;drawMap(panel.rs,display,panel)});
   if(panel.builder)first=false;panels.push(panel);
  }
