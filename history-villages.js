@@ -291,7 +291,7 @@ function drawContent(){if(!host||!context||!document.body.classList.contains('vi
  const heading=el('div',undefined,'history-result-heading'),resultTitle=el('h3','结果与统计'),tabs=el('div',undefined,'history-view-switch village-tabs');tabs.setAttribute('role','group');tabs.setAttribute('aria-label','村里结果与统计');
  for(const [key,label] of [['results','候选人结果'],['statistics','选举概况'],['trends','跨届趋势']]){const b=button(label,()=>{state.view=key;changed();$('villageResultsSection')?.scrollIntoView({block:'start'})});b.id='villageView-'+key;b.classList.toggle('active',state.view===key);b.setAttribute('aria-pressed',String(state.view===key));tabs.append(b)}
  audit.classList.remove('button','quiet');audit.setAttribute('aria-haspopup','dialog');tabs.insertBefore(audit,tabs.lastChild);
- const back=button('↑ 返回地图',()=>{$('villageMap')?.scrollIntoView({block:'center'})});back.id='villageView-map';
+ const back=button('↑ 返回地图',()=>{($('villageMap')||$('villageSanheReference'))?.scrollIntoView({block:'center'})});back.id='villageView-map';
  const csv=button('导出当前范围 CSV',()=>exportCSV(rs));heading.append(resultTitle,tabs,back,csv);section.append(heading);host.append(section);
  const info=el('details',undefined,'village-source-info'),boundary=note(boundaryNote());
  boundary.id='villageBoundaryVersion';
@@ -304,7 +304,7 @@ function drawContent(){if(!host||!context||!document.body.classList.contains('vi
   section.append(note('2018 年屏东县长选举的当届村里边界尚待核准，先提供票表，暂不着色。'));
  }
  else if(context.county==='屏东县'&&rs.some(r=>r.unit.town==='玛家乡'&&['三和村','排湾村'].includes(r.unit.name))){
-  section.append(note([2016,2020].includes(d.year)?'玛家乡三和村、排湾村的历史图形位置有疑义，保留票表，暂不着色。':'玛家乡三和村的飞地范围与邻村重叠，保留票表，暂不单独着色。'));
+  section.append(note([2016,2020].includes(d.year)?'玛家乡三和村、排湾村的历史图形位置有疑义，保留票表，暂不着色。':d.year===2026?'玛家乡三和村飞地与邻村重叠，主图不着色；进入玛家乡可查看独立参考图。':'玛家乡三和村的飞地范围与邻村重叠，保留票表，暂不单独着色。'));
  }
  const priorVersion=rs.map(r=>C.courtVersionScope(r.unit)).find(Boolean);
  if(priorVersion)section.append(note(priorVersion.notice));
@@ -622,6 +622,30 @@ function appendReferenceBoundaries(g,rows,islands){
  }
  g.append(layer);
 }
+// Standalone overlay only: Village_Sanhe.shp in the 2026-11-26 NLSC archive.
+function drawSanheReference(frame,rs,panel){
+ if(state.town!=='10013280'||loaded.d.year!==2026||loaded.d.ballot!=='regional'||panel||
+    !['mayor','council','township'].includes(loaded.d.office))return false;
+ const row=rs.find(({unit:u})=>u.unitType==='village'&&u.countyCode==='10013'&&u.townCode==='10013280'&&u.nameOfficial==='三和村'&&dateFor(u)==='2026-11-28');
+ if(!row)return false;
+ const r=C.result(row.unit,loaded.candidates),winner=r.leaders.length===1?r.leaders[0]:null;
+ const legend=winner?winner.name+'（'+winner.party+'）领先：'+num(winner.votes)+' 票':r.leaders.length?'候选人并列领先':'无有效票';
+ const noteText='国土测绘中心 2026-11-26 村里图资附图。此范围与邻村重叠，仅供定位，不代表当届法定界线；不替换主图或变更票数。';
+ const section=el('section',undefined,'map-rail-summary');section.id='villageSanheReference';
+ const title=el('h3','三和村飞地参考图');title.id='villageSanheReferenceTitle';section.setAttribute('aria-labelledby',title.id);
+ const picture=svg('svg',{viewBox:'0 0 246 164',width:246,height:164,role:'img','aria-label':'三和村飞地参考范围，'+legend});
+ picture.style.maxWidth='100%';picture.style.height='auto';
+ const fill=winner?color(winner.party):VILLAGE_STATUS.unallocated.color;
+ picture.append(svg('title',{},'三和村飞地参考范围'),svg('desc',{},noteText+' '+legend),
+  svg('path',{d:'M181.36,20.28L174.38,8.0L157.0,10.86L131.06,31.06L131.74,31.21L132.27,31.32L132.89,31.27L133.28,31.5L133.77,31.57L133.9,31.87L134.34,32.13L142.32,45.46L142.38,45.55L141.61,45.72L131.64,47.9L127.36,48.84L67.96,62.26L65.98,64.4L63.35,65.97L50.04,73.68L50.04,77.25L45.83,78.11L44.9,78.82L10.0,111.23L16.32,118.37L48.33,154.0L53.99,150.64L54.9,150.55L70.85,148.93L123.28,126.8L162.26,120.8L198.88,94.1L214.69,89.67L233.79,78.68L205.11,46.74Z',fill,stroke:'#34483d','stroke-width':1.25,'stroke-dasharray':'4 3','vector-effect':'non-scaling-stroke'}));
+ const cite=el('a','图资来源 ↗');cite.href='https://data.gov.tw/dataset/7438';cite.target='_blank';cite.rel='noopener';
+ section.append(title,picture,note(legend+'。'),note(noteText),cite,button('查看三和村票表',()=>openVillageResult(r)));
+ section.append(button('导出三和村参考图 SVG',()=>{
+  const {out}=root.HistoryExport.decorate(picture.cloneNode(true),{title:title.textContent,legend:[{label:legend,color:fill}],notes:[noteText]});
+  download(new XMLSerializer().serializeToString(out),'2026-'+loaded.d.office+'-三和村飞地参考图.svg','image/svg+xml;charset=utf-8');
+ }));
+ frame.append(section);return true;
+}
 function drawMap(rs,controls,panel=null){
  villageAppearance(controls);
  if(!panel){
@@ -629,7 +653,7 @@ function drawMap(rs,controls,panel=null){
  if(['share','votes'].includes(state.metric)){const ids=new Set(rs.flatMap(r=>r.rows.map(x=>x.id))),pool=[...loaded.candidates.values()].filter(c=>ids.has(c.id)||c.id===state.candidate||state.party&&c.party===state.party);if(state.basis==='candidate')select(controls,'候选人／名单','villageCandidate',[['','当地最高票'],...pool.map(c=>[c.id,villageCandidateName(c)+' · '+c.party])],state.candidate,v=>{state.candidate=v;changed()});else select(controls,'政党','villageParty',[['','当地最高票政党'],...[...new Set(pool.map(c=>c.party))].map(p=>[p,p])],state.party,v=>{state.party=v;changed()})}
  }
  const tier=labelTier();const keys=el('p','键盘聚焦地图后，方向键移动，加号或减号缩放，Home 复位。','village-sr-only');keys.id='villageMapKeyboardHelp'+(panel?'-'+panel.ballot:'');host.append(keys);
- const {main,frame,toolbar,rail}=villageMapFrame(rs,panel),mapRows=rs.filter(r=>loaded.features.has(r.unit.id));if(!mapRows.length){frame.append(note('当前范围没有可靠的参考地图匹配；原始票表仍可查询。'));return}
+ const {main,frame,toolbar,rail}=villageMapFrame(rs,panel),mapRows=rs.filter(r=>loaded.features.has(r.unit.id));if(!mapRows.length){frame.append(note('当前范围没有可靠的参考地图匹配；原始票表仍可查询。'));drawSanheReference(frame,rs,panel);return}
  const fs=mapRows.map(r=>loaded.features.get(r.unit.id)),mappedIds=new Set(fs.flatMap(x=>x.memberIds||[x.id])),outline=(!state.town&&!state.unit?[...loaded.countyGeometry.values()].flat().filter(f=>!mappedIds.has(f.id)):[]),extent=panel?.extent?.length?panel.extent:[...fs,...outline],islands=islandLayout(extent,tier),
   box=boundsOf([...extent.filter(f=>!islands.has(f.county)),...islands.values()]),pad=Math.max(box[2]-box[0],box[3]-box[1])*(tier==='county'?.075:islands.size?.15:.04),base=[box[0]-pad,box[1]-pad,box[2]-box[0]+pad*2,box[3]-box[1]+pad*2];
  const g=svg('svg',{id:panel&&!panel.first?'villageMap-'+panel.ballot:'villageMap',...(panel?{'data-village-ballot-map':panel.ballot}:{}),viewBox:base.join(' '),role:'group','aria-label':'村里选举结果参考地图'+(panel?' · '+panel.label:''),'aria-describedby':keys.id,'font-family':'Microsoft YaHei,sans-serif'}),defs=svg('defs'),paths=svg('g'),labels=svg('g',{'pointer-events':'none'}),detail=el('div',tier==='county'?'点击县市进入乡镇市区范围。':tier==='town'?'点击乡镇市区进入村里范围。':'点击村里查看候选人及投票统计。','village-detail');detail.id='villageDetail'+(panel?'-'+panel.ballot:'');detail.setAttribute('role','status');
@@ -660,7 +684,7 @@ function drawMap(rs,controls,panel=null){
  g.append(defs,frames,unfilled,paths);appendReferenceBoundaries(g,mapRows,islands);g.append(labels,svg('g',{'data-village-furniture':'','pointer-events':'none','aria-hidden':'true'}));
  const index=el('section',undefined,'village-admin-index');index.hidden=true;index.setAttribute('aria-label','行政区索引');
  const interaction=villageIndexInteraction(g,index,paths),labelItems=mapLabelItems(mapRows),updateLabels=b=>updateMapLabels(labels,g,labelItems,b,islands,index,interaction);
- toolbar.append(mapControls(g,base,updateLabels));frame.append(g);main.append(detail);requestAnimationFrame(()=>{if(g.isConnected)updateLabels(base)});if(root.ResizeObserver){const observer=new ResizeObserver(()=>{if(g.isConnected)updateLabels(g.getAttribute('viewBox').split(/\s+/).map(Number))});observer.observe(g);mapLabelObservers.push(observer)}
+ toolbar.append(mapControls(g,base,updateLabels));frame.append(g);drawSanheReference(frame,rs,panel);main.append(detail);requestAnimationFrame(()=>{if(g.isConnected)updateLabels(base)});if(root.ResizeObserver){const observer=new ResizeObserver(()=>{if(g.isConnected)updateLabels(g.getAttribute('viewBox').split(/\s+/).map(Number))});observer.observe(g);mapLabelObservers.push(observer)}
  const legendCard=el('section',undefined,'map-rail-summary village-legend-card'),leg=el('div',undefined,'village-legend');leg.setAttribute('aria-label','地图图例');legendCard.append(el('h3',context.year+' '+officeLabel(loaded.d)+'选举结果'),leg);rail.append(legendCard,index);
  const sorted=groups=>[...groups.values()].sort((a,b)=>(b.leading||0)-(a.leading||0)||a.name.localeCompare(b.name,'zh-CN'));
  const totals=C.legendVoteTotals(rs,villagePartyOnlyLegend()?'party':state.basis,villageLegendKey);
