@@ -19,6 +19,9 @@ for code,fp in pins.items():
  d['counties'].append(dict(code=code,name=s['county'],file=file,units=n,villages=n-1,towns=len({x['townCode'] for x in s['units']}),expectedVillageCount=None))
  d['unitCount']+=n;d['candidateVoteCells']+=sum(len(x['votes']) for x in s['units']);pending[file]=read(p)
 assert d['unitCount']==1090 and d['candidateVoteCells']==5765
+assert d['coverage']['includedCounties']==5 and d['coverage']['expectedCounties']==22
+d['coverage']['includedCounties']=7
+d['coverage']['scope']='澎湖县、金门县、连江县、宜兰县、花莲县、苗栗县、南投县；票表可查，历史参考不代替当届法定边界'
 vf='history-village-core.js';j=read(root/vf);f=read(folder/'map-functions.js.txt')
 for a,b in [
  ('function shardGeometrySelection(registry,s){',f+'function shardGeometrySelection(registry,s){\n if(s?.historicalReferenceScope)return central2020Plan(registry,s);'),
@@ -42,6 +45,10 @@ p='scripts/village-reconciliation.cjs'
 r=read(root/p);a=" if(s.year===2020&&s.office==='legislative'&&s.ballot==='regional'&&s.countyCode==='10016'){"
 assert r.count(a)==1 and "field:'historical_exact_ballot_scope'" not in r
 pending[p]=r.replace(a,read(folder/'parent-reconciliation.js.txt')+a)
+p='tests/history-dated-village-map.test.cjs'
+v=read(root/p)
+assert v.count("'2020-president-regional':7708")==1 and v.count("[gains,groups],[257,23]")==1
+pending[p]=v.replace("'2020-president-regional':7708","'2020-legislative-regional':501,'2020-president-regional':7708").replace("[gains,groups],[257,23]","[gains,groups],[758,23]")
 for p in ['tests/central-2020-legislative-village-map-browser.mjs','tests/history-2020-central-legislative-villages.test.cjs']:
  pending[p]=read(folder/Path(p).name)
 pending[str(mfile.relative_to(root))]=json.dumps(m,ensure_ascii=False,separators=(',',':'))+'\n'
