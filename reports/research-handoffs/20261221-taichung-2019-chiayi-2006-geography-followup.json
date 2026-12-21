@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "baseline": "ef7dc2bb04c9c7eb2577628ca28d4b4ca52bfee7",
+  "status": "map-and-scope-evidence-only-no-production-change",
+  "taichung": {
+    "contest": "by:legislative:2019-01-27:台中市:5",
+    "nearElectionOfficialVectorRelease": {
+      "date": "2019-01-24",
+      "link": "https://www.nlsc.gov.tw/NLSC_Content.aspx?n=11987&sms=11699&s=184494",
+      "changeList": "https://ws.moi.gov.tw/Download.ashx?n=Tlc5MjU2NDQucGRm&u=LzAwMS9VcGxvYWQvT2xkRmlsZV9OTFNDL3VwbG9hZGZpbGUvTlc5MjU2NDQucGRm",
+      "changes": [
+        "連江縣 北竿鄉",
+        "連江縣 東引鄉"
+      ],
+      "rawVectorRetrieved": false
+    },
+    "previousRelease": "https://www.nlsc.gov.tw/NLSC_Content.aspx?n=11987&s=184486&sms=11699",
+    "catalog": "https://data.gov.tw/dataset/130549",
+    "catalogDownloadAttempt": 503,
+    "derivative": {
+      "url": "https://www.taiwanvotes.tw/data/csv/%E5%8D%80%E5%9F%9F%E7%AB%8B%E5%A7%94_2019%E8%87%BA%E4%B8%AD%E5%B8%82%E7%AC%AC5%E9%81%B8%E5%8D%80%E7%AB%8B%E5%A7%94%E8%A3%9C%E9%81%B8_%E8%87%BA%E4%B8%AD%E5%B8%82.csv?v=20261215012911",
+      "sha256": "52bf0153af547dc3b8bff1c61ce578b9ce7b42ff54d2c41a85d8e9b3ac6a81a7",
+      "comparisonKey": [
+        "town",
+        "village",
+        "ballotNumber",
+        "votes"
+      ],
+      "matches": 312,
+      "total": 312,
+      "independentGovernmentEvidence": false
+    },
+    "nccu": {
+      "index": "https://vote.nccu.edu.tw/cec/ceclist.asp?t=B",
+      "status": "2019 contest not listed in public legislative index (regular elections only)"
+    }
+  },
+  "chiayi": {
+    "contest": "by:legislative:2006-03-11:嘉义市:all",
+    "originalRows": [
+      126,
+      127,
+      128
+    ],
+    "originalPrintedLabel": "磚",
+    "possibleName": "磚窯里",
+    "historicalNameWitness": {
+      "zip": "https://data.cec.gov.tw/選舉資料庫/votedata.zip",
+      "zipSha256": "84740535b1f4a9a8fec8ebfe8f7577889837b7639cd7f5e40ef8826c6ab2f69a",
+      "lists": [
+        {
+          "member": "votedata/votedata/voteData/2005縣市長/elbase.csv",
+          "sha256": "9d1f43cb482841cb1da95da7fbe91870e6b030d9e3bd101653e53a24a55a5e0e",
+          "unitKey": "01,020,00,002,0080"
+        },
+        {
+          "member": "votedata/votedata/voteData/2005縣市議員/區域/elbase.csv",
+          "sha256": "ec3d99a846154a5153def93a4f6c41a39470c5ebb7177f217b8cc0ffc262b880",
+          "unitKey": "01,020,02,002,0080"
+        }
+      ],
+      "adjacentOrderedNames": [
+        "西平里",
+        "大溪里",
+        "磚窯里",
+        "新西里"
+      ]
+    },
+    "valuesByColumn": {
+      "candidate1": 684,
+      "candidate2": 553,
+      "electorate": 3154,
+      "ballots": 1248,
+      "valid": 1237,
+      "invalid": 11
+    },
+    "geometryLead": {
+      "figure": "https://www.treif.org.tw/files/file_pool/1/0l309554686139811147/11.pdf#page=15",
+      "reportCount": 106,
+      "sourceVintage": 2004,
+      "electionPrintedUnits": 108,
+      "rawVectorRetrieved": false
+    },
+    "limits": [
+      "Adjacent election official roster strongly suggests display-name variant; not 2006 signed precinct jurisdiction. Retain original truncated label and no village-code assignment until direct election-round proof.",
+      "2004-base 106-unit report figure cannot stand in for the 108-unit 2006 vector. No further tally or map credit."
+    ]
+  }
+}
