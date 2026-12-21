@@ -2073,7 +2073,7 @@
         "67000": "assets/village-history/2015-10-01/67000.json",
         "68000": "assets/village-history/2015-10-01/68000.json"
       },
-      "sha256": "6ae38861bd740bfe8b20086c919d08b18e5ef9b527dd21fa693141f76602a98c",
+      "sha256": "8a21b134be553518337cb7f031720ce9048d18ee75b29983d26e36107cef94ed",
       "sha256Basis": "sha256(concatenated lowercase SHA-256 of render files sorted by county code)",
       "renderSHA256ByCounty": {
         "09007": "611ff04e0a8b4cc5eed22311debf8c0c554cbe90a55893a3e9edfdc75bfd34a4",
@@ -2085,7 +2085,7 @@
         "10008": "18186f6cb5c97255ac1289850f4f693162b1822cb17a37398d1d9757a857b27d",
         "10009": "51ea0f107c51708822eb6189e9d1dbb8b16a0cc90aeaebd2888565270fe6f4b0",
         "10010": "ff16ba81a72bb7737a35ed44c7b78be79204d83e03c55d8d47f3624e3c7fb9f0",
-        "10013": "073ba7c37b83ca0cccfbc899d83db3f51cc37c09d0cc84c5ec4668fe29f50898",
+        "10013": "18330e2208fff3ff808f8b06e8e9073a2d4026541a68201020e99c52408b43e8",
         "10014": "e3c02215dc7b5f3a5326fdab797de9a11290bf8bb50f45f49e8ea428114bb42e",
         "10015": "a4fc10491e9e86ddaedb4fe64e1467681e27255051fcbd52b200b87923d1ae6a",
         "10016": "c7cbe112d304af81c737f0e4edb3a3584bc3e519ffa5d3fef54b82965610203b",
@@ -2125,6 +2125,7 @@
         "68000": "76986104e4d1141d900e1ab1d2b9773d007a6e122940015d206637ddf053ed17"
       },
       "excluded": [
+        "10013280005",
         "10013280006"
       ],
       "offmapParts": [],
@@ -2170,7 +2171,7 @@
         "67000": "assets/village-history/2019-11-21/67000.json",
         "68000": "assets/village-history/2019-11-21/68000.json"
       },
-      "sha256": "68af056e8e6379aa27b4de61a3345023b075b52f5bd0aa11a06ebcd3ddb13a08",
+      "sha256": "b942a2eff022cf6cd26f4d3612b57e23f8f814ef389a34bf599b06ab2192670d",
       "sha256Basis": "sha256(concatenated lowercase SHA-256 of render files sorted by county code)",
       "renderSHA256ByCounty": {
         "09007": "c107e88a2ccb9e59d7484d482e61a356dd8aa985eb529274cf357caabc25a214",
@@ -2182,7 +2183,7 @@
         "10008": "15f0ba60145b019d0320f34f59893887b78d68606b21b79c91eddab396a74660",
         "10009": "2f3f1e609e3ed41ffa917e341b8b7a8b66f43f6b7b929882545e22326f083fb4",
         "10010": "cdf478f1486a5263de5798a6d20afac34ac095779fcab22c6554b146736ec55c",
-        "10013": "3a9f6b9daf7174cc168fc376279c1fee3d360cb6ea17df09eaf3613c06110493",
+        "10013": "4e0be59b8fa3ffe2fa27f3fd70a499e607911d6452e859af1744247b6771e8ce",
         "10014": "92651426b65cde45244826498c0d703b2d3dc7d2ee6bedc382d8bf9d0944dd3d",
         "10015": "41801e2f27756af5b9416a707deee8df0285bce0e2b426306e07a3a647c00975",
         "10016": "9408d3cdff5525e07f2625e18cf0fc5bf07d7eba790615c7284983362fe6fc1f",
@@ -2222,6 +2223,7 @@
         "68000": "d0181a357b8aaff5daae04d2947409b2e50c25de132734f5e26c140d7176e13a"
       },
       "excluded": [
+        "10013280005",
         "10013280006"
       ],
       "offmapParts": [],
@@ -2333,6 +2335,118 @@
         "10002040003"
       ],
       "attribution": "内政部地政司 2022-11-18，Kaz9487/tw-election-atlas 简化转制，政府资料开放授权条款第1版",
+      "license": "https://data.gov.tw/license",
+      "exactElectionDayBoundary": false
+    },
+    {
+      "version": "island-2016-outer",
+      "date": "2015-10-01",
+      "datePrecision": "month",
+      "displayDate": "2015-10",
+      "available": true,
+      "status": "historical_reference",
+      "electionScope": {
+        "2016-01-16": {
+          "legislative": [
+            "regional",
+            "party"
+          ]
+        }
+      },
+      "countyFiles": {
+        "09020": "assets/village-history/2015-10-01/09020.json",
+        "10016": "assets/village-history/2015-10-01/10016.json"
+      },
+      "sha256": "c07b645ca67c82379f3031c7c8f18f12ad55874ade9dc3d54b95dc9d2509fab5",
+      "sha256Basis": "sha256(concatenated lowercase SHA-256 of render files sorted by county code)",
+      "renderSHA256ByCounty": {
+        "09020": "f55c71fe14c2522884d06607a4522b7e5cf1ffd0da958f4c6912301ed8933ecf",
+        "10016": "c7cbe112d304af81c737f0e4edb3a3584bc3e519ffa5d3fef54b82965610203b"
+      },
+      "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10412",
+      "sourceHashes": {
+        "09020": "f5163a1473164cbc0223da66c67942639167c89013c242cd4332efc9768193e0",
+        "10016": "65bc0dbdb2c77b5479c8347a2b1b80a02b7746f8c98c8073e22152cef8a53789"
+      },
+      "excluded": [],
+      "offmapParts": [],
+      "attribution": "内政部 SEGIS 2015-10，Kaz9487/tw-election-atlas 简化转制，政府资料开放授权条款第1版",
+      "license": "https://data.gov.tw/license",
+      "exactElectionDayBoundary": false
+    },
+    {
+      "version": "island-2016-matsu",
+      "date": "2015-10-01",
+      "datePrecision": "month",
+      "displayDate": "2015-10",
+      "available": true,
+      "status": "historical_reference",
+      "electionScope": {
+        "2016-01-16": {
+          "legislative": [
+            "regional",
+            "party",
+            "plains",
+            "mountain"
+          ]
+        }
+      },
+      "countyFiles": {
+        "09007": "assets/village-history/2015-10-01/09007.json"
+      },
+      "sha256": "946e96d425d1d736cebe3aa162cc1749d5f4153565f98b4c2fc5ac52fd6aaa5d",
+      "sha256Basis": "sha256(concatenated lowercase SHA-256 of render files sorted by county code)",
+      "renderSHA256ByCounty": {
+        "09007": "611ff04e0a8b4cc5eed22311debf8c0c554cbe90a55893a3e9edfdc75bfd34a4"
+      },
+      "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10412",
+      "sourceHashes": {
+        "09007": "235f4e6e181de3d602b3ecdb25181efd6473bb4407221f3dc522e25d82bf453e"
+      },
+      "excluded": [],
+      "offmapParts": [],
+      "attribution": "内政部 SEGIS 2015-10，Kaz9487/tw-election-atlas 简化转制，政府资料开放授权条款第1版",
+      "license": "https://data.gov.tw/license",
+      "exactElectionDayBoundary": false
+    },
+    {
+      "version": "island-2020-outer",
+      "date": "2019-11-21",
+      "datePrecision": "day",
+      "displayDate": "2019-11-21",
+      "available": true,
+      "status": "historical_reference",
+      "electionScope": {
+        "2020-01-11": {
+          "legislative": [
+            "regional",
+            "party",
+            "plains",
+            "mountain"
+          ]
+        }
+      },
+      "countyFiles": {
+        "09007": "assets/village-history/2019-11-21/09007.json",
+        "09020": "assets/village-history/2019-11-21/09020.json",
+        "10016": "assets/village-history/2019-11-21/10016.json"
+      },
+      "sha256": "d1640a171da45721bbd898eab255156d695810f236c7b952ad0cc43a52212e2a",
+      "sha256Basis": "sha256(concatenated lowercase SHA-256 of render files sorted by county code)",
+      "renderSHA256ByCounty": {
+        "09007": "c107e88a2ccb9e59d7484d482e61a356dd8aa985eb529274cf357caabc25a214",
+        "09020": "81f8a3ded2d9e911adb5a150b84cf7c8e9b0c2289b50e2d34b6e01ef675b3100",
+        "10016": "9408d3cdff5525e07f2625e18cf0fc5bf07d7eba790615c7284983362fe6fc1f"
+      },
+      "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/108",
+      "sourceHashes": {
+        "09007": "8f9113d61c6e80e5c2439edc4322755ca940de7a987e069e25a382203cf2d4c2",
+        "09020": "5cf7e1be376793cc81483d0386b891db37ecaac1dc1b76a328d80764c99801c9",
+        "10016": "a1f3e89698bde695c377eb399fd7c2a441fe652ceafad454abfcf6a93cb59e6c"
+      },
+      "excluded": [],
+      "offmapParts": [],
+      "attribution": "内政部地政司 2019-11-21，Kaz9487/tw-election-atlas 简化转制，政府资料开放授权条款第1版",
       "license": "https://data.gov.tw/license",
       "exactElectionDayBoundary": false
     }
@@ -3154,6 +3268,160 @@
         "note": "主Chat复核4月1日转发函文字和户政公告目录；PDF截图工具失败，原件字节及名录由独立候选CI复验。"
       },
       "note": "旧福山里分成四里；福槟为生效前被替换名称，不是投票日里名。同名新福山不证明同边界，不分配旧票。两种当届镇区键分别由正式原票表核实。"
+    },
+    {
+      "id": "taoyuan-2026-03-01-splits-merger",
+      "type": "reorganization",
+      "county": "桃园市",
+      "townCodes": [
+        "68000010",
+        "68000020",
+        "68000080",
+        "68000070",
+        "68000060",
+        "source:2026-mayor:68000:桃園區",
+        "source:2026-mayor:68000:中壢區",
+        "source:2026-mayor:68000:八德區",
+        "source:2026-mayor:68000:龜山區",
+        "source:2026-mayor:68000:大園區"
+      ],
+      "effectiveFrom": "2026-03-01",
+      "changes": [
+        [
+          "桃园区",
+          [
+            "同安里"
+          ],
+          [
+            "同安里",
+            "艺文里"
+          ]
+        ],
+        [
+          "桃园区",
+          [
+            "庄敬里"
+          ],
+          [
+            "庄敬里",
+            "幸福里"
+          ]
+        ],
+        [
+          "桃园区",
+          [
+            "大有里"
+          ],
+          [
+            "大有里",
+            "民有里"
+          ]
+        ],
+        [
+          "中坜区",
+          [
+            "青埔里"
+          ],
+          [
+            "青埔里",
+            "青航里",
+            "青园里"
+          ]
+        ],
+        [
+          "中坜区",
+          [
+            "过岭里"
+          ],
+          [
+            "过岭里",
+            "松岭里"
+          ]
+        ],
+        [
+          "八德区",
+          [
+            "大和里"
+          ],
+          [
+            "大和里",
+            "大盛里"
+          ]
+        ],
+        [
+          "龟山区",
+          [
+            "文青里"
+          ],
+          [
+            "文青里",
+            "文艺里"
+          ]
+        ],
+        [
+          "龟山区",
+          [
+            "乐善里",
+            "长庚里"
+          ],
+          [
+            "乐善里",
+            "长庚里",
+            "文桃里",
+            "文乐里",
+            "长乐里"
+          ]
+        ],
+        [
+          "大园区",
+          [
+            "南港里"
+          ],
+          [
+            "南港里",
+            "新南里"
+          ]
+        ],
+        [
+          "大园区",
+          [
+            "田心里"
+          ],
+          [
+            "田心里",
+            "仁德里"
+          ]
+        ],
+        [
+          "大园区",
+          [
+            "大海里"
+          ],
+          [
+            "大海里",
+            "竹围里"
+          ]
+        ],
+        [
+          "大园区",
+          [
+            "海口里",
+            "竹围里"
+          ],
+          [
+            "海口里"
+          ]
+        ]
+      ],
+      "geometryStatus": "not_certified",
+      "comparability": "not_directly_comparable_without_verified_common_geometry",
+      "verification": "official_notice_and_election_rosters",
+      "evidence": {
+        "url": "https://cab.tycg.gov.tw/News_Content.aspx?n=7802&s=1600187&sms=12151",
+        "notice": "府民字自第11401996921號",
+        "dayuan": "https://www.dayuan-hro.tycg.gov.tw/News_Content.aspx?n=20263&s=1610570",
+        "scope": "仅列公告第一项增并里。旧竹围里并入海口里，大海里分设新竹围里。不得按同名或同代码接续。"
+      }
     }
   ],
   "revisionRegister": {

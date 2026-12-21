@@ -659,12 +659,12 @@ test('Village all council maps preserve missing minority ballot coverage without
  assert.equal(await p.locator('#villageBallot').inputValue(),'all');
 });
 
-test('Penghu 2020 official village rows stay selectable with historical coloring withheld',{timeout:90000},async t=>{
+test('Penghu 2020 official village rows stay selectable with dated reference geometry',{timeout:90000},async t=>{
  const p=await page(t,route('legislative',2020,'澎湖县','regional'));
  await p.waitForFunction(()=>HistoryVillages.getData()?.units?.length===96);
  const proof=await p.evaluate(()=>{const d=HistoryVillages.getData();return {ballot:d.d.ballot,county:d.shards[0].county,rows:d.units.length,shapeCount:d.features.size,mode:d.geometryByCounty.get('10016').status,valid:d.units.reduce((t,x)=>t+x.statistics.valid_votes,0)}});
- assert.deepEqual(proof,{ballot:'regional',county:'澎湖县',rows:96,shapeCount:0,mode:'boundary_pending',valid:49722});
- assert.equal(await p.locator('#villageMap path[data-unit]').count(),0);
+ assert.deepEqual(proof,{ballot:'regional',county:'澎湖县',rows:96,shapeCount:96,mode:'historical_reference',valid:49722});
+ assert.equal(await p.locator('#villageMap path[data-unit]').count(),96);
  await p.locator('#villageView-results').click();
  assert.ok(await p.locator('#villageResultsSection .village-grouped-table tbody tr').count()>0);
 });
@@ -672,7 +672,8 @@ test('Penghu 2020 official village rows stay selectable with historical coloring
 test('Village east coast dated references color the actual map and keep the Hualien combined return once',{timeout:90000},async t=>{
  const p=await page(t,route('legislative',2016,'花莲县','party'));
  await p.locator('#villageMap path[data-unit]').first().waitFor();
- assert.equal(await p.locator('#villageMap path[data-unit]').count(),176);
+ assert.equal(await p.locator('#villageMap path[data-unit]').count(),175);
+ assert.equal(await p.locator('#villageMap path[data-unit][aria-label*="森荣里"]').count(),0);
  const group=p.locator('#villageMap path[data-combined-members="2"]');assert.equal(await group.count(),1);
  assert.match(await group.getAttribute('aria-label'),/民治里、民主里.*不拆票/);
  const notice=p.locator('[data-village-reference-notice="true"]');
@@ -918,5 +919,24 @@ test('Dated village layers stay tied to election, county and displayed result on
   assert.equal(u[2],'historical_reference');assert.ok(u[1]);await shape.focus();await p.keyboard.press('Enter');
   const selected=p.locator('#villageMap path[data-unit="'+id+'"]');await selected.focus();await p.keyboard.press("Enter");await p.locator("#historyResultDialog[open]").waitFor({timeout:6000});assert.ok((await p.locator("#historyDialogTitle").innerText()).includes(u[0]));assert.ok(await p.locator("#historyDialogRows tr").count()>0);
   await p.screenshot({path:'artifacts/village-browser/dated-'+year+'.png'});await p.close()
+ }
+});
+test('Offshore historical references preserve the merged Lienchiang units and Kinmen map',{timeout:90000},async t=>{
+ for(const [year,county,ballot,n,combined] of [[2016,'连江县','regional',8,7],[2020,'连江县','party',9,8],[2016,'金门县','party',37,0],[2020,'澎湖县','mountain',96,0]]){
+  const p=await page(t,route('legislative',year,county,ballot),{width:390,height:844});
+  const paths=p.locator('#villageMap path[data-unit]');await paths.first().waitFor();
+  assert.equal(await paths.count(),n);assert.equal(await p.locator('#villageMap path[data-combined-members]').count(),combined);
+  assert.match(await p.locator('#villageBoundaryVersion').textContent(),year===2016?/2015-10/:/2019-11-21/);
+  assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+  if(combined)assert.match(await p.locator('#villageMap path[data-combined-members]').first().getAttribute('aria-label'),/不拆票/);
+  await p.locator('#villageMap').screenshot({path:'artifacts/village-browser/offshore-'+year+'-'+ballot+'.png'});await p.close()
+ }
+});
+test('Majia historical dispute retains returns without coloring either disputed polygon',async t=>{
+ for(const year of [2016,2020]){
+  const p=await page(t,route('president',year,'屏东县'));
+  await p.locator('#villageMap path[data-unit]').first().waitFor();
+  assert.equal(await p.locator('#villageMap path[data-unit][aria-label*="排湾村"],#villageMap path[data-unit][aria-label*="三和村"]').count(),0);
+  await p.getByText(/玛家乡三和村、排湾村的历史图形位置有疑义/).waitFor({timeout:5000});await p.close()
  }
 });

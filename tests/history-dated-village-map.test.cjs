@@ -1,7 +1,7 @@
 const test=require('node:test'),assert=require('node:assert/strict'),V=require('../history-village-core.js');
 const registry=require('../assets/village-geography.json'),manifest=require('../assets/village-elections/manifest.json');
 const read=p=>require('../'+p);
-test('Historical reference layers are restricted to the relevant dates and ballots and preserve previous matches',()=>{
+test('Historical reference layers are restricted to the relevant dates and ballots and preserve previous matches outside the audited exclusions',()=>{
  const prior={...registry,versions:registry.versions.filter(v=>!v.version.startsWith('atlas-'))};
  const stats={};let gains=0,groups=0;
  for(const d of manifest.datasets)for(const e of d.counties){
@@ -13,8 +13,12 @@ test('Historical reference layers are restricted to the relevant dates and ballo
   assert.ok(f.every(x=>x.county===s.county&&x.id.startsWith(x.townId)&&x.id!=='10013280006'&&x.d.endsWith('Z')&&x.box.every(Number.isFinite)));
   assert.equal(new Set(f.map(x=>x.id)).size,f.length);
   const m=V.shardReferenceMatches(s,f),b=V.shardCombinedReferences(s,f);
-  const a=V.shardReferenceMatches(s,prev),c=V.shardCombinedReferences(s,prev);
-  for(const id of a.keys())assert.ok(m.has(id),id);
+  const a=V.referenceMatches(s.units,prev),c=V.combinedReferences(s.units,prev);
+  const quarantine=s.county==='屏东县'&&[2016,2020].includes(d.year);
+  const blocked=[...a].filter(([id,x])=>[2014,2016].includes(d.year)&&["10008040002", "10008050003", "10008050007", "10008050009", "10008050010", "10015020012", "10016040001", "10016040003", "10017060017", "63000100029", "63000100039", "65000090027", "65000090028", "65000110012", "65000110050", "66000180009", "66000180014", "67000150007", "67000160018", "68000090027"].includes(x.id)).map(([id])=>id);
+  if(quarantine)blocked.push('10:013:01:280:0005');
+  assert.deepEqual([...a.keys()].filter(id=>!m.has(id)),blocked);
+  if(quarantine)assert.ok(!f.some(x=>x.id==='10013280005'));
   for(const id of c.keys())assert.ok(b.has(id),id);
   for(const [id,x] of m){
    const p=id.split(':');if(p.length===5)assert.equal(x.id,p[0]+p[1]+p[3]+p[4].slice(-3),id);
@@ -23,6 +27,42 @@ test('Historical reference layers are restricted to the relevant dates and ballo
   gains+=m.size-a.size;groups+=b.size-c.size;
   stats[d.id]=(stats[d.id]||0)+m.size;
  }
- assert.deepEqual(stats,{'2014-mayor-regional':177,'2016-president-regional':7794,'2020-president-regional':7706,'2022-mayor-regional':7724,'2022-township-regional':3219});
- assert.deepEqual([gains,groups],[271,23]);
+ assert.deepEqual(stats,{'2014-mayor-regional':176,'2016-president-regional':7777,'2020-president-regional':7708,'2022-mayor-regional':7726,'2022-township-regional':3219});
+ assert.deepEqual([gains,groups],[257,23]);
+});
+test('Offshore maps bind only date-specific legal ballots, never split returns, and check every member',()=>{
+ const reconcile=require('../scripts/village-reconciliation.cjs').reconcile;
+ let singles=0,groups=0,files=0,checks=0;
+ for(const d of manifest.datasets.filter(x=>x.office==='legislative'&&[2016,2020].includes(x.year)))for(const c of d.counties.filter(x=>['10016','09007','09020'].includes(x.code))){
+  const s=read(c.file),a=V.shardGeometrySelection(registry,s);
+  assert.equal(s.mapRenderable,false);assert.equal(a.status,'historical_reference');
+  assert.equal(a.date,d.year===2016?'2015-10-01':'2019-11-21');
+  assert.equal(V.shardGeometrySelection(registry,{...s,electionDate:'2013-01-01'}).status,'boundary_pending');
+  const result=reconcile(s);assert.deepEqual(result.issues,[]);checks+=result.checks;
+  const f=a.files.flatMap(read),m=V.shardReferenceMatches(s,f),b=V.shardCombinedReferences(s,f);
+  const ids=[...m.values()].map(g=>g.id).concat([...b.values()].flatMap(g=>g.memberIds));
+  const blocked=d.year===2016&&c.code==='10016'?['10016040001','10016040003']:[];
+  assert.deepEqual(ids.sort(),f.map(g=>g.id).filter(k=>!blocked.includes(k)).sort());assert.equal(m.size+b.size+blocked.length,s.units.length);
+  for(const u of s.units){
+   if(u.unitType==='combined'){
+    assert.ok(!m.has(u.id));assert.deepEqual(b.get(u.id).memberIds.map(id=>f.find(g=>g.id===id).nameOfficial),u.nameOfficial.split('、'));
+   }else{
+    const x=m.get(u.id);if(blocked.includes(u.sourceCode.slice(0,8)+u.sourceCode.slice(-3))){assert.ok(!x);continue}assert.equal(x.townId,u.townCode);assert.equal(x.id,u.sourceCode.slice(0,8)+u.sourceCode.slice(-3));
+   }
+  }
+  files++;singles+=m.size;groups+=b.size;
+ }
+ assert.deepEqual([files,singles,groups],[20,802,60]);assert.ok(checks>1500);
+});
+test('Dayuan reused Zhuwei name does not bridge the five-district Taoyuan reorganization',()=>{
+ const event=registry.administrativeEvents.find(e=>e.id==='taoyuan-2026-03-01-splits-merger');
+ for(const [key,side,counts] of [['2024-president-regional',1,[82,88,51,32,20]],['2026-mayor-regional',2,[85,91,52,36,22]],['2026-council-regional',2,[85,91,52,36,22]]]){
+  const {units}=read('assets/village-elections/'+key+'/68000.json');
+  assert.deepEqual(['桃园区','中坜区','八德区','龟山区','大园区'].map(t=>units.filter(u=>u.town===t).length),counts);
+  for(const change of event.changes)for(const name of change[side]){
+   const u=units.find(x=>x.town===change[0]&&x.name===name);
+   assert.ok(u,name);assert.ok(V.divisionChanges(registry,u).includes(event));
+  }
+ }
+ assert.deepEqual(event.changes.filter(c=>c[0]==='大园区').slice(-2),[['大园区',['大海里'],['大海里','竹围里']],['大园区',['海口里','竹围里'],['海口里']]]);
 });

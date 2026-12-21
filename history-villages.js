@@ -77,14 +77,14 @@ async function boundaryOverlay({office,year,ballot,county='',town=''}){
  const preferred=[...datasets].sort((a,b)=>Number(b.ballot===ballot)-Number(a.ballot===ballot));
  const entries=new Map();for(const d of preferred)for(const entry of d.counties)if((!county||entry.name===county)&&!entries.has(entry.code))entries.set(entry.code,entry);
  if(!entries.size)return {features:[],status:'unavailable',notes:[]};
- const registry=await json('assets/village-geography.json?v=20261221-dated-boundaries1'),features=[],notes=new Set(),missing=[];
+ const registry=await json('assets/village-geography.json?v=20261221-island-scope2'),features=[],notes=new Set(),missing=[];
  for(const entry of entries.values()){
   try{
    const source=await shard(entry),plan=C.shardGeometrySelection(registry,source);
    if(plan.attribution&&ballot&&ballot!=='all'&&source.ballot!==ballot){missing.push(entry.name);continue}
    const contemporary=Number(year)===2026&&plan.status==='current_reference'&&plan.date&&plan.date<=source.electionDate&&(Date.parse(source.electionDate)-Date.parse(plan.date))/86400000<=31;
    if(plan.status!=='historical_reference'&&!contemporary||!plan.files.length){missing.push(entry.name);continue}
-   const rows=(await geometry(plan.files)).filter(f=>f.county===entry.name&&(!town||f.town===town));
+   const rows=C.usableVillageFeatures(source,await geometry(plan.files)).filter(f=>f.county===entry.name&&(!town||f.town===town));
    if(!rows.length){missing.push(entry.name);continue}
    features.push(...rows);notes.add(C.geometryLabel(plan));if(plan.attribution)notes.add(plan.attribution);
   }catch(e){missing.push(entry.name)}
@@ -97,7 +97,7 @@ async function loadDataset(d,run,registry,geometryRunCache){
  // Dates come from the original county shard, not the election-year dropdown.
  // Group identical file lists to avoid repeatedly fetching national reference shards.
  const groups=new Map();for(const s of shards){const plan=C.shardGeometrySelection(registry,s);geometryByCounty.set(s.countyCode,plan);if(plan.status==='boundary_pending')continue;const key=JSON.stringify(plan.files);if(!groups.has(key))groups.set(key,[]);groups.get(key).push(s)}
- for(const [key,group] of groups){if(run!==request)return;try{const files=JSON.parse(key);if(!files.length)throw Error('无地图分片');if(!geometryRunCache.has(key))geometryRunCache.set(key,geometry(files));const features=await geometryRunCache.get(key);for(const s of group){const countyFeatures=features.filter(f=>f.county===s.county);if(!countyFeatures.length)throw Error('地图县市范围缺失：'+s.county);countyGeometry.set(s.countyCode,countyFeatures);for(const [id,f] of C.shardReferenceMatches(s,countyFeatures))matches.set(id,f)}}catch(e){for(const s of group){const p=geometryByCounty.get(s.countyCode);geometryByCounty.set(s.countyCode,{...p,status:'read_failure',error:e.message});for(const u of s.units)matches.delete(u.id)}}}
+ for(const [key,group] of groups){if(run!==request)return;try{const files=JSON.parse(key);if(!files.length)throw Error('无地图分片');if(!geometryRunCache.has(key))geometryRunCache.set(key,geometry(files));const features=await geometryRunCache.get(key);for(const s of group){const countyFeatures=C.usableVillageFeatures(s,features).filter(f=>f.county===s.county);if(!countyFeatures.length)throw Error('地图县市范围缺失：'+s.county);countyGeometry.set(s.countyCode,countyFeatures);for(const [id,f] of C.shardReferenceMatches(s,countyFeatures))matches.set(id,f)}}catch(e){for(const s of group){const p=geometryByCounty.get(s.countyCode);geometryByCounty.set(s.countyCode,{...p,status:'read_failure',error:e.message});for(const u of s.units)matches.delete(u.id)}}}
  if(run!==request)return;
  const combined=new Map();
  for(const s of shards)for(const [id,f] of C.shardCombinedReferences(s,countyGeometry.get(s.countyCode)||[]))combined.set(id,f);
@@ -107,7 +107,7 @@ async function loadDataset(d,run,registry,geometryRunCache){
 async function load(){const run=++request;pending=true;error='';allData=null;ballotPages.clear();draw();try{
  await getManifest();if(run!==request)return;const all=effectiveBallot()==='all',d=dataset();if(all)state.ballot='all';
  if(!d){loaded=null;pending=false;draw();return}
- const registry=await json('assets/village-geography.json?v=20261221-dated-boundaries1'),geometryRunCache=new Map();
+ const registry=await json('assets/village-geography.json?v=20261221-island-scope2'),geometryRunCache=new Map();
  if(run!==request)return;
  if(all){
   const panels=[];for(const [ballot,label] of ballotOptions().slice(1)){if(run!==request)return;const ds=datasetFor(ballot);let data=null,readError='';try{if(ds)data=await loadDataset(ds,run,registry,geometryRunCache)}catch(e){readError=e.message}panels.push({ballot,label,dataset:ds,data,readError})}
@@ -135,6 +135,7 @@ function dateFor(u){return loaded?.shards.find(s=>s.countyCode===u.countyCode)?.
 function boundaryFor(u){
  const changes=C.divisionChanges(loaded.registry,u);
  const notes=changes.map(e=>e.effectiveFrom+' 区划调整，跨年范围不可直接比较');
+ if(u.town==='大园区'&&u.name==='竹围里'&&changes.some(e=>e.id==='taoyuan-2026-03-01-splits-merger'))notes.push('原竹围里并入海口里，新竹围里由大海里分出');
  if(u.scopeReason==='published_station_scope_differs')notes.push('0105 所公告为东安村，本票种开票表列水垵村，范围待核');
  if(u.scopeReason==='single_line_also_in_merged_scope')notes.push('另有合并票，本行不代表完整村里');
  return [boundaryDescription(u),...notes].join(' · ');
@@ -276,6 +277,9 @@ function drawContent(){if(!host||!context||!document.body.classList.contains('vi
  const info=el('details',undefined,'village-source-info'),boundary=note(boundaryNote());
  boundary.id='villageBoundaryVersion';
  info.append(el('summary','数据与边界说明'),coverage,boundary,note('投票日期：'+[...new Set(loaded.shards.map(s=>s.electionDate))].join('、')+'。合并单元不拆票，村里领先不代表正式当选。上级小计已对账，独立核验待完成。'));section.append(info);
+ if(context.county==='屏东县'&&rs.some(r=>r.unit.town==='玛家乡'&&['三和村','排湾村'].includes(r.unit.name))){
+  section.append(note([2016,2020].includes(d.year)?'玛家乡三和村、排湾村的历史图形位置有疑义，保留票表，暂不着色。':'玛家乡三和村的飞地范围与邻村重叠，保留票表，暂不单独着色。'));
+ }
  const priorVersion=rs.map(r=>C.courtVersionScope(r.unit)).find(Boolean);
  if(priorVersion)section.append(note(priorVersion.notice));
  const target=host;host=section;try{if(state.view==='statistics')drawStats(rs,C.summary(rs));else if(state.view==='trends')drawTrends();else drawResults(rs)}finally{host=target;preparedBuilder=mapBuilder||preparedBuilder}
