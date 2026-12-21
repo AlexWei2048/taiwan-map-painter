@@ -1,0 +1,51 @@
+{
+  "researchPR": 175,
+  "researchHead": "24586e6d7b42ed56e1d40f99a2e0cfc0c7183fd8",
+  "main": "720a7aca417b503ddbbf09bbb9962cc9859b97a3",
+  "scope": "source archive historically published; no new quota or election returns",
+  "notice": "七十八中選一字第二五九九〇號",
+  "verified": {
+    "fixedHeadFilesIdentical": [
+      {
+        "path": "reports/research-handoffs/1989-september-original-seat-announcement.md",
+        "blob": "8c3e7a3e0f2756ecce857643a08bd8d1bab6da5f"
+      },
+      {
+        "path": "sources/history-expansion/research/1989-september-original-seat-announcement/ORIGINAL-SOURCE-INTAKE.md",
+        "blob": "daa2b3061264cab2b6283068bef230b7ba77a0b4"
+      },
+      {
+        "path": "sources/history-expansion/research/1989-september-original-seat-announcement/district-seats-and-reservations.csv",
+        "blob": "a8373e5e1fef076530bf30a120dab037729da567"
+      },
+      {
+        "path": "sources/history-expansion/research/1989-september-original-seat-announcement/evidence.json",
+        "blob": "01845751aa26e50a3971e33cb3c64a70c73c6873"
+      },
+      {
+        "path": "sources/history-expansion/research/1989-september-original-seat-announcement/original-quota-source-intake.json",
+        "blob": "a25aa38336ba71bff9859784b5ea1191bc5cf4de"
+      }
+    ],
+    "PDFSha256": "10935986a0259444f00fd20014cfd2413fa9db82146ab2e6bfcd8ee23ccb9a8a",
+    "PDFgitBlob": "902ddb4c15a8b89eda5b75a9ea13c665571bce28",
+    "rerunCommand": "python sources/history-expansion/research/1989-september-original-seat-announcement/verify_independent_replay.py",
+    "rerunResult": "19 positive quota rows match; PDF fingerprint matches; legislative group observations and blank isolated",
+    "publication": {
+      "releasePR": 1062,
+      "head": "6f4570b1f976ae042832bb159ad34bbdcb1cfc26",
+      "merge": "c680cea96e4c833392963258040949d4be5900b5",
+      "pagesRun": 50297880050,
+      "verifyLiveRun": 50297883377,
+      "actualExactFiles": 12
+    },
+    "netNewFormalData": 0
+  },
+  "remainingOutsideArchiveScope": [
+    "Do not assign group-level 5/1/1 to districts; original correction or later signed final allocation remains distinct",
+    "Kaohsiung council D4 original blank; no direct-source 0"
+  ],
+  "closureApproved": false,
+  "freezeApproved": false,
+  "note": "Independent preflight and evidence checkpoint only. For controlled closure, confirm current online dependency views and scope against latest review-cache and apply routine receipt via a subsequent protected release; no manual research closure."
+}
