@@ -695,15 +695,19 @@ test('Village east coast dated references color the actual map and keep the Hual
  assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
 });
 
-test('Tainan plains formal village table preserves independent and combined reporting without substitute geometry',{timeout:90000},async t=>{
+test('Tainan plains formal village table keeps combined results separate from dated reference geometry',{timeout:90000},async t=>{
  const p=await page(t,route('council',2026,'台南市','plains'));
  await p.waitForFunction(()=>HistoryVillages.getData()?.d.ballot==='plains'&&HistoryVillages.getData()?.units.length===468);
  const got=await p.evaluate(()=>{
-  const {units,features,shards}=HistoryVillages.getData();
-  return [units.filter(u=>u.unitType==='village').length,units.filter(u=>u.unitType==='combined').length,units.reduce((s,u)=>s+u.statistics.valid_votes,0),features.size,shards[0].mapRenderable,units.some(u=>u.nameOfficial==='三股里')];
+  const {units,features,shards,combined}=HistoryVillages.getData();
+  const joint=units.filter(u=>u.unitType==='combined');
+  return [units.filter(u=>u.unitType==='village').length,joint.length,units.reduce((s,u)=>s+u.statistics.valid_votes,0),features.size,shards[0].mapRenderable,units.some(u=>u.nameOfficial==='三股里'),joint.every(u=>!features.has(u.id)&&!combined.has(u.id))];
  });
- assert.deepEqual(got,[421,47,1898,0,false,false]);
- assert.match(await p.locator('#villageWorkspace').textContent(),/当届边界待核|没有可靠的参考地图匹配|不生成地图/);
+ assert.deepEqual(got,[421,47,1898,421,false,false,true]);
+ const note=p.locator('#villageTainan798PlainsRefScope');
+ await note.waitFor();
+ assert.match(await note.textContent(),/2026-11-26.*非投票日法定边界/);
+ assert.match(await note.textContent(),/47\s*组合报[^。]*(?:列|保留)票表/);
 });
 
 test('Kaohsiung 2026 mountain reference maps paint only checked single villages',{timeout:90000},async t=>{
