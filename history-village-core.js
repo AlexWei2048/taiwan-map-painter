@@ -319,7 +319,7 @@ function checkedDatedReference(s,scope){
   !Array.isArray(p.unitCodes)&&Object.keys(p.unitCodes).length===scope.units);
 }
 
-const central2020Reference = Object.freeze({'10005':264,'10008':237,'10014':132,'10017':157,'10018':114,'10020':84,'10007':589,'10009':386,'10010':351,'10013':434,'66000':619});
+const central2020Reference = Object.freeze({'10005':264,'10008':237,'10014':132,'10017':157,'10018':114,'10020':84,'10007':589,'10009':386,'10010':351,'10013':434,'66000':619,'10004':189,'64000':890});
 // Fixed archive variants used for identity only. Do not rewrite original names or codes.
 const central2020Aliases=Object.freeze({
  '01:10009200:0021': ['10009','10009200021','瓊埔村','𣐤埔村'],
