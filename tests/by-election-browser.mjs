@@ -1246,3 +1246,34 @@ test('Chiayi 2006 by-election colors 106 old-boundary villages without borrowing
  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
  assert.deepEqual(errors,[]);
 });
+
+test('Official Hengchun 2020 village map and table link the printed station scope', {timeout:85000}, async t=>{
+ const browser=await chromium.launch({headless:true});t.after(()=>browser.close());
+ const page=await browser.newPage({viewport:{width:390,height:850}}),errors=[];page.on('pageerror',e=>errors.push(e.message));
+ const id="by:township:2020-08-22:屏东县:恆春鎮";
+ await page.goto(base+'#/history/township/2020?nature=by-election&byContest='+encodeURIComponent(id));
+ const b=page.locator('#byElectionPrintedVillageReturns');await b.locator('summary').click();
+ const shape=b.locator('[data-reference-village="10013040001"]');await shape.waitFor();
+ assert.equal(await b.locator('[data-reference-village]').count(),17);
+ assert.equal(await b.locator('tbody tr').count(),17);
+ assert.match(await b.textContent(),/非投票日法定界线/);
+ assert.equal(await b.getByRole('link',{name:'当届辖里公告'}).count(),1);
+ await shape.press('Enter');
+ assert.match(await b.locator('[data-by-village-detail]').textContent(),/6 票.*163 票.*156 票.*83 票.*907.*416.*414/);
+ assert.deepEqual(errors,[]);
+});
+
+test('Official Kanding 2020 village map uses the assigned village, not the polling address', {timeout:85000}, async t=>{
+ const browser=await chromium.launch({headless:true});t.after(()=>browser.close());
+ const page=await browser.newPage({viewport:{width:1200,height:850}}),errors=[];page.on('pageerror',e=>errors.push(e.message));
+ const id="by:township:2020-07-11:屏东县:崁頂鄉";
+ await page.goto(base+'#/history/township/2020?nature=by-election&byContest='+encodeURIComponent(id));
+ const b=page.locator('#byElectionPrintedVillageReturns');await b.locator('summary').click();
+ const shape=b.locator('[data-reference-village="10013180002"]');await shape.waitFor();
+ assert.equal(await b.locator('[data-reference-village]').count(),8);
+ assert.equal(await b.locator('tbody tr').count(),8);
+ assert.match(await b.textContent(),/非投票日法定界线/);
+ await shape.press('Enter');
+ assert.match(await b.locator('[data-by-village-detail]').textContent(),/240 票.*258 票.*316 票.*1,940.*823.*814/);
+ assert.deepEqual(errors,[]);
+});
