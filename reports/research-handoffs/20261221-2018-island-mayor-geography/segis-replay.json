@@ -1,0 +1,723 @@
+{
+  "fixedSource": "https://github.com/ronnywang/segis-village/blob/b16f8539f984b7bfe6447f9793e062fad5af2504/history.jsonl",
+  "indexSha256": "be86ec236c3ce4f5bc327c0a56be4977f5956de54001b2034a9d33f4e6294099",
+  "scope": "June/September comparison; this is a historical reference candidate, not an official SHP or election-day legal geometry",
+  "open": [
+    "Download and verify all shortlisted geoid blobs",
+    "Confirm reusable distribution terms for converted geometries",
+    "Verify effective dates of Penghu changes and Lienchiang county report case"
+  ],
+  "exactJoinBasis": "official election print name + historic SEG is town ID + independently mapped village-code suffix",
+  "documentedEncodingAliases": [
+    {
+      "id": "10016010-031",
+      "sourceName": "?裡里",
+      "officialPrintName": "嵵裡里",
+      "formalCode": "100160100031",
+      "geoid": 87550
+    },
+    {
+      "id": "10016020-022",
+      "sourceName": "?葉村",
+      "officialPrintName": "菓葉村",
+      "formalCode": "100160200022",
+      "geoid": 88804
+    }
+  ],
+  "county": {
+    "10016": {
+      "stateCount": 96,
+      "lastGeometry": {
+        "10706": 96
+      },
+      "matched": [
+        {
+          "cecVillageCode": "100160100002",
+          "segisId": "10016010-002",
+          "geoId": 88652
+        },
+        {
+          "cecVillageCode": "100160100003",
+          "segisId": "10016010-003",
+          "geoId": 88654
+        },
+        {
+          "cecVillageCode": "100160100004",
+          "segisId": "10016010-004",
+          "geoId": 88656
+        },
+        {
+          "cecVillageCode": "100160100005",
+          "segisId": "10016010-005",
+          "geoId": 103518
+        },
+        {
+          "cecVillageCode": "100160100006",
+          "segisId": "10016010-006",
+          "geoId": 103521
+        },
+        {
+          "cecVillageCode": "100160100007",
+          "segisId": "10016010-007",
+          "geoId": 103533
+        },
+        {
+          "cecVillageCode": "100160100008",
+          "segisId": "10016010-008",
+          "geoId": 103536
+        },
+        {
+          "cecVillageCode": "100160100009",
+          "segisId": "10016010-009",
+          "geoId": 103542
+        },
+        {
+          "cecVillageCode": "100160100010",
+          "segisId": "10016010-010",
+          "geoId": 103552
+        },
+        {
+          "cecVillageCode": "100160100011",
+          "segisId": "10016010-011",
+          "geoId": 88424
+        },
+        {
+          "cecVillageCode": "100160100012",
+          "segisId": "10016010-012",
+          "geoId": 88432
+        },
+        {
+          "cecVillageCode": "100160100013",
+          "segisId": "10016010-013",
+          "geoId": 88643
+        },
+        {
+          "cecVillageCode": "100160100014",
+          "segisId": "10016010-014",
+          "geoId": 88647
+        },
+        {
+          "cecVillageCode": "100160100015",
+          "segisId": "10016010-015",
+          "geoId": 88661
+        },
+        {
+          "cecVillageCode": "100160100016",
+          "segisId": "10016010-016",
+          "geoId": 88665
+        },
+        {
+          "cecVillageCode": "100160100017",
+          "segisId": "10016010-017",
+          "geoId": 88673
+        },
+        {
+          "cecVillageCode": "100160100018",
+          "segisId": "10016010-018",
+          "geoId": 88676
+        },
+        {
+          "cecVillageCode": "100160100019",
+          "segisId": "10016010-019",
+          "geoId": 88669
+        },
+        {
+          "cecVillageCode": "100160100020",
+          "segisId": "10016010-020",
+          "geoId": 88606
+        },
+        {
+          "cecVillageCode": "100160100021",
+          "segisId": "10016010-021",
+          "geoId": 88684
+        },
+        {
+          "cecVillageCode": "100160100022",
+          "segisId": "10016010-022",
+          "geoId": 88692
+        },
+        {
+          "cecVillageCode": "100160100023",
+          "segisId": "10016010-023",
+          "geoId": 88698
+        },
+        {
+          "cecVillageCode": "100160100024",
+          "segisId": "10016010-024",
+          "geoId": 88706
+        },
+        {
+          "cecVillageCode": "100160100025",
+          "segisId": "10016010-025",
+          "geoId": 88714
+        },
+        {
+          "cecVillageCode": "100160100026",
+          "segisId": "10016010-026",
+          "geoId": 88717
+        },
+        {
+          "cecVillageCode": "100160100027",
+          "segisId": "10016010-027",
+          "geoId": 88722
+        },
+        {
+          "cecVillageCode": "100160100028",
+          "segisId": "10016010-028",
+          "geoId": 88726
+        },
+        {
+          "cecVillageCode": "100160100029",
+          "segisId": "10016010-029",
+          "geoId": 88733
+        },
+        {
+          "cecVillageCode": "100160100030",
+          "segisId": "10016010-030",
+          "geoId": 88736
+        },
+        {
+          "cecVillageCode": "100160100032",
+          "segisId": "10016010-032",
+          "geoId": 87553
+        },
+        {
+          "cecVillageCode": "100160100033",
+          "segisId": "10016010-033",
+          "geoId": 88738
+        },
+        {
+          "cecVillageCode": "100160100034",
+          "segisId": "10016010-034",
+          "geoId": 88743
+        },
+        {
+          "cecVillageCode": "100160200001",
+          "segisId": "10016020-001",
+          "geoId": 88745
+        },
+        {
+          "cecVillageCode": "100160200002",
+          "segisId": "10016020-002",
+          "geoId": 88747
+        },
+        {
+          "cecVillageCode": "100160200003",
+          "segisId": "10016020-003",
+          "geoId": 102549
+        },
+        {
+          "cecVillageCode": "100160200004",
+          "segisId": "10016020-004",
+          "geoId": 88751
+        },
+        {
+          "cecVillageCode": "100160200005",
+          "segisId": "10016020-005",
+          "geoId": 88695
+        },
+        {
+          "cecVillageCode": "100160200006",
+          "segisId": "10016020-006",
+          "geoId": 88754
+        },
+        {
+          "cecVillageCode": "100160200007",
+          "segisId": "10016020-007",
+          "geoId": 102553
+        },
+        {
+          "cecVillageCode": "100160200008",
+          "segisId": "10016020-008",
+          "geoId": 88759
+        },
+        {
+          "cecVillageCode": "100160200009",
+          "segisId": "10016020-009",
+          "geoId": 88763
+        },
+        {
+          "cecVillageCode": "100160200010",
+          "segisId": "10016020-010",
+          "geoId": 88765
+        },
+        {
+          "cecVillageCode": "100160200011",
+          "segisId": "10016020-011",
+          "geoId": 88730
+        },
+        {
+          "cecVillageCode": "100160200012",
+          "segisId": "10016020-012",
+          "geoId": 88756
+        },
+        {
+          "cecVillageCode": "100160200013",
+          "segisId": "10016020-013",
+          "geoId": 103508
+        },
+        {
+          "cecVillageCode": "100160200014",
+          "segisId": "10016020-014",
+          "geoId": 88769
+        },
+        {
+          "cecVillageCode": "100160200015",
+          "segisId": "10016020-015",
+          "geoId": 88771
+        },
+        {
+          "cecVillageCode": "100160200016",
+          "segisId": "10016020-016",
+          "geoId": 88777
+        },
+        {
+          "cecVillageCode": "100160200017",
+          "segisId": "10016020-017",
+          "geoId": 88781
+        },
+        {
+          "cecVillageCode": "100160200018",
+          "segisId": "10016020-018",
+          "geoId": 88787
+        },
+        {
+          "cecVillageCode": "100160200019",
+          "segisId": "10016020-019",
+          "geoId": 88790
+        },
+        {
+          "cecVillageCode": "100160200020",
+          "segisId": "10016020-020",
+          "geoId": 88795
+        },
+        {
+          "cecVillageCode": "100160200021",
+          "segisId": "10016020-021",
+          "geoId": 88797
+        },
+        {
+          "cecVillageCode": "100160300001",
+          "segisId": "10016030-001",
+          "geoId": 88815
+        },
+        {
+          "cecVillageCode": "100160300002",
+          "segisId": "10016030-002",
+          "geoId": 88819
+        },
+        {
+          "cecVillageCode": "100160300003",
+          "segisId": "10016030-003",
+          "geoId": 88784
+        },
+        {
+          "cecVillageCode": "100160300004",
+          "segisId": "10016030-004",
+          "geoId": 88792
+        },
+        {
+          "cecVillageCode": "100160300005",
+          "segisId": "10016030-005",
+          "geoId": 88808
+        },
+        {
+          "cecVillageCode": "100160300006",
+          "segisId": "10016030-006",
+          "geoId": 88812
+        },
+        {
+          "cecVillageCode": "100160300007",
+          "segisId": "10016030-007",
+          "geoId": 88453
+        },
+        {
+          "cecVillageCode": "100160300008",
+          "segisId": "10016030-008",
+          "geoId": 88457
+        },
+        {
+          "cecVillageCode": "100160300009",
+          "segisId": "10016030-009",
+          "geoId": 88827
+        },
+        {
+          "cecVillageCode": "100160300010",
+          "segisId": "10016030-010",
+          "geoId": 88834
+        },
+        {
+          "cecVillageCode": "100160300011",
+          "segisId": "10016030-011",
+          "geoId": 102560
+        },
+        {
+          "cecVillageCode": "100160300012",
+          "segisId": "10016030-012",
+          "geoId": 88836
+        },
+        {
+          "cecVillageCode": "100160300013",
+          "segisId": "10016030-013",
+          "geoId": 88838
+        },
+        {
+          "cecVillageCode": "100160300014",
+          "segisId": "10016030-014",
+          "geoId": 88844
+        },
+        {
+          "cecVillageCode": "100160300015",
+          "segisId": "10016030-015",
+          "geoId": 88846
+        },
+        {
+          "cecVillageCode": "100160400001",
+          "segisId": "10016040-001",
+          "geoId": 88848
+        },
+        {
+          "cecVillageCode": "100160400002",
+          "segisId": "10016040-002",
+          "geoId": 102563
+        },
+        {
+          "cecVillageCode": "100160400003",
+          "segisId": "10016040-003",
+          "geoId": 88850
+        },
+        {
+          "cecVillageCode": "100160400004",
+          "segisId": "10016040-004",
+          "geoId": 102572
+        },
+        {
+          "cecVillageCode": "100160400005",
+          "segisId": "10016040-005",
+          "geoId": 88855
+        },
+        {
+          "cecVillageCode": "100160400006",
+          "segisId": "10016040-006",
+          "geoId": 88863
+        },
+        {
+          "cecVillageCode": "100160400007",
+          "segisId": "10016040-007",
+          "geoId": 88868
+        },
+        {
+          "cecVillageCode": "100160400008",
+          "segisId": "10016040-008",
+          "geoId": 102575
+        },
+        {
+          "cecVillageCode": "100160400009",
+          "segisId": "10016040-009",
+          "geoId": 88875
+        },
+        {
+          "cecVillageCode": "100160400010",
+          "segisId": "10016040-010",
+          "geoId": 88880
+        },
+        {
+          "cecVillageCode": "100160400011",
+          "segisId": "10016040-011",
+          "geoId": 88882
+        },
+        {
+          "cecVillageCode": "100160500001",
+          "segisId": "10016050-001",
+          "geoId": 88885
+        },
+        {
+          "cecVillageCode": "100160500002",
+          "segisId": "10016050-002",
+          "geoId": 88888
+        },
+        {
+          "cecVillageCode": "100160500003",
+          "segisId": "10016050-003",
+          "geoId": 88891
+        },
+        {
+          "cecVillageCode": "100160500004",
+          "segisId": "10016050-004",
+          "geoId": 88894
+        },
+        {
+          "cecVillageCode": "100160500005",
+          "segisId": "10016050-005",
+          "geoId": 88896
+        },
+        {
+          "cecVillageCode": "100160500006",
+          "segisId": "10016050-006",
+          "geoId": 88898
+        },
+        {
+          "cecVillageCode": "100160500007",
+          "segisId": "10016050-007",
+          "geoId": 88900
+        },
+        {
+          "cecVillageCode": "100160500008",
+          "segisId": "10016050-008",
+          "geoId": 88902
+        },
+        {
+          "cecVillageCode": "100160500009",
+          "segisId": "10016050-009",
+          "geoId": 88904
+        },
+        {
+          "cecVillageCode": "100160600001",
+          "segisId": "10016060-001",
+          "geoId": 88912
+        },
+        {
+          "cecVillageCode": "100160600002",
+          "segisId": "10016060-002",
+          "geoId": 88914
+        },
+        {
+          "cecVillageCode": "100160600003",
+          "segisId": "10016060-003",
+          "geoId": 88918
+        },
+        {
+          "cecVillageCode": "100160600004",
+          "segisId": "10016060-004",
+          "geoId": 88922
+        },
+        {
+          "cecVillageCode": "100160600005",
+          "segisId": "10016060-005",
+          "geoId": 88927
+        },
+        {
+          "cecVillageCode": "100160600006",
+          "segisId": "10016060-006",
+          "geoId": 88938
+        }
+      ],
+      "unmatched": [
+        [
+          "馬公市",
+          "嵵裡里",
+          "10016010",
+          0
+        ],
+        [
+          "湖西鄉",
+          "菓葉村",
+          "10016020",
+          0
+        ]
+      ]
+    },
+    "09020": {
+      "stateCount": 37,
+      "lastGeometry": {
+        "10706": 37
+      },
+      "matched": [
+        {
+          "cecVillageCode": "090200100001",
+          "segisId": "09020010-001",
+          "geoId": 88832
+        },
+        {
+          "cecVillageCode": "090200100003",
+          "segisId": "09020010-003",
+          "geoId": 88449
+        },
+        {
+          "cecVillageCode": "090200100002",
+          "segisId": "09020010-002",
+          "geoId": 88860
+        },
+        {
+          "cecVillageCode": "090200100004",
+          "segisId": "09020010-004",
+          "geoId": 88871
+        },
+        {
+          "cecVillageCode": "090200100008",
+          "segisId": "09020010-008",
+          "geoId": 103502
+        },
+        {
+          "cecVillageCode": "090200100006",
+          "segisId": "09020010-006",
+          "geoId": 87540
+        },
+        {
+          "cecVillageCode": "090200100005",
+          "segisId": "09020010-005",
+          "geoId": 87538
+        },
+        {
+          "cecVillageCode": "090200100007",
+          "segisId": "09020010-007",
+          "geoId": 103499
+        },
+        {
+          "cecVillageCode": "090200400001",
+          "segisId": "09020040-001",
+          "geoId": 88531
+        },
+        {
+          "cecVillageCode": "090200400002",
+          "segisId": "09020040-002",
+          "geoId": 88542
+        },
+        {
+          "cecVillageCode": "090200400004",
+          "segisId": "09020040-004",
+          "geoId": 88553
+        },
+        {
+          "cecVillageCode": "090200400005",
+          "segisId": "09020040-005",
+          "geoId": 88567
+        },
+        {
+          "cecVillageCode": "090200400006",
+          "segisId": "09020040-006",
+          "geoId": 88572
+        },
+        {
+          "cecVillageCode": "090200400003",
+          "segisId": "09020040-003",
+          "geoId": 88487
+        },
+        {
+          "cecVillageCode": "090200500004",
+          "segisId": "09020050-004",
+          "geoId": 88583
+        },
+        {
+          "cecVillageCode": "090200500005",
+          "segisId": "09020050-005",
+          "geoId": 88556
+        },
+        {
+          "cecVillageCode": "090200500003",
+          "segisId": "09020050-003",
+          "geoId": 88580
+        },
+        {
+          "cecVillageCode": "090200500002",
+          "segisId": "09020050-002",
+          "geoId": 88577
+        },
+        {
+          "cecVillageCode": "090200500001",
+          "segisId": "09020050-001",
+          "geoId": 88575
+        },
+        {
+          "cecVillageCode": "090200600001",
+          "segisId": "09020060-001",
+          "geoId": 88558
+        },
+        {
+          "cecVillageCode": "090200600002",
+          "segisId": "09020060-002",
+          "geoId": 103507
+        },
+        {
+          "cecVillageCode": "090200300001",
+          "segisId": "09020030-001",
+          "geoId": 88468
+        },
+        {
+          "cecVillageCode": "090200300002",
+          "segisId": "09020030-002",
+          "geoId": 88519
+        },
+        {
+          "cecVillageCode": "090200300007",
+          "segisId": "09020030-007",
+          "geoId": 88483
+        },
+        {
+          "cecVillageCode": "090200300008",
+          "segisId": "09020030-008",
+          "geoId": 88549
+        },
+        {
+          "cecVillageCode": "090200300004",
+          "segisId": "09020030-004",
+          "geoId": 88529
+        },
+        {
+          "cecVillageCode": "090200300006",
+          "segisId": "09020030-006",
+          "geoId": 88479
+        },
+        {
+          "cecVillageCode": "090200300003",
+          "segisId": "09020030-003",
+          "geoId": 88525
+        },
+        {
+          "cecVillageCode": "090200300005",
+          "segisId": "09020030-005",
+          "geoId": 88538
+        },
+        {
+          "cecVillageCode": "090200200001",
+          "segisId": "09020020-001",
+          "geoId": 103527
+        },
+        {
+          "cecVillageCode": "090200200005",
+          "segisId": "09020020-005",
+          "geoId": 88498
+        },
+        {
+          "cecVillageCode": "090200200008",
+          "segisId": "09020020-008",
+          "geoId": 88508
+        },
+        {
+          "cecVillageCode": "090200200006",
+          "segisId": "09020020-006",
+          "geoId": 88503
+        },
+        {
+          "cecVillageCode": "090200200007",
+          "segisId": "09020020-007",
+          "geoId": 88506
+        },
+        {
+          "cecVillageCode": "090200200002",
+          "segisId": "09020020-002",
+          "geoId": 88465
+        },
+        {
+          "cecVillageCode": "090200200003",
+          "segisId": "09020020-003",
+          "geoId": 88477
+        },
+        {
+          "cecVillageCode": "090200200004",
+          "segisId": "09020020-004",
+          "geoId": 88492
+        }
+      ],
+      "unmatched": []
+    },
+    "09007": {
+      "stateCount": 22,
+      "lastGeometry": {
+        "10706": 22
+      },
+      "matched": [],
+      "unmatched": []
+    }
+  }
+}
