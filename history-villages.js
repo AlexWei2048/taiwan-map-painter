@@ -238,6 +238,11 @@ function drawContent(){if(!host||!context||!document.body.classList.contains('vi
   const scope=note('彰化县少数民族议员：村里结果仅显示已核实的平地192里和山地265里，不代表全县或选区总票。着色仅用 2026-11-26 参考图资，非投票日法定边界；合报及未核范围不分摊。');
   scope.id='villageChanghua783Scope';host.append(scope);
  }
+ const yunlin873=[...(loaded.shards||[]),...(loaded.panels||[]).flatMap(p=>p.data?.shards||[])].some(s=>s.coverageScope==='yl873_'+s.ballot+'_verified_partial_villages');
+ if(yunlin873){
+  const scope=note('云林县少数民族议员：仅显示已核实的平地162个和山地139个村里统计单元，不代表全县或选区总票。地图采用2026-11-26参考图资（非投票日法定边界）；合报与待核范围不拆分、不着色。');
+  scope.id='villageYunlin873Scope';host.append(scope);
+ }
  const yilan807=[...(loaded.shards||[]),...(loaded.panels||[]).flatMap(p=>p.data?.shards||[])].some(s=>s.coverageScope==='yl807_'+s.ballot+'_verified_partial_villages');
  if(yilan807){
   const scope=note('宜兰县少数民族议员：仅显示已核实的平地 123 个、山地 109 个单村统计单元，并非县或选区总票。地图用 2026-11-26 参考图资，不是投票日法定边界；合报及待核范围不分摊。');
