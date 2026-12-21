@@ -1,0 +1,42 @@
+{
+  "008": {
+    "source": "https://web.cec.gov.tw/ntec/article/52386",
+    "pdf": "https://web.cec.gov.tw/api/file/237347d3-8c53-4ca9-92b9-ca26db291fe8.pdf",
+    "pdfSha256": "e5462eebc0b235a23466a2080a924bb1ea07b9d6c91ccf003271547b20ba2534",
+    "scopeField": "所屬村里 (not station-address text)",
+    "expectedStations": 488,
+    "parsedStations": 488,
+    "exactTownAndVillageStations": 488,
+    "verifiedVillages": 262,
+    "missingParsedStations": [],
+    "additionalParsedStations": [],
+    "differences": {}
+  },
+  "005": {
+    "source": "https://web.cec.gov.tw/mlec/article/25266",
+    "pdf": "https://web.cec.gov.tw/api/file/2320cf8b-a5cc-4600-9a31-9fea75f53a55.pdf",
+    "pdfSha256": "ccf626bc01073956560f62c28d9edce5b4c25da2d9df2fd6371de9faec20914b",
+    "scopeField": "所屬村里 (not station-address text)",
+    "expectedStations": 470,
+    "parsedStations": 470,
+    "exactTownAndVillageStations": 469,
+    "verifiedVillages": 275,
+    "missingParsedStations": [],
+    "additionalParsedStations": [],
+    "differences": {
+      "135": {
+        "pdf": [
+          5,
+          "三義鄉",
+          [
+            "雙潭村"
+          ]
+        ],
+        "archive": [
+          "三義鄉",
+          "双潭村"
+        ]
+      }
+    }
+  }
+}
