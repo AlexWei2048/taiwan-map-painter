@@ -99,5 +99,6 @@
   ],
   "closureApproved": false,
   "freezeApproved": false,
-  "note": "Archive-scope evidence checkpoint. #1062 deployment was byte-verified and all pinned dependencies stay byte-identical in current production main. Rebind in review-cache under a subsequent protected release and use the routine dispatcher; no current manual research closure."
+  "note": "Source-archive reuse only. The current pr_review_cache.build_plan requires scope=data for closure preflight. #1062 releaseScope is source_archive_only; do not reclassify to data or bypass dispatcher. A research_archive verified receipt may record reusable review; leave automatic closure blocked.",
+  "controlledClosureReason": "research_archive_scope_not_a_data_release; closedByDispatcher not applicable with current rule"
 }
