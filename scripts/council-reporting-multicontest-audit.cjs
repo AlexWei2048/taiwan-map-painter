@@ -30,6 +30,7 @@ function audit(read,old){
  assert.equal(m.heldRows,0);
  const controls=read(m.control.file);assert.equal(controls.grain,'raw_source_audit_control_not_new_precinct_returns');assert.deepEqual(controls.sourceArchive,m.sourceArchive);assert.equal(controls.contests.length,19);
  const raw=new Map(),scope=new Map(),mapped=new Map(),source=new Map(),seenGroups=new Set(),seenStations=new Set(),output={};
+ const hsinchuLinked=new Map();
  let nrows=0;
  for(const c of controls.contests){
   const k=c.countyCode+':'+c.ballot, spec=SPECS[k];assert.ok(spec&&!source.has(c.contestId));assert.ok(!old.groups[k]);source.set(c.contestId,c);
@@ -64,9 +65,24 @@ function audit(read,old){
   }
   const yilan=c.countyCode==='10002'&&county.length===1;
   if(yilan){const intake=require('./council-reporting-yilan-807-intake-audit.cjs');assert.equal(county[0].file,intake.dataFile(c.ballot));intake.audit(read,read(county[0].file),history);}
-  const candidateHsinchu=c.countyCode==='10004'&&c.ballot==='mountain';
+  const candidateHsinchu=c.countyCode==='10004'&&county.length===1;
   assert.equal(county.length,Number(c.countyCode==='10008'||candidateHsinchu||candidateTaitung||yilan));
-  if(candidateHsinchu){const intake=require('./council-reporting-hsinchu-777-intake-audit.cjs');assert.equal(county[0].file,intake.dataFile);intake.audit(read,read(county[0].file),history);}
+  if(candidateHsinchu){
+   assert.equal(county[0].file,'assets/village-elections/2026-council-'+c.ballot+'/10004.json');
+   const shard=read(county[0].file);
+   if(shard.coverageScope==='hc811_'+c.ballot+'_verified_partial_villages'){
+    if(!hsinchuLinked.has(k)){
+     require('./council-reporting-hsinchu-811-amendment-intake.cjs').audit(read,shard,history);
+     const proof=read('sources/villages/2026-hsinchu-indigenous-amendment-811/xinpu-replayed-villages.json');
+     const rows=proof.rows.filter(x=>x.ballot===c.ballot);
+     assert.equal(rows.length,2);
+     hsinchuLinked.set(k,new Map(rows.map(x=>[x.archiveKey,x])));
+    }
+   }else{
+    assert.equal(c.ballot,'mountain');
+    require('./council-reporting-hsinchu-777-intake-audit.cjs').audit(read,shard,history);
+   }
+  }
   mapped.set(k,county.length?read(county[0].file).units:[]);
  }
  assert.equal(nrows,3320);assert.equal(m.control.stationRows,nrows);
@@ -104,6 +120,19 @@ function audit(read,old){
    assert.ok(v.length<=1&&!held);
    if(v.length){assert.deepEqual(u.originalMembers,[v[0].nameOfficial]);assert.deepEqual(v[0].statistics,u.statisticsAfter);assert.deepEqual(Object.fromEntries(v[0].votes),u.candidateVotesControlOnly);}
    for(const row of overlaps)assert.ok(!(row.stationIds||[]).some(id=>stationIds.has(String(id).padStart(4,'0'))),'Yilan cannot infer poll mapping');
+  }else if(hsinchuLinked.get(k)?.has(u.reportingKey)){
+   const p=hsinchuLinked.get(k).get(u.reportingKey);
+   assert.ok(!held);
+   assert.equal(overlaps.length,1,'only the fixed Xinpu original scope may overlap');
+   const v=overlaps[0];
+   assert.deepEqual([u.contestId,u.townOfficial,u.originalMembers],[p.contestId,p.town,[p.village]]);
+   assert.equal(v.nameOfficial,p.village);
+   assert.equal(v.sourceId,'hc811-xinpu-verified-scope');
+   const stations=Object.keys(p.stationNeighborhoods);
+   assert.deepEqual(sorted(v.stationIds),sorted(stations));
+   assert.deepEqual(sorted(stationIds),sorted([...stations,...(p.sameVillageTransfer?[p.sameVillageTransfer.from]:[])]));
+   assert.deepEqual(u.statisticsAfter,v.statistics);
+   assert.deepEqual(u.candidateVotesControlOnly,Object.fromEntries(v.votes));
   }else assert.equal(overlaps.length>0,held,'mapped scope overlap');
   return {counts:{rows:1,statisticsFields:4,stationRows:selected.size,controls:vt.size,zero:+(u.statisticsAfter.registered_voters===0),combined:+(u.originalMembers.length>1),noPriorPartial:1,samePriorPartial:0},adopted};
  }
@@ -115,6 +144,10 @@ function audit(read,old){
   const count={};let adopted=0;
   for(const u of data.units){const a=unit(u,k);combine(count,a.counts);adopted+=Number(a.adopted);}
   if(f.countyCode==='10014'&&mapped.get(k).length)assert.equal(adopted,mapped.get(k).length);
+  if(hsinchuLinked.has(k)){
+   const keys=new Set(data.units.map(u=>u.reportingKey));
+   for(const proofKey of hsinchuLinked.get(k).keys())assert.ok(keys.has(proofKey),'missing fixed Xinpu archival witness');
+  }
   assert.deepEqual(count,f.counts);output[k]={file:f.file,...count,...(adopted?{adoptedIntoVillage:adopted}:{})};combine(totals,count);
  }
  for(const [k,s] of Object.entries(SPECS))assert.equal(output[k].rows,s[1]);

@@ -14,9 +14,10 @@ test('Multi-contest reporting groups preserve original grain, dependencies and o
  const added=index.regular.filter(x=>x.year===2026&&x.office==='council'&&['10008','10004','10002','10014'].includes(x.countyCode)&&['plains','mountain'].includes(x.ballot));
  assert.equal(added.length,8);assert.ok(added.every(x=>x.reportingUnitsFile&&x.state==='partial'));
  assert.ok(added.filter(x=>x.countyCode==='10008').every(x=>x.file&&x.status.statistics==='partial'));
- const hsinchu=added.find(x=>x.countyCode==='10004'&&x.ballot==='mountain');
- assert.deepEqual([hsinchu.file,hsinchu.units,hsinchu.cells,hsinchu.status.statistics,hsinchu.reportingArchiveRowsIncludedInFormal,hsinchu.matched,hsinchu.exactBoundaries],['assets/village-elections/2026-council-mountain/10004.json',10,42,'partial_verified',0,10,0]);
- assert.ok(added.filter(x=>x.countyCode==='10004'&&x!==hsinchu).every(x=>!x.file&&x.status.statistics==='partial_verified'));
+ for(const [ballot,units,cells,archiveOnly] of [['plains',5,10,184],['mountain',20,78,170]]){
+  const h=added.find(x=>x.countyCode==='10004'&&x.ballot===ballot);
+  assert.deepEqual([h.file,h.units,h.cells,h.status.statistics,h.reportingArchiveRowsIncludedInFormal,h.reportingArchiveOnlyRows,h.matched,h.exactBoundaries],['assets/village-elections/2026-council-'+ballot+'/10004.json',units,cells,'partial_verified',2,archiveOnly,units,0]);
+ }
  for(const [b,units,cells,matches,left] of [['plains',123,123,111,79],['mountain',109,218,95,99]]){
   const y=added.find(x=>x.countyCode==='10002'&&x.ballot===b);
   assert.deepEqual([y.file,y.units,y.cells,y.matched,y.exactBoundaries,y.status.statistics,y.reportingArchiveOnlyRows,y.reportingArchiveRowsIncludedInFormal,y.reportingArchiveStatisticsAlreadyPublished],['assets/village-elections/2026-council-'+b+'/10002.json',units,cells,matches,0,'partial_verified',left,units,4*units]);
@@ -35,4 +36,9 @@ test('Reject incomplete printed groups, false legal assignment, duplicated conte
  for(const [target,mutate] of [['assets/village-elections/2026-council-plains/10014.json',x=>x.units[0].sourceReportingKey='bad'],[file,x=>x.units[0].stationEvidence.pop()],[file,x=>x.units[0].unitId='fabricated'],[control,x=>x.contests[1]=x.contests[0]],[file,x=>x.units[0].statisticsAfter.valid_votes++]]){
   assert.throws(()=>audit(p=>{const o=read(p);if(p===target)mutate(o);return o},prior));
  }
+});
+
+test('reject a same-name Xinpu association that lacks the approved station partition',()=>{
+ const target='assets/village-elections/2026-council-plains/10004.json';
+ assert.throws(()=>audit(p=>{const o=read(p);if(p===target)o.units.find(u=>u.nameOfficial==='文山里').stationIds[0]='0250';return o},prior));
 });
