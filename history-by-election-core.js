@@ -395,6 +395,7 @@
  // Election and source version are explicit; no name-only reuse across contests.
  const villageReferenceCases=Object.freeze({
   "by:legislative:2019-01-27:台中市:5": Object.freeze({"date":"2019-01-27","office":"legislative","ballot":"regional","county":"66000","version":"2019 年 11 月 21 日版","count":78,"scopeTowns":{"北屯區":["66000080",42],"北區":["66000050",36]},"bindOfficialVillageCode":true,"returns":"assets/historical-by-election-returns/2019-01-27-taichung-d5-verified-village-results.json","file":"assets/by-election-village-reference/2019-11-21/66000-taichung-d5.json","sha256":"eaee9cbc61b3e193df99dbfe45f2d276cc2f4ea3c06c213e6c37d17ffa7e7e8b"}),
+  "by:mayor:2020-08-15:高雄市:all": Object.freeze({"date":"2020-08-15","office":"mayor","ballot":"regional","county":"64000","version":"2019 年 11 月 21 日版","count":98,"returnCount":99,"scopeTowns":{"旗山區":["64000300",21],"美濃區":["64000310",19],"六龜區":["64000320",12],"甲仙區":["64000330",7],"杉林區":["64000340",7],"內門區":["64000350",18],"茂林區":["64000360",3],"桃源區":["64000370",8],"那瑪夏區":["64000380",3]},"bindOfficialVillageCode":true,"partialCoverage":true,"returnPublicationStatus":"official-printed-form4-partial-village-results","tableOnlyVillages":[["杉林區","月眉里","64000340006"]],"returns":"assets/historical-by-election-returns/2020-08-15-kaohsiung-village-partial.json","file":"assets/by-election-village-reference/2019-11-21/64000-kaohsiung-2020-mayor.json","sha256":"f77dbfcfae3bde95d25709f98ee50facdaaba8206844f937bccc3e88f7b3005c","sourceLabel":"内政部村里界图（历史参考）","sourceUrl":"https://data.gov.tw/dataset/7438"}),
   "by:township:2023-10-21:桃園市:復興區": Object.freeze({"date":"2023-10-21","office":"township","ballot":"regional","county":"68000","version":"2023 年 9 月 28 日版","count":10,"scopeTowns":{"復興區":["68000130",10]},"bindOfficialVillageCode":true,"returns":"assets/historical-by-election-returns/2023-10-21-fuxing-village-results.json","file":"assets/by-election-village-reference/2023-09-28/68000-fuxing-local.json","sha256":"4489625a1cbf69ec363d2aa6c7272f8d9d972b58e42af57bfdd3f98dd3fa48cd"}),
   "by:township:2023-06-18:花蓮县:富里鄉": Object.freeze({"date":"2023-06-18","office":"township","ballot":"regional","county":"10015","version":"2022 年 11 月 18 日版","count":13,"scopeTowns":{"富里鄉":["10015100",13]},"bindOfficialVillageCode":true,"returns":"assets/historical-by-election-returns/2023-06-18-fuli-verified-village-results.json","file":"assets/by-election-village-reference/2022-11-18/10015-fuli-local.json","sha256":"f33c50cc1aa8c8937f6b1ca07d72754ca4cdef4bdab098c1588e97bbbe68afd4"}),
   "by:township:2023-08-05:彰化县:北斗鎮": Object.freeze({"date":"2023-08-05","office":"township","ballot":"regional","county":"10007","version":"2022 年 11 月 18 日版","count":15,"scopeTowns":{"北斗鎮":["10007190",15]},"bindOfficialVillageCode":true,"returns":"assets/historical-by-election-returns/2023-08-05-beidou-verified-village-results.json","file":"assets/by-election-village-reference/2022-11-18/10007-beidou-local.json","sha256":"fb941da4cc05c6218ec7351bdc7a8ee3fa7d123729706896f7a4059a105f0632"}),
@@ -453,7 +454,7 @@
  function villageReferenceRows(data,features){
   const m=villageReference(data?.contestId);
   if(!m||data.date!==m.date||data.office!==(m.office||'legislative')||data.nature!=='by-election'||data.ballot!==(m.ballot||'regional')||data.mapRenderable!==false||
-   ((m.combinedOnlyTown||m.uncoloredTowns||m.withheldVillages||m.withheldSourceRows)&&data.publicationStatus!=='official-form8-partial-village-results')||
+   ((m.combinedOnlyTown||m.uncoloredTowns||m.withheldVillages||m.tableOnlyVillages||m.withheldSourceRows)&&data.publicationStatus!==(m.returnPublicationStatus||'official-form8-partial-village-results'))||
    !Array.isArray(data.units)||data.units.length!==(m.returnCount??m.count)||!Array.isArray(features)||features.length!==m.count||!Array.isArray(data.ballotOrder)||!data.ballotOrder.length)return null;
   const key=(town,village)=>typeof town==='string'&&town&&typeof village==='string'&&village?town.replaceAll('臺','台')+'|'+village.replaceAll('臺','台'):null;
   if(m.uncoloredTowns&&(!Array.isArray(data.groupEvidence?.heldTowns)||data.groupEvidence.heldTowns.length!==m.uncoloredTowns.length||new Set(data.groupEvidence.heldTowns).size!==m.uncoloredTowns.length||m.uncoloredTowns.some(t=>!data.groupEvidence.heldTowns.includes(t))))return null;
@@ -465,9 +466,10 @@
   const counts=new Map();
   const byKey=new Map(),ids=new Set(),combinedOnlyKeys=new Set((m.combinedOnlyVillages||[]).map(n=>key(m.combinedOnlyTown,n)));
   const withheldKeys=new Set((m.withheldVillages||[]).map(([t,n])=>key(t,n))),withheldIds=new Set((m.withheldVillages||[]).map(x=>x[2]));
+  const tableOnly=new Map((m.tableOnlyVillages||[]).map(([t,n,id])=>[key(t,n),id]));
   for(const f of features){
    const k=key(f?.town,f?.nameOfficial);
-   if(!k||byKey.has(k)||(m.scopeTowns&&(!Object.hasOwn(m.scopeTowns,f.town)||m.scopeTowns[f.town][0]!==f.townId))||combinedOnlyKeys.has(k)||withheldKeys.has(k)||withheldIds.has(f?.id)||m.combinedOnlyIds?.includes(f?.id)||typeof f.id!=='string'||!f.id.startsWith(m.county)||!/^[0-9]{11}$/.test(f.id)||ids.has(f.id)||f.townId!==f.id.slice(0,8)||
+   if(!k||byKey.has(k)||(m.scopeTowns&&(!Object.hasOwn(m.scopeTowns,f.town)||m.scopeTowns[f.town][0]!==f.townId))||combinedOnlyKeys.has(k)||withheldKeys.has(k)||withheldIds.has(f?.id)||tableOnly.has(k)||m.tableOnlyVillages?.some(x=>x[2]===f?.id)||m.combinedOnlyIds?.includes(f?.id)||typeof f.id!=='string'||!f.id.startsWith(m.county)||!/^[0-9]{11}$/.test(f.id)||ids.has(f.id)||f.townId!==f.id.slice(0,8)||
     !Array.isArray(f.box)||f.box.length!==4||!f.box.every(Number.isFinite)||f.box[2]<=f.box[0]||f.box[3]<=f.box[1]||typeof f.d!=='string'||!/^M[MLZ0-9.,\-]+Z$/.test(f.d))return null;
    byKey.set(k,f);ids.add(f.id);counts.set(f.town,(counts.get(f.town)||0)+1);
   }
@@ -478,6 +480,7 @@
    if(!k||unitsSeen.has(k)||combinedOnlyKeys.has(k)||withheldKeys.has(k)||(excludedStations&&(!Array.isArray(unit.originalRowReferences)||unit.originalRowReferences.some(r=>excludedStations.includes(r?.id))))||!Array.isArray(vv)||vv.length!==data.ballotOrder.length||!vv.every(isCount)||!tt||![tt.electorate,tt.ballots,tt.valid,tt.invalid].every(isCount)||vv.reduce((x,y)=>x+y,0)!==tt.valid||tt.valid+tt.invalid!==tt.ballots||tt.ballots>tt.electorate)return null;
    unitsSeen.add(k);
    if(m.withheldTown&&unit.townNameAsPrinted===m.withheldTown){if(shape)return null;withheld++;continue;}
+   if(tableOnly.has(k)){if(shape||unit.villageOfficialCode!==tableOnly.get(k))return null;withheld++;continue;}
    if(!shape||((m.withheldSourceRows||m.bindOfficialVillageCode)&&unit.villageOfficialCode!==shape.id))return null;
    byKey.delete(k);
    const max=Math.max(...vv);

@@ -100,6 +100,7 @@
   Object.assign(options,{"by:council:2008-04-12:澎湖县:3":{"file":"assets/historical-by-election-returns/2008-04-12-baisha-verified-village-results.json","count":15,"office":"council","ballot":"regional"},"by:township:2024-07-27:屏东县:長治鄉":{"file":"assets/historical-by-election-returns/2024-07-27-changzhi-verified-village-results.json","count":16,"office":"township","ballot":"regional"},"by:township:2024-04-13:苗栗县:苗栗市":{"file":"assets/historical-by-election-returns/2024-04-13-miaoli-verified-village-results.json","count":28,"office":"township","ballot":"regional"},"by:township:2024-04-13:云林县:虎尾鎮":{"file":"assets/historical-by-election-returns/2024-04-13-huwei-verified-village-results.json","count":29,"office":"township","ballot":"regional"}});
   Object.assign(options,{"by:council:2024-04-13:宜兰县:4":{"file":"assets/historical-by-election-returns/2024-04-13-yilan-council-verified-village-results.json","count":16,"office":"council","ballot":"regional"},"by:council:2024-06-01:新竹县:7":{"file":"assets/historical-by-election-returns/2024-06-01-hsinchu-council-verified-village-results.json","count":12,"office":"council","ballot":"regional"}});
   Object.assign(options,{"by:council:2024-04-13:台中市:15":{"file":"assets/historical-by-election-returns/2024-04-13-taichung-verified-village-results.json","count":2,"office":"council","ballot":"plains","partial":true},"by:township:2024-04-13:云林县:麥寮鄉":{"file":"assets/historical-by-election-returns/2024-04-13-mailiao-verified-village-results.json","count":13,"office":"township","ballot":"regional"},"by:township:2025-01-18:南投县:草屯鎮":{"file":"assets/historical-by-election-returns/2025-01-18-caotun-verified-village-results.json","count":27,"office":"township","ballot":"regional"}});
+  Object.assign(options,{"by:mayor:2020-08-15:高雄市:all":{"file":"assets/historical-by-election-returns/2020-08-15-kaohsiung-village-partial.json","count":99,"office":"mayor","ballot":"regional","partial":true,"publicationStatus":"official-printed-form4-partial-village-results"}});
   Object.assign(options,{"by:township:2023-10-21:桃園市:復興區":{"file":"assets/historical-by-election-returns/2023-10-21-fuxing-village-results.json","count":10,"office":"township","ballot":"regional"}});
   Object.assign(options,{"by:township:2023-08-05:彰化县:北斗鎮":{"file":"assets/historical-by-election-returns/2023-08-05-beidou-verified-village-results.json","count":15,"office":"township","ballot":"regional"},"by:township:2023-06-18:花蓮县:富里鄉":{"file":"assets/historical-by-election-returns/2023-06-18-fuli-verified-village-results.json","count":13,"office":"township","ballot":"regional"},"by:township:2025-01-11:屏东县:新埤鄉":{"file":"assets/historical-by-election-returns/2025-01-11-xinpi-verified-village-results.json","count":7,"office":"township","ballot":"regional"}});
   Object.assign(options,{"by:legislative:2019-01-27:台中市:5":{"file":"assets/historical-by-election-returns/2019-01-27-taichung-d5-verified-village-results.json","count":78,"office":"legislative","ballot":"regional"}});
@@ -117,7 +118,7 @@
     const data=await res.json();
     if(data.contestId!==contest.id||data.date!==contest.date||data.mapRenderable!==false||
        (proof.office&&(contest.office!==proof.office||contest.electorate!==proof.ballot||data.office!==proof.office||data.ballot!==proof.ballot))||
-       !(proof.partial?['official-form8-partial-village-results','official-cec-database-partial-village-results']:['official-printed-village-download-only','official-form8-village-results', 'official-cec-database-village-results','official-cec-workbook-village-results']).includes(data.publicationStatus)||!Array.isArray(data.units)||data.units.length!==proof.count||
+       !(proof.publicationStatus?[proof.publicationStatus]:proof.partial?['official-form8-partial-village-results','official-cec-database-partial-village-results']:['official-printed-village-download-only','official-form8-village-results', 'official-cec-database-village-results','official-cec-workbook-village-results']).includes(data.publicationStatus)||!Array.isArray(data.units)||data.units.length!==proof.count||
        !Array.isArray(data.ballotOrder)||data.ballotOrder.length!==contest.candidates.length||
        !data.ballotOrder.every((b,i)=>b.number===contest.candidates[i]?.number&&n(b.name)===n(contest.candidates[i]?.name)))throw Error('村里票表与场次不符');
     if(!block.isConnected)return;
@@ -192,6 +193,8 @@
        if(reference.withheldSourceRows){
         note.firstChild.textContent='部分村里结果。当前范围 '+fmt(rows.length)+' 个村里；下图为历史参考，不是投票日法定边界。仅显示已经按原表名称及代码核实的独立票表，原表合报或范围未确定部分不着色、不拆票。';
        }
+       const tableOnly=reference.tableOnlyVillages?.filter(([t])=>!town||n(t)===n(town.name));
+       if(tableOnly?.length)note.append(' '+tableOnly.map(([t,v])=>n(t)+n(v)).join('、')+'的参考图形待核，仅列票表，不着色。');
        content.insertBefore(panel,view);
       }else if(town&&reference.uncoloredTowns?.some(x=>n(x)===n(town.name))){
        note.firstChild.textContent=n(town.name)+'缺完整的独立村里票表，不绘制村里着色；可查看乡镇总计及下方原表合报。';

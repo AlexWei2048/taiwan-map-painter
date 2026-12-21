@@ -1,0 +1,605 @@
+{
+  "schemaVersion": 1,
+  "contest": "by:mayor:2020-08-15:高雄市:all",
+  "status": "independent-source-candidate-not-production",
+  "source": {
+    "url": "https://web.cec.gov.tw/api/file/cd166e6e-5e21-486c-8cb9-0a13abcbc81a.pdf",
+    "sha256": "6a9b9493ef5ab39d4af48456a75330d4054027cb98c90d8a94ce5b94098f6d81",
+    "physicalPages": 483,
+    "cityReturnsPhysicalPages": [
+      406,
+      470
+    ],
+    "assignmentPrefixPages": [
+      44,
+      196
+    ],
+    "assignmentAmendmentsPhysicalPages": [
+      197,
+      199
+    ]
+  },
+  "reference": {
+    "file": "assets/village-history/2019-11-21/64000.json",
+    "sourceGitBlob": "d25e9c08cdb7503fdb965e9337044bf6378c9138",
+    "role": "dated historical reference only; election-day legal geometry not certified"
+  },
+  "fields": [
+    "votes1",
+    "votes2",
+    "votes3",
+    "valid",
+    "invalid",
+    "ballots",
+    "electorate"
+  ],
+  "ballot": [
+    "陳其邁",
+    "吳益政",
+    "李眉蓁"
+  ],
+  "independentCityReplay": {
+    "allStations": 1823,
+    "districtsReconciled": 38,
+    "arithmeticErrors": 0,
+    "totals": [
+      671804,
+      38960,
+      248478,
+      959242,
+      3584,
+      962826,
+      2301597
+    ]
+  },
+  "acceptedScope": {
+    "stations": [
+      {
+        "station": 127,
+        "returnsPage": 469,
+        "scopePage": 55,
+        "district": "茂林區",
+        "village": "多納里",
+        "values": [
+          24,
+          8,
+          107,
+          139,
+          0,
+          139,
+          478
+        ],
+        "code": "64000360003",
+        "scope": "全里"
+      },
+      {
+        "station": 128,
+        "returnsPage": 469,
+        "scopePage": 55,
+        "district": "茂林區",
+        "village": "萬山里",
+        "values": [
+          36,
+          3,
+          108,
+          147,
+          0,
+          147,
+          363
+        ],
+        "code": "64000360002",
+        "scope": "全里"
+      },
+      {
+        "station": 129,
+        "returnsPage": 469,
+        "scopePage": 55,
+        "district": "茂林區",
+        "village": "茂林里",
+        "values": [
+          44,
+          20,
+          188,
+          252,
+          0,
+          252,
+          683
+        ],
+        "code": "64000360001",
+        "scope": "全里"
+      },
+      {
+        "station": 1,
+        "returnsPage": 469,
+        "scopePage": 45,
+        "district": "桃源區",
+        "village": "梅山里",
+        "values": [
+          33,
+          2,
+          43,
+          78,
+          1,
+          79,
+          248
+        ],
+        "code": "64000370008",
+        "scope": "全里"
+      },
+      {
+        "station": 2,
+        "returnsPage": 469,
+        "scopePage": 45,
+        "district": "桃源區",
+        "village": "拉芙蘭里",
+        "values": [
+          43,
+          1,
+          33,
+          77,
+          0,
+          77,
+          228
+        ],
+        "code": "64000370007",
+        "scope": "全里"
+      },
+      {
+        "station": 3,
+        "returnsPage": 469,
+        "scopePage": 45,
+        "district": "桃源區",
+        "village": "復興里",
+        "values": [
+          31,
+          2,
+          53,
+          86,
+          0,
+          86,
+          277
+        ],
+        "code": "64000370006",
+        "scope": "全里"
+      },
+      {
+        "station": 4,
+        "returnsPage": 469,
+        "scopePage": 45,
+        "district": "桃源區",
+        "village": "勤和里",
+        "values": [
+          15,
+          2,
+          38,
+          55,
+          1,
+          56,
+          215
+        ],
+        "code": "64000370005",
+        "scope": "全里"
+      },
+      {
+        "station": 5,
+        "returnsPage": 469,
+        "scopePage": 45,
+        "district": "桃源區",
+        "village": "桃源里",
+        "values": [
+          35,
+          4,
+          141,
+          180,
+          0,
+          180,
+          738
+        ],
+        "code": "64000370001",
+        "scope": "全里"
+      },
+      {
+        "station": 6,
+        "returnsPage": 469,
+        "scopePage": 45,
+        "district": "桃源區",
+        "village": "高中里",
+        "values": [
+          39,
+          4,
+          117,
+          160,
+          0,
+          160,
+          606
+        ],
+        "code": "64000370004",
+        "scope": "全里"
+      },
+      {
+        "station": 7,
+        "returnsPage": 469,
+        "scopePage": 45,
+        "district": "桃源區",
+        "village": "建山里",
+        "values": [
+          33,
+          3,
+          102,
+          138,
+          0,
+          138,
+          574
+        ],
+        "code": "64000370003",
+        "scope": "全里"
+      },
+      {
+        "station": 8,
+        "returnsPage": 470,
+        "scopePage": 45,
+        "district": "桃源區",
+        "village": "寶山里",
+        "values": [
+          16,
+          2,
+          70,
+          88,
+          2,
+          90,
+          452
+        ],
+        "code": "64000370002",
+        "scope": "全里"
+      },
+      {
+        "station": 9,
+        "returnsPage": 470,
+        "scopePage": 45,
+        "district": "那瑪夏區",
+        "village": "達卡努瓦里",
+        "values": [
+          41,
+          2,
+          126,
+          169,
+          1,
+          170,
+          705
+        ],
+        "code": "64000380001",
+        "scope": "1-3"
+      },
+      {
+        "station": 10,
+        "returnsPage": 470,
+        "scopePage": 45,
+        "district": "那瑪夏區",
+        "village": "達卡努瓦里",
+        "values": [
+          31,
+          2,
+          85,
+          118,
+          1,
+          119,
+          570
+        ],
+        "code": "64000380001",
+        "scope": "4-8"
+      },
+      {
+        "station": 11,
+        "returnsPage": 470,
+        "scopePage": 45,
+        "district": "那瑪夏區",
+        "village": "瑪雅里",
+        "values": [
+          40,
+          5,
+          128,
+          173,
+          0,
+          173,
+          576
+        ],
+        "code": "64000380002",
+        "scope": "全里"
+      },
+      {
+        "station": 12,
+        "returnsPage": 470,
+        "scopePage": 45,
+        "district": "那瑪夏區",
+        "village": "南沙魯里",
+        "values": [
+          126,
+          2,
+          66,
+          194,
+          1,
+          195,
+          480
+        ],
+        "code": "64000380003",
+        "scope": "全里"
+      }
+    ],
+    "villageRows": [
+      {
+        "district": "茂林區",
+        "name": "多納里",
+        "code": "64000360003",
+        "stations": [
+          127
+        ],
+        "row": [
+          24,
+          8,
+          107,
+          139,
+          0,
+          139,
+          478
+        ]
+      },
+      {
+        "district": "茂林區",
+        "name": "萬山里",
+        "code": "64000360002",
+        "stations": [
+          128
+        ],
+        "row": [
+          36,
+          3,
+          108,
+          147,
+          0,
+          147,
+          363
+        ]
+      },
+      {
+        "district": "茂林區",
+        "name": "茂林里",
+        "code": "64000360001",
+        "stations": [
+          129
+        ],
+        "row": [
+          44,
+          20,
+          188,
+          252,
+          0,
+          252,
+          683
+        ]
+      },
+      {
+        "district": "桃源區",
+        "name": "梅山里",
+        "code": "64000370008",
+        "stations": [
+          1
+        ],
+        "row": [
+          33,
+          2,
+          43,
+          78,
+          1,
+          79,
+          248
+        ]
+      },
+      {
+        "district": "桃源區",
+        "name": "拉芙蘭里",
+        "code": "64000370007",
+        "stations": [
+          2
+        ],
+        "row": [
+          43,
+          1,
+          33,
+          77,
+          0,
+          77,
+          228
+        ]
+      },
+      {
+        "district": "桃源區",
+        "name": "復興里",
+        "code": "64000370006",
+        "stations": [
+          3
+        ],
+        "row": [
+          31,
+          2,
+          53,
+          86,
+          0,
+          86,
+          277
+        ]
+      },
+      {
+        "district": "桃源區",
+        "name": "勤和里",
+        "code": "64000370005",
+        "stations": [
+          4
+        ],
+        "row": [
+          15,
+          2,
+          38,
+          55,
+          1,
+          56,
+          215
+        ]
+      },
+      {
+        "district": "桃源區",
+        "name": "桃源里",
+        "code": "64000370001",
+        "stations": [
+          5
+        ],
+        "row": [
+          35,
+          4,
+          141,
+          180,
+          0,
+          180,
+          738
+        ]
+      },
+      {
+        "district": "桃源區",
+        "name": "高中里",
+        "code": "64000370004",
+        "stations": [
+          6
+        ],
+        "row": [
+          39,
+          4,
+          117,
+          160,
+          0,
+          160,
+          606
+        ]
+      },
+      {
+        "district": "桃源區",
+        "name": "建山里",
+        "code": "64000370003",
+        "stations": [
+          7
+        ],
+        "row": [
+          33,
+          3,
+          102,
+          138,
+          0,
+          138,
+          574
+        ]
+      },
+      {
+        "district": "桃源區",
+        "name": "寶山里",
+        "code": "64000370002",
+        "stations": [
+          8
+        ],
+        "row": [
+          16,
+          2,
+          70,
+          88,
+          2,
+          90,
+          452
+        ]
+      },
+      {
+        "district": "那瑪夏區",
+        "name": "達卡努瓦里",
+        "code": "64000380001",
+        "stations": [
+          9,
+          10
+        ],
+        "row": [
+          72,
+          4,
+          211,
+          287,
+          2,
+          289,
+          1275
+        ]
+      },
+      {
+        "district": "那瑪夏區",
+        "name": "瑪雅里",
+        "code": "64000380002",
+        "stations": [
+          11
+        ],
+        "row": [
+          40,
+          5,
+          128,
+          173,
+          0,
+          173,
+          576
+        ]
+      },
+      {
+        "district": "那瑪夏區",
+        "name": "南沙魯里",
+        "code": "64000380003",
+        "stations": [
+          12
+        ],
+        "row": [
+          126,
+          2,
+          66,
+          194,
+          1,
+          195,
+          480
+        ]
+      }
+    ],
+    "villageCells": 42,
+    "statisticsFields": 56,
+    "districtControl": {
+      "茂林區": [
+        104,
+        31,
+        403,
+        538,
+        0,
+        538,
+        1524
+      ],
+      "桃源區": [
+        245,
+        20,
+        597,
+        862,
+        4,
+        866,
+        3338
+      ],
+      "那瑪夏區": [
+        238,
+        11,
+        405,
+        654,
+        3,
+        657,
+        2331
+      ]
+    }
+  },
+  "remaining": [
+    "For the other 35 districts, independently join original station assignments and their amendments, detect cross-village grouping or mismatched labels, and do not assume printed label alone proves village eligibility.",
+    "Browser and final release checks remain."
+  ]
+}
