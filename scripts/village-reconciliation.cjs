@@ -86,7 +86,7 @@ function datongVersionParents(s,c,units,roster,parent){
  return {profile:previous,votes,metadata:{scope:id,villageVersion:'opening_count',townshipVersion:'court_recount',source:authority,stationCount:10,precinctRecountAvailable:false}};
 }
 function reconcile(s){
- const localContest=s.year===2026&&['council','township'].includes(s.office)||s.year===2022&&s.office==='township';
+ const localContest=s.year===2026&&['council','township'].includes(s.office)||s.year===2022&&['township','council'].includes(s.office);
  const island2018=s.year===2018&&s.electionDate==='2018-11-24'&&s.ballot==='regional'&&['10016','09020','09007','10004','10002','10013','65000','63000','10015','68000','64000','67000','66000','10020','10005','10008','10018','10007','10009','10010','10014','10017'].includes(s.countyCode);
  const localMayor=s.office==='mayor'&&(s.year===2026||island2018||s.countyCode==='10020'&&s.year===2022||s.countyCode==='10015'&&s.year===2014);
  const candidates=new Map(s.candidates.map(c=>[c.id,String(c.number)]));
@@ -117,6 +117,24 @@ function reconcile(s){
     seen.add(id);
    }
   }
+ }
+ if(s.year===2016&&s.electionDate==='2016-01-16'&&s.office==='legislative'&&['plains','mountain'].includes(s.ballot)&&['10014','63000'].includes(s.countyCode)){
+  const p=read('assets/history-legislative-2016.json',x=>JSON.parse(fs.readFileSync(x)));
+  const q=read('assets/history-legislative-turnout-2016.json',x=>JSON.parse(fs.readFileSync(x))).ballots[s.ballot];
+  const c=s.county,byNumber=new Map(s.candidates.map(a=>[a.number,a]));
+  const st=['registered_voters','ballots_cast','valid_votes','invalid_votes'];
+  const towns=q.town[c],n=s.ballot==='plains'?13:10;
+  if(byNumber.size!==n||!towns||!q.county[c])return {checks,issues:[...issues,{scope:c,field:'cec2016_indigenous_parent',state:'conflict'}]};
+  for(const u of s.units)if(!Object.hasOwn(towns,u.town)||u.districtCode!=='01'||u.votes.length!==n||u.votes.some(([id])=>!s.candidates.some(a=>a.id===id)))
+   issues.push({scope:u.id,field:'cec2016_indigenous_ballot_scope',state:'conflict'});
+  const all=p.rows.filter(r=>r.county===c&&r.electorate===s.ballot);
+  for(const [town,profile] of [...Object.entries(towns),['',q.county[c]]]){
+   const rows=all.filter(r=>town?r.level==='town'&&r.town===town:r.level==='county');
+   if(rows.length!==n||new Set(rows.map(a=>a.number)).size!==n||rows.some(a=>byNumber.get(a.number)?.name!==a.name))
+    issues.push({scope:town||c,field:'cec2016_indigenous_roster',state:'conflict'});
+   record(town||c,town?s.units.filter(u=>u.town===town):s.units,Object.fromEntries(st.map((k,i)=>[k,profile[i]])),Object.fromEntries(rows.map(a=>[a.number,a.votes])));
+  }
+  return {checks,issues};
  }
  if(s.year===2016&&s.electionDate==='2016-01-16'&&s.office==='legislative'&&s.ballot==='regional'&&s.historicalReferenceScope?.version==='atlas-10412-local-2016'){
   const p=read('assets/history-legislative-2016.json',x=>JSON.parse(fs.readFileSync(x)));
@@ -390,8 +408,10 @@ function reconcile(s){
    }else record(c.contest_id,units,c,Object.fromEntries(roster.map(r=>[r.ballot_number,r.votes])));
    if(s.office!=='council')continue;
    const towns=new Map(units.map(u=>[u.townOfficial,u.town]));
-   const split=parent.rows.filter(r=>r.level==='town'&&official.has(r.candidateId)).map(r=>({...r,town:towns.get(r.town)||r.town}));
-   if(s.countyCode==='65000'){
+   const split=s.year===2022
+    ? (read('assets/history-council-town-2022.json',p=>JSON.parse(fs.readFileSync(p))).contests.find(r=>r.contest_id===c.contest_id)?.rows||[]).map(r=>({town:r.town,candidateId:r.candidacy_id,votes:r.votes}))
+    : parent.rows.filter(r=>r.level==='town'&&official.has(r.candidateId)).map(r=>({...r,town:towns.get(r.town)||r.town}));
+   if(s.year===2026&&s.countyCode==='65000'){
     const profiles=read('sources/history-council-town-profiles-2026-new-taipei.json',p=>JSON.parse(fs.readFileSync(p)));
     const rows=profiles.contests.find(r=>r.contest_id===c.contest_id)?.town_profiles||[];
     for(const town of new Set([...towns.keys(),...rows.map(r=>r.town)])){

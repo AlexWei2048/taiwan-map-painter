@@ -386,7 +386,20 @@ function checkedRegional2016(s){
  Object.keys(a.unitCodes).length===regional2016Counts[s.countyCode]&&Array.isArray(cs)&&cs.length>0&&new Set(cs.map(c=>c.id)).size===cs.length&&
  cs.every(c=>/^\d{2}$/.test(c.districtCode)&&c.id===c.candidacyRef&&typeof c.id==='string'&&c.id.startsWith('legislative:2016:regional:'+s.county+':'+s.county+'第'+c.districtCode+'选区:'+c.number+':')&&c.listBallot===false);
 }
-function checkedLegislative2016Reference(s){return s?.ballot==='regional'?checkedRegional2016(s):checkedParty2016(s)}
+const indigenous2016First=Object.freeze({"10014":147,"63000":454});
+function checkedIndigenous2016(s){
+ const a=s?.historicalReferenceScope,cs=s?.candidates;
+ const ballot=s?.ballot;
+ if(!['plains','mountain'].includes(ballot)||s.year!==2016||s.electionDate!=='2016-01-16'||s.office!=='legislative'||s.mapRenderable!==false||
+    !Object.hasOwn(indigenous2016First,s.countyCode)||a?.version!=='atlas-10412-local-2016'||a.date!=='2015-10-01'||
+    !a.unitCodes||Array.isArray(a.unitCodes)||Object.keys(a.unitCodes).length!==indigenous2016First[s.countyCode])return false;
+ const n=ballot==='plains'?13:10,prefix='legislative:2016:'+ballot+':全部地区（含金门、马祖）:2016年'+(ballot==='plains'?'平地':'山地')+'原住民立委选举:';
+ return Array.isArray(cs)&&cs.length===n&&new Set(cs.map(a=>a.number)).size===n&&cs.every(a=>String(a.number).match(/^[0-9]+$/)&&
+    Number(a.number)>=1&&Number(a.number)<=n&&a.id===a.candidacyRef&&a.id===prefix+a.number+':'+a.name&&a.listBallot===false);
+}
+function checkedLegislative2016Reference(s){
+ return s?.ballot==='regional'?checkedRegional2016(s):s?.ballot==='party'?checkedParty2016(s):checkedIndigenous2016(s);
+}
 function checkedParty2016(s){
  const a=s?.historicalReferenceScope,cs=s?.candidates;
  return s?.year===2016&&s.electionDate==='2016-01-16'&&s.office==='legislative'&&s.ballot==='party'&&s.mapRenderable===false&&
@@ -417,8 +430,40 @@ function party2016Matches(s,features){
  for(const [id,f] of found)if(counts.get(f.id)!==1)found.delete(id);
  return found;
 }
+const council2022FirstCounts=Object.freeze({"regional-10002":233,"regional-10004":192,"regional-10008":263,"regional-10014":139,"regional-10015":177,"plains-10002":233,"plains-10004":192,"plains-10008":263,"plains-10014":139,"plains-10015":177,"mountain-10002":233,"mountain-10004":192,"mountain-10008":263,"mountain-10014":139,"mountain-10015":177});
+const council2022FirstAliases=Object.freeze({"10:008:01:060:0012":["10008","10008060012","下村","廍下村"],"10:008:04:040:0005":["10008","10008040005","硘里","硘磘里"],"10:008:06:040:0005":["10008","10008040005","硘里","硘磘里"],"10:008:06:060:0012":["10008","10008060012","下村","廍下村"],"10:008:07:040:0005":["10008","10008040005","硘里","硘磘里"],"10:008:07:060:0012":["10008","10008060012","下村","廍下村"]});
+function checkedCouncil2022Reference(s){
+ const a=s?.historicalReferenceScope,c=s?.candidates;
+ const n=council2022FirstCounts[s?.ballot+'-'+s?.countyCode];
+ return s?.office==='council'&&s?.year===2022&&s.electionDate==='2022-11-26'&&s.nature==='regular'&&s.mapRenderable===false&&
+  Number.isInteger(n)&&a?.version==='atlas-111-local-2022'&&a.date==='2022-11-18'&&a.unitCodes&&!Array.isArray(a.unitCodes)&&
+  Object.keys(a.unitCodes).length===n&&s.units?.length===n&&Array.isArray(c)&&c.length>0&&new Set(c.map(x=>x.id)).size===c.length&&
+  c.every(x=>typeof x.id==='string'&&x.id===x.candidacyRef&&/^cand-[a-z0-9]+$/.test(x.id)&&/^2022-council:[a-z0-9]+$/.test(x.contestId)&&x.listBallot===false);
+}
+function council2022FirstPlan(registry,s){
+ const pending={status:'boundary_pending',version:null,date:null,files:[]};
+ if(!checkedCouncil2022Reference(s))return pending;
+ const a=s.historicalReferenceScope,v=registry.versions?.find(q=>q.version===a.version&&q.date===a.date&&q.status==='historical_reference'&&q.available===true&&q.exactElectionDayBoundary===false);
+ const expected='assets/village-history/'+a.date+'/'+s.countyCode+'.json';
+ if(!v||v.sha256!=='8d56188e62c77076356c77e7a1c3cc5aed20b19521ffed7ebc4a94468f916d02'||v.countyFiles?.[s.countyCode]!==expected||!/^[0-9a-f]{64}$/.test(v.renderSHA256ByCounty?.[s.countyCode]||''))return pending;
+ return {status:'historical_reference',version:v.version,date:v.date,displayDate:v.displayDate,files:[expected],source:v.source,sha256:v.renderSHA256ByCounty[s.countyCode],attribution:v.attribution,exactElectionDayBoundary:false};
+}
+function council2022FirstMatches(s,features){
+ const out=new Map(),index=new Map(),uses=new Map();
+ if(!checkedCouncil2022Reference(s))return out;
+ for(const f of features)index.set(f.id,index.has(f.id)?null:f);
+ for(const u of s.units){
+  if(u.unitType!=='village'||u.county!==s.county||!s.candidates.some(q=>q.contestId===u.contestId&&q.districtCode===u.districtCode))continue;
+  const id=s.historicalReferenceScope.unitCodes[u.id],f=index.get(id),a=council2022FirstAliases[u.id];
+  if(!f||!/^[0-9]{11}$/.test(id)||!id.startsWith(u.townCode)||f.townId!==u.townCode||f.county!==s.county||!f.d||
+     (f.nameOfficial!==u.nameOfficial&&!(a?.[0]===s.countyCode&&a[1]===id&&a[2]===u.nameOfficial&&a[3]===f.nameOfficial)))continue;
+  out.set(u.id,f);uses.set(id,(uses.get(id)||0)+1);
+ }
+ for(const [id,f] of out)if(uses.get(f.id)!==1)out.delete(id);
+ return out;
+}
 function shardGeometrySelection(registry,s){
- if(s?.historicalReferenceScope)return s.year===2016?party2016Plan(registry,s):central2020Plan(registry,s);
+ if(s?.historicalReferenceScope)return s.year===2016?party2016Plan(registry,s):s.year===2022?council2022FirstPlan(registry,s):central2020Plan(registry,s);
  const scope=datedReferenceScope(s);
  if(!scope)return geometrySelection(registry,s.electionDate,s.countyCode,s,s.mapRenderable===false);
  const v=registry.reference,p=s.scopedReference, parts=v?.countyParts?.[s.countyCode];
@@ -466,7 +511,7 @@ const canonicalCouncilReferenceAdds=Object.freeze({"10002-plains":{"2026-11-28:c
 // Both villages are documented in the same final vote and station-scope originals; map reference only.
 const taitungVillageScopeAdds=Object.freeze({"10014-plains":{"2026-11-28:council:10014:08:卑南鄉:美農村":["10014040007","美农村"],"2026-11-28:council:10014:11:東河鄉:北源村":["10014070001","北源村"]},"10014-mountain":{"2026-11-28:council:10014:12:卑南鄉:美農村":["10014040007","美农村"],"2026-11-28:council:10014:12:東河鄉:北源村":["10014070001","北源村"]}});
 function shardReferenceMatches(s,features){
- if(s?.historicalReferenceScope)return s.year===2016?party2016Matches(s,features):central2020Matches(s,features);
+ if(s?.historicalReferenceScope)return s.year===2016?party2016Matches(s,features):s.year===2022?council2022FirstMatches(s,features):central2020Matches(s,features);
  features=usableVillageFeatures(s,features);
  const scope=datedReferenceScope(s);
  if(!scope)return referenceMatches(datedDisplayUnits(s,features),features);
