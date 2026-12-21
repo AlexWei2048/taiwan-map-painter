@@ -460958,11 +460958,11 @@
       "unknown": 9
     },
     "byElection": {
-      "missing": 147,
-      "partial": 28
+      "partial": 30,
+      "missing": 145
     },
-    "byElectionReferenceMaps": 27,
-    "byElectionReferenceUnits": 3053,
+    "byElectionReferenceMaps": 29,
+    "byElectionReferenceUnits": 3061,
     "byElectionCombinedVillageUnits": 11,
     "byElectionCombinedVillageVoteCells": 38,
     "byElectionCombinedVillageStatisticsFields": 44,
@@ -461003,6 +461003,24 @@
     "council2026PrintedScopeResolvedGroups": 8
   },
   "byElectionReferenceMaps": [
+    {
+      "contestId": "by:township:2025-02-15:台东县:兰嶼鄉",
+      "date": "2025-02-15",
+      "file": "assets/by-election-village-reference/2022-11118/10014-lanyu.json",
+      "dataFile": "assets/historical-by-election-returns/2025-02-15-lanyu-village-results.json",
+      "version": "2022 年 11 月 18 日版",
+      "referenceUnits": 4,
+      "exactElectionDayBoundary": false
+    },
+    {
+      "contestId": "by:council:2024-06-01:台东县:16",
+      "date": "2024-06-01",
+      "file": "assets/by-election-village-reference/2022-11118/10014-lanyu.json",
+      "dataFile": "assets/historical-by-election-returns/2024-06-01-lanyu-village-results.json",
+      "version": "2022 年 11 月 18 日版",
+      "referenceUnits": 4,
+      "exactElectionDayBoundary": false
+    },
     {
       "contestId": "by:legislative:2010-01-09:台东县:all",
       "date": "2010-01-09",
