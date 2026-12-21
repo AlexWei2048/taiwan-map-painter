@@ -1,0 +1,224 @@
+{
+  "contest": "2018-mayor:连江县:regional:连江县",
+  "sourceSha256": {
+    "elbase.csv": "8a127165bfa331ba84785e55af7e0c6bb7e24ba8bc177ae0b6a9549fa07bd3ba",
+    "elprof.csv": "0c01ef99dde34a0f623640be87fedfb306a77adc136f3db3d9313d3a4cc03bf9",
+    "elctks.csv": "836293dd8cd8e22f2e524047ca6c1bc73960294051c60c20d6d3fe76af773e81"
+  },
+  "recordedCountingUnits": [
+    {
+      "printedLabel": "介壽村",
+      "town": "南竿乡",
+      "sourceStationId": "1",
+      "grain": "single_labeled",
+      "candidateVotes": [
+        154,
+        273,
+        49,
+        779
+      ],
+      "statistics": {
+        "valid_votes": 1255,
+        "invalid_votes": 45,
+        "ballots_cast": 1300,
+        "registered_voters": 1864
+      }
+    },
+    {
+      "printedLabel": "福沃村、復興村",
+      "town": "南竿乡",
+      "sourceStationId": "2",
+      "grain": "combined_unsplit",
+      "candidateVotes": [
+        178,
+        257,
+        61,
+        709
+      ],
+      "statistics": {
+        "valid_votes": 1205,
+        "invalid_votes": 55,
+        "ballots_cast": 1260,
+        "registered_voters": 1760
+      }
+    },
+    {
+      "printedLabel": "清水村、珠螺村",
+      "town": "南竿乡",
+      "sourceStationId": "3",
+      "grain": "combined_unsplit",
+      "candidateVotes": [
+        84,
+        145,
+        37,
+        452
+      ],
+      "statistics": {
+        "valid_votes": 718,
+        "invalid_votes": 22,
+        "ballots_cast": 740,
+        "registered_voters": 1079
+      }
+    },
+    {
+      "printedLabel": "馬祖村、津沙村、四維村、仁愛村",
+      "town": "南竿乡",
+      "sourceStationId": "4",
+      "grain": "combined_unsplit",
+      "candidateVotes": [
+        126,
+        196,
+        22,
+        654
+      ],
+      "statistics": {
+        "valid_votes": 998,
+        "invalid_votes": 36,
+        "ballots_cast": 1034,
+        "registered_voters": 1497
+      }
+    },
+    {
+      "printedLabel": "后沃村、橋仔村、塘岐村",
+      "town": "北竿乡",
+      "sourceStationId": "5",
+      "grain": "combined_unsplit",
+      "candidateVotes": [
+        97,
+        95,
+        36,
+        838
+      ],
+      "statistics": {
+        "valid_votes": 1066,
+        "invalid_votes": 29,
+        "ballots_cast": 1095,
+        "registered_voters": 1448
+      }
+    },
+    {
+      "printedLabel": "坂里村、白沙村、芹壁村",
+      "town": "北竿乡",
+      "sourceStationId": "6",
+      "grain": "combined_unsplit",
+      "candidateVotes": [
+        38,
+        52,
+        15,
+        301
+      ],
+      "statistics": {
+        "valid_votes": 406,
+        "invalid_votes": 17,
+        "ballots_cast": 423,
+        "registered_voters": 587
+      }
+    },
+    {
+      "printedLabel": "田沃村、西坵村、青帆村",
+      "town": "莒光乡",
+      "sourceStationId": "7",
+      "grain": "combined_unsplit",
+      "candidateVotes": [
+        52,
+        52,
+        43,
+        341
+      ],
+      "statistics": {
+        "valid_votes": 488,
+        "invalid_votes": 19,
+        "ballots_cast": 507,
+        "registered_voters": 678
+      }
+    },
+    {
+      "printedLabel": "大坪村、福正村",
+      "town": "莒光乡",
+      "sourceStationId": "8",
+      "grain": "combined_unsplit",
+      "candidateVotes": [
+        48,
+        130,
+        33,
+        391
+      ],
+      "statistics": {
+        "valid_votes": 602,
+        "invalid_votes": 17,
+        "ballots_cast": 619,
+        "registered_voters": 764
+      }
+    },
+    {
+      "printedLabel": "樂華村、中柳村",
+      "town": "东引乡",
+      "sourceStationId": "9",
+      "grain": "combined_unsplit",
+      "candidateVotes": [
+        150,
+        84,
+        40,
+        396
+      ],
+      "statistics": {
+        "valid_votes": 670,
+        "invalid_votes": 34,
+        "ballots_cast": 704,
+        "registered_voters": 1096
+      }
+    }
+  ],
+  "countyTotals": [
+    927,
+    1284,
+    336,
+    4861,
+    7408,
+    274,
+    7682,
+    10773
+  ],
+  "crossCheck": "formal county and four townships, 40 values exact",
+  "additionalIndependentSource": "https://www.matsu-news.gov.tw/news/article/6387",
+  "sourceLimitations": "Origination of the signed local tally and time-appropriate geometry pending. Only 介壽村 has an explicit single-village reporting label; no assignment or allocation to the other 21 villages.",
+  "status": "candidate_not_released",
+  "additionalVerification": {
+    "publishedStationScope": {
+      "url": "https://www.matsu-news.gov.tw/news/article/6890",
+      "publicationDate": "2018-08-30",
+      "description": "County election commission location and village-scope notice as published by Matsu Daily. Explicit voter scopes, not inferred from venue addresses.",
+      "sourceGroups": [
+        "介壽村",
+        "復興村、福澳村",
+        "清水村、珠螺村",
+        "仁愛村、津沙村、馬祖村、四維村",
+        "塘岐村、后澳村、橋仔村",
+        "坂里村、白沙村、芹壁村",
+        "青帆村、田澳村、西坵村",
+        "大坪村、福正村",
+        "中柳村、樂華村"
+      ],
+      "sourceSpellingVariants": {
+        "福澳村": "福沃村",
+        "后澳村": "后沃村",
+        "田澳村": "田沃村"
+      },
+      "scopeCheck": "9/9 after preserving and recording source variants; no scope split"
+    },
+    "cecPrintedSummary": {
+      "url": "https://web.cec.gov.tw/api/file/be2f8f60-61f0-42c7-b298-08fbb78f1295.pdf#page=328",
+      "sha256": "3819cf2552451e28eb62410a73fad1abf3386572d2ed94aabbd5c924a03f7a0f",
+      "printedPage": 314,
+      "pdfPage": 328,
+      "candidateVotesByBallotNumber": [
+        927,
+        1284,
+        336,
+        4861
+      ],
+      "electedBallotNumber": 4,
+      "scope": "county only"
+    }
+  }
+}
