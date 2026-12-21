@@ -154,7 +154,9 @@
   }
 };
  const source='https://web.cec.gov.tw/central/article/66717',date='2026-12-18';
+ const originalByView=new WeakMap();
  function verified(snapshot,{year,level,contestId}){
+  snapshot=originalByView.get(snapshot)||snapshot;
   if(Number(year)!==2026||Number(snapshot?.year)!==2026||!Object.hasOwn(data,contestId)||data[contestId].level!==level)return null;
   const contest=snapshot.contests?.find(x=>x.contest_id===contestId);
   const base=(snapshot.candidacies||[]).filter(x=>x.contest_id===contestId),s=data[contestId];
@@ -168,6 +170,52 @@
   if(rows.reduce((n,r)=>n+r.openingVotes,0)!==contest.valid_votes)return null;
   return {date,source,rows,level,contestId,derived:rows.reduce((n,r)=>n+r.recountVotes,0)};
  }
+ // Only update complete, named jurisdictions published by CEC. The official
+ // opening snapshot and all smaller-scope votes remain intact.
+ function applyPublished(snapshot){
+  if(Number(snapshot?.year)!==2026||!Array.isArray(snapshot.rows)||originalByView.has(snapshot))return snapshot;
+  const byContest=new Map(), byCandidate=new Map();
+  for(const [contestId,record] of Object.entries(data)){
+   const x=verified(snapshot,{year:2026,level:record.level,contestId});
+   if(!x||!x.derived)continue;
+   const c=snapshot.contests.find(c=>c.contest_id===contestId);
+   const matches=x.rows.every(r=>{
+    const hits=snapshot.rows.filter(z=>z.level===x.level&&z.candidateId===r.id);
+    return hits.length===1&&hits[0].county===c.county_name&&hits[0].votes===r.openingVotes&&String(hits[0].number)===String(r.number)&&hits[0].elected===r.elected;
+   });
+   if(!matches)continue;
+   byContest.set(contestId,x);
+   for(const r of x.rows)byCandidate.set(r.id,{x,r});
+  }
+  if(!byContest.size)return snapshot;
+  const view={...snapshot,
+   contests:snapshot.contests.map(c=>{
+    const x=byContest.get(c.contest_id);
+    return x?{...c,valid_votes:x.derived,ballots_cast:null,invalid_votes:null,turnout_source:null,tally_basis:'certified_recount',tally_date:date,tally_source:source}:c;
+   }),
+   candidacies:snapshot.candidacies.map(c=>{
+    const item=byCandidate.get(c.candidacy_id);
+    return item?{...c,votes:item.r.recountVotes,vote_share:100*item.r.recountVotes/item.x.derived,tally_basis:'certified_recount'}:c;
+   }),
+   rows:snapshot.rows.map(z=>{
+    const item=byCandidate.get(z.candidateId);
+    if(!item)return z;
+    return z.level===item.x.level?{...z,votes:item.r.recountVotes,tally_basis:'certified_recount'}:{...z,tally_basis:'original_opening'};
+   })
+  };
+  if(snapshot.councilTownData){
+   const townData=snapshot.councilTownData;
+   const opening=rows=>rows?.map(z=>byContest.has(z.contest_id)?{...z,tally_basis:'original_opening'}:z);
+   view.councilTownData={...townData,rows:opening(townData.rows),districtRows:opening(townData.districtRows)};
+  }
+  originalByView.set(view,snapshot);
+  return view;
+ }
+ function usesOpeningSnapshot(snapshot,sourceSnapshot){
+  const opening=originalByView.get(snapshot)||snapshot;
+  return !!sourceSnapshot&&!!opening&&(opening===sourceSnapshot||
+   opening.year===2026&&opening.rows===sourceSnapshot.rows&&opening.candidacies===sourceSnapshot.candidacies);
+ }
  function clear(doc,id){doc.getElementById(id)?.remove();}
  function render(doc,{id,anchor,snapshot,scope}){
   clear(doc,id);
@@ -176,7 +224,9 @@
   const e=(tag,txt)=>{const n=doc.createElement(tag);if(txt!==undefined)n.textContent=txt;return n};
   const box=e('section');box.id=id;box.className='history-recount-comparison';box.setAttribute('aria-label','中选会重计票');
   box.append(e('h3','中选会重行审定结果'));
-  const note=e('p','中选会12月18日重行审定的结果适用于本'+(x.level==='county'?'县':'选区')+'，当选人不变。地图及原有结果、投票统计仍按投票日初次开票；未公布下级重计明细。');
+  const applied=snapshot.contests?.some(c=>c.contest_id===x.contestId&&c.tally_basis==='certified_recount');
+  const note=e('p','中选会12月18日重行审定的结果适用于本'+(x.level==='county'?'县':'选区')+'，当选人不变。'+
+   (applied?'有效票为本场候选人重计票数合计。未公布同口径实投及下级重计明细的，不与初次开票统计混用。':'初次开票与重计候选票分列。'));
   const link=e('a','查看中选会说明');link.href=x.source;link.target='_blank';link.rel='noopener';note.append(' ',link);box.append(note);
   const wrap=e('div');wrap.className='history-table-wrap';const tbl=e('table'),head=e('thead'),h=e('tr');
   for(const l of ['号次','候选人','初次开票','重计后票数','重计得票率','当选']){const t=e('th',l);t.scope='col';h.append(t);}
@@ -188,5 +238,5 @@
   tbl.append(tbody);wrap.append(tbl);box.append(wrap);
   anchor.after(box);return true;
  }
- const api={verified,render,clear};if(typeof module!=='undefined'&&module.exports)module.exports=api;if(root)root.HistoryCEC2026Recount=api;
+ const api={verified,applyPublished,usesOpeningSnapshot,render,clear};if(typeof module!=='undefined'&&module.exports)module.exports=api;if(root)root.HistoryCEC2026Recount=api;
 })(typeof window==='undefined'?null:window);
