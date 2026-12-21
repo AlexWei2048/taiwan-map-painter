@@ -1,13 +1,14 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "20261221-kaohsiung-chiayi-village",
-  "release": "release/20261221-kaohsiung-chiayi-village",
-  "base": "90e635da8b7c8aff3baf43aa4ca1c1ec71c6a695",
+  "reviewRevision": "20261221-dated-geometry-zhunan",
+  "release": "release/20261221-dated-geometry-zhunan",
+  "base": "ad65b9fb23f48568827c63a9825c086ea9676195",
   "acceptedCandidates": [
-    "8c719504a30f647b0cee94534de46bd7380f636d"
+    "dcb2bc2a5e1ab197f12bfe0054dccf30a2e5cd3e"
   ],
   "remaining": [
-    "2020 Kaohsiung mayor by-election: formal partial vote intake for 12 of 38 districts, 127 villages, 381 vote entries and 508 statistics. All 127 reference shapes validated, including same-version full-precision Yue Mei repair. Election-day legal geometry and all citywide missing fields remain pending.",
-    "2006 Chiayi City legislative by-election: add traced pre-February 2010 reference display for 106 of the 108 already-published village rows. Jian Guo and Da Ye are table-only until verified old polygons found. No vote changes, no post-reorganization shapes, no exact boundary claim."
+    "Historical references are not certified election-day boundaries; retain all outstanding legal-boundary work.",
+    "2006 Chiayi Jianguo and Daye historical vectors still missing; table only.",
+    "No changes to votes or candidate fields in the geometry batch; do not add separate turnout or coverage claims."
   ]
 }

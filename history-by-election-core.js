@@ -420,7 +420,7 @@
   'by:legislative:2015-02-07:屏东县:3': Object.freeze({county:'10013',date:'2015-02-07',version:'2014 年 9 月版',count:148,uncoloredTowns:Object.freeze(['來義鄉','春日鄉','獅子鄉','牡丹鄉']),uncoloredVillageCount:27,scopeTowns:Object.freeze({"東港鎮":Object.freeze(["10013030",23]),"恆春鎮":Object.freeze(["10013040",17]),"新埤鄉":Object.freeze(["10013150",7]),"枋寮鄉":Object.freeze(["10013160",15]),"新園鄉":Object.freeze(["10013170",15]),"崁頂鄉":Object.freeze(["10013180",8]),"林邊鄉":Object.freeze(["10013190",10]),"南州鄉":Object.freeze(["10013200",10]),"佳冬鄉":Object.freeze(["10013210",12]),"琉球鄉":Object.freeze(["10013220",8]),"車城鄉":Object.freeze(["10013230",11]),"滿州鄉":Object.freeze(["10013240",8]),"枋山鄉":Object.freeze(["10013250",4])}),returns:'assets/historical-by-election-returns/2015-pingtung-d3-village-results.json',file:'assets/by-election-village-reference/2015-10309/10013.json',sha256:'68717c1f665b7d69dbeab6fb5c109624d5cfad3bc6d4b650849e5f31afa9ad9a'}),
   'by:legislative:2015-02-07:苗栗县:2': Object.freeze({county:'10005',date:'2015-02-07',version:'2014 年 9 月版',count:140,combinedOnlyTown:'卓蘭鎮',combinedOnlyVillages:Object.freeze(['坪林里','西坪里']),combinedOnlyIds:Object.freeze(['10005070011','10005070005']),returns:'assets/historical-by-election-returns/2015-miaoli-d2-village-results.json',file:'assets/by-election-village-reference/2015-10309/10005.json',sha256:'8aaea5a407f77a6679b816a22cc74f504c1c9f4fd9ed436cb301aa1c429812ec'}),
 
-  'by:legislative:2009-03-14:苗栗县:1': Object.freeze({county:'10005',date:'2009-03-14',version:'2011 年 12 月版',count:107,returnCount:130,withheldTown:'竹南鎮',returns:'assets/historical-by-election-returns/2009-miaoli-d1-village-results.json',file:'assets/by-election-village-reference/2011-10012/10005.json',sha256:'ad5bba8d8aae9c2fa299644f2ca6d81e00f134f5c680eaa04d5308945c10dcf7'}),
+  'by:legislative:2009-03-14:苗栗县:1': Object.freeze({"county":"10005","date":"2009-03-14","version":"竹南分里前与其余乡镇2011年12月历史图资（分图显示）","count":130,"scopeTowns":{"苑裡鎮":["10005020",25],"通霄鎮":["10005030",24],"後龍鎮":["10005060",23],"銅鑼鄉":["10005100",10],"三義鄉":["10005130",7],"西湖鄉":["10005140",9],"造橋鄉":["10005150",9],"竹南鎮":["10005040",23]},"returns":"assets/historical-by-election-returns/2009-miaoli-d1-village-results.json","file":"assets/by-election-village-reference/miaoli-2009/10005-zoned.json","sha256":"c2ef8d5dc3d16ab16e8f8100843bb60720518e548b0fbac25cd52ae641bcd12d","separateTownReference":{"townId":"10005040","id":"zhunan-historical","title":"竹南镇 · 2010 年分里前","restTitle":"其余七乡镇 · 2011 年参考","mapCodes":{"竹南里":"10005040001","照南里":"10005040002","正南里":"10005040003","新南里":"10005040004","大厝里":"10005040005","營盤里":"10005040006","聖福里":"10005040007","竹興里":"10005040008","龍鳳里":"10005040009","山佳里":"10005040010","中港里":"10005040011","中華里":"10005040012","中英里":"10005040013","中美里":"10005040014","開元里":"10005040015","海口里":"10005040016","港墘里":"10005040017","公館里":"10005040018","大埔里":"10005040019","頂埔里":"10005040020","崎頂里":"10005040021","公義里":"10005040022","佳興里":"10005040023"}}}),
 
   "by:legislative:2010-01-09:台中县:3": Object.freeze({"county":"10006","date":"2010-01-09","version":"2011 年 12 月版","count":64,"returns":"assets/historical-by-election-returns/2010-01-09-taichung-county-d3-village-results.json","file":"assets/by-election-village-reference/2011-10012/10006.json","sha256":"a0218e55929083a5c44fe48ce9f0f1b7c5f58f0453dc91a3f56105d75ee109ad","sourceLabel":"内政部统计地理资讯平台","sourceUrl":"https://segis.moi.gov.tw/STATCloud/ViewDetail?messageid=4482"}),
   "by:legislative:2009-03-28:台北市:6": Object.freeze({"county":"63000","date":"2009-03-28","version":"2011 年 12 月版","count":53,"returns":"assets/historical-by-election-returns/2009-03-28-taipei-d6-village-results.json","file":"assets/by-election-village-reference/2011-10012/63000.json","sha256":"f3b9b945177f35df4f1c886c9393decc85b61b823b82a4358ef8719ab7181620","sourceLabel":"内政部统计地理资讯平台","sourceUrl":"https://segis.moi.gov.tw/STATCloud/ViewDetail?messageid=4482"}),
@@ -447,7 +447,9 @@
  function villageReference(id){return Object.hasOwn(villageReferenceCases,id)?villageReferenceCases[id]:null}
  // Wuqiu has its own scale only when both groups are visible; votes stay pooled once.
  function villageReferencePanels(contestId,rows){
-  const town=villageReference(contestId)?.insetTown;
+  const reference=villageReference(contestId), local=reference?.separateTownReference;
+  if(local){const a=rows.filter(r=>r.shape.townId===local.townId),b=rows.filter(r=>r.shape.townId!==local.townId);return [{id:'main',title:local.restTitle,rows:b},{id:local.id,title:local.title,rows:a}].filter(p=>p.rows.length);}
+  const town=reference?.insetTown;
   if(!town)return [{id:'main',rows}];
   const island=rows.filter(r=>r.shape.townId===town),main=rows.filter(r=>r.shape.townId!==town);
   return main.length&&island.length?[{id:'main',title:'金门其余乡镇',rows:main},{id:'wuqiu',title:'乌坵乡（独立比例尺）',rows:island}]:[{id:'main',rows}];
@@ -484,6 +486,7 @@
    unitsSeen.add(k);
    if(m.withheldTown&&unit.townNameAsPrinted===m.withheldTown){if(shape)return null;withheld++;continue;}
    if(tableOnly.has(k)){if(shape||unit.villageOfficialCode!==tableOnly.get(k))return null;withheld++;continue;}
+   if(shape&&m.separateTownReference?.townId===shape.townId&&m.separateTownReference.mapCodes[unit.villageNameAsPrinted]!==shape.id)return null;
    if(!shape||((m.withheldSourceRows||m.bindOfficialVillageCode)&&unit.villageOfficialCode!==shape.id))return null;
    byKey.delete(k);
    const max=Math.max(...vv);

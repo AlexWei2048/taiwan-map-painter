@@ -68,7 +68,11 @@ async function resolveTownScope({office,year,ballot='regional',county,town,distr
  return {villageTown:codes[0],villageDistrict:districtCode,villageBallot:ballot};
 }
 async function shard(entry){if(shardCache.has(entry.file))return shardCache.get(entry.file);const x=await json(entry.file),errors=C.validate(x);if(errors.length)throw Error(errors.join('；'));shardCache.set(entry.file,x);while(shardCache.size>6)shardCache.delete(shardCache.keys().next().value);return x}
-async function geometry(files){const out=[];for(const path of files){if(!geometryCache.has(path)){const rows=await json(path+'?v=20261212-historical1');if(!Array.isArray(rows)||!rows.length)throw Error('地图分片无效：'+path);geometryCache.set(path,rows);while(geometryCache.size>5)geometryCache.delete(geometryCache.keys().next().value)}out.push(...geometryCache.get(path))}return out}
+async function geometry(files){const out=[];for(const path of files){if(!geometryCache.has(path)){const repair=root.VillageGeometryRepair;
+ const [rows,pack]=await Promise.all([json(path+'?v=20261212-historical1'),repair?.eligible(path)?repair.load(json):null]);
+ if(!Array.isArray(rows)||!rows.length)throw Error('地图分片无效：'+path);
+ const patched=pack?repair.apply(path,rows,pack):null;geometryCache.set(path,patched||rows);
+ while(geometryCache.size>5)geometryCache.delete(geometryCache.keys().next().value)}out.push(...geometryCache.get(path))}return out}
 // Optional historical overlays use the registered election-date reference
 // geometry. Current geometry is allowed only for the contemporaneous 2026
 // reference, explicitly identified as a reference and never as an exact line.

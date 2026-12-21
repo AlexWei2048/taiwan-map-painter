@@ -2929,7 +2929,10 @@ function ensureMapDetails(){
   mapLoadState.villages='loading';
   detailRequests.villages=fetchMapJson('assets/map-villages-current.json?v=20261212-village1','村里地图版本').then(async meta=>{
    if(meta.date!=='2026-11-26'||!Number.isInteger(meta.count)||meta.count<7000||!Number.isInteger(meta.parts)||meta.parts<1||meta.parts>22)throw Error('村里地图版本不正确');
-   const parts=await Promise.all(Array.from({length:meta.parts},(_,i)=>i+1).map(n=>fetchMapJson('assets/map-villages-current-'+n+'.json?v=20261212-village1','村里地图第'+n+'部分')));
+   const repair=globalThis.VillageGeometryRepair;
+   const paths=Array.from({length:meta.parts},(_,i)=>'assets/map-villages-current-'+(i+1)+'.json');
+   const [rawParts,pack]=await Promise.all([Promise.all(paths.map((path,i)=>fetchMapJson(path+'?v=20261212-village1','村里地图第'+(i+1)+'部分'))),repair?.load(path=>fetchMapJson(path,'村界显示修正'))]);
+   const parts=rawParts.map((rows,i)=>pack?(repair.apply(paths[i],rows,pack)||rows):rows);
    const rows=parts.flat(),towns=new Map(data.towns.map(f=>[f.id,f]));
    if(rows.length!==meta.count||new Set(rows.map(f=>f.id)).size!==meta.count||rows.some(f=>!/^\d{11}$/.test(f.id)||!f.d||!f.name||towns.get(f.townId)?.county!==f.county))throw Error('村里边界数据不完整');
    data.villageMetadata=meta;data.currentVillageMetadata=meta;data.villages=rows;mapLoadState.villages='ready';syncVillageControls();render();return true
