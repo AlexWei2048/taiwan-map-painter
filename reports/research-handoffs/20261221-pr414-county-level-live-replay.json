@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "kind": "independent-review-candidate-not-closure-approval",
+  "pr": 414,
+  "head": "855465b675fd84f58c1f13413b61fd1dea6d5d52",
+  "checkedMain": "1776db4b5d113239682d28c30853cac3680302e1",
+  "contestDate": "1994-01-29",
+  "office": "township",
+  "nature": "regular",
+  "fields": [
+    "electorate",
+    "ballots",
+    "valid",
+    "invalid"
+  ],
+  "records": [
+    {
+      "county": "桃園縣",
+      "scope": "county_summary_only",
+      "value": [
+        891365,
+        646373,
+        612280,
+        34093
+      ],
+      "candidates": 29,
+      "url": "https://ws.tycg.gov.tw/Download.ashx?n=MDAzLTk15bm06KGM5pS%2F57WE57mULnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMTUyL1JlbEZpbGUvMTg1NjIvMTI0MDI1Ny8wMDMtOTXlubTooYzmlL%2FntYTnuZQucGRm",
+      "pages": [
+        20,
+        21
+      ],
+      "sha256": "ca4ab165512374e63eba69d9eaa77b1146044292c653c1c5ebc0cfb13c2c4eed",
+      "sourceStatus": "independently refetched exact original hash and read table"
+    },
+    {
+      "county": "苗栗縣",
+      "scope": "county_summary_only",
+      "value": [
+        363697,
+        295196,
+        284990,
+        10206
+      ],
+      "candidates": 44,
+      "url": "https://webws.miaoli.gov.tw/Download.ashx?icon=.pdf&n=MTEy5bm057Wx6KiI5bm05aCxICg3MykucGRm&u=LzAwMS9VcGxvYWQvNDE1L3JlbGZpbGUvOTczMi83ODg4NjUvMWUwOGIxN2ItZGI1My00ZDJkLWE5MDAtODA4YjlhMWNjYzRlLnBkZg%3D%3D",
+      "pages": [
+        122,
+        123
+      ],
+      "sha256": null,
+      "sourceStatus": "verified indexed official page text; direct download 503; not fingerprint-verified"
+    },
+    {
+      "county": "彰化縣",
+      "scope": "county_summary_only",
+      "value": [
+        804094,
+        643674,
+        614539,
+        29135
+      ],
+      "candidates": 55,
+      "url": "https://ctrl.chcg.gov.tw/files/101%E5%B9%B4%E5%BD%B0%E5%8C%96%E7%B8%A3%E7%B5%B1%E8%A8%88%E5%B9%B4%E5%A0%B1_16_1081217_2025.pdf",
+      "pages": [
+        173,
+        174
+      ],
+      "sha256": "995c5bcd28ad8d4d9e82c551316aafb2713f6f01410fb1b0837a920a61ae3a3f",
+      "sourceStatus": "independently refetched exact original hash and read table"
+    },
+    {
+      "county": "臺南縣",
+      "scope": "county_summary_only",
+      "value": [
+        703292,
+        564270,
+        552266,
+        12004
+      ],
+      "candidates": 86,
+      "url": "https://w3fs.tainan.gov.tw/001/Upload/2/attachment/9370/107/1010718stat001.pdf",
+      "pages": [
+        166,
+        167
+      ],
+      "sha256": "09fb323c6fae286f92905e64ea2fa6c1155098ab6f91b974555d995c6a819381",
+      "sourceStatus": "independently refetched exact original hash and read table"
+    }
+  ],
+  "publicAsset": "assets/history-local-1994.json",
+  "publicGitBlob": "0f389348f65579ca95c3fa3c67c1a58e25f140c5",
+  "publicSha256": "4b7499ee347a02d96599845c8dbb58478f6228a9021bbeee4dcde5f0c2f3b1d8",
+  "existingRelease": {
+    "number": 1059,
+    "sha": "633eb44f9ae46ec707afc8f5502931ee3faf20d8",
+    "verifyLiveRun": 50277196891
+  },
+  "verifiedExistingFields": 16,
+  "newFields": 0,
+  "scopeOutsideSubmittedDelivery": "乡镇候选人票表与当届村里／边界分别留原任务，不用县级汇总补齐。",
+  "remainingBeforeApproval": [
+    "苗栗官方 PDF 直接下载恢复后复核原件字节指纹；不把四县汇总当成乡镇票表。",
+    "确认正式受控结案所需的稳定范围键，当前不批准、不直接关闭。"
+  ]
+}
