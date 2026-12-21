@@ -1,14 +1,15 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "20261221-taichung-d5-2019-villages",
-  "release": "release/20261221-taichung-d5-2019-villages",
-  "base": "ef7dc2bb04c9c7eb2577628ca28d4b4ca52bfee7",
+  "reviewRevision": "20261221-dated-county-and-constituency-references",
+  "release": "release/20261221-dated-county-and-constituency-references",
+  "base": "e0bdcb0bd3ebf8d1b31d0621286a2038314dbeba",
   "acceptedCandidates": [
-    "310a593e57746dc4f7969be7ffa1b46fb6b853aa"
+    "7af979c4ac035698494b8a6f2d09d24ee6309eff",
+    "2a10303c44544fd8a8e9ca2b271055e97bf68e3a"
   ],
   "remaining": [
-    "224 of 224 verified official residential voting scopes aggregate to 78 villages; all 4 vote columns and four turnout columns reconcile to two districts and constituency.",
-    "78 historic reference shapes: 2019-11-21 vector, with same village roster/codes in 2015-10-01 snapshot, no exact election-day boundary claim.",
-    "No main write, no research closure, no upper-level statistics replacement."
+    "66 dynamically loaded county map shards, 1104 township and 394 regional constituency references. Preserve the already deployed 2019 Taichung D5 by-election routes and asset cache keys.",
+    "Do not treat dated renderable boundaries as verified election-day legal linework; retain voting results, scope exceptions and all true data gaps.",
+    "Require exact release head CI and protected merge. After deployment verify all publicly changed layers and real browser interaction."
   ]
 }
