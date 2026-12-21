@@ -289,7 +289,7 @@
    const [shard,ready,geometryReference,regionalMap,kaohsiungVillages]=await Promise.all([
     HistoryLegislative.load(year),snapshot(),
     year===1992?HistoryLegislative.load(1995):Promise.resolve(null),
-    year>=2008?HistoryLegislative.loadMap():Promise.resolve(null),
+    year>=2008?HistoryLegislative.loadMap(undefined,year):Promise.resolve(null),
     HistoryLegislative.loadKaohsiungVillages(year),
     // Profile failures must not prevent browsing valid election results.
     HistoryLegislativeTurnout.load(year).catch(error=>{console.warn('历史投票统计暂未载入',error.message);return null})
@@ -1428,6 +1428,7 @@
   if(!f||!f.county)return '';
   if(regionalLegislativeTownView())return recordsInView().find(r=>r.county===f.county&&r.town===f.name)?.district||'';
   if(f.name===f.county&&scale==='county')return '本县市汇总，包含本县市各区域民代选区。';
+  if(legislativeYear===2020&&f.scopeEvidence?.documentNumber==='1083150480'&&f.scope)return f.scope;
   if(scopeIndexSnapshot!==snapshotData){scopeIndexSnapshot=snapshotData;scopeIndex=HistoryCore.legislativeScopeIndex(snapshotData?.rows,norm)}
   const actual=HistoryCore.legislativeScope(scopeIndex,norm(f.county),f.number||f.name);
   if(actual)return actual+(actual.includes('部分里')?'；具体里别以当届选区公告为准':'');
@@ -1445,6 +1446,10 @@
   const value=provinceMode()?'法定选区为'+f.county+'；乡镇为分票范围。':assemblyMode()?'本地区名单票统计；不分配当地当选席次。':legislativeTownView()||councilTownView()?'本地区分票统计；当选依据原选区正式结果。':legislativeMode?legislativeScopeText(f):kind==='council'?councilScopeText(d):'';
   node.replaceChildren();node.hidden=!value;if(!value)return;
   const label=document.createElement('strong');label.textContent='选区范围：';node.append(label,mainlandTerms(value));
+  if(legislativeMode&&legislativeYear===2020&&legislativeBallot==='regional'&&f.scopeEvidence?.documentNumber==='1083150480'&&value===f.scope){
+   const source=document.createElement('a');source.href=f.scopeEvidence.source+'#page=7';source.target='_blank';source.rel='noopener';
+   source.textContent='2020年当届选区公告';node.append(' · ',source);
+  }
   if(d?.scopeSource){
    const link=document.createElement('a');link.href=d.scopeSource;link.target='_blank';link.rel='noopener';
    link.textContent='当届里别资料';node.append(' · ',link);
