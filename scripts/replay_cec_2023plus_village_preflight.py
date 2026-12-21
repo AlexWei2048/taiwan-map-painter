@@ -1,7 +1,9 @@
 import zipfile,csv,io,hashlib,json,sys
 from pathlib import Path
 from collections import defaultdict
-D=Path(__file__).parent; site=Path(sys.argv[1])
+if len(sys.argv)!=3:
+ raise SystemExit("usage: replay_cec_2023plus_village_preflight.py <pinned-project-checkout> <evidence-dir-with-cec-votedata.zip>")
+site=Path(sys.argv[1]); D=Path(sys.argv[2])
 archive=D/'cec-votedata.zip'; z=zipfile.ZipFile(archive)
 sha=lambda b:hashlib.sha256(b).hexdigest()
 zh=sha(archive.read_bytes())
@@ -62,7 +64,7 @@ for n in z.namelist():
  tv={'宜蘭縣議會':0,'新竹縣議會':1,'臺中市議會':2}
  tvpath=next((D/f'tv{i}.csv' for s,i in tv.items() if s in name),None)
  sibling=None
- if tvpath:
+ if tvpath and tvpath.is_file():
   tvdict=defaultdict(dict)
   for row in csv.DictReader(io.StringIO(tvpath.read_text(encoding='utf-8-sig'))):
    k=(normalize(row['鄉鎮市區']),normalize(row['村里']))
