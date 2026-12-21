@@ -118,7 +118,7 @@ function reconcile(s){
    }
   }
  }
- if(s.year===2020&&s.electionDate==='2020-01-11'&&s.office==='legislative'&&s.ballot==='regional'&&['10005','10008','10014','10017','10018','10020'].includes(s.countyCode)){
+ if(s.year===2020&&s.electionDate==='2020-01-11'&&s.office==='legislative'&&s.ballot==='regional'&&['10005','10008','10014','10017','10018','10020','10007','10009','10010'].includes(s.countyCode)){
   const parent=read('assets/history-legislative-2020.json',p=>JSON.parse(fs.readFileSync(p)));
   const q=read('assets/history-legislative-turnout-2020.json',p=>JSON.parse(fs.readFileSync(p))).ballots.regional;
   const x=s.county;
