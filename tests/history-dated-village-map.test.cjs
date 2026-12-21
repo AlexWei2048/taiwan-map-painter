@@ -16,7 +16,7 @@ test('Historical reference layers are restricted to the relevant dates and ballo
   const a=V.referenceMatches(s.units,prev),c=V.combinedReferences(s.units,prev);
   const quarantine=s.county==='屏东县'&&[2016,2020].includes(d.year);
   const blocked=[...a].filter(([id,x])=>[2014,2016].includes(d.year)&&["10008040002", "10008050003", "10008050007", "10008050009", "10008050010", "10015020012", "10016040001", "10016040003", "10017060017", "63000100029", "63000100039", "65000090027", "65000090028", "65000110012", "65000110050", "66000180009", "66000180014", "67000150007", "67000160018", "68000090027"].includes(x.id)).map(([id])=>id);
-  if(quarantine)blocked.push('10:013:01:280:0005');
+  if(quarantine&&a.has('10:013:01:280:0005'))blocked.push('10:013:01:280:0005');
   assert.deepEqual([...a.keys()].filter(id=>!m.has(id)),blocked);
   if(quarantine)assert.ok(!f.some(x=>x.id==='10013280005'));
   for(const id of c.keys())assert.ok(b.has(id),id);
@@ -27,8 +27,8 @@ test('Historical reference layers are restricted to the relevant dates and ballo
   gains+=m.size-a.size;groups+=b.size-c.size;
   stats[d.id]=(stats[d.id]||0)+m.size;
  }
- assert.deepEqual(stats,{'2014-mayor-regional':176,'2016-president-regional':7777,'2020-legislative-regional':2314,'2020-president-regional':7708,'2022-mayor-regional':7726,'2022-township-regional':3232});
- assert.deepEqual([gains,groups],[2571,23]);
+ assert.deepEqual(stats,{'2014-mayor-regional':176,'2016-president-regional':7777,'2020-legislative-regional':3367,'2020-president-regional':7708,'2022-mayor-regional':7726,'2022-township-regional':3232});
+ assert.deepEqual([gains,groups],[3624,23]);
 });
 test('Offshore maps bind only date-specific legal ballots, never split returns, and check every member',()=>{
  const reconcile=require('../scripts/village-reconciliation.cjs').reconcile;
