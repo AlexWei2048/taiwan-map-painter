@@ -3769,9 +3769,16 @@ function appendAssembly1991Lienchiang(out,p,stage,norm=defaultNorm){
  if(derived!==1||p.borrowedOrDerived?.length!==1||p.borrowedOrDerived[0].raw!==null||p.borrowedOrDerived[0].value!==0||ct.validVotes!==2415||ct.ballotsCast!==2445||ct.invalidVotes!==30||ct.registeredVoters!==3162||ct.validVotes+ct.invalidVotes!==ct.ballotsCast||ct.turnoutPrintedPct!==77.33||Number((100*ct.ballotsCast/ct.registeredVoters).toFixed(2))!==77.32)bad();
  for(const [i,c] of cols.entries()){const r=s.candidates.find(x=>x.number===c.number&&x.name===c.name);if(!r||r.votes!==ct.candidateVotes[i]||r.votes!==ts.reduce((n,t)=>n+t.candidateVotes[i],0))bad();}
  if(['registered_voters','ballots_cast','valid_votes','invalid_votes'].some((k,i)=>s.statistics[k]!==[ct.registeredVoters,ct.ballotsCast,ct.validVotes,ct.invalidVotes][i]))bad();
- const note='1991连江四乡12格候选票、13所39格（38原报转录＋桥仔1格闭合推导0），均回加至现行县级三人票。县志独立支持县级得票及当选；同期报纸原页已独立复核，仍作为同期来源档案，不升格为正式分乡票表，不增加县级候选人数或席次。县级报道投票率77.33%，按人数复算77.32%，原值并存。12月23日同期报道原页可直接读到南竿、北竿、东引三乡选举人数。莒光跨栏排字有歧义，不能用县级差额回填。四乡分乡实投原报合计2,475，与县级2,445不符，分乡实投及无效票继续留空。';
+ const extra=voterSource.derivedArchiveJuguang;
+ if(extra&&(
+  extra.method!=='sum_of_two_as_printed_subarea_electorates'||JSON.stringify(extra.sourcePages)!=='[45,43]'||
+  JSON.stringify(extra.componentRows)!=='[["西莒",178],["東莒",138]]'||
+  JSON.stringify(st.filter(x=>x.town==='莒光鄉').map(x=>x.asPrintedScope))!=='["西莒","東莒"]'||
+  extra.total!==extra.componentRows.reduce((sum,row)=>sum+row[1],0)||extra.officialTownTotalVerified!==false
+ ))bad();
+ const note='1991连江四乡12格候选票、13所39格（38原报转录＋桥仔1格闭合推导0），均回加至现行县级三人票。县志独立支持县级得票及当选；同期报纸原页已独立复核，仍作为同期来源档案，不升格为正式分乡票表，不增加县级候选人数或席次。县级报道投票率77.33%，按人数复算77.32%，原值并存。12月23日同期报道原页可直接读到南竿、北竿、东引三乡选举人数。莒光跨栏排字有歧义，不能用县级差额回填。四乡分乡实投原报合计2,475，与县级2,445不符，分乡实投及无效票继续留空。'+(extra?' 西莒、东莒原报分别列178、138位选举人，合计316，仅作同时期报道分项合计，尚非正式乡级原表。':'');
  const metrics=[{group:'geography',label:'连江分乡候选票（同期报纸原页已复核）',complete:12,total:12},{group:'geography',label:'连江投开票所票格（38转录＋1推导）',complete:39,total:39},{group:'statistics',label:'连江分乡有效票（逐人票和）',complete:4,total:4},{group:'statistics',label:'连江分乡选举人数（同期报道）',complete:3,total:4},{group:'statistics',label:'连江分乡实投及无效票',complete:0,total:8}];
- for(const e of [county,out.all])addArchiveReview(e,metrics,note,[assembly1991LienchiangPath,'sources/history-expansion/research/1991-lienchiang-assembly-local-returns/newspaper-replay.json'],e===county?{title:'1991连江四乡候选人得票（同期报纸原页）',headers:['乡镇',...cols.map(c=>norm(c.name)),'有效票（票和）','选举人数（同期报道）'],rows:ts.map(t=>[norm(t.town),...t.candidateVotes,t.validVotes,t.registeredVoters??'待核']),links:[['候选票来源：同期马祖日报第2版',p.source.url],['选举人数来源：12月23日马祖日报第2版',voterSource.url],['县志公开转录','https://board.matsu.idv.tw/board_view.php?board=142&link=69967&pid=69967&start=14']]}:null);
+ for(const e of [county,out.all])addArchiveReview(e,metrics,note,[assembly1991LienchiangPath,'sources/history-expansion/research/1991-lienchiang-assembly-local-returns/newspaper-replay.json'],e===county?{title:'1991连江四乡候选人得票（同期报纸原页）',headers:['乡镇',...cols.map(c=>norm(c.name)),'有效票（票和）','选举人数（同期报道）'],rows:ts.map(t=>[norm(t.town),...t.candidateVotes,t.validVotes,t.registeredVoters??(t.town==='莒光鄉'&&extra?extra.total+'（原报东西莒相加，待官方核对）':'待核')]),links:[['候选票来源：同期马祖日报第2版',p.source.url],['选举人数来源：12月23日马祖日报第2版',voterSource.url],['县志公开转录','https://board.matsu.idv.tw/board_view.php?board=142&link=69967&pid=69967&start=14']]}:null);
  county.assembly1991LienchiangLocalReturns={status:'secondary-primary-pending',sourceReplayStatus:'contemporary-newspaper-original-page-verified',towns:ts,stations:st,source:p.source,registeredVoterSource:voterSource,derived:p.borrowedOrDerived};return out;
 }
 

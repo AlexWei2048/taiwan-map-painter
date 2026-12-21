@@ -5,7 +5,7 @@ const snap=year=>({year,rows:all.map(county=>({level:'district',electorate:'regi
 const asset=require('../assets/history-legislative-2020-island-reference.json');
 test('only 2020 offshore regional shapes use dated historical reference paths',async()=>{
  const paths=[];
- const fetch=async path=>({ok:true,json:async()=>{paths.push(path);return path.includes('island-reference')?asset:path.includes('taoyuan-reference')?require('../assets/history-legislative-2020-taoyuan-reference.json'):map}});
+ const fetch=async path=>({ok:true,json:async()=>{paths.push(path);return path.includes('island-reference')?asset:path.includes('taoyuan-reference')?require('../assets/history-legislative-2020-taoyuan-reference.json'):path.includes('taichung-central-reference')?require('../assets/history-legislative-2020-taichung-central-reference.json'):map}});
  const m=await L.loadMap(fetch,2020), out=L.periodSingleMemberGeometry(snap(2020),m);
  const before=L.periodSingleMemberGeometry(snap(2024),m);
  for (const [i,c] of all.slice(0,3).entries()){
