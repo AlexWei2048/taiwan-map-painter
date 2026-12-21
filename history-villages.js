@@ -227,6 +227,11 @@ function drawContent(){if(!host||!context||!document.body.classList.contains('vi
   const scope=note('基隆市少数民族议员：仅显示已核实的平地22里和山地6里，不代表全市或选区总票。着色仅用 2026-11-26 参考图资，非投票日法定边界；合报及未核范围不分摊。');
   scope.id='villageKeelung762Scope';host.append(scope);
  }
+ const tainanPlainsReference=[...(loaded.shards||[]),...(loaded.panels||[]).flatMap(p=>p.data?.shards||[])].some(s=>s.coverageScope==='tn798_plains_421_single_reference_only');
+ if(tainanPlainsReference){
+  const scope=note('台南市平地少数民族议员：421个已匹配的单里使用 2026-11-26 参考图资，非投票日法定边界。四处图资异体字按市府同代码名册对照；47组合报只保留票表，不拆票、不着色。');
+  scope.id='villageTainan798PlainsRefScope';host.append(scope);
+ }
  const changhuaScopes=[...(loaded.shards||[]),...(loaded.panels||[]).flatMap(p=>p.data?.shards||[])].some(s=>/^ch783_(plains|mountain)_verified_whole_villages_from_archive$/.test(s.coverageScope||''));
  if(changhuaScopes){
   const scope=note('彰化县少数民族议员：村里结果仅显示已核实的平地192里和山地265里，不代表全县或选区总票。着色仅用 2026-11-26 参考图资，非投票日法定边界；合报及未核范围不分摊。');

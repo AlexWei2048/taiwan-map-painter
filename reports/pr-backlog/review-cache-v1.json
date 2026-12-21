@@ -11721,8 +11721,8 @@
       "number": 832,
       "head": "f586d615ae4529f2efe0f2365e72c9bf2465f03d",
       "reviewActor": "main-chat",
-      "reviewedAtMain": "ba019726f1c9038cee6c6f894f5badfb5177f224",
-      "reviewId": "20261216-printed-archive-832",
+      "reviewedAtMain": "711dbb4e54b806a7648ecdc0e30f162d2b2c3194",
+      "reviewId": "20261221-changhua-pr832-exact-retained-scope",
       "scope": "data",
       "disposition": "verified",
       "closureApproved": false,
@@ -11730,7 +11730,8 @@
         "2026:10007:printed:408"
       ],
       "remaining": [
-        "另交的12项设所范围差异待独立原件复核，北斗0875不重复加票。"
+        "12站×票种范围差异不在正式单村里；原有报表和零值保留",
+        "北斗0875的2有效票及芬园0247不复制、不拆分、不推定法定辖里。"
       ],
       "exclusions": [],
       "release": {
@@ -11754,7 +11755,7 @@
       "dependencies": [
         {
           "path": "AGENTS.md",
-          "blob": "d58d7cefcee058a0dcefc11e175e2a85a6ca00de",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f",
           "kind": "rule"
         },
         {
@@ -11769,17 +11770,17 @@
         },
         {
           "path": "docs/collaboration-v2.md",
-          "blob": "8f4a0e415a2937ece5be2288ecada1e218966367",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b",
           "kind": "rule"
         },
         {
           "path": "docs/release-process.md",
-          "blob": "2ee118c996fcfb28e7f2395aedb907fbe11413e8",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66",
           "kind": "rule"
         },
         {
           "path": "docs/village-elections.md",
-          "blob": "647434bc5c39e312330fd4333d16e4f4c76922e4",
+          "blob": "0f6eed30a1c8fa68f9da6d9c4cde258162e55e67",
           "kind": "rule"
         },
         {
@@ -11788,134 +11789,49 @@
           "kind": "rule"
         },
         {
-          "path": "scripts/village-evaluation.cjs",
-          "blob": "ba92524e61bcbbbe99b8b0881b652051569ca8d9",
-          "kind": "runtime"
-        },
-        {
-          "path": "reports/village-completeness.json",
-          "blob": "f945b48844144ba963d26752e16b9da63c22f8f3",
+          "path": "reports/pr-backlog/20261221-pr832-retained-scope.json",
+          "blob": "273017b7ec8990bbc583870f101bac71dab3f63b",
           "kind": "audit"
         },
         {
-          "path": "scripts/council-reporting-supplement-audit.cjs",
-          "blob": "c48382fa34d0308702cdd11a7a11e3f9cd6ddf0a",
+          "path": "assets/village-elections/2026-council-plains/10007.json",
+          "blob": "0fb244a3e395713f7d9f09a9c9c8c406dd3c4f42",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-elections/2026-council-mountain/10007.json",
+          "blob": "3bbc370fd5028237cd036a9dba3d1c35f109b085",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-precincts/2026-council-reporting-10007-plains-783-glyph-expanded.json",
+          "blob": "32792f6bdf80f3bca58bf57532f29cac3ce19299",
+          "kind": "production"
+        },
+        {
+          "path": "assets/village-precincts/2026-council-reporting-10007-mountain-783-glyph-expanded.json",
+          "blob": "e2872965afcb3660e3660eb2721614f69983f990",
+          "kind": "production"
+        },
+        {
+          "path": "scripts/council-reporting-changhua-783-intake-audit.cjs",
+          "blob": "3eb078763c7d0e8151527b0a886b99fb5c18a2a6",
           "kind": "runtime"
         },
         {
-          "kind": "production",
-          "path": "assets/village-precincts/2026-council-reporting-67000-plains.json",
-          "blob": "e2ebe6cb71bb7928380e1b75662c08053c255339"
-        },
-        {
-          "kind": "production",
-          "path": "assets/village-precincts/2026-council-reporting-67000-mountain.json",
-          "blob": "6ccce783e14e33bdbaa60ea857a058f6e6ce61f4"
-        },
-        {
-          "kind": "production",
-          "path": "assets/village-precincts/2026-council-reporting-68000-plains.json",
-          "blob": "9447672ac7817d3b8fb311bddbf113e66a3d4e1b"
-        },
-        {
-          "kind": "production",
-          "path": "assets/village-precincts/2026-council-reporting-68000-mountain.json",
-          "blob": "8ed993cb48a94135c6db21bff7efa5971ebc7769"
-        },
-        {
-          "kind": "production",
-          "path": "assets/village-precincts/2026-council-reporting-10007-plains.json",
-          "blob": "dbc902f9a77cf37049d540d6789df5358e87e464"
-        },
-        {
-          "kind": "production",
-          "path": "assets/village-precincts/2026-council-reporting-10007-mountain.json",
-          "blob": "eda0ee9c5cd15bbd981a2daa3b41a9c9885a5028"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/pr-archive/printed-2026/832/2026-changhua-indigenous-official-report-unit-statistics.md",
-          "blob": "7b2f3ace321aa19438bad52d181f0a8371ebb704"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/pr-archive/printed-2026/832/CHANGHUA-REPORTING-INTAKE.md",
-          "blob": "eae0e3c2dd121f2a21cc4e89b6495784a8a67774"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/pr-archive/printed-2026/832/UNRESOLVED-CHECKSUMS.sha256",
-          "blob": "9a378fcd2659be3c9b18fd550bb81babcd7fe8f6"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/pr-archive/printed-2026/832/UNRESOLVED-SCOPE.md",
-          "blob": "fa54ca99e0fff2d63cd2ed938887971e1eed362c"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/pr-archive/printed-2026/832/candidate-changhua-reporting-units.json.gz",
-          "blob": "93a27c1e8a984e5c7edc2df322dbca12fc26f6bf"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/pr-archive/printed-2026/832/changhua-reporting-candidate.json",
-          "blob": "a19940193334e2da3102a7a6aff8d5d4a6dd459b"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/pr-archive/printed-2026/832/cross-check-832.py",
-          "blob": "cfc45a1aaac71238df0cfbb9fda2f2a86e2652e3"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/pr-archive/printed-2026/832/fetch-inputs.sh",
-          "blob": "0ce933026e981f572444795f6dbdbcb879f14cec"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/pr-archive/printed-2026/832/metrics-and-sources.json",
-          "blob": "3facdbabd9fae3c76553461accfda17b1135d531"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/pr-archive/printed-2026/832/new-original-report-unit-statistics.json.gz",
-          "blob": "ea55e1f8bfdce5275dd0f6778920d462f5fb481b"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/pr-archive/printed-2026/832/reconcile-changhua.py",
-          "blob": "e89678d312026c26a08e22197f5ba91b5dbb450a"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/pr-archive/printed-2026/832/reference-inputs.tsv",
-          "blob": "4b2e96824be787bcdd477a51b21a2475b3493663"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/pr-archive/printed-2026/832/scope-and-reporting-differences.json.gz",
-          "blob": "c1e472b9f8228eeae564f0a2fba570a9b2d44b27"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/pr-archive/printed-2026/832/unresolved-sources.json",
-          "blob": "2008c01c145b20d0f1d7f42ccd6f8f9f063f2864"
-        },
-        {
-          "kind": "evidence",
           "path": "sources/pr-archive/printed-2026/832/unresolved-stations.json",
-          "blob": "5f59e9ec54b1a7455ee31b8fdd1ae959b60d25e3"
+          "blob": "5f59e9ec54b1a7455ee31b8fdd1ae959b60d25e3",
+          "kind": "evidence"
         },
         {
-          "kind": "evidence",
-          "path": "sources/pr-archive/printed-2026/832/verify-county.py",
-          "blob": "216d74bfc2bebd89ad4867e807e5dc0a7f33ca14"
+          "path": "sources/pr-archive/printed-2026/832/unresolved-sources.json",
+          "blob": "2008c01c145b20d0f1d7f42ccd6f8f9f063f2864",
+          "kind": "evidence"
         },
         {
-          "kind": "evidence",
-          "path": "sources/pr-archive/printed-2026/832/verify-unresolved-stations.py",
-          "blob": "dcbddee258329193b3b964c2f0c494900d742338"
+          "path": "sources/pr-archive/printed-2026/832/candidate-changhua-reporting-units.json.gz",
+          "blob": "93a27c1e8a984e5c7edc2df322dbca12fc26f6bf",
+          "kind": "evidence"
         }
       ]
     },

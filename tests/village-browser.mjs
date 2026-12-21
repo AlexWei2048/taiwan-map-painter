@@ -867,3 +867,15 @@ test('Scoped recount comparison shows announced county totals, does not leak int
  assert.equal(await recount.locator('tbody tr').count(),9);
  assert.match(await recount.innerText(),/24,644/);
 });
+
+test('Tainan plains retains combined tables and colors only the documented single-village references',{timeout:90000},async t=>{
+ const p=await page(t,route('council',2026,'台南市','plains'));
+ const scope=p.locator('#villageTainan798PlainsRefScope');await scope.waitFor();
+ assert.match(await scope.innerText(),/421.*2026-11-26.*非投票日法定边界.*47组合报/);
+ assert.deepEqual(await p.evaluate(()=>{const x=HistoryVillages.getData();return [x.units.length,x.matches.size,x.units.filter(u=>u.unitType==='combined'&&x.matches.has(u.id)).length]}),[468,421,0]);
+ const town=await p.evaluate(()=>{const x=HistoryVillages.getData();return x.units.find(u=>x.matches.has(u.id)).townCode});
+ await p.selectOption('#villageTownFilter',town);
+ const first=p.locator('#villageMap path[data-unit][tabindex="0"]').first();await first.waitFor();await first.focus();await p.keyboard.press('Enter');
+ if(await p.locator('#historyResultDialog').evaluate(d=>d.open))await p.locator('#closeHistoryResult').click();
+ await p.locator('#villageDetail table').first().waitFor();
+});
