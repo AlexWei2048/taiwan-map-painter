@@ -306,6 +306,12 @@ function publish(read,save,report,tasks,recorded,summary){
     r.reportingArchiveOnlyRows=overlap.archiveOnly;
     r.reportingArchiveStatisticsAlreadyPublished=overlap.statisticsAlreadyPublished;
    }
+   else if(isMulti&&r.countyCode==='10014'&&['plains','mountain'].includes(r.ballot)){
+    if(g.adoptedIntoVillage!==139||g.rows!==139||r.file!=='assets/village-elections/2026-council-'+r.ballot+'/10014.json')throw Error('台东逐村里已接入的原印统计链不符 '+r.id);
+    r.reportingArchiveRowsIncludedInFormal=g.adoptedIntoVillage;
+    r.reportingArchiveOnlyRows=0;
+    r.reportingArchiveStatisticsAlreadyPublished=g.adoptedIntoVillage*4;
+   }
    else if(r.countyCode==='67000'&&r.ballot==='plains'){
     const overlap=require('./council-reporting-tainan-plains-table-intake-audit.cjs').audit(read,g.file,true);
     r.reportingArchiveRowsIncludedInFormal=overlap.linked;
