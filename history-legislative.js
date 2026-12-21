@@ -371,7 +371,12 @@
   const norm=v=>normalize(String(v||''));
   const modern=singleMemberGeometry(snapshot,modernMap,normalize,modernCounty);
   if(snapshot.year===2020)return modern.map(feature=>{
-   if(!['桃园市','桃園市'].includes(norm(feature.county)))return feature;
+   if(!['桃园市','桃園市'].includes(norm(feature.county))){
+    const island=modernMap?.islands2020?.find(x=>norm(x.county)===norm(feature.county)&&x.number===feature.number);
+    return island?{...feature,d:island.d,box:island.box,center:island.center,labelAnchor:island.labelAnchor,
+     geometryPeriod:'2019-11-21',geometryQuality:'historical-reference',geometryReferenceSourceCount:island.sourceCount,
+     historicalBoundaryNote:'按2020年公告全县范围及2019年11月村里图汇合；历史参考，非投票日法定界线。'}:feature;
+   }
    const scope=TAOYUAN_2020_SCOPE[feature.number];
    const ref=modernMap?.taoyuan2020?.find(x=>x.number===feature.number);
    if(!scope&&!ref)return feature;
@@ -754,7 +759,13 @@
   if(!geometry.every((x,i)=>x.county==='桃园市'&&x.number===i+1&&x.sourceCount===TAOYUAN_2020_REFERENCE_COUNTS[i]&&typeof x.d==='string'&&/^M[MLZ0-9.,-]+Z$/.test(x.d)&&Array.isArray(x.box)&&x.box.length===4&&x.box.every(Number.isFinite)&&x.box[0]<x.box[2]&&x.box[1]<x.box[3]&&finitePair(x.center)&&finitePair(x.labelAnchor)&&x.labelAnchor[0]>x.box[0]&&x.labelAnchor[0]<x.box[2]&&x.labelAnchor[1]>x.box[1]&&x.labelAnchor[1]<x.box[3]))throw Error('桃园历史参考图资范围不完整');
   return geometry;
  }
- let taoyuanReferenceLoad;
+ const ISLAND_2020_REFERENCE=[['09007-01','连江县',22],['09020-01','金门县',37],['10016-01','澎湖县',96]];
+ function island2020ReferenceRows(doc){
+  if(doc?.schemaVersion!==1||doc.kind!=='historical-reference'||doc.electionDate!=='2020-01-11'||doc.referenceDate!=='2019-11-21'||doc.verifiedElectionDayLegalGeometry!==false||doc.scopeEvidence!=='CEC 1083150480'||!Array.isArray(doc.districts)||doc.districts.length!==3)throw Error('离岛历史参考图资版本不符');
+  if(!doc.districts.every((x,i)=>x.id===ISLAND_2020_REFERENCE[i][0]&&x.county===ISLAND_2020_REFERENCE[i][1]&&x.number===1&&x.sourceCount===ISLAND_2020_REFERENCE[i][2]&&typeof x.d==='string'&&/^M[MLZ0-9.,-]+Z$/.test(x.d)&&Array.isArray(x.box)&&x.box.length===4&&x.box.every(Number.isFinite)&&x.box[0]<x.box[2]&&x.box[1]<x.box[3]&&finitePair(x.center)&&finitePair(x.labelAnchor)&&x.labelAnchor[0]>x.box[0]&&x.labelAnchor[0]<x.box[2]&&x.labelAnchor[1]>x.box[1]&&x.labelAnchor[1]<x.box[3]))throw Error('离岛历史参考图资范围不完整');
+  return doc.districts;
+ }
+ let taoyuanReferenceLoad,islandReferenceLoad;
  async function loadMap(fetcher=root.fetch,year){
   if(!mapLoad)mapLoad=(async()=>{const response=await fetcher('assets/map-legislative.json?v=20261031-split-v25',{cache:'default'});if(!response.ok)throw Error('立法机构民代选区地图 HTTP '+response.status);const map=await response.json();if(!Array.isArray(map.legislative)||map.legislative.length!==73)throw Error('立法机构民代选区地图校验未通过');return map})().catch(error=>{mapLoad=null;throw error});
   if(year!==2020)return mapLoad;
@@ -763,8 +774,13 @@
    if(!response.ok)throw Error('桃园历史参考图 HTTP '+response.status);
    return taoyuan2020ReferenceRows(await response.json());
   })().catch(error=>{taoyuanReferenceLoad=null;console.warn('桃园历史参考图未载入，保留原示意轮廓',error.message);return null});
-  const [map,taoyuan2020]=await Promise.all([mapLoad,taoyuanReferenceLoad]);
-  return taoyuan2020?{...map,taoyuan2020}:map;
+  if(!islandReferenceLoad)islandReferenceLoad=(async()=>{
+   const response=await fetcher('assets/history-legislative-2020-island-reference.json?v=20261221-island-reference1',{cache:'default'});
+   if(!response.ok)throw Error('离岛历史参考图 HTTP '+response.status);
+   return island2020ReferenceRows(await response.json());
+  })().catch(error=>{islandReferenceLoad=null;console.warn('离岛历史参考图未载入，保留原示意轮廓',error.message);return null});
+  const [map,taoyuan2020,islands2020]=await Promise.all([mapLoad,taoyuanReferenceLoad,islandReferenceLoad]);
+  return taoyuan2020||islands2020?{...map,...(taoyuan2020?{taoyuan2020}:{}),...(islands2020?{islands2020}:{})}:map;
  }
  function regionalPrecinctDownload({year,office,ballot,county,town,scope}={}){
   if(office!=='legislative'||ballot!=='regional'||town)return null;

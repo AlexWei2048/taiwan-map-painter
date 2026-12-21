@@ -5682,3 +5682,23 @@ test('Official 2020 Taoyuan district panel uses the election-year village scope'
  assert.equal(await scope.getByRole('link',{name:'2020年当届选区公告'}).getAttribute('href'),'https://web.cec.gov.tw/api/file/7cd04cb7-f961-48b3-a62d-44241fec9b38.pdf#page=7');
  assert.deepEqual(errors,[]);
 });
+
+test('2020 offshore district shapes and results are reachable on desktop and mobile', {timeout:70000},async()=>{
+ await Promise.all([{width:1440,height:950},{width:412,height:915}].map(async viewport=>{
+ const p=await browser.newPage({viewport});const e=[];p.on('pageerror',x=>e.push(x.message));
+ await p.goto(base+'#/history/legislative/2020');
+ await p.waitForFunction(()=>window.History2022View?.year()===2020&&History2022View.snapshot()?.year===2020);
+ await p.selectOption('#historyElectorate','regional');
+ for(const [county,count] of [['连江县',22],['金门县',37],['澎湖县',96]]){
+  await p.selectOption('#historyCounty',county);await p.selectOption('#historyScale','district');
+  await p.waitForFunction(([c,n])=>History2022View.items().some(f=>f.county===c&&f.geometryReferenceSourceCount===n),[county,count]);
+  const id=await p.evaluate(c=>History2022View.items().find(f=>f.county===c).id,county);
+  const target=p.locator('#regions path[data-region="'+id+'"]');await target.waitFor(); assert.ok(await target.getAttribute('d'));
+  await target.dispatchEvent('click');await p.locator('#historyDialogMessage').waitFor();
+  assert.match(await p.locator('#historyDialogMessage').innerText(),/历史参考，非投票日法定界线/);
+  assert.ok(await p.locator("#historyDialogRows tr").count()>0,"existing candidate rows still render");
+  await p.keyboard.press('Escape');
+ }
+ assert.deepEqual(e,[]);await p.close();
+ }));
+});
