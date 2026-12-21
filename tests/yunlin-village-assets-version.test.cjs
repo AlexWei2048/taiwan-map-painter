@@ -10,7 +10,7 @@ test('village preload and script execution both use the same released cache keys
  const doc={querySelector:()=>null,createElement:()=>({dataset:{}}),head:{append:n=>pre.push(n.href)},body:{append:n=>{actual.push(n.src);n.onload()}}};
  loader.domScriptPreloader(doc)(files);
  for(const f of files)await loader.domScriptLoader(doc)(f);
- const requiredVersions=['20261221-hsinchu-811-villages1','20261222-township-2022-glyph-maps1','20261221-chiayi639-v1'];
+ const requiredVersions=['20261222-east-coast-canonical1','20261222-township-2022-glyph-maps1','20261221-chiayi639-v1'];
  A.ok(read('history-villages.js').includes('manifest.json?v='+requiredVersions[1]),'village manifest uses the newly released cache key');
  A.equal(read('map-v60.html').match(/history-loader[.]js[?]v=([^"']+)/)?.[1],v,'both entry pages use the same loader key');
  const expected=files.map((f,i)=>f+'?v='+requiredVersions[i]);
