@@ -1087,3 +1087,14 @@ test('Village 2018 Hsinchu county mayor shows direct returns without certifying 
  assert.ok(await p.locator('#villageResultsSection table tbody tr').count()>0);
  assert.equal(await p.locator('#villageMap path[data-unit]').count(),0);
 });
+test('Village 2018 Yilan county mayor displays original returns without substituting an older map',{timeout:90000},async t=>{
+ const p=await page(t,route('mayor',2018,'宜兰县'));
+ await p.waitForFunction(()=>HistoryVillages.getData()?.shards[0]?.countyCode==='10002');
+ assert.deepEqual(await p.evaluate(()=>{
+  const d=HistoryVillages.getData();
+  return [d.units.length,d.units.reduce((n,u)=>n+u.votes.length,0),d.matches.size,d.geometryByCounty.get('10002').status];
+ }),[233,1165,0,'boundary_pending']);
+ await p.click('#villageView-results');
+ assert.ok(await p.locator('#villageResultsSection table tbody tr').count()>0);
+ assert.equal(await p.locator('#villageMap path[data-unit]').count(),0);
+});
