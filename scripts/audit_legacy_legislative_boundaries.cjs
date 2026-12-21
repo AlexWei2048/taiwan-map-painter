@@ -15,9 +15,12 @@ const years=[1992,1995,1998,2001,2004];
 function auditLegacy(){
  const result={schemaVersion:1,description:'1992—2004 regional constituency boundary provenance; modern polygons are approximations',years:[],districts:[]};
  for(const year of years){
-  const shard=read('history-legislative-'+year+'.json');
+  const raw=read('history-legislative-'+year+'.json');
+  // Use the same membership inputs as the viewer. The 2001 supplement only corrects vote counts.
+  const shard=year===1992?L.apply1992Local(raw,read('history-legislative-1992-local.json')):
+   year===1998?L.apply1998StatutoryNotice(raw):year===2001?L.apply2001Corrections(raw):raw;
   const ref=read('history-legislative-'+(year===1992?1995:year)+'.json');
-  const area=L.scopeGeometry(ref,map,norm,Core.mergePaths,P.modernCounty,P.baseTown);
+  const area=L.scopeGeometry(shard,map,norm,Core.mergePaths,P.modernCounty,P.baseTown);
   const actual=L.districtGeometry(shard,ref,{...map,towns:area.towns,counties:area.counties},norm,Core.mergePaths,P.modernCounty,P.baseTown);
   const districtIDs=new Set(shard.rows.filter(x=>x.electorate==='regional'&&x.level==='district')
     .map(x=>norm(x.county)+'|'+L.districtNumber(x.district)));
