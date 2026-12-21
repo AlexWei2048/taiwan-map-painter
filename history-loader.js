@@ -143,7 +143,7 @@
  Object.assign(versions,{'history-legislative.js':'20261218-lienchiang-1995-precinct1','history-2022.js':'20261218-lienchiang-1995-precinct1'});
  versions['history-early-workspace.js']='20261219-1989-bulletins1';
  versions['history-legislative.js']='20261218-penghu-1998-precinct1';
- Object.assign(versions,{'history-legislative.js':'20261218-penghu-1992-four-towns1','history-local.js':'20261218-penghu-mayor-2001-precinct1'});
+ Object.assign(versions,{'history-legislative.js':'20261218-penghu-1992-four-towns1','history-local.js':'20261221-hsinchu-scope895'});
  versions['history-observation-ui.js']='20261219-yilan-executive-download1';
  Object.assign(versions,{'history-village-core.js':'20261219-datong-result-scope1','history-villages.js':'20261219-datong-result-scope1','history-observation-ui.js':'20261219-datong-result-scope1'});
  Object.assign(versions,{'history-core.js':'20261219-datong-notice-snapshot1','history-coverage.js':'20261220-election-levels2'});

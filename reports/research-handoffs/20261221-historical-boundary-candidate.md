@@ -16,4 +16,8 @@
 
 复验使用 node scripts/audit_village_elections.cjs、node scripts/audit_legacy_legislative_boundaries.cjs、node --test tests/*boundary*.test.cjs tests/*village*.test.cjs tests/history-geography*.test.cjs tests/history-legislative-split*.test.cjs 以及 tests/village-browser.mjs 的历史图层、嘉义重选、移动与桌面用例。村里审计 23 套、96,142 单元、596,618 票格，零读取错误。审计、任务库与部署核验由当前发布分支统一生成。
 
-早期范围待核包括 1987/1988 屏东补选、1990 原台中县市及花莲澎湖、1994 新竹市分里与八个少数民族区。1989 区域民代、1991/1996 国大代表和 1992—2004 区域民代的文字归属与当届测绘几何分别记录。不得因本批替换参考图关闭上述任务。
+早期范围待核包括 1987/1988 屏东补选、1990 原台中县市及花莲澎湖、1994 新竹市分里原始线位与八个少数民族区。1989 区域民代、1991/1996 国大代表和 1992—2004 区域民代的文字归属与当届测绘几何分别记录。不得因本批替换参考图关闭上述任务。
+
+## 新竹市第四届议员
+
+重新取得[续修新竹市志第895页图版](https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/069cf396-5b46-463d-9b7c-ed8e661e2c6d/84e7118c-6f05-43db-b411-3b76ff4e869e.jpg)，SHA-256 8a0e5d92a97190cd177e221a4c65dfa742a0c7b96946772dde257240c9fc1221，与档案一致。表5-6转录省选委会公告，逐栏核对 33、14、12、27、23 里，109 个里名无重复。1994 年选区表显示全部里名，原字保留 printed_villages。前四区各占东或北区的一部分，不能整区填色。四条 district_scope 缺失改为四条 historical_boundary 待核，票数不变。全量数据审计无读取错误，缺失 952→948，待核 827→831。发布日期由主线验收确认。
