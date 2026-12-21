@@ -118,6 +118,24 @@ function reconcile(s){
    }
   }
  }
+ if(s.year===2020&&s.electionDate==='2020-01-11'&&s.office==='legislative'&&['plains','mountain'].includes(s.ballot)&&['10004','10005','10007','10008','10009'].includes(s.countyCode)){
+  const parent=read('assets/history-legislative-2020.json',x=>JSON.parse(fs.readFileSync(x)));
+  const profiles=read('assets/history-legislative-turnout-2020.json',x=>JSON.parse(fs.readFileSync(x))).ballots[s.ballot];
+  const n=s.ballot==='plains'?10:11,c=s.county,byNumber=new Map(s.candidates.map(a=>[a.number,a]));
+  const st=['registered_voters','ballots_cast','valid_votes','invalid_votes'];
+  const towns=profiles.town[c];
+  if(byNumber.size!==n||!towns||!profiles.county[c])return {checks,issues:[...issues,{scope:c,field:'cec2020_indigenous_parent',state:'conflict'}]};
+  for(const u of s.units)if(!Object.hasOwn(towns,u.town)||u.districtCode!=='01'||u.votes.length!==n||u.votes.some(([id])=>!s.candidates.some(x=>x.id===id)))
+   issues.push({scope:u.id,field:'cec2020_indigenous_original_scope',state:'conflict'});
+  const all=parent.rows.filter(r=>r.county===c&&r.electorate===s.ballot);
+  for(const [town,p] of [...Object.entries(towns),['',profiles.county[c]]]){
+   const rows=all.filter(r=>town?r.level==='town'&&r.town===town:r.level==='county');
+   if(rows.length!==n||new Set(rows.map(a=>a.number)).size!==n||rows.some(a=>byNumber.get(a.number)?.name!==a.name))
+    issues.push({scope:town||c,field:'cec2020_indigenous_roster',state:'conflict'});
+   record(town||c,town?s.units.filter(u=>u.town===town):s.units,Object.fromEntries(st.map((k,i)=>[k,p[i]])),Object.fromEntries(rows.map(a=>[a.number,a.votes])));
+  }
+  return {checks,issues};
+ }
  if(s.year===2020&&s.electionDate==='2020-01-11'&&s.office==='legislative'&&s.ballot==='party'&&['10004','10005','10007','10008','10009','10010','10013','10014','10017','10018','10020','63000','64000','65000','66000','67000','68000'].includes(s.countyCode)){
   const p=read('assets/history-legislative-2020.json',x=>JSON.parse(fs.readFileSync(x)));
   const q=read('assets/history-legislative-turnout-2020.json',x=>JSON.parse(fs.readFileSync(x))).ballots.party;
