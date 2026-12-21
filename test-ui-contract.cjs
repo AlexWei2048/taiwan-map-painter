@@ -917,11 +917,53 @@ test('Missing election results never crash gradient map legends',()=>{
 });
 test('Lazy geometry and council township script retry without clearing saved predictions',()=>{
  assert.match(app,/detailRequests\[name\]=fetchMapJson\(url,name\)/);
- assert.match(app,/fetchMapJson\('assets\/map-villages-current-'\+n/);
  assert.match(town,/for\(let attempt=0;attempt<3;attempt\+\+\)/);
  assert.match(town,/script\.src='town-areas\.js[^;]+retry=/);
  assert.match(town,/script\.onerror=\(\)=>\{script\.remove\(\)/);
  assert.match(read('style.css'),/#loadError\{position:absolute;left:50%;top:50%/);
+});
+
+test('Village geometry re-fetches a failed shard and preserves saved predictions',async()=>{
+ const start=app.indexOf('function ensureMapDetails(){'),end=app.indexOf('// Export must not silently switch',start);
+ assert.ok(start>=0&&end>start);
+ const detailRequests={},mapLoadState={},seen=[],applied=[];
+ const data={towns:[{id:'1000101',county:'A'}]},meta={date:'2026-11-26',count:7000,parts:2};
+ const saved={countyWinner:'example'}, state={level:'villages',predictions:saved};
+ const rows=Array.from({length:7000},(_,i)=>({id:String(i).padStart(11,'0'),name:'里'+i,county:'A',townId:'1000101',d:'original'}));
+ let fail=true;
+ const fetchMapJson=async (url)=>{
+  seen.push(url);
+  if(url.includes('map-villages-current.json'))return meta;
+  if(url.includes('map-villages-current-1.json'))return rows.slice(0,3500);
+  assert.match(url,/map-villages-current-2[.]json[?]v=/);
+  if(fail)throw new Error('failed shard');
+  return rows.slice(3500);
+ };
+ const repair={load:async()=>({schemaVersion:1}),apply:(path,part,pack)=>{
+  assert.equal(pack.schemaVersion,1);
+  applied.push(path);
+  return path.endsWith('-1.json')?part.map((r,i)=>i===0?{...r,d:'repaired'}:r):null;
+ }};
+ const noop=()=>{};
+ const run=new Function('data','state','detailRequests','mapLoadState','fetchMapJson','syncVillageControls','render','syncMapLayerStatus','toast','console','globalThis',
+  app.slice(start,end)+';return ensureMapDetails;')(data,state,detailRequests,mapLoadState,fetchMapJson,noop,noop,noop,noop,{error:noop},{VillageGeometryRepair:repair});
+ run();
+ assert.equal(await detailRequests.villages,false);
+ assert.equal(mapLoadState.villages,'error');
+ assert.equal(detailRequests.villages,undefined);
+ assert.equal(data.villages,undefined);
+ assert.deepEqual(applied,[]);
+ fail=false;
+ run();
+ assert.equal(await detailRequests.villages,true);
+ assert.equal(mapLoadState.villages,'ready');
+ assert.equal(data.villages.length,7000);
+ assert.equal(data.villages[0].d,'repaired');
+ assert.equal(data.villages[3500].d,'original');
+ assert.deepEqual(applied,['assets/map-villages-current-1.json','assets/map-villages-current-2.json']);
+ assert.equal(seen.filter(url=>url.startsWith('assets/map-villages-current-2.json?v=')).length,2);
+ assert.equal(state.predictions,saved);
+ assert.deepEqual(saved,{countyWinner:'example'});
 });
 function isolatedExportGuard(env){
  const start=app.indexOf('function exportContextKey(){');

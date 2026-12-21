@@ -10,7 +10,11 @@ test('village preload and script execution both use the same released cache keys
  const doc={querySelector:()=>null,createElement:()=>({dataset:{}}),head:{append:n=>pre.push(n.href)},body:{append:n=>{actual.push(n.src);n.onload()}}};
  loader.domScriptPreloader(doc)(files);
  for(const f of files)await loader.domScriptLoader(doc)(f);
- const requiredVersions=['20261221-hsinchu-811-villages1','20261221-hsinchu-811-villages1','20261221-chiayi639-v1'];
+ const requiredVersions=['20261221-hsinchu-811-villages1','20261221-geometry-precision2','20261221-chiayi639-v1'];
  const expected=files.map((f,i)=>f+'?v='+requiredVersions[i]);
+ const bootstrap=read('index.html');
+ const repair=bootstrap.indexOf('<script defer src="village-geometry-repair.js?v=20261221-geometry-precision2">');
+ const app=bootstrap.indexOf('<script defer src="app.js?v=20261221-geometry-precision2">');
+ A.ok(repair>=0&&app>repair,'versioned village repair runs before the app');
  A.deepEqual(pre,expected);A.deepEqual(actual,expected);
 });
