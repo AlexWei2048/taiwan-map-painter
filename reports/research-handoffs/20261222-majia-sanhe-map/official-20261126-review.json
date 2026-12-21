@@ -1,0 +1,47 @@
+{
+  "archive": "https://maps.nlsc.gov.tw/download/%E6%9D%91(%E9%87%8C)%E7%95%8C(TWD97%E7%B6%93%E7%B7%AF%E5%BA%A6).zip",
+  "agency": "內政部國土測繪中心",
+  "licence": "https://data.gov.tw/license",
+  "dataset": "https://data.gov.tw/dataset/7438",
+  "archiveSha256": "892e12fb56b081fb5463f5c13a6b67ee48d658250b9b877250a5f809bcd9023d",
+  "supplementMember": "Village_Sanhe.shp",
+  "memberSha256": "096f46048d10fdb46609c34070ee1ce046bac7b215e56de75f14bb7d5f76d440",
+  "rawVillageCode": "10013280006",
+  "referenceDate": "2026-11-26",
+  "supplementDBFDate": "2021-03-15",
+  "administrativeDispute": true,
+  "legalBoundaryVerified": false,
+  "status": "separate_reference_inset_candidate_not_integrated",
+  "projectCanonicalCode": "100132800006",
+  "originalAndCanonicalSameTownAndVillageFrom2026Notices": true,
+  "officialAreaM2": 5332865,
+  "intersectionM2": {
+    "黎明村": 1596628,
+    "繁華村": 1316993,
+    "榮華村": 1246774,
+    "振興村": 841772,
+    "隘寮村": 327690,
+    "水門村": 3008
+  },
+  "localVerified": {
+    "mayor": {
+      "registered": 2069,
+      "ballots": 1649,
+      "valid": 1621,
+      "invalid": 28
+    },
+    "council": {
+      "registered": 67,
+      "ballots": 45,
+      "valid": 40,
+      "invalid": 5
+    },
+    "township": {
+      "registered": 2067,
+      "ballots": 1648,
+      "valid": 1492,
+      "invalid": 156
+    }
+  },
+  "constraint": "Do not blend or replace six primary village geometries. No vote transfer, not a legal boundary. Keep main map unmatched; only isolated reference display can opt in for evidence-verified 2026 results."
+}
