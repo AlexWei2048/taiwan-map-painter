@@ -156,6 +156,7 @@
  Object.assign(versions,{'history-villages.js':'20261221-yilan-807-reference1','history-village-core.js':'20261221-yilan-807-reference1'});
  versions['history-coverage.js']='20261221-juguang-electorate-source1';
  Object.assign(versions,{'history-by-election-core.js':'20261221-taichung-d5-1','history-by-election-ui.js':'20261221-taichung-d5-1'});
+ versions['history-2022.js']='20261221-hc-date1';
  function createHistoryLoader({loadStyle,loadScript,getView,getCandidates=()=>null,preloadScripts=()=>{},getByElectionCore=()=>null,fetchByElection=(url,options)=>globalThis.fetch(url,options)}){
   let pending=null,trendPending=null,candidatePending=null,byPending=null,byCorePending=null,byDataPending=null;
   function load(){
