@@ -319,7 +319,7 @@ function checkedDatedReference(s,scope){
   !Array.isArray(p.unitCodes)&&Object.keys(p.unitCodes).length===scope.units);
 }
 
-const central2020Reference = Object.freeze({'10005':264,'10008':237});
+const central2020Reference = Object.freeze({'10005':264,'10008':237,'10014':132,'10017':157,'10018':114,'10020':84});
 function central2020Plan(registry,s){
  const a=s.historicalReferenceScope;
  const pending={status:'boundary_pending',version:null,date:null,files:[]};
