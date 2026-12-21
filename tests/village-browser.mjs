@@ -1171,11 +1171,11 @@ test('Village scope distinguishes complete county coverage from remaining row an
  assert.equal(await p.locator('#historyCounty option').first().innerText(),'所有县市');
 });
 test('Village scope in combined mode reports coverage for each ballot independently',{timeout:50000},async t=>{
- const p=await page(t,route('legislative',2020,'宜兰县','all'),{width:390,height:844});
+ const p=await page(t,route('legislative',2016,'连江县','all'),{width:390,height:844});
  const party=p.locator('.village-ballot-panel[data-village-ballot="party"]');
  const plains=p.locator('.village-ballot-panel[data-village-ballot="plains"]');
  await party.waitFor();await plains.waitFor();
  const msg=await party.innerText();
  assert.match(msg,/22\/22 县市/);assert.doesNotMatch(msg,/其余县市待核|其他县市待核/);
- assert.match(await plains.innerText(),/10\/22 县市，其他县市待核/);
+ assert.match(await plains.innerText(),/1\/22 县市，其他县市待核/);
 });
