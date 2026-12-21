@@ -816,14 +816,18 @@ test('Taoyuan 2026 Indigenous village tables keep the original Ta-yuan joint res
  }
 });
 
-test('Hsinchu County 2026 mountain village tables identify the reviewed partial scope',{timeout:90000},async t=>{
- const p=await page(t,route('council',2026,'新竹县','mountain'));
- const scope=p.locator('#villageHsinchu777Scope');await scope.waitFor();
- assert.match(await scope.innerText(),/尖石、宝山、五峰共10个.*不是全乡或全选区合计/);
- await p.locator('#villageResultsSection tbody tr').first().waitFor();
- const x=await p.evaluate(()=>{const d=HistoryVillages.getData();return [d.d.ballot,d.units.length,d.matches.size,d.units.reduce((n,u)=>n+u.statistics.valid_votes,0)]});
- assert.deepEqual(x,['mountain',10,10,5933]);
- assert.match(await scope.innerText(),/2026-11-26.*非投票日法定边界/);
+test('Hsinchu County 2026 maps show only amendment-qualified partial scopes',{timeout:120000},async t=>{
+ const p=await page(t,route('council',2026,'新竹县','plains'));
+ for(const [b,n,total] of [['plains',3,3],['mountain',18,7080]]){
+  await p.selectOption('#villageBallot',b);
+  await p.waitForFunction(([b,n])=>HistoryVillages.getData()?.d?.ballot===b&&HistoryVillages.getData().matches.size===n,[b,n]);
+  const scope=p.locator('#villageHsinchu811Scope');await scope.waitFor();
+  assert.match(await scope.innerText(),/3个单村.*18个单村.*不是全乡或全选区合计/);
+  assert.match(await scope.innerText(),/2026-11-26.*非投票日法定边界/);
+  const x=await p.evaluate(()=>{const d=HistoryVillages.getData();return [d.d.ballot,d.units.length,d.matches.size,d.units.reduce((n,u)=>n+u.statistics.valid_votes,0)]});
+  assert.deepEqual(x,[b,n,n,total]);
+  await p.locator('#villageMap path[data-unit]').first().waitFor();
+ }
 });
 
 test('Chiayi County 2026 mountain map is explicitly limited to 31 verified single villages',{timeout:90000},async t=>{

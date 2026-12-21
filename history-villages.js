@@ -213,6 +213,11 @@ function drawContent(){if(!host||!context||!document.body.classList.contains('vi
   const scope=note('桃园少数民族议员：'+breakdown+'。这里只列本批可核的村里资料，不是全选区合计；合报不拆，待核辖里不分配。'+(dated?'仅单里使用 2026-11-26 参考图资着色，非投票日法定边界；合报只列票表。':'本批未接村里地图。'));
   scope.id='villageTaoyuan790Scope';host.append(scope);
  }
+ const hc811=[...(loaded.shards||[]),...(loaded.panels||[]).flatMap(p=>p.data?.shards||[])].some(s=>/^hc811_(plains|mountain)_verified_partial_villages$/.test(s.coverageScope||''));
+ if(hc811){
+  const scope=note('新竹县少数民族议员：平地仅收录峨眉乡3个单村；山地仅收录尖石、宝山、五峰18个单村，不是全乡或全选区合计。着色采用2026-11-26参考图资，非投票日法定边界；合报不拆。');
+  scope.id='villageHsinchu811Scope';host.append(scope);
+ }
  const hsinchuMountainScope=[...(loaded.shards||[]),...(loaded.panels||[]).flatMap(p=>p.data?.shards||[])].some(s=>s.coverageScope==='hc777_ten_disjoint_source_villages');
  if(hsinchuMountainScope){
   const scope=note('新竹县山地少数民族议员：这里只列尖石、宝山、五峰共10个已核实的村里，不是全乡或全选区合计。着色仅用 2026-11-26 参考图资，非投票日法定边界；不把原印合报分给单里，剩余范围待核。');
