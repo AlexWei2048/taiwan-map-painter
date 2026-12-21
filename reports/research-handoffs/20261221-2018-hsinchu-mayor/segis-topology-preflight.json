@@ -1,0 +1,1946 @@
+{
+  "schemaVersion": 1,
+  "state": "checked_reference_candidate_not_published",
+  "origin": "2019 mechanical SEGIS GeoJSON mirror, original M07 shapefile not independently retrieved",
+  "fixedMirror": "b16f8539f984b7bfe6447f9793e062fad5af2504",
+  "logSHA256": "be86ec236c3ce4f5bc327c0a56be4977f5956de54001b2034a9d33f4e6294099",
+  "officialTimeline": "https://segis.moi.gov.tw/STATCloud/ViewDetail?messageid=4482",
+  "inputDate": "as replayed through 10709",
+  "comparedCodes": 192,
+  "nonEmptyGeometries": 192,
+  "perFeatureLatestRecordCounts": {
+    "10203": 6,
+    "10703": 44,
+    "10706": 102,
+    "10709": 40
+  },
+  "validation": {
+    "crs": "EPSG:3826",
+    "geometryInvalid": 0,
+    "pairsInteriorOverlapAbove0_01m2": 0,
+    "combinedAreaKm2": 1411.51
+  },
+  "releaseLimit": "Do not claim direct official M07 shapefile, legal election-day boundary or verified redistribution permission; no vectors included in #1233.",
+  "digests": [
+    {
+      "segisId": "10004010-001",
+      "cecVillageCode": "100040100001",
+      "geoId": 102488,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/102488.json",
+      "sha256": "197e7a44bb5cb1ad3355a9a56398892f1fa4770979fd7b2e534d39936c50be93",
+      "size": 2254,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004010-002",
+      "cecVillageCode": "100040100002",
+      "geoId": 46236,
+      "epoch": "10703",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/46236.json",
+      "sha256": "dedf639b5350f359c076450390ac7200a82ba1ee44d6f266aea9e21792e1959b",
+      "size": 3457,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004010-003",
+      "cecVillageCode": "100040100003",
+      "geoId": 104206,
+      "epoch": "10709",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/104206.json",
+      "sha256": "8ff093f43d5cd58ceae0fd1363e6c49807ae14fcd14370ebff2918d5985bbe65",
+      "size": 7012,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004010-004",
+      "cecVillageCode": "100040100004",
+      "geoId": 18221,
+      "epoch": "10203",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/18221.json",
+      "sha256": "f6ea8507fe5139ebcc1c1ae0c31c893ecb363356c52db0d77c42778c84c6ac2c",
+      "size": 1291,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004010-005",
+      "cecVillageCode": "100040100005",
+      "geoId": 46245,
+      "epoch": "10703",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/46245.json",
+      "sha256": "bb6681e55a61007c42d747bf4511b05626d441e531e4248cf2177d56ac383237",
+      "size": 8180,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004010-006",
+      "cecVillageCode": "100040100006",
+      "geoId": 104208,
+      "epoch": "10709",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/104208.json",
+      "sha256": "b2b190578e0a58123936db57b8f311f27d41f44afd757397d266a2f827b03d2f",
+      "size": 22977,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004010-007",
+      "cecVillageCode": "100040100007",
+      "geoId": 93218,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93218.json",
+      "sha256": "1c2ccd73c45ac50f8f662dee4f075c49314ad8ce5d0ce5fcea0b8be1266c40ef",
+      "size": 3745,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004010-008",
+      "cecVillageCode": "100040100008",
+      "geoId": 18251,
+      "epoch": "10203",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/18251.json",
+      "sha256": "192f1884b2c0184c8befa4c50359a6e811916a0ad868bf22c39a3dbe85e54915",
+      "size": 1210,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004010-009",
+      "cecVillageCode": "100040100009",
+      "geoId": 18256,
+      "epoch": "10203",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/18256.json",
+      "sha256": "60ab6ad8ca74e0f7a697f80bc6bc9c7467835574c24a9d80347bc2fa322e5cd9",
+      "size": 1259,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004010-010",
+      "cecVillageCode": "100040100010",
+      "geoId": 93222,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93222.json",
+      "sha256": "57ca75e6b5d75e0d1e3d0dc4f9c4b1c288df9cd7166717f054e061f9a9907a70",
+      "size": 11958,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004010-011",
+      "cecVillageCode": "100040100011",
+      "geoId": 46268,
+      "epoch": "10703",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/46268.json",
+      "sha256": "e5612c81686aa061282550d3f6ee7b5d10c61d7ff6cb526543d7e23e18cff982",
+      "size": 3495,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004010-012",
+      "cecVillageCode": "100040100012",
+      "geoId": 46275,
+      "epoch": "10703",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/46275.json",
+      "sha256": "0d6670881fd69b9154be1953051f396eeab2028eaa096efadba66df42aabc8e7",
+      "size": 6303,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004010-013",
+      "cecVillageCode": "100040100013",
+      "geoId": 46277,
+      "epoch": "10703",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/46277.json",
+      "sha256": "98140c3d590be021536c803a7065b9a7f24712b71171981bb44a6ad3395272f5",
+      "size": 3193,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004010-014",
+      "cecVillageCode": "100040100014",
+      "geoId": 46281,
+      "epoch": "10703",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/46281.json",
+      "sha256": "21b61bf5706cca0aef7e116e94cd4e785d846abd8734e0c02588060253dc6efc",
+      "size": 5794,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004010-015",
+      "cecVillageCode": "100040100015",
+      "geoId": 46293,
+      "epoch": "10703",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/46293.json",
+      "sha256": "6b7fd9bbf4cdf04306122ae3c682dabd8afe6eca7fcbd227e2cdd22578b7dd4e",
+      "size": 6022,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004010-016",
+      "cecVillageCode": "100040100016",
+      "geoId": 93231,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93231.json",
+      "sha256": "f040e6638f6056ea197461bf54f4bba2d8164f3a20f85a73b894758ed4bf377f",
+      "size": 6285,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004010-017",
+      "cecVillageCode": "100040100017",
+      "geoId": 93234,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93234.json",
+      "sha256": "d8d56ec3f16924950a63536fc8691c04244a4905f70d2ea99452542802f407ab",
+      "size": 9579,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004010-018",
+      "cecVillageCode": "100040100018",
+      "geoId": 46307,
+      "epoch": "10703",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/46307.json",
+      "sha256": "1ea1d2f001dbd24d7075c7550062c26a15b9ad47101fd507d4b0ac50907b7154",
+      "size": 5951,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004010-019",
+      "cecVillageCode": "100040100019",
+      "geoId": 93237,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93237.json",
+      "sha256": "da0049e87567b4dd4985e72600bca3822d7d42b43a4268284550928ffbe62bc9",
+      "size": 9625,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004010-020",
+      "cecVillageCode": "100040100020",
+      "geoId": 93243,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93243.json",
+      "sha256": "719cdcf7e81275af17bcce944066f2bb7a85bacdcbac66c09e24617961c68ca1",
+      "size": 10097,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004010-021",
+      "cecVillageCode": "100040100021",
+      "geoId": 18328,
+      "epoch": "10203",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/18328.json",
+      "sha256": "d91aafc2ed6f04ea30ecf5fb585c5a47ecbe5b6869425f58ad855907f6e20aea",
+      "size": 472,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004010-022",
+      "cecVillageCode": "100040100022",
+      "geoId": 46329,
+      "epoch": "10703",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/46329.json",
+      "sha256": "23f2bad7fb7a26f4bc8e500b4ec2256e9bf3687793cf72236dc6f2602219082d",
+      "size": 2604,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004010-023",
+      "cecVillageCode": "100040100023",
+      "geoId": 93246,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93246.json",
+      "sha256": "deb036002c2b7d282c3b88df6c2f910b1c0c12208c5b63860e511bea3ae3b2e3",
+      "size": 10706,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004010-024",
+      "cecVillageCode": "100040100024",
+      "geoId": 46341,
+      "epoch": "10703",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/46341.json",
+      "sha256": "b740eb03377510c06880d3e24f895c401a1306a675363dcccfaff4e64db72def",
+      "size": 1540,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004010-025",
+      "cecVillageCode": "100040100025",
+      "geoId": 46322,
+      "epoch": "10703",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/46322.json",
+      "sha256": "38c2571b72f8d5512bd84474513a4a678304108af89ff62af793a044f365d78a",
+      "size": 6185,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004010-026",
+      "cecVillageCode": "100040100026",
+      "geoId": 46323,
+      "epoch": "10703",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/46323.json",
+      "sha256": "dc6949f82f12757db5e9defb92fcf0a294a0c59b5cba5279483aafb912facb92",
+      "size": 1109,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004010-027",
+      "cecVillageCode": "100040100027",
+      "geoId": 93254,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93254.json",
+      "sha256": "bdace1bc86c7783de4e30b0590173f95bfd24119a53f8ba8839f9a34af70a6bc",
+      "size": 4040,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004010-028",
+      "cecVillageCode": "100040100028",
+      "geoId": 93258,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93258.json",
+      "sha256": "937c351c393a4f5ac97e436bd7f2e18cee3c1a8514a2f4ae84e3628f59f69b03",
+      "size": 3607,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004010-029",
+      "cecVillageCode": "100040100029",
+      "geoId": 18400,
+      "epoch": "10203",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/18400.json",
+      "sha256": "943ea4b0fb3709cad7a1fd707fef80a7627e91eb0d913f2aea6c55ed62cc1b19",
+      "size": 579,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004010-030",
+      "cecVillageCode": "100040100030",
+      "geoId": 18406,
+      "epoch": "10203",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/18406.json",
+      "sha256": "557a2e9715fbe6d8a43020846615345b5c1d855e35c217dc6a171a15b11df959",
+      "size": 1292,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004010-031",
+      "cecVillageCode": "100040100031",
+      "geoId": 46232,
+      "epoch": "10703",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/46232.json",
+      "sha256": "fdc5a49e734e17154ea81851733ddf736a6c33818155597e8af042090974f496",
+      "size": 3098,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004020-001",
+      "cecVillageCode": "100040200001",
+      "geoId": 75409,
+      "epoch": "10703",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/75409.json",
+      "sha256": "0c7febc491ba99afe5d05b93354b511b7b9632cca8bb179e7a859aa36c4b516c",
+      "size": 18714,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004020-002",
+      "cecVillageCode": "100040200002",
+      "geoId": 104210,
+      "epoch": "10709",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/104210.json",
+      "sha256": "10185f338cd7bd161c9ddfbefe8f8079d3227505640d9a5a5ec02babd3c33093",
+      "size": 25636,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004020-003",
+      "cecVillageCode": "100040200003",
+      "geoId": 93263,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93263.json",
+      "sha256": "7b837c671cd4df10a02d3d562d9869ce3362f92f4d746110e9d7114491738b58",
+      "size": 7464,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004020-004",
+      "cecVillageCode": "100040200004",
+      "geoId": 93266,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93266.json",
+      "sha256": "42695d49cce465c392dd1fe60ad818e7c799cec5a5695f7c562043418ecc82f4",
+      "size": 8985,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004020-005",
+      "cecVillageCode": "100040200005",
+      "geoId": 46332,
+      "epoch": "10703",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/46332.json",
+      "sha256": "5ab00a53fc5bec6260f0a887461bc3df10bb677bd6e5138b152383dd5b5c0458",
+      "size": 3207,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004020-006",
+      "cecVillageCode": "100040200006",
+      "geoId": 93269,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93269.json",
+      "sha256": "d4be7601ebad636fc6aa68983aca1454656d03ba405ff9b638062fa02bfbe663",
+      "size": 6948,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004020-007",
+      "cecVillageCode": "100040200007",
+      "geoId": 93275,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93275.json",
+      "sha256": "a5a731ad0bc3ed3762e5eb756c181e17b53779bcc638675ab084a79afb899fe4",
+      "size": 12556,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004020-008",
+      "cecVillageCode": "100040200008",
+      "geoId": 46387,
+      "epoch": "10703",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/46387.json",
+      "sha256": "09e6c2d86ac68bb3eb7be6b35030ff6d9d9064391c926dac1feecec3749f63bd",
+      "size": 721,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004020-009",
+      "cecVillageCode": "100040200009",
+      "geoId": 93277,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93277.json",
+      "sha256": "91736b98293daa6632688fd0963488149016b3ac3cd2b6499ac51b3fe5b7edd1",
+      "size": 2963,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004020-010",
+      "cecVillageCode": "100040200010",
+      "geoId": 93239,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93239.json",
+      "sha256": "5306fd69006248516984454e606d8b387960f47d6dfb1106a5d574e9240d561f",
+      "size": 1743,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004020-011",
+      "cecVillageCode": "100040200011",
+      "geoId": 46368,
+      "epoch": "10703",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/46368.json",
+      "sha256": "0b7ea929f8c3c3f728cf42c210722f60d8a62b3ee323d73d0f8883007de15ce0",
+      "size": 1113,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004020-012",
+      "cecVillageCode": "100040200012",
+      "geoId": 93249,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93249.json",
+      "sha256": "54cb186f247100d74c6ef58ee3a3e9c7e93a0b619020f947dc2597cd6d03e117",
+      "size": 3392,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004020-013",
+      "cecVillageCode": "100040200013",
+      "geoId": 46397,
+      "epoch": "10703",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/46397.json",
+      "sha256": "ad1ad29348d4a548aad88f8fcf32a0d334e8e3523dbb6752e5e92a45ff9df339",
+      "size": 3900,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004020-014",
+      "cecVillageCode": "100040200014",
+      "geoId": 93285,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93285.json",
+      "sha256": "30dbc5fc6dfa91b78d695e602c37787b57efdd545cd716ee3a8912a00040cc8b",
+      "size": 11739,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004020-015",
+      "cecVillageCode": "100040200015",
+      "geoId": 93295,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93295.json",
+      "sha256": "32ab95a0f9da3fc196e444ac6fb4e82471fc3c9fc29a72ad88f9de8f961d4217",
+      "size": 9403,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004020-016",
+      "cecVillageCode": "100040200016",
+      "geoId": 93306,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93306.json",
+      "sha256": "993960845fd9efda2f6a9b2d6d93c2b79f98ecf4fe50edcce929c7ec3e370616",
+      "size": 9129,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004020-017",
+      "cecVillageCode": "100040200017",
+      "geoId": 104212,
+      "epoch": "10709",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/104212.json",
+      "sha256": "1ef8d7a08c0de01dd7f81a7802c01360472b9bf43944b5b590a96d4dcd9e6775",
+      "size": 18518,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004020-018",
+      "cecVillageCode": "100040200018",
+      "geoId": 93310,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93310.json",
+      "sha256": "0640fd0e6b4b1ab2b8996ffabc796d0a4326370e3cebc412e27c8792a56f5291",
+      "size": 20340,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004020-019",
+      "cecVillageCode": "100040200019",
+      "geoId": 93316,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93316.json",
+      "sha256": "3eb4013c9036c90a7bbf41b655752330c83fd69b1e64eda175ed118ad3649d97",
+      "size": 10409,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004020-020",
+      "cecVillageCode": "100040200020",
+      "geoId": 46462,
+      "epoch": "10703",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/46462.json",
+      "sha256": "ecf2b381d53dd70cc17fa8a85d8ff4f0b9a88bde17f03e8ba04997d9852f3e65",
+      "size": 1319,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004020-021",
+      "cecVillageCode": "100040200021",
+      "geoId": 93318,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93318.json",
+      "sha256": "e60e82b6652d192a9aaa3069bd1642538e8d80edebd529789be7f84c900c81ca",
+      "size": 3789,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004020-022",
+      "cecVillageCode": "100040200022",
+      "geoId": 93320,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93320.json",
+      "sha256": "8366e7f9453296905aec004d55a6314865dc83d0aa60fdb35650d9206020494a",
+      "size": 1151,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004020-023",
+      "cecVillageCode": "100040200023",
+      "geoId": 93287,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93287.json",
+      "sha256": "1ad781d4494fa1bba65ffd86d06bfcf85d644e2190aa591e78aeed39264887bc",
+      "size": 3662,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004020-024",
+      "cecVillageCode": "100040200024",
+      "geoId": 46422,
+      "epoch": "10703",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/46422.json",
+      "sha256": "438fadbbe432e2dddc7628ec6f7eaa418318c5763d83223638556d18ba705d9d",
+      "size": 652,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004020-025",
+      "cecVillageCode": "100040200025",
+      "geoId": 93322,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93322.json",
+      "sha256": "8ad7b237252e1d6ae6d88212ed281c5d667dc933fc0da652db48efdc7594185d",
+      "size": 9498,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004030-001",
+      "cecVillageCode": "100040300001",
+      "geoId": 104214,
+      "epoch": "10709",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/104214.json",
+      "sha256": "ba7bfa17216f7de320e470bda82f0ce20ae5a29dfddac4d22e99330ba4fa4c20",
+      "size": 18481,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004030-002",
+      "cecVillageCode": "100040300002",
+      "geoId": 104215,
+      "epoch": "10709",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/104215.json",
+      "sha256": "dd52a020703c6017d2c44c9fb11b0a544a5936e0ad4c1cc76ee8ef398599db32",
+      "size": 17767,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004030-003",
+      "cecVillageCode": "100040300003",
+      "geoId": 93301,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93301.json",
+      "sha256": "bac76bfc7f9c2198839535ace7e5d520a00a8bd59a1d4891750d667fbb17471a",
+      "size": 24778,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004030-004",
+      "cecVillageCode": "100040300004",
+      "geoId": 104216,
+      "epoch": "10709",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/104216.json",
+      "sha256": "519b437a7751e964dcd019f4ddd4bab4b7a18ea9b19cc1de1f4d720abd033a6a",
+      "size": 14510,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004030-005",
+      "cecVillageCode": "100040300005",
+      "geoId": 93313,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93313.json",
+      "sha256": "8bebb04ac2040311e471a3b100d7c5f6dbdc30ccc4014a2c002ffcc18279923b",
+      "size": 8118,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004030-006",
+      "cecVillageCode": "100040300006",
+      "geoId": 93340,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93340.json",
+      "sha256": "5a59c8084b9cd1e791a5c4236fa9664aae6c5ce0a50bd2134cf98e38ab99dfa8",
+      "size": 11947,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004030-007",
+      "cecVillageCode": "100040300007",
+      "geoId": 93324,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93324.json",
+      "sha256": "ebb69cb57727918321ae95aa35ebbc8c54d042243734463d86a818cf035b2dd9",
+      "size": 6521,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004030-008",
+      "cecVillageCode": "100040300008",
+      "geoId": 93337,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93337.json",
+      "sha256": "0320aaf3bfe05251f6c0747a3c2f81a09eb58ff84a0d67c182375e94787a1abf",
+      "size": 2867,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004030-009",
+      "cecVillageCode": "100040300009",
+      "geoId": 46480,
+      "epoch": "10703",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/46480.json",
+      "sha256": "732f77e26d5eca5e4927b18ea410ed41c0a841045b520a8545a4d03d9f738a32",
+      "size": 973,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004030-010",
+      "cecVillageCode": "100040300010",
+      "geoId": 93342,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93342.json",
+      "sha256": "306dca9c185a0934fe0bb7b518b41004b12c3f0f82a6e34297e5e71f957df65c",
+      "size": 1560,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004030-011",
+      "cecVillageCode": "100040300011",
+      "geoId": 93351,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93351.json",
+      "sha256": "bd03a254ab8be23d6d29d47223a9ea5040991ae7a00fbbd4a74ab25b9f9b5497",
+      "size": 16102,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004030-012",
+      "cecVillageCode": "100040300012",
+      "geoId": 104218,
+      "epoch": "10709",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/104218.json",
+      "sha256": "5b2ca1adbf37d8427108b8b3eca1204df2bb62e9ef82b0bf7c86c40502261065",
+      "size": 23526,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004030-013",
+      "cecVillageCode": "100040300013",
+      "geoId": 104219,
+      "epoch": "10709",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/104219.json",
+      "sha256": "6e7b5c6ccd47ee6e4ad833ca90e671a34660edf8db29043e8e3346b1028e895d",
+      "size": 13500,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004030-014",
+      "cecVillageCode": "100040300014",
+      "geoId": 104221,
+      "epoch": "10709",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/104221.json",
+      "sha256": "e2943d8402503c3dfc706f97cf8bb33d28fcae31ab21ab1259960525344f747f",
+      "size": 12534,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004030-015",
+      "cecVillageCode": "100040300015",
+      "geoId": 104222,
+      "epoch": "10709",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/104222.json",
+      "sha256": "f851b4976b182b68930c00fe9efb742791177c401e9eda9458d0fb02bfe35045",
+      "size": 28041,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004030-016",
+      "cecVillageCode": "100040300016",
+      "geoId": 93373,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93373.json",
+      "sha256": "7760d3b9980bfed726eb911793294a7fafe6232204d0109c5a14f36bae0bca4f",
+      "size": 21716,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004030-017",
+      "cecVillageCode": "100040300017",
+      "geoId": 93378,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93378.json",
+      "sha256": "da47b48b157abcabf73c4de8bb81ad9e297d401b886d83678c69506f62e09925",
+      "size": 23989,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004030-018",
+      "cecVillageCode": "100040300018",
+      "geoId": 46570,
+      "epoch": "10703",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/46570.json",
+      "sha256": "17e515eb16989d2ee99ad69f8c92b18b8abedf1a8b0dde9073ace3e19319528e",
+      "size": 12652,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004030-019",
+      "cecVillageCode": "100040300019",
+      "geoId": 102841,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/102841.json",
+      "sha256": "2f5b3cd35c7612a9584ef581b36c1f4c86065bf7ce4e88c2c4be36ffbfde9557",
+      "size": 18338,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004040-001",
+      "cecVillageCode": "100040400001",
+      "geoId": 93386,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93386.json",
+      "sha256": "617a1fc2f39ec871e8726e8d2dbab4d3d78c1ff472ed44693b84cd3db23013a2",
+      "size": 1174,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004040-002",
+      "cecVillageCode": "100040400002",
+      "geoId": 93361,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93361.json",
+      "sha256": "f39f1e7e324ba9017487d0a176ae29022f49fbe9c1083c7dfd8d4dadac582324",
+      "size": 3888,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004040-003",
+      "cecVillageCode": "100040400003",
+      "geoId": 93382,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93382.json",
+      "sha256": "fa39c94cb47175a972674154427a5106d6a4fc1ccbbd4686a529e9bfec90b584",
+      "size": 2443,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004040-004",
+      "cecVillageCode": "100040400004",
+      "geoId": 93271,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93271.json",
+      "sha256": "3e91368cb6e45819a500b0ac0cef6f835e7ac508ee56fff15779a35f75b93fe4",
+      "size": 5837,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004040-005",
+      "cecVillageCode": "100040400005",
+      "geoId": 93391,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93391.json",
+      "sha256": "a08ab5eb87dd60531e4b2735bcc118fe2a690f5c16b9e923347dc8e0c1f12e0c",
+      "size": 15562,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004040-006",
+      "cecVillageCode": "100040400006",
+      "geoId": 93304,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93304.json",
+      "sha256": "bcdff63e9e9af102573abd924f8182f424252ac08be00357b16e1e5ea3814823",
+      "size": 7979,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004040-007",
+      "cecVillageCode": "100040400007",
+      "geoId": 93396,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93396.json",
+      "sha256": "7d1ebaa81176be9df8247d3ddd222b00534f9feab0ab00181f1bc3f55ad9a831",
+      "size": 9946,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004040-008",
+      "cecVillageCode": "100040400008",
+      "geoId": 93403,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93403.json",
+      "sha256": "70d69cbe94eba60ca9558e62e3cce10a6dbe32dc695defcf8750c52a9e550357",
+      "size": 17695,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004040-009",
+      "cecVillageCode": "100040400009",
+      "geoId": 93406,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93406.json",
+      "sha256": "de1bab540a15d70f162f94614438deeafbdf2f12335dd82b7ea5681165ff41cb",
+      "size": 12667,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004040-010",
+      "cecVillageCode": "100040400010",
+      "geoId": 46649,
+      "epoch": "10703",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/46649.json",
+      "sha256": "be0e92f8ba4e0fae768d1f9fe8275ed44908b6b977cfc9d50ceeab92e0b137db",
+      "size": 11577,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004040-011",
+      "cecVillageCode": "100040400011",
+      "geoId": 93415,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93415.json",
+      "sha256": "6f2e210ce88f4fc70751cc9f9210b0fffbce6a710fcd4ab4a67916c82c4246a0",
+      "size": 13236,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004040-012",
+      "cecVillageCode": "100040400012",
+      "geoId": 104224,
+      "epoch": "10709",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/104224.json",
+      "sha256": "c2724bd880c8c7192c257ebf3da5d0c68f8fa1ae8beeca6fc17f74564b6835a3",
+      "size": 25689,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004040-013",
+      "cecVillageCode": "100040400013",
+      "geoId": 102846,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/102846.json",
+      "sha256": "882a1d6d3b5852518e3cad827799e35bbe36db3de064c07238998340cf3446fe",
+      "size": 20269,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004040-014",
+      "cecVillageCode": "100040400014",
+      "geoId": 93422,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93422.json",
+      "sha256": "1190c7fe820c2440873fdfb0b8b2bffb2c65d60cf1c996d96a4e05e6ca2939c6",
+      "size": 10107,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004040-015",
+      "cecVillageCode": "100040400015",
+      "geoId": 93428,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93428.json",
+      "sha256": "e343379f44cdbba3ee07e88d8099defb1f84f208b1e5aaa75c43e90ff575baf5",
+      "size": 7972,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004040-016",
+      "cecVillageCode": "100040400016",
+      "geoId": 104226,
+      "epoch": "10709",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/104226.json",
+      "sha256": "8f2fdc40f8d83e665c3a806e9dd5f1a2984b4c94bc9c89eb05b4fe9145e84457",
+      "size": 14473,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004040-017",
+      "cecVillageCode": "100040400017",
+      "geoId": 75497,
+      "epoch": "10703",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/75497.json",
+      "sha256": "41701fd89075b924854a0733295154f84317730c314cabbf9e5a34569c4f0d83",
+      "size": 19927,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004040-018",
+      "cecVillageCode": "100040400018",
+      "geoId": 93441,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93441.json",
+      "sha256": "484689c38ee16a6538ccc726b9dbdba4161f0ae62408b05a6d1eab110f3b3925",
+      "size": 10157,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004040-019",
+      "cecVillageCode": "100040400019",
+      "geoId": 104229,
+      "epoch": "10709",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/104229.json",
+      "sha256": "571848566e74309cb30bf8e5adaba77bf85fcea879f1fe9475a2408b803f48d9",
+      "size": 21343,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004040-020",
+      "cecVillageCode": "100040400020",
+      "geoId": 104230,
+      "epoch": "10709",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/104230.json",
+      "sha256": "6ab961b7eb66b6be79b2892ff51d5c100287dff1514dc0013c3666e21623f423",
+      "size": 31939,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004040-021",
+      "cecVillageCode": "100040400021",
+      "geoId": 104232,
+      "epoch": "10709",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/104232.json",
+      "sha256": "16cb576b95ce9032d6606c70437311967abfd5f5b46506cac0675280074beb6f",
+      "size": 44286,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004050-001",
+      "cecVillageCode": "100040500001",
+      "geoId": 46721,
+      "epoch": "10703",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/46721.json",
+      "sha256": "8ecf7e81e04542528f8ea928395cfe214248119582604e95d03e71e687ab8598",
+      "size": 1392,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004050-002",
+      "cecVillageCode": "100040500002",
+      "geoId": 46724,
+      "epoch": "10703",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/46724.json",
+      "sha256": "ce7b35070c1e5a0171004a6309536c85e62667ef5547d071f59860ad77c0fbc1",
+      "size": 790,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004050-003",
+      "cecVillageCode": "100040500003",
+      "geoId": 93444,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93444.json",
+      "sha256": "7b8c574b21e2b7a0b3de2725ae9bf0eddc43811bbd3b14b02fd472077a56aa33",
+      "size": 3363,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004050-004",
+      "cecVillageCode": "100040500004",
+      "geoId": 46622,
+      "epoch": "10703",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/46622.json",
+      "sha256": "8dc9a687e25536e543eab72367511e95487f3a41f7d6572d00a2bff6e9afe8d5",
+      "size": 4918,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004050-005",
+      "cecVillageCode": "100040500005",
+      "geoId": 104225,
+      "epoch": "10709",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/104225.json",
+      "sha256": "00f04e3037bef620966cdc39ea060819019c9c7fb968fa6d9842399f52a975c0",
+      "size": 6924,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004050-006",
+      "cecVillageCode": "100040500006",
+      "geoId": 93446,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93446.json",
+      "sha256": "5945298d0d4212365a80d25cb9ffae2f81bc43309bfd0afa5e5451cc53410a95",
+      "size": 12100,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004050-007",
+      "cecVillageCode": "100040500007",
+      "geoId": 93456,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93456.json",
+      "sha256": "23e6cbd12051da13fbc31c66ee9fb8fd2241a7295561eaa9ca85cea835fe51b2",
+      "size": 15933,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004050-008",
+      "cecVillageCode": "100040500008",
+      "geoId": 46761,
+      "epoch": "10703",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/46761.json",
+      "sha256": "9b763522681106ab091b9952772233de90dded3cbf5cd9cc81aae8dc8bb2e727",
+      "size": 16560,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004050-009",
+      "cecVillageCode": "100040500009",
+      "geoId": 102871,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/102871.json",
+      "sha256": "85d3e256c5c03defa7a65bc5cfb8fdf5aad1740451536e31791241f72e5af4a3",
+      "size": 24922,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004050-010",
+      "cecVillageCode": "100040500010",
+      "geoId": 93459,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93459.json",
+      "sha256": "7f2a91ba55dad85cc368df9ed855acb51bfe565e39d0fee828892ce9bff1f35b",
+      "size": 16658,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004050-011",
+      "cecVillageCode": "100040500011",
+      "geoId": 93430,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93430.json",
+      "sha256": "1db1d05c54a78fb6db488145e2e1a9fc5217a9a0a35ea553587d2c50dc2aa49b",
+      "size": 6124,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004050-012",
+      "cecVillageCode": "100040500012",
+      "geoId": 102852,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/102852.json",
+      "sha256": "e9b614b4e04590aeffd14e1d95383b50b5e64a10885aa09a7ff1758ca56fd854",
+      "size": 22997,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004050-013",
+      "cecVillageCode": "100040500013",
+      "geoId": 93463,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93463.json",
+      "sha256": "d2e9503427acf92e695b49a1c9df19a2a6bffa8a6c3781863abdad313a3e2102",
+      "size": 13455,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004050-014",
+      "cecVillageCode": "100040500014",
+      "geoId": 93471,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93471.json",
+      "sha256": "6699918d039f05c3892fced303ea7649da610eff67a7bb939ff8010a70bb3370",
+      "size": 7161,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004050-015",
+      "cecVillageCode": "100040500015",
+      "geoId": 93480,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93480.json",
+      "sha256": "c82ec07b31565bd91142eb6e5399760872a89951fac1f1a2d1940be6ec88d470",
+      "size": 17712,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004050-016",
+      "cecVillageCode": "100040500016",
+      "geoId": 104227,
+      "epoch": "10709",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/104227.json",
+      "sha256": "072d289a94f313510d73b122281c095c09276289e25973292531bd11e976a9b5",
+      "size": 18787,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004050-017",
+      "cecVillageCode": "100040500017",
+      "geoId": 93482,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93482.json",
+      "sha256": "2624150bb41bac239b792d26fd276ec128df849f698d09d6a4488f6b0d4fc7f8",
+      "size": 11445,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004050-018",
+      "cecVillageCode": "100040500018",
+      "geoId": 104234,
+      "epoch": "10709",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/104234.json",
+      "sha256": "0caef044174dd470470ad3b0c86c79a4a07f11044fecaded77faf4a34636504b",
+      "size": 6594,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004050-019",
+      "cecVillageCode": "100040500019",
+      "geoId": 93486,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93486.json",
+      "sha256": "575ce428711605652f1cfb9477614319c3ee2410c5d948a0bec694c3e7c46964",
+      "size": 10236,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004050-020",
+      "cecVillageCode": "100040500020",
+      "geoId": 93489,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93489.json",
+      "sha256": "2c90015e222ce7730c6034321cc29ea5ab6626410c2b8c1f252d86704458772f",
+      "size": 6072,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004060-001",
+      "cecVillageCode": "100040600001",
+      "geoId": 104237,
+      "epoch": "10709",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/104237.json",
+      "sha256": "c78d2f1971cae6e8952378b1ffadb4569ff8d6c5a5a3634b199482fba02393cc",
+      "size": 15330,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004060-002",
+      "cecVillageCode": "100040600002",
+      "geoId": 93495,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93495.json",
+      "sha256": "37c75bc90f87916a9046619d929ba82427a4d02021af82bc1b40eac72c282de9",
+      "size": 13651,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004060-003",
+      "cecVillageCode": "100040600003",
+      "geoId": 93500,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93500.json",
+      "sha256": "935be7712f296cef35a324cdeba4576f2c4b8461a4313af9b44d6425137e37e1",
+      "size": 6986,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004060-004",
+      "cecVillageCode": "100040600004",
+      "geoId": 46865,
+      "epoch": "10703",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/46865.json",
+      "sha256": "8fd7c8ad5e4a288869f18c3c0952f6ddd58eb68a4b62c8bfd36c87dd5739c269",
+      "size": 7633,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004060-005",
+      "cecVillageCode": "100040600005",
+      "geoId": 46877,
+      "epoch": "10703",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/46877.json",
+      "sha256": "5efc39a47b8c4afa813712dbd15495343243eb009c2c8a010295c5dc432ce5ca",
+      "size": 15100,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004060-006",
+      "cecVillageCode": "100040600006",
+      "geoId": 46822,
+      "epoch": "10703",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/46822.json",
+      "sha256": "1d25a5c599b7df1d4ac27242433b8fa5c89a0ab08ff272346ae9e42bd247c866",
+      "size": 4849,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004060-007",
+      "cecVillageCode": "100040600007",
+      "geoId": 93504,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93504.json",
+      "sha256": "7669ed7280ad6bcc0a2a34884c4067244ea3df9c82a77840c88620819ef92416",
+      "size": 13261,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004060-008",
+      "cecVillageCode": "100040600008",
+      "geoId": 46898,
+      "epoch": "10703",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/46898.json",
+      "sha256": "e458fdad098907b87cf5b93bd0f1343a91463929801180a2937aaeabdc9c9690",
+      "size": 6656,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004060-009",
+      "cecVillageCode": "100040600009",
+      "geoId": 46902,
+      "epoch": "10703",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/46902.json",
+      "sha256": "11fa4aa64f4d71c880418c01556d9336b89ca37d470fe39da42acec7dde93b55",
+      "size": 5787,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004060-010",
+      "cecVillageCode": "100040600010",
+      "geoId": 93512,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93512.json",
+      "sha256": "407e258cb635232bc477e65b2bed192c8442f1ddb558bea70b7a7ee7a437ad30",
+      "size": 4776,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004060-011",
+      "cecVillageCode": "100040600011",
+      "geoId": 93498,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93498.json",
+      "sha256": "b5aadcccf4a2ed499d04702b31f4e6bb18e39ee143fca778945c4f0ce6cf8d88",
+      "size": 3498,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004060-012",
+      "cecVillageCode": "100040600012",
+      "geoId": 93515,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93515.json",
+      "sha256": "22d44f01b73dc4afb093024c1b10684f617d5cc9483823930ea55b8a42abc9a7",
+      "size": 16468,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004060-013",
+      "cecVillageCode": "100040600013",
+      "geoId": 93517,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93517.json",
+      "sha256": "52bf895feff21c72b00b803a3c22da6624967d375bc9baf6eb85ac89942e5522",
+      "size": 11126,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004060-014",
+      "cecVillageCode": "100040600014",
+      "geoId": 93519,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93519.json",
+      "sha256": "c651f0e6e10f8f5d33e9df00d4076c2b2718d53794337ff25940e74f1b3f4483",
+      "size": 3668,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004060-015",
+      "cecVillageCode": "100040600015",
+      "geoId": 93508,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93508.json",
+      "sha256": "18cac9da743216c9d8c9d9913fe383790ff3a221f285c635e0988e8a6b3e5ccc",
+      "size": 4048,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004060-016",
+      "cecVillageCode": "100040600016",
+      "geoId": 93522,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93522.json",
+      "sha256": "070c86dce64cc80d54e3b3b15ea555429f3135441d1c9a46aca5e150ec903db0",
+      "size": 9660,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004060-017",
+      "cecVillageCode": "100040600017",
+      "geoId": 93523,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93523.json",
+      "sha256": "263e4b4c11e6b8239d7e8204a64ef3e63cf6d39244f243858e0bae49efa9be72",
+      "size": 6398,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004070-001",
+      "cecVillageCode": "100040700001",
+      "geoId": 93530,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93530.json",
+      "sha256": "0834432ac309ecc160123cf58f49c8c8ca164af8be3a6984aea9ebafda44efc4",
+      "size": 7339,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004070-002",
+      "cecVillageCode": "100040700002",
+      "geoId": 104241,
+      "epoch": "10709",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/104241.json",
+      "sha256": "dd65318bdc936e3bdedad72d021c4fff6a55374a3913a2abb625815d79e71891",
+      "size": 21453,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004070-003",
+      "cecVillageCode": "100040700003",
+      "geoId": 93533,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93533.json",
+      "sha256": "a4adc46dae7b4db21879e45f92c8a81c9189f35bbadd6cba5814a600ed8ed14f",
+      "size": 9455,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004070-004",
+      "cecVillageCode": "100040700004",
+      "geoId": 46969,
+      "epoch": "10703",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/46969.json",
+      "sha256": "c64c51260f477dce3acde4115465639c1fe542ef2359f38504416e557f8d4d75",
+      "size": 11216,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004070-005",
+      "cecVillageCode": "100040700005",
+      "geoId": 46971,
+      "epoch": "10703",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/46971.json",
+      "sha256": "11572f10baa2c4f882c95f81e7bf956f87f142db57bfbf2a1e0f428ab003cce4",
+      "size": 3740,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004070-006",
+      "cecVillageCode": "100040700006",
+      "geoId": 46979,
+      "epoch": "10703",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/46979.json",
+      "sha256": "f63c10a7b8ac83474fb1bc7cb7cef3e7947c8adbdcf0da1794922922ca16a138",
+      "size": 6801,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004070-007",
+      "cecVillageCode": "100040700007",
+      "geoId": 46990,
+      "epoch": "10703",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/46990.json",
+      "sha256": "5c6922d14a1accfd809df3f54fe00940bab4d9baa571a112da0831801f290837",
+      "size": 11241,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004070-008",
+      "cecVillageCode": "100040700008",
+      "geoId": 93547,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93547.json",
+      "sha256": "409697e2ecbd3048ae3f853c42f45848d297d9565e630cb32170eaa1726af2d0",
+      "size": 14265,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004070-009",
+      "cecVillageCode": "100040700009",
+      "geoId": 93551,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93551.json",
+      "sha256": "07ec747280726d84b3f192feabd59e8678d05c0dea732795339a0d1fd886f647",
+      "size": 11924,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004070-010",
+      "cecVillageCode": "100040700010",
+      "geoId": 47018,
+      "epoch": "10703",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/47018.json",
+      "sha256": "88d8a1276a92b7bcb9039f11f40464e2b4bcc59f7d8480137df9a4b1a2e5177e",
+      "size": 1034,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004070-011",
+      "cecVillageCode": "100040700011",
+      "geoId": 102879,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/102879.json",
+      "sha256": "558ffde6804bfb091d017183cd5b93d11d2e4e2d7e1b2ba33e4027b41ea00f24",
+      "size": 20273,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004070-012",
+      "cecVillageCode": "100040700012",
+      "geoId": 104246,
+      "epoch": "10709",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/104246.json",
+      "sha256": "6f38fd406c242f9b3ba5c927f4f2cc3c7dcb71214639e968835e9381a7a406a7",
+      "size": 20975,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004080-001",
+      "cecVillageCode": "100040800001",
+      "geoId": 93560,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93560.json",
+      "sha256": "081093f423a1ef95d1fb2978edd5fbd44d27e65eaa1d1cd4e01046c77355fd46",
+      "size": 12826,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004080-002",
+      "cecVillageCode": "100040800002",
+      "geoId": 93566,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93566.json",
+      "sha256": "d3ce04b340eaf6dffcd63a87fd4e687ca08e69a60e8c7f865c1e712332dc31b4",
+      "size": 15228,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004080-003",
+      "cecVillageCode": "100040800003",
+      "geoId": 102883,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/102883.json",
+      "sha256": "f0cbbbabe8153035926f895cead54937ef0bbebdeac258e9294da5dac2b0418a",
+      "size": 19505,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004080-004",
+      "cecVillageCode": "100040800004",
+      "geoId": 93536,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93536.json",
+      "sha256": "db8e7b90550dfd6aca8ec89dce6b5b76acffc70754504734f22c2ad6e92cffaa",
+      "size": 9369,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004080-005",
+      "cecVillageCode": "100040800005",
+      "geoId": 47066,
+      "epoch": "10703",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/47066.json",
+      "sha256": "6a4f306c9599c4ca96b9f20855c9c94d594958d69df38e3f1425b1e1992206ef",
+      "size": 9298,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004080-006",
+      "cecVillageCode": "100040800006",
+      "geoId": 93572,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93572.json",
+      "sha256": "ff46d51811f33b825086be59d4fb2390b841bf7759fac811d1c3cc5befe7df5e",
+      "size": 12385,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004080-007",
+      "cecVillageCode": "100040800007",
+      "geoId": 104251,
+      "epoch": "10709",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/104251.json",
+      "sha256": "eb931f6c0c7aabe57f0f7f8a218b286772586ee18b42a40004d205d0aed87c2c",
+      "size": 22215,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004080-008",
+      "cecVillageCode": "100040800008",
+      "geoId": 104253,
+      "epoch": "10709",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/104253.json",
+      "sha256": "7b95e51a9db7c0f2ec9ee673881f5ff4dd1ee4a3fc9d2c05295a00b7c28d5448",
+      "size": 23341,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004080-009",
+      "cecVillageCode": "100040800009",
+      "geoId": 93583,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93583.json",
+      "sha256": "120afe410e13fe24e5bd3884354762c9de108c62577d1302644cac58f0a3bbcf",
+      "size": 9054,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004080-010",
+      "cecVillageCode": "100040800010",
+      "geoId": 93589,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93589.json",
+      "sha256": "2c4f1831ec6f38ae7bf27b5b8f8fcff659e90139b55d9cce119a2db69e8a6876",
+      "size": 10604,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004080-011",
+      "cecVillageCode": "100040800011",
+      "geoId": 47129,
+      "epoch": "10703",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/47129.json",
+      "sha256": "799c556aad6c164b0f1600f533b21d546596b60e3592f4c5695fad94891750a3",
+      "size": 11076,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004090-001",
+      "cecVillageCode": "100040900001",
+      "geoId": 47132,
+      "epoch": "10703",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/47132.json",
+      "sha256": "e855147ddcf16bcec4550df45381245954bacc6afecc5bc5bcdedf345a491b80",
+      "size": 1389,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004090-002",
+      "cecVillageCode": "100040900002",
+      "geoId": 47136,
+      "epoch": "10703",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/47136.json",
+      "sha256": "e758bcc3e2af9e852f7f80f809d1b099cdf00be735e86ffd80529ace67de50bd",
+      "size": 2956,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004090-003",
+      "cecVillageCode": "100040900003",
+      "geoId": 93598,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93598.json",
+      "sha256": "0897fd6745c2520a8baeff35a70136832b42e80abd193d6671eb3b9d23b03faf",
+      "size": 13035,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004090-004",
+      "cecVillageCode": "100040900004",
+      "geoId": 104255,
+      "epoch": "10709",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/104255.json",
+      "sha256": "7954ed919c0c42b69919fa26a2c4a7f4d42a8b15abf747d8701cd7c4bc683ef8",
+      "size": 23753,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004090-005",
+      "cecVillageCode": "100040900005",
+      "geoId": 93609,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93609.json",
+      "sha256": "72e0699ba71bb413e57ab5c78d4a2713821f3d0e66190338ce08997f6edc3f8f",
+      "size": 16424,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004090-006",
+      "cecVillageCode": "100040900006",
+      "geoId": 93612,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93612.json",
+      "sha256": "d8938f07d85dd45b6e5af714d68bb9545b6e7eaed2846e00f7b91649071e0fc8",
+      "size": 9920,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004090-007",
+      "cecVillageCode": "100040900007",
+      "geoId": 93615,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93615.json",
+      "sha256": "92a180a3b67ccb7bfd55e1b2be5485cbb16119e1fd629c0f43f1114b5ec5298f",
+      "size": 19136,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004090-008",
+      "cecVillageCode": "100040900008",
+      "geoId": 93626,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93626.json",
+      "sha256": "ad9aa2e346d0f95f65220bf2d63ff1e51e1b7d63bb0735dbe20cb81f084af4b2",
+      "size": 17051,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004090-009",
+      "cecVillageCode": "100040900009",
+      "geoId": 104256,
+      "epoch": "10709",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/104256.json",
+      "sha256": "922e91ff2814caa6f3a17c40ab38dcae4da6b9980b3f06f5f67dc76457b044f1",
+      "size": 43423,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004100-001",
+      "cecVillageCode": "100041000001",
+      "geoId": 102893,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/102893.json",
+      "sha256": "90401d584c24fcff22a726d1d4049f264cf341f5399be084c5e42a4bf7da1516",
+      "size": 18038,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004100-002",
+      "cecVillageCode": "100041000002",
+      "geoId": 93585,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93585.json",
+      "sha256": "dcbb4d625a20cab7316e02d43814d3de4c066779053a1b49b22d4b4b092e32a7",
+      "size": 8381,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004100-003",
+      "cecVillageCode": "100041000003",
+      "geoId": 104257,
+      "epoch": "10709",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/104257.json",
+      "sha256": "74750a38349eeac0c96cb55d7a05815f6bfbc28baf615cd790142db94fed37ee",
+      "size": 12628,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004100-004",
+      "cecVillageCode": "100041000004",
+      "geoId": 104259,
+      "epoch": "10709",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/104259.json",
+      "sha256": "df7e2df208d85ff49ecc53bcf7f35a9e79183a88a469512648119156652e8886",
+      "size": 18693,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004100-005",
+      "cecVillageCode": "100041000005",
+      "geoId": 104260,
+      "epoch": "10709",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/104260.json",
+      "sha256": "e69a5d6cbdc270c71a7186081f380f6d4be4a81bfb44f12e36efc1e9c9c588c5",
+      "size": 28202,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004100-006",
+      "cecVillageCode": "100041000006",
+      "geoId": 102904,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/102904.json",
+      "sha256": "4c47860203c86c376a7835c270738c2048eadbe17477fcd80eca9eb66f8d6a71",
+      "size": 18594,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004100-007",
+      "cecVillageCode": "100041000007",
+      "geoId": 104261,
+      "epoch": "10709",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/104261.json",
+      "sha256": "a9b8ba67835ff324e1627e35c62f1c3d057303165bb7dbb75739c571ad135796",
+      "size": 29888,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004100-008",
+      "cecVillageCode": "100041000008",
+      "geoId": 93639,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93639.json",
+      "sha256": "907b95e467c2fafa93da46b38601c850c59ddc15ff8edf1b50f20a9f7ce138b4",
+      "size": 12493,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004100-009",
+      "cecVillageCode": "100041000009",
+      "geoId": 104263,
+      "epoch": "10709",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/104263.json",
+      "sha256": "8118c06b866ce1ee4472c5ab82eb3863c730edb64995c48b1d6df312090e2597",
+      "size": 23577,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004100-010",
+      "cecVillageCode": "100041000010",
+      "geoId": 93649,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93649.json",
+      "sha256": "50df46e60de94983a14859f7f5653f5c3530aa5bba3e504b4db4138c023c642a",
+      "size": 10874,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004110-001",
+      "cecVillageCode": "100041100001",
+      "geoId": 104264,
+      "epoch": "10709",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/104264.json",
+      "sha256": "c1143b962d79347a9ebbc4f9b67bed05cddaf581ae0595c0859471b9d30cad9b",
+      "size": 11792,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004110-002",
+      "cecVillageCode": "100041100002",
+      "geoId": 104266,
+      "epoch": "10709",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/104266.json",
+      "sha256": "194626ad9727c929ae9dbc540f6e518328bf4d98fd3254217fbd6ca9dfdd4061",
+      "size": 16383,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004110-003",
+      "cecVillageCode": "100041100003",
+      "geoId": 102906,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/102906.json",
+      "sha256": "975a9a31f16d061b013f1d1e152fec3ff5d556a572118e455feddd66d3f5a40a",
+      "size": 20778,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004110-004",
+      "cecVillageCode": "100041100004",
+      "geoId": 104268,
+      "epoch": "10709",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/104268.json",
+      "sha256": "120680a182470d1fae2c77f510b1261f45b31f45f9ac0a5d803fa45a6db3cdf8",
+      "size": 30849,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004110-005",
+      "cecVillageCode": "100041100005",
+      "geoId": 102916,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/102916.json",
+      "sha256": "df79e93c147aa7f62502386475cce5c70dfe3447d005fa90b68a0d3cbfb136ec",
+      "size": 38069,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004110-006",
+      "cecVillageCode": "100041100006",
+      "geoId": 104269,
+      "epoch": "10709",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/104269.json",
+      "sha256": "433b1f211b0c6ccdd546a06f403a6ea6529d3e18e56d35de3b8de9b17bccefc6",
+      "size": 28224,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004120-001",
+      "cecVillageCode": "100041200001",
+      "geoId": 93669,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93669.json",
+      "sha256": "989e497b10c7102e628b1b5e9586fbb7fb99936d8b01655af20f1d4172347cce",
+      "size": 14150,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004120-002",
+      "cecVillageCode": "100041200002",
+      "geoId": 87809,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/87809.json",
+      "sha256": "9d20cfb9d01be20fb4e7edfee8dc306e19b1c0e574e023f31342b0cf5daaafc1",
+      "size": 21696,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004120-003",
+      "cecVillageCode": "100041200003",
+      "geoId": 104271,
+      "epoch": "10709",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/104271.json",
+      "sha256": "1255dbc4dcd434258d002935b7a0fffe5c3df1b98fba6af2bddc164e23eea304",
+      "size": 25059,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004120-004",
+      "cecVillageCode": "100041200004",
+      "geoId": 47305,
+      "epoch": "10703",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/47305.json",
+      "sha256": "5429274b1ec6b0d87fefa32e759488c239dd01c6e55d7ee0a691ab60248f4e62",
+      "size": 14937,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004120-005",
+      "cecVillageCode": "100041200005",
+      "geoId": 47311,
+      "epoch": "10703",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/47311.json",
+      "sha256": "a13f81e8b36919496fe926a72848d504a9085fb66deaae14feb4e36f233cdfa7",
+      "size": 9635,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004120-006",
+      "cecVillageCode": "100041200006",
+      "geoId": 104275,
+      "epoch": "10709",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/104275.json",
+      "sha256": "48c5e84443f163a05dcee6f59c27d488289575e47e6d05e07a6c3c7ac94983a5",
+      "size": 66284,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004120-007",
+      "cecVillageCode": "100041200007",
+      "geoId": 87815,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/87815.json",
+      "sha256": "2b7292f5b04a34dfb62d24a20b721ca9be41a5e41269b7a5970800c773e467a3",
+      "size": 49070,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004130-001",
+      "cecVillageCode": "100041300001",
+      "geoId": 93675,
+      "epoch": "10706",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/93675.json",
+      "sha256": "ccb9d971f6114501626f5a453e84dc7d91ea0e3f87f1d23188e9ad3e6359c2b3",
+      "size": 30616,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004130-002",
+      "cecVillageCode": "100041300002",
+      "geoId": 104276,
+      "epoch": "10709",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/104276.json",
+      "sha256": "6974c7035814d3c7bbc457954f1b3f77c1dd600724b59dd657f85afd31ffd76a",
+      "size": 23398,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004130-003",
+      "cecVillageCode": "100041300003",
+      "geoId": 104278,
+      "epoch": "10709",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/104278.json",
+      "sha256": "b8a943afc9cdceda1d6e14c4770aed0c359d459838870da354875174c714c3c2",
+      "size": 26831,
+      "type": "MultiPolygon"
+    },
+    {
+      "segisId": "10004130-004",
+      "cecVillageCode": "100041300004",
+      "geoId": 104279,
+      "epoch": "10709",
+      "url": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/output_geojsons/104279.json",
+      "sha256": "db2725102b880cb21d97d36cade2c119ccd28b2a4b46b19a829382c5cb81325f",
+      "size": 65540,
+      "type": "MultiPolygon"
+    }
+  ]
+}
