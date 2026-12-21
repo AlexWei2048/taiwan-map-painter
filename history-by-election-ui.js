@@ -108,6 +108,8 @@
   Object.assign(options,{"by:township:2023-10-21:桃園市:復興區":{"file":"assets/historical-by-election-returns/2023-10-21-fuxing-village-results.json","count":10,"office":"township","ballot":"regional"}});
   Object.assign(options,{"by:township:2023-08-05:彰化县:北斗鎮":{"file":"assets/historical-by-election-returns/2023-08-05-beidou-verified-village-results.json","count":15,"office":"township","ballot":"regional"},"by:township:2023-06-18:花蓮县:富里鄉":{"file":"assets/historical-by-election-returns/2023-06-18-fuli-verified-village-results.json","count":13,"office":"township","ballot":"regional"},"by:township:2025-01-11:屏东县:新埤鄉":{"file":"assets/historical-by-election-returns/2025-01-11-xinpi-verified-village-results.json","count":7,"office":"township","ballot":"regional"}});
   Object.assign(options,{"by:legislative:2019-01-27:台中市:5":{"file":"assets/historical-by-election-returns/2019-01-27-taichung-d5-verified-village-results.json","count":78,"office":"legislative","ballot":"regional"}});
+  Object.assign(options,{"by:township:2020-08-22:屏东县:恆春鎮":{"file":"assets/historical-by-election-returns/2020-08-22-hengchun-village-results.json","count":17,"office":"township","ballot":"regional","scopeRollup":true}});
+  Object.assign(options,{"by:township:2020-07-11:屏东县:崁頂鄉":{"file":"assets/historical-by-election-returns/2020-07-11-kanding-village-results.json","count":8,"office":"township","ballot":"regional","scopeRollup":true}});
   const proof=options[contest?.id];if(!proof)return null;
   const block=el('details','','region-trend-disclosure');
   block.id='byElectionPrintedVillageReturns';
@@ -128,8 +130,9 @@
     if(!block.isConnected)return;
     const rows=data.units.filter(u=>!town||n(u.townNameAsPrinted)===n(town.name));
     const headers=['乡镇市区','村里',...data.ballotOrder.map(b=>n(b.name)+'（得票／得票率）'),'领先候选人','选举人数','实投人数','有效票','无效票','投票率'];
-    const note=el('p',(proof.partial?'部分村里结果，仅列可独立核实的村里，不列跨村里合报及受影响的村里。':(proof.workbook?'按当届官方工作簿及村里名录汇总。':'官方原表村里统计。'))+' 当前范围 '+fmt(rows.length)+' 个村里。当届准确边界待核，仅提供票表，不为村里地图着色。','data-help');
+    const note=el('p',(proof.partial?'部分村里结果，仅列可独立核实的村里，不列跨村里合报及受影响的村里。':(proof.workbook?'按当届官方工作簿及村里名录汇总。':proof.scopeRollup?'按官方原表和当届辖里公告汇总。':'官方原表村里统计。'))+' 当前范围 '+fmt(rows.length)+' 个村里。当届准确边界待核，仅提供票表，不为村里地图着色。','data-help');
     note.append(' · ',official('官方原表',data.source.catalog||data.source.url));
+    if(proof.scopeRollup&&data.source.scopeNotice?.url)note.append(' · ',official('当届辖里公告',data.source.scopeNotice.url));
     const view=table(headers,rows.map(u=>{
      const v=u.turnout,votes=u.ballotVotes,top=Math.max(...votes);
      const leading=top>0?data.ballotOrder.filter((_,i)=>votes[i]===top).map(x=>n(x.name)).join('、'):'—';
@@ -181,7 +184,7 @@
       if(!block.isConnected)return;
       if(visual.length){
        const panel=drawVillageReference(visual,contest.candidates,reference,contest.id);
-       note.firstChild.textContent=(proof.workbook?'按当届官方工作簿及村里名录汇总。':'官方原表村里统计。')+'当前范围 '+fmt(rows.length)+' 个村里；下图为历史参考，不是投票日法定边界。'+(reference.withheldTown&&!town?' 仅为 '+fmt(visual.length)+' 个村里着色；'+n(reference.withheldTown)+'的票表在下方保留，历史范围待核，不着色。':'');
+       note.firstChild.textContent=(proof.workbook?'按当届官方工作簿及村里名录汇总。':proof.scopeRollup?'按官方原表和当届辖里公告汇总。':'官方原表村里统计。')+'当前范围 '+fmt(rows.length)+' 个村里；下图为历史参考，不是投票日法定边界。'+(reference.withheldTown&&!town?' 仅为 '+fmt(visual.length)+' 个村里着色；'+n(reference.withheldTown)+'的票表在下方保留，历史范围待核，不着色。':'');
        if(reference.partialCoverage)note.firstChild.textContent='部分村里结果。当前范围 '+fmt(rows.length)+' 个已核独立村里；下图为历史参考，不是投票日法定边界。没有独立票表的范围不着色，不推算票数。';
        if(reference.combinedOnlyTown){
         const limited=!town||n(town.name)===n(reference.combinedOnlyTown);

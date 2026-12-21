@@ -465497,11 +465497,11 @@
       "unknown": 9
     },
     "byElection": {
-      "partial": 48,
-      "missing": 127
+      "partial": 50,
+      "missing": 125
     },
-    "byElectionReferenceMaps": 46,
-    "byElectionReferenceUnits": 3603,
+    "byElectionReferenceMaps": 48,
+    "byElectionReferenceUnits": 3628,
     "byElectionCombinedVillageUnits": 11,
     "byElectionCombinedVillageVoteCells": 38,
     "byElectionCombinedVillageStatisticsFields": 44,
@@ -465542,6 +465542,24 @@
     "council2026PrintedScopeResolvedGroups": 8
   },
   "byElectionReferenceMaps": [
+    {
+      "contestId": "by:township:2020-07-11:屏东县:崁頂鄉",
+      "date": "2020-07-11",
+      "file": "assets/by-election-village-reference/2019-11-21/10013-kanding.json",
+      "dataFile": "assets/historical-by-election-returns/2020-07-11-kanding-village-results.json",
+      "version": "2019 年 11 月 21 日版",
+      "referenceUnits": 8,
+      "exactElectionDayBoundary": false
+    },
+    {
+      "contestId": "by:township:2020-08-22:屏东县:恆春鎮",
+      "date": "2020-08-22",
+      "file": "assets/by-election-village-reference/2019-11-21/10013-hengchun.json",
+      "dataFile": "assets/historical-by-election-returns/2020-08-22-hengchun-village-results.json",
+      "version": "2019 年 11 月 21 日版",
+      "referenceUnits": 17,
+      "exactElectionDayBoundary": false
+    },
     {
       "contestId": "by:legislative:2019-01-27:台中市:5",
       "date": "2019-01-27",
