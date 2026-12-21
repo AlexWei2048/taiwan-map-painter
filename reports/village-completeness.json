@@ -465497,11 +465497,11 @@
       "unknown": 9
     },
     "byElection": {
-      "partial": 47,
-      "missing": 128
+      "partial": 48,
+      "missing": 127
     },
-    "byElectionReferenceMaps": 44,
-    "byElectionReferenceUnits": 3347,
+    "byElectionReferenceMaps": 46,
+    "byElectionReferenceUnits": 3580,
     "byElectionCombinedVillageUnits": 11,
     "byElectionCombinedVillageVoteCells": 38,
     "byElectionCombinedVillageStatisticsFields": 44,
@@ -465550,6 +465550,41 @@
       "version": "2019 年 11 月 21 日版",
       "referenceUnits": 78,
       "exactElectionDayBoundary": false
+    },
+    {
+      "contestId": "by:legislative:2006-03-11:嘉义市:all",
+      "date": "2006-03-11",
+      "file": "assets/by-election-village-reference/chiayi-pre201002/10020.json",
+      "dataFile": "assets/historical-by-election-returns/2006-chiayi-city-village-results.json",
+      "version": "2010 年 2 月里界调整前图资",
+      "referenceUnits": 106,
+      "exactElectionDayBoundary": false,
+      "coverage": "partial",
+      "formalReturnUnits": 108,
+      "tableOnlyVillages": [
+        [
+          "東區",
+          "建國里",
+          "10020010012"
+        ],
+        [
+          "西區",
+          "大業里",
+          "10020020033"
+        ]
+      ],
+      "uncoloredVillageCount": 2
+    },
+    {
+      "contestId": "by:mayor:2020-08-15:高雄市:all",
+      "date": "2020-08-15",
+      "file": "assets/by-election-village-reference/2019-11-21/64000-kaohsiung-2020-mayor.json",
+      "dataFile": "assets/historical-by-election-returns/2020-08-15-kaohsiung-village-partial.json",
+      "version": "2019 年 11 月 21 日版",
+      "referenceUnits": 127,
+      "exactElectionDayBoundary": false,
+      "coverage": "partial",
+      "formalReturnUnits": 127
     },
     {
       "contestId": "by:township:2023-10-21:桃園市:復興區",
