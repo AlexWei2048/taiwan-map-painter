@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "20261222-taichung-2018-table-intake",
-  "release": "release/20261222-taichung-2018-table-intake",
-  "base": "bd4a4f5631eb29e82a0baf46d1b529fc2930f757",
+  "reviewRevision": "20261222-chiayi-sanhe",
+  "release": "release/20261222-chiayi-sanhe",
+  "base": "d39cca0c9b9af4048b89c20afa8d1d66b9cda929",
   "acceptedCandidates": [
-    "35bbe395732b29ffcc8f8d573505ea4af5cc106b"
+    "a09071735e2933b3dc1ae02bd8c2608f0baa166a"
   ],
   "remaining": [
-    "2018 Taichung mayor village table (625 original villages, 1,875 candidate votes, 2,500 turnout cells); 210 city/district parent fields match. TaiwanVotes all 1,875 match, same primary archive; NCCU and city bulletin samples noted separately.",
-    "65000 and other published locales are not modified; no map geometry or boundary inference. Scope remains partial verified with boundary_pending and no colored village polygons. Chromium local check passed."
+    "Chiayi City 2018 mayor: 84 villages, 336 candidate values, 336 standard statistics and 24 existing parent values reconciled with paper form 4-1 and form 3-1. Its historic village boundaries are pending, so the table is not colored.",
+    "Sanhe: official dated 2026-11-26 supplemental shape in a separate inset for three verified regional ballots only; source/overlap disclaimer, accessible table, individual SVG. Main shapes, matches, counts, and neighbors unchanged. 11 local browser probes pass on the unified candidate, including all four #1241 CSV downloads."
   ]
 }
