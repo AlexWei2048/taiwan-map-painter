@@ -1,0 +1,188 @@
+{
+  "electionDate": "2018-11-24",
+  "mapStatus": "hold_vectors_not_verified",
+  "sourceCodebooks": [
+    {
+      "snapshot": "201806",
+      "url": "https://www.ris.gov.tw/documents/data/5/1/d42f0138-0cce-44bb-a1ae-7dd5bf6c05ba.txt",
+      "sha256": "83907ab984d341b5a651c7b36784100897bfb85583fdf6c836172371ecca7f71"
+    },
+    {
+      "snapshot": "202003",
+      "url": "https://www.ris.gov.tw/documents/data/5/1/10903VillageUTF8.txt",
+      "sha256": "223d18a0aa3fcf2a6c91da7caac8fa944da471a43d4ca6020270ef65ca49059f"
+    }
+  ],
+  "method": "Exact NFKC official name within the complete official township code from village returns; persist mismatches; do not use these identity checks as evidence of boundary accuracy.",
+  "regions": {
+    "018": {
+      "county": "新竹市",
+      "formalVoteScopes": 122,
+      "preElectionExactNames": 122,
+      "postElectionExactNames": 122,
+      "stableExactCode": 122,
+      "mismatches": [],
+      "codebookOnlyNames": {
+        "201806": {},
+        "202003": {}
+      }
+    },
+    "005": {
+      "county": "苗栗縣",
+      "formalVoteScopes": 275,
+      "preElectionExactNames": 275,
+      "postElectionExactNames": 275,
+      "stableExactCode": 275,
+      "mismatches": [],
+      "codebookOnlyNames": {
+        "201806": {},
+        "202003": {}
+      }
+    },
+    "007": {
+      "county": "彰化縣",
+      "formalVoteScopes": 589,
+      "preElectionExactNames": 586,
+      "postElectionExactNames": 586,
+      "stableExactCode": 586,
+      "mismatches": [
+        {
+          "town": "10007010",
+          "officialName": "磚磘里",
+          "codes": {
+            "201806": null,
+            "202003": null
+          }
+        },
+        {
+          "town": "10007010",
+          "officialName": "南瑤里",
+          "codes": {
+            "201806": null,
+            "202003": null
+          }
+        },
+        {
+          "town": "10007140",
+          "officialName": "瓦磘村",
+          "codes": {
+            "201806": null,
+            "202003": null
+          }
+        }
+      ],
+      "codebookOnlyNames": {
+        "201806": {
+          "10007010": [
+            "南瑶里",
+            "磚󿾨里"
+          ],
+          "10007140": [
+            "瓦󿾨村"
+          ]
+        },
+        "202003": {
+          "10007010": [
+            "南瑶里",
+            "磚󿾨里"
+          ],
+          "10007140": [
+            "瓦󿾨村"
+          ]
+        }
+      }
+    },
+    "008": {
+      "county": "南投縣",
+      "formalVoteScopes": 262,
+      "preElectionExactNames": 261,
+      "postElectionExactNames": 261,
+      "stableExactCode": 261,
+      "mismatches": [
+        {
+          "town": "10008040",
+          "officialName": "硘磘里",
+          "codes": {
+            "201806": null,
+            "202003": null
+          }
+        }
+      ],
+      "codebookOnlyNames": {
+        "201806": {
+          "10008040": [
+            "硘󿾨里"
+          ]
+        },
+        "202003": {
+          "10008040": [
+            "硘󿾨里"
+          ]
+        }
+      }
+    },
+    "020": {
+      "county": "嘉義市",
+      "formalVoteScopes": 84,
+      "preElectionExactNames": 83,
+      "postElectionExactNames": 83,
+      "stableExactCode": 83,
+      "mismatches": [
+        {
+          "town": "10020020",
+          "officialName": "磚磘里",
+          "codes": {
+            "201806": null,
+            "202003": null
+          }
+        }
+      ],
+      "codebookOnlyNames": {
+        "201806": {
+          "10020020": [
+            "磚󿾨里"
+          ]
+        },
+        "202003": {
+          "10020020": [
+            "磚󿾨里"
+          ]
+        }
+      }
+    }
+  },
+  "geometryEvidence": {
+    "announcements": [
+      {
+        "published": "2018-11-27",
+        "snapshot": "2018-10-31",
+        "url": "https://www.nlsc.gov.tw/NLSC_Content.aspx?n=11987&s=184452&sms=11699",
+        "chiayiChanges": [
+          "東區太平里",
+          "東區林森里",
+          "西區北榮里",
+          "西區保安里",
+          "西區北湖里",
+          "西區下埤里",
+          "西區垂楊里",
+          "西區車店里",
+          "西區慶安里",
+          "西區獅子里",
+          "西區紅瓦里"
+        ]
+      },
+      {
+        "published": "2018-12-25",
+        "snapshot": "2018-11-30",
+        "url": "https://www.nlsc.gov.tw/NLSC_Content.aspx?n=11987&s=184486&sms=11699",
+        "chiayiChanges": [
+          "西區竹村里",
+          "西區大溪里"
+        ]
+      }
+    ],
+    "OctoberViewer": "https://maps.nlsc.gov.tw/pro/013_42_layer.html",
+    "historicalVectorCatalog": "https://data.gov.tw/dataset/130549",
+    "limitations": "1071130 archive is post-election, the current catalog CSV returned HTTP 503, and dates on public notices do not establish legal effective dates. Do not recolor election day from a post-election file or viewer tiles."
+  }
+}
