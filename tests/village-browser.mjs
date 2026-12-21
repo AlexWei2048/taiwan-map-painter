@@ -534,7 +534,7 @@ test('Village 2026 general returns use distinct contests and never substitute re
     units.some(u=>u.unitType==='unresolved'&&features.has(u.id))];
   }),[singles,merged,partial,false]);
  }
- const missing=await page(t,route('council',2026,'云林县'));
+ const missing=await page(t,route('council',2026,'屏东县'));
  for(const value of ['plains','mountain']){
   await missing.selectOption('#villageBallot',value);
   await missing.getByText('该年份／选举类别的村里资料尚未收录或核实。',{exact:false}).waitFor();
@@ -650,13 +650,36 @@ test('Village all legislators keeps four ballot maps, scopes, statistics and exp
  assert.equal(await p.locator('#villageMap').count(),1);
 });
 test('Village all council maps preserve missing minority ballot coverage without substitute data',{timeout:120000},async t=>{
- const p=await page(t,route('council',2026,'云林县',''),{width:390,height:844});assert.equal(await p.locator('#villageBallot').inputValue(),'all');await p.waitForFunction(()=>HistoryVillages.getData()?.d.ballot==='all'&&document.querySelectorAll('.village-ballot-panel').length===3);
+ const p=await page(t,route('council',2026,'屏东县',''),{width:390,height:844});assert.equal(await p.locator('#villageBallot').inputValue(),'all');await p.waitForFunction(()=>HistoryVillages.getData()?.d.ballot==='all'&&document.querySelectorAll('.village-ballot-panel').length===3);
  assert.equal(await p.locator('#villageBallot option[value=all]').textContent(),'所有议员');
  assert.equal(await p.locator('[data-village-ballot=regional] [data-village-ballot-map]').count(),1);
  for(const ballot of ['plains','mountain']){const q=p.locator('[data-village-ballot="'+ballot+'"]');assert.equal(await q.locator('[data-village-ballot-map]').count(),0);assert.match(await q.innerText(),/尚未收录或核实/)}
  assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
  await p.selectOption('#historyCounty','苗栗县');await p.waitForFunction(()=>HistoryVillages.getData()?.d.ballot==='all'&&document.querySelectorAll('[data-village-ballot-map]').length===3);
  assert.equal(await p.locator('#villageBallot').inputValue(),'all');
+});
+
+test('Village 2026 Yunlin renders both partial minority ballots without splitting printed combined scopes',{timeout:120000},async t=>{
+ const p=await page(t,route('council',2026,'云林县','plains'));
+ for(const [ballot,units,district,valid,held] of [['plains',162,'07',545,'0412'],['mountain',139,'08',539,'0226']]){
+  await p.selectOption('#villageBallot',ballot);
+  await p.waitForFunction(([b,n])=>HistoryVillages.getData()?.d.ballot===b&&HistoryVillages.getData()?.features.size===n,[ballot,units]);
+  const d=await p.evaluate(h=>{
+   const d=HistoryVillages.getData(),s=d.shards[0];
+   const g=d.geometryByCounty.get('10009');
+   return {rows:d.units.length,reference:g.status,legal:g.exactElectionDayBoundary,partial:s.coverage.status,
+    sum:d.units.reduce((n,u)=>n+u.statistics.valid_votes,0),districts:[...new Set(d.units.map(u=>u.districtCode))],
+    withheld:d.units.some(u=>u.stationIds.includes(h))};
+  },held);
+  assert.deepEqual(d,{rows:units,reference:'current_reference',legal:false,partial:'partial',sum:valid,districts:[district],withheld:false});
+  assert.match(await p.locator('#villageYunlin873Scope').innerText(),/非投票日法定边界/);
+  assert.ok(await p.locator('#villageMap path[data-unit]').count()>0);
+ }
+ const m=await page(t,route('council',2026,'云林县',''),{width:390,height:844});
+ await m.waitForFunction(()=>HistoryVillages.getData()?.d.ballot==='all'&&document.querySelectorAll('[data-village-ballot-map]').length===3);
+ assert.equal(await m.locator('[data-village-ballot=plains] [data-village-ballot-map]').count(),1);
+ assert.equal(await m.locator('[data-village-ballot=mountain] [data-village-ballot-map]').count(),1);
+ assert.ok(await m.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
 });
 
 test('Penghu 2020 official village rows stay selectable with dated reference geometry',{timeout:90000},async t=>{
