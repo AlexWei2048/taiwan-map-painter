@@ -628,9 +628,10 @@
    const c=scoped?.result?.contests?.length===1?scoped.result.contests[0]:null;
    const rec=root.HistoryCEC2026Recount?.render(root.document,{id:'historyRecountOverview',anchor:description,snapshot:indexed?.snapshot,scope:{year:state.year,level:overviewScope,contestId:c?.contest_id}});
    const court=root.HistoryJianshiRecount?.render(root.document,{id:'historyJianshiOverview',anchor:description,snapshot:indexed?.snapshot,scope:{year:state.year,level:overviewScope,contestId:c?.contest_id}});
+   const yun=root.HistoryYunlin1994Recount?.render(root.document,{id:'historyYunlin1994Overview',anchor:description,snapshot:indexed?.snapshot,scope:{year:state.year,level:overviewScope,contestId:c?.contest_id}});
    const fullArea=all?(['governor','provincial-council'].includes(state.office)?'台湾省':'全部地区（含金门、马祖）'):
     [county,district].filter(Boolean).join(' · ');
-   description.textContent='当前统计范围：'+fullArea+(rec||court?' · 原概况按投票日初次开票；重计见独立对照。':'')+
+   description.textContent='当前统计范围：'+fullArea+(yun?' · 概况统计为初次公告口径；末席以重行公告为准。':'')+(rec||court?' · 原概况按投票日初次开票；重计见独立对照。':'')+
     (scoped?.noElection?' · 该县市没有举行此类乡镇市区长选举':scoped?.scopeStatus==='unverified'?' · 选举目录或历史范围待核，不认定为未举行':'')+
     (scoped?.overview?.turnoutSource?' · 投票统计来自已核验的选举概况':'')+(scoped?.overview?.peopleNote?' · '+scoped.overview.peopleNote:'')+
     (scoped?.tallyBasis==='certified_recount'?' · 本区投票统计和候选人分区得票均采用重计后数据。':
