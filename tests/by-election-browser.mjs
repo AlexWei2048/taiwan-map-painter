@@ -1063,6 +1063,7 @@ test('Baisha and three 2024 local by-elections use the exact original village ro
  const page=await browser.newPage({viewport:{width:1300,height:850}}),errors=[];page.on('pageerror',e=>errors.push(e.message));
  for(const [office,year,id,count,code,score] of [
   ['council',2008,'by:council:2008-04-12:澎湖县:3',15,'10016030001',/265 票.*49 票/],
+  ['council',2020,'by:council:2020-09-05:澎湖县:3',15,'10016030001',/35 票.*58 票.*117 票/],
   ['township',2024,'by:township:2024-07-27:屏东县:長治鄉',16,'10013060001',/308 票.*172 票.*408 票.*90 票/],
   ['township',2024,'by:township:2024-04-13:苗栗县:苗栗市',28,null,/选举人数.*有效票/],
   ['township',2024,'by:township:2024-04-13:云林县:虎尾鎮',29,'10009030019',/130 票.*238 票.*25 票.*3 票/],

@@ -157,7 +157,7 @@
  versions['history-coverage.js']='20261221-juguang-electorate-source1';
  Object.assign(versions,{'history-by-election-core.js':'20261221-taichung-d5-1','history-by-election-ui.js':'20261221-taichung-d5-1'});
  Object.assign(versions,{'history-by-election-core.js':'20261221-fuxing-reference1','history-by-election-ui.js':'20261221-fuxing-reference1'});
- Object.assign(versions,{'history-by-election-core.js':'20261221-hengchun-by-election1','history-by-election-ui.js':'20261221-hengchun-by-election1'});
+ Object.assign(versions,{'history-by-election-core.js':'20261221-baisha-2020-village1','history-by-election-ui.js':'20261221-baisha-2020-village1'});
  versions['history-2022.js']='20261221-dated-ref2';
  // Current production asset versions must win over every historical override.
  Object.assign(versions,{'history-village-core.js':'20261221-hsinchu-811-villages1','history-villages.js':'20261221-hsinchu-811-villages1'});
