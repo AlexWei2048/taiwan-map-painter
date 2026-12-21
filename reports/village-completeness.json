@@ -11,18 +11,181 @@
       "office": "council",
       "ballot": "mountain",
       "expectedVillageCount": null,
-      "sourceUnits": 4629,
-      "individualVillages": 4251,
+      "sourceUnits": 4738,
+      "individualVillages": 4360,
       "combinedUnits": 194,
       "unresolvedUnits": 184,
-      "candidateVoteCells": 19132,
-      "referenceMatched": 4231,
+      "candidateVoteCells": 19350,
+      "referenceMatched": 4326,
       "exactBoundaryCount": 0,
       "independentVerified": 0,
       "crossYearComparable": 0,
-      "officialVillageCodeMissing": 4629,
+      "officialVillageCodeMissing": 4738,
       "explicitStationMappings": 6592,
       "counties": [
+        {
+          "county": "宜兰县",
+          "countyCode": "10002",
+          "geometryVersion": "nlsc-2026-11-26",
+          "geometryDate": "2026-11-26",
+          "geometryStatus": "current_reference",
+          "towns": [
+            {
+              "townCode": "10002060",
+              "town": "壮围乡",
+              "sourceUnits": 14,
+              "individualVillages": 14,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 14,
+              "officialVillageCodeMissing": 14,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 28,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified",
+              "administrativeChanges": [
+                [
+                  "2026-11-28:council:10002:12:壯圍鄉:功勞村",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "2026-11-28:council:10002:12:壯圍鄉:古亭村",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "2026-11-28:council:10002:12:壯圍鄉:壯六村",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "2026-11-28:council:10002:12:壯圍鄉:復興村",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "2026-11-28:council:10002:12:壯圍鄉:美城村",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "2026-11-28:council:10002:12:壯圍鄉:美間村",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "2026-11-28:council:10002:12:壯圍鄉:過嶺村",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "2026-11-28:council:10002:12:壯圍鄉:順和村",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ]
+              ]
+            },
+            {
+              "townCode": "10002110",
+              "town": "大同乡",
+              "sourceUnits": 10,
+              "individualVillages": 10,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 4,
+              "officialVillageCodeMissing": 10,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 20,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10002010",
+              "town": "宜兰市",
+              "sourceUnits": 32,
+              "individualVillages": 32,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 32,
+              "officialVillageCodeMissing": 32,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 64,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10002050",
+              "town": "礁溪乡",
+              "sourceUnits": 15,
+              "individualVillages": 15,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 12,
+              "officialVillageCodeMissing": 15,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 30,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10002040",
+              "town": "头城镇",
+              "sourceUnits": 17,
+              "individualVillages": 17,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 12,
+              "officialVillageCodeMissing": 17,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 34,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10002080",
+              "town": "冬山乡",
+              "sourceUnits": 20,
+              "individualVillages": 20,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 20,
+              "officialVillageCodeMissing": 20,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 40,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10002030",
+              "town": "苏澳镇",
+              "sourceUnits": 1,
+              "individualVillages": 1,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 1,
+              "officialVillageCodeMissing": 1,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 2,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            }
+          ]
+        },
         {
           "county": "新竹县",
           "countyCode": "10004",
@@ -4241,6 +4404,1482 @@
         }
       ],
       "issues": [
+        {
+          "county": "宜兰县",
+          "town": "壮围乡",
+          "unitId": "2026-11-28:council:10002:12:壯圍鄉:功勞村",
+          "name": "功劳村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "壮围乡",
+          "unitId": "2026-11-28:council:10002:12:壯圍鄉:古亭村",
+          "name": "古亭村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "壮围乡",
+          "unitId": "2026-11-28:council:10002:12:壯圍鄉:吉祥村",
+          "name": "吉祥村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "壮围乡",
+          "unitId": "2026-11-28:council:10002:12:壯圍鄉:壯六村",
+          "name": "壮六村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "壮围乡",
+          "unitId": "2026-11-28:council:10002:12:壯圍鄉:大福村",
+          "name": "大福村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "壮围乡",
+          "unitId": "2026-11-28:council:10002:12:壯圍鄉:復興村",
+          "name": "复兴村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "壮围乡",
+          "unitId": "2026-11-28:council:10002:12:壯圍鄉:新社村",
+          "name": "新社村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "壮围乡",
+          "unitId": "2026-11-28:council:10002:12:壯圍鄉:東港村",
+          "name": "东港村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "壮围乡",
+          "unitId": "2026-11-28:council:10002:12:壯圍鄉:永鎮村",
+          "name": "永镇村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "壮围乡",
+          "unitId": "2026-11-28:council:10002:12:壯圍鄉:美城村",
+          "name": "美城村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "壮围乡",
+          "unitId": "2026-11-28:council:10002:12:壯圍鄉:美福村",
+          "name": "美福村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "壮围乡",
+          "unitId": "2026-11-28:council:10002:12:壯圍鄉:美間村",
+          "name": "美间村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "壮围乡",
+          "unitId": "2026-11-28:council:10002:12:壯圍鄉:過嶺村",
+          "name": "过岭村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "壮围乡",
+          "unitId": "2026-11-28:council:10002:12:壯圍鄉:順和村",
+          "name": "顺和村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "大同乡",
+          "unitId": "2026-11-28:council:10002:12:大同鄉:南山村",
+          "name": "南山村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "大同乡",
+          "unitId": "2026-11-28:council:10002:12:大同鄉:南山村",
+          "name": "南山村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "宜兰县",
+          "town": "大同乡",
+          "unitId": "2026-11-28:council:10002:12:大同鄉:四季村",
+          "name": "四季村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "大同乡",
+          "unitId": "2026-11-28:council:10002:12:大同鄉:太平村",
+          "name": "太平村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "大同乡",
+          "unitId": "2026-11-28:council:10002:12:大同鄉:太平村",
+          "name": "太平村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "宜兰县",
+          "town": "大同乡",
+          "unitId": "2026-11-28:council:10002:12:大同鄉:寒溪村",
+          "name": "寒溪村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "大同乡",
+          "unitId": "2026-11-28:council:10002:12:大同鄉:崙埤村",
+          "name": "仑埤村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "大同乡",
+          "unitId": "2026-11-28:council:10002:12:大同鄉:崙埤村",
+          "name": "仑埤村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "宜兰县",
+          "town": "大同乡",
+          "unitId": "2026-11-28:council:10002:12:大同鄉:復興村",
+          "name": "复兴村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "大同乡",
+          "unitId": "2026-11-28:council:10002:12:大同鄉:松羅村",
+          "name": "松罗村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "大同乡",
+          "unitId": "2026-11-28:council:10002:12:大同鄉:松羅村",
+          "name": "松罗村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "宜兰县",
+          "town": "大同乡",
+          "unitId": "2026-11-28:council:10002:12:大同鄉:樂水村",
+          "name": "乐水村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "大同乡",
+          "unitId": "2026-11-28:council:10002:12:大同鄉:英士村",
+          "name": "英士村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "大同乡",
+          "unitId": "2026-11-28:council:10002:12:大同鄉:英士村",
+          "name": "英士村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "宜兰县",
+          "town": "大同乡",
+          "unitId": "2026-11-28:council:10002:12:大同鄉:茂安村",
+          "name": "茂安村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "大同乡",
+          "unitId": "2026-11-28:council:10002:12:大同鄉:茂安村",
+          "name": "茂安村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "宜兰县",
+          "town": "宜兰市",
+          "unitId": "2026-11-28:council:10002:12:宜蘭市:七張里",
+          "name": "七张里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "宜兰市",
+          "unitId": "2026-11-28:council:10002:12:宜蘭市:七結里",
+          "name": "七结里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "宜兰市",
+          "unitId": "2026-11-28:council:10002:12:宜蘭市:中興里",
+          "name": "中兴里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "宜兰市",
+          "unitId": "2026-11-28:council:10002:12:宜蘭市:凱旋里",
+          "name": "凯旋里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "宜兰市",
+          "unitId": "2026-11-28:council:10002:12:宜蘭市:北津里",
+          "name": "北津里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "宜兰市",
+          "unitId": "2026-11-28:council:10002:12:宜蘭市:北門里",
+          "name": "北门里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "宜兰市",
+          "unitId": "2026-11-28:council:10002:12:宜蘭市:南橋里",
+          "name": "南桥里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "宜兰市",
+          "unitId": "2026-11-28:council:10002:12:宜蘭市:南津里",
+          "name": "南津里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "宜兰市",
+          "unitId": "2026-11-28:council:10002:12:宜蘭市:孝廉里",
+          "name": "孝廉里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "宜兰市",
+          "unitId": "2026-11-28:council:10002:12:宜蘭市:小東里",
+          "name": "小东里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "宜兰市",
+          "unitId": "2026-11-28:council:10002:12:宜蘭市:延平里",
+          "name": "延平里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "宜兰市",
+          "unitId": "2026-11-28:council:10002:12:宜蘭市:建業里",
+          "name": "建业里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "宜兰市",
+          "unitId": "2026-11-28:council:10002:12:宜蘭市:建軍里",
+          "name": "建军里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "宜兰市",
+          "unitId": "2026-11-28:council:10002:12:宜蘭市:復興里",
+          "name": "复兴里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "宜兰市",
+          "unitId": "2026-11-28:council:10002:12:宜蘭市:思源里",
+          "name": "思源里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "宜兰市",
+          "unitId": "2026-11-28:council:10002:12:宜蘭市:慈安里",
+          "name": "慈安里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "宜兰市",
+          "unitId": "2026-11-28:council:10002:12:宜蘭市:成功里",
+          "name": "成功里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "宜兰市",
+          "unitId": "2026-11-28:council:10002:12:宜蘭市:擺厘里",
+          "name": "摆厘里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "宜兰市",
+          "unitId": "2026-11-28:council:10002:12:宜蘭市:新東里",
+          "name": "新东里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "宜兰市",
+          "unitId": "2026-11-28:council:10002:12:宜蘭市:新生里",
+          "name": "新生里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "宜兰市",
+          "unitId": "2026-11-28:council:10002:12:宜蘭市:東村里",
+          "name": "东村里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "宜兰市",
+          "unitId": "2026-11-28:council:10002:12:宜蘭市:東門里",
+          "name": "东门里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "宜兰市",
+          "unitId": "2026-11-28:council:10002:12:宜蘭市:民族里",
+          "name": "民族里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "宜兰市",
+          "unitId": "2026-11-28:council:10002:12:宜蘭市:民權里",
+          "name": "民权里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "宜兰市",
+          "unitId": "2026-11-28:council:10002:12:宜蘭市:泰山里",
+          "name": "泰山里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "宜兰市",
+          "unitId": "2026-11-28:council:10002:12:宜蘭市:神農里",
+          "name": "神农里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "宜兰市",
+          "unitId": "2026-11-28:council:10002:12:宜蘭市:茭白里",
+          "name": "茭白里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "宜兰市",
+          "unitId": "2026-11-28:council:10002:12:宜蘭市:菜園里",
+          "name": "菜园里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "宜兰市",
+          "unitId": "2026-11-28:council:10002:12:宜蘭市:西門里",
+          "name": "西门里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "宜兰市",
+          "unitId": "2026-11-28:council:10002:12:宜蘭市:負郭里",
+          "name": "负郭里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "宜兰市",
+          "unitId": "2026-11-28:council:10002:12:宜蘭市:進士里",
+          "name": "进士里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "宜兰市",
+          "unitId": "2026-11-28:council:10002:12:宜蘭市:黎明里",
+          "name": "黎明里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "礁溪乡",
+          "unitId": "2026-11-28:council:10002:12:礁溪鄉:三民村",
+          "name": "三民村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "礁溪乡",
+          "unitId": "2026-11-28:council:10002:12:礁溪鄉:二結村",
+          "name": "二结村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "礁溪乡",
+          "unitId": "2026-11-28:council:10002:12:礁溪鄉:二結村",
+          "name": "二结村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "宜兰县",
+          "town": "礁溪乡",
+          "unitId": "2026-11-28:council:10002:12:礁溪鄉:二龍村",
+          "name": "二龙村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "礁溪乡",
+          "unitId": "2026-11-28:council:10002:12:礁溪鄉:光武村",
+          "name": "光武村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "礁溪乡",
+          "unitId": "2026-11-28:council:10002:12:礁溪鄉:六結村",
+          "name": "六结村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "礁溪乡",
+          "unitId": "2026-11-28:council:10002:12:礁溪鄉:匏崙村",
+          "name": "匏仑村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "礁溪乡",
+          "unitId": "2026-11-28:council:10002:12:礁溪鄉:匏崙村",
+          "name": "匏仑村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "宜兰县",
+          "town": "礁溪乡",
+          "unitId": "2026-11-28:council:10002:12:礁溪鄉:吳沙村",
+          "name": "吴沙村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "礁溪乡",
+          "unitId": "2026-11-28:council:10002:12:礁溪鄉:德陽村",
+          "name": "德阳村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "礁溪乡",
+          "unitId": "2026-11-28:council:10002:12:礁溪鄉:時潮村",
+          "name": "时潮村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "礁溪乡",
+          "unitId": "2026-11-28:council:10002:12:礁溪鄉:林美村",
+          "name": "林美村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "礁溪乡",
+          "unitId": "2026-11-28:council:10002:12:礁溪鄉:林美村",
+          "name": "林美村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "宜兰县",
+          "town": "礁溪乡",
+          "unitId": "2026-11-28:council:10002:12:礁溪鄉:玉光村",
+          "name": "玉光村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "礁溪乡",
+          "unitId": "2026-11-28:council:10002:12:礁溪鄉:玉田村",
+          "name": "玉田村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "礁溪乡",
+          "unitId": "2026-11-28:council:10002:12:礁溪鄉:白雲村",
+          "name": "白云村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "礁溪乡",
+          "unitId": "2026-11-28:council:10002:12:礁溪鄉:白鵝村",
+          "name": "白鹅村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "礁溪乡",
+          "unitId": "2026-11-28:council:10002:12:礁溪鄉:龍潭村",
+          "name": "龙潭村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "头城镇",
+          "unitId": "2026-11-28:council:10002:12:頭城鎮:二城里",
+          "name": "二城里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "头城镇",
+          "unitId": "2026-11-28:council:10002:12:頭城鎮:二城里",
+          "name": "二城里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "宜兰县",
+          "town": "头城镇",
+          "unitId": "2026-11-28:council:10002:12:頭城鎮:合興里",
+          "name": "合兴里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "头城镇",
+          "unitId": "2026-11-28:council:10002:12:頭城鎮:城南里",
+          "name": "城南里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "头城镇",
+          "unitId": "2026-11-28:council:10002:12:頭城鎮:城西里",
+          "name": "城西里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "头城镇",
+          "unitId": "2026-11-28:council:10002:12:頭城鎮:外澳里",
+          "name": "外澳里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "头城镇",
+          "unitId": "2026-11-28:council:10002:12:頭城鎮:外澳里",
+          "name": "外澳里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "宜兰县",
+          "town": "头城镇",
+          "unitId": "2026-11-28:council:10002:12:頭城鎮:大坑里",
+          "name": "大坑里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "头城镇",
+          "unitId": "2026-11-28:council:10002:12:頭城鎮:大溪里",
+          "name": "大溪里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "头城镇",
+          "unitId": "2026-11-28:council:10002:12:頭城鎮:大溪里",
+          "name": "大溪里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "宜兰县",
+          "town": "头城镇",
+          "unitId": "2026-11-28:council:10002:12:頭城鎮:大里里",
+          "name": "大里里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "头城镇",
+          "unitId": "2026-11-28:council:10002:12:頭城鎮:大里里",
+          "name": "大里里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "宜兰县",
+          "town": "头城镇",
+          "unitId": "2026-11-28:council:10002:12:頭城鎮:拔雅里",
+          "name": "拔雅里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "头城镇",
+          "unitId": "2026-11-28:council:10002:12:頭城鎮:新建里",
+          "name": "新建里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "头城镇",
+          "unitId": "2026-11-28:council:10002:12:頭城鎮:更新里",
+          "name": "更新里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "头城镇",
+          "unitId": "2026-11-28:council:10002:12:頭城鎮:更新里",
+          "name": "更新里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "宜兰县",
+          "town": "头城镇",
+          "unitId": "2026-11-28:council:10002:12:頭城鎮:武營里",
+          "name": "武营里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "头城镇",
+          "unitId": "2026-11-28:council:10002:12:頭城鎮:港口里",
+          "name": "港口里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "头城镇",
+          "unitId": "2026-11-28:council:10002:12:頭城鎮:石城里",
+          "name": "石城里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "头城镇",
+          "unitId": "2026-11-28:council:10002:12:頭城鎮:竹安里",
+          "name": "竹安里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "头城镇",
+          "unitId": "2026-11-28:council:10002:12:頭城鎮:頂埔里",
+          "name": "顶埔里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "头城镇",
+          "unitId": "2026-11-28:council:10002:12:頭城鎮:龜山里",
+          "name": "龟山里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "冬山乡",
+          "unitId": "2026-11-28:council:10002:13:冬山鄉:三奇村",
+          "name": "三奇村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "冬山乡",
+          "unitId": "2026-11-28:council:10002:13:冬山鄉:中山村",
+          "name": "中山村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "冬山乡",
+          "unitId": "2026-11-28:council:10002:13:冬山鄉:丸山村",
+          "name": "丸山村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "冬山乡",
+          "unitId": "2026-11-28:council:10002:13:冬山鄉:八寶村",
+          "name": "八宝村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "冬山乡",
+          "unitId": "2026-11-28:council:10002:13:冬山鄉:冬山村",
+          "name": "冬山村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "冬山乡",
+          "unitId": "2026-11-28:council:10002:13:冬山鄉:南興村",
+          "name": "南兴村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "冬山乡",
+          "unitId": "2026-11-28:council:10002:13:冬山鄉:大興村",
+          "name": "大兴村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "冬山乡",
+          "unitId": "2026-11-28:council:10002:13:冬山鄉:太和村",
+          "name": "太和村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "冬山乡",
+          "unitId": "2026-11-28:council:10002:13:冬山鄉:安平村",
+          "name": "安平村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "冬山乡",
+          "unitId": "2026-11-28:council:10002:13:冬山鄉:廣安村",
+          "name": "广安村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "冬山乡",
+          "unitId": "2026-11-28:council:10002:13:冬山鄉:廣興村",
+          "name": "广兴村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "冬山乡",
+          "unitId": "2026-11-28:council:10002:13:冬山鄉:東城村",
+          "name": "东城村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "冬山乡",
+          "unitId": "2026-11-28:council:10002:13:冬山鄉:柯林村",
+          "name": "柯林村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "冬山乡",
+          "unitId": "2026-11-28:council:10002:13:冬山鄉:武淵村",
+          "name": "武渊村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "冬山乡",
+          "unitId": "2026-11-28:council:10002:13:冬山鄉:永美村",
+          "name": "永美村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "冬山乡",
+          "unitId": "2026-11-28:council:10002:13:冬山鄉:清溝村",
+          "name": "清沟村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "冬山乡",
+          "unitId": "2026-11-28:council:10002:13:冬山鄉:珍珠村",
+          "name": "珍珠村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "冬山乡",
+          "unitId": "2026-11-28:council:10002:13:冬山鄉:補城村",
+          "name": "补城村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "冬山乡",
+          "unitId": "2026-11-28:council:10002:13:冬山鄉:順安村",
+          "name": "顺安村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "冬山乡",
+          "unitId": "2026-11-28:council:10002:13:冬山鄉:香和村",
+          "name": "香和村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "苏澳镇",
+          "unitId": "2026-11-28:council:10002:13:蘇澳鎮:長安里",
+          "name": "长安里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
         {
           "county": "新竹县",
           "town": "尖石乡",
@@ -64944,7 +66583,7 @@
           "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
         }
       ],
-      "referenceMatchRate": 0.9140203067617196,
+      "referenceMatchRate": 0.9130434782608695,
       "boundaryCompleteness": null,
       "dataCompleteness": null,
       "independentStatus": "source_and_parent_reconciled; independent review pending"
@@ -64955,18 +66594,208 @@
       "office": "council",
       "ballot": "plains",
       "expectedVillageCount": null,
-      "sourceUnits": 4532,
-      "individualVillages": 4227,
+      "sourceUnits": 4655,
+      "individualVillages": 4350,
       "combinedUnits": 200,
       "unresolvedUnits": 105,
-      "candidateVoteCells": 17123,
-      "referenceMatched": 4207,
+      "candidateVoteCells": 17246,
+      "referenceMatched": 4318,
       "exactBoundaryCount": 0,
       "independentVerified": 0,
       "crossYearComparable": 0,
-      "officialVillageCodeMissing": 4532,
+      "officialVillageCodeMissing": 4655,
       "explicitStationMappings": 6505,
       "counties": [
+        {
+          "county": "宜兰县",
+          "countyCode": "10002",
+          "geometryVersion": "nlsc-2026-11-26",
+          "geometryDate": "2026-11-26",
+          "geometryStatus": "current_reference",
+          "towns": [
+            {
+              "townCode": "10002100",
+              "town": "三星乡",
+              "sourceUnits": 1,
+              "individualVillages": 1,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 1,
+              "officialVillageCodeMissing": 1,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 1,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10002080",
+              "town": "冬山乡",
+              "sourceUnits": 20,
+              "individualVillages": 20,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 20,
+              "officialVillageCodeMissing": 20,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 20,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10002070",
+              "town": "员山乡",
+              "sourceUnits": 1,
+              "individualVillages": 1,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 0,
+              "officialVillageCodeMissing": 1,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 1,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10002060",
+              "town": "壮围乡",
+              "sourceUnits": 14,
+              "individualVillages": 14,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 14,
+              "officialVillageCodeMissing": 14,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 14,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified",
+              "administrativeChanges": [
+                [
+                  "2026-11-28:council:10002:11:壯圍鄉:功勞村",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "2026-11-28:council:10002:11:壯圍鄉:古亭村",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "2026-11-28:council:10002:11:壯圍鄉:壯六村",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "2026-11-28:council:10002:11:壯圍鄉:美城村",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "2026-11-28:council:10002:11:壯圍鄉:美間村",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "2026-11-28:council:10002:11:壯圍鄉:過嶺村",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ],
+                [
+                  "2026-11-28:council:10002:11:壯圍鄉:順和村",
+                  "zhuangwei-2025-12-01-reorganization",
+                  "2025-12-01"
+                ]
+              ]
+            },
+            {
+              "townCode": "10002110",
+              "town": "大同乡",
+              "sourceUnits": 10,
+              "individualVillages": 10,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 4,
+              "officialVillageCodeMissing": 10,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 10,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10002010",
+              "town": "宜兰市",
+              "sourceUnits": 34,
+              "individualVillages": 34,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 34,
+              "officialVillageCodeMissing": 34,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 34,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10002020",
+              "town": "罗东镇",
+              "sourceUnits": 20,
+              "individualVillages": 20,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 20,
+              "officialVillageCodeMissing": 20,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 20,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10002030",
+              "town": "苏澳镇",
+              "sourceUnits": 1,
+              "individualVillages": 1,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 1,
+              "officialVillageCodeMissing": 1,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 1,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10002040",
+              "town": "头城镇",
+              "sourceUnits": 22,
+              "individualVillages": 22,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 17,
+              "officialVillageCodeMissing": 22,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 22,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            }
+          ]
+        },
         {
           "county": "苗栗县",
           "countyCode": "10005",
@@ -68966,6 +70795,1626 @@
         }
       ],
       "issues": [
+        {
+          "county": "宜兰县",
+          "town": "三星乡",
+          "unitId": "2026-11-28:council:10002:11:三星鄉:員山村",
+          "name": "员山村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "冬山乡",
+          "unitId": "2026-11-28:council:10002:11:冬山鄉:三奇村",
+          "name": "三奇村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "冬山乡",
+          "unitId": "2026-11-28:council:10002:11:冬山鄉:八寶村",
+          "name": "八宝村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "冬山乡",
+          "unitId": "2026-11-28:council:10002:11:冬山鄉:冬山村",
+          "name": "冬山村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "冬山乡",
+          "unitId": "2026-11-28:council:10002:11:冬山鄉:大興村",
+          "name": "大兴村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "冬山乡",
+          "unitId": "2026-11-28:council:10002:11:冬山鄉:大進村",
+          "name": "大进村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "冬山乡",
+          "unitId": "2026-11-28:council:10002:11:冬山鄉:太和村",
+          "name": "太和村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "冬山乡",
+          "unitId": "2026-11-28:council:10002:11:冬山鄉:安平村",
+          "name": "安平村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "冬山乡",
+          "unitId": "2026-11-28:council:10002:11:冬山鄉:廣安村",
+          "name": "广安村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "冬山乡",
+          "unitId": "2026-11-28:council:10002:11:冬山鄉:廣興村",
+          "name": "广兴村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "冬山乡",
+          "unitId": "2026-11-28:council:10002:11:冬山鄉:得安村",
+          "name": "得安村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "冬山乡",
+          "unitId": "2026-11-28:council:10002:11:冬山鄉:東城村",
+          "name": "东城村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "冬山乡",
+          "unitId": "2026-11-28:council:10002:11:冬山鄉:柯林村",
+          "name": "柯林村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "冬山乡",
+          "unitId": "2026-11-28:council:10002:11:冬山鄉:武淵村",
+          "name": "武渊村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "冬山乡",
+          "unitId": "2026-11-28:council:10002:11:冬山鄉:清溝村",
+          "name": "清沟村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "冬山乡",
+          "unitId": "2026-11-28:council:10002:11:冬山鄉:珍珠村",
+          "name": "珍珠村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "冬山乡",
+          "unitId": "2026-11-28:council:10002:11:冬山鄉:群英村",
+          "name": "群英村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "冬山乡",
+          "unitId": "2026-11-28:council:10002:11:冬山鄉:補城村",
+          "name": "补城村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "冬山乡",
+          "unitId": "2026-11-28:council:10002:11:冬山鄉:順安村",
+          "name": "顺安村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "冬山乡",
+          "unitId": "2026-11-28:council:10002:11:冬山鄉:香和村",
+          "name": "香和村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "冬山乡",
+          "unitId": "2026-11-28:council:10002:11:冬山鄉:鹿埔村",
+          "name": "鹿埔村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "员山乡",
+          "unitId": "2026-11-28:council:10002:11:員山鄉:中華村",
+          "name": "中华村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "员山乡",
+          "unitId": "2026-11-28:council:10002:11:員山鄉:中華村",
+          "name": "中华村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "宜兰县",
+          "town": "壮围乡",
+          "unitId": "2026-11-28:council:10002:11:壯圍鄉:功勞村",
+          "name": "功劳村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "壮围乡",
+          "unitId": "2026-11-28:council:10002:11:壯圍鄉:古亭村",
+          "name": "古亭村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "壮围乡",
+          "unitId": "2026-11-28:council:10002:11:壯圍鄉:古結村",
+          "name": "古结村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "壮围乡",
+          "unitId": "2026-11-28:council:10002:11:壯圍鄉:吉祥村",
+          "name": "吉祥村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "壮围乡",
+          "unitId": "2026-11-28:council:10002:11:壯圍鄉:壯六村",
+          "name": "壮六村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "壮围乡",
+          "unitId": "2026-11-28:council:10002:11:壯圍鄉:大福村",
+          "name": "大福村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "壮围乡",
+          "unitId": "2026-11-28:council:10002:11:壯圍鄉:新南村",
+          "name": "新南村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "壮围乡",
+          "unitId": "2026-11-28:council:10002:11:壯圍鄉:新社村",
+          "name": "新社村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "壮围乡",
+          "unitId": "2026-11-28:council:10002:11:壯圍鄉:永鎮村",
+          "name": "永镇村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "壮围乡",
+          "unitId": "2026-11-28:council:10002:11:壯圍鄉:美城村",
+          "name": "美城村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "壮围乡",
+          "unitId": "2026-11-28:council:10002:11:壯圍鄉:美福村",
+          "name": "美福村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "壮围乡",
+          "unitId": "2026-11-28:council:10002:11:壯圍鄉:美間村",
+          "name": "美间村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "壮围乡",
+          "unitId": "2026-11-28:council:10002:11:壯圍鄉:過嶺村",
+          "name": "过岭村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "壮围乡",
+          "unitId": "2026-11-28:council:10002:11:壯圍鄉:順和村",
+          "name": "顺和村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "大同乡",
+          "unitId": "2026-11-28:council:10002:11:大同鄉:南山村",
+          "name": "南山村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "大同乡",
+          "unitId": "2026-11-28:council:10002:11:大同鄉:南山村",
+          "name": "南山村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "宜兰县",
+          "town": "大同乡",
+          "unitId": "2026-11-28:council:10002:11:大同鄉:四季村",
+          "name": "四季村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "大同乡",
+          "unitId": "2026-11-28:council:10002:11:大同鄉:太平村",
+          "name": "太平村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "大同乡",
+          "unitId": "2026-11-28:council:10002:11:大同鄉:太平村",
+          "name": "太平村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "宜兰县",
+          "town": "大同乡",
+          "unitId": "2026-11-28:council:10002:11:大同鄉:寒溪村",
+          "name": "寒溪村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "大同乡",
+          "unitId": "2026-11-28:council:10002:11:大同鄉:崙埤村",
+          "name": "仑埤村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "大同乡",
+          "unitId": "2026-11-28:council:10002:11:大同鄉:崙埤村",
+          "name": "仑埤村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "宜兰县",
+          "town": "大同乡",
+          "unitId": "2026-11-28:council:10002:11:大同鄉:復興村",
+          "name": "复兴村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "大同乡",
+          "unitId": "2026-11-28:council:10002:11:大同鄉:松羅村",
+          "name": "松罗村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "大同乡",
+          "unitId": "2026-11-28:council:10002:11:大同鄉:松羅村",
+          "name": "松罗村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "宜兰县",
+          "town": "大同乡",
+          "unitId": "2026-11-28:council:10002:11:大同鄉:樂水村",
+          "name": "乐水村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "大同乡",
+          "unitId": "2026-11-28:council:10002:11:大同鄉:英士村",
+          "name": "英士村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "大同乡",
+          "unitId": "2026-11-28:council:10002:11:大同鄉:英士村",
+          "name": "英士村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "宜兰县",
+          "town": "大同乡",
+          "unitId": "2026-11-28:council:10002:11:大同鄉:茂安村",
+          "name": "茂安村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "大同乡",
+          "unitId": "2026-11-28:council:10002:11:大同鄉:茂安村",
+          "name": "茂安村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "宜兰县",
+          "town": "宜兰市",
+          "unitId": "2026-11-28:council:10002:11:宜蘭市:七張里",
+          "name": "七张里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "宜兰市",
+          "unitId": "2026-11-28:council:10002:11:宜蘭市:七結里",
+          "name": "七结里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "宜兰市",
+          "unitId": "2026-11-28:council:10002:11:宜蘭市:中山里",
+          "name": "中山里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "宜兰市",
+          "unitId": "2026-11-28:council:10002:11:宜蘭市:中興里",
+          "name": "中兴里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "宜兰市",
+          "unitId": "2026-11-28:council:10002:11:宜蘭市:凱旋里",
+          "name": "凯旋里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "宜兰市",
+          "unitId": "2026-11-28:council:10002:11:宜蘭市:北津里",
+          "name": "北津里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "宜兰市",
+          "unitId": "2026-11-28:council:10002:11:宜蘭市:北門里",
+          "name": "北门里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "宜兰市",
+          "unitId": "2026-11-28:council:10002:11:宜蘭市:南橋里",
+          "name": "南桥里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "宜兰市",
+          "unitId": "2026-11-28:council:10002:11:宜蘭市:南津里",
+          "name": "南津里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "宜兰市",
+          "unitId": "2026-11-28:council:10002:11:宜蘭市:南門里",
+          "name": "南门里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "宜兰市",
+          "unitId": "2026-11-28:council:10002:11:宜蘭市:大新里",
+          "name": "大新里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "宜兰市",
+          "unitId": "2026-11-28:council:10002:11:宜蘭市:小東里",
+          "name": "小东里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "宜兰市",
+          "unitId": "2026-11-28:council:10002:11:宜蘭市:延平里",
+          "name": "延平里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "宜兰市",
+          "unitId": "2026-11-28:council:10002:11:宜蘭市:建業里",
+          "name": "建业里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "宜兰市",
+          "unitId": "2026-11-28:council:10002:11:宜蘭市:建軍里",
+          "name": "建军里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "宜兰市",
+          "unitId": "2026-11-28:council:10002:11:宜蘭市:復興里",
+          "name": "复兴里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "宜兰市",
+          "unitId": "2026-11-28:council:10002:11:宜蘭市:思源里",
+          "name": "思源里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "宜兰市",
+          "unitId": "2026-11-28:council:10002:11:宜蘭市:慈安里",
+          "name": "慈安里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "宜兰市",
+          "unitId": "2026-11-28:council:10002:11:宜蘭市:成功里",
+          "name": "成功里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "宜兰市",
+          "unitId": "2026-11-28:council:10002:11:宜蘭市:擺厘里",
+          "name": "摆厘里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "宜兰市",
+          "unitId": "2026-11-28:council:10002:11:宜蘭市:新東里",
+          "name": "新东里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "宜兰市",
+          "unitId": "2026-11-28:council:10002:11:宜蘭市:新民里",
+          "name": "新民里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "宜兰市",
+          "unitId": "2026-11-28:council:10002:11:宜蘭市:新生里",
+          "name": "新生里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "宜兰市",
+          "unitId": "2026-11-28:council:10002:11:宜蘭市:東村里",
+          "name": "东村里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "宜兰市",
+          "unitId": "2026-11-28:council:10002:11:宜蘭市:東門里",
+          "name": "东门里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "宜兰市",
+          "unitId": "2026-11-28:council:10002:11:宜蘭市:民族里",
+          "name": "民族里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "宜兰市",
+          "unitId": "2026-11-28:council:10002:11:宜蘭市:民權里",
+          "name": "民权里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "宜兰市",
+          "unitId": "2026-11-28:council:10002:11:宜蘭市:泰山里",
+          "name": "泰山里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "宜兰市",
+          "unitId": "2026-11-28:council:10002:11:宜蘭市:神農里",
+          "name": "神农里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "宜兰市",
+          "unitId": "2026-11-28:council:10002:11:宜蘭市:茭白里",
+          "name": "茭白里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "宜兰市",
+          "unitId": "2026-11-28:council:10002:11:宜蘭市:西門里",
+          "name": "西门里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "宜兰市",
+          "unitId": "2026-11-28:council:10002:11:宜蘭市:負郭里",
+          "name": "负郭里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "宜兰市",
+          "unitId": "2026-11-28:council:10002:11:宜蘭市:進士里",
+          "name": "进士里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "宜兰市",
+          "unitId": "2026-11-28:council:10002:11:宜蘭市:黎明里",
+          "name": "黎明里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "罗东镇",
+          "unitId": "2026-11-28:council:10002:11:羅東鎮:中山里",
+          "name": "中山里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "罗东镇",
+          "unitId": "2026-11-28:council:10002:11:羅東鎮:仁愛里",
+          "name": "仁爱里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "罗东镇",
+          "unitId": "2026-11-28:council:10002:11:羅東鎮:信義里",
+          "name": "信义里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "罗东镇",
+          "unitId": "2026-11-28:council:10002:11:羅東鎮:公正里",
+          "name": "公正里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "罗东镇",
+          "unitId": "2026-11-28:council:10002:11:羅東鎮:南昌里",
+          "name": "南昌里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "罗东镇",
+          "unitId": "2026-11-28:council:10002:11:羅東鎮:南豪里",
+          "name": "南豪里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "罗东镇",
+          "unitId": "2026-11-28:council:10002:11:羅東鎮:國華里",
+          "name": "国华里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "罗东镇",
+          "unitId": "2026-11-28:council:10002:11:羅東鎮:大新里",
+          "name": "大新里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "罗东镇",
+          "unitId": "2026-11-28:council:10002:11:羅東鎮:成功里",
+          "name": "成功里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "罗东镇",
+          "unitId": "2026-11-28:council:10002:11:羅東鎮:新群里",
+          "name": "新群里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "罗东镇",
+          "unitId": "2026-11-28:council:10002:11:羅東鎮:東安里",
+          "name": "东安里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "罗东镇",
+          "unitId": "2026-11-28:council:10002:11:羅東鎮:樹林里",
+          "name": "树林里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "罗东镇",
+          "unitId": "2026-11-28:council:10002:11:羅東鎮:漢民里",
+          "name": "汉民里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "罗东镇",
+          "unitId": "2026-11-28:council:10002:11:羅東鎮:竹林里",
+          "name": "竹林里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "罗东镇",
+          "unitId": "2026-11-28:council:10002:11:羅東鎮:維揚里",
+          "name": "维扬里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "罗东镇",
+          "unitId": "2026-11-28:council:10002:11:羅東鎮:羅莊里",
+          "name": "罗庄里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "罗东镇",
+          "unitId": "2026-11-28:council:10002:11:羅東鎮:西安里",
+          "name": "西安里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "罗东镇",
+          "unitId": "2026-11-28:council:10002:11:羅東鎮:賢文里",
+          "name": "贤文里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "罗东镇",
+          "unitId": "2026-11-28:council:10002:11:羅東鎮:開明里",
+          "name": "开明里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "罗东镇",
+          "unitId": "2026-11-28:council:10002:11:羅東鎮:集祥里",
+          "name": "集祥里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "苏澳镇",
+          "unitId": "2026-11-28:council:10002:11:蘇澳鎮:蘇南里",
+          "name": "苏南里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "头城镇",
+          "unitId": "2026-11-28:council:10002:11:頭城鎮:下埔里",
+          "name": "下埔里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "头城镇",
+          "unitId": "2026-11-28:council:10002:11:頭城鎮:中崙里",
+          "name": "中仑里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "头城镇",
+          "unitId": "2026-11-28:council:10002:11:頭城鎮:二城里",
+          "name": "二城里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "头城镇",
+          "unitId": "2026-11-28:council:10002:11:頭城鎮:二城里",
+          "name": "二城里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "宜兰县",
+          "town": "头城镇",
+          "unitId": "2026-11-28:council:10002:11:頭城鎮:合興里",
+          "name": "合兴里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "头城镇",
+          "unitId": "2026-11-28:council:10002:11:頭城鎮:城北里",
+          "name": "城北里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "头城镇",
+          "unitId": "2026-11-28:council:10002:11:頭城鎮:城南里",
+          "name": "城南里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "头城镇",
+          "unitId": "2026-11-28:council:10002:11:頭城鎮:城東里",
+          "name": "城东里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "头城镇",
+          "unitId": "2026-11-28:council:10002:11:頭城鎮:城西里",
+          "name": "城西里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "头城镇",
+          "unitId": "2026-11-28:council:10002:11:頭城鎮:外澳里",
+          "name": "外澳里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "头城镇",
+          "unitId": "2026-11-28:council:10002:11:頭城鎮:外澳里",
+          "name": "外澳里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "宜兰县",
+          "town": "头城镇",
+          "unitId": "2026-11-28:council:10002:11:頭城鎮:大坑里",
+          "name": "大坑里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "头城镇",
+          "unitId": "2026-11-28:council:10002:11:頭城鎮:大溪里",
+          "name": "大溪里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "头城镇",
+          "unitId": "2026-11-28:council:10002:11:頭城鎮:大溪里",
+          "name": "大溪里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "宜兰县",
+          "town": "头城镇",
+          "unitId": "2026-11-28:council:10002:11:頭城鎮:大里里",
+          "name": "大里里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "头城镇",
+          "unitId": "2026-11-28:council:10002:11:頭城鎮:大里里",
+          "name": "大里里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "宜兰县",
+          "town": "头城镇",
+          "unitId": "2026-11-28:council:10002:11:頭城鎮:拔雅里",
+          "name": "拔雅里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "头城镇",
+          "unitId": "2026-11-28:council:10002:11:頭城鎮:新建里",
+          "name": "新建里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "头城镇",
+          "unitId": "2026-11-28:council:10002:11:頭城鎮:更新里",
+          "name": "更新里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "头城镇",
+          "unitId": "2026-11-28:council:10002:11:頭城鎮:更新里",
+          "name": "更新里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "宜兰县",
+          "town": "头城镇",
+          "unitId": "2026-11-28:council:10002:11:頭城鎮:武營里",
+          "name": "武营里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "头城镇",
+          "unitId": "2026-11-28:council:10002:11:頭城鎮:港口里",
+          "name": "港口里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "头城镇",
+          "unitId": "2026-11-28:council:10002:11:頭城鎮:石城里",
+          "name": "石城里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "头城镇",
+          "unitId": "2026-11-28:council:10002:11:頭城鎮:竹安里",
+          "name": "竹安里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "头城镇",
+          "unitId": "2026-11-28:council:10002:11:頭城鎮:金盈里",
+          "name": "金盈里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "头城镇",
+          "unitId": "2026-11-28:council:10002:11:頭城鎮:頂埔里",
+          "name": "顶埔里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "宜兰县",
+          "town": "头城镇",
+          "unitId": "2026-11-28:council:10002:11:頭城鎮:龜山里",
+          "name": "龟山里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
         {
           "county": "苗栗县",
           "town": "三湾乡",
@@ -127556,7 +131005,7 @@
           "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
         }
       ],
-      "referenceMatchRate": 0.9282877316857899,
+      "referenceMatchRate": 0.9276047261009667,
       "boundaryCompleteness": null,
       "dataCompleteness": null,
       "independentStatus": "source_and_parent_reconciled; independent review pending"
@@ -457517,15 +460966,15 @@
     "byElectionCombinedVillageUnits": 11,
     "byElectionCombinedVillageVoteCells": 38,
     "byElectionCombinedVillageStatisticsFields": 44,
-    "parentChecks": 50281,
+    "parentChecks": 51699,
     "mappedStations": 199886,
-    "referenceMatches": 93791,
+    "referenceMatches": 93997,
     "combinedReferences": 212,
-    "officialCodesMissing": 28284,
+    "officialCodesMissing": 28516,
     "combined": 825,
     "unresolved": 1724,
     "noticeStations": 233,
-    "storedScopes": 313,
+    "storedScopes": 315,
     "errors": 0,
     "council2026PrecinctVoteCells": 254834,
     "council2026PrecinctStationRows": 43040,
