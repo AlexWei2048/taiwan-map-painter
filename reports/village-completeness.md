@@ -6,27 +6,27 @@
 |---|---:|---:|---:|---:|---:|---:|---:|
 | 2026-council-mountain | 4490 | 4112 | 194 | 184 | 18790 | 4112 | 0 |
 | 2026-council-plains | 4393 | 4088 | 200 | 105 | 16666 | 4088 | 0 |
-| 2026-council-regional | 7770 | 7763 | 7 | 0 | 74435 | 7756 | 0 |
-| 2026-mayor-regional | 7770 | 7763 | 7 | 0 | 27611 | 7756 | 0 |
-| 2026-township-regional | 3253 | 3246 | 7 | 0 | 7647 | 3242 | 0 |
+| 2026-council-regional | 7770 | 7763 | 7 | 0 | 74435 | 7762 | 0 |
+| 2026-mayor-regional | 7770 | 7763 | 7 | 0 | 27611 | 7762 | 0 |
+| 2026-township-regional | 3253 | 3246 | 7 | 0 | 7647 | 3245 | 0 |
 | 2024-legislative-mountain | 7814 | 6986 | 125 | 703 | 78140 | 6985 | 0 |
 | 2024-legislative-party | 7738 | 7727 | 11 | 0 | 123808 | 7726 | 0 |
 | 2024-legislative-plains | 7812 | 6971 | 122 | 719 | 70308 | 6970 | 0 |
 | 2024-legislative-regional | 7738 | 7727 | 11 | 0 | 32610 | 7726 | 0 |
 | 2024-president-regional | 7738 | 7727 | 11 | 0 | 23214 | 7726 | 0 |
-| 2022-mayor-regional | 7735 | 7727 | 8 | 0 | 31216 | 7711 | 0 |
-| 2022-township-regional | 3241 | 3220 | 8 | 13 | 8432 | 3218 | 0 |
-| 2020-legislative-regional | 551 | 543 | 8 | 0 | 3157 | 409 | 0 |
-| 2020-president-regional | 7737 | 7710 | 27 | 0 | 23211 | 7665 | 0 |
-| 2016-president-regional | 7825 | 7799 | 26 | 0 | 23475 | 7579 | 0 |
+| 2022-mayor-regional | 7735 | 7727 | 8 | 0 | 31216 | 7726 | 0 |
+| 2022-township-regional | 3241 | 3220 | 8 | 13 | 8432 | 3219 | 0 |
+| 2020-legislative-regional | 551 | 543 | 8 | 0 | 3157 | 543 | 0 |
+| 2020-president-regional | 7737 | 7710 | 27 | 0 | 23211 | 7708 | 0 |
+| 2016-president-regional | 7825 | 7799 | 26 | 0 | 23475 | 7777 | 0 |
 | 2014-mayor-regional | 177 | 177 | 0 | 0 | 1062 | 176 | 0 |
-| 2016-legislative-party | 550 | 542 | 8 | 0 | 9900 | 408 | 0 |
-| 2020-legislative-party | 551 | 543 | 8 | 0 | 10469 | 409 | 0 |
-| 2016-legislative-regional | 141 | 134 | 7 | 0 | 712 | 0 | 0 |
-| 2020-legislative-plains | 551 | 543 | 8 | 0 | 5510 | 409 | 0 |
-| 2020-legislative-mountain | 551 | 543 | 8 | 0 | 6061 | 409 | 0 |
-| 2016-legislative-plains | 8 | 1 | 7 | 0 | 104 | 0 | 0 |
-| 2016-legislative-mountain | 8 | 1 | 7 | 0 | 80 | 0 | 0 |
+| 2016-legislative-party | 550 | 542 | 8 | 0 | 9900 | 539 | 0 |
+| 2020-legislative-party | 551 | 543 | 8 | 0 | 10469 | 543 | 0 |
+| 2016-legislative-regional | 141 | 134 | 7 | 0 | 712 | 132 | 0 |
+| 2020-legislative-plains | 551 | 543 | 8 | 0 | 5510 | 543 | 0 |
+| 2020-legislative-mountain | 551 | 543 | 8 | 0 | 6061 | 543 | 0 |
+| 2016-legislative-plains | 8 | 1 | 7 | 0 | 104 | 1 | 0 |
+| 2016-legislative-mountain | 8 | 1 | 7 | 0 | 80 | 1 | 0 |
 
 缺口逐县市→乡镇→村里见 `village-completeness.json`；村里级原始行保留 `boundaryStatus`、`verification`、`comparability`。乡镇认领任务见 `village-backfill-queue.json`。三源记录与差异裁定见 `sources/villages/`。
 
@@ -86,7 +86,7 @@
 
 已收录 311 个县市票种批次。重新计算上级小计 50136 项，已存投开票所与统计单元对应 199886 条（按票种计）。原表合并单元 825 个，范围待确认单元 1724 个。原表未列村里代码 28006 个。异常 0 项。
 
-可按原表成员整组显示的合并单元 129 个。单独计数，不计入单村里参考匹配、当届准确边界或数据补齐。
+可按原表成员整组显示的合并单元 212 个。单独计数，不计入单村里参考匹配、当届准确边界或数据补齐。
 
 定期乡镇及分票种复核任务 4782 项，另有 1025 项届次范围发现。补选按独立场次列出 175 项。目录尚未穷尽，三项均不是缺失村里数。
 
