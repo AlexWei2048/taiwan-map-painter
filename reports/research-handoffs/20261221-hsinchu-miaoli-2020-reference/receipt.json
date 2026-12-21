@@ -1,0 +1,57 @@
+{
+  "reviewBase": "e8096fc4acc443994910de90708ca71344bbd94f",
+  "scopeIndex": "0c94b97a167dd1994e0063fe73b949493fb499a3",
+  "status": "candidate-only; no published map or closure",
+  "electionDate": "2020-01-11",
+  "referenceDate": "2019-11-21",
+  "verifiedElectionDayLegalGeometry": false,
+  "topology": {
+    "validVillageShapes": 467,
+    "validDistrictUnions": 4,
+    "withinCountyMaxOverlap": 0,
+    "betweenCountyOverlaps": [
+      [
+        "10004-01",
+        "10005-02",
+        0.00555
+      ],
+      [
+        "10004-02",
+        "10005-02",
+        0.01368158117566
+      ]
+    ],
+    "units": "SVG area units, not survey area",
+    "excludedTaichung": {
+      "village": "66000230013 螺潭里",
+      "reason": "source ring self-intersection [218.04 212.24]; no geometry automatically altered"
+    }
+  },
+  "review": [
+    {
+      "pr": 401,
+      "head": "7eae313db523173a6c5967cc58ca98241b7c7c87",
+      "status": "archived evidence exists; runtime/closure equivalence not proven; no change to four-ballot status"
+    },
+    {
+      "pr": 650,
+      "head": "69e690d4f714d10b56afcb0180a13ee9d56de896",
+      "status": "南庄、铜锣 election and registration notices and six nominees already present; formal result-source tasks remain and mixed PR not closure-approved"
+    },
+    {
+      "pr": 464,
+      "head": "4164e7da6e8996e080af9db3a808891c368d225a",
+      "status": "1990-06-16 voting date in staging; reported winner remains non-official without original; no closure"
+    },
+    {
+      "pr": 463,
+      "head": "8f5999b5b305eac0e0f86c03a9c6fbc6856692ae",
+      "status": "1993-10-02 same two exact certified winner votes 36278 and 34566, both parties and seats already in repository staging; not complete original return and not new production votes"
+    },
+    {
+      "pr": 114,
+      "head": "27a73dc3509b89a269f6d9690be500f0ed9487cc",
+      "status": "1998 Hsinchu transcription test explicitly asserts not published; do not close mixed submission or conflate 1998 Neili/Yilan/legislator contests; 2010 Hualien no new counts claimed"
+    }
+  ]
+}
