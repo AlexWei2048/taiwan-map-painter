@@ -21,3 +21,24 @@ test('reject wrong scope, wrong candidate identity, changed official baseline',(
  const b=structuredClone(sample);b.candidacies[9].votes=6448;
  A.equal(M.verified(b,scope),null);
 });
+test('public notice shows the two certified rows and clears on a different scope',()=>{
+ const nodes=new Map(),created=[];
+ class Element{
+  constructor(tag){this.tag=tag;this.children=[];this.attrs={};this.parentElement=null;}
+  setAttribute(k,v){this.attrs[k]=v;}
+  append(...x){this.children.push(...x);}
+  after(x){created.push(x);nodes.set(x.id,x);}
+  remove(){nodes.delete(this.id);}
+ }
+ const doc={createElement:t=>new Element(t),getElementById:id=>nodes.get(id)};
+ const anchor=new Element('p');anchor.parentElement=new Element('div');
+ const input={id:'yunlinPartialRecount',anchor,snapshot:sample,scope};
+ A.equal(M.render(doc,input),true);
+ function content(n){return typeof n==='string'?n:[n.textContent,...n.children.map(content)].filter(Boolean).join(' ');}
+ const panel=created.at(-1),text=content(panel);
+ A.match(text,/许振明 6,448 抽签当选/);A.match(text,/徐忠彻 6,448 未获末席/);
+ A.match(text,/全区完整修订票表及投票统计未取得/);
+ A.doesNotMatch(text,/60,935|60,934|6,449/);
+ A.equal(M.render(doc,{...input,scope:{...scope,level:'town'}}),false);
+ A.equal(doc.getElementById(input.id),undefined);
+});
