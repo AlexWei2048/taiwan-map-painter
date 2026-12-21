@@ -465497,11 +465497,11 @@
       "unknown": 9
     },
     "byElection": {
-      "partial": 50,
-      "missing": 125
+      "partial": 51,
+      "missing": 124
     },
-    "byElectionReferenceMaps": 48,
-    "byElectionReferenceUnits": 3628,
+    "byElectionReferenceMaps": 49,
+    "byElectionReferenceUnits": 3643,
     "byElectionCombinedVillageUnits": 11,
     "byElectionCombinedVillageVoteCells": 38,
     "byElectionCombinedVillageStatisticsFields": 44,
@@ -465683,6 +465683,15 @@
       "dataFile": "assets/historical-by-election-returns/2024-06-01-hsinchu-council-verified-village-results.json",
       "version": "2022 年 11 月 18 日版",
       "referenceUnits": 12,
+      "exactElectionDayBoundary": false
+    },
+    {
+      "contestId": "by:council:2020-09-05:澎湖县:3",
+      "date": "2020-09-05",
+      "file": "assets/by-election-village-reference/2019-11-21/10016030-baisha.json",
+      "dataFile": "assets/historical-by-election-returns/2020-09-05-baisha-village-results.json",
+      "version": "2019 年 11 月 21 日版",
+      "referenceUnits": 15,
       "exactElectionDayBoundary": false
     },
     {

@@ -152,6 +152,7 @@ function publish(read,save,report,tasks,recorded,summary){
  require("./by-election-dawu-village-audit.cjs").apply(read,by,special);
  require("./by-election-hengchun-village-audit.cjs").apply(read,by,special);
  require("./by-election-kanding-village-audit.cjs").apply(read,by,special);
+ require("./by-election-baisha-2020-village-audit.cjs").apply(read,by,special);
  require("./by-election-four-village-audit.cjs").apply(read,by,special);
  require("./by-election-yilan-hsinchu-village-audit.cjs").apply(read,by,special);
  require("./by-election-taichung-mailiao-caotun-audit.cjs").apply(read,by,special);
