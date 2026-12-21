@@ -1217,8 +1217,8 @@ test('Kaohsiung 2020 by-election shows partial village results and keeps the inv
  await page.goto(base+'#/history/mayor/2020?nature=by-election&byContest='+encodeURIComponent(id));
  const box=page.locator('#byElectionPrintedVillageReturns'); await box.locator('summary').click();
  const shapes=box.locator('[data-reference-village]'); await shapes.first().waitFor();
- assert.equal(await shapes.count(),98);
- assert.equal(await box.getByRole('region',{name:'村里得票与投票统计',exact:true}).locator('tbody tr').count(),99);
+ assert.equal(await shapes.count(),126);
+ assert.equal(await box.getByRole('region',{name:'村里得票与投票统计',exact:true}).locator('tbody tr').count(),127);
  assert.equal(await box.locator('[data-reference-village="64000340006"]').count(),0);
  assert.match(await box.textContent(),/部分村里结果.*不是投票日法定边界.*月眉里.*仅列票表/s);
  await shapes.first().focus();await page.keyboard.press('Enter');

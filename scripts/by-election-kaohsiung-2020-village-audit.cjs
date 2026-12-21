@@ -7,16 +7,17 @@ const fields=['valid','invalid','ballots','electorate'];
 const count=x=>Number.isSafeInteger(x)&&x>=0;
 function verify(read,c){
  const p=read(pre+'mountain-village-evidence.json'), e=read(pre+'four-more-districts.json'), q=read(pre+'qishan-meinong.json');
+ const k=read(pre+'alian-tianliao-yongan.json'); A.equal(k.officialReportSHA256,digest); A.equal(k.quarantinedRows.length,0);
  const m=C.villageReference(id), d=read(m.returns), shapes=read(m.file);
  A.equal(c.id,id); A.equal(c.date,date); A.equal(c.office,'mayor'); A.equal(c.electorate,'regional');
  A.equal(d.source.sha256,digest); A.equal(p.source.sha256,digest); A.equal(q.officialReportSHA256,digest);
  A.equal(d.source.url,p.source.url); A.equal(d.publicationStatus,'official-printed-form4-partial-village-results');
  A.deepEqual(d.ballotOrder,c.candidates.map(({name,number})=>({name,number})));
  A.equal(q.quarantinedRows.length,0);
- const stations=[...p.acceptedScope.stations,...e.scope,...q.scopeVerifiedRows];
- A.deepEqual(stations.map(x=>x.station).sort((a,b)=>a-b),Array.from({length:129},(_,i)=>i+1));
+ const stations=[...p.acceptedScope.stations,...e.scope,...q.scopeVerifiedRows,...k.scopeVerifiedRows];
+ A.deepEqual(stations.map(x=>x.station).sort((a,b)=>a-b),[...Array.from({length:129},(_,i)=>i+1),...Array.from({length:45},(_,i)=>i+216)]);
  const sourceShapes=new Map(read('assets/village-history/2019-11-21/64000.json').map(x=>[x.id,x]));
- A.equal(C.villageReferenceRows(d,shapes)?.length,98);
+ A.equal(C.villageReferenceRows(d,shapes)?.length,126);
  for(const s of shapes)A.deepEqual(s,{...sourceShapes.get(s.id),town:s.town});
  const seen=new Set(), by=new Set();
  for(const u of d.units){
@@ -33,10 +34,10 @@ function verify(read,c){
   A.deepEqual(u.ballotVotes,totals.slice(0,3));
   A.deepEqual(u.turnout,Object.fromEntries(fields.map((k,i)=>[k,totals[i+3]])));
  }
- A.equal(seen.size,129); A.equal(by.size,9); A.equal(d.units.length,99);
+ A.equal(seen.size,174); A.equal(by.size,12); A.equal(d.units.length,127);
  c.candidates.forEach((x,i)=>A.ok(d.units.reduce((a,u)=>a+u.ballotVotes[i],0)<x.votes));
  for(const k of fields)A.ok(d.units.reduce((a,u)=>a+u.turnout[k],0)<c.turnout[k]);
- return {file:m.returns,units:99,verifiedDistricts:9,expectedDistricts:38,voteCells:297,statisticsFields:396,referenceMapUnits:98,tableOnlyVillageCodes:['64000340006'],grain:'official_whole_village_partial_city',mapRenderable:false,fields:[]};
+ return {file:m.returns,units:127,verifiedDistricts:12,expectedDistricts:38,voteCells:381,statisticsFields:508,referenceMapUnits:126,tableOnlyVillageCodes:['64000340006'],grain:'official_whole_village_partial_city',mapRenderable:false,fields:[]};
 }
 function apply(read,by,special){
  const row=special.find(x=>x.id==='village:'+id),c=by.contests.find(x=>x.id===id);
