@@ -1,0 +1,18 @@
+'use strict';
+const assert=require('node:assert/strict'),test=require('node:test');
+const C=require('../history-village-core'), R=require('../scripts/village-reconciliation.cjs');
+const manifest=require('../assets/village-elections/manifest.json');
+const registry=require('../assets/village-geography.json');
+test('2018 island mayor villages preserve original subtotals and reconcile to county and township',()=>{
+ const e=manifest.datasets.find(d=>d.id==='2018-mayor-regional');
+ assert.deepEqual(e.counties.map(x=>[x.code,x.units]),[['10016',96],['09020',37]]);
+ for(const [code,checks,targets] of [['10016',77,[86603,54456,52915,1541]],['09020',70,[117913,50419,49229,1190]]]){
+  const s=require('../'+e.counties.find(x=>x.code===code).file);
+  assert.deepEqual(C.validate(s),[]);
+  assert.deepEqual(R.reconcile(s),{checks,issues:[]});
+  const summary=C.summary(s.units.map(u=>C.result(u,s.candidates)));
+  assert.deepEqual(['registered_voters','ballots_cast','valid_votes','invalid_votes'].map(k=>summary[k]),targets);
+  assert.equal(C.shardGeometrySelection(registry,s).status,'boundary_pending');
+  assert.ok(s.units.every(u=>u.boundaryStatus==='missing'&&u.comparability==='unverified'));
+ }
+});

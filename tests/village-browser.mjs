@@ -1054,3 +1054,14 @@ test('Official precision repair works on the 2024 result map and current canvas'
  const canvas=p.locator('#regions path[data-region="63000120038"]');await canvas.waitFor();
  assert.match(await canvas.getAttribute('d'),/\d+\.\d{4,5}/);
 });
+test('Village 2018 island mayor results show verified tables without an unverified map',{timeout:90000},async t=>{
+ const p=await page(t,route('mayor',2018,'澎湖县'));
+ for(const [county,code,count,votes] of [['澎湖县','10016',96,672],['金门县','09020',37,222]]){
+  if(county==='金门县')await p.selectOption('#historyCounty',county);
+  await p.waitForFunction((code)=>HistoryVillages.getData()?.shards[0]?.countyCode===code,code);
+  assert.deepEqual(await p.evaluate(()=>{const d=HistoryVillages.getData();return [d.units.length,d.units.reduce((n,u)=>n+u.votes.length,0),d.matches.size,d.geometryByCounty.get(d.shards[0].countyCode).status]}),[count,votes,0,'boundary_pending']);
+  await p.click('#villageView-results');
+  assert.ok(await p.locator('#villageResultsSection table tbody tr').count()>0);
+  assert.equal(await p.locator('#villageMap path[data-unit]').count(),0);
+ }
+});
