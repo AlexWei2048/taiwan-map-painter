@@ -182,5 +182,43 @@
   "crossCheck": "formal county and four townships, 40 values exact",
   "additionalIndependentSource": "https://www.matsu-news.gov.tw/news/article/6387",
   "sourceLimitations": "Origination of the signed local tally and time-appropriate geometry pending. Only 介壽村 has an explicit single-village reporting label; no assignment or allocation to the other 21 villages.",
-  "status": "candidate_not_released"
+  "status": "candidate_not_released",
+  "additionalVerification": {
+    "publishedStationScope": {
+      "url": "https://www.matsu-news.gov.tw/news/article/6890",
+      "publicationDate": "2018-08-30",
+      "description": "County election commission location and village-scope notice as published by Matsu Daily. Explicit voter scopes, not inferred from venue addresses.",
+      "sourceGroups": [
+        "介壽村",
+        "復興村、福澳村",
+        "清水村、珠螺村",
+        "仁愛村、津沙村、馬祖村、四維村",
+        "塘岐村、后澳村、橋仔村",
+        "坂里村、白沙村、芹壁村",
+        "青帆村、田澳村、西坵村",
+        "大坪村、福正村",
+        "中柳村、樂華村"
+      ],
+      "sourceSpellingVariants": {
+        "福澳村": "福沃村",
+        "后澳村": "后沃村",
+        "田澳村": "田沃村"
+      },
+      "scopeCheck": "9/9 after preserving and recording source variants; no scope split"
+    },
+    "cecPrintedSummary": {
+      "url": "https://web.cec.gov.tw/api/file/be2f8f60-61f0-42c7-b298-08fbb78f1295.pdf#page=328",
+      "sha256": "3819cf2552451e28eb62410a73fad1abf3386572d2ed94aabbd5c924a03f7a0f",
+      "printedPage": 314,
+      "pdfPage": 328,
+      "candidateVotesByBallotNumber": [
+        927,
+        1284,
+        336,
+        4861
+      ],
+      "electedBallotNumber": 4,
+      "scope": "county only"
+    }
+  }
 }
