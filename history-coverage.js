@@ -3859,11 +3859,19 @@ function appendAssemblyHsinchuLocalReview(out,p,regional,minority,norm=defaultNo
  for(const v of vs){const g=v.ballot==='regional'?rs:(minority.districts||minority.ballots).find(x=>x.ballot===v.ballot),c=g?.candidates?.find(x=>x.number===v.number);if(!c||c.name!==v.baselineName||!Number.isSafeInteger(v.acceptedValue)||v.acceptedValue<0||v.acceptedValue>c.votes)bad();}
  for(const s of ss)if(!Number.isSafeInteger(s.value)||s.value<0)bad();
  const note=year===1991?'市志地方报告新增27格候选票及19项统计；区域三区逐人回加与既有市级票一致。郭方修北区及香山区采用市志正文6839、3269并保留表格异文；香山有效票原印20643、算术20634，未裁定正式值。':'市志少数民族市级候选票12格及8项选举人数；山地1号77票按当届公报及其他四名候选人号次姓名逐键对应，归入林益陸，保留市志原印林益隆；市级有效、实投及无效票不推定。';
- const caveat=' 仅地方志转录，非当届签章实录；主聊天已确认馆藏入口但未能重阅扫描，不增加席次或认证正式分乡票表。';
+ const replay=year===1991?p.regionalScanReplay1991:null;
+ if(replay&&(
+  replay.year!==1991||replay.ballot!=='regional'||replay.electionDayReturnRead!==false||
+  replay.heldAcceptedValue!==null||replay.candidateVoteCells!==18||replay.directStatisticsCells!==11||
+  JSON.stringify(replay.pages)!=='[843,844,845]'||!Array.isArray(replay.scanSha256)||replay.scanSha256.length!==3||
+  !replay.pages.every((page,i)=>/^[a-f0-9]{64}$/.test(replay.scanSha256[i])&&p.p844Reconciliation?.source?.scans?.some(s=>s.printed_page===page&&s.sha256===replay.scanSha256[i]))||
+  vs.filter(x=>x.ballot==='regional').length!==18||ss.filter(x=>x.ballot==='regional').length!==11
+ ))bad();
+ const caveat=replay?' 已重阅市志第843至845页的区域票和统计，仍仅是地方志转录，非当届签章实录；不增加席次或认证正式分乡票表。':' 仅地方志转录，非当届签章实录；主聊天已确认馆藏入口但未能重阅扫描，不增加席次或认证正式分乡票表。';
  const metrics=[{group:'geography',label:'新竹市地方候选票（市志转录待原表）',complete:vs.length,total:vs.length},{group:'statistics',label:'新竹市地方统计（市志转录待原表）',complete:ss.length,total:ss.length+(year===1991?1:0)}];
  for(const e of [city,out.all])addArchiveReview(e,metrics,note+caveat,year===1996?[assemblyHsinchuLocalPath,assemblyHsinchu1996NamePath]:[assemblyHsinchuLocalPath],e===city?{title:year+'新竹市地方候选票（待原表复核）',headers:['票种','报告地区','参考号次','姓名','原印票数','采用票数','页码'],rows:vs.map(x=>[x.ballot,norm(x.town||'新竹市'),x.number,norm(x.name),x.value,x.acceptedValue,x.page]),links:[['新竹市志馆藏',p.source.url]]}:null);
  addArchiveReview(city,[],note+caveat,[assemblyHsinchuLocalPath],{title:year+'新竹市地方投票统计（待原表复核）',headers:['票种','报告地区','统计项','人数／票数','页码'],rows:ss.map(x=>[x.ballot,norm(x.town||'新竹市'),x.field,x.value,x.page]),links:[['新竹市志馆藏',p.source.url]]});
- city.assemblyHsinchuLocalReporting={status:p.status,votes:vs,statistics:ss,held:p.held.filter(x=>x.year===year&&!resolvedVariant),resolvedVariants:resolvedVariant?[resolvedVariant]:[]};return out;
+ city.assemblyHsinchuLocalReporting={status:p.status,votes:vs,statistics:ss,held:p.held.filter(x=>x.year===year&&!resolvedVariant),resolvedVariants:resolvedVariant?[resolvedVariant]:[],...(replay?{regionalScanReplay:replay}:{})};return out;
 }
  async function loadExpansionCoverage(office,year,norm=defaultNorm,fetcher=root.fetch){
   year=Number(year);
