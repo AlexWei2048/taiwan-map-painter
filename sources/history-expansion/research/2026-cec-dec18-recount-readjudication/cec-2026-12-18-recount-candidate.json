@@ -1,0 +1,251 @@
+{
+  "schemaVersion": 1,
+  "status": "sourced_candidate_not_in_production",
+  "openingDataSHA256": "9ac37179a387a52deccdb828dd44c2e3190c48cd731173a5cdbf83c0b844793a",
+  "effectiveDate": "2026-12-18",
+  "source": "https://web.cec.gov.tw/central/article/66717",
+  "sourceSections": [
+    "一、雲林縣縣長選舉",
+    "二、花蓮縣縣長選舉",
+    "三、臺中市議員選舉第4選舉區"
+  ],
+  "courtSources": {
+    "mayor:10015": {
+      "url": "https://www.judicial.gov.tw/tw/dl-280376-468691bb5de447a885ec000a67ac4b61.html",
+      "sha256": "bc9e8902afaa22607045e1c1cccf1b3c82eda7617a94da99cfa63def7f4d6bd5"
+    },
+    "council:66000:04": {
+      "url": "https://www.judicial.gov.tw/tw/dl-280296-d2f4bc81eb57409a81a5ba14933cbb98.html",
+      "sha256": "432984f740a4eced0e66adf154da068cd7a58ebdb0471a66d375d88d17711d19"
+    }
+  },
+  "presentation": {
+    "derivedValidVoteSumRequiresSeparateLabel": true,
+    "scopeOnly": true,
+    "keepOriginalSubscope": true,
+    "noAllocationOfRecount": true,
+    "noMixedTurnoutVersion": true,
+    "recountValidVoteSumIsDerived": true,
+    "allWinnersUnchangedByCEC": true
+  },
+  "records": [
+    {
+      "contestId": "mayor:10009",
+      "electionDate": "2026-11-28",
+      "scope": "县市",
+      "label": "云林县",
+      "recountedStationsCount": 638,
+      "judicialLetter": "雲院仕民勇115年度選聲1字第1159014627號",
+      "publicRecountStats": null,
+      "recountValidVoteSumDerived": 362450,
+      "initialStatistics": {
+        "registered_voters": 551747,
+        "ballots_cast": 371358,
+        "valid_votes": 362473,
+        "invalid_votes": 8885
+      },
+      "subscopeRecountAvailable": false,
+      "candidates": [
+        {
+          "ballotNumber": 1,
+          "candidacyId": "mayor:10009:003",
+          "nameOfficial": "吳炳輝",
+          "officialElected": false,
+          "initialVotes": 3103,
+          "certifiedRecountVotes": 3110,
+          "delta": 7
+        },
+        {
+          "ballotNumber": 2,
+          "candidacyId": "mayor:10009:001",
+          "nameOfficial": "張嘉郡",
+          "officialElected": false,
+          "initialVotes": 178184,
+          "certifiedRecountVotes": 178188,
+          "delta": 4
+        },
+        {
+          "ballotNumber": 3,
+          "candidacyId": "mayor:10009:002",
+          "nameOfficial": "劉建國",
+          "officialElected": true,
+          "initialVotes": 178357,
+          "certifiedRecountVotes": 178338,
+          "delta": -19
+        },
+        {
+          "ballotNumber": 4,
+          "candidacyId": "mayor:10009:004",
+          "nameOfficial": "林佳瑜",
+          "officialElected": false,
+          "initialVotes": 2829,
+          "certifiedRecountVotes": 2814,
+          "delta": -15
+        }
+      ]
+    },
+    {
+      "contestId": "mayor:10015",
+      "electionDate": "2026-11-28",
+      "scope": "县市",
+      "label": "花莲县",
+      "recountedStationsCount": 344,
+      "judicialLetter": "花院節民子115選聲1字第1159010098號",
+      "publicRecountStats": {
+        "invalid_votes": 2993,
+        "source": "court_notice",
+        "ballots_cast": null
+      },
+      "recountValidVoteSumDerived": 166961,
+      "initialStatistics": {
+        "registered_voters": 264472,
+        "ballots_cast": 169944,
+        "valid_votes": 167302,
+        "invalid_votes": 2642
+      },
+      "subscopeRecountAvailable": false,
+      "candidates": [
+        {
+          "ballotNumber": 1,
+          "candidacyId": "mayor:10015:004",
+          "nameOfficial": "魏嘉賢",
+          "officialElected": false,
+          "initialVotes": 41013,
+          "certifiedRecountVotes": 41006,
+          "delta": -7
+        },
+        {
+          "ballotNumber": 2,
+          "candidacyId": "mayor:10015:003",
+          "nameOfficial": "張峻",
+          "officialElected": false,
+          "initialVotes": 62656,
+          "certifiedRecountVotes": 62548,
+          "delta": -108
+        },
+        {
+          "ballotNumber": 3,
+          "candidacyId": "mayor:10015:001",
+          "nameOfficial": "游淑貞",
+          "officialElected": true,
+          "initialVotes": 63013,
+          "certifiedRecountVotes": 62786,
+          "delta": -227
+        },
+        {
+          "ballotNumber": 4,
+          "candidacyId": "mayor:10015:002",
+          "nameOfficial": "羅佩秦",
+          "officialElected": false,
+          "initialVotes": 620,
+          "certifiedRecountVotes": 621,
+          "delta": 1
+        }
+      ]
+    },
+    {
+      "contestId": "council:66000:04",
+      "electionDate": "2026-11-28",
+      "scope": "选区",
+      "label": "台中市第4选区（丰原、后里）",
+      "recountedStationsCount": 160,
+      "judicialLetter": "中院漢民柏115選聲1字第1159030871號",
+      "publicRecountStats": {
+        "invalid_votes": 1806,
+        "source": "court_notice",
+        "ballots_cast": null
+      },
+      "recountValidVoteSumDerived": 116833,
+      "initialStatistics": {
+        "registered_voters": 174472,
+        "ballots_cast": 118624,
+        "valid_votes": 116834,
+        "invalid_votes": 1790
+      },
+      "subscopeRecountAvailable": false,
+      "candidates": [
+        {
+          "ballotNumber": 1,
+          "candidacyId": "council:66000:04:007",
+          "nameOfficial": "黃朝淵",
+          "officialElected": false,
+          "initialVotes": 5144,
+          "certifiedRecountVotes": 5139,
+          "delta": -5
+        },
+        {
+          "ballotNumber": 2,
+          "candidacyId": "council:66000:04:003",
+          "nameOfficial": "連佳振",
+          "officialElected": false,
+          "initialVotes": 9789,
+          "certifiedRecountVotes": 9791,
+          "delta": 2
+        },
+        {
+          "ballotNumber": 3,
+          "candidacyId": "council:66000:04:005",
+          "nameOfficial": "蔡怡萱",
+          "officialElected": true,
+          "initialVotes": 22826,
+          "certifiedRecountVotes": 22816,
+          "delta": -10
+        },
+        {
+          "ballotNumber": 4,
+          "candidacyId": "council:66000:04:001",
+          "nameOfficial": "邱愛珊",
+          "officialElected": true,
+          "initialVotes": 18427,
+          "certifiedRecountVotes": 18428,
+          "delta": 1
+        },
+        {
+          "ballotNumber": 5,
+          "candidacyId": "council:66000:04:008",
+          "nameOfficial": "劉和豐",
+          "officialElected": false,
+          "initialVotes": 215,
+          "certifiedRecountVotes": 216,
+          "delta": 1
+        },
+        {
+          "ballotNumber": 6,
+          "candidacyId": "council:66000:04:006",
+          "nameOfficial": "連小華",
+          "officialElected": true,
+          "initialVotes": 13352,
+          "certifiedRecountVotes": 13348,
+          "delta": -4
+        },
+        {
+          "ballotNumber": 7,
+          "candidacyId": "council:66000:04:004",
+          "nameOfficial": "謝志忠",
+          "officialElected": true,
+          "initialVotes": 24643,
+          "certifiedRecountVotes": 24644,
+          "delta": 1
+        },
+        {
+          "ballotNumber": 8,
+          "candidacyId": "council:66000:04:009",
+          "nameOfficial": "王朝坤",
+          "officialElected": false,
+          "initialVotes": 11070,
+          "certifiedRecountVotes": 11068,
+          "delta": -2
+        },
+        {
+          "ballotNumber": 9,
+          "candidacyId": "council:66000:04:002",
+          "nameOfficial": "陳本添",
+          "officialElected": true,
+          "initialVotes": 11368,
+          "certifiedRecountVotes": 11383,
+          "delta": 15
+        }
+      ]
+    }
+  ]
+}
