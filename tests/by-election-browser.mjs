@@ -1057,3 +1057,28 @@ test('Dawu reference map preserves five whole villages and the exact combined Da
  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
  assert.deepEqual(errors,[]);
 });
+
+test('Baisha and three 2024 local by-elections use the exact original village rows', {timeout:105000}, async t=>{
+ const browser=await chromium.launch({headless:true});t.after(()=>browser.close());
+ const page=await browser.newPage({viewport:{width:1300,height:850}}),errors=[];page.on('pageerror',e=>errors.push(e.message));
+ for(const [office,year,id,count,code,score] of [
+  ['council',2008,'by:council:2008-04-12:澎湖县:3',15,'10016030001',/265 票.*49 票/],
+  ['township',2024,'by:township:2024-07-27:屏东县:長治鄉',16,'10013060001',/308 票.*172 票.*408 票.*90 票/],
+  ['township',2024,'by:township:2024-04-13:苗栗县:苗栗市',28,null,/选举人数.*有效票/],
+  ['township',2024,'by:township:2024-04-13:云林县:虎尾鎮',29,'10009030019',/130 票.*238 票.*25 票.*3 票/],
+ ]){
+  await page.goto(base+'#/history/'+office+'/'+year+'?nature=by-election&byContest='+encodeURIComponent(id));
+  const b=page.locator('#byElectionPrintedVillageReturns');await b.locator('summary').click();
+  const all=b.locator('[data-reference-village]'),shape=code?b.locator('[data-reference-village="'+code+'"]'):all.first();
+  await shape.waitFor();
+  assert.equal(await all.count(),count);
+  assert.equal(await b.getByRole('region',{name:'村里得票与投票统计',exact:true}).locator('tbody tr').count(),count);
+  assert.match(await b.textContent(),/非投票日法定界线/);
+  await shape.focus();await page.keyboard.press('Enter');
+  assert.match(await b.locator('[data-by-village-detail]').textContent(),score);
+  await page.setViewportSize({width:390,height:850});
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+  await page.setViewportSize({width:1300,height:850});
+ }
+ assert.deepEqual(errors,[]);
+});
