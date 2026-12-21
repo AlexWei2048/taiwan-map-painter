@@ -319,7 +319,19 @@ function checkedDatedReference(s,scope){
   !Array.isArray(p.unitCodes)&&Object.keys(p.unitCodes).length===scope.units);
 }
 
-const central2020Reference = Object.freeze({'10005':264,'10008':237,'10014':132,'10017':157,'10018':114,'10020':84});
+const central2020Reference = Object.freeze({'10005':264,'10008':237,'10014':132,'10017':157,'10018':114,'10020':84,'10007':589,'10009':386,'10010':351});
+// Fixed archive variants used for identity only. Do not rewrite original names or codes.
+const central2020Aliases=Object.freeze({
+ '01:10009200:0021': ['10009','10009200021','瓊埔村','𣐤埔村'],
+ '02:10009010:0015': ['10009','10009010015','溝垻里','溝埧里'],
+ '03:10007240:0011': ['10007','10007240011','台西村','臺西村'],
+});
+function central2020SameName(s,u,f,code){
+ if(f.nameOfficial===u.nameOfficial)return true;
+ const a=central2020Aliases[u.id];
+ return Boolean(a&&a[0]===s.countyCode&&a[1]===code&&a[2]===u.nameOfficial&&a[3]===f.nameOfficial);
+}
+
 function central2020Plan(registry,s){
  const a=s.historicalReferenceScope;
  const pending={status:'boundary_pending',version:null,date:null,files:[]};
@@ -341,7 +353,7 @@ function central2020Matches(s,features){
    if(u.unitType!=='village'||!Object.hasOwn(a.unitCodes,u.id))continue;
    const code=a.unitCodes[u.id],f=index.get(code);
    if(!f||!(typeof code==='string'&&/^\d{11}$/.test(code)&&code.startsWith(u.townCode))||
-     u.county!==s.county||f.county!==u.county||f.townId!==u.townCode||f.nameOfficial!==u.nameOfficial||!f.d)continue;
+     u.county!==s.county||f.county!==u.county||f.townId!==u.townCode||!central2020SameName(s,u,f,code)||!f.d)continue;
    out.set(u.id,f);counts.set(code,(counts.get(code)||0)+1);
  }
  for(const [unit,f] of out)if(counts.get(f.id)!==1)out.delete(unit);
