@@ -83,6 +83,7 @@
  const addRows=rows=>{let added=0;for(const src of rows){
   if(!['mayor','council','township','legislative'].includes(src.type))continue;
   const r={type:src.type,electorate:HistoryCore.identity(src.electorate),level:src.level||'raw',county:norm(src.county),town:norm(src.town),village:norm(src.village),district:norm(src.district),number:String(src.number||''),name:normCandidate(src.name),gender:norm(src.gender),deputyName:norm(src.deputy_name),deputyGender:norm(src.deputy_gender),incumbent:src.incumbent,party:normalizeParty(src.party),votes:HistoryCore.historicalVote(src.votes),elected:src.elected===true||src.elected==='true'};
+  if(src.tally_basis)r.tally_basis=src.tally_basis;
   if(!r.county||!r.name||!Number.isFinite(r.votes)||r.votes<0)continue;
   const key=electionKey(r);if(dbIds.has(key))continue;dbIds.add(key);db[r.type].push(r);added++;
  }return added};
@@ -211,6 +212,7 @@
   localYear=shard.year;localGeometry=geometry;kind=office;
   if(!['district','town','county'].includes(scale))scale='district';
   for(const type of ['mayor','council','township'])db[type].length=0;
+  if(localYear===2026)shard=window.HistoryCEC2026Recount?.applyPublished(shard)||shard;
   dbIds.clear();addRows(shard.rows);
   snapshotData=shard;
   const districts=geometry?HistoryLocal.councilMap(shard,geometry,HistoryCore.mergePaths):null;
@@ -2055,12 +2057,13 @@
    const notice=summary?.notices.find(n=>n.winners.some(w=>w.contestId===noticeContest?.contest_id));
    const winner=notice?.winners.find(w=>w.contestId===noticeContest?.contest_id);
    if(winner){
+    const recounted=rows.some(r=>r.tally_basis==='certified_recount');
     const message=el('historyDialogMessage'),a=document.createElement('a');a.href=notice.pdfUrl+'#page='+winner.page;a.target='_blank';a.rel='noopener noreferrer';const sharedCecDocument=notice.articleUrl.includes('/central/article/');a.textContent=notice.noticePdfUrl&&!sharedCecDocument?'正式当选名单附件':'正式当选公告';
-    message.append(' · 当选人及其得票已经正式公告核对：',a);
+    message.append(recounted?' · 初次当选公告（历史对照）：':' · 当选人及其得票已经正式公告核对：',a);
     if(notice.noticePdfUrl){
      const cover=a.cloneNode();cover.href=notice.noticePdfUrl+'#page='+(sharedCecDocument?winner.page:1);cover.textContent='用印公告';message.append('、',cover);
     }
-    message.append('；其他票数以开票统计为准。');
+    message.append(recounted?'；现行得票以重行审定为准。':'；其他票数以开票统计为准。');
    }
   }
   if(snapshotData?.cycleYears||partialTownship()){
@@ -2103,12 +2106,19 @@
   else if(!legislativeMode&&!presidentialMode&&kind==='council'&&scale==='district'&&!townContest)renderGeographicTownDetail([],[]);
   if(district?.womenReservedMethod==='statutory')el('historyDialogMessage').append(' · 妇保按当届规定计算');
   if(f.historicalBoundaryNote)el('historyDialogMessage').append(' · '+f.historicalBoundaryNote);
-  if(rows.some(r=>r.tally_basis==='original_opening'))el('historyDialogMessage').append(' · 投票日原始开票；当选标记依据全市正式结果');
-  else if(rows.some(r=>r.tally_basis==='certified_recount'))el('historyDialogMessage').append(' · 重计票结果；当选标记依据全市正式结果');
+  if(rows.some(r=>r.tally_basis==='original_opening'))el('historyDialogMessage').append(' · 本层级沿用初次开票；当选标记依据正式选区结果');
+  else if(rows.some(r=>r.tally_basis==='certified_recount'))el('historyDialogMessage').append(' · 重计票结果；当选标记依据正式选区结果');
   const recountLevel=!presidentialMode&&!legislativeMode&&kind==='mayor'&&!mayorTownView()&&f.name===f.county?'county':!presidentialMode&&!legislativeMode&&kind==='council'&&scale==='district'&&!councilTownView()?'district':'';
-  const recount=window.HistoryCEC2026Recount?.render(document,{id:'historyRecountDialog',anchor:el('historyDialogMessage'),snapshot:snapshotData,scope:{year:localYear,level:recountLevel,contestId:contest?.contest_id}});
+  // Modern county views have no local cycle contest. Match the same certified
+  // county/district from the displayed geometry without borrowing subarea results.
+  const recountContest=recountLevel&&(contest||snapshotData?.contests.find(c=>c.tally_basis==='certified_recount'&&c.county_name===f.county&&(
+   recountLevel==='county'?c.election_id==='2026-mayor':
+   c.election_id==='2026-council'&&HistoryCore.identity(c.electorate)===HistoryCore.identity(f.electorate)&&
+    (c.contest_id===district?.id||HistoryCore.districtNumber(c.district_name)===HistoryCore.districtNumber(f.name)))));
+  const recount=window.HistoryCEC2026Recount?.render(document,{id:'historyRecountDialog',anchor:el('historyDialogMessage'),snapshot:snapshotData,scope:{year:localYear,level:recountLevel,contestId:recountContest?.contest_id}});
   const court=window.HistoryJianshiRecount?.render(document,{id:'historyJianshiDialog',anchor:el('historyDialogMessage'),snapshot:snapshotData,scope:{year:actualYear,level:!presidentialMode&&!legislativeMode&&kind==='township'&&contest?.district_name===f.name?'town':'',contestId:contest?.contest_id}});
-  if(recount||court)el('historyDialogMessage').append(' · 以下原结果表为投票日初次开票；重计见独立对照。');
+  if(recount&&rows.some(r=>r.tally_basis==='certified_recount'))el('historyDialogMessage').append(' · 主表采用中选会重行审定票数。');
+   else if(recount||court)el('historyDialogMessage').append(' · 以下原结果表为投票日初次开票；重计见独立对照。');
   if(!presidentialMode&&kind==='mayor'&&localYear===2022&&f.county==='嘉义市')el('historyDialogMessage').append(' · 2022年12月18日重行投票');
   const dialog=el('historyResultDialog'),hint=el('historyDialogScroll');
   const overviewButton=el('historyDialogOverview');
@@ -2166,7 +2176,7 @@
   if(contest.election_date)el('historyDialogMessage').append(' · 投票日期 '+contest.election_date);
   const level=contestId.startsWith('mayor:')?'county':contestId.startsWith('council:')?'district':'';
   if(window.HistoryJianshiRecount?.render(document,{id:'historyJianshiDialog',anchor:el('historyDialogMessage'),snapshot:snapshotData,scope:{year:contestYear(contest),level:kind==='township'?'town':'',contestId}}))el('historyDialogMessage').append(' · 以下原结果表为投票日初次开票；重计见独立对照。');
-  if(window.HistoryCEC2026Recount?.render(document,{id:'historyRecountDialog',anchor:el('historyDialogMessage'),snapshot:snapshotData,scope:{year:contestYear(contest),level,contestId}}))el('historyDialogMessage').append(' · 以下原结果表为投票日初次开票；重计见独立对照。');
+  if(window.HistoryCEC2026Recount?.render(document,{id:'historyRecountDialog',anchor:el('historyDialogMessage'),snapshot:snapshotData,scope:{year:contestYear(contest),level,contestId}}))el('historyDialogMessage').append(contest.tally_basis==='certified_recount'?' · 主表采用中选会重行审定票数。':' · 以下原结果表为投票日初次开票；重计见独立对照。');
 
   const detailDistrict=kind==='council'?districtMetadata.find(d=>d.id===contestId||d.county===norm(contest.county_name)&&d.electorate===HistoryCore.identity(contest.electorate)&&String(d.number)===districtNumber(contest.district_name)):null;
   const detailFeature=legislativeMode?legislativeGeometry.find(f=>f.county===norm(contest.county_name)&&String(f.number)===String(HistoryLegislative.districtNumber(contest.district_name)))||{county:norm(contest.county_name),name:norm(contest.district_name)}:null;
@@ -2391,7 +2401,7 @@
   const year=available.includes(target)?target:office==='provincial-council'?1994:office==='national-assembly'?2005:office==='governor'?1994:['president','legislative'].includes(office)?2024:2022;
   el('historyYear').value=String(year);
   const previous=routeSelection();
-  if(previous.office!==office||previous.year!==year||snapshotData?.year!==year||!snapshotData?.elections?.some(e=>e.office===office)||(year===2026&&snapshotData!==history2026Snapshot)){
+  if(previous.office!==office||previous.year!==year||snapshotData?.year!==year||!snapshotData?.elections?.some(e=>e.office===office)||(year===2026&&snapshotData!==history2026Snapshot&&!window.HistoryCEC2026Recount?.usesOpeningSnapshot(snapshotData,history2026Snapshot))){
    if(['president','governor'].includes(office))await activatePresidential(year,office);
    else if(office==='provincial-council')await activateProvince();
    else if(office==='national-assembly')await activateAssembly(year);

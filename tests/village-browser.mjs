@@ -882,11 +882,18 @@ test('Scoped recount comparison shows announced county totals, does not leak int
  const recount=page.locator('#historyRecountDialog');
  await recount.waitFor();assert.equal(await recount.locator('tbody tr').count(),4);
  const winner=recount.locator('tbody tr').filter({hasText:'游淑贞'});assert.match(await winner.innerText(),/63,013\s+62,786/);
- assert.match(await recount.innerText(),/地图及原有结果.*初次开票/);
+ assert.match(await recount.innerText(),/初次开票\s+重计后票数/);
+ const primary=page.locator('#historyDialogRows');
+ const primaryHualien=primary.locator('tr').filter({hasText:'游淑贞'});
+ assert.match(await primaryHualien.innerText(),/62,786/);
+ assert.doesNotMatch(await primaryHualien.innerText(),/63,013/);
+ assert.match(await page.locator('#historyDialogMessage').innerText(),/主表采用[^。]*重行审定票数/);
  await page.locator('#closeHistoryResult').click();
  await open('mayor:10007');assert.equal(await recount.count(),0);
  await page.locator('#closeHistoryResult').click();
  await open('mayor:10009');await recount.waitFor();assert.match(await recount.innerText(),/178,338/);
+ assert.match(await primary.locator('tr').filter({hasText:'刘建国'}).innerText(),/178,338/);
+ assert.doesNotMatch(await primary.locator('tr').filter({hasText:'刘建国'}).innerText(),/178,357/);
  await page.evaluate(()=>History2022View.openByElectionResult({title:'原始村里表',message:'村里结果，初次开票',rows:[]}));
  assert.equal(await recount.count(),0);
  await page.locator('#closeHistoryResult').click();
@@ -894,10 +901,11 @@ test('Scoped recount comparison shows announced county totals, does not leak int
  const overview=page.locator('#historyRecountOverview');await overview.waitFor();
  assert.match(await overview.innerText(),/62,786/);
  await page.goto(base+'#/history/council/2026/'+encodeURIComponent('台中市')+'?level=district');
- await page.waitForFunction(()=>window.History2022View?.snapshot()?.year===2026);
+ await page.waitForFunction(()=>window.History2022View?.snapshot()?.contests?.some(c=>c.contest_id==='council:66000:04'));
  await open('council:66000:04');await recount.waitFor();
  assert.equal(await recount.locator('tbody tr').count(),9);
  assert.match(await recount.innerText(),/24,644/);
+ assert.match(await primary.locator('tr').filter({hasText:'谢志忠'}).innerText(),/24,644/);
 });
 
 test('Tainan plains retains combined tables and colors only the documented single-village references',{timeout:90000},async t=>{
