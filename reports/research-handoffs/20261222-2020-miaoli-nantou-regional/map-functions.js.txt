@@ -1,0 +1,29 @@
+
+const central2020Reference = Object.freeze({'10005':264,'10008':237});
+function central2020Plan(registry,s){
+ const a=s.historicalReferenceScope;
+ const pending={status:'boundary_pending',version:null,date:null,files:[]};
+ if(!a||s.year!==2020||s.electionDate!=='2020-01-11'||s.office!=='legislative'||s.ballot!=='regional'||!Object.hasOwn(central2020Reference,s.countyCode)||
+    s.mapRenderable!==false||a.version!=='atlas-108-local-2020'||a.date!=='2019-11-21'||!a.unitCodes||Array.isArray(a.unitCodes)||
+    Object.keys(a.unitCodes).length!==central2020Reference[s.countyCode])return pending;
+ const v=registry.versions?.find(q=>q.version===a.version&&q.date===a.date&&q.status==='historical_reference'&&q.available===true&&q.exactElectionDayBoundary===false);
+ const expected='assets/village-history/2019-11-21/'+s.countyCode+'.json';
+ if(!v||v.countyFiles?.[s.countyCode]!==expected||!/^[0-9a-f]{64}$/.test(v.renderSHA256ByCounty?.[s.countyCode]||''))return pending;
+ return {status:'historical_reference',version:v.version,date:v.date,displayDate:v.displayDate,files:[expected],source:v.source,sha256:v.renderSHA256ByCounty[s.countyCode],attribution:v.attribution,exactElectionDayBoundary:false};
+}
+function central2020Matches(s,features){
+ const out=new Map(),index=new Map(),counts=new Map(),a=s.historicalReferenceScope;
+ if(s.year!==2020||s.electionDate!=='2020-01-11'||s.office!=='legislative'||s.ballot!=='regional'||s.mapRenderable!==false||
+    !Object.hasOwn(central2020Reference,s.countyCode)||a.version!=='atlas-108-local-2020'||a.date!=='2019-11-21'||
+    !a.unitCodes||Array.isArray(a.unitCodes)||Object.keys(a.unitCodes).length!==central2020Reference[s.countyCode])return out;
+ for(const f of features)index.set(f.id,index.has(f.id)?null:f);
+ for(const u of s.units){
+   if(u.unitType!=='village'||!Object.hasOwn(a.unitCodes,u.id))continue;
+   const code=a.unitCodes[u.id],f=index.get(code);
+   if(!f||!(typeof code==='string'&&/^\d{11}$/.test(code)&&code.startsWith(u.townCode))||
+     u.county!==s.county||f.county!==u.county||f.townId!==u.townCode||f.nameOfficial!==u.nameOfficial||!f.d)continue;
+   out.set(u.id,f);counts.set(code,(counts.get(code)||0)+1);
+ }
+ for(const [unit,f] of out)if(counts.get(f.id)!==1)out.delete(unit);
+ return out;
+}
