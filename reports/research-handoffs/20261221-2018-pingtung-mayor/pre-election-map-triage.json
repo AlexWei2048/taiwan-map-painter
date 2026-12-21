@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "status": "pre_election_candidate_held_pending_license_and_geometry",
+  "electionDate": "2018-11-24",
+  "source": "https://raw.githubusercontent.com/ronnywang/segis-village/b16f8539f984b7bfe6447f9793e062fad5af2504/list.json",
+  "catalog": {
+    "id": 124400,
+    "code": "TW-04-301000000A-010001_U01VI-2018M09-TW",
+    "observedApplyTypeId": 0,
+    "officialInterpretation": "not verified for this dataset",
+    "terms": "https://segis.moi.gov.tw/STATCloud/DataUseInfo"
+  },
+  "ballotCodeMatches": {
+    "Pingtung": 463,
+    "HsinchuCounty": 192,
+    "Kinmen": 37
+  },
+  "nameVerification": {
+    "Pingtung": "8 names differ in encoding/variant; primary printed names retained",
+    "HsinchuCounty": "3 variants",
+    "Kinmen": "11 empty original geometry labels; names not verified"
+  },
+  "comparison": {
+    "before": "SEGIS 10709",
+    "after": "MOI derivative 2018-11-30",
+    "crs": "EPSG:3826",
+    "features": [
+      {
+        "village": "排灣村",
+        "code": "10013280005",
+        "preAreaSqM": 88714.6,
+        "postAreaSqM": 87217.44,
+        "intersectSqM": 85600.6,
+        "iou": 0.947628
+      },
+      {
+        "village": "三和村",
+        "code": "10013280006",
+        "preAreaSqM": 15929098.12,
+        "postAreaSqM": 15934227.25,
+        "intersectSqM": 15895504.28,
+        "iou": 0.995471
+      }
+    ],
+    "conclusion": "Geometry not identical; source simplification or actual revision have not been separated. Do not substitute later geometry."
+  },
+  "officialAlternative": "https://maps.nlsc.gov.tw/pro/013_42_layer.html (107年10月 historical map public viewing layer, downloadable redistributable vector not yet obtained)",
+  "pending": [
+    "full topology in Pingtung historical version",
+    "compare names/variants to original printed roster",
+    "confirm official producer/license for exact SEGIS vector or find independent licensed official 107 October vector"
+  ]
+}
