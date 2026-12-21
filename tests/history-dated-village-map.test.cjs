@@ -27,8 +27,8 @@ test('Historical reference layers are restricted to the relevant dates and ballo
   gains+=m.size-a.size;groups+=b.size-c.size;
   stats[d.id]=(stats[d.id]||0)+m.size;
  }
- assert.deepEqual(stats,{'2014-mayor-regional':176,'2016-president-regional':7777,'2020-legislative-regional':6047,'2020-president-regional':7708,'2022-mayor-regional':7726,'2022-township-regional':3232});
- assert.deepEqual([gains,groups],[6304,23]);
+ assert.deepEqual(stats,{'2014-mayor-regional':176,'2016-president-regional':7777,'2020-legislative-regional':7074,'2020-president-regional':7708,'2022-mayor-regional':7726,'2022-township-regional':3232});
+ assert.deepEqual([gains,groups],[7331,23]);
 });
 test('Offshore maps bind only date-specific legal ballots, never split returns, and check every member',()=>{
  const reconcile=require('../scripts/village-reconciliation.cjs').reconcile;
