@@ -2056,13 +2056,14 @@
    const summary=HistoryCore.official2026WinnerNoticeSummary(snapshotData,kind,f.county);
    const notice=summary?.notices.find(n=>n.winners.some(w=>w.contestId===noticeContest?.contest_id));
    const winner=notice?.winners.find(w=>w.contestId===noticeContest?.contest_id);
-   if(winner&&!rows.some(r=>r.tally_basis==='certified_recount')){
+   if(winner){
+    const recounted=rows.some(r=>r.tally_basis==='certified_recount');
     const message=el('historyDialogMessage'),a=document.createElement('a');a.href=notice.pdfUrl+'#page='+winner.page;a.target='_blank';a.rel='noopener noreferrer';const sharedCecDocument=notice.articleUrl.includes('/central/article/');a.textContent=notice.noticePdfUrl&&!sharedCecDocument?'正式当选名单附件':'正式当选公告';
-    message.append(' · 当选人及其得票已经正式公告核对：',a);
+    message.append(recounted?' · 初次当选公告（历史对照）：':' · 当选人及其得票已经正式公告核对：',a);
     if(notice.noticePdfUrl){
      const cover=a.cloneNode();cover.href=notice.noticePdfUrl+'#page='+(sharedCecDocument?winner.page:1);cover.textContent='用印公告';message.append('、',cover);
     }
-    message.append('；其他票数以开票统计为准。');
+    message.append(recounted?'；现行得票以重行审定为准。':'；其他票数以开票统计为准。');
    }
   }
   if(snapshotData?.cycleYears||partialTownship()){

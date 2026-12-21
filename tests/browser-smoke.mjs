@@ -4702,6 +4702,11 @@ test('Official 2026 winner notices identify only their matched geography and pre
  const original=page.locator('#historyDialogMessage a[href*="75e342d7-567e-48b9-bf11-bf9bf690df09.pdf"]');
  await original.waitFor();
  assert.equal(await original.getAttribute('href'),'https://web.cec.gov.tw/api/file/75e342d7-567e-48b9-bf11-bf9bf690df09.pdf#page=2');
+ assert.match(await page.locator('#historyDialogMessage').textContent(),/初次当选公告（历史对照）/);
+ const revised=page.locator('#historyDialogRows');
+ assert.match(await revised.textContent(),/62,786/);
+ assert.doesNotMatch(await revised.textContent(),/63,013/);
+ assert.match(await page.locator('#historyRecountDialog').textContent(),/63,013/);
 });
 
 test('Governor 1994 uses shared map, single legal seat, overview and archive cutoff',async t=>{
