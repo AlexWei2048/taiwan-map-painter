@@ -11,16 +11,16 @@
       "office": "council",
       "ballot": "mountain",
       "expectedVillageCount": null,
-      "sourceUnits": 4490,
-      "individualVillages": 4112,
+      "sourceUnits": 4629,
+      "individualVillages": 4251,
       "combinedUnits": 194,
       "unresolvedUnits": 184,
-      "candidateVoteCells": 18790,
-      "referenceMatched": 4112,
+      "candidateVoteCells": 19132,
+      "referenceMatched": 4231,
       "exactBoundaryCount": 0,
       "independentVerified": 0,
       "crossYearComparable": 0,
-      "officialVillageCodeMissing": 4490,
+      "officialVillageCodeMissing": 4629,
       "explicitStationMappings": 6592,
       "counties": [
         {
@@ -1121,6 +1121,271 @@
               "officialVillageCodeMissing": 2,
               "explicitStationMappings": 3,
               "candidateVoteCells": 2,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            }
+          ]
+        },
+        {
+          "county": "台东县",
+          "countyCode": "10014",
+          "geometryVersion": "nlsc-2026-11-26",
+          "geometryDate": "2026-11-26",
+          "geometryStatus": "current_reference",
+          "towns": [
+            {
+              "townCode": "10014040",
+              "town": "卑南乡",
+              "sourceUnits": 13,
+              "individualVillages": 13,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 12,
+              "officialVillageCodeMissing": 13,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 26,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014130",
+              "town": "延平乡",
+              "sourceUnits": 5,
+              "individualVillages": 5,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 4,
+              "officialVillageCodeMissing": 5,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 10,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014020",
+              "town": "成功镇",
+              "sourceUnits": 8,
+              "individualVillages": 8,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 4,
+              "officialVillageCodeMissing": 8,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 16,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014070",
+              "town": "东河乡",
+              "sourceUnits": 7,
+              "individualVillages": 7,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 6,
+              "officialVillageCodeMissing": 7,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 14,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014080",
+              "town": "长滨乡",
+              "sourceUnits": 6,
+              "individualVillages": 6,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 3,
+              "officialVillageCodeMissing": 6,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 12,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014060",
+              "town": "池上乡",
+              "sourceUnits": 10,
+              "individualVillages": 10,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 8,
+              "officialVillageCodeMissing": 10,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 40,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014120",
+              "town": "海端乡",
+              "sourceUnits": 6,
+              "individualVillages": 6,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 3,
+              "officialVillageCodeMissing": 6,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 24,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014030",
+              "town": "关山镇",
+              "sourceUnits": 7,
+              "individualVillages": 7,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 7,
+              "officialVillageCodeMissing": 7,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 28,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014050",
+              "town": "鹿野乡",
+              "sourceUnits": 7,
+              "individualVillages": 7,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 7,
+              "officialVillageCodeMissing": 7,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 28,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014090",
+              "town": "太麻里乡",
+              "sourceUnits": 9,
+              "individualVillages": 9,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 6,
+              "officialVillageCodeMissing": 9,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 18,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014110",
+              "town": "绿岛乡",
+              "sourceUnits": 3,
+              "individualVillages": 3,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 3,
+              "officialVillageCodeMissing": 3,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 6,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014010",
+              "town": "台东市",
+              "sourceUnits": 38,
+              "individualVillages": 38,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 38,
+              "officialVillageCodeMissing": 38,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 76,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014140",
+              "town": "金峰乡",
+              "sourceUnits": 5,
+              "individualVillages": 5,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 3,
+              "officialVillageCodeMissing": 5,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 10,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014100",
+              "town": "大武乡",
+              "sourceUnits": 5,
+              "individualVillages": 5,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 5,
+              "officialVillageCodeMissing": 5,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 10,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014150",
+              "town": "达仁乡",
+              "sourceUnits": 6,
+              "individualVillages": 6,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 6,
+              "officialVillageCodeMissing": 6,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 12,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014160",
+              "town": "兰屿乡",
+              "sourceUnits": 4,
+              "individualVillages": 4,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 4,
+              "officialVillageCodeMissing": 4,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 12,
               "expectedVillageCount": null,
               "exactBoundaryCount": 0,
               "independentVerification": "pending",
@@ -14542,6 +14807,1914 @@
           "town": "大埔乡",
           "unitId": "2026-11-28:council:10010:07:大埔鄉:茄苳村",
           "name": "茄苳村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "卑南乡",
+          "unitId": "2026-11-28:council:10014:12:卑南鄉:初鹿村",
+          "name": "初鹿村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "卑南乡",
+          "unitId": "2026-11-28:council:10014:12:卑南鄉:利吉村",
+          "name": "利吉村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "卑南乡",
+          "unitId": "2026-11-28:council:10014:12:卑南鄉:利嘉村",
+          "name": "利嘉村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "卑南乡",
+          "unitId": "2026-11-28:council:10014:12:卑南鄉:嘉豐村",
+          "name": "嘉丰村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "卑南乡",
+          "unitId": "2026-11-28:council:10014:12:卑南鄉:太平村",
+          "name": "太平村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "卑南乡",
+          "unitId": "2026-11-28:council:10014:12:卑南鄉:富山村",
+          "name": "富山村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "卑南乡",
+          "unitId": "2026-11-28:council:10014:12:卑南鄉:富源村",
+          "name": "富源村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "卑南乡",
+          "unitId": "2026-11-28:council:10014:12:卑南鄉:明峰村",
+          "name": "明峰村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "卑南乡",
+          "unitId": "2026-11-28:council:10014:12:卑南鄉:東興村",
+          "name": "东兴村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "卑南乡",
+          "unitId": "2026-11-28:council:10014:12:卑南鄉:泰安村",
+          "name": "泰安村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "卑南乡",
+          "unitId": "2026-11-28:council:10014:12:卑南鄉:溫泉村",
+          "name": "温泉村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "卑南乡",
+          "unitId": "2026-11-28:council:10014:12:卑南鄉:美農村",
+          "name": "美农村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "卑南乡",
+          "unitId": "2026-11-28:council:10014:12:卑南鄉:美農村",
+          "name": "美农村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "台东县",
+          "town": "卑南乡",
+          "unitId": "2026-11-28:council:10014:12:卑南鄉:賓朗村",
+          "name": "宾朗村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "延平乡",
+          "unitId": "2026-11-28:council:10014:12:延平鄉:桃源村",
+          "name": "桃源村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "延平乡",
+          "unitId": "2026-11-28:council:10014:12:延平鄉:武陵村",
+          "name": "武陵村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "延平乡",
+          "unitId": "2026-11-28:council:10014:12:延平鄉:永康村",
+          "name": "永康村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "延平乡",
+          "unitId": "2026-11-28:council:10014:12:延平鄉:紅葉村",
+          "name": "红叶村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "延平乡",
+          "unitId": "2026-11-28:council:10014:12:延平鄉:紅葉村",
+          "name": "红叶村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "台东县",
+          "town": "延平乡",
+          "unitId": "2026-11-28:council:10014:12:延平鄉:鸞山村",
+          "name": "鸾山村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "成功镇",
+          "unitId": "2026-11-28:council:10014:12:成功鎮:三仙里",
+          "name": "三仙里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "成功镇",
+          "unitId": "2026-11-28:council:10014:12:成功鎮:三仙里",
+          "name": "三仙里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "台东县",
+          "town": "成功镇",
+          "unitId": "2026-11-28:council:10014:12:成功鎮:三民里",
+          "name": "三民里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "成功镇",
+          "unitId": "2026-11-28:council:10014:12:成功鎮:三民里",
+          "name": "三民里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "台东县",
+          "town": "成功镇",
+          "unitId": "2026-11-28:council:10014:12:成功鎮:信義里",
+          "name": "信义里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "成功镇",
+          "unitId": "2026-11-28:council:10014:12:成功鎮:博愛里",
+          "name": "博爱里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "成功镇",
+          "unitId": "2026-11-28:council:10014:12:成功鎮:博愛里",
+          "name": "博爱里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "台东县",
+          "town": "成功镇",
+          "unitId": "2026-11-28:council:10014:12:成功鎮:和平里",
+          "name": "和平里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "成功镇",
+          "unitId": "2026-11-28:council:10014:12:成功鎮:忠仁里",
+          "name": "忠仁里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "成功镇",
+          "unitId": "2026-11-28:council:10014:12:成功鎮:忠孝里",
+          "name": "忠孝里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "成功镇",
+          "unitId": "2026-11-28:council:10014:12:成功鎮:忠孝里",
+          "name": "忠孝里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "台东县",
+          "town": "成功镇",
+          "unitId": "2026-11-28:council:10014:12:成功鎮:忠智里",
+          "name": "忠智里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "东河乡",
+          "unitId": "2026-11-28:council:10014:12:東河鄉:北源村",
+          "name": "北源村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "东河乡",
+          "unitId": "2026-11-28:council:10014:12:東河鄉:北源村",
+          "name": "北源村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "台东县",
+          "town": "东河乡",
+          "unitId": "2026-11-28:council:10014:12:東河鄉:尚德村",
+          "name": "尚德村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "东河乡",
+          "unitId": "2026-11-28:council:10014:12:東河鄉:東河村",
+          "name": "东河村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "东河乡",
+          "unitId": "2026-11-28:council:10014:12:東河鄉:泰源村",
+          "name": "泰源村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "东河乡",
+          "unitId": "2026-11-28:council:10014:12:東河鄉:興昌村",
+          "name": "兴昌村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "东河乡",
+          "unitId": "2026-11-28:council:10014:12:東河鄉:都蘭村",
+          "name": "都兰村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "东河乡",
+          "unitId": "2026-11-28:council:10014:12:東河鄉:隆昌村",
+          "name": "隆昌村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "长滨乡",
+          "unitId": "2026-11-28:council:10014:12:長濱鄉:三間村",
+          "name": "三间村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "长滨乡",
+          "unitId": "2026-11-28:council:10014:12:長濱鄉:三間村",
+          "name": "三间村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "台东县",
+          "town": "长滨乡",
+          "unitId": "2026-11-28:council:10014:12:長濱鄉:寧埔村",
+          "name": "宁埔村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "长滨乡",
+          "unitId": "2026-11-28:council:10014:12:長濱鄉:忠勇村",
+          "name": "忠勇村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "长滨乡",
+          "unitId": "2026-11-28:council:10014:12:長濱鄉:樟原村",
+          "name": "樟原村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "长滨乡",
+          "unitId": "2026-11-28:council:10014:12:長濱鄉:樟原村",
+          "name": "樟原村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "台东县",
+          "town": "长滨乡",
+          "unitId": "2026-11-28:council:10014:12:長濱鄉:竹湖村",
+          "name": "竹湖村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "长滨乡",
+          "unitId": "2026-11-28:council:10014:12:長濱鄉:竹湖村",
+          "name": "竹湖村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "台东县",
+          "town": "长滨乡",
+          "unitId": "2026-11-28:council:10014:12:長濱鄉:長濱村",
+          "name": "长滨村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "池上乡",
+          "unitId": "2026-11-28:council:10014:13:池上鄉:大坡村",
+          "name": "大坡村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "池上乡",
+          "unitId": "2026-11-28:council:10014:13:池上鄉:大坡村",
+          "name": "大坡村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "台东县",
+          "town": "池上乡",
+          "unitId": "2026-11-28:council:10014:13:池上鄉:大埔村",
+          "name": "大埔村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "池上乡",
+          "unitId": "2026-11-28:council:10014:13:池上鄉:富興村",
+          "name": "富兴村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "池上乡",
+          "unitId": "2026-11-28:council:10014:13:池上鄉:慶豐村",
+          "name": "庆丰村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "池上乡",
+          "unitId": "2026-11-28:council:10014:13:池上鄉:慶豐村",
+          "name": "庆丰村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "台东县",
+          "town": "池上乡",
+          "unitId": "2026-11-28:council:10014:13:池上鄉:振興村",
+          "name": "振兴村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "池上乡",
+          "unitId": "2026-11-28:council:10014:13:池上鄉:新興村",
+          "name": "新兴村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "池上乡",
+          "unitId": "2026-11-28:council:10014:13:池上鄉:福原村",
+          "name": "福原村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "池上乡",
+          "unitId": "2026-11-28:council:10014:13:池上鄉:福文村",
+          "name": "福文村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "池上乡",
+          "unitId": "2026-11-28:council:10014:13:池上鄉:萬安村",
+          "name": "万安村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "池上乡",
+          "unitId": "2026-11-28:council:10014:13:池上鄉:錦園村",
+          "name": "锦园村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "海端乡",
+          "unitId": "2026-11-28:council:10014:13:海端鄉:利稻村",
+          "name": "利稻村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "海端乡",
+          "unitId": "2026-11-28:council:10014:13:海端鄉:利稻村",
+          "name": "利稻村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "台东县",
+          "town": "海端乡",
+          "unitId": "2026-11-28:council:10014:13:海端鄉:加拿村",
+          "name": "加拿村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "海端乡",
+          "unitId": "2026-11-28:council:10014:13:海端鄉:加拿村",
+          "name": "加拿村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "台东县",
+          "town": "海端乡",
+          "unitId": "2026-11-28:council:10014:13:海端鄉:崁頂村",
+          "name": "崁顶村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "海端乡",
+          "unitId": "2026-11-28:council:10014:13:海端鄉:廣原村",
+          "name": "广原村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "海端乡",
+          "unitId": "2026-11-28:council:10014:13:海端鄉:海端村",
+          "name": "海端村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "海端乡",
+          "unitId": "2026-11-28:council:10014:13:海端鄉:霧鹿村",
+          "name": "雾鹿村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "海端乡",
+          "unitId": "2026-11-28:council:10014:13:海端鄉:霧鹿村",
+          "name": "雾鹿村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "台东县",
+          "town": "关山镇",
+          "unitId": "2026-11-28:council:10014:13:關山鎮:中福里",
+          "name": "中福里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "关山镇",
+          "unitId": "2026-11-28:council:10014:13:關山鎮:德高里",
+          "name": "德高里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "关山镇",
+          "unitId": "2026-11-28:council:10014:13:關山鎮:新福里",
+          "name": "新福里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "关山镇",
+          "unitId": "2026-11-28:council:10014:13:關山鎮:月眉里",
+          "name": "月眉里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "关山镇",
+          "unitId": "2026-11-28:council:10014:13:關山鎮:豐泉里",
+          "name": "丰泉里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "关山镇",
+          "unitId": "2026-11-28:council:10014:13:關山鎮:里壠里",
+          "name": "里垅里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "关山镇",
+          "unitId": "2026-11-28:council:10014:13:關山鎮:電光里",
+          "name": "电光里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "鹿野乡",
+          "unitId": "2026-11-28:council:10014:13:鹿野鄉:永安村",
+          "name": "永安村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "鹿野乡",
+          "unitId": "2026-11-28:council:10014:13:鹿野鄉:瑞和村",
+          "name": "瑞和村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "鹿野乡",
+          "unitId": "2026-11-28:council:10014:13:鹿野鄉:瑞源村",
+          "name": "瑞源村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "鹿野乡",
+          "unitId": "2026-11-28:council:10014:13:鹿野鄉:瑞豐村",
+          "name": "瑞丰村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "鹿野乡",
+          "unitId": "2026-11-28:council:10014:13:鹿野鄉:瑞隆村",
+          "name": "瑞隆村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "鹿野乡",
+          "unitId": "2026-11-28:council:10014:13:鹿野鄉:鹿野村",
+          "name": "鹿野村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "鹿野乡",
+          "unitId": "2026-11-28:council:10014:13:鹿野鄉:龍田村",
+          "name": "龙田村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "太麻里乡",
+          "unitId": "2026-11-28:council:10014:14:太麻里鄉:三和村",
+          "name": "三和村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "太麻里乡",
+          "unitId": "2026-11-28:council:10014:14:太麻里鄉:三和村",
+          "name": "三和村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "台东县",
+          "town": "太麻里乡",
+          "unitId": "2026-11-28:council:10014:14:太麻里鄉:北里村",
+          "name": "北里村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "太麻里乡",
+          "unitId": "2026-11-28:council:10014:14:太麻里鄉:北里村",
+          "name": "北里村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "台东县",
+          "town": "太麻里乡",
+          "unitId": "2026-11-28:council:10014:14:太麻里鄉:多良村",
+          "name": "多良村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "太麻里乡",
+          "unitId": "2026-11-28:council:10014:14:太麻里鄉:大王村",
+          "name": "大王村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "太麻里乡",
+          "unitId": "2026-11-28:council:10014:14:太麻里鄉:泰和村",
+          "name": "泰和村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "太麻里乡",
+          "unitId": "2026-11-28:council:10014:14:太麻里鄉:美和村",
+          "name": "美和村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "太麻里乡",
+          "unitId": "2026-11-28:council:10014:14:太麻里鄉:華源村",
+          "name": "华源村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "太麻里乡",
+          "unitId": "2026-11-28:council:10014:14:太麻里鄉:華源村",
+          "name": "华源村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "台东县",
+          "town": "太麻里乡",
+          "unitId": "2026-11-28:council:10014:14:太麻里鄉:金崙村",
+          "name": "金仑村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "太麻里乡",
+          "unitId": "2026-11-28:council:10014:14:太麻里鄉:香蘭村",
+          "name": "香兰村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "绿岛乡",
+          "unitId": "2026-11-28:council:10014:14:綠島鄉:中寮村",
+          "name": "中寮村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "绿岛乡",
+          "unitId": "2026-11-28:council:10014:14:綠島鄉:公舘村",
+          "name": "公馆村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "绿岛乡",
+          "unitId": "2026-11-28:council:10014:14:綠島鄉:南寮村",
+          "name": "南寮村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:14:臺東市:中山里",
+          "name": "中山里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:14:臺東市:中心里",
+          "name": "中心里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:14:臺東市:中正里",
+          "name": "中正里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:14:臺東市:中華里",
+          "name": "中华里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:14:臺東市:仁和里",
+          "name": "仁和里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:14:臺東市:光明里",
+          "name": "光明里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:14:臺東市:卑南里",
+          "name": "卑南里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:14:臺東市:南榮里",
+          "name": "南荣里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:14:臺東市:南王里",
+          "name": "南王里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:14:臺東市:富岡里",
+          "name": "富冈里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:14:臺東市:寶桑里",
+          "name": "宝桑里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:14:臺東市:岩灣里",
+          "name": "岩湾里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:14:臺東市:康樂里",
+          "name": "康乐里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:14:臺東市:建和里",
+          "name": "建和里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:14:臺東市:建國里",
+          "name": "建国里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:14:臺東市:建興里",
+          "name": "建兴里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:14:臺東市:建農里",
+          "name": "建农里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:14:臺東市:成功里",
+          "name": "成功里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:14:臺東市:文化里",
+          "name": "文化里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:14:臺東市:新園里",
+          "name": "新园里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:14:臺東市:新生里",
+          "name": "新生里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:14:臺東市:新興里",
+          "name": "新兴里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:14:臺東市:東海里",
+          "name": "东海里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:14:臺東市:民族里",
+          "name": "民族里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:14:臺東市:民生里",
+          "name": "民生里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:14:臺東市:永樂里",
+          "name": "永乐里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:14:臺東市:知本里",
+          "name": "知本里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:14:臺東市:自強里",
+          "name": "自强里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:14:臺東市:豐原里",
+          "name": "丰原里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:14:臺東市:豐安里",
+          "name": "丰安里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:14:臺東市:豐年里",
+          "name": "丰年里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:14:臺東市:豐榮里",
+          "name": "丰荣里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:14:臺東市:豐樂里",
+          "name": "丰乐里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:14:臺東市:豐田里",
+          "name": "丰田里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:14:臺東市:豐盛里",
+          "name": "丰盛里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:14:臺東市:豐谷里",
+          "name": "丰谷里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:14:臺東市:豐里里",
+          "name": "丰里里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:14:臺東市:馬蘭里",
+          "name": "马兰里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "金峰乡",
+          "unitId": "2026-11-28:council:10014:14:金峰鄉:嘉蘭村",
+          "name": "嘉兰村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "金峰乡",
+          "unitId": "2026-11-28:council:10014:14:金峰鄉:嘉蘭村",
+          "name": "嘉兰村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "台东县",
+          "town": "金峰乡",
+          "unitId": "2026-11-28:council:10014:14:金峰鄉:新興村",
+          "name": "新兴村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "金峰乡",
+          "unitId": "2026-11-28:council:10014:14:金峰鄉:新興村",
+          "name": "新兴村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "台东县",
+          "town": "金峰乡",
+          "unitId": "2026-11-28:council:10014:14:金峰鄉:正興村",
+          "name": "正兴村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "金峰乡",
+          "unitId": "2026-11-28:council:10014:14:金峰鄉:歷坵村",
+          "name": "历坵村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "金峰乡",
+          "unitId": "2026-11-28:council:10014:14:金峰鄉:賓茂村",
+          "name": "宾茂村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "大武乡",
+          "unitId": "2026-11-28:council:10014:15:大武鄉:南興村",
+          "name": "南兴村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "大武乡",
+          "unitId": "2026-11-28:council:10014:15:大武鄉:大武村",
+          "name": "大武村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "大武乡",
+          "unitId": "2026-11-28:council:10014:15:大武鄉:大竹村",
+          "name": "大竹村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "大武乡",
+          "unitId": "2026-11-28:council:10014:15:大武鄉:大鳥村",
+          "name": "大鸟村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "大武乡",
+          "unitId": "2026-11-28:council:10014:15:大武鄉:尚武村",
+          "name": "尚武村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "达仁乡",
+          "unitId": "2026-11-28:council:10014:15:達仁鄉:南田村",
+          "name": "南田村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "达仁乡",
+          "unitId": "2026-11-28:council:10014:15:達仁鄉:台坂村",
+          "name": "台坂村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "达仁乡",
+          "unitId": "2026-11-28:council:10014:15:達仁鄉:土坂村",
+          "name": "土坂村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "达仁乡",
+          "unitId": "2026-11-28:council:10014:15:達仁鄉:安朔村",
+          "name": "安朔村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "达仁乡",
+          "unitId": "2026-11-28:council:10014:15:達仁鄉:新化村",
+          "name": "新化村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "达仁乡",
+          "unitId": "2026-11-28:council:10014:15:達仁鄉:森永村",
+          "name": "森永村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "兰屿乡",
+          "unitId": "2026-11-28:council:10014:16:蘭嶼鄉:朗島村",
+          "name": "朗岛村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "兰屿乡",
+          "unitId": "2026-11-28:council:10014:16:蘭嶼鄉:東清村",
+          "name": "东清村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "兰屿乡",
+          "unitId": "2026-11-28:council:10014:16:蘭嶼鄉:椰油村",
+          "name": "椰油村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "兰屿乡",
+          "unitId": "2026-11-28:council:10014:16:蘭嶼鄉:紅頭村",
+          "name": "红头村",
           "sourceCode": null,
           "unitType": "village",
           "fields": [
@@ -62771,7 +64944,7 @@
           "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
         }
       ],
-      "referenceMatchRate": 0.9158129175946548,
+      "referenceMatchRate": 0.9140203067617196,
       "boundaryCompleteness": null,
       "dataCompleteness": null,
       "independentStatus": "source_and_parent_reconciled; independent review pending"
@@ -62782,16 +64955,16 @@
       "office": "council",
       "ballot": "plains",
       "expectedVillageCount": null,
-      "sourceUnits": 4393,
-      "individualVillages": 4088,
+      "sourceUnits": 4532,
+      "individualVillages": 4227,
       "combinedUnits": 200,
       "unresolvedUnits": 105,
-      "candidateVoteCells": 16666,
-      "referenceMatched": 4088,
+      "candidateVoteCells": 17123,
+      "referenceMatched": 4207,
       "exactBoundaryCount": 0,
       "independentVerified": 0,
       "crossYearComparable": 0,
-      "officialVillageCodeMissing": 4393,
+      "officialVillageCodeMissing": 4532,
       "explicitStationMappings": 6505,
       "counties": [
         {
@@ -63669,6 +65842,271 @@
               "officialVillageCodeMissing": 15,
               "explicitStationMappings": 19,
               "candidateVoteCells": 30,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            }
+          ]
+        },
+        {
+          "county": "台东县",
+          "countyCode": "10014",
+          "geometryVersion": "nlsc-2026-11-26",
+          "geometryDate": "2026-11-26",
+          "geometryStatus": "current_reference",
+          "towns": [
+            {
+              "townCode": "10014010",
+              "town": "台东市",
+              "sourceUnits": 38,
+              "individualVillages": 38,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 38,
+              "officialVillageCodeMissing": 38,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 266,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014040",
+              "town": "卑南乡",
+              "sourceUnits": 13,
+              "individualVillages": 13,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 12,
+              "officialVillageCodeMissing": 13,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 26,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014160",
+              "town": "兰屿乡",
+              "sourceUnits": 4,
+              "individualVillages": 4,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 4,
+              "officialVillageCodeMissing": 4,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 8,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014100",
+              "town": "大武乡",
+              "sourceUnits": 5,
+              "individualVillages": 5,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 5,
+              "officialVillageCodeMissing": 5,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 10,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014090",
+              "town": "太麻里乡",
+              "sourceUnits": 9,
+              "individualVillages": 9,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 6,
+              "officialVillageCodeMissing": 9,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 18,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014150",
+              "town": "达仁乡",
+              "sourceUnits": 6,
+              "individualVillages": 6,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 6,
+              "officialVillageCodeMissing": 6,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 12,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014140",
+              "town": "金峰乡",
+              "sourceUnits": 5,
+              "individualVillages": 5,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 3,
+              "officialVillageCodeMissing": 5,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 10,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014130",
+              "town": "延平乡",
+              "sourceUnits": 5,
+              "individualVillages": 5,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 4,
+              "officialVillageCodeMissing": 5,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 5,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014060",
+              "town": "池上乡",
+              "sourceUnits": 10,
+              "individualVillages": 10,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 8,
+              "officialVillageCodeMissing": 10,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 10,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014120",
+              "town": "海端乡",
+              "sourceUnits": 6,
+              "individualVillages": 6,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 3,
+              "officialVillageCodeMissing": 6,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 6,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014030",
+              "town": "关山镇",
+              "sourceUnits": 7,
+              "individualVillages": 7,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 7,
+              "officialVillageCodeMissing": 7,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 7,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014050",
+              "town": "鹿野乡",
+              "sourceUnits": 7,
+              "individualVillages": 7,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 7,
+              "officialVillageCodeMissing": 7,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 7,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014020",
+              "town": "成功镇",
+              "sourceUnits": 8,
+              "individualVillages": 8,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 4,
+              "officialVillageCodeMissing": 8,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 24,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014070",
+              "town": "东河乡",
+              "sourceUnits": 7,
+              "individualVillages": 7,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 6,
+              "officialVillageCodeMissing": 7,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 21,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014110",
+              "town": "绿岛乡",
+              "sourceUnits": 3,
+              "individualVillages": 3,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 3,
+              "officialVillageCodeMissing": 3,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 9,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014080",
+              "town": "长滨乡",
+              "sourceUnits": 6,
+              "individualVillages": 6,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 3,
+              "officialVillageCodeMissing": 6,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 18,
               "expectedVillageCount": null,
               "exactBoundaryCount": 0,
               "independentVerification": "pending",
@@ -74923,6 +77361,1914 @@
           "town": "仁爱乡",
           "unitId": "2026-11-28:council:10008:06:仁愛鄉:德鹿谷村",
           "name": "德鹿谷村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:07:臺東市:中山里",
+          "name": "中山里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:07:臺東市:中心里",
+          "name": "中心里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:07:臺東市:中正里",
+          "name": "中正里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:07:臺東市:中華里",
+          "name": "中华里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:07:臺東市:仁和里",
+          "name": "仁和里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:07:臺東市:光明里",
+          "name": "光明里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:07:臺東市:卑南里",
+          "name": "卑南里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:07:臺東市:南榮里",
+          "name": "南荣里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:07:臺東市:南王里",
+          "name": "南王里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:07:臺東市:富岡里",
+          "name": "富冈里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:07:臺東市:寶桑里",
+          "name": "宝桑里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:07:臺東市:岩灣里",
+          "name": "岩湾里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:07:臺東市:康樂里",
+          "name": "康乐里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:07:臺東市:建和里",
+          "name": "建和里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:07:臺東市:建國里",
+          "name": "建国里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:07:臺東市:建興里",
+          "name": "建兴里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:07:臺東市:建農里",
+          "name": "建农里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:07:臺東市:成功里",
+          "name": "成功里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:07:臺東市:文化里",
+          "name": "文化里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:07:臺東市:新園里",
+          "name": "新园里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:07:臺東市:新生里",
+          "name": "新生里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:07:臺東市:新興里",
+          "name": "新兴里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:07:臺東市:東海里",
+          "name": "东海里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:07:臺東市:民族里",
+          "name": "民族里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:07:臺東市:民生里",
+          "name": "民生里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:07:臺東市:永樂里",
+          "name": "永乐里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:07:臺東市:知本里",
+          "name": "知本里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:07:臺東市:自強里",
+          "name": "自强里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:07:臺東市:豐原里",
+          "name": "丰原里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:07:臺東市:豐安里",
+          "name": "丰安里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:07:臺東市:豐年里",
+          "name": "丰年里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:07:臺東市:豐榮里",
+          "name": "丰荣里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:07:臺東市:豐樂里",
+          "name": "丰乐里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:07:臺東市:豐田里",
+          "name": "丰田里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:07:臺東市:豐盛里",
+          "name": "丰盛里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:07:臺東市:豐谷里",
+          "name": "丰谷里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:07:臺東市:豐里里",
+          "name": "丰里里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "台东市",
+          "unitId": "2026-11-28:council:10014:07:臺東市:馬蘭里",
+          "name": "马兰里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "卑南乡",
+          "unitId": "2026-11-28:council:10014:08:卑南鄉:初鹿村",
+          "name": "初鹿村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "卑南乡",
+          "unitId": "2026-11-28:council:10014:08:卑南鄉:利吉村",
+          "name": "利吉村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "卑南乡",
+          "unitId": "2026-11-28:council:10014:08:卑南鄉:利嘉村",
+          "name": "利嘉村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "卑南乡",
+          "unitId": "2026-11-28:council:10014:08:卑南鄉:嘉豐村",
+          "name": "嘉丰村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "卑南乡",
+          "unitId": "2026-11-28:council:10014:08:卑南鄉:太平村",
+          "name": "太平村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "卑南乡",
+          "unitId": "2026-11-28:council:10014:08:卑南鄉:富山村",
+          "name": "富山村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "卑南乡",
+          "unitId": "2026-11-28:council:10014:08:卑南鄉:富源村",
+          "name": "富源村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "卑南乡",
+          "unitId": "2026-11-28:council:10014:08:卑南鄉:明峰村",
+          "name": "明峰村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "卑南乡",
+          "unitId": "2026-11-28:council:10014:08:卑南鄉:東興村",
+          "name": "东兴村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "卑南乡",
+          "unitId": "2026-11-28:council:10014:08:卑南鄉:泰安村",
+          "name": "泰安村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "卑南乡",
+          "unitId": "2026-11-28:council:10014:08:卑南鄉:溫泉村",
+          "name": "温泉村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "卑南乡",
+          "unitId": "2026-11-28:council:10014:08:卑南鄉:美農村",
+          "name": "美农村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "卑南乡",
+          "unitId": "2026-11-28:council:10014:08:卑南鄉:美農村",
+          "name": "美农村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "台东县",
+          "town": "卑南乡",
+          "unitId": "2026-11-28:council:10014:08:卑南鄉:賓朗村",
+          "name": "宾朗村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "兰屿乡",
+          "unitId": "2026-11-28:council:10014:08:蘭嶼鄉:朗島村",
+          "name": "朗岛村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "兰屿乡",
+          "unitId": "2026-11-28:council:10014:08:蘭嶼鄉:東清村",
+          "name": "东清村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "兰屿乡",
+          "unitId": "2026-11-28:council:10014:08:蘭嶼鄉:椰油村",
+          "name": "椰油村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "兰屿乡",
+          "unitId": "2026-11-28:council:10014:08:蘭嶼鄉:紅頭村",
+          "name": "红头村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "大武乡",
+          "unitId": "2026-11-28:council:10014:09:大武鄉:南興村",
+          "name": "南兴村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "大武乡",
+          "unitId": "2026-11-28:council:10014:09:大武鄉:大武村",
+          "name": "大武村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "大武乡",
+          "unitId": "2026-11-28:council:10014:09:大武鄉:大竹村",
+          "name": "大竹村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "大武乡",
+          "unitId": "2026-11-28:council:10014:09:大武鄉:大鳥村",
+          "name": "大鸟村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "大武乡",
+          "unitId": "2026-11-28:council:10014:09:大武鄉:尚武村",
+          "name": "尚武村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "太麻里乡",
+          "unitId": "2026-11-28:council:10014:09:太麻里鄉:三和村",
+          "name": "三和村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "太麻里乡",
+          "unitId": "2026-11-28:council:10014:09:太麻里鄉:三和村",
+          "name": "三和村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "台东县",
+          "town": "太麻里乡",
+          "unitId": "2026-11-28:council:10014:09:太麻里鄉:北里村",
+          "name": "北里村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "太麻里乡",
+          "unitId": "2026-11-28:council:10014:09:太麻里鄉:北里村",
+          "name": "北里村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "台东县",
+          "town": "太麻里乡",
+          "unitId": "2026-11-28:council:10014:09:太麻里鄉:多良村",
+          "name": "多良村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "太麻里乡",
+          "unitId": "2026-11-28:council:10014:09:太麻里鄉:大王村",
+          "name": "大王村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "太麻里乡",
+          "unitId": "2026-11-28:council:10014:09:太麻里鄉:泰和村",
+          "name": "泰和村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "太麻里乡",
+          "unitId": "2026-11-28:council:10014:09:太麻里鄉:美和村",
+          "name": "美和村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "太麻里乡",
+          "unitId": "2026-11-28:council:10014:09:太麻里鄉:華源村",
+          "name": "华源村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "太麻里乡",
+          "unitId": "2026-11-28:council:10014:09:太麻里鄉:華源村",
+          "name": "华源村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "台东县",
+          "town": "太麻里乡",
+          "unitId": "2026-11-28:council:10014:09:太麻里鄉:金崙村",
+          "name": "金仑村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "太麻里乡",
+          "unitId": "2026-11-28:council:10014:09:太麻里鄉:香蘭村",
+          "name": "香兰村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "达仁乡",
+          "unitId": "2026-11-28:council:10014:09:達仁鄉:南田村",
+          "name": "南田村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "达仁乡",
+          "unitId": "2026-11-28:council:10014:09:達仁鄉:台坂村",
+          "name": "台坂村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "达仁乡",
+          "unitId": "2026-11-28:council:10014:09:達仁鄉:土坂村",
+          "name": "土坂村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "达仁乡",
+          "unitId": "2026-11-28:council:10014:09:達仁鄉:安朔村",
+          "name": "安朔村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "达仁乡",
+          "unitId": "2026-11-28:council:10014:09:達仁鄉:新化村",
+          "name": "新化村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "达仁乡",
+          "unitId": "2026-11-28:council:10014:09:達仁鄉:森永村",
+          "name": "森永村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "金峰乡",
+          "unitId": "2026-11-28:council:10014:09:金峰鄉:嘉蘭村",
+          "name": "嘉兰村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "金峰乡",
+          "unitId": "2026-11-28:council:10014:09:金峰鄉:嘉蘭村",
+          "name": "嘉兰村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "台东县",
+          "town": "金峰乡",
+          "unitId": "2026-11-28:council:10014:09:金峰鄉:新興村",
+          "name": "新兴村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "金峰乡",
+          "unitId": "2026-11-28:council:10014:09:金峰鄉:新興村",
+          "name": "新兴村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "台东县",
+          "town": "金峰乡",
+          "unitId": "2026-11-28:council:10014:09:金峰鄉:正興村",
+          "name": "正兴村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "金峰乡",
+          "unitId": "2026-11-28:council:10014:09:金峰鄉:歷坵村",
+          "name": "历坵村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "金峰乡",
+          "unitId": "2026-11-28:council:10014:09:金峰鄉:賓茂村",
+          "name": "宾茂村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "延平乡",
+          "unitId": "2026-11-28:council:10014:10:延平鄉:桃源村",
+          "name": "桃源村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "延平乡",
+          "unitId": "2026-11-28:council:10014:10:延平鄉:武陵村",
+          "name": "武陵村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "延平乡",
+          "unitId": "2026-11-28:council:10014:10:延平鄉:永康村",
+          "name": "永康村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "延平乡",
+          "unitId": "2026-11-28:council:10014:10:延平鄉:紅葉村",
+          "name": "红叶村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "延平乡",
+          "unitId": "2026-11-28:council:10014:10:延平鄉:紅葉村",
+          "name": "红叶村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "台东县",
+          "town": "延平乡",
+          "unitId": "2026-11-28:council:10014:10:延平鄉:鸞山村",
+          "name": "鸾山村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "池上乡",
+          "unitId": "2026-11-28:council:10014:10:池上鄉:大坡村",
+          "name": "大坡村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "池上乡",
+          "unitId": "2026-11-28:council:10014:10:池上鄉:大坡村",
+          "name": "大坡村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "台东县",
+          "town": "池上乡",
+          "unitId": "2026-11-28:council:10014:10:池上鄉:大埔村",
+          "name": "大埔村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "池上乡",
+          "unitId": "2026-11-28:council:10014:10:池上鄉:富興村",
+          "name": "富兴村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "池上乡",
+          "unitId": "2026-11-28:council:10014:10:池上鄉:慶豐村",
+          "name": "庆丰村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "池上乡",
+          "unitId": "2026-11-28:council:10014:10:池上鄉:慶豐村",
+          "name": "庆丰村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "台东县",
+          "town": "池上乡",
+          "unitId": "2026-11-28:council:10014:10:池上鄉:振興村",
+          "name": "振兴村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "池上乡",
+          "unitId": "2026-11-28:council:10014:10:池上鄉:新興村",
+          "name": "新兴村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "池上乡",
+          "unitId": "2026-11-28:council:10014:10:池上鄉:福原村",
+          "name": "福原村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "池上乡",
+          "unitId": "2026-11-28:council:10014:10:池上鄉:福文村",
+          "name": "福文村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "池上乡",
+          "unitId": "2026-11-28:council:10014:10:池上鄉:萬安村",
+          "name": "万安村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "池上乡",
+          "unitId": "2026-11-28:council:10014:10:池上鄉:錦園村",
+          "name": "锦园村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "海端乡",
+          "unitId": "2026-11-28:council:10014:10:海端鄉:利稻村",
+          "name": "利稻村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "海端乡",
+          "unitId": "2026-11-28:council:10014:10:海端鄉:利稻村",
+          "name": "利稻村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "台东县",
+          "town": "海端乡",
+          "unitId": "2026-11-28:council:10014:10:海端鄉:加拿村",
+          "name": "加拿村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "海端乡",
+          "unitId": "2026-11-28:council:10014:10:海端鄉:加拿村",
+          "name": "加拿村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "台东县",
+          "town": "海端乡",
+          "unitId": "2026-11-28:council:10014:10:海端鄉:崁頂村",
+          "name": "崁顶村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "海端乡",
+          "unitId": "2026-11-28:council:10014:10:海端鄉:廣原村",
+          "name": "广原村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "海端乡",
+          "unitId": "2026-11-28:council:10014:10:海端鄉:海端村",
+          "name": "海端村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "海端乡",
+          "unitId": "2026-11-28:council:10014:10:海端鄉:霧鹿村",
+          "name": "雾鹿村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "海端乡",
+          "unitId": "2026-11-28:council:10014:10:海端鄉:霧鹿村",
+          "name": "雾鹿村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "台东县",
+          "town": "关山镇",
+          "unitId": "2026-11-28:council:10014:10:關山鎮:中福里",
+          "name": "中福里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "关山镇",
+          "unitId": "2026-11-28:council:10014:10:關山鎮:德高里",
+          "name": "德高里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "关山镇",
+          "unitId": "2026-11-28:council:10014:10:關山鎮:新福里",
+          "name": "新福里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "关山镇",
+          "unitId": "2026-11-28:council:10014:10:關山鎮:月眉里",
+          "name": "月眉里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "关山镇",
+          "unitId": "2026-11-28:council:10014:10:關山鎮:豐泉里",
+          "name": "丰泉里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "关山镇",
+          "unitId": "2026-11-28:council:10014:10:關山鎮:里壠里",
+          "name": "里垅里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "关山镇",
+          "unitId": "2026-11-28:council:10014:10:關山鎮:電光里",
+          "name": "电光里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "鹿野乡",
+          "unitId": "2026-11-28:council:10014:10:鹿野鄉:永安村",
+          "name": "永安村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "鹿野乡",
+          "unitId": "2026-11-28:council:10014:10:鹿野鄉:瑞和村",
+          "name": "瑞和村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "鹿野乡",
+          "unitId": "2026-11-28:council:10014:10:鹿野鄉:瑞源村",
+          "name": "瑞源村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "鹿野乡",
+          "unitId": "2026-11-28:council:10014:10:鹿野鄉:瑞豐村",
+          "name": "瑞丰村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "鹿野乡",
+          "unitId": "2026-11-28:council:10014:10:鹿野鄉:瑞隆村",
+          "name": "瑞隆村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "鹿野乡",
+          "unitId": "2026-11-28:council:10014:10:鹿野鄉:鹿野村",
+          "name": "鹿野村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "鹿野乡",
+          "unitId": "2026-11-28:council:10014:10:鹿野鄉:龍田村",
+          "name": "龙田村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "成功镇",
+          "unitId": "2026-11-28:council:10014:11:成功鎮:三仙里",
+          "name": "三仙里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "成功镇",
+          "unitId": "2026-11-28:council:10014:11:成功鎮:三仙里",
+          "name": "三仙里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "台东县",
+          "town": "成功镇",
+          "unitId": "2026-11-28:council:10014:11:成功鎮:三民里",
+          "name": "三民里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "成功镇",
+          "unitId": "2026-11-28:council:10014:11:成功鎮:三民里",
+          "name": "三民里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "台东县",
+          "town": "成功镇",
+          "unitId": "2026-11-28:council:10014:11:成功鎮:信義里",
+          "name": "信义里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "成功镇",
+          "unitId": "2026-11-28:council:10014:11:成功鎮:博愛里",
+          "name": "博爱里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "成功镇",
+          "unitId": "2026-11-28:council:10014:11:成功鎮:博愛里",
+          "name": "博爱里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "台东县",
+          "town": "成功镇",
+          "unitId": "2026-11-28:council:10014:11:成功鎮:和平里",
+          "name": "和平里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "成功镇",
+          "unitId": "2026-11-28:council:10014:11:成功鎮:忠仁里",
+          "name": "忠仁里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "成功镇",
+          "unitId": "2026-11-28:council:10014:11:成功鎮:忠孝里",
+          "name": "忠孝里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "成功镇",
+          "unitId": "2026-11-28:council:10014:11:成功鎮:忠孝里",
+          "name": "忠孝里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "台东县",
+          "town": "成功镇",
+          "unitId": "2026-11-28:council:10014:11:成功鎮:忠智里",
+          "name": "忠智里",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "东河乡",
+          "unitId": "2026-11-28:council:10014:11:東河鄉:北源村",
+          "name": "北源村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "东河乡",
+          "unitId": "2026-11-28:council:10014:11:東河鄉:北源村",
+          "name": "北源村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "台东县",
+          "town": "东河乡",
+          "unitId": "2026-11-28:council:10014:11:東河鄉:尚德村",
+          "name": "尚德村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "东河乡",
+          "unitId": "2026-11-28:council:10014:11:東河鄉:東河村",
+          "name": "东河村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "东河乡",
+          "unitId": "2026-11-28:council:10014:11:東河鄉:泰源村",
+          "name": "泰源村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "东河乡",
+          "unitId": "2026-11-28:council:10014:11:東河鄉:興昌村",
+          "name": "兴昌村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "东河乡",
+          "unitId": "2026-11-28:council:10014:11:東河鄉:都蘭村",
+          "name": "都兰村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "东河乡",
+          "unitId": "2026-11-28:council:10014:11:東河鄉:隆昌村",
+          "name": "隆昌村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "绿岛乡",
+          "unitId": "2026-11-28:council:10014:11:綠島鄉:中寮村",
+          "name": "中寮村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "绿岛乡",
+          "unitId": "2026-11-28:council:10014:11:綠島鄉:公舘村",
+          "name": "公馆村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "绿岛乡",
+          "unitId": "2026-11-28:council:10014:11:綠島鄉:南寮村",
+          "name": "南寮村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "长滨乡",
+          "unitId": "2026-11-28:council:10014:11:長濱鄉:三間村",
+          "name": "三间村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "长滨乡",
+          "unitId": "2026-11-28:council:10014:11:長濱鄉:三間村",
+          "name": "三间村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "台东县",
+          "town": "长滨乡",
+          "unitId": "2026-11-28:council:10014:11:長濱鄉:寧埔村",
+          "name": "宁埔村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "长滨乡",
+          "unitId": "2026-11-28:council:10014:11:長濱鄉:忠勇村",
+          "name": "忠勇村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "长滨乡",
+          "unitId": "2026-11-28:council:10014:11:長濱鄉:樟原村",
+          "name": "樟原村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "长滨乡",
+          "unitId": "2026-11-28:council:10014:11:長濱鄉:樟原村",
+          "name": "樟原村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "台东县",
+          "town": "长滨乡",
+          "unitId": "2026-11-28:council:10014:11:長濱鄉:竹湖村",
+          "name": "竹湖村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "台东县",
+          "town": "长滨乡",
+          "unitId": "2026-11-28:council:10014:11:長濱鄉:竹湖村",
+          "name": "竹湖村",
+          "sourceCode": null,
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "台东县",
+          "town": "长滨乡",
+          "unitId": "2026-11-28:council:10014:11:長濱鄉:長濱村",
+          "name": "长滨村",
           "sourceCode": null,
           "unitType": "village",
           "fields": [
@@ -123210,7 +127556,7 @@
           "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
         }
       ],
-      "referenceMatchRate": 0.9305713635328933,
+      "referenceMatchRate": 0.9282877316857899,
       "boundaryCompleteness": null,
       "dataCompleteness": null,
       "independentStatus": "source_and_parent_reconciled; independent review pending"
@@ -453026,7 +457372,8 @@
         "zero": 0,
         "combined": 0,
         "noPriorPartial": 139,
-        "samePriorPartial": 0
+        "samePriorPartial": 0,
+        "adoptedIntoVillage": 139
       },
       "10014:mountain": {
         "file": "assets/village-precincts/2026-council-reporting-10014-mountain.json",
@@ -453037,7 +457384,8 @@
         "zero": 3,
         "combined": 0,
         "noPriorPartial": 139,
-        "samePriorPartial": 0
+        "samePriorPartial": 0,
+        "adoptedIntoVillage": 139
       },
       "63000:plains": {
         "file": "assets/village-precincts/2026-council-reporting-63000-plains-workbook-786-expanded.json",
@@ -453169,15 +457517,15 @@
     "byElectionCombinedVillageUnits": 11,
     "byElectionCombinedVillageVoteCells": 38,
     "byElectionCombinedVillageStatisticsFields": 44,
-    "parentChecks": 50136,
+    "parentChecks": 50281,
     "mappedStations": 199886,
-    "referenceMatches": 93553,
+    "referenceMatches": 93791,
     "combinedReferences": 212,
-    "officialCodesMissing": 28006,
+    "officialCodesMissing": 28284,
     "combined": 825,
     "unresolved": 1724,
     "noticeStations": 233,
-    "storedScopes": 311,
+    "storedScopes": 313,
     "errors": 0,
     "council2026PrecinctVoteCells": 254834,
     "council2026PrecinctStationRows": 43040,
