@@ -1,0 +1,61 @@
+{
+  "number": 569,
+  "researchHead": "5f1e9cdfaaf8fcdc7bfff38cbd8369659549e0b8",
+  "baseline": "9447ac70368e18feca35b8c9eac775eff2254915",
+  "researchFiles": {
+    "reports/research-handoffs/20261209-penghu-1989-contemporary-returns.md": "1a725b87f94ab87bfae28524d1fbdc741b8ca2b6",
+    "sources/history-expansion/research/20261209-penghu-1989-contemporary-returns/evidence.json": "7f93eaeeace5e4e2354722460d5fd1dc695942b3",
+    "sources/history-expansion/research/20261209-penghu-1989-contemporary-returns/verify.py": "96094b1fc1d399b5b2e86653048bcacbe5b4ab30"
+  },
+  "original": {
+    "title": "建國日報：澎湖縣三項公職人員選舉得票統計表",
+    "publicationDate": "1989-12-03",
+    "printedPage": 7,
+    "url": "https://ens.phlib.nat.gov.tw/df_ufiles/paper/pb198912/pb19891203_07.jpg",
+    "sha256": "1a5e21539c97b4c28b3cb90ab602c4dbc5c0c313aeaa83175629cdfc52332c81",
+    "tier": "contemporary-press-scan-not-election-commission"
+  },
+  "officialReleaseOfPublishedScope": 1070,
+  "precinctRange": [
+    91,
+    105
+  ],
+  "results": [
+    {
+      "office": "legislative",
+      "matches": 30,
+      "alreadyPublishedIdentityEvidence": {
+        "陳癸淼": [
+          "男",
+          "https://www.ly.gov.tw/Pages/List.aspx?nodeid=784"
+        ]
+      }
+    },
+    {
+      "office": "provincial-council",
+      "matches": 30,
+      "alreadyPublishedIdentityEvidence": {
+        "許素葉": [
+          "女",
+          "https://www.ly.gov.tw/Pages/List.aspx?nodeid=960"
+        ],
+        "許麗音": [
+          "女",
+          "https://eebulletin.cec.gov.tw/107/18%E6%BE%8E%E6%B9%96%E7%B8%A3/02%E7%B8%A3%E8%AD%B0%E5%93%A1/%E6%BE%8E%E6%B9%96%E7%B8%A3%E7%AC%AC1%E9%81%B8%E5%8D%80%E7%B8%A3%E8%AD%B0%E5%93%A1.pdf#page=1"
+        ]
+      }
+    }
+  ],
+  "actualOnlineFilesVerified": [
+    "assets/historical-election-returns/1989-penghu-legislative-regional-partial.json",
+    "sources/history-expansion/legislative-1989-secondary-staging.json",
+    "assets/historical-election-returns/1989-penghu-provincial-council-regional-partial.json",
+    "sources/history-expansion/provincial-council-1989-secondary-staging.json",
+    "history-coverage.js"
+  ],
+  "excluded": [
+    "只结交付中望安、七美15所同期报印票及三条跨届性别证据，性别不推定为当届注册原件或政党推荐。",
+    "县级许素叶25,647／25,657异文、马公41所、正式逐所原件、四项投票统计及法定村里范围另属缺口：保留任务，不据本回执填票、调票或标记完成。"
+  ],
+  "netNewElectionFields": 0
+}

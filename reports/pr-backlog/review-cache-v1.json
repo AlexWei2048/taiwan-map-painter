@@ -16374,6 +16374,148 @@
         "supportedExplicitTransferAnnotations": 72,
         "netNew": 0
       }
+    },
+    {
+      "number": 569,
+      "head": "5f1e9cdfaaf8fcdc7bfff38cbd8369659549e0b8",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一正式发布执行者）",
+      "reviewId": "20261221-569-verified-original-submitted-scope",
+      "reviewedAtMain": "9447ac70368e18feca35b8c9eac775eff2254915",
+      "scope": "data",
+      "disposition": "verified",
+      "taskKeys": [
+        "regular:e5a09525aed150939e1c8066",
+        "regular:ba1c46bd2b02c53f5c2dabfd",
+        "regular:77b224b860baf054cabf84b5",
+        "regular:4f90803b6589aaf6e0f76eea",
+        "regular:ef4c5d84be772fdc4103dc4c",
+        "regular:1d9ad01d451017cb026c81a2"
+      ],
+      "remaining": [],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "0f6eed30a1c8fa68f9da6d9c4cde258162e55e67"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "production",
+          "path": "assets/historical-election-returns/1989-penghu-legislative-regional-partial.json",
+          "blob": "0bace39353d07d637919a8d73349404d80b168bf"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/legislative-1989-secondary-staging.json",
+          "blob": "f674b8ea6c64bb85ed0934ac6d2857ac51ad2603"
+        },
+        {
+          "kind": "production",
+          "path": "assets/historical-election-returns/1989-penghu-provincial-council-regional-partial.json",
+          "blob": "6f04d8ebdfedf9c0fce79fdd4e1b44c32d5f9fff"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/provincial-council-1989-secondary-staging.json",
+          "blob": "5befca7bf130f0cfc77bd719a7fcc58f8941bfe7"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "39e328d36da9ab4ef64b13fc6e9b1d9da53b5b7f"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-early-workspace.js",
+          "blob": "a41d98f09cc928fc9b0782e3afd6570e24e57885"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-core.js",
+          "blob": "6824266beaf11809980e7a1bf161f3a95c156f29"
+        },
+        {
+          "kind": "runtime",
+          "path": "election-core.js",
+          "blob": "cec2b1d4b01ba81238ee72fb6ea9c3131b779ab5"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-query-cache.js",
+          "blob": "80c55c10c5d16823ceaca25f9c8a6280d8e5e912"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261209-penghu-1989-contemporary-returns.md",
+          "blob": "1a725b87f94ab87bfae28524d1fbdc741b8ca2b6"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261221-pr569-penghu-delivery-scope.json",
+          "blob": "6bdca5ba8282d3c6e0584f4394a3eb275fa22bd5"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/20261209-penghu-1989-contemporary-returns/evidence.json",
+          "blob": "7f93eaeeace5e4e2354722460d5fd1dc695942b3"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/20261209-penghu-1989-contemporary-returns/verify.py",
+          "blob": "96094b1fc1d399b5b2e86653048bcacbe5b4ab30"
+        }
+      ],
+      "exclusions": [
+        "只结交付中望安、七美15所同期报印票及三条跨届性别证据，性别不推定为当届注册原件或政党推荐。",
+        "县级许素叶25,647／25,657异文、马公41所、正式逐所原件、四项投票统计及法定村里范围另属缺口：保留任务，不据本回执填票、调票或标记完成。"
+      ],
+      "release": {
+        "releasePR": 1070,
+        "releaseHead": "3ed723c132e2b07446316e3907ea55f08d40f072",
+        "mergeSha": "75635b5a74ef0c2a3a9d094f9500dd737364add3",
+        "regressionRun": 50319421288,
+        "visualRun": 50319421346,
+        "pagesRun": 50321681814,
+        "verifyLiveRun": 50321798583
+      },
+      "closureApproved": true,
+      "freezeApproved": true,
+      "review": {
+        "scopeProof": "reports/pr-backlog/20261221-pr569-penghu-delivery-scope.json",
+        "matchedCandidateCells": 60,
+        "crossTermIdentityEvidence": 3,
+        "netNew": 0
+      }
     }
   ],
   "migrationNote": "Batch2 candidate after #982 live verification; two prior scopes refreshed, two partial indigenous station scopes added, preserve remaining tasks.; the two #982 station scopes use the exact new runtime blobs, independently reviewed as reporting-only changes and tested by stage run 49599152892. All four retain remaining work."
