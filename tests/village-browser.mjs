@@ -1076,3 +1076,14 @@ test('Village 2018 Lienchiang mayor shows one village and eight joint returns wi
  assert.ok(await p.locator('#villageResultsSection table tbody tr').count()>0);
  assert.equal(await p.locator('#villageMap path[data-unit]').count(),0);
 });
+test('Village 2018 Hsinchu county mayor shows direct returns without certifying a later boundary',{timeout:90000},async t=>{
+ const p=await page(t,route('mayor',2018,'新竹县'));
+ await p.waitForFunction(()=>HistoryVillages.getData()?.shards[0]?.countyCode==='10004');
+ assert.deepEqual(await p.evaluate(()=>{
+  const d=HistoryVillages.getData();
+  return [d.units.length,d.units.reduce((n,u)=>n+u.votes.length,0),d.matches.size,d.geometryByCounty.get('10004').status];
+ }),[192,768,0,'boundary_pending']);
+ await p.click('#villageView-results');
+ assert.ok(await p.locator('#villageResultsSection table tbody tr').count()>0);
+ assert.equal(await p.locator('#villageMap path[data-unit]').count(),0);
+});

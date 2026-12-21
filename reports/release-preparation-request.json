@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "20261221-2018-lienchiang-mayor-tables",
-  "release": "release/20261221-2018-lienchiang-mayor-tables",
-  "base": "a7731346dd13e5413546b552d86468b5de9ca74e",
+  "reviewRevision": "20261221-2018-hsinchu-mayor-tables",
+  "release": "release/20261221-2018-hsinchu-mayor-tables",
+  "base": "64d4e9965c89175fda8676e2621507ac4361504e",
   "acceptedCandidates": [
-    "ab91bdcc6a55cf301156ead0a58c5fa2d8b94d35"
+    "0dfec0368aff9967f3de5c8a30da082ec1ac70cd"
   ],
   "remaining": [
-    "One single-village return and eight multi-village reporting groups; never allocate grouped votes to the 21 villages.",
-    "No verified historical vector; only tables are in scope. County and town totals and earlier Penghu and Kinmen shards are unchanged."
+    "192 complete original reported single-village returns for Hsinchu county mayor; no verified historical geometry yet, preserve table-only and boundary pending.",
+    "Earlier island mayor data and existing county/town results unchanged."
   ]
 }
