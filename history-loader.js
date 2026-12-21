@@ -153,6 +153,7 @@
  versions['history-coverage.js']='20261221-as91-initial-announcement-name';
  versions['history-early-seat-map.js']='20261221-yilan-assembly-1999-reference';
  Object.assign(versions,{'history-legislative.js':'20261221-island-2020-reference1','history-2022.js':'20261221-taoyuan-2020-reference2'});
+ versions['history-villages.js']='20261221-taitung-806-820-table1';
  function createHistoryLoader({loadStyle,loadScript,getView,getCandidates=()=>null,preloadScripts=()=>{},getByElectionCore=()=>null,fetchByElection=(url,options)=>globalThis.fetch(url,options)}){
   let pending=null,trendPending=null,candidatePending=null,byPending=null,byCorePending=null,byDataPending=null;
   function load(){

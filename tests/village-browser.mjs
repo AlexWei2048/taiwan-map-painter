@@ -940,3 +940,14 @@ test('Majia historical dispute retains returns without coloring either disputed 
   await p.getByText(/玛家乡三和村、排湾村的历史图形位置有疑义/).waitFor({timeout:5000});await p.close()
  }
 });
+
+test('Taitung 2026 Indigenous council village results are table-only in both ballot types',{timeout:70000},async t=>{
+ await Promise.all(['plains','mountain'].map(async(ballot,i)=>{
+  const p=await page(t,route('council',2026,'台东县',ballot),i?{width:412,height:915}:{width:1440,height:950});
+  const found=p.locator('#villageResultsSection tbody tr');
+  await found.first().waitFor();assert.ok(await found.count()>0);
+  assert.equal(await p.locator('#villageBallot').inputValue(),ballot);
+  assert.equal(await p.locator('#villageMap path[data-unit]').count(),0);
+  assert.match(await p.locator('#villageResultsSection').innerText(),/台东县/);
+ }));
+});
