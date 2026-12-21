@@ -1,0 +1,28 @@
+{
+  "state": "no_geometry_approved",
+  "voteDay": "2018-11-24",
+  "source": "https://www.nlsc.gov.tw/NLSC_Content.aspx?n=1742&s=130135",
+  "announcedEffectDate": "2018-07-01",
+  "change": "花蓮市民治里併入民主里",
+  "snapshot": "SEGIS 10709 (archived occurrence log and sample)",
+  "exactNamesAndCodeMatches": 176,
+  "missingOrExtra": 0,
+  "newPostMerger": {
+    "village": "民主里",
+    "code": "10015010-027",
+    "geoid": 103560,
+    "valid": true,
+    "sha256": "7b3d62c6699c487f688cfd0e566e1f13f7a5f52ac8ff8f90688afbfaa7949b2f"
+  },
+  "preMerger": [
+    44938,
+    53767
+  ],
+  "projection": "EPSG:3826",
+  "oldUnionAreaSqM": 257293,
+  "newAreaSqM": 277527,
+  "oldUnionOutsideNewSqM": 0.64,
+  "iou": 0.927086,
+  "relevantMissing": "Official exact redistributable historic vector and sample expansion/topology; no geometry published",
+  "note": "Post-merger identity established; the ~20k m² difference is not interpreted as territory from a specific electoral unit without independent evidence."
+}

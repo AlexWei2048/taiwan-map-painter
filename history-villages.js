@@ -40,7 +40,7 @@ function backActions(){
  back.id='villageReturnParent';all.id='villageReturnAll';bar.append(back);if(parent.county)bar.append(all);return bar;
 }
 async function json(url){const ctrl=new AbortController(),t=setTimeout(()=>ctrl.abort(),30000);try{const r=await fetch(url,{signal:ctrl.signal});if(!r.ok)throw Error('资料读取失败 HTTP '+r.status);return await r.json()}finally{clearTimeout(t)}}
-async function getManifest(){if(manifest)return manifest;if(!manifestPromise)manifestPromise=json('assets/village-elections/manifest.json?v=20261221-newtaipei-2018-mayor1').then(m=>{if(m.schemaVersion!==1||!Array.isArray(m.datasets))throw Error('村里目录版本错误');return manifest=m}).catch(e=>{manifestPromise=null;throw e});return manifestPromise}
+async function getManifest(){if(manifest)return manifest;if(!manifestPromise)manifestPromise=json('assets/village-elections/manifest.json?v=20261221-taipei-hualien-2018-mayor1').then(m=>{if(m.schemaVersion!==1||!Array.isArray(m.datasets))throw Error('村里目录版本错误');return manifest=m}).catch(e=>{manifestPromise=null;throw e});return manifestPromise}
 function ballotOptions(office=context.office){if(office==='council'){const present=root.History2022View?.combinedIdentities?.()||[],pooled=present.includes('indigenous')&&!present.includes('plains')&&!present.includes('mountain');return [['all','所有议员'],['regional','区域议员'],...(!pooled?[['plains','平地少数民族议员'],['mountain','山地少数民族议员']]:[]),...(present.includes('indigenous')?[['indigenous','少数民族（合设）议员']]:[])]}return office==='legislative'?[['all','所有民代'],['regional','区域民代'],...(context.year>=2008?[['party','不分区政党票']]:[]),['plains','平地少数民族民代'],['mountain','山地少数民族民代']]:[]}
 function effectiveBallot(){const ids=ballotOptions().map(([id])=>id);return ids.includes(state.ballot)?state.ballot:ids.includes('all')?'all':'regional'}
 function datasetFor(ballot){return manifest?.datasets.find(d=>d.year===context.year&&d.office===context.office&&d.ballot===ballot)}
@@ -296,7 +296,14 @@ function drawContent(){if(!host||!context||!document.body.classList.contains('vi
  const info=el('details',undefined,'village-source-info'),boundary=note(boundaryNote());
  boundary.id='villageBoundaryVersion';
  info.append(el('summary','数据与边界说明'),coverage,boundary,note('投票日期：'+[...new Set(loaded.shards.map(s=>s.electionDate))].join('、')+'。合并单元不拆票，村里领先不代表正式当选。上级小计已对账，独立核验待完成。'));section.append(info);
- if(context.county==='屏东县'&&rs.some(r=>r.unit.town==='玛家乡'&&['三和村','排湾村'].includes(r.unit.name))){
+ if(d.year===2018&&d.office==='mayor'&&rs.some(r=>r.unit.countyCode==='63000'&&r.unit.tally_basis==='certified_recount')){
+  const recount=note('2018 年台北市长选举：本表采用中选会公布的验票后结果，不是投票当日的初计结果。');
+  recount.id='villageCertifiedRecount';section.append(recount);
+ }
+ if(d.year===2018&&d.office==='mayor'&&context.county==='屏东县'){
+  section.append(note('2018 年屏东县长选举的当届村里边界尚待核准，先提供票表，暂不着色。'));
+ }
+ else if(context.county==='屏东县'&&rs.some(r=>r.unit.town==='玛家乡'&&['三和村','排湾村'].includes(r.unit.name))){
   section.append(note([2016,2020].includes(d.year)?'玛家乡三和村、排湾村的历史图形位置有疑义，保留票表，暂不着色。':'玛家乡三和村的飞地范围与邻村重叠，保留票表，暂不单独着色。'));
  }
  const priorVersion=rs.map(r=>C.courtVersionScope(r.unit)).find(Boolean);
