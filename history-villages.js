@@ -147,7 +147,18 @@ function boundaryFor(u){
 function boundaryDescription(u){const g=loaded?.geometryByCounty.get(u.countyCode);return g?.status==='read_failure'?C.geometryLabel(g):loaded?.combined.has(u.id)?'合并统计单元，整组显示、不拆票（'+C.geometryLabel(g)+'）':loaded?.matches.has(u.id)?C.geometryLabel(g):'边界缺失或未匹配（'+C.geometryLabel(g)+'）'}
 function boundaryAttribution(){return [...new Set([...loaded.geometryByCounty.values()].map(g=>g.status==='historical_reference'?g.attribution:null).filter(Boolean))].join('；')}
 function boundaryNote(){const labels=[...new Set([...loaded.geometryByCounty.values()].map(C.geometryLabel))],c=loaded.registry.historicalSourceDiscovery?.intervalCaveat,p=loaded.geometryByCounty.get(c?.countyCode),affected=p?.status==='historical_reference'&&p.date<c.date&&loaded.shards.some(s=>s.countyCode===c.countyCode&&s.electionDate>=c.date);return labels.join('；')+'。仅供参考定位，非已核实当届准确边界；不证明跨年同一性。'+(affected?'该历史图资之后有美浓区、那玛夏区部分里界釐整公告，相关范围仍待逐项核实。':'')+(boundaryAttribution()?' 图资：'+boundaryAttribution()+'。':'')}
-function sourceInfo(u){const shard=loaded?.shards.find(s=>s.countyCode===u.countyCode);if(!shard)return null;const files=shard.provenance||[];if(u.sourceId)return files.find(p=>p.id===u.sourceId)||null;if(u.sourceGrain==='explicit_station_village_mapping')return files.find(p=>p.file.includes('/chiayi/prof.csv'))||null;return files.find(p=>p.file.includes('elctks')&&(!u.sourceGroup||p.file.includes('/'+u.sourceGroup+'/')))||null}
+function sourceInfo(u){
+ const shard=loaded?.shards.find(s=>s.countyCode===u.countyCode);if(!shard)return null;
+ const files=shard.provenance||[];
+ if(u.sourceId)return files.find(p=>p.id===u.sourceId)||null;
+ if(u.sourceGrain==='explicit_station_village_mapping')return files.find(p=>p.file?.includes('/chiayi/prof.csv'))||null;
+ const byFile=files.find(p=>p.file?.includes('elctks')&&(!u.sourceGroup||p.file.includes('/'+u.sourceGroup+'/')));
+ if(byFile)return byFile;
+ // A village archive may describe its members without a per-file provenance row.
+ return u.sourceGrain==='official_aggregate_village_record'&&!u.sourceGroup
+  ?files.find(p=>p.delivery==='official_structured_village_as_published'&&p.members?.some(m=>m.path?.endsWith('/elctks.csv')))||null
+  :null;
+}
 function sourceFor(u){return sourceInfo(u)?.url||''}
 function officeLabel(d){if(d.ballot==='all')return d.office==='legislative'?'所有民代':'所有议员';return d.office==='legislative'?({regional:'区域民代',party:'不分区政党票',plains:'平地少数民族民代',mountain:'山地少数民族民代'}[d.ballot]||'立法机构民代'):({president:'台湾地区领导人',mayor:'县市长',council:'县市议员（'+({plains:'平地少数民族',mountain:'山地少数民族',indigenous:'少数民族（合设）'}[d.ballot]||'区域')+'）',township:'乡镇市区长'}[d.office]||d.office)}
 // Cache the effective contest scope once per render, not once per map feature.
