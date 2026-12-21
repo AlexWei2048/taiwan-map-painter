@@ -275,8 +275,8 @@ const keelungDatedReferenceScopes=Object.freeze({
  mountain:Object.freeze({kind:'kl762-mountain-nlsc-single-village',units:6,unitPrefix:/^2026-11-28:council:10017:09:/,idPattern:/^10017[0-9]{6}$/})
 });
 const changhuaDatedReferenceScopes=Object.freeze({
- plains:Object.freeze({kind:'ch783-plains-nlsc-single-village',units:189,unitPrefix:/^2026-11-28:council:10007:09:/,idPattern:/^10007[0-9]{6}$/}),
- mountain:Object.freeze({kind:'ch783-mountain-nlsc-single-village',units:264,unitPrefix:/^2026-11-28:council:10007:10:/,idPattern:/^10007[0-9]{6}$/})
+ plains:Object.freeze({kind:'ch783-plains-nlsc-single-village',units:192,unitPrefix:/^2026-11-28:council:10007:09:/,idPattern:/^10007[0-9]{6}$/}),
+ mountain:Object.freeze({kind:'ch783-mountain-nlsc-single-village',units:265,unitPrefix:/^2026-11-28:council:10007:10:/,idPattern:/^10007[0-9]{6}$/})
 });
 function datedReferenceScope(s){
  if(s?.year===2026&&s.electionDate==='2026-11-28'&&s.office==='council'&&s.countyCode==='10007'&&Object.hasOwn(changhuaDatedReferenceScopes,s.ballot)&&s.coverageScope==='ch783_'+s.ballot+'_verified_whole_villages_from_archive')return changhuaDatedReferenceScopes[s.ballot];

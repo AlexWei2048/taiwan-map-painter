@@ -1,14 +1,27 @@
 'use strict';
 const A=require('node:assert/strict'),K=['registered_voters','ballots_cast','valid_votes','invalid_votes'];
 const base='sources/villages/changhua-2026-indigenous-candidate/';
-const spec={plains:['09',189,2,673,4,489],mountain:['10',264,8,1087,5,501]};
+const spec={plains:['09',192,2,695,4,489],mountain:['10',265,8,1120,5,501]};
 const dataFile=b=>'assets/village-elections/2026-council-'+b+'/10007.json';
 const oldFile=b=>'assets/village-precincts/2026-council-reporting-10007-'+b+'-783-glyph-expanded.json';
-const rows=(r,b)=>Array.from({length:spec[b][4]},(_,i)=>r(base+b+'-'+(i+1)+'.json')).flat();
+const supplement='sources/villages/changhua-2026-indigenous-covered-cells-followup/covered-addenda.json';
+const witness={plains:[['二林鎮','華崙里','1013',52,53],['伸港鄉','溪底村','0470',15,16],['鹿港鎮','東崎里','0310',89,90]],mountain:[['彰化市','福山里','0178',251,252]]};
+function rows(r,b){
+ const extra=r(supplement)[b],expect=witness[b];
+ A.equal(extra.length,expect.length);
+ for(const [t,v,n,a,z] of expect){
+  const match=extra.find(u=>u.town===t&&u.village===v),p=match?.coveredCells;
+  A.equal(p?.length,1);
+  A.deepEqual([p[0].town,p[0].village,p[0].station,p[0].anchorRow,p[0].coveredRow],[t,v,n,a,z]);
+  A.ok(p[0].ballotText.includes(b==='plains'?'平地原住民':'山地原住民')&&match.stations.includes(n));
+ }
+ return [...Array.from({length:spec[b][4]},(_,i)=>r(base+b+'-'+(i+1)+'.json')).flat(),...extra];
+}
 const pairs=o=>Object.entries(o).sort(([a],[b])=>a.localeCompare(b));
 const key=(t,n)=>t+'|'+n;
 function audit(read,s,h) {
  const b=s.ballot,[d,n,num,valid,,,]=spec[b],cid='council:10007:'+d;
+ A.equal(s.supplementalEvidence,supplement);
  const source=rows(read,b),stationFile=read('assets/village-precincts/2026-council-'+b+'.json');
  const controls=stationFile.stations.filter(z=>z.countyCode==='10007'&&z.contestId===cid);
  const by=new Map(controls.map(z=>[z.station,z])), roster=h.candidacies.filter(c=>c.contest_id===cid),parent=h.contests.find(z=>z.contest_id===cid);
