@@ -1,0 +1,30 @@
+{
+  "contestId": "by:legislative:2009-03-14:苗栗县:1",
+  "candidateSource": "https://github.com/g0v/twgeojson/blob/85212c5cff73b706730e624024120b134c15f861/json/twVillage1982.topo.json",
+  "candidateSHA256": "905f82136350864978c17edde3eb495aa96eefc748d236e8be93e3ac4f794d64",
+  "officialRosters": {
+    "200812": {
+      "url": "https://www.ris.gov.tw/documents/data/5/1/ec0f6883-c6a0-4777-a092-88c0af672537.zip",
+      "sha256": "eb1cb6e031d8666b64fd2e7d68542e47ffe9d8ca8afd120c20b679f6683c515c",
+      "entries": 23
+    },
+    "200906": {
+      "url": "https://www.ris.gov.tw/documents/data/5/1/433161de-9ff1-4f0a-9b47-e329ddef8c90.zip",
+      "sha256": "4b6e4d8dba87ee315f2211583a93341b5b9566b1eea367832da1db0fd7abf7c2",
+      "entries": 23
+    }
+  },
+  "officialCecSplitNotice": "https://web.cec.gov.tw/api/file/fb5ab77b-803c-4fcf-843d-a1a80279caf5.pdf#page=4",
+  "oldRosterCount": 23,
+  "referenceOnly": true,
+  "officialCodeLegacyGlyph": {
+    "code": "10005040018",
+    "asPrintedHex": "a4bd8146a8bda140",
+    "display": "公館里",
+    "proof": "CEC same-town label plus old-map code-and-text; same raw codebook glyph in both copies"
+  },
+  "matchedByTownAndName": true,
+  "distinctCodeSystems": "CEC sourceKey is not a RIS village code",
+  "sharedPairsWithoutOverlap": 47,
+  "crossVersionSeam": "phases separated because 公館里 crosses approximate later 朝陽村 outline by 5.1741%"
+}
