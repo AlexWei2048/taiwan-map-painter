@@ -156,6 +156,7 @@
  Object.assign(versions,{'history-villages.js':'20261221-yilan-807-reference1','history-village-core.js':'20261221-yilan-807-reference1'});
  versions['history-coverage.js']='20261221-juguang-electorate-source1';
  Object.assign(versions,{'history-by-election-core.js':'20261221-taichung-d5-1','history-by-election-ui.js':'20261221-taichung-d5-1'});
+ versions['history-by-election-core.js']='20261221-fuli-reference1';
  versions['history-2022.js']='20261221-dated-ref2';
  // Current production asset versions must win over every historical override.
  Object.assign(versions,{'history-village-core.js':'20261221-hsinchu-811-villages1','history-villages.js':'20261221-hsinchu-811-villages1'});

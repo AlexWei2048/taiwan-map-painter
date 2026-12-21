@@ -1130,7 +1130,7 @@ test('Taichung two independent villages and Mailiao Caotun full villages match o
  assert.deepEqual(errors,[]);
 });
 
-test('Beidou and Xinpi maps and Fuli table observe separate geography evidence', {timeout:105000}, async t=>{
+test('Beidou, Xinpi and Fuli maps preserve separate dated village evidence', {timeout:105000}, async t=>{
  const browser=await chromium.launch({headless:true});t.after(()=>browser.close());
  const page=await browser.newPage({viewport:{width:1300,height:850}}),errors=[];page.on('pageerror',e=>errors.push(e.message));
  for(const [office,year,id,count,code,score] of [
@@ -1157,7 +1157,16 @@ test('Beidou and Xinpi maps and Fuli table observe separate geography evidence',
  const t0=fuli.getByRole('region',{name:'村里得票与投票统计',exact:true});
  await t0.locator('tbody tr').first().waitFor();
  assert.equal(await t0.locator('tbody tr').count(),13);
- assert.equal(await fuli.locator('[data-reference-village]').count(),0);
+ const fuliShapes = fuli.locator('[data-reference-village]');
+ const wujian = fuli.locator('[data-reference-village="10015100001"]');
+ await wujian.waitFor();
+ assert.equal(await fuliShapes.count(),13);
+ assert.match(await fuli.textContent(),/2022 年 11 月 18 日版.*非投票日法定界线/s);
+ await wujian.focus();
+ await page.keyboard.press('Enter');
+ const fuliDetail = await fuli.locator('[data-by-village-detail]').textContent();
+ assert.match(fuliDetail,/吴江村/);
+ assert.match(fuliDetail,/83 票/);
  assert.deepEqual(errors,[]);
 });
 
