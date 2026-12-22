@@ -2927,6 +2927,46 @@
       "license": "https://data.gov.tw/license",
       "exactElectionDayBoundary": false,
       "corroboration": "reports/research-handoffs/20261222-2018-mayor-reference-corroboration/map18-proof.json"
+    },
+    {
+      "version": "atlas-10711-three-county-corroborated",
+      "date": "2018-11-30",
+      "datePrecision": "day",
+      "displayDate": "2018-11-30（历史参考；彰化、苗栗、南投经核实村里）",
+      "available": true,
+      "status": "historical_reference",
+      "electionScope": {
+        "2018-11-24": {
+          "council": [
+            "regional",
+            "plains",
+            "mountain"
+          ],
+          "township": [
+            "regional"
+          ],
+          "mayor": [
+            "regional"
+          ]
+        }
+      },
+      "countyFiles": {
+        "10007": "assets/village-history/2018-11-30/10007-reference-precision.json",
+        "10005": "assets/village-history/2018-11-30/10005.json",
+        "10008": "assets/village-history/2018-11-30/10008.json"
+      },
+      "sha256": "e1468803bd90f3fb86dac2e7d73e5b882f3605d45237af5ffeb2bdb8e49e4aba",
+      "sha256Basis": "sha256(concatenated lowercase SHA-256 of render files sorted by county code)",
+      "renderSHA256ByCounty": {
+        "10007": "f0ef996843f70ca0f3279b52ce9e5b2a0c910d52babd931df1cd417984527180",
+        "10005": "9609879374c238b855e3901268d54df95d532677eac698288275a318d5b11283",
+        "10008": "3e81cf9b27c5d4897ca7ab69ded18676e213b295e3e847f949cea0b5557be67c"
+      },
+      "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/107",
+      "attribution": "内政部／国土测绘中心历史村里资料，Kaz9487/tw-election-atlas 简化转制，政府资料开放授权条款第1版",
+      "license": "https://data.gov.tw/license",
+      "exactElectionDayBoundary": false,
+      "corroboration": "reports/research-handoffs/20261222-2018-mayor-reference-corroboration/map18-proof.json"
     }
   ],
   "relations": [],
