@@ -47,8 +47,8 @@
 | 2010-council-regional | 3758 | 3758 | 0 | 0 | 44138 | 3737 | 0 |
 | 2010-council-plains | 3758 | 3758 | 0 | 0 | 21210 | 3737 | 0 |
 | 2010-council-mountain | 3758 | 3758 | 0 | 0 | 13622 | 3737 | 0 |
-| 2009-mayor-regional | 4061 | 4061 | 0 | 0 | 11917 | 3439 | 0 |
-| 2009-council-regional | 4061 | 4061 | 0 | 0 | 40434 | 3439 | 0 |
+| 2009-mayor-regional | 4061 | 4061 | 0 | 0 | 11917 | 3491 | 0 |
+| 2009-council-regional | 4061 | 4061 | 0 | 0 | 40434 | 3491 | 0 |
 | 2009-council-plains | 2686 | 2686 | 0 | 0 | 7475 | 2231 | 0 |
 | 2009-council-mountain | 2560 | 2560 | 0 | 0 | 6418 | 2143 | 0 |
 | 2009-township-regional | 3677 | 3677 | 0 | 0 | 8262 | 3165 | 0 |
@@ -57,37 +57,43 @@
 | 2012-legislative-party | 7807 | 7777 | 30 | 0 | 85877 | 7498 | 0 |
 | 2012-legislative-plains | 7807 | 7777 | 30 | 0 | 78070 | 7498 | 0 |
 | 2012-legislative-mountain | 7807 | 7777 | 30 | 0 | 46842 | 7498 | 0 |
-| 2008-president-regional | 7798 | 7764 | 34 | 0 | 15596 | 6579 | 0 |
-| 2008-legislative-regional | 7807 | 7774 | 33 | 0 | 29008 | 6617 | 0 |
+| 2008-president-regional | 7798 | 7764 | 34 | 0 | 15596 | 6631 | 0 |
+| 2008-legislative-regional | 7807 | 7774 | 33 | 0 | 29008 | 6669 | 0 |
 | 2008-legislative-party | 7810 | 7771 | 33 | 6 | 93720 | 6616 | 0 |
 | 2008-legislative-plains | 7810 | 7771 | 33 | 6 | 39050 | 6616 | 0 |
 | 2008-legislative-mountain | 7810 | 7771 | 33 | 6 | 54670 | 6616 | 0 |
 | 2004-legislative-regional | 7630 | 7599 | 23 | 8 | 117608 | 4504 | 0 |
 | 2005-mayor-regional | 6901 | 6871 | 0 | 30 | 25125 | 4403 | 0 |
-| 1996-president-regional | 7509 | 7492 | 0 | 17 | 30036 | 3055 | 0 |
-| 2000-president-regional | 7696 | 7639 | 51 | 6 | 38480 | 3319 | 0 |
+| 1996-president-regional | 7509 | 7492 | 0 | 17 | 30036 | 3227 | 0 |
+| 2000-president-regional | 7696 | 7639 | 51 | 6 | 38480 | 3470 | 0 |
 | 2005-national-assembly-party | 7785 | 7774 | 8 | 3 | 93420 | 4699 | 0 |
 | 1997-mayor-regional | 4335 | 4335 | 0 | 0 | 17261 | 1672 | 0 |
 | 2001-mayor-regional | 4481 | 4481 | 0 | 0 | 15883 | 2090 | 0 |
 | 2004-legislative-plains | 512 | 503 | 0 | 9 | 4608 | 404 | 0 |
 | 2004-legislative-mountain | 430 | 423 | 0 | 7 | 3870 | 351 | 0 |
-| 1998-legislative-regional | 7702 | 7683 | 7 | 12 | 120561 | 3095 | 0 |
-| 2001-legislative-regional | 7449 | 7404 | 37 | 8 | 127218 | 3232 | 0 |
-| 1995-legislative-regional | 7510 | 7494 | 0 | 16 | 122242 | 2839 | 0 |
+| 1998-legislative-regional | 7702 | 7683 | 7 | 12 | 120561 | 3266 | 0 |
+| 2001-legislative-regional | 7449 | 7404 | 37 | 8 | 127218 | 3380 | 0 |
+| 1995-legislative-regional | 7510 | 7494 | 0 | 16 | 122242 | 3010 | 0 |
 | 2002-township-regional | 5575 | 5575 | 0 | 0 | 16394 | 2768 | 0 |
 | 2005-township-regional | 5991 | 5975 | 0 | 16 | 15484 | 2934 | 0 |
-| 1994-governor-regional | 6563 | 6563 | 0 | 0 | 32815 | 2609 | 0 |
+| 1994-governor-regional | 6563 | 6563 | 0 | 0 | 32815 | 2780 | 0 |
 | 2002-mayor-regional | 912 | 912 | 0 | 0 | 3213 | 513 | 0 |
 | 2006-mayor-regional | 413 | 413 | 0 | 0 | 2478 | 182 | 0 |
-| 1996-national-assembly-regional | 7501 | 7501 | 0 | 0 | 60521 | 2836 | 0 |
+| 1996-national-assembly-regional | 7501 | 7501 | 0 | 0 | 60521 | 3008 | 0 |
 | 1998-township-regional | 5781 | 5781 | 0 | 0 | 15631 | 2541 | 0 |
 | 1994-mayor-regional | 901 | 901 | 0 | 0 | 4070 | 294 | 0 |
 | 1998-mayor-regional | 899 | 899 | 0 | 0 | 3161 | 353 | 0 |
-| 1994-provincial-council-regional | 6561 | 6561 | 0 | 0 | 67829 | 2609 | 0 |
-| 1992-legislative-regional | 6855 | 6855 | 0 | 0 | 108183 | 2647 | 0 |
-| 1998-council-regional | 6374 | 6374 | 0 | 0 | 91936 | 2658 | 0 |
+| 1994-provincial-council-regional | 6561 | 6561 | 0 | 0 | 67829 | 2780 | 0 |
+| 1992-legislative-regional | 6855 | 6855 | 0 | 0 | 108183 | 2797 | 0 |
+| 1998-council-regional | 6374 | 6374 | 0 | 0 | 91936 | 2828 | 0 |
 | 1998-council-plains | 3138 | 3138 | 0 | 0 | 12142 | 1120 | 0 |
 | 1998-council-mountain | 3800 | 3800 | 0 | 0 | 9329 | 1512 | 0 |
+| 2005-council-plains | 3005 | 3005 | 0 | 0 | 9260 | 1620 | 0 |
+| 2005-council-mountain | 2978 | 2978 | 0 | 0 | 6818 | 1758 | 0 |
+| 2005-council-regional | 6528 | 6528 | 0 | 0 | 81640 | 4097 | 0 |
+| 2002-council-regional | 4858 | 4858 | 0 | 0 | 72361 | 1313 | 0 |
+| 2002-council-plains | 2842 | 2842 | 0 | 0 | 8951 | 1128 | 0 |
+| 2002-council-mountain | 4301 | 4301 | 0 | 0 | 16565 | 1874 | 0 |
 
 缺口逐县市→乡镇→村里见 `village-completeness.json` 索引及其逐数据集 `village-completeness-issues/*.json`（完整原字段可按哈希无损重建）；村里级原始行保留 `boundaryStatus`、`verification`、`comparability`。乡镇认领任务见 `village-backfill-queue.json`。三源记录与差异裁定见 `sources/villages/`。
 
@@ -145,10 +151,10 @@
 
 ## 分项核验与范围发现
 
-已收录 1414 个县市票种批次。重新计算上级小计 249595 项，已存投开票所与统计单元对应 200228 条（按票种计）。原表合并单元 1463 个，范围待确认单元 1869 个。原表未列村里代码 270349 个。异常 0 项。
+已收录 1503 个县市票种批次。重新计算上级小计 261758 项，已存投开票所与统计单元对应 200228 条（按票种计）。原表合并单元 1463 个，范围待确认单元 1869 个。原表未列村里代码 294861 个。异常 0 项。
 
-可按原表成员整组显示的合并单元 437 个。单独计数，不计入单村里参考匹配、当届准确边界或数据补齐。
+可按原表成员整组显示的合并单元 479 个。单独计数，不计入单村里参考匹配、当届准确边界或数据补齐。
 
-定期乡镇及分票种复核任务 23317 项，另有 297 项届次范围发现。补选按独立场次列出 175 项。目录尚未穷尽，三项均不是缺失村里数。
+定期乡镇及分票种复核任务 24820 项，另有 252 项届次范围发现。补选按独立场次列出 175 项。目录尚未穷尽，三项均不是缺失村里数。
 
 [分项评价](village-evaluation.json) · [定期任务](village-backfill-queue.json) · [补选任务](village-by-election-queue.json) · [口径与操作](../docs/village-elections.md)
