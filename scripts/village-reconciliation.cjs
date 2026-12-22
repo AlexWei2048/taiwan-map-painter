@@ -120,6 +120,26 @@ function reconcile(s){
    }
   }
  }
+
+ if([2014,2022,2026].includes(s.year)&&s.office==='township'&&s.ballot==='mountain'){
+  const proof=read('reports/research-handoffs/20261222-mountain-chief-three-years/scope-index.json',p=>JSON.parse(fs.readFileSync(p)))[s.year+'-'+s.countyCode];
+  const data=read('assets/history-'+(s.year===2014?'local-2014':s.year)+'.json',p=>JSON.parse(fs.readFileSync(p)));
+  if(!proof||s.units.length!==Object.keys(proof).length||new Set(s.units.map(u=>u.id)).size!==s.units.length)return {checks,issues:[...issues,{scope:s.county,field:'mountain_chief_scope',state:'conflict'}]};
+  const expected=new Set(Object.values(proof).map(r=>r[2])),contests=data.contests.filter(c=>expected.has(c.contest_id)&&c.election_id===s.year+'-township'&&c.county_name===s.county);
+  const batches=new Map(contests.map(c=>[c.contest_id,[]]));
+  if(contests.length!==expected.size)return {checks,issues:[...issues,{scope:s.county,field:'mountain_chief_parent_scope',state:'conflict'}]};
+  for(const u of s.units){
+   const r=proof[u.id];
+   if(!r||u.unitType!=='village'||u.nameOfficial!==r[0]||u.townCode!==r[1]||u.contestId!==r[2]||!batches.has(u.contestId)){issues.push({scope:u.id,field:'mountain_chief_scope',state:'conflict'});continue;}
+   batches.get(u.contestId).push(u);
+  }
+  for(const contest of contests){
+   const roster=data.candidacies.filter(c=>c.contest_id===contest.contest_id),ids=new Set(roster.map(c=>c.candidacy_id)),group=batches.get(contest.contest_id);
+   if(!roster.length||!group.length||group.some(u=>u.votes.length!==ids.size||u.votes.some(([id])=>!ids.has(id))))issues.push({scope:contest.contest_id,field:'mountain_chief_candidates',state:'conflict'});
+   record(contest.contest_id,group,contest,Object.fromEntries(roster.map(c=>[c.ballot_number,c.votes])));
+  }
+  return {checks,issues};
+ }
  if(s.year===2016&&s.electionDate==='2016-01-16'&&s.office==='legislative'&&['plains','mountain'].includes(s.ballot)&&(['10014','63000','10002','10005','10013'].includes(s.countyCode)||s.ballot==='mountain'&&s.countyCode==='10017')){
   const p=read('assets/history-legislative-2016.json',x=>JSON.parse(fs.readFileSync(x)));
   const q=read('assets/history-legislative-turnout-2016.json',x=>JSON.parse(fs.readFileSync(x))).ballots[s.ballot];

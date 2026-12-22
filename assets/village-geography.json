@@ -3201,6 +3201,145 @@
       "attribution": "内政部 SEGIS 2014-07，Kaz9487/tw-election-atlas 简化转制，政府资料开放授权条款第1版",
       "license": "https://data.gov.tw/license",
       "exactElectionDayBoundary": false
+    },
+    {
+      "version": "atlas-10309-mountain-chief-corroborated",
+      "date": "2014-07-01",
+      "datePrecision": "month",
+      "displayDate": "2014-07-01（山地少数民族区长历史参考）",
+      "available": true,
+      "status": "historical_reference",
+      "electionScope": {
+        "2014-11-29": {
+          "township": [
+            "mountain"
+          ]
+        }
+      },
+      "countyFiles": {
+        "65000": "assets/village-history/2014-07-01/65000-metro-reference.json",
+        "68000": "assets/village-history/2014-07-01/68000-metro-reference.json",
+        "66000": "assets/village-history/2014-07-01/66000-metro-reference.json",
+        "64000": "assets/village-history/2014-07-01/64000-metro-reference.json"
+      },
+      "sha256": "670a7cef314f0ed7c09a9832ae6a888181e9ec42b0c6f92ea775bfab92a488ad",
+      "sha256Basis": "sha256(concatenated lowercase SHA-256 of render files sorted by county code)",
+      "renderSHA256ByCounty": {
+        "65000": "1941a37e8f5c58b15e5cf87740bd381fab52b17af23e7087366e518a5b6e7ead",
+        "68000": "8cd216246560476e100ba30b80cc2d9447064639a381478b5072439f7c553736",
+        "66000": "f406866b968107916821bd1277dfcd0f41d6efa6f899b3b6d7dad1450d414275",
+        "64000": "5727d9ddac9450c54c32ab66b8478df0f47369cc41ae99003a32aed22af2b9d4"
+      },
+      "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10309",
+      "sourceHashes": {
+        "63000": "d2cfbad240c113862054540588dba86eb8b85ba4a2d4e9c87206c0c1be131a4a",
+        "65000": "6a4f87f4dcdc0fb73cd3a17d31d940e8e2a3c86a075a9b40035d14ed8f2486be",
+        "68000": "a2bb86e6048ef696ba6095e6ea1fe5dfbfd17913e4717a6ff688907835ca13ac",
+        "66000": "d5846625f31651249aaca1ed3197a39822fb551d6336324d79b9fa19c76a4ab9",
+        "67000": "b39da6c761908e10c3297f4966fae7a4f1da6901c5ddb73420c28bcf69f0dbd1",
+        "64000": "bb971ec9e19cac1e71997dde6d2c66a9baea91a15a903f83f42430e552a43dad"
+      },
+      "excluded": [],
+      "offmapParts": [],
+      "attribution": "内政部 SEGIS 2014-07，Kaz9487/tw-election-atlas 简化转制，政府资料开放授权条款第1版",
+      "license": "https://data.gov.tw/license",
+      "exactElectionDayBoundary": false
+    },
+    {
+      "version": "atlas-111-mountain-chief-corroborated",
+      "date": "2022-11-18",
+      "datePrecision": "day",
+      "displayDate": "2022-11-18（山地少数民族区长历史参考）",
+      "available": true,
+      "status": "historical_reference",
+      "electionScope": {
+        "2022-11-26": {
+          "township": [
+            "mountain"
+          ]
+        }
+      },
+      "countyFiles": {
+        "65000": "assets/village-history/2022-11-18/65000.json",
+        "68000": "assets/village-history/2022-11-18/68000.json",
+        "66000": "assets/village-history/2022-11-18/66000.json",
+        "64000": "assets/village-history/2022-11-18/64000.json"
+      },
+      "sha256": "53eb2b6da921580b967cd77d9d2a040d96cf5b835baf1e5baee9a50330cfc3bf",
+      "sha256Basis": "sha256(concatenated lowercase SHA-256 of render files sorted by county code)",
+      "renderSHA256ByCounty": {
+        "65000": "60d6f8932a0f3052b1d0352a7ff2655f9f1edaa9bd2e699b78b1a3d9c8c89811",
+        "68000": "04b64e10a129e42818760e5a76e5baee649c0ccb884cf23328c685e1889332c6",
+        "66000": "919b178eb25a5883bf8c7c0287b09e73668c748b09da4661f0a37437b7862325",
+        "64000": "1b9600c28b1a38e840d83126f6e019dca7c646e159f6b73df62acc18f7b609ac"
+      },
+      "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/111",
+      "sourceHashes": {
+        "09007": "c27610b788528d73925ba6f1e1b0674bbd6ed65eaf09e3f5b7ff40cd3d5852ce",
+        "09020": "8b643de9de6596456468bf046a245571d1642044a261173bf494fe79759dc140",
+        "10002": "676c4eeb6407115f9533bad267e22eaf94d734c778f7c0ba83d0245482141bb6",
+        "10004": "fec8c7cd274af1aa94c70f896d2d3200e33ab2fd21f7c20e18c905d494255f80",
+        "10005": "39b408729b472a5ef0989310602d8cd7ddee0387d28ce8942d6902debf4c07c6",
+        "10007": "a3e9787842e84cd208967aa849d73f50e9fb1c90695d33743a2cf270a5d4bffe",
+        "10008": "8788fe49efd995503f8474d6a6f81386095dcb554bedfd27cd8fad62c9a5a933",
+        "10009": "73464af63c25eed983caee48f7ffa77350529681c2f1e00c97b9e17ecff41c5e",
+        "10010": "9751d89acbfe312a355d5b8e13d9a7a5ba7285189785962a13a3a4a5605be29a",
+        "10013": "474410e708de8c36982a6d63c2fff75e41c5f93867ad73c79811090ed36eb859",
+        "10014": "93886e3dba9afdbb9207f6c34bc32906d8b688730cc336c79a74c4f75b05c8b6",
+        "10015": "0594826a50830b61748dfd38f22354120a7d8ebc89c2f216272612608752dc90",
+        "10016": "99df786ccae4f9566ec4aa98d1a6d31823f0b966cac309c8c711aab56f562b06",
+        "10017": "3f5e9daefb01b73b23a2766b6c21554e89d377d295c4113313a701506f0145aa",
+        "10018": "f74644d73037c647f8219a630067e2807b8f418bd0339298907c0ff00d2492f7",
+        "10020": "8cd0ae78c4b6eaed12126b32e21e5fce43bb5580138ae72b3572929ca17d53ad",
+        "63000": "f81a542657484d338118b6293598020d1f5fe89f88e4d00e4b7aa0c046650aa4",
+        "64000": "b4867769de4acd4cb34fca994e9bcdc3b91dba3f4062ad049635f407e47c6788",
+        "65000": "c32275fb57835a0832abb693fb9f983ce5d0f0a2d6a00442e19dc1b8e36eaf75",
+        "66000": "0a87de6f8ffe6a1866dd07b5a4d3abd565c40aa3b69f59e0fee79d1422728d30",
+        "67000": "419f992e98ea4d16da684d2ebda94f72977df09ff38ab06d7aa4ae8882965998",
+        "68000": "2572259b4c29d6ef4a50c7888a6cf60745c098631c6165df454f76bb0dbc3ace"
+      },
+      "excluded": [
+        "10013280006"
+      ],
+      "offmapParts": [
+        "10002040003"
+      ],
+      "attribution": "内政部地政司 2022-11-18，Kaz9487/tw-election-atlas 简化转制，政府资料开放授权条款第1版",
+      "license": "https://data.gov.tw/license",
+      "exactElectionDayBoundary": false
+    },
+    {
+      "available": true,
+      "status": "historical_reference",
+      "datePrecision": "day",
+      "source": "assets/map-villages-current.json",
+      "attribution": "内政部国土测绘中心2026-11-26历史参考；中选会当届全国村里目录精确代码核验（#810）",
+      "license": "https://data.gov.tw/license",
+      "exactElectionDayBoundary": false,
+      "sha256Basis": "sha256(concatenated lowercase SHA-256 of render files sorted by county code)",
+      "version": "nlsc-2026-mountain-chief-corroborated",
+      "date": "2026-11-26",
+      "displayDate": "2026-11-26（山地少数民族区长历史参考）",
+      "electionScope": {
+        "2026-11-28": {
+          "township": [
+            "mountain"
+          ]
+        }
+      },
+      "countyFiles": {
+        "65000": "assets/village-history/2026-11-26-mountain-chief/65000.json",
+        "68000": "assets/village-history/2026-11-26-mountain-chief/68000.json",
+        "66000": "assets/village-history/2026-11-26-mountain-chief/66000.json",
+        "64000": "assets/village-history/2026-11-26-mountain-chief/64000.json"
+      },
+      "renderSHA256ByCounty": {
+        "65000": "a53c99ee1c67b45781ee63ecbbc1145cc16adf04f189bc3813e251311936e21d",
+        "68000": "a820e1e78aee06e70f9dd24593f9f119dc0911c960dbdc0b24d26e19cccb667a",
+        "66000": "e574d89ee9c9ae9ff53af1d0d170b85e392096b5df4ef6ae3a6fe429d210737b",
+        "64000": "e303665eb19260ab7f9e363224c57a268c9634caad205e7cefcd5a628ff7bc13"
+      },
+      "sha256": "e0fa156984942fa7f84553dc0ea2480abaa983a800e7f29dae8eb8e96077f7f1"
     }
   ],
   "relations": [],

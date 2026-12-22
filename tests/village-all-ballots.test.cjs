@@ -11,7 +11,7 @@ test('Village all-ballot options respect actual election systems',()=>{
  assert.deepEqual(ids('legislative',2004),['all','regional','plains','mountain']);
  assert.deepEqual(ids('council',2026),['all','regional','plains','mountain']);
  assert.deepEqual(ids('council',1994,['regional','indigenous']),['all','regional','indigenous']);
- assert.deepEqual(ids('mayor',2026),[]);assert.deepEqual(ids('township',2018),['regional','mountain']);assert.deepEqual(ids('township',2022),[]);
+ assert.deepEqual(ids('mayor',2026),[]);assert.deepEqual(ids('township',2018),['regional','mountain']);assert.deepEqual(ids('township',2022),['regional','mountain']);assert.deepEqual(ids('township',2026),['regional','mountain']);
 });
 test('Geography range unifies explicitly named villages only; original combined and unresolved ballot units stay separate',()=>{
  const u={countyCode:'63000',townCode:'63000010',nameOfficial:'甲里',unitType:'village',id:'x'};
