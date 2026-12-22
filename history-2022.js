@@ -2140,7 +2140,7 @@
   hint.hidden=wrap.scrollWidth<=wrap.clientWidth;
   const drill=el('historyDialogDrilldown'),isTown=state.level==='towns'&&f.name!==f.county;
   if(isTown){
-   const context=villageContext(),ballot=legislativeMode?(allLegislative()?f.electorate:legislativeBallot):kind==='council'&&!presidentialMode?(allCouncil()?f.electorate:electorate):'regional';
+   const context=villageContext(),ballot=legislativeMode?(allLegislative()?f.electorate:legislativeBallot):kind==='council'&&!presidentialMode?(allCouncil()?f.electorate:electorate):kind==='township'&&rows.length&&rows.every(r=>r.electorate==='mountain')?'mountain':'regional';
    const districts=[...new Set(rows.map(r=>r.district).filter(Boolean))];
    villageDrilldownScope={...context,county:f.county,town:f.name,ballot,district:legislativeMode&&ballot==='regional'?(districts.length===1?districts[0]:f.voteDistrict||''):'',metric:(councilTownView()&&metric==='candidate'||['share','votes'].includes(metric))?metric:'party'};
   }
