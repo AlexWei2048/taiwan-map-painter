@@ -74,7 +74,7 @@ jobs:
           python tests/test_village_local_2026.py
       - name: Commit verified sources and generated reports on this branch
         run: |
-          git add reports/village-completeness.json reports/village-completeness.md reports/village-evaluation.json reports/village-backfill-queue.json reports/village-by-election-queue.json
+          git add reports/village-completeness.json reports/village-completeness-issues/ reports/village-completeness.md reports/village-evaluation.json reports/village-backfill-queue.json reports/village-by-election-queue.json
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git diff --cached --quiet || git commit -m 'data: archive Keelung original evidence and regenerate village audit'

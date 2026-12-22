@@ -37,7 +37,7 @@ jobs:
           if(!d||d.sourceUnits<4254||d.candidateVoteCells<13620||r.results.length!==4)throw Error('Missing data or original review');
           console.log(JSON.stringify({sourceUnits:d.sourceUnits,candidateVoteCells:d.candidateVoteCells,summary:a.summary,originalReplay:r.results}));
           NODE
-          git add reports/village-completeness.json reports/village-completeness.md reports/village-evaluation.json reports/village-backfill-queue.json reports/village-by-election-queue.json reports/research-handoffs/20261213-four-county-original-replay.json
+          git add reports/village-completeness.json reports/village-completeness-issues/ reports/village-completeness.md reports/village-evaluation.json reports/village-backfill-queue.json reports/village-by-election-queue.json reports/research-handoffs/20261213-four-county-original-replay.json
           if ! git diff --cached --quiet; then
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
@@ -50,6 +50,7 @@ jobs:
           name: four-county-village-audit
           path: |
             reports/village-completeness.*
+            reports/village-completeness-issues/*.json
             reports/village-evaluation.json
             reports/village-backfill-queue.json
             reports/research-handoffs/20261213-four-county-original-replay.json

@@ -143,7 +143,9 @@ jobs:
       - name: Verify historical boundary provenance
         run: node scripts/audit_legacy_legislative_boundaries.cjs
       - name: Audit independent village geography and election units
-        run: node scripts/audit_village_elections.cjs
+        run: |
+          node scripts/audit_village_elections.cjs
+          node scripts/village-audit-shards.cjs reports --verify
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -162,6 +164,7 @@ jobs:
             reports/by-election-completeness.json
             reports/by-election-backfill-queue.*
             reports/village-completeness.*
+            reports/village-completeness-issues/*.json
             reports/village-backfill-queue.json
           if-no-files-found: error
 

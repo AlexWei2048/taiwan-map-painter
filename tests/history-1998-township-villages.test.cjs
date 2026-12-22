@@ -1,0 +1,10 @@
+const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),C=require('../history-village-core.js');
+const read=p=>JSON.parse(fs.readFileSync(path.join(__dirname,'..',p),'utf8'));
+test('1998 township village results preserve original name variants, held scopes and dated historical maps',()=>{
+ const d=read('assets/village-elections/manifest.json').datasets.find(x=>x.id==='1998-township-regional'),reg=read('assets/village-geography.json');let groups=0,votes=0,maps=0,derived=0,variants=0,towns=0;
+ assert.equal(d.counties.some(x=>x.code==='09007'),false);
+ for(const e of d.counties){const s=read(e.file);assert.deepEqual(C.validate(s),[]);groups+=s.units.length;votes+=s.units.reduce((n,u)=>n+u.votes.length,0);towns+=new Set(s.units.map(u=>u.townCode)).size;variants+=s.candidates.filter(c=>c.originalSourceNameVariant).length;for(const u of s.units){assert.ok(u.votes.every(([id])=>id.startsWith(u.contestId+':')));derived+=Number(u.invalidVotesBasis!=='printed');}
+ const n=Object.keys(s.historicalReferenceScope.unitCodes).length,plan=C.shardGeometrySelection(reg,s);if(n){assert.equal(plan.status,'historical_reference');assert.equal(plan.exactElectionDayBoundary,false);assert.equal(C.shardReferenceMatches(s,plan.files.flatMap(read)).size,n);maps+=n;}else assert.equal(plan.status,'boundary_pending');
+ }
+ assert.deepEqual([d.counties.length,groups,votes,maps,towns,derived,variants],[17,5781,15631,2478,314,21,5]);
+});

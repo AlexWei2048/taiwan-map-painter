@@ -27,6 +27,8 @@ class ReleaseTests(unittest.TestCase):
         m=load('verify_published_release')
         self.assertTrue(m.public('assets/village-elections/2026-mayor-regional/10017.json'))
         self.assertTrue(m.public('reports/village-evaluation.json'))
+        self.assertTrue(m.public('reports/village-completeness-issues/1996-national-assembly-regional.json'))
+        self.assertFalse(m.public('reports/village-completeness-issues/unknown.zip'))
         self.assertFalse(m.public('sources/history-expansion/research/raw.tar.gz'))
         with patch.object(m.urllib.request,'urlopen',return_value=io.BytesIO(b'good')):
             self.assertIsNone(m.verify(('index.html',hashlib.sha256(b'good').hexdigest()),'test',1))
@@ -34,6 +36,16 @@ class ReleaseTests(unittest.TestCase):
             self.assertEqual(m.verify(('index.html',hashlib.sha256(b'bad').hexdigest()),'test',1),('index.html','sha256 mismatch'))
         with patch.object(m.urllib.request,'urlopen',side_effect=OSError('unavailable')):
             self.assertIsNotNone(m.verify(('index.html','invalid'),'test',1))
+    def test_sharded_village_audit_release_verifies_every_detail_file(self):
+        m=load('verify_published_release')
+        entry={'dataset':'1996-national-assembly-regional','issues':{'file':'village-completeness-issues/1996-national-assembly-regional.json','sha256':'a'*64,'count':0}}
+        index={'schemaVersion':2,'issueStorage':{'format':'dataset-json-array-v1'},'datasets':[entry]}
+        self.assertEqual(m.issue_shards(index),{'reports/'+entry['issues']['file']:'a'*64})
+        self.assertEqual(m.issue_shards({'schemaVersion':1}),{})
+        with self.assertRaises(ValueError):
+            m.issue_shards(dict(index,datasets=[entry,entry]))
+        with self.assertRaises(ValueError):
+            m.issue_shards(dict(index,datasets=[dict(entry,issues=dict(entry['issues'],file='../wrong.json'))]))
     def test_required_gate_names_and_full_suite(self):
         w=(ROOT/'.github/workflows/checks.yml').read_text()
         v=(ROOT/'.github/workflows/visual-regression.yml').read_text()

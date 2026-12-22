@@ -52,7 +52,7 @@ node --test tests/village-election-core.test.cjs
 
 - 数据：`assets/village-elections/manifest.json`、各县市分片；候选人传记保留`candidacyRef`，不重复人工维护。
 - 原件与认领：`sources/villages/`；同源分发与独立核验状态分别保留。
-- 审计：`reports/village-completeness.json`，可定位年→类别/票种→县市→乡镇→原始单元→具体问题。未知分母为null，不计算100%。
+- 审计：`reports/village-completeness.json`，索引保留原有数据集、县市及乡镇统计；每个数据集的 issues 指向按数据集分片的完整原问题数组（路径、数量、SHA-256）。用 `node scripts/village-audit-shards.cjs reports --verify` 验证全量，或去掉 --verify 无损重建原 schemaVersion 1 JSON。可定位年→类别/票种→县市→乡镇→原始单元→具体问题。未知分母为null，不计算100%。
 - 队列：`reports/village-backfill-queue.json`，与上级定期/补选任务分离，沿用稳定村里任务ID。
 - 前端：`history-village-core.js`、`history-villages.js/css`；旧县市/乡镇模块保持原有计算规则。
 

@@ -76,8 +76,13 @@
 | 1995-legislative-regional | 7510 | 7494 | 0 | 16 | 122242 | 2685 | 0 |
 | 2002-township-regional | 5575 | 5575 | 0 | 0 | 16394 | 2768 | 0 |
 | 2005-township-regional | 5991 | 5975 | 0 | 16 | 15484 | 2934 | 0 |
+| 1994-governor-regional | 6563 | 6563 | 0 | 0 | 32815 | 2455 | 0 |
+| 2002-mayor-regional | 912 | 912 | 0 | 0 | 3213 | 513 | 0 |
+| 2006-mayor-regional | 413 | 413 | 0 | 0 | 2478 | 182 | 0 |
+| 1996-national-assembly-regional | 7501 | 7501 | 0 | 0 | 60521 | 2682 | 0 |
+| 1998-township-regional | 5781 | 5781 | 0 | 0 | 15631 | 2478 | 0 |
 
-缺口逐县市→乡镇→村里见 `village-completeness.json`；村里级原始行保留 `boundaryStatus`、`verification`、`comparability`。乡镇认领任务见 `village-backfill-queue.json`。三源记录与差异裁定见 `sources/villages/`。
+缺口逐县市→乡镇→村里见 `village-completeness.json` 索引及其逐数据集 `village-completeness-issues/*.json`（完整原字段可按哈希无损重建）；村里级原始行保留 `boundaryStatus`、`verification`、`comparability`。乡镇认领任务见 `village-backfill-queue.json`。三源记录与差异裁定见 `sources/villages/`。
 
 ## 2026五县市少数民族议员逐所原始票表
 
@@ -133,10 +138,10 @@
 
 ## 分项核验与范围发现
 
-已收录 1256 个县市票种批次。重新计算上级小计 221115 项，已存投开票所与统计单元对应 200228 条（按票种计）。原表合并单元 1463 个，范围待确认单元 1869 个。原表未列村里代码 220651 个。异常 0 项。
+已收录 1322 个县市票种批次。重新计算上级小计 231548 项，已存投开票所与统计单元对应 200228 条（按票种计）。原表合并单元 1463 个，范围待确认单元 1869 个。原表未列村里代码 241821 个。异常 0 项。
 
 可按原表成员整组显示的合并单元 236 个。单独计数，不计入单村里参考匹配、当届准确边界或数据补齐。
 
-定期乡镇及分票种复核任务 20677 项，另有 431 项届次范围发现。补选按独立场次列出 175 项。目录尚未穷尽，三项均不是缺失村里数。
+定期乡镇及分票种复核任务 21782 项，另有 366 项届次范围发现。补选按独立场次列出 175 项。目录尚未穷尽，三项均不是缺失村里数。
 
 [分项评价](village-evaluation.json) · [定期任务](village-backfill-queue.json) · [补选任务](village-by-election-queue.json) · [口径与操作](../docs/village-elections.md)
