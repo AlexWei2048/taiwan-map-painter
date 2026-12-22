@@ -3080,6 +3080,53 @@
       "license": "https://data.gov.tw/license",
       "exactElectionDayBoundary": false,
       "corroboration": "reports/research-handoffs/20261222-2018-mayor-reference-corroboration/map18-proof.json"
+    },
+    {
+      "version": "atlas-10309-six-metro-mayor-corroborated",
+      "date": "2014-07-01",
+      "datePrecision": "month",
+      "displayDate": "2014-07（六直辖市历史参考）",
+      "available": true,
+      "status": "historical_reference",
+      "electionScope": {
+        "2014-11-29": {
+          "mayor": [
+            "regional"
+          ]
+        }
+      },
+      "countyFiles": {
+        "63000": "assets/village-history/2014-07-01/63000-metro-reference.json",
+        "65000": "assets/village-history/2014-07-01/65000-metro-reference.json",
+        "68000": "assets/village-history/2014-07-01/68000-metro-reference.json",
+        "66000": "assets/village-history/2014-07-01/66000-metro-reference.json",
+        "67000": "assets/village-history/2014-07-01/67000-metro-reference.json",
+        "64000": "assets/village-history/2014-07-01/64000-metro-reference.json"
+      },
+      "sha256": "5cd6f2988af63386033fb0612daac110caab043e1bead80d76f9939d96903db6",
+      "sha256Basis": "sha256(concatenated lowercase SHA-256 of render files sorted by county code)",
+      "renderSHA256ByCounty": {
+        "63000": "b46b1463ae12c1524f5f751385e253012f32453559070ec54ec325e7b178a1df",
+        "65000": "1941a37e8f5c58b15e5cf87740bd381fab52b17af23e7087366e518a5b6e7ead",
+        "68000": "8cd216246560476e100ba30b80cc2d9447064639a381478b5072439f7c553736",
+        "66000": "f406866b968107916821bd1277dfcd0f41d6efa6f899b3b6d7dad1450d414275",
+        "67000": "b4decba0ead0cd9c38feaaf3e07bae255973dbc67530cae07ccb511418661c85",
+        "64000": "5727d9ddac9450c54c32ab66b8478df0f47369cc41ae99003a32aed22af2b9d4"
+      },
+      "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10309",
+      "sourceHashes": {
+        "63000": "d2cfbad240c113862054540588dba86eb8b85ba4a2d4e9c87206c0c1be131a4a",
+        "65000": "6a4f87f4dcdc0fb73cd3a17d31d940e8e2a3c86a075a9b40035d14ed8f2486be",
+        "68000": "a2bb86e6048ef696ba6095e6ea1fe5dfbfd17913e4717a6ff688907835ca13ac",
+        "66000": "d5846625f31651249aaca1ed3197a39822fb551d6336324d79b9fa19c76a4ab9",
+        "67000": "b39da6c761908e10c3297f4966fae7a4f1da6901c5ddb73420c28bcf69f0dbd1",
+        "64000": "bb971ec9e19cac1e71997dde6d2c66a9baea91a15a903f83f42430e552a43dad"
+      },
+      "excluded": [],
+      "offmapParts": [],
+      "attribution": "内政部 SEGIS 2014-07，Kaz9487/tw-election-atlas 简化转制，政府资料开放授权条款第1版",
+      "license": "https://data.gov.tw/license",
+      "exactElectionDayBoundary": false
     }
   ],
   "relations": [],
