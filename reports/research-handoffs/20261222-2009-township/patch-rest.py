@@ -1,0 +1,10 @@
+from pathlib import Path
+import os
+root=Path(os.environ['ISLAND_ROOT']);ver='atlas-segis-201101-2009-township-corroborated'
+p=root/'scripts/village-reconciliation.cjs';s=p.read_text()
+a=s.index(" if(s.year===2014&&s.office==='township'&&s.ballot==='regional')");b=s.index(" if([2014,2022,2026].includes(s.year)&&s.office==='township'",a);part=s[a:b].replace('2014','2009').replace('20261222-2009-ordinary-township/scope-index.json','20261222-2009-township/scope-index.json.gz').replace("p=>JSON.parse(fs.readFileSync(p)))[s.countyCode]","p=>JSON.parse(zlib.gunzipSync(fs.readFileSync(p))))[s.countyCode]",1).replace("u.contestId!==r[5]||!batches","u.contestId!==r[5]||u.originalReportingKey!==r[7]||(s.historicalReferenceScope?.unitCodes?.[u.id]??null)!==r[8]||(u.referenceMayorReportingKey??null)!==r[9]||u.archiveReportingKey!==r[10]||!batches");p.write_text(s[:a]+part+s[a:])
+p=root/'history-villages.js';s=p.read_text().replace("'atlas-segis-201101-2009-county-mayor-corroborated',",f"'{ver}','atlas-segis-201101-2009-county-mayor-corroborated',").replace(r'(2009-(?:mayor|council)-',r'(2009-(?:mayor|council|township)-');p.write_text(s)
+for f in ['index.html','map-v60.html','history-villages.js','history-loader.js','tests/yunlin-village-assets-version.test.cjs']:
+ p=root/f;p.write_text(p.read_text().replace('20261222-2009-county-council-v1','20261222-2009-township-v1'))
+p=root/'tests/history-dated-village-map.test.cjs';s=p.read_text().replace("assert.ok(plan.date<=s.electionDate||",f"assert.ok(plan.date<=s.electionDate||(plan.version==='{ver}'&&s.year===2009&&s.office==='township'&&plan.date==='2011-01-01')||",1).replace("s.office==='council'?s.units.find","['council','township'].includes(s.office)?s.units.find",1).replace("{'2009-mayor-regional':3439","{'2009-mayor-regional':3439,'2009-township-regional':3165").replace('[155977,47]','[159142,47]');p.write_text(s)
+p=root/'tests/history-east-coast-village-reference.test.cjs';p.write_text(p.read_text().replace('a.equal(v.length,39)','a.equal(v.length,40)'))
