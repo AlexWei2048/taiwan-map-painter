@@ -581,6 +581,64 @@ function kinmen2018CouncilMatches(s,features){
  return out;
 }
 
+const chiayiCity2018CouncilReferenceHash='5243fcd5671706018023c4cb02f7a3ffb9464e7a78dfa518bb37dfd754eac80d';
+function checkedChiayiCity2018CouncilReference(s){
+ const a=s?.historicalReferenceScope,m=a?.unitCodes, ballot=s?.ballot;
+ return s?.year===2018&&s.electionDate==='2018-11-24'&&s.nature==='regular'&&s.countyCode==='10020'&&s.county==='嘉义市'&&s.mapRenderable===false&&
+  (s.office==='council'&&ballot==='regional'&&a?.version==='atlas-10711-chiayi-city-council-corroborated')&&a.date==='2018-11-30'&&m&&!Array.isArray(m)&&Object.keys(m).length===71&&
+  new Set(Object.values(m)).size===71&&s.units?.length===84&&new Set(s.units.map(u=>u.id)).size===84&&s.units.every(u=>
+   u.unitType==='village'&&u.county===s.county&&u.countyCode===s.countyCode&&/^10020[0-9]{7}$/.test(u.sourceCode)&&
+   (['太平里','林森里','北榮里','保安里','北湖里','下埤里','竹村里','大溪里','垂楊里','車店里','慶安里','獅子里','紅瓦里'].includes(u.nameOfficial)?!Object.hasOwn(m,u.id):m[u.id]===u.sourceCode.slice(0,8)+u.sourceCode.slice(-3)&&m[u.id].startsWith(u.townCode)));
+}
+function chiayiCity2018CouncilPlan(registry,s){
+ const pending={status:'boundary_pending',version:null,date:null,files:[]};
+ if(!checkedChiayiCity2018CouncilReference(s))return pending;
+ // The 11/30 cut is later than voting. The Chiayi City reference match does not certify the election-day boundary.
+ const a=s.historicalReferenceScope,v=registry.versions?.find(x=>x.version===a.version&&x.date===a.date&&x.available===true&&x.status==='historical_reference'&&x.exactElectionDayBoundary===false);
+ const f='assets/village-history/2018-11-30/10020.json';
+ if(!v||v.countyFiles?.['10020']!==f||v.sha256!=='221919d0118ec862aac7f9ed29148d28090b5df0661aacbd77ba7d80297e68e2'||v.renderSHA256ByCounty?.['10020']!==chiayiCity2018CouncilReferenceHash)return pending;
+ return {status:'historical_reference',version:v.version,date:v.date,displayDate:v.displayDate,files:[f],source:v.source,sha256:chiayiCity2018CouncilReferenceHash,attribution:v.attribution,exactElectionDayBoundary:false};
+}
+function chiayiCity2018CouncilMatches(s,features){
+ const out=new Map();if(!checkedChiayiCity2018CouncilReference(s))return out;
+ const byId=new Map();
+ for(const f of features)byId.set(f.id,byId.has(f.id)?null:f);
+ for(const u of s.units){
+  const x=byId.get(s.historicalReferenceScope.unitCodes[u.id]);
+  if(x&&x.county===s.county&&x.townId===u.townCode&&x.nameOfficial===u.nameOfficial&&x.d)out.set(u.id,x);
+ }
+ return out;
+}
+
+const chiayiCounty2018CouncilReferenceHash='606a1e79940bb6f89e5372fcdc058064aff55587a1a3a01005c5ee6e65950b84';
+function checkedChiayiCounty2018CouncilReference(s){
+ const a=s?.historicalReferenceScope,m=a?.unitCodes, ballot=s?.ballot;
+ return s?.year===2018&&s.electionDate==='2018-11-24'&&s.nature==='regular'&&s.countyCode==='10010'&&s.county==='嘉义县'&&s.mapRenderable===false&&
+  ((s.office==='council'&&['regional','mountain'].includes(ballot)||['township','mayor'].includes(s.office)&&ballot==='regional')&&a?.version==='atlas-10711-chiayi-county-taixing-precision')&&a.date==='2018-11-30'&&m&&!Array.isArray(m)&&Object.keys(m).length===357&&
+  new Set(Object.values(m)).size===357&&s.units?.length===357&&new Set(s.units.map(u=>u.id)).size===357&&s.units.every(u=>
+   u.unitType==='village'&&u.county===s.county&&u.countyCode===s.countyCode&&/^10010[0-9]{7}$/.test(u.sourceCode)&&
+   (s.office==='mayor'?u.votes?.every(([id])=>id.startsWith('2018-mayor:'+s.county+':regional:')):u.contestId?.startsWith('2018-'+s.office+':'+s.county+':'+ballot+':'))&&m[u.id]===u.sourceCode.slice(0,8)+u.sourceCode.slice(-3)&&m[u.id].startsWith(u.townCode));
+}
+function chiayiCounty2018CouncilPlan(registry,s){
+ const pending={status:'boundary_pending',version:null,date:null,files:[]};
+ if(!checkedChiayiCounty2018CouncilReference(s))return pending;
+ // The 11/30 cut is later than voting. The Chiayi County reference match does not certify the election-day boundary.
+ const a=s.historicalReferenceScope,v=registry.versions?.find(x=>x.version===a.version&&x.date===a.date&&x.available===true&&x.status==='historical_reference'&&x.exactElectionDayBoundary===false);
+ const f='assets/village-history/2018-11-30/10010-taixing-precision.json';
+ if(!v||v.countyFiles?.['10010']!==f||v.sha256!=='4833450b4dfd47c56d7c0b7d4619e06994e79b78fdb74bb7d04b72f4a1929727'||v.renderSHA256ByCounty?.['10010']!==chiayiCounty2018CouncilReferenceHash)return pending;
+ return {status:'historical_reference',version:v.version,date:v.date,displayDate:v.displayDate,files:[f],source:v.source,sha256:chiayiCounty2018CouncilReferenceHash,attribution:v.attribution,exactElectionDayBoundary:false};
+}
+function chiayiCounty2018CouncilMatches(s,features){
+ const out=new Map();if(!checkedChiayiCounty2018CouncilReference(s))return out;
+ const byId=new Map();
+ for(const f of features)byId.set(f.id,byId.has(f.id)?null:f);
+ for(const u of s.units){
+  const x=byId.get(s.historicalReferenceScope.unitCodes[u.id]);
+  if(x&&x.county===s.county&&x.townId===u.townCode&&x.nameOfficial===u.nameOfficial&&x.d)out.set(u.id,x);
+ }
+ return out;
+}
+
 const mayor2018Counts=Object.freeze({"09007":[9,1],"09020":[37,37],"10004":[192,192],"10005":[275,275],"10007":[589,586],"10008":[262,260],"10009":[391,375],"10010":[357,356],"10013":[463,461],"10014":[147,146],"10015":[176,175],"10017":[157,157],"10018":[122,120],"63000":[456,454],"65000":[1032,1027],"66000":[625,624],"67000":[649,646]});
 const mayor2018Version='atlas-10711-mayor-corroborated';
 function checkedMayor2018Reference(s){
@@ -684,6 +742,8 @@ function four2018Matches(s,features){
 }
 
 function shardGeometrySelection(registry,s){
+ if(s?.historicalReferenceScope?.version==='atlas-10711-chiayi-county-taixing-precision')return chiayiCounty2018CouncilPlan(registry,s);
+ if(s?.historicalReferenceScope?.version==='atlas-10711-chiayi-city-council-corroborated')return chiayiCity2018CouncilPlan(registry,s);
  if(s?.historicalReferenceScope?.version==='atlas-10711-kinmen-council-township-corroborated')return kinmen2018CouncilPlan(registry,s);
  if(s?.historicalReferenceScope?.version==='atlas-10711-hualien-luoshan-topology')return hualien2018CouncilPlan(registry,s);
  if(s?.historicalReferenceScope?.version==='atlas-10711-hsinchu-township-adjudicated')return hsinchu2018CouncilPlan(registry,s);
@@ -736,6 +796,8 @@ const canonicalCouncilReferenceAdds=Object.freeze({"10002-plains":{"2026-11-28:c
 // Both villages are documented in the same final vote and station-scope originals; map reference only.
 const taitungVillageScopeAdds=Object.freeze({"10014-plains":{"2026-11-28:council:10014:08:卑南鄉:美農村":["10014040007","美农村"],"2026-11-28:council:10014:11:東河鄉:北源村":["10014070001","北源村"]},"10014-mountain":{"2026-11-28:council:10014:12:卑南鄉:美農村":["10014040007","美农村"],"2026-11-28:council:10014:12:東河鄉:北源村":["10014070001","北源村"]}});
 function shardReferenceMatches(s,features){
+ if(s?.historicalReferenceScope?.version==='atlas-10711-chiayi-county-taixing-precision')return chiayiCounty2018CouncilMatches(s,features);
+ if(s?.historicalReferenceScope?.version==='atlas-10711-chiayi-city-council-corroborated')return chiayiCity2018CouncilMatches(s,features);
  if(s?.historicalReferenceScope?.version==='atlas-10711-kinmen-council-township-corroborated')return kinmen2018CouncilMatches(s,features);
  if(s?.historicalReferenceScope?.version==='atlas-10711-hualien-luoshan-topology')return hualien2018CouncilMatches(s,features);
  if(s?.historicalReferenceScope?.version==='atlas-10711-hsinchu-township-adjudicated')return hsinchu2018CouncilMatches(s,features);

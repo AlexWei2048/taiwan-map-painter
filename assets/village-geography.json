@@ -2767,6 +2767,69 @@
       "license": "https://data.gov.tw/license",
       "exactElectionDayBoundary": false,
       "corroboration": "reports/research-handoffs/20261222-2018-mayor-reference-corroboration/map18-proof.json"
+    },
+    {
+      "version": "atlas-10711-chiayi-city-council-corroborated",
+      "date": "2018-11-30",
+      "datePrecision": "day",
+      "displayDate": "2018-11-30（历史参考；嘉义市71村里历史参考，13留表）",
+      "available": true,
+      "status": "historical_reference",
+      "electionScope": {
+        "2018-11-24": {
+          "council": [
+            "regional"
+          ]
+        }
+      },
+      "countyFiles": {
+        "10020": "assets/village-history/2018-11-30/10020.json"
+      },
+      "sha256": "221919d0118ec862aac7f9ed29148d28090b5df0661aacbd77ba7d80297e68e2",
+      "sha256Basis": "sha256(concatenated lowercase SHA-256 of render files sorted by county code)",
+      "renderSHA256ByCounty": {
+        "10020": "5243fcd5671706018023c4cb02f7a3ffb9464e7a78dfa518bb37dfd754eac80d"
+      },
+      "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/107",
+      "attribution": "内政部／国土测绘中心历史村里资料，Kaz9487/tw-election-atlas 简化转制，政府资料开放授权条款第1版",
+      "license": "https://data.gov.tw/license",
+      "exactElectionDayBoundary": false,
+      "corroboration": "reports/research-handoffs/20261222-2018-mayor-reference-four-holds/map18-proof.json"
+    },
+    {
+      "version": "atlas-10711-chiayi-county-taixing-precision",
+      "date": "2018-11-30",
+      "datePrecision": "day",
+      "displayDate": "2018-11-30（历史参考；太兴村原图投影精度恢复）",
+      "available": true,
+      "status": "historical_reference",
+      "electionScope": {
+        "2018-11-24": {
+          "council": [
+            "regional",
+            "mountain"
+          ],
+          "township": [
+            "regional"
+          ],
+          "mayor": [
+            "regional"
+          ]
+        }
+      },
+      "countyFiles": {
+        "10010": "assets/village-history/2018-11-30/10010-taixing-precision.json"
+      },
+      "sha256": "4833450b4dfd47c56d7c0b7d4619e06994e79b78fdb74bb7d04b72f4a1929727",
+      "sha256Basis": "sha256(concatenated lowercase SHA-256 of render files sorted by county code)",
+      "renderSHA256ByCounty": {
+        "10010": "606a1e79940bb6f89e5372fcdc058064aff55587a1a3a01005c5ee6e65950b84"
+      },
+      "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/107",
+      "attribution": "内政部／国土测绘中心历史村里资料，Kaz9487/tw-election-atlas 简化转制，政府资料开放授权条款第1版",
+      "license": "https://data.gov.tw/license",
+      "exactElectionDayBoundary": false,
+      "corroboration": "reports/research-handoffs/20261222-chiayi-county-taixing-precision/taixing-precision-proof.json"
     }
   ],
   "relations": [],
