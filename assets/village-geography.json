@@ -4362,6 +4362,104 @@
       "attribution": "内政部 SEGIS 2011-01、村里界空间图层历次变更说明；Kaz9487/tw-election-atlas 简化转制；桃园另据内政部2014改制前后区里名称代码对照表；历史参考非当届法定界",
       "exactElectionDayBoundary": false,
       "notes": "2005-01至2008-12十二历史户政村里名册逐版同码同名，独立历史几何参考，不声称当届法定界。"
+    },
+    {
+      "version": "atlas-segis-201101-1997-mayor-nccu-corroborated",
+      "date": "2011-01-01",
+      "datePrecision": "month",
+      "displayDate": "2011-01（1997年县市长历史参考，投票日之后）",
+      "available": true,
+      "status": "historical_reference",
+      "electionScope": {
+        "1997-11-29": {
+          "mayor": [
+            "regional"
+          ]
+        }
+      },
+      "countyFiles": {
+        "10001": "assets/village-history/2011-01-01/10001-2008-reference.json",
+        "10002": "assets/village-history/2011-01-01/10002-2008-reference.json",
+        "10004": "assets/village-history/2011-01-01/10004-2008-reference.json",
+        "10006": "assets/village-history/2011-01-01/10006-2008-reference.json",
+        "10008": "assets/village-history/2011-01-01/10008-2008-reference.json",
+        "10009": "assets/village-history/2011-01-01/10009-2008-reference.json",
+        "10011": "assets/village-history/2011-01-01/10011-2008-reference.json",
+        "10012": "assets/village-history/2011-01-01/10012-2008-reference.json",
+        "10013": "assets/village-history/2011-01-01/10013-2008-reference.json",
+        "10014": "assets/village-history/2011-01-01/10014-2008-reference.json",
+        "10016": "assets/village-history/2011-01-01/10016-2008-reference.json"
+      },
+      "sha256": "4da7fa0dd1ead50d1e394e082fce029331f2b8813d1b852483a7cf7f41957033",
+      "sha256Basis": "sha256(concatenated lowercase SHA-256 of render files sorted by county code)",
+      "renderSHA256ByCounty": {
+        "10001": "32bba1b41289e6cf487c7f77a3d94430dee4cef9c9d99c6e3cc83636afec7dee",
+        "10002": "2d879ad73b68745d0598abbe128d791334f1d7d390d5ee62bbf21aa0c2c83224",
+        "10004": "70e7b44e285f811e030eb388d9068d14dd9e6ad5466304c039b1dd029682e9ae",
+        "10006": "f433e5f3f97dd81cb4d5620058c083060666a1a1d37c1277bd6afdca42535e77",
+        "10008": "3a734b72d8f24e78720c71a22adabb8bc62ec0ccdaa7a2ed4f95500886a1b763",
+        "10009": "b9ae2f26489cb4a9f5d51b5c963deee5491a28a733f6129a5a57c9ad2bfcc92b",
+        "10011": "b4af59af254921d523ee7bbf11985df0325a69314a6598736309c55dd4aeaec9",
+        "10012": "80a7c21996d41c98b7929c2189174c8ec625e8a711c6c260ddf3d5d1bd1eb15c",
+        "10013": "954f56d7cf94bf2d061428ff15a844970571b08ce94b1d424c3f0ff4117de35d",
+        "10014": "f865b6db56a7b1c2f57d45fb378a30d02abc5373781ade9ebbff1d99205def54",
+        "10016": "58755c157ca9192c3ee83743ce10ddc7f3e0a0098a5890fd63c7adf0514ebf15"
+      },
+      "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012",
+      "attribution": "内政部 SEGIS 2011-01、村里界空间图层历次变更说明；Kaz9487/tw-election-atlas 简化转制；桃园另据内政部2014改制前后区里名称代码对照表；历史参考非当届法定界",
+      "exactElectionDayBoundary": false,
+      "notes": "政大当届村里票表与中选会直接上级核验；当届整乡原名册和2004-01至2008-12十三版户政原名册、代码严格相同，参考2011-01图形唯一对应；非当届法定界，不证明跨年同一性。"
+    },
+    {
+      "version": "atlas-segis-201101-2001-mayor-nccu-corroborated",
+      "date": "2011-01-01",
+      "datePrecision": "month",
+      "displayDate": "2011-01（2001年县市长历史参考，投票日之后）",
+      "available": true,
+      "status": "historical_reference",
+      "electionScope": {
+        "2001-12-01": {
+          "mayor": [
+            "regional"
+          ]
+        }
+      },
+      "countyFiles": {
+        "10001": "assets/village-history/2011-01-01/10001-2008-reference.json",
+        "10002": "assets/village-history/2011-01-01/10002-2008-reference.json",
+        "10003": "assets/village-history/2011-01-01/10003-2008-reference.json",
+        "10004": "assets/village-history/2011-01-01/10004-2008-reference.json",
+        "10006": "assets/village-history/2011-01-01/10006-2008-reference.json",
+        "10008": "assets/village-history/2011-01-01/10008-2008-reference.json",
+        "10009": "assets/village-history/2011-01-01/10009-2008-reference.json",
+        "10011": "assets/village-history/2011-01-01/10011-2008-reference.json",
+        "10012": "assets/village-history/2011-01-01/10012-2008-reference.json",
+        "10013": "assets/village-history/2011-01-01/10013-2008-reference.json",
+        "10014": "assets/village-history/2011-01-01/10014-2008-reference.json",
+        "10016": "assets/village-history/2011-01-01/10016-2008-reference.json",
+        "10018": "assets/village-history/2011-01-01/10018-2008-reference.json"
+      },
+      "sha256": "3f320e9f577a0e386d6355976cb8fd9a34f0a7adbd4ff2dec5e9bf6e22af605e",
+      "sha256Basis": "sha256(concatenated lowercase SHA-256 of render files sorted by county code)",
+      "renderSHA256ByCounty": {
+        "10001": "32bba1b41289e6cf487c7f77a3d94430dee4cef9c9d99c6e3cc83636afec7dee",
+        "10002": "2d879ad73b68745d0598abbe128d791334f1d7d390d5ee62bbf21aa0c2c83224",
+        "10003": "daed52d815be4970471aeb92bda380b29779da0584ad8706315b7d3165a8408e",
+        "10004": "70e7b44e285f811e030eb388d9068d14dd9e6ad5466304c039b1dd029682e9ae",
+        "10006": "f433e5f3f97dd81cb4d5620058c083060666a1a1d37c1277bd6afdca42535e77",
+        "10008": "3a734b72d8f24e78720c71a22adabb8bc62ec0ccdaa7a2ed4f95500886a1b763",
+        "10009": "b9ae2f26489cb4a9f5d51b5c963deee5491a28a733f6129a5a57c9ad2bfcc92b",
+        "10011": "b4af59af254921d523ee7bbf11985df0325a69314a6598736309c55dd4aeaec9",
+        "10012": "80a7c21996d41c98b7929c2189174c8ec625e8a711c6c260ddf3d5d1bd1eb15c",
+        "10013": "954f56d7cf94bf2d061428ff15a844970571b08ce94b1d424c3f0ff4117de35d",
+        "10014": "f865b6db56a7b1c2f57d45fb378a30d02abc5373781ade9ebbff1d99205def54",
+        "10016": "58755c157ca9192c3ee83743ce10ddc7f3e0a0098a5890fd63c7adf0514ebf15",
+        "10018": "91acb9689478e18d890075dbfe775d4285d4014184a468b71f430ed042046047"
+      },
+      "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012",
+      "attribution": "内政部 SEGIS 2011-01、村里界空间图层历次变更说明；Kaz9487/tw-election-atlas 简化转制；桃园另据内政部2014改制前后区里名称代码对照表；历史参考非当届法定界",
+      "exactElectionDayBoundary": false,
+      "notes": "政大当届村里票表与中选会直接上级核验；当届整乡原名册和2004-01至2008-12十三版户政原名册、代码严格相同，参考2011-01图形唯一对应；非当届法定界，不证明跨年同一性。"
     }
   ],
   "relations": [],
