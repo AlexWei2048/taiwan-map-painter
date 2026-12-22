@@ -2700,6 +2700,73 @@
       "license": "https://data.gov.tw/license",
       "exactElectionDayBoundary": false,
       "corroboration": "reports/research-handoffs/20261222-2018-mayor-reference-corroboration/map18-proof.json"
+    },
+    {
+      "version": "atlas-10711-hualien-luoshan-topology",
+      "date": "2018-11-30",
+      "datePrecision": "day",
+      "displayDate": "2018-11-30（历史参考；罗山村原始自交拓扑修复）",
+      "available": true,
+      "status": "historical_reference",
+      "electionScope": {
+        "2018-11-24": {
+          "council": [
+            "regional",
+            "plains",
+            "mountain"
+          ],
+          "township": [
+            "regional"
+          ],
+          "mayor": [
+            "regional"
+          ]
+        }
+      },
+      "countyFiles": {
+        "10015": "assets/village-history/2018-11-30/10015-luoshan-topology.json"
+      },
+      "sha256": "26c9e72211f715364647a69aa03cc4c2da87355efdfe09e6b8951496c79fff86",
+      "sha256Basis": "sha256(concatenated lowercase SHA-256 of render files sorted by county code)",
+      "renderSHA256ByCounty": {
+        "10015": "edac974fef9c865e8dd768c1a9fdb1f5868a98b107ff4d71dbccb7ffaef36baf"
+      },
+      "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/107",
+      "attribution": "内政部／国土测绘中心历史村里资料，Kaz9487/tw-election-atlas 简化转制，政府资料开放授权条款第1版",
+      "license": "https://data.gov.tw/license",
+      "exactElectionDayBoundary": false,
+      "corroboration": "reports/research-handoffs/20261222-hualien-luoshan-topology/luoshan-topology-proof.json"
+    },
+    {
+      "version": "atlas-10711-kinmen-council-township-corroborated",
+      "date": "2018-11-30",
+      "datePrecision": "day",
+      "displayDate": "2018-11-30（历史参考；金门县37村里历史参考）",
+      "available": true,
+      "status": "historical_reference",
+      "electionScope": {
+        "2018-11-24": {
+          "council": [
+            "regional"
+          ],
+          "township": [
+            "regional"
+          ]
+        }
+      },
+      "countyFiles": {
+        "09020": "assets/village-history/2018-11-30/09020.json"
+      },
+      "sha256": "3805d3013f854cd760f6423584cf642552bdd7ea95a2aab5a37ea75b9d0b0a5a",
+      "sha256Basis": "sha256(concatenated lowercase SHA-256 of render files sorted by county code)",
+      "renderSHA256ByCounty": {
+        "09020": "45938fc43629d8127e35e98ad85e06b70cfe6e5e93a9511b248a638042440c30"
+      },
+      "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/107",
+      "attribution": "内政部／国土测绘中心历史村里资料，Kaz9487/tw-election-atlas 简化转制，政府资料开放授权条款第1版",
+      "license": "https://data.gov.tw/license",
+      "exactElectionDayBoundary": false,
+      "corroboration": "reports/research-handoffs/20261222-2018-mayor-reference-corroboration/map18-proof.json"
     }
   ],
   "relations": [],
