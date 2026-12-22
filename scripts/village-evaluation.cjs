@@ -90,9 +90,9 @@ function catalog(matrix,by,recorded){
    // Matrix aliases are cycle labels, not proof of a village's historical identity.
    const region=row.county;
    const options=region.split('／');
-   const matches=recorded.filter(r=>r.office===office&&r.year===year&&options.includes(r.county));
+   const matches=recorded.filter(r=>r.office===office&&(r.year===year||office==='mayor'&&year===2010&&r.year===2009&&r.date==='2009-12-05')&&options.includes(r.county));
    if(matches.length){
-    for(const m of matches){regular.push(m);seen.add(m.id)}
+    for(const m of matches){regular.push(m.year===year?m:{...m,cycle:year});seen.add(m.id)}
     continue;
    }
    const state=cell.status==='na'?'na':cell.status==='error'?'error':cell.status==='unknown'?'unknown':'missing';

@@ -3626,6 +3626,83 @@
       "attribution": "内政部 SEGIS 2011-01（来源包日期10012，实际原始资料日期据方法说明）；Kaz9487/tw-election-atlas 简化转制；内政部户政司2010改制前后区里名称代码对照表；仅供历史参考",
       "license": "https://data.gov.tw/license",
       "exactElectionDayBoundary": false
+    },
+    {
+      "version": "atlas-segis-201101-2009-county-mayor-corroborated",
+      "date": "2011-01-01",
+      "datePrecision": "month",
+      "displayDate": "2011-01（2009县市长历史参考）",
+      "available": true,
+      "status": "historical_reference",
+      "electionScope": {
+        "2009-12-05": {
+          "mayor": [
+            "regional"
+          ]
+        }
+      },
+      "countyFiles": {
+        "10002": "assets/village-history/2011-01-01/10002-2009-mayor-reference.json",
+        "10003": "assets/village-history/2011-01-01/10003-2009-mayor-reference.json",
+        "10004": "assets/village-history/2011-01-01/10004-2009-mayor-reference.json",
+        "10005": "assets/village-history/2011-01-01/10005-2009-mayor-reference.json",
+        "10007": "assets/village-history/2011-01-01/10007-2009-mayor-reference.json",
+        "10008": "assets/village-history/2011-01-01/10008-2009-mayor-reference.json",
+        "10009": "assets/village-history/2011-01-01/10009-2009-mayor-reference.json",
+        "10010": "assets/village-history/2011-01-01/10010-2009-mayor-reference.json",
+        "10013": "assets/village-history/2011-01-01/10013-2009-mayor-reference.json",
+        "10014": "assets/village-history/2011-01-01/10014-2009-mayor-reference.json",
+        "10015": "assets/village-history/2011-01-01/10015-2009-mayor-reference.json",
+        "10016": "assets/village-history/2011-01-01/10016-2009-mayor-reference.json",
+        "09007": "assets/village-history/2011-01-01/09007-2009-mayor-reference.json",
+        "09020": "assets/village-history/2011-01-01/09020-2009-mayor-reference.json",
+        "10017": "assets/village-history/2011-01-01/10017-2009-mayor-reference.json",
+        "10018": "assets/village-history/2011-01-01/10018-2009-mayor-reference.json"
+      },
+      "sha256": "424b8e251873cfa7c98792bbcb1ad4e3528eaf18149513d5b082816b58eb39e6",
+      "sha256Basis": "sha256(concatenated lowercase SHA-256 of render files sorted by county code)",
+      "renderSHA256ByCounty": {
+        "10002": "e7643c79d0d8e8323b839f59eb6d77088a3afce5bc1712eb8f42da81af352cbb",
+        "10003": "30b1b073d0475c2e14569a2ab28ba6c90ed3b5456c717cb5cf1d94f40aad6c32",
+        "10004": "2dd384fea44e68adfd022ef82cc613285756c7de5d9ff002b68b43c9181855b3",
+        "10005": "0549085b5214d98019dafe27b2059f249c1d18abb0b23d0e08d8e4410f518fcc",
+        "10007": "bb1054e9ade850ec244950cdcd8b4f6809ac4bd3a798d9d0daed50e8acfc9a5f",
+        "10008": "1505f51faf2bf6e69d033e35c1232964d746f37a5077e29768e23838abea768f",
+        "10009": "e78058c3531da96d0844f4fefa40a6f5736e2ecb827c73bc76e3b57611a544c8",
+        "10010": "75fe31a7c97e34db70f2dc1a69a08c6c5bdb65da314788b95a138dbc71fdb3c9",
+        "10013": "411c3d7c35fbb545ac058ce4216827e706ffc8f219579b592f9bad554a9e50a7",
+        "10014": "b26ce710034b56db3c724f284fe7184f881ead2c57c4c166fd3b8e78218fd3d8",
+        "10015": "470731c3a4dbc715276a9a6b9a2db4e29c40e975b26333a95bccfc4d37902d67",
+        "10016": "380787e11da69743cf463b7fd234b8165e1ea5efa04410022866e374a642088e",
+        "09007": "8d246f57231020a7548797cbfdfc4428cbe06ac167b2dc729b2d42ef3c9c3e53",
+        "09020": "f1ef7537109920acbd82b2b7d85af8aaf630299a7a4135f24df1d7355ba0ddad",
+        "10017": "1b8273661261a354df53529564962fce1a9300f2eacf8f3cf458ca00cdaec24f",
+        "10018": "09bce3225b9747948dccf2c80dca365e2040c2bdce83e6de1fa6e602ca778e3f"
+      },
+      "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012",
+      "sourceHashes": {
+        "10002": "fa8e489fe3d4fccb5a4d4616effbe8a78014a3744783662578a7fda033a558dc",
+        "10003": "c652a60688c4a31959966678bbd4f637d97d2b583248eccb255724a77ff928c7",
+        "10004": "66fa32feef5f7307b724c82bc971eccc5e02b82f22b947b171475f54b7b3e607",
+        "10005": "cc9252dd9a7afa970e1e340a17746f332425b75e54886b7a77e45272d4e874e9",
+        "10007": "1822297ca5d5dc7d298b4768aadbb62b61b89b115bb666a85024b5892f6e6002",
+        "10008": "2fc600636e7cf0dee7859b2634fce182328a413408d9471ef2cd1d81e9130d4f",
+        "10009": "913346c79044a84658c0fde0be47b3ae396d3951c2fa519e3d0fa62e5103d746",
+        "10010": "0cd8adebbf5a8bbd90d178181368bd82d80cedaa1fd728e7d256d7c13ab4cebd",
+        "10013": "d5dd7d04bbf054d7ec0879df6a606cb9a8f7ccfd9ce66578ab74adecdbe4ecd1",
+        "10014": "5b52a3747c5970da588a2f4c0ddc506bb1f54ee14bce007f770c048b068e0ecb",
+        "10015": "44b54f531b703a4b19596e65033c2eb997093ff18eaed26f0b0c1561be8feb53",
+        "10016": "9aa044e921d540e4ad2b947a51b5f57c73af559fb47930ca8f53afe7c6aa7d0d",
+        "09007": "4b42f538b7af508260a16e27a79e46e065cb71aa1c182e190666e507060e119b",
+        "09020": "a9ad6b3b97f86dd502bbd279ba1012add6048b5ea1748c832687decd4324e365",
+        "10017": "4aec083d18993e5f75827c0dd60be08dba52f4cea615b2c86facc5f14374880f",
+        "10018": "12fd73532ef534ea2c261e5143f9ad19a44aa4c009bc6bd9850b22226e445c33"
+      },
+      "excluded": [],
+      "offmapParts": [],
+      "attribution": "内政部 SEGIS 2011-01、村里界空间图层历次变更说明；Kaz9487/tw-election-atlas 简化转制；桃园另据内政部2014改制前后区里名称代码对照表；历史参考非当届法定界",
+      "license": "https://data.gov.tw/license",
+      "exactElectionDayBoundary": false
     }
   ],
   "relations": [],
