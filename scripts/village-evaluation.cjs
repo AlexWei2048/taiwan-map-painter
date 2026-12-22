@@ -100,7 +100,7 @@ function catalog(matrix,by,recorded){
    const preMerge2008={'10019':'原台中市','10006':'原台中县','10021':'原台南市','10011':'原台南县','64000':'原高雄市','10012':'原高雄县'};
    // Match pre-merger data to historical matrix geography; this does not change the election-day record.
    const matrixCounty=r=>r.year<2010&&preMerge2008[r.countyCode]?preMerge2008[r.countyCode]:r.county;
-   const matches=recorded.filter(r=>r.office===office&&(r.year===year||office==='mayor'&&[1998,2002].includes(year)&&r.year===year-1||['mayor','council'].includes(office)&&year===2006&&r.year===2005&&r.date==='2005-12-03'||['mayor','council'].includes(office)&&year===2010&&r.year===2009&&r.date==='2009-12-05')&&options.includes(matrixCounty(r)));
+   const matches=recorded.filter(r=>r.office===office&&(r.year===year||office==='mayor'&&year===1994&&r.year===1993&&r.date==='1993-11-27'&&r.countyCode==='09007'&&r.county==='连江县'||office==='mayor'&&[1998,2002].includes(year)&&r.year===year-1||['mayor','council'].includes(office)&&year===2006&&r.year===2005&&r.date==='2005-12-03'||['mayor','council'].includes(office)&&year===2010&&r.year===2009&&r.date==='2009-12-05')&&options.includes(matrixCounty(r)));
    if(matches.length){
     for(const m of matches){regular.push(m.year===year?m:{...m,cycle:year});seen.add(m.id)}
     continue;

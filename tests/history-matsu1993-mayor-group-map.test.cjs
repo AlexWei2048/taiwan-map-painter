@@ -10,3 +10,10 @@ test('1993 Matsu all seven whole-group reference shapes; no exact election-day b
  const u=C.shardCombinedReferences(s,f).get('matsu:1993:mayor:0002');a.equal(u.wholeGroupOnly,true);a.equal(u.memberIds.length,6);
  const t=structuredClone(s);t.units[1].historicalHouseholdMemberCodes.reverse();a.equal(C.shardGeometrySelection(g,t).status,'boundary_pending');a.equal(C.shardCombinedReferences(t,f).size,0);
 });
+
+test('1993 mayor shard matches only its precise 1993/94 core cycle; no duplicate or generic fallback',()=>{
+ const V=require('../scripts/village-evaluation.cjs'),r={id:'1993-mayor-regional:09007',office:'mayor',year:1993,date:'1993-11-27',county:s.county,countyCode:s.countyCode,file:'assets/village-elections/1993-mayor-regional/09007.json',units:7};
+ const matrix={offices:{mayor:{rows:[{county:'连江县',years:[{year:1994,status:'partial'}]}]}}},by={contests:[]};
+ const x=V.catalog(matrix,by,[r]);a.equal(x.regular.length,1);a.equal(x.regular[0].year,1993);a.equal(x.regular[0].cycle,1994);a.equal(x.discovery.length,0);
+ a.throws(()=>V.catalog(matrix,by,[{...r,date:'1993-11-28'}]),/未匹配核心场次/);
+});
