@@ -122,6 +122,19 @@ function reconcile(s){
  }
 
 
+
+ if(s.year===2014&&s.office==='council'&&['63000','65000','68000','66000','67000','64000'].includes(s.countyCode)&&['regional','plains','mountain'].includes(s.ballot)){
+  const proof=read('reports/research-handoffs/20261222-2014-metro-council/scope-index.json.gz',p=>JSON.parse(zlib.gunzipSync(fs.readFileSync(p))))[s.countyCode+'-'+s.ballot];
+  const data=read('assets/history-local-2014.json',p=>JSON.parse(fs.readFileSync(p))),towns=read('assets/history-council-town-2014.json',p=>JSON.parse(fs.readFileSync(p)));
+  if(!proof||s.units.length!==Object.keys(proof).length||new Set(s.units.map(u=>u.id)).size!==s.units.length)return {checks,issues:[...issues,{scope:s.county,field:'metro2014_council_scope',state:'conflict'}]};
+  const contests=data.contests.filter(c=>c.election_id==='2014-council'&&c.county_name===s.county&&c.electorate===s.ballot),batches=new Map(contests.map(c=>[c.contest_id,[]]));
+  if(!contests.length)return {checks,issues:[...issues,{scope:s.county,field:'metro2014_council_parent',state:'conflict'}]};
+  for(const u of s.units){const r=proof[u.id];if(!r||u.nameOfficial!==r[0]||u.townCode!==r[1]||u.unitType!==r[2]||u.sourceCode!==r[3]||u.town!==r[4]||u.contestId!==r[5]||u.districtCode!==r[6]||!batches.has(u.contestId)){issues.push({scope:u.id,field:'metro2014_council_scope',state:'conflict'});continue;}batches.get(u.contestId).push(u);}
+  for(const contest of contests){const roster=data.candidacies.filter(c=>c.contest_id===contest.contest_id),ids=new Set(roster.map(c=>c.candidacy_id)),group=batches.get(contest.contest_id);if(!roster.length||!group.length||group.some(u=>u.votes.length!==ids.size||u.votes.some(([id])=>!ids.has(id))))issues.push({scope:contest.contest_id,field:'metro2014_council_candidates',state:'conflict'});record(contest.contest_id,group,contest,Object.fromEntries(roster.map(c=>[c.ballot_number,c.votes])));
+   const t=towns.contests.find(x=>x.contest_id===contest.contest_id);if(t){const seen=new Set(),actual=new Map();for(const u of group){for(const [id,n] of u.votes){const k=u.townOfficial+'|'+id;actual.set(k,(actual.get(k)||0)+n);}}for(const r of t.rows){const k=r.town_official+'|'+r.candidacy_id;seen.add(k);if(actual.get(k)===r.votes)checks++;else issues.push({scope:k,field:'metro2014_council_town',actual:actual.get(k),expected:r.votes,state:'conflict'});}if(seen.size!==actual.size||[...actual.keys()].some(k=>!seen.has(k)))issues.push({scope:contest.contest_id,field:'metro2014_council_town_scope',state:'conflict'});}
+  }
+  return {checks,issues};
+ }
  if(s.year===2014&&s.office==='township'&&s.ballot==='regional'){
   const proof=read('reports/research-handoffs/20261222-2014-ordinary-township/scope-index.json',p=>JSON.parse(fs.readFileSync(p)))[s.countyCode];
   const data=read('assets/history-local-2014.json',p=>JSON.parse(fs.readFileSync(p)));
