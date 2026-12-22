@@ -10,3 +10,19 @@ for(const [ballot,code] of [['regional','10002'],['regional','10014'],['plains',
  if(partial){const loc=p.locator('#villageMap path[data-unit="'+partial.id+'"]');assert.equal(await loc.count(),1);assert.ok((await loc.getAttribute('aria-label')).includes('原印有效票')||!['#000099','#1B9431'].includes(await loc.getAttribute('fill')));}
  });
 }
+
+for(const office of ['council','township'])test('2002 Lienchiang '+office+' eight original groups and seven safe reference paths',{timeout:90000},async t=>{
+ const s=read('../assets/village-elections/2002-'+office+'-regional/09007.json'),b=await chromium.launch({headless:true,executablePath:process.env.CHROMIUM_EXECUTABLE_PATH});t.after(()=>b.close());
+ const p=await b.newPage({viewport:{width:1280,height:920}}),errs=[];p.on('pageerror',e=>errs.push(e.message));
+ await p.goto(base+'#/history/'+office+'/2002/'+encodeURIComponent(s.county)+'?level=village&villageBallot=regional');
+ await p.locator('#villageMatsu2002Scope').waitFor();
+ const d=await p.evaluate(()=>{const d=HistoryVillages.getData(),g=d.geometryByCounty.get('09007');return {units:d.units.length,single:d.matches.size,combined:d.combined.size,reference:g.status,legal:g.exactElectionDayBoundary,held:d.units.filter(u=>!d.matches.has(u.id)&&!d.combined.has(u.id)).map(u=>u.stationIds[0])}});
+ assert.deepEqual(d,{units:8,single:1,combined:6,reference:'historical_reference',legal:false,held:['0003']});
+ assert.equal(await p.locator('#villageMap path[data-unit]').count(),7);assert.equal(await p.locator('#villageMap [data-combined-members]').count(),6);
+ assert.match(await p.locator('#villageMatsu2002Scope').innerText(),/整组着色不拆票/);
+ await p.selectOption('#villageTownFilter','09007010');
+ assert.equal(await p.locator('#villageMap path[data-unit]').count(),2);
+ const u=s.units[1];await p.selectOption('#villageFilter',u.id);const detail=p.locator('#villageDetail');await detail.waitFor();
+ const text=await detail.innerText();assert.match(text,/福沃/);assert.ok(text.includes(String(u.statistics.valid_votes)));assert.ok(text.includes(String(u.votes[0][1])));
+ assert.deepEqual(errs,[]);
+});
