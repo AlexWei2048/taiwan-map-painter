@@ -3127,6 +3127,80 @@
       "attribution": "内政部 SEGIS 2014-07，Kaz9487/tw-election-atlas 简化转制，政府资料开放授权条款第1版",
       "license": "https://data.gov.tw/license",
       "exactElectionDayBoundary": false
+    },
+    {
+      "version": "atlas-10309-fifteen-county-mayor-corroborated",
+      "date": "2014-07-01",
+      "datePrecision": "month",
+      "displayDate": "2014-07（十五县市历史参考）",
+      "available": true,
+      "status": "historical_reference",
+      "electionScope": {
+        "2014-11-29": {
+          "mayor": [
+            "regional"
+          ]
+        }
+      },
+      "countyFiles": {
+        "10004": "assets/village-history/2014-07-01/10004-county-reference.json",
+        "10005": "assets/village-history/2014-07-01/10005-county-reference.json",
+        "10007": "assets/village-history/2014-07-01/10007-county-reference.json",
+        "10008": "assets/village-history/2014-07-01/10008-county-reference.json",
+        "10009": "assets/village-history/2014-07-01/10009-county-reference.json",
+        "10010": "assets/village-history/2014-07-01/10010-county-reference.json",
+        "10013": "assets/village-history/2014-07-01/10013-county-reference.json",
+        "10002": "assets/village-history/2014-07-01/10002-county-reference.json",
+        "10014": "assets/village-history/2014-07-01/10014-county-reference.json",
+        "10016": "assets/village-history/2014-07-01/10016-county-reference.json",
+        "10017": "assets/village-history/2014-07-01/10017-county-reference.json",
+        "10018": "assets/village-history/2014-07-01/10018-county-reference.json",
+        "10020": "assets/village-history/2014-07-01/10020-county-reference.json",
+        "09020": "assets/village-history/2014-07-01/09020-county-reference.json",
+        "09007": "assets/village-history/2014-07-01/09007-county-reference.json"
+      },
+      "sha256": "78a0189a809c423455cb898cb04700ff4af6bcd2c28dff432f820c3d8a4ca934",
+      "sha256Basis": "sha256(concatenated lowercase SHA-256 of render files sorted by county code)",
+      "renderSHA256ByCounty": {
+        "10004": "c3072b032faffe9bc3dc0b40a4514ac0db0dd0ee63c3e1e2137ff53babc47a10",
+        "10005": "4812d5b148f008fd6d99b659acc072b03c6b9a3c08395d535b2ccd4d35011ff3",
+        "10007": "7f5c09df489b1282910f8efaf427d21a70963b14ed9ed59e689a54aabf5fa69d",
+        "10008": "c526694b06ab6ecfd5f1def249d9e9d60b383c94b94d7e840d5373da7372d158",
+        "10009": "154f0de284103de4d699731f6c2eaf05d761137ff7404967c58f168bd3e09166",
+        "10010": "af0ee94346f46e0fe56987e554a20024ad894d0c56297685188e2c96e5747bdf",
+        "10013": "bb637b8c31638b80a736c1379e9a6e75e835b3a98eab48f41eb228ec5fef589b",
+        "10002": "896cab5a838f290f3e37a2c7458611544f890085dbbe000ee0313f14c3809c39",
+        "10014": "720d56a060d7df96aeffee923e969b695df96aaef4573489459c4367d1ab2dce",
+        "10016": "43f723d6efcc9395392a9c7ccb80a00077568392651c61357a9d7ea081cdde43",
+        "10017": "ed3f961d6013f4b63d2df5a5fd32ea204be227743642816629d7fcb106e0e719",
+        "10018": "386a6a5dbfb68089e542945017a14e6e51d45a34628d838ba8d83f044eb1263e",
+        "10020": "eb07731d4b5766bf147fe109563a30d27cd796fa7dcca68a7b9d9cdab7ffecae",
+        "09020": "f8eb528501d553ae27dcd64fd1a7f7d98d34e58a5dc4f07d4d701875de784f24",
+        "09007": "91bd1860be9b90638b0b3fff94e0a1ef3b64a70bf006a3b3388d18ba26a67a04"
+      },
+      "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10309",
+      "sourceHashes": {
+        "10004": "a0a9dc44680b7b9dded46995b140f9348a1998cec5c252e2494e3fd518c59fe2",
+        "10005": "d5761bf552d34f23c279da82e72b54d2c0a156ed89cd87369dc1f769e6844cfc",
+        "10007": "bda3e51da38bd99cc43128ef01e2baafc35c598635c37588b7eb651058b70df9",
+        "10008": "1fe0fc50c53f5062fe894112f8d74b10aca6f9fdba72649c8845bc4c584a8d0c",
+        "10009": "aa3111585cacf5ba93a54667c6c49b669b478a82a7f3c337d2c48b71a214897b",
+        "10010": "872b22e9b964b27ac85f71370f71766b5993e6a7bc2a3a2dbd3dcc335e4cd850",
+        "10013": "62266be4bb4f8af9a77a8779ec671d4683605ae9613fdd1a938b741f19fe2b63",
+        "10002": "5801926924ece6c89d684e4ea0fa4c2d35f8b359866d3010e62ce35292668328",
+        "10014": "44822a303be31a2aaab484dd416692e1601d3ba306bfa83729aefeb1d8aef453",
+        "10016": "65bc0dbdb2c77b5479c8347a2b1b80a02b7746f8c98c8073e22152cef8a53789",
+        "10017": "252d50af32ad2f33eefaa76d2c80ea8b97501af291223a4864f7e6ec62b4c746",
+        "10018": "1b1aa4f8bdf536ec45832ce5e2342647ecb5fda2834a96287305f392e6507862",
+        "10020": "e9be1ee3fab700b8077a7f28431fad4525da629e677f9dc03c094af8c68f8c25",
+        "09020": "f5163a1473164cbc0223da66c67942639167c89013c242cd4332efc9768193e0",
+        "09007": "235f4e6e181de3d602b3ecdb25181efd6473bb4407221f3dc522e25d82bf453e"
+      },
+      "excluded": [],
+      "offmapParts": [],
+      "attribution": "内政部 SEGIS 2014-07，Kaz9487/tw-election-atlas 简化转制，政府资料开放授权条款第1版",
+      "license": "https://data.gov.tw/license",
+      "exactElectionDayBoundary": false
     }
   ],
   "relations": [],

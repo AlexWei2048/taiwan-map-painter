@@ -1,0 +1,18 @@
+from pathlib import Path
+import json
+src=Path(__file__).parent
+v=next(x for x in json.load(open('assets/village-geography.json'))['versions'] if x['version']=='atlas-10309-fifteen-county-mayor-corroborated')
+a=json.load(open(src/'county-summary.json'));scope={}
+for c,q in a.items():
+ d=json.load(open('assets/village-elections/2014-mayor-regional/'+c+'.json'));held=[u['id'] for u in d['units'] if u['id'] not in d['historicalReferenceScope']['unitCodes']]
+ scope[c]=dict(county=d['county'],rows=q['units'],n=q['maps'],held=held,combined={u['id']:[u['nameOfficial'],u['townCode']] for u in d['units'] if u['unitType']=='combined'},file=v['countyFiles'][c],hash=v['renderSHA256ByCounty'][c])
+p=Path('history-village-core.js');s=p.read_text();start=s.index('function checkedMetro2014MayorReference');end=s.index('const mountainChief2018Reference',start)
+part='const county2014MayorReference=Object.freeze('+json.dumps(scope,ensure_ascii=False,separators=(',',':'))+');\n'+s[start:end].replace('Metro2014Mayor','County2014Mayor').replace('metro2014Mayor','county2014Mayor').replace('atlas-10309-six-metro-mayor-corroborated','atlas-10309-fifteen-county-mayor-corroborated')
+part=part.replace("s.countyCode==='66000'&&u.id==='66:000:00:060:9999'&&u.nameOfficial==='福恩里、協和里'","c.combined[u.id]?.[0]===u.nameOfficial&&c.combined[u.id]?.[1]===u.townCode").replace('5cd6f2988af63386033fb0612daac110caab043e1bead80d76f9939d96903db6',v['sha256'])
+s=s.replace('const mountainChief2018Reference=',part+'\nconst mountainChief2018Reference=',1).replace(" if(s?.historicalReferenceScope?.version==='atlas-10309-six-metro-mayor-corroborated')return metro2014MayorPlan"," if(s?.historicalReferenceScope?.version==='atlas-10309-fifteen-county-mayor-corroborated')return county2014MayorPlan(registry,s);\n if(s?.historicalReferenceScope?.version==='atlas-10309-six-metro-mayor-corroborated')return metro2014MayorPlan").replace(" if(s?.historicalReferenceScope?.version==='atlas-10309-six-metro-mayor-corroborated')return metro2014MayorMatches"," if(s?.historicalReferenceScope?.version==='atlas-10309-fifteen-county-mayor-corroborated')return county2014MayorMatches(s,features);\n if(s?.historicalReferenceScope?.version==='atlas-10309-six-metro-mayor-corroborated')return metro2014MayorMatches");p.write_text(s)
+p=Path('scripts/village-reconciliation.cjs');s=p.read_text().replace(' const localMayor='," const county2014=s.year===2014&&s.electionDate==='2014-11-29'&&s.office==='mayor'&&s.ballot==='regional'&&"+json.dumps(list(a))+".includes(s.countyCode);\n const localMayor=").replace('||metro2014||','||metro2014||county2014||',1).replace("if(metro2014){\n   const proof=read('reports/research-handoffs/20261222-2014-six-metro-mayor/scope-index.json',","if(metro2014||county2014){\n   const proof=read(county2014?'reports/research-handoffs/20261222-2014-fifteen-county-mayor/scope-index.json':'reports/research-handoffs/20261222-2014-six-metro-mayor/scope-index.json',");p.write_text(s)
+p=Path('history-villages.js');s=p.read_text().replace("'atlas-10309-six-metro-mayor-corroborated']","'atlas-10309-six-metro-mayor-corroborated','atlas-10309-fifteen-county-mayor-corroborated']");p.write_text(s)
+for p in map(Path,['index.html','map-v60.html','history-villages.js','history-loader.js','tests/yunlin-village-assets-version.test.cjs']):
+ p.write_text(p.read_text().replace('20261222-2014-six-metro-mayor-v1','20261222-2014-fifteen-county-mayor-v1'))
+p=Path('tests/history-dated-village-map.test.cjs');p.write_text(p.read_text().replace("'2014-mayor-regional':4387","'2014-mayor-regional':7760").replace('[102240,47]','[105613,47]'))
+p=Path('tests/history-east-coast-village-reference.test.cjs');p.write_text(p.read_text().replace('a.equal(v.length,28)','a.equal(v.length,29)'))
