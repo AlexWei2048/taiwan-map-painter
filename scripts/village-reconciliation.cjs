@@ -227,10 +227,11 @@ function reconcile(s){
   compareScope(c,s.units,q.county[c],rows.filter(z=>z.level==='county'));
   return {checks,issues};
  }
- if(s.year===2018&&s.electionDate==='2018-11-24'&&(s.countyCode==='10002'||s.countyCode==='10004'&&s.office==='council')&&
+ const city2018Council=s.office==='council'&&(s.countyCode==='63000'||s.countyCode==='65000'&&['plains','mountain'].includes(s.ballot));
+ if(s.year===2018&&s.electionDate==='2018-11-24'&&(s.countyCode==='10002'||s.countyCode==='10004'&&s.office==='council'||city2018Council)&&
     (s.office==='council'&&['regional','plains','mountain'].includes(s.ballot)||s.office==='township'&&s.ballot==='regional')){
-  const yilan=s.countyCode==='10002',expectedUnits=yilan?233:192,scopeFlag=yilan?'cec_2018_yilan':'cec_2018_hsinchu';
-  const e=read(yilan?'reports/research-handoffs/20261222-yilan-2018-four-ballots/scope-index.json':'reports/research-handoffs/20261222-hsinchu-2018-council-three/scope-index.json',p=>JSON.parse(fs.readFileSync(p)))[s.office+'-'+s.ballot];
+  const yilan=s.countyCode==='10002',expectedUnits=city2018Council?(s.countyCode==='63000'?456:1032):yilan?233:192,scopeFlag=city2018Council?'cec_2018_two_city':yilan?'cec_2018_yilan':'cec_2018_hsinchu';
+  const e=read(city2018Council?'reports/research-handoffs/20261222-two-city-2018-council/scope-index.json':yilan?'reports/research-handoffs/20261222-yilan-2018-four-ballots/scope-index.json':'reports/research-handoffs/20261222-hsinchu-2018-council-three/scope-index.json',p=>JSON.parse(fs.readFileSync(p)))[(city2018Council?s.countyCode+'-':'')+s.office+'-'+s.ballot];
   const d=read('assets/history-local-2018.json',p=>JSON.parse(fs.readFileSync(p)));
   if(!e||s.units.length!==expectedUnits||Object.keys(e).length!==expectedUnits)
     return {checks,issues:[...issues,{scope:s.county,field:scopeFlag+'_original_scope',state:'conflict'}]};

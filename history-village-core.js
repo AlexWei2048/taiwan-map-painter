@@ -555,8 +555,43 @@ function mayor2018Matches(s,features){
  return out;
 }
 
+const city2018CouncilVersion='atlas-10711-two-city-council-corroborated';
+const city2018CouncilReferences=Object.freeze({
+ '63000': ['台北市',456,454,['regional','plains','mountain'],'893505d5b74301eca3473be3b7183d1224aa72ff67479ded57702af0f6cb6d7a'],
+ '65000': ['新北市',1032,1027,['plains','mountain'],'f5a91e0b33feff3a3185cd1d650af20cfa35c8eca58e7fc7dd8a6593da4bb199'],
+});
+function checkedCity2018CouncilReference(s){
+ const a=s?.historicalReferenceScope,m=a?.unitCodes,q=city2018CouncilReferences[s?.countyCode];
+ if(!q||s.year!==2018||s.electionDate!=='2018-11-24'||s.nature!=='regular'||s.office!=='council'||s.county!==q[0]||!q[3].includes(s.ballot)||
+ s.mapRenderable!==false||a?.version!==city2018CouncilVersion||a.date!=='2018-11-30'||!m||Array.isArray(m))return false;
+ const pins=Object.values(m),u=s.units;
+ return u?.length===q[1]&&new Set(u.map(x=>x.id)).size===q[1]&&pins.length===q[2]&&new Set(pins).size===q[2]&&
+ u.filter(x=>Object.hasOwn(m,x.id)&&x.unitType==='village'&&x.countyCode===s.countyCode&&x.county===s.county&&
+ /^[0-9]{11}$/.test(m[x.id])&&/^[0-9]{12}$/.test(x.sourceCode)&&m[x.id].startsWith(x.townCode)&&
+ m[x.id]===x.sourceCode.slice(0,8)+x.sourceCode.slice(-3)).length===q[2];
+}
+function city2018CouncilPlan(registry,s){
+ const pending={status:'boundary_pending',version:null,date:null,files:[]};
+ if(!checkedCity2018CouncilReference(s))return pending;
+ const a=s.historicalReferenceScope,pin=city2018CouncilReferences[s.countyCode][4];
+ const v=registry.versions?.find(x=>x.version===a.version&&x.date===a.date&&x.available===true&&x.status==='historical_reference'&&x.exactElectionDayBoundary===false);
+ const f='assets/village-history/2018-11-30/'+s.countyCode+'.json';
+ if(!v||v.sha256!=='bab47252f964c2167e0500010dadcb2d684f6da661654ca9d3cf4dc822bcb689'||v.countyFiles?.[s.countyCode]!==f||v.renderSHA256ByCounty?.[s.countyCode]!==pin)return pending;
+ return {status:v.status,version:v.version,date:v.date,displayDate:v.displayDate,files:[f],source:v.source,sha256:pin,attribution:v.attribution,exactElectionDayBoundary:false};
+}
+function city2018CouncilMatches(s,features){
+ const out=new Map();if(!checkedCity2018CouncilReference(s))return out;
+ const byId=new Map();for(const f of features)byId.set(f.id,byId.has(f.id)?null:f);
+ for(const u of s.units){
+  if(!Object.hasOwn(s.historicalReferenceScope.unitCodes,u.id))continue;
+  const f=byId.get(s.historicalReferenceScope.unitCodes[u.id]);
+  if(f&&f.county===s.county&&f.townId===u.townCode&&f.nameOfficial===u.nameOfficial&&typeof f.d==='string'&&f.d)out.set(u.id,f);
+ }
+ return out;
+}
+
 function shardGeometrySelection(registry,s){
- if(s?.historicalReferenceScope)return s.year===2016?party2016Plan(registry,s):s.year===2018?(s.countyCode==='10002'?yilan2018Plan(registry,s):s.office==='council'?hsinchu2018CouncilPlan(registry,s):mayor2018Plan(registry,s)):s.year===2022?council2022FirstPlan(registry,s):central2020Plan(registry,s);
+ if(s?.historicalReferenceScope)return s.year===2016?party2016Plan(registry,s):s.year===2018?(s.countyCode==='10002'?yilan2018Plan(registry,s):s.office==='council'?(s.countyCode==='10004'?hsinchu2018CouncilPlan(registry,s):city2018CouncilPlan(registry,s)):mayor2018Plan(registry,s)):s.year===2022?council2022FirstPlan(registry,s):central2020Plan(registry,s);
  const scope=datedReferenceScope(s);
  if(!scope)return geometrySelection(registry,s.electionDate,s.countyCode,s,s.mapRenderable===false);
  const v=registry.reference,p=s.scopedReference, parts=v?.countyParts?.[s.countyCode];
@@ -604,7 +639,7 @@ const canonicalCouncilReferenceAdds=Object.freeze({"10002-plains":{"2026-11-28:c
 // Both villages are documented in the same final vote and station-scope originals; map reference only.
 const taitungVillageScopeAdds=Object.freeze({"10014-plains":{"2026-11-28:council:10014:08:卑南鄉:美農村":["10014040007","美农村"],"2026-11-28:council:10014:11:東河鄉:北源村":["10014070001","北源村"]},"10014-mountain":{"2026-11-28:council:10014:12:卑南鄉:美農村":["10014040007","美农村"],"2026-11-28:council:10014:12:東河鄉:北源村":["10014070001","北源村"]}});
 function shardReferenceMatches(s,features){
- if(s?.historicalReferenceScope)return s.year===2016?party2016Matches(s,features):s.year===2018?(s.countyCode==='10002'?yilan2018Matches(s,features):s.office==='council'?hsinchu2018CouncilMatches(s,features):mayor2018Matches(s,features)):s.year===2022?council2022FirstMatches(s,features):central2020Matches(s,features);
+ if(s?.historicalReferenceScope)return s.year===2016?party2016Matches(s,features):s.year===2018?(s.countyCode==='10002'?yilan2018Matches(s,features):s.office==='council'?(s.countyCode==='10004'?hsinchu2018CouncilMatches(s,features):city2018CouncilMatches(s,features)):mayor2018Matches(s,features)):s.year===2022?council2022FirstMatches(s,features):central2020Matches(s,features);
  features=usableVillageFeatures(s,features);
  const scope=datedReferenceScope(s);
  if(!scope)return referenceMatches(datedDisplayUnits(s,features),features);
