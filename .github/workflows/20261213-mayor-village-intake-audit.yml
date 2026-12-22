@@ -38,7 +38,7 @@ jobs:
           if(!d||d.sourceUnits<4989||d.candidateVoteCells<15464)throw Error('Village intake absent from audit');
           console.log(JSON.stringify({sourceUnits:d.sourceUnits,candidateVoteCells:d.candidateVoteCells,summary:a.summary}));
           NODE
-          git add reports/research-handoffs/20261213-four-county-original-replay.json reports/village-completeness.json reports/village-completeness.md reports/village-evaluation.json reports/village-backfill-queue.json reports/village-by-election-queue.json
+          git add reports/research-handoffs/20261213-four-county-original-replay.json reports/village-completeness.json reports/village-completeness-issues/ reports/village-completeness.md reports/village-evaluation.json reports/village-backfill-queue.json reports/village-by-election-queue.json
           if ! git diff --cached --quiet; then
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
@@ -51,6 +51,7 @@ jobs:
           name: mayor-village-intake-audit
           path: |
             reports/village-completeness.*
+            reports/village-completeness-issues/*.json
             reports/village-evaluation.json
             reports/village-backfill-queue.json
             reports/village-by-election-queue.json

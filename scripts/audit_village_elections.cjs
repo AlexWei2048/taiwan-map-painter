@@ -54,9 +54,9 @@ for(const d of m.datasets){const total={dataset:d.id,year:d.year,office:d.office
   total.counties.push(county);
  }total.referenceMatchRate=total.sourceUnits?total.referenceMatched/total.sourceUnits:null;total.boundaryCompleteness=null;total.dataCompleteness=null;total.independentStatus='source_and_parent_reconciled; independent review pending';report.datasets.push(total);
 }
-const summary=['# 村里专项完整度审计','','单独统计，不改变上级核心完整度。应有村里数与当届边界未核时，完整度为未知。参考匹配只用于定位。','','| 数据集 | 原始单元 | 单村里 | 合并单元 | 范围待核 | 票格 | 参考匹配 | 当届准确边界 |','|---|---:|---:|---:|---:|---:|---:|---:|',...report.datasets.map(d=>`| ${d.dataset} | ${d.sourceUnits} | ${d.individualVillages} | ${d.combinedUnits} | ${d.unresolvedUnits} | ${d.candidateVoteCells} | ${d.referenceMatched} | ${d.exactBoundaryCount} |`),'','缺口逐县市→乡镇→村里见 `village-completeness.json`；村里级原始行保留 `boundaryStatus`、`verification`、`comparability`。乡镇认领任务见 `village-backfill-queue.json`。三源记录与差异裁定见 `sources/villages/`。'];
+const summary=['# 村里专项完整度审计','','单独统计，不改变上级核心完整度。应有村里数与当届边界未核时，完整度为未知。参考匹配只用于定位。','','| 数据集 | 原始单元 | 单村里 | 合并单元 | 范围待核 | 票格 | 参考匹配 | 当届准确边界 |','|---|---:|---:|---:|---:|---:|---:|---:|',...report.datasets.map(d=>`| ${d.dataset} | ${d.sourceUnits} | ${d.individualVillages} | ${d.combinedUnits} | ${d.unresolvedUnits} | ${d.candidateVoteCells} | ${d.referenceMatched} | ${d.exactBoundaryCount} |`),'','缺口逐县市→乡镇→村里见 `village-completeness.json` 索引及其逐数据集 `village-completeness-issues/*.json`（完整原字段可按哈希无损重建）；村里级原始行保留 `boundaryStatus`、`verification`、`comparability`。乡镇认领任务见 `village-backfill-queue.json`。三源记录与差异裁定见 `sources/villages/`。'];
 V.publish(read,save,report,tasks,recorded,summary);
 // Keep every audit field while avoiding GitHub's 100 MiB single-file limit.
-save('reports/village-completeness.json',report,true);
+const store=require('./village-audit-shards.cjs');store.write(path.join(root,'reports'),report);
 fs.writeFileSync(path.join(root,'reports/village-completeness.md'),summary.join('\n')+'\n');
 console.log(JSON.stringify({datasets:report.datasets.length,units:report.datasets.reduce((n,d)=>n+d.sourceUnits,0),voteCells:report.datasets.reduce((n,d)=>n+d.candidateVoteCells,0),tasks:tasks.length,errors:report.errors}));if(report.errors.length)process.exitCode=1;

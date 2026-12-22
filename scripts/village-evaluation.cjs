@@ -91,7 +91,7 @@ function catalog(matrix,by,recorded){
    const region=row.county;
    const options=region.split('／');
    const preMerge2008={'10019':'原台中市','10006':'原台中县','10021':'原台南市','10011':'原台南县','64000':'原高雄市','10012':'原高雄县'};
-   const matrixCounty=r=>(([1995,1996,1998,2000,2001,2004,2008].includes(r.year)&&['president','legislative'].includes(r.office))||(r.year===2005&&['mayor','national-assembly'].includes(r.office))||([1997,2001].includes(r.year)&&r.office==='mayor')||([2002,2005].includes(r.year)&&r.office==='township'))&&preMerge2008[r.countyCode]?preMerge2008[r.countyCode]:r.county;
+   const matrixCounty=r=>(([1995,1996,1998,2000,2001,2004,2008].includes(r.year)&&['president','legislative'].includes(r.office))||(r.year===2005&&['mayor','national-assembly'].includes(r.office))||(r.year===1996&&r.office==='national-assembly')||([1997,2001].includes(r.year)&&r.office==='mayor')||([1998,2002,2005].includes(r.year)&&r.office==='township')||(r.year===1994&&r.office==='governor'))&&preMerge2008[r.countyCode]?preMerge2008[r.countyCode]:r.county;
    const matches=recorded.filter(r=>r.office===office&&(r.year===year||office==='mayor'&&[1998,2002].includes(year)&&r.year===year-1||office==='mayor'&&year===2006&&r.year===2005&&r.date==='2005-12-03'||['mayor','council'].includes(office)&&year===2010&&r.year===2009&&r.date==='2009-12-05')&&options.includes(matrixCounty(r)));
    if(matches.length){
     for(const m of matches){regular.push(m.year===year?m:{...m,cycle:year});seen.add(m.id)}
@@ -138,10 +138,26 @@ function publish(read,save,report,tasks,recorded,summary){
   }
  }
 
+ // Regional 1996 assembly rows must not erase discovery for national indigenous ballots.
+ for(const r of recorded.filter(r=>r.year===1996&&r.office==='national-assembly'&&r.ballot==='regional')){
+  for(const ballot of ['plains','mountain']){
+   if(recorded.some(x=>x.year===1996&&x.office==='national-assembly'&&x.countyCode===r.countyCode&&x.ballot===ballot))continue;
+   const id='1996-national-assembly-'+ballot+':'+r.countyCode;
+   regular.push({id,year:1996,date:r.date,office:r.office,county:r.county,countyCode:r.countyCode,ballot,state:'unknown',expectedVillages:null,status:all('unknown')});
+   tasks.push({id:'village:'+id,year:1996,office:r.office,ballot,county:r.county,state:'pending',fields:['applicable_ballot_scope','original_returns','village_statistics','election_date_roster','boundary']});
+  }
+ }
  for(const r of recorded.filter(x=>x.year===2004&&x.office==='legislative'&&['plains','mountain'].includes(x.ballot)&&['10013','10010'].includes(x.countyCode))){
   const s=read(r.file);if(s.coverageScope!==(r.countyCode==='10013'?'pingtung':'chiayi')+'2004_indigenous_checked_printed_towns')throw Error('2004少数民族民代村里来源范围错误');
   r.state='partial';r.status.votes=r.status.statistics='partial_verified';
   for(const town of s.coverage.remainingTowns)tasks.push({id:'village:'+r.id+':remaining-town:'+town,year:r.year,office:r.office,ballot:r.ballot,county:r.county,town,state:'pending',fields:['remaining_village_returns','remaining_village_statistics','conflict_review','boundary','mapping'],dataFile:r.file});
+ }
+ for(const r of recorded.filter(r=>r.year===1998&&r.office==='township'&&r.ballot==='regional')){
+  const s=read(r.file);if(s.coverageScope!=='township1998_nccu_checked_towns')throw Error('1998乡镇市长原表范围错误');
+  if(s.coverage.status==='partial'){
+   r.state='partial';r.status.votes=r.status.statistics='partial_verified';
+   for(const town of s.coverage.remainingTowns)tasks.push({id:'village:'+r.id+':remaining-town:'+town,year:r.year,office:r.office,ballot:r.ballot,county:r.county,town,state:'pending',fields:['remaining_village_returns','remaining_village_statistics','conflict_review','boundary','mapping'],dataFile:r.file});
+  }
  }
  for(const r of recorded.filter(r=>[2002,2005].includes(r.year)&&r.office==='township'&&r.ballot==='regional')){
   const s=read(r.file);if(s.coverageScope!=='early_township_official_checked_towns')throw Error('早期乡镇市长村里来源范围错误');
@@ -161,6 +177,13 @@ function publish(read,save,report,tasks,recorded,summary){
    const id=r.year+'-legislative-'+ballot+':'+r.countyCode;
    regular.push({id,year:r.year,date:r.date,office:'legislative',county:r.county,countyCode:r.countyCode,ballot,state:'missing',expectedVillages:null,status:{...all('unknown'),votes:'missing',statistics:'missing'}});
    tasks.push({id:'village:'+id,year:r.year,office:'legislative',ballot,county:r.county,state:'pending',fields:['original_returns','village_statistics','election_date_roster','boundary','mapping']});
+  }
+ }
+ for(const r of recorded.filter(r=>[2002,2006].includes(r.year)&&r.office==='mayor')){
+  const s=read(r.file);if(s.coverageScope!=='early_city_mayor_official_checked_towns')throw Error('早期直辖市长范围口径错误');
+  if(s.coverage.status==='partial'){
+   r.state='partial';r.status.votes=r.status.statistics='partial_verified';
+   for(const town of s.coverage.remainingTowns)tasks.push({id:'village:'+r.id+':remaining-town:'+town,year:r.year,office:r.office,ballot:r.ballot,county:r.county,town,state:'pending',fields:['remaining_village_returns','remaining_village_statistics','conflict_review','boundary','mapping'],dataFile:r.file});
   }
  }
  for(const r of recorded.filter(r=>[1997,2001].includes(r.year)&&r.office==='mayor')){
