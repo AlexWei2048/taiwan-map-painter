@@ -25,13 +25,16 @@
 | 2016-legislative-regional | 7825 | 7799 | 26 | 0 | 36427 | 7777 | 0 |
 | 2020-legislative-plains | 7653 | 7626 | 25 | 2 | 76530 | 7533 | 0 |
 | 2020-legislative-mountain | 7653 | 7626 | 25 | 2 | 84183 | 7533 | 0 |
-| 2016-legislative-plains | 8 | 1 | 7 | 0 | 104 | 1 | 0 |
-| 2016-legislative-mountain | 8 | 1 | 7 | 0 | 80 | 1 | 0 |
+| 2016-legislative-plains | 612 | 604 | 8 | 0 | 7956 | 602 | 0 |
+| 2016-legislative-mountain | 612 | 604 | 8 | 0 | 6120 | 602 | 0 |
 | 2018-mayor-regional | 7747 | 7739 | 8 | 0 | 30655 | 0 | 0 |
 | 2018-council-regional | 233 | 233 | 0 | 0 | 1721 | 0 | 0 |
 | 2018-council-plains | 233 | 233 | 0 | 0 | 466 | 0 | 0 |
 | 2018-council-mountain | 233 | 233 | 0 | 0 | 656 | 0 | 0 |
 | 2018-township-regional | 233 | 233 | 0 | 0 | 591 | 0 | 0 |
+| 2022-council-regional | 1004 | 1004 | 0 | 0 | 9471 | 1004 | 0 |
+| 2022-council-plains | 1004 | 1004 | 0 | 0 | 2554 | 1004 | 0 |
+| 2022-council-mountain | 1004 | 1004 | 0 | 0 | 2014 | 1004 | 0 |
 
 缺口逐县市→乡镇→村里见 `village-completeness.json`；村里级原始行保留 `boundaryStatus`、`verification`、`comparability`。乡镇认领任务见 `village-backfill-queue.json`。三源记录与差异裁定见 `sources/villages/`。
 
@@ -89,10 +92,10 @@
 
 ## 分项核验与范围发现
 
-已收录 448 个县市票种批次。重新计算上级小计 88164 项，已存投开票所与统计单元对应 200328 条（按票种计）。原表合并单元 938 个，范围待确认单元 1717 个。原表未列村里代码 28951 个。异常 0 项。
+已收录 467 个县市票种批次。重新计算上级小计 90465 项，已存投开票所与统计单元对应 200328 条（按票种计）。原表合并单元 940 个，范围待确认单元 1717 个。原表未列村里代码 28953 个。异常 0 项。
 
 可按原表成员整组显示的合并单元 212 个。单独计数，不计入单村里参考匹配、当届准确边界或数据补齐。
 
-定期乡镇及分票种复核任务 7277 项，另有 967 项届次范围发现。补选按独立场次列出 175 项。目录尚未穷尽，三项均不是缺失村里数。
+定期乡镇及分票种复核任务 7534 项，另有 962 项届次范围发现。补选按独立场次列出 175 项。目录尚未穷尽，三项均不是缺失村里数。
 
 [分项评价](village-evaluation.json) · [定期任务](village-backfill-queue.json) · [补选任务](village-by-election-queue.json) · [口径与操作](../docs/village-elections.md)

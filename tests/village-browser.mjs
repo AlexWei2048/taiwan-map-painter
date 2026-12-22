@@ -1177,5 +1177,5 @@ test('Village scope in combined mode reports coverage for each ballot independen
  await party.waitFor();await plains.waitFor();
  const msg=await party.innerText();
  assert.match(msg,/22\/22 县市/);assert.doesNotMatch(msg,/其余县市待核|其他县市待核/);
- assert.match(await plains.innerText(),/1\/22 县市，其他县市待核/);
+ assert.match(await plains.innerText(),/3\/22 县市，其他县市待核/);
 });
