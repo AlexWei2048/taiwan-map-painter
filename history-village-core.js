@@ -1503,6 +1503,111 @@ function matsu2002Combined(s,features){
  }
  return out;
 }
+const matsuEarlySpec=Object.freeze({"1995":{"version":"atlas-segis-201101-1995-lienchiang-regional-corroborated","electionDate":"1995-12-02","rows":{"04:002:01:001:0001":["09007010","介壽村、復興村、經澤村","combined","0001",null,["09007010001","09007010002","09007010003"],["介壽村","復興村","福沃村"],["09007010001","09007010002","09007010003"]],"04:002:01:001:0002":["09007010","清水村、仁愛村、津沙村、馬祖村、珠螺村、四維村","combined","0002",null,null,["清水村","仁愛村","津沙村","馬祖村","珠螺村","四維村"],["09007010004","09007010005","09007010006","09007010007","09007010008","09007010009"]],"04:002:01:002:0003":["09007020","塘岐村、后沃村、橋仔村","combined","0003",null,["09007020001","09007020002","09007020003"],["塘岐村","后沃村","橋仔村"],["09007020001","09007020002","09007020003"]],"04:002:01:002:0004":["09007020","白沙村、坂里村、芹壁村","combined","0004",null,["09007020006","09007020005","09007020004"],["白沙村","坂里村","芹壁村"],["09007020006","09007020005","09007020004"]],"04:002:01:003:0005":["09007030","青帆村、田沃村、西坵村","combined","0005",null,["09007030001","09007030002","09007030003"],["青帆村","田沃村","西坵村"],["09007030001","09007030002","09007030003"]],"04:002:01:003:0006":["09007030","大坪村、福正村","combined","0006",null,["09007030005","09007030004"],["大坪村","福正村"],["09007030005","09007030004"]],"04:002:01:004:0007":["09007040","中柳村、樂華村","combined","0007",null,["09007040001","09007040002"],["中柳村","樂華村"],["09007040001","09007040002"]]},"counts":[7,0,6]},"1998":{"version":"atlas-segis-201101-1998-lienchiang-regional-corroborated","electionDate":"1998-12-05","rows":{"04:002:01:001:0001":["09007010","介壽村","village","0001","09007010001",null,["介壽村"],["09007010001"]],"04:002:01:001:0002":["09007010","復興村、福澳村","combined","0002",null,["09007010002","09007010003"],["復興村","福沃村"],["09007010002","09007010003"]],"04:002:01:001:0003":["09007010","清水村、仁愛村、津沙村、馬祖村、珠螺村、四維村","combined","0003",null,null,["清水村","仁愛村","津沙村","馬祖村","珠螺村","四維村"],["09007010004","09007010005","09007010006","09007010007","09007010008","09007010009"]],"04:002:01:002:0004":["09007020","塘岐村、后沃村、橋仔村","combined","0004",null,["09007020001","09007020002","09007020003"],["塘岐村","后沃村","橋仔村"],["09007020001","09007020002","09007020003"]],"04:002:01:002:0005":["09007020","白沙村、坂里村、芹壁村","combined","0005",null,["09007020006","09007020005","09007020004"],["白沙村","坂里村","芹壁村"],["09007020006","09007020005","09007020004"]],"04:002:01:003:0006":["09007030","青帆村、田沃村、西坵村","combined","0006",null,["09007030001","09007030002","09007030003"],["青帆村","田沃村","西坵村"],["09007030001","09007030002","09007030003"]],"04:002:01:003:0007":["09007030","大坪村、福正村","combined","0007",null,["09007030005","09007030004"],["大坪村","福正村"],["09007030005","09007030004"]],"04:002:01:004:0008":["09007040","中柳村、樂華村","combined","0008",null,["09007040001","09007040002"],["中柳村","樂華村"],["09007040001","09007040002"]]},"counts":[8,1,6]}});
+function checkedMatsuEarly(s){
+ const p=matsuEarlySpec[s?.year],a=s?.historicalReferenceScope,m=a?.unitCodes,c=a?.combinedCodes;
+ if(!p||s.electionDate!==p.electionDate||s.office!=='legislative'||s.ballot!=='regional'||s.nature!=='regular'||s.countyCode!=='09007'||s.county!=='连江县'||s.coverageScope!=='matsu1995_1998_official_station_scope_corrected'||s.mapRenderable!==false||a?.version!==p.version||a.date!=='2011-01-01'||!m||!c||s.units.length!==p.counts[0]||Object.keys(m).length!==p.counts[1]||Object.keys(c).length!==p.counts[2]||new Set(s.units.map(u=>u.id)).size!==p.counts[0])return false;
+ const claims=[];
+ for(const u of s.units){
+  const r=p.rows[u.id],members=u.historicalHouseholdMemberCodes||[u.historicalHouseholdVillageCode];
+  if(!r||u.county!==s.county||u.countyCode!==s.countyCode||u.sourceCode!==null||u.townCode!==r[0]||u.nameOfficial!==r[1]||u.unitType!==r[2]||u.stationIds?.length!==1||u.stationIds[0]!==r[3]||(m[u.id]??null)!==r[4]||JSON.stringify(c[u.id]??null)!==JSON.stringify(r[5])||JSON.stringify(u.referenceMemberNames)!==JSON.stringify(r[6])||JSON.stringify(members)!==JSON.stringify(r[7])||members.some(k=>!k.startsWith(u.townCode)))return false;
+  claims.push(...members);
+ }
+ return claims.length===22&&new Set(claims).size===22;
+}
+function matsuEarlyPlan(registry,s){
+ const pending={status:'boundary_pending',version:null,date:null,files:[]};
+ if(!checkedMatsuEarly(s))return pending;
+ const p=matsuEarlySpec[s.year],file='assets/village-history/2011-01-01/09007-2001-legislative-reference.json',hash='9ccd249742497dd5f4adfc930b47577a6001a804a400cac879768e5ccd4f55d1';
+ const v=registry.versions?.find(q=>q.version===p.version&&q.date==='2011-01-01'&&q.available===true&&q.status==='historical_reference'&&q.exactElectionDayBoundary===false);
+ if(!v||v.sha256!=='1bf22f9f8690b889f5c5b93932b2939a75634fa4d6c90813741dc978494f4522'||v.countyFiles?.['09007']!==file||v.renderSHA256ByCounty?.['09007']!==hash)return pending;
+ return {status:'historical_reference',version:v.version,date:v.date,displayDate:v.displayDate,files:[file],source:v.source,sha256:hash,attribution:v.attribution,exactElectionDayBoundary:false};
+}
+function matsuEarlyMatches(s,features){
+ const out=new Map();if(!checkedMatsuEarly(s))return out;const byId=new Map();for(const f of features)byId.set(f.id,byId.has(f.id)?null:f);
+ for(const u of s.units){const f=byId.get(s.historicalReferenceScope.unitCodes[u.id]);if(u.unitType==='village'&&f&&f.nameOfficial===u.referenceMemberNames[0]&&f.county===s.county&&f.townId===u.townCode&&f.townOfficial===u.townOfficial&&f.d)out.set(u.id,f);}
+ return out;
+}
+function matsuEarlyCombined(s,features){
+ const out=new Map();if(!checkedMatsuEarly(s))return out;const byId=new Map();for(const f of features)byId.set(f.id,byId.has(f.id)?null:f);
+ for(const u of s.units.filter(u=>u.unitType==='combined')){
+  const ids=s.historicalReferenceScope.combinedCodes[u.id];if(!ids)continue;const names=u.referenceMemberNames,members=ids.map(id=>byId.get(id));
+  if(members.length!==names.length||members.some((f,i)=>!f||!f.d||f.county!==s.county||f.townId!==u.townCode||f.townOfficial!==u.townOfficial||f.nameOfficial!==names[i]))continue;
+  const box=[0,1,2,3].map(i=>(i<2?Math.min:Math.max)(...members.map(f=>f.box[i])));
+  out.set(u.id,{id:u.id,county:u.county,town:u.town,name:u.name,box,center:members[0].center,labelAnchor:members[0].labelAnchor,memberIds:ids,d:members.map(f=>f.d).join(' ')});
+ }
+ return out;
+}
+const matsu1996Spec=Object.freeze({"president":{"version":"atlas-segis-201101-1996-lienchiang-national-corroborated","electionDate":"1996-03-23","rows":{"09:007:00:010:0001":["09007010","介壽村、復興村、經澤村","combined","0001",null,["09007010001","09007010002","09007010003"],["介壽村","復興村","福沃村"],["09007010001","09007010002","09007010003"]],"09:007:00:010:0002":["09007010","清水村、仁愛村、津沙村、馬祖村、珠螺村、四維村","combined","0002",null,null,["清水村","仁愛村","津沙村","馬祖村","珠螺村","四維村"],["09007010004","09007010005","09007010006","09007010007","09007010008","09007010009"]],"09:007:00:020:0003":["09007020","塘岐村、后沃村、橋仔村","combined","0003",null,["09007020001","09007020002","09007020003"],["塘岐村","后沃村","橋仔村"],["09007020001","09007020002","09007020003"]],"09:007:00:020:0004":["09007020","白沙村、坂里村、芹壁村","combined","0004",null,["09007020006","09007020005","09007020004"],["白沙村","坂里村","芹壁村"],["09007020006","09007020005","09007020004"]],"09:007:00:030:0005":["09007030","青帆村、田沃村、西坵村","combined","0005",null,["09007030001","09007030002","09007030003"],["青帆村","田沃村","西坵村"],["09007030001","09007030002","09007030003"]],"09:007:00:030:0006":["09007030","大坪村、福正村","combined","0006",null,["09007030005","09007030004"],["大坪村","福正村"],["09007030005","09007030004"]],"09:007:00:040:0007":["09007040","中柳村、樂華村","combined","0007",null,["09007040001","09007040002"],["中柳村","樂華村"],["09007040001","09007040002"]]},"counts":[7,0,6]},"national-assembly":{"version":"atlas-segis-201101-1996-lienchiang-national-corroborated","electionDate":"1996-03-23","rows":{"03:023:01:001:22210af80a038c":["09007010","介壽村、復興村、經澤村","combined","0001",null,["09007010001","09007010002","09007010003"],["介壽村","復興村","福沃村"],["09007010001","09007010002","09007010003"]],"03:023:01:001:0b8bf84d4f8223":["09007010","清水村、仁愛村、津沙村、馬祖村、珠螺村、四維村","combined","0002",null,null,["清水村","仁愛村","津沙村","馬祖村","珠螺村","四維村"],["09007010004","09007010005","09007010006","09007010007","09007010008","09007010009"]],"03:023:01:002:48e86aa52a4545":["09007020","塘岐村、后沃村、橋仔村","combined","0003",null,["09007020001","09007020002","09007020003"],["塘岐村","后沃村","橋仔村"],["09007020001","09007020002","09007020003"]],"03:023:01:002:9f6a90c2774ade":["09007020","白沙村、坂里村、芹壁村","combined","0004",null,["09007020006","09007020005","09007020004"],["白沙村","坂里村","芹壁村"],["09007020006","09007020005","09007020004"]],"03:023:01:003:0ad5c287d8aa69":["09007030","青帆村、田沃村、西坵村","combined","0005",null,["09007030001","09007030002","09007030003"],["青帆村","田沃村","西坵村"],["09007030001","09007030002","09007030003"]],"03:023:01:003:c470e73d8e96ce":["09007030","大坪村、福正村","combined","0006",null,["09007030005","09007030004"],["大坪村","福正村"],["09007030005","09007030004"]],"03:023:01:004:d59f54779ec7e9":["09007040","中柳村、樂華村","combined","0007",null,["09007040001","09007040002"],["中柳村","樂華村"],["09007040001","09007040002"]]},"counts":[7,0,6]}});
+function checkedMatsu1996(s){
+ const p=matsu1996Spec[s?.office],a=s?.historicalReferenceScope,m=a?.unitCodes,c=a?.combinedCodes;
+ if(!p||s.electionDate!==p.electionDate||s.year!==1996||!['president','national-assembly'].includes(s.office)||s.ballot!=='regional'||s.nature!=='regular'||s.countyCode!=='09007'||s.county!=='连江县'||s.coverageScope!=='matsu1996_official_station_scope_corrected'||s.mapRenderable!==false||a?.version!==p.version||a.date!=='2011-01-01'||!m||!c||s.units.length!==p.counts[0]||Object.keys(m).length!==p.counts[1]||Object.keys(c).length!==p.counts[2]||new Set(s.units.map(u=>u.id)).size!==p.counts[0])return false;
+ const claims=[];
+ for(const u of s.units){
+  const r=p.rows[u.id],members=u.historicalHouseholdMemberCodes||[u.historicalHouseholdVillageCode];
+  if(!r||u.county!==s.county||u.countyCode!==s.countyCode||u.sourceCode!==null||u.townCode!==r[0]||u.nameOfficial!==r[1]||u.unitType!==r[2]||u.stationIds?.length!==1||u.stationIds[0]!==r[3]||(m[u.id]??null)!==r[4]||JSON.stringify(c[u.id]??null)!==JSON.stringify(r[5])||JSON.stringify(u.referenceMemberNames)!==JSON.stringify(r[6])||JSON.stringify(members)!==JSON.stringify(r[7])||members.some(k=>!k.startsWith(u.townCode)))return false;
+  claims.push(...members);
+ }
+ return claims.length===22&&new Set(claims).size===22;
+}
+function matsu1996Plan(registry,s){
+ const pending={status:'boundary_pending',version:null,date:null,files:[]};
+ if(!checkedMatsu1996(s))return pending;
+ const p=matsu1996Spec[s.office],file='assets/village-history/2011-01-01/09007-2001-legislative-reference.json',hash='9ccd249742497dd5f4adfc930b47577a6001a804a400cac879768e5ccd4f55d1';
+ const v=registry.versions?.find(q=>q.version===p.version&&q.date==='2011-01-01'&&q.available===true&&q.status==='historical_reference'&&q.exactElectionDayBoundary===false);
+ if(!v||v.sha256!=='1bf22f9f8690b889f5c5b93932b2939a75634fa4d6c90813741dc978494f4522'||v.countyFiles?.['09007']!==file||v.renderSHA256ByCounty?.['09007']!==hash)return pending;
+ return {status:'historical_reference',version:v.version,date:v.date,displayDate:v.displayDate,files:[file],source:v.source,sha256:hash,attribution:v.attribution,exactElectionDayBoundary:false};
+}
+function matsu1996Matches(s,features){
+ const out=new Map();if(!checkedMatsu1996(s))return out;const byId=new Map();for(const f of features)byId.set(f.id,byId.has(f.id)?null:f);
+ for(const u of s.units){const f=byId.get(s.historicalReferenceScope.unitCodes[u.id]);if(u.unitType==='village'&&f&&f.nameOfficial===u.referenceMemberNames[0]&&f.county===s.county&&f.townId===u.townCode&&f.townOfficial===u.townOfficial&&f.d)out.set(u.id,f);}
+ return out;
+}
+function matsu1996Combined(s,features){
+ const out=new Map();if(!checkedMatsu1996(s))return out;const byId=new Map();for(const f of features)byId.set(f.id,byId.has(f.id)?null:f);
+ for(const u of s.units.filter(u=>u.unitType==='combined')){
+  const ids=s.historicalReferenceScope.combinedCodes[u.id];if(!ids)continue;const names=u.referenceMemberNames,members=ids.map(id=>byId.get(id));
+  if(members.length!==names.length||members.some((f,i)=>!f||!f.d||f.county!==s.county||f.townId!==u.townCode||f.townOfficial!==u.townOfficial||f.nameOfficial!==names[i]))continue;
+  const box=[0,1,2,3].map(i=>(i<2?Math.min:Math.max)(...members.map(f=>f.box[i])));
+  out.set(u.id,{id:u.id,county:u.county,town:u.town,name:u.name,box,center:members[0].center,labelAnchor:members[0].labelAnchor,memberIds:ids,d:members.map(f=>f.d).join(' ')});
+ }
+ return out;
+}
+const matsuMayorSpec=Object.freeze({"1997":{"version":"atlas-segis-201101-1997-lienchiang-mayor-corroborated","electionDate":"1997-11-29","rows":{"nccu:1997:09007:source:09007010:22210af80a038c2e":["source:09007010","介壽村、復興村、經澤村","combined","0001",null,["09007010001","09007010002","09007010003"],["介壽村","復興村","福沃村"],["09007010001","09007010002","09007010003"]],"nccu:1997:09007:source:09007010:f7880bf40921b0b3":["source:09007010","清水村、仁愛村、津沙村、馬祖村、珠螺村、四維村","combined","0002",null,null,["清水村","仁愛村","津沙村","馬祖村","珠螺村","四維村"],["09007010004","09007010005","09007010006","09007010007","09007010008","09007010009"]],"nccu:1997:09007:source:09007020:48e86aa52a4545e9":["source:09007020","塘岐村、后沃村、橋仔村","combined","0003",null,["09007020001","09007020002","09007020003"],["塘岐村","后沃村","橋仔村"],["09007020001","09007020002","09007020003"]],"nccu:1997:09007:source:09007020:ddff6ee0d4b3452a":["source:09007020","白沙村、板里村、芹壁村","combined","0004",null,["09007020006","09007020005","09007020004"],["白沙村","坂里村","芹壁村"],["09007020006","09007020005","09007020004"]],"nccu:1997:09007:source:09007030:0ad5c287d8aa6983":["source:09007030","青帆村、田沃村、西坵村","combined","0005",null,["09007030001","09007030002","09007030003"],["青帆村","田沃村","西坵村"],["09007030001","09007030002","09007030003"]],"nccu:1997:09007:source:09007030:c470e73d8e96ce4f":["source:09007030","大坪村、福正村","combined","0006",null,["09007030005","09007030004"],["大坪村","福正村"],["09007030005","09007030004"]],"nccu:1997:09007:source:09007040:d59f54779ec7e9fb":["source:09007040","中柳村、樂華村","combined","0007",null,["09007040001","09007040002"],["中柳村","樂華村"],["09007040001","09007040002"]]},"counts":[7,0,6]},"2001":{"version":"atlas-segis-201101-2001-lienchiang-mayor-corroborated","electionDate":"2001-12-01","rows":{"nccu:2001:09007:source:09007010:22210af80a038c2e":["source:09007010","介壽村","village","0001","09007010001",null,["介壽村"],["09007010001"]],"nccu:2001:09007:source:09007010:28b50c484f9b187f":["source:09007010","復興村","village","0002","09007010002",null,["復興村"],["09007010002"]],"nccu:2001:09007:source:09007010:68f318d5162339c7":["source:09007010","福澳村","village","0003","09007010003",null,["福沃村"],["09007010003"]],"nccu:2001:09007:source:09007010:f7880bf40921b0b3":["source:09007010","清水村、仁愛村、津沙村、馬祖村、珠螺村、四維村","combined","0004",null,null,["清水村","仁愛村","津沙村","馬祖村","珠螺村","四維村"],["09007010004","09007010005","09007010006","09007010007","09007010008","09007010009"]],"nccu:2001:09007:source:09007020:48e86aa52a4545e9":["source:09007020","塘岐村、后澳村、橋仔村","combined","0005",null,["09007020001","09007020002","09007020003"],["塘岐村","后沃村","橋仔村"],["09007020001","09007020002","09007020003"]],"nccu:2001:09007:source:09007020:9f6a90c2774adeae":["source:09007020","坂里村、白沙村、芹壁村","combined","0006",null,["09007020005","09007020006","09007020004"],["坂里村","白沙村","芹壁村"],["09007020005","09007020006","09007020004"]],"nccu:2001:09007:source:09007030:0ad5c287d8aa6983":["source:09007030","青帆村、田澳村、西坵村","combined","0007",null,["09007030001","09007030002","09007030003"],["青帆村","田沃村","西坵村"],["09007030001","09007030002","09007030003"]],"nccu:2001:09007:source:09007030:c470e73d8e96ce4f":["source:09007030","大坪村、福正村","combined","0008",null,["09007030005","09007030004"],["大坪村","福正村"],["09007030005","09007030004"]],"nccu:2001:09007:source:09007040:d59f54779ec7e9fb":["source:09007040","中柳村、樂華村","combined","0009",null,["09007040001","09007040002"],["中柳村","樂華村"],["09007040001","09007040002"]]},"counts":[9,3,5]}});
+function checkedMatsuMayor(s){
+ const p=matsuMayorSpec[s?.year],a=s?.historicalReferenceScope,m=a?.unitCodes,c=a?.combinedCodes;
+ if(!p||s.electionDate!==p.electionDate||s.office!=='mayor'||s.ballot!=='regional'||s.nature!=='regular'||s.countyCode!=='09007'||s.county!=='连江县'||s.coverageScope!=='matsu1997_2001_mayor_station_scope_corrected'||s.mapRenderable!==false||a?.version!==p.version||a.date!=='2011-01-01'||!m||!c||s.units.length!==p.counts[0]||Object.keys(m).length!==p.counts[1]||Object.keys(c).length!==p.counts[2]||new Set(s.units.map(u=>u.id)).size!==p.counts[0])return false;
+ const claims=[];
+ for(const u of s.units){
+  const r=p.rows[u.id],members=u.historicalHouseholdMemberCodes||[u.historicalHouseholdVillageCode];
+  if(!r||u.county!==s.county||u.countyCode!==s.countyCode||u.sourceCode!==null||u.townCode!==r[0]||u.nameOfficial!==r[1]||u.unitType!==r[2]||u.stationIds?.length!==1||u.stationIds[0]!==r[3]||(m[u.id]??null)!==r[4]||JSON.stringify(c[u.id]??null)!==JSON.stringify(r[5])||JSON.stringify(u.referenceMemberNames)!==JSON.stringify(r[6])||JSON.stringify(members)!==JSON.stringify(r[7])||members.some(k=>!k.startsWith(u.townCode.slice(7))))return false;
+  claims.push(...members);
+ }
+ return claims.length===22&&new Set(claims).size===22;
+}
+function matsuMayorPlan(registry,s){
+ const pending={status:'boundary_pending',version:null,date:null,files:[]};
+ if(!checkedMatsuMayor(s))return pending;
+ const p=matsuMayorSpec[s.year],file='assets/village-history/2011-01-01/09007-2001-legislative-reference.json',hash='9ccd249742497dd5f4adfc930b47577a6001a804a400cac879768e5ccd4f55d1';
+ const v=registry.versions?.find(q=>q.version===p.version&&q.date==='2011-01-01'&&q.available===true&&q.status==='historical_reference'&&q.exactElectionDayBoundary===false);
+ if(!v||v.sha256!=='1bf22f9f8690b889f5c5b93932b2939a75634fa4d6c90813741dc978494f4522'||v.countyFiles?.['09007']!==file||v.renderSHA256ByCounty?.['09007']!==hash)return pending;
+ return {status:'historical_reference',version:v.version,date:v.date,displayDate:v.displayDate,files:[file],source:v.source,sha256:hash,attribution:v.attribution,exactElectionDayBoundary:false};
+}
+function matsuMayorMatches(s,features){
+ const out=new Map();if(!checkedMatsuMayor(s))return out;const byId=new Map();for(const f of features)byId.set(f.id,byId.has(f.id)?null:f);
+ for(const u of s.units){const f=byId.get(s.historicalReferenceScope.unitCodes[u.id]);if(u.unitType==='village'&&f&&f.nameOfficial===u.referenceMemberNames[0]&&f.county===s.county&&f.townId===u.townCode.slice(7)&&f.townOfficial===u.townOfficial&&f.d)out.set(u.id,f);}
+ return out;
+}
+function matsuMayorCombined(s,features){
+ const out=new Map();if(!checkedMatsuMayor(s))return out;const byId=new Map();for(const f of features)byId.set(f.id,byId.has(f.id)?null:f);
+ for(const u of s.units.filter(u=>u.unitType==='combined')){
+  const ids=s.historicalReferenceScope.combinedCodes[u.id];if(!ids)continue;const names=u.referenceMemberNames,members=ids.map(id=>byId.get(id));
+  if(members.length!==names.length||members.some((f,i)=>!f||!f.d||f.county!==s.county||f.townId!==u.townCode.slice(7)||f.townOfficial!==u.townOfficial||f.nameOfficial!==names[i]))continue;
+  const box=[0,1,2,3].map(i=>(i<2?Math.min:Math.max)(...members.map(f=>f.box[i])));
+  out.set(u.id,{id:u.id,county:u.county,town:u.town,name:u.name,box,center:members[0].center,labelAnchor:members[0].labelAnchor,memberIds:ids,d:members.map(f=>f.d).join(' ')});
+ }
+ return out;
+}
 function checkedEarlyLegislative(s){
  const y=String(s?.year),p=earlyLegislativePins[y]?.counties?.[s?.countyCode],a=s?.historicalReferenceScope,m=a?.unitCodes;
  if(!p||s.electionDate!==({'1995':'1995-12-02','1998':'1998-12-05','2001':'2001-12-01'})[y]||s.office!=='legislative'||s.ballot!=='regional'||s.nature!=='regular'||s.county!==p.county||s.coverageScope!=='early_legislative_official_checked_towns'||s.mapRenderable!==false||a?.version!=='atlas-segis-201101-'+y+'-legislative-regional-corroborated'||a.date!=='2011-01-01'||!m||s.units.length!==p.rows||Object.keys(m).length!==p.n||new Set(Object.values(m)).size!==p.n)return false;
@@ -1803,6 +1908,9 @@ function shardGeometrySelection(registry,s){
  if(s?.coverageScope==='governor1994_nccu_checked_towns')return governor1994Plan(registry,s);
  if(s?.coverageScope==='early_township_official_checked_towns')return earlyTownshipPlan(registry,s);
  if(s?.coverageScope==='matsu2001_official_station_scope_corrected')return matsu2001Plan(registry,s);
+ if(s?.coverageScope==='matsu1995_1998_official_station_scope_corrected')return matsuEarlyPlan(registry,s);
+ if(s?.coverageScope==='matsu1996_official_station_scope_corrected')return matsu1996Plan(registry,s);
+ if(s?.coverageScope==='matsu1997_2001_mayor_station_scope_corrected')return matsuMayorPlan(registry,s);
  if(s?.coverageScope==='matsu2002_official_station_scope_corrected')return matsu2002Plan(registry,s);
  if(s?.coverageScope==='early_legislative_official_checked_towns')return earlyLegislativePlan(registry,s);
  if(s?.coverageScope==='chiayi2004_indigenous_checked_printed_towns')return cy2004IndigenousPlan(registry,s);
@@ -1901,6 +2009,9 @@ function shardReferenceMatches(s,features){
  if(s?.coverageScope==='governor1994_nccu_checked_towns')return governor1994Matches(s,features);
  if(s?.coverageScope==='early_township_official_checked_towns')return earlyTownshipMatches(s,features);
  if(s?.coverageScope==='matsu2001_official_station_scope_corrected')return matsu2001Matches(s,features);
+ if(s?.coverageScope==='matsu1995_1998_official_station_scope_corrected')return matsuEarlyMatches(s,features);
+ if(s?.coverageScope==='matsu1996_official_station_scope_corrected')return matsu1996Matches(s,features);
+ if(s?.coverageScope==='matsu1997_2001_mayor_station_scope_corrected')return matsuMayorMatches(s,features);
  if(s?.coverageScope==='matsu2002_official_station_scope_corrected')return matsu2002Matches(s,features);
  if(s?.coverageScope==='early_legislative_official_checked_towns')return earlyLegislativeMatches(s,features);
  if(s?.coverageScope==='chiayi2004_indigenous_checked_printed_towns')return cy2004IndigenousMatches(s,features);
@@ -1990,6 +2101,9 @@ function combinedDisplayUnits(s,features){
 }
 function shardCombinedReferences(s,features){
  if(s?.coverageScope==='matsu2001_official_station_scope_corrected')return matsu2001Combined(s,features);
+ if(s?.coverageScope==='matsu1995_1998_official_station_scope_corrected')return matsuEarlyCombined(s,features);
+ if(s?.coverageScope==='matsu1996_official_station_scope_corrected')return matsu1996Combined(s,features);
+ if(s?.coverageScope==='matsu1997_2001_mayor_station_scope_corrected')return matsuMayorCombined(s,features);
  if(s?.coverageScope==='matsu2002_official_station_scope_corrected')return matsu2002Combined(s,features);
  if(chiayiDistrictReturns(s)||chiayi2024Totals(s))return chiayiDistrictGroups(s,features);
  if(s?.historicalReferenceScope?.version==='atlas-10711-final-four-corroborated')return matsu2018Combined(s,features);if(s?.historicalReferenceScope)return new Map();features=usableVillageFeatures(s,features);return datedReferenceScope(s)?new Map():combinedReferences(combinedDisplayUnits(s,features),features)}

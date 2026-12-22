@@ -23,3 +23,13 @@ test('2001 Lienchiang corrected nine groups preserve all votes, eight reference 
  assert.match(await p.locator('#historyDialogTitle').innerText(),/复兴村/);assert.match(await p.locator('#historyResultDialog').innerText(),/180/);assert.match(await p.locator('#historyResultDialog').innerText(),/287/);
  assert.deepEqual(errs,[]);
 });
+
+for(const year of [1995,1998])test(year+' Lienchiang regional: original whole reporting group map and historical aliases',{timeout:90000},async t=>{
+ const p=await b.newPage({viewport:{width:1200,height:840}});t.after(()=>p.close());const errs=[];p.on('pageerror',e=>errs.push(e.message));
+ const s=JSON.parse(await readFile(new URL('../assets/village-elections/'+year+'-legislative-regional/09007.json',import.meta.url)));
+ await p.goto(base+'#/history/legislative/'+year+'/'+encodeURIComponent(s.county)+'?level=village&villageBallot=regional');await p.locator('#villageMatsuEarlyScope').waitFor();
+ assert.equal(await p.locator('#villageMap path[data-unit]').count(),year===1995?6:7);assert.equal(await p.locator('#villageMap [data-combined-members]').count(),6);
+ assert.match(await p.locator('#villageMatsuEarlyScope').innerText(),/整组着色不拆票|完整组着色不拆票/);
+ await p.selectOption('#villageTownFilter','09007010');
+ const u=s.units[year===1995?0:1];await p.selectOption('#villageFilter',u.id);const d=p.locator('#villageDetail');await d.waitFor();const txt=await d.innerText();assert.match(txt,year===1995?/经泽村/:/福澳村/);assert.ok(txt.includes(String(u.statistics.valid_votes)));assert.equal(await d.locator('a[href*="matsunews/'+year+'_12.pdf"]').count(),1);assert.deepEqual(errs,[]);
+});

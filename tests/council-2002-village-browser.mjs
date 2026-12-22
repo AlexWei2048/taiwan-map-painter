@@ -23,6 +23,6 @@ for(const office of ['council','township'])test('2002 Lienchiang '+office+' eigh
  await p.selectOption('#villageTownFilter','09007010');
  assert.equal(await p.locator('#villageMap path[data-unit]').count(),2);
  const u=s.units[1];await p.selectOption('#villageFilter',u.id);const detail=p.locator('#villageDetail');await detail.waitFor();
- const text=await detail.innerText();assert.match(text,/福沃/);assert.ok(text.includes(String(u.statistics.valid_votes)));assert.ok(text.includes(String(u.votes[0][1])));
+ const text=await detail.innerText();assert.match(text,/福沃/);assert.ok(text.includes(String(u.statistics.valid_votes)));assert.ok(text.includes(String(u.votes[0][1])));assert.equal(await detail.locator('a[href*="2002_01.pdf#page=52"]').count(),1);
  assert.deepEqual(errs,[]);
 });
