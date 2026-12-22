@@ -49,6 +49,9 @@ function evaluate(s,total,tasks,errors,review){
  const source=Object.fromEntries(['nccu','taiwanvotes','cec'].map(k=>[k,s.verification?.[k]?.status||'unchecked']));
  const hasEvidence=s.provenance?.some(f=>f.url&&(f.sha256||f.file));
  status.votes=status.statistics=validation?'conflict':!n?'missing':combined||unresolved?'partial':'partial_verified';
+ const partialStatistics=s.units.filter(u=>u.statisticsCoverage==='partial_original');
+ if(partialStatistics.length&&!validation)status.statistics='partial';
+
  status.roster=missingCodes||combined||unresolved?'partial':'unknown';
  status.parents=conflict?'conflict':pending||!parent.checks?'unknown':'partial_verified';
  status.mapping=stations.length?parent.issues.some(i=>i.field==='duplicate_station')?'conflict':
@@ -56,6 +59,7 @@ function evaluate(s,total,tasks,errors,review){
  status.sources=conflict?'conflict':hasEvidence?'partial_verified':'unknown';
  status.conflicts=validation||conflict?'conflict':'unknown';
  const expectedVillages=reviewedStatus(s,review,status);
+ if(partialStatistics.length&&status.statistics!=='conflict')status.statistics='partial';
  if(Object.values(status).includes('conflict'))state='conflict';
  else if(expectedVillages&&Object.values(status).every(v=>v==='recorded'||v==='na'))state='recorded';
  else if(expectedVillages&&expectedVillages!==n)state='partial';
@@ -72,12 +76,15 @@ function evaluate(s,total,tasks,errors,review){
   if(t.townCode.startsWith('source:'))t.fields.push('official_town_code');
   const local=issues.filter(i=>i.town===t.town);
   if(local.length)t.unitGaps=local.map(i=>[i.unitId,i.name,i.fields]);
+  const missing=[...new Set(s.units.filter(u=>u.townCode===t.townCode&&u.statisticsCoverage==='partial_original').flatMap(u=>u.missingStatisticsFields))];
+  for(const k of missing)t.fields.push('village_statistics:'+k);
   if(pending)t.fields.push('parent_reconciliation');
   if(conflict||validation)t.fields.push('conflict_review');
  }
  return {date:s.electionDate,county:s.county,countyCode:s.countyCode,file:s.file,state,status,source,
   units:n,combined,unresolved,cells:s.units.reduce((a,u)=>a+u.votes.length,0),missingCodes,
-  matched:n-issues.filter(i=>!i.fields.includes('official_village_code')).length,
+  matched:n-issues.filter(i=>!i.fields.includes('official_village_code')&&!i.fields.some(k=>k.startsWith('village_statistics:'))).length,
+  ...(partialStatistics.length?{partialStatisticsUnits:partialStatistics.length,missingStatisticsCells:partialStatistics.reduce((n,u)=>n+u.missingStatisticsFields.length,0),knownStatisticsCells:s.units.reduce((n,u)=>n+Object.values(u.statistics).filter(Number.isSafeInteger).length,0)}:{}),
   stations:stations.length,checks:parent.checks,parentIssues:parent.issues,
   ...(parent.versions?.length?{parentReconciliationVersions:parent.versions}:{}),
   expectedVillages,exactBoundaries:status.boundary==='recorded'?n:0,comparable:status.comparison==='recorded'?n:0};
@@ -91,7 +98,7 @@ function catalog(matrix,by,recorded){
    const region=row.county;
    const options=region.split('／');
    const preMerge2008={'10019':'原台中市','10006':'原台中县','10021':'原台南市','10011':'原台南县','64000':'原高雄市','10012':'原高雄县'};
-   const matrixCounty=r=>(([1995,1996,1998,2000,2001,2004,2008].includes(r.year)&&['president','legislative'].includes(r.office))||(r.year===2005&&['mayor','national-assembly'].includes(r.office))||(r.year===1996&&r.office==='national-assembly')||([1997,2001].includes(r.year)&&r.office==='mayor')||([1998,2002,2005].includes(r.year)&&r.office==='township')||(r.year===1994&&['governor','provincial-council'].includes(r.office)))&&preMerge2008[r.countyCode]?preMerge2008[r.countyCode]:r.county;
+   const matrixCounty=r=>(([1992,1995,1996,1998,2000,2001,2004,2008].includes(r.year)&&['president','legislative'].includes(r.office))||(r.year===2005&&['mayor','national-assembly'].includes(r.office))||(r.year===1996&&r.office==='national-assembly')||([1997,2001].includes(r.year)&&r.office==='mayor')||([1998,2002,2005].includes(r.year)&&r.office==='township')||(r.year===1994&&['governor','provincial-council'].includes(r.office)))&&preMerge2008[r.countyCode]?preMerge2008[r.countyCode]:r.county;
    const matches=recorded.filter(r=>r.office===office&&(r.year===year||office==='mayor'&&[1998,2002].includes(year)&&r.year===year-1||office==='mayor'&&year===2006&&r.year===2005&&r.date==='2005-12-03'||['mayor','council'].includes(office)&&year===2010&&r.year===2009&&r.date==='2009-12-05')&&options.includes(matrixCounty(r)));
    if(matches.length){
     for(const m of matches){regular.push(m.year===year?m:{...m,cycle:year});seen.add(m.id)}
@@ -164,6 +171,19 @@ function publish(read,save,report,tasks,recorded,summary){
   if(s.coverage.status==='partial'){
    r.state='partial';r.status.votes=r.status.statistics='partial_verified';
    for(const town of s.coverage.remainingTowns)tasks.push({id:'village:'+r.id+':remaining-town:'+town,year:r.year,office:r.office,ballot:r.ballot,county:r.county,town,state:'pending',fields:['remaining_village_returns','remaining_village_statistics','conflict_review','boundary','mapping'],dataFile:r.file});
+  }
+ }
+ for(const r of recorded.filter(r=>r.year===1992&&r.office==='legislative'&&r.ballot==='regional')){
+  const s=read(r.file);if(s.coverageScope!=='legislative1992_tv_nccu_checked_towns')throw Error('1992区域民代原表范围错误');
+  if(s.coverage.status==='partial'){
+   r.state='partial';r.status.votes='partial_verified';
+   for(const t of s.coverage.remainingTowns)tasks.push({id:'village:'+r.id+':remaining-town:'+t.district+':'+t.town,year:r.year,office:r.office,ballot:r.ballot,county:r.county,town:t.town,state:'pending',fields:['remaining_village_returns','remaining_village_statistics','conflict_review','boundary','mapping'],dataFile:r.file});
+  }
+  for(const ballot of ['plains','mountain']){
+   if(recorded.some(x=>x.year===r.year&&x.office==='legislative'&&x.countyCode===r.countyCode&&x.ballot===ballot))continue;
+   const id=r.year+'-legislative-'+ballot+':'+r.countyCode;
+   regular.push({id,year:r.year,date:r.date,office:r.office,county:r.county,countyCode:r.countyCode,ballot,state:'missing',expectedVillages:null,status:{...all('unknown'),votes:'missing',statistics:'missing'}});
+   tasks.push({id:'village:'+id,year:r.year,office:r.office,ballot,county:r.county,state:'pending',fields:['original_returns','village_statistics','election_date_roster','boundary','mapping']});
   }
  }
  for(const r of recorded.filter(r=>[1995,1998,2001].includes(r.year)&&r.office==='legislative'&&r.ballot==='regional')){
@@ -543,7 +563,7 @@ function publish(read,save,report,tasks,recorded,summary){
 
  const index={schemaVersion:2,dimensions,labels,policy:'evidence_based',parentCoreUnchanged:true,
   summary:{regular:counts(regular),byElection:counts(special),byElectionReferenceMaps:byElectionReferenceMaps.length,byElectionReferenceUnits,byElectionCombinedVillageUnits:combinedUnitTotal,byElectionCombinedVillageVoteCells:combinedVoteTotal,byElectionCombinedVillageStatisticsFields:combinedStatsTotal,parentChecks:sum('checks'),mappedStations:sum('stations'),
-   referenceMatches:sum('matched'),combinedReferences:sum('combinedReferences'),officialCodesMissing:sum('missingCodes'),combined:sum('combined'),unresolved:sum('unresolved'),
+   partialStatisticsUnits:sum('partialStatisticsUnits'),missingStatisticsCells:sum('missingStatisticsCells'),knownStatisticsCellsInPartialScopes:sum('knownStatisticsCells'),referenceMatches:sum('matched'),combinedReferences:sum('combinedReferences'),officialCodesMissing:sum('missingCodes'),combined:sum('combined'),unresolved:sum('unresolved'),
    noticeStations:notices.reduce((a,r)=>a+r[3],0),storedScopes:recorded.length,errors:report.errors.length,council2026PrecinctVoteCells:stationIntake.voteCells,council2026PrecinctStationRows:stationIntake.stationRows,indigenous2026PrecinctVoteCells:indigenousIntake.voteCells,indigenous2026PrecinctStationRows:indigenousIntake.stationRows,indigenous2026PrecinctStatisticsFields:indigenousIntake.statisticsFields,mayor2026PrecinctVoteCells:mayorIntake.voteCells,mayor2026PrecinctStationRows:mayorIntake.stationRows,miaoli2026ExecutivePrecinctVoteCells:miaoliExecutive.voteCells,miaoli2026ExecutivePrecinctStationRows:miaoliExecutive.stationRows,miaoli2026ExecutiveStatisticsFields:miaoliExecutive.statisticsFields,kinmen2026LocalPrecinctVoteCells:kinmen.voteCells,kinmen2026LocalPrecinctStationRows:kinmen.stationRows,kinmen2026LocalStatisticsFields:kinmen.statisticsFields,changhua2026ExecutivePrecinctVoteCells:changhua.voteCells,changhua2026ExecutivePrecinctStationRows:changhua.stationRows,changhua2026ExecutiveStatisticsFields:changhua.statisticsFields,yunlin2026RegionalPrecinctVoteCells:yunlinRegional.voteCells,yunlin2026RegionalPrecinctStationRows:yunlinRegional.stationRows,yunlin2026RegionalStatisticsFields:yunlinRegional.statisticsFields,council2026PrintedReportingUnits:printed.rows,council2026PrintedStatisticsFields:printed.statisticsFields,council2026PrintedNoPriorPartialGroups:printed.noPriorPartial,council2026PrintedSamePriorPartialGroups:printed.samePriorPartial,council2026PrintedHeldGroups:printed.heldRows,council2026PrintedScopeResolvedGroups:originalPrinted.scopeResolvedRows},
   regular,byElection:special,byElectionReferenceMaps,byElectionCombinedVillageReturns};
  const link='reports/village-evaluation.json';

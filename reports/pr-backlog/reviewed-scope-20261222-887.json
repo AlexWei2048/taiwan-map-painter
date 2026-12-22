@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "reviewedAtMain": "4de3cd749d8cfd1ad966c6bdaeaa00be730fedfc",
+  "number": 887,
+  "head": "7d7a5c86ae17c80e75f9a9f0e57c304c9015242b",
+  "reviewedDate": "2026-12-22",
+  "disposition": "partial_verified_prior_adoption",
+  "proof": {
+    "originalResearchFiles": 18,
+    "exactMainFiles": 18,
+    "d4": "9/9 court candidate votes match certified CEC 2026-12-18 aggregate; invalid 1806 separately published; initial versions retained",
+    "kaohsiung": "three districts, six candidate vote/official winner fields and four statistics each all match, Taoyuan 3377 source direct N6 adopted and original residual retained",
+    "onlineFiles": [
+      [
+        "assets/history-2026.json",
+        "9ac37179a387a52deccdb828dd44c2e3190c48cd731173a5cdbf83c0b844793a"
+      ],
+      [
+        "assets/history-2026-readjudicated-results.json",
+        "edd08e24d2efa46a4f084eff39e064d5108b60c5bf94ee7f625e9d318719762b"
+      ],
+      [
+        "assets/history-2026-judicial-recount-statistics.json",
+        "39a76938e1af8646204e78d76fc6330bc713c29cf288e8a069eae0c3fd0a01fc"
+      ]
+    ],
+    "onlineVerified": true
+  },
+  "remaining": [
+    "D4 judicial lower-level recount returns not published; no village/precinct/town reassignment",
+    "15-ballot difference between derived court count and original ballots_cast unexplained; do not infer official ballots_cast"
+  ],
+  "actualNewVoteCells": 0,
+  "actualNewStatisticsFields": 0,
+  "taskKeys": [
+    "research:recount:council:2026:66000:04",
+    "village:2026-township-regional:64000:source:2026-mayor:64000:桃源區",
+    "village:2026-township-regional:64000:source:2026-mayor:64000:茂林區",
+    "village:2026-township-regional:64000:source:2026-mayor:64000:那瑪夏區"
+  ]
+}
