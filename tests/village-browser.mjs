@@ -541,8 +541,26 @@ test('Village 2026 general returns use distinct contests and never substitute re
     units.some(u=>u.unitType==='unresolved'&&features.has(u.id))];
   }),[singles,merged,partial,false]);
  }
- const missing=await page(t,route('council',2026,'屏东县'));
+ // Pingtung now has independently verified, partial returns for both ballots.
+ const pt=await page(t,route('council',2026,'屏东县'));
+ for(const [value,units,matched,valid,contests] of [
+  ['plains',223,222,1064,['08']],['mountain',294,292,27257,['09','10','11','12','13','14','15','16']]
+ ]){
+  await pt.selectOption('#villageBallot',value);
+  await pt.waitForFunction(([b,n])=>HistoryVillages.getData()?.d.ballot===b&&document.querySelectorAll('#villageMap path[data-unit]').length===n,[value,matched]);
+  const data=await pt.evaluate(()=>{
+   const d=HistoryVillages.getData(),s=d.shards[0],g=d.geometryByCounty.get('10013');
+   return {units:d.units.length,matches:d.matches.size,valid:d.units.reduce((n,u)=>n+u.statistics.valid_votes,0),
+    contests:[...new Set(d.units.map(u=>u.districtCode))].sort(),partial:s.coverage.status,
+    reference:g.status,legal:g.exactElectionDayBoundary,
+    distinct:d.units.every(u=>u.unitType==='village'&&u.votes.every(([id])=>id.startsWith('council:10013:'+u.districtCode+':')))};
+  });
+  assert.deepEqual(data,{units,matches:matched,valid,contests,partial:'partial',reference:'current_reference',legal:false,distinct:true});
+ }
+ // Penghu has no included minority-ballot council returns; never substitute its regional results.
+ const missing=await page(t,route('council',2026,'澎湖县'));
  for(const value of ['plains','mountain']){
+  assert.ok(!manifest.datasets.find(d=>d.id==='2026-council-'+value).counties.some(c=>c.name==='澎湖县'));
   await missing.selectOption('#villageBallot',value);
   await missing.getByText('该年份／选举类别的村里资料尚未收录或核实。',{exact:false}).waitFor();
   assert.equal(await missing.locator('#villageMap').count(),0);
@@ -580,8 +598,17 @@ test('Village 2026 New Taipei separates regional, plains and mountain reporting 
    assert.match(await p.locator('#villagePartialCoverage').innerText(),new RegExp(coverage.included+'/'+coverage.expected));
   }else{
    assert.equal(coverage.included,coverage.expected);
-   assert.equal(coverage.status,'complete');
-   assert.equal(await p.locator('#villagePartialCoverage').count(),0);
+   if(value==='regional'){
+    assert.equal(coverage.status,'complete');
+    assert.equal(await p.locator('#villagePartialCoverage').count(),0);
+   }else{
+    // All applicable counties are present, but individual reporting groups remain partial.
+    assert.equal(coverage.status,'partial');
+    const notice=await p.locator('#villagePartialCoverage').innerText();
+    assert.match(notice,new RegExp(coverage.included+'/'+coverage.expected));
+    assert.match(notice,/部分合报、历史边界或个别字段仍待核/);
+    assert.doesNotMatch(notice,/其余县市待核/);
+   }
   }
   assert.deepEqual(await p.evaluate(()=>{
    const {units,matches,features}=HistoryVillages.getData();
@@ -656,12 +683,21 @@ test('Village all legislators keeps four ballot maps, scopes, statistics and exp
  await p.selectOption('#villageBallot','party');await p.waitForFunction(()=>HistoryVillages.getData()?.d.ballot==='party');
  assert.equal(await p.locator('#villageMap').count(),1);
 });
-test('Village all council maps preserve missing minority ballot coverage without substitute data',{timeout:120000},async t=>{
- const p=await page(t,route('council',2026,'屏东县',''),{width:390,height:844});assert.equal(await p.locator('#villageBallot').inputValue(),'all');await p.waitForFunction(()=>HistoryVillages.getData()?.d.ballot==='all'&&document.querySelectorAll('.village-ballot-panel').length===3);
+test('Village all council maps preserve separate partial Pingtung returns and missing minority ballot coverage without substitute data',{timeout:120000},async t=>{
+ const p=await page(t,route('council',2026,'屏东县',''),{width:390,height:844});assert.equal(await p.locator('#villageBallot').inputValue(),'all');
+ await p.waitForFunction(()=>HistoryVillages.getData()?.d.ballot==='all'&&document.querySelectorAll('[data-village-ballot-map]').length===3);
  assert.equal(await p.locator('#villageBallot option[value=all]').textContent(),'所有议员');
  assert.equal(await p.locator('[data-village-ballot=regional] [data-village-ballot-map]').count(),1);
- for(const ballot of ['plains','mountain']){const q=p.locator('[data-village-ballot="'+ballot+'"]');assert.equal(await q.locator('[data-village-ballot-map]').count(),0);assert.match(await q.innerText(),/尚未收录或核实/)}
+ for(const [ballot,matched] of [['plains',222],['mountain',292]]){
+  const q=p.locator('[data-village-ballot="'+ballot+'"]');
+  assert.equal(await q.locator('[data-village-ballot-map] path[data-unit]').count(),matched);
+  assert.match(await q.innerText(),/部分合报、历史边界或个别字段仍待核/);
+ }
  assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+ await p.selectOption('#historyCounty','澎湖县');
+ await p.waitForFunction(()=>HistoryVillages.getData()?.d.ballot==='all'&&HistoryVillages.getData()?.panels?.find(q=>q.ballot==='regional')?.data?.shards?.[0]?.countyCode==='10016'&&document.querySelectorAll('.village-ballot-panel').length===3);
+ assert.equal(await p.locator('[data-village-ballot=regional] [data-village-ballot-map]').count(),1);
+ for(const ballot of ['plains','mountain']){const q=p.locator('[data-village-ballot="'+ballot+'"]');assert.equal(await q.locator('[data-village-ballot-map]').count(),0);assert.match(await q.innerText(),/尚未收录或核实/)}
  await p.selectOption('#historyCounty','苗栗县');await p.waitForFunction(()=>HistoryVillages.getData()?.d.ballot==='all'&&document.querySelectorAll('[data-village-ballot-map]').length===3);
  assert.equal(await p.locator('#villageBallot').inputValue(),'all');
 });
