@@ -91,7 +91,7 @@ function catalog(matrix,by,recorded){
    const region=row.county;
    const options=region.split('／');
    const preMerge2008={'10019':'原台中市','10006':'原台中县','10021':'原台南市','10011':'原台南县','64000':'原高雄市','10012':'原高雄县'};
-   const matrixCounty=r=>(([1995,1996,1998,2000,2001,2004,2008].includes(r.year)&&['president','legislative'].includes(r.office))||(r.year===2005&&['mayor','national-assembly'].includes(r.office))||(r.year===1996&&r.office==='national-assembly')||([1997,2001].includes(r.year)&&r.office==='mayor')||([1998,2002,2005].includes(r.year)&&r.office==='township')||(r.year===1994&&r.office==='governor'))&&preMerge2008[r.countyCode]?preMerge2008[r.countyCode]:r.county;
+   const matrixCounty=r=>(([1995,1996,1998,2000,2001,2004,2008].includes(r.year)&&['president','legislative'].includes(r.office))||(r.year===2005&&['mayor','national-assembly'].includes(r.office))||(r.year===1996&&r.office==='national-assembly')||([1997,2001].includes(r.year)&&r.office==='mayor')||([1998,2002,2005].includes(r.year)&&r.office==='township')||(r.year===1994&&['governor','provincial-council'].includes(r.office)))&&preMerge2008[r.countyCode]?preMerge2008[r.countyCode]:r.county;
    const matches=recorded.filter(r=>r.office===office&&(r.year===year||office==='mayor'&&[1998,2002].includes(year)&&r.year===year-1||office==='mayor'&&year===2006&&r.year===2005&&r.date==='2005-12-03'||['mayor','council'].includes(office)&&year===2010&&r.year===2009&&r.date==='2009-12-05')&&options.includes(matrixCounty(r)));
    if(matches.length){
     for(const m of matches){regular.push(m.year===year?m:{...m,cycle:year});seen.add(m.id)}
@@ -179,7 +179,7 @@ function publish(read,save,report,tasks,recorded,summary){
    tasks.push({id:'village:'+id,year:r.year,office:'legislative',ballot,county:r.county,state:'pending',fields:['original_returns','village_statistics','election_date_roster','boundary','mapping']});
   }
  }
- for(const r of recorded.filter(r=>[2002,2006].includes(r.year)&&r.office==='mayor')){
+ for(const r of recorded.filter(r=>[1994,1998,2002,2006].includes(r.year)&&r.office==='mayor')){
   const s=read(r.file);if(s.coverageScope!=='early_city_mayor_official_checked_towns')throw Error('早期直辖市长范围口径错误');
   if(s.coverage.status==='partial'){
    r.state='partial';r.status.votes=r.status.statistics='partial_verified';
