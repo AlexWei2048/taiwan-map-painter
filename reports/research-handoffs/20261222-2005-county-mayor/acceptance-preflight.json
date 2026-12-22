@@ -1,0 +1,29 @@
+{
+  "candidateOnly": true,
+  "audit": {
+    "datasets": 60,
+    "units": 352991,
+    "voteCells": 2394047,
+    "tasks": 17083,
+    "errors": 0,
+    "historicalReferenceMatches": 332643,
+    "completelyMissingScopes": 691
+  },
+  "newMayor": {
+    "units": 6901,
+    "voteCells": 25125,
+    "stats": 27604,
+    "historicalReferenceMatches": 4403,
+    "counties": 23,
+    "unresolvedSameNameRows": 30,
+    "directTownCode000Rows": 61,
+    "missing2006MetroScenes": 2
+  },
+  "tests": {
+    "unitPassed": 1997,
+    "unitFailed": 0,
+    "browserPassed": 25,
+    "browserFailed": 0,
+    "browserScope": "23 actual 2005 county mayor scenes under 2006 UI cycle + 2 distinct 2006 metro absent scenes"
+  }
+}
