@@ -37,6 +37,7 @@ def svg(p):
  d=''.join(rings)
  assert geometry(d).symmetric_difference(p).area<1e-9
  return d
+ACTIVE_CASES=set(['1996-president-regional-09007', '1996-president-regional-10003', '1996-president-regional-10018', '1996-president-regional-10019', '1996-president-regional-10021', '2000-president-regional-10019', '2000-president-regional-10021', '1997-mayor-regional-09007', '1997-mayor-regional-10003', '1997-mayor-regional-10018', '1997-mayor-regional-10021', '2001-mayor-regional-09007', '2001-mayor-regional-10021', '1998-legislative-regional-09007', '1998-legislative-regional-10019', '1998-legislative-regional-10021', '2001-legislative-regional-10019', '2001-legislative-regional-10021', '1995-legislative-regional-09007', '1995-legislative-regional-10003', '1995-legislative-regional-10018', '1995-legislative-regional-10019', '1995-legislative-regional-10021', '2002-township-regional-09007', '2005-township-regional-09007', '1994-governor-regional-10003', '1994-governor-regional-10018', '1994-governor-regional-10019', '1994-governor-regional-10021', '1996-national-assembly-regional-09007', '1996-national-assembly-regional-10003', '1996-national-assembly-regional-10018', '1996-national-assembly-regional-10019', '1996-national-assembly-regional-10021', '1998-township-regional-10003', '1994-provincial-council-regional-10003', '1994-provincial-council-regional-10018', '1994-provincial-council-regional-10019', '1994-provincial-council-regional-10021', '1992-legislative-regional-10003', '1992-legislative-regional-10018', '1992-legislative-regional-10019', '1992-legislative-regional-10021', '1998-council-regional-09007', '1998-council-regional-10003', '1998-council-regional-10017', '1998-council-regional-10018', '1998-council-regional-10019', '1998-council-regional-10021', '1998-council-plains-10003', '1998-council-plains-10005', '1998-council-plains-10017', '1998-council-mountain-10003'])
 geos={};sources={};groups={};cases={};totals=Counter()
 for tid,changes in rules.items():
  code=tid[:5]
@@ -48,6 +49,7 @@ for tid,changes in rules.items():
 for ds in read('assets/village-elections/manifest.json')['datasets']:
  for e in ds['counties']:
   code=e['code']
+  if ds['id']+'-'+code not in ACTIVE_CASES:continue
   if ds['year']>2005 or code not in {t[:5] for t in rules} or (ds['ballot']!='regional' and ds['office']!='council'):continue
   if code in ('10017','10005') and ds['id'] not in ('1998-council-regional','1998-council-plains'):continue
   if code=='10005' and ds['ballot']!='plains':continue

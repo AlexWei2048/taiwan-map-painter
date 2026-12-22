@@ -1,0 +1,24 @@
+const test=require('node:test'),A=require('node:assert/strict'),fs=require('node:fs'),crypto=require('node:crypto'),path=require('node:path');
+const C=require('../history-village-core.js'),R=require('../scripts/village-reconciliation.cjs'),pack=require('../assets/chiayi-pre2010-reference.json'),reg=require('../assets/village-geography.json');
+const shard=k=>require('../assets/village-elections/'+k.slice(0,-6)+'/'+k.slice(-5)+'.json');
+test('Printed pre-reorganization Chiayi map is an explicitly dated partial reference, not legal boundary',()=>{
+ A.equal(pack.source.figure,'2.2');A.equal(pack.source.page,15);A.ok(pack.source.outerIoU>.99);A.ok(pack.source.normalizedPixelRMSE<1.1);
+ A.equal(crypto.createHash('sha256').update(fs.readFileSync(path.join(__dirname,'..',pack.source.registrationReference))).digest('hex'),pack.source.registrationReferenceSHA256);
+ A.equal(Object.keys(pack.geos).length,52);let count=0;
+ for(const [k,spec] of Object.entries(pack.cases)){
+  const s=shard(k),old=JSON.stringify(s);A.equal(C.shardGeometrySelection(reg,s).status,'boundary_pending');
+  const {single,combined}=C.reconstructedReferences(s,pack);A.equal(single.size,52);A.equal(combined.size,0);A.ok(R.reconcile(s).checks>0);
+  for(const [id,code,town,name,type,key,level] of spec.links){A.equal(pack.geos[key].printedName,name);A.ok(single.get(id).boundaryApproximate);A.equal(level,'village');A.equal(type,'village');A.ok(key.startsWith(code+':TREIF-fig2.2-component-'));}
+  A.equal(JSON.stringify(s),old);count+=single.size;
+ }
+ A.equal(count,208);
+ const k='2009-mayor-regional-10020',s=shard(k),p=structuredClone(pack);p.geos[p.cases[k].links[0][5]].printedName='错误里';A.throws(()=>C.reconstructedReferences(s,p));
+ A.equal(C.reconstructedReferences(shard('2008-legislative-plains-10020'),pack),null);
+});
+test('Chiayi raster matches appear in the regenerated map audit but exact legal boundaries stay missing',()=>{
+ const a=require('../reports/village-completeness.json');let count=0;
+ for(const d of a.datasets)for(const c of d.counties)if(c.geometryVersion==='chiayi-pre2010-raster'){
+  A.equal(c.geometryStatus,'reconstructed');A.equal(c.geometryDate,'2010-02-01之前');A.equal(c.towns.reduce((n,t)=>n+t.referenceMatched,0),52);A.equal(c.towns.reduce((n,t)=>n+t.exactBoundaryCount,0),0);count++;
+ }
+ A.equal(count,4);
+});
