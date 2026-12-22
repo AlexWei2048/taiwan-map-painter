@@ -697,6 +697,35 @@ function pingtung2018LocalMatches(s,features){
  return out;
 }
 
+const tainan2018LocalReferenceHash='a5a219d87bc68f014234f045e72157dfdcd54b5075059e67aa5ddcb1daa36cf8';
+function checkedTainan2018LocalReference(s){
+ const a=s?.historicalReferenceScope,m=a?.unitCodes, ballot=s?.ballot;
+ return s?.year===2018&&s.electionDate==='2018-11-24'&&s.nature==='regular'&&s.countyCode==='67000'&&s.county==='台南市'&&s.mapRenderable===false&&
+  ((s.office==='council'&&['regional','plains','mountain'].includes(ballot)||s.office==='mayor'&&ballot==='regional')&&a?.version==='atlas-10711-tainan-council-precision')&&a.date==='2018-11-30'&&m&&!Array.isArray(m)&&Object.keys(m).length===648&&
+  new Set(Object.values(m)).size===648&&s.units?.length===649&&new Set(s.units.map(u=>u.id)).size===649&&s.units.every(u=>
+   u.unitType==='village'&&u.county===s.county&&u.countyCode===s.countyCode&&/^67000[0-9]{7}$/.test(u.sourceCode)&&
+   (s.office==='mayor'?u.votes?.every(([id])=>id.startsWith('2018-mayor:'+s.county+':regional:')):u.contestId?.startsWith('2018-'+s.office+':'+s.county+':'+ballot+':'))&&(["670003500014"].includes(u.sourceCode)?!Object.hasOwn(m,u.id):m[u.id]===u.sourceCode.slice(0,8)+u.sourceCode.slice(-3)&&m[u.id].startsWith(u.townCode)));
+}
+function tainan2018LocalPlan(registry,s){
+ const pending={status:'boundary_pending',version:null,date:null,files:[]};
+ if(!checkedTainan2018LocalReference(s))return pending;
+ // The 11/30 cut is later than voting. The Tainan reference match does not certify the election-day boundary.
+ const a=s.historicalReferenceScope,v=registry.versions?.find(x=>x.version===a.version&&x.date===a.date&&x.available===true&&x.status==='historical_reference'&&x.exactElectionDayBoundary===false);
+ const f='assets/village-history/2018-11-30/67000-reference-precision.json';
+ if(!v||v.countyFiles?.['67000']!==f||v.sha256!=='f4182469090466325c041e9e482966962138cdfc92c770b72489483679f1f5da'||v.renderSHA256ByCounty?.['67000']!==tainan2018LocalReferenceHash)return pending;
+ return {status:'historical_reference',version:v.version,date:v.date,displayDate:v.displayDate,files:[f],source:v.source,sha256:tainan2018LocalReferenceHash,attribution:v.attribution,exactElectionDayBoundary:false};
+}
+function tainan2018LocalMatches(s,features){
+ const out=new Map();if(!checkedTainan2018LocalReference(s))return out;
+ const byId=new Map();
+ for(const f of features)byId.set(f.id,byId.has(f.id)?null:f);
+ for(const u of s.units){
+  const x=byId.get(s.historicalReferenceScope.unitCodes[u.id]);
+  if(x&&x.county===s.county&&x.townId===u.townCode&&x.nameOfficial===u.nameOfficial&&x.d)out.set(u.id,x);
+ }
+ return out;
+}
+
 const mayor2018Counts=Object.freeze({"09007":[9,1],"09020":[37,37],"10004":[192,192],"10005":[275,275],"10007":[589,586],"10008":[262,260],"10009":[391,375],"10010":[357,356],"10013":[463,461],"10014":[147,146],"10015":[176,175],"10017":[157,157],"10018":[122,120],"63000":[456,454],"65000":[1032,1027],"66000":[625,624],"67000":[649,646]});
 const mayor2018Version='atlas-10711-mayor-corroborated';
 function checkedMayor2018Reference(s){
@@ -800,6 +829,7 @@ function four2018Matches(s,features){
 }
 
 function shardGeometrySelection(registry,s){
+ if(s?.historicalReferenceScope?.version==='atlas-10711-tainan-council-precision')return tainan2018LocalPlan(registry,s);
  if(s?.historicalReferenceScope?.version==='atlas-10711-pingtung-council-township-corroborated')return pingtung2018LocalPlan(registry,s);
  if(s?.historicalReferenceScope?.version==='atlas-10711-yunlin-council-township-corroborated')return yunlin2018LocalPlan(registry,s);
  if(s?.historicalReferenceScope?.version==='atlas-10711-chiayi-county-taixing-precision')return chiayiCounty2018CouncilPlan(registry,s);
@@ -856,6 +886,7 @@ const canonicalCouncilReferenceAdds=Object.freeze({"10002-plains":{"2026-11-28:c
 // Both villages are documented in the same final vote and station-scope originals; map reference only.
 const taitungVillageScopeAdds=Object.freeze({"10014-plains":{"2026-11-28:council:10014:08:卑南鄉:美農村":["10014040007","美农村"],"2026-11-28:council:10014:11:東河鄉:北源村":["10014070001","北源村"]},"10014-mountain":{"2026-11-28:council:10014:12:卑南鄉:美農村":["10014040007","美农村"],"2026-11-28:council:10014:12:東河鄉:北源村":["10014070001","北源村"]}});
 function shardReferenceMatches(s,features){
+ if(s?.historicalReferenceScope?.version==='atlas-10711-tainan-council-precision')return tainan2018LocalMatches(s,features);
  if(s?.historicalReferenceScope?.version==='atlas-10711-pingtung-council-township-corroborated')return pingtung2018LocalMatches(s,features);
  if(s?.historicalReferenceScope?.version==='atlas-10711-yunlin-council-township-corroborated')return yunlin2018LocalMatches(s,features);
  if(s?.historicalReferenceScope?.version==='atlas-10711-chiayi-county-taixing-precision')return chiayiCounty2018CouncilMatches(s,features);
