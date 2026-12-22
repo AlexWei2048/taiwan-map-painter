@@ -1,0 +1,18 @@
+const {test}=require('node:test'),a=require('node:assert/strict'),V=require('../history-village-core.js'),R=require('../scripts/village-reconciliation.cjs'),g=require('../assets/village-geography.json'),manifest=require('../assets/village-elections/manifest.json');
+test('2009 actual county election remains distinct from 2010 metro; exact report keys and affected areas stay isolated',()=>{
+ let units=0,votes=0,stats=0,maps=0,checks=0;
+ const d=manifest.datasets.find(x=>x.id==='2009-mayor-regional');a.equal(d.counties.length,17);
+ for(const e of d.counties){
+  const s=require('../'+e.file),p=V.shardGeometrySelection(g,s),f=p.files.flatMap(file=>require('../'+file)),m=V.shardReferenceMatches(s,f),q=R.reconcile(s);
+  a.deepEqual(V.validate(s),[]);a.equal(s.electionDate,'2009-12-05');a.equal(s.year,2009);a.deepEqual(q.issues,[]);
+  if(e.code==='10020'){a.equal(p.status,'boundary_pending');a.equal(m.size,0);}else{a.equal(p.status,'historical_reference');a.equal(p.date,'2011-01-01');a.equal(p.exactElectionDayBoundary,false);}
+  a.equal(V.shardGeometrySelection(g,{...s,electionDate:'2010-11-27'}).status,'boundary_pending');
+  for(const u of s.units){
+   a.equal(u.sourceCode,null);a.equal(u.boundaryStatus,'missing');a.ok(u.archiveReportingKey);
+   const x=m.get(u.id);if(x){a.equal(x.originalReportingKey,u.originalReportingKey);a.equal(x.id,s.historicalReferenceScope.unitCodes[u.id]);a.equal(x.nameOfficial,u.nameOfficial);a.notEqual(x.id,'10013280006')}
+   if(e.code==='10016'&&u.townOfficial==='馬公市'||e.code==='10005'&&['竹南鎮','頭份鎮'].includes(u.townOfficial)||e.code==='10003'&&['中壢市','楊梅鎮','八德市','觀音鄉','蘆竹鄉'].includes(u.townOfficial))a.ok(!x);
+  }
+  units+=s.units.length;votes+=s.units.reduce((n,u)=>n+u.votes.length,0);stats+=s.units.length*4;maps+=m.size;checks+=q.checks;
+ }
+ a.deepEqual([units,votes,stats,maps,checks],[4061,11917,16244,3439,1670]);
+});

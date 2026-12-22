@@ -1,0 +1,20 @@
+const {test}=require('node:test'),a=require('node:assert/strict'),V=require('../history-village-core.js'),R=require('../scripts/village-reconciliation.cjs'),g=require('../assets/village-geography.json'),manifest=require('../assets/village-elections/manifest.json');
+test('2009 county council original printed corrections, actual district scope, and dated references remain separate',()=>{
+ let units=0,votes=0,stats=0,maps=0,checks=0,zero=0,corrections=0;
+ const ds=manifest.datasets.filter(x=>x.id.startsWith('2009-council-'));a.equal(ds.length,3);
+ for(const d of ds)for(const e of d.counties){
+  const s=require('../'+e.file),p=V.shardGeometrySelection(g,s),f=p.files.flatMap(file=>require('../'+file)),m=V.shardReferenceMatches(s,f),q=R.reconcile(s);
+  a.deepEqual(V.validate(s),[]);a.deepEqual(q.issues,[]);a.equal(s.year,2009);a.equal(s.electionDate,'2009-12-05');
+  if(p.status==='historical_reference'){a.equal(p.date,'2011-01-01');a.equal(p.exactElectionDayBoundary,false);}
+  else a.equal(m.size,0);
+  for(const u of s.units){
+   a.equal(u.sourceCode,null);a.equal(u.boundaryStatus,'missing');a.ok(u.votes.every(([id])=>id.startsWith(u.contestId+':')));a.ok(u.archiveReportingKey);
+   const x=m.get(u.id);if(x){a.equal(x.originalReportingKey,u.referenceMayorReportingKey);a.equal(x.id,s.historicalReferenceScope.unitCodes[u.id]);a.equal(x.nameOfficial,u.nameOfficial);a.notEqual(x.id,'10013280006')}
+   if(u.statistics.valid_votes===0){zero++;a.equal(V.result(u,s.candidates).leaders.length,0);}
+   if(u.statisticsEvidence){corrections++;a.equal(e.code,'10004');a.equal(d.ballot,'regional');a.ok(['新崙里','竹仁里'].includes(u.nameOfficial));a.deepEqual(u.statisticsEvidence.stations,u.nameOfficial==='新崙里'?[30,31,32]:[37,38,39,40,42]);a.deepEqual(Object.values(u.statistics),u.nameOfficial==='新崙里'?[4380,3058,3014,44]:[6294,4145,4078,67]);a.notEqual(u.originalElectronicStats.valid_votes,u.statistics.valid_votes);}
+   if(u.sourceTownOfficial){a.equal(e.code,'10007');a.equal(d.ballot,'plains');a.equal(u.sourceTownOfficial,'褔興鄉');a.equal(u.townOfficial,'福興鄉');}
+  }
+  units+=s.units.length;votes+=s.units.reduce((n,u)=>n+u.votes.length,0);stats+=s.units.length*4;maps+=m.size;checks+=q.checks;
+ }
+ a.deepEqual([units,votes,stats,maps,checks,zero,corrections],[9307,54327,37228,7813,4231,1544,2]);
+});
