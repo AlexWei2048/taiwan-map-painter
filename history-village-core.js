@@ -387,12 +387,13 @@ function checkedRegional2016(s){
  cs.every(c=>/^\d{2}$/.test(c.districtCode)&&c.id===c.candidacyRef&&typeof c.id==='string'&&c.id.startsWith('legislative:2016:regional:'+s.county+':'+s.county+'第'+c.districtCode+'选区:'+c.number+':')&&c.listBallot===false);
 }
 const indigenous2016First=Object.freeze({"10014":147,"63000":454});
+const indigenous2016Stable=Object.freeze({"plains-10002":[233,233],"plains-10005":[275,274],"plains-10013":[451,438],"mountain-10002":[233,233],"mountain-10005":[275,274],"mountain-10013":[451,438],"mountain-10017":[157,156]});
 function checkedIndigenous2016(s){
  const a=s?.historicalReferenceScope,cs=s?.candidates;
- const ballot=s?.ballot;
+ const ballot=s?.ballot,stable=indigenous2016Stable[ballot+'-'+s?.countyCode];
  if(!['plains','mountain'].includes(ballot)||s.year!==2016||s.electionDate!=='2016-01-16'||s.office!=='legislative'||s.mapRenderable!==false||
-    !Object.hasOwn(indigenous2016First,s.countyCode)||a?.version!=='atlas-10412-local-2016'||a.date!=='2015-10-01'||
-    !a.unitCodes||Array.isArray(a.unitCodes)||Object.keys(a.unitCodes).length!==indigenous2016First[s.countyCode])return false;
+    (!Object.hasOwn(indigenous2016First,s.countyCode)&&!stable)||a?.version!=='atlas-10412-local-2016'||a.date!=='2015-10-01'||
+    !a.unitCodes||Array.isArray(a.unitCodes)||Object.keys(a.unitCodes).length!==(stable?.[1]??indigenous2016First[s.countyCode])||(stable&&s.units?.length!==stable[0]))return false;
  const n=ballot==='plains'?13:10,prefix='legislative:2016:'+ballot+':全部地区（含金门、马祖）:2016年'+(ballot==='plains'?'平地':'山地')+'原住民立委选举:';
  return Array.isArray(cs)&&cs.length===n&&new Set(cs.map(a=>a.number)).size===n&&cs.every(a=>String(a.number).match(/^[0-9]+$/)&&
     Number(a.number)>=1&&Number(a.number)<=n&&a.id===a.candidacyRef&&a.id===prefix+a.number+':'+a.name&&a.listBallot===false);
