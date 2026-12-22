@@ -9,6 +9,6 @@ test('2018 Chiayi City mayor preserves both districts, the printed village retur
  const r=C.summary(s.units.map(u=>C.result(u,s.candidates)));
  A.deepEqual(['registered_voters','ballots_cast','valid_votes','invalid_votes'].map(k=>r[k]),[212843,144534,142208,2326]);
  A.deepEqual(s.units.reduce((a,u)=>a.map((v,i)=>v+u.votes[i][1]),[0,0,0,0]),[25572,58558,1822,56256]);
- A.equal(C.shardGeometrySelection(G,s).status,'boundary_pending');
+ const plan=C.shardGeometrySelection(G,s);A.equal(plan.status,'historical_reference');A.equal(plan.exactElectionDayBoundary,false);A.equal(C.shardReferenceMatches(s,plan.files.flatMap(p=>require('../'+p))).size,71);
  A.ok(s.units.every(u=>u.boundaryStatus==='missing'&&u.comparability==='unverified'));
 });

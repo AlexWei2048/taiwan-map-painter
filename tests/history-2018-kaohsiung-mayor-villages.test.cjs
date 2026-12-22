@@ -9,5 +9,5 @@ test('2018 Kaohsiung official mayor village tables keep the 891 original scopes 
  A.equal(new Set(s.units.map(u=>u.sourceCode)).size,891);
  A.deepEqual(s.units.reduce((a,u)=>a.map((v,i)=>v+u.votes[i][1]),[0,0,0,0]),[892545,742239,7998,14125]);
  A.deepEqual(['registered_voters','ballots_cast','valid_votes','invalid_votes'].map(k=>s.units.reduce((n,u)=>n+u.statistics[k],0)),[2281338,1677650,1656907,20743]);
- A.equal(C.shardGeometrySelection(G,s).status,'boundary_pending');
+ const plan=C.shardGeometrySelection(G,s);A.equal(plan.status,'historical_reference');A.equal(plan.exactElectionDayBoundary,false);A.equal(C.shardReferenceMatches(s,plan.files.flatMap(p=>require('../'+p))).size,734);
 });

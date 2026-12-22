@@ -1,0 +1,3 @@
+# 新北市2018区域议员原表异值裁定
+较早的11月25日表2/3/4纸本中板桥第4区18号王淑慧16,488、黄石里第0897所8票；村里纸本投票526、有效518。中选会11月30日盖章公告中選務字第1073150509號，第1及5物理页明确采用区级16,532。重新取得公文并实际查看页图，原件SHA256在 correction-evidence.json。后日期中选会电子原始ZIP直接给出黄石里52票、570实投、562有效，其他候选票和原人数不变；全部上级闭合，政大板桥第18号126里与电子逐格相等，TaiwanVotes同源原档全部13,301票格逐键一致。采用电子原档而非按差额推票。早印差异完整记录，不称已经证实为法院验票。
+复验：从既有双北候选的原件指纹和回放器重新生成 evidence.json/65000-council-regional.json，到独立目录取得 correction-evidence.json 指纹描述的公文、表2、TaiwanVotes CSV、政大 HTML。命名为 winner.pdf、form2.pdf、taiwanvotes-nt-regional.csv、nccu-wang.html 后，运行 `python3 verify-newtaipei-correction.py <双北原始复放目录> <正式代码树>`。以 candidate raw scope、正式村名代码、候选号次对账，页图第1/5页供独立核证；输出独立记录。没有改变2018年其他选举。

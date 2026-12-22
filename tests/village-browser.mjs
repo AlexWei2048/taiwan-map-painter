@@ -1071,10 +1071,10 @@ test('Village 2018 island mayor results show verified tables with only corrobora
  for(const [county,code,count,votes] of [['澎湖县','10016',96,672],['金门县','09020',37,222]]){
   if(county==='金门县')await p.selectOption('#historyCounty',county);
   await p.waitForFunction((code)=>HistoryVillages.getData()?.shards[0]?.countyCode===code,code);
-  assert.deepEqual(await p.evaluate(()=>{const d=HistoryVillages.getData();return [d.units.length,d.units.reduce((n,u)=>n+u.votes.length,0),d.matches.size,d.geometryByCounty.get(d.shards[0].countyCode).status]}),[count,votes,code==='09020'?37:0,code==='09020'?'historical_reference':'boundary_pending']);
+  assert.deepEqual(await p.evaluate(()=>{const d=HistoryVillages.getData();return [d.units.length,d.units.reduce((n,u)=>n+u.votes.length,0),d.matches.size,d.geometryByCounty.get(d.shards[0].countyCode).status]}),[count,votes,code==='09020'?37:84,'historical_reference']);
   await p.click('#villageView-results');
   assert.ok(await p.locator('#villageResultsSection table tbody tr').count()>0);
-  assert.equal(await p.locator('#villageMap path[data-unit]').count(),code==='09020'?37:0);
+  assert.equal(await p.locator('#villageMap path[data-unit]').count(),code==='09020'?37:84);
  }
 });
 test('Village 2018 Lienchiang mayor shows one village and eight joint returns without splitting',{timeout:90000},async t=>{
