@@ -1,0 +1,98 @@
+{
+  "sourceURL": "https://raw.githubusercontent.com/Kaz9487/tw-election-atlas/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/107/villages/10007.json",
+  "sourceSHA256": "7919ee126ce2f3ddae42a3f869eaff7150208522c23692cfca609538de513861",
+  "priorSHA256": "c1d3f724e6d76ab48bcbfdfd471d68db023ff209e4bd10e1d995814604c40347",
+  "renderSHA256": "f0ef996843f70ca0f3279b52ce9e5b2a0c910d52babd931df1cd417984527180",
+  "date": "2018-11-30",
+  "exactElectionDayBoundary": false,
+  "existingRowsUnchanged": 586,
+  "additions": [
+    {
+      "code": "10007210011",
+      "rawName": "北曾村",
+      "canonicalName": "北曾村",
+      "nameNormalization": "exact",
+      "rawValid": true,
+      "sourceArea": 0.00010094410953321101,
+      "neighbors": [
+        [
+          "10007160006",
+          0.0
+        ],
+        [
+          "10007210001",
+          0.0
+        ],
+        [
+          "10007210003",
+          0.0
+        ],
+        [
+          "10007210007",
+          0.0
+        ],
+        [
+          "10007210009",
+          0.0
+        ],
+        [
+          "10007210010",
+          0.0
+        ],
+        [
+          "10007210012",
+          0.0
+        ],
+        [
+          "10007210013",
+          0.0
+        ]
+      ],
+      "rounded2Valid": false,
+      "rounded4Valid": true,
+      "rounded4Area": 2.8113344699998812,
+      "rounded6Valid": true,
+      "rounded6Area": 2.811412588282458,
+      "rounded8Area": 2.8114121814774435,
+      "existingVerticesUnchanged": true
+    },
+    {
+      "code": "10007250012",
+      "rawName": "內新村",
+      "canonicalName": "內新村",
+      "nameNormalization": "exact",
+      "rawValid": true,
+      "sourceArea": 0.00031103086859002316,
+      "neighbors": [
+        [
+          "10007250009",
+          0.0
+        ],
+        [
+          "10007250010",
+          0.0
+        ],
+        [
+          "10007250011",
+          0.0
+        ],
+        [
+          "10007250013",
+          0.0
+        ]
+      ],
+      "rounded2Valid": false,
+      "rounded4Valid": true,
+      "rounded4Area": 8.66637391999998,
+      "rounded6Valid": true,
+      "rounded6Area": 8.66639090225166,
+      "rounded8Area": 8.666390215557888,
+      "existingVerticesUnchanged": true
+    }
+  ],
+  "held": {
+    "code": "10007010039",
+    "name": "南瑤里",
+    "reason": "raw atlas name 南瑶里; preserve pending source identity exact proof"
+  }
+}
