@@ -2449,6 +2449,42 @@
       "attribution": "内政部地政司 2019-11-21，Kaz9487/tw-election-atlas 简化转制，政府资料开放授权条款第1版",
       "license": "https://data.gov.tw/license",
       "exactElectionDayBoundary": false
+    },
+    {
+      "version": "atlas-10711-yilan-corroborated",
+      "date": "2018-11-30",
+      "datePrecision": "day",
+      "displayDate": "2018-11-30（历史参考；当期异动清单未涉及宜兰）",
+      "available": true,
+      "status": "historical_reference",
+      "electionScope": {
+        "2018-11-24": {
+          "mayor": [
+            "regional"
+          ],
+          "township": [
+            "regional"
+          ],
+          "council": [
+            "regional",
+            "plains",
+            "mountain"
+          ]
+        }
+      },
+      "countyFiles": {
+        "10002": "assets/village-history/2018-11-30/10002.json"
+      },
+      "sha256": "97efde80662435459f14c1fdeec1c9125b08e71fe72db68eebbbb0458793206a",
+      "sha256Basis": "sha256(concatenated lowercase SHA-256 of render files sorted by county code)",
+      "renderSHA256ByCounty": {
+        "10002": "91e0cc6cecf43b756b3c0d8f48064bce31575461e74c169de8dd8d440e6a570f"
+      },
+      "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/107",
+      "attribution": "内政部／国土测绘中心历史村里资料，Kaz9487/tw-election-atlas 简化转制，政府资料开放授权条款第1版",
+      "license": "https://data.gov.tw/license",
+      "exactElectionDayBoundary": false,
+      "corroboration": "reports/research-handoffs/20261222-2018-yilan-village-reference/proof.json"
     }
   ],
   "relations": [],
