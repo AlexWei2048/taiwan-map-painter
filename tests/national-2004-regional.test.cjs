@@ -8,7 +8,7 @@ test('2004 original regional village data and historically identified references
  let stats=0,maps=0,groups=0,unresolved=0,codes=0;
  for(const e of d.counties){
   const s=read(e.file),r=C.shardGeometrySelection(G,s);a.deepEqual(C.validate(s),[],e.file);a.deepEqual(reconcile(s).issues,[],e.file);
-  if(r.files.length){a.equal(r.status,'historical_reference');a.equal(r.date,'2011-01-01');a.equal(r.exactElectionDayBoundary,false);const f=r.files.flatMap(read),m=C.shardReferenceMatches(s,f);a.equal(m.size,Object.keys(s.historicalReferenceScope.unitCodes).length);a.equal(C.shardCombinedReferences(s,f).size,0);
+  if(r.files.length){a.equal(r.status,'historical_reference');a.equal(r.date,'2011-01-01');a.equal(r.exactElectionDayBoundary,false);const f=r.files.flatMap(read),m=C.shardReferenceMatches(s,f);a.equal(m.size,Object.keys(s.historicalReferenceScope.unitCodes).length);a.equal(C.shardCombinedReferences(s,f).size,s.coverageScope==='matsu2004_2012_verified_whole_group_reference'?6:0);
    for(const [id,g] of m){const u=s.units.find(x=>x.id===id);a.equal(u.unitType,'village');a.equal(g.id,u.historicalHouseholdVillageCode);a.equal(g.nameOfficial,u.nameOfficial);a.equal(g.townId,u.townCode);a.ok(u.historicalHouseholdVillageCodeEvidence);codes++;}
    maps+=m.size;a.equal(C.shardGeometrySelection(G,{...s,electionDate:'2004-03-20'}).status,'boundary_pending');a.equal(C.shardGeometrySelection(G,{...s,ballot:'plains'}).status,'boundary_pending');
   }else a.equal(s.countyCode,'10020');
