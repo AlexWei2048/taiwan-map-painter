@@ -544,7 +544,7 @@ test('Village 2026 general returns use distinct contests and never substitute re
  // Pingtung now has independently verified, partial returns for both ballots.
  const pt=await page(t,route('council',2026,'屏东县'));
  for(const [value,units,matched,valid,contests] of [
-  ['plains',223,222,1064,['08']],['mountain',294,292,27257,['09','10','11','12','13','14','15','16']]
+  ['plains',223,222,1064,['08']],['mountain',294,293,27257,['09','10','11','12','13','14','15','16']]
  ]){
   await pt.selectOption('#villageBallot',value);
   await pt.waitForFunction(([b,n])=>HistoryVillages.getData()?.d.ballot===b&&document.querySelectorAll('#villageMap path[data-unit]').length===n,[value,matched]);
@@ -688,7 +688,7 @@ test('Village all council maps preserve separate partial Pingtung returns and mi
  await p.waitForFunction(()=>HistoryVillages.getData()?.d.ballot==='all'&&document.querySelectorAll('[data-village-ballot-map]').length===3);
  assert.equal(await p.locator('#villageBallot option[value=all]').textContent(),'所有议员');
  assert.equal(await p.locator('[data-village-ballot=regional] [data-village-ballot-map]').count(),1);
- for(const [ballot,matched] of [['plains',222],['mountain',292]]){
+ for(const [ballot,matched] of [['plains',222],['mountain',293]]){
   const q=p.locator('[data-village-ballot="'+ballot+'"]');
   assert.equal(await q.locator('[data-village-ballot-map] path[data-unit]').count(),matched);
   assert.match(await q.innerText(),/部分合报、历史边界或个别字段仍待核/);

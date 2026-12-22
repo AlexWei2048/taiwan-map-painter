@@ -7,8 +7,8 @@ const county=encodeURIComponent('屏东县');
 let browser;
 before(async()=>{browser=await chromium.launch({headless:true,...(process.env.CHROMIUM_EXECUTABLE_PATH?{executablePath:process.env.CHROMIUM_EXECUTABLE_PATH}:{})});});
 after(async()=>browser.close());
-async function sanhe(page,office,year){
- await page.goto(base+'#/history/'+office+'/'+year+'/'+county+'?level=village&villageBallot=regional');
+async function sanhe(page,office,year,ballot='regional'){
+ await page.goto(base+'#/history/'+office+'/'+year+'/'+county+'?level=village&villageBallot='+ballot);
  await page.waitForFunction(()=>globalThis.HistoryVillages?.getData()?.shards?.[0]?.countyCode==='10013');
  await page.locator('#villageTownFilter').selectOption('10013280');
  const v=await page.locator('#villageFilter option').evaluateAll(o=>o.find(x=>x.textContent.includes('三和村'))?.value);
@@ -45,4 +45,13 @@ for(const office of ['township','council']) test('Sanhe reference uses only its 
  const c=p.locator('#villageSanheReference');await c.waitFor({timeout:3500});
  assert.equal(await p.evaluate(k=>HistoryVillages.getData().matches.has(k),key),false);
  assert.doesNotMatch(await c.textContent(),/902 票/);
+});
+
+for(const [ballot,leader] of [['plains',24],['mountain',950]])test('Sanhe reference reads verified '+ballot+' village votes without main-map overlap',{timeout:45000},async t=>{
+ const p=await browser.newPage({viewport:{width:390,height:900}});t.after(()=>p.close());
+ const key=await sanhe(p,'council',2026,ballot),c=p.locator('#villageSanheReference');await c.waitFor({timeout:5000});
+ assert.match(await c.textContent(),new RegExp(String(leader)+' 票'));
+ assert.match(await c.textContent(),/不代表当届法定界线/);
+ assert.equal(await p.locator('#villageMap [data-unit='+JSON.stringify(key)+']').count(),0);
+ assert.equal(await p.evaluate(k=>HistoryVillages.getData().matches.has(k),key),false);
 });

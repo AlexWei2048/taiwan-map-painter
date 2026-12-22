@@ -1,0 +1,11 @@
+# 2001连江县区域民代：纠正电子原表错位，逐所村组直接入库候选
+
+- 2001-12-01 《马祖日报》第1版县选委会投票提醒逐所明确列出1–9号的投票村配置。原件整月 PDF：https://client.matsu.idv.tw/literature/matsunews/2001_12.pdf#page=1，SHA256 c3dd00036e1ef19adea90410041c80a604c7311c16a5c36817a617a3deeffd4d；原页本地提取 SHA256 bf0de69ae6df69d7b0d372b0aa340a2df47bf41190be31123ac56cccd6184040。保留纸本原始村名及逐号对应，不凭位置推定，不拆票。
+- 官方直接 T 层票及统计全9所，L层原始电子村组错位：004/006/008错误乡别，002/003/009错误村组。以当届纸本明确村组对应裁定后，与中选会D层、正式main四乡候选票及四统计、县与选区总计全部相符（4,552有效票，4,671实投，119无效，6,209选举人）。原电子错误不覆盖现行正确上级数据。
+- 政大公开固定镜像逐代表村/乡数据9/9支持全部18票格与36四统计，然而组内示代表村而非独立单村。TaiwanVotes 9/9票格相同，8组名册一致（坂里/板里异文），第9所仅列中柳村；当届原件明确中柳、乐华合报，不能将票数归至单村。TV与CEC可能同源，不当作独立机构。原文件、提取结果与SHA均固定，未采纳数字推算。
+- 原纸福澳/后澳/田澳与RIS福沃/后沃/田沃为名称异文。2000-12-08 同报资料说明澳/沃用字：https://www.matsu-news.gov.tw/news/article/59380 ；县文化处及乡公所明确对应：https://matsucc.gov.tw/community/福澳社區/ 、https://www.beigan.gov.tw/Chhtml/content/2189 、https://www.chukuang.gov.tw/Chhtml/content/2389 。两份RIS原始快照2004-01、2008-12之22村代码对齐，09007020005之两档相同原字节异常，按主计总处明确代码 0900702-005 坂里村（https://www.dgbas.gov.tw/public/data/dgbas03/bs1/行政區域及村里代碼/各縣市及直轄市/村里-all.pdf#page=154）及2011原图同码修正。保持当届纸本名称字段。
+- 2011-01 SEGIS简化转制源、历史RIS及纸本22村范围全匹配；OGRGDAL原始和6/8位投影几何验证后，第4所组内马祖村、四维村图形存在0.00036568投影面积的重叠，整组不展示不完整图。其余16村形状无实质重叠，生成3单村和5完整合报组历史参考图（合报同一票组、仅整体着色，不能分票）。2011图不是当届投票日法定界。
+- 9原始组/18票/36统计，3单村及6合报组。明确剩余个别村票值、当届法律边界及第4所绘图缺口。正式上级票数不改。统一验收前不计为正式入库/部署。
+- 重放：python replay.py <repo>；python crosscheck-source.py （完整政大镜像从下面固定公开URL取得后放在本目录，程序核验SHA并复放摘录）；/usr/bin/python3 render-lienchiang.py（OGR/GEOS，原图和RIS存档）；node --test tests/lienchiang-2001-village.test.cjs。原纸仅保存定位与结构化票组，不将整份报纸上传仓库。
+- NCCU票原件：[固定镜像](https://raw.githubusercontent.com/chienjchienj/twCecData/041643590b26858796d512e18bac86c06d45df9d/%E7%AB%8B%E5%A7%94/%E7%AC%AC05%E5%B1%86%E7%AB%8B%E6%B3%95%E5%A7%94%E5%93%A1%E9%81%B8%E8%88%89.csv)，SHA256 b3869a6433d2bb77ab626623477cde8bc66381a7ab6cead1d25c276b82103eff。
+- NCCU统计原件：[固定镜像](https://raw.githubusercontent.com/chienjchienj/twCecData/041643590b26858796d512e18bac86c06d45df9d/%E9%81%B8%E8%88%89%E6%A6%82%E6%B3%81%E8%A1%A8/%E7%AB%8B%E5%A7%94/%E7%AC%AC05%E5%B1%86%E7%AB%8B%E6%B3%95%E5%A7%94%E5%93%A1%E9%81%B8%E8%88%89.csv)，SHA256 127f7be54004cbadca493c31be32b3382dc4696294078ce126b4489592f6fd9b。

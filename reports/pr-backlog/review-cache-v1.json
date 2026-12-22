@@ -15882,6 +15882,146 @@
       }
     },
     {
+      "number": 864,
+      "head": "ff5a4c0419672b2709d57eb95253c0977e906bb7",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一正式发布者）",
+      "reviewId": "20261222-pr864-independent-official-final-electorate-formal-replay",
+      "reviewedAtMain": "4fd6179c0fb6b50855ee9cc5fa40e0a97a7613e8",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "village-scope:mayor:2026:高雄市",
+        "village-scope:council:2026:高雄市"
+      ],
+      "remaining": [],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-kaohsiung-final-precinct-electorate-reconciliation/CHECKSUMS.sha256",
+          "blob": "982b553dec477e865a1bc340218fe80644881da2"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-kaohsiung-final-precinct-electorate-reconciliation/HANDOFF.md",
+          "blob": "b3c274181f5b144c97b8cc92badfb1bfceeb7307"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-kaohsiung-final-precinct-electorate-reconciliation/reconciliation.json",
+          "blob": "d863d17023e5492bafcaa31b06564da54d3c1b74"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-kaohsiung-final-precinct-electorate-reconciliation/sources.json",
+          "blob": "3bcc71af48f4f48b2ed4d6b0a0663b2a1ed8e5be"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-kaohsiung-final-precinct-electorate-reconciliation/verify.py",
+          "blob": "b55a179fc6a46ad8b475eae3e5e25b99dc5a3de4"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-2026.json",
+          "blob": "bcab9af5932fbec3f7eea1a23b8af52ee600ccc3"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-mayor-five-city-regional.json",
+          "blob": "d3cd8c218c59c5591b47b00cef4e4ede6fa86f73"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-regional.json",
+          "blob": "ac382753f05456a66bb72f3042b8022c8368d5dd"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-plains.json",
+          "blob": "f7af696e4f17acad8227fcef6578ca215ecb9f8f"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-mountain.json",
+          "blob": "dbe70d913b94d3e96cc98af3c53a2599b007a71d"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "d1580c3ce17c8f4bbad59a3917a0905401df3f04"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261222-pr864-formal-electorate-scope-proof.json",
+          "blob": "e07ea86f1fdd1a83995ac14f73e04a5b8e97c793"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261222-pr864-replay-current.py",
+          "blob": "207a6903a5cf9d1ae62771a7cff28bc083194416"
+        }
+      ],
+      "release": {
+        "releasePR": 907,
+        "releaseHead": "24090fbe71cb0e0bf154d276bcef5c68f92cfbc9",
+        "mergeSha": "43d2de0f4c3e6714f76fb08f20e9268967f8c26d",
+        "regressionRun": 49207501136,
+        "visualRun": 49207501186,
+        "pagesRun": 49208947478,
+        "verifyLiveRun": 49208949290
+      },
+      "review": {
+        "scopeProof": "reports/pr-backlog/20261222-pr864-formal-electorate-scope-proof.json",
+        "matchedRegisteredVoters": 8356,
+        "matchedFormalContestParents": 16,
+        "sameSourceFamily": true,
+        "netNew": 0
+      },
+      "exclusions": [
+        "#862村里辖界争议不在#864回执范围",
+        "投开票所仅中间核验，不计目标数据补齐",
+        "本次只批准由既有受控调度器结案，不手工解冻或关闭"
+      ]
+    },
+    {
       "number": 865,
       "head": "8a3a951c003f6b748c9a1246be6ff414ae614378",
       "reviewActor": "main-chat",

@@ -288,6 +288,7 @@ function drawContent(){if(!host||!context||!document.body.classList.contains('vi
  if(loaded.shards?.some(s=>s.coverageScope==='council1998_nccu_checked_towns')){const x=note('1998年1月24日县市议员：按当届区域、平地及山地各实际选区分别统计，原表缺失与冲突乡镇保留；部分原印统计缺栏显示未知，不以零替代，候选票独立核验。2011历史参考非当届法定界。');x.id='villageCouncil1998Scope';host.append(x);}
  if(loaded.shards?.some(s=>s.coverageScope==='legislative1992_tv_nccu_checked_towns')){const x=note('1992区域民代：TaiwanVotes村里票、政大直接村里统计及正式乡级结果对账；原表未列统计保留缺失，候选人票数和有效票已核对。其余范围待核，不补零。2011历史参考非当届法定界。');x.id='villageLegislative1992Scope';host.append(x);}
  if(loaded.shards?.some(s=>s.coverageScope==='early_township_official_checked_towns')){const x=note('2002／2005乡镇市长：各乡镇候选票独立对账；2002村里投票统计来自政大原表，原印无效票--仅在实投等于有效时计算为0。未核范围保留，2011历史参考不等于当届法定边界。');x.id='villageEarlyTownshipScope';host.append(x);}
+ if(loaded.shards?.some(s=>s.coverageScope==='matsu2001_official_station_scope_corrected')){const x=note('2001连江区域民代：按当届公告的逐所投票村配置校正电子村表错位，3单村、6合报组已与四乡票数和统计对账。2011历史参考图非投票日法定界；5组合报整组着色不拆票，第4所因参考图重叠仅展示票表。');x.id='villageMatsu2001Scope';host.append(x);}
  if(loaded.shards?.some(s=>s.coverageScope==='early_legislative_official_checked_towns')){const x=note('1995／1998／2001区域民代：票数及四项统计按当届选区和乡镇原表逐层核对。原件冲突的乡镇保留缺口，其余逐村结果独立有效。地图采用2011历史参考，非当届法定边界。');x.id='villageEarlyLegislativeScope';host.append(x);}
  if(loaded.shards?.some(s=>s.coverageScope==='early_mayor_nccu_checked_towns')){const x=note('1997／2001县市长：这里只显示来源核对且逐乡对账通过的村里票表及统计，未核乡镇不计入本级汇总；已核对完整名册与代码的村里可使用2011历史参考图，不是当届法定边界；未匹配保留表格，不以现代区界着色。无效票若原资料列--且印载实投与有效相等，注明按实投减有效计算为0。');x.id='villageEarlyMayorScope';host.append(x);}
  if(loaded.shards?.some(s=>s.coverageScope==='pingtung2004_indigenous_checked_printed_towns')){const x=note('2004屏东县平地／山地少数民族民代：分别收录逐乡、逐票种核对通过的村里原表；受原印冲突阻塞的乡镇保留缺口，合报或原名未定不拆票。使用2011历史参考图，不是当届法定边界。');x.id='villagePt2004IndigenousScope';host.append(x);}
@@ -736,10 +737,16 @@ function appendReferenceBoundaries(g,rows,islands){
 }
 // Standalone overlay only: Village_Sanhe.shp in the 2026-11-26 NLSC archive.
 function drawSanheReference(frame,rs,panel){
- if(state.town!=='10013280'||loaded.d.year!==2026||loaded.d.ballot!=='regional'||panel||
+ if(state.town!=='10013280'||loaded.d.year!==2026||panel||
     !['mayor','council','township'].includes(loaded.d.office))return false;
  const row=rs.find(({unit:u})=>u.unitType==='village'&&u.countyCode==='10013'&&u.townCode==='10013280'&&u.nameOfficial==='三和村'&&dateFor(u)==='2026-11-28');
  if(!row)return false;
+ const regional=loaded.d.ballot==='regional';
+ const b=loaded.d.ballot, u=row.unit;
+ const indigenous=loaded.d.office==='council'&&['plains','mountain'].includes(b)&&
+  u.id===('2026-11-28:council:10013:'+(b==='plains'?'08':'10')+':瑪家鄉:三和村')&&u.cecVillageId==='006'&&
+  loaded.shards.some(s=>s.countyCode==='10013'&&s.ballot===b&&s.coverageScope==='pt681_'+b+'_disjoint_verified_villages'&&s.units.some(x=>x.id===u.id));
+ if(!regional&&!indigenous)return false;
  const r=C.result(row.unit,loaded.candidates),winner=r.leaders.length===1?r.leaders[0]:null;
  const legend=winner?winner.name+'（'+winner.party+'）领先：'+num(winner.votes)+' 票':r.leaders.length?'候选人并列领先':'无有效票';
  const noteText='国土测绘中心 2026-11-26 村里图资附图。此范围与邻村重叠，仅供定位，不代表当届法定界线；不替换主图或变更票数。';

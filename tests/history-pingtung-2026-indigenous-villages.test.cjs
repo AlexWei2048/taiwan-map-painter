@@ -3,7 +3,7 @@ const {test}=require('node:test'),A=require('node:assert/strict'),fs=require('no
 const audit=require('../scripts/council-reporting-pingtung-681-village-audit.cjs'),v=require('../history-village-core.js'),{reconcile}=require('../scripts/village-reconciliation.cjs');
 const read=p=>JSON.parse(fs.readFileSync(path.resolve(__dirname,'..',p)));
 const parent=read('assets/history-2026.json'),geography=read('assets/village-geography.json'),shapes=read('assets/map-villages-current-3.json');
-for(const [ballot,units,refs,votes,checks] of [['plains',223,222,223,4985],['mountain',294,292,658,6794]])test('2026 Pingtung '+ballot+' official disjoint villages, source/parent and dated map',()=>{
+for(const [ballot,units,refs,votes,checks] of [['plains',223,222,223,4985],['mountain',294,293,658,6794]])test('2026 Pingtung '+ballot+' official disjoint villages, source/parent and dated map',()=>{
  const ds=read('assets/village-elections/2026-council-'+ballot+'/10013.json');
  A.equal(ds.units.length,units);A.equal(ds.units.reduce((n,x)=>n+x.votes.length,0),votes);
  A.deepEqual(v.validate(ds),[]);A.deepEqual(audit.audit(read,ds,parent),{checks,issues:[]});A.deepEqual(reconcile(ds),{checks,issues:[]});
