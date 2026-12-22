@@ -227,19 +227,20 @@ function reconcile(s){
   compareScope(c,s.units,q.county[c],rows.filter(z=>z.level==='county'));
   return {checks,issues};
  }
- if(s.year===2018&&s.electionDate==='2018-11-24'&&s.countyCode==='10002'&&
+ if(s.year===2018&&s.electionDate==='2018-11-24'&&(s.countyCode==='10002'||s.countyCode==='10004'&&s.office==='council')&&
     (s.office==='council'&&['regional','plains','mountain'].includes(s.ballot)||s.office==='township'&&s.ballot==='regional')){
-  const e=read('reports/research-handoffs/20261222-yilan-2018-four-ballots/scope-index.json',p=>JSON.parse(fs.readFileSync(p)))[s.office+'-'+s.ballot];
+  const yilan=s.countyCode==='10002',expectedUnits=yilan?233:192,scopeFlag=yilan?'cec_2018_yilan':'cec_2018_hsinchu';
+  const e=read(yilan?'reports/research-handoffs/20261222-yilan-2018-four-ballots/scope-index.json':'reports/research-handoffs/20261222-hsinchu-2018-council-three/scope-index.json',p=>JSON.parse(fs.readFileSync(p)))[s.office+'-'+s.ballot];
   const d=read('assets/history-local-2018.json',p=>JSON.parse(fs.readFileSync(p)));
-  if(!e||s.units.length!==233||Object.keys(e).length!==233)
-    return {checks,issues:[...issues,{scope:s.county,field:'cec_2018_yilan_original_scope',state:'conflict'}]};
+  if(!e||s.units.length!==expectedUnits||Object.keys(e).length!==expectedUnits)
+    return {checks,issues:[...issues,{scope:s.county,field:scopeFlag+'_original_scope',state:'conflict'}]};
   const cs=d.contests.filter(x=>x.election_id==='2018-'+s.office&&x.county_name===s.county&&x.electorate===s.ballot);
   const batch=new Map(cs.map(x=>[x.contest_id,[]]));
   for(const u of s.units){
    const want=e[u.id],id='2018-'+s.office+':'+s.county+':'+s.ballot+':'+(s.office==='council'?'第'+Number(u.districtCode)+'选举区':u.town);
    if(!want||want[0]!==u.nameOfficial||want[1]!==u.townCode||want[2]!==u.districtCode||
       u.contestId!==id||!batch.has(id)||u.unitType!=='village'){
-     issues.push({scope:u.id,field:'cec_2018_yilan_original_scope',state:'conflict'});continue;
+     issues.push({scope:u.id,field:scopeFlag+'_original_scope',state:'conflict'});continue;
    }
    batch.get(id).push(u);
   }
@@ -248,7 +249,7 @@ function reconcile(s){
    const ids=new Set(roster.map(c=>c.candidacy_id));
    const group=batch.get(contest.contest_id);
    if(!roster.length||group.some(u=>u.votes.length!==ids.size||u.votes.some(([id])=>!ids.has(id))))
-    issues.push({scope:contest.contest_id,field:'cec_2018_yilan_candidate_scope',state:'conflict'});
+    issues.push({scope:contest.contest_id,field:scopeFlag+'_candidate_scope',state:'conflict'});
    record(contest.contest_id,group,contest,Object.fromEntries(roster.map(c=>[c.ballot_number,c.votes])));
   }
   return {checks,issues};
