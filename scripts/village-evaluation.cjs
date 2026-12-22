@@ -138,6 +138,11 @@ function publish(read,save,report,tasks,recorded,summary){
   }
  }
 
+ for(const r of recorded.filter(x=>x.year===2004&&x.office==='legislative'&&['plains','mountain'].includes(x.ballot)&&x.countyCode==='10013')){
+  const s=read(r.file);if(s.coverageScope!=='pingtung2004_indigenous_checked_printed_towns')throw Error('2004屏东原住民村里来源范围错误');
+  r.state='partial';r.status.votes=r.status.statistics='partial_verified';
+  for(const town of s.coverage.remainingTowns)tasks.push({id:'village:'+r.id+':remaining-town:'+town,year:r.year,office:r.office,ballot:r.ballot,county:r.county,town,state:'pending',fields:['remaining_village_returns','remaining_village_statistics','conflict_review','boundary','mapping'],dataFile:r.file});
+ }
  for(const r of recorded.filter(r=>[1997,2001].includes(r.year)&&r.office==='mayor')){
   const s=read(r.file);if(s.coverageScope!=='early_mayor_nccu_checked_towns')throw Error('早期县市长范围口径错误');
   if(s.coverage.status==='partial'){

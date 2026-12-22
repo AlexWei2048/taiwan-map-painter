@@ -4460,6 +4460,34 @@
       "attribution": "内政部 SEGIS 2011-01、村里界空间图层历次变更说明；Kaz9487/tw-election-atlas 简化转制；桃园另据内政部2014改制前后区里名称代码对照表；历史参考非当届法定界",
       "exactElectionDayBoundary": false,
       "notes": "政大当届村里票表与中选会直接上级核验；当届整乡原名册和2004-01至2008-12十三版户政原名册、代码严格相同，参考2011-01图形唯一对应；非当届法定界，不证明跨年同一性。"
+    },
+    {
+      "version": "atlas-segis-201101-2004-pingtung-indigenous-corroborated",
+      "date": "2011-01-01",
+      "datePrecision": "month",
+      "displayDate": "2011-01（2004年屏东少数民族民代历史参考）",
+      "available": true,
+      "status": "historical_reference",
+      "electionScope": {
+        "2004-12-11": {
+          "legislative": [
+            "plains",
+            "mountain"
+          ]
+        }
+      },
+      "countyFiles": {
+        "10013": "assets/village-history/2011-01-01/10013-2008-reference.json"
+      },
+      "sha256": "37555f93b52c03e7543409f751a7cf915110f67d407cca1b0a616742bff4a2b2",
+      "sha256Basis": "sha256(concatenated lowercase SHA-256 of render files sorted by county code)",
+      "renderSHA256ByCounty": {
+        "10013": "954f56d7cf94bf2d061428ff15a844970571b08ce94b1d424c3f0ff4117de35d"
+      },
+      "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012",
+      "attribution": "内政部 SEGIS 2011-01、村里界空间图层历次变更说明；Kaz9487/tw-election-atlas 简化转制；桃园另据内政部2014改制前后区里名称代码对照表；历史参考非当届法定界",
+      "exactElectionDayBoundary": false,
+      "notes": "同届官方区域村里原表与原住民票表原印村名及历史户政代码唯一匹配，复用已核2011参考图，不是当届法定界；合报及原名未定不拆不着色。"
     }
   ],
   "relations": [],

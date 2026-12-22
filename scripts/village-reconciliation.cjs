@@ -163,6 +163,19 @@ function reconcile(s){
   }
   return {checks,issues};
  }
+ if(s.year===2004&&s.office==='legislative'&&['plains','mountain'].includes(s.ballot)&&s.electionDate==='2004-12-11'&&s.countyCode==='10013'){
+  const proof=read('reports/research-handoffs/20261222-pingtung-2004-indigenous/scope-index.json.gz',p=>JSON.parse(zlib.gunzipSync(fs.readFileSync(p))))[s.ballot];
+  if(!proof||s.coverageScope!=='pingtung2004_indigenous_checked_printed_towns'||JSON.stringify(s.coverage)!==JSON.stringify(proof.coverage)||JSON.stringify(s.historicalReferenceScope?.unitCodes)!==JSON.stringify(proof.maps)||s.units.length!==Object.keys(proof.units).length)return {checks,issues:[...issues,{scope:s.county,field:'pt2004_indigenous_scope',state:'conflict'}]};
+  const ds=read('assets/history-legislative-2004.json',p=>JSON.parse(fs.readFileSync(p))),q=read('assets/history-legislative-turnout-2004.json',p=>JSON.parse(fs.readFileSync(p))).ballots[s.ballot],roster=ds.candidacies.filter(a=>a.contest_id===ds.contests.find(a=>a.electorate===s.ballot)?.contest_id);
+  if(s.candidates.length!==9||s.candidates.some(a=>!roster.some(b=>a.id===b.candidacy_id&&a.number===String(b.ballot_number)&&a.name===b.candidate_name&&a.party===b.party_name&&a.officialElected===b.elected_official)))issues.push({scope:s.county,field:'pt2004_indigenous_identity',state:'conflict'});
+  for(const u of s.units){const p=proof.units[u.id],v=Object.fromEntries(u.votes.map(([id,n])=>[candidates.get(id),n]));if(!p||p[0]!==u.nameOfficial||p[1]!==u.town||p[2]!==u.townCode||p[3]!==u.unitType||!['registered_voters','ballots_cast','valid_votes','invalid_votes'].every((k,i)=>u.statistics[k]===p[4][i])||p[5].some((n,i)=>v[i+1]!==n)||JSON.stringify(p[6])!==JSON.stringify(u.sourceRows)||p[7]!==u.regionalOriginalUnit||p[8]!==(u.historicalHouseholdVillageCode??null)||u.sourceCode!==null)issues.push({scope:u.id,field:'pt2004_indigenous_scope',state:'conflict'});}
+  for(const town of [...new Set(s.units.map(u=>u.town))]){
+   const profile=Object.fromEntries(['registered_voters','ballots_cast','valid_votes','invalid_votes'].map((k,i)=>[k,q.town[s.county]?.[town]?.[i]]));
+   const v=Object.fromEntries(ds.rows.filter(a=>a.electorate===s.ballot&&a.county===s.county&&a.level==='town'&&a.town===town).map(a=>[String(a.number),a.votes]));
+   record(town,s.units.filter(u=>u.town===town),profile,v);
+  }
+  return {checks,issues};
+ }
  if([1997,2001].includes(s.year)&&s.office==='mayor'&&s.ballot==='regional'&&s.electionDate===({1997:'1997-11-29',2001:'2001-12-01'})[s.year]){
   const proof=read('reports/research-handoffs/20261222-1997-2001-mayor/scope-index.json.gz',p=>JSON.parse(zlib.gunzipSync(fs.readFileSync(p))))[String(s.year)]?.[s.countyCode];
   const c=s.county,ds=read('assets/history-local-'+s.year+'.json',p=>JSON.parse(fs.readFileSync(p)));

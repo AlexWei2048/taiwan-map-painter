@@ -2,9 +2,9 @@ const test=require('node:test'),a=require('node:assert/strict'),C=require('../hi
 const M=require('../assets/village-elections/manifest.json'),G=require('../assets/village-geography.json');
 const d=M.datasets.find(x=>x.id==='2004-legislative-regional');
 const read=f=>require('../'+f);
-test('2004 original regional village data and historically identified references remain separate from nonapplicable party ballot and missing indigenous returns',()=>{
+test('2004 original regional village data and historically identified references remain separate from nonapplicable party ballot and partially collected indigenous returns',()=>{
  a.equal(d.counties.length,25);a.equal(d.unitCount,7630);a.equal(d.candidateVoteCells,117608);
- a.equal(M.datasets.filter(x=>x.year===2004&&x.office==='legislative').length,1);
+ a.deepEqual(M.datasets.filter(x=>x.year===2004&&x.office==='legislative').map(x=>[x.ballot,x.counties.length]).sort(),[['mountain',1],['plains',1],['regional',25]]);
  let stats=0,maps=0,groups=0,unresolved=0,codes=0;
  for(const e of d.counties){
   const s=read(e.file),r=C.shardGeometrySelection(G,s);a.deepEqual(C.validate(s),[],e.file);a.deepEqual(reconcile(s).issues,[],e.file);

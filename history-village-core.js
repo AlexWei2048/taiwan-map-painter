@@ -1373,7 +1373,26 @@ function earlyMayorMatches(s,features){
  for(const u of s.units){const x=byId.get(s.historicalReferenceScope.unitCodes[u.id]);if(u.unitType==='village'&&x&&x.id===u.historicalHouseholdVillageCode&&x.county===s.county&&u.townCode==='source:'+x.townId&&x.townOfficial===u.townOfficial&&x.nameOfficial===u.nameOfficial&&x.d)out.set(u.id,x);}
  return out;
 }
+const pt2004IndigenousGeometry=Object.freeze({"file":"assets/village-history/2011-01-01/10013-2008-reference.json","hash":"954f56d7cf94bf2d061428ff15a844970571b08ce94b1d424c3f0ff4117de35d","versionHash":"37555f93b52c03e7543409f751a7cf915110f67d407cca1b0a616742bff4a2b2"});
+function checkedPt2004Indigenous(s){
+ const a=s?.historicalReferenceScope,m=a?.unitCodes,n=s?.ballot==='plains'?379:s?.ballot==='mountain'?279:0,expected=s?.ballot==='plains'?324:256;
+ if(!n||s.year!==2004||s.electionDate!=='2004-12-11'||s.nature!=='regular'||s.office!=='legislative'||s.countyCode!=='10013'||s.county!=='屏东县'||s.coverageScope!=='pingtung2004_indigenous_checked_printed_towns'||a?.version!=='atlas-segis-201101-2004-pingtung-indigenous-corroborated'||a.date!=='2011-01-01'||s.mapRenderable!==false||s.units.length!==n||!m||Object.keys(m).length!==expected||new Set(Object.values(m)).size!==expected)return false;
+ return s.units.every(u=>u.countyCode==='10013'&&u.sourceCode===null&&(!Object.hasOwn(m,u.id)||u.unitType==='village'&&u.historicalHouseholdVillageCode===m[u.id]&&m[u.id].startsWith(u.townCode)));
+}
+function pt2004IndigenousPlan(registry,s){
+ const pending={status:'boundary_pending',version:null,date:null,files:[]};if(!checkedPt2004Indigenous(s))return pending;
+ const p=pt2004IndigenousGeometry,a=s.historicalReferenceScope,v=registry.versions?.find(x=>x.version===a.version&&x.date===a.date&&x.available===true&&x.status==='historical_reference'&&x.exactElectionDayBoundary===false);
+ if(!v||v.sha256!==p.versionHash||v.countyFiles?.['10013']!==p.file||v.renderSHA256ByCounty?.['10013']!==p.hash)return pending;
+ return {status:'historical_reference',version:v.version,date:v.date,displayDate:v.displayDate,files:[p.file],source:v.source,sha256:p.hash,attribution:v.attribution,exactElectionDayBoundary:false};
+}
+function pt2004IndigenousMatches(s,features){
+ const out=new Map();if(!checkedPt2004Indigenous(s))return out;
+ const byId=new Map();for(const f of features)byId.set(f.id,byId.has(f.id)?null:f);
+ for(const u of s.units){const x=byId.get(s.historicalReferenceScope.unitCodes[u.id]);if(u.unitType==='village'&&x&&x.id===u.historicalHouseholdVillageCode&&x.county===s.county&&u.townCode===x.townId&&(u.townOfficial===x.townOfficial||u.townCode==='10013270'&&u.townOfficial==='霧台鄉'&&x.townOfficial==='霧臺鄉')&&u.nameOfficial===x.nameOfficial&&x.d)out.set(u.id,x);}
+ return out;
+}
 function shardGeometrySelection(registry,s){
+ if(s?.coverageScope==='pingtung2004_indigenous_checked_printed_towns')return pt2004IndigenousPlan(registry,s);
  if(s?.coverageScope==='early_mayor_nccu_checked_towns')return earlyMayorPlan(registry,s);
  if(s?.historicalReferenceScope?.version===assembly2005Version)return assembly2005Plan(registry,s);
  if(s?.historicalReferenceScope?.version===president2000Version)return president2000Plan(registry,s);
@@ -1454,6 +1473,7 @@ const canonicalCouncilReferenceAdds=Object.freeze({"10002-plains":{"2026-11-28:c
 // Both villages are documented in the same final vote and station-scope originals; map reference only.
 const taitungVillageScopeAdds=Object.freeze({"10014-plains":{"2026-11-28:council:10014:08:卑南鄉:美農村":["10014040007","美农村"],"2026-11-28:council:10014:11:東河鄉:北源村":["10014070001","北源村"]},"10014-mountain":{"2026-11-28:council:10014:12:卑南鄉:美農村":["10014040007","美农村"],"2026-11-28:council:10014:12:東河鄉:北源村":["10014070001","北源村"]}});
 function shardReferenceMatches(s,features){
+ if(s?.coverageScope==='pingtung2004_indigenous_checked_printed_towns')return pt2004IndigenousMatches(s,features);
  if(s?.coverageScope==='early_mayor_nccu_checked_towns')return earlyMayorMatches(s,features);
  if(s?.historicalReferenceScope?.version===assembly2005Version)return assembly2005Matches(s,features);
  if(s?.historicalReferenceScope?.version===president2000Version)return president2000Matches(s,features);
