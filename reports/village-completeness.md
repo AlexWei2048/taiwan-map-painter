@@ -27,7 +27,7 @@
 | 2020-legislative-mountain | 7653 | 7626 | 25 | 2 | 84183 | 7533 | 0 |
 | 2016-legislative-plains | 1571 | 1551 | 20 | 0 | 20423 | 1547 | 0 |
 | 2016-legislative-mountain | 1728 | 1708 | 20 | 0 | 17280 | 1703 | 0 |
-| 2018-mayor-regional | 7747 | 7739 | 8 | 0 | 30655 | 233 | 0 |
+| 2018-mayor-regional | 7747 | 7739 | 8 | 0 | 30655 | 6125 | 0 |
 | 2018-council-regional | 233 | 233 | 0 | 0 | 1721 | 233 | 0 |
 | 2018-council-plains | 233 | 233 | 0 | 0 | 466 | 233 | 0 |
 | 2018-council-mountain | 233 | 233 | 0 | 0 | 656 | 233 | 0 |
