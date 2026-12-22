@@ -163,6 +163,48 @@ function reconcile(s){
   }
   return {checks,issues};
  }
+ if(s.year===2004&&s.office==='legislative'&&['plains','mountain'].includes(s.ballot)&&s.electionDate==='2004-12-11'&&s.countyCode==='10013'){
+  const proof=read('reports/research-handoffs/20261222-pingtung-2004-indigenous/scope-index.json.gz',p=>JSON.parse(zlib.gunzipSync(fs.readFileSync(p))))[s.ballot];
+  if(!proof||s.coverageScope!=='pingtung2004_indigenous_checked_printed_towns'||JSON.stringify(s.coverage)!==JSON.stringify(proof.coverage)||JSON.stringify(s.historicalReferenceScope?.unitCodes)!==JSON.stringify(proof.maps)||s.units.length!==Object.keys(proof.units).length)return {checks,issues:[...issues,{scope:s.county,field:'pt2004_indigenous_scope',state:'conflict'}]};
+  const ds=read('assets/history-legislative-2004.json',p=>JSON.parse(fs.readFileSync(p))),q=read('assets/history-legislative-turnout-2004.json',p=>JSON.parse(fs.readFileSync(p))).ballots[s.ballot],roster=ds.candidacies.filter(a=>a.contest_id===ds.contests.find(a=>a.electorate===s.ballot)?.contest_id);
+  if(s.candidates.length!==9||s.candidates.some(a=>!roster.some(b=>a.id===b.candidacy_id&&a.number===String(b.ballot_number)&&a.name===b.candidate_name&&a.party===b.party_name&&a.officialElected===b.elected_official)))issues.push({scope:s.county,field:'pt2004_indigenous_identity',state:'conflict'});
+  for(const u of s.units){const p=proof.units[u.id],v=Object.fromEntries(u.votes.map(([id,n])=>[candidates.get(id),n]));if(!p||p[0]!==u.nameOfficial||p[1]!==u.town||p[2]!==u.townCode||p[3]!==u.unitType||!['registered_voters','ballots_cast','valid_votes','invalid_votes'].every((k,i)=>u.statistics[k]===p[4][i])||p[5].some((n,i)=>v[i+1]!==n)||JSON.stringify(p[6])!==JSON.stringify(u.sourceRows)||p[7]!==u.regionalOriginalUnit||p[8]!==(u.historicalHouseholdVillageCode??null)||u.sourceCode!==null)issues.push({scope:u.id,field:'pt2004_indigenous_scope',state:'conflict'});}
+  for(const town of [...new Set(s.units.map(u=>u.town))]){
+   const profile=Object.fromEntries(['registered_voters','ballots_cast','valid_votes','invalid_votes'].map((k,i)=>[k,q.town[s.county]?.[town]?.[i]]));
+   const v=Object.fromEntries(ds.rows.filter(a=>a.electorate===s.ballot&&a.county===s.county&&a.level==='town'&&a.town===town).map(a=>[String(a.number),a.votes]));
+   record(town,s.units.filter(u=>u.town===town),profile,v);
+  }
+  return {checks,issues};
+ }
+ if(s.year===2004&&s.office==='legislative'&&['plains','mountain'].includes(s.ballot)&&s.electionDate==='2004-12-11'&&s.countyCode==='10010'){
+  const proof=read('reports/research-handoffs/20261222-chiayi-2004-indigenous/scope-index.json.gz',p=>JSON.parse(zlib.gunzipSync(fs.readFileSync(p))))[s.ballot];
+  if(!proof||s.coverageScope!=='chiayi2004_indigenous_checked_printed_towns'||JSON.stringify(s.coverage)!==JSON.stringify(proof.coverage)||JSON.stringify(s.historicalReferenceScope?.unitCodes)!==JSON.stringify(proof.maps)||s.units.length!==Object.keys(proof.units).length)return {checks,issues:[...issues,{scope:s.county,field:'cy2004_indigenous_scope',state:'conflict'}]};
+  const ds=read('assets/history-legislative-2004.json',p=>JSON.parse(fs.readFileSync(p))),q=read('assets/history-legislative-turnout-2004.json',p=>JSON.parse(fs.readFileSync(p))).ballots[s.ballot],roster=ds.candidacies.filter(a=>a.contest_id===ds.contests.find(a=>a.electorate===s.ballot)?.contest_id);
+  if(s.candidates.length!==9||s.candidates.some(a=>!roster.some(b=>a.id===b.candidacy_id&&a.number===String(b.ballot_number)&&a.name===b.candidate_name&&a.party===b.party_name&&a.officialElected===b.elected_official)))issues.push({scope:s.county,field:'cy2004_indigenous_identity',state:'conflict'});
+  for(const u of s.units){const p=proof.units[u.id],v=Object.fromEntries(u.votes.map(([id,n])=>[candidates.get(id),n]));if(!p||p[0]!==u.nameOfficial||p[1]!==u.town||p[2]!==u.townCode||p[3]!==u.unitType||!['registered_voters','ballots_cast','valid_votes','invalid_votes'].every((k,i)=>u.statistics[k]===p[4][i])||p[5].some((n,i)=>v[i+1]!==n)||JSON.stringify(p[6])!==JSON.stringify(u.sourceRows)||p[7]!==u.regionalOriginalUnit||p[8]!==(u.historicalHouseholdVillageCode??null)||u.sourceCode!==null)issues.push({scope:u.id,field:'cy2004_indigenous_scope',state:'conflict'});}
+  for(const town of [...new Set(s.units.map(u=>u.town))]){
+   const profile=Object.fromEntries(['registered_voters','ballots_cast','valid_votes','invalid_votes'].map((k,i)=>[k,q.town[s.county]?.[town]?.[i]]));
+   const v=Object.fromEntries(ds.rows.filter(a=>a.electorate===s.ballot&&a.county===s.county&&a.level==='town'&&a.town===town).map(a=>[String(a.number),a.votes]));
+   record(town,s.units.filter(u=>u.town===town),profile,v);
+  }
+  return {checks,issues};
+ }
+ if([1997,2001].includes(s.year)&&s.office==='mayor'&&s.ballot==='regional'&&s.electionDate===({1997:'1997-11-29',2001:'2001-12-01'})[s.year]){
+  const proof=read('reports/research-handoffs/20261222-1997-2001-mayor/scope-index.json.gz',p=>JSON.parse(zlib.gunzipSync(fs.readFileSync(p))))[String(s.year)]?.[s.countyCode];
+  const c=s.county,ds=read('assets/history-local-'+s.year+'.json',p=>JSON.parse(fs.readFileSync(p)));
+  if(!proof||s.coverageScope!=='early_mayor_nccu_checked_towns'||JSON.stringify(s.coverage)!==JSON.stringify(proof.coverage)||s.units.length!==Object.keys(proof.units).length||s.mapRenderable!==false||JSON.stringify(s.historicalReferenceScope?.unitCodes)!==JSON.stringify(proof.map))return {checks,issues:[...issues,{scope:c,field:'early_mayor_scope',state:'conflict'}]};
+  const con=ds.contests.find(a=>a.election_id===s.year+'-mayor'&&a.county_name===c);
+  const roster=ds.candidacies.filter(a=>a.contest_id===con?.contest_id),cv=Object.fromEntries(roster.map(a=>[String(a.ballot_number),a.votes]));
+  if(!con||s.candidates.length!==roster.length||s.candidates.some(a=>!roster.some(b=>a.id===b.candidacy_id&&a.number===String(b.ballot_number)&&a.name===b.candidate_name&&a.party===b.party_name&&a.officialElected===b.elected_official)))issues.push({scope:c,field:'early_mayor_identity',state:'conflict'});
+  for(const u of s.units){const p=proof.units[u.id],z=Object.fromEntries(u.votes.map(([id,n])=>[candidates.get(id),n]));if(!p||p[0]!==u.nameOfficial||p[1]!==u.town||p[2]!==u.townCode||p[3]!==u.unitType||p[4]!==u.contestId||p[5]!==u.invalidVotesBasis||!['registered_voters','ballots_cast','valid_votes','invalid_votes'].every((k,i)=>u.statistics[k]===p[6][i])||JSON.stringify(z)!==JSON.stringify(p[7])||u.sourceCode!==null||u.boundaryStatus!=='missing'||(proof.map[u.id]??null)!==(u.historicalHouseholdVillageCode??null))issues.push({scope:u.id,field:'early_mayor_scope',state:'conflict'});}
+  if(s.coverage.status==='complete')record(c,s.units,con,cv);
+  for(const town of [...new Set(s.units.map(u=>u.town))]){
+   const p=ds.townProfiles.find(a=>a.office==='mayor'&&a.county===c&&a.town===town);
+   const v=Object.fromEntries(ds.rows.filter(a=>a.type==='mayor'&&a.level==='town'&&a.county===c&&a.town===town).map(a=>[String(a.number),a.votes]));
+   record(town,s.units.filter(u=>u.town===town),p,v);
+  }
+  return {checks,issues};
+ }
  if(s.year===2005&&s.office==='national-assembly'&&s.ballot==='party'&&s.electionDate==='2005-05-14'){
   const proof=read('reports/research-handoffs/20261222-2005-national-assembly/scope-index.json.gz',p=>JSON.parse(zlib.gunzipSync(fs.readFileSync(p))))[s.countyCode];
   if(!proof||s.units.length!==Object.keys(proof).length)return {checks,issues:[...issues,{scope:s.county,field:'assembly2005_scope',state:'conflict'}]};
@@ -208,6 +250,50 @@ function reconcile(s){
    const p=ds.townProfiles.find(a=>a.office==='mayor'&&a.county===c&&a.town===town);
    const v=Object.fromEntries(ds.rows.filter(a=>a.type==='mayor'&&a.level==='town'&&a.county===c&&a.town===town).map(a=>[String(a.number),a.votes]));
    record(town,s.units.filter(u=>u.town===town),p,v);
+  }
+  return {checks,issues};
+ }
+ if([2002,2005].includes(s.year)&&s.office==='township'&&s.ballot==='regional'&&s.electionDate===({2002:'2002-01-26',2005:'2005-12-03'})[s.year]){
+  const proof=read('reports/research-handoffs/20261222-2002-2005-township/scope-index.json.gz',p=>JSON.parse(zlib.gunzipSync(fs.readFileSync(p))))[s.year]?.[s.countyCode];
+  if(!proof||s.coverageScope!=='early_township_official_checked_towns'||JSON.stringify(s.coverage)!==JSON.stringify(proof.coverage)||s.units.length!==Object.keys(proof.units).length)return {checks,issues:[...issues,{scope:s.county,field:'early_township_scope',state:'conflict'}]};
+  const m=s.historicalReferenceScope?.unitCodes||{},c=s.county,ds=read('assets/history-local-'+s.year+'.json',p=>JSON.parse(fs.readFileSync(p)));
+  for(const u of s.units){
+   const p=proof.units[u.id];if(!p||p[0]!==u.nameOfficial||p[1]!==u.townCode||p[2]!==u.town||p[3]!==u.unitType||p[4]!==u.contestId||p[5]!== (m[u.id]??null)||!['registered_voters','ballots_cast','valid_votes','invalid_votes'].every((k,i)=>u.statistics[k]===p[6][i])||JSON.stringify(u.votes)!==JSON.stringify(p[7])||(u.invalidVotesBasis??null)!==p[8]||u.sourceCode!==null||(m[u.id]&&m[u.id]!==u.historicalHouseholdVillageCode))issues.push({scope:u.id,field:'early_township_scope',state:'conflict'});
+  }
+  for(const id of new Set(s.units.map(u=>u.contestId))){
+   const rows=s.units.filter(u=>u.contestId===id),p=ds.contests.find(a=>a.contest_id===id&&a.election_id===s.year+'-township'),v=Object.fromEntries(ds.candidacies.filter(a=>a.contest_id===id).map(a=>[String(a.ballot_number),a.votes]));record(rows[0].town,rows,p,v);
+  }
+  return {checks,issues};
+ }
+ if([1995,1998,2001].includes(s.year)&&s.office==='legislative'&&s.ballot==='regional'&&s.electionDate===({1995:'1995-12-02',1998:'1998-12-05',2001:'2001-12-01'})[s.year]){
+  const proof=read('reports/research-handoffs/20261222-'+(s.year===1995?'1995':'1998-2001')+'-legislative-regional/scope-index.json.gz',p=>JSON.parse(zlib.gunzipSync(fs.readFileSync(p))))[s.year]?.[s.countyCode];
+  if(!proof||s.coverageScope!=='early_legislative_official_checked_towns'||JSON.stringify(s.coverage)!==JSON.stringify(proof.coverage)||s.units.length!==Object.keys(proof.units).length)return {checks,issues:[...issues,{scope:s.county,field:'early_legislative_scope',state:'conflict'}]};
+  const m=s.historicalReferenceScope?.unitCodes||{},c=s.county,ds=read('assets/history-legislative-'+s.year+'.json',p=>JSON.parse(fs.readFileSync(p)));
+  for(const u of s.units){
+   const p=proof.units[u.id];if(!p||p[0]!==u.nameOfficial||p[1]!==u.townCode||p[2]!==u.town||p[3]!==u.unitType||p[4]!==u.districtCode||p[5]!==u.contestId||p[6]!==(m[u.id]??null)||!['registered_voters','ballots_cast','valid_votes','invalid_votes'].every((k,i)=>u.statistics[k]===p[7][i])||JSON.stringify(u.votes)!==JSON.stringify(p[8])||u.sourceCode!==null||(m[u.id]&&m[u.id]!==u.historicalHouseholdVillageCode))issues.push({scope:u.id,field:'early_legislative_scope',state:'conflict'});
+  }
+  const q=read('assets/history-legislative-turnout-'+s.year+'.json',p=>JSON.parse(fs.readFileSync(p))).ballots.regional;
+  const ps=arr=>Object.fromEntries(['registered_voters','ballots_cast','valid_votes','invalid_votes'].map((k,i)=>[k,arr?.[i]]));
+  const own=ds.rows.filter(a=>a.electorate==='regional'&&a.county===c);
+  const district=a=>Number(a.district.match(/第(\d+)选/)?.[1]||1);
+  const tally=arr=>Object.fromEntries(arr.map(a=>[String(a.number),a.votes]));
+  const partial=s.coverage.status==='partial';
+  const districts=[...new Set(s.units.map(u=>u.districtCode))];
+  if(!partial){
+   record(c,s.units,ps(q.county[c]),null);
+   for(const d of districts){
+    const rows=s.units.filter(u=>u.districtCode===d),f=own.filter(a=>a.level==='district'&&district(a)===Number(d));
+    record(c+':'+d,rows,ps(q.district[c]?.[String(Number(d))]||(districts.length===1?q.county[c]:null)),tally(f));
+   }
+  }
+  for(const town of [...new Set(s.units.map(u=>u.town))]){
+   const rows=s.units.filter(u=>u.town===town),codes=[...new Set(rows.map(u=>u.districtCode))];
+   record(town,rows,ps(q.town[c]?.[town]),codes.length===1?tally(own.filter(a=>a.level==='town'&&a.town===town&&district(a)===Number(codes[0]))):null);
+   if(codes.length>1)for(const d of codes){
+    const actual={};for(const u of rows.filter(u=>u.districtCode===d))for(const [id,n] of u.votes){const no=candidates.get(id);actual[no]=(actual[no]||0)+n}
+    const exp=tally(own.filter(a=>a.level==='town'&&a.town===town&&district(a)===Number(d)));
+    for(const n of new Set([...Object.keys(actual),...Object.keys(exp)])){if(actual[n]===exp[n])checks++;else issues.push({scope:town+':'+d,field:'vote:'+n,expected:exp[n],actual:actual[n],state:'conflict'});}
+   }
   }
   return {checks,issues};
  }
