@@ -16516,6 +16516,236 @@
         "crossTermIdentityEvidence": 3,
         "netNew": 0
       }
+    },
+    {
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的正式发布执行者）",
+      "reviewedAtMain": "5164e05a065fc948311783bc41e28f7ffe4af283",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "number": 335,
+      "head": "fddee6d444c1add79beaf273820bffd693db03d1",
+      "reviewId": "20261222-pr335-form8-live-and-kaohsiung-partial",
+      "taskKeys": [
+        "village:by:legislative:2023-01-08:台北市:3#original_returns",
+        "village:by:legislative:2023-01-08:台北市:3#statistics",
+        "by:legislative:2011-03-05:高雄市:4#electorate_registry"
+      ],
+      "remaining": [
+        "2011高雄第10次会议性别实投合计77,731与正式实投77,730仍待原始更正/口径证据；不推断改票。",
+        "台北233所名录并非逐所票表；正式62参考图不等同投票日法定边界。"
+      ],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "0f6eed30a1c8fa68f9da6d9c4cde258162e55e67"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261222-pr335-414-reuse/scoped-review.json",
+          "blob": "5300e00242b750dee9b82ac1bf9a2ebf54449a0e"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-by-election-taipei-2023-01-08-xls-audit.json",
+          "blob": "7c5ae3efa5cd467a4e7a7dcfc216df82d849c1e1"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261220-335-taipei-village-form8-replay.json",
+          "blob": "d79ffaf084c4cfcd0278a2bd965a62e56714d289"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261220-2015-nantou-form8-and-335-partial-adoption.json",
+          "blob": "a234016a3765477201a1b2d872fffb2a648ac15e"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261220-taipei-2023-actual-scope-proof.json",
+          "blob": "00d43e052855fc07d4ffbecf168a4426d880047c"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261220-2011-kaohsiung-d4-official-village-workpoint.json",
+          "blob": "69f49207c8ebcc26359ec9b979c363aae94b710a"
+        },
+        {
+          "kind": "production",
+          "path": "assets/historical-by-election-returns/2023-taipei-d3-village-tabulation.json",
+          "blob": "fa166a294952c420f7bd60335377ff62927033b2"
+        },
+        {
+          "kind": "production",
+          "path": "assets/historical-by-election-returns/2011-kaohsiung-d4-village-results.json",
+          "blob": "304c47e7a0364a41362298998e80fac584fb6989"
+        },
+        {
+          "kind": "production",
+          "path": "assets/by-election-village-reference/63000.json",
+          "blob": "560c5414ae4d2ca447a038e64b5d12ff58e4c53e"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-by-election-core.js",
+          "blob": "48ed6f52b8364b38a85e7cb9081ae2f6073566f4"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-by-election-ui.js",
+          "blob": "b5abe61c999b1d73393d9039ff846e4ef979de93"
+        }
+      ],
+      "release": {
+        "releasePR": 1128,
+        "releaseHead": "4f4c86d0fc839c96a9f2f4e3a4083e1c97422e8f",
+        "mergeSha": "f16d4ec7791e938c6d90ae49c2f5440b4a4a9882",
+        "regressionRun": 50517991597,
+        "visualRun": 50517991662,
+        "pagesRun": 50521135075,
+        "verifyLiveRun": 50521136033
+      },
+      "review": {
+        "currentLiveCheckpoint": {
+          "releasePR": 1265,
+          "releaseHead": "b07ff388819597e75107f132ea02fcad9ac322c8",
+          "mergeSha": "5164e05a065fc948311783bc41e28f7ffe4af283",
+          "regressionRun": 50973918620,
+          "visualRun": 50973918594,
+          "pagesRun": 50975955725,
+          "verifyLiveRun": 50975957086
+        },
+        "netNew": 0
+      }
+    },
+    {
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的正式发布执行者）",
+      "reviewedAtMain": "5164e05a065fc948311783bc41e28f7ffe4af283",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "number": 414,
+      "head": "855465b675fd84f58c1f13413b61fd1dea6d5d52",
+      "reviewId": "20261222-pr414-county-turnout-partial-fresh-live",
+      "taskKeys": [
+        "regular:1994-01-29:township:桃园县:county:turnout",
+        "regular:1994-01-29:township:彰化县:county:turnout",
+        "regular:1994-01-29:township:台南县:county:turnout"
+      ],
+      "remaining": [
+        "苗栗县112年原始全年报链接及解码原档路径再次503，官方索引表3-11核对4值但未取得实际二进制指纹；保留该项至取得新原件。",
+        "82个乡镇票表是独立剩余任务，不按县级数字拆分。"
+      ],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "0f6eed30a1c8fa68f9da6d9c4cde258162e55e67"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261222-pr335-414-reuse/scoped-review.json",
+          "blob": "5300e00242b750dee9b82ac1bf9a2ebf54449a0e"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-1994-township.json",
+          "blob": "fc2cc587ee7e947db0ca09b5801b1dbe020e737b"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261219-414-county-turnout-source-replay.json",
+          "blob": "4c351f8888689e7020fe622039339ab8b24a04aa"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-local-1994.json",
+          "blob": "0f389348f65579ca95c3fa3c67c1a58e25f140c5"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-local.js",
+          "blob": "703878855ac67f877ccbfd6ab6fc061b3e0823dc"
+        }
+      ],
+      "release": {
+        "releasePR": 1265,
+        "releaseHead": "b07ff388819597e75107f132ea02fcad9ac322c8",
+        "mergeSha": "5164e05a065fc948311783bc41e28f7ffe4af283",
+        "regressionRun": 50973918620,
+        "visualRun": 50973918594,
+        "pagesRun": 50975955725,
+        "verifyLiveRun": 50975957086
+      },
+      "review": {
+        "currentLiveCheckpointNotOriginalAdoption": true,
+        "netNew": 0
+      }
     }
   ],
   "migrationNote": "Batch2 candidate after #982 live verification; two prior scopes refreshed, two partial indigenous station scopes added, preserve remaining tasks.; the two #982 station scopes use the exact new runtime blobs, independently reviewed as reporting-only changes and tested by stage run 49599152892. All four retain remaining work."

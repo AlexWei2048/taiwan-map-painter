@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "reviewedAtMain": "5164e05a065fc948311783bc41e28f7ffe4af283",
+  "liveRun": 50975957086,
+  "pr335": {
+    "head": "fddee6d444c1add79beaf273820bffd693db03d1",
+    "oldIndependentOriginalReplay": "reports/research-handoffs/20261220-335-taipei-village-form8-replay.json",
+    "freshCrosscheck": "Research CSV fixed head versus current exact public file: 62 named town/village rows, 186 candidate values, 248 four-statistics values, all matched. Reused original SHA e468f7f015d4d1f9d0e96d163683709df4d6b91ad62a59c170e3e931527b8686. 62 current reference geometries exact public file, not election-day legal boundary.",
+    "kaohsiung2011": "Official public data 72 named units aggregate registered 228805 and ballots 77730; 4 district registered values 55694/34556/85034/53521 and contiguous 1–204 stations retained. Current original scope matched, but earlier meeting gender subtotal 77731 remains unadjudicated; do not invent explanation or close whole PR.",
+    "publicFileSHA256": {
+      "assets/historical-by-election-returns/2023-taipei-d3-village-tabulation.json": "2040319df33e0462ea2df4cb387f581e2131b72157301f874ee695980b167e11",
+      "assets/historical-by-election-returns/2011-kaohsiung-d4-village-results.json": "d2a5f74fdacc8a38aa40e678ab2a26af636e54c1fa2f8c3a507f95fededba37e",
+      "assets/by-election-village-reference/63000.json": "72ba85a501f8406c3d69863e771cf3582dbc7db0dfa0c9515ebb44c455ad1bed"
+    },
+    "closureApproved": false,
+    "netNew": 0
+  },
+  "pr414": {
+    "head": "855465b675fd84f58c1f13413b61fd1dea6d5d52",
+    "priorSourceProof": "reports/research-handoffs/20261219-414-county-turnout-source-replay.json",
+    "currentProduction": "assets/history-local-1994.json",
+    "freshPublicExactByteMatch": true,
+    "countyRows": {
+      "桃園縣": [891365,646373,612280,34093],
+      "苗栗縣": [363697,295196,284990,10206],
+      "彰化縣": [804094,643674,614539,29135],
+      "臺南縣": [703292,564270,552266,12004]
+    },
+    "priorIndependentByteVerifiedFields": 12,
+    "miaoliIndexedSourceFields": 4,
+    "remaining": "Miaoli government original PDF direct link and exact decoded alternate path again 503; indexed official table 3-11 corroborates 4 county totals, but no new binary fingerprint, no unqualified receipt. 82 historical township vote-table tasks independent and not removed. Do not repeat the same checks every round; only resume when a new source or access change is found.",
+    "closureApproved": false,
+    "netNew": 0
+  }
+}
