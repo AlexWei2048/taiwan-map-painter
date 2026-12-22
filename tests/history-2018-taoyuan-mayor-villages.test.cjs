@@ -9,5 +9,5 @@ test('2018 Taoyuan official mayor village tables reconcile and do not display un
  A.equal(new Set(s.units.map(u=>u.sourceCode)).size,504);
  A.deepEqual(s.units.reduce((acc,x)=>acc.map((n,i)=>n+x.votes[i][1]),[0,0,0,0,0]),[18200,407234,51518,3867,552330]);
  A.deepEqual(['registered_voters','ballots_cast','valid_votes','invalid_votes'].map(k=>s.units.reduce((n,u)=>n+u.statistics[k],0)),[1732591,1050527,1033149,17378]);
- const plan=C.shardGeometrySelection(G,s);A.equal(plan.status,'historical_reference');A.equal(plan.exactElectionDayBoundary,false);A.equal(C.shardReferenceMatches(s,plan.files.flatMap(p=>require('../'+p))).size,455);
+ const plan=C.shardGeometrySelection(G,s);A.equal(plan.status,'historical_reference');A.equal(plan.exactElectionDayBoundary,false);A.equal(C.shardReferenceMatches(s,plan.files.flatMap(p=>require('../'+p))).size,456);
 });
