@@ -24,3 +24,9 @@ test('2001 Lienchiang dated reference colors three single and five intact combin
  const wrong=structuredClone(s);wrong.historicalReferenceScope.combinedCodes[wrong.units[4].id][0]='09007010001';A.equal(C.shardGeometrySelection(r,wrong).status,'boundary_pending');A.equal(C.shardCombinedReferences(wrong,features).size,0);
  A.equal(C.shardGeometrySelection(r,{...s,electionDate:'2004-12-11'}).status,'boundary_pending');
 });
+
+test('catalog accepts only the independently verified corrected 2001 scope',()=>{
+ const V=require('../scripts/village-evaluation.cjs');A.equal(V.admittedEarlyRegionalScope(s),true);
+ A.equal(V.admittedEarlyRegionalScope({...s,countyCode:'09020'}),false);
+ const wrong=structuredClone(s);wrong.units[0].votes[0][1]++;A.equal(V.admittedEarlyRegionalScope(wrong),false);
+});

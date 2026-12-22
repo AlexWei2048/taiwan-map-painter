@@ -123,6 +123,12 @@ function catalog(matrix,by,recorded){
  if(new Set([...regular,...special].map(r=>r.id)).size!==regular.length+special.length)throw Error('重复场次');
  return {regular,special,discovery};
 }
+function admittedEarlyRegionalScope(s){
+ if(s.coverageScope==='early_legislative_official_checked_towns')return true;
+ if(s.coverageScope!=='matsu2001_official_station_scope_corrected'||s.year!==2001||s.electionDate!=='2001-12-01'||s.office!=='legislative'||s.ballot!=='regional'||s.nature!=='regular'||s.countyCode!=='09007'||s.county!=='连江县')return false;
+ const verified=reconcile(s);
+ return verified.checks===214&&verified.issues.length===0;
+}
 function publish(read,save,report,tasks,recorded,summary){
  const by=read('assets/history-by-elections.json');
  for(const file of ['reports/provincial-council-by-election-completeness.json','sources/history-expansion/national-assembly-by-elections-staging.json']){
@@ -236,7 +242,7 @@ function publish(read,save,report,tasks,recorded,summary){
   }
  }
  for(const r of recorded.filter(r=>[1995,1998,2001].includes(r.year)&&r.office==='legislative'&&r.ballot==='regional')){
-  const s=read(r.file);if(s.coverageScope!=='early_legislative_official_checked_towns')throw Error('早期区域民代村里来源范围错误');
+  const s=read(r.file);if(!admittedEarlyRegionalScope(s))throw Error('早期区域民代村里来源范围错误');
   if(s.coverage.status==='partial'){
    r.state='partial';r.status.votes=r.status.statistics='partial_verified';
    for(const town of s.coverage.remainingTowns)tasks.push({id:'village:'+r.id+':remaining-town:'+town,year:r.year,office:r.office,ballot:r.ballot,county:r.county,town,state:'pending',fields:['remaining_village_returns','remaining_village_statistics','conflict_review','boundary','mapping'],dataFile:r.file});
@@ -631,4 +637,4 @@ function publish(read,save,report,tasks,recorded,summary){
   '定期乡镇及分票种复核任务 '+tasks.length+' 项，另有 '+discovery.length+' 项届次范围发现。补选按独立场次列出 '+special.length+' 项。目录尚未穷尽，三项均不是缺失村里数。','',
   '[分项评价](village-evaluation.json) · [定期任务](village-backfill-queue.json) · [补选任务](village-by-election-queue.json) · [口径与操作](../docs/village-elections.md)');
 }
-module.exports={evaluate,catalog,publish};
+module.exports={evaluate,catalog,publish,admittedEarlyRegionalScope};
