@@ -754,6 +754,48 @@ function threeCounty2018LocalMatches(s,features){
  return out;
 }
 
+const finalFour2018References=Object.freeze({"10014":{"county":"台东县","rows":147,"n":146,"held":["100141500003"],"file":"assets/village-history/2018-11-30/10014.json","hash":"31254d4098c3759637433b9c5f7d8f39c2f5a421f9c583d066c90a653db68fa6"},"10017":{"county":"基隆市","rows":157,"n":157,"held":[],"file":"assets/village-history/2018-11-30/10017.json","hash":"d0f3e05bb364538c98b7411fa633af3b88b513d6174ac1aa14037a7e11ce02c9"},"10018":{"county":"新竹市","rows":122,"n":122,"held":[],"file":"assets/village-history/2018-11-30/10018-reference-precision.json","hash":"82b0820b66e578be09ea224c763dcca12313b92ef4cc3d9cd1936a194a404413"},"09007":{"county":"连江县","rows":9,"n":1,"held":[],"file":"assets/village-history/2018-11-30/09007-group-reference.json","hash":"202104558f4105aba8fc871a64f6e535f85b72dab9bb4b1c8d3d0e3ee52df3e4"}});
+const matsu2018Groups=Object.freeze({"福沃村、復興村":["09007010",["09007010003","09007010002"]],"清水村、珠螺村":["09007010",["09007010004","09007010008"]],"馬祖村、津沙村、四維村、仁愛村":["09007010",["09007010007","09007010006","09007010009","09007010005"]],"后沃村、橋仔村、塘岐村":["09007020",["09007020002","09007020003","09007020001"]],"坂里村、白沙村、芹壁村":["09007020",["09007020005","09007020006","09007020004"]],"田沃村、西坵村、青帆村":["09007030",["09007030002","09007030003","09007030001"]],"大坪村、福正村":["09007030",["09007030005","09007030004"]],"樂華村、中柳村":["09007040",["09007040002","09007040001"]]});
+
+function checkedFinalFour2018Reference(s){
+ const a=s?.historicalReferenceScope,m=a?.unitCodes,b=s?.ballot,c=finalFour2018References[s?.countyCode],g=a?.combinedCodes||{};
+ if(!c||s.year!==2018||s.electionDate!=='2018-11-24'||s.nature!=='regular'||s.county!==c.county||s.mapRenderable!==false||a?.version!=='atlas-10711-final-four-corroborated'||a.date!=='2018-11-30'||!m||Array.isArray(m))return false;
+ const co=s.countyCode,allowed=s.office==='council'&&(b==='regional'||b==='plains'&&co!=='09007'||b==='mountain'&&co==='10014')||s.office==='township'&&b==='regional'&&['10014','09007'].includes(co)||s.office==='mayor'&&b==='regional'&&['10018','09007'].includes(co);
+ if(!allowed||Object.keys(m).length!==c.n||new Set(Object.values(m)).size!==c.n||s.units?.length!==c.rows||new Set(s.units.map(u=>u.id)).size!==c.rows||Object.keys(g).length!==(co==='09007'?8:0))return false;
+ return s.units.every(u=>{
+ if(u.county!==s.county||u.countyCode!==co||!u.votes?.every(([id])=>id.startsWith('2018-'+s.office+':'+s.county+':'+b+':')))return false;
+ if(u.unitType==='combined'){
+  const w=matsu2018Groups[u.nameOfficial];
+  return co==='09007'&&u.sourceCode===null&&w?.[0]===u.townCode&&JSON.stringify(w[1])===JSON.stringify(g[u.id])&&!Object.hasOwn(m,u.id);
+ }
+ return u.unitType==='village'&&new RegExp('^'+co+'[0-9]{7}$').test(u.sourceCode)&&!Object.hasOwn(g,u.id)&&(c.held.includes(u.sourceCode)?!Object.hasOwn(m,u.id):m[u.id]===u.sourceCode.slice(0,8)+u.sourceCode.slice(-3)&&m[u.id].startsWith(u.townCode));
+ });
+}
+function finalFour2018Plan(registry,s){
+ const pending={status:'boundary_pending',version:null,date:null,files:[]};
+ if(!checkedFinalFour2018Reference(s))return pending;
+ const a=s.historicalReferenceScope,c=finalFour2018References[s.countyCode],v=registry.versions?.find(x=>x.version===a.version&&x.date===a.date&&x.available===true&&x.status==='historical_reference'&&x.exactElectionDayBoundary===false);
+ if(!v||v.countyFiles?.[s.countyCode]!==c.file||v.sha256!=='e78741055b723356f1ec6e16870624cfcf2998b159e2a4655c62a5f56adaf2c6'||v.renderSHA256ByCounty?.[s.countyCode]!==c.hash)return pending;
+ return {status:'historical_reference',version:v.version,date:v.date,displayDate:v.displayDate,files:[c.file],source:v.source,sha256:c.hash,attribution:v.attribution,exactElectionDayBoundary:false};
+}
+function finalFour2018Matches(s,features){
+ const out=new Map();if(!checkedFinalFour2018Reference(s))return out;const byId=new Map();
+ for(const f of features)byId.set(f.id,byId.has(f.id)?null:f);
+ for(const u of s.units){const x=byId.get(s.historicalReferenceScope.unitCodes[u.id]);if(x&&x.county===s.county&&x.townId===u.townCode&&x.nameOfficial===u.nameOfficial&&x.d)out.set(u.id,x);}
+ return out;
+}
+function matsu2018Combined(s,features){
+ const out=new Map();if(s?.countyCode!=='09007'||!checkedFinalFour2018Reference(s))return out;
+ const byId=new Map();for(const f of features)byId.set(f.id,byId.has(f.id)?null:f);
+ for(const u of s.units.filter(u=>u.unitType==='combined')){
+  const ids=s.historicalReferenceScope.combinedCodes[u.id],names=u.nameOfficial.split('、'),members=ids.map(id=>byId.get(id));
+  if(members.some((f,i)=>!f||!f.d||f.county!==s.county||f.townId!==u.townCode||f.nameOfficial!==names[i]))continue;
+  const box=[0,1,2,3].map(i=>(i<2?Math.min:Math.max)(...members.map(f=>f.box[i])));
+  out.set(u.id,{id:u.id,county:u.county,town:u.town,name:u.name,box,center:members[0].center,labelAnchor:members[0].labelAnchor,memberIds:ids,d:members.map(f=>f.d).join(' ')});
+ }
+ return out;
+}
+
 const threeMunicipal2018References=Object.freeze({
  '68000':{county:'桃园市',rows:504,n:456,held:['680000900023'],heldTowns:['68000110','68000120'],file:'assets/village-history/2018-11-30/68000-reference-precision.json',hash:'878975418b5149fdfbdcd4573ca5555f36bd4d46c7d5cb9397ba455cddae77a8'},
  '66000':{county:'台中市',rows:625,n:625,held:[],heldTowns:[],file:'assets/village-history/2018-11-30/66000-reference-precision.json',hash:'fbe1fdbb1ba85ec4942c8a46cfb8a0b2bc694fff9d1e22fce271439e12ff1007'},
@@ -885,6 +927,7 @@ function four2018Matches(s,features){
 }
 
 function shardGeometrySelection(registry,s){
+ if(s?.historicalReferenceScope?.version==='atlas-10711-final-four-corroborated')return finalFour2018Plan(registry,s);
  if(s?.historicalReferenceScope?.version==='atlas-10711-three-municipal-corroborated')return threeMunicipal2018Plan(registry,s);
  if(s?.historicalReferenceScope?.version==='atlas-10711-three-county-corroborated')return threeCounty2018LocalPlan(registry,s);
  if(s?.historicalReferenceScope?.version==='atlas-10711-tainan-council-precision')return tainan2018LocalPlan(registry,s);
@@ -944,6 +987,7 @@ const canonicalCouncilReferenceAdds=Object.freeze({"10002-plains":{"2026-11-28:c
 // Both villages are documented in the same final vote and station-scope originals; map reference only.
 const taitungVillageScopeAdds=Object.freeze({"10014-plains":{"2026-11-28:council:10014:08:卑南鄉:美農村":["10014040007","美农村"],"2026-11-28:council:10014:11:東河鄉:北源村":["10014070001","北源村"]},"10014-mountain":{"2026-11-28:council:10014:12:卑南鄉:美農村":["10014040007","美农村"],"2026-11-28:council:10014:12:東河鄉:北源村":["10014070001","北源村"]}});
 function shardReferenceMatches(s,features){
+ if(s?.historicalReferenceScope?.version==='atlas-10711-final-four-corroborated')return finalFour2018Matches(s,features);
  if(s?.historicalReferenceScope?.version==='atlas-10711-three-municipal-corroborated')return threeMunicipal2018Matches(s,features);
  if(s?.historicalReferenceScope?.version==='atlas-10711-three-county-corroborated')return threeCounty2018LocalMatches(s,features);
  if(s?.historicalReferenceScope?.version==='atlas-10711-tainan-council-precision')return tainan2018LocalMatches(s,features);
@@ -976,7 +1020,7 @@ function shardReferenceMatches(s,features){
  for(const [id,g] of matches)if(claims.get(g.id)>1)matches.delete(id);
  return matches;
 }
-function shardCombinedReferences(s,features){if(s?.historicalReferenceScope)return new Map();features=usableVillageFeatures(s,features);return datedReferenceScope(s)?new Map():combinedReferences(datedDisplayUnits(s,features),features)}
+function shardCombinedReferences(s,features){if(s?.historicalReferenceScope?.version==='atlas-10711-final-four-corroborated')return matsu2018Combined(s,features);if(s?.historicalReferenceScope)return new Map();features=usableVillageFeatures(s,features);return datedReferenceScope(s)?new Map():combinedReferences(datedDisplayUnits(s,features),features)}
 
 function geometryLabel(g){return !g||g.status==='boundary_pending'?'当届边界待核':g.status==='read_failure'?'图资读取失败（'+g.date+'）':g.status==='historical_reference'?'历史参考边界 '+(g.displayDate||g.date):'现行参考边界 '+g.date}
 function divisionChanges(registry,u){
