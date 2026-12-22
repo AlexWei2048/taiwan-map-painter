@@ -91,7 +91,7 @@ function catalog(matrix,by,recorded){
    const region=row.county;
    const options=region.split('／');
    const preMerge2008={'10019':'原台中市','10006':'原台中县','10021':'原台南市','10011':'原台南县','64000':'原高雄市','10012':'原高雄县'};
-   const matrixCounty=r=>(([2004,2008].includes(r.year)&&['president','legislative'].includes(r.office))||(r.year===2005&&r.office==='mayor'))&&preMerge2008[r.countyCode]?preMerge2008[r.countyCode]:r.county;
+   const matrixCounty=r=>(([1996,2000,2004,2008].includes(r.year)&&['president','legislative'].includes(r.office))||(r.year===2005&&r.office==='mayor'))&&preMerge2008[r.countyCode]?preMerge2008[r.countyCode]:r.county;
    const matches=recorded.filter(r=>r.office===office&&(r.year===year||office==='mayor'&&year===2006&&r.year===2005&&r.date==='2005-12-03'||['mayor','council'].includes(office)&&year===2010&&r.year===2009&&r.date==='2009-12-05')&&options.includes(matrixCounty(r)));
    if(matches.length){
     for(const m of matches){regular.push(m.year===year?m:{...m,cycle:year});seen.add(m.id)}
@@ -136,6 +136,12 @@ function publish(read,save,report,tasks,recorded,summary){
    r.state='partial';r.status.votes=r.status.statistics='partial_verified';
    for(const town of shard.coverage.remainingTowns)tasks.push({id:'village:'+r.id+':remaining-town:'+town,year:2004,office:'legislative',ballot:'regional',county:r.county,town,state:'pending',fields:['remaining_village_returns','remaining_village_statistics','conflict_review','boundary','mapping'],dataFile:r.file});
   }
+ }
+
+ for(const r of recorded.filter(r=>r.year===1996&&r.office==='president'&&r.countyCode==='10011')){
+  const s=read(r.file);if(s.coverageScope!=='tn1996_one_original_unit_conflict'||s.coverage?.excludedOriginalUnits!==1)throw Error('1996台南原件冲突隔离范围不符');
+  r.state='partial';r.status.votes=r.status.statistics='partial_verified';
+  tasks.push({id:'village:'+r.id+':held-xingan-0011',year:1996,office:'president',ballot:'regional',county:r.county,town:'新营市',state:'pending',fields:['remaining_village_returns','remaining_village_statistics','conflict_review','boundary','mapping'],dataFile:r.file});
  }
 
  const notices=[
