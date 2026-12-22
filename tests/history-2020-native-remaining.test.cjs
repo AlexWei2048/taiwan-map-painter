@@ -8,7 +8,16 @@ for(const [b,n] of [['plains',10],['mountain',11]])test('2020 '+b+' retains sour
  a.equal(d.unitCount,7653);
  const city=get(d.counties.find(e=>e.code==='10020').file);
  a.deepEqual(city.units.map(u=>[u.unitType,u.sourceCode,u.votes.length]),[['unresolved',null,n],['unresolved',null,n]]);
- a.equal(C.shardGeometrySelection(g,city).status,'boundary_pending');
+ const scope=C.shardGeometrySelection(g,city);
+ a.equal(scope.reportingLevel,'town');a.equal(scope.exactElectionDayBoundary,false);
+ const fs=scope.files.flatMap(get),groups=C.shardCombinedReferences(city,fs);
+ a.equal(C.shardReferenceMatches(city,fs).size,0);
+ a.deepEqual([...groups.values()].map(f=>f.memberIds.length),[39,45]);
+ a.equal(C.shardCombinedReferences(city,fs.slice(1)).size,0);
+ a.equal(C.shardCombinedReferences(city,[fs[0],...fs.slice(0,-1)]).size,0);
+ const bad=structuredClone(city);bad.units[0].nameOfficial='其他';
+ a.equal(C.shardCombinedReferences(bad,fs).size,0);
+ a.equal(C.shardGeometrySelection(g,bad).status,'boundary_pending');
  a.equal(C.shardReferenceMatches(city,[]).size,0);
  a.deepEqual(C.validate(city),[]);
  a.deepEqual(R.reconcile(city).issues,[]);
