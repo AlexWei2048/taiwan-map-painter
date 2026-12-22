@@ -5818,5 +5818,12 @@ test('Matsu 1993 mayor village combined groups are integrated into the 1993/94 e
  await p.waitForFunction(()=>window.HistoryVillages?.getData()?.shards?.some(s=>s.countyCode==='09007'&&s.year===1993&&s.coverageScope==='matsu1993_mayor_official_combined_scope'));
  assert.deepEqual(await p.evaluate(()=>{const d=HistoryVillages.getData(),g=d.geometryByCounty.get('09007');return [d.units.length,d.matches.size,d.combined.size,g.status,g.exactElectionDayBoundary]}),[7,0,7,'historical_reference',false]);
  await p.waitForFunction(()=>document.querySelectorAll('#villageMap [data-combined-members]').length===7);
- const loc=p.locator('#villageMap path[data-unit="matsu:1993:mayor:0002"]');await loc.waitFor();await loc.focus();await p.keyboard.press('Enter');await p.locator('#historyResultDialog[open]').waitFor();const body=(await p.locator('#historyResultDialog').innerText()).replace(/,/g,'');for(const v of ['387','427','670'])assert.ok(body.includes(v),body);assert.match(body,/曹常顺/);assert.deepEqual(errs,[]);
+ // At county scope the first activation drills into the township. The second opens the combined-unit result.
+ const loc=p.locator('#villageMap path[data-unit="matsu:1993:mayor:0002"]');await loc.waitFor();assert.equal(await loc.getAttribute('tabindex'),'-1');
+ await loc.focus();await p.keyboard.press('Enter');
+ await p.waitForFunction(()=>document.querySelector('#villageTownFilter')?.value==='09007010'&&document.querySelector('#villageMap path[data-unit="matsu:1993:mayor:0002"]')?.getAttribute('tabindex')==='0');
+ assert.equal(await p.locator('#villageMap [data-combined-members]').count(),2);assert.equal(await p.locator('#historyResultDialog').evaluate(d=>d.open),false);
+ await loc.focus();await p.keyboard.press('Enter');await p.locator('#historyResultDialog[open]').waitFor();
+ const body=(await p.locator('#historyResultDialog').innerText()).replace(/,/g,'');assert.match(body,/曹常顺/);assert.match(body,/387/);assert.match(body,/整组显示、不拆票/);
+ const stats=await p.locator('.village-detail table').last().locator('tbody tr td').allTextContents();assert.deepEqual(stats.map(x=>x.replace(/,/g,'')),['670','427','387','40']);assert.deepEqual(errs,[]);
 });
