@@ -19,7 +19,8 @@ test('1991 four township results use whole historical township reference without
  const p=await b.newPage({viewport:{width:1200,height:850}});t.after(()=>p.close());const errs=[];p.on('pageerror',e=>errs.push(e.message));
  await p.goto(base+'#/history/national-assembly/1991/'+encodeURIComponent('连江县')+'?level=town&metric=share');
  const paths=p.locator('#earlyHistoryMap path[data-early-boundary="town"][data-map-status="result"]');await paths.first().waitFor();assert.equal(await paths.count(),4);
- assert.match(await p.locator('#earlyHistoryLegend').innerText(),/2011参考图非1991法定边界/);
+ assert.match(await p.locator('#earlyHistoryLegend').innerText(),/2011参考图非当届法定边界/);
  const n=paths.filter({hasText:'南竿乡'});await n.first().focus();await p.keyboard.press('Enter');await p.locator('#historyResultDialog[open]').waitFor();const body=(await p.locator('#historyResultDialog').innerText()).replace(/,/g,'');for(const v of ['854','256','223'])assert.ok(body.includes(v));await p.locator('#closeHistoryResult').click();
- await p.click('#historyViewOverview');assert.match(await p.locator('#historyCoverage').innerText(),/莒光选举人数未核/);assert.ok((await p.locator('#historyOverviewCharts').innerText()).includes('1,333'));assert.deepEqual(errs,[]);
+ await p.click('#historyViewOverview');assert.match(await p.locator('#historyCoverage').innerText(),/四乡选举人数3162与县级闭合/);assert.ok((await p.locator('#historyOverviewCharts').innerText()).includes('1,333'));assert.deepEqual(errs,[]);
 });
+

@@ -1,0 +1,249 @@
+{
+  "schemaVersion": 1,
+  "sourcePR": 459,
+  "sourceHead": "f8559f1e44ff67b214ce2338f460140202d823d7",
+  "sources": {
+    "returns": {
+      "kind": "contemporary-published-returns",
+      "url": "https://client.matsu.idv.tw/literature/matsunews/1993_11.pdf#page=55",
+      "sha256": "6a8d71803a10c1cbea6d687f9785360e137200a49aca6790ed18f7699adf6000",
+      "pdfPage": 55,
+      "printedPage": 2
+    },
+    "precinctJurisdiction": {
+      "kind": "official-election-bulletin",
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/082%E5%B9%B4/29%E9%80%A3%E6%B1%9F%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf#page=1",
+      "sha256": "ea1322889810ad3c1299997e610a230154d2fa789907641b137dc01cf8ce7d82",
+      "pdfPage": 1,
+      "locator": "壹、連江縣投（開）票所設置地點一覽表；配置前往投票村別原印列"
+    }
+  },
+  "sourcePath": "assets/historical-election-returns/1993-lienchiang-mayor.json",
+  "controls": {
+    "county": [
+      3515,
+      2285,
+      2001,
+      284
+    ],
+    "towns": {
+      "莒光乡": [
+        369,
+        234,
+        208,
+        26
+      ],
+      "南竿乡": [
+        1997,
+        1305,
+        1166,
+        139
+      ],
+      "北竿乡": [
+        724,
+        445,
+        342,
+        103
+      ],
+      "东引乡": [
+        425,
+        301,
+        285,
+        16
+      ]
+    },
+    "groups": [
+      [
+        1327,
+        878,
+        779,
+        99
+      ],
+      [
+        670,
+        427,
+        387,
+        40
+      ],
+      [
+        491,
+        311,
+        244,
+        67
+      ],
+      [
+        233,
+        134,
+        98,
+        36
+      ],
+      [
+        207,
+        139,
+        120,
+        19
+      ],
+      [
+        162,
+        95,
+        88,
+        7
+      ],
+      [
+        425,
+        301,
+        285,
+        16
+      ]
+    ],
+    "candidate": "曹常順",
+    "rawPrintedSouthernElectorate": 1977,
+    "reconciledSouthernElectorate": 1997
+  },
+  "groups": [
+    {
+      "unitId": "matsu:1993:mayor:0001",
+      "station": "0001",
+      "printedVillageScope": [
+        "介壽村",
+        "復興村",
+        "經澤村"
+      ],
+      "referenceNames": [
+        "介壽村",
+        "復興村",
+        "福沃村"
+      ],
+      "referenceCodes": [
+        "09007010001",
+        "09007010002",
+        "09007010003"
+      ]
+    },
+    {
+      "unitId": "matsu:1993:mayor:0002",
+      "station": "0002",
+      "printedVillageScope": [
+        "清水村",
+        "仁愛村",
+        "津沙村",
+        "馬祖村",
+        "珠螺村",
+        "四維村"
+      ],
+      "referenceNames": [
+        "清水村",
+        "仁愛村",
+        "津沙村",
+        "馬祖村",
+        "珠螺村",
+        "四維村"
+      ],
+      "referenceCodes": [
+        "09007010004",
+        "09007010005",
+        "09007010006",
+        "09007010007",
+        "09007010008",
+        "09007010009"
+      ]
+    },
+    {
+      "unitId": "matsu:1993:mayor:0003",
+      "station": "0003",
+      "printedVillageScope": [
+        "塘岐村",
+        "后沃村",
+        "橋仔村"
+      ],
+      "referenceNames": [
+        "塘岐村",
+        "后沃村",
+        "橋仔村"
+      ],
+      "referenceCodes": [
+        "09007020001",
+        "09007020002",
+        "09007020003"
+      ]
+    },
+    {
+      "unitId": "matsu:1993:mayor:0004",
+      "station": "0004",
+      "printedVillageScope": [
+        "坂里村",
+        "白沙村",
+        "芹壁村"
+      ],
+      "referenceNames": [
+        "坂里村",
+        "白沙村",
+        "芹壁村"
+      ],
+      "referenceCodes": [
+        "09007020005",
+        "09007020006",
+        "09007020004"
+      ]
+    },
+    {
+      "unitId": "matsu:1993:mayor:0005",
+      "station": "0005",
+      "printedVillageScope": [
+        "青帆村",
+        "田沃村",
+        "西坵村"
+      ],
+      "referenceNames": [
+        "青帆村",
+        "田沃村",
+        "西坵村"
+      ],
+      "referenceCodes": [
+        "09007030001",
+        "09007030002",
+        "09007030003"
+      ]
+    },
+    {
+      "unitId": "matsu:1993:mayor:0006",
+      "station": "0006",
+      "printedVillageScope": [
+        "大坪村",
+        "福正村"
+      ],
+      "referenceNames": [
+        "大坪村",
+        "福正村"
+      ],
+      "referenceCodes": [
+        "09007030005",
+        "09007030004"
+      ]
+    },
+    {
+      "unitId": "matsu:1993:mayor:0007",
+      "station": "0007",
+      "printedVillageScope": [
+        "中柳村",
+        "樂華村"
+      ],
+      "referenceNames": [
+        "中柳村",
+        "樂華村"
+      ],
+      "referenceCodes": [
+        "09007040001",
+        "09007040002"
+      ]
+    }
+  ],
+  "reference": {
+    "geometryDate": "2011-01-01",
+    "exactElectionDayBoundary": false,
+    "officialRenameSource": "https://www.nankan.gov.tw/chhtml/Detail/2414?mcid=33065",
+    "wholeGroupUnion": "assets/village-history/2011-01-01/09007-whole-six-village-union-reference.json",
+    "note": "1993公报逐列配置村别且和1997及1991当届原表对应名册一致；原名经泽保留，历史参考福沃；六村整组并集禁止拆票；不证明当届法定边界。"
+  },
+  "decision": "七组当届配置及35项票数/统计与既有原始资产、四乡及县总完全闭合。南竿原印小计1977保留为异文，分所1327+670=1997且四乡合计3515。原始档已存在，新增是村里合报结果工作台及地图接入，不重复计新源票格。"
+}

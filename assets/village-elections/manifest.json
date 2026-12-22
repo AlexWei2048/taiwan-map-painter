@@ -36975,7 +36975,37 @@
         "expectedCounties": null,
         "includedCounties": 1,
         "status": "partial",
-        "scope": "1991-12-21国大代表区域票连江县；13组同时代原表、39候选票、13项有效票对账；39项统计待原件，历史参考非当届法定界。"
+        "scope": "1991-12-21国大代表区域票连江县；13组同时代原表、39候选票、13项有效票对账；新增6组原印选举人数，33项统计待原件，历史参考非当届法定界。"
+      }
+    },
+    {
+      "id": "1993-mayor-regional",
+      "year": 1993,
+      "office": "mayor",
+      "ballot": "regional",
+      "counties": [
+        {
+          "code": "09007",
+          "name": "连江县",
+          "file": "assets/village-elections/1993-mayor-regional/09007.json",
+          "units": 7,
+          "villages": 0,
+          "combined": 7,
+          "unresolved": 0,
+          "towns": 4
+        }
+      ],
+      "boundaryVersion": null,
+      "verification": "source_and_parent_reconciled",
+      "independentVerification": "partial",
+      "expectedVillageCount": null,
+      "comparability": "unverified",
+      "unitCount": 7,
+      "candidateVoteCells": 7,
+      "coverage": {
+        "expectedCounties": 23,
+        "includedCounties": 1,
+        "status": "partial"
       }
     }
   ],

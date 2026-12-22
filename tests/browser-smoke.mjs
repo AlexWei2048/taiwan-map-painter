@@ -5755,7 +5755,75 @@ test('National assembly 1991 Lienchiang four township returns use whole historic
  const p=await context.newPage(),errs=[];p.on('pageerror',e=>errs.push(e.message));
  await p.goto(base+'#/history/national-assembly/1991/'+encodeURIComponent('连江县')+'?level=town&metric=share');
  const paths=p.locator('#earlyHistoryMap path[data-early-boundary="town"][data-map-status="result"]');await paths.first().waitFor({timeout:90000});assert.equal(await paths.count(),4);
- assert.match(await p.locator('#earlyHistoryLegend').innerText(),/2011参考图非1991法定边界/);
+ assert.match(await p.locator('#earlyHistoryLegend').innerText(),/2011参考图非当届法定边界/);
  const n=paths.filter({hasText:'南竿乡'});await n.first().focus();await p.keyboard.press('Enter');await p.locator('#historyResultDialog[open]').waitFor();const body=(await p.locator('#historyResultDialog').innerText()).replace(/,/g,'');for(const v of ['854','256','223'])assert.ok(body.includes(v),body);await p.locator('#closeHistoryResult').click();
- await p.click('#historyViewOverview');assert.match(await p.locator('#historyCoverage').innerText(),/莒光选举人数未核/);assert.ok((await p.locator('#historyOverviewCharts').innerText()).includes('1,333'));assert.deepEqual(errs,[]);
+ await p.click('#historyViewOverview');assert.match(await p.locator('#historyCoverage').innerText(),/四乡选举人数3162与县级闭合/);assert.ok((await p.locator('#historyOverviewCharts').innerText()).includes('1,333'));assert.deepEqual(errs,[]);
+});
+
+// Protected suite for the 1989 joint election's original four-town local returns.
+for(const width of [1200,430])test('Nineteen eighty-nine Lienchiang four-town historical reference map '+width,{timeout:90000},async t=>{
+ const context=await browser.newContext({viewport:{width,height:840}});t.after(()=>context.close());const p=await context.newPage(),errors=[];p.on('pageerror',e=>errors.push(e.message));
+ await p.goto(base+'#/history/legislative/1989/'+encodeURIComponent('连江县')+'?level=town&electorate=regional&metric=share');
+ await p.locator('#earlyHistoryMap path[data-early-boundary="town"][data-map-status="result"]').first().waitFor({timeout:90000});assert.equal(await p.locator('#earlyHistoryMap path[data-early-boundary="town"][data-map-status="result"]').count(),4);
+ assert.equal(await p.locator('#historyScale').inputValue(),'town');assert.match(await p.locator('#earlyHistoryLegend').innerText(),/2011参考图非当届法定边界/);
+ const loc=p.locator('#earlyHistoryMap path[data-early-boundary="town"]').filter({hasText:'南竿乡'});await loc.focus();await p.keyboard.press('Enter');await p.locator('#historyResultDialog[open]').waitFor();const d=(await p.locator('#historyResultDialog').innerText()).replace(/,/g,'');for(const v of ['834','155','60','86'])assert.ok(d.includes(v),d);
+ await p.locator('#closeHistoryResult').click();await p.selectOption('#historyScale','county');assert.equal(await p.locator('#historyScale').inputValue(),'county');await p.selectOption('#historyScale','town');assert.equal(await p.locator('#earlyHistoryMap path[data-early-boundary="town"][data-map-status="result"]').count(),4);assert.deepEqual(errors,[]);
+});
+
+for(const [office,votes] of [['legislative',['3768','574']],['provincial-council',['4748','1369']]])test('Map 1989 Penghu '+office+' five town vote colors and missing Magong',{timeout:90000},async t=>{
+ const context=await browser.newContext({viewport:{width:1200,height:840}});t.after(()=>context.close());
+ const p=await context.newPage(),errors=[];p.on('pageerror',e=>errors.push(e.message));
+ await p.goto(base+'#/history/'+office+'/1989/'+encodeURIComponent('澎湖县')+'?level=town&electorate=regional&metric=share');
+ const paths=p.locator('#earlyHistoryMap path[data-early-boundary="town"]');await paths.filter({hasText:'湖西乡'}).waitFor({timeout:90000});
+ assert.equal(await paths.count(),6);assert.equal(await p.locator('#earlyHistoryMap path[data-early-boundary="town"][data-map-status="result"]').count(),5);
+ assert.equal(await paths.filter({hasText:'马公市'}).getAttribute('data-map-status'),'missing');
+ assert.match(await p.locator('#earlyHistoryLegend').innerText(),/2011参考图非当届法定边界/);
+ await paths.filter({hasText:'湖西乡'}).focus();await p.keyboard.press('Enter');await p.locator('#historyResultDialog[open]').waitFor();
+ const d=(await p.locator('#historyResultDialog').innerText()).replace(/,/g,'');for(const v of votes)assert.ok(d.includes(v),d);assert.match(d,/同期报载票/);await p.locator('#closeHistoryResult').click();
+ await p.click('#historyViewOverview');assert.match(await p.locator('#historyCoverage').innerText(),/马公市及全县差异不反推/);
+ await p.selectOption('#historyScale','county');assert.equal(await p.locator('#historyScale').inputValue(),'county');
+ await p.selectOption('#historyScale','town');await paths.filter({hasText:'湖西乡'}).waitFor();assert.equal(await paths.count(),6);assert.deepEqual(errors,[]);
+});
+
+test('Map 1989 Taoyuan six town vote colors, seven missing and historical reference caveat',{timeout:90000},async t=>{
+ const context=await browser.newContext({viewport:{width:1200,height:840}});t.after(()=>context.close());
+ const p=await context.newPage(),errors=[];p.on('pageerror',e=>errors.push(e.message));
+ await p.goto(base+'#/history/legislative/1989/'+encodeURIComponent('桃园县')+'?level=town&electorate=regional&metric=share');
+ const paths=p.locator('#earlyHistoryMap path[data-early-boundary="town"]');await paths.filter({hasText:'中坜市'}).waitFor({timeout:90000});
+ assert.equal(await paths.count(),13);assert.equal(await p.locator('#earlyHistoryMap path[data-early-boundary="town"][data-map-status="result"]').count(),6);
+ assert.equal(await paths.filter({hasText:'桃园市'}).getAttribute('data-map-status'),'missing');assert.match(await p.locator('#earlyHistoryLegend').innerText(),/原印比例不采用/);
+ await paths.filter({hasText:'中坜市'}).focus();await p.keyboard.press('Enter');await p.locator('#historyResultDialog[open]').waitFor();
+ const d=(await p.locator('#historyResultDialog').innerText()).replace(/,/g,'');for(const v of ['29913','13536','26999','26465'])assert.ok(d.includes(v),d);assert.match(d,/原印比例不采用/);await p.locator('#closeHistoryResult').click();
+ await p.click('#historyViewOverview');assert.match(await p.locator('#historyCoverage').innerText(),/七乡数据待核/);
+ await p.selectOption('#historyScale','county');assert.equal(await p.locator('#historyScale').inputValue(),'county');await p.selectOption('#historyScale','town');await paths.filter({hasText:'中坜市'}).waitFor();assert.equal(await paths.count(),13);assert.deepEqual(errors,[]);
+});
+
+test('Map 1990 Penghu council six district and town scopes expose reconciled statistics',{timeout:90000},async t=>{
+ const context=await browser.newContext({viewport:{width:1200,height:840}});t.after(()=>context.close());
+ const p=await context.newPage(),errors=[];p.on('pageerror',e=>errors.push(e.message));
+ await p.goto(base+'#/history/council/1990/'+encodeURIComponent('澎湖县')+'?level=district&electorate=regional&metric=share');
+ const paths=p.locator('#earlyHistoryMap path[data-early-boundary="town"][data-map-status="result"]');await paths.first().waitFor({timeout:90000});
+ assert.equal(await paths.count(),6);assert.equal(await p.locator('#historyScale').inputValue(),'district');assert.match(await p.locator('#earlyHistoryLegend').innerText(),/2011参考图非当届法定边界/);
+ const magong=paths.filter({hasText:'马公市'});await magong.focus();await p.keyboard.press('Enter');const dialog=p.locator('#historyResultDialog[open]');await dialog.waitFor();assert.match((await dialog.innerText()).replace(/,/g,''),/2840/);assert.match(await dialog.innerText(),/第1选区/);await p.locator('#closeHistoryResult').click();
+ await p.click('#historyViewOverview');assert.match(await p.locator('#historyCoverage').innerText(),/42785/);const text=(await p.locator('#historyOverviewCharts').innerText()).replace(/,/g,'');for(const v of ['33900','25367','24868','499','9499','6111','5812','299'])assert.ok(text.includes(v),text);
+ await p.selectOption('#historyScale','town');await paths.first().waitFor();assert.equal(await paths.count(),6);assert.equal(await p.locator('#historyScale').inputValue(),'town');
+ await p.selectOption('#historyScale','county');assert.equal(await p.locator('#historyScale').inputValue(),'county');assert.deepEqual(errors,[]);
+});
+
+test('Matsu 1993 mayor village combined groups are integrated into the 1993/94 election cycle',{timeout:90000},async t=>{
+ const context=await browser.newContext({viewport:{width:1200,height:850}});t.after(()=>context.close());
+ const p=await context.newPage(),errs=[];p.on('pageerror',e=>errs.push(e.message));
+ await p.goto(base+'#/history/mayor/1994/'+encodeURIComponent('连江县')+'?level=village&villageBallot=regional');
+ await p.locator('#villageMatsu1993MayorScope').waitFor({timeout:90000});
+ await p.waitForFunction(()=>window.HistoryVillages?.getData()?.shards?.some(s=>s.countyCode==='09007'&&s.year===1993&&s.coverageScope==='matsu1993_mayor_official_combined_scope'));
+ assert.deepEqual(await p.evaluate(()=>{const d=HistoryVillages.getData(),g=d.geometryByCounty.get('09007');return [d.units.length,d.matches.size,d.combined.size,g.status,g.exactElectionDayBoundary]}),[7,0,7,'historical_reference',false]);
+ await p.waitForFunction(()=>document.querySelectorAll('#villageMap [data-combined-members]').length===7);
+ // At county scope the first activation drills into the township. The second opens the combined-unit result.
+ const loc=p.locator('#villageMap path[data-unit="matsu:1993:mayor:0002"]');await loc.waitFor();assert.equal(await loc.getAttribute('tabindex'),'-1');
+ await loc.focus();await p.keyboard.press('Enter');
+ await p.waitForFunction(()=>document.querySelector('#villageTownFilter')?.value==='09007010'&&document.querySelector('#villageMap path[data-unit="matsu:1993:mayor:0002"]')?.getAttribute('tabindex')==='0');
+ assert.equal(await p.locator('#villageMap [data-combined-members]').count(),2);assert.equal(await p.locator('#historyResultDialog').evaluate(d=>d.open),false);
+ await loc.focus();await p.keyboard.press('Enter');await p.locator('#historyResultDialog[open]').waitFor();
+ const body=(await p.locator('#historyResultDialog').innerText()).replace(/,/g,'');assert.match(body,/曹常顺/);assert.match(body,/387/);assert.match(body,/整组显示、不拆票/);
+ const stats=await p.locator('.village-detail table').last().locator('tbody tr td').allTextContents();assert.deepEqual(stats.map(x=>x.replace(/,/g,'')),['670','427','387','40']);assert.deepEqual(errs,[]);
 });

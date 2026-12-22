@@ -1,0 +1,244 @@
+{
+  "status": "next-batch-not-imported",
+  "source": {
+    "url": "https://client.matsu.idv.tw/literature/matsunews/1991_12.pdf#page=45",
+    "sha256": "f89b332b4a4944d1aef64264a5ee0b2e285c1ce5785d177fb39bf9a9709e9890",
+    "pdfPage": 45,
+    "printedPage": 2,
+    "publicationDate": "1991-12-23",
+    "scope": "contemporary newspaper; not signed election return"
+  },
+  "reviewPr": 121,
+  "fixedHead": "3fb29b7ddfb77d790a70b17f802ddd8feaf7a361",
+  "contest": "1991-12-21 national-assembly regional 09007",
+  "countyPrintedElectorate": 3162,
+  "countyPrintedCast": 2445,
+  "townsColumns": [
+    "town",
+    "electorate",
+    "cast"
+  ],
+  "towns": [
+    [
+      "南竿鄉",
+      1727,
+      1365
+    ],
+    [
+      "北竿鄉",
+      670,
+      501
+    ],
+    [
+      "莒光鄉",
+      316,
+      248
+    ],
+    [
+      "東引鄉",
+      449,
+      361
+    ]
+  ],
+  "groupColumns": [
+    "town",
+    "originalLabel",
+    "electorate",
+    "cast"
+  ],
+  "groups": [
+    [
+      "南竿鄉",
+      "介壽村",
+      631,
+      515
+    ],
+    [
+      "南竿鄉",
+      "復興村",
+      294,
+      225
+    ],
+    [
+      "南竿鄉",
+      "福沃",
+      213,
+      176
+    ],
+    [
+      "南竿鄉",
+      "清水",
+      125,
+      94
+    ],
+    [
+      "南竿鄉",
+      "仁愛、津沙",
+      200,
+      147
+    ],
+    [
+      "南竿鄉",
+      "馬港、珠螺、四維",
+      266,
+      207
+    ],
+    [
+      "北竿鄉",
+      "塘岐、后沃",
+      378,
+      284
+    ],
+    [
+      "北竿鄉",
+      "橋仔",
+      69,
+      57
+    ],
+    [
+      "北竿鄉",
+      "芹壁",
+      69,
+      51
+    ],
+    [
+      "北竿鄉",
+      "坂里",
+      154,
+      109
+    ],
+    [
+      "莒光鄉",
+      "西莒",
+      178,
+      137
+    ],
+    [
+      "莒光鄉",
+      "東莒",
+      138,
+      110
+    ],
+    [
+      "東引鄉",
+      "東引",
+      449,
+      361
+    ]
+  ],
+  "candidateTownAddition": {
+    "town": "莒光鄉",
+    "registeredVoters": 316
+  },
+  "provisionalGroupElectorates": [
+    {
+      "label": "塘岐、后沃",
+      "electorate": 378
+    },
+    {
+      "label": "橋仔",
+      "electorate": 69
+    },
+    {
+      "label": "芹壁",
+      "electorate": 69
+    },
+    {
+      "label": "西莒",
+      "electorate": 178
+    },
+    {
+      "label": "東莒",
+      "electorate": 138
+    },
+    {
+      "label": "東引",
+      "electorate": 449
+    }
+  ],
+  "hold": "南竿6组原印选举人数合计1729而乡1727，逐组核证前不录入；坂里标签与票表坂里白沙不同，需当届原件证实；全县实投2445与四乡2475差30，所有新增实投/无效暂缓。",
+  "note": "复读扫描原件，非正式入库；下一轮基于已上线新分片独立审核和精确功能接入。",
+  "candidateRows": [
+    {
+      "unitId": "matsu:1991:assembly:0007",
+      "town": "北竿鄉",
+      "label": "塘岐、后沃",
+      "registeredVoters": 378,
+      "validVotes": 282,
+      "sourcePage": 45,
+      "sameReportingGroupByOriginalLabelAndTown": true
+    },
+    {
+      "unitId": "matsu:1991:assembly:0008",
+      "town": "北竿鄉",
+      "label": "橋仔",
+      "registeredVoters": 69,
+      "validVotes": 57,
+      "sourcePage": 45,
+      "sameReportingGroupByOriginalLabelAndTown": true
+    },
+    {
+      "unitId": "matsu:1991:assembly:0009",
+      "town": "北竿鄉",
+      "label": "芹壁",
+      "registeredVoters": 69,
+      "validVotes": 51,
+      "sourcePage": 45,
+      "sameReportingGroupByOriginalLabelAndTown": true
+    },
+    {
+      "unitId": "matsu:1991:assembly:0011",
+      "town": "莒光鄉",
+      "label": "西莒",
+      "registeredVoters": 178,
+      "validVotes": 133,
+      "sourcePage": 45,
+      "sameReportingGroupByOriginalLabelAndTown": true
+    },
+    {
+      "unitId": "matsu:1991:assembly:0012",
+      "town": "莒光鄉",
+      "label": "東莒",
+      "registeredVoters": 138,
+      "validVotes": 109,
+      "sourcePage": 45,
+      "sameReportingGroupByOriginalLabelAndTown": true
+    },
+    {
+      "unitId": "matsu:1991:assembly:0013",
+      "town": "東引鄉",
+      "label": "東引",
+      "registeredVoters": 449,
+      "validVotes": 343,
+      "sourcePage": 45,
+      "sameReportingGroupByOriginalLabelAndTown": true
+    }
+  ],
+  "fourTownElectorates": [
+    {
+      "town": "南竿鄉",
+      "registered": 1727
+    },
+    {
+      "town": "北竿鄉",
+      "registered": 670
+    },
+    {
+      "town": "莒光鄉",
+      "registered": 316
+    },
+    {
+      "town": "東引鄉",
+      "registered": 449
+    }
+  ],
+  "crosscheck": {
+    "countyRegistered": 3162,
+    "townRegisteredSum": 3162,
+    "southernGroupPrintedSum": 1729,
+    "southernTownPrinted": 1727,
+    "candidateNewGroupElectorates": 6,
+    "candidateNewTownElectorates": 1,
+    "originalVotesUnchanged": true
+  }
+}

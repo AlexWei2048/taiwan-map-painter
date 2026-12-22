@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "electionDate": "1989-12-02",
+  "office": "legislative",
+  "county": "桃園縣",
+  "sourcePRs": [
+    182,
+    298
+  ],
+  "formalPath": "sources/history-expansion/legislative-1989-secondary-staging.json",
+  "absoluteVotes": {
+    "url": "https://www.hakka.gov.tw/File/Attach/42328/File_79012.pdf#page=155",
+    "sha256": "11e39ec392ddca20a9ebbdb1d8352fcc3173a08b815969949441bd7bbe788369",
+    "printedPage": 137,
+    "pdfPage": 155,
+    "sixTownCells": 48,
+    "countyCandidateVoteSubset": 274766
+  },
+  "geometry": {
+    "url": "https://raw.githubusercontent.com/Kaz9487/tw-election-atlas/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012/villages/68000.json",
+    "sha256": "c652a60688c4a31959966678bbd4f637d97d2b583248eccb255724a77ff928c7",
+    "renderSHA256": "f5552287d429729bd1d8e8556f289804e284ce666bcf6bc611d2894d3612c046",
+    "date": "2011-01-01",
+    "originalSourceAttribution": "MOI Land Administration historical GIS; Government Open Data License v1; TopoJSON transformed by Kaz9487",
+    "memberCounts": [
+      76,
+      85,
+      27,
+      41,
+      26,
+      18,
+      30,
+      48,
+      30,
+      46,
+      23,
+      23,
+      10
+    ],
+    "sourceVillageCount": 483,
+    "townCount": 13,
+    "exactElectionDayBoundary": false,
+    "repairs": {
+      "68000040020": 1.247612049254199e-13,
+      "68000040038": 1.0719705941802405e-07
+    },
+    "materialTownOverlapPairs": 0,
+    "codeCrosswalkSource": "https://ws.moi.gov.tw/001/Upload/OldFile/site_node_file/4462/%281050712%E6%9B%B4%E6%96%B0%29%E6%A1%83%E5%9C%92%E5%B8%82-%E5%8D%80%E9%87%8C%E5%90%8D%E7%A8%B1%E4%BB%A3%E7%A2%BC%E6%94%B9%E5%88%B6%E5%89%8D%E5%BE%8C%E5%B0%8D%E7%85%A7%E8%A1%A8.pdf",
+    "scopeSource": "https://ws.moi.gov.tw/001/Upload/OldFile/civil_download_file/%E6%A1%83%E5%9C%92%E7%B8%A3%E6%94%B9%E5%88%B6%E7%9B%B4%E8%BD%84%E5%B8%82%E8%A8%88%E7%95%AB%EF%BC%88%E6%A0%B8%E5%AE%9A%E6%9C%AC%EF%BC%89.pdf#page=14"
+  },
+  "decision": "48 existing adopted absolute votes used for six reference town colors only; no original printed percentages (denominator defect); shares computed against eight reported candidates, not official valid ballots; remaining seven town paths gray. Do not infer local seats, missing turnout or village values."
+}

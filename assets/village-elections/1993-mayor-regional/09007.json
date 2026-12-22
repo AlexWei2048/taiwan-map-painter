@@ -1,0 +1,548 @@
+{
+  "schemaVersion": 1,
+  "year": 1993,
+  "nature": "regular",
+  "electionDate": "1993-11-27",
+  "office": "mayor",
+  "ballot": "regional",
+  "countyCode": "09007",
+  "county": "连江县",
+  "mapRenderable": false,
+  "boundaryVersion": null,
+  "candidates": [
+    {
+      "id": "1993-mayor:连江县:regional:连江县:1",
+      "number": "1",
+      "name": "曹常顺",
+      "nameOfficial": "曹常順",
+      "party": "中国国民党",
+      "candidacyRef": "1993-mayor:连江县:regional:连江县:1",
+      "officialElected": true,
+      "listBallot": false,
+      "contestId": "1993-mayor:连江县:regional:连江县",
+      "gender": "男",
+      "incumbent": true
+    }
+  ],
+  "units": [
+    {
+      "id": "matsu:1993:mayor:0001",
+      "county": "连江县",
+      "countyOfficial": "連江縣",
+      "countyCode": "09007",
+      "town": "南竿乡",
+      "townOfficial": "南竿鄉",
+      "townCode": "09007010",
+      "name": "介寿村、复兴村、经泽村",
+      "nameOfficial": "介壽村、復興村、經澤村",
+      "sourceCode": null,
+      "originalReportingCode": null,
+      "originalReportingKey": null,
+      "districtCode": "county",
+      "contestId": "1993-mayor:连江县:regional:连江县",
+      "unitType": "combined",
+      "memberSourceCodes": [],
+      "statistics": {
+        "registered_voters": 1327,
+        "ballots_cast": 878,
+        "valid_votes": 779,
+        "invalid_votes": 99
+      },
+      "votes": [
+        [
+          "1993-mayor:连江县:regional:连江县:1",
+          779
+        ]
+      ],
+      "sourceGrain": "explicit_station_village_mapping",
+      "sourceId": "matsunews-1993-11-28-page55",
+      "verification": "source_and_parent_reconciled",
+      "boundaryStatus": "missing",
+      "comparability": "unverified",
+      "invalidVotesBasis": "printed",
+      "originalReportingName": "介壽村、復興村、經澤村",
+      "stationIds": [
+        "0001"
+      ],
+      "sourceRows": [
+        1
+      ],
+      "stationEvidence": [
+        {
+          "id": "0001",
+          "sourceFile": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/082%E5%B9%B4/29%E9%80%A3%E6%B1%9F%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf#page=1",
+          "sourcePage": 1,
+          "mappingSheetRow": 1,
+          "printedVillageScope": "介壽村、復興村、經澤村"
+        }
+      ],
+      "referenceMemberNames": [
+        "介壽村",
+        "復興村",
+        "福沃村"
+      ],
+      "historicalHouseholdMemberCodes": [
+        "09007010001",
+        "09007010002",
+        "09007010003"
+      ]
+    },
+    {
+      "id": "matsu:1993:mayor:0002",
+      "county": "连江县",
+      "countyOfficial": "連江縣",
+      "countyCode": "09007",
+      "town": "南竿乡",
+      "townOfficial": "南竿鄉",
+      "townCode": "09007010",
+      "name": "清水村、仁爱村、津沙村、马祖村、珠螺村、四维村",
+      "nameOfficial": "清水村、仁愛村、津沙村、馬祖村、珠螺村、四維村",
+      "sourceCode": null,
+      "originalReportingCode": null,
+      "originalReportingKey": null,
+      "districtCode": "county",
+      "contestId": "1993-mayor:连江县:regional:连江县",
+      "unitType": "combined",
+      "memberSourceCodes": [],
+      "statistics": {
+        "registered_voters": 670,
+        "ballots_cast": 427,
+        "valid_votes": 387,
+        "invalid_votes": 40
+      },
+      "votes": [
+        [
+          "1993-mayor:连江县:regional:连江县:1",
+          387
+        ]
+      ],
+      "sourceGrain": "explicit_station_village_mapping",
+      "sourceId": "matsunews-1993-11-28-page55",
+      "verification": "source_and_parent_reconciled",
+      "boundaryStatus": "missing",
+      "comparability": "unverified",
+      "invalidVotesBasis": "printed",
+      "originalReportingName": "清水村、仁愛村、津沙村、馬祖村、珠螺村、四維村",
+      "stationIds": [
+        "0002"
+      ],
+      "sourceRows": [
+        2
+      ],
+      "stationEvidence": [
+        {
+          "id": "0002",
+          "sourceFile": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/082%E5%B9%B4/29%E9%80%A3%E6%B1%9F%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf#page=1",
+          "sourcePage": 1,
+          "mappingSheetRow": 2,
+          "printedVillageScope": "清水村、仁愛村、津沙村、馬祖村、珠螺村、四維村"
+        }
+      ],
+      "referenceMemberNames": [
+        "清水村",
+        "仁愛村",
+        "津沙村",
+        "馬祖村",
+        "珠螺村",
+        "四維村"
+      ],
+      "historicalHouseholdMemberCodes": [
+        "09007010004",
+        "09007010005",
+        "09007010006",
+        "09007010007",
+        "09007010008",
+        "09007010009"
+      ]
+    },
+    {
+      "id": "matsu:1993:mayor:0003",
+      "county": "连江县",
+      "countyOfficial": "連江縣",
+      "countyCode": "09007",
+      "town": "北竿乡",
+      "townOfficial": "北竿鄉",
+      "townCode": "09007020",
+      "name": "塘岐村、后沃村、桥仔村",
+      "nameOfficial": "塘岐村、后沃村、橋仔村",
+      "sourceCode": null,
+      "originalReportingCode": null,
+      "originalReportingKey": null,
+      "districtCode": "county",
+      "contestId": "1993-mayor:连江县:regional:连江县",
+      "unitType": "combined",
+      "memberSourceCodes": [],
+      "statistics": {
+        "registered_voters": 491,
+        "ballots_cast": 311,
+        "valid_votes": 244,
+        "invalid_votes": 67
+      },
+      "votes": [
+        [
+          "1993-mayor:连江县:regional:连江县:1",
+          244
+        ]
+      ],
+      "sourceGrain": "explicit_station_village_mapping",
+      "sourceId": "matsunews-1993-11-28-page55",
+      "verification": "source_and_parent_reconciled",
+      "boundaryStatus": "missing",
+      "comparability": "unverified",
+      "invalidVotesBasis": "printed",
+      "originalReportingName": "塘岐村、后沃村、橋仔村",
+      "stationIds": [
+        "0003"
+      ],
+      "sourceRows": [
+        3
+      ],
+      "stationEvidence": [
+        {
+          "id": "0003",
+          "sourceFile": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/082%E5%B9%B4/29%E9%80%A3%E6%B1%9F%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf#page=1",
+          "sourcePage": 1,
+          "mappingSheetRow": 3,
+          "printedVillageScope": "塘岐村、后沃村、橋仔村"
+        }
+      ],
+      "referenceMemberNames": [
+        "塘岐村",
+        "后沃村",
+        "橋仔村"
+      ],
+      "historicalHouseholdMemberCodes": [
+        "09007020001",
+        "09007020002",
+        "09007020003"
+      ]
+    },
+    {
+      "id": "matsu:1993:mayor:0004",
+      "county": "连江县",
+      "countyOfficial": "連江縣",
+      "countyCode": "09007",
+      "town": "北竿乡",
+      "townOfficial": "北竿鄉",
+      "townCode": "09007020",
+      "name": "坂里村、白沙村、芹壁村",
+      "nameOfficial": "坂里村、白沙村、芹壁村",
+      "sourceCode": null,
+      "originalReportingCode": null,
+      "originalReportingKey": null,
+      "districtCode": "county",
+      "contestId": "1993-mayor:连江县:regional:连江县",
+      "unitType": "combined",
+      "memberSourceCodes": [],
+      "statistics": {
+        "registered_voters": 233,
+        "ballots_cast": 134,
+        "valid_votes": 98,
+        "invalid_votes": 36
+      },
+      "votes": [
+        [
+          "1993-mayor:连江县:regional:连江县:1",
+          98
+        ]
+      ],
+      "sourceGrain": "explicit_station_village_mapping",
+      "sourceId": "matsunews-1993-11-28-page55",
+      "verification": "source_and_parent_reconciled",
+      "boundaryStatus": "missing",
+      "comparability": "unverified",
+      "invalidVotesBasis": "printed",
+      "originalReportingName": "坂里村、白沙村、芹壁村",
+      "stationIds": [
+        "0004"
+      ],
+      "sourceRows": [
+        4
+      ],
+      "stationEvidence": [
+        {
+          "id": "0004",
+          "sourceFile": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/082%E5%B9%B4/29%E9%80%A3%E6%B1%9F%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf#page=1",
+          "sourcePage": 1,
+          "mappingSheetRow": 4,
+          "printedVillageScope": "坂里村、白沙村、芹壁村"
+        }
+      ],
+      "referenceMemberNames": [
+        "坂里村",
+        "白沙村",
+        "芹壁村"
+      ],
+      "historicalHouseholdMemberCodes": [
+        "09007020005",
+        "09007020006",
+        "09007020004"
+      ]
+    },
+    {
+      "id": "matsu:1993:mayor:0005",
+      "county": "连江县",
+      "countyOfficial": "連江縣",
+      "countyCode": "09007",
+      "town": "莒光乡",
+      "townOfficial": "莒光鄉",
+      "townCode": "09007030",
+      "name": "青帆村、田沃村、西坵村",
+      "nameOfficial": "青帆村、田沃村、西坵村",
+      "sourceCode": null,
+      "originalReportingCode": null,
+      "originalReportingKey": null,
+      "districtCode": "county",
+      "contestId": "1993-mayor:连江县:regional:连江县",
+      "unitType": "combined",
+      "memberSourceCodes": [],
+      "statistics": {
+        "registered_voters": 207,
+        "ballots_cast": 139,
+        "valid_votes": 120,
+        "invalid_votes": 19
+      },
+      "votes": [
+        [
+          "1993-mayor:连江县:regional:连江县:1",
+          120
+        ]
+      ],
+      "sourceGrain": "explicit_station_village_mapping",
+      "sourceId": "matsunews-1993-11-28-page55",
+      "verification": "source_and_parent_reconciled",
+      "boundaryStatus": "missing",
+      "comparability": "unverified",
+      "invalidVotesBasis": "printed",
+      "originalReportingName": "青帆村、田沃村、西坵村",
+      "stationIds": [
+        "0005"
+      ],
+      "sourceRows": [
+        5
+      ],
+      "stationEvidence": [
+        {
+          "id": "0005",
+          "sourceFile": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/082%E5%B9%B4/29%E9%80%A3%E6%B1%9F%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf#page=1",
+          "sourcePage": 1,
+          "mappingSheetRow": 5,
+          "printedVillageScope": "青帆村、田沃村、西坵村"
+        }
+      ],
+      "referenceMemberNames": [
+        "青帆村",
+        "田沃村",
+        "西坵村"
+      ],
+      "historicalHouseholdMemberCodes": [
+        "09007030001",
+        "09007030002",
+        "09007030003"
+      ]
+    },
+    {
+      "id": "matsu:1993:mayor:0006",
+      "county": "连江县",
+      "countyOfficial": "連江縣",
+      "countyCode": "09007",
+      "town": "莒光乡",
+      "townOfficial": "莒光鄉",
+      "townCode": "09007030",
+      "name": "大坪村、福正村",
+      "nameOfficial": "大坪村、福正村",
+      "sourceCode": null,
+      "originalReportingCode": null,
+      "originalReportingKey": null,
+      "districtCode": "county",
+      "contestId": "1993-mayor:连江县:regional:连江县",
+      "unitType": "combined",
+      "memberSourceCodes": [],
+      "statistics": {
+        "registered_voters": 162,
+        "ballots_cast": 95,
+        "valid_votes": 88,
+        "invalid_votes": 7
+      },
+      "votes": [
+        [
+          "1993-mayor:连江县:regional:连江县:1",
+          88
+        ]
+      ],
+      "sourceGrain": "explicit_station_village_mapping",
+      "sourceId": "matsunews-1993-11-28-page55",
+      "verification": "source_and_parent_reconciled",
+      "boundaryStatus": "missing",
+      "comparability": "unverified",
+      "invalidVotesBasis": "printed",
+      "originalReportingName": "大坪村、福正村",
+      "stationIds": [
+        "0006"
+      ],
+      "sourceRows": [
+        6
+      ],
+      "stationEvidence": [
+        {
+          "id": "0006",
+          "sourceFile": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/082%E5%B9%B4/29%E9%80%A3%E6%B1%9F%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf#page=1",
+          "sourcePage": 1,
+          "mappingSheetRow": 6,
+          "printedVillageScope": "大坪村、福正村"
+        }
+      ],
+      "referenceMemberNames": [
+        "大坪村",
+        "福正村"
+      ],
+      "historicalHouseholdMemberCodes": [
+        "09007030005",
+        "09007030004"
+      ]
+    },
+    {
+      "id": "matsu:1993:mayor:0007",
+      "county": "连江县",
+      "countyOfficial": "連江縣",
+      "countyCode": "09007",
+      "town": "东引乡",
+      "townOfficial": "東引鄉",
+      "townCode": "09007040",
+      "name": "中柳村、乐华村",
+      "nameOfficial": "中柳村、樂華村",
+      "sourceCode": null,
+      "originalReportingCode": null,
+      "originalReportingKey": null,
+      "districtCode": "county",
+      "contestId": "1993-mayor:连江县:regional:连江县",
+      "unitType": "combined",
+      "memberSourceCodes": [],
+      "statistics": {
+        "registered_voters": 425,
+        "ballots_cast": 301,
+        "valid_votes": 285,
+        "invalid_votes": 16
+      },
+      "votes": [
+        [
+          "1993-mayor:连江县:regional:连江县:1",
+          285
+        ]
+      ],
+      "sourceGrain": "explicit_station_village_mapping",
+      "sourceId": "matsunews-1993-11-28-page55",
+      "verification": "source_and_parent_reconciled",
+      "boundaryStatus": "missing",
+      "comparability": "unverified",
+      "invalidVotesBasis": "printed",
+      "originalReportingName": "中柳村、樂華村",
+      "stationIds": [
+        "0007"
+      ],
+      "sourceRows": [
+        7
+      ],
+      "stationEvidence": [
+        {
+          "id": "0007",
+          "sourceFile": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/082%E5%B9%B4/29%E9%80%A3%E6%B1%9F%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf#page=1",
+          "sourcePage": 1,
+          "mappingSheetRow": 7,
+          "printedVillageScope": "中柳村、樂華村"
+        }
+      ],
+      "referenceMemberNames": [
+        "中柳村",
+        "樂華村"
+      ],
+      "historicalHouseholdMemberCodes": [
+        "09007040001",
+        "09007040002"
+      ]
+    }
+  ],
+  "coverageScope": "matsu1993_mayor_official_combined_scope",
+  "coverage": {
+    "status": "complete",
+    "sourceUnits": 7,
+    "includedUnits": 7,
+    "remainingTowns": []
+  },
+  "provenance": [
+    {
+      "id": "matsunews-1993-11-28-page55",
+      "kind": "contemporary-published-returns",
+      "url": "https://client.matsu.idv.tw/literature/matsunews/1993_11.pdf#page=55",
+      "sha256": "6a8d71803a10c1cbea6d687f9785360e137200a49aca6790ed18f7699adf6000",
+      "pdfPage": 55,
+      "printedPage": 2,
+      "access": "record"
+    },
+    {
+      "id": "cec-bulletin-1993",
+      "kind": "official-election-bulletin",
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/082%E5%B9%B4/29%E9%80%A3%E6%B1%9F%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf#page=1",
+      "sha256": "ea1322889810ad3c1299997e610a230154d2fa789907641b137dc01cf8ce7d82",
+      "pdfPage": 1,
+      "locator": "壹、連江縣投（開）票所設置地點一覽表；配置前往投票村別原印列",
+      "access": "record"
+    },
+    {
+      "id": "matsu1993-map-scope",
+      "url": "https://bulletin.cec.gov.tw/01%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1/04%E7%B8%A3%E5%B8%82%E9%95%B7/082%E5%B9%B4/29%E9%80%A3%E6%B1%9F%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf#page=1",
+      "file": "reports/research-handoffs/20261223-lienchiang1993-mayor-group-intake.json",
+      "sha256": "8cbe7639686ed202fe64f31d4de3c7c9691d23b4f3376b3469554e18f5977b9d",
+      "access": "record"
+    }
+  ],
+  "verification": {
+    "cec": {
+      "status": "record",
+      "scope": "official pre-election explicit village assignments and official county winner, not station vote table"
+    },
+    "nccu": {
+      "status": "record",
+      "scope": "existing formal county and town parents"
+    },
+    "taiwanvotes": {
+      "status": "unchecked"
+    },
+    "decision": "七组当届配置及35项票数/统计与既有原始资产、四乡及县总完全闭合。南竿原印小计1977保留为异文，分所1327+670=1997且四乡合计3515。原始档已存在，新增是村里合报结果工作台及地图接入，不重复计新源票格。"
+  },
+  "historicalReferenceScope": {
+    "version": "atlas-segis-201101-1993-lienchiang-mayor-corroborated",
+    "date": "2011-01-01",
+    "unitCodes": {},
+    "combinedCodes": {
+      "matsu:1993:mayor:0001": [
+        "09007010001",
+        "09007010002",
+        "09007010003"
+      ],
+      "matsu:1993:mayor:0003": [
+        "09007020001",
+        "09007020002",
+        "09007020003"
+      ],
+      "matsu:1993:mayor:0004": [
+        "09007020005",
+        "09007020006",
+        "09007020004"
+      ],
+      "matsu:1993:mayor:0005": [
+        "09007030001",
+        "09007030002",
+        "09007030003"
+      ],
+      "matsu:1993:mayor:0006": [
+        "09007030005",
+        "09007030004"
+      ],
+      "matsu:1993:mayor:0007": [
+        "09007040001",
+        "09007040002"
+      ]
+    }
+  }
+}
