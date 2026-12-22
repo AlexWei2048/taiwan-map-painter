@@ -7,7 +7,7 @@ function audit(read,s,reconcile){
  eq(hash('pins.json'),pin);const pins=read(dir+'pins.json');for(const [f,h] of Object.entries(pins))eq(hash(f),h);
  const key=[s.year,s.office,s.ballot].join('-'),ev=read(dir+'scope-evidence.json'),p=ev.spec[key],n=ev.sources[key],old=read(dir+'previous/'+key+'.json');
  ok(p&&n);eq([s.county,s.countyCode,s.electionDate,s.nature,s.coverageScope,s.mapRenderable],['连江县','09007',p.electionDate,'regular','matsu2008_2014_verified_whole_group_reference',false]);
- const base=structuredClone(s);base.historicalReferenceScope=old.historicalReferenceScope;if(Object.hasOwn(old,'coverageScope'))base.coverageScope=old.coverageScope;else delete base.coverageScope;
+ const base=structuredClone(s);if(Object.hasOwn(base,'file')&&!Object.hasOwn(old,'file')){eq(base.file,'assets/village-elections/'+key+'/09007.json');delete base.file;}base.historicalReferenceScope=old.historicalReferenceScope;if(Object.hasOwn(old,'coverageScope'))base.coverageScope=old.coverageScope;else delete base.coverageScope;
  const added={url:n.url,access:'record',delivery:'contemporary_village_allocation',...(n.sha256?{sha256:n.sha256}:{})};eq(base.provenance.pop(),added);
  eq(s.units.length,8);const claims=[];
  for(let i=0;i<8;i++){
