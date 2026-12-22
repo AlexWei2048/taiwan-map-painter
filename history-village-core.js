@@ -523,6 +523,64 @@ function hsinchu2018CouncilMatches(s,features){
  return out;
 }
 
+const hualien2018CouncilReferenceHash='edac974fef9c865e8dd768c1a9fdb1f5868a98b107ff4d71dbccb7ffaef36baf';
+function checkedHualien2018CouncilReference(s){
+ const a=s?.historicalReferenceScope,m=a?.unitCodes, ballot=s?.ballot;
+ return s?.year===2018&&s.electionDate==='2018-11-24'&&s.nature==='regular'&&s.countyCode==='10015'&&s.county==='花莲县'&&s.mapRenderable===false&&
+  (s.office==='council'&&['regional','plains','mountain'].includes(ballot)&&a?.version==='atlas-10711-hualien-luoshan-topology'||['township','mayor'].includes(s.office)&&ballot==='regional'&&a?.version==='atlas-10711-hualien-luoshan-topology')&&a.date==='2018-11-30'&&m&&!Array.isArray(m)&&Object.keys(m).length===176&&
+  new Set(Object.values(m)).size===176&&s.units?.length===176&&new Set(s.units.map(u=>u.id)).size===176&&s.units.every(u=>
+   u.unitType==='village'&&u.county===s.county&&u.countyCode===s.countyCode&&/^10015[0-9]{7}$/.test(u.sourceCode)&&
+   (s.office==='mayor'?u.votes?.every(([id])=>id.startsWith('2018-mayor:'+s.county+':regional:')):u.contestId?.startsWith('2018-'+s.office+':'+s.county+':'+ballot+':'))&&m[u.id]===u.sourceCode.slice(0,8)+u.sourceCode.slice(-3)&&m[u.id].startsWith(u.townCode));
+}
+function hualien2018CouncilPlan(registry,s){
+ const pending={status:'boundary_pending',version:null,date:null,files:[]};
+ if(!checkedHualien2018CouncilReference(s))return pending;
+ // The 11/30 cut is later than voting. The Hualien reference match does not certify the election-day boundary.
+ const a=s.historicalReferenceScope,v=registry.versions?.find(x=>x.version===a.version&&x.date===a.date&&x.available===true&&x.status==='historical_reference'&&x.exactElectionDayBoundary===false);
+ const f='assets/village-history/2018-11-30/10015-luoshan-topology.json';
+ if(!v||v.countyFiles?.['10015']!==f||v.sha256!=='26c9e72211f715364647a69aa03cc4c2da87355efdfe09e6b8951496c79fff86'||v.renderSHA256ByCounty?.['10015']!==hualien2018CouncilReferenceHash)return pending;
+ return {status:'historical_reference',version:v.version,date:v.date,displayDate:v.displayDate,files:[f],source:v.source,sha256:hualien2018CouncilReferenceHash,attribution:v.attribution,exactElectionDayBoundary:false};
+}
+function hualien2018CouncilMatches(s,features){
+ const out=new Map();if(!checkedHualien2018CouncilReference(s))return out;
+ const byId=new Map();
+ for(const f of features)byId.set(f.id,byId.has(f.id)?null:f);
+ for(const u of s.units){
+  const x=byId.get(s.historicalReferenceScope.unitCodes[u.id]);
+  if(x&&x.county===s.county&&x.townId===u.townCode&&x.nameOfficial===u.nameOfficial&&x.d)out.set(u.id,x);
+ }
+ return out;
+}
+
+const kinmen2018CouncilReferenceHash='45938fc43629d8127e35e98ad85e06b70cfe6e5e93a9511b248a638042440c30';
+function checkedKinmen2018CouncilReference(s){
+ const a=s?.historicalReferenceScope,m=a?.unitCodes, ballot=s?.ballot;
+ return s?.year===2018&&s.electionDate==='2018-11-24'&&s.nature==='regular'&&s.countyCode==='09020'&&s.county==='金门县'&&s.mapRenderable===false&&
+  (s.office==='council'&&ballot==='regional'&&a?.version==='atlas-10711-kinmen-council-township-corroborated'||s.office==='township'&&ballot==='regional'&&a?.version==='atlas-10711-kinmen-council-township-corroborated')&&a.date==='2018-11-30'&&m&&!Array.isArray(m)&&Object.keys(m).length===37&&
+  new Set(Object.values(m)).size===37&&s.units?.length===37&&new Set(s.units.map(u=>u.id)).size===37&&s.units.every(u=>
+   u.unitType==='village'&&u.county===s.county&&u.countyCode===s.countyCode&&/^09020[0-9]{7}$/.test(u.sourceCode)&&
+   (m[u.id]===u.sourceCode.slice(0,8)+u.sourceCode.slice(-3)&&m[u.id].startsWith(u.townCode)));
+}
+function kinmen2018CouncilPlan(registry,s){
+ const pending={status:'boundary_pending',version:null,date:null,files:[]};
+ if(!checkedKinmen2018CouncilReference(s))return pending;
+ // The 11/30 cut is later than voting. The Kinmen reference match does not certify the election-day boundary.
+ const a=s.historicalReferenceScope,v=registry.versions?.find(x=>x.version===a.version&&x.date===a.date&&x.available===true&&x.status==='historical_reference'&&x.exactElectionDayBoundary===false);
+ const f='assets/village-history/2018-11-30/09020.json';
+ if(!v||v.countyFiles?.['09020']!==f||v.sha256!=='3805d3013f854cd760f6423584cf642552bdd7ea95a2aab5a37ea75b9d0b0a5a'||v.renderSHA256ByCounty?.['09020']!==kinmen2018CouncilReferenceHash)return pending;
+ return {status:'historical_reference',version:v.version,date:v.date,displayDate:v.displayDate,files:[f],source:v.source,sha256:kinmen2018CouncilReferenceHash,attribution:v.attribution,exactElectionDayBoundary:false};
+}
+function kinmen2018CouncilMatches(s,features){
+ const out=new Map();if(!checkedKinmen2018CouncilReference(s))return out;
+ const byId=new Map();
+ for(const f of features)byId.set(f.id,byId.has(f.id)?null:f);
+ for(const u of s.units){
+  const x=byId.get(s.historicalReferenceScope.unitCodes[u.id]);
+  if(x&&x.county===s.county&&x.townId===u.townCode&&x.nameOfficial===u.nameOfficial&&x.d)out.set(u.id,x);
+ }
+ return out;
+}
+
 const mayor2018Counts=Object.freeze({"09007":[9,1],"09020":[37,37],"10004":[192,192],"10005":[275,275],"10007":[589,586],"10008":[262,260],"10009":[391,375],"10010":[357,356],"10013":[463,461],"10014":[147,146],"10015":[176,175],"10017":[157,157],"10018":[122,120],"63000":[456,454],"65000":[1032,1027],"66000":[625,624],"67000":[649,646]});
 const mayor2018Version='atlas-10711-mayor-corroborated';
 function checkedMayor2018Reference(s){
@@ -626,6 +684,8 @@ function four2018Matches(s,features){
 }
 
 function shardGeometrySelection(registry,s){
+ if(s?.historicalReferenceScope?.version==='atlas-10711-kinmen-council-township-corroborated')return kinmen2018CouncilPlan(registry,s);
+ if(s?.historicalReferenceScope?.version==='atlas-10711-hualien-luoshan-topology')return hualien2018CouncilPlan(registry,s);
  if(s?.historicalReferenceScope?.version==='atlas-10711-hsinchu-township-adjudicated')return hsinchu2018CouncilPlan(registry,s);
  if([four2018MayorVersion,penghu2018LocalVersion].includes(s?.historicalReferenceScope?.version))return four2018Plan(registry,s);
  if(s?.historicalReferenceScope)return s.year===2016?party2016Plan(registry,s):s.year===2018?(s.countyCode==='10002'?yilan2018Plan(registry,s):s.office==='council'?(s.countyCode==='10004'?hsinchu2018CouncilPlan(registry,s):city2018CouncilPlan(registry,s)):mayor2018Plan(registry,s)):s.year===2022?council2022FirstPlan(registry,s):central2020Plan(registry,s);
@@ -676,6 +736,8 @@ const canonicalCouncilReferenceAdds=Object.freeze({"10002-plains":{"2026-11-28:c
 // Both villages are documented in the same final vote and station-scope originals; map reference only.
 const taitungVillageScopeAdds=Object.freeze({"10014-plains":{"2026-11-28:council:10014:08:卑南鄉:美農村":["10014040007","美农村"],"2026-11-28:council:10014:11:東河鄉:北源村":["10014070001","北源村"]},"10014-mountain":{"2026-11-28:council:10014:12:卑南鄉:美農村":["10014040007","美农村"],"2026-11-28:council:10014:12:東河鄉:北源村":["10014070001","北源村"]}});
 function shardReferenceMatches(s,features){
+ if(s?.historicalReferenceScope?.version==='atlas-10711-kinmen-council-township-corroborated')return kinmen2018CouncilMatches(s,features);
+ if(s?.historicalReferenceScope?.version==='atlas-10711-hualien-luoshan-topology')return hualien2018CouncilMatches(s,features);
  if(s?.historicalReferenceScope?.version==='atlas-10711-hsinchu-township-adjudicated')return hsinchu2018CouncilMatches(s,features);
  if([four2018MayorVersion,penghu2018LocalVersion].includes(s?.historicalReferenceScope?.version))return four2018Matches(s,features);
  if(s?.historicalReferenceScope)return s.year===2016?party2016Matches(s,features):s.year===2018?(s.countyCode==='10002'?yilan2018Matches(s,features):s.office==='council'?(s.countyCode==='10004'?hsinchu2018CouncilMatches(s,features):city2018CouncilMatches(s,features)):mayor2018Matches(s,features)):s.year===2022?council2022FirstMatches(s,features):central2020Matches(s,features);
