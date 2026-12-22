@@ -125,6 +125,12 @@ function reconcile(s){
 
 
 
+ if(s.coverageScope==='matsu2002_official_station_scope_corrected'){
+  try{
+   const result=require('./lienchiang-2002-village-audit.cjs').audit(k=>read(k,p=>JSON.parse(fs.readFileSync(p))),s,read('assets/history-local-2002.json',p=>JSON.parse(fs.readFileSync(p))));
+   return {checks:checks+result.checks,issues:[...issues,...result.issues]};
+  }catch(e){return {checks,issues:[...issues,{scope:s.county,field:'matsu2002_scope',state:'conflict',reason:e.message}]};}
+ }
  if(s.year===2012&&s.electionDate==='2012-01-14'&&['president','legislative'].includes(s.office)){
   const proof=read('reports/research-handoffs/20261222-2012-national/scope-index.json.gz',p=>JSON.parse(zlib.gunzipSync(fs.readFileSync(p))))[s.office+'-'+s.ballot+'-'+s.countyCode];
   if(!proof||s.units.length!==Object.keys(proof).length)return {checks,issues:[...issues,{scope:s.county,field:'2012_scope',state:'conflict'}]};

@@ -25,7 +25,7 @@ test('Pre-split footprints use only checked source geometries and reconciled his
   totals[s.countyCode]=(totals[s.countyCode]||0)+spec.links.length;
   assert.equal(JSON.stringify(s),old);
  }
- assert.deepEqual(totals,{'10003':693,'10018':471,'10019':248,'10021':20,'09007':11,'10017':288,'10005':9});
+ assert.deepEqual(totals,{'10003':693,'10018':471,'10019':248,'10021':20,'09007':10,'10017':288,'10005':9});
  assert.ok(partial>0);
 });
 test('Reject wrong date, changed member, duplicate claim and absent shape',()=>{
@@ -45,7 +45,7 @@ test('Generated audit records reconstructed singles and unsplit groups without u
   assert.deepEqual(gm.sort(),spec.links.filter(x=>x[6]!=='village').map(x=>x[0]).sort());
   assert.equal(c.towns.reduce((n,t)=>n+t.exactBoundaryCount,0),0);singles+=sm;combined+=gm.length;
  }
- assert.deepEqual([cases,singles,combined],[43,1481,11]);
+ assert.deepEqual([cases,singles,combined],[42,1481,10]);
  for(const d of audit.datasets.filter(x=>/^202[04]-legislative-(plains|mountain)$/.test(x.dataset))){
   const c=d.counties.find(x=>x.countyCode==='10020');assert.equal(c.towns.reduce((n,t)=>n+t.referenceMatched,0),0);
   assert.equal(c.towns.flatMap(t=>t.combinedReferenceUnits||[]).length,2);

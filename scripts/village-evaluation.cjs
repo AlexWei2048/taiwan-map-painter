@@ -174,7 +174,7 @@ function publish(read,save,report,tasks,recorded,summary){
   }
  }
  for(const r of recorded.filter(r=>[2002,2005].includes(r.year)&&r.office==='township'&&r.ballot==='regional')){
-  const s=read(r.file);if(s.coverageScope!=='early_township_official_checked_towns')throw Error('早期乡镇市长村里来源范围错误');
+  const s=read(r.file);if(s.coverageScope!=='early_township_official_checked_towns'&&!(s.coverageScope==='matsu2002_official_station_scope_corrected'&&s.year===2002&&s.countyCode==='09007'&&s.electionDate==='2002-01-26'&&reconcile(s).checks===179&&reconcile(s).issues.length===0))throw Error('早期乡镇市长村里来源范围错误');
   if(s.coverage.status==='partial'){
    r.state='partial';r.status.votes=r.status.statistics='partial_verified';
    for(const town of s.coverage.remainingTowns)tasks.push({id:'village:'+r.id+':remaining-town:'+town,year:r.year,office:r.office,ballot:r.ballot,county:r.county,town,state:'pending',fields:['remaining_village_returns','remaining_village_statistics','conflict_review','boundary','mapping'],dataFile:r.file});
