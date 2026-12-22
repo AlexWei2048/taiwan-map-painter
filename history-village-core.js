@@ -8,11 +8,13 @@ function validate(s){
  for(const u of s.units){if(!u.id||units.has(u.id))e.push('重复或空统计单元');units.add(u.id);if(u.countyCode!==s.countyCode||!u.townCode||!u.name||!['village','combined','unresolved'].includes(u.unitType))e.push('统计单元范围无效');
   const p=u.statistics||{},vs=u.votes||[],seen=new Set();for(const [c,v] of vs){if(!ids.has(c)||seen.has(c)||!integer(v))e.push('候选人票格无效');seen.add(c)}
   const fields=['registered_voters','ballots_cast','valid_votes','invalid_votes'],missing=fields.filter(k=>p[k]===null);
-  const partial=s.year===1992&&s.electionDate==='1992-12-19'&&s.office==='legislative'&&s.ballot==='regional'&&s.nature==='regular'&&s.coverageScope==='legislative1992_tv_nccu_checked_towns'&&u.statisticsCoverage==='partial_original';
-  if(partial){
+  const partial92=s.year===1992&&s.electionDate==='1992-12-19'&&s.office==='legislative'&&s.ballot==='regional'&&s.nature==='regular'&&s.coverageScope==='legislative1992_tv_nccu_checked_towns'&&u.statisticsCoverage==='partial_original';
+  const partial98=s.year===1998&&s.electionDate==='1998-01-24'&&s.office==='council'&&['regional','plains','mountain'].includes(s.ballot)&&s.nature==='regular'&&s.coverageScope==='council1998_nccu_checked_towns'&&u.statisticsCoverage==='partial_original';
+  if(partial92||partial98){
    const roster=s.candidates.filter(c=>c.contestId===u.contestId).map(c=>c.id);
-   if(!u.contestId||!roster.length||seen.size!==roster.length||roster.some(id=>!seen.has(id))||!missing.length||u.originalMissingStatisticsAsPrinted!=='--'||JSON.stringify(u.missingStatisticsFields)!==JSON.stringify(missing)||!integer(p.valid_votes)||fields.some(k=>p[k]!==null&&!integer(p[k]))||
-    (integer(p.ballots_cast)&&p.ballots_cast<p.valid_votes)||(integer(p.invalid_votes)&&integer(p.ballots_cast)&&p.valid_votes+p.invalid_votes!==p.ballots_cast)||(integer(p.registered_voters)&&((integer(p.ballots_cast)&&p.ballots_cast>p.registered_voters)||p.valid_votes+(integer(p.invalid_votes)?p.invalid_votes:0)>p.registered_voters))||vs.reduce((a,r)=>a+r[1],0)!==p.valid_votes)e.push('部分原印投票统计或候选票不闭合');
+   const voteSum=vs.reduce((a,r)=>a+r[1],0),valid=integer(p.valid_votes)?p.valid_votes:partial98&&p.valid_votes===null&&voteSum===0?0:null;
+   if(!u.contestId||!roster.length||seen.size!==roster.length||roster.some(id=>!seen.has(id))||!missing.length||u.originalMissingStatisticsAsPrinted!=='--'||JSON.stringify(u.missingStatisticsFields)!==JSON.stringify(missing)||valid===null||fields.some(k=>p[k]!==null&&!integer(p[k]))||
+    (integer(p.ballots_cast)&&p.ballots_cast<valid)||(integer(p.invalid_votes)&&integer(p.ballots_cast)&&valid+p.invalid_votes!==p.ballots_cast)||(integer(p.registered_voters)&&((integer(p.ballots_cast)&&p.ballots_cast>p.registered_voters)||valid+(integer(p.invalid_votes)?p.invalid_votes:0)>p.registered_voters))||voteSum!==valid)e.push('部分原印投票统计或候选票不闭合');
   }else if(u.statisticsCoverage==='partial_original'||!fields.every(k=>integer(p[k]))||p.valid_votes+p.invalid_votes!==p.ballots_cast||p.ballots_cast>p.registered_voters||vs.reduce((a,r)=>a+r[1],0)!==p.valid_votes)e.push('票数与投票统计不闭合');
  }return [...new Set(e)];
 }
@@ -24,17 +26,17 @@ function result(u,candidates,{basis='candidate',candidate='',party=''}={}){
  const ranked=basis==='party'?parties:rows;
  const leaders=u.statistics.valid_votes>0?ranked.filter(r=>r.votes===ranked[0]?.votes):[];
  const chosen=candidate?rows.find(r=>r.id===candidate):party?parties.find(r=>r.party===party):leaders[0];
- return{unit:u,rows,parties,leaders,chosen,status:u.statistics.registered_voters===0?'ineligible':u.statistics.valid_votes===0?'zero-votes':leaders.length>1?'tie':'record',turnout:integer(u.statistics.ballots_cast)&&u.statistics.registered_voters>0?100*u.statistics.ballots_cast/u.statistics.registered_voters:null,validRate:u.statistics.ballots_cast>0?100*u.statistics.valid_votes/u.statistics.ballots_cast:null};
+ return{unit:u,rows,parties,leaders,chosen,status:u.statistics.registered_voters===0?'ineligible':u.statistics.valid_votes===0?'zero-votes':u.statisticsCoverage==='partial_original'&&u.statistics.valid_votes===null&&u.votes.every(([,v])=>v===0)?'zero-candidate-votes':leaders.length>1?'tie':'record',turnout:integer(u.statistics.ballots_cast)&&u.statistics.registered_voters>0?100*u.statistics.ballots_cast/u.statistics.registered_voters:null,validRate:integer(u.statistics.valid_votes)&&u.statistics.ballots_cast>0?100*u.statistics.valid_votes/u.statistics.ballots_cast:null};
 }
 function summary(results,basis='party'){
- const stats={registered_voters:0,ballots_cast:0,valid_votes:0,invalid_votes:0},leading=new Map(),votes=new Map();let valid=0,ties=0,zero=0,ineligible=0,villages=0,combined=0,unresolved=0;
+ const stats={registered_voters:0,ballots_cast:0,valid_votes:0,invalid_votes:0},leading=new Map(),votes=new Map();let valid=0,ties=0,zero=0,unknownZero=0,ineligible=0,villages=0,combined=0,unresolved=0;
  for(const r of results){for(const k of Object.keys(stats))stats[k]=stats[k]===null||!integer(r.unit.statistics[k])?null:stats[k]+r.unit.statistics[k];r.unit.unitType==='village'?villages++:r.unit.unitType==='combined'?combined++:unresolved++;
   for(const p of r.parties)votes.set(p.party,(votes.get(p.party)||0)+p.votes);
-  if(r.status==='ineligible'){ineligible++;continue}if(r.status==='zero-votes'){zero++;continue}valid++;
+  if(r.status==='ineligible'){ineligible++;continue}if(r.status==='zero-votes'){zero++;continue}if(r.status==='zero-candidate-votes'){unknownZero++;continue}valid++;
   const ps=r.parties,top=ps.filter(p=>p.votes===ps[0]?.votes);if(top.length!==1){ties++;continue}
   leading.set(top[0].party,(leading.get(top[0].party)||0)+1);
  }
- return{...stats,total:results.length,villages,combined,unresolved,valid,ties,zero,ineligible,parties:[...votes].map(([party,n])=>({party,votes:n,share:stats.valid_votes?n/stats.valid_votes*100:null,leading:leading.get(party)||0,leadingShare:valid?(leading.get(party)||0)/valid*100:null})).sort((a,b)=>b.votes-a.votes)};
+ return{...stats,total:results.length,villages,combined,unresolved,valid,ties,zero,...(unknownZero?{unknownZero}:{}),ineligible,parties:[...votes].map(([party,n])=>({party,votes:n,share:stats.valid_votes?n/stats.valid_votes*100:null,leading:leading.get(party)||0,leadingShare:valid?(leading.get(party)||0)/valid*100:null})).sort((a,b)=>b.votes-a.votes)};
 }
 // A reference display match is NOT evidence of historical identity or comparability.
 function referenceName(name){return name.replaceAll('[塭]','塭').replaceAll('[磘]','磘').replaceAll('[獇]','獇')}
@@ -1489,6 +1491,24 @@ function provincial1994Matches(s,features){
  for(const u of s.units){const x=byId.get(s.historicalReferenceScope.unitCodes[u.id]);if(u.unitType==='village'&&x&&x.id===u.historicalHouseholdVillageCode&&x.county===s.county&&x.townId===u.townCode&&x.townOfficial===u.townOfficial&&x.nameOfficial===u.nameOfficial&&x.d)out.set(u.id,x);}
  return out;
 }
+const council1998Pins=Object.freeze({"versionHash":"81bc9fc8e749f88562b59827b8ffa3e24ec7b693bda1879501d7c1c16b084edb","ballots":{"regional":{"09007":{"county":"连江县","rows":8,"n":0,"file":null,"hash":null},"09020":{"county":"金门县","rows":35,"n":35,"file":"assets/village-history/2011-01-01/09020-2008-reference.json","hash":"8dfe69eb03c4d86060717c00615641526b6306e5ec474917c5d7cede9dcb2c86"},"10001":{"county":"台北县","rows":941,"n":92,"file":"assets/village-history/2011-01-01/10001-2008-reference.json","hash":"32bba1b41289e6cf487c7f77a3d94430dee4cef9c9d99c6e3cc83636afec7dee"},"10002":{"county":"宜兰县","rows":235,"n":174,"file":"assets/village-history/2011-01-01/10002-2008-reference.json","hash":"2d879ad73b68745d0598abbe128d791334f1d7d390d5ee62bbf21aa0c2c83224"},"10003":{"county":"桃园县","rows":313,"n":0,"file":null,"hash":null},"10004":{"county":"新竹县","rows":175,"n":80,"file":"assets/village-history/2011-01-01/10004-2008-reference.json","hash":"70e7b44e285f811e030eb388d9068d14dd9e6ad5466304c039b1dd029682e9ae"},"10005":{"county":"苗栗县","rows":259,"n":105,"file":"assets/village-history/2011-01-01/10005-2008-reference.json","hash":"fa6eb36c0930842d77fd62ff0798d38be8aae046ad5122fe8e141a69f1accadf"},"10006":{"county":"台中县","rows":372,"n":167,"file":"assets/village-history/2011-01-01/10006-2008-reference.json","hash":"f433e5f3f97dd81cb4d5620058c083060666a1a1d37c1277bd6afdca42535e77"},"10007":{"county":"彰化县","rows":430,"n":202,"file":"assets/village-history/2011-01-01/10007-2008-reference.json","hash":"763c58be49f17f7d110d86a578d30fd8ccbe9e2d4a84b17b4f8c1c2350384c4b"},"10008":{"county":"南投县","rows":259,"n":168,"file":"assets/village-history/2011-01-01/10008-2008-reference.json","hash":"3a734b72d8f24e78720c71a22adabb8bc62ec0ccdaa7a2ed4f95500886a1b763"},"10009":{"county":"云林县","rows":384,"n":180,"file":"assets/village-history/2011-01-01/10009-2008-reference.json","hash":"b9ae2f26489cb4a9f5d51b5c963deee5491a28a733f6129a5a57c9ad2bfcc92b"},"10010":{"county":"嘉义县","rows":334,"n":200,"file":"assets/village-history/2011-01-01/10010-2008-reference.json","hash":"0e198f1805efc5862492c0d01d72418d095a2d31541cfbe85135480cc6431bd9"},"10011":{"county":"台南县","rows":529,"n":265,"file":"assets/village-history/2011-01-01/10011-2008-reference.json","hash":"b4af59af254921d523ee7bbf11985df0325a69314a6598736309c55dd4aeaec9"},"10012":{"county":"高雄县","rows":415,"n":155,"file":"assets/village-history/2011-01-01/10012-2008-reference.json","hash":"80a7c21996d41c98b7929c2189174c8ec625e8a711c6c260ddf3d5d1bd1eb15c"},"10013":{"county":"屏东县","rows":453,"n":256,"file":"assets/village-history/2011-01-01/10013-2008-reference.json","hash":"954f56d7cf94bf2d061428ff15a844970571b08ce94b1d424c3f0ff4117de35d"},"10014":{"county":"台东县","rows":147,"n":125,"file":"assets/village-history/2011-01-01/10014-2008-reference.json","hash":"f865b6db56a7b1c2f57d45fb378a30d02abc5373781ade9ebbff1d99205def54"},"10015":{"county":"花莲县","rows":171,"n":115,"file":"assets/village-history/2011-01-01/10015-2008-reference.json","hash":"787d853ebf73f9932b911751d2b67ecd0a7408213cb93e831c44bf625d1a48d5"},"10016":{"county":"澎湖县","rows":97,"n":41,"file":"assets/village-history/2011-01-01/10016-2008-reference.json","hash":"58755c157ca9192c3ee83743ce10ddc7f3e0a0098a5890fd63c7adf0514ebf15"},"10017":{"county":"基隆市","rows":144,"n":0,"file":null,"hash":null},"10018":{"county":"新竹市","rows":115,"n":0,"file":null,"hash":null},"10019":{"county":"台中市","rows":196,"n":0,"file":null,"hash":null},"10020":{"county":"嘉义市","rows":110,"n":0,"file":null,"hash":null},"10021":{"county":"台南市","rows":252,"n":0,"file":null,"hash":null}},"plains":{"10001":{"county":"台北县","rows":941,"n":92,"file":"assets/village-history/2011-01-01/10001-2008-reference.json","hash":"32bba1b41289e6cf487c7f77a3d94430dee4cef9c9d99c6e3cc83636afec7dee"},"10003":{"county":"桃园县","rows":369,"n":0,"file":null,"hash":null},"10005":{"county":"苗栗县","rows":132,"n":0,"file":"assets/village-history/2011-01-01/10005-2008-reference.json","hash":"fa6eb36c0930842d77fd62ff0798d38be8aae046ad5122fe8e141a69f1accadf"},"10006":{"county":"台中县","rows":372,"n":167,"file":"assets/village-history/2011-01-01/10006-2008-reference.json","hash":"f433e5f3f97dd81cb4d5620058c083060666a1a1d37c1277bd6afdca42535e77"},"10012":{"county":"高雄县","rows":415,"n":155,"file":"assets/village-history/2011-01-01/10012-2008-reference.json","hash":"80a7c21996d41c98b7929c2189174c8ec625e8a711c6c260ddf3d5d1bd1eb15c"},"10013":{"county":"屏东县","rows":453,"n":256,"file":"assets/village-history/2011-01-01/10013-2008-reference.json","hash":"954f56d7cf94bf2d061428ff15a844970571b08ce94b1d424c3f0ff4117de35d"},"10014":{"county":"台东县","rows":147,"n":125,"file":"assets/village-history/2011-01-01/10014-2008-reference.json","hash":"f865b6db56a7b1c2f57d45fb378a30d02abc5373781ade9ebbff1d99205def54"},"10015":{"county":"花莲县","rows":165,"n":109,"file":"assets/village-history/2011-01-01/10015-2008-reference.json","hash":"787d853ebf73f9932b911751d2b67ecd0a7408213cb93e831c44bf625d1a48d5"},"10017":{"county":"基隆市","rows":144,"n":0,"file":null,"hash":null}},"mountain":{"10001":{"county":"台北县","rows":941,"n":92,"file":"assets/village-history/2011-01-01/10001-2008-reference.json","hash":"32bba1b41289e6cf487c7f77a3d94430dee4cef9c9d99c6e3cc83636afec7dee"},"10002":{"county":"宜兰县","rows":235,"n":174,"file":"assets/village-history/2011-01-01/10002-2008-reference.json","hash":"2d879ad73b68745d0598abbe128d791334f1d7d390d5ee62bbf21aa0c2c83224"},"10003":{"county":"桃园县","rows":369,"n":0,"file":null,"hash":null},"10004":{"county":"新竹县","rows":56,"n":22,"file":"assets/village-history/2011-01-01/10004-2008-reference.json","hash":"70e7b44e285f811e030eb388d9068d14dd9e6ad5466304c039b1dd029682e9ae"},"10005":{"county":"苗栗县","rows":145,"n":8,"file":"assets/village-history/2011-01-01/10005-2008-reference.json","hash":"fa6eb36c0930842d77fd62ff0798d38be8aae046ad5122fe8e141a69f1accadf"},"10006":{"county":"台中县","rows":372,"n":167,"file":"assets/village-history/2011-01-01/10006-2008-reference.json","hash":"f433e5f3f97dd81cb4d5620058c083060666a1a1d37c1277bd6afdca42535e77"},"10008":{"county":"南投县","rows":139,"n":112,"file":"assets/village-history/2011-01-01/10008-2008-reference.json","hash":"3a734b72d8f24e78720c71a22adabb8bc62ec0ccdaa7a2ed4f95500886a1b763"},"10010":{"county":"嘉义县","rows":357,"n":223,"file":"assets/village-history/2011-01-01/10010-2008-reference.json","hash":"0e198f1805efc5862492c0d01d72418d095a2d31541cfbe85135480cc6431bd9"},"10012":{"county":"高雄县","rows":415,"n":155,"file":"assets/village-history/2011-01-01/10012-2008-reference.json","hash":"80a7c21996d41c98b7929c2189174c8ec625e8a711c6c260ddf3d5d1bd1eb15c"},"10013":{"county":"屏东县","rows":453,"n":256,"file":"assets/village-history/2011-01-01/10013-2008-reference.json","hash":"954f56d7cf94bf2d061428ff15a844970571b08ce94b1d424c3f0ff4117de35d"},"10014":{"county":"台东县","rows":147,"n":125,"file":"assets/village-history/2011-01-01/10014-2008-reference.json","hash":"f865b6db56a7b1c2f57d45fb378a30d02abc5373781ade9ebbff1d99205def54"},"10015":{"county":"花莲县","rows":171,"n":115,"file":"assets/village-history/2011-01-01/10015-2008-reference.json","hash":"787d853ebf73f9932b911751d2b67ecd0a7408213cb93e831c44bf625d1a48d5"}}}});
+function checkedCouncil1998(s){
+ const p=council1998Pins.ballots[s?.ballot]?.[s?.countyCode],a=s?.historicalReferenceScope,m=a?.unitCodes;
+ if(!p||s.year!==1998||s.electionDate!=='1998-01-24'||s.office!=='council'||!['regional','plains','mountain'].includes(s.ballot)||s.nature!=='regular'||s.county!==p.county||s.coverageScope!=='council1998_nccu_checked_towns'||s.mapRenderable!==false||a?.version!=='atlas-segis-201101-1998-county-council-corroborated'||a.date!=='2011-01-01'||!m||s.units.length!==p.rows||Object.keys(m).length!==p.n||new Set(Object.values(m)).size!==p.n)return false;
+ return s.units.every(u=>u.county===s.county&&u.countyCode===s.countyCode&&u.sourceCode===null&&(!Object.hasOwn(m,u.id)||u.unitType==='village'&&u.historicalHouseholdVillageCode===m[u.id]&&m[u.id].startsWith(u.townCode)));
+}
+function council1998Plan(registry,s){
+ const pending={status:'boundary_pending',version:null,date:null,files:[]};if(!checkedCouncil1998(s)||!Object.keys(s.historicalReferenceScope.unitCodes).length)return pending;
+ const c=council1998Pins.ballots[s.ballot][s.countyCode],a=s.historicalReferenceScope,v=registry.versions?.find(q=>q.version===a.version&&q.date===a.date&&q.available===true&&q.status==='historical_reference'&&q.exactElectionDayBoundary===false);
+ if(!v||v.sha256!==council1998Pins.versionHash||v.countyFiles?.[s.countyCode]!==c.file||v.renderSHA256ByCounty?.[s.countyCode]!==c.hash)return pending;
+ return {status:'historical_reference',version:v.version,date:v.date,displayDate:v.displayDate,files:[c.file],source:v.source,sha256:c.hash,attribution:v.attribution,exactElectionDayBoundary:false};
+}
+function council1998Matches(s,features){
+ const out=new Map();if(!checkedCouncil1998(s))return out;
+ const byId=new Map();for(const f of features)byId.set(f.id,byId.has(f.id)?null:f);
+ for(const u of s.units){const x=byId.get(s.historicalReferenceScope.unitCodes[u.id]);if(u.unitType==='village'&&x&&x.id===u.historicalHouseholdVillageCode&&x.county===s.county&&x.townId===u.townCode&&x.townOfficial===u.townOfficial&&x.nameOfficial===u.nameOfficial&&x.d)out.set(u.id,x);}
+ return out;
+}
 const legislative1992Pins=Object.freeze({"versionHash":"05464f10df46dd95bd6fd418b8298e989a8b284991040960ddb08f84cb32cde9","counties":{"10001":{"county":"台北县","rows":722,"n":72,"file":"assets/village-history/2011-01-01/10001-2008-reference.json","hash":"32bba1b41289e6cf487c7f77a3d94430dee4cef9c9d99c6e3cc83636afec7dee"},"10002":{"county":"宜兰县","rows":235,"n":174,"file":"assets/village-history/2011-01-01/10002-2008-reference.json","hash":"2d879ad73b68745d0598abbe128d791334f1d7d390d5ee62bbf21aa0c2c83224"},"10003":{"county":"桃园县","rows":309,"n":0,"file":null,"hash":null},"10004":{"county":"新竹县","rows":166,"n":80,"file":"assets/village-history/2011-01-01/10004-2008-reference.json","hash":"70e7b44e285f811e030eb388d9068d14dd9e6ad5466304c039b1dd029682e9ae"},"10005":{"county":"苗栗县","rows":234,"n":105,"file":"assets/village-history/2011-01-01/10005-2008-reference.json","hash":"fa6eb36c0930842d77fd62ff0798d38be8aae046ad5122fe8e141a69f1accadf"},"10006":{"county":"台中县","rows":371,"n":167,"file":"assets/village-history/2011-01-01/10006-2008-reference.json","hash":"f433e5f3f97dd81cb4d5620058c083060666a1a1d37c1277bd6afdca42535e77"},"10007":{"county":"彰化县","rows":504,"n":275,"file":"assets/village-history/2011-01-01/10007-2008-reference.json","hash":"763c58be49f17f7d110d86a578d30fd8ccbe9e2d4a84b17b4f8c1c2350384c4b"},"10008":{"county":"南投县","rows":256,"n":122,"file":"assets/village-history/2011-01-01/10008-2008-reference.json","hash":"3a734b72d8f24e78720c71a22adabb8bc62ec0ccdaa7a2ed4f95500886a1b763"},"10009":{"county":"云林县","rows":384,"n":170,"file":"assets/village-history/2011-01-01/10009-2008-reference.json","hash":"b9ae2f26489cb4a9f5d51b5c963deee5491a28a733f6129a5a57c9ad2bfcc92b"},"10010":{"county":"嘉义县","rows":354,"n":211,"file":"assets/village-history/2011-01-01/10010-2008-reference.json","hash":"0e198f1805efc5862492c0d01d72418d095a2d31541cfbe85135480cc6431bd9"},"10011":{"county":"台南县","rows":448,"n":254,"file":"assets/village-history/2011-01-01/10011-2008-reference.json","hash":"b4af59af254921d523ee7bbf11985df0325a69314a6598736309c55dd4aeaec9"},"10012":{"county":"高雄县","rows":412,"n":140,"file":"assets/village-history/2011-01-01/10012-2008-reference.json","hash":"80a7c21996d41c98b7929c2189174c8ec625e8a711c6c260ddf3d5d1bd1eb15c"},"10013":{"county":"屏东县","rows":441,"n":246,"file":"assets/village-history/2011-01-01/10013-2008-reference.json","hash":"954f56d7cf94bf2d061428ff15a844970571b08ce94b1d424c3f0ff4117de35d"},"10014":{"county":"台东县","rows":147,"n":72,"file":"assets/village-history/2011-01-01/10014-2008-reference.json","hash":"f865b6db56a7b1c2f57d45fb378a30d02abc5373781ade9ebbff1d99205def54"},"10015":{"county":"花莲县","rows":171,"n":115,"file":"assets/village-history/2011-01-01/10015-2008-reference.json","hash":"787d853ebf73f9932b911751d2b67ecd0a7408213cb93e831c44bf625d1a48d5"},"10016":{"county":"澎湖县","rows":97,"n":41,"file":"assets/village-history/2011-01-01/10016-2008-reference.json","hash":"58755c157ca9192c3ee83743ce10ddc7f3e0a0098a5890fd63c7adf0514ebf15"},"10017":{"county":"基隆市","rows":144,"n":29,"file":"assets/village-history/2011-01-01/10017-2008-reference.json","hash":"cf27b5eae48c242ab924c4d0c7198e349e70780c526935b77dbc454b4c801eec"},"10018":{"county":"新竹市","rows":110,"n":0,"file":null,"hash":null},"10019":{"county":"台中市","rows":176,"n":0,"file":null,"hash":null},"10020":{"county":"嘉义市","rows":109,"n":0,"file":null,"hash":null},"10021":{"county":"台南市","rows":249,"n":0,"file":null,"hash":null},"63000":{"county":"台北市","rows":350,"n":31,"file":"assets/village-history/2011-01-01/63000-2008-reference.json","hash":"9259b40a6a411d3fc78a8014b5392a14129dc54d7b85ed41830e3ce2e11b7395"},"64000":{"county":"高雄市","rows":466,"n":230,"file":"assets/village-history/2011-01-01/64000-2008-reference.json","hash":"9c7a54fe17a128e38f2f428518f9297fc158ffd0259e664d68bf892e531e7f0d"}}});
 function checkedLegislative1992(s){
  const p=legislative1992Pins.counties[s?.countyCode],a=s?.historicalReferenceScope,m=a?.unitCodes;
@@ -1566,6 +1586,7 @@ function shardGeometrySelection(registry,s){
  if(s?.coverageScope==='assembly1996_nccu_checked_towns')return assembly1996Plan(registry,s);
  if(s?.coverageScope==='early_city_mayor_official_checked_towns')return earlyCityMayorPlan(registry,s);
  if(s?.coverageScope==='legislative1992_tv_nccu_checked_towns')return legislative1992Plan(registry,s);
+ if(s?.coverageScope==='council1998_nccu_checked_towns')return council1998Plan(registry,s);
  if(s?.coverageScope==='provincial1994_nccu_checked_towns')return provincial1994Plan(registry,s);
  if(s?.coverageScope==='governor1994_nccu_checked_towns')return governor1994Plan(registry,s);
  if(s?.coverageScope==='early_township_official_checked_towns')return earlyTownshipPlan(registry,s);
@@ -1656,6 +1677,7 @@ function shardReferenceMatches(s,features){
  if(s?.coverageScope==='assembly1996_nccu_checked_towns')return assembly1996Matches(s,features);
  if(s?.coverageScope==='early_city_mayor_official_checked_towns')return earlyCityMayorMatches(s,features);
  if(s?.coverageScope==='legislative1992_tv_nccu_checked_towns')return legislative1992Matches(s,features);
+ if(s?.coverageScope==='council1998_nccu_checked_towns')return council1998Matches(s,features);
  if(s?.coverageScope==='provincial1994_nccu_checked_towns')return provincial1994Matches(s,features);
  if(s?.coverageScope==='governor1994_nccu_checked_towns')return governor1994Matches(s,features);
  if(s?.coverageScope==='early_township_official_checked_towns')return earlyTownshipMatches(s,features);
@@ -1715,7 +1737,37 @@ function shardReferenceMatches(s,features){
  for(const [id,g] of matches)if(claims.get(g.id)>1)matches.delete(id);
  return matches;
 }
-function shardCombinedReferences(s,features){if(s?.historicalReferenceScope?.version==='atlas-10711-final-four-corroborated')return matsu2018Combined(s,features);if(s?.historicalReferenceScope)return new Map();features=usableVillageFeatures(s,features);return datedReferenceScope(s)?new Map():combinedReferences(datedDisplayUnits(s,features),features)}
+// The 2024 CEC files retain zero member rows alongside named aggregate
+// returns. Suppress only their duplicate geometry claims, never the rows.
+function combinedDisplayUnits(s,features){
+ const units=datedDisplayUnits(s,features);
+ if(s.year!==2024||s.electionDate!=='2024-01-13'||s.office!=='legislative'||!['plains','mountain'].includes(s.ballot))return units;
+ const omitted=new Set(),byCode=new Map(),byShape=new Map();
+ for(const u of units)byCode.set(u.sourceCode,byCode.has(u.sourceCode)?null:u);
+ for(const f of features)byShape.set(f.id,byShape.has(f.id)?null:f);
+ for(const group of units){
+  if(group.unitType!=='combined'||group.verification!=='source_and_parent_reconciled'||group.scopeReason)continue;
+  const names=group.name.split('、'),official=group.nameOfficial?.split('、'),codes=group.memberSourceCodes;
+  if(!codes||codes.length<2||codes.length!==names.length||official?.length!==codes.length||new Set(codes).size!==codes.length)continue;
+  const placeholders=[];
+  const valid=codes.every((code,i)=>{
+   if(!/^\d{8}0\d{3}$/.test(code)||!code.startsWith(group.townCode))return false;
+   const f=byShape.get(group.townCode+code.slice(-3));
+   if(!f||f.townId!==group.townCode||f.county!==s.county||f.name!==names[i]||f.nameOfficial!==official[i])return false;
+   if(!byCode.has(code))return true;
+   const u=byCode.get(code);
+   if(!u||u.unitType!=='unresolved'||u.scopeReason!=='single_line_also_in_merged_scope'||
+      u.verification!=='source_and_parent_reconciled'||u.townCode!==group.townCode||u.districtCode!==group.districtCode||
+      u.name!==names[i]||u.nameOfficial!==official[i]||u.memberSourceCodes?.length!==1||u.memberSourceCodes[0]!==code||
+      !['registered_voters','ballots_cast','valid_votes','invalid_votes'].every(k=>u.statistics?.[k]===0)||
+      !u.votes?.length||u.votes.some(([,v])=>v!==0))return false;
+   placeholders.push(u);return true;
+  });
+  if(valid)for(const u of placeholders)omitted.add(u);
+ }
+ return units.filter(u=>!omitted.has(u));
+}
+function shardCombinedReferences(s,features){if(s?.historicalReferenceScope?.version==='atlas-10711-final-four-corroborated')return matsu2018Combined(s,features);if(s?.historicalReferenceScope)return new Map();features=usableVillageFeatures(s,features);return datedReferenceScope(s)?new Map():combinedReferences(combinedDisplayUnits(s,features),features)}
 
 function geometryLabel(g){return !g||g.status==='boundary_pending'?'当届边界待核':g.status==='read_failure'?'图资读取失败（'+g.date+'）':g.status==='historical_reference'?'历史参考边界 '+(g.displayDate||g.date):'现行参考边界 '+g.date}
 function divisionChanges(registry,u){
@@ -1741,8 +1793,9 @@ function tieParties(r){
 function mapMetric(r,metric){
  const c=r.chosen,participation=metric==='turnout'||metric==='validRate',value=metric==='turnout'?r.turnout:metric==='validRate'?r.validRate:metric==='votes'?c?.votes:c?.share;
  if(r.status==='ineligible')return{status:'ineligible'};
- if(metric==='party')return r.status==='zero-votes'?{status:'zero-votes'}:{party:c?.party,ties:tieParties(r)};
+ if(metric==='party')return ['zero-votes','zero-candidate-votes'].includes(r.status)?{status:r.status}:{party:c?.party,ties:tieParties(r)};
  if(participation)return Number.isFinite(value)?{value,party:null}:{status:r.unit.statisticsCoverage==='partial_original'&&(metric==='turnout'?['registered_voters','ballots_cast']:['valid_votes','ballots_cast']).some(k=>r.unit.statistics[k]===null)?'missing-rate':'undefined-rate'};
+ if(r.status==='zero-candidate-votes')return{status:r.status};
  if(r.status==='zero-votes'&&metric==='share')return{status:'zero-votes'};
  if(Number.isFinite(value))return{value,party:c?.party};
  return{status:r.status==='zero-votes'?'zero-votes':'not-applicable'};
