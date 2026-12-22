@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "electionDate": "1989-12-02",
+  "county": "澎湖縣",
+  "source": "https://raw.githubusercontent.com/Kaz9487/tw-election-atlas/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012/villages/10016.json",
+  "sourceSHA256": "9aa044e921d540e4ad2b947a51b5f57c73af559fb47930ca8f53afe7c6aa7d0d",
+  "renderSHA256": "ece1e6993d5f35bc2796505885e9fde196949b9097be4d1e41aa573028bbcf74",
+  "referenceDate": "2011-01-01",
+  "exactElectionDayBoundary": false,
+  "license": "MOI Land Administration; Government Open Data License v1; translated TopoJSON by Kaz9487",
+  "memberCounts": [
+    33,
+    22,
+    15,
+    11,
+    9,
+    6
+  ],
+  "geometryChecks": {
+    "sourceVillageCount": 96,
+    "townCount": 6,
+    "allRawAndRenderedUnionsValid": true,
+    "materialOverlapPairs": 0
+  },
+  "adoptedDataPRs": [
+    569,
+    570,
+    571
+  ],
+  "formalFiles": {
+    "legislative": {
+      "path": "assets/historical-election-returns/1989-penghu-legislative-regional-partial.json",
+      "sha256": "a74752a312b4f4ac3bf1a38228d3929b16e0c2668789fd4a1fe4760c166a2502"
+    },
+    "provincial-council": {
+      "path": "assets/historical-election-returns/1989-penghu-provincial-council-regional-partial.json",
+      "sha256": "e226bdaf9cf1a8871da8d45c957e484f6c96bbf65054bad459531e3829c8e4a8"
+    }
+  },
+  "limits": "Five towns with accepted contemporary press precinct totals only; Magong remains uncolored. Candidate-vote denominator only, not an independently verified valid ballot total; no local election seats or turnout. Province county-level 10-vote discrepancy remains unresolved. Reference map is not legal 1989 geometry."
+}

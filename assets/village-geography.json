@@ -6026,6 +6026,35 @@
       "notes": "1991马祖日报原表13组范围、乡志及历史行政村沿革证据，5单村和5合报参考着色；清水、仁爱津沙、马祖珠螺四维三组无安全独立图形，仍票表；旧名经泽对应2011福沃，非当届法定界。",
       "scopeEvidence": "reports/research-handoffs/20261223-lienchiang1991-original-scope.json",
       "scopeEvidenceSHA256": "473a80968e8b893d3210ee0611a2192fe87ce7244b11d2f7dbc15e1f098f710f"
+    },
+    {
+      "version": "atlas-segis-201101-1993-lienchiang-mayor-corroborated",
+      "date": "2011-01-01",
+      "datePrecision": "month",
+      "displayDate": "2011-01（1993连江县长历史参考）",
+      "available": true,
+      "status": "historical_reference",
+      "electionScope": {
+        "1993-11-27": {
+          "mayor": [
+            "regional"
+          ]
+        }
+      },
+      "countyFiles": {
+        "09007": "assets/village-history/2011-01-01/09007-2001-legislative-reference.json"
+      },
+      "sha256": "1bf22f9f8690b889f5c5b93932b2939a75634fa4d6c90813741dc978494f4522",
+      "sha256Basis": "sha256(concatenated lowercase SHA-256 of render files sorted by county code)",
+      "renderSHA256ByCounty": {
+        "09007": "9ccd249742497dd5f4adfc930b47577a6001a804a400cac879768e5ccd4f55d1"
+      },
+      "source": "https://raw.githubusercontent.com/Kaz9487/tw-election-atlas/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012/villages/09007.json",
+      "attribution": "内政部 SEGIS 2011-01；Kaz9487/tw-election-atlas 转制；RIS历史名册且独立当届纸本投票村；历史参考非当届法定界",
+      "exactElectionDayBoundary": false,
+      "notes": "当届公报配置村别与原报逐所闭合，六村整组并集不拆票，历史参考非当届法定界。",
+      "scopeEvidence": "reports/research-handoffs/20261223-lienchiang1993-mayor-group-intake.json",
+      "scopeEvidenceSHA256": "8cbe7639686ed202fe64f31d4de3c7c9691d23b4f3376b3469554e18f5977b9d"
     }
   ],
   "relations": [],

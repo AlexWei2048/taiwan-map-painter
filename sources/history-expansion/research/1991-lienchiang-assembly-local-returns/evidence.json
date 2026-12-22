@@ -260,7 +260,7 @@
       ],
       "validVotes": 242,
       "ballotsCast": null,
-      "registeredVoters": null,
+      "registeredVoters": 316,
       "invalidVotes": null
     },
     {
@@ -313,14 +313,102 @@
     "sha256": "f89b332b4a4944d1aef64264a5ee0b2e285c1ce5785d177fb39bf9a9709e9890",
     "taskId": "159c53f3721271d143cb2155",
     "researchPR": 121,
-    "heldTown": "莒光鄉",
-    "heldReason": "原页跨栏排字有歧义；不以316的县级差额填值。",
     "derivedArchiveJuguang": {
       "method": "sum_of_two_as_printed_subarea_electorates",
-      "sourcePages": [45, 43],
-      "componentRows": [["西莒", 178], ["東莒", 138]],
+      "sourcePages": [
+        45,
+        43
+      ],
+      "componentRows": [
+        [
+          "西莒",
+          178
+        ],
+        [
+          "東莒",
+          138
+        ]
+      ],
       "total": 316,
       "officialTownTotalVerified": false
-    }
+    },
+    "previousReview": {
+      "heldTown": "莒光鄉",
+      "heldReason": "原页跨栏排字有歧义；不以316的县级差额填值。"
+    },
+    "originalPrintedTownElectorates": [
+      1727,
+      670,
+      316,
+      449
+    ],
+    "originalTownTotalVerified": true,
+    "officialTownTotalVerified": false,
+    "reviewDecision": "原页高分辨率复阅，莒光乡段落跨栏排印，读为316；西莒178与东莒138相加、四乡3162与县级闭合。非签章官方原表。",
+    "groupElectorateEvidence": {
+      "file": "reports/research-handoffs/20261223-lienchiang1991-page45-electorates.json",
+      "candidateRows": [
+        {
+          "unitId": "matsu:1991:assembly:0007",
+          "town": "北竿鄉",
+          "label": "塘岐、后沃",
+          "registeredVoters": 378,
+          "validVotes": 282,
+          "sourcePage": 45,
+          "sameReportingGroupByOriginalLabelAndTown": true
+        },
+        {
+          "unitId": "matsu:1991:assembly:0008",
+          "town": "北竿鄉",
+          "label": "橋仔",
+          "registeredVoters": 69,
+          "validVotes": 57,
+          "sourcePage": 45,
+          "sameReportingGroupByOriginalLabelAndTown": true
+        },
+        {
+          "unitId": "matsu:1991:assembly:0009",
+          "town": "北竿鄉",
+          "label": "芹壁",
+          "registeredVoters": 69,
+          "validVotes": 51,
+          "sourcePage": 45,
+          "sameReportingGroupByOriginalLabelAndTown": true
+        },
+        {
+          "unitId": "matsu:1991:assembly:0011",
+          "town": "莒光鄉",
+          "label": "西莒",
+          "registeredVoters": 178,
+          "validVotes": 133,
+          "sourcePage": 45,
+          "sameReportingGroupByOriginalLabelAndTown": true
+        },
+        {
+          "unitId": "matsu:1991:assembly:0012",
+          "town": "莒光鄉",
+          "label": "東莒",
+          "registeredVoters": 138,
+          "validVotes": 109,
+          "sourcePage": 45,
+          "sameReportingGroupByOriginalLabelAndTown": true
+        },
+        {
+          "unitId": "matsu:1991:assembly:0013",
+          "town": "東引鄉",
+          "label": "東引",
+          "registeredVoters": 449,
+          "validVotes": 343,
+          "sourcePage": 45,
+          "sameReportingGroupByOriginalLabelAndTown": true
+        }
+      ],
+      "southernPrintedGroupSum": 1729,
+      "southernPrintedTownTotal": 1727,
+      "townCastSum": 2475,
+      "countyCast": 2445,
+      "heldGroupLabel": "坂里／坂里、白沙"
+    },
+    "juguangPrintedElectorate": 316
   }
 }

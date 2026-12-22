@@ -1,0 +1,110 @@
+{
+  "status": "accepted-candidate-historical-reference-only",
+  "election": "1989-12-02 legislative regional 福建省選舉區 / 連江縣 local subtotal",
+  "sources": [
+    {
+      "url": "https://client.matsu.idv.tw/literature/matsunews/1989_12.pdf#page=5",
+      "sha256": "d8e4c6dbbaf2dc67c67f852f25d4f145fb0ba76f8f1d497ad9cd7b18a77fc6ca",
+      "page": 5,
+      "note": "original-scan independently reread, four-candidate four-town votes match main"
+    },
+    {
+      "url": "https://client.matsu.idv.tw/literature/matsunews/1989_11.pdf#page=19",
+      "sha256": "e896b979a42ffb60122fc439caa18cb6ca7f4b9d052db59bc06530fa542bd502",
+      "page": 19,
+      "note": "contemporary election commission approved 15 station roster read; map only township level, no assignment of votes to villages"
+    }
+  ],
+  "reviewedPRs": [
+    294,
+    295
+  ],
+  "baselineBlob": "f674b8ea6c64bb85ed0934ac6d2857ac51ad2603",
+  "names": [
+    "陳永財",
+    "黃武仁",
+    "楊成家",
+    "翁明志"
+  ],
+  "towns": [
+    {
+      "town": "南竿鄉",
+      "code": "09007010",
+      "votes": [
+        155,
+        834,
+        60,
+        86
+      ],
+      "derivedValidVotes": 1135,
+      "stations": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "town": "北竿鄉",
+      "code": "09007020",
+      "votes": [
+        13,
+        368,
+        30,
+        28
+      ],
+      "derivedValidVotes": 439,
+      "stations": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "town": "莒光鄉",
+      "code": "09007030",
+      "votes": [
+        16,
+        126,
+        2,
+        12
+      ],
+      "derivedValidVotes": 156,
+      "stations": [
+        13,
+        14
+      ]
+    },
+    {
+      "town": "東引鄉",
+      "code": "09007040",
+      "votes": [
+        4,
+        283,
+        2,
+        46
+      ],
+      "derivedValidVotes": 335,
+      "stations": [
+        15
+      ]
+    }
+  ],
+  "countyPrintedRegistered": 2846,
+  "countyPrintedCast": 2101,
+  "countyPrintedCandidateVotes": [
+    188,
+    1611,
+    94,
+    172
+  ],
+  "countyDerivedCandidateSum": 2065,
+  "unclassifiedDifference": 36,
+  "mapReference": "2011-01-01 whole township historical reference, not 1989 boundaries; four town groups validated from source; no precinct results or village assignment; keep joint district total distinct from county",
+  "hold": "three preliminary joint district candidate differences; no invalid votes derived or registered counts by town; no map until actual runtime tests"
+}

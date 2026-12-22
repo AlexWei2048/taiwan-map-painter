@@ -1,0 +1,6 @@
+const test=require('node:test'),a=require('node:assert/strict'),C=require('../history-coverage.js'),p=require('../sources/history-expansion/national-assembly-by-elections-staging.json');
+test('1999 Kinmen original two-seat county below five-seat quota threshold, one vacancy only',()=>{
+ const r=C.assemblyByElectionCoverage(p).records.filter(x=>x.womenReservedSeatsEvidence);
+ a.equal(r.length,2);const k=r.find(x=>x.county==='金門縣'),h=r.find(x=>x.county==='新竹市');a.equal(h.women_reserved_seats,0);a.equal(h.womenReservedSeatsEvidence.ordinaryCountySeats,4);a.equal(h.seats,2);a.equal(h.statistics.valid_votes,34525);a.equal(k.women_reserved_seats,0);a.equal(k.womenReservedSeatsEvidence.ordinaryCountySeats,2);a.equal(k.seats,1);a.equal(k.statistics.valid_votes,14017);a.deepEqual(k.candidates.map(c=>[c.name,c.votes,c.elected]),[['王水彰',7855,true],['李沃士',6162,false]]);
+ for(const edit of [x=>x.women_reserved_seats=1,x=>x.womenReservedSeatsEvidence.ordinaryCountySeats=5,x=>x.womenReservedSeatsEvidence.minimumThreshold=2,x=>x.county='宜蘭縣',x=>x.womenReservedSeatsEvidence.officialSeatSha256='bad']){const q=structuredClone(p);edit(q.records.find(x=>x.womenReservedSeatsEvidence));a.throws(()=>C.assemblyByElectionCoverage(q),/国大代表补选妇保制度凭证不符/)}
+});
