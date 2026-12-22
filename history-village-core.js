@@ -430,14 +430,15 @@ function party2016Matches(s,features){
  for(const [id,f] of found)if(counts.get(f.id)!==1)found.delete(id);
  return found;
 }
-const council2022FirstCounts=Object.freeze({"regional-10002":233,"regional-10004":192,"regional-10008":263,"regional-10014":139,"regional-10015":177,"plains-10002":233,"plains-10004":192,"plains-10008":263,"plains-10014":139,"plains-10015":177,"mountain-10002":233,"mountain-10004":192,"mountain-10008":263,"mountain-10014":139,"mountain-10015":177});
-const council2022FirstAliases=Object.freeze({"10:008:01:060:0012":["10008","10008060012","下村","廍下村"],"10:008:04:040:0005":["10008","10008040005","硘里","硘磘里"],"10:008:06:040:0005":["10008","10008040005","硘里","硘磘里"],"10:008:06:060:0012":["10008","10008060012","下村","廍下村"],"10:008:07:040:0005":["10008","10008040005","硘里","硘磘里"],"10:008:07:060:0012":["10008","10008060012","下村","廍下村"]});
+const council2022FirstCounts=Object.freeze({"regional-10002":233,"regional-10004":192,"regional-10008":263,"regional-10014":139,"regional-10015":177,"plains-10002":233,"plains-10004":192,"plains-10008":263,"plains-10014":139,"plains-10015":177,"mountain-10002":233,"mountain-10004":192,"mountain-10008":263,"mountain-10014":139,"mountain-10015":177,"regional-09007":[9,1],"regional-09020":[37,37],"regional-10005":[275,275],"regional-10007":[591,591],"regional-10009":[392,392],"regional-10010":[357,357],"regional-10013":[443,442],"regional-10016":[96,96],"regional-10017":[157,157],"regional-10018":[122,122],"regional-10020":[84,84],"regional-63000":[456,456],"regional-64000":[890,890],"regional-65000":[1032,1032],"regional-66000":[625,625],"regional-67000":[649,649],"regional-68000":[516,516],"plains-10005":[275,275],"plains-10007":[591,591],"plains-10013":[443,442],"plains-10017":[157,157],"plains-10018":[122,122],"plains-63000":[456,456],"plains-64000":[890,890],"plains-65000":[1032,1032],"plains-66000":[625,625],"plains-67000":[649,649],"plains-68000":[516,516],"mountain-10005":[275,275],"mountain-10010":[357,357],"mountain-10013":[443,442],"mountain-63000":[456,456],"mountain-64000":[890,890],"mountain-65000":[1032,1032],"mountain-66000":[625,625],"mountain-67000":[649,649],"mountain-68000":[516,516]});
+const council2022FirstAliases=Object.freeze({"10:008:01:060:0012":["10008","10008060012","下村","廍下村"],"10:008:04:040:0005":["10008","10008040005","硘里","硘磘里"],"10:008:06:040:0005":["10008","10008040005","硘里","硘磘里"],"10:008:06:060:0012":["10008","10008060012","下村","廍下村"],"10:008:07:040:0005":["10008","10008040005","硘里","硘磘里"],"10:008:07:060:0012":["10008","10008060012","下村","廍下村"],"10:007:01:010:0002":["10007","10007010002","下里","下廍里"],"10:007:01:010:0030":["10007","10007010030","磚里","磚磘里"],"10:007:01:010:0059":["10007","10007010059","寶里","寶廍里"],"10:007:05:140:0003":["10007","10007140003","子村","廍子村"],"10:007:05:140:0010":["10007","10007140010","瓦村","瓦磘村"],"10:007:08:230:0013":["10007","10007230013","頂村","頂廍村"],"10:009:03:170:0018":["10009","10009170018","瓦村","瓦磘村"],"10:009:05:130:0003":["10009","10009130003","瓦村","瓦磘村"],"10:009:06:200:0021":["10009","10009200021","瓊埔村","𣐤埔村"],"10:013:02:090:0012":["10013","10013090012","三村","三廍村"],"10:013:04:030:0017":["10013","10013030017","下里","下廍里"],"10:013:04:170:0001":["10013","10013170001","瓦村","瓦磘村"],"63:000:05:070:0015":["63000","63000070015","糖里","糖廍里"],"64:000:04:030:0027":["64000","64000030027","北里","廍北里"],"64:000:04:030:0028":["64000","64000030028","南里","廍南里"],"65:000:06:030:0017":["65000","65000030017","瓦里","瓦磘里"],"65:000:06:030:0054":["65000","65000030054","灰里","灰磘里"],"65:000:07:040:0045":["65000","65000040045","新里","新廍里"],"65:000:09:200:0004":["65000","65000200004","石里","石𥕢里"],"66:000:01:210:0011":["66000","66000210011","子里","廍子里"],"66:000:01:220:0004":["66000","66000220004","龜壳里","龜売里"],"66:000:03:240:0016":["66000","66000240016","蔗里","蔗廍里"],"66:000:08:080:0013":["66000","66000080013","子里","廍子里"],"67:000:02:140:0004":["67000","67000140004","林里","檨林里"],"67:000:03:070:0015":["67000","67000070015","寮里","寮廍里"],"67:000:03:100:0008":["67000","67000100008","南里","南廍里"],"67:000:05:180:0018":["67000","67000180018","拔里","𦰡拔里"],"67:000:06:350:0003":["67000","67000350003","南里","塭南里"],"67:000:06:350:0024":["67000","67000350024","公里","公塭里"],"67:000:11:300:0008":["67000","67000300008","石里","石𥕢里"],"10:007:09:010:0002":["10007","10007010002","下里","下廍里"],"10:007:09:010:0030":["10007","10007010030","磚里","磚磘里"],"10:007:09:010:0059":["10007","10007010059","寶里","寶廍里"],"10:007:09:140:0003":["10007","10007140003","子村","廍子村"],"10:007:09:140:0010":["10007","10007140010","瓦村","瓦磘村"],"10:007:09:230:0013":["10007","10007230013","頂村","頂廍村"],"10:013:08:030:0017":["10013","10013030017","下里","下廍里"],"10:013:08:090:0012":["10013","10013090012","三村","三廍村"],"10:013:08:170:0001":["10013","10013170001","瓦村","瓦磘村"],"63:000:07:070:0015":["63000","63000070015","糖里","糖廍里"],"64:000:12:030:0027":["64000","64000030027","北里","廍北里"],"64:000:12:030:0028":["64000","64000030028","南里","廍南里"],"65:000:12:030:0017":["65000","65000030017","瓦里","瓦磘里"],"65:000:12:030:0054":["65000","65000030054","灰里","灰磘里"],"65:000:12:040:0045":["65000","65000040045","新里","新廍里"],"65:000:12:200:0004":["65000","65000200004","石里","石𥕢里"],"66:000:15:080:0013":["66000","66000080013","子里","廍子里"],"66:000:15:210:0011":["66000","66000210011","子里","廍子里"],"66:000:15:220:0004":["66000","66000220004","龜壳里","龜売里"],"66:000:15:240:0016":["66000","66000240016","蔗里","蔗廍里"],"67:000:12:070:0015":["67000","67000070015","寮里","寮廍里"],"67:000:12:100:0008":["67000","67000100008","南里","南廍里"],"67:000:12:140:0004":["67000","67000140004","林里","檨林里"],"67:000:12:180:0018":["67000","67000180018","拔里","𦰡拔里"],"67:000:12:300:0008":["67000","67000300008","石里","石𥕢里"],"67:000:12:350:0003":["67000","67000350003","南里","塭南里"],"67:000:12:350:0024":["67000","67000350024","公里","公塭里"],"10:013:09:090:0012":["10013","10013090012","三村","三廍村"],"10:013:12:170:0001":["10013","10013170001","瓦村","瓦磘村"],"10:013:13:030:0017":["10013","10013030017","下里","下廍里"],"63:000:08:070:0015":["63000","63000070015","糖里","糖廍里"],"64:000:13:030:0027":["64000","64000030027","北里","廍北里"],"64:000:13:030:0028":["64000","64000030028","南里","廍南里"],"65:000:13:030:0017":["65000","65000030017","瓦里","瓦磘里"],"65:000:13:030:0054":["65000","65000030054","灰里","灰磘里"],"65:000:13:040:0045":["65000","65000040045","新里","新廍里"],"65:000:13:200:0004":["65000","65000200004","石里","石𥕢里"],"66:000:16:210:0011":["66000","66000210011","子里","廍子里"],"66:000:16:220:0004":["66000","66000220004","龜壳里","龜売里"],"66:000:17:080:0013":["66000","66000080013","子里","廍子里"],"66:000:17:240:0016":["66000","66000240016","蔗里","蔗廍里"],"67:000:13:070:0015":["67000","67000070015","寮里","寮廍里"],"67:000:13:100:0008":["67000","67000100008","南里","南廍里"],"67:000:13:140:0004":["67000","67000140004","林里","檨林里"],"67:000:13:180:0018":["67000","67000180018","拔里","𦰡拔里"],"67:000:13:300:0008":["67000","67000300008","石里","石𥕢里"],"67:000:13:350:0003":["67000","67000350003","南里","塭南里"],"67:000:13:350:0024":["67000","67000350024","公里","公塭里"],"10:020:02:020:0018":["10020","10020020018","磚里","磚磘里"]});
 function checkedCouncil2022Reference(s){
  const a=s?.historicalReferenceScope,c=s?.candidates;
- const n=council2022FirstCounts[s?.ballot+'-'+s?.countyCode];
+ const scope=council2022FirstCounts[s?.ballot+'-'+s?.countyCode];
+ const [rows,n]=Array.isArray(scope)?scope:[scope,scope];
  return s?.office==='council'&&s?.year===2022&&s.electionDate==='2022-11-26'&&s.nature==='regular'&&s.mapRenderable===false&&
   Number.isInteger(n)&&a?.version==='atlas-111-local-2022'&&a.date==='2022-11-18'&&a.unitCodes&&!Array.isArray(a.unitCodes)&&
-  Object.keys(a.unitCodes).length===n&&s.units?.length===n&&Array.isArray(c)&&c.length>0&&new Set(c.map(x=>x.id)).size===c.length&&
+  Object.keys(a.unitCodes).length===n&&s.units?.length===rows&&Array.isArray(c)&&c.length>0&&new Set(c.map(x=>x.id)).size===c.length&&
   c.every(x=>typeof x.id==='string'&&x.id===x.candidacyRef&&/^cand-[a-z0-9]+$/.test(x.id)&&/^2022-council:[a-z0-9]+$/.test(x.contestId)&&x.listBallot===false);
 }
 function council2022FirstPlan(registry,s){
@@ -462,8 +463,37 @@ function council2022FirstMatches(s,features){
  for(const [id,f] of out)if(uses.get(f.id)!==1)out.delete(id);
  return out;
 }
+const yilan2018ReferenceHash='91e0cc6cecf43b756b3c0d8f48064bce31575461e74c169de8dd8d440e6a570f';
+function checkedYilan2018Reference(s){
+ const a=s?.historicalReferenceScope,m=a?.unitCodes, ballot=s?.ballot;
+ return s?.year===2018&&s.electionDate==='2018-11-24'&&s.nature==='regular'&&s.countyCode==='10002'&&s.county==='宜兰县'&&s.mapRenderable===false&&
+  (s.office==='council'&&['regional','plains','mountain'].includes(ballot)||['mayor','township'].includes(s.office)&&ballot==='regional')&&
+  a?.version==='atlas-10711-yilan-corroborated'&&a.date==='2018-11-30'&&m&&!Array.isArray(m)&&Object.keys(m).length===233&&
+  new Set(Object.values(m)).size===233&&s.units?.length===233&&new Set(s.units.map(u=>u.id)).size===233&&s.units.every(u=>
+   u.unitType==='village'&&u.county===s.county&&/^10002[0-9]{7}$/.test(u.sourceCode)&&
+   m[u.id]===u.sourceCode.slice(0,8)+u.sourceCode.slice(-3)&&m[u.id].startsWith(u.townCode));
+}
+function yilan2018Plan(registry,s){
+ const pending={status:'boundary_pending',version:null,date:null,files:[]};
+ if(!checkedYilan2018Reference(s))return pending;
+ // The 11/30 cut is later than voting. This sole Yilan county exception is backed by both official alteration lists.
+ const a=s.historicalReferenceScope,v=registry.versions?.find(x=>x.version===a.version&&x.date===a.date&&x.available===true&&x.status==='historical_reference'&&x.exactElectionDayBoundary===false);
+ const f='assets/village-history/2018-11-30/10002.json';
+ if(!v||v.countyFiles?.['10002']!==f||v.sha256!=='97efde80662435459f14c1fdeec1c9125b08e71fe72db68eebbbb0458793206a'||v.renderSHA256ByCounty?.['10002']!==yilan2018ReferenceHash)return pending;
+ return {status:'historical_reference',version:v.version,date:v.date,displayDate:v.displayDate,files:[f],source:v.source,sha256:yilan2018ReferenceHash,attribution:v.attribution,exactElectionDayBoundary:false};
+}
+function yilan2018Matches(s,features){
+ const out=new Map();if(!checkedYilan2018Reference(s))return out;
+ const byId=new Map();
+ for(const f of features)byId.set(f.id,byId.has(f.id)?null:f);
+ for(const u of s.units){
+  const x=byId.get(s.historicalReferenceScope.unitCodes[u.id]);
+  if(x&&x.county===s.county&&x.townId===u.townCode&&x.nameOfficial===u.nameOfficial&&x.d)out.set(u.id,x);
+ }
+ return out;
+}
 function shardGeometrySelection(registry,s){
- if(s?.historicalReferenceScope)return s.year===2016?party2016Plan(registry,s):s.year===2022?council2022FirstPlan(registry,s):central2020Plan(registry,s);
+ if(s?.historicalReferenceScope)return s.year===2016?party2016Plan(registry,s):s.year===2018?yilan2018Plan(registry,s):s.year===2022?council2022FirstPlan(registry,s):central2020Plan(registry,s);
  const scope=datedReferenceScope(s);
  if(!scope)return geometrySelection(registry,s.electionDate,s.countyCode,s,s.mapRenderable===false);
  const v=registry.reference,p=s.scopedReference, parts=v?.countyParts?.[s.countyCode];
@@ -511,7 +541,7 @@ const canonicalCouncilReferenceAdds=Object.freeze({"10002-plains":{"2026-11-28:c
 // Both villages are documented in the same final vote and station-scope originals; map reference only.
 const taitungVillageScopeAdds=Object.freeze({"10014-plains":{"2026-11-28:council:10014:08:卑南鄉:美農村":["10014040007","美农村"],"2026-11-28:council:10014:11:東河鄉:北源村":["10014070001","北源村"]},"10014-mountain":{"2026-11-28:council:10014:12:卑南鄉:美農村":["10014040007","美农村"],"2026-11-28:council:10014:12:東河鄉:北源村":["10014070001","北源村"]}});
 function shardReferenceMatches(s,features){
- if(s?.historicalReferenceScope)return s.year===2016?party2016Matches(s,features):s.year===2022?council2022FirstMatches(s,features):central2020Matches(s,features);
+ if(s?.historicalReferenceScope)return s.year===2016?party2016Matches(s,features):s.year===2018?yilan2018Matches(s,features):s.year===2022?council2022FirstMatches(s,features):central2020Matches(s,features);
  features=usableVillageFeatures(s,features);
  const scope=datedReferenceScope(s);
  if(!scope)return referenceMatches(datedDisplayUnits(s,features),features);

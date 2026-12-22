@@ -409,7 +409,7 @@ function reconcile(s){
    if(s.office!=='council')continue;
    const towns=new Map(units.map(u=>[u.townOfficial,u.town]));
    const split=s.year===2022
-    ? (read('assets/history-council-town-2022.json',p=>JSON.parse(fs.readFileSync(p))).contests.find(r=>r.contest_id===c.contest_id)?.rows||[]).map(r=>({town:r.town,candidateId:r.candidacy_id,votes:r.votes}))
+    ? (read('assets/history-council-town-2022.json',p=>JSON.parse(fs.readFileSync(p))).contests.find(r=>r.contest_id===c.contest_id)?.rows||[]).map(r=>({town:s.office==='council'&&s.countyCode==='09020'&&s.ballot==='regional'&&r.town==='乌丘乡'&&r.town_official==='烏坵鄉'&&units.some(u=>u.townCode==='09020060'&&u.townOfficial==='烏坵鄉')?'乌坵乡':r.town,candidateId:r.candidacy_id,votes:r.votes}))
     : parent.rows.filter(r=>r.level==='town'&&official.has(r.candidateId)).map(r=>({...r,town:towns.get(r.town)||r.town}));
    if(s.year===2026&&s.countyCode==='65000'){
     const profiles=read('sources/history-council-town-profiles-2026-new-taipei.json',p=>JSON.parse(fs.readFileSync(p)));

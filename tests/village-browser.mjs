@@ -349,7 +349,9 @@ test('Township result dialog opens village vote distribution for the same electi
  assert.equal(await p.locator('#historyResultDialog').evaluate(d=>d.open),false);
  const resolved=await p.evaluate(()=>HistoryVillages.resolveTownScope({office:'legislative',year:2024,ballot:'regional',county:'南投县',town:'埔里镇',district:'第1选区'}));
  assert.equal(resolved.villageTown,'10008020');assert.equal(resolved.villageDistrict,'01');assert.equal(resolved.villageBallot,'regional');
- assert.equal(await p.evaluate(()=>HistoryVillages.resolveTownScope({office:'council',year:2022,ballot:'regional',county:'高雄市',town:'旗津区'})),null);
+ const council=await p.evaluate(()=>HistoryVillages.resolveTownScope({office:'council',year:2022,ballot:'regional',county:'高雄市',town:'旗津区'}));
+ assert.deepEqual(council,{villageTown:'64000100',villageDistrict:'',villageBallot:'regional'});
+ assert.equal(await p.evaluate(()=>HistoryVillages.resolveTownScope({office:'council',year:2022,ballot:'regional',county:'高雄市',town:'非有效行政区'})),null);
 });
 test('Village index and map highlight the same geographic scope and open the same result',{timeout:90000},async t=>{
  const p=await page(t,route('president',2024,'高雄市'));
@@ -1097,16 +1099,17 @@ test('Village 2018 Hsinchu county mayor shows direct returns without certifying 
  assert.ok(await p.locator('#villageResultsSection table tbody tr').count()>0);
  assert.equal(await p.locator('#villageMap path[data-unit]').count(),0);
 });
-test('Village 2018 Yilan county mayor displays original returns without substituting an older map',{timeout:90000},async t=>{
+test('Village 2018 Yilan county mayor displays original returns and the corroborated dated reference, not a legal boundary',{timeout:90000},async t=>{
  const p=await page(t,route('mayor',2018,'宜兰县'));
  await p.waitForFunction(()=>HistoryVillages.getData()?.shards[0]?.countyCode==='10002');
  assert.deepEqual(await p.evaluate(()=>{
   const d=HistoryVillages.getData();
-  return [d.units.length,d.units.reduce((n,u)=>n+u.votes.length,0),d.matches.size,d.geometryByCounty.get('10002').status];
- }),[233,1165,0,'boundary_pending']);
+  const g=d.geometryByCounty.get('10002');
+  return [d.units.length,d.units.reduce((n,u)=>n+u.votes.length,0),d.matches.size,g.status,g.date,g.exactElectionDayBoundary];
+ }),[233,1165,233,'historical_reference','2018-11-30',false]);
+ assert.equal(await p.locator('#villageMap path[data-unit]').count(),233);
  await p.click('#villageView-results');
  assert.ok(await p.locator('#villageResultsSection table tbody tr').count()>0);
- assert.equal(await p.locator('#villageMap path[data-unit]').count(),0);
 });
 test('Village 2018 Pingtung county mayor displays original returns without substituting an older map',{timeout:90000},async t=>{
  const p=await page(t,route('mayor',2018,'屏东县'));

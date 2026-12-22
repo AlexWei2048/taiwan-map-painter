@@ -1,0 +1,44 @@
+{
+  "electionDate": "2018-11-24",
+  "sourceVersion": "2018-11-30",
+  "target": "Yilan county 10002 only",
+  "archiveHashes": {
+    "1031.pdf": "66deb24afe7b630c22832401784c6cf76707bc4e90242fc67d46346758a32665",
+    "1130.pdf": "c1ccc4675d17179cb94d951dade3f37791443d44a81193575e7a9529e143c4c3",
+    "yilan107.json": "92d4b7adf16cde316c378d878a1baab42f2194adb6f4d38f981ecd8ed3e72b39"
+  },
+  "publishedChangeNotices": {
+    "2018-11-27": "https://www.nlsc.gov.tw/NLSC_Content.aspx?n=11987&sms=11699&s=184452",
+    "2018-12-25": "https://www.nlsc.gov.tw/NLSC_Content.aspx?n=11987&sms=11699&s=184486"
+  },
+  "scopeChangeCounties": {
+    "1031.pdf": [
+      "嘉義市",
+      "高雄市"
+    ],
+    "1130.pdf": [
+      "嘉義市",
+      "桃園市",
+      "澎湖縣"
+    ]
+  },
+  "upstreamGit": "a97be58c2256a15334bcc0c9357bba76489f880e",
+  "topologyBlob": "3305feff5e954bb6335bb38b9d68acf3579f4d25",
+  "attribution": "MOI/NLSC historical village geometry, transformed and simplified by Kaz9487 tw-election-atlas; label historical reference only",
+  "exactElectionDayBoundary": false,
+  "shards": {
+    "2018-council-mountain": 233,
+    "2018-council-plains": 233,
+    "2018-council-regional": 233,
+    "2018-mayor-regional": 233,
+    "2018-township-regional": 233
+  },
+  "withPositiveElectorate": {
+    "2018-council-mountain": 217,
+    "2018-council-plains": 213,
+    "2018-council-regional": 233,
+    "2018-mayor-regional": 233,
+    "2018-township-regional": 233
+  },
+  "limits": "Certain scoped reference, not legal date boundary. Post-date source isolated to Yilan based on neighboring contemporaneous NLSC change ledgers; no generic runtime allowance. Validate no false fills for zero or ineligible reported villages."
+}
