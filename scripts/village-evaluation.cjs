@@ -125,6 +125,10 @@ function catalog(matrix,by,recorded){
 }
 function admittedEarlyRegionalScope(s){
  if(s.coverageScope==='early_legislative_official_checked_towns')return true;
+ if(s.coverageScope==='matsu1995_1998_official_station_scope_corrected'){
+  if(![1995,1998].includes(s.year)||s.electionDate!==({1995:'1995-12-02',1998:'1998-12-05'})[s.year]||s.office!=='legislative'||s.ballot!=='regional'||s.nature!=='regular'||s.countyCode!=='09007'||s.county!=='连江县')return false;
+  const verified=reconcile(s);return verified.checks===({1995:155,1998:151})[s.year]&&verified.issues.length===0;
+ }
  if(s.coverageScope!=='matsu2001_official_station_scope_corrected'||s.year!==2001||s.electionDate!=='2001-12-01'||s.office!=='legislative'||s.ballot!=='regional'||s.nature!=='regular'||s.countyCode!=='09007'||s.county!=='连江县')return false;
  const verified=reconcile(s);
  return verified.checks===214&&verified.issues.length===0;
@@ -262,7 +266,7 @@ function publish(read,save,report,tasks,recorded,summary){
   }
  }
  for(const r of recorded.filter(r=>[1997,2001].includes(r.year)&&r.office==='mayor')){
-  const s=read(r.file);if(s.coverageScope!=='early_mayor_nccu_checked_towns')throw Error('早期县市长范围口径错误');
+  const s=read(r.file);if(s.coverageScope!=='early_mayor_nccu_checked_towns'&&!(s.coverageScope==='matsu1997_2001_mayor_station_scope_corrected'&&s.countyCode==='09007'&&reconcile(s).issues.length===0))throw Error('早期县市长范围口径错误');
   if(s.coverage.status==='partial'){
    r.state='partial';r.status.votes=r.status.statistics='partial_verified';
    for(const town of s.coverage.remainingTowns)tasks.push({id:'village:'+r.id+':remaining-town:'+town,year:r.year,office:r.office,ballot:r.ballot,county:r.county,town,state:'pending',fields:['remaining_village_returns','remaining_village_statistics','conflict_review','boundary','mapping'],dataFile:r.file});

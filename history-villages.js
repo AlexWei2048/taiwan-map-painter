@@ -214,6 +214,25 @@ function boundaryNote(){const labels=[...new Set([...loaded.geometryByCounty.val
 function sourceInfo(u){
  const shard=loaded?.shards.find(s=>s.countyCode===u.countyCode);if(!shard)return null;
  const files=shard.provenance||[];
+ // The Matsu batches have separately pinned original result and allocation evidence.
+ // Do not route them through the unrelated Chiayi mapping-source lookup.
+ if(shard.countyCode==='09007'&&shard.ballot==='regional'&&u.sourceGrain==='explicit_station_village_mapping'&&u.stationIds?.length===1&&u.stationEvidence?.length===1){
+  const entry=u.stationEvidence[0],match=(url,sha)=>files.find(p=>p.url===url&&p.sha256===sha);
+  if(shard.office==='legislative'&&shard.year===2001&&shard.electionDate==='2001-12-01'&&shard.coverageScope==='matsu2001_official_station_scope_corrected'&&entry.sourceFile==='https://client.matsu.idv.tw/literature/matsunews/2001_12.pdf#page=1')
+   return match('https://db.cec.gov.tw/static/elections/data/tickets/ELC/L0/L1/dbf33acb7a3fdbef8add05a981734a75/T/04_002_00_000_0000.json','b68c2c6f7123c8da3e421781a75465b6814290e3617a9d417eb9b51a192b0284')||null;
+  if(shard.year===2002&&['council','township'].includes(shard.office)&&shard.electionDate==='2002-01-26'&&shard.coverageScope==='matsu2002_official_station_scope_corrected'&&entry.sourceFile==='https://client.matsu.idv.tw/literature/matsunews/2002_01.pdf#page=50'){
+   const p=match('https://client.matsu.idv.tw/literature/matsunews/2002_01.pdf','a82a70e57101cefe2bbdf8b8293c273d0c1f873166b322a2630d82399270f7d7');return p?{...p,url:p.url+'#page=52'}:null;
+  }
+  if(shard.office==='mayor'&&shard.coverageScope==='matsu1997_2001_mayor_station_scope_corrected'){
+   const p={1997:['1997-11-29','https://client.matsu.idv.tw/literature/matsunews/1997_11.pdf#page=59','228e0a021f8969a775235e8ad4674ec60a0e6105bb6db8eb4182e3b8ab980cea'],2001:['2001-12-01','https://client.matsu.idv.tw/literature/matsunews/2001_12.pdf#page=1','c3dd00036e1ef19adea90410041c80a604c7311c16a5c36817a617a3deeffd4d']}[shard.year];if(p&&shard.electionDate===p[0]&&entry.sourceFile===p[1]&&match(p[1],p[2]))return shard.year===1997?match(p[1],p[2]):files.find(x=>x.id==='nccu-votes'&&x.sha256==='30ee126eb41bccf6908abb323bfd66be11e6403e8870655b36d6aaa1cafe8689')||null;
+  }
+  if(shard.year===1996&&['president','national-assembly'].includes(shard.office)&&shard.electionDate==='1996-03-23'&&shard.coverageScope==='matsu1996_official_station_scope_corrected'&&entry.sourceFile==='https://client.matsu.idv.tw/literature/matsunews/1996_03.pdf#page=47')return match(entry.sourceFile,'a8a73eade5715c6b12ebfe2d923f1c83c37cc14e3646ef95eed7db1cb5568a0f')||null;
+  if(shard.office==='legislative'&&shard.coverageScope==='matsu1995_1998_official_station_scope_corrected'){
+   const p={1995:['1995-12-02','https://client.matsu.idv.tw/literature/matsunews/1995_12.pdf#page=5','13fec2ee9cc967fac1d8e103a92b82d980c0a17004f2ec598a9a66d59d74b27c'],1998:['1998-12-05','https://client.matsu.idv.tw/literature/matsunews/1998_12.pdf#page=11','b6dc039a8be45f89079763b6420d3155768657dd7dfca4e0ced88115676878d7']}[shard.year];
+   if(p&&shard.electionDate===p[0]&&entry.sourceFile===p[1])return match(p[1],p[2])||null;
+  }
+ }
+
  if(['atlas-10711-final-four-corroborated','atlas-10711-mountain-chief-corroborated','atlas-segis-201101-five-metro-council-corroborated','atlas-segis-201101-2009-county-council-corroborated','atlas-segis-201101-2009-township-corroborated','atlas-segis-201101-2009-county-mayor-corroborated','atlas-segis-201101-five-metro-mayor-corroborated','atlas-10309-six-metro-mayor-corroborated','atlas-10309-fifteen-county-mayor-corroborated','atlas-10309-county-council-corroborated','atlas-10309-metro-council-corroborated','atlas-10309-township-corroborated','atlas-10309-mountain-chief-corroborated','atlas-111-mountain-chief-corroborated','nlsc-2026-mountain-chief-corroborated'].includes(shard.historicalReferenceScope?.version)){
   const direct=files.find(p=>p.delivery==='official_public_direct_village_candidate_votes'&&/^[0-9a-f]{64}$/.test(p.sha256||'')&&p.url?.startsWith('https://db.cec.gov.tw/static/elections/data/tickets/'));
   if(direct)return direct;
@@ -289,9 +308,12 @@ function drawContent(){if(!host||!context||!document.body.classList.contains('vi
  if(loaded.shards?.some(s=>s.coverageScope==='legislative1992_tv_nccu_checked_towns')){const x=note('1992区域民代：TaiwanVotes村里票、政大直接村里统计及正式乡级结果对账；原表未列统计保留缺失，候选人票数和有效票已核对。其余范围待核，不补零。2011历史参考非当届法定界。');x.id='villageLegislative1992Scope';host.append(x);}
  if(loaded.shards?.some(s=>s.coverageScope==='early_township_official_checked_towns')){const x=note('2002／2005乡镇市长：各乡镇候选票独立对账；2002村里投票统计来自政大原表，原印无效票--仅在实投等于有效时计算为0。未核范围保留，2011历史参考不等于当届法定边界。');x.id='villageEarlyTownshipScope';host.append(x);}
  if(loaded.shards?.some(s=>s.coverageScope==='matsu2002_official_station_scope_corrected')){const x=note('2002连江议员及乡长：两票种独立原表，对账4个当届选区或乡镇。1单村、7合报组；2011历史参考图非投票日法定界，6组合报整组着色不拆票，第3所因参考图重叠仅展示票表。');x.id='villageMatsu2002Scope';host.append(x);}
+ if(loaded.shards?.some(s=>s.coverageScope==='matsu1997_2001_mayor_station_scope_corrected')){const x=note('1997及2001连江县长：当届纸本范围、各自独立票表与四乡对账，整组着色不拆票，六村重叠组仅表；2011历史参考非当届法定界。');x.id='villageMatsuMayorScope';host.append(x);}
+ if(loaded.shards?.some(s=>s.coverageScope==='matsu1996_official_station_scope_corrected')){const x=note('1996连江领导人及区域国大代表：两票种独立原表确认7组村里范围，6组合报整组着色不拆票，第二组因图形重叠仅表。2011参考图非当届法定界。');x.id='villageMatsu1996Scope';host.append(x);}
+ if(loaded.shards?.some(s=>s.coverageScope==='matsu1995_1998_official_station_scope_corrected')){const x=note('1995及1998连江区域民代：当届报刊结果表确认合报范围，原票及区域四项统计维持正式值。经泽与福澳为同村历史名称，参考图对应福沃；2011参考非当届法定界，完整组着色不拆票，六村图形重叠组仅表。1995平地票争议另保留。');x.id='villageMatsuEarlyScope';host.append(x);}
  if(loaded.shards?.some(s=>s.coverageScope==='matsu2001_official_station_scope_corrected')){const x=note('2001连江区域民代：按当届公告的逐所投票村配置校正电子村表错位，3单村、6合报组已与四乡票数和统计对账。2011历史参考图非投票日法定界；5组合报整组着色不拆票，第4所因参考图重叠仅展示票表。');x.id='villageMatsu2001Scope';host.append(x);}
  if(loaded.shards?.some(s=>s.coverageScope==='early_legislative_official_checked_towns')){const x=note('1995／1998／2001区域民代：票数及四项统计按当届选区和乡镇原表逐层核对。原件冲突的乡镇保留缺口，其余逐村结果独立有效。地图采用2011历史参考，非当届法定边界。');x.id='villageEarlyLegislativeScope';host.append(x);}
- if(loaded.shards?.some(s=>s.coverageScope==='early_mayor_nccu_checked_towns')){const x=note('1997／2001县市长：这里只显示来源核对且逐乡对账通过的村里票表及统计，未核乡镇不计入本级汇总；已核对完整名册与代码的村里可使用2011历史参考图，不是当届法定边界；未匹配保留表格，不以现代区界着色。无效票若原资料列--且印载实投与有效相等，注明按实投减有效计算为0。');x.id='villageEarlyMayorScope';host.append(x);}
+ if(loaded.shards?.some(s=>['early_mayor_nccu_checked_towns','matsu1997_2001_mayor_station_scope_corrected'].includes(s.coverageScope))){const x=note('1997／2001县市长：这里只显示来源核对且逐乡对账通过的村里票表及统计，未核乡镇不计入本级汇总；已核对完整名册与代码的村里可使用2011历史参考图，不是当届法定边界；未匹配保留表格，不以现代区界着色。无效票若原资料列--且印载实投与有效相等，注明按实投减有效计算为0。');x.id='villageEarlyMayorScope';host.append(x);}
  if(loaded.shards?.some(s=>s.coverageScope==='pingtung2004_indigenous_checked_printed_towns')){const x=note('2004屏东县平地／山地少数民族民代：分别收录逐乡、逐票种核对通过的村里原表；受原印冲突阻塞的乡镇保留缺口，合报或原名未定不拆票。使用2011历史参考图，不是当届法定边界。');x.id='villagePt2004IndigenousScope';host.append(x);}
  if(loaded.shards?.some(s=>s.coverageScope==='chiayi2004_indigenous_checked_printed_towns')){const x=note('2004嘉义县平地／山地少数民族民代：逐乡、逐票种对账通过；只收录原表列出的村里统计，未列村里不假定为零，原名未定保留表格。地图为2011历史参考，并非当届法定界。');x.id='villageCy2004IndigenousScope';host.append(x);}
  const yilan2004=[...(loaded.shards||[]),...(loaded.panels||[]).flatMap(p=>p.data?.shards||[])].some(s=>s.coverageScope==='yl2004_regional_five_towns_verified_partial');

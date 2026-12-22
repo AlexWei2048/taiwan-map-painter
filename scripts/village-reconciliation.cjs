@@ -195,6 +195,10 @@ function reconcile(s){
   }
   return {checks,issues};
  }
+ if(s.coverageScope==='matsu1997_2001_mayor_station_scope_corrected'){
+  try{const result=require('./lienchiang-1997-2001-mayor-audit.cjs').audit(k=>read(k,p=>JSON.parse(fs.readFileSync(p))),s,reconcile);return {checks:checks+result.checks,issues:[...issues,...result.issues]};}
+  catch(e){return {checks,issues:[...issues,{scope:s.county,field:'matsu_mayor_scope',state:'conflict',reason:e.message}]};}
+ }
  if([1997,2001].includes(s.year)&&s.office==='mayor'&&s.ballot==='regional'&&s.electionDate===({1997:'1997-11-29',2001:'2001-12-01'})[s.year]){
   const proof=read('reports/research-handoffs/20261222-1997-2001-mayor/scope-index.json.gz',p=>JSON.parse(zlib.gunzipSync(fs.readFileSync(p))))[String(s.year)]?.[s.countyCode];
   const c=s.county,ds=read('assets/history-local-'+s.year+'.json',p=>JSON.parse(fs.readFileSync(p)));
@@ -210,6 +214,10 @@ function reconcile(s){
    record(town,s.units.filter(u=>u.town===town),p,v);
   }
   return {checks,issues};
+ }
+ if(s.coverageScope==='matsu1996_official_station_scope_corrected'){
+  try{const result=require('./lienchiang-1996-village-map-audit.cjs').audit(k=>read(k,p=>JSON.parse(fs.readFileSync(p))),s,reconcile);return {checks:checks+result.checks,issues:[...issues,...result.issues]};}
+  catch(e){return {checks,issues:[...issues,{scope:s.county,field:'matsu1996_scope',state:'conflict',reason:e.message}]};}
  }
  if(s.year===1996&&s.office==='national-assembly'&&s.ballot==='regional'&&s.electionDate==='1996-03-23'){
   const proof=read('reports/research-handoffs/20261222-1996-national-assembly/scope-index.json.gz',p=>JSON.parse(zlib.gunzipSync(fs.readFileSync(p))))[s.countyCode];
@@ -466,6 +474,12 @@ function reconcile(s){
    const rows=s.units.filter(u=>u.contestId===id),p=ds.contests.find(a=>a.contest_id===id&&a.election_id===s.year+'-township'),v=Object.fromEntries(ds.candidacies.filter(a=>a.contest_id===id).map(a=>[String(a.ballot_number),a.votes]));record(rows[0].town,rows,p,v);
   }
   return {checks,issues};
+ }
+ if(s.coverageScope==='matsu1995_1998_official_station_scope_corrected'){
+  try{
+   const result=require('./lienchiang-1995-1998-village-map-audit.cjs').audit(k=>read(k,p=>JSON.parse(fs.readFileSync(p))),s,reconcile);
+   return {checks:checks+result.checks,issues:[...issues,...result.issues]};
+  }catch(e){return {checks,issues:[...issues,{scope:s.county,field:'matsu1995_1998_scope',state:'conflict',reason:e.message}]};}
  }
  if(s.coverageScope==='matsu2001_official_station_scope_corrected'){
   try{
