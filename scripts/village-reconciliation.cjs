@@ -118,7 +118,7 @@ function reconcile(s){
    }
   }
  }
- if(s.year===2016&&s.electionDate==='2016-01-16'&&s.office==='legislative'&&['plains','mountain'].includes(s.ballot)&&['10014','63000'].includes(s.countyCode)){
+ if(s.year===2016&&s.electionDate==='2016-01-16'&&s.office==='legislative'&&['plains','mountain'].includes(s.ballot)&&(['10014','63000','10002','10005','10013'].includes(s.countyCode)||s.ballot==='mountain'&&s.countyCode==='10017')){
   const p=read('assets/history-legislative-2016.json',x=>JSON.parse(fs.readFileSync(x)));
   const q=read('assets/history-legislative-turnout-2016.json',x=>JSON.parse(fs.readFileSync(x))).ballots[s.ballot];
   const c=s.county,byNumber=new Map(s.candidates.map(a=>[a.number,a]));
