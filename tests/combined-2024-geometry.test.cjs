@@ -36,3 +36,19 @@ test('reject changed names, member codes, overlapping votes and ambiguous source
   mutate(t.units[0],g,t);assert.equal(C.shardCombinedReferences(t,fs).has(g.id),false);
  }
 });
+for(const ballot of ['plains','mountain'])test('Chiayi '+ballot+' preserves both 0A01 district totals, rejects overlapping village votes',()=>{
+ const s=require('../assets/village-elections/2024-legislative-'+ballot+'/10020.json');
+ const fs=require('../assets/village-history/2023-09-28/10020.json');
+ const names=new Map(csv(ballot,'elbase').map(r=>[code(r),r[5]]));
+ const profiles=new Map(csv(ballot,'elprof').filter(r=>r[5]==='0000').map(r=>[code(r),r.slice(6,10).map(Number)]));
+ for(const u of s.units){
+  assert.equal(names.get(u.sourceCode),u.nameOfficial);
+  assert.deepEqual(profiles.get(u.sourceCode),['valid_votes','invalid_votes','ballots_cast','registered_voters'].map(k=>u.statistics[k]));
+  assert.equal(u.votes.reduce((n,v)=>n+v[1],0),u.statistics.valid_votes);
+ }
+ const groups=C.shardCombinedReferences(s,fs);
+ assert.deepEqual([...groups.values()].map(f=>f.memberIds.length),[39,45]);
+ assert.equal(C.shardReferenceMatches(s,fs).size,0);
+ const bad=structuredClone(s);bad.units[0].statistics.registered_voters++;
+ assert.equal(C.shardCombinedReferences(bad,fs).size,0);
+});
