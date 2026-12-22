@@ -2967,6 +2967,43 @@
       "license": "https://data.gov.tw/license",
       "exactElectionDayBoundary": false,
       "corroboration": "reports/research-handoffs/20261222-2018-mayor-reference-corroboration/map18-proof.json"
+    },
+    {
+      "version": "atlas-10711-three-municipal-corroborated",
+      "date": "2018-11-30",
+      "datePrecision": "day",
+      "displayDate": "2018-11-30（历史参考；桃园、台中、高雄经核实村里）",
+      "available": true,
+      "status": "historical_reference",
+      "electionScope": {
+        "2018-11-24": {
+          "council": [
+            "regional",
+            "plains",
+            "mountain"
+          ],
+          "mayor": [
+            "regional"
+          ]
+        }
+      },
+      "countyFiles": {
+        "68000": "assets/village-history/2018-11-30/68000-reference-precision.json",
+        "66000": "assets/village-history/2018-11-30/66000-reference-precision.json",
+        "64000": "assets/village-history/2018-11-30/64000-reference-precision.json"
+      },
+      "sha256": "9352f1881395c155c4f69811dcb911aa4bfbeba67b3e96a4cd211d65d8d8206f",
+      "sha256Basis": "sha256(concatenated lowercase SHA-256 of render files sorted by county code)",
+      "renderSHA256ByCounty": {
+        "68000": "878975418b5149fdfbdcd4573ca5555f36bd4d46c7d5cb9397ba455cddae77a8",
+        "66000": "fbe1fdbb1ba85ec4942c8a46cfb8a0b2bc694fff9d1e22fce271439e12ff1007",
+        "64000": "1b041256a0bf19008756b4788bb0535dacd2c7c5752f6650ab5ce234da304056"
+      },
+      "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/107",
+      "attribution": "内政部／国土测绘中心历史村里资料，Kaz9487/tw-election-atlas 简化转制，政府资料开放授权条款第1版",
+      "license": "https://data.gov.tw/license",
+      "exactElectionDayBoundary": false,
+      "corroboration": "reports/research-handoffs/20261222-2018-mayor-reference-corroboration/map18-proof.json"
     }
   ],
   "relations": [],

@@ -754,6 +754,34 @@ function threeCounty2018LocalMatches(s,features){
  return out;
 }
 
+const threeMunicipal2018References=Object.freeze({
+ '68000':{county:'桃园市',rows:504,n:456,held:['680000900023'],heldTowns:['68000110','68000120'],file:'assets/village-history/2018-11-30/68000-reference-precision.json',hash:'878975418b5149fdfbdcd4573ca5555f36bd4d46c7d5cb9397ba455cddae77a8'},
+ '66000':{county:'台中市',rows:625,n:625,held:[],heldTowns:[],file:'assets/village-history/2018-11-30/66000-reference-precision.json',hash:'fbe1fdbb1ba85ec4942c8a46cfb8a0b2bc694fff9d1e22fce271439e12ff1007'},
+ '64000':{county:'高雄市',rows:891,n:735,held:['640003300003'],heldTowns:['64000050','64000080'],file:'assets/village-history/2018-11-30/64000-reference-precision.json',hash:'1b041256a0bf19008756b4788bb0535dacd2c7c5752f6650ab5ce234da304056'}
+});
+function checkedThreeMunicipal2018Reference(s){
+ const a=s?.historicalReferenceScope,m=a?.unitCodes,b=s?.ballot,c=threeMunicipal2018References[s?.countyCode];
+ if(!c||s.year!==2018||s.electionDate!=='2018-11-24'||s.nature!=='regular'||s.county!==c.county||s.mapRenderable!==false||a?.version!=='atlas-10711-three-municipal-corroborated'||a.date!=='2018-11-30'||!m||Array.isArray(m))return false;
+ if(!(s.office==='council'&&['regional','plains','mountain'].includes(b)||s.office==='mayor'&&b==='regional'))return false;
+ return Object.keys(m).length===c.n&&new Set(Object.values(m)).size===c.n&&s.units?.length===c.rows&&new Set(s.units.map(u=>u.id)).size===c.rows&&s.units.every(u=>
+  u.unitType==='village'&&u.county===s.county&&u.countyCode===s.countyCode&&new RegExp('^'+s.countyCode+'[0-9]{7}$').test(u.sourceCode)&&
+  (s.office==='mayor'?u.votes?.every(([id])=>id.startsWith('2018-mayor:'+s.county+':regional:')):u.contestId?.startsWith('2018-'+s.office+':'+s.county+':'+b+':'))&&
+  (c.held.includes(u.sourceCode)||c.heldTowns.includes(u.townCode)?!Object.hasOwn(m,u.id):m[u.id]===u.sourceCode.slice(0,8)+u.sourceCode.slice(-3)&&m[u.id].startsWith(u.townCode)));
+}
+function threeMunicipal2018Plan(registry,s){
+ const pending={status:'boundary_pending',version:null,date:null,files:[]};
+ if(!checkedThreeMunicipal2018Reference(s))return pending;
+ const a=s.historicalReferenceScope,c=threeMunicipal2018References[s.countyCode],v=registry.versions?.find(x=>x.version===a.version&&x.date===a.date&&x.available===true&&x.status==='historical_reference'&&x.exactElectionDayBoundary===false);
+ if(!v||v.countyFiles?.[s.countyCode]!==c.file||v.sha256!=='9352f1881395c155c4f69811dcb911aa4bfbeba67b3e96a4cd211d65d8d8206f'||v.renderSHA256ByCounty?.[s.countyCode]!==c.hash)return pending;
+ return {status:'historical_reference',version:v.version,date:v.date,displayDate:v.displayDate,files:[c.file],source:v.source,sha256:c.hash,attribution:v.attribution,exactElectionDayBoundary:false};
+}
+function threeMunicipal2018Matches(s,features){
+ const out=new Map();if(!checkedThreeMunicipal2018Reference(s))return out;const byId=new Map();
+ for(const f of features)byId.set(f.id,byId.has(f.id)?null:f);
+ for(const u of s.units){const x=byId.get(s.historicalReferenceScope.unitCodes[u.id]);if(x&&x.county===s.county&&x.townId===u.townCode&&x.nameOfficial===u.nameOfficial&&x.d)out.set(u.id,x);}
+ return out;
+}
+
 const mayor2018Counts=Object.freeze({"09007":[9,1],"09020":[37,37],"10004":[192,192],"10005":[275,275],"10007":[589,586],"10008":[262,260],"10009":[391,375],"10010":[357,356],"10013":[463,461],"10014":[147,146],"10015":[176,175],"10017":[157,157],"10018":[122,120],"63000":[456,454],"65000":[1032,1027],"66000":[625,624],"67000":[649,646]});
 const mayor2018Version='atlas-10711-mayor-corroborated';
 function checkedMayor2018Reference(s){
@@ -857,6 +885,7 @@ function four2018Matches(s,features){
 }
 
 function shardGeometrySelection(registry,s){
+ if(s?.historicalReferenceScope?.version==='atlas-10711-three-municipal-corroborated')return threeMunicipal2018Plan(registry,s);
  if(s?.historicalReferenceScope?.version==='atlas-10711-three-county-corroborated')return threeCounty2018LocalPlan(registry,s);
  if(s?.historicalReferenceScope?.version==='atlas-10711-tainan-council-precision')return tainan2018LocalPlan(registry,s);
  if(s?.historicalReferenceScope?.version==='atlas-10711-pingtung-council-township-corroborated')return pingtung2018LocalPlan(registry,s);
@@ -915,6 +944,7 @@ const canonicalCouncilReferenceAdds=Object.freeze({"10002-plains":{"2026-11-28:c
 // Both villages are documented in the same final vote and station-scope originals; map reference only.
 const taitungVillageScopeAdds=Object.freeze({"10014-plains":{"2026-11-28:council:10014:08:卑南鄉:美農村":["10014040007","美农村"],"2026-11-28:council:10014:11:東河鄉:北源村":["10014070001","北源村"]},"10014-mountain":{"2026-11-28:council:10014:12:卑南鄉:美農村":["10014040007","美农村"],"2026-11-28:council:10014:12:東河鄉:北源村":["10014070001","北源村"]}});
 function shardReferenceMatches(s,features){
+ if(s?.historicalReferenceScope?.version==='atlas-10711-three-municipal-corroborated')return threeMunicipal2018Matches(s,features);
  if(s?.historicalReferenceScope?.version==='atlas-10711-three-county-corroborated')return threeCounty2018LocalMatches(s,features);
  if(s?.historicalReferenceScope?.version==='atlas-10711-tainan-council-precision')return tainan2018LocalMatches(s,features);
  if(s?.historicalReferenceScope?.version==='atlas-10711-pingtung-council-township-corroborated')return pingtung2018LocalMatches(s,features);
