@@ -2148,18 +2148,18 @@
   drill.hidden=!isTown&&!((kind==='mayor'&&scale==='district')||(kind==='council'&&!councilTownView())||(legislativeMode&&!legislativeTownView()&&ballotLevels(legislativeYear,legislativeBallot).some(([v])=>v==='town')));el('historyDialogBack').hidden=!currentHistoryParent();
  }
  let externalDialogActions=null;
- function openByElectionResult({title,message,rows,sourceNode,overview,drilldown,back,archive,townGroups}){
+ function openByElectionResult({title,message,rows,sourceNode,overview,drilldown,back,archive,townGroups,partyBallotDialog=false}){
   window.HistoryCEC2026Recount?.clear(document,'historyRecountDialog');
   window.HistoryJianshiRecount?.clear(document,'historyJianshiDialog');
   window.HistoryYunlin1994Recount?.clear(document,'historyYunlin1994Dialog');
   const dialog=el('historyResultDialog'),body=el('historyDialogRows'),table=body.closest('table'),wrap=body.closest('.history-table-wrap');
-  villageDrilldownScope=null;externalDialogActions={drilldown,back};el('historyDialogDrilldown').textContent='查看乡镇市区得票分布';el('historyDialogDrilldown').disabled=false;dialog.classList.remove('history-party-vote-dialog');
-  [...table.tHead.rows[0].cells].forEach(cell=>cell.hidden=false);table.tHead.rows[0].cells[1].textContent='候选人';table.tHead.rows[0].cells[2].textContent='性别';
+  villageDrilldownScope=null;externalDialogActions={drilldown,back};el('historyDialogDrilldown').textContent='查看乡镇市区得票分布';el('historyDialogDrilldown').disabled=false;dialog.classList.toggle('history-party-vote-dialog',partyBallotDialog);
+  [...table.tHead.rows[0].cells].forEach((cell,i)=>cell.hidden=partyBallotDialog&&[0,2,3,4,7,8].includes(i));table.tHead.rows[0].cells[1].textContent=partyBallotDialog?'政党或联盟':'候选人';table.tHead.rows[0].cells[2].textContent='性别';
   el('historyDialogTitle').textContent=title;el('historyDialogMessage').textContent=message;
   if(sourceNode)el('historyDialogMessage').append(' · ',sourceNode);
   if(el('historyDialogScope'))el('historyDialogScope').hidden=true;
   renderCouncilTownDetail(null);body.replaceChildren();wrap.hidden=!rows.length;
-  for(const row of rows)appendDialogCandidateRow(body,row);
+  for(const row of rows)appendDialogCandidateRow(body,row,partyBallotDialog);
   if(Array.isArray(townGroups))renderGeographicTownDetail(rows,townGroups,{allowPartial:true});
   el('historyDialogMissing').hidden=!!rows.length;el('historyDialogMissing').textContent='候选人票表待补。';
   const btn=el('historyDialogOverview');btn.hidden=!overview;btn.textContent='查看本地区概况';btn.onclick=()=>{dialog.close();overview?.()};
