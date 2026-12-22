@@ -1,0 +1,53 @@
+{
+  "63000": {
+    "url": "https://vote.nccu.edu.tw/cec/D2010635.PDF",
+    "valid": 1433736,
+    "party": {
+      "KMT": 797865,
+      "DPP": 628129,
+      "IND": 7742
+    },
+    "directError": "HTTP Error 503: Service Unavailable"
+  },
+  "64000": {
+    "url": "https://vote.nccu.edu.tw/cec/D2010645.PDF",
+    "valid": 1555210,
+    "party": {
+      "KMT": 319171,
+      "DPP": 821089,
+      "IND": 414950
+    },
+    "http": 200,
+    "sha256": "9254acde190df2893c45c3076a91795292948a272bc03e8a29d0cf41fd44aa58"
+  },
+  "65000": {
+    "url": "https://vote.nccu.edu.tw/cec/vote3.asp?pass1=L%3A898I%3E%3D88888888iii%28%28",
+    "valid": 2120436,
+    "candidate": {
+      "朱立倫": 1115536,
+      "蔡英文": 1004900
+    },
+    "validDerivedFromCandidates": true,
+    "http": 200,
+    "nonPDF": true
+  },
+  "66000": {
+    "url": "https://vote.nccu.edu.tw/cec/D2010665.PDF",
+    "valid": 1428642,
+    "party": {
+      "KMT": 730284,
+      "DPP": 698358
+    },
+    "http": 200,
+    "sha256": "e3ca452d27795cc41bdf23f42d8e4db1b01edef11485f5c26f5a258f414b1e6e"
+  },
+  "67000": {
+    "url": "https://vote.nccu.edu.tw/cec/D2010675.PDF",
+    "valid": 1026093,
+    "party": {
+      "KMT": 406196,
+      "DPP": 619897
+    },
+    "directError": "HTTP Error 503: Service Unavailable"
+  }
+}

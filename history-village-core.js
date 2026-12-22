@@ -754,6 +754,26 @@ function threeCounty2018LocalMatches(s,features){
  return out;
 }
 
+const metro2010MayorReference=Object.freeze({"63000":{"county":"台北市","rows":456,"n":456,"held":[],"file":"assets/village-history/2011-01-01/63000-mayor-reference.json","hash":"bbfc2ddccd45f4ed86bb74fd9b8b14b7886f7f5b588ee00f95316f172b6bc905"},"65000":{"county":"新北市","rows":1032,"n":1024,"held":["02:000:00:011:0394","02:000:00:012:0509","02:000:00:012:0547","02:000:00:014:0655","02:000:00:021:0880","02:000:00:024:0928","02:000:00:024:0929","02:000:00:028:0981"],"file":"assets/village-history/2011-01-01/65000-mayor-reference.json","hash":"5e8e79285afec6e22496a190db16dd074c08f81f59b04c92760259ca5d781f81"},"66000":{"county":"台中市","rows":625,"n":622,"held":["03:000:00:002:0035","03:000:00:004:0068","03:000:00:020:0428"],"file":"assets/village-history/2011-01-01/66000-mayor-reference.json","hash":"8e9d857025cb6bc8bfbb0881f0d7d4cd8a8c1f38b9a2e0072e96ff3e116f7f02"},"67000":{"county":"台南市","rows":752,"n":746,"held":["04:000:00:014:0261","04:000:00:016:0290","04:000:00:021:0369","04:000:00:028:0459","04:000:00:028:0482","04:000:00:037:0752"],"file":"assets/village-history/2011-01-01/67000-mayor-reference.json","hash":"58ff67f0d6facd585896ff329482a04ce8a0b65a88caf70e5ce2be0d815aca9e"},"64000":{"county":"高雄市","rows":893,"n":889,"held":["05:000:00:006:0041","05:000:00:006:0043","05:000:00:006:0052","05:000:00:025:0369"],"file":"assets/village-history/2011-01-01/64000-mayor-reference.json","hash":"8944fe732554a2a3d810e69775925731838f5d76fffe0b3b0c3a38bf431aff54"}});
+function checkedMetro2010MayorReference(s){
+ const a=s?.historicalReferenceScope,m=a?.unitCodes,c=metro2010MayorReference[s?.countyCode];
+ if(!c||s.year!==2010||s.electionDate!=='2010-11-27'||s.nature!=='regular'||s.office!=='mayor'||s.ballot!=='regional'||s.county!==c.county||s.mapRenderable!==false||a?.version!=='atlas-segis-201101-five-metro-mayor-corroborated'||a.date!=='2011-01-01'||!m||Array.isArray(m))return false;
+ if(s.units?.length!==c.rows||new Set(s.units.map(u=>u.id)).size!==c.rows||Object.keys(m).length!==c.n||new Set(Object.values(m)).size!==c.n)return false;
+ return s.units.every(u=>u.county===s.county&&u.countyCode===s.countyCode&&u.contestId==='2010-mayor:'+s.county+':regional:'+s.county&&u.unitType==='village'&&u.sourceCode===null&&u.votes?.every(([id])=>id.startsWith(u.contestId+':'))&&/^[0-9]{5}:[0-9]{3}:[0-9]{4}$/.test(u.originalReportingKey)&&u.id===u.originalReportingKey.slice(0,2)+':'+u.originalReportingKey.slice(2,5)+':00:'+u.originalReportingKey.slice(6)&&u.originalReportingCode===u.originalReportingKey.slice(-4)&&(c.held.includes(u.id)?!Object.hasOwn(m,u.id):typeof m[u.id]==='string'&&m[u.id].startsWith(u.townCode)));
+}
+function metro2010MayorPlan(registry,s){
+ const pending={status:'boundary_pending',version:null,date:null,files:[]};if(!checkedMetro2010MayorReference(s))return pending;
+ const c=metro2010MayorReference[s.countyCode],a=s.historicalReferenceScope,v=registry.versions?.find(x=>x.version===a.version&&x.date===a.date&&x.available===true&&x.status==='historical_reference'&&x.exactElectionDayBoundary===false);
+ if(!v||v.countyFiles?.[s.countyCode]!==c.file||v.sha256!=='650e7c50c54130654e24b6c87fde513e65ffe11afc5a7f893d0063897be2d101'||v.renderSHA256ByCounty?.[s.countyCode]!==c.hash)return pending;
+ return {status:'historical_reference',version:v.version,date:v.date,displayDate:v.displayDate,files:[c.file],source:v.source,sha256:c.hash,attribution:v.attribution,exactElectionDayBoundary:false};
+}
+function metro2010MayorMatches(s,features){
+ const out=new Map();if(!checkedMetro2010MayorReference(s))return out;
+ const byId=new Map();for(const f of features)byId.set(f.id,byId.has(f.id)?null:f);
+ for(const u of s.units){const x=byId.get(s.historicalReferenceScope.unitCodes[u.id]);if(x&&x.county===s.county&&x.townId===u.townCode&&x.originalReportingKey===u.originalReportingKey&&x.nameOfficial===u.nameOfficial&&x.d)out.set(u.id,x);}
+ return out;
+}
+
 const metro2014MayorReference=Object.freeze({"63000":{"county":"台北市","rows":456,"n":453,"held":["63:000:00:070:0015","63:000:00:100:0029","63:000:00:100:0039"],"file":"assets/village-history/2014-07-01/63000-metro-reference.json","hash":"b46b1463ae12c1524f5f751385e253012f32453559070ec54ec325e7b178a1df"},"65000":{"county":"新北市","rows":1032,"n":1023,"held":["65:000:00:030:0017","65:000:00:030:0054","65:000:00:040:0045","65:000:00:070:0007","65:000:00:090:0027","65:000:00:090:0028","65:000:00:110:0012","65:000:00:110:0050","65:000:00:200:0004"],"file":"assets/village-history/2014-07-01/65000-metro-reference.json","hash":"1941a37e8f5c58b15e5cf87740bd381fab52b17af23e7087366e518a5b6e7ead"},"68000":{"county":"桃园市","rows":495,"n":493,"held":["68:000:00:090:0027","68:000:00:110:0020"],"file":"assets/village-history/2014-07-01/68000-metro-reference.json","hash":"8cd216246560476e100ba30b80cc2d9447064639a381478b5072439f7c553736"},"66000":{"county":"台中市","rows":626,"n":615,"held":["66:000:00:030:0005","66:000:00:060:9999","66:000:00:080:0013","66:000:00:120:0016","66:000:00:180:0009","66:000:00:180:0014","66:000:00:210:0011","66:000:00:220:0004","66:000:00:240:0016","66:000:00:280:0005","66:000:00:280:0022"],"file":"assets/village-history/2014-07-01/66000-metro-reference.json","hash":"f406866b968107916821bd1277dfcd0f41d6efa6f899b3b6d7dad1450d414275"},"67000":{"county":"台南市","rows":752,"n":738,"held":["67:000:00:010:0022","67:000:00:050:0016","67:000:00:070:0015","67:000:00:100:0008","67:000:00:120:0014","67:000:00:140:0004","67:000:00:150:0007","67:000:00:150:0020","67:000:00:160:0018","67:000:00:180:0018","67:000:00:300:0008","67:000:00:350:0003","67:000:00:350:0019","67:000:00:350:0024"],"file":"assets/village-history/2014-07-01/67000-metro-reference.json","hash":"b4decba0ead0cd9c38feaaf3e07bae255973dbc67530cae07ccb511418661c85"},"64000":{"county":"高雄市","rows":891,"n":889,"held":["64:000:00:030:0027","64:000:00:030:0028"],"file":"assets/village-history/2014-07-01/64000-metro-reference.json","hash":"5727d9ddac9450c54c32ab66b8478df0f47369cc41ae99003a32aed22af2b9d4"}});
 
 function checkedMetro2014MayorReference(s){
@@ -1108,6 +1128,7 @@ function shardGeometrySelection(registry,s){
  if(s?.historicalReferenceScope?.version==='atlas-10309-township-corroborated')return township2014Plan(registry,s);
  if(['atlas-10309-mountain-chief-corroborated','atlas-111-mountain-chief-corroborated','nlsc-2026-mountain-chief-corroborated'].includes(s?.historicalReferenceScope?.version))return nextMountainChiefPlan(registry,s);
  if(s?.historicalReferenceScope?.version==='atlas-10309-fifteen-county-mayor-corroborated')return county2014MayorPlan(registry,s);
+ if(s?.historicalReferenceScope?.version==='atlas-segis-201101-five-metro-mayor-corroborated')return metro2010MayorPlan(registry,s);
  if(s?.historicalReferenceScope?.version==='atlas-10309-six-metro-mayor-corroborated')return metro2014MayorPlan(registry,s);
  if(s?.historicalReferenceScope?.version==='atlas-10711-mountain-chief-corroborated')return mountainChief2018Plan(registry,s);
  if(s?.historicalReferenceScope?.version==='atlas-10711-final-four-corroborated')return finalFour2018Plan(registry,s);
@@ -1175,6 +1196,7 @@ function shardReferenceMatches(s,features){
  if(s?.historicalReferenceScope?.version==='atlas-10309-township-corroborated')return township2014Matches(s,features);
  if(['atlas-10309-mountain-chief-corroborated','atlas-111-mountain-chief-corroborated','nlsc-2026-mountain-chief-corroborated'].includes(s?.historicalReferenceScope?.version))return nextMountainChiefMatches(s,features);
  if(s?.historicalReferenceScope?.version==='atlas-10309-fifteen-county-mayor-corroborated')return county2014MayorMatches(s,features);
+ if(s?.historicalReferenceScope?.version==='atlas-segis-201101-five-metro-mayor-corroborated')return metro2010MayorMatches(s,features);
  if(s?.historicalReferenceScope?.version==='atlas-10309-six-metro-mayor-corroborated')return metro2014MayorMatches(s,features);
  if(s?.historicalReferenceScope?.version==='atlas-10711-mountain-chief-corroborated')return mountainChief2018Matches(s,features);
  if(s?.historicalReferenceScope?.version==='atlas-10711-final-four-corroborated')return finalFour2018Matches(s,features);

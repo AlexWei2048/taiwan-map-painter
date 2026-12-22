@@ -3536,6 +3536,50 @@
       "attribution": "内政部 SEGIS 2014-07，Kaz9487/tw-election-atlas 简化转制，政府资料开放授权条款第1版",
       "license": "https://data.gov.tw/license",
       "exactElectionDayBoundary": false
+    },
+    {
+      "version": "atlas-segis-201101-five-metro-mayor-corroborated",
+      "date": "2011-01-01",
+      "datePrecision": "month",
+      "displayDate": "2011-01（改制后历史参考）",
+      "available": true,
+      "status": "historical_reference",
+      "electionScope": {
+        "2010-11-27": {
+          "mayor": [
+            "regional"
+          ]
+        }
+      },
+      "countyFiles": {
+        "63000": "assets/village-history/2011-01-01/63000-mayor-reference.json",
+        "65000": "assets/village-history/2011-01-01/65000-mayor-reference.json",
+        "66000": "assets/village-history/2011-01-01/66000-mayor-reference.json",
+        "67000": "assets/village-history/2011-01-01/67000-mayor-reference.json",
+        "64000": "assets/village-history/2011-01-01/64000-mayor-reference.json"
+      },
+      "sha256": "650e7c50c54130654e24b6c87fde513e65ffe11afc5a7f893d0063897be2d101",
+      "sha256Basis": "sha256(concatenated lowercase SHA-256 of render files sorted by county code)",
+      "renderSHA256ByCounty": {
+        "63000": "bbfc2ddccd45f4ed86bb74fd9b8b14b7886f7f5b588ee00f95316f172b6bc905",
+        "65000": "5e8e79285afec6e22496a190db16dd074c08f81f59b04c92760259ca5d781f81",
+        "66000": "8e9d857025cb6bc8bfbb0881f0d7d4cd8a8c1f38b9a2e0072e96ff3e116f7f02",
+        "67000": "58ff67f0d6facd585896ff329482a04ce8a0b65a88caf70e5ce2be0d815aca9e",
+        "64000": "8944fe732554a2a3d810e69775925731838f5d76fffe0b3b0c3a38bf431aff54"
+      },
+      "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012",
+      "sourceHashes": {
+        "63000": "942dc4a53a446b95fe411a43b2b17a4334b2421961584e20789c8c4ed91e1205",
+        "65000": "d05e6c85821f6e8f7adfa1f170e5f4e5fad0a40b622b54147df977ea002ad21d",
+        "66000": "d50c8175633da6ff772eef7632a83854ed6a00f0ea189b517694ba7a65de4bdb",
+        "67000": "94f48fc9aef9d73db0a96c6aa9a2e0541a693f4697fd103b38a5ab6600c22782",
+        "64000": "d2870865b34a18cf0a5108c95ace73ca72c27b381c532b79035156c69e4c6595"
+      },
+      "excluded": [],
+      "offmapParts": [],
+      "attribution": "内政部 SEGIS 2011-01（来源包日期10012，实际原始资料日期据方法说明）；Kaz9487/tw-election-atlas 简化转制；内政部户政司2010改制前后区里名称代码对照表；仅供历史参考",
+      "license": "https://data.gov.tw/license",
+      "exactElectionDayBoundary": false
     }
   ],
   "relations": [],
