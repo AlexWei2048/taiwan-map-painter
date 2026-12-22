@@ -6672,6 +6672,77 @@
       }
     },
     {
+      "number": 572,
+      "head": "89dd557679ab32b7b400871390893f87fe482cee",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex 授权的正式发布执行者）",
+      "reviewId": "20261222-572-archive-reuse-partial-review",
+      "reviewedAtMain": "4de3cd749d8cfd1ad966c6bdaeaa00be730fedfc",
+      "scope": "research_archive",
+      "disposition": "verified",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "e5a09525aed150939e1c8066",
+        "ba1c46bd2b02c53f5c2dabfd"
+      ],
+      "remaining": [
+        "1989马公41所原表待辨，县志与报刊数差仍未裁定；无当届原始县选委会总结报告及可靠村里范围"
+      ],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261209-penghu-1989-magong-reconciliation.md",
+          "blob": "4dfd0101ac461af924087e981f612a3771b621ee"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/20261209-penghu-1989-magong-reconciliation/evidence.json",
+          "blob": "18a8239d4f7586b0eecf9daf9b51ed3a4407e1d2"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/20261209-penghu-1989-magong-reconciliation/verify.py",
+          "blob": "8540c197193d7e2c6a8048b9c3e55a915fb1379f"
+        }
+      ]
+    },
+    {
       "number": 576,
       "head": "7ad4a0159bf4a6cf3e0e73609cb819aef31e15f5",
       "reviewActor": "main-chat",
@@ -7399,6 +7470,161 @@
         "archiveVerifyLiveRun": 50333931617,
         "netNew": 0
       }
+    },
+    {
+      "number": 615,
+      "head": "afd4f785bf7d16efbabc799cf74009af00fd77db",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex 授权的正式发布执行者）",
+      "reviewId": "20261222-615-archive-reuse-partial-review",
+      "reviewedAtMain": "4de3cd749d8cfd1ad966c6bdaeaa00be730fedfc",
+      "scope": "research_archive",
+      "disposition": "verified",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "village-scope:legislative:1992:澎湖县"
+      ],
+      "remaining": [
+        "湖西陈癸淼逐所合计与印刷乡级小计差1，保留未定位异常；不转化报刊逐所票，1992年政大村里候选独立入库后再核结案"
+      ],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261211-1992-penghu-legislative-stations-2.md",
+          "blob": "d59c65cfff25c66bd49578a3e094c8e8e8339336"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1992-penghu-legislative-stations-second/evidence.json",
+          "blob": "a85bf866f8e34eb1419dae05fde2d43791f181c5"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1992-penghu-legislative-stations-second/verify.py",
+          "blob": "2b72b784f9e35fe7b7dd3af894f109b1f0ac1f9b"
+        }
+      ]
+    },
+    {
+      "number": 619,
+      "head": "cd65810ffd10dacaa4f178e2fa6824fe84d30646",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex 授权的正式发布执行者）",
+      "reviewId": "20261222-619-archive-reuse-partial-review",
+      "reviewedAtMain": "4de3cd749d8cfd1ad966c6bdaeaa00be730fedfc",
+      "scope": "research_archive",
+      "disposition": "verified",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "village-scope:legislative:1992:澎湖县"
+      ],
+      "remaining": [
+        "两同期刊载西文里22所258/285异文及湖西陈癸淼1票差仍保留，不能拆分；当届完整六乡村里候选另行正式发布"
+      ],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/20261211-1992-penghu-roads-bridges-audit.md",
+          "blob": "1522652f2d1ce00e4be8e13c4f34e41e9c614d64"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1992-penghu-legislative-roads-bridges/build-press-scope-review.py",
+          "blob": "f2e3086369614807c0ec2ae506a47b54fdd1bb90"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1992-penghu-legislative-roads-bridges/evidence.json",
+          "blob": "ecb5847c2dd918416d4889c27740f1464a8812c8"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1992-penghu-legislative-roads-bridges/press-scope-review.json.gz",
+          "blob": "78070d2e8d9c0a9a070b50ac3b61a204d5d93e3e"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1992-penghu-legislative-roads-bridges/station-comparison.csv",
+          "blob": "c56c9e8e08ba766f88edb8cdb0e44351f71a7294"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1992-penghu-legislative-roads-bridges/verify.py",
+          "blob": "da891699b479c6b4abf17ed8993a63e25715e80b"
+        }
+      ]
     },
     {
       "reviewActor": "main-chat",
@@ -16443,6 +16669,185 @@
           }
         ]
       }
+    },
+    {
+      "number": 887,
+      "head": "7d7a5c86ae17c80e75f9a9f0e57c304c9015242b",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex 授权的正式发布执行者）",
+      "reviewId": "20261222-887-certified-recount-and-taoyuan-source",
+      "reviewedAtMain": "4de3cd749d8cfd1ad966c6bdaeaa00be730fedfc",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": false,
+      "freezeApproved": false,
+      "taskKeys": [
+        "research:recount:council:2026:66000:04",
+        "village:2026-township-regional:64000:source:2026-mayor:64000:桃源區",
+        "village:2026-township-regional:64000:source:2026-mayor:64000:茂林區",
+        "village:2026-township-regional:64000:source:2026-mayor:64000:那瑪夏區"
+      ],
+      "remaining": [
+        "D4 judicial lower-level recount returns not published; no village/precinct/town reassignment",
+        "15-ballot difference between derived court count and original ballots_cast unexplained; do not infer official ballots_cast"
+      ],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taichung-d4-judicial-recount/D4-SEALED-SCOPE.md",
+          "blob": "388adb11ab4db18cd0513b15da771b20a6eecb4d"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taichung-d4-judicial-recount/HANDOFF.md",
+          "blob": "0c3a9c10ac3e9c7bdb7ece6f1962a0ab564c33e9"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taichung-d4-judicial-recount/INTAKE-RECOUNT.md",
+          "blob": "2ce39ee7bc8148f3b06c38eecb12ddae3742a78c"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taichung-d4-judicial-recount/KAOHSIUNG-HANDOFF.md",
+          "blob": "e24a08563a14780a7cbb1ff0a09b14625ff52cf5"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taichung-d4-judicial-recount/TAOYUAN-DISTRICT-PROVENANCE.md",
+          "blob": "5819c8fdb770d381e88627ac6929072699d2d834"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taichung-d4-judicial-recount/build-recount-candidate.py",
+          "blob": "b76826db49c320ba9aaf52730181b9e44a101334"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taichung-d4-judicial-recount/build-taoyuan-register-evidence.py",
+          "blob": "ff5fb7caa05e10ac9ebf1cd2908811c59055a8d1"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taichung-d4-judicial-recount/court-115-61.pdf",
+          "blob": "1a380bc5ff396d2644b20c52c9d27b7addc1c397"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taichung-d4-judicial-recount/d4-held-import-receipt.json",
+          "blob": "2fab55832f22afefe134fd009c5fcf6670ccdfa3"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taichung-d4-judicial-recount/d4-version-separation-review.json",
+          "blob": "45d1a37e055b890f6f4de9babae81cfa9558ad08"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taichung-d4-judicial-recount/evidence.json",
+          "blob": "3cfc44501eeb1429b968cf25dda6e0ff804c5d62"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taichung-d4-judicial-recount/kaohsiung-source-review.json",
+          "blob": "8c74ca39da59ce842125b68cbd41cd7d8352932f"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taichung-d4-judicial-recount/recount-candidate.json",
+          "blob": "66c3e3fabea2cc800ccfe418af8eee1998cb93f9"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taichung-d4-judicial-recount/taoyuan-district-registered-voters-candidate.json",
+          "blob": "ee17a19dfbc74c74c8f7ef243a6faebc9074d69d"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taichung-d4-judicial-recount/verify-d4-held-import.py",
+          "blob": "243b3aec0760680dd34e9f560476ac5a20882670"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taichung-d4-judicial-recount/verify-d4-version-separation.py",
+          "blob": "2d7ade1b7c41eddeb6d20ac0432f5a0a8f248750"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taichung-d4-judicial-recount/verify-kaohsiung.py",
+          "blob": "90ffcc746a33c47d9eb56c90646810c3c39d0fda"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-taichung-d4-judicial-recount/verify.py",
+          "blob": "aabb316da1863bd372e1f2409cbb0b39700b1351"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-2026.json",
+          "blob": "bcab9af5932fbec3f7eea1a23b8af52ee600ccc3"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-2026-readjudicated-results.json",
+          "blob": "ee960812518d7589500182aa51262068cef84181"
+        },
+        {
+          "kind": "production",
+          "path": "assets/history-2026-judicial-recount-statistics.json",
+          "blob": "8f811e4947cb21e9acf17d8f90fb4f1bcf934dd8"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-cec-2026-recount.js",
+          "blob": "4fba9324c13fae7b8ac144f1c131c49bc86789e2"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-2022.js",
+          "blob": "226841a50320863ca5acda0d7970f52ac50747d5"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/reviewed-scope-20261222-887.json",
+          "blob": "90043c2a5de5b1061e1af07996367e16bdb1e548"
+        }
+      ]
     },
     {
       "number": 889,

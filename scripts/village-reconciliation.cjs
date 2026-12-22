@@ -31,7 +31,7 @@ function archive(file){
 function compare(units,candidates,profile,votes){
  const stats={},actual={},issues=[];
  for(const u of units){
-  for(const k of fields)stats[k]=(stats[k]??0)+u.statistics?.[k];
+  for(const k of fields){const x=u.statistics?.[k];stats[k]=stats[k]===null||!Number.isSafeInteger(x)?null:(stats[k]??0)+x;}
   for(const [id,n] of u.votes||[]){
    const no=candidates.get(id);
    actual[no]=(actual[no]??0)+n;
@@ -39,7 +39,7 @@ function compare(units,candidates,profile,votes){
  }
  let checks=0;
  const check=(field,n,expected)=>{
-  if(!Number.isSafeInteger(expected))issues.push({field,state:'unknown'});
+  if(!Number.isSafeInteger(expected)||n===null)issues.push({field,state:'unknown'});
   else if(n!==expected)issues.push({field,state:'conflict',actual:n??null,expected});
   else checks++;
  };
@@ -281,6 +281,22 @@ function reconcile(s){
    if(s.year===1994&&s.countyCode==='64000'){const e=read('reports/research-handoffs/20261222-1994-1998-city-mayor/wrong-election-exclusion.json',p=>JSON.parse(fs.readFileSync(p)));const v=s.candidates.map(c=>ds.candidacies.find(x=>x.candidacy_id===c.id)?.votes);if(JSON.stringify(v)!==JSON.stringify(e['correct-signed-city-roster'].votesByNumber)||s.verification?.nccu?.villageMirrorWrongElection!==true||s.verification?.nccu?.cityPartySummaryOnly!==true)issues.push({scope:s.county,field:'wrong_election_exclusion',state:'conflict'});}
   }
   if(s.coverage.status==='complete'){const p=ds.contests.find(x=>x.election_id===s.year+'-mayor'&&x.county_name===c),v=Object.fromEntries(ds.candidacies.filter(x=>x.contest_id===p.contest_id).map(x=>[String(x.ballot_number),x.votes]));record(c,s.units,p,v);}
+  return {checks,issues};
+ }
+ if(s.year===1992&&s.office==='legislative'&&s.ballot==='regional'&&s.electionDate==='1992-12-19'){
+  const proof=read('reports/research-handoffs/20261222-1992-legislative-regional/scope-index.json.gz',p=>JSON.parse(zlib.gunzipSync(fs.readFileSync(p))))[s.countyCode];
+  if(!proof||s.coverageScope!=='legislative1992_tv_nccu_checked_towns'||JSON.stringify(s.coverage)!==JSON.stringify(proof.coverage)||s.units.length!==Object.keys(proof.units).length)return {checks,issues:[...issues,{scope:s.county,field:'legislative1992_scope',state:'conflict'}]};
+  const m=s.historicalReferenceScope?.unitCodes||{},ds=read('assets/history-legislative-1992.json',p=>JSON.parse(fs.readFileSync(p))),local=read('assets/history-legislative-1992-local.json',p=>JSON.parse(fs.readFileSync(p))).ballots.regional.districts;
+  for(const u of s.units){const p=proof.units[u.id];if(!p||p[0]!==u.nameOfficial||p[1]!==u.townCode||p[2]!==u.town||p[3]!==u.townOfficial||p[4]!==u.contestId||p[5]!==u.districtCode||p[6]!==(m[u.id]??null)||!['registered_voters','ballots_cast','valid_votes','invalid_votes'].every((k,i)=>u.statistics[k]===p[7][i])||JSON.stringify(u.votes)!==JSON.stringify(p[8])||u.invalidVotesBasis!==p[9]||JSON.stringify(u.officialVillageProfilePages)!==JSON.stringify(p[10])||(u.statisticsCoverage??null)!==p[11]||JSON.stringify(u.missingStatisticsFields??null)!==JSON.stringify(p[12])||(u.originalMissingStatisticsAsPrinted??null)!==p[13]||u.sourceCode!==null||(m[u.id]&&m[u.id]!==u.historicalHouseholdVillageCode))issues.push({scope:u.id,field:'legislative1992_scope',state:'conflict'});}
+  for(const id of new Set(s.units.map(u=>u.contestId))){
+   const c=ds.contests.find(x=>x.contest_id===id),q=local.find(x=>x.county===s.county&&x.district===c?.district_name);
+   if(!c||!q||c.county_name!==s.county){issues.push({scope:id,field:'legislative1992_contest',state:'conflict'});continue;}
+   for(const town of new Set(s.units.filter(u=>u.contestId===id).map(u=>u.town))){
+    const a=q.towns.find(x=>x[0]===town),rows=s.units.filter(u=>u.contestId===id&&u.town===town);if(!a){issues.push({scope:town,field:'legislative1992_parent',state:'conflict'});continue;}
+    const p=Object.fromEntries(['registered_voters','ballots_cast','valid_votes','invalid_votes'].map((k,i)=>[k,a[2][i]])),v=Object.fromEntries(ds.candidacies.filter(x=>x.contest_id===id).map(x=>[String(x.ballot_number),a[1][Number(x.ballot_number)-1]]));
+    record(town,rows,p,v);
+   }
+  }
   return {checks,issues};
  }
  if(s.year===1994&&s.office==='provincial-council'&&s.ballot==='regional'&&s.electionDate==='1994-12-03'){
