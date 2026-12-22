@@ -51,7 +51,7 @@ function backActions(){
  back.id='villageReturnParent';all.id='villageReturnAll';bar.append(back);if(parent.county)bar.append(all);return bar;
 }
 async function json(url){const ctrl=new AbortController(),t=setTimeout(()=>ctrl.abort(),30000);try{const r=await fetch(url,{signal:ctrl.signal});if(!r.ok)throw Error('资料读取失败 HTTP '+r.status);return await r.json()}finally{clearTimeout(t)}}
-async function getManifest(){if(manifest)return manifest;if(!manifestPromise)manifestPromise=json('assets/village-elections/manifest.json?v=20261222-pingtung04-indigenous-v1').then(m=>{if(m.schemaVersion!==1||!Array.isArray(m.datasets))throw Error('村里目录版本错误');return manifest=m}).catch(e=>{manifestPromise=null;throw e});return manifestPromise}
+async function getManifest(){if(manifest)return manifest;if(!manifestPromise)manifestPromise=json('assets/village-elections/manifest.json?v=20261222-combined24-v1').then(m=>{if(m.schemaVersion!==1||!Array.isArray(m.datasets))throw Error('村里目录版本错误');return manifest=m}).catch(e=>{manifestPromise=null;throw e});return manifestPromise}
 function ballotOptions(office=context.office){if(office==='national-assembly'&&context.year===2005)return [['party','名单票（政党或联盟）']];if(office==='township'&&[2014,2018,2022,2026].includes(context.year))return [['regional','乡镇市长'],['mountain','山地少数民族区长']];if(office==='council'){const present=root.History2022View?.combinedIdentities?.()||[],pooled=present.includes('indigenous')&&!present.includes('plains')&&!present.includes('mountain');return [['all','所有议员'],['regional','区域议员'],...(!pooled?[['plains','平地少数民族议员'],['mountain','山地少数民族议员']]:[]),...(present.includes('indigenous')?[['indigenous','少数民族（合设）议员']]:[])]}return office==='legislative'?[['all','所有民代'],['regional','区域民代'],...(context.year>=2008?[['party','不分区政党票']]:[]),['plains','平地少数民族民代'],['mountain','山地少数民族民代']]:[]}
 function effectiveBallot(){const ids=ballotOptions().map(([id])=>id);const selected=ids.includes(state.ballot)?state.ballot:ids.includes('all')?'all':ids[0]||'regional';if(context.office==='township'&&context.county&&selected==='regional'&&typeof manifest!=='undefined'&&manifest){const ordinary=datasetFor('regional'),indigenous=datasetFor('mountain');if(indigenous?.counties.some(x=>x.name===context.county)&&!ordinary?.counties.some(x=>x.name===context.county))return 'mountain';}return selected}
 function cycleDataset(m,office,year,ballot){
@@ -92,7 +92,7 @@ async function resolveTownScope({office,year,ballot='regional',county,town,distr
  }
  return {villageTown:codes[0],villageDistrict:districtCode,villageBallot:ballot};
 }
-async function shard(entry){if(shardCache.has(entry.file))return shardCache.get(entry.file);const revision=/^assets\/village-elections\/(2009-(?:mayor|council|township)-(?:regional|plains|mountain)\/|2010-(?:mayor|council)-(?:regional|plains|mountain)\/|(?:1996|2000)-president-regional\/|2005-national-assembly-party\/|(?:1997|2001)-mayor-regional\/|2005-mayor-regional\/|2004-legislative-(?:regional|plains|mountain)\/|2008-(?:president|legislative)-(?:regional|party|plains|mountain)\/|2012-(?:president|legislative)-(?:regional|party|plains|mountain)\/|2018-|2014-(?:mayor|township|council)-(?:regional|plains|mountain)\/)/.test(entry.file)?'?v=20261222-pingtung04-indigenous-v1':'';const x=await json(entry.file+revision),errors=C.validate(x);if(errors.length)throw Error(errors.join('；'));shardCache.set(entry.file,x);while(shardCache.size>6)shardCache.delete(shardCache.keys().next().value);return x}
+async function shard(entry){if(shardCache.has(entry.file))return shardCache.get(entry.file);const revision=/^assets\/village-elections\/(2009-(?:mayor|council|township)-(?:regional|plains|mountain)\/|2010-(?:mayor|council)-(?:regional|plains|mountain)\/|(?:1996|2000)-president-regional\/|2005-national-assembly-party\/|(?:1997|2001)-mayor-regional\/|2005-mayor-regional\/|2004-legislative-(?:regional|plains|mountain)\/|2008-(?:president|legislative)-(?:regional|party|plains|mountain)\/|2012-(?:president|legislative)-(?:regional|party|plains|mountain)\/|2018-|2014-(?:mayor|township|council)-(?:regional|plains|mountain)\/)/.test(entry.file)?'?v=20261222-combined24-v1':'';const x=await json(entry.file+revision),errors=C.validate(x);if(errors.length)throw Error(errors.join('；'));shardCache.set(entry.file,x);while(shardCache.size>6)shardCache.delete(shardCache.keys().next().value);return x}
 async function geometry(files){const out=[];for(const path of files){if(!geometryCache.has(path)){const repair=root.VillageGeometryRepair;
  const [rows,pack]=await Promise.all([json(path+'?v=20261212-historical1'),repair?.eligible(path)?repair.load(json):null]);
  if(!Array.isArray(rows)||!rows.length)throw Error('地图分片无效：'+path);
@@ -106,7 +106,7 @@ async function boundaryOverlay({office,year,ballot,county='',town=''}){
  const preferred=[...datasets].sort((a,b)=>Number(b.ballot===ballot)-Number(a.ballot===ballot));
  const entries=new Map();for(const d of preferred)for(const entry of d.counties)if((!county||entry.name===county)&&!entries.has(entry.code))entries.set(entry.code,entry);
  if(!entries.size)return {features:[],status:'unavailable',notes:[]};
- const registry=await json('assets/village-geography.json?v=20261222-pingtung04-indigenous-v1'),features=[],notes=new Set(),missing=[];
+ const registry=await json('assets/village-geography.json?v=20261222-combined24-v1'),features=[],notes=new Set(),missing=[];
  for(const entry of entries.values()){
   try{
    const source=await shard(entry),plan=C.shardGeometrySelection(registry,source);
@@ -126,17 +126,38 @@ async function loadDataset(d,run,registry,geometryRunCache){
  // Dates come from the original county shard, not the election-year dropdown.
  // Group identical file lists to avoid repeatedly fetching national reference shards.
  const groups=new Map();for(const s of shards){const plan=C.shardGeometrySelection(registry,s);geometryByCounty.set(s.countyCode,plan);if(plan.status==='boundary_pending')continue;const key=JSON.stringify(plan.files);if(!groups.has(key))groups.set(key,[]);groups.get(key).push(s)}
- for(const [key,group] of groups){if(run!==request)return;try{const files=JSON.parse(key);if(!files.length)throw Error('无地图分片');if(!geometryRunCache.has(key))geometryRunCache.set(key,geometry(files));const features=await geometryRunCache.get(key);for(const s of group){const countyFeatures=C.usableVillageFeatures(s,features).filter(f=>f.county===s.county);if(!countyFeatures.length)throw Error('地图县市范围缺失：'+s.county);countyGeometry.set(s.countyCode,countyFeatures);for(const [id,f] of C.shardReferenceMatches(s,countyFeatures))matches.set(id,f)}}catch(e){for(const s of group){const p=geometryByCounty.get(s.countyCode);geometryByCounty.set(s.countyCode,{...p,status:'read_failure',error:e.message});for(const u of s.units)matches.delete(u.id)}}}
- if(run!==request)return;
  const combined=new Map();
- for(const s of shards)for(const [id,f] of C.shardCombinedReferences(s,countyGeometry.get(s.countyCode)||[]))combined.set(id,f);
-
+ function unavailable(s,e){
+  const p=geometryByCounty.get(s.countyCode);
+  geometryByCounty.set(s.countyCode,{...p,status:'read_failure',error:e.message});
+ }
+ for(const [key,group] of groups){
+  if(run!==request)return;
+  let features;
+  try{
+   const files=JSON.parse(key);if(!files.length)throw Error('无地图分片');
+   if(!geometryRunCache.has(key))geometryRunCache.set(key,geometry(files));
+   features=await geometryRunCache.get(key);
+  }catch(e){geometryRunCache.delete(key);for(const s of group)unavailable(s,e);continue}
+  // A shared file can contain several counties. Commit each county only
+  // after both single and combined joins succeed for that county.
+  for(const s of group)try{
+   const countyFeatures=C.usableVillageFeatures(s,features).filter(f=>f.county===s.county);
+   if(!countyFeatures.length)throw Error('地图县市范围缺失：'+s.county);
+   const singles=C.shardReferenceMatches(s,countyFeatures);
+   const groupsForCounty=C.shardCombinedReferences(s,countyFeatures);
+   countyGeometry.set(s.countyCode,countyFeatures);
+   for(const [id,f] of singles)matches.set(id,f);
+   for(const [id,f] of groupsForCounty)combined.set(id,f);
+  }catch(e){unavailable(s,e)}
+ }
+ if(run!==request)return;
  return {d,shards,candidates,units,matches,combined,features:new Map([...matches,...combined]),registry,geometryByCounty,countyGeometry};
 }
 async function load(){const run=++request;pending=true;error='';allData=null;ballotPages.clear();draw();try{
  await getManifest();if(run!==request)return;const all=effectiveBallot()==='all',d=dataset();if(all)state.ballot='all';
  if(!d){loaded=null;pending=false;draw();return}
- const registry=await json('assets/village-geography.json?v=20261222-pingtung04-indigenous-v1'),geometryRunCache=new Map();
+ const registry=await json('assets/village-geography.json?v=20261222-combined24-v1'),geometryRunCache=new Map();
  if(run!==request)return;
  if(all){
   const panels=[];for(const [ballot,label] of ballotOptions().slice(1)){if(run!==request)return;const ds=datasetFor(ballot);let data=null,readError='';try{if(ds)data=await loadDataset(ds,run,registry,geometryRunCache)}catch(e){readError=e.message}panels.push({ballot,label,dataset:ds,data,readError})}

@@ -1689,7 +1689,37 @@ function shardReferenceMatches(s,features){
  for(const [id,g] of matches)if(claims.get(g.id)>1)matches.delete(id);
  return matches;
 }
-function shardCombinedReferences(s,features){if(s?.historicalReferenceScope?.version==='atlas-10711-final-four-corroborated')return matsu2018Combined(s,features);if(s?.historicalReferenceScope)return new Map();features=usableVillageFeatures(s,features);return datedReferenceScope(s)?new Map():combinedReferences(datedDisplayUnits(s,features),features)}
+// The 2024 CEC files retain zero member rows alongside named aggregate
+// returns. Suppress only their duplicate geometry claims, never the rows.
+function combinedDisplayUnits(s,features){
+ const units=datedDisplayUnits(s,features);
+ if(s.year!==2024||s.electionDate!=='2024-01-13'||s.office!=='legislative'||!['plains','mountain'].includes(s.ballot))return units;
+ const omitted=new Set(),byCode=new Map(),byShape=new Map();
+ for(const u of units)byCode.set(u.sourceCode,byCode.has(u.sourceCode)?null:u);
+ for(const f of features)byShape.set(f.id,byShape.has(f.id)?null:f);
+ for(const group of units){
+  if(group.unitType!=='combined'||group.verification!=='source_and_parent_reconciled'||group.scopeReason)continue;
+  const names=group.name.split('、'),official=group.nameOfficial?.split('、'),codes=group.memberSourceCodes;
+  if(!codes||codes.length<2||codes.length!==names.length||official?.length!==codes.length||new Set(codes).size!==codes.length)continue;
+  const placeholders=[];
+  const valid=codes.every((code,i)=>{
+   if(!/^\d{8}0\d{3}$/.test(code)||!code.startsWith(group.townCode))return false;
+   const f=byShape.get(group.townCode+code.slice(-3));
+   if(!f||f.townId!==group.townCode||f.county!==s.county||f.name!==names[i]||f.nameOfficial!==official[i])return false;
+   if(!byCode.has(code))return true;
+   const u=byCode.get(code);
+   if(!u||u.unitType!=='unresolved'||u.scopeReason!=='single_line_also_in_merged_scope'||
+      u.verification!=='source_and_parent_reconciled'||u.townCode!==group.townCode||u.districtCode!==group.districtCode||
+      u.name!==names[i]||u.nameOfficial!==official[i]||u.memberSourceCodes?.length!==1||u.memberSourceCodes[0]!==code||
+      !['registered_voters','ballots_cast','valid_votes','invalid_votes'].every(k=>u.statistics?.[k]===0)||
+      !u.votes?.length||u.votes.some(([,v])=>v!==0))return false;
+   placeholders.push(u);return true;
+  });
+  if(valid)for(const u of placeholders)omitted.add(u);
+ }
+ return units.filter(u=>!omitted.has(u));
+}
+function shardCombinedReferences(s,features){if(s?.historicalReferenceScope?.version==='atlas-10711-final-four-corroborated')return matsu2018Combined(s,features);if(s?.historicalReferenceScope)return new Map();features=usableVillageFeatures(s,features);return datedReferenceScope(s)?new Map():combinedReferences(combinedDisplayUnits(s,features),features)}
 
 function geometryLabel(g){return !g||g.status==='boundary_pending'?'当届边界待核':g.status==='read_failure'?'图资读取失败（'+g.date+'）':g.status==='historical_reference'?'历史参考边界 '+(g.displayDate||g.date):'现行参考边界 '+g.date}
 function divisionChanges(registry,u){
