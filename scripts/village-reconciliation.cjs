@@ -121,6 +121,17 @@ function reconcile(s){
   }
  }
 
+
+ if(s.year===2014&&s.office==='township'&&s.ballot==='regional'){
+  const proof=read('reports/research-handoffs/20261222-2014-ordinary-township/scope-index.json',p=>JSON.parse(fs.readFileSync(p)))[s.countyCode];
+  const data=read('assets/history-local-2014.json',p=>JSON.parse(fs.readFileSync(p)));
+  if(!proof||s.units.length!==Object.keys(proof).length||new Set(s.units.map(u=>u.id)).size!==s.units.length)return {checks,issues:[...issues,{scope:s.county,field:'ordinary_township_scope',state:'conflict'}]};
+  const contests=data.contests.filter(c=>c.election_id==='2014-township'&&c.county_name===s.county&&c.electorate==='regional'),batches=new Map(contests.map(c=>[c.contest_id,[]]));
+  if(!contests.length)return {checks,issues:[...issues,{scope:s.county,field:'ordinary_township_parent',state:'conflict'}]};
+  for(const u of s.units){const r=proof[u.id];if(!r||u.nameOfficial!==r[0]||u.townCode!==r[1]||u.unitType!==r[2]||u.sourceCode!==r[3]||u.town!==r[4]||u.contestId!==r[5]||!batches.has(u.contestId)){issues.push({scope:u.id,field:'ordinary_township_scope',state:'conflict'});continue;}batches.get(u.contestId).push(u);}
+  for(const contest of contests){const roster=data.candidacies.filter(c=>c.contest_id===contest.contest_id),ids=new Set(roster.map(c=>c.candidacy_id)),group=batches.get(contest.contest_id);if(!roster.length||!group.length||group.some(u=>u.votes.length!==ids.size||u.votes.some(([id])=>!ids.has(id))))issues.push({scope:contest.contest_id,field:'ordinary_township_candidates',state:'conflict'});record(contest.contest_id,group,contest,Object.fromEntries(roster.map(c=>[c.ballot_number,c.votes])));}
+  return {checks,issues};
+ }
  if([2014,2022,2026].includes(s.year)&&s.office==='township'&&s.ballot==='mountain'){
   const proof=read('reports/research-handoffs/20261222-mountain-chief-three-years/scope-index.json',p=>JSON.parse(fs.readFileSync(p)))[s.year+'-'+s.countyCode];
   const data=read('assets/history-'+(s.year===2014?'local-2014':s.year)+'.json',p=>JSON.parse(fs.readFileSync(p)));
