@@ -101,10 +101,15 @@ test('Penghu keeps 0105 notice, printed reporting scope and shared returns apart
 
 test('Nominal precinct announcements are scoped by date and do not create any votes',()=>{
  const early=index.regular.filter(r=>r.year===2012&&r.county==='连江县'&&r.noticeFile);
- assert.equal(early.length,2);
+ assert.equal(early.length,5);
  for(const r of early){
-  assert.equal(r.noticeStations,8);assert.equal(r.status.votes,'missing');
-  assert.equal(r.status.mapping,'partial_verified');assert.ok(!r.file);
+  // Real 2012 original aggregate returns were added independently of the nominal notice.
+  assert.equal(r.noticeStations,8);assert.equal(r.status.votes,'partial');
+  assert.equal(r.status.mapping,'unknown');assert.ok(r.file);
+  const s=require('../'+r.file);
+  assert.equal(s.units.length,8);assert.equal(s.units.filter(u=>u.unitType==='combined').length,7);
+  assert.equal(s.units.filter(u=>u.unitType==='village').length,1);
+  assert.ok(s.units.every(u=>u.sourceGrain==='official_aggregate_village_record'&&!u.stationIds));
  }
  const old=require('../assets/village-precincts/2012-lienchiang-notice.json');
  const now=require('../assets/village-precincts/2024-lienchiang-notice.json');

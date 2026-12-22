@@ -1,0 +1,75 @@
+{
+  "recount": {
+    "url": "https://web.cec.gov.tw/api/file/183df2e1-9529-4bce-839e-ddf477978033.pdf",
+    "pages": [
+      6,
+      7,
+      8
+    ],
+    "sha256": "4ee862cc6ee3ae0eac52a5d45a51969f4c3850dcfd784ff7362c8f67b8dff04f",
+    "station": "臺中市南區第1130投開票所",
+    "original": {
+      "3": 545,
+      "4": 262,
+      "5": 656
+    },
+    "recount": {
+      "3": 443,
+      "4": 163,
+      "5": 556
+    },
+    "delta": {
+      "3": -102,
+      "4": -99,
+      "5": -100
+    },
+    "national_before": {
+      "3": 4556526,
+      "4": 1178896,
+      "5": 5863379
+    },
+    "national_after": {
+      "3": 4556424,
+      "4": 1178797,
+      "5": 5863279
+    },
+    "seatAllocationUnchanged": true,
+    "mirrorStationMatches": [
+      [
+        [
+          "03",
+          "000",
+          "01",
+          "023",
+          "0489",
+          "1130"
+        ],
+        {
+          "1": 16,
+          "2": 5,
+          "3": 443,
+          "4": 163,
+          "5": 556,
+          "6": 16,
+          "7": 22,
+          "8": 19,
+          "9": 76,
+          "10": 0,
+          "11": 0
+        }
+      ]
+    ]
+  },
+  "nomination": {
+    "url": "https://web.cec.gov.tw/api/file/535f48d3-0dd4-44ac-9215-e863068abf17.pdf",
+    "page": 5,
+    "sha256": "1fa327158425a57a71d437289ac99ec56d952b4a192b5b13f5b414fd3f282a24",
+    "candidate": "黃嘉華",
+    "scope": "桃園縣第5選舉區",
+    "party": "人民最大黨",
+    "votes": 717,
+    "nccuDifference": "misclassified as 中華台商愛國黨; original candidate register and direct CEC code153 agree"
+  },
+  "islandNCCUDifference": "Within plains/mountain/party PDF, Kinmen and Lienchiang named rows are swapped relative to original hierarchy, TV and formal town totals. Direct CEC further replay pending. No label swapping in formal data.",
+  "hualienDirectScope": "Direct CEC labels 民主里、民治里 and 民族里、民權里 vs mirror abbreviated. Preserve combined scope and do not single-color."
+}

@@ -3859,6 +3859,81 @@
       "attribution": "内政部 SEGIS 2011-01、村里界空间图层历次变更说明；Kaz9487/tw-election-atlas 简化转制；桃园另据内政部2014改制前后区里名称代码对照表；历史参考非当届法定界",
       "license": "https://data.gov.tw/license",
       "exactElectionDayBoundary": false
+    },
+    {
+      "version": "atlas-segis-201101-2012-national-corroborated",
+      "date": "2011-01-01",
+      "datePrecision": "month",
+      "displayDate": "2011-01（2012年大选历史参考）",
+      "available": true,
+      "status": "historical_reference",
+      "electionScope": {
+        "2012-01-14": {
+          "president": [
+            "regional"
+          ],
+          "legislative": [
+            "regional",
+            "party",
+            "plains",
+            "mountain"
+          ]
+        }
+      },
+      "countyFiles": {
+        "63000": "assets/village-history/2011-01-01/63000-2012-reference.json",
+        "65000": "assets/village-history/2011-01-01/65000-2012-reference.json",
+        "66000": "assets/village-history/2011-01-01/66000-2012-reference.json",
+        "67000": "assets/village-history/2011-01-01/67000-2012-reference.json",
+        "64000": "assets/village-history/2011-01-01/64000-2012-reference.json",
+        "10002": "assets/village-history/2011-01-01/10002-2012-reference.json",
+        "10003": "assets/village-history/2011-01-01/10003-2012-reference.json",
+        "10004": "assets/village-history/2011-01-01/10004-2012-reference.json",
+        "10005": "assets/village-history/2011-01-01/10005-2012-reference.json",
+        "10007": "assets/village-history/2011-01-01/10007-2012-reference.json",
+        "10008": "assets/village-history/2011-01-01/10008-2012-reference.json",
+        "10009": "assets/village-history/2011-01-01/10009-2012-reference.json",
+        "10010": "assets/village-history/2011-01-01/10010-2012-reference.json",
+        "10013": "assets/village-history/2011-01-01/10013-2012-reference.json",
+        "10014": "assets/village-history/2011-01-01/10014-2012-reference.json",
+        "10015": "assets/village-history/2011-01-01/10015-2012-reference.json",
+        "10016": "assets/village-history/2011-01-01/10016-2012-reference.json",
+        "10017": "assets/village-history/2011-01-01/10017-2012-reference.json",
+        "10018": "assets/village-history/2011-01-01/10018-2012-reference.json",
+        "10020": "assets/village-history/2011-01-01/10020-2012-reference.json",
+        "09020": "assets/village-history/2011-01-01/09020-2012-reference.json",
+        "09007": "assets/village-history/2011-01-01/09007-2012-reference.json"
+      },
+      "sha256": "6571a56bfdd0a75832e89b92fa84f557a921baa1898475fbcad8aca917580b05",
+      "sha256Basis": "sha256(concatenated lowercase SHA-256 of render files sorted by county code)",
+      "renderSHA256ByCounty": {
+        "63000": "8e02d635cf95c51716da77641a3e3335009bbc61e76b31f960c212ba0301c553",
+        "65000": "b64e87b84be7520f9e27a85b48e1214fa5326582c39611925c85d3c7fe8bdc4e",
+        "66000": "8325bb2dfeeffc5408ca4ec66ee4272debede19806d688dfa40a421fdcc37ccd",
+        "67000": "0629ecff887e3ae5d4fbdabe5af25d58635e2bdd92c87d1692425166bbcfb9a2",
+        "64000": "abdc55cedb9e8febccef2bc9c0b71798ad003192510225b67ceb41033e490717",
+        "10002": "2081f11bdee257926e8e1b74d3e38b5c32a75fc5eed646d8985ca553b9a50da0",
+        "10003": "790f62abac2488f5400f620ab542ceb7b8cc7e4d6a12aa2178eb3474e54a9a2f",
+        "10004": "9870eab9ec4083eceee688bf0a522b8d78c60ea06b82455b3ca04738ab0a104a",
+        "10005": "9c1d65227d384cd6c356c92a83bcf917f6d060d7999a9ab001c8e26ae5c1bae5",
+        "10007": "7b4cb0543bf663bf4eb8f2ca2f5658d3834ca1d60e47c596205f6a49e7299a7e",
+        "10008": "fb885ca87264cc65ceb7869ed7fb80f616a35c2c409368bd97f4d9f9a2d6b673",
+        "10009": "184659d0963ad540b307c33b357ae5bcd3770be6e1b034a5fee40a9c53b43522",
+        "10010": "bb3b682ef6f84bd489b2e3ce1f7abe02accdbb45e3a82ba76da3a30cbc98c943",
+        "10013": "4d83604fa84e696f7b932cfd288b5a60539c74f342afd353335bfe4b5c850c5b",
+        "10014": "e5456906782cecc052d7c585cb3096060b4b65ab77e77e0bfb3e66a8c86e24ee",
+        "10015": "bca03cf4e8b15fb9758939ab03ff5df66931fe910829f334165c38f29586e301",
+        "10016": "17b00e86c15bbe231cbf367bf2a0d6cb2d32ec1bec7bd0185babd5dea77fb1c2",
+        "10017": "791c7bee0f49cb36dda4074a467d5ba287bfe12024f078efc07abbe0096ac8ae",
+        "10018": "0dd5091271eea6ba0a023d0f121d9c88dbc1f12dd5db643228fe4515e1d3cdb1",
+        "10020": "7a3278380509d02958bfa0580533237384a489355de93ae03ca9faef11afcfc7",
+        "09020": "a329415dc5b974147fe10b117ff84561d862ecdb4c762a8579427671a66bee1e",
+        "09007": "a1acd9f0b685699adbf295e2949627723f01ee940e3be126c40698e5d5739cbc"
+      },
+      "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012",
+      "attribution": "内政部 SEGIS 2011-01、村里界空间图层历次变更说明；Kaz9487/tw-election-atlas 简化转制；桃园另据内政部2014改制前后区里名称代码对照表；历史参考非当届法定界",
+      "exactElectionDayBoundary": false,
+      "notes": "SEGIS 10012历史村里图层（2011-01）；CEC当届镇码、原名、桃园官方旧里码对照。仅参考、未认证投票日法定边界；不分摊合报单位。"
     }
   ],
   "relations": [],
