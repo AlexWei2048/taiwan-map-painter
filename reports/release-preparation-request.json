@@ -1,14 +1,15 @@
 {
   "schemaVersion": 1,
-  "reviewRevision": "20261222-2018-yunlin-two-ballots",
-  "release": "release/20261222-2018-yunlin-two-ballots",
-  "base": "5164e05a065fc948311783bc41e28f7ffe4af283",
+  "reviewRevision": "20261222-2018-pingtung-tainan-batch",
+  "release": "release/20261222-2018-pingtung-tainan-batch",
+  "base": "e5e1109fc6d17fdef7736be90b536f9d67424c64",
   "acceptedCandidates": [
-    "c563641983d3ac956a86946c8fb4564e29247cb6"
+    "3326542ea5c3b7c14339d91933352366522e04c4"
   ],
   "remaining": [
-    "云林2018区域议员与乡镇市长，782直接村里单元、6064票格、3128统计，官方ODS每票种557所全部复放、台湾Votes同源6064格一致、政大40乡镇党别与有效票核验。",
-    "750历史参考图关联；32原单元保留票表不虚构着色；不认当届法定界。",
-    "已完成上一批#1265线上验证；dispatcher 40复核、0结案，freeze/reconcile跳过保护回读不可用，不手动闭件。"
+    "屏东2018四票种1,852直接村里记录、9,507票格、7,408统计，CEC原印689所×4逐格复放、TaiwanVotes 9,507格、政大132乡镇票种对账；1,844参考图关联、8原统计单元不着色。",
+    "台南2018三票种1,947直接村里记录、9,554票格、7,788统计；CEC表3原印1,322所×3、TaiwanVotes 9,554格、政大111乡镇票种核验；1,944新票种参考图关联及2既有市长参考图修复，公亲里原始几何无效保留表格。",
+    "不认当届法定边界，不拆合报、未解决范围和无效几何保留。两历史PR #335/#414 部分凭证，均未授权结案。",
+    "上一批#1266 Pages及verify-live、独立13/13线上文件通过；dispatcher预检39组、0批准及关闭，freeze/reconcile实际跳过。"
   ]
 }

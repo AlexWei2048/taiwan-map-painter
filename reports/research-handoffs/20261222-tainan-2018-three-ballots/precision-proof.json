@@ -1,0 +1,106 @@
+{
+  "sourceURL": "https://raw.githubusercontent.com/Kaz9487/tw-election-atlas/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/107/villages/67000.json",
+  "sourceSHA256": "ce1848c5191d9f1f7f37daeeb2f5e93d6c4d315b5b706a468ccdf923b9b08c86",
+  "priorSHA256": "54ef16701f638323243502e5174c871e659c5cbb37be07c6ff2225e6c7256c13",
+  "renderSHA256": "a5a219d87bc68f014234f045e72157dfdcd54b5075059e67aa5ddcb1daa36cf8",
+  "date": "2018-11-30",
+  "exactElectionDayBoundary": false,
+  "existingRowsUnchanged": 646,
+  "additions": [
+    {
+      "code": "67000140004",
+      "rawName": "檨林里",
+      "canonicalName": "檨林里",
+      "nameNormalization": "Unicode compatibility identity only",
+      "rawValid": true,
+      "sourceArea": 0.000275655246936124,
+      "neighbors": [
+        [
+          "67000210003",
+          0.0
+        ],
+        [
+          "67000210002",
+          0.0
+        ],
+        [
+          "67000140003",
+          0.0
+        ],
+        [
+          "67000140007",
+          0.0
+        ],
+        [
+          "67000140005",
+          0.0
+        ],
+        [
+          "67000070031",
+          0.0
+        ],
+        [
+          "67000210017",
+          0.0
+        ],
+        [
+          "67000210004",
+          0.0
+        ],
+        [
+          "67000070024",
+          0.0
+        ]
+      ],
+      "rounded2Valid": true,
+      "rounded4Valid": true,
+      "rounded4Area": 7.722271175000117,
+      "rounded6Valid": true,
+      "rounded6Area": 7.722203354427947,
+      "rounded8Area": 7.722203955704117,
+      "existingVerticesUnchanged": true
+    },
+    {
+      "code": "67000320016",
+      "rawName": "大德里",
+      "canonicalName": "大德里",
+      "nameNormalization": "exact",
+      "rawValid": true,
+      "sourceArea": 5.672061584305332e-06,
+      "neighbors": [
+        [
+          "67000320028",
+          0.0
+        ],
+        [
+          "67000320015",
+          0.0
+        ],
+        [
+          "67000320029",
+          0.0
+        ],
+        [
+          "67000320039",
+          0.0
+        ],
+        [
+          "67000330024",
+          0.0
+        ]
+      ],
+      "rounded2Valid": false,
+      "rounded4Valid": true,
+      "rounded4Area": 0.15908776000001268,
+      "rounded6Valid": true,
+      "rounded6Area": 0.15909017285549965,
+      "rounded8Area": 0.15909007018823473,
+      "existingVerticesUnchanged": true
+    }
+  ],
+  "held": {
+    "code": "67000350014",
+    "name": "公親里",
+    "reason": "source raw self intersection; no unsupported topology repair"
+  }
+}
