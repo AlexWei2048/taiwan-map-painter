@@ -639,6 +639,35 @@ function chiayiCounty2018CouncilMatches(s,features){
  return out;
 }
 
+const yunlin2018LocalReferenceHash='3307cd788e20328ec5a34cdea86cf85f20470b6b342e18eae57d31083395e5b2';
+function checkedYunlin2018LocalReference(s){
+ const a=s?.historicalReferenceScope,m=a?.unitCodes, ballot=s?.ballot;
+ return s?.year===2018&&s.electionDate==='2018-11-24'&&s.nature==='regular'&&s.countyCode==='10009'&&s.county==='云林县'&&s.mapRenderable===false&&
+  ((['council','township'].includes(s.office)&&ballot==='regional')&&a?.version==='atlas-10711-yunlin-council-township-corroborated')&&a.date==='2018-11-30'&&m&&!Array.isArray(m)&&Object.keys(m).length===375&&
+  new Set(Object.values(m)).size===375&&s.units?.length===391&&new Set(s.units.map(u=>u.id)).size===391&&s.units.every(u=>
+   u.unitType==='village'&&u.county===s.county&&u.countyCode===s.countyCode&&/^10009[0-9]{7}$/.test(u.sourceCode)&&
+   (s.office==='mayor'?u.votes?.every(([id])=>id.startsWith('2018-mayor:'+s.county+':regional:')):u.contestId?.startsWith('2018-'+s.office+':'+s.county+':'+ballot+':'))&&(["100090100018","100090100027","100090900005","100090900014","100090700006","100090700011","100090800004","100090400017","100090400023","100091100006","100091100011","100091300002","100091600001","100091800016","100091800021","100092000021"].includes(u.sourceCode)?!Object.hasOwn(m,u.id):m[u.id]===u.sourceCode.slice(0,8)+u.sourceCode.slice(-3)&&m[u.id].startsWith(u.townCode)));
+}
+function yunlin2018LocalPlan(registry,s){
+ const pending={status:'boundary_pending',version:null,date:null,files:[]};
+ if(!checkedYunlin2018LocalReference(s))return pending;
+ // The 11/30 cut is later than voting. The Yunlin reference match does not certify the election-day boundary.
+ const a=s.historicalReferenceScope,v=registry.versions?.find(x=>x.version===a.version&&x.date===a.date&&x.available===true&&x.status==='historical_reference'&&x.exactElectionDayBoundary===false);
+ const f='assets/village-history/2018-11-30/10009.json';
+ if(!v||v.countyFiles?.['10009']!==f||v.sha256!=='9cbda7cb89d86ba1f192388416b7f6ae2e209ce7b85bba9271da4716cac66c9e'||v.renderSHA256ByCounty?.['10009']!==yunlin2018LocalReferenceHash)return pending;
+ return {status:'historical_reference',version:v.version,date:v.date,displayDate:v.displayDate,files:[f],source:v.source,sha256:yunlin2018LocalReferenceHash,attribution:v.attribution,exactElectionDayBoundary:false};
+}
+function yunlin2018LocalMatches(s,features){
+ const out=new Map();if(!checkedYunlin2018LocalReference(s))return out;
+ const byId=new Map();
+ for(const f of features)byId.set(f.id,byId.has(f.id)?null:f);
+ for(const u of s.units){
+  const x=byId.get(s.historicalReferenceScope.unitCodes[u.id]);
+  if(x&&x.county===s.county&&x.townId===u.townCode&&x.nameOfficial===u.nameOfficial&&x.d)out.set(u.id,x);
+ }
+ return out;
+}
+
 const mayor2018Counts=Object.freeze({"09007":[9,1],"09020":[37,37],"10004":[192,192],"10005":[275,275],"10007":[589,586],"10008":[262,260],"10009":[391,375],"10010":[357,356],"10013":[463,461],"10014":[147,146],"10015":[176,175],"10017":[157,157],"10018":[122,120],"63000":[456,454],"65000":[1032,1027],"66000":[625,624],"67000":[649,646]});
 const mayor2018Version='atlas-10711-mayor-corroborated';
 function checkedMayor2018Reference(s){
@@ -742,6 +771,7 @@ function four2018Matches(s,features){
 }
 
 function shardGeometrySelection(registry,s){
+ if(s?.historicalReferenceScope?.version==='atlas-10711-yunlin-council-township-corroborated')return yunlin2018LocalPlan(registry,s);
  if(s?.historicalReferenceScope?.version==='atlas-10711-chiayi-county-taixing-precision')return chiayiCounty2018CouncilPlan(registry,s);
  if(s?.historicalReferenceScope?.version==='atlas-10711-chiayi-city-council-corroborated')return chiayiCity2018CouncilPlan(registry,s);
  if(s?.historicalReferenceScope?.version==='atlas-10711-kinmen-council-township-corroborated')return kinmen2018CouncilPlan(registry,s);
@@ -796,6 +826,7 @@ const canonicalCouncilReferenceAdds=Object.freeze({"10002-plains":{"2026-11-28:c
 // Both villages are documented in the same final vote and station-scope originals; map reference only.
 const taitungVillageScopeAdds=Object.freeze({"10014-plains":{"2026-11-28:council:10014:08:卑南鄉:美農村":["10014040007","美农村"],"2026-11-28:council:10014:11:東河鄉:北源村":["10014070001","北源村"]},"10014-mountain":{"2026-11-28:council:10014:12:卑南鄉:美農村":["10014040007","美农村"],"2026-11-28:council:10014:12:東河鄉:北源村":["10014070001","北源村"]}});
 function shardReferenceMatches(s,features){
+ if(s?.historicalReferenceScope?.version==='atlas-10711-yunlin-council-township-corroborated')return yunlin2018LocalMatches(s,features);
  if(s?.historicalReferenceScope?.version==='atlas-10711-chiayi-county-taixing-precision')return chiayiCounty2018CouncilMatches(s,features);
  if(s?.historicalReferenceScope?.version==='atlas-10711-chiayi-city-council-corroborated')return chiayiCity2018CouncilMatches(s,features);
  if(s?.historicalReferenceScope?.version==='atlas-10711-kinmen-council-township-corroborated')return kinmen2018CouncilMatches(s,features);
