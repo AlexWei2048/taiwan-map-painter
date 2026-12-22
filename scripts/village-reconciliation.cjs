@@ -123,8 +123,8 @@ function reconcile(s){
 
 
 
- if(s.year===2014&&s.office==='council'&&['63000','65000','68000','66000','67000','64000'].includes(s.countyCode)&&['regional','plains','mountain'].includes(s.ballot)){
-  const proof=read('reports/research-handoffs/20261222-2014-metro-council/scope-index.json.gz',p=>JSON.parse(zlib.gunzipSync(fs.readFileSync(p))))[s.countyCode+'-'+s.ballot];
+ if(s.year===2014&&s.office==='council'&&['regional','plains','mountain'].includes(s.ballot)){
+  const proof=read(['63000','65000','68000','66000','67000','64000'].includes(s.countyCode)?'reports/research-handoffs/20261222-2014-metro-council/scope-index.json.gz':'reports/research-handoffs/20261222-2014-county-council/scope-index.json.gz',p=>JSON.parse(zlib.gunzipSync(fs.readFileSync(p))))[s.countyCode+'-'+s.ballot];
   const data=read('assets/history-local-2014.json',p=>JSON.parse(fs.readFileSync(p))),towns=read('assets/history-council-town-2014.json',p=>JSON.parse(fs.readFileSync(p)));
   if(!proof||s.units.length!==Object.keys(proof).length||new Set(s.units.map(u=>u.id)).size!==s.units.length)return {checks,issues:[...issues,{scope:s.county,field:'metro2014_council_scope',state:'conflict'}]};
   const contests=data.contests.filter(c=>c.election_id==='2014-council'&&c.county_name===s.county&&c.electorate===s.ballot),batches=new Map(contests.map(c=>[c.contest_id,[]]));
