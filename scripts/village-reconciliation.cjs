@@ -904,6 +904,11 @@ function reconcile(s){
   record(s.county,s.units,stats(q.county[s.county]),Object.fromEntries(roster.map(x=>[x.ballot_number,x.votes])));
  }else if(localContest){
   const parent=read('assets/history-'+s.year+'.json',p=>JSON.parse(fs.readFileSync(p)));
+  if(s.year===2026&&s.office==='council'&&s.countyCode==='10013'&&['plains','mountain'].includes(s.ballot)&&s.coverageScope==='pt681_'+s.ballot+'_disjoint_verified_villages'){
+   const readJSON=file=>read(file,p=>JSON.parse(fs.readFileSync(p)));
+   const result=require('./council-reporting-pingtung-681-village-audit.cjs').audit(readJSON,s,parent);
+   return {checks:checks+result.checks,issues:[...issues,...result.issues]};
+  }
   // This one exact non-overlapping two-layer return never turns archived groups
   // into new canonical rows. All town and district parents must still close.
   if(s.year===2026&&s.office==='council'&&s.ballot==='mountain'&&s.countyCode==='64000'){
