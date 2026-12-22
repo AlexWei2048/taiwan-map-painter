@@ -6,6 +6,6 @@ test('1992 partial printed values retain independently verified vote data and ex
  assert.equal(a.reduce((n,x)=>n+x.partialStatisticsUnits,0),2594);assert.equal(a.reduce((n,x)=>n+x.missingStatisticsCells,0),7548);
  const q=read('reports/village-backfill-queue.json').tasks.filter(x=>x.year===1992&&x.office==='legislative'&&x.fields.some(k=>k.startsWith('village_statistics:')));
  assert.equal(q.length,116);assert.equal(q.filter(x=>x.fields.includes('village_statistics:ballots_cast')).length,116);assert.equal(q.filter(x=>x.fields.includes('village_statistics:invalid_votes')).length,116);assert.equal(q.filter(x=>x.fields.includes('village_statistics:registered_voters')).length,99);assert.ok(q.every(x=>!x.fields.includes('remaining_village_returns')));
- const c=r.regular.filter(x=>x.year===1998&&x.office==='council'&&x.partialStatisticsUnits);assert.equal(c.reduce((n,x)=>n+x.partialStatisticsUnits,0),3065);assert.equal(c.reduce((n,x)=>n+x.missingStatisticsCells,0),10915);
+ const c=r.regular.filter(x=>x.year===1998&&x.office==='council'&&x.partialStatisticsUnits);assert.ok(c.every(x=>x.status.statistics==='partial'&&x.status.votes==='partial_verified'));assert.equal(c.reduce((n,x)=>n+x.partialStatisticsUnits,0),3065);assert.equal(c.reduce((n,x)=>n+x.missingStatisticsCells,0),10915);
  assert.equal(r.summary.partialStatisticsUnits,5659);assert.equal(r.summary.missingStatisticsCells,18463);
 });

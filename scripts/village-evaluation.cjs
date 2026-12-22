@@ -176,7 +176,7 @@ function publish(read,save,report,tasks,recorded,summary){
  for(const r of recorded.filter(r=>r.year===1998&&r.office==='council')){
   const s=read(r.file);if(s.electionDate!=='1998-01-24'||s.coverageScope!=='council1998_nccu_checked_towns')continue;
   if(s.coverage.status==='partial'){
-   r.state='partial';r.status.votes=r.status.statistics='partial_verified';
+   r.state='partial';r.status.votes='partial_verified';r.status.statistics=r.partialStatisticsUnits?'partial':'partial_verified';
    for(const t of s.coverage.remainingTowns)tasks.push({id:'village:'+r.id+':remaining-town:'+t.district+':'+t.town,year:r.year,office:r.office,ballot:r.ballot,county:r.county,town:t.town,state:'pending',fields:['remaining_village_returns','remaining_village_statistics','conflict_review','boundary','mapping'],dataFile:r.file});
   }
  }
