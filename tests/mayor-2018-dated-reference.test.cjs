@@ -1,0 +1,22 @@
+const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),V=require('../history-village-core');
+const load=p=>JSON.parse(fs.readFileSync(p,'utf8'));
+test('2018 mayor separately uses only the 5,892 exact, corroborated historical shapes',()=>{
+ const p=load('reports/research-handoffs/20261222-2018-mayor-reference-corroboration/map18-proof.json');
+ const reg=load('assets/village-geography.json');
+ let total=0,held=0;
+ for(const [code,scope] of Object.entries(p.counties)){
+  const s=load('assets/village-elections/2018-mayor-regional/'+code+'.json');
+  const plan=V.shardGeometrySelection(reg,s);
+  assert.equal(plan.status,'historical_reference',code);
+  assert.equal(plan.date,'2018-11-30');assert.equal(plan.exactElectionDayBoundary,false);
+  const features=plan.files.flatMap(load);
+  const m=V.shardReferenceMatches(s,features);assert.deepEqual(Object.fromEntries([...m].map(([i,g])=>[i,g.id])),scope.matches,code);
+  assert.equal(V.shardCombinedReferences(s,features).size,0);
+  assert.ok(scope.held.every(([id])=>!m.has(id)));
+  const wrong=structuredClone(s);wrong.office='council';assert.equal(V.shardGeometrySelection(reg,wrong).status,'boundary_pending');
+  const duplicate=structuredClone(s);if(m.size>1){const [i,j]=Object.keys(duplicate.historicalReferenceScope.unitCodes);duplicate.historicalReferenceScope.unitCodes[i]=duplicate.historicalReferenceScope.unitCodes[j];assert.equal(V.shardGeometrySelection(reg,duplicate).status,'boundary_pending');}
+  total+=m.size;held+=scope.held.length;
+ }
+ assert.deepEqual([total,held],[5892,47]);
+ for(const code of ['10016','10020','64000','68000'])assert.equal(V.shardGeometrySelection(reg,load('assets/village-elections/2018-mayor-regional/'+code+'.json')).status,'boundary_pending',code);
+});

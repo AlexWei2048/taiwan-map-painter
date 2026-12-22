@@ -5,16 +5,19 @@ let browser;
 const base=process.env.MAP_TEST_URL||'http://127.0.0.1:8765/';
 before(async()=>{browser=await chromium.launch({headless:true,...(process.env.CHROMIUM_EXECUTABLE_PATH?{executablePath:process.env.CHROMIUM_EXECUTABLE_PATH}:{})});});
 after(async()=>browser.close());
+const expectedMaps={"65000":1027,"66000":624};
 const cases=[['台中市','66000',625,1875]];
-for(const [name,county,count,rows] of cases)test(name+' 2018 mayor reads original village tables without coloring uncertain boundaries',{timeout:65000},async t=>{
+for(const [name,county,count,rows] of cases)test(name+' 2018 mayor reads original village tables with only corroborated historical shapes',{timeout:65000},async t=>{
+ const n=expectedMaps[county]||0;
  const p=await browser.newPage({viewport:{width:1280,height:920}});t.after(()=>p.close());
  await p.route('https://static.cloudflareinsights.com/**',r=>r.fulfill({body:''}));
  const errors=[];p.on('pageerror',e=>errors.push(e.message));
  await p.goto(base+'#/history/mayor/2018/'+encodeURIComponent(name)+'?level=village');
  await p.locator("#villageResultsSection").waitFor({timeout:30000});
  await p.waitForFunction(code=>globalThis.HistoryVillages?.getData()?.shards[0]?.countyCode===code,county);
- assert.deepEqual(await p.evaluate(code=>{const d=HistoryVillages.getData();return[d.units.length,d.units.reduce((n,u)=>n+u.votes.length,0),d.matches.size,d.geometryByCounty.get(code).status];},county),[count,rows,0,'boundary_pending']);
+ assert.deepEqual(await p.evaluate(code=>{const d=HistoryVillages.getData();return[d.units.length,d.units.reduce((n,u)=>n+u.votes.length,0),d.matches.size,d.geometryByCounty.get(code).status];},county),[count,rows,n,n?'historical_reference':'boundary_pending']);
  await p.click('#villageView-results');assert.ok(await p.locator('#villageResultsSection tbody tr').count()>0);
- assert.equal(await p.locator('#villageMap path[data-unit]').count(),0);
+ assert.equal(await p.locator('#villageMap path[data-unit]').count(),n);
+ assert.deepEqual(await p.evaluate(code=>{const g=HistoryVillages.getData().geometryByCounty.get(code);return [g.date,g.exactElectionDayBoundary];},county),n?['2018-11-30',false]:[null,undefined]);
  assert.deepEqual(errors,[]);
 });

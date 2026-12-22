@@ -15,7 +15,7 @@ for(const [code,units,towns,checks,votes,stats,basis] of [
   assert.equal(s.tally_basis,basis);assert.ok(s.units.every(u=>u.tally_basis===basis&&u.unitType==='village'));
   assert.deepEqual(s.units.reduce((a,x)=>a.map((v,i)=>v+x.votes[i][1]),votes.map(()=>0)),votes);
   assert.deepEqual(['registered_voters','ballots_cast','valid_votes','invalid_votes'].map(k=>s.units.reduce((n,u)=>n+u.statistics[k],0)),stats);
-  assert.equal(C.shardGeometrySelection(g,s).status,'boundary_pending');
+  assert.equal(C.shardGeometrySelection(g,s).status, 'historical_reference');
   if(basis){const u=s.units.find(x=>x.sourceCode==='630000100015');assert.deepEqual(u.votes.map(x=>x[1]),[15,1474,490,1292,11]);}
  });
 }

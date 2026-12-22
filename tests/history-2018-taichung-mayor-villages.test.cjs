@@ -12,6 +12,6 @@ test('2018 Taichung mayor: original village results reconcile to the city and al
  A.deepEqual(['registered_voters','ballots_cast','valid_votes','invalid_votes'].map(k=>s.units.reduce((n,u)=>n+u.statistics[k],0)),[2213789,1493365,1463770,29595]);
  const sample=s.units.find(u=>u.sourceCode==='660002700002');
  A.equal(sample.nameOfficial,'長億里'); A.deepEqual(sample.votes.map(x=>x[1]),[41,1499,1973]);
- A.equal(C.shardGeometrySelection(G,s).status,'boundary_pending');
+ A.equal(C.shardGeometrySelection(G,s).status, 'historical_reference');
  A.ok(s.units.every(u=>u.boundaryStatus==='missing'&&u.comparability==='unverified'));
 });

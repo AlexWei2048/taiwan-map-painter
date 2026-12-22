@@ -8,7 +8,7 @@ test('Historical reference layers are restricted to the relevant dates and ballo
   const s=read(e.file),plan=V.shardGeometrySelection(registry,s);
   const old=V.shardGeometrySelection(prior,s);
   if(!plan.version?.startsWith('atlas-')){assert.deepEqual(plan,old);continue}
-  assert.equal(plan.status,'historical_reference');assert.ok(plan.date<=s.electionDate||(plan.version==='atlas-10711-yilan-corroborated'&&s.countyCode==='10002'&&plan.date==='2018-11-30'&&s.electionDate==='2018-11-24'));
+  assert.equal(plan.status,'historical_reference');assert.ok(plan.date<=s.electionDate||(plan.version==='atlas-10711-mayor-corroborated'&&s.office==='mayor'&&s.ballot==='regional'&&plan.date==='2018-11-30'&&s.electionDate==='2018-11-24')||(plan.version==='atlas-10711-yilan-corroborated'&&s.countyCode==='10002'&&plan.date==='2018-11-30'&&s.electionDate==='2018-11-24'));
   const f=plan.files.flatMap(read),prev=old.files.flatMap(read).filter(x=>x.county===s.county);
   assert.ok(f.every(x=>x.county===s.county&&x.id.startsWith(x.townId)&&x.id!=='10013280006'&&x.d.endsWith('Z')&&x.box.every(Number.isFinite)));
   assert.equal(new Set(f.map(x=>x.id)).size,f.length);
@@ -27,8 +27,8 @@ test('Historical reference layers are restricted to the relevant dates and ballo
   gains+=m.size-a.size;groups+=b.size-c.size;
   stats[d.id]=(stats[d.id]||0)+m.size;
  }
- assert.deepEqual(stats,{'2014-mayor-regional':176,'2016-president-regional':7777,'2016-legislative-party':7238,'2016-legislative-regional':7645,'2016-legislative-plains':1546,'2016-legislative-mountain':1702,'2018-mayor-regional':233,'2018-township-regional':233,'2018-council-regional':233,'2018-council-plains':233,'2018-council-mountain':233,'2020-legislative-party':7074,'2020-legislative-plains':6990,'2020-legislative-mountain':6990,'2020-legislative-regional':7074,'2020-president-regional':7708,'2022-mayor-regional':7726,'2022-council-regional':7726,'2022-council-plains':6759,'2022-council-mountain':6246,'2022-township-regional':3232});
- assert.deepEqual([gains,groups],[68412,23]);
+ assert.deepEqual(stats,{'2014-mayor-regional':176,'2016-president-regional':7777,'2016-legislative-party':7238,'2016-legislative-regional':7645,'2016-legislative-plains':1546,'2016-legislative-mountain':1702,'2018-mayor-regional':6125,'2018-township-regional':233,'2018-council-regional':233,'2018-council-plains':233,'2018-council-mountain':233,'2020-legislative-party':7074,'2020-legislative-plains':6990,'2020-legislative-mountain':6990,'2020-legislative-regional':7074,'2020-president-regional':7708,'2022-mayor-regional':7726,'2022-council-regional':7726,'2022-council-plains':6759,'2022-council-mountain':6246,'2022-township-regional':3232});
+ assert.deepEqual([gains,groups],[74304,23]);
 });
 test('Offshore maps bind only date-specific legal ballots, never split returns, and check every member',()=>{
  const reconcile=require('../scripts/village-reconciliation.cjs').reconcile;
