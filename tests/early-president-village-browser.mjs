@@ -6,8 +6,10 @@ for(const year of [1996,2000])for(const e of m.datasets.find(d=>d.id===year+'-pr
  const u=expected.units.find(x=>Object.hasOwn(expected.historicalReferenceScope.unitCodes,x.id)&&x.statistics.valid_votes>0);
  const p=await b.newPage({viewport:{width:e.code==='09007'?430:1200,height:840}});t.after(()=>p.close());let errs=[];p.on('pageerror',e=>errs.push(e.message));
  await p.goto(base+'#/history/president/'+year+'/'+encodeURIComponent(e.name)+'?level=village');await p.locator('#villageResultsSection').waitFor();await p.waitForFunction(c=>HistoryVillages.getData()?.shards?.[0]?.countyCode===c,e.code);
+ const rebuilt=JSON.parse(await readFile(new URL('../assets/reverse-split-references.json',import.meta.url))).cases[[expected.year,expected.office,expected.ballot,e.code].join('-')];
+ const links=rebuilt?.links||[],single=links.filter(a=>a[6]==='village').length;
  const got=await p.evaluate(({code,id})=>{const d=HistoryVillages.getData(),g=d.geometryByCounty.get(code),u=d.units.find(x=>x.id===id);return [d.units.length,d.units.reduce((n,u)=>n+u.votes.length,0),d.matches.size,d.combined.size,g?.date??null,g?.exactElectionDayBoundary??false,u?.name??null,u?.votes??null,d.units.filter(u=>u.unitType!=='village').every(u=>!d.matches.has(u.id))]},{code:e.code,id:u?.id??null});
- assert.deepEqual(got,[expected.units.length,expected.units.reduce((n,u)=>n+u.votes.length,0),maps,0,maps?'2011-01-01':null,false,u?.name??null,u?.votes??null,true]);assert.equal(await p.locator('#villageMap path[data-unit]').count(),maps);
+ assert.deepEqual(got,[expected.units.length,expected.units.reduce((n,u)=>n+u.votes.length,0),maps+single,links.length-single,rebuilt&&e.code==='09007'?'2015-10-01':maps||rebuilt?'2011-01-01':null,false,u?.name??null,u?.votes??null,true]);assert.equal(await p.locator('#villageMap path[data-unit]').count(),maps+links.length);
  if(year===1996&&e.code==='10011')assert.match(await p.locator('#villageTainan1996PartialScope').innerText(),/98.*89.*-9/);
  if(u){await p.selectOption('#villageTownFilter',u.townCode);const loc=p.locator('#villageMap path[data-unit="'+u.id+'"]');await loc.waitFor();await loc.focus();await p.keyboard.press('Enter');await p.locator('#historyResultDialog[open]').waitFor();assert.ok((await p.locator('#historyDialogTitle').innerText()).includes(u.name));}
  assert.deepEqual(errs,[]);
