@@ -2830,6 +2830,37 @@
       "license": "https://data.gov.tw/license",
       "exactElectionDayBoundary": false,
       "corroboration": "reports/research-handoffs/20261222-chiayi-county-taixing-precision/taixing-precision-proof.json"
+    },
+    {
+      "version": "atlas-10711-yunlin-council-township-corroborated",
+      "date": "2018-11-30",
+      "datePrecision": "day",
+      "displayDate": "2018-11-30（历史参考；云林县375村里已核）",
+      "available": true,
+      "status": "historical_reference",
+      "electionScope": {
+        "2018-11-24": {
+          "council": [
+            "regional"
+          ],
+          "township": [
+            "regional"
+          ]
+        }
+      },
+      "countyFiles": {
+        "10009": "assets/village-history/2018-11-30/10009.json"
+      },
+      "sha256": "9cbda7cb89d86ba1f192388416b7f6ae2e209ce7b85bba9271da4716cac66c9e",
+      "sha256Basis": "sha256(concatenated lowercase SHA-256 of render files sorted by county code)",
+      "renderSHA256ByCounty": {
+        "10009": "3307cd788e20328ec5a34cdea86cf85f20470b6b342e18eae57d31083395e5b2"
+      },
+      "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/107",
+      "attribution": "内政部／国土测绘中心历史村里资料，Kaz9487/tw-election-atlas 简化转制，政府资料开放授权条款第1版",
+      "license": "https://data.gov.tw/license",
+      "exactElectionDayBoundary": false,
+      "corroboration": "reports/research-handoffs/20261222-2018-mayor-reference-corroboration/map18-proof.json"
     }
   ],
   "relations": [],
