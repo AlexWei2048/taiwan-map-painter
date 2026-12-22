@@ -1,0 +1,38 @@
+from pathlib import Path
+from opencc import OpenCC
+import json,collections as C,hashlib,shutil
+cc=OpenCC('t2s');root=Path('/tmp/isl1253/main');src=Path(__file__).parent;read=lambda p:json.loads((root/p).read_text());write=lambda p,d:(root/p).write_text(json.dumps(d,ensure_ascii=False,separators=(',',':'))+'\n')
+a=json.load(open(src/'county-archive-initial-review.json'));a.pop('10015');verified=json.load(open(src/'county-direct-review.json'));towns=json.load(open(src/'county-town-parent-review.json'));nccu=json.load(open(src/'nccu-county-extracted.json'));geo=json.load(open(src/'county-geometry-proof.json'));alias=json.load(open(src/'county-tv-display-alias-proof.json'));srcs=json.load(open(src/'county-direct-source-index.json'));source={(c,t):(u,h) for c,t,u,h,n in srcs if t in ['tickets','profiles'] and n};tv={c:(u,h) for c,t,u,h,n in srcs if t=='tv' and n};archive=[{'file':f,'url':u,'tree':t,'blob':b,'sha256':h,'bytes':n} for k,f,u,t,b,h,n in json.load(open(src/'archive-index.json')) if k=='county' and n]
+H=read('assets/history-local-2014.json');rosters=C.defaultdict(dict)
+for x in H['candidacies']:rosters[x['contest_id']][x['ballot_number']]=x
+M=read('assets/village-elections/manifest.json');d=next(x for x in M['datasets'] if x['id']=='2014-mayor-regional');assert len(d['counties'])==7
+G=read('assets/village-geography.json');base=next(x for x in G['versions'] if x['version']=='atlas-10309-local-2014');version='atlas-10309-fifteen-county-mayor-corroborated';paths={};hashes={};rawHashes={};names={c:(q['county'],next((r['label'] for r in nccu['rows'] if cc.convert(r['label'])==q['county']),None)) for c,q in a.items()};names['10014']=('台东县','臺東縣');assert all(v[1] for v in names.values())
+
+scope={};summ={}
+for c,q in a.items():
+ city,official=names[c];contest=next(x for x in H['contests'] if x['election_id']=='2014-mayor' and x['county_name']==city);i=contest['contest_id'];cand=rosters[i];z=verified[c];assert not any(z[k] for k in ['directVoteDifferences','directStatDifferences','directNameDifferences','missingDirectVotes','extraDirectVotes','missingDirectStats','extraDirectStats']) and not towns[c]['issues'];assert q['countyStats'][2]==next(r['valid'] for r in nccu['rows'] if cc.convert(r['label'])==city)
+ cs=[dict(id=x['candidacy_id'],candidacyRef=x['candidacy_id'],contestId=i,number=n,name=x['candidate_name'],nameOfficial=x.get('candidate_name_official',x['candidate_name']),party=x['party_name'],gender=x.get('gender'),incumbent=x.get('incumbent_at_election'),officialElected=x['elected_official']) for n,x in sorted(cand.items(),key=lambda p:int(p[0]))];rows=[];mapids={}
+ f=src/(c+'-render-reference.json');g=json.load(open(f));gm={x['id']:x for x in g};assert len(gm)==geo[c]['rendered']==len(g);mp=f'assets/village-history/2014-07-01/{c}-county-reference.json';shutil.copyfile(f,root/mp);paths[c]=mp;hashes[c]=geo[c]['renderSHA256'];rawHashes[c]=geo[c]['sourceSHA256'];assert hashlib.sha256((root/mp).read_bytes()).hexdigest()==hashes[c]
+ for k,u in q['rows'].items():
+  _,tc,vc=k.split(':');townCode=c+tc;townOfficial,town=towns[c]['townCodeToName'][tc];assert townOfficial==u['townOfficial'];id=':'.join([c[:2],c[2:],'00',tc,vc]);combined='、' in u['nameOfficial']
+  code=c+tc+vc;gcode=code[:8]+code[-3:];officialName=u['nameOfficial'];display=alias[c]['aliases'].get(k,{}).get('sameSourceDisplayLabel',officialName)
+  assert set(u['votes'])==set(cand)
+  row=dict(id=id,county=city,countyOfficial=official,countyCode=c,town=town,townOfficial=townOfficial,townCode=townCode,name=cc.convert(display),nameOfficial=officialName,sourceCode=None if combined else code,originalReportingCode=vc,districtCode='00',contestId=i,unitType='combined' if combined else 'village',memberSourceCodes=[],statistics=dict(zip(['registered_voters','ballots_cast','valid_votes','invalid_votes'],u['stats'])),votes=[[cand[n]['candidacy_id'],v] for n,v in sorted(u['votes'].items(),key=lambda p:int(p[0]))],sourceGrain='combined_reporting_unit' if combined else 'official_aggregate_village_record',verification='source_and_parent_reconciled',boundaryStatus='missing',comparability='unverified')
+  if display!=officialName:row['nameDisplayEvidence']=dict(kind='same_source_private_use_display_only',sourceLabel=officialName,displayLabel=display)
+  if gcode in gm:
+   assert not combined and gm[gcode]['nameOfficial']==officialName and gm[gcode]['townId']==townCode;mapids[id]=gcode
+  else:assert k in geo[c]['held']
+  rows.append(row)
+ assert len(rows)==len(q['rows']) and len(mapids)==len(gm);prov=[]
+ for t,delivery in [('tickets','official_public_direct_village_candidate_votes'),('profiles','official_public_direct_village_voting_statistics')]:
+  u,h=source[c,t];prov.append(dict(url=u,sha256=h,access='record',delivery=delivery))
+ prov.append(dict(url=archive[0]['url'],sha256=archive[0]['sha256'],access='record',delivery='official_electronic_source_mirror_hash_pinned',members=archive,sameSourceFamilyAsCEC=True))
+ u,h=tv[c];prov.append(dict(url=u,sha256=h,access='record',delivery='same_source_family_crosscheck',sameSourceFamilyAsCEC=True))
+ prov.append(dict(url=nccu['source'],access='record',delivery='indexed_official_pdf_county_valid_votes_corroboration',physicalPages=[1],note=nccu['limitation']))
+ parentChecks=towns[c]['checks']+len(cs)+4;combined=sum(u['unitType']=='combined' for u in rows)
+ fn=f'assets/village-elections/2014-mayor-regional/{c}.json';write(fn,dict(schemaVersion=1,year=2014,nature='regular',electionDate='2014-11-29',office='mayor',ballot='regional',countyCode=c,county=city,mapRenderable=False,boundaryVersion=None,historicalReferenceScope=dict(version=version,date='2014-07-01',unitCodes=mapids),candidates=cs,units=rows,provenance=prov,verification=dict(cec={'status':'record','directArchiveVoteCellsExact':q['votes'],'directArchiveStatisticsRowsExact':len(rows)},nccu={'status':'not_checked_at_village','namedCityFieldsExact':1,'namedTownStatisticsRowsExact':0,'numericTupleMultisetRowsExact':0},taiwanvotes={'status':'record','sameSourceFamilyAsCEC':True,'exactRawLabelsVoteCells':q['votes']-alias[c]['voteCells'],'displayOnlyAliasVoteCells':alias[c]['voteCells']},formalChecks=parentChecks,decision='中选会直接村里票及四统计与固定电子原表逐格精确；乡镇和县市正式候选票、四统计逐项闭合；TaiwanVotes同源原字形匹配及16私用区显示别名（不改原件名）；政大县市有效票核验，党别表图文列差异不据此裁定。原合报不拆分；仅2014-07历史参考，其余字形及不可靠几何仅票表。')))
+ d['counties'].append(dict(code=c,name=city,file=fn,units=len(rows),villages=len(rows)-combined,combined=combined,unresolved=0,towns=towns[c]['towns']));d['unitCount']+=len(rows);d['candidateVoteCells']+=q['votes'];d['parentChecks']+=parentChecks;d['sourceFiles']+=prov
+ scope[c]={u['id']:[u['nameOfficial'],u['townCode'],u['unitType'],u['sourceCode'],u['town']] for u in rows};summ[c]={'units':len(rows),'votes':q['votes'],'statistics':q['statistics'],'parentChecks':parentChecks,'maps':len(mapids),'held':len(rows)-len(mapids),'combined':combined,'tvDisplayAliasVotes':alias[c]['voteCells'],'nccuNamedCityFields':1,'nccuNamedTownRows':0}
+d['coverage']['includedCounties']=len(d['counties']);d['coverage']['scope']=d['coverage'].get('scope','')+'；另外十五县市3411原始单元及3372同年历史参考图，39保留票表；花莲177原有票表与原件全一致，不重复入库。';write('assets/village-elections/manifest.json',M)
+v=dict(base,version=version,displayDate='2014-07（十五县市历史参考）',countyFiles=paths,renderSHA256ByCounty=hashes,sourceHashes=rawHashes,sha256=hashlib.sha256(''.join(hashes[c] for c in sorted(hashes)).encode()).hexdigest());G['versions'].append(v);(root/'assets/village-geography.json').write_text(json.dumps(G,ensure_ascii=False,indent=2)+'\n')
+(src/'county-scope-index.json').write_text(json.dumps(scope,ensure_ascii=False,separators=(',',':'))+'\n');(src/'county-summary.json').write_text(json.dumps(summ,ensure_ascii=False,indent=2)+'\n');print(summ);print(v['sha256'])

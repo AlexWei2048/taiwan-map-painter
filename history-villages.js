@@ -51,9 +51,9 @@ function backActions(){
  back.id='villageReturnParent';all.id='villageReturnAll';bar.append(back);if(parent.county)bar.append(all);return bar;
 }
 async function json(url){const ctrl=new AbortController(),t=setTimeout(()=>ctrl.abort(),30000);try{const r=await fetch(url,{signal:ctrl.signal});if(!r.ok)throw Error('资料读取失败 HTTP '+r.status);return await r.json()}finally{clearTimeout(t)}}
-async function getManifest(){if(manifest)return manifest;if(!manifestPromise)manifestPromise=json('assets/village-elections/manifest.json?v=20261222-2018-final-four-v1').then(m=>{if(m.schemaVersion!==1||!Array.isArray(m.datasets))throw Error('村里目录版本错误');return manifest=m}).catch(e=>{manifestPromise=null;throw e});return manifestPromise}
-function ballotOptions(office=context.office){if(office==='council'){const present=root.History2022View?.combinedIdentities?.()||[],pooled=present.includes('indigenous')&&!present.includes('plains')&&!present.includes('mountain');return [['all','所有议员'],['regional','区域议员'],...(!pooled?[['plains','平地少数民族议员'],['mountain','山地少数民族议员']]:[]),...(present.includes('indigenous')?[['indigenous','少数民族（合设）议员']]:[])]}return office==='legislative'?[['all','所有民代'],['regional','区域民代'],...(context.year>=2008?[['party','不分区政党票']]:[]),['plains','平地少数民族民代'],['mountain','山地少数民族民代']]:[]}
-function effectiveBallot(){const ids=ballotOptions().map(([id])=>id);return ids.includes(state.ballot)?state.ballot:ids.includes('all')?'all':'regional'}
+async function getManifest(){if(manifest)return manifest;if(!manifestPromise)manifestPromise=json('assets/village-elections/manifest.json?v=20261222-mountain-chief-three-years-v1').then(m=>{if(m.schemaVersion!==1||!Array.isArray(m.datasets))throw Error('村里目录版本错误');return manifest=m}).catch(e=>{manifestPromise=null;throw e});return manifestPromise}
+function ballotOptions(office=context.office){if(office==='township'&&[2014,2018,2022,2026].includes(context.year))return [['regional','乡镇市长'],['mountain','山地少数民族区长']];if(office==='council'){const present=root.History2022View?.combinedIdentities?.()||[],pooled=present.includes('indigenous')&&!present.includes('plains')&&!present.includes('mountain');return [['all','所有议员'],['regional','区域议员'],...(!pooled?[['plains','平地少数民族议员'],['mountain','山地少数民族议员']]:[]),...(present.includes('indigenous')?[['indigenous','少数民族（合设）议员']]:[])]}return office==='legislative'?[['all','所有民代'],['regional','区域民代'],...(context.year>=2008?[['party','不分区政党票']]:[]),['plains','平地少数民族民代'],['mountain','山地少数民族民代']]:[]}
+function effectiveBallot(){const ids=ballotOptions().map(([id])=>id);const selected=ids.includes(state.ballot)?state.ballot:ids.includes('all')?'all':'regional';if(context.office==='township'&&context.county&&selected==='regional'&&typeof manifest!=='undefined'&&manifest){const ordinary=datasetFor('regional'),indigenous=datasetFor('mountain');if(indigenous?.counties.some(x=>x.name===context.county)&&!ordinary?.counties.some(x=>x.name===context.county))return 'mountain';}return selected}
 function datasetFor(ballot){return manifest?.datasets.find(d=>d.year===context.year&&d.office===context.office&&d.ballot===ballot)}
 function dataset(){if(effectiveBallot()!=='all')return datasetFor(effectiveBallot());const ds=ballotOptions().slice(1).map(([id])=>datasetFor(id)),counties=[...new Map(ds.filter(Boolean).flatMap(d=>d.counties).map(c=>[c.code,c])).values()];return {year:context.year,office:context.office,ballot:'all',counties,coverage:{status:ds.some(d=>!d||d.coverage?.status==='partial')?'partial':'complete'}}}
 function villageScopeKey(u){return u.unitType==='village'?JSON.stringify([u.countyCode,u.townCode,u.nameOfficial||u.name]):''}
@@ -63,8 +63,8 @@ function withPanel(panel,fn){const prior={loaded,state,host,selected,singleRegio
 // Resolve against the actual election shard, not current administrative codes.
 async function resolveTownScope({office,year,ballot='regional',county,town,district=''}){
  const m=await getManifest(),d=m.datasets.find(x=>x.office===office&&x.year===Number(year)&&x.ballot===ballot),entry=d?.counties.find(c=>c.name===county);
- if(!entry)return null;
- const data=await shard(entry),units=data.units.filter(u=>u.town===town);
+ let units=entry?(await shard(entry)).units.filter(u=>u.town===town):[];
+ if(!units.length&&office==='township'&&ballot==='regional'){const alt=m.datasets.find(x=>x.office===office&&x.year===Number(year)&&x.ballot==='mountain')?.counties.find(c=>c.name===county);if(alt){units=(await shard(alt)).units.filter(u=>u.town===town);if(units.length)ballot='mountain';}}
  if(!units.length)return null;
  const codes=[...new Set(units.map(u=>u.townCode))];
  if(codes.length!==1)return null;
@@ -78,7 +78,7 @@ async function resolveTownScope({office,year,ballot='regional',county,town,distr
  }
  return {villageTown:codes[0],villageDistrict:districtCode,villageBallot:ballot};
 }
-async function shard(entry){if(shardCache.has(entry.file))return shardCache.get(entry.file);const revision=entry.file.startsWith('assets/village-elections/2018-')?'?v=20261222-2018-final-four-v1':'';const x=await json(entry.file+revision),errors=C.validate(x);if(errors.length)throw Error(errors.join('；'));shardCache.set(entry.file,x);while(shardCache.size>6)shardCache.delete(shardCache.keys().next().value);return x}
+async function shard(entry){if(shardCache.has(entry.file))return shardCache.get(entry.file);const revision=/^assets\/village-elections\/(2018-|2014-mayor-regional\/)/.test(entry.file)?'?v=20261222-mountain-chief-three-years-v1':'';const x=await json(entry.file+revision),errors=C.validate(x);if(errors.length)throw Error(errors.join('；'));shardCache.set(entry.file,x);while(shardCache.size>6)shardCache.delete(shardCache.keys().next().value);return x}
 async function geometry(files){const out=[];for(const path of files){if(!geometryCache.has(path)){const repair=root.VillageGeometryRepair;
  const [rows,pack]=await Promise.all([json(path+'?v=20261212-historical1'),repair?.eligible(path)?repair.load(json):null]);
  if(!Array.isArray(rows)||!rows.length)throw Error('地图分片无效：'+path);
@@ -92,7 +92,7 @@ async function boundaryOverlay({office,year,ballot,county='',town=''}){
  const preferred=[...datasets].sort((a,b)=>Number(b.ballot===ballot)-Number(a.ballot===ballot));
  const entries=new Map();for(const d of preferred)for(const entry of d.counties)if((!county||entry.name===county)&&!entries.has(entry.code))entries.set(entry.code,entry);
  if(!entries.size)return {features:[],status:'unavailable',notes:[]};
- const registry=await json('assets/village-geography.json?v=20261222-2018-final-four-v1'),features=[],notes=new Set(),missing=[];
+ const registry=await json('assets/village-geography.json?v=20261222-mountain-chief-three-years-v1'),features=[],notes=new Set(),missing=[];
  for(const entry of entries.values()){
   try{
    const source=await shard(entry),plan=C.shardGeometrySelection(registry,source);
@@ -122,7 +122,7 @@ async function loadDataset(d,run,registry,geometryRunCache){
 async function load(){const run=++request;pending=true;error='';allData=null;ballotPages.clear();draw();try{
  await getManifest();if(run!==request)return;const all=effectiveBallot()==='all',d=dataset();if(all)state.ballot='all';
  if(!d){loaded=null;pending=false;draw();return}
- const registry=await json('assets/village-geography.json?v=20261222-2018-final-four-v1'),geometryRunCache=new Map();
+ const registry=await json('assets/village-geography.json?v=20261222-mountain-chief-three-years-v1'),geometryRunCache=new Map();
  if(run!==request)return;
  if(all){
   const panels=[];for(const [ballot,label] of ballotOptions().slice(1)){if(run!==request)return;const ds=datasetFor(ballot);let data=null,readError='';try{if(ds)data=await loadDataset(ds,run,registry,geometryRunCache)}catch(e){readError=e.message}panels.push({ballot,label,dataset:ds,data,readError})}
@@ -161,7 +161,7 @@ function boundaryNote(){const labels=[...new Set([...loaded.geometryByCounty.val
 function sourceInfo(u){
  const shard=loaded?.shards.find(s=>s.countyCode===u.countyCode);if(!shard)return null;
  const files=shard.provenance||[];
- if(shard.historicalReferenceScope?.version==='atlas-10711-final-four-corroborated'){
+ if(['atlas-10711-final-four-corroborated','atlas-10711-mountain-chief-corroborated','atlas-10309-six-metro-mayor-corroborated','atlas-10309-fifteen-county-mayor-corroborated','atlas-10309-mountain-chief-corroborated','atlas-111-mountain-chief-corroborated','nlsc-2026-mountain-chief-corroborated'].includes(shard.historicalReferenceScope?.version)){
   const direct=files.find(p=>p.delivery==='official_public_direct_village_candidate_votes'&&/^[0-9a-f]{64}$/.test(p.sha256||'')&&p.url?.startsWith('https://db.cec.gov.tw/static/elections/data/tickets/'));
   if(direct)return direct;
   if(shard.office==='mayor'&&shard.countyCode==='09007')return files.find(p=>p.delivery==='public_archive_of_cec_original_files'&&/^[0-9a-f]{64}$/.test(p.sha256||'')&&p.url?.endsWith('/elctks.csv'))||null;
@@ -185,7 +185,7 @@ function sourceInfo(u){
   :null;
 }
 function sourceFor(u){return sourceInfo(u)?.url||''}
-function officeLabel(d){if(d.ballot==='all')return d.office==='legislative'?'所有民代':'所有议员';return d.office==='legislative'?({regional:'区域民代',party:'不分区政党票',plains:'平地少数民族民代',mountain:'山地少数民族民代'}[d.ballot]||'立法机构民代'):({president:'台湾地区领导人',mayor:'县市长',council:'县市议员（'+({plains:'平地少数民族',mountain:'山地少数民族',indigenous:'少数民族（合设）'}[d.ballot]||'区域')+'）',township:'乡镇市区长'}[d.office]||d.office)}
+function officeLabel(d){if(d.ballot==='all')return d.office==='legislative'?'所有民代':'所有议员';return d.office==='legislative'?({regional:'区域民代',party:'不分区政党票',plains:'平地少数民族民代',mountain:'山地少数民族民代'}[d.ballot]||'立法机构民代'):({president:'台湾地区领导人',mayor:'县市长',council:'县市议员（'+({plains:'平地少数民族',mountain:'山地少数民族',indigenous:'少数民族（合设）'}[d.ballot]||'区域')+'）',township:d.ballot==='mountain'?'山地少数民族区长':'乡镇市区长'}[d.office]||d.office)}
 // Cache the effective contest scope once per render, not once per map feature.
 let singleRegionalContest=false;
 function regionalLegislativeCandidateScope(){return singleRegionalContest}

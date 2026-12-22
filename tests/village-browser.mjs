@@ -549,11 +549,11 @@ test('Village 2026 general returns use distinct contests and never substitute re
  const township=manifest.datasets.find(d=>d.id==='2026-township-regional');
  const townCounties=township.counties.map(c=>c.name);
  assert.equal(new Set(townCounties).size,townCounties.length);
- assert.equal(township.coverage.expectedCounties,17);
+ assert.equal(township.coverage.expectedCounties,13);
  assert.equal(township.coverage.includedCounties,townCounties.length);
  assert.deepEqual(await q.evaluate(()=>HistoryVillages.getData().d.counties.map(c=>c.name)),townCounties);
- if(townCounties.length<17){
-  assert.match(await q.locator('#villagePartialCoverage').innerText(),new RegExp(townCounties.length+'/17'));
+ if(townCounties.length<13){
+  assert.match(await q.locator('#villagePartialCoverage').innerText(),new RegExp(townCounties.length+'/13'));
   assert.match(await q.locator('#villagePartialCoverage').innerText(),/其余县市待核/);
  }else assert.equal(await q.locator('#villagePartialCoverage').count(),0);
  assert.match(await q.locator('#villageCoverage').textContent(),/4 个单村里 · 7 个合并统计单元/);
@@ -1087,6 +1087,7 @@ test('Village 2018 Lienchiang mayor shows one village and eight joint returns wi
  await p.click('#villageView-results');
  assert.ok(await p.locator('#villageResultsSection table tbody tr').count()>0);
  assert.equal(await p.locator('#villageMap path[data-unit]').count(),9);
+
 });
 test('Village 2018 Hsinchu county mayor shows direct returns without certifying a later boundary',{timeout:90000},async t=>{
  const p=await page(t,route('mayor',2018,'新竹县'));

@@ -88,7 +88,9 @@ function datongVersionParents(s,c,units,roster,parent){
 function reconcile(s){
  const localContest=s.year===2026&&['council','township'].includes(s.office)||s.year===2022&&['township','council'].includes(s.office);
  const island2018=s.year===2018&&s.electionDate==='2018-11-24'&&s.ballot==='regional'&&['10016','09020','09007','10004','10002','10013','65000','63000','10015','68000','64000','67000','66000','10020','10005','10008','10018','10007','10009','10010','10014','10017'].includes(s.countyCode);
- const localMayor=s.office==='mayor'&&(s.year===2026||island2018||s.countyCode==='10020'&&s.year===2022||s.countyCode==='10015'&&s.year===2014);
+ const metro2014=s.year===2014&&s.electionDate==='2014-11-29'&&s.office==='mayor'&&s.ballot==='regional'&&['63000','65000','68000','66000','67000','64000'].includes(s.countyCode);
+ const county2014=s.year===2014&&s.electionDate==='2014-11-29'&&s.office==='mayor'&&s.ballot==='regional'&&["10004", "10005", "10007", "10008", "10009", "10010", "10013", "10002", "10014", "10016", "10017", "10018", "10020", "09020", "09007"].includes(s.countyCode);
+ const localMayor=s.office==='mayor'&&(s.year===2026||island2018||metro2014||county2014||s.countyCode==='10020'&&s.year===2022||s.countyCode==='10015'&&s.year===2014);
  const candidates=new Map(s.candidates.map(c=>[c.id,String(c.number)]));
  const groups=new Map(),issues=[],versions=[],seen=new Set();let checks=0;
  const record=(scope,rows,profile,votes)=>{
@@ -117,6 +119,26 @@ function reconcile(s){
     seen.add(id);
    }
   }
+ }
+
+ if([2014,2022,2026].includes(s.year)&&s.office==='township'&&s.ballot==='mountain'){
+  const proof=read('reports/research-handoffs/20261222-mountain-chief-three-years/scope-index.json',p=>JSON.parse(fs.readFileSync(p)))[s.year+'-'+s.countyCode];
+  const data=read('assets/history-'+(s.year===2014?'local-2014':s.year)+'.json',p=>JSON.parse(fs.readFileSync(p)));
+  if(!proof||s.units.length!==Object.keys(proof).length||new Set(s.units.map(u=>u.id)).size!==s.units.length)return {checks,issues:[...issues,{scope:s.county,field:'mountain_chief_scope',state:'conflict'}]};
+  const expected=new Set(Object.values(proof).map(r=>r[2])),contests=data.contests.filter(c=>expected.has(c.contest_id)&&c.election_id===s.year+'-township'&&c.county_name===s.county);
+  const batches=new Map(contests.map(c=>[c.contest_id,[]]));
+  if(contests.length!==expected.size)return {checks,issues:[...issues,{scope:s.county,field:'mountain_chief_parent_scope',state:'conflict'}]};
+  for(const u of s.units){
+   const r=proof[u.id];
+   if(!r||u.unitType!=='village'||u.nameOfficial!==r[0]||u.townCode!==r[1]||u.contestId!==r[2]||!batches.has(u.contestId)){issues.push({scope:u.id,field:'mountain_chief_scope',state:'conflict'});continue;}
+   batches.get(u.contestId).push(u);
+  }
+  for(const contest of contests){
+   const roster=data.candidacies.filter(c=>c.contest_id===contest.contest_id),ids=new Set(roster.map(c=>c.candidacy_id)),group=batches.get(contest.contest_id);
+   if(!roster.length||!group.length||group.some(u=>u.votes.length!==ids.size||u.votes.some(([id])=>!ids.has(id))))issues.push({scope:contest.contest_id,field:'mountain_chief_candidates',state:'conflict'});
+   record(contest.contest_id,group,contest,Object.fromEntries(roster.map(c=>[c.ballot_number,c.votes])));
+  }
+  return {checks,issues};
  }
  if(s.year===2016&&s.electionDate==='2016-01-16'&&s.office==='legislative'&&['plains','mountain'].includes(s.ballot)&&(['10014','63000','10002','10005','10013'].includes(s.countyCode)||s.ballot==='mountain'&&s.countyCode==='10017')){
   const p=read('assets/history-legislative-2016.json',x=>JSON.parse(fs.readFileSync(x)));
@@ -225,6 +247,25 @@ function reconcile(s){
   const rows=p.rows.filter(z=>z.type==='legislative'&&z.electorate==='party'&&z.county===c);
   for(const [n,profile] of Object.entries(towns))compareScope(n,s.units.filter(u=>u.town===n),profile,rows.filter(z=>z.level==='town'&&z.town===n));
   compareScope(c,s.units,q.county[c],rows.filter(z=>z.level==='county'));
+  return {checks,issues};
+ }
+
+ if(s.year===2018&&s.electionDate==='2018-11-24'&&s.office==='township'&&s.ballot==='mountain'){
+  const proof=read('reports/research-handoffs/20261222-2018-mountain-chief/scope-index.json',p=>JSON.parse(fs.readFileSync(p)))[s.countyCode];
+  const data=read('assets/history-local-2018.json',p=>JSON.parse(fs.readFileSync(p)));
+  const contests=data.contests.filter(c=>c.election_id==='2018-township'&&c.county_name===s.county&&c.electorate==='mountain');
+  const batches=new Map(contests.map(c=>[c.contest_id,[]]));
+  if(!proof||s.units.length!==Object.keys(proof).length||new Set(s.units.map(u=>u.id)).size!==s.units.length||!contests.length)return {checks,issues:[...issues,{scope:s.county,field:'mountain_chief_2018_scope',state:'conflict'}]};
+  for(const u of s.units){
+   const r=proof[u.id];
+   if(!r||u.unitType!=='village'||u.nameOfficial!==r[0]||u.townCode!==r[1]||u.contestId!==r[2]||!batches.has(u.contestId)){issues.push({scope:u.id,field:'mountain_chief_2018_scope',state:'conflict'});continue;}
+   batches.get(u.contestId).push(u);
+  }
+  for(const contest of contests){
+   const roster=data.candidacies.filter(c=>c.contest_id===contest.contest_id),ids=new Set(roster.map(c=>c.candidacy_id)),group=batches.get(contest.contest_id);
+   if(!roster.length||!group.length||group.some(u=>u.votes.length!==ids.size||u.votes.some(([id])=>!ids.has(id))))issues.push({scope:contest.contest_id,field:'mountain_chief_2018_candidates',state:'conflict'});
+   record(contest.contest_id,group,contest,Object.fromEntries(roster.map(c=>[c.ballot_number,c.votes])));
+  }
   return {checks,issues};
  }
  const finalFour2018=['10014','10017','10018','09007'].includes(s.countyCode)&&((s.office==='council'&&(s.ballot==='regional'||s.ballot==='plains'&&s.countyCode!=='09007'||s.ballot==='mountain'&&s.countyCode==='10014'))||s.office==='township'&&s.ballot==='regional'&&['10014','09007'].includes(s.countyCode));
@@ -463,6 +504,11 @@ function reconcile(s){
    }
   }
  }else if(localMayor){
+  if(metro2014||county2014){
+   const proof=read(county2014?'reports/research-handoffs/20261222-2014-fifteen-county-mayor/scope-index.json':'reports/research-handoffs/20261222-2014-six-metro-mayor/scope-index.json',p=>JSON.parse(fs.readFileSync(p)))[s.countyCode];
+   if(!proof||s.units.length!==Object.keys(proof).length||new Set(s.units.map(u=>u.id)).size!==s.units.length)return {checks,issues:[...issues,{scope:s.county,field:'metro2014_source_scope',state:'conflict'}]};
+   for(const u of s.units){const r=proof[u.id];if(!r||u.nameOfficial!==r[0]||u.townCode!==r[1]||u.unitType!==r[2]||u.sourceCode!==r[3]||u.town!==r[4]||u.votes.length!==s.candidates.length||new Set(u.votes.map(([id])=>id)).size!==s.candidates.length)issues.push({scope:u.id,field:'metro2014_source_scope',state:'conflict'});}
+  }
   const parent=read((s.year===2014||island2018)?'assets/history-local-'+s.year+'.json':'assets/history-'+s.year+'.json',p=>JSON.parse(fs.readFileSync(p)));
   const rows=parent.rows.filter(r=>r.type==='mayor'&&r.county===s.county);
   const voteTable=town=>Object.fromEntries(rows.filter(r=>r.town===town&&r.level===(town?'town':'county')).map(r=>[r.number,r.votes]));
