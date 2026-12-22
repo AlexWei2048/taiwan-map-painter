@@ -1,0 +1,24 @@
+const {test}=require('node:test'),a=require('node:assert/strict'),V=require('../history-village-core.js'),R=require('../scripts/village-reconciliation.cjs'),g=require('../assets/village-geography.json'),M=require('../assets/village-elections/manifest.json');
+test('2008 original five ballots and pre-merger scope tied to independently checked later historical references',()=>{
+ const expected={'2008-president-regional':[7798,15596,6579,34,0,2358,0],'2008-legislative-regional':[7807,29008,6617,33,0,3549,3],'2008-legislative-party':[7810,93720,6616,33,6,6288,0],'2008-legislative-plains':[7810,39050,6616,33,6,3537,3595],'2008-legislative-mountain':[7810,54670,6616,33,6,4323,3472]};
+ for(const d of M.datasets.filter(x=>x.year===2008)){
+  a.equal(d.counties.length,25);let n=0,v=0,m=0,co=0,u0=0,checks=0,zeros=0,held=0;
+  for(const e of d.counties){const s=require('../'+e.file),p=V.shardGeometrySelection(g,s),f=p.files.flatMap(file=>require('../'+file)),ref=V.shardReferenceMatches(s,f),q=R.reconcile(s);
+   a.deepEqual(V.validate(s),[]);a.deepEqual(q.issues,[]);a.equal(s.electionDate,s.office==='president'?'2008-03-22':'2008-01-12');
+   if(e.code==='10020'){a.equal(p.status,'boundary_pending');held++;}else{a.equal(p.date,'2011-01-01');a.equal(p.status,'historical_reference');a.equal(p.exactElectionDayBoundary,false)}
+   a.equal(V.shardGeometrySelection(g,{...s,electionDate:'2008-01-15'}).status,'boundary_pending');a.equal(V.shardCombinedReferences(s,f).size,0);
+   for(const u of s.units){a.equal(u.sourceCode,null);a.equal(u.boundaryStatus,'missing');const x=ref.get(u.id);if(x){a.equal(x.id,s.historicalReferenceScope.unitCodes[u.id]);a.equal(x.nameOfficial,u.nameOfficial);a.equal(x.townId,u.townCode);a.notEqual(x.id,'10013280006');a.equal(u.unitType,'village')}
+    else if(u.unitType!=='village')a.ok(!Object.hasOwn(s.historicalReferenceScope.unitCodes,u.id));
+    if(s.office==='legislative'&&s.ballot==='regional')a.ok(u.votes.every(([id])=>s.candidates.find(c=>c.id===id).districtCode===u.districtCode));
+   }
+   n+=s.units.length;v+=s.units.reduce((n,u)=>n+u.votes.length,0);m+=ref.size;co+=s.units.filter(u=>u.unitType==='combined').length;u0+=s.units.filter(u=>u.unitType==='unresolved').length;checks+=q.checks;zeros+=s.units.filter(u=>u.statistics.valid_votes===0).length;
+  }
+  a.deepEqual([n,v,m,co,u0,checks,zeros],expected[d.id]);a.equal(held,1);
+ }
+});
+test('2008 original form resolves Hunei missing electronic glyph and does not split Taoyuan same-name printed reporting scopes',()=>{
+ const s=require('../assets/village-elections/2008-president-regional/10012.json'),u=s.units.find(x=>x.originalReportingKey==='03:012:00:016:0182');
+ a.equal(u.nameOfficial,'公舘村');a.equal(u.nameOriginalElectronic,'');a.equal(u.nameOriginalPrinted,'公�村');a.deepEqual(Object.values(u.statistics),[1828,1386,1371,15]);a.deepEqual(u.votes.map(x=>x[1]),[733,638]);
+ for(const b of ['party','plains','mountain']){const s=require('../assets/village-elections/2008-legislative-'+b+'/10003.json');const q=s.units.filter(u=>u.unitType==='unresolved');a.equal(q.length,6);a.ok(q.every(u=>!Object.hasOwn(s.historicalReferenceScope.unitCodes,u.id)));}
+ const c=require('../assets/history-president-2008.json');a.equal(c.candidacies.find(x=>x.contest_id==='president:2008:新竹县'&&x.ballot_number==='1').votes,73178);
+});
