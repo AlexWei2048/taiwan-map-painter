@@ -9,5 +9,6 @@ test('1992 partial printed values retain independently verified vote data and ex
  const c=r.regular.filter(x=>x.year===1998&&x.office==='council'&&x.partialStatisticsUnits);assert.ok(c.every(x=>x.status.statistics==='partial'&&x.status.votes==='partial_verified'));assert.equal(c.reduce((n,x)=>n+x.partialStatisticsUnits,0),3065);assert.equal(c.reduce((n,x)=>n+x.missingStatisticsCells,0),10915);
  const d=r.regular.filter(x=>x.year===2005&&x.office==='council'&&x.partialStatisticsUnits);assert.ok(d.every(x=>x.status.statistics==='partial'&&x.status.votes==='partial_verified'));assert.equal(d.reduce((n,x)=>n+x.partialStatisticsUnits,0),1684);assert.equal(d.reduce((n,x)=>n+x.missingStatisticsCells,0),6084);
  const e=r.regular.filter(x=>x.year===2002&&x.office==='council'&&x.partialStatisticsUnits);assert.ok(e.every(x=>x.status.statistics==='partial'&&x.status.votes==='partial_verified'));assert.equal(e.reduce((n,x)=>n+x.partialStatisticsUnits,0),3027);assert.equal(e.reduce((n,x)=>n+x.missingStatisticsCells,0),11067);
- assert.equal(r.summary.partialStatisticsUnits,10370);assert.equal(r.summary.missingStatisticsCells,35614);
+ const f=r.regular.filter(x=>x.year===1991&&x.office==='national-assembly'&&x.ballot==='regional'&&x.partialStatisticsUnits);assert.equal(f.length,1);assert.equal(f[0].partialStatisticsUnits,13);assert.equal(f[0].missingStatisticsCells,39);
+ assert.equal(r.summary.partialStatisticsUnits,10383);assert.equal(r.summary.missingStatisticsCells,35653);
 });

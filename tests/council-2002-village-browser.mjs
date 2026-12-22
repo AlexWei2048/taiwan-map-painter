@@ -17,11 +17,11 @@ for(const office of ['council','township'])test('2002 Lienchiang '+office+' eigh
  await p.goto(base+'#/history/'+office+'/2002/'+encodeURIComponent(s.county)+'?level=village&villageBallot=regional');
  await p.locator('#villageMatsu2002Scope').waitFor();
  const d=await p.evaluate(()=>{const d=HistoryVillages.getData(),g=d.geometryByCounty.get('09007');return {units:d.units.length,single:d.matches.size,combined:d.combined.size,reference:g.status,legal:g.exactElectionDayBoundary,held:d.units.filter(u=>!d.matches.has(u.id)&&!d.combined.has(u.id)).map(u=>u.stationIds[0])}});
- assert.deepEqual(d,{units:8,single:1,combined:6,reference:'historical_reference',legal:false,held:['0003']});
- assert.equal(await p.locator('#villageMap path[data-unit]').count(),7);assert.equal(await p.locator('#villageMap [data-combined-members]').count(),6);
+ assert.deepEqual(d,{units:8,single:1,combined:7,reference:'historical_reference',legal:false,held:[]});
+ assert.equal(await p.locator('#villageMap path[data-unit]').count(),8);assert.equal(await p.locator('#villageMap [data-combined-members]').count(),7);
  assert.match(await p.locator('#villageMatsu2002Scope').innerText(),/整组着色不拆票/);
  await p.selectOption('#villageTownFilter','09007010');
- assert.equal(await p.locator('#villageMap path[data-unit]').count(),2);
+ assert.equal(await p.locator('#villageMap path[data-unit]').count(),3);
  const u=s.units[1];await p.selectOption('#villageFilter',u.id);const detail=p.locator('#villageDetail');await detail.waitFor();
  const text=await detail.innerText();assert.match(text,/福沃/);assert.ok(text.includes(String(u.statistics.valid_votes)));assert.ok(text.includes(String(u.votes[0][1])));assert.equal(await detail.locator('a[href*="2002_01.pdf#page=52"]').count(),1);
  assert.deepEqual(errs,[]);

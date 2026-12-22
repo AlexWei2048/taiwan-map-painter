@@ -5997,6 +5997,35 @@
       "license": "https://data.gov.tw/license",
       "exactElectionDayBoundary": false,
       "notes": "当届联合公报全部22村原名、代码与2014-07参考图准确相符，整组不拆票；非投票日法定界。"
+    },
+    {
+      "version": "atlas-segis-201101-1991-lienchiang-village-group-reference",
+      "date": "2011-01-01",
+      "datePrecision": "month",
+      "displayDate": "2011-01-01历史参考（1991连江原组范围）",
+      "available": true,
+      "status": "historical_reference",
+      "electionScope": {
+        "1991-12-21": {
+          "national-assembly": [
+            "regional"
+          ]
+        }
+      },
+      "countyFiles": {
+        "09007": "assets/village-history/2011-01-01/09007-2001-legislative-reference.json"
+      },
+      "sha256": "1bf22f9f8690b889f5c5b93932b2939a75634fa4d6c90813741dc978494f4522",
+      "sha256Basis": "sha256(concatenated lowercase SHA-256 of render files sorted by county code)",
+      "renderSHA256ByCounty": {
+        "09007": "9ccd249742497dd5f4adfc930b47577a6001a804a400cac879768e5ccd4f55d1"
+      },
+      "source": "https://raw.githubusercontent.com/Kaz9487/tw-election-atlas/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012/villages/09007.json",
+      "attribution": "内政部 SEGIS 2011-01；Kaz9487/tw-election-atlas 转制；RIS历史名册且独立当届纸本投票村；历史参考非当届法定界",
+      "exactElectionDayBoundary": false,
+      "notes": "1991马祖日报原表13组范围、乡志及历史行政村沿革证据，5单村和5合报参考着色；清水、仁爱津沙、马祖珠螺四维三组无安全独立图形，仍票表；旧名经泽对应2011福沃，非当届法定界。",
+      "scopeEvidence": "reports/research-handoffs/20261223-lienchiang1991-original-scope.json",
+      "scopeEvidenceSHA256": "473a80968e8b893d3210ee0611a2192fe87ce7244b11d2f7dbc15e1f098f710f"
     }
   ],
   "relations": [],
@@ -6977,5 +7006,13 @@
     "count": 820,
     "status": "survey_revisions_only",
     "originalIndex": "sources/villages/2026-boundary-evidence.json"
+  },
+  "lienchiang2011WholeGroupUnion": {
+    "file": "assets/village-history/2011-01-01/09007-whole-six-village-union-reference.json",
+    "sha256": "6548f9c98845b04055076ce1a2d067da3b8e8942bf82038796ac49076110d9f7",
+    "sourceSHA256": "4b42f538b7af508260a16e27a79e46e065cb71aa1c182e190666e507060e119b",
+    "date": "2011-01-01",
+    "exactElectionDayBoundary": false,
+    "scope": "整组拓扑并集，六村内部边界不宣称可靠；不分票，非当届法定界。"
   }
 }

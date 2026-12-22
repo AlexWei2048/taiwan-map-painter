@@ -6,7 +6,7 @@ for(const [office,cells,checks] of [['council',44,215],['township',17,179]]){
   a.deepEqual(C.validate(s),[]);a.deepEqual(R.reconcile(s),{checks,issues:[]});
   const p=C.shardGeometrySelection(g,s);a.equal(p.status,'historical_reference');a.equal(p.exactElectionDayBoundary,false);
   const f=p.files.flatMap(x=>require('../'+x)),single=C.shardReferenceMatches(s,f),combined=C.shardCombinedReferences(s,f);
-  a.equal(single.size,1);a.equal(combined.size,6);a.ok(!combined.has(s.units[2].id));
+  a.equal(single.size,1);a.equal(combined.size,7);a.ok(combined.get(s.units[2].id).wholeGroupOnly);
   a.equal(C.shardGeometrySelection(g,{...s,electionDate:'2002-01-27'}).status,'boundary_pending');
   const bad=structuredClone(s);bad.units[1].votes[0][1]++;a.ok(R.reconcile(bad).issues.length);
   const scope=structuredClone(s);scope.units[1].nameOfficial='復興村';a.equal(C.shardGeometrySelection(g,scope).status,'boundary_pending');a.ok(R.reconcile(scope).issues.length);

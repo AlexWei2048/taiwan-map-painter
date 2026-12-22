@@ -5650,9 +5650,16 @@ test('Historical single-contest map legend ranks candidates by vote share and ma
 
 
 test('Cross-cycle overview removes website status column and shows ballot-colored rates and party trends',async t=>{
- const page=await pageFor(t,{width:1440,height:950},false);
- const ok=await page.evaluate(()=>window.SiteWorkspaceCategories.openHistory({mode:'history',office:'legislative',year:2024,electorate:'all',view:'trends',analysis:'overview'},()=>true,'analysis'));
- assert.equal(ok,true);
+ const context=await browser.newContext({viewport:{width:1440,height:950}});t.after(()=>context.close());
+ await context.route('https://static.cloudflareinsights.com/beacon.min.js*',route=>route.fulfill({contentType:'application/javascript',body:''}));
+ const page=await context.newPage(),errors=[];page.on('pageerror',error=>errors.push(error.stack||error.message));t.after(()=>assert.deepEqual(errors,[],'No application exceptions'));
+ // The test exercises the real bookmarked analysis route rather than holding a
+ // page.evaluate promise across opening the workspace (which can destroy its
+ // execution context during browser navigation). The destination is unchanged.
+ await page.goto(base+'#/history/legislative/2024?electorate=all&view=trends&analysis=overview');
+ await page.waitForFunction(()=>window.SiteWorkspaceCategories?.group()==='analysis'&&window.History2022View?.snapshot()?.year===2024&&window.HistoryObservation?.tab()==='overview',{},{timeout:90000});
+ assert.equal(await page.locator('#historyOffice').inputValue(),'legislative');
+ assert.equal(await page.locator('#historyYear').inputValue(),'2024');
  const panel=page.locator('#observationContent'),headers=panel.locator('table').first().locator('thead th');
  await page.waitForFunction(()=>[...document.querySelectorAll('#observationContent table thead th')].some(n=>n.textContent==='当选率（%）'),{},{timeout:90000});
  assert.ok((await headers.allTextContents()).includes('当选率（%）'));assert.ok(!(await headers.allTextContents()).includes('资料状态'));
@@ -5724,4 +5731,31 @@ test('2020 Taichung three screened districts use historical outlines and correct
   assert.match(await scope.getByRole('link',{name:'2020年当届选区公告'}).getAttribute('href'),num===4?/#page=8$/:/#page=9$/);
   assert.ok(await p.locator('#historyDialogRows tr').count()>0);assert.deepEqual(errors,[]);
  }));
+});
+
+
+// New 1991 Lienchiang scopes must be exercised by the existing ^[MN] protected
+// browser suite, not only a standalone optional script.
+for(const width of [1200,430])test('National assembly 1991 Lienchiang original vote groups and early route '+width,{timeout:90000},async t=>{
+ const context=await browser.newContext({viewport:{width,height:840}});t.after(()=>context.close());
+ const p=await context.newPage(),errs=[];p.on('pageerror',e=>errs.push(e.message));
+ await p.goto(base+'#/history/national-assembly/1991/'+encodeURIComponent('连江县')+'?level=village&villageBallot=regional');
+ await p.locator('#villageMatsu1991Scope').waitFor({timeout:90000});
+ await p.waitForFunction(()=>/1991.*马祖.*村里/.test(document.querySelector('#scopeTitle')?.textContent||'')&&window.HistoryVillages?.getData()?.shards?.some(s=>s.countyCode==='09007'&&s.coverageScope==='matsu1991_contemporary_village_group_returns'));
+ assert.match(await p.locator('#scopeTitle').innerText(),/1991.*马祖.*村里/);
+ assert.deepEqual(await p.evaluate(()=>{const d=HistoryVillages.getData(),g=d.geometryByCounty.get('09007');return [d.units.length,d.matches.size,d.combined.size,g.status,g.exactElectionDayBoundary]}),[13,5,5,'historical_reference',false]);
+ await p.waitForFunction(()=>document.querySelectorAll('#villageMap [data-combined-members]').length===5);
+ assert.equal(await p.locator('#villageMap [data-combined-members]').count(),5);
+ await p.selectOption('#villageTownFilter','09007010');const loc=p.locator('#villageMap path[data-unit="matsu:1991:assembly:0001"]');await loc.waitFor();await loc.focus();await p.keyboard.press('Enter');await p.locator('#historyResultDialog[open]').waitFor();const d=(await p.locator('#historyResultDialog').innerText()).replace(/,/g,'');for(const n of ['354','61','84'])assert.ok(d.includes(n),d);assert.match(d,/1991/);assert.ok(!d.includes('300席仅全国分配'));
+ await p.locator('#closeHistoryResult').click();await p.selectOption('#historyScale','county');await p.locator('#earlyHistoryMap').waitFor();await p.locator('#villageWorkspace').waitFor({state:'hidden'});assert.equal(await p.locator('#villageWorkspace').isVisible(),false);
+ await p.selectOption('#historyScale','village');await p.locator('#villageMatsu1991Scope').waitFor();await p.waitForFunction(()=>/1991.*马祖.*村里/.test(document.querySelector('#scopeTitle')?.textContent||''));assert.match(await p.locator('#scopeTitle').innerText(),/1991.*马祖.*村里/);assert.deepEqual(errs,[]);
+});
+test('National assembly 1991 Lienchiang four township returns use whole historical township reference without seats',{timeout:90000},async t=>{
+ const context=await browser.newContext({viewport:{width:1200,height:850}});t.after(()=>context.close());
+ const p=await context.newPage(),errs=[];p.on('pageerror',e=>errs.push(e.message));
+ await p.goto(base+'#/history/national-assembly/1991/'+encodeURIComponent('连江县')+'?level=town&metric=share');
+ const paths=p.locator('#earlyHistoryMap path[data-early-boundary="town"][data-map-status="result"]');await paths.first().waitFor({timeout:90000});assert.equal(await paths.count(),4);
+ assert.match(await p.locator('#earlyHistoryLegend').innerText(),/2011参考图非1991法定边界/);
+ const n=paths.filter({hasText:'南竿乡'});await n.first().focus();await p.keyboard.press('Enter');await p.locator('#historyResultDialog[open]').waitFor();const body=(await p.locator('#historyResultDialog').innerText()).replace(/,/g,'');for(const v of ['854','256','223'])assert.ok(body.includes(v),body);await p.locator('#closeHistoryResult').click();
+ await p.click('#historyViewOverview');assert.match(await p.locator('#historyCoverage').innerText(),/莒光选举人数未核/);assert.ok((await p.locator('#historyOverviewCharts').innerText()).includes('1,333'));assert.deepEqual(errs,[]);
 });

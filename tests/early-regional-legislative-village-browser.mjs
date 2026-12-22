@@ -8,27 +8,27 @@ for(const y of [1995,1998,2001])for(const co of ['63000','10010','10002','10016'
  if(maps){assert.equal(d[3],false);assert.equal(await p.locator('#villageMap path[data-unit]').count(),maps);const u=s.units.find(x=>Object.hasOwn(s.historicalReferenceScope.unitCodes,x.id)&&x.statistics.valid_votes>0);await p.selectOption('#villageTownFilter',u.townCode);const loc=p.locator('#villageMap path[data-unit="'+u.id+'"]');await loc.waitFor();await loc.focus();await p.keyboard.press('Enter');await p.locator('#historyResultDialog[open]').waitFor();assert.ok((await p.locator('#historyDialogTitle').innerText()).includes(u.name));}
  assert.deepEqual(errs,[]);
 });
-test('2001 Lienchiang corrected nine groups preserve all votes, eight reference shapes and the withheld whole group',{timeout:90000},async t=>{
+test('2001 Lienchiang corrected nine groups preserve all votes, nine reference shapes with the whole group union',{timeout:90000},async t=>{
  const p=await b.newPage({viewport:{width:1200,height:840}});t.after(()=>p.close());const errs=[];p.on('pageerror',e=>errs.push(e.message));
  await p.goto(base+'#/history/legislative/2001/'+encodeURIComponent('连江县')+'?level=village&villageBallot=regional');
  await p.locator('#villageMatsu2001Scope').waitFor();
  const observed=await p.evaluate(()=>{const d=HistoryVillages.getData(),g=d.geometryByCounty.get('09007');return {units:d.units.length,single:d.matches.size,groups:d.combined.size,valid:d.units.reduce((n,u)=>n+u.statistics.valid_votes,0),reference:g.status,legal:g.exactElectionDayBoundary,held:d.units.filter(u=>!d.matches.has(u.id)&&!d.combined.has(u.id)).map(u=>u.stationIds[0])}});
- assert.deepEqual(observed,{units:9,single:3,groups:5,valid:4552,reference:'historical_reference',legal:false,held:['0004']});
- assert.equal(await p.locator('#villageMap path[data-unit]').count(),8);
- assert.equal(await p.locator('#villageMap [data-combined-members]').count(),5);
+ assert.deepEqual(observed,{units:9,single:3,groups:6,valid:4552,reference:'historical_reference',legal:false,held:[]});
+ assert.equal(await p.locator('#villageMap path[data-unit]').count(),9);
+ assert.equal(await p.locator('#villageMap [data-combined-members]').count(),6);
  assert.match(await p.locator('#villageMatsu2001Scope').innerText(),/整组着色不拆票/);
  await p.selectOption('#villageTownFilter','09007010');
- assert.equal(await p.locator('#villageMap path[data-unit]').count(),3);
+ assert.equal(await p.locator('#villageMap path[data-unit]').count(),4);
  const loc=p.locator('#villageMap path[data-unit="04:002:01:001:0002"]');await loc.waitFor();await loc.focus();await p.keyboard.press('Enter');await p.locator('#historyResultDialog[open]').waitFor();
  assert.match(await p.locator('#historyDialogTitle').innerText(),/复兴村/);assert.match(await p.locator('#historyResultDialog').innerText(),/180/);assert.match(await p.locator('#historyResultDialog').innerText(),/287/);
- assert.deepEqual(errs,[]);
+ await p.locator('#closeHistoryResult').click();const union=p.locator('#villageMap path[data-unit="04:002:01:001:0004"]');await union.waitFor();await union.focus();await p.keyboard.press('Enter');await p.locator('#historyResultDialog[open]').waitFor();assert.match(await p.locator('#historyDialogTitle').innerText(),/清水村.*四维村/);const source=JSON.parse(await readFile(new URL('../assets/village-elections/2001-legislative-regional/09007.json',import.meta.url)));const whole=source.units.find(u=>u.id==='04:002:01:001:0004');const dialog=(await p.locator('#historyResultDialog').innerText()).replace(/,/g,'');for(const [,n] of whole.votes)assert.ok(dialog.includes(String(n)));assert.deepEqual(errs,[]);
 });
 
 for(const year of [1995,1998])test(year+' Lienchiang regional: original whole reporting group map and historical aliases',{timeout:90000},async t=>{
  const p=await b.newPage({viewport:{width:1200,height:840}});t.after(()=>p.close());const errs=[];p.on('pageerror',e=>errs.push(e.message));
  const s=JSON.parse(await readFile(new URL('../assets/village-elections/'+year+'-legislative-regional/09007.json',import.meta.url)));
  await p.goto(base+'#/history/legislative/'+year+'/'+encodeURIComponent(s.county)+'?level=village&villageBallot=regional');await p.locator('#villageMatsuEarlyScope').waitFor();
- assert.equal(await p.locator('#villageMap path[data-unit]').count(),year===1995?6:7);assert.equal(await p.locator('#villageMap [data-combined-members]').count(),6);
+ assert.equal(await p.locator('#villageMap path[data-unit]').count(),year===1995?7:8);assert.equal(await p.locator('#villageMap [data-combined-members]').count(),7);
  assert.match(await p.locator('#villageMatsuEarlyScope').innerText(),/整组着色不拆票|完整组着色不拆票/);
  await p.selectOption('#villageTownFilter','09007010');
  const u=s.units[year===1995?0:1];await p.selectOption('#villageFilter',u.id);const d=p.locator('#villageDetail');await d.waitFor();const txt=await d.innerText();assert.match(txt,year===1995?/经泽村/:/福澳村/);assert.ok(txt.includes(String(u.statistics.valid_votes)));assert.equal(await d.locator('a[href*="matsunews/'+year+'_12.pdf"]').count(),1);assert.deepEqual(errs,[]);

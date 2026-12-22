@@ -1,0 +1,25 @@
+const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),C=require('../history-village-core.js'),R=require('../scripts/village-reconciliation.cjs'),V=require('../scripts/village-evaluation.cjs');
+const s=require('../assets/village-elections/1991-national-assembly-regional/09007.json'),g=require('../assets/village-geography.json');
+const root=path.resolve(__dirname,'..'),read=p=>JSON.parse(fs.readFileSync(path.join(root,p)));
+const f=read('assets/village-history/2011-01-01/09007-2001-legislative-reference.json');
+test('1991 regional original vote groups, unknown statistics and true zero',()=>{
+ assert.deepEqual(C.validate(s),[]);const r=R.reconcile(s);assert.equal(r.checks,72);assert.equal(r.issues.filter(x=>x.state==='conflict').length,0);assert.equal(r.issues.length,12);
+ assert.equal(s.units.flatMap(u=>u.votes).length,39);assert.equal(s.units.reduce((a,u)=>a+u.statistics.valid_votes,0),2415);
+ const zero=s.units.find(u=>u.sourceRow===8);assert.equal(zero.originalRawCandidateVotes['1'],null);assert.equal(zero.votes.find(([id])=>id.endsWith(':1'))[1],0);
+ for(const u of s.units){assert.equal(u.statistics.registered_voters,null);assert.equal(u.statistics.ballots_cast,null);assert.equal(u.statistics.invalid_votes,null);assert.equal(C.result(u,s.candidates).turnout,null)}
+});
+test('exact 10 historical reference groups, three held, no inferred boundaries',()=>{
+ const p=C.shardGeometrySelection(g,s);assert.equal(p.status,'historical_reference');assert.equal(p.exactElectionDayBoundary,false);assert.equal(C.shardReferenceMatches(s,f).size,5);assert.equal(C.shardCombinedReferences(s,f).size,5);
+ const maps=new Map([...C.shardReferenceMatches(s,f),...C.shardCombinedReferences(s,f)]);for(const n of [4,5,6])assert(!maps.has('matsu:1991:assembly:'+String(n).padStart(4,'0')));
+ const altered=structuredClone(s);altered.units[6].historicalHouseholdMemberCodes.reverse();assert.equal(C.shardGeometrySelection(g,altered).status,'boundary_pending');assert.equal(C.shardCombinedReferences(altered,f).size,0);
+ const g2=structuredClone(g);g2.versions.find(x=>x.version===p.version).renderSHA256ByCounty['09007']='wrong';assert.equal(C.shardGeometrySelection(g2,s).status,'boundary_pending');
+});
+test('parent verification rejects changed original votes even if local sum preserved',()=>{
+ const t=structuredClone(s);t.units[0].votes[0][1]++;t.units[0].votes[1][1]--;assert.deepEqual(C.validate(t),[]);assert(R.reconcile(t).issues.some(x=>x.state==='conflict'));
+ for(const mutate of [x=>x.electionDate='1991-12-22',x=>x.units[0].sourceId='other',x=>x.units[0].statistics.ballots_cast=0,x=>x.units[0].missingStatisticsFields=['registered_voters']]){const t=structuredClone(s);mutate(t);assert.notDeepEqual(C.validate(t),[])}
+});
+test('audit retains actual 39 missing fields and reference boundaries unknown',()=>{
+ const units=s.units,issues=units.flatMap(u=>[{county:s.county,town:u.town,unitId:u.id,name:u.name,fields:['official_village_code']},{county:s.county,town:u.town,unitId:u.id,name:u.name,fields:u.missingStatisticsFields.map(k=>'village_statistics:'+k)}]),tasks=[...new Set(units.map(u=>u.townCode))].map(k=>({townCode:k,town:units.find(u=>u.townCode===k).town,fields:[]})),errors=[];
+ const a=V.evaluate({...s,file:'assets/village-elections/1991-national-assembly-regional/09007.json'},{issues},tasks,errors,undefined);
+ assert.equal(a.cells,39);assert.equal(a.knownStatisticsCells,13);assert.equal(a.missingStatisticsCells,39);assert.equal(a.status.statistics,'partial');assert.equal(a.status.boundary,'unknown');assert.equal(a.exactBoundaries,0);assert.equal(errors.length,0);
+});

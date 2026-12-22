@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "office": "national-assembly",
+  "date": "1991-12-21",
+  "county": "連江縣",
+  "ballot": "regional",
+  "seats": 2,
+  "noticeDate": "1991-12-28",
+  "noticeNumber": "八十中選一字第三八一五七號",
+  "source": {
+    "url": "https://www.judicial.gov.tw/tw/communique/dl-48675-8b2a7dd310e74026a6d377c8b9aeda7f.html#page=8",
+    "sha256": "a6bc1c0073cdd08521f45735bf06dcc9c2c631078917ea01ff880bd37d7f18bb",
+    "pdfPage": 8,
+    "printedPage": 54,
+    "path": "sources/history-expansion/research/1991-assembly-original-elected-central/raw/cec-38157.pdf",
+    "originalImageReopenedByReviewer": true,
+    "locator": "印页54下半第四项福建省金门县、连江县选出者；连江两栏"
+  },
+  "registration": {
+    "url": "https://bulletin.cec.gov.tw/01選舉公報/09國大代表/080年/01區域/29連江縣/01連江縣國大代表.pdf",
+    "sha256": "4e71671099c305f0673842c8ae213c293f8047a29eff7f0661e6b23e7c962d16",
+    "page": 1,
+    "registered": 3,
+    "proofPath": "sources/history-expansion/research/1991-assembly-east-islands-bulletins/evidence.json"
+  },
+  "records": [
+    {
+      "number": 1,
+      "name": "劉秋貴",
+      "votes": 309,
+      "gender": "男",
+      "registrationRawParty": "無",
+      "elected": false,
+      "basis": "complete_three_person_registration_and_two_winner_notice; candidate votes from existing contemporary return"
+    },
+    {
+      "number": 2,
+      "name": "楊綏生",
+      "votes": 1276,
+      "gender": "男",
+      "registrationRawParty": "中國國民黨推薦",
+      "noticeParty": "中國國民黨",
+      "elected": true,
+      "basis": "direct_initial_winner_notice"
+    },
+    {
+      "number": 3,
+      "name": "王慈官",
+      "votes": 830,
+      "gender": "男",
+      "registrationRawParty": "中國國民黨推薦",
+      "noticeParty": "中國國民黨",
+      "elected": true,
+      "basis": "direct_initial_winner_notice"
+    }
+  ],
+  "sourcePRs": [
+    168,
+    121,
+    123
+  ],
+  "limits": [
+    "候选三人号次来自登记公报；当选两人原公告不印号次，姓名、票数与登记和报载结果对位。",
+    "仅首次当选结果；其他元数据、村里缺失统计及历史法定边界不推填。"
+  ]
+}

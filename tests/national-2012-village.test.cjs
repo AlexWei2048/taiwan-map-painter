@@ -5,7 +5,7 @@ test('2012 original 5-ballot counts, same-day scope and reconciled historical re
   a.equal(d.counties.length,22);let n=0,v=0,m=0,co=0,u0=0,checks=0,zeros=0;
   for(const e of d.counties){const s=require('../'+e.file),p=V.shardGeometrySelection(g,s),f=p.files.flatMap(file=>require('../'+file)),ref=V.shardReferenceMatches(s,f),q=R.reconcile(s);
    a.deepEqual(V.validate(s),[]);a.deepEqual(q.issues,[]);a.equal(p.date,'2011-01-01');a.equal(p.status,'historical_reference');a.equal(p.exactElectionDayBoundary,false);
-   a.equal(V.shardGeometrySelection(g,{...s,electionDate:'2012-01-15'}).status,'boundary_pending');a.equal(V.shardCombinedReferences(s,f).size,s.coverageScope==='matsu2004_2012_verified_whole_group_reference'?6:0);
+   a.equal(V.shardGeometrySelection(g,{...s,electionDate:'2012-01-15'}).status,'boundary_pending');a.equal(V.shardCombinedReferences(s,f).size,s.coverageScope==='matsu2004_2012_verified_whole_group_reference'?7:0);
    for(const u of s.units){a.equal(u.sourceCode,null);a.equal(u.boundaryStatus,'missing');const x=ref.get(u.id);if(x){a.equal(x.sourceReportingKey,u.referenceReportingKey);a.equal(x.id,s.historicalReferenceScope.unitCodes[u.id]);a.equal(x.nameOfficial,u.nameOfficial);a.notEqual(x.id,'10013280006');a.equal(u.unitType,'village')}
     else if(u.unitType!=='village')a.ok(!Object.hasOwn(s.historicalReferenceScope.unitCodes,u.id));
     if(s.office==='legislative'&&s.ballot==='regional')a.ok(u.votes.every(([id])=>s.candidates.find(c=>c.id===id).districtCode===u.districtCode));
