@@ -2861,6 +2861,72 @@
       "license": "https://data.gov.tw/license",
       "exactElectionDayBoundary": false,
       "corroboration": "reports/research-handoffs/20261222-2018-mayor-reference-corroboration/map18-proof.json"
+    },
+    {
+      "version": "atlas-10711-pingtung-council-township-corroborated",
+      "date": "2018-11-30",
+      "datePrecision": "day",
+      "displayDate": "2018-11-30（历史参考；屏东县461村里已核）",
+      "available": true,
+      "status": "historical_reference",
+      "electionScope": {
+        "2018-11-24": {
+          "council": [
+            "regional",
+            "plains",
+            "mountain"
+          ],
+          "township": [
+            "regional"
+          ]
+        }
+      },
+      "countyFiles": {
+        "10013": "assets/village-history/2018-11-30/10013.json"
+      },
+      "sha256": "79473833196e9d3886bc4bfca39ebbb98b3ba116de9980d1528d48b609033052",
+      "sha256Basis": "sha256(concatenated lowercase SHA-256 of render files sorted by county code)",
+      "renderSHA256ByCounty": {
+        "10013": "95bd16883ad6a71c3f2adb48da4300f1aa044612eb0c52537678d833c01529f8"
+      },
+      "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/107",
+      "attribution": "内政部／国土测绘中心历史村里资料，Kaz9487/tw-election-atlas 简化转制，政府资料开放授权条款第1版",
+      "license": "https://data.gov.tw/license",
+      "exactElectionDayBoundary": false,
+      "corroboration": "reports/research-handoffs/20261222-2018-mayor-reference-corroboration/map18-proof.json"
+    },
+    {
+      "version": "atlas-10711-tainan-council-precision",
+      "date": "2018-11-30",
+      "datePrecision": "day",
+      "displayDate": "2018-11-30（历史参考；台南市648村里已核，非当届法定界）",
+      "available": true,
+      "status": "historical_reference",
+      "electionScope": {
+        "2018-11-24": {
+          "mayor": [
+            "regional"
+          ],
+          "council": [
+            "regional",
+            "plains",
+            "mountain"
+          ]
+        }
+      },
+      "countyFiles": {
+        "67000": "assets/village-history/2018-11-30/67000-reference-precision.json"
+      },
+      "sha256": "f4182469090466325c041e9e482966962138cdfc92c770b72489483679f1f5da",
+      "sha256Basis": "sha256(concatenated lowercase SHA-256 of render files sorted by county code)",
+      "renderSHA256ByCounty": {
+        "67000": "a5a219d87bc68f014234f045e72157dfdcd54b5075059e67aa5ddcb1daa36cf8"
+      },
+      "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/107",
+      "attribution": "内政部／国土测绘中心历史村里资料，Kaz9487/tw-election-atlas 简化转制，政府资料开放授权条款第1版",
+      "license": "https://data.gov.tw/license",
+      "exactElectionDayBoundary": false,
+      "corroboration": "reports/research-handoffs/20261222-2018-mayor-reference-corroboration/map18-proof.json"
     }
   ],
   "relations": [],
