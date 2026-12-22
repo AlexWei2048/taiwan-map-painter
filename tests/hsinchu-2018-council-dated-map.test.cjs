@@ -13,5 +13,5 @@ test('2018 Hsinchu council exact original returns and non-legal date reference s
   const wrong=structuredClone(s);wrong.office='township';a.equal(V.shardGeometrySelection(registry,wrong).status,'boundary_pending');
   const code=Object.keys(s.historicalReferenceScope.unitCodes);const replaced=structuredClone(s);replaced.historicalReferenceScope.unitCodes[code[0]]=replaced.historicalReferenceScope.unitCodes[code[1]];a.equal(V.shardGeometrySelection(registry,replaced).status,'boundary_pending');
  }
- a.ok(!manifest.datasets.find(x=>x.id==='2018-township-regional').counties.some(x=>x.code==='10004'),'unresolved township source conflict must not leak');
+ const t=manifest.datasets.find(x=>x.id==='2018-township-regional').counties.find(x=>x.code==='10004');a.ok(t);a.equal(j(t.file).verification.sourceVariant,'reports/research-handoffs/20261222-hsinchu-2018-township-adjudication/evidence.json');
 });

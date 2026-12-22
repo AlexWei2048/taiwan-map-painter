@@ -18,5 +18,5 @@ test('2018 mayor separately uses only the 5,892 exact, corroborated historical s
   total+=m.size;held+=scope.held.length;
  }
  assert.deepEqual([total,held],[5892,47]);
- for(const code of ['10016','10020','64000','68000'])assert.equal(V.shardGeometrySelection(reg,load('assets/village-elections/2018-mayor-regional/'+code+'.json')).status,'boundary_pending',code);
+ for(const code of ['10016','10020','64000','68000'])assert.equal(V.shardGeometrySelection(reg,load('assets/village-elections/2018-mayor-regional/'+code+'.json')).version,'atlas-10711-four-held-corroborated',code);
 });

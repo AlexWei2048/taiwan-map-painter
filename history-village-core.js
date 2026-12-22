@@ -498,8 +498,7 @@ const hsinchu2018CouncilReferenceHash='74bbd2536723e5b7b2d9b312a8617fadc53546593
 function checkedHsinchu2018CouncilReference(s){
  const a=s?.historicalReferenceScope,m=a?.unitCodes, ballot=s?.ballot;
  return s?.year===2018&&s.electionDate==='2018-11-24'&&s.nature==='regular'&&s.countyCode==='10004'&&s.county==='新竹县'&&s.mapRenderable===false&&
-  s.office==='council'&&['regional','plains','mountain'].includes(ballot)&&
-  a?.version==='atlas-10711-hsinchu-council-corroborated'&&a.date==='2018-11-30'&&m&&!Array.isArray(m)&&Object.keys(m).length===192&&
+  (s.office==='council'&&['regional','plains','mountain'].includes(ballot)&&a?.version==='atlas-10711-hsinchu-council-corroborated'||s.office==='township'&&ballot==='regional'&&a?.version==='atlas-10711-hsinchu-township-adjudicated')&&a.date==='2018-11-30'&&m&&!Array.isArray(m)&&Object.keys(m).length===192&&
   new Set(Object.values(m)).size===192&&s.units?.length===192&&new Set(s.units.map(u=>u.id)).size===192&&s.units.every(u=>
    u.unitType==='village'&&u.county===s.county&&u.countyCode===s.countyCode&&/^10004[0-9]{7}$/.test(u.sourceCode)&&
    m[u.id]===u.sourceCode.slice(0,8)+u.sourceCode.slice(-3)&&m[u.id].startsWith(u.townCode));
@@ -558,7 +557,7 @@ function mayor2018Matches(s,features){
 const city2018CouncilVersion='atlas-10711-two-city-council-corroborated';
 const city2018CouncilReferences=Object.freeze({
  '63000': ['台北市',456,454,['regional','plains','mountain'],'893505d5b74301eca3473be3b7183d1224aa72ff67479ded57702af0f6cb6d7a'],
- '65000': ['新北市',1032,1027,['plains','mountain'],'f5a91e0b33feff3a3185cd1d650af20cfa35c8eca58e7fc7dd8a6593da4bb199'],
+ '65000': ['新北市',1032,1027,['regional','plains','mountain'],'f5a91e0b33feff3a3185cd1d650af20cfa35c8eca58e7fc7dd8a6593da4bb199'],
 });
 function checkedCity2018CouncilReference(s){
  const a=s?.historicalReferenceScope,m=a?.unitCodes,q=city2018CouncilReferences[s?.countyCode];
@@ -590,7 +589,45 @@ function city2018CouncilMatches(s,features){
  return out;
 }
 
+const four2018MayorVersion='atlas-10711-four-held-corroborated', penghu2018LocalVersion='atlas-10711-penghu-council-township-corroborated';
+const four2018Pins=Object.freeze({
+ '10016':['澎湖县',96,84,'a14ec8fc4464be14a609bac88fb860a2581f2da8036de45d34b13ac45576b596'],
+ '10020':['嘉义市',84,71,'5243fcd5671706018023c4cb02f7a3ffb9464e7a78dfa518bb37dfd754eac80d'],
+ '64000':['高雄市',891,734,'4046475ec4d69e38083957fbaed18ab67252138cd415a9b91cccb954e7d730e3'],
+ '68000':['桃园市',504,455,'37f040764fc1b65270be28e12707ed17c65e29c7b8528031355807de4f52320d']
+});
+const four2018HeldTown=new Set(['10016040','64000050','64000080','68000110','68000120']);
+const four2018HeldChiayi=new Set(['下埤里','保安里','北榮里','北湖里','垂楊里','大溪里','太平里','慶安里','林森里','獅子里','竹村里','紅瓦里','車店里']);
+function checkedFour2018(s){
+ const a=s?.historicalReferenceScope,m=a?.unitCodes,q=four2018Pins[s?.countyCode],mayor=s?.office==='mayor';
+ if(!q||s.year!==2018||s.electionDate!=='2018-11-24'||s.nature!=='regular'||s.ballot!=='regional'||s.county!==q[0]||s.mapRenderable!==false||
+   (mayor?a?.version!==four2018MayorVersion:(!['council','township'].includes(s.office)||s.countyCode!=='10016'||a?.version!==penghu2018LocalVersion))||a.date!=='2018-11-30'||!m||Array.isArray(m))return false;
+ const ids=Object.values(m),u=s.units;
+ return u?.length===q[1]&&new Set(u.map(x=>x.id)).size===q[1]&&ids.length===q[2]&&new Set(ids).size===q[2]&&u.filter(x=>Object.hasOwn(m,x.id)&&x.unitType==='village'&&x.county===s.county&&x.countyCode===s.countyCode&&
+ !four2018HeldTown.has(x.townCode)&&!(s.countyCode==='10020'&&four2018HeldChiayi.has(x.nameOfficial))&&/^[0-9]{11}$/.test(m[x.id])&&m[x.id].startsWith(x.townCode)&&
+ (x.sourceCode===m[x.id]||x.sourceCode===m[x.id].slice(0,8)+'0'+m[x.id].slice(8))).length===q[2];
+}
+function four2018Plan(registry,s){
+ const pending={status:'boundary_pending',version:null,date:null,files:[]};if(!checkedFour2018(s))return pending;
+ const a=s.historicalReferenceScope,pin=four2018Pins[s.countyCode][3],v=registry.versions?.find(x=>x.version===a.version&&x.date===a.date&&x.available===true&&x.status==='historical_reference'&&x.exactElectionDayBoundary===false),f='assets/village-history/2018-11-30/'+s.countyCode+'.json';
+ const overall=s.office==='mayor'?'2e0bb560cf14c534e9105e73aa2d22a10fa757e32df2cec715d19ca63cde077d':'e121386ad60be9b7907937316d0b10b5c8cf5e3b453a7e931e8a09556ad648f5';
+ if(!v||v.sha256!==overall||v.countyFiles?.[s.countyCode]!==f||v.renderSHA256ByCounty?.[s.countyCode]!==pin)return pending;
+ return {status:v.status,version:v.version,date:v.date,displayDate:v.displayDate,files:[f],source:v.source,sha256:pin,attribution:v.attribution,exactElectionDayBoundary:false};
+}
+function four2018Matches(s,features){
+ const out=new Map();if(!checkedFour2018(s))return out;
+ const index=new Map();for(const f of features)index.set(f.id,index.has(f.id)?null:f);
+ for(const u of s.units){
+  if(!Object.hasOwn(s.historicalReferenceScope.unitCodes,u.id))continue;
+  const f=index.get(s.historicalReferenceScope.unitCodes[u.id]);
+  if(f&&f.county===s.county&&f.townId===u.townCode&&f.nameOfficial===u.nameOfficial&&typeof f.d==='string'&&f.d)out.set(u.id,f);
+ }
+ return out;
+}
+
 function shardGeometrySelection(registry,s){
+ if(s?.historicalReferenceScope?.version==='atlas-10711-hsinchu-township-adjudicated')return hsinchu2018CouncilPlan(registry,s);
+ if([four2018MayorVersion,penghu2018LocalVersion].includes(s?.historicalReferenceScope?.version))return four2018Plan(registry,s);
  if(s?.historicalReferenceScope)return s.year===2016?party2016Plan(registry,s):s.year===2018?(s.countyCode==='10002'?yilan2018Plan(registry,s):s.office==='council'?(s.countyCode==='10004'?hsinchu2018CouncilPlan(registry,s):city2018CouncilPlan(registry,s)):mayor2018Plan(registry,s)):s.year===2022?council2022FirstPlan(registry,s):central2020Plan(registry,s);
  const scope=datedReferenceScope(s);
  if(!scope)return geometrySelection(registry,s.electionDate,s.countyCode,s,s.mapRenderable===false);
@@ -639,6 +676,8 @@ const canonicalCouncilReferenceAdds=Object.freeze({"10002-plains":{"2026-11-28:c
 // Both villages are documented in the same final vote and station-scope originals; map reference only.
 const taitungVillageScopeAdds=Object.freeze({"10014-plains":{"2026-11-28:council:10014:08:卑南鄉:美農村":["10014040007","美农村"],"2026-11-28:council:10014:11:東河鄉:北源村":["10014070001","北源村"]},"10014-mountain":{"2026-11-28:council:10014:12:卑南鄉:美農村":["10014040007","美农村"],"2026-11-28:council:10014:12:東河鄉:北源村":["10014070001","北源村"]}});
 function shardReferenceMatches(s,features){
+ if(s?.historicalReferenceScope?.version==='atlas-10711-hsinchu-township-adjudicated')return hsinchu2018CouncilMatches(s,features);
+ if([four2018MayorVersion,penghu2018LocalVersion].includes(s?.historicalReferenceScope?.version))return four2018Matches(s,features);
  if(s?.historicalReferenceScope)return s.year===2016?party2016Matches(s,features):s.year===2018?(s.countyCode==='10002'?yilan2018Matches(s,features):s.office==='council'?(s.countyCode==='10004'?hsinchu2018CouncilMatches(s,features):city2018CouncilMatches(s,features)):mayor2018Matches(s,features)):s.year===2022?council2022FirstMatches(s,features):central2020Matches(s,features);
  features=usableVillageFeatures(s,features);
  const scope=datedReferenceScope(s);

@@ -2607,6 +2607,99 @@
       "license": "https://data.gov.tw/license",
       "exactElectionDayBoundary": false,
       "corroboration": "reports/research-handoffs/20261222-2018-mayor-reference-corroboration/map18-proof.json"
+    },
+    {
+      "version": "atlas-10711-four-held-corroborated",
+      "date": "2018-11-30",
+      "datePrecision": "day",
+      "displayDate": "2018-11-30（历史参考；当期异动涉及地区已隔离，并非当届法定界）",
+      "available": true,
+      "status": "historical_reference",
+      "electionScope": {
+        "2018-11-24": {
+          "mayor": [
+            "regional"
+          ]
+        }
+      },
+      "countyFiles": {
+        "10016": "assets/village-history/2018-11-30/10016.json",
+        "10020": "assets/village-history/2018-11-30/10020.json",
+        "64000": "assets/village-history/2018-11-30/64000.json",
+        "68000": "assets/village-history/2018-11-30/68000.json"
+      },
+      "sha256": "2e0bb560cf14c534e9105e73aa2d22a10fa757e32df2cec715d19ca63cde077d",
+      "sha256Basis": "sha256(concatenated lowercase SHA-256 of render files sorted by county code)",
+      "renderSHA256ByCounty": {
+        "10016": "a14ec8fc4464be14a609bac88fb860a2581f2da8036de45d34b13ac45576b596",
+        "10020": "5243fcd5671706018023c4cb02f7a3ffb9464e7a78dfa518bb37dfd754eac80d",
+        "64000": "4046475ec4d69e38083957fbaed18ab67252138cd415a9b91cccb954e7d730e3",
+        "68000": "37f040764fc1b65270be28e12707ed17c65e29c7b8528031355807de4f52320d"
+      },
+      "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/107",
+      "attribution": "内政部／国土测绘中心历史村里资料，Kaz9487/tw-election-atlas 简化转制，政府资料开放授权条款第1版",
+      "license": "https://data.gov.tw/license",
+      "exactElectionDayBoundary": false,
+      "corroboration": "reports/research-handoffs/20261222-2018-mayor-reference-four-holds/map18-proof.json"
+    },
+    {
+      "version": "atlas-10711-penghu-council-township-corroborated",
+      "date": "2018-11-30",
+      "datePrecision": "day",
+      "displayDate": "2018-11-30（历史参考；当期异动涉及地区已隔离，并非当届法定界）",
+      "available": true,
+      "status": "historical_reference",
+      "electionScope": {
+        "2018-11-24": {
+          "council": [
+            "regional"
+          ],
+          "township": [
+            "regional"
+          ]
+        }
+      },
+      "countyFiles": {
+        "10016": "assets/village-history/2018-11-30/10016.json"
+      },
+      "sha256": "e121386ad60be9b7907937316d0b10b5c8cf5e3b453a7e931e8a09556ad648f5",
+      "sha256Basis": "sha256(concatenated lowercase SHA-256 of render files sorted by county code)",
+      "renderSHA256ByCounty": {
+        "10016": "a14ec8fc4464be14a609bac88fb860a2581f2da8036de45d34b13ac45576b596"
+      },
+      "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/107",
+      "attribution": "内政部／国土测绘中心历史村里资料，Kaz9487/tw-election-atlas 简化转制，政府资料开放授权条款第1版",
+      "license": "https://data.gov.tw/license",
+      "exactElectionDayBoundary": false,
+      "corroboration": "reports/research-handoffs/20261222-2018-mayor-reference-four-holds/map18-proof.json"
+    },
+    {
+      "version": "atlas-10711-hsinchu-township-adjudicated",
+      "date": "2018-11-30",
+      "datePrecision": "day",
+      "displayDate": "2018-11-30（历史参考；非当届法定边界）",
+      "available": true,
+      "status": "historical_reference",
+      "electionScope": {
+        "2018-11-24": {
+          "township": [
+            "regional"
+          ]
+        }
+      },
+      "countyFiles": {
+        "10004": "assets/village-history/2018-11-30/10004.json"
+      },
+      "sha256": "59f98442f2927df47a2e3e35f9c2ad9130e20f1123abf36c72a0715540ed4543",
+      "sha256Basis": "sha256(concatenated lowercase SHA-256 of render files sorted by county code)",
+      "renderSHA256ByCounty": {
+        "10004": "74bbd2536723e5b7b2d9b312a8617fadc535465932e9d315953a23d4deeaef6b"
+      },
+      "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/107",
+      "attribution": "内政部／国土测绘中心历史村里资料，Kaz9487/tw-election-atlas 简化转制，政府资料开放授权条款第1版",
+      "license": "https://data.gov.tw/license",
+      "exactElectionDayBoundary": false,
+      "corroboration": "reports/research-handoffs/20261222-2018-mayor-reference-corroboration/map18-proof.json"
     }
   ],
   "relations": [],

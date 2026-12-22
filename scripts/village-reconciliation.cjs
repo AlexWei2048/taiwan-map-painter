@@ -227,11 +227,32 @@ function reconcile(s){
   compareScope(c,s.units,q.county[c],rows.filter(z=>z.level==='county'));
   return {checks,issues};
  }
- const city2018Council=s.office==='council'&&(s.countyCode==='63000'||s.countyCode==='65000'&&['plains','mountain'].includes(s.ballot));
- if(s.year===2018&&s.electionDate==='2018-11-24'&&(s.countyCode==='10002'||s.countyCode==='10004'&&s.office==='council'||city2018Council)&&
+ const hsinchuTownship=s.countyCode==='10004'&&s.office==='township'&&s.ballot==='regional';
+ const penghu2018Local=s.countyCode==='10016'&&s.ballot==='regional'&&['council','township'].includes(s.office);
+ const city2018Council=s.office==='council'&&(['63000','65000'].includes(s.countyCode));
+ if(s.year===2018&&s.electionDate==='2018-11-24'&&(s.countyCode==='10002'||s.countyCode==='10004'&&s.office==='council'||city2018Council||penghu2018Local||hsinchuTownship)&&
     (s.office==='council'&&['regional','plains','mountain'].includes(s.ballot)||s.office==='township'&&s.ballot==='regional')){
-  const yilan=s.countyCode==='10002',expectedUnits=city2018Council?(s.countyCode==='63000'?456:1032):yilan?233:192,scopeFlag=city2018Council?'cec_2018_two_city':yilan?'cec_2018_yilan':'cec_2018_hsinchu';
-  const e=read(city2018Council?'reports/research-handoffs/20261222-two-city-2018-council/scope-index.json':yilan?'reports/research-handoffs/20261222-yilan-2018-four-ballots/scope-index.json':'reports/research-handoffs/20261222-hsinchu-2018-council-three/scope-index.json',p=>JSON.parse(fs.readFileSync(p)))[(city2018Council?s.countyCode+'-':'')+s.office+'-'+s.ballot];
+  const yilan=s.countyCode==='10002',expectedUnits=penghu2018Local?96:city2018Council?(s.countyCode==='63000'?456:1032):yilan?233:192,scopeFlag=hsinchuTownship?'cec_2018_hsinchu_township':penghu2018Local?'cec_2018_penghu':city2018Council?'cec_2018_two_city':yilan?'cec_2018_yilan':'cec_2018_hsinchu';
+  const e=read(hsinchuTownship?'reports/research-handoffs/20261222-hsinchu-2018-township-adjudication/scope-index.json':penghu2018Local?'reports/research-handoffs/20261222-penghu-2018-council-township/scope-index.json':city2018Council?'reports/research-handoffs/20261222-two-city-2018-council/scope-index.json':yilan?'reports/research-handoffs/20261222-yilan-2018-four-ballots/scope-index.json':'reports/research-handoffs/20261222-hsinchu-2018-council-three/scope-index.json',p=>JSON.parse(fs.readFileSync(p)))[(city2018Council?s.countyCode+'-':'')+s.office+'-'+s.ballot];
+  if(city2018Council&&s.countyCode==='65000'&&s.ballot==='regional'){
+   const path='reports/research-handoffs/20261222-newtaipei-2018-regional-adjudication/correction-evidence.json';
+   const v=read(path,p=>JSON.parse(fs.readFileSync(p))),u=s.units.find(x=>x.id==='65:000:04:010:0004');
+   if(s.verification?.sourceVariant!==path||v?.scope?.unitId!==u?.id||u?.nameOfficial!=='黃石里'||u?.townCode!=='65000010'||u?.contestId!=='2018-council:新北市:regional:第4选举区'||
+     v.formalNotice?.date!=='2018-11-30'||v.formalNotice?.number!=='中選務字第1073150509號'||v.formalNotice?.sha256!=='41d32ecf7fe1577ecf3a6e1deb50de9375427b039e6fccf789bf4e28ec4d649b'||v.formalNotice?.districtVotes!==16532||
+     v.earlyPrinted?.districtVotes!==16488||v.earlyPrinted?.villageVotes!==8||v.publishedElectronic?.villageVotes!==52||v.publishedElectronic?.districtVotes!==16532||v.nccu?.districtVillageRowsExact!==126||v.taiwanVotes?.exactCandidateVoteCells!==13301||v.courtRecountCertified!==false||
+     !u.votes.some(([id,n])=>id==='2018-council:新北市:regional:第4选举区:18'&&n===52)||u.statistics?.registered_voters!==868||u.statistics?.ballots_cast!==570||u.statistics?.valid_votes!==562||u.statistics?.invalid_votes!==8)
+     issues.push({scope:s.county,field:'cec_2018_newtaipei_0897_source_variants',state:'conflict'});
+  }
+  if(hsinchuTownship){
+   const path='reports/research-handoffs/20261222-hsinchu-2018-township-adjudication/evidence.json',v=read(path,p=>JSON.parse(fs.readFileSync(p))),u=s.units.find(x=>x.id==='10:004:00:040:0008');
+   if(s.verification?.sourceVariant!==path||v?.scope?.unitId!==u?.id||u?.nameOfficial!=='東安里'||u?.townCode!=='10004040'||u?.contestId!=='2018-township:新竹县:regional:关西镇'||
+      v.notice?.date!=='2018-11-30'||v.notice?.number!=='竹縣選一字第1073150293號'||v.notice?.winnerVotes!==8782||v.notice?.sha256!=='5e48f72f928103fdc4c776dc3a79dbaf642a4e6d078ebf44d66e715380542e6e'||
+      v.nccu?.KMT!==8782||v.nccu?.independent!==7813||v.taiwanVotes?.exactVoteCells!==537||v.courtRecountCertified!==false||
+      JSON.stringify(v.earlyPrinted?.villageVotes)!=='[1020,1000,123]'||JSON.stringify(v.electronic?.villageVotes)!=='[803,1217,123]'||
+      !u.votes.some(([id,n])=>id==='2018-township:新竹县:regional:关西镇:1'&&n===803)||!u.votes.some(([id,n])=>id==='2018-township:新竹县:regional:关西镇:2'&&n===1217)||
+      u.statistics?.registered_voters!==3489||u.statistics?.ballots_cast!==2221||u.statistics?.valid_votes!==2143||u.statistics?.invalid_votes!==78)
+      issues.push({scope:s.county,field:'cec_2018_hsinchu_0216_source_variants',state:'conflict'});
+  }
   const d=read('assets/history-local-2018.json',p=>JSON.parse(fs.readFileSync(p)));
   if(!e||s.units.length!==expectedUnits||Object.keys(e).length!==expectedUnits)
     return {checks,issues:[...issues,{scope:s.county,field:scopeFlag+'_original_scope',state:'conflict'}]};
