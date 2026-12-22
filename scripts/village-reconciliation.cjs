@@ -131,6 +131,14 @@ function reconcile(s){
    return {checks:checks+result.checks,issues:[...issues,...result.issues]};
   }catch(e){return {checks,issues:[...issues,{scope:s.county,field:'matsu2002_scope',state:'conflict',reason:e.message}]};}
  }
+ if(s.coverageScope==='matsu2004_2012_verified_whole_group_reference'){
+  try{const result=require('./lienchiang-2004-2012-combined-map-audit.cjs').audit(k=>read(k,p=>JSON.parse(fs.readFileSync(p))),s,reconcile);return {checks:checks+result.checks,scopeChecks:result.scopeChecks,issues:[...issues,...result.issues]};}
+  catch(e){return {checks,issues:[...issues,{scope:s.county,field:'matsu_later_whole_group',state:'conflict',reason:e.message}]};}
+ }
+ if(s.coverageScope==='matsu2008_2014_verified_whole_group_reference'){
+  try{const result=require('./lienchiang-2008-2014-combined-map-audit.cjs').audit(k=>read(k,p=>JSON.parse(fs.readFileSync(p))),s,reconcile);return {checks:checks+result.checks,scopeChecks:result.scopeChecks,issues:[...issues,...result.issues]};}
+  catch(e){return {checks,issues:[...issues,{scope:s.county,field:'matsu_extra_whole_group',state:'conflict',reason:e.message}]};}
+ }
  if(s.year===2012&&s.electionDate==='2012-01-14'&&['president','legislative'].includes(s.office)){
   const proof=read('reports/research-handoffs/20261222-2012-national/scope-index.json.gz',p=>JSON.parse(zlib.gunzipSync(fs.readFileSync(p))))[s.office+'-'+s.ballot+'-'+s.countyCode];
   if(!proof||s.units.length!==Object.keys(proof).length)return {checks,issues:[...issues,{scope:s.county,field:'2012_scope',state:'conflict'}]};
