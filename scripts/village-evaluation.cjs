@@ -91,7 +91,7 @@ function catalog(matrix,by,recorded){
    const region=row.county;
    const options=region.split('／');
    const preMerge2008={'10019':'原台中市','10006':'原台中县','10021':'原台南市','10011':'原台南县','64000':'原高雄市','10012':'原高雄县'};
-   const matrixCounty=r=>r.year===2008&&['president','legislative'].includes(r.office)&&preMerge2008[r.countyCode]?preMerge2008[r.countyCode]:r.county;
+   const matrixCounty=r=>[2004,2008].includes(r.year)&&['president','legislative'].includes(r.office)&&preMerge2008[r.countyCode]?preMerge2008[r.countyCode]:r.county;
    const matches=recorded.filter(r=>r.office===office&&(r.year===year||['mayor','council'].includes(office)&&year===2010&&r.year===2009&&r.date==='2009-12-05')&&options.includes(matrixCounty(r)));
    if(matches.length){
     for(const m of matches){regular.push(m.year===year?m:{...m,cycle:year});seen.add(m.id)}
@@ -122,6 +122,22 @@ function publish(read,save,report,tasks,recorded,summary){
   for(const c of archive.records)by.contests.push({...c,office:archive.office,id:[archive.office,c.date,c.county,c.district].join(':'),county:c.county||'跨县市',electorate:c.district==='平地少数民族南区'?'plains':'scope'});
  }
  const {regular,special,discovery}=catalog(read('reports/data-completeness.matrix.json'),by,recorded);
+ // The pre-2008 legislature used no separate party ballot; both indigenous ballots retain village gaps.
+ for(const r of recorded.filter(r=>r.year===2004&&r.office==='legislative'&&r.ballot==='regional')){
+  for(const ballot of ['plains','mountain']){
+   if(recorded.some(x=>x.year===2004&&x.office==='legislative'&&x.countyCode===r.countyCode&&x.ballot===ballot))continue;
+   const id='2004-legislative-'+ballot+':'+r.countyCode;
+   regular.push({id,year:2004,date:'2004-12-11',office:'legislative',county:r.county,countyCode:r.countyCode,ballot,state:'missing',expectedVillages:null,status:{...all('unknown'),votes:'missing',statistics:'missing'}});
+   tasks.push({id:'village:'+id,year:2004,office:'legislative',ballot,county:r.county,state:'pending',fields:['original_returns','village_statistics','election_date_roster','boundary','mapping']});
+  }
+  if(r.countyCode==='10002'){
+   const shard=read(r.file);
+   if(shard.coverageScope!=='yl2004_regional_five_towns_verified_partial'||shard.coverage?.excludedOriginalUnits!==144||shard.coverage?.remainingTowns?.length!==7)throw Error('宜兰2004部分原票表范围不符');
+   r.state='partial';r.status.votes=r.status.statistics='partial_verified';
+   for(const town of shard.coverage.remainingTowns)tasks.push({id:'village:'+r.id+':remaining-town:'+town,year:2004,office:'legislative',ballot:'regional',county:r.county,town,state:'pending',fields:['remaining_village_returns','remaining_village_statistics','conflict_review','boundary','mapping'],dataFile:r.file});
+  }
+ }
+
  const notices=[
   [2012,'连江县','lienchiang',8],[2024,'连江县','lienchiang',10],
   [2024,'金门县','kinmen',95],[2024,'澎湖县','penghu',120]
