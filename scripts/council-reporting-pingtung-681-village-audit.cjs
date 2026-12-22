@@ -3,7 +3,7 @@ const A=require('node:assert/strict'),fs=require('node:fs'),path=require('node:p
 const F=['registered_voters','ballots_cast','valid_votes','invalid_votes'];
 const root=path.resolve(__dirname,'..'),src='sources/history-expansion/research/2026-pingtung-council-precincts/';
 const dir='reports/research-handoffs/20261222-pingtung-2026-indigenous-villages/';
-const expected={plains:{units:223,map:222,held:110,partial:31,combined:32,zero:217},mountain:{units:294,map:292,held:103,partial:29,combined:15,zero:108}};
+const expected={plains:{units:223,map:222,held:110,partial:31,combined:32,zero:217},mountain:{units:294,map:293,held:103,partial:29,combined:15,zero:108}};
 const csv=(file)=>{const b=fs.readFileSync(path.join(root,file)),[hdr,...rows]=b.toString('utf8').trimEnd().split(/\r?\n/),k=hdr.split(',');return {hash:crypto.createHash('sha256').update(b).digest('hex'),rows:rows.map((l,i)=>{const v=l.split(',');A.equal(v.length,k.length);return {...Object.fromEntries(k.map((x,j)=>[x,v[j]])),line:i+2}})}};
 const key=(t,n)=>JSON.stringify([t,n]);
 const norm=(t,n)=>t==='林邊鄉'&&n==='崎峰村'?'崎峯村':n;
@@ -56,7 +56,8 @@ function audit(read,s,main){
   A.deepEqual(u.votes,nums.map(n=>[ids.get(key(a.cid,n)),vt[n]]));checks+=F.length+nums.length;
   A.deepEqual(Object.fromEntries(Object.entries(tv.matched[u.id]).map(([id,[v,row]])=>{A.ok(Number.isInteger(row)&&row>1);return [id,v]})),Object.fromEntries(u.votes));
   const ref=v.townCode+u.cecVillageId,g=geometry.get(ref);
-  if(g&&g.townId===v.townCode&&g.town===v.town&&g.name===v.name)refs[u.id]=[ref,g.name];
+  const glyph=b==='mountain'&&u.id==='2026-11-28:council:10013:12:新園鄉:瓦磘村'&&ref==='10013170001'&&u.cecVillageId==='001'&&u.nameOfficial==='瓦磘村'&&g?.name==='瓦[磘]村';
+  if(g&&g.townId===v.townCode&&g.town===v.town&&(g.name===v.name||glyph))refs[u.id]=[ref,g.name];
  }
  A.equal(seen.size,accepted.size);A.deepEqual(s.scopedReference.unitCodes,refs);A.equal(Object.keys(refs).length,e.map);A.equal(s.scopedReference.electionDayLegalBoundary,false);
  for(const [cid,rs] of byContest){

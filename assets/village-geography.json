@@ -5599,6 +5599,33 @@
       "attribution": "内政部 SEGIS 2011-01、村里界空间图层历次变更说明；Kaz9487/tw-election-atlas 简化转制；桃园另据内政部2014改制前后区里名称代码对照表；历史参考非当届法定界",
       "exactElectionDayBoundary": false,
       "notes": "同日市长原始村里名册、议员原始区里名册及明确选区范围逐项匹配；沿用已具独立版次证据的参考形状，非当届法定界。 2006高雄利用同日市长原始名册而非有重计票争议的得票数据；13版RIS同镇完整名册及参考几何完全一致。"
+    },
+    {
+      "version": "atlas-segis-201101-2001-lienchiang-regional-corroborated",
+      "date": "2011-01-01",
+      "datePrecision": "month",
+      "displayDate": "2011-01（2001连江区域民代历史参考）",
+      "available": true,
+      "status": "historical_reference",
+      "electionScope": {
+        "2001-12-01": {
+          "legislative": [
+            "regional"
+          ]
+        }
+      },
+      "countyFiles": {
+        "09007": "assets/village-history/2011-01-01/09007-2001-legislative-reference.json"
+      },
+      "sha256": "1bf22f9f8690b889f5c5b93932b2939a75634fa4d6c90813741dc978494f4522",
+      "sha256Basis": "sha256(concatenated lowercase SHA-256 of render files sorted by county code)",
+      "renderSHA256ByCounty": {
+        "09007": "9ccd249742497dd5f4adfc930b47577a6001a804a400cac879768e5ccd4f55d1"
+      },
+      "source": "https://raw.githubusercontent.com/Kaz9487/tw-election-atlas/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012/villages/09007.json",
+      "attribution": "内政部 SEGIS 2011-01；Kaz9487/tw-election-atlas 转制；RIS历史名册且独立当届纸本投票村；历史参考非当届法定界",
+      "exactElectionDayBoundary": false,
+      "notes": "3单村及5合报组完整且无有效参考图重叠；第4所两村历史参考图重叠，整组仅表。"
     }
   ],
   "relations": [],

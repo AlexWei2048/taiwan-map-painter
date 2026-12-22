@@ -461,6 +461,12 @@ function reconcile(s){
   }
   return {checks,issues};
  }
+ if(s.coverageScope==='matsu2001_official_station_scope_corrected'){
+  try{
+   const result=require('./lienchiang-2001-village-audit.cjs').audit(k=>read(k,p=>JSON.parse(fs.readFileSync(p))),s,read('assets/history-legislative-2001.json',p=>JSON.parse(fs.readFileSync(p))),read('assets/history-legislative-turnout-2001.json',p=>JSON.parse(fs.readFileSync(p))));
+   return {checks:checks+result.checks,issues:[...issues,...result.issues]};
+  }catch(e){return {checks,issues:[...issues,{scope:s.county,field:'matsu2001_scope',state:'conflict',reason:e.message}]};}
+ }
  if([1995,1998,2001].includes(s.year)&&s.office==='legislative'&&s.ballot==='regional'&&s.electionDate===({1995:'1995-12-02',1998:'1998-12-05',2001:'2001-12-01'})[s.year]){
   const proof=read('reports/research-handoffs/20261222-'+(s.year===1995?'1995':'1998-2001')+'-legislative-regional/scope-index.json.gz',p=>JSON.parse(zlib.gunzipSync(fs.readFileSync(p))))[s.year]?.[s.countyCode];
   if(!proof||s.coverageScope!=='early_legislative_official_checked_towns'||JSON.stringify(s.coverage)!==JSON.stringify(proof.coverage)||s.units.length!==Object.keys(proof.units).length)return {checks,issues:[...issues,{scope:s.county,field:'early_legislative_scope',state:'conflict'}]};

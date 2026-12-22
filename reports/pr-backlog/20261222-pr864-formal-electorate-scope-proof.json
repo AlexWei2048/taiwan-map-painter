@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "number": 864,
+  "head": "ff5a4c0419672b2709d57eb95253c0977e906bb7",
+  "reviewedMain": "4fd6179c0fb6b50855ee9cc5fa40e0a97a7613e8",
+  "sourceODS": {
+    "url": "https://web.cec.gov.tw/api/file/f022cf17-e582-4fa1-9a5b-cc9cd3ce6407.ods",
+    "sha256": "88da18ae2d5d8dc8294f5f7a6a3ba0a78f8dff675d731ea208f97f10e69d55fc",
+    "date": "2026-11-27",
+    "tab": "高雄市",
+    "stations": 2089
+  },
+  "independentReplay": {
+    "mayor": {
+      "matched": 2089,
+      "total": 2307917,
+      "townCount": 38,
+      "mismatches": []
+    },
+    "regional": {
+      "matched": 2089,
+      "total": 2271121,
+      "townCount": 38,
+      "mismatches": []
+    },
+    "plains": {
+      "matched": 2089,
+      "total": 11579,
+      "townCount": 38,
+      "mismatches": []
+    },
+    "mountain": {
+      "matched": 2089,
+      "total": 18209,
+      "townCount": 38,
+      "mismatches": []
+    }
+  },
+  "totalMatched": 8356,
+  "formalContestElectorateMatched": 16,
+  "formalOnlineFiles": [
+    [
+      "2026-mayor-five-city-regional.json",
+      true,
+      4558152,
+      "d93f29ff69f828bc57cce60a6acdebfee278345ac2ea8de922b360052649e263"
+    ],
+    [
+      "2026-council-regional.json",
+      true,
+      10783438,
+      "a73cb5553bac666fe46b6498600ed73c1a50e1ba37b849088422a9e942cfcb9e"
+    ],
+    [
+      "2026-council-plains.json",
+      true,
+      6929547,
+      "6c06de84723b2dfdbe0f5cf96d6bb34008d7877783da71102759ce5091961617"
+    ],
+    [
+      "2026-council-mountain.json",
+      true,
+      7294230,
+      "5ab47a149f6decce821b3f51e5b78c321ade79006cb49add9f72550bb80143a7"
+    ]
+  ],
+  "onlineMainVerifyRun": 51083980773,
+  "initialAdoptingRelease": 907,
+  "initialReleaseMerge": "43d2de0f4c3e6714f76fb08f20e9268967f8c26d",
+  "scope": "Fixed PR #864: four ballot electorate fields at 2,089 stations and parent district totals, not the separate #862 village routing dispute. All source blobs are identical actual current main and all four production public files byte verified. No formal increment.",
+  "exclusions": [
+    "no new vote or electorate field",
+    "no legal village routing determination",
+    "no change of map boundary, no estimate, no new station archive",
+    "no claim of independent three-source agreement"
+  ],
+  "netFormalDataIncrement": 0,
+  "remainingWithin864Delivery": []
+}
