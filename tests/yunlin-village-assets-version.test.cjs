@@ -5,12 +5,12 @@ test('village preload and script execution both use the same released cache keys
  const v=read('index.html').match(/history-loader[.]js[?]v=([^"']+)/)?.[1];
  // The page loader revision and independently cached village scripts need not share a stem.
  A.match(v??'',/^20\d{6}-[a-z0-9-]+$/);
- const files=['history-village-core.js','history-villages.js','history-coverage.js'];
+ const files=['history-village-core.js','history-villages.js','history-coverage.js','history-early-workspace.js'];
  const actual=[],pre=[];
  const doc={querySelector:()=>null,createElement:()=>({dataset:{}}),head:{append:n=>pre.push(n.href)},body:{append:n=>{actual.push(n.src);n.onload()}}};
  loader.domScriptPreloader(doc)(files);
  for(const f of files)await loader.domScriptLoader(doc)(f);
- const requiredVersions=['20261223-matsu1993-mayor-v1','20261223-matsu1993-mayor-v1','20261223-early-fields-v1'];
+ const requiredVersions=['20261223-matsu1993-mayor-v1','20261223-matsu1993-mayor-v1','20261223-town-quota-v1','20261223-town-quota-v1'];
  A.ok(read('history-villages.js').includes('manifest.json?v='+requiredVersions[1]),'village manifest uses the newly released cache key');
  A.equal(read('map-v60.html').match(/history-loader[.]js[?]v=([^"']+)/)?.[1],v,'both entry pages use the same loader key');
  const expected=files.map((f,i)=>f+'?v='+requiredVersions[i]);

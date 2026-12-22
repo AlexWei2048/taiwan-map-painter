@@ -12,7 +12,10 @@
     "appendix": "附錄三",
     "table": "1989 年第九屆桃園縣省議員客家地區得票數",
     "underlyingSource": "桃園縣選務誌",
-    "screenshotVerified": false
+    "screenshotVerified": true,
+    "pdfPage": 152,
+    "sha256": "11e39ec392ddca20a9ebbdb1d8352fcc3173a08b815969949441bd7bbe788369",
+    "reviewedScope": "论文原页目视复核，不是选委会原始选务志；66格与六乡及11候选小计均闭合。"
   },
   "countyRosterSource": "sources/history-expansion/provincial-council-1989-secondary-staging.json",
   "towns": [
@@ -230,7 +233,16 @@
   },
   "notes": [
     "仅原桃园县六乡镇市，非全县完整票表。",
-    "学术论文引选务志，原图未核，不计原件核验。",
+    "学术论文原页已独立复阅；底层选务志仍待取得，不宣称当届官方票表。",
     "不推填独立有效票、无效票、选民、实投、现任或原始边界。"
-  ]
+  ],
+  "historicalReference": {
+    "file": "assets/village-history/2011-01-01/10003-thirteen-town-reference.json",
+    "sha256": "f5552287d429729bd1d8e8556f289804e284ce666bcf6bc611d2894d3612c046",
+    "date": "2011-01-01",
+    "exactElectionDayBoundary": false,
+    "matchedTowns": 6,
+    "missingTowns": 7,
+    "basis": "原桃园县13乡镇及代码核定计划；完整乡镇参考并集；不推票、不填正式有效票"
+  }
 }

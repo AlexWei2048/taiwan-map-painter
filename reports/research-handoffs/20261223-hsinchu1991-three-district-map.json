@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 1,
+  "sourcePR": 99,
+  "sourceHead": "2b54bb49df6763bf5c8f3d570f27c982facb9039",
+  "date": "1991-12-21",
+  "office": "national-assembly",
+  "ballot": "regional",
+  "county": "新竹市",
+  "source": {
+    "title": "續修新竹市志中冊・卷四選舉志・國民大會代表選舉",
+    "url": "https://tcmb.culture.tw/zh-tw/detail?id=167263&indexCode=Culture_Object",
+    "tier": "municipal_chronicle_not_original_election_record",
+    "scans": [
+      {
+        "printed_page": 843,
+        "url": "https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/2d506fec-9942-4244-808f-2713099e8788/24992215-26df-448d-b610-298c4ba70458.jpg",
+        "sha256": "1a4b44c53ba261280e66b3646cf01421994cb2f6ffb4ff28a73cf5d200b17380",
+        "locator": "表4-3、4-4；選務實錄第290頁"
+      },
+      {
+        "printed_page": 844,
+        "url": "https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/42ca0da2-ac37-498f-be4a-91bbae2133dd/37e069fe-3247-4748-bc6d-3cd8abe31e7c.jpg",
+        "sha256": "12144969de75ba4ef2b2b4239f9aaf5ad2bd23c55dcdb2324d9fce96c223e452",
+        "locator": "區別敘述"
+      },
+      {
+        "printed_page": 845,
+        "url": "https://dcm.s3.hicloud.net.tw/new/f_upload/collection/2019-06-26/3987de01-9222-4d80-98e5-589eed1f2f8c/adf56d38-13b0-4be8-9369-c6c36b6d4a76.jpg",
+        "sha256": "594f19e1c6cd1fa65e870ce236307e3274c7caf279b0f9fdd5c6a60853dcc4e5",
+        "locator": "表4-5、4-6；後表引選務實錄第292頁"
+      }
+    ],
+    "reviewedPages": [
+      843,
+      844,
+      845
+    ]
+  },
+  "candidateNames": [
+    "郭方修",
+    "呂學樟",
+    "蔡仁堅",
+    "張一熙",
+    "任富勇",
+    "謝治"
+  ],
+  "countyVotes": [
+    16233,
+    18395,
+    40309,
+    36275,
+    20138,
+    4143
+  ],
+  "towns": [
+    {
+      "name": "東區",
+      "rawTableVotes": [
+        6125,
+        12839,
+        17137,
+        19510,
+        7347,
+        2333
+      ],
+      "acceptedVotes": [
+        6125,
+        12839,
+        17137,
+        19510,
+        7347,
+        2333
+      ],
+      "statistics": {
+        "registered_voters": 100028,
+        "ballots_cast": 66440,
+        "valid_votes": 65291,
+        "invalid_votes": 1149
+      },
+      "printedValidVotes": 65291,
+      "candidateSum": 65291
+    },
+    {
+      "name": "北區",
+      "rawTableVotes": [
+        6835,
+        4031,
+        16328,
+        14035,
+        6999,
+        1336
+      ],
+      "acceptedVotes": [
+        6839,
+        4031,
+        16328,
+        14035,
+        6999,
+        1336
+      ],
+      "statistics": {
+        "registered_voters": 76477,
+        "ballots_cast": 50487,
+        "valid_votes": 49568,
+        "invalid_votes": 919
+      },
+      "printedValidVotes": 49568,
+      "candidateSum": 49568
+    },
+    {
+      "name": "香山區",
+      "rawTableVotes": [
+        3265,
+        1525,
+        6844,
+        2730,
+        5792,
+        474
+      ],
+      "acceptedVotes": [
+        3269,
+        1525,
+        6844,
+        2730,
+        5792,
+        474
+      ],
+      "statistics": {
+        "registered_voters": 31281,
+        "ballots_cast": 21037,
+        "valid_votes": null,
+        "invalid_votes": 403
+      },
+      "printedValidVotes": 20643,
+      "candidateSum": 20634
+    }
+  ],
+  "reference": {
+    "file": "assets/village-history/2011-01-01/10018-three-district-reference.json",
+    "sha256": "cc0159a4e810e225964316d504a4baeff81e9fd6e8857dc15b2ca58d36331aba",
+    "sourceSHA256": "12fd73532ef534ea2c261e5143f9ad19a44aa4c009bc6bd9850b22226e445c33",
+    "source": "https://raw.githubusercontent.com/Kaz9487/tw-election-atlas/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/10012/villages/10018.json",
+    "date": "2011-01-01",
+    "exactElectionDayBoundary": false,
+    "districtEstablishment": "1990-11-01",
+    "officialAdministrativeSource": "https://tourism.hccg.gov.tw/about-city",
+    "memberCounts": [
+      52,
+      44,
+      24
+    ],
+    "geometryValid": true,
+    "materialOverlapPairs": 0
+  },
+  "limits": [
+    "市志非当届选务实录。郭方修异文以正文与市级逐人回加支持，保留表格原印。",
+    "香山有效票保持缺失；比例按已列全候选人票和20634计算，不冒称独立有效票；乡级当选不适用。",
+    "120份2011村图只用于三行政区并集，不能冒称1991的115村名册或精确边界。"
+  ],
+  "newRawVoteCells": 0,
+  "newRuntimeCandidateVoteCells": 18,
+  "newRuntimeStatisticsFields": 11,
+  "newMapAssociations": 3
+}

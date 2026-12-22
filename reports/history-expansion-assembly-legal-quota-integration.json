@@ -4,7 +4,8 @@
   "sourcePRs": [
     109,
     110,
-    346
+    346,
+    344
   ],
   "checkedOn": "2026-12-08",
   "legalSources": [
@@ -25,16 +26,23 @@
       "knownQuota": 19,
       "unverifiedSeatInputGroups": 0,
       "provisionalRegionalQuota": 19,
-      "provisionalListQuota": {
-        "national": 8,
-        "overseas": 2
-      },
       "originalNoticeGroups": 25,
       "printedQuotaGroups": 16,
       "blankBelowThresholdGroups": 9,
       "legalScopeDistricts": 56,
       "explicitTownMemberships": 299,
-      "wholeCountyDistricts": 9
+      "wholeCountyDistricts": 9,
+      "previousProvisionalListQuota": {
+        "national": 8,
+        "overseas": 2
+      },
+      "verifiedOriginalListSeatInputGroups": 4,
+      "verifiedOriginalListElectedSeats": 100,
+      "lawDerivedListQuota": {
+        "national": 8,
+        "overseas": 2
+      },
+      "separateListQuotaAnnouncementLocated": false
     },
     "1996": {
       "groups": 25,
@@ -53,10 +61,13 @@
     "1991区域原公告及法条共同支持全部25县市共享组；名单席次仍按原有证据口径",
     "1996法律配额与原始分配公告核验分开",
     "少数民族不适用，reserved_seats:null",
-    "不改票数、当选、候选人、地图"
+    "不改票数、当选、候选人、地图",
+    "2026-12-23以当届初次当选公告100席计算名单四组法定最低配额，独立分配公告未取得；不使用实际女性当选人数推定配额。"
   ],
   "limitations": [
     "沿用研究原件链接及哈希；本轮核对法条网页及实际结构化席次，未重取所有会议PDF或地方原件。",
-    "本轮复用#346已目视转录及原件指纹；当前连接无法重取原始PDF，未声称重复视觉核验。与当前main库存、席次、法条计算及范围交叉表逐键对账，历史多边形与候选票表不因本公告关闭。"
-  ]
+    "本轮复用#346已目视转录及原件指纹；当前连接无法重取原始PDF，未声称重复视觉核验。与当前main库存、席次、法条计算及范围交叉表逐键对账，历史多边形与候选票表不因本公告关闭。",
+    "12月23日复取司法院公报PDF，目视第9–12页并与正式100名初次当选记录、政党席次和当届法条闭合。姓名字形另有独立异文，不在本次席次统计中改写。"
+  ],
+  "latestIndependentReview": "2026-12-23"
 }
