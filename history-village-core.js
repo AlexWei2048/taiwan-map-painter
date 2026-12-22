@@ -1687,7 +1687,26 @@ function chiayiDistrictGroups(s,features){
  }
  return out;
 }
+const metroCouncilPins=Object.freeze({"1994-63000":{"county":"台北市","date":"1994-12-03","rows":435,"n":64,"version":"atlas-segis-201101-1994-metro-council-corroborated","versionHash":"bec81bfa3a1377361f4fdde7c96a479dbd348b35a62c5b8b5dcc5059c6753552","file":"assets/village-history/2011-01-01/63000-2008-reference.json","hash":"9259b40a6a411d3fc78a8014b5392a14129dc54d7b85ed41830e3ce2e11b7395"},"1994-64000":{"county":"高雄市","date":"1994-12-03","rows":466,"n":230,"version":"atlas-segis-201101-1994-metro-council-corroborated","versionHash":"bec81bfa3a1377361f4fdde7c96a479dbd348b35a62c5b8b5dcc5059c6753552","file":"assets/village-history/2011-01-01/64000-2008-reference.json","hash":"9c7a54fe17a128e38f2f428518f9297fc158ffd0259e664d68bf892e531e7f0d"},"1998-63000":{"county":"台北市","date":"1998-12-05","rows":435,"n":64,"version":"atlas-segis-201101-1998-metro-council-corroborated","versionHash":"bec81bfa3a1377361f4fdde7c96a479dbd348b35a62c5b8b5dcc5059c6753552","file":"assets/village-history/2011-01-01/63000-2008-reference.json","hash":"9259b40a6a411d3fc78a8014b5392a14129dc54d7b85ed41830e3ce2e11b7395"},"1998-64000":{"county":"高雄市","date":"1998-12-05","rows":464,"n":289,"version":"atlas-segis-201101-1998-metro-council-corroborated","versionHash":"bec81bfa3a1377361f4fdde7c96a479dbd348b35a62c5b8b5dcc5059c6753552","file":"assets/village-history/2011-01-01/64000-2008-reference.json","hash":"9c7a54fe17a128e38f2f428518f9297fc158ffd0259e664d68bf892e531e7f0d"},"2002-63000":{"county":"台北市","date":"2002-12-07","rows":449,"n":224,"version":"atlas-segis-201101-2002-metro-council-corroborated","versionHash":"bec81bfa3a1377361f4fdde7c96a479dbd348b35a62c5b8b5dcc5059c6753552","file":"assets/village-history/2011-01-01/63000-2008-reference.json","hash":"9259b40a6a411d3fc78a8014b5392a14129dc54d7b85ed41830e3ce2e11b7395"},"2002-64000":{"county":"高雄市","date":"2002-12-07","rows":463,"n":289,"version":"atlas-segis-201101-2002-metro-council-corroborated","versionHash":"bec81bfa3a1377361f4fdde7c96a479dbd348b35a62c5b8b5dcc5059c6753552","file":"assets/village-history/2011-01-01/64000-2008-reference.json","hash":"9c7a54fe17a128e38f2f428518f9297fc158ffd0259e664d68bf892e531e7f0d"},"2006-63000":{"county":"台北市","date":"2006-12-09","rows":449,"n":182,"version":"atlas-segis-201101-2006-metro-council-corroborated","versionHash":"bec81bfa3a1377361f4fdde7c96a479dbd348b35a62c5b8b5dcc5059c6753552","file":"assets/village-history/2011-01-01/63000-2008-reference.json","hash":"9259b40a6a411d3fc78a8014b5392a14129dc54d7b85ed41830e3ce2e11b7395"},"2006-64000":{"county":"高雄市","date":"2006-12-09","rows":459,"n":200,"version":"atlas-segis-201101-2006-metro-council-corroborated","versionHash":"bec81bfa3a1377361f4fdde7c96a479dbd348b35a62c5b8b5dcc5059c6753552","file":"assets/village-history/2011-01-01/64000-2008-reference.json","hash":"9c7a54fe17a128e38f2f428518f9297fc158ffd0259e664d68bf892e531e7f0d"}});
+function checkedMetroCouncil(s){
+ const p=metroCouncilPins[s?.year+'-'+s?.countyCode],a=s?.historicalReferenceScope,m=a?.unitCodes;
+ if(!p||s.electionDate!==p.date||s.office!=='council'||s.ballot!=='regional'||s.nature!=='regular'||s.county!==p.county||s.coverageScope!=='metro_council_1994_2006_reconciled'||s.mapRenderable!==false||!p.n||a?.version!==p.version||a.date!=='2011-01-01'||!m||s.units.length!==p.rows||Object.keys(m).length!==p.n||new Set(Object.values(m)).size!==p.n)return false;
+ return s.units.every(u=>u.county===s.county&&u.countyCode===s.countyCode&&u.sourceCode===null&&(!Object.hasOwn(m,u.id)||u.unitType==='village'&&u.sameDayMayorVillageRecord&&u.historicalHouseholdVillageCode===m[u.id]&&m[u.id].startsWith(u.townCode)));
+}
+function metroCouncilPlan(registry,s){
+ const pending={status:'boundary_pending',version:null,date:null,files:[]};if(!checkedMetroCouncil(s))return pending;
+ const c=metroCouncilPins[s.year+'-'+s.countyCode],a=s.historicalReferenceScope,v=registry.versions?.find(q=>q.version===a.version&&q.date===a.date&&q.available===true&&q.status==='historical_reference'&&q.exactElectionDayBoundary===false&&q.electionScope?.[s.electionDate]?.council?.includes('regional'));
+ if(!v||v.sha256!==c.versionHash||v.countyFiles?.[s.countyCode]!==c.file||v.renderSHA256ByCounty?.[s.countyCode]!==c.hash)return pending;
+ return {status:'historical_reference',version:v.version,date:v.date,displayDate:v.displayDate,files:[c.file],source:v.source,sha256:c.hash,attribution:v.attribution,exactElectionDayBoundary:false};
+}
+function metroCouncilMatches(s,features){
+ const out=new Map();if(!checkedMetroCouncil(s))return out;
+ const byId=new Map();for(const f of features)byId.set(f.id,byId.has(f.id)?null:f);
+ for(const u of s.units){const x=byId.get(s.historicalReferenceScope.unitCodes[u.id]);if(u.unitType==='village'&&x&&x.id===u.historicalHouseholdVillageCode&&x.county===s.county&&x.townId===u.townCode&&x.townOfficial===u.townOfficial&&x.nameOfficial===u.nameOfficial&&x.d)out.set(u.id,x);}
+ return out;
+}
 function shardGeometrySelection(registry,s){
+ if(s?.coverageScope==='metro_council_1994_2006_reconciled')return metroCouncilPlan(registry,s);
  if(chiayiDistrictReturns(s))return chiayiDistrictPlan(registry);
  if(s?.coverageScope==='township1998_nccu_checked_towns')return township1998Plan(registry,s);
  if(s?.coverageScope==='assembly1996_nccu_checked_towns')return assembly1996Plan(registry,s);
@@ -1783,6 +1802,7 @@ const canonicalCouncilReferenceAdds=Object.freeze({"10002-plains":{"2026-11-28:c
 // Both villages are documented in the same final vote and station-scope originals; map reference only.
 const taitungVillageScopeAdds=Object.freeze({"10014-plains":{"2026-11-28:council:10014:08:卑南鄉:美農村":["10014040007","美农村"],"2026-11-28:council:10014:11:東河鄉:北源村":["10014070001","北源村"]},"10014-mountain":{"2026-11-28:council:10014:12:卑南鄉:美農村":["10014040007","美农村"],"2026-11-28:council:10014:12:東河鄉:北源村":["10014070001","北源村"]}});
 function shardReferenceMatches(s,features){
+ if(s?.coverageScope==='metro_council_1994_2006_reconciled')return metroCouncilMatches(s,features);
  if(chiayi2024Totals(s))return new Map();
  if(s?.coverageScope==='township1998_nccu_checked_towns')return township1998Matches(s,features);
  if(s?.coverageScope==='assembly1996_nccu_checked_towns')return assembly1996Matches(s,features);

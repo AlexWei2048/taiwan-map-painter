@@ -3,7 +3,7 @@ const C=require('../history-village-core.js'),R=require('../scripts/village-reco
 const source=JSON.parse(zlib.gunzipSync(fs.readFileSync('reports/research-handoffs/20261222-2002-county-council-preflight/preflight-tv.json.gz')));
 test('2002 election-day three council ballots preserve actual official source scope, every published candidate vote and partial printed statistics',()=>{
  let units=0,cells=0,known=0,missing=0,partial=0,maps=0,regional=0,parents=0;const keys=new Set();
- for(const d of m.datasets.filter(x=>x.id.startsWith('2002-council-')))for(const entry of d.counties){
+ for(const d of m.datasets.filter(x=>x.id.startsWith('2002-council-')))for(const entry of d.counties.filter(e=>!['63000','64000'].includes(e.code))){
   const s=require('../'+entry.file);assert.deepEqual(C.validate(s),[]);assert.equal(s.electionDate,'2002-01-26');
   const q=R.reconcile(s);assert.ok(q.checks>0);assert.deepEqual(q.issues.filter(i=>i.state==='conflict'),[]);
   const plan=C.shardGeometrySelection(g,s),ref=plan.files.flatMap(f=>require('../'+f)); const matches=C.shardReferenceMatches(s,ref);maps+=matches.size;assert.equal(matches.size,Object.keys(s.historicalReferenceScope.unitCodes).length);
