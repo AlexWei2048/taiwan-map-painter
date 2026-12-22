@@ -51,7 +51,7 @@ function backActions(){
  back.id='villageReturnParent';all.id='villageReturnAll';bar.append(back);if(parent.county)bar.append(all);return bar;
 }
 async function json(url){const ctrl=new AbortController(),t=setTimeout(()=>ctrl.abort(),30000);try{const r=await fetch(url,{signal:ctrl.signal});if(!r.ok)throw Error('资料读取失败 HTTP '+r.status);return await r.json()}finally{clearTimeout(t)}}
-async function getManifest(){if(manifest)return manifest;if(!manifestPromise)manifestPromise=json('assets/village-elections/manifest.json?v=20261222-council2002-v1').then(m=>{if(m.schemaVersion!==1||!Array.isArray(m.datasets))throw Error('村里目录版本错误');return manifest=m}).catch(e=>{manifestPromise=null;throw e});return manifestPromise}
+async function getManifest(){if(manifest)return manifest;if(!manifestPromise)manifestPromise=json('assets/village-elections/manifest.json?v=20261222-metro-council-v1').then(m=>{if(m.schemaVersion!==1||!Array.isArray(m.datasets))throw Error('村里目录版本错误');return manifest=m}).catch(e=>{manifestPromise=null;throw e});return manifestPromise}
 function ballotOptions(office=context.office){if(office==='national-assembly'&&context.year===2005)return [['party','名单票（政党或联盟）']];if(office==='township'&&[2014,2018,2022,2026].includes(context.year))return [['regional','乡镇市长'],['mountain','山地少数民族区长']];if(office==='council'){const present=root.History2022View?.combinedIdentities?.()||[],pooled=present.includes('indigenous')&&!present.includes('plains')&&!present.includes('mountain');return [['all','所有议员'],['regional','区域议员'],...(!pooled?[['plains','平地少数民族议员'],['mountain','山地少数民族议员']]:[]),...(present.includes('indigenous')?[['indigenous','少数民族（合设）议员']]:[])]}return office==='legislative'?[['all','所有民代'],['regional','区域民代'],...(context.year>=2008?[['party','不分区政党票']]:[]),['plains','平地少数民族民代'],['mountain','山地少数民族民代']]:[]}
 function effectiveBallot(){const ids=ballotOptions().map(([id])=>id);const selected=ids.includes(state.ballot)?state.ballot:ids.includes('all')?'all':ids[0]||'regional';if(context.office==='township'&&context.county&&selected==='regional'&&typeof manifest!=='undefined'&&manifest){const ordinary=datasetFor('regional'),indigenous=datasetFor('mountain');if(indigenous?.counties.some(x=>x.name===context.county)&&!ordinary?.counties.some(x=>x.name===context.county))return 'mountain';}return selected}
 function cycleDataset(m,office,year,ballot){
@@ -106,7 +106,7 @@ async function boundaryOverlay({office,year,ballot,county='',town=''}){
  const preferred=[...datasets].sort((a,b)=>Number(b.ballot===ballot)-Number(a.ballot===ballot));
  const entries=new Map();for(const d of preferred)for(const entry of d.counties)if((!county||entry.name===county)&&!entries.has(entry.code))entries.set(entry.code,entry);
  if(!entries.size)return {features:[],status:'unavailable',notes:[]};
- const registry=await json('assets/village-geography.json?v=20261222-council2002-v1'),features=[],notes=new Set(),missing=[];
+ const registry=await json('assets/village-geography.json?v=20261222-metro-council-v1'),features=[],notes=new Set(),missing=[];
  for(const entry of entries.values()){
   try{
    const source=await shard(entry),plan=C.shardGeometrySelection(registry,source);
@@ -175,7 +175,7 @@ async function loadDataset(d,run,registry,geometryRunCache){
 async function load(){const run=++request;pending=true;error='';allData=null;ballotPages.clear();draw();try{
  await getManifest();if(run!==request)return;const all=effectiveBallot()==='all',d=dataset();if(all)state.ballot='all';
  if(!d){loaded=null;pending=false;draw();return}
- const registry=await json('assets/village-geography.json?v=20261222-council2002-v1'),geometryRunCache=new Map();
+ const registry=await json('assets/village-geography.json?v=20261222-metro-council-v1'),geometryRunCache=new Map();
  if(run!==request)return;
  if(all){
   const panels=[];for(const [ballot,label] of ballotOptions().slice(1)){if(run!==request)return;const ds=datasetFor(ballot);let data=null,readError='';try{if(ds)data=await loadDataset(ds,run,registry,geometryRunCache)}catch(e){readError=e.message}panels.push({ballot,label,dataset:ds,data,readError})}
@@ -283,6 +283,7 @@ function drawContent(){if(!host||!context||!document.body.classList.contains('vi
  if(loaded.shards?.some(s=>s.coverageScope==='provincial1994_nccu_checked_towns')){const x=note('1994区域省议员：仅台湾省21县市，少数民族另计。政大村里原表与中选会乡级及县市结果核对；推导零票明确标注，姓名异文保留。2011历史参考并非当届法定界。');x.id='villageProvincial1994Scope';host.append(x);}
  if(loaded.shards?.some(s=>s.coverageScope==='council2005_indigenous_nccu_checked_towns')){const x=note('2005年12月3日平地／山地县市议员：政大原村里候选票与中选会原乡镇父项逐级核对。缺统计仍显示未知，不以零代替；2011历史参考非当届法定边界。');x.id='villageCouncil2005IndScope';host.append(x);}
  if(loaded.shards?.some(s=>s.coverageScope==='council2005_official_checked_towns')){const x=note('2005年12月3日区域县市议员：村里官方原表与正式乡镇及选区父项逐层核验。原D错层的单乡选区用已核官方A父项，原冲突值保留；其他未闭合范围待核；2011历史参考非当届法定边界。');x.id='villageCouncil2005Scope';host.append(x);}
+ if(loaded.shards?.some(s=>s.coverageScope==='metro_council_1994_2006_reconciled')){const x=note('当届台北、高雄市议员区域票以中选会、政大、TaiwanVotes村里原表及乡镇、选区父项逐项对账。三个乡镇原父项错值依据政大原印乡统计及正式选区裁定，保留原始冲突证据。地图沿用同期官方名册支持的2011历史参考，非当届法定边界。');x.id='villageMetroCouncilScope';host.append(x);}
  if(loaded.shards?.some(s=>s.coverageScope==='council2002_checked_towns')){const x=note('2002年1月26日县市议员：区域票核对中选会直接逐村与政大、TaiwanVotes，少数民族村里票核政大与当届正式乡镇父项。原印缺失统计仍未知。2011历史参考不是当届法定边界。');x.id='villageCouncil2002Scope';host.append(x);}
  if(loaded.shards?.some(s=>s.coverageScope==='council1998_nccu_checked_towns')){const x=note('1998年1月24日县市议员：按当届区域、平地及山地各实际选区分别统计，原表缺失与冲突乡镇保留；部分原印统计缺栏显示未知，不以零替代，候选票独立核验。2011历史参考非当届法定界。');x.id='villageCouncil1998Scope';host.append(x);}
  if(loaded.shards?.some(s=>s.coverageScope==='legislative1992_tv_nccu_checked_towns')){const x=note('1992区域民代：TaiwanVotes村里票、政大直接村里统计及正式乡级结果对账；原表未列统计保留缺失，候选人票数和有效票已核对。其余范围待核，不补零。2011历史参考非当届法定界。');x.id='villageLegislative1992Scope';host.append(x);}
