@@ -98,8 +98,8 @@ function catalog(matrix,by,recorded){
    const region=row.county;
    const options=region.split('／');
    const preMerge2008={'10019':'原台中市','10006':'原台中县','10021':'原台南市','10011':'原台南县','64000':'原高雄市','10012':'原高雄县'};
-   const matrixCounty=r=>(([1992,1995,1996,1998,2000,2001,2004,2008].includes(r.year)&&['president','legislative'].includes(r.office))||(r.year===2005&&['mayor','national-assembly'].includes(r.office))||(r.year===1996&&r.office==='national-assembly')||([1997,2001].includes(r.year)&&r.office==='mayor')||([1998,2002,2005].includes(r.year)&&r.office==='township')||(r.year===1998&&r.office==='council')||(r.year===1994&&['governor','provincial-council'].includes(r.office)))&&preMerge2008[r.countyCode]?preMerge2008[r.countyCode]:r.county;
-   const matches=recorded.filter(r=>r.office===office&&(r.year===year||office==='mayor'&&[1998,2002].includes(year)&&r.year===year-1||office==='mayor'&&year===2006&&r.year===2005&&r.date==='2005-12-03'||['mayor','council'].includes(office)&&year===2010&&r.year===2009&&r.date==='2009-12-05')&&options.includes(matrixCounty(r)));
+   const matrixCounty=r=>(([1992,1995,1996,1998,2000,2001,2004,2008].includes(r.year)&&['president','legislative'].includes(r.office))||(r.year===2005&&['mayor','national-assembly'].includes(r.office))||(r.year===1996&&r.office==='national-assembly')||([1997,2001].includes(r.year)&&r.office==='mayor')||([1998,2002,2005].includes(r.year)&&r.office==='township')||([1998,2002,2005].includes(r.year)&&r.office==='council')||(r.year===1994&&['governor','provincial-council'].includes(r.office)))&&preMerge2008[r.countyCode]?preMerge2008[r.countyCode]:r.county;
+   const matches=recorded.filter(r=>r.office===office&&(r.year===year||office==='mayor'&&[1998,2002].includes(year)&&r.year===year-1||['mayor','council'].includes(office)&&year===2006&&r.year===2005&&r.date==='2005-12-03'||['mayor','council'].includes(office)&&year===2010&&r.year===2009&&r.date==='2009-12-05')&&options.includes(matrixCounty(r)));
    if(matches.length){
     for(const m of matches){regular.push(m.year===year?m:{...m,cycle:year});seen.add(m.id)}
     continue;
@@ -187,6 +187,38 @@ function publish(read,save,report,tasks,recorded,summary){
    const id='1998-council-'+ballot+':'+r.countyCode;
    regular.push({id,year:1998,date:r.date,office:r.office,county:r.county,countyCode:r.countyCode,ballot,state:'missing',expectedVillages:null,status:{...all('unknown'),votes:'missing',statistics:'missing'}});
    tasks.push({id:'village:'+id,year:1998,office:r.office,ballot,county:r.county,state:'pending',fields:['original_returns','village_statistics','election_date_roster','boundary','mapping']});
+  }
+ }
+ for(const r of recorded.filter(r=>r.year===2002&&r.office==='council')){
+  const s=read(r.file);if(s.electionDate!=='2002-01-26'||s.coverageScope!=='council2002_checked_towns')continue;
+  if(s.coverage.status==='partial'){
+   r.state='partial';r.status.votes='partial_verified';r.status.statistics=r.partialStatisticsUnits?'partial':'partial_verified';
+   for(const t of s.coverage.remainingTowns)tasks.push({id:'village:'+r.id+':remaining-town:'+t.district+':'+t.town,year:r.year,office:r.office,ballot:r.ballot,county:r.county,town:t.town,state:'pending',fields:['remaining_village_returns','remaining_village_statistics','conflict_review','boundary','mapping'],dataFile:r.file});
+  }
+ }
+ const c2002=read('assets/history-local-2002.json').contests.filter(x=>x.election_id==='2002-council'&&x.election_date==='2002-01-26');
+ const county2002=Object.fromEntries(recorded.filter(x=>x.year===2002&&x.office==='council'&&x.date==='2002-01-26').map(x=>[x.county,x.countyCode]));county2002['连江县']='09007';
+ for(const q of c2002){
+  const ballot=q.electorate,co=county2002[q.county_name];if(!co||!['regional','plains','mountain'].includes(ballot))throw Error('2002正式县市或票种范围无法识别');
+  const id='2002-council-'+ballot+':'+co;
+  if(regular.some(x=>x.id===id)||recorded.some(x=>x.id===id))continue;
+  regular.push({id,year:2002,date:'2002-01-26',office:'council',county:q.county_name,countyCode:co,ballot,state:'missing',expectedVillages:null,status:{...all('unknown'),votes:'missing',statistics:'missing'}});
+  tasks.push({id:'village:'+id,year:2002,office:'council',ballot,county:q.county_name,state:'pending',fields:['original_returns','village_statistics','election_date_roster','boundary','mapping']});
+ }
+ for(const r of recorded.filter(r=>r.year===2005&&r.office==='council')){
+  const s=read(r.file);if(s.electionDate!=='2005-12-03'||!['council2005_official_checked_towns','council2005_indigenous_nccu_checked_towns'].includes(s.coverageScope))continue;
+  if(s.coverage.status==='partial'){
+   r.state='partial';r.status.votes='partial_verified';r.status.statistics=r.partialStatisticsUnits?'partial':'partial_verified';
+   for(const t of s.coverage.remainingTowns)tasks.push({id:'village:'+r.id+':remaining-town:'+t.district+':'+t.town,year:r.year,office:r.office,ballot:r.ballot,county:r.county,town:t.town,state:'pending',fields:['remaining_village_returns','remaining_village_statistics','conflict_review','boundary','mapping'],dataFile:r.file});
+  }
+ }
+ for(const r of recorded.filter(x=>x.year===2005&&x.office==='council'&&x.ballot==='regional'&&x.date==='2005-12-03')){
+  const c=read('assets/history-local-2005.json').contests;
+  for(const ballot of ['plains','mountain']){
+   if(!c.some(x=>x.election_id==='2005-council'&&x.election_date==='2005-12-03'&&x.county_name===r.county&&x.electorate===ballot)||recorded.some(x=>x.year===2005&&x.office==='council'&&x.countyCode===r.countyCode&&x.ballot===ballot))continue;
+   const id='2005-council-'+ballot+':'+r.countyCode;
+   regular.push({id,year:2005,date:r.date,office:r.office,county:r.county,countyCode:r.countyCode,ballot,state:'missing',expectedVillages:null,status:{...all('unknown'),votes:'missing',statistics:'missing'}});
+   tasks.push({id:'village:'+id,year:2005,office:r.office,ballot,county:r.county,state:'pending',fields:['original_returns','village_statistics','election_date_roster','boundary','mapping']});
   }
  }
  for(const r of recorded.filter(r=>r.year===1992&&r.office==='legislative'&&r.ballot==='regional')){

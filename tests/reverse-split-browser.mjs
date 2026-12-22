@@ -9,6 +9,7 @@ test('Every rebuilt county loads its own original reporting units and visible po
  const b=await chromium.launch({headless:true,executablePath:process.env.CHROMIUM_EXECUTABLE_PATH});t.after(()=>b.close());
  const failures=[];
  for(const [k,spec] of Object.entries(pack.cases)){
+  if(k.endsWith('-10019'))continue; // replaced by original official archive (dedicated test)
   const s=read('../assets/village-elections/'+k.slice(0,-6)+'/'+k.slice(-5)+'.json');
   const p=await b.newPage({viewport:{width:s.year%2?390:1280,height:920}});
   p.on('pageerror',e=>failures.push([k,e.message]));

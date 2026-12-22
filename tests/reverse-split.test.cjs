@@ -38,14 +38,14 @@ test('Reject wrong date, changed member, duplicate claim and absent shape',()=>{
 test('Generated audit records reconstructed singles and unsplit groups without upgrading legal boundaries',()=>{
  const audit=readAudit();let singles=0,combined=0,cases=0;
  for(const d of audit.datasets)for(const c of d.counties){
-  if(c.geometryStatus!=='reconstructed')continue;
+  if(c.geometryStatus!=='reconstructed'||c.geometryVersion!=='reverse-split-reference')continue;
   const k=d.dataset+'-'+c.countyCode,spec=pack.cases[k];assert.ok(spec);cases++;
   const sm=c.towns.reduce((n,t)=>n+t.referenceMatched,0),gm=c.towns.flatMap(t=>t.combinedReferenceUnits||[]);
   assert.equal(sm+gm.length,spec.links.length);assert.equal(sm,spec.links.filter(x=>x[6]==='village').length);
   assert.deepEqual(gm.sort(),spec.links.filter(x=>x[6]!=='village').map(x=>x[0]).sort());
   assert.equal(c.towns.reduce((n,t)=>n+t.exactBoundaryCount,0),0);singles+=sm;combined+=gm.length;
  }
- assert.deepEqual([cases,singles,combined],[53,1727,13]);
+ assert.deepEqual([cases,singles,combined],[43,1481,11]);
  for(const d of audit.datasets.filter(x=>/^202[04]-legislative-(plains|mountain)$/.test(x.dataset))){
   const c=d.counties.find(x=>x.countyCode==='10020');assert.equal(c.towns.reduce((n,t)=>n+t.referenceMatched,0),0);
   assert.equal(c.towns.flatMap(t=>t.combinedReferenceUnits||[]).length,2);
