@@ -1,0 +1,10 @@
+{
+  "base":"8df2850e9272dd0114cd01ed4e9f5fd5d07007f5",
+  "purpose":"复用已取得的历史PR上级数据证据，县乡级旧值不重复计作新增；将村里原表转为实际列表票。",
+  "reviews":[
+    {"pr":389,"head":"d2e480b2eb5d5662a0889c3e6e1a8928e1c368bf","source":"reports/research-handoffs/20261207-national-assembly-2005-quota-returns.json","formalQuotaListsMatch":12,"formalWomenMinimum":70,"formalMinorityMinimum":7,"formalCountyListVotesMatch":48,"formalChiayiTownVotesAndStatisticsMatch":288,"independentOfficialPrintedChiayiParentRowsReplayed":19,"disposition":"已核字段与正式上级数据一致，不重复导入。旧补选线索及非必需资料不冒充结案。"},
+    {"pr":390,"head":"3daaa3a0af2d5f5589284dfd027f1535b5efe0dc","source":"reports/research-handoffs/20261207-assembly2005-gazette-kaohsiung.json","formalCountyVoteAndStatisticFieldsMatch":16,"formalOriginalRosterTextComparison":{"sameNameAndGender":87,"differentName":17,"sameNameDifferentGender":2,"missingRank":0},"disposition":"原高雄县上级正式数据已一致。公报OCR原印异文与当前原件名册分开，不能仅按OCR覆盖。"},
+    {"pr":391,"head":"5bc04f1f8a9ca11de2609964ad64677d18677dab","source":"reports/research-handoffs/20261207-assembly2005-gazette-second-batch.json","formalOriginalRosterTextComparison":{"sameNameAndGender":270,"differentName":26,"sameNameDifferentGender":3,"missingRank":0},"disposition":"名次已完整收录；OCR异文保留证据，不直接覆盖。原名次与公告前递补记录另核。"}
+  ],
+  "remaining":"政大、TaiwanVotes公开目录未载2005任务型国代，独立纸本现有嘉义19父组；其他来源继续查。所有PR仅字段状态复核，不能未经受控回执直接关闭。"
+}

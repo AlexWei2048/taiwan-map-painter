@@ -163,6 +163,20 @@ function reconcile(s){
   }
   return {checks,issues};
  }
+ if(s.year===2005&&s.office==='national-assembly'&&s.ballot==='party'&&s.electionDate==='2005-05-14'){
+  const proof=read('reports/research-handoffs/20261222-2005-national-assembly/scope-index.json.gz',p=>JSON.parse(zlib.gunzipSync(fs.readFileSync(p))))[s.countyCode];
+  if(!proof||s.units.length!==Object.keys(proof).length)return {checks,issues:[...issues,{scope:s.county,field:'assembly2005_scope',state:'conflict'}]};
+  const m=s.historicalReferenceScope?.unitCodes||{},ds=read('assets/history-national-assembly-2005.json',p=>JSON.parse(fs.readFileSync(p)));
+  for(const u of s.units){const p=proof[u.id];if(!p||p[0]!==u.nameOfficial||p[1]!==u.townCode||p[2]!==u.townOfficial||p[3]!==u.unitType||p[4]!==(m[u.id]??null)||u.sourceCode!==null||(m[u.id]&&m[u.id]!==u.historicalHouseholdVillageCode))issues.push({scope:u.id,field:'assembly2005_scope',state:'conflict'});}
+  if(s.candidates.length!==12||s.candidates.some(c=>!c.listBallot||c.officialElected!==null||c.gender!==null||c.incumbent!==null||c.id!=='2005-national-assembly:list:'+c.number||ds.lists.find(x=>String(x.number)===c.number)?.name!==c.nameOfficial))issues.push({scope:s.county,field:'assembly2005_list_identity',state:'conflict'});
+  const county=s.units[0].countyOfficial,con=ds.counties.find(a=>a.county===county),v=p=>Object.fromEntries((p?.votes||[]).map(a=>[String(a.number),a.votes]));
+  record(county,s.units,con,v(con));
+  for(const town of [...new Set(s.units.map(u=>u.townOfficial))]){
+   const p=ds.towns.find(a=>a.county===county&&a.town===town);
+   record(town,s.units.filter(u=>u.townOfficial===town),p,v(p));
+  }
+  return {checks,issues};
+ }
  if([1996,2000].includes(s.year)&&s.office==='president'&&s.ballot==='regional'&&s.electionDate===({1996:'1996-03-23',2000:'2000-03-18'})[s.year]){
   const proof=read('reports/research-handoffs/20261222-1996-2000-president/scope-index.json.gz',p=>JSON.parse(zlib.gunzipSync(fs.readFileSync(p))))[s.year+'-'+s.countyCode];
   if(!proof||s.units.length!==Object.keys(proof).length)return {checks,issues:[...issues,{scope:s.county,field:'early_president_scope',state:'conflict'}]};

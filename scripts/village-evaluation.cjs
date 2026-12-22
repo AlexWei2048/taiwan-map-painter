@@ -91,7 +91,7 @@ function catalog(matrix,by,recorded){
    const region=row.county;
    const options=region.split('／');
    const preMerge2008={'10019':'原台中市','10006':'原台中县','10021':'原台南市','10011':'原台南县','64000':'原高雄市','10012':'原高雄县'};
-   const matrixCounty=r=>(([1996,2000,2004,2008].includes(r.year)&&['president','legislative'].includes(r.office))||(r.year===2005&&r.office==='mayor'))&&preMerge2008[r.countyCode]?preMerge2008[r.countyCode]:r.county;
+   const matrixCounty=r=>(([1996,2000,2004,2008].includes(r.year)&&['president','legislative'].includes(r.office))||(r.year===2005&&['mayor','national-assembly'].includes(r.office)))&&preMerge2008[r.countyCode]?preMerge2008[r.countyCode]:r.county;
    const matches=recorded.filter(r=>r.office===office&&(r.year===year||office==='mayor'&&year===2006&&r.year===2005&&r.date==='2005-12-03'||['mayor','council'].includes(office)&&year===2010&&r.year===2009&&r.date==='2009-12-05')&&options.includes(matrixCounty(r)));
    if(matches.length){
     for(const m of matches){regular.push(m.year===year?m:{...m,cycle:year});seen.add(m.id)}
