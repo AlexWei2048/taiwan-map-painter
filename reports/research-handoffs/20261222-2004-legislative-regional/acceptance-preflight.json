@@ -1,0 +1,33 @@
+{
+  "candidateOnly": true,
+  "audit": {
+    "datasets": 59,
+    "units": 346090,
+    "voteCells": 2368922,
+    "tasks": 16738,
+    "errors": 0,
+    "historicalReferenceMatches": 328240,
+    "completelyMissingScopes": 714
+  },
+  "newRegional": {
+    "units": 7630,
+    "voteCells": 117608,
+    "stats": 30520,
+    "historicalReferenceMatches": 4504,
+    "countyScopes": 25,
+    "fullCountyScopes": 24,
+    "partialYilanOriginalUnits": 93,
+    "heldYilanUnits": 144,
+    "conflictingYilanUnits": 96,
+    "missingIndigenousCountyBallots": 50,
+    "combined": 23,
+    "unresolved": 8
+  },
+  "tests": {
+    "unitPassed": 1996,
+    "unitFailed": 0,
+    "browserPassed": 25,
+    "browserFailed": 0,
+    "browserScope": "all 25 regional county scenes; reference maps, live interaction, Chiayi table only, Yilan partial"
+  }
+}

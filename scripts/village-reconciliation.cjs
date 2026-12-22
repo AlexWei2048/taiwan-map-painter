@@ -163,6 +163,38 @@ function reconcile(s){
   }
   return {checks,issues};
  }
+ if(s.year===2004&&s.office==='legislative'&&s.ballot==='regional'&&s.electionDate==='2004-12-11'){
+  const proof=read('reports/research-handoffs/20261222-2004-legislative-regional/scope-index.json.gz',p=>JSON.parse(zlib.gunzipSync(fs.readFileSync(p))))[s.countyCode];
+  if(!proof||s.units.length!==Object.keys(proof).length)return {checks,issues:[...issues,{scope:s.county,field:'2004_scope',state:'conflict'}]};
+  const m=s.historicalReferenceScope?.unitCodes||{},c=s.county,ds=read('assets/history-legislative-2004.json',p=>JSON.parse(fs.readFileSync(p)));
+  for(const u of s.units){
+   const p=proof[u.id];if(!p||p[0]!==u.nameOfficial||p[1]!==u.townCode||p[2]!==u.town||p[3]!==u.unitType||p[4]!==u.districtCode||p[5]!==u.contestId||p[6]!==(m[u.id]??null)||u.sourceCode!==null||(m[u.id]&&m[u.id]!==u.historicalHouseholdVillageCode))issues.push({scope:u.id,field:'2004_scope',state:'conflict'});
+  }
+  const q=read('assets/history-legislative-turnout-2004.json',p=>JSON.parse(fs.readFileSync(p))).ballots.regional;
+  const ps=arr=>Object.fromEntries(['registered_voters','ballots_cast','valid_votes','invalid_votes'].map((k,i)=>[k,arr?.[i]]));
+  const own=ds.rows.filter(a=>a.electorate==='regional'&&a.county===c);
+  const district=a=>Number(a.district.match(/第(\d+)选/)?.[1]||1);
+  const tally=arr=>Object.fromEntries(arr.map(a=>[String(a.number),a.votes]));
+  const partial=s.countyCode==='10002'&&s.coverageScope==='yl2004_regional_five_towns_verified_partial'&&s.coverage?.excludedOriginalUnits===144;
+  const districts=[...new Set(s.units.map(u=>u.districtCode))];
+  if(!partial){
+   record(c,s.units,ps(q.county[c]),null);
+   for(const d of districts){
+    const rows=s.units.filter(u=>u.districtCode===d),f=own.filter(a=>a.level==='district'&&district(a)===Number(d));
+    record(c+':'+d,rows,ps(q.district[c]?.[String(Number(d))]||(districts.length===1?q.county[c]:null)),tally(f));
+   }
+  }
+  for(const town of [...new Set(s.units.map(u=>u.town))]){
+   const rows=s.units.filter(u=>u.town===town),codes=[...new Set(rows.map(u=>u.districtCode))];
+   record(town,rows,ps(q.town[c]?.[town]),codes.length===1?tally(own.filter(a=>a.level==='town'&&a.town===town&&district(a)===Number(codes[0]))):null);
+   if(codes.length>1)for(const d of codes){
+    const actual={};for(const u of rows.filter(u=>u.districtCode===d))for(const [id,n] of u.votes){const no=candidates.get(id);actual[no]=(actual[no]||0)+n}
+    const exp=tally(own.filter(a=>a.level==='town'&&a.town===town&&district(a)===Number(d)));
+    for(const n of new Set([...Object.keys(actual),...Object.keys(exp)])){if(actual[n]===exp[n])checks++;else issues.push({scope:town+':'+d,field:'vote:'+n,expected:exp[n],actual:actual[n],state:'conflict'});}
+   }
+  }
+  return {checks,issues};
+ }
  if(s.year===2008&&s.electionDate===(s.office==='president'?'2008-03-22':'2008-01-12')&&['president','legislative'].includes(s.office)){
   const proof=read('reports/research-handoffs/20261222-2008-national/scope-index.json.gz',p=>JSON.parse(zlib.gunzipSync(fs.readFileSync(p))))[s.office+'-'+s.ballot+'-'+s.countyCode];
   if(!proof||s.units.length!==Object.keys(proof).length)return {checks,issues:[...issues,{scope:s.county,field:'2008_scope',state:'conflict'}]};
