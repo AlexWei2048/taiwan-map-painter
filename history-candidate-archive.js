@@ -196,6 +196,17 @@ function annotateAssembly1991Central169(rows,s){
  if(Object.entries(sources).some(([k,v])=>counts[k]!==v)||Object.entries(allow).some(([k,v])=>e[k]!==v))throw Error('1991中央首次当选补件计数错误');
  return out;
 }
+const lienchiangInitialWinner1991='reports/research-handoffs/20261223-lienchiang1991-original-winners.json';
+function annotateAssembly1991Lienchiang(rows,p){
+ const expected=[[1,'劉秋貴',309,'男','無',false],[2,'楊綏生',1276,'男','中國國民黨推薦',true],[3,'王慈官',830,'男','中國國民黨推薦',true]];
+ if(!p||p.schemaVersion!==1||p.office!=='national-assembly'||p.date!=='1991-12-21'||p.county!=='連江縣'||p.ballot!=='regional'||p.seats!==2||p.noticeDate!=='1991-12-28'||p.noticeNumber!=='八十中選一字第三八一五七號'||p.source?.sha256!=='a6bc1c0073cdd08521f45735bf06dcc9c2c631078917ea01ff880bd37d7f18bb'||p.source.pdfPage!==8||p.source.printedPage!==54||p.source.originalImageReopenedByReviewer!==true||p.registration?.sha256!=='4e71671099c305f0673842c8ae213c293f8047a29eff7f0661e6b23e7c962d16'||p.registration.registered!==3||p.records?.length!==3||!expected.every((t,i)=>JSON.stringify(t)===JSON.stringify([p.records[i].number,p.records[i].name,p.records[i].votes,p.records[i].gender,p.records[i].registrationRawParty,p.records[i].elected])))throw Error('1991连江首次当选原件范围不符');
+
+ const out=rows.map(r=>({...r})),cohort=out.filter(r=>r.ballot==='regional'&&r.county==='連江縣'&&r.district==='連江縣');
+ if(cohort.length!==3)throw Error('1991连江登记名册不完整');
+ for(const x of p.records){const r=cohort.find(r=>r.number===x.number&&r.name===x.name&&r.votes===x.votes&&r.gender===x.gender&&r.recommendationAsPrinted===x.registrationRawParty);
+ if(!r||r.elected!==null||r.reportedElected!==x.elected)throw Error('1991连江首次当选核验不符：'+x.name);r.elected=x.elected;r.initialElectedEvidence=lienchiangInitialWinner1991;r.initialElectedNotice=p.noticeNumber;r.sourceStatus+='；当届登记全名册与首次当选公告印54页逐人核验';}
+ return out;
+}
 async function load1991(fetcher=root.fetch){
  const read=async path=>{const res=await fetcher(path,{cache:'no-cache'});if(!res.ok)throw Error('1991代表档案读取失败：'+path);return res.json()};
  const inventory=await read(inventory1991);
@@ -204,7 +215,7 @@ async function load1991(fetcher=root.fetch){
  const files=Object.fromEntries(await Promise.all(paths.map(async p=>[p,await read(p)])));
  const rows=annotateAssembly1991(assemble1991(inventory,files),await Promise.all(bulletins1991.map(read)));
  const proof=await read(initialWinnerReview1991), certified=annotateAssembly1991InitialWinners(rows,proof);
- return proof.centralSupplement169?annotateAssembly1991Central169(certified,proof.centralSupplement169):certified;
+ return annotateAssembly1991Lienchiang(proof.centralSupplement169?annotateAssembly1991Central169(certified,proof.centralSupplement169):certified,await read(lienchiangInitialWinner1991));
 }
 function years(office,published2026=false){const base=catalog.mapYears(office,published2026);return office==='council'?[1989,1990,...base]:office==='township'?[1990,...base]:office==='national-assembly'?[1991,...base]:office==='mayor'||Object.hasOwn(stagePaths,office+'|1989')?[1989,...base]:base}
 async function snapshot(office,year){

@@ -83,7 +83,13 @@ test('1991 initial winner overlay is limited to 117 evidence-matched records and
  assert.equal(entries.size,117);let changed=0;
  for(const [i,r] of old.entries()){
   const n=next[i],x=entries.get(key(r));
-  if(!x){assert.deepEqual(n,r);continue}
+  if(!x){
+   if(r.county==='連江縣'&&r.ballot==='regional'){
+    const q=read('reports/research-handoffs/20261223-lienchiang1991-original-winners.json'),v=q.records.find(k=>k.number===r.number&&k.name===r.name&&k.votes===r.votes);assert(v);
+    assert.deepEqual(n,{...r,elected:v.elected,initialElectedEvidence:'reports/research-handoffs/20261223-lienchiang1991-original-winners.json',initialElectedNotice:q.noticeNumber,sourceStatus:r.sourceStatus+'；当届登记全名册与首次当选公告印54页逐人核验'});continue
+   }
+   assert.deepEqual(n,r);continue
+  }
   const source=read(x.sourcePath),group=source.districts.filter(d=>d.county===x.county&&d.number===x.district);
   assert.equal(group.length,1);assert.equal(group[0].candidates.filter(p=>p.number===x.number&&p.name===x.name&&p.votes===x.votes&&p.elected===x.elected).length,1);
   const archive=read(x.proofPath),has516=x.proofPath.endsWith('/1991-assembly-gazette-winners-page49/evidence.json');
@@ -100,5 +106,5 @@ test('1991 initial winner overlay is limited to 117 evidence-matched records and
  for(const h of proof.held){const match=next.filter(x=>x.county===h.county&&x.district==='第'+h.district+'选区'&&x.number===h.number&&x.name===h.name&&x.votes===h.votes);assert.equal(match.length,1);assert.equal(match[0].elected,null);}
  const bad=structuredClone(proof);bad.entries[0].votes++;
  await assert.rejects(A.load1991(async p=>({ok:true,json:async()=>p==='sources/history-expansion/national-assembly-1991-initial-winner-runtime-review.json'?bad:read(p)})),/核验不符/);
- console.log('Exact runtime delta: 117 elected fields (116 true, 1 false); 351 other records unchanged; raw SHA-256 verified; held variants unchanged');
+ console.log('Exact runtime delta: 117 elected fields (116 true, 1 false); 348 other records unchanged plus 3 Lienchiang exact results; raw SHA-256 verified; held variants unchanged');
 });

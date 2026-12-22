@@ -85,7 +85,28 @@ function datongVersionParents(s,c,units,roster,parent){
  }))return null;
  return {profile:previous,votes,metadata:{scope:id,villageVersion:'opening_count',townshipVersion:'court_recount',source:authority,stationCount:10,precinctRecountAvailable:false}};
 }
+// Contemporary Matsu county commission returns preserved in the 1991 newspaper.
+function reconcileMatsu1991(s){
+ const issues=[],fail=(scope,field)=>issues.push({scope,field,state:'conflict'});
+ const p=read('sources/history-expansion/research/1991-lienchiang-assembly-local-returns/evidence.json',p=>JSON.parse(fs.readFileSync(p)));
+ const names=['劉秋貴','楊綏生','王慈官'],nos=['1','2','3'],order=['2','3','1'],fields=['registered_voters','ballots_cast','invalid_votes'];
+ const ctx=s.year===1991&&s.electionDate==='1991-12-21'&&s.office==='national-assembly'&&s.ballot==='regional'&&s.nature==='regular'&&s.countyCode==='09007'&&s.county==='连江县'&&s.units.length===13&&s.candidates.length===3&&p.contest.date===s.electionDate&&p.contest.county==='連江縣'&&p.contest.office===s.office&&p.stations.length===13;
+ if(!ctx||!nos.every((n,i)=>s.candidates.some(c=>String(c.number)===n&&c.nameOfficial===names[i]&&c.id==='national-assembly:1991:regional:09007:'+n)))return {checks:0,issues:[{scope:s.county,field:'matsu1991_scope',state:'conflict'}]};
+ const ids=new Map(s.candidates.map(c=>[c.id,String(c.number)])),towns=new Map(),all=[0,0,0];let checks=0;
+ for(let i=0;i<13;i++){
+  const u=s.units[i],r=p.stations[i],n=u.votes.map(([id,v])=>[ids.get(id),v]),actual=Object.fromEntries(n);
+  const nums=order.map(n=>actual[n]);const valid=nums.reduce((a,b)=>a+b,0);
+  if(u.id!=='matsu:1991:assembly:'+String(i+1).padStart(4,'0')||u.sourceRow!==i+1||u.townOfficial!==r.town||u.nameOfficial!==r.asPrintedScope||u.sourceCode!==null||u.sourceGrain!=='original_village_group_return'||u.statisticsCoverage!=='partial_original'||n.length!==3||JSON.stringify(nums)!==JSON.stringify(r.candidateVotes)||u.statistics.valid_votes!==valid||fields.some(k=>u.statistics[k]!==null)||JSON.stringify(u.missingStatisticsFields)!==JSON.stringify(fields)||JSON.stringify(order.map(n=>u.originalRawCandidateVotes[n]))!==JSON.stringify(r.rawCandidateVotes)||JSON.stringify(u.derivedVoteZeros)!==JSON.stringify(i===7?['national-assembly:1991:regional:09007:1']:[])){fail(u.id,'matsu1991_original_group');continue}
+  checks+=4;const t=towns.get(r.town)||[0,0,0];nums.forEach((v,j)=>{t[j]+=v;all[j]+=v});towns.set(r.town,t);
+ }
+ for(const t of p.towns){const vals=towns.get(t.town);if(!vals||JSON.stringify(vals)!==JSON.stringify(t.candidateVotes)||vals.reduce((a,b)=>a+b,0)!==t.validVotes)fail(t.town,'matsu1991_town_total');else checks+=4}
+ if(JSON.stringify(all)!==JSON.stringify(p.county.candidateVotes)||all.reduce((a,b)=>a+b,0)!==p.county.validVotes||p.county.ballotsCast-p.county.invalidVotes!==p.county.validVotes)fail(s.county,'matsu1991_county_total');else checks+=4;
+ // Unknown voter/cast/invalid counts remain explicit and independent of matched candidate votes.
+ for(const t of p.towns)for(const k of fields)issues.push({scope:t.town,field:k,state:'unknown'});
+ return {checks,issues};
+}
 function reconcile(s){
+ if(s?.coverageScope==='matsu1991_contemporary_village_group_returns')return reconcileMatsu1991(s);
  const localContest=s.year===2026&&['council','township'].includes(s.office)||s.year===2022&&['township','council'].includes(s.office);
  const island2018=s.year===2018&&s.electionDate==='2018-11-24'&&s.ballot==='regional'&&['10016','09020','09007','10004','10002','10013','65000','63000','10015','68000','64000','67000','66000','10020','10005','10008','10018','10007','10009','10010','10014','10017'].includes(s.countyCode);
  const metro2014=s.year===2014&&s.electionDate==='2014-11-29'&&s.office==='mayor'&&s.ballot==='regional'&&['63000','65000','68000','66000','67000','64000'].includes(s.countyCode);
