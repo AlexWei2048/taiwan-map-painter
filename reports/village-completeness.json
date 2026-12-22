@@ -508492,7 +508492,7 @@
       "combinedUnits": 8,
       "unresolvedUnits": 0,
       "candidateVoteCells": 30655,
-      "referenceMatched": 7478,
+      "referenceMatched": 7480,
       "exactBoundaryCount": 0,
       "independentVerified": 0,
       "crossYearComparable": 0,
@@ -508712,7 +508712,7 @@
         {
           "county": "连江县",
           "countyCode": "09007",
-          "geometryVersion": "atlas-10711-mayor-corroborated",
+          "geometryVersion": "atlas-10711-final-four-corroborated",
           "geometryDate": "2018-11-30",
           "geometryStatus": "historical_reference",
           "towns": [
@@ -508730,7 +508730,12 @@
               "expectedVillageCount": null,
               "exactBoundaryCount": 0,
               "independentVerification": "pending",
-              "crossYearComparability": "unverified"
+              "crossYearComparability": "unverified",
+              "combinedReferenceUnits": [
+                "2018-mayor:09007:station:2",
+                "2018-mayor:09007:station:3",
+                "2018-mayor:09007:station:4"
+              ]
             },
             {
               "townCode": "09007020",
@@ -508746,7 +508751,11 @@
               "expectedVillageCount": null,
               "exactBoundaryCount": 0,
               "independentVerification": "pending",
-              "crossYearComparability": "unverified"
+              "crossYearComparability": "unverified",
+              "combinedReferenceUnits": [
+                "2018-mayor:09007:station:5",
+                "2018-mayor:09007:station:6"
+              ]
             },
             {
               "townCode": "09007030",
@@ -508762,7 +508771,11 @@
               "expectedVillageCount": null,
               "exactBoundaryCount": 0,
               "independentVerification": "pending",
-              "crossYearComparability": "unverified"
+              "crossYearComparability": "unverified",
+              "combinedReferenceUnits": [
+                "2018-mayor:09007:station:7",
+                "2018-mayor:09007:station:8"
+              ]
             },
             {
               "townCode": "09007040",
@@ -508778,7 +508791,10 @@
               "expectedVillageCount": null,
               "exactBoundaryCount": 0,
               "independentVerification": "pending",
-              "crossYearComparability": "unverified"
+              "crossYearComparability": "unverified",
+              "combinedReferenceUnits": [
+                "2018-mayor:09007:station:9"
+              ]
             }
           ]
         },
@@ -513234,7 +513250,7 @@
         {
           "county": "新竹市",
           "countyCode": "10018",
-          "geometryVersion": "atlas-10711-mayor-corroborated",
+          "geometryVersion": "atlas-10711-final-four-corroborated",
           "geometryDate": "2018-11-30",
           "geometryStatus": "historical_reference",
           "towns": [
@@ -513245,7 +513261,7 @@
               "individualVillages": 53,
               "combinedUnits": 0,
               "unresolvedUnits": 0,
-              "referenceMatched": 52,
+              "referenceMatched": 53,
               "officialVillageCodeMissing": 0,
               "explicitStationMappings": 0,
               "candidateVoteCells": 318,
@@ -513261,7 +513277,7 @@
               "individualVillages": 45,
               "combinedUnits": 0,
               "unresolvedUnits": 0,
-              "referenceMatched": 44,
+              "referenceMatched": 45,
               "officialVillageCodeMissing": 0,
               "explicitStationMappings": 0,
               "candidateVoteCells": 270,
@@ -517820,30 +517836,6 @@
           "reason": "reference matching absent or ambiguous"
         },
         {
-          "county": "新竹市",
-          "town": "东区",
-          "unitId": "2018-mayor:100180100032",
-          "name": "仙宫里",
-          "sourceCode": "100180100032",
-          "unitType": "village",
-          "fields": [
-            "reference_geometry_match"
-          ],
-          "reason": "reference matching absent or ambiguous"
-        },
-        {
-          "county": "新竹市",
-          "town": "北区",
-          "unitId": "2018-mayor:100180200044",
-          "name": "台溪里",
-          "sourceCode": "100180200044",
-          "unitType": "village",
-          "fields": [
-            "reference_geometry_match"
-          ],
-          "reason": "reference matching absent or ambiguous"
-        },
-        {
           "county": "彰化县",
           "town": "彰化市",
           "unitId": "2018-mayor:100070100039",
@@ -518060,7 +518052,7 @@
           "reason": "reference matching absent or ambiguous"
         }
       ],
-      "referenceMatchRate": 0.9652768813734349,
+      "referenceMatchRate": 0.96553504582419,
       "boundaryCompleteness": null,
       "dataCompleteness": null,
       "independentStatus": "source_and_parent_reconciled; independent review pending"
@@ -518071,16 +518063,16 @@
       "office": "council",
       "ballot": "regional",
       "expectedVillageCount": null,
-      "sourceUnits": 7312,
-      "individualVillages": 7312,
-      "combinedUnits": 0,
+      "sourceUnits": 7747,
+      "individualVillages": 7739,
+      "combinedUnits": 8,
       "unresolvedUnits": 0,
-      "candidateVoteCells": 86247,
-      "referenceMatched": 7054,
+      "candidateVoteCells": 90888,
+      "referenceMatched": 7480,
       "exactBoundaryCount": 0,
       "independentVerified": 0,
       "crossYearComparable": 0,
-      "officialVillageCodeMissing": 0,
+      "officialVillageCodeMissing": 8,
       "explicitStationMappings": 0,
       "counties": [
         {
@@ -523792,6 +523784,538 @@
               "crossYearComparability": "unverified"
             }
           ]
+        },
+        {
+          "county": "台东县",
+          "countyCode": "10014",
+          "geometryVersion": "atlas-10711-final-four-corroborated",
+          "geometryDate": "2018-11-30",
+          "geometryStatus": "historical_reference",
+          "towns": [
+            {
+              "townCode": "10014010",
+              "town": "台东市",
+              "sourceUnits": 46,
+              "individualVillages": 46,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 46,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 1012,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014160",
+              "town": "兰屿乡",
+              "sourceUnits": 4,
+              "individualVillages": 4,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 4,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 88,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014040",
+              "town": "卑南乡",
+              "sourceUnits": 13,
+              "individualVillages": 13,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 13,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 26,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014130",
+              "town": "延平乡",
+              "sourceUnits": 5,
+              "individualVillages": 5,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 5,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 10,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014020",
+              "town": "成功镇",
+              "sourceUnits": 8,
+              "individualVillages": 8,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 8,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 32,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014070",
+              "town": "东河乡",
+              "sourceUnits": 7,
+              "individualVillages": 7,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 7,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 28,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014080",
+              "town": "长滨乡",
+              "sourceUnits": 6,
+              "individualVillages": 6,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 6,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 24,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014030",
+              "town": "关山镇",
+              "sourceUnits": 7,
+              "individualVillages": 7,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 7,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 21,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014050",
+              "town": "鹿野乡",
+              "sourceUnits": 7,
+              "individualVillages": 7,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 7,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 21,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014060",
+              "town": "池上乡",
+              "sourceUnits": 10,
+              "individualVillages": 10,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 10,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 30,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014120",
+              "town": "海端乡",
+              "sourceUnits": 6,
+              "individualVillages": 6,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 6,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 18,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014090",
+              "town": "太麻里乡",
+              "sourceUnits": 9,
+              "individualVillages": 9,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 9,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 18,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014100",
+              "town": "大武乡",
+              "sourceUnits": 5,
+              "individualVillages": 5,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 5,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 10,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014140",
+              "town": "金峰乡",
+              "sourceUnits": 5,
+              "individualVillages": 5,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 5,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 10,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014150",
+              "town": "达仁乡",
+              "sourceUnits": 6,
+              "individualVillages": 6,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 5,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 12,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014110",
+              "town": "绿岛乡",
+              "sourceUnits": 3,
+              "individualVillages": 3,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 3,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 6,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            }
+          ]
+        },
+        {
+          "county": "基隆市",
+          "countyCode": "10017",
+          "geometryVersion": "atlas-10711-final-four-corroborated",
+          "geometryDate": "2018-11-30",
+          "geometryStatus": "historical_reference",
+          "towns": [
+            {
+              "townCode": "10017010",
+              "town": "中正区",
+              "sourceUnits": 26,
+              "individualVillages": 26,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 26,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 182,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10017070",
+              "town": "信义区",
+              "sourceUnits": 20,
+              "individualVillages": 20,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 20,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 140,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10017040",
+              "town": "仁爱区",
+              "sourceUnits": 29,
+              "individualVillages": 29,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 29,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 261,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10017050",
+              "town": "中山区",
+              "sourceUnits": 24,
+              "individualVillages": 24,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 24,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 168,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10017060",
+              "town": "安乐区",
+              "sourceUnits": 25,
+              "individualVillages": 25,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 25,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 350,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10017030",
+              "town": "暖暖区",
+              "sourceUnits": 13,
+              "individualVillages": 13,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 13,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 104,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10017020",
+              "town": "七堵区",
+              "sourceUnits": 20,
+              "individualVillages": 20,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 20,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 120,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            }
+          ]
+        },
+        {
+          "county": "新竹市",
+          "countyCode": "10018",
+          "geometryVersion": "atlas-10711-final-four-corroborated",
+          "geometryDate": "2018-11-30",
+          "geometryStatus": "historical_reference",
+          "towns": [
+            {
+              "townCode": "10018010",
+              "town": "东区",
+              "sourceUnits": 53,
+              "individualVillages": 53,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 53,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 945,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10018020",
+              "town": "北区",
+              "sourceUnits": 45,
+              "individualVillages": 45,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 45,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 630,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10018030",
+              "town": "香山区",
+              "sourceUnits": 24,
+              "individualVillages": 24,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 24,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 336,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            }
+          ]
+        },
+        {
+          "county": "连江县",
+          "countyCode": "09007",
+          "geometryVersion": "atlas-10711-final-four-corroborated",
+          "geometryDate": "2018-11-30",
+          "geometryStatus": "historical_reference",
+          "towns": [
+            {
+              "townCode": "09007010",
+              "town": "南竿乡",
+              "sourceUnits": 4,
+              "individualVillages": 1,
+              "combinedUnits": 3,
+              "unresolvedUnits": 0,
+              "referenceMatched": 1,
+              "officialVillageCodeMissing": 3,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 28,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified",
+              "combinedReferenceUnits": [
+                "09:007:01:010:0003",
+                "09:007:01:010:0004",
+                "09:007:01:010:0007"
+              ]
+            },
+            {
+              "townCode": "09007020",
+              "town": "北竿乡",
+              "sourceUnits": 2,
+              "individualVillages": 0,
+              "combinedUnits": 2,
+              "unresolvedUnits": 0,
+              "referenceMatched": 0,
+              "officialVillageCodeMissing": 2,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 6,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified",
+              "combinedReferenceUnits": [
+                "09:007:02:020:0002",
+                "09:007:02:020:0005"
+              ]
+            },
+            {
+              "townCode": "09007030",
+              "town": "莒光乡",
+              "sourceUnits": 2,
+              "individualVillages": 0,
+              "combinedUnits": 2,
+              "unresolvedUnits": 0,
+              "referenceMatched": 0,
+              "officialVillageCodeMissing": 2,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 4,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified",
+              "combinedReferenceUnits": [
+                "09:007:03:030:0002",
+                "09:007:03:030:0005"
+              ]
+            },
+            {
+              "townCode": "09007040",
+              "town": "东引乡",
+              "sourceUnits": 1,
+              "individualVillages": 0,
+              "combinedUnits": 1,
+              "unresolvedUnits": 0,
+              "referenceMatched": 0,
+              "officialVillageCodeMissing": 1,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 1,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified",
+              "combinedReferenceUnits": [
+                "09:007:04:040:0002"
+              ]
+            }
+          ]
         }
       ],
       "issues": [
@@ -526890,9 +527414,221 @@
             "reference_geometry_match"
           ],
           "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "台东县",
+          "town": "达仁乡",
+          "unitId": "10:014:05:150:0003",
+          "name": "新化村",
+          "sourceCode": "100141500003",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "连江县",
+          "town": "南竿乡",
+          "unitId": "09:007:01:010:0003",
+          "name": "福沃村、复兴村",
+          "sourceCode": null,
+          "unitType": "combined",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "连江县",
+          "town": "南竿乡",
+          "unitId": "09:007:01:010:0003",
+          "name": "福沃村、复兴村",
+          "sourceCode": null,
+          "unitType": "combined",
+          "fields": [
+            "unsplit_combined_source_unit",
+            "historical_geometry"
+          ],
+          "reason": "original combined statistics preserved without allocation"
+        },
+        {
+          "county": "连江县",
+          "town": "南竿乡",
+          "unitId": "09:007:01:010:0004",
+          "name": "清水村、珠螺村",
+          "sourceCode": null,
+          "unitType": "combined",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "连江县",
+          "town": "南竿乡",
+          "unitId": "09:007:01:010:0004",
+          "name": "清水村、珠螺村",
+          "sourceCode": null,
+          "unitType": "combined",
+          "fields": [
+            "unsplit_combined_source_unit",
+            "historical_geometry"
+          ],
+          "reason": "original combined statistics preserved without allocation"
+        },
+        {
+          "county": "连江县",
+          "town": "南竿乡",
+          "unitId": "09:007:01:010:0007",
+          "name": "马祖村、津沙村、四维村、仁爱村",
+          "sourceCode": null,
+          "unitType": "combined",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "连江县",
+          "town": "南竿乡",
+          "unitId": "09:007:01:010:0007",
+          "name": "马祖村、津沙村、四维村、仁爱村",
+          "sourceCode": null,
+          "unitType": "combined",
+          "fields": [
+            "unsplit_combined_source_unit",
+            "historical_geometry"
+          ],
+          "reason": "original combined statistics preserved without allocation"
+        },
+        {
+          "county": "连江县",
+          "town": "北竿乡",
+          "unitId": "09:007:02:020:0002",
+          "name": "后沃村、桥仔村、塘岐村",
+          "sourceCode": null,
+          "unitType": "combined",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "连江县",
+          "town": "北竿乡",
+          "unitId": "09:007:02:020:0002",
+          "name": "后沃村、桥仔村、塘岐村",
+          "sourceCode": null,
+          "unitType": "combined",
+          "fields": [
+            "unsplit_combined_source_unit",
+            "historical_geometry"
+          ],
+          "reason": "original combined statistics preserved without allocation"
+        },
+        {
+          "county": "连江县",
+          "town": "北竿乡",
+          "unitId": "09:007:02:020:0005",
+          "name": "坂里村、白沙村、芹壁村",
+          "sourceCode": null,
+          "unitType": "combined",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "连江县",
+          "town": "北竿乡",
+          "unitId": "09:007:02:020:0005",
+          "name": "坂里村、白沙村、芹壁村",
+          "sourceCode": null,
+          "unitType": "combined",
+          "fields": [
+            "unsplit_combined_source_unit",
+            "historical_geometry"
+          ],
+          "reason": "original combined statistics preserved without allocation"
+        },
+        {
+          "county": "连江县",
+          "town": "莒光乡",
+          "unitId": "09:007:03:030:0002",
+          "name": "田沃村、西坵村、青帆村",
+          "sourceCode": null,
+          "unitType": "combined",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "连江县",
+          "town": "莒光乡",
+          "unitId": "09:007:03:030:0002",
+          "name": "田沃村、西坵村、青帆村",
+          "sourceCode": null,
+          "unitType": "combined",
+          "fields": [
+            "unsplit_combined_source_unit",
+            "historical_geometry"
+          ],
+          "reason": "original combined statistics preserved without allocation"
+        },
+        {
+          "county": "连江县",
+          "town": "莒光乡",
+          "unitId": "09:007:03:030:0005",
+          "name": "大坪村、福正村",
+          "sourceCode": null,
+          "unitType": "combined",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "连江县",
+          "town": "莒光乡",
+          "unitId": "09:007:03:030:0005",
+          "name": "大坪村、福正村",
+          "sourceCode": null,
+          "unitType": "combined",
+          "fields": [
+            "unsplit_combined_source_unit",
+            "historical_geometry"
+          ],
+          "reason": "original combined statistics preserved without allocation"
+        },
+        {
+          "county": "连江县",
+          "town": "东引乡",
+          "unitId": "09:007:04:040:0002",
+          "name": "乐华村、中柳村",
+          "sourceCode": null,
+          "unitType": "combined",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "连江县",
+          "town": "东引乡",
+          "unitId": "09:007:04:040:0002",
+          "name": "乐华村、中柳村",
+          "sourceCode": null,
+          "unitType": "combined",
+          "fields": [
+            "unsplit_combined_source_unit",
+            "historical_geometry"
+          ],
+          "reason": "original combined statistics preserved without allocation"
         }
       ],
-      "referenceMatchRate": 0.9647155361050328,
+      "referenceMatchRate": 0.96553504582419,
       "boundaryCompleteness": null,
       "dataCompleteness": null,
       "independentStatus": "source_and_parent_reconciled; independent review pending"
@@ -526903,12 +527639,12 @@
       "office": "council",
       "ballot": "plains",
       "expectedVillageCount": null,
-      "sourceUnits": 6347,
-      "individualVillages": 6347,
+      "sourceUnits": 6773,
+      "individualVillages": 6773,
       "combinedUnits": 0,
       "unresolvedUnits": 0,
-      "candidateVoteCells": 24044,
-      "referenceMatched": 6130,
+      "candidateVoteCells": 25337,
+      "referenceMatched": 6555,
       "exactBoundaryCount": 0,
       "independentVerified": 0,
       "crossYearComparable": 0,
@@ -531747,6 +532483,449 @@
               "crossYearComparability": "unverified"
             }
           ]
+        },
+        {
+          "county": "台东县",
+          "countyCode": "10014",
+          "geometryVersion": "atlas-10711-final-four-corroborated",
+          "geometryDate": "2018-11-30",
+          "geometryStatus": "historical_reference",
+          "towns": [
+            {
+              "townCode": "10014010",
+              "town": "台东市",
+              "sourceUnits": 46,
+              "individualVillages": 46,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 46,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 322,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014040",
+              "town": "卑南乡",
+              "sourceUnits": 13,
+              "individualVillages": 13,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 13,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 39,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014160",
+              "town": "兰屿乡",
+              "sourceUnits": 4,
+              "individualVillages": 4,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 4,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 12,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014090",
+              "town": "太麻里乡",
+              "sourceUnits": 9,
+              "individualVillages": 9,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 9,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 18,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014100",
+              "town": "大武乡",
+              "sourceUnits": 5,
+              "individualVillages": 5,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 5,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 10,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014140",
+              "town": "金峰乡",
+              "sourceUnits": 5,
+              "individualVillages": 5,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 5,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 10,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014150",
+              "town": "达仁乡",
+              "sourceUnits": 6,
+              "individualVillages": 6,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 5,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 12,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014030",
+              "town": "关山镇",
+              "sourceUnits": 7,
+              "individualVillages": 7,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 7,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 14,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014050",
+              "town": "鹿野乡",
+              "sourceUnits": 7,
+              "individualVillages": 7,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 7,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 14,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014060",
+              "town": "池上乡",
+              "sourceUnits": 10,
+              "individualVillages": 10,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 10,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 20,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014120",
+              "town": "海端乡",
+              "sourceUnits": 6,
+              "individualVillages": 6,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 6,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 12,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014130",
+              "town": "延平乡",
+              "sourceUnits": 5,
+              "individualVillages": 5,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 5,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 10,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014020",
+              "town": "成功镇",
+              "sourceUnits": 8,
+              "individualVillages": 8,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 8,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 40,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014070",
+              "town": "东河乡",
+              "sourceUnits": 7,
+              "individualVillages": 7,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 7,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 35,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014080",
+              "town": "长滨乡",
+              "sourceUnits": 6,
+              "individualVillages": 6,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 6,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 30,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014110",
+              "town": "绿岛乡",
+              "sourceUnits": 3,
+              "individualVillages": 3,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 3,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 15,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            }
+          ]
+        },
+        {
+          "county": "基隆市",
+          "countyCode": "10017",
+          "geometryVersion": "atlas-10711-final-four-corroborated",
+          "geometryDate": "2018-11-30",
+          "geometryStatus": "historical_reference",
+          "towns": [
+            {
+              "townCode": "10017010",
+              "town": "中正区",
+              "sourceUnits": 26,
+              "individualVillages": 26,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 26,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 52,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10017020",
+              "town": "七堵区",
+              "sourceUnits": 20,
+              "individualVillages": 20,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 20,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 40,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10017030",
+              "town": "暖暖区",
+              "sourceUnits": 13,
+              "individualVillages": 13,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 13,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 26,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10017040",
+              "town": "仁爱区",
+              "sourceUnits": 29,
+              "individualVillages": 29,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 29,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 58,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10017050",
+              "town": "中山区",
+              "sourceUnits": 24,
+              "individualVillages": 24,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 24,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 48,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10017060",
+              "town": "安乐区",
+              "sourceUnits": 25,
+              "individualVillages": 25,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 25,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 50,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10017070",
+              "town": "信义区",
+              "sourceUnits": 20,
+              "individualVillages": 20,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 20,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 40,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            }
+          ]
+        },
+        {
+          "county": "新竹市",
+          "countyCode": "10018",
+          "geometryVersion": "atlas-10711-final-four-corroborated",
+          "geometryDate": "2018-11-30",
+          "geometryStatus": "historical_reference",
+          "towns": [
+            {
+              "townCode": "10018010",
+              "town": "东区",
+              "sourceUnits": 53,
+              "individualVillages": 53,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 53,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 159,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10018020",
+              "town": "北区",
+              "sourceUnits": 45,
+              "individualVillages": 45,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 45,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 135,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10018030",
+              "town": "香山区",
+              "sourceUnits": 24,
+              "individualVillages": 24,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 24,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 72,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            }
+          ]
         }
       ],
       "issues": [
@@ -534353,9 +535532,21 @@
             "reference_geometry_match"
           ],
           "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "台东县",
+          "town": "达仁乡",
+          "unitId": "10:014:09:150:0003",
+          "name": "新化村",
+          "sourceCode": "100141500003",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
         }
       ],
-      "referenceMatchRate": 0.9658106191901685,
+      "referenceMatchRate": 0.9678133766425513,
       "boundaryCompleteness": null,
       "dataCompleteness": null,
       "independentStatus": "source_and_parent_reconciled; independent review pending"
@@ -534366,12 +535557,12 @@
       "office": "council",
       "ballot": "mountain",
       "expectedVillageCount": null,
-      "sourceUnits": 6115,
-      "individualVillages": 6115,
+      "sourceUnits": 6262,
+      "individualVillages": 6262,
       "combinedUnits": 0,
       "unresolvedUnits": 0,
-      "candidateVoteCells": 18932,
-      "referenceMatched": 5899,
+      "candidateVoteCells": 19273,
+      "referenceMatched": 6045,
       "exactBoundaryCount": 0,
       "independentVerified": 0,
       "crossYearComparable": 0,
@@ -539082,6 +540273,271 @@
               "crossYearComparability": "unverified"
             }
           ]
+        },
+        {
+          "county": "台东县",
+          "countyCode": "10014",
+          "geometryVersion": "atlas-10711-final-four-corroborated",
+          "geometryDate": "2018-11-30",
+          "geometryStatus": "historical_reference",
+          "towns": [
+            {
+              "townCode": "10014020",
+              "town": "成功镇",
+              "sourceUnits": 8,
+              "individualVillages": 8,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 8,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 24,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014040",
+              "town": "卑南乡",
+              "sourceUnits": 13,
+              "individualVillages": 13,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 13,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 39,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014070",
+              "town": "东河乡",
+              "sourceUnits": 7,
+              "individualVillages": 7,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 7,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 21,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014080",
+              "town": "长滨乡",
+              "sourceUnits": 6,
+              "individualVillages": 6,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 6,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 18,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014130",
+              "town": "延平乡",
+              "sourceUnits": 5,
+              "individualVillages": 5,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 5,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 15,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014030",
+              "town": "关山镇",
+              "sourceUnits": 7,
+              "individualVillages": 7,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 7,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 14,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014050",
+              "town": "鹿野乡",
+              "sourceUnits": 7,
+              "individualVillages": 7,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 7,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 14,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014060",
+              "town": "池上乡",
+              "sourceUnits": 10,
+              "individualVillages": 10,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 10,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 20,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014120",
+              "town": "海端乡",
+              "sourceUnits": 6,
+              "individualVillages": 6,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 6,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 12,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014010",
+              "town": "台东市",
+              "sourceUnits": 46,
+              "individualVillages": 46,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 46,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 92,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014090",
+              "town": "太麻里乡",
+              "sourceUnits": 9,
+              "individualVillages": 9,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 9,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 18,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014110",
+              "town": "绿岛乡",
+              "sourceUnits": 3,
+              "individualVillages": 3,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 3,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 6,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014140",
+              "town": "金峰乡",
+              "sourceUnits": 5,
+              "individualVillages": 5,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 5,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 10,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014100",
+              "town": "大武乡",
+              "sourceUnits": 5,
+              "individualVillages": 5,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 5,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 10,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014150",
+              "town": "达仁乡",
+              "sourceUnits": 6,
+              "individualVillages": 6,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 5,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 12,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014160",
+              "town": "兰屿乡",
+              "sourceUnits": 4,
+              "individualVillages": 4,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 4,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 16,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            }
+          ]
         }
       ],
       "issues": [
@@ -541676,9 +543132,21 @@
             "reference_geometry_match"
           ],
           "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "台东县",
+          "town": "达仁乡",
+          "unitId": "10:014:15:150:0003",
+          "name": "新化村",
+          "sourceCode": "100141500003",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
         }
       ],
-      "referenceMatchRate": 0.9646770237121831,
+      "referenceMatchRate": 0.9653465346534653,
       "boundaryCompleteness": null,
       "dataCompleteness": null,
       "independentStatus": "source_and_parent_reconciled; independent review pending"
@@ -541689,16 +543157,16 @@
       "office": "township",
       "ballot": "regional",
       "expectedVillageCount": null,
-      "sourceUnits": 3071,
-      "individualVillages": 3071,
-      "combinedUnits": 0,
+      "sourceUnits": 3227,
+      "individualVillages": 3219,
+      "combinedUnits": 8,
       "unresolvedUnits": 0,
-      "candidateVoteCells": 8431,
-      "referenceMatched": 3038,
+      "candidateVoteCells": 8784,
+      "referenceMatched": 3185,
       "exactBoundaryCount": 0,
       "independentVerified": 0,
       "crossYearComparable": 0,
-      "officialVillageCodeMissing": 0,
+      "officialVillageCodeMissing": 8,
       "explicitStationMappings": 0,
       "counties": [
         {
@@ -544693,6 +546161,360 @@
               "crossYearComparability": "unverified"
             }
           ]
+        },
+        {
+          "county": "台东县",
+          "countyCode": "10014",
+          "geometryVersion": "atlas-10711-final-four-corroborated",
+          "geometryDate": "2018-11-30",
+          "geometryStatus": "historical_reference",
+          "towns": [
+            {
+              "townCode": "10014010",
+              "town": "台东市",
+              "sourceUnits": 46,
+              "individualVillages": 46,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 46,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 92,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014020",
+              "town": "成功镇",
+              "sourceUnits": 8,
+              "individualVillages": 8,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 8,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 16,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014030",
+              "town": "关山镇",
+              "sourceUnits": 7,
+              "individualVillages": 7,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 7,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 14,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014040",
+              "town": "卑南乡",
+              "sourceUnits": 13,
+              "individualVillages": 13,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 13,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 13,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014050",
+              "town": "鹿野乡",
+              "sourceUnits": 7,
+              "individualVillages": 7,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 7,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 14,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014060",
+              "town": "池上乡",
+              "sourceUnits": 10,
+              "individualVillages": 10,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 10,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 10,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014070",
+              "town": "东河乡",
+              "sourceUnits": 7,
+              "individualVillages": 7,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 7,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 21,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014080",
+              "town": "长滨乡",
+              "sourceUnits": 6,
+              "individualVillages": 6,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 6,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 12,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014090",
+              "town": "太麻里乡",
+              "sourceUnits": 9,
+              "individualVillages": 9,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 9,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 18,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014100",
+              "town": "大武乡",
+              "sourceUnits": 5,
+              "individualVillages": 5,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 5,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 10,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014110",
+              "town": "绿岛乡",
+              "sourceUnits": 3,
+              "individualVillages": 3,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 3,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 6,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014120",
+              "town": "海端乡",
+              "sourceUnits": 6,
+              "individualVillages": 6,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 6,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 24,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014130",
+              "town": "延平乡",
+              "sourceUnits": 5,
+              "individualVillages": 5,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 5,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 30,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014140",
+              "town": "金峰乡",
+              "sourceUnits": 5,
+              "individualVillages": 5,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 5,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 10,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014150",
+              "town": "达仁乡",
+              "sourceUnits": 6,
+              "individualVillages": 6,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 5,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 36,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            },
+            {
+              "townCode": "10014160",
+              "town": "兰屿乡",
+              "sourceUnits": 4,
+              "individualVillages": 4,
+              "combinedUnits": 0,
+              "unresolvedUnits": 0,
+              "referenceMatched": 4,
+              "officialVillageCodeMissing": 0,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 16,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified"
+            }
+          ]
+        },
+        {
+          "county": "连江县",
+          "countyCode": "09007",
+          "geometryVersion": "atlas-10711-final-four-corroborated",
+          "geometryDate": "2018-11-30",
+          "geometryStatus": "historical_reference",
+          "towns": [
+            {
+              "townCode": "09007010",
+              "town": "南竿乡",
+              "sourceUnits": 4,
+              "individualVillages": 1,
+              "combinedUnits": 3,
+              "unresolvedUnits": 0,
+              "referenceMatched": 1,
+              "officialVillageCodeMissing": 3,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 4,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified",
+              "combinedReferenceUnits": [
+                "09:007:00:010:0003",
+                "09:007:00:010:0004",
+                "09:007:00:010:0007"
+              ]
+            },
+            {
+              "townCode": "09007020",
+              "town": "北竿乡",
+              "sourceUnits": 2,
+              "individualVillages": 0,
+              "combinedUnits": 2,
+              "unresolvedUnits": 0,
+              "referenceMatched": 0,
+              "officialVillageCodeMissing": 2,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 2,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified",
+              "combinedReferenceUnits": [
+                "09:007:00:020:0002",
+                "09:007:00:020:0005"
+              ]
+            },
+            {
+              "townCode": "09007030",
+              "town": "莒光乡",
+              "sourceUnits": 2,
+              "individualVillages": 0,
+              "combinedUnits": 2,
+              "unresolvedUnits": 0,
+              "referenceMatched": 0,
+              "officialVillageCodeMissing": 2,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 4,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified",
+              "combinedReferenceUnits": [
+                "09:007:00:030:0002",
+                "09:007:00:030:0005"
+              ]
+            },
+            {
+              "townCode": "09007040",
+              "town": "东引乡",
+              "sourceUnits": 1,
+              "individualVillages": 0,
+              "combinedUnits": 1,
+              "unresolvedUnits": 0,
+              "referenceMatched": 0,
+              "officialVillageCodeMissing": 1,
+              "explicitStationMappings": 0,
+              "candidateVoteCells": 1,
+              "expectedVillageCount": null,
+              "exactBoundaryCount": 0,
+              "independentVerification": "pending",
+              "crossYearComparability": "unverified",
+              "combinedReferenceUnits": [
+                "09:007:00:040:0002"
+              ]
+            }
+          ]
         }
       ],
       "issues": [
@@ -545091,9 +546913,221 @@
             "reference_geometry_match"
           ],
           "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "台东县",
+          "town": "达仁乡",
+          "unitId": "10:014:00:150:0003",
+          "name": "新化村",
+          "sourceCode": "100141500003",
+          "unitType": "village",
+          "fields": [
+            "reference_geometry_match"
+          ],
+          "reason": "reference matching absent or ambiguous"
+        },
+        {
+          "county": "连江县",
+          "town": "南竿乡",
+          "unitId": "09:007:00:010:0003",
+          "name": "福沃村、复兴村",
+          "sourceCode": null,
+          "unitType": "combined",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "连江县",
+          "town": "南竿乡",
+          "unitId": "09:007:00:010:0003",
+          "name": "福沃村、复兴村",
+          "sourceCode": null,
+          "unitType": "combined",
+          "fields": [
+            "unsplit_combined_source_unit",
+            "historical_geometry"
+          ],
+          "reason": "original combined statistics preserved without allocation"
+        },
+        {
+          "county": "连江县",
+          "town": "南竿乡",
+          "unitId": "09:007:00:010:0004",
+          "name": "清水村、珠螺村",
+          "sourceCode": null,
+          "unitType": "combined",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "连江县",
+          "town": "南竿乡",
+          "unitId": "09:007:00:010:0004",
+          "name": "清水村、珠螺村",
+          "sourceCode": null,
+          "unitType": "combined",
+          "fields": [
+            "unsplit_combined_source_unit",
+            "historical_geometry"
+          ],
+          "reason": "original combined statistics preserved without allocation"
+        },
+        {
+          "county": "连江县",
+          "town": "南竿乡",
+          "unitId": "09:007:00:010:0007",
+          "name": "马祖村、津沙村、四维村、仁爱村",
+          "sourceCode": null,
+          "unitType": "combined",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "连江县",
+          "town": "南竿乡",
+          "unitId": "09:007:00:010:0007",
+          "name": "马祖村、津沙村、四维村、仁爱村",
+          "sourceCode": null,
+          "unitType": "combined",
+          "fields": [
+            "unsplit_combined_source_unit",
+            "historical_geometry"
+          ],
+          "reason": "original combined statistics preserved without allocation"
+        },
+        {
+          "county": "连江县",
+          "town": "北竿乡",
+          "unitId": "09:007:00:020:0002",
+          "name": "后沃村、桥仔村、塘岐村",
+          "sourceCode": null,
+          "unitType": "combined",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "连江县",
+          "town": "北竿乡",
+          "unitId": "09:007:00:020:0002",
+          "name": "后沃村、桥仔村、塘岐村",
+          "sourceCode": null,
+          "unitType": "combined",
+          "fields": [
+            "unsplit_combined_source_unit",
+            "historical_geometry"
+          ],
+          "reason": "original combined statistics preserved without allocation"
+        },
+        {
+          "county": "连江县",
+          "town": "北竿乡",
+          "unitId": "09:007:00:020:0005",
+          "name": "坂里村、白沙村、芹壁村",
+          "sourceCode": null,
+          "unitType": "combined",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "连江县",
+          "town": "北竿乡",
+          "unitId": "09:007:00:020:0005",
+          "name": "坂里村、白沙村、芹壁村",
+          "sourceCode": null,
+          "unitType": "combined",
+          "fields": [
+            "unsplit_combined_source_unit",
+            "historical_geometry"
+          ],
+          "reason": "original combined statistics preserved without allocation"
+        },
+        {
+          "county": "连江县",
+          "town": "莒光乡",
+          "unitId": "09:007:00:030:0002",
+          "name": "田沃村、西坵村、青帆村",
+          "sourceCode": null,
+          "unitType": "combined",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "连江县",
+          "town": "莒光乡",
+          "unitId": "09:007:00:030:0002",
+          "name": "田沃村、西坵村、青帆村",
+          "sourceCode": null,
+          "unitType": "combined",
+          "fields": [
+            "unsplit_combined_source_unit",
+            "historical_geometry"
+          ],
+          "reason": "original combined statistics preserved without allocation"
+        },
+        {
+          "county": "连江县",
+          "town": "莒光乡",
+          "unitId": "09:007:00:030:0005",
+          "name": "大坪村、福正村",
+          "sourceCode": null,
+          "unitType": "combined",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "连江县",
+          "town": "莒光乡",
+          "unitId": "09:007:00:030:0005",
+          "name": "大坪村、福正村",
+          "sourceCode": null,
+          "unitType": "combined",
+          "fields": [
+            "unsplit_combined_source_unit",
+            "historical_geometry"
+          ],
+          "reason": "original combined statistics preserved without allocation"
+        },
+        {
+          "county": "连江县",
+          "town": "东引乡",
+          "unitId": "09:007:00:040:0002",
+          "name": "乐华村、中柳村",
+          "sourceCode": null,
+          "unitType": "combined",
+          "fields": [
+            "official_village_code"
+          ],
+          "reason": "original table has explicit village names but no official village code; not inferred from names or reference geometry"
+        },
+        {
+          "county": "连江县",
+          "town": "东引乡",
+          "unitId": "09:007:00:040:0002",
+          "name": "乐华村、中柳村",
+          "sourceCode": null,
+          "unitType": "combined",
+          "fields": [
+            "unsplit_combined_source_unit",
+            "historical_geometry"
+          ],
+          "reason": "original combined statistics preserved without allocation"
         }
       ],
-      "referenceMatchRate": 0.9892543145555194,
+      "referenceMatchRate": 0.9869848156182213,
       "boundaryCompleteness": null,
       "dataCompleteness": null,
       "independentStatus": "source_and_parent_reconciled; independent review pending"
@@ -562937,9 +564971,9 @@
   "summary": {
     "regular": {
       "na": 355,
-      "missing": 909,
-      "partial_verified": 371,
-      "partial": 193,
+      "missing": 903,
+      "partial_verified": 379,
+      "partial": 195,
       "unknown": 9
     },
     "byElection": {
@@ -562951,15 +564985,15 @@
     "byElectionCombinedVillageUnits": 11,
     "byElectionCombinedVillageVoteCells": 38,
     "byElectionCombinedVillageStatisticsFields": 44,
-    "parentChecks": 102379,
+    "parentChecks": 102855,
     "mappedStations": 200328,
-    "referenceMatches": 190981,
-    "combinedReferences": 212,
-    "officialCodesMissing": 28985,
-    "combined": 972,
+    "referenceMatches": 192127,
+    "combinedReferences": 236,
+    "officialCodesMissing": 29001,
+    "combined": 988,
     "unresolved": 1717,
     "noticeStations": 233,
-    "storedScopes": 562,
+    "storedScopes": 572,
     "errors": 0,
     "council2026PrecinctVoteCells": 254834,
     "council2026PrecinctStationRows": 43040,
