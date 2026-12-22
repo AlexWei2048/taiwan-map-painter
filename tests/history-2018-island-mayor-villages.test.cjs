@@ -12,7 +12,7 @@ test('2018 island mayor villages preserve original subtotals and reconcile to co
   assert.deepEqual(R.reconcile(s),{checks,issues:[]});
   const summary=C.summary(s.units.map(u=>C.result(u,s.candidates)));
   assert.deepEqual(['registered_voters','ballots_cast','valid_votes','invalid_votes'].map(k=>summary[k]),targets);
-  assert.equal(C.shardGeometrySelection(registry,s).status,'boundary_pending');
+  assert.equal(C.shardGeometrySelection(registry,s).status, code==='10016'?'boundary_pending':'historical_reference');
   assert.ok(s.units.every(u=>u.boundaryStatus==='missing'&&u.comparability==='unverified'));
  }
 });

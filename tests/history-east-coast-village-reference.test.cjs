@@ -23,7 +23,7 @@ test('two dated packages bind only ten published legislative shards and preserve
  const read=p=>JSON.parse(bytes(p));
  const sha256=b=>crypto.createHash('sha256').update(b).digest('hex');
  const m=read('assets/village-elections/manifest.json'),registry=read('assets/village-geography.json');
- const v=registry.versions.filter(k=>k.electionScope);a.equal(v.length,10);
+ const v=registry.versions.filter(k=>k.electionScope);a.equal(v.length,11);
  for(const t of v){
   const hashes=Object.entries(t.countyFiles).sort().map(([code,f])=>{const h=sha256(bytes(f));a.equal(h,t.renderSHA256ByCounty[code]);return h});
   a.equal(sha256(hashes.join('')),t.sha256);a.equal(t.exactElectionDayBoundary,false);

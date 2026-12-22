@@ -10,6 +10,6 @@ for(const [code,name,count,ballots,towns,totals,stats] of [["10009","云林县",
  const t=C.summary(s.units.map(u=>C.result(u,s.candidates)));
  A.deepEqual(['registered_voters','ballots_cast','valid_votes','invalid_votes'].map(k=>t[k]),stats);
  A.deepEqual(s.units.reduce((a,u)=>a.map((v,i)=>v+u.votes[i][1]),Array(ballots).fill(0)),totals);
- A.equal(C.shardGeometrySelection(G,s).status,'boundary_pending');
+ A.equal(C.shardGeometrySelection(G,s).status, 'historical_reference');
  A.ok(s.units.every(u=>u.boundaryStatus==='missing'&&u.comparability==='unverified'));
 });

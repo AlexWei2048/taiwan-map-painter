@@ -1,0 +1,30 @@
+import {test,before,after} from 'node:test';
+import assert from 'node:assert/strict';
+import {readFile} from 'node:fs/promises';
+import {chromium} from 'playwright';
+const base=process.env.MAP_TEST_URL||'http://127.0.0.1:8881/';
+const proof=JSON.parse(await readFile('reports/research-handoffs/20261222-2018-mayor-reference-corroboration/map18-proof.json'));
+const dataset=JSON.parse(await readFile('assets/village-elections/manifest.json')).datasets.find(v=>v.id==='2018-mayor-regional');
+let browser;
+before(async()=>{browser=await chromium.launch({headless:true,executablePath:process.env.CHROMIUM_EXECUTABLE_PATH});});
+after(()=>browser?.close());
+for(const c of dataset.counties.filter(x=>proof.counties[x.code]))test('2018 mayor corroborated map and retained vote records '+c.name,{timeout:60000},async t=>{
+ const p=await browser.newPage({viewport:{width:1120,height:840}});t.after(()=>p.close());
+ const errors=[];p.on('pageerror',e=>errors.push(e.message));
+ await p.goto(base+'#/history/mayor/2018/'+encodeURIComponent(c.name)+'?level=village');
+ await p.locator('#villageResultsSection').waitFor();
+ const observed=await p.evaluate(code=>{
+  const s=HistoryVillages.getData(),g=s.geometryByCounty.get(code);
+  return {units:s.units.length,counts:[s.matches.size,g.status,g.date,g.exactElectionDayBoundary],matched:[...s.matches.keys()]};
+ },c.code);
+ const scope=proof.counties[c.code];
+ assert.equal(observed.units,scope.total);
+ assert.deepEqual(observed.counts,[Object.keys(scope.matches).length,'historical_reference','2018-11-30',false]);
+ assert.deepEqual(observed.matched.sort(),Object.keys(scope.matches).sort());
+ assert.equal(await p.locator('#villageMap path[data-unit]').count(),observed.matched.length);
+ const feature=p.locator('#villageMap path[data-unit]').first();await feature.focus();await p.keyboard.press('Enter');
+ assert.ok((await p.locator('#villageDetail').textContent()).trim());
+ await p.click('#villageView-results');
+ assert.ok(await p.locator('#villageResultsSection tbody tr').count()>0);
+ assert.deepEqual(errors,[]);
+});

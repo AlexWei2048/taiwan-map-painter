@@ -493,8 +493,40 @@ function yilan2018Matches(s,features){
  }
  return out;
 }
+
+const mayor2018Counts=Object.freeze({"09007":[9,1],"09020":[37,37],"10004":[192,192],"10005":[275,275],"10007":[589,586],"10008":[262,260],"10009":[391,375],"10010":[357,356],"10013":[463,461],"10014":[147,146],"10015":[176,175],"10017":[157,157],"10018":[122,120],"63000":[456,454],"65000":[1032,1027],"66000":[625,624],"67000":[649,646]});
+const mayor2018Version='atlas-10711-mayor-corroborated';
+function checkedMayor2018Reference(s){
+ const a=s?.historicalReferenceScope,m=a?.unitCodes;
+ if(s?.year!==2018||s.electionDate!=='2018-11-24'||s.nature!=='regular'||s.office!=='mayor'||s.ballot!=='regional'||s.mapRenderable!==false||
+    a?.version!==mayor2018Version||a.date!=='2018-11-30'||!m||Array.isArray(m)||!Object.hasOwn(mayor2018Counts,s.countyCode))return false;
+ const [rows,n]=mayor2018Counts[s.countyCode],ids=Object.values(m);
+ return s.units?.length===rows&&ids.length===n&&new Set(ids).size===n&&s.units.filter(u=>Object.hasOwn(m,u.id)&&
+     u.countyCode===s.countyCode&&u.county===s.county&&u.unitType==='village'&&/^[0-9]{11}$/.test(m[u.id])&&m[u.id].startsWith(u.townCode)&&
+     (u.sourceCode===m[u.id]||u.sourceCode===m[u.id].slice(0,8)+'0'+m[u.id].slice(8))).length===n;
+}
+function mayor2018Plan(registry,s){
+ const pending={status:'boundary_pending',version:null,date:null,files:[]};
+ if(!checkedMayor2018Reference(s))return pending;
+ const a=s.historicalReferenceScope,v=registry.versions?.find(x=>x.version===a.version&&x.date===a.date&&x.available===true&&x.status==='historical_reference'&&x.exactElectionDayBoundary===false);
+ const f='assets/village-history/2018-11-30/'+s.countyCode+'.json';
+ const hash=v?.renderSHA256ByCounty?.[s.countyCode];
+ if(!v||v.sha256!=='a27100b081a79d4dbc29bfb246043dff0741b765d4e2fb0a2032f64971aee2eb'||v.countyFiles?.[s.countyCode]!==f||!/^[a-f0-9]{64}$/.test(hash||''))return pending;
+ return {status:v.status,version:v.version,date:v.date,displayDate:v.displayDate,files:[f],source:v.source,sha256:hash,attribution:v.attribution,exactElectionDayBoundary:false};
+}
+function mayor2018Matches(s,features){
+ const out=new Map();if(!checkedMayor2018Reference(s))return out;
+ const byId=new Map();
+ for(const f of features)byId.set(f.id,byId.has(f.id)?null:f);
+ for(const u of s.units){
+  const x=byId.get(s.historicalReferenceScope.unitCodes[u.id]);
+  if(x&&u.unitType==='village'&&x.county===s.county&&x.townId===u.townCode&&x.nameOfficial===u.nameOfficial&&typeof x.d==='string'&&x.d)out.set(u.id,x);
+ }
+ return out;
+}
+
 function shardGeometrySelection(registry,s){
- if(s?.historicalReferenceScope)return s.year===2016?party2016Plan(registry,s):s.year===2018?yilan2018Plan(registry,s):s.year===2022?council2022FirstPlan(registry,s):central2020Plan(registry,s);
+ if(s?.historicalReferenceScope)return s.year===2016?party2016Plan(registry,s):s.year===2018?(s.countyCode==='10002'?yilan2018Plan(registry,s):mayor2018Plan(registry,s)):s.year===2022?council2022FirstPlan(registry,s):central2020Plan(registry,s);
  const scope=datedReferenceScope(s);
  if(!scope)return geometrySelection(registry,s.electionDate,s.countyCode,s,s.mapRenderable===false);
  const v=registry.reference,p=s.scopedReference, parts=v?.countyParts?.[s.countyCode];
@@ -542,7 +574,7 @@ const canonicalCouncilReferenceAdds=Object.freeze({"10002-plains":{"2026-11-28:c
 // Both villages are documented in the same final vote and station-scope originals; map reference only.
 const taitungVillageScopeAdds=Object.freeze({"10014-plains":{"2026-11-28:council:10014:08:卑南鄉:美農村":["10014040007","美农村"],"2026-11-28:council:10014:11:東河鄉:北源村":["10014070001","北源村"]},"10014-mountain":{"2026-11-28:council:10014:12:卑南鄉:美農村":["10014040007","美农村"],"2026-11-28:council:10014:12:東河鄉:北源村":["10014070001","北源村"]}});
 function shardReferenceMatches(s,features){
- if(s?.historicalReferenceScope)return s.year===2016?party2016Matches(s,features):s.year===2018?yilan2018Matches(s,features):s.year===2022?council2022FirstMatches(s,features):central2020Matches(s,features);
+ if(s?.historicalReferenceScope)return s.year===2016?party2016Matches(s,features):s.year===2018?(s.countyCode==='10002'?yilan2018Matches(s,features):mayor2018Matches(s,features)):s.year===2022?council2022FirstMatches(s,features):central2020Matches(s,features);
  features=usableVillageFeatures(s,features);
  const scope=datedReferenceScope(s);
  if(!scope)return referenceMatches(datedDisplayUnits(s,features),features);

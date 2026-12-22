@@ -10,6 +10,6 @@ test('2018 New Taipei county mayor keeps all 1032 original village returns and n
  assert.equal(new Set(s.units.map(x=>x.sourceCode)).size,1032);
  assert.deepEqual(s.units.reduce((a,x)=>a.map((v,i)=>v+x.votes[i][1]),[0,0]),[873692,1165130]);
  assert.deepEqual(['registered_voters','ballots_cast','valid_votes','invalid_votes'].map(k=>s.units.reduce((n,u)=>n+u.statistics[k],0)),[3264128,2089127,2038822,50305]);
- assert.equal(C.shardGeometrySelection(g,s).status,'boundary_pending');
+ assert.equal(C.shardGeometrySelection(g,s).status, 'historical_reference');
  assert.ok(s.units.every(x=>x.unitType==='village'&&x.boundaryStatus==='missing'&&x.comparability==='unverified'));
 });

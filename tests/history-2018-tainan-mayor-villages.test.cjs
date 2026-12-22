@@ -8,5 +8,5 @@ test('2018 Tainan official mayor village tables retain 649 scopes without assign
  A.deepEqual(R.reconcile(f),{checks:380,issues:[]});A.equal(new Set(f.units.map(u=>u.sourceCode)).size,649);
  A.deepEqual(f.units.reduce((a,u)=>a.map((v,i)=>v+u.votes[i][1]),[0,0,0,0,0,0]),[367518,312874,84153,45168,117179,39778]);
  A.deepEqual(['registered_voters','ballots_cast','valid_votes','invalid_votes'].map(k=>f.units.reduce((n,u)=>n+u.statistics[k],0)),[1546862,990204,966670,23534]);
- A.equal(C.shardGeometrySelection(G,f).status,'boundary_pending');
+ A.equal(C.shardGeometrySelection(G,f).status, 'historical_reference');
 });

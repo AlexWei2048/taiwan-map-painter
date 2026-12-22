@@ -2485,6 +2485,66 @@
       "license": "https://data.gov.tw/license",
       "exactElectionDayBoundary": false,
       "corroboration": "reports/research-handoffs/20261222-2018-yilan-village-reference/proof.json"
+    },
+    {
+      "version": "atlas-10711-mayor-corroborated",
+      "date": "2018-11-30",
+      "datePrecision": "day",
+      "displayDate": "2018-11-30（历史参考；当期异动清单未涉及纳入地区）",
+      "available": true,
+      "status": "historical_reference",
+      "electionScope": {
+        "2018-11-24": {
+          "mayor": [
+            "regional"
+          ]
+        }
+      },
+      "countyFiles": {
+        "09007": "assets/village-history/2018-11-30/09007.json",
+        "09020": "assets/village-history/2018-11-30/09020.json",
+        "10004": "assets/village-history/2018-11-30/10004.json",
+        "10005": "assets/village-history/2018-11-30/10005.json",
+        "10007": "assets/village-history/2018-11-30/10007.json",
+        "10008": "assets/village-history/2018-11-30/10008.json",
+        "10009": "assets/village-history/2018-11-30/10009.json",
+        "10010": "assets/village-history/2018-11-30/10010.json",
+        "10013": "assets/village-history/2018-11-30/10013.json",
+        "10014": "assets/village-history/2018-11-30/10014.json",
+        "10015": "assets/village-history/2018-11-30/10015.json",
+        "10017": "assets/village-history/2018-11-30/10017.json",
+        "10018": "assets/village-history/2018-11-30/10018.json",
+        "63000": "assets/village-history/2018-11-30/63000.json",
+        "65000": "assets/village-history/2018-11-30/65000.json",
+        "66000": "assets/village-history/2018-11-30/66000.json",
+        "67000": "assets/village-history/2018-11-30/67000.json"
+      },
+      "sha256": "a27100b081a79d4dbc29bfb246043dff0741b765d4e2fb0a2032f64971aee2eb",
+      "sha256Basis": "sha256(concatenated lowercase SHA-256 of render files sorted by county code)",
+      "renderSHA256ByCounty": {
+        "09007": "c53619d3d2ed84f74a4ac0d490877d30ddb51677d81e644c765ef32c42f322aa",
+        "09020": "45938fc43629d8127e35e98ad85e06b70cfe6e5e93a9511b248a638042440c30",
+        "10004": "74bbd2536723e5b7b2d9b312a8617fadc535465932e9d315953a23d4deeaef6b",
+        "10005": "9609879374c238b855e3901268d54df95d532677eac698288275a318d5b11283",
+        "10007": "c1d3f724e6d76ab48bcbfdfd471d68db023ff209e4bd10e1d995814604c40347",
+        "10008": "3e81cf9b27c5d4897ca7ab69ded18676e213b295e3e847f949cea0b5557be67c",
+        "10009": "3307cd788e20328ec5a34cdea86cf85f20470b6b342e18eae57d31083395e5b2",
+        "10010": "37981e9e2539fa247d6f5ff60ae51e6db5fd93dcd2228f84038d5bba9ea1bf51",
+        "10013": "95bd16883ad6a71c3f2adb48da4300f1aa044612eb0c52537678d833c01529f8",
+        "10014": "31254d4098c3759637433b9c5f7d8f39c2f5a421f9c583d066c90a653db68fa6",
+        "10015": "7c76c0540c3c9cdaa4640c384b5c1801736faf85f022ff5092f7c94717592ff3",
+        "10017": "d0f3e05bb364538c98b7411fa633af3b88b513d6174ac1aa14037a7e11ce02c9",
+        "10018": "7ef2bdb62416ddb6ec19bb8285551f7efe5788f98c1fec10a7ef85fbc98796ea",
+        "63000": "893505d5b74301eca3473be3b7183d1224aa72ff67479ded57702af0f6cb6d7a",
+        "65000": "f5a91e0b33feff3a3185cd1d650af20cfa35c8eca58e7fc7dd8a6593da4bb199",
+        "66000": "efb3639837273aa5d50f6938e377ae06250b737d6eba5d84613b20de5af072ba",
+        "67000": "54ef16701f638323243502e5174c871e659c5cbb37be07c6ff2225e6c7256c13"
+      },
+      "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/107",
+      "attribution": "内政部／国土测绘中心历史村里资料，Kaz9487/tw-election-atlas 简化转制，政府资料开放授权条款第1版",
+      "license": "https://data.gov.tw/license",
+      "exactElectionDayBoundary": false,
+      "corroboration": "reports/research-handoffs/20261222-2018-mayor-reference-corroboration/map18-proof.json"
     }
   ],
   "relations": [],

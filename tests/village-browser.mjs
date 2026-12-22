@@ -1066,15 +1066,15 @@ test('Official precision repair works on the 2024 result map and current canvas'
  const canvas=p.locator('#regions path[data-region="63000120038"]');await canvas.waitFor();
  assert.match(await canvas.getAttribute('d'),/\d+\.\d{4,5}/);
 });
-test('Village 2018 island mayor results show verified tables without an unverified map',{timeout:90000},async t=>{
+test('Village 2018 island mayor results show verified tables with only corroborated shapes',{timeout:90000},async t=>{
  const p=await page(t,route('mayor',2018,'澎湖县'));
  for(const [county,code,count,votes] of [['澎湖县','10016',96,672],['金门县','09020',37,222]]){
   if(county==='金门县')await p.selectOption('#historyCounty',county);
   await p.waitForFunction((code)=>HistoryVillages.getData()?.shards[0]?.countyCode===code,code);
-  assert.deepEqual(await p.evaluate(()=>{const d=HistoryVillages.getData();return [d.units.length,d.units.reduce((n,u)=>n+u.votes.length,0),d.matches.size,d.geometryByCounty.get(d.shards[0].countyCode).status]}),[count,votes,0,'boundary_pending']);
+  assert.deepEqual(await p.evaluate(()=>{const d=HistoryVillages.getData();return [d.units.length,d.units.reduce((n,u)=>n+u.votes.length,0),d.matches.size,d.geometryByCounty.get(d.shards[0].countyCode).status]}),[count,votes,code==='09020'?37:0,code==='09020'?'historical_reference':'boundary_pending']);
   await p.click('#villageView-results');
   assert.ok(await p.locator('#villageResultsSection table tbody tr').count()>0);
-  assert.equal(await p.locator('#villageMap path[data-unit]').count(),0);
+  assert.equal(await p.locator('#villageMap path[data-unit]').count(),code==='09020'?37:0);
  }
 });
 test('Village 2018 Lienchiang mayor shows one village and eight joint returns without splitting',{timeout:90000},async t=>{
@@ -1083,10 +1083,10 @@ test('Village 2018 Lienchiang mayor shows one village and eight joint returns wi
  assert.deepEqual(await p.evaluate(()=>{
   const d=HistoryVillages.getData();
   return [d.units.length,d.units.filter(u=>u.unitType==='village').length,d.units.filter(u=>u.unitType==='combined').length,d.matches.size,d.geometryByCounty.get('09007').status];
- }),[9,1,8,0,'boundary_pending']);
+ }),[9,1,8,1,'historical_reference']);
  await p.click('#villageView-results');
  assert.ok(await p.locator('#villageResultsSection table tbody tr').count()>0);
- assert.equal(await p.locator('#villageMap path[data-unit]').count(),0);
+ assert.equal(await p.locator('#villageMap path[data-unit]').count(),1);
 });
 test('Village 2018 Hsinchu county mayor shows direct returns without certifying a later boundary',{timeout:90000},async t=>{
  const p=await page(t,route('mayor',2018,'新竹县'));
@@ -1094,10 +1094,10 @@ test('Village 2018 Hsinchu county mayor shows direct returns without certifying 
  assert.deepEqual(await p.evaluate(()=>{
   const d=HistoryVillages.getData();
   return [d.units.length,d.units.reduce((n,u)=>n+u.votes.length,0),d.matches.size,d.geometryByCounty.get('10004').status];
- }),[192,768,0,'boundary_pending']);
+ }),[192,768,192,'historical_reference']);
  await p.click('#villageView-results');
  assert.ok(await p.locator('#villageResultsSection table tbody tr').count()>0);
- assert.equal(await p.locator('#villageMap path[data-unit]').count(),0);
+ assert.equal(await p.locator('#villageMap path[data-unit]').count(),192);
 });
 test('Village 2018 Yilan county mayor displays original returns and the corroborated dated reference, not a legal boundary',{timeout:90000},async t=>{
  const p=await page(t,route('mayor',2018,'宜兰县'));
@@ -1117,12 +1117,12 @@ test('Village 2018 Pingtung county mayor displays original returns without subst
  assert.deepEqual(await p.evaluate(()=>{
   const d=HistoryVillages.getData();
   return [d.units.length,d.units.reduce((n,u)=>n+u.votes.length,0),d.matches.size,d.geometryByCounty.get('10013').status];
- }),[463,1389,0,'boundary_pending']);
+ }),[463,1389,461,'historical_reference']);
  await p.click('#villageView-results');
  assert.ok(await p.locator('#villageResultsSection table tbody tr').count()>0);
  assert.match(await p.locator('#villageResultsSection .village-result-list .village-actions').innerText(),/463 个统计单元 · 1,?389 条记录/);
  assert.equal(await p.locator('#villageNextPage').isEnabled(),true);
- assert.equal(await p.locator('#villageMap path[data-unit]').count(),0);
+ assert.equal(await p.locator('#villageMap path[data-unit]').count(),461);
 });
 test('Village 2018 New Taipei mayor displays original returns without substituting an older map',{timeout:90000},async t=>{
  const p=await page(t,route('mayor',2018,'新北市'));
@@ -1130,12 +1130,12 @@ test('Village 2018 New Taipei mayor displays original returns without substituti
  assert.deepEqual(await p.evaluate(()=>{
   const d=HistoryVillages.getData();
   return [d.units.length,d.units.reduce((n,u)=>n+u.votes.length,0),d.matches.size,d.geometryByCounty.get('65000').status];
- }),[1032,2064,0,'boundary_pending']);
+ }),[1032,2064,1027,'historical_reference']);
  await p.click('#villageView-results');
  assert.ok(await p.locator('#villageResultsSection table tbody tr').count()>0);
  assert.match(await p.locator('#villageResultsSection .village-result-list .village-actions').innerText(),/1,?032 个统计单元 · 2,?064 条记录/);
  assert.equal(await p.locator('#villageNextPage').isEnabled(),true);
- assert.equal(await p.locator('#villageMap path[data-unit]').count(),0);
+ assert.equal(await p.locator('#villageMap path[data-unit]').count(),1027);
 });
 
 for(const [county,code,units,votes] of [['台北市','63000',456,2280],['花莲县','10015',176,528]]){
@@ -1143,12 +1143,12 @@ for(const [county,code,units,votes] of [['台北市','63000',456,2280],['花莲�
   const p=await page(t,route('mayor',2018,county));
   await p.waitForFunction(c=>HistoryVillages.getData()?.shards[0]?.countyCode===c,code);
   const got=await p.evaluate(c=>{const d=HistoryVillages.getData();return [d.units.length,d.units.reduce((n,x)=>n+x.votes.length,0),d.matches.size,d.geometryByCounty.get(c).status]},code);
-  assert.deepEqual(got,[units,votes,0,'boundary_pending']);
+  assert.deepEqual(got,[units,votes,code==='63000'?454:175,'historical_reference']);
   await p.click('#villageView-results');
   assert.ok(await p.locator('#villageResultsSection tbody tr').count()>0);
   assert.equal(await p.locator('#villageCertifiedRecount').count(),code==='63000'?1:0);
   if(code==='63000')assert.match(await p.locator('#villageCertifiedRecount').innerText(),/验票后结果/);
-  assert.equal(await p.locator('#villageMap path[data-unit]').count(),0);
+  assert.equal(await p.locator('#villageMap path[data-unit]').count(),code==='63000'?454:175);
  });
 }
 test('Village 2022 township restored glyph labels color all 13 exact dated villages',{timeout:120000},async t=>{

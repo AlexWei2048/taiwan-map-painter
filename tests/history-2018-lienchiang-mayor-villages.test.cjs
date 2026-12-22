@@ -20,5 +20,5 @@ test('2018 Lienchiang one village and eight joint reporting units reconcile with
  ]);
  assert.ok(s.units.slice(1).every(u=>u.sourceCode==null && u.boundaryStatus==='missing'));
  assert.equal(s.units[0].sourceCode,'090070100001');
- assert.equal(C.shardGeometrySelection(g,s).status,'boundary_pending');
+ assert.equal(C.shardGeometrySelection(g,s).status, 'historical_reference');
 });
