@@ -754,6 +754,31 @@ function threeCounty2018LocalMatches(s,features){
  return out;
 }
 
+const mountainChief2018Reference=Object.freeze({"65000":{"rows":{"65:000:00:290:0001":["烏來里","65000290","2018-township:新北市:mountain:乌来区","65000290001"],"65:000:00:290:0002":["忠治里","65000290","2018-township:新北市:mountain:乌来区","65000290002"],"65:000:00:290:0003":["福山里","65000290","2018-township:新北市:mountain:乌来区","65000290003"],"65:000:00:290:0004":["信賢里","65000290","2018-township:新北市:mountain:乌来区","65000290004"],"65:000:00:290:0005":["孝義里","65000290","2018-township:新北市:mountain:乌来区","65000290005"]},"file":"assets/village-history/2018-11-30/65000.json","hash":"f5a91e0b33feff3a3185cd1d650af20cfa35c8eca58e7fc7dd8a6593da4bb199"},"68000":{"rows":{"68:000:00:130:0001":["三民里","68000130","2018-township:桃园市:mountain:复兴区","68000130001"],"68:000:00:130:0002":["澤仁里","68000130","2018-township:桃园市:mountain:复兴区","68000130002"],"68:000:00:130:0003":["義盛里","68000130","2018-township:桃园市:mountain:复兴区","68000130003"],"68:000:00:130:0004":["霞雲里","68000130","2018-township:桃园市:mountain:复兴区","68000130004"],"68:000:00:130:0005":["長興里","68000130","2018-township:桃园市:mountain:复兴区","68000130005"],"68:000:00:130:0006":["三光里","68000130","2018-township:桃园市:mountain:复兴区","68000130006"],"68:000:00:130:0007":["奎輝里","68000130","2018-township:桃园市:mountain:复兴区","68000130007"],"68:000:00:130:0008":["華陵里","68000130","2018-township:桃园市:mountain:复兴区","68000130008"],"68:000:00:130:0009":["羅浮里","68000130","2018-township:桃园市:mountain:复兴区","68000130009"],"68:000:00:130:0010":["高義里","68000130","2018-township:桃园市:mountain:复兴区","68000130010"]},"file":"assets/village-history/2018-11-30/68000-reference-precision.json","hash":"878975418b5149fdfbdcd4573ca5555f36bd4d46c7d5cb9397ba455cddae77a8"},"66000":{"rows":{"66:000:00:290:0001":["南勢里","66000290","2018-township:台中市:mountain:和平区","66000290001"],"66:000:00:290:0002":["天輪里","66000290","2018-township:台中市:mountain:和平区","66000290002"],"66:000:00:290:0003":["博愛里","66000290","2018-township:台中市:mountain:和平区","66000290003"],"66:000:00:290:0004":["中坑里","66000290","2018-township:台中市:mountain:和平区","66000290004"],"66:000:00:290:0005":["自由里","66000290","2018-township:台中市:mountain:和平区","66000290005"],"66:000:00:290:0006":["達觀里","66000290","2018-township:台中市:mountain:和平区","66000290006"],"66:000:00:290:0007":["梨山里","66000290","2018-township:台中市:mountain:和平区","66000290007"],"66:000:00:290:0008":["平等里","66000290","2018-township:台中市:mountain:和平区","66000290008"]},"file":"assets/village-history/2018-11-30/66000-reference-precision.json","hash":"fbe1fdbb1ba85ec4942c8a46cfb8a0b2bc694fff9d1e22fce271439e12ff1007"},"64000":{"rows":{"64:000:00:360:0001":["茂林里","64000360","2018-township:高雄市:mountain:茂林区","64000360001"],"64:000:00:360:0002":["萬山里","64000360","2018-township:高雄市:mountain:茂林区","64000360002"],"64:000:00:360:0003":["多納里","64000360","2018-township:高雄市:mountain:茂林区","64000360003"],"64:000:00:370:0001":["桃源里","64000370","2018-township:高雄市:mountain:桃源区","64000370001"],"64:000:00:370:0002":["寶山里","64000370","2018-township:高雄市:mountain:桃源区","64000370002"],"64:000:00:370:0003":["建山里","64000370","2018-township:高雄市:mountain:桃源区","64000370003"],"64:000:00:370:0004":["高中里","64000370","2018-township:高雄市:mountain:桃源区","64000370004"],"64:000:00:370:0005":["勤和里","64000370","2018-township:高雄市:mountain:桃源区","64000370005"],"64:000:00:370:0006":["復興里","64000370","2018-township:高雄市:mountain:桃源区","64000370006"],"64:000:00:370:0007":["拉芙蘭里","64000370","2018-township:高雄市:mountain:桃源区","64000370007"],"64:000:00:370:0008":["梅山里","64000370","2018-township:高雄市:mountain:桃源区","64000370008"],"64:000:00:380:0001":["達卡努瓦里","64000380","2018-township:高雄市:mountain:那玛夏区","64000380001"],"64:000:00:380:0002":["瑪雅里","64000380","2018-township:高雄市:mountain:那玛夏区","64000380002"],"64:000:00:380:0003":["南沙魯里","64000380","2018-township:高雄市:mountain:那玛夏区","64000380003"]},"file":"assets/village-history/2018-11-30/64000-reference-precision.json","hash":"1b041256a0bf19008756b4788bb0535dacd2c7c5752f6650ab5ce234da304056"}});
+
+function checkedMountainChief2018Reference(s){
+ const a=s?.historicalReferenceScope,m=a?.unitCodes,c=mountainChief2018Reference[s?.countyCode];
+ if(!c||s.year!==2018||s.electionDate!=='2018-11-24'||s.nature!=='regular'||s.office!=='township'||s.ballot!=='mountain'||s.mapRenderable!==false||a?.version!=='atlas-10711-mountain-chief-corroborated'||a.date!=='2018-11-30'||!m||Array.isArray(m))return false;
+ const n=Object.keys(c.rows).length;
+ return s.units?.length===n&&new Set(s.units.map(u=>u.id)).size===n&&Object.keys(m).length===n&&new Set(Object.values(m)).size===n&&s.units.every(u=>{
+  const r=c.rows[u.id];
+  return r&&u.unitType==='village'&&u.countyCode===s.countyCode&&u.county===s.county&&u.nameOfficial===r[0]&&u.townCode===r[1]&&u.contestId===r[2]&&m[u.id]===r[3]&&u.sourceCode?.slice(0,8)+u.sourceCode?.slice(-3)===r[3]&&u.votes.every(([id])=>id.startsWith(r[2]+':'));
+ });
+}
+function mountainChief2018Plan(registry,s){
+ const pending={status:'boundary_pending',version:null,date:null,files:[]};
+ if(!checkedMountainChief2018Reference(s))return pending;
+ const c=mountainChief2018Reference[s.countyCode],a=s.historicalReferenceScope,v=registry.versions?.find(x=>x.version===a.version&&x.date===a.date&&x.available===true&&x.status==='historical_reference'&&x.exactElectionDayBoundary===false);
+ if(!v||v.countyFiles?.[s.countyCode]!==c.file||v.sha256!=='4de6058ac11ea01a4db2bcbdf3bef1e3d69cde3ac219a605f55bed4ada8d3ae1'||v.renderSHA256ByCounty?.[s.countyCode]!==c.hash)return pending;
+ return {status:'historical_reference',version:v.version,date:v.date,displayDate:v.displayDate,files:[c.file],source:v.source,sha256:c.hash,attribution:v.attribution,exactElectionDayBoundary:false};
+}
+function mountainChief2018Matches(s,features){
+ const out=new Map();if(!checkedMountainChief2018Reference(s))return out;
+ const byId=new Map();for(const f of features)byId.set(f.id,byId.has(f.id)?null:f);
+ for(const u of s.units){const x=byId.get(s.historicalReferenceScope.unitCodes[u.id]);if(x&&x.county===s.county&&x.townId===u.townCode&&x.nameOfficial===u.nameOfficial&&x.d)out.set(u.id,x);}
+ return out;
+}
+
 const finalFour2018References=Object.freeze({"10014":{"county":"台东县","rows":147,"n":146,"held":["100141500003"],"file":"assets/village-history/2018-11-30/10014.json","hash":"31254d4098c3759637433b9c5f7d8f39c2f5a421f9c583d066c90a653db68fa6"},"10017":{"county":"基隆市","rows":157,"n":157,"held":[],"file":"assets/village-history/2018-11-30/10017.json","hash":"d0f3e05bb364538c98b7411fa633af3b88b513d6174ac1aa14037a7e11ce02c9"},"10018":{"county":"新竹市","rows":122,"n":122,"held":[],"file":"assets/village-history/2018-11-30/10018-reference-precision.json","hash":"82b0820b66e578be09ea224c763dcca12313b92ef4cc3d9cd1936a194a404413"},"09007":{"county":"连江县","rows":9,"n":1,"held":[],"file":"assets/village-history/2018-11-30/09007-group-reference.json","hash":"202104558f4105aba8fc871a64f6e535f85b72dab9bb4b1c8d3d0e3ee52df3e4"}});
 const matsu2018Groups=Object.freeze({"福沃村、復興村":["09007010",["09007010003","09007010002"]],"清水村、珠螺村":["09007010",["09007010004","09007010008"]],"馬祖村、津沙村、四維村、仁愛村":["09007010",["09007010007","09007010006","09007010009","09007010005"]],"后沃村、橋仔村、塘岐村":["09007020",["09007020002","09007020003","09007020001"]],"坂里村、白沙村、芹壁村":["09007020",["09007020005","09007020006","09007020004"]],"田沃村、西坵村、青帆村":["09007030",["09007030002","09007030003","09007030001"]],"大坪村、福正村":["09007030",["09007030005","09007030004"]],"樂華村、中柳村":["09007040",["09007040002","09007040001"]]});
 
@@ -927,6 +952,7 @@ function four2018Matches(s,features){
 }
 
 function shardGeometrySelection(registry,s){
+ if(s?.historicalReferenceScope?.version==='atlas-10711-mountain-chief-corroborated')return mountainChief2018Plan(registry,s);
  if(s?.historicalReferenceScope?.version==='atlas-10711-final-four-corroborated')return finalFour2018Plan(registry,s);
  if(s?.historicalReferenceScope?.version==='atlas-10711-three-municipal-corroborated')return threeMunicipal2018Plan(registry,s);
  if(s?.historicalReferenceScope?.version==='atlas-10711-three-county-corroborated')return threeCounty2018LocalPlan(registry,s);
@@ -987,6 +1013,7 @@ const canonicalCouncilReferenceAdds=Object.freeze({"10002-plains":{"2026-11-28:c
 // Both villages are documented in the same final vote and station-scope originals; map reference only.
 const taitungVillageScopeAdds=Object.freeze({"10014-plains":{"2026-11-28:council:10014:08:卑南鄉:美農村":["10014040007","美农村"],"2026-11-28:council:10014:11:東河鄉:北源村":["10014070001","北源村"]},"10014-mountain":{"2026-11-28:council:10014:12:卑南鄉:美農村":["10014040007","美农村"],"2026-11-28:council:10014:12:東河鄉:北源村":["10014070001","北源村"]}});
 function shardReferenceMatches(s,features){
+ if(s?.historicalReferenceScope?.version==='atlas-10711-mountain-chief-corroborated')return mountainChief2018Matches(s,features);
  if(s?.historicalReferenceScope?.version==='atlas-10711-final-four-corroborated')return finalFour2018Matches(s,features);
  if(s?.historicalReferenceScope?.version==='atlas-10711-three-municipal-corroborated')return threeMunicipal2018Matches(s,features);
  if(s?.historicalReferenceScope?.version==='atlas-10711-three-county-corroborated')return threeCounty2018LocalMatches(s,features);

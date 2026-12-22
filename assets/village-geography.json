@@ -3046,6 +3046,40 @@
       "license": "https://data.gov.tw/license",
       "exactElectionDayBoundary": false,
       "corroboration": "reports/research-handoffs/20261222-2018-mayor-reference-corroboration/map18-proof.json"
+    },
+    {
+      "version": "atlas-10711-mountain-chief-corroborated",
+      "date": "2018-11-30",
+      "datePrecision": "day",
+      "displayDate": "2018-11-30（山地少数民族区长历史参考）",
+      "available": true,
+      "status": "historical_reference",
+      "electionScope": {
+        "2018-11-24": {
+          "township": [
+            "mountain"
+          ]
+        }
+      },
+      "countyFiles": {
+        "65000": "assets/village-history/2018-11-30/65000.json",
+        "68000": "assets/village-history/2018-11-30/68000-reference-precision.json",
+        "66000": "assets/village-history/2018-11-30/66000-reference-precision.json",
+        "64000": "assets/village-history/2018-11-30/64000-reference-precision.json"
+      },
+      "sha256": "4de6058ac11ea01a4db2bcbdf3bef1e3d69cde3ac219a605f55bed4ada8d3ae1",
+      "sha256Basis": "sha256(concatenated lowercase SHA-256 of render files sorted by county code)",
+      "renderSHA256ByCounty": {
+        "65000": "f5a91e0b33feff3a3185cd1d650af20cfa35c8eca58e7fc7dd8a6593da4bb199",
+        "68000": "878975418b5149fdfbdcd4573ca5555f36bd4d46c7d5cb9397ba455cddae77a8",
+        "66000": "fbe1fdbb1ba85ec4942c8a46cfb8a0b2bc694fff9d1e22fce271439e12ff1007",
+        "64000": "1b041256a0bf19008756b4788bb0535dacd2c7c5752f6650ab5ce234da304056"
+      },
+      "source": "https://github.com/Kaz9487/tw-election-atlas/tree/a97be58c2256a15334bcc0c9357bba76489f880e/web/public/data/geo/107",
+      "attribution": "内政部／国土测绘中心历史村里资料，Kaz9487/tw-election-atlas 简化转制，政府资料开放授权条款第1版",
+      "license": "https://data.gov.tw/license",
+      "exactElectionDayBoundary": false,
+      "corroboration": "reports/research-handoffs/20261222-2018-mayor-reference-corroboration/map18-proof.json"
     }
   ],
   "relations": [],

@@ -227,6 +227,25 @@ function reconcile(s){
   compareScope(c,s.units,q.county[c],rows.filter(z=>z.level==='county'));
   return {checks,issues};
  }
+
+ if(s.year===2018&&s.electionDate==='2018-11-24'&&s.office==='township'&&s.ballot==='mountain'){
+  const proof=read('reports/research-handoffs/20261222-2018-mountain-chief/scope-index.json',p=>JSON.parse(fs.readFileSync(p)))[s.countyCode];
+  const data=read('assets/history-local-2018.json',p=>JSON.parse(fs.readFileSync(p)));
+  const contests=data.contests.filter(c=>c.election_id==='2018-township'&&c.county_name===s.county&&c.electorate==='mountain');
+  const batches=new Map(contests.map(c=>[c.contest_id,[]]));
+  if(!proof||s.units.length!==Object.keys(proof).length||new Set(s.units.map(u=>u.id)).size!==s.units.length||!contests.length)return {checks,issues:[...issues,{scope:s.county,field:'mountain_chief_2018_scope',state:'conflict'}]};
+  for(const u of s.units){
+   const r=proof[u.id];
+   if(!r||u.unitType!=='village'||u.nameOfficial!==r[0]||u.townCode!==r[1]||u.contestId!==r[2]||!batches.has(u.contestId)){issues.push({scope:u.id,field:'mountain_chief_2018_scope',state:'conflict'});continue;}
+   batches.get(u.contestId).push(u);
+  }
+  for(const contest of contests){
+   const roster=data.candidacies.filter(c=>c.contest_id===contest.contest_id),ids=new Set(roster.map(c=>c.candidacy_id)),group=batches.get(contest.contest_id);
+   if(!roster.length||!group.length||group.some(u=>u.votes.length!==ids.size||u.votes.some(([id])=>!ids.has(id))))issues.push({scope:contest.contest_id,field:'mountain_chief_2018_candidates',state:'conflict'});
+   record(contest.contest_id,group,contest,Object.fromEntries(roster.map(c=>[c.ballot_number,c.votes])));
+  }
+  return {checks,issues};
+ }
  const finalFour2018=['10014','10017','10018','09007'].includes(s.countyCode)&&((s.office==='council'&&(s.ballot==='regional'||s.ballot==='plains'&&s.countyCode!=='09007'||s.ballot==='mountain'&&s.countyCode==='10014'))||s.office==='township'&&s.ballot==='regional'&&['10014','09007'].includes(s.countyCode));
  const threeMunicipal2018=['68000','66000','64000'].includes(s.countyCode)&&s.office==='council'&&['regional','plains','mountain'].includes(s.ballot);
  const threeCounty2018Local=['10007','10005','10008'].includes(s.countyCode)&&((s.office==='council'&&['regional','plains','mountain'].includes(s.ballot)&&!(s.countyCode==='10007'&&s.ballot==='mountain'))||s.office==='township'&&s.ballot==='regional');
