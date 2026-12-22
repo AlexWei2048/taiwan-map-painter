@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "9b93a58f4c82f122c06e61f050d09075cfa138e8",
+  "revision": "28da491caa0c3ef30a40fbe67fa04d012672a22f",
   "scope": "所有县市",
   "before": {
     "partial": 2,
@@ -2726,13 +2726,13 @@
           "total": 20
         },
         {
-          "key": "reserved_seats_list",
-          "label": "旧制名单妇保配额原始席次输入核验",
-          "complete": 0,
-          "total": 4,
+          "key": "reserved_seats_list_original",
+          "auditField": "reserved_seats_list_original",
+          "auditState": "unverified",
           "group": "statistics",
-          "auditField": "reserved_seats_list",
-          "auditState": "unverified"
+          "label": "旧制名单妇保独立配额公告（非法定计算缺失）",
+          "complete": 0,
+          "total": 4
         }
       ],
       "conflicts": [],
