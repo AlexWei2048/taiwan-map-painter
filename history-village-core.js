@@ -1537,7 +1537,58 @@ function earlyCityMayorMatches(s,features){
  for(const u of s.units){const x=byId.get(s.historicalReferenceScope.unitCodes[u.id]);if(u.unitType==='village'&&x&&x.id===u.historicalHouseholdVillageCode&&x.county===s.county&&x.townId===u.townCode&&x.townOfficial===u.townOfficial&&x.nameOfficial===u.nameOfficial&&x.d)out.set(u.id,x);}
  return out;
 }
+// CEC 0999 is one whole-district return, never a village winner.
+function chiayiDistrictReturns(s){
+ if(s?.year!==2020||s.electionDate!=='2020-01-11'||s.office!=='legislative'||!['plains','mountain'].includes(s.ballot)||
+    s.countyCode!=='10020'||s.county!=='嘉义市'||s.mapRenderable!==false||s.units?.length!==2)return false;
+ return ['東區','西區'].every((name,i)=>s.units.some(u=>
+  u.id==='10:020:01:0'+(i+1)+'0:0999'&&u.townCode==='100200'+(i+1)+'0'&&u.townOfficial===name&&
+  u.countyCode===s.countyCode&&u.county===s.county&&u.town===['东区','西区'][i]&&
+  u.nameOfficial===name+'各里平地、山地原住民'&&u.originalReportingCode==='0999'&&
+  u.unitType==='unresolved'&&u.sourceCode===null&&u.verification==='source_and_parent_reconciled'));
+}
+function chiayiDistrictPlan(registry){
+ const v=registry.versions?.find(v=>v.version==='atlas-108-local-2020'&&v.date==='2019-11-21'&&
+  v.available&&v.status==='historical_reference'&&v.exactElectionDayBoundary===false);
+ const file='assets/village-history/2019-11-21/10020.json',sha256='dcc8d81e1494a24b671e1cd4cb69899583dd3ee3bcade7747abc60e603779fd6';
+ if(v?.countyFiles?.['10020']!==file||v.renderSHA256ByCounty?.['10020']!==sha256)
+  return {status:'boundary_pending',version:null,date:null,files:[]};
+ return {status:v.status,version:v.version,date:v.date,displayDate:v.displayDate,files:[file],sha256,source:v.source,attribution:v.attribution,exactElectionDayBoundary:false,reportingLevel:'town'};
+}
+// 2024 has 84 extra all-zero placeholders. Never draw them over the
+// two original returns, or treat a positive single row as a placeholder.
+function chiayi2024Totals(s){
+ if(s?.year!==2024||s.office!=='legislative'||s.electionDate!=='2024-01-13'||s.countyCode!=='10020'||s.county!=='嘉义市'||
+    !['plains','mountain'].includes(s.ballot)||s.units?.length!==86)return false;
+ const singles=s.units.filter(u=>u.unitType==='village');
+ if(singles.length!==84||new Set(singles.map(u=>u.sourceCode)).size!==84||
+    !singles.every(u=>u.votes?.length&&u.votes.every(([,n])=>n===0)&&
+     ['registered_voters','ballots_cast','valid_votes','invalid_votes'].every(k=>u.statistics?.[k]===0)))return false;
+ return ['東區','西區'].every((name,i)=>{
+  const code='100200'+(i+1)+'0';
+  return singles.filter(u=>u.townCode===code).length===(i?45:39)&&s.units.some(u=>
+   u.unitType==='combined'&&u.townCode===code&&u.townOfficial===name&&u.sourceCode===code+'0A01'&&
+   u.id==='10:020:01:0'+(i+1)+'0:0A01'&&u.nameOfficial==='各里平地、山地原住民'&&u.verification==='source_and_parent_reconciled');
+ });
+}
+function chiayiDistrictGroups(s,features){
+ const out=new Map();
+ if(features.length!==84||new Set(features.map(f=>f.id)).size!==84)return out;
+ const merge=typeof module!=='undefined'&&module.exports?require('./history-core.js').mergePaths:globalThis.HistoryCore?.mergePaths;
+ if(!merge)return out;
+ for(const u of s.units){
+  if(u.unitType==='village')continue;
+  const east=u.townCode==='10020010',rows=features.filter(f=>f.townId===u.townCode);
+  if(rows.length!==(east?39:45)||rows.some(f=>f.county!==s.county||f.town!==u.town||!f.id.startsWith(u.townCode)||!f.d))return new Map();
+  const box=[0,1,2,3].map(i=>(i<2?Math.min:Math.max)(...rows.map(f=>f.box[i])));
+  const center=s.year===2024?(east?[195.85223,320.625]:[187.65833,321.72]):(east?[195.84837,320.585]:[187.65476,321.665]),d=merge(rows.map(f=>f.d));
+  if(!d||!box.every(Number.isFinite))return new Map();
+  out.set(u.id,{id:u.id,county:s.county,town:u.town,name:u.town+'合计',reportingLevel:'town',box,center,labelAnchor:center,d,memberIds:rows.map(f=>f.id)});
+ }
+ return out;
+}
 function shardGeometrySelection(registry,s){
+ if(chiayiDistrictReturns(s))return chiayiDistrictPlan(registry);
  if(s?.coverageScope==='township1998_nccu_checked_towns')return township1998Plan(registry,s);
  if(s?.coverageScope==='assembly1996_nccu_checked_towns')return assembly1996Plan(registry,s);
  if(s?.coverageScope==='early_city_mayor_official_checked_towns')return earlyCityMayorPlan(registry,s);
@@ -1627,6 +1678,7 @@ const canonicalCouncilReferenceAdds=Object.freeze({"10002-plains":{"2026-11-28:c
 // Both villages are documented in the same final vote and station-scope originals; map reference only.
 const taitungVillageScopeAdds=Object.freeze({"10014-plains":{"2026-11-28:council:10014:08:卑南鄉:美農村":["10014040007","美农村"],"2026-11-28:council:10014:11:東河鄉:北源村":["10014070001","北源村"]},"10014-mountain":{"2026-11-28:council:10014:12:卑南鄉:美農村":["10014040007","美农村"],"2026-11-28:council:10014:12:東河鄉:北源村":["10014070001","北源村"]}});
 function shardReferenceMatches(s,features){
+ if(chiayi2024Totals(s))return new Map();
  if(s?.coverageScope==='township1998_nccu_checked_towns')return township1998Matches(s,features);
  if(s?.coverageScope==='assembly1996_nccu_checked_towns')return assembly1996Matches(s,features);
  if(s?.coverageScope==='early_city_mayor_official_checked_towns')return earlyCityMayorMatches(s,features);
@@ -1719,7 +1771,9 @@ function combinedDisplayUnits(s,features){
  }
  return units.filter(u=>!omitted.has(u));
 }
-function shardCombinedReferences(s,features){if(s?.historicalReferenceScope?.version==='atlas-10711-final-four-corroborated')return matsu2018Combined(s,features);if(s?.historicalReferenceScope)return new Map();features=usableVillageFeatures(s,features);return datedReferenceScope(s)?new Map():combinedReferences(combinedDisplayUnits(s,features),features)}
+function shardCombinedReferences(s,features){
+ if(chiayiDistrictReturns(s)||chiayi2024Totals(s))return chiayiDistrictGroups(s,features);
+ if(s?.historicalReferenceScope?.version==='atlas-10711-final-four-corroborated')return matsu2018Combined(s,features);if(s?.historicalReferenceScope)return new Map();features=usableVillageFeatures(s,features);return datedReferenceScope(s)?new Map():combinedReferences(combinedDisplayUnits(s,features),features)}
 
 function geometryLabel(g){return !g||g.status==='boundary_pending'?'当届边界待核':g.status==='read_failure'?'图资读取失败（'+g.date+'）':g.status==='historical_reference'?'历史参考边界 '+(g.displayDate||g.date):'现行参考边界 '+g.date}
 function divisionChanges(registry,u){

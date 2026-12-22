@@ -3,7 +3,7 @@ const registry=require('../assets/village-geography.json'),manifest=require('../
 const read=p=>require('../'+p);
 test('Historical reference layers are restricted to the relevant dates and ballots and preserve previous matches outside the audited exclusions',()=>{
  const prior={...registry,versions:registry.versions.filter(v=>!v.version.startsWith('atlas-')&&v.version!=='nlsc-2026-mountain-chief-corroborated')};
- const stats={};let gains=0,groups=0;
+ const stats={};let gains=0,groups=0,chiayiTotals=0;
  for(const d of manifest.datasets)for(const e of d.counties){
   const s=read(e.file),plan=V.shardGeometrySelection(registry,s);
   const old=V.shardGeometrySelection(prior,s);
@@ -24,9 +24,14 @@ test('Historical reference layers are restricted to the relevant dates and ballo
    const p=id.split(':');if(s.year===2009||s.year===2010){assert.equal(x.originalReportingKey,['council','township'].includes(s.office)?s.units.find(u=>u.id===id).referenceMayorReportingKey:s.units.find(u=>u.id===id).originalReportingKey);assert.equal(x.id,s.historicalReferenceScope.unitCodes[id]);}else if([1997,2001].includes(s.year)&&s.office==='mayor'){const u=s.units.find(u=>u.id===id);assert.equal(x.id,u.historicalHouseholdVillageCode);assert.equal(x.id,s.historicalReferenceScope.unitCodes[id]);assert.equal('source:'+x.townId,u.townCode);assert.equal(x.nameOfficial,u.nameOfficial);}else if([1994,1995,1996,1998,2000,2001,2002,2004,2005,2006].includes(s.year)){const u=s.units.find(u=>u.id===id);assert.equal(x.id,u.historicalHouseholdVillageCode);assert.equal(x.id,s.historicalReferenceScope.unitCodes[id]);assert.equal(x.townId,u.townCode);assert.equal(x.nameOfficial,u.nameOfficial);}else if(s.year===2008){const u=s.units.find(u=>u.id===id);assert.equal(x.id,s.historicalReferenceScope.unitCodes[id]);assert.equal(x.townId,u.townCode);assert.equal(x.nameOfficial,u.nameOfficial);assert.equal(x.town,u.town);}else if(s.year===2012){const u=s.units.find(u=>u.id===id);assert.equal(x.sourceReportingKey,u.referenceReportingKey);assert.equal(x.id,s.historicalReferenceScope.unitCodes[id]);assert.equal(x.townId,u.townCode);assert.equal(x.nameOfficial,u.nameOfficial);}else if(p.length===5)assert.equal(x.id,p[0]+p[1]+p[3]+p[4].slice(-3),id);
    assert.ok(!b.has(id));
   }
-  gains+=m.size-a.size;groups+=b.size-c.size;
+  gains+=m.size-a.size;
+  if(plan.reportingLevel==='town'){
+   assert.equal(s.countyCode,'10020');assert.equal(s.year,2020);
+   assert.equal(b.size,2);assert.equal(c.size,0);chiayiTotals+=b.size;
+  }else groups+=b.size-c.size;
   stats[d.id]=(stats[d.id]||0)+m.size;
  }
+ assert.equal(chiayiTotals,4);
  assert.deepEqual(stats,{'1994-mayor-regional':294,'1998-mayor-regional':353,'1998-township-regional':2478,'1996-national-assembly-regional':2682,'2002-mayor-regional':513,'2006-mayor-regional':182,'1994-provincial-council-regional':2455,'1994-governor-regional':2455,'2002-township-regional':2768,'2005-township-regional':2934,'1995-legislative-regional':2685,'1998-legislative-regional':3069,'2001-legislative-regional':3208,'1996-president-regional':2901,'1997-mayor-regional':1543,'2001-mayor-regional':2089,'2000-president-regional':3295,'2004-legislative-regional':4504,'2004-legislative-plains':404,'2004-legislative-mountain':351,'2005-mayor-regional':4403,'2005-national-assembly-party':4699,'2008-president-regional':6579,'2008-legislative-regional':6617,'2008-legislative-party':6616,'2008-legislative-plains':6616,'2008-legislative-mountain':6616,'2009-mayor-regional':3439,'2009-township-regional':3165,'2009-council-regional':3439,'2009-council-plains':2231,'2009-council-mountain':2143,'2010-mayor-regional':3737,'2010-council-regional':3737,'2010-council-plains':3737,'2010-council-mountain':3737,'2012-president-regional':7498,'2012-legislative-regional':7498,'2012-legislative-party':7498,'2012-legislative-plains':7498,'2012-legislative-mountain':7498,'2014-mayor-regional':7759,'2014-township-mountain':37,'2014-township-regional':3187,'2014-council-regional':7759,'2014-council-plains':6805,'2014-council-mountain':6302,'2022-township-mountain':37,'2026-township-mountain':38,'2016-president-regional':7777,'2016-legislative-party':7238,'2016-legislative-regional':7645,'2016-legislative-plains':1546,'2016-legislative-mountain':1702,'2018-mayor-regional':7480,'2018-township-regional':3185,'2018-township-mountain':37,'2018-council-regional':7480,'2018-council-plains':6555,'2018-council-mountain':6045,'2020-legislative-party':7074,'2020-legislative-plains':6990,'2020-legislative-mountain':6990,'2020-legislative-regional':7074,'2020-president-regional':7708,'2022-mayor-regional':7726,'2022-council-regional':7726,'2022-council-plains':6759,'2022-council-mountain':6246,'2022-township-regional':3195});
  assert.deepEqual([gains,groups],[279941,47]);
 });

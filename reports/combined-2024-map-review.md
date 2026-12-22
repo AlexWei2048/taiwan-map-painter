@@ -15,15 +15,23 @@
 
 逐组核对 sources/villages/raw/2024 下 plains、mountain 的 elbase.csv.gz 和 elprof.csv.gz，按 2023-09-28 参考图、乡镇代码、成员代码和原始村里名定位。实名列出的合并票只绘制一次。保留原始全零单列，不分摊，不覆盖非零记录。政大和 TaiwanVotes 未独立复核本批分组，图形仍为参考。
 
+## 嘉义市东、西区合计图
+
+平地、山地两票别各自保留全区合计。2020 年中选会原表 0999 为全区各里合计，TaiwanVotes 同源交叉核对平地20格、山地22格，无冲突。政大未独立核实。2024 年中选会 0A01 为全区各里合计，84 个单里行的候选人票和四项统计均为零，保留原行但不覆盖区合计图。下表将这些占位行计作不独立绘制。
+
+分别使用 2019-11-21 及 2023-09-28 参考图，东区39里、西区45里，经 GEOS 检查，各区图形有效，与各里并集对称差为零，两区交叠面积为零。两届各绘制4个区合计，未增加任何单里票。2010 年调整前的108里仍待找原图，不以84里倒推。
+
+[原台中市1996年区里界目录](https://data.gov.tw/dataset/123745)已定位，市政府 ZIP 下载服务返回 503。待原件可读后应先核对两场1996年票表的8区198行，再决定可用范围。其他年份不得直接复用。
+
 ## 定期选举村里图层
 
-按 manifest 每份县市票表调用网页的 shardGeometrySelection、usableVillageFeatures、shardReferenceMatches 和 shardCombinedReferences。按年份、票别分别计数，含合并及未决记录，数字不代表独立行政村数，也不代表当届法定界线认证。未含补选。共 1,347 份，449 份所有统计行均有关联，837 份部分关联，61 份尚无图层。
+按 manifest 每份县市票表调用网页的 shardGeometrySelection、usableVillageFeatures、shardReferenceMatches 和 shardCombinedReferences。按年份、票别分别计数，含合并及未决记录，数字不代表独立行政村数，也不代表当届法定界线认证。未含补选。共 1,347 份，451 份所有统计行均有关联，837 份部分关联，59 份尚无图层。
 
 ### 尚无图层的县市票表
 
 - 台中市（8） 1994-governor-regional、1994-provincial-council-regional、1995-legislative-regional、1996-national-assembly-regional、1996-president-regional、1998-legislative-regional、2000-president-regional、2001-legislative-regional
 - 台南市（10） 1994-governor-regional、1994-provincial-council-regional、1995-legislative-regional、1996-national-assembly-regional、1996-president-regional、1997-mayor-regional、1998-legislative-regional、2000-president-regional、2001-legislative-regional、2001-mayor-regional
-- 嘉义市（22） 1994-governor-regional、1994-provincial-council-regional、1995-legislative-regional、1996-national-assembly-regional、1996-president-regional、1997-mayor-regional、1998-legislative-regional、2000-president-regional、2001-legislative-regional、2001-mayor-regional、2004-legislative-regional、2005-mayor-regional、2005-national-assembly-party、2008-legislative-mountain、2008-legislative-party、2008-legislative-plains、2008-legislative-regional、2008-president-regional、2009-council-regional、2009-mayor-regional、2020-legislative-mountain、2020-legislative-plains
+- 嘉义市（20） 1994-governor-regional、1994-provincial-council-regional、1995-legislative-regional、1996-national-assembly-regional、1996-president-regional、1997-mayor-regional、1998-legislative-regional、2000-president-regional、2001-legislative-regional、2001-mayor-regional、2004-legislative-regional、2005-mayor-regional、2005-national-assembly-party、2008-legislative-mountain、2008-legislative-party、2008-legislative-plains、2008-legislative-regional、2008-president-regional、2009-council-regional、2009-mayor-regional
 - 新竹市（6） 1994-governor-regional、1994-provincial-council-regional、1995-legislative-regional、1996-national-assembly-regional、1996-president-regional、1997-mayor-regional
 - 桃园县（7） 1994-governor-regional、1994-provincial-council-regional、1995-legislative-regional、1996-national-assembly-regional、1996-president-regional、1997-mayor-regional、1998-township-regional
 - 连江县（8） 1995-legislative-regional、1996-national-assembly-regional、1996-president-regional、1997-mayor-regional、1998-legislative-regional、2001-mayor-regional、2002-township-regional、2005-township-regional
@@ -41,9 +49,9 @@
 |2026-council-mountain|362 / 4887|苗栗县29、南投县90、新竹市4、台北市11、高雄市40、新北市131、台中市13、台南市43、桃园市1|
 |2024-president-regional|4 / 7738|南投县1、屏东县1、嘉义市2|
 |2024-legislative-regional|4 / 7738|南投县1、屏东县1、嘉义市2|
-|2024-legislative-plains|741 / 7812|金门县36、新竹县1、彰化县25、南投县3、嘉义县3、屏东县1、澎湖县72、嘉义市2、高雄市598|
+|2024-legislative-plains|823 / 7812|金门县36、新竹县1、彰化县25、南投县3、嘉义县3、屏东县1、澎湖县72、嘉义市84、高雄市598|
 |2024-legislative-party|4 / 7738|南投县1、屏东县1、嘉义市2|
-|2024-legislative-mountain|734 / 7814|金门县36、新竹县1、彰化县32、南投县3、嘉义县6、屏东县1、澎湖县71、嘉义市2、高雄市582|
+|2024-legislative-mountain|816 / 7814|金门县36、新竹县1、彰化县32、南投县3、嘉义县6、屏东县1、澎湖县71、嘉义市84、高雄市582|
 |2022-township-regional|1 / 3204|屏东县1|
 |2022-mayor-regional|1 / 7735|屏东县1|
 |2022-council-regional|9 / 7735|连江县8、屏东县1|
@@ -51,9 +59,9 @@
 |2022-council-mountain|1 / 6247|屏东县1|
 |2020-president-regional|9 / 7737|苗栗县1、南投县1、屏东县2、新竹市3、嘉义市2|
 |2020-legislative-regional|110 / 7735|苗栗县12、南投县26、台东县15、新竹市6、云林县5、嘉义县6、屏东县17、台中市6、新竹县3、高雄市1、台南市3、台北市2、桃园市3、新北市5|
-|2020-legislative-plains|112 / 7653|新竹县3、苗栗县12、南投县26、云林县5、嘉义县6、屏东县17、台东县15、新竹市6、嘉义市2、台北市2、高雄市1、新北市5、台中市6、台南市3、桃园市3|
+|2020-legislative-plains|110 / 7653|新竹县3、苗栗县12、南投县26、云林县5、嘉义县6、屏东县17、台东县15、新竹市6、台北市2、高雄市1、新北市5、台中市6、台南市3、桃园市3|
 |2020-legislative-party|112 / 7737|新竹县3、苗栗县12、南投县26、云林县5、嘉义县6、屏东县17、台东县15、新竹市6、嘉义市2、台北市2、高雄市1、新北市5、台中市6、台南市3、桃园市3|
-|2020-legislative-mountain|112 / 7653|新竹县3、苗栗县12、南投县26、云林县5、嘉义县6、屏东县17、台东县15、新竹市6、嘉义市2、台北市2、高雄市1、新北市5、台中市6、台南市3、桃园市3|
+|2020-legislative-mountain|110 / 7653|新竹县3、苗栗县12、南投县26、云林县5、嘉义县6、屏东县17、台东县15、新竹市6、台北市2、高雄市1、新北市5、台中市6、台南市3、桃园市3|
 |2018-township-regional|34 / 3227|澎湖县12、云林县16、屏东县2、彰化县1、南投县2、台东县1|
 |2018-mayor-regional|259 / 7747|澎湖县12、屏东县2、新北市5、台北市2、桃园市48、高雄市156、台南市1、嘉义市13、南投县2、彰化县1、云林县16、台东县1|
 |2018-council-regional|259 / 7747|台北市2、澎湖县12、新北市5、嘉义市13、云林县16、屏东县2、台南市1、彰化县1、南投县2、桃园市48、高雄市156、台东县1|
