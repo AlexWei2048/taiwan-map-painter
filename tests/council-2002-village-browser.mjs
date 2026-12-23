@@ -41,3 +41,13 @@ test('Changhua 2002 regional village table and dated reference map preserve sour
  const detail=p.locator('#villageDetail');await detail.waitFor();
  const txt=await detail.innerText();assert.ok(txt.includes(u.name));assert.ok(txt.includes(String(u.statistics.valid_votes)));assert.ok(txt.includes(String(u.votes[0][1])));assert.deepEqual(errs,[]);
 });
+
+for(const code of ['10001','10006'])test('2002 plains '+code+' candidate and unknown-stat village maps with explicit district count note',{timeout:90000},async t=>{
+ const s=read('../assets/village-elections/2002-council-plains/'+code+'.json'),b=await chromium.launch({headless:true,executablePath:process.env.CHROMIUM_EXECUTABLE_PATH});t.after(()=>b.close());
+ const p=await b.newPage({viewport:{width:1280,height:920}});await p.goto(base+'#/history/council/2002/'+encodeURIComponent(s.county)+'?level=village&villageBallot=plains');
+ await p.locator('#villagePlains2002Variant').waitFor({timeout:25000});
+ assert.match(await p.locator('#villagePlains2002Variant').innerText(),/各差1张/);
+ assert.equal(await p.locator('#villageMap path[data-unit]').count(),Object.keys(s.historicalReferenceScope.unitCodes).length);
+ const u=s.units.find(u=>s.historicalReferenceScope.unitCodes[u.id]&&u.statistics.valid_votes===null);
+ assert.ok(u);const loc=p.locator('#villageMap path[data-unit="'+u.id+'"]');assert.equal(await loc.count(),1);assert.match(await loc.getAttribute('aria-label'),/原印有效票|未知/);
+});

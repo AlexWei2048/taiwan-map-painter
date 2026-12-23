@@ -218,6 +218,147 @@
       }
     },
     {
+      "number": 121,
+      "head": "3fb29b7ddfb77d790a70b17f802ddd8feaf7a361",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一发布执行者）",
+      "reviewId": "20261223-pr121-lienchiang1991-archive-closure-path-correction",
+      "reviewedAtMain": "3ae16237ad085e0499cb739c56309b6b92c4f67e",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "regular:1991-12-21:national-assembly:regional:lienchiang:research-pr121-contemporary-town-return-archive"
+      ],
+      "remaining": [],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-coverage.js",
+          "blob": "f3806ca78e1af26c2d05a684ba1d7f7230947b3e"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "6cda1433ef1abe87dcff601d25c184070dc18f2c"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/research/1991-lienchiang-assembly-local-returns/evidence.json",
+          "blob": "c1e6593358cdcbbd1444bcc4eff5e012fb1be226"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/research/1991-lienchiang-assembly-local-returns/newspaper-replay.json",
+          "blob": "7924df9aea48230e0e43bee4c316eaabbd3d525b"
+        },
+        {
+          "kind": "production",
+          "path": "reports/research-handoffs/20261223-lienchiang1991-page45-electorates.json",
+          "blob": "42326ba5d2ff68d8f67600d9d936bcedc05aa50d"
+        },
+        {
+          "kind": "production",
+          "path": "reports/research-handoffs/20261223-lienchiang1991-original-scope.json",
+          "blob": "01d916bdea16acf58f73b5f515cac3990a8ef68e"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/lienchiang-1991-assembly-town-evidence.md",
+          "blob": "1078bae9964f937195cf30acb0b8e364e374fdcc"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/lienchiang-1991-assembly-town-evidence/ORIGINAL-REPLAY.md",
+          "blob": "6a9fa92383d7ac4405c9f0ef81225827ec45f0be"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/lienchiang-1991-assembly-town-evidence/registered-voters-candidate.json",
+          "blob": "86d283f923e42a8ac5aa1972f2911b55c5a62f3c"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/lienchiang-1991-assembly-town-evidence/replay-candidate.py",
+          "blob": "a3fe095ddfee3d104f98b976716b61f149f3760a"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/lienchiang-1991-assembly-town-evidence/returns.json",
+          "blob": "b5016fd0d1d4346e07cfd88edc8ab8651e5c5cfd"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/lienchiang-1991-assembly-town-evidence/verify.py",
+          "blob": "dab7d2d113967ee06e988231048f21153bf4308f"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261223-pr121-lienchiang1991-archive-closure-proof.json",
+          "blob": "44c422e037753cae6758c1b81a4bfb68d4ebe9ba"
+        }
+      ],
+      "release": {
+        "releasePR": 1304,
+        "releaseHead": "f43d838bb435572a4c70a799806fa3df345260bf",
+        "mergeSha": "d8087b022705d07930535d4fadf7fdb39f602b64",
+        "regressionRun": 51244558633,
+        "visualRun": 51244558663,
+        "pagesRun": 51246921210,
+        "verifyLiveRun": 51246923149
+      },
+      "review": {
+        "scopeProof": "reports/pr-backlog/20261223-pr121-lienchiang1991-archive-closure-proof.json",
+        "sourceArchiveFiles": 6,
+        "priorClosure": 456,
+        "netNew": 0,
+        "existingCandidateVoteCells": 12,
+        "existingRegisteredVoters": 4,
+        "derivedValidVotes": 4,
+        "loaderRebase": "Only village cache-key changed in next candidate; audit-class archive handoff path corrected to satisfy receipt validator; no new data."
+      },
+      "exclusions": [
+        "同期报道不是签章清册，实际四乡实投及无效票未填；保留2475与2445差30及南竿差1。",
+        "159c53f3721271d143cb2155、ccc46a7910614ce66a6a7d1b、e5c840f6219e37e97b87e7fd仍存在；不销正式目标缺口，不把研究归档结案计入数据增量。"
+      ]
+    },
+    {
       "number": 125,
       "head": "9bd5e8318afba43c0a54e9a2a44850caecf58724",
       "reviewActor": "main-chat",
@@ -1097,6 +1238,530 @@
       "exclusions": [
         "後續遞補、個人票及政黨法定婦保不因首次當選公告推算",
         "區域及少數民族候選由 #168/#169/#170 各自證據處理，不屬 #167 名單交付"
+      ]
+    },
+    {
+      "number": 169,
+      "head": "ff517bf72b373acff18f676221075c94ddd1ca09",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一发布执行者）",
+      "reviewId": "20261223-closure-169-initial-election-winners-online",
+      "reviewedAtMain": "ae5bd017e47dbf6d4ce3bcf4d616e0fa7b25e8e6",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "regular:1991-12-21:national-assembly:regional:initial-winner-notice:original-batch-169"
+      ],
+      "remaining": [],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-candidate-archive.js",
+          "blob": "5d8477ab740c04dc238de3d4287a28f230a0d924"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-election-catalog.js",
+          "blob": "8b77623fe643e3a9b280298424526ad58a256745"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-early-seat-map.js",
+          "blob": "0c5cdf2ceffc500952c78d88e4efbe19749804f3"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/national-assembly-1991-initial-winner-runtime-review.json",
+          "blob": "3b38bc2f03443e23678fa175a2794bb0d0e053b2"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/national-assembly-1991-five-counties-secondary-staging.json",
+          "blob": "cb564cef3340636bf1285341d5d2e15c27ae3f9e"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/national-assembly-1991-east-islands-minority-secondary-staging.json",
+          "blob": "df677268327b85c3a5c6fd98324ca1ff03a9b3df"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/national-assembly-1991-central-four-counties-secondary-staging.json",
+          "blob": "ff533b5bdc9b6f6633ecc1a814d6a240cff04408"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/national-assembly-1991-taoyuan-taichung-changhua-secondary-staging.json",
+          "blob": "451c040ebfdccc690337842871951ff9e421f10e"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/national-assembly-1991-south-and-taichung-city-secondary-staging.json",
+          "blob": "defc95288e4efdd03c51e60e7d9c666d83c0ff01"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/national-assembly-1991-taipei-kaohsiung-cities-secondary-staging.json",
+          "blob": "bcf296b3144af580870610347420464edc458024"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/history-expansion-national-assembly-1991-roster-inventory.json",
+          "blob": "97146f419f5bdb14da3c5f088b8189696529463f"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-assembly-east-islands-bulletins/evidence.json",
+          "blob": "0e80a94eff5b94299de54f4138f867ff351adfb4"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-assembly-keelung-hsinchu-chiayi-bulletins/evidence.json",
+          "blob": "586cf49095a9539633e162c6a498a216eb6d8255"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-assembly-miaoli-nantou-yunlin-bulletins/evidence.json",
+          "blob": "419d3ce4d35c96796e9bb66d706cbaa04a8009e7"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-assembly-taichung-bulletins/evidence.json",
+          "blob": "3a018d458907deb6a5f5829e2e122ba011e43dac"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-assembly-taoyuan-changhua-bulletins/evidence.json",
+          "blob": "766509a8f05f07b75c7313e869ef5753357e4422"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-assembly-tainan-bulletins/evidence.json",
+          "blob": "be468c5b7bd3f4054245b43d7669c353e6f6eb43"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-assembly-pingtung-kaohsiung-city-bulletins/evidence.json",
+          "blob": "db1b77079b91eed686ea785078290cbca0187053"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/1991-assembly-original-elected-central.md",
+          "blob": "2da98331abdf46befca2ed1f1f92706122a84af6"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-assembly-original-elected-central/audit-central-batch.cjs",
+          "blob": "8f4bb22d4c06ba45af47b20a0b258a388016a600"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-assembly-original-elected-central/central-batch-evidence.json",
+          "blob": "aaf2ae6c3cb42591bc6abd7902ca5638b0e506c0"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-assembly-original-elected-central/central-batch-notice-rows.json",
+          "blob": "82eb90d7eab3337f5bac73a00cdd85a09a4abd6c"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-assembly-original-elected-central/central-batch-reconciliation.json",
+          "blob": "ca6ce6bea52cf3a1ce2d4ae5319c021a01a24193"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-assembly-original-elected-central/central-batch-remaining.json",
+          "blob": "c84b0d9b80ecf5bd41a6edc4a657efce1a68f589"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-assembly-original-elected-central/central-batch-runtime-candidates.json",
+          "blob": "cb02ed11fff7c2210922551842d4a47ad1529d7a"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-assembly-original-elected-central/initial-status-correction.csv",
+          "blob": "af40f39e13dbb56d1603392ee345dd2b92644e68"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-assembly-original-elected-central/notice-transcription.csv",
+          "blob": "0ef597d1d0197202c7a8f89f90f24cd9aa82571a"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-assembly-original-elected-central/raw/cec-38157.pdf",
+          "blob": "66f8973867d35cf4e66c3755423d7c2de596b55b"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-assembly-original-elected-central/reconcile.py",
+          "blob": "21507c334bcef43e77d6c03dfedd496a288ef820"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-assembly-original-elected-central/reconciliation.csv",
+          "blob": "e06f90c766db1a31a3b85bfe7bfeede6589a0eb4"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-assembly-original-elected-central/research-package.json",
+          "blob": "0e6886fa71ab77edf48e2412d30acf46ab36ddd9"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-assembly-original-elected-central/runtime-candidate.json",
+          "blob": "61943d0679d56966fe4cf4fa0927b9ef726f9993"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-assembly-original-elected-central/runtime-evidence.json",
+          "blob": "2b6110c05afd0d115c159241ffbda2e1439fb8cb"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-assembly-original-elected-central/runtime-intake.cjs",
+          "blob": "0553d67ebee0281430d93c45ab8b1b927ecc9d34"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-assembly-original-elected-central/runtime-receipt.json",
+          "blob": "458a1738c4f98332c0a24a517053c72e9946683a"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-assembly-original-elected-central/runtime-remaining.json",
+          "blob": "aba3f521260bdcd13571712bdda97f2e0dad9d53"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-assembly-original-elected-central/source.json",
+          "blob": "af5caf19867362b309e14e5ff4fea809ea510ee3"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261223-pr169-four-variant-adjudication.json",
+          "blob": "09f41205a37137fc98374fabdd6c6e7b6ef7a556"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/national-assembly-1991-central-winner-review.json",
+          "blob": "b55180473e1f4f59f2ee80bb0c05893e20255733"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261223-pr169-170-verified-live-closure-proof.json",
+          "blob": "44cfae191ad12519110ea4e2e71566dbca199d86"
+        }
+      ],
+      "release": {
+        "releasePR": 1302,
+        "releaseHead": "6498120b4e25396250d92abd00bbd6b237b7b574",
+        "mergeSha": "ae5bd017e47dbf6d4ce3bcf4d616e0fa7b25e8e6",
+        "regressionRun": 51236453712,
+        "visualRun": 51236453721,
+        "pagesRun": 51239181532,
+        "verifyLiveRun": 51239183545
+      },
+      "review": {
+        "scopeProof": "reports/pr-backlog/20261223-pr169-170-verified-live-closure-proof.json",
+        "initialWinners": 76,
+        "newInitialElectedFields": 4,
+        "sourceArchiveFiles": 19
+      },
+      "exclusions": [
+        "其他地理层级、完整票表、当届边界和非本公告身份字段仍分别追踪",
+        "不把首次当选公告等同所有候选字段或补选"
+      ]
+    },
+    {
+      "number": 170,
+      "head": "ee2b4bef683662308167a1b47c11c11053070f6a",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一发布执行者）",
+      "reviewId": "20261223-closure-170-initial-election-winners-online",
+      "reviewedAtMain": "ae5bd017e47dbf6d4ce3bcf4d616e0fa7b25e8e6",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "regular:1991-12-21:national-assembly:regional:initial-winner-notice:original-batch-170"
+      ],
+      "remaining": [],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-candidate-archive.js",
+          "blob": "5d8477ab740c04dc238de3d4287a28f230a0d924"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-election-catalog.js",
+          "blob": "8b77623fe643e3a9b280298424526ad58a256745"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-early-seat-map.js",
+          "blob": "0c5cdf2ceffc500952c78d88e4efbe19749804f3"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/national-assembly-1991-initial-winner-runtime-review.json",
+          "blob": "3b38bc2f03443e23678fa175a2794bb0d0e053b2"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/national-assembly-1991-five-counties-secondary-staging.json",
+          "blob": "cb564cef3340636bf1285341d5d2e15c27ae3f9e"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/national-assembly-1991-east-islands-minority-secondary-staging.json",
+          "blob": "df677268327b85c3a5c6fd98324ca1ff03a9b3df"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/national-assembly-1991-central-four-counties-secondary-staging.json",
+          "blob": "ff533b5bdc9b6f6633ecc1a814d6a240cff04408"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/national-assembly-1991-taoyuan-taichung-changhua-secondary-staging.json",
+          "blob": "451c040ebfdccc690337842871951ff9e421f10e"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/national-assembly-1991-south-and-taichung-city-secondary-staging.json",
+          "blob": "defc95288e4efdd03c51e60e7d9c666d83c0ff01"
+        },
+        {
+          "kind": "production",
+          "path": "sources/history-expansion/national-assembly-1991-taipei-kaohsiung-cities-secondary-staging.json",
+          "blob": "bcf296b3144af580870610347420464edc458024"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/history-expansion-national-assembly-1991-roster-inventory.json",
+          "blob": "97146f419f5bdb14da3c5f088b8189696529463f"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-assembly-east-islands-bulletins/evidence.json",
+          "blob": "0e80a94eff5b94299de54f4138f867ff351adfb4"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-assembly-keelung-hsinchu-chiayi-bulletins/evidence.json",
+          "blob": "586cf49095a9539633e162c6a498a216eb6d8255"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-assembly-miaoli-nantou-yunlin-bulletins/evidence.json",
+          "blob": "419d3ce4d35c96796e9bb66d706cbaa04a8009e7"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-assembly-taichung-bulletins/evidence.json",
+          "blob": "3a018d458907deb6a5f5829e2e122ba011e43dac"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-assembly-taoyuan-changhua-bulletins/evidence.json",
+          "blob": "766509a8f05f07b75c7313e869ef5753357e4422"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-assembly-tainan-bulletins/evidence.json",
+          "blob": "be468c5b7bd3f4054245b43d7669c353e6f6eb43"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-assembly-pingtung-kaohsiung-city-bulletins/evidence.json",
+          "blob": "db1b77079b91eed686ea785078290cbca0187053"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/1991-assembly-original-elected-north.md",
+          "blob": "23666141e0f4c3865d9321b3e7f3b6ece169ee90"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-assembly-original-elected-north/audit-north-runtime.cjs",
+          "blob": "4d57a1e212edc5aa003a19b6931b457f40fb45b0"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-assembly-original-elected-north/north-notice-rows.json",
+          "blob": "bd6bc06629857c02ff019b2fc59b6d4166925a2a"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-assembly-original-elected-north/north-runtime-candidates.json",
+          "blob": "e94793ce28278298858c07e6afb9de5b0eac3281"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-assembly-original-elected-north/north-runtime-evidence.json",
+          "blob": "6bd8d679ee2eabb748e77125a4e7dd4c0ec2dc81"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-assembly-original-elected-north/north-runtime-reconciliation.json",
+          "blob": "fcd3004d30354d59b0ab7ab208c345508afc0159"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-assembly-original-elected-north/north-runtime-remaining.json",
+          "blob": "7c9438d1acd5fd03b4e5480ecab0c42fdc4ab5da"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-assembly-original-elected-north/notice-transcription.csv",
+          "blob": "245fab73f23e064d9c8f7fc1ea67fb8b7a919649"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-assembly-original-elected-north/raw/cec-38157.pdf",
+          "blob": "66f8973867d35cf4e66c3755423d7c2de596b55b"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-assembly-original-elected-north/reconcile.py",
+          "blob": "aa66f764ada158e144c7874c15f3d2b727964fee"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-assembly-original-elected-north/reconciliation.csv",
+          "blob": "65da579e6ddced3891ccacd48acdb89a3d187111"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-assembly-original-elected-north/research-package.json",
+          "blob": "a51d26d26de014a33c0324733bb3e2c206d44fc7"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-assembly-original-elected-north/source.json",
+          "blob": "b22d4543d088cf44d27f97104bfc3af3b1c2f796"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261223-pr170-taipei-name-original-read.json",
+          "blob": "415f5c5fae27745238c417c29aab716821fc92a6"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261223-pr170-north-runtime-scope-proof.json",
+          "blob": "5dddb0cb7042d1e4f109bcb39fceeac7781b4650"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/national-assembly-1991-city-winner-review.json",
+          "blob": "29f6a5364ffadbb8f608efecc29d7d170a27e4f4"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/1991-assembly-taipei-city-d1-d3-bulletins/evidence.json",
+          "blob": "c941c5f124e5c5a68efa65f0280fbc4f98d38cc7"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261223-pr169-170-verified-live-closure-proof.json",
+          "blob": "44cfae191ad12519110ea4e2e71566dbca199d86"
+        }
+      ],
+      "release": {
+        "releasePR": 1302,
+        "releaseHead": "6498120b4e25396250d92abd00bbd6b237b7b574",
+        "mergeSha": "ae5bd017e47dbf6d4ce3bcf4d616e0fa7b25e8e6",
+        "regressionRun": 51236453712,
+        "visualRun": 51236453721,
+        "pagesRun": 51239181532,
+        "verifyLiveRun": 51239183545
+      },
+      "review": {
+        "scopeProof": "reports/pr-backlog/20261223-pr169-170-verified-live-closure-proof.json",
+        "initialWinners": 78,
+        "newInitialElectedFields": 1,
+        "sourceArchiveFiles": 13
+      },
+      "exclusions": [
+        "其他地理层级、完整票表、当届边界和非本公告身份字段仍分别追踪",
+        "不把首次当选公告等同所有候选字段或补选"
       ]
     },
     {
@@ -9613,6 +10278,172 @@
       }
     },
     {
+      "number": 811,
+      "head": "df17d8b9053a49668a64769126f5ed028f2b51d9",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一发布执行者）",
+      "reviewId": "20261223-pr811-four-town-research-delivery-closure",
+      "reviewedAtMain": "3ae16237ad085e0499cb739c56309b6b92c4f67e",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "regular:2026-11-28:council:10004:pr811-four-town-23-group-archive-delivery"
+      ],
+      "remaining": [],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-elections/2026-council-mountain/10004.json",
+          "blob": "7362a53c49c2022df70e90583aa974147eff664e"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-elections/2026-council-plains/10004.json",
+          "blob": "3c32624789a6fd3096a2c8d9298691359c77ae0b"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-reporting-10004-mountain-777-original.json",
+          "blob": "e5d74171c97a963a63d46a309dc70ed47ecc15be"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-reporting-10004-plains-811-original.json",
+          "blob": "7932ac1619ea72f9444ca611f41f4ee50d284a2b"
+        },
+        {
+          "kind": "production",
+          "path": "assets/village-precincts/2026-council-reporting-extension-811.json",
+          "blob": "acb01b7287a2a73e90084af55fdf0676d5fd092d"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/villages/2026-hsinchu-indigenous-amendment-811/official-amendment-original.pdf",
+          "blob": "25696cf2fc105396169a87633ac0e08620b8870d"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/villages/2026-hsinchu-indigenous-amendment-811/replayed-villages.json",
+          "blob": "770d908f060a258f8efc302fa4ebc731a2bfa609"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-villages.js",
+          "blob": "90a72584e9725e9ce8130fe75afb3d66d54e9a84"
+        },
+        {
+          "kind": "runtime",
+          "path": "history-loader.js",
+          "blob": "6cda1433ef1abe87dcff601d25c184070dc18f2c"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/research-handoffs/2026-hsinchu-county-indigenous-four-statistics-closure.md",
+          "blob": "48010c4bb429bb319ce232cb77cbff833ffe47e2"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-county-indigenous-four-statistics-closure/held-town-groups.json",
+          "blob": "204f70fc374fb51dc4a6deb524b5656607460575"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-county-indigenous-four-statistics-closure/metrics.json",
+          "blob": "9335064fcf05aa92b61981e2a29fb0703de6cab2"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-county-indigenous-four-statistics-closure/research-record.json",
+          "blob": "a82af70f7939f5e7fb20ea4de7cbe2b1562f83a2"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-county-indigenous-four-statistics-closure/reviewable-village-statistics.json.gz",
+          "blob": "984d21ba244deb26f03922ed71aec4d7411c7865"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-county-indigenous-four-statistics-closure/sources.json",
+          "blob": "03d189048b47889056c05232502ae5f546c2c12e"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-county-indigenous-four-statistics-closure/upper-reconciliation.json",
+          "blob": "c2b18e725d21ee85940130a21badae754249959d"
+        },
+        {
+          "kind": "evidence",
+          "path": "sources/history-expansion/research/2026-hsinchu-county-indigenous-four-statistics-closure/verify.py",
+          "blob": "c4d15d0afe791d6731ea542fec94c4716d485ffd"
+        },
+        {
+          "kind": "audit",
+          "path": "reports/pr-backlog/20261223-pr811-hsinchu-four-town-archive-closure-proof.json",
+          "blob": "347e9b15db4525662fe29a67aac0fe6eed678282"
+        }
+      ],
+      "release": {
+        "releasePR": 1222,
+        "releaseHead": "e58bfa00133d1f18c2027189e26c830154473f4c",
+        "mergeSha": "5f1a65b55e6e37046c471cc47b3d2d3222915184",
+        "regressionRun": 50767082293,
+        "visualRun": 50767082244,
+        "pagesRun": 50768797987,
+        "verifyLiveRun": 50768801001
+      },
+      "review": {
+        "scopeProof": "reports/pr-backlog/20261223-pr811-hsinchu-four-town-archive-closure-proof.json",
+        "existingUnits": 23,
+        "existingVoteCells": 79,
+        "existingFourStats": 92,
+        "existingCombined": 2,
+        "netNew": 0,
+        "publicPinsVerified": 7,
+        "amendmentVerified": true
+      },
+      "exclusions": [
+        "2 原印合报保持整组及原始票统计，不拆入单村或推为当届法定界。",
+        "其他乡镇及11个现有原住民任务键保留，具体见scopeProof。本次仅研究交付23组关闭，不销正式目标缺口、不计新数据。"
+      ]
+    },
+    {
       "number": 814,
       "head": "fcd3fc796f68d2488b2242ca25a8dddad26a0750",
       "reviewActor": "main-chat",
@@ -17576,671 +18407,6 @@
       ],
       "exclusions": [
         "无新增正式票数、统计或地图；不拆合报，不冻结或关闭PR，不改任务库状态。"
-      ]
-    },
-    {
-      "number": 169,
-      "head": "ff517bf72b373acff18f676221075c94ddd1ca09",
-      "reviewActor": "main-chat",
-      "reviewedBy": "蛋卷（Alex授权的唯一发布执行者）",
-      "reviewId": "20261223-closure-169-initial-election-winners-online",
-      "reviewedAtMain": "ae5bd017e47dbf6d4ce3bcf4d616e0fa7b25e8e6",
-      "scope": "data",
-      "disposition": "verified",
-      "closureApproved": true,
-      "freezeApproved": true,
-      "taskKeys": [
-        "regular:1991-12-21:national-assembly:regional:initial-winner-notice:original-batch-169"
-      ],
-      "remaining": [],
-      "dependencies": [
-        {
-          "kind": "rule",
-          "path": "AGENTS.md",
-          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
-        },
-        {
-          "kind": "rule",
-          "path": "docs/election-data-standard.md",
-          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
-        },
-        {
-          "kind": "rule",
-          "path": "config/election-data-requirements.json",
-          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
-        },
-        {
-          "kind": "rule",
-          "path": "docs/collaboration-v2.md",
-          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
-        },
-        {
-          "kind": "rule",
-          "path": "docs/release-process.md",
-          "blob": "5c25a32088775c46af8451c880e0115337442b66"
-        },
-        {
-          "kind": "rule",
-          "path": "docs/village-elections.md",
-          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
-        },
-        {
-          "kind": "rule",
-          "path": "scripts/pr_review_cache.py",
-          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
-        },
-        {
-          "kind": "runtime",
-          "path": "history-candidate-archive.js",
-          "blob": "5d8477ab740c04dc238de3d4287a28f230a0d924"
-        },
-        {
-          "kind": "runtime",
-          "path": "history-election-catalog.js",
-          "blob": "8b77623fe643e3a9b280298424526ad58a256745"
-        },
-        {
-          "kind": "runtime",
-          "path": "history-early-seat-map.js",
-          "blob": "0c5cdf2ceffc500952c78d88e4efbe19749804f3"
-        },
-        {
-          "kind": "production",
-          "path": "sources/history-expansion/national-assembly-1991-initial-winner-runtime-review.json",
-          "blob": "3b38bc2f03443e23678fa175a2794bb0d0e053b2"
-        },
-        {
-          "kind": "production",
-          "path": "sources/history-expansion/national-assembly-1991-five-counties-secondary-staging.json",
-          "blob": "cb564cef3340636bf1285341d5d2e15c27ae3f9e"
-        },
-        {
-          "kind": "production",
-          "path": "sources/history-expansion/national-assembly-1991-east-islands-minority-secondary-staging.json",
-          "blob": "df677268327b85c3a5c6fd98324ca1ff03a9b3df"
-        },
-        {
-          "kind": "production",
-          "path": "sources/history-expansion/national-assembly-1991-central-four-counties-secondary-staging.json",
-          "blob": "ff533b5bdc9b6f6633ecc1a814d6a240cff04408"
-        },
-        {
-          "kind": "production",
-          "path": "sources/history-expansion/national-assembly-1991-taoyuan-taichung-changhua-secondary-staging.json",
-          "blob": "451c040ebfdccc690337842871951ff9e421f10e"
-        },
-        {
-          "kind": "production",
-          "path": "sources/history-expansion/national-assembly-1991-south-and-taichung-city-secondary-staging.json",
-          "blob": "defc95288e4efdd03c51e60e7d9c666d83c0ff01"
-        },
-        {
-          "kind": "production",
-          "path": "sources/history-expansion/national-assembly-1991-taipei-kaohsiung-cities-secondary-staging.json",
-          "blob": "bcf296b3144af580870610347420464edc458024"
-        },
-        {
-          "kind": "audit",
-          "path": "reports/history-expansion-national-assembly-1991-roster-inventory.json",
-          "blob": "97146f419f5bdb14da3c5f088b8189696529463f"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/1991-assembly-east-islands-bulletins/evidence.json",
-          "blob": "0e80a94eff5b94299de54f4138f867ff351adfb4"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/1991-assembly-keelung-hsinchu-chiayi-bulletins/evidence.json",
-          "blob": "586cf49095a9539633e162c6a498a216eb6d8255"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/1991-assembly-miaoli-nantou-yunlin-bulletins/evidence.json",
-          "blob": "419d3ce4d35c96796e9bb66d706cbaa04a8009e7"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/1991-assembly-taichung-bulletins/evidence.json",
-          "blob": "3a018d458907deb6a5f5829e2e122ba011e43dac"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/1991-assembly-taoyuan-changhua-bulletins/evidence.json",
-          "blob": "766509a8f05f07b75c7313e869ef5753357e4422"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/1991-assembly-tainan-bulletins/evidence.json",
-          "blob": "be468c5b7bd3f4054245b43d7669c353e6f6eb43"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/1991-assembly-pingtung-kaohsiung-city-bulletins/evidence.json",
-          "blob": "db1b77079b91eed686ea785078290cbca0187053"
-        },
-        {
-          "kind": "audit",
-          "path": "reports/research-handoffs/1991-assembly-original-elected-central.md",
-          "blob": "2da98331abdf46befca2ed1f1f92706122a84af6"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/1991-assembly-original-elected-central/audit-central-batch.cjs",
-          "blob": "8f4bb22d4c06ba45af47b20a0b258a388016a600"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/1991-assembly-original-elected-central/central-batch-evidence.json",
-          "blob": "aaf2ae6c3cb42591bc6abd7902ca5638b0e506c0"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/1991-assembly-original-elected-central/central-batch-notice-rows.json",
-          "blob": "82eb90d7eab3337f5bac73a00cdd85a09a4abd6c"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/1991-assembly-original-elected-central/central-batch-reconciliation.json",
-          "blob": "ca6ce6bea52cf3a1ce2d4ae5319c021a01a24193"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/1991-assembly-original-elected-central/central-batch-remaining.json",
-          "blob": "c84b0d9b80ecf5bd41a6edc4a657efce1a68f589"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/1991-assembly-original-elected-central/central-batch-runtime-candidates.json",
-          "blob": "cb02ed11fff7c2210922551842d4a47ad1529d7a"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/1991-assembly-original-elected-central/initial-status-correction.csv",
-          "blob": "af40f39e13dbb56d1603392ee345dd2b92644e68"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/1991-assembly-original-elected-central/notice-transcription.csv",
-          "blob": "0ef597d1d0197202c7a8f89f90f24cd9aa82571a"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/1991-assembly-original-elected-central/raw/cec-38157.pdf",
-          "blob": "66f8973867d35cf4e66c3755423d7c2de596b55b"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/1991-assembly-original-elected-central/reconcile.py",
-          "blob": "21507c334bcef43e77d6c03dfedd496a288ef820"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/1991-assembly-original-elected-central/reconciliation.csv",
-          "blob": "e06f90c766db1a31a3b85bfe7bfeede6589a0eb4"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/1991-assembly-original-elected-central/research-package.json",
-          "blob": "0e6886fa71ab77edf48e2412d30acf46ab36ddd9"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/1991-assembly-original-elected-central/runtime-candidate.json",
-          "blob": "61943d0679d56966fe4cf4fa0927b9ef726f9993"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/1991-assembly-original-elected-central/runtime-evidence.json",
-          "blob": "2b6110c05afd0d115c159241ffbda2e1439fb8cb"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/1991-assembly-original-elected-central/runtime-intake.cjs",
-          "blob": "0553d67ebee0281430d93c45ab8b1b927ecc9d34"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/1991-assembly-original-elected-central/runtime-receipt.json",
-          "blob": "458a1738c4f98332c0a24a517053c72e9946683a"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/1991-assembly-original-elected-central/runtime-remaining.json",
-          "blob": "aba3f521260bdcd13571712bdda97f2e0dad9d53"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/1991-assembly-original-elected-central/source.json",
-          "blob": "af5caf19867362b309e14e5ff4fea809ea510ee3"
-        },
-        {
-          "kind": "audit",
-          "path": "reports/pr-backlog/20261223-pr169-four-variant-adjudication.json",
-          "blob": "09f41205a37137fc98374fabdd6c6e7b6ef7a556"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/national-assembly-1991-central-winner-review.json",
-          "blob": "b55180473e1f4f59f2ee80bb0c05893e20255733"
-        },
-        {
-          "kind": "audit",
-          "path": "reports/pr-backlog/20261223-pr169-170-verified-live-closure-proof.json",
-          "blob": "44cfae191ad12519110ea4e2e71566dbca199d86"
-        }
-      ],
-      "release": {
-        "releasePR": 1302,
-        "releaseHead": "6498120b4e25396250d92abd00bbd6b237b7b574",
-        "mergeSha": "ae5bd017e47dbf6d4ce3bcf4d616e0fa7b25e8e6",
-        "regressionRun": 51236453712,
-        "visualRun": 51236453721,
-        "pagesRun": 51239181532,
-        "verifyLiveRun": 51239183545
-      },
-      "review": {
-        "scopeProof": "reports/pr-backlog/20261223-pr169-170-verified-live-closure-proof.json",
-        "initialWinners": 76,
-        "newInitialElectedFields": 4,
-        "sourceArchiveFiles": 19
-      },
-      "exclusions": [
-        "其他地理层级、完整票表、当届边界和非本公告身份字段仍分别追踪",
-        "不把首次当选公告等同所有候选字段或补选"
-      ]
-    },
-    {
-      "number": 170,
-      "head": "ee2b4bef683662308167a1b47c11c11053070f6a",
-      "reviewActor": "main-chat",
-      "reviewedBy": "蛋卷（Alex授权的唯一发布执行者）",
-      "reviewId": "20261223-closure-170-initial-election-winners-online",
-      "reviewedAtMain": "ae5bd017e47dbf6d4ce3bcf4d616e0fa7b25e8e6",
-      "scope": "data",
-      "disposition": "verified",
-      "closureApproved": true,
-      "freezeApproved": true,
-      "taskKeys": [
-        "regular:1991-12-21:national-assembly:regional:initial-winner-notice:original-batch-170"
-      ],
-      "remaining": [],
-      "dependencies": [
-        {
-          "kind": "rule",
-          "path": "AGENTS.md",
-          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
-        },
-        {
-          "kind": "rule",
-          "path": "docs/election-data-standard.md",
-          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
-        },
-        {
-          "kind": "rule",
-          "path": "config/election-data-requirements.json",
-          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
-        },
-        {
-          "kind": "rule",
-          "path": "docs/collaboration-v2.md",
-          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
-        },
-        {
-          "kind": "rule",
-          "path": "docs/release-process.md",
-          "blob": "5c25a32088775c46af8451c880e0115337442b66"
-        },
-        {
-          "kind": "rule",
-          "path": "docs/village-elections.md",
-          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
-        },
-        {
-          "kind": "rule",
-          "path": "scripts/pr_review_cache.py",
-          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
-        },
-        {
-          "kind": "runtime",
-          "path": "history-candidate-archive.js",
-          "blob": "5d8477ab740c04dc238de3d4287a28f230a0d924"
-        },
-        {
-          "kind": "runtime",
-          "path": "history-election-catalog.js",
-          "blob": "8b77623fe643e3a9b280298424526ad58a256745"
-        },
-        {
-          "kind": "runtime",
-          "path": "history-early-seat-map.js",
-          "blob": "0c5cdf2ceffc500952c78d88e4efbe19749804f3"
-        },
-        {
-          "kind": "production",
-          "path": "sources/history-expansion/national-assembly-1991-initial-winner-runtime-review.json",
-          "blob": "3b38bc2f03443e23678fa175a2794bb0d0e053b2"
-        },
-        {
-          "kind": "production",
-          "path": "sources/history-expansion/national-assembly-1991-five-counties-secondary-staging.json",
-          "blob": "cb564cef3340636bf1285341d5d2e15c27ae3f9e"
-        },
-        {
-          "kind": "production",
-          "path": "sources/history-expansion/national-assembly-1991-east-islands-minority-secondary-staging.json",
-          "blob": "df677268327b85c3a5c6fd98324ca1ff03a9b3df"
-        },
-        {
-          "kind": "production",
-          "path": "sources/history-expansion/national-assembly-1991-central-four-counties-secondary-staging.json",
-          "blob": "ff533b5bdc9b6f6633ecc1a814d6a240cff04408"
-        },
-        {
-          "kind": "production",
-          "path": "sources/history-expansion/national-assembly-1991-taoyuan-taichung-changhua-secondary-staging.json",
-          "blob": "451c040ebfdccc690337842871951ff9e421f10e"
-        },
-        {
-          "kind": "production",
-          "path": "sources/history-expansion/national-assembly-1991-south-and-taichung-city-secondary-staging.json",
-          "blob": "defc95288e4efdd03c51e60e7d9c666d83c0ff01"
-        },
-        {
-          "kind": "production",
-          "path": "sources/history-expansion/national-assembly-1991-taipei-kaohsiung-cities-secondary-staging.json",
-          "blob": "bcf296b3144af580870610347420464edc458024"
-        },
-        {
-          "kind": "audit",
-          "path": "reports/history-expansion-national-assembly-1991-roster-inventory.json",
-          "blob": "97146f419f5bdb14da3c5f088b8189696529463f"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/1991-assembly-east-islands-bulletins/evidence.json",
-          "blob": "0e80a94eff5b94299de54f4138f867ff351adfb4"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/1991-assembly-keelung-hsinchu-chiayi-bulletins/evidence.json",
-          "blob": "586cf49095a9539633e162c6a498a216eb6d8255"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/1991-assembly-miaoli-nantou-yunlin-bulletins/evidence.json",
-          "blob": "419d3ce4d35c96796e9bb66d706cbaa04a8009e7"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/1991-assembly-taichung-bulletins/evidence.json",
-          "blob": "3a018d458907deb6a5f5829e2e122ba011e43dac"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/1991-assembly-taoyuan-changhua-bulletins/evidence.json",
-          "blob": "766509a8f05f07b75c7313e869ef5753357e4422"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/1991-assembly-tainan-bulletins/evidence.json",
-          "blob": "be468c5b7bd3f4054245b43d7669c353e6f6eb43"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/1991-assembly-pingtung-kaohsiung-city-bulletins/evidence.json",
-          "blob": "db1b77079b91eed686ea785078290cbca0187053"
-        },
-        {
-          "kind": "audit",
-          "path": "reports/research-handoffs/1991-assembly-original-elected-north.md",
-          "blob": "23666141e0f4c3865d9321b3e7f3b6ece169ee90"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/1991-assembly-original-elected-north/audit-north-runtime.cjs",
-          "blob": "4d57a1e212edc5aa003a19b6931b457f40fb45b0"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/1991-assembly-original-elected-north/north-notice-rows.json",
-          "blob": "bd6bc06629857c02ff019b2fc59b6d4166925a2a"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/1991-assembly-original-elected-north/north-runtime-candidates.json",
-          "blob": "e94793ce28278298858c07e6afb9de5b0eac3281"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/1991-assembly-original-elected-north/north-runtime-evidence.json",
-          "blob": "6bd8d679ee2eabb748e77125a4e7dd4c0ec2dc81"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/1991-assembly-original-elected-north/north-runtime-reconciliation.json",
-          "blob": "fcd3004d30354d59b0ab7ab208c345508afc0159"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/1991-assembly-original-elected-north/north-runtime-remaining.json",
-          "blob": "7c9438d1acd5fd03b4e5480ecab0c42fdc4ab5da"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/1991-assembly-original-elected-north/notice-transcription.csv",
-          "blob": "245fab73f23e064d9c8f7fc1ea67fb8b7a919649"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/1991-assembly-original-elected-north/raw/cec-38157.pdf",
-          "blob": "66f8973867d35cf4e66c3755423d7c2de596b55b"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/1991-assembly-original-elected-north/reconcile.py",
-          "blob": "aa66f764ada158e144c7874c15f3d2b727964fee"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/1991-assembly-original-elected-north/reconciliation.csv",
-          "blob": "65da579e6ddced3891ccacd48acdb89a3d187111"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/1991-assembly-original-elected-north/research-package.json",
-          "blob": "a51d26d26de014a33c0324733bb3e2c206d44fc7"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/1991-assembly-original-elected-north/source.json",
-          "blob": "b22d4543d088cf44d27f97104bfc3af3b1c2f796"
-        },
-        {
-          "kind": "audit",
-          "path": "reports/pr-backlog/20261223-pr170-taipei-name-original-read.json",
-          "blob": "415f5c5fae27745238c417c29aab716821fc92a6"
-        },
-        {
-          "kind": "audit",
-          "path": "reports/pr-backlog/20261223-pr170-north-runtime-scope-proof.json",
-          "blob": "5dddb0cb7042d1e4f109bcb39fceeac7781b4650"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/national-assembly-1991-city-winner-review.json",
-          "blob": "29f6a5364ffadbb8f608efecc29d7d170a27e4f4"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/1991-assembly-taipei-city-d1-d3-bulletins/evidence.json",
-          "blob": "c941c5f124e5c5a68efa65f0280fbc4f98d38cc7"
-        },
-        {
-          "kind": "audit",
-          "path": "reports/pr-backlog/20261223-pr169-170-verified-live-closure-proof.json",
-          "blob": "44cfae191ad12519110ea4e2e71566dbca199d86"
-        }
-      ],
-      "release": {
-        "releasePR": 1302,
-        "releaseHead": "6498120b4e25396250d92abd00bbd6b237b7b574",
-        "mergeSha": "ae5bd017e47dbf6d4ce3bcf4d616e0fa7b25e8e6",
-        "regressionRun": 51236453712,
-        "visualRun": 51236453721,
-        "pagesRun": 51239181532,
-        "verifyLiveRun": 51239183545
-      },
-      "review": {
-        "scopeProof": "reports/pr-backlog/20261223-pr169-170-verified-live-closure-proof.json",
-        "initialWinners": 78,
-        "newInitialElectedFields": 1,
-        "sourceArchiveFiles": 13
-      },
-      "exclusions": [
-        "其他地理层级、完整票表、当届边界和非本公告身份字段仍分别追踪",
-        "不把首次当选公告等同所有候选字段或补选"
-      ]
-    },
-    {
-      "number": 121,
-      "head": "3fb29b7ddfb77d790a70b17f802ddd8feaf7a361",
-      "reviewActor": "main-chat",
-      "reviewedBy": "蛋卷（Alex授权的唯一发布执行者）",
-      "reviewId": "20261223-pr121-lienchiang1991-research-scope-closure",
-      "reviewedAtMain": "d8087b022705d07930535d4fadf7fdb39f602b64",
-      "scope": "data",
-      "disposition": "verified",
-      "closureApproved": true,
-      "freezeApproved": true,
-      "taskKeys": [
-        "regular:1991-12-21:national-assembly:regional:lienchiang:research-pr121-contemporary-town-return-archive"
-      ],
-      "remaining": [],
-      "dependencies": [
-        {
-          "kind": "rule",
-          "path": "AGENTS.md",
-          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
-        },
-        {
-          "kind": "rule",
-          "path": "docs/election-data-standard.md",
-          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
-        },
-        {
-          "kind": "rule",
-          "path": "config/election-data-requirements.json",
-          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
-        },
-        {
-          "kind": "rule",
-          "path": "docs/collaboration-v2.md",
-          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
-        },
-        {
-          "kind": "rule",
-          "path": "docs/release-process.md",
-          "blob": "5c25a32088775c46af8451c880e0115337442b66"
-        },
-        {
-          "kind": "rule",
-          "path": "docs/village-elections.md",
-          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
-        },
-        {
-          "kind": "rule",
-          "path": "scripts/pr_review_cache.py",
-          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
-        },
-        {
-          "kind": "runtime",
-          "path": "history-coverage.js",
-          "blob": "f3806ca78e1af26c2d05a684ba1d7f7230947b3e"
-        },
-        {
-          "kind": "runtime",
-          "path": "history-loader.js",
-          "blob": "b5f67e726edd9c2f8c6e07fc6e70467e608d5741"
-        },
-        {
-          "kind": "production",
-          "path": "sources/history-expansion/research/1991-lienchiang-assembly-local-returns/evidence.json",
-          "blob": "c1e6593358cdcbbd1444bcc4eff5e012fb1be226"
-        },
-        {
-          "kind": "production",
-          "path": "sources/history-expansion/research/1991-lienchiang-assembly-local-returns/newspaper-replay.json",
-          "blob": "7924df9aea48230e0e43bee4c316eaabbd3d525b"
-        },
-        {
-          "kind": "production",
-          "path": "reports/research-handoffs/20261223-lienchiang1991-page45-electorates.json",
-          "blob": "42326ba5d2ff68d8f67600d9d936bcedc05aa50d"
-        },
-        {
-          "kind": "production",
-          "path": "reports/research-handoffs/20261223-lienchiang1991-original-scope.json",
-          "blob": "01d916bdea16acf58f73b5f515cac3990a8ef68e"
-        },
-        {
-          "kind": "evidence",
-          "path": "reports/research-handoffs/lienchiang-1991-assembly-town-evidence.md",
-          "blob": "1078bae9964f937195cf30acb0b8e364e374fdcc"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/lienchiang-1991-assembly-town-evidence/ORIGINAL-REPLAY.md",
-          "blob": "6a9fa92383d7ac4405c9f0ef81225827ec45f0be"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/lienchiang-1991-assembly-town-evidence/registered-voters-candidate.json",
-          "blob": "86d283f923e42a8ac5aa1972f2911b55c5a62f3c"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/lienchiang-1991-assembly-town-evidence/replay-candidate.py",
-          "blob": "a3fe095ddfee3d104f98b976716b61f149f3760a"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/lienchiang-1991-assembly-town-evidence/returns.json",
-          "blob": "b5016fd0d1d4346e07cfd88edc8ab8651e5c5cfd"
-        },
-        {
-          "kind": "evidence",
-          "path": "sources/history-expansion/research/lienchiang-1991-assembly-town-evidence/verify.py",
-          "blob": "dab7d2d113967ee06e988231048f21153bf4308f"
-        },
-        {
-          "kind": "audit",
-          "path": "reports/pr-backlog/20261223-pr121-lienchiang1991-archive-closure-proof.json",
-          "blob": "44c422e037753cae6758c1b81a4bfb68d4ebe9ba"
-        }
-      ],
-      "release": {
-        "releasePR": 1304,
-        "releaseHead": "f43d838bb435572a4c70a799806fa3df345260bf",
-        "mergeSha": "d8087b022705d07930535d4fadf7fdb39f602b64",
-        "regressionRun": 51244558633,
-        "visualRun": 51244558663,
-        "pagesRun": 51246921210,
-        "verifyLiveRun": 51246923149
-      },
-      "review": {
-        "scopeProof": "reports/pr-backlog/20261223-pr121-lienchiang1991-archive-closure-proof.json",
-        "sourceArchiveFiles": 6,
-        "priorClosure": 456,
-        "netNew": 0,
-        "existingCandidateVoteCells": 12,
-        "existingRegisteredVoters": 4,
-        "derivedValidVotes": 4,
-        "loaderRebase": "Only village cache-key strings changed in follow-on Changhua candidate, unchanged 1991 coverage and evidence; prior publication verified 6/6; protected release retests loader."
-      },
-      "exclusions": [
-        "同期报道不是签章清册，实际四乡实投及无效票未填；保留2475与2445差30及南竿差1。",
-        "159c53f3721271d143cb2155、ccc46a7910614ce66a6a7d1b、e5c840f6219e37e97b87e7fd仍存在；不销正式目标缺口，不把研究归档结案计入数据增量。"
       ]
     }
   ],

@@ -109,6 +109,42 @@ function reconcileMatsu1991(s){
  return {checks,issues};
 }
 function reconcile(s){
+ if(s?.year===2002&&s.electionDate==='2002-01-26'&&s.office==='council'&&s.ballot==='plains'&&['10001','10006'].includes(s.countyCode)){
+  // The two direct A rows have an audited one-vote arithmetic disagreement.
+  // Authoritative current district treatment uses exact candidate sums and all direct D towns;
+  // never overwrite the original A variant or turn a missing village statistic into zero.
+  const fail=(scope,field)=>({checks:0,issues:[{scope,field,state:'conflict'}]}),same=(a,b)=>JSON.stringify(a)===JSON.stringify(b),readJson=p=>read(p,f=>JSON.parse(fs.readFileSync(f)));
+  const p=readJson('reports/research-handoffs/20261223-2002-plains-taipei-taichung-preflight/materialized-proof.json')[s.countyCode],r=readJson('reports/research-handoffs/20261223-2002-plains-taipei-taichung-preflight/next-proof.json'),ds=readJson('assets/history-local-2002.json'),local=readJson('assets/history-council-town-2002.json');
+  const expected=s.countyCode==='10001'?{rows:1008,maps:234,towns:29,A:[13722,5706,5584,122],D:[13722,5707,5585,122]}:{rows:377,maps:147,towns:21,A:[2666,1423,1388,35],D:[2666,1422,1387,35]};
+  const statFields=['registered_voters','ballots_cast','valid_votes','invalid_votes'],m=s.historicalReferenceScope?.unitCodes??{},variant=s.sourceDistrictVariant;
+  if(!p||s.nature!=='regular'||s.county!==p.county||s.coverageScope!=='council2002_checked_towns'||s.mapRenderable!==false||s.units?.length!==expected.rows||Object.keys(p.units).length!==expected.rows||Object.keys(m).length!==expected.maps||!same(s.coverage,p.coverage)||!same(s.provenance,p.sourcePins)||!same(variant,p.sourceDistrictVariant)||!same(variant?.cecFixedAndDirectDistrict,expected.A)||!same(variant?.directTownRollupAndFormal,expected.D)||variant.candidateVoteTotal!==expected.D[2]||s.verification?.cec?.directVillageVotesCrosschecked!==false||s.verification?.cec?.directTownParentsCrosschecked!==true)return fail(s.county,'plains2002_scope');
+  const cc=ds.contests.find(c=>c.contest_id===p.cid),cands=ds.candidacies.filter(c=>c.contest_id===p.cid),ids=new Map(s.candidates.map(c=>[c.id,c.number]));
+  if(!cc||!same(statFields.map(k=>cc[k]),expected.D)||ids.size!==cands.length||s.candidates.length!==cands.length||cands.reduce((z,c)=>z+c.votes,0)!==expected.D[2]||!cands.every(c=>s.candidates.some(a=>a.id===c.candidacy_id&&a.number===c.ballot_number&&a.nameOfficial===c.candidate_name_official&&a.party===c.party_name&&a.officialElected===c.elected_official)))return fail(s.county,'plains2002_formal_district');
+  const mountain=readJson('assets/village-elections/2002-council-mountain/'+s.countyCode+'.json'),town=readJson('assets/village-elections/2002-township-regional/'+s.countyCode+'.json'),geoms=readJson(p.mapFile),mi=new Map(mountain.units.map(x=>[x.id,x])),ti=new Map(town.units.map(x=>[x.id,x])),gi=new Map(geoms.map(x=>[x.id,x])),seen=new Set,refs=new Set;
+  let checks=0;
+  for(const u of s.units){
+   const z=p.units[u.id],mid=m[u.id]??null,a=z&&mi.get(z[13]),b=z&&ti.get(z[14]),f=gi.get(mid),missing=statFields.filter(k=>u.statistics[k]===null);
+   if(!z||seen.has(u.id)||u.sourceCode!==null||u.originalReportingKey!==null||u.originalReportingCode!==null||u.directCECOriginalVillageVotesCrosschecked!==false||u.boundaryStatus!=='missing'||u.unitType!=='village'||
+    !same([u.nameOfficial,u.townCode,u.town,u.townOfficial,u.contestId,u.districtCode,mid,statFields.map(k=>u.statistics[k]),u.votes,u.originalTownKey,u.invalidVotesBasis,u.derivedVoteZeros,u.missingStatisticsFields??null],z.slice(0,13))||
+    (missing.length?(u.statisticsCoverage!=='partial_original'||u.originalMissingStatisticsAsPrinted!=='--'||!same(missing,u.missingStatisticsFields)):(u.statisticsCoverage==='partial_original'))||
+    (u.statistics.valid_votes===null&&u.votes.some(([,v])=>v!==0))||
+    (u.invalidVotesBasis==='derived_from_printed_cast_minus_valid'&&(u.statistics.invalid_votes!==0||u.statistics.ballots_cast!==u.statistics.valid_votes||u.statistics.valid_votes===null))||
+    !a||a.nameOfficial!==u.nameOfficial||a.townCode!==u.townCode||a.name!==u.name)return fail(u.id,'plains2002_row_provenance');
+   seen.add(u.id);
+   if(mid){if(refs.has(mid)||u.historicalHouseholdVillageCode!==mid||!b||b.nameOfficial!==u.nameOfficial||b.townCode!==u.townCode||mountain.historicalReferenceScope.unitCodes[a.id]!==mid||town.historicalReferenceScope.unitCodes[b.id]!==mid||f?.townId!==u.townCode||f?.nameOfficial!==u.nameOfficial||!f?.d)return fail(u.id,'plains2002_reference');refs.add(mid)}
+   else if(u.historicalHouseholdVillageCode!==undefined)return fail(u.id,'plains2002_bad_reference');checks+=3;
+  }
+  const ts=new Set(s.units.map(u=>u.townCode)),issues=[],cp=local.contests.find(c=>c.contest_id===p.cid);if(ts.size!==expected.towns||Object.keys(p.parents).length!==expected.towns||!cp||refs.size!==expected.maps)return fail(s.county,'plains2002_parent_scope');
+  for(const tc of ts){
+   const a=p.parents[tc],rows=s.units.filter(u=>u.townCode===tc);if(!a||rows.some(u=>!same(u.originalTownKey,a.code)||u.town!==a.town))return fail(tc,'plains2002_town');
+   const official=Object.fromEntries(cp.rows.filter(c=>c.town===a.town).map(c=>[String(c.ballot_number),c.votes]));if(!Object.keys(official).length||!Object.entries(official).every(([no,v])=>a.votes[no]===v)||!Object.entries(a.votes).every(([no,v])=>official[no]===v))return fail(tc,'plains2002_formal_town_parent');
+   const stats=Object.fromEntries(statFields.map((k,i)=>[k,a.stats[i]]));for(const k of statFields){const values=rows.map(u=>u.statistics[k]).filter(Number.isSafeInteger);if(values.reduce((n,v)=>n+v,0)>stats[k])return fail(tc,'plains2002_known_stats_over_parent')}
+   const q=compare(rows,ids,stats,a.votes);checks+=q.checks;issues.push(...q.issues.map(x=>({...x,scope:tc})));
+  }
+  const dsum=statFields.map((_,i)=>Object.values(p.parents).reduce((z,a)=>z+a.stats[i],0)),dv=Object.fromEntries(cands.map(c=>[c.ballot_number,Object.values(p.parents).reduce((z,a)=>z+(a.votes[c.ballot_number]??0),0)]));
+  if(!same(dsum,expected.D)||cands.some(c=>dv[c.ballot_number]!==c.votes)||r.districtVariants[s.countyCode].candidateVoteTotal!==expected.D[2])return fail(s.county,'plains2002_district_parent');
+  return {checks,issues};
+ }
  if(s?.coverageScope==='council2002_changhua_nccu_tv_parent_checked'){
   // One documented source-scope exception: direct CEC village L/T is unavailable.
   // Keep the ordinary CEC original-key gate for every other regional shard.
