@@ -17778,6 +17778,221 @@
       }
     },
     {
+      "number": 883,
+      "head": "e3dae281e87b31b8e69bb6e4733c61bbc16a3884",
+      "reviewActor": "main-chat",
+      "reviewedBy": "蛋卷（Alex授权的唯一正式发布执行者）",
+      "reviewId": "20261223-pr883-full-research-county-recount-query-archive",
+      "reviewedAtMain": "f94e30ef311c57ab0d796340781383d3bf1c85ec",
+      "scope": "data",
+      "disposition": "verified",
+      "closureApproved": true,
+      "freezeApproved": true,
+      "taskKeys": [
+        "court-recount:2026-12-14:mayor:10015",
+        "regular:2026-11-28:10015:pr883-fixed-344-query-archive"
+      ],
+      "remaining": [],
+      "dependencies": [
+        {
+          "kind": "rule",
+          "path": "AGENTS.md",
+          "blob": "1a0cd35af4b0d4f548b949d5cf9bf0421d6bbe7f"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/election-data-standard.md",
+          "blob": "1b8dece383572ca51d476230c46bdcc8ac56197b"
+        },
+        {
+          "kind": "rule",
+          "path": "config/election-data-requirements.json",
+          "blob": "bb5fa2e7c3e82ea17d9f2cc4a28e39d745e34cd3"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/collaboration-v2.md",
+          "blob": "d786d6295e04bec81d37767e315d8fca3bc4bc6b"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/release-process.md",
+          "blob": "5c25a32088775c46af8451c880e0115337442b66"
+        },
+        {
+          "kind": "rule",
+          "path": "docs/village-elections.md",
+          "blob": "9cf626cb2c2094c0c24116e96e07bac89a955473"
+        },
+        {
+          "kind": "rule",
+          "path": "scripts/pr_review_cache.py",
+          "blob": "bd7abec3b4459480c092edca564b7e8db839beeb"
+        },
+        {
+          "path": "assets/history-2026.json",
+          "kind": "production",
+          "blob": "bcab9af5932fbec3f7eea1a23b8af52ee600ccc3"
+        },
+        {
+          "path": "assets/history-2026-readjudicated-results.json",
+          "kind": "production",
+          "blob": "c2e2b39eac8c5e03b16f9522a89e10d7ae1eccbb"
+        },
+        {
+          "path": "assets/village-elections/2026-mayor-regional/10015.json",
+          "kind": "production",
+          "blob": "c993258051afee78215ae042ef1008477ea8b7a6"
+        },
+        {
+          "path": "assets/village-elections/2026-council-regional/10015.json",
+          "kind": "production",
+          "blob": "8c0053ed02ac1dcb1fb828e819802b7d29c1ec03"
+        },
+        {
+          "path": "assets/village-elections/2026-council-plains/10015.json",
+          "kind": "production",
+          "blob": "a8217cef6e9a77648137c1727c25a9bcdc9819d5"
+        },
+        {
+          "path": "assets/village-elections/2026-council-mountain/10015.json",
+          "kind": "production",
+          "blob": "cfa9848f476b399d20d3e1bcc034094e9860ec0f"
+        },
+        {
+          "path": "assets/village-elections/2026-township-regional/10015.json",
+          "kind": "production",
+          "blob": "e04f62bffa904071c757c42fe7f5ba8dd9d473ac"
+        },
+        {
+          "path": "history-cec-2026-recount.js",
+          "kind": "runtime",
+          "blob": "b65873692a9532731e60d3e986a78cef954bd096"
+        },
+        {
+          "path": "index.html",
+          "kind": "runtime",
+          "blob": "9e959532a03c88b9fc75caf510885592ac0eab5b"
+        },
+        {
+          "path": "map-v60.html",
+          "kind": "runtime",
+          "blob": "666b1230b913182730b06400d6e5db32ba5b2346"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-hualien-precinct-query-crosscheck/CHECKSUMS.sha256",
+          "kind": "evidence",
+          "blob": "b618921e34200152a5a2c38001baa7059cfbd5f7"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-hualien-precinct-query-crosscheck/COUNTY-RECOUNT-HANDOFF.md",
+          "kind": "evidence",
+          "blob": "8c915d7c1933181d49f8a62724283e883e87fbd0"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-hualien-precinct-query-crosscheck/HANDOFF.md",
+          "kind": "evidence",
+          "blob": "ecd30281dbdf5900650aac3af8609f4a1f0f8c2b"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-hualien-precinct-query-crosscheck/cec-turnout.txt",
+          "kind": "evidence",
+          "blob": "259286bf52ec190ea9766391e00722bd359c6e3b"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-hualien-precinct-query-crosscheck/county-recount-control.json",
+          "kind": "evidence",
+          "blob": "c7054e8d74368767698fab32a15a06d66ce05cdb"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-hualien-precinct-query-crosscheck/county-recount-sources.json",
+          "kind": "evidence",
+          "blob": "30e33c8745e6d0277d055a33b5cd57ee6c472471"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-hualien-precinct-query-crosscheck/county-recount-versions.json",
+          "kind": "evidence",
+          "blob": "57d77ce0274d31d5b9c454e3bc32e528acc9c088"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-hualien-precinct-query-crosscheck/county-scope.tsv",
+          "kind": "evidence",
+          "blob": "95b7116441eb55ab22dc1f06bf5e4c876adc9774"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-hualien-precinct-query-crosscheck/court-115-039.pdf",
+          "kind": "evidence",
+          "blob": "6f1516516a806f14e566563255f3a5699f9abd1e"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-hualien-precinct-query-crosscheck/research-package.json",
+          "kind": "evidence",
+          "blob": "986cce0049b69acb0b9b27d7f24e6b1dad39dc73"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-hualien-precinct-query-crosscheck/sources.json",
+          "kind": "evidence",
+          "blob": "353c422a7c29137d8f9f524319afd79dec5ef899"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-hualien-precinct-query-crosscheck/taichang-scope-hold.json",
+          "kind": "evidence",
+          "blob": "34c4b595145ad3c26355a1bd4437cee51eef3a73"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-hualien-precinct-query-crosscheck/verify-county-recount.py",
+          "kind": "evidence",
+          "blob": "de7a82ef5c49204726c5cfc6902230bbbee1ac0e"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-hualien-precinct-query-crosscheck/verify-taichang-publication.py",
+          "kind": "evidence",
+          "blob": "00ab2928484834bcb128b4330bd9f9d440ac3288"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-hualien-precinct-query-crosscheck/verify.py",
+          "kind": "evidence",
+          "blob": "fe2c57703da9cfcb6338173149e5032a56125225"
+        },
+        {
+          "path": "sources/history-expansion/research/2026-hualien-precinct-query-crosscheck/yuli-taichang.json",
+          "kind": "evidence",
+          "blob": "fc57b26533d9ec1347755989e8430c4c40494bba"
+        },
+        {
+          "path": "reports/pr-backlog/20261223-pr883-and-pr887-recount-statistics-preflight.json",
+          "kind": "audit",
+          "blob": "8d132436b802b08757203d8372e09dd74584a6f1"
+        }
+      ],
+      "release": {
+        "releasePR": 1223,
+        "releaseHead": "40a616b25fd9b640abdcd22f60088477cfbed1bc",
+        "mergeSha": "0dd507cb26158c3ddc4879c8b42a8d8977aaaffb",
+        "regressionRun": 50775879431,
+        "visualRun": 50775879459,
+        "pagesRun": 50778291771,
+        "verifyLiveRun": 50778293618
+      },
+      "review": {
+        "scopeProof": "reports/pr-backlog/20261223-pr883-and-pr887-recount-statistics-preflight.json",
+        "existingRecountCandidateVotes": 4,
+        "originalQueryRows": 344,
+        "originalVillageBallotScopes": 5,
+        "sourceFilesIndependentlyRedownloaded": 6,
+        "publicPinsVerifiedBeforeCandidate": 7,
+        "fixedArchiveFiles": 16,
+        "newCourtReportedInvalidField": 2993,
+        "newFieldNotInPriorRelease": true,
+        "latestReleaseMustDeployAndVerifyExactRuntime": true
+      },
+      "exclusions": [
+        "法院同次重计无效票2993为本批补入；1223既有发布凭证只证明先前4项正式重计候选票，本批新字段须经最新正式发布和受控独立线上门禁后才计入。",
+        "泰昌里0304/0305第14邻原资料重列，二所均同里，五种初次开票整里结果已独立逐项闭合。不拆分邻别，不把范围证据误作法定界。",
+        "玉里镇五套任务 village:2026-mayor-regional:10015:10015030、village:2026-council-regional:10015:10015030、village:2026-council-plains:10015:10015030、village:2026-council-mountain:10015:10015030、village:2026-township-regional:10015:10015030 原样保留；法定边界、跨届一致性、未取得司法下级票表及实投均不是本研究已交付原件能裁定的范围。"
+      ]
+    },
+    {
       "number": 887,
       "head": "7d7a5c86ae17c80e75f9a9f0e57c304c9015242b",
       "reviewActor": "main-chat",

@@ -1154,6 +1154,15 @@
   const seats=[...result.partySeats.values()].reduce((a,b)=>a+b,0);
   const incomplete=archivedCouncil()&&!county?' · 金门县完整明细待补':'';
   el('historySummary').textContent=(allLegislative()?'共 '+result.areas+'组分票种统计':result.areas+legendAreaUnit())+' · '+rows.length+'条候选人记录 · '+(allLegislative()?'各票种分别统计':seats+(areaLeading()?legendAreaUnit()+'领先':'席当选'))+' · '+(metric==='share'?'得票率分级':metric==='votes'?'得票数分级':areaLeading()?'本地得票领先':'当选结果')+incomplete+(unmatchedDistricts.size?' · '+unmatchedDistricts.size+'个历史选区范围与当前地图不一致，已暂不着色':'');
+  if(presidentialMode&&presidentialOffice==='president'&&presidentialYear===2004&&snapshotData?.judicialRecount){
+   const judicial=snapshotData.judicialRecount,fmt=n=>Number(n).toLocaleString('zh-CN');
+   const panel=document.createElement('section');panel.id='history2004JudicialRecount';panel.className='history-boundary-note';
+   const title=document.createElement('strong');title.textContent='全部地区司法验票结果（2004年11月4日）';panel.append(title);
+   const result=document.createElement('p');result.textContent='陈水扁／吕秀莲 '+fmt(judicial.candidateVotes[0])+'票；连战／宋楚瑜 '+fmt(judicial.candidateVotes[1])+'票。相差 '+fmt(judicial.margin)+'票，当选不变。';panel.append(result);
+   const initial=document.createElement('p');initial.textContent='3月20日中选会初次开票全部地区：'+judicial.initialNational.votes.map(fmt).join('／')+'票；下方地方得票、统计与地图均为初次开票，不是司法验票后的地方结果。';panel.append(initial);
+   const source=document.createElement('a');source.href=judicial.source;source.target='_blank';source.rel='noopener noreferrer';source.textContent='法院原始新闻稿';panel.append(source);root.append(panel);
+   el('historySummary').append(' · 地方明细：初次开票');
+  }
   if(!rows.length){showHistoryEmpty(root,result.rows.length>0,!!(search||partyFilter));return}
   const wrap=document.createElement('div');wrap.className='history-table-wrap';
   const table=document.createElement('table');table.className='history-candidate-table history-mobile-list';
@@ -1794,6 +1803,7 @@
   }
   else if(presidentialMode)el('historyBoundaryNote').textContent='县市和乡镇市区按当届归属显示，边界采用现行底图近似；'+
    '颜色表示各地区最高票候选人所属政党；无党籍及连署统一为黑色，候选人仍分别列示。';
+  if(presidentialMode&&presidentialOffice==='president'&&snapshotData?.year===2004&&snapshotData.judicialRecount){const note=el('historyBoundaryNote'),a=document.createElement('a');note.textContent='2004年司法验票最终全部地区得票：陈水扁／吕秀莲6,461,177票、连战／宋楚瑜6,435,614票（相差25,563票），当选不变。县市、乡镇及村里地图和明细保留3月20日中选会初次开票结果；下级司法重验原表尚未取得，不下分全部地区差额。';a.href=snapshotData.judicialRecount.source;a.target='_blank';a.rel='noopener noreferrer';a.textContent='法院原始新闻稿';note.append(' ',a);}
  }
   renderPartialCouncilReturns();
   renderLegacyCouncilCountyProfile();
@@ -2317,6 +2327,7 @@
    metadata[0]='资料来源：中央选举委员会、政大选举研究中心';
    metadata.push(mayorTownView()?'台北市全市及12区计票版本：法院重计结果。':'台北市全市计票版本：法院重计结果。');
   }
+  if(presidentialMode&&presidentialOffice==='president'&&snapshotData?.year===2004&&snapshotData.judicialRecount)metadata.push('2004年全部地区司法验票：6,461,177／6,435,614；本地图与地方明细为3月20日初次开票，不是下级重验。');
   const boundaries=(historyItems()||[]).map(HistoryCore.historicalBoundaryStatus);if(boundaries.includes('unresolved'))metadata.push('地图含范围或边界待核区域；选举票表独立保留。');if(boundaries.includes('approximate'))metadata.push('历史轮廓采用现行或沿革对应图形近似重建，并非当届精确测绘边界。');
   return metadata;
  }

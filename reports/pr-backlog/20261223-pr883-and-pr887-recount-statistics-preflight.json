@@ -1,0 +1,392 @@
+{
+  "schemaVersion": 1,
+  "status": "independently_verified_staged_archive_not_closed",
+  "sourcePR": 883,
+  "fixedHead": "e3dae281e87b31b8e69bb6e4733c61bbc16a3884",
+  "baselineMain": "1d3ab67879d938ef769f8fb289a163b58d6a1c1b",
+  "originalScope": "344 original ordinary station query scope crosscheck, Taichang original whole-village result, independently published county court recount; no neighbor allocation or historical geometry claim",
+  "fixedResearchFiles": [
+    [
+      "sources/history-expansion/research/2026-hualien-precinct-query-crosscheck/CHECKSUMS.sha256",
+      true,
+      "e158d89f7a2debdbc70f3509e91eed825291b234c9b1ee57b0737476f303f62d"
+    ],
+    [
+      "sources/history-expansion/research/2026-hualien-precinct-query-crosscheck/COUNTY-RECOUNT-HANDOFF.md",
+      true,
+      "9f2cfda2311b2ed95bb4f45b458f488457fc962affb9a1a453676aaaa26361d9"
+    ],
+    [
+      "sources/history-expansion/research/2026-hualien-precinct-query-crosscheck/HANDOFF.md",
+      true,
+      "df97bd05420bce0913dd4c737008db8ccef887c378d2798433666b902fec8856"
+    ],
+    [
+      "sources/history-expansion/research/2026-hualien-precinct-query-crosscheck/cec-turnout.txt",
+      true,
+      "7dc4569470439c31c1711835dda47782a7eae138238f6320f79040f0b2dba31d"
+    ],
+    [
+      "sources/history-expansion/research/2026-hualien-precinct-query-crosscheck/county-recount-control.json",
+      true,
+      "f2101ed18e3eca3aaeb095d159dc9aeb81981029183fe352420cb85663f8b0ec"
+    ],
+    [
+      "sources/history-expansion/research/2026-hualien-precinct-query-crosscheck/county-recount-sources.json",
+      true,
+      "3d9033fe171cf01646a71d0f7602d35b3fd91f60b929145e26147b6d6d4a30b5"
+    ],
+    [
+      "sources/history-expansion/research/2026-hualien-precinct-query-crosscheck/county-recount-versions.json",
+      true,
+      "8f90a6c1286baf7efd1d0c45c20c64cbbd61d33306c8ad472d9d6e2b5e045a61"
+    ],
+    [
+      "sources/history-expansion/research/2026-hualien-precinct-query-crosscheck/county-scope.tsv",
+      true,
+      "f662d199f1c8ddaf06a7de334afd4658f84ac59e414902ec2395ca327f963c0e"
+    ],
+    [
+      "sources/history-expansion/research/2026-hualien-precinct-query-crosscheck/court-115-039.pdf",
+      true,
+      "bc9e8902afaa22607045e1c1cccf1b3c82eda7617a94da99cfa63def7f4d6bd5"
+    ],
+    [
+      "sources/history-expansion/research/2026-hualien-precinct-query-crosscheck/research-package.json",
+      true,
+      "7f00795c72b162cca4a1ba40d8b1896ebe743336873549e8a6485e28db99f401"
+    ],
+    [
+      "sources/history-expansion/research/2026-hualien-precinct-query-crosscheck/sources.json",
+      true,
+      "8421ffa014fa0efa1e836f2d64f526f302c765061217c851630c2bce65679924"
+    ],
+    [
+      "sources/history-expansion/research/2026-hualien-precinct-query-crosscheck/taichang-scope-hold.json",
+      true,
+      "2e1e08e30b5cfc72dc5204611eec075d14fe270836741c5db45f4348273c34e6"
+    ],
+    [
+      "sources/history-expansion/research/2026-hualien-precinct-query-crosscheck/verify-county-recount.py",
+      true,
+      "f03037c29e0fa31abbab69ae49675c5a843c8516371670e10d809ab239dd5901"
+    ],
+    [
+      "sources/history-expansion/research/2026-hualien-precinct-query-crosscheck/verify-taichang-publication.py",
+      true,
+      "939b5feb39bd94fe043f512add2cf0e8da825ce80bad47be1811354443ccd5f9"
+    ],
+    [
+      "sources/history-expansion/research/2026-hualien-precinct-query-crosscheck/verify.py",
+      true,
+      "fc028ac0f4962b0a6e02cd25060c2c4dc094989006859a7563a8ffaa2a752697"
+    ],
+    [
+      "sources/history-expansion/research/2026-hualien-precinct-query-crosscheck/yuli-taichang.json",
+      true,
+      "4e7b1c4520b82ee692eabd7d4b49ca559a4362dd7537db86313a2ad93ed36dda"
+    ]
+  ],
+  "productionBeforeCandidate": [
+    [
+      "assets/history-2026.json",
+      true,
+      "bcab9af5932fbec3f7eea1a23b8af52ee600ccc3",
+      "9ac37179a387a52deccdb828dd44c2e3190c48cd731173a5cdbf83c0b844793a"
+    ],
+    [
+      "history-cec-2026-recount.js",
+      true,
+      "4fba9324c13fae7b8ac144f1c131c49bc86789e2",
+      "414d6a0638170bbd4366235abcc3e77a168042504bb853ec99dc11d96f578285"
+    ],
+    [
+      "assets/village-elections/2026-mayor-regional/10015.json",
+      true,
+      "c993258051afee78215ae042ef1008477ea8b7a6",
+      "2bbaaeeadb6643e83a7fb2a91d6fad70ade269a852c751079356c7e8f962fdd3"
+    ],
+    [
+      "assets/village-elections/2026-council-regional/10015.json",
+      true,
+      "8c0053ed02ac1dcb1fb828e819802b7d29c1ec03",
+      "c3bfb52bbf001459d50689f25155f6bf4e1c123af09b756579d13464f98a4d61"
+    ],
+    [
+      "assets/village-elections/2026-council-plains/10015.json",
+      true,
+      "a8217cef6e9a77648137c1727c25a9bcdc9819d5",
+      "f6f7191eb854d7ef64831b5dce2870096551e001c6790d0e300fb462692b508d"
+    ],
+    [
+      "assets/village-elections/2026-council-mountain/10015.json",
+      true,
+      "cfa9848f476b399d20d3e1bcc034094e9860ec0f",
+      "77d4b498902c62a437c6b2870d47c688b747ab6fcb58ec999a5703f446f0ea19"
+    ],
+    [
+      "assets/village-elections/2026-township-regional/10015.json",
+      true,
+      "e04f62bffa904071c757c42fe7f5ba8dd9d473ac",
+      "05f8d704d091225412481c782b139e0fe7157227085392572d2d9cf75851e075"
+    ]
+  ],
+  "freshOriginalSHA256": {
+    "court.pdf": "bc9e8902afaa22607045e1c1cccf1b3c82eda7617a94da99cfa63def7f4d6bd5",
+    "01.json": "40818c420e9da33b5bfbff725087638750bfaeef9185bf77c1fff3cf7e190a11",
+    "02.json": "d326d68111f07f6e4949edc85b659d50276ce5d8a643070618fd14df5c154e27",
+    "03.json": "bfefaafd0f4cc6c1ad643b305bfc9fb36654fd0742d11e49fa35c9967935a0f9",
+    "c842.pdf": "9c3b2a69c30922bdda8d738fb94e3a59ffb100255ca71060b148a2f63fa28e6e",
+    "bulletin.pdf": "af55fd2e7f1677e277b9f03e3f76b7dee5f3deae5ba2e02b8fca99f45ee6941c",
+    "taichung-court.pdf": "432984f740a4eced0e66adf154da068cd7a58ebdb0471a66d375d88d17711d19"
+  },
+  "scopeRowsChecked": 344,
+  "ordinaryScopeStatusCounts": {
+    "labels_agree_not_legal_boundary": 342,
+    "overlap_remains_unresolved": 2
+  },
+  "exactThreeQueryOverlaps": {
+    "01.json": [
+      [
+        "030",
+        "004",
+        "泰昌里",
+        "0304",
+        "1-10,14"
+      ],
+      [
+        "030",
+        "004",
+        "泰昌里",
+        "0305",
+        "11-20"
+      ]
+    ],
+    "02.json": [
+      [
+        "030",
+        "004",
+        "泰昌里",
+        "0304",
+        "1-10,14"
+      ],
+      [
+        "030",
+        "004",
+        "泰昌里",
+        "0305",
+        "11-20"
+      ]
+    ],
+    "03.json": [
+      [
+        "030",
+        "004",
+        "泰昌里",
+        "0304",
+        "1-10,14"
+      ],
+      [
+        "030",
+        "004",
+        "泰昌里",
+        "0305",
+        "11-20"
+      ]
+    ]
+  },
+  "publishedFirstCountVillageRows": [
+    {
+      "dataset": "2026-mayor-regional",
+      "unitId": "2026-11-28:mayor:10015:玉里鎮:泰昌里",
+      "openingStatistics": {
+        "valid_votes": 509,
+        "invalid_votes": 10,
+        "ballots_cast": 519,
+        "registered_voters": 1051
+      },
+      "openingVotes": {
+        "1": 90,
+        "2": 181,
+        "3": 236,
+        "4": 2
+      }
+    },
+    {
+      "dataset": "2026-council-regional",
+      "unitId": "2026-11-28:council:10015:04:玉里鎮:泰昌里",
+      "openingStatistics": {
+        "valid_votes": 407,
+        "invalid_votes": 18,
+        "ballots_cast": 425,
+        "registered_voters": 892
+      },
+      "openingVotes": {
+        "1": 31,
+        "2": 113,
+        "3": 20,
+        "4": 94,
+        "5": 149
+      }
+    },
+    {
+      "dataset": "2026-council-plains",
+      "unitId": "2026-11-28:council:10015:07:玉里鎮:泰昌里",
+      "openingStatistics": {
+        "registered_voters": 113,
+        "ballots_cast": 66,
+        "valid_votes": 62,
+        "invalid_votes": 4
+      },
+      "openingVotes": {
+        "1": 11,
+        "2": 25,
+        "3": 26
+      }
+    },
+    {
+      "dataset": "2026-council-mountain",
+      "unitId": "2026-11-28:council:10015:10:玉里鎮:泰昌里",
+      "openingStatistics": {
+        "registered_voters": 46,
+        "ballots_cast": 28,
+        "valid_votes": 27,
+        "invalid_votes": 1
+      },
+      "openingVotes": {
+        "1": 10,
+        "2": 17
+      }
+    },
+    {
+      "dataset": "2026-township-regional",
+      "unitId": "2026-11-28:township:10015:10015030:玉里鎮:泰昌里",
+      "openingStatistics": {
+        "valid_votes": 497,
+        "invalid_votes": 22,
+        "ballots_cast": 519,
+        "registered_voters": 1051
+      },
+      "openingVotes": {
+        "1": 267,
+        "2": 230
+      }
+    }
+  ],
+  "courtStatistics": {
+    "mayor:10015": {
+      "invalidVotes": 2993,
+      "source": "https://www.judicial.gov.tw/tw/cp-1888-1667962-d4251-1.html",
+      "publicationDate": "2026-12-14",
+      "pdfSHA256": "bc9e8902afaa22607045e1c1cccf1b3c82eda7617a94da99cfa63def7f4d6bd5",
+      "candidateVotes": [
+        41006,
+        62548,
+        62786,
+        621
+      ],
+      "scope": "county",
+      "actualBallotsCast": null
+    },
+    "council:66000:04": {
+      "invalidVotes": 1806,
+      "source": "https://www.judicial.gov.tw/tw/cp-1888-1665964-d2623-1.html",
+      "publicationDate": "2026-12-11",
+      "pdfSHA256": "432984f740a4eced0e66adf154da068cd7a58ebdb0471a66d375d88d17711d19",
+      "candidateVotes": [
+        5139,
+        9791,
+        22816,
+        18428,
+        216,
+        13348,
+        24644,
+        11068,
+        11383
+      ],
+      "scope": "district",
+      "actualBallotsCast": null
+    }
+  },
+  "historicalCourtSource": "https://www.judicial.gov.tw/tw/cp-1888-1667962-d4251-1.html",
+  "cecRecertifiedSource": "https://web.cec.gov.tw/central/article/66717",
+  "existingOfficialCountyVotes": [
+    41006,
+    62548,
+    62786,
+    621
+  ],
+  "courtStatisticsNew": {
+    "mayor:10015": 2993,
+    "council:66000:04": 1806
+  },
+  "courtInvalidFieldsCount": 2,
+  "retainedTasks": [
+    {
+      "id": "village:2026-council-mountain:10015:10015030",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review"
+      ]
+    },
+    {
+      "id": "village:2026-council-plains:10015:10015030",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review"
+      ]
+    },
+    {
+      "id": "village:2026-council-regional:10015:10015030",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review"
+      ]
+    },
+    {
+      "id": "village:2026-mayor-regional:10015:10015030",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review"
+      ]
+    },
+    {
+      "id": "village:2026-township-regional:10015:10015030",
+      "fields": [
+        "independent_source_review",
+        "election_date_boundary",
+        "cross_year_comparability",
+        "official_village_code",
+        "election_date_roster",
+        "historical_divisions",
+        "station_mapping_review"
+      ]
+    }
+  ],
+  "exclusions": [
+    "Taichang neighbor 14 remains listed in both 0304 and 0305; both refer to same village and aggregate five ballots exact. Do not allocate neighborhood results.",
+    "Hualien and Taichung court invalid values are direct reported same recount scope. Do not infer actual ballots cast, unknown ticket residuals or lower level judicial counts.",
+    "No exact election-day boundary or cross-year comparability certified. Published whole village original counts unchanged.",
+    "Research archive may be evaluated for closure only after this candidate is merged, deployed, tested on live and all original scope reviewed."
+  ]
+}

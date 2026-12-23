@@ -92,7 +92,21 @@
       ],
       "jurisdictionTurnout": null,
       "lowerLevelReturns": null,
-      "label": "花莲县县长选举"
+      "label": "花莲县县长选举",
+      "courtStatistics": {
+        "invalidVotes": 2993,
+        "source": "https://www.judicial.gov.tw/tw/cp-1888-1667962-d4251-1.html",
+        "publicationDate": "2026-12-14",
+        "pdfSHA256": "bc9e8902afaa22607045e1c1cccf1b3c82eda7617a94da99cfa63def7f4d6bd5",
+        "candidateVotes": [
+          41006,
+          62548,
+          62786,
+          621
+        ],
+        "scope": "county",
+        "actualBallotsCast": null
+      }
     },
     "council:66000:04": {
       "granularity": "district",
@@ -174,8 +188,27 @@
       ],
       "jurisdictionTurnout": null,
       "lowerLevelReturns": null,
-      "label": "台中市议员第4选区"
+      "label": "台中市议员第4选区",
+      "courtStatistics": {
+        "invalidVotes": 1806,
+        "source": "https://www.judicial.gov.tw/tw/cp-1888-1665964-d2623-1.html",
+        "publicationDate": "2026-12-11",
+        "pdfSHA256": "432984f740a4eced0e66adf154da068cd7a58ebdb0471a66d375d88d17711d19",
+        "candidateVotes": [
+          5139,
+          9791,
+          22816,
+          18428,
+          216,
+          13348,
+          24644,
+          11068,
+          11383
+        ],
+        "scope": "district",
+        "actualBallotsCast": null
+      }
     }
   },
-  "scopeNote": "只列中选会重行审定的县级或选区级候选人票数。逐所、村里及乡镇保留初次开票版。本资料不提供重计实投或下级分票。"
+  "scopeNote": "县级或选区级候选人票数采用中选会重行审定。花莲县长、台中第4选区的无效票为同次法院重计直接公布且同票种同范围逐候选票一致；来源分别注明。逐所、村里及乡镇保留初次开票版，不提供重计实投或下级分票。"
 }

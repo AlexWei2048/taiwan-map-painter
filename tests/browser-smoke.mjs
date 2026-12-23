@@ -5918,3 +5918,79 @@ test('Taipei 2001 indigenous legislative historical maps preserve whole reportin
   await p.locator('#historyResultDialog[open]').waitFor();assert.ok((await p.locator('#historyDialogTitle').innerText()).includes(single.name));
  }
 });
+
+test('Presidential 2004 village initial count stays separate from national judicial recount',{timeout:90000},async t=>{
+ const s=JSON.parse(await readFile(new URL('../assets/village-elections/2004-president-regional/63000.json',import.meta.url),'utf8'));
+ const p=await pageFor(t,{width:1200,height:840},false);
+ await p.goto(base+'#/history/president/2004/'+encodeURIComponent('台北市')+'?level=village');
+ await p.locator('#villagePresident2004InitialScope').waitFor();
+ const d=await p.evaluate(()=>{const d=HistoryVillages.getData(),g=d.geometryByCounty.get('63000');return {units:d.units.length,matches:d.matches.size,combined:d.combined.size,status:g?.status,exact:g?.exactElectionDayBoundary}});
+ assert.deepEqual(d,{units:412,matches:93,combined:0,status:'historical_reference',exact:false});
+ assert.match(await p.locator('#villagePresident2004InitialScope').innerText(),/6,461,177.*6,435,614/);
+ assert.match(await p.locator('#villagePresident2004InitialScope').innerText(),/下级司法重验票数未取得/);
+ const u=s.units.find(x=>Object.hasOwn(s.historicalReferenceScope.unitCodes,x.id)&&x.statistics.valid_votes>0);
+ await p.selectOption('#villageTownFilter',u.townCode);
+ const path=p.locator('#villageMap path[data-unit="'+u.id+'"]');await path.waitFor();await path.focus();await p.keyboard.press('Enter');
+ await p.locator('#historyResultDialog[open]').waitFor();
+ const got=await p.evaluate(id=>{const u=HistoryVillages.getData().units.find(u=>u.id===id);return [u.votes,u.statistics,u.tallyBasis]},u.id);
+ assert.deepEqual(got,[u.votes,u.statistics,'initial_opening_2004_03_20']);
+ await p.locator('#closeHistoryResult').click();
+ await p.goto(base+'#/history/president/2004');
+ await p.locator('#history2004JudicialRecount').waitFor();
+ assert.match(await p.locator('#history2004JudicialRecount').innerText(),/6,461,177.*6,435,614/);
+ assert.match(await p.locator('#history2004JudicialRecount').innerText(),/6,471,970／6,442,452/);
+});
+
+test('Presidential 2004 Lienchiang original groups never split votes and disputed geometry stays table-only',{timeout:90000},async t=>{
+ const s=JSON.parse(await readFile(new URL('../assets/village-elections/2004-president-regional/09007.json',import.meta.url),'utf8'));
+ const p=await pageFor(t,{width:430,height:840},false);
+ await p.goto(base+'#/history/president/2004/'+encodeURIComponent('连江县')+'?level=village');
+ await p.locator('#villagePresident2004InitialScope').waitFor();
+ const d=await p.evaluate(()=>{const d=HistoryVillages.getData(),g=d.geometryByCounty.get('09007');return {units:d.units.length,matches:d.matches.size,combined:d.combined.size,status:g?.status,exact:g?.exactElectionDayBoundary}});
+ assert.deepEqual(d,{units:8,matches:1,combined:6,status:'historical_reference',exact:false});
+ assert.equal(await p.locator('#villageMap path[data-unit]').count(),7);
+ assert.equal(await p.locator('#villageMap [data-combined-members]').count(),6);
+ const u=s.units.find(u=>u.unitType==='combined'&&Object.hasOwn(s.historicalReferenceScope.combinedCodes,u.id));
+ await p.selectOption('#villageTownFilter',u.townCode);
+ const path=p.locator('#villageMap path[data-unit="'+u.id+'"]');await path.waitFor();await path.focus();await p.keyboard.press('Enter');
+ await p.locator('#historyResultDialog[open]').waitFor();
+ const got=await p.evaluate(id=>{const u=HistoryVillages.getData().units.find(u=>u.id===id);return [u.votes,u.statistics,u.unitType]},u.id);
+ assert.deepEqual(got,[u.votes,u.statistics,'combined']);
+});
+
+test('Historical Penghu Huxi variant and Magong unchanged units color without allocating merger or unresolved names',{timeout:90000},async t=>{
+ for(const [year,ballot] of [[1992,'regional'],[2008,'party']]){
+  const s=JSON.parse(await readFile(new URL('../assets/village-elections/'+year+'-legislative-'+ballot+'/10016.json',import.meta.url),'utf8'));
+  const p=await pageFor(t,{width:year===2008?430:1200,height:840},false);
+  await p.goto(base+'#/history/legislative/'+year+'/'+encodeURIComponent('澎湖县')+'?level=village&villageBallot='+ballot);
+  await p.locator('#villagePenghuHistoricReferenceSupplement').waitFor();
+  const d=await p.evaluate(()=>{const d=HistoryVillages.getData(),g=d.geometryByCounty.get('10016');return {units:d.units.length,matches:d.matches.size,combined:d.combined.size,status:g?.status,exact:g?.exactElectionDayBoundary}});
+  assert.deepEqual(d,{units:97,matches:93,combined:0,status:'historical_reference',exact:false});
+  assert.equal(await p.locator('#villageMap path[data-unit]').count(),93);
+  const held=s.units.filter(u=>['新復里','復興里','長安里','時裡里','嵵裡里'].includes(u.nameOfficial));
+  for(const u of held)assert.equal(await p.locator('#villageMap path[data-unit="'+u.id+'"]').count(),0);
+  for(const name of [year===1992?'果葉村':'菓葉村','西文里']){
+   const u=s.units.find(u=>u.nameOfficial===name);assert.ok(u);await p.selectOption('#villageTownFilter',u.townCode);
+   const path=p.locator('#villageMap path[data-unit="'+u.id+'"]');await path.waitFor();await path.focus();await p.keyboard.press('Enter');
+   await p.locator('#historyResultDialog[open]').waitFor();
+   const got=await p.evaluate(id=>{const u=HistoryVillages.getData().units.find(u=>u.id===id);return [u.votes,u.statistics]},u.id);
+   assert.deepEqual(got,[u.votes,u.statistics]);await p.locator('#closeHistoryResult').click();
+  }
+ }
+});
+
+test('History official recount shows court-reported invalid votes without deriving turnout',{timeout:90000},async t=>{
+ const p=await pageFor(t,{width:1200,height:840},false);
+ await p.goto(base+'#/history/mayor/2026/'+encodeURIComponent('花莲县'));
+ await p.waitForFunction(()=>window.History2022View?.office()==='mayor'&&History2022View.year()===2026);
+ await p.waitForFunction(()=>window.HistoryCEC2026Recount&&window.HistoryWorkspace?.result()?.contests?.some(c=>c.contest_id==='mayor:10015'));
+ const info=await p.evaluate(async()=>{const raw=await (await fetch('assets/history-2026.json')).json(),v=HistoryCEC2026Recount.applyPublished(raw);return ['mayor:10015','council:66000:04','mayor:10009'].map(id=>{const c=v.contests.find(c=>c.contest_id===id);return [c.invalid_votes,c.ballots_cast,c.tally_basis]})});
+ assert.deepEqual(info,[[2993,null,'certified_recount'],[1806,null,'certified_recount'],[null,null,'certified_recount']]);
+ // The actual rendered county/contest comparison must identify the court source.
+ const existing=p.locator('#historyRecountOverviewCourtInvalid');if(!(await existing.isVisible())){
+  const regions=p.locator('#regions [data-region]');let count=await regions.count();
+  for(let i=0;i<count;i++){const r=regions.nth(i),txt=await r.getAttribute('data-region');if(txt?.includes('花莲县')||txt?.includes('10015')){await r.focus();await p.keyboard.press('Enter');break}}
+ }
+ const note=p.locator('#historyRecountOverviewCourtInvalid:visible,#historyRecountDialogCourtInvalid:visible').first();
+ await note.waitFor();assert.match(await note.innerText(),/2,993.*实投未单独公布/);assert.match(await note.locator('a').getAttribute('href'),/judicial\.gov\.tw/);
+});
