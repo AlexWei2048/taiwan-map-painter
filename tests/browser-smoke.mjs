@@ -5890,3 +5890,31 @@ test('Map 1989 Taipei county provincial 29 township official returns retain orig
  await p.click('#historyViewOverview');assert.match(await p.locator('#historyCoverage').innerText(),/1762958.*1762968/);
  await p.selectOption('#historyScale','county');assert.equal(await p.locator('#historyScale').inputValue(),'county');await p.selectOption('#historyScale','town');await target.waitFor();assert.equal(await paths.count(),29);assert.deepEqual(errs,[]);
 });
+
+test('Taipei 2001 indigenous legislative historical maps preserve whole reporting groups and unknown statistics',{timeout:90000},async t=>{
+ for(const ballot of ['plains','mountain']){
+  const s=JSON.parse(await readFile(new URL('../assets/village-elections/2001-legislative-'+ballot+'/63000.json',import.meta.url),'utf8'));
+  const p=await pageFor(t,{width:ballot==='mountain'?430:1200,height:840},false);
+  await p.goto(base+'#/history/legislative/2001/'+encodeURIComponent('台北市')+'?level=village&villageBallot='+ballot);
+  await p.locator('#villageTaipei2001IndigenousScope').waitFor();
+  await p.waitForFunction(b=>HistoryVillages.getData()?.shards?.[0]?.ballot===b,ballot);
+  const observed=await p.evaluate(()=>{const d=HistoryVillages.getData(),g=d.geometryByCounty.get('63000');return {units:d.units.length,single:d.matches.size,combined:d.combined.size,status:g?.status,exact:g?.exactElectionDayBoundary}});
+  assert.deepEqual(observed,{units:s.units.length,single:56,combined:4,status:'historical_reference',exact:false});
+  assert.equal(await p.locator('#villageMap path[data-unit]').count(),60);
+  assert.equal(await p.locator('#villageMap [data-combined-members]').count(),4);
+  assert.match(await p.locator('#villageTaipei2001IndigenousScope').innerText(),/合报不拆票/);
+  assert.match(await p.locator('#villageTaipei2001IndigenousScope').innerText(),/选举人数、实投、无效未印/);
+  const u=s.units.find(x=>Object.hasOwn(s.historicalReferenceScope.combinedCodes,x.id)&&x.statistics.valid_votes>0);
+  assert.ok(u);await p.selectOption('#villageTownFilter',u.townCode);
+  const loc=p.locator('#villageMap path[data-unit="'+u.id+'"]');await loc.waitFor();await loc.focus();await p.keyboard.press('Enter');
+  await p.locator('#historyResultDialog[open]').waitFor();
+  assert.ok((await p.locator('#historyDialogTitle').innerText()).includes(u.name));
+  const got=await p.evaluate(id=>{const u=HistoryVillages.getData().units.find(x=>x.id===id);return [u.votes,u.statistics]},u.id);
+  assert.deepEqual(got,[u.votes,u.statistics]);assert.equal(got[1].registered_voters,null);
+  await p.locator('#closeHistoryResult').click();
+  const single=s.units.find(x=>Object.hasOwn(s.historicalReferenceScope.unitCodes,x.id)&&x.statistics.valid_votes>0);
+  await p.selectOption('#villageTownFilter',single.townCode);
+  const sl=p.locator('#villageMap path[data-unit="'+single.id+'"]');await sl.waitFor();await sl.focus();await p.keyboard.press('Enter');
+  await p.locator('#historyResultDialog[open]').waitFor();assert.ok((await p.locator('#historyDialogTitle').innerText()).includes(single.name));
+ }
+});
