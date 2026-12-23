@@ -17,10 +17,11 @@ function validate(s){
   // Permit only this fixed date/office/ballot/county and explicit missing basis.
   const matsu19Electorates={"matsu:1991:assembly:0007":378,"matsu:1991:assembly:0008":69,"matsu:1991:assembly:0009":69,"matsu:1991:assembly:0011":178,"matsu:1991:assembly:0012":138,"matsu:1991:assembly:0013":449},matsuRegistered=matsu19Electorates[u.id]??null,me=u.registeredVotersEvidence;
   const partial91=s.year===1991&&s.electionDate==='1991-12-21'&&s.office==='national-assembly'&&s.ballot==='regional'&&s.nature==='regular'&&s.countyCode==='09007'&&s.coverageScope==='matsu1991_contemporary_village_group_returns'&&u.statisticsCoverage==='partial_original'&&u.sourceId==='matsunews-1991-12-22-page43'&&u.missingStatisticsBasis==='not printed in original village vote table'&&u.validVotesBasis==='sum of complete candidate roster'&&p.registered_voters===matsuRegistered&&JSON.stringify(missing)===JSON.stringify(matsuRegistered===null?['registered_voters','ballots_cast','invalid_votes']:['ballots_cast','invalid_votes'])&&(matsuRegistered===null?!me:me?.sourceId==='matsunews-1991-12-23-page45'&&me.sourcePage===45&&me.sha256==='f89b332b4a4944d1aef64264a5ee0b2e285c1ce5785d177fb39bf9a9709e9890'&&me.label===u.nameOfficial&&me.value===matsuRegistered);
-  if(partial92||partial98||partial05||partial02||partial91){
+  const taipei01=s.year===2001&&s.electionDate==='2001-12-01'&&s.office==='legislative'&&['plains','mountain'].includes(s.ballot)&&s.nature==='regular'&&s.countyCode==='63000'&&s.coverageScope==='taipei2001_indigenous_official_scope'&&u.statisticsCoverage==='partial_original'&&u.sourceId==='taipei-cec-2001-legislative-report'&&u.sourceReportSHA256==='56623f8166e93a8495a6262d492b0b55784e658499a0d6b6a9e740dc081c7b92'&&u.missingStatisticsBasis==='not printed at village or polling station grain'&&u.validVotesBasis==='sum of complete candidate roster'&&JSON.stringify(missing)===JSON.stringify(['registered_voters','ballots_cast','invalid_votes']);
+  if(partial92||partial98||partial05||partial02||partial91||taipei01){
    const roster=s.candidates.filter(c=>c.contestId===u.contestId).map(c=>c.id);
    const voteSum=vs.reduce((a,r)=>a+r[1],0),valid=integer(p.valid_votes)?p.valid_votes:(partial98||partial05||partial02)&&p.valid_votes===null&&voteSum===0?0:null;
-   if(!u.contestId||!roster.length||seen.size!==roster.length||roster.some(id=>!seen.has(id))||!missing.length||(!partial91&&u.originalMissingStatisticsAsPrinted!=='--')||JSON.stringify(u.missingStatisticsFields)!==JSON.stringify(missing)||valid===null||fields.some(k=>p[k]!==null&&!integer(p[k]))||
+   if(!u.contestId||!roster.length||seen.size!==roster.length||roster.some(id=>!seen.has(id))||!missing.length||(!partial91&&!taipei01&&u.originalMissingStatisticsAsPrinted!=='--')||JSON.stringify(u.missingStatisticsFields)!==JSON.stringify(missing)||valid===null||fields.some(k=>p[k]!==null&&!integer(p[k]))||
     (integer(p.ballots_cast)&&p.ballots_cast<valid)||(integer(p.invalid_votes)&&integer(p.ballots_cast)&&valid+p.invalid_votes!==p.ballots_cast)||(integer(p.registered_voters)&&((integer(p.ballots_cast)&&p.ballots_cast>p.registered_voters)||valid+(integer(p.invalid_votes)?p.invalid_votes:0)>p.registered_voters))||voteSum!==valid)e.push('部分原印投票统计或候选票不闭合');
   }else if(u.statisticsCoverage==='partial_original'||!fields.every(k=>integer(p[k]))||p.valid_votes+p.invalid_votes!==p.ballots_cast||p.ballots_cast>p.registered_voters||vs.reduce((a,r)=>a+r[1],0)!==p.valid_votes)e.push('票数与投票统计不闭合');
  }return [...new Set(e)];
@@ -2043,7 +2044,35 @@ function matsu1991Combined(s,features){
  return out;
 }
 
+function checkedTaipei2001Ind(s){
+ const a=s?.historicalReferenceScope,m=a?.unitCodes,c=a?.combinedCodes,n=s?.ballot==='mountain'?412:372;
+ if(s?.year!==2001||s.electionDate!=='2001-12-01'||s.office!=='legislative'||!['plains','mountain'].includes(s.ballot)||s.nature!=='regular'||s.countyCode!=='63000'||s.county!=='台北市'||s.coverageScope!=='taipei2001_indigenous_official_scope'||s.mapRenderable!==false||a?.version!=='atlas-segis-201101-2001-taipei-indigenous-corroborated'||a.date!=='2011-01-01'||!m||!c||s.units.length!==n||Object.keys(m).length!==56||Object.keys(c).length!==4)return false;
+ const rows=new Map(s.units.map(u=>[u.id,u])),used=new Set;
+ for(const [id,refs] of [...Object.entries(m).map(([k,v])=>[k,[v]]),...Object.entries(c)]){
+  const u=rows.get(id);if(!u||u.sourceCode!==null||u.county!==s.county||u.countyCode!==s.countyCode||u.unitType!==(refs.length===1?'village':'combined')||!Array.isArray(u.referenceMemberNames)||u.referenceMemberNames.length!==refs.length||JSON.stringify(u.referenceMemberNames)!==JSON.stringify(u.originalVillageMembers)||refs.some(r=>!r.startsWith(u.townCode)||used.has(r)))return false;
+  refs.forEach(r=>used.add(r));
+ }
+ return used.size===64;
+}
+function taipei2001IndPlan(registry,s){
+ const pending={status:'boundary_pending',version:null,date:null,files:[]};if(!checkedTaipei2001Ind(s))return pending;
+ const file='assets/village-history/2011-01-01/63000-2008-reference.json',hash='9259b40a6a411d3fc78a8014b5392a14129dc54d7b85ed41830e3ce2e11b7395',v=registry.versions?.find(q=>q.version===s.historicalReferenceScope.version&&q.date==='2011-01-01'&&q.available===true&&q.status==='historical_reference'&&q.exactElectionDayBoundary===false&&JSON.stringify(q.electionScope)===JSON.stringify({'2001-12-01':{'legislative':['plains','mountain']}}));
+ if(!v||v.sha256!==hash||v.countyFiles?.['63000']!==file||v.renderSHA256ByCounty?.['63000']!==hash)return pending;
+ return {status:'historical_reference',version:v.version,date:v.date,displayDate:v.displayDate,files:[file],source:v.source,sha256:hash,attribution:v.attribution,exactElectionDayBoundary:false};
+}
+function taipei2001IndMatches(s,features,combined=false){
+ const out=new Map();if(!checkedTaipei2001Ind(s))return out;const byId=new Map();for(const f of features)byId.set(f.id,byId.has(f.id)?null:f);
+ for(const u of s.units){const ids=combined?s.historicalReferenceScope.combinedCodes[u.id]:[s.historicalReferenceScope.unitCodes[u.id]];if(!ids||!ids[0])continue;
+  const members=ids.map(id=>byId.get(id));if(members.length!==u.referenceMemberNames.length||members.some((f,i)=>!f||!f.d||f.county!==s.county||f.townId!==u.townCode||f.townOfficial!==u.townOfficial||f.nameOfficial!==u.referenceMemberNames[i]))continue;
+  if(!combined){out.set(u.id,members[0]);continue}
+  const box=[0,1,2,3].map(i=>(i<2?Math.min:Math.max)(...members.map(f=>f.box[i])));
+  out.set(u.id,{id:u.id,county:u.county,town:u.town,name:u.name,box,center:members[0].center,labelAnchor:members[0].labelAnchor,memberIds:ids,d:members.map(f=>f.d).join(' ')});
+ }
+ return out;
+}
+
 function shardGeometrySelectionBase(registry,s){
+ if(s?.coverageScope==='taipei2001_indigenous_official_scope')return taipei2001IndPlan(registry,s);
  if(s?.coverageScope==='matsu1991_contemporary_village_group_returns')return matsu1991Plan(registry,s);
  if(s?.coverageScope==='metro_council_1994_2006_reconciled')return metroCouncilPlan(registry,s);
  if(chiayiDistrictReturns(s))return chiayiDistrictPlan(registry);
@@ -2148,6 +2177,7 @@ const canonicalCouncilReferenceAdds=Object.freeze({"10002-plains":{"2026-11-28:c
 // Both villages are documented in the same final vote and station-scope originals; map reference only.
 const taitungVillageScopeAdds=Object.freeze({"10014-plains":{"2026-11-28:council:10014:08:卑南鄉:美農村":["10014040007","美农村"],"2026-11-28:council:10014:11:東河鄉:北源村":["10014070001","北源村"]},"10014-mountain":{"2026-11-28:council:10014:12:卑南鄉:美農村":["10014040007","美农村"],"2026-11-28:council:10014:12:東河鄉:北源村":["10014070001","北源村"]}});
 function shardReferenceMatches(s,features){
+ if(s?.coverageScope==='taipei2001_indigenous_official_scope')return taipei2001IndMatches(s,features);
  if(s?.coverageScope==='matsu1991_contemporary_village_group_returns')return matsu1991Matches(s,features);
  if(s?.coverageScope==='metro_council_1994_2006_reconciled')return metroCouncilMatches(s,features);
  if(chiayi2024Totals(s))return new Map();
@@ -2256,6 +2286,7 @@ function combinedDisplayUnits(s,features){
  return units.filter(u=>!omitted.has(u));
 }
 function shardCombinedReferencesBase(s,features){
+ if(s?.coverageScope==='taipei2001_indigenous_official_scope')return taipei2001IndMatches(s,features,true);
  if(s?.coverageScope==='cec2016_direct_indigenous_village_returns'&&indigenous2016Offshore[s.ballot+'-'+s.countyCode])return directIndigenousOffshoreCombined(s,features);
  if(s?.coverageScope==='matsu1991_contemporary_village_group_returns')return matsu1991Combined(s,features);
  if(s?.coverageScope==='matsu2001_official_station_scope_corrected')return matsu2001Combined(s,features);
