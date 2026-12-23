@@ -5863,3 +5863,30 @@ test('Yilan 1991 national assembly six reconciled towns color while original fir
  await p.click('#historyViewOverview');assert.match(await p.locator('#historyCoverage').innerText(),/24421.*24321/);
  await p.selectOption('#historyScale','county');assert.equal(await p.locator('#historyScale').inputValue(),'county');await p.selectOption('#historyScale','town');await paths.filter({hasText:'罗东镇'}).waitFor();assert.equal(await paths.count(),12);assert.deepEqual(errs,[]);
 });
+
+for(const [office,year,county,total,colored,town,votes] of [
+ ['national-assembly',1991,'台北县',29,29,'板桥市',['17680','7215','18567','42532']],
+ ['national-assembly',1991,'高雄县',27,23,'凤山市',['3789','36222','30861','21972']],
+ ['provincial-council',1989,'宜兰县',12,12,'宜兰市',['8989','12444','16136','4041']]
+])test('Map '+year+' '+county+' '+office+' official township returns use checked historical references',{timeout:90000},async t=>{
+ const context=await browser.newContext({viewport:{width:1200,height:840}});t.after(()=>context.close());const p=await context.newPage(),errs=[];p.on('pageerror',e=>errs.push(e.message));
+ await p.goto(base+'#/history/'+office+'/'+year+'/'+encodeURIComponent(county)+'?level=town&electorate=regional&metric=share');
+ const paths=p.locator('#earlyHistoryMap path[data-early-boundary="town"]'),target=paths.filter({hasText:town});await target.waitFor({timeout:90000});
+ assert.equal(await paths.count(),total);assert.equal(await p.locator('#earlyHistoryMap path[data-early-boundary="town"][data-map-status="result"]').count(),colored);
+ assert.match(await p.locator('#earlyHistoryLegend').innerText(),/2011参考非当届法定边界/);
+ await target.focus();await p.keyboard.press('Enter');await p.locator('#historyResultDialog[open]').waitFor();const d=(await p.locator('#historyResultDialog').innerText()).replace(/,/g,'');for(const v of votes)assert.ok(d.includes(v),d);if(office==='national-assembly')for(const v of county==='台北县'?['319613','203288','198240','5048']:['179121','118209','116185','2024'])assert.ok(d.includes(v),d);await p.locator('#closeHistoryResult').click();
+ if(county==='高雄县'){const held=paths.filter({hasText:'阿莲乡'});assert.notEqual(await held.getAttribute('data-map-status'),'result');await held.focus();await p.keyboard.press('Enter');await p.locator('#historyResultDialog[open]').waitFor();assert.match(await p.locator('#historyResultDialog').innerText(),/3073|3,073/);assert.match(await p.locator('#historyResultDialog').innerText(),/推荐政党待核/);await p.locator('#closeHistoryResult').click();}
+ await p.click('#historyViewOverview');assert.match(await p.locator('#historyCoverage').innerText(),/2011参考/);
+ await p.selectOption('#historyScale','county');assert.equal(await p.locator('#historyScale').inputValue(),'county');await p.selectOption('#historyScale','town');await target.waitFor();assert.equal(await paths.count(),total);assert.deepEqual(errs,[]);
+});
+
+test('Map 1989 Taipei county provincial 29 township official returns retain original electorate correction',{timeout:90000},async t=>{
+ const context=await browser.newContext({viewport:{width:1200,height:840}});t.after(()=>context.close());const p=await context.newPage(),errs=[];p.on('pageerror',e=>errs.push(e.message));
+ await p.goto(base+'#/history/provincial-council/1989/'+encodeURIComponent('台北县')+'?level=town&electorate=regional&metric=share');
+ const paths=p.locator('#earlyHistoryMap path[data-early-boundary="town"]'),target=paths.filter({hasText:'板桥市'});await target.waitFor({timeout:90000});
+ assert.equal(await paths.count(),29);assert.equal(await p.locator('#earlyHistoryMap path[data-early-boundary="town"][data-map-status="result"]').count(),29);
+ assert.match(await p.locator('#earlyHistoryLegend').innerText(),/2011参考非当届法定边界/);
+ await target.focus();await p.keyboard.press('Enter');await p.locator('#historyResultDialog[open]').waitFor();const d=(await p.locator('#historyResultDialog').innerText()).replace(/,/g,'');for(const v of ['7423','39111','40022','303420','226133','216818','9315'])assert.ok(d.includes(v),d);await p.locator('#closeHistoryResult').click();
+ await p.click('#historyViewOverview');assert.match(await p.locator('#historyCoverage').innerText(),/1762958.*1762968/);
+ await p.selectOption('#historyScale','county');assert.equal(await p.locator('#historyScale').inputValue(),'county');await p.selectOption('#historyScale','town');await target.waitFor();assert.equal(await paths.count(),29);assert.deepEqual(errs,[]);
+});

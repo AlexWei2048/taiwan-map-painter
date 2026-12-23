@@ -1800,7 +1800,7 @@ function provincialCouncil1989OfficialCoverage(snapshot,aggregate,official,norma
   const m=e.metrics.find(m=>m.label==='分乡镇完整得票');m.complete=e.towns;m.total=e===county?e.towns:null;
   e.metrics.find(m=>m.label==='候选人性别').complete+=r.candidates.filter(v=>v.gender!=null&&c.candidates.find(x=>x.number===v.number).gender==null).length;
   e.metrics.push({group:'identity',label:'官方推荐政党及性别已核',complete:r.candidates.length,total:e.candidates},{group:'core',label:'官方候选人票及当选已核',complete:r.candidates.length,total:e.candidates});
-  e.coverageNotes.push('宜兰县官方清册确认6人推荐政党、性别、当选及12乡镇72条票；与既有县级票表完全一致。县级既有投票统计仍为二手来源，乡镇投票统计与现任身份待补。');
+  e.coverageNotes.push('宜兰县官方清册确认6人推荐政党、性别、当选及12乡镇72条票；与既有县级票表完全一致。县级既有投票统计仍为二手来源，乡镇投票统计与现任身份待补。12乡在工作台使用2011历史参考地图，不宣称当届法定边界。');
   e.verificationReports.push(yilanProvincialPath);
  }
  if(kaohsiungOriginal)applyKaohsiungProvincial1989(snapshot,out,kaohsiungOriginal,normalize);
@@ -1969,7 +1969,7 @@ function earlyAssemblyTaipei1991Coverage(snapshot,archive,out,normalize=defaultN
   const county=e===taipei;
   e.candidates+=candidates;e.countyRows+=candidates;e.towns+=29;e.townRows+=townRows;
   e.verificationReports.push(taipeiAssembly1991Path);
-  e.coverageNotes.push(countyNote,minorNote,'正式推荐仅采公报明确印有「推薦」的记录：区域 '+regionalRecommended+'/64，两类少数民族 '+minorityRecommended+'/9。公报空栏及清册原党籍独立保留；现任和测绘边界尚待核查。');
+  e.coverageNotes.push(countyNote,minorNote,'正式推荐仅采公报明确印有「推薦」的记录：区域 '+regionalRecommended+'/64，两类少数民族 '+minorityRecommended+'/9。公报空栏及清册原党籍独立保留；现任和测绘边界尚待核查。29乡区域原表已接入2011历史参考地图，不宣称当届法定边界。');
   const inc={'区域当选人姓名':seats,'区域候选人完整票表':7,'区域选区投票统计':7,'区域乡镇投票数据':29};
   for(const m of e.metrics)if(Object.hasOwn(inc,m.label)){m.complete+=inc[m.label];if(county&&m.label==='区域乡镇投票数据')m.total=29;}
   if(county)e.metrics.push(metric('identity','原表党籍',64,64),metric('identity','原表性别',64,64),metric('identity','正式推荐政党',regionalRecommended,64),metric('identity','少数民族候选人公报正式推荐',minorityRecommended,9),metric('identity','选举时现任',0,64),metric('statistics','少数民族乡镇投票统计（仅台北县）',58,58),metric('geography','少数民族乡镇候选人票（仅台北县）',minorTownRows,minorTownRows));
@@ -2007,7 +2007,7 @@ function earlyAssemblyKaohsiung1991Coverage(snapshot,archive,out,normalize=defau
  county.coverageNotes=county.coverageNotes.filter(n=>!n.startsWith('1991年席次来自'));
  for(const e of [county,out.all]){
   e.candidates+=cs.length;e.countyRows+=cs.length;e.townRows+=townRows;e.towns+=seen.size;e.verificationReports.push(kaohsiungAssembly1991Path);
-  e.coverageNotes.push('1991年原高雄县（不含当时高雄市）4个区域选区、25名候选人、12席、27乡镇172条候选人票已与原件对账；有效512,774，实投521,617。',nominations+'人公报明载正式推荐。两类少数民族另附县内逐人票，不包含分乡、投票统计或全区当选；山地4号在结果清册与选举公报姓名用字不同，保留两原件，不改变区域结果。');
+  e.coverageNotes.push('1991年原高雄县（不含当时高雄市）4个区域选区、25名候选人、12席、27乡镇172条候选人票已与原件对账；有效512,774，实投521,617。',nominations+'人公报明载正式推荐。两类少数民族另附县内逐人票，不包含分乡、投票统计或全区当选；山地4号在结果清册与选举公报姓名用字不同，保留两原件，不改变区域结果。27乡区域原表接入2011历史参考图；4乡最高票者推荐政党待核，保留票表而不着色。');
   const inc={'区域当选人姓名':12,'区域候选人完整票表':4,'区域选区投票统计':4,'区域乡镇投票数据':seen.size};
   for(const m of e.metrics)if(Object.hasOwn(inc,m.label)){m.complete+=inc[m.label];if(e===county&&m.label==='区域乡镇投票数据')m.total=seen.size;}
   if(e===county)e.metrics.push({group:'identity',label:'正式推荐政党',complete:nominations,total:cs.length},{group:'identity',label:'官方候选人性别',complete:cs.length,total:cs.length},{group:'identity',label:'选举时现任',complete:0,total:cs.length});
@@ -2734,7 +2734,7 @@ function provincialTaipei1989OriginalCoverage(out,a,snapshot,normalize=defaultNo
   else{const m=e.metrics.find(m=>m.label==='分乡镇完整得票');m.complete+=29;}
   e.metrics.push({group:'core',label:'原台北县区域官方候选人得票已核',complete:19,total:19},{group:'statistics',label:'原台北县区域官方乡镇四项统计',complete:29,total:29},{group:'geography',label:'原台北县少数民族地方候选人票格',complete:203,total:203},{group:'statistics',label:'原台北县少数民族地方四项统计',complete:58,total:58});
   e.verificationReports.push(taipeiProvincial1989OriginalPath);
-  e.coverageNotes.push('原台北县1989省议员原表4页已核：新增29乡镇551格区域票及两类少数民族203格地方票，87组四项统计；区域19人县级票数完全一致。官方选举人数1,762,958与现有二手1,762,968差10人，本原表档采用前者，二手原档及全省旧汇总保留，不分摊。少数民族地方票不增加法定席次或全区票数；本表不含现任及正式推荐。');
+  e.coverageNotes.push('原台北县1989省议员原表4页已核：新增29乡镇551格区域票及两类少数民族203格地方票，87组四项统计；区域19人县级票数完全一致。官方选举人数1,762,958与现有二手1,762,968差10人，本原表档采用前者，二手原档及全省旧汇总保留，不分摊。少数民族地方票不增加法定席次或全区票数；本表不含现任及正式推荐。29乡区域原表接入2011历史参考图，非当届法定边界。');
  }
  return out;
 }

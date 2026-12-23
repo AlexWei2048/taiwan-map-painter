@@ -165,7 +165,7 @@
  Object.assign(versions,{'history-coverage.js':'20261221-chiayi639-v1','history-2022.js':'20261221-legacy-recount-chiayi1','history-workspace.js':'20261221-legacy-recount-chiayi1'});
  Object.assign(versions,{'history-coverage.js':'20261222-taipei1989-original-review1','history-village-core.js':'20261222-pingtung04-indigenous-v1','history-villages.js':'20261222-pingtung04-indigenous-v1'});
  Object.assign(versions,{'history-2022.js':'20261222-pingtung04-indigenous-v1','history-provincial-council.js':'20261222-kh94-minority-report-v1'});
- Object.assign(versions,{'history-village-core.js':'20261223-matsu1993-mayor-v1','history-villages.js':'20261223-matsu1993-mayor-v1','history-coverage.js':'20261223-town-quota-v1','history-early-workspace.js':'20261223-town-quota-v1','history-early-local-archive.js':'20261223-early-fields-v1','history-early-mayor-map.js':'20261223-early-fields-v1'});
+ Object.assign(versions,{'history-village-core.js':'20261223-matsu1993-mayor-v1','history-villages.js':'20261223-matsu1993-mayor-v1','history-coverage.js':'20261223-official-town-v1','history-early-workspace.js':'20261223-official-town-v1','history-early-local-archive.js':'20261223-early-fields-v1','history-early-mayor-map.js':'20261223-early-fields-v1'});
  function createHistoryLoader({loadStyle,loadScript,getView,getCandidates=()=>null,preloadScripts=()=>{},getByElectionCore=()=>null,fetchByElection=(url,options)=>globalThis.fetch(url,options)}){
   let pending=null,trendPending=null,candidatePending=null,byPending=null,byCorePending=null,byDataPending=null;
   function load(){
