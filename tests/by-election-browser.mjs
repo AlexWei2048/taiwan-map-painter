@@ -1014,6 +1014,10 @@ test('Official Taoyuan 2010 D2 colors 93 coded historical references without cha
  await old.locator('tbody tr').nth(5).waitFor();
  assert.equal(await old.locator('tbody tr').count(),6);
  assert.match(await old.textContent(),/裕成里/);
+ const groups=block.locator('[data-reference-group]');await groups.nth(3).waitFor();assert.equal(await groups.count(),4);
+ assert.match(await block.textContent(),/富冈／富丰、三湖／头湖两组原图拓扑待核/);
+ await groups.first().press('Enter');assert.match(await block.locator('[data-by-combined-detail]').textContent(),/梅溪里、瑞溪里.*567 票.*21 票.*571 票.*1,159/);
+
  assert.equal(await block.getByRole('region',{name:'村里得票与投票统计',exact:true}).locator('tbody tr').count(),93);
  assert.match(await block.textContent(),/部分村里结果.*93.*不是投票日法定边界/);
  assert.match(await block.textContent(),/2011 年 12 月版.*非投票日法定界线/);

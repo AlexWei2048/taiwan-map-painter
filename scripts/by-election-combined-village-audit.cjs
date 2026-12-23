@@ -6,6 +6,23 @@ const F='by:legislative:2010-02-27:花蓮县:all',M='by:legislative:2015-02-07:�
 const slugs={[F]:'2010-hualien',[M]:'2015-miaoli-d2',[P]:'2015-pingtung-d3','by:legislative:2009-12-05:南投县:1':'2009-nantou-d1'};
 const fingerprint='43ce4d99eb3ea478f02f6f2344daa014146cbf10749f07628e0dd9055244a33f';
 const same=(a,b)=>JSON.stringify(a)===JSON.stringify(b), check=(v,why)=>{if(!v)throw new Error('补选原表合报：'+why)};
+function auditYangmeiLegacy(read,by){
+ const id='by:legislative:2010-01-09:桃園县:2',c=by.contests.find(x=>x.id===id),legacyFile=C.legacyVillageReportReference(id),singleFile='assets/historical-by-election-returns/2010-01-09-taoyuan-d2-village-results.json',proofFile='reports/research-handoffs/20261224-yangmei-legacy-whole-group-reference/yangmei-proof.json',legacy=read(legacyFile),single=read(singleFile),p=read(proofFile),ref=C.legacyVillageMapReference(id),m=read(ref.file),geo=C.legacyVillageMapRows(legacy,c,single,m);
+ const hash=f=>crypto.createHash('sha256').update(fs.readFileSync(path.resolve(__dirname,'..',f))).digest('hex');
+ check(geo&&geo.length===4&&hash(ref.file)===ref.sha256&&hash(legacyFile)===p.sources.formalLegacy.sha256&&hash(singleFile)===p.sources.formalSingles.sha256&&p.contestId===id&&p.electionDayLegalBoundary===false&&p.sources.officialElectionPDF.sha256===ref.form8SHA256&&p.sources.December2009PopulationPDF.sha256===ref.populationSHA256&&p.sources.referenceAtlas.sha256===ref.sourceSHA256,'楊梅原表及同版参考图指纹');
+ const seen=new Set(),members=new Set(),names=new Set(single.units.filter(r=>r.townNameAsPrinted==='楊梅鎮').map(r=>r.villageNameAsPrinted)),ids=new Set(single.units.flatMap(r=>r.originalRowReferences.map(v=>v.id)));
+ const all=[...p.groups,...p.held];check(all.length===6&&p.groups.length===4&&same(p.held.map(x=>x.labelAsPrinted),m.heldPrintedLabels),'完整6个旧里组，4参考2待核');
+ for(const r of all){
+  const orig=legacy.rows.find(x=>x.labelAsPrinted===r.labelAsPrinted);check(orig&&same(r.stations,orig.officialReferences.map(x=>x.sourceRow))&&same(r.ballotVotes,orig.ballotVotes)&&same(r.turnout,orig.turnout),'原印旧里组保留 '+r.labelAsPrinted);
+  const ns=r.assignment.flatMap(x=>x.neighbors).sort((a,b)=>a-b);
+  check(same(ns,Array.from({length:r.neighborsAsOf200912},(_,i)=>i+1))&&same(r.assignment.map(x=>x.station),r.stations)&&same(r.originalRows.map(x=>x.station),r.stations),'2009年12月全部旧辖邻 '+r.labelAsPrinted);
+  check(r.stations.every(x=>!seen.has(x)&&!ids.has(x)&&seen.add(x))&&r.members.every(([k,n])=>!members.has(k)&&!names.has(n)&&members.add(k)&&names.add(n)),'不重复分票 '+r.labelAsPrinted);
+  check(r.originalRows.every(x=>x.ballotVotes.reduce((a,b)=>a+b,0)===x.valid&&x.valid+x.invalid===x.ballots&&x.ballots<=x.electorate)&&same(r.ballotVotes,r.ballotVotes.map((_,i)=>r.originalRows.reduce((a,x)=>a+x.ballotVotes[i],0)))&&Object.keys(r.turnout).every(k=>r.turnout[k]===r.originalRows.reduce((a,x)=>a+x[k],0)),'独立官方原表数值 '+r.labelAsPrinted);
+ }
+ for(const [i,r] of m.groups.entries()){const e=p.groups[i];check(same([r.printedLabel,r.members,r.stations,r.shape.d,r.shape.box,r.shape.center,r.shape.labelAnchor],[e.labelAsPrinted,e.members,e.stations,e.render.d,e.render.box,e.render.center,e.render.labelAnchor]),'同版整组原形 '+r.printedLabel)}
+ check(seen.size===16&&members.size===12&&names.size===41&&ids.size===161&&same([...ids,...seen].sort((a,b)=>a-b),Array.from({length:177},(_,i)=>i+1)),'全区177所闭合；已入库93单里与6旧组不重复计');
+ return {contestId:id,date:c.date,file:legacyFile,units:6,voteCells:18,statisticsFields:24,grain:'original_pre_split_reporting_groups_not_individual',alreadyPublishedOriginalReturns:true,mapRenderable:true,coverage:'partial',referenceGroups:4,referenceMemberCount:8,heldGroups:2,heldPrintedLabels:ref.heldPrintedLabels,referenceFile:ref.file,exactElectionDayBoundary:false};
+}
 function audit(read, by){
  const pack=read(file),id='by:council:2024-04-13:台中市:15',old={...pack,cases:{...pack.cases}};delete old.cases[id];for(const k of Object.keys(slugs)){old.cases[k]={...old.cases[k]};delete old.cases[k].groupReference;}
  check(Object.keys(pack.cases).length===Object.keys(slugs).length+1,'场次数');
@@ -53,6 +70,6 @@ function audit(read, by){
  const dated=read(ref.sourceMap),older=read(ref.comparisonMap),byCode=new Map(dated.map(f=>[f.id,f])),byOldCode=new Map(older.map(f=>[f.id,f]));
  check(geo&&geo.length===9&&geo.flatMap(x=>x.memberIds).length===112&&new Set(geo.flatMap(x=>x.memberIds)).size===112,'9合报112个不同历史参考成员');
  for(const z of m.groups){for(const [code,name] of z.members){const f=byCode.get(code),old=byOldCode.get(code);check(f&&old&&f.nameOfficial===name&&old.nameOfficial===name&&f.townId===z.shape.townId&&old.townId===f.townId,'同名同码同乡两版 '+code);}}
- return [...prior,{contestId:id,date:c.date,file,units:9,voteCells:45,statisticsFields:36,grain:'original_combined_village_units_not_individual',mapRenderable:true,referenceGroups:9,referenceMemberCount:112,referenceFile:ref.file,exactElectionDayBoundary:false}];
+ return [...prior,{contestId:id,date:c.date,file,units:9,voteCells:45,statisticsFields:36,grain:'original_combined_village_units_not_individual',mapRenderable:true,referenceGroups:9,referenceMemberCount:112,referenceFile:ref.file,exactElectionDayBoundary:false},auditYangmeiLegacy(read,by)];
 }
-module.exports={audit};
+module.exports={audit,auditYangmeiLegacy};
