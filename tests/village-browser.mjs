@@ -1222,9 +1222,9 @@ test('Village scope in combined mode reports coverage for each ballot independen
  await party.waitFor();await plains.waitFor();
  const msg=await party.innerText();
  assert.match(msg,/22\/22 县市/);assert.doesNotMatch(msg,/其余县市待核|其他县市待核/);
- assert.match(await plains.innerText(),/6\/22 县市，其他县市待核/);
+ assert.match(await plains.innerText(),/22\/22 县市.*部分合报、历史边界或个别字段仍待核/);assert.doesNotMatch(await plains.innerText(),/其余县市待核|其他县市待核/);
  const mountain=p.locator('.village-ballot-panel[data-village-ballot="mountain"]');
- assert.match(await mountain.innerText(),/7\/22 县市，其他县市待核/);
+ assert.match(await mountain.innerText(),/22\/22 县市.*部分合报、历史边界或个别字段仍待核/);assert.doesNotMatch(await mountain.innerText(),/其余县市待核|其他县市待核/);
 });
 
 for(const co of ['09020','10001','10005','10008','10009','10010','10015'])test('2002 regional council '+co+' new whole-village reference actually colors and opens original results',{timeout:90000},async t=>{
@@ -1233,7 +1233,9 @@ for(const co of ['09020','10001','10005','10008','10009','10010','10015'])test('
  await p.waitForFunction(({co,mapped})=>{const d=window.HistoryVillages?.getData();return d?.shards?.some(s=>s.countyCode===co&&s.year===2002)&&d.matches.size===mapped&&document.querySelectorAll('#villageMap path[data-unit]').length===mapped},{co,mapped});
  const d=await p.evaluate(({co,id})=>{const d=HistoryVillages.getData(),g=d.geometryByCounty.get(co);return [d.matches.get(id)?.id,g.status,g.exactElectionDayBoundary]}, {co,id:u.id});assert.deepEqual(d,[sample[2],'historical_reference',false]);
  await p.selectOption('#villageTownFilter',u.townCode);const target=p.locator('#villageMap path[data-unit="'+u.id+'"]');await target.waitFor();await target.focus();await p.keyboard.press('Enter');await p.locator('#historyResultDialog[open]').waitFor();assert.ok((await p.locator('#historyDialogTitle').innerText()).includes(u.name));
- const detail=(await p.locator('#historyResultDialog').innerText()).replace(/,/g,'');assert.ok(detail.includes(String(u.statistics.valid_votes)),detail);assert.ok(detail.includes(String(Math.max(...u.votes.map(x=>x[1])))),detail);
+ // Candidate popup contains vote rows, not the regional statistics overview.
+ const rendered=await p.locator('#historyDialogRows tr').evaluateAll(rows=>rows.map(r=>Number(r.cells[5].textContent.replace(/,/g,'').trim())).sort((a,b)=>a-b));
+ const original=u.votes.map(x=>x[1]).sort((a,b)=>a-b);assert.deepEqual(rendered,original);assert.equal(rendered.reduce((a,b)=>a+b,0),u.statistics.valid_votes);
 });
 test('2005 Jinshan township all 15 newly mapped villages and original vote popup',{timeout:90000},async t=>{
  const proof=JSON.parse(await readFile('reports/research-handoffs/20261223-2005-jinshan-same-day-town-map.json','utf8')),s=JSON.parse(await readFile('assets/village-elections/2005-township-regional/10001.json','utf8')),p=await page(t,route('township',2005,s.county));
@@ -1247,9 +1249,10 @@ test('2016 newly verified indigenous direct returns show scoped historic referen
   await p.locator('#villageMap path[data-unit]').first().waitFor();
   assert.equal(await p.evaluate(()=>HistoryVillages.getData().matches.size),count);
   assert.match(await p.locator('#villageBoundaryVersion').textContent(),/2015-10/);
-  const id=await p.evaluate(()=>{const a=HistoryVillages.getData();return a.units.find(u=>u.statistics.valid_votes>0&&a.matches.has(u.id)).id});
-  const shape=p.locator('#villageMap path[data-unit="'+id+'"]');await shape.focus();await p.keyboard.press('Enter');
-  await p.locator('#historyResultDialog[open]').waitFor({timeout:6000});await p.close();
+  const sample=await p.evaluate(()=>{const a=HistoryVillages.getData();return a.units.find(u=>u.statistics.valid_votes>0&&a.matches.has(u.id))});
+  await p.selectOption('#villageTownFilter',sample.townCode);
+  const shape=p.locator('#villageMap path[data-unit="'+sample.id+'"][tabindex="0"]');await shape.waitFor();await shape.focus();await p.keyboard.press('Enter');
+  await p.locator('#historyResultDialog[open]').waitFor({timeout:6000});assert.ok((await p.locator('#historyDialogTitle').innerText()).includes(sample.name));assert.ok(await p.locator('#historyDialogRows tr').count()>0);await p.close();
  }
 });
 
