@@ -531,7 +531,7 @@ test('Village 2026 general returns use distinct contests and never substitute re
  assert.equal(await p.locator('#villageDistrictFilter option').count(),7);
  await p.selectOption('#villageDistrictFilter','01');
  assert.ok(await p.locator('#villageMap path[data-unit]').count()<277);
- for(const [value,singles,merged,partial] of [['plains',184,21,7],['mountain',168,18,25]]){
+ for(const [value,singles,merged,partial] of [['plains',225,21,7],['mountain',214,18,25]]){
   await p.selectOption('#villageBallot',value);
   await p.waitForFunction(b=>window.HistoryVillages.getData()?.d.ballot===b,value);
   assert.deepEqual(await p.evaluate(()=>{
@@ -539,6 +539,10 @@ test('Village 2026 general returns use distinct contests and never substitute re
    return [...['village','combined','unresolved'].map(k=>units.filter(u=>u.unitType===k).length),
     units.some(u=>u.unitType==='unresolved'&&features.has(u.id))];
   }),[singles,merged,partial,false]);
+  assert.deepEqual(await p.evaluate(()=>{
+   const d=HistoryVillages.getData(),added=d.units.filter(u=>u.sourceId==='833-direct-zero-20261223');
+   return [added.length,added.filter(u=>d.features.has(u.id)).length,added.every(u=>Object.values(u.statistics).every(v=>v===0)&&u.votes.every(v=>v[1]===0))];
+  }),value==='plains'?[41,41,true]:[46,46,true]);
  }
  // Pingtung now has independently verified, partial returns for both ballots.
  const pt=await page(t,route('council',2026,'屏东县'));
