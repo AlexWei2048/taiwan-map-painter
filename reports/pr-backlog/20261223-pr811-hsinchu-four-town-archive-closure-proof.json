@@ -1,0 +1,1034 @@
+{
+  "schemaVersion": 1,
+  "pr": 811,
+  "fixedHead": "df17d8b9053a49668a64769126f5ed028f2b51d9",
+  "baseline": "3ae16237ad085e0499cb739c56309b6b92c4f67e",
+  "release": {
+    "releasePR": 1222,
+    "releaseHead": "e58bfa00133d1f18c2027189e26c830154473f4c",
+    "mergeSha": "5f1a65b55e6e37046c471cc47b3d2d3222915184",
+    "regressionRun": 50767082293,
+    "visualRun": 50767082244,
+    "pagesRun": 50768797987,
+    "verifyLiveRun": 50768801001
+  },
+  "checked": "2026-12-23T05:21:09.971Z",
+  "sourceAmendment": {
+    "url": "https://web.cec.gov.tw/api/file/907f1421-0d02-4d66-95e4-21ca17903c4b.pdf",
+    "sha256": "58e106edcabbdc937ccab5bb60cc96c42b36c7a4112a18943ab080f4ca966f1d",
+    "page": 1,
+    "scope": "新竹縣新埔鎮",
+    "stations": [
+      "0250",
+      "0251",
+      "0252",
+      "0257",
+      "0258"
+    ],
+    "transfers": [
+      "文山里平地0250→0252",
+      "下寮里山地0257→0258"
+    ],
+    "independentOriginalReopened": true
+  },
+  "originalArchive": {
+    "sha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d",
+    "workbookSha256": "c0715b52c21cd655aaa937a56f31b6c06c34fe68f372c16c627f23bf986fa8bd",
+    "priorOriginalReplay": "sources/villages/2026-hsinchu-indigenous-amendment-811/replayed-villages.json"
+  },
+  "evidence": {
+    "rows": [
+      {
+        "ballot": "plains",
+        "contestId": "council:10004:12",
+        "town": "峨眉鄉",
+        "members": [
+          "七星村"
+        ],
+        "stationIds": [
+          "0466"
+        ],
+        "statistics": {
+          "registered_voters": 2,
+          "ballots_cast": 0,
+          "valid_votes": 0,
+          "invalid_votes": 0
+        },
+        "votes": {
+          "council:10004:12:002": 0,
+          "council:10004:12:001": 0
+        },
+        "type": "village",
+        "target": "assets/village-elections/2026-council-plains/10004.json",
+        "key": "2026-11-28:council:10004:12:峨眉鄉:七星村"
+      },
+      {
+        "ballot": "plains",
+        "contestId": "council:10004:12",
+        "town": "峨眉鄉",
+        "members": [
+          "富興村"
+        ],
+        "stationIds": [
+          "0468"
+        ],
+        "statistics": {
+          "registered_voters": 3,
+          "ballots_cast": 1,
+          "valid_votes": 1,
+          "invalid_votes": 0
+        },
+        "votes": {
+          "council:10004:12:002": 0,
+          "council:10004:12:001": 1
+        },
+        "type": "village",
+        "target": "assets/village-elections/2026-council-plains/10004.json",
+        "key": "2026-11-28:council:10004:12:峨眉鄉:富興村"
+      },
+      {
+        "ballot": "plains",
+        "contestId": "council:10004:12",
+        "town": "峨眉鄉",
+        "members": [
+          "中盛村",
+          "峨眉村"
+        ],
+        "stationIds": [
+          "0464"
+        ],
+        "statistics": {
+          "registered_voters": 4,
+          "ballots_cast": 1,
+          "valid_votes": 1,
+          "invalid_votes": 0
+        },
+        "votes": {
+          "council:10004:12:002": 0,
+          "council:10004:12:001": 1
+        },
+        "type": "combined_villages",
+        "target": "assets/village-precincts/2026-council-reporting-10004-plains-811-original.json",
+        "key": "cec-2026-10004-plains-12-0464"
+      },
+      {
+        "ballot": "plains",
+        "contestId": "council:10004:12",
+        "town": "峨眉鄉",
+        "members": [
+          "石井村"
+        ],
+        "stationIds": [
+          "0465"
+        ],
+        "statistics": {
+          "registered_voters": 3,
+          "ballots_cast": 2,
+          "valid_votes": 2,
+          "invalid_votes": 0
+        },
+        "votes": {
+          "council:10004:12:002": 1,
+          "council:10004:12:001": 1
+        },
+        "type": "village",
+        "target": "assets/village-elections/2026-council-plains/10004.json",
+        "key": "2026-11-28:council:10004:12:峨眉鄉:石井村"
+      },
+      {
+        "ballot": "mountain",
+        "contestId": "council:10004:13",
+        "town": "尖石鄉",
+        "members": [
+          "嘉樂村"
+        ],
+        "stationIds": [
+          "0472",
+          "0473"
+        ],
+        "statistics": {
+          "registered_voters": 462,
+          "ballots_cast": 372,
+          "valid_votes": 364,
+          "invalid_votes": 8
+        },
+        "votes": {
+          "council:10004:13:001": 149,
+          "council:10004:13:004": 6,
+          "council:10004:13:003": 13,
+          "council:10004:13:002": 25,
+          "council:10004:13:005": 171
+        },
+        "type": "village",
+        "target": "assets/village-elections/2026-council-mountain/10004.json",
+        "key": "2026-11-28:council:10004:13:尖石鄉:嘉樂村"
+      },
+      {
+        "ballot": "mountain",
+        "contestId": "council:10004:13",
+        "town": "尖石鄉",
+        "members": [
+          "新樂村"
+        ],
+        "stationIds": [
+          "0476",
+          "0477"
+        ],
+        "statistics": {
+          "registered_voters": 986,
+          "ballots_cast": 751,
+          "valid_votes": 738,
+          "invalid_votes": 13
+        },
+        "votes": {
+          "council:10004:13:001": 236,
+          "council:10004:13:004": 86,
+          "council:10004:13:003": 58,
+          "council:10004:13:002": 75,
+          "council:10004:13:005": 283
+        },
+        "type": "village",
+        "target": "assets/village-elections/2026-council-mountain/10004.json",
+        "key": "2026-11-28:council:10004:13:尖石鄉:新樂村"
+      },
+      {
+        "ballot": "mountain",
+        "contestId": "council:10004:13",
+        "town": "尖石鄉",
+        "members": [
+          "梅花村"
+        ],
+        "stationIds": [
+          "0480"
+        ],
+        "statistics": {
+          "registered_voters": 577,
+          "ballots_cast": 445,
+          "valid_votes": 437,
+          "invalid_votes": 8
+        },
+        "votes": {
+          "council:10004:13:001": 126,
+          "council:10004:13:004": 63,
+          "council:10004:13:003": 28,
+          "council:10004:13:002": 35,
+          "council:10004:13:005": 185
+        },
+        "type": "village",
+        "target": "assets/village-elections/2026-council-mountain/10004.json",
+        "key": "2026-11-28:council:10004:13:尖石鄉:梅花村"
+      },
+      {
+        "ballot": "mountain",
+        "contestId": "council:10004:13",
+        "town": "尖石鄉",
+        "members": [
+          "玉峰村"
+        ],
+        "stationIds": [
+          "0481",
+          "0482",
+          "0483"
+        ],
+        "statistics": {
+          "registered_voters": 1242,
+          "ballots_cast": 883,
+          "valid_votes": 865,
+          "invalid_votes": 18
+        },
+        "votes": {
+          "council:10004:13:001": 189,
+          "council:10004:13:004": 66,
+          "council:10004:13:003": 37,
+          "council:10004:13:002": 353,
+          "council:10004:13:005": 220
+        },
+        "type": "village",
+        "target": "assets/village-elections/2026-council-mountain/10004.json",
+        "key": "2026-11-28:council:10004:13:尖石鄉:玉峰村"
+      },
+      {
+        "ballot": "mountain",
+        "contestId": "council:10004:13",
+        "town": "尖石鄉",
+        "members": [
+          "秀巒村"
+        ],
+        "stationIds": [
+          "0484",
+          "0485",
+          "0486"
+        ],
+        "statistics": {
+          "registered_voters": 1539,
+          "ballots_cast": 1129,
+          "valid_votes": 1111,
+          "invalid_votes": 18
+        },
+        "votes": {
+          "council:10004:13:001": 428,
+          "council:10004:13:004": 168,
+          "council:10004:13:003": 48,
+          "council:10004:13:002": 202,
+          "council:10004:13:005": 265
+        },
+        "type": "village",
+        "target": "assets/village-elections/2026-council-mountain/10004.json",
+        "key": "2026-11-28:council:10004:13:尖石鄉:秀巒村"
+      },
+      {
+        "ballot": "mountain",
+        "contestId": "council:10004:13",
+        "town": "尖石鄉",
+        "members": [
+          "義興村"
+        ],
+        "stationIds": [
+          "0474",
+          "0475"
+        ],
+        "statistics": {
+          "registered_voters": 369,
+          "ballots_cast": 294,
+          "valid_votes": 288,
+          "invalid_votes": 6
+        },
+        "votes": {
+          "council:10004:13:001": 109,
+          "council:10004:13:004": 31,
+          "council:10004:13:003": 15,
+          "council:10004:13:002": 27,
+          "council:10004:13:005": 106
+        },
+        "type": "village",
+        "target": "assets/village-elections/2026-council-mountain/10004.json",
+        "key": "2026-11-28:council:10004:13:尖石鄉:義興村"
+      },
+      {
+        "ballot": "mountain",
+        "contestId": "council:10004:13",
+        "town": "尖石鄉",
+        "members": [
+          "錦屏村"
+        ],
+        "stationIds": [
+          "0478",
+          "0479"
+        ],
+        "statistics": {
+          "registered_voters": 1017,
+          "ballots_cast": 805,
+          "valid_votes": 794,
+          "invalid_votes": 11
+        },
+        "votes": {
+          "council:10004:13:001": 185,
+          "council:10004:13:004": 247,
+          "council:10004:13:003": 26,
+          "council:10004:13:002": 77,
+          "council:10004:13:005": 259
+        },
+        "type": "village",
+        "target": "assets/village-elections/2026-council-mountain/10004.json",
+        "key": "2026-11-28:council:10004:13:尖石鄉:錦屏村"
+      },
+      {
+        "ballot": "mountain",
+        "contestId": "council:10004:14",
+        "town": "五峰鄉",
+        "members": [
+          "大隘村"
+        ],
+        "stationIds": [
+          "0487",
+          "0488"
+        ],
+        "statistics": {
+          "registered_voters": 1134,
+          "ballots_cast": 897,
+          "valid_votes": 879,
+          "invalid_votes": 18
+        },
+        "votes": {
+          "council:10004:14:002": 510,
+          "council:10004:14:003": 256,
+          "council:10004:14:001": 113
+        },
+        "type": "village",
+        "target": "assets/village-elections/2026-council-mountain/10004.json",
+        "key": "2026-11-28:council:10004:14:五峰鄉:大隘村"
+      },
+      {
+        "ballot": "mountain",
+        "contestId": "council:10004:14",
+        "town": "五峰鄉",
+        "members": [
+          "桃山村"
+        ],
+        "stationIds": [
+          "0489",
+          "0490"
+        ],
+        "statistics": {
+          "registered_voters": 1202,
+          "ballots_cast": 902,
+          "valid_votes": 881,
+          "invalid_votes": 21
+        },
+        "votes": {
+          "council:10004:14:002": 455,
+          "council:10004:14:003": 134,
+          "council:10004:14:001": 292
+        },
+        "type": "village",
+        "target": "assets/village-elections/2026-council-mountain/10004.json",
+        "key": "2026-11-28:council:10004:14:五峰鄉:桃山村"
+      },
+      {
+        "ballot": "mountain",
+        "contestId": "council:10004:14",
+        "town": "五峰鄉",
+        "members": [
+          "竹林村"
+        ],
+        "stationIds": [
+          "0492"
+        ],
+        "statistics": {
+          "registered_voters": 313,
+          "ballots_cast": 252,
+          "valid_votes": 240,
+          "invalid_votes": 12
+        },
+        "votes": {
+          "council:10004:14:002": 143,
+          "council:10004:14:003": 77,
+          "council:10004:14:001": 20
+        },
+        "type": "village",
+        "target": "assets/village-elections/2026-council-mountain/10004.json",
+        "key": "2026-11-28:council:10004:14:五峰鄉:竹林村"
+      },
+      {
+        "ballot": "mountain",
+        "contestId": "council:10004:14",
+        "town": "五峰鄉",
+        "members": [
+          "花園村"
+        ],
+        "stationIds": [
+          "0491"
+        ],
+        "statistics": {
+          "registered_voters": 620,
+          "ballots_cast": 482,
+          "valid_votes": 468,
+          "invalid_votes": 14
+        },
+        "votes": {
+          "council:10004:14:002": 284,
+          "council:10004:14:003": 108,
+          "council:10004:14:001": 76
+        },
+        "type": "village",
+        "target": "assets/village-elections/2026-council-mountain/10004.json",
+        "key": "2026-11-28:council:10004:14:五峰鄉:花園村"
+      },
+      {
+        "ballot": "mountain",
+        "contestId": "council:10004:14",
+        "town": "寶山鄉",
+        "members": [
+          "三峰村",
+          "新城村"
+        ],
+        "stationIds": [
+          "0456"
+        ],
+        "statistics": {
+          "registered_voters": 11,
+          "ballots_cast": 6,
+          "valid_votes": 6,
+          "invalid_votes": 0
+        },
+        "votes": {
+          "council:10004:14:002": 5,
+          "council:10004:14:003": 0,
+          "council:10004:14:001": 1
+        },
+        "type": "combined_villages",
+        "target": "assets/village-precincts/2026-council-reporting-10004-mountain-777-original.json",
+        "key": "cec-2026-10004-mountain-14-0456"
+      },
+      {
+        "ballot": "mountain",
+        "contestId": "council:10004:14",
+        "town": "寶山鄉",
+        "members": [
+          "大崎村"
+        ],
+        "stationIds": [
+          "0455"
+        ],
+        "statistics": {
+          "registered_voters": 2,
+          "ballots_cast": 2,
+          "valid_votes": 2,
+          "invalid_votes": 0
+        },
+        "votes": {
+          "council:10004:14:002": 0,
+          "council:10004:14:003": 0,
+          "council:10004:14:001": 2
+        },
+        "type": "village",
+        "target": "assets/village-elections/2026-council-mountain/10004.json",
+        "key": "2026-11-28:council:10004:14:寶山鄉:大崎村"
+      },
+      {
+        "ballot": "mountain",
+        "contestId": "council:10004:14",
+        "town": "寶山鄉",
+        "members": [
+          "寶山村"
+        ],
+        "stationIds": [
+          "0460"
+        ],
+        "statistics": {
+          "registered_voters": 3,
+          "ballots_cast": 1,
+          "valid_votes": 0,
+          "invalid_votes": 1
+        },
+        "votes": {
+          "council:10004:14:002": 0,
+          "council:10004:14:003": 0,
+          "council:10004:14:001": 0
+        },
+        "type": "village",
+        "target": "assets/village-elections/2026-council-mountain/10004.json",
+        "key": "2026-11-28:council:10004:14:寶山鄉:寶山村"
+      },
+      {
+        "ballot": "mountain",
+        "contestId": "council:10004:14",
+        "town": "寶山鄉",
+        "members": [
+          "寶斗村"
+        ],
+        "stationIds": [
+          "0458"
+        ],
+        "statistics": {
+          "registered_voters": 3,
+          "ballots_cast": 1,
+          "valid_votes": 0,
+          "invalid_votes": 1
+        },
+        "votes": {
+          "council:10004:14:002": 0,
+          "council:10004:14:003": 0,
+          "council:10004:14:001": 0
+        },
+        "type": "village",
+        "target": "assets/village-elections/2026-council-mountain/10004.json",
+        "key": "2026-11-28:council:10004:14:寶山鄉:寶斗村"
+      },
+      {
+        "ballot": "mountain",
+        "contestId": "council:10004:14",
+        "town": "寶山鄉",
+        "members": [
+          "山湖村"
+        ],
+        "stationIds": [
+          "0462"
+        ],
+        "statistics": {
+          "registered_voters": 3,
+          "ballots_cast": 0,
+          "valid_votes": 0,
+          "invalid_votes": 0
+        },
+        "votes": {
+          "council:10004:14:002": 0,
+          "council:10004:14:003": 0,
+          "council:10004:14:001": 0
+        },
+        "type": "village",
+        "target": "assets/village-elections/2026-council-mountain/10004.json",
+        "key": "2026-11-28:council:10004:14:寶山鄉:山湖村"
+      },
+      {
+        "ballot": "mountain",
+        "contestId": "council:10004:14",
+        "town": "寶山鄉",
+        "members": [
+          "油田村"
+        ],
+        "stationIds": [
+          "0461"
+        ],
+        "statistics": {
+          "registered_voters": 4,
+          "ballots_cast": 0,
+          "valid_votes": 0,
+          "invalid_votes": 0
+        },
+        "votes": {
+          "council:10004:14:002": 0,
+          "council:10004:14:003": 0,
+          "council:10004:14:001": 0
+        },
+        "type": "village",
+        "target": "assets/village-elections/2026-council-mountain/10004.json",
+        "key": "2026-11-28:council:10004:14:寶山鄉:油田村"
+      },
+      {
+        "ballot": "mountain",
+        "contestId": "council:10004:14",
+        "town": "寶山鄉",
+        "members": [
+          "雙新村"
+        ],
+        "stationIds": [
+          "0448",
+          "0449",
+          "0450"
+        ],
+        "statistics": {
+          "registered_voters": 15,
+          "ballots_cast": 5,
+          "valid_votes": 4,
+          "invalid_votes": 1
+        },
+        "votes": {
+          "council:10004:14:002": 2,
+          "council:10004:14:003": 2,
+          "council:10004:14:001": 0
+        },
+        "type": "village",
+        "target": "assets/village-elections/2026-council-mountain/10004.json",
+        "key": "2026-11-28:council:10004:14:寶山鄉:雙新村"
+      },
+      {
+        "ballot": "mountain",
+        "contestId": "council:10004:14",
+        "town": "寶山鄉",
+        "members": [
+          "雙溪村"
+        ],
+        "stationIds": [
+          "0451",
+          "0452",
+          "0453"
+        ],
+        "statistics": {
+          "registered_voters": 23,
+          "ballots_cast": 9,
+          "valid_votes": 9,
+          "invalid_votes": 0
+        },
+        "votes": {
+          "council:10004:14:002": 5,
+          "council:10004:14:003": 2,
+          "council:10004:14:001": 2
+        },
+        "type": "village",
+        "target": "assets/village-elections/2026-council-mountain/10004.json",
+        "key": "2026-11-28:council:10004:14:寶山鄉:雙溪村"
+      }
+    ],
+    "stats": {
+      "registered_voters": 9537,
+      "ballots_cast": 7240,
+      "valid_votes": 7090,
+      "invalid_votes": 150
+    },
+    "voteCells": 79,
+    "stationCount": 37,
+    "held": [
+      {
+        "contestId": "council:10004:12",
+        "town": "五峰鄉",
+        "missingOrDifferentCandidateUnits": [
+          "大隘村",
+          "桃山村",
+          "竹林村"
+        ],
+        "stillHasUnassignedRegisteredStations": true,
+        "matchedButHeldUnitCount": 1
+      },
+      {
+        "contestId": "council:10004:12",
+        "town": "北埔鄉",
+        "missingOrDifferentCandidateUnits": [
+          "埔尾村"
+        ],
+        "stillHasUnassignedRegisteredStations": true,
+        "matchedButHeldUnitCount": 3
+      },
+      {
+        "contestId": "council:10004:12",
+        "town": "寶山鄉",
+        "missingOrDifferentCandidateUnits": [],
+        "stillHasUnassignedRegisteredStations": true,
+        "matchedButHeldUnitCount": 7
+      },
+      {
+        "contestId": "council:10004:12",
+        "town": "尖石鄉",
+        "missingOrDifferentCandidateUnits": [
+          "嘉樂村",
+          "新樂村",
+          "梅花村",
+          "玉峰村",
+          "秀巒村",
+          "義興村",
+          "錦屏村"
+        ],
+        "stillHasUnassignedRegisteredStations": true,
+        "matchedButHeldUnitCount": 0
+      },
+      {
+        "contestId": "council:10004:12",
+        "town": "新埔鎮",
+        "missingOrDifferentCandidateUnits": [
+          "上寮里",
+          "下寮里",
+          "五埔里",
+          "內立里",
+          "北平里",
+          "四座里",
+          "寶石里",
+          "文山里",
+          "新北里",
+          "新民里",
+          "旱坑里",
+          "田新里"
+        ],
+        "stillHasUnassignedRegisteredStations": true,
+        "matchedButHeldUnitCount": 0
+      },
+      {
+        "contestId": "council:10004:12",
+        "town": "新豐鄉",
+        "missingOrDifferentCandidateUnits": [
+          "中崙村",
+          "埔和村"
+        ],
+        "stillHasUnassignedRegisteredStations": true,
+        "matchedButHeldUnitCount": 16
+      },
+      {
+        "contestId": "council:10004:12",
+        "town": "橫山鄉",
+        "missingOrDifferentCandidateUnits": [
+          "新興村、大肚村"
+        ],
+        "stillHasUnassignedRegisteredStations": true,
+        "matchedButHeldUnitCount": 5
+      },
+      {
+        "contestId": "council:10004:12",
+        "town": "湖口鄉",
+        "missingOrDifferentCandidateUnits": [
+          "中興村",
+          "仁勢村",
+          "信勢村",
+          "信義村",
+          "勝利村",
+          "和興村",
+          "孝勢村",
+          "東興村",
+          "湖南村",
+          "湖鏡村",
+          "長安村"
+        ],
+        "stillHasUnassignedRegisteredStations": true,
+        "matchedButHeldUnitCount": 9
+      },
+      {
+        "contestId": "council:10004:12",
+        "town": "竹北市",
+        "missingOrDifferentCandidateUnits": [
+          "中崙里",
+          "中興里",
+          "北崙里",
+          "北興里",
+          "十興里",
+          "大眉里",
+          "大義里",
+          "尚義里",
+          "崇義里",
+          "文化里",
+          "斗崙里",
+          "新國里",
+          "新崙里",
+          "新庄里",
+          "新港里",
+          "新社里",
+          "東平里",
+          "東海里",
+          "東興里",
+          "泰和里",
+          "溪州里",
+          "白地里",
+          "福德里",
+          "竹仁里",
+          "竹北里",
+          "竹義里",
+          "聯興里",
+          "興安里",
+          "隘口里",
+          "鹿場里",
+          "麻園里"
+        ],
+        "stillHasUnassignedRegisteredStations": true,
+        "matchedButHeldUnitCount": 0
+      },
+      {
+        "contestId": "council:10004:12",
+        "town": "竹東鎮",
+        "missingOrDifferentCandidateUnits": [
+          "員山里",
+          "東華里、中山里",
+          "柯湖里、二重里"
+        ],
+        "stillHasUnassignedRegisteredStations": true,
+        "matchedButHeldUnitCount": 18
+      },
+      {
+        "contestId": "council:10004:12",
+        "town": "芎林鄉",
+        "missingOrDifferentCandidateUnits": [
+          "上山村",
+          "水坑村",
+          "永興村、石潭村"
+        ],
+        "stillHasUnassignedRegisteredStations": true,
+        "matchedButHeldUnitCount": 5
+      },
+      {
+        "contestId": "council:10004:12",
+        "town": "關西鎮",
+        "missingOrDifferentCandidateUnits": [
+          "仁安里",
+          "北斗里",
+          "南和里",
+          "新富里",
+          "東光里",
+          "東安里",
+          "東山里",
+          "東平里",
+          "東興里、西安里、南山里",
+          "玉山里",
+          "石光里"
+        ],
+        "stillHasUnassignedRegisteredStations": true,
+        "matchedButHeldUnitCount": 1
+      },
+      {
+        "contestId": "council:10004:13",
+        "town": "新埔鎮",
+        "missingOrDifferentCandidateUnits": [
+          "上寮里",
+          "下寮里",
+          "五埔里",
+          "內立里",
+          "南平里、北平里",
+          "四座里",
+          "寶石里",
+          "巨埔里",
+          "文山里",
+          "新埔里",
+          "新生里",
+          "清水里",
+          "照門里、鹿鳴里",
+          "田新里"
+        ],
+        "stillHasUnassignedRegisteredStations": true,
+        "matchedButHeldUnitCount": 0
+      },
+      {
+        "contestId": "council:10004:13",
+        "town": "新豐鄉",
+        "missingOrDifferentCandidateUnits": [
+          "中崙村"
+        ],
+        "stillHasUnassignedRegisteredStations": true,
+        "matchedButHeldUnitCount": 16
+      },
+      {
+        "contestId": "council:10004:13",
+        "town": "橫山鄉",
+        "missingOrDifferentCandidateUnits": [
+          "大肚村",
+          "福興村"
+        ],
+        "stillHasUnassignedRegisteredStations": true,
+        "matchedButHeldUnitCount": 9
+      },
+      {
+        "contestId": "council:10004:13",
+        "town": "湖口鄉",
+        "missingOrDifferentCandidateUnits": [
+          "中勢村",
+          "中興村",
+          "仁勢村",
+          "信義村",
+          "勝利村",
+          "和興村",
+          "孝勢村",
+          "德盛村",
+          "愛勢村",
+          "東興村",
+          "湖南村",
+          "湖鏡村",
+          "長安村",
+          "鳳凰村"
+        ],
+        "stillHasUnassignedRegisteredStations": true,
+        "matchedButHeldUnitCount": 6
+      },
+      {
+        "contestId": "council:10004:13",
+        "town": "竹北市",
+        "missingOrDifferentCandidateUnits": [
+          "中崙里",
+          "中興里",
+          "北崙里",
+          "北興里",
+          "十興里",
+          "大眉里",
+          "大義里",
+          "尚義里",
+          "崇義里",
+          "文化里",
+          "斗崙里",
+          "新國里",
+          "新崙里",
+          "新庄里",
+          "新港里",
+          "新社里",
+          "東平里",
+          "東海里",
+          "東興里",
+          "泰和里",
+          "溪州里",
+          "白地里",
+          "福德里",
+          "竹仁里",
+          "竹北里",
+          "竹義里",
+          "聯興里",
+          "興安里",
+          "隘口里",
+          "鹿場里",
+          "麻園里"
+        ],
+        "stillHasUnassignedRegisteredStations": true,
+        "matchedButHeldUnitCount": 0
+      },
+      {
+        "contestId": "council:10004:13",
+        "town": "關西鎮",
+        "missingOrDifferentCandidateUnits": [
+          "上林里",
+          "仁安里",
+          "北斗里",
+          "南和里",
+          "南山里",
+          "南新里",
+          "南雄里",
+          "大同里",
+          "新富里",
+          "東光里",
+          "東安里",
+          "東山里",
+          "東平里",
+          "玉山里",
+          "石光里",
+          "西安里",
+          "金山里"
+        ],
+        "stillHasUnassignedRegisteredStations": true,
+        "matchedButHeldUnitCount": 1
+      },
+      {
+        "contestId": "council:10004:14",
+        "town": "北埔鄉",
+        "missingOrDifferentCandidateUnits": [
+          "埔尾村、南埔村"
+        ],
+        "stillHasUnassignedRegisteredStations": true,
+        "matchedButHeldUnitCount": 5
+      },
+      {
+        "contestId": "council:10004:14",
+        "town": "峨眉鄉",
+        "missingOrDifferentCandidateUnits": [
+          "中盛村"
+        ],
+        "stillHasUnassignedRegisteredStations": true,
+        "matchedButHeldUnitCount": 3
+      },
+      {
+        "contestId": "council:10004:14",
+        "town": "竹東鎮",
+        "missingOrDifferentCandidateUnits": [
+          "上坪里",
+          "中山里",
+          "柯湖里、二重里"
+        ],
+        "stillHasUnassignedRegisteredStations": true,
+        "matchedButHeldUnitCount": 21
+      },
+      {
+        "contestId": "council:10004:14",
+        "town": "芎林鄉",
+        "missingOrDifferentCandidateUnits": [
+          "永興村",
+          "石潭村"
+        ],
+        "stillHasUnassignedRegisteredStations": true,
+        "matchedButHeldUnitCount": 10
+      }
+    ]
+  },
+  "onlinePublicGitBlobs": {
+    "assets/village-elections/2026-council-mountain/10004.json": "7362a53c49c2022df70e90583aa974147eff664e",
+    "assets/village-elections/2026-council-plains/10004.json": "3c32624789a6fd3096a2c8d9298691359c77ae0b",
+    "assets/village-precincts/2026-council-reporting-10004-mountain-777-original.json": "e5d74171c97a963a63d46a309dc70ed47ecc15be",
+    "assets/village-precincts/2026-council-reporting-10004-plains-811-original.json": "7932ac1619ea72f9444ca611f41f4ee50d284a2b",
+    "assets/village-precincts/2026-council-reporting-extension-811.json": "acb01b7287a2a73e90084af55fdf0676d5fd092d",
+    "sources/villages/2026-hsinchu-indigenous-amendment-811/official-amendment-original.pdf": "25696cf2fc105396169a87633ac0e08620b8870d",
+    "sources/villages/2026-hsinchu-indigenous-amendment-811/replayed-villages.json": "770d908f060a258f8efc302fa4ebc731a2bfa609"
+  },
+  "sourceArchive": {
+    "reports/research-handoffs/2026-hsinchu-county-indigenous-four-statistics-closure.md": "48010c4bb429bb319ce232cb77cbff833ffe47e2",
+    "sources/history-expansion/research/2026-hsinchu-county-indigenous-four-statistics-closure/held-town-groups.json": "204f70fc374fb51dc4a6deb524b5656607460575",
+    "sources/history-expansion/research/2026-hsinchu-county-indigenous-four-statistics-closure/metrics.json": "9335064fcf05aa92b61981e2a29fb0703de6cab2",
+    "sources/history-expansion/research/2026-hsinchu-county-indigenous-four-statistics-closure/research-record.json": "a82af70f7939f5e7fb20ea4de7cbe2b1562f83a2",
+    "sources/history-expansion/research/2026-hsinchu-county-indigenous-four-statistics-closure/reviewable-village-statistics.json.gz": "984d21ba244deb26f03922ed71aec4d7411c7865",
+    "sources/history-expansion/research/2026-hsinchu-county-indigenous-four-statistics-closure/sources.json": "03d189048b47889056c05232502ae5f546c2c12e",
+    "sources/history-expansion/research/2026-hsinchu-county-indigenous-four-statistics-closure/upper-reconciliation.json": "c2b18e725d21ee85940130a21badae754249959d",
+    "sources/history-expansion/research/2026-hsinchu-county-indigenous-four-statistics-closure/verify.py": "c4d15d0afe791d6731ea542fec94c4716d485ffd"
+  },
+  "remainingTaskIds": [
+    "village:2026-council-mountain:10004:source:2026-mayor:10004:尖石鄉",
+    "village:2026-council-mountain:10004:source:2026-mayor:10004:寶山鄉",
+    "village:2026-council-mountain:10004:source:2026-mayor:10004:五峰鄉",
+    "village:2026-council-mountain:10004:10004120",
+    "village:2026-council-mountain:10004:10004130",
+    "village:2026-council-mountain:10004:10004100",
+    "village:2026-council-mountain:10004:10004030",
+    "village:2026-council-plains:10004:10004110",
+    "village:2026-council-plains:10004:10004030",
+    "village:2026-council-mountain:10004:remaining-print-scope",
+    "village:2026-council-plains:10004:remaining-print-scope"
+  ],
+  "scopeLimits": "21 formal single villages; two original combined reporting units stay whole archive/display only, not legal village geometry, other towns and election-day boundary scope retained; independent source review remains open. Closure only of fixed delivered #811, no new data.",
+  "netNewData": 0
+}

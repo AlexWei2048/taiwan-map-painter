@@ -13,7 +13,7 @@ test('2002 election-day three council ballots preserve actual official source sc
    assert.equal(u.sourceCode,null);
   }parents+=q.checks;
  }
- assert.deepEqual([keys.size,units,cells,known,missing,partial,maps,regional],[675,12595,105851,39313,11067,3027,5496,5452]);assert.ok(parents>0);assert.equal(source.bad.length,139);
+ assert.deepEqual([keys.size,units,cells,known,missing,partial,maps,regional],[725,13980,113407,43090,12830,3539,5877,5452]);assert.ok(parents>0);assert.equal(source.bad.length,139);
 });
 test('Historical 2002 scope gate rejects altered dates, unknown source keys or candidate votes',()=>{
  const d=m.datasets.find(x=>x.id==='2002-council-regional'),s=require('../'+d.counties.find(x=>x.code==='10002').file);
