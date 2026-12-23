@@ -943,6 +943,19 @@ test('Hsinchu City verified indigenous whole groups render without allocating vo
  }
 });
 
+test('Hualien mountain two original reporting groups color without allocating the four member villages',{timeout:90000},async t=>{
+ const p=await page(t,route('council',2026,'花莲县','mountain'));
+ await p.waitForFunction(()=>HistoryVillages.getData()?.d?.ballot==='mountain');
+ const note=p.locator('#villageHualien808Scope');await note.waitFor();
+ assert.match(await note.innerText(),/174个单村里及2组合报.*2026-11-26.*非投票日法定边界/);
+ assert.deepEqual(await p.evaluate(()=>{const d=HistoryVillages.getData();return [d.units.length,d.matches.size,d.combined.size]}),[176,174,2]);
+ for(const [town,id,v] of [['凤林镇','長橋里、森榮里',40],['富里乡','東里村、萬寧村',8]]){
+  const code=await p.evaluate(n=>HistoryVillages.getData().units.find(u=>u.town===n&&u.unitType==='combined').townCode,town);
+  await p.selectOption('#villageTownFilter',code);const path=p.locator('#villageMap path[data-unit*="'+id+'"]');await path.waitFor();await path.focus();await p.keyboard.press('Enter');
+  await p.locator('#historyResultDialog').waitFor();assert.match(await p.locator('#historyResultDialog').innerText(),/整组显示|合并统计/);assert.equal(await p.evaluate(n=>HistoryVillages.getData().units.find(u=>u.nameOfficial===n).statistics.valid_votes,id),v);await p.locator('#closeHistoryResult').click();
+ }
+});
+
 test('Changhua verified plains and mountain villages appear on the reference map and in results',{timeout:90000},async t=>{
  const p=await page(t,route('council',2026,'彰化县','plains'));
  for(const [ballot,count,valid,singles,whole] of [['plains',434,1055,408,26],['mountain',450,1290,425,25]]){
