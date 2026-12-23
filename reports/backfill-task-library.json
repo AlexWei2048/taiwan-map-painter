@@ -1,25 +1,25 @@
 {
   "schemaVersion": 1,
-  "revision": "18b4cf0a6692bd8f422945e833f7af27a8a1ade7",
+  "revision": "e3337840d5ec62d9c2d99c5c2f5c79afbb868334",
   "sourceVerification": {
     "version": "2026-12-11",
     "method": "evidence_based",
     "config": "config/election-data-requirements.json#sourceVerification"
   },
-  "taskCount": 5674,
+  "taskCount": 5669,
   "byPriority": {
     "P0": 486,
     "P1": 390,
     "P2": 193,
     "P3": 3773,
-    "P4": 832
+    "P4": 827
   },
   "byYear": {
     "1989": 639,
     "1990": 250,
     "1991": 259,
     "1992": 115,
-    "1994": 1813,
+    "1994": 1808,
     "1995": 78,
     "1996": 170,
     "1998": 286,
@@ -42,7 +42,7 @@
     "2026": 181
   },
   "byOffice": {
-    "council": 1810,
+    "council": 1805,
     "legislative": 1128,
     "provincial-council": 298,
     "township": 906,
@@ -53,7 +53,7 @@
   },
   "byAuditStatus": {
     "conflict": 51,
-    "missing": 1189,
+    "missing": 1184,
     "unverified": 4194,
     "partial": 240
   },
@@ -125558,28 +125558,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "005fa75eda03efd43d034cbb",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台南市",
-      "district": "第6选举区",
-      "recordId": "1994-council-counties:台南市:regional:第6选举区:4",
-      "name": "陈坤铁",
-      "field": "gender",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "007674a753ca2a787ea5efba",
       "year": 1994,
       "office": "council",
@@ -127394,28 +127372,6 @@
       "recordId": "1994-council-counties:台南县:regional:第10选举区:9",
       "name": "杨明星",
       "field": "incumbent_at_election",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "1a0fdb0431a97b8575211ab9",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台南市",
-      "district": "第1选举区",
-      "recordId": "1994-council-counties:台南市:regional:第1选举区:3",
-      "name": "王淑美",
-      "field": "gender",
       "auditStatus": "missing",
       "collectionState": "gap",
       "verificationState": "pending",
@@ -131916,28 +131872,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "64bfa09577aa4170b82b63d2",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台南市",
-      "district": "第3选举区",
-      "recordId": "1994-council-counties:台南市:regional:第3选举区:13",
-      "name": "庄正栋",
-      "field": "gender",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "65a4163d4af41af88cabf9ea",
       "year": 1994,
       "office": "council",
@@ -136228,28 +136162,6 @@
       "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
     },
     {
-      "taskId": "b365badfc0c97088f945c274",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台南市",
-      "district": "第3选举区",
-      "recordId": "1994-council-counties:台南市:regional:第3选举区:5",
-      "name": "杨碧华",
-      "field": "gender",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
       "taskId": "b38b5bdd0e9bac8b451ac06d",
       "year": 1994,
       "office": "council",
@@ -137909,28 +137821,6 @@
       "district": "第5选举区",
       "recordId": "1994-council-counties:彰化县:regional:第5选举区:6",
       "name": "杨文陀",
-      "field": "gender",
-      "auditStatus": "missing",
-      "collectionState": "gap",
-      "verificationState": "pending",
-      "sources": [
-        "assets/history-local-1994.json"
-      ],
-      "notes": [],
-      "priority": "P4",
-      "research": null,
-      "acceptance": "按新版核验规范取得适用字段；三源无记录主动外查，保留来源并通过重审"
-    },
-    {
-      "taskId": "d07977a3f10287d0b58c9f07",
-      "year": 1994,
-      "office": "council",
-      "electorate": "regional",
-      "level": "candidate",
-      "county": "台南市",
-      "district": "第2选举区",
-      "recordId": "1994-council-counties:台南市:regional:第2选举区:3",
-      "name": "苏徐琼枝",
       "field": "gender",
       "auditStatus": "missing",
       "collectionState": "gap",
