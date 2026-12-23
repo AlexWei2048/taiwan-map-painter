@@ -312,8 +312,8 @@ const yunlinDatedReferenceScopes=Object.freeze({
  mountain:Object.freeze({kind:'yl873-mountain-nlsc-single-village',units:139,unitPrefix:/^2026-11-28:council:10009:08:/,idPattern:/^10009[0-9]{6}$/})
 });
 const hsinchu811DatedReferenceScopes=Object.freeze({
- plains:Object.freeze({kind:'hc811-plains-nlsc-single-village',units:94,canonicalCountyGeometry:true,idPattern:/^10004[0-9]{6}$/,unitPrefix:/^2026-11-28:council:10004:12:/}),
- mountain:Object.freeze({kind:'hc811-mountain-nlsc-single-village',units:104,canonicalCountyGeometry:true,idPattern:/^10004[0-9]{6}$/,unitPrefix:/^2026-11-28:council:10004:(13|14):/})
+ plains:Object.freeze({kind:'hc811-plains-nlsc-single-village',units:167,canonicalCountyGeometry:true,idPattern:/^10004[0-9]{6}$/,unitPrefix:/^2026-11-28:council:10004:12:/}),
+ mountain:Object.freeze({kind:'hc811-mountain-nlsc-single-village',units:176,canonicalCountyGeometry:true,idPattern:/^10004[0-9]{6}$/,unitPrefix:/^2026-11-28:council:10004:(13|14):/})
 });
 function datedReferenceScope(s){
  if(s?.year===2026&&s.electionDate==='2026-11-28'&&s.office==='council'&&s.countyCode==='10004'&&Object.hasOwn(hsinchu811DatedReferenceScopes,s.ballot)&&s.coverageScope==='hc811_'+s.ballot+'_verified_partial_villages')return hsinchu811DatedReferenceScopes[s.ballot];
