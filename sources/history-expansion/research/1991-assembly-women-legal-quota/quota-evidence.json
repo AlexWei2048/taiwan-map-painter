@@ -2104,7 +2104,71 @@
       }
     ],
     "nationalWomenReservedSeatsDerived": 8,
-    "overseasWomenReservedSeatsDerived": 2
+    "overseasWomenReservedSeatsDerived": 2,
+    "originalSeatInput": {
+      "sourcePR": 344,
+      "sourceHead": "8dd01a9fa6f1aeda0f17e3ae53d484a223a96cd2",
+      "url": "https://www.judicial.gov.tw/tw/communique/dl-48675-8b2a7dd310e74026a6d377c8b9aeda7f.html",
+      "sha256": "a6bc1c0073cdd08521f45735bf06dcc9c2c631078917ea01ff880bd37d7f18bb",
+      "noticeNumber": "八十中選一字第三八一五七號",
+      "noticeDate": "1991-12-28",
+      "printedPages": [
+        55,
+        56,
+        57,
+        58
+      ],
+      "pdfPages": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "lawSha256": "15ff30c5348cc670f611c981714da30dd972322ce5473a4a408871bc09306bda",
+      "independentReview": "2026-12-23：原始公告第9–12页复取指纹一致，目视按票种及政党数列；法条原网页指纹一致；妇保为依法最低配额，不用女性实际当选数反推。",
+      "separateQuotaAnnouncementLocated": false,
+      "groups": [
+        {
+          "ballot": "national",
+          "party": "中國國民黨",
+          "pageCounts": {
+            "9": 3,
+            "10": 30,
+            "11": 27
+          },
+          "seats": 60,
+          "minimum": 6
+        },
+        {
+          "ballot": "national",
+          "party": "民主進步黨",
+          "pageCounts": {
+            "11": 5,
+            "12": 15
+          },
+          "seats": 20,
+          "minimum": 2
+        },
+        {
+          "ballot": "overseas",
+          "party": "中國國民黨",
+          "pageCounts": {
+            "9": 15
+          },
+          "seats": 15,
+          "minimum": 1
+        },
+        {
+          "ballot": "overseas",
+          "party": "民主進步黨",
+          "pageCounts": {
+            "9": 5
+          },
+          "seats": 5,
+          "minimum": 1
+        }
+      ]
+    }
   },
   "minority": {
     "taskId": "7df389a2f6c574c102c5ee8c",

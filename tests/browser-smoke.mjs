@@ -5741,14 +5741,15 @@ for(const width of [1200,430])test('National assembly 1991 Lienchiang original v
  const p=await context.newPage(),errs=[];p.on('pageerror',e=>errs.push(e.message));
  await p.goto(base+'#/history/national-assembly/1991/'+encodeURIComponent('连江县')+'?level=village&villageBallot=regional');
  await p.locator('#villageMatsu1991Scope').waitFor({timeout:90000});
- await p.waitForFunction(()=>/1991.*马祖.*村里/.test(document.querySelector('#scopeTitle')?.textContent||'')&&window.HistoryVillages?.getData()?.shards?.some(s=>s.countyCode==='09007'&&s.coverageScope==='matsu1991_contemporary_village_group_returns'));
+ // Wait for the visible scope heading and actual map together, not a transient text node while geometry is loading.
+ await p.waitForFunction(()=>/1991.*马祖.*村里/.test(document.querySelector('#scopeTitle')?.innerText||'')&&document.querySelectorAll('#villageMap [data-combined-members]').length===5&&window.HistoryVillages?.getData()?.shards?.some(s=>s.countyCode==='09007'&&s.coverageScope==='matsu1991_contemporary_village_group_returns'));
  assert.match(await p.locator('#scopeTitle').innerText(),/1991.*马祖.*村里/);
  assert.deepEqual(await p.evaluate(()=>{const d=HistoryVillages.getData(),g=d.geometryByCounty.get('09007');return [d.units.length,d.matches.size,d.combined.size,g.status,g.exactElectionDayBoundary]}),[13,5,5,'historical_reference',false]);
  await p.waitForFunction(()=>document.querySelectorAll('#villageMap [data-combined-members]').length===5);
  assert.equal(await p.locator('#villageMap [data-combined-members]').count(),5);
  await p.selectOption('#villageTownFilter','09007010');const loc=p.locator('#villageMap path[data-unit="matsu:1991:assembly:0001"]');await loc.waitFor();await loc.focus();await p.keyboard.press('Enter');await p.locator('#historyResultDialog[open]').waitFor();const d=(await p.locator('#historyResultDialog').innerText()).replace(/,/g,'');for(const n of ['354','61','84'])assert.ok(d.includes(n),d);assert.match(d,/1991/);assert.ok(!d.includes('300席仅全国分配'));
  await p.locator('#closeHistoryResult').click();await p.selectOption('#historyScale','county');await p.locator('#earlyHistoryMap').waitFor();await p.locator('#villageWorkspace').waitFor({state:'hidden'});assert.equal(await p.locator('#villageWorkspace').isVisible(),false);
- await p.selectOption('#historyScale','village');await p.locator('#villageMatsu1991Scope').waitFor();await p.waitForFunction(()=>/1991.*马祖.*村里/.test(document.querySelector('#scopeTitle')?.textContent||''));assert.match(await p.locator('#scopeTitle').innerText(),/1991.*马祖.*村里/);assert.deepEqual(errs,[]);
+ await p.selectOption('#historyScale','village');await p.locator('#villageMatsu1991Scope').waitFor();await p.waitForFunction(()=>/1991.*马祖.*村里/.test(document.querySelector('#scopeTitle')?.innerText||'')&&document.querySelectorAll('#villageMap [data-combined-members]').length===5);assert.match(await p.locator('#scopeTitle').innerText(),/1991.*马祖.*村里/);assert.deepEqual(errs,[]);
 });
 test('National assembly 1991 Lienchiang four township returns use whole historical township reference without seats',{timeout:90000},async t=>{
  const context=await browser.newContext({viewport:{width:1200,height:850}});t.after(()=>context.close());
@@ -5826,4 +5827,39 @@ test('Matsu 1993 mayor village combined groups are integrated into the 1993/94 e
  await loc.focus();await p.keyboard.press('Enter');await p.locator('#historyResultDialog[open]').waitFor();
  const body=(await p.locator('#historyResultDialog').innerText()).replace(/,/g,'');assert.match(body,/曹常顺/);assert.match(body,/387/);assert.match(body,/整组显示、不拆票/);
  const stats=await p.locator('.village-detail table').last().locator('tbody tr td').allTextContents();assert.deepEqual(stats.map(x=>x.replace(/,/g,'')),['670','427','387','40']);assert.deepEqual(errs,[]);
+});
+
+test('Map 1989 Taoyuan provincial council six reference towns and seven missing towns',{timeout:90000},async t=>{
+ const context=await browser.newContext({viewport:{width:1200,height:840}});t.after(()=>context.close());
+ const p=await context.newPage(),errors=[];p.on('pageerror',e=>errors.push(e.message));
+ await p.goto(base+'#/history/provincial-council/1989/'+encodeURIComponent('桃园县')+'?level=town&electorate=regional&metric=share');
+ const paths=p.locator('#earlyHistoryMap path[data-early-boundary="town"]');await paths.filter({hasText:'中坜市'}).waitFor({timeout:90000});
+ assert.equal(await paths.count(),13);assert.equal(await p.locator('#earlyHistoryMap path[data-early-boundary="town"][data-map-status="result"]').count(),6);
+ assert.equal(await paths.filter({hasText:'桃园市'}).getAttribute('data-map-status'),'missing');assert.match(await p.locator('#earlyHistoryLegend').innerText(),/11候选人票和/);
+ await paths.filter({hasText:'中坜市'}).focus();await p.keyboard.press('Enter');await p.locator('#historyResultDialog[open]').waitFor();const d=(await p.locator('#historyResultDialog').innerText()).replace(/,/g,'');for(const v of ['30726','18222','17209','14601'])assert.ok(d.includes(v),d);assert.match(d,/11候选人票和/);await p.locator('#closeHistoryResult').click();
+ await p.click('#historyViewOverview');assert.match(await p.locator('#historyCoverage').innerText(),/七乡数据待核/);await p.selectOption('#historyScale','county');assert.equal(await p.locator('#historyScale').inputValue(),'county');await p.selectOption('#historyScale','town');await paths.filter({hasText:'中坜市'}).waitFor();assert.equal(await paths.count(),13);assert.deepEqual(errors,[]);
+});
+
+test('National assembly 1991 Hsinchu three district reference maps and held Xiangshan valid votes',{timeout:90000},async t=>{
+ const context=await browser.newContext({viewport:{width:1200,height:840}});t.after(()=>context.close());
+ const p=await context.newPage(),errors=[];p.on('pageerror',e=>errors.push(e.message));
+ await p.goto(base+'#/history/national-assembly/1991/'+encodeURIComponent('新竹市')+'?level=town&electorate=regional&metric=share');
+ const paths=p.locator('#earlyHistoryMap path[data-early-boundary="town"][data-map-status="result"]');await paths.filter({hasText:'香山区'}).waitFor({timeout:90000});
+ assert.equal(await paths.count(),3);assert.match(await p.locator('#earlyHistoryLegend').innerText(),/20643待核/);
+ await paths.filter({hasText:'香山区'}).focus();await p.keyboard.press('Enter');await p.locator('#historyResultDialog[open]').waitFor();const d=(await p.locator('#historyResultDialog').innerText()).replace(/,/g,'');for(const v of ['6844','5792','3269','20643','20634'])assert.ok(d.includes(v),d);await p.locator('#closeHistoryResult').click();
+ await p.click('#historyViewOverview');assert.match(await p.locator('#historyCoverage').innerText(),/仍不填正式有效票/);await p.selectOption('#historyScale','county');assert.equal(await p.locator('#historyScale').inputValue(),'county');await p.selectOption('#historyScale','town');await paths.filter({hasText:'香山区'}).waitFor();assert.equal(await paths.count(),3);assert.deepEqual(errors,[]);
+});
+
+test('Yilan 1991 national assembly six reconciled towns color while original first district conflict remains table-only',{timeout:90000},async t=>{
+ const context=await browser.newContext({viewport:{width:1200,height:840}});t.after(()=>context.close());
+ const p=await context.newPage(),errs=[];p.on('pageerror',e=>errs.push(e.message));
+ await p.goto(base+'#/history/national-assembly/1991/'+encodeURIComponent('宜兰县')+'?level=town&electorate=regional&metric=share');
+ const paths=p.locator('#earlyHistoryMap path[data-early-boundary="town"]');await paths.filter({hasText:'罗东镇'}).waitFor({timeout:90000});
+ assert.equal(await paths.count(),12);assert.equal(await p.locator('#earlyHistoryMap path[data-early-boundary="town"][data-map-status="result"]').count(),6);
+ assert.notEqual(await paths.filter({hasText:'宜兰市'}).getAttribute('data-map-status'),'result');
+ assert.match(await p.locator('#earlyHistoryLegend').innerText(),/第一选区差100票/);
+ await paths.filter({hasText:'罗东镇'}).focus();await p.keyboard.press('Enter');await p.locator('#historyResultDialog[open]').waitFor();const d=(await p.locator('#historyResultDialog').innerText()).replace(/,/g,'');for(const v of ['12550','6382','5059'])assert.ok(d.includes(v),d);assert.match(d,/第二选区官方/);await p.locator('#closeHistoryResult').click();
+ await paths.filter({hasText:'宜兰市'}).focus();await p.keyboard.press('Enter');await p.locator('#historyResultDialog[open]').waitFor();assert.match((await p.locator('#historyResultDialog').innerText()).replace(/,/g,''),/11824/);assert.match(await p.locator('#historyResultDialog').innerText(),/不着色/);await p.locator('#closeHistoryResult').click();
+ await p.click('#historyViewOverview');assert.match(await p.locator('#historyCoverage').innerText(),/24421.*24321/);
+ await p.selectOption('#historyScale','county');assert.equal(await p.locator('#historyScale').inputValue(),'county');await p.selectOption('#historyScale','town');await paths.filter({hasText:'罗东镇'}).waitFor();assert.equal(await paths.count(),12);assert.deepEqual(errs,[]);
 });

@@ -1,6 +1,6 @@
 # 数据完整性审计
 
-数据基准：`9b93a58f4c82f122c06e61f050d09075cfa138e8`。行数为任务记录数，非缺失候选人总数。
+数据基准：`28da491caa0c3ef30a40fbe67fa04d012672a22f`。行数为任务记录数，非缺失候选人总数。
 
 ## 状态
 
@@ -46,15 +46,14 @@
 - votes: 2
 - reserved_seats_mountain: 2
 - reserved_seats_plains: 2
+- reserved_seats_list_original: 2
 - regional_town_printed_vote_verification: 2
 - valid_votes: 1
 - district_turnout: 1
-- reserved_seats_list: 1
 - regional_town_candidate_transposition: 1
 - local_turnout_residual: 1
 - regional_town_returns: 1
 - minority_incumbent: 1
-- reserved_seats_list_original: 1
 
 ## 年度覆盖
 

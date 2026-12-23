@@ -1901,7 +1901,7 @@ function earlyAssemblyOfficialCoverage(snapshot,archive,normalize=defaultNorm){
    const counts={'区域当选人姓名':5,'区域候选人完整票表':2,'区域乡镇投票数据':12};
    for(const m of e.metrics)if(Object.hasOwn(counts,m.label)){m.complete=counts[m.label];if(m.label==='区域乡镇投票数据'&&e===county)m.total=12;}
    e.metrics.push(metric('core','宜兰官方乡镇票与选区总票一致',matched,2),metric('identity','宜兰官方候选人性别',cs.length,cs.length));
-   e.coverageNotes.push('宜兰县1991年两区11名候选人、5席、12乡镇66条票已收录；第二选区完全对账，第一选区吴焕辉乡镇合计较选区总票少100票，保留原数。原表未填推荐政党的4人保持缺值；无投票统计和现任字段。');
+   e.coverageNotes.push('宜兰县1991年两区11名候选人、5席、12乡镇66条原印票已收录；第二选区36格完全对账，可用2011年历史参考地图呈现六乡。第一选区吴焕辉乡镇合计较选区总票少100票，保留原数，仅表列不着色。2011参考非当届法定边界。原表未填推荐政党的4人保持缺值；无投票统计和现任字段。');
   }else{
    e.metrics.push(metric('core','宜兰官方候选人及乡镇票逐项核对',cs.length+rows,cs.length+rows));
    e.coverageNotes.push('宜兰1996年两区8人、48条乡镇票按姓名与现有档案完全相同；按官方清册采用张庆文性别为男（旧转换档女值保留作校勘）。罗东镇原表号次与姓名对调，按县级正式号次关联，不改变候选人票。');
@@ -2052,7 +2052,8 @@ function assembly1991AggregateCoverage(out,report,normalize=defaultNorm){
 function provincialCouncil1989TaoyuanCoverage(out,archive,normalize=defaultNorm){
  const county=out.counties.find(c=>c.county===countyKey(normalize('桃園縣'),1989)),ts=archive?.towns,cs=archive?.candidates,sum=a=>a.reduce((n,x)=>n+x,0);
  if(out.office!=='provincial-council'||out.year!==1989||!county||archive.year!==1989||archive.county!=='桃園縣'||archive.electorate!=='regional'||ts?.length!==6||cs?.length!==11||new Set(ts.map(t=>t.town)).size!==6||new Set(cs.map(c=>c.number)).size!==11||cs.some(c=>c.townVotes.length!==6||c.townVotes.some(v=>!Number.isSafeInteger(v)||v<0)||sum(c.townVotes)!==c.publishedSubsetTotal||c.publishedSubsetTotal>c.countyVotesReference)||ts.some((t,i)=>t.candidateVoteSum!==sum(cs.map(c=>c.townVotes[i]))||['registered_voters','ballots_cast','valid_votes','invalid_votes'].some(f=>t[f]!==null))||sum(cs.map(c=>c.publishedSubsetTotal))!==305604||archive.totals.voteCells!==66)throw Error('1989桃园县省议员分乡档案不符');
- for(const e of [county,out.all]){e.coverageNotes.push('1989年原桃园县11名区域候选人、6乡镇市共66个得票格已按学术论文附录暂存，合计305,604票；不是全县完整明细或独立乡镇统计，不计原件核验。');e.verificationReports.push('sources/history-expansion/provincial-council-1989-taoyuan-town-secondary.json');}
+ const reviewed=archive.source?.screenshotVerified===true&&archive.source?.pdfPage===152&&archive.source?.sha256==='11e39ec392ddca20a9ebbdb1d8352fcc3173a08b815969949441bd7bbe788369'&&archive.historicalReference?.exactElectionDayBoundary===false;
+ for(const e of [county,out.all]){e.coverageNotes.push('1989年原桃园县11名区域候选人、6乡镇市共66个得票格已按学术论文附录暂存，合计305,604票；不是全县完整明细或独立乡镇统计，不计选委会原件核验。'+(reviewed?'论文原页已复阅，六乡范围可参考2011历史图。':''));e.verificationReports.push('sources/history-expansion/provincial-council-1989-taoyuan-town-secondary.json');}
  return out;
 }
 const assembly1991SouthWinnerPath='sources/history-expansion/national-assembly-1991-south-winner-review.json',assembly1991SouthWinnerProofPath='sources/history-expansion/research/1991-assembly-south-taichung-gazette-winners/evidence.json';
@@ -3964,7 +3965,8 @@ function appendAssemblyHsinchuLocalReview(out,p,regional,minority,norm=defaultNo
  for(const v of vs){const g=v.ballot==='regional'?rs:(minority.districts||minority.ballots).find(x=>x.ballot===v.ballot),c=g?.candidates?.find(x=>x.number===v.number);if(!c||c.name!==v.baselineName||!Number.isSafeInteger(v.acceptedValue)||v.acceptedValue<0||v.acceptedValue>c.votes)bad();}
  for(const s of ss)if(!Number.isSafeInteger(s.value)||s.value<0)bad();
  const note=year===1991?'市志地方报告新增27格候选票及19项统计；区域三区逐人回加与既有市级票一致。郭方修北区及香山区采用市志正文6839、3269并保留表格异文；香山有效票原印20643、算术20634，未裁定正式值。':'市志少数民族市级候选票12格及8项选举人数；山地1号77票按当届公报及其他四名候选人号次姓名逐键对应，归入林益陸，保留市志原印林益隆；市级有效、实投及无效票不推定。';
- const caveat=' 仅地方志转录，非当届签章实录；主聊天已确认馆藏入口但未能重阅扫描，不增加席次或认证正式分乡票表。';
+ const replay=p.independent20261223,independent=year===1991&&replay?.year===1991&&replay.ballot==='regional'&&JSON.stringify(replay.reviewedPages)==='[843,844,845]'&&JSON.stringify(replay.sha256)==="[\"1a4b44c53ba261280e66b3646cf01421994cb2f6ffb4ff28a73cf5d200b17380\",\"12144969de75ba4ef2b2b4239f9aaf5ad2bd23c55dcdb2324d9fce96c223e452\",\"594f19e1c6cd1fa65e870ce236307e3274c7caf279b0f9fdd5c6a60853dcc4e5\"]"&&replay.exactElectionDayBoundary===false;
+ const caveat=independent?' 地方志843–845区域票原页已独立复阅；非当届签章实录，不增加席次或认证精确历史边界。':' 仅地方志转录，非当届签章实录；主聊天已确认馆藏入口但未能重阅扫描，不增加席次或认证正式分乡票表。';
  const metrics=[{group:'geography',label:'新竹市地方候选票（市志转录待原表）',complete:vs.length,total:vs.length},{group:'statistics',label:'新竹市地方统计（市志转录待原表）',complete:ss.length,total:ss.length+(year===1991?1:0)}];
  for(const e of [city,out.all])addArchiveReview(e,metrics,note+caveat,year===1996?[assemblyHsinchuLocalPath,assemblyHsinchu1996NamePath]:[assemblyHsinchuLocalPath],e===city?{title:year+'新竹市地方候选票（待原表复核）',headers:['票种','报告地区','参考号次','姓名','原印票数','采用票数','页码'],rows:vs.map(x=>[x.ballot,norm(x.town||'新竹市'),x.number,norm(x.name),x.value,x.acceptedValue,x.page]),links:[['新竹市志馆藏',p.source.url]]}:null);
  addArchiveReview(city,[],note+caveat,[assemblyHsinchuLocalPath],{title:year+'新竹市地方投票统计（待原表复核）',headers:['票种','报告地区','统计项','人数／票数','页码'],rows:ss.map(x=>[x.ballot,norm(x.town||'新竹市'),x.field,x.value,x.page]),links:[['新竹市志馆藏',p.source.url]]});
@@ -4102,21 +4104,32 @@ function assemblyLegalQuota(result,q,regional,list,minority,norm=defaultNorm){
  if(known.length!==25||sum(known,g=>g.districts.length)!==56||nTotal!==(early?19:20)||provisional!==(early?19:20))fail();
  const lists=early?q.lists.groups:q.list.groups,actual=early?regional.nonRegional.filter(x=>['national','overseas'].includes(x.ballot)).flatMap(x=>x.partySeats.map((n,i)=>({ballot:x.ballot,party:regional.parties[i],seats:n})).filter(x=>x.seats>0)):list.groups;
  if(lists.length!==(early?4:7)||new Set(lists.map(g=>g.ballot+'|'+(g.party||g.partyOfficial))).size!==lists.length||lists.some(g=>!actual.some(x=>x.ballot===g.ballot&&x.party===(early?g.party:g.partyOfficial)&&x.seats===(early?g.electedSeatsReference:g.seats))||(early?g.womenReservedSeatsDerived:g.womenReservedSeats)!==quota(early?g.electedSeatsReference:g.seats)))fail();
- const listRecords=lists.map(g=>({ballot:g.ballot,party:norm(early?g.party:g.partyOfficial),seats:early?g.electedSeatsReference:g.seats,reserved_seats:early?null:g.womenReservedSeats,provisional_reserved_seats:early?g.womenReservedSeatsDerived:null,source:source.url,source_status:early?g.status:g.evidence.cecReference?'official-meeting-crosschecked':'law-derived-from-existing-allocation'}));
+ const input=early?q.lists.originalSeatInput:null,originalListConfirmed=early&&!!input;
+ if(originalListConfirmed){
+  const h='a6bc1c0073cdd08521f45735bf06dcc9c2c631078917ea01ff880bd37d7f18bb',expected=[['national','中國國民黨',60,6,{'9':3,'10':30,'11':27}],['national','民主進步黨',20,2,{'11':5,'12':15}],['overseas','中國國民黨',15,1,{'9':15}],['overseas','民主進步黨',5,1,{'9':5}]];
+  if(input.sourcePR!==344||input.sourceHead!=='8dd01a9fa6f1aeda0f17e3ae53d484a223a96cd2'||input.sha256!==h||input.noticeNumber!=='八十中選一字第三八一五七號'||input.noticeDate!=='1991-12-28'||input.lawSha256!==source.sha256||input.separateQuotaAnnouncementLocated!==false||JSON.stringify(input.pdfPages)!=='[9,10,11,12]'||input.groups?.length!==4)fail();
+  for(const [ballot,party,seats,minimum,pageCounts] of expected){
+   const r=input.groups.find(x=>x.ballot===ballot&&x.party===party),formal=ballot==='national'?list?.officialNationalWinnerEvidence:list?.officialOverseasWinnerEvidence,rows=formal?.records?.filter(x=>x.recommendedParty===party)||[],pages={};
+   for(const x of rows){const page=ballot==='national'?x.printedPage-46:9;pages[page]=(pages[page]||0)+1;}
+   if(!r||r.seats!==seats||r.minimum!==minimum||JSON.stringify(r.pageCounts)!==JSON.stringify(pageCounts)||formal?.source?.sha256!==h||formal.source.noticeNumber!==input.noticeNumber||rows.length!==seats||new Set(rows.map(x=>x.candidateName)).size!==seats||rows.some(x=>x.elected!==true)||JSON.stringify(pages)!==JSON.stringify(pageCounts)||!actual.some(x=>x.ballot===ballot&&x.party===party&&x.seats===seats))fail();
+  }
+ }
+ const listRecords=lists.map(g=>({ballot:g.ballot,party:norm(early?g.party:g.partyOfficial),seats:early?g.electedSeatsReference:g.seats,reserved_seats:early?(originalListConfirmed?g.womenReservedSeatsDerived:null):g.womenReservedSeats,provisional_reserved_seats:early&&!originalListConfirmed?g.womenReservedSeatsDerived:null,source:source.url,source_status:early?(originalListConfirmed?'law-derived-from-original-elected-seat-input':g.status):g.evidence.cecReference?'official-meeting-crosschecked':'law-derived-from-existing-allocation',...(originalListConfirmed?{original_seat_input:input.url,original_seat_input_sha256:input.sha256,independent_quota_notice:false}:{})}));
  const counts=['national','overseas'].map(b=>sum(listRecords.filter(g=>g.ballot===b),g=>g.reserved_seats??g.provisional_reserved_seats));
  if(counts[0]!==(early?8:7)||counts[1]!==2||(!early&&listRecords.filter(g=>g.source_status==='official-meeting-crosschecked').length!==2))fail();
  const noQuota=early?q.minority:q.minority;
  if(early?(noQuota.status!=='na'||noQuota.womenReservedSeats!==null||JSON.stringify(noQuota.ballots)!=='["plains","mountain"]'||noQuota.seatsPerBallot!==3):noQuota.length!==2||noQuota.some(b=>b.status!=='na'||b.womenReservedSeats!==null||!['plains','mountain'].includes(b.ballot)||b.seats!==3)||new Set(noQuota.map(b=>b.ballot)).size!==2)fail();
  if(early?regional.nonRegional.filter(x=>['plains','mountain'].includes(x.ballot)).some(x=>sum(x.partySeats,z=>z)!==3):minority.ballots.some(x=>x.stats.seats!==3))fail();
  const all=result.all,metric=all.metrics.find(m=>m.key==='reserved_seats_list');if(!metric)fail();
- Object.assign(metric,{label:early?'旧制名单妇保配额原始席次输入核验':'旧制名单妇保法定配额（按票种及政党）',complete:early?0:7,total:early?4:7,auditState:'unverified'});
+ Object.assign(metric,{label:early?'旧制名单妇保配额原始席次输入核验':'旧制名单妇保法定配额（按票种及政党）',complete:early?(originalListConfirmed?4:0):7,total:early?4:7,auditState:'unverified'});
  all.metrics=all.metrics.filter(m=>!['reserved_seats_minority','reserved_seats_plains','reserved_seats_mountain'].includes(m.key));
+ if(originalListConfirmed)all.metrics.push({key:'reserved_seats_list_original',auditField:'reserved_seats_list_original',auditState:'unverified',group:'statistics',label:'旧制名单妇保独立配额公告（非法定计算缺失）',complete:0,total:4});
  if(!early){all.metrics.push({key:'reserved_seats_original_notice',auditField:'reserved_seats_original_notice',auditState:'unverified',group:'statistics',label:'区域县市共享组原始法定名额分配公告独立核验',complete:0,total:25},{key:'reserved_seats_list_original',auditField:'reserved_seats_list_original',auditState:'unverified',group:'statistics',label:'旧制名单妇保正式配额独立原件核验',complete:2,total:7});}
- all.assemblyLegalQuota={year,regional:countryRecords,lists:listRecords,minority:['plains','mountain'].map(ballot=>({ballot,applicability:'na',reserved_seats:null,source:source.url})),summary:{regionalGroups:25,verifiedSeatInputGroups:known.length,regionalReservedKnown:nTotal,regionalProvisionalTotal:provisional,listsProvisional:early,listNational:counts[0],listOverseas:counts[1]}};
- const links=[['当届法条公报',source.url],...(!early?Object.entries(q.sources).filter(([k])=>['cec225','cec227'].includes(k)).map(([k,s])=>['中选会第'+k.slice(3)+'次会议',s.url]):[])];
- all.centralEarlySections=[...(all.centralEarlySections||[]),{title:year+'年区域妇保县市共享组（各组只计一次）',headers:['县市','应选席次','选区数','法定妇保','暂算妇保','证据状态'],rows,links},{title:year+'年旧制名单与少数民族妇保',headers:['票种','政党','应选席次','法定妇保','暂算妇保','证据状态'],rows:[...listRecords.map(g=>[g.ballot==='national'?'不分区':'侨选',g.party,g.seats,g.reserved_seats??'待核',g.provisional_reserved_seats??'—',early?'席次暂存，正式原件待核':g.source_status==='official-meeting-crosschecked'?'会议原件核验':'法条及既有席次计算']),['平地少数民族','—',3,'不适用','—','当届法条不适用'],['山地少数民族','—',3,'不适用','—','当届法条不适用']],links}];
+ all.assemblyLegalQuota={year,regional:countryRecords,lists:listRecords,minority:['plains','mountain'].map(ballot=>({ballot,applicability:'na',reserved_seats:null,source:source.url})),summary:{regionalGroups:25,verifiedSeatInputGroups:known.length,regionalReservedKnown:nTotal,regionalProvisionalTotal:provisional,listsProvisional:early&&!originalListConfirmed,listNational:counts[0],listOverseas:counts[1]}};
+ const links=[['当届法条公报',source.url],...(originalListConfirmed?[['当届正式初次当选公告',input.url]]:[]),...(!early?Object.entries(q.sources).filter(([k])=>['cec225','cec227'].includes(k)).map(([k,s])=>['中选会第'+k.slice(3)+'次会议',s.url]):[])];
+ all.centralEarlySections=[...(all.centralEarlySections||[]),{title:year+'年区域妇保县市共享组（各组只计一次）',headers:['县市','应选席次','选区数','法定妇保','暂算妇保','证据状态'],rows,links},{title:year+'年旧制名单与少数民族妇保',headers:['票种','政党','应选席次','法定妇保','暂算妇保','证据状态'],rows:[...listRecords.map(g=>[g.ballot==='national'?'不分区':'侨选',g.party,g.seats,g.reserved_seats??'待核',g.provisional_reserved_seats??'—',early?(originalListConfirmed?'原公告当选席次输入＋法条计算；独立配额公告待核':'席次暂存，正式原件待核'):g.source_status==='official-meeting-crosschecked'?'会议原件核验':'法条及既有席次计算']),['平地少数民族','—',3,'不适用','—','当届法条不适用'],['山地少数民族','—',3,'不适用','—','当届法条不适用']],links}];
  all.verificationReports=[...new Set([...all.verificationReports,assemblyQuotaPaths[year],assemblyQuotaIntegrationPath,...(early?[q.originalRegionalNotice.sourceMetadata]:[])])];
- all.coverageNotes.push(early?'1991年10月22日原始选举公告核定25县市56区219席；16组明印19个法定妇保席，9组原印空栏且依法不达门槛。县市共享组只计一次。公告列299项乡镇归属及9个整县市区，非历史测绘边界。旧制名单不分区8、侨选2暂算，最终分配原件待核。':'1996年25县市56区228席依法计算20个共享妇保名额；旧制名单按票种及党计算不分区7、侨选2，2组会议原件核验，其他配额保留独立原件核验任务。');
+ all.coverageNotes.push(early?'1991年10月22日原始选举公告核定25县市56区219席；16组明印19个法定妇保席，9组原印空栏且依法不达门槛。县市共享组只计一次。公告列299项乡镇归属及9个整县市区，非历史测绘边界。旧制名单'+(originalListConfirmed?'不分区8、侨选2按正式初次当选公告四组100席和法条计算，独立配额公告仍待核。':'不分区8、侨选2暂算，最终分配原件待核。'):'1996年25县市56区228席依法计算20个共享妇保名额；旧制名单按票种及党计算不分区7、侨选2，2组会议原件核验，其他配额保留独立原件核验任务。');
  all.coverageNotes.push('两届平地、山地少数民族不适用该届妇保条款，不填零或计入缺档分母。法定妇保与实际女性当选数、当选标记分别保存。');return result;
 }
 
@@ -4324,7 +4337,7 @@ async function applyExpansionStandard(result,config,readPath,norm=defaultNorm){
    add(result.all,'nomination_rank','最终提名顺序核验',result.all.rosterVerified?686:ns.totals.finalRankVerified,ns.totals.finalCountReference,'identity','unverified');
    add(result.all,'reserved_seats_list','名单妇女保障制度及法定名额',d.lists.filter(g=>valid(g.reserved_seats)&&g.reserved_seats_source).length,d.lists.length,'statistics','unverified');
   }
-  if(office==='national-assembly'&&[1991,1996].includes(year)){const early=year===1991,[q,r,l,m]=await Promise.all([readPath(assemblyQuotaPaths[year]),archive(early?'national-assembly-1991-seat-distribution-staging':'national-assembly-1996-regional-raw-reconciled'),early?null:archive('national-assembly-1996-list-roster-staging'),early?null:archive('national-assembly-1996-minority-raw-reconciled')]);assemblyLegalQuota(result,q,r,l,m,norm);}
+  if(office==='national-assembly'&&[1991,1996].includes(year)){const early=year===1991,[q,r,l,m]=await Promise.all([readPath(assemblyQuotaPaths[year]),archive(early?'national-assembly-1991-seat-distribution-staging':'national-assembly-1996-regional-raw-reconciled'),early?archive('national-assembly-1991-list-text-review'):archive('national-assembly-1996-list-roster-staging'),early?null:archive('national-assembly-1996-minority-raw-reconciled')]);assemblyLegalQuota(result,q,r,l,m,norm);}
   result.all.coverageNotes.push('统一标准：妇女保障以当届法定名额及来源为准，未录统一字段不等于零，也不等于尚无任何局部原件。');
   result.all.verificationReports=[...new Set([...(result.all.verificationReports||[]),'config/election-data-requirements.json'])];
   return result;
