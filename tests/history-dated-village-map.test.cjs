@@ -33,9 +33,9 @@ test('Historical reference layers are restricted to the relevant dates and ballo
   stats[d.id]=(stats[d.id]||0)+m.size;
  }
  assert.equal(chiayiTotals,4);
- assert.deepEqual(stats,{'1991-national-assembly-regional':5,'1993-mayor-regional':0,'1994-council-regional':294,'2006-council-regional':382,'1994-mayor-regional':294,'1998-mayor-regional':353,'1998-township-regional':2478,'1996-national-assembly-regional':2682,'2002-mayor-regional':513,'2006-mayor-regional':182,'2002-council-regional':1827,'2002-council-plains':1128,'2002-council-mountain':1874,'2005-council-regional':4097,'2005-council-plains':1620,'2005-council-mountain':1758,'1998-council-regional':2713,'1998-council-plains':904,'1998-council-mountain':1449,'1992-legislative-regional':2534,'1994-provincial-council-regional':2455,'1994-governor-regional':2455,'2002-township-regional':2769,'2005-township-regional':2934,'1995-legislative-regional':2685,'1998-legislative-regional':3070,'2001-legislative-regional':3211,'1996-president-regional':2901,'1997-mayor-regional':1543,'2001-mayor-regional':2092,'2000-president-regional':3295,'2004-legislative-regional':4504,'2004-legislative-plains':404,'2004-legislative-mountain':351,'2005-mayor-regional':4403,'2005-national-assembly-party':4699,'2008-president-regional':6579,'2008-legislative-regional':6617,'2008-legislative-party':6616,'2008-legislative-plains':6616,'2008-legislative-mountain':6616,'2009-mayor-regional':3439,'2009-township-regional':3165,'2009-council-regional':3439,'2009-council-plains':2231,'2009-council-mountain':2143,'2010-mayor-regional':3737,'2010-council-regional':3737,'2010-council-plains':3737,'2010-council-mountain':3737,'2012-president-regional':7498,'2012-legislative-regional':7498,'2012-legislative-party':7498,'2012-legislative-plains':7498,'2012-legislative-mountain':7498,'2014-mayor-regional':7759,'2014-township-mountain':37,'2014-township-regional':3187,'2014-council-regional':7759,'2014-council-plains':6805,'2014-council-mountain':6302,'2022-township-mountain':37,'2026-township-mountain':38,'2016-president-regional':7777,'2016-legislative-party':7238,'2016-legislative-regional':7645,'2016-legislative-plains':1546,'2016-legislative-mountain':1702,'2018-mayor-regional':7480,'2018-township-regional':3185,'2018-township-mountain':37,'2018-council-regional':7480,'2018-council-plains':6555,'2018-council-mountain':6045,'2020-legislative-party':7074,'2020-legislative-plains':6990,'2020-legislative-mountain':6990,'2020-legislative-regional':7074,'2020-president-regional':7708,'2022-mayor-regional':7726,'2022-council-regional':7726,'2022-council-plains':6759,'2022-council-mountain':6246,'2022-township-regional':3195});
+ assert.deepEqual(stats,{'1991-national-assembly-regional':5,'1993-mayor-regional':0,'1994-council-regional':294,'2006-council-regional':382,'1994-mayor-regional':294,'1998-mayor-regional':353,'1998-township-regional':2478,'1996-national-assembly-regional':2682,'2002-mayor-regional':513,'2006-mayor-regional':182,'2002-council-regional':2681,'2002-council-plains':1128,'2002-council-mountain':1874,'2005-council-regional':4097,'2005-council-plains':1620,'2005-council-mountain':1758,'1998-council-regional':2713,'1998-council-plains':904,'1998-council-mountain':1449,'1992-legislative-regional':2534,'1994-provincial-council-regional':2455,'1994-governor-regional':2455,'2002-township-regional':2769,'2005-township-regional':2949,'1995-legislative-regional':2685,'1998-legislative-regional':3070,'2001-legislative-regional':3211,'1996-president-regional':2901,'1997-mayor-regional':1543,'2001-mayor-regional':2092,'2000-president-regional':3295,'2004-legislative-regional':4504,'2004-legislative-plains':404,'2004-legislative-mountain':351,'2005-mayor-regional':4403,'2005-national-assembly-party':4699,'2008-president-regional':6579,'2008-legislative-regional':6617,'2008-legislative-party':6616,'2008-legislative-plains':6616,'2008-legislative-mountain':6616,'2009-mayor-regional':3439,'2009-township-regional':3165,'2009-council-regional':3439,'2009-council-plains':2231,'2009-council-mountain':2143,'2010-mayor-regional':3737,'2010-council-regional':3737,'2010-council-plains':3737,'2010-council-mountain':3737,'2012-president-regional':7498,'2012-legislative-regional':7498,'2012-legislative-party':7498,'2012-legislative-plains':7498,'2012-legislative-mountain':7498,'2014-mayor-regional':7759,'2014-township-mountain':37,'2014-township-regional':3187,'2014-council-regional':7759,'2014-council-plains':6805,'2014-council-mountain':6302,'2022-township-mountain':37,'2026-township-mountain':38,'2016-president-regional':7777,'2016-legislative-party':7238,'2016-legislative-regional':7645,'2016-legislative-plains':6427,'2016-legislative-mountain':6435,'2018-mayor-regional':7480,'2018-township-regional':3185,'2018-township-mountain':37,'2018-council-regional':7480,'2018-council-plains':6555,'2018-council-mountain':6045,'2020-legislative-party':7074,'2020-legislative-plains':6990,'2020-legislative-mountain':6990,'2020-legislative-regional':7074,'2020-president-regional':7708,'2022-mayor-regional':7726,'2022-council-regional':7726,'2022-council-plains':6759,'2022-council-mountain':6246,'2022-township-regional':3195});
  assert.equal(wholeUnionCases,24);
- assert.deepEqual([gains,groups],[300534,239]);
+ assert.deepEqual([gains,groups],[311017,263]);
 });
 test('Offshore maps bind only date-specific legal ballots, never split returns, and check every member',()=>{
  const reconcile=require('../scripts/village-reconciliation.cjs').reconcile;
@@ -48,6 +48,27 @@ test('Offshore maps bind only date-specific legal ballots, never split returns, 
   const result=reconcile(s);assert.deepEqual(result.issues,[]);checks+=result.checks;
   const f=a.files.flatMap(read),m=V.shardReferenceMatches(s,f),b=V.shardCombinedReferences(s,f);
   const ids=[...m.values()].map(g=>g.id).concat([...b.values()].flatMap(g=>g.memberIds));
+  // New direct CEC returns are original ballot-specific reporting groups, not the whole general village roster.
+  // Exact same-town member IDs were independently checked against the historical reference; absent or disputed members must remain gray.
+  if(s.coverageScope==='cec2016_direct_indigenous_village_returns'){
+   assert.equal(d.year,2016);assert.ok(['plains','mountain'].includes(d.ballot));assert.ok(['09020','10016'].includes(c.code));
+   const spec=read('reports/research-handoffs/20261223-2016-native-direct/offshore-map-proof.json')[s.ballot+'-'+c.code];
+   assert.ok(spec);assert.equal(a.files[0],spec.source);assert.equal(a.sha256,spec.sourceSHA256);
+   assert.deepEqual(Object.fromEntries([...m].map(([id,x])=>[id,x.id])),spec.unitCodes);
+   assert.deepEqual(Object.fromEntries([...b].map(([id,x])=>[id,x.memberIds])),spec.combinedCodes);
+   assert.deepEqual(ids.sort(),[...Object.values(spec.unitCodes),...Object.values(spec.combinedCodes).flat()].sort());
+   assert.equal(new Set(ids).size,ids.length);
+   assert.deepEqual([...s.units.filter(u=>!m.has(u.id)&&!b.has(u.id)).map(u=>u.id)].sort(),[...spec.held].sort());
+   assert.deepEqual([m.size,b.size,spec.held.length],c.code==='09020'?[0,6,0]:[7,6,2]);
+   for(const u of s.units){
+    if(u.unitType==='combined'){
+     assert.ok(!m.has(u.id));
+     if(spec.held.includes(u.id)){assert.ok(!b.has(u.id));continue}
+     const members=b.get(u.id).memberIds.map(id=>f.find(g=>g.id===id));assert.deepEqual(members.map(g=>g.nameOfficial),u.nameOfficial.split('、'));assert.ok(members.every(g=>g.townId===u.townCode&&g.county===s.county));
+    }else{const x=m.get(u.id);assert.ok(x);assert.equal(x.townId,u.townCode);assert.equal(x.nameOfficial,u.nameOfficial)}
+   }
+   files++;singles+=m.size;groups+=b.size;continue;
+  }
   const blocked=d.year===2016&&c.code==='10016'?['10016040001','10016040003']:[];
   assert.deepEqual(ids.sort(),f.map(g=>g.id).filter(k=>!blocked.includes(k)).sort());assert.equal(m.size+b.size+blocked.length,s.units.length);
   for(const u of s.units){
@@ -59,7 +80,7 @@ test('Offshore maps bind only date-specific legal ballots, never split returns, 
   }
   files++;singles+=m.size;groups+=b.size;
  }
- assert.deepEqual([files,singles,groups],[20,802,60]);assert.ok(checks>1500);
+ assert.deepEqual([files,singles,groups],[24,816,84]);assert.ok(checks>1500);
 });
 test('Dayuan reused Zhuwei name does not bridge the five-district Taoyuan reorganization',()=>{
  const event=registry.administrativeEvents.find(e=>e.id==='taoyuan-2026-03-01-splits-merger');
