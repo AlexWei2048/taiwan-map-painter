@@ -3637,6 +3637,48 @@ function verifyPenghu2020(snapshot,office,turnout,p){
   if(!city||city.candidateCount!==38||city.electedCount!==23||!same(joint,get(city.profile))||joint[1]!==joint[2]+joint[3])return evidence;
   return {...evidence,entries:evidence.entries.map(e=>e!==old[0]?e:{...e,sourceVerified:true,geographyVerified:true,voteVerificationReport:chiayi1998ProofPath,townVerificationReport:chiayi1998ProofPath,note:[e.note,'1998嘉义市两区38名候选人与20项统计经选举原表、政大及既有分行政区数据对账；不认证逐里法定范围、当届边界或妇保法定席次。'].filter(Boolean).join('；')})};
  }
+ // Historical election-day names and candidate groups. No boundary promotion.
+ const earlyPresidentialReplayHashes={"1996": "2bc9bb26c80545a79996e7d7300f5021dca803083e3a36c49a6b97c685510339", "2000": "b84c82f0c5a6c19d615e8a13687bb0553db1cb942fd3573d13512c9af9ba14a6", "2008": "8bfd77dd4ac14fb4a65c02191c15db8e06acb537a48ec3b8057016992d4866f4", "2012": "734d200b9f846545a4423005d6b833f79daea57597a736631787edd006731b5f"};
+ async function earlyPresidentialReplay(s,evidence,fetcher){
+  const year=s.year,hash=earlyPresidentialReplayHashes[year];
+  if(!hash||s.office!=='president'||!evidence?.entries||!fetcher||!globalThis.crypto?.subtle)return evidence;
+  const path='reports/research-handoffs/president-'+year+'-county-replay.json';
+  const response=await fetcher(path,{cache:'no-cache'});
+  if(!response.ok)return evidence;
+  const proof=await response.json();
+  const bytes=new TextEncoder().encode(JSON.stringify(proof));
+  const digest=await globalThis.crypto.subtle.digest('SHA-256',bytes);
+  if(Array.from(new Uint8Array(digest),x=>x.toString(16).padStart(2,'0')).join('')!==hash)return evidence;
+  const norm=x=>String(x??'').replaceAll('臺','台');
+  const stats=(r,p)=>['registered_voters','ballots_cast','valid_votes','invalid_votes'].every((k,i)=>r[k]===p[i]);
+  return {...evidence,entries:evidence.entries.map(e=>{
+   if(e.year!==year||e.office!=='president'||e.rosterVerified!==true||e.sourceConflict||e.referenceOnly||!Object.hasOwn(proof,e.county))return e;
+   const p=proof[e.county],ticketCount=p.tickets.length,id='president:'+year+':'+e.county;
+   const ds=s.contests.filter(d=>d.county_name===e.county),cs=s.candidacies.filter(c=>c.contest_id===id);
+   if(ds.length!==1||ds[0].contest_id!==id||norm(ds[0].county_name_official)!==p.official||!stats(ds[0],p.county)||
+      !exactIds(e.contestIds,new Set([id]))||!exactIds(e.candidateIds,new Set(cs.map(c=>c.candidacy_id)))||cs.length!==ticketCount)return e;
+   const matches=(n,name,party,votes,values)=>typeof n==='string'&&/^[1-5]$/.test(n)&&Number(n)<=ticketCount&&p.tickets[n-1][0]===name&&p.tickets[n-1][1]===party&&values[3+Number(n)]===votes;
+   if(new Set(cs.map(c=>c.ballot_number)).size!==ticketCount||!cs.every(c=>matches(c.ballot_number,c.candidate_name_official,c.party_name_official,c.votes,p.county)))return e;
+   const rows=s.rows.filter(r=>r.county===e.county),towns=new Map(),seen=new Set();
+   for(const r of rows){
+    const town=norm(r.town_official),key=town+'|'+r.number;
+    if(r.type!=='president'||r.electorate!=='regional'||norm(r.county_official)!==p.official||seen.has(key))return e;
+    seen.add(key);
+    if(r.level==='town'&&r.town&&Object.hasOwn(p.towns,town)){
+     if(towns.has(r.town)&&towns.get(r.town)!==town)return e;
+     towns.set(r.town,town);
+    }else if(r.level!=='county'||r.town||town)return e;
+    if(!matches(r.number,r.name_official,r.party_official,r.votes,town?p.towns[town]:p.county))return e;
+    const c=cs.find(c=>c.ballot_number===r.number);
+    if(r.name!==c.candidate_name||r.party!==c.party_name||r.elected!==c.elected_official)return e;
+   }
+   const n=Object.keys(p.towns).length,profiles=s.townProfiles.filter(t=>t.county===e.county);
+   if(rows.length!==ticketCount*(n+1)||towns.size!==n||profiles.length!==n||new Set(profiles.map(t=>t.town)).size!==n||
+      !profiles.every(t=>t.year===year&&t.office==='president'&&towns.has(t.town)&&stats(t,p.towns[towns.get(t.town)])))return e;
+   return {...e,sourceVerified:true,geographyVerified:true,voteVerificationReport:path,townVerificationReport:e.townVerificationReport||path,
+    note:[e.note,'县市得票与乡镇统计核对政大和中选会。乡镇得票复验既有 TaiwanVotes 资料与中选会原档。未核定当届边界。'].filter(Boolean).join('；')};
+  })};
+ }
  async function prepareOptions(snapshot,office,services){
   const options={turnout:services.turnout||null,evidence:services.evidence||null};
   // Published candidate roster, not an independent vote return.
@@ -3685,6 +3727,9 @@ function verifyPenghu2020(snapshot,office,turnout,p){
      options.evidence={...options.evidence,entries:entries.map(e=>e===matches[0]?{...e,rosterVerified:true,referenceOnly:false,expectedContests:6,expectedCandidates:42,contestIds:[...ids].sort(),candidateIds:cs.map(c=>c.candidacy_id).sort(),source:p.source.pages.map(x=>x.url).join('；'),rosterVerificationReport:report,note:[e.note,'1994-01-30《建国日报》第3版独立同期完整结果名录42人，号次、得票、当选标记一致；保留莊雙喜／莊双喜原字异文。19名当选者11连任8新任；第2版县合计一致。未认证正式推荐、落选者现任、法定应选名额、分乡镇统计或历史边界。'].filter(Boolean).join('；')}:e)};
     }
    }catch{/* unavailable or mismatched evidence is not counted */}
+  }
+  if(office==='president'&&earlyPresidentialReplayHashes[snapshot.year]){
+   try{options.evidence=await earlyPresidentialReplay(snapshot,options.evidence,services.fetcher)}catch{/* retain existing evidence on error */}
   }
   if(services.fetcher&&Number(snapshot.year)===2020&&['president','legislative'].includes(office)){
    const localRead=async path=>{try{const r=await services.fetcher(path,{cache:'no-cache'});return r.ok?await r.json():null}catch{return null}};
