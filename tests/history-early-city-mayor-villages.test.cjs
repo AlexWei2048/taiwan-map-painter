@@ -18,3 +18,10 @@ test('2006 Taipei Wanhua restores the original 36 village rows without changing 
  for(const u of now){const r=p.rows.find(x=>x.id===u.id);assert.ok(r);assert.equal(u.nameOfficial,r.nameOfficial);assert.deepEqual(u.archiveReportingKey,['01','010',r.code]);assert.deepEqual(values(u),[...r.votes,...r.statistics]);assert.equal(council.units.find(x=>x.id===r.councilUnit).nameOfficial,u.nameOfficial);assert.equal(maps.get(u.id).id,r.mapId);assert.equal(maps.get(u.id).nameOfficial,u.nameOfficial);values(u).forEach((v,i)=>parent[i]+=v)}
  assert.deepEqual(parent,[563,324,46339,4424,47822,279,154863,100590,99751,839]);assert.deepEqual(parent,p.parent);assert.deepEqual(city,[7795,3372,525869,53281,692085,3687,2008434,1295790,1286089,9701]);assert.deepEqual(city,p.city);assert.equal(maps.size,442);assert.equal(plan.exactElectionDayBoundary,false);const r=now.find(x=>x.archiveReportingKey[2]==='0334');assert.equal(r.nameOfficial,'糖廍里');assert.equal(r.sourceNameAdjudication.nccuVariant,'糖部里');
 });
+
+test('2006 Wanhua formal audit retains the original immutable 413-row proof and independently verifies the exact 36-row supplement',()=>{
+ const rec=require('../scripts/village-reconciliation.cjs'),s=read('assets/village-elections/2006-mayor-regional/63000.json');assert.deepEqual(rec.reconcile(s),{checks:130,issues:[]});
+ for(const change of [x=>x.units[0].votes[0][1]++,x=>x.units.find(u=>u.archiveReportingKey[2]==='0334').votes[0][1]++,x=>x.taipeiPre2010ReferenceSupplement.unitCodes['2006:city-mayor:01:010:0334']='wrong',x=>x.coverage.status='partial',x=>x.units.find(u=>u.archiveReportingKey[2]==='0334').sourceNameAdjudication.nccuVariant='wrong']){
+  const x=structuredClone(s);change(x);assert.ok(rec.reconcile(x).issues.some(i=>i.state==='conflict'));
+ }
+});
