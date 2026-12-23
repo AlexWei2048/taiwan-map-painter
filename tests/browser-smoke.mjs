@@ -6081,3 +6081,23 @@ test('Archive geographic maps share a compact frame and prefer full township nam
   }
  }
 });
+
+
+test('Archive all twenty-two counties retain fitted extent and every township remains locatable',{timeout:180000},async t=>{
+ const p=await pageFor(t,{width:1440,height:900},false);
+ await p.goto(base+'#/history/president/2024');
+ await p.waitForFunction(()=>window.History2022View?.office()==='president'&&document.querySelectorAll('#regions path[data-region]').length===22);
+ const counties=await p.locator('#historyCounty option').evaluateAll(nodes=>nodes.map(x=>x.value).filter(Boolean));assert.equal(counties.length,22);
+ const measure=()=>p.evaluate(()=>{const l=document.querySelector('#regions'),b=l.getBBox(),m=l.getScreenCTM(),a=new DOMPoint(b.x,b.y).matrixTransform(m),z=new DOMPoint(b.x+b.width,b.y+b.height).matrixTransform(m),labels=[...document.querySelectorAll('#labels text[data-label]')],ids=new Set([...labels.map(x=>x.dataset.label),...document.querySelectorAll('#mapNumberKeyRows tr[data-region]')].map(x=>typeof x==='string'?x:x.dataset.region));return {extent:Math.max(z.x-a.x,z.y-a.y),names:labels.filter(n=>!n.hasAttribute('data-number-key')).length,ids:ids.size,paths:l.querySelectorAll('path[data-region]').length,overflow:document.documentElement.scrollWidth>innerWidth+1};});
+ let zones=0,printed=0;
+ for(const county of counties){
+  await p.locator('#historyScale').selectOption('district');await p.locator('#historyCounty').selectOption(county);
+  await p.waitForFunction(c=>state.county===c&&state.level==='counties'&&document.querySelectorAll('#regions path[data-region]').length===1,county);
+  const c=await measure();await p.locator('#historyScale').selectOption('town');
+  await p.waitForFunction(c=>state.county===c&&state.level==='towns'&&document.querySelectorAll('#regions path[data-region]').length>=1,county);
+  const town=await measure();assert.ok(!c.overflow&&!town.overflow,county);
+  assert.equal(town.ids,town.paths,county+' every township has a name, number or clickable index entry');
+  assert.ok(c.extent/town.extent>.82&&c.extent/town.extent<1.18,county+' no drastic default extent change');zones+=town.paths;printed+=town.names;
+ }
+ assert.equal(zones,368);assert.ok(printed>=340,'full place names should dominate reference indices');
+});

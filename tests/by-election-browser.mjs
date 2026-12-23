@@ -526,6 +526,8 @@ test('2023 Taipei district 3 displays official village tabulations with labeled 
  await block.locator('[data-by-village-reference]').waitFor({timeout:9000});
  assert.match(await block.textContent(),/非投票日法定界线/);
  assert.equal(await block.locator('[data-reference-village]').count(),62);
+ await block.locator('[data-by-village-label]').first().waitFor();
+ assert.ok(await block.locator('[data-by-village-label]').count()>0,'readable printed village place names');
  assert.equal(await page.locator('#byElectionLevel option[value="village"]').count(),0);
  await page.locator('#byElectionLevel').selectOption('town');
  await page.locator('#byElectionTown').selectOption('松山區');

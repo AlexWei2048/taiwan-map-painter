@@ -433,6 +433,20 @@ function sharedEarlyCountyLabels(group,fs,t,font,area,town=false){
  // Use the actual historical frame inventory, not the hidden regular map's scope.
  const layout={...t,area,insetFrames:frames};
  const placed=town?townNameLabelLayout(named,layout,font,area,null):uniformHistoricalCountyLayout(named,layout,font,area,null);
+ if(typeof archiveNearbyNameFit==='function'){
+  const known=new Set(placed.map(q=>q.f.id)),used=placed.map(q=>q.rect),routes=placed.filter(q=>q.leaderPoints).map(q=>q.leaderPoints);
+  for(const f of named.filter(f=>!known.has(f.id))){const p=archiveNearbyNameFit(f,layout,f.name,font,used,area,null,named,routes);if(p){placed.push({f,...p,text:f.name});used.push(p.rect);if(p.leaderPoints)routes.push(p.leaderPoints)}}
+ }
+ // A county composed of detached islands may not have a polygon wide
+ // enough for its county name. Label the verified inset frame in open
+ // water, rather than pretending one island is the whole county.
+ if(!town&&named.length===1&&!placed.length&&frames.length){
+  const f=named[0],b=frames[0].box.map((v,i)=>v*t.scale+(i%2?t.ty:t.tx)),w=Array.from(f.name).length*font*1.04+8,h=font*1.5+5;
+  for(const [x,y] of [[(b[0]+b[2])/2,b[3]-h/2-6],[(b[0]+b[2])/2,b[1]+h/2+6],[(b[0]+b[2])/2,(b[1]+b[3])/2]]){
+   const rect=[x-w/2,y-h/2,x+w/2,y+h/2];if(rect[0]<area.left||rect[2]>area.right||rect[1]<area.top||rect[3]>area.bottom||mapLabelRectOnLand(f,rect,t))continue;
+   placed.push({f,x,y,rect,font,text:f.name,insetBottom:true});break;
+  }
+ }
  const lines=svg('g',{'data-map-leader-layer':'true'}),texts=svg('g',{[town?'data-early-town-label-layer':'data-early-county-label-layer']:'true'});group.append(lines,texts);
  const rects=[];
  for(const q of placed){
@@ -650,7 +664,7 @@ function drawLeg1989Geography(){
  graph.replaceChildren();fit=null;if(!fs.length)return;
  const W=900,H=680,allOverview=!minority&&!local&&ctx.ballot==='all',footer=allOverview?100:minority&&!local?104:0;
  const [x,y,x2,y2]=earlyMapBounds(fs,frames);
- const scale=Math.min((W-(local?156:230))/(x2-x),(H-footer-90)/(y2-y)),tx=(W-(x2-x)*scale)/2-x*scale,ty=34+(H-footer-75-(y2-y)*scale)/2-y*scale;
+ const a={left:25,right:W-25,top:34,bottom:H-footer-24},t=standardGeographicTransform([x,y,x2,y2],a,local?42:60),{scale,tx,ty}=t;
  const defs=svg('defs'),shapeLayer=svg('g',{transform:'translate('+tx+' '+ty+') scale('+scale+')'}),labelLayer=svg('g',{'pointer-events':'none'}),cards=svg('g'),labelItems=[];
  graph.append(defs,shapeLayer,labelLayer,cards);appendEarlyFrames(shapeLayer,frames);
  const showNames=typeof state==='undefined'||state.labels!==false,regionalSeat=ctx.metric==='party'&&!minority;
@@ -697,7 +711,7 @@ function drawLeg1989Geography(){
  if(minority&&!local){const winners=nationalMinority.filter(r=>r.reportedElected===true||r.elected===true),g=svg('g'),top=H-88;g.append(svg('rect',{x:160,y:top,width:580,height:70,rx:10,fill:'#f8faf8',stroke:'#d5e1db'}));panelText(g,176,top+25,'全区当选席次 · '+winners.length+'席',16,700);winners.forEach((r,i)=>{const xx=430+i*135;badge(g,r.party,xx,top+23,24);panelText(g,xx+17,top+28,r.name,15,500)});panelText(g,176,top+53,'灰色地区缺地方得票明细，不表示零票。',13,400,'#526c60');cards.append(g)}
  if(minority&&local&&!town&&!rs.length)panelText(cards,30,H-24,'该县市地方票表尚未收录；不使用全区得票填色。',14,400,'#526c60');
  if(minority&&town)panelText(cards,30,local?H-24:H-111,'乡镇市区明细尚未收录；县市票数不分摊到乡镇。',14,400,'#526c60');
- earlyScaleBar(graph,scale,35,H-footer-12);
+ earlyScaleBar(graph,scale,35,H-footer-34);
  graph.append(svg('path',{d:'M 850 45 l -9 20 9 -5 9 5 Z',fill:'#344c44','data-decoration':'north-arrow'}),svg('text',{x:850,y:38,'font-size':12,'text-anchor':'middle',fill:'#344c44'},'N'));
  fit=[0,0,W,H];graph.setAttribute('viewBox',fit.join(' '));legend=overview(rs).parties.map(p=>({label:p.party+'（'+p.listed+'席）',color:partyColorOf(p.party)}));const box=$('earlyHistoryLegend');box.replaceChildren(el('small',minority?'地方地图仅依据实际收录的得票填色；当选席次属于整个少数民族选区。':local?'党徽表示表列当选席次；选区边界未经核实时不绘制。':allOverview?'区域为县市定位图，点击县市查看党徽；其他类别可单独查看。':'县市按席次最多政党填色；并列用斜纹。金门、马祖共同选区只计一席。'));$('returnTaiwanMap').hidden=!local;$('returnParentMap').hidden=!local&&ctx.ballot==='all';if(voteModel)setVoteLegend(voteModel);
 }
@@ -720,7 +734,7 @@ function drawMap(){
  const town=ctx.level==='town'||penghu1990CouncilMap(),fs=geographicFeatures(town),frames=insetFramesFor(fs);
  graph.replaceChildren();fit=null;if(!fs.length)return;
  const rs=filtered(),mapRows=rs.filter(r=>ctx.office==='council'||ctx.office==='township'||r.ballot==='regional'),townKey=root.HistoryEarlySeatMap.townKey,drawnJoint=new Set(),seatLayer=svg('g',{'data-early-seat-layer':'','pointer-events':'none'}),seatBoxes=[],pendingBadges=[];
- const [x,y,x2,y2]=earlyMapBounds(fs,frames),spec=standardGeographicScene(!ctx.county,town&&ctx.county?fs.length:0),height=spec.height+126,area={left:40,right:spec.width-40,top:105,bottom:spec.height-100};
+ const [x,y,x2,y2]=earlyMapBounds(fs,frames),spec=archiveGeographicScene(!ctx.county),height=spec.height+45,area=archiveGeographicArea(spec);
  const t=standardGeographicTransform([x,y,x2,y2],area,spec.pad),pad=40/t.scale;
  fit=[-t.tx/t.scale,-t.ty/t.scale,spec.width/t.scale,height/t.scale];graph.setAttribute('viewBox',fit.join(' '));const defs=svg('defs');graph.append(defs);appendEarlyFrames(graph,frames);legend=[];const used=new Set(),labels=svg('g',{'pointer-events':'none'}),placed=[];
  const voteModel=ctx.metric!=='party'?voteMapModel():null;
@@ -781,7 +795,7 @@ function drawMap(){
    }graph.append(panel);fit=[fit[0]-font*13,fit[1],fit[2]+font*13,Math.max(fit[3],py-fit[1]+font)];graph.setAttribute('viewBox',fit.join(' '));
   }
  }
- const barScale=680/fit[3],bar=svg('g',{transform:'translate('+fit[0]+' '+fit[1]+') scale('+(1/barScale)+')'});earlyScaleBar(bar,barScale,35,660);graph.append(bar);
+ const barScale=680/fit[3],bar=svg('g',{transform:'translate('+fit[0]+' '+fit[1]+') scale('+(1/barScale)+')'});earlyScaleBar(bar,barScale,35,630);graph.append(bar);
  const nx=is1989()&&ctx.metric==='party'&&(ctx.ballot==='all'||ctx.county)?x2-pad*.1:fit[0]+fit[2]*.92,ny=fit[1]+fit[3]*.07,sz=Math.min(fit[2],fit[3])*.033;graph.append(svg('path',{d:'M '+nx+' '+ny+' l '+(-sz*.45)+' '+sz+' '+(sz*.45)+' '+(-sz*.25)+' '+(sz*.45)+' '+(sz*.25)+' Z',fill:'#344c44','data-decoration':'north-arrow'}),svg('text',{x:nx,y:ny-sz*.2,'font-size':sz*.6,'text-anchor':'middle',fill:'#344c44'},'N'));
  legend=overview(rs).parties.map(p=>({label:p.party+'（'+p.listed+'席）',color:partyColorOf(p.party)}));legend.push(...visibleStatuses());const box=$('earlyHistoryLegend');box.replaceChildren(...legend.map(p=>{const a=el('span'),sw=el('i');sw.style.background=p.color;a.append(sw,doc.createTextNode(p.label));return a}),el('small',is1989()?'县市颜色表示席次最多政党；并列用斜纹。金门、马祖为共同选区，席次只计一次。非地域票种不分摊至县市。':'实色：席次最多政党；仅并列时使用斜纹。党徽表示表列席次；非地域票种不分摊到县市；边界依历史行政区归属重建。'));
  if(voteModel)setVoteLegend(voteModel);

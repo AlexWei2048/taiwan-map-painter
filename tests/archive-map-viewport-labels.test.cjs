@@ -20,3 +20,19 @@ test('full label cannot cover a legend or previous occupied labels, so index fal
  assert.equal(near(a,{},'盐埕区',15,[[0,0,650,650]],area,null,[a],[]),null);
  assert.equal(near(a,{},'盐埕区',15,[],area,{x:0,y:0,width:650,height:650},[a],[]),null);
 });
+
+
+test('one geographic frame is used in early, regular and by-election maps regardless of county or year',()=>{
+ const start=s.indexOf('function standardGeographicScene('),end=s.indexOf('function sceneSpec()',start);
+ const lib=new Function(s.slice(start,end)+';return {archiveGeographicScene,archiveGeographicArea,standardGeographicTransform}')();
+ const normal=lib.archiveGeographicScene(false,false),phone=lib.archiveGeographicScene(false,true);
+ assert.deepEqual(normal,{width:1200,height:900,pad:85,font:18});
+ assert.deepEqual(phone,{width:790,height:900,pad:28,font:24});
+ const early=fs.readFileSync('history-early-workspace.js','utf8');
+ assert.match(early,/spec=archiveGeographicScene\(!ctx.county\)/);
+ const b=fs.readFileSync('history-by-election-ui.js','utf8'),source=b.slice(b.indexOf(' function fitScene('),b.indexOf(' function mapFurniture('));
+ const fit=new Function('window','bounds','clamp','standardGeographicTransform',source+';return fitScene')({innerHeight:900},()=>[0,0,150,200],(v,a,b)=>Math.max(a,Math.min(b,v)),lib.standardGeographicTransform);
+ const county=fit([],[],true,1100),annual=fit([],[],false,1100);
+ assert.equal(county.height,annual.height,'By-election scope changes retain identical viewport height');
+ assert.ok(county.t.scale>0&&annual.t.scale>0);
+});

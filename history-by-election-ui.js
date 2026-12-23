@@ -55,7 +55,7 @@
   const panels=core.villageReferencePanels(contestId,rows),mapGroup=el('div','','by-village-reference-panes'),mapById=new Map();
   mapGroup.classList.toggle('is-split',panels.length>1);
   for(const panel of panels){
-   const bounds=[Math.min(...panel.rows.map(r=>r.shape.box[0])),Math.min(...panel.rows.map(r=>r.shape.box[1])),Math.max(...panel.rows.map(r=>r.shape.box[2])),Math.max(...panel.rows.map(r=>r.shape.box[3]))],w=bounds[2]-bounds[0],h=bounds[3]-bounds[1],pad=Math.max(w,h)*.045;
+   const bounds=[Math.min(...panel.rows.map(r=>r.shape.box[0])),Math.min(...panel.rows.map(r=>r.shape.box[1])),Math.max(...panel.rows.map(r=>r.shape.box[2])),Math.max(...panel.rows.map(r=>r.shape.box[3]))],w=bounds[2]-bounds[0],h=bounds[3]-bounds[1],pad=Math.max(w,h)*.04;
    const map=svg('svg',{viewBox:[bounds[0]-pad,bounds[1]-pad,w+2*pad,h+2*pad].join(' '),role:'group','aria-label':(panel.title?panel.title+' · ':'')+'补选村里领先候选人历史参考地图','data-by-village-reference':'','data-reference-pane':panel.id});
    const pane=el('section');if(panel.title)pane.append(el('h4',panel.title));pane.append(map);mapGroup.append(pane);
    for(const row of panel.rows)mapById.set(row.shape.id,map);
@@ -79,6 +79,30 @@
    p.onkeydown=e=>{const k=e.key;if(['Enter',' ','ArrowRight','ArrowDown','ArrowLeft','ArrowUp','Home','End'].includes(k)){e.preventDefault();activate(k==='Home'?0:k==='End'?rows.length-1:k.startsWith('Arrow')?(i+(k==='ArrowRight'||k==='ArrowDown'?1:rows.length-1))%rows.length:i,true)}};
    paths.push(p);mapById.get(r.shape.id).append(p);
   });
+  // Use the same geometry-aware, collision-free printed place names as the
+  // regular village view; never add a label to an unmatched historic shape.
+  const updateReferenceNames=()=>{
+   if(!mapGroup.isConnected)return;
+   for(const panel of panels){
+    const map=mapById.get(panel.rows[0]?.shape.id);if(!map)continue;
+    map.querySelector('[data-by-village-labels]')?.remove();
+    if($('showLabels')?.checked===false)continue;
+    const box=map.getAttribute('viewBox').split(/\s+/).map(Number),rect=map.getBoundingClientRect(),scale=Math.min((rect.width||420)/box[2],(rect.height||320)/box[3]);
+    if(!(scale>0))continue;
+    const layer=svg('g',{'data-by-village-labels':'','pointer-events':'none'}),font=11/scale,used=[];
+    const ordered=[...panel.rows].sort((a,b)=>(a.shape.box[2]-a.shape.box[0])*(a.shape.box[3]-a.shape.box[1])-(b.shape.box[2]-b.shape.box[0])*(b.shape.box[3]-b.shape.box[1]));
+    for(const row of ordered){
+     const f=row.shape,text=n(row.unit.villageNameAsPrinted),[x,y]=geometryLabel(f),w=(Array.from(text).length+.6)*font,h=font*1.45;
+     if(!text||f.box[2]-f.box[0]<w*.75||f.box[3]-f.box[1]<h*.75)continue;
+     const b=[x-w/2,y-h/2,x+w/2,y+h/2];
+     if(b[0]<box[0]||b[1]<box[1]||b[2]>box[0]+box[2]||b[3]>box[1]+box[3]||used.some(a=>leaderOverlap(a,b)))continue;
+     used.push(b);layer.append(svg('text',{x,y,'font-size':font,'font-weight':650,'text-anchor':'middle','dominant-baseline':'middle',fill:'#234738',stroke:'#fff','stroke-width':font*.27,'paint-order':'stroke','stroke-linejoin':'round','data-by-village-label':f.id},text));
+    }
+    map.append(layer);
+   }
+  };
+  let labelFrame=0;const scheduleReferenceNames=()=>{if(!labelFrame)labelFrame=requestAnimationFrame(()=>{labelFrame=0;updateReferenceNames()})};
+  scheduleReferenceNames();if(typeof ResizeObserver!=='undefined'){const observer=new ResizeObserver(()=>{if(!mapGroup.isConnected){observer.disconnect();return}scheduleReferenceNames()});observer.observe(mapGroup)}
   for(const [k,count] of tallies){const li=el('li'),swatch=el('span');swatch.style.backgroundColor=colorFor(k);swatch.setAttribute('aria-hidden','true');li.append(swatch,el('span',labelFor(k)+'：'+fmt(count)+' 里'));legend.append(li)}
   const source=el('p','历史参考边界 '+reference.version+'。仅供定位，非投票日法定界线。色彩表示村里领先，不代表正式当选。','data-help');
   if(reference.sourceUrl==='https://github.com/g0v/twgeojson/blob/85212c5cff73b706730e624024120b134c15f861/json/twVillage1982.topo.json'){
@@ -557,14 +581,23 @@ result.append(el('p',c.status==='catalog-only'?'已确认场次，候选人票�
     }
    }return false;
   }
-  for(const q of ordered.filter(q=>q.external))if(!outside(q)&&!(allowIndex&&q.useName&&nums.has(q)&&outside(q,true))&&q.action)index.push({...q,number:'—',label:q.indexLabel||q.label});
+  function nearby(q){
+   if(typeof archiveNearbyNameFit!=='function')return false;
+   const p=archiveNearbyNameFit(q.f,{...t,insetFrames:insets},q.label,font,placed,area,null,items.map(i=>i.f),routes);
+   if(!p)return false;
+   placed.push(p.rect);if(p.leaderPoints){routes.push(p.leaderPoints);leaders.append(svg('path',{d:p.leaderPath,fill:'none',stroke:'#537d6b','stroke-width':.85,'vector-effect':'non-scaling-stroke'}))}
+   texts.append(bindMapLabel(mapText(p.x,p.y,q.label,font,{'data-placement':p.leaderPoints?'outside':'inside'}),q));return true;
+  }
+  for(const q of ordered.filter(q=>q.external))if(!outside(q)&&!nearby(q)&&!(allowIndex&&q.useName&&nums.has(q)&&outside(q,true))&&q.action)index.push({...q,number:'—',label:q.indexLabel||q.label});
   for(const q of ordered.filter(q=>!q.external&&!q.island)){
    const [w,h]=size(q),p=townInsideLabelFit(q.f,t,w+4,h+3,placed,area,null);
    if(p&&mapLeaderRectIsClear(p.rect,routes)){placed.push(p.rect);texts.append(bindMapLabel(mapText(p.x,p.y,q.label,font,{'data-placement':'inside'}),q));}
    else remaining.push(q);
   }
-  for(const q of remaining)if(!outside(q)&&q.action)index.push({...q,number:'—',label:q.indexLabel||q.label});
-  layer.append(leaders,texts);return (allowIndex?index:[]).sort((a,b)=>(Number(a.number)||Infinity)-(Number(b.number)||Infinity));
+  for(const q of remaining)if(!nearby(q)&&!outside(q)&&q.action)index.push({...q,number:'—',label:q.indexLabel||q.label});
+  // All actual contest labels remain reachable even when an annual or district
+  // map cannot safely fit its text. Reference numbers are still local-only.
+  layer.append(leaders,texts);return index.sort((a,b)=>(Number(a.number)||Infinity)-(Number(b.number)||Infinity));
  }
  // Same row geometry, emblem, type and header as the regular history legend.
 
@@ -598,13 +631,12 @@ result.append(el('p',c.status==='catalog-only'?'已确认场次，候选人票�
  const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
  function fitScene(items,insets,local,width){
   const [x0,y0,x1,y1]=bounds([...items,...insets]),dx=Math.max(.01,x1-x0),dy=Math.max(.01,y1-y0);
-  const mobile=width<580,desktop=window.innerWidth>=1100;
-  // Use the additional desktop width to enlarge the actual fitted map, not just its frame.
-  const localMax=desktop?clamp(window.innerHeight-150,720,860):720,annualMax=desktop?clamp(window.innerHeight-150,760,1040):760;
-  const height=local?clamp(Math.round(width*.72),mobile?360:480,localMax):clamp(Math.round(width*.94),420,annualMax);
-  const lane=mobile?Math.min(82,width*.24):local?96:128;
-  const scale=Math.min((width-2*lane)/dx,(height-102)/dy);
-  return {width,height,t:{scale,tx:width/2-(x0+x1)/2*scale,ty:height/2-(y0+y1)/2*scale}};
+  const mobile=width<580;
+  // Same viewport height and geographic frame across annual, county, contest and town maps.
+  const height=mobile?clamp(Math.round(window.innerHeight*.65),360,570):clamp(window.innerHeight-164,540,960);
+  const lane=mobile?Math.min(34,width*.075):local?64:90;
+  const t=standardGeographicTransform([x0,y0,x1,y1],{left:10,right:width-10,top:44,bottom:height-36},lane);
+  return {width,height,t};
  }
  function mapFurniture(furniture,t,w,h,zoom=1){
   const ink='#365d49',back='#ffffffed',x=w-23,y=18;
@@ -853,7 +885,7 @@ result.append(el('p',c.status==='catalog-only'?'已确认场次，候选人票�
     if(layout.classList.contains('map-rail-resizing')){layout.addEventListener('island-map-split-settled',resize,{once:true});return}
     if(Math.abs(host.clientWidth-width)>10){mapResize.disconnect();drawMap(host,batch,selected,town,token);}
    };
-   mapResize=new ResizeObserver(resize);mapResize.observe(host);
+   let resizeFrame=0;mapResize=new ResizeObserver(()=>{if(!resizeFrame)resizeFrame=requestAnimationFrame(()=>{resizeFrame=0;resize()})});mapResize.observe(host);
   }
  }
  function syncPartyFocus(){for(const row of pane.querySelectorAll('[data-by-legend-party]')){row.setAttribute('role','button');row.setAttribute('aria-pressed',String(!!resultParty&&row.dataset.byLegendParty===resultParty))}for(const p of pane.querySelectorAll('[data-by-parties]')){const keys=JSON.parse(p.dataset.byParties);p.classList.toggle('party-filter-muted',!!resultParty&&keys.length>0&&!keys.includes(resultParty));p.classList.toggle('party-filter-selected',!!resultParty&&keys.includes(resultParty))}const notice=pane.querySelector('.map-filter-notice');if(notice){notice.hidden=!resultParty;notice.querySelector('span').textContent=resultParty?'候选人筛选：'+resultParty:''}}
